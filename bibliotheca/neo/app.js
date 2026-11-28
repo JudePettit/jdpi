@@ -1647,8 +1647,18 @@ function wire() {
   reflow.observe($('#text')); reflow.observe($('.nc-page'));
   // The head's height follows the chapter's title, which takes a second line where it is long (at every width since
   // 13 November 2026), and can change after the chapter is drawn (the web fonts arriving): measure it again then, so a
-  // jump still lands below the head.
-  new ResizeObserver(() => { if (chapter() && $('#head').offsetHeight !== S.headH) observe(); }).observe($('#head'));
+  // jump still lands below the head. A paragraph already pinned under a sticky head goes with it, by as much as the
+  // head grew or shrank: it keeps its distance from the head, where the pin alone would hold it at its old height on
+  // the screen (a line too low when a title of three lines in the fallback font became two, as "Test and deploy"
+  // saw on 28 November 2026; a line under the head the other way). A head with no height is a page hidden by the
+  // shell (its frame is not displayed): nothing is measured against it, going or coming back.
+  new ResizeObserver(() => {
+    const head = $('#head'), h = head.offsetHeight, d = h - S.headH;
+    if (!chapter() || !d) return;
+    const shown = h > 0 && S.headH > 0;
+    if (shown && S.pin && S.pinTop !== null && getComputedStyle(head).position === 'sticky') { S.pinTop += d; holdPin(); }
+    observe();
+  }).observe($('#head'));
   document.fonts?.ready.then(() => { holdPin(); schedule(); });
   for (const ev of ['wheel', 'touchstart', 'pointerdown']) window.addEventListener(ev, e => { if (!e.target.closest?.('.nc-pane, .nc-toc')) S.pin = null; }, { passive: true });
   let resizeTimer = 0;

@@ -720,6 +720,52 @@ test('page: AR Mode on its terms: a deep link lands under the head, the list is 
   } finally { await browser.close(); }
 });
 
+// The test above failed now and then on "Test and deploy" in November 2026. Run 46166310456 on the 28th had the
+// paragraph at 114.09 px and the head's foot at 81.59 px, 32.5 px apart: the head measured for the jump was 102 px,
+// a title of three lines (20.8 px a line), and the head read afterwards was the two-line one. The title stood on
+// three lines in the fallback font when the jump landed, the web fonts came, the head lost a line, and the pin held
+// the paragraph at its old height on the screen. Here the head is made to grow and shrink by hand, so the order of
+// the fonts and the jump does not matter: the paragraph keeps its distance from the head both ways.
+test('page: a paragraph pinned by a jump goes with the head when the head grows or shrinks', PAGE, async () => {
+  const browser = await launch();
+  try {
+    const ctx = await browser.newContext({ viewport: { width: 1120, height: 800 } });
+    const page = await ctx.newPage(), errors = watch(page);
+    await page.goto(`${BASE}/bibliotheca/neo/#book=the-prince&ch=3&p=c03-p16&pane=terms`, { waitUntil: 'domcontentloaded' });
+    await page.waitForSelector('#text p.para.current', { timeout: 20000 });
+    await page.evaluate(() => document.fonts.ready);
+    await page.waitForSelector('.prp-returnbar', { state: 'attached', timeout: 8000 }).catch(() => {});
+    await still(page, 10, '#text p.para.current');
+    const read = () => page.evaluate(() => {
+      const head = document.querySelector('#head');
+      return { id: document.querySelector('#text p.current')?.id, gap: document.getElementById('c03-p16').getBoundingClientRect().top - head.getBoundingClientRect().bottom, head: head.offsetHeight, sticky: getComputedStyle(head).position };
+    });
+    // The head's own padding stands in for a title's second line; two frames let its resize observer answer.
+    const pad = async px => {
+      await page.evaluate(px => new Promise(done => { document.querySelector('#head').style.paddingBottom = px; requestAnimationFrame(() => requestAnimationFrame(done)); }), px);
+      await still(page, 10, '#text p.para.current');
+    };
+    const a = await read();
+    assert.equal(a.id, 'c03-p16');
+    assert.equal(a.sticky, 'sticky', 'the head is sticky at this width');
+    assert.ok(a.gap >= 0 && a.gap <= 30, `the paragraph sits under the head: ${JSON.stringify(a)}`);
+    await pad('24px');
+    const b = await read();
+    // (By 12 px, not 24: with padding under it, the margin of -12 px on the fade at the head's foot, its ::after, no
+    // longer passes through the foot and takes the fade's 12 px out of the head's height; the text moves 24 px.)
+    assert.ok(b.head >= a.head + 10, `the head grew: ${JSON.stringify({ a, b })}`);
+    assert.ok(Math.abs(b.gap - a.gap) <= 1.5, `the paragraph went down with the head: ${JSON.stringify({ a, b })}`);
+    assert.equal(b.id, 'c03-p16', 'and is still the current paragraph');
+    await pad('');
+    const c = await read();
+    assert.equal(c.head, a.head, 'the head is as it was');
+    assert.ok(Math.abs(c.gap - a.gap) <= 1.5, `the paragraph came back up with the head: ${JSON.stringify({ a, c })}`);
+    assert.equal(c.id, 'c03-p16');
+    assert.deepEqual(errors, []);
+    await ctx.close();
+  } finally { await browser.close(); }
+});
+
 test('page: at phone width the pane is a sheet under the text, and nothing scrolls sideways', PAGE, async () => {
   const browser = await launch();
   try {

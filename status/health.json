@@ -1,7 +1,13 @@
 {
-  "generated": "2026-11-28T17:42:09.430Z",
-  "ok": true,
-  "problems": 0,
-  "failing": [],
-  "run": "https://github.com/JudePettit/jdpi/actions/runs/46171864470"
+  "generated": "2026-11-29T18:04:06.277Z",
+  "ok": false,
+  "problems": 1,
+  "failing": [
+    {
+      "name": "Scientific, Economics and Digital Briefings refresh",
+      "what": "briefings-refresh.yml",
+      "detail": "last scheduled run failure on 2026-11-29 09:29 UTC: https://github.com/JudePettit/jdpi/actions/runs/46247641254"
+    }
+  ],
+  "run": "https://github.com/JudePettit/jdpi/actions/runs/46293074631"
 }

@@ -1,0 +1,242 @@
+{
+ "about": "Vitruvian Manager’s own index of the companies, organisations and ships on official sanctions lists. A person is never indexed: every record a list types as an individual is dropped before anything is written. Written by osint/scripts/build-sanctions.mjs; never edited by hand. For learning, not a compliance check: the lists change daily, and the official list decides.",
+ "built": "2026-11-28T16:08:54.006Z",
+ "kept": [
+  "list",
+  "type",
+  "name",
+  "aliases",
+  "regime",
+  "listed",
+  "ref",
+  "country",
+  "imo",
+  "flag",
+  "reg",
+  "act",
+  "actDate",
+  "actUrl"
+ ],
+ "lists": {
+  "eu": {
+   "name": "EU consolidated list of financial sanctions",
+   "publisher": "European Commission",
+   "format": "Consolidated Financial Sanctions File 1.0 (CSV)",
+   "file": "https://webgate.ec.europa.eu/fsd/fsf/public/files/csvFullSanctionsList/content?token=dG9rZW4tMjAxNw",
+   "catalogue": "https://data.europa.eu/data/datasets/consolidated-list-of-persons-groups-and-entities-subject-to-eu-financial-sanctions",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "termsQuote": "The official catalogue record labels this file “Creative Commons Attribution 4.0 International”.",
+   "termsRead": "2026-11-21",
+   "credit": "Contains data from the EU consolidated list of financial sanctions, © European Union, under CC BY 4.0. Vitruvian Manager kept the names, types, programmes, cited acts, references, countries and IMO numbers of the enterprises only.",
+   "search": "https://www.sanctionsmap.eu/",
+   "listedMeaning": "This file gives no date of listing; it names the legal act the list cites for the entry, and that act’s date of publication.",
+   "status": "ok",
+   "read": "2026-11-28T16:08:54.023Z",
+   "generated": "2026-11-27",
+   "bytes": 19124973,
+   "sha256": "509218b177ae3caf964370cb04513bee118e3fb9fce0eeab9c6385b4e146d7fa",
+   "records": 1798,
+   "dropped": {
+    "individuals": 4505,
+    "rows": 26268,
+    "otherTypes": 0,
+    "malformed": 0,
+    "personNames": 2
+   }
+  },
+  "uk": {
+   "name": "UK Sanctions List",
+   "publisher": "Foreign, Commonwealth & Development Office",
+   "format": "UK Sanctions List (XML)",
+   "file": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml",
+   "catalogue": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+   "licence": "Open Government Licence v3.0",
+   "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+   "termsQuote": "gov.uk: “All content is available under the Open Government Licence v3.0, except where otherwise stated”.",
+   "termsRead": "2026-11-21",
+   "credit": "Contains public sector information licensed under the Open Government Licence v3.0. Vitruvian Manager kept the names, types, regimes, designation dates, references, countries, IMO numbers and flags of the entities and ships only.",
+   "search": "https://search-uk-sanctions-list.service.gov.uk/",
+   "listedMeaning": "The date the UK designated it, as the list gives it.",
+   "status": "ok",
+   "read": "2026-11-28T16:08:57.985Z",
+   "generated": "2026-11-26",
+   "bytes": 22229727,
+   "sha256": "872d05a1271ea5422498c56f466f3d6b42691f6686ef000f3337737a68e58323",
+   "records": 2379,
+   "dropped": {
+    "individuals": 4079,
+    "otherTypes": 0,
+    "personNames": 2
+   }
+  }
+ },
+ "leftOut": {
+  "us": {
+   "name": "US Treasury (OFAC) sanctions lists",
+   "why": "Left out: on 21 November 2026 the list pages (https://sanctionslist.ofac.treas.gov/Home/SdnList) sent the browser to a server that did not answer, so no download link could be read. No reuse statement was found on OFAC’s pages either.",
+   "search": "https://sanctionssearch.ofac.treas.gov/"
+  },
+  "un": {
+   "name": "UN Security Council Consolidated List",
+   "why": "Left out: the UN’s terms of use (https://www.un.org/en/about-us/terms-of-use, read 21 November 2026) allow only “personal, non-commercial use”, with no right to redistribute.",
+   "search": "https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list"
+  }
+ },
+ "records": [
+  {
+   "list": "eu",
+   "type": "enterprise",
+   "name": "Al-Qaida",
+   "aliases": [
+    "Al Qa’ida/ Islamic Army",
+    "The Base",
+    "Al Qaeda",
+    "Islamic Salvation Foundation",
+    "The Group for the Preservation of the Holy Sites",
+    "The Islamic Army for the Liberation of Holy Places",
+    "The World Islamic Front for Jihad Against Jews and Crusaders",
+    "Usama Bin Laden Network",
+    "Usama Bin Laden Organisation",
+    "Al Qaida/Exército islâmico",
+    "Fundação da Salvação Islâmica",
+    "Grupo para a Preservação dos Lugares Santos",
+    "Exército Islâmico de Libertação dos Lugares Santos",
+    "Frente Islâmica Mundial para o Jihad Contra os Judeus e os Cruzados",
+    "Rede de Osama bin Laden",
+    "Organização de Osama bin Laden",
+    "Usama Bin Laden Organization",
+    "Osama bin Laden-Netzwerk",
+    "Osama bin Laden-Organisation",
+    "La Base",
+    "Usamah bin Laden Network",
+    "Usamah bin Laden Organisation",
+    "Αλ Κάιντα",
+    "Αλ Κάιντα/Ισλαμικός στρατός",
+    "Ισλαµικό Ίδρυµα Σωτηρίας",
+    "Όµιλος για τη Διαφύλαξη των Αγίων Τόπων",
+    "Ισλαµικός Στρατός για την Απελευθέρωση των Αγίων Τόπων",
+    "∆ίκτυο του Οσάµα Μπιν Λάντεν",
+    "armée islamique",
+    "la base",
+    "Fondation du salut islamique",
+    "Groupe pour la préservation des lieux saints",
+    "Armée islamique pour la libération des lieux saints",
+    "Front islamique mondial pour le Jihad contre les Juifs et les croisés",
+    "Réseau d'Oussama ben Laden",
+    "Organisation d'Oussama ben Laden",
+    "Παγκόσµιο Ισλαµικό Μέτωπο για τον Ιερό Πόλεµο (Τζιχάντ) κατά των Εβραίων και Σταυροφόρων",
+    "Al Qa’ida",
+    "Η Βάση",
+    "Ал Кайда",
+    "базата",
+    "Al Qa’ida/ Ислямска армия",
+    "Фондация за спасение на исляма",
+    "Група за опазване на светите места",
+    "Ислямска армия за освобождение на светите места",
+    "Световен ислямски фронт за джихад срещу евреите и кръстоносците",
+    "Мрежа Осама бин Ладен",
+    "Организация „Осама бин Ладен“",
+    "Al-Kajdá",
+    "síť Usámy Bin Ládina",
+    "organizace Usámy Bin Ládina",
+    "Sieć Osamy Bin Lagena",
+    "Organizacja Osamy Bin Ladena",
+    "Al Kaida",
+    "baza",
+    "Islamska rešilna fundacija",
+    "Skupina za ohranitev svetih krajev",
+    "Islamska vojska za osvoboditev svetih krajev",
+    "Svetovna islamska fronta za džihad proti Judom in križarjem",
+    "mreža Osame bin Ladna",
+    "organizacija Osame bin Ladna",
+    "Al Qa’ida / Islamska vojska",
+    "Baza",
+    "Fundația salvării islamice",
+    "Grupul pentru păstrarea locurilor sfinte",
+    "Armata islamică de eliberare a locurilor sfinte",
+    "Frontul islamic mondial pentru Jihadul împotriva evreilor și a cruciaților",
+    "Rețeaua lui Osama ben Laden",
+    "Organizația lui Osama ben Laden",
+    "Al Qa’ida/Armata islamică"
+   ],
+   "regime": "TAQA",
+   "ref": "EU.176.58",
+   "act": "316/2012 (OJ L103)",
+   "actDate": "2012-04-13",
+   "actUrl": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:103:0042:0044:EN:PDF"
+  },
+  {
+   "list": "eu",
+   "type": "enterprise",
+   "name": "Korea Mining Development Trading Corporation",
+   "aliases": [
+    "CHANGGWANG SINYONG CORPORATION",
+    "EXTERNAL TECHNOLOGY GENERAL CORPORATION",
+    "DPRKN MINING DEVELOPMENT TRADING COOPERATION",
+    "‘KOMID’"
+   ],
+   "regime": "PRK",
+   "ref": "EU.4187.20",
+   "country": [
+    "PRK"
+   ],
+   "act": "2017/1509 (OJ L224)",
+   "actDate": "2017-08-31",
+   "actUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32017R1509&from=EN"
+  },
+  {
+   "list": "uk",
+   "type": "Entity",
+   "name": "AL-QAIDA",
+   "aliases": [
+    "Al Qaeda",
+    "Al Qa'ida",
+    "Islamic Army",
+    "Islamic Salvation Foundation",
+    "The Base",
+    "The Group for the Preservation of the Holy Sites",
+    "The Islamic Army for the Liberation of Holy Places",
+    "The World Islamic Front for Jihad Against Jews and Crusaders",
+    "Usama Bin Laden Network",
+    "Usama Bin Laden Organization",
+    "القاعدة"
+   ],
+   "regime": "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019",
+   "listed": "2001-10-06",
+   "ref": "AQD0027"
+  },
+  {
+   "list": "uk",
+   "type": "Ship",
+   "name": "Petrel 8",
+   "aliases": [
+    "Jal Vahini",
+    "Jal_Vahini",
+    "Tian Tai 36"
+   ],
+   "regime": "The Democratic People's Republic of Korea (Sanctions) (EU Exit) Regulations 2019",
+   "listed": "2017-10-03",
+   "ref": "DPR0075",
+   "imo": "9562233",
+   "flag": "Comoros"
+  },
+  {
+   "list": "uk",
+   "type": "Entity",
+   "name": "KOREA MINING DEVELOPMENT TRADING CORPORATION",
+   "aliases": [
+    "CHANGGWANG SINYONG CORPORATION",
+    "DPRKN MINING DEVELOPMENT TRADING COOPERATION",
+    "EXTERNAL TECHNOLOGY GENERAL CORPORATION",
+    "KOMID"
+   ],
+   "regime": "The Democratic People's Republic of Korea (Sanctions) (EU Exit) Regulations 2019",
+   "listed": "2009-04-24",
+   "ref": "DPR0157",
+   "country": [
+    "North Korea"
+   ]
+  }
+ ]
+}

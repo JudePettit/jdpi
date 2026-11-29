@@ -28,7 +28,9 @@ let server = null;
 const stop = () => { if (server && server.exitCode === null) server.kill(); };
 if (mode === 'unit') {
   env.PRP_PAGES = '0';
-  delete env.JDPI_URL; delete env.PRP_URL; // the SIGINT and OSINT page tests run whenever a site address is set
+  // Four page tests ask only for a site address, not for PRP_PAGES (tests/sigint.test.mjs and
+  // tests/follow-intelligence.test.mjs, two each), so they would run whenever one is set.
+  delete env.JDPI_URL; delete env.PRP_URL;
 } else {
   const port = await freePort(), base = `http://localhost:${port}`;
   server = spawn(process.execPath, ['tests/tools/serve.mjs', String(port), '.'], { cwd: root, stdio: 'ignore' });

@@ -326,6 +326,11 @@
 /* The two newest buttons show their sign alone (their name is in the tooltip and the accessible name) unless the row
    is at least 1,050 px wide, so the player keeps one row of controls where it has one. */
 @container kn-controls (max-width: 1049.98px) { .kn-controls .wide.new { display: none; } }
+/* The Voice button, off (kino.js writes both forms): "Captions only" where the row is at least 1,100 px wide inside
+   its padding, which holds it beside every button's words with 33 px to spare; under that "Voice" still, unpressed, so
+   the button is as wide off as on and turning the voice off never sends a control to a second row. */
+.kn-controls .off-short { display: none; }
+@container kn-controls (max-width: 1099.98px) { .kn-controls .off-long { display: none; } .kn-controls .off-short { display: inline; } }
 .kn-controls .prp-btn { min-width: 34px; }
 .kn-controls .prp-btn[aria-pressed="true"] { border-color: var(--prp-accent); background: var(--prp-accent-soft); color: var(--prp-text); }
 .kn-controls .prp-select { height: 32px; }

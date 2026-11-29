@@ -23,9 +23,11 @@ jobs:
         with:
           node-version: 24
       - run: node omni/scripts/build-standins.mjs
+      # PRP_CPU_LIMIT_MS as in the deploy (pages-deploy.yml): omni-data's frame test allows a runner 80 ms.
       - name: Test the new data
         env:
           PRP_PAGES: '0'
+          PRP_CPU_LIMIT_MS: '80'
         run: node --test tests/standins.test.mjs tests/omni-data.test.mjs tests/omni-layers.test.mjs
       # The deploy that follows runs package.json's whole "test" list on what this refresh commits. Its unit and data
       # tests run here first, on the same files and with the deploy's settings, so that a test elsewhere in the list that

@@ -346,8 +346,16 @@ Power Patterns (layer 16) is not built: the module does not exist yet.
 
 ## Rebuilding
 
-None of these files has a schedule; each is rebuilt by hand. Every builder writes nothing until its steps have worked,
-and states its order of steps at its top.
+Two builders run on a schedule. `.github/workflows/progress-refresh.yml` runs `scripts/build-breakthroughs.mjs` on the
+2nd of each month, straight after it rebuilds the Invention Timeline’s events, and commits the layer, its entry in the
+catalogue and the `vm-invention` entry of `integration/sources.json` with those events.
+`.github/workflows/standins-refresh.yml` runs `scripts/build-standins.mjs` on the 6th (the stand-in series, above). Both
+test what they built before they commit it. No other file here has a schedule: each is rebuilt by hand, with the
+commands below. So a layer made from a store that is refreshed more often (the Volatility score, from
+`volatility/data/kept`, and the calendars’ events, from `calendar/data`, both daily; the conflict events’ candidate
+year, from `battlefield/data/realtime.json`, weekly) holds that store as it stood when the layer was last built, and
+its entry in `data/layers.json` gives, as `built`, when its content last changed. Every builder writes nothing until
+its steps have worked, and states its order of steps at its top.
 
 ```
 # Borders: download the archive from the tag to a folder outside the repository, then
@@ -371,6 +379,8 @@ node --max-old-space-size=6000 omni/scripts/build-density-hyde.mjs --zip <file> 
 node omni/scripts/build-wars.mjs --acd <UcdpPrioConflict_v26_1.csv> [--cache <folder>]
 node omni/scripts/build-conflict-territory.mjs --acd <UcdpPrioConflict_v26_1.csv> --brd <BattleDeaths_v26_1_conf.csv> [--cache <folder>]
 node omni/scripts/build-political.mjs [--cache <folder>] [--only elections|coups|political-change|retro] [--retro <countries.json>]
+# The breakthroughs: no fetch, made from science/progress/data/events.json as it stands. progress-refresh.yml runs
+# this each month after the events; by hand it is needed only when the events or this builder change in between
 node omni/scripts/build-breakthroughs.mjs
 # S5c: every World Bank series in build-wb.mjs's list, each licence and originator read from its own metadata
 # (every series' originators are checked before anything is written); --keep-values reuses each file's values and

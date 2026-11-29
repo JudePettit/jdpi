@@ -648,11 +648,18 @@ function fillVoices() {
     ? `<optgroup label="This device">${here || '<option value="" disabled>No voices installed</option>'}</optgroup><optgroup label="Azure (online)">${web.map(v => opt(v.id, v.label, v === pickWeb)).join('')}</optgroup>`
     : here || '<option>No voices installed</option>';
 }
+// The Voice button's words. Off, it holds two forms, and kino.css shows one of them by the width of the row: "Captions
+// only" where the row has room for it, and "Voice" still (the button's unpressed look tells the state, as Music's does)
+// where it has not. "Captions only" is 48 px wider than "Voice", and a 900 px theatre has 33 px to spare in its one row
+// of controls: with the long form there, turning the voice off, or a browser with no voice, sent Page only to a second row.
+function voiceWords(on) {
+  $('#voice').querySelector('.lbl-text').innerHTML = on ? 'Voice' : '<span class="off-long">Captions only</span><span class="off-short">Voice</span>';
+}
 function setVoice(on) {
   S.voice = on; store.set('prp.kino.voice', on);
   $('#voice').setAttribute('aria-pressed', String(on));
   $('#voice').title = on ? 'Voice on: press for captions only (C)' : 'Captions only: press to hear the narration (C)';
-  $('#voice').querySelector('.lbl-text').textContent = on ? 'Voice' : 'Captions only';
+  voiceWords(on);
   setPlayUi(); restartSentence();
 }
 function setMusic(on) {
@@ -733,11 +740,18 @@ function wire() {
   if (hasSpeech()) { fillVoices(); onVoices(fillVoices); }
   // The online voices are asked for when the settings open (and by the reader when one is chosen), not on every load.
   $('#settings').addEventListener('toggle', () => { if ($('#settings').open) onlineVoices().then(fillVoices); });
-  // No voice on this device: captions only, unless the site's online voice can read instead.
+  // No voice on this device: captions only, unless the site's online voice can read instead. With neither, the Voice
+  // button is switched off and its tooltip says why. When this step is done the button says what it found, in
+  // data-voices (device, online or none): until then its state can still change by itself, and a test waits for the mark.
   setTimeout(async () => {
-    if (hasSpeech() && voices().length) return;
-    if ((await onlineVoices()).length) { fillVoices(); return; }
-    $('#voice').disabled = true; if (S.voice) { S.voice = false; $('#voice').setAttribute('aria-pressed', 'false'); $('#voice').querySelector('.lbl-text').textContent = 'Captions only'; } note('This browser has no speech voices, so Kino plays with captions only.');
+    const found = hasSpeech() && voices().length ? 'device' : (await onlineVoices()).length ? 'online' : 'none';
+    if (found === 'online') fillVoices();
+    if (found === 'none') {
+      $('#voice').disabled = true; $('#voice').title = 'Captions only: this browser has no speech voices';
+      if (S.voice) { S.voice = false; $('#voice').setAttribute('aria-pressed', 'false'); voiceWords(false); }
+      note('This browser has no speech voices, so Kino plays with captions only.');
+    }
+    $('#voice').dataset.voices = found;
   }, 1600);
 
   document.addEventListener('keydown', e => {

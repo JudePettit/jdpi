@@ -4,7 +4,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
-import { pageTest, launch } from './tools/pages.mjs';
+import { pageTest, launch, drawn } from './tools/pages.mjs';
 
 const BASE = (process.env.JDPI_URL || 'https://jdpi.pages.dev').replace(/\/$/, '');
 const fromSite = process.env.JDPI_URL && !pageTest.skip;
@@ -2621,29 +2621,60 @@ test('page (second review X6): borders that fail are not kept: the month shows n
   const page = await browser.newPage({ viewport: { width: 1400, height: 900 } });
   const errors = [];
   page.on('pageerror', e => errors.push(e.message));
+  // The page asks for a span that failed every time it draws the month afresh: at another month, and also when the
+  // map's frame changes size (app.js fitProjection, from its ResizeObserver), which the return bar does at a time of
+  // its own (design/prp-bar.js: the load, 800 ms, an idle moment) and a month's caption can do by taking another line.
+  // The failure of 29 November 2026 on the runner is read as this, and the reading is not proved there: its log shows
+  // only "the span is asked for again", not the request, and which resize came is not known. It is reproduced here by
+  // forcing a resize between the two steps. Such a request of the page's own went out while this test had taken its
+  // failing route off and had not yet put its holding route on; the server answered it, 1943 loaded, and April had
+  // nothing left to ask for. So: one route answers for the span from first to last, as `answer` says, and is never
+  // taken off; the bar is waited for before the span fails; and the answer changes only when the page is quiet, which
+  // is when it has drawn again (a ResizeObserver has had its turn) and has no request for borders without an answer.
+  // That is counted in the page, where a request and its answer are seen at once, the page's own handlers included.
+  await page.addInitScript(() => {
+    const get = window.fetch;
+    window.__bordersOut = 0;
+    window.fetch = function (...a) {
+      const p = get.apply(this, a);
+      if (String(a[0]).includes('data/borders/')) { window.__bordersOut++; const done = () => { window.__bordersOut--; }; p.then(done, done); }
+      return p;
+    };
+  });
+  const quiet = async () => { await drawn(page); await page.waitForFunction(() => window.__bordersOut === 0, null, { timeout: 15000 }); };
   await openAt(page, '#war=ww2&m=1942-09');
+  await settled(page);
   const keys = () => page.evaluate(() => [...document.querySelectorAll('#map path.state')].map(p => p.dataset.key).sort().join());
   const of1942 = await keys();
   const status = () => page.locator('#status').innerText();
   // 1943's span fails: no shapes of 1942 under a month of 1943, and the line says so.
-  await page.route('**/data/borders/1943-1944.topo.json', r => r.abort());
+  let answer = 'fail', release, heard;
+  const held = new Promise(res => { release = res; }), asked = new Promise(res => { heard = res; });
+  await page.route('**/data/borders/1943-1944.topo.json', async r => {
+    if (answer === 'fail') return r.abort();
+    heard(r.request()); await held; await r.continue();
+  });
   await page.evaluate(() => { location.hash = '#war=ww2&m=1943-03'; });
   await page.waitForFunction(() => /could not be loaded/.test(document.querySelector('#status').textContent), null, { timeout: 15000 });
   assert.equal(await status(), 'The borders for 1943 could not be loaded.');
   assert.equal(await page.locator('#map path.state').count(), 0, 'no other year\'s borders under March 1943');
   // Asked again, held until the map has moved back to 1942: the late answer leaves 1942's map as it is.
-  await page.unroute('**/data/borders/1943-1944.topo.json');
-  let release, asked = false;
-  const held = new Promise(res => { release = res; });
-  await page.route('**/data/borders/1943-1944.topo.json', async r => { asked = true; await held; await r.continue(); });
+  await quiet();
+  answer = 'hold';
   await page.evaluate(() => { location.hash = '#war=ww2&m=1943-04'; });
-  for (let i = 0; i < 50 && !asked; i++) await page.waitForTimeout(100);
-  assert.ok(asked, 'the span is asked for again');
+  let giveUp;
+  const again = await Promise.race([asked, new Promise(res => { giveUp = setTimeout(res, 15000, null); })]);
+  clearTimeout(giveUp);
+  assert.ok(again, 'the span is asked for again');
   await page.evaluate(() => { location.hash = '#war=ww2&m=1942-10'; });
   await page.waitForFunction(() => document.querySelectorAll('#map path.state').length > 10, null, { timeout: 15000 });
   assert.equal(await keys(), of1942, '1942\'s map again');
   assert.doesNotMatch(await status(), /could not be loaded/);
   release();
+  // The late answer has come whole before the map is looked at again (the 1.5 s are for the page to read it).
+  const late = await again.response();
+  assert.ok(late?.ok(), 'the held request is answered once it is let go');
+  await late.finished();
   await page.waitForTimeout(1500);
   assert.equal(await keys(), of1942, 'the late answer for 1943 changes nothing');
   assert.doesNotMatch(await status(), /could not be loaded/);

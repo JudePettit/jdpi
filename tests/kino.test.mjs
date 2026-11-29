@@ -11,7 +11,7 @@ import { CATEGORY_IDS, VISUAL_KINDS, flatScenes, shortCite } from '../kino/lib/f
 import { tokens, sentences, utterances, wordAt, spoken, speechRule, countSentences, speechWarnings } from '../kino/lib/text.js';
 import { shellHash, shellUrl, readKinoHash, kinoHash, filmRoute } from '../kino/lib/links.js';
 import '../design/prp-voice.js';
-import { pageTest, launch, drawn } from './tools/pages.mjs';
+import { pageTest, launch, drawn, settled } from './tools/pages.mjs';
 import { readKinoView, kinoViewHash, linkPlace, SHELL_URL } from '../kino/lib/links.js';
 import { relatedPlaces, sceneEntities, tagTables, shardOf, CHIPS, PER_THING, MAP_COUNTRIES } from '../kino/lib/related.js';
 import { sentenceRuns } from '../kino/lib/text.js';
@@ -360,7 +360,7 @@ test('page: catalogue, deep link, map, captions-only playback with highlighted w
     assert.equal(await page.locator('svg.kn-map path.c[data-iso="POL"].t1').count(), 1);
     await page.keyboard.press('ArrowRight');
     await page.waitForFunction(() => /s=west-1940/.test(location.hash));
-    await page.locator('#voice').click(); // captions only: no voice needed in the test browser
+    await captionsOnly(page); // no voice needed in the test browser
     await page.locator('#play').click();
     await page.waitForSelector('#cap-text .w.on', { timeout: 10000 });
     await page.keyboard.press('Space');
@@ -441,8 +441,7 @@ test('page: following along in the shell, the now-playing bar shows the film and
     await kino.waitForSelector('.kn-card[data-doc="korean-war"]', { timeout: 20000 });
     await kino.evaluate(() => { location.hash = '#doc=korean-war'; });
     await kino.waitForSelector('#cap-text .w', { timeout: 20000 });
-    await kino.waitForTimeout(1800); // the player settles its voice after 1.6 s
-    if (await kino.evaluate(() => document.querySelector('#voice').getAttribute('aria-pressed') === 'true' && !document.querySelector('#voice').disabled)) await kino.click('#voice'); // captions only
+    await captionsOnly(kino);
     const bar = page.locator('#np');
     assert.equal(await bar.isHidden(), true, 'no bar while nothing follows along');
 
@@ -795,6 +794,29 @@ async function openFilm(page, cat, hash) {
   await page.goto(`${BASE}/kino/index.html?cat=${cat}${hash}`, { waitUntil: 'domcontentloaded' });
   await page.waitForSelector('#cap-text .w', { timeout: 30000 });
 }
+// The player settles its Voice button 1.6 s after it wires its controls (kino.js, wire): in a browser with no voice,
+// and none online, it turns the voice off itself and switches the button off, as on GitHub's Linux runner. Until then
+// the button's state can change under a test, and a press on a button just switched off waits 30 s and fails. So a test
+// that reads the button or presses it waits first for the page's mark that the step is done, #voice[data-voices]
+// (device, online or none); the limit covers the 1.6 s and the 5 s the page gives the online voices to answer.
+async function voiceStep(where) {
+  return (await where.waitForSelector('#voice[data-voices]', { state: 'attached', timeout: 15000 })).getAttribute('data-voices');
+}
+// Captions only, whatever voices the browser has: Voice is pressed if it is on and can be pressed.
+async function captionsOnly(where) {
+  await voiceStep(where);
+  if (await where.evaluate(() => { const b = document.querySelector('#voice'); return b.getAttribute('aria-pressed') === 'true' && !b.disabled; })) await where.click('#voice');
+}
+// A pointer press on a control that lies under the Split pane (the strip and the controls, side by side) waits for this
+// first. A film opened on its own gets its return bar some seconds after loading (design/prp-bar.js: the load event,
+// 800 ms, then an idle moment of up to 3 s), in the page's flow, so the bar moves the player 37 px down. The pane's
+// frame ends just above the strip and the controls, so a press aimed before the bar came and made after it lands where
+// the frame now is, inside the frame: the page never has the press, and Playwright reports no miss, because it checks
+// its target in the page it presses and the frame took the press. Shown on 29 November 2026 with a 37 px block put in
+// between Playwright's check and its press; it is how one full-screen press was lost on 27 November. A press elsewhere
+// on the page needs no such wait: its old place holds another part of the same page, and Playwright sees the miss and
+// presses again.
+const barIn = page => settled(page);
 const rect = (where, sel) => where.locator(sel).first().evaluate(e => { const r = e.getBoundingClientRect(); return { x: r.x, y: r.y, w: r.width, h: r.height, r: r.right, b: r.bottom }; });
 const sideFrame = async (where, module) => (await where.waitForSelector(`#side iframe[data-module="${module}"]:not([hidden])`, { timeout: 20000 })).contentFrame();
 const shownWords = where => where.locator('#cap-text .w').evaluateAll(ws => ws.filter(w => getComputedStyle(w).display !== 'none').map(w => w.textContent).join(' '));
@@ -862,6 +884,7 @@ test('page: Split view shows each scene\'s place beside the film in place of the
     await wf.waitForFunction(() => document.documentElement.dataset.theme === 'light', null, { timeout: 5000 });
 
     // Turning Split view off leaves no pane frame in the page, and the text comes back.
+    await barIn(page); // the button lies under the pane
     await page.click('#split');
     assert.equal(await page.locator('#side iframe').count(), 0);
     assert.equal(await page.locator('#side').isHidden(), true);
@@ -1065,15 +1088,27 @@ test('page: full screen fits the 16:9 stage to the screen, the same in every sce
 test('page: the controls stay one row: in a 900 px theatre with signs, in full screen at 1280 px with words, on a phone held sideways', PAGE, async () => {
   const browser = await launch();
   // True when the controls shown lie in one row; else what lies below the first row, and the fonts' state, so that a
-  // failure says what wrapped (27 November 2026: once, at the first check, beside another test file; not seen in probes).
+  // failure says what wrapped. (When a control goes to a second row, the speed list's label is named with it: it is
+  // out of the flow, at the middle of the row's height.) On 27 and 29 November 2026 Page only was below the row at the
+  // first check, in full runs on a busy machine. Measured: the row's 33 px to spare did not hold "Captions only" on the
+  // Voice button, 48 px wider than "Voice", so a visitor who turned the voice off had two rows every time, and so had a
+  // browser with no voice, where the page writes those words itself 1.6 s in. Inferred, not caught: that the two
+  // sightings were this, the browser's voice list having come later than the 1.6 s step on the busy machine. The button
+  // is now as wide off as on under 1,100 px, and each layout below is read with the voice on and off.
+  // The voice is the test's own on the first page and on the phone: both are given a listed voice (FAKE_SPEECH), so
+  // the page's 1.6 s step finds one on every machine and leaves the button alone, and each C below turns it off or on
+  // from a known state. The page between them is given none, and is read once the step has switched the button off.
   const oneRow = page => page.locator('#controls > *').evaluateAll(els => {
     const shown = els.filter(e => getComputedStyle(e).display !== 'none' && e.getBoundingClientRect().width > 0);
     const mid = shown.map(e => { const r = e.getBoundingClientRect(); return r.top + r.height / 2; }), top = Math.min(...mid);
     return Math.max(...mid) - top < 10 || `${shown.filter((e, i) => mid[i] - top >= 10).map(e => e.id || e.className).join(', ')} below the row (fonts ${document.fonts.status}, controls ${Math.round(document.querySelector('#controls').getBoundingClientRect().width)} px)`;
   });
   const words = (page, id) => page.locator(`${id} .wide`).evaluate(e => getComputedStyle(e).display !== 'none');
+  // The Voice button: the words it shows, its state and its width.
+  const voice = page => page.locator('#voice').evaluate(b => ({ reads: b.innerText.trim(), pressed: b.getAttribute('aria-pressed'), w: b.getBoundingClientRect().width }));
   try {
     const page = await browser.newPage({ viewport: { width: 1400, height: 906 } });
+    await page.addInitScript(FAKE_SPEECH);
     await openFilm(page, 'wars', '#doc=ww2-europe&s=poland');
     const th = await rect(page, '#theatre');
     assert.ok(Math.abs(th.w - 900) <= 4, `the theatre is ${th.w} px`);
@@ -1082,6 +1117,17 @@ test('page: the controls stay one row: in a 900 px theatre with signs, in full s
     assert.equal(await words(page, '#split'), false, 'the new buttons show their signs');
     assert.equal(await words(page, '#related'), false);
     assert.equal(await page.locator('#split').getAttribute('aria-label'), 'Split view');
+    // The voice off (C), then on again: the button keeps its word and its width, and the row its one line.
+    assert.equal(await voiceStep(page), 'device', 'the page found the listed voice, so the Voice button is left on');
+    let on = await voice(page);
+    await page.keyboard.press('c');
+    let off = await voice(page);
+    assert.deepEqual([on.reads, on.pressed, off.reads, off.pressed], ['Voice', 'true', 'Voice', 'false'], 'under 1,100 px the button reads "Voice", pressed or not');
+    assert.equal(off.w, on.w, 'as wide off as on');
+    assert.match(await page.locator('#voice').getAttribute('title'), /^Captions only/, 'its tooltip says what off means');
+    row = await oneRow(page);
+    assert.equal(row, true, `one row with the voice off: ${row}`);
+    await page.keyboard.press('c');
     await page.setViewportSize({ width: 1280, height: 800 });
     await page.click('#fullscreen');
     await page.waitForFunction(() => document.fullscreenElement?.id === 'theatre');
@@ -1089,15 +1135,44 @@ test('page: the controls stay one row: in a 900 px theatre with signs, in full s
     assert.equal(row, true, `one row in full screen: ${row}`);
     assert.equal(await words(page, '#split'), true, 'with their words');
     assert.equal(await words(page, '#related'), true);
+    // Here the row has room for the long form.
+    await page.keyboard.press('c');
+    assert.equal((await voice(page)).reads, 'Captions only');
+    row = await oneRow(page);
+    assert.equal(row, true, `one row in full screen with the voice off: ${row}`);
     await page.close();
+
+    // A browser with no voice, and none online, as on a Linux runner (here made so on every machine): 1.6 s in, the
+    // page turns the voice off itself and says so in its note.
+    const mute = await browser.newPage({ viewport: { width: 1400, height: 906 } });
+    await mute.addInitScript(() => { try { Object.defineProperty(window.speechSynthesis, 'getVoices', { value: () => [], configurable: true }); } catch { /* no speech at all */ } });
+    await mute.route('**/api/voice/v1/voices', route => route.fulfill({ json: { available: false, voices: [] } }));
+    await openFilm(mute, 'wars', '#doc=ww2-europe&s=poland');
+    await mute.waitForFunction(() => /no speech voices/.test(document.querySelector('#note').textContent), null, { timeout: 10000 });
+    assert.equal(await voiceStep(mute), 'none');
+    const none = await voice(mute);
+    assert.deepEqual([await mute.locator('#voice').isDisabled(), none.pressed, none.reads], [true, 'false', 'Voice'], 'the Voice button is off, cannot be pressed, and under 1,100 px still reads "Voice"');
+    assert.equal(await mute.locator('#voice').getAttribute('title'), 'Captions only: this browser has no speech voices', 'its tooltip says why');
+    row = await oneRow(mute);
+    assert.equal(row, true, `one row in a browser with no voice: ${row}`);
+    await mute.close();
 
     // A phone held sideways: two lines of text, one row of signs, and a stage at least 440 px wide.
     const phone = await browser.newPage({ viewport: { width: 780, height: 360 } });
+    await phone.addInitScript(FAKE_SPEECH);
     await openFilm(phone, 'wars', '#doc=ww2-europe&s=poland');
     await phone.click('#fullscreen');
     await phone.waitForFunction(() => document.fullscreenElement?.id === 'theatre');
     row = await oneRow(phone);
     assert.equal(row, true, `one row of controls: ${row}`);
+    assert.equal(await voiceStep(phone), 'device');
+    on = await voice(phone);
+    assert.deepEqual([on.reads, on.pressed], ['Voice', 'true']);
+    await phone.keyboard.press('c');
+    off = await voice(phone);
+    assert.deepEqual([off.reads, off.pressed, off.w], ['Voice', 'false', on.w], 'the voice off: the same button');
+    row = await oneRow(phone);
+    assert.equal(row, true, `one row of controls with the voice off: ${row}`);
     const st = await rect(phone, '#stage');
     assert.ok(st.w >= 440, `the stage is ${st.w} px wide`);
     assert.ok(Math.abs(st.w - st.h * 16 / 9) <= 1.8);
@@ -1111,9 +1186,10 @@ test('page: full screen of both: the film and the page side by side, and F leave
     const page = await browser.newPage({ viewport: { width: 1920, height: 1080 } });
     await openFilm(page, 'wars', '#doc=ww2-europe&s=poland&split=1');
     await sideFrame(page, 'war-focus');
-    // What became of the press is recorded in the page (whether the button had it, and the browser's answer to the
-    // request), so that a press that does not bring full screen says why (27 November 2026: once in a run of this file,
-    // a 30 s wait for full screen with no word of the cause).
+    // The button lies under the pane: pressed once the return bar is in (27 November 2026: once in a run of this file,
+    // a 30 s wait for full screen; see barIn). What became of the press is still recorded in the page (whether the
+    // button had it, and the browser's answer to the request), so that a press that does not bring full screen says why.
+    await barIn(page);
     await page.evaluate(() => {
       window.__fs = [];
       document.addEventListener('click', e => { if (e.target.closest?.('#fullscreen')) window.__fs.push('the button had the press'); }, true);
@@ -1296,6 +1372,7 @@ test('page: Related screens: a strip that is hidden at first, three chips and Se
     await sideFrame(page, 'war-focus');
     const pick = west.findIndex((x, k) => k < 3 && x.link.module !== 'war-focus');
     assert.ok(pick > 0, 'a chip in another submodule');
+    await barIn(page); // the strip lies under the pane, and the page was loaded again a moment ago
     await page.locator('#related-chips .kn-rel').nth(pick).click();
     const chosen = west[pick].link;
     await sideFrame(page, chosen.module);
@@ -1348,6 +1425,7 @@ test('page: See more opens every related screen in a panel over the player, and 
     assert.equal(await page.locator('#split').getAttribute('aria-pressed'), 'true', 'a choice turns Split view on');
     assert.equal(await page.locator('#side [data-side-hold]').getAttribute('aria-pressed'), 'true');
     // It opens inside full screen too.
+    await barIn(page); // Split view is on now, and the button lies under the pane
     await page.click('#fullscreen');
     await page.waitForFunction(() => document.fullscreenElement?.id === 'theatre');
     await open();
@@ -1425,6 +1503,7 @@ test('page: a page in a pane offers no pane of its own, and its requests to move
     await page.waitForSelector('#cap-text .w', { timeout: 30000 });
     await page.keyboard.press('t');
     await page.waitForFunction(() => document.querySelectorAll('#related-chips .kn-rel').length === 3);
+    await barIn(page); // See more lies under the pane
     await page.click('#related-see');
     await page.locator('#related-more button[data-rel]', { hasText: 'Named in The Prince' }).click();
     const reading = await sideFrame(page, 'neo-classic');
@@ -1510,6 +1589,7 @@ test('page: Page only fills the screen with the scene\'s page, follows the film,
       // From the film's own full screen with Split view on, G and G again come back to that full screen, pane beside.
       await page.keyboard.press('v');
       await sideFrame(page, 'war-focus');
+      await barIn(page); // at 1,400 px the button lies under the pane
       await page.click('#fullscreen');
       await page.waitForFunction(() => document.fullscreenElement?.id === 'theatre');
       await page.keyboard.press('g');

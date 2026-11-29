@@ -220,12 +220,14 @@ The chapter list shows the parts; the quiz appears under the player when the cou
   from the same sentence, with a note saying so once. When the browser has no English voice of its own, Kino asks the
   proxy (1.6 s after it loads) and, if it is set up, reads with an online voice even though none was chosen in the
   settings (the first one the proxy lists), so each sentence then goes to Azure, as the page's footer says; with neither
-  a device voice nor the proxy, it plays with captions only and its Voice button is disabled. **Captions only** plays
-  the same timing silently and never asks the proxy.
+  a device voice nor the proxy, it plays with captions only and its Voice button is disabled (its tooltip says why).
+  **Captions only** plays the same timing silently and never asks the proxy.
 - **Music**: the reader's public-domain and CC0 Commons recordings, quiet and ducked under the voice; off by default.
 - **Controls**: play/pause, previous/next scene, scene bar, chapters, speed (0.8× to 1.5×), voice or captions only,
   music, follow along, Split view, Related, full screen, Page only. The three newest buttons show their sign alone unless
-  the row of controls is at least 1,050 px wide (their names are in their tooltips). **Keys**: Space or K play/pause ·
+  the row of controls is at least 1,050 px wide (their names are in their tooltips), and the Voice button, off, reads
+  "Captions only" from 1,100 px; in a narrower row it still reads "Voice", unpressed, so it is as wide off as on and the
+  row keeps its one line (its tooltip says "Captions only"). **Keys**: Space or K play/pause ·
   ← → or J L scene · Home End · < > speed · C captions only · M music · P follow along · O open this scene's place ·
   V Split view · T Related · H hold the pane or let go · F full screen · G Page only · ? shortcuts. On the pane's divider: ← → Home End Enter. A key
   something else has handled (the divider's) is left alone.

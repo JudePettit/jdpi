@@ -871,10 +871,13 @@ test('page: in Neo Book a click on a tagged name opens the map; a second click n
     const errors = watch(page);
     // 27 November 2026, once, on a machine under heavy load: this goto failed with net::ERR_ABORTED. A reader found it is
     // the message of a navigation the browser dropped, thought not a timeout, a download or the page navigating away;
-    // none of that is proved, and the cause is not found. One lead is not yet probed: tests/tools/serve.mjs answers
-    // /bibliotheca/neo/index.html with a 308 to /bibliotheca/neo/, so this goto is two requests, and a starved server or
-    // network service could drop the second. Should it come again, the failure says how long the goto took, where the
-    // page was left, and each request that failed on the way (its address and the browser's reason).
+    // none of that is proved, and the cause is not found. The local server is ruled out (29 November 2026:
+    // tests/tools/serve.mjs answers /bibliotheca/neo/index.html with a 308 to /bibliotheca/neo/, and a dropped, reset or
+    // cut-short 308 or document each gives a message of its own, never this one). What does give exactly this message
+    // is a 204, which serve.mjs never sends, or the browser losing its network service; Windows recorded low virtual
+    // memory within the hour of the sighting. So likely a machine out of memory under two test processes at once: not
+    // proved. Should it come again, the failure says how long the goto took, where the page was left, and each request
+    // that failed on the way (its address and the browser's reason).
     const t0 = Date.now(), dropped = [];
     const onFailed = r => dropped.push(`${r.url()} (${r.failure()?.errorText || 'no reason given'})`);
     page.on('requestfailed', onFailed);

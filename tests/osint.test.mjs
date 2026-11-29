@@ -2,12 +2,15 @@
 // RDAP/DNS/certificate/GLEIF/OpenSanctions/GDELT parsing, the case notebook's import and export), the image-metadata
 // reader, the guide renderer and its content files, and the page's static contract (tabs, hookup, tokens only).
 //   node --test tests/osint.test.mjs
-// The optional page test runs against a server: OSINT_URL=http://localhost:8787 node --test tests/osint.test.mjs
+// The page tests run where the site is served, at the address every page test reads (JDPI_URL, which
+// tests/tools/run.mjs e2e and the deploy's test job both set), and never with PRP_PAGES=0:
+//   JDPI_URL=http://localhost:8787 node --test tests/osint.test.mjs
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import * as L from '../osint/lib.js';
 import { builtOn } from './tools/as-built.mjs';
+import { pageTest, launch } from './tools/pages.mjs';
 import * as X from '../osint/exif.js';
 import { renderMarkdown, inline, wrapText, flowSvg, stackSvg, lanesSvg, parseFigure, slugify, defaultLink } from '../osint/md.js';
 
@@ -544,6 +547,24 @@ test('sanctions index: the built file holds no individual and none of the droppe
   assert.ok(!idx.records.some(r => r.reg || r.type === 'Aircraft'));
 });
 
+// The index the sanctions page test is served (see that test): a cut of osint/data/sanctions-index.json as built on
+// 28 November 2026 (built 2026-11-28T16:08:54Z, both lists read). Everything but `records` is as that file had it, the
+// lists' own counts included; `records` holds five of its 4,177, each whole: the ship and the company on both lists
+// that the page test searches for, and the two records that hold the alias it searches for.
+const SX_CUT = 'tests/fixtures/osint/sanctions-index.json';
+test('sanctions index: the cut the page test is served is of the shape the builder writes', async () => {
+  const B = await import('../osint/scripts/build-sanctions.mjs');
+  const cut = JSON.parse(read(SX_CUT)), today = JSON.parse(read('osint/data/sanctions-index.json'));
+  // The same parts as the index the builder wrote today (it writes the same six whatever the lists held), the fields
+  // it keeps now, and records that pass the builder's own check.
+  assert.deepEqual(Object.keys(cut), Object.keys(today));
+  assert.deepEqual(cut.kept, B.KEPT);
+  assert.deepEqual(Object.keys(cut.lists), Object.keys(B.SOURCES)); assert.deepEqual(Object.keys(cut.leftOut), Object.keys(B.LEFT_OUT));
+  for (const [id, l] of Object.entries(cut.lists)) assert.deepEqual([l.status, l.name], ['ok', B.SOURCES[id].name], id);
+  B.checkIndex(cut);
+  assert.deepEqual(cut.records.map(r => r.ref).sort(), ['AQD0027', 'DPR0075', 'DPR0157', 'EU.176.58', 'EU.4187.20']);
+});
+
 test('sanctions page: the index panel, its read dates and plain lines, the route for persons, OpenSanctions kept', () => {
   const html = read('osint/index.html');
   const at = id => html.indexOf(`id="${id}"`);
@@ -896,11 +917,13 @@ test('overview: the RDAP row says the country domains are missing from IANA’s 
   assert.match(row, /limits: 'Many country domains \(\.ie, \.de, \.eu, \.io\) have no RDAP server in IANA’s bootstrap file: the page links to their WHOIS instead'/);
 });
 
-/* ---------------------------------------------------------------- the page in a browser (optional) */
-const PAGE = process.env.OSINT_URL;
-test('page: every tab opens without errors, and the notebook and media check work', { skip: !PAGE && 'set OSINT_URL (e.g. http://localhost:8787) to run' }, async () => {
-  const { chromium } = await import('playwright-core');
-  const browser = await chromium.launch({ channel: 'msedge', args: ['--mute-audio'] });
+/* ---------------------------------------------------------------- the page in a browser */
+// The address is JDPI_URL, as for every other page test, so these three run in the local page run and in the deploy's
+// test job without a setting of their own. Until 29 November 2026 they read OSINT_URL, which nothing set.
+const PAGE = (process.env.JDPI_URL || '').replace(/\/$/, '');
+const onPage = PAGE ? pageTest : { skip: 'set JDPI_URL (e.g. http://localhost:8787) to test the page' };
+test('page: every tab opens without errors, and the notebook and media check work', onPage, async () => {
+  const browser = await launch({ args: ['--mute-audio'] });
   try {
     const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
     const errors = [];
@@ -930,14 +953,22 @@ test('page: every tab opens without errors, and the notebook and media check wor
   } finally { await browser.close(); }
 });
 
-test('page: the sanctions index finds a ship and a company, dates each list, and says plainly when a list or the index failed', { skip: !PAGE && 'set OSINT_URL (e.g. http://localhost:8787) to run' }, async () => {
-  const { chromium } = await import('playwright-core');
-  const browser = await chromium.launch({ channel: 'msedge', args: ['--mute-audio'] });
+test('page: the sanctions index finds a ship and a company, dates each list, and says plainly when a list or the index failed', onPage, async () => {
+  const browser = await launch({ args: ['--mute-audio'] });
   try {
     const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
     const errors = [];
     page.on('pageerror', e => errors.push(e.message));
     await page.route(/api\.gleif\.org/, r => r.fulfill({ status: 200, headers: { 'access-control-allow-origin': '*', 'content-type': 'application/json' }, body: '{"meta":{"pagination":{"total":0}},"data":[]}' }));
+    // The page is served a fixed cut of the index (SX_CUT), not the day's file. The committed index is rebuilt from
+    // the lists every day (sanctions-refresh.yml), and a day's lists may reflag the ship, delist the company or fail to
+    // be read; this test runs in the deploy's test job, where any of those would stop every deploy until the test was
+    // edited. The day's file is checked for its shape and searched in the unit tests above, whatever it holds, and the
+    // test before this one opens this tab on it (asking only that the page throws no error).
+    const cut = read(SX_CUT), index = /osint\/data\/sanctions-index\.json/;
+    const serveIndex = async answer => { await page.unroute(index); await page.route(index, r => r.fulfill(answer)); };
+    const json = body => ({ status: 200, headers: { 'content-type': 'application/json' }, body });
+    await serveIndex(json(cut));
     const base = PAGE.replace(/\/$/, '') + '/osint/index.html';
     await page.goto(base + '#tab=orgs', { waitUntil: 'domcontentloaded' });
     await page.waitForFunction(() => /UK Sanctions List: read \d/.test(document.getElementById('sx-dates')?.textContent || ''));
@@ -976,14 +1007,13 @@ test('page: the sanctions index finds a ship and a company, dates each list, and
     assert.match(await page.textContent('#sx-out .sx-via'), /the index holds no people: for a person, use the official searches below/);
     assert.match(await page.textContent('#sx-out > p'), /Every row is a company, organisation or ship, never a person/);
     // One list failed at the last read: the dates say so, in words.
-    const real = JSON.parse(read('osint/data/sanctions-index.json'));
-    const stale = { ...real, lists: { ...real.lists, uk: { ...real.lists.uk, status: 'stale', failedAt: '2026-11-22T07:17:00Z', error: 'HTTP 503' } } };
-    await page.route(/osint\/data\/sanctions-index\.json/, r => r.fulfill({ status: 200, headers: { 'content-type': 'application/json' }, body: JSON.stringify(stale) }));
+    const whole = JSON.parse(cut);
+    const stale = { ...whole, lists: { ...whole.lists, uk: { ...whole.lists.uk, status: 'stale', failedAt: '2026-11-22T07:17:00Z', error: 'HTTP 503' } } };
+    await serveIndex(json(JSON.stringify(stale)));
     await page.reload({ waitUntil: 'domcontentloaded' });
     await page.waitForFunction(() => /UK Sanctions List: could not be loaded on 22 Nov 2026, 07:17 UTC\. This index still holds the copy read/.test(document.getElementById('sx-dates')?.textContent || ''));
     // The index itself cannot be read: the panel says so.
-    await page.unroute(/osint\/data\/sanctions-index\.json/);
-    await page.route(/osint\/data\/sanctions-index\.json/, r => r.fulfill({ status: 404, body: 'not found' }));
+    await serveIndex({ status: 404, body: 'not found' });
     await page.reload({ waitUntil: 'domcontentloaded' });
     await page.waitForFunction(() => /sanctions index could not be loaded/.test(document.getElementById('sx-dates')?.textContent || ''));
     assert.deepEqual(errors, []);
@@ -991,9 +1021,8 @@ test('page: the sanctions index finds a ship and a company, dates each list, and
   } finally { await browser.close(); }
 });
 
-test('page: Events shows the copy saved in this browser while GDELT is turning requests away', { skip: !PAGE && 'set OSINT_URL (e.g. http://localhost:8787) to run' }, async () => {
-  const { chromium } = await import('playwright-core');
-  const browser = await chromium.launch({ channel: 'msedge', args: ['--mute-audio'] });
+test('page: Events shows the copy saved in this browser while GDELT is turning requests away', onPage, async () => {
+  const browser = await launch({ args: ['--mute-audio'] });
   try {
     const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
     const ok = r => r.fulfill({ status: 200, headers: { 'access-control-allow-origin': '*', 'content-type': 'application/json' }, body: /timelinevol/i.test(r.request().url())

@@ -9,11 +9,13 @@
 //    reasons recorded in the notes of that part (traders commits twice; briefing and briefings would lose stories that
 //    roll off the feeds while held; daily-synopsis never builds a day late; sanctions and rsp have no reader outside
 //    their own test step).
+//  - (C) Since 29 November 2026: every workflow step that runs a timed test sets the deploy's CPU allowance, and every
+//    test file in tests/ is on package.json's list, which the deploy and those nine refreshes run.
 // No test here pins what a live source says: the first two compare files that the same job writes with each other, the
-// rest read the workflows.
+// rest read the workflows, the names and text of the test files, and package.json.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseYaml } from './tools/yaml.mjs';
@@ -94,4 +96,34 @@ test('(B) the guarded step runs what the deploy runs, with the deploy’s CPU al
   const list = JSON.parse(read('package.json')).scripts.test.match(/tests\/\S+\.test\.mjs/g);
   assert.ok(list.length > 50, `${list.length} files in package.json's list`);
   assert.match(read('tests/tools/run.mjs'), /scripts\.test\.match\(/);
+});
+
+// Three test files time a piece of work against a limit they read from PRP_CPU_LIMIT_MS (40 ms where it is unset, which
+// suits a desk machine, not a GitHub runner). Until 29 November 2026 standins-refresh.yml's own step ran
+// tests/omni-data.test.mjs without it, where the deploy and progress-refresh.yml's like step allow 80 ms.
+test('(C) every workflow step that runs a timed test gives it the deploy’s CPU allowance', () => {
+  const timed = readdirSync(join(ROOT, 'tests')).filter(f => f.endsWith('.test.mjs') && /process\.env\.PRP_CPU_LIMIT_MS/.test(read(`tests/${f}`)));
+  assert.ok(timed.includes('omni-data.test.mjs') && timed.includes('integration-hub.test.mjs'), `the timed tests: ${timed.join(', ')}`);
+  const stepsOf = f => Object.values(workflow(f).jobs).flatMap(j => j.steps || []);
+  const allowance = stepsOf('pages-deploy.yml').find(s => runs(s).trim() === 'npm test').env.PRP_CPU_LIMIT_MS;
+  let seen = 0;
+  for (const f of readdirSync(join(ROOT, '.github/workflows')).filter(f => f.endsWith('.yml'))) for (const s of stepsOf(f)) {
+    // The whole list holds the timed tests; otherwise only a step that names one needs the allowance.
+    const whole = runs(s).trim() === 'npm test' || /tests\/tools\/run\.mjs/.test(runs(s));
+    const named = timed.filter(t => runs(s).includes(`tests/${t}`));
+    if (!whole && !named.length) continue;
+    seen++;
+    assert.equal(s.env?.PRP_CPU_LIMIT_MS, allowance, `${f}, "${s.name}": it runs ${whole ? 'the whole list' : named.join(', ')}`);
+  }
+  assert.ok(seen > GUARDED.length, `${seen} steps checked: the deploy, the nine refreshes' unit lists and the steps that name a timed test`);
+});
+
+// The deploy (npm test) and the nine refreshes above (tests/tools/run.mjs) run package.json's "test" list and nothing
+// else, so the refreshes cannot fall behind the deploy; but a test file left off that list would run in neither.
+test('(C) every test file in tests/ is on package.json’s list, once', () => {
+  const list = JSON.parse(read('package.json')).scripts.test.match(/tests\/\S+\.test\.mjs/g);
+  const here = readdirSync(join(ROOT, 'tests')).filter(f => f.endsWith('.test.mjs')).map(f => `tests/${f}`);
+  assert.deepEqual(here.filter(f => !list.includes(f)), [], 'test files that neither the deploy nor a refresh runs');
+  assert.deepEqual(list.filter(f => !here.includes(f)), [], 'listed files that are not in tests/');
+  assert.equal(new Set(list).size, list.length, 'no file is listed twice');
 });

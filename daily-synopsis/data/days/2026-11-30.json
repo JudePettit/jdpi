@@ -1,0 +1,1237 @@
+{
+ "format": "vm-daily-synopsis-day/1",
+ "day": "2026-11-30",
+ "input": "2026-11-30-7737dc6b9855",
+ "generated": "2026-11-30T21:30:19.913Z",
+ "updated": "2026-11-30T21:30:19.913Z",
+ "window": {
+  "from": "2026-11-29T18:58:43.572Z",
+  "to": "2026-11-30T18:58:43.572Z"
+ },
+ "storeGenerated": "2026-11-30T18:58:43.572Z",
+ "authorship": "rules",
+ "model": null,
+ "label": {
+  "text": "This digest was assembled by rules, with no AI model: Vitruvian Manager’s code picked the stories and grouped the outlets’ own headlines beneath them, and no person checked it. The linked reports are the sources.",
+  "five": "The 5 Sided Analysis under each story lays out the outlets’ own headlines by side, far left to far right, by rules alone.",
+  "notProof": "A side with no headline here was not found among Vitruvian Manager’s outlets, which is not proof that the side did not report it.",
+  "meta": "Assembled by rules, with no AI model; no person checked it"
+ },
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "written": {
+  "status": "missing",
+  "note": "The written digest is not available for this day.",
+  "attempts": []
+ },
+ "lead": null,
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 9,
+   "lead": "s1-4",
+   "headlines": [
+    {
+     "id": "s1-1",
+     "side": "left",
+     "outlet": "HuffPost",
+     "outletId": "huffpost",
+     "caution": false,
+     "access": "free",
+     "headline": "Ex-Philippines President Duterte Pleads Not Guilty To Crimes Against Humanity At ICC",
+     "url": "https://www.huffpost.com/entry/duterte-pleads-not-guilty-icc-trial_n_6b0d5191e4b0944088255e8b",
+     "published": "2026-11-30T10:41:05.000Z"
+    },
+    {
+     "id": "s1-2",
+     "side": "left",
+     "outlet": "Democracy Now!",
+     "outletId": "democracynow",
+     "caution": false,
+     "access": "free",
+     "headline": "Rodrigo Duterte's Trial Begins in The Hague; Ex-Philippines Leader Accused of Crimes Against Humanity",
+     "url": "http://www.democracynow.org/2026/11/30/rodrigo_duterte_trial_icc",
+     "published": "2026-11-30T13:40:49.000Z"
+    },
+    {
+     "id": "s1-3",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "What to Know About Rodrigo Duterte’s Trial at the I.C.C.",
+     "url": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html",
+     "published": "2026-11-29T20:30:06.000Z"
+    },
+    {
+     "id": "s1-4",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "ICC trial of former Philippine President Rodrigo Duterte begins",
+     "url": "https://www.upi.com/Top_News/World-News/2026/11/30/netherlands-ICC-trial-Rodrigo-Duterte/6781796026280/",
+     "published": "2026-11-30T14:55:27.000Z"
+    },
+    {
+     "id": "s1-5",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Ex-Philippines leader Duterte pleads not guilty at start of ICC trial",
+     "url": "https://www.france24.com/en/video/20261130-ex-philippines-leader-duterte-pleads-not-guilty-at-start-of-icc-trial",
+     "published": "2026-11-30T14:05:25.000Z"
+    },
+    {
+     "id": "s1-6",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Former Philippines leader Duterte pleads not guilty as landmark crimes against humanity trial opens at ICC",
+     "url": "https://www.euronews.com/2026/11/30/former-philippines-leader-rodrigo-duterte-goes-on-trial-at-the-icc-for-crimes-against-huma",
+     "published": "2026-11-30T09:09:37.000Z"
+    },
+    {
+     "id": "s1-7",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Former Philippine President Duterte pleads not guilty at his ICC trial over killings during his war on drugs",
+     "url": "https://www.dw.com/en/former-philippine-president-duterte-pleads-not-guilty-at-his-icc-trial-over-killings-during-his-war-on-drugs/a-80094935?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-11-30T08:47:00.000Z"
+    },
+    {
+     "id": "s1-8",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+     "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no",
+     "published": "2026-11-30T02:00:50.000Z"
+    },
+    {
+     "id": "s1-9",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Duterte on ICC trial over Philippines drug war killings",
+     "url": "https://www.euronews.com/2026/11/29/duterte-on-icc-trial-over-philippines-drug-war-killings",
+     "published": "2026-11-29T19:40:26.000Z"
+    },
+    {
+     "id": "s1-10",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Ex-Philippines president pleads not guilty to crimes against humanity",
+     "url": "https://news.sky.com/story/former-philippines-president-pleads-not-guilty-to-crimes-against-humanity-13618300",
+     "published": "2026-11-30T10:02:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 3,
+      "headlines": [
+       "s1-1",
+       "s1-2",
+       "s1-3"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 6,
+      "headlines": [
+       "s1-4",
+       "s1-5",
+       "s1-6",
+       "s1-7",
+       "s1-8",
+       "s1-9",
+       "s1-10"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 7,
+   "lead": "s2-3",
+   "headlines": [
+    {
+     "id": "s2-1",
+     "side": "far_left",
+     "outlet": "Morning Star",
+     "outletId": "morningstar",
+     "caution": false,
+     "access": "metered",
+     "headline": "Sanchez resigns as Spanish socialist leader after right-wing parties win general election",
+     "url": "https://morningstaronline.co.uk/article/sanchez-resigns-spanish-socialist-leader-after-right-wing-parties-win-general-election",
+     "published": "2026-11-30T14:44:13.000Z"
+    },
+    {
+     "id": "s2-2",
+     "side": "left",
+     "outlet": "HuffPost",
+     "outletId": "huffpost",
+     "caution": false,
+     "access": "free",
+     "headline": "Spanish Prime Minister Sánchez Resigns As Leader Of The Socialist Party After Election Loss",
+     "url": "https://www.huffpost.com/entry/spain-sanchez-end-of-an-era_n_6b0d6e6ce4b09440882571b6",
+     "published": "2026-11-30T12:47:15.000Z"
+    },
+    {
+     "id": "s2-3",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Spain's Sanchez resigns as Socialist Party leader after election loss",
+     "url": "https://www.france24.com/en/video/20261130-spain-s-sanchez-resigns-as-socialist-party-leader-after-election-loss",
+     "published": "2026-11-30T14:53:54.000Z"
+    },
+    {
+     "id": "s2-4",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Spain's Pedro Sánchez quits as Socialist leader after bruising election loss, party says",
+     "url": "https://www.euronews.com/2026/11/30/spains-pedro-sanchez-quits-as-socialist-leader-after-brusing-election-loss-party-says",
+     "published": "2026-11-30T10:59:25.000Z"
+    },
+    {
+     "id": "s2-5",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+     "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo",
+     "published": "2026-11-30T15:46:43.000Z"
+    },
+    {
+     "id": "s2-6",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump cheers Pedro Sánchez’s loss in Spain national election",
+     "url": "https://thehill.com/policy/international/6247975-donald-trump-pedro-sanchez-spanish-prime-minister-election-loss/",
+     "published": "2026-11-30T12:50:29.000Z"
+    },
+    {
+     "id": "s2-7",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "People's Party win Spanish election with Right-wing coalition set to seize power from Socialists",
+     "url": "https://www.dailymail.com/news/article-16331151/polls-close-Spain-general-election-biggest-turnout-decades-far-Right-Franco.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-11-29T23:04:08.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 1,
+      "headlines": [
+       "s2-1"
+      ]
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s2-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 4,
+      "headlines": [
+       "s2-3",
+       "s2-4",
+       "s2-5",
+       "s2-6"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s2-7"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 7,
+   "lead": "s3-1",
+   "headlines": [
+    {
+     "id": "s3-1",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Israeli cabinet backs international force’s initial Gaza deployment",
+     "url": "https://thehill.com/homenews/6247491-israeli-cabinet-backs-international-forces-initial-gaza-deployment/",
+     "published": "2026-11-30T00:17:02.000Z"
+    },
+    {
+     "id": "s3-2",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Israeli Cabinet approves initial deployment of peacekeepers into Gaza",
+     "url": "https://www.upi.com/Top_News/World-News/2026/11/30/Cabinet-okays-initial-deployment-peacekeepers-into-Gaza/8431795999690/",
+     "published": "2026-11-30T11:43:36.000Z"
+    },
+    {
+     "id": "s3-3",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Under pressure from U.S., Israel approves Gaza peace force deployment",
+     "url": "https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force",
+     "published": "2026-11-29T22:32:09.000Z"
+    },
+    {
+     "id": "s3-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
+     "url": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
+     "published": "2026-11-29T21:15:54.000Z"
+    },
+    {
+     "id": "s3-5",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Israeli Cabinet approves deployment of multinational peacekeeping force in Gaza",
+     "url": "https://www.washingtonexaminer.com/news/world/4817605/israel-international-stabilization-force-approve-gaza-deployment/",
+     "published": "2026-11-30T18:34:26.000Z"
+    },
+    {
+     "id": "s3-6",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Israel Approves Initial Deployment Gaza 'Stabilization Force' After White House Pressure",
+     "url": "https://www.zerohedge.com/geopolitical/israel-approves-initial-deployment-gaza-stabilization-force-after-white-house-pressure",
+     "published": "2026-11-30T16:15:00.000Z"
+    },
+    {
+     "id": "s3-7",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Israel Approves International Force to Disarm Hamas in Gaza — ‘Turning Point’ for Trump’s Peace Plan",
+     "url": "https://www.breitbart.com/politics/2026/11/29/israel-approves-international-force-disarm-hamas-gaza-trump-peace-plan/",
+     "published": "2026-11-30T01:31:05.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 4,
+      "headlines": [
+       "s3-1",
+       "s3-2",
+       "s3-3",
+       "s3-4"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s3-5"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 2,
+      "headlines": [
+       "s3-6",
+       "s3-7"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 6,
+   "lead": "s4-1",
+   "headlines": [
+    {
+     "id": "s4-1",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Musk's SpaceX denies report Iran used Starlink against US forces",
+     "url": "https://www.dw.com/en/musk-s-spacex-denies-report-iran-used-starlink-against-us-forces/a-80093027?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-11-29T20:33:00.000Z"
+    },
+    {
+     "id": "s4-2",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+     "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+     "published": "2026-11-29T23:43:42.000Z"
+    },
+    {
+     "id": "s4-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "SpaceX denies report Iran used Starlink to attack U.S. forces",
+     "url": "https://www.upi.com/Top_News/US/2026/11/30/SpaceX-denies-Washington-Post-Starlink-Iran-attack/7651796015974/",
+     "published": "2026-11-30T07:06:02.000Z"
+    },
+    {
+     "id": "s4-4",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "SpaceX labels report of Iran using Starlink to attack US ‘patently false’",
+     "url": "https://thehill.com/policy/technology/6247269-spacex-labels-report-of-iran-using-starlink-to-attack-us-patently-false/",
+     "published": "2026-11-29T20:28:46.000Z"
+    },
+    {
+     "id": "s4-5",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump downplays report Iran used Starlink to attack US troops",
+     "url": "https://thehill.com/opinion/lindseys-lens/6249214-musk-influence-national-security/",
+     "published": "2026-11-30T18:45:25.000Z"
+    },
+    {
+     "id": "s4-6",
+     "side": "right",
+     "outlet": "The American Conservative",
+     "outletId": "amconmag",
+     "caution": false,
+     "access": "free",
+     "headline": "Iran War Day 275: Starlink Denies Iranian Use for Strikes",
+     "url": "https://www.theamericanconservative.com/iran-war-day-275-starlink-denies-iranian-use-for-strikes/",
+     "published": "2026-11-29T20:49:28.000Z"
+    },
+    {
+     "id": "s4-7",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "SpaceX adamantly rejects reporting that Iran used Starlink to carry out military operations as Trump says 'it’s possible'",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNUtDaWtuTl9DcUNKOHpQUS05YUVmWFhBWmo4ZkYxbzB2SlJSLUEwSzZUN3ZEZHJRSmNLMmhBbi1zOXJ4MVYwTWlBdW12enB6N3V5dmpZUXFLMHNjT29HeF9CLXVsRUc4bW5oZVBDZUxlNEJnZzlicERxdDN4VHBZaVRWYTNBODVHVXdSZkxsTFF2U2tfVE5uSThjRmNIWC1oRm5ieTdnNDVDUzMxREU4RHo4emlkT20zb255NXZPUUFvV25jZThRNTNvR09VTHE2Y0JqMzhzTXVWZnlwSEVOLWtSZw?oc=5",
+     "published": "2026-11-30T00:01:06.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 4,
+      "headlines": [
+       "s4-1",
+       "s4-2",
+       "s4-3",
+       "s4-4",
+       "s4-5"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s4-6"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s4-7"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 6,
+   "lead": "s5-2",
+   "headlines": [
+    {
+     "id": "s5-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "North Korean Leader Kim Jong Un to Visit China",
+     "url": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html",
+     "published": "2026-11-30T06:50:48.000Z"
+    },
+    {
+     "id": "s5-2",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Kim Jong Un expected to leave Monday for China state visit",
+     "url": "https://www.upi.com/Top_News/World-News/2026/11/30/Kim-Jong-Un-China-visit-Xi-Jinping/1971796020015/",
+     "published": "2026-11-30T06:40:36.000Z"
+    },
+    {
+     "id": "s5-3",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Kim Jong Un to visit China, says state media",
+     "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
+     "published": "2026-11-30T09:53:36.000Z"
+    },
+    {
+     "id": "s5-4",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Will Kim Jong Un's visit to China set up Trump meeting?",
+     "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o",
+     "published": "2026-11-30T09:12:54.000Z"
+    },
+    {
+     "id": "s5-5",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
+     "url": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
+     "published": "2026-11-30T05:28:42.000Z"
+    },
+    {
+     "id": "s5-6",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties",
+     "url": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-11-30T09:54:00.000Z"
+    },
+    {
+     "id": "s5-7",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Kim Jong Un makes rare diplomatic move with top US rival weeks before major summit in Trump's backyard",
+     "url": "https://www.foxnews.com/politics/kim-jong-un-makes-rare-diplomatic-move-top-us-rival-weeks-before-major-summit-trumps-backyard",
+     "published": "2026-11-30T16:29:29.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s5-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 4,
+      "headlines": [
+       "s5-2",
+       "s5-3",
+       "s5-4",
+       "s5-5",
+       "s5-6"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s5-7"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s6",
+   "rank": 6,
+   "outlets": 4,
+   "lead": "s6-4",
+   "headlines": [
+    {
+     "id": "s6-1",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "US military aircraft destroys IRGC sea drone attempting to lay mines in Strait of Hormuz",
+     "url": "https://thehill.com/policy/defense/6249082-us-military-drone-mines-strait-of-hormuz-iran-war/",
+     "published": "2026-11-30T17:49:45.000Z"
+    },
+    {
+     "id": "s6-2",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+     "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+     "published": "2026-11-30T10:58:32.000Z"
+    },
+    {
+     "id": "s6-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Iran reports third oil tank hit mine on Strait of Hormuz",
+     "url": "https://www.upi.com/Top_News/World-News/2026/11/30/iran-strait-of-hormuz-third-oil-tanker-hits-naval-mine/9831796054262/",
+     "published": "2026-11-30T16:16:20.000Z"
+    },
+    {
+     "id": "s6-4",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "U.S. Destroys IRGC Sea Drone Attempting to Lay Mines in Strait of Hormuz",
+     "url": "https://www.breitbart.com/politics/2026/11/29/u-s-destroys-irgc-sea-drone-attempting-mines-strait-hormuz/",
+     "published": "2026-11-30T04:10:29.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 3,
+      "headlines": [
+       "s6-1",
+       "s6-2",
+       "s6-3"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s6-4"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s7",
+   "rank": 7,
+   "outlets": 4,
+   "lead": "s7-2",
+   "headlines": [
+    {
+     "id": "s7-1",
+     "side": "left",
+     "outlet": "HuffPost",
+     "outletId": "huffpost",
+     "caution": false,
+     "access": "free",
+     "headline": "Conservative And Far-Right Parties Win Spain's National Election, Defeating Sánchez",
+     "url": "https://www.huffpost.com/entry/spain-election-far-right-victory_n_6b0ca932e4b09440882521b0",
+     "published": "2026-11-29T22:41:46.000Z"
+    },
+    {
+     "id": "s7-2",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Spain's Popular Party wins election, secures majority with far-right Vox",
+     "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox",
+     "published": "2026-11-29T22:30:29.000Z"
+    },
+    {
+     "id": "s7-3",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Spain's conservatives and far-right win general election",
+     "url": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-11-29T23:16:00.000Z"
+    },
+    {
+     "id": "s7-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "The PP and the far-right Vox appear likely to secure a parliamentary majority",
+     "url": "https://www.france24.com/en/the-pp-and-the-far-right-vox-appear-likely-to-secure-a-parliamentary-majority",
+     "published": "2026-11-29T20:27:56.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s7-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 3,
+      "headlines": [
+       "s7-2",
+       "s7-3",
+       "s7-4"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s8",
+   "rank": 8,
+   "outlets": 3,
+   "lead": "s8-1",
+   "headlines": [
+    {
+     "id": "s8-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "The Latest: White House downplays Jensen Huang security risk as he heads to Capitol Hill",
+     "url": "https://www.independent.co.uk/news/world/americas/donald-trump-nvidia-white-house-patty-murray-democrats-b3094054.html",
+     "published": "2026-11-30T16:08:55.000Z"
+    },
+    {
+     "id": "s8-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "White House downplays security risk of Jensen Huang's affair as the Nvidia CEO heads to Capitol Hill",
+     "url": "https://www.independent.co.uk/news/world/americas/nvidia-donald-trump-kevin-hassett-ceo-cnn-b3093575.html",
+     "published": "2026-11-29T20:58:18.000Z"
+    },
+    {
+     "id": "s8-3",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Jensen Huang got his CEO job back. Now he has to survive Capitol Hill.",
+     "url": "https://www.axios.com/2026/11/30/inside-this-weeks-jensen-palooza-on-the-hill",
+     "published": "2026-11-30T10:15:04.000Z"
+    },
+    {
+     "id": "s8-4",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Futures Rise As AI Rebound Shrugs Off Huang's Capitol Hill Grilling, Kospi Soars 6%",
+     "url": "https://www.zerohedge.com/markets/futures-rise-ai-rebound-shrugs-huangs-capitol-hill-grilling-kospi-soars-6",
+     "published": "2026-11-30T13:19:39.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s8-1",
+       "s8-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s8-3"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s8-4"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s9",
+   "rank": 9,
+   "outlets": 3,
+   "lead": "s9-3",
+   "headlines": [
+    {
+     "id": "s9-1",
+     "side": "far_left",
+     "outlet": "Truthout",
+     "outletId": "truthout",
+     "caution": false,
+     "access": "free",
+     "headline": "Somali Uber Driver Dies After Minnesota Attack That Came as Trump Fomented Hate",
+     "url": "https://truthout.org/articles/somali-uber-driver-dies-after-minnesota-attack-that-came-as-trump-fomented-hate/",
+     "published": "2026-11-30T18:16:28.000Z"
+    },
+    {
+     "id": "s9-2",
+     "side": "far_left",
+     "outlet": "World Socialist Web Site",
+     "outletId": "wsws",
+     "caution": false,
+     "access": "free",
+     "headline": "Mohamed Yusuf, Somali American Uber driver attacked by passenger, dies as Trump steps up anti-Somali incitement",
+     "url": "https://www.wsws.org/en/articles/2026/11/30/armx-n30.html",
+     "published": "2026-11-30T02:40:54.000Z"
+    },
+    {
+     "id": "s9-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Somali American Uber driver dies 2 weeks after attack in Minnesota",
+     "url": "https://www.upi.com/Top_News/US/2026/11/30/minnesota-uber-driver-killing/5641795990478/",
+     "published": "2026-11-30T18:28:43.000Z"
+    },
+    {
+     "id": "s9-4",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Somalia American Uber driver dies 2 weeks after attack in Minnesota",
+     "url": "https://www.upi.com/Top_News/US/2026/11/29/minnesota-uber-driver-killing/5641795990478/",
+     "published": "2026-11-29T22:39:20.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 2,
+      "headlines": [
+       "s9-1",
+       "s9-2"
+      ]
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s9-3",
+       "s9-4"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s10",
+   "rank": 10,
+   "outlets": 3,
+   "lead": "s10-2",
+   "headlines": [
+    {
+     "id": "s10-1",
+     "side": "right",
+     "outlet": "New York Post",
+     "outletId": "nypost",
+     "caution": true,
+     "access": "free",
+     "headline": "How to sign up for, claim Trump accounts for kids",
+     "url": "https://nypost.com/2026/11/30/business/how-to-sign-up-for-claim-trump-accounts-for-kids/",
+     "published": "2026-11-30T18:33:30.000Z"
+    },
+    {
+     "id": "s10-2",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "Democrat Governor Opens Trump Accounts for His Own Kids and Tells Every Parent to Do the Same",
+     "url": "https://www.thegatewaypundit.com/2026/11/democrat-governor-opens-trump-accounts-his-own-kids/",
+     "published": "2026-11-29T19:20:01.000Z"
+    },
+    {
+     "id": "s10-3",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Democrat Governor Signs His Kids Up For Trump Accounts, Tells Fellow Dems: \"It Just Makes 100% Sense\"",
+     "url": "https://www.zerohedge.com/political/democrat-governor-signs-his-kids-trump-accounts-tells-fellow-dems-it-just-makes-100-sense",
+     "published": "2026-11-29T23:25:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s10-1"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 2,
+      "headlines": [
+       "s10-2",
+       "s10-3"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  }
+ ]
+}

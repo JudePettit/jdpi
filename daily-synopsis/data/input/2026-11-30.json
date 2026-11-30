@@ -1,0 +1,886 @@
+{
+ "format": "vm-daily-synopsis-input/1",
+ "day": "2026-11-30",
+ "id": "2026-11-30-7737dc6b9855",
+ "generated": "2026-11-30T21:30:19.913Z",
+ "window": {
+  "from": "2026-11-29T18:58:43.572Z",
+  "to": "2026-11-30T18:58:43.572Z"
+ },
+ "storeGenerated": "2026-11-30T18:58:43.572Z",
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 9,
+   "sides": {
+    "far_left": 0,
+    "left": 3,
+    "centre": 6,
+    "right": 0,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s1-4",
+   "items": [
+    {
+     "id": "s1-1",
+     "side": "left",
+     "outlet": "HuffPost",
+     "outletId": "huffpost",
+     "caution": false,
+     "access": "free",
+     "headline": "Ex-Philippines President Duterte Pleads Not Guilty To Crimes Against Humanity At ICC",
+     "url": "https://www.huffpost.com/entry/duterte-pleads-not-guilty-icc-trial_n_6b0d5191e4b0944088255e8b",
+     "published": "2026-11-30T10:41:05.000Z",
+     "summary": "The case will be a high-profile test of whether the court can successfully prosecute political leaders for alleged crimes they commit in office."
+    },
+    {
+     "id": "s1-2",
+     "side": "left",
+     "outlet": "Democracy Now!",
+     "outletId": "democracynow",
+     "caution": false,
+     "access": "free",
+     "headline": "Rodrigo Duterte's Trial Begins in The Hague; Ex-Philippines Leader Accused of Crimes Against Humanity",
+     "url": "http://www.democracynow.org/2026/11/30/rodrigo_duterte_trial_icc",
+     "published": "2026-11-30T13:40:49.000Z",
+     "summary": "The landmark International Criminal Court trial of former Philippine President Rodrigo Duterte started Monday in The Hague. Duterte faces three counts of crimes against humanity tied to killings committed between 2011 and 2019, when human r"
+    },
+    {
+     "id": "s1-3",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "What to Know About Rodrigo Duterte’s Trial at the I.C.C.",
+     "url": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html",
+     "published": "2026-11-29T20:30:06.000Z",
+     "summary": "Rodrigo Duterte faces charges of crimes against humanity at an international court for his brutal crackdown on drugs in the Philippines. But he remains popular at home."
+    },
+    {
+     "id": "s1-4",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "ICC trial of former Philippine President Rodrigo Duterte begins",
+     "url": "https://www.upi.com/Top_News/World-News/2026/11/30/netherlands-ICC-trial-Rodrigo-Duterte/6781796026280/",
+     "published": "2026-11-30T14:55:27.000Z",
+     "summary": "Former Philippine President Rodrigo Duterte pleaded not guilty on begin Monday as his trial before the International Criminal Court began."
+    },
+    {
+     "id": "s1-5",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Ex-Philippines leader Duterte pleads not guilty at start of ICC trial",
+     "url": "https://www.france24.com/en/video/20261130-ex-philippines-leader-duterte-pleads-not-guilty-at-start-of-icc-trial",
+     "published": "2026-11-30T14:05:25.000Z",
+     "summary": "Former Philippines president Rodrigo Duterte pleaded not guilty to all charges of crimes against humanity as his landmark International Criminal Court trial opened Monday over murders allegedly committed during his \"war on drugs\". France 24"
+    },
+    {
+     "id": "s1-6",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Former Philippines leader Duterte pleads not guilty as landmark crimes against humanity trial opens at ICC",
+     "url": "https://www.euronews.com/2026/11/30/former-philippines-leader-rodrigo-duterte-goes-on-trial-at-the-icc-for-crimes-against-huma",
+     "published": "2026-11-30T09:09:37.000Z",
+     "summary": "In Manila, relatives of those killed in his \"war on drugs\" booed as his face appeared on a big screen."
+    },
+    {
+     "id": "s1-7",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Former Philippine President Duterte pleads not guilty at his ICC trial over killings during his war on drugs",
+     "url": "https://www.dw.com/en/former-philippine-president-duterte-pleads-not-guilty-at-his-icc-trial-over-killings-during-his-war-on-drugs/a-80094935?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-11-30T08:47:00.000Z",
+     "summary": "Victims' families sought justice over a crackdown that killed thousands in the Philippines. While prosecutors accuse Rodrigo Duterte of crimes against humanity, his lawyers dispute the case and his fitness for trial."
+    },
+    {
+     "id": "s1-8",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+     "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no",
+     "published": "2026-11-30T02:00:50.000Z",
+     "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court."
+    },
+    {
+     "id": "s1-9",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Duterte on ICC trial over Philippines drug war killings",
+     "url": "https://www.euronews.com/2026/11/29/duterte-on-icc-trial-over-philippines-drug-war-killings",
+     "published": "2026-11-29T19:40:26.000Z",
+     "summary": "Rodrigo Duterte goes on trial at the International Criminal Court on Monday, accused of overseeing a campaign of extrajudicial executions in his anti-drug crackdown, which prosecutors say amount to crimes against humanity."
+    },
+    {
+     "id": "s1-10",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Ex-Philippines president pleads not guilty to crimes against humanity",
+     "url": "https://news.sky.com/story/former-philippines-president-pleads-not-guilty-to-crimes-against-humanity-13618300",
+     "published": "2026-11-30T10:02:00.000Z",
+     "summary": "Former Philippines President Rodrigo Duterte is facing a trial at the International Criminal Court (ICC) over his deadly anti-drug crackdowns during his time as leader."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 7,
+   "sides": {
+    "far_left": 1,
+    "left": 1,
+    "centre": 4,
+    "right": 1,
+    "far_right": 0
+   },
+   "written5": true,
+   "lead": "s2-3",
+   "items": [
+    {
+     "id": "s2-1",
+     "side": "far_left",
+     "outlet": "Morning Star",
+     "outletId": "morningstar",
+     "caution": false,
+     "access": "metered",
+     "headline": "Sanchez resigns as Spanish socialist leader after right-wing parties win general election",
+     "url": "https://morningstaronline.co.uk/article/sanchez-resigns-spanish-socialist-leader-after-right-wing-parties-win-general-election",
+     "published": "2026-11-30T14:44:13.000Z",
+     "summary": "PEDRO SANCHEZ resigned as the leader of the Spanish Socialist Workers’ Party (PSOE) today following its defeat by right-wing rivals in Sunday’s general election. The right-wing parties secured a combined 184 seats in the lower house of parl"
+    },
+    {
+     "id": "s2-2",
+     "side": "left",
+     "outlet": "HuffPost",
+     "outletId": "huffpost",
+     "caution": false,
+     "access": "free",
+     "headline": "Spanish Prime Minister Sánchez Resigns As Leader Of The Socialist Party After Election Loss",
+     "url": "https://www.huffpost.com/entry/spain-sanchez-end-of-an-era_n_6b0d6e6ce4b09440882571b6",
+     "published": "2026-11-30T12:47:15.000Z",
+     "summary": "His exit leaves Spain’s second largest party in Parliament without a leader and Europe without its loudest voice on the left."
+    },
+    {
+     "id": "s2-3",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Spain's Sanchez resigns as Socialist Party leader after election loss",
+     "url": "https://www.france24.com/en/video/20261130-spain-s-sanchez-resigns-as-socialist-party-leader-after-election-loss",
+     "published": "2026-11-30T14:53:54.000Z",
+     "summary": "Spain's caretaker Prime Minister Pedro Sanchez stepped down on Monday as secretary-general of his Socialist Party and as a lawmaker after losing parliamentary elections the day before, he said in a televised address. \"Today, I am takin"
+    },
+    {
+     "id": "s2-4",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Spain's Pedro Sánchez quits as Socialist leader after bruising election loss, party says",
+     "url": "https://www.euronews.com/2026/11/30/spains-pedro-sanchez-quits-as-socialist-leader-after-brusing-election-loss-party-says",
+     "published": "2026-11-30T10:59:25.000Z",
+     "summary": "Sánchez, one of Europe's few leftist leaders, is a darling of international progressives, but his polarising status and anger over the cost of living imperilled his tenure."
+    },
+    {
+     "id": "s2-5",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+     "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo",
+     "published": "2026-11-30T15:46:43.000Z",
+     "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox."
+    },
+    {
+     "id": "s2-6",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump cheers Pedro Sánchez’s loss in Spain national election",
+     "url": "https://thehill.com/policy/international/6247975-donald-trump-pedro-sanchez-spanish-prime-minister-election-loss/",
+     "published": "2026-11-30T12:50:29.000Z",
+     "summary": "Donald Trump praised the victory of Spain's right-wing parties in their recent elections, which resulted in the resignation of Socialist Prime Minister Pedro Sánchez."
+    },
+    {
+     "id": "s2-7",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "People's Party win Spanish election with Right-wing coalition set to seize power from Socialists",
+     "url": "https://www.dailymail.com/news/article-16331151/polls-close-Spain-general-election-biggest-turnout-decades-far-Right-Franco.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-11-29T23:04:08.000Z",
+     "summary": "Alberto Nunez Feijoo's conservative People's Party (PP) will be the largest party in Congress, but will need to the support of the anti-immigration Vox party to form a government."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 7,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 4,
+    "right": 1,
+    "far_right": 2
+   },
+   "written5": false,
+   "lead": "s3-1",
+   "items": [
+    {
+     "id": "s3-1",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Israeli cabinet backs international force’s initial Gaza deployment",
+     "url": "https://thehill.com/homenews/6247491-israeli-cabinet-backs-international-forces-initial-gaza-deployment/",
+     "published": "2026-11-30T00:17:02.000Z",
+     "summary": "In a statement on Sunday, the Israeli cabinet said that the aim is “to disarm Hamas.”"
+    },
+    {
+     "id": "s3-2",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Israeli Cabinet approves initial deployment of peacekeepers into Gaza",
+     "url": "https://www.upi.com/Top_News/World-News/2026/11/30/Cabinet-okays-initial-deployment-peacekeepers-into-Gaza/8431795999690/",
+     "published": "2026-11-30T11:43:36.000Z",
+     "summary": "Israel's Security Cabinet on Sunday approved a long-awaited initial deployment of peacekeepers into Gaza as part of U.S. Board of Peace plan."
+    },
+    {
+     "id": "s3-3",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Under pressure from U.S., Israel approves Gaza peace force deployment",
+     "url": "https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force",
+     "published": "2026-11-29T22:32:09.000Z",
+     "summary": "The Israeli security cabinet decided Sunday to allow an initial deployment of the International Stabilization Force (ISF) into Gaza, the Israeli prime minister's office said. Why it matters: The decision came after significant pressure from"
+    },
+    {
+     "id": "s3-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
+     "url": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
+     "published": "2026-11-29T21:15:54.000Z",
+     "summary": "Israel’s caretaker government on Sunday announced it had given the go-ahead to a pilot deployment of the International Stabilization Force (ISF) in the Gaza Strip. The multinational force was part of the 2025 ceasefire deal the United State"
+    },
+    {
+     "id": "s3-5",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Israeli Cabinet approves deployment of multinational peacekeeping force in Gaza",
+     "url": "https://www.washingtonexaminer.com/news/world/4817605/israel-international-stabilization-force-approve-gaza-deployment/",
+     "published": "2026-11-30T18:34:26.000Z",
+     "summary": "Israel’s Cabinet approved a “pilot” deployment of the multinational Board of Peace and U.N.-backed International Stabilization Force to Gaza, the first notable progress in the multi-stage peace plan to end the war in the strip. The ISF was"
+    },
+    {
+     "id": "s3-6",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Israel Approves Initial Deployment Gaza 'Stabilization Force' After White House Pressure",
+     "url": "https://www.zerohedge.com/geopolitical/israel-approves-initial-deployment-gaza-stabilization-force-after-white-house-pressure",
+     "published": "2026-11-30T16:15:00.000Z",
+     "summary": "Israel Approves Initial Deployment Gaza 'Stabilization Force' After White House Pressure Israel's security cabinet voted on Sunday to allow the first Gaza deployment of the so-called International Stabilization Force (ISF), said to be the r"
+    },
+    {
+     "id": "s3-7",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Israel Approves International Force to Disarm Hamas in Gaza — ‘Turning Point’ for Trump’s Peace Plan",
+     "url": "https://www.breitbart.com/politics/2026/11/29/israel-approves-international-force-disarm-hamas-gaza-trump-peace-plan/",
+     "published": "2026-11-30T01:31:05.000Z",
+     "summary": "Israel’s security cabinet approved the initial deployment of an international force to Gaza on Sunday to disarm Hamas, a move hailed by a Board of Peace official as a “turning point” for President Donald Trump’s peace plan. The post Israel"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 6,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 4,
+    "right": 1,
+    "far_right": 1
+   },
+   "written5": false,
+   "lead": "s4-1",
+   "items": [
+    {
+     "id": "s4-1",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Musk's SpaceX denies report Iran used Starlink against US forces",
+     "url": "https://www.dw.com/en/musk-s-spacex-denies-report-iran-used-starlink-against-us-forces/a-80093027?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-11-29T20:33:00.000Z",
+     "summary": "The Washington Post had reported that the Iranian military had used Starlink to coordinate attacks on US forces. Elon Musk and his SpaceX deny the reports."
+    },
+    {
+     "id": "s4-2",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+     "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+     "published": "2026-11-29T23:43:42.000Z",
+     "summary": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts."
+    },
+    {
+     "id": "s4-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "SpaceX denies report Iran used Starlink to attack U.S. forces",
+     "url": "https://www.upi.com/Top_News/US/2026/11/30/SpaceX-denies-Washington-Post-Starlink-Iran-attack/7651796015974/",
+     "published": "2026-11-30T07:06:02.000Z",
+     "summary": "SpaceX has denied a recent report that Iranian forces used its satellite Internet service to attack U.S. forces during the early stages of the war."
+    },
+    {
+     "id": "s4-4",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "SpaceX labels report of Iran using Starlink to attack US ‘patently false’",
+     "url": "https://thehill.com/policy/technology/6247269-spacex-labels-report-of-iran-using-starlink-to-attack-us-patently-false/",
+     "published": "2026-11-29T20:28:46.000Z",
+     "summary": "Elon Musk’s SpaceX on Sunday denied a report that Iranian forces allegedly used its Starlink satellite internet service to support military operations against U.S. forces in the Middle East, calling for a retraction of the story. The Washin"
+    },
+    {
+     "id": "s4-5",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump downplays report Iran used Starlink to attack US troops",
+     "url": "https://thehill.com/opinion/lindseys-lens/6249214-musk-influence-national-security/",
+     "published": "2026-11-30T18:45:25.000Z",
+     "summary": "Americans are once again left trying to figure out what's actually happening in a war that this administration has struggled to explain."
+    },
+    {
+     "id": "s4-6",
+     "side": "right",
+     "outlet": "The American Conservative",
+     "outletId": "amconmag",
+     "caution": false,
+     "access": "free",
+     "headline": "Iran War Day 275: Starlink Denies Iranian Use for Strikes",
+     "url": "https://www.theamericanconservative.com/iran-war-day-275-starlink-denies-iranian-use-for-strikes/",
+     "published": "2026-11-29T20:49:28.000Z",
+     "summary": "State of the Union: Pakistan said it would deploy troops to Saudi Arabia to help fight Yemen’s Iran-aligned Houthi rebels. The post Iran War Day 275: Starlink Denies Iranian Use for Strikes appeared first on The American Conservative."
+    },
+    {
+     "id": "s4-7",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "SpaceX adamantly rejects reporting that Iran used Starlink to carry out military operations as Trump says 'it’s possible'",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNUtDaWtuTl9DcUNKOHpQUS05YUVmWFhBWmo4ZkYxbzB2SlJSLUEwSzZUN3ZEZHJRSmNLMmhBbi1zOXJ4MVYwTWlBdW12enB6N3V5dmpZUXFLMHNjT29HeF9CLXVsRUc4bW5oZVBDZUxlNEJnZzlicERxdDN4VHBZaVRWYTNBODVHVXdSZkxsTFF2U2tfVE5uSThjRmNIWC1oRm5ieTdnNDVDUzMxREU4RHo4emlkT20zb255NXZPUUFvV25jZThRNTNvR09VTHE2Y0JqMzhzTXVWZnlwSEVOLWtSZw?oc=5",
+     "published": "2026-11-30T00:01:06.000Z",
+     "summary": "SpaceX adamantly rejects reporting that Iran used Starlink to carry out military operations as Trump says 'it’s possible' One America News Network"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 6,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 4,
+    "right": 1,
+    "far_right": 0
+   },
+   "written5": true,
+   "lead": "s5-2",
+   "items": [
+    {
+     "id": "s5-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "North Korean Leader Kim Jong Un to Visit China",
+     "url": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html",
+     "published": "2026-11-30T06:50:48.000Z",
+     "summary": "The North Korean leader, who has rejected offers to meet with President Trump, has accepted the Chinese leader Xi Jinping’s invitation for a state visit “soon.”"
+    },
+    {
+     "id": "s5-2",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Kim Jong Un expected to leave Monday for China state visit",
+     "url": "https://www.upi.com/Top_News/World-News/2026/11/30/Kim-Jong-Un-China-visit-Xi-Jinping/1971796020015/",
+     "published": "2026-11-30T06:40:36.000Z",
+     "summary": "North Korean leader Kim Jong Un is expected to leave for China on Monday for a state visit at the invitation of Chinese President Xi Jinping, South Korea's intelligence agency told lawmakers."
+    },
+    {
+     "id": "s5-3",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Kim Jong Un to visit China, says state media",
+     "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
+     "published": "2026-11-30T09:53:36.000Z",
+     "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June."
+    },
+    {
+     "id": "s5-4",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Will Kim Jong Un's visit to China set up Trump meeting?",
+     "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o",
+     "published": "2026-11-30T09:12:54.000Z",
+     "summary": "China correspondent Laura Bicker looks at Kim's trip to China, and what it could mean for US-North Korean relations."
+    },
+    {
+     "id": "s5-5",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
+     "url": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
+     "published": "2026-11-30T05:28:42.000Z",
+     "summary": "North Korean leader Kim Jong Un will pay a state visit to China at the invitation of Chinese President Xi Jinping, according to state media reports."
+    },
+    {
+     "id": "s5-6",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties",
+     "url": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-11-30T09:54:00.000Z",
+     "summary": "It is the second time North Korea's Kim Jong Un will have visited China in recent months, but this would mark his first ever state visit."
+    },
+    {
+     "id": "s5-7",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Kim Jong Un makes rare diplomatic move with top US rival weeks before major summit in Trump's backyard",
+     "url": "https://www.foxnews.com/politics/kim-jong-un-makes-rare-diplomatic-move-top-us-rival-weeks-before-major-summit-trumps-backyard",
+     "published": "2026-11-30T16:29:29.000Z",
+     "summary": "Kim Jong Un will visit China at Xi Jinping's invitation days after Donald Trump's trip, with an expert saying the timing aims to boost Beijing's leverage."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rank": 6,
+   "outlets": 4,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 3,
+    "right": 0,
+    "far_right": 1
+   },
+   "written5": false,
+   "lead": "s6-4",
+   "items": [
+    {
+     "id": "s6-1",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "US military aircraft destroys IRGC sea drone attempting to lay mines in Strait of Hormuz",
+     "url": "https://thehill.com/policy/defense/6249082-us-military-drone-mines-strait-of-hormuz-iran-war/",
+     "published": "2026-11-30T17:49:45.000Z",
+     "summary": "A U.S. military aircraft destroyed an Islamic Revolutionary Guard Corps (IRGC) sea drone that attempted to lay sea mines in the Strait of Hormuz, the U.S. Central Command (Centcom), which oversees U.S. forces in the Middle East, announced l"
+    },
+    {
+     "id": "s6-2",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+     "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+     "published": "2026-11-30T10:58:32.000Z",
+     "summary": "Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz, as shipping traffic remained below prewar levels."
+    },
+    {
+     "id": "s6-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Iran reports third oil tank hit mine on Strait of Hormuz",
+     "url": "https://www.upi.com/Top_News/World-News/2026/11/30/iran-strait-of-hormuz-third-oil-tanker-hits-naval-mine/9831796054262/",
+     "published": "2026-11-30T16:16:20.000Z",
+     "summary": "The Iranian Revolutionary Guard Corps said on Monday that it has downed a third oil tanker \"illegally\" passing through the Strait of Hormuz."
+    },
+    {
+     "id": "s6-4",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "U.S. Destroys IRGC Sea Drone Attempting to Lay Mines in Strait of Hormuz",
+     "url": "https://www.breitbart.com/politics/2026/11/29/u-s-destroys-irgc-sea-drone-attempting-mines-strait-hormuz/",
+     "published": "2026-11-30T04:10:29.000Z",
+     "summary": "U.S. forces destroyed an Iranian Islamic Revolutionary Guard Corps sea drone attempting to lay mines in the Strait of Hormuz on Sunday, thwarting Tehran’s latest attempt to disrupt international shipping through the strategic waterway. The"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rank": 7,
+   "outlets": 4,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 3,
+    "right": 0,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s7-2",
+   "items": [
+    {
+     "id": "s7-1",
+     "side": "left",
+     "outlet": "HuffPost",
+     "outletId": "huffpost",
+     "caution": false,
+     "access": "free",
+     "headline": "Conservative And Far-Right Parties Win Spain's National Election, Defeating Sánchez",
+     "url": "https://www.huffpost.com/entry/spain-election-far-right-victory_n_6b0ca932e4b09440882521b0",
+     "published": "2026-11-29T22:41:46.000Z",
+     "summary": "“That’s a good thing,” Donald Trump said about Sanchez’s loss. “He did a terrible job. He deserves to lose.”"
+    },
+    {
+     "id": "s7-2",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Spain's Popular Party wins election, secures majority with far-right Vox",
+     "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox",
+     "published": "2026-11-29T22:30:29.000Z",
+     "summary": "Vox's growth offsets the slight decline of the People’s Party and gives Alberto Núñez Feijóo the presidency. The PSOE loses around ten seats and, even with Frente Amplio (10), cannot govern. The nationalist left regroups, while PNV and Junt"
+    },
+    {
+     "id": "s7-3",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Spain's conservatives and far-right win general election",
+     "url": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-11-29T23:16:00.000Z",
+     "summary": "Spain's mainstream conservative People's Party and the far-right Vox have secured a combined majority in the country's general election. The results mark an end to Pedro Sanchez's leftist leadership."
+    },
+    {
+     "id": "s7-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "The PP and the far-right Vox appear likely to secure a parliamentary majority",
+     "url": "https://www.france24.com/en/the-pp-and-the-far-right-vox-appear-likely-to-secure-a-parliamentary-majority",
+     "published": "2026-11-29T20:27:56.000Z",
+     "summary": "Armen Georgian gives us his analysis."
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rank": 8,
+   "outlets": 3,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 1,
+    "right": 0,
+    "far_right": 1
+   },
+   "written5": true,
+   "lead": "s8-1",
+   "items": [
+    {
+     "id": "s8-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "The Latest: White House downplays Jensen Huang security risk as he heads to Capitol Hill",
+     "url": "https://www.independent.co.uk/news/world/americas/donald-trump-nvidia-white-house-patty-murray-democrats-b3094054.html",
+     "published": "2026-11-30T16:08:55.000Z",
+     "summary": "President Donald Trump’s top economic adviser downplayed the risk that alleged security lapses at the chipmaking giant Nvidia have led to the most advanced U.S. computing chips getting into the wrong hands, but stopped short of confirming t"
+    },
+    {
+     "id": "s8-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "White House downplays security risk of Jensen Huang's affair as the Nvidia CEO heads to Capitol Hill",
+     "url": "https://www.independent.co.uk/news/world/americas/nvidia-donald-trump-kevin-hassett-ceo-cnn-b3093575.html",
+     "published": "2026-11-29T20:58:18.000Z",
+     "summary": "President Donald Trump’s top economic adviser is downplaying the risk that potential security lapses at the chipmaking giant Nvidia have led to the most advanced U.S. computing chips getting into the wrong hands"
+    },
+    {
+     "id": "s8-3",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Jensen Huang got his CEO job back. Now he has to survive Capitol Hill.",
+     "url": "https://www.axios.com/2026/11/30/inside-this-weeks-jensen-palooza-on-the-hill",
+     "published": "2026-11-30T10:15:04.000Z",
+     "summary": "Jensen Huang managed to bounce back as Nvidia's CEO, but his problems in Washington are just getting started. Why it matters: The embattled CEO and his company's top lawyer will face congressional scrutiny this week over how the hardware at"
+    },
+    {
+     "id": "s8-4",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Futures Rise As AI Rebound Shrugs Off Huang's Capitol Hill Grilling, Kospi Soars 6%",
+     "url": "https://www.zerohedge.com/markets/futures-rise-ai-rebound-shrugs-huangs-capitol-hill-grilling-kospi-soars-6",
+     "published": "2026-11-30T13:19:39.000Z",
+     "summary": "Futures Rise As AI Rebound Shrugs Off Huang's Capitol Hill Grilling, Kospi Soars 6% US futures are higher as the AI trade's rebound rolls into month-end, with Asian chipmakers ripping on government support (the Kospi soared 6.2% and SK Hyni"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rank": 9,
+   "outlets": 3,
+   "sides": {
+    "far_left": 2,
+    "left": 0,
+    "centre": 1,
+    "right": 0,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s9-3",
+   "items": [
+    {
+     "id": "s9-1",
+     "side": "far_left",
+     "outlet": "Truthout",
+     "outletId": "truthout",
+     "caution": false,
+     "access": "free",
+     "headline": "Somali Uber Driver Dies After Minnesota Attack That Came as Trump Fomented Hate",
+     "url": "https://truthout.org/articles/somali-uber-driver-dies-after-minnesota-attack-that-came-as-trump-fomented-hate/",
+     "published": "2026-11-30T18:16:28.000Z",
+     "summary": "Trump openly incited violence against Somalis in Minnesota just weeks before the attack."
+    },
+    {
+     "id": "s9-2",
+     "side": "far_left",
+     "outlet": "World Socialist Web Site",
+     "outletId": "wsws",
+     "caution": false,
+     "access": "free",
+     "headline": "Mohamed Yusuf, Somali American Uber driver attacked by passenger, dies as Trump steps up anti-Somali incitement",
+     "url": "https://www.wsws.org/en/articles/2026/11/30/armx-n30.html",
+     "published": "2026-11-30T02:40:54.000Z",
+     "summary": "Five weeks earlier, before the father and Uber driver was brutally assaulted, Trump urged Minnesotans to “fight back” against Somali immigrants."
+    },
+    {
+     "id": "s9-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Somali American Uber driver dies 2 weeks after attack in Minnesota",
+     "url": "https://www.upi.com/Top_News/US/2026/11/30/minnesota-uber-driver-killing/5641795990478/",
+     "published": "2026-11-30T18:28:43.000Z",
+     "summary": "A Somali American Uber driver who was allegedly attacked by a passenger two weeks ago in suburban Minneapolis has died, officials said."
+    },
+    {
+     "id": "s9-4",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Somalia American Uber driver dies 2 weeks after attack in Minnesota",
+     "url": "https://www.upi.com/Top_News/US/2026/11/29/minnesota-uber-driver-killing/5641795990478/",
+     "published": "2026-11-29T22:39:20.000Z",
+     "summary": "A Somali American Uber driver who was allegedly attacked by a passenger two weeks ago in suburban Minneapolis has died, officials said."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rank": 10,
+   "outlets": 3,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 0,
+    "right": 1,
+    "far_right": 2
+   },
+   "written5": false,
+   "lead": "s10-2",
+   "items": [
+    {
+     "id": "s10-1",
+     "side": "right",
+     "outlet": "New York Post",
+     "outletId": "nypost",
+     "caution": true,
+     "access": "free",
+     "headline": "How to sign up for, claim Trump accounts for kids",
+     "url": "https://nypost.com/2026/11/30/business/how-to-sign-up-for-claim-trump-accounts-for-kids/",
+     "published": "2026-11-30T18:33:30.000Z",
+     "summary": "Nearly 70 million Trump Accounts have been established nationwide, with total deposits exceeding $9 billion as of last week."
+    },
+    {
+     "id": "s10-2",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "Democrat Governor Opens Trump Accounts for His Own Kids and Tells Every Parent to Do the Same",
+     "url": "https://www.thegatewaypundit.com/2026/11/democrat-governor-opens-trump-accounts-his-own-kids/",
+     "published": "2026-11-29T19:20:01.000Z",
+     "summary": "Colorado’s Democrat Governor Jared Polis publicly announced this weekend that he had set up Trump Accounts for his children and urged every American parent to follow suit, arguing that the savings program makes financial sense for kids no m"
+    },
+    {
+     "id": "s10-3",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Democrat Governor Signs His Kids Up For Trump Accounts, Tells Fellow Dems: \"It Just Makes 100% Sense\"",
+     "url": "https://www.zerohedge.com/political/democrat-governor-signs-his-kids-trump-accounts-tells-fellow-dems-it-just-makes-100-sense",
+     "published": "2026-11-29T23:25:00.000Z",
+     "summary": "Democrat Governor Signs His Kids Up For Trump Accounts, Tells Fellow Dems: \"It Just Makes 100% Sense\" Colorado Gov. Jared Polis has broken ranks with his party on the President's signature savings program: he signed his own children up for"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1740 @@
+{
+ "format": "vm-daily-synopsis-day/1",
+ "day": "2026-12-02",
+ "input": "2026-12-02-1fee1b4ef30c",
+ "generated": "2026-12-02T05:54:38.332Z",
+ "updated": "2026-12-02T05:54:38.332Z",
+ "window": {
+  "from": "2026-12-01T02:03:50.339Z",
+  "to": "2026-12-02T02:03:50.339Z"
+ },
+ "storeGenerated": "2026-12-02T02:03:50.339Z",
+ "authorship": "rules",
+ "model": null,
+ "label": {
+  "text": "This digest was assembled by rules, with no AI model: Vitruvian Manager’s code picked the stories and grouped the outlets’ own headlines beneath them, and no person checked it. The linked reports are the sources.",
+  "five": "The 5 Sided Analysis under each story lays out the outlets’ own headlines by side, far left to far right, by rules alone.",
+  "notProof": "A side with no headline here was not found among Vitruvian Manager’s outlets, which is not proof that the side did not report it.",
+  "meta": "Assembled by rules, with no AI model; no person checked it"
+ },
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "written": {
+  "status": "missing",
+  "note": "The written digest is not available for this day.",
+  "attempts": []
+ },
+ "lead": null,
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 16,
+   "lead": "s1-1",
+   "headlines": [
+    {
+     "id": "s1-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Warren Buffett, billionaire and legendary investor, dies at age 96",
+     "url": "https://www.independent.co.uk/news/world/americas/warren-buffett-dies-berkshire-hathaway-b3095023.html",
+     "published": "2026-12-02T00:55:55.000Z"
+    },
+    {
+     "id": "s1-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Billionaire business titan and philanthropist Warren Buffett dies at 96 after decades of investment prowess",
+     "url": "https://www.independent.co.uk/news/world/americas/warren-buffett-dead-obituary-b2627256.html",
+     "published": "2026-12-02T01:59:09.000Z"
+    },
+    {
+     "id": "s1-3",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "World remembers Warren Buffett after his death at 96",
+     "url": "https://www.independent.co.uk/news/world/americas/warren-buffett-nebraska-world-ceo-berkshire-hathaway-b3095063.html",
+     "published": "2026-12-02T01:00:46.000Z"
+    },
+    {
+     "id": "s1-4",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Warren Buffett’s philanthropy set a new bar for the ultrawealthy in life and in death",
+     "url": "https://www.independent.co.uk/news/world/americas/warren-buffett-bill-gates-gates-foundation-new-york-giving-pledge-b3095054.html",
+     "published": "2026-12-02T00:22:35.000Z"
+    },
+    {
+     "id": "s1-5",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Warren Buffett's children already have decades of experience running their family's foundations",
+     "url": "https://www.independent.co.uk/news/world/americas/warren-buffett-new-york-kingston-nebraska-illinois-b3095037.html",
+     "published": "2026-12-01T23:54:55.000Z"
+    },
+    {
+     "id": "s1-6",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Legendary investor Warren Buffett dies at age 96",
+     "url": "https://www.upi.com/Top_News/US/2026/12/01/investor-warren-buffett-dies-at-96/5431796169266/",
+     "published": "2026-12-02T00:05:16.000Z"
+    },
+    {
+     "id": "s1-7",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Warren Buffett dies at 96",
+     "url": "https://thehill.com/business/6252610-warren-buffett-dies-berkshire-hathaway/",
+     "published": "2026-12-01T23:17:26.000Z"
+    },
+    {
+     "id": "s1-8",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Warren Buffett dies at 96",
+     "url": "https://www.axios.com/2026/12/01/warren-buffett-dies-berkshire-hathaway-obitutary",
+     "published": "2026-12-02T00:06:03.000Z"
+    },
+    {
+     "id": "s1-9",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Legendary US investor and billionaire Warren Buffett dies",
+     "url": "https://news.sky.com/story/legendary-us-investor-and-philanthropist-warren-buffett-dies-aged-96-13619005",
+     "published": "2026-12-01T23:10:00.000Z"
+    },
+    {
+     "id": "s1-10",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Legendary investor Warren Buffett dead at 96",
+     "url": "https://www.dw.com/en/legendary-investor-warren-buffett-dead-at-96/a-80112756?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-01T23:42:00.000Z"
+    },
+    {
+     "id": "s1-11",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Warren Buffett, legendary investor and former Berkshire Hathaway CEO, dies at 96",
+     "url": "https://www.france24.com/en/economy/20261201-warren-buffett-legendary-investor-former-berkshire-hathaway-ceo-dies-96",
+     "published": "2026-12-01T23:21:11.000Z"
+    },
+    {
+     "id": "s1-12",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Warren Buffett: Oracle of Omaha dies",
+     "url": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-02T00:26:00.000Z"
+    },
+    {
+     "id": "s1-13",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+     "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+     "published": "2026-12-02T01:10:27.000Z"
+    },
+    {
+     "id": "s1-14",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Legendary investor Warren Buffett dead at 96",
+     "url": "https://www.washingtonexaminer.com/policy/finance-and-economy/4819613/legendary-investor-warren-buffett-dead/",
+     "published": "2026-12-01T23:27:49.000Z"
+    },
+    {
+     "id": "s1-15",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Billionaire Tycoon Warren Buffet Dead At 96",
+     "url": "https://dailycaller.com/2026/12/01/billionaire-tycoon-warren-buffet-has-died",
+     "published": "2026-12-02T00:44:30.000Z"
+    },
+    {
+     "id": "s1-16",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "BREAKING: Legendary Billionaire Investor Warren Buffett Dead at 96",
+     "url": "https://www.thegatewaypundit.com/2026/12/legendary-billionaire-investor-warren-buffet-dead-96/",
+     "published": "2026-12-01T23:20:11.000Z"
+    },
+    {
+     "id": "s1-17",
+     "side": "far_right",
+     "outlet": "TheBlaze",
+     "outletId": "blaze",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Iconic investor Warren Buffett dies at age 96",
+     "url": "https://www.theblaze.com/news/warren-buffett-death-berkshire-hathaway",
+     "published": "2026-12-02T01:30:00.000Z"
+    },
+    {
+     "id": "s1-18",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Warren Buffett Dead At 96",
+     "url": "https://www.zerohedge.com/economics/warren-buffett-dead-96",
+     "published": "2026-12-01T23:06:30.000Z"
+    },
+    {
+     "id": "s1-19",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Billionaire Investor, Berkshire Hathaway CEO Warren Buffett Dead at 96",
+     "url": "https://www.breitbart.com/politics/2026/12/01/billionaire-investor-berkshire-hathaway-ceo-warren-buffett-dead-96/",
+     "published": "2026-12-02T01:23:26.000Z"
+    },
+    {
+     "id": "s1-20",
+     "side": "far_right",
+     "outlet": "The National Pulse",
+     "outletId": "nationalpulse",
+     "caution": true,
+     "access": "free",
+     "headline": "Warren Buffett, Berkshire Hathaway’s “Oracle of Omaha,” Dies at 96.",
+     "url": "https://thenationalpulse.com/2026/12/01/warren-buffett-dies-at-96/",
+     "published": "2026-12-01T23:47:46.000Z"
+    },
+    {
+     "id": "s1-21",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Billionaire investor Warren Buffet dies at 96",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcC1sLXhxVTFkWW1uQUNGejY5OENoX1RQRENjZHFYZ2V5cVNTV3UxOC0xcThXcVlxNnR1cWVncXRUNFdxUi1qc0kwNzFJMnVLX25VSU5XSTAwWFFvaXJlb3BsVGRya3phR2JvSUJMX0dXU3d5czM5OVBQR1hDbGxUQ1pB?oc=5",
+     "published": "2026-12-01T23:37:55.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s1-1",
+       "s1-2",
+       "s1-3",
+       "s1-4",
+       "s1-5"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 7,
+      "headlines": [
+       "s1-6",
+       "s1-7",
+       "s1-8",
+       "s1-9",
+       "s1-10",
+       "s1-11",
+       "s1-12",
+       "s1-13"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 2,
+      "headlines": [
+       "s1-14",
+       "s1-15"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 6,
+      "headlines": [
+       "s1-16",
+       "s1-17",
+       "s1-18",
+       "s1-19",
+       "s1-20",
+       "s1-21"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 11,
+   "lead": "s2-13",
+   "headlines": [
+    {
+     "id": "s2-1",
+     "side": "far_left",
+     "outlet": "Common Dreams",
+     "outletId": "commondreams",
+     "caution": false,
+     "access": "free",
+     "headline": "House Sets Stage to Pass Deeply Flawed Permitting Bill, Dealing a Major Blow to America’s Lands, Waters and Wildlife",
+     "url": "https://www.commondreams.org/newswire/house-sets-stage-to-pass-deeply-flawed-permitting-bill-dealing-a-major-blow-to-americas-lands-waters-and-wildlife",
+     "published": "2026-12-01T20:00:35.000Z"
+    },
+    {
+     "id": "s2-2",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "The “Bipartisan” Permitting Reform Bill Is a Surrender to Trump",
+     "url": "https://newrepublic.com/article/218444/permitting-reform-bill-surrender-trump",
+     "published": "2026-12-01T11:00:00.000Z"
+    },
+    {
+     "id": "s2-3",
+     "side": "left",
+     "outlet": "Mother Jones",
+     "outletId": "motherjones",
+     "caution": false,
+     "access": "free",
+     "headline": "Congress Passes Massive and Controversial Energy Permitting Bill",
+     "url": "https://www.motherjones.com/environment/2026/12/house-baaja-energy-clean-power-permit-reform-nepa-controversy/",
+     "published": "2026-12-02T01:27:40.000Z"
+    },
+    {
+     "id": "s2-4",
+     "side": "left",
+     "outlet": "Democracy Now!",
+     "outletId": "democracynow",
+     "caution": false,
+     "access": "free",
+     "headline": "BAAJA: Why Climate Activists & Indigenous Leaders Are Fighting the Permitting Bill",
+     "url": "http://www.democracynow.org/2026/12/1/baaja_permitting_reform_big_oil",
+     "published": "2026-12-01T13:11:44.000Z"
+    },
+    {
+     "id": "s2-5",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Permitting reform bill passes key procedural test in the House",
+     "url": "https://thehill.com/policy/energy-environment/6250766-permitting-reform-bill-baaja-house/",
+     "published": "2026-12-01T19:10:19.000Z"
+    },
+    {
+     "id": "s2-6",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "House passes Trump-backed BAAJA energy permitting bill",
+     "url": "https://www.upi.com/Top_News/US/2026/12/01/house-advances-BAAJAA-bill/3651796166229/",
+     "published": "2026-12-01T23:26:28.000Z"
+    },
+    {
+     "id": "s2-7",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "House passes landmark permitting reform bill, sending it to Trump’s desk",
+     "url": "https://thehill.com/policy/energy-environment/6251636-house-passes-baaja-permitting-reform-bill/",
+     "published": "2026-12-01T22:57:42.000Z"
+    },
+    {
+     "id": "s2-8",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "House passes BAAJA permitting bill sought by energy, tech sectors",
+     "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
+     "published": "2026-12-01T23:04:20.000Z"
+    },
+    {
+     "id": "s2-9",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Live updates: Schumer beats Van Hollen to lead Senate Dems; House passes permitting reform bill",
+     "url": "https://thehill.com/homenews/administration/6250068-live-updates-trump-jensen-huang-senate-democrats/",
+     "published": "2026-12-01T23:51:08.000Z"
+    },
+    {
+     "id": "s2-10",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "House Democrats face 11th-hour standoff on energy permitting before taking power",
+     "url": "https://www.axios.com/2026/12/01/house-democrats-energy-permitting-baaja-vote",
+     "published": "2026-12-01T16:54:52.000Z"
+    },
+    {
+     "id": "s2-11",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "House Sends Major Permitting Reform Legislation To Trump’s Desk",
+     "url": "https://dailycaller.com/2026/12/01/house-passes-permitting-reform-baaja-energy-prices",
+     "published": "2026-12-01T22:56:34.000Z"
+    },
+    {
+     "id": "s2-12",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "The 46 Democrats who joined Republicans to pass permitting reform in the House",
+     "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4819419/46-democrats-joined-republicans-pass-permitting-reform-in-the-house/",
+     "published": "2026-12-01T23:41:33.000Z"
+    },
+    {
+     "id": "s2-13",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "House Easily Passes Trump-Backed Permitting Reform Bill",
+     "url": "https://www.breitbart.com/politics/2026/12/01/house-easily-passes-trump-backed-permitting-reform-bill/",
+     "published": "2026-12-02T00:52:48.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 1,
+      "headlines": [
+       "s2-1"
+      ]
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 3,
+      "headlines": [
+       "s2-2",
+       "s2-3",
+       "s2-4"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 4,
+      "headlines": [
+       "s2-5",
+       "s2-6",
+       "s2-7",
+       "s2-8",
+       "s2-9",
+       "s2-10"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 2,
+      "headlines": [
+       "s2-11",
+       "s2-12"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s2-13"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 9,
+   "lead": "s3-3",
+   "headlines": [
+    {
+     "id": "s3-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "John Wayne’s name will be stripped from airport over Playboy magazine comments despite MAGA outrage",
+     "url": "https://www.independent.co.uk/news/world/americas/john-wayne-airport-name-change-playboy-magazine-comments-b3094982.html",
+     "published": "2026-12-01T22:06:15.000Z"
+    },
+    {
+     "id": "s3-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Sean Duffy joins the MAGA meltdown over renaming John Wayne airport as his FAA chief gets grilling on ground stop",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/john-wayne-airport-sean-duffy-b3094847.html",
+     "published": "2026-12-01T19:07:08.000Z"
+    },
+    {
+     "id": "s3-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "California county to remove John Wayne’s name from airport",
+     "url": "https://www.upi.com/Top_News/US/2026/12/01/orange-county-considers-removing-john-wayne-name/7341796153427/",
+     "published": "2026-12-02T00:55:08.000Z"
+    },
+    {
+     "id": "s3-4",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "John Wayne’s name to be scrubbed from California airport",
+     "url": "https://thehill.com/homenews/state-watch/6252401-john-wayne-airport-name-orange-courty-california/",
+     "published": "2026-12-01T22:16:51.000Z"
+    },
+    {
+     "id": "s3-5",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "California Officials Vote To Strip Legendary Actor John Wayne’s Name From Airport",
+     "url": "https://dailycaller.com/2026/12/01/john-wayne-airport-name-changed-orange-county-democrat-board-chairman-doug-chaffee-racist-comments",
+     "published": "2026-12-02T00:53:09.000Z"
+    },
+    {
+     "id": "s3-6",
+     "side": "far_right",
+     "outlet": "American Greatness",
+     "outletId": "amgreatness",
+     "caution": true,
+     "access": "free",
+     "headline": "Democrat Pushes to Strip John Wayne’s Name From Orange County Airport Over 1971 Interview",
+     "url": "https://amgreatness.com/2026/12/01/democrat-pushes-to-strip-john-waynes-name-from-orange-county-airport-over-1971-interview/",
+     "published": "2026-12-01T09:20:43.000Z"
+    },
+    {
+     "id": "s3-7",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Ethan Wayne Defends Father John Wayne’s Legacy Ahead of Orange County Airport Vote",
+     "url": "https://www.breitbart.com/clips/2026/11/30/ethan-wayne-defends-father-john-waynes-legacy-ahead-of-orange-county-airport-vote/",
+     "published": "2026-12-01T04:39:21.000Z"
+    },
+    {
+     "id": "s3-8",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "UPDATE: Board Votes to Rename Airport… John Wayne’s Granddaughter Blasts Orange County Board Set to Rename Airport Over John Wayne’s Past ‘Racist’ Remarks",
+     "url": "https://www.thegatewaypundit.com/2026/12/john-waynes-granddaughter-blasts/",
+     "published": "2026-12-01T23:30:07.000Z"
+    },
+    {
+     "id": "s3-9",
+     "side": "far_right",
+     "outlet": "The Federalist",
+     "outletId": "federalist",
+     "caution": true,
+     "access": "free",
+     "headline": "Dems’ Move To Take John Wayne’s Name Off Airport Is A Humiliation Ritual Targeting Americans",
+     "url": "https://thefederalist.com/2026/12/01/dems-move-to-take-john-waynes-name-off-airport-is-a-humiliation-ritual-targeting-americans/",
+     "published": "2026-12-01T12:00:00.000Z"
+    },
+    {
+     "id": "s3-10",
+     "side": "far_right",
+     "outlet": "TheBlaze",
+     "outletId": "blaze",
+     "caution": true,
+     "access": "paid",
+     "headline": "‘I never thought I would draw the line at John Wayne Airport, but I have’: Glenn Beck fights push to strip the Duke’s name",
+     "url": "https://www.theblaze.com/shows/the-glenn-beck-program/i-never-thought-i-would-draw-the-line-at-john-wayne-airport-but-i-have-glenn-beck-fights-push-to-strip-the-dukes-name",
+     "published": "2026-12-01T20:30:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s3-1",
+       "s3-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s3-3",
+       "s3-4"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s3-5"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 5,
+      "headlines": [
+       "s3-6",
+       "s3-7",
+       "s3-8",
+       "s3-9",
+       "s3-10"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 8,
+   "lead": "s4-7",
+   "headlines": [
+    {
+     "id": "s4-1",
+     "side": "far_left",
+     "outlet": "Common Dreams",
+     "outletId": "commondreams",
+     "caution": false,
+     "access": "free",
+     "headline": "Sunrise Movement on Chuck Schumer as Senate Majority Leader",
+     "url": "https://www.commondreams.org/newswire/sunrise-movement-on-chuck-schumer-as-senate-majority-leader",
+     "published": "2026-12-01T17:49:44.000Z"
+    },
+    {
+     "id": "s4-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Senate Democrats reelect Chuck Schumer as majority leader after internal challenge",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/chuck-schumer-reelected-chris-van-hollen-b3094776.html",
+     "published": "2026-12-01T16:05:12.000Z"
+    },
+    {
+     "id": "s4-3",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Lame-duck Trump butters up new Senate Majority Leader-elect Chuck Schumer: ‘He deserves it’",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/donald-trump-chuck-schumer-senate-leader-election-b3094862.html",
+     "published": "2026-12-01T20:03:19.000Z"
+    },
+    {
+     "id": "s4-4",
+     "side": "left",
+     "outlet": "Vox",
+     "outletId": "vox",
+     "caution": false,
+     "access": "paid",
+     "headline": "Chuck Schumer, professional fall guy",
+     "url": "https://www.vox.com/today-explained-newsletter/512630/chuck-schumer-senate-majority-leader",
+     "published": "2026-12-01T21:30:00.000Z"
+    },
+    {
+     "id": "s4-5",
+     "side": "left",
+     "outlet": "Vox",
+     "outletId": "vox",
+     "caution": false,
+     "access": "paid",
+     "headline": "Chuck Schumer won the right to be America’s most hated senator",
+     "url": "https://www.vox.com/politics/511616/schumer-van-hollen-senate-leadership-election-2026-filibuster",
+     "published": "2026-12-01T16:00:24.000Z"
+    },
+    {
+     "id": "s4-6",
+     "side": "left",
+     "outlet": "The Intercept",
+     "outletId": "intercept",
+     "caution": false,
+     "access": "signup",
+     "headline": "Democratic Voters Said They Wanted Change. They’re Getting Chuck Schumer.",
+     "url": "https://theintercept.com/2026/12/01/schumer-van-hollen-senate-leader-vote/",
+     "published": "2026-12-01T18:33:53.000Z"
+    },
+    {
+     "id": "s4-7",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
+     "url": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
+     "published": "2026-12-01T19:28:57.000Z"
+    },
+    {
+     "id": "s4-8",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Democrats re-elect Chuck Schumer to be Senate leader",
+     "url": "https://www.upi.com/Top_News/US/2026/12/01/senate-schumer-van-hollen-vote/9421796133607/",
+     "published": "2026-12-01T16:54:08.000Z"
+    },
+    {
+     "id": "s4-9",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Democrats Re-Elect Chuck Schumer as Senate Majority Leader",
+     "url": "https://www.breitbart.com/politics/2026/12/01/democrats-re-elect-chuck-schumer-as-senate-majority-leader/",
+     "published": "2026-12-01T16:33:50.000Z"
+    },
+    {
+     "id": "s4-10",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Poll: Alexandria Ocasio-Cortez Leads Chuck Schumer by 26 Points in Hypothetical 2028 Senate Primary",
+     "url": "https://www.breitbart.com/politics/2026/11/30/poll-alexandria-ocasio-cortez-leads-chuck-schumer-hypothetical-2028-senate-primary/",
+     "published": "2026-12-01T03:59:10.000Z"
+    },
+    {
+     "id": "s4-11",
+     "side": "far_right",
+     "outlet": "The National Pulse",
+     "outletId": "nationalpulse",
+     "caution": true,
+     "access": "free",
+     "headline": "Senate Democrats Re-Elect Schumer as Leader Despite Grassroots Opposition.",
+     "url": "https://thenationalpulse.com/2026/12/01/senate-democrats-re-elect-schumer-as-leader-despite-grassroots-opposition/",
+     "published": "2026-12-01T16:17:52.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 1,
+      "headlines": [
+       "s4-1"
+      ]
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 3,
+      "headlines": [
+       "s4-2",
+       "s4-3",
+       "s4-4",
+       "s4-5",
+       "s4-6"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s4-7",
+       "s4-8"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 2,
+      "headlines": [
+       "s4-9",
+       "s4-10",
+       "s4-11"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 8,
+   "lead": "s5-7",
+   "headlines": [
+    {
+     "id": "s5-1",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "🔴 British Oscar-winning actor Michael Caine dies at 93",
+     "url": "https://www.france24.com/en/culture/20261201-british-actor-and-oscar-winner-michael-caine-dies-at-93",
+     "published": "2026-12-01T17:49:43.000Z"
+    },
+    {
+     "id": "s5-2",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Michael Caine, one of Britain's best loved actors, dies aged 93",
+     "url": "https://www.euronews.com/2026/12/01/michael-caine-one-of-britains-best-loved-actors-dies-aged-93",
+     "published": "2026-12-01T17:24:11.000Z"
+    },
+    {
+     "id": "s5-3",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Oscar winner Michael Caine dies aged 93",
+     "url": "https://www.dw.com/en/oscar-winner-michael-caine-dies-aged-93/a-80110632?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-01T17:26:00.000Z"
+    },
+    {
+     "id": "s5-4",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Sir Michael Caine, star of ‘Hannah and Her Sisters,’ ‘Alfie,’ dies at 93",
+     "url": "https://thehill.com/blogs/in-the-know/6251523-sir-michael-caine-star-of-hannah-and-her-sisters-alfie-dies-at-93-report/",
+     "published": "2026-12-01T17:23:06.000Z"
+    },
+    {
+     "id": "s5-5",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Michael Caine: cinema's coolest Cockney passes away at 93",
+     "url": "https://www.france24.com/en/michael-caine-cinema-s-coolest-cockney-passes-away-at-93",
+     "published": "2026-12-01T19:31:58.000Z"
+    },
+    {
+     "id": "s5-6",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Legendary Actor Michael Caine Dead At 93",
+     "url": "https://dailycaller.com/2026/12/01/legendary-actor-michael-caine-dead-93-obituary-cause-of-death-undisclosed",
+     "published": "2026-12-01T17:12:52.000Z"
+    },
+    {
+     "id": "s5-7",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Oscar-winning actor Sir Michael Caine dead at 93",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZVBaN1BiVVNDSkNZYWJqdTd6SG9HVkdGSW0wSkpkNHhjOUVzUzRWR0hSUzVvQ2FLMWlJWUNsSlZBOF9DRDNWNkFSSm4zRjU3WWJDdTBhQVBMbjAyWnZKODQzcUkwN1h1UEo4aVFUcVNoeG80Y0JkeEtSVHphT2tJU3JVdkpkdw?oc=5",
+     "published": "2026-12-01T17:54:29.000Z"
+    },
+    {
+     "id": "s5-8",
+     "side": "far_right",
+     "outlet": "TheBlaze",
+     "outletId": "blaze",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Legendary actor Michael Caine dies at age 93",
+     "url": "https://www.theblaze.com/news/iconic-actor-michael-caine-dies",
+     "published": "2026-12-01T18:19:00.000Z"
+    },
+    {
+     "id": "s5-9",
+     "side": "far_right",
+     "outlet": "The National Pulse",
+     "outletId": "nationalpulse",
+     "caution": true,
+     "access": "free",
+     "headline": "Legendary Actor Sir Michael Caine, Who Backed Brexit, Dead at 93.",
+     "url": "https://thenationalpulse.com/2026/12/01/legendary-actor-sir-michael-caine-who-backed-brexit-dead-at-93/",
+     "published": "2026-12-01T17:31:43.000Z"
+    },
+    {
+     "id": "s5-10",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Michael Caine, the Oscar-winning actor whose career spanned nearly 8 decades, has died at 93",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ3B1c3pJMDAtT05hTFRwcW9yNTF6dDdxejRQclgwUFdaZk82aS1TckdyWGJDSGxpbV9oWXJ0QllqSzF2TmcycVNiTEhXTXVoMkZma096NVM1REpMU3E5T0ttS3BwQnBuSTQ0TnVGZUNQMVdfNW1icnFrd2l6RHphN1Q4cnFxU3drbE1saE1PdENBMnZYbWw4ODYxNkkwUGJGMFB4ejl4OHhJbkxBZ3BqWFo5UjVlZERHdzFraXVWS0k1cWhX?oc=5",
+     "published": "2026-12-01T17:37:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 4,
+      "headlines": [
+       "s5-1",
+       "s5-2",
+       "s5-3",
+       "s5-4",
+       "s5-5"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s5-6"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 3,
+      "headlines": [
+       "s5-7",
+       "s5-8",
+       "s5-9",
+       "s5-10"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s6",
+   "rank": 6,
+   "outlets": 8,
+   "lead": "s6-2",
+   "headlines": [
+    {
+     "id": "s6-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Nvidia chief Jensen Huang addresses affair with suspected Chinese spy during Congress hearing",
+     "url": "https://www.independent.co.uk/news/world/americas/nvidia-jensen-huang-hearing-congress-b3094990.html",
+     "published": "2026-12-01T21:52:41.000Z"
+    },
+    {
+     "id": "s6-2",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+     "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+     "published": "2026-12-01T19:51:17.000Z"
+    },
+    {
+     "id": "s6-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Jensen Huang tells Congress he didn't believe Alice Huang was a spy",
+     "url": "https://www.upi.com/Top_News/US/2026/12/01/NVIDIA-Jensen-Huang-hearings/8821796125316/",
+     "published": "2026-12-01T23:43:22.000Z"
+    },
+    {
+     "id": "s6-4",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Nvidia's Huang: Did not believe affair was with Chinese spy",
+     "url": "https://www.dw.com/en/nvidia-s-huang-did-not-believe-affair-was-with-chinese-spy/a-80108925?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-01T15:23:00.000Z"
+    },
+    {
+     "id": "s6-5",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+     "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
+     "published": "2026-12-01T21:10:26.000Z"
+    },
+    {
+     "id": "s6-6",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Jensen Huang tells US lawmakers he 'does not believe' he leaked secrets to suspected spy",
+     "url": "https://www.euronews.com/2026/12/01/jensen-huang-tells-us-lawmakers-he-does-not-believe-he-leaked-secrets-to-suspected-spy",
+     "published": "2026-12-01T17:51:04.000Z"
+    },
+    {
+     "id": "s6-7",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Jensen Huang tells House committees he ‘did not believe’ Alice Huang was a Chinese spy",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPazhhdVFNS0JJcEJhdGxqNm5PekJIOEtRT2JBY1daQUt2eEV1cEdlU0Fpc2Y2VmVhRE9MWTUzWUNqajFFTk9hcFVPNDUyZUZlWk95Tm0yeURtSlZ0bFZfem5UZGtUN2pRUy1yTEViZkdJMGpPT3JGdG5TY0IzWlZHX1JRWXg3b1A5b1ZWdmE0MTg3b3VnUzVnSjNsb2FVckdPdnFPNVFnSVl5dDA5YmFST3UwMEhSQQ?oc=5",
+     "published": "2026-12-01T20:15:34.000Z"
+    },
+    {
+     "id": "s6-8",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Nvidia Boss Jensen Huang Tells Congress He Never Suspected Affair Partner Alice Huang Was a Chinese Spy",
+     "url": "https://www.breitbart.com/tech/2026/12/01/nvidia-boss-jensen-huang-tells-congress-he-never-suspected-affair-partner-alice-huang-was-a-chinese-spy/",
+     "published": "2026-12-01T15:15:21.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s6-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 5,
+      "headlines": [
+       "s6-2",
+       "s6-3",
+       "s6-4",
+       "s6-5",
+       "s6-6"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 2,
+      "headlines": [
+       "s6-7",
+       "s6-8"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s7",
+   "rank": 7,
+   "outlets": 7,
+   "lead": "s7-4",
+   "headlines": [
+    {
+     "id": "s7-1",
+     "side": "far_left",
+     "outlet": "Truthout",
+     "outletId": "truthout",
+     "caution": false,
+     "access": "free",
+     "headline": "New UN Human Rights Report Finds That Israel Has Committed War Crimes in Lebanon",
+     "url": "https://truthout.org/articles/new-un-human-rights-report-finds-that-israel-has-committed-war-crimes-in-lebanon/",
+     "published": "2026-12-01T21:33:03.000Z"
+    },
+    {
+     "id": "s7-2",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "U.N. Finds Israel Committed War Crimes in Lebanon",
+     "url": "https://newrepublic.com/post/218448/israel-war-crimes-lebanon-united-nations",
+     "published": "2026-12-01T14:07:18.000Z"
+    },
+    {
+     "id": "s7-3",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says",
+     "url": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
+     "published": "2026-12-01T14:33:04.000Z"
+    },
+    {
+     "id": "s7-4",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Israel 'committed war crimes' in Lebanon, UN report suggests",
+     "url": "https://news.sky.com/story/israel-committed-war-crimes-in-lebanon-un-report-suggests-13618662",
+     "published": "2026-12-01T10:11:00.000Z"
+    },
+    {
+     "id": "s7-5",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "UN says Israel likely committed war crimes in Lebanon",
+     "url": "https://www.france24.com/en/video/20261201-un-says-israel-likely-committed-war-crimes-in-lebanon",
+     "published": "2026-12-01T16:02:10.000Z"
+    },
+    {
+     "id": "s7-6",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+     "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o",
+     "published": "2026-12-01T17:47:29.000Z"
+    },
+    {
+     "id": "s7-7",
+     "side": "right",
+     "outlet": "The American Conservative",
+     "outletId": "amconmag",
+     "caution": false,
+     "access": "free",
+     "headline": "Iran War Day 277: UN Accuses Israel of War Crimes in Lebanon",
+     "url": "https://www.theamericanconservative.com/iran-war-day-277-un-accuses-israel-of-war-crimes-in-lebanon/",
+     "published": "2026-12-01T13:52:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 1,
+      "headlines": [
+       "s7-1"
+      ]
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 2,
+      "headlines": [
+       "s7-2",
+       "s7-3"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 3,
+      "headlines": [
+       "s7-4",
+       "s7-5",
+       "s7-6"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s7-7"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s8",
+   "rank": 8,
+   "outlets": 6,
+   "lead": "s8-4",
+   "headlines": [
+    {
+     "id": "s8-1",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "House passes new bill to release Epstein files",
+     "url": "https://www.axios.com/2026/12/01/epstein-files-trump-massie-khanna-house-vote",
+     "published": "2026-12-01T23:02:22.000Z"
+    },
+    {
+     "id": "s8-2",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "House overwhelmingly passes new Epstein files bill",
+     "url": "https://www.upi.com/Top_News/US/2026/12/01/thomas-massie-forces-epstein-files-vote/6741796141776/",
+     "published": "2026-12-02T00:32:54.000Z"
+    },
+    {
+     "id": "s8-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "House passes Epstein legislation in overwhelming vote",
+     "url": "https://thehill.com/homenews/house/6252409-house-passes-epstein-transparency-act-ii/",
+     "published": "2026-12-01T23:04:47.000Z"
+    },
+    {
+     "id": "s8-4",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "House Passes Another Epstein Files Bill",
+     "url": "https://dailycaller.com/2026/12/01/epstein-files-transparency-act-ii-thomas-massie",
+     "published": "2026-12-01T23:13:32.000Z"
+    },
+    {
+     "id": "s8-5",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "House passes second Epstein files bill almost unanimously",
+     "url": "https://www.washingtonexaminer.com/news/house/4819373/house-passes-second-epstein-files-bill/",
+     "published": "2026-12-01T23:11:59.000Z"
+    },
+    {
+     "id": "s8-6",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Who voted against the second Epstein files bill?",
+     "url": "https://www.washingtonexaminer.com/news/house/4819680/who-voted-against-second-epstein-files-bill/",
+     "published": "2026-12-02T02:01:26.000Z"
+    },
+    {
+     "id": "s8-7",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "House Passes Epstein Files Act II 419-4... Now One Senator Could Kill It",
+     "url": "https://www.zerohedge.com/political/house-passes-epstein-files-act-ii-419-4-now-one-senator-could-kill-it",
+     "published": "2026-12-02T01:00:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 3,
+      "headlines": [
+       "s8-1",
+       "s8-2",
+       "s8-3"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 2,
+      "headlines": [
+       "s8-4",
+       "s8-5",
+       "s8-6"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s8-7"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s9",
+   "rank": 9,
+   "outlets": 6,
+   "lead": "s9-2",
+   "headlines": [
+    {
+     "id": "s9-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "What Did North Korea’s Kim Jong-un Get in Beijing?",
+     "url": "https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html",
+     "published": "2026-12-01T15:06:26.000Z"
+    },
+    {
+     "id": "s9-2",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "North Korea’s Kim Jong Un holds talks with China’s Xi in historic state visit",
+     "url": "https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html",
+     "published": "2026-12-01T14:10:44.000Z"
+    },
+    {
+     "id": "s9-3",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "North Korea's Kim meets Xi on China state visit",
+     "url": "https://www.france24.com/en/video/20261201-north-korea-s-kim-meets-xi-on-china-state-visit",
+     "published": "2026-12-01T16:00:43.000Z"
+    },
+    {
+     "id": "s9-4",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "North Korea's leader Kim Jong-un arrives in Beijing for historic state visit",
+     "url": "https://www.euronews.com/2026/12/01/north-koreas-leader-kim-jong-un-arrives-in-beijing-for-historic-state-visit",
+     "published": "2026-12-01T11:31:54.000Z"
+    },
+    {
+     "id": "s9-5",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Xi to host North Korea’s Kim Jong-un for state visit",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVFd3dEp6SEIxYXdheWd2Q2FoNzB5cl9uemsya0I3SDJWY0FtZTk1SG5sYkU4MmhpOFBPQklDaTA3OEFudW5UVHFGZGMtVEdTOEI3S2U3YV9RcnpCZXphcTFVMXVaSmRxR0hCcE1vMnh2NDVZWDhUY1RHaWRmQU1sUjNlWmR0YnVyMGc?oc=5",
+     "published": "2026-12-01T02:42:47.000Z"
+    },
+    {
+     "id": "s9-6",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Beijing Goes All Out With Grand State Ceremony For Kim Jong Un Amid Shifting Great-Power Ties",
+     "url": "https://www.zerohedge.com/geopolitical/beijing-goes-all-out-grand-state-ceremony-kim-jong-un-amid-shifting-great-power-ties",
+     "published": "2026-12-01T21:40:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s9-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 3,
+      "headlines": [
+       "s9-2",
+       "s9-3",
+       "s9-4"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 2,
+      "headlines": [
+       "s9-5",
+       "s9-6"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s10",
+   "rank": 10,
+   "outlets": 5,
+   "lead": "s10-2",
+   "headlines": [
+    {
+     "id": "s10-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "US population to shrink for first time in history due to Trump’s deportation policies",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/us-population-shrinking-trump-immigration-b3095003.html",
+     "published": "2026-12-02T01:47:31.000Z"
+    },
+    {
+     "id": "s10-2",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "U.S. population could shrink this year for the first time in more than a century",
+     "url": "https://www.axios.com/2026/12/01/trump-immigration-population-brookings",
+     "published": "2026-12-01T16:55:11.000Z"
+    },
+    {
+     "id": "s10-3",
+     "side": "right",
+     "outlet": "The American Conservative",
+     "outletId": "amconmag",
+     "caution": false,
+     "access": "free",
+     "headline": "U.S. Population Poised to Fall for First Time Since 1918",
+     "url": "https://www.theamericanconservative.com/u-s-population-poised-to-fall-for-first-time-since-1918/",
+     "published": "2026-12-02T00:10:00.000Z"
+    },
+    {
+     "id": "s10-4",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Analysis: U.S. population poised for decline for the ‘first time in more than a century’",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQ2VzNUZXMWtvbTZia1NNYWMwLXV6cU5jX1Z0S1ZsUV9tMGVNZzU5dnd3Zk1xM25CeEFjNzVNZVJxQ3lHQWpTczkzbkplMjRnWXc2Q25OZXR5TEppVWJUSWNhX3phcVV4VU45cVlvc2NKZm04cDNXSGFVS0NTb2VlV0lpT3JMbHVtbF93c2FuWmxfdjk0RF83Rng3MUVQQm9rWEV3THVTN2lfLXRVdlpyd05iSnJTUQ?oc=5",
+     "published": "2026-12-02T01:23:48.000Z"
+    },
+    {
+     "id": "s10-5",
+     "side": "far_right",
+     "outlet": "The National Pulse",
+     "outletId": "nationalpulse",
+     "caution": true,
+     "access": "free",
+     "headline": "America’s Population Set to FALL for First Time in a Century as Trump Achieves Net Negative Migration.",
+     "url": "https://thenationalpulse.com/2026/12/01/americas-population-set-fall-first-time-in-century-trump-achieves-net-negative-migration/",
+     "published": "2026-12-01T22:00:28.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s10-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s10-2"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s10-3"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 2,
+      "headlines": [
+       "s10-4",
+       "s10-5"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  }
+ ]
+}

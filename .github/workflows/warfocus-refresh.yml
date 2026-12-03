@@ -34,6 +34,9 @@ jobs:
         run: node --test tests/warfocus.test.mjs tests/kino.test.mjs
       # The Master Index states each battle's figure as War Focus shows it (lake/scripts/adapters.mjs), so its War Focus
       # lines are rebuilt from the new files here, not left stale until the lake refresh. Thrown away if it fails.
+      # The build also adds the Wikipedia summaries it fetched to lake/scripts/summary-cache.json, a tracked file, which
+      # is committed with the lake (below) or put back with it. On 2 December 2026 it was neither: the file was left
+      # changed outside the committed paths, the commit step's pull refused to run, and the whole refresh was dropped.
       - name: Rebuild the Master Index's War Focus lines
         id: lake
         continue-on-error: true
@@ -43,7 +46,7 @@ jobs:
       - name: Throw away the Master Index's changes
         if: steps.lake.outcome == 'failure'
         run: |
-          git checkout -- lake/data
+          git checkout -- lake/data lake/scripts/summary-cache.json
           git clean -fdq -- lake/data
       # Month by Month: each country's months from the GED file War Focus has just read (monthly/data/ged-countries.json),
       # and the marks again with War Focus's new month. Thrown away if it fails its tests; War Focus is committed anyway.
@@ -81,7 +84,7 @@ jobs:
         run: node tests/tools/run.mjs unit
       - uses: ./.github/actions/commit-data
         with:
-          paths: battlefield/focus/data monthly/data lake/data
+          paths: battlefield/focus/data monthly/data lake/data lake/scripts/summary-cache.json
           message: 'War Focus: refresh UCDP events and battles'
       - name: Fail the run if Month by Month was not committed
         if: steps.monthly.outcome == 'failure' || steps.monthlytest.outcome == 'failure'

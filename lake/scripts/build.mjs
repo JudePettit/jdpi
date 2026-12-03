@@ -219,6 +219,11 @@ const LABEL_OVERRIDES = [
   { q: 'Q1227195', label: 'political economist', why: 'its English label "political economist" was removed on 10 November 2026 and a multilingual label "Master’s Degree in Economics" added on 13 November, so seventeen economists, Adam Smith and Ricardo among them, read as holding a degree as their occupation (the item’s history)', read: '2026-11-18' },
   { q: 'Q3366745', label: 'Spanish Socialist Workers\' Party of the Community of Madrid', why: 'its English label is "Vox", another party, while its Spanish label (Partido Socialista Obrero Español de la Comunidad de Madrid), its alias PSM and its English description ("territorial organization of the PSOE in the Community of Madrid") say PSOE, so Pedro Sánchez was tagged "Member of:Vox"; the name is the one the last full build had (review D1)', read: '2026-11-21' },
   { q: 'Q296718', label: 'Lázaro Cárdenas', why: 'its English label is "Lázaro Cárdenas segundo", while its Spanish and multilingual labels and its English Wikipedia article are "Lázaro Cárdenas", the 51st President of Mexico (review D1)', read: '2026-11-21' },
+  // Three English labels found vandalised by the second reader of the refresh mend of 3 December 2026; each name is the
+  // one the last full build had.
+  { q: 'Q47616', label: 'incandescent light bulb', why: 'its English label is "la bombilla", Spanish, while its English aliases, its English description and its English Wikipedia article ("Incandescent light bulb") are the light bulb\'s English name', read: '2026-12-03' },
+  { q: 'Q18071930', label: 'Siege of Kobanî', why: 'its English label is "عين العرب", Arabic (the town\'s name), while its English description ("2014 battle in the Syrian Civil War") and its English Wikipedia article ("Siege of Kobanî") name the siege', read: '2026-12-03' },
+  { q: 'Q15055256', label: 'Poujadisme', why: 'its English label is "oujadisme", its first letter cut off, while its French label is "poujadisme" and its English Wikipedia article "Poujadism"', read: '2026-12-03' },
 ];
 // VM's canon list holds three more, each with its reason there (canon.mjs CANON_LABELS: Wikidata's English label is
 // cut short or misspelt, or names another entry).
@@ -233,6 +238,15 @@ const ALIAS_HOLD = [
   { q: 'Q20124', names: ['The Origin of Species'], why: 'On the Origin of Species: "The Origin of Species" is multilingual now; its English aliases are the full title and "The origin of species" in lower case', read: '2026-11-26' },
 ];
 const aliasHold = new Map(ALIAS_HOLD.map(({ q, names }) => [q, names]));
+// English aliases Wikidata holds vandalised: the record keeps the names given here instead of Wikidata's first six, as
+// a canon item keeps its reviewed names (aliases.mjs recordAliases). Each list is the one the lake held before the
+// build that met the damage (3 December 2026), with the day Wikidata was read. An entry leaves the list once Wikidata's English
+// aliases are right again.
+const ALIAS_OVERRIDES = [
+  { q: 'Q18071930', names: ['Siege of Kobani', 'Siege of Kobane', 'Battle of Kobanê', 'Battle of Kobani', 'Battle of Kobane'], why: 'the Siege of Kobanî: its first English aliases are "Siege of Ken alarabi" and "Siege of en alarab Battle of Kobanê", and "Siege of Kobani", "Siege of Kobane" and "Battle of Kobanê" are gone (its English label is damaged too: LABEL_OVERRIDES)', read: '2026-12-03' },
+  { q: 'Q834456', names: ['SARS outbreak'], why: 'the 2002–2004 SARS outbreak: its first English alias is a sentence, not a name ("SARS2outbreak contagios a España en 2002 dejando 80.000 muertos."), and its second "Consalud"; "SARS outbreak" is gone', read: '2026-12-03' },
+];
+const aliasOverride = new Map(ALIAS_OVERRIDES.map(({ q, names }) => [q, names]));
 // Nationality tags read better as demonyms ("American" rather than "United States of America").
 const demonym = new Map();
 const citizenships = [...new Set([...raw.values()].flatMap(e => refIds(e, 'P27')))];
@@ -349,7 +363,7 @@ function record(q) {
   const tn = {}, tags = tagsFor(e, type, ms, tn);
   return {
     q, label, ...(name !== label ? { name } : {}), desc: e.descriptions?.en?.value || '', type,
-    aliases: titleAlias(recordAliases((e.aliases?.en || []).map(a => a.value), label, [...(aliasHold.get(q) || []), ...ms.flatMap(m => m.aliases || [])], CANON_BY_QID.get(q)?.aliases), { label, name, title, type }), wiki: title, img: img || null,
+    aliases: titleAlias(recordAliases((e.aliases?.en || []).map(a => a.value), label, [...(aliasHold.get(q) || []), ...ms.flatMap(m => m.aliases || [])], CANON_BY_QID.get(q)?.aliases ?? aliasOverride.get(q)), { label, name, title, type }), wiki: title, img: img || null,
     summary, ...(ns ? { ns } : {}), facts, ...(Object.keys(fp).length ? { fp } : {}), ...(point ? { pt: point.pt, ...(point.p ? { ptp: point.p } : {}) } : {}), ...(fc.length ? { fc } : {}), ...(fcal.length ? { fcal } : {}), ...(Object.keys(fd).length ? { fd } : {}), rel, mentions: mentionsOut, total: ms.length, ...(places !== mentionsOut.length ? { places } : {}), ...(Object.keys(n).length ? { n } : {}),
     tags, ...(Object.keys(tn).length ? { tn } : {}),
   };

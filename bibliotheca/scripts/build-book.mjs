@@ -43,7 +43,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { CACHE, shelfEntry, checkRights, writeBook, writeIndex, bookPath, ROOT, MAX_BYTES } from './shelf.mjs';
-import { stripBoilerplate, splitChapters, normalise, roman } from './text.mjs';
+import { stripBoilerplate, splitChapters, normalise, roman, caseCounts } from './text.mjs';
 import { loadLake, buildAliasIndex, tagBook, report } from './tag-terms.mjs';
 import { wordCount } from '../../kino/lib/text.js';
 
@@ -147,25 +147,9 @@ const indentOf = l => l.match(/^ */)[0].length;
 const numeral = (s, numbering = 'roman') => (numbering === 'arabic' ? +s : roman(String(s).toUpperCase()));
 const ROMAN = /^(?=[MDCLXVI])M*(C[MD]|D?C{0,3})(X[CL]|L?X{0,3})(I[XV]|V?I{0,3})$/;
 
-/** How often each word stands capitalised and in lower case in mid-sentence (after a letter, a digit, a comma, a
-    semicolon or a colon, so a sentence's first word does not count): Map(lower case → { lower, upper }). */
-export function caseCounts(texts) {
-  const counts = new Map();
-  for (const t of texts) {
-    // Headings are no evidence: a block in capitals, or in Title Case ("Public Sale Of The Empire"), is passed over.
-    const words = String(t).match(/\p{L}+/gu) || [];
-    if (words.length && words.filter(w => /^\p{Lu}/u.test(w)).length >= 0.6 * words.length) continue;
-    for (const [w] of String(t).matchAll(/(?<=[\p{L}\p{N},;:] +)\p{L}[\p{L}’'-]*/gu)) {
-      // Counted under the word and, for a hyphened one, under it run together too ("re-establishment").
-      for (const k of new Set([w.toLowerCase(), w.toLowerCase().replace(/-/g, '')])) {
-        const c = counts.get(k) || { lower: 0, upper: 0 };
-        if (w === w.toLowerCase()) c.lower++; else if (/^\p{Lu}\p{Ll}/u.test(w) || w.length === 1) c.upper++;
-        counts.set(k, c);
-      }
-    }
-  }
-  return counts;
-}
+// caseCounts (how often each word stands capitalised and in lower case in mid-sentence) lives in text.mjs, since the
+// tagger (tag-terms.mjs, which this file imports) uses it too; it is exported from here as well, as it always was.
+export { caseCounts };
 
 /** Whether a title is set in capitals: seven letters in ten or more ("GEOGRAPHICAL DISTRIBUTION—_continued_" is). */
 const inCapitals = s => { const l = String(s).replace(/[^\p{L}]/gu, ''); return l.length > 0 && l.replace(/[^\p{Lu}]/gu, '').length >= 0.7 * l.length; };

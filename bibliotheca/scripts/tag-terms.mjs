@@ -10,6 +10,11 @@
 //     initial "Fascism" counts, only by the entity's own name (an idea's aliases are loose synonyms: "protection" for
 //     protectionism, "burn" for combustion) and only when four characters or longer ("war" is a word, not a term);
 //     a name may be shorter (three letters, or two in capitals: "HRE");
+//   - a common word of the book is no name: a one-word name ("Proletariat") that the book writes in lower case more
+//     often than with a capital in mid-sentence (text.mjs, caseCounts over the whole book) is passed over wherever it
+//     stands, in mid-sentence, at a sentence's start or in a heading, unless a shelf decision names the string; the
+//     idea or topic whose own name is the word in lower case may still be the term (the Manifesto's three capitalised
+//     "Proletariat" were tagged as a Polish party of 1882 when the lake gained it in December 2026);
 //   - a leading "The " is dropped from the dictionary string, so "The Republic of Venice" matches "the Republic of
 //     Venice" in the running text;
 //   - accents are folded for matching ("Niccolò" matches "Niccolo"), with the offsets kept on the original text;
@@ -32,6 +37,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { ROOT, shelfEntry, readBook, writeBook, writeIndex } from './shelf.mjs';
+import { caseCounts } from './text.mjs';
 
 export const LAKE = join(ROOT, 'lake', 'data');
 const MIN_COMMON = 4;
@@ -164,6 +170,7 @@ export function newStats() {
     byEntity: new Map(), // q → { q, label, type, first, count, aliases: Map(text → n), example }
     skipped: new Map(),  // q → { q, label, type, first, alias, count }
     ambiguous: new Map(), // "text → q (over q2, q3)" → n
+    common: new Map(),   // a name passed over as a common word of the book (tagText) → n
   };
 }
 function context(text, s, e) {
@@ -189,15 +196,33 @@ export function choose(ends, year, stats) {
   return pool[0];
 }
 
-/** The terms of one text: [{ s, e, qid, label }], offsets into `text`, sorted and non-overlapping. */
-export function tagText(text, index, { year = null, stats = null } = {}) {
+/** Whether a matched string is a common word of its book, not a name: one word with a capital (and no other), which
+    the book writes in lower case more often than capitalised in mid-sentence (`counts`, text.mjs caseCounts over the
+    whole book). The data test holds every book to the same rule (tests/bibliotheca-data.test.mjs). */
+export function commonWord(s, counts) {
+  if (!counts || !/^\p{Lu}\p{Ll}+$/u.test(s)) return false;
+  const k = counts.get(s.toLowerCase());
+  return !!k && k.lower > k.upper;
+}
+
+/** The terms of one text: [{ s, e, qid, label }], offsets into `text`, sorted and non-overlapping. `counts` is the
+    book's caseCounts; without it no word is held to be a common word of the book. */
+export function tagText(text, index, { year = null, stats = null, counts = null } = {}) {
   const t = fold(text), tl = lower(t), out = [];
   for (let i = 0; i < t.length;) {
     if (!isWord(t[i]) || !startsWord(t, i)) { i++; continue; }
     const a = longest(index.exact, t, i), b = longest(index.loose, tl, i);
-    const hit = a && (!b || a.e >= b.e) ? a : b;
+    let hit = a && (!b || a.e >= b.e) ? a : b;
     if (!hit) { i++; continue; }
-    const c = choose(hit.ends, year, stats);
+    let c = choose(hit.ends, year, stats);
+    // A name the book uses as a common word (the Manifesto's "Bourgeoisie and Proletariat", 65 times "proletariat")
+    // is not that name, wherever it stands; a shelf decision that names the string still wins (c.decided). The common
+    // noun of the same span, an idea's or a topic's own name, may still be the term.
+    if (c && c.proper && !c.decided && commonWord(text.slice(i, hit.e), counts)) {
+      if (stats) { const k = text.slice(i, hit.e); stats.common.set(k, (stats.common.get(k) || 0) + 1); }
+      c = hit === a && b && b.e === a.e ? choose(b.ends, year, stats) : null;
+      if (c) hit = b;
+    }
     // The longest string at this position is what the text means here, even when its entity is out of era: the
     // words inside it are not terms of their own ("Republic" in a skipped "Italian Republic").
     if (!c) { i = hit.e; continue; }
@@ -214,9 +239,13 @@ export function tagText(text, index, { year = null, stats = null } = {}) {
   return out;
 }
 
+/** A book's caseCounts over every paragraph, the evidence tagText's common-word rule reads. */
+export const bookCounts = book => caseCounts(book.chapters.flatMap(c => c.paragraphs).map(p => p.text));
+
 /** Tags every paragraph of a book in place; returns the stats. */
 export function tagBook(book, index, { year = null, stats = newStats() } = {}) {
-  for (const c of book.chapters) for (const p of c.paragraphs) { p.terms = tagText(p.text, index, { year, stats }); stats.paragraphs++; }
+  const counts = bookCounts(book);
+  for (const c of book.chapters) for (const p of c.paragraphs) { p.terms = tagText(p.text, index, { year, stats, counts }); stats.paragraphs++; }
   return stats;
 }
 
@@ -238,6 +267,9 @@ export function report(book, stats, index, { top = 40, year = null } = {}) {
   const amb = [...stats.ambiguous].sort((a, b) => b[1] - a[1]);
   out.push('', `Shared strings resolved (era, then type, then mentions): ${fmt(amb.length)}`);
   for (const [k, n] of amb.slice(0, 15)) out.push(`  ${String(n).padStart(5)}  ${k}`);
+  const common = [...stats.common].sort((a, b) => b[1] - a[1]);
+  out.push('', `Names passed over as common words of the book (mostly in lower case in mid-sentence): ${fmt(common.reduce((n, [, c]) => n + c, 0))} matches of ${fmt(common.length)} strings`);
+  for (const [k, n] of common.slice(0, 15)) out.push(`  ${String(n).padStart(5)}  "${k}"`);
   const dec = [...index.decided.values()];
   out.push('', `Decisions from the shelf: ${fmt(dec.length + index.excluded.size)}`);
   for (const d of dec) out.push(`  "${d.text}" → ${d.q ? `${d.q} ${stats.byEntity.get(d.q)?.label || ''} (${fmt(stats.byEntity.get(d.q)?.aliases.get(d.text) || 0)} matches)` : 'left untagged'}`);

@@ -67,7 +67,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { ROOT, DATA, CACHE, shelfEntry, readBook } from './shelf.mjs';
-import { LAKE, buildAliasIndex, tagText, fold } from './tag-terms.mjs';
+import { LAKE, buildAliasIndex, tagText, bookCounts, fold } from './tag-terms.mjs';
 import { recordAliases } from '../../lake/scripts/aliases.mjs';
 
 export const CAST = join(DATA, 'cast');
@@ -153,7 +153,7 @@ const context = (text, s, e) => {
     (buildAliasIndex) and `year` its era year. Returns [{ name, spellings, mentions, initial, notesOnly, first: { ch, p },
     contexts }], most mentioned first; `spellings` are the other ways the text writes the same name (accents, case). */
 export function extractNames(book, index, { year = null, minMentions = MIN_MENTIONS, common = commonWords(book) } = {}) {
-  const found = new Map();
+  const found = new Map(), counts = bookCounts(book);
   const isCommon = w => common.has(lower(fold(w)));
   const add = (run, p, ch) => {
     const t = p.text;
@@ -180,7 +180,7 @@ export function extractNames(book, index, { year = null, minMentions = MIN_MENTI
   };
   for (const c of book.chapters) for (const p of c.paragraphs) {
     const t = p.text, taken = new Uint8Array(t.length);
-    for (const term of tagText(t, index, { year })) taken.fill(1, term.s, term.e);
+    for (const term of tagText(t, index, { year, counts })) taken.fill(1, term.s, term.e);
     const toks = [];
     for (const m of t.matchAll(WORD)) {
       let w = m[0], e = m.index + w.length, poss = false;
@@ -683,8 +683,8 @@ export async function makeCast(slug, { refresh = false, offline = false, log = c
   const common = commonWords(book);
   const names = extractNames(book, index, { year, common });
   // The strings that tag something in the book now (with the lake less the cast), for the hazards.
-  const termStrings = new Map();
-  for (const c of book.chapters) for (const p of c.paragraphs) for (const t of tagText(p.text, index, { year })) termStrings.set(fold(clean(p.text.slice(t.s, t.e))), t.qid);
+  const termStrings = new Map(), caseOf = bookCounts(book);
+  for (const c of book.chapters) for (const p of c.paragraphs) for (const t of tagText(p.text, index, { year, counts: caseOf })) termStrings.set(fold(clean(p.text.slice(t.s, t.e))), t.qid);
   log(`${entry.title}: ${names.length} names the lake does not know, seen at least twice; asking Wikidata (cached in ${WD_CACHE.slice(ROOT.length).replace(/\\/g, '/')})`);
   const wd = wikidata({ refresh, offline, log });
   const found = new Map();

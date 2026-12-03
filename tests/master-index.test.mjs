@@ -1627,11 +1627,12 @@ test('canon: a reference read again names each item that cites it, and no other'
   assert.deepEqual(CANON_BY_QID.get('Q188532').refs, ['IGO', 'MEM'], 'Bretton Woods: IGO names it in a "See also"; VA3 and VA4H do not');
 });
 
-test('aliases: an item of the canon list keeps its reviewed names instead of Wikidata’s; every other record as before', () => {
+test('aliases: an item of the canon list keeps its reviewed names instead of Wikidata’s, as does an item of ALIAS_OVERRIDES; every other record as before', () => {
   assert.deepEqual(recordAliases(['CP', 'Party', 'L'], 'L', ['Duke'], ['Reviewed name', 'Reviewed name', 'L', 'Other,']), ['Reviewed name', 'Other', 'Duke']);
   assert.deepEqual(recordAliases(['CP', 'Party', 'L'], 'L', ['Duke'], []), ['Duke'], 'an empty reviewed list keeps no Wikidata name');
   assert.deepEqual(recordAliases(['CP', 'Party', 'L'], 'L', ['Duke']), ['CP', 'Party', 'Duke']);
-  assert.match(text('lake/scripts/build.mjs'), /recordAliases\([^\n]*CANON_BY_QID\.get\(q\)\?\.aliases\)/);
+  // The canon list's names first; else the names held against vandalised Wikidata aliases (ALIAS_OVERRIDES, 3 December 2026).
+  assert.match(text('lake/scripts/build.mjs'), /recordAliases\([^\n]*CANON_BY_QID\.get\(q\)\?\.aliases \?\? aliasOverride\.get\(q\)\)/);
 });
 
 test('index rows: a description longer than 80 characters is cut at a word and ends "…"', () => {
@@ -1742,4 +1743,33 @@ test('committed lake: names held against Wikidata’s move to multilingual alias
   // Two names a book or a reader uses that the list had left out.
   assert.ok(recs.get('Q1761621').aliases.includes('sea power'));
   assert.ok(recs.get('Q7184').aliases.includes('North Atlantic Treaty Organization'));
+});
+
+// Names the lake keeps where Wikidata's English label or aliases stand vandalised (build.mjs LABEL_OVERRIDES and
+// ALIAS_OVERRIDES; the second readers of the refresh mend, 3 December 2026): the full build of that day read "la
+// bombilla" for the light bulb, the town's Arabic name for the Siege of Kobanî, "oujadisme", and for the SARS outbreak
+// an alias in Spanish that claims 80,000 deaths in Spain.
+test('committed lake: three labels and two alias lists held against vandalised Wikidata names', () => {
+  const recs = lakeRecords();
+  const src = text('lake/scripts/build.mjs');
+  assert.match(src, /CANON_BY_QID\.get\(q\)\?\.aliases \?\? aliasOverride\.get\(q\)/);
+  // The holds are pinned in the source; the data is checked where the entry is still in the lake (an entry with no
+  // mention of its own, as Poujadisme, leaves it when the entry that names it does: the second reader, 3 December).
+  for (const [q, label] of [['Q47616', 'incandescent light bulb'], ['Q15055256', 'Poujadisme'], ['Q18071930', 'Siege of Kobanî']]) {
+    assert.ok(src.includes(`q: '${q}', label: '${label}'`), `${q}: held in LABEL_OVERRIDES`);
+    const r = recs.get(q);
+    if (r) assert.equal(r.label, label, q);
+  }
+  for (const q of ['Q18071930', 'Q834456']) assert.ok(src.includes(`q: '${q}', names: [`), `${q}: in ALIAS_OVERRIDES`);
+  const kobani = recs.get('Q18071930'), sars = recs.get('Q834456');
+  if (kobani) {
+    for (const n of ['Siege of Kobani', 'Siege of Kobane', 'Battle of Kobanê', 'Battle of Kobani', 'Battle of Kobane']) assert.ok(kobani.aliases.includes(n), `Kobanî: ${n}`);
+    assert.ok(!kobani.aliases.some(n => /alarab/i.test(n)), 'no broken name of the siege');
+  }
+  if (sars) {
+    assert.ok(sars.aliases.includes('SARS outbreak'));
+    assert.ok(![sars.label, ...sars.aliases].some(n => /muertos|Consalud/i.test(n)), 'no sentence among the outbreak’s names');
+  }
+  const rows = new Map(read('lake/data/index.json').rows.map(r => [r[0], r]));
+  for (const q of ['Q18071930', 'Q834456']) assert.ok(!(rows.get(q)?.[5] ?? []).some(n => /alarab|muertos|Consalud/i.test(n)), `${q}: the index row`);
 });

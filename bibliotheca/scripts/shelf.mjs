@@ -1051,8 +1051,9 @@ export const SHELF = [
     lower: ['continued'],
     // The book's own "degree of capitalism" is how roundabout a process of production is, and "the joint capitalism of
     // the worker" his share in owning capital: neither is capitalism the economic system (its "Capitalism and
-    // Socialism" is).
-    decisions: { ...untag('degree of capitalism', 'degrees of capitalism', 'joint capitalism', 'degrees of “Capitalism') },
+    // Socialism" is). Wikidata's alias "The African" for Alfonso XIII (born 1886) loses its "The" and matches the
+    // adjective of Book I's "An African tribe".
+    decisions: { ...untag('degree of capitalism', 'degrees of capitalism', 'joint capitalism', 'degrees of “Capitalism', 'African') },
   }),
   /* Carl Menger's essay on the origin of money, written for The Economic Journal and published there in Caroline A.
      Foley's translation (vol. 2, no. 6, June 1892, pp. 239–255), signed "Karl Menger". No transcription of it is free to

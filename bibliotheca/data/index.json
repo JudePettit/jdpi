@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-26T07:31:56.825Z",
+ "generated": "2026-12-03T21:48:52.250Z",
  "books": [
   {
    "slug": "the-prince",
@@ -15,7 +15,7 @@
    "chapters": 27,
    "paragraphs": 254,
    "terms": 572,
-   "generated": "2026-11-25T20:41:43.977Z"
+   "generated": "2026-12-03T21:48:14.085Z"
   },
   {
    "slug": "peloponnesian-war",
@@ -31,7 +31,7 @@
    "chapters": 26,
    "paragraphs": 998,
    "terms": 1127,
-   "generated": "2026-11-25T20:41:40.585Z"
+   "generated": "2026-12-03T21:48:16.368Z"
   },
   {
    "slug": "origin-of-species",
@@ -47,7 +47,7 @@
    "chapters": 16,
    "paragraphs": 972,
    "terms": 274,
-   "generated": "2026-11-26T07:30:36.373Z"
+   "generated": "2026-12-03T21:48:18.732Z"
   },
   {
    "slug": "wealth-of-nations-1",
@@ -63,7 +63,7 @@
    "chapters": 22,
    "paragraphs": 950,
    "terms": 713,
-   "generated": "2026-11-25T20:41:48.191Z",
+   "generated": "2026-12-03T21:48:20.994Z",
    "set": {
     "slug": "wealth-of-nations",
     "title": "The Wealth of Nations",
@@ -85,7 +85,7 @@
    "chapters": 14,
    "paragraphs": 1194,
    "terms": 1212,
-   "generated": "2026-11-25T20:41:55.272Z",
+   "generated": "2026-12-03T21:48:23.198Z",
    "set": {
     "slug": "wealth-of-nations",
     "title": "The Wealth of Nations",
@@ -107,7 +107,7 @@
    "chapters": 16,
    "paragraphs": 2415,
    "terms": 1548,
-   "generated": "2026-11-26T07:30:49.130Z",
+   "generated": "2026-12-03T21:48:25.592Z",
    "set": {
     "slug": "decline-and-fall",
     "title": "The History of the Decline and Fall of the Roman Empire",
@@ -129,7 +129,7 @@
    "chapters": 11,
    "paragraphs": 2082,
    "terms": 847,
-   "generated": "2026-11-25T20:41:01.482Z",
+   "generated": "2026-12-03T21:48:28.148Z",
    "set": {
     "slug": "decline-and-fall",
     "title": "The History of the Decline and Fall of the Roman Empire",
@@ -151,7 +151,7 @@
    "chapters": 12,
    "paragraphs": 1718,
    "terms": 909,
-   "generated": "2026-11-25T20:41:09.108Z",
+   "generated": "2026-12-03T21:48:30.538Z",
    "set": {
     "slug": "decline-and-fall",
     "title": "The History of the Decline and Fall of the Roman Empire",
@@ -173,7 +173,7 @@
    "chapters": 10,
    "paragraphs": 1642,
    "terms": 1068,
-   "generated": "2026-11-25T20:41:16.964Z",
+   "generated": "2026-12-03T21:48:32.950Z",
    "set": {
     "slug": "decline-and-fall",
     "title": "The History of the Decline and Fall of the Roman Empire",
@@ -195,7 +195,7 @@
    "chapters": 10,
    "paragraphs": 1698,
    "terms": 1017,
-   "generated": "2026-11-25T21:09:47.390Z",
+   "generated": "2026-12-03T21:48:35.409Z",
    "set": {
     "slug": "decline-and-fall",
     "title": "The History of the Decline and Fall of the Roman Empire",
@@ -217,7 +217,7 @@
    "chapters": 13,
    "paragraphs": 1520,
    "terms": 965,
-   "generated": "2026-11-25T20:41:29.502Z",
+   "generated": "2026-12-03T21:48:37.677Z",
    "set": {
     "slug": "decline-and-fall",
     "title": "The History of the Decline and Fall of the Roman Empire",
@@ -238,8 +238,8 @@
    "words": 291958,
    "chapters": 130,
    "paragraphs": 3210,
-   "terms": 308,
-   "generated": "2026-11-25T20:41:36.494Z"
+   "terms": 316,
+   "generated": "2026-12-03T21:48:40.185Z"
   },
   {
    "slug": "communist-manifesto",
@@ -255,7 +255,7 @@
    "chapters": 5,
    "paragraphs": 243,
    "terms": 92,
-   "generated": "2026-11-25T20:40:47.164Z"
+   "generated": "2026-12-03T21:48:41.860Z"
   },
   {
    "slug": "capital-and-interest",
@@ -271,7 +271,7 @@
    "chapters": 31,
    "paragraphs": 1736,
    "terms": 455,
-   "generated": "2026-11-25T20:40:44.298Z"
+   "generated": "2026-12-03T21:48:44.036Z"
   },
   {
    "slug": "positive-theory-of-capital",
@@ -287,7 +287,7 @@
    "chapters": 53,
    "paragraphs": 1146,
    "terms": 112,
-   "generated": "2026-11-21T06:20:13.548Z"
+   "generated": "2026-12-03T21:48:46.264Z"
   },
   {
    "slug": "origin-of-money",
@@ -303,7 +303,7 @@
    "chapters": 9,
    "paragraphs": 67,
    "terms": 7,
-   "generated": "2026-11-21T06:20:15.347Z"
+   "generated": "2026-12-03T21:48:48.002Z"
   },
   {
    "slug": "karl-marx-and-the-close-of-his-system",
@@ -319,7 +319,7 @@
    "chapters": 6,
    "paragraphs": 325,
    "terms": 369,
-   "generated": "2026-11-21T06:20:18.362Z"
+   "generated": "2026-12-03T21:48:49.886Z"
   },
   {
    "slug": "natural-value",
@@ -335,7 +335,7 @@
    "chapters": 68,
    "paragraphs": 670,
    "terms": 157,
-   "generated": "2026-11-21T06:20:20.614Z"
+   "generated": "2026-12-03T21:48:51.893Z"
   }
  ]
 }

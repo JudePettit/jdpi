@@ -803,9 +803,16 @@ test('page: Highbrowse shows the Wikipedia flag beside ⚠ as the table gives it
   await slow.goto(`${BASE}/highbrowse/`, { waitUntil: 'domcontentloaded', timeout: 30000 });
   await slow.waitForSelector('html[data-ready="1"]', { timeout: 30000 });
   assert.equal(await slow.evaluate(() => document.documentElement.dataset.rsp), undefined, 'drawn while the table is held back');
+  // Mended 2 December 2026: the week's panel is opened while the table is still held back, as the first part of this
+  // test opens it. "Today" holds no Political Briefing headline, and so no flag to fill in, when that briefing's refresh is
+  // more than a day late (it was, from 30 November 18:58 UTC): that failed here and held back every deploy.
+  await slow.click('#tab-week');
+  await slow.waitForSelector('#panel-week .story', { timeout: 20000 });
+  assert.equal(await slow.evaluate(() => document.documentElement.dataset.rsp), undefined, 'the week is drawn while the table is held back');
+  assert.ok(await slow.locator('#panel-week .rsp-slot').count() > 0, 'the week has flags waiting for the table');
   release();
   await slow.waitForSelector('html[data-rsp="ok"]', { timeout: 20000 });
   assert.equal(await slow.locator('.rsp-slot').count(), 0);
-  assert.ok(await slow.locator('a.rsp').count() > 0, 'the flags filled in');
+  assert.ok(await slow.locator('#panel-week a.rsp').count() > 0, 'the week’s flags filled in');
   await slow.close();
 });

@@ -183,6 +183,35 @@ test('tagger: tagBook fills every paragraph and the report names the top entitie
   for (const s of ['3 terms, 3 entities', 'Roman Republic', 'Skipped by the era rule (first dated after 1532', 'Louis Aragon', '"Switzers" → Q435583 Old Swiss Confederacy (1 matches)']) assert.ok(r.includes(s), `report has: ${s}`);
 });
 
+test('tagger: a name the book writes mostly in lower case is a common word of the book, not a term, unless the shelf names it', () => {
+  // The refresh of 3 December 2026 brought in Q2059879, "Proletariat", a Polish party founded in 1882, and the tagger
+  // gave it the Communist Manifesto's three capitalised "Proletariat" (the class: 65 times in lower case). A one-word
+  // label is its own full name, so the era rule let it through; the book's own usage (caseCounts) is what tells.
+  const party = entity('Q2059879', 'Proletariat', 'party', [], { founded: '1882' });
+  const lake = new Map([...LAKE, party]);
+  const para = (id, text) => ({ id, text, terms: [] });
+  const manifesto = () => ({ title: 'M', chapters: [{ n: 1, paragraphs: [
+    para('c01-p01', 'The history of the proletariat is short, and the proletariat grows; the proletariat of Rome was idle.'),
+    para('c01-p02', 'Society splits into two classes, Bourgeoisie and Proletariat, and the proletariat rises.'),
+    para('c01-p03', 'Proletariat and bourgeois face each other, and the proletariat has nothing to lose but Rome.'),
+  ] }] });
+  const tagged = (book, decisions = {}, l = lake) => { tagBook(book, buildAliasIndex(l, { decisions }), { year: 1848 }); return book.chapters[0].paragraphs.flatMap(p => p.terms.map(t => [p.text.slice(t.s, t.e), t.qid])); };
+  // Without the book's counts the hazard is plain: the exact full name passes the era rule.
+  assert.deepEqual(spans('two classes, Bourgeoisie and Proletariat', buildAliasIndex(lake), { year: 1848 }), [['Proletariat', 'Q2059879']]);
+  // With them: neither the mid-sentence nor the sentence-opening "Proletariat" is the party; Rome, a name, still is.
+  assert.deepEqual(tagged(manifesto()), [['Rome', 'Q17167'], ['Rome', 'Q17167']]);
+  // A shelf decision that names the string is a human's word that the book means the entity there.
+  assert.deepEqual(tagged(manifesto(), { Proletariat: 'Q2059879' }).filter(([s]) => s === 'Proletariat'), [['Proletariat', 'Q2059879'], ['Proletariat', 'Q2059879']]);
+  // The idea whose own name is the word in lower case may still be the term, capitalised or not.
+  // (Q132603 is Wikidata's proletariat, the class; the Master Index has no entry for it today.)
+  const idea = entity('Q132603', 'proletariat', 'idea', [], {});
+  assert.deepEqual(tagged(manifesto(), {}, new Map([...lake, idea])).filter(([, q]) => q !== 'Q17167'), [
+    ...Array(3).fill(['proletariat', 'Q132603']), ['Proletariat', 'Q132603'], ['proletariat', 'Q132603'], ['Proletariat', 'Q132603'], ['proletariat', 'Q132603']]);
+  // A name the book writes with its capital in mid-sentence as often as not stays a name.
+  const named = { title: 'N', chapters: [{ n: 1, paragraphs: [para('c01-p01', 'In 1882 the Proletariat was founded; the proletariat of Warsaw joined the Proletariat.')] }] };
+  assert.deepEqual(tagged(named), [['Proletariat', 'Q2059879'], ['Proletariat', 'Q2059879']]);
+});
+
 // ---- splitWork (build-book.mjs): the layouts the other books need, each on a file in little of the shape it reads.
 const gutenberg = (...lines) => ['*** START OF THE PROJECT GUTENBERG EBOOK A TEST ***', '', ...lines, '', '*** END OF THE PROJECT GUTENBERG EBOOK A TEST ***'].join('\r\n');
 const summary = chapters => chapters.map(c => [c.n, c.heading, c.title, ...(c.part ? [c.part] : [])]);

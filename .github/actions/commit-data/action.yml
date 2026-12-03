@@ -2,7 +2,8 @@ name: Commit data
 description: >-
   Stages the given paths and, if anything in them changed, commits and pushes to the branch the workflow runs on.
   When another workflow pushed first, the commit is rebased onto it and the push retried; a conflict, or a fifth
-  failed attempt, fails the step, so the run goes red instead of losing the refresh quietly.
+  failed attempt, fails the step, so the run goes red instead of losing the refresh quietly. A tracked file left
+  changed outside the paths fails it at once, by name, since the rebase cannot start while it is there.
 inputs:
   paths:
     description: Paths to stage, separated by spaces or new lines. Files deleted inside them are staged too.
@@ -37,6 +38,14 @@ runs:
         git commit -q -m "$MESSAGE"
         # Leaves the paths as the branch has them, so a later step in the same job starts from a clean tree.
         undo() { git reset -q --mixed HEAD~1; git checkout -q -- "${stage[@]}"; git clean -fdq -- "${stage[@]}"; }
+        # A tracked file changed outside the paths stops git pull --rebase before it starts, and waiting cannot clear it:
+        # name the files and stop now. Until 3 December 2026 this step retried five times and named nothing (War Focus,
+        # 2 December 2026: lake/scripts/summary-cache.json, which its lake build writes, was not in its paths).
+        left=$(git status --porcelain --untracked-files=no | cut -c4- | tr '\n' ' ')
+        if [ -n "$left" ]; then
+          echo "::error::Files changed outside the paths this step commits: ${left}. Add them to paths, or put them back in an earlier step; the refresh was dropped."
+          undo; exit 1
+        fi
         for attempt in 1 2 3 4 5; do
           if git pull --rebase -q origin "$BRANCH" && git push origin "HEAD:$BRANCH"; then
             echo "Committed and pushed: $MESSAGE"; exit 0

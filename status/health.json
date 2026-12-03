@@ -1,18 +1,8 @@
 {
-  "generated": "2026-12-02T07:08:13.305Z",
+  "generated": "2026-12-03T11:52:44.253Z",
   "ok": false,
-  "problems": 5,
+  "problems": 4,
   "failing": [
-    {
-      "name": "Political Briefing refresh",
-      "what": "briefing-refresh.yml",
-      "detail": "last scheduled run failure on 2026-12-02 02:03 UTC: https://github.com/JudePettit/jdpi/actions/runs/46792131738"
-    },
-    {
-      "name": "Calendars and Integration Hub refresh",
-      "what": "calendar-refresh.yml",
-      "detail": "last scheduled run failure on 2026-12-01 23:59 UTC: https://github.com/JudePettit/jdpi/actions/runs/46774880973"
-    },
     {
       "name": "Realtime Battlefield refresh",
       "what": "battlefield-refresh.yml",
@@ -27,7 +17,12 @@
       "name": "War Focus refresh",
       "what": "warfocus-refresh.yml",
       "detail": "last scheduled run failure on 2026-12-02 04:49 UTC: https://github.com/JudePettit/jdpi/actions/runs/46812562761"
+    },
+    {
+      "name": "Master Index refresh",
+      "what": "lake-refresh.yml",
+      "detail": "last scheduled run failure on 2026-12-03 05:52 UTC: https://github.com/JudePettit/jdpi/actions/runs/47045721736"
     }
   ],
-  "run": "https://github.com/JudePettit/jdpi/actions/runs/46830157249"
+  "run": "https://github.com/JudePettit/jdpi/actions/runs/47100096436"
 }

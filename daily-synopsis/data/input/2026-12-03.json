@@ -1,0 +1,1138 @@
+{
+ "format": "vm-daily-synopsis-input/1",
+ "day": "2026-12-03",
+ "id": "2026-12-03-416b5d3f7deb",
+ "generated": "2026-12-03T10:21:48.293Z",
+ "window": {
+  "from": "2026-12-02T06:58:39.635Z",
+  "to": "2026-12-03T06:58:39.635Z"
+ },
+ "storeGenerated": "2026-12-03T06:58:39.635Z",
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 15,
+   "sides": {
+    "far_left": 1,
+    "left": 3,
+    "centre": 6,
+    "right": 1,
+    "far_right": 4
+   },
+   "written5": true,
+   "lead": "s1-14",
+   "items": [
+    {
+     "id": "s1-1",
+     "side": "far_left",
+     "outlet": "Truthout",
+     "outletId": "truthout",
+     "caution": false,
+     "access": "free",
+     "headline": "Congress Passes Bill to Force Release of More Epstein Files, Sending It to Trump",
+     "url": "https://truthout.org/articles/congress-passes-bill-to-force-release-of-more-epstein-files-sending-it-to-trump/",
+     "published": "2026-12-02T21:47:02.000Z",
+     "summary": "“The victims deserve justice that they're not getting,” said Kentucky Rep. Thomas Massie ahead of the vote."
+    },
+    {
+     "id": "s1-2",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "Trump on Edge as Senate Passes Epstein Files Bill Despite His Plea",
+     "url": "https://newrepublic.com/post/218532/trump-senate-passes-epstein-files-bill-despite-plea",
+     "published": "2026-12-02T20:25:03.000Z",
+     "summary": "President Trump could be on the verge of a meltdown over a new Epstein files bill headed to his desk. Senate Republicans refused to block the Epstein Files Transparency Act II on Wednesday, and the bill ended up passing unanimously. Now mem"
+    },
+    {
+     "id": "s1-3",
+     "side": "left",
+     "outlet": "Vox",
+     "outletId": "vox",
+     "caution": false,
+     "access": "paid",
+     "headline": "The new bill to release more Epstein files, briefly explained",
+     "url": "https://www.vox.com/the-logoff-newsletter-trump/513069/congress-massie-trump-epstein-files-transparency-act-ii",
+     "published": "2026-12-02T23:00:00.000Z",
+     "summary": "This story appeared in The Logoff, a daily newsletter that helps you stay informed about the Trump administration without letting political news take over your life. Subscribe here. Welcome to The Logoff: The Jeffrey Epstein scandal is back"
+    },
+    {
+     "id": "s1-4",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Epstein files bill heads to Trump’s desk after passing in the Senate",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/senate-epstein-files-bill-passes-trump-b3095622.html",
+     "published": "2026-12-02T17:50:41.000Z",
+     "summary": "Trump’s Justice Department previously criticized the legislation as deeply flawed"
+    },
+    {
+     "id": "s1-5",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "Here Are All 4 Republicans Who Voted Against Second Epstein Files Act",
+     "url": "https://newrepublic.com/post/218497/four-republicans-voted-against-second-epstein-files-act",
+     "published": "2026-12-02T14:04:06.000Z",
+     "summary": "The House overwhelmingly passed a second Epstein Files Transparency Act Tuesday—with four notable exceptions. Four Republicans still cast “no” votes for the bill, which would allow victims of serial child sex offender Jeffrey Epstein and me"
+    },
+    {
+     "id": "s1-6",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Senate passes new Epstein bill, sends it to Trump",
+     "url": "https://www.upi.com/Top_News/US/2026/12/02/senate-passes-new-epstein-files-bill/5691796238705/",
+     "published": "2026-12-02T19:37:08.000Z",
+     "summary": "The Senate unanimously passed a new bill that allows multiple parties to sue over files related to the late convicted sex offender Jeffrey Epstein."
+    },
+    {
+     "id": "s1-7",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Bill to release more Epstein files awaits Trump signature after unanimously passing Senate",
+     "url": "https://www.france24.com/en/americas/20261202-us-senate-unanimously-passes-bill-to-release-more-epstein-files-sends-to-trump",
+     "published": "2026-12-02T17:05:21.000Z",
+     "summary": "The US Senate unanimously approved a proposal on Wednesday to force the release of more files related to the late convicted sex offender Jeffrey Epstein, leaving President Donald Trump to decide whether to sign it and reigniting a controver"
+    },
+    {
+     "id": "s1-8",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "US Congress sends bill to force release of more Epstein files to Trump after it's passed in the Senate",
+     "url": "https://www.euronews.com/2026/12/03/us-congress-sends-bill-to-force-release-of-more-epstein-files-to-trump-after-its-passed-in",
+     "published": "2026-12-03T04:12:37.000Z",
+     "summary": "The Senate approved the Epstein Files Transparency Act II by unanimous consent, with no recorded vote, a day after it cleared the House of Representatives by an overwhelming 419-4 vote. It now goes to Trump, who has not said whether he will"
+    },
+    {
+     "id": "s1-9",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Senate unanimously passes expanded Epstein Transparency Act, sends it to Trump",
+     "url": "https://www.cnbc.com/2026/12/02/senate-epstein-files-bill-trump.html",
+     "published": "2026-12-02T18:15:59.000Z",
+     "summary": "The Justice Department has withheld about 3 million pages of documents related to sex offender Jeffrey Epstein, citing various reasons."
+    },
+    {
+     "id": "s1-10",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "US Congress seeks further 'Epstein files' release",
+     "url": "https://www.dw.com/en/us-congress-seeks-further-epstein-files-release/a-80122636?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-02T19:43:00.000Z",
+     "summary": "The latest push that could lead to the release of further Epstein files sailed through Congress with almost no resistance from either party. That puts it on the desk of President Donald Trump, who features in the files."
+    },
+    {
+     "id": "s1-11",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Here’s what’s in the new Epstein Transparency bill passed by Congress",
+     "url": "https://thehill.com/homenews/senate/6255178-congress-epstein-transparency-act-2-explained/",
+     "published": "2026-12-02T23:01:53.000Z",
+     "summary": "The second Epstein Files Transparency Act passed the Senate on Wednesday in a fast-tracked vote and is now headed to President Trump’s desk. But what makes the bill different from its predecessor? The 2026 bill would entitle state attorneys"
+    },
+    {
+     "id": "s1-12",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Nancy Mace on Epstein bill: ‘People need to go to f‑‑‑ing prison’",
+     "url": "https://thehill.com/homenews/house/6255121-mace-epstein-files-transparency-act/",
+     "published": "2026-12-02T21:40:58.000Z",
+     "summary": "Rep. Nancy Mace (R-S.C.) said Wednesday that “people need to go to f‑‑‑ing prison” during a press conference for a new bill centered around files linked to convicted sex offender Jeffrey Epstein. “The way that the Epstein victims have been"
+    },
+    {
+     "id": "s1-13",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Congress passes Epstein files bill that could put federal officials at risk of criminal prosecution",
+     "url": "https://www.foxnews.com/politics/congress-passes-epstein-files-bill-federal-officials-risk-criminal-prosecution",
+     "published": "2026-12-02T17:10:50.000Z",
+     "summary": "The Senate passed the Epstein Files Transparency Act II, letting survivors, lawmakers and states sue the DOJ in federal court over Jeffrey Epstein files."
+    },
+    {
+     "id": "s1-14",
+     "side": "far_right",
+     "outlet": "WND",
+     "outletId": "wnd",
+     "caution": true,
+     "access": "free",
+     "headline": "WATCH: Second Epstein files transparency bill passes House, awaits vote in Senate",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQzlYVUxXdnFDSk1vY3ZUMk5nUGpRQ2pqU3dPWWJUMmNFeExLZ3lvRm5vMmxzX0EySy1BQTM2SlAyVTExU3p4TDA2dU5wR1pQMHhpOWdlZ0RVS3hxRFcxWjA0WWZpdmdvMUJwQzlzcjVUR0FITnM5MEtpZzZHMXVaWlZGeUh0Vk8tUjZSRTZoRQ?oc=5",
+     "published": "2026-12-02T14:32:12.000Z",
+     "summary": "WATCH: Second Epstein files transparency bill passes House, awaits vote in Senate WorldNetDaily"
+    },
+    {
+     "id": "s1-15",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Senate Unanimously Passes Second Epstein Files Transparency Act",
+     "url": "https://www.breitbart.com/politics/2026/12/02/senate-unanimously-passes-second-epstein-files-transparency-act/",
+     "published": "2026-12-02T20:16:06.000Z",
+     "summary": "The Senate unanimously passed a second bill that will require the Department of Justice (DOJ) to release additional files on Jeffrey Epstein. The post Senate Unanimously Passes Second Epstein Files Transparency Act appeared first on Breitba"
+    },
+    {
+     "id": "s1-16",
+     "side": "far_right",
+     "outlet": "The National Pulse",
+     "outletId": "nationalpulse",
+     "caution": true,
+     "access": "free",
+     "headline": "Senate Passes Epstein Files Act II Unanimously, Sending It to Trump’s Desk.",
+     "url": "https://thenationalpulse.com/2026/12/02/senate-passes-epstein-files-act-ii-unanimously/",
+     "published": "2026-12-02T18:18:53.000Z",
+     "summary": "The Senate passed the Epstein Files Transparency Act II unanimously on Wednesday, a day after the House backed it 419 to 4. President Donald J. Trump now decides whether to sign it. If he does, state attorneys general, survivors, and member"
+    },
+    {
+     "id": "s1-17",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Congress approves new bipartisan bill to compel release of remaining Epstein records",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcGNFS18zdzREV0ozWncxS1BIYzd0QzJPQ0dmTmR1VU0xRmtFU2tYNDZzQ2VrWm5ZSEhVN2dfeW5ISzhIVzhBVm9Ec0Y2VUlDUVNaUDd6cTVJT0o2d0tJVVdyZ0FfV19NTFkwRlpuWDJyNmJYSWwyYjRubVB1cnQ4MDE3WGJVb3hmN3ljTjRVR2ZBV2RQWEIwUlpnT2VaVE5STGc3ZmJRRDhlV1hSZG9pbGhtV3UzQQ?oc=5",
+     "published": "2026-12-03T04:24:05.000Z",
+     "summary": "Congress approves new bipartisan bill to compel release of remaining Epstein records One America News Network"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 12,
+   "sides": {
+    "far_left": 1,
+    "left": 1,
+    "centre": 4,
+    "right": 3,
+    "far_right": 3
+   },
+   "written5": true,
+   "lead": "s2-3",
+   "items": [
+    {
+     "id": "s2-1",
+     "side": "far_left",
+     "outlet": "The Nation",
+     "outletId": "thenation",
+     "caution": false,
+     "access": "metered",
+     "headline": "Warren Buffett: A Plutocrat Against Oligarchy",
+     "url": "https://www.thenation.com/article/politics/warren-buffett-estate-tax-wealth-inequality/",
+     "published": "2026-12-02T17:53:37.000Z",
+     "summary": "Chuck Collins He believed wealthy people should pay their fair share of taxes. The post Warren Buffett: A Plutocrat Against Oligarchy appeared first on The Nation."
+    },
+    {
+     "id": "s2-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "LeBron James pays emotional tribute to ‘dear friend’ Warren Buffett after billionaire’s death at 96",
+     "url": "https://www.independent.co.uk/news/world/americas/warren-buffett-dead-lebron-james-tribute-b3095576.html",
+     "published": "2026-12-02T16:06:16.000Z",
+     "summary": "LeBron James and Warren Buffett first met over a cheeseburger back in 2007"
+    },
+    {
+     "id": "s2-3",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Warren Buffett, the last value investor",
+     "url": "https://www.axios.com/2026/12/02/buffett-value-investor-stocks",
+     "published": "2026-12-02T10:10:06.000Z",
+     "summary": "Data: S&P Capital IQ; Chart: Matt Phillips/Axios Warren Buffett's death has severed the market's strongest link to the near-century-old investment style known as value investing. Why it matters: Pioneered by Buffett's mentor, Ben Graham, af"
+    },
+    {
+     "id": "s2-4",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Where will Warren Buffett's billions go?",
+     "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o",
+     "published": "2026-12-02T13:11:25.000Z",
+     "summary": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy."
+    },
+    {
+     "id": "s2-5",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+     "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko",
+     "published": "2026-12-02T09:37:40.000Z",
+     "summary": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away."
+    },
+    {
+     "id": "s2-6",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "The economic wisdom of Warren Buffett",
+     "url": "https://www.axios.com/2026/12/02/warren-buffett-economic-wisdom",
+     "published": "2026-12-02T16:58:09.000Z",
+     "summary": "If you were a regular reader of Warren Buffett's annual shareholder letters — and kept reading past the talk of insurance float, See's Candies and Borsheims jewelry store — you got a surprisingly rich crash course in the tectonic forces tha"
+    },
+    {
+     "id": "s2-7",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Warren Buffet:The billionaire investor has died at the age of 96",
+     "url": "https://www.france24.com/en/video/20261202-warren-buffet-the-billionaire-investor-has-died-at-the-age-of-96",
+     "published": "2026-12-02T16:10:59.000Z",
+     "summary": "Nicknamed the \"Oracle of Omaha,\" Buffett was one of the planet's richest people, worth more than $100bn when he retired earlier this year from his role as chairman of Berkshire Hathaway, according to the US magazine Forbes."
+    },
+    {
+     "id": "s2-8",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "LeBron James and other sports superstars remember the lessons Warren Buffett taught them",
+     "url": "https://www.cnbc.com/2026/12/02/lebron-james-and-alex-rodriguez-remember-warren-buffetts-lessons.html",
+     "published": "2026-12-02T20:02:19.000Z",
+     "summary": "Sports superstars LeBron James, Alex Rodriguez and Billie Jean King pay tribute to Warren Buffett for advice he gave them about money, life beyond athletics."
+    },
+    {
+     "id": "s2-9",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Ilhan Omar pushes back on calling Warren Buffett an American icon a day after his death",
+     "url": "https://www.foxnews.com/politics/ilhan-omar-pushes-back-calling-warren-buffett-american-icon-day-after-death",
+     "published": "2026-12-03T01:19:01.000Z",
+     "summary": "Ilhan Omar questioned whether Warren Buffett was an American icon after tributes highlighted his $75 billion in philanthrophy and Berkshire Hathaway legacy."
+    },
+    {
+     "id": "s2-10",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Nine investment lessons that could make YOU richer from Warren Buffett - the man who turned $1,000 into $61 MILLION",
+     "url": "https://www.dailymail.com/money/investing/article-16339709/Nine-investment-lessons-make-YOU-richer-Warren-Buffett-man-turned-1-000-61-MILLION.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-02T17:59:16.000Z",
+     "summary": "These simple rules that helped Warren Buffett to amass an estimated fortune of $160 billion and build a company, Berkshire Hathaway, worth $1.6 trillion."
+    },
+    {
+     "id": "s2-11",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "ROOKE: Warren Buffett Built A Dynasty For Everyone Except His Children",
+     "url": "https://dailycaller.com/2026/12/02/warren-buffett-inheritance-will-charity-children-kids-sons-daughters-no-money-generations",
+     "published": "2026-12-02T20:17:03.000Z",
+     "summary": "‘What is the point of any of his work if, in the end, he will fund other lineages outside his own’"
+    },
+    {
+     "id": "s2-12",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Warren Buffett’s death isn’t expected to lead to big changes at Berkshire Hathaway right away",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd202T1JnSjNtelhQTU9jcDNIVmdOOGx4M0xKWEJFb19JNXZMUUcxdHN0M0lFbGRLeE53YmVnUjBuREFQSDNZaldaSzN1NUxRSzZ4bHpVVWkwRFRMUnVSanRBOE5vaHBQNzV6U0dxS2VRdy1QaDVaSkZYeXl1eWVlR1J6OUZHUi1PRUQycGRkZ3RWOUJoR0VNN1N1aGtUamZnOWVMbF8wZFJOc0V4QTNwUWJRdmFBMXNSdzJxZFkyVQ?oc=5",
+     "published": "2026-12-02T16:00:13.000Z",
+     "summary": "Warren Buffett’s death isn’t expected to lead to big changes at Berkshire Hathaway right away One America News Network"
+    },
+    {
+     "id": "s2-13",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Watch: Ilhan Omar Laughs When Asked If Warren Buffett Was An American Icon",
+     "url": "https://www.zerohedge.com/political/breaking-ilhan-omar-laughs-when-asked-if-warren-buffett-was-american-icon",
+     "published": "2026-12-03T00:50:00.000Z",
+     "summary": "Watch: Ilhan Omar Laughs When Asked If Warren Buffett Was An American Icon Rep. Ilhan Omar (D-MN) refused to recognize legendary investor Warren Buffett as an \"American icon\" on Wednesday, just one day after the billionaire philanthropist d"
+    },
+    {
+     "id": "s2-14",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Breitbart Business Digest: Warren Buffett, the Monopolist Who Wanted Fewer People",
+     "url": "https://www.breitbart.com/economy/2026/12/02/breitbart-business-digest-warren-buffett-the-monopolist-who-wanted-fewer-people/",
+     "published": "2026-12-02T22:07:25.000Z",
+     "summary": "Warren Buffett vs. The People Warren Buffett, the world’s most admired investor, was a devotee of monopoly power who sought to use his fortune to limit the growth of humanity. Of these two ambitions, he was considerably better known for. Th"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 8,
+   "sides": {
+    "far_left": 0,
+    "left": 2,
+    "centre": 4,
+    "right": 1,
+    "far_right": 1
+   },
+   "written5": true,
+   "lead": "s3-4",
+   "items": [
+    {
+     "id": "s3-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Fort Hood shooter’s firing squad execution back on after appeals court criticizes judge who blocked it",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/nidal-hasan-firing-squad-execution-appeals-court-ruling-b3095811.html",
+     "published": "2026-12-02T23:03:26.000Z",
+     "summary": "Appeals court panel reverses judge’s decision that blocked Nidal Hasan’s killing, which could be first military firing squad execution in decades"
+    },
+    {
+     "id": "s3-2",
+     "side": "left",
+     "outlet": "The Intercept",
+     "outletId": "intercept",
+     "caution": false,
+     "access": "signup",
+     "headline": "Trump Is on the Verge of Executing Nidal Hasan by Firing Squad",
+     "url": "https://theintercept.com/2026/12/03/trump-fort-hood-nidal-hasan-execution-stay/",
+     "published": "2026-12-03T05:41:48.000Z",
+     "summary": "Despite an order allowing the Fort Hood shooter to challenge his case in federal court, the Trump administration plans to execute him on Saturday. The post Trump Is on the Verge of Executing Nidal Hasan by Firing Squad appeared first on The"
+    },
+    {
+     "id": "s3-3",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Hegseth has ex-Fox News staffer ‘running the Pentagon’ and ‘producing’ firing squad execution: report",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/hegseth-fox-news-pentagon-execution-b3095719.html",
+     "published": "2026-12-02T22:55:23.000Z",
+     "summary": "‘Every aspect of the experience…she wants to know about it,’ a source said of her involvement in the Fort Hood shooter’s planned execution"
+    },
+    {
+     "id": "s3-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Appeals court clears way for Fort Hood shooter’s execution by firing squad",
+     "url": "https://www.france24.com/en/americas/20261203-appeals-court-clears-way-for-fort-hood-shooter-execution-by-firing-squad",
+     "published": "2026-12-03T02:15:18.000Z",
+     "summary": "A US appeals court on Wednesday overturned a judge’s order blocking the scheduled execution of former Army major Nidal Hasan, convicted of killing 13 people at Fort Hood in 2009. Hasan’s lawyers said they would appeal to the Supreme Court,"
+    },
+    {
+     "id": "s3-5",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "US court clears way for Nidal Hasan's execution by firing squad",
+     "url": "https://www.dw.com/en/us-court-clears-way-for-nidal-hasan-s-execution-by-firing-squad/a-80125184?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-03T05:42:00.000Z",
+     "summary": "A federal appeals court overturned a ruling that had paused the execution of the former Army major convicted of killing 13 people at Fort Hood in 2009. Hasan has appealed the US Supreme Court for a temporary stay."
+    },
+    {
+     "id": "s3-6",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Appeals court lifts block on Fort Hood shooter’s execution",
+     "url": "https://thehill.com/regulation/court-battles/6255561-appeals-court-allows-hasan-execution/",
+     "published": "2026-12-02T23:43:03.000Z",
+     "summary": "A federal appeals court will allow the U.S. military to move forward with its planned Thursday firing-squad execution of Fort Hood shooter Army Maj. Nidal Hasan, reversing a lower court decision from earlier this week. Hasan, who was convi"
+    },
+    {
+     "id": "s3-7",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Mass killer set to be executed by firing squad on Saturday",
+     "url": "https://news.sky.com/story/fort-hood-shooter-nidal-hasan-set-to-be-executed-by-firing-squad-on-saturday-13619420",
+     "published": "2026-12-03T04:14:00.000Z",
+     "summary": "The planned firing squad execution of a former psychiatrist who killed 13 people on a military base will now take place on Saturday, the US army has said."
+    },
+    {
+     "id": "s3-8",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Fort Hood killer Nidal Hasan files emergency appeal to Supreme Court as he tries to stop his execution by firing squad",
+     "url": "https://www.dailymail.com/news/article-16340611/Fort-Hood-Nidal-Hasan-execution-on.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-03T06:48:30.000Z",
+     "summary": "Fort Hood killer Nidal Hasan has filed an emergency appeal to the Supreme Court in a last-ditch effort to stop his execution by firing squad."
+    },
+    {
+     "id": "s3-9",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "\"Hasan Shot Many Of Them In The Back\": Fort Hood Killer's Firing Squad Is Back On",
+     "url": "https://www.zerohedge.com/political/hasan-shot-many-them-back-fort-hood-killers-firing-squad-back",
+     "published": "2026-12-03T00:40:00.000Z",
+     "summary": "\"Hasan Shot Many Of Them In The Back\": Fort Hood Killer's Firing Squad Is Back On A federal appeals court on Wednesday threw out the stay that had pulled Fort Hood shooter Nidal Hasan off Thursday's execution schedule, ruling that the Trump"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 7,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 1,
+    "right": 1,
+    "far_right": 4
+   },
+   "written5": true,
+   "lead": "s4-4",
+   "items": [
+    {
+     "id": "s4-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump threatens to block ‘unfair’ John Wayne Airport name change",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-john-wayne-airport-name-removed-1971-comments-b3095712.html",
+     "published": "2026-12-02T20:07:04.000Z",
+     "summary": "The push to rename the airport gained momentum after county supervisors declined to induct Wayne into the Hall of Fame"
+    },
+    {
+     "id": "s4-2",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump condemns decision to strip John Wayne's name from California airport",
+     "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo",
+     "published": "2026-12-03T03:46:06.000Z",
+     "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport."
+    },
+    {
+     "id": "s4-3",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "California Dems claim axing John Wayne from airport helps economy as outrage mounts over 'woke' move",
+     "url": "https://www.foxnews.com/politics/california-dems-claim-axing-john-wayne-airport-helps-economy-outrage-mounts-woke-move",
+     "published": "2026-12-02T16:03:14.000Z",
+     "summary": "Supervisors say restoring Orange County Airport boosts business and tourism ahead of the LA28 Olympics as critics blast the John Wayne rename."
+    },
+    {
+     "id": "s4-4",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump Vows To Act After Orange County Strips John Wayne's Name From Airport",
+     "url": "https://www.zerohedge.com/political/trump-vows-act-after-orange-county-strips-john-waynes-name-airport",
+     "published": "2026-12-03T01:40:00.000Z",
+     "summary": "Trump Vows To Act After Orange County Strips John Wayne's Name From Airport Nine days after John Wayne died in 1979, the Orange County Board of Supervisors voted unanimously to rename Orange County Airport in his honor. The actor had lived"
+    },
+    {
+     "id": "s4-5",
+     "side": "far_right",
+     "outlet": "The National Pulse",
+     "outletId": "nationalpulse",
+     "caution": true,
+     "access": "free",
+     "headline": "Democrats Strip John Wayne’s Name From California Airport on Party-Line Vote.",
+     "url": "https://thenationalpulse.com/2026/12/02/democrats-strip-john-wayne-name-california-airport/",
+     "published": "2026-12-02T20:30:09.000Z",
+     "summary": "Orange County’s Democrat majority on the Board of Supervisors voted 3-2 on December 1 to remove John Wayne’s name from the county-owned airport, using a late-added motion that came with no cost estimate. The vote rescinds the 1979 resolutio"
+    },
+    {
+     "id": "s4-6",
+     "side": "far_right",
+     "outlet": "WND",
+     "outletId": "wnd",
+     "caution": true,
+     "access": "free",
+     "headline": "'100% against this move': Trump vows federal action after John Wayne's name stripped from Orange County airport",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOamlxNGs0VHo0aUFpeWw4aWlmUXc4WTZmVnA4V2JNeTV2ZzVzNU1FbWk0Q1RmTFVDR0xhV0d5MmoycE9Fd3oyZmpEX25ZemhzV1A0Rk5oaFJpelVIS2lvRDdtb1hDWVFaNUZLbENjUmx2TTQtdDJnME5LUnIwSXRlWFlR?oc=5",
+     "published": "2026-12-02T21:41:47.000Z",
+     "summary": "'100% against this move': Trump vows federal action after John Wayne's name stripped from Orange County airport WorldNetDaily"
+    },
+    {
+     "id": "s4-7",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Calif.: O.C. officials vote to drop John Wayne’s name from airport",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdFJmRjFwRmpjdDJma2EwMDVDUjJ2bG9zU3hrV2J1VV9TcnRhZGpMcmktN1hTUWFGUVhEY19NR1hxcmtDbVZOV01ma2FVcjFTWVo1NTh3bUxDSm9fX0N1WUR1N2pKYTlfRGk5bG9PTWJ0bEdkSlZBTEptZWdwYVgwOFlhVXFhQjY3clhqY3BrUWxPYjNEcVNnSw?oc=5",
+     "published": "2026-12-02T07:16:13.000Z",
+     "summary": "Calif.: O.C. officials vote to drop John Wayne’s name from airport One America News Network"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 7,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 3,
+    "right": 2,
+    "far_right": 1
+   },
+   "written5": true,
+   "lead": "s5-2",
+   "items": [
+    {
+     "id": "s5-1",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "Bernie Sanders Declares AI to Be a “National Emergency”",
+     "url": "https://newrepublic.com/post/218536/bernie-sanders-declares-ai-national-emergency",
+     "published": "2026-12-02T21:42:27.000Z",
+     "summary": "Senator Bernie Sanders has declared artificial intelligence a “national emergency.” The democratic socialist’s announcement came Wednesday afternoon during a Senate floor speech. “In my view, AI is a national emergency, and demands immediat"
+    },
+    {
+     "id": "s5-2",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Scoop: Sen. Bernie Sanders will declare AI a national emergency on the Senate floor Wednesday",
+     "url": "https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency",
+     "published": "2026-12-02T10:00:10.000Z",
+     "summary": "Sen. Bernie Sanders (I-Vt.) will declare AI a national emergency on the Senate floor Wednesday and call for immediate action, according to prepared remarks shared first with Axios. Why it matters: Sanders, a leading voice in the progressive"
+    },
+    {
+     "id": "s5-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Sen. Bernie Sanders to call for 'national emergency' over rapid AI development",
+     "url": "https://www.upi.com/Top_News/US/2026/12/02/Sanders-call-national-emergency-over-rapid-AI-development/1781796231060/",
+     "published": "2026-12-02T18:36:50.000Z",
+     "summary": "Sen. Bernie Sanders said Wednesday he will declare a \"national emergency\" over what he sees as a threat to humanity posed by rapid AI development."
+    },
+    {
+     "id": "s5-4",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Sanders on AI emergency declaration: Congress represents ‘ordinary Americans, not big tech oligarchs’",
+     "url": "https://thehill.com/homenews/senate/6254757-sanders-big-tech-oligarchs-ai-regulation/",
+     "published": "2026-12-02T20:16:19.000Z",
+     "summary": "Sen. Bernie Sanders (I-Vt.) called on his colleagues in Congress on Wednesday to act as part of his national emergency declaration on artificial intelligence, telling his fellow lawmakers they represent “ordinary Americans, not big tech oli"
+    },
+    {
+     "id": "s5-5",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Bernie Sanders calls AI a 'national emergency,' warns of grim outcomes",
+     "url": "https://www.foxnews.com/politics/bernie-sanders-calls-ai-national-emergency-warns-grim-outcomes",
+     "published": "2026-12-02T20:37:06.000Z",
+     "summary": "Sen. Bernie Sanders called AI a \"national emergency\" on the Senate floor, warning it could escape human control and urging Congress and Trump to act."
+    },
+    {
+     "id": "s5-6",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Sanders declares AI a ‘national emergency’ in social media screed",
+     "url": "https://www.washingtonexaminer.com/news/senate/4821079/bernie-sanders-artificial-intelligence-national-emergency/",
+     "published": "2026-12-03T01:18:52.000Z",
+     "summary": "Sen. Bernie Sanders (I-VT) on Wednesday claimed artificial intelligence is a “national emergency” in a lengthy statement posted to social media, as debate grows over what role the government should play in the rapidly developing technology."
+    },
+    {
+     "id": "s5-7",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Bernie Sanders Is Disappointed in Schumer's Election and Calls for Prioritization of Universal Health Care, Unions",
+     "url": "https://www.breitbart.com/politics/2026/12/02/bernie-sanders-is-disappointed-schumers-election-calls-for-prioritization-universal-health-care-unions/",
+     "published": "2026-12-02T19:10:45.000Z",
+     "summary": "Socialist Sen. Bernie Sanders (I-VT) said he is disappointed in the leadership election of Sen. Chuck Schumer (D-NY). The post Bernie Sanders Is Disappointed in Schumer’s Election and Calls for Prioritization of Universal Health Care, Union"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rank": 6,
+   "outlets": 6,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 1,
+    "right": 3,
+    "far_right": 2
+   },
+   "written5": false,
+   "lead": "s6-1",
+   "items": [
+    {
+     "id": "s6-1",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Democrat flips Ohio state House seat after county finds uncounted ballots",
+     "url": "https://thehill.com/homenews/campaign/6255241-lucas-county-uncounted-ballots/",
+     "published": "2026-12-02T22:16:43.000Z",
+     "summary": "A Democrat flipped a state House seat in Ohio after the district’s largest county admitted an error leading to the discovery of more than 2,500 uncounted ballots, the county board of elections said Tuesday. In the race for Ohio’s 44th state"
+    },
+    {
+     "id": "s6-2",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Ohio state House seat flips blue after more than 2,000 uncounted ballots discovered",
+     "url": "https://www.washingtonexaminer.com/news/campaigns/state/4820920/ohio-state-house-seat-uncounted-ballots/",
+     "published": "2026-12-03T00:38:22.000Z",
+     "summary": "A state House seat in Ohio seems to have passed into the Democratic Party’s control after election authorities announced this week they discovered thousands of previously uncounted ballots that reversed the apparent election results tabulat"
+    },
+    {
+     "id": "s6-3",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Newfound votes flip Ohio state House election result from Republican to Democrat",
+     "url": "https://www.foxnews.com/politics/newfound-votes-flip-ohio-state-house-election-result-republican-democrat",
+     "published": "2026-12-02T17:30:11.000Z",
+     "summary": "The result of an Ohio state House election contest flipped in the Democratic candidate's favor after the discovery that 2,567 ballots that had gone uncounted."
+    },
+    {
+     "id": "s6-4",
+     "side": "right",
+     "outlet": "New York Post",
+     "outletId": "nypost",
+     "caution": true,
+     "access": "free",
+     "headline": "Ohio county discovers results from over 2,500 ballots that went uncounted, flipping legislative seat",
+     "url": "https://nypost.com/2026/12/03/us-news/ohio-lucas-county-discovers-2500-uncounted-ballots-flipping-state-legislative-seat/",
+     "published": "2026-12-03T05:18:02.000Z",
+     "summary": "The mistake, which appears to have changed the winner of a state House seat from the Republican candidate to the Democrat, caps an already bruising election cycle for Ohio Republicans."
+    },
+    {
+     "id": "s6-5",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "ANOTHER ONE: Ohio State House Race Flips From Republican Victory to Democrat After Newly ‘Discovered’ Ballots",
+     "url": "https://www.thegatewaypundit.com/2026/12/another-one-ohio-state-house-race-flips-republican/",
+     "published": "2026-12-03T03:00:51.000Z",
+     "summary": "Here we go again. The post ANOTHER ONE: Ohio State House Race Flips From Republican Victory to Democrat After Newly ‘Discovered’ Ballots appeared first on The Gateway Pundit."
+    },
+    {
+     "id": "s6-6",
+     "side": "far_right",
+     "outlet": "TheBlaze",
+     "outletId": "blaze",
+     "caution": true,
+     "access": "unknown",
+     "headline": "'Complete disbelief': Republican challenges sudden 'discovery' of 2,567 ballots that flipped his Ohio House win",
+     "url": "https://www.theblaze.com/news/how-is-it-legal-ohio-certified-republicans-election-win-then-discovered-enough-ballots-to-change-the-outcome",
+     "published": "2026-12-02T18:00:00.000Z",
+     "summary": "A Republican in Ohio is demanding answers after the \"discovery\" of thousands of ballots turned his certified victory into a win for his Democratic opponent. Last week, Edward Schimmel — the Republican mayor of Northwood, Ohio — was certifie"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rank": 7,
+   "outlets": 5,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 4,
+    "right": 0,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s7-2",
+   "items": [
+    {
+     "id": "s7-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Ukraine-Russia war latest: 25 dead in ‘vile’ Russian attacks as opera house and German Embassy struck in Kyiv",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-nato-german-embassy-strikes-b3095859.html",
+     "published": "2026-12-03T06:35:43.000Z",
+     "summary": "Zelensky says Russia ‘deliberately’ targeted a busy bus station in central Kharkiv, killing at least six civilians"
+    },
+    {
+     "id": "s7-2",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Russian strikes kill at least two dozen across Ukraine, damage German embassy in Kyiv",
+     "url": "https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv",
+     "published": "2026-12-02T16:30:06.000Z",
+     "summary": "At least 24 people were killed in Russian drone and missile attacks across Ukraine on Wednesday that started a fire near the Ukrainian capital's landmark opera house and damaged the German embassy."
+    },
+    {
+     "id": "s7-3",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Russian attack on Kyiv kills at least eight, wounds 27 and damages German embassy",
+     "url": "https://www.euronews.com/2026/12/02/russian-drone-crashes-near-german-embassy-in-kyiv-damaging-nearby-opera-house",
+     "published": "2026-12-02T15:28:22.000Z",
+     "summary": "A Russian drone reportedly crashed near the German embassy in Kyiv, with eyewitnesses saying several windowpanes were shattered in the incident."
+    },
+    {
+     "id": "s7-4",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+     "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo",
+     "published": "2026-12-03T00:15:42.000Z",
+     "summary": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\"."
+    },
+    {
+     "id": "s7-5",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Ukraine: Drone strike sparks fire near German Embassy in Kyiv",
+     "url": "https://www.dw.com/en/ukraine-drone-strike-sparks-fire-near-german-embassy-in-kyiv/a-80116890?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-02T15:14:00.000Z",
+     "summary": "Volodymyr Zelenskyy said at least eight people were killed in a Russian drone strike that damaged Germany's embassy. The strike came amid Russian attacks across Ukraine that killed at least 24 people."
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rank": 8,
+   "outlets": 4,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 1,
+    "right": 0,
+    "far_right": 2
+   },
+   "written5": true,
+   "lead": "s8-1",
+   "items": [
+    {
+     "id": "s8-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Duffy calls for more FAA oversight of contractors to prevent another ground stop",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/sean-duffy-faa-ground-stop-contractors-b3095757.html",
+     "published": "2026-12-02T22:02:19.000Z",
+     "summary": "After the nationwide meltdown last month, Duffy nearly doubled his funding request for the FAA to $50 billion"
+    },
+    {
+     "id": "s8-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Duffy passes blame to contractor for FAA ground stop",
+     "url": "https://thehill.com/policy/transportation/6255077-duffy-blames-l3harris-groundstop/",
+     "published": "2026-12-02T21:06:20.000Z",
+     "summary": "Transportation Secretary Sean Duffy was grilled by senators Wednesday as he sought to shift the blame on a contractor for last month’s nationwide flight ground stop. During a two-hour hearing before the Senate Commerce, Science and Transpor"
+    },
+    {
+     "id": "s8-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Live updates: Supreme Court scrutinizes AR-15 ban; Duffy faces Senate on air traffic stop, FAA funding",
+     "url": "https://thehill.com/homenews/administration/6253019-live-updates-trump-supreme-court-congress/",
+     "published": "2026-12-02T18:09:39.000Z",
+     "summary": "The Supreme Court heard oral arguments Wednesday on assault weapons bans for the first time, bringing the debate over whether owning these guns should be protected under the Second Amendment back into the national spotlight. The court heard"
+    },
+    {
+     "id": "s8-4",
+     "side": "far_right",
+     "outlet": "WND",
+     "outletId": "wnd",
+     "caution": true,
+     "access": "free",
+     "headline": "WATCH: Sean Duffy testifies before Senate on how to 'prevent the next ground stop'",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa0dONU02d1hlQmNjZFo1OTZfenRINl9lRURSd0s2SFJuSlhaYnJiZjN3eWpXWG1LejUzZ1Vrd3lxWXQtMTJ2V0ZHTzlXR3lmYzFJWUJ2OHRGWUVUeVlZdFZIUkhDeG5oYk9aU2Q3SVhyeUlVMEdRLXR6T3NoM1RQbE9KUVo1UXcz?oc=5",
+     "published": "2026-12-02T15:21:10.000Z",
+     "summary": "WATCH: Sean Duffy testifies before Senate on how to 'prevent the next ground stop' WorldNetDaily"
+    },
+    {
+     "id": "s8-5",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Duffy testifies before Senate committee on last month’s nationwide ground stop",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUkRRM1VLemNhR2g1cktYS094SXBOWmYtZ1ItNzZLUUxVVDYzb3c1OFJTT1NnNEJvYmE2RFU4a0JYTjEyaFdYRG9GYW5udHJTMWMyWVZzRUZWVUp4LWV0Z1ZmZjgwakdTd1NHQjVITU1rejJKZ25mMXZOYzJlRTNmS3R5azlMZmRSTFFVUnVDQ2lvdUhYNVJ1bFZaSkZydHFFcEoxRG9UeTUyNy1J?oc=5",
+     "published": "2026-12-02T23:35:46.000Z",
+     "summary": "Duffy testifies before Senate committee on last month’s nationwide ground stop One America News Network"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rank": 9,
+   "outlets": 4,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 2,
+    "right": 0,
+    "far_right": 1
+   },
+   "written5": true,
+   "lead": "s9-2",
+   "items": [
+    {
+     "id": "s9-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "More than 500 prisoners accused of nearly 15,000 crimes face mass trial in El Salvador in anti-gang crackdown",
+     "url": "https://www.independent.co.uk/news/world/americas/el-salvador-gang-mass-trial-b3095601.html",
+     "published": "2026-12-02T18:51:41.000Z",
+     "summary": "Tens of thousands of people were detained when the country declared a national emergency in 2022 in a bid to tackle gang crime"
+    },
+    {
+     "id": "s9-2",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "El Salvador: Mass trial of more than 500 alleged gang members",
+     "url": "https://www.france24.com/en/video/20261202-el-salvador-mass-trial-of-more-than-500-alleged-gang-members",
+     "published": "2026-12-02T16:19:35.000Z",
+     "summary": "The mass trial of more than 500 alleged leaders of the powerful Barrio 18 gang began in El Salvador on Tuesday, with the defendants collectively accused of nearly 15,000 crimes. It is the second such mass trial in the country this year and"
+    },
+    {
+     "id": "s9-3",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "More than 560 alleged gang leaders face mass trial in El Salvador",
+     "url": "https://news.sky.com/story/more-than-560-alleged-gang-leaders-face-mass-trial-in-el-salvador-13619104",
+     "published": "2026-12-02T10:45:00.000Z",
+     "summary": "A mass trial of 564 people who are accused of being members of one of Central America's most powerful criminal gangs has started in El Salvador."
+    },
+    {
+     "id": "s9-4",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "El Salvador Begins Mass Trial for 563 Suspected Gang Criminals",
+     "url": "https://www.breitbart.com/crime/2026/12/02/el-salvador-begins-mass-trial-for-563-suspected-gang-criminals/",
+     "published": "2026-12-02T18:37:41.000Z",
+     "summary": "A court in El Salvador opened a new mass trial Tuesday against 563 individuals for their alleged leading role the deadly 18th Street gang. The post El Salvador Begins Mass Trial for 563 Suspected Gang Criminals appeared first on Breitbart."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rank": 10,
+   "outlets": 4,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 2,
+    "right": 2,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s10-1",
+   "items": [
+    {
+     "id": "s10-1",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Lutnick says he ‘has nothing to hide’, agrees to public hearing",
+     "url": "https://thehill.com/policy/technology/6255549-lutnick-scheduled-nvidia-hearing/",
+     "published": "2026-12-02T23:55:13.000Z",
+     "summary": "Commerce Secretary Howard Lutnick has agreed to appear for a public hearing concerning Nvidia’s national scandal, saying Wednesday that he “has nothing to hide.” It comes as Lutnick faced pushback from lawmakers over his decision to appear"
+    },
+    {
+     "id": "s10-2",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
+     "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+     "published": "2026-12-02T23:16:08.000Z",
+     "summary": "Commerce Secretary Howard Lutnick is scheduled to appear before the Senate banking committee Dec. 17 about Nvidia chip exports and potential diversion to China."
+    },
+    {
+     "id": "s10-3",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "‘Nothing To Hide’: Lutnick Agrees To Public Hearing After Threat From GOP Senator",
+     "url": "https://dailycaller.com/2026/12/02/howard-lutnick-senate-hearing-nvidia-chips-tim-scott",
+     "published": "2026-12-03T01:48:56.000Z",
+     "summary": "‘You guys want a public hearing?’"
+    },
+    {
+     "id": "s10-4",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Howard Lutnick calls for public Senate Nvidia hearing after GOP subpoena threats: 'I have nothing to hide'",
+     "url": "https://www.foxnews.com/politics/howard-lutnick-calls-public-senate-nvidia-hearing-gop-subpoena-threats-nothing-hide",
+     "published": "2026-12-03T00:04:17.000Z",
+     "summary": "Commerce Secretary Howard Lutnick says he has nothing to hide, pushing for a public Senate hearing on Nvidia AI chip exports to China. \"See you Dec. 17,\" he wrote."
+    }
+   ]
+  }
+ ]
+}

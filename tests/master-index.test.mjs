@@ -1774,6 +1774,37 @@ test('committed lake: three labels and two alias lists held against vandalised W
   for (const q of ['Q18071930', 'Q834456']) assert.ok(!(rows.get(q)?.[5] ?? []).some(n => /alarab|muertos|Consalud/i.test(n)), `${q}: the index row`);
 });
 
+// A name the lake keeps where Wikidata's English label lags its article's move (the second readers of War Focus's build,
+// 4 December 2026): the Rif Dimashq offensive of 2016 (Q26257653), labelled "(June–July 2016)" on Wikidata while its
+// article and War Focus name it "(June–October 2016)". The lake's hold is War Focus's name, so the two pages agree.
+test('lake: the Rif Dimashq offensive of 2016 is held under the name War Focus shows', async () => {
+  const src = text('lake/scripts/build.mjs');
+  const { NAMES } = await import('../battlefield/focus/scripts/names-kept.mjs');
+  const held = NAMES.Q26257653;
+  assert.equal(held, 'Rif Dimashq offensive (June–October 2016)');
+  assert.ok(src.includes(`{ q: 'Q26257653', label: '${held}', why: `), 'held in LABEL_OVERRIDES under War Focus\'s name');
+  assert.match(src, /const LABEL_HOLD = new Map\(\[\.\.\.LABEL_OVERRIDES, \.\.\.CANON_LABELS\]/);
+  // The hold is the record's own label, and an --only run makes its modules' records with the same record() as a full
+  // build, so "--only battlefield" (War Focus is the record's only mention) brings the hold in too (the second reader of
+  // the evening build of 4 December 2026: the date check below cannot tell such a run from another module's).
+  assert.match(src, /const label = LABEL_HOLD\.get\(q\) \|\| entityLabel\(/);
+  const merge = src.slice(src.indexOf('function onlyMerge('), src.indexOf('const only = ONLY ? onlyMerge() : null;'));
+  assert.match(merge, /if \(!others\.length\) \{ out\.set\(q, record\(q\)\); continue; \}/, '--only makes a record of its own modules again');
+  // The committed record changes at the next lake build (no build applies a hold without asking Wikidata): until then it
+  // may still hold Wikidata's label as read on 4 December 2026; a full build after the committed one of 3 December
+  // 2026 (21:48 UTC) holds War Focus's name. The Master Index's list shows the index row, which says the same.
+  const r = lakeRecords().get('Q26257653');
+  if (r) {
+    const manifest = read('lake/data/manifest.json');
+    const after = String(manifest.fullBuild || '') > '2026-12-03T21:48:11.012Z';
+    assert.ok(after ? r.label === held : [held, 'Rif Dimashq offensive (June–July 2016)'].includes(r.label), `label ${r.label}`);
+    assert.equal(r.wiki, held, 'the article the record links to bears the held name');
+    const row = read('lake/data/index.json').rows.find(x => x[0] === 'Q26257653');
+    assert.ok(row, 'the record has its row in the index');
+    assert.equal(row[1], r.name || r.label, 'the index row shows the record\'s name');
+  }
+});
+
 // A description the lake keeps where Wikidata's English description is about something else (build.mjs DESC_OVERRIDES;
 // the second reader of War Focus's build of 3 December 2026): the action of 23 August 1967, an air battle of the Vietnam
 // War, which Wikidata describes as a naval engagement of the French Revolutionary Wars. War Focus holds the same.

@@ -567,6 +567,155 @@ test('rules: a battle\'s end checked against its Wikipedia article', async () =>
   assert.deepEqual(infoboxEnd(oir), { d: '2026-09-30', p: null }, 'the whole\'s end, not the Libya line\'s');
   // A lead line with no year: the bulleted lines are the dates, and the last of them is read as before.
   assert.deepEqual(infoboxEnd('{{Infobox military conflict\n| date =\n* 10 May 1940 – 4 June 1940\n| place = France\n}}'), { d: '1940-06-04', p: null });
+  // The second readers of 4 December 2026, each case read wrongly until that evening's build:
+  // bullets that start on the date line itself are the field's list, not a lead line (HEAD read 10 May, the first
+  // line's end);
+  assert.deepEqual(infoboxEnd('{{Infobox military conflict\n| date = * 1 May 1940 – 10 May 1940\n* 3 June 1940 – 4 July 1940\n| place = Y\n}}'), { d: '1940-07-04', p: null }, 'bullets on the date line');
+  // the field ends at the next parameter whose name holds a digit (HEAD ran on into the sides' fields and read 3 March
+  // 1945, a unit's date);
+  assert.deepEqual(infoboxEnd('{{Infobox military conflict\n| date = 18–19 January 1944\n| combatant1 = A\n| units2 = B, from 3 March 1945\n| place = Y\n}}'), { d: '1944-01-19', p: null }, 'not past "| combatant1 ="');
+  // and not at a template's own parameters on lines of their own: the 2025 Gaza City offensive, revision 1388278116,
+  // whose date field ends "– 4 October 2025" after an age template set out over two lines (a pattern that stopped at
+  // any name with a digit would end at "|year1=" and read 15 September);
+  const gaza = "{{Infobox military conflict\n| date        = '''Initial stages:''' <br>20 August 2025{{efn|The IDF announced the start on 20 August.}} – 15 September 2025<br>({{Age in years, months, weeks and days\n |year1=2025 |month1=8 |day1=20\n |year2=2025 |month2=9 |day2=15}})<br><hr>\n'''Main offensive:'''<br> 15 September{{efn|Confirmed on 16 September.}} – 4 October 2025<br>({{Age in years, months, weeks and days\n |year1=2025 |month1=9 |day1=15 |year2=2025 |month2=10 |day2=4}})\n| combatant1  = {{flag|Israel}}\n}}";
+  assert.deepEqual(infoboxEnd(gaza), { d: '2025-10-04', p: null }, 'a template over several lines is the field\'s');
+  // Operation Impact, revision 1387170483: the age template over three lines, then "| status =" with "ongoing" in it
+  // (HEAD ran on to it and read the operation as ongoing).
+  const impact = '{{Infobox military operation\n| date        = 1 September 2014 – 21 March 2025 ({{Age in months, weeks and days\n |month1=9 |day1=1 |year1=2014\n |month2=3 |day2=21 |year2=2025\n}})\n| location    = Iraq\n| status      = {{Tree list}}\n* Ground operations ongoing\n}}';
+  assert.deepEqual(infoboxEnd(impact), { d: '2025-03-21', p: null }, 'not run on into "| status ="');
+  // A field wrapped in a list or a nowrap is opened, not taken out whole (the German invasion of Belgium, revision
+  // 1389308973; the Third Battle of Seoul, 1378580714; the Burma campaign, 1389456235).
+  assert.deepEqual(infoboxEnd('{{Infobox military conflict\n| date          = {{Plainlist|\n* 10–28 May 1940\n* ({{Age in years, months, weeks and days|month1=05|day1=10|year1=1940|month2=05|day2=28|year2=1940}})\n}}\n| location      = Belgium\n}}'), { d: '1940-05-28', p: null });
+  assert.deepEqual(infoboxEnd('{{Infobox military conflict\n| date             = {{ubl|31 December 1950 – 7 January 1951<br />({{Age in years, months, weeks and days|month1=12|day1=31|year1=1950|month2=1|day2=7|year2=1951}})}}\n| location         = Seoul\n}}'), { d: '1951-01-07', p: null }, 'ubl');
+  assert.deepEqual(infoboxEnd('{{Infobox military conflict\n| date              = {{nowrap|14 December 1941 – 13 September 1945}}<br/>({{Age in years, months, weeks and days|month1=12|day1=14|year1=1941|month2=9|day2=13|year2=1945}})\n| location          = Burma\n}}'), { d: '1945-09-13', p: null }, 'nowrap');
+  // A one-line box ends its field at its next parameter too.
+  assert.deepEqual(infoboxEnd('{{Infobox military conflict\n| date = 5–9 May 1945 | place = Y, from 1 June 1946 }}'), { d: '1945-05-09', p: null }, 'a field on one line with the next');
+  // The second reader of that evening's build, each case read wrongly by it. A list on the date line is read by its own
+  // items, not the lines set under them, which date parts of an item (Inherent Resolve's shape as a list; the build read
+  // the Libya line's 29 September 2019);
+  assert.deepEqual(infoboxEnd('{{Infobox military operation\n| date = * 15 June 2014 – 30 September 2026\n** Iraq: 15 June 2014 – 30 September 2026\n** Libya: 13 November 2015 – 29 September 2019\n| location = Y\n}}'), { d: '2026-09-30', p: null }, 'not a sub-item\'s end');
+  // a list whose dates run back, the whole and then a part, is not read as a list: on the date line it is read as
+  // before, by its first line (the fourth round of that build; the second and third read no end), and in a list
+  // template it gives no end; a list template behind a date of the field's own is taken out with its dates, as before
+  // (the second and third rounds read no end, the first 29 September 2019);
+  assert.deepEqual(infoboxEnd('{{Infobox military operation\n| date = * 15 June 2014 – 30 September 2026\n* Libya: 13 November 2015 – 29 September 2019\n| location = Y\n}}'), { d: '2026-09-30', p: null }, 'a list that runs back');
+  assert.deepEqual(infoboxEnd('{{Infobox military conflict\n| date = * 3 June 1940 – 4 July 1940\n* 1 May 1940 – 10 May 1940\n| place = Y\n}}'), { d: '1940-07-04', p: null }, 'a list out of order');
+  assert.equal(infoboxEnd('{{Infobox military operation\n| name = X\n| date = {{ubl|15 June 2014 – 30 September 2026|Libya: 13 November 2015 – 29 September 2019}}\n| location = Y\n}}'), null, 'a ubl that runs back');
+  assert.deepEqual(infoboxEnd('{{Infobox military operation\n| date = 15 June 2014 – 30 September 2026 {{ubl|Libya: 13 November 2015 – 29 September 2019}}\n| location = Y\n}}'), { d: '2026-09-30', p: null }, 'a ubl behind the lead\'s date');
+  // a template or a link left open gives no end, where the build ran on into the box's other parameters or the prose;
+  const after = '\n| place = Y\n| strength2 = 5,000 (as of 3 March 1946)\n}}\nThe battle was fought. It was commemorated on 9 September 1990.';
+  assert.equal(infoboxEnd(`{{Infobox military conflict\n| date =\n* 1 May 1940 – 10 May 1940 {{efn|note${after}`), null, 'a template left open');
+  assert.equal(infoboxEnd(`{{Infobox military conflict\n| date = [[Battle of X|1 May 1940 – 10 May 1940${after}`), null, 'a link left open');
+  assert.equal(infoboxEnd('{{Infobox military conflict\n| place = Y\n| date = 5–9 May 1945\nThe battle was fought. On 3 June 1946 the town was rebuilt.'), null, 'a box that does not close');
+  // a "|" inside an HTML tag does not end the field;
+  assert.deepEqual(infoboxEnd(`{{Infobox military conflict\n| date = <span title="a|b">1 May 1940</span> – 10 May 1940${after}`), { d: '1940-05-10', p: null }, 'a "|" in a tag');
+  // and a lead line that gives only a start leaves the end to the lines under it (HEAD and the build read the start).
+  assert.deepEqual(infoboxEnd(`{{Infobox military conflict\n| date = Began 5 October 2024\n* Ended 19 January 2025${after}`), { d: '2025-01-19', p: null }, 'a lead with a start only');
+  // The last reader of that build, each case read wrongly by the first round's mend. Only a lead that says the fighting
+  // began is a start: a lead of one date is a one-day battle's, the lines under it its parts, and a lead that says
+  // "Since" is an operation still under way, each read by its lead line as before (the first round read 24 June 1916,
+  // 25 July 1944 and the Libya line's 29 September 2019);
+  assert.deepEqual(infoboxEnd(`{{Infobox military conflict\n| date = 1 July 1916\n* Preliminary bombardment from 24 June 1916${after}`), { d: '1916-07-01', p: null }, 'a one-day lead, not an end before it');
+  assert.deepEqual(infoboxEnd(`{{Infobox military conflict\n| date = 6 June 1944\n* Breakout: 25 July 1944${after}`), { d: '1944-06-06', p: null }, 'a one-day lead, not its part\'s date');
+  assert.deepEqual(infoboxEnd(`{{Infobox military operation\n| date = Since 15 June 2014\n* Iraq: 15 June 2014 – 9 December 2017\n* Libya: 13 November 2015 – 29 September 2019${after}`), { d: '2014-06-15', p: null }, 'a "Since" lead, not a part\'s end');
+  // and an end is never before the lead's own start: no end is read (the first round read 24 June 1916);
+  assert.equal(infoboxEnd(`{{Infobox military conflict\n| date = Began 1 July 1916\n* Preliminary bombardment from 24 June 1916${after}`), null, 'no end before the start');
+  // a "<" that opens no tag does not carry the field over a later parameter to some ">" (the first round read 3 June
+  // 1946 from "| result ="), on its own line or the same line; and a "|" inside <nowiki> does not end the field (the
+  // first round read 1 May 1940, the start).
+  assert.deepEqual(infoboxEnd(`{{Infobox military conflict\n| date = 1 May 1940 – 10 May 1940 <then rebuilt\n| result = victory > 3 June 1946${after}`), { d: '1940-05-10', p: null }, 'a stray "<", the next line a parameter');
+  assert.deepEqual(infoboxEnd(`{{Infobox military conflict\n| date = 1 May 1940 – 10 May 1940 <then rebuilt | result = victory > 3 June 1946${after}`), { d: '1940-05-10', p: null }, 'a stray "<", a parameter on the same line');
+  assert.deepEqual(infoboxEnd(`{{Infobox military conflict\n| date = 1 May 1940<nowiki>|</nowiki> – 10 May 1940${after}`), { d: '1940-05-10', p: null }, 'a "|" in <nowiki>');
+  assert.deepEqual(infoboxEnd(`{{Infobox military conflict\n| date = <span title='a|b'>1 May 1940</span> – 10 May 1940${after}`), { d: '1940-05-10', p: null }, 'a "|" in a single-quoted attribute');
+  // The third reader of that build. A lead says the fighting began only where "began", "started" or "from" stands just
+  // before its date: "from" or "began" in another sense earlier in the line is a one-day battle's lead (the second round
+  // read 3 July 1916, the line under it), and "From" still begins one;
+  assert.deepEqual(infoboxEnd(`{{Infobox military conflict\n| date = Fought from dawn, 1 July 1916\n* Aftermath: 3 July 1916${after}`), { d: '1916-07-01', p: null }, '"from" in another sense');
+  assert.deepEqual(infoboxEnd(`{{Infobox military conflict\n| date = The battle began and ended on 1 July 1916\n* Aftermath: 3 July 1916${after}`), { d: '1916-07-01', p: null }, '"began" in another sense');
+  assert.deepEqual(infoboxEnd(`{{Infobox military conflict\n| date = From 5 October 2024\n* Ended 19 January 2025${after}`), { d: '2025-01-19', p: null }, 'a lead that says "From"');
+  // a <nowiki> is passed over with what it holds even over a line break, and its braces do not close or keep open the
+  // box (the second round read 1 May 1940, the start, or no end);
+  assert.deepEqual(infoboxEnd(`{{Infobox military conflict\n| date = 1 May 1940<nowiki>|\n</nowiki> – 10 May 1940${after}`), { d: '1940-05-10', p: null }, 'a <nowiki> over two lines');
+  assert.deepEqual(infoboxEnd(`{{Infobox military conflict\n| date = 1 May 1940<nowiki>{{</nowiki> – 10 May 1940${after}`), { d: '1940-05-10', p: null }, 'braces opened in a <nowiki>');
+  assert.deepEqual(infoboxEnd(`{{Infobox military conflict\n| date = 1 May 1940<nowiki>}}</nowiki> – 10 May 1940${after}`), { d: '1940-05-10', p: null }, 'braces closed in a <nowiki>');
+  // and a tag is passed over whole where a "|" stands in an unquoted value, or a ">" in a quoted one (the second round
+  // read no end).
+  assert.deepEqual(infoboxEnd(`{{Infobox military conflict\n| date = <span title=a|b>1 May 1940</span> – 10 May 1940${after}`), { d: '1940-05-10', p: null }, 'a "|" in an unquoted attribute');
+  assert.deepEqual(infoboxEnd(`{{Infobox military conflict\n| date = <span title="a>b|c">1 May 1940</span> – 10 May 1940${after}`), { d: '1940-05-10', p: null }, 'a ">" in a quoted attribute');
+  // The fourth round of that build: where the field read before that build gave an end, or none, it gives the same,
+  // save on the shapes that build was for. A list template is opened only where the field, read as before, has no date:
+  // a "Since" in one is an operation under way, with no end (the third round read its start); a Plainlist or flatlist
+  // whose items stand on lines of their own is held to the rule for a list that runs back (the third round read 29
+  // September 2019 and 24 June 1916); and a remark in a template after the field's own dates is taken out with it (the
+  // third round read no end, and 3 June 1946);
+  assert.equal(infoboxEnd(`{{Infobox military operation\n| date = {{nowrap|Since 15 June 2014}}${after}`), null, 'a "Since" in a nowrap');
+  assert.equal(infoboxEnd(`{{Infobox military operation\n| date = {{ubl|Since 15 June 2014}}${after}`), null, 'a "Since" in a ubl');
+  assert.equal(infoboxEnd(`{{Infobox military operation\n| date = {{nowrap|Since 15 June 2014}}\n* Libya: 13 November 2015 – 29 September 2019${after}`), null, 'a "Since" in a nowrap, a part under it');
+  assert.equal(infoboxEnd(`{{Infobox military operation\n| date = {{flatlist|\n* 15 June 2014 – 30 September 2026\n* Libya: 13 November 2015 – 29 September 2019}}${after}`), null, 'a flatlist that runs back');
+  assert.equal(infoboxEnd(`{{Infobox military conflict\n| date = {{Plainlist|\n* 1 July 1916\n* Preliminary bombardment from 24 June 1916}}${after}`), null, 'a Plainlist that runs back');
+  assert.deepEqual(infoboxEnd(`{{Infobox military conflict\n| date = 10–28 May 1940 {{nowrap|(rebuilt 1946)}}${after}`), { d: '1940-05-28', p: null }, 'a remark in a nowrap');
+  assert.deepEqual(infoboxEnd(`{{Infobox military conflict\n| date = 1 May 1940 – 10 May 1940 {{hlist|aftermath 3 June 1946}}${after}`), { d: '1940-05-10', p: null }, 'a remark in an hlist');
+  assert.deepEqual(infoboxEnd(`{{Infobox military operation\n| date = {{Plainlist|* 15 June 2014 – 30 September 2026\n* Libya: 13 November 2015 – 29 September 2019}}${after}`), { d: '2026-09-30', p: null }, 'a Plainlist read by its lead line as before');
+  // a tag may run over a line break (the third round read no end), but not over a line that begins as a parameter;
+  assert.deepEqual(infoboxEnd(`{{Infobox military conflict\n| date = <span\ntitle="a|b">1 May 1940</span> – 10 May 1940${after}`), { d: '1940-05-10', p: null }, 'a tag over a line break');
+  assert.deepEqual(infoboxEnd(`{{Infobox military conflict\n| date = 1 May 1940 – 10 May 1940 <x a=\n| result = victory > 3 June 1946${after}`), { d: '1940-05-10', p: null }, 'no tag over a parameter');
+  // the lines under a lead that gives only a start are read by their own items, and not where one says "since" (the
+  // third round read 13 November 2015 and 3 July 1916), and a month that may begin before the lead's date is no end
+  // (the earlier rounds read 31 July 1916);
+  assert.deepEqual(infoboxEnd(`{{Infobox military operation\n| date = Began 15 June 2014\n* Libya since 13 November 2015${after}`), { d: '2014-06-15', p: null }, 'a part "since", under a start');
+  assert.deepEqual(infoboxEnd(`{{Infobox military operation\n| date = * Since 15 June 2014\n* Libya: 13 November 2015 – 29 September 2019${after}`), { d: '2014-06-15', p: null }, 'a "Since" list on the date line');
+  assert.deepEqual(infoboxEnd(`{{Infobox military conflict\n| date = Began 1 July 1916\n** Phase: 3 July 1916${after}`), { d: '1916-07-01', p: null }, 'a sub-item under a start');
+  assert.equal(infoboxEnd(`{{Infobox military conflict\n| date = Began 15 July 1916\n* Preliminary: July 1916${after}`), null, 'a month that may run back');
+  // and the word may be followed by "on" or "in", ":" or "," (guards: each fails where that part of the rule is taken
+  // out).
+  assert.deepEqual(infoboxEnd(`{{Infobox military conflict\n| date = Began on 1 July 1916\n* Ended 18 November 1916${after}`), { d: '1916-11-18', p: null }, '"Began on"');
+  assert.deepEqual(infoboxEnd(`{{Infobox military conflict\n| date = Started in July 1916\n* Ended 18 November 1916${after}`), { d: '1916-11-18', p: null }, '"Started in"');
+  assert.deepEqual(infoboxEnd(`{{Infobox military conflict\n| date = Began: 1 July 1916\n* Ended 18 November 1916${after}`), { d: '1916-11-18', p: null }, '"Began:"');
+  assert.deepEqual(infoboxEnd(`{{Infobox military conflict\n| date = Began, 1 July 1916\n* Ended 18 November 1916${after}`), { d: '1916-11-18', p: null }, '"Began,"');
+  // The fifth round of that build, each case read rightly before it (or with no end) and wrongly by the fourth. A list
+  // template whose closing braces stand on a line of their own was read by its items before that build, and is so
+  // still (the fourth round read no end: the month after a day of it, a remark that says "since", a part that runs
+  // back);
+  const own = (items, list = 'Plainlist', mark = '*') => `{{Infobox military conflict\n| date = {{${list}|\n${items.map(i => `${mark} ${i}`).join('\n')}\n}}${after}`;
+  for (const list of ['Plainlist', 'flatlist', 'bulleted list']) {
+    assert.deepEqual(infoboxEnd(own(['3 June 1940 – 4 July 1940', 'Mopping up: July 1940'], list)), { d: '1940-07-31', p: 'm' }, `a month last in an own-line ${list}`);
+  }
+  assert.deepEqual(infoboxEnd(own(['3 June 1940 – 4 July 1940', 'Mopping up: July 1940'], 'ubl', '|')), { d: '1940-07-31', p: 'm' }, 'a month last in an own-line ubl');
+  assert.deepEqual(infoboxEnd(own(['1 May 1940 – 10 May 1940', 'Ceasefire in force since 10 May 1940'])), { d: '1940-05-10', p: null }, 'a "since" remark in an own-line list');
+  assert.deepEqual(infoboxEnd(own(['6 June – 1 July 1944 (Cotentin Peninsula)<br/>22–27 June 1944 (Cherbourg)'])), { d: '1944-06-27', p: null }, 'a part that runs back in an own-line list');
+  // a template is opened only where it is the field's one template to open and begins it, and holds no year in a
+  // parenthesis: a remark's date is no end (the fourth round read 2 September 1945, 8 May 1945 and 3 June 1946);
+  assert.equal(infoboxEnd(`{{Infobox military conflict\n| date = {{nowrap|1 May 1940 – 10 May 1940}}<br />{{nowrap|(formal surrender 2 September 1945)}}${after}`), null, 'a remark in a second nowrap');
+  assert.equal(infoboxEnd(`{{Infobox military conflict\n| date = {{nowrap|10–28 May 1940}} {{hlist|aftermath 3 June 1946}}${after}`), null, 'a remark in an hlist beside a nowrap');
+  assert.equal(infoboxEnd(`{{Infobox military conflict\n| date = {{Start date|1940|5|1|df=y}} – {{End date|1940|5|10|df=y}} {{nowrap|(formal surrender 2 September 1945)}}${after}`), null, 'a remark in a nowrap after date templates');
+  assert.equal(infoboxEnd(`{{Infobox military conflict\n| date = {{Start date|1940|5|1|df=y}} – {{End date|1940|5|10|df=y}} {{hlist|aftermath 3 June 1946}}${after}`), null, 'a remark in an hlist after date templates');
+  assert.equal(infoboxEnd(`{{Infobox military conflict\n| date = {{ubl|1 May 1940 – 10 May 1940|(occupation until 8 May 1945)}}${after}`), null, 'a dated remark in a ubl');
+  // a month written with day 0 is a month, as before that build (the fourth round marked it a day), and a day its month
+  // does not have is no end;
+  assert.deepEqual(infoboxEnd(`{{Infobox military conflict\n| date = 0 May 1940${after}`), { d: '1940-05-31', p: 'm' }, 'day 0 is a month');
+  assert.equal(infoboxEnd(`{{Infobox military conflict\n| date = 1–31 June 1940${after}`), null, 'a day its month does not have');
+  // a lead with two dates, or a span, gives more than a start (guards: each fails where that part of the rule is taken
+  // out);
+  assert.deepEqual(infoboxEnd(`{{Infobox military conflict\n| date = Began 1 July 1916, ended 18 November 1916\n* Aftermath: 3 June 1946${after}`), { d: '1916-11-18', p: null }, 'a lead with its end');
+  for (const lead of ['Began 1 July 1916 – 1918', 'From 1 July 1916 to 1918', 'Began 1 July 1916 until 1918']) {
+    assert.equal(infoboxEnd(`{{Infobox military conflict\n| date = ${lead}\n* Phase: 3 July 1916${after}`), null, `a span in the lead: ${lead}`);
+  }
+  // a quoted attribute may hold a line break that begins "|";
+  assert.deepEqual(infoboxEnd(`{{Infobox military conflict\n| date = <span title="x\n|y">1 May 1940</span> – 10 May 1940${after}`), { d: '1940-05-10', p: null }, 'a line break in a quoted attribute');
+  // a list on the date line, or opened, is read by its items, the lines under them ("**", ":*", "##", ";;") dropped;
+  assert.deepEqual(infoboxEnd(`{{Infobox military conflict\n| date = * 1 May 1940 – 10 May 1940\n** Phase: 3 June 1940${after}`), { d: '1940-05-10', p: null }, 'a sub-item on a date-line list');
+  assert.deepEqual(infoboxEnd(`{{Infobox military conflict\n| date = {{Plainlist|\n* 1 May 1940 – 10 May 1940\n** Phase: 3 June 1940}}${after}`), { d: '1940-05-10', p: null }, 'a sub-item in an opened list');
+  for (const mark of [':*', '##', ';;']) {
+    assert.deepEqual(infoboxEnd(`{{Infobox military operation\n| date = * 15 June 2014 – 30 September 2026\n${mark} Libya: 13 November 2015 – 29 September 2019${after}`), { d: '2026-09-30', p: null }, `a "${mark}" line is a sub-item`);
+  }
+  // and each list template is opened, by each of its names.
+  for (const list of ['Plainlist', 'Plain list', 'ubl', 'ubli', 'unbulleted list', 'bulleted list', 'bulletedlist', 'flatlist', 'flat list', 'hlist', 'nowrap']) {
+    assert.deepEqual(infoboxEnd(`{{Infobox military conflict\n| date = {{${list}|1 May 1940 – 10 May 1940}}${after}`), { d: '1940-05-10', p: null }, `{{${list}}} opened`);
+  }
+  assert.deepEqual(infoboxEnd(`{{Infobox military conflict\n| date = {{hlist|1 May 1940|10 May 1940}}${after}`), { d: '1940-05-10', p: null }, 'an hlist of two dates');
+  assert.deepEqual(infoboxEnd(`{{Infobox military conflict\n| date = {{flatlist|\n* 1 May 1940 – 10 May 1940}}${after}`), { d: '1940-05-10', p: null }, 'a flatlist of one item');
+  // A nowrap that holds the lead line is opened though the lines under it hold dates of their own: the lead is read.
+  assert.deepEqual(infoboxEnd(`{{Infobox military operation\n| date = {{nowrap|15 June 2014 – 30 September 2026}}\n* Libya: 13 November 2015 – 29 September 2019${after}`), { d: '2026-09-30', p: null }, 'a lead line in a nowrap');
   // Wikidata: 9 August 2022 – 7 January 2024. Drawn to 20 May 2023, marked uncertain with both ends.
   const wd = { s: '2022-08-09', e: '2024-01-07', p: null, pe: null, u: null, eW: null };
   assert.deepEqual(endAgainstArticle(wd, { d: '2023-05-20', p: null }), { s: '2022-08-09', e: '2023-05-20', p: null, pe: null, u: 'conflict', eW: '2024-01-07', eA: '2023-05-20' });
@@ -861,6 +1010,26 @@ test('the Hub\'s War Focus battles give the figure counted once, where it is fro
   for (const f of ['deaths_counted_once', 'figure_from', 'also_part_of']) assert.match(spec, new RegExp(`\\['${f}', `), `${f} described`);
   assert.match(spec, /add deaths_counted_once over the rows with no part_of/);
   assert.doesNotMatch(spec, /which already includes its parts/);
+});
+// The second readers of War Focus's build of 4 December 2026: the Hub's start said only "Wikidata's", as if every
+// battle's start began a span. A battle Wikidata gives one point in time is a battle of that day (its month, its year),
+// its end the same; one whose name says it lasted begins on it, with no end (scripts/rules.mjs battleDates).
+test('the Hub\'s War Focus battles say what start holds for a battle of one point in time', async () => {
+  const src = readFileSync(new URL('../integration/scripts/build-catalog.mjs', import.meta.url), 'utf8');
+  const spec = src.slice(src.indexOf("id: 'war-focus-battles'"), src.indexOf("id: 'war-focus-monthly-deaths'"));
+  const start = spec.match(/\['start', '((?:[^'\\]|\\.)*)'\]/)?.[1];
+  assert.ok(start, 'start described');
+  assert.match(start, /For a battle Wikidata gives one point in time and no start or end, that date: the battle is taken to have lasted that day, and end gives the same day/);
+  assert.match(start, /where Wikidata gives only a month or a year, start is its first day and end its last, at that precision/);
+  assert.match(start, /unless its name says it lasted \(a campaign, an offensive, a siege\), when the date is taken as the day it began and end is empty/);
+  assert.match(start, /or that Wikidata gives the battle only one point in time and the article a start and an end, when it is the article\\'s \(start_wikidata then gives Wikidata\\'s\)/);
+  // What the text says is what the rule gives.
+  const { battleDates } = await import('../battlefield/focus/scripts/rules.mjs');
+  const one = (v, p, name) => { const d = battleDates({ point: [{ v, p }], name }); return [d.s, d.e, d.p]; };
+  assert.deepEqual(one('1944-06-06T00:00:00Z', 11, 'Battle of X'), ['1944-06-06', '1944-06-06', null]);
+  assert.deepEqual(one('2001-11-01T00:00:00Z', 10, 'Operation X'), ['2001-11-01', '2001-11-30', 'm']);
+  assert.deepEqual(one('1944-01-01T00:00:00Z', 9, 'Battle of X'), ['1944-01-01', '1944-12-31', 'y']);
+  assert.deepEqual(one('2016-10-30T00:00:00Z', 11, 'Rif Dimashq offensive'), ['2016-10-30', null, null]);
 });
 
 // BF-08: every battle in one of five states; every figure with its kind and source; every detail named by its revision
@@ -2854,4 +3023,19 @@ test('war-focus-update-inline: a line marked for updating is read, as partial', 
   assert.equal(marked.v, 77);
   assert.notEqual(marked.status, 'fact');
   assert.equal(marked.atLeast, true);
+  // With a figure on the second side too (the second readers of 4 December 2026: an unknown second side makes the sum
+  // "at least" whatever the tag does), the tag is what makes it so, on whichever side it stands: a reading that marked
+  // only the first side would fail here.
+  const both = (c1, c2) => battleFigures({ article: { ...readArticle(box(c1).replace('| casualties2 = Unknown', `| casualties2 = ${c2}`), { s: '1950-09-20', e: '1950-09-28' }), title: 'Battle of X', rev: 1, ts: '2026-12-04T00:00:00Z' } });
+  const tag = '{{Update inline|date=January 2024}}';
+  const plain = both('77 killed', '1,200 killed');
+  assert.equal(plain.fd.v, 1277);
+  assert.equal(plain.fd.atLeast, undefined, 'both sides given, untagged: not a lower bound');
+  assert.deepEqual(plain.detail.sides.map(s => [s.d.low, s.d.status, s.d.atLeast ?? false]), [[77, 'fact', false], [1200, 'fact', false]]);
+  for (const [c1, c2, k] of [[`77 killed${tag}`, '1,200 killed', 0], ['77 killed', `1,200 killed${tag}`, 1]]) {
+    const f = both(c1, c2), why = `the tag on side ${k + 1}`;
+    assert.equal(f.fd.v, 1277, why);
+    assert.equal(f.fd.atLeast, true, why);
+    assert.deepEqual(f.detail.sides.map(s => [s.d.low, s.d.status, s.d.atLeast ?? false]), [[77, k === 0 ? 'estimate' : 'fact', k === 0], [1200, k === 1 ? 'estimate' : 'fact', k === 1]], why);
+  }
 });

@@ -224,6 +224,9 @@ const LABEL_OVERRIDES = [
   { q: 'Q47616', label: 'incandescent light bulb', why: 'its English label is "la bombilla", Spanish, while its English aliases, its English description and its English Wikipedia article ("Incandescent light bulb") are the light bulb\'s English name', read: '2026-12-03' },
   { q: 'Q18071930', label: 'Siege of Kobanî', why: 'its English label is "عين العرب", Arabic (the town\'s name), while its English description ("2014 battle in the Syrian Civil War") and its English Wikipedia article ("Siege of Kobanî") name the siege', read: '2026-12-03' },
   { q: 'Q15055256', label: 'Poujadisme', why: 'its English label is "oujadisme", its first letter cut off, while its French label is "poujadisme" and its English Wikipedia article "Poujadism"', read: '2026-12-03' },
+  // Not vandalised but lagging: the name War Focus shows for the battle (battlefield/focus/scripts/names-kept.mjs NAMES),
+  // so the Master Index and War Focus agree (the second readers of War Focus's build, 4 December 2026).
+  { q: 'Q26257653', label: 'Rif Dimashq offensive (June–October 2016)', why: 'the Rif Dimashq offensive of 2016: its English label is still "Rif Dimashq offensive (June–July 2016)", while its English Wikipedia article, its enwiki sitelink, has moved to "Rif Dimashq offensive (June–October 2016)" and the article\'s infobox at revision 1370728571 gives "21 June – 30 October 2016"; War Focus shows the battle by the article\'s name and dates (names-kept.mjs NAMES, build.mjs DATE_FIXES), which the label\'s "June–July" contradicts', read: '2026-12-04' },
 ];
 // VM's canon list holds three more, each with its reason there (canon.mjs CANON_LABELS: Wikidata's English label is
 // cut short or misspelt, or names another entry).

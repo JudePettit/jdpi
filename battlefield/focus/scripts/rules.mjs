@@ -375,29 +375,182 @@ export function infoboxEnd(wikitext) {
   const t = String(wikitext || ''), i = t.search(/\{\{\s*Infobox military (conflict|operation|campaign)/i);
   if (i < 0) return null;
   // References first (they hold cite templates with dates of their own, over several lines), then the field to the
-  // next parameter of the infobox.
-  const box = t.slice(i).replace(/<ref[^>]*\/>/gi, ' ').replace(/<ref[^>]*>[\s\S]*?<\/ref>/gi, ' ').replace(/<!--[\s\S]*?-->/g, ' ');
-  const m = box.match(/\n\s*\|\s*date\s*=([\s\S]*?)(?=\n\s*\|\s*[a-z_ ]+?\s*=|\n\s*\}\})/i);
-  if (!m) return null;
-  let s = m[1];
+  // next parameter of the infobox itself: the first "|" outside every template and link in the field, or the infobox's
+  // closing braces, as scripts/infobox.mjs infoboxOf splits the box. Until 4 December 2026 the field ran to the next
+  // line that began "| name =" with no digit in the name, so it ran on past "| combatant1 =" into the sides' fields
+  // (the second readers of that day), and it stopped inside a template whose parameters stood on lines of their own
+  // ("{{Age in years, months, weeks and days\n |year1=2025 …}}"). Over the 3,363 revisions cached for the builds of 3
+  // December 2026, 14 answers change with this and the list templates opened below, each from no date to the field's
+  // own last date, and no battle's dates move (evening build of 4 December 2026).
+  let box = t.slice(i).replace(/<ref[^>]*\/>/gi, ' ').replace(/<ref[^>]*>[\s\S]*?<\/ref>/gi, ' ').replace(/<!--[\s\S]*?-->/g, ' ');
+  // The box must close, and is read only to its closing braces: where a template in it is left open ("{{efn|note" with
+  // no "}}"), the field's end cannot be told, and the scan below would run on past the box into the article's prose and
+  // read a date from there (the second reader of the evening build of 4 December 2026). All 2,875 military infoboxes
+  // of the 3,363 cached revisions close. A "<nowiki>…</nowiki>" is passed over with what it holds, line breaks and all,
+  // here and in the field below, so braces or a "|" in it neither close nor keep open the box nor end the field (the
+  // second round read "1 May 1940<nowiki>{{</nowiki> – 10 May 1940" as no end, and with "}}" as ending on 1 May); one
+  // that never closes is plain text, as MediaWiki reads it, and only its opening tag is passed over (the third reader
+  // of the evening build of 4 December 2026).
+  const nowikiEnd = (x, k) => {
+    const o = x.slice(k, k + 20).match(/^<nowiki\s*>/i);
+    if (!o) return -1;
+    const c = /<\/nowiki\s*>/gi;
+    c.lastIndex = k + o[0].length;
+    const m = c.exec(x);
+    return m ? m.index + m[0].length : -1;
+  };
+  let shut = -1;
+  for (let k = 0, d = 0; k < box.length; k++) {
+    const two = box.slice(k, k + 2), nw = box[k] === '<' ? nowikiEnd(box, k) : -1;
+    if (nw > 0) k = nw - 1;
+    else if (two === '{{') { d++; k++; } else if (two === '}}') { d--; k++; if (!d) { shut = k + 1; break; } }
+  }
+  if (shut < 0) return null;
+  box = box.slice(0, shut);
+  const at = box.match(/\n\s*\|\s*date\s*=/i);
+  if (!at) return null;
+  const from = at.index + at[0].length;
+  // An HTML tag is passed over whole, so that a "|" in one of its attributes ('<span title="a|b">') does not end the
+  // field. A link still open at the field's end ("[[Battle of X|1 May 1940" with no "]]") has run over the parameters
+  // after it: no end is read. A tag is a name and its attributes, a "|" only inside a value: a "<" that opens no tag
+  // ("<then rebuilt", its ">" in a later parameter) is a character of the field, and the field still ends at its "|"
+  // (the first round passed over any "<" to the next ">", parameters and all). A "<nowiki>…</nowiki>" is passed over
+  // with what it holds (nowikiEnd above), so its "|" does not end the field (the first round read
+  // "1 May 1940<nowiki>|</nowiki> – 10 May 1940" as ending on 1 May). The last reader of the evening build of 4
+  // December 2026. A value is an attribute's as HTML has it: a quoted one may hold "<" and ">", a bare one "|", so that
+  // '<span title="a>b|c">' and "<span title=a|b>" are passed over whole as well (the second round read no end; the
+  // third reader of that build). A tag may run over a line break, as HTML's may ('<span\ntitle="a|b">' was read
+  // before that build, and the third round read no end), but none of its lines may begin as a parameter does ("| name
+  // =", digits in the name or not): that line is the box's next parameter, as the field was cut before that build (the
+  // fourth round of the same build).
+  const TAG = /^<\/?[a-z][a-z0-9]*(?:\s+[^\s<>|"'=\/]+(?:\s*=\s*(?:"[^"]*"|'[^']*'|[^\s<>"'=`]+))?)*\s*\/?>/i;
+  let k = from, sq = 0;
+  for (let d = 0; k < box.length; k++) {
+    const two = box.slice(k, k + 2), nw = box[k] === '<' ? nowikiEnd(box, k) : -1;
+    let tag = nw < 0 && box[k] === '<' && box.slice(k, k + 400).match(TAG);
+    if (tag && /\n\s*\|\s*[\w ]+?\s*=/.test(tag[0])) tag = null;
+    if (nw > 0) k = nw - 1;
+    else if (tag) k += tag[0].length - 1;
+    else if (two === '{{') { d++; k++; } else if (two === '}}') { if (!d) break; d--; k++; }
+    else if (two === '[[') { sq++; k++; } else if (two === ']]') { if (sq) sq--; k++; }
+    else if (box[k] === '|' && !d && !sq) break;
+  }
+  if (sq) return null;
+  let s = box.slice(from, k);
+  const clean = x => {
+    for (let n = 0; n < 10 && /\{\{[^{}]*\}\}/.test(x); n++) x = x.replace(/\{\{[^{}]*\}\}/g, ' ');
+    return x.replace(/<[^>]+>/g, ' ').replace(/\[\[(?:[^|\]]*\|)?([^\]]*)\]\]/g, '$1').replace(/&nbsp;/g, ' ');
+  };
+  const MON = 'January|February|March|April|May|June|July|August|September|October|November|December';
+  const re = new RegExp(`(?:(\\d{1,2})\\s+(${MON})|(${MON})(?:\\s+(\\d{1,2}),)?)\\s+(\\d{4})|\\b(\\d{4})\\b`, 'gi');
+  const when = x => { // a date as [its first day, its last day]; null for a day its month does not have
+    const y = +x[5], mo = MONTH_NO[(x[2] || x[3]).toLowerCase()], day = +(x[1] || x[4] || 0), z = lastDay(y, mo);
+    if (!day) return [z.slice(0, 8) + '01', z];
+    if (day > +z.slice(8)) return null;
+    const d = `${y}-${String(mo).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+    return [d, d];
+  };
+  // The lists read since the evening build of 4 December 2026 (below: a list template opened, a list that starts on the
+  // date line, the lines under a lead that gives only a start) are read by their own items, not the lines set under
+  // them ("**", ":*"), which date parts of an item as Operation Inherent Resolve's lines do; and a list whose last date
+  // is not its latest, a date before it falling after it, gives a whole and then its parts (or its items out of order):
+  // its last date is not the end, and the list is not read as a list (the second reader of that build). The last date
+  // is taken at its first day here, so that a month that may begin before a date above it is not read as the end
+  // ("Began 15 July 1916", then "* Preliminary: July 1916", which the earlier rounds read as ending on 31 July; the
+  // fourth round of the same build). A list that says "since" is an operation still under way, its dates its parts'
+  // ("* Libya since 13 November 2015"): none of these lists is read where "since" stands in it, and the field is read
+  // as it was before that build. The fourth round found the third reading "Began 15 June 2014", then "* Libya since 13
+  // November 2015", as ending in 2015, and "Began 1 July 1916", then "** Phase: 3 July 1916", as ending on 3 July: the
+  // lines under a lead that gives only a start were read whole, sub-items and all.
+  const since = x => /\bsince\b/i.test(clean(x));
+  const items = x => x.split('\n').filter(l => !/^[ \t]*[*#:;]{2,}/.test(l)).join('\n');
+  const backwards = x => {
+    const ds = [...clean(x).matchAll(re)].filter(m => !m[6]).map(when).filter(Boolean);
+    return ds.slice(0, -1).some(w => w[0] > ds[ds.length - 1][0]);
+  };
+  // What was read before that build: the lead line where it holds a year, else the whole field; and the end that gives,
+  // its last date once templates, tags and links are taken out (a month at its last day, marked "m").
+  const before = x => { const l = x.split(/\n\s*\*/)[0]; return /\d{4}/.test(l) ? l : x; };
+  const read = x => {
+    x = clean(x);
+    if (/\b(ongoing|present)\b/i.test(x)) return null;
+    let last = null;
+    for (const m of x.matchAll(re)) last = m;
+    if (!last || last[6]) return null; // nothing, or a year alone at the end
+    const end = when(last);
+    return end && { d: end[1], p: end[0] === end[1] ? null : 'm' };
+  };
+  // A list or a line the field is wrapped in is opened, its items kept ("{{ubl|10–11 December 1940|(…)}}", the Battle
+  // of Sidi Barrani, revision 1380693827), so the template is not taken out with its dates below; but only where the
+  // field, read as before that build, gives no date at all, so that no date read before that build changes: "10–28 May
+  // 1940 {{nowrap|(rebuilt 1946)}}" still ends on 28 May, and "15 June 2014 – 30 September 2026 {{ubl|Libya: 13
+  // November 2015 – 29 September 2019}}" on 30 September 2026 (the first round opened the template and read its dates
+  // as the field's). Where the field gave no date and there is nothing to open, or what is opened says "since"
+  // ("{{nowrap|Since 15 June 2014}}", an operation under way, whose start the first round read as its end), there is no
+  // end, as there was none before (the fourth round of the same build). What is opened is a list, held to the rules
+  // above however it is read below, by its lead line (a ubl's items on one line) or whole, and given no end where it
+  // runs back: so too the Plainlist's items on lines of their own ("{{flatlist|\n* 15 June 2014 – 30 September 2026\n*
+  // Libya: … – 29 September 2019}}", which the first round read as ending in 2019). The fourth round's reader of the
+  // same build found three shapes where that changed what was read before, each mended there (the fifth round):
+  // - Before that build the field was cut at a line that closes braces or begins "| name =" (no digit in the name),
+  //   inside a template or not, so a list template whose items stand on lines of their own was read by its items and
+  //   gave an end ("{{Plainlist|\n* 3 June 1940 – 4 July 1940\n* Mopping up: July 1940\n}}", 31 July 1940): where
+  //   that cut gives an end, it is given, not the rules for lists read since (the fourth round read no end there).
+  // - Only a field that begins with its one template to open is opened. Beside a date the field's own templates give
+  //   ("{{Start date|…}} – {{End date|…}} {{nowrap|(…)}}"), or beside another template to open ("{{nowrap|10–28 May
+  //   1940}} {{hlist|aftermath 3 June 1946}}"), a template to open may hold a remark, not the field's dates.
+  // - Nothing is opened where a year stands in a parenthesis in it ("{{ubl|1 May 1940 – 10 May 1940|(occupation until
+  //   8 May 1945)}}"): a remark's date, not the end (the rounds before read 8 May 1945).
+  const OPEN = /\{\{\s*(?:plain ?list|ubli?|unbulleted list|bulleted ?list|flat ?list|hlist|nowrap)\s*\|/gi;
+  let opened = false;
+  if (clean(before(s)).search(re) < 0) {
+    const was = read(before(s.split(/\n\s*\}\}|\n\s*\|\s*[a-z_ ]+?\s*=/i)[0]));
+    if (was) return was;
+    const o = s.replace(OPEN, ' ');
+    if (s.match(OPEN)?.length !== 1 || s.search(OPEN) !== s.search(/\S/) || since(o)
+      || /\([^()]*\d{4}[^()]*\)/.test(clean(o))) return null;
+    s = o;
+    opened = true;
+  }
   // Only the field's lead line, where that line holds a year: bulleted lines under it give the dates of parts of the
   // whole, and the last of them is not the whole's end. Operation Inherent Resolve, revision 1388623670, gives "15 June
   // 2014 – 30 September 2026" and then lines for Iraq, Syria and Libya, the last ending on 29 September 2019, which was
-  // read as the operation's end until 4 December 2026.
-  const lead = s.split(/\n\s*\*/)[0];
-  if (/\d{4}/.test(lead)) s = lead;
-  for (let k = 0; k < 10 && /\{\{[^{}]*\}\}/.test(s); k++) s = s.replace(/\{\{[^{}]*\}\}/g, ' ');
-  s = s.replace(/<[^>]+>/g, ' ').replace(/\[\[(?:[^|\]]*\|)?([^\]]*)\]\]/g, '$1').replace(/&nbsp;/g, ' ');
-  if (/\b(ongoing|present)\b/i.test(s)) return null;
-  const MON = 'January|February|March|April|May|June|July|August|September|October|November|December';
-  const re = new RegExp(`(?:(\\d{1,2})\\s+(${MON})|(${MON})(?:\\s+(\\d{1,2}),)?)\\s+(\\d{4})|\\b(\\d{4})\\b`, 'gi');
-  let last = null;
-  for (const x of s.matchAll(re)) last = x;
-  if (!last || last[6]) return null; // nothing, or a year alone at the end
-  const y = +last[5], mo = MONTH_NO[(last[2] || last[3]).toLowerCase()], day = +(last[1] || last[4] || 0);
-  if (!day) return { d: lastDay(y, mo), p: 'm' };
-  if (day > +lastDay(y, mo).slice(8)) return null;
-  return { d: `${y}-${String(mo).padStart(2, '0')}-${String(day).padStart(2, '0')}`, p: null };
+  // read as the operation's end until 4 December 2026. A field whose first line is itself a bullet has no lead line:
+  // it is a list from the start, read whole ("* 1 May 1940 – 10 May 1940" and "* 3 June 1940 – 4 July 1940" end on 4
+  // July, not 10 May; the second readers of 4 December 2026), save where it runs back. A lead line that says the
+  // fighting began on one date, with no span ("Began 5 October 2024", then "* Ended 19 January 2025"), gives the start
+  // only, so the field is read whole (the second reader of the evening build of 4 December 2026); but not where its
+  // dates run back before the lead's own ("Began 1 July 1916", then "* Preliminary bombardment from 24 June 1916"): no
+  // end is read. A lead of one date that does not say it began is a one-day battle's date, the lines under it its
+  // parts ("6 June 1944", then "* Breakout: 25 July 1944"), and a lead that says "Since" is an operation still under
+  // way: each is read by its lead line alone, as before that build (the last reader of the same build, who found the
+  // first round reading 25 July 1944, and the Libya line's 29 September 2019 under "Since 15 June 2014").
+  const lead = s.split(/\n\s*\*/)[0], c = clean(lead), ds = [...c.matchAll(re)].filter(x => !x[6]);
+  // "began", "started" or "from" must stand just before the date ("Began 5 October 2024", "Fighting began on 1 July
+  // 1916", "Began: 1 July 1916"): earlier in the line it is a word of another sense ("Fought from dawn, 1 July 1916",
+  // "The battle began and ended on 1 July 1916"), and the lead is a one-day battle's (the third reader of the same
+  // build).
+  const startOnly = lead !== s && ds.length === 1
+    && /\b(began|started|from)(\s+(on|in))?[\s:,]*$/i.test(c.slice(0, ds[0].index)) && !/[–—-]|\b(to|until)\b/i.test(c);
+  if (/^[ \t]*\*/.test(s) && !since(s)) {
+    // A list on the date line that runs back is read as it was before that build, by its first line ("* 15 June 2014 –
+    // 30 September 2026", then "* Libya: 13 November 2015 – 29 September 2019": 30 September 2026, where the second
+    // round read no end); one opened from a template had no end then, and has none.
+    const x = items(s);
+    if (!backwards(x)) s = x;
+    else if (opened) return null;
+    else s = before(s);
+  } else if (startOnly && !since(s)) {
+    s = items(s);
+    if (backwards(s)) return null;
+  } else if (/\d{4}/.test(lead)) {
+    s = lead;
+    if (opened && backwards(s)) return null;
+  } else if (opened) {
+    s = items(s);
+    if (backwards(s)) return null;
+  }
+  return read(s);
 }
 
 /**

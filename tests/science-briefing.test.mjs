@@ -353,6 +353,28 @@ test('its head, trends.json and history.json are in step with the store (integra
    Journals and arXiv send mathematics as TeX; every briefing shows it in plain characters, and leaves a dollar amount
    alone. The cases are headlines and summaries the briefings' stores have carried. */
 import '../design/prp-tex.js';
+// What the store check below takes for notation left unread: a command, a ^{ or _{, or a "$…$" with no space in it,
+// unless it is the text between two prices joined with no space ("$5/$6", "$5-$10", "US$1=$1.36", "$5-US$6": a number,
+// perhaps a unit's letters, a joiner, perhaps a currency's letters, and the second price's number straight after its
+// sign; a colon joins them too, "J$155:US$1", "US$1:HK$7.8"; and the sign-first "$US5-$US6", "$A1=$US0.65",
+// "$A1.5-$2bn", "a $A5-$6 billion deal"; after "A" or "C" alone only with another currency's letters, a decimal, a unit
+// or a word of money, as the reader keeps them). Before 4 December 2026 these were not excepted, and a story with such
+// prices and TeX in one text would have stopped a refresh. A charge left unread ("a $3+$ ion", "Se$2-$") is found:
+// mostly no number follows its closing sign, and where one does it is not excepted where the reader reads it: after an
+// element's symbol, or a word standing for one ("Ln", "RE", "M"), whatever the text and whatever follows ("Cr$3+$2Eg",
+// "N$3-$4 sites", "Mn$3.5+$3d", "M$3+$2E state", "O$2p-$3d"), unless the letters after its joiner repeat those before the
+// sign ("MOP$5/MOP$6") or a currency's letters stand as a word before it ("US$1+$2 deal", "C$1+$2 deal"); and after any
+// word before a shell or a term symbol with its script or a digit, "g" or "u" ("Q$3+$4f", "Q$2.5+$3d", "Q$3+$2Eg").
+// After a currency's letters standing as a word the reader reads nothing, and the check still finds a charge there
+// before a shell or a term symbol whose capital starts no price's unit (LEFT_UNITS: "C$3+$2E state" is found, "C$1+$2M"
+// and "US$1+$2 deal" pass), as it did before.
+// LEFT_ELEMENTS, LEFT_GENERIC and LEFT_CURRENCY are the reader's lists (design/prp-tex.js, ION, GENERIC and CURRENCY);
+// a test below checks they are the same.
+const LEFT_ELEMENTS = 'H|He|Li|Be|B|C|N|O|F|Ne|Na|Mg|Al|Si|P|S|Cl|Ar|K|Ca|Sc|Ti|V|Cr|Mn|Fe|Co|Ni|Cu|Zn|Ga|Ge|As|Se|Br|Kr|Rb|Sr|Y|Zr|Nb|Mo|Tc|Ru|Rh|Pd|Ag|Cd|In|Sn|Sb|Te|I|Xe|Cs|Ba|La|Ce|Pr|Nd|Pm|Sm|Eu|Gd|Tb|Dy|Ho|Er|Tm|Yb|Lu|Hf|Ta|W|Re|Os|Ir|Pt|Au|Hg|Tl|Pb|Bi|Po|At|Rn|Fr|Ra|Ac|Th|Pa|U|Np|Pu|Am|Cm|Bk|Cf|Es|Fm|Md|No|Lr|Rf|Db|Sg|Bh|Hs|Mt|Ds|Rg|Cn|Nh|Fl|Mc|Lv|Ts|Og';
+const LEFT_GENERIC = 'Ln|RE|M|TM|An|X';
+const LEFT_CURRENCY = 'US|A|AU|C|CA|HK|NZ|S|SG|NT|R|Mex';
+const LEFT_UNITS = 'M|MM|MN|Mn|Mln|Mil|B|BN|Bn|Bln|Bil|K|T|TN|Tn|Tr|Trn|TRN';
+const LEFT = new RegExp(String.raw`\\[A-Za-z]+|[\^_]\{|\$(?!(?!\d{1,2}(?:\.\d{1,2})?[+\-–—]\$(?:[1-7][spdf](?![A-Za-z])|\d[A-Z]\$[\^_{]|\d[A-Z][\dgu])|(?:(?<=(?:${LEFT_ELEMENTS})-?\$)(?<!(?<![A-Za-z])(?:${LEFT_CURRENCY})\$)|(?<=(?<![A-Za-z])(?:${LEFT_GENERIC})-?\$))(?!(?<=(?<![A-Za-z])([A-Za-z]+)\$)\d[\d.,]*[A-Za-z]{0,3}[-–—\/+=,:]\1\$)|(?<=(?<![A-Za-z])(?:${LEFT_CURRENCY})\$)\d{1,2}(?:\.\d{1,2})?[+\-–—]\$(?:[1-7][spdf]|\d(?!(?:${LEFT_UNITS})(?![A-Za-z\d]))[A-Z]))\d[\d.,]*[A-Za-z]{0,3}[-–—\/+=,:][A-Za-z]{0,4}\$\d|(?:US|AU|NZ|HK)\d[\d.,]*[A-Za-z]{0,3}[-–—\/+=,:]\$(?:US|A|AU|NZ|C|HK)?\d|(?:A|C)\d[\d.,]*[A-Za-z]{0,3}[-–—\/+=,:]\$(?:US|AU|NZ|HK)\d|(?:A|C)(?:\d+[.,]\d[\d.,]*[A-Za-z]{0,3}|\d[\d.,]*(?:m|bn|b|k|mn|tn))[-–—\/+=,:]\$\d|(?:A|C)\d[\d.,]*[A-Za-z]{0,3}[-–—\/+=,:]\$(?:\d+[.,]\d|\d[\d.,]*(?:(?:m|bn|b|k|mn|tn)(?![A-Za-z])|\s(?:billion|million|trillion|thousand|a share)(?![A-Za-z]))))[^$\s]{1,40}\$`);
 test('notation: TeX in a headline or a summary is shown in plain characters, and prices are left alone', () => {
   const { plain } = globalThis.PRPTex;
   const cases = [
@@ -418,10 +440,368 @@ test('notation: TeX in a headline or a summary is shown in plain characters, and
     assert.equal(plain(price), price, price);
   assert.equal(plain(null), '');
   // Whatever a store holds today, nothing a reader must decode is left: no command, no ^{ or _{, no $…$ around TeX.
-  const left = /\\[A-Za-z]+|[\^_]\{|\$[^$\s]{1,40}\$/;
+  const left = LEFT;
   for (const f of ['science/briefing/data/stories.json', 'digital/briefing/data/stories.json', 'econ/briefing/data/stories.json'])
     for (const i of JSON.parse(readFileSync(new URL('../' + f, import.meta.url), 'utf8')).items)
       for (const k of ['title', 'summary']) if (i[k] && /\$[^$]*[\\^_{]/.test(i[k])) assert.doesNotMatch(plain(i[k]), left, `${f} ${i.id} ${k}`);
+});
+
+/* The second readers' four faults of 4 December 2026, there before that morning's change (f423ab70) and mended that
+   evening. All the texts are made for the test; a walk over every title and summary in the three stores, and over their
+   committed versions, found none reading differently after the mend. */
+test('notation: a currency\'s letters, prices joined by dashes and a price before \\(…\\) cut short keep their signs', () => {
+  const { plain, hasTex } = globalThis.PRPTex;
+  // (1) The letters of a currency the reader did not name lost the dollar signs, by the rule that reads "spin-$1/2$":
+  // "CAD$5-CAD$6" read "CAD5-CAD6". (2) Three prices joined by dashes lost two signs: "$5-$10-$20" read "$5-10-20", as
+  // the text between the second and third hung on the first one's dash. The text between two prices joined with no
+  // space, with the second price's number straight after its sign, is never notation now, whatever letters stand
+  // before it (the mend of the same evening: a first rule took any capitals for a currency's, and "U$4+$", "U$5f$",
+  // "BN$2D$" and "Se$2-$" kept their signs).
+  for (const price of ['from CAD$5-CAD$6 a share', 'fares of J$5/$6', 'TT$5-TT$6', 'USD$5/USD$6', 'Can$5-Can$6', 'EC$5/EC$6', 'Bds$5-Bds$6',
+    'NT$5-NT$6', 'HK$5/HK$6', 'S$5-S$6', 'A$5/A$6', 'NZ$5-NZ$6', 'R$5/R$6', 'MX$5-MX$6', 'C$5-C$6', 'Mex$5-Mex$6', 'RD$5-RD$6', 'WS$5-WS$6',
+    'Ch$5-Ch$6', 'Ar$5-Ar$6', 'Bz$5-Bz$6', 'BZ$5-BZ$6', 'Z$5-Z$6', 'AUD$5/AUD$6', 'SGD$5-SGD$6', 'MOP$5/MOP$6', 'from cad$5-cad$6', 'J$5-J$6',
+    '(CAD$5-CAD$6)', 'CAD$5–CAD$6', 'CAD$5m-CAD$6m', 'CAD$5bn/CAD$6bn', 'from CAD$1.5-CAD$2', 'from CAD$5-$6', 'from J$5-$6-$7', 'TT$5/$6/$7',
+    'J$1=$1.36', 'J$1=$0.006', 'TT$1=US$0.15', 'CAD$1=US$0.73', 'TT$1+$2 deal',
+    '$5-$10-$20', 'tiers of $5-$10-$20 a month', '$5-$10-$20-$50', '$5m-$10m-$20m', '$5-$10–$20', '$5-$10/$20', '$5-$10—$20', '$5-$10,$20', '$5-$10-US$20',
+    '$1.5-$2-$3', '$5k-$10k-$20k', '$5-$10+$20', '$5-$10-CAD$20', '$1,000-$2,000-$3,000']) {
+    assert.equal(plain(price), price, price);
+    assert.equal(hasTex(price), false, price);
+  }
+  const cases = [
+    // (3) A price, then TeX in "\(…\)", in a summary cut short: the "$" was taken to open a span running to the
+    // ellipsis, and all of it went. TeX never sets "\(" inside "$…$": the sign is a price's, and "\(…\)" is read alone.
+    ['rose to $5 at \\(\\alpha\\)…', 'rose to $5 at α…'],
+    ['cost $5 and \\(\\alpha\\) then…', 'cost $5 and α then…'],
+    ['the $\\alpha$ decay costs $5 at \\(\\beta\\)…', 'the α decay costs $5 at β…'],
+    ['Oil at $70/80 then \\(\\alpha\\)…', 'Oil at $70/80 then α…'],
+    ['rose to $5 at \\(\\alpha…', 'rose to $5 at …'], // the span cut short goes, the price stays
+    // With TeX outside the "\(…\)" spans, the span cut short goes as before: no raw TeX is shown.
+    ['noble metal Csp3${\\rm Mn} \\(x\\)…', 'noble metal Csp3…'],
+    ['rose to $5 at \\(\\alpha\\) and \\beta…', 'rose to …'],
+    // Notation beside them, read as before: shells, a fraction, a symbol, a power, a number in notation, a span cut short.
+    ['the $4f$–$3d$–$5p$ compound costs $5-$10-$20', 'the 4f–3d–5p compound costs $5-$10-$20'],
+    ['a Universal $2/3$ law, fares of J$5/$6', 'a Universal 2/3 law, fares of J$5/$6'],
+    ['spin-$1/2$ at CAD$5-CAD$6', 'spin-1/2 at CAD$5-CAD$6'],
+    ['from $10^{-3}$ to $5-$10-$20', 'from 10⁻³ to $5-$10-$20'],
+    ['a $9σ$ excess worth $5-$10-$20…', 'a 9σ excess worth $5-$10-$20…'],
+    ['$\\alpha$', 'α'], ['$2/3$', '2/3'], ['$10^{-3}$', '10⁻³'], ['$4f$–$3d$–$5p$', '4f–3d–5p'],
+    ['noble metal Csp3${\\rm…', 'noble metal Csp3…'],
+    // A formula's capitals are no currency's, and a charge is no text between two prices: mostly no number follows its
+    // sign, and where one does it is the ion's shell (the next test).
+    ['H$2$O and CO$2$ at TT$5-TT$6', 'H2O and CO2 at TT$5-TT$6'],
+    ['Fe$3$O$4$ and La$2$CuO$4$', 'Fe3O4 and La2CuO4'],
+    ['the $1/2$-filled band of Er-$3+$', 'the 1/2-filled band of Er-3+'],
+    // The mend's second reader's cases: charges, shells and counts of dimensions after an element's one-letter symbol
+    // or a formula's capitals, and charges that end in a hyphen.
+    ['the U$4+$ ion', 'the U4+ ion'], ['V$4+$ and V$5+$ sites', 'V4+ and V5+ sites'], ['O$2−$ ions', 'O2− ions'], ['N$3-$ anion', 'N3- anion'],
+    ['U$5f$ electrons', 'U5f electrons'], ['Y$4d$ band', 'Y4d band'], ['U$5f$–$6d$ mixing', 'U5f–6d mixing'],
+    ['BN$2D$ sheets', 'BN2D sheets'], ['the TMD$2D$ limit', 'the TMD2D limit'],
+    ['Se$2-$ anions', 'Se2- anions'], ['Fe$3+$ and Se$2-$', 'Fe3+ and Se2-'], ['the Se$2-$/Te$2-$ ratio', 'the Se2-/Te2- ratio'],
+  ];
+  for (const [raw, want] of cases) assert.equal(plain(raw), want, raw);
+  // (4) The store check (LEFT, in the test above) read two prices joined with no space as notation left unread, so a
+  // text holding them and TeX as well would have stopped a refresh. It passes them now, and still finds what is left.
+  for (const text of ['fares of $5/$6 at $\\alpha$', 'between $5–$10 at ${\\rm Mn}^{3+}$', 'US$1=$1.36 and $10^{-3}$', 'from $5-US$6 by $\\beta$',
+    'from CAD$5-CAD$6 in $2/3$', 'tiers of $5-$10-$20 at $\\alpha$', 'raised $3m–$5m at $\\alpha$', 'the $1s–$5s at $\\alpha$', 'US$1+$2 at $\\alpha$',
+    // Notation after an element's symbol and TeX in the same text: read, and the check passes, as before 4 December.
+    'V$4+$ sites in ${\\rm VO}_2$', 'U$5f$ electrons in ${\\rm UTe}_2$', 'BN$2D$ sheets on ${\\rm MoS}_2$', 'the Se$2-$/Te$2-$ ratio in ${\\rm Bi}_2{\\rm Te}_3$'])
+    assert.doesNotMatch(plain(text), LEFT, text);
+  for (const left of ['a $9σ$ excess', 'a $2/3$ law', 'the $4f$ shell', 'a $1+1$ theory', 'the $α$ decay', 'an \\alpha decay', 'x^{2}', 'a $5-$10 fee and \\alpha',
+    // A charge or a joiner left unread, with no number after the closing sign, is still found.
+    'a $3+$ ion', 'the $2-$ anion', 'Se$2-$', 'U$4+$ sites', 'the $4f-$ edge', 'a $2/$ ratio', 'a $3+$ ion and x'])
+    assert.match(left, LEFT, left);
+});
+
+/* The last reader's three findings of the same evening. All the texts are made for the test; the walk over the three
+   stores and their committed versions found none reading differently from the reader before 4 December. */
+test('notation: an ion\'s charge before its shell is read, colon rates and sign-first prices keep their signs, no lone sign before notation', () => {
+  const { plain, hasTex } = globalThis.PRPTex;
+  // (1) An ion's charge written straight before its electron shell or its term symbol was taken for the text between two
+  // prices joined with no space (a number and a joiner, a number after the closing sign): the signs stayed, paired
+  // wrongly, and raw TeX was shown ("Ce$3+4f^1$ state"). It reads as it did before 4 December.
+  const ions = [
+    ['Ce$3+$4f$^1$ state', 'Ce3+4f¹ state'], ['Fe$2+$3d$^6$ ion', 'Fe2+3d⁶ ion'], ['Sm$2+$4f$^6$', 'Sm2+4f⁶'], ['Mn$4+$3d$^3$', 'Mn4+3d³'],
+    ['Eu$2+$4f$^7$5d$^0$', 'Eu2+4f⁷5d⁰'], ['Ce$3+$4f states', 'Ce3+4f states'], ['Fe$3+$/Fe$2+$3d', 'Fe3+/Fe2+3d'],
+    ['Nd$3+$4I$_{9/2}$', 'Nd3+4I9/2'], ['the Gd$3+$4f$7$ shell', 'the Gd3+4f7 shell'], ['Mn$4+$3d$^3$ and $\\alpha$', 'Mn4+3d³ and α'],
+    ['Ce$3+$4f$^1$ state in ${\\rm CeO}_2$', 'Ce3+4f¹ state in CeO₂'], ['the Ce$3+$ 4f$^1$ state', 'the Ce3+ 4f¹ state'],
+  ];
+  for (const [raw, want] of ions) assert.equal(plain(raw), want, raw);
+  // Beside TeX the store check passes them; left unread, it finds them.
+  for (const text of ['Ce$3+$4f$^1$ state in ${\\rm CeO}_2$', 'Ce$3+$4f states in ${\\rm CeO}_2$', 'Fe$3+$/Fe$2+$3d in ${\\rm Fe}_3{\\rm O}_4$',
+    'Nd$3+$4I$_{9/2}$ in ${\\rm YAG}$'])
+    assert.doesNotMatch(plain(text), LEFT, text);
+  for (const left of ['Ce$3+4f^1$ state', 'Ce$3+$4f states', 'Fe3+/Fe$2+$3d', 'Sm$2+$4f ions'])
+    assert.match(left, LEFT, left);
+  // Price guards beside them: a second price's number followed by more digits, a unit's letters, a space or a stop.
+  for (const price of ['TT$1+$2 deal', 'J$5-$6M', 'J$5-$6bn', 'J$5-$6 deal', 'from J$5-$6.', 'J$2-$3 deals', 'J$5-$10-$20', 'TT$1+$2m'])
+    assert.equal(plain(price), price, price);
+  // (2) A rate or a peg joined by a colon lost its signs ("at J155:US1"), and the store check took "$1:HK$" for notation
+  // left unread; the sign-first forms of Australian and New Zealand writing lost theirs ("rose US5-US6").
+  for (const price of ['at J$155:US$1', 'a CAD$1:US$0.73 rate', 'at TT$6.7:US$1', 'the US$1:HK$7.8 peg', 'J$5:$6',
+    'rose $US5-$US6', 'the $A1=$US0.65 rate', 'from $NZ5-$NZ6', 'from $US5m-$US6m', 'from $NZ5-$6',
+    'rose $US5 to $US6', 'the $A1 coin', 'a $NZ5 fee']) {
+    assert.equal(plain(price), price, price);
+    assert.equal(hasTex(price), false, price);
+  }
+  for (const text of ['the US$1:HK$7.8 peg and $\\alpha$', 'at J$155:US$1 by $\\beta$', 'a CAD$1:US$0.73 rate at ${\\rm Mn}^{3+}$',
+    'rose $US5-$US6 at $\\alpha$', 'from $NZ5-$NZ6 and $10^{-3}$', 'the $A1=$US0.65 rate at $\\beta$']) {
+    assert.doesNotMatch(plain(text), LEFT, text);
+    assert.match(plain(text), /\$.*\$/, text);
+  }
+  // Notation guards beside them, read as before.
+  for (const [raw, want] of [['$2/3$', '2/3'], ['the $A_1$ mode', 'the A₁ mode'], ['$S1$-$S2$', 'S1-S2'], ['the $US$ market', 'the US market'],
+    ['Mn$3+$/Mn$4+$', 'Mn3+/Mn4+'], ['Se$2-$ anions', 'Se2- anions'], ['spin-$1/2$', 'spin-1/2']])
+    assert.equal(plain(raw), want, raw);
+  // (3) A lone sign before notation, then "\(…\)", in a summary cut short: the sign was shown ("a $9σ excess at α…").
+  // The word stays and the sign goes when the word is notation and no price; a price keeps its sign.
+  for (const [raw, want] of [['a $9σ excess at \\(\\alpha\\)…', 'a 9σ excess at α…'], ['a $9σ excess at \\(\\alpha\\)...', 'a 9σ excess at α...'],
+    ['the $α and \\(β\\)…', 'the α and β…'], ['a $5.2σ, at \\(\\alpha\\)…', 'a 5.2σ, at α…'],
+    ['rose to $5 at \\(\\alpha\\)…', 'rose to $5 at α…'], ['the $5s at \\(\\alpha\\)…', 'the $5s at α…'], ['Oil at $70/80 then \\(\\alpha\\)…', 'Oil at $70/80 then α…'],
+    ['a $1=1.36 rate at \\(x\\)…', 'a $1=1.36 rate at x…'], ['a $1+1 deal at \\(x\\)…', 'a $1+1 deal at x…'], ['a $5, at \\(\\alpha\\)…', 'a $5, at α…']])
+    assert.equal(plain(raw), want, raw);
+});
+
+/* A fresh reader's three findings of the same evening, each a reading that differed from the reader before 4 December.
+   All the texts are made for the test; the walk over the three stores and their committed versions found none reading
+   differently from that reader after the mend. */
+test('notation: a charge with an en dash, or before a term symbol after an element, is read; symbols of a letter and a number lose their signs', () => {
+  const { plain, hasTex } = globalThis.PRPTex;
+  // (1) A charge written with an en or em dash before its shell kept its signs, paired wrongly ("Se$2–4p^6$ shell"): the
+  // rule for an ion's charge took only "+" and "-".
+  // (2) A charge after an element's symbol, before a term symbol written without a script ("Cr$3+$2E") or a shell joined
+  // to a word ("Ce$3+$4fstate"), kept its signs.
+  const ions = [
+    ['Se$2–$4p$^6$ shell', 'Se2–4p⁶ shell'], ['O$2–$2p states', 'O2–2p states'], ['O$2—$2p$^6$', 'O2—2p⁶'], ['the O$2–$2p band', 'the O2–2p band'],
+    ['Se$2–$4p$^6$ shell in ${\\rm ZnSe}$', 'Se2–4p⁶ shell in ZnSe'],
+    ['Cr$3+$2E state', 'Cr3+2E state'], ['Er$3+$4I13/2 level', 'Er3+4I13/2 level'], ['Nd$3+$4F3/2 level', 'Nd3+4F3/2 level'],
+    ['Mn$2+$6S state', 'Mn2+6S state'], ['Ce$3+$4fstate', 'Ce3+4fstate'], ['Nd$3+$4I state', 'Nd3+4I state'], ['Cr$3+$4T2 band', 'Cr3+4T2 band'],
+    ['Eu$3+$5D0 line', 'Eu3+5D0 line'], ['the (Cr$3+$2E) level', 'the (Cr3+2E) level'], ['Cr$3–$2E level', 'Cr3–2E level'],
+    ['Cr$3+$2E state in ${\\rm Al}_2{\\rm O}_3$', 'Cr3+2E state in Al₂O₃'], ['Ce$3+$4fstate in ${\\rm CeO}_2$', 'Ce3+4fstate in CeO₂'],
+  ];
+  for (const [raw, want] of ions) assert.equal(plain(raw), want, raw);
+  // Beside TeX the store check passes them; left unread, it finds them.
+  for (const text of ['Se$2–$4p$^6$ shell in ${\\rm ZnSe}$', 'O$2–$2p states in ${\\rm TiO}_2$', 'Cr$3+$2E state in ${\\rm Al}_2{\\rm O}_3$',
+    'Mn$2+$6S state in ${\\rm MnO}$', 'Ce$3+$4fstate in ${\\rm CeO}_2$'])
+    assert.doesNotMatch(plain(text), LEFT, text);
+  for (const left of ['O$2–$2p states', 'Se$2—$4p shell', 'Cr$3+$2E state', 'Er$3+$4I13/2 level', 'Mn$2+$6S state', 'Ce$3+$4fstate', 'the (Cr$3+$2E) level'])
+    assert.match(left, LEFT, left);
+  // Price guards beside them: a currency's letters that are no element's ("J", "TT"), or are a currency's standing as a
+  // word ("C$", "S$"), and a second number followed by a unit, a space or a stop. ("N$5-$6M", "N$1-$2T", "from N$5-$6 a
+  // head", "B$5-$6bn" and "U$5-$6M", once here, lose their signs as they did before 4 December: after an element's symbol
+  // the reader cannot tell them from a charge, "N$3-$2M state", "N$3-$4 sites". See the last test of the evening.)
+  for (const price of ['TT$1+$2E', 'J$5-$6D', 'TT$5-$6E', 'J$5–$6M', 'J$5–$6 deal', 'J$5—$6bn', 'TT$1–$2E', '$5–$10–$20',
+    'C$1-$2E', 'S$1-$2E', 'C$5-$6 deal']) {
+    assert.equal(plain(price), price, price);
+    assert.equal(hasTex(price), false, price);
+  }
+  for (const text of ['TT$1+$2E at $\\alpha$', 'J$5–$6M at ${\\rm Mn}^{3+}$', 'C$5-$6 deal and $10^{-3}$'])
+    assert.doesNotMatch(plain(text), LEFT, text);
+  // (3) A symbol of one letter and a number, joined by a dash to another and written with a sign before each ("the
+  // $C2-$C3 bond"), was taken for the sign-first prices of Australian writing and kept its signs. With "A" or "C" alone
+  // and a number on both sides the pair reads as it did before 4 December, and so does "from $A5-$A6": its signs go, as
+  // they did, because the reader cannot tell it from "the $A1-$A2 split". (With a bare number on the second side,
+  // "from $A5-$6", the signs stay: the next test.)
+  for (const [raw, want] of [['the $C2-$C3 bond', 'the C2-C3 bond'], ['the $A1-$A2 split', 'the A1-A2 split'], ['the $A1g-$A2g modes', 'the A1g-A2g modes'],
+    ['the $C2-$C3 bond and $\\alpha$', 'the C2-C3 bond and α'], ['$C2$-$C3$', 'C2-C3'], ['from $A5-$A6', 'from A5-A6']])
+    assert.equal(plain(raw), want, raw);
+  assert.match('the $C2-$C3 bond', LEFT);
+  for (const price of ['the $A1=$US0.65 rate', '$NZ1=$A0.9', '$A1:$US0.65', 'rose $US5-$US6', '$HK5-$HK6', '$AU5-$AU6', 'from $NZ5-$6', '$US5–$US6']) {
+    assert.equal(plain(price), price, price);
+    assert.equal(hasTex(price), false, price);
+  }
+  for (const text of ['$NZ1=$A0.9 at $\\alpha$', '$A1:$US0.65 and ${\\rm Mn}^{3+}$'])
+    assert.doesNotMatch(plain(text), LEFT, text);
+});
+
+/* A fourth reader's findings of the same evening, measured against the reader before that morning's change (f423ab70).
+   All the texts are made for the test; "Ln", "RE" and "M" stand for any lanthanide, rare earth or metal. */
+const ALL_ELEMENTS = 'H He Li Be B C N O F Ne Na Mg Al Si P S Cl Ar K Ca Sc Ti V Cr Mn Fe Co Ni Cu Zn Ga Ge As Se Br Kr Rb Sr Y Zr Nb Mo Tc Ru Rh Pd Ag Cd In Sn Sb Te I Xe Cs Ba La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu Hf Ta W Re Os Ir Pt Au Hg Tl Pb Bi Po At Rn Fr Ra Ac Th Pa U Np Pu Am Cm Bk Cf Es Fm Md No Lr Rf Db Sg Bh Hs Mt Ds Rg Cn Nh Fl Mc Lv Ts Og'.split(' ');
+test('notation: a charge after any element before its term symbol is read as before 4 December; sign-first ranges to a bare number keep their signs', () => {
+  const { plain, hasTex } = globalThis.PRPTex;
+  // (1) After an element's symbol, a charge before a term symbol with a small letter after its capital ("Cr$3+$2Eg") or
+  // a capital the reader's list of term letters left out ("Cu$2+$2B1g", "Er$3+$2K15/2") kept its signs. After every
+  // element but C and S (whose charges the reader never read: "C$" and "S$" are a currency's), it reads as before.
+  for (const [raw, want] of [['Cr$3+$2Eg state', 'Cr3+2Eg state'], ['Ti$3+$2Eg', 'Ti3+2Eg'], ['Fe$2+$5Eg state', 'Fe2+5Eg state'],
+    ['Cu$2+$2B1g state', 'Cu2+2B1g state'], ['Ni$3+$2B1g level', 'Ni3+2B1g level'], ['Er$3+$2K15/2 level', 'Er3+2K15/2 level'],
+    ['Er-$3+$4I13/2 level', 'Er-3+4I13/2 level'], ['LaMn$3+$2Eg level', 'LaMn3+2Eg level'], ['LaMn$3+$2E level', 'LaMn3+2E level'],
+    ['Al2O3:Cr$3+$2Eg', 'Al2O3:Cr3+2Eg'], ['Ho$3+$5K state', 'Ho3+5K state'], ['the Fe$3+$4 sites', 'the Fe3+4 sites'],
+    ['YMn$3+$2E level', 'YMn3+2E level'], ['KTa$5+$4 sites', 'KTa5+4 sites'], ['HAr$1+$2P level', 'HAr1+2P level'],
+    ['UO$2+$2E level', 'UO2+2E level'],
+    ['N$3+$2Eg state', 'N3+2Eg state'], ['B$3+$2E state', 'B3+2E state'], ['U$4+$3H4 level', 'U4+3H4 level'], ['U$4+$5fstate', 'U4+5fstate'],
+    ['Ar$1+$2P3/2 level', 'Ar1+2P3/2 level'], ['I$5+$1S0 state', 'I5+1S0 state'], ['B$5-$6E', 'B5-6E'], ['Ar$1-$2D', 'Ar1-2D'],
+    ['U$3+$2L state', 'U3+2L state'], ['N$3+$2Kx level', 'N3+2Kx level'], // a unit's capital with a letter after it is no unit
+    // After an element's symbol that is also a dollar's letters a charge is read whatever follows, as before ("N$5+$6M"
+    // loses its signs too).
+    ['N$3-$2pstate', 'N3-2pstate'], ['I$1-$2L state', 'I1-2L state'], ['N$3-$2Kx level', 'N3-2Kx level'],
+    ['B$3+$4 sites', 'B3+4 sites'], ['U$3+$2K state', 'U3+2K state'], ['the N$3+$2T level', 'the N3+2T level'], ['Ar$1+$6Mn', 'Ar1+6Mn'],
+    ['LaC$3+$4 sites', 'LaC3+4 sites'], ['SrS$2+$2M state', 'SrS2+2M state'], ['N$5+$6M', 'N5+6M'],
+    ['Cr$3+$2Eg state in ${\\rm Al}_2{\\rm O}_3$', 'Cr3+2Eg state in Al₂O₃']])
+    assert.equal(plain(raw), want, raw);
+  for (const el of ALL_ELEMENTS.filter(e => e !== 'C' && e !== 'S'))
+    for (const after of ['2Eg state', '2B1g state', '2K15/2 level', '4I13/2 level', '2E state', '3A2 level', '1S0', '4f$^1$ state', '4fstate', '5Eg'])
+      assert.equal(plain(`the ${el}$3+$${after}`), `the ${el}3+${plain(after)}`, `${el}$3+$${after}`);
+  // (2) A charge before a shell, or before a term symbol with its script or a digit, "g" or "u" after its capital, is
+  // read after any word ("Ln", "RE" and "M" are no element's symbols), and after an element that is also a dollar's
+  // letters.
+  for (const [raw, want] of [['Ln$3+$4f$^7$', 'Ln3+4f⁷'], ['RE$3+$4f$^1$ state', 'RE3+4f¹ state'], ['M$2+$3d$^5$ ion', 'M2+3d⁵ ion'],
+    ['Ln$3+$4I$_{15/2}$', 'Ln3+4I15/2'], ['M$3+$4T$_{2g}$ band', 'M3+4T2g band'],
+    ['Ln$3+$4I15/2 level', 'Ln3+4I15/2 level'], ['M$3+$2Eg level', 'M3+2Eg level'], ['M$2+$5T2 state', 'M2+5T2 state'], ['RE$3+$2Au', 'RE3+2Au'],
+    ['U$4+$5f$^2$', 'U4+5f²'], ['N$3-$2p$^6$', 'N3-2p⁶'], ['B$3+$1s$^2$', 'B3+1s²'], ['Ar$1+$3p$^5$', 'Ar1+3p⁵'], ['I$1-$5p$^6$', 'I1-5p⁶']])
+    assert.equal(plain(raw), want, raw);
+  for (const text of ['Ln$3+$4f$^7$ in ${\\rm LnF}_3$', 'M$3+$2Eg level in ${\\rm MO}_2$', 'U$4+$5f$^2$ in ${\\rm UO}_2$', 'N$3+$2Eg state in ${\\rm GaN}$',
+    'Cr$3+$2Eg state in ${\\rm Al}_2{\\rm O}_3$', 'Cu$2+$2B1g state in ${\\rm CuO}$'])
+    assert.doesNotMatch(plain(text), LEFT, text);
+  // Price guards: a currency's letters standing as a word ("HK$1-$2T"), letters that are no element's before a term
+  // letter with nothing after it ("TT$1+$2E") or a unit's letters after a shell's ("J$5-$6pa", a year). A dollar's
+  // letters that are an element's symbol or end in one ("I$", "N$", "B$", "U$", "SI$", "MOP$", "GY$") lose their signs
+  // before a bare number or a unit, as before 4 December: they end a formula the same way ("UO$2+$2E", "YMn$3+$2E"
+  // above), and the last test of the evening shows the charges they cannot be told from.
+  for (const price of ['HK$1-$2T', 'TT$1+$2E', 'J$5-$6D', 'J$5-$6pa', 'TT$1-$2sq ft']) {
+    assert.equal(plain(price), price, price);
+    assert.equal(hasTex(price), false, price);
+  }
+  for (const text of ['HK$1-$2T at $\\alpha$', 'J$5-$6pa and ${\\rm Mn}^{3+}$'])
+    assert.doesNotMatch(plain(text), LEFT, text);
+  // (3) A sign-first range whose second side is a bare number lost its signs ("a A5-6 billion deal"). They stay where
+  // one side is plainly a price's (the last test of the evening). "from $A5-$A6" still reads "from A5-A6" (the test above).
+  for (const price of ['a $A5-$6 billion deal', 'from $A1.5-$2bn', 'the $A5m-$6m fund', 'from $C5-$6 a share', '$C1=$0.73']) {
+    assert.equal(plain(price), price, price);
+    assert.equal(hasTex(price), false, price);
+  }
+  for (const text of ['a $A5-$6 billion deal at $\\alpha$', 'from $C5-$6 a share and ${\\rm Mn}^{3+}$'])
+    assert.doesNotMatch(plain(text), LEFT, text);
+  for (const [raw, want] of [['the $C2-$C3 bond', 'the C2-C3 bond'], ['from $A5-$A6', 'from A5-A6'], ['the $A1g-$A2g modes', 'the A1g-A2g modes']])
+    assert.equal(plain(raw), want, raw);
+  // (4) The store check passed "Cr$3+$2Eg state in Al₂O₃", a charge left unread beside TeX the reader had read. It finds a
+  // charge left unread after every element, before a term symbol or a shell.
+  for (const el of ALL_ELEMENTS)
+    for (const after of ['2Eg state', '2E state', '2B1g state', '4I13/2 level', '4f states', '4fstate'])
+      assert.match(`the ${el}$3+$${after} in Al₂O₃`, LEFT, `${el}$3+$${after}`);
+  // After "C" and "S" standing as a word, a currency's letters, the reader reads no charge and the check takes a "+"
+  // before a bare number or a unit for a price's, as it does after "US" ("C$1+$2 deal", "US$1+$2 deal").
+  for (const el of ['B', 'C', 'N', 'S', 'U', 'Ar', 'I'])
+    for (const after of ['4 sites', '2K state', '6Mn', '2T'])
+      if (el === 'C' || el === 'S') assert.doesNotMatch(`the ${el}$1+$${after} in Al₂O₃`, LEFT, `${el}$1+$${after}`);
+      else assert.match(`the ${el}$3+$${after} in Al₂O₃`, LEFT, `${el}$3+$${after}`);
+  for (const formula of ['LaC', 'SrS'])
+    for (const after of ['4 sites', '2K state', '6Mn', '2T'])
+      assert.match(`the ${formula}$3+$${after} in Al₂O₃`, LEFT, `${formula}$3+$${after}`);
+  for (const price of ['US$1+$2 deal at $\\alpha$', 'C$1+$2 deal at $\\alpha$', 'S$1+$2M at $\\alpha$'])
+    assert.doesNotMatch(plain(price), LEFT, price);
+  assert.match('Cr$3+$2Eg state in Al₂O₃', LEFT);
+  assert.match('Ln$3+$4I15/2 level in LnF₃', LEFT);
+  // (5) TeX never sets "\(" inside "$…$": a span from a price's sign over a "\(…\)" is no span. Before 4 December it
+  // was read as one ("US5bn (α) US6bn"); kept from (1), the span from "TT$1+$2E" took the sign of "Mn$2+$" past it.
+  for (const [raw, want] of [['US$5bn \\(\\alpha\\) US$6bn', 'US$5bn α US$6bn'],
+    ['a US$5bn deal at \\(\\alpha\\) and a US$6bn one', 'a US$5bn deal at α and a US$6bn one'],
+    ['TT$1+$2E at \\(\\alpha\\) and the Mn$2+$ ion', 'TT$1+$2E at α and the Mn2+ ion'],
+    ['US$5bn \\(\\alpha\\) US$6bn and $10^{-3}$', 'US$5bn α US$6bn and 10⁻³']]) {
+    assert.equal(plain(raw), want, raw);
+    assert.doesNotMatch(plain(raw), LEFT, raw);
+  }
+});
+
+/* A fifth reader's findings of the same evening, each an input the reader before that morning's change (f423ab70) read
+   as notation and the mended reader left with its signs. All the texts are made for the test; "Ln", "RE", "M", "TM", "An"
+   and "X" stand for any lanthanide, rare earth, metal, transition metal, actinide or halogen, and "Q" for any other
+   symbol. */
+test('notation: after an element\'s symbol a joined text is read as before 4 December; a charge with a decimal is a charge', () => {
+  const { plain, hasTex } = globalThis.PRPTex;
+  // (1) After an element's symbol, or a word standing for one, the text between the signs is read whatever it holds and
+  // whatever follows: a charge with a decimal (a mixed valence), a charge before a term symbol with nothing, a prime or a
+  // small letter after its capital, a charge with "-" before a bare number or a capital that is also a price's unit, or
+  // shells joined by a dash. Before, each kept its signs as two prices joined with no space would.
+  for (const [raw, want] of [['Fe$2.5+$3d$^{5.5}$', 'Fe2.5+3d5.5'], ['Mn$3.5+$3d states', 'Mn3.5+3d states'], ['Co$2.5+$3d', 'Co2.5+3d'],
+    ['U$3.5+$5f$^2$', 'U3.5+5f²'], ['Mn$3.5+$3d states in ${\\rm LaMnO}_3$', 'Mn3.5+3d states in LaMnO₃'],
+    ['M$3+$2E state', 'M3+2E state'], ['Ln$3+$4I state', 'Ln3+4I state'], ['RE$3+$2F state', 'RE3+2F state'], ['M$3+$2E′ state', 'M3+2E′ state'],
+    ['Ln$3+$4fstate', 'Ln3+4fstate'], ['TM$2+$5E state', 'TM2+5E state'], ['An$4+$3H state', 'An4+3H state'], ['X$1-$2P state', 'X1-2P state'],
+    ['the M-$3+$2E state', 'the M-3+2E state'], ['the Ln-$3+$4 sites', 'the Ln-3+4 sites'], ['the Fe-$3+$4 sites', 'the Fe-3+4 sites'],
+    ['O$2p-$3d hybridization', 'O2p-3d hybridization'], ['Fe$3d-$4s mixing', 'Fe3d-4s mixing'], ['Mn$3d/$4s', 'Mn3d/4s'], ['La$1-x$2', 'La1-x2'],
+    ['Fe$3d-O$2p', 'Fe3d-O2p'],
+    ['N$3-$4 sites', 'N3-4 sites'], ['U$3-$2K state', 'U3-2K state'], ['I$1-$2T state', 'I1-2T state'], ['N$3-$2M state', 'N3-2M state'],
+    ['LaB$3-$4 sites', 'LaB3-4 sites'], ['the B$3–$2B′ state', 'the B3–2B′ state'], ['Ar$1-$6Mn', 'Ar1-6Mn'],
+    // The prices of the same shape lose their signs, as they did before 4 December: "N$" Namibia, "B$" Brunei, "I$" the
+    // international dollar, "SI$" the Solomon Islands, "EC$" the Eastern Caribbean, "MOP$" Macau.
+    ['N$5-$6M', 'N5-6M'], ['from N$5-$6 a head', 'from N5-6 a head'], ['GDP of I$5-$6T', 'GDP of I5-6T'], ['SI$5-$6', 'SI5-6'],
+    ['B$1-$2Bn', 'B1-2Bn'], ['U$5-$6K', 'U5-6K'], ['B$5-$6bn', 'B5-6bn'], ['EC$2.7:US$1', 'EC2.7:US1'], ['MOP$5-$6', 'MOP5-6']])
+    assert.equal(plain(raw), want, raw);
+  for (const el of ALL_ELEMENTS) {
+    const before = el === 'C' || el === 'S' ? `La${el}` : `the ${el}`; // "C$" and "S$" standing as a word are a currency's
+    for (const charge of ['3+', '2-', '2.5+', '3–', '1—'])
+      for (const after of ['2Eg state', '2E′ state', '4 sites', '2K state', '6M', '6Bn', '3d states', '2p-$3d$'])
+        assert.equal(plain(`${before}$${charge}$${after}`), `${before}${charge}${plain(after)}`, `${before}$${charge}$${after}`);
+  }
+  for (const g of LEFT_GENERIC.split('|'))
+    for (const after of ['2E state', '4I state', '2E′ state', '4fstate', '4 sites'])
+      assert.equal(plain(`the ${g}$3+$${after}`), `the ${g}3+${after}`, `${g}$3+$${after}`);
+  // A pair of prices in one currency whose letters are an element's symbol or end in one keeps its signs: the letters
+  // after the joiner repeat those before the sign. So do the currencies' letters standing as a word.
+  for (const price of ['MOP$5/MOP$6', 'Ar$5-Ar$6', 'WS$5-WS$6', 'EC$5/EC$6', 'N$5-N$6', 'B$5m-B$6m', 'GY$1.5-GY$2', 'HK$1-$2T', 'US$1+$2 deal',
+    'C$5-$6 deal', 'S$1+$2M', 'TT$1+$2E', 'J$5-$6D', 'CAD$5-CAD$6']) {
+    assert.equal(plain(price), price, price);
+    assert.equal(hasTex(price), false, price);
+  }
+  // (2) After any other word a charge, with a decimal or not, is read before a shell with no letter after it, a term
+  // symbol with its script, or a term symbol with a digit, "g" or "u" after its capital (SHELL_AFTER, each of its parts).
+  for (const [raw, want] of [['Q$3+$4f$^7$', 'Q3+4f⁷'], ['Q$2.5+$3d$^5$', 'Q2.5+3d⁵'], ['Q$0.5-$2p$^6$', 'Q0.5-2p⁶'], ['REE$3+$4f states', 'REE3+4f states'],
+    ['Q$3+$4I$_{15/2}$', 'Q3+4I15/2'], ['Q$3+$4T$^{2}$', 'Q3+4T²'], ['Q$3+$4I15/2 level', 'Q3+4I15/2 level'], ['Q$3+$2Eg level', 'Q3+2Eg level'],
+    ['Q$3+$2Tu level', 'Q3+2Tu level'], ['Q$3.5+$2Eg', 'Q3.5+2Eg'], ['Q$2–$4p$^6$', 'Q2–4p⁶'], ['Q$2—$3d$^5$', 'Q2—3d⁵']])
+    assert.equal(plain(raw), want, raw);
+  // Beside them, prices after letters that are no element's keep their signs: a shell's two characters with a letter
+  // after them ("TT$1-$2sq ft"), a term letter with nothing after it ("TT$1+$2E"), a shell's shape after a joined text
+  // that is no charge ("J$5/$6d", sixpence), and letters that end in a word standing for an element but are no word of
+  // their own ("MX$", Mexico).
+  for (const price of ['TT$1-$2sq ft', 'J$5-$6pa', 'TT$1+$2E', 'TT$1.5+$2E', 'J$5/$6d', 'TT$100-$2p', 'MX$5-$6', 'MX$5-$6 a head'])
+    assert.equal(plain(price), price, price);
+  // (3) Sign-first, a symbol of "A" or "C" and a number joined to a bare number ("the $C2-$3 bond") reads as before;
+  // a pair that is plainly a price's keeps its signs: a decimal, a unit, another currency's letters, or a word of money.
+  for (const [raw, want] of [['the $C2-$3 bond', 'the C2-3 bond'], ['the $C1-$4 alkyl chain', 'the C1-4 alkyl chain'], ['the $C3=$4 bond', 'the C3=4 bond'],
+    ['the $A1g-$2 split', 'the A1g-2 split'], ['$A2+$1', 'A2+1'], ['$A5–$6', 'A5–6'], ['from $A5-$A6', 'from A5-A6'], ['the $C3-$4bond', 'the C3-4bond']])
+    assert.equal(plain(raw), want, raw);
+  for (const price of ['a $A5-$6 billion deal', 'from $A1.5-$2bn', 'the $A5m-$6m fund', 'from $C5-$6 a share', '$C1=$0.73', 'a $A5-$6 million fund',
+    '$A1,000-$2,000', 'from $C5-$6bn', 'the $A1=$US0.65 rate', 'from $NZ5-$6', 'from $A2.5-$3', 'the $C5bn-$6 plan']) {
+    assert.equal(plain(price), price, price);
+    assert.equal(hasTex(price), false, price);
+  }
+  // (4) The store check finds each of them left unread, beside TeX, and passes the prices.
+  for (const left of ['Mn$3.5+$3d states in Al₂O₃', 'Fe$2.5+$3d in Al₂O₃', 'M$3+$2E state', 'Ln$3+$4fstate', 'the M-$3+$2E state', 'O$2p-$3d',
+    'N$3-$4 sites', 'U$3-$2K state', 'LaB$3-$4 sites', 'N$5-$6M', 'Q$2.5+$3d', 'Q$3+$2Tu', 'the $C2-$3 bond', '$A5–$6', 'the $A1g-$2 split', '$A2+$1'])
+    assert.match(left, LEFT, left);
+  for (const el of ALL_ELEMENTS)
+    for (const charge of ['3+', '2-', '2.5+', '3–'])
+      for (const after of ['2Eg state', '2E′ state', '4 sites', '2K state', '6M', '3d states'])
+        assert.match(`the ${el}-$${charge}$${after} in Al₂O₃`, LEFT, `${el}-$${charge}$${after}`);
+  for (const g of LEFT_GENERIC.split('|')) assert.match(`the ${g}$3+$2E state in Al₂O₃`, LEFT, g);
+  // After a currency's letters standing as a word the reader keeps a price before any unit, and the check passes it;
+  // a capital that starts no unit is a term symbol's, and the check finds it.
+  const units = ['M', 'MM', 'MN', 'Mn', 'Mln', 'Mil', 'B', 'BN', 'Bn', 'Bln', 'Bil', 'K', 'T', 'TN', 'Tn', 'Tr', 'Trn', 'TRN'];
+  assert.equal(units.join('|'), LEFT_UNITS);
+  for (const cur of ['C', 'S', 'US', 'HK'])
+    for (const unit of units) {
+      assert.equal(plain(`${cur}$1-$2${unit} at $\\alpha$`), `${cur}$1-$2${unit} at α`, `${cur}$1-$2${unit}`);
+      assert.doesNotMatch(plain(`${cur}$1-$2${unit} at $\\alpha$`), LEFT, `${cur}$1-$2${unit}`);
+      assert.match(`the ${cur}$3+$2E state and ${cur}$1-$2${unit}`, LEFT, `${cur}$3+$2E`);
+    }
+  for (const text of ['MOP$5/MOP$6 and $\\alpha$', 'Ar$5-Ar$6 at ${\\rm Mn}^{3+}$', 'US$1+$2 deal at $\\alpha$', 'C$5-$6 deal and $10^{-3}$',
+    'a $A5-$6 billion deal at $\\alpha$', 'from $A1.5-$2bn and $10^{-3}$', 'the $A5m-$6m fund at $\\beta$', 'from $C5-$6 a share at $\\alpha$',
+    '$C1=$0.73 and $\\alpha$', 'from $A2.5-$3 and $\\alpha$', 'the $C5bn-$6 plan at $\\beta$', 'TT$1-$2sq ft at $\\alpha$', 'N$5-$6M at $\\alpha$', 'the $C2-$3 bond at $\\alpha$', 'Mn$3.5+$3d states in ${\\rm LaMnO}_3$'])
+    assert.doesNotMatch(plain(text), LEFT, text);
+});
+
+test('notation: the store check\'s lists of elements, symbols and currencies are the reader\'s', () => {
+  const src = readFileSync(new URL('../design/prp-tex.js', import.meta.url), 'utf8');
+  const list = name => new RegExp(String.raw`const ${name} = /[^\n]*?\(\?:([A-Za-z|]+)\)(?:-\?)?\$/u;`).exec(src)?.[1];
+  assert.equal(list('ION'), LEFT_ELEMENTS);
+  assert.equal(list('GENERIC'), LEFT_GENERIC);
+  assert.equal(list('CURRENCY'), LEFT_CURRENCY);
+  // The reader's hyphen ("Er-$3+$") is in both lists' patterns.
+  assert.match(src, /const ION = \/\(\?:[A-Za-z|]+\)-\?\$\/u;/);
+  assert.match(src, /const GENERIC = \/[^\n]*\(\?:[A-Za-z|]+\)-\?\$\/u;/);
+  // The list holds every element's symbol, each once, and no symbol of GENERIC is an element's.
+  const els = LEFT_ELEMENTS.split('|');
+  assert.equal(new Set(els).size, els.length);
+  assert.deepEqual([...els].sort(), [...ALL_ELEMENTS].sort());
+  for (const g of LEFT_GENERIC.split('|')) assert.ok(!els.includes(g), g);
 });
 
 test('page: a headline and a summary sent in TeX read in plain characters (the store served with one)', pageTest, async t => {

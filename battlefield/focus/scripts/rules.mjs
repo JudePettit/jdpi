@@ -115,27 +115,58 @@ export function battlesFromRows(rows, within, { cas = new Map(), deaths = new Ma
   return by;
 }
 
+/**
+ * Whether an item reaches one of `types` by its classes without passing through the class `avoid`: `start` the items
+ * or classes to walk up from, `up` the links upward [[item or class, its class or superclass]] (P31, then P279).
+ * build.mjs asks it of the items under "peacetime military operations" (Q2739113), which Wikidata made a subclass of
+ * military operation on 21 November 2026: an item that reaches a battle type only through it is not a battle, as before
+ * that day (the second reader of War Focus's build of 3 December 2026).
+ */
+export function reachesTypeWithout(start, up, types, avoid) {
+  const next = new Map(), seen = new Set(), todo = start.filter(c => c !== avoid);
+  for (const [a, b] of up) (next.get(a) || next.set(a, []).get(a)).push(b);
+  while (todo.length) {
+    const c = todo.pop();
+    if (seen.has(c)) continue;
+    seen.add(c);
+    if (types.has(c)) return true;
+    for (const n of next.get(c) || []) if (n !== avoid) todo.push(n);
+  }
+  return false;
+}
+
 /** The months (yyyy-mm) of a battle's several points in time (battleDates' pts); a point dated only to its year is in
  *  no month, as a battle dated only to its year weighs none (monthWeights). */
 export const pointMonths = pts => (pts || []).filter(d => d.length >= 7).map(d => d.slice(0, 7));
 
 /**
- * A battle's dates (battleDates) with a date correction applied: `fix` { s }, an entry of build.mjs DATE_FIXES, gives
+ * A battle's dates (battleDates) with a date correction applied: `fix` { s, e? }, an entry of build.mjs DATE_FIXES, gives
  * its start to the day from the source the entry names, where Wikidata's has no reference and the battle's own article
  * says otherwise (the Battle of Iwo Jima, 19 February 1945, not Wikidata's 8 February; review front-pages-9, 25 November
  * 2026). Wikidata's start is kept in sW, at its own precision in sWp ('m' a month, 'y' a year, absent a day), so the
- * page can say both; the end keeps its own precision. With no entry, or once Wikidata gives the same start, the dates
- * are returned as they were. Refused, so that no correction stops applying unseen: a battle with no start (undated, or
- * no date at all), one of several separate days (pts), and a start after the battle's end.
+ * page can say both; the end keeps its own precision, unless `e` gives the end too (below). With no entry, or once
+ * Wikidata gives the same dates, the dates are returned as they were. Refused, so that no correction stops applying
+ * unseen: a battle with no start (undated, or no date at all), one of several separate days (pts), and a start after
+ * the battle's end.
  */
 export function fixDates(d, fix) {
   if (!fix?.s) return d;
   if (!d?.s) throw new Error(`date correction ${fix.q || ''}: the battle has no start in Wikidata to correct`);
   if (d.pts) throw new Error(`date correction ${fix.q || ''}: the battle is several separate days (${d.pts.join(', ')}), not a start and an end`);
-  if (d.s === fix.s) return d;
-  if (d.e && fix.s > d.e) throw new Error(`date correction ${fix.q || ''}: start ${fix.s} is after its end ${d.e}`);
-  const endP = d.e ? (d.pe === 'd' ? null : d.pe || d.p) : null;
-  return { ...d, s: fix.s, p: null, pe: endP, sW: d.s, ...(d.p ? { sWp: d.p } : {}) };
+  // An end the same source gives (fix.e, to the day) where Wikidata gives none or another: shown as the source gives
+  // it, so the battle is no longer "end not recorded" and is weighed across its months (3 December 2026). Wikidata's
+  // own end, if any, is kept in eW.
+  const end = fix.e && fix.e !== d.e ? fix.e : null;
+  if (end && end < fix.s) throw new Error(`date correction ${fix.q || ''}: end ${end} is before its start ${fix.s}`);
+  const ended = end ? { e: end, u: null, ...(d.e ? { eW: d.e } : {}) } : {};
+  if (d.s === fix.s) return end ? { ...d, ...ended, pe: d.p ? 'd' : null } : d;
+  if (!end && d.e && fix.s > d.e) throw new Error(`date correction ${fix.q || ''}: start ${fix.s} is after its end ${d.e}`);
+  const endP = end ? null : d.e ? (d.pe === 'd' ? null : d.pe || d.p) : null;
+  // sWo where Wikidata's only date is the end the entry gives (a point in time, read as a start with no end), so that
+  // the page says Wikidata gives only that date, from this record and not from a comparison of dates that can agree
+  // for other reasons (the code reader of 4 December 2026).
+  const only = end && !d.e && !d.eW && d.s === end ? { sWo: 1 } : {};
+  return { ...d, s: fix.s, p: null, pe: endP, sW: d.s, ...(d.p ? { sWp: d.p } : {}), ...ended, ...only };
 }
 
 /**
@@ -349,6 +380,12 @@ export function infoboxEnd(wikitext) {
   const m = box.match(/\n\s*\|\s*date\s*=([\s\S]*?)(?=\n\s*\|\s*[a-z_ ]+?\s*=|\n\s*\}\})/i);
   if (!m) return null;
   let s = m[1];
+  // Only the field's lead line, where that line holds a year: bulleted lines under it give the dates of parts of the
+  // whole, and the last of them is not the whole's end. Operation Inherent Resolve, revision 1388623670, gives "15 June
+  // 2014 – 30 September 2026" and then lines for Iraq, Syria and Libya, the last ending on 29 September 2019, which was
+  // read as the operation's end until 4 December 2026.
+  const lead = s.split(/\n\s*\*/)[0];
+  if (/\d{4}/.test(lead)) s = lead;
   for (let k = 0; k < 10 && /\{\{[^{}]*\}\}/.test(s); k++) s = s.replace(/\{\{[^{}]*\}\}/g, ' ');
   s = s.replace(/<[^>]+>/g, ' ').replace(/\[\[(?:[^|\]]*\|)?([^\]]*)\]\]/g, '$1').replace(/&nbsp;/g, ' ');
   if (/\b(ongoing|present)\b/i.test(s)) return null;

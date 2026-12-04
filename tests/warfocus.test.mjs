@@ -561,6 +561,12 @@ test('rules: a battle\'s end checked against its Wikipedia article', async () =>
   assert.equal(infoboxEnd('{{Infobox military conflict\n| date = 24 February 2022 – present\n}}'), null, 'ongoing');
   assert.equal(infoboxEnd('{{Infobox military conflict\n| date = 1941–1944\n}}'), null, 'a year alone');
   assert.equal(infoboxEnd('No infobox | date = 1 May 1945'), null);
+  // Only the field's lead line where it holds a year: the bulleted lines under it date parts of the whole (4 December
+  // 2026). Operation Inherent Resolve, English Wikipedia revision 1388623670, its date field as the article gives it.
+  const oir = "{{Infobox military operation\n| name = Operation Inherent Resolve\n| date = 15 June 2014 – 30 September 2026<br />({{Age in months, weeks and days|year1=2014|month1=06|day1=15|year2=2026|month2=9|day2=30}})\n* '''Iraq:''' 15 June 2014 – 30 September 2026<ref>{{cite news |title=Joy mixed with fear as US forces quit Iraq leaving potential security vacuum|url=https://www.reuters.com/world/us-forces-exit-iraq-emboldening-irans-proxies-islamic-state-2026-09-30/ |work=Reuters |date=29 September 2026}}</ref><br />({{Age in months, weeks and days|year1=2014|month1=06|day1=15|year2=2026|month2=9|day2=30}})\n* '''Syria:''' 22 September 2014 – 19 June 2026<ref name=\"US Departs Syria\"/> <br />({{Age in months, weeks and days|year1=2014|month1=09|day1=22|year2=2026|month2=06|day2=19}})\n* '''Libya:''' 13 November 2015 – 29 September 2019<ref name=\"auto\">{{Cite web |title=U.S. Africa Command airstrike targets ISIS-Libya |url=https://www.africom.mil/pressrelease/32238/u-s-africa-command-airstrike-targets-isis-libya |website=United States Africa Command |date=29 September 2019 |access-date=8 June 2026 |archive-url=https://web.archive.org/web/20260113164446/https://www.africom.mil/pressrelease/32238/u-s-africa-command-airstrike-targets-isis-libya |archive-date=13 January 2026 |url-status=live}}</ref><br />({{Age in months, weeks and days|year1=2015|month1=11|day1=13|year2=2019|month2=09|day2=29}})\n}}";
+  assert.deepEqual(infoboxEnd(oir), { d: '2026-09-30', p: null }, 'the whole\'s end, not the Libya line\'s');
+  // A lead line with no year: the bulleted lines are the dates, and the last of them is read as before.
+  assert.deepEqual(infoboxEnd('{{Infobox military conflict\n| date =\n* 10 May 1940 – 4 June 1940\n| place = France\n}}'), { d: '1940-06-04', p: null });
   // Wikidata: 9 August 2022 – 7 January 2024. Drawn to 20 May 2023, marked uncertain with both ends.
   const wd = { s: '2022-08-09', e: '2024-01-07', p: null, pe: null, u: null, eW: null };
   assert.deepEqual(endAgainstArticle(wd, { d: '2023-05-20', p: null }), { s: '2022-08-09', e: '2023-05-20', p: null, pe: null, u: 'conflict', eW: '2024-01-07', eA: '2023-05-20' });
@@ -2712,4 +2718,140 @@ test('page: the movement buttons: Move Together moves both months with the span 
   assert.deepEqual([s0.from, s0.to], ['1943-06', '1943-11'], 'an address with no move= opens its period as before');
   assert.equal(await page.locator('#date').innerText(), 'Jun – Nov 1943');
   assert.deepEqual(errors, []);
+});
+
+// The second readers of War Focus's build of 3 December 2026: repairs of damage at the source. The rules are tested on
+// fixtures and VM's own tables outright; what a live source says is not pinned.
+const allBattles = async () => { const idx = await dataFile('battlefield/focus/data/index.json'), out = []; for (const x of idx.wars) for (const b of (await dataFile(`battlefield/focus/data/wars/${x.id}.json`)).battles) out.push([x.id, b]); return out; };
+test('war-focus-pins: a battle whose article stands damaged is read at the revision before the damaging edit, and only while it stands so', async () => {
+  const { readArticle, battleFigures, pinnedRevision } = await import('../battlefield/focus/scripts/infobox.mjs');
+  // A fixture after the Second Battle of Seoul's box: revision 100 as it stood, 200 the edit that changed its figures.
+  const box = (c1, c2, extra = '') => `{{Infobox military conflict\n| conflict = Battle of X\n| date = 20–28 September 1950\n${extra}| combatant1 = {{flag|United States}}\n| combatant2 = {{flag|North Korea|1948}}\n| casualties1 = ${c1}\n| casualties2 = ${c2}\n}}\nThe battle of X.`;
+  const dates = { s: '1950-09-20', e: '1950-09-28' }, pin = { q: 'Q1', rev: 100, bad: 200 };
+  const before = { rev: 100, text: box('313 killed', '~14,000 killed and ~7,000 captured') };
+  const damaged = { rev: 200, parent: 100, text: box('413 killed', 'Unknown') };
+  const figs = r => battleFigures({ article: { ...readArticle(r.text, dates), title: 'Battle of X', rev: r.rev, ts: '2026-10-02T21:08:45Z' } });
+  // Without the pin the damaged box is read; with it, the box before the edit, and the window names that revision.
+  assert.equal(figs(damaged).fd.v, 413);
+  assert.equal(pinnedRevision(pin, { latest: damaged, damaged }, dates).use, 'pinned', 'the latest is the damaging edit');
+  assert.equal(figs(before).fd.v, 14313);
+  assert.equal(figs(before).detail.wp.rev, 100, 'the revision read is the one named');
+  assert.equal(pinnedRevision(pin, { latest: { rev: 300, text: box('413 killed', 'Unknown', '| image = X.jpg\n') }, damaged }, dates).use, 'pinned', 'a later edit that keeps the damaged figures');
+  // A later edit that cites the damaged figures, the numbers the same, is read: the whole reading is compared, not the
+  // numbers alone (the code reader of the settle of 3 December 2026).
+  assert.equal(pinnedRevision(pin, { latest: { rev: 350, text: box('413 killed<ref>Some Book (2027), p. 12.</ref>', 'Unknown') }, damaged }, dates).use, 'latest', 'a source added');
+  // Mended, or its figures changed again: the latest is read, and the entry can go, with no code changed.
+  assert.equal(pinnedRevision(pin, { latest: { rev: 400, text: before.text }, damaged }, dates).use, 'latest', 'mended');
+  assert.match(pinnedRevision(pin, { latest: { rev: 500, text: box('413 killed', '9,000 killed') }, damaged }, dates).why, /the entry can go/);
+  assert.equal(pinnedRevision(pin, { latest: before, damaged }, dates).use, 'latest', 'back at the revision pinned: the same text');
+  // A pin whose damaging edit was not made on the revision pinned is not applied (an entry mistyped).
+  assert.equal(pinnedRevision(pin, { latest: damaged, damaged: { ...damaged, parent: 150 } }, dates).use, 'latest');
+  // A revision that cannot be read cannot be compared: the pin stands, and the reason names that revision (the code
+  // reader of 4 December 2026; before, the latest was taken and the entry said to be able to go).
+  const unreadable = { toString() { throw new Error('cannot be read'); } };
+  const cannot = pinnedRevision(pin, { latest: { rev: 600, text: unreadable }, damaged }, dates);
+  assert.deepEqual(cannot, { use: 'pinned', why: 'revision 600 could not be read, so the pin stands' });
+  assert.deepEqual(pinnedRevision(pin, { latest: { rev: 600, text: before.text }, damaged: { ...damaged, text: unreadable } }, dates), { use: 'pinned', why: 'revision 200 could not be read, so the pin stands' });
+  // The list beside DATE_FIXES, each entry with its war, the two revisions, why and the day read; pinned outright.
+  const build = focusText('scripts/build.mjs'), from = build.indexOf('const ARTICLE_PINS = [');
+  const entries = build.slice(from, build.indexOf('];', from)).split('\n').filter(l => /q: 'Q\d+'/.test(l));
+  assert.deepEqual(entries.map(l => /q: '(Q\d+)'/.exec(l)[1]), ['Q18016068', 'Q646336', 'Q2035177', 'Q4870734']);
+  const pins = new Map();
+  for (const l of entries) {
+    const m = /^\s*\{ war: '([a-z0-9-]+)', q: '(Q\d+)', rev: (\d+), bad: (\d+), why: '(?:[^'\\]|\\.)+', read: '(\d{4}-\d{2}-\d{2})' \},$/.exec(l);
+    assert.ok(m, l);
+    assert.ok(+m[3] < +m[4], `${m[2]}: the revision read comes before the damaging one`);
+    pins.set(m[2], { rev: +m[3], bad: +m[4] });
+  }
+  assert.deepEqual(pins.get('Q646336'), { rev: 1378077533, bad: 1387432312 });
+  assert.deepEqual(pins.get('Q4870734'), { rev: 1370437127, bad: 1387433347 }, 'Chochiwon: the revision the build of 27 November 2026 read');
+  // Applied where the articles are read, before an end is checked against them, and named in the battle's window.
+  assert.match(build, /const articles = await fetchLeads\([^\n]*\n[^\n]*\n\s*await pinArticles\(kept, articles, warId\);\n\s*if \(long\.some\(b => wpFailed\.has\(b\.w\)\)\)/);
+  assert.match(build, /if \(a\?\.pin && fx\.detail\?\.wp\) fx\.detail\.wp\.pin = a\.pin;/);
+  // The files: a figure read at a pinned revision names that revision (whatever the day, and whichever was read).
+  const idx = await dataFile('battlefield/focus/data/index.json');
+  for (const x of idx.wars) {
+    const det = (await dataFile(`battlefield/focus/data/figures/${x.id}.json`)).battles;
+    for (const [q, d] of Object.entries(det)) if (d.wp?.pin) assert.deepEqual([d.wp.rev, d.wp.pin.bad], [pins.get(q)?.rev, pins.get(q)?.bad], `${x.id} ${q}`);
+  }
+});
+
+test('war-focus-classes: an item that reaches a battle type only through peacetime military operations (Q2739113) is not a battle', async () => {
+  const { reachesTypeWithout } = await import('../battlefield/focus/scripts/rules.mjs');
+  const T = new Set(['Q178561', 'Q188055', 'Q645883', 'Q1261499', 'Q2001676', 'Q3199915', 'Q124757']);
+  // A fixture after Gerboise blanche's way up as Wikidata gave it on 3 December 2026: atmospheric nuclear test, nuclear
+  // weapons testing, peacetime military operations, military operation (Q645883, a battle type since 21 November 2026).
+  const up = [['Qtest', 'Qatmos'], ['Qatmos', 'Qnuclear'], ['Qnuclear', 'Q2739113'], ['Q2739113', 'Q645883'], ['Q2739113', 'Q1791716'], ['Q1791716', 'Q1791716']];
+  assert.equal(reachesTypeWithout(['Qtest'], up, T, null), true, 'without the rule, a battle');
+  assert.equal(reachesTypeWithout(['Qtest'], up, T, 'Q2739113'), false, 'with it, not');
+  assert.equal(reachesTypeWithout(['Q2739113'], up, T, 'Q2739113'), false);
+  // Another way up keeps it a battle: an operation that is also an instance of a battle, or a class under both.
+  assert.equal(reachesTypeWithout(['Qop'], [...up, ['Qop', 'Q2739113'], ['Qop', 'Q178561']], T, 'Q2739113'), true);
+  assert.equal(reachesTypeWithout(['Qmix'], [...up, ['Qmix', 'Qboth'], ['Qboth', 'Q2739113'], ['Qboth', 'Q645883']], T, 'Q2739113'), true);
+  const build = focusText('scripts/build.mjs');
+  assert.match(build, /^const NOT_THROUGH = 'Q2739113';$/m);
+  assert.match(build, /return new Set\(under\.filter\(x => !reachesTypeWithout\(\[x\], up, types, NOT_THROUGH\)\)\);/);
+  assert.match(build, /const rows = typed\.filter\(r => !setAside\.has\(r\.b\.value\.split\('\/'\)\.pop\(\)\)\);/);
+});
+
+test('war-focus-names: the Siege of Kobanî by its name, and the action of 23 August 1967 by its own description', async () => {
+  const { NAMES, DESCRIPTIONS, descriptionOf } = await import('../battlefield/focus/scripts/names-kept.mjs');
+  assert.equal(NAMES.Q18071930, 'Siege of Kobanî');
+  // Each description held gives its source, why and the day read; the build shows it in place of Wikidata's.
+  for (const d of DESCRIPTIONS) {
+    assert.match(d.q, /^Q\d+$/);
+    assert.equal(typeof d.desc, 'string');
+    assert.match(d.source, /^English Wikipedia, "[^"]+", its (short description|first sentence) \(revision \d+/);
+    assert.ok(d.why.length > 20, d.q);
+    assert.match(d.read, /^\d{4}-\d{2}-\d{2}$/);
+  }
+  assert.deepEqual(DESCRIPTIONS.map(d => [d.q, d.desc, d.wd]), [['Q4677308', 'Major air battle during the Vietnam War', 'Minor naval engagement during the French Revolutionary Wars']]);
+  assert.equal(descriptionOf('Q4677308', 'Minor naval engagement during the French Revolutionary Wars'), 'Major air battle during the Vietnam War');
+  assert.equal(descriptionOf('Q1', 'any other battle'), 'any other battle', 'any other battle keeps Wikidata\'s');
+  // Once Wikidata's description changes, Wikidata's is shown and the build says the entry can go.
+  const { descriptionCanGo } = await import('../battlefield/focus/scripts/names-kept.mjs');
+  assert.equal(descriptionOf('Q4677308', 'Air battle of the Vietnam War'), 'Air battle of the Vietnam War');
+  assert.equal(descriptionCanGo('Q4677308', 'Air battle of the Vietnam War'), true);
+  assert.equal(descriptionCanGo('Q4677308', 'Minor naval engagement during the French Revolutionary Wars'), false);
+  assert.equal(descriptionCanGo('Q1', 'any other battle'), false);
+  assert.match(focusText('scripts/build.mjs'), /for \(const b of by\.values\(\)\) \{ const d = descriptionOf\(b\.q, b\.desc\);/);
+  // The files hold the name whatever Wikidata reads on the build's day, wherever the battle is listed. The description
+  // is held only while Wikidata's stays wrong, so the files are asserted only not to carry the wrong one: a test that
+  // pinned the held text would fail when Wikidata corrects its own (the code reader of 4 December 2026).
+  for (const [id, b] of await allBattles()) {
+    if (b.q === 'Q18071930') assert.equal(b.n, 'Siege of Kobanî', id);
+    if (b.q === 'Q4677308') assert.doesNotMatch(b.desc || '', /French Revolutionary/, id);
+  }
+  // The two starts corrected that day, from their articles' infoboxes (DATE_FIXES, VM's own table).
+  const build = focusText('scripts/build.mjs');
+  assert.match(build, /\{ war: 'korean-war', q: 'Q56275762', s: '1951-05-20', e: '1951-07-01'/);
+  assert.match(build, /\{ war: 'syrian-civil-war', q: 'Q26257653', s: '2016-06-21', e: '2016-10-30'/);
+  // And the files: both dates as the infoboxes give them, wherever the battle is listed, Wikidata's one date kept in sW.
+  for (const [id, b] of await allBattles()) {
+    if (b.q === 'Q56275762') assert.deepEqual([b.s, b.e, b.u ?? null], ['1951-05-20', '1951-07-01', null], id);
+    if (b.q === 'Q26257653') assert.deepEqual([b.s, b.e, b.u ?? null], ['2016-06-21', '2016-10-30', null], id);
+  }
+});
+
+// The data reader of the settle of 3 December 2026: a template that asks an editor to update a line held a digit in its
+// date, so the whole line was refused as an unknown template (the Crimea attacks' civilians at revision 1388495821).
+// The code reader of 4 December 2026: the article marks such a figure as possibly out of date, so it is read as partial,
+// an estimate, at least, never as a recorded fact (the Russian strikes against Ukrainian infrastructure, revision
+// 1386460089: "77 (per UN, as of 25 November 2022{{Update inline|date=January 2024}})").
+test('war-focus-update-inline: a line marked for updating is read, as partial', async () => {
+  const { plainLines, readArticle, battleFigures } = await import('../battlefield/focus/scripts/infobox.mjs');
+  const lines = plainLines('9 civilians killed<br />126 injured{{update inline|date=November 2026}}');
+  assert.deepEqual(lines.map(l => [l.text, l.doubt, l.part]), [['9 civilians killed', false, false], ['126 injured', false, true]]);
+  assert.deepEqual(plainLines('9 civilians killed<br />126 injured').map(l => l.text), lines.map(l => l.text), 'the same text as without the tag');
+  for (const t of ['update after', 'out of date inline', 'outdated inline', 'Update inline']) {
+    assert.deepEqual(plainLines(`126 injured{{${t}|date=2026}}`).map(l => [l.text, l.part]), [['126 injured', true]], t);
+  }
+  // In a box: the figure is shown as an estimate, at least.
+  const box = c1 => `{{Infobox military conflict\n| conflict = Battle of X\n| date = 20–28 September 1950\n| combatant1 = {{flag|United States}}\n| combatant2 = {{flag|North Korea|1948}}\n| casualties1 = ${c1}\n| casualties2 = Unknown\n}}\nThe battle of X.`;
+  const figs = text => battleFigures({ article: { ...readArticle(text, { s: '1950-09-20', e: '1950-09-28' }), title: 'Battle of X', rev: 1, ts: '2026-12-04T00:00:00Z' } });
+  assert.equal(figs(box('77 killed')).fd.status, 'fact', 'without the tag, a fact');
+  const marked = figs(box('77 killed{{Update inline|date=January 2024}}')).fd;
+  assert.equal(marked.v, 77);
+  assert.notEqual(marked.status, 'fact');
+  assert.equal(marked.atLeast, true);
 });

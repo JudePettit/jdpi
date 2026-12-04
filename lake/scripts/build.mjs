@@ -228,6 +228,20 @@ const LABEL_OVERRIDES = [
 // VM's canon list holds three more, each with its reason there (canon.mjs CANON_LABELS: Wikidata's English label is
 // cut short or misspelt, or names another entry).
 const LABEL_HOLD = new Map([...LABEL_OVERRIDES, ...CANON_LABELS].map(({ q, label }) => [q, label]));
+// English descriptions Wikidata gives today that are about something else, each with the description shown instead (an
+// empty one shows none), the wrong description as read (`wd`), its source, why, and the day it was read. War Focus holds
+// the same (battlefield/focus/scripts/names-kept.mjs DESCRIPTIONS). The description is held only while Wikidata's is
+// still `wd`; once Wikidata changes it, its own is shown and the build says the entry can go (descOf).
+const DESC_OVERRIDES = [
+  { q: 'Q4677308', desc: 'Major air battle during the Vietnam War', wd: 'Minor naval engagement during the French Revolutionary Wars', source: 'English Wikipedia, "Action of 23 August 1967", its short description (revision 1370426311 of 21 August 2026)', why: 'the action of 23 August 1967: its English description reads "Minor naval engagement during the French Revolutionary Wars" (so since 28 July 2021), while its English Wikipedia article is about an air battle over North Vietnam in 1967 (the second reader of the War Focus build of 3 December 2026)', read: '2026-12-03' },
+];
+const DESC_HOLD = new Map(DESC_OVERRIDES.map(d => [d.q, d])), descSaid = new Set();
+const descOf = (q, wd) => {
+  const h = DESC_HOLD.get(q);
+  if (!h || h.wd === wd) return h ? h.desc : wd;
+  if (!descSaid.has(q)) { descSaid.add(q); console.log(`DESC_OVERRIDES ${q}: Wikidata's English description is now "${wd}", so the entry can go`); }
+  return wd;
+};
 for (const [q, label] of LABEL_HOLD) if (labels.has(q)) labels.set(q, label);
 // English names Wikidata has moved to its multilingual aliases (`mul`), which the lake does not read, so an entry that
 // had them would lose them at its next build, and the Master Index's name search with them. Each is held here with the
@@ -362,7 +376,7 @@ function record(q) {
   const n = shortCounts(ms, mentionsOut);
   const tn = {}, tags = tagsFor(e, type, ms, tn);
   return {
-    q, label, ...(name !== label ? { name } : {}), desc: e.descriptions?.en?.value || '', type,
+    q, label, ...(name !== label ? { name } : {}), desc: descOf(q, e.descriptions?.en?.value || ''), type,
     aliases: titleAlias(recordAliases((e.aliases?.en || []).map(a => a.value), label, [...(aliasHold.get(q) || []), ...ms.flatMap(m => m.aliases || [])], CANON_BY_QID.get(q)?.aliases ?? aliasOverride.get(q)), { label, name, title, type }), wiki: title, img: img || null,
     summary, ...(ns ? { ns } : {}), facts, ...(Object.keys(fp).length ? { fp } : {}), ...(point ? { pt: point.pt, ...(point.p ? { ptp: point.p } : {}) } : {}), ...(fc.length ? { fc } : {}), ...(fcal.length ? { fcal } : {}), ...(Object.keys(fd).length ? { fd } : {}), rel, mentions: mentionsOut, total: ms.length, ...(places !== mentionsOut.length ? { places } : {}), ...(Object.keys(n).length ? { n } : {}),
     tags, ...(Object.keys(tn).length ? { tn } : {}),

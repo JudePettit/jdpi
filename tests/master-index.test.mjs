@@ -1773,3 +1773,26 @@ test('committed lake: three labels and two alias lists held against vandalised W
   const rows = new Map(read('lake/data/index.json').rows.map(r => [r[0], r]));
   for (const q of ['Q18071930', 'Q834456']) assert.ok(!(rows.get(q)?.[5] ?? []).some(n => /alarab|muertos|Consalud/i.test(n)), `${q}: the index row`);
 });
+
+// A description the lake keeps where Wikidata's English description is about something else (build.mjs DESC_OVERRIDES;
+// the second reader of War Focus's build of 3 December 2026): the action of 23 August 1967, an air battle of the Vietnam
+// War, which Wikidata describes as a naval engagement of the French Revolutionary Wars. War Focus holds the same.
+test('committed lake: one description held against a Wikidata description of another event', async () => {
+  const recs = lakeRecords();
+  const src = text('lake/scripts/build.mjs');
+  assert.match(src, /desc: descOf\(q, e\.descriptions\?\.en\?\.value \|\| ''\)/);
+  // Held only while Wikidata's description is still the wrong one as read (`wd`); else Wikidata's, and the build says
+  // the entry can go.
+  assert.match(src, /if \(!h \|\| h\.wd === wd\) return h \? h\.desc : wd;/);
+  const desc = 'Major air battle during the Vietnam War', wd = 'Minor naval engagement during the French Revolutionary Wars';
+  assert.ok(src.includes(`{ q: 'Q4677308', desc: '${desc}', wd: '${wd}', source: 'English Wikipedia, "Action of 23 August 1967", its short description (revision 1370426311`), 'held in DESC_OVERRIDES');
+  const { DESCRIPTIONS } = await import('../battlefield/focus/scripts/names-kept.mjs');
+  assert.deepEqual(DESCRIPTIONS.filter(d => d.q === 'Q4677308').map(d => [d.desc, d.wd]), [[desc, wd]], 'the same as War Focus holds');
+  // The data, where the entry is still in the lake (it leaves it if War Focus no longer lists the battle): asserted only
+  // not to carry the wrong description, so that the test does not fail when Wikidata corrects its own and the hold lapses
+  // (the code reader of 4 December 2026).
+  const r = recs.get('Q4677308');
+  if (r) assert.doesNotMatch(r.desc || '', /French Revolutionary/);
+  const row = read('lake/data/index.json').rows.find(x => x[0] === 'Q4677308');
+  if (row) assert.doesNotMatch(row[3], /French Revolutionary/);
+});

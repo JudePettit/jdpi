@@ -193,11 +193,14 @@ test('war-focus-names: one table; a build fed Wikidata\'s label "Shahadat of Yah
   assert.match(build, /battles: battles\.map\(\(\{ q, n, /);
   assert.doesNotMatch(build, /n: r\.bLabel\?\.value/, 'no name read past the table');
   // The file holds the name whatever Wikidata's label reads on the build's day (while Wikidata keeps the item within
-  // the war), and the Method says how battles are named.
+  // the war), and the Method says how battles are named, the Rif Dimashq offensive of 2016 among them, whose label has
+  // not followed its article's move (names-kept.mjs NAMES; the second reader of 4 December 2026).
   const sinwar = battle('gaza-war', 'Q130549291');
   if (AS_BUILT) assert.ok(sinwar, 'the Gaza war lists it');
   if (sinwar) assert.equal(sinwar.n, 'killing of Yahya Sinwar');
-  assert.match(text('../battlefield/focus/index.html'), /Their names are Wikidata's English labels, except where a label was lately changed away from the title of the battle's English Wikipedia article, when VM keeps the earlier name, as the Omni-Map does \(the killing of Yahya Sinwar, whose English label read ‘Shahadat of Yahya Sinwar’ from 24 to 27 November 2026\)\./);
+  assert.match(text('../battlefield/focus/index.html'), /Their names are Wikidata's English labels, except where a label was lately changed away from the title of the battle's English Wikipedia article, when VM keeps the earlier name, as the Omni-Map does \(the killing of Yahya Sinwar, whose English label read ‘Shahadat of Yahya Sinwar’ from 24 to 27 November 2026\), or where the label has not followed the article's move to a title that the article's own dates bear out, when VM uses the article's title \(the Rif Dimashq offensive of 2016, whose English label still reads ‘June–July 2016’ while its article gives 21 June to 30 October 2016\)\./);
+  const rif = battle('syrian-civil-war', 'Q26257653');
+  if (rif) assert.equal(rif.n, 'Rif Dimashq offensive (June–October 2016)');
 });
 
 // Second readers of 27 November 2026.

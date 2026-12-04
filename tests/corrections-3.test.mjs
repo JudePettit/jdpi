@@ -157,6 +157,23 @@ test('front-pages-9: date corrections, each with its source; the Battle of Iwo J
   assert.throws(() => fixDates({ s: null, e: null, u: 'undated', dec: 1940 }, { q: 'Q1', s: '1945-02-19' }), /no start/);
   assert.throws(() => fixDates({ s: '1945-02-01', e: '1945-03-01', p: null, pts: ['1945-02-01', '1945-03-01'] }, { q: 'Q1', s: '1945-02-19' }), /several separate days/);
   assert.equal(fixDates(null, undefined), null, 'no correction, nothing to refuse');
+  // An end the same source gives (`e`, 3 December 2026): a battle Wikidata dates by one point in time, read as its start
+  // with no end (the UN May–June 1951 counteroffensive, 1 July 1951), takes both dates from its article; Wikidata's date
+  // stays in sW. One whose Wikidata end differs keeps it in eW. Once Wikidata gives both, nothing changes.
+  const pt = { s: '1951-07-01', e: null, p: null, pe: null, u: 'end', eW: null };
+  // sWo records that Wikidata's only date is the end the entry gives (4 December 2026).
+  assert.deepEqual(fixDates(pt, { q: 'Q56275762', s: '1951-05-20', e: '1951-07-01' }), { s: '1951-05-20', e: '1951-07-01', p: null, pe: null, u: null, eW: null, sW: '1951-07-01', sWo: 1 });
+  assert.deepEqual(fixDates({ ...wd, e: '1945-03-31' }, { q: 'Q1', s: '1945-02-19', e: '1945-03-26' }), { ...wd, s: '1945-02-19', e: '1945-03-26', eW: '1945-03-31', sW: '1945-02-08' });
+  // Not where Wikidata's start differs from the end the entry gives, nor where Wikidata also gives an end.
+  assert.equal(fixDates(pt, { q: 'Q1', s: '1951-05-20', e: '1951-07-10' }).sWo, undefined, 'Wikidata\'s date is not the end given');
+  assert.equal(fixDates({ ...pt, u: 'after', eW: '1953-08-01' }, { q: 'Q1', s: '1951-05-20', e: '1951-07-01' }).sWo, undefined, 'Wikidata gives an end too');
+  assert.equal(fixDates({ s: '1945-02-01', e: '1945-02-08', p: null, pe: null, u: null, eW: null }, { q: 'Q1', s: '1945-01-20', e: '1945-02-01' }).sWo, undefined, 'Wikidata gives a start and an end');
+  // Wikidata's start the same as the entry's, only its end applies: Wikidata's end kept in eW, no sW, and an end to the
+  // day where Wikidata's start was to the month (the code reader of 4 December 2026).
+  assert.deepEqual(fixDates({ s: '1945-02-01', e: '1945-03-31', p: 'm', pe: null, u: null, eW: null }, { q: 'Q1', s: '1945-02-01', e: '1945-03-20' }), { s: '1945-02-01', e: '1945-03-20', p: 'm', pe: 'd', u: null, eW: '1945-03-31' });
+  assert.deepEqual(fixDates({ s: '1945-02-01', e: '1945-03-31', p: null, pe: null, u: null, eW: null }, { q: 'Q1', s: '1945-02-01', e: '1945-03-20' }), { s: '1945-02-01', e: '1945-03-20', p: null, pe: null, u: null, eW: '1945-03-31' });
+  assert.equal(fixDates({ ...pt, s: '1951-05-20', e: '1951-07-01', u: null }, { q: 'Q56275762', s: '1951-05-20', e: '1951-07-01' }).sW, undefined, 'Wikidata mended');
+  assert.throws(() => fixDates(pt, { q: 'Q1', s: '1951-05-20', e: '1951-05-01' }), /before its start/);
   // The list in the build names its war and its source for every entry, and an entry whose battle is not among that
   // war's battles is warned of.
   const build = text('../battlefield/focus/scripts/build.mjs');
@@ -164,17 +181,22 @@ test('front-pages-9: date corrections, each with its source; the Battle of Iwo J
   assert.match(list, /\{ war: 'ww2', q: 'Q180182', s: '1945-02-19'/);
   const entries = list.split('\n').filter(l => /q: 'Q\d+'/.test(l));
   assert.ok(entries.length >= 1);
-  for (const entry of entries) assert.match(entry, /^\s*\{ war: '[a-z0-9-]+', q: 'Q\d+', s: '\d{4}-\d{2}-\d{2}', source: '[^']+', url: 'https:\/\/en\.wikipedia\.org\/w\/index\.php\?oldid=\d+'/, entry);
-  assert.match(build, /fixDates\(battleDates\(/, 'applied where the dates are read');
+  for (const entry of entries) assert.match(entry, /^\s*\{ war: '[a-z0-9-]+', q: 'Q\d+', s: '\d{4}-\d{2}-\d{2}'(?:, e: '\d{4}-\d{2}-\d{2}')?, source: '[^']+', url: 'https:\/\/en\.wikipedia\.org\/w\/index\.php\?oldid=\d+'/, entry);
+  assert.match(build, /const wd = battleDates\(\{[^\n]*\}\), d = fixDates\(wd, FIXES\.get\(b\.q\)\);/, 'applied where the dates are read');
   assert.match(build, /for \(const f of DATE_FIXES\) if \(f\.war === warId && !out\.some\(b => b\.q === f\.q\)\) console\.warn\(/);
   // The committed file, rebuilt; and the page names Wikipedia as a source of dates as well as of figures. The start is
   // DATE_FIXES' whatever the day; the end and Wikidata's start are Wikidata's as read on 27 November 2026.
   const iwo = ww2.battles.find(b => b.q === 'Q180182');
   assert.equal(iwo.s, '1945-02-19');
   if (AS_BUILT) assert.deepEqual([iwo.s, iwo.e, iwo.sW, iwo.sWp], ['1945-02-19', '1945-03-26', '1945-02-08', undefined]);
-  assert.match(json('../battlefield/focus/data/index.json').sources.wikipedia, /the casualty fields of each battle’s infobox and, where the page says so, its dates, at the revision named/);
+  // The revision is named for the figures only: a corrected date names none on the page (4 December 2026).
+  assert.match(json('../battlefield/focus/data/index.json').sources.wikipedia, /the casualty fields of each battle’s infobox, at the revision named, and, where the page says so, its dates;/);
   // The page says where the start comes from, at Wikidata's precision.
-  assert.match(text('../battlefield/focus/app.js'), /b\.sW \? ` · start as its Wikipedia article gives it; Wikidata starts it \$\{atPrec\(b\.sW, b\.sWp\)\}` : ''/);
+  assert.match(text('../battlefield/focus/app.js'), /: ` · start as its Wikipedia article gives it; Wikidata starts it \$\{atPrec\(b\.sW, b\.sWp\)\}`\);/);
+  // Where Wikidata's one date is the end the article gives (DATE_FIXES' `e`), the page does not say Wikidata starts it
+  // there; the build records the case (sWo), the page does not infer it from the dates (4 December 2026).
+  assert.match(text('../battlefield/focus/app.js'), /b\.sWo \? ` · dates as its Wikipedia article gives them; Wikidata gives only \$\{atPrec\(b\.sW, b\.sWp\)\}`/);
+  assert.match(text('../battlefield/focus/scripts/build.mjs'), /\.\.\.\(sWp \? \{ sWp \} : \{\}\), \.\.\.\(sWo \? \{ sWo \} : \{\}\),/, 'written to the war files');
 });
 
 test('front-pages-12: a war\'s name in the menu carries its years once', () => {

@@ -200,6 +200,15 @@ export function namedRefs(text) {
 
 const DOUBT = /^(?:cn|citation needed|fact|dubious|disputed inline|disputed-inline|third-party inline|unreliable source\??|unreliable sources?|better source needed|better source|failed verification|according to whom|by whom|verify source|self-published inline|clarify|unbalanced inline|non-primary source needed|primary source inline|when|which|who|vague|original research inline|or inline|speculation inline|POV statement|contradictory inline|contradict-inline|verification needed|page needed|full citation needed|incomplete short citation)$/i;
 const DROP = /^(?:efn|efn-[a-z]+|notetag|refn|ref label|note label|reflist|notelist|rp|r|page needed|increase|decrease|steady|up|down|small caps|anchor|void|pad|clear|-|tree list\/end|end plainlist|endplainlist|endflatlist|end flatlist|·|•|dot|middot|sfnref|harvid|hidden end|collapse bottom|refbegin|refend|#tag:ref|ref|nb|hr)$/i;
+// A template that marks its line as possibly out of date ("update inline", "update after", "out of date inline",
+// "outdated inline"): the article itself says the figure may no longer be the whole, so the line is read as partial, an
+// estimate, at least (the marker ⟨~⟩, as for a note that its figure covers part of the battle). Their date ("{{update
+// inline|date=November 2026}}") holds a digit, so until 3 December 2026 the whole line was refused as an unknown
+// template: the Crimea attacks' "9 civilians killed<br />126 injured" went unread at revision 1388495821 of 28 November
+// 2026. On 3 December 2026 they were dropped and the line read as a fact, which made the Russian strikes against
+// Ukrainian infrastructure (revision 1386460089) show "77 (per UN, as of 25 November 2022{{Update inline|date=January
+// 2024}})" as a recorded figure for a campaign that runs to the present; since 4 December 2026 such a line is partial.
+const OUT_OF_DATE = /^(?:update inline|update after|out of date inline|outdated inline)$/i;
 // Inline wrappers keep their text on its line; lists put each item on a line of its own.
 const INLINE = /^(?:center|centre|small|smaller|big|larger|nowrap|nobr|no wrap|font|resize|nobold|nobreak|noitalic|italic|bold|hidden|sup|sub|nts|ntsh|formatnum|plain)$/i;
 const UNWRAP = /^(?:plainlist|plain list|ubl|unbulleted list|bulleted list|bulletedlist|flatlist|hlist|collapsible list|tree list|center|centre|small|smaller|big|larger|nowrap|nobr|no wrap|font|resize|lang|lang-[a-z]+|transl|nobold|nobreak|noitalic|italic|bold|sort|hidden|hidden begin|collapse top|nbsp|indented plainlist|startplainlist|startflatlist|flat list|sup|sub|tooltip|abbr|abbrlink|cvt|convert|nts|ntsh|formatnum|cl|ublist|vunblist|unbulleted|plain|div col|div col end|ill|interlanguage link)$/i;
@@ -238,6 +247,7 @@ export function plainLines(raw, named = new Map()) {
       if (/^(?:lang|transl)$/i.test(name)) return pos.at(-1) || '';
       if (/^sort$/i.test(name)) return pos[1] || pos[0] || '';
       if (/^(?:ill|interlanguage link)$/i.test(name)) return pos[0] || '';
+      if (OUT_OF_DATE.test(name)) return ' ⟨~⟩ ';
       if (DROP.test(name) || /^#tag/i.test(name)) return '';
       if (INLINE.test(name)) return pos.join(' ');
       if (UNWRAP.test(name)) return '\n' + pos.join('\n') + '\n';
@@ -1025,6 +1035,31 @@ export function battleFigures({ deaths = null, cas = null, wd = [], article = nu
   }
   if (Object.keys(detail).length) out.detail = detail;
   return out;
+}
+
+/**
+ * Which revision of a battle's article to read where build.mjs ARTICLE_PINS pins one: `pin` { q, rev, bad } (rev the
+ * revision read instead, bad the damaging one), `latest` and `damaged` the revisions as read ({ rev, text }, damaged
+ * with its `parent`), `dates` the battle's { s, e }. The revision pinned while the latest is the damaging one, or a
+ * later one whose casualty figures read as the damaging one's do; else the latest (the article mended, or its figures
+ * changed again: the entry can go). The latest too where the damaging edit was not made on the revision pinned (an
+ * entry mistyped). The revision pinned where the latest or the damaging revision cannot be read, since then the two
+ * cannot be compared. Returns { use: 'pinned' | 'latest', why }.
+ */
+export function pinnedRevision(pin, { latest, damaged }, dates = {}) {
+  if (latest.rev === pin.rev) return { use: 'latest', why: 'the latest revision is the one pinned' };
+  if (damaged?.parent !== pin.rev) return { use: 'latest', why: `revision ${pin.bad} was not made on revision ${pin.rev}, so the pin is not applied` };
+  if (latest.rev === pin.bad) return { use: 'pinned', why: `the latest revision is ${pin.bad}, the damaging one` };
+  // The whole reading, as the page would give it (figures, status, sides, citations, alternative accounts), not the
+  // numbers alone: a later edit that cites the damaged figures, or calls them estimates, lets the pin go and is read
+  // (the code reader of the settle of 3 December 2026: with numbers alone, a reference added kept the pin unseen).
+  const figs = text => { try { return JSON.stringify(battleFigures({ article: { ...readArticle(text, dates), title: '', rev: 0, ts: '' } })); } catch { return null; } };
+  // Where either revision cannot be read, the two cannot be compared, so the pin stands and the build says which could
+  // not be read; before 4 December 2026 the latest was taken and the entry said to be able to go (the code reader).
+  const now = figs(latest.text), then = figs(damaged.text);
+  if (now == null || then == null) return { use: 'pinned', why: `revision ${now == null ? latest.rev : pin.bad} could not be read, so the pin stands` };
+  if (now === then) return { use: 'pinned', why: `the latest revision, ${latest.rev}, gives the figures of ${pin.bad}, the damaging one` };
+  return { use: 'latest', why: `the latest revision, ${latest.rev}, gives other figures than ${pin.bad}, the damaging one: the entry can go` };
 }
 
 /** The fields battleFigures writes on a battle. */

@@ -41,10 +41,11 @@ import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { createRequire } from 'node:module';
 import { WARS, leftOutOf } from './wars.mjs';
-import { battleDates, fixDates, partsWithin, apportion, eventMonths, monthWeights, wdDate, decadeFits, stateBoxes, infoboxEnd, endAgainstArticle, casualtiesOf, byStart, pickCoord, addTime, battlesFromRows } from './rules.mjs';
+import { battleDates, fixDates, partsWithin, apportion, eventMonths, monthWeights, wdDate, decadeFits, stateBoxes, infoboxEnd, endAgainstArticle, casualtiesOf, byStart, pickCoord, addTime, battlesFromRows, reachesTypeWithout } from './rules.mjs';
 import { NAMES } from './names-kept.mjs';
+import { descriptionOf, descriptionCanGo } from './names-kept.mjs';
 import { linkParts, ownDeaths, groupBattles, ownFigure } from '../figures.mjs';
-import { readArticle, battleFigures, wdStatements, keptFigures } from './infobox.mjs';
+import { readArticle, battleFigures, wdStatements, keptFigures, pinnedRevision } from './infobox.mjs';
 import { candidateFiles } from '../../scripts/ucdp.mjs';
 import { refuseIfLost } from '../../../calendar/scripts/guard.mjs';
 import { rowPlace, warStates, warStatesIn, drawnRow, unplacedIn } from '../places.mjs';
@@ -117,6 +118,28 @@ async function qidOf(title) {
   return Object.values(r.query.pages)[0]?.pageprops?.wikibase_item || null;
 }
 const BATTLE_TYPES = 'wd:Q178561 wd:Q188055 wd:Q645883 wd:Q1261499 wd:Q2001676 wd:Q3199915 wd:Q124757';
+// The class boundary as it stood before 21 November 2026, when Wikidata made "peacetime military operations" (Q2739113)
+// a subclass of military operation (Q645883, one of BATTLE_TYPES) where it had been an instance of it (Q2739113's
+// history, read 3 December 2026). Through it three French nuclear tests of 1960–61 (Gerboise blanche, rouge and verte)
+// came in as battles of the Algerian War, and Operation Shader under the Syrian civil war (the second reader of War
+// Focus's build of 3 December 2026). An item that reaches a battle type only through it is not a battle; one that also
+// reaches a type another way still is (rules.mjs reachesTypeWithout). That reader called the nuclear tests no
+// engagements, but would have kept Operation Shader, the UK's operation against the Islamic State (its article gives
+// 4,066 killed in UK strikes, revision 1387625028), as rightly part of the war against the Islamic State, with a doubt
+// about its overlap with sibling battles. Shader is an instance of "British military operations other than war"
+// (Q6857782), a subclass of Q2739113 (read 3 December 2026), so this rule sets it aside on Wikidata's class alone, as
+// before 21 November, when War Focus did not list it; listing it again is the owner's decision.
+const NOT_THROUGH = 'Q2739113';
+/** Of a war's items `qids`, those whose every way up to a battle type passes through NOT_THROUGH: first the items under
+ *  it at all, 250 a query, then for those few every subclass link above them, walked in rules.mjs. */
+async function onlyThroughSetAside(qids) {
+  const q = x => x.value.split('/').pop(), under = [];
+  for (let i = 0; i < qids.length; i += 250) under.push(...(await sparql(`SELECT DISTINCT ?b WHERE { VALUES ?b { ${qids.slice(i, i + 250).map(x => 'wd:' + x).join(' ')} } ?b wdt:P31/wdt:P279* wd:${NOT_THROUGH} }`)).map(r => q(r.b)));
+  if (!under.length) return new Set();
+  const up = (await sparql(`SELECT DISTINCT ?b ?x ?y WHERE { VALUES ?b { ${under.map(x => 'wd:' + x).join(' ')} } { ?b wdt:P31 ?y } UNION { ?b wdt:P31/wdt:P279* ?x . ?x wdt:P279 ?y } }`)).map(r => [q(r.x || r.b), q(r.y)]);
+  const types = new Set(BATTLE_TYPES.split(' ').map(t => t.slice(3)));
+  return new Set(under.filter(x => !reachesTypeWithout([x], up, types, NOT_THROUGH)));
+}
 // Every start, end and point in time but those Wikidata marks deprecated (Operation Oyster's end of 14 April 1969, the
 // invasion of Sicily's of 17 August 1944), as the Omni-Map's battles layer reads them (omni/scripts/build-battles.mjs
 // liveClaims); review of 27 November 2026.
@@ -284,31 +307,88 @@ async function deathsAndParts(qids) {
 }
 // ---- Date corrections (review front-pages-9, 25 November 2026): a battle whose Wikidata date gives no reference and
 // whose own English Wikipedia article gives another. Each entry names its source, at the revision read; the battle
-// keeps Wikidata's start in sW and the page says both (rules.mjs fixDates). Once Wikidata gives the same date the entry
+// keeps Wikidata's start in sW and the page says both (rules.mjs fixDates). Where Wikidata gives no end, or another, and
+// the same source gives one, the entry's `e` is that end, to the day (added 3 December 2026: the two entries of that day
+// had shown "end not recorded" and weighed each battle into its start month alone, though their infoboxes give the end;
+// the code and data readers of the settle of that day). Once Wikidata gives the same dates the entry
 // changes nothing, and the build says it can go; an entry whose battle is no longer among its war's battles is warned
 // of, and one whose battle has no start in Wikidata stops the build (fixDates), so no correction stops applying unseen.
 const DATE_FIXES = [
   { war: 'ww2', q: 'Q180182', s: '1945-02-19', source: 'English Wikipedia, "Battle of Iwo Jima", its infobox: "19 February – 26 March 1945" (revision 1387000548, read 25 November 2026); Wikidata starts it on 8 February 1945 (P580) with no reference', url: 'https://en.wikipedia.org/w/index.php?oldid=1387000548' },
+  // The second reader of War Focus's build of 3 December 2026: two starts that contradict the battle's own name.
+  { war: 'korean-war', q: 'Q56275762', s: '1951-05-20', e: '1951-07-01', source: 'English Wikipedia, "UN May–June 1951 counteroffensive", its infobox: "20 May – 1 July 1951" (revision 1377977919, read 3 December 2026); the only date Wikidata gives is a point in time, 1 July 1951 (P585), imported from English Wikipedia with no other reference', url: 'https://en.wikipedia.org/w/index.php?oldid=1377977919' },
+  { war: 'syrian-civil-war', q: 'Q26257653', s: '2016-06-21', e: '2016-10-30', source: 'English Wikipedia, "Rif Dimashq offensive (June–October 2016)", its infobox: "21 June – 30 October 2016" (revision 1370728571, read 3 December 2026); the only date Wikidata gives is a point in time, 30 October 2016 (P585), imported from English Wikipedia with no other reference', url: 'https://en.wikipedia.org/w/index.php?oldid=1370728571' },
 ];
 const FIXES = new Map(DATE_FIXES.map(f => [f.q, f]));
+// ---- Revisions pinned (3 December 2026): a battle whose article's casualty figures were changed with no source added,
+// against the article's own cited text, or as one of the same editor's run of such edits where the article cites
+// nothing either way (the First Battle of Seoul: kept with the other three as the work of that day asked; the second
+// reader would have kept the edit, so the entry is the owner's to keep or drop), is read at the revision before that
+// edit (`rev`, the one `bad` was made on),
+// and only while the article's latest revision is the damaging one or a later one whose figures read as its do
+// (infobox.mjs pinnedRevision). Once the article is mended, or its figures change again, the latest is read and the
+// build says the entry can go. The page names the revision read (its window: "revision N" and its date). Each entry gives
+// its war, the two revisions, why, and the day the article's history was read.
+// Four Korean War battles one editor changed within eight minutes on 23 November 2026, none with a source added (the
+// second reader of War Focus's build of 3 December 2026; each history read that day).
+const ARTICLE_PINS = [
+  { war: 'korean-war', q: 'Q18016068', rev: 1382571036, bad: 1387431831, why: 'First Battle of Seoul: the North Korean losses went from "1,112 dead" to "1,112 dead or missing" (edit summary "accurate information about causalitires"); both carry "citation needed", and the article\'s text gives neither', read: '2026-12-03' },
+  { war: 'korean-war', q: 'Q646336', rev: 1378077533, bad: 1387432312, why: 'Second Battle of Seoul: US killed went from 313 to 413, South Korean from 50 to 190, and the North Korean "~14,000 killed and ~7,000 captured" became "Unknown", with no edit summary; the article\'s Casualties section still gives X Corps\' estimate of 14,000 enemy killed and 7,000 prisoners (Appleman, p. 541)', read: '2026-12-03' },
+  { war: 'korean-war', q: 'Q2035177', rev: 1377665056, bad: 1387433051, why: 'Battle of Bloody Ridge: the UN "2,700" became "2,992 dead" and the North Korean "8,000 dead" "3,000 dead", both still citing Alexander (1986); the article\'s text still gives "over 2,700 casualties" for the Eighth Army and "over 15,000 casualties" for the KPA', read: '2026-12-03' },
+  { war: 'korean-war', q: 'Q4870734', rev: 1370437127, bad: 1387433347, why: 'Battle of Chochiwon: the North Korean losses, "262 vehicles reported destroyed" with its note that the number is unconfirmed and believed an exaggeration, became "91 killed", with no edit summary and no source; the article\'s text says North Korean casualties "could not be estimated" (Appleman) and gives no 91', read: '2026-12-03' },
+];
+const PINS = new Map(ARTICLE_PINS.map(p => [p.q, p]));
+/** Map revid → { title, rev, parent, ts, text }: the lead sections of the revisions asked, as fetchLeads reads them,
+ *  from the cache where it holds them with their parent revision, else from Wikipedia (one request). */
+async function revisionsOf(revs) {
+  const file = r => join(WP_DIR, `${r}.json`), held = r => existsSync(file(r)) && JSON.parse(readFileSync(file(r), 'utf8')).parent !== undefined;
+  const want = revs.filter(r => !held(r));
+  if (want.length) {
+    const txt = await wpApi(`action=query&prop=revisions&rvprop=content|ids|timestamp&rvslots=main&rvsection=0&revids=${want.join('|')}`);
+    for (const p of txt?.query?.pages || []) for (const r of p.revisions || []) writeFileSync(file(r.revid), JSON.stringify({ title: p.title, rev: r.revid, parent: r.parentid, ts: r.timestamp, text: r.slots?.main?.content || '' }));
+  }
+  return new Map(revs.filter(held).map(r => [r, JSON.parse(readFileSync(file(r), 'utf8'))]));
+}
+/** Each pinned battle's article (`articles`, by title) replaced by the revision pinned where pinnedRevision says so;
+ *  one whose revisions could not be read keeps its last committed figures (wpFailed). */
+async function pinArticles(battles, articles, warId) {
+  for (const b of battles) {
+    const pin = PINS.get(b.q), a = pin && b.w ? articles.get(b.w) : null;
+    if (a?.redirected) console.warn(`  ARTICLE_PINS ${b.q} ${b.n}: its article "${b.w}" is now a redirect, so the pin is not applied`);
+    if (!a || a.redirected) continue;
+    const revs = await revisionsOf([pin.rev, pin.bad]), pinned = revs.get(pin.rev), damaged = revs.get(pin.bad);
+    if (!pinned || !damaged) { wpFailed.add(b.w); console.log(`  ${b.q} ${b.n}: revisions ${pin.rev} and ${pin.bad} not read (ARTICLE_PINS); its last figures kept`); continue; }
+    const d = pinnedRevision(pin, { latest: a, damaged }, { s: b.s, e: b.e || b.eW });
+    console.log(`  ${b.q} ${b.n}: revision ${d.use === 'pinned' ? pin.rev : a.rev} read: ${d.why} (ARTICLE_PINS)`);
+    if (d.use === 'pinned') articles.set(b.w, { ...pinned, page: a.page, redirected: false, pin: { latest: a.rev, bad: pin.bad } });
+  }
+  for (const p of ARTICLE_PINS) if (p.war === warId && !battles.some(b => b.q === p.q && b.w)) console.warn(`  ARTICLE_PINS ${p.q}: not among ${warId}'s battles with an article, so the pin is not applied`);
+}
 async function battlesOf(qid, span, theatre, warId) {
   const { within, edges } = await partsOf(qid, span, theatre);
   // What War Focus leaves out of this war although Wikidata makes it part of it (wars.mjs LEFT_OUT, with its reason).
   const left = leftOutOf(warId, edges);
   const wasWithin = new Set([...left.keys()].filter(q => within.has(q)));
   for (const q of left.keys()) within.delete(q);
-  const rows = await sparql(`SELECT ?b ?bLabel ?bDescription ?pt ?ptp ?st ?stp ?en ?enp ?article WHERE {
+  const typed = await sparql(`SELECT ?b ?bLabel ?bDescription ?pt ?ptp ?st ?stp ?en ?enp ?article WHERE {
     ?b wdt:P361+ wd:${qid} .
     ?b wdt:P31/wdt:P279* ?type . VALUES ?type { ${BATTLE_TYPES} }
     ${DATES}
     OPTIONAL { ?article schema:about ?b ; schema:isPartOf <https://en.wikipedia.org/> }
     SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } }`);
+  // Not a battle: an item that reaches a battle type only through peacetime military operations (NOT_THROUGH, above).
+  const setAside = await onlyThroughSetAside([...new Set(typed.map(r => r.b.value.split('/').pop()))].filter(q => within.has(q)));
+  for (const q of setAside) console.log(`  not a battle: ${q} ${typed.find(r => r.b.value.endsWith('/' + q))?.bLabel?.value} (a battle type only through ${NOT_THROUGH}, peacetime military operations)`);
+  const rows = typed.filter(r => !setAside.has(r.b.value.split('/').pop()));
   const { has, deaths, cas, coords } = await deathsAndParts([...new Set(rows.map(r => r.b.value.split('/').pop()))].filter(q => within.has(q)));
   // Each battle within the war, named by VM's name where names-kept.mjs NAMES keeps one (the Omni-Map's table too),
   // else by Wikidata's English label (rules.mjs battlesFromRows).
   const by = battlesFromRows(rows, within, { cas, deaths, coords, names: NAMES });
   const relabelled = new Map(rows.map(r => [r.b.value.split('/').pop(), r.bLabel?.value]).filter(([q, l]) => NAMES[q] && by.has(q) && l !== NAMES[q]));
   for (const [q, l] of relabelled) console.log(`  ${q}: named "${NAMES[q]}" (names-kept.mjs NAMES); Wikidata's English label today "${l}"`);
+  // Described by VM's description where names-kept.mjs DESCRIPTIONS keeps one and Wikidata's is still the one it was
+  // held against, else by Wikidata's (and the entry can go).
+  for (const b of by.values()) { const d = descriptionOf(b.q, b.desc); if (d !== b.desc) { console.log(`  ${b.q}: described "${d}" (names-kept.mjs DESCRIPTIONS); Wikidata's English description today "${b.desc}"`); b.desc = d; } else if (descriptionCanGo(b.q, b.desc)) console.log(`  ${b.q}: Wikidata's English description is now "${b.desc}", so its names-kept.mjs DESCRIPTIONS entry can go`); }
   // Every place it has (its best-ranked P625s): one picked the same whatever order Wikidata answers in (the first
   // row's, as until November 2026, moved between runs), and a whole's again once its parts are known (wholesAndParts).
   for (const b of by.values()) { const c = pickCoord(b.coords); if (c) { b.lat = c[0]; b.lon = c[1]; } }
@@ -318,19 +398,24 @@ async function battlesOf(qid, span, theatre, warId) {
   const planned = /\b(proposed|planned|plan|cancelled|canceled|aborted)\b/i;
   const out = [];
   for (const b of by.values()) {
-    const d = fixDates(battleDates({ start: b.t.start, end: b.t.end, point: b.t.point, name: b.n, warEnd: span.warEnd }), FIXES.get(b.q));
+    const wd = battleDates({ start: b.t.start, end: b.t.end, point: b.t.point, name: b.n, warEnd: span.warEnd }), d = fixDates(wd, FIXES.get(b.q));
     if (!d) continue;
-    if (FIXES.has(b.q)) console.log(d.sW ? `  date corrected: ${b.q} ${b.n} from ${d.s}, not Wikidata's ${d.sW} (DATE_FIXES)` : `  date correction for ${b.q} ${b.n}: Wikidata now gives ${d.s}, so its DATE_FIXES entry can go`);
+    // fixDates returns Wikidata's dates themselves where the entry changes nothing.
+    if (FIXES.has(b.q)) console.log(d !== wd ? `  date corrected: ${b.q} ${b.n} from ${d.s}${FIXES.get(b.q).e ? ` to ${d.e}` : ''}, not Wikidata's ${wd.s}${wd.e ? ` to ${wd.e}` : ''} (DATE_FIXES)` : `  date correction for ${b.q} ${b.n}: Wikidata now gives ${d.s}${d.e ? ` to ${d.e}` : ''}, so its DATE_FIXES entry can go`);
     delete b.t; Object.assign(b, d);
     out.push(b);
   }
   for (const f of DATE_FIXES) if (f.war === warId && !out.some(b => b.q === f.q)) console.warn(`  DATE_FIXES ${f.q}: not among ${warId}'s battles, so the correction is not applied`);
   const kept = out.filter(b => (b.u === 'undated' ? b.dec != null : /^\d{4}-\d{2}-\d{2}$/.test(b.s) && !b.s.startsWith('-')) && !planned.test(b.n) && !/\b(planned|proposed|never (carried out|executed|implemented)|cancelled|canceled)\b/i.test(b.desc));
   // An end checked against the battle's English Wikipedia article (endAgainstArticle, scripts/rules.mjs): only where
-  // Wikidata's runs more than a month, as it must to end over a month after the article's.
-  const long = kept.filter(b => b.w && b.s && !b.pts && (b.e || b.u === 'after') && dayNo(b.e || b.eW) - dayNo(b.s) > 31 && (b.u === 'after' || (b.pe === 'd' ? null : b.pe || b.p) !== 'y'));
+  // Wikidata's runs more than a month, as it must to end over a month after the article's. Not a battle whose DATE_FIXES
+  // entry gives its end: that end is the article's already, and a later revision must not put it in eW as Wikidata's
+  // (the code reader of 4 December 2026).
+  const long = kept.filter(b => !FIXES.get(b.q)?.e && b.w && b.s && !b.pts && (b.e || b.u === 'after') && dayNo(b.e || b.eW) - dayNo(b.s) > 31 && (b.u === 'after' || (b.pe === 'd' ? null : b.pe || b.p) !== 'y'));
   // Every battle's article is read once (BF-08: its infobox's casualties too, scripts/infobox.mjs), at the revision named.
   const articles = await fetchLeads([...new Set(kept.filter(b => b.w).map(b => b.w))]);
+  // A battle in ARTICLE_PINS read at the revision pinned while its article stands damaged (above), dates and figures alike.
+  await pinArticles(kept, articles, warId);
   if (long.some(b => wpFailed.has(b.w))) throw new Error('Wikipedia lead sections failed (an end could not be checked against its article)');
   let conflicts = 0;
   for (const b of long) {
@@ -623,8 +708,11 @@ console.log('GED loaded through', maxGed);
 
 // ---- Per war (the files are kept in memory and written only once the whole build has passed the guard)
 const index = [], pending = [], figLost = [];
+// The revision named is the one the figures were read at (the battle's window names it). A date taken from an article
+// names no revision on the page (its DATE_FIXES entry holds it), so the sentence does not say that one is named for the
+// dates (the data reader of 4 December 2026).
 const FIG_SOURCES = { wikidata: 'Wikidata (CC0): deaths (P1120), casualties (P1590), injured (P1339) and missing (P1446), each statement with its rank, qualifiers and references',
-  wikipedia: 'English Wikipedia (CC BY-SA 4.0): the casualty fields of each battle’s infobox and, where the page says so, its dates, at the revision named; figures and dates taken as facts, with at most a few words of its own',
+  wikipedia: 'English Wikipedia (CC BY-SA 4.0): the casualty fields of each battle’s infobox, at the revision named, and, where the page says so, its dates; figures and dates taken as facts, with at most a few words of its own',
   ucdp: 'UCDP Georeferenced Event Dataset v26.1 and candidate events (CC BY 4.0): recorded clashes within 25 km of a battle in its dates, since 1989, shown apart' };
 for (const w of wars) {
   const qid = await qidOf(w.wiki);
@@ -689,6 +777,8 @@ for (const w of wars) {
     const a = b.w ? found.articles?.get(b.w) : null;
     const article = !b.w ? null : !a ? { why: failed ? 'failed' : 'noart' } : a.redirected ? { why: 'redirect' } : { ...readSafely(a.text, b), title: a.title, rev: a.rev, ts: a.ts };
     const fx = battleFigures({ deaths: b.deaths, cas: b.cas, wd: stmts.get(b.q) || [], article, ucdp: ucdpNear(b, ev) });
+    // A revision pinned (ARTICLE_PINS): the window names the revision read; `pin` keeps the latest seen and the damaging one.
+    if (a?.pin && fx.detail?.wp) fx.detail.wp.pin = a.pin;
     if (fx.detail) detail[b.q] = fx.detail;
     delete fx.detail;
     Object.assign(b, fx);
@@ -706,7 +796,7 @@ for (const w of wars) {
   const data = {
     id: w.id, name: w.name, qid, wiki: w.wiki, bf, start: w.start, end: w.end, ongoing: !w.end, dataThrough: w.end ? null : maxGed,
     months, deaths, estimated, deathsSource: source, totalDeaths: total, covered, shared: shared.some(Boolean) ? shared : null,
-    ...states, names, unplaced, lands, bbox, battles: battles.map(({ q, n, desc, lat, lon, s, e, p, pe, pts, u, eW, eA, sW, sWp, dec, deaths, cas, dv, dAt, w: art, up, upAlso, parts, fd, fc, fs, fw, fwp, fu }) => ({ q, n, desc, lat, lon, s: s || null, e: e || null, p: p || null, ...(pe ? { pe } : {}), ...(pts ? { pts } : {}), ...(u ? { u } : {}), ...(eW ? { eW } : {}), ...(eA ? { eA } : {}), ...(sW ? { sW } : {}), ...(sWp ? { sWp } : {}), ...(dec != null ? { dec } : {}), deaths: deaths || null, cas: cas || null,
+    ...states, names, unplaced, lands, bbox, battles: battles.map(({ q, n, desc, lat, lon, s, e, p, pe, pts, u, eW, eA, sW, sWp, sWo, dec, deaths, cas, dv, dAt, w: art, up, upAlso, parts, fd, fc, fs, fw, fwp, fu }) => ({ q, n, desc, lat, lon, s: s || null, e: e || null, p: p || null, ...(pe ? { pe } : {}), ...(pts ? { pts } : {}), ...(u ? { u } : {}), ...(eW ? { eW } : {}), ...(eA ? { eA } : {}), ...(sW ? { sW } : {}), ...(sWp ? { sWp } : {}), ...(sWo ? { sWo } : {}), ...(dec != null ? { dec } : {}), deaths: deaths || null, cas: cas || null,
       ...(dv ? { dv } : {}), ...(dAt ? { dAt } : {}), w: art || null, ...(up ? { up } : {}), ...(upAlso?.length ? { upAlso } : {}), ...(parts?.length ? { parts } : {}),
       ...(fd ? { fd } : {}), ...(fc ? { fc } : {}), ...(fs ? { fs } : {}), ...(fw ? { fw } : {}), ...(fwp ? { fwp } : {}), ...(fu ? { fu } : {}) })),
     cells: cellsOut, top: topOut, events: ev.length,

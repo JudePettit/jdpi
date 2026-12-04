@@ -50,7 +50,11 @@ const END_NOTE = { end: 'end not recorded', order: 'dates uncertain: Wikidata en
 // A battle whose start the build corrected from its Wikipedia article (sW, Wikidata's start at its precision sWp:
 // scripts/build.mjs DATE_FIXES, each with its source) says so after its dates.
 const atPrec = (d, p) => (p === 'y' ? d.slice(0, 4) : p === 'm' ? monthLabel(d.slice(0, 7)) : fmtDate(d));
-const startNote = b => (b.sW ? ` · start as its Wikipedia article gives it; Wikidata starts it ${atPrec(b.sW, b.sWp)}` : '');
+// Where Wikidata's one date is the end the article gives (a point in time, read as the start: the UN May–June 1951
+// counteroffensive's 1 July 1951; DATE_FIXES' `e`, 3 December 2026), it does not start the battle there, so the note
+// says only that Wikidata gives that date. The build records that case (sWo, scripts/rules.mjs fixDates, 4 December
+// 2026); the page does not infer it from the dates.
+const startNote = b => (!b.sW ? '' : b.sWo ? ` · dates as its Wikipedia article gives them; Wikidata gives only ${atPrec(b.sW, b.sWp)}` : ` · start as its Wikipedia article gives it; Wikidata starts it ${atPrec(b.sW, b.sWp)}`);
 // A battle of several separate days (pts, scripts/rules.mjs battleDates: '1944-08-20' a day, '1944-06' a month, '1944'
 // a year) lists them: "5 Nov 1943 and 1 Mar 1944", not a span.
 const ptLabel = d => (d.length === 4 ? d : d.length === 7 ? monthLabel(d) : fmtDate(d));

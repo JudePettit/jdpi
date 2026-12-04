@@ -59,6 +59,9 @@ test('war-focus-method: the Method says a battle starts as its article gives it,
   const m = methodOf(text('../battlefield/focus/index.html'));
   assert.ok(m, 'the Method paragraph');
   assert.match(m, /Wikidata's start for a battle, given with no reference, differs from its English Wikipedia article's, the battle is shown from the article's start, with both dates \(the Battle of Iwo Jima: 19 February 1945, not 8 February\)/);
+  // A battle Wikidata gives one point in time, shown with its article's start and end (DATE_FIXES' `e`; the code reader
+  // of 4 December 2026).
+  assert.match(m, /where VM has found that Wikidata gives a battle only one point in time and its English Wikipedia article a start and an end, the battle is shown with the article's dates, naming Wikidata's \(the UN May–June 1951 counteroffensive: 20 May – 1 July 1951, where Wikidata gives only 1 July\)/);
   assert.match(m, /several points in time, no start or end, and a name that does not say it lasted \(a campaign, an offensive, a siege\), each is a date of its own \(a day, or only a month or a year where that is all Wikidata gives\), not a span, and the battle is drawn and counted only in their months \(the atomic bombings of Hiroshima and Nagasaki: 6 and 9 August 1945\)/);
   assert.doesNotMatch(m, /each is a day of its own/, 'a point may be a month (Bombing of Yawata: June 1944)');
   assert.match(m, /gives one date twice, at two precisions \(a year, and a month in it\), the finer is used/);
@@ -327,9 +330,11 @@ test('catalogue: retrospective-wars says its type is the last active year\'s; wa
   const s = text('../integration/scripts/build-catalog.mjs');
   assert.match(s, /\['type', 'Conflict type in its last active year \(civil, internationalised civil, interstate, colonial…\)/);
   assert.match(s, /start_wikidata: b\.sW \|\| null, pts: b\.pts \? b\.pts\.join\(', '\) : null/);
-  assert.match(s, /\['start_wikidata', 'Wikidata\\'s start, where War Focus shows the battle from its English Wikipedia article\\'s start instead/);
+  // A battle Wikidata gives one point in time and its article a start and an end (DATE_FIXES' `e`, 3 December 2026):
+  // start_wikidata holds that one date, and the end is the article's (the code reader of 4 December 2026).
+  assert.match(s, /\['start_wikidata', 'Wikidata\\'s start, or its only date where it gives the battle a single point in time, where War Focus shows the battle from its English Wikipedia article\\'s dates instead/);
   assert.match(s, /\['pts', 'For a battle Wikidata gives several points in time and no start or end, each date, comma-separated \(YYYY-MM-DD a day, YYYY-MM a month, YYYY a year\): separate dates, not a span/);
-  assert.match(s, /\['end', 'End date: Wikidata\\'s, except where Wikidata ends the battle more than a month after its English Wikipedia article does, when it is the article\\'s \(the page marks it uncertain and gives both\); for a battle of several dates \(pts\), the last of them, not the end of a span'\]/);
+  assert.match(s, /\['end', 'End date: Wikidata\\'s, except where Wikidata ends the battle more than a month after its English Wikipedia article does, when it is the article\\'s \(the page marks it uncertain and gives both\), or where Wikidata gives the battle no end and VM has found that its English Wikipedia article gives one, when it is the article\\'s; for a battle of several dates \(pts\), the last of them, not the end of a span'\]/);
   assert.match(s, /licence: 'Wikidata CC0; the figure_ columns, and a start or end War Focus takes from the battle\\'s English Wikipedia article, from English Wikipedia, CC BY-SA 4\.0/);
   // The cases the notes name are the data's: Sangin's end is its article's (eA), Wikidata's later one (eW) not exported
   // (read for the build of 22 November 2026, committed in the index stamped 27 November); whatever the build, an end taken from the article is the one shown, before Wikidata's.

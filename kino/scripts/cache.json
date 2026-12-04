@@ -1,53 +1,53 @@
 {
  "note": "Wikidata and Commons answers for kino/scripts/build-index.mjs; safe to delete.",
- "generated": "2026-11-04T05:00:07.471Z",
+ "generated": "2026-12-04T05:19:29.541Z",
  "entities": {
   "Q1001": {
    "label": "Mahatma Gandhi",
    "p18": [
     "File:Mahatma-Gandhi, studio, 1931.jpg"
    ],
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q101534": {
    "label": "February Revolution",
    "p18": [
     "File:Arrest of generals.jpg"
    ],
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q10225": {
    "label": "Indian National Congress",
    "p18": [
     "File:INC Flag Official.jpg"
    ],
-   "at": "2026-10-28T05:41:07.826Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q10859": {
    "label": "Spanish Civil War",
    "p18": [
     "File:Soldrepteruel1937.jpg"
    ],
-   "at": "2026-10-28T05:41:07.826Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q11256": {
    "label": "Fidel Castro",
    "p18": [
     "File:Fidel Castro 1950s.jpg"
    ],
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q1146918": {
    "label": "decolonisation of Africa",
    "p18": [],
-   "at": "2026-10-28T05:41:07.826Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q128160": {
    "label": "Cuban Missile Crisis",
    "p18": [
     "File:Soviet-R-12-nuclear-ballistic missile.jpg"
    ],
-   "at": "2026-10-28T05:41:07.826Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q129053": {
    "label": "partition of India",
@@ -55,14 +55,14 @@
     "File:Partition of India 1947 en.svg",
     "File:Partition of India 1947 es.svg"
    ],
-   "at": "2026-10-28T05:41:07.826Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q130852": {
    "label": "Junichiro Koizumi",
    "p18": [
     "File:Junichiro Koizumi 20010426.jpg"
    ],
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q132345": {
    "label": "Shinzō Abe",
@@ -71,7 +71,7 @@
     "File:Shinzō Abe 2000.jpg",
     "File:Shinzō Abe 2005.jpg"
    ],
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q1399": {
    "label": "Niccolò Machiavelli",
@@ -79,101 +79,101 @@
     "File:Portrait of Niccolò Machiavelli by Santi di Tito.jpg",
     "File:Ridolfo del Ghirlandaio 001.jpg"
    ],
-   "at": "2026-10-28T05:41:07.826Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q15031": {
    "label": "Xi Jinping",
    "p18": [
     "File:Xi Jinping on August 18, 2026 (cropped).jpg"
    ],
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q15180": {
    "label": "Soviet Union",
    "p18": [],
-   "at": "2026-10-28T05:41:07.826Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q160554": {
    "label": "Mohammad Ali Jinnah",
    "p18": [
     "File:Jinnah1945c.jpg"
    ],
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q16977": {
    "label": "Deng Xiaoping",
    "p18": [
     "File:Deng Xiaoping at the arrival ceremony for the Vice Premier of China (cropped).jpg"
    ],
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q17427": {
    "label": "Chinese Communist Party",
    "p18": [
     "File:18th National Congress of the Communist Party of China.jpg"
    ],
-   "at": "2026-10-28T05:41:07.826Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q180573": {
    "label": "South Vietnam",
    "p18": [],
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q187998": {
    "label": "Cesare Borgia",
    "p18": [
     "File:Cesare Borgia, Duke of Valentinois.jpg"
    ],
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q2042": {
    "label": "Charles de Gaulle",
    "p18": [
     "File:General Charles de Gaulle in 1945.jpg"
    ],
-   "at": "2026-10-28T05:41:07.826Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q232595": {
    "label": "Liberal Democratic Party",
    "p18": [
     "File:Presidential election speech of the Liberal Democratic Party in Nagano.jpg"
    ],
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q282739": {
    "label": "Pan-Africanism",
    "p18": [
     "File:Flag-map of Pan-African colours.svg"
    ],
-   "at": "2026-10-28T06:53:06.336Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q296718": {
-   "label": "Lázaro Cárdenas",
+   "label": "Lázaro Cárdenas segundo",
    "p18": [
     "File:Lazaro cardenas2.jpg"
    ],
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q296741": {
    "label": null,
    "p18": [
     "File:Enrique Peña Nieto (cropped).jpg"
    ],
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q297644": {
    "label": "Kakuei Tanaka",
    "p18": [
     "File:Kakuei Tanaka 19720707.jpg"
    ],
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q30487": {
    "label": "Mikhail Gorbachev",
    "p18": [
     "File:GorbachevMS.jpg"
    ],
-   "at": "2026-10-28T06:53:06.336Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q315066": {
    "label": "Plutarco Elías Calles",
@@ -181,7 +181,7 @@
     "File:Plutarco Elias Calles.jpg",
     "File:General PE Calles.jpg"
    ],
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q315572": {
    "label": "Nobusuke Kishi",
@@ -189,42 +189,42 @@
     "File:Nobusuke Kishi portrait.jpg",
     "File:Kishi-Nobusuke-1.jpg"
    ],
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q34787": {
    "label": "Friedrich Engels",
    "p18": [
     "File:Friedrich Engels portrait (cropped).jpg"
    ],
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q35314": {
    "label": "Nikita Khrushchev",
    "p18": [
     "File:Nikita Khrushchev official portrait.jpg"
    ],
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q36014": {
    "label": "Ho Chi Minh",
    "p18": [
     "File:Ho Chi Minh 1946.jpg"
    ],
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q362": {
    "label": "World War II",
    "p18": [
     "File:Infobox collage for WWII.PNG"
    ],
-   "at": "2026-10-28T05:41:07.826Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q36233": {
    "label": "Václav Havel",
    "p18": [
     "File:Václav Havel cut out.jpg"
    ],
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q37621": {
    "label": "Thomas Hobbes",
@@ -232,28 +232,28 @@
     "File:Thomas Hobbes (portrait).jpg",
     "File:Thomas Hobbes. Line engraving by W. Faithorne, 1668. Wellcome V0002798.jpg"
    ],
-   "at": "2026-10-28T05:41:07.826Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q382861": {
    "label": "Revolutions of 1989",
    "p18": [
     "File:EasternBlocAfter.svg"
    ],
-   "at": "2026-10-28T05:41:07.826Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q40787": {
    "label": "Nicholas II of Russia",
    "p18": [
     "File:Nicolas II de russie.jpg"
    ],
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q41683": {
    "label": "Thucydides",
    "p18": [
     "File:Thucydides pushkin01.jpg"
    ],
-   "at": "2026-10-28T05:41:07.826Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q423": {
    "label": "North Korea",
@@ -261,38 +261,38 @@
     "File:North Korea - Location Map (2013) - PRK - UNOCHA.svg",
     "File:Jinrichengsquare.JPG"
    ],
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q42976": {
    "label": "October Revolution",
    "p18": [
     "File:After the capture of the Winter Palace 26 October 1917.jpg"
    ],
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q5167679": {
    "label": "dissolution of the Soviet Union",
    "p18": [
     "File:RIAN archive 140800 Signing of Protocol on Establishing Commonwealth of Independent States.jpg"
    ],
-   "at": "2026-10-28T05:41:07.826Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q5816": {
    "label": "Mao Zedong",
    "p18": [
     "File:Mao Tse Tung.jpg"
    ],
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q682969": {
    "label": "Institutional Revolutionary Party",
    "p18": [],
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q7318": {
    "label": "Nazi Germany",
    "p18": [],
-   "at": "2026-10-28T05:41:07.826Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q7416": {
    "label": "Margaret Thatcher",
@@ -300,14 +300,14 @@
     "File:Margaret Thatcher (1983).jpg",
     "File:Margaret Thatcher stock portrait (cropped).jpg"
    ],
-   "at": "2026-10-28T05:41:07.826Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q8007": {
    "label": "Franklin Delano Roosevelt",
    "p18": [
     "File:FDR 1944 Color Portrait.jpg"
    ],
-   "at": "2026-10-28T05:41:07.826Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q8016": {
    "label": "Winston Churchill",
@@ -315,7 +315,7 @@
     "File:Sir Winston Churchill - 19086236948 (restored).jpg",
     "File:Winston Churchill C3519635.jpg"
    ],
-   "at": "2026-10-28T05:41:07.826Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q83396": {
    "label": "Eleanor Roosevelt",
@@ -323,28 +323,28 @@
     "File:Eleanor Roosevelt at the United Nations, circa 1946-1947 (3x4 cropped).jpg",
     "File:Eleanor Roosevelt portrait 1933 (cropped).jpg"
    ],
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q8663": {
    "label": "Korean War",
    "p18": [
     "File:Korean War Montage 2.png"
    ],
-   "at": "2026-10-28T05:41:07.826Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q8729": {
    "label": "Russian Revolution",
    "p18": [
     "File:Revolución-marzo-rusia--russianbolshevik00rossuoft.png"
    ],
-   "at": "2026-10-28T05:41:07.826Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q8740": {
    "label": "Vietnam War",
    "p18": [
-    "File:VietnamMural.jpg"
+    "File:VietnamWarMontage.png"
    ],
-   "at": "2026-10-28T05:41:07.826Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q884": {
    "label": "South Korea",
@@ -352,21 +352,21 @@
     "File:South Korea - Location Map (2013) - KOR - UNOCHA.svg",
     "File:Seoul (175734251).jpeg"
    ],
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q9061": {
    "label": "Karl Marx",
    "p18": [
     "File:Karl Marx 001 restored.jpg"
    ],
-   "at": "2026-10-28T05:41:07.826Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q9317": {
    "label": "John Maynard Keynes",
    "p18": [
     "File:Keynes 1933.jpg"
    ],
-   "at": "2026-10-28T05:41:07.826Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q935": {
    "label": "Isaac Newton",
@@ -374,7 +374,7 @@
     "File:GodfreyKneller-IsaacNewton-1689.jpg",
     "File:Sir Isaac Newton by Sir Godfrey Kneller, Bt.jpg"
    ],
-   "at": "2026-10-28T05:41:07.826Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q937": {
    "label": "Albert Einstein",
@@ -382,28 +382,28 @@
     "File:Albert Einstein Head cleaned.jpg",
     "File:Einstein 1921 by F Schmutzer - restoration.jpg"
    ],
-   "at": "2026-10-28T05:41:07.826Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q9381": {
    "label": "Adam Smith",
    "p18": [
     "File:AdamSmith.jpg"
    ],
-   "at": "2026-10-28T05:41:07.826Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q9630": {
    "label": "Labour Party",
    "p18": [
     "File:Keir Starmer, 2020 Labour Party leadership election hustings, Bristol 1.jpg"
    ],
-   "at": "2026-10-28T05:41:07.826Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "Q9696": {
    "label": "John F. Kennedy",
    "p18": [
     "File:John F. Kennedy, White House color photo portrait.jpg"
    ],
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   }
  },
  "files": {
@@ -418,7 +418,7 @@
    "licenceUrl": null,
    "date": "1904",
    "title": "1904 Winston S. Churchill as MP",
-   "at": "2026-10-28T05:41:07.826Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:AdamSmith.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/AdamSmith.jpg/500px-AdamSmith.jpg",
@@ -431,7 +431,7 @@
    "licenceUrl": null,
    "date": "Original work in 1787. Etching produced ",
    "title": "AdamSmith",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:After the capture of the Winter Palace 26 October 1917.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/After_the_capture_of_the_Winter_Palace_26_October_1917.jpg/500px-After_the_capture_of_the_Winter_Palace_26_October_1917.jpg",
@@ -444,7 +444,7 @@
    "licenceUrl": null,
    "date": "1917-11-07",
    "title": "After the capture of the Winter Palace 26 October 1917",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:BerlinWall-BrandenburgGate.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/BerlinWall-BrandenburgGate.jpg/500px-BerlinWall-BrandenburgGate.jpg",
@@ -457,7 +457,7 @@
    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
    "date": "photo taken 09 November 1989, which is o",
    "title": "BerlinWall-BrandenburgGate",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Cesare Borgia, Duke of Valentinois.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Cesare_Borgia%2C_Duke_of_Valentinois.jpg/500px-Cesare_Borgia%2C_Duke_of_Valentinois.jpg",
@@ -470,7 +470,7 @@
    "licenceUrl": null,
    "date": "1500s",
    "title": "Portrait of Cesare Borgia (1475-1507)",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Deng Xiaoping and Jimmy Carter at the arrival ceremony for the Vice Premier of China. - NARA - 183157-restored.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Deng_Xiaoping_and_Jimmy_Carter_at_the_arrival_ceremony_for_the_Vice_Premier_of_China._-_NARA_-_183157-restored.jpg/500px-Deng_Xiaoping_and_Jimmy_Carter_at_the_arrival_ceremony_for_the_Vice_Premier_of_China._-_NARA_-_183157-restored.jpg",
@@ -483,7 +483,7 @@
    "licenceUrl": null,
    "date": "Taken on 29 January 1979",
    "title": "Deng Xiaoping and Jimmy Carter at the arrival ceremony for the Vice Chairman of the Chinese Communist Party and Vice Pre",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Deng Xiaoping at the arrival ceremony for the Vice Premier of China (cropped).jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Deng_Xiaoping_at_the_arrival_ceremony_for_the_Vice_Premier_of_China_%28cropped%29.jpg/500px-Deng_Xiaoping_at_the_arrival_ceremony_for_the_Vice_Premier_of_China_%28cropped%29.jpg",
@@ -496,7 +496,7 @@
    "licenceUrl": null,
    "date": "Taken on 29 January 1979",
    "title": "Deng Xiaoping at the arrival ceremony for the Vice Premier of China (cropped)",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Eleanor Roosevelt at the United Nations, circa 1946-1947 (3x4 cropped).jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Eleanor_Roosevelt_at_the_United_Nations%2C_circa_1946-1947_%283x4_cropped%29.jpg/500px-Eleanor_Roosevelt_at_the_United_Nations%2C_circa_1946-1947_%283x4_cropped%29.jpg",
@@ -509,7 +509,7 @@
    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
    "date": "between 1946 and 1947",
    "title": "Eleanor Roosevelt at the United Nations, circa 1946-1947 (3x4 cropped)",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Eleanor Roosevelt portrait 1933 (cropped).jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Eleanor_Roosevelt_portrait_1933_%28cropped%29.jpg/500px-Eleanor_Roosevelt_portrait_1933_%28cropped%29.jpg",
@@ -522,7 +522,7 @@
    "licenceUrl": null,
    "date": "1933-07-20",
    "title": "Eleanor Roosevelt portrait 1933 (cropped)",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Enrique Peña Nieto (cropped).jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Enrique_Pe%C3%B1a_Nieto_%28cropped%29.jpg/500px-Enrique_Pe%C3%B1a_Nieto_%28cropped%29.jpg",
@@ -535,7 +535,7 @@
    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
    "date": "2018-10-04 17:06",
    "title": "Enrique Peña Nieto (cropped)",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:FDR 1944 Color Portrait.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/FDR_1944_Color_Portrait.jpg/500px-FDR_1944_Color_Portrait.jpg",
@@ -548,7 +548,7 @@
    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
    "date": "1944-08-22",
    "title": "FDR 1944 Color Portrait",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Fidel Castro 1950s.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Fidel_Castro_1950s.jpg/500px-Fidel_Castro_1950s.jpg",
@@ -561,7 +561,7 @@
    "licenceUrl": null,
    "date": "1959",
    "title": "Fidel Castro 1950s",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Friedrich Engels portrait (cropped).jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Friedrich_Engels_portrait_%28cropped%29.jpg/500px-Friedrich_Engels_portrait_%28cropped%29.jpg",
@@ -574,7 +574,7 @@
    "licenceUrl": null,
    "date": "1877-05",
    "title": "Friedrich Engels portrait (cropped)",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:General PE Calles.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/General_PE_Calles.jpg/500px-General_PE_Calles.jpg",
@@ -587,7 +587,7 @@
    "licenceUrl": null,
    "date": "1924-10-31",
    "title": "General PE Calles",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:GorbachevMS.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/GorbachevMS.jpg/500px-GorbachevMS.jpg",
@@ -600,7 +600,7 @@
    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "date": "1991-10-24",
    "title": "GorbachevMS",
-   "at": "2026-10-28T06:53:06.336Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Highgate Cemetery - East - Marx 02.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Highgate_Cemetery_-_East_-_Marx_02.jpg/500px-Highgate_Cemetery_-_East_-_Marx_02.jpg",
@@ -613,7 +613,7 @@
    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "date": "2016-08-13",
    "title": "Highgate Cemetery - East - Marx 02",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Innocenzo Spinazzi, Monumental tomb of Niccolò Machiavelli, 1787, Santa Croce, Florence.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Innocenzo_Spinazzi%2C_Monumental_tomb_of_Niccol%C3%B2_Machiavelli%2C_1787%2C_Santa_Croce%2C_Florence.jpg/500px-Innocenzo_Spinazzi%2C_Monumental_tomb_of_Niccol%C3%B2_Machiavelli%2C_1787%2C_Santa_Croce%2C_Florence.jpg",
@@ -626,7 +626,7 @@
    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "date": "2021-09-18 09:55:11",
    "title": "Innocenzo Spinazzi, Monumental tomb of Niccolò Machiavelli, 1787, Santa Croce, Florence",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Jinnah1945c.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Jinnah1945c.jpg/500px-Jinnah1945c.jpg",
@@ -639,7 +639,7 @@
    "licenceUrl": null,
    "date": "1945",
    "title": "Jinnah1945c",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:John Kennedy, Nikita Khrushchev 1961.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/John_Kennedy%2C_Nikita_Khrushchev_1961.jpg/500px-John_Kennedy%2C_Nikita_Khrushchev_1961.jpg",
@@ -652,7 +652,7 @@
    "licenceUrl": null,
    "date": "1961-06-03",
    "title": "John Kennedy, Nikita Khrushchev 1961",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Junichiro Koizumi 20010426.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Junichiro_Koizumi_20010426.jpg/500px-Junichiro_Koizumi_20010426.jpg",
@@ -665,7 +665,7 @@
    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
    "date": "circa 2002",
    "title": "Junichiro Koizumi 20010426",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Kakuei Tanaka 19720707.jpg": {
    "src": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Kakuei_Tanaka_19720707.jpg",
@@ -678,7 +678,7 @@
    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
    "date": "Unknown date",
    "title": "Kakuei Tanaka 19720707",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Karl Marx 001 restored.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Karl_Marx_001_restored.jpg/500px-Karl_Marx_001_restored.jpg",
@@ -691,7 +691,7 @@
    "licenceUrl": null,
    "date": "before 24th August 1875",
    "title": "Karl Marx 001 restored",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Kishi-Nobusuke-1.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Kishi-Nobusuke-1.jpg/500px-Kishi-Nobusuke-1.jpg",
@@ -704,7 +704,7 @@
    "licenceUrl": null,
    "date": "circa 1954",
    "title": "Kishi-Nobusuke-1",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Kwame Nkrumah - The National Archives UK - CO 1069-50-1.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Kwame_Nkrumah_-_The_National_Archives_UK_-_CO_1069-50-1.jpg/500px-Kwame_Nkrumah_-_The_National_Archives_UK_-_CO_1069-50-1.jpg",
@@ -717,7 +717,7 @@
    "licenceUrl": "http://NationalArchives.gov.uk/doc/open-government-licence/version/1/",
    "date": null,
    "title": "Kwame Nkrumah - The National Archives UK - CO 1069-50-1",
-   "at": "2026-10-28T06:53:06.336Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Lazaro cardenas2.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Lazaro_cardenas2.jpg/500px-Lazaro_cardenas2.jpg",
@@ -730,7 +730,7 @@
    "licenceUrl": "https://creativecommons.org/licenses/by/2.5",
    "date": "1934",
    "title": "Lazaro cardenas2",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Le duc Tho and Henry Kissinger White House photo.jpg": {
    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Le_duc_Tho_and_Henry_Kissinger_White_House_photo.jpg",
@@ -743,7 +743,7 @@
    "licenceUrl": null,
    "date": "1973-01-23",
    "title": "Le duc Tho and Henry Kissinger White House photo",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Mahatma-Gandhi, studio, 1931.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Mahatma-Gandhi%2C_studio%2C_1931.jpg/500px-Mahatma-Gandhi%2C_studio%2C_1931.jpg",
@@ -756,7 +756,7 @@
    "licenceUrl": null,
    "date": "1931",
    "title": "Mahatma-Gandhi, studio, 1931",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Mao Tse Tung.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Mao_Tse_Tung.jpg/500px-Mao_Tse_Tung.jpg",
@@ -769,7 +769,7 @@
    "licenceUrl": null,
    "date": "1950-11-10",
    "title": "Mao Tse Tung",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Nicolas II de russie.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Nicolas_II_de_russie.jpg/500px-Nicolas_II_de_russie.jpg",
@@ -782,7 +782,7 @@
    "licenceUrl": null,
    "date": "1909",
    "title": "Nicolas II de russie",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Nobusuke Kishi portrait.jpg": {
    "src": "https://upload.wikimedia.org/wikipedia/commons/4/40/Nobusuke_Kishi_portrait.jpg",
@@ -795,7 +795,7 @@
    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
    "date": "Unknown date",
    "title": "Nobusuke Kishi portrait",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:PatriceLumumba1960.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/PatriceLumumba1960.jpg/500px-PatriceLumumba1960.jpg",
@@ -808,7 +808,7 @@
    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
    "date": "1960-01-26",
    "title": "PatriceLumumba1960",
-   "at": "2026-10-28T06:53:06.336Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Photograph of MRBM Field Launch Site No. 1 in San Cristobal, Cuba, 14 October 1962 - DPLA - 6f2b0f566d82e64633864b99154ce957.gif": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Photograph_of_MRBM_Field_Launch_Site_No._1_in_San_Cristobal%2C_Cuba%2C_14_October_1962_-_DPLA_-_6f2b0f566d82e64633864b99154ce957.gif/500px-Photograph_of_MRBM_Field_Launch_Site_No._1_in_San_Cristobal%2C_Cuba%2C_14_October_1962_-_DPLA_-_6f2b0f566d82e64633864b99154ce957.gif",
@@ -821,7 +821,7 @@
    "licenceUrl": null,
    "date": "14 October 1962",
    "title": "Photograph of MRBM Field Launch Site No. 1 in San Cristobal, Cuba, 14 October 1962 - DPLA - 6f2b0f566d82e64633864b99154c",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Plutarco Elias Calles.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Plutarco_Elias_Calles.jpg/500px-Plutarco_Elias_Calles.jpg",
@@ -834,7 +834,7 @@
    "licenceUrl": null,
    "date": "1924-10-31",
    "title": "Plutarco Elias Calles",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Portrait of Lorenzo di Medici.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Portrait_of_Lorenzo_di_Medici.jpg/500px-Portrait_of_Lorenzo_di_Medici.jpg",
@@ -847,7 +847,7 @@
    "licenceUrl": null,
    "date": "circa 1516-1519",
    "title": "Portrait of Lorenzo di Medici, Duke of Urbino",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Portrait of Niccolò Machiavelli by Santi di Tito.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Portrait_of_Niccol%C3%B2_Machiavelli_by_Santi_di_Tito.jpg/500px-Portrait_of_Niccol%C3%B2_Machiavelli_by_Santi_di_Tito.jpg",
@@ -858,9 +858,9 @@
    "credit": "Cropped and enhanced from a book cover found on Google Images.",
    "licence": "Public domain",
    "licenceUrl": null,
-   "date": "from 1550 until 1600",
+   "date": "between 1550 and 1600",
    "title": "Portrait of Niccolò Machiavelli",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Portrait of premier Ngô Đình Diệm with the flag of the State of Vietnam behind.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Portrait_of_premier_Ng%C3%B4_%C4%90%C3%ACnh_Di%E1%BB%87m_with_the_flag_of_the_State_of_Vietnam_behind.jpg/500px-Portrait_of_premier_Ng%C3%B4_%C4%90%C3%ACnh_Di%E1%BB%87m_with_the_flag_of_the_State_of_Vietnam_behind.jpg",
@@ -873,7 +873,7 @@
    "licenceUrl": null,
    "date": "1955",
    "title": "Portrait of premier Ngô Đình Diệm with the flag of the State of Vietnam behind",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:President Truman and General MacArthur at Wake Island.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/President_Truman_and_General_MacArthur_at_Wake_Island.jpg/500px-President_Truman_and_General_MacArthur_at_Wake_Island.jpg",
@@ -886,7 +886,7 @@
    "licenceUrl": null,
    "date": "1950-10-15",
    "title": "President Truman and General MacArthur at Wake Island",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Ridolfo del Ghirlandaio 001.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Ridolfo_del_Ghirlandaio_001.jpg/500px-Ridolfo_del_Ghirlandaio_001.jpg",
@@ -899,7 +899,7 @@
    "licenceUrl": null,
    "date": "16 th century",
    "title": "Niccolò Machiavelli",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Roosevelt in a wheelchair.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Roosevelt_in_a_wheelchair.jpg/500px-Roosevelt_in_a_wheelchair.jpg",
@@ -912,7 +912,7 @@
    "licenceUrl": null,
    "date": "Taken in February 1941",
    "title": "Roosevelt in a wheelchair",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Shinzō Abe 2000.jpg": {
    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Shinz%C5%8D_Abe_2000.jpg",
@@ -925,7 +925,7 @@
    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
    "date": "2000年ごろ",
    "title": "Shinzō Abe 2000",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Shinzō Abe 2005.jpg": {
    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Shinz%C5%8D_Abe_2005.jpg",
@@ -938,7 +938,7 @@
    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
    "date": "2005",
    "title": "Shinzō Abe 2005",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Shinzō Abe 20120501.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Shinz%C5%8D_Abe_20120501.jpg/500px-Shinz%C5%8D_Abe_20120501.jpg",
@@ -951,7 +951,7 @@
    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
    "date": "Taken on 1 May 2012, 14:15:33 (according",
    "title": "Shinzō Abe 20120501",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Signing Of The Social Security Act.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Signing_Of_The_Social_Security_Act.jpg/500px-Signing_Of_The_Social_Security_Act.jpg",
@@ -964,7 +964,7 @@
    "licenceUrl": null,
    "date": "1935-08-14",
    "title": "Signing Of The Social Security Act",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Sir Winston Churchill - 19086236948 (restored).jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Sir_Winston_Churchill_-_19086236948_%28restored%29.jpg/500px-Sir_Winston_Churchill_-_19086236948_%28restored%29.jpg",
@@ -977,7 +977,7 @@
    "licenceUrl": null,
    "date": "30 December 1941",
    "title": "The Roaring Lion",
-   "at": "2026-10-28T05:41:07.826Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:The Author of the Wealth of Nations (BM 1935,0522.13.129).jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/The_Author_of_the_Wealth_of_Nations_%28BM_1935%2C0522.13.129%29.jpg/500px-The_Author_of_the_Wealth_of_Nations_%28BM_1935%2C0522.13.129%29.jpg",
@@ -990,7 +990,7 @@
    "licenceUrl": null,
    "date": "1790",
    "title": "The Author of the Wealth of Nations",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Truman-Churchill-1953.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Truman-Churchill-1953.jpg/500px-Truman-Churchill-1953.jpg",
@@ -1003,7 +1003,7 @@
    "licenceUrl": null,
    "date": "1953-01-08",
    "title": "Truman-Churchill-1953",
-   "at": "2026-10-28T05:41:07.826Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Václav Havel cut out.jpg": {
    "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/V%C3%A1clav_Havel_cut_out.jpg",
@@ -1016,7 +1016,7 @@
    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "date": "2009-11-14",
    "title": "Václav Havel cut out",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Wealth of Nations title.jpg": {
    "src": "https://upload.wikimedia.org/wikipedia/commons/d/de/Wealth_of_Nations_title.jpg",
@@ -1029,7 +1029,7 @@
    "licenceUrl": null,
    "date": "1776",
    "title": "Wealth of Nations title",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Winston Churchill C3519635.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Winston_Churchill_C3519635.jpg/500px-Winston_Churchill_C3519635.jpg",
@@ -1042,7 +1042,7 @@
    "licenceUrl": null,
    "date": "1945-03",
    "title": "Winston Churchill C3519635",
-   "at": "2026-10-28T05:41:07.826Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Xi Jinping on August 18, 2026 (cropped).jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Xi_Jinping_on_August_18%2C_2026_%28cropped%29.jpg/500px-Xi_Jinping_on_August_18%2C_2026_%28cropped%29.jpg",
@@ -1055,7 +1055,7 @@
    "licenceUrl": null,
    "date": "2026-08-18 04:36:54",
    "title": "Xi Jinping on August 18, 2026 (cropped)",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Yalta summit 1945 with Churchill, Roosevelt, Stalin.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Yalta_summit_1945_with_Churchill%2C_Roosevelt%2C_Stalin.jpg/500px-Yalta_summit_1945_with_Churchill%2C_Roosevelt%2C_Stalin.jpg",
@@ -1068,7 +1068,7 @@
    "licenceUrl": null,
    "date": "1945-02-09",
    "title": "Yalta summit 1945 with Churchill, Roosevelt, Stalin",
-   "at": "2026-10-28T05:41:07.826Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Yeltsin's tanks (8000380340).jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Yeltsin%27s_tanks_%288000380340%29.jpg/500px-Yeltsin%27s_tanks_%288000380340%29.jpg",
@@ -1081,7 +1081,7 @@
    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
    "date": "1991-08-20 00:00",
    "title": "Yeltsin's tanks (8000380340)",
-   "at": "2026-10-28T06:53:06.336Z"
+   "at": "2026-12-04T05:19:29.541Z"
   },
   "File:Zentralbibliothek Zürich Das Kapital Marx 1867.jpg": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Zentralbibliothek_Z%C3%BCrich_Das_Kapital_Marx_1867.jpg/500px-Zentralbibliothek_Z%C3%BCrich_Das_Kapital_Marx_1867.jpg",
@@ -1094,7 +1094,7 @@
    "licenceUrl": null,
    "date": "1867",
    "title": "Zentralbibliothek Zürich Das Kapital Marx 1867",
-   "at": "2026-10-28T06:51:01.582Z"
+   "at": "2026-12-04T05:19:29.541Z"
   }
  }
 }

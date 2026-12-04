@@ -23,7 +23,8 @@
 //    from its data/countries.json (the sibling folder hp-retrospective, or --retro), only so a click can open its page
 //    there.
 // 5. Only once every step above has worked (X6), and omni/data/layers.json has been read and holds its list of layers
-//    (third reading, 20 November 2026): writes omni/data/layers/elections/elections.json,
+//    (third reading, 20 November 2026), each an object with an id of its own and its files a list (catalogueProblems,
+//    4 December 2026): writes omni/data/layers/elections/elections.json,
 //    omni/data/layers/coups/coups.json, omni/data/layers/political-change/terms.json and retro-keys.json, then their
 //    catalogue entries in omni/data/layers.json (each `built` moving only when its rows change), then the bytes and
 //    sha256 of retro-keys.json in every entry that lists it, whichever this run rebuilt. A run that fails writes
@@ -172,24 +173,25 @@ const span = rows => [Math.min(...rows.map(r => r.sortYear)), Math.max(...rows.m
 const PLACE = 'each at its country’s point: Cliopatria’s polity for the year, where VM’s crosswalk holds the country, else Natural Earth’s country of today from 1886; one neither holds is listed';
 const placeMethod = 'Each is placed at its country (Wikidata’s country, P17, or the Master Index’s), at the label point of Cliopatria’s polity for the year where VM’s crosswalk of Cliopatria holds the country, else of Natural Earth’s country of today, from 1886 only; one neither holds is listed beside the map, never placed at a guess.';
 
-export function electionsEntry(file, m) {
+// Each entry lists retro-keys.json beside its own file (`retro`: retroDeps, this run's prepared file where it makes one).
+export function electionsEntry(file, m, retro = retroDeps()) {
   return { id: 'elections', module: 'retrospective', title: 'Elections and referendums', role: 'point', geometry: 'point',
     time: { field: 'date', from: file.from, to: file.to, step: 'd', precision: 'day' }, data: 'omni/data/layers/elections/elections.json', at: 'country', space: PLACE,
     measure: null, status: 'recorded', statusBy: [{ from: +String(file.asOf).slice(0, 4) + 1, status: 'expected' }],
     style: { kind: 'points', token: '--prp-accent', hollow: `still to come on ${file.asOf}, the day VM built the layer: the date set for it, not a record` },
     legend: 'Elections and referendums: Wikidata (CC0), through the Master Index – placed by Vitruvian Manager', source: 'wikidata',
     method: `VM’s own text. Every election and referendum the Master Index holds with a date and a country (${file.rows.length} of them), each the Wikidata item’s point in time (P585) at the precision Wikidata records: a date known only to its year is shown as the year, never as 1 January, and one known to its month as the month; where the Master Index stores the precision itself, that is the one kept (${file.rows.filter(r => r.date.p < 9).length === 1 ? 'one record is' : `${file.rows.filter(r => r.date.p < 9).length} records are`} known only to the decade or coarser, and placed at its first year). Those still to come on ${file.asOf}, the day VM built the layer (${file.rows.filter(r => r.expected).length} of them), are drawn hollow and marked expected: their date is the one set, not a record. ${file.doubtful.length ? `${file.doubtful.length === 1 ? 'One record is' : `${file.doubtful.length} records are`} left out as doubtful, because the date Wikidata gives (as the Master Index holds it) is more than a year from the year the item’s own name begins with, and VM does not choose between them: ${file.doubtful.map(d => `${d.label} (${d.q}), dated ${d.date.from}`).join('; ')}. ` : ''}${placeMethod} The Political Atlas’s election dates are not used: they are written by a language model, not taken from a source a page can name. The Political Retrospective’s are not used either; they are Wikidata’s too, through it.`,
-    open: true, pinnable: true, built: file.built, files: [{ file: 'omni/data/layers/elections/elections.json', ...m }, ...retroFile()] };
+    open: true, pinnable: true, built: file.built, files: [{ file: 'omni/data/layers/elections/elections.json', ...m }, ...retro] };
 }
-export function coupsEntry(file, m) {
+export function coupsEntry(file, m, retro = retroDeps()) {
   return { id: 'coups', module: 'retrospective', title: 'Coups', role: 'point', geometry: 'point',
     time: { field: 'date', from: file.from, to: file.to, step: 'd', precision: 'day' }, data: 'omni/data/layers/coups/coups.json', at: 'country', space: PLACE,
     measure: null, status: 'as Wikidata records them', style: { kind: 'points', token: '--prp-bad' },
     legend: 'Coups: Wikidata (CC0), its items of coup d’état and its subclasses – placed by Vitruvian Manager', source: 'wikidata',
     method: `VM’s own text. Every Wikidata item that is an instance of coup d’état (Q45382) or of one of its subclasses, with a country (P17) and a date: its point in time (P585), else its start (P580), at Wikidata’s precision and in its calendar, with what supports the date (a reference, “Wikipedia-sourced, unverified”, or none). ${file.rows.length} of them, from ${file.from < 0 ? `${-file.from} BC` : file.from} on (${file.rows.filter(r => r.sortYear >= 1926).length} from 1926); an attempt is marked where Wikidata’s class says so, and an item Wikidata gives no English name (${file.rows.filter(r => r.unnamed).length} of them) is named so, with its Q-id. This counts the coups Wikidata records, which is not the same as the Political Retrospective’s coups: those are Archigos’s “irregular” entries of leaders, and Archigos states no licence, so VM cannot use them. ${placeMethod}`,
-    open: true, pinnable: true, built: file.built, files: [{ file: 'omni/data/layers/coups/coups.json', ...m }, ...retroFile()] };
+    open: true, pinnable: true, built: file.built, files: [{ file: 'omni/data/layers/coups/coups.json', ...m }, ...retro] };
 }
-export function changeEntry(file, m) {
+export function changeEntry(file, m, retro = retroDeps()) {
   return { id: 'political-change', module: 'retrospective', title: 'Political change: a new head of state or government', role: 'fill', geometry: 'polygon',
     time: { field: 'year', from: file.from, to: file.to, step: 'y', precision: 'year' }, data: 'omni/data/layers/political-change/terms.json', on: 'states',
     space: 'each state on Cliopatria’s border for the year, else on Natural Earth’s border of today from the state’s inception; a state neither holds is listed',
@@ -197,7 +199,7 @@ export function changeEntry(file, m) {
     style: { kind: 'states', classes: [{ v: 1, label: 'A new head of government' }, { v: 2, label: 'A new head of state' }, { v: 3, label: 'Both' }] },
     legend: 'Political change: Wikidata (CC0), each term of the offices of head of state and of government – processed by Vitruvian Manager', source: 'wikidata',
     method: `VM’s own text. For each of today’s sovereign states (Wikidata’s Q3624078), the office it names as its head of state’s (P1906) and its head of government’s (P1313), and every term of those offices Wikidata records (position held, P39, with its start, P580, at Wikidata’s precision; its end, P582, and end cause, P1534, where given). A state is filled in a year when a term begins that year whose holder is not the one before; ${file.terms.length} terms from 1900, the changes counted from 1926. Wikidata gives an end cause for few terms, so how a leader came and went (by election, coup or death) is shown only where it does, and otherwise said not to be recorded. What this layer cannot give: Archigos’s coding of how each leader entered and left office (regular, irregular, imposed from abroad) and its choice of the effective leader, since Archigos states no licence; the states of the past that are not states today (the Soviet Union, Yugoslavia) are not in this first build. The leaders named are public office-holders only. VM has not checked the terms one by one: Wikidata’s records hold mistakes (a term given to the wrong office, a holder of an office abroad), and each term carries its Wikidata statement so a reader can check it there.`,
-    open: true, pinnable: true, built: file.built, files: [{ file: 'omni/data/layers/political-change/terms.json', ...m }, ...retroFile()] };
+    open: true, pinnable: true, built: file.built, files: [{ file: 'omni/data/layers/political-change/terms.json', ...m }, ...retro] };
 }
 
 /* ---------- step 5: the Political Retrospective's addresses ---------- */
@@ -215,9 +217,32 @@ export function retroKeys(doc) {
   return out;
 }
 const RETRO = 'omni/data/layers/retro-keys.json';
-// The address table as a file of the layers that open the Political Retrospective (the page loads it with them),
-// measured from the file on disk: the catalogue entries are put only after every file of the run is written.
-const retroFile = () => (existsSync(join(ROOT, RETRO)) ? [{ file: RETRO, role: 'addresses', ...measure(readFileSync(join(ROOT, RETRO), 'utf8')) }] : []);
+/** The address table as a file of the layers that open the Political Retrospective (the page loads it with them): the
+    one this run prepares (`prepared`, from prepareRetro), measured from the text it will write, so a first build, with
+    no retro-keys.json on disk yet, still lists it (C7 (h), from Codex's read of 85e50cf); else the file on disk; else
+    none. */
+export function retroDeps(prepared = null, root = ROOT) {
+  if (prepared?.m) return [{ file: RETRO, role: 'addresses', ...prepared.m }];
+  return existsSync(join(root, RETRO)) ? [{ file: RETRO, role: 'addresses', ...measure(readFileSync(join(root, RETRO), 'utf8')) }] : [];
+}
+/** What a catalogue must hold before this build writes anything (C7 (g)): a list of layers, each an object with an id
+    of its own, whose files, where it lists any, are a list of objects; an absent list, where there is one, is a list.
+    putLayer and syncRetro read all of these, so a catalogue without them would stop the run after its files were
+    written. The problems in words; none for a catalogue the build can use. */
+export function catalogueProblems(cat) {
+  if (!cat || typeof cat !== 'object' || Array.isArray(cat)) return ['is not an object'];
+  if (!Array.isArray(cat.layers)) return ['holds no list of layers'];
+  const out = [], seen = new Set(), isObj = x => !!x && typeof x === 'object' && !Array.isArray(x);
+  cat.layers.forEach((l, i) => {
+    if (!isObj(l)) { out.push(`has a layer that is not an object (number ${i + 1})`); return; }
+    if (typeof l.id !== 'string' || !l.id) out.push(`has a layer with no id (number ${i + 1})`);
+    else if (seen.has(l.id)) out.push(`lists the layer "${l.id}" twice`);
+    else seen.add(l.id);
+    if (l.files !== undefined && !(Array.isArray(l.files) && l.files.every(isObj))) out.push(`has a layer whose files are not a list of files ("${l.id ?? i + 1}")`);
+  });
+  if (cat.absent !== undefined && !Array.isArray(cat.absent)) out.push('has an absent list that is not a list');
+  return out;
+}
 function prepareRetro(path) {
   if (!existsSync(path)) { console.log(`retro-keys.json: kept (no ${path})`); return null; }
   const doc = JSON.parse(readFileSync(path, 'utf8'));
@@ -226,9 +251,16 @@ function prepareRetro(path) {
     keys: retroKeys(doc) });
 }
 /** X6: every catalogue entry that lists retro-keys.json (elections, coups, political change) carries the file's bytes,
-    gzipped bytes and sha256 as it now is, whichever of them this run rebuilt; an entry's `built` stays its data's. */
+    gzipped bytes and sha256 as it now is, whichever of them this run rebuilt; an entry's `built` stays its data's. An
+    entry of a layer that opens the Political Retrospective (module 'retrospective') made while there was no such file
+    (a first build with no hp-retrospective folder) is given it here, so a later run of --only retro lists it there too
+    (a reader of 4 December 2026: only entries already listing it were brought up to date). */
 export function syncRetro(cat, measured) {
-  for (const l of cat.layers) for (const f of l.files || []) if (f.file === RETRO) Object.assign(f, measured);
+  for (const l of cat.layers) {
+    const fs = (l.files || []).filter(f => f.file === RETRO);
+    for (const f of fs) Object.assign(f, measured);
+    if (!fs.length && l.module === 'retrospective') (l.files ||= []).push({ file: RETRO, role: 'addresses', ...measured });
+  }
   return cat;
 }
 
@@ -246,7 +278,7 @@ async function main() {
     const o = prepare('omni/data/layers/elections/elections.json', { layer: 'elections', format: 'vm-layer/1', source: 'wikidata', built: null, from, to,
       about: 'VM’s own text. The elections and referendums the Master Index holds with a date and a country, each date Wikidata’s point in time (P585) at the precision the Master Index stores for it (Wikidata’s). Those still to come on the day VM built the file are marked expected; those whose date contradicts the year their own name begins with are listed as doubtful, not drawn.',
       asOf: today, rows, doubtful });
-    outs.push(o); entries.push(() => electionsEntry(o.file, o.m));
+    outs.push(o); entries.push(retro => electionsEntry(o.file, o.m, retro));
     said.push(`elections.json: ${rows.length} rows (${rows.filter(r => r.expected).length} expected, ${rows.filter(r => r.date.p < 9).length} known only to a decade or coarser), ${from}–${to}; ${doubtful.length} doubtful left out; ${o.m.bytes} bytes, ${o.m.gzip} gzipped; built ${o.file.built}`);
   }
   if (doing('coups')) {
@@ -263,7 +295,7 @@ async function main() {
     const [from, to] = span(rows);
     const o = prepare('omni/data/layers/coups/coups.json', { layer: 'coups', format: 'vm-layer/1', source: 'wikidata', built: null, from, to,
       about: 'VM’s own text. The Wikidata items of coup d’état (Q45382) and its subclasses with a country and a date, at Wikidata’s precision.', rows });
-    outs.push(o); entries.push(() => coupsEntry(o.file, o.m));
+    outs.push(o); entries.push(retro => coupsEntry(o.file, o.m, retro));
     said.push(`coups.json: ${o.m.bytes} bytes, ${o.m.gzip} gzipped; built ${o.file.built}`);
   }
   if (doing('political-change')) {
@@ -280,7 +312,7 @@ async function main() {
     const o = prepare('omni/data/layers/political-change/terms.json', { layer: 'political-change', format: 'vm-terms/1', source: 'wikidata', built: null, from: ys[0], to: ys.at(-1),
       about: 'VM’s own text. Each term of the offices of head of state (P1906) and head of government (P1313) of today’s sovereign states, as Wikidata records them, and the years a new holder began.',
       places: Object.fromEntries(Object.entries(places).sort(([a], [b2]) => +a.slice(1) - +b2.slice(1))), terms, years: Object.fromEntries(ys.map(y => [y, years[y]])) });
-    outs.push(o); entries.push(() => changeEntry(o.file, o.m));
+    outs.push(o); entries.push(retro => changeEntry(o.file, o.m, retro));
     said.push(`terms.json: ${terms.length} terms (${terms.filter(t => t.role === 'hos').length} of heads of state, ${terms.filter(t => t.role === 'hog').length} of government), ${Object.keys(places).length} states, changes ${ys[0]}–${ys.at(-1)}; ${o.m.bytes} bytes, ${o.m.gzip} gzipped; built ${o.file.built}`);
   }
   // The catalogue is read and checked, and every entry made, before the first write: a catalogue that cannot be read
@@ -288,8 +320,11 @@ async function main() {
   // here from the file before it is written, are set right by syncRetro below.
   let catalogue = null;
   try { catalogue = JSON.parse(readFileSync(LAYERS, 'utf8')); } catch (e) { throw new Error(`omni/data/layers.json could not be read (${e.message}), so nothing is written`); }
-  if (!Array.isArray(catalogue?.layers)) throw new Error('omni/data/layers.json holds no list of layers, so nothing is written');
-  const made = entries.map(e => e());
+  const problems = catalogueProblems(catalogue);
+  if (problems.length) throw new Error(`omni/data/layers.json ${problems.join('; ')}, so nothing is written`);
+  // Each entry lists retro-keys.json as this run writes it, or as it is on disk where this run does not (C7 (h)).
+  const retro = retroDeps(outs.find(o => o.path === RETRO));
+  const made = entries.map(e => e(retro));
   // Every step has worked: the files, then the catalogue entries, then the hashes of retro-keys.json in every entry
   // that lists it, so a run of --only retro leaves none stale.
   writeAll(outs);

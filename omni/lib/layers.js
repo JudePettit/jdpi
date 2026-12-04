@@ -261,6 +261,92 @@ export function retroKey(keys, iso3, name = null) {
   return (ks.find(k => name && k.n === name) || ks[0])?.k || null;
 }
 
+/* ---------- the outside opinion of 29 November 2026 (ruling, rows 3, 5 and 6) ---------- */
+const yr = y => (y < 0 ? `${-y} BC` : String(y));
+/** Row 3: the nearest year a layer holds to a frame it does not hold (its first, for a frame before it; its last, for
+    one after it), or null where it holds the frame (from its first year to time.until, else time.to, as heldText). */
+export function nearestYear(entry, year) {
+  const t = entry?.time;
+  if (!t || !Number.isInteger(year) || !Number.isInteger(t.from) || !Number.isInteger(t.to)) return null;
+  if (year < t.from) return t.from;
+  if (year > (t.until ?? t.to)) return t.to;
+  return null;
+}
+/** Row 5: the fill in the folded legend's one line, as the open legend gives it: its title, the year of its data and
+    its status (the kind of evidence, the catalogue's own words); nothing drawn where it holds no data at the frame.
+    One colour scale stays one density whatever the status (HYDE's rule): the status is said, never coloured. */
+export function fillWords({ title, year, dataYear = null, status = '' } = {}) {
+  if (!title) return '';
+  if (dataYear == null) return `fill: ${title}, nothing drawn at ${yr(year)}`;
+  const when = dataYear === year ? `data of ${yr(dataYear)}` : `data of ${yr(dataYear)}, the last before ${yr(year)}`;
+  return `fill: ${title}, ${when}${status ? `, status: ${status}` : ''}`;
+}
+/** Row 6: a country's values in a by-country series (vm-series/1: years, values by ISO3, names), in words: its value at
+    the year shown, its first and last years with a value and theirs, and the change between those two. A year with no
+    value is said to have none: never a zero, and nothing is filled in between years. No chart. */
+// Four significant figures under 1,000, written out in full (a reader of 4 December 2026 found "3.124e-7% of GDP"), and
+// whole numbers with a thousands separator from 1,000, including a value that rounds up to it (999.95 gives "1,000").
+export const readFmt = n => {
+  if (!Number.isFinite(n)) return String(n);
+  const r = Number(n.toPrecision(4));
+  if (Math.abs(n) >= 1000 || Math.abs(r) >= 1000) return Math.round(n).toLocaleString('en-GB');
+  if (r === 0) return '0';
+  const s = r.toFixed(Math.min(100, Math.max(0, 3 - Math.floor(Math.log10(Math.abs(r))))));
+  return s.includes('.') ? s.replace(/\.?0+$/, '') : s;
+};
+const scaleUnit = u => /\bto\b/.test(u);
+export const valueWords = (v, unit = '') => (!unit ? readFmt(v) : unit.startsWith('%') ? `${readFmt(v)}${unit}` : scaleUnit(unit) ? `${readFmt(v)} (${unit})` : `${readFmt(v)} ${unit}`);
+const changeUnit = unit => (/%/.test(unit) ? 'percentage points' : scaleUnit(unit) ? `on its scale (${unit})` : unit);
+// The key a place clicked on a by-country fill is read by: its ISO3, or for a shape with none the map's own id (N. Cyprus,
+// ne-CYN; Somaliland, ne-SOL: the last reader of 4 December 2026 found a click there did nothing). A series never holds
+// such an id, so countryReadout says it gives the place no value, under the map's name, as for a coded place it leaves out.
+export const placeKey = p => p?.iso3 || p?.id || null;
+// `name`: the map's own name for a place the series does not name (Taiwan, Kosovo, Western Sahara: a click on the map
+// gave the bare code, "TWN", a reader of 4 December 2026 found).
+export function countryReadout(series, iso3, year, { unit = '', name: own = '' } = {}) {
+  const years = Array.isArray(series?.years) ? series.years : [], vals = series?.values?.[iso3] || [];
+  const name = series?.names?.[iso3] || own || iso3;
+  if (!iso3 || !years.length) return '';
+  const span = `${yr(years[0])} to ${yr(years.at(-1))}`;
+  const held = years.map((y, i) => [y, vals[i]]).filter(([, v]) => typeof v === 'number' && Number.isFinite(v));
+  if (!held.length) return `${name}: the series gives no value for it in any of its years (${span}).`;
+  const i = years.indexOf(year), v = i >= 0 ? vals[i] : null;
+  const at = typeof v === 'number' && Number.isFinite(v) ? `${name}, ${yr(year)}: ${valueWords(v, unit)}`
+    : `${name}, ${yr(year)}: no value${i < 0 ? ` (the series holds ${span})` : ''}`;
+  const [fy, fv] = held[0], [ly, lv] = held.at(-1);
+  if (held.length === 1) return `${at}. Its one value: ${yr(fy)}, ${valueWords(fv, unit)}.`;
+  const d = lv - fv, u = changeUnit(unit);
+  const change = d === 0 ? 'no change' : `${d > 0 ? '+' : '−'}${readFmt(Math.abs(d))}${u ? ` ${u}` : ''}`;
+  return `${at}. First value: ${yr(fy)}, ${valueWords(fv, unit)}; last: ${yr(ly)}, ${valueWords(lv, unit)}; change from ${yr(fy)} to ${yr(ly)}: ${change}.`
+    + ` It has a value in ${held.length} of the series' ${years.length} years; a year without one is left empty.`;
+}
+
+/* ---------- C7 (a), 4 December 2026: a row's every date, as its data holds it ---------- */
+/** A row's dates in words, each at the precision its data holds (fmt: design/vm-dates.js formatValueDate, or a stand-in).
+    A row with several dates of its own (`dates`: a battle Wikidata gives two points in time and no start or end, as
+    omni/scripts/build-battles.mjs keeps them) gives each, "5 November 1943 and 1 March 1944", never only the first; a row
+    with a start and an end gives both, as fmt writes a date with its `to`. '' for a row with no date. */
+export function datesWords(row, fmt) {
+  const ds = Array.isArray(row?.dates) ? row.dates.filter(d => d && d.from != null) : [];
+  if (ds.length > 1) { const w = ds.map(d => fmt(d)); return `${w.slice(0, -1).join(', ')} and ${w.at(-1)}`; }
+  return row?.date?.from != null ? fmt(row.date) : '';
+}
+/** The same for the bundle's rows.csv (a reader of 4 December 2026: a downloaded view gave one date for a battle with
+    two): a row's dates as EDTF (toEdtf: design/vm-dates.js valueDateToEdtf) and their precision words (word:
+    precisionWord). Several dates of its own are an EDTF set of all its members, "{1943-11-05,1944-03-01}", their
+    precisions joined where they differ; one date, as toEdtf writes it with its `to`. */
+export function datesEdtf(row, toEdtf, word) {
+  const ds = Array.isArray(row?.dates) ? row.dates.filter(d => d && d.from != null) : [];
+  if (ds.length > 1) return { date: `{${ds.map(d => toEdtf(d)).join(',')}}`, precision: [...new Set(ds.map(d => word(d.p) || ''))].filter(Boolean).join(' and ') };
+  return row?.date?.from != null ? { date: toEdtf(row.date), precision: word(row.date.p) || '' } : { date: '', precision: '' };
+}
+/** A term of office (vm-terms/1: start, and end where Wikidata gives one), in words: "from 20 January 2021", or "from
+    20 January 2021 to 20 January 2025"; each at the precision its data holds. */
+export function termWords(term, fmt) {
+  if (term?.start?.from == null) return '';
+  return `from ${fmt(term.start)}${term.end?.from != null ? ` to ${fmt(term.end)}` : ''}`;
+}
+
 /** Web Mercator's latitude for a row of an image n rows tall over ±85.0511°: the grid is re-projected so MapLibre's
     linear image quad puts each cell where it is. */
 export function mercatorLat(y, n) {

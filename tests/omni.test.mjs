@@ -26,7 +26,7 @@ import { readZip, zipStored, COLUMNS } from '../design/vm-bundle.js';
 import { freshnessLine } from '../design/prp-freshness.js';
 import { resolve, windowFor, frameFor, yearsNote, yearsText, ownYears } from '../design/vm-click.js';
 import { formatSpan } from '../design/vm-dates.js';
-import { yearText, readYear, ticksFor, playSteps, playStep, playSpan, nextStop, keepFiles } from '../omni/lib/time.js';
+import { yearText, readYear, ticksFor, playSteps, playStep, playSpan, nextStop, keepFiles, reachOf, gotoPlan } from '../omni/lib/time.js';
 import { pageTest, launch, launchOptions, openFresh } from './tools/pages.mjs';
 import { builtOn } from './tools/as-built.mjs';
 import '../design/prp-focus.js';
@@ -346,6 +346,87 @@ test('time: Play\'s steps, its next year (no year 0, the last stop, then stop) a
   // A move by hand lets go of old files too, not only Play; and a Play move that waits for its file says so.
   assert.match(app, /letGo\(file \? \[file\.file\] : \[\]\);\s+if \(seq !== S\.seq\) return;/, 'setFrame bounds the decoded files');
   assert.match(app, /if \(f && !S\.loaded\.has\(f\.file\)\) loadingNote\(`Loading the borders for \$\{yt\(y\)\}…`\);\s+if \(f\) \{ try \{ await bordersFor\(f\)/, 'Play says when it waits for a file');
+});
+
+// The outside opinion of 29 November 2026 (ruling, row 2): "Go to year" refused 2026 on a slider that showed 2026, as it
+// looked at the borders' years before the view's. Now: any year of the view's own; beyond them, the slider widened to
+// the borders and the layers switched on (never narrowed); beyond those, refused.
+test('time: "Go to year" takes any year of the view\'s own, widens to the borders and the layers switched on, and never narrows', () => {
+  const held = { from: -3400, to: 2024 };
+  // The Volatility score (2026 only) and HYDE's grid (4000 BC to 1970, its 1970 standing to 1974) switched on.
+  const gvi = { from: 2026, to: 2026 }, hyde = { from: -4000, to: 1974 };
+  const reach = reachOf(held, [gvi, hyde]);
+  // Each span is kept apart (the mender of 4 December 2026): never joined first to last.
+  assert.deepEqual(reach, [held, gvi, hyde]);
+  assert.deepEqual(reachOf(held, []), [held], 'no layer on: the borders alone');
+  assert.deepEqual(reachOf(null, [{ from: 1990, to: 2024 }, null, { from: 5, to: 1 }]), [{ from: 1990, to: 2024 }], 'a span that is not one is left out');
+  assert.deepEqual(reachOf(null, []), []);
+  // A view whose slider runs 2020 to 2030 (an address): 2026 goes, though the borders end in 2024.
+  assert.deepEqual(gotoPlan(2026, { win: { from: 2020, to: 2030 }, reach: [held] }), { go: true, t: null, by: [] });
+  // The bare view (every borders year): 2026 with the Volatility score on widens the slider to take it in, and keeps
+  // every year it showed; without that layer, 2026 is refused.
+  assert.deepEqual(gotoPlan(2026, { win: held, reach }), { go: true, t: { from: -3400, to: 2026 }, by: [gvi] });
+  assert.deepEqual(gotoPlan(2026, { win: held, reach: [held] }).go, false);
+  // A year between the spans (2025: the borders end in 2024, the Volatility score holds 2026 alone) is held by neither,
+  // so it is refused (a reader of 4 December 2026: joined first to last, it was taken).
+  assert.deepEqual(gotoPlan(2025, { win: held, reach }), { go: false, t: null, by: [] });
+  // A layer's own year widens the slider to that layer's years, not to the borders' as well (row 3's button from a
+  // 2020–2024 view: 2020–2026, not 3400 BC–AD 2026).
+  assert.deepEqual(gotoPlan(2026, { win: { from: 2020, to: 2024 }, reach }), { go: true, t: { from: 2020, to: 2026 }, by: [gvi] });
+  // A year two spans hold takes both in.
+  assert.deepEqual(gotoPlan(-3500, { win: { from: 2020, to: 2030 }, reach }).t, { from: -4000, to: 2030 });
+  assert.deepEqual(gotoPlan(-3000, { win: { from: 2020, to: 2030 }, reach }).by, [held, hyde]);
+  // A click's narrow view: a year outside it but inside the borders widens to the borders, as before.
+  assert.deepEqual(gotoPlan(1200, { win: { from: 1446, to: 1514 }, reach: [held] }), { go: true, t: held, by: [held] });
+  // A view wider than the borders is never narrowed by a move.
+  assert.deepEqual(gotoPlan(-3000, { win: { from: 2020, to: 2030 }, reach: [held] }).t, { from: -3400, to: 2030 });
+  assert.deepEqual(gotoPlan(3000, { win: held, reach }).go, false);
+  assert.deepEqual(gotoPlan(1.5, { win: held, reach }).go, false);
+  // The page: goYear moves by gotoPlan, and says a widening once, in the note under the slider (#play-note, a status).
+  const app = file('omni/app.js');
+  assert.match(app, /const plan = gotoPlan\(y, \{ win, reach: r, near: !!layer \}\);/);
+  assert.match(app, /so the slider now shows \$\{formatSpan\(plan\.t\.from, plan\.t\.to\)\}/, 'a widening is said, never done in silence');
+  // The note names what the slider took in (the spans that hold the year, and the view's own years where they run past
+  // them), and a refusal names each layer's own years, never the borders' and the layers' first to last.
+  assert.match(app, /\$\{past \? 'this view\\'s years and ' : ''\}\$\{spanWords\(plan\.by\)\}/);
+  assert.doesNotMatch(app, /the years of the borders VM holds and of the layers switched on/);
+  assert.doesNotMatch(app, /the layers switched on hold \$\{formatSpan\(r\.from, r\.to\)\}/);
+  assert.doesNotMatch(app, /if \(held && \(y < held\.from \|\| y > held\.to\)\) return playNote/, 'the borders\' years no longer refuse a year of the view');
+  assert.match(file('omni/index.html'), /<p class="om-play-note" id="play-note" role="status" aria-live="polite"><\/p>/);
+});
+
+// The last reader of 4 December 2026 (row 3): a layer's "Go to <year>, its nearest year" widened the slider to every
+// span holding the year, so for nearly every layer to the borders' whole span (3400 BC–AD 2024), though the README and
+// the owner's row 3 say the layer's year and no further. On the real catalogue: the slider takes in the view's years and
+// the button's year alone, never narrower than the view, never out to a whole span; "Go to year" typed keeps its rule.
+test('time: a layer\'s own nearest year widens the slider only as far as that year, on the real catalogue', async () => {
+  const L = await import('../omni/lib/layers.js');
+  const cat = read('omni/data/layers.json'), held = { ...M.held(read('omni/data/borders/index.json')), borders: true };
+  const by = id => cat.layers.find(l => l.id === id);
+  const spanOf = id => { const e = by(id); return { from: e.time.from, to: e.time.until ?? e.time.to, title: e.title }; };
+  const cases = [
+    // [layer, the view's years, the frame, the button's year, the slider after]
+    ['density-country', { from: 1446, to: 1514 }, 1494, 1961, { from: 1446, to: 1961 }],
+    ['wb-ag-lnd-frst-zs', { from: 1900, to: 1950 }, 1930, 1990, { from: 1900, to: 1990 }],
+    ['density-hyde', { from: 1990, to: 2000 }, 1995, 1970, { from: 1970, to: 2000 }],
+    ['gvi', { from: 2020, to: 2024 }, 2022, 2026, { from: 2020, to: 2026 }],
+  ];
+  for (const [id, win, frame, year, t] of cases) {
+    assert.equal(L.nearestYear(by(id), frame), year, `${id}: the button's year`);
+    const reach = reachOf(held, [spanOf(id)]);
+    const p = gotoPlan(year, { win, reach, near: true });
+    assert.equal(p.go, true, id);
+    assert.deepEqual(p.t, t, `${id}: the view's years and ${year}, no further`);
+    assert.ok(p.t.from <= win.from && p.t.to >= win.to, `${id}: never narrower than the view`);
+    assert.ok(p.by.length > 0, `${id}: a span holds the year`);
+    // "Go to year" typed keeps its own rule: the spans that hold the year.
+    if (id !== 'gvi') assert.ok(gotoPlan(year, { win, reach }).t.from <= held.from, `${id}: a typed year still widens to the spans`);
+  }
+  // A year no span holds is still refused with near; a year inside the view still goes with no widening.
+  assert.equal(gotoPlan(2025, { win: { from: 2020, to: 2024 }, reach: reachOf(held, [spanOf('gvi')]), near: true }).go, false);
+  assert.deepEqual(gotoPlan(2022, { win: { from: 2020, to: 2024 }, reach: [held], near: true }), { go: true, t: null, by: [] });
+  // The note names exactly what was widened: the view's years widened to the layer's year.
+  assert.match(file('omni/app.js'), /\(layer \? `, this view's years widened to \$\{yt\(y\)\}` :/);
 });
 
 // Classical Athens as the Master Index holds it (lake/data/e/130.json, read 18 November 2026): founded -0508, no end.
@@ -714,6 +795,10 @@ test('page: the review\'s findings on the Omni-Map itself (S1, S3, S4, S5, S6, S
     await ready(page, 1494);
     const legend = await page.textContent('#legend');
     for (const w of ['In focus: the places of this view', 'outlined, not filled', 'composite polity']) assert.ok(legend.includes(w), `the legend: ${w}`);
+    // The folded legend's one line credits the battles as battles.json holds them (the last reader of 4 December 2026:
+    // it said "battles: Wikidata" though one start is English Wikipedia's, CC BY-SA 4.0).
+    const wpStarts = read('omni/data/layers/battles.json').rows.filter(r => r.src?.date?.id === 'wikipedia').length;
+    assert.ok((await page.textContent('#legend-summary')).includes(`; battles: Wikidata (CC0)${wpStarts ? `, ${wpStarts === 1 ? 'one start' : `${wpStarts} starts`} from English Wikipedia (CC BY-SA 4.0)` : ''}`), 'the folded legend credits the battles as battles.json holds them');
     assert.match(legend, /Natural Earth 5\.1\.1, public domain/, 'R11c');
     // The date of VM's read of Wikidata, as sources.json gives it (S5b's widened battles read it again on 20 November 2026).
     const wdRead = new Date(read('integration/sources.json').sources.find(s => s.id === 'wikidata').version).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
@@ -1126,6 +1211,130 @@ test('page: the slider covers every year VM holds: its two ends, 1 BC to AD 1, a
     const { scroll, inner } = await phone.evaluate(() => ({ scroll: document.documentElement.scrollWidth, inner: innerWidth }));
     assert.ok(scroll <= inner + 1, `no sideways scroll (${scroll} on ${inner})`);
     await phone.close();
+  } finally { await browser.close(); }
+});
+
+// The outside opinion of 29 November 2026 (ruling, rows 2 and 4): "Go to year" takes any year of the view's own, past the
+// borders' last year too; outside the view it widens the slider and says so; and Save stays near the top of the panel
+// however many battles the years hold (the battles list scrolls within 340 px, as the outlines' list does).
+test('page: "Go to year" takes a year of the view past the borders, widens out loud, never narrows; Save is not under the battles', PAGE, async () => {
+  const held = heldNow();
+  const browser = await launch({ args: ['--mute-audio'] });
+  try {
+    const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+    const errors = watch(page);
+    const note = () => page.textContent('#play-note');
+    await page.goto(`${BASE}/omni/index.html#vr=1&t=2020..2030&at=2020&show=frame&step=y&base=plain&fill=borders`, { waitUntil: 'domcontentloaded' });
+    await ready(page, 2020);
+    assert.ok(held.to < 2026, `the borders end before 2026 (${held.to})`);
+    await page.fill('#goto-year', '2026');
+    await page.press('#goto-year', 'Enter');
+    await ready(page, 2026);
+    let st = await page.evaluate(() => window.omniState);
+    assert.deepEqual(st.window, [2020, 2030], 'a year of the view: the slider is not re-ranged');
+    assert.doesNotMatch(await note(), /VM holds borders for/, 'not refused');
+    // Outside the view's years and inside the borders': widened to take both in, never narrowed, and said.
+    await page.fill('#goto-year', '1494');
+    await page.press('#goto-year', 'Enter');
+    await ready(page, 1494);
+    st = await page.evaluate(() => window.omniState);
+    assert.deepEqual(st.window, [held.from, 2030], 'widened to the borders, and 2030 kept');
+    await page.waitForFunction(() => /outside this view's years, 2020–2030, so the slider now shows/.test(document.querySelector('#play-note').textContent), null, { timeout: 30000 });
+    // No layer is on: the note names the borders and the view's own years (2030), never "the layers switched on" (a
+    // reader of 4 December 2026).
+    assert.match(await note(), /so the slider now shows 3400 BC–AD 2030, this view's years and the years of the borders VM holds\.$/);
+    assert.doesNotMatch(await note(), /layers switched on/);
+    assert.equal(await page.getAttribute('#play-note', 'aria-live'), 'polite');
+    // Beyond them: refused, and the map stays.
+    await page.fill('#goto-year', 'AD 3000');
+    await page.press('#goto-year', 'Enter');
+    await page.waitForFunction(() => /VM holds borders for .* only, so the map stays on/.test(document.querySelector('#play-note').textContent));
+    st = await page.evaluate(() => window.omniState);
+    assert.deepEqual([st.frame, st.window], [1494, [held.from, 2030]]);
+    // With the Volatility score on (it holds 2026 alone), a refusal names that layer's own year, never the borders' and
+    // its years first to last; and 2025, between the borders' last year and 2026, is held by neither and is refused.
+    await page.focus('#ly-gvi');
+    await page.keyboard.press('Space');
+    await page.waitForFunction(() => (window.omniState?.lv?.on || []).includes('gvi'), null, { timeout: 30000 });
+    await page.fill('#goto-year', 'AD 3000');
+    await page.press('#goto-year', 'Enter');
+    await page.waitForFunction(() => /Volatility score/.test(document.querySelector('#play-note').textContent), null, { timeout: 30000 });
+    assert.match(await note(), /^VM holds borders for .* only, and Volatility score \(by country, by day\) holds 2026, so the map stays on AD 1494\.$/);
+    await page.focus('#ly-gvi');
+    await page.keyboard.press('Space');
+    await page.waitForFunction(() => !(window.omniState?.lv?.on || []).includes('gvi'), null, { timeout: 30000 });
+    // On a view of every year of the borders with the Volatility score on: 2025 (past the borders' last year, before
+    // the score's one year) is held by neither and is refused; 2026 widens the slider to it, and the note names it.
+    await page.goto(`${BASE}/omni/index.html#vr=1&at=2000&show=frame&step=y&base=plain&fill=gvi`, { waitUntil: 'domcontentloaded' });
+    await page.reload({ waitUntil: 'domcontentloaded' });
+    await ready(page, 2000);
+    st = await page.evaluate(() => window.omniState);
+    assert.deepEqual(st.window, [held.from, held.to]);
+    await page.fill('#goto-year', '2025');
+    await page.press('#goto-year', 'Enter');
+    await page.waitForFunction(() => /so the map stays on/.test(document.querySelector('#play-note').textContent), null, { timeout: 30000 });
+    assert.match(await note(), /^VM holds borders for .* only, and Volatility score \(by country, by day\) holds 2026, so the map stays on AD 2000\.$/);
+    st = await page.evaluate(() => window.omniState);
+    assert.deepEqual([st.frame, st.window], [2000, [held.from, held.to]], '2025 is held by neither the borders nor the layer');
+    await page.fill('#goto-year', '2026');
+    await page.press('#goto-year', 'Enter');
+    await ready(page, 2026);
+    st = await page.evaluate(() => window.omniState);
+    assert.deepEqual(st.window, [held.from, 2026]);
+    await page.waitForFunction(() => /slider now shows/.test(document.querySelector('#play-note').textContent), null, { timeout: 30000 });
+    assert.match(await note(), /so the slider now shows 3400 BC–AD 2026, this view's years and the year Volatility score \(by country, by day\) holds\.$/);
+    // "Every year VM holds" is not offered once the window holds them all, past them or not.
+    assert.equal(await page.isHidden('#whole-span'), true);
+
+    // Row 4: with every battle of 1258–2025 listed, the list scrolls within 340 px and "This view" follows it closely.
+    await page.goto(`${BASE}/omni/index.html#vr=1&t=1258..2025&at=1900&show=frame&step=y&base=plain&fill=borders&l=battles`, { waitUntil: 'domcontentloaded' });
+    await page.reload({ waitUntil: 'domcontentloaded' });
+    await ready(page, 1900);
+    await page.waitForFunction(() => document.querySelectorAll('#battles-list li').length > 100, null, { timeout: 30000 });
+    const box = await page.evaluate(() => {
+      const r = s => document.querySelector(s).getBoundingClientRect();
+      const list = document.querySelector('#battles-list');
+      const order = [...document.querySelectorAll('#legend, #layers, #focus, #battles, #shows, #this-view')].map(e => e.id);
+      return { h: list.clientHeight, sh: list.scrollHeight, after: r('#save').top - r('#battles-list').bottom, order };
+    });
+    assert.ok(box.h <= 340 && box.sh > box.h, `the list scrolls within 340 px (${box.h} of ${box.sh})`);
+    assert.ok(box.after < 400, `Save is ${box.after} px below the battles list`);
+    assert.deepEqual(box.order, ['legend', 'layers', 'focus', 'battles', 'shows', 'this-view'], 'the panels keep their order');
+    // The list is still reached by keyboard: its items' links are in the tab order.
+    assert.ok(await page.locator('#battles-list a, #battles-list button').count() > 0);
+    assert.deepEqual(errors, []);
+  } finally { await browser.close(); }
+});
+
+// The last reader of 4 December 2026: "Go to year" widened the slider before its borders file had loaded, and a move made
+// while it loaded (Next) took the frame, so the slider stayed widened and nothing said so. The file is held until Next
+// has taken the frame (no race of the test's own): the widening is said once the frame is drawn.
+test('page: a widening is said even when a later move takes the frame while the year\'s borders load', PAGE, async () => {
+  const held = heldNow();
+  const browser = await launch({ args: ['--mute-audio'] });
+  try {
+    const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+    const errors = watch(page);
+    await page.goto(`${BASE}/omni/index.html#vr=1&t=1446..1514&at=1494&show=frame&step=y&base=plain&fill=borders`, { waitUntil: 'domcontentloaded' });
+    await ready(page, 1494);
+    const slow = /\/omni\/data\/borders\/1200-1299\.topo\.json$/;
+    let release;
+    const gate = new Promise(r => { release = r; });
+    await page.route(slow, async route => { await gate; await route.continue(); });
+    await page.fill('#goto-year', '1200');
+    await page.press('#goto-year', 'Enter');
+    await page.waitForFunction(() => /^Loading the borders for AD 1200…$/.test(document.querySelector('#play-note').textContent), null, { timeout: 10000 });
+    // Next, while 1200's file is still held: the frame is now 1201's (the same file).
+    await page.evaluate(() => document.querySelector('#next').click());
+    await page.waitForFunction(() => /^Loading the borders for AD 1201…$/.test(document.querySelector('#play-note').textContent), null, { timeout: 10000 });
+    release();
+    await ready(page, 1201);
+    const st = await page.evaluate(() => window.omniState);
+    assert.deepEqual(st.window, [held.from, held.to], 'the slider was widened');
+    await page.waitForFunction(() => /slider now shows/.test(document.querySelector('#play-note').textContent), null, { timeout: 10000 });
+    assert.equal(await page.textContent('#play-note'), `AD 1200 is outside this view's years, 1446–1514, so the slider now shows ${formatSpan(held.from, held.to)}, the years of the borders VM holds.`);
+    await page.unroute(slow);
+    assert.deepEqual(errors, []);
   } finally { await browser.close(); }
 });
 

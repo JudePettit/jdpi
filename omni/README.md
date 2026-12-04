@@ -5,7 +5,8 @@ from a tagged name (PRP-SCHOLAR-USP-DESIGN.md, stage S1). This file describes it
 comes from, under what terms, how it was changed and how to rebuild it. The page itself is `omni/index.html`.
 
 VM holds Cliopatria's borders for **every year it covers, 3400 BC to AD 2024** (1400–1600 only until 18 November
-2026), and **2 battles**, both of 1400–1600. The page says so wherever a view reaches past what VM holds.
+2026), and **1,980 battles** with a date and a point, 1258 to 2025 (`data/layers/battles.json`; the 2 of 1400–1600
+only until stage S5b). The page says so wherever a view reaches past what VM holds.
 
 ## The files
 
@@ -15,7 +16,7 @@ VM holds Cliopatria's borders for **every year it covers, 3400 BC to AD 2024** (
 | `data/borders/index.json` | The files, their years, rows, sizes and sha256, and the archive they were built from | `scripts/build-borders.mjs` |
 | `data/borders/qids.json` | The crosswalk from Wikidata Q-ids to Cliopatria's names by year, and the ids rejected, with why | `scripts/build-borders.mjs` |
 | `data/base/ne_110m_land.geojson` | Natural Earth 5.1.1's land at 1:110 million, unchanged: the plain base (see `data/base/README.md`) | `scripts/build-base.mjs` |
-| `data/layers/battles.json` | The battles the Master Index and War Focus hold with a date and a point (1,967, 1258–2025), each value with its source | `scripts/build-battles.mjs` |
+| `data/layers/battles.json` | The battles the Master Index and War Focus hold with a date and a point (1,980, 1258–2025), each value with its source | `scripts/build-battles.mjs` |
 | `data/layers/wars/registry.json` | The one war registry (S5b): each war of the lake and of UCDP/PRIO ACD 26.1 once, with its ids in each, its years and its War Focus id where there is one; a UCDP conflict's years outside every War Focus war that holds it are the conflict's own war (`ucdp-<id>`), whose from and to are the years ACD records it as active (25 or more battle-related deaths); an event UCDP files under the conflict belongs to its own war in any year, so an event can fall outside those years (conflict 364 in 1989); no COW record | `scripts/build-wars.mjs` |
 | `data/layers/conflict-territory/conflicts.json` | Layer 2: UCDP/PRIO ACD 26.1 and UCDP BRD 26.1 by country and year, 1946–2025 (intensity, battle deaths from 1989, the sides fighting abroad), each joined to a country by its name and ISO 3166 code, never by a GW code alone | `scripts/build-conflict-territory.mjs` (places from `scripts/ucdp-places.mjs`) |
 | `data/layers/political-change/terms.json`, `elections/elections.json`, `coups/coups.json` | Layer 3: heads of state and government from Wikidata (P39), elections and referendums from the Master Index, coups from Wikidata (Q45382), each value with its source | `scripts/build-political.mjs` |
@@ -73,9 +74,19 @@ manner, including modifying the content and design, electronic dissemination, an
 (https://www.naturalearthdata.com/about/terms-of-use/ and LICENSE.md at the tag). No credit is required; VM gives the one
 it offers: "Made with Natural Earth."
 
-**Wikidata**, read 17 November 2026 for the battles' dates, points and references. "All structured data (i.e. the main,
+**Wikidata**, read 26 November 2026 for the battles' dates, points and references. "All structured data (i.e. the main,
 Property, Lexeme, and EntitySchema namespaces) is released into the public domain under Creative Commons Zero."
-(https://www.wikidata.org/wiki/Wikidata:Licensing). Credit: "Wikidata (CC0)", with each value's item and property.
+(https://www.wikidata.org/wiki/Wikidata:Licensing). Credit: "Wikidata (CC0)", with each value's item and property, for
+every battle's date and point except one start (English Wikipedia's, below).
+
+**English Wikipedia**, for one start: the Battle of Iwo Jima's (Q180182), 19 February 1945, which War Focus takes from the
+battle's English Wikipedia article, where Wikidata's start (8 February 1945) has no reference and the article gives
+another. Wikipedia's text is under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); VM takes the date as
+a fact and names the article in the battle's row. Credit: English Wikipedia (CC BY-SA 4.0), with the battle named, in
+the battles' legend and the page's footer; the folded legend's one line gives the licence and counts such starts from
+battles.json itself, without naming them. In "Download data" and Save the battle's row gives its source as `wikipedia`
+(every other battle's is `wikidata`), so the bundle's metadata.json and README.txt carry CC BY-SA 4.0 and this credit
+whenever such a battle is among the rows.
 
 **topojson-server** 3.0.1 (Mike Bostock), used by the borders builder only, never served: a script-only
 devDependency. Its LICENSE (ISC): "Permission to use, copy, modify, and/or distribute this software for any purpose with
@@ -144,14 +155,24 @@ and whose founding or dissolution in the lake meets the row's years, is matched 
 France, reaches its rows. RELATION rows carry one of their parts' ids and are not crosswalked. An entity with no
 crosswalk row is "VM cannot outline this" (the Republic of Genoa is outlined; Genoa the city, Q1449, is not).
 
-**Battles.** The Master Index's conflicts dated in 1400–1600 that Wikidata types a battle: the Battle of Fornovo
-(Q764793) and the Battle of Agnadello (Q1754732). Each date is shown as Wikidata records it, at its precision and in its
-calendar, never converted: Fornovo's 6 July 1495 is recorded in the Gregorian calendar, Agnadello's 14 May 1509 in the
-Julian. Each value says what supports it (lake/scripts/refs.mjs, design 5.1): a reference naming a work (P248), a
-reference URL or a database record; "Wikipedia-sourced, unverified" for a value only imported from a Wikipedia (P143,
-P4656); "no reference" otherwise. Both battles' points, and Fornovo's date, were imported from Wikipedias; Agnadello's
-date has no reference. The Master Index stores every entry's point itself from its full build of 3 December 2026
-(lake/scripts/build.mjs, `pt` and `ptp`); until then the battles file reads these two items from Wikidata directly.
+**Battles.** The 1,980 battles VM holds with a date and a point, 1258 to 2025 (`data/layers/battles.json`, built 26
+November 2026; until stage S5b, the two of 1400–1600 below): every conflict of the Master Index that Wikidata types a
+battle (P31 Q178561), and every located battle of War Focus, each read from Wikidata itself by
+`scripts/build-battles.mjs`, so each value keeps what supports it. A battle with no date or no point in Wikidata is left
+out. Each date is its point in time (P585), or its start and end (P580, P582), shown as Wikidata records it, at its
+precision and in its calendar, never converted: the Battle of Fornovo's (Q764793) 6 July 1495 is recorded in the
+Gregorian calendar, the Battle of Agnadello's (Q1754732) 14 May 1509 in the Julian. Where Wikidata gives a battle
+several points in time and no start or end, each is a date of its own, not a span (the page lists each, and the
+bundle's rows.csv gives them as an EDTF set of all its members, "{1945-08-06,1945-08-09}", with `dates` in
+features.geojson); a battle whose start War Focus
+takes from its English Wikipedia article (the Battle of Iwo Jima; CC BY-SA 4.0) starts on that date, with Wikidata's named. Each value
+says what supports it (lake/scripts/refs.mjs, design 5.1): a reference naming a work (P248), a reference URL or a
+database record; "Wikipedia-sourced, unverified" for a value only imported from a Wikipedia (P143, P4656); "no
+reference" otherwise. Both those battles' points, and Fornovo's date, were imported from Wikipedias; Agnadello's date
+has no reference. How many battles are tied to a war, and to a war War Focus covers, is in the layer's method in
+`data/layers.json`, which the builder writes from the file itself. The Master Index stores each entry's point itself
+(lake/scripts/build.mjs, `pt` and `ptp`), first written by its full build of 18 November 2026: the page places there a
+place it cannot outline.
 
 ## How a click sets the view
 
@@ -200,9 +221,16 @@ its years (`t=`) opens on those, so an address from before 18 November 2026 open
 for every year (or decade, or century, as the step says) of its window, however many thousands of years that is, with
 its two ends and round years labelled; years before AD 1 are written "508 BC" and the years after them "AD 1", and
 1 BC is followed by AD 1 (there is no year 0). An exact year is reached by the keys on the slider (arrows, Page Up and
-Down, Home, End) or by "Go to year", which reads "1494", "500 BC", "500 BCE", "AD 33", "33 CE" or "-500"; a year
-outside the window but inside what VM holds widens the slider to every year VM holds, and "Every year VM holds" does
-the same for the view shown. Play steps through the window by the step and at the pace chosen (a step is a number of
+Down, Home, End) or by "Go to year", which reads "1494", "500 BC", "500 BCE", "AD 33", "33 CE" or "-500". Any year of
+the window is taken, whatever the borders hold (a window to 2026, the Volatility score's year, goes to 2026, and the
+borders say they end at 2024). A year outside the window but inside the years of the borders VM holds, or of a layer
+switched on, widens the slider to take in the years of whichever holds it, never narrowing it, and the note under the
+slider says so and names them ("… is outside this view's years, 2020–2030, so the slider now shows 3400 BC–AD 2030,
+this view's years and the years of the borders VM holds"). A year that neither the borders nor any layer switched on
+holds is refused, and the map stays where it was: 2025, with the borders ending in 2024 and the Volatility score (2026
+alone) on, is refused, and the note names each layer's own years ("…, and Volatility score (by country, by day) holds
+2026, so the map stays on …"). "Every year VM holds" widens the view shown to every year VM holds, and never narrows a
+window that runs past them. Play steps through the window by the step and at the pace chosen (a step is a number of
 years: 1, 5, 10, 25, 50, 100, 250, 500 or 1,000, whichever the window holds; it starts on the smallest that crosses
 the window in about 120 steps), asks for the borders files of the next three steps ahead, draws a year only once its
 file has loaded, and keeps the four most recently used files. Its steps count whole years with no year 0, so a hundred
@@ -220,7 +248,15 @@ The panel "Layers" lists every layer in `data/layers.json`, each with a switch (
 or a click), what it is doing at the frame, and its legend, source, licence and method; a layer VM leaves out for want
 of free data stays in the list as a line saying why. A layer's data loads only when it is switched on, and for a layer
 split by years (the grid) only the file of the frame's epoch. A layer whose years miss the frame says so, as
-"Population density (by country) holds 1961 to 2024; the map is at 1494", and draws nothing.
+"Population density (by country) holds 1961 to 2024; the map is at 1494", and draws nothing. A layer switched on that
+has nothing at the frame offers a button under its line, "Go to 1961, its nearest year" (its first year for a frame
+before it, its last for a frame after it: `nearestYear` in `lib/layers.js`); pressed, the map goes to that year, the
+slider is widened only as far as that year where the window stops short, never narrower than the window and never out
+to a whole span (`gotoPlan` with `near` in `lib/time.js`: a 1446–1514 view sent to 1961 shows 1446–1961, a 2020–2024
+view sent to the Volatility score's 2026 shows 2020–2026), the note under the slider says so ("… so the slider now shows
+1446–1961, this view's years widened to 1961"), and the focus returns to the layer's switch. A year typed in "Go to
+year" keeps its own rule: the slider takes in the spans that hold the year. A widening is said even when another move
+(Next, Play) takes the frame while the year's borders file loads.
 
 The clutter rule (`omni/lib/layers.js`, pure): one fill, one base and at most three point or line layers. A second
 fill or base replaces the first; a fourth point or line layer switches off the oldest, with a note, unless "Show
@@ -251,6 +287,14 @@ is close to the sea's colour. A country with no value for the year is drawn in t
 are outlined under a fill, and an economy with a value but no free shape (the Channel Islands and Gibraltar, for the
 World Bank) is named under the key, never dropped silently. Each line of the list gives the years the layer holds and
 the year the map actually draws. A layer left out has a line starting "VM’s own text", with links to what VM read.
+
+Folded, the legend is one line: the borders' source and, with a fill on, the fill, the year of its data and its status,
+as the open key gives them ("fill: Population density (grid), data of 2030, status: projection"; "…, data of 2020, the
+last before 2024, status: modelled"; "…, nothing drawn at 1974"). The status is said in words: one fill keeps one
+colour scale whatever kind of evidence a year rests on, so a modelled and a projected year of the same density look
+alike and the line tells them apart. The battles list scrolls within 340 px, as the list of outlines does, so "This
+view" (Save, Cite, Download data) stays near the top of the side panel however many battles the years hold; the
+panels keep their order.
 
 `design/prp-map-d3.js` draws the same dated borders as SVG with d3, from the same core (`design/prp-map.js`, which
 stays pure); a page that uses it loads d3 itself at an exact version with its SRI hash. `omni/d3.html#at=1494` is its
@@ -291,7 +335,21 @@ VM’s own text. Four more layers, each loaded only when it is switched on:
   (`originators`) and what VM read of their terms; where an originator’s terms were not read (the UN Population
   Division’s page holds none in its text), its method says “originator’s terms not read”. The builder finds a barred
   originator in a series’ sources by its full name in any case or by its abbreviation as a word (IEA, IHME, ITU, SIPRI),
-  and stops if one comes back unlisted.
+  and stops if one comes back unlisted. Under the key of a by-country series of years (each of these, and the other
+  series drawn on today's countries by year), "A country’s values, in words" gives a country's values as text, never
+  as a chart: its value at the year shown, its first and last years with a value and their values, and the change
+  between those two ("Ireland, 2010: 10.46% of land area. First value: 1990, 6.701% of land area; last: 2024, 11.97% of
+  land area; change from 1990 to 2024: +5.274 percentage points."), and in how many of the series' years it has a
+  value. A year with no value is said to have none ("Armenia, 1990: no value"), never a zero, and nothing is filled in
+  between years. The country is chosen from a list of every economy the series gives a value for (the route without
+  WebGL, or by keyboard), or by a click on it on the map; the text is a live region (`countryReadout` in
+  `lib/layers.js`). A place the series does not name (Taiwan, Kosovo) is given the map's own name, and is said to have
+  no value in any of the series' years. With the legend folded (on a phone, or in the reader's frame), a click on a
+  country opens the legend first, so its values are seen and said; the list keeps its keyboard focus from frame to
+  frame. At a frame outside the series' years nothing is drawn, but its one file is still read, so the list and the
+  readout stay ("…, 1989: no value (the series holds 1990 to 2024)"). Values under 1,000 are given to four
+  significant figures and written out in full (0.0000003124, never 3.124e-7); from 1,000, whole and with a thousands
+  separator. The Volatility score has none: its file holds the days of one year.
 - **UCDP’s events** (points, 1989–2026, `l=ucdp-events`, `l=ucdp-events:t=1|2|3`, `l=ucdp-events:w=<war id>`): UCDP
   GED 26.1 summed into 0.5° cells by month, one file a year (`data/layers/ucdp-events/<year>.json`); only the frame’s
   year is fetched. An event UCDP knows only to its province or country is drawn hollow at its country; one known only to
@@ -335,8 +393,11 @@ The map draws at most three point or line layers; a fourth switches off the olde
 can send `prp:focus` with ISO3 codes (`{ countries: ['FRA'] }`) and the map fits them; a Q-id (`{ qids: ['Q1449'] }`)
 is fitted to its border of the frame's year, else to its point in the Master Index, read from its shard if the view
 has not read it; `{ reset: true }` fits the view’s own box, and a focus whose reads finish after a newer focus or a
-reset changes nothing. If the battles' file cannot load, whether switched on or named in the address, their switch goes
-back off and the list says why. Only the latest address is drawn: an older one whose reads finish late stops there. A
+reset changes nothing. A newer address stands over a focus still reading, and over the focus before it; a focus that
+fits the map while a newer address still reads is not undone by that address's fit (the view's box is kept for "Fit to
+the view"). If the battles' file cannot load, whether switched on or named in the address, their switch goes back off
+and the list says why, in the view where the switch was moved or the address named them, never in a newer one. Only
+the latest address is drawn: an older one whose reads finish late stops there. A
 layer’s loading errors are those of the latest frame; a file of the wrong shape is read again when the layer is next
 switched on. A `fill=` or `base=` the recipe cannot read is named under “In focus”, never dropped in silence. Across VM, a tagged name (a Wikipedia link, or an element with `data-qid`) opens VM’s card
 (`design/jdpi-entities.js`, offers from `design/vm-click.js`): the person’s life on the Omni-Map, their encyclopedia
@@ -346,15 +407,26 @@ Power Patterns (layer 16) is not built: the module does not exist yet.
 
 ## Rebuilding
 
-Two builders run on a schedule. `.github/workflows/progress-refresh.yml` runs `scripts/build-breakthroughs.mjs` on the
-2nd of each month, straight after it rebuilds the Invention Timeline’s events, and commits the layer, its entry in the
-catalogue and the `vm-invention` entry of `integration/sources.json` with those events.
-`.github/workflows/standins-refresh.yml` runs `scripts/build-standins.mjs` on the 6th (the stand-in series, above). Both
-test what they built before they commit it. No other file here has a schedule: each is rebuilt by hand, with the
-commands below. So a layer made from a store that is refreshed more often (the Volatility score, from
-`volatility/data/kept`, and the calendars’ events, from `calendar/data`, both daily; the conflict events’ candidate
-year, from `battlefield/data/realtime.json`, weekly) holds that store as it stood when the layer was last built, and
-its entry in `data/layers.json` gives, as `built`, when its content last changed. Every builder writes nothing until
+Five builders run on a schedule, each in the timed refresh that writes what it reads, and each commits its layer and
+the layer’s entry in the catalogue with that store. `.github/workflows/progress-refresh.yml` runs
+`scripts/build-breakthroughs.mjs` on the 2nd of each month, straight after it rebuilds the Invention Timeline’s events,
+and commits the `vm-invention` entry of `integration/sources.json` with them.
+`.github/workflows/standins-refresh.yml` runs `scripts/build-standins.mjs` on the 6th (the stand-in series, above).
+Since 4 December 2026 three layers are rebuilt by the refresh of their store: the Volatility score (`gvi`) by
+`volatility-refresh.yml` each night after the ingest, the calendars’ events (`calendar-events`) by
+`calendar-refresh.yml` each morning after the calendars, and the Realtime year of UCDP’s events (`ucdp-events`) by
+`battlefield-refresh.yml` each Monday with `build-ucdp-events.mjs --realtime-only`, which needs no GED zip and leaves
+every recorded year as it is (GED’s recorded years are rebuilt only by hand from UCDP’s zip, `--file`). Before that
+day nothing rebuilt those three after their stores, and the Volatility layer had stopped at 20 November 2026 while its
+store held 3 December. All five test what they built before they commit it; their jobs wait for one another in one
+queue (`omni-layers-catalogue`) and check the branch out by name, because each rewrites the catalogue’s `generated`
+line. A change made by hand to one of those three stores (`volatility/data/kept`, `calendar/data`,
+`battlefield/data/realtime.json`), or to what their builders read beside it (`scripts/ucdp-places.mjs`,
+`scripts/country-names.mjs`, `integration/scripts/heads.mjs`, `data/base`), is committed with its layer rebuilt by
+the same builder: `tests/omni-refresh-layers.test.mjs` fails on a computer, on a push and in the layer’s own refresh
+when a layer lags its store, and only warns in the other timed runs. No other file here has a schedule: each is rebuilt
+by hand, with the commands below, and its entry in `data/layers.json` gives, as `built`, when its content last
+changed. Every builder writes nothing until
 its steps have worked, and states its order of steps at its top.
 
 ```

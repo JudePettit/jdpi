@@ -242,11 +242,20 @@ test('page: population before 1975 (HYDE 3.2.1) at 1494 fetches one epoch, says 
   s = await settled(page, ['density-grid']);
   assert.equal(s.lv.years['density-grid'], 1975);
   assert.equal(await page.textContent('#ly-density-grid-what'), 'Holds 1975 to 2030. On: the map shows GHSL GHS-POP’s 1975, the last of its years before 1978.');
+  // Row 5 of the ruling of 29 November 2026: the folded legend's one line names the fill's data year and its status.
+  assert.match(await page.textContent('#legend-summary'), /; fill: Population density \(grid\), data of 1975, the last before 1978, status: modelled\.$/);
   await page.goto(`${BASE}/omni/index.html#vr=1&t=1970..1980&at=1972&show=frame&step=y&base=plain&fill=density-hyde`, { waitUntil: 'domcontentloaded' });
   await page.reload({ waitUntil: 'domcontentloaded' });
   await ready(page, 1972);
   s = await settled(page, ['density-hyde']);
   assert.equal(s.lv.years['density-hyde'], 1970);
+  assert.match(await page.textContent('#legend-summary'), /; fill: Population density before 1975 \(HYDE\), data of 1970, the last before 1972, status: modelled\.$/);
+  // A projected epoch is named as one, on the same colour scale as a modelled one.
+  await page.goto(`${BASE}/omni/index.html#vr=1&t=2020..2030&at=2030&show=frame&step=y&base=plain&fill=density-grid`, { waitUntil: 'domcontentloaded' });
+  await page.reload({ waitUntil: 'domcontentloaded' });
+  await ready(page, 2030);
+  s = await settled(page, ['density-grid']);
+  assert.match(await page.textContent('#legend-summary'), /; fill: Population density \(grid\), data of 2030, status: projection\.$/);
   assert.deepEqual(errors, []);
 });
 

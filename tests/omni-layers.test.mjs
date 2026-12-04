@@ -275,6 +275,35 @@ test('years: a layer whose years miss the frame says so; the grid shows the epoc
   assert.equal(M.statusAt(grid, 2020), 'modelled'); assert.equal(M.statusAt(grid, 2025), 'projection'); assert.equal(M.statusAt(grid, 2030), 'projection');
 });
 
+// The outside opinion of 29 November 2026 (ruling, row 3): a layer switched on that holds nothing at the frame offers its
+// own nearest year: its first for a frame before it, its last for a frame after it (to time.until, as heldText counts).
+test('years: a layer that misses the frame names its own nearest year; none where it holds the frame', () => {
+  const wb = CAT.byId.get('density-country'), grid = CAT.byId.get('density-grid'), hyde = CAT.byId.get('density-hyde');
+  assert.equal(L.nearestYear(wb, 1494), 1961); assert.equal(L.nearestYear(wb, 2030), 2024);
+  assert.equal(L.nearestYear(wb, 1961), null); assert.equal(L.nearestYear(wb, 2024), null); assert.equal(L.nearestYear(wb, 1990), null);
+  assert.equal(L.nearestYear(grid, 1974), 1975); assert.equal(L.nearestYear(grid, 2031), 2030);
+  assert.equal(L.nearestYear(hyde, 1974), null, 'its 1970 stands to 1974 (time.until)');
+  assert.equal(L.nearestYear(hyde, 1990), 1970); assert.equal(L.nearestYear(hyde, -4001), -4000);
+  // Each answer is a year the layer holds: heldText has nothing to say there.
+  for (const [e, y] of [[wb, 1494], [wb, 2030], [grid, 1974], [hyde, 1990]]) assert.equal(M.heldText(e, L.nearestYear(e, y)), null, `${e.id} at ${y}`);
+  assert.equal(L.nearestYear(null, 1990), null); assert.equal(L.nearestYear(wb, 'x'), null); assert.equal(L.nearestYear({ time: {} }, 1990), null);
+});
+
+// Row 5: the folded legend's line names the fill's data year and its status, the open legend's words; the status is said,
+// never given a colour scale of its own (one scale stays one density, modelled or projected).
+test('legend: the folded line names the fill, the year of its data and its status, or that nothing is drawn', () => {
+  const grid = CAT.byId.get('density-grid');
+  const at = y => { const d = M.layerYear(grid, y); return L.fillWords({ title: grid.title, year: y, dataYear: d, status: d == null ? '' : M.statusAt(grid, d) }); };
+  assert.equal(at(2030), 'fill: Population density (grid), data of 2030, status: projection');
+  assert.equal(at(2024), 'fill: Population density (grid), data of 2020, the last before 2024, status: modelled');
+  assert.equal(at(1974), 'fill: Population density (grid), nothing drawn at 1974');
+  assert.equal(L.fillWords({ title: 'X', year: -500, dataYear: -1000, status: 'modelled' }), 'fill: X, data of 1000 BC, the last before 500 BC, status: modelled');
+  assert.equal(L.fillWords({ title: 'X', year: 2000, dataYear: 2000 }), 'fill: X, data of 2000');
+  assert.equal(L.fillWords({}), '');
+  const app = raw('omni/app.js').toString('utf8');
+  assert.match(app, /const fillLine = fw \? `; \$\{fillWords\(\{ \.\.\.fw, year \}\)\}` : '';/);
+});
+
 test('legend: names measure, precision, status, source and licence for each new layer', () => {
   const lg = (id, year) => { const g = M.legend(CAT.byId.get(id), { sources: SOURCES, year }); return [g.title, ...g.lines, g.credit].join(' | '); };
   const grid = lg('density-grid', 2003);

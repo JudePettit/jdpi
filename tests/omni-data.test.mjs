@@ -230,6 +230,60 @@ test('battles: Fornovo and Agnadello at their recorded dates, calendars and poin
   assert.equal(battles.from, Math.min(...battles.rows.map(r => r.sortYear))); assert.equal(battles.to, Math.max(...battles.rows.map(r => r.sortYear)));
 });
 
+// The outside opinion of 29 November 2026 (ruling, row 1): omni/README.md said "2 battles" and "1,967", the page footer
+// "a date in 1400–1600", against battles.json's rows. Every count of battles the README and the footer give, their
+// years and the day Wikidata was read for them are held here to the file itself, so the next rebuild that changes them
+// fails this test until the words follow (no generator: the README is written by hand).
+test('battles: the README and the page footer give the count, the years and the read day battles.json holds', () => {
+  const n = battles.rows.length, count = n.toLocaleString('en-GB');
+  const from = Math.min(...battles.rows.map(r => r.sortYear)), to = Math.max(...battles.rows.map(r => r.sortYear));
+  const readme = raw('omni/README.md').toString('utf8').replace(/\s+/g, ' ');
+  const footer = /<p><b>Battles\.<\/b>([\s\S]*?)<\/p>/.exec(raw('omni/index.html').toString('utf8'))?.[1] || '';
+  assert.ok(footer, 'the footer has its Battles paragraph');
+  // Every "<number> battles" in either, but the README's own history of stage S1 ("the 2 of 1400–1600 only until
+  // stage S5b", "the two of 1400–1600 below"), names the file's count.
+  const stated = s => [...s.matchAll(/\b(\d[\d,]*) battles\b/g)].map(m => m[1]);
+  assert.deepEqual([...new Set(stated(readme))], [count], `the README's counts of battles: ${stated(readme).join(', ')}`);
+  assert.deepEqual(stated(footer), [count], 'the footer\'s count');
+  // The files table, the opening paragraph, the method and the footer: the count with its years.
+  assert.ok(readme.includes(`(${count}, ${from}–${to})`), 'the files table');
+  assert.ok(readme.includes(`**${count} battles** with a date and a point, ${from} to ${to}`), 'the opening paragraph');
+  assert.ok(readme.includes(`**Battles.** The ${count} battles VM holds with a date and a point, ${from} to ${to}`), 'the method');
+  assert.ok(footer.includes(`${count} battles VM holds with a date and a point, ${from} to ${to}`), 'the footer');
+  assert.doesNotMatch(footer, /1400–1600/, 'the footer no longer limits the battles to 1400–1600');
+  // A reader of 4 December 2026: the footer gave every date as Wikidata's (CC0), though a start War Focus takes from
+  // English Wikipedia is CC BY-SA 4.0, and said "every battle of the Master Index", wider than "with a date and a point".
+  assert.doesNotMatch(footer, /every battle of the Master Index/);
+  const wp = battles.rows.filter(r => r.src?.date?.id === 'wikipedia');
+  if (wp.length) {
+    assert.ok(footer.includes(`except ${wp.length === 1 ? 'one start' : `${wp.length} starts`} War Focus takes from English Wikipedia (CC BY-SA 4.0`), 'the footer says which dates are not Wikidata\'s, and their licence');
+    for (const r of wp) assert.ok(footer.includes(r.label), `the footer names ${r.label}`);
+  } else assert.doesNotMatch(footer, /English Wikipedia/, 'no start is taken from English Wikipedia');
+  // The last reader of 4 December 2026: the README's licence section credited the battles to Wikidata (CC0) alone. Its
+  // English Wikipedia paragraph is held to the same rows: their count, each battle, its Q-id and its licence.
+  const starts = wp.length === 1 ? 'one start' : `${wp.length} starts`;
+  if (wp.length) {
+    assert.ok(readme.includes(`Credit: "Wikidata (CC0)", with each value's item and property, for every battle's date and point except ${starts} (English Wikipedia's, below).`), 'the Wikidata credit says which dates are not Wikidata\'s');
+    assert.ok(readme.includes(`**English Wikipedia**, for ${starts}:`), 'the README credits English Wikipedia for the starts battles.json takes from it');
+    const para = /\*\*English Wikipedia\*\*, for ([\s\S]*?)\*\*/.exec(readme)?.[1] || '';
+    assert.match(para, /CC BY-SA 4\.0/);
+    for (const r of wp) assert.ok(para.includes(r.label.replace(/^Battle of /, '')) && para.includes(r.q), `the README names ${r.label} (${r.q})`);
+  } else assert.doesNotMatch(readme, /\*\*English Wikipedia\*\*, for/, 'no start is taken from English Wikipedia');
+  // The folded legend's line counts them from the file the page reads, never a typed "battles: Wikidata".
+  const app = raw('omni/app.js').toString('utf8');
+  assert.doesNotMatch(app, /'; battles: Wikidata'/);
+  assert.match(app, /filter\(r => r\.src\?\.date\?\.id === 'wikipedia'\)\.length/);
+  // The day Wikidata was read for them: the file's own stamp, in words.
+  const [y, m, d] = battles.built.slice(0, 10).split('-').map(Number);
+  const day = `${d} ${['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'][m - 1]} ${y}`;
+  assert.ok(readme.includes(`**Wikidata**, read ${day} for the battles'`), `Wikidata's read day for the battles: ${day}`);
+  assert.ok(readme.includes(`(\`data/layers/battles.json\`, built ${day}`), `the method's built day: ${day}`);
+  // The lake's points: first written by its full build of 18 November 2026 (lake/scripts/build.mjs says so), not by a
+  // build after the README was written.
+  assert.ok(readme.includes('first written by its full build of 18 November 2026'));
+  assert.doesNotMatch(readme, /3 December 2026/);
+});
+
 // The 42 sources of the licence inventory (VM-DATA-LICENCES-18NOV.md, 18 November 2026), each named in sources.json by
 // its `inventory` field (MP-11, built 20 November 2026). A source may have more than one entry (UCDP's four datasets).
 const INVENTORY = [
@@ -555,4 +609,29 @@ test('periods: the index lists exactly the periods files there are, so the reade
   const files = readdirSync(join(ROOT, 'bibliotheca/data/periods')).filter(f => f.endsWith('.json') && f !== 'index.json').map(f => f.slice(0, -5)).sort();
   assert.deepEqual([...idx.books].sort(), files);
   assert.match(raw('bibliotheca/neo/app.js').toString('utf8'), /periods\/index\.json/, 'the reader reads the index first');
+});
+
+// The final review of 4 December 2026: "Download data" gave every battle's row the source "wikidata", so a start taken
+// from English Wikipedia (the Battle of Iwo Jima's) went out under Wikidata's CC0 with no credit, though the page's
+// footer and legend name the licence. The row's source is its date's, and the download's licences follow the rows.
+test('download: a battle\'s row names the source of its date, so a start from English Wikipedia carries CC BY-SA 4.0 and its credit', async () => {
+  const { dataFiles } = await import('../design/vm-bundle.js');
+  const { datesEdtf } = await import('../omni/lib/layers.js');
+  const { valueDateToEdtf, precisionWord } = await import('../design/vm-dates.js');
+  assert.ok(raw('omni/app.js').toString('utf8').includes("source_id: r.src?.date?.id || 'wikidata', source_loc: r.src?.date?.loc"), 'the page builds the row so');
+  const rows = json('omni/data/layers/battles.json').rows, sources = json('integration/sources.json').sources;
+  const fromWikipedia = rows.filter(r => r.src?.date?.id === 'wikipedia');
+  assert.ok(fromWikipedia.some(r => r.q === 'Q180182'), 'the Battle of Iwo Jima\'s start is the article\'s');
+  for (const r of rows) assert.ok(sources.some(s => s.id === (r.src?.date?.id || 'wikidata') && s.terms !== 'cite-only'), `${r.q}: its date's source is one VM may pass on`);
+  const row = r => ({ Entity: r.label, Code: r.q, ...datesEdtf(r, valueDateToEdtf, precisionWord), value: '', low: '', high: '', measure: '', status: '', by: '',
+    origin: 'source', source_id: r.src?.date?.id || 'wikidata', source_loc: r.src?.date?.loc || `${r.q}#P585`, layer: 'battles', feature_id: r.q });
+  const view = list => dataFiles({ subject: 'test', window: [1945, 1945], rows: list.map(row), sources, datasets: [], made: '2026-12-04T00:00:00Z', recipe: 'vr=1' });
+  const iwo = rows.find(r => r.q === 'Q180182'), other = rows.find(r => r.src?.date?.id === 'wikidata');
+  const [csv, meta, readme] = view([iwo, other]);
+  assert.match(csv.text, /Q180182,[^\n]*,wikipedia,Q180182#P580,/);
+  assert.deepEqual(JSON.parse(meta.text).licences.map(l => [l.source, l.licence]).sort(), [['wikidata', 'CC0 1.0'], ['wikipedia', 'CC BY-SA 4.0']]);
+  assert.match(JSON.parse(meta.text).licences.find(l => l.source === 'wikipedia').credit, /Wikipedia \(CC BY-SA 4\.0\), with the article named/);
+  assert.match(readme.text, /CC BY-SA 4\.0/);
+  // A view with no such start carries Wikidata's licence alone.
+  assert.deepEqual(JSON.parse(view([other])[1].text).licences.map(l => l.source), ['wikidata']);
 });

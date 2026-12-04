@@ -277,3 +277,184 @@ test('3rd X8: a catalogue that cannot be read stops the political build before i
     } finally { rmSync(s.dir, { recursive: true, force: true }); }
   }
 });
+
+/* ================================================================ C7: the small faults (4 December 2026) */
+// From Codex's last read of 85e50cf (20 November 2026) and the session's own notes. Each test below fails on the code
+// before the mend; the page's own are in omni-review2-page.test.mjs.
+
+/* ---------------------------------------------------------------- C7 (a): a row's second date */
+test('C7 (a): a row gives every date it holds, each at its own precision: two days of their own, a start and its end, a term’s end', async () => {
+  assert.equal(typeof L.datesWords, 'function', 'omni/lib/layers.js gives a row’s every date');
+  assert.equal(typeof L.termWords, 'function', 'omni/lib/layers.js gives a term’s start and end');
+  const { formatValueDate } = await import('../design/vm-dates.js');
+  const fmt = d => formatValueDate(d, { source: 'Wikidata' });
+  // The shapes omni/scripts/build-battles.mjs writes: `dates` (Wikidata's points in time, each a day of its own, `date`
+  // the first), and a `date` with its `to`.
+  const two = { date: { from: '1994-02-05', p: 11, cal: 'gregorian' }, dates: [{ from: '1994-02-05', p: 11, cal: 'gregorian' }, { from: '1995-08-28', p: 11, cal: 'gregorian' }] };
+  assert.equal(L.datesWords(two, fmt), '5 February 1994 and 28 August 1995');
+  const three = { date: { from: '1944', p: 9 }, dates: [{ from: '1944', p: 9 }, { from: '1944-06', p: 10 }, { from: '1944-06-16', p: 11 }] };
+  assert.equal(L.datesWords(three, fmt), '1944, June 1944 and 16 June 1944', 'each at the precision its data holds');
+  assert.equal(L.datesWords({ date: { from: '1755-05', p: 10, to: '1755-07' } }, fmt), 'May 1755 to July 1755', 'a start and its end, each to the month');
+  assert.equal(L.datesWords({ date: { from: '1812-07-25', p: 11 } }, fmt), '25 July 1812');
+  assert.equal(L.datesWords({}, fmt), '');
+  // Every committed battle with dates of its own: each date is said.
+  for (const r of read('omni/data/layers/battles.json').rows.filter(r => Array.isArray(r.dates) && r.dates.length > 1)) {
+    const w = L.datesWords(r, fmt);
+    for (const d of r.dates) assert.ok(w.includes(fmt(d)), `${r.q}: ${fmt(d)} is in “${w}”`);
+  }
+  // A term of office: its end where Wikidata gives one, each at its own precision.
+  assert.equal(L.termWords({ start: { from: '2021-01-20', p: 11 }, end: { from: '2025-01-20', p: 11 } }, fmt), 'from 20 January 2021 to 20 January 2025');
+  assert.equal(L.termWords({ start: { from: '1913-04-11', p: 11 }, end: { from: '1939-07', p: 10 } }, fmt), 'from 11 April 1913 to July 1939');
+  assert.equal(L.termWords({ start: { from: '1966', p: 9 } }, fmt), 'from 1966');
+});
+
+// A reader of 4 December 2026: the page lists each of a battle's own dates since C7 (a), but the bundle's rows.csv and
+// features.geojson still gave one. Now rows.csv gives an EDTF set of all of them, and features.geojson its `dates`.
+test('C7 (a), the bundle: a battle\'s own dates are each in rows.csv (an EDTF set) and in features.geojson', async () => {
+  const { valueDateToEdtf, precisionWord } = await import('../design/vm-dates.js');
+  const b = read('omni/data/layers/battles.json');
+  const two = b.rows.find(r => r.q === 'Q488');
+  assert.ok(two && two.dates.length === 2, 'the atomic bombings of Hiroshima and Nagasaki hold two dates of their own');
+  assert.deepEqual(L.datesEdtf(two, valueDateToEdtf, precisionWord), { date: `{${two.dates.map(d => valueDateToEdtf(d)).join(',')}}`, precision: precisionWord(two.dates[0].p) });
+  assert.deepEqual(L.datesEdtf(two, valueDateToEdtf, precisionWord).date, '{1945-08-06,1945-08-09}');
+  // A start and an end: one EDTF interval, as before; one date: itself; none: empty.
+  assert.deepEqual(L.datesEdtf({ date: { from: '1755-05', to: '1755-07', p: 10 } }, valueDateToEdtf, precisionWord), { date: valueDateToEdtf({ from: '1755-05', to: '1755-07', p: 10 }), precision: precisionWord(10) });
+  assert.deepEqual(L.datesEdtf({ dates: [{ from: '1900', p: 9 }, { from: '1901-02', p: 10 }] }, valueDateToEdtf, precisionWord).precision, `${precisionWord(9)} and ${precisionWord(10)}`);
+  assert.deepEqual(L.datesEdtf({}, valueDateToEdtf, precisionWord), { date: '', precision: '' });
+  const app = raw('omni/app.js').toString('utf8');
+  assert.match(app, /\.\.\.datesEdtf\(r, valueDateToEdtf, precisionWord\)/, 'rows.csv');
+  assert.match(app, /\.\.\.\(Array\.isArray\(r\.dates\) && r\.dates\.length > 1 \? \{ dates: r\.dates \} : \{\}\)/, 'features.geojson');
+});
+
+/* ---------------------------------------------------------------- C7 (d): a late focus after a newer address */
+test('C7 (d): a focus still reading when a newer address fits the map changes nothing, and the map is not sent home', async () => {
+  const { listenFocus } = await import('../omni/lib/focus.js');
+  const r = focusRig();
+  const f = listenFocus({ getFile: null, data: 'http://x/omni/data/', map: () => r.map, home: () => 'HOME', qid: () => null, prepare: r.prepare });
+  assert.equal(typeof f.cancel, 'function', 'focus.js lets the page say a newer address has come');
+  const late = r.h().focus({ countries: [], qids: ['Q1449'], box: 'GENOA' });
+  f.cancel(); // omni/app.js's applyRecipe, for the newer address
+  r.gates[0](); await late;
+  assert.deepEqual(r.fits, [], 'the newer view’s own fit stands');
+  assert.equal(f.state().focused, null);
+  await r.h().focus({ countries: [], qids: [], box: 'ROME' });
+  assert.deepEqual(r.fits, ['ROME'], 'a focus asked after the newer address is answered');
+});
+
+// A reader of 4 December 2026: cancel() was said to work "as after a reset", but left an earlier focus's box as the map's;
+// and an address whose reads finished after a newer focus had fitted the map fitted it back. focus.js now counts the
+// focuses that fit (fits()), and omni/app.js's address keeps a newer focus's fit.
+test('C7 (d), both ways: a newer address clears the focus given as the map\'s; a focus that fits after the address came is not undone by it', async () => {
+  const { listenFocus } = await import('../omni/lib/focus.js');
+  const r = focusRig();
+  const f = listenFocus({ getFile: null, data: 'http://x/omni/data/', map: () => r.map, home: () => 'HOME', qid: () => null, prepare: r.prepare });
+  assert.equal(typeof f.fits, 'function');
+  assert.equal(f.fits(), 0);
+  await r.h().focus({ countries: [], qids: [], box: 'ROME' });
+  assert.equal(f.fits(), 1);
+  assert.equal(f.state().focused, 'ROME');
+  f.cancel(); // a newer address
+  assert.equal(f.state().focused, null, 'an earlier focus is no longer given as the map\'s');
+  assert.deepEqual(f.state().countries, []);
+  assert.deepEqual(r.fits, ['ROME'], 'and the map is not sent home');
+  // The page: the address notes the count when it comes, and its own fit leaves a newer focus's alone.
+  const app = raw('omni/app.js').toString('utf8');
+  assert.match(app, /S\.focus\?\.cancel\?\.\(\);\s+const fitsAtStart = S\.focus\?\.fits\?\.\(\) \?\? 0;/);
+  assert.match(app, /fit: true, focusSince: fitsAtStart,/);
+  assert.match(app, /const hold = focusSince != null && \(S\.focus\?\.fits\?\.\(\) \?\? 0\) !== focusSince && !!S\.focus\?\.state\?\.\(\)\.focused;\s+if \(fit \|\| !S\.boxSet\) \{ S\.box = box; S\.boxSet = true; if \(!hold\) S\.map\?\.fit\(/);
+});
+
+/* ---------------------------------------------------------------- C7 (f): forget() and the shared files */
+test('C7 (f): a shared file of the wrong shape (small-states.json) is forgotten too, so the next frame reads it again', async () => {
+  globalThis.window = { ...(globalThis.window || {}), PRPMap: { layerYear: (e, y) => y, heldText: () => null, esc: s => String(s), decode: () => ({ type: 'FeatureCollection', features: [] }) } };
+  const { layerView } = await import('../omni/lib/layer-view.js');
+  const fill = DOC.layers.find(l => l.on === 'countries' && !l.split && /^omni\/data\/layers\/wb\//.test(l.data));
+  assert.ok(fill, 'a by-country fill of the World Bank');
+  const asked = [], small = u => /small-states\.json$/.test(u);
+  const getFile = async url => {
+    asked.push(url);
+    const buf = small(url) && asked.filter(small).length === 1 ? Buffer.from('{}') : raw(new URL(url).pathname.slice(1));
+    return { json: JSON.parse(buf.toString('utf8')), buf };
+  };
+  const lv = layerView({ data: 'http://x/omni/data/', getFile, map: () => null, sources: () => [], onChange: () => {} });
+  lv.init(DOC);
+  lv.read({ vr: 1, l: [{ id: fill.id }] });
+  const bad = await lv.frame(2010);
+  assert.equal(bad.length, 1);
+  assert.match(bad[0], /VM’s file omni\/data\/base\/small-states\.json is not of the shape this page reads, so it is not drawn/, 'the file named is the one of the wrong shape');
+  const ok = await lv.frame(2010);
+  assert.deepEqual([...ok], [], 'the repaired file loads');
+  assert.equal(asked.filter(small).length, 2, 'small-states.json is fetched again, not taken from the cache');
+  assert.equal(asked.filter(u => /countries\.topo\.json$/.test(u)).length, 1, 'the countries file, of the right shape, stays loaded');
+  assert.equal(asked.filter(u => u.endsWith(fill.data.replace(/^omni\/data\//, ''))).length, 2, 'the layer’s own file is read again, as before');
+});
+
+/* ---------------------------------------------------------------- C7 (g): the catalogue checked before any write */
+test('C7 (g): a catalogue whose layers are not objects with ids, or whose files are not a list, stops the political build before it writes', () => {
+  for (const body of ['{"layers":[null]}', '{"layers":[{"id":"elections","files":{}}]}', '{"layers":[{"title":"no id"}]}', '{"layers":[],"absent":{}}']) {
+    const s = sandbox();
+    try {
+      writeFileSync(join(s.dir, 'omni/data/layers.json'), body);
+      const before = readFileSync(join(s.dir, 'omni/data/layers/retro-keys.json'));
+      const r = s.run(['--only', 'retro', '--retro', s.retro]);
+      assert.notEqual(r.status, 0, `${body}: the build stops`);
+      assert.match(r.stderr, /omni\/data\/layers\.json .*so nothing is written/, `${body}: and names the catalogue`);
+      assert.ok(readFileSync(join(s.dir, 'omni/data/layers/retro-keys.json')).equals(before), `${body}: retro-keys.json is not written`);
+      assert.equal(readFileSync(join(s.dir, 'omni/data/layers.json'), 'utf8'), body, `${body}: the catalogue is left as it was`);
+    } finally { rmSync(s.dir, { recursive: true, force: true }); }
+  }
+  assert.deepEqual(P.catalogueProblems(DOC), [], 'the committed catalogue passes');
+});
+
+/* ---------------------------------------------------------------- C7 (h): a first build and retro-keys.json */
+test('C7 (h): a first build, with no retro-keys.json on disk yet, lists the one it writes in each new entry', () => {
+  assert.equal(typeof P.retroDeps, 'function', 'build-political.mjs gives the entries retro-keys.json as this run writes it');
+  const dir = mkdtempSync(join(tmpdir(), 'vm-c7h-'));
+  try {
+    assert.deepEqual(P.retroDeps(null, dir), [], 'none on disk and none prepared: none listed');
+    const m = { bytes: 12, gzip: 30, sha256: 'a'.repeat(64) };
+    const deps = P.retroDeps({ m }, dir);
+    assert.deepEqual(deps, [{ file: 'omni/data/layers/retro-keys.json', role: 'addresses', ...m }], 'the prepared file, measured from the text it will write');
+    const file = { from: 2000, to: 2001, asOf: '2026-12-04', built: '2026-12-04T00:00:00Z', rows: [], doubtful: [], terms: [] };
+    for (const make of [P.electionsEntry, P.coupsEntry, P.changeEntry]) {
+      const e = make(file, { bytes: 1, gzip: 1, sha256: 'b'.repeat(64) }, deps);
+      assert.deepEqual(e.files.filter(f => f.file === 'omni/data/layers/retro-keys.json'), deps, `${e.id}: lists retro-keys.json as this run writes it`);
+    }
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+// A reader of 4 December 2026: the test above holds the helper and the entry builders, not main()'s order (a main()
+// that measured only the file on disk would pass it); and a first build's entries made without retro-keys.json never
+// gained it from a later run of --only retro, as syncRetro updated only the entries that already listed it.
+test('C7 (h), main and later: main() measures the file it prepares before it makes the entries; a later --only retro gives it to entries made without it', () => {
+  const src = readFileSync(join(ROOT, 'omni/scripts/build-political.mjs'), 'utf8');
+  const body = src.slice(src.indexOf('async function main()'));
+  const deps = body.indexOf('const retro = retroDeps(outs.find(o => o.path === RETRO));'), made = body.indexOf('const made = entries.map(e => e(retro));');
+  assert.ok(deps > 0 && made > deps, 'the entries are made with the retro-keys.json this run prepares, after it is prepared');
+  assert.ok(body.indexOf("if (doing('retro'))") < deps, 'and it is prepared before');
+  assert.doesNotMatch(body, /retroDeps\(\)/, 'main() never measures the file on disk alone');
+  // syncRetro on a catalogue whose retrospective layers list no retro-keys.json: each gains it, measured.
+  const m = { bytes: 7, gzip: 9, sha256: 'c'.repeat(64) };
+  const cat = { layers: [{ id: 'elections', module: 'retrospective', files: [{ file: 'omni/data/layers/elections/elections.json' }] }, { id: 'coups', module: 'retrospective' }, { id: 'battles', files: [] }] };
+  P.syncRetro(cat, m);
+  assert.deepEqual(cat.layers[0].files.at(-1), { file: 'omni/data/layers/retro-keys.json', role: 'addresses', ...m });
+  assert.deepEqual(cat.layers[1].files, [{ file: 'omni/data/layers/retro-keys.json', role: 'addresses', ...m }]);
+  assert.deepEqual(cat.layers[2].files, [], 'a layer that does not open the Retrospective is left alone');
+  P.syncRetro(cat, { ...m, bytes: 8 });
+  assert.equal(cat.layers[0].files.filter(f => f.file === 'omni/data/layers/retro-keys.json').length, 1, 'listed once, brought up to date');
+  assert.equal(cat.layers[0].files.at(-1).bytes, 8);
+  // The script itself, in a sandbox: a catalogue whose three entries were made without the file, then --only retro.
+  const s = sandbox();
+  try {
+    const path = join(s.dir, 'omni/data/layers.json'), doc = JSON.parse(readFileSync(path, 'utf8'));
+    for (const l of doc.layers) if (l.files) l.files = l.files.filter(f => f.file !== 'omni/data/layers/retro-keys.json');
+    writeFileSync(path, JSON.stringify(doc, null, 2) + '\n');
+    const r = s.run(['--only', 'retro', '--retro', s.retro]);
+    assert.equal(r.status, 0, r.stderr);
+    const now = readFileSync(join(s.dir, 'omni/data/layers/retro-keys.json'));
+    const cat2 = JSON.parse(readFileSync(path, 'utf8'));
+    const listed = cat2.layers.flatMap(l => (l.files || []).filter(f => f.file === 'omni/data/layers/retro-keys.json').map(f => [l.id, f]));
+    assert.deepEqual(listed.map(([id]) => id).sort(), ['coups', 'elections', 'political-change']);
+    for (const [id, f] of listed) assert.equal(f.sha256, sha(now), `${id}: sha256`);
+  } finally { rmSync(s.dir, { recursive: true, force: true }); }
+});

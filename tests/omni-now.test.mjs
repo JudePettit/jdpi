@@ -61,6 +61,108 @@ test('layer 6: one layer for each of National Analysis\'s series, each under CC 
   assert.deepEqual(breaksOf({ values: { A: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14] } }).length > 0, true);
 });
 
+// The outside opinion of 29 November 2026 (ruling, row 6): a country's values on a by-country fill, in words: its value at
+// the year shown, its first and last years with a value and theirs, and the change between them. A year without a value
+// is said to have none, never a zero, and nothing is filled in between years. No chart.
+test('layer 6: a country\'s values in words: the year shown, its first and last values and the change; a missing year has none', () => {
+  const e = byId('wb-ag-lnd-frst-zs'), s = read(e.data), unit = e.style.unit;
+  assert.equal(unit, '% of land area');
+  const v = (iso, y) => s.values[iso][s.years.indexOf(y)];
+  const w = x => `${L.readFmt(x)}% of land area`;
+  // Ireland holds a value in each of the series' years.
+  const [f, l] = [s.years[0], s.years.at(-1)];
+  const irl = L.countryReadout(s, 'IRL', 2010, { unit });
+  assert.equal(irl, `Ireland, 2010: ${w(v('IRL', 2010))}. First value: ${f}, ${w(v('IRL', f))}; last: ${l}, ${w(v('IRL', l))}; change from ${f} to ${l}: +${L.readFmt(v('IRL', l) - v('IRL', f))} percentage points. It has a value in ${s.years.length} of the series' ${s.years.length} years; a year without one is left empty.`);
+  // Armenia has none for the series' first years: said so, and its first value is its own first year with one.
+  const arm = s.values.ARM, first = s.years[arm.findIndex(x => typeof x === 'number')], miss = s.years[arm.findIndex(x => x == null)];
+  assert.ok(first > f && miss < first, 'Armenia starts after the series does');
+  const am = L.countryReadout(s, 'ARM', miss, { unit });
+  assert.match(am, new RegExp(`^Armenia, ${miss}: no value\\. First value: ${first}, `));
+  assert.ok(!/: 0\b|: 0%/.test(am), 'never a zero');
+  // The words, on a series made here: a zero is a value; a gap stays a gap; the years outside the series are named.
+  const t = { years: [2000, 2001, 2002, 2003], values: { AAA: [5, null, 0, 2], BBB: [null, 7, null, null], CCC: [null, null, null, null], DDD: [1500, null, null, 1234.5] }, names: { AAA: 'Aland', BBB: 'Bland', CCC: 'Cland' } };
+  assert.equal(L.countryReadout(t, 'AAA', 2001), 'Aland, 2001: no value. First value: 2000, 5; last: 2003, 2; change from 2000 to 2003: −3. It has a value in 3 of the series\' 4 years; a year without one is left empty.');
+  assert.match(L.countryReadout(t, 'AAA', 2002), /^Aland, 2002: 0\. /, 'a zero is the value it gives');
+  assert.match(L.countryReadout(t, 'AAA', 1999), /^Aland, 1999: no value \(the series holds 2000 to 2003\)\. /);
+  assert.equal(L.countryReadout(t, 'BBB', 2001, { unit: 'people' }), 'Bland, 2001: 7 people. Its one value: 2001, 7 people.');
+  assert.equal(L.countryReadout(t, 'CCC', 2001), 'Cland: the series gives no value for it in any of its years (2000 to 2003).');
+  assert.match(L.countryReadout(t, 'DDD', 2000, { unit: 'current US$' }), /^DDD, 2000: 1,500 current US\$\. .*change from 2000 to 2003: −265\.5 current US\$\./, 'no name: its ISO3; thousands rounded and separated');
+  assert.match(L.countryReadout(t, 'AAA', 2000, { unit: 'index, 0 to 100' }), /: 5 \(index, 0 to 100\)\. .*: −3 on its scale \(index, 0 to 100\)\./);
+  assert.equal(L.countryReadout(t, 'AAA', 2000).includes('NaN'), false);
+  assert.equal(L.countryReadout(t, null, 2000), ''); assert.equal(L.countryReadout({}, 'AAA', 2000), '');
+  assert.equal(L.readFmt(6.70111772390768), '6.701'); assert.equal(L.readFmt(12345.6), '12,346'); assert.equal(L.valueWords(2.5, 'annual %'), '2.5 annual %');
+  // The page offers it under the fill's key (a list of the economies with a value) and on a click of the country; never a chart.
+  const view = raw('omni/lib/layer-view.js').toString('utf8');
+  assert.match(view, /<select id="ly-readout-country"/); assert.match(view, /id="ly-readout" role="status" aria-live="polite"/);
+  assert.ok(!/<canvas|<svg[^>]*readout|chart/i.test(view.slice(view.indexOf('function readoutHtml'), view.indexOf('function stateLinks'))), 'no chart');
+});
+
+// The readers of 4 December 2026 on row 6: a very small value came out in scientific notation ("3.124e-7% of GDP",
+// Turkmenistan's first foreign direct investment), a value just under 1,000 lost its separator ("1000"), a place the
+// series does not name (Taiwan, clicked on the map) was given as its bare code, a frame outside the series' years had
+// no readout, the readout's list lost its focus at each new frame, and a click with the legend folded changed a
+// readout no one could see.
+test('layer 6, mended: values written out in full; a place the series does not name keeps the map\'s name; the readout outside the series\' years, in sight and in focus', () => {
+  assert.equal(L.readFmt(3.124e-7), '0.0000003124');
+  assert.equal(L.readFmt(-3.124e-7), '-0.0000003124');
+  assert.equal(L.readFmt(0.000123456), '0.0001235');
+  assert.equal(L.readFmt(999.95), '1,000');
+  assert.equal(L.readFmt(999.94), '999.9');
+  assert.equal(L.readFmt(0.5), '0.5'); assert.equal(L.readFmt(0), '0'); assert.equal(L.readFmt(100), '100');
+  assert.equal(L.readFmt(0.1 + 0.2), '0.3');
+  // Every readout of the series where it was found, at each of its years: no number in scientific notation.
+  const e = byId('wb-bx-klt-dinv-wd-gd-zs'), s = read(e.data);
+  for (const y of s.years) assert.doesNotMatch(L.countryReadout(s, 'TKM', y, { unit: e.style.unit }), /\de[-+]?\d/, `Turkmenistan, ${y}`);
+  assert.match(L.countryReadout(s, 'TKM', s.years.at(-1), { unit: e.style.unit }), /First value: \d{4}, 0\.0000003124% of GDP/);
+  // A place the series does not name: the map's own name, never the bare code; the series' own name stands where it has one.
+  const forest = read(byId('wb-ag-lnd-frst-zs').data);
+  assert.ok(!('TWN' in forest.names), 'the forest series does not name Taiwan');
+  assert.equal(L.countryReadout(forest, 'TWN', 2010, { name: 'Taiwan' }), `Taiwan: the series gives no value for it in any of its years (${forest.years[0]} to ${forest.years.at(-1)}).`);
+  assert.match(L.countryReadout(forest, 'IRL', 2010, { name: 'Éire' }), /^Ireland, 2010: /);
+  // A frame outside the series' years: no value there, the years the series holds named, and its first and last values.
+  assert.match(L.countryReadout(forest, 'IRL', forest.years[0] - 1, { unit: '% of land area' }), new RegExp(`^Ireland, ${forest.years[0] - 1}: no value \\(the series holds ${forest.years[0]} to ${forest.years.at(-1)}\\)\\. First value: `));
+  // The page: the fill's features carry the map's name to the readout; the series is still read outside its years (and
+  // nothing is drawn there); the folded legend is opened before the readout's text is set; the focus is read before the
+  // legend is drawn again.
+  const view = raw('omni/lib/layer-view.js').toString('utf8'), app = raw('omni/app.js').toString('utf8');
+  assert.match(view, /const k = L\.placeKey\(f\.properties\); if \(k\) api\.readout\(k, f\.properties\.n \|\| '', \{ reveal: true \}\)/);
+  assert.match(view, /iso3: f\.properties\.iso3 \|\| '', id: f\.properties\.id \|\| '', n: f\.properties\.n \|\| ''/);
+  assert.match(view, /if \(y == null\) \{\s+const out = \{ id, held: false, at: year,[\s\S]{0,600}if \(e\.on === 'countries' && !e\.split && e\.geometry !== 'grid' && e\.data\) \{\s+const s = await load\(rel\(e\.data\)\)\.catch\(\(\) => null\);/);
+  assert.match(view, /if \(!d\.held && d === drawn\.fill && readable\(\)\) key = readoutHtml\(d\);/);
+  assert.match(view, /if \(readIso\) \{ if \(out\.closest\('\[hidden\]'\)\) onReveal\?\.\(\); [^\n]*\}\s+out\.textContent = text;/, 'shown first, then said');
+  assert.match(app, /onReveal: \(\) => \{ if \(\$\('#legend-fold'\)\.getAttribute\('aria-expanded'\) !== 'true'\) \$\('#legend-fold'\)\.click\(\); \}/);
+  assert.match(app, /const was = document\.activeElement\?\.id;\s+\$\('#legend-body'\)\.innerHTML = items\.join\(''\);/, 'the focus is read before the legend is replaced');
+});
+
+// The last reader of 4 December 2026 on row 6: N. Cyprus and Somaliland, the two shapes of the countries with no ISO3,
+// gave nothing at all when clicked under a fill; a click at 390 px opened the readout below the fold, out of sight; and
+// the readout's disclosure opened again at every frame, so a reader could not keep it closed.
+test('layer 6, the last reader: a shape with no ISO3 is read by its map name; a map click brings the readout into view; a closed readout stays closed', () => {
+  const topo = read('omni/data/base/countries.topo.json');
+  const none = Object.values(topo.objects).flatMap(o => o.geometries).map(g => g.properties).filter(p => !p.iso3);
+  assert.deepEqual(none.map(p => [p.id, p.n]).sort(), [['ne-CYN', 'N. Cyprus'], ['ne-SOL', 'Somaliland']], 'the shapes with no ISO3');
+  const forest = read(byId('wb-ag-lnd-frst-zs').data), span = `${forest.years[0]} to ${forest.years.at(-1)}`;
+  for (const p of none) {
+    const k = L.placeKey(p);
+    assert.equal(k, p.id, `${p.n}: read by the map's own id`);
+    // The same words as for a coded place the series leaves out (Taiwan).
+    assert.equal(L.countryReadout(forest, k, 2010, { name: p.n, unit: '% of land area' }), `${p.n}: the series gives no value for it in any of its years (${span}).`);
+  }
+  assert.equal(L.placeKey({ iso3: 'FRA', id: 'ne-FRA' }), 'FRA', 'a coded place is read by its ISO3');
+  assert.equal(L.placeKey({ iso3: '', id: '' }), null);
+  const view = raw('omni/lib/layer-view.js').toString('utf8');
+  // The published state gives no code for a shape with none.
+  assert.match(view, /readout: \{ iso3: \/\^\[A-Z\]\{3\}\$\/\.test\(readIso \|\| ''\) \? readIso : null, place: readIso,/);
+  // A map click brings the readout into view: the least scroll it takes, not smooth under reduced motion; no focus moved.
+  const fn = view.slice(view.indexOf('    readout(iso3, name'), view.indexOf('    fillNow()'));
+  assert.match(fn, /if \(readIso && reveal\) requestAnimationFrame\(\(\) => out\.isConnected && out\.scrollIntoView\?\.\(\{ block: 'nearest', behavior: window\.matchMedia\?\.\('\(prefers-reduced-motion: reduce\)'\)\.matches \? 'auto' : 'smooth' \}\)\);/);
+  assert.doesNotMatch(fn, /\.focus\(/, 'the keyboard focus is not moved');
+  // The disclosure is drawn as the reader last left it; a country chosen opens it.
+  assert.match(view, /if \(live\) readOpen = live\.open;\s+return `<details class="om-method om-readout" data-readout="\$\{esc\(d\.id\)\}"\$\{readOpen \? ' open' : ''\}>/);
+  assert.doesNotMatch(view, /readIso \|\| readOpen \? ' open'/);
+  assert.match(fn, /if \(readIso\) readOpen = true;/);
+});
+
 test('layer 6: SIPRI\'s military expenditure is left out, its terms read and quoted; the World Bank\'s two API sources are in sources.json', () => {
   const a = DOC.absent.find(x => x.wb === 'MS.MIL.XPND.GD.ZS');
   assert.ok(a && M.readAbsent(a).ok);
@@ -123,7 +225,9 @@ test('layer 8: UCDP GED 26.1 in 0.5° month cells, 1989 to 2025, and 2026 candid
   assert.ok(rows.length > 2000, 'clusters on the map'); assert.ok(L.clusters(rows.length));
   assert.ok(listed > 0, 'events known only to the country are counted, not drawn');
   const ukr = reg.wars.find(w => /ukraine/i.test(w.id) && w.from <= 2024 && (w.to ?? 9999) >= 2024);
-  if (ukr) assert.ok(L.inPeriod(rows, 2024, 2024, { field: 'w', value: ukr.id }).length > 10, `the war filter l=ucdp-events:w=${ukr.id}`);
+  // Asserted, never guarded by "if": a registry without the war would pass in silence ((j)'s pattern, a reader of 4 December 2026).
+  assert.ok(ukr, 'the war registry holds a Ukraine war of 2024');
+  assert.ok(L.inPeriod(rows, 2024, 2024, { field: 'w', value: ukr.id }).length > 10, `the war filter l=ucdp-events:w=${ukr.id}`);
   assert.ok(L.inPeriod(rows, 2024, 2024, { field: 't', value: '3' }).every(r => r.t === '3'), 'the type filter');
 });
 

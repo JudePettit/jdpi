@@ -340,3 +340,226 @@ test('page live check: an l= the recipe cannot read is named, escaped, not dropp
   }
   assert.deepEqual(errors, []);
 });
+
+/* ================================================================ C7: the small faults (4 December 2026) */
+// From Codex's last read of 85e50cf (20 November 2026) and the session's own notes. Each test below fails on the page
+// before the mend; the Node-level ones are in omni-review2-data.test.mjs.
+const reText = s => String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const getJson = async p => { const r = await fetch(`${BASE}/${p}`); assert.ok(r.ok, `${p}: HTTP ${r.status}`); return r.json(); };
+
+test('page C7 (a): the battles list gives each of a battle’s own dates; a new head’s line gives the term’s end', PAGE, async t => {
+  const { formatValueDate } = await import('../design/vm-dates.js');
+  const fmt = d => formatValueDate(d, { source: 'Wikidata' });
+  const page = await open(t);
+  const errors = watch(page);
+  // A battle Wikidata gives two points in time or more, each a date of its own (omni/scripts/build-battles.mjs, `dates`),
+  // picked from the file the site serves: the one of the year with the fewest battles, so the list (300 at most) holds it.
+  const battles = (await getJson('omni/data/layers/battles.json')).rows;
+  const per = y => battles.filter(r => r.sortYear === y).length;
+  const two = battles.filter(r => Array.isArray(r.dates) && r.dates.length > 1 && Array.isArray(r.pt)).sort((a, b) => per(a.sortYear) - per(b.sortYear))[0];
+  // Asserted, never guarded by "if" ((j)'s pattern, a reader of 4 December 2026): the file holds such battles today.
+  assert.ok(two, 'battles.json holds a battle with dates of its own and a point');
+  {
+    const y = two.sortYear;
+    await openFresh(page, `${BASE}/omni/index.html#${HEAD}&t=${y}..${y + 1}&at=${y}&fill=borders&l=battles`);
+    await ready(page, y);
+    const li = `#battles-list li[data-q="${two.q}"] .om-b-date`;
+    await page.waitForSelector(li, { timeout: 30000 });
+    const said = await page.textContent(li);
+    for (const d of two.dates) assert.ok(said.includes(fmt(d)), `${two.q} (${two.label}): ${fmt(d)} is in “${said}”`);
+    assert.match(said, / and /, 'each a date of its own, not a span');
+  }
+  // A head of state or government whose term Wikidata gives an end: the United States, at a year one began.
+  const terms = await getJson('omni/data/layers/political-change/terms.json');
+  const year = Object.keys(terms.years).map(Number).filter(y => y >= 1990 && (terms.years[y].t?.Q30 || []).some(i => terms.terms[i]?.end?.from)).sort((a, b) => a - b)[0];
+  assert.ok(year, 'terms.json holds a change of the United States’ head with an end, from 1990');
+  {
+    await openFresh(page, `${BASE}/omni/index.html#${HEAD}&t=${year}..${year + 1}&at=${year}&fill=political-change`);
+    await ready(page, year);
+    await page.waitForFunction(() => window.omniState.lv?.drawn?.includes('political-change'), null, { timeout: 60000 });
+    const said = await page.textContent('#legend-body .om-lg[data-layer="political-change"] li[data-q="Q30"]');
+    for (const i of terms.years[year].t.Q30.filter(i => terms.terms[i]?.end?.from)) {
+      const x = terms.terms[i];
+      assert.ok(said.includes(`from ${fmt(x.start)} to ${fmt(x.end)}`), `${x.n}: from ${fmt(x.start)} to ${fmt(x.end)} is in “${said}”`);
+    }
+  }
+  assert.deepEqual(errors, []);
+});
+
+test('page C7 (b): a slider move made while the recipe still reads its battles stands; the recipe does not take the map back', PAGE, async t => {
+  const page = await open(t);
+  const errors = watch(page);
+  const late = await hold(page, '**/omni/data/layers/battles.json');
+  await page.goto(`${BASE}/omni/index.html#${HEAD}&t=1490..1500&at=1495&fill=borders&l=battles`, { waitUntil: 'domcontentloaded' });
+  await late.asked; // the recipe waits for the battles; its slider is already there
+  await page.click('#next');
+  await page.waitForFunction(() => window.omniState?.ready && window.omniState.frame === 1496, null, { timeout: 60000 });
+  const done = page.waitForResponse(r => /\/omni\/data\/layers\/battles\.json$/.test(r.url()), { timeout: 30000 });
+  late.release();
+  await done;
+  await page.waitForFunction(() => window.omniState?.battles?.held?.length > 0, null, { timeout: 30000 }); // the recipe has drawn
+  await page.waitForTimeout(1500);
+  const s = await fresh(page);
+  assert.equal(s.frame, 1496, 'the reader’s move stands');
+  assert.match(s.recipe, /at=1496/);
+  assert.equal(await page.textContent('#time-year'), '1496');
+  assert.deepEqual(errors, []);
+});
+
+test('page C7 (c): a newer recipe for the same subject, while its record still loads, is drawn with the subject’s name', PAGE, async t => {
+  const subject = await lakeSubject();
+  if (subject.why) { t.skip(subject.why); return; }
+  if (subject.label === subject.q) { t.skip(`${subject.q} has no name in the Master Index: nothing to show`); return; }
+  const page = await open(t);
+  const errors = watch(page);
+  const late = await hold(page, `**/lake/data/e/${subject.shard}.json`);
+  await page.goto(`${BASE}/omni/index.html#${HEAD}&t=1980..2010&at=1990&fill=borders&q=${subject.q}`, { waitUntil: 'domcontentloaded' });
+  await late.asked;
+  await page.evaluate(h => { location.hash = h; }, `${HEAD}&t=1980..2010&at=2000&fill=borders&q=${subject.q}`);
+  await page.waitForTimeout(800); // the newer recipe reaches its subject
+  const done = page.waitForResponse(r => new RegExp(`/lake/data/e/${subject.shard}\\.json$`).test(r.url()), { timeout: 30000 });
+  late.release();
+  await done;
+  await ready(page, 2000);
+  await page.waitForTimeout(1500);
+  assert.match(await page.textContent('#view-subject'), new RegExp(`^${reText(subject.label)}`), 'the heading names the subject');
+  assert.match(await page.textContent('#focus-body'), new RegExp(`Clicked: ${reText(subject.label)} \\(${subject.q}\\)`));
+  assert.deepEqual(errors, []);
+});
+
+test('page C7 (d): a focus whose record arrives after a newer address leaves the newer view’s fit alone', PAGE, async t => {
+  const subject = await lakeSubject();
+  if (subject.why) { t.skip(subject.why); return; }
+  const page = await open(t);
+  const errors = watch(page);
+  await page.goto(`${BASE}/omni/index.html#${HEAD}&t=1980..2000&at=1990&fill=borders`, { waitUntil: 'domcontentloaded' });
+  await ready(page, 1990);
+  await page.waitForFunction(() => typeof window.omniFocus === 'function', null, { timeout: 30000 });
+  const late = await hold(page, `**/lake/data/e/${subject.shard}.json`);
+  await page.evaluate(q => window.dispatchEvent(new CustomEvent('prp:focus', { detail: { qids: [q] } })), subject.q);
+  await late.asked; // the focus waits for its Q-id's record
+  await page.evaluate(h => { location.hash = h; }, `${HEAD}&t=1600..1620&at=1609&fill=borders`);
+  await ready(page, 1609);
+  const box = await page.evaluate(() => window.omniState.box);
+  const done = page.waitForResponse(r => new RegExp(`/lake/data/e/${subject.shard}\\.json$`).test(r.url()), { timeout: 30000 });
+  late.release();
+  await done;
+  await page.waitForTimeout(1500);
+  assert.equal(await page.evaluate(() => window.omniFocus().focused), null, 'the late focus fits nothing');
+  assert.deepEqual((await fresh(page)).box, box, 'the newer view’s box stands');
+  assert.deepEqual(errors, []);
+});
+
+// The reverse order, from a reader of 4 December 2026: an address whose reads wait (its battles), then a focus that fits
+// at once (Kino sets the address and sends a focus straight after it). The old code then fitted the map to the
+// address's box when its reads were done, while omniFocus().focused still named the focus.
+test('page C7 (d), reversed: a focus that fits while a newer address still reads is not undone by the address\'s fit', PAGE, async t => {
+  const page = await open(t);
+  const errors = watch(page);
+  await page.goto(`${BASE}/omni/index.html#${HEAD}&t=1490..1500&at=1495&fill=borders`, { waitUntil: 'domcontentloaded' });
+  await ready(page, 1495);
+  await page.waitForFunction(() => typeof window.omniFocus === 'function' && window.maplibregl?.Map, null, { timeout: 30000 });
+  // Every fit of the map, as MapLibre is asked for it.
+  // (A view with no box of its own is fitted by jumpTo, the whole world.)
+  await page.evaluate(() => {
+    window.__fits = [];
+    for (const k of ['fitBounds', 'jumpTo']) { const f = window.maplibregl.Map.prototype[k]; window.maplibregl.Map.prototype[k] = function (b, o) { window.__fits.push(`${k} ${JSON.stringify(b)}`); return f.call(this, b, o); }; }
+  });
+  const late = await hold(page, '**/omni/data/layers/battles.json');
+  await page.evaluate(h => { location.hash = h; }, `${HEAD}&t=1490..1500&at=1496&fill=borders&l=battles`);
+  await late.asked; // the address waits for the battles
+  await page.evaluate(() => window.dispatchEvent(new CustomEvent('prp:focus', { detail: { countries: ['FRA'] } })));
+  await page.waitForFunction(() => window.omniFocus().focused, null, { timeout: 30000 });
+  const focused = await page.evaluate(() => window.omniFocus().focused);
+  const n = await page.evaluate(() => window.__fits.length);
+  assert.ok(n >= 1, 'the focus fitted the map');
+  const done = page.waitForResponse(r => /\/omni\/data\/layers\/battles\.json$/.test(r.url()), { timeout: 30000 });
+  late.release();
+  await done;
+  await ready(page, 1496);
+  await page.waitForFunction(() => /l=battles/.test(window.omniState?.recipe || ''), null, { timeout: 30000 });
+  await page.waitForTimeout(1500);
+  assert.deepEqual(await page.evaluate(m => window.__fits.slice(m), n), [], 'the address does not fit the map over the newer focus');
+  assert.deepEqual(await page.evaluate(() => window.omniFocus().focused), focused, 'the map and omniFocus().focused agree');
+  // "Fit to the view" then fits the view's box, and the focus is no longer given as the map's.
+  await page.click('#fit');
+  await page.waitForFunction(m => window.__fits.length > m, n, { timeout: 30000 });
+  assert.equal(await page.evaluate(() => window.omniFocus().focused), null);
+  assert.deepEqual(errors, []);
+});
+
+test('page C7 (e): an older recipe’s failed battles read leaves no note in the newer view', PAGE, async t => {
+  const page = await open(t);
+  const errors = watch(page, /\/omni\/data\/layers\/battles\.json/);
+  let release, seen;
+  const gate = new Promise(r => { release = r; }), asked = new Promise(r => { seen = r; });
+  await page.route('**/omni/data/layers/battles.json', async route => { seen(); await gate; await route.fulfill({ status: 404, contentType: 'text/plain', body: 'not here' }); });
+  await page.goto(`${BASE}/omni/index.html#${HEAD}&t=1490..1500&at=1495&fill=borders&l=battles`, { waitUntil: 'domcontentloaded' });
+  await asked;
+  await page.evaluate(h => { location.hash = h; }, `${HEAD}&t=1600..1620&at=1609&fill=borders`); // no battles
+  await ready(page, 1609);
+  release();
+  await page.waitForTimeout(2000);
+  await page.click('#next'); // the frame drawn again, with the notes the page holds now
+  await ready(page, 1610);
+  assert.doesNotMatch(await page.textContent('#focus-body'), /The battles could not load/);
+  assert.equal(await page.isChecked('#ly-battles'), false);
+  assert.deepEqual(errors, []);
+});
+
+// A reader of 4 December 2026: C7 (e) mended the recipe's path only. The switch's path: the reader ticks Battles in one
+// view, a newer address without battles comes while their file is read, and the read fails; the old code put the note
+// "could not load ... so their switch is off again" into the newer view's layer list and drew it again.
+test('page C7 (e), the switch: a battles read started by the switch in an older view leaves no note in the newer view', PAGE, async t => {
+  const page = await open(t);
+  const errors = watch(page, /\/omni\/data\/layers\/battles\.json/);
+  let release, seen;
+  const gate = new Promise(r => { release = r; }), asked = new Promise(r => { seen = r; });
+  await page.route('**/omni/data/layers/battles.json', async route => { seen(); await gate; await route.fulfill({ status: 404, contentType: 'text/plain', body: 'not here' }); });
+  await page.goto(`${BASE}/omni/index.html#${HEAD}&t=1490..1500&at=1495&fill=borders`, { waitUntil: 'domcontentloaded' });
+  await ready(page, 1495);
+  await page.click('#ly-battles'); // the switch reads the battles' file, which waits
+  await asked;
+  await page.evaluate(h => { location.hash = h; }, `${HEAD}&t=1600..1620&at=1609&fill=borders`); // no battles
+  await ready(page, 1609);
+  await page.waitForFunction(() => !(window.omniState?.lv?.on || []).includes('battles'), null, { timeout: 30000 });
+  release();
+  await page.waitForTimeout(2000);
+  assert.doesNotMatch(await page.textContent('#ly-note'), /could not load/, 'the newer view is not given the older view\'s note');
+  assert.equal(await page.isChecked('#ly-battles'), false);
+  const s = await fresh(page);
+  assert.equal(s.frame, 1609);
+  assert.doesNotMatch(s.recipe, /l=battles/);
+  assert.deepEqual(errors, []);
+});
+
+test('page C7 (i): a borders file that keeps failing is said once and goes when it loads; the catalogue’s notes stand under every recipe', PAGE, async t => {
+  const page = await open(t);
+  const errors = watch(page, /\/omni\/data\/borders\/1400-1499\.topo\.json/);
+  let fail = true;
+  await page.route('**/omni/data/borders/1400-1499.topo.json', route => (fail ? route.fulfill({ status: 503, contentType: 'text/plain', body: 'busy' }) : route.continue()));
+  // The catalogue as the page reads it, with one line VM's own check finds malformed (the coups' pinnable is not true or false).
+  await page.route('**/omni/data/layers.json', async route => {
+    const r = await route.fetch(), doc = await r.json();
+    doc.layers.find(l => l.id === 'coups').pinnable = 'yes';
+    await route.fulfill({ response: r, json: doc });
+  });
+  const CAT = 'The layer "coups" is not well formed: pinnable is not true or false';
+  const lines = () => page.$$eval('#focus-body .om-notes li', ls => ls.map(l => l.textContent));
+  await page.goto(`${BASE}/omni/index.html#${HEAD}&t=1490..1510&at=1495&fill=borders`, { waitUntil: 'domcontentloaded' });
+  await ready(page, 1495);
+  for (const y of [1496, 1497]) { await page.click('#next'); await ready(page, y); }
+  let notes = await lines();
+  assert.equal(notes.filter(n => /^The borders file could not load/.test(n)).length, 1, `said once, at three frames that failed: ${JSON.stringify(notes)}`);
+  assert.ok(notes.includes(CAT), `the catalogue’s note: ${JSON.stringify(notes)}`);
+  fail = false;
+  await page.click('#next');
+  await ready(page, 1498);
+  notes = await lines();
+  assert.ok(!notes.some(n => /could not load/.test(n)), `the file has loaded: ${JSON.stringify(notes)}`);
+  assert.ok(notes.includes(CAT), 'the catalogue’s note stands');
+  await page.evaluate(h => { location.hash = h; }, `${HEAD}&t=1600..1620&at=1609&fill=borders`);
+  await ready(page, 1609);
+  assert.ok((await lines()).includes(CAT), 'and under a newer recipe');
+  assert.deepEqual(errors, []);
+});

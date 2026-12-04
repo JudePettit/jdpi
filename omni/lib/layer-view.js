@@ -4,8 +4,13 @@
    omni/lib/layers.js (pure); omni/app.js asks this module at each frame. The borders and the battles stay omni/app.js's
    own (their lists and their map sources are older than S5a); here they are switches like any other.
 
-   const lv = layerView({ data, getFile, map: () => S.map, sources: () => S.sources, onChange })
+   const lv = layerView({ data, getFile, map: () => S.map, sources: () => S.sources, onChange, onGoto, onReadout, onReveal })
+     onGoto(year, { layer, title })  a layer's "Go to <year>, its nearest year" pressed (ruling of 29 November 2026, row 3)
+     onReadout(iso3, text)           a country's values in words given (row 6), so the page can publish its state
+     onReveal()                      the readout is out of sight (the legend folded) when a country is chosen: show it
    lv.init(layersDoc)        the catalogue (omni/data/layers.json)
+   lv.wireLegend(el), lv.readout(iso3, name)   a country's values in words under a by-country fill (row 6)
+   lv.fillNow()              the fill on: { id, title, dataYear, status }, for the folded legend's line (row 5)
    lv.read(R, { subject })   the recipe's layers → { unknown, notes }
    lv.recipe()               the keys to write back: { fill, base, l, all }
    await lv.frame(year)      loads and draws what the frame needs
@@ -39,8 +44,16 @@ export const warName = id => (!/^wf-/.test(id) ? id : WAR_ID.test(id) ? `${id.sl
 export const filterWords = (e, f) => (!f ? null : f.field === e.filter?.field ? `${e.filter.label.toLowerCase()} ${e.filter.values.find(v => v.id === f.value)?.name || f.value}`
   : f.field === 'w' ? (warName(f.value) ? `the war ${warName(f.value)}` : `the war “${f.value}” (an id that names no war, so none of it is drawn)`) : `${f.field} ${f.value}`);
 
-export function layerView({ data, getFile, map, sources, onChange, borders = () => null, battles = () => [] }) {
+export function layerView({ data, getFile, map, sources, onChange, borders = () => null, battles = () => [], onGoto = null, onReadout = null, onReveal = null }) {
   let cat = L.catalogue(null), set = L.emptySet(), subject = null, note = '';
+  // The outside opinion of 29 November 2026 (ruling, row 6): the country whose values the by-country fill's readout
+  // gives in words (ISO3), chosen in its list or by a click on the map; kept from fill to fill and frame to frame.
+  let readIso = null;
+  // readName: the map's name for a place the series does not name (Taiwan); readOpen: the readout's disclosure as the
+  // reader last left it, kept when the legend is drawn again for the next frame: open stays open, and closed stays
+  // closed until the reader opens it or a new country is chosen (the last reader of 4 December 2026: it opened again at
+  // every frame). readIso is the place's ISO3, or the map's own id for a shape with none (N. Cyprus, Somaliland: L.placeKey).
+  let readName = '', readOpen = false;
   // Second review, 20 November 2026: frameGen numbers the calls of frame(), so only the last draws; subjectQ is the
   // view's clicked object (q=), whose layer is found in the data once loaded; failed holds the layers of the frame
   // that could not load or draw, so the list does not say they are drawn.
@@ -51,8 +64,11 @@ export function layerView({ data, getFile, map, sources, onChange, borders = () 
   function misshapen(id, d) {
     if (!d?.held) return null;
     const e = entry(id), isObj = x => !!x && typeof x === 'object' && !Array.isArray(x);
-    const ok = (d.fc ? Array.isArray(d.fc.features) && Array.isArray(d.small) : true)
-      && (e.geometry === 'grid' ? Array.isArray(d.index?.breaks) && Array.isArray(d.grid?.cells) && d.grid.cols > 0 && d.grid.rows > 0
+    // The shared files of today's countries first: where one of them is of the wrong shape, it is the file named.
+    const [tp, sp] = baseFiles();
+    const base = !usesBase(d) ? null : !Array.isArray(d.small) ? sp : !Array.isArray(d.fc?.features) ? tp : null;
+    if (base) return `${e?.title || id}: VM’s file omni/data/${base} is not of the shape this page reads, so it is not drawn`;
+    const ok = (e.geometry === 'grid' ? Array.isArray(d.index?.breaks) && Array.isArray(d.grid?.cells) && d.grid.cols > 0 && d.grid.rows > 0
         : e.on === 'states' ? isObj(d.doc) && isObj(d.doc.years) && Array.isArray(e.style?.classes)
           : e.on === 'countries' ? Array.isArray(d.series?.years) && isObj(d.series?.values) && (!d.split || d.series.day != null)
             : id === 'countries' ? true
@@ -73,8 +89,20 @@ export function layerView({ data, getFile, map, sources, onChange, borders = () 
     }
     return files.get(url);
   };
-  // A layer's own files as loaded (its catalogue file, and the year's file of a split layer), taken out of the cache.
-  const forget = (id, d) => { for (const p of [entry(id)?.data, d?.path]) if (p) files.delete(rel(p)); };
+  // A layer's own files as loaded (its catalogue file, and the year's file of a split layer), taken out of the cache;
+  // and the shared files of today's countries where it is they that are of the wrong shape (small-states.json without
+  // its list of points, a countries file that does not decode), so the next frame reads them again too (C7 (f), from
+  // Codex's read of 85e50cf). A shared file of the right shape stays loaded.
+  const forget = (id, d) => {
+    for (const p of [entry(id)?.data, d?.path]) if (p) files.delete(rel(p));
+    if (!usesBase(d)) return;
+    const [topo, small] = baseFiles();
+    if (!Array.isArray(d.fc?.features)) files.delete(topo);
+    if (!Array.isArray(d.small)) files.delete(small);
+  };
+  // What a layer's data holds of today's countries (countries(): fc and small), and those two files' places.
+  const usesBase = d => !!d && ('fc' in d || 'small' in d);
+  const baseFiles = () => { const e = entry('countries'); return [rel(e?.data || 'omni/data/base/countries.topo.json'), rel(e?.points || 'omni/data/base/small-states.json')]; };
   const entry = id => cat.byId.get(id) || null;
   const src = id => (sources() || []).find(s => s.id === id) || null;
   // The files under omni/data are named from the site's root in the catalogue (omni/data/...): data is omni/data/.
@@ -104,16 +132,28 @@ export function layerView({ data, getFile, map, sources, onChange, borders = () 
 
   /* ---------- data a layer needs at a year ---------- */
   async function countries() {
-    const e = entry('countries');
-    const [topo, small] = await Promise.all([load(rel(e?.data || 'omni/data/base/countries.topo.json')), load(rel(e?.points || 'omni/data/base/small-states.json'))]);
-    if (!topo.fc) topo.fc = M().decode(topo.json, 'countries');
-    return { fc: topo.fc, small: small.json.points, topo, smallFile: small };
+    const [tp, sp] = baseFiles();
+    const [topo, small] = await Promise.all([load(tp), load(sp)]);
+    // A file that does not decode, or holds no list of points, is said to be of the wrong shape (misshapen) and read
+    // again (forget), never thrown past the page's note (C7 (f)).
+    if (!topo.fc) { try { topo.fc = M().decode(topo.json, 'countries'); } catch { topo.fc = null; } }
+    return { fc: topo.fc, small: small.json?.points, topo, smallFile: small };
   }
   async function need(id, year) {
     const e = entry(id);
     const y = M().layerYear(e, year);
     // Before the years a layer holds, its gap's reason (conflict before 1946: no free source) follows the span.
-    if (y == null) return { id, held: false, text: `${M().heldText(e, year)}${e.gap && year < e.gap.before ? `. ${e.gap.text}` : ''}` };
+    if (y == null) {
+      const out = { id, held: false, at: year, text: `${M().heldText(e, year)}${e.gap && year < e.gap.before ? `. ${e.gap.text}` : ''}` };
+      // A by-country series of years (one file for all its years) keeps its readout at a frame outside them (row 6; a
+      // reader of 4 December 2026 found neither list nor readout there): its one file is read, nothing is drawn, and a
+      // failed read only leaves the readout out.
+      if (e.on === 'countries' && !e.split && e.geometry !== 'grid' && e.data) {
+        const s = await load(rel(e.data)).catch(() => null);
+        if (s) out.series = s.json;
+      }
+      return out;
+    }
     if (e.split === 'year' && e.geometry !== 'grid') return needSplit(id, e, y); // HYDE's grid has its own split (below)
     if (e.on === 'states' || e.at === 'country') {
       const [c, d, keys] = await Promise.all([countries(), load(rel(e.data)), e.module === 'retrospective' ? load('layers/retro-keys.json').catch(() => null) : null]);
@@ -189,8 +229,10 @@ export function layerView({ data, getFile, map, sources, onChange, borders = () 
     const { breaks, colours, feats, pts } = countryValues(d);
     // R3: a country with no value this year is drawn in the no-data colour, and every country is outlined under a fill.
     const none = colour('--prp-map-nodata').css;
-    const fc = { type: 'FeatureCollection', features: feats.map(({ f, v }) => ({ type: 'Feature', properties: { c: v == null ? none : colours[L.classOf(v, breaks)].css }, geometry: f.geometry })) };
-    const pc = { type: 'FeatureCollection', features: pts.filter(x => x.v != null).map(({ p, v }) => ({ type: 'Feature', properties: { c: colours[L.classOf(v, breaks)].css }, geometry: { type: 'Point', coordinates: p.at } })) };
+    // Each country carries its ISO3, so a click on it gives its values in words (row 6 of the ruling of 29 November 2026).
+    // n: the map's own name, for a place the series does not name (Taiwan), so its readout is not a bare code.
+    const fc = { type: 'FeatureCollection', features: feats.map(({ f, v }) => ({ type: 'Feature', properties: { c: v == null ? none : colours[L.classOf(v, breaks)].css, iso3: f.properties.iso3 || '', id: f.properties.id || '', n: f.properties.n || '' }, geometry: f.geometry })) };
+    const pc = { type: 'FeatureCollection', features: pts.filter(x => x.v != null).map(({ p, v }) => ({ type: 'Feature', properties: { c: colours[L.classOf(v, breaks)].css, iso3: p.iso3 || '', n: p.n || '' }, geometry: { type: 'Point', coordinates: p.at } })) };
     put(m, 'lv-fill', { type: 'geojson', data: fc }, { id: 'lv-fill', type: 'fill', source: 'lv-fill', paint: { 'fill-color': ['get', 'c'], 'fill-opacity': 0.85 } });
     if (!m.getLayer('lv-fill-line')) m.addLayer({ id: 'lv-fill-line', type: 'line', source: 'lv-fill', paint: { 'line-color': getComputedStyle(document.documentElement).getPropertyValue('--prp-map-border').trim(), 'line-width': 0.5 } }, m.getLayer(BEFORE) ? BEFORE : undefined);
     put(m, 'lv-fill-pts', { type: 'geojson', data: pc }, { id: 'lv-fill-pts', type: 'circle', source: 'lv-fill-pts', paint: { 'circle-radius': 4, 'circle-color': ['get', 'c'], 'circle-stroke-width': 1, 'circle-stroke-color': getComputedStyle(document.documentElement).getPropertyValue('--prp-map-halo').trim() } }, 'borders-line');
@@ -313,15 +355,47 @@ export function layerView({ data, getFile, map, sources, onChange, borders = () 
     m.on('click', ev => {
       // The battles are omni/app.js's own layer ('battles'), drawn with their Q-id: a click on one opens the panel too
       // (second review, 20 November 2026).
-      const ids = ['lv-st', 'lv-st-pts', ...Object.keys(drawn.points).map(id => `lv-pt-${id}`), 'battles'].filter(id => m.getLayer(id));
+      // A country of a by-country series (row 6 of the ruling of 29 November 2026): its values in words, in the legend.
+      const ids = ['lv-st', 'lv-st-pts', ...Object.keys(drawn.points).map(id => `lv-pt-${id}`), 'battles', ...(readable() ? ['lv-fill-pts', 'lv-fill'] : [])].filter(id => m.getLayer(id));
       const f = ids.length ? m.queryRenderedFeatures(ev.point, { layers: ids })[0] : null;
       if (!f) return;
+      // A shape with no ISO3 (N. Cyprus, Somaliland) is read by the map's own id and name: the series gives it no value
+      // (the last reader of 4 December 2026: a click there did nothing at all). reveal: brought into view.
+      if (f.layer.id === 'lv-fill' || f.layer.id === 'lv-fill-pts') { const k = L.placeKey(f.properties); if (k) api.readout(k, f.properties.n || '', { reveal: true }); return; }
       api.pick(f.layer.id === 'battles' ? { layer: 'battles', id: f.properties.id } : f.layer.id.startsWith('lv-st') ? { layer: f.properties.lv, q: f.properties.q } : f.properties.point_count ? { layer: f.layer.id.slice(6), cluster: f.properties.point_count } : { layer: f.layer.id.slice(6), id: f.properties.id });
     });
-    for (const id of ['lv-st', 'lv-st-pts', 'battles']) {
-      m.on('mouseenter', id, () => { m.getCanvas().style.cursor = 'pointer'; });
+    for (const id of ['lv-st', 'lv-st-pts', 'battles', 'lv-fill', 'lv-fill-pts']) {
+      m.on('mouseenter', id, () => { if (!id.startsWith('lv-fill') || readable()) m.getCanvas().style.cursor = 'pointer'; });
       m.on('mouseleave', id, () => { m.getCanvas().style.cursor = ''; });
     }
+  }
+  /* ---------- a country's values in words (row 6 of the ruling of 29 November 2026) ---------- */
+  // A by-country series of years (the World Bank's indicators, the stand-ins), drawn at the frame: its readout is offered.
+  // The Volatility score is left out: its file holds the days of one year, so it has no first and last year to compare.
+  // At a frame outside the series' years (held false) its one file is still read (need), so the list and the readout
+  // stay, and the year shown is said to have no value.
+  const readable = () => { const d = drawn.fill; return !!(d && !d.split && Array.isArray(d.series?.years) && d.series.values && typeof d.series.values === 'object' && entry(d.id)?.on === 'countries'); };
+  const readoutText = () => {
+    if (!readIso || !readable()) return '';
+    const d = drawn.fill;
+    return L.countryReadout(d.series, readIso, d.held ? d.year : d.at, { unit: entry(d.id)?.style?.unit || '', name: readName });
+  };
+  // Under the fill's key: a list of every economy the series gives a value for (the route a reader without WebGL, or
+  // with a keyboard, takes), and the readout, a live region said once when the country changes.
+  function readoutHtml(d) {
+    const s = d.series, agg = s.aggregates || {};
+    const isos = Object.keys(s.values || {}).filter(iso => !(iso in agg) && (s.values[iso] || []).some(v => typeof v === 'number' && Number.isFinite(v)))
+      .sort((a, b) => (s.names?.[a] || a).localeCompare(s.names?.[b] || b));
+    // A place clicked on the map that the series does not list (Taiwan) gets an option of its own, so the list shows it.
+    const own = readIso && !isos.includes(readIso) ? `<option value="${esc(readIso)}" selected>${esc(s.names?.[readIso] || readName || readIso)}</option>` : '';
+    // The disclosure as it stands on the page now (a toggle event comes a moment after the click, so it may not yet
+    // have been heard when the next frame is drawn).
+    const live = typeof document !== 'undefined' ? document.querySelector('details.om-readout') : null;
+    if (live) readOpen = live.open;
+    return `<details class="om-method om-readout" data-readout="${esc(d.id)}"${readOpen ? ' open' : ''}><summary>A country’s values, in words</summary>`
+      + `<p class="om-ly-filter"><label for="ly-readout-country">Country</label> <select id="ly-readout-country" data-readout="${esc(d.id)}"><option value="">Choose a country</option>${own}`
+      + `${isos.map(iso => `<option value="${esc(iso)}"${iso === readIso ? ' selected' : ''}>${esc(s.names?.[iso] || iso)}</option>`).join('')}</select></p>`
+      + `<p class="om-lg-credit om-readout-text" id="ly-readout" role="status" aria-live="polite">${esc(readoutText())}</p></details>`;
   }
   // The links of a state of a by-state layer at its year.
   function stateLinks(d, s) {
@@ -337,7 +411,8 @@ export function layerView({ data, getFile, map, sources, onChange, borders = () 
     return out;
   }
   function stateWords(d, s) {
-    if (d.doc.format === 'vm-terms/1') return s.t.map(i => d.doc.terms[i]).filter(Boolean).map(t => `${t.n} (${t.role === 'hos' ? 'head of state' : 'head of government'}, from ${formatValueDate(t.start, { source: 'Wikidata' })})`).join('; ');
+    // A term's end, where Wikidata gives one, is said beside its start (C7 (a)).
+    if (d.doc.format === 'vm-terms/1') return s.t.map(i => d.doc.terms[i]).filter(Boolean).map(t => `${t.n} (${t.role === 'hos' ? 'head of state' : 'head of government'}, ${L.termWords(t, wd)})`).join('; ');
     const c = id => d.doc.conflicts?.[id];
     const inten = id => d.doc.intensity?.[d.doc.years[d.year].c?.[id]?.[0]] || '';
     return [...s.t.map(id => `${c(id)?.n || id}: ${inten(id)}`), ...s.a.map(id => `abroad, ${c(id)?.n || id}`)].join('; ');
@@ -358,7 +433,9 @@ export function layerView({ data, getFile, map, sources, onChange, borders = () 
     return out;
   }
   const linksHtml = ls => ls.map(l => `<a href="${esc(l.href)}" target="_top"${/^https?:/.test(l.href) && !l.href.startsWith(site) ? ' rel="noreferrer"' : ''}>${esc(l.text)}</a>`).join(' · ');
-  const when = r => (r.date?.from ? formatValueDate(r.date, { source: 'Wikidata' }) : r.whenText || `${r.circa ? 'c. ' : ''}${yr(r.sortYear)}`);
+  // Every date a row holds (a battle's two days, a start and its end), at the precision its data holds (C7 (a)).
+  const wd = d => formatValueDate(d, { source: 'Wikidata' });
+  const when = r => (r.date?.from ? L.datesWords(r, wd) : r.whenText || `${r.circa ? 'c. ' : ''}${yr(r.sortYear)}`);
   // A row's name for a reader: an item Wikidata gives no English name is "an unnamed Wikidata item (Q…)" (V12).
   const nameOf = r => (/^Q\d+$/.test(String(r.label || r.id || '')) ? `An unnamed Wikidata item (${r.label || r.id})` : r.label || r.id);
   const LIST_AT_MOST = 40; // a legend lists at most this many of a layer's points; the rest are counted
@@ -522,8 +599,12 @@ export function layerView({ data, getFile, map, sources, onChange, borders = () 
         const what = role === 'borders' ? 'Always drawn: the map’s ground. Under a fill they are drawn as outlines.' : held || `${spanOf(e)} ${stateOf(e, on, year)}`;
         const sw = role === 'borders' ? `<input type="checkbox" role="switch" id="ly-${esc(e.id)}" checked disabled aria-describedby="ly-${esc(e.id)}-what">`
           : `<input type="checkbox" role="switch" id="ly-${esc(e.id)}" data-layer="${esc(e.id)}"${on ? ' checked' : ''} aria-describedby="ly-${esc(e.id)}-what">`;
+        // Row 3 of the ruling of 29 November 2026: a layer switched on that holds nothing at the frame offers its own
+        // nearest year, named on the button; the page goes there only when the reader presses it (never by itself).
+        const near = on && held && role !== 'borders' && onGoto ? L.nearestYear(e, year) : null;
         return `<li class="om-ly" data-layer="${esc(e.id)}" data-role="${esc(role)}"><div class="om-ly-row">${sw}<label for="ly-${esc(e.id)}">${esc(e.title)}</label><span class="om-ly-role">${esc({ borders: 'borders', fill: 'fill', base: 'base', point: 'points', line: 'lines' }[role])}</span></div>`
           + `<p class="om-ly-what" id="ly-${esc(e.id)}-what">${esc(what)}</p>`
+          + (near != null ? `<p class="om-ly-go"><button type="button" class="prp-btn sm ghost" id="ly-${esc(e.id)}-goto" data-goto="${near}" data-goto-layer="${esc(e.id)}" aria-label="${esc(`Go to ${yr(near)}, its nearest year: ${e.title}`)}">Go to ${esc(yr(near))}, its nearest year</button></p>` : '')
           // A layer with a filter (the breakthroughs' discipline): one value alone, or all; kept in the address (l=id:field=value).
           + (e.filter && on ? `<p class="om-ly-filter"><label for="ly-${esc(e.id)}-filter">${esc(e.filter.label)}</label> <select id="ly-${esc(e.id)}-filter" data-filter="${esc(e.id)}" data-field="${esc(e.filter.field)}">`
             + `<option value="">All</option>${e.filter.values.map(v => `<option value="${esc(v.id)}"${set.filters[e.id]?.value === v.id ? ' selected' : ''}>${esc(v.name)}</option>`).join('')}</select></p>` : '')
@@ -568,6 +649,48 @@ export function layerView({ data, getFile, map, sources, onChange, borders = () 
         else { set = L.switchOff(set, id); note = ''; }
         onChange({ focus: `ly-${id}` });
       });
+      // A layer's own nearest year (row 3): the page moves there, widening the slider where it must, and says so.
+      el.addEventListener('click', e => {
+        const b = e.target.closest?.('button[data-goto]');
+        if (!b || !onGoto) return;
+        onGoto(+b.dataset.goto, { layer: b.dataset.gotoLayer, title: entry(b.dataset.gotoLayer)?.title || b.dataset.gotoLayer });
+      });
+    },
+    // The readout's list, in the legend (row 6): a country chosen is said in the readout, which alone changes.
+    wireLegend(el) {
+      el.addEventListener('change', e => { if (e.target.id === 'ly-readout-country') api.readout(e.target.value || null, e.target.selectedOptions?.[0]?.textContent || ''); });
+      // toggle does not bubble: caught on its way down.
+      el.addEventListener('toggle', e => { if (e.target.matches?.('details.om-readout')) readOpen = e.target.open; }, true);
+    },
+    // A country's values in words, by ISO3 (its list, or a click on it on the map; name: the map's name for it): the
+    // readout's text, or ''. Where the readout is out of sight (the legend folded, on a phone and in the reader's frame),
+    // the page is asked to show it first (onReveal), so the text is seen and its live region says it (a reader of
+    // 4 December 2026: a click at 390 px changed a hidden readout).
+    // reveal (a click on the map): the readout is also brought into view, where the legend sits below the map (390 px),
+    // scrolled the least it takes and not smoothly where the reader asks for less motion; the keyboard focus stays put.
+    readout(iso3, name = '', { reveal = false } = {}) {
+      readIso = iso3 || null; readName = readIso ? String(name || '') : '';
+      // A country chosen opens the disclosure: it is how the choice is seen.
+      if (readIso) readOpen = true;
+      const text = readoutText(), out = document.getElementById('ly-readout'), sel = document.getElementById('ly-readout-country');
+      if (sel && readIso && ![...sel.options].some(o => o.value === readIso)) sel.add(new Option(drawn.fill?.series?.names?.[readIso] || readName || readIso, readIso));
+      if (sel && sel.value !== (readIso || '')) sel.value = readIso || '';
+      if (out) {
+        if (readIso) { if (out.closest('[hidden]')) onReveal?.(); out.closest('details:not([open])')?.setAttribute('open', ''); }
+        out.textContent = text;
+        // At the next frame: scrolled in the same task as the disclosure is opened, Edge drew the disclosure closed
+        // though it was open (found by this mend's page test).
+        if (readIso && reveal) requestAnimationFrame(() => out.isConnected && out.scrollIntoView?.({ block: 'nearest', behavior: window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }));
+      }
+      onReadout?.(readIso, text);
+      return text;
+    },
+    // The fill switched on, for the folded legend's one line (row 5): its title, the year of its data drawn at the
+    // frame (null where nothing of it is drawn) and its status there.
+    fillNow() {
+      if (!set.fill) return null;
+      const e = entry(set.fill), d = drawn.fill?.id === set.fill && drawn.fill.held ? drawn.fill : null;
+      return { id: set.fill, title: e?.title || set.fill, dataYear: d ? d.year : null, status: d ? M().statusAt(e, d.year) : '' };
     },
     /* ---------- the legend of what it draws ---------- */
     legend(year) {
@@ -594,8 +717,11 @@ export function layerView({ data, getFile, map, sources, onChange, borders = () 
             if (e.line) key += `<p class="om-lg-credit" data-standin="${esc(e.standsFor || '')}">VM’s own text: ${esc(e.line)}</p>`;
             // S5c: a by-day score shows one day, the last VM holds of the frame's year.
             if (s.day) key += `<p class="om-lg-credit" data-day="${esc(s.day)}">Drawn: the score of ${esc(formatValueDate({ from: s.day, p: 11 }))}, the last day VM holds of ${esc(String(d.year))}${s.method ? ` (method ${esc(s.method)})` : ''}.</p>`;
+            if (d === drawn.fill && readable()) key += readoutHtml(d);
           }
         }
+        // Nothing drawn at a frame outside the series' years: the readout alone, under the line saying so.
+        if (!d.held && d === drawn.fill && readable()) key = readoutHtml(d);
         if (d.held && e.style?.kind === 'states') key = statesKey(d);
         else if (d.held && L.roleOf(e) === 'point') key = pointsKey(d);
         const shown = d.held && d.year !== year ? `<p class="om-lg-credit">Drawn: ${esc(String(d.year))}${M().statusAt(e, d.year) === 'projection' ? ', a projection' : ''}</p>` : '';
@@ -707,6 +833,8 @@ export function layerView({ data, getFile, map, sources, onChange, borders = () 
     },
     drawnNow: () => [drawn.base, drawn.fill, ...Object.values(drawn.points)].filter(d => d?.held).map(d => d.id),
     state: () => ({ on: L.layersOn(set), anyway: set.anyway, drawn: api.drawnNow(), fetched: [...fetched], note, absent: cat.absent.map(a => a.id), period: [frameLo, frameYear], filters: { ...set.filters }, picked,
+      // iso3: the place's code, null for a shape with none (place: the map's own id for it, N. Cyprus's ne-CYN).
+      readout: { iso3: /^[A-Z]{3}$/.test(readIso || '') ? readIso : null, place: readIso, text: readoutText() },
       counts: Object.fromEntries([drawn.fill, ...Object.values(drawn.points)].filter(d => d?.held && d.doc).map(d => {
         const v = entry(d.id).on === 'states' ? statesView(d) : pointsView(d, frameYear ?? d.year, frameLo ?? d.year);
         return [d.id, { drawn: v.shown.length, unplaced: v.unplaced.length }];

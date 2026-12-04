@@ -13,7 +13,7 @@
      data/borders/<from>-<to>.topo.json   Cliopatria v0.2.1's rows (vm-borders/1), decoded by PRPMap.decode
      data/borders/qids.json         the crosswalk from Q-ids to Cliopatria's names by year (a Q-id is drawn only through it)
      data/base/ne_110m_land.geojson the plain base (Natural Earth 5.1.1, land only)
-     data/layers/battles.json       the battles VM holds for 1400–1600, each value with its source line
+     data/layers/battles.json       the battles VM holds with a date and a point (1258–2025), each value with its source line
      ../integration/sources.json    VM's sources (5.1): the legend names each source, its version and licence
      ../lake/data/e/<n>.json        the clicked object's Master Index record, for its name (the view's title)
 
@@ -30,7 +30,8 @@ import { makeMap, webglOk } from './lib/maplibre.js';
 import { layerView } from './lib/layer-view.js'; // the layer list and the layers of stage S5a
 import { listenFocus } from './lib/focus.js'; // prp:focus by ISO3 fits the map (stage S5c)
 import { yearsText, ownYears } from '../design/vm-click.js';
-import { yearText, readYear, ticksFor, playSteps, playStep, playSpan, nextStop, keepFiles } from './lib/time.js';
+import { yearText, readYear, ticksFor, playSteps, playStep, playSpan, nextStop, keepFiles, reachOf, gotoPlan } from './lib/time.js';
+import { fillWords, datesWords, datesEdtf } from './lib/layers.js';
 
 const M = window.PRPMap, P = window.PRPPeriod;
 const $ = s => document.querySelector(s);
@@ -66,10 +67,13 @@ const S = {
   R: null, layers: null, index: null, qids: null, base: null, battles: null, sources: null, subject: null, subjectQ: null,
   files: new Map(), bufs: new Map(), frame: null, start: null, stops: [], period: null, map: null, mapState: 'drawn',
   drawn: [], drawnBattles: [], focusPoints: [], box: null, seq: 0, notes: [], mode: 'live', saved: null, labelCache: new Map(),
-  shards: new Map(), shelf: null, loaded: new Set(), loading: null, bare: false,
+  shards: new Map(), shelf: null, loaded: new Set(), loading: null, afterLoading: null, bare: false,
   // Third reading, 20 November 2026: recipeSeq numbers the calls of applyRecipe, so only the latest recipe goes on to
   // draw (X1); lvNotes are the layer view's loading errors of the latest frame drawn, replaced at each frame (X7).
   recipeSeq: 0, lvNotes: [],
+  // C7 (i), 4 December 2026: the catalogue's notes (a malformed layer or absent line, found once by init) stand under
+  // every recipe; the borders file's note is the frame's own, replaced at each frame as lvNotes are, so it never piles up.
+  catNotes: [], bordersNotes: [], subjectLoad: null,
   // The slider's movement (MP-12): 'independent' (the default), 'together' or 'single'. It is a frame-only key outside
   // VR/1, as host= is (&move=… after the recipe, only away from the default): no recipe, saved view or bundle carries
   // it, so Kino's recipes and saved views open at the default, as before.
@@ -107,7 +111,7 @@ function letGo(keep) {
 const sourceOf = id => S.sources?.find(s => s.id === id) || null;
 const layerOf = id => S.layers?.layers.find(l => l.id === id) || null;
 // The Master Index record of a Q-id (lake/data/e/<n>.json, one small shard each, kept): its name, and its point (P625,
-// stored as pt from the lake's build of 3 December 2026), for a place VM cannot outline.
+// stored as pt since the lake's full build of 18 November 2026), for a place VM cannot outline.
 const shardOf = q => +q.slice(1) % 512;
 function lakeRecord(q) {
   if (!/^Q\d+$/.test(q || '')) return Promise.resolve(null);
@@ -132,12 +136,13 @@ function loadShelf(R) {
   shelfRead ||= getFile(new URL('bibliotheca/data/index.json', SITE).href).then(r => { S.shelf = r.json.books || null; }).catch(() => { S.shelf = null; });
   return shelfRead;
 }
-async function loadSubject(q) {
-  if (S.subjectQ === q) return;
+// The subject's name, read once: a newer recipe for the same subject while its record is still loading waits for the
+// same read, so it is drawn with the name and never without it (C7 (c), from Codex's read of 85e50cf, 20 November 2026).
+function loadSubject(q) {
+  if (S.subjectQ === q && S.subjectLoad) return S.subjectLoad;
   S.subjectQ = q; S.subject = null;
-  if (!q) return;
-  await readRecords([q]);
-  if (S.subjectQ === q) S.subject = records.get(q)?.label || null;
+  S.subjectLoad = !q ? Promise.resolve() : readRecords([q]).then(() => { if (S.subjectQ === q) S.subject = records.get(q)?.label || null; });
+  return S.subjectLoad;
 }
 
 /* ---------- the recipe ---------- */
@@ -170,6 +175,12 @@ function layerNotes(R) {
 // reports no battles; the battles VM holds for its years are still counted beside the map, said not to be drawn.
 const battleFilter = R => (R?.l || []).find(l => l.id === 'battles') || null;
 const battlesOn = () => !!battleFilter(S.R);
+// The battles' credit on the folded legend's one line (the last reader of 4 December 2026: it gave every date as
+// Wikidata's, though a start War Focus takes from English Wikipedia is CC BY-SA 4.0): counted from battles.json itself.
+function battlesCredit() {
+  const n = (S.battles?.rows || []).filter(r => r.src?.date?.id === 'wikipedia').length;
+  return `Wikidata (CC0)${n ? `, ${n === 1 ? 'one start' : `${n} starts`} from English Wikipedia (CC BY-SA 4.0)` : ''}`;
+}
 // The battles VM holds in the window (those matching the layer's filter, where the recipe gives one).
 function battlesInWindow(win) {
   const f = battleFilter(S.R);
@@ -230,7 +241,7 @@ function drawLabels() {
 }
 
 /* ---------- a frame ---------- */
-async function setFrame(year, { start = null, fit = false, source = 'set' } = {}) {
+async function setFrame(year, { start = null, fit = false, source = 'set', focusSince = null } = {}) {
   const seq = ++S.seq;
   S.frame = year; S.start = start;
   if (S.mode === 'saved' && source !== 'saved') leaveSaved();
@@ -240,10 +251,14 @@ async function setFrame(year, { start = null, fit = false, source = 'set' } = {}
   // While a borders file loads, the slider already stands on the new year and the map on the old: said, so neither the
   // thumb nor a screen reader passes the new year off as drawn (the year beside the slider moves only once it is).
   loadingNote(file && !S.loaded.has(file.file) ? `Loading the borders for ${yt(year)}…` : null);
-  if (file) { try { fc = await bordersFor(file); } catch (e) { S.notes.push(`The borders file could not load: ${e.message}`); } }
+  let bordersErr = null;
+  if (file) { try { fc = await bordersFor(file); } catch (e) { bordersErr = `The borders file could not load: ${e.message}`; } }
   // Whatever moved the frame (Play, the slider, a typed year, an address), only the last few files used stay decoded.
   letGo(file ? [file.file] : []);
   if (seq !== S.seq) return;
+  // The frame's own: a file that failed and has since loaded is not still said to have failed, and a file that fails
+  // at frame after frame is said once (C7 (i)).
+  S.bordersNotes = bordersErr ? [bordersErr] : [];
   loadingNote(null);
   S.fc = fc;
   S.drawn = fc ? M.sliceAt(fc, year).filter(f => f.geometry) : [];
@@ -273,7 +288,10 @@ async function setFrame(year, { start = null, fit = false, source = 'set' } = {}
   const own = S.R.q && (S.R.focus || []).includes(S.R.q) ? M.extent({ focus: [S.R.q], year, fc: fcNow, qids: S.qids, held, pointOf }) : null;
   S.ownExt = own;
   const box = own ? own.box : ext.box, padding = own ? own.padding : ext.padding;
-  if (fit || !S.boxSet) { S.box = box; S.boxSet = true; S.map?.fit(S.box, { padding, animate: source !== 'set' }); }
+  // focusSince (an address's own fit): where a focus has fitted the map since the address came, and is still on, the view's
+  // box is set and the map keeps the focus's fit (applyRecipe).
+  const hold = focusSince != null && (S.focus?.fits?.() ?? 0) !== focusSince && !!S.focus?.state?.().focused;
+  if (fit || !S.boxSet) { S.box = box; S.boxSet = true; if (!hold) S.map?.fit(S.box, { padding, animate: source !== 'set' }); }
   // The layers switched on (stage S5a): each loads only now, and only the frame's file of a layer split by years.
   const lvErrors = S.lv ? await S.lv.frame(year, { lo: S.lo }) : [];
   // stale: a later frame, or a change of the layers on, has since asked for its own; it draws (second review X1).
@@ -410,17 +428,22 @@ function render(inWin, ext, file, held) {
     : baseFillNote();
   items.push(`<div class="om-lg" data-layer="base"><p class="om-lg-title"><span class="om-swatch base" aria-hidden="true"></span>Base</p><ul class="om-lg-lines"><li>Source: ${esc(ne?.short || 'Natural Earth')} ${esc(ne?.version || '')}, ${esc(lower(ne?.licence || 'public domain'))}${esc(baseNote)}</li></ul><p class="om-lg-credit">Made with Natural Earth.</p></div>`);
   items.push(`<p class="om-lg-map">Map drawn with ${MAPLIBRE} (BSD 3-Clause).</p>`);
+  // The control the reader is on, read before the legend and the layer list are drawn again: a switch of the list, or
+  // the readout's list of countries in the legend (a reader of 4 December 2026: that one lost its focus at every frame,
+  // as this was read only after the legend had been replaced), keeps its focus.
+  const was = document.activeElement?.id;
   $('#legend-body').innerHTML = items.join('');
-  // The layer list, drawn again for the frame (what each holds at this year); a switch the reader is on keeps its focus.
-  if (S.lv) {
-    const was = document.activeElement?.id;
-    S.lv.list($('#layers-body'), year);
-    if (was && was.startsWith('ly-')) document.getElementById(was)?.focus({ preventScroll: true });
-  }
-  // The folded legend's one line (4.2's phone legend): the borders' source, version, licence and precision.
+  // The layer list, drawn again for the frame (what each holds at this year).
+  if (S.lv) S.lv.list($('#layers-body'), year);
+  if (was && was.startsWith('ly-') && document.activeElement?.id !== was) document.getElementById(was)?.focus({ preventScroll: true });
+  // The folded legend's one line (4.2's phone legend): the borders' source, version, licence and precision; and the fill
+  // switched on, with the year of its data and its status, as the open legend gives them (the outside opinion of 29
+  // November 2026, ruling row 5: on a phone and in the reader's frame this line is the legend).
   const bl = layerOf('borders'), bsrc = sourceOf(bl?.source);
   const bp = bl ? M.borderPrecisionAt(bl, year) : null, bpRule = (bl?.borderPrecision || []).find(r => r.p === 'c');
-  $('#legend-summary').textContent = bl ? `Borders: ${bsrc?.short || bl.source} ${bsrc?.version || ''}, ${bsrc?.licence || ''}, ${bp === 'c' ? `century precision before ${(bpRule?.to ?? 1499) + 1}` : 'at the years Cliopatria records'}${on ? '; battles: Wikidata' : ''}.` : '';
+  const fw = S.mode !== 'saved' && S.lv ? S.lv.fillNow() : null;
+  const fillLine = fw ? `; ${fillWords({ ...fw, year })}` : '';
+  $('#legend-summary').textContent = bl ? `Borders: ${bsrc?.short || bl.source} ${bsrc?.version || ''}, ${bsrc?.licence || ''}, ${bp === 'c' ? `century precision before ${(bpRule?.to ?? 1499) + 1}` : 'at the years Cliopatria records'}${on ? `; battles: ${battlesCredit()}` : ''}${fillLine}.` : '';
 
   // In focus: what the recipe asked to see, and what VM can and cannot outline at this frame.
   const f = [];
@@ -443,7 +466,7 @@ function render(inWin, ext, file, held) {
   for (const c of (S.R.focus || []).filter(x => !/^Q/.test(x))) rows.push(`<li><b>${esc(c)}</b><span>${ext.box ? 'In the box the view opens on' : 'VM cannot place this'}</span></li>`);
   f.push(rows.length ? `<ul class="om-list om-focus">${rows.join('')}</ul>` : '<p class="prp-empty">This view names no places; it opens on the borders VM holds.</p>');
   if (!ext.box && (S.R.focus || []).length) f.push(`<p class="om-held">${esc(M.reasonText('nothing-placeable'))}: the map shows the world.</p>`);
-  const notes = [...layerNotes(S.R), ...S.notes, ...S.lvNotes];
+  const notes = [...layerNotes(S.R), ...S.catNotes, ...S.notes, ...S.bordersNotes, ...S.lvNotes];
   if (notes.length) f.push(`<ul class="om-notes">${notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul>`);
   $('#focus-body').innerHTML = f.join('');
 
@@ -458,7 +481,8 @@ function render(inWin, ext, file, held) {
   if (on && inWin.length > LISTED) $('#battles-held').textContent += `; the first ${LISTED} are listed here, those drawn at this frame first`;
   $('#battles-list').innerHTML = !on ? '' : listed.map(r => {
     const on = drawnIds.has(r.q);
-    const when = formatValueDate(r.date, { source: 'Wikidata' });
+    // Every date the battle holds: Wikidata's two points in time, each a day of its own, or its start and end (C7 (a)).
+    const when = datesWords(r, d => formatValueDate(d, { source: 'Wikidata' }));
     const pt = Array.isArray(r.pt) ? ptText(r.pt, r.ptPrec) : 'no point';
     return `<li data-q="${esc(r.q)}"><p class="om-b-name"><a href="${esc(entryUrl(r.q))}" target="_top"><bdi>${esc(r.label)}</bdi></a>${r.partOfLabel ? ` <span class="om-q">part of ${esc(r.partOfLabel)}</span>` : ''}${/^wf-/.test(r.war || '') ? ` <a class="om-q" href="${esc(new URL(`battlefield/focus/index.html#war=${encodeURIComponent(r.war.slice(3))}`, SITE).href)}" target="_top">War Focus</a>` : ''}</p>`
       + `<p class="om-b-date">${esc(when)}</p><p class="om-src">${srcLink(r.src?.date)}</p>`
@@ -551,15 +575,18 @@ async function view() {
   const p = M.borderPrecisionAt(entry, year);
   const rows = [
     ...S.drawn.map(f => M.borderRow(f, { qids: S.qids, year, precision: p })),
-    ...S.drawnBattles.map(r => ({ Entity: r.label, Code: r.q, date: valueDateToEdtf(r.date), precision: precisionWord(r.date.p) || '', value: '', low: '', high: '', measure: '', status: '', by: '',
-      origin: 'source', source_id: 'wikidata', source_loc: r.src?.date?.loc || `${r.q}#P585`, layer: 'battles', feature_id: r.q })),
+    // A battle's every date of its own (C7 (a), in the download as on the page: a reader of 4 December 2026).
+    ...S.drawnBattles.map(r => ({ Entity: r.label, Code: r.q, ...datesEdtf(r, valueDateToEdtf, precisionWord), value: '', low: '', high: '', measure: '', status: '', by: '',
+      // The row's source is its date's: Wikidata, or English Wikipedia where the start is the article's (CC BY-SA 4.0:
+      // the download then carries that licence and credit, as the page does; the final review of 4 December 2026).
+      origin: 'source', source_id: r.src?.date?.id || 'wikidata', source_loc: r.src?.date?.loc || `${r.q}#P585`, layer: 'battles', feature_id: r.q })),
     ...S.focusPoints.map(pt => ({ Entity: labelOf(pt.q) || pt.q, Code: pt.q, date: '', precision: '', value: '', low: '', high: '', measure: '', status: 'VM cannot outline this: its point', by: '',
       origin: 'source', source_id: 'wikidata', source_loc: `${pt.q}#P625`, layer: 'focus', feature_id: pt.q })),
     ...(S.lv?.rows() || []), // the S5a layers drawn: each value with its source and where in it
   ];
   // The source's own Wikidata id travels as cliopatria_q, never as a bare q, beside VM's crosswalk id (S7).
   const features = [...S.drawn.map(f => ({ type: 'Feature', id: f.id, properties: M.bundleProps(f, S.qids, year), geometry: f.geometry })),
-    ...S.drawnBattles.map(r => ({ type: 'Feature', id: r.q, properties: { label: r.label, date: r.date, ptPrec: r.ptPrec ?? null, src: r.src }, geometry: { type: 'Point', coordinates: r.pt } })),
+    ...S.drawnBattles.map(r => ({ type: 'Feature', id: r.q, properties: { label: r.label, date: r.date, ...(Array.isArray(r.dates) && r.dates.length > 1 ? { dates: r.dates } : {}), ptPrec: r.ptPrec ?? null, src: r.src }, geometry: { type: 'Point', coordinates: r.pt } })),
     ...S.focusPoints.map(pt => ({ type: 'Feature', id: pt.q, properties: { label: labelOf(pt.q) || pt.q, ptPrec: records.get(pt.q)?.ptp ?? null, src: { id: 'wikidata', loc: `${pt.q}#P625` } }, geometry: { type: 'Point', coordinates: pt.pt } })),
     ...(S.lv?.features() || [])];
   const file = M.fileFor(S.index, year);
@@ -756,14 +783,21 @@ function playButton() {
   const b = $('#play');
   b.textContent = PL.on ? 'Pause' : 'Play';
 }
-function playNote(text) { S.loading = null; $('#play-note').textContent = text || ''; }
+function playNote(text) { S.loading = null; S.afterLoading = null; $('#play-note').textContent = text || ''; }
 // "Loading the borders for …" while a frame waits for its file; cleared when the frame is drawn, unless the note has
-// since been given to something else (Play's stop, a typed year's answer).
+// since been given to something else (Play's stop, a typed year's answer). A note kept for after it (alsoNote) takes
+// its place then.
 function loadingNote(text) {
   const el = $('#play-note');
   if (text) { S.loading = text; el.textContent = text; return; }
-  if (S.loading && el.textContent === S.loading) el.textContent = '';
-  S.loading = null;
+  if (S.loading && el.textContent === S.loading) el.textContent = S.afterLoading || '';
+  S.loading = null; S.afterLoading = null;
+}
+// A sentence said beside what the note already says (another move's own words), or once a loading note is done.
+function alsoNote(text) {
+  const el = $('#play-note');
+  if (S.loading && el.textContent === S.loading) { S.afterLoading = text; return; }
+  el.textContent = el.textContent ? `${el.textContent} ${text}` : text;
 }
 function stopPlay(text = null) {
   if (PL.on) { PL.on = false; PL.run++; clearTimeout(PL.timer); playButton(); if (window.omniState.ready) window.omniState = { ...window.omniState, play: playState() }; }
@@ -820,32 +854,78 @@ function tick(run) {
 
 /* ---------- "Go to year" and every year VM holds ---------- */
 // A year typed exactly ('500 BC', 'AD 33', '1494'), whatever the track's width: inside the view's years the map moves
-// there; outside them, and inside the years VM holds, the slider shows every year VM holds; outside those, it is said.
+// there, whatever the borders hold (a slider that runs to 2026 goes to 2026: the outside opinion of 29 November 2026,
+// ruling row 2); outside them, and inside the years VM holds borders for or a layer switched on holds, the slider is
+// widened to take them in and the note under it says so, never in silence; outside those, it is said and nothing moves.
 async function goTo(text) {
   stopPlay();
-  const r = readYear(text), held = M.held(S.index);
+  const r = readYear(text);
   if (r.error === 'zero') return playNote('There is no year 0: 1 BC is followed by AD 1.');
   if (r.error) return playNote('Write a year as 1494, 500 BC or AD 33.');
-  const y = r.year, win = windowOf(S.R);
-  if (held && (y < held.from || y > held.to)) return playNote(`${M.reasonText('outside-slice', { held })}, so the map stays on ${yt(S.frame)}.`);
+  return goYear(r.year);
+}
+// The years the slider can be widened to: the borders VM holds and the years of each layer switched on (time.until
+// where a layer's last epoch stands for the years after it).
+// Each span keeps its own name, so the note says which of them took the year in, or which years a refusal leaves.
+function reach() {
+  const cat = S.lv?.catalogue();
+  const spans = (S.lv?.on() || []).map(id => cat?.byId.get(id)).filter(e => e?.time)
+    .map(e => ({ from: e.time.from, to: e.time.until ?? e.time.to, title: e.title || e.id }));
+  const held = M.held(S.index);
+  return reachOf(held && { from: held.from, to: held.to, borders: true }, spans);
+}
+// "the years of the borders VM holds", "the year Volatility score (by country, by day) holds", joined with "and".
+const spanWords = by => by.map(s => s.borders ? 'the years of the borders VM holds' : `the ${s.from === s.to ? 'year' : 'years'} ${s.title} holds`).join(' and ');
+// The move itself, for "Go to year" and for a layer's own nearest year (ruling row 3: { layer, title }, the button
+// that names the year): the note under the slider says once what was done beyond moving the year.
+async function goYear(y, { layer = null, title = null } = {}) {
+  stopPlay();
+  const held = M.held(S.index), win = windowOf(S.R), r = reach(), was = S.frame;
+  // A layer's own year widens the slider only as far as that year (near); a year typed widens it to the spans that hold
+  // it, as before.
+  const plan = gotoPlan(y, { win, reach: r, near: !!layer });
+  if (!plan.go) {
+    // Each layer switched on whose years pass the borders' is named with its own years, never the borders' and the
+    // layers' first to last (a reader of 4 December 2026: the Volatility score holds 2026 alone, not 3400 BC–AD 2026).
+    const more = held ? r.filter(s => !s.borders && (s.from < held.from || s.to > held.to)).map(s => `, and ${s.title} holds ${formatSpan(s.from, s.to)}`).join('') : '';
+    return playNote(held ? `${M.reasonText('outside-slice', { held })}${more}, so the map stays on ${yt(S.frame)}.` : `VM holds nothing for ${yt(y)}, so the map stays on ${yt(S.frame)}.`);
+  }
   playNote('');
   if (S.mode === 'saved') leaveSaved();
   S.goto = y;
-  if (held && (y < win.from || y > win.to)) S.R = { ...S.R, t: { from: held.from, to: held.to } };
+  if (plan.t) S.R = { ...S.R, t: plan.t };
+  const gen = S.recipeSeq;
   const { start } = mountPeriod();
   const p = S.period.set(S.period.get().atRest ? null : S.period.get().from, y, { silent: true });
   // In Single Year the slider has put its start on y: the map draws what the slider says.
   await setFrame(y, { start: p.movement === 'single' ? (p.atRest ? null : p.from) : start != null && start <= y ? start : null, source: 'goto' });
+  const own = layer ? `At ${yt(y)}, the ${was == null || y >= was ? 'first' : 'last'} year ${title || layer} holds` : '';
+  // What the slider took in is named: the spans that hold the year, and this view's own years where they run past those
+  // (a reader of 4 December 2026: with no layer on, a 2020–2030 view widened for 1494 named "the layers switched on");
+  // for a layer's own year, the one year it was widened to (near).
+  const past = plan.t && (plan.t.from < Math.min(...plan.by.map(s => s.from)) || plan.t.to > Math.max(...plan.by.map(s => s.to)));
+  const wideWords = who => `${who} outside this view's years, ${formatSpan(win.from, win.to)}, so the slider now shows ${formatSpan(plan.t.from, plan.t.to)}`
+    + (layer ? `, this view's years widened to ${yt(y)}` : `, ${past ? 'this view\'s years and ' : ''}${spanWords(plan.by)}`);
+  if (S.frame !== y) {
+    // A later move has taken the frame (Next or Play while the year's borders file loaded) and says its own; but the
+    // slider this move widened is still the slider shown, so the widening is said too, never left in silence (the last
+    // reader of 4 December 2026).
+    if (plan.t && gen === S.recipeSeq && S.R.t === plan.t) alsoNote(`${wideWords(`${yt(y)} is`)}.`);
+    return;
+  }
+  const wide = plan.t ? wideWords(own ? '; it is' : `${yt(y)} is`) : '';
+  if (own || wide) playNote(`${own}${wide}.`);
 }
-// "Every year VM holds": the same view, its slider over every year VM holds, at the year shown.
+// "Every year VM holds": the same view, its slider over every year VM holds, at the year shown. Never narrowed: a view
+// whose years already run past the borders (a layer's own year, 2026) keeps them.
 async function wholeSpan() {
   stopPlay();
   const held = M.held(S.index);
   if (!held || S.frame == null) return;
   if (S.mode === 'saved') leaveSaved();
-  const at = S.frame;
+  const at = S.frame, win = windowOf(S.R);
   S.goto = at;
-  S.R = { ...S.R, t: { from: held.from, to: held.to } };
+  S.R = { ...S.R, t: { from: Math.min(win.from, held.from), to: Math.max(win.to, held.to) } };
   const { start } = mountPeriod();
   S.period.set(S.period.get().atRest ? null : S.period.get().from, at, { silent: true });
   await setFrame(at, { start, source: 'set' });
@@ -887,6 +967,10 @@ async function applyRecipe({ first = false } = {}) {
   // Only the latest recipe goes on past each wait: an older one whose reads finish late (its subject's record, the
   // battles) stops there and never draws over the newer view (third reading, 20 November 2026).
   const gen = ++S.recipeSeq;
+  // A focus (prp:focus) still reading its shapes or a Q-id's record when a newer address comes never refits the map
+  // over the newer view (C7 (d)).
+  S.focus?.cancel?.();
+  const fitsAtStart = S.focus?.fits?.() ?? 0;
   const raw = location.hash.replace(/^#/, '');
   const R = readRecipe(raw);
   S.notes = [];
@@ -904,8 +988,11 @@ async function applyRecipe({ first = false } = {}) {
   if (R) S.notes.push(...addressNotes(raw, R, at));
   // The recipe's layers under the clutter rule (stage S5a); the clicked battle's layer is the subject's, never dropped.
   let battlesFailed = null;
-  await ensureBattles().catch(e => { battlesFailed = e; S.notes.push(`The battles could not load: ${e.message}`); });
+  await ensureBattles().catch(e => { battlesFailed = e; });
   if (gen !== S.recipeSeq) return;
+  // Said only by the recipe that is still the latest: an older recipe's failed read leaves no note in a newer view's
+  // (C7 (e)).
+  if (battlesFailed) S.notes.push(`The battles could not load: ${battlesFailed.message}`);
   // Any other layer's subject (an election's, a coup's) is found by the layer view in its data, by q= (second review X5).
   if (S.lv) S.notes.push(...S.lv.read(S.R, { subject: battleRow(S.R.q) ? 'battles' : null, q: S.R.q }).notes);
   // The battles' file failing on opening an address turns their switch off and says so, as a switch moved by hand does
@@ -915,7 +1002,14 @@ async function applyRecipe({ first = false } = {}) {
   // the records of the places VM cannot outline give their names and points.
   await Promise.all([loadSubject(S.R.q || null), readRecords(unoutlined(S.R)), loadShelf(S.R)]);
   if (gen !== S.recipeSeq) return;
-  await setFrame(at, { start, fit: true, source: first ? 'set' : 'hash' });
+  // The year and start the slider holds now: the recipe's own, unless the reader has moved the slider (or typed a year,
+  // or pressed Play) while its reads were waiting, and then the reader's later move stands (C7 (b)).
+  const p = S.period?.get();
+  const moved = !!p && p.to != null && (p.to !== at || (p.atRest ? null : p.from) !== start);
+  // A focus (prp:focus) that came after this address and has fitted the map while its reads waited is the newer word:
+  // the view's box is set, but the map keeps the focus's fit, so the map and omniFocus().focused agree (a reader of
+  // 4 December 2026: Kino sets the address and sends a focus straight after it).
+  await setFrame(moved ? p.to : at, { start: moved ? (p.atRest ? null : p.from) : start, fit: true, focusSince: fitsAtStart, source: first ? 'set' : 'hash' });
 }
 async function init() {
   wire();
@@ -927,8 +1021,9 @@ async function init() {
     S.layers = layers.json; S.index = index.json; S.qids = qids.json; S.base = base.json; S.sources = sources.json.sources;
     S.bufs.set('base', base.buf); S.bufs.set('qids', qids.buf);
     const bad = S.layers.layers.map(l => M.readLayer(l)).filter(r => !r.ok);
-    for (const b of bad) S.notes.push(`The layer "${b.entry?.id}" is not well formed: ${b.errors.join('; ')}`);
-    for (const a of S.layers.absent || []) { const r = M.readAbsent(a); if (!r.ok) S.notes.push(`The line for "${a?.id}" is not well formed: ${r.errors.join('; ')}`); }
+    // Kept apart from the recipe's notes, which each new recipe begins again (C7 (i)).
+    for (const b of bad) S.catNotes.push(`The layer "${b.entry?.id}" is not well formed: ${b.errors.join('; ')}`);
+    for (const a of S.layers.absent || []) { const r = M.readAbsent(a); if (!r.ok) S.catNotes.push(`The line for "${a?.id}" is not well formed: ${r.errors.join('; ')}`); }
     // The layer list (stage S5a): a switch moved writes the recipe's layer keys and draws the frame again.
     // borders: the frame's Cliopatria borders and VM's crosswalk, on which a layer of stage S5b draws each state of its year.
     // battles: the battles drawn at the frame, so a click on one opens the layer view's pick panel (second review X6).
@@ -936,11 +1031,25 @@ async function init() {
       S.R = { ...S.R, ...S.lv.recipe() };
       // The battles' file failing to load turns their switch off again and says so in the list's note; the frame is
       // drawn either way (second review X4, 20 November 2026).
-      if (S.frame != null) ensureBattles().catch(e => { S.lv.off('battles', `The battles could not load (${e.message}), so their switch is off again.`); S.R = { ...S.R, ...S.lv.recipe() }; })
-        .then(() => setFrame(S.frame, { start: S.start, source: 'layer' })).then(() => { if (focus) document.getElementById(focus)?.focus({ preventScroll: true }); });
-    } });
+      // Only while the view the switch was moved in is still the latest: a newer address (Back, a link, Kino) that came
+      // while the battles were read is never given their note, their switch put off, a frame drawn or the focus moved
+      // (a reader of 4 December 2026: C7 (e) had mended only the recipe's path).
+      const gen = S.recipeSeq;
+      if (S.frame != null) ensureBattles().catch(e => { if (gen !== S.recipeSeq) return; S.lv.off('battles', `The battles could not load (${e.message}), so their switch is off again.`); S.R = { ...S.R, ...S.lv.recipe() }; })
+        .then(() => (gen === S.recipeSeq ? setFrame(S.frame, { start: S.start, source: 'layer' }) : null))
+        .then(() => { if (focus && gen === S.recipeSeq) document.getElementById(focus)?.focus({ preventScroll: true }); });
+    },
+    // A layer's "Go to <year>, its nearest year" (ruling of 29 November 2026, row 3): the move, then the focus back on
+    // its switch (the button goes once the layer holds the year shown).
+    onGoto: (y, o) => goYear(y, o).then(() => document.getElementById(`ly-${o.layer}`)?.focus({ preventScroll: true })),
+    // A country's values in words chosen (row 6): the page's published state says which, and what was said.
+    onReadout: () => { if (window.omniState.ready) publish(); },
+    // The legend folded (on a phone, in the reader's frame) when a country is clicked on the map: it is opened, so its
+    // values are seen and said (a reader of 4 December 2026).
+    onReveal: () => { if ($('#legend-fold').getAttribute('aria-expanded') !== 'true') $('#legend-fold').click(); } });
     S.lv.init(S.layers);
     S.lv.wire($('#layers-body'));
+    S.lv.wireLegend($('#legend-body')); // a country's values in words, under a by-country fill (row 6)
   } catch (e) {
     $('#meta').innerHTML = `<span>The Omni-Map's data could not load: ${esc(e.message)}</span>`;
     window.omniState = { ready: true, error: e.message };
@@ -959,7 +1068,8 @@ async function init() {
 function wire() {
   $('#zoom-in').addEventListener('click', () => S.map?.zoomBy(1));
   $('#zoom-out').addEventListener('click', () => S.map?.zoomBy(-1));
-  $('#fit').addEventListener('click', () => { if (S.frame != null) setFrame(S.frame, { start: S.start, fit: true, source: 'fit' }); });
+  // "Fit to the view" stands over a focus still reading (C7 (d), as a newer address does).
+  $('#fit').addEventListener('click', () => { S.focus?.cancel?.(); if (S.frame != null) setFrame(S.frame, { start: S.start, fit: true, source: 'fit' }); });
   $('#legend-fold').addEventListener('click', e => {
     const open = e.currentTarget.getAttribute('aria-expanded') !== 'true';
     e.currentTarget.setAttribute('aria-expanded', String(open)); e.currentTarget.textContent = open ? 'Hide' : 'Show';

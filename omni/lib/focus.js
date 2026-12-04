@@ -6,14 +6,17 @@
 
    const f = listenFocus({ getFile, data, map: () => S.map, home: () => S.box, qid: q => <GeoJSON | [lon, lat] | null>,
      prepare: async qids => {} })   prepare reads what qid() needs first (a Q-id's lake record not yet loaded)
-   f.state()   { focused: box | null, countries, at }  for window.omniState */
+   f.state()   { focused: box | null, countries, at }  for window.omniState
+   f.cancel()  a newer address (or "Fit to the view") has fitted the map: a focus still reading changes nothing (C7 (d)),
+               and no earlier focus is given as the map's
+   f.fits()    how many focuses have fitted the map (an address that finishes after a newer focus leaves its fit alone) */
 export function listenFocus({ getFile, data, map, home, qid = () => null, prepare = async () => {} }) {
   const F = window.PRPFocus, M = window.PRPMap;
   let fc = null, focused = null, countries = [], at = null;
   // Each focus and each reset takes the next number; a focus whose reads (the shapes, a Q-id's record) finish after a
   // newer focus or a reset changes nothing (third reading, 20 November 2026).
-  let ask = 0;
-  if (!F) return { state: () => ({ focused: null, countries: [], at: null }) };
+  let ask = 0, fitted = 0;
+  if (!F) return { state: () => ({ focused: null, countries: [], at: null }), cancel: () => {}, fits: () => 0 };
   const shapes = async () => {
     if (fc) return fc;
     const t = await getFile(new URL('base/countries.topo.json', data).href);
@@ -34,7 +37,7 @@ export function listenFocus({ getFile, data, map, home, qid = () => null, prepar
       if (mine !== ask) return;
       const r = F.resolve(t, { country, qid });
       if (!r.box || !map()) return;
-      focused = r.box; countries = t.countries; at = new Date().toISOString();
+      focused = r.box; countries = t.countries; at = new Date().toISOString(); fitted++;
       map().fit(r.box, { padding: r.padding });
     },
     reset() {
@@ -43,5 +46,11 @@ export function listenFocus({ getFile, data, map, home, qid = () => null, prepar
       map()?.fit(home(), { padding: 40 });
     },
   });
-  return { state: () => ({ focused, countries: [...countries], at }) };
+  // A newer address draws its own view and fits the map to it: a focus whose reads finish after it changes nothing,
+  // as after a reset, and the map is not sent home (the newer view's own fit stands). From Codex's read of 85e50cf.
+  // As after a reset, the focus it stands over is no longer given as the map's (a reader of 4 December 2026: focused
+  // still named an earlier focus's box after a newer address).
+  // fits(): how many focuses have fitted the map; an address whose reads finish after a newer focus has fitted it
+  // leaves that fit alone (omni/app.js, the reverse of C7 (d), from the same reader).
+  return { state: () => ({ focused, countries: [...countries], at }), cancel() { ask++; focused = null; countries = []; }, fits: () => fitted };
 }

@@ -120,6 +120,215 @@ test('page: the Volatility score shows the last day of its year; prp:focus with 
   assert.deepEqual(errors, []);
 });
 
+// The outside opinion of 29 November 2026 (ruling, row 3): a layer switched on with nothing at the frame offers its own
+// nearest year on a button that names it; pressed, the map goes there, the slider is widened out loud, and the focus is
+// back on the layer's switch.
+test('page: a layer with nothing at the year shown offers "Go to 2026, its nearest year"; pressed, the map goes there and says so', PAGE, async t => {
+  const browser = await launch({ args: ['--mute-audio'] });
+  t.after(() => browser.close());
+  const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+  const { errors } = watch(page);
+  await page.goto(`${BASE}/omni/index.html#vr=1&t=2020..2024&at=2024&show=frame&step=y&base=plain&fill=gvi`, { waitUntil: 'domcontentloaded' });
+  await ready(page, 2024);
+  await settled(page, ['gvi']);
+  assert.match(await page.textContent('#ly-gvi-what'), /holds .* 2026; the map is at 2024/);
+  const btn = page.locator('#ly-gvi-goto');
+  assert.equal(await btn.textContent(), 'Go to 2026, its nearest year');
+  assert.equal(await btn.getAttribute('aria-label'), 'Go to 2026, its nearest year: Volatility score (by country, by day)');
+  assert.match(await page.textContent('#legend-summary'), /fill: Volatility score \(by country, by day\), nothing drawn at 2024\.$/);
+  // No other layer's line has a button: only a layer switched on that misses the frame.
+  assert.equal(await page.locator('#layers-body button[data-goto]').count(), 1);
+  await page.focus('#ly-gvi-goto');
+  await page.keyboard.press('Enter');
+  await ready(page, 2026);
+  const s = await settled(page, ['gvi']);
+  // Widened to the layer's own year and no further (a reader of 4 December 2026: it went to 3400 BC–AD 2026), never
+  // narrowed, and said.
+  assert.deepEqual(s.window, [2020, 2026], 'the slider widened to 2026 alone');
+  await page.waitForFunction(() => /^At 2026, the first year Volatility score \(by country, by day\) holds; it is outside this view's years, 2020–2024, so the slider now shows /.test(document.querySelector('#play-note').textContent), null, { timeout: 30000 });
+  assert.equal(await page.textContent('#play-note'), 'At 2026, the first year Volatility score (by country, by day) holds; it is outside this view\'s years, 2020–2024, so the slider now shows 2020–2026, this view\'s years widened to 2026.');
+  assert.equal(await page.evaluate(() => document.activeElement?.id), 'ly-gvi', 'the focus is back on the layer\'s switch');
+  assert.equal(await page.locator('#ly-gvi-goto').count(), 0, 'the layer now holds the year: no button');
+  assert.match(await page.textContent('#legend-summary'), /fill: Volatility score \(by country, by day\), data of 2026, status: /);
+  assert.deepEqual(errors, []);
+});
+
+// Row 6: a country's values on a World Bank fill, in words: chosen from a list (the route without WebGL, or by keyboard)
+// or by a click on the map; a year with no value is said to have none, never a zero; no chart.
+test('page: a World Bank fill gives a country\'s values in words from a list, with WebGL and without; a year with no value says so', PAGE, async t => {
+  const browser = await launch({ args: ['--mute-audio'] });
+  t.after(() => browser.close());
+  const series = async page => page.evaluate(() => fetch('data/layers/wb/AG.LND.FRST.ZS.json').then(r => r.json()));
+  const view = 'vr=1&t=1990..2024&at=2010&show=frame&step=y&base=plain&fill=wb:AG.LND.FRST.ZS';
+  for (const webgl of [true, false]) {
+    const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+    if (!webgl) await ctx.addInitScript(() => { const g = HTMLCanvasElement.prototype.getContext; HTMLCanvasElement.prototype.getContext = function (k, ...a) { return /webgl/i.test(k) ? null : g.call(this, k, ...a); }; });
+    const page = await ctx.newPage();
+    const { errors } = watch(page);
+    await page.goto(`${BASE}/omni/index.html#${view}`, { waitUntil: 'domcontentloaded' });
+    await ready(page, 2010);
+    await settled(page, ['wb-ag-lnd-frst-zs']);
+    assert.equal(await page.evaluate(() => window.omniState.webgl), webgl);
+    const s = await series(page), v = (iso, y) => s.values[iso][s.years.indexOf(y)];
+    // The list: every economy with a value, by name, no aggregate.
+    const opts = await page.$$eval('#ly-readout-country option', os => os.map(o => o.value).filter(Boolean));
+    assert.ok(opts.includes('IRL') && opts.includes('ARM'), `${opts.length} economies`);
+    assert.ok(!opts.some(o => o in s.aggregates), 'no aggregate');
+    await page.click('.om-readout > summary');
+    await page.selectOption('#ly-readout-country', 'IRL');
+    await page.waitForFunction(() => window.omniState.lv?.readout?.iso3 === 'IRL', null, { timeout: 30000 });
+    const text = await page.textContent('#ly-readout');
+    const f = n => String(Number(n.toPrecision(4)));
+    assert.ok(text.startsWith(`Ireland, 2010: ${f(v('IRL', 2010))}% of land area. First value: 1990, ${f(v('IRL', 1990))}% of land area; last: 2024, ${f(v('IRL', 2024))}% of land area; change from 1990 to 2024: +`), text);
+    assert.equal(await page.getAttribute('#ly-readout', 'role'), 'status');
+    assert.equal((await page.evaluate(() => window.omniState.lv.readout.text)), text);
+    if (webgl) {
+      // A click on a country on the map gives the same words: the map fitted to France, a click at its middle.
+      await page.waitForFunction(() => typeof window.omniFocus === 'function', null, { timeout: 30000 });
+      await page.evaluate(() => window.dispatchEvent(new CustomEvent('prp:focus', { detail: { countries: ['FRA'] } })));
+      await page.waitForFunction(() => window.omniFocus().focused, null, { timeout: 30000 });
+      await page.waitForTimeout(1500);
+      const r = await page.locator('#map canvas').boundingBox();
+      await page.mouse.click(r.x + r.width / 2, r.y + r.height / 2);
+      await page.waitForFunction(() => window.omniState.lv?.readout?.iso3 === 'FRA', null, { timeout: 30000 });
+      assert.match(await page.textContent('#ly-readout'), /^France, 2010: /);
+      assert.equal(await page.evaluate(() => document.querySelector('#ly-readout-country').value), 'FRA');
+    }
+    // Another year: the readout follows the frame; a year with no value has none.
+    await page.selectOption('#ly-readout-country', 'ARM');
+    await page.fill('#goto-year', '1990');
+    await page.press('#goto-year', 'Enter');
+    await ready(page, 1990);
+    await page.waitForFunction(() => /^Armenia, 1990: no value\. First value: /.test(document.querySelector('#ly-readout')?.textContent || ''), null, { timeout: 30000 });
+    assert.equal(await page.evaluate(() => document.querySelector('#ly-readout-country').value), 'ARM', 'the choice is kept across frames');
+    assert.equal(await page.locator('.om-readout canvas, .om-readout svg').count(), 0, 'no chart');
+    assert.deepEqual(errors, []);
+    await ctx.close();
+  }
+});
+
+// The readers of 4 December 2026 on row 6: a click on Taiwan gave its bare code and a blank list; the list lost its focus
+// at every frame; a frame outside the series' years had no readout; and on a phone (the legend folded) a click changed a
+// readout no one could see.
+test('page: row 6 mended: a place the series does not name, the focus kept across frames, a frame outside the series, and a click with the legend folded', PAGE, async t => {
+  const browser = await launch({ args: ['--mute-audio'] });
+  t.after(() => browser.close());
+  const view = 'vr=1&t=1990..2024&at=2010&show=frame&step=y&base=plain&fill=wb:AG.LND.FRST.ZS';
+  const clickMiddle = async page => {
+    const c = page.locator('#map canvas');
+    const r = await c.boundingBox();
+    await c.click({ position: { x: r.width / 2, y: r.height / 2 } });
+  };
+  const fitTo = async (page, iso) => {
+    await page.waitForFunction(() => typeof window.omniFocus === 'function', null, { timeout: 30000 });
+    await page.evaluate(c => window.dispatchEvent(new CustomEvent('prp:focus', { detail: { countries: [c] } })), iso);
+    await page.waitForFunction(c => (window.omniFocus().countries || []).includes(c) && window.omniFocus().focused, iso, { timeout: 30000 });
+    await page.waitForTimeout(1500);
+  };
+  // At 1440: Taiwan, which the forest series does not name, keeps the map's name, and the list shows it.
+  let page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+  let { errors } = watch(page);
+  await page.goto(`${BASE}/omni/index.html#${view}`, { waitUntil: 'domcontentloaded' });
+  await ready(page, 2010);
+  await settled(page, ['wb-ag-lnd-frst-zs']);
+  if (!(await page.evaluate(() => window.omniState.webgl))) { t.skip('no WebGL in this browser: the map click is not tested'); return; }
+  await fitTo(page, 'TWN');
+  await clickMiddle(page);
+  await page.waitForFunction(() => window.omniState.lv?.readout?.iso3 === 'TWN', null, { timeout: 30000 });
+  assert.match(await page.textContent('#ly-readout'), /^Taiwan: the series gives no value for it in any of its years \(1990 to 2024\)\.$/);
+  assert.equal(await page.evaluate(() => { const s = document.querySelector('#ly-readout-country'); return [s.value, s.selectedOptions[0]?.textContent].join('|'); }), 'TWN|Taiwan', 'the list shows Taiwan, not a blank');
+  // The list keeps its keyboard focus when the frame moves (the next frame drawn without moving the focus).
+  await page.selectOption('#ly-readout-country', 'IRL');
+  await page.focus('#ly-readout-country');
+  await page.evaluate(() => document.querySelector('#next').click());
+  await ready(page, 2011);
+  await page.waitForFunction(() => /^Ireland, 2011: /.test(document.querySelector('#ly-readout')?.textContent || ''), null, { timeout: 30000 });
+  assert.equal(await page.evaluate(() => document.activeElement?.id), 'ly-readout-country', 'the focus stays on the list');
+  // A frame outside the series' years: nothing drawn, the list and the readout stay, and the year has no value.
+  await page.fill('#goto-year', '1989');
+  await page.press('#goto-year', 'Enter');
+  await ready(page, 1989);
+  await page.waitForFunction(() => /^Ireland, 1989: no value \(the series holds 1990 to 2024\)\. First value: 1990, /.test(document.querySelector('#ly-readout')?.textContent || ''), null, { timeout: 30000 });
+  assert.ok(!(await page.evaluate(() => window.omniState.lv.drawn)).includes('wb-ag-lnd-frst-zs'), 'nothing of it drawn');
+  assert.deepEqual(errors, []);
+  await page.close();
+  // At 390, the legend folded: a click on France opens it, and the readout is seen. The reader asks for less motion, so
+  // the readout is brought into view at once (no smooth scroll), and its box is inside the viewport (the last reader of
+  // 4 December 2026: isVisible alone passed with the readout below the map and the time controls).
+  page = await browser.newPage({ viewport: { width: 390, height: 844 }, reducedMotion: 'reduce' });
+  ({ errors } = watch(page));
+  await page.goto(`${BASE}/omni/index.html#${view}`, { waitUntil: 'domcontentloaded' });
+  await ready(page, 2010);
+  await settled(page, ['wb-ag-lnd-frst-zs']);
+  assert.equal(await page.getAttribute('#legend-fold', 'aria-expanded'), 'false', 'folded on a phone');
+  assert.equal(await page.isHidden('#legend-body'), true);
+  await fitTo(page, 'FRA');
+  await clickMiddle(page);
+  await page.waitForFunction(() => window.omniState.lv?.readout?.iso3 === 'FRA', null, { timeout: 30000 });
+  assert.equal(await page.getAttribute('#legend-fold', 'aria-expanded'), 'true', 'the legend is opened');
+  assert.equal(await page.isVisible('#ly-readout'), true, 'the readout is seen');
+  // Brought into view at the next frame (no smooth scroll under reduced motion): its box inside the viewport.
+  // (A pixel's slack: scrolled to its nearest edge, the box can end a fraction of a pixel past the viewport's.)
+  const inView = () => { const r = document.querySelector('#ly-readout').getBoundingClientRect(); return r.height > 0 && r.top >= 0 && r.bottom <= innerHeight + 1 && r.left >= 0 && r.right <= innerWidth; };
+  await page.waitForFunction(inView, null, { timeout: 5000 }).catch(() => {});
+  const box = await page.evaluate(() => { const r = document.querySelector('#ly-readout').getBoundingClientRect(); return { top: r.top, bottom: r.bottom, h: innerHeight, w: innerWidth, left: r.left, right: r.right }; });
+  assert.ok(box.top >= 0 && box.bottom <= box.h + 1 && box.left >= 0 && box.right <= box.w && box.bottom > box.top, `the readout's box is inside the viewport (${JSON.stringify(box)})`);
+  assert.match(await page.textContent('#ly-readout'), /^France, 2010: /);
+  // The keyboard focus stays where the click put it (the map's canvas), never moved into the legend.
+  assert.equal(await page.evaluate(() => document.activeElement?.tagName), 'CANVAS', 'the keyboard focus is not moved');
+  assert.equal(await page.evaluate(() => document.querySelector('#legend').contains(document.activeElement)), false);
+  assert.deepEqual(errors, []);
+  await page.close();
+});
+
+// The last reader of 4 December 2026 on row 6: a click on Somaliland (one of the two shapes of the countries with no
+// ISO3, with N. Cyprus) under a by-country fill did nothing; and the readout's disclosure opened again at every frame,
+// so a reader could not keep it closed.
+test('page: a shape with no ISO3 gives its map name and no value; the readout closed by the reader stays closed over Next', PAGE, async t => {
+  const browser = await launch({ args: ['--mute-audio'] });
+  t.after(() => browser.close());
+  const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+  const { errors } = watch(page);
+  await page.goto(`${BASE}/omni/index.html#vr=1&t=1990..2024&at=2010&show=frame&step=y&base=plain&fill=wb:AG.LND.FRST.ZS`, { waitUntil: 'domcontentloaded' });
+  await ready(page, 2010);
+  await settled(page, ['wb-ag-lnd-frst-zs']);
+  if (!(await page.evaluate(() => window.omniState.webgl))) { t.skip('no WebGL in this browser: the map click is not tested'); return; }
+  const isOpen = () => page.evaluate(() => document.querySelector('details.om-readout')?.open ?? null);
+  assert.equal(await isOpen(), false, 'closed while no country is chosen');
+  // Somaliland: the map fitted to a box inside it, a click at the map's middle.
+  await page.waitForFunction(() => typeof window.omniFocus === 'function', null, { timeout: 30000 });
+  await page.evaluate(() => window.dispatchEvent(new CustomEvent('prp:focus', { detail: { bbox: [45.0, 9.4, 46.0, 10.2] } })));
+  await page.waitForFunction(() => window.omniFocus().focused, null, { timeout: 30000 });
+  await page.waitForTimeout(1500);
+  const clickMiddle = async () => { const c = page.locator('#map canvas'); const r = await c.boundingBox(); await c.click({ position: { x: r.width / 2, y: r.height / 2 } }); };
+  await clickMiddle();
+  await page.waitForFunction(() => window.omniState.lv?.readout?.place === 'ne-SOL', null, { timeout: 30000 });
+  assert.equal(await page.evaluate(() => window.omniState.lv.readout.iso3), null, 'no code is given for it');
+  assert.equal(await page.textContent('#ly-readout'), 'Somaliland: the series gives no value for it in any of its years (1990 to 2024).');
+  assert.equal(await page.evaluate(() => { const s = document.querySelector('#ly-readout-country'); return [s.value, s.selectedOptions[0]?.textContent].join('|'); }), 'ne-SOL|Somaliland', 'the list shows Somaliland');
+  assert.equal(await isOpen(), true, 'a choice on the map opens the readout');
+  await page.locator('#ly-readout-country').waitFor({ state: 'visible', timeout: 5000 });
+  // Closed by the reader: it stays closed at the next frame.
+  await page.click('.om-readout > summary');
+  assert.equal(await isOpen(), false);
+  await page.evaluate(() => document.querySelector('#next').click());
+  await ready(page, 2011);
+  assert.equal(await isOpen(), false, 'closed by the reader, it stays closed over Next');
+  assert.equal(await page.isVisible('#ly-readout-country'), false);
+  // Opened by the reader: it stays open.
+  await page.click('.om-readout > summary');
+  await page.evaluate(() => document.querySelector('#next').click());
+  await ready(page, 2012);
+  assert.equal(await isOpen(), true, 'opened by the reader, it stays open over Next');
+  // Closed again, then a new choice on the map: opened, since that is how the choice is seen.
+  await page.click('.om-readout > summary');
+  assert.equal(await isOpen(), false);
+  await clickMiddle();
+  await page.waitForFunction(() => document.querySelector('details.om-readout')?.open, null, { timeout: 30000 });
+  assert.equal(await page.evaluate(() => window.omniState.lv.readout.place), 'ne-SOL');
+  assert.deepEqual(errors, []);
+});
+
 test('page: a tagged name opens VM\'s card by pointer and keyboard; a modifier-click goes to Wikipedia; no sideways scroll at 390 and 360, light and dark', PAGE, async t => {
   const browser = await launch({ args: ['--mute-audio'] });
   t.after(() => browser.close());

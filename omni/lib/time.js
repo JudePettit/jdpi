@@ -13,7 +13,15 @@
      nextStop(stops, at, k)    the stop Play moves to: the first at least k years after `at`; the last stop when that
                                passes it; null at the last stop (Play stops there)
      keepFiles(order, keep, n) which decoded borders files to let go of: all but the n most recently used, never one
-                               in `keep` (the frame's, and the next ones Play needs) */
+                               in `keep` (the frame's, and the next ones Play needs)
+     reachOf(held, spans)      the spans the slider can be widened to: the borders VM holds and the years of each layer
+                               switched on ([{ from, to, … }], each kept apart, with its own fields); [] when none
+     gotoPlan(y, { win, reach }) what a year typed in "Go to year" (or a layer's own year) does: { go, t, by }. Inside
+                               the view's years it goes there, whatever the borders hold (go, t null); outside them and
+                               inside one or more spans of reach (by: those spans) it goes there with the slider widened
+                               to t, the view's years and those spans together (never narrowed, and said on the page,
+                               never in silence); a year that no span holds is refused (go false). With near (a
+                               layer's own nearest year) t is the view's years and y alone, widened no further */
 import { addYears, yearsBetween } from '../../design/vm-dates.js';
 
 export function yearText(y, { bc = false } = {}) {
@@ -76,6 +84,29 @@ export function nextStop(stops, at, k) {
   const target = addYears(at, Math.max(1, k));
   const next = stops.find(y => y >= target);
   return next ?? last;
+}
+
+// The outside opinion of 29 November 2026 (ruling, row 2): "Go to year" refused any year outside the borders' span before
+// it looked at the window, so a view whose slider ran to 2026 (the Volatility score's year) still refused 2026.
+// Each span stays apart (the mender's reading of 4 December 2026): a year between the borders' last year and a layer's
+// first (2025, with the borders to 2024 and the Volatility score on, 2026 only) is held by neither and is refused, and the
+// slider is widened only to the spans that hold the year, so a layer's own year widens it to that year, not to every
+// year of the borders as well.
+const span = s => s && Number.isInteger(s.from) && Number.isInteger(s.to) && s.from <= s.to;
+export function reachOf(held, spans = []) {
+  return [held, ...(spans || [])].filter(span);
+}
+// near: a layer's own "Go to <year>, its nearest year" (the owner's row 3; the last reader of 4 December 2026 found the
+// button still widening to every year of the borders, 3400 BC–AD 2024, for a 1446–1514 view sent to 1961). The year is
+// still taken only where a span holds it, but the slider is widened only as far as that year: the view's years and the
+// year, never narrower than the view, never out to a whole span. "Go to year" typed by the reader keeps the rule above.
+export function gotoPlan(y, { win, reach = null, near = false } = {}) {
+  if (!Number.isInteger(y) || !span(win)) return { go: false, t: null, by: [] };
+  if (y >= win.from && y <= win.to) return { go: true, t: null, by: [] };
+  const by = (Array.isArray(reach) ? reach : [reach]).filter(s => span(s) && y >= s.from && y <= s.to);
+  if (!by.length) return { go: false, t: null, by: [] };
+  if (near) return { go: true, t: { from: Math.min(win.from, y), to: Math.max(win.to, y) }, by };
+  return { go: true, t: { from: Math.min(win.from, ...by.map(s => s.from)), to: Math.max(win.to, ...by.map(s => s.to)) }, by };
 }
 
 export function keepFiles(order, keep, n = 4) {

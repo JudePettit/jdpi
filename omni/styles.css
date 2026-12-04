@@ -53,6 +53,14 @@
 .om-b-state { color: var(--prp-text-2); display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .om-details summary { cursor: pointer; font-weight: 600; padding: 2px 0; }
 .om-outlines { max-height: 340px; overflow: auto; margin-top: 6px; }
+/* The battles' list is held to the same height (the outside opinion of 29 November 2026, ruling row 4): up to 300
+   battles listed in full put "Save this view" and "Cite this view" some 48,000 to 70,000 px down the page. Each battle
+   holds a link, so the keyboard reaches every one and the list scrolls to it. */
+.om-battles { max-height: 340px; overflow: auto; }
+/* A layer switched on that holds nothing at the frame: the button to its own nearest year (row 3); and a country's
+   values in words under a by-country fill (row 6). */
+.om-ly-go { margin: 4px 0 0 26px; }
+.om-readout .om-ly-filter { margin-left: 0; }
 .om-row { display: flex; width: 100%; justify-content: space-between; gap: 10px; padding: 3px 4px; border: 0; background: none; color: var(--prp-text);
   font: 13px/1.4 var(--prp-font-ui); text-align: left; border-radius: var(--prp-radius-sm); }
 button.om-row { cursor: pointer; }

@@ -11,7 +11,7 @@ import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { spawnSync } from 'node:child_process';
 import { pageTest, launch } from './tools/pages.mjs';
-import { classify, headline, parseDay, eventsFromItems, courtLevel, politicalCase } from '../calendar/scripts/current-events.mjs';
+import { classify, headline, parseDay, eventsFromItems, courtLevel, politicalCase, privateCharges } from '../calendar/scripts/current-events.mjs';
 import { countryOf, countryInText, normaliseCountry } from '../calendar/scripts/countries.mjs';
 import { parseDate, eventsFromList, referendumsFromCalendar, ballotsFromCalendar, infoboxDates, preferOwnDates, ownArticle } from '../calendar/scripts/wiki-lists.mjs';
 import { atlasElections, mergeBallots, resolveExpected } from '../calendar/scripts/outlook.mjs';
@@ -136,6 +136,334 @@ test('news classifier: a lower court counts in a political case with its own art
   assert.equal(courtLevel('An Azerbaijani military court'), 'trial court');
   assert.equal(courtLevel('The Seoul High Court'), 'lower court');
   assert.equal(courtLevel('A Spanish court'), 'lower court');
+});
+
+// The correction of 4 December 2026 (C13, from the ledger's WR-16 and the while-away file's third choice): a
+// politician's trial counts only on political or office-related charges, and England's High Court is not an apex court.
+// The item texts are the calendar's own (calendar/data/2020s.json, built from the Current events portal before this
+// correction); their links are reconstructed: the court's and the people's, and the party or office the old rule needed
+// to list them, as the data's level shows.
+test('news classifier: a politician\'s trial counts only on political or office-related charges (C13)', () => {
+  const day = (date, heading, body) => parseDay(date, `'''Law and crime'''\n${heading ? `*[[${heading}]]\n**` : '*'}${body} [https://example.com/report (AP)]`);
+  // A former party leader tried for sexual offences against children (22 June 2026): listed as a "lower court" ruling
+  // by the old rule (its own article, a party linked); a private matter, so left out now.
+  const donaldson = 'A British court finds former [[Democratic Unionist Party|DUP]] leader [[Jeffrey Donaldson]] guilty of all 18 charges, including one count of rape, in relation to two victims who were children at the time of the offense. In a related trial of the facts, the jury found that his wife, Eleanor, had aided and abetted five offenses.';
+  assert.deepEqual(eventsFromItems(day('2026-06-22', 'Trial of Jeffrey Donaldson', donaldson)), []);
+  assert.equal(politicalCase(day('2026-06-22', 'Trial of Jeffrey Donaldson', donaldson)[0]), false);
+  // What must still be listed: a former president's (South Korea's head of government) trial for abuse of power, a
+  // minister's for bribes, a former president's for crimes against humanity although the charge sheet also says murder.
+  const yoon = eventsFromItems(day('2026-04-29', 'Arrest of Yoon Suk Yeol', 'The [[Seoul High Court]] increases former South Korean [[President of South Korea|president]] [[Yoon Suk Yeol]]\'s sentence to seven years in prison for obstruction of justice and abuse of power, citing his use of presidential security personnel to interfere with his arrest and other actions.'));
+  assert.deepEqual(yoon.map(e => [e.type, e.level, e.country]), [['court', 'lower court', 'South Korea']]);
+  const abalos = eventsFromItems(day('2026-06-22', 'Koldo affair', 'A [[Judiciary of Spain|Spanish court]] sentences former [[Ministry of Transport (Spain)|transport minister]] [[José Luis Ábalos]] to 24 years in prison for taking bribes in connection with public contracts for face masks during the [[COVID-19 pandemic in Spain|COVID-19 pandemic]] in the country.'));
+  assert.deepEqual(abalos.map(e => [e.type, e.level]), [['court', 'lower court']]);
+  const assad = eventsFromItems(day('2026-08-11', 'Prosecution of Syrian civil war criminals', 'The Criminal Court in [[Damascus]], [[Syria]], sentences deposed [[President of Syria|president]] [[Bashar al-Assad]] and his brother [[Maher al-Assad|Maher]] to death in absentia, and former Daraa political security director Atef Najib in person, and issue international arrest warrants for all for premeditated murder and crimes against humanity.'));
+  assert.deepEqual(assad.map(e => [e.type, e.level]), [['court', 'trial court']]);
+  // A head of government's corruption trial (Euronews's headline of 26 November 2026, as the Briefing holds it) is a
+  // political case; and a head of government's corruption ruling is listed (the shape of the Jakarta item below, with a
+  // placeholder country and name: no such ruling is in the data).
+  assert.equal(politicalCase({ text: 'Judges in Netanyahu corruption trial urges dropping key charges', links: [{ target: 'Prime Minister of Israel' }], topics: [] }), true);
+  const headOfGovernment = eventsFromItems(day('2026-06-22', 'Trial of X Y', 'A court in Ruritania City sentences former [[Prime Minister of Ruritania|prime minister]] [[X Y]] to nine years in prison for corruption involving public procurement.'));
+  assert.deepEqual(headOfGovernment.map(e => [e.type, e.level]), [['court', 'lower court']]);
+  // The other ten lower-court rulings of 2026 in the data before this correction keep qualifying: none is private.
+  for (const text of [
+    'A high court in Seoul, South Korea, sentences former president Yoon Suk Yeol to five years in prison for obstructing justice and excluding cabinet members during his 2024 martial law declaration, while acquitting him of document forgery.',
+    'A district court in Nara, Japan, sentences Tetsuya Yamagami to life in prison for assassinating former prime minister Shinzo Abe in 2022.',
+    'A Greek court sentences four individuals, including Intellexa\'s Israel-based founder Tal Dilian, to eight years in prison for breaching data and violating privacy laws after they deployed the Predator spyware, targeting the mobile phones of more than 90 politicians, journalists, businesspeople, and military officials in 2022.',
+    'Philippine senator Jinggoy Estrada and former public works secretary Manuel Bonoan surrender to police after an anti-graft court orders their arrest on plunder charges related to an alleged ₱573-million (US$9.3-million) corruption scheme involving flood control projects.',
+    'A Spanish court orders Begoña Gómez, the wife of prime minister Pedro Sánchez, to stand trial on corruption-related charges, confiscates her passport, and restricts her international travel pending proceedings.',
+    'A district court in Kathmandu, Nepal, sentences former deputy prime minister Top Bahadur Rayamajhi to four years in prison and former home minister Bal Krishna Khand to two years for roles in forging documents for a fraudulent Bhutanese refugee resettlement scheme.',
+    'A court in Jakarta, Indonesia, reduces former education minister and Gojek co-founder Nadiem Makarim\'s prison sentence from 10 to nine years for corruption involving Chromebook procurement, while lowering restitution from Rp809 billion (US$45 million) to Rp548 billion ($30 million).',
+  ]) {
+    assert.equal(privateCharges(text), false, text);
+  }
+  assert.equal(privateCharges(donaldson), true);
+  // A private charge beside a political one keeps the case in; a private one alone, with no politician, was never in.
+  assert.equal(privateCharges('A court convicts a former minister of corruption and of drink-driving.'), false);
+  assert.equal(politicalCase({ text: 'A court convicts two activists of sedition.', links: [], topics: [] }), true);
+  const noPolitician = { text: 'A court convicts a businessman of rape.', links: [], topics: [] };
+  assert.equal(politicalCase(noPolitician), false);
+  assert.deepEqual(eventsFromItems(day('2026-06-22', 'Trial of X Y', 'A court convicts businessman [[X Y]] of rape.')), []);
+});
+
+// The rule as settled on 4 December 2026 (C13, the main session's decision): the private class is short and read
+// narrowly, and a political or office-related charge anywhere in the item keeps the case listed. Murder, manslaughter
+// and kidnapping are not private in themselves; neither are tax evasion, assault, stalking or dangerous driving. Each
+// private form is paired with its near neighbour, which stays listed. Placeholder names only ("Ruritania", "X Y", "A B"):
+// no such ruling is in the data.
+test('news classifier: the private class is narrow; a political word anywhere keeps the case (C13)', () => {
+  const day = (date, heading, body) => parseDay(date, `'''Law and crime'''\n${heading ? `*[[${heading}]]\n**` : '*'}${body} [https://example.com/report (AP)]`);
+  const listed = body => eventsFromItems(day('2026-06-22', 'Trial of X Y', body)).map(e => [e.type, e.level]);
+  const kept = body => assert.deepEqual(listed(body), [['court', 'lower court']], body);
+  const dropped = body => assert.deepEqual(listed(body), [], body);
+  const P = '[[President of Ruritania|president]] [[X Y]]', PM = '[[Prime Minister of Ruritania|prime minister]] [[X Y]]';
+  const MP = '[[Member of Parliament (Ruritania)|MP]] [[X Y]]', MAYOR = '[[Mayor of Ruritania City|mayor]] [[X Y]]';
+  const MIN = '[[Minister of the Interior (Ruritania)|interior minister]] [[X Y]]';
+  // (a) A sexual offence alone is private; beside a charge of fraud on public funds, embezzlement or bribery it is not,
+  // and a political word anywhere (what he says of the trial included) keeps the case.
+  dropped(`A court convicts former ${PM} of rape.`);
+  kept(`A court convicts former ${PM} of rape and of making false claims for public funds.`);
+  kept(`A court convicts former ${PM} of rape and of the reported embezzlement of public funds.`);
+  kept(`A court convicts ${MP} of sexual assault and of bribing a witness.`);
+  kept(`A court convicts former ${PM} of rape; he calls the verdict a coup against him.`);
+  kept(`A court convicts former ${PM} of rape; he says the trial is a coup.`);
+  dropped(`A court convicts ${MP} of sexually assaulting a woman at a party rally.`);
+  // (b) Offences against children; posts about grooming gangs are not grooming, and inciting hatred is political.
+  dropped(`A court convicts former ${MP} of possessing indecent images of children.`);
+  dropped(`A court convicts former ${MP} of grooming a 15-year-old girl.`);
+  kept(`A court convicts former ${MP} of inciting racial hatred in posts about grooming gangs.`);
+  kept(`A court convicts former ${MP} of child abuse and abuse of power.`);
+  // (c) Domestic abuse, and (d) drink-driving; dangerous driving is not in the class.
+  dropped(`A court convicts ${MAYOR} of domestic violence.`);
+  kept(`A court convicts ${MAYOR} of domestic abuse and bribery.`);
+  dropped(`A court convicts ${MAYOR} of drink-driving.`);
+  dropped(`A court convicts former ${MP} of drink-driving and the killing of two pedestrians.`);
+  kept(`A court convicts ${MAYOR} of causing death by dangerous driving.`);
+  // (e) The possession or use of drugs, by a mayor or a head of state; never trafficking, smuggling, dealing or
+  // possession with intent to supply. A head of state's drug trafficking trial stays listed.
+  dropped(`A court convicts ${MAYOR} of possession of cocaine.`);
+  dropped(`A court convicts ${MAYOR} of taking cocaine at a party.`);
+  dropped(`A court convicts former ${P} of cocaine possession.`);
+  kept(`A federal court convicts former ${P} of drug trafficking and narco-terrorism.`);
+  kept(`A court convicts former ${P} of drug trafficking and sexual assault.`);
+  kept(`A court convicts ${MAYOR} of possession of cocaine with intent to distribute.`);
+  kept(`A court convicts ${MAYOR} of possession of narcotics for the purpose of trafficking.`);
+  kept(`A court convicts ${MAYOR} of drug dealing.`);
+  kept(`A court convicts ${MAYOR} of smuggling cocaine.`);
+  kept(`A court convicts former ${P} of taking cocaine shipments through the presidential hangar.`);
+  // (f) The killing, assault or torture of the accused's own family member or partner, named as such. Anyone else's
+  // killing is not private in itself: murder and kidnapping, the murder of a dissident or of a child, a senator's wife,
+  // the torture of detainees.
+  dropped(`A court convicts former ${MIN} of the murder of his wife.`);
+  dropped(`A court convicts former ${MIN} of beating his wife.`);
+  dropped(`A court convicts former ${MIN} of the torture of his stepdaughter.`);
+  dropped(`A court convicts former ${MIN} of the murder of a member of his family.`);
+  kept(`A court sentences former ${P} to 25 years in prison for murder and kidnapping.`);
+  kept(`A court convicts former ${MIN} of the murder of dissident [[A B]].`);
+  kept(`A court convicts former ${MIN} of the murder of a protester.`);
+  kept(`A court convicts former ${MIN} of the murder of a senator's wife.`);
+  kept(`A court convicts former ${MIN} of the murder of the wife of a senator.`);
+  kept(`A court convicts former ${MP} of murdering 12-year-old [[A B]].`);
+  kept(`A court convicts former ${MP} of the murders of 2 people.`);
+  kept(`A court convicts former ${MIN} of the torture of detainees.`);
+  // Outside the class altogether: tax evasion, assault, stalking.
+  kept(`A court convicts former ${PM} of tax evasion on income from his private business.`);
+  kept(`A court convicts ${MP} of assault after a fight in a nightclub.`);
+  kept(`A court convicts ${MP} of stalking his former partner.`);
+  assert.equal(privateCharges('A court convicts former minister X Y of the murder of his wife.'), true);
+  assert.equal(privateCharges('A court convicts former minister X Y of the murder of a senator\'s wife.'), false);
+  assert.equal(privateCharges('A court convicts a former MP of seditious conspiracy and assault.'), false);
+});
+
+// The private class counts only where the item names it as a charge (the round-4 reader's points of 4 December 2026,
+// R1 to R7): a private word elsewhere (a policy's subject, what was said, an office-related act about a private
+// offence, someone else's family, drug money) leaves a political case listed, as it was before C13. And the edges of
+// the class, each with the form it must not take in: corruption of minors and corruption, abuse of a position of trust
+// and abuse of position, a son and a son's teacher, a private charge beside torture. Placeholder names only.
+test('news classifier: a private offence counts only as the charge itself (C13)', () => {
+  const day = (date, heading, body) => parseDay(date, `'''Law and crime'''\n${heading ? `*[[${heading}]]\n**` : '*'}${body} [https://example.com/report (AP)]`);
+  const listed = (heading, body) => eventsFromItems(day('2026-06-22', heading, body)).map(e => [e.type, e.level]);
+  const kept = (body, heading = 'Trial of X Y') => assert.deepEqual(listed(heading, body), [['court', 'lower court']], body);
+  const dropped = body => assert.deepEqual(listed('Trial of X Y', body), [], body);
+  const P = '[[President of Ruritania|President]] [[X Y]]', MP = '[[Member of Parliament (Ruritania)|MP]] [[X Y]]';
+  const MIN = '[[Minister of the Interior (Ruritania)|interior minister]] [[X Y]]', LEADER = '[[Ruritanian People\'s Party|opposition leader]] [[X Y]]';
+  // R1: rulings on a policy, a pardon or a disclosure, where no one is tried for the private offence.
+  kept(`A federal judge blocks ${P}'s administration's cuts to domestic violence shelters.`, 'A B v. Ruritania');
+  kept(`A court annuls a pardon by ${P} of a man convicted of child sexual abuse.`, 'A B v. Ruritania');
+  kept(`A judge blocks a rule of ${P}'s administration barring asylum for victims of domestic violence.`, 'A B v. Ruritania');
+  kept(`A federal judge orders the release of grand jury transcripts in the case of convicted child sex offender [[A B]], at the request of ${MP}.`, 'United States v. A B');
+  kept(`A court strikes down a decree of ${P} criminalising possession of cannabis for personal use.`, 'A B v. Ruritania');
+  // R2: defamation, where the private word is what was said; R3: an office-related act about a private offence.
+  kept(`A court convicts ${LEADER} of defaming the president by accusing him of rape.`);
+  kept(`A court convicts ${MP} of slander for saying the prime minister's son took cocaine.`);
+  kept(`A court convicts former ${MIN} of covering up child sexual abuse in state care homes.`);
+  kept(`A court convicts former ${MIN} of obstructing a rape investigation.`);
+  kept(`A court convicts former ${MIN} of misleading parliament over the grooming gangs inquiry.`);
+  dropped(`A court convicts former ${MIN} of rape.`);
+  dropped(`A court sentences former ${MIN} to six years in prison for rape.`);
+  dropped(`A court convicts former ${MIN} and jails him for six years for the rape of a woman.`);
+  dropped('A court convicts former [[Minister of the Interior (Ruritania)|Minister of the Interior]] [[X Y]] of rape.');
+  dropped(`A court finds former ${MIN} guilty of two counts of sexual assault.`);
+  // R4 and R5: someone else's family, or a partner who is not family.
+  kept(`A court convicts former ${MIN} of the murder of Mayor [[A B]], his wife and their driver.`);
+  kept(`A court convicts former ${MIN} of the murder of [[A B]], his wife.`);
+  kept(`A court convicts former ${MIN} of the murder of his business partner.`);
+  kept(`A court convicts former ${MIN} of attacking [[A B]], her husband and two opposition activists.`);
+  kept(`A court convicts former ${MIN} of the murder of his son's teacher.`);
+  dropped(`A court convicts former ${MIN} of the murder of his son.`);
+  dropped(`A court convicts former ${MIN} of murdering his 14-year-old stepdaughter.`);
+  // R6: drug money, and drugs as a means; R7: a name that spells a private token.
+  kept(`A court convicts former ${P} of taking drug money to fund his campaign.`);
+  kept(`A court convicts former ${P} of possession of drug money.`);
+  kept(`A court sentences ${MP} for using drugs seized by police to frame opposition activists.`);
+  kept('A court in [[Politics of Ruritania|Ruritania]] sentences activist [[X Y]] to four years for picking quarrels, the Dui Hua Foundation reports.');
+  // The edges of the class: corruption of minors is private, corruption is political; abuse of position of trust is
+  // private, abuse of position is political; a private charge beside torture stays listed.
+  dropped(`A court convicts former ${MP} of corruption of minors.`);
+  kept(`A court convicts former ${MP} of corruption.`);
+  dropped(`A court convicts former ${MP} of abuse of position of trust.`);
+  kept(`A court convicts former ${MP} of abuse of position.`);
+  kept(`A court convicts former ${MIN} of rape and torture of detainees.`);
+  dropped(`A court convicts former ${MIN} of rape and torture of his wife.`);
+  // The last reader's REG1 to REG3 (4 December 2026): someone else's earlier case, named with a noun, a past form or a
+  // "who" clause, is not this item's charge. A pardon, a commutation, a disclosure, a policy and a politician's own
+  // contempt about another's trial are acts of office and stay listed, as the last commit listed them.
+  kept(`A federal judge rules that ${P}'s pardon of A B, who was convicted of sexual abuse of a minor, is valid.`, 'United States v. A B');
+  kept(`A court annuls the pardon granted by ${P} to A B, who was serving a sentence for rape.`, 'A B v. Ruritania');
+  kept(`A court annuls the pardon granted by ${P} to A B, who is charged with rape.`, 'A B v. Ruritania');
+  kept(`A court annuls the pardon granted by ${P} to A B, who was found guilty of rape.`, 'A B v. Ruritania');
+  kept(`A court rules that ${P} acted unlawfully in commuting the sentences of 12 men jailed for rape.`, 'A B v. Ruritania');
+  kept(`A court annuls ${P}'s pardon of soldier A B, whose conviction for rape was upheld in 2020.`, 'A B v. Ruritania');
+  kept(`A court orders the release of files from the 2008 prosecution of A B for rape, at the request of ${MP}.`, 'A B v. Ruritania');
+  kept(`A court orders ${P} to release his correspondence with A B, who was charged with rape in 2019.`, 'A B v. Ruritania');
+  kept(`A court rules that ${MIN}'s order suspending trials for sexual offences during the strike is unlawful.`, 'A B v. Ruritania');
+  kept(`A court convicts ${MP} of contempt of court for naming the complainant in the trial of a footballer for rape.`);
+  kept(`A court convicts former ${MIN} of intimidating witnesses in the prosecution of his son for drink-driving.`);
+  kept(`A court sentences ${LEADER} to a fine for publishing the name of a witness in a trial on rape charges.`);
+  // The item's own verdict, in the present, is still read: with a verb, with "is … ", with "guilty", after a "who" clause
+  // that has closed.
+  // (The final review of 4 December 2026: these are asked of the rule itself, since an item with no court's ruling in
+  // it is listed by neither commit; the two after them are whole items, where "rules that" opens no relative clause.)
+  for (const own of ['Former interior minister X Y is convicted of rape.', 'Former interior minister X Y is sentenced to six years in prison for sexual assault.',
+    'Former interior minister X Y is charged with possession of cocaine.', 'A court tries former interior minister X Y for drink-driving.',
+    'Former interior minister X Y, who served from 2010 to 2014, is found guilty of rape.']) assert.equal(privateCharges(own), true, own);
+  dropped(`A court rules that former ${MIN} is guilty of rape.`);
+  dropped(`A court rules that former ${MIN}, who served from 2010 to 2014, is guilty of rape.`);
+  // A past form is someone else's earlier case outside a "who" clause too.
+  assert.equal(privateCharges('A court annuls the pardon of soldier A B, granted after he was convicted of rape.'), false);
+  kept(`A court annuls ${P}'s pardon of soldier A B, granted after he was convicted of rape.`, 'A B v. Ruritania');
+  // The final review's two classes. (1) A policy, decree or order described in a "that" or "which" clause is an act of
+  // office, not the item's charge.
+  kept(`A court rules that the policy of ${P} that jails migrants for drug possession is unlawful.`, 'A B v. Ruritania');
+  kept(`A court strikes down ${P}'s decree that imprisons drug users for possession of cannabis.`, 'A B v. Ruritania');
+  kept(`A judge blocks a law signed by ${P} under which the state prosecutes doctors for drug use.`, 'A B v. Ruritania');
+  // (2) A private charge in a political setting: the victim (an opponent, a journalist, a protester, a detainee), the
+  // use of an office, or what the verdict does to an election.
+  kept(`A court convicts ${LEADER} of drug possession, disqualifying him from the presidential election.`);
+  kept(`A court acquits former ${MIN} of rape, clearing the way for his candidacy.`);
+  kept(`A court convicts former ${MIN} of the rape of detainees held after the 2019 protests.`);
+  kept(`A court sentences former ${MIN} to 20 years for the sexual abuse of protesters in police custody.`);
+  kept(`A court convicts ${MP} of rape and of using his office to silence the victim.`);
+  kept(`A court convicts former ${MIN} of the rape and kidnapping of a journalist who investigated his government.`);
+  for (const [text, want] of [['A court convicts former minister X Y of rape.', true], ['A court convicts former minister X Y of the rape of a journalist.', false],
+    ['A court convicts former minister X Y of rape, ending his candidacy.', false], ['A court convicts former minister X Y of rape at his office party.', false]]) assert.equal(privateCharges(text), want, text);
+  // The small fault taken with it: a private trial said only with a noun is read as the last commit read it.
+  kept(`A court upholds the conviction of former ${MIN} for domestic violence.`);
+  kept(`A court orders a retrial of former ${MIN} on rape charges.`);
+});
+
+// England's High Court is not an apex court when the item identifies it as England's (it links England's court's
+// article, or names England, Wales, the United Kingdom, Britain or London, or a British minister; in an item that names
+// Israel, only the link, England, Wales, the Home Office or a British minister). A bare, unlinked "High Court of
+// Justice" with no British sign is read as before: Israel's court is called so. The High Court of
+// Australia and Romania's High Court of Cassation and Justice are apex courts by name and by link. Placeholder wording
+// and names only: no such ruling is in the data.
+test('news classifier: England\'s High Court only when identified as England\'s; Australia\'s and Romania\'s by name and by link (C13)', () => {
+  const day = (date, heading, body) => parseDay(date, `'''Law and crime'''\n${heading ? `*[[${heading}]]\n**` : '*'}${body} [https://example.com/report (AP)]`);
+  const result = text => (c => [c?.type, c?.level])(classify(day('2026-05-14', null, text)[0]));
+  const apex = text => assert.deepEqual(result(text), ['court', undefined], text);
+  const none = text => assert.equal(classify(day('2026-05-14', null, text)[0]), null, text);
+  // A bare "High Court of Justice" with no British sign: an apex court's ruling, as before.
+  apex('The High Court of Justice orders the army to allow aid into the [[Gaza Strip]].');
+  apex('The High Court of Justice in Jerusalem orders the government to explain the dismissal of the attorney general.');
+  // Identified as England's: by its link, by a place or a country, by a British minister.
+  none('The [[High Court of Justice]] rules that arms export licences for [[Israel]] are lawful.');
+  none('The High Court of Justice in London rules that the government acted unlawfully.');
+  none('The High Court of Justice of England and Wales rules that the government acted unlawfully.');
+  none('The High Court of Justice of England and Wales rules that British arms sales to [[Israel]] are lawful.');
+  // In an item that names Israel, Gaza, the West Bank or Jerusalem, Britain, British, London and the United Kingdom are
+  // as often what an Israeli ruling is about: the court is read as before (the round-4 reader's R8).
+  apex('The High Court of Justice orders the army to allow British journalists into the [[Gaza Strip]].');
+  apex('The High Court of Justice rules that the [[Israel Defense Forces]] must explain the killing of a British aid worker.');
+  apex('The High Court of Justice rejects a petition by a London-based rights group on the [[West Bank]] barrier.');
+  apex('The High Court of Justice orders the government to allow aid from the [[United Kingdom]] into the [[Gaza Strip]].');
+  // Australia's and Israel's high courts by their unlinked names.
+  apex('Australia\'s High Court rules that a federal law is invalid.');
+  apex('The Australian High Court rules that a federal law is invalid.');
+  apex('Israel\'s High Court orders the army to allow aid into the [[Gaza Strip]].');
+  apex('The Israeli High Court rejects a petition by a London-based rights group.');
+  none('The High Court of Justice rules that a decision of the Home Secretary is unlawful.');
+  none('The High Court of Justice rules that the [[Government of the United Kingdom|government]] acted unlawfully.');
+  // "Court of Justice" does not match inside England's "High Court of Justice"; the CJEU still counts.
+  none('The High Court of Justice in London rules that a European Union directive applies.');
+  apex('The [[Court of Justice of the European Union]] rules that a member state has breached EU law.');
+  // The High Court of Australia by name and by link.
+  apex('The High Court of Australia rules that a federal law is invalid.');
+  apex('The [[High Court of Australia|High Court]] rules that a federal law is invalid.');
+  // Romania's High Court of Cassation and Justice by name and by link, its anchor included.
+  apex('The High Court of Cassation and Justice upholds the conviction of former [[Prime Minister of Ruritania|prime minister]] [[X Y]] for abuse of office.');
+  apex('Romania\'s [[High Court of Cassation and Justice|top court]] upholds the conviction of former [[Prime Minister of Ruritania|prime minister]] [[X Y]] for abuse of office.');
+  apex('The [[High Court of Cassation and Justice]] of [[Romania]] upholds the conviction of former [[Prime Minister of Romania|prime minister]] [[X Y]] for abuse of office.');
+});
+
+// British ministers' styles count as any minister does, so England's High Court ruling on a minister's decision is a
+// political case; under the lower-court rule of 17 November 2026 (decision G, unchanged) it is listed only under an
+// article of its own ("X v Y", "Trial of …"). The Palestine Action item is the calendar's own text of 13 February 2026
+// (calendar/data/2020s.json) with a minister's link put in to show the rule; the portal's own line links the government
+// ("Starmer ministry") under the story "United Kingdom and the Gaza war", so the classifier does not take it and a
+// correction keeps it listed (calendar/scripts/corrections.mjs; the last test of this group).
+test('news classifier: British ministers count as ministers; a lower-court ruling still needs its case article (C13)', () => {
+  const day = (date, heading, body) => parseDay(date, `'''Law and crime'''\n${heading ? `*[[${heading}]]\n**` : '*'}${body} [https://example.com/report (AP)]`);
+  const listed = (heading, body) => eventsFromItems(day('2026-06-22', heading, body)).map(e => [e.type, e.level]);
+  for (const link of ['Home Secretary', 'Foreign Secretary', 'Lord Chancellor', 'Attorney General for England and Wales|Attorney General', 'Secretary of State for Defence|Defence Secretary', 'Chancellor of the Exchequer']) {
+    assert.deepEqual(listed('X v Y', `The [[High Court of Justice]] rules that a decision of the [[${link}]] is unlawful.`), [['court', 'lower court']], link);
+  }
+  assert.deepEqual(listed('X v Y', 'The [[High Court of Justice]] rules that a decision of the [[White House Press Secretary|press secretary]] is unlawful.'), []);
+  assert.deepEqual(listed('X v Y', 'The [[High Court of Justice]] rules that a [[Home Secretary (film)|film]] may be shown.'), []);
+  const pa = 'The [[High Court of Justice]] rules that the [[Home Secretary|British government]]\'s decision to designate the pro-Palestinian activist group [[Palestine Action]] as a terrorist organization is unlawful and disproportionate, while allowing the ban to remain in force pending appeal.';
+  const paListed = heading => eventsFromItems(day('2026-02-13', heading, pa)).map(e => [e.type, e.level, e.country]);
+  assert.deepEqual(paListed('X v Secretary of State for the Home Department'), [['court', 'lower court', 'United Kingdom']]);
+  // "Proscription of …" is not a case article's title under decision G, and the record's own story is not either.
+  assert.deepEqual(paListed('Proscription of Palestine Action'), []);
+  assert.deepEqual(paListed('United Kingdom and the Gaza war'), []);
+  // The portal's line as it stands (read 4 December 2026): not taken by the classifier, kept by the correction, once,
+  // as a court ruling with no level, with the item's own words and report.
+  const real = day('2026-02-13', 'United Kingdom and the Gaza war', 'The [[High Court of Justice]] rules that the [[Starmer ministry|British government]]\'s decision to designate the [[Palestinian nationalism|pro-Palestinian]] activist group [[Palestine Action]] as a [[Terrorism in the United Kingdom|terrorist organization]] is unlawful and disproportionate, while allowing the ban to remain in force pending appeal.');
+  assert.deepEqual(eventsFromItems(real), []);
+  const kept = applyCorrections(eventsFromItems(real), real).events;
+  assert.deepEqual(kept.map(e => [e.date, e.type, e.level, e.country, e.source, e.ref]), [['2026-02-13', 'court', undefined, 'United Kingdom', 'https://en.wikipedia.org/wiki/United_Kingdom_and_the_Gaza_war', 'https://example.com/report']]);
+  assert.match(kept[0].summary, /Palestine Action/);
+  assert.equal(applyCorrections(kept, real).events.length, 1);
+  // Another High Court ruling of that day is not the one the correction names.
+  const other = day('2026-02-13', 'United Kingdom and the Gaza war', 'The [[High Court of Justice]] rules that a march in support of [[Palestine Action]] may go ahead.');
+  assert.deepEqual(applyCorrections(eventsFromItems(other), other).events, []);
+});
+
+test('news classifier: England\'s High Court is not an apex court; Australia\'s and Israel\'s are (C13)', () => {
+  const day = (date, heading, body) => parseDay(date, `'''Law and crime'''\n${heading ? `*[[${heading}]]\n**` : '*'}${body} [https://example.com/report (AP)]`);
+  // England and Wales's High Court of Justice (13 February and 10 November 2026): read as a supreme court by the old
+  // rule; now a lower court, and neither item is a political case with its own article, so neither is listed.
+  const palestineAction = day('2026-02-13', 'United Kingdom and the Gaza war', 'The [[High Court of Justice]] rules that the British government\'s decision to designate the pro-Palestinian activist group [[Palestine Action]] as a terrorist organization is unlawful and disproportionate, while allowing the ban to remain in force pending appeal.');
+  assert.equal(classify(palestineAction[0]), null);
+  const injunction = day('2026-11-10', null, 'British news outlets [[The Guardian]] and [[ITV News]] identify comedian and author [[David Walliams]] as the subject of sexual misconduct allegations after the [[High Court of Justice]] rejects his attempt to prevent their publication.');
+  assert.deepEqual(eventsFromItems(injunction), []);
+  // Israel's Supreme Court sitting as the High Court of Justice (4 April 2026): still an apex court's ruling, no level;
+  // a bare "High Court of Justice" is Israel's when the item links Israel's court.
+  const israel = eventsFromItems(day('2026-04-04', 'Protests against the 2026 Iran war', 'The [[Supreme Court of Israel|Israeli High Court of Justice]] orders police to allow anti-war protests in [[Israel]].'));
+  assert.deepEqual(israel.map(e => [e.type, e.level, e.country]), [['court', undefined, 'Israel']]);
+  const bareIsrael = day('2026-04-04', null, 'The [[Supreme Court of Israel|High Court of Justice]] orders police to allow anti-war protests in [[Israel]].');
+  assert.equal(classify(bareIsrael[0])?.type, 'court');
+  assert.equal(classify(bareIsrael[0])?.level, undefined);
+  // The High Court of Australia is Australia's highest court, by either name (no Australian ruling is in the data; the
+  // wording is the shape of the items above, without a case).
+  for (const text of ['The [[High Court of Australia]] rules that a federal law is invalid.', '[[High Court of Australia|Australia\'s High Court]] rules that a federal law is invalid.', 'The [[High Court of Australia|Australian High Court]] rules that a federal law is invalid.']) {
+    const c = classify(day('2026-05-14', null, text)[0]);
+    assert.deepEqual([c?.type, c?.level], ['court', undefined], text);
+  }
+  // By its link, too: a bare "High Court" linked to the High Court of Australia, and a bare "High Court of Justice"
+  // linked through a title that names Israel's court. Ireland's and England's high courts stay lower courts.
+  assert.deepEqual((c => [c?.type, c?.level])(classify(day('2026-05-14', null, 'The [[High Court of Australia|High Court]] rules that a federal law is invalid.')[0])), ['court', undefined]);
+  assert.deepEqual((c => [c?.type, c?.level])(classify(day('2026-04-04', null, 'The [[High Court of Justice (Israel)|High Court of Justice]] orders police to allow anti-war protests in [[Israel]].')[0])), ['court', undefined]);
+  assert.equal(classify(day('2026-05-14', null, 'The [[High Court (Ireland)|High Court]] rules that the government acted unlawfully.')[0]), null);
+  assert.equal(classify(day('2026-05-14', null, 'The [[High Court of Justice|High Court]] rules that the government acted unlawfully.')[0]), null);
+  // The UK Supreme Court, the CJEU and Germany's Federal Court of Justice stay apex courts ("High" is all that is
+  // excluded before "Court of Justice"). The UK case is For Women Scotland Ltd v The Scottish Ministers (16 April 2025,
+  // as the calendar holds it); the German item is the calendar's of 23 March 2026.
+  assert.equal(classify(day('2025-04-16', null, 'The [[Supreme Court of the United Kingdom]] rules in [[For Women Scotland Ltd v The Scottish Ministers]] on the terms man and woman in the [[Equality Act 2010]].')[0])?.type, 'court');
+  assert.equal(classify(day('2025-04-16', null, 'The [[Supreme Court of the United Kingdom|UK Supreme Court]] rules in [[For Women Scotland Ltd v The Scottish Ministers]] on the terms man and woman in the [[Equality Act 2010]].')[0])?.type, 'court');
+  assert.equal(classify(day('2026-03-23', null, 'The [[Federal Court of Justice of Germany]] dismisses a lawsuit by [[Environmental Action Germany]] to ban [[BMW]] and [[Mercedes-Benz|Mercedes Benz]] from selling new combustion engine vehicles after 2030.')[0])?.type, 'court');
+  assert.equal(classify(day('2026-05-14', null, 'The [[Court of Justice of the European Union]] rules that a member state has breached EU law.')[0])?.type, 'court');
+  // The High Court of Justice's own level, when it rules in a political case with its own article, is "lower court".
+  assert.equal(courtLevel('The High Court of Justice'), 'lower court');
 });
 
 test('Wikipedia lists: dates, summit tables and electoral calendars', () => {

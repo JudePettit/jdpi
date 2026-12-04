@@ -43,6 +43,19 @@ export const CORRECTIONS = [
     },
     sources: ['Wikipedia, "Pedro Alliana" (read 25 and 26 November 2026)', 'Political Atlas, Paraguay (data/countries/south-america.json, checked 25 November 2026)'],
   },
+  {
+    // England and Wales's High Court is not an apex court (C13, 4 December 2026), and the portal gives this ruling no
+    // case article of its own, so the lower-court rule no longer takes it. It is a ruling on a government's ban of a
+    // group, an act of office, which the calendar listed until then: it stays listed, as a court ruling with no level
+    // (the final review of 4 December 2026). The title's words are the portal item's.
+    date: '2026-02-13', source: wiki('United Kingdom and the Gaza war'),
+    add: {
+      text: /\bHigh Court of Justice\b[^.;]*\bPalestine Action\b[^.;]*\bunlawful\b/,
+      country: 'United Kingdom', type: 'court',
+      title: 'The High Court of Justice rules that the British government\'s designation of Palestine Action as a terrorist organization is unlawful',
+    },
+    sources: ['Wikipedia, "Portal:Current events/2026 February 13" (read 4 December 2026)'],
+  },
 ];
 
 const wikiOf = t => (t ? wiki(t) : null);

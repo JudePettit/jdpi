@@ -105,7 +105,41 @@ const hit = (re, text) => { const m = re.exec(text); return m ? { at: m.index, e
 const OFFICE = /\b(?:president|prime minister|premier|chancellor|minister|secretary|government|cabinet|speaker|governor|first minister|leader|chief|head|mayor|representative|commissioner|vice[- ]president|deputy|spokes\w+|ambassador|chair\w*|director|commander|king|queen|monarch|pope|MP|senator|lawmaker|member of|attorney general|prosecutor general|high representative|taoiseach|captain regent)\b/i;
 const US_STATE = /\b(?:Alabama|Alaska|Arizona|Arkansas|California|Colorado|Connecticut|Delaware|Florida|Georgia|Hawaii|Idaho|Illinois|Indiana|Iowa|Kansas|Kentucky|Louisiana|Maine|Maryland|Massachusetts|Michigan|Minnesota|Mississippi|Missouri|Montana|Nebraska|Nevada|New Hampshire|New Jersey|New Mexico|New York|North Carolina|North Dakota|Ohio|Oklahoma|Oregon|Pennsylvania|Rhode Island|South Carolina|South Dakota|Tennessee|Texas|Utah|Vermont|Virginia|Washington|West Virginia|Wisconsin|Wyoming)\b/;
 // National apex courts and international courts (not lower courts, not US state supreme courts).
-const COURT = /(?:Supreme(?: Federal| People's)? Court|Federal (?:Supreme|Constitutional) Court|Constitutional (?:Court|Council|Tribunal)|High Court of (?:Justice|Australia)|International Court of Justice|\bICJ\b|International Criminal Court|\bICC\b|European Court of Human Rights|\bECHR\b|(?:European )?Court of Justice(?: of the European Union)?|\bCJEU\b|Inter-American Court of Human Rights)(?: of (?:the )?[A-Z][\w-]+(?: [A-Z][\w-]+){0,3})?/;
+// A "High Court" is the highest court where it is so: Australia's (the High Court of Australia), Romania's (the High
+// Court of Cassation and Justice) and Israel's (its Supreme Court sitting as the High Court of Justice). England and
+// Wales's High Court of Justice sits below the Court of Appeal and the UK Supreme Court: it is a lower court (the rule
+// below). Until 4 December 2026 every "High Court of Justice" was read as an apex court, so the High Court's refusal of
+// an entertainer's injunction (10 November 2026) was listed as a supreme court's ruling (C13). A bare "High Court of
+// Justice" is still an apex court's name (Israel's court is called so: "The High Court of Justice orders the army to
+// allow aid into the Gaza Strip"), unless the item identifies it as England's: it links England's court's article
+// ("High Court of Justice"), or names England, Wales, the United Kingdom, Britain or London, or a British minister.
+// "Court of Justice" (the CJEU, Germany's Federal Court of Justice) never counts inside "High Court of Justice".
+const APEX_COURTS = String.raw`Supreme(?: Federal| People's)? Court|Federal (?:Supreme|Constitutional) Court|Constitutional (?:Court|Council|Tribunal)|High Court of Australia|(?:Australia's|Australian) High Court|High Court of Cassation and Justice|(?:Israel's|Israeli) High Court(?: of Justice)?|International Court of Justice|\bICJ\b|International Criminal Court|\bICC\b|European Court of Human Rights|\bECHR\b|(?<!High )(?:European )?Court of Justice(?: of the European Union)?|\bCJEU\b|Inter-American Court of Human Rights`;
+const COURT_TAIL = String.raw`(?: of (?:the )?[A-Z][\w-]+(?: [A-Z][\w-]+){0,3})?`;
+const COURT = new RegExp(String.raw`(?:High Court of Justice|${APEX_COURTS})${COURT_TAIL}`);
+// An apex court linked under a shorter name: "[[High Court of Australia|High Court]]", "[[High Court of Cassation and
+// Justice|top court]]", "[[Supreme Court of Israel|High Court of Justice]]". The name the item shows is that court's.
+const APEX_ARTICLE = /^(?:High Court of Australia|High Court of Cassation and Justice|Supreme Court of Israel|High Court of Justice \(Israel\)|Israeli (?:Supreme Court|High Court of Justice))$/;
+// England, Wales, the Home Office and a British minister identify England's court wherever they stand. The United
+// Kingdom, Britain, British and London do so too, except in an item whose text names Israel, Gaza, the West Bank or
+// Jerusalem: there they are as often what an Israeli ruling is about ("orders the army to allow British journalists into
+// the Gaza Strip"), and the court is read as before. (The text only: a link to a story's article, "United Kingdom and the
+// Gaza war", does not make England's court Israel's.)
+const ENGLISH = /\b(?:England|Wales|Home Office)\b/;
+const BRITISH = /\b(?:United Kingdom|UK|Britain|British|London)\b|\bU\.K\./;
+const ISRAELI = /\b(?:Israel|Israeli|Gaza|West Bank|Jerusalem)\b/;
+const BRITISH_MINISTER = /\b(?:Home|Foreign|Defence|Northern Ireland|Scottish|Welsh|Work and Pensions) Secretary\b|\bSecretary of State for\b|\bChancellor of the Exchequer\b|\bLord Chancellor\b|\bAttorney General for England\b/;
+const escapeRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const courtFor = new Map();
+const courtOf = item => {
+  const links = item.links || [], targets = links.map(l => bare(l.target)), texts = [item.text || '', ...targets];
+  const english = targets.includes('High Court of Justice') || texts.some(x => ENGLISH.test(x) || BRITISH_MINISTER.test(x)) || (!ISRAELI.test(item.text || '') && texts.some(x => BRITISH.test(x)));
+  const names = [...new Set(links.filter(l => APEX_ARTICLE.test(bare(l.target)) && l.label).map(l => `(?<!\\w)${escapeRe(l.label)}(?!\\w)`))];
+  if (!english && !names.length) return COURT;
+  const key = (english ? 'en|' : '') + names.join('|');
+  if (!courtFor.has(key)) courtFor.set(key, new RegExp(`(?:${[...names, ...(english ? [] : ['High Court of Justice']), APEX_COURTS].join('|')})${COURT_TAIL}`));
+  return courtFor.get(key);
+};
 const RULING = /\b(?:rules?|ruled|upholds?|overturns?|strikes? down|annuls?|invalidates?|blocks?|orders?|dismisses?|rejects?|sentences?|convicts?|acquits?|suspends?|unseals?|issues? (?:an? )?(?:arrest )?warrants?|designates?|bans?|halts?|lifts?|quashes?|declares?|finds?|grants?|denies|confirms? (?:the )?charges|disqualifies|reinstates|hands down|delivers (?:its|a) (?:ruling|verdict|judgment|opinion)|drops? (?:the )?charges)\b/;
 
 // Lower courts (Jude's decision of 17 November 2026, VM-DECISIONS-17NOV.md section G): a ruling by a court below the
@@ -123,21 +157,106 @@ const RULING = /\b(?:rules?|ruled|upholds?|overturns?|strikes? down|annuls?|inva
 //     pro-democracy camp, a dissident or a political charge (subversion, sedition, treason, a national security law, a
 //     coup, martial law, electoral fraud, lèse-majesté). Bare words a company, a church or a civil suit also use
 //     ("president", "minister", "governor", "parties", "political", "election") do not count on their own: a
-//     company president's fraud trial and a civil suit between two "parties" are not political cases.
+//     company president's fraud trial and a civil suit between two "parties" are not political cases;
+//   - on political or office-related charges (the correction of 4 December 2026, C13 from the ledger's WR-16): a
+//     politician tried on a private matter is not a political case. The rule is narrow, because a private trial
+//     wrongly kept is a small fault and a political case wrongly dropped a serious one (the main session's decision of
+//     4 December 2026): an item is left out only when it names a charge of a short private class (a sexual offence; an
+//     offence against children; domestic abuse; drink-driving; the possession or use of drugs; the killing, assault or
+//     torture of the accused's own family member or partner, named as such: "his wife", "her stepdaughter") and names
+//     no political or office-related charge anywhere (corruption, bribery, embezzlement, abuse of power, fraud, money
+//     laundering, electoral offences, treason, sedition, a coup, terrorism, war crimes, espionage …), nor drug
+//     trafficking, smuggling or dealing. Murder, manslaughter and kidnapping are not private in themselves; neither is
+//     any charge outside the class (tax evasion, assault, dangerous driving). An item that names no private charge
+//     keeps the rule above: what a politician's trial is about is then the office. So a former DUP leader's conviction
+//     for sexual offences against children (22 June 2026) stays out, while a former president's trial for abuse of
+//     power or a minister's for bribes stays in.
 // The level: "appeal court" (Court of Appeal, appeals court, appellate, cassation), "trial court" (district,
 // magistrates', crown, county, regional, criminal, military, state security, first instance) or "lower court".
 const LOWER_COURT = /\b(?:court|tribunal|judge)\b/gi;
 const LOWER_RULING = /^[^.;]{0,70}?\b(?:rules|ruled|upholds|overturns|quashes|strikes down|annuls|sentences|convicts|acquits|finds [^.;]{0,60}?\b(?:guilty|not guilty|innocent)|disqualifies|reinstates|dismisses|orders|blocks|(?:reduces|increases|gives) [^.;]{0,90}?\bsentence|hands down|delivers (?:its|a) (?:ruling|verdict|judgment))\b/;
 const CASE_ARTICLE = / v\.? [A-Z]|^(?:(?:First|Second|Third) )?(?:Trials?|Prosecution|Indictments?|Arrests?|Imprisonment|Detention|Convictions?|Sentencing|Extradition|Impeachment) of (?:the )?[A-Z]|\b(?:[Cc]ases?|[Tt]rials?|[Aa]ffair|[Ss]candal|[Ss]cam|[Ll]awsuits?|[Ll]itigation)(?: in (?:the )?[A-Z][\w ]*)?(?: \(\d{4}\))?$/;
 const bare = s => String(s).replace(/[‎‏‪-‮]/g, '').trim(); // a heading link can carry a direction mark
-const POLITICAL_LINK = /^(?:(?:Deputy |Vice |First )?(?:President|Prime Minister|Premier|Chancellor|Ministers?|Ministry|Secretary|Senators?|Governor|Mayor|Speaker) (?:of|for)\b|Members? of (?:the )?[\w ]*?(?:Parliament|Congress|House of|Assembly|Senate|Legislat)|Cabinet of|Politics of|Political )|\bParty\b/;
+// British ministers are styled otherwise and count as any minister does: "Home Secretary", "Foreign Secretary",
+// "Secretary of State for …", "Chancellor of the Exchequer", "Lord Chancellor", "Attorney General for England and Wales".
+// So a ruling on a decision of the Home Secretary is a political case (C13); it is listed under a case article.
+const POLITICAL_LINK = /^(?:(?:Deputy |Vice |First )?(?:President|Prime Minister|Premier|Chancellor|Ministers?|Ministry|Secretary|Senators?|Governor|Mayor|Speaker) (?:of|for)\b|(?:Shadow )?(?:Home|Foreign|Defence|Justice|Health|Education|Transport|Environment|Culture|Business|Energy|Northern Ireland|Scottish|Welsh|Work and Pensions|Housing) Secretary$|Lord Chancellor$|Attorney General (?:for|of)\b|Members? of (?:the )?[\w ]*?(?:Parliament|Congress|House of|Assembly|Senate|Legislat)|Cabinet of|Politics of|Political )|\bParty\b/;
 const POLITICAL_WORDS = /\b(?:prime minister|first lady|senators?|lawmakers?|legislators?|congress(?:man|woman)|members? of parliament|politicians?|pro-democracy|dissidents?|political prisoners?|opposition (?:leader|figure|politician|lawmaker|party)|subversion|sedition|treason|national security law|coup|martial law|electoral fraud|election fraud|vote[- ]rigging|lèse-majesté)\b/i;
 const POLITICAL_MP = /\bMPs?\b/; // an MP, in capitals only
+// The charges (above). The private class, read narrowly; everything else is not private.
+// KIN: the accused's own family member or partner, named as such ("his wife", "her stepdaughter", "a member of his
+// family", "his 14-year-old stepdaughter", "his two children"); not someone else's ("a senator's wife", "his son's
+// teacher"), nor a name before it ("Mayor A B, his wife": the mayor's), nor any other word between ("his business
+// partner", "his coalition partner").
+const KIN =String.raw`(?:wife|husband|spouse|partner|girlfriend|boyfriend|fianc(?:é|e)e?|ex-(?:wife|husband|partner|girlfriend|boyfriend)|children|child|sons?|daughters?|step(?:son|daughter|child|children|mother|father|brother|sister)s?|mother|father|parents|brothers?|sisters?|grand(?:son|daughter|child|children|mother|father)s?|nephews?|nieces?|family|relatives?|in-laws)\b(?!['’]s\b)`;
+const OWN_KIN = String.raw`(?:the )?(?:(?:a|an|one|two|three|several) (?:members?|relatives?) of )?(?:his|her|their) (?:(?:own|estranged|\d+-year-old|two|three|four|five|infant|baby|young|teenage) )?${KIN}`;
+// (f) and (c): the killing, assault, torture or abuse of one's own family member or partner.
+const FAMILY_HARM = new RegExp(String.raw`\b(?:murder\w*|kill\w*|manslaughter|assault\w*|attack\w*|beat\w*|stabb\w*|shoot\w*|strangl\w*|tortur\w*|abus\w*|violence|rap(?:e|ed|ing)|harm\w*|poison\w*|mistreat\w*|ill-treat\w*)(?: (?:of|on|against|towards?|to|up))? ${OWN_KIN}`, 'gi');
+// (a) a sexual offence; (b) an offence against children (abuse, indecent images, grooming); (c) domestic abuse;
+// (d) drink-driving. "Abuse of a position of trust" is a charge against children, not an abuse of office.
+const PRIVATE_OFFENCE = /\b(?:rap(?:e|es|ed|ing|ists?)|sexual(?:ly)? (?:abus\w*|assault\w*|offen[cs]es?|exploit\w*|misconduct|harass\w*|touching|activity|acts?|penetration|coercion|violence|crimes?)|sex (?:offen[cs]es?|crimes?|abuse|with (?:a )?(?:minor|child|girl|boy)s?)|indecen(?:t|cy)|molest\w*|incest\w*|voyeurism|paedophil\w*|pedophil\w*|child (?:abuse|sexual|sex|pornography|porn|cruelty|neglect|exploitation)|(?:abus\w*|mistreat\w*|ill-treat\w*|neglect\w*|cruelty to) (?:of |towards? )?(?:a |an |two |three |four |several |\d+ )?(?:[\w-]+ ){0,2}(?:child|children|minors?)|(?:victims|girls|boys) who were (?:children|minors|under ?age)|groom(?:ing|ed)|abuse of (?:a )?position of trust|corruption of (?:a )?minors?|domestic (?:abuse|violence|assault)|coercive (?:and controlling )?(?:control|behaviou?r)|intimate[- ]partner violence|drink[- ]driv\w*|drunk(?:en)?[- ]driv\w*|driving (?:under the influence|(?:while|whilst) (?:drunk|intoxicated|impaired|under the influence)|with excess alcohol|over the (?:legal )?(?:alcohol )?limit))\b/i;
+// (e) the possession or use of drugs: never trafficking, smuggling or dealing, possession "with intent to supply" or
+// "for trafficking", nor drugs moved in shipments ("taking cocaine shipments"): an item that names any of these is not
+// on private charges only (a head of state tried for trafficking is tried for what was done with the office). Drug
+// money is not a drug ("taking drug money to fund his campaign").
+const DRUG = String.raw`(?:(?:illegal|illicit|controlled|prohibited) )?(?:drugs?|cocaine|crack(?: cocaine)?|heroin|cannabis|marijuana|narcotics?|methamphetamine|meth|ecstasy|MDMA|ketamine|amphetamines?|LSD|opium|hashish|(?:a )?controlled substances?)(?![- ](?:money|proceeds|funds|cash|profits?|revenues?)\b)`;
+const DRUG_USE = new RegExp(String.raw`\b(?:(?:possession of|possessing|possessed|use of|taking|took|consumption of|consuming|consumed) (?:(?:a |an |\d[\d.,]* )?(?:small |large )?(?:quantit(?:y|ies)|amounts?|grams?|kilos?|kilograms?|bags?|packets?|doses?) of )?${DRUG}|(?:drugs?|narcotics|cocaine|heroin|cannabis)[- ](?:possession|use))\b`, 'i');
+const DRUG_TRADE = new RegExp(String.raw`\b(?:traffick\w*|smuggl\w*|drugs?[- ]deal\w*|deal(?:ing|s)? (?:in )?${DRUG}|(?:drug )?dealers?|(?:intent|intending|conspir\w*) to (?:supply|distribute|sell|import|export|traffic)|for (?:the purpose of )?(?:trafficking|supply|sale|distribution|resale)|(?:supply|supplying|distribut\w*|import\w*|export\w*|sell\w*|sale of|production of|producing|manufactur\w*|cultivat\w*) (?:of )?(?:[\w-]+ ){0,2}${DRUG}|narco-\w+|narco(?:terror\w*|traffick\w*)|cartels?|shipments?|consignments?)\b`, 'i');
+// The political and office-related charges: one anywhere in the item keeps the case listed, whatever else it names
+// (said by whom, or of whom, does not matter). Torture counts, except the torture of one's own family (taken out first).
+const POLITICAL_CHARGE = /\b(?:corrupt\w*(?! of (?:a )?minors?)|anti-corruption|brib\w*|graft|anti-graft|plunder\w*|embezzl\w*|misappropriat\w*|peculat\w*|kickbacks?|influence[- ]peddling|trading in influence|abus\w* (?:of )?(?:(?:his|her|their|the) )?(?:power|office|authority|official position|position(?! of trust)|public office)|misus\w* (?:of )?(?:public|state|government|official|his office|her office|office)|misconduct in (?:public )?office|malfeasance|dereliction of duty|nepotism|cronyism|conflicts? of interest|public (?:funds|money|monies|contracts?|procurement|purse|tenders?)|state (?:funds|money|assets|budget|coffers)|government (?:funds|money|contracts?)|fraud\w*|forg(?:e|ed|ery|eries|ing)|falsif\w*|false (?:claims|accounting|declarations?|expense\w*)|expenses? (?:claims?|fraud)|perjury|money[- ]laundering|launder\w*|political (?:funds|funding|financing)|party (?:funds|funding|financ\w*)|campaign financ\w*|illegal (?:campaign |political |party )?(?:funds|funding|donations|financing|contributions)|electoral (?:fraud|offen[cs]es?|crimes?|violations?|law)|election (?:fraud|offen[cs]es?|crimes?|rigging|interference|law)|vote[- ](?:rigging|buying|tampering)|ballot[- ](?:stuffing|tampering)|voter (?:fraud|intimidation)|treason\w*|sedit\w*|subversi\w*|insurrection\w*|rebellion|mutiny|coups?|putsch|overthrow\w*|martial law|separatism|secession\w*|obstruct\w* (?:of )?(?:justice|parliament|congress)|pervert\w* the course of justice|contempt of (?:parliament|congress|the (?:senate|house|national assembly|legislature))|impeach\w*|national security (?:law|offen[cs]es?|charges?)|espionage|(?:spying|spied|spy) for|(?:official|state) secrets|foreign (?:agents?|interference)|lèse-majesté|lese[- ]majest\w*|(?:narco-?)?terroris[mt]s?|assassinat\w*|crimes? against humanity|war crimes?|genocid\w*|massacres?|extrajudicial|death squads?|enforced disappearances?|human rights (?:abuses|violations)|tortur\w*|incit\w*|hate speech|riot\w*|unlawful assembly|politically motivated|political (?:prisoners?|persecution))\b/i;
+// A private offence counts only where the item names it as a charge: the first charge after a verdict, a sentence, a
+// trial or a charge ("convicts X of …", "finds X guilty of …", "sentences X to five years for …", "is charged with …",
+// "the trial of X on … charges"), cut at the clause's end into its parts ("rape and fraud"; "all 18 charges, including
+// one count of rape"). A private word elsewhere is not a charge: a policy's subject ("blocks cuts to domestic violence
+// shelters"), what was said ("of defaming the president by accusing him of rape"), an office-related act about a
+// private offence ("of covering up child sexual abuse"), or someone else's earlier conviction ("annuls a pardon of a
+// man convicted of child sexual abuse": a participle with no "is" or "was" is not this item's verdict). A place, a
+// title or a term before the charge is passed over ("convicts the mayor of Ruritania City of …", "jails X for six years
+// for …").
+// Only the item's own verdict, sentence, trial or charge is a cue, said as these pages say it, in the present: a verb
+// ("convicts", "is sentenced") or "guilty". A noun ("the conviction of", "trials for", "his sentence for") and a past
+// form ("who was convicted of") are not cues, and no cue is read inside a "who" clause: they are how an item names
+// someone else's earlier case, as in a ruling on a president's pardon of a man who was convicted of rape, on a
+// commutation, on the files of an old prosecution or on a policy for such trials, which are acts of office and stay
+// listed (the last reader of 4 December 2026). A private trial said with a noun ("upholds the conviction of X for …")
+// is read as the last commit read it: a kept private trial is the small fault, a dropped act of office the serious one.
+const AUX = String.raw`(?:is|are)`;
+// "sentences" is the verb ("a court sentences X to …"), not the plural noun ("commuting the sentences of 12 men").
+const NOT_A_NOUN = String.raw`(?<!\b(?:the|his|her|their|its|these|those|both|all|of|prison|jail|life|death|suspended|reduced)\s)(?<!['’]s\s)`;
+const CHARGE_CUE = new RegExp(String.raw`\b(?:(convicts|acquits|clears|${AUX} (?:convicted|acquitted|cleared))|(guilty)|${NOT_A_NOUN}sentences|jails|imprisons|tries|prosecutes|indicts|${AUX} (?:sentenced|jailed|imprisoned|tried|prosecuted|charged|indicted))\b`, 'gi');
+const CHARGE_PREP = / (of|for|with|on|over|to) (?!(?:the )?[A-Z]|\d|(?:a|an|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty|thirty) (?:years?|months?|weeks?|days?)\b|life\b)/g;
+const CHARGE_LEAD = String.raw`(?:(?:the|a|an|one|two|three|four|five|six|seven|eight|nine|ten|\d+|all|several|multiple|numerous|repeated|historical|historic|non-recent|serious|aggravated|attempted|alleged|count|counts|charges?|offen[cs]es|crimes|of|for|including|possessing|possession|making|distributing|downloading|sharing) )*`;
+const PRIVATE_CHARGE = new RegExp(String.raw`^\s*${CHARGE_LEAD}(?:${PRIVATE_OFFENCE.source}|${DRUG_USE.source}|${FAMILY_HARM.source})`, 'i');
+// A relative clause: "who", "whom", "whose", "which", and "that" after a noun ("the decree that jails drug users for
+// possession"). "that" after a ruling's own verb is not one ("rules that X is guilty of rape" is the item's verdict).
+const IN_WHO_CLAUSE = /\b(?:who|whom|whose|which|(?<!\b(?:rules?|ruled|finds?|found|holds?|held|decides?|declares?|determines?|concludes?|orders?) )that)\b[^,;.|]*$/i;
+// What makes a case on a private charge political all the same: who was harmed (an opponent, a journalist, a protester,
+// a detainee), what the office was used for, or what the verdict does to an election (the final review of 4 December
+// 2026: "convicts opposition leader X Y of drug possession, disqualifying him from the presidential election").
+const POLITICAL_SETTING = /\b(?:opposition|dissidents?|journalists?|activists?|protesters?|detainees?|prisoners?|in (?:police )?custody|(?:his|her|their|public) office|(?:city|municipal|state|public) (?:funds|payroll|money)|elections?|candidacy|disqualif\w+)\b/i;
+function namesPrivateCharge(t) {
+  for (const m of t.matchAll(CHARGE_CUE)) {
+    if (IN_WHO_CLAUSE.test(t.slice(0, m.index))) continue;
+    const allowed = m[1] ? /^(?:of|for|on|over)$/ : m[2] ? /^(?:of|to)$/ : /^(?:for|on|over|with)$/;
+    const clause = t.slice(m.index + m[0].length).split(/;|\||(?<!\b[A-Z])\.(?=\s|$)/)[0];
+    const prep = [...clause.matchAll(CHARGE_PREP)].find(p => allowed.test(p[1]));
+    if (prep && clause.slice(prep.index + prep[0].length).split(/,? (?:and|or|as well as|plus) |, /).some(c => PRIVATE_CHARGE.test(c))) return true;
+  }
+  return false;
+}
+/** A politician's trial on private charges only (the short private class, and nothing political): the case is not political (C13, 4 December 2026). */
+export function privateCharges(text) {
+  const t = String(text || '');
+  if (!namesPrivateCharge(t)) return false;
+  return !POLITICAL_CHARGE.test(t.replace(FAMILY_HARM, ' ')) && !DRUG_TRADE.test(t) && !POLITICAL_SETTING.test(t);
+}
 export function politicalCase(item) {
   const topics = item.topics || [];
   const links = [...topics.flatMap(x => x.links || []), ...item.links.map(l => l.target)].map(bare);
-  if (links.some(x => POLITICAL_LINK.test(x))) return true;
   const words = [item.text, ...topics.map(x => x.text)].join(' | ');
+  if (privateCharges(words)) return false;
+  if (links.some(x => POLITICAL_LINK.test(x))) return true;
   return POLITICAL_WORDS.test(words) || POLITICAL_MP.test(words);
 }
 export function courtLevel(name) {
@@ -147,7 +266,7 @@ export function courtLevel(name) {
 }
 function lowerCourtRuling(item) {
   const t = item.text, topics = item.topics || [];
-  const apex = [...t.matchAll(new RegExp(COURT.source, 'g'))].map(m => [m.index, m.index + m[0].length]);
+  const apex = [...t.matchAll(new RegExp(courtOf(item).source, 'g'))].map(m => [m.index, m.index + m[0].length]);
   for (const m of t.matchAll(LOWER_COURT)) {
     if (apex.some(([a, b]) => m.index >= a && m.index < b)) continue;
     // The court's name: back to the clause's start ("A district court in Nara", "The Seoul High Court").
@@ -252,7 +371,7 @@ export function classify(item) {
 
   // Court rulings: constitutional and supreme courts, the ICJ, the ICC, the ECHR and the CJEU
   if (inCats(item, 'law', 'politics', 'relations', 'conflict', 'health', 'business')) {
-    for (const m of t.matchAll(new RegExp(COURT.source, 'g'))) {
+    for (const m of t.matchAll(new RegExp(courtOf(item).source, 'g'))) {
       const pre = t.slice(Math.max(0, m.index - 30), m.index);
       if (/\bformer [\w ]*$|\b(?:urges?|asks?|calls? on|petitions?|appeals? to|requests?|before|to|with|against) (?:the )?$/i.test(pre)) continue;
       if (US_STATE.test(pre.slice(-22)) || US_STATE.test(m[0].replace(/^.*? of /, ''))) continue;

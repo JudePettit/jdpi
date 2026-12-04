@@ -13,8 +13,20 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    # Volatility, the calendars and Realtime Battlefield each rewrite omni/data/layers.json and its head, whose `generated`
+    # line two runs side by side would both change: the later push could not be rebased and its refresh would be dropped.
+    # The refresh jobs that write it (these three, the stand-ins and the breakthroughs) therefore wait for one another (the
+    # deploys do not), and the checkout below names the branch: a checkout without `ref` takes the commit the run was
+    # triggered on, so a job that had waited would still build the catalogue on the old commit and lose the rebase.
+    # GitHub keeps one job waiting in a group: a third that arrives while one runs and one waits cancels the one waiting,
+    # and that store is then refreshed at its next timed start. So start these five by hand one at a time, never together.
+    concurrency:
+      group: omni-layers-catalogue
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
       - uses: actions/setup-node@v4
         with:
           node-version: 24
@@ -23,6 +35,21 @@ jobs:
         env:
           PRP_PAGES: '0'
         run: node --test tests/battlefield.test.mjs
+      # The Omni-Map's UCDP layer (ucdp-events): its Realtime year is made from the file just fetched and committed with it,
+      # so the map never lags the Realtime Battlefield (until 4 December 2026 only a full build rebuilt it, which needs
+      # UCDP's GED zip). --realtime-only reads no zip and leaves every recorded year's file as it is; a country name VM's
+      # crosswalk cannot read stops it with nothing written, so the run goes red rather than drop a country. With no new
+      # release it changes nothing.
+      - run: node omni/scripts/build-ucdp-events.mjs --realtime-only
+      # PRP_CPU_LIMIT_MS as in the deploy (pages-deploy.yml): omni-data's frame test allows a runner 80 ms.
+      # PRP_REFRESH_LAYER: this run holds its own layer to omni-refresh-layers' check that layer and store are in step; a
+      # timed run only warns of another layer left behind by a change by hand (that layer's own refresh mends it).
+      - name: Test the new layer
+        env:
+          PRP_PAGES: '0'
+          PRP_CPU_LIMIT_MS: '80'
+          PRP_REFRESH_LAYER: ucdp-events
+        run: node --test tests/omni-refresh-layers.test.mjs tests/omni-data.test.mjs tests/omni-layers.test.mjs
       - name: Was a new release taken in?
         id: release
         run: |
@@ -66,7 +93,9 @@ jobs:
         run: node tests/tools/run.mjs unit
       - uses: ./.github/actions/commit-data
         with:
-          paths: battlefield/data/realtime.json battlefield/data/realtime.head.json monthly/data
+          paths: >-
+            battlefield/data/realtime.json battlefield/data/realtime.head.json monthly/data
+            omni/data/layers/ucdp-events omni/data/layers.json omni/data/layers.head.json
           message: 'Battlefield: refresh UCDP candidate events'
       - name: Fail the run if Month by Month was not rebuilt
         if: steps.monthly.outcome == 'failure' || steps.monthlytest.outcome == 'failure'

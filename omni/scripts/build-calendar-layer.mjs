@@ -16,7 +16,9 @@
 //    still expected (its day after the day the calendars were built, or its date not yet confirmed): drawn hollow.
 // 5. Writes omni/data/layers/calendar/<decade>.json (vm-layer/1 rows) and index.json (each file with its years, bytes,
 //    gzipped bytes and sha256), then the layer's entry in omni/data/layers.json. A file keeps its `built` when nothing in
-//    it changes. The page loads only the file holding the frame's year.
+//    it changes, and its `calendarsBuilt` when only the calendars' stamp moved (4 December 2026: the calendars are
+//    re-stamped every morning, and .github/workflows/calendar-refresh.yml now runs this build after them, so a decade
+//    with no event changed is not rewritten each day). The page loads only the file holding the frame's year.
 import { readFileSync, writeFileSync, mkdirSync, readdirSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -74,24 +76,42 @@ export function rowOf(e, { isoOf, today }) {
   };
 }
 
+/** Steps 2–5: a decade's file as the build writes it, its `built` left null, from calendar/data/<f> (doc); with the
+    events it leaves out (out) and the rows of each class (classes). `now` stands in only for a calendars' file with no
+    `generated`, so with one it reads no clock and a test can compare it with the file committed. */
+export function decadeFile(f, doc, { isoOf, now }) {
+  const today = String(doc.generated || now).slice(0, 10), out = { archigos: 0, atlas: 0 }, classes = {}, rows = [];
+  for (const e of doc.events) {
+    const why = leftOut(e);
+    if (why) { out[why]++; continue; }
+    const r = rowOf(e, { isoOf, today });
+    classes[r.class] = (classes[r.class] || 0) + 1;
+    rows.push(r);
+  }
+  const from = +f.slice(0, 4), to = from + 9;
+  return { body: { format: 'vm-layer/1', layer: 'calendar-events', source: 'vm-calendar', built: null, from, to, read: `calendar/data/${f}`, calendarsBuilt: doc.generated || null, rows }, out, classes };
+}
+
+/** The `calendarsBuilt` a decade's file keeps: the calendars are re-stamped every morning, most decades with no event
+    changed, so a file whose rows (and all else but its two stamps) are unchanged keeps the stamp of the calendars it was
+    last changed from, and so its `built`, bytes and hash: the daily refresh rewrites only the decades whose events moved. */
+export function keepCalendarsBuilt(prev, body) {
+  const rest = o => JSON.stringify({ ...o, built: null, calendarsBuilt: null });
+  return prev && typeof prev.calendarsBuilt === 'string' && rest(prev) === rest(body) ? prev.calendarsBuilt : body.calendarsBuilt;
+}
+
 function main() {
   const files = readdirSync(IN).filter(f => /^\d{4}s\.json$/.test(f)).sort();
   const isoOf = isoResolver(neCountries(ROOT));
   const now = stamp(), outs = [], out = { archigos: 0, atlas: 0 }, classes = {};
   for (const f of files) {
-    const doc = JSON.parse(readFileSync(join(IN, f), 'utf8')), today = String(doc.generated || now).slice(0, 10);
-    const rows = [];
-    for (const e of doc.events) {
-      const why = leftOut(e);
-      if (why) { out[why]++; continue; }
-      const r = rowOf(e, { isoOf, today });
-      classes[r.class] = (classes[r.class] || 0) + 1;
-      rows.push(r);
-    }
-    const from = +f.slice(0, 4), to = from + 9;
-    const body = { format: 'vm-layer/1', layer: 'calendar-events', source: 'vm-calendar', built: null, from, to, read: `calendar/data/${f}`, calendarsBuilt: doc.generated || null, rows };
-    const file = join(OUT, f);
-    body.built = keepBuilt(readJson(file), body, now);
+    const doc = JSON.parse(readFileSync(join(IN, f), 'utf8'));
+    const made = decadeFile(f, doc, { isoOf, now }), body = made.body, from = body.from, to = body.to;
+    for (const k of Object.keys(out)) out[k] += made.out[k];
+    for (const [k, n] of Object.entries(made.classes)) classes[k] = (classes[k] || 0) + n;
+    const file = join(OUT, f), prev = readJson(file);
+    body.calendarsBuilt = keepCalendarsBuilt(prev, body);
+    body.built = keepBuilt(prev, body, now);
     const text = JSON.stringify(body) + '\n', m = measure(text);
     if (m.gzip > LIMIT_GZ) throw new Error(`calendar/${f} is over the limit`);
     outs.push({ f, from, to, text, m, body, file });

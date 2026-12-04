@@ -13,8 +13,20 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    # Volatility, the calendars and Realtime Battlefield each rewrite omni/data/layers.json and its head, whose `generated`
+    # line two runs side by side would both change: the later push could not be rebased and its refresh would be dropped.
+    # The refresh jobs that write it (these three, the stand-ins and the breakthroughs) therefore wait for one another (the
+    # deploys do not), and the checkout below names the branch: a checkout without `ref` takes the commit the run was
+    # triggered on, so a job that had waited would still build the catalogue on the old commit and lose the rebase.
+    # GitHub keeps one job waiting in a group: a third that arrives while one runs and one waits cancels the one waiting,
+    # and that store is then refreshed at its next timed start. So start these five by hand one at a time, never together.
+    concurrency:
+      group: omni-layers-catalogue
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
       - uses: actions/setup-node@v4
         with:
           node-version: 24
@@ -23,6 +35,19 @@ jobs:
         env:
           PRP_PAGES: '0'
         run: node --test tests/volatility.test.mjs
+      # The Omni-Map's Volatility layer (gvi) is made from the kept days the ingest has just written, and is committed with
+      # them, so the map never lags the index. Until 4 December 2026 nothing rebuilt it after a night's ingest, and the
+      # layer stopped at 20 November while the index held 3 December. A file keeps its `built` when nothing in it changes.
+      - run: node omni/scripts/build-gvi.mjs
+      # PRP_CPU_LIMIT_MS as in the deploy (pages-deploy.yml): omni-data's frame test allows a runner 80 ms.
+      # PRP_REFRESH_LAYER: this run holds its own layer to omni-refresh-layers' check that layer and store are in step; a
+      # timed run only warns of another layer left behind by a change by hand (that layer's own refresh mends it).
+      - name: Test the new layer
+        env:
+          PRP_PAGES: '0'
+          PRP_CPU_LIMIT_MS: '80'
+          PRP_REFRESH_LAYER: gvi
+        run: node --test tests/omni-refresh-layers.test.mjs tests/omni-data.test.mjs tests/omni-layers.test.mjs
       # The deploy that follows runs package.json's whole "test" list on what this refresh commits. Its unit and data
       # tests run here first, on the same files and with the deploy's settings, so that a test elsewhere in the list that
       # the new data breaks stops this refresh (nothing is committed, the site keeps the last good data and goes on
@@ -36,7 +61,7 @@ jobs:
         run: node tests/tools/run.mjs unit
       - uses: ./.github/actions/commit-data
         with:
-          paths: volatility/data
+          paths: volatility/data omni/data/layers/gvi omni/data/layers.json omni/data/layers.head.json
           message: 'Volatility: score latest GDELT day'
       - name: Fail when two nights in a row could not complete their GDELT day
         run: |

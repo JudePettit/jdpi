@@ -1,6 +1,6 @@
 {
   "format": "vm-layers/1",
-  "generated": "2026-12-02T06:46:40Z",
+  "generated": "2026-12-04T10:40:24Z",
   "layers": [
     {
       "id": "borders",
@@ -2664,7 +2664,7 @@
         "step": "d",
         "precision": "day",
         "first": "2026-09-26",
-        "last": "2026-11-20",
+        "last": "2026-12-03",
         "shows": "the last day held of the frame’s year"
       },
       "data": "omni/data/layers/gvi/index.json",
@@ -2688,22 +2688,22 @@
       },
       "legend": "Volatility score: VM’s own Geopolitical Volatility Index, from GDELT 2.0’s events (free for any use, with citation), on Natural Earth’s countries of today",
       "source": "vm-volatility",
-      "method": "VM’s own text. VM’s Geopolitical Volatility Index (Volatility, q/volatility.html; method gvi-1.2-q96), one score from 0 to 100 for each country and day, from 2026-09-26 to 2026-11-20: five components scored from GDELT 2.0’s events that day (conflict and security, political escalation, civil unrest, economic disruption, cross-border spread), each ranked against the trailing 90 days and shrunk towards the middle where there are few reports (volatility/scripts/gvi.mjs). It is VM’s own score, not a measurement: a day with too few events or sources is not scored and the country is left blank. The days are kept by volatility/scripts/ingest.mjs in volatility/data/kept/ before Volatility’s index drops days older than a year, so every day since 2026-09-26 stays. The map shows one day, the last VM holds of the frame’s year; each country’s coverage that day (high, medium, low) is in the bundle. Drawn on Natural Earth’s countries of today, joined by ISO 3166 alpha-3 code. The classes are VM’s, at Volatility’s own bands (40 and over elevated, 70 and over high) with steps of ten between (omni/scripts/build-gvi.mjs).",
+      "method": "VM’s own text. VM’s Geopolitical Volatility Index (Volatility, q/volatility.html; method gvi-1.2-q96), one score from 0 to 100 for each country and day, from 2026-09-26 to 2026-12-03: five components scored from GDELT 2.0’s events that day (conflict and security, political escalation, civil unrest, economic disruption, cross-border spread), each ranked against the trailing 90 days and shrunk towards the middle where there are few reports (volatility/scripts/gvi.mjs). It is VM’s own score, not a measurement: a day with too few events or sources is not scored and the country is left blank. The days are kept by volatility/scripts/ingest.mjs in volatility/data/kept/ before Volatility’s index drops days older than a year, so every day since 2026-09-26 stays. The map shows one day, the last VM holds of the frame’s year; each country’s coverage that day (high, medium, low) is in the bundle. Drawn on Natural Earth’s countries of today, joined by ISO 3166 alpha-3 code. The classes are VM’s, at Volatility’s own bands (40 and over elevated, 70 and over high) with steps of ten between (omni/scripts/build-gvi.mjs).",
       "open": true,
       "pinnable": true,
-      "built": "2026-11-21T07:59:12Z",
+      "built": "2026-12-04T10:40:24Z",
       "files": [
         {
           "file": "omni/data/layers/gvi/index.json",
           "bytes": 399,
-          "gzip": 246,
-          "sha256": "ed5db39412e67e4fbd4a8adb6484ef1fd0d8b7652f68528fdf6bbfd2ab0de290"
+          "gzip": 248,
+          "sha256": "833e9fae9ec6f126c9d88c6e88f0273c4ed486540a1ca1c26338ab6dd0ea6ddf"
         },
         {
           "file": "omni/data/layers/gvi/2026.json",
-          "bytes": 59911,
-          "gzip": 13399,
-          "sha256": "f5e2e9c16cc7a0afa1232ed7b6d3af5421aa8a262ed3215199b5f5200065c77c"
+          "bytes": 72889,
+          "gzip": 15867,
+          "sha256": "f7ca9e2d9cbde4069206851f943bc166eaabb540be5277c2234c4993e83e32b8"
         }
       ]
     },
@@ -3099,49 +3099,49 @@
       "legend": "Political events: VM’s Realtime and Historical Calendars (facts: Wikidata, Wikipedia, UCDP/PRIO ACD), each at its country",
       "source": "vm-calendar",
       "leftOut": {
-        "archigos": 914,
-        "atlas": 139
+        "archigos": 912,
+        "atlas": 123
       },
-      "method": "VM’s own text. The dated events of VM’s Realtime and Historical Calendars (q/calendar.html), 1980 to 2029: elections, referendums, summits, treaties, outbreaks of armed conflict, ceasefires, court rulings, protests and the like, each from its own source (Wikidata, Wikipedia’s lists and its Current events portal, the UCDP/PRIO Armed Conflict Dataset), each with its source’s class. VM leaves out the 914 events that are, or may be, Archigos’s (a new leader or a seizure of power from the Political Retrospective: Archigos’s terms do not plainly allow commercial use), and the 139 only in the Political Atlas. Each event is drawn at its country’s point, by its ISO3 (VM’s crosswalk of the calendars’ names to Natural Earth’s countries of today); an event of the European Union, of several countries, or of a state that is not one of today’s is listed, not drawn. A date known only to its month is kept to the month. An event still to come, or whose date is not yet confirmed, is drawn hollow. The map shows the frame’s year, one decade’s file loaded at a time (omni/scripts/build-calendar-layer.mjs).",
+      "method": "VM’s own text. The dated events of VM’s Realtime and Historical Calendars (q/calendar.html), 1980 to 2029: elections, referendums, summits, treaties, outbreaks of armed conflict, ceasefires, court rulings, protests and the like, each from its own source (Wikidata, Wikipedia’s lists and its Current events portal, the UCDP/PRIO Armed Conflict Dataset), each with its source’s class. VM leaves out the 912 events that are, or may be, Archigos’s (a new leader or a seizure of power from the Political Retrospective: Archigos’s terms do not plainly allow commercial use), and the 123 only in the Political Atlas. Each event is drawn at its country’s point, by its ISO3 (VM’s crosswalk of the calendars’ names to Natural Earth’s countries of today); an event of the European Union, of several countries, or of a state that is not one of today’s is listed, not drawn. A date known only to its month is kept to the month. An event still to come, or whose date is not yet confirmed, is drawn hollow. The map shows the frame’s year, one decade’s file loaded at a time (omni/scripts/build-calendar-layer.mjs).",
       "open": true,
       "pinnable": true,
-      "built": "2026-11-21T07:59:12Z",
+      "built": "2026-12-04T10:40:24Z",
       "files": [
         {
           "file": "omni/data/layers/calendar/index.json",
           "bytes": 1117,
-          "gzip": 494,
-          "sha256": "6bd35476f6fb11a225fc7d936c385792448b4514d7213b0d5963f4c641ce416f"
+          "gzip": 490,
+          "sha256": "ea64f448178853c782219c048e741d1d005c6b2fae737481246105f1d9206628"
         },
         {
           "file": "omni/data/layers/calendar/1980s.json",
-          "bytes": 242613,
-          "gzip": 26840,
-          "sha256": "d135d97b204b7be0bcc6dd3584f793f55fdde02a6fc29d01da79ba21c5fbbb7b"
+          "bytes": 242414,
+          "gzip": 26770,
+          "sha256": "32df1fb99ef11fdc553a5c5a5e9a5ddd186668049d8a653776fe00191a0a87df"
         },
         {
           "file": "omni/data/layers/calendar/1990s.json",
-          "bytes": 397953,
-          "gzip": 41454,
-          "sha256": "e0bfd1212a76af2c416416b4bc2d832564efdc907a73be8f71040e1261381073"
+          "bytes": 382083,
+          "gzip": 40156,
+          "sha256": "ec2168f47f3ae33e6e504aa00113d41b3f2655783386e838d892d6273321c668"
         },
         {
           "file": "omni/data/layers/calendar/2000s.json",
-          "bytes": 432992,
-          "gzip": 45188,
-          "sha256": "4b71b676e3fcb731453d437cc160821d09de37268db43780c16443ae4145df61"
+          "bytes": 424353,
+          "gzip": 44374,
+          "sha256": "df9dbb4f839be45e322163dd5053166c20f2ea89a7cce1f7aea096bd623b755e"
         },
         {
           "file": "omni/data/layers/calendar/2010s.json",
-          "bytes": 622576,
-          "gzip": 68099,
-          "sha256": "b4f6806cff9dd6b704936167a1968f7e3fa4ae6166aabf4e2dd451d3a20256cd"
+          "bytes": 607813,
+          "gzip": 66620,
+          "sha256": "0c2d7810aa5bd6c39182d20f3a38fa543c2d8a888d98313b6c3f8b4d198251fa"
         },
         {
           "file": "omni/data/layers/calendar/2020s.json",
-          "bytes": 742928,
-          "gzip": 86982,
-          "sha256": "1ea56d81e2364d4ccf890cc66f2183701d8afb1789b71d2f0f79a7c808c60998"
+          "bytes": 733451,
+          "gzip": 86022,
+          "sha256": "505fd895428bd687ed742f903a22100def989ee4d5c676173510b52f947104b5"
         }
       ]
     },

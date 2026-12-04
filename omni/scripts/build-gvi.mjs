@@ -1,6 +1,7 @@
 // Builds the Omni-Map's layer 9 (PRP-SCHOLAR-USP-DESIGN.md 4.2, stage S5c): VM's Geopolitical Volatility Index by
 // country and day, drawn on Natural Earth's countries of today (joined by the ISO3 code Volatility keys its rows by).
 //   node omni/scripts/build-gvi.mjs
+// .github/workflows/volatility-refresh.yml runs it each night after the ingest and commits the layer with the kept days.
 // The order of steps:
 // 1. Reads the kept days, volatility/data/kept/<year>.json (written by volatility/scripts/ingest.mjs each night, before
 //    index.json's 365-day cut: [day, score, coverage, method] for each country), every year there is.
@@ -44,15 +45,20 @@ export function yearDoc(kept) {
   return { days, methods, values, cov, names };
 }
 
+/** Step 3: a year's file as the build writes it, its `built` left null, from that year's kept file. It reads no clock,
+    so a test can make it from the kept files and compare it with the file committed (tests/omni-refresh-layers.test.mjs). */
+export function yearFile(y, kept) {
+  return { format: 'vm-gvi/1', layer: 'gvi', source: 'vm-volatility', year: y, built: null, from: `volatility/data/kept/${y}.json`, join: 'iso3', ...yearDoc(kept) };
+}
+
 function main() {
   if (!existsSync(KEPT)) throw new Error(`${KEPT} is missing: run node volatility/scripts/ingest.mjs --keep-only first`);
   const years = readdirSync(KEPT).filter(f => /^\d{4}\.json$/.test(f)).map(f => +f.slice(0, 4)).sort((a, b) => a - b);
   if (!years.length) throw new Error('No kept year of Volatility days');
   const now = stamp(), outs = [];
   for (const y of years) {
-    const body = yearDoc(JSON.parse(readFileSync(join(KEPT, `${y}.json`), 'utf8')));
-    if (!body.days.length) continue;
-    const doc = { format: 'vm-gvi/1', layer: 'gvi', source: 'vm-volatility', year: y, built: null, from: `volatility/data/kept/${y}.json`, join: 'iso3', ...body };
+    const doc = yearFile(y, JSON.parse(readFileSync(join(KEPT, `${y}.json`), 'utf8')));
+    if (!doc.days.length) continue;
     const file = join(OUT, `${y}.json`);
     doc.built = keepBuilt(readJson(file), doc, now);
     const text = JSON.stringify(doc) + '\n', m = measure(text);

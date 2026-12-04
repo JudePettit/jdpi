@@ -16,8 +16,20 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    # Volatility, the calendars and Realtime Battlefield each rewrite omni/data/layers.json and its head, whose `generated`
+    # line two runs side by side would both change: the later push could not be rebased and its refresh would be dropped.
+    # The refresh jobs that write it (these three, the stand-ins and the breakthroughs) therefore wait for one another (the
+    # deploys do not), and the checkout below names the branch: a checkout without `ref` takes the commit the run was
+    # triggered on, so a job that had waited would still build the catalogue on the old commit and lose the rebase.
+    # GitHub keeps one job waiting in a group: a third that arrives while one runs and one waits cancels the one waiting,
+    # and that store is then refreshed at its next timed start. So start these five by hand one at a time, never together.
+    concurrency:
+      group: omni-layers-catalogue
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
       - uses: actions/checkout@v4
         with:
           repository: JudePettit/hp-retrospective
@@ -35,6 +47,20 @@ jobs:
         env:
           PRP_PAGES: '0'
         run: node --test tests/calendar.test.mjs
+      # The Omni-Map's layer of the calendars' events (calendar-events) is made from the calendars just built and committed
+      # with them, so the map never lags them (until 4 December 2026 nothing rebuilt it here: it stopped at 21 November).
+      # It reads calendar/data only; the Integration Hub's catalogue below reads no Omni-Map file, so the order of the two
+      # does not matter. A decade whose events did not change keeps its file as it is (build-calendar-layer.mjs).
+      - run: node omni/scripts/build-calendar-layer.mjs
+      # PRP_CPU_LIMIT_MS as in the deploy (pages-deploy.yml): omni-data's frame test allows a runner 80 ms.
+      # PRP_REFRESH_LAYER: this run holds its own layer to omni-refresh-layers' check that layer and store are in step; a
+      # timed run only warns of another layer left behind by a change by hand (that layer's own refresh mends it).
+      - name: Test the new layer
+        env:
+          PRP_PAGES: '0'
+          PRP_CPU_LIMIT_MS: '80'
+          PRP_REFRESH_LAYER: calendar-events
+        run: node --test tests/omni-refresh-layers.test.mjs tests/omni-data.test.mjs tests/omni-layers.test.mjs
       # Month by Month: the monthly marks, the bulletin, the watch list and the year strips, rebuilt from the day's public
       # JSON (Realtime Battlefield, War Focus, Volatility, these calendars, National Analysis) and tested. A failed build,
       # or one that fails its tests, never blocks the calendars: its files are thrown away and the run then ends red.
@@ -90,6 +116,7 @@ jobs:
         with:
           paths: >-
             calendar/data calendar/scripts/summary-cache.json monthly/data
+            omni/data/layers/calendar omni/data/layers.json omni/data/layers.head.json
             integration/catalog.json integration/catalog.head.json integration/openapi.json integration/data integration/feeds integration/skill llms.txt
           message: 'Calendars: daily event refresh'
       - name: Fail the run if the Integration Hub was not committed

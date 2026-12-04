@@ -17,8 +17,19 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    # The stand-ins' refresh rewrites omni/data/layers.json and its head, as volatility-refresh, calendar-refresh and
+    # battlefield-refresh do; two such jobs side by side would both change its `generated` line, and the later push could
+    # not be rebased: its refresh would be dropped. They share one queue, and the checkout below names the branch, so a
+    # job that waited builds on main as the job before it left it.
+    # GitHub keeps one job waiting in a group: a third that arrives while one runs and one waits cancels the one waiting,
+    # and that store is then refreshed at its next timed start. So start these five by hand one at a time, never together.
+    concurrency:
+      group: omni-layers-catalogue
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
       - uses: actions/setup-node@v4
         with:
           node-version: 24

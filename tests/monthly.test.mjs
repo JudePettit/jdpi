@@ -665,7 +665,10 @@ test('page: the marks where they appear: Realtime Battlefield, War Focus, Nation
     // The first four cards keep their one row on a desktop screen; the fifth sits across the row below.
     for (const width of [1366, 1920]) {
       await page.setViewportSize({ width, height: 900 }); await page.waitForTimeout(300);
-      const boxes = await page.$$eval('#today .today-card', cs => cs.map(c => { const r = c.getBoundingClientRect(); return { y: Math.round(r.top), x: Math.round(r.left), w: Math.round(r.width) }; }));
+      // Found and measured in one step in the page: a card that settles late is replaced by a new element, and a card
+      // found first and measured after it was replaced has no box at all (the refresh run of 4 December 2026, 02:32 UTC,
+      // read {"y":0,"x":0,"w":0} for the fourth card and deployed nothing).
+      const boxes = await page.evaluate(() => [...document.querySelectorAll('#today .today-card')].map(c => { const r = c.getBoundingClientRect(); return { y: Math.round(r.top), x: Math.round(r.left), w: Math.round(r.width) }; }));
       assert.equal(new Set(boxes.slice(0, 4).map(b => b.y)).size, 1, `${width}: the four cards share one row (${JSON.stringify(boxes)})`);
       assert.ok(boxes[4].y > boxes[0].y && boxes[4].w > boxes[0].w * 3, `${width}: the fifth card across the row below`);
     }

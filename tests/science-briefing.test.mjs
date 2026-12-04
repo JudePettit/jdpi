@@ -378,6 +378,19 @@ test('notation: TeX in a headline or a summary is shown in plain characters, and
     // The helium summary cut at its "$9σ", as a summary's ellipsis can cut it: the number in notation stays.
     ['Precise measurements of the metastable helium $(1\\mathrm{s})(2\\mathrm{s})\\text{ }{^{3}S}_{1}$ ionization energy have revealed a $9σ…',
       'Precise measurements of the metastable helium (1s)(2s) ³S₁ ionization energy have revealed a 9σ…'],
+    // 3 December 2026: shells of electrons written as three spans with dashes between ("$4f$–$3d$–$5p$", PRL
+    // 10.1103/67gw-6643) were taken for prices, the dashes between them for the notation, and the refresh stopped. A
+    // fraction standing alone ("$2/3$", PRL 10.1103/mrqx-4nlv) was shown with its dollar signs. The title is that
+    // paper's, read by the older rule (the shell hangs on a word). The rest are made for the test: the summary cut
+    // short as an ellipsis can cut it, shells joined other ways, and counts of dimensions.
+    ['We uncover the microscopic mechanism underlying the antiparallel Nd-Fe coupling in the intermetallic $4f$–$3d$–$5p$ compound ${\\mathrm{Nd}}_{3}{\\mathrm{Fe}}_{3}{\\mathrm{Sb}}_{7}$ by means of high-field x-ray magnetic circular dichroism (XMCD) spectroscopy, complemented by…',
+      'We uncover the microscopic mechanism underlying the antiparallel Nd-Fe coupling in the intermetallic 4f–3d–5p compound Nd₃Fe₃Sb₇ by means of high-field x-ray magnetic circular dichroism (XMCD) spectroscopy, complemented by…'],
+    ['Sb-$5p$-Mediated Antiparallel Nd-Fe Coupling in $\\mathrm{N}{\\mathrm{d}}_{3}\\mathrm{F}{\\mathrm{e}}_{3}\\mathrm{S}{\\mathrm{b}}_{7}$', 'Sb-5p-Mediated Antiparallel Nd-Fe Coupling in Nd₃Fe₃Sb₇'],
+    ['Hierarchical Lorentz Mirror Model: Normal Transport and a Universal $2/3$ Mean-Variance Law', 'Hierarchical Lorentz Mirror Model: Normal Transport and a Universal 2/3 Mean-Variance Law'],
+    ['the antiparallel Nd-Fe coupling in the intermetallic $4f$–$3d…', 'the antiparallel Nd-Fe coupling in the intermetallic 4f–3d…'],
+    ['Sb-$5p$-$3d…', 'Sb-5p-3d…'],
+    ['a $2D$ lattice of $3d$ ions', 'a 2D lattice of 3d ions'],
+    ['the $4f/5d$ and $1s2s$ states of a $2.5D$ stack', 'the 4f/5d and 1s2s states of a 2.5D stack'],
     // The second readers' checks of the rules (made for the test, not a story): TeX between two prices is read and the
     // prices kept; a root's index; an operator the source spaced.
     ['cost $5 and \\(\\alpha\\) then $6 later', 'cost $5 and α then $6 later'],
@@ -387,7 +400,21 @@ test('notation: TeX in a headline or a summary is shown in plain characters, and
   for (const [raw, want] of cases) assert.equal(plain(raw), want, raw);
   for (const price of ['Modified $450 3D printer builds living materials', 'Humain raises $667m for AI buildout, and $40bn more', 'Oil falls below $90 as Trump pulls back', 'costs $5 to $6 each', 'US$5 and US$6', 'No dollar at all', '',
     // Made for the test: a command between two prices, a lone dollar sign, and a currency's letters before the sign.
-    'He paid $5 \\textbf{now} and $6 later', 'cost $5 for \\alpha particles, $6 for \\beta ones', 'a lone $ sign and \\alpha then $5', 'US$1=$1.36 Canadian', 'US$1+$2 deal', 'A$1=$0.65'])
+    'He paid $5 \\textbf{now} and $6 later', 'cost $5 for \\alpha particles, $6 for \\beta ones', 'a lone $ sign and \\alpha then $5', 'US$1=$1.36 Canadian', 'US$1+$2 deal', 'A$1=$0.65',
+    // Made for the test, 4 December 2026. The older rules' guards, kept true: prices joined by a dash, a price with a
+    // unit's letter, a price before a currency's letters, words between two prices.
+    'between $5–$10 million', 'a $5-$10 fee', 'raised $3m–$5m', 'from $5-US$6 a share', 'worth $1.5bn-$2bn', 'paid $2/3 of the $9 price', 'a $3d printer for $4',
+    // The guards of the fraction, the shell and the count of dimensions (the second reader's cases): two prices with a
+    // stroke between; a currency's letters before the sign; a number after the closing sign; and a price cut short by
+    // a summary's ellipsis, which keeps its sign whatever it ends in.
+    'fares of $5/$6', 'US$4f$', 'US$2/3$', 'A$2D$', 'up $1/2$4 today', 'notes in $1s$5s', 'price $3p$4p',
+    'Oil rose to $70/80…', 'deal at $1.5/2…', 'about $50/50…', 'He swapped the $5s…', 'printing more $5s…', 'shares at US$2/3…', 'HK$5s…', 'A$2D…', 'C$3d…', 'cost $5d…', 'a $9D…', 'on $1/2/2026…',
+    'a valuation of $852…', 'received $12…',
+    // The two fresh readers' cases: banknotes joined by a dash and cut short, where no span was read before the dash;
+    // a unit's letter where a shell's would stand; a number after a span closed by "\)"; a number straight before the
+    // opening sign.
+    'Tips paid in $1s–$5s…', 'ATMs that dispense $1s-$2s...', 'swapped crisp $2s-$5s…', 'US$1s-$5s…', 'the 1s–$2s…', 'the $4f–$3d…',
+    'a $5m$ deal', 'raised $8m$ more', 'a \\(2/3\\)4 more', 'a \\(2D\\)5 grid', 'CA$1,000$3p$', '$100$6D$'])
     assert.equal(plain(price), price, price);
   assert.equal(plain(null), '');
   // Whatever a store holds today, nothing a reader must decode is left: no command, no ^{ or _{, no $…$ around TeX.

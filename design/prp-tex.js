@@ -9,7 +9,8 @@
 
    PRPTex.plain(text)   the text with each TeX span written in plain characters; anything else is left as it was.
      A span is "$…$" (or "\(…\)") whose content is TeX: it has a command (\mathrm, \alpha…), a superscript or
-     subscript, or braces; or it is a short symbol with no spaces ("$α$", "spin-$1/2$", "$9σ$", "$1+1$"). A dollar
+     subscript, or braces; or it is a short symbol with no spaces ("$α$", "spin-$1/2$", "$9σ$", "$1+1$", "$2/3$", a
+     shell of electrons "$4f$", a count of dimensions "$2D$"). A dollar
      amount ("$450", "$8.4 billion … $1tn", "US$1=$1.36") is never one: its content has spaces and no TeX, or it follows
      a currency's letters. Superscripts and subscripts take the Unicode forms where every character has one (³⁺, ₄), and
      are written on the line otherwise ("δCP", "m*"). A span that only repeats the plain text just before it (Wiley
@@ -112,11 +113,21 @@
   // A number with a Greek letter, or numbers joined by an operator ("$9σ$", "$1+1$"). Between two dollar signs of
   // prices stands a space or a word ("$5 to $6", "US$5 and US$6"), never one of these.
   const NUMBER_MATH = /^\d+(?:\.\d+)?(?:\p{Script=Greek}+|(?:[+=<>×±·−]\d+(?:\.\d+)?)+)$/u;
+  // Three more that a whole span, closed by its second sign, may hold; a span cut short may not, because a price cut
+  // by a summary's ellipsis can read the same ("Oil rose to $70/80…", "He swapped the $5s…").
+  // A fraction of two numbers ("a Universal $2/3$ Mean-Variance Law", PRL 10.1103/mrqx-4nlv): the text between two
+  // prices ends at the second price's sign, so it never ends in a number ("$5/$6" gives "5/").
+  const FRACTION = /^\d+(?:\.\d+)?\/\d+(?:\.\d+)?$/;
+  // A shell of electrons, alone or joined ("the intermetallic $4f$–$3d$–$5p$ compound", PRL 10.1103/67gw-6643;
+  // "$4f/5d$", "$1s2s$"), or a count of dimensions ("$2D$", "$2.5D$"). A price's letters are a unit's ("$5m",
+  // "$3bn"), and the text between two prices ends in a space, a dash or a currency's letters ("$5-US$6" gives "5-US").
+  const SHELL = /^[1-7][spdf]$/;
+  const SHELL_MATH = /^(?:[1-7][spdf](?:[–−/-]?[1-7][spdf])*|\d+(?:\.\d+)?D)$/;
   // The letters of a dollar's currency, standing as a word of their own before its sign ("US$", "A$", "C$", "HK$",
   // "NZ$", "S$", "NT$", "R$", "Mex$").
   const CURRENCY = /(?:^|[^\p{L}])(?:US|A|AU|C|CA|HK|NZ|S|SG|NT|R|Mex)$/u;
 
-  function isMath(body, before) {
+  function isMath(body, before, after) {
     if (!body || body.length > 300) return false;
     // A space at either end is a price pair's ("$5 and $6"), unless the span starts with TeX (a brace, a command, a
     // script), as Wiley's "${\mathrm{e}}_{{\mathrm{aq}}}^ - $" does. A price pair's starts with its number, and a lone
@@ -126,13 +137,16 @@
     // A short symbol with no spaces: "$α$", "$k$", "$1/2$" when it hangs on a word ("spin-$1/2$"), or a number in
     // notation ("$9σ$", "$1+1$"). A currency's letters are no such word: "US$1=$1.36" is two prices.
     const hangs = /[\p{L}-]$/u.test(before) && !CURRENCY.test(before);
-    return body.length <= 12 && !/\s/.test(body) && (!/^\d/.test(body) || hangs || NUMBER_MATH.test(body));
+    // A fraction, a shell or a count of dimensions ("$2/3$", "$4f$", "$2D$"), where no currency's letters stand before
+    // the sign, no number stands straight before it and none follows the closing one ("up $1/2$4" is two prices).
+    const whole = (FRACTION.test(body) || SHELL_MATH.test(body)) && !CURRENCY.test(before) && !/\d$/.test(before) && !/^\d/.test(after || '');
+    return body.length <= 12 && !/\s/.test(body) && (!/^\d/.test(body) || hangs || NUMBER_MATH.test(body) || whole);
   }
 
   function plain(text) {
     const s = String(text ?? '');
     if (!s.includes('$') && !s.includes('\\(')) return s;
-    let out = '', i = 0;
+    let out = '', i = 0, shellEnd = -1; // shellEnd: where the text stood when a span holding a shell had just been read
     while (i < s.length) {
       const open = s.startsWith('\\(', i) ? '\\(' : s[i] === '$' ? '$' : null;
       if (!open) { out += s[i++]; continue; }
@@ -142,20 +156,23 @@
         const rest = s.slice(from), cut = /^(.*?)(…|\.\.\.)\s*$/s.exec(rest);
         if (cut && TEXISH.test(cut[1])) { out += cut[2]; break; }
         // Or a number in notation, or a Greek symbol, cut the same way ("a $9σ…"): it stays, without its sign, unless it
-        // repeats the plain text just before it.
-        if (cut && (NUMBER_MATH.test(cut[1]) || /^\p{Script=Greek}{1,3}$/u.test(cut[1]))) {
+        // repeats the plain text just before it. So does a shell joined by one dash to a span of shells this reader has
+        // just read ("the intermetallic $4f$–$3d…"). Any other shell keeps its sign, as a price cut the same way would
+        // read ("the $5s…", "tips in $1s–$5s…", where no span was read), and so does a fraction ("$70/80…").
+        if (cut && (NUMBER_MATH.test(cut[1]) || /^\p{Script=Greek}{1,3}$/u.test(cut[1]) || (SHELL.test(cut[1]) && shellEnd >= 0 && /^[–−-]$/.test(out.slice(shellEnd))))) {
           const word = /(\S+)$/.exec(out)?.[1] || '';
           out += (flat(word).endsWith(flat(cut[1])) ? '' : cut[1]) + cut[2]; break;
         }
         out += s[i++]; continue;
       }
       const body = s.slice(from, end);
-      if (!isMath(body, out.slice(-8))) { out += s[i++]; continue; }
+      if (!isMath(body, out.slice(-8), s.slice(end + close.length, end + close.length + 1))) { out += s[i++]; continue; }
       const r = render(body).trim(), f = flat(r), word = /(\S+)$/.exec(out)?.[1] || '';
       // A span that repeats, with no space between, the plain text just before it ("LiMn2O4${\rm LiMn}_2{\rm O}_4$",
       // "Mn3+${\rm Mn}^{3+}$") adds nothing.
       if (f.length >= 2 && flat(word).endsWith(f)) { i = end + close.length; continue; }
       out += r; i = end + close.length;
+      if (/^[1-7][spdf]/.test(body) && SHELL_MATH.test(body)) shellEnd = out.length;
     }
     return out;
   }

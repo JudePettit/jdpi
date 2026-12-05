@@ -17,7 +17,8 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync, rmSync, renameSync 
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { ADAPTERS, ADAPTER_MODULES, ADAPTER_TAG_GROUPS, mentionTags } from './adapters.mjs';
-import { recordAliases } from './aliases.mjs';
+import { recordAliases, mulKept, dropsAlias, ALIAS_DROP, ALIAS_OVERRIDE } from './aliases.mjs';
+import { positionTags, unfiledAlignments, referenceItems, POSITION_GROUP, PARLGOV_SOURCE } from './positions.mjs';
 import { wikidataDate, datedFacts, bestClaim, centuryTag } from './dates.mjs';
 import { wikidataPoint } from './coords.mjs';
 import { shortCounts, recount } from './counts.mjs';
@@ -27,6 +28,8 @@ import { lostCounts, refuseIfLost } from '../../calendar/scripts/guard.mjs';
 import { typeOf, TYPE_NAMES } from './types.mjs';
 import { schoolSelfTags } from './thinkers.mjs';
 import { applySourceLinks, readSourceLinks } from './source-links.mjs';
+import { beliefTags, branchTags, spans, living, floruitClaim, FLORUIT_NOTE } from './beliefs.mjs';
+import { indexNote } from './index-notes.mjs';
 
 const here = fileURLToPath(new URL('.', import.meta.url));
 const jdpiDir = resolve(here, '../..');
@@ -92,6 +95,15 @@ const prevManifest = existsSync(join(OUT, 'manifest.json')) ? JSON.parse(readFil
 // (The index's second column is the shown name, which is what a related name shows as too.)
 const committedLabel = new Map();
 try { for (const r of JSON.parse(readFileSync(join(OUT, 'index.json'), 'utf8')).rows || []) if (r[1] && !isQid(r[1])) committedLabel.set(r[0], r[1]); } catch {}
+// The names the last build's records kept, so a name Wikidata has since moved to its multilingual aliases stays
+// (aliases.mjs mulKept: Latin script only, and only a name the record held).
+const committedAliases = new Map();
+try { const m = JSON.parse(readFileSync(join(OUT, 'manifest.json'), 'utf8')); for (let i = 0; i < (m.shards?.entities || 0); i++) for (const [q, r] of Object.entries(JSON.parse(readFileSync(join(OUT, `e/${i}.json`), 'utf8')))) committedAliases.set(q, r.aliases || []); } catch {}
+// ParlGov's left–right scores, one fixed snapshot of its release 2024 (positions.mjs; parlgov-2024.json), by Wikidata ID.
+const PARLGOV = JSON.parse(readFileSync(join(here, 'parlgov-2024.json'), 'utf8'));
+const parlgov = new Map(PARLGOV.rows.map(([id, q, , , v]) => [q, { v, id }]));
+// The day this build read Wikidata, which a position's note gives (positions.mjs).
+const READ_DAY = new Date().toISOString().slice(0, 10);
 const mentions = [], failed = [];
 for (const [name, adapter] of Object.entries(ADAPTERS)) {
   if (ONLY && !ONLY.has(name)) continue;
@@ -155,8 +167,12 @@ if (ONLY) {
 }
 
 // ---- 3. Facts from Wikidata
-const PROPS = { P569: 'born', P570: 'died', P571: 'founded', P576: 'dissolved', P580: 'start', P582: 'end', P585: 'date' };
-const REL = { P27: 'Citizenship', P17: 'Country', P102: 'Party', P1142: 'Ideology', P135: 'Movement', P106: 'Occupation', P101: 'Field of work', P39: 'Positions held', P607: 'Conflicts', P710: 'Participants', P1001: 'Jurisdiction', P737: 'Influenced by', P463: 'Member of' };
+// P1317 floruit since 4 December 2026 (beliefs.mjs: only inside a known life), shown as "Active".
+const PROPS = { P569: 'born', P570: 'died', P571: 'founded', P576: 'dissolved', P580: 'start', P582: 'end', P585: 'date', P1317: 'floruit' };
+// P140 religion or worldview and P112 founded by since 4 December 2026 (stage IP-0 of VM-IDEOLOGY-PATTERNS-ASSESSMENT.md,
+// lake/scripts/beliefs.mjs); a party's and a religion's years ride beside the value (DATED_REL).
+const REL = { P27: 'Citizenship', P17: 'Country', P102: 'Party', P1142: 'Ideology', P135: 'Movement', P106: 'Occupation', P101: 'Field of work', P39: 'Positions held', P607: 'Conflicts', P710: 'Participants', P1001: 'Jurisdiction', P737: 'Influenced by', P463: 'Member of', P140: 'Religion or worldview', P112: 'Founded by' };
+const DATED_REL = ['P102', 'P140'];
 // Facets for the Explorer's tag filters: Wikidata relations shown as tags.
 const TAG_FACETS = { P106: 'Occupation', P101: 'Field', P135: 'Movement', P1142: 'Ideology', P102: 'Party', P39: 'Position held', P607: 'Conflict', P463: 'Member of' };
 const PAGE_RELATIONS = ['P102', 'P1142', 'P135', 'P17', 'P27', 'P607', 'P737']; // related entities that get their own pages
@@ -204,6 +220,10 @@ for (const q of disambiguation) related.delete(q);
 // Labels for everything referenced in facts (positions held etc.), so facts read as names.
 const labelOnly = new Set();
 for (const e of raw.values()) for (const p of Object.keys(REL)) refIds(e, p).forEach(x => { if (!raw.has(x)) labelOnly.add(x); });
+// The entries a document of VM's canon list belongs to (canon.mjs belongsTo), named in its "Document of" relation.
+for (const q of byQid.keys()) for (const x of CANON_BY_QID.get(q)?.belongsTo || []) if (!raw.has(x)) labelOnly.add(x);
+// The projects and works a political alignment's reference names (positions.mjs referenceItems), so its note reads as names.
+for (const e of raw.values()) for (const x of referenceItems(e)) if (!raw.has(x)) labelOnly.add(x);
 const fetchedLabel = new Map();
 for (const [q, e] of Object.entries(await wbgetIds([...labelOnly], { props: 'labels', languages: 'en|mul' }, 150))) { const l = e.labels?.en?.value || e.labels?.mul?.value; if (l) fetchedLabel.set(q, l); }
 // An item with neither an English nor a multilingual label (the Retrospective's parties named by their QID): its label
@@ -246,24 +266,14 @@ const descOf = (q, wd) => {
   return wd;
 };
 for (const [q, label] of LABEL_HOLD) if (labels.has(q)) labels.set(q, label);
-// English names Wikidata has moved to its multilingual aliases (`mul`), which the lake does not read, so an entry that
-// had them would lose them at its next build, and the Master Index's name search with them. Each is held here with the
-// day it was read: the names the last full build had, every one a `mul` alias that day. An entry leaves the list when
-// the lake reads `mul` aliases (a decision for the owner: it needs a rule to keep other scripts out).
-const ALIAS_HOLD = [
-  { q: 'Q1043', names: ['Carolo Linnaeo', 'Carl von Linnaeus', 'Carl Linnæus', 'Carolus a Linné', 'Karl von Linné', 'Linnæus'], why: 'Carl Linnaeus had no English alias left; the six are multilingual now', read: '2026-11-26' },
-  { q: 'Q20124', names: ['The Origin of Species'], why: 'On the Origin of Species: "The Origin of Species" is multilingual now; its English aliases are the full title and "The origin of species" in lower case', read: '2026-11-26' },
-];
-const aliasHold = new Map(ALIAS_HOLD.map(({ q, names }) => [q, names]));
-// English aliases Wikidata holds vandalised: the record keeps the names given here instead of Wikidata's first six, as
-// a canon item keeps its reviewed names (aliases.mjs recordAliases). Each list is the one the lake held before the
-// build that met the damage (3 December 2026), with the day Wikidata was read. An entry leaves the list once Wikidata's English
-// aliases are right again.
-const ALIAS_OVERRIDES = [
-  { q: 'Q18071930', names: ['Siege of Kobani', 'Siege of Kobane', 'Battle of Kobanê', 'Battle of Kobani', 'Battle of Kobane'], why: 'the Siege of Kobanî: its first English aliases are "Siege of Ken alarabi" and "Siege of en alarab Battle of Kobanê", and "Siege of Kobani", "Siege of Kobane" and "Battle of Kobanê" are gone (its English label is damaged too: LABEL_OVERRIDES)', read: '2026-12-03' },
-  { q: 'Q834456', names: ['SARS outbreak'], why: 'the 2002–2004 SARS outbreak: its first English alias is a sentence, not a name ("SARS2outbreak contagios a España en 2002 dejando 80.000 muertos."), and its second "Consalud"; "SARS outbreak" is gone', read: '2026-12-03' },
-];
-const aliasOverride = new Map(ALIAS_OVERRIDES.map(({ q, names }) => [q, names]));
+// English names Wikidata has moved to its multilingual aliases (`mul`): a name the last build's record held that Wikidata
+// now gives only as a mul alias, in Latin script, is kept (aliases.mjs mulKept, the small points of 4 December 2026,
+// C17). It replaced ALIAS_HOLD, which kept Carl Linnaeus's six names and "The Origin of Species" by hand from 26
+// November 2026: they come by the rule now. No other mul alias is read (a new name is a new term to the tagger).
+const mulNames = (q, e) => mulKept((e.aliases?.en || []).map(a => a.value), (e.aliases?.mul || []).map(a => a.value), committedAliases.get(q) || []).filter(a => !dropsAlias(q, a));
+// English aliases Wikidata holds vandalised (aliases.mjs ALIAS_OVERRIDES, moved there on 5 December 2026 so the
+// Bibliotheca cast keeps the same names): the record keeps the names given there instead of Wikidata's first six.
+const aliasOverride = ALIAS_OVERRIDE;
 // Nationality tags read better as demonyms ("American" rather than "United States of America").
 const demonym = new Map();
 const citizenships = [...new Set([...raw.values()].flatMap(e => refIds(e, 'P27')))];
@@ -321,28 +331,62 @@ const MODULE_NAMES = { retrospective: 'Political Retrospective', pestle: 'Nation
 // The type's name in the "Type:" tag: TYPE_NAMES in types.mjs, beside the rules, so a new type is never "Type:undefined".
 // `notes` gathers the notes a module gives a tag (adapters.mjs mentionTags: Learning's positions, VM's own placement),
 // which the record keeps as `tn` and the page shows beside the tag.
+const offList = [];
 function tagsFor(e, type, ms, notes = {}) {
   const tags = new Set([`Type:${TYPE_NAMES[type]}`]);
   for (const q of refIds(e, 'P27')) tags.add(`Nationality:${demonym.get(q) || labels.get(q) || q}`);
-  for (const [p, facet] of Object.entries(TAG_FACETS)) for (const q of refIds(e, p).slice(0, 15)) { const l = labels.get(q); if (l && !/^Q\d+$/.test(l)) tags.add(`${facet}:${l.replace(/^./, c => c.toUpperCase())}`); }
+  // A party membership's years, where Wikidata gives them, are the Party tag's note (beliefs.mjs spans).
+  const partyYears = spans(e, 'P102');
+  for (const [p, facet] of Object.entries(TAG_FACETS)) for (const q of refIds(e, p).slice(0, 15)) {
+    const l = labels.get(q);
+    if (!l || /^Q\d+$/.test(l)) continue;
+    const t = `${facet}:${l.replace(/^./, c => c.toUpperCase())}`;
+    tags.add(t);
+    if (p === 'P102' && partyYears.has(q)) notes[t] = `Wikidata, member of political party (P102), ${partyYears.get(q)}`;
+  }
+  // Religion or worldview (never a living person's), Founded by, Influenced by, each with where it comes from, and an
+  // idea's or a religion's Branch of: each entry of VM's canon list it reaches up P279 (and P361 from a religion of the
+  // list), by Wikidata ID (beliefs.mjs; stage IP-0 of VM-IDEOLOGY-PATTERNS-ASSESSMENT.md, 4 December 2026).
+  const entityOf = x => raw.get(x), labelOf = x => labels.get(x) || null;
+  const mine = [...beliefTags(e, type, labelOf)];
+  const canonItem = CANON_BY_QID.get(e.id);
+  if (type === 'idea' || canonItem?.list === 'religions') mine.push(...branchTags(e.id, entityOf, labelOf, { isTarget: x => x !== e.id && CANON_BY_QID.has(x) && byQid.has(x), p361: canonItem?.list === 'religions' }));
+  for (const [t, note] of mine) if (!tags.has(t)) { tags.add(t); notes[t] = note; }
   // The first of birth, date, start and inception that Wikidata gives, by its best statement; none from a date coarser
-  // than a century (dates.mjs centuryTag: Moses's 2nd millennium BC is no "20th century BC").
+  // than a century (dates.mjs centuryTag: Moses's 2nd millennium BC is no "20th century BC"); else a floruit inside a
+  // known life (beliefs.mjs floruitClaim: Vyasa's 15th century BC).
   const century = centuryTag([e.claims?.P569, e.claims?.P585, e.claims?.P580, e.claims?.P571].map(bestClaim).find(c => wikidataDate(c)));
+  const fl = century ? null : centuryTag(floruitClaim(e));
   if (century) tags.add(century);
+  else if (fl) { tags.add(fl); notes[fl] = FLORUIT_NOTE; }
   for (const m of ms) tags.add(`Appears in:${MODULE_NAMES[m.module] || m.module}`);
   // A Wikidata value a hand-made one repeats goes (mentionTags `drop`): a value is shown once.
   const drop = new Set();
   for (const t of mentionTags(ms, tags, notes, drop)) tags.add(t);
   for (const t of drop) tags.delete(t);
+  // Political positions from Wikidata's political alignment (P1387), each with its word, years, reference and the day
+  // read, beside VM's own placement, which stays and is marked as VM's (positions.mjs; F7, 4 December 2026).
+  const vmTag = [...tags].find(t => t.startsWith(`${POSITION_GROUP}:`) && notes[t]);
+  for (const [t, note] of positionTags(e, type, { labelOf, read: READ_DAY, vm: vmTag ? vmTag.slice(POSITION_GROUP.length + 1) : null, vmNote: vmTag ? notes[vmTag] : '', offList })) { tags.add(t); notes[t] = note; }
   return [...tags];
 }
 function record(q) {
   const e = raw.get(q), title = e.sitelinks?.enwiki?.title || null;
   // Each date at its precision; `fp` keeps the precisions coarser than a year (a decade, a century) and `fc` the dates
   // the source marks circa, so the page shows "15th century" or "c. 1500", not a year Wikidata does not give (dates.mjs).
-  const { facts, fp, fc, fcal = [], fd = {} } = datedFacts(e.claims, PROPS);
-  const rel = {};
-  for (const [p, name] of Object.entries(REL)) { const ids = [...new Set(refIds(e, p))].slice(0, 12); if (ids.length) rel[name] = ids.map(x => [x, nameOf(x, { fetched: labels, committed: committedLabel })]); }
+  // A floruit only inside a known life (beliefs.mjs floruitClaim).
+  const fl = floruitClaim(e);
+  const { facts, fp, fc, fcal = [], fd = {} } = datedFacts({ ...e.claims, P1317: fl ? [fl] : undefined }, PROPS);
+  const rel = {}, alive = typeOf(e) === 'person' && living(e);
+  for (const [p, name] of Object.entries(REL)) {
+    // A living person's religion is not shown (beliefs.mjs, the assessment's rule 7).
+    if (p === 'P140' && alive) continue;
+    const ids = [...new Set(refIds(e, p))].slice(0, 12), years = DATED_REL.includes(p) ? spans(e, p) : new Map();
+    if (ids.length) rel[name] = ids.map(x => { const n = nameOf(x, { fetched: labels, committed: committedLabel }); return years.has(x) ? [x, n, years.get(x)] : [x, n]; });
+  }
+  // A document of VM's canon list: the entries it belongs to (canon.mjs belongsTo, from VM-PRIMARY-SOURCES-SUGGESTIONS.md C12).
+  const doc = CANON_BY_QID.get(q);
+  if (doc?.belongsTo?.length) rel['Document of'] = doc.belongsTo.map(x => [x, nameOf(x, { fetched: labels, committed: committedLabel })]);
   const img = e.claims?.P18?.[0]?.mainsnak?.datavalue?.value;
   // Its point, from the best P625 statement (coords.mjs): [lon, lat] as Wikidata gives it, with its precision in degrees
   // as `ptp`, so the Omni-Map can place it (PRP-SCHOLAR-USP-DESIGN.md 2.1 rule 5, stage S1; first written by the full
@@ -380,9 +424,16 @@ function record(q) {
   const tn = {}, tags = tagsFor(e, type, ms, tn);
   return {
     q, label, ...(name !== label ? { name } : {}), desc: descOf(q, e.descriptions?.en?.value || ''), type,
-    aliases: titleAlias(recordAliases((e.aliases?.en || []).map(a => a.value), label, [...(aliasHold.get(q) || []), ...ms.flatMap(m => m.aliases || [])], CANON_BY_QID.get(q)?.aliases ?? aliasOverride.get(q)), { label, name, title, type }), wiki: title, img: img || null,
+    aliases: titleAlias(recordAliases((e.aliases?.en || []).map(a => a.value), label, [...mulNames(q, e), ...ms.flatMap(m => m.aliases || [])], CANON_BY_QID.get(q)?.aliases ?? aliasOverride.get(q), q), { label, name, title, type }), wiki: title, img: img || null,
     summary, ...(ns ? { ns } : {}), facts, ...(Object.keys(fp).length ? { fp } : {}), ...(point ? { pt: point.pt, ...(point.p ? { ptp: point.p } : {}) } : {}), ...(fc.length ? { fc } : {}), ...(fcal.length ? { fcal } : {}), ...(Object.keys(fd).length ? { fd } : {}), rel, mentions: mentionsOut, total: ms.length, ...(places !== mentionsOut.length ? { places } : {}), ...(Object.keys(n).length ? { n } : {}),
     tags, ...(Object.keys(tn).length ? { tn } : {}),
+    // A work VM cites and holds no text of (canon.mjs cite): its citation, shown on the page.
+    ...(doc?.cite ? { cite: doc.cite } : {}),
+    // Wikidata's political alignments filed under none of the five positions ("big tent"), each with its note
+    // (positions.mjs unfiledAlignments): shown beside the positions, never as one.
+    ...((pa => pa.length ? { pa } : {})(unfiledAlignments(e, type, { labelOf: x => labels.get(x) || null, read: READ_DAY }))),
+    // A party's left–right score from ParlGov 2024, as given (positions.mjs): never turned into a position.
+    ...(type === 'party' && parlgov.has(q) ? { lr: { v: parlgov.get(q).v, id: parlgov.get(q).id, src: PARLGOV_SOURCE } } : {}),
   };
 }
 // --only: the committed records with these modules' entities made again (ONLY, at the top). An entity only they
@@ -411,7 +462,11 @@ function onlyMerge() {
     const appears = new Set([...MODS].map(m => `Appears in:${MODULE_NAMES[m] || m}`));
     const drop = new Set(), notes = {}, kept0 = old.tags.filter(t => !appears.has(t) && !ownGroups.has(t.split(':')[0]));
     const made = mentionTags(mine(q), kept0, notes, drop), base = kept0.filter(t => !drop.has(t));
-    const add = [...mine(q).map(m => `Appears in:${MODULE_NAMES[m.module] || m.module}`), ...made];
+    // A run whose adapters give Political position (Learning: VM's placement) makes the group again as record() does,
+    // VM's placement beside Wikidata's political alignment, with their notes (positions.mjs).
+    const freshPositions = ownGroups.has(POSITION_GROUP) ? fresh.tags.filter(t => t.startsWith(`${POSITION_GROUP}:`)) : [];
+    for (const t of freshPositions) if (fresh.tn?.[t]) notes[t] = fresh.tn[t];
+    const add = [...mine(q).map(m => `Appears in:${MODULE_NAMES[m.module] || m.module}`), ...made, ...freshPositions];
     const next = new Set([...base, ...add]);
     // The tags' notes: the committed ones on the tags kept from other groups, and these modules' own anew.
     const tn = Object.fromEntries([...Object.entries(old.tn || {}).filter(([t]) => base.includes(t)), ...Object.entries(notes)].filter(([t]) => next.has(t)));
@@ -445,6 +500,10 @@ const only = ONLY ? onlyMerge() : null;
 // counts.mjs canRecount: the records this run could not recount, named; the build stops unless --allow-drop.
 refuseIfLost(refused.length ? [`${refused.length} records this --only run cannot recount (${refused.slice(0, 5).join('; ')}${refused.length > 5 ? '; …' : ''})`] : []);
 const records = only ? only.out : new Map([...raw.keys()].map(q => [q, record(q)]));
+// The aliases ALIAS_DROP takes that Wikidata no longer holds on the entry (aliases.mjs): the row can go.
+for (const { q, alias } of ALIAS_DROP) { const e = raw.get(q); if (e && !(e.aliases?.en || []).some(a => a.value.toLowerCase() === alias.toLowerCase())) console.log(`ALIAS_DROP ${q} "${alias}": Wikidata no longer holds it, so the row can go`); }
+// Political alignments outside the table (positions.mjs ALIGNMENT): not shown, named here so the table can be read again.
+if (offList.length) console.log(`${offList.length} political alignment statements outside positions.mjs ALIGNMENT, not shown: ${[...new Set(offList)].slice(0, 12).join(', ')}`);
 // No two entries shown by one name (the second reader's F1: Albert II of Monaco and Albert II of Belgium were both
 // "Albert II"): a short name another entry also shows, or has as its label, is taken back, on every record written.
 const namesBack = uniqueNames(records);
@@ -471,11 +530,14 @@ const tagList = [...new Set([...records.values()].flatMap(r => r.tags))].sort();
 const tagIds = new Map(tagList.map((t, i) => [t, i]));
 // The notes records give their tags (`tn`: Learning's positions, VM's own placement), so the Explorer can say so beside
 // the tag in its rows and in the filter's heading: index.json `notes`, { texts: [note], at: { qid: { tagId: note's place } } }.
-const noteTexts = [], notesAt = {};
-for (const [q, r] of records) for (const [t, text] of Object.entries(r.tn || {})) {
+// A note that differs on each entry (a party's or a religion's years, a political alignment's reference) is carried
+// condensed, the entry page reading it in full from the shards (index-notes.mjs, 5 December 2026).
+const noteTexts = [], notesAt = {}, noteAt = new Map();
+for (const [q, r] of records) for (const [t, full] of Object.entries(r.tn || {})) {
   if (!tagIds.has(t)) continue;
-  let i = noteTexts.indexOf(text);
-  if (i < 0) i = noteTexts.push(text) - 1;
+  const text = indexNote(full);
+  let i = noteAt.get(text);
+  if (i === undefined) { i = noteTexts.push(text) - 1; noteAt.set(text, i); }
   (notesAt[q] ||= {})[tagIds.get(t)] = i;
 }
 for (const [q, r] of records) {

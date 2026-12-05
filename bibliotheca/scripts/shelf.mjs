@@ -40,6 +40,11 @@ const LATER_STATES = ['Italy', 'Greece', 'Egypt', 'Syria', 'Armenia', 'India', '
   'Guyana', 'Peru', 'Ukraine', 'Netherlands', 'Austria', 'Niger', 'New Zealand', 'Guinea', 'Madagascar', 'Australia',
   'South Africa', 'Panama', 'Cape Verde', 'Seychelles', 'Faroe Islands', 'Cameroon', 'Solomon Islands', 'Jamaica',
   'Cuba', 'Angola', 'Germany', 'France'];
+// Idioms in which "liberty" is leave or room to act, not the political liberty that is the lake's entry (Q2979): "at
+// liberty to", "set at liberty", "take the liberty of". The entry came into the lake with the Master Index block of
+// 4 December 2026, and the re-tag that followed read every one of its matches in every book (Smith has fourteen of
+// these, Gibbon twelve, Böhm-Bawerk six); a book that uses them leaves them untagged, with any of its own beside.
+const LIBERTY_IDIOMS = ['at liberty', 'take the liberty', 'took the liberty', 'taking the liberty', 'takes the liberty'];
 
 /* Rights. A book is written only when both `us` and `uk` say "pd", and build-book.mjs also checks that the dates
    bear the finding out (checkRights below): in the UK copyright lasts until 70 years after the death of the author,
@@ -156,6 +161,42 @@ const GIBBON = {
       'altar of St. Paul', 'count of St. Paul', 'church of St. John the Baptist', 'Société de Jesus'),
     // The Sea of Japan is the sea (chapter XXVI), not the Tokugawa shogunate that is Gibbon's Japan elsewhere.
     ...untag('Sea of Japan'),
+    // The re-tag of 4 December 2026, after the Master Index block brought Augustus, liberty, monarchy and the Roman
+    // Kingdom into the lake, each match read in every volume. Augustus is the first emperor, but Gibbon's "title of
+    // Augustus" (37 times), "rank", "name" and "dignity of Augustus", "the titles of Cæsar and Augustus" and the
+    // acclamations "Julian Augustus", "Tacitus Augustus" are the imperial title, which every emperor after him bore
+    // ("Antoninus Augustus" is the jurist Antonio Agustín's Latin name, "Auxerat Augustus" a poet's Severus); Philip
+    // Augustus is Philip II of France, eight times in volumes V and VI. "The Roman monarchy" is the empire under the
+    // emperors, not the kingdom of Rome before 509 BC (the Roman Kingdom, which the words reach); "the monarchy of
+    // heaven" is the Trinity's. Milman's citations "Middle Ages, vol. i.", "Hallam's Middle Ages" are Hallam's book, not the
+    // period (no Hallam is a term of these volumes, so the longer strings take nothing else away). "My
+    // liberty" is Gibbon's own leisure after the History (the Preface).
+    ...untag(...LIBERTY_IDIOMS, 'my liberty', 'title of Augustus', 'titles of Augustus', 'rank of Augustus', 'name of Augustus',
+      'names of Augustus', 'dignity of Augustus', 'honors of Augustus', 'titles of Cæsar and Augustus', 'titles of Caesar and Augustus',
+      'titles of Cæsar or Augustus', 'names of Cæsar and Augustus', 'honors of Cæsar and Augustus', 'appellation of Caesar and Augustus',
+      'titles of emperor and Augustus', 'names of Emperor and Augustus', 'Augustus and Emperor', 'Julian Augustus', 'Tacitus Augustus',
+      'Licinius Augustus', 'Romulus Augustus', 'Invincible Augustus', 'Antoninus Augustus', 'Auxerat Augustus', 'Philip Augustus',
+      'Roman monarchy', 'monarchy of heaven', 'Middle Ages, vol', 'Middle Ages, iii', 'Hallam’s Middle Ages', 'Hallam Middle Ages'),
+    // The second readers of 5 December 2026, each match read in its paragraph (scratchpad mi-block/fix/ctx2.mjs). More of
+    // the imperial title: "the title of Cæsar, and afterwards that of Augustus" (c13-p08), "that of Augustus from the
+    // senate" (c10-n92), a man "created", "declared" or "saluted Augustus", "the vacant place of Augustus", "the rank of
+    // Caesar, or Augustus", "of Cæsar or of Augustus", "Sebastos or Augustus", "the commands of Augustus" (c22-p11),
+    // "the purple of Augustus", "the character, of Augustus" (c69-p69), and the Latin "Subrisit Augustus" and
+    // "semper Augustus" of later emperors (Anthemius in c36-n107). The bare "that of Augustus" is not one of them: it is the first emperor in
+    // c02-n35, c03-n18 and c20-p105.
+    ...untag('afterwards that of Augustus', 'that of Augustus from the senate', 'created Augustus', 'declared Augustus',
+      'saluted Augustus', 'place of Augustus', 'rank of Caesar, or Augustus', 'Cæsar or of Augustus', 'Sebastos or Augustus',
+      'commands of Augustus', 'purple of Augustus', 'character, of Augustus', 'Subrisit Augustus', 'semper Augustus'),
+    // The popes' rule over the Church, "the papal monarchy" (c49-p44, c69-p16), "the monarchy, of the church" (c66-p44)
+    // and "the spiritual and temporal monarchy of the popes" (c49-p91), is not the form of government that is the lake's
+    // monarchy.
+    ...untag('papal monarchy', 'monarchy, of the church', 'monarchy of the popes'),
+    // A man's own freedom of person, not political liberty: his "life and liberty" (eight times), "the liberty of choice"
+    // of a religion or a successor (eight times), what a freed slave "acquired with his liberty" (c02-p74), and a man who
+    // lost, recovered or had restrained "his liberty" (c41-p169, c42-p54, c56-p54, c58-p195, c59-p119). A city's or a
+    // people's liberty ("her liberty", Rome's) stays.
+    ...untag('life and liberty', 'liberty of choice', 'acquired with his liberty', 'his rank, his liberty', 'recovered his liberty',
+      'his liberty restrained', 'restitution of his liberty', 'lost his liberty'),
   },
 };
 const VOLUME = ['', 'I', 'II', 'III', 'IV', 'V', 'VI'];
@@ -261,6 +302,11 @@ function smith(volume, { start, end, parts, chapters, sections }) {
       // federation the lake now has under the bare word; the Russia company is the Muscovy Company of merchants.
       Russia: 'Q34266',
       ...untag('Russia company'),
+      // "At liberty to sell", "set at liberty" (LIBERTY_IDIOMS): leave, not liberty (the re-tag of 4 December 2026).
+      // The labourer who "must always lay down the same portion of his ease, his liberty, and his happiness" (volume I,
+      // c105-p07) gives up his own leisure, not political liberty (the second readers of 5 December 2026). Volume II's
+      // "this liberty" and "the liberty of exporting" are the liberty of trade Smith argues for, and keep the tag.
+      ...untag(...LIBERTY_IDIOMS, 'ease, his liberty'),
     },
   };
 }
@@ -329,6 +375,8 @@ function bohmBawerk({ slug, title, work, era, published, edition, scan, econlib,
       // Walker (Francis A. Walker, the economist) are not the lake's Samuel Morse, John Murray and John Walker.
       Rome: 'Q1747689', 'Great Britain': 'Q174193',
       ...untag('England', 'Man', 'Elements', 'Élements', 'Brutus', 'John Murray', 'Walker'),
+      // "At liberty to", "take the liberty of" (LIBERTY_IDIOMS): leave, not liberty (the re-tag of 4 December 2026).
+      ...untag(...LIBERTY_IDIOMS),
       ...decisions,
     },
   };
@@ -378,6 +426,8 @@ export const SHELF = [
     // untagged, an entity's QID → null to leave that entity out of this book altogether. Strings are matched whole,
     // as names (case and all) when they start with a capital. A leading "the" is ignored.
     decisions: {
+      // Lorenzo gives his counsellors "only the liberty of speaking the truth to him": leave, not liberty (the re-tag of 4 December 2026).
+      ...untag('liberty of speaking'),
       // "France" and "Spain" in a text of 1513 are the kingdoms of the Italian Wars. The lake's bare words are the
       // present-day states (France founded 1958, Spain 1715, both let through by their exact names), and it has the
       // Kingdom of France and the Spanish Empire (1492–1899) under their own names only.
@@ -501,6 +551,9 @@ export const SHELF = [
     },
     // Tagging decisions (see the Prince's for the form).
     decisions: {
+      // "Water and liberty to anchor" and "the liberty of offence" are leave and the freedom to strike first, not
+      // the political liberty of the book's other seventeen (the re-tag of 4 December 2026).
+      ...untag('liberty to anchor', 'liberty of offence'),
       // Egypt, which revolted from Artaxerxes, is Ancient Egypt; Samos is the polis of Samos (the lake's "Ancient
       // Samos"), not the island's modern municipality the bare word would reach. Italy (Magna Graecia), Libya (Africa
       // west of Egypt), Cyprus, Ethiopia and the village of Polis are not the lake's states and idea; Hellas, its
@@ -583,13 +636,16 @@ export const SHELF = [
       // his day, not the federation the lake now has under the bare word.
       Russia: 'Q34266',
       // Linnæus, whose names Wikidata moved to its multilingual aliases (read on 25 November 2026: Q1043 had no English
-      // alias left); the lake holds them again (lake/scripts/build.mjs ALIAS_HOLD), and this keeps the book's four
+      // alias left); the lake holds them again (lake/scripts/aliases.mjs, mulKept), and this keeps the book's four
       // terms whatever the lake reads. "Origin of Species" is never Darwin's book in it: all four are in the Historical
       // Sketch (chapter 0) and mean the question or another man's work: "the progress of opinion on the Origin of
       // Species", "the papers by Mr. Wallace and myself on the Origin of Species" (of 1858), Freke's "Origin of
       // Species by means of Organic Affinity", Naudin's "paper on the Origin of Species" (the second reader, 26
       // November 2026), so the words are left untagged.
       'Linnæus': 'Q1043', 'Origin of Species': null,
+      // Saussure, whose observations on the Alps' glaciers Darwin cites (c06-p27), is Horace-Bénédict de Saussure, not
+      // the linguist Ferdinand (born 1857) whose canon names the lake gained; the string is left untagged (the re-tag of 4 December 2026).
+      Saussure: null,
     },
   },
   smith(1, {
@@ -668,7 +724,14 @@ export const SHELF = [
     // Kappa, (Constantius.)"), not the Chinese state of Qi, whose Wikidata alias it is; Geneva is Isaac's see of the
     // fifth century, not the Republic of Geneva the lake has under the word (founded 1534, its entry).
     decisions: { Rome: 'Q1747689', Germany: null, Socrates: null, Mahomet: null, ...untag('Severus', 'Cyrus', 'David', 'Moses', 'Bentivoglio'),
-      ...untag('Lucian', 'Lucianus', 'Boethius', 'Syrianus', 'acts of St. Paul', 'St. Peter, St. Paul, and St. John Lateran'), ...untag('Chi', 'Geneva') },
+      ...untag('Lucian', 'Lucianus', 'Boethius', 'Syrianus', 'acts of St. Paul', 'St. Peter, St. Paul, and St. John Lateran'), ...untag('Chi', 'Geneva'),
+      // The second readers of 5 December 2026: the lake's Normans (Q83418) are "a population arising in the medieval Duchy
+      // of Normandy from the intermingling between Norse Viking settlers and locals of West Francia" (English Wikipedia,
+      // Normans, revision 1385903792, read 5 December 2026), so the "Normans" who ruined the palace of the Merovingian
+      // kings at Paris (c22-n12, "the injuries of time and the Normans") are left untagged, the note giving no time to
+      // tell them by; and Vadomair, the Alamannic king of chapter XXII who was "promoted from a barbarian kingdom" to a
+      // Roman command (c22-n26), ruled no kingdom of the lake's entry.
+      ...untag('time and the Normans', 'barbarian kingdom') },
   }),
   gibbon(3, {
     gutenberg: 733, first: 27, count: 12, written: 1781, published: 1781, appeared: '1781',
@@ -688,7 +751,16 @@ export const SHELF = [
     // Calvin's city and an eighteenth-century librarian's, so the word is left untagged here (the re-tag after VM's
     // canon list, 25 November 2026: the lake's Geneva is the Republic of 1534 to 1815, its entry).
     decisions: { Rome: 'Q1747689', Germany: null, Socrates: null, Anthemius: null, ...untag('Severus', 'Cyrus', 'David', 'Moses', 'Romulus'),
-      ...untag('Lucian', 'Boethius', 'Pyrrho', 'Geneva') },
+      ...untag('Lucian', 'Boethius', 'Pyrrho', 'Geneva'),
+      // "The secession of such numbers into inactive and unproductive celibacy" (Milman, c38-n229) is no state's
+      // secession (the re-tag of 4 December 2026).
+      ...untag('secession'),
+      // The second readers of 5 December 2026: "The bishopric (in Old Castile) is now worth 20,000 ducats a year" (c27-n66)
+      // names a region of Spain in Gibbon's day, not the Crown of Castile, so "Old Castile" is left untagged whole; and
+      // Claudian's "Francia" (c30-n108), cited for the Frankish kings "established on the throne by the choice of
+      // Stilicho" (c30-p107), is the Franks' land under Rome, before the kingdom that is the lake's Francia ("Frankish
+      // Kingdom from 481 to 843", its entry).
+      ...untag('Old Castile', 'Francia') },
   }),
   gibbon(4, {
     gutenberg: 734, first: 39, count: 10, written: 1787, published: 1788, appeared: '1788',
@@ -723,7 +795,10 @@ export const SHELF = [
     // embassies reached (chapter XLVIII) is the twelfth century's Rus', not the Russian Empire the volume's other
     // Russias are, so both are left untagged.
     decisions: { Rome: null, Germany: null, Socrates: null, ...untag('Severus', 'Cyrus', 'David', 'Moses', 'Proclus'), Porphyry: 'Q203445',
-      ...untag('Seneca (Excerpt', 'Rome and Russia') },
+      ...untag('Seneca (Excerpt', 'Rome and Russia'),
+      // "The Persian Wars and Edifices … of Procopius" (c40-n168) are Procopius's books, not the Greco-Persian Wars of
+      // the fifth century BC that the words reach (the re-tag of 4 December 2026).
+      ...untag('Persian Wars') },
   }),
   gibbon(5, {
     gutenberg: 735, first: 49, count: 10, written: 1787, published: 1788, appeared: '1788',
@@ -741,7 +816,24 @@ export const SHELF = [
     // plenitude of divine power"), and "the dearest of human rights, religion and property": not the doctrine of the
     // lake's entry (the re-tag after VM's canon list, 25 November 2026).
     decisions: { Rome: null, Germany: 'Q12548', Socrates: null, Russia: null, ...untag('Severus', 'Cyrus', 'David', 'Pope Alexander'),
-      Poland: null, 'University of Paris': 'Q209842', ...untag('human rights') },
+      Poland: null, 'University of Paris': 'Q209842', ...untag('human rights'),
+      // The second readers of 5 December 2026, each match read. "Her grandson Octavian, otherwise called John XII., was
+      // pope" (c49-n175) and "his son and heir Octavian assumed, with the pontificate, the name of John" (c49-p178) are a
+      // pope, whom the lake lacks, not Augustus (c51-n224's "Cesar Octavian" stays). "The triumph of Unitarianism"
+      // (c57-n103) is in Milman's note on "the religion of the Druses", not the Christian movement of the lake's entry.
+      // Francia is the France the crusaders left (c58-n43, "qui in Francia residerant"), the Kingdom of France ("from 987
+      // to 1792", its entry); Muscovy the realm whose dukes preserved the Byzantine ceremonies "in the last age" (c53-p59),
+      // the century before Gibbon wrote: the Tsardom of Russia ("from 1547 to 1721", its entry), not the Grand
+      // Principality of Moscow ("1263–1547"). The lake's Normans are the people of the Duchy of Normandy (English
+      // Wikipedia, Normans, revision 1385903792: "a population arising in the medieval Duchy of Normandy from the
+      // intermingling between Norse Viking settlers and locals of West Francia"; its settlements followed the siege of
+      // Chartres in 911); chapter LV's Normans are the Northmen of Russia and the Baltic ("the brethren of the Swedes and
+      // Normans", "the Russians and Normans", Julin "enriched by the Normans", "the Normans, the Hungarians, and the
+      // Russians"), and c49-p148's are those whose "destructive progress" Charlemagne beheld, before 911: left untagged.
+      // The volume's Normans of Italy and of the crusade stay.
+      ...untag('grandson Octavian', 'heir Octavian', 'Unitarianism'), Francia: 'Q70972', Muscovy: 'Q186096',
+      ...untag('progress of the Normans', 'Swedes and Normans', 'Normans, who had so long', 'same people as the Normans',
+        'Russians and Normans', 'enriched by the Normans', 'Normans, the Hungarians') },
   }),
   gibbon(6, {
     gutenberg: 736, first: 59, count: 13, written: 1787, published: 1788, appeared: '1788',
@@ -762,7 +854,22 @@ export const SHELF = [
     // of Geneva, "Clement the Seventh", neither the Republic of 1534 to 1815 the lake has under the word, its entry
     // (the re-tag after VM's canon list, 25 November 2026).
     decisions: { Rome: null, Germany: 'Q12548', Socrates: null, Mahomet: null, Athens: null, Song: 'Q7462', ...untag('Severus', 'Cyrus', 'David'),
-      Russia: null, Poland: null, Japan: null, ...untag('churches of St. Peter and St. Paul', 'Geneva') },
+      Russia: null, Poland: null, Japan: null, ...untag('churches of St. Peter and St. Paul', 'Geneva'),
+      // Pisani "abandoned to his rivals the sovereignty of the sea" (c63-p73): naval mastery, not the doctrine of
+      // sovereignty; the phrase is left untagged whole, so the volume's other uses of "sovereignty" keep their tag (the
+      // small points of 4 December 2026, C17).
+      ...untag('sovereignty of the sea'),
+      // The Latin colony at Constantinople, "New France" as it was styled (c61-p50), is not the French colony in North
+      // America; left untagged whole, so its "France" is no term either (the re-tag of 4 December 2026).
+      ...untag('New France'),
+      // The second readers of 5 December 2026: "alumna Francia" in the epithets of the countries of Europe that chapter
+      // LXIV's note copies (c64-n53, beside Hispania, Anglia, Italia) is the France of the volume's centuries (it opens in 1096), not the
+      // Frankish kingdom of 481 to 843 that is the lake's Francia, so it is left untagged whole (the bare word of c71-n40,
+      // in "the Saxon poet, (A.D. 887—899,)" on Charlemagne, is that kingdom, and stays). The Normans who overwhelmed the
+      // West with the "Saracens, and Hungarians" (c61-p90) and those against whom Robert the Strong, "(A.D. 863—873,)",
+      // was slain (c61-n103) came before the settlements of 911 that made the Normans of the lake's entry (English
+      // Wikipedia, Normans, revision 1385903792), so both are left untagged.
+      ...untag('alumna Francia', 'Normans, Saracens', 'country against the Normans') },
   }),
   {
     slug: 'on-war',
@@ -867,6 +974,18 @@ export const SHELF = [
       // The Vendeans' "Revolutionary War" is France's, the French Revolutionary Wars, not the American war whose
       // Wikidata alias the bare words are (the re-tag after VM's canon list, 25 November 2026).
       'Revolutionary War': 'Q207318',
+      // Bare "Borodino" (twelve times: c404-p34, c412-p16 three times, c603-p20, c612-p18, c625-p21 twice, c625-p46,
+      // c625-p47 twice, c629-p03) and "battle of Borodino" (c503-p05, c512-p13, c625-p47) name the battle of 1812, and
+      // the battle falls in the book's era (the small points of 4 December 2026, C17). Once (c625-p21, "Borodino is
+      // ninety miles from the frontier") it is the place, a distance on the map, which the lake holds no entry for: left
+      // untagged (the second readers of 5 December 2026).
+      Borodino: 'Q184320', 'battle of Borodino': 'Q184320', ...untag('Borodino is ninety miles'),
+      // The re-tag of 4 December 2026: "at liberty in their movements" (LIBERTY_IDIOMS), "the liberty of choice" and
+      // "liberty of action" are a general's room to act, not political liberty; the "natural law of the mind", "of the
+      // element" and "of the combat" are laws of nature, not the philosophy of law that is the lake's natural law; a
+      // victory's "sphere of influence" (c627-p06) is its reach, not the international-relations concept; Prince
+      // Augustus of Prussia (c04-p01) is not the Roman emperor.
+      ...untag(...LIBERTY_IDIOMS, 'liberty of choice', 'liberty of action', 'natural law', 'sphere of influence', 'Prince Augustus'),
     },
   },
   {
@@ -986,7 +1105,9 @@ export const SHELF = [
     books: 7, chapters: 28,
     // The Say-Hermann school keeps both its names in the titles of Book III, Chapters IV and VI.
     proper: ['Say-Hermann'],
-    decisions: {},
+    // "The secession of such prominent men as Pufendorf and Leibnitz to the new doctrine" is no state's secession (the
+    // re-tag of 4 December 2026).
+    decisions: { ...untag('secession') },
   }),
   bohmBawerk({
     slug: 'positive-theory-of-capital',
@@ -1053,7 +1174,11 @@ export const SHELF = [
     // the worker" his share in owning capital: neither is capitalism the economic system (its "Capitalism and
     // Socialism" is). Wikidata's alias "The African" for Alfonso XIII (born 1886) loses its "The" and matches the
     // adjective of Book I's "An African tribe".
-    decisions: { ...untag('degree of capitalism', 'degrees of capitalism', 'joint capitalism', 'degrees of “Capitalism', 'African') },
+    // The re-tag of 4 December 2026: the "natural law" under which a good comes into existence (five times, Books I
+    // and II) is a law of nature, not the philosophy of law that is the lake's entry (natural law); a science that
+    // allows "its representatives liberty to call" ten things capital gives leave, not liberty.
+    decisions: { ...untag('degree of capitalism', 'degrees of capitalism', 'joint capitalism', 'degrees of “Capitalism', 'African'),
+      ...untag('natural law', 'liberty to call') },
   }),
   /* Carl Menger's essay on the origin of money, written for The Economic Journal and published there in Caroline A.
      Foley's translation (vol. 2, no. 6, June 1892, pp. 239–255), signed "Karl Menger". No transcription of it is free to
@@ -1348,6 +1473,10 @@ export const SHELF = [
     // Tagging decisions (see the Prince's for the form).
     decisions: {
       ...untag(...LATER_STATES),
+      // The law of value as "an overruling natural law", "the natural law of equilibrium", "a natural law of human
+      // action" is a law of nature in Marx's and Böhm-Bawerk's sense, not the philosophy of law that is the lake's
+      // natural law (the re-tag of 4 December 2026).
+      ...untag('natural law'),
       // Bonar writes the author's name unhyphenated, "Professor Böhm Bawerk"
       'Böhm-Bawerk': 'Q311535', 'Böhm Bawerk': 'Q311535', Marx: 'Q9061', Engels: 'Q34787', Smith: 'Q9381', Ricardo: 'Q160270', Hegel: 'Q9235',
     },
@@ -1596,6 +1725,8 @@ export const SHELF = [
     // Tagging decisions (see the Prince's for the form).
     decisions: {
       ...untag(...LATER_STATES),
+      // "At liberty to purchase" (LIBERTY_IDIOMS) and "the only liberty I have taken" are leave, not liberty (the re-tag of 4 December 2026).
+      ...untag(...LIBERTY_IDIOMS, 'liberty I have taken'),
       'Böhm-Bawerk': 'Q311535', Menger: 'Q84177', Smith: 'Q9381', Ricardo: 'Q160270', Marx: 'Q9061', Malthus: 'Q13526',
       // Jevons's "paper before the British Association" is no material; Walras's Éléments are not Euclid's
       ...untag('paper', 'Éléments', 'Elements'),

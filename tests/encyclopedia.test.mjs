@@ -6,6 +6,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { pageTest, launch } from './tools/pages.mjs';
 import { THINKERS } from '../lake/scripts/thinkers.mjs';
+import { indexNote } from '../lake/scripts/index-notes.mjs';
 
 const BASE = (process.env.JDPI_URL || 'https://jdpi.pages.dev').replace(/\/$/, '');
 const read = path => JSON.parse(readFileSync(new URL(`../${path}`, import.meta.url), 'utf8'));
@@ -48,12 +49,15 @@ test('data: no tag is in "School or tag" or "Political spectrum", none says "Sui
   assert.deepEqual(all.flatMap(r => (r.tags || []).filter(old).map(t => `${r.label}: ${t}`)), [], 'the records');
   assert.deepEqual(all.flatMap(r => position(r).filter(p => !FIVE.includes(p)).map(p => `${r.label}: ${p}`)), [], 'every position is one of the five');
   assert.deepEqual(index.tags.filter(t => /:Centre right$/i.test(t)), [], '"Centre right" is the value of no group');
-  // Every position is VM's own placement today, and the record and the index say so (lake/scripts/thinkers.mjs POSITION_NOTE).
+  // Every position carries its source in its note: VM's own placement (lake/scripts/thinkers.mjs POSITION_NOTE) or,
+  // since 4 December 2026, Wikidata's political alignment (lake/scripts/positions.mjs), "Disputed" first where they differ.
   const placed = all.filter(r => position(r).length);
   assert.ok(placed.length >= 50, `${placed.length} placed`);
-  for (const r of placed) for (const p of position(r)) assert.match(r.tn?.[`Political position:${p}`] || '', /^VM’s own placement, by the unit of the Politics course that teaches it/, `${r.label}: ${p} carries its note`);
+  for (const r of placed) for (const p of position(r)) assert.match(r.tn?.[`Political position:${p}`] || '', /^(VM’s own placement, by the unit of the Politics course that teaches it|Wikidata: [^,]+, political alignment \(P1387\)|Disputed \(also )/, `${r.label}: ${p} carries its note`);
   const tagId = new Map(index.tags.map((t, i) => [t, i]));
-  for (const r of placed) for (const p of position(r)) assert.equal(index.notes.texts[index.notes.at[r.q]?.[tagId.get(`Political position:${p}`)]], r.tn[`Political position:${p}`], `${r.label}: the index carries the note`);
+  // index.json carries the note condensed where it differs on each entry (lake/scripts/index-notes.mjs, the second
+  // readers of 5 December 2026); the entry's own shard carries it in full.
+  for (const r of placed) for (const p of position(r)) assert.equal(index.notes.texts[index.notes.at[r.q]?.[tagId.get(`Political position:${p}`)]], indexNote(r.tn[`Political position:${p}`]), `${r.label}: the index carries the note`);
   for (const [q, tags] of Object.entries(index.notes.at)) for (const id of Object.keys(tags)) assert.ok(all.find(r => r.q === q)?.tags.includes(index.tags[id]), `${q}: a note on a tag it carries`);
 });
 
@@ -193,6 +197,19 @@ test('page: the facets name the groups in the discipline\'s words, and the searc
   // Each of its terms is a tag the data holds.
   const values = new Set(read('lake/data/index.json').tags.map(t => t.slice(t.indexOf(':') + 1).toLowerCase()));
   for (const term of ['Realism', 'Offensive realism', 'American']) assert.ok(values.has(term.toLowerCase()), term);
+});
+
+// The entry page shows what the lake gained on 4 December 2026 (lake/scripts/beliefs.mjs; canon.mjs belongsTo and
+// cite): the belief groups placed among the facets, a floruit as "Active", a relation's years beside its value (a party
+// membership, a dated faith), and a work VM cites and holds no text of with its citation and that it holds none.
+test('page: the belief groups are placed, a floruit shows as "Active", a relation keeps its years, and a cited work its citation', () => {
+  const src = readFileSync(new URL('../encyclopedia/index.html', import.meta.url), 'utf8');
+  const order = JSON.parse(src.match(/const FACET_ORDER = (\[[^\]]+\]);/)[1].replace(/'/g, '"'));
+  for (const g of ['Religion or worldview', 'Founded by', 'Branch of', 'Influenced by']) assert.ok(order.includes(g) && order.indexOf(g) < order.indexOf('Century'), g);
+  assert.match(src, /\['Active', 'floruit'\]/);
+  assert.match(src, /list\.map\(\(\[rq, l, span\]\) =>[^\n]*span \? ` \(\$\{esc\(span\)\}\)` : ''/);
+  assert.match(src, /e\.cite \? `<div class="card cite"><h3>Citation<\/h3>/);
+  assert.match(src, /VM holds no text of this work/);
 });
 
 // The four types of 21 November 2026 (choice 6 of the job): a reader sees them as "Polity", "Period", "Site" and
@@ -400,4 +417,33 @@ test('a mention of VM’s canon list opens the list with its own entry in the fi
     }
     assert.deepEqual(errors, []);
   } finally { await browser.close(); }
+});
+
+// Political positions from evidence (lake/scripts/positions.mjs, 4 December 2026): a party's ParlGov score is shown in
+// its Facts as the source gives it, never as a position, and the filter's heading says once where Wikidata's come from.
+test('page: a party’s left–right score from ParlGov in its Facts, and one heading note for Wikidata’s political alignment', () => {
+  const html = readFileSync(new URL('../encyclopedia/index.html', import.meta.url), 'utf8');
+  assert.match(html, /if \(e\.lr\) factRows\.push\(`<dt>Left–right score<\/dt>/);
+  assert.match(html, /not filed under a position/);
+  const lrText = new Function(`${/const lrText = [^\n]+/.exec(html)[0]}; return lrText;`)();
+  // Since 5 December 2026 it says what the figure is: 2024 is ParlGov's release, the surveys run from 1983 to 2006.
+  assert.equal(lrText(6.9123), '6.9 of 10: the mean of expert surveys from 1983 to 2006 (ParlGov, release 2024)');
+  assert.equal(lrText(3.04), '3.0 of 10: the mean of expert surveys from 1983 to 2006 (ParlGov, release 2024)');
+  assert.match(html, /a fixed figure, not filed under a position/);
+  // The heading of the positions filter says an ended position is no tag and no dispute.
+  assert.match(html, /an earlier one, which Wikidata dates as ended, is named with its years and is no tag/);
+  assert.match(html, /String\(text\)\.includes\(P1387\) \? `Wikidata’s \$\{P1387\}/);
+  // An alignment filed under none of the five (big tent) is a Facts row of the source's words, never a position.
+  assert.match(html, /if \(e\.pa\?\.length\) factRows\.push\(`<dt>Political alignment<\/dt>/);
+  assert.match(html, /filed under none of the five positions/);
+});
+
+// The second readers of 5 December 2026 (their finding 16): the Movement filter does not list an entry whose movement
+// VM gives under School, Ideology, Field or Theory (lake/scripts/adapters.mjs mentionTags, pinned by learning.test.mjs),
+// and its heading says so, so Bentham is not looked for under Movement:Utilitarianism in vain.
+test('page: the Movement filter’s heading says an entry filed under School, Ideology, Field or Theory is there and not here', () => {
+  const html = readFileSync(new URL('../encyclopedia/index.html', import.meta.url), 'utf8');
+  const FACET_SAY = new Function(`${/const FACET_SAY = [^\n]+/.exec(html)[0]}; return FACET_SAY;`)();
+  assert.match(FACET_SAY.Movement, /^Wikidata’s movement \(P135\)\. An entry VM gives the same value under School, Ideology, Field or Theory is filed there and not here/);
+  assert.ok(html.includes("tn = f === 'Type' ? typeNote(counts) : FACET_SAY[f] || ''"), 'the heading takes it');
 });

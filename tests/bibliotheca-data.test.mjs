@@ -1261,3 +1261,73 @@ test('built: the second shelf’s reviews put right (the witness rule, the OCR�
   assert.match(book('origin-of-money').edition.licence, /the article is in the public domain\.$/);
   assert.match(book('karl-marx-and-the-close-of-his-system').rights.basis, /names Alice M\. Macdonald alone as translator[\s\S]*Miss Louise Markup “for help in translation”[\s\S]*not treated as an author of the translation[\s\S]*Wieser died in 1926/);
 });
+
+// The small points of 4 December 2026 (C17): On War's bare "Borodino" and "battle of Borodino" name the battle of 1812
+// (fifteen uses, read that day), filed under it by the shelf; Gibbon VI's one "sovereignty of the sea" is naval mastery,
+// left untagged whole, while the volume's other "sovereignty" keep their tag.
+test('built: On War’s Borodino is the battle of 1812, and Gibbon VI’s "sovereignty of the sea" is no sovereignty', () => {
+  assert.equal(shelfEntry('on-war').decisions.Borodino, 'Q184320');
+  assert.equal(shelfEntry('on-war').decisions['battle of Borodino'], 'Q184320');
+  const onWar = read(join(BOOKS, 'on-war.json')), uses = [];
+  for (const p of texts(onWar)) for (let i = p.text.indexOf('Borodino'); i >= 0; i = p.text.indexOf('Borodino', i + 1)) uses.push([p.id, (p.terms || []).find(t => t.s <= i && t.e >= i + 8)?.qid || null]);
+  assert.equal(uses.length, 16);
+  // Every use but one: "Borodino is ninety miles from the frontier" (c625-p21) is the place, untagged since the second
+  // readers of 5 December 2026.
+  assert.deepEqual(uses.filter(([, q]) => q !== 'Q184320'), [['c625-p21', null]], 'every use tagged as the battle, but the distance to the place');
+  assert.equal(shelfEntry('decline-and-fall-6').decisions['sovereignty of the sea'], null);
+  const six = read(join(BOOKS, 'decline-and-fall-6.json')), p = texts(six).find(x => x.id === 'c63-p73'), at = p.text.indexOf('sovereignty of the sea');
+  assert.ok(at >= 0);
+  assert.ok(!(p.terms || []).some(t => t.s >= at && t.s < at + 22), 'the phrase carries no term');
+  assert.ok(texts(six).flatMap(x => x.terms || []).filter(t => t.qid === 'Q42008').length >= 17, 'the other uses of sovereignty keep their tag');
+});
+
+// The re-tag of 4 December 2026 (the Master Index block): every new match read, and the false ones put right by the
+// shelf. Augustus as the imperial title, liberty as leave, Gibbon's Roman monarchy (the empire, not the kingdom),
+// natural law as a law of nature, Darwin's Saussure (Horace-Bénédict), Gibbon VI's New France and IV's Persian Wars
+// (Procopius's books) carry no term; the man Augustus, political liberty and Smith's natural law of succession keep theirs.
+test('built: the re-tag of 4 December 2026 leaves the false matches of the new entries untagged', () => {
+  const terms = slug => texts(read(join(BOOKS, `${slug}.json`))).flatMap(p => (p.terms || []).map(t => ({ ...t, id: p.id, before: p.text.slice(Math.max(0, t.s - 40), t.s), str: p.text.slice(t.s, t.e) })));
+  const gibbon = [1, 2, 3, 4, 5, 6].flatMap(v => terms(`decline-and-fall-${v}`));
+  const aug = gibbon.filter(t => t.qid === 'Q1405');
+  assert.ok(aug.length >= 250, 'the man keeps his tags');
+  assert.deepEqual(aug.filter(t => /(title|titles|rank|dignity|honors) of $|Philip $|(Julian|Tacitus|Licinius) $|(titles|names|honors|appellation) of (Cæsar|Caesar|emperor|Emperor) (and|or) $/.test(t.before)).map(t => t.id), [], 'no imperial title and no Philip Augustus is the first emperor');
+  assert.equal(gibbon.filter(t => t.qid === 'Q201038').length, 0, 'Gibbon’s Roman monarchy is not the Roman Kingdom');
+  const all = SHELF.flatMap(b => terms(b.slug));
+  assert.deepEqual(all.filter(t => t.qid === 'Q2979' && /\b(at|take the|took the|taking the|takes the) $/i.test(t.before)).map(t => t.id), [], 'no idiom of leave is liberty');
+  assert.ok(all.filter(t => t.qid === 'Q2979').length >= 250, 'political liberty keeps its tags');
+  for (const slug of ['karl-marx-and-the-close-of-his-system', 'on-war', 'positive-theory-of-capital']) assert.equal(terms(slug).filter(t => t.qid === 'Q29524').length, 0, `${slug}: a law of nature is not natural law`);
+  assert.ok(terms('wealth-of-nations-1').some(t => t.qid === 'Q29524'), 'Smith’s natural law of succession keeps its tag');
+  assert.equal(shelfEntry('origin-of-species').decisions.Saussure, null);
+  assert.equal(terms('origin-of-species').filter(t => t.str === 'Saussure').length, 0);
+  assert.equal(terms('decline-and-fall-6').filter(t => t.qid === 'Q170604').length, 0, 'the Latin colony is not New France');
+  assert.equal(terms('decline-and-fall-4').filter(t => t.qid === 'Q76026').length, 0, 'Procopius’s Persian Wars are books');
+  assert.equal(terms('on-war').filter(t => t.qid === 'Q593682' || t.qid === 'Q1405').length, 0, 'a victory’s sphere and Prince Augustus');
+});
+
+// The second readers of 5 December 2026: more of the re-tag's false matches, each read in its paragraph, put right by the
+// shelf (bibliotheca/scripts/shelf.mjs); a decision that sends a string to another entry sends it there.
+test('built: the second readers’ decisions of 5 December 2026 hold in the books', () => {
+  const terms = slug => texts(read(join(BOOKS, `${slug}.json`))).flatMap(p => (p.terms || []).map(t => ({ ...t, id: p.id, str: p.text.slice(t.s, t.e) })));
+  const at = (slug, id, str) => { const p = texts(read(join(BOOKS, `${slug}.json`))).find(x => x.id === id), i = p.text.indexOf(str); assert.ok(i >= 0, `${slug} ${id}: ${str}`); return (p.terms || []).filter(t => t.s < i + str.length && t.e > i).map(t => t.qid); };
+  const G = v => `decline-and-fall-${v}`;
+  // The imperial title, the popes' monarchy and a man's own liberty carry no term.
+  for (const [v, id, str] of [[1, 'c13-p08', 'afterwards that of Augustus'], [1, 'c10-n92', 'that of Augustus from the senate'], [1, 'c14-p23', 'place of Augustus'],
+    [2, 'c22-p11', 'commands of Augustus'], [4, 'c45-p34', 'rank of Caesar, or Augustus'], [6, 'c68-p126', 'purple of Augustus'], [3, 'c36-n107', 'semper Augustus'],
+    [5, 'c49-p44', 'papal monarchy'], [6, 'c69-p16', 'papal monarchy'], [5, 'c49-p91', 'monarchy of the popes'], [6, 'c66-p44', 'monarchy, of the church'],
+    [3, 'c38-p139', 'life and liberty'], [6, 'c65-p121', 'liberty of choice'], [1, 'c02-p74', 'acquired with his liberty'], [6, 'c59-p119', 'lost his liberty'],
+    [2, 'c22-n12', 'time and the Normans'], [2, 'c22-n26', 'barbarian kingdom'], [3, 'c27-n66', 'Old Castile'], [3, 'c30-n108', 'Francia'],
+    [5, 'c49-n175', 'grandson Octavian'], [5, 'c49-p178', 'heir Octavian'], [5, 'c57-n103', 'Unitarianism'], [5, 'c55-p54', 'Swedes and Normans'],
+    [5, 'c49-p148', 'progress of the Normans'], [6, 'c61-p90', 'Normans, Saracens'], [6, 'c61-n103', 'country against the Normans'], [6, 'c64-n53', 'alumna Francia']])
+    assert.deepEqual(at(G(v), id, str), [], `${G(v)} ${id}: "${str}" carries no term`);
+  assert.deepEqual(at('wealth-of-nations-1', 'c105-p07', 'ease, his liberty'), []);
+  // The ones sent to another entry, and the ones that stay.
+  assert.deepEqual(at(G(5), 'c58-n43', 'Francia'), ['Q70972'], 'the Kingdom of France');
+  assert.deepEqual(at(G(5), 'c53-p59', 'Muscovy'), ['Q186096'], 'the Tsardom of Russia');
+  assert.deepEqual(at(G(6), 'c71-n40', 'Francia'), ['Q146246'], 'the Saxon poet’s Francia is the Frankish kingdom');
+  assert.deepEqual(at(G(5), 'c51-n224', 'Octavian'), ['Q1405'], 'Cesar Octavian is Augustus');
+  assert.deepEqual(at(G(1), 'c02-n35', 'Augustus'), ['Q1405'], 'the bare "that of Augustus" is the man');
+  const gibbon = [1, 2, 3, 4, 5, 6].flatMap(v => terms(G(v)));
+  assert.ok(gibbon.filter(t => t.qid === 'Q1405').length >= 240, 'the man keeps his tags');
+  assert.ok(gibbon.filter(t => t.qid === 'Q83418').length >= 60, 'the Normans of Italy and the crusade keep theirs');
+  assert.ok(gibbon.filter(t => t.qid === 'Q7269').length >= 200, 'monarchy keeps its tags');
+});

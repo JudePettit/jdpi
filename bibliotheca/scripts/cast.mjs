@@ -68,7 +68,8 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { ROOT, DATA, CACHE, shelfEntry, readBook } from './shelf.mjs';
 import { LAKE, buildAliasIndex, tagText, bookCounts, fold } from './tag-terms.mjs';
-import { recordAliases } from '../../lake/scripts/aliases.mjs';
+import { recordAliases, ALIAS_OVERRIDE } from '../../lake/scripts/aliases.mjs';
+import { CANON_BY_QID } from '../../lake/scripts/canon.mjs';
 
 export const CAST = join(DATA, 'cast');
 export const castPath = slug => join(CAST, `${slug}.json`);
@@ -481,8 +482,12 @@ export function confidence(pick, runnerUp, mentions) {
 }
 
 /** The aliases the lake build keeps of an item (lake/scripts/build.mjs, record, by lake/scripts/aliases.mjs): its first
-    six, tidied (a trailing comma goes, and the full stop after a regnal number; an abbreviation's stays: "With."). */
-export const lakeAliases = item => recordAliases(item.aliases || [], item.label);
+    six, tidied (a trailing comma goes, and the full stop after a regnal number; an abbreviation's stays: "With."); an
+    item of VM's canon list keeps its reviewed names instead, as the build does (canon.mjs), and a name aliases.mjs
+    ALIAS_DROP takes from the item goes, by its QID (the small points of 4 December 2026: until then the cast weighed
+    Wikidata's first six for a canon item while the lake kept the reviewed ones); an item aliases.mjs ALIAS_OVERRIDES holds
+    keeps those names, as the build does (the second readers of 5 December 2026). */
+export const lakeAliases = item => recordAliases(item.aliases || [], item.label, [], CANON_BY_QID.get(item.q)?.aliases ?? ALIAS_OVERRIDE.get(item.q), item.q);
 
 /** What feeding a pick would do to the book besides naming it (the steps in the header, 3): its names as the tagger
     would hold them (the label, the first six aliases, the book's own names) that are a common word of the book, or a

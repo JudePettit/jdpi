@@ -554,7 +554,8 @@ test('dates: a Julian date says so, and a date with two best-rank values in Wiki
   assert.equal(factText({ facts: { died: '1945' }, fp: {} }, 'died'), '1945');
   assert.match(src, /esc\(factText\(e, f\)\)/, 'the entry\'s facts are written by factText');
   // The builder keeps them on the record.
-  assert.match(text('lake/scripts/build.mjs'), /const \{ facts, fp, fc, fcal = \[\], fd = \{\} \} = datedFacts\(e\.claims, PROPS\);/);
+  // The record's claims, with the floruit (P1317) only where beliefs.mjs floruitClaim keeps it (4 December 2026).
+  assert.match(text('lake/scripts/build.mjs'), /const \{ facts, fp, fc, fcal = \[\], fd = \{\} \} = datedFacts\(\{ \.\.\.e\.claims, P1317: fl \? \[fl\] : undefined \}, PROPS\);/);
   assert.match(text('lake/scripts/build.mjs'), /\.\.\.\(fcal\.length \? \{ fcal \} : \{\}\), \.\.\.\(Object\.keys\(fd\)\.length \? \{ fd \} : \{\}\)/);
 });
 // The second reviewer (17 November 2026, X2): each other value keeps its own calendar. The October Revolution's 25
@@ -622,6 +623,31 @@ test('types: a polis is a polity, and an ancient city a place (Sparta)', async (
 test('committed lake, after the full build: Sparta is a polity', t => {
   if (!afterTypesBuild(t)) return;
   assert.equal(lakeRecords().get('Q5690')?.type, 'polity');
+});
+
+// The organisation classes of the canon review's open points (mi-block-decisions.json, orgClasses, decided 4 December
+// 2026), each label read from Wikidata that day: an entity whose only class is one of them is an organisation without a
+// CANON_TYPES row (the Mecca Defence Alliance was an event, the U.S.-Japan Caucus a topic), and a treaty that is also a
+// military alliance stays an event (a treaty comes first).
+const ORG_CLASSES_4DEC = {
+  Q1194093: 'international non-governmental organization', Q1345691: 'international financial institution',
+  Q15925165: 'specialized agency of the United Nations', Q105758271: 'multilateral development bank', Q2716508: 'political international',
+  Q15899789: 'principal organ of the United Nations', Q1262438: 'international court', Q137290726: 'language-based geopolitical organization',
+  Q1470641: 'international parliamentary assembly', Q309118: 'politburo', Q2943071: 'congressional caucus', Q1127126: 'military alliance',
+  Q15285626: 'organization established by the United Nations', Q155271: 'think tank',
+};
+test('types: the fourteen organisation classes of 4 December 2026 make an organisation, with no CANON_TYPES row', async () => {
+  const { typeOf, ORG } = await import('../lake/scripts/types.mjs');
+  const e = (id, label, p31, more = []) => ({ id, labels: { en: { value: label } }, claims: { P31: p31.map(x => ({ mainsnak: { datavalue: { value: { id: x } } } })), ...Object.fromEntries(more.map(p => [p, [STATED]])) } });
+  for (const [cls, label] of Object.entries(ORG_CLASSES_4DEC)) {
+    assert.ok(ORG.has(cls), `${cls} ${label} in ORG`);
+    assert.equal(typeOf(e('Q1', `a body (${label})`, [cls])), 'organisation', label);
+  }
+  // As read on 4 December 2026: the Mecca Defence Alliance (defense pact, military alliance, multinational military
+  // coalition, founded) and the U.S.-Japan Caucus (congressional caucus).
+  assert.equal(typeOf(e('Q140932341', 'Mecca Defence Alliance', ['Q6944158', 'Q1127126', 'Q100906234'], ['P571', 'P585'])), 'organisation');
+  assert.equal(typeOf(e('Q28154497', 'U.S.-Japan Caucus', ['Q2943071'], ['P571'])), 'organisation');
+  assert.equal(typeOf(e('Q2', 'a treaty of alliance', ['Q131569', 'Q1127126'], ['P585'])), 'event', 'a treaty first');
 });
 
 // MI-12, step F3 of VM-MASTER-INDEX-CANON-REVIEW.md (fault 7), and row 10 of VM-ATLAS-TOPICS-SUGGESTIONS.md part D
@@ -1484,8 +1510,10 @@ test('schools: a school related to its thinker carries its own School value, and
 // lake/scripts/canon.mjs: the entries a reader of politics expects the Master Index to hold, from the references the
 // canon review (VM-MASTER-INDEX-CANON-REVIEW.md) names, each read from Wikidata on 25 November 2026. The canon adapter
 // reports them as the Master Index's own mentions (OWN_LIST above says why), and a tag it gives carries its reference.
-const CANON_GROUPS = ['School', 'Ideology', 'Field', 'Theory', 'Event type', 'Conflict'];
-const CANON_LISTS = ['ideas', 'schools', 'organisations', 'events', 'individuals'];
+// A document's tag says what it is a primary source on (VM-PRIMARY-SOURCES-SUGGESTIONS.md part A2, 4 December 2026).
+const CANON_GROUPS = ['School', 'Ideology', 'Field', 'Theory', 'Event type', 'Conflict', 'Primary source on'];
+// The review's five lists, and the religions, the documents and the atlas's subjects of 4 December 2026.
+const CANON_LISTS = ['ideas', 'schools', 'organisations', 'events', 'individuals', 'religions', 'documents', 'atlas'];
 const CODE = new RegExp(`^(${Object.keys(CANON_REFS).map(c => c.replace('-', '\\-')).join('|')})\\b`);
 test('canon: each item has its QID, its type, its references, and each tag its reference, in a group the lake has', async () => {
   const { TYPES, typeOf } = await import('../lake/scripts/types.mjs');
@@ -1495,7 +1523,7 @@ test('canon: each item has its QID, its type, its references, and each tag its r
     const at = `${i.q} ${i.label}`;
     if (!QID.test(i.q) || seen.has(i.q)) bad.push(`${at}: a QID, once`);
     seen.add(i.q);
-    if (!i.label || !TYPES.includes(i.type) || ![1, 2, null].includes(i.tier) || !CANON_LISTS.includes(i.list)) bad.push(`${at}: a label, a type, a tier and its list`);
+    if (!i.label || !TYPES.includes(i.type) || ![1, 2, 3, null].includes(i.tier) || (i.tier === 3 && i.list !== 'atlas') || !CANON_LISTS.includes(i.list)) bad.push(`${at}: a label, a type, a tier and its list`);
     if (!i.refs.length || i.refs.some(c => !(c in CANON_REFS))) bad.push(`${at}: references by their codes (${i.refs})`);
     for (const [g, v, ref] of i.tags) {
       if (!CANON_GROUPS.includes(g) || !groups.has(g)) bad.push(`${at}: ${g} is a group the lake has, and no new one`);
@@ -1514,7 +1542,7 @@ test('canon: each item has its QID, its type, its references, and each tag its r
     assert.ok(i && !i.held && i.type === type && why.length >= 40, `CANON_TYPES ${q}: an item of the list, its type and why`);
     assert.equal(typeOf({ id: q, claims: {} }), type, `${q}: typeOf reads it first`);
   }
-  for (const { q, label, why, read: day } of CANON_LABELS) assert.ok(CANON_BY_QID.get(q) && label && label !== CANON_BY_QID.get(q).label && why.length >= 40 && /^2026-11-2[5-9]$/.test(day), `CANON_LABELS ${q}`);
+  for (const { q, label, why, read: day } of CANON_LABELS) assert.ok(CANON_BY_QID.get(q) && label && label !== CANON_BY_QID.get(q).label && why.length >= 40 && /^2026-(11-2[5-9]|12-04)$/.test(day), `CANON_LABELS ${q}`);
   assert.equal(canonNote('OPS, § Political theory'), 'VM’s canon list, from OPS, § Political theory');
 });
 
@@ -1524,16 +1552,19 @@ test('canon adapter: one mention per item, by the Master Index, linked to its li
   const memOnly = CANON.filter(i => i.refs.every(c => c === 'MEM'));
   // The review had these from its own memory alone, and no reference read names them: they are no mention (the page
   // names no source it cannot show). The four parties and the Muslim Brotherhood were "VA3, IGO" or "IGO" by the
-  // review's blanket column until 26 November 2026, though neither page names them. All but the Muslim Brotherhood are
-  // entries already, through other modules.
-  assert.deepEqual(memOnly.map(i => i.label), ['Muslim Brotherhood', 'Communist Party of the Soviet Union', 'Chinese Communist Party', 'Nazi Party', 'National Fascist Party', 'Winston Churchill', 'Mikhail Gorbachev']);
-  assert.deepEqual(memOnly.filter(i => !i.held).map(i => i.q), ['Q133207']);
+  // review's blanket column until 26 November 2026, though neither page names them. All six are entries already, through
+  // other modules. The Muslim Brotherhood was the seventh until 4 December 2026, when VA5P was read and names it; that day
+  // the rest of Tier 2 brought 24 items no reference read names (the review's own memory, or a page that no longer names
+  // them): no mention, so no entry until a module names one (CANON_NO_ENTRY).
+  assert.deepEqual(memOnly.map(i => i.label), ['Communist Party of the Soviet Union', 'Chinese Communist Party', 'Nazi Party', 'National Fascist Party', 'Winston Churchill', 'Mikhail Gorbachev', 'Pan-Arabism', 'dictatorship', 'balance of threat', 'human security', 'ordoliberalism', 'airpower', 'Blitzkrieg', 'maneuver warfare', "people's war", 'total war', 'Revolution in Military Affairs', 'hybrid warfare', 'attrition warfare', 'Deep operations', 'massive retaliation', 'flexible response', 'Edward Said', 'John H. Herz', 'Graham T. Allison', 'Francis Fukuyama', 'Thomas Schelling', 'Võ Nguyên Giáp', 'Che Guevara', 'David Galula']);
+  assert.deepEqual(memOnly.filter(i => !i.held).map(i => i.q).sort(), [...Object.keys(CANON_NO_ENTRY), 'Q727480'].sort(), 'those with no entry, and ordoliberalism, a related entry');
+  assert.deepEqual(CANON_BY_QID.get('Q133207').refs, ['VA5P', 'MEM'], 'the Muslim Brotherhood: VA5P names it');
   assert.equal(mentions.length, CANON.length - memOnly.length);
   assert.equal(new Set(mentions.map(m => m.key.qid)).size, mentions.length, 'one mention per item');
   for (const m of mentions) {
     const i = CANON_BY_QID.get(m.key.qid), refs = i.refs.filter(c => c !== 'MEM');
     assert.equal(m.module, 'encyclopedia');
-    // The list, narrowed by the name filter to the item, so it is in the first rows (the list shows 100 of 239 at once).
+    // The list, narrowed by the name filter to the item, so it is in the first rows (the list shows 100 of 759 at once, 4 December 2026).
     assert.equal(m.url, canonUrl(m.label));
     assert.ok(m.url.startsWith(`${CANON_URL}&name=`) && decodeURIComponent(m.url.split('&name=')[1]) === m.label, m.url);
     assert.ok(onOwnPage({ at: m.url }, mod.url, JDPI), m.url);
@@ -1583,14 +1614,116 @@ const CANON_F5 = [
   'Q939743', 'Q1043527', 'Q1125994', 'Q1137381', 'Q2029901', 'Q3369762', 'Q3772571', 'Q4783148', 'Q5611262',
   'Q7248622', 'Q7886981',
 ];
+// The items of 4 December 2026 (the Master Index entries block: mi-block-*.json), by the list each is filed under, and
+// the entries the lake held before that were given the lists' tags (held). Each item two lists hold is filed under the
+// first: the events before the documents and the atlas, the religions and the documents before the atlas.
+const CANON_4DEC = {
+  ideas: [
+    'Q317', 'Q2979', 'Q7269', 'Q7275', 'Q29071', 'Q29524', 'Q44405', 'Q47217', 'Q79751', 'Q157136', 'Q179671',
+    'Q188843', 'Q193476', 'Q207982', 'Q284289', 'Q285950', 'Q428539', 'Q552284', 'Q593682', 'Q687031', 'Q695868',
+    'Q750630', 'Q753861', 'Q1324222', 'Q2251784', 'Q2466570', 'Q2469844', 'Q2914650', 'Q3289782', 'Q7184037',
+    'Q23018230',
+  ],
+  schools: [
+    'Q56506', 'Q80895', 'Q151843', 'Q154605', 'Q219087', 'Q295354', 'Q302285', 'Q496647', 'Q529021', 'Q531186',
+    'Q605189', 'Q647525', 'Q679595', 'Q690689', 'Q727480', 'Q831550', 'Q923955', 'Q1051065', 'Q1118654', 'Q1139524',
+    'Q1194366', 'Q1229663', 'Q1283371', 'Q1334000', 'Q1366712', 'Q1420933', 'Q1474578', 'Q1492519', 'Q1593728',
+    'Q1857641', 'Q1907788', 'Q1977515', 'Q1977531', 'Q2289477', 'Q2353818', 'Q2916942', 'Q3036279', 'Q4273442',
+    'Q4698988', 'Q4849975', 'Q5168492', 'Q5186720', 'Q5953349', 'Q17148542',
+  ],
+  organisations: [
+    'Q8880', 'Q8889', 'Q8901', 'Q161549', 'Q191703', 'Q194284', 'Q206682', 'Q217172', 'Q295875', 'Q329888', 'Q702073',
+    'Q4173083', 'Q7268405', 'Q108556886',
+  ],
+  events: [
+    'Q6683', 'Q8690', 'Q11409', 'Q12583', 'Q48537', 'Q58715', 'Q80034', 'Q80330', 'Q124425', 'Q129864', 'Q133132',
+    'Q150229', 'Q151423', 'Q152006', 'Q162401', 'Q164432', 'Q173457', 'Q179250', 'Q180897', 'Q186356', 'Q187152',
+    'Q187650', 'Q191282', 'Q192050', 'Q192408', 'Q201684', 'Q216702', 'Q254106', 'Q273348', 'Q304121', 'Q316817',
+    'Q550452', 'Q673175', 'Q1123201', 'Q2885072', 'Q10701282',
+  ],
+  individuals: [
+    'Q720', 'Q1405', 'Q3044', 'Q5809', 'Q7192', 'Q7197', 'Q7207', 'Q8589', 'Q8605', 'Q9045', 'Q11812', 'Q19074',
+    'Q28938', 'Q33550', 'Q36359', 'Q36450', 'Q44205', 'Q44272', 'Q52938', 'Q60030', 'Q73646', 'Q76575', 'Q76746',
+    'Q76762', 'Q77144', 'Q87882', 'Q115652', 'Q131805', 'Q151523', 'Q156058', 'Q159917', 'Q160640', 'Q168041',
+    'Q179910', 'Q184169', 'Q186123', 'Q188569', 'Q190944', 'Q192839', 'Q193670', 'Q201538', 'Q205162', 'Q206460',
+    'Q215562', 'Q267605', 'Q299431', 'Q315357', 'Q333425', 'Q353924', 'Q364463', 'Q455088', 'Q494287', 'Q549791',
+    'Q557507', 'Q608112', 'Q933059', 'Q1108658', 'Q1363346', 'Q2342011', 'Q2634998', 'Q2663882', 'Q2744371',
+    'Q2926412', 'Q3017939', 'Q3105411', 'Q3418807', 'Q3435538', 'Q4679954', 'Q4864616', 'Q5200058', 'Q5611975',
+    'Q6133798', 'Q6283591', 'Q6504067', 'Q6774399', 'Q8020508', 'Q8048184',
+  ],
+  religions: [
+    'Q432', 'Q748', 'Q1841', 'Q5043', 'Q7953', 'Q9089', 'Q9232', 'Q9268', 'Q9316', 'Q9585', 'Q9592', 'Q9598', 'Q9601',
+    'Q9603', 'Q23540', 'Q26403', 'Q33203', 'Q35032', 'Q45584', 'Q48362', 'Q49376', 'Q49377', 'Q75809', 'Q80970',
+    'Q93191', 'Q101849', 'Q104319', 'Q106687', 'Q110223', 'Q132265', 'Q144333', 'Q165580', 'Q170208', 'Q172175',
+    'Q178169', 'Q194253', 'Q205644', 'Q230386', 'Q234953', 'Q243551', 'Q245177', 'Q269785', 'Q483654', 'Q483889',
+    'Q483978', 'Q747802', 'Q812767', 'Q842798', 'Q849345', 'Q1133485', 'Q6423963',
+  ],
+  documents: [
+    'Q9724', 'Q30925', 'Q40591', 'Q122371', 'Q122804', 'Q127912', 'Q133536', 'Q154091', 'Q154483', 'Q157506',
+    'Q157648', 'Q167457', 'Q169759', 'Q171328', 'Q181978', 'Q212143', 'Q214524', 'Q217334', 'Q217450', 'Q277476',
+    'Q318161', 'Q391358', 'Q509858', 'Q622099', 'Q633110', 'Q695379', 'Q702056', 'Q741304', 'Q812981', 'Q843940',
+    'Q858036', 'Q877399', 'Q971176', 'Q979108', 'Q980029', 'Q1390816', 'Q1497435', 'Q1661579', 'Q1769635', 'Q2066389',
+    'Q2088649', 'Q2102143', 'Q2273966', 'Q2287584', 'Q2302857', 'Q2468823', 'Q2629473', 'Q2719827', 'Q2745432',
+    'Q2961211', 'Q3030211', 'Q3042723', 'Q3224947', 'Q3367946', 'Q3412537', 'Q4156977', 'Q4162638', 'Q4668993',
+    'Q4751685', 'Q5086771', 'Q5148423', 'Q5164346', 'Q5468320', 'Q6670316', 'Q7170526', 'Q7726953', 'Q16680905',
+    'Q17502440', 'Q19082348', 'Q25631184', 'Q30887874', 'Q42188309', 'Q55921537', 'Q55934386', 'Q56091124',
+    'Q56091444', 'Q56336028', 'Q56455853', 'Q56802990', 'Q58536603', 'Q59266512', 'Q62655310', 'Q65185187',
+    'Q95624604', 'Q110558954', 'Q110559068', 'Q121768348', 'Q126398066', 'Q129561144', 'Q131708017', 'Q139702081',
+    'Q139729634', 'Q139811734', 'Q140144091',
+  ],
+  atlas: [
+    'Q75', 'Q401', 'Q1932', 'Q5687', 'Q5699', 'Q7181', 'Q11188', 'Q11764', 'Q11772', 'Q12546', 'Q12554', 'Q12567',
+    'Q13582', 'Q17161', 'Q28208', 'Q28567', 'Q33745', 'Q35355', 'Q36288', 'Q37068', 'Q37110', 'Q41642', 'Q42005',
+    'Q47672', 'Q48314', 'Q48685', 'Q51644', 'Q52847', 'Q58947', 'Q76026', 'Q79791', 'Q83164', 'Q83418', 'Q83944',
+    'Q124988', 'Q126936', 'Q131192', 'Q132659', 'Q133641', 'Q134178', 'Q135364', 'Q139377', 'Q146246', 'Q152004',
+    'Q153836', 'Q153867', 'Q154764', 'Q157123', 'Q159766', 'Q161078', 'Q163607', 'Q168518', 'Q169390', 'Q170603',
+    'Q170604', 'Q171283', 'Q172613', 'Q179997', 'Q180548', 'Q181264', 'Q184716', 'Q186075', 'Q188371', 'Q191721',
+    'Q192522', 'Q193155', 'Q193292', 'Q199820', 'Q200485', 'Q201038', 'Q206789', 'Q209217', 'Q211435', 'Q213649',
+    'Q214078', 'Q215262', 'Q217200', 'Q219279', 'Q230407', 'Q234197', 'Q257758', 'Q263985', 'Q269678', 'Q275918',
+    'Q282843', 'Q309333', 'Q323904', 'Q333661', 'Q418151', 'Q472802', 'Q474184', 'Q477862', 'Q478805', 'Q487420',
+    'Q636771', 'Q656515', 'Q661566', 'Q735349', 'Q736839', 'Q755709', 'Q767253', 'Q787170', 'Q826781', 'Q828435',
+    'Q843745', 'Q849680', 'Q858288', 'Q864737', 'Q888574', 'Q917435', 'Q951383', 'Q952080', 'Q956129', 'Q976887',
+    'Q1048268', 'Q1052095', 'Q1059758', 'Q1122859', 'Q1207629', 'Q1225170', 'Q1320053', 'Q1335343', 'Q1340267',
+    'Q1489259', 'Q1778604', 'Q1853339', 'Q2001966', 'Q2354629', 'Q2519192', 'Q2577772', 'Q2588711', 'Q2634334',
+    'Q4691908', 'Q5308718', 'Q5402094', 'Q5775114', 'Q12859788', 'Q13925462', 'Q18293488', 'Q18578423', 'Q25591101',
+  ],
+  held: [
+    'Q488', 'Q1541', 'Q6241', 'Q9358', 'Q11146', 'Q13526', 'Q13575', 'Q33143', 'Q35802', 'Q38789', 'Q40949', 'Q46083',
+    'Q52418', 'Q52843', 'Q57186', 'Q58848', 'Q60708', 'Q60887', 'Q75756', 'Q78477', 'Q79911', 'Q126462', 'Q150701',
+    'Q151616', 'Q151622', 'Q154697', 'Q155059', 'Q159950', 'Q160460', 'Q165725', 'Q170314', 'Q171174', 'Q178810',
+    'Q179121', 'Q181133', 'Q183244', 'Q188958', 'Q190656', 'Q192424', 'Q200790', 'Q207318', 'Q215112', 'Q268919',
+    'Q275595', 'Q358561', 'Q371394', 'Q438839', 'Q518886', 'Q748780', 'Q829875', 'Q1414298', 'Q1852084', 'Q2389457',
+    'Q2698984', 'Q3482308',
+  ],
+};
+const NEW_4DEC = new Set(Object.values(CANON_4DEC).flat());
 const byNumber = (a, b) => a.slice(1) - b.slice(1);
 test('canon: the list holds every item of the review, in its tier: 180 of Tier 1, 24 of Tier 2 and 42 bodies of F5', () => {
   assert.deepEqual([CANON_TIER1.length, CANON_TIER2.length, CANON_F5.length], [180, 24, 42]);
-  assert.equal(CANON.length, 246);
+  assert.equal(CANON.length, 246 + NEW_4DEC.size);
   for (const [tier, list] of [[1, CANON_TIER1], [2, CANON_TIER2], [null, CANON_F5]]) {
-    assert.deepEqual(CANON.filter(i => i.tier === tier).map(i => i.q).sort(byNumber), list, `tier ${tier}`);
+    assert.deepEqual(CANON.filter(i => i.tier === tier && !NEW_4DEC.has(i.q)).map(i => i.q).sort(byNumber), list, `tier ${tier}`);
     if (tier === null) assert.ok(list.every(q => CANON_BY_QID.get(q).refs.includes('F5')), 'an F5 body names F5');
   }
+});
+
+test('canon: the lists of 4 December 2026 are in, each item under its list, held where the lake held it', () => {
+  assert.deepEqual(Object.fromEntries(Object.entries(CANON_4DEC).map(([k, v]) => [k, v.length])),
+    { ideas: 31, schools: 44, organisations: 14, events: 36, individuals: 77, religions: 51, documents: 94, atlas: 141, held: 55 });
+  assert.equal(NEW_4DEC.size, 543, 'no item in two lists');
+  for (const [list, qs] of Object.entries(CANON_4DEC)) {
+    const got = CANON.filter(i => NEW_4DEC.has(i.q) && (list === 'held' ? i.held : !i.held && i.list === list)).map(i => i.q).sort(byNumber);
+    assert.deepEqual(got, qs, list);
+  }
+  // A held entry keeps its own names and type; a document names what it belongs to; a cited work holds no text.
+  for (const i of CANON.filter(x => NEW_4DEC.has(x.q))) {
+    // (The Balfour Declaration is filed under the events, the first list to hold it, and keeps the documents list's tie.)
+    if (i.belongsTo) assert.ok(i.belongsTo.length && i.belongsTo.every(q => QID.test(q)), `${i.q}: belongsTo`);
+    if (i.cite) assert.ok(i.cite.title && i.cite.textHeld === false && i.cite.readFrom.length, `${i.q}: a citation, and no text`);
+  }
+  assert.deepEqual(CANON_BY_QID.get('Q157506').belongsTo, ['Q12562'], 'the Ninety-five Theses: a document of the Reformation');
+  assert.deepEqual(CANON_BY_QID.get('Q150995').tags.map(([g, v]) => `${g}:${v}`), ["Primary source on:Thirty Years' War"]);
+  assert.ok(CANON.filter(i => i.cite).length >= 30, 'the cite-only works');
 });
 
 // The references whose pages were read again on 26 November 2026 (Wikipedia's Vital articles level 3 and level 4
@@ -1599,26 +1732,56 @@ test('canon: the list holds every item of the review, in its tier: 180 of Tier 1
 // "VA3,IGO", "VA3,SEP") had given VA3 to 56 items it does not list, IGO to the parties and to bodies the list does not
 // hold, and ES and SEP to items neither names (the second reader). A code added to an item must be read first and
 // added here.
+// The lists of 4 December 2026 read VA3, VA4H, IGO, ES and the SEP again that day, and add the items each names.
 const CANON_NAMED_BY = {
-  VA3: ['Q23', 'Q91', 'Q361', 'Q362', 'Q458', 'Q517', 'Q859', 'Q868', 'Q1001', 'Q1048', 'Q1065', 'Q2269', 'Q4604',
-    'Q6186', 'Q6199', 'Q6206', 'Q6216', 'Q6223', 'Q6229', 'Q6235', 'Q6534', 'Q7167', 'Q7169', 'Q7174', 'Q7178', 'Q7260',
-    'Q7272', 'Q8023', 'Q8409', 'Q8683', 'Q8698', 'Q9294', 'Q9312', 'Q9353', 'Q12562', 'Q101638', 'Q179848', 'Q192769',
-    'Q230533'],
-  VA4H: ['Q361', 'Q362', 'Q2269', 'Q2487', 'Q2763', 'Q3588', 'Q6534', 'Q8663', 'Q8669', 'Q8676', 'Q8683', 'Q8698',
-    'Q8707', 'Q8729', 'Q8736', 'Q8740', 'Q10806', 'Q10859', 'Q12562', 'Q46362', 'Q51122', 'Q78994', 'Q126065', 'Q128160',
-    'Q129053', 'Q150995', 'Q154705', 'Q161227', 'Q179848', 'Q179975', 'Q185729', 'Q192769', 'Q230533', 'Q382861',
-    'Q545449', 'Q689128', 'Q896666'],
-  IGO: ['Q458', 'Q1065', 'Q4230', 'Q4264', 'Q7159', 'Q7164', 'Q7172', 'Q7184', 'Q7768', 'Q7779', 'Q7785', 'Q7795',
+  VA3: [
+    'Q23', 'Q91', 'Q361', 'Q362', 'Q432', 'Q458', 'Q517', 'Q720', 'Q748', 'Q859', 'Q868', 'Q1001', 'Q1048', 'Q1065',
+    'Q1405', 'Q2269', 'Q3044', 'Q4604', 'Q5043', 'Q6186', 'Q6199', 'Q6206', 'Q6216', 'Q6223', 'Q6229', 'Q6235',
+    'Q6534', 'Q7167', 'Q7169', 'Q7174', 'Q7178', 'Q7192', 'Q7207', 'Q7260', 'Q7272', 'Q8023', 'Q8409', 'Q8589',
+    'Q8605', 'Q8683', 'Q8698', 'Q9089', 'Q9232', 'Q9268', 'Q9294', 'Q9312', 'Q9316', 'Q9353', 'Q9585', 'Q9592',
+    'Q9598', 'Q9601', 'Q12562', 'Q23540', 'Q35032', 'Q36359', 'Q36450', 'Q48362', 'Q101638', 'Q132265', 'Q179848',
+    'Q192769', 'Q230533', 'Q483654', 'Q812767',
+  ],
+  VA4H: [
+    'Q361', 'Q362', 'Q488', 'Q1932', 'Q2269', 'Q2487', 'Q2763', 'Q3588', 'Q5699', 'Q6534', 'Q6683', 'Q8663', 'Q8669',
+    'Q8676', 'Q8683', 'Q8690', 'Q8698', 'Q8707', 'Q8729', 'Q8736', 'Q8740', 'Q10806', 'Q10859', 'Q11409', 'Q11764',
+    'Q11772', 'Q12546', 'Q12554', 'Q12562', 'Q12567', 'Q12583', 'Q17161', 'Q28208', 'Q28567', 'Q33143', 'Q33745',
+    'Q35355', 'Q36288', 'Q37110', 'Q38789', 'Q40949', 'Q41642', 'Q42005', 'Q46083', 'Q46362', 'Q48537', 'Q51122',
+    'Q52418', 'Q58715', 'Q58947', 'Q75756', 'Q76026', 'Q78994', 'Q79791', 'Q79911', 'Q80034', 'Q80330', 'Q83164',
+    'Q83418', 'Q124425', 'Q124988', 'Q126065', 'Q126936', 'Q128160', 'Q129053', 'Q129864', 'Q131192', 'Q133132',
+    'Q133641', 'Q134178', 'Q135364', 'Q139377', 'Q146246', 'Q150229', 'Q150701', 'Q150995', 'Q151423', 'Q151616',
+    'Q151622', 'Q152004', 'Q152006', 'Q153836', 'Q154697', 'Q154705', 'Q154764', 'Q159766', 'Q159950', 'Q161227',
+    'Q162401', 'Q164432', 'Q165725', 'Q168518', 'Q169390', 'Q170314', 'Q172613', 'Q173457', 'Q178810', 'Q179250',
+    'Q179848', 'Q179975', 'Q180548', 'Q180897', 'Q181264', 'Q184716', 'Q185729', 'Q186075', 'Q186356', 'Q187152',
+    'Q187650', 'Q188371', 'Q191282', 'Q192050', 'Q192408', 'Q192522', 'Q192769', 'Q193292', 'Q200485', 'Q200790',
+    'Q201038', 'Q201684', 'Q206789', 'Q207318', 'Q209217', 'Q213649', 'Q214078', 'Q215112', 'Q215262', 'Q216702',
+    'Q217200', 'Q230533', 'Q234197', 'Q254106', 'Q273348', 'Q275918', 'Q304121', 'Q316817', 'Q333661', 'Q371394',
+    'Q382861', 'Q418151', 'Q478805', 'Q545449', 'Q550452', 'Q636771', 'Q661566', 'Q673175', 'Q689128', 'Q748780',
+    'Q767253', 'Q828435', 'Q829875', 'Q849680', 'Q858288', 'Q888574', 'Q896666', 'Q952080', 'Q956129', 'Q1048268',
+    'Q1052095', 'Q1059758', 'Q1123201', 'Q1207629', 'Q1225170', 'Q1340267', 'Q2634334', 'Q2885072', 'Q5308718',
+    'Q10701282', 'Q13925462',
+  ],
+  IGO: [
+    'Q458', 'Q1065', 'Q4230', 'Q4264', 'Q7159', 'Q7164', 'Q7172', 'Q7184', 'Q7768', 'Q7779', 'Q7785', 'Q7795',
     'Q7801', 'Q7804', 'Q7809', 'Q7817', 'Q7825', 'Q8475', 'Q8908', 'Q17495', 'Q19771', 'Q37470', 'Q38130', 'Q41550',
     'Q41644', 'Q41984', 'Q42262', 'Q47488', 'Q47543', 'Q81299', 'Q83201', 'Q123759', 'Q151991', 'Q159454', 'Q170424',
-    'Q170481', 'Q183725', 'Q188532', 'Q188592', 'Q188822', 'Q190008', 'Q191384', 'Q191582', 'Q193235', 'Q193272',
-    'Q205995', 'Q233611', 'Q243630', 'Q277252', 'Q294278', 'Q318693', 'Q340195', 'Q376150', 'Q380340', 'Q485207',
-    'Q496967', 'Q605326', 'Q656801', 'Q663492', 'Q782942', 'Q789769', 'Q827525', 'Q842490', 'Q899770', 'Q1043527',
-    'Q1764511', 'Q3772571'],
-  ES: ['Q9312', 'Q154959', 'Q188181', 'Q1342733', 'Q1783023', 'Q7234129'],
-  SEP: ['Q859', 'Q868', 'Q1048', 'Q4604', 'Q6199', 'Q6206', 'Q6527', 'Q7167', 'Q8409', 'Q8458', 'Q9235', 'Q9312',
-    'Q9353', 'Q9387', 'Q9438', 'Q15975', 'Q37621', 'Q42008', 'Q44918', 'Q60025', 'Q77148', 'Q79896', 'Q101638',
-    'Q140694', 'Q154959', 'Q160590', 'Q178598', 'Q192125', 'Q204886', 'Q847198', 'Q877848', 'Q1326430'],
+    'Q170481', 'Q183725', 'Q188532', 'Q188592', 'Q188822', 'Q190008', 'Q191384', 'Q191582', 'Q191703', 'Q193235',
+    'Q193272', 'Q205995', 'Q206682', 'Q217172', 'Q233611', 'Q243630', 'Q277252', 'Q294278', 'Q295875', 'Q318693',
+    'Q340195', 'Q376150', 'Q380340', 'Q485207', 'Q496967', 'Q605326', 'Q656801', 'Q663492', 'Q782942', 'Q789769',
+    'Q827525', 'Q842490', 'Q899770', 'Q1043527', 'Q1764511', 'Q3772571', 'Q4173083', 'Q7268405', 'Q108556886',
+  ],
+  ES: [
+    'Q9312', 'Q154959', 'Q156058', 'Q188181', 'Q549791', 'Q1342733', 'Q1474578', 'Q1783023', 'Q2634998', 'Q4679954',
+    'Q6774399', 'Q7234129',
+  ],
+  SEP: [
+    'Q859', 'Q868', 'Q1048', 'Q1541', 'Q2979', 'Q4604', 'Q6199', 'Q6206', 'Q6527', 'Q7167', 'Q7197', 'Q8409', 'Q8458',
+    'Q9235', 'Q9312', 'Q9353', 'Q9358', 'Q9387', 'Q9438', 'Q11812', 'Q15975', 'Q29524', 'Q35802', 'Q37621', 'Q42008',
+    'Q44272', 'Q44918', 'Q47217', 'Q57186', 'Q58848', 'Q60025', 'Q60030', 'Q60887', 'Q77144', 'Q77148', 'Q79896',
+    'Q101638', 'Q126462', 'Q131805', 'Q140694', 'Q151523', 'Q154959', 'Q160460', 'Q160590', 'Q178598', 'Q184169',
+    'Q188569', 'Q188843', 'Q188958', 'Q190656', 'Q190944', 'Q192125', 'Q193670', 'Q204886', 'Q205162', 'Q207982',
+    'Q215562', 'Q315357', 'Q552284', 'Q687031', 'Q847198', 'Q877848', 'Q1326430', 'Q2914650',
+  ],
 };
 test('canon: a reference read again names each item that cites it, and no other', () => {
   for (const [code, list] of Object.entries(CANON_NAMED_BY)) assert.deepEqual(CANON.filter(i => i.refs.includes(code)).map(i => i.q).sort(byNumber), list, code);
@@ -1632,7 +1795,7 @@ test('aliases: an item of the canon list keeps its reviewed names instead of Wik
   assert.deepEqual(recordAliases(['CP', 'Party', 'L'], 'L', ['Duke'], []), ['Duke'], 'an empty reviewed list keeps no Wikidata name');
   assert.deepEqual(recordAliases(['CP', 'Party', 'L'], 'L', ['Duke']), ['CP', 'Party', 'Duke']);
   // The canon list's names first; else the names held against vandalised Wikidata aliases (ALIAS_OVERRIDES, 3 December 2026).
-  assert.match(text('lake/scripts/build.mjs'), /recordAliases\([^\n]*CANON_BY_QID\.get\(q\)\?\.aliases \?\? aliasOverride\.get\(q\)\)/);
+  assert.match(text('lake/scripts/build.mjs'), /recordAliases\([^\n]*CANON_BY_QID\.get\(q\)\?\.aliases \?\? aliasOverride\.get\(q\), q\)/);
 });
 
 test('index rows: a description longer than 80 characters is cut at a word and ends "…"', () => {
@@ -1671,52 +1834,187 @@ test('committed lake: no index row’s description stops mid-word', () => {
   assert.deepEqual(bad, []);
 });
 
-// F10. Every Tier 1 item has its entry and its type, carries each tag the list gives it with its reference as the note,
-// and has at least one tag of its school, its kind, its parent or its event type: School (its school); Ideology, Field,
-// Theory or Movement (what kind of idea it is, or what a body or a person works in); Member of or Conflict (the body or
-// the war it is part of); Event type. The exceptions are the items no reference read gives such a tag and Wikidata gives
-// none either: each is named here, and canon.mjs says why (its `untagged`).
-const KIND_GROUPS = ['School', 'Ideology', 'Field', 'Theory', 'Movement', 'Member of', 'Conflict', 'Event type'];
+// F10. Every item of the list, of every tier (Tier 1 since 25 November 2026; Tier 2, the religions, the documents, the
+// atlas's subjects and the F5 bodies since 4 December 2026), has its entry and its type, carries each tag the list gives
+// it with its reference as the note, and has at least one tag of its school, its kind, its parent or its event type:
+// School (its school); Ideology, Field, Theory or Movement (what kind of idea it is, or what a body or a person works
+// in); Member of, Conflict, Branch of or Primary source on (the body, the war or the religion it is part of, or the
+// subject a document belongs to: Wikidata's P279 and P361 walked by beliefs.mjs, and the PSS's rule A2); Event type. The
+// exceptions are the items no reference read gives such a tag and Wikidata gives none either: each is named here, and
+// canon.mjs says why (its `untagged`).
+const KIND_GROUPS = ['School', 'Ideology', 'Field', 'Theory', 'Movement', 'Member of', 'Conflict', 'Branch of', 'Primary source on', 'Event type'];
+// Seven left this list at the build of 4 December 2026: colonialism, communism, fascism, Marxism, Nazism and
+// counter-insurgency gained a "Branch of" tag from Wikidata's P279 (beliefs.mjs), and the Peace of Westphalia its
+// "Primary source on" tag (the PSS's rule A2).
 const CANON_UNTAGGED = {
-  Q7167: 'colonialism', Q44918: 'rule of law', Q79896: 'separation of powers', Q1472670: 'new world order',
-  Q6216: 'liberalism', Q7169: 'conservatism', Q7272: 'socialism', Q6186: 'communism',
-  Q6199: 'anarchism', Q6223: 'fascism', Q6206: 'capitalism', Q6229: 'authoritarianism',
-  Q180490: 'populism', Q7264: 'Marxism', Q209158: 'Christian democracy', Q7310: 'Nazism',
-  Q1661415: 'green politics', Q7260: 'imperialism', Q7174: 'democracy', Q204886: 'federalism',
-  Q847198: 'just war theory', Q760037: 'counter-insurgency', Q7768: 'ASEAN', Q123759: 'Organization of American States',
-  Q485207: 'Shanghai Cooperation Organisation', Q243630: 'BRICS', Q7795: 'Organization of the Petroleum Exporting Countries', Q7785: 'Commonwealth of Nations',
-  Q1764511: 'G7', Q19771: 'G20', Q37470: 'United Nations Security Council', Q41644: 'Warsaw Pact',
-  Q7801: 'International Court of Justice', Q81299: 'Organization for Security and Co-operation in Europe', Q83201: 'Non-Aligned Movement', Q12562: 'Protestant Reformation',
-  Q150995: 'Peace of Westphalia', Q192769: 'American Revolution', Q689128: 'Haitian Revolution', Q2269: 'Industrial Revolution',
-  Q46362: 'Congress of Vienna', Q3588: 'European Revolutions of 1848', Q154705: 'unification of Germany', Q51122: 'Unification of Italy',
+  Q44918: 'rule of law', Q79896: 'separation of powers', Q1472670: 'new world order', Q6216: 'liberalism',
+  Q7169: 'conservatism', Q7272: 'socialism', Q6199: 'anarchism', Q6206: 'capitalism', Q6229: 'authoritarianism',
+  Q180490: 'populism', Q209158: 'Christian democracy', Q1661415: 'green politics', Q7260: 'imperialism',
+  Q7174: 'democracy', Q204886: 'federalism', Q847198: 'just war theory', Q7768: 'ASEAN',
+  Q123759: 'Organization of American States', Q485207: 'Shanghai Cooperation Organisation', Q243630: 'BRICS',
+  Q7795: 'Organization of the Petroleum Exporting Countries', Q7785: 'Commonwealth of Nations', Q1764511: 'G7',
+  Q19771: 'G20', Q37470: 'United Nations Security Council', Q41644: 'Warsaw Pact',
+  Q7801: 'International Court of Justice', Q81299: 'Organization for Security and Co-operation in Europe',
+  Q83201: 'Non-Aligned Movement', Q12562: 'Protestant Reformation', Q192769: 'American Revolution',
+  Q689128: 'Haitian Revolution', Q2269: 'Industrial Revolution', Q46362: 'Congress of Vienna',
+  Q3588: 'European Revolutions of 1848', Q154705: 'unification of Germany', Q51122: 'Unification of Italy',
   Q8707: 'Meiji Restoration', Q179848: 'Scramble for Africa', Q8698: 'Great Depression', Q230533: 'decolonization',
-  Q126065: 'Iranian Revolution', Q10806: 'September 11 attacks', Q188532: 'Bretton Woods system', Q6534: 'French Revolution',
-  Q8729: 'Russian Revolution', Q129053: 'partition of India', Q8683: 'Cold War', Q382861: 'Revolutions of 1989',
+  Q126065: 'Iranian Revolution', Q10806: 'September 11 attacks', Q188532: 'Bretton Woods system',
+  Q6534: 'French Revolution', Q8729: 'Russian Revolution', Q129053: 'partition of India', Q8683: 'Cold War',
+  Q382861: 'Revolutions of 1989',
 };
-const CANON_NO_ENTRY = { Q133207: 'Muslim Brotherhood' };
+// The items of the other tiers, and of the lists of 4 December 2026, that no reference read tags and whose Wikidata
+// classes give no tag of a kind either (pinned from the lake built that day): a religion whose parent is not one of
+// the list's religions (Christianity, Islam), a document whose subject Wikidata ties to it by no statement (the rule A2),
+// an atlas subject the atlas names only, a body or a person no reference names in a group the lake has.
+const CANON_UNTAGGED_4DEC = {
+  Q191384: 'International Bank for Reconstruction and Development',
+  Q1043527: 'Multilateral Investment Guarantee Agency', Q827525: 'International Development Association',
+  Q899770: 'International Centre for Settlement of Investment Disputes',
+  Q294278: 'Organisation of African, Caribbean and Pacific States', Q47543: 'Organisation of Islamic Cooperation',
+  Q8908: 'Council of Europe', Q17495: 'Universal Postal Union', Q233611: 'International Hydrographic Organization',
+  Q7886981: 'ASEAN Regional Forum', Q3772571: 'Caribbean Development Bank',
+  Q1137381: 'Arab Fund for Economic and Social Development', Q624307: 'Arab Monetary Fund',
+  Q4783148: 'Arab Bank for Economic Development in Africa', Q2029901: 'OHADA',
+  Q380340: 'Organization of the Black Sea Economic Cooperation', Q4230: 'Union of South American Nations',
+  Q789769: 'Council of the Baltic Sea States', Q190008: 'Central American Bank for Economic Integration',
+  Q605326: 'World Customs Organization', Q939743: 'Parliamentary Assembly of the Council of Europe',
+  Q842008: 'Politburo of the Central Committee of the Communist Party of the Soviet Union', Q191582: 'COMECON',
+  Q4264: 'Mercosur', Q183725: "International Workingmen's Association", Q193235: 'Delian League',
+  Q7779: 'Commonwealth of Independent States', Q177859: 'Triple Entente', Q42908: 'Hanseatic League',
+  Q277252: 'Southeast Asia Treaty Organization', Q154640: 'Holy Alliance',
+  Q3289782: 'syncretic politics', Q23018230: 'alt-right', Q753861: 'Realpolitik', Q7275: 'State (polity)',
+  Q179671: 'nation state', Q207982: 'Political legitimacy', Q47217: 'civil disobedience',
+  Q552284: 'distributive justice', Q2914650: 'identity politics', Q7269: 'monarchy', Q44405: 'theocracy',
+  Q79751: 'oligarchy', Q1324222: 'Eurasianism', Q2469844: 'geoeconomics', Q593682: 'sphere of influence',
+  Q219087: 'military strategy', Q80895: 'guerrilla warfare', Q161549: 'European Coal and Steel Community',
+  Q194284: 'General Agreement on Tariffs and Trade', Q8889: 'European Parliament',
+  Q4173083: 'Eurasian Economic Union', Q191703: 'Organisation of African Unity', Q295875: 'ANZUS',
+  Q7268405: 'Quadrilateral Security Dialogue', Q108556886: 'AUKUS', Q702073: 'Concert of Europe',
+  Q206682: 'Fourth International', Q58715: 'Great Leap Forward', Q8690: 'Cultural Revolution', Q11409: 'apartheid',
+  Q10701282: 'Atlantic slave trade', Q152006: 'partitions of Poland', Q304121: 'New Imperialism',
+  Q201684: 'Wall Street crash of 1929', Q186356: 'New Deal', Q48537: 'civil rights movement', Q216702: 'Great Game',
+  Q192408: 'Taiping Rebellion', Q150229: 'Boxer Rebellion', Q2885072: 'Cambodian genocide',
+  Q129864: 'Indian Mutiny of 1857', Q80034: 'Armenian Genocide', Q124425: 'Iron Curtain',
+  Q179250: 'French invasion of Russia', Q151423: 'congress of Berlin', Q187650: 'Great Purge',
+  Q162401: 'Prague Spring', Q133132: 'Paris Commune', Q173457: 'Dreyfus affair', Q9045: 'Chanakya',
+  Q36359: 'Hammurabi', Q8589: 'Ashoka', Q7192: 'Qin Shi Huang', Q1405: 'Augustus', Q3044: 'Charlemagne',
+  Q7207: 'Elizabeth I', Q5043: 'Christianity', Q35032: 'Eastern Orthodox Church', Q432: 'Islam', Q9268: 'Judaism',
+  Q812767: 'Shinto', Q9598: 'Taoism', Q748: 'Buddhism', Q9089: 'Hinduism', Q9232: 'Jainism', Q9316: 'Sikhism',
+  Q9601: 'Zoroastrianism', Q849345: 'Shaktism', Q80970: 'Orthodox Judaism', Q1133485: 'Reform Judaism',
+  Q9603: 'Sufism', Q49377: 'Oriental Orthodox churches', Q747802: 'Mormonism', Q843940: 'Common Sense',
+  Q858036: 'Federalist Papers', Q169759: 'Declaration of the Rights of Man and of the Citizen',
+  Q971176: 'French Constitution of 1791', Q2287584: 'Reflections on the Revolution in France',
+  Q17502440: 'Haitian Declaration of Independence', Q1390816: 'Factory Acts',
+  Q3224947: 'The Memorial of Saint Helena', Q695379: 'Frankfurt Constitution', Q4156977: 'Declaration of Sentiments',
+  Q702056: 'Charter Oath', Q122804: 'Constitution of the Empire of Japan', Q157648: 'Fourteen Points',
+  Q65185187: 'Meine Kriegserinnerungen 1914–1918', Q30925: 'Ten Days that Shook the World',
+  Q2745432: 'Spanish Constitution of 1931', Q181978: 'Atlantic Charter', Q277476: 'Potsdam Agreement',
+  Q19082348: 'Yalta Conference Agreement', Q5468320: 'Foreign Relations of the United States',
+  Q2719827: 'The Story of My Experiments with Truth', Q4162638: 'Long Telegram', Q3367946: 'NSC-68',
+  Q9724: 'Pentagon Papers', Q2629473: 'United Nations General Assembly Resolution 1514',
+  Q25631184: 'The Report of the Iraq Inquiry', Q318161: 'Helsinki Accords', Q2302857: '9/11 Commission Report',
+  Q2066389: 'Statute of the International Court of Justice', Q133536: 'Geneva Conventions',
+  Q2088649: 'Fascist Manifesto', Q741304: 'J’accuse…!', Q812981: 'Answering the Question: What Is Enlightenment?',
+  Q509858: 'Socialism: Utopian and Scientific', Q633110: 'Carta de Jamaica',
+  Q3030211: 'Discours sur le libre-échange', Q42188309: 'The Crisis in the German Social-Democracy',
+  Q980029: 'X Article', Q55921537: 'The Clash of Civilizations?',
+  Q55934386: 'Back to the Future: Instability in Europe after the Cold War', Q58536603: 'Soft Power',
+  Q56336028: 'The Unipolar Moment', Q7726953: 'The Coming Anarchy', Q2273966: 'Politics and the English Language',
+  Q2102143: 'The Sinews of Peace', Q56091124: 'The False Promise of International Institutions',
+  Q212143: 'The Doctrine of Fascism', Q3412537: 'What is a Nation?',
+  Q140144091: 'Organized violence 1989–2022, and the return of conflict between states',
+  Q95624604: 'Global Nationalism in Times of the COVID-19 Pandemic', Q59266512: 'What is maritime security?',
+  Q126398066: 'Renewable energy and geopolitics: A review', Q129561144: 'The contact hypothesis re-evaluated',
+  Q131708017: 'Decolonizing Post-Colonial Studies and Paradigms of Political-Economy: Transmodernity, Decolonial Thinking, and Global Coloniality',
+  Q139811734: 'Para além do Pensamento Abissal: Das linhas globais a uma ecologia de saberes',
+  Q139729634: 'A theory of migration: the aspirations-capabilities framework',
+  Q139702081: 'Armed Conflict 1946-2001: A New Dataset', Q56802990: 'Greed and grievance in civil war',
+  Q56091444: 'Ethnicity, Insurgency, and Civil War', Q4751685: 'Anarchy is What States Make of It',
+  Q56455853: 'Alliance Formation and the Balance of World Power',
+  Q5148423: 'Colonial origins of comparative development', Q83944: 'human evolution', Q171283: 'Homo',
+  Q858288: 'early human migrations', Q2588711: 'Prehistory of Australia', Q13925462: 'peopling of the Americas',
+  Q180548: 'neolithic revolution', Q952080: 'history of agriculture', Q192522: 'Çatalhöyük', Q5687: 'Jericho',
+  Q1207629: 'cradle of civilization', Q168518: 'Uruk', Q5699: 'Ur', Q35355: 'Sumer', Q37110: 'pharaoh',
+  Q1340267: 'history of writing', Q401: 'cuneiform', Q132659: 'Egyptian hieroglyphs', Q1059758: 'Bronze Age collapse',
+  Q269678: 'ancient Near East', Q230407: 'Kingdom of Israel', Q48685: 'Kingdom of Judah', Q11764: 'Iron Age',
+  Q153836: 'Caral–Supe civilization', Q219279: 'Caral', Q41642: 'Phoenicia', Q11772: 'Ancient Greece',
+  Q843745: 'Classical Greece', Q17161: 'Etruscans', Q201038: 'Roman Kingdom', Q215262: 'Vedic period',
+  Q47672: 'Terracotta Army', Q135364: 'Olmecs', Q28567: 'Maya civilization', Q172613: 'Teotihuacan',
+  Q131192: 'Migration Period', Q51644: 'Early Christianity', Q12554: 'Middle Ages', Q275918: 'Muslim conquests',
+  Q12567: 'Vikings', Q213649: 'Viking Age', Q83418: 'Normans', Q200485: 'Norman conquest of England',
+  Q36288: 'Silk Road', Q157123: 'Carolingian Renaissance', Q755709: 'Renaissance of the 12th century',
+  Q12546: 'Crusades', Q5402094: 'barbarian kingdom', Q146246: 'Francia', Q126936: 'Visigothic Kingdom',
+  Q42005: 'Black Death', Q154764: 'Investiture controversy', Q79791: 'Reconquista', Q28208: 'Goryeo',
+  Q193292: 'Heian period', Q736839: 'Kamakura shogunate', Q163607: 'Angkor', Q234197: 'Srivijaya',
+  Q888574: 'Pagan kingdom', Q206789: 'Ghana Empire', Q209217: 'Great Zimbabwe', Q139377: 'Kingdom of Aksum',
+  Q309333: 'Mansa Musa', Q826781: 'Polynesian navigation', Q1052095: 'Mississippian culture',
+  Q478805: 'Ancestral Puebloans', Q333661: 'Cahokia', Q5308718: 'early modern period', Q133641: 'Age of Discovery',
+  Q18578423: 'voyages by Christopher Columbus', Q1225170: 'Magellan-Elcano expedition',
+  Q951383: 'The Portuguese discovery of the sea route to India', Q828435: 'Spanish conquest of the Aztec Empire',
+  Q636771: 'Spanish conquest of the Inca Empire', Q170603: 'New Spain', Q211435: 'Viceroyalty of Peru',
+  Q184716: 'European colonization of the Americas', Q179997: 'Thirteen Colonies', Q170604: 'New France',
+  Q767253: 'Columbian Exchange', Q1778604: 'spice trade', Q159766: 'Dutch East India Company',
+  Q323904: 'Portuguese India', Q656515: 'Global spread of the printing press', Q2577772: 'Wars of the Three Kingdoms',
+  Q1122859: 'Nanban trade period', Q1335343: 'Jesuit missions in China', Q214078: 'Scientific Revolution',
+  Q661566: 'Dutch Golden Age', Q4691908: 'Age of Revolution', Q18293488: 'British Agricultural Revolution',
+  Q2519192: 'Indian removal', Q48314: 'Battle of Waterloo', Q37068: 'Romanticism',
+  Q5775114: 'history of Australia (1788–1850)', Q472802: 'Treaty of Waitangi', Q169390: 'abolitionism',
+  Q487420: 'Slavery Abolition Act 1833', Q2001966: 'Company rule in India', Q83164: 'East India Company',
+  Q161078: 'urbanization', Q217200: 'Second Industrial Revolution', Q477862: 'history of rail transport',
+  Q12859788: 'steamship', Q188371: 'Great Irish Famine', Q25591101: 'Russian colonisation of Central Asia',
+  Q735349: 'Russian conquest of Siberia', Q13582: 'Berlin Conference', Q282843: 'Treaty Port',
+  Q864737: 'unequal treaties', Q787170: 'territorial evolution of the United States', Q193155: 'Louisiana Purchase',
+  Q474184: 'manifest destiny', Q153867: 'Triple Alliance', Q917435: 'July Crisis', Q186075: 'contemporary history',
+  Q199820: 'Paris Peace Conference', Q1320053: 'German-occupied Europe', Q1489259: 'superpower',
+  Q2354629: 'Malayan Emergency', Q52847: 'European Economic Community', Q1048268: 'European integration',
+  Q257758: 'protests of 1968', Q976887: "1954 Guatemalan coup d'état", Q191721: 'Bay of Pigs invasion',
+  Q2634334: 'post–World War II economic expansion', Q7181: 'globalization', Q75: 'Internet',
+  Q956129: 'Information Age', Q11188: 'world population', Q1853339: 'world energy supply and consumption',
+};
+// The items no reference read names, each with the review's memory alone (4 December 2026): the Muslim Brotherhood left
+// the list that day, VA5P naming it. Ordoliberalism (Q727480), MEM alone too, is an entry as a related one (the social
+// market economy is "influenced by" it), so it is not here, and memOnly below names it.
+const CANON_NO_ENTRY = {
+  Q193476: 'Pan-Arabism', Q317: 'dictatorship', Q4849975: 'balance of threat', Q302285: 'human security',
+  Q4698988: 'airpower', Q56506: 'Blitzkrieg', Q1283371: 'maneuver warfare',
+  Q2289477: "people's war", Q154605: 'total war', Q690689: 'Revolution in Military Affairs',
+  Q5953349: 'hybrid warfare', Q831550: 'attrition warfare', Q1194366: 'Deep operations',
+  Q1907788: 'massive retaliation', Q605189: 'flexible response', Q201538: 'Edward Said', Q87882: 'John H. Herz',
+  Q2663882: 'Graham T. Allison', Q186123: 'Francis Fukuyama', Q206460: 'Thomas Schelling', Q179910: 'Võ Nguyên Giáp',
+  Q5809: 'Che Guevara', Q3017939: 'David Galula',
+};
 test('canon: an item with no entry is one whose only reference is the review’s memory, and says so', () => {
   for (const [q, label] of Object.entries(CANON_NO_ENTRY)) {
     const i = CANON_BY_QID.get(q);
     assert.ok(i.label === label && !i.held && i.refs.every(c => c === 'MEM') && /no entry/.test(i.untagged), q);
   }
 });
-test('committed lake: every Tier 1 item of the canon list has its entry, its type and a tag of its kind, or is named untagged with its reason (F10)', () => {
-  const recs = lakeRecords(), index = read('lake/data/index.json'), rows = new Set(index.rows.map(r => r[0])), bad = [], untagged = {};
+// One way only (the second readers of 5 December 2026, their finding 10): an untagged item not named here, or a type
+// a row of CANON_TYPES or TYPE_OVERRIDES fixes and the lake does not hold, fails; an item named here that Wikidata has
+// since given a tag, or a type Wikidata's classes changed where no row fixes it, is said (t.diagnostic) for the next
+// pass, since an edit on Wikidata must not fail the suite.
+test('committed lake: every item of the canon list, of every tier, has its entry, its type and a tag of its kind, or is named untagged with its reason (F10)', async (t) => {
+  const { TYPE_OVERRIDES } = await import('../lake/scripts/types.mjs');
+  const recs = lakeRecords(), index = read('lake/data/index.json'), rows = new Set(index.rows.map(r => r[0])), bad = [], untagged = {}, untagged4 = {}, drift = [];
   for (const i of CANON) {
     const r = recs.get(i.q), at = `${i.q} ${i.label}`;
     // An item new to the lake whose only reference is the review's memory gives no mention, so it has an entry only
-    // when a module mentions it: the Muslim Brotherhood alone, which no reference read names (canon.mjs says so).
+    // when a module mentions it: those of CANON_NO_ENTRY, which no reference read names (canon.mjs says so).
     if (CANON_NO_ENTRY[i.q]) { if (r || rows.has(i.q)) bad.push(`${at}: an entry now; take it out of CANON_NO_ENTRY`); continue; }
     if (!r || !rows.has(i.q)) { bad.push(`${at}: no entry`); continue; }
     if (i.refs.some(c => c !== 'MEM') && !(r.tags.includes('Appears in:Master Index') && r.mentions.some(m => m.m === 'encyclopedia'))) bad.push(`${at}: appears in the Master Index’s own list`);
-    if (i.tier !== 1) continue;
-    if (r.type !== i.type) bad.push(`${at}: ${r.type}, not ${i.type}`);
+    if (r.type !== i.type) (CANON_TYPES[i.q] || TYPE_OVERRIDES[i.q] ? bad : drift).push(`${at}: ${r.type}, not ${i.type}`);
     for (const [g, v, ref] of i.tags) if (!r.tags.includes(`${g}:${v}`) || r.tn?.[`${g}:${v}`] !== canonNote(ref)) bad.push(`${at}: ${g}:${v}, with its reference`);
-    if (!r.tags.some(t => KIND_GROUPS.includes(t.slice(0, t.indexOf(':'))))) untagged[i.q] = r.name || r.label;
+    if (!r.tags.some(t => KIND_GROUPS.includes(t.slice(0, t.indexOf(':'))))) (i.tier === 1 && !NEW_4DEC.has(i.q) ? untagged : untagged4)[i.q] = r.name || r.label;
   }
   assert.deepEqual(bad, []);
-  assert.deepEqual(untagged, CANON_UNTAGGED, 'the untagged Tier 1 items, each named in CANON_UNTAGGED');
-  for (const q of Object.keys(CANON_UNTAGGED)) assert.ok(CANON_BY_QID.get(q).untagged?.length >= 20, `${q}: canon.mjs says why it is untagged`);
+  const unnamed = (got, list) => Object.fromEntries(Object.entries(got).filter(([q]) => !list[q]));
+  assert.deepEqual(unnamed(untagged, CANON_UNTAGGED), {}, 'every untagged Tier 1 item of the review is named in CANON_UNTAGGED');
+  assert.deepEqual(unnamed(untagged4, CANON_UNTAGGED_4DEC), {}, 'every untagged item of every other tier and of the lists of 4 December 2026 is named in CANON_UNTAGGED_4DEC');
+  for (const [list, got] of [[CANON_UNTAGGED, untagged], [CANON_UNTAGGED_4DEC, untagged4]]) for (const q of Object.keys(list)) if (!got[q]) drift.push(`${q} ${list[q]}: tagged now; take it out of the list`);
+  for (const d of drift) t.diagnostic(d);
+  for (const q of [...Object.keys(CANON_UNTAGGED), ...Object.keys(CANON_UNTAGGED_4DEC)]) assert.ok(CANON_BY_QID.get(q).untagged?.length >= 20, `${q}: canon.mjs says why it is untagged`);
   assert.ok(read('lake/data/manifest.json').modules.encyclopedia > 0, 'the manifest counts the list');
 });
 
@@ -1728,13 +2026,15 @@ test('committed lake: every body the canon list holds for a "Member of" tag is a
 });
 
 // Names the lake holds although Wikidata has moved them to its multilingual aliases, which the lake does not read
-// (build.mjs ALIAS_HOLD; the second reader, 26 November 2026: Linnaeus lost all six names at the --only bibliotheca
+// (build.mjs ALIAS_HOLD until 4 December 2026, aliases.mjs mulKept since; the second reader, 26 November 2026: Linnaeus lost all six names at the --only bibliotheca
 // recount, and the Origin "The Origin of Species", so the Master Index's name search no longer found "Linnæus").
 // And a held label keeps the general concept's name out of a canon item's names (Q7234129 is postcolonial IR, not
 // postcolonialism, Q265425).
 test('committed lake: names held against Wikidata’s move to multilingual aliases, and a canon label held apart from the concept’s', () => {
   const recs = lakeRecords();
-  assert.match(text('lake/scripts/build.mjs'), /recordAliases\([^\n]*aliasHold\.get\(q\)/);
+  // Since 4 December 2026 by the rule (aliases.mjs mulKept), not by hand (ALIAS_HOLD): a name the record held that
+  // Wikidata gives only as a mul alias, in Latin script, is kept.
+  assert.match(text('lake/scripts/build.mjs'), /recordAliases\([^\n]*\[\.\.\.mulNames\(q, e\)/);
   for (const n of ['Carolo Linnaeo', 'Carl von Linnaeus', 'Carl Linnæus', 'Carolus a Linné', 'Karl von Linné', 'Linnæus']) assert.ok(recs.get('Q1043').aliases.includes(n), `Linnaeus: ${n}`);
   assert.ok(recs.get('Q20124').aliases.includes('The Origin of Species'));
   const pc = recs.get('Q7234129');
@@ -1760,7 +2060,8 @@ test('committed lake: three labels and two alias lists held against vandalised W
     const r = recs.get(q);
     if (r) assert.equal(r.label, label, q);
   }
-  for (const q of ['Q18071930', 'Q834456']) assert.ok(src.includes(`q: '${q}', names: [`), `${q}: in ALIAS_OVERRIDES`);
+  // ALIAS_OVERRIDES has been in aliases.mjs since 5 December 2026, so the Bibliotheca cast reads it too.
+  for (const q of ['Q18071930', 'Q834456']) assert.ok(text('lake/scripts/aliases.mjs').includes(`q: '${q}', names: [`), `${q}: in ALIAS_OVERRIDES`);
   const kobani = recs.get('Q18071930'), sars = recs.get('Q834456');
   if (kobani) {
     for (const n of ['Siege of Kobani', 'Siege of Kobane', 'Battle of Kobanê', 'Battle of Kobani', 'Battle of Kobane']) assert.ok(kobani.aliases.includes(n), `Kobanî: ${n}`);
@@ -1826,4 +2127,486 @@ test('committed lake: one description held against a Wikidata description of ano
   if (r) assert.doesNotMatch(r.desc || '', /French Revolutionary/);
   const row = read('lake/data/index.json').rows.find(x => x[0] === 'Q4677308');
   if (row) assert.doesNotMatch(row[3], /French Revolutionary/);
+});
+
+/* ------------------------------------------------- beliefs: stage IP-0 of VM-IDEOLOGY-PATTERNS-ASSESSMENT.md (4 December 2026) */
+// lake/scripts/beliefs.mjs: P140, P112, P737, P279 with P361, P1317 and P102's years, read for persons, parties and ideas.
+// The entities below are Wikidata's statements as read on 4 December 2026 (scratchpad mi-block/rel, the religions block's
+// readings, and mi-block/buildA/wd.json), trimmed to the properties the rules read: Vyasa, John Stuart Mill, Adolf Hitler,
+// Lech Wałęsa, Joseph Stalin, anti-communism, communism, Al-Ghazali, the CPSU, and five religions. r is the rank, v the
+// value, t a time and its precision, s a snak with no value, ref the first reference's properties.
+const BELIEF_READ = {
+  "Q330521":{"P31":[{"r":"n","v":"Q21070568"}],"P569":[{"r":"n","s":"somevalue"}],"P570":[{"r":"n","s":"somevalue","ref":"P1417"}],"P1317":[{"r":"n","t":["-1500-00-00T00:00:00Z",7]}],"P140":[{"r":"n","v":"Q9089","ref":"P143"}]},
+  "Q50020":{"P31":[{"r":"n","v":"Q5","ref":"P248+P268+P813"}],"P569":[{"r":"p","t":["+1806-05-20T00:00:00Z",11],"ref":"P248+P813"}],"P570":[{"r":"p","t":["+1873-05-08T00:00:00Z",11],"ref":"P248+P813"},{"r":"p","t":["+1873-05-07T00:00:00Z",11],"ref":"P248+P4342+P813"}],"P1317":[{"r":"n","t":["+1900-01-01T00:00:00Z",9],"ref":"P248+P650+P813"}]},
+  "Q352":{"P31":[{"r":"n","v":"Q5","ref":"P248+P268+P813"}],"P569":[{"r":"n","t":["+1889-04-20T00:00:00Z",11],"ref":"P248+P268+P813"}],"P570":[{"r":"n","t":["+1945-04-30T00:00:00Z",11],"ref":"P248+P813"}],"P140":[{"r":"p","s":"somevalue"},{"r":"n","v":"Q691253"},{"r":"n","v":"Q1841"}],"P102":[{"r":"n","v":"Q631205","P580":"+1919-09-12T00:00:00Z","P582":"+1920-02-24T00:00:00Z","ref":"P212+P577+P1476"},{"r":"n","v":"Q7320","P580":"+1920-02-24T00:00:00Z","ref":"P143"}],"P1142":[{"r":"n","v":"Q7310"},{"r":"n","v":"Q22649"},{"r":"n","v":"Q698752"},{"r":"n","v":"Q182121"},{"r":"n","v":"Q584475"},{"r":"n","v":"Q4327314","ref":"P143+P4656"},{"r":"n","v":"Q6468810","ref":"P143+P4656"}]},
+  "Q444":{"P31":[{"r":"n","v":"Q5","ref":"P248+P268+P813"}],"P569":[{"r":"n","t":["+1943-09-29T00:00:00Z",11],"ref":"P854"}],"P570":[],"P140":[{"r":"n","v":"Q9592","ref":"P143"}],"P1142":[{"r":"n","v":"Q7174"},{"r":"n","v":"Q182121"}]},
+  "Q855":{"P31":[{"r":"n","v":"Q5","ref":"P248+P268+P813"}],"P569":[{"r":"p","t":["+1878-12-18T00:00:00Z",11],"ref":"P248+P813"},{"r":"n","t":["+1879-12-21T00:00:00Z",11],"ref":"P248+P813"}],"P570":[{"r":"n","t":["+1953-03-05T00:00:00Z",11],"ref":"P248+P813"}],"P102":[{"r":"n","v":"Q79854","P580":"+1912-01-01T00:00:00Z","P582":"+1953-03-05T00:00:00Z"},{"r":"n","v":"Q2069833","P580":"+1898-08-01T00:00:00Z","P582":"+1903-00-00T00:00:00Z"},{"r":"n","v":"Q204911","P580":"+1901-10-01T00:00:00Z","P582":"+1903-01-01T00:00:00Z"},{"r":"n","v":"Q1774814","P580":"+1903-01-01T00:00:00Z","P582":"+1912-01-01T00:00:00Z"}]},
+  "Q182121":{"P31":[{"r":"n","v":"Q12909644"},{"r":"n","v":"Q2738074","ref":"P143+P813+P4656"}],"P279":[],"P361":[{"r":"n","v":"Q5507447"}],"P461":[{"r":"n","v":"Q6186"},{"r":"n","v":"Q11455599"},{"r":"n","v":"Q389647"}]},
+  "Q6186":{"P31":[{"r":"n","v":"Q12909644"},{"r":"n","v":"Q273005"}],"P279":[{"r":"n","v":"Q7272"}],"P461":[{"r":"n","v":"Q182121"}]},
+  "Q9546":{"P31":[{"r":"n","v":"Q5","ref":"P248+P268+P813"}],"P570":[{"r":"p","t":["+1111-12-19T00:00:00Z",11],"ref":"P143"},{"r":"n","t":["+1111-00-00T00:00:00Z",9],"ref":"P248+P1480"}],"P140":[{"r":"n","v":"Q432"},{"r":"n","v":"Q483654"},{"r":"n","v":"Q9603"},{"r":"n","v":"Q539918","ref":"P854"}]},
+  "Q79854":{"P31":[{"r":"n","v":"Q233591"}],"P112":[{"r":"n","v":"Q1394","ref":"P143"}]},
+  "Q842798":{"P31":[{"r":"n","v":"Q123129246"}],"P279":[{"r":"n","v":"Q5043"},{"r":"n","v":"Q2711500"}],"P361":[]},
+  "Q483654":{"P31":[{"r":"n","v":"Q1192063"}],"P279":[{"r":"n","v":"Q432"}],"P361":[]},
+  "Q23540":{"P31":[{"r":"n","v":"Q123129246"},{"r":"n","v":"Q6957341"}],"P279":[{"r":"n","v":"Q842798"}],"P361":[]},
+  "Q5043":{"P31":[{"r":"n","v":"Q6957341","ref":"P248+P304"},{"r":"n","v":"Q47280"},{"r":"n","v":"Q9174","ref":"P854+P1065+P2960"},{"r":"n","v":"Q19842652","ref":"P854+P1065+P2960"}],"P279":[{"r":"n","v":"Q47280"}],"P361":[]},
+  "Q432":{"P31":[{"r":"n","v":"Q6957341"}],"P279":[{"r":"n","v":"Q47280"}],"P361":[]}
+};
+const rank = { p: 'preferred', n: 'normal', d: 'deprecated' };
+const wdEntity = q => {
+  const e = BELIEF_READ[q];
+  if (!e) return null;
+  const qual = (p, t) => (t ? { [p]: [{ datavalue: { value: { time: t } } }] } : {});
+  return { id: q, claims: Object.fromEntries(Object.entries(e).map(([p, list]) => [p, list.map(c => ({ rank: rank[c.r],
+    mainsnak: c.s ? { snaktype: c.s } : { snaktype: 'value', datavalue: { value: c.v ? { id: c.v } : { time: c.t[0], precision: c.t[1] } } },
+    qualifiers: { ...qual('P580', c.P580), ...qual('P582', c.P582) },
+    references: c.ref ? [{ snaks: Object.fromEntries(c.ref.split('+').map(x => [x, []])) }] : [] }))])) };
+};
+const NAMES = { Q691253: 'Positive Christianity', Q1841: 'Catholicism', Q9592: 'Catholic Church', Q9089: 'Hinduism', Q432: 'Islam', Q483654: 'Sunni Islam', Q9603: 'Sufism', Q539918: 'Ash\'ari', Q1394: 'Vladimir Lenin', Q5043: 'Christianity', Q842798: 'Western Christianity' };
+const nameOfQ = q => NAMES[q] || null;
+
+test('beliefs: religion, founder and influences become tags that say where they come from; no living person’s religion', async () => {
+  const B = await import('../lake/scripts/beliefs.mjs');
+  // Hitler (dead): two values and an unknown value as the preferred statement, none referenced.
+  const hitler = B.beliefTags(wdEntity('Q352'), 'person', nameOfQ);
+  assert.deepEqual(hitler.map(([t]) => t), ['Religion or worldview:Positive Christianity', 'Religion or worldview:Catholicism']);
+  for (const [, note] of hitler) assert.equal(note, 'Wikidata, religion or worldview (P140): no reference there, so unverified; Wikidata’s preferred statement is an unknown value');
+  // Wałęsa, born 1943 and living: no religion shown, though Wikidata gives one.
+  assert.equal(B.living(wdEntity('Q444')), true);
+  assert.deepEqual(B.beliefTags(wdEntity('Q444'), 'person', nameOfQ), []);
+  // Al-Ghazali: four values; Ash'ari's statement has a reference (a URL), the others none.
+  const ghazali = B.beliefTags(wdEntity('Q9546'), 'person', nameOfQ);
+  assert.deepEqual(ghazali.map(([t]) => t), ['Religion or worldview:Islam', 'Religion or worldview:Sunni Islam', 'Religion or worldview:Sufism', 'Religion or worldview:Ash\'ari']);
+  assert.match(ghazali[3][1], /: referenced there$/);
+  assert.match(ghazali[0][1], /no reference there, so unverified$/);
+  // A party's founder (the CPSU: Lenin, imported from a Wikimedia project only, so unreferenced).
+  assert.deepEqual(B.beliefTags(wdEntity('Q79854'), 'party', nameOfQ), [['Founded by:Vladimir Lenin', 'Wikidata, founded by (P112): no reference there, so unverified']]);
+  // Read for persons, parties, ideas and churches only: a war gets none.
+  assert.deepEqual(B.beliefTags(wdEntity('Q352'), 'conflict', nameOfQ), []);
+});
+
+test('beliefs: a party membership keeps its years, and one with none stays undated', async () => {
+  const { spans, spanOf } = await import('../lake/scripts/beliefs.mjs');
+  const stalin = spans(wdEntity('Q855'), 'P102');
+  assert.equal(stalin.get('Q79854'), '1912–1953');
+  assert.equal(stalin.get('Q2069833'), '1898–1903');
+  const hitler = spans(wdEntity('Q352'), 'P102');
+  assert.equal(hitler.get('Q631205'), '1919–1920');
+  assert.equal(hitler.get('Q7320'), 'from 1920', 'a start and no end: never "lifelong"');
+  assert.equal(spanOf({ qualifiers: {} }), '');
+  assert.equal(spanOf({ qualifiers: { P582: [{ datavalue: { value: { time: '+0610-00-00T00:00:00Z' } } }] } }), 'until 610');
+  assert.equal(spanOf({ qualifiers: { P580: [{ datavalue: { value: { time: '-0500-00-00T00:00:00Z' } } }] } }), 'from 500 BC');
+});
+
+test('beliefs: a floruit is shown only inside a known life, and gives the century where nothing else does', async () => {
+  const { floruitClaim } = await import('../lake/scripts/beliefs.mjs');
+  const vyasa = floruitClaim(wdEntity('Q330521'));
+  assert.ok(vyasa, 'Vyasa: birth and death unknown, floruit 15th century BC');
+  assert.equal(centuryTag(vyasa), 'Century:15th century BC');
+  assert.equal(floruitClaim(wdEntity('Q50020')), null, 'Mill: floruit 1900, after his death in 1873');
+  assert.equal(floruitClaim(wdEntity('Q352')), null, 'no floruit, none shown');
+});
+
+// "Anti-X never counts as X" (the assessment's IP-0 row): membership of a family is decided by Wikidata ID alone, walking
+// P279 (and P361 from a religion) upward, never P461 "opposite of", never a word in a label.
+test('beliefs: anti-X never counts as X; a branch reaches its family by Wikidata ID', async () => {
+  const { inFamily, holds, branchesOf, branchTags } = await import('../lake/scripts/beliefs.mjs');
+  // Anti-communism is "opposite of" communism (P461) and part of something else (P361): never communism.
+  assert.equal(inFamily('Q182121', 'Q6186', wdEntity), false);
+  assert.equal(inFamily('Q182121', 'Q6186', wdEntity, { p361: true }), false);
+  // Hitler and Wałęsa hold anti-communism (P1142): neither is in the communism family.
+  assert.equal(holds(wdEntity('Q352'), 'Q6186', wdEntity), false);
+  assert.equal(holds(wdEntity('Q444'), 'Q6186', wdEntity), false);
+  // An entity whose only way to X is P461 is not in X's family.
+  const only461 = q => (q === 'Q1' ? { claims: { P461: [{ rank: 'normal', mainsnak: { datavalue: { value: { id: 'Q2' } } } }] } } : null);
+  assert.equal(inFamily('Q1', 'Q2', only461, { p361: true }), false);
+  // Protestantism → Western Christianity → Christianity; Sunni Islam → Islam; Al-Ghazali holds Islam through Sunni Islam.
+  assert.equal(inFamily('Q23540', 'Q5043', wdEntity), true);
+  assert.equal(inFamily('Q483654', 'Q432', wdEntity), true);
+  assert.equal(holds(wdEntity('Q9546'), 'Q432', wdEntity), true);
+  assert.deepEqual(branchesOf('Q23540', wdEntity, { isTarget: q => ['Q842798', 'Q5043'].includes(q) }), [['Q842798', 'P279'], ['Q5043', 'P279']]);
+  assert.deepEqual(branchTags('Q23540', wdEntity, nameOfQ, { isTarget: q => ['Q842798', 'Q5043'].includes(q) }).map(([t]) => t), ['Branch of:Western Christianity', 'Branch of:Christianity']);
+  // A class the lake does not hold ends the walk: Christianity's P279 (Abrahamic religion) is no entry here.
+  assert.deepEqual(branchesOf('Q5043', wdEntity, { isTarget: q => q === 'Q5043' }), []);
+});
+
+// The second readers of 5 December 2026 (their finding 14): the cases the rule names and no test held. Made-up entities
+// (Q90…), not readings of Wikidata.
+test('beliefs: no family by a P461 link or a word in a label, none by P361 from a non-religion, and an ended belief held no longer', async () => {
+  const { inFamily, holds, branchTags, heldValues } = await import('../lake/scripts/beliefs.mjs');
+  const st = (v, q = {}) => ({ rank: 'normal', mainsnak: { snaktype: 'value', datavalue: { value: { id: v } } }, qualifiers: Object.fromEntries(Object.entries(q).map(([p, t]) => [p, [{ datavalue: { value: { time: t } } }]])), references: [] });
+  const E = {
+    // "non-communism": its only links to communism (Q90) are P461 and the word in its label.
+    Q91: { id: 'Q91', labels: { en: { value: 'non-communism' } }, claims: { P461: [st('Q90')] } },
+    Q90: { id: 'Q90', labels: { en: { value: 'communism' } }, claims: {} },
+    // "anti-clericalism" (an idea, no religion) is part of (P361) a church Q92: walked only when P361 is asked for.
+    Q93: { id: 'Q93', labels: { en: { value: 'anti-clericalism' } }, claims: { P361: [st('Q92')] } },
+    Q92: { id: 'Q92', claims: {} },
+    // A person who held religion Q92 until 1817 and Q94 from 1817; a member of party Q95 until 1920.
+    Q96: { id: 'Q96', claims: { P140: [st('Q92', { P582: '+1817-00-00T00:00:00Z' }), st('Q94', { P580: '+1817-00-00T00:00:00Z' })], P102: [st('Q95', { P582: '+1920-00-00T00:00:00Z' })] } },
+    Q94: { id: 'Q94', claims: {} },
+  };
+  const of = q => E[q] || null, names = { Q90: 'Communism', Q92: 'The church', Q94: 'Anglicanism' }, name = q => names[q] || null;
+  assert.equal(inFamily('Q91', 'Q90', of), false, 'P461 is never walked');
+  assert.equal(inFamily('Q91', 'Q90', of, { p361: true }), false, 'and a word in a label counts for nothing');
+  assert.deepEqual(branchTags('Q91', of, name, { isTarget: () => true, p361: true }), []);
+  // The build asks for P361 only from a religion of the canon list (build.mjs): from an idea the walk is P279 alone.
+  assert.deepEqual(branchTags('Q93', of, name, { isTarget: () => true }), [], 'P361 from a non-religion is not walked');
+  assert.match(text('lake/scripts/build.mjs'), /p361: canonItem\?\.list === 'religions' \}/, 'the build walks P361 only from a religion of the canon list');
+  // An ended religion: no tag, and holds() says the person holds it no longer.
+  assert.deepEqual(heldValues(of('Q96'), 'P140'), ['Q94']);
+  assert.equal(holds(of('Q96'), 'Q92', of), false, 'Q92 ended in 1817');
+  assert.equal(holds(of('Q96'), 'Q94', of), true);
+  assert.equal(holds(of('Q96'), 'Q95', of, ['P102']), false, 'a party membership that ended');
+});
+
+// The second readers of 5 December 2026 (their finding 12): a religion the person left is no "Religion or worldview"
+// tag, so the facet does not count Disraeli (Judaism until 1817, Wikidata) among Jews; the relation keeps it with its years.
+test('beliefs: a religion Wikidata dates as ended gives no tag; one with no end, or a start only, still does', async () => {
+  const B = await import('../lake/scripts/beliefs.mjs');
+  const st = (v, q = {}) => ({ rank: 'normal', mainsnak: { snaktype: 'value', datavalue: { value: { id: v } } }, qualifiers: Object.fromEntries(Object.entries(q).map(([p, t]) => [p, [{ datavalue: { value: { time: t } } }]])), references: [] });
+  const dead = { P570: [st(null, {})].map(c => ({ ...c, mainsnak: { snaktype: 'value', datavalue: { value: { time: '+1881-04-19T00:00:00Z', precision: 11 } } } })) };
+  const e = { id: 'Q97', claims: { ...dead, P140: [st('Q92', { P582: '+1817-00-00T00:00:00Z' }), st('Q94', { P580: '+1817-00-00T00:00:00Z' }), st('Q98')] } };
+  const name = q => ({ Q92: 'Judaism', Q94: 'Anglicanism', Q98: 'Christianity' }[q] || null);
+  assert.deepEqual(B.beliefTags(e, 'person', name).map(([t]) => t), ['Religion or worldview:Anglicanism', 'Religion or worldview:Christianity']);
+  assert.equal(B.ended([st('Q92', { P582: '+1817-00-00T00:00:00Z' })]), true);
+  assert.equal(B.ended([st('Q92', { P582: '+1817-00-00T00:00:00Z' }), st('Q92', { P580: '+1830-00-00T00:00:00Z' })]), false, 'held again later: not ended');
+  assert.equal(B.ended([]), false);
+  // One that ends in the year of death was held to the end: the tag stays (Muhammad, Islam 610–632, died 632).
+  const life = { id: 'Q99', claims: { P570: [{ rank: 'normal', mainsnak: { snaktype: 'value', datavalue: { value: { time: '+0632-06-08T00:00:00Z', precision: 11 } } } }], P140: [st('Q92', { P580: '+0570-00-00T00:00:00Z', P582: '+0610-00-00T00:00:00Z' }), st('Q94', { P580: '+0610-00-00T00:00:00Z', P582: '+0632-00-00T00:00:00Z' })] } };
+  assert.equal(B.lifeEndOf(life), 632);
+  assert.deepEqual(B.beliefTags(life, 'person', name).map(([t]) => t), ['Religion or worldview:Anglicanism'], 'the one held until death stays; the one left in 610 goes');
+  assert.equal(B.lifeEndOf({ claims: { P570: [{ rank: 'normal', mainsnak: { snaktype: 'value', datavalue: { value: { time: '-0322-00-00T00:00:00Z', precision: 9 } } } }] } }), -322);
+});
+test('committed lake: Disraeli carries no Judaism tag; his relation keeps it, until 1817', (t) => {
+  if (!afterFullBuild(t)) return;
+  const r = lakeRecords().get('Q82006');
+  assert.ok(!r.tags.includes('Religion or worldview:Judaism'), 'no tag for a religion he left');
+  assert.ok(r.tags.includes('Religion or worldview:Anglicanism'));
+  assert.ok((r.rel['Religion or worldview'] || []).some(([q, , span]) => q === 'Q9268' && span === 'until 1817'), 'the relation keeps it, with its years');
+  // No Religion or worldview tag in the lake comes from statements that all ended before the death (Muhammad's Islam,
+  // 610–632, is held to his death in 632, and stays).
+  const bad = [], yr = s => { const m = /(\d+)( BC)?$/.exec(s); return m ? (m[2] ? -m[1] : +m[1]) : null; };
+  for (const x of lakeRecords().values()) for (const tg of x.tags) {
+    const m = tg.startsWith('Religion or worldview:') && /\(P140\), ([^:]+):/.exec(x.tn?.[tg] || '');
+    if (!m) continue;
+    const spans = m[1].split(', '), end = x.facts?.died || x.facts?.dissolved, died = end ? parseInt(end, 10) : null;
+    if (spans.every(s => /–|^until /.test(s)) && (died === null || Math.max(...spans.map(yr)) < died)) bad.push(`${x.q} ${tg} ${m[1]}`);
+  }
+  assert.deepEqual(bad.slice(0, 10), []);
+  assert.ok(lakeRecords().get('Q9458')?.tags.includes('Religion or worldview:Islam'), 'Muhammad keeps Islam, held to his death');
+});
+
+// The committed lake, after the build of 4 December 2026 that reads them: the tags are there, each with where it comes
+// from, and no "Branch of" makes an "anti-", "counter-", "criticism of", "opposition to", "-phobia" or "-sentiment"
+// entry a member of a family whose own name is not one.
+const ANTI = /^(anti[-\s]?|counter-|criticism of |opposition to )|(phobia|sentiment)$/i;
+test('committed lake: beliefs read from Wikidata, each tag with its source, and no anti-X in X’s family', () => {
+  const recs = lakeRecords(), groups = ['Religion or worldview', 'Founded by', 'Influenced by', 'Branch of'], seen = {}, bad = [];
+  for (const r of recs.values()) for (const t of r.tags) {
+    const g = t.slice(0, t.indexOf(':'));
+    if (!groups.includes(g)) continue;
+    seen[g] = (seen[g] || 0) + 1;
+    if (!/^Wikidata, [a-z ]+ \(P\d+\)/.test(r.tn?.[t] || '')) bad.push(`${r.q} ${t}: says where it comes from`);
+    if (g === 'Religion or worldview' && r.type === 'person' && !r.facts.died && parseInt(r.facts.born, 10) >= 1906) bad.push(`${r.q} ${t}: a living person's religion`);
+    // An entry against X is never a branch of X (anti-communism of communism); it may be a branch of something else
+    // (counter-insurgency of military strategy).
+    const against = r.label.replace(ANTI, '').toLowerCase(), value = t.slice(g.length + 1).toLowerCase();
+    if (g === 'Branch of' && ANTI.test(r.label) && !ANTI.test(value) && (value.includes(against) || against.includes(value))) bad.push(`${r.q} ${r.label}: ${t}`);
+  }
+  assert.deepEqual(bad.slice(0, 20), []);
+  for (const g of groups) assert.ok(seen[g] > 0, `some entries carry ${g}`);
+  // The religions of the canon list reach their families: Protestantism is a branch of Christianity.
+  assert.ok(recs.get('Q23540')?.tags.includes('Branch of:Christianity'), 'Protestantism: Branch of:Christianity');
+  // Stalin's party membership keeps its years beside the party.
+  assert.ok((recs.get('Q855')?.rel.Party || []).some(([q, , span]) => q === 'Q79854' && span === '1912–1953'), 'Stalin: the CPSU, 1912–1953');
+});
+
+// A document of VM's canon list carries "Primary source on:<subject>" by the PSS's rule A2 (4 December 2026), in the group
+// Bibliotheca's judgements file also fills (source-links.mjs). The build's source-links step takes away and gives again
+// only that file's tags: the first full build of that day lost all 38 of the list's, so the step now leaves a tag whose
+// note is the canon list's, and does not give it the file's note.
+test('source links: a canon document keeps its "Primary source on" tag and its note through the source-links step', async () => {
+  const { applySourceLinks } = await import('../lake/scripts/source-links.mjs');
+  const note = canonNote('PSS (VM-PRIMARY-SOURCES-SUGGESTIONS.md), part A2, step 1 ACT; judged by an AI model (Claude) under that rule; no person checked it');
+  const doc = { q: 'Q157506', label: 'Ninety-five Theses', tags: ['Type:Topic', 'Primary source on:Protestant Reformation', 'Primary source on:Old judgement'], tn: { 'Primary source on:Protestant Reformation': note, 'Primary source on:Old judgement': 'a note of the file' } };
+  const records = new Map([['Q157506', doc]]);
+  applySourceLinks(records, { file: { links: [] }, shelf: { books: [] } });
+  assert.deepEqual(doc.tags, ['Type:Topic', 'Primary source on:Protestant Reformation'], 'the file’s old tag goes, the list’s stays');
+  assert.deepEqual(doc.tn, { 'Primary source on:Protestant Reformation': note });
+  // The committed lake: each of the list's document tags is on its entry with the list's note.
+  const recs = lakeRecords(), bad = [];
+  for (const i of CANON) for (const [g, v, ref] of i.tags) if (g === 'Primary source on' && recs.has(i.q) && recs.get(i.q).tn?.[`${g}:${v}`] !== canonNote(ref)) bad.push(`${i.q} ${g}:${v}`);
+  assert.deepEqual(bad, []);
+});
+
+// ---- The Master Index block of 4 December 2026, builder B: names, positions and the books (scratchpad
+// mi-block-decisions.json, decided under the owner's word of 20 November, WR-22).
+// A. Shown names: the two IR schools named as Liberalism (international relations) is; their School values stay.
+test('canon: Realism and Constructivism are shown by their international-relations names, their School values unchanged', () => {
+  const held = new Map(CANON_LABELS.map(x => [x.q, x]));
+  assert.equal(held.get('Q471183')?.label, 'Realism (international relations)');
+  assert.equal(held.get('Q1783023')?.label, 'Constructivism (international relations)');
+  for (const q of ['Q471183', 'Q1783023']) assert.equal(held.get(q).read, '2026-12-04', q);
+  assert.ok(THINKER_TAGS_HAVE('School:Realism') && THINKER_TAGS_HAVE('School:Constructivism'), 'thinkers.mjs gives the School values as before');
+});
+const THINKER_TAGS_HAVE = t => text('lake/scripts/thinkers.mjs').includes(`'${t}'`);
+test('committed lake: the IR schools carry their held names and still their School value; every realist is found under School:Realism', (t) => {
+  if (!afterFullBuild(t)) return;
+  const recs = lakeRecords();
+  assert.equal(recs.get('Q471183').label, 'Realism (international relations)');
+  assert.ok(recs.get('Q471183').tags.includes('School:Realism'));
+  assert.equal(recs.get('Q1783023').label, 'Constructivism (international relations)');
+  assert.ok(recs.get('Q1783023').tags.includes('School:Constructivism'));
+  // Hobbes and Machiavelli keep it; Max Weber (Q9387) is no realist since the doubtful tags of 4 December 2026 (canon.mjs,
+  // his entry, and the test of his below). The QID first written here, Q41568, is Michel de Montaigne, who never had it.
+  for (const q of ['Q37621', 'Q1399']) if (recs.has(q)) assert.ok(recs.get(q).tags.includes('School:Realism'), `${q} keeps School:Realism`);
+  // The name search still finds the school by "realism" (the row's label holds the word).
+  const row = read('lake/data/index.json').rows.find(r => r[0] === 'Q471183');
+  assert.match(row[1], /realism/i);
+  // The Bibliotheca source links name the subject by its entry's label (bibliotheca/data/source-links.json).
+  assert.ok(!text('bibliotheca/data/source-links.json').includes('"Realism"'), 'source-links.json holds the held name, not the bare "Realism"');
+});
+
+// A. Shared aliases that mislead (F8): ALIAS_DROP in aliases.mjs, applied by the build and the cast alike.
+test('aliases: ALIAS_DROP takes the 17 misleading shared names, by QID, from Wikidata’s six and from a canon item’s reviewed names', async () => {
+  const { ALIAS_DROP, dropsAlias } = await import('../lake/scripts/aliases.mjs');
+  assert.equal(ALIAS_DROP.length, 17);
+  for (const r of ALIAS_DROP) assert.ok(/^Q\d+$/.test(r.q) && r.alias && r.why.length >= 40 && r.read === '2026-12-04', `${r.q} ${r.alias}`);
+  assert.deepEqual(ALIAS_DROP.map(r => `${r.q} ${r.alias}`).sort(), ['Q37643 Iraq War', 'Q82664 Gulf War', 'Q7876201 libertarianism', 'Q6991797 new democracy', 'Q108659011 democracy', 'Q136289912 Sudan', 'Q237 Papal State', 'Q4260079 Operation Storm', 'Q85790932 1965', 'Q55138224 1965', 'Q3553285 1965', 'Q3289301 Honduran general election, 2005', 'Q1396131 el pepe', 'Q380982 el pepe', 'Q524272 Operation R', 'Q16000109 Kingdom of Israel', 'Q2002064 STrategic Arms Reduction Treaty'].sort());
+  assert.equal(dropsAlias('Q37643', 'iraq war'), true, 'any case');
+  assert.equal(dropsAlias('Q545449', 'Iraq War'), false, 'the other entry keeps its name');
+  assert.deepEqual(recordAliases(['Iraq War', 'First Iraq War', 'Gulf War I'], 'Gulf War', [], null, 'Q37643'), ['First Iraq War', 'Gulf War I']);
+  assert.deepEqual(recordAliases(['Iraq War', 'First Iraq War'], 'Gulf War', [], null), ['Iraq War', 'First Iraq War'], 'without the QID nothing is dropped');
+  assert.deepEqual(recordAliases([], 'Gulf War', [], ['Iraq War', 'Gulf War I'], 'Q37643'), ['Gulf War I'], 'a reviewed name too');
+  assert.deepEqual(recordAliases(['a', 'b', 'c', 'd', 'e', 'f', 'Iraq War'], 'Gulf War', [], null, 'Q37643'), ['a', 'b', 'c', 'd', 'e', 'f'], 'after the cut: no seventh name comes in');
+  assert.match(text('lake/scripts/build.mjs'), /recordAliases\([^\n]*CANON_BY_QID\.get\(q\)\?\.aliases \?\? aliasOverride\.get\(q\), q\)/);
+  assert.match(text('lake/scripts/build.mjs'), /ALIAS_DROP \$\{q\} "\$\{alias\}": Wikidata no longer holds it/);
+});
+test('committed lake: no entry holds a name ALIAS_DROP takes from it', async (t) => {
+  if (!afterFullBuild(t)) return;
+  const { ALIAS_DROP } = await import('../lake/scripts/aliases.mjs');
+  const recs = lakeRecords(), rows = new Map(read('lake/data/index.json').rows.map(r => [r[0], r])), bad = [];
+  for (const { q, alias } of ALIAS_DROP) {
+    const r = recs.get(q);
+    if (r && [r.label, r.name, ...r.aliases].some(n => String(n || '').toLowerCase() === alias.toLowerCase())) bad.push(`${q} ${alias}`);
+    if ((rows.get(q)?.[5] || []).some(n => String(n).toLowerCase() === alias.toLowerCase())) bad.push(`${q} row ${alias}`);
+  }
+  assert.deepEqual(bad, []);
+});
+
+// C. The small points: Wikidata's multilingual aliases by rule, not by hand; Montesquieu's label pinned.
+test('aliases: a name the record held that Wikidata moved to mul is kept, in Latin script only, and no other mul name comes in', async () => {
+  const { mulKept } = await import('../lake/scripts/aliases.mjs');
+  assert.deepEqual(mulKept([], ['Linnæus', 'Карл Линней', 'Carl von Linnaeus', 'Maks Veber'], ['Linnæus', 'Carl von Linnaeus', 'Карл Линней']), ['Linnæus', 'Carl von Linnaeus']);
+  assert.deepEqual(mulKept(['The origin of species'], ['The Origin of Species'], ['The Origin of Species']), ['The Origin of Species']);
+  assert.deepEqual(mulKept([], ['Maks Veber'], []), [], 'a mul name the record never held is not read');
+  assert.deepEqual(mulKept(['Linnæus'], ['Linnæus'], ['Linnæus']), [], 'still English: Wikidata’s own six give it');
+  const src = text('lake/scripts/build.mjs');
+  assert.ok(!/const ALIAS_HOLD = \[/.test(src), 'ALIAS_HOLD is gone: the names come by the rule');
+  assert.match(src, /recordAliases\([^\n]*\[\.\.\.mulNames\(q, e\)/);
+});
+test('committed lake: Montesquieu keeps his label, from Wikipedia’s title (Wikidata gives only a mul label)', () => {
+  assert.equal(lakeRecords().get('Q15975')?.label, 'Montesquieu');
+});
+
+// B. Political positions from evidence (F7): Wikidata P1387 filed by the table, ParlGov's score beside it.
+test('positions: the table files Wikidata’s alignments under the five positions, centre-left under Left and centre-right under Right, the rest as the source’s word', async () => {
+  const P = await import('../lake/scripts/positions.mjs');
+  assert.deepEqual(P.POSITIONS, ['Far left', 'Left', 'Centre', 'Right', 'Far right']);
+  assert.equal(P.alignmentValue('Q737014'), 'Left');
+  assert.equal(P.alignmentValue('Q844072'), 'Right');
+  assert.equal(P.alignmentValue('Q204481'), 'Far right');
+  assert.equal(P.alignmentValue('Q127869500'), 'Far right');
+  assert.equal(P.alignmentValue('Q1129409'), 'Far left');
+  assert.equal(P.alignmentValue('Q1030814'), 'Big tent (Wikidata)');
+  assert.equal(P.alignmentValue('Q3289782'), 'Syncretic politics (Wikidata)');
+  assert.equal(P.alignmentValue('Q15141601'), 'Radical left (Wikidata)');
+  assert.equal(P.alignmentValue('Q852739'), null, 'national conservatism, off the property’s list: not shown');
+  assert.equal(P.POSITION_READ, '2026-12-04');
+  const claim = (v, extra = {}) => ({ rank: 'normal', mainsnak: { datavalue: { value: { id: v } } }, ...extra });
+  const labelOf = q => ({ Q328: 'English Wikipedia' }[q] || null);
+  const imported = { references: [{ snaks: { P143: [{ datavalue: { value: { id: 'Q328' } } }], P813: [{ datavalue: { value: { time: '+2020-01-01T00:00:00Z' } } }] } }] };
+  // A party: centre-left from 2005, imported from English Wikipedia, filed under Left with its note.
+  const party = { id: 'Q1', claims: { P1387: [claim('Q737014', { ...imported, qualifiers: { P580: [{ datavalue: { value: { time: '+2005-00-00T00:00:00Z' } } }] } })] } };
+  const [[tag, note]] = P.positionTags(party, 'party', { labelOf, read: '2026-12-04' });
+  assert.equal(tag, 'Political position:Left');
+  assert.equal(note, 'Wikidata: centre-left, political alignment (P1387): centre-left, filed under Left by VM’s rule (centre-left under Left, centre-right under Right), from 2005, imported from English Wikipedia; read 4 December 2026');
+  // Big tent: no bucket, so no position tag (the group holds the five only); the source's word with its note instead.
+  const tent = { id: 'Q2', claims: { P1387: [claim('Q1030814')] } };
+  assert.deepEqual(P.positionTags(tent, 'party', { read: '2026-12-04' }), []);
+  assert.deepEqual(P.unfiledAlignments(tent, 'party', { read: '2026-12-04' }),
+    [['big tent', 'Wikidata: big tent, political alignment (P1387): big tent, Wikidata gives no reference; read 4 December 2026']]);
+  assert.deepEqual(P.unfiledAlignments(tent, 'conflict'), []);
+  const mixed = P.positionTags({ id: 'Q9', claims: { P1387: [claim('Q1030814'), claim('Q76074')] } }, 'party', { read: '2026-12-04' });
+  assert.deepEqual(mixed.map(([t]) => t), ['Political position:Right']);
+  // A war, an election, a country or a period takes none, whatever Wikidata gives.
+  for (const type of ['conflict', 'election', 'polity', 'place', 'event', 'period']) assert.deepEqual(P.positionTags({ id: 'Q3', claims: { P1387: [claim('Q76074')] } }, type), [], type);
+  // A deprecated statement is not shown; an off-list value is named, not shown.
+  const off = [];
+  assert.deepEqual(P.positionTags({ id: 'Q4', claims: { P1387: [{ ...claim('Q76074'), rank: 'deprecated' }, claim('Q852739')] } }, 'party', { offList: off }), []);
+  assert.deepEqual(off, ['Q4 Q852739']);
+  // Two placements more than one position apart: both kept, each note "Disputed" and naming the other.
+  const both = P.positionTags({ id: 'Q5', claims: { P1387: [claim('Q1129409'), claim('Q844072')] } }, 'party', { read: '2026-12-04' });
+  assert.deepEqual(both.map(([t]) => t), ['Political position:Far left', 'Political position:Right']);
+  assert.match(both[0][1], /^Disputed \(also Wikidata: centre-right\)\. Wikidata: far-left politics, /);
+  assert.match(both[1][1], /^Disputed \(also Wikidata: far-left politics\)\. Wikidata: centre-right, /);
+  // Next to each other is no dispute; VM's placement stays, marked as VM's, beside Wikidata's.
+  const near = P.positionTags({ id: 'Q6', claims: { P1387: [claim('Q164597')] } }, 'person', { vm: 'Centre', vmNote: 'VM’s own placement, by the unit of the Politics course that teaches it; no source is cited for it yet' });
+  assert.deepEqual(near.map(([t]) => t), ['Political position:Left', 'Political position:Centre']);
+  assert.ok(!near.some(([, n]) => /Disputed/.test(n)));
+  assert.match(near[1][1], /^VM’s own placement/);
+  const far = P.positionTags({ id: 'Q7', claims: { P1387: [claim('Q76074')] } }, 'person', { vm: 'Left', vmNote: 'VM’s own placement' });
+  assert.match(far.find(([t]) => t === 'Political position:Left')[1], /^Disputed \(also Wikidata: right-wing\)\. VM’s own placement/);
+  const same = P.positionTags({ id: 'Q8', claims: { P1387: [claim('Q164597')] } }, 'person', { vm: 'Left', vmNote: 'VM’s own placement' });
+  assert.deepEqual(same.map(([t]) => t), ['Political position:Left']);
+  assert.match(same[0][1], /^VM’s own placement\. Also Wikidata: left-wing, /);
+  // The build reads them for every record, after the mentions' tags, and fetches the references' names.
+  const src = text('lake/scripts/build.mjs');
+  assert.match(src, /positionTags\(e, type, \{ labelOf, read: READ_DAY, vm:/);
+  assert.match(src, /referenceItems\(e\)/);
+  assert.match(src, /\{ pa \} : \{\}\)\(unfiledAlignments\(e, type, \{ labelOf: x => labels\.get\(x\) \|\| null, read: READ_DAY \}\)\)/);
+  assert.ok(!/P1387/.test(src.slice(src.indexOf('const TAG_FACETS'), src.indexOf('const PAGE_RELATIONS'))), 'TAG_FACETS is not given P1387');
+});
+// The second readers of 5 December 2026 (their findings 2, 7 and 11). The statements below are Fidesz's as Wikidata gave
+// them that day (scratchpad mi-block/fix/read1.json): centre-left 1988–1993 (normal rank) and right-wing from 1993
+// (preferred); and the Radical Party's (Q1542710), six positions in turn, centrism from 2017.
+test('positions: a position Wikidata dates as ended is no tag and no dispute; the note names it, with its years', async () => {
+  const P = await import('../lake/scripts/positions.mjs');
+  const y = t => [{ datavalue: { value: { time: `+${t}-00-00T00:00:00Z` } } }];
+  const st = (v, from, to, rank = 'normal') => ({ rank, mainsnak: { datavalue: { value: { id: v } } }, qualifiers: { ...(from ? { P580: y(from) } : {}), ...(to ? { P582: y(to) } : {}) } });
+  const fidesz = { id: 'Q387006', claims: { P1387: [st('Q737014', 1988, 1993), st('Q76074', 1993, null, 'preferred')] } };
+  const tags = P.positionTags(fidesz, 'party', { read: '2026-12-05' });
+  assert.deepEqual(tags.map(([t]) => t), ['Political position:Right'], 'filed under Right only');
+  assert.equal(tags[0][1], 'Wikidata: right-wing, political alignment (P1387): right-wing, from 1993, Wikidata gives no reference; the position changed, earlier: centre-left, filed under Left by VM’s rule (centre-left under Left, centre-right under Right), 1988–1993, Wikidata gives no reference; read 5 December 2026');
+  const radical = { id: 'Q1542710', claims: { P1387: [st('Q1129409', 1830, 1901), st('Q164597', 1901, 1914), st('Q737014', 1914, 1944), st('Q6587194', 1944, 1972), st('Q844072', 1972, 2017), st('Q6587194', 2017, null)] } };
+  const r = P.positionTags(radical, 'party', { read: '2026-12-05' });
+  assert.deepEqual(r.map(([t]) => t), ['Political position:Centre']);
+  assert.doesNotMatch(r[0][1], /Disputed/);
+  assert.match(r[0][1], /earlier: far-left politics, 1830–1901[^;]*; left-wing, 1901–1914[^;]*; centre-left, [^;]*1914–1944[^;]*; centrism, 1944–1972[^;]*; centre-right, [^;]*1972–2017[^;]*; read/);
+  // Every statement ended (a party dissolved): those that end last hold. Alliance for Romania (Q12720442), 1997–2001 and 2001–2002.
+  const ended = P.currentAndEarlier(P.alignments({ id: 'Q12720442', claims: { P1387: [st('Q737014', 1997, 2001), st('Q844072', 2001, 2002)] } }));
+  assert.deepEqual([ended.current.map(s => s.label), ended.earlier.map(s => s.label)], [['centre-right'], ['centre-left']]);
+  // Undated placements far apart are still disputed, and each other placement is named once (a made-up party with two
+  // statements of right-wing beside far-left).
+  const twice = P.positionTags({ id: 'Q9', claims: { P1387: [st('Q1129409'), st('Q76074'), st('Q76074')] } }, 'party', { read: '2026-12-05' });
+  assert.match(twice[0][1], /^Disputed \(also Wikidata: right-wing\)\. /, 'right-wing named once');
+  assert.match(twice[1][1], /^Disputed \(also Wikidata: far-left politics\)\. /);
+});
+test('positions: a reference is said in words (title, author, publisher, year), and a part with no word is left out', async () => {
+  const P = await import('../lake/scripts/positions.mjs');
+  const snak = value => [{ datavalue: { value } }];
+  const c = { references: [{ snaks: { P248: snak({ id: 'Q5' }), P50: snak({ id: 'Q98821823' }), P2093: snak('A. Writer'), P1476: snak({ text: 'Parties in Europe', language: 'en' }), P123: snak({ id: 'Q7' }), P577: snak({ time: '+2019-00-00T00:00:00Z' }), P304: snak('12'), P813: snak({ time: '+2024-01-01T00:00:00Z' }) } }] };
+  const labels = { Q5: 'The Book', Q98821823: 'Jane Scholar', Q7: 'A Press' };
+  assert.equal(P.referenceText(c, q => labels[q] || null), 'stated in The Book; author Jane Scholar; author A. Writer; title “Parties in Europe”; publisher A Press; published 2019');
+  assert.doesNotMatch(P.referenceText(c, () => null), /P50|P577|P304|Q98821823/, 'no bare property or item where no name was read');
+  assert.deepEqual(P.referenceItems({ claims: { P1387: [c] } }).sort(), ['Q5', 'Q7', 'Q98821823']);
+});
+test('positions: ParlGov’s score says what it is: a mean of expert surveys from 1983 to 2006, release 2024', async () => {
+  const P = await import('../lake/scripts/positions.mjs');
+  assert.equal(P.parlgovText(6.9123), '6.9 of 10: the mean of expert surveys from 1983 to 2006 (ParlGov, release 2024)');
+  assert.equal(P.parlgovText(3.04), '3.0 of 10: the mean of expert surveys from 1983 to 2006 (ParlGov, release 2024)');
+  // The page says it the same way (encyclopedia/index.html lrText).
+  const html = text('encyclopedia/index.html'), lrText = new Function(`${/const lrText = [^\n]+/.exec(html)[0]}; return lrText;`)();
+  for (const v of [0, 3.04, 6.9123, 10]) assert.equal(lrText(v), P.parlgovText(v));
+});
+test('positions: ParlGov 2024 is one fixed CC0 snapshot, a party’s own mean only, joined by ParlGov’s English Wikipedia links; CHES and V-Party stay out', () => {
+  const pg = read('lake/scripts/parlgov-2024.json');
+  assert.match(pg.licence, /^CC0 1\.0/);
+  assert.match(pg.source, /DOI 10\.7910\/DVN\/2VZ5ZC/);
+  assert.deepEqual(pg.columns, ['parlgovId', 'qid', 'nameEnglish', 'country', 'leftRight', 'enwiki', 'surveys']);
+  assert.ok(pg.rows.length >= 300);
+  const qs = new Set(), SURVEY = /^(Castles\/Mair 1983|Huber\/Inglehart 1995|Benoit\/Laver 2006|CHES 1999–2006)(; (Castles\/Mair 1983|Huber\/Inglehart 1995|Benoit\/Laver 2006|CHES 1999–2006))*$/;
+  for (const [id, q, name, country, v, wiki, surveys] of pg.rows) {
+    assert.ok(Number.isInteger(id) && /^Q\d+$/.test(q) && name && country && wiki, `${id}`);
+    // A party's own mean is told by the surveys ParlGov names for it, not by its decimals (the second readers of
+    // 5 December 2026: the file writes a mean of one survey as 8.3).
+    assert.ok(v >= 0 && v <= 10 && SURVEY.test(surveys), `${id}: a mean of the surveys it names, not a family's imputed value`);
+    assert.ok(!qs.has(q), `${q} once`); qs.add(q);
+  }
+  assert.ok(pg.rows.some(r => (String(r[4]).split('.')[1] || '').length === 1), 'a one-decimal mean is kept');
+  assert.match(pg.rule, /Of 1387 left\/right values: 882 name no survey \(imputed\), 37 equal their family's imputed value with one decimal \(left out\), 468 are a party's own mean, of which 449 link an English Wikipedia article and 445 are kept/);
+  assert.equal(pg.leftOut.noSurvey + pg.leftOut.sameAsFamily, 919);
+  const src = text('lake/scripts/build.mjs'), pos = text('lake/scripts/positions.mjs');
+  assert.match(src, /type === 'party' && parlgov\.has\(q\) \? \{ lr:/);
+  assert.ok(!/chesdata|v-party|vparty/i.test(src), 'no CHES or V-Party in the build');
+  assert.match(pos, /never turned into one of the five/);
+});
+test('committed lake: every Political position has its source in its note; Wikidata’s only on the five types; ParlGov’s score only on parties', (t) => {
+  if (!afterFullBuild(t)) return;
+  const recs = lakeRecords(), bad = [];
+  let wd = 0, lr = 0;
+  for (const r of recs.values()) {
+    for (const tg of r.tags.filter(x => x.startsWith('Political position:'))) {
+      const n = r.tn?.[tg] || '';
+      if (!n) bad.push(`${r.q} ${tg}: no note`);
+      if (/political alignment \(P1387\)/.test(n)) { wd++; if (!['person', 'party', 'idea', 'organisation', 'topic'].includes(r.type)) bad.push(`${r.q} ${r.type} ${tg}`); if (!/read \d{1,2} \w+ 20\d\d$/.test(n)) bad.push(`${r.q} ${tg}: the day read`); }
+      else if (!/VM’s own placement/.test(n)) bad.push(`${r.q} ${tg}: neither Wikidata’s nor VM’s`);
+    }
+    for (const tg of r.tags.filter(x => x.startsWith('Political position:'))) if (!['Far left', 'Left', 'Centre', 'Right', 'Far right'].includes(tg.slice(19))) bad.push(`${r.q} ${tg}: not one of the five`);
+    for (const [w, n] of r.pa || []) if (!w || !n.startsWith(`Wikidata: ${w}, political alignment (P1387)`) || !['person', 'party', 'idea', 'organisation', 'topic'].includes(r.type)) bad.push(`${r.q} pa ${w}`);
+    if (r.lr) { lr++; if (r.type !== 'party' || !/ParlGov/.test(r.lr.src) || typeof r.lr.v !== 'number') bad.push(`${r.q} lr`); }
+  }
+  assert.deepEqual(bad, []);
+  assert.ok(wd >= 400, `${wd} positions from Wikidata`);
+  assert.ok(lr >= 100, `${lr} ParlGov scores`);
+});
+
+// The second readers of 5 December 2026 (their finding 17): index.json, loaded on every visit, carries a note that
+// differs on each entry condensed (lake/scripts/index-notes.mjs); the entry page reads it in full.
+test('index notes: a position’s, a party’s or a religion’s note is condensed for index.json; any other note is kept as it is', async () => {
+  const { indexNote } = await import('../lake/scripts/index-notes.mjs');
+  assert.equal(indexNote('Wikidata: centre-left, political alignment (P1387): centre-left, filed under Left by VM’s rule (centre-left under Left, centre-right under Right), from 2005, imported from English Wikipedia; read 4 December 2026'),
+    'Wikidata: centre-left, political alignment (P1387); its years, reference and the day read on the entry');
+  assert.equal(indexNote('Disputed (also Wikidata: right-wing). Wikidata: far-left politics, political alignment (P1387): far-left politics, Wikidata gives no reference; read 4 December 2026'),
+    'Disputed (also Wikidata: right-wing). Wikidata: far-left politics, political alignment (P1387); its years, reference and the day read on the entry');
+  assert.equal(indexNote('VM’s own placement, by the unit of the Politics course that teaches it; no source is cited for it yet. Also Wikidata: left-wing, political alignment (P1387): left-wing; read 4 December 2026'),
+    'VM’s own placement, beside Wikidata’s political alignment (P1387); each note in full on the entry');
+  assert.equal(indexNote('Wikidata, religion or worldview (P140), 610–632: no reference there, so unverified'), 'Wikidata, religion or worldview (P140): no reference there, so unverified; the years on the entry');
+  assert.equal(indexNote('Wikidata, member of political party (P102), from 1920: referenced there'), 'Wikidata, member of political party (P102): referenced there; the years on the entry');
+  for (const kept of ['Wikidata, founded by (P112): no reference there, so unverified', 'VM’s own placement, by the unit of the Politics course that teaches it; no source is cited for it yet', 'Wikidata, subclass of (P279), walked up by Wikidata ID'])
+    assert.equal(indexNote(kept), kept);
+  // The chip's short note (to the first comma) is the same as the full note's.
+  const full = 'Wikidata: right-wing, political alignment (P1387): right-wing, from 1993, Wikidata gives no reference; read 5 December 2026';
+  assert.equal(indexNote(full).split(',')[0], full.split(',')[0]);
+  assert.match(text('lake/scripts/build.mjs'), /const text = indexNote\(full\);/);
+});
+test('committed lake: index.json carries each note as indexNote gives it, its note texts under 100 KB', (t) => {
+  if (!afterFullBuild(t)) return;
+  return import('../lake/scripts/index-notes.mjs').then(({ indexNote }) => {
+    const notes = read('lake/data/index.json').notes;
+    for (const x of notes.texts) assert.equal(indexNote(x), x, `${x.slice(0, 80)}: as indexNote gives it`);
+    // 1,226 texts and about 246 KB before 5 December 2026; 404 and 87 KB after (the rebuild of that day).
+    const kb = JSON.stringify(notes.texts).length / 1024;
+    assert.ok(kb < 100, `${notes.texts.length} note texts, ${Math.round(kb)} KB`);
+  });
+});
+
+// The second readers of 5 December 2026 (their findings 3, 4, 5 and 15): four types put right by a row with its reason.
+test('types: the Paris Commune is an event, Australia 1788–1850 a period, German-occupied Europe a place, Pre-Socratic philosophy an idea', async () => {
+  const { TYPE_OVERRIDES } = await import('../lake/scripts/types.mjs');
+  for (const [q, type] of [['Q133132', 'event'], ['Q5775114', 'period'], ['Q1320053', 'place']]) {
+    assert.equal(CANON_TYPES[q]?.type, type, q);
+    assert.ok(CANON_TYPES[q].why.length >= 80, `${q}: says why`);
+    assert.equal(CANON_BY_QID.get(q).type, type, `${q}: the list says so too`);
+  }
+  assert.equal(TYPE_OVERRIDES.Q178540, 'idea');
+});
+test('committed lake: the four types put right on 5 December 2026 hold', (t) => {
+  if (!afterFullBuild(t)) return;
+  const recs = lakeRecords();
+  for (const [q, type] of [['Q133132', 'event'], ['Q5775114', 'period'], ['Q1320053', 'place'], ['Q178540', 'idea']]) assert.equal(recs.get(q)?.type, type, q);
+});
+
+// C. The doubtful tags: Weber's School:Realism off; Clausewitz's argued; the outline's grouping quoted.
+test('canon: the doubtful tags as decided on 4 December 2026', () => {
+  const tagOf = (q, g, v) => CANON_BY_QID.get(q).tags.find(([a, b]) => a === g && b === v);
+  assert.equal(tagOf('Q9387', 'School', 'Realism'), undefined, 'Weber: realism in political theory is not the IR school');
+  assert.match(CANON_BY_QID.get('Q9387').untagged, /two separate research programs/);
+  assert.match(tagOf('Q76430', 'School', 'Realism')[2], /another contributor to the realist school of thought.*Was Clausewitz a Realist\? If So, What Kind\?.*argued/);
+  assert.match(tagOf('Q6527', 'School', 'Realism')[2], /Early popular proponents of realism/);
+  for (const q of ['Q6235', 'Q7252', 'Q189746', 'Q42388']) assert.match(tagOf(q, 'Ideology', 'Identity politics')[2], /^OPS .*political ideologies concerned with the interests of the members of a specific group/, q);
+});
+test('committed lake: Weber carries no School:Realism', (t) => {
+  if (!afterFullBuild(t)) return;
+  assert.ok(!lakeRecords().get('Q9387').tags.includes('School:Realism'));
 });

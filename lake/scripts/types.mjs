@@ -40,7 +40,17 @@ export const PARTY = new Set(['Q7278', 'Q233591', 'Q1393724', 'Q6440541', 'Q2510
 // classical, post-Keynesian and New Keynesian economics were topics, and just war theory a war by its label. Artificial
 // intelligence (Q11660) is no longer here: AlphaFold, software, carries it as a class.
 export const IDEA = new Set(['Q12909644', 'Q179805', 'Q7257', 'Q1387659', 'Q2198855', 'Q12345877', 'Q5891', 'Q4692', 'Q3048444', 'Q117850']);
-export const ORG = new Set(['Q4830453', 'Q6881511', 'Q891723', 'Q43229', 'Q783794', 'Q484652', 'Q163740', 'Q245065']);
+export const ORG = new Set(['Q4830453', 'Q6881511', 'Q891723', 'Q43229', 'Q783794', 'Q484652', 'Q163740', 'Q245065',
+  // The canon review's open points, decided 4 December 2026 (MI-12; each label read from Wikidata that day): an
+  // international non-governmental organization, an international financial institution, a specialized agency of the
+  // United Nations, a multilateral development bank, a political international, a principal organ of the United Nations,
+  // an international court, a language-based geopolitical organization, an international parliamentary assembly, a
+  // politburo, a congressional caucus, a military alliance, an organization established by the United Nations, a think
+  // tank. Of the 45 entries that carried one that day, two changed type: the Mecca Defence Alliance (Q140932341) had
+  // been an event by its date, the U.S.-Japan Caucus (Q28154497) a topic; the rest were organisations already, most of
+  // them by canon.mjs CANON_TYPES rows, which stay. A treaty that is also a military alliance stays an event (EVENT first).
+  'Q1194093', 'Q1345691', 'Q15925165', 'Q105758271', 'Q2716508', 'Q15899789', 'Q1262438', 'Q137290726', 'Q1470641', 'Q309118',
+  'Q2943071', 'Q1127126', 'Q15285626', 'Q155271']);
 // International organisations come before a capital (18 November 2026: the European Union, Q458, a regional
 // organisation and a supranational union with no place class but a capital, P36, was a place): international,
 // intergovernmental and regional organisations, a supranational union, a political and economic union. A place's own
@@ -133,6 +143,11 @@ export const TYPE_OVERRIDES = {
   // The Virginia school of political economy has no class (P31) in Wikidata at all; its Wikidata description is
   // "school of economic thought", as the Chicago and Austrian schools' class is.
   Q3482308: 'idea',
+  // Pre-Socratic philosophy: its one class is "philosophical schools and traditions" (Q12765852), in no class set here,
+  // and Wikidata gave it a start (P580, the 6th century BC, at a century's precision) and an end (P582, 400 BC) at 00:44 UTC on 4 December 2026, so typeOf made
+  // it an event by its date (a topic until then). A school of thought: an idea (read from Wikidata 5 December 2026; the
+  // second readers of the Master Index entries block).
+  Q178540: 'idea',
 };
 // Classes that are no war, whatever a war word in the label says (18 November 2026: "protests against the 2026 Iran
 // war", "international sanctions during the Russo-Ukrainian war" and the "Twelve-Day War ceasefire" were conflicts): a

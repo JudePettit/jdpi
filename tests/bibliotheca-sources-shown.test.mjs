@@ -361,8 +361,12 @@ test('X6: wherever a judgement is served or filtered, it is said that an AI mode
   const groupTags = idx.tags.map((t, i) => [t, i]).filter(([t]) => SOURCE_GROUPS.some(g => t.startsWith(g + ':')));
   assert.ok(groupTags.length);
   const noted = new Set(Object.values(idx.notes.at).flatMap(m => Object.entries(m).filter(([, n]) => idx.notes.texts[n] === WORDING.tagNote).map(([t]) => +t)));
-  for (const [t, i] of groupTags) assert.ok(noted.has(i), `${t} carries its note`);
-  assert.equal(noted.size, groupTags.length, 'and no other tag carries it');
+  // A document of VM's canon list (lake/scripts/canon.mjs, 4 December 2026) carries the list's note instead, which names
+  // its reference and says the same of who judged it.
+  const canonNoted = new Set(Object.values(idx.notes.at).flatMap(m => Object.entries(m).filter(([, n]) => /^VM’s canon list, from PSS .*by an AI model \(Claude\).*no person checked it$/.test(idx.notes.texts[n])).map(([t]) => +t)));
+  for (const [t, i] of groupTags) assert.ok(noted.has(i) || canonNoted.has(i), `${t} carries its note`);
+  assert.equal(new Set([...noted, ...canonNoted]).size, groupTags.length, 'and no other tag carries it');
+  assert.ok([...noted].every(i => groupTags.some(([, j]) => j === i)), 'the file’s note is on the two groups’ tags alone');
   const ency = text('encyclopedia/index.html');
   assert.match(ency, /facetNotes\.get\(f\)/, 'the filter’s heading shows a facet’s notes');
   // An outside reader of one work's entry is told beside the tags too.

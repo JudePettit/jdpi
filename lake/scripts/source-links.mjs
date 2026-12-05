@@ -18,6 +18,11 @@ import { LINKS_PATH, WORDING, isShown, plain, cite, nameMap, workTitle, workVolu
 export const SOURCE_GROUPS = [WORDING.group.primary, WORDING.group.secondary];
 const GROUP_PREFIXES = SOURCE_GROUPS.map(g => g + ':');
 const isGroupTag = t => GROUP_PREFIXES.some(p => t.startsWith(p));
+// A tag VM's canon list gives a document (canon.mjs, "Primary source on" by VM-PRIMARY-SOURCES-SUGGESTIONS.md part A2,
+// 4 December 2026) is the list's, made with the record, not this file's: it is neither taken away here nor given this
+// file's note, so its note keeps naming the list's reference.
+const CANON_TAG_NOTE = 'VM’s canon list, from ';
+const isCanonTag = (r, t) => Boolean(r.tn?.[t]?.startsWith(CANON_TAG_NOTE));
 const capital = s => (s ? s[0].toUpperCase() + s.slice(1) : s);
 
 // The file, the shelf, and the chapter headings (read from a book's file the first time a link cites it).
@@ -41,8 +46,8 @@ export function readSourceLinks(jdpiDir) {
 export function applySourceLinks(records, { file, shelf, chapter = () => null }) {
   for (const r of records.values()) {
     delete r.src; delete r.srcFrom;
-    if (r.tags?.some(isGroupTag)) r.tags = r.tags.filter(t => !isGroupTag(t));
-    if (r.tn) { for (const t of Object.keys(r.tn)) if (isGroupTag(t)) delete r.tn[t]; if (!Object.keys(r.tn).length) delete r.tn; }
+    if (r.tags?.some(isGroupTag)) r.tags = r.tags.filter(t => !isGroupTag(t) || isCanonTag(r, t));
+    if (r.tn) { for (const t of Object.keys(r.tn)) if (isGroupTag(t) && !isCanonTag(r, t)) delete r.tn[t]; if (!Object.keys(r.tn).length) delete r.tn; }
   }
   const names = nameMap(file, shelf);
   const shownName = q => { const r = records.get(q); return r ? (r.name || r.label) : null; };
@@ -69,8 +74,8 @@ export function applySourceLinks(records, { file, shelf, chapter = () => null })
         const t = `${WORDING.group[l.tag]}:${capital(shownName(l.subject.q) || l.subject.label)}`;
         if (!work.tags.includes(t)) work.tags.push(t);
         // The tag's note (build.mjs gathers `tn` into index.json's notes): the Explorer says beside the tag and in the
-        // filter's heading who made the judgement (review X6).
-        (work.tn ||= {})[t] = WORDING.tagNote;
+        // filter's heading who made the judgement (review X6). A tag the canon list gives too keeps the list's note.
+        if (!isCanonTag(work, t)) (work.tn ||= {})[t] = WORDING.tagNote;
       }
     }
   }

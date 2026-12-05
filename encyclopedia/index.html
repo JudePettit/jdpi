@@ -211,8 +211,11 @@ const NO_SUMMARY = { redirect: 'No summary: Wikipedia has no article of its own 
 // The four types of 21 November 2026, each in one plain sentence: under the entry's type, on its value in the Type
 // filter and in the filter's note.
 const TYPE_NOTE = { Polity: 'A state that no longer exists.', Period: 'A named span of history.', Site: 'An archaeological site, a monument or a building of historical note.', Series: 'A grouping of other entries, such as a series of wars or the events of one year.' };
+// What a filter leaves out, said in its heading (lake/scripts/adapters.mjs mentionTags: a value is shown once, under VM's
+// own group; the second readers of 5 December 2026 found Cicero, Quesnay and Bentham gone from the Movement filter).
+const FACET_SAY = { Movement: 'Wikidata’s movement (P135). An entry VM gives the same value under School, Ideology, Field or Theory is filed there and not here (Bentham’s utilitarianism is under School).' };
 const typeNote = counts => Object.keys(TYPE_NOTE).filter(n => [...counts.keys()].some(t => tagValue[t] === n)).map(n => `${n}: ${TYPE_NOTE[n].replace(/^./, c => c.toLowerCase())}`).join(' ');
-const FACET_ORDER = ['Type', 'Nationality', 'Role', 'School', 'Political position', 'Ideology', 'Theory', 'Occupation', 'Field', 'Movement', 'Party', 'Position held', 'Led', 'In power in', 'Conflict', 'Event type', 'Member of', 'Investment style', 'Primary source on', 'Secondary source on', 'Century', 'Appears in'];
+const FACET_ORDER = ['Type', 'Nationality', 'Role', 'School', 'Political position', 'Ideology', 'Theory', 'Occupation', 'Field', 'Movement', 'Religion or worldview', 'Founded by', 'Branch of', 'Influenced by', 'Party', 'Position held', 'Led', 'In power in', 'Conflict', 'Event type', 'Member of', 'Investment style', 'Primary source on', 'Secondary source on', 'Century', 'Appears in'];
 const PAGE = 100;
 let idx, rows, tagFacet = [], tagValue = [], tagShown = [], byQid = new Map(), shown = PAGE, lastEntry = null;
 const sel = new Map(); // facet → Set(tagId)
@@ -225,7 +228,14 @@ const shortNote = text => String(text).split(',')[0];
 // VM's canon list (lake/scripts/canon.mjs) notes each tag it gives with its reference, which the entry and the chip's
 // title show; a filter's heading names the list once, not each reference.
 const CANON_NOTE = 'VM’s canon list, from ';
-const headingNote = text => (String(text).startsWith(CANON_NOTE) ? `${CANON_NOTE}the references named on each entry` : text);
+// A position from Wikidata's political alignment (P1387) notes its word, years, reference and the day read on each entry
+// (lake/scripts/positions.mjs); the filter's heading says that once, and that some are disputed.
+const P1387 = 'political alignment (P1387)';
+const headingNote = text => (String(text).startsWith(CANON_NOTE) ? `${CANON_NOTE}the references named on each entry`
+  : String(text).includes(P1387) ? `Wikidata’s ${P1387}, its word, years, reference and the day read on each entry (centre-left filed under Left and centre-right under Right; “Disputed” where two placements that hold now are more than one position apart; an earlier one, which Wikidata dates as ended, is named with its years and is no tag)` : text);
+// ParlGov's left–right score (0 to 10), shown as given to one decimal with the years of the surveys behind it (lake/scripts/positions.mjs
+// parlgovText): ParlGov's figure is a fixed mean of surveys from 1983 to 2006, and 2024 only the release.
+const lrText = v => `${(Math.round(v * 10) / 10).toFixed(1)} of 10: the mean of expert surveys from 1983 to 2006 (ParlGov, release 2024)`;
 
 // Links into submodules: inside the PRP shell they open as a deep link (#/<module>/<submodule>?at=<url>); on its own,
 // directly. Links recorded for the live site point at this copy of PRP when it is served elsewhere (a preview or local copy).
@@ -338,7 +348,7 @@ function renderFacets() {
     // The Type filter lists every type the data holds (thirteen since 21 November 2026), never twelve and a "Show all".
     const limit = f === 'Type' || openFacets.has(f + ':all') ? 400 : 12;
     const more = opts.length > limit; opts = opts.slice(0, limit);
-    const fn = facetNotes.get(f), tn = f === 'Type' ? typeNote(counts) : '';
+    const fn = facetNotes.get(f), tn = f === 'Type' ? typeNote(counts) : FACET_SAY[f] || '';
     return `<div class="facet"><button type="button" data-toggle="${esc(f)}" aria-expanded="${!!open}"><span class="chev" aria-hidden="true">▶</span><span class="f">${esc(f)}</span><span class="n">${chosen.size ? chosen.size + ' selected · ' : ''}${counts.size.toLocaleString('en-GB')}</span></button>
       ${fn || tn ? `<p class="fnote">${fn ? `${fn.all ? 'Every value here: ' : `${fn.n.toLocaleString('en-GB')} of ${fn.total.toLocaleString('en-GB')} tags here: `}${esc(fn.texts.join('; '))}.` : ''}${fn && tn ? ' ' : ''}${esc(tn)}</p>` : ''}
       ${open ? `<div class="fbody">${counts.size > 12 ? `<input class="prp-input" type="search" data-fsearch="${esc(f)}" placeholder="Search ${esc(f.toLowerCase())}…" aria-label="Search ${esc(f.toLowerCase())}" value="${esc(search)}">` : ''}
@@ -446,9 +456,14 @@ async function renderEntity(q) {
   document.title = `${name} · Master Index · VM`;
   setEntryTab(q, name);
   const tagIdOf = new Map(idx.tags.map((t, i) => [t, i]));
-  const factRows = [['Born', 'born'], ['Died', 'died'], ['Founded', 'founded'], ['Dissolved', 'dissolved'], ['Began', 'start'], ['Ended', 'end'], ['Date', 'date']].filter(([, f]) => e.facts[f])
+  const factRows = [['Born', 'born'], ['Died', 'died'], ['Founded', 'founded'], ['Dissolved', 'dissolved'], ['Began', 'start'], ['Ended', 'end'], ['Date', 'date'], ['Active', 'floruit']].filter(([, f]) => e.facts[f])
     .map(([k, f]) => `<dt>${k}</dt><dd>${esc(factText(e, f))}</dd>`);
-  const relRows = Object.entries(e.rel).map(([k, list]) => `<dt>${esc(k)}</dt><dd>${list.map(([rq, l]) => byQid.has(rq) ? `<a href="#${rq}">${esc(l)}</a>` : esc(l)).join(', ')}</dd>`);
+  // A party's left–right score from ParlGov, as the source gives it, never turned into a position (lake/scripts/positions.mjs).
+  // Wikidata's political alignments that are none of the five positions (big tent, syncretic politics, radical left):
+  // shown as the source's words with their notes, never as a position (lake/scripts/positions.mjs unfiledAlignments).
+  if (e.pa?.length) factRows.push(`<dt>Political alignment</dt><dd>${e.pa.map(([w, n]) => `${esc(w)} <small class="tnote">${esc(n)}; filed under none of the five positions</small>`).join('<br>')}</dd>`);
+  if (e.lr) factRows.push(`<dt>Left–right score</dt><dd>${esc(lrText(e.lr.v))} <small class="tnote">${esc(e.lr.src)}; a fixed figure, not filed under a position</small></dd>`);
+  const relRows = Object.entries(e.rel).map(([k, list]) => `<dt>${esc(k)}</dt><dd>${list.map(([rq, l, span]) => (byQid.has(rq) ? `<a href="#${rq}">${esc(l)}</a>` : esc(l)) + (span ? ` (${esc(span)})` : '')).join(', ')}</dd>`);
   // Appearances by module, then submodule (registry.json's names), then each place the submodule gives: the book, the
   // war, the country, the film, the lesson. Long lists open in a pop-out.
   const groups = new Map();
@@ -515,6 +530,7 @@ async function renderEntity(q) {
       <div class="card"><h3>Appears in Vitruvian Manager · ${places.toLocaleString('en-GB')}</h3>${groupHtml || '<p class="note">Not mentioned directly; linked from related entries.</p>'}</div>
       ${fromHtml}
     </div><div>
+      ${e.cite ? `<div class="card cite"><h3>Citation</h3><p>${esc([(e.cite.authors || []).join(', '), `“${e.cite.title}”`, e.cite.venue, e.cite.date || e.cite.published?.[0] || e.cite.year].filter(Boolean).join(', '))}</p><p class="note">VM holds no text of this work: it is cited only. The citation is read from ${esc((e.cite.readFrom || []).map(r => r.replace(/^\S+ \(/, '').replace(/[;,].*$/, '')).join(' and ') || 'Wikidata')}.</p></div>` : ''}
       ${factRows.length || relRows.length ? `<div class="card"><h3>Facts</h3><dl class="facts">${factRows.join('')}${relRows.join('')}</dl></div>` : ''}
       <div class="card"><h3>Tags · select to filter</h3><div class="tags">${e.tags.filter(t => !t.startsWith('Appears in:')).map(t => tagIdOf.has(t) ? `<button type="button" class="chip" data-add="${esc(tagIdOf.get(t))}" title="${esc(t)}">${esc(t.split(':').slice(1).join(':'))}</button>${e.tn?.[t] ? `<small class="tnote">${esc(e.tn[t])}</small>` : ''}` : '').join('')}</div></div>
     </div></div>`;

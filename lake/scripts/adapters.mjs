@@ -382,13 +382,13 @@ export function monthly({ jdpiDir }) {
     reports a list, not a page (tests/master-index.test.mjs, OWN_LIST, says why). Each item is a mention by the Master
     Index itself, linked to the list on its own page (every entry the list holds, by its "Appears in" tag) with the name
     filter set to the item's name (`name=`, which the page reads), so the item is in the first rows and does not wait
-    behind "Show more" (the list shows 100 of its 239 at a time); its context says it is VM's canon list and names the
+    behind "Show more" (the list shows 100 of its 759 at a time, 4 December 2026); its context says it is VM's canon list and names the
     references; each hand-made tag carries its reference as the tag's note.
     The mentions give no names (`aliases`): an item new to the lake keeps its reviewed names through build.mjs (record,
     CANON_BY_QID), and a held entry keeps its own, so a --only canon run leaves every book's terms as they were for the
     entries the lake held. An item whose only reference is the review's own memory (MEM) is no mention: the page names
-    no source it cannot show (canon.mjs says why for each: Churchill and Gorbachev, the four parties and the Muslim
-    Brotherhood). */
+    no source it cannot show (canon.mjs says why for each: Churchill and Gorbachev, the four parties, and the 24 items of
+    Tier 2 no reference read on 4 December 2026 names; the Muslim Brotherhood left them that day, VA5P naming it). */
 export const CANON_URL = `${JDPI}encyclopedia/index.html#explore?q=${encodeURIComponent('"Appears in:Master Index"')}`;
 export const canonUrl = name => `${CANON_URL}&name=${encodeURIComponent(name)}`;
 export const canonRefs = i => i.refs.filter(c => c !== 'MEM');
@@ -429,9 +429,11 @@ export const ADAPTER_TAG_GROUPS = { learning: ['School', 'Political position', '
 // in `have` or in these mentions' other tags (Learning's occupations and offices: "Head of state" is not given under
 // Role to Deng Xiaoping, whom Wikidata gives it as an occupation, nor twice to anyone).
 // A value is shown once: a hand-made School, Ideology, Field or Theory value that is the same word (any case, a hyphen
-// or a space alike) as one of `have`'s Field, Movement or Ideology values in another group or spelling puts that one in
+// or a space alike) as one of `have`'s Field or Ideology values in another group or spelling puts that one in
 // `drop`, for the caller to take away, so the discipline's group is the one shown (Mearsheimer's "School:Offensive realism", not also
-// Wikidata's "Field:Offensive realism"; Hitler's "Ideology:Nazism", not also "Field:Nazism").
+// Wikidata's "Field:Offensive realism"; Hitler's "Ideology:Nazism", not also "Field:Nazism"). So the Movement filter
+// does not list an entry whose movement is shown under School instead (Cicero, Quesnay and Bentham since the canon list
+// of 4 December 2026): the Encyclopedia's Movement heading says so (FACET_SAY), and the School filter finds them.
 export const HAND_GROUPS = ['School', 'Ideology', 'Field', 'Theory'], REPEAT_GROUPS = ['Field', 'Movement', 'Ideology'];
 export function mentionTags(ms, have, notes, drop = new Set()) {
   const out = [], later = [];

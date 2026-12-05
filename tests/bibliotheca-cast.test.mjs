@@ -459,3 +459,29 @@ test('built: every book with a cast is tagged with it (re-tagged after the lake 
     assert.deepEqual(missing, [], `${cast.slug}: auto records the book is not tagged with (run tag-terms.mjs ${cast.slug} after the lake build)`);
   }
 });
+
+// The small points of 4 December 2026: the cast holds a canon item's names as the lake does (its reviewed list, not
+// Wikidata's first six), and drops the misleading shared names the lake drops (aliases.mjs ALIAS_DROP), by QID.
+test('lakeAliases: a canon item keeps the canon’s reviewed names, and a name ALIAS_DROP takes goes, as in the lake build', async () => {
+  const { CANON_BY_QID } = await import('../lake/scripts/canon.mjs');
+  const reviewed = CANON_BY_QID.get('Q76430').aliases;
+  assert.ok(Array.isArray(reviewed) && reviewed.length);
+  assert.deepEqual(lakeAliases({ q: 'Q76430', label: 'Carl von Clausewitz', aliases: ['Clausewitz', 'Karl von Clausewitz', 'General Clausewitz'] }), reviewed);
+  assert.deepEqual(lakeAliases({ q: 'Q37643', label: 'Gulf War', aliases: ['Iraq War', 'First Iraq War', 'Gulf War I'] }), ['First Iraq War', 'Gulf War I']);
+  assert.deepEqual(lakeAliases({ q: 'Q545449', label: 'Iraq War', aliases: ['Second Gulf War'] }), ['Second Gulf War'], 'another item keeps its own');
+});
+
+// The second readers of 5 December 2026 (their finding 33): an item of ALIAS_OVERRIDES (aliases.mjs, Wikidata's English
+// aliases vandalised) keeps the held names in the cast as in the lake build, so a book is never tagged by the damage.
+test('lakeAliases: an item of ALIAS_OVERRIDES keeps its held names, as in the lake build', async () => {
+  const { ALIAS_OVERRIDES, ALIAS_OVERRIDE } = await import('../lake/scripts/aliases.mjs');
+  assert.ok(ALIAS_OVERRIDES.length >= 2 && ALIAS_OVERRIDES.every(o => /^Q\d+$/.test(o.q) && o.names.length && o.why));
+  for (const { q, names } of ALIAS_OVERRIDES) {
+    const got = lakeAliases({ q, label: 'Its label', aliases: ['A sentence of vandalism', 'Another'] });
+    assert.deepEqual(got, recordAliases([], 'Its label', [], names, q), q);
+    assert.ok(!got.includes('A sentence of vandalism'), `${q}: Wikidata's damaged names are not read`);
+  }
+  assert.equal(ALIAS_OVERRIDE.get('Q834456')?.[0], 'SARS outbreak');
+  assert.match(readFileSync(new URL('../bibliotheca/scripts/cast.mjs', import.meta.url), 'utf8'), /CANON_BY_QID\.get\(item\.q\)\?\.aliases \?\? ALIAS_OVERRIDE\.get\(item\.q\)/);
+  assert.match(readFileSync(new URL('../lake/scripts/build.mjs', import.meta.url), 'utf8'), /import \{[^}]*ALIAS_OVERRIDE[^}]*\} from '\.\/aliases\.mjs'/, 'the build reads the same list');
+});

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T18:14:11.190Z",
+  "generated": "2026-12-05T18:17:18.823Z",
   "ok": false,
   "problems": 5,
   "failing": [
@@ -7,11 +7,6 @@
       "name": "Realtime Battlefield refresh",
       "what": "battlefield-refresh.yml",
       "detail": "last scheduled run failure on 2026-11-30 19:09 UTC: https://github.com/JudePettit/jdpi/actions/runs/46492166387"
-    },
-    {
-      "name": "Geopolitical Volatility refresh",
-      "what": "volatility-refresh.yml",
-      "detail": "last scheduled run failure on 2026-12-04 02:05 UTC: https://github.com/JudePettit/jdpi/actions/runs/47248921630"
     },
     {
       "name": "Investor Impersonator refresh",
@@ -27,7 +22,12 @@
       "name": "Master Index refresh",
       "what": "lake-refresh.yml",
       "detail": "last scheduled run failure on 2026-12-03 05:52 UTC: https://github.com/JudePettit/jdpi/actions/runs/47045721736"
+    },
+    {
+      "name": "National Analysis refresh",
+      "what": "national-refresh.yml",
+      "detail": "last scheduled run failure on 2026-12-05 04:42 UTC: https://github.com/JudePettit/jdpi/actions/runs/47480083049"
     }
   ],
-  "run": "https://github.com/JudePettit/jdpi/actions/runs/47395474774"
+  "run": "https://github.com/JudePettit/jdpi/actions/runs/47552775498"
 }

@@ -5,47 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Vitruvian Manager Realtime Calendar
 X-WR-CALDESC:Political events from six months ago to eighteen months ahead 
- (2026-06-04 to 2028-06-04)\, from Vitruvian Manager's Realtime Calendar.
+ (2026-06-05 to 2028-06-05)\, from Vitruvian Manager's Realtime Calendar.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VEVENT
-UID:acb357e3c69175bf@jdpi.pages.dev
-DTSTAMP:20261204T060548Z
-DTSTART;VALUE=DATE:20260604
-DTEND;VALUE=DATE:20260605
-SUMMARY:The United States House of Representatives passes legislation to pr
- ovide a new batch of aid to Ukraine and impose new… (Russia)
-DESCRIPTION:The United States House of Representatives passes legislation t
- o provide a new batch of aid to Ukraine and impose new sanctions on Russia
- .\n\nSanctions: Russia\nReported by Reuters: https://www.reuters.com/world
- /us/us-house-backs-russia-sanctions-ukraine-aid-latest-blow-trump-2026-06-
- 05/\nSource: https://en.wikipedia.org/wiki/International_sanctions_during_
- the_Russo-Ukrainian_war\nText: Wikipedia (CC BY-SA 4.0)\, via Vitruvian Ma
- nager (jdpi.pages.dev).
-CATEGORIES:Sanctions
-URL:https://en.wikipedia.org/wiki/International_sanctions_during_the_Russo-
- Ukrainian_war
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:80f5ee164381700c@jdpi.pages.dev
-DTSTAMP:20261204T060548Z
-DTSTART;VALUE=DATE:20260604
-DTEND;VALUE=DATE:20260605
-SUMMARY:Janez Janša takes power (Slovenia)
-DESCRIPTION:Ivan Janša\, better known as Janez Janša\, is a Slovenian pol
- itician who has served as Prime Minister of Slovenia since 2026\, a positi
- on he previously held from 2004 to 2008\, from 2012 to 2013 and from 2020 
- to 2022. Since 1993\, Janša has led the Slovenian Democratic Party\, whic
- h has emerged as the pre-eminent Slovenian right-wing party.\n\nNew leader
- : Slovenia\nSource: https://en.wikipedia.org/wiki/Janez_Jan%C5%A1a\nText: 
- Wikipedia (CC BY-SA 4.0)\, via Vitruvian Manager (jdpi.pages.dev).
-CATEGORIES:New leader
-URL:https://en.wikipedia.org/wiki/Janez_Jan%C5%A1a
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 BEGIN:VEVENT
 UID:f72058177d728fb9@jdpi.pages.dev
 DTSTAMP:20261204T060548Z

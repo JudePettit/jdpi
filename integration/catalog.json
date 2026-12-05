@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T12:47:13.427Z",
+  "generated": "2026-12-05T14:32:56.943Z",
   "name": "Vitruvian Manager data catalogue",
   "publisher": "JDP-Iq",
   "description": "Every public dataset in Vitruvian Manager (VM, by JDP-Iq), with its fields, size, licence and sources. Read-only; no keys. Files are static JSON on this site; the MCP server (/mcp) and the JSON API (/api/v1/) query them with row and size caps.",
@@ -1080,7 +1080,7 @@
         "Wikidata (CC0)",
         "Wikipedia Current events portal (CC BY-SA), from January 2026"
       ],
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "refresh": "daily",
       "page": "q/calendar.html?period=contemporary",
       "derivedFrom": [
@@ -1090,7 +1090,7 @@
         "calendar/data/2010s.json",
         "calendar/data/2020s.json"
       ],
-      "bytes": 166454
+      "bytes": 166503
     },
     {
       "id": "intelligence-briefing-stories",
@@ -2139,10 +2139,10 @@
         "Wikidata (CC0)",
         "Wikipedia Current events portal (CC BY-SA), from January 2026"
       ],
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "refresh": "daily",
       "page": "q/calendar.html?period=history",
-      "bytes": 2912110
+      "bytes": 2912169
     },
     {
       "id": "encyclopaedia-entities",

@@ -1,0 +1,1557 @@
+{
+ "format": "vm-daily-synopsis-day/1",
+ "day": "2026-12-05",
+ "input": "2026-12-05-cd3500692579",
+ "generated": "2026-12-05T02:31:44.593Z",
+ "updated": "2026-12-05T02:31:44.593Z",
+ "window": {
+  "from": "2026-12-04T00:51:15.336Z",
+  "to": "2026-12-05T00:51:15.336Z"
+ },
+ "storeGenerated": "2026-12-05T00:51:15.336Z",
+ "authorship": "rules",
+ "model": null,
+ "label": {
+  "text": "This digest was assembled by rules, with no AI model: Vitruvian Manager’s code picked the stories and grouped the outlets’ own headlines beneath them, and no person checked it. The linked reports are the sources.",
+  "five": "The 5 Sided Analysis under each story lays out the outlets’ own headlines by side, far left to far right, by rules alone.",
+  "notProof": "A side with no headline here was not found among Vitruvian Manager’s outlets, which is not proof that the side did not report it.",
+  "meta": "Assembled by rules, with no AI model; no person checked it"
+ },
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "written": {
+  "status": "missing",
+  "note": "The written digest is not available for this day.",
+  "attempts": []
+ },
+ "lead": null,
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 19,
+   "lead": "s1-12",
+   "headlines": [
+    {
+     "id": "s1-1",
+     "side": "left",
+     "outlet": "Mother Jones",
+     "outletId": "motherjones",
+     "caution": false,
+     "access": "free",
+     "headline": "John Bolton Sentenced to Six Months in Prison",
+     "url": "https://www.motherjones.com/politics/2026/12/john-bolton-prison-court-book-classified-information-leak/",
+     "published": "2026-12-04T19:59:18.000Z"
+    },
+    {
+     "id": "s1-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump enemy John Bolton heads to prison for mishandling classified documents",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/john-bolton-prison-trump-classified-documents-b3097088.html",
+     "published": "2026-12-04T19:50:12.000Z"
+    },
+    {
+     "id": "s1-3",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "Trump Celebrates John Bolton’s Prison Sentence Over Classified Docs",
+     "url": "https://newrepublic.com/post/218646/trump-celebrates-john-bolton-prison-sentence-classified-docs",
+     "published": "2026-12-04T18:58:09.000Z"
+    },
+    {
+     "id": "s1-4",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Ex-Trump adviser John Bolton due for sentencing in classified data case after Iran hack warning",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/john-bolton-sentencing-classified-information-b3096749.html",
+     "published": "2026-12-04T10:12:59.000Z"
+    },
+    {
+     "id": "s1-5",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Ex-Trump adviser John Bolton sentenced to six months in prison over classified diaries",
+     "url": "https://www.france24.com/en/americas/20261204-ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-over-classified-diaries",
+     "published": "2026-12-04T20:27:04.000Z"
+    },
+    {
+     "id": "s1-6",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "John Bolton sentenced to 6 months in prison in classified documents case",
+     "url": "https://thehill.com/regulation/court-battles/6259064-john-bolton-sentenced-prison-sensitive-documents/",
+     "published": "2026-12-04T18:40:03.000Z"
+    },
+    {
+     "id": "s1-7",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Former Trump adviser John Bolton gets 6 months in prison in classified information case",
+     "url": "https://www.upi.com/Top_News/US/2026/12/04/john-bolton-sentenced-classified-documents/7051796402347/",
+     "published": "2026-12-04T19:10:12.000Z"
+    },
+    {
+     "id": "s1-8",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Ex-Trump adviser John Bolton receives 6-month prison sentence",
+     "url": "https://www.dw.com/en/ex-trump-adviser-john-bolton-receives-6-month-prison-sentence/a-80146641?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-04T18:42:00.000Z"
+    },
+    {
+     "id": "s1-9",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+     "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o",
+     "published": "2026-12-04T22:26:29.000Z"
+    },
+    {
+     "id": "s1-10",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Live updates: John Bolton sentenced to 6 months in prison; US labor market stalls",
+     "url": "https://thehill.com/homenews/administration/6258707-live-updates-trump-nvidia-jensen-huang-john-bolton/",
+     "published": "2026-12-04T18:32:46.000Z"
+    },
+    {
+     "id": "s1-11",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Trump critic John Bolton gets six months behind bars",
+     "url": "https://www.axios.com/2026/12/04/john-bolton-sentenced-six-months-classified-information",
+     "published": "2026-12-04T18:59:21.000Z"
+    },
+    {
+     "id": "s1-12",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "John Bolton sentenced to six months in prison for mishandling classified information",
+     "url": "https://www.foxnews.com/politics/john-bolton-sentenced-six-months-classified-documents-iran-hacking",
+     "published": "2026-12-04T18:33:45.000Z"
+    },
+    {
+     "id": "s1-13",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "John Bolton Sentenced To 6 Months In Prison",
+     "url": "https://dailycaller.com/2026/12/04/john-bolton-sentenced-six-months-prison",
+     "published": "2026-12-04T21:10:53.000Z"
+    },
+    {
+     "id": "s1-14",
+     "side": "right",
+     "outlet": "The American Conservative",
+     "outletId": "amconmag",
+     "caution": false,
+     "access": "free",
+     "headline": "John Bolton, Ex-Trump Advisor, Sentenced to Six Months in Prison",
+     "url": "https://www.theamericanconservative.com/john-bolton-ex-trump-advisor-sentenced-to-six-months-in-prison/",
+     "published": "2026-12-04T18:54:31.000Z"
+    },
+    {
+     "id": "s1-15",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "John Bolton Sentenced To Six Months In Prison For Mishandling Classified Information",
+     "url": "https://www.zerohedge.com/political/trump-wanted-him-dealt-harshly-watch-bolton-walks-court-facing-five-years-prison",
+     "published": "2026-12-04T20:00:00.000Z"
+    },
+    {
+     "id": "s1-16",
+     "side": "far_right",
+     "outlet": "TheBlaze",
+     "outletId": "blaze",
+     "caution": true,
+     "access": "unknown",
+     "headline": "John Bolton sentenced to prison",
+     "url": "https://www.theblaze.com/news/john-bolton-prison-sentence",
+     "published": "2026-12-04T19:30:00.000Z"
+    },
+    {
+     "id": "s1-17",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "John Bolton Sentenced to 6 Months in Prison",
+     "url": "https://www.breitbart.com/politics/2026/12/04/john-bolton-sentenced-6-months-prison/",
+     "published": "2026-12-04T21:45:32.000Z"
+    },
+    {
+     "id": "s1-18",
+     "side": "far_right",
+     "outlet": "WND",
+     "outletId": "wnd",
+     "caution": true,
+     "access": "free",
+     "headline": "'A total sleazebag': John Bolton sentenced to 6 months in prison for mishandling classified documents",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb2FmRVdlanZNUGtZdEpTcnA2T0hHWk5MZVZSWmdpancwYXVORkRES1YzbDI0Yi1JSlRaZnkwRDZEVGJ1V1RDTy1mMnIzUVk5aHNyc2tKYUNoa2FDWFFnRUZHY1hhS3h6ZUJkV2trMTV5QUc4c2J6Z2tTb1hmUHdreXFoTTR2OHJTYVE?oc=5",
+     "published": "2026-12-04T20:07:48.000Z"
+    },
+    {
+     "id": "s1-19",
+     "side": "far_right",
+     "outlet": "The National Pulse",
+     "outletId": "nationalpulse",
+     "caution": true,
+     "access": "free",
+     "headline": "BREAKING: John Bolton Sentenced to Federal Prison.",
+     "url": "https://thenationalpulse.com/2026/12/04/breaking-john-bolton-sentenced-to-federal-prison/",
+     "published": "2026-12-04T18:39:03.000Z"
+    },
+    {
+     "id": "s1-20",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "John Bolton sentenced to 6 months in prison, fined $2.25M in classified docs case",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZEYxb3FqQ0R0QmI3cl9HUVZkaGVXWVBzeXZxR2VjWmJlYk5MNG5EVGJwa20wbFNTYjZrODZGdUNYdkhXUjk0YUFiVmYza1luOW91VF82VzRBemtwbUc4cEJBczZmWllCT3FIdHFvd3JDTTZMeUtDTUVPUUd1YVR1eF9mT0VKdXhfNFE3aDZlbTM4WEVNUW9UTjFFM042YXZ2WlNwSWNFTE52Y3ZwRjdj?oc=5",
+     "published": "2026-12-04T19:08:40.000Z"
+    },
+    {
+     "id": "s1-21",
+     "side": "far_right",
+     "outlet": "The Federalist",
+     "outletId": "federalist",
+     "caution": true,
+     "access": "free",
+     "headline": "John Bolton Hit With 6-Month Prison Sentence For Mishandling Classified Info",
+     "url": "https://thefederalist.com/2026/12/04/john-bolton-hit-with-6-month-prison-sentence-for-mishandling-classified-info/",
+     "published": "2026-12-04T20:54:58.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 3,
+      "headlines": [
+       "s1-1",
+       "s1-2",
+       "s1-3",
+       "s1-4"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 6,
+      "headlines": [
+       "s1-5",
+       "s1-6",
+       "s1-7",
+       "s1-8",
+       "s1-9",
+       "s1-10",
+       "s1-11"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 3,
+      "headlines": [
+       "s1-12",
+       "s1-13",
+       "s1-14"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 7,
+      "headlines": [
+       "s1-15",
+       "s1-16",
+       "s1-17",
+       "s1-18",
+       "s1-19",
+       "s1-20",
+       "s1-21"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 12,
+   "lead": "s2-1",
+   "headlines": [
+    {
+     "id": "s2-1",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Supreme Court declines to halt firing squad execution of Fort Hood shooter Nidal Hasan",
+     "url": "https://thehill.com/regulation/court-battles/6260119-supreme-court-firing-squad-execution-foot-hood-shooter-nidal-hasan/",
+     "published": "2026-12-04T19:29:12.000Z"
+    },
+    {
+     "id": "s2-2",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Fort Hood shooter Nidal Hasan files last-ditch appeal as US Army prepares for firing squad execution",
+     "url": "https://www.france24.com/en/americas/20261204-fort-hood-shooter-nidal-hasan-files-last-ditch-appeal-as-us-army-prepares-for-firing-squad-execution",
+     "published": "2026-12-04T08:31:29.000Z"
+    },
+    {
+     "id": "s2-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Supreme Court declines to halt execution of Fort Hood shooter Nidal Hasan",
+     "url": "https://www.upi.com/Top_News/US/2026/12/04/scotus-execution-nidal-hasan-military/3891796416707/",
+     "published": "2026-12-04T21:00:13.000Z"
+    },
+    {
+     "id": "s2-4",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "US Supreme Court refuses to halt Nidal Hasan's firing squad execution",
+     "url": "https://www.dw.com/en/us-supreme-court-refuses-to-halt-nidal-hasan-s-firing-squad-execution/a-80125184?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-04T19:54:00.000Z"
+    },
+    {
+     "id": "s2-5",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "US Supreme Court will not stop Fort Hood attacker's execution",
+     "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o",
+     "published": "2026-12-04T21:00:52.000Z"
+    },
+    {
+     "id": "s2-6",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "US Supreme Court refuses to halt execution of military base shooter",
+     "url": "https://www.euronews.com/2026/12/04/us-supreme-court-refuses-to-halt-execution-of-military-base-shooter",
+     "published": "2026-12-04T21:30:28.000Z"
+    },
+    {
+     "id": "s2-7",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Supreme Court clears way for first U.S. military execution in 65 years",
+     "url": "https://www.axios.com/2026/12/04/supreme-court-fort-hood-execution-nidal-hasan",
+     "published": "2026-12-04T19:44:49.000Z"
+    },
+    {
+     "id": "s2-8",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Woke Gavin Newsom takes swipe at firing squad execution of Fort Hood killer after granting clemency to every death row prisoner in California",
+     "url": "https://www.dailymail.com/news/article-16344303/Newsom-firing-squad-execution-Fort-Hood.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-04T08:22:27.000Z"
+    },
+    {
+     "id": "s2-9",
+     "side": "far_right",
+     "outlet": "WND",
+     "outletId": "wnd",
+     "caution": true,
+     "access": "free",
+     "headline": "By firing squad: Supreme Court clears way for Fort Hood shooter's execution",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbFpNUUdQZGRaRjdPU3lhMEVXTWJVb3RwWnpQbjlfOVVBSXRQWFB6MFZHQ2RtZmRlQUJZY01HZkNnVjdSLUd6bkFkWTE2eFpYQXFnLWVFSERuYTlteW1tQ0VNZEdvYjhQNTRRaWJwSlMxU2x0anpjVzJmdTIwSDFuVjVB?oc=5",
+     "published": "2026-12-04T21:06:30.000Z"
+    },
+    {
+     "id": "s2-10",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "BREAKING: Supreme Court Won’t Block Firing Squad Execution of Fort Hood Jihadist Nidal Hasan",
+     "url": "https://www.thegatewaypundit.com/2026/12/breaking-supreme-court-wont-block-firing-squad-execution/",
+     "published": "2026-12-04T19:40:13.000Z"
+    },
+    {
+     "id": "s2-11",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Fort Hood Shooter's Execution Set For Saturday After Supreme Court Refuses To Stay",
+     "url": "https://www.zerohedge.com/political/hasan-will-be-executed-question-when-fort-hood-killers-final-supreme-court-gambit",
+     "published": "2026-12-04T19:24:23.000Z"
+    },
+    {
+     "id": "s2-12",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "SCOTUS denies Fort Hood killer’s attempt to delay execution",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQY0tQV1J5SGwtZl8wTkRfUEZpUmM3UkRVRFFlMEJjODZRRUx4cExpc1I3UlV4bzlYbTl5azBQWWp2bUprb1FCUXJGMkdNMS1DcnNnUE9SakJ6SWFzRDY3MWhmMW1nNHoxYmlGR3FlZ0RPLWVHMkhNY1d1akI2bVhMZ2luLWJvUEw1T09XWUFCUE9Rejg?oc=5",
+     "published": "2026-12-04T22:17:50.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 7,
+      "headlines": [
+       "s2-1",
+       "s2-2",
+       "s2-3",
+       "s2-4",
+       "s2-5",
+       "s2-6",
+       "s2-7"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s2-8"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 4,
+      "headlines": [
+       "s2-9",
+       "s2-10",
+       "s2-11",
+       "s2-12"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 9,
+   "lead": "s3-5",
+   "headlines": [
+    {
+     "id": "s3-1",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "Judge Allows Trump to Close the Kennedy Center After All",
+     "url": "https://newrepublic.com/post/218628/judge-donald-trump-major-win-kennedy-center",
+     "published": "2026-12-04T17:15:39.000Z"
+    },
+    {
+     "id": "s3-2",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "Trump Takes a Victory Lap as Judge Allows Closure of Kennedy Center",
+     "url": "https://newrepublic.com/post/218649/trump-celebrates-judge-close-kennedy-center",
+     "published": "2026-12-04T19:15:30.000Z"
+    },
+    {
+     "id": "s3-3",
+     "side": "left",
+     "outlet": "The Atlantic",
+     "outletId": "atlantic",
+     "caution": false,
+     "access": "metered",
+     "headline": "A Win for the Kennedy Center, but Not for Trump",
+     "url": "https://www.theatlantic.com/culture/2026/12/kennedy-center-renovation/689685/",
+     "published": "2026-12-04T21:38:00.000Z"
+    },
+    {
+     "id": "s3-4",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Judge compares Trump to ‘splenetic uncle at Thanksgiving’ in major Kennedy Center ruling",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-kennedy-center-closure-court-ruling-b3097071.html",
+     "published": "2026-12-04T18:00:42.000Z"
+    },
+    {
+     "id": "s3-5",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump gets OK from judge to close Kennedy Center for repairs",
+     "url": "https://www.upi.com/Top_News/US/2026/12/04/trump-ok-kennedy-center-close-repairs/6471796415539/",
+     "published": "2026-12-04T20:47:05.000Z"
+    },
+    {
+     "id": "s3-6",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Federal judge rules Kennedy Center can close for renovations, lifting block",
+     "url": "https://thehill.com/regulation/court-battles/6259760-judge-reverses-kennedy-center-closure/",
+     "published": "2026-12-04T17:45:03.000Z"
+    },
+    {
+     "id": "s3-7",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Trump can proceed with Kennedy Center closure — but not its renaming",
+     "url": "https://www.axios.com/2026/12/04/trump-kennedy-center-two-year-closure",
+     "published": "2026-12-04T19:24:37.000Z"
+    },
+    {
+     "id": "s3-8",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Obama Judge Lets Trump Shut Down Kennedy Center For Two Years, Won't Brush Him Off As A \"Splenetic Uncle\"",
+     "url": "https://www.zerohedge.com/political/judge-allows-kennedy-center-be-closed-renovation",
+     "published": "2026-12-04T20:20:00.000Z"
+    },
+    {
+     "id": "s3-9",
+     "side": "far_right",
+     "outlet": "WND",
+     "outletId": "wnd",
+     "caution": true,
+     "access": "free",
+     "headline": "'The public interest': Judge endorses Trump plan for much-needed Kennedy Center repairs",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZ085Z2NvWlM0X1hQbGFJbjF4SGVuYVg2OHo4ek9kN0VoMDhBdGdvSXZZNGZRN21ocmJ2RUg4bGVOYnhuMVMtb0RKVVczeHdIWGl2al9rWHFuaEV3Z09jTm02ZWx2WjJyU3gxLTNXSVRMcHpPSkpGLUVGbzRfdzlQRnJUU3VIbXlVaGc?oc=5",
+     "published": "2026-12-04T18:43:33.000Z"
+    },
+    {
+     "id": "s3-10",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "Judge Allows Kennedy Center Renovations to Move Forward-Ban on Name Change Stays in Place",
+     "url": "https://www.thegatewaypundit.com/2026/12/judge-allows-kennedy-center-renovations-move-forward-ban/",
+     "published": "2026-12-04T20:20:59.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 3,
+      "headlines": [
+       "s3-1",
+       "s3-2",
+       "s3-3",
+       "s3-4"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 3,
+      "headlines": [
+       "s3-5",
+       "s3-6",
+       "s3-7"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 3,
+      "headlines": [
+       "s3-8",
+       "s3-9",
+       "s3-10"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 7,
+   "lead": "s4-1",
+   "headlines": [
+    {
+     "id": "s4-1",
+     "side": "far_left",
+     "outlet": "Jacobin",
+     "outletId": "jacobin",
+     "caution": false,
+     "access": "free",
+     "headline": "No, Warren Buffett Was Not a “Good Billionaire”",
+     "url": "https://jacobin.com/2026/12/warren-buffett-wealth-workers-inheritance",
+     "published": "2026-12-04T15:06:36.229Z"
+    },
+    {
+     "id": "s4-2",
+     "side": "left",
+     "outlet": "Mother Jones",
+     "outletId": "motherjones",
+     "caution": false,
+     "access": "free",
+     "headline": "Warren Buffett’s Climate Legacy: The Good, the Bad, and the Ugly",
+     "url": "https://www.motherjones.com/politics/2026/12/warren-buffett-climate-legacy-death-berkshire-hathaway-portfolio-fossil-fuels-pollution-coal-oil-gas-insurance-renewables/",
+     "published": "2026-12-04T12:30:00.000Z"
+    },
+    {
+     "id": "s4-3",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Warren Buffett has been buried in a small ceremony, his son tells the AP",
+     "url": "https://www.independent.co.uk/news/world/americas/warren-buffett-omaha-berkshire-hathaway-new-england-b3097101.html",
+     "published": "2026-12-04T19:12:37.000Z"
+    },
+    {
+     "id": "s4-4",
+     "side": "centre",
+     "outlet": "The Christian Science Monitor",
+     "outletId": "csmonitor",
+     "caution": false,
+     "access": "paid",
+     "headline": "Warren Buffett, the humble giver of Omaha",
+     "url": "https://www.csmonitor.com/Editorials/the-monitors-view/2026/1204/Warren-Buffett-the-humble-giver-of-Omaha?icid=rss",
+     "published": "2026-12-04T20:49:07.000Z"
+    },
+    {
+     "id": "s4-5",
+     "side": "centre",
+     "outlet": "The Christian Science Monitor",
+     "outletId": "csmonitor",
+     "caution": false,
+     "access": "paid",
+     "headline": "In an age of disruption, Warren Buffett practiced patience",
+     "url": "https://www.csmonitor.com/Business/2026/1204/buffett-legacy-investing-value-economy?icid=rss",
+     "published": "2026-12-04T21:47:15.000Z"
+    },
+    {
+     "id": "s4-6",
+     "side": "right",
+     "outlet": "National Review",
+     "outletId": "nationalreview",
+     "caution": false,
+     "access": "unknown",
+     "headline": "The Mixed Legacy of Warren Buffett",
+     "url": "https://www.nationalreview.com/article/the-mixed-legacy-of-warren-buffett",
+     "published": "2026-12-04T01:48:03.000Z"
+    },
+    {
+     "id": "s4-7",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "How the world's greatest investor Warren Buffett, known for his folksy image, shared his life with two women who adored him - and each other",
+     "url": "https://www.dailymail.com/news/article-16343917/worlds-greatest-investor-Warren-Buffett-folksy-image-shared-life-two-women-adored.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-04T08:32:13.000Z"
+    },
+    {
+     "id": "s4-8",
+     "side": "far_right",
+     "outlet": "TheBlaze",
+     "outletId": "blaze",
+     "caution": true,
+     "access": "paid",
+     "headline": "'Abortion is Warren Buffett's real legacy': Jason Whitlock says obituaries ignored the cause Warren supported greatly",
+     "url": "https://www.theblaze.com/shows/fearless-with-jason-whitlock/abortion-is-warren-buffetts-real-legacy-jason-whitlock-says-obituaries-ignored-the-cause-closest-to-buffetts-heart",
+     "published": "2026-12-04T18:30:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 1,
+      "headlines": [
+       "s4-1"
+      ]
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 2,
+      "headlines": [
+       "s4-2",
+       "s4-3"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s4-4",
+       "s4-5"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 2,
+      "headlines": [
+       "s4-6",
+       "s4-7"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s4-8"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 7,
+   "lead": "s5-6",
+   "headlines": [
+    {
+     "id": "s5-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Blow to Trump’s ‘triumphal’ arch as second judge blocks construction on his massive DC project",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-arch-washington-blocked-judge-b3096688.html",
+     "published": "2026-12-04T14:57:40.000Z"
+    },
+    {
+     "id": "s5-2",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "Trump Dealt Massive Loss as Judge Allows Arch Lawsuit to Expand",
+     "url": "https://newrepublic.com/post/218605/donald-trump-arch-blocked-lawsuit-kennedy",
+     "published": "2026-12-04T14:14:00.000Z"
+    },
+    {
+     "id": "s5-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Second federal judge blocks Trump arch",
+     "url": "https://thehill.com/homenews/administration/6259007-second-federal-judge-blocks-trump-arch/",
+     "published": "2026-12-04T13:11:20.000Z"
+    },
+    {
+     "id": "s5-4",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Federal judge in D.C. again blocks Trump's planned arch",
+     "url": "https://www.upi.com/Top_News/US/2026/12/04/trump-arch-judge/1521796400822/",
+     "published": "2026-12-04T18:08:05.000Z"
+    },
+    {
+     "id": "s5-5",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Second US judge blocks Trump's plan to build giant arch",
+     "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do",
+     "published": "2026-12-04T14:05:34.000Z"
+    },
+    {
+     "id": "s5-6",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Judge blocks Trump's massive triumphal arch, says project likely violates federal law",
+     "url": "https://www.foxnews.com/politics/judge-blocks-trumps-massive-triumphal-arch-says-project-likely-violates-federal-law",
+     "published": "2026-12-04T10:42:33.000Z"
+    },
+    {
+     "id": "s5-7",
+     "side": "far_right",
+     "outlet": "The National Pulse",
+     "outletId": "nationalpulse",
+     "caution": true,
+     "access": "free",
+     "headline": "Foreign-Born Obama Judge Blocks Trump’s Triumphal Arch Celebrating America 250.",
+     "url": "https://thenationalpulse.com/2026/12/04/foreign-born-obama-judges-blocks-trumps-triumphal-arch-celebrating-america-250/",
+     "published": "2026-12-04T21:10:12.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 2,
+      "headlines": [
+       "s5-1",
+       "s5-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 3,
+      "headlines": [
+       "s5-3",
+       "s5-4",
+       "s5-5"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s5-6"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s5-7"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s6",
+   "rank": 6,
+   "outlets": 6,
+   "lead": "s6-4",
+   "headlines": [
+    {
+     "id": "s6-1",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "U.S. F-16 goes down near Hormuz, pilot rescued by drone boat",
+     "url": "https://www.axios.com/2026/12/05/f-16-downed-iran-hormuz-usv",
+     "published": "2026-12-05T00:00:42.000Z"
+    },
+    {
+     "id": "s6-2",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "US F-16 fighter jet goes down near Strait of Hormuz",
+     "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-05T00:33:00.000Z"
+    },
+    {
+     "id": "s6-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "US F-16 fighter jet goes down near Iran; pilot rescued, source says",
+     "url": "https://thehill.com/policy/defense/6260770-us-f16-pilot-rescued-hormuz/",
+     "published": "2026-12-04T23:59:20.000Z"
+    },
+    {
+     "id": "s6-4",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "F-16 fighter jet 'shot down' near the Strait of Hormuz as pilot is rescued by drone boat: report",
+     "url": "https://www.dailymail.com/news/article-16346679/fighter-jet-shot-near-Strait-Hormuz-pilot-rescued.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-05T00:21:50.000Z"
+    },
+    {
+     "id": "s6-5",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "F-16 pilot survives going down near Strait of Hormuz thanks to drone boat rescue",
+     "url": "https://www.washingtonexaminer.com/policy/defense/4824023/f-16-pilot-survive-down-strait-of-hormuz-drone-boat-rescue/",
+     "published": "2026-12-05T00:11:35.000Z"
+    },
+    {
+     "id": "s6-6",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "BREAKING: F-16 Downed Near Iran, Pilot Rescued by US Drone Boat",
+     "url": "https://www.thegatewaypundit.com/2026/12/breaking-f-16-downed-near-iran-pilot-rescued/",
+     "published": "2026-12-04T23:20:40.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 3,
+      "headlines": [
+       "s6-1",
+       "s6-2",
+       "s6-3"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 2,
+      "headlines": [
+       "s6-4",
+       "s6-5"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s6-6"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s7",
+   "rank": 7,
+   "outlets": 6,
+   "lead": "s7-2",
+   "headlines": [
+    {
+     "id": "s7-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
+     "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
+     "published": "2026-12-04T07:45:53.000Z"
+    },
+    {
+     "id": "s7-2",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Venezuela opposition figure Gonzalez Urrutia returns home from exile",
+     "url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile",
+     "published": "2026-12-04T03:49:54.000Z"
+    },
+    {
+     "id": "s7-3",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Venezuela: Crowds welcome Edmundo González home after two years in exile",
+     "url": "https://www.euronews.com/video/2026/12/04/venezuela-crowds-welcome-edmundo-gonzalez-home-after-two-years-in-exile",
+     "published": "2026-12-04T10:20:17.000Z"
+    },
+    {
+     "id": "s7-4",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Exiled opposition leader Edmundo González returns to Venezuela",
+     "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o",
+     "published": "2026-12-04T04:22:31.000Z"
+    },
+    {
+     "id": "s7-5",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Venezuela opposition leader Urrutia returns after 27 months in exile",
+     "url": "https://www.dw.com/en/venezuela-opposition-leader-urrutia-returns-after-27-months-in-exile/a-80137558?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-04T05:22:00.000Z"
+    },
+    {
+     "id": "s7-6",
+     "side": "right",
+     "outlet": "New York Post",
+     "outletId": "nypost",
+     "caution": true,
+     "access": "free",
+     "headline": "Edmundo González, widely recognized as Venezuela’s presidential election winner, returns from exile",
+     "url": "https://nypost.com/2026/12/04/world-news/venezuela-recognized-presidential-election-winner-edmundo-gonzalez-returns-from-exile/",
+     "published": "2026-12-04T07:23:56.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s7-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 4,
+      "headlines": [
+       "s7-2",
+       "s7-3",
+       "s7-4",
+       "s7-5"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s7-6"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s8",
+   "rank": 8,
+   "outlets": 5,
+   "lead": "s8-5",
+   "headlines": [
+    {
+     "id": "s8-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Russia nuclear incident latest: Five people killed after fire breaks out at research facility in Sarov",
+     "url": "https://www.independent.co.uk/news/world/europe/russia-nuclear-emergency-sarov-incident-latest-updates-b3096670.html",
+     "published": "2026-12-04T08:26:03.000Z"
+    },
+    {
+     "id": "s8-2",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Five dead in serious incident at Russian nuclear centre, officials say",
+     "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo",
+     "published": "2026-12-04T09:21:24.000Z"
+    },
+    {
+     "id": "s8-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "5 killed in incident at Russian nuclear weapons development facility",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/04/five-dead-nuclear-facility/8661796375564/",
+     "published": "2026-12-04T11:01:01.000Z"
+    },
+    {
+     "id": "s8-4",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Five dead in Russian nuclear centre incident with casualties among staff",
+     "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff",
+     "published": "2026-12-04T09:16:00.000Z"
+    },
+    {
+     "id": "s8-5",
+     "side": "far_right",
+     "outlet": "The National Pulse",
+     "outletId": "nationalpulse",
+     "caution": true,
+     "access": "free",
+     "headline": "DEVELOPING: Five Dead Following ‘Serious’ Incident at Russian Nuclear Facility.",
+     "url": "https://thenationalpulse.com/2026/12/04/developing-five-dead-following-serious-incident-at-russian-nuclear-facility/",
+     "published": "2026-12-04T13:30:18.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s8-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 3,
+      "headlines": [
+       "s8-2",
+       "s8-3",
+       "s8-4"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s8-5"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s9",
+   "rank": 9,
+   "outlets": 4,
+   "lead": "s9-4",
+   "headlines": [
+    {
+     "id": "s9-1",
+     "side": "far_left",
+     "outlet": "Morning Star",
+     "outletId": "morningstar",
+     "caution": false,
+     "access": "metered",
+     "headline": "Blast at Russia’s main nuclear arms research centre kills 5",
+     "url": "https://morningstaronline.co.uk/article/blast-russias-main-nuclear-arms-research-centre-kills",
+     "published": "2026-12-04T16:29:30.000Z"
+    },
+    {
+     "id": "s9-2",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Five die in 'emergency' at Russia's main nuclear research centre",
+     "url": "https://news.sky.com/story/five-die-in-fire-at-russias-main-nuclear-research-centre-13618708",
+     "published": "2026-12-04T06:23:00.000Z"
+    },
+    {
+     "id": "s9-3",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Russia: What really happened at the nuclear research center blast?",
+     "url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-04T23:59:00.000Z"
+    },
+    {
+     "id": "s9-4",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Blast Inside Russia's Main Nuclear Research Center Kills Five",
+     "url": "https://www.breitbart.com/europe/2026/12/04/blast-inside-russias-main-nuclear-research-center-kills-five/",
+     "published": "2026-12-04T13:41:43.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 1,
+      "headlines": [
+       "s9-1"
+      ]
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s9-2",
+       "s9-3"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s9-4"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s10",
+   "rank": 10,
+   "outlets": 4,
+   "lead": "s10-1",
+   "headlines": [
+    {
+     "id": "s10-1",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "UK: Russell Brand to appeal rape, sexual assault convictions",
+     "url": "https://www.dw.com/en/uk-russell-brand-to-appeal-rape-sexual-assault-convictions/a-80137557?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-04T04:54:00.000Z"
+    },
+    {
+     "id": "s10-2",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Russell Brand to appeal rape, sexual abuse charges",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/04/russell-brand-notice-of-appeal-rape-sexual-assault-conviction/5471796400075/",
+     "published": "2026-12-04T16:10:03.000Z"
+    },
+    {
+     "id": "s10-3",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Russell Brand 'is APPEALING his rape and sexual assault convictions'",
+     "url": "https://www.dailymail.com/crime-desk/article-16343669/Russell-Brand-APPEALING-rape-sexual-assault-convictions.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-04T07:40:18.000Z"
+    },
+    {
+     "id": "s10-4",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Russell Brand appeals his conviction and prison sentence for rape and sexual assault",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNTJkZmpDb1hBWDZvMFFDNmcxTEFuWTJ3dHBPMXVuYjl2MVJQNlhOODl6SWk4c2o5ZnZFZC0zcHB0enk0bEViNThaX1BkbUdCUzl4a2lqN2RRT3I0Vm5ZamFFMnJwMkJmSENTUS1HX1FpSi1zLTVTX0pUb19vTzh6MjJlVnN4TkZYU0phTTMzc2s4d3FVRE5WTmMzZnZySF9yS0pkTWtKcV9oYWdVRWgwTnNPeHBwdW9Xb2lvOA?oc=5",
+     "published": "2026-12-04T09:03:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s10-1",
+       "s10-2"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s10-3"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s10-4"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  }
+ ]
+}

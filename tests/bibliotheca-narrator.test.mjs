@@ -8,7 +8,9 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import '../design/prp-voice.js';
-import { speakable, spoken, readable, chapterPassages, costFrom, permitFrom, MAX_UNIT, LECTURE, SPEEDS, secondsFor } from '../bibliotheca/neo/lib/narrate.js';
+import { speakable, spoken, readable, chapterPassages, costFrom, permitFrom, labelPassage, MAX_UNIT, LECTURE, SPEEDS, secondsFor } from '../bibliotheca/neo/lib/narrate.js';
+import { englishScope } from '../bibliotheca/neo/lib/translated.js';
+import { spokenText, SPOKEN_LABEL, parseSigns, scriptRuns, maskForTags } from '../bibliotheca/lib/marks.js';
 import { chapterTerms, span, nearestTerm, follow, fresh, WAIT, tour, SCREEN, TOUR_AFTER, TOUR_EVERY, TOUR_STAY } from '../bibliotheca/neo/lib/follow.js';
 import { picturesFor, turnOf } from '../bibliotheca/neo/lib/pictures.js';
 import { flatScenes } from '../kino/lib/format.js';
@@ -33,12 +35,37 @@ describe('narrate: the units', () => {
   test('over every book: footnote marks dropped, notes and tables skipped, every sentence at its own place, no unit over 200, the units joined give the spoken text back', () => {
     let units = 0, paragraphs = 0;
     for (const b of BOOKS) for (const c of b.chapters) for (const p of c.paragraphs) {
-      const sp = speakable(p);
+      // A book Claude translated is spoken by the marks' rule (bibliotheca/lib/marks.js, spokenText) in its chapter's
+      // scope; its rows, gaps and notes are not read.
+      const ai = b.translator?.kind === 'ai', scope = englishScope(c);
+      const sp = ai ? speakable(p, { ai, scope }) : speakable(p);
+      const said = t => (ai ? spokenText(t, { stage: !!p.speaker, scope }).text : say(t));
       if (p.kind === 'note' || (p.kind === 'verse' && / {2}/.test(p.text))) { assert.equal(sp.units.length, 0, `${b.slug} ${p.id}: a note or a table is not read`); continue; }
+      if (ai && (p.kind === 'row' || p.kind === 'gap')) { assert.equal(sp.units.length, 0, `${b.slug} ${p.id}: a row or a gap is not read`); continue; }
       if (!/\S/.test(p.text)) continue;
       paragraphs++;
       assert.doesNotMatch(sp.text, /\[\d{1,4}\]/, `${b.slug} ${p.id}: no footnote mark is spoken`);
-      assert.equal(sp.text, say(p.text), `${b.slug} ${p.id}: the spoken text`);
+      assert.equal(sp.text, said(p.text), `${b.slug} ${p.id}: the spoken text`);
+      if (ai) {
+        // Checked apart from spokenText (second reader, code, fault 2): a paragraph with no sign and no original-script
+        // run is said as any other book's; and every word outside the signs and runs (maskForTags blanks them) is said,
+        // in its order.
+        const signs = parseSigns(p.text, { scope });
+        // (a passage with a speaker, the Salt and Iron's, on the shelf since 5 December 2026, is said without its leading
+        // stage words, as narrate.js says and as `bare` below has it)
+        const stood = p.speaker ? p.text.replace(/^\[[^\]]*\]\s*/, '') : p.text;
+        if (!signs.length && !scriptRuns(p.text, signs).length && !/[\u{10190}-\u{101CF}]/u.test(p.text)) assert.equal(sp.text, say(stood), `${b.slug} ${p.id}: a paragraph with no sign is said as it stands`);
+        const bare = maskForTags(p.speaker ? p.text.replace(/^\[[^\]]*\]\s*/, m => ' '.repeat(m.length)) : p.text, { scope });
+        let from = 0;
+        for (const w of bare.match(/\p{L}{2,}/gu) || []) {
+          const at = sp.text.indexOf(w, from);
+          assert.ok(at >= 0, `${b.slug} ${p.id}: "${w}" is said, after what comes before it`);
+          from = at + w.length;
+        }
+        // The marks' rule (its 2.4 invariants): no sign's delimiter is said, nor an original-script run, nor an empty "()".
+        assert.doesNotMatch(sp.text, /[⟨⟩]|\(\s*\)|\p{Script=Arabic}|\p{Script=Han}/u, `${b.slug} ${p.id}: no sign, run or empty brackets spoken`);
+        assert.doesNotMatch(sp.text, /\( | [),;:]/, `${b.slug} ${p.id}: no space inside a bracket or before a stop`);
+      }
       assert.equal(sp.units.map(u => u.text).join(' '), sp.text, `${b.slug} ${p.id}: the units joined`);
       let n = 0;
       for (const u of sp.units) {
@@ -46,7 +73,20 @@ describe('narrate: the units', () => {
         assert.ok(u.text.length > 0 && u.text.length <= MAX_UNIT, `${b.slug} ${p.id}: a unit of ${u.text.length}`);
         assert.equal(u.text, V.canon(u.text), `${b.slug} ${p.id}: what the proxy counts is the unit itself`);
         assert.equal(sp.text.slice(u.s, u.e), u.text, `${b.slug} ${p.id}: at its place in the spoken text`);
-        assert.equal(say(p.text.slice(u.from, u.to)), u.text, `${b.slug} ${p.id}: at its place in the paragraph`);
+        // A long sentence may be cut inside a sign: then both pieces hold the whole sign, so the stretch says the unit and
+        // at most the rest of that sign.
+        if (ai) {
+          // (second reader, code, fault 2: "includes" alone let a stretch too wide pass) The stretch says the unit
+          // exactly, unless a cut falls inside what a sign says: then the two pieces' stretches overlap (each holds the whole sign), and the stretch says the unit and the rest of that sign after it (the
+          // piece before the cut) or before it (the piece after)
+          const got = say(said(p.text.slice(u.from, u.to)));
+          const k = sp.units.indexOf(u), before = k > 0 && sp.units[k - 1].to > u.from, after = k < sp.units.length - 1 && u.to > sp.units[k + 1].from;
+          if (before && after) assert.ok(got.includes(u.text), `${b.slug} ${p.id}: at its place in the paragraph (cut in signs at both ends)`);
+          else if (after) assert.ok(got.startsWith(u.text), `${b.slug} ${p.id}: at its place in the paragraph (cut in a sign after it)`);
+          else if (before) assert.ok(got.endsWith(u.text), `${b.slug} ${p.id}: at its place in the paragraph (cut in a sign before it)`);
+          else assert.equal(got, u.text, `${b.slug} ${p.id}: at its place in the paragraph`);
+        }
+        else assert.equal(say(p.text.slice(u.from, u.to)), u.text, `${b.slug} ${p.id}: at its place in the paragraph`);
         assert.ok(u.say[0] <= u.from && u.say[1] >= u.to, `${b.slug} ${p.id}: inside its sentence`);
         assert.deepEqual(u.words.map(w => w.i), u.words.map((_, j) => n + j), 'words numbered through the paragraph');
         n += u.words.length;
@@ -461,6 +501,28 @@ describe('the narrator', () => {
     n.load(ch3, 'fixture#3');
     assert.equal(asked, before + 1);
   });
+
+  test('a book Claude translated: the spoken label is read first, once, in the voice of the chapter; then the chapter, and the page is told when the label ends', async () => {
+    const label = labelPassage();
+    assert.equal(label.text, SPOKEN_LABEL);
+    assert.ok(label.units.length >= 1 && label.units.every(u => u.text.length <= MAX_UNIT));
+    const device = fakeDevice(), units = [];
+    let ended = 0, preludes = 0;
+    const n = new Narrator({ device, store: memStore(), fetch: proxyFetch(), stream: fakeStream([]), onUnit: u => units.push(`${u.pid}:${u.k}`), onChapterEnd: () => ended++, onPreludeEnd: () => preludes++ });
+    n.load(ch3, 'fixture#3', 0, { ai: true, prelude: true });
+    n.play();
+    await until(() => ended === 1);
+    assert.equal(preludes, 1, 'the page is told the label has been said');
+    assert.deepEqual(device.says.slice(0, label.units.length).map(s => [s.id, s.voice]), label.units.map(() => ['@label', 'Daniel']), 'the label first, in this device\'s voice');
+    assert.deepEqual(device.says.slice(label.units.length).map(s => s.id), ps.flatMap(p => p.units.map(() => p.id)), 'then the chapter in order');
+    // Without the prelude (the label was said already on this visit), nothing but the chapter.
+    device.says.length = 0;
+    n.load(ch3, 'fixture#3', 0, { ai: true, prelude: false });
+    n.play();
+    await until(() => ended === 2);
+    assert.ok(!device.says.some(s => s.id === '@label'));
+    assert.equal(preludes, 1);
+  });
 });
 
 /* ---------- Screens only: the book's pictures and the era's screens take their turn (B2) ---------- */
@@ -504,7 +566,12 @@ describe('Screens only: pictures and screens in turn', () => {
   test('the pictures file: every book on the shelf has its pictures, each a scene of Kino’s stage that it can draw', () => {
     const P = read('bibliotheca/data/pictures.json'), ctx = loadContext();
     assert.match(P.about, /Wikimedia Commons/, 'the credits are said');
+    // The books Claude translated have no Kino scenes yet: they are not made in step 4 (the Xunzi and the Salt and Iron
+    // joined the shelf on 5 December 2026). Stale once one is given.
+    const NO_PICTURES_YET = { 'diocletian-edict': 'Kino scenes for translated books are not made in step 4', 'suwar-al-kawakib-columbia-ms-or-442': 'Kino scenes for translated books are not made in step 4', 'xunzi-four-chapters': 'Kino scenes for translated books are not made in step 4', 'salt-and-iron-1': 'Kino scenes for translated books are not made in step 4' };
+    for (const slug of Object.keys(NO_PICTURES_YET)) assert.ok(!P.books[slug], `${slug} now has pictures: take it out of NO_PICTURES_YET`);
     for (const b of BOOKS) {
+      if (NO_PICTURES_YET[b.slug]) continue;
       const entry = P.books[b.slug];
       assert.ok(entry?.pictures?.length, `${b.slug} has pictures`);
       for (const c of b.chapters) assert.ok(picturesFor(P, b.slug, c.n).length >= 1, `${b.slug} chapter ${c.n} has a picture`);

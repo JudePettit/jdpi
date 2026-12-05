@@ -1,0 +1,254 @@
+{
+ "slug": "suwar-al-kawakib-columbia-ms-or-442",
+ "chapter": 42,
+ "lang": "fa",
+ "dir": "rtl",
+ "marks": "vm",
+ "pages": [
+  {
+   "n": 251,
+   "seg": 0,
+   "leafLabel": "f. 122r",
+   "leafMark": "[f. 122r]",
+   "canvas": 251,
+   "persian": "[f. 122r]\nآن دو کوکب که خارج صورت اند\nنامهای کواکب\n[row 1] ⟨blank⟩ | انکه بر جنوب کواکب سر است | ⟨blank⟩ ×5\n[row 2] ⟨blank⟩ | انکه تالی کواکب گردن است | ⟨blank⟩ ×5\nجمله دو کوکب است ازان جمله از قدر سیوم ⟨blank⟩ و از قدر چهارم ⟨blank⟩\nکواکب باطیه\nو آن هفت کوکب است بر شمال کواکب شجاع اول بر قاعده باطیه است مشترک میان هر دو صورت\nمیان هژدهم و نوزدهم از کواکب شجاع و بهژدهم نزدیکتر از قدر چهارمست دوم جنوبی آن دو\nکوکب است که در میان باطیه اند سیوم شمالی همان دو کوکبست و هر دو از قدر چهارمند و با اول\nکه بر قاعده است بر شکل مثلثی اند که ⟨?متساوی⟩ الساقین ماند و طولانی است سر مثلث کوکب قاعده\nباشد و هر ساقی ازو مقدار سه گز و یک ساق اندکی درازتر و قاعده زیاده از یک گز چهارم\nبر کنار جنوبی باطیه است از اصغر قدر پنجم و بطلموس از اکبر چهارم آورده پنجم بر کناره شمالی ⟨?است⟩\nاز اصغر قدر چهارم و بطلموس مطلقا از چهارم آورده و بقدر پنجم نزدیکتر است ششم بر عروه\nیعنی گوشه جنوبی است در پس کوکب جنوبی ازان دو که بر میان باطیه اند و در پیش انکه بر کنار\nجنوبیست و او بکنار نزدیکتر است بعدش از کوکب کنار زیاده از گزی و از جنوبی ازان دو کوکب\nمیان باطیه دو گز از اصغر قدر چهارم است هفتم بر عروه شمالی است مقابل انکه بر عروه جنوبی\nو از اصغر قدر چهارمست و بطلموس مطلق آورده و جای او بر کنار شمال ⟨?هم⟩ بر قیاس\nششم انست از کنار جنوبی و از کوکب جنوبی ازان دو کوکب میان و این کواکب\nدر پیش کواکب غراب اند و عرب جمله را\n⟨?محلف⟩ خوانند و صورت باطیه اینست\n⟨?تمت⟩",
+   "table": {
+    "rows": [
+     {
+      "n": 1,
+      "persian": "انکه بر جنوب کواکب سر است",
+      "english": "the one which is to the south of the stars of the head",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "Large Snake, outside star 1. All number cells empty (both readers; the judge saw the ruled cells empty on the half-picture). Control: Ptolemy P 919, magnitude 3, flagged outside (VizieR J/A+A/544/A31/ptolema).",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 2,
+      "persian": "انکه تالی کواکب گردن است",
+      "english": "the one which follows the stars of the neck",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "Large Snake, outside star 2. All number cells empty. Control: Ptolemy P 920, magnitude 3, flagged outside (VizieR J/A+A/544/A31/ptolema).",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     }
+    ]
+   },
+   "catchword": "⟨none: a recto⟩",
+   "notes": [
+    "JUDGE, image 251. Read A and B lined up with the comparison script; every difference that changes a word was opened on 2x or 3x crops from the half-pictures.",
+    "LAYOUT (both readers agree). Pencil \"122\" at the top left, so [f. 122r]. The upper quarter is empty. Then the end of the Large Snake table begun on image 250: red sub-heading (line 1), red head «نامهای کواکب» (line 2), two black description rows, black total with gaps after «سیوم» and «چهارم». Then the red heading «کواکب باطیه» and 14 lines of the Jar text, the last two short and centred, and a small separate mark under them. Red: the ordinals «اول», «دوم», «سیوم», «چهارم» (line 11, at the line end), «پنجم» (line 12, the second one), «ششم», «هفتم», and the Arab name in line 20. Faint grey outlines of two jars across the table are show-through of the paintings on 252; a blue-grey patch stands beside «نامهای کواکب». Neither is transcribed.",
+    "DIFFERENCE, line 10. A «متساوی الساقین»; B «⟨?بمثلث⟩ ذی الساقین» (letters «بمثا»). The crop shows a tall stroke, م, a short stroke, ا, then a separate «وی» joined to nothing, then «الساقین». The round head of «وی» goes below the line like the و of «و طولانی» in the same line; it is not the ذ that B's reading needs, and no ل or ث is seen for «بمثلث». The word ending «...اوی» fits A's «متساوی», with the س written as the flat stroke this scribe uses in «است». The tall stroke at the start is not explained (perhaps «که» run on). Judged ⟨?متساوی⟩, A's word, kept doubtful. The meaning, 'isosceles', is the same in both readings.",
+    "DIFFERENCE, end of lines 11 and 12. Both readers read one small black word «⟨?است⟩» (a tooth, a long stroke, ت). A placed it at the end of line 12; B at the end of line 11, before the red «چهارم». The crop shows it below the red «چهارم» that ends line 11 and directly above the end of line 12 («شمالی»). The red ordinal stands in the gap the scribe left for it; a black word written after that gap and stacked above the next line's end belongs, as the sheet says of stacked words, to the line it is raised over. Placed at the end of line 12 (A), kept ⟨?است⟩ because the shape has no clear alif. Either way the English sense hardly changes (a copula).",
+    "DIFFERENCE, line 14, second «در پس / در پیش». A «و در پس انکه بر کنار»; B «و در پیش انکه بر کنار». The crop shows the dots of ش over the stroke and a tooth before it: «در پیش». B right. The sixth star is 'behind' the southern middle star and 'in front of' the star on the southern rim. The first «در پس کوکب» earlier in the same line has an undotted س and is «در پس» (both readers).",
+    "DIFFERENCE, line 17. A «هم» (unmarked); B «⟨?همسم⟩». The crop shows ه, م, a long flat stroke and a second م with a tail, between «شمال» and «بر قیاس». More is written than «هم», and no other word is clear. Not settled: written ⟨?هم⟩, English ⟨?also⟩, with both readings here.",
+    "DIFFERENCE, line 18. A «است»; B «⟨?انست⟩». The crop shows plainly ا, a tooth with a dot above (ن), a flat stroke (س) and ت: «انست». B right as to the letters. Read as «آن است», 'that is', with the scribe's «ان» for آن; English 'that is'.",
+    "DIFFERENCE, line 19. A «در پس کواکب غراب اند», 'behind the stars of the Raven'; B «در پیش کواکب غراب اند», 'in front of'. The crop shows the three dots of ش over the stroke after the tooth: «در پیش». B right, from the ink alone. This removes the control disagreement A reported: the control puts the Jar's stars (P 921 to 927) before the Raven's (P 928 to 930) in longitude, which agrees with 'in front of'.",
+    "DIFFERENCE, line 20, the red Arab name. A «معلف» (unmarked, Maʿlaf, 'manger' from Knobel 1917); B «⟨?محلف⟩». The 3x crop shows م, then a letter with an open angular hook rising to a peak, then ل and final ف; a red dot stands above the middle of the word, and it is not clear whether it belongs to ف or to the hook (which would make it خ). The hook is closer to this scribe's medial ح than to the small closed medial ع of «قاعده» in line 11, but the ink does not settle it. Written ⟨?محلف⟩ as the shape shows, English ⟨?Muḥlif⟩ with unsure vowels; gloss wanted. If the hook is ع, the name is Maʿlaf, which Knobel 1917 (Peters's vocabulary, the machine reading of Knobel, Ulugh Beg's Catalogue of Stars, 1917, machine-read line 41960) glosses 'manger'; that is a test of the reading, not a source for it, and it is not used in the English.",
+    "DIFFERENCE, line 21, the mark under the text. A ⟨?تمت⟩; B ⟨…⟩ (unread). The crop shows a long stroke with a tooth at one end, an upturned end at the other and a dot above, and under it a م with a long descending tail: the stacked shape of «تمت» ('finished'), ت and ت on the upper stroke and م below. Judged ⟨?تمت⟩ (A), kept doubtful; it closes the Jar's text before the pictures on 252.",
+    "SPELLING ONLY (settled by the sheet's one way of writing, not counted as disagreements). The joined forms «چهارمست» (lines 8 and 17), «کوکبست» and «چهارمند» (line 9) are kept as the scribe joins them (A; the crop of line 9 shows «کوکبست» and «چهارمند» run together); B had split them. Line 8 «نزدیکتر»: both readers read this word; the shape is undotted («بردیکتر»), so the dots are supplied by sense under rule 1 of the sheet; no other real word fits, and it is written without a mark (A had marked it doubtful).",
+    "AGREEMENTS CHECKED ON THE PICTURE (the two readers read alike): line 7 «مشترک میان هر دو صورت» with «صورت» stacked; line 8 «هژدهم و نوزدهم»; line 11 «مقدار سه گز»; line 12 «از اصغر قدر پنجم ... از اکبر چهارم»; line 13 «مطلقا از چهارم»; line 15 «زیاده از گزی»; line 16 «دو گز» and «مقابل انکه بر عروه جنوبی»; line 17 «مطلق آورده»; the Large Snake total «از قدر سیوم ⟨blank⟩ و از قدر چهارم ⟨blank⟩»; the first and last cells of both table rows, which are empty. All confirmed.",
+    "WORDS NOT IN THE SHEET, ENGLISH USED IN THIS BATCH: «قاعده» base; «میان» middle; «کنار» and «کناره» rim (B had 'edge'); «عروه» handle; «گوشه» corner; «مثلث» triangle; «متساوی الساقین» isosceles; «ساق» leg (of the triangle); «طولانی» elongated; «سر مثلث» the head of the triangle; «گز» cubit; «مشترک» shared; «در پس» behind; «در پیش» in front of; «مقابل» opposite; «قیاس» analogy; «بعد» distance; «جای» place.",
+    "NAMES. Bāṭiya «باطیه» the Jar, Shujāʿ «شجاع» the Large Snake, Ghurāb «غراب» the Raven, from the sheet's table of figures. The Arab name of line 20 is discussed above.",
+    "CONTROLS, AS THE READERS TESTED THEM AFTER READING (the judge read the same control lines they cite). Count: seven stars, none outside the figure; the list of the 48 figures in al-Sufi's order used for checking has 7 and 0. Agrees. Order of the stars: base, the southern and northern of the two in the middle, the southern rim, the northern rim, the southern handle, the northern handle; Peters and Knobel's Crater list in the same order (peters-knobel-1915 text, the Crater entries beginning 'Quae in basi Craterae est communis cum Hydro'). Agrees. Magnitudes and what the page says Ptolemy gave: P 921 to 927 all magnitude 4, P 924 flagged b ('greater', the page's fourth star), P 926 flagged f, P 925 and P 927 unflagged ('without qualification'). Agrees (VizieR J/A+A/544/A31/ptolema). Star 1 nearer the Large Snake's eighteenth star than its nineteenth: about 3 degrees against about 5½ by P 911, P 912 and P 921 (A's test). Agrees. 'In front of the stars of the Raven' (line 19, as judged): agrees with the longitudes.",
+    "CONTROL DISAGREEMENT, REPORTED, NOT CORRECTED. The Large Snake total (line 5) names the third and the fourth magnitude, with both counts blank; Ptolemy has both outside stars, P 919 and P 920, of the third magnitude (VizieR J/A+A/544/A31/ptolema). Both readers reported this.",
+    "[Editor's note: no star is identified on this page.]",
+    "[Editor, 4 Dec 2026: The chapter of the Jar («کواکب باطیه») begins on this page after the outside stars of the Large Snake. «⟨?محلف⟩» here against «معلف» on image 247: the doubtful reading is kept.]"
+   ]
+  },
+  {
+   "n": 252,
+   "seg": 0,
+   "leafLabel": "f. 122v",
+   "leafMark": "[f. 122v]",
+   "canvas": 252,
+   "persian": "[f. 122v]\nصورت باطیه چنانکه بر کره بینند\nصورت باطیه چنانکه بر آسمان بینند\nجدول کواکب باطیه بزیادت ⟨?یب⟩ ⟨?مب⟩ بر انکه در مجسطی است\nنامهای کواکب\n[row 1] ⟨blank⟩ | انکه بر قاعده باطیه است و با کواکب شجاع مشترک است | ⟨blank⟩ ×5\n[row 2] ⟨blank⟩ | جنوبی آن دو کوکب که بر میان باطیه اند | ⟨blank⟩ ×5\n[row 3] ⟨blank⟩ | شمالی همان دو کوکب | ⟨blank⟩ ×5\n[row 4] ⟨blank⟩ | انکه بر کناره جنوبی است | ⟨blank⟩ ×5\n[row 5] ⟨blank⟩ | انکه بر کناره شمالی است | ⟨blank⟩ ×5\n[row 6] ⟨blank⟩ | انکه بر عروه جنوبیست | ⟨blank⟩ ×5\n[row 7] ⟨blank⟩ | انکه بر عروه شمالی است | ⟨blank⟩ ×5\nجمله هفت کوکب است ازان جمله از قدر چهارم ⟨blank⟩ و از قدر پنجم ⟨blank⟩",
+   "table": {
+    "rows": [
+     {
+      "n": 1,
+      "persian": "انکه بر قاعده باطیه است و با کواکب شجاع مشترک است",
+      "english": "the one which is on the base of the Jar and is shared with the stars of the Large Snake",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "All number cells empty (both readers; seen empty by the judge). Control: P 921, magnitude 4 (VizieR J/A+A/544/A31/ptolema).",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 2,
+      "persian": "جنوبی آن دو کوکب که بر میان باطیه اند",
+      "english": "the southern one of the two stars which are on the middle of the Jar",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "«دو» is written «دد» (B). Control: P 922, magnitude 4.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 3,
+      "persian": "شمالی همان دو کوکب",
+      "english": "the northern one of the same two stars",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "Control: P 923, magnitude 4.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 4,
+      "persian": "انکه بر کناره جنوبی است",
+      "english": "the one which is on the southern rim",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "Control: P 924, magnitude 4 flagged b.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 5,
+      "persian": "انکه بر کناره شمالی است",
+      "english": "the one which is on the northern rim",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "Control: P 925, magnitude 4.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 6,
+      "persian": "انکه بر عروه جنوبیست",
+      "english": "the one which is on the southern handle",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "A short wavy ink stroke crosses the rule of the leftmost column in this row (A; seen by the judge); not a letter. Control: P 926, magnitude 4 flagged f.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 7,
+      "persian": "انکه بر عروه شمالی است",
+      "english": "the one which is on the northern handle",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "All number cells empty. Control: P 927, magnitude 4.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     }
+    ]
+   },
+   "picture": "Two footed jars stand side by side in the upper half of the page, each with a round bowl, a banded flaring rim, a short stem and a flat oblong foot, outlined in black ink and washed in pale orange, with red star dots on the rim band, the bowl and the foot (not counted). The right jar has the red caption «صورت باطیه چنانکه بر کره بینند», 'The figure of the Jar as seen on the globe', and the left jar «صورت باطیه چنانکه بر آسمان بینند», 'The figure of the Jar as seen in the sky'. Both face the same way and their dots are not placed as an exact mirror image; there is a red smudge on the right bowl. Only the Jar is drawn.",
+   "catchword": "⟨none seen⟩",
+   "notes": [
+    "JUDGE, image 252. The two readers agree on every word of the captions, the table rows and the total, and on all 49 cells (empty). They differ only in the red table title.",
+    "LAYOUT. Verso of leaf 122, so [f. 122v]. The upper half holds the two pictures with their red captions; the lower half a red-ruled table: red title, red head «نامهای کواکب», seven black description rows, black total with gaps after «چهارم» and «پنجم» (a small brown ring with a red dot after «چهارم» is a stain or point, not a numeral). Seven places a row: a narrow number column with no red numbers, the descriptions, five narrow columns with empty heads; every number cell is empty. The foot of the page is empty: no catchword.",
+    "DIFFERENCE, the table title. A «بزیادت ⟨?یب⟩ ⟨?مب⟩ بر انکه»; B «بزیادت ⟨?مب⟩ بر ⟨?انکه⟩» (B describes a short stroke with a tooth and an م-like group and read them together as one number). The 3x crop shows two separate red groups with a gap between them, after «بزیادت» (written undotted, «برناوت»): first a short flat stroke with a tooth at one end, then a stroke with a small closed loop and a flat tail. Two groups, as A has them. The first may be یب (12) or a bare stroke; the second مب (42), though the loop could be ه (sheet §2). Judged ⟨?یب⟩ ⟨?مب⟩, both kept doubtful. The next word has a tall slanting ک and is «انکه» (both readers), not the «آنچه» of the sheet's formula; written as seen, no mark. Test after the reading: al-Ṣūfī's addition is 12° 42′, and the sheet reports «مب» in this place on 72 and 79; the reading fits, but the value of the first group is not settled by the ink.",
+    "AGREEMENTS CHECKED ON THE PICTURE: both red captions word for word, the right one 'on the globe' and the left one 'in the sky'; row 1 and row 7 descriptions and their empty first and last cells; the total «از قدر چهارم ⟨blank⟩ و از قدر پنجم ⟨blank⟩». All confirmed.",
+    "CONTROL, AFTER THE READING (as both readers tested). Seven rows, as the text on 251 and Ptolemy (P 921 to 927; the list of the 48 figures in al-Sufi's order used for checking 7 and 0). Row order and descriptions agree with the text on 251 and with Peters and Knobel's Crater list. The total names the fourth and fifth magnitudes; by the text on 251 one star (the fourth) is of the lesser fifth and six of the fourth; Ptolemy has all seven of the fourth. The counts are blank and cannot be tested.",
+    "[Editor's note: leaf 123, with the whole chapter of the Raven and the beginning of the Centaur, is lost after this page; image 253 is leaf 124.]",
+    "[Editor, 4 Dec 2026: The text of the Jar ends here. Leaf 123 is lost after this page: the whole chapter of the Raven (Ghurāb) and the heading and stars 1 to 5 of the Centaur (see gaps).]"
+   ]
+  }
+ ]
+}

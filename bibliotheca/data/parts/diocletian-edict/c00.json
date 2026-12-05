@@ -1,0 +1,250 @@
+{
+ "slug": "diocletian-edict",
+ "chapter": 0,
+ "lang": "la",
+ "dir": "ltr",
+ "marks": "editor",
+ "originals": {
+  "c00-p01": "<i>Imp. Caesar C. Aurel. Val. Diocletianus p. f. inv. Aug. po</i>ʿ(nt. max. Germ. max. VI Sarm. max. IIII Persic. max. II Britt. max. Carpic. max. Armen. max. Medic. max. Adiabenic. max. trib. p. XVIII coss. VII imp. XVIII p. p. procoss. et imp. Caesar M. Aurel. Val. Maximianus p. f. inv. Aug. pont. max. Germ. max. V Sarm.ʾ) <i>max. IIII Persic. max. II Britt. max. Carpic. max. Medic. max. Adiabenic. max.</i> <i>tri</i>ʿ(b. p. XVII coss. VI imp. XVII p. p. procoss. et Fla. Val. Constantius Germ. max. II Sarm. max. II Persic. max. II Britt. max. <i>Carpic.</i> max. Armenic. max. Medic. max. Adiaben. max. trib. p. VIIII coss. III nobil. Caes. et G. Val. Maximianus Germ. max. II Sarm.ʾ) <i>max. II Persic. max. II Britt. max. Carpic. max.</i> <i>Armenic. Max. Medic. max. Adia</i>ʿ(b. max. trib. p. VIIII coss. III nobil. Caes. dicunt.)",
+  "c00-p02": "Fortunam rei publicae nostrae, c(ui iuxta inmortales deos bellorum me)moria, quae feliciter gessi«mus, gratulari liceʾt tranquillo orbis statu» et in gremio altissima<i>e</i> | quietis l«oca»to, etiam pacis bonis, prʿ(o«pter quam sudore largo labora)tum est,» disponi fideliter adque ornari decen«te»r honestum publicum «et Romana dignitas | maiestasque desiderant, ut no(s», qui benigno favore numinum aest)uantes de «praete»rito «rapinas gentium barba»rarum «ips»a«ru»m nationum «clad»eʾ conʿprʾes|simus, in aeternum «fundat»am qu«i(etem debit<i>is</i> iusti<i>t</i>iae munime»<i>nti</i>)s «saepiamus.»",
+  "c00-p03": "Eteʿnim si ea, quibus nullo si«bi fine proposito ardet avaritia desaeviens, quae sine» res|p«ectu gen»eris humani, non annis (modo «vel mensibus aut diebus,) set paene horis ipsisque mom»enti«s a»d incrementa sui et augmenta fes«tinat, aliqua continentiae | ratio frenaret, vel si fortun»a(e commun<i>e</i>s aequ<i>o</i> <i>a</i>nimo pe)rpʾeti possent hanc de«bachandi licentiam, qua pessime in dies eiusmodi sorte lac»eʿrantur: dissimulandi | forsitam adque reticen«di relictu(s locus videretur, cum de)testandam i»nmanitatem condicionemque miserandam com«munis animorum patientia temperaret. |",
+  "c00-p04": "Sed qui»a una est cupido furoris i(ndomiti nullum comm)unis «necessitudinis habere dilectum, et gliscentis avari»tiae ac raʾpidis aestuantis ardoribus | velut quaedam «religio apud inpro(bos et inmodestos exʿisti)matur» in lacerandis fortunis omnium necessitate potius qu«am voluntate destitui, adque ultra | conivere no»n possunt quos ad se(nsum miserrimae cond)icionis egestatis «extrema traxer⟨unt: con⟩venit prospicientibus n»obis, qui parentes s⟨umus | gen⟩eris humani, arbitram rebus (in«teʾrvenire ius⟨titiam,⟩ ut, quo⟩d speratum diu huma»nitas ipsa praestare non ⟨potuiʿt, ad com⟩mune omnium tem«peramen|tum remediis ⟨provisionis⟩ nost(rae com»feratur.",
+  "c00-p05": "Et hu)ius quidem cau⟨sae, quantum co⟩mmunis «omnium conscientia recogno⟨scit et ipsarum | r⟩»erum fides clamat, paene sera pro(spectio ⟨est, dum ha«c spe) c⟩onsilia molimur aut reʾmedia inventa ⟨cohib»emus, ut, q⟩uod expectandum fuit per iura na⟨turae, | in graʿv«is⟩simis deprehensa delict(is ipsa ⟨se emendare»t hu⟩)manitas; longe melius existi⟨mantes non f⟩erend«ae direp(ti)onis notas a com⟨munibus iudiciis»⟩ | ipsorum sensu adque arbitri⟨o sub(moveri, quo⟩s cottidi«e in pe)iora praecipites ⟨et in publicum ne⟩fas qua»damʾ animorum caecita⟨te vergentes inimicos sin⟩«gulis | et universis ⟨reos atroʿcissimae inhuma⟩n(i»tatis gravis no⟨xa dedide)rat.",
+  "c00-p06": "Ad remedia⟩ igitur i«am diu re⟨rum necessitate desiderata pr⟩orumpi»mus, et se⟨curi quidem querellarum, | ne ut⟩ intempesti«vo ⟨aut superfluo me(dellae nost⟩rae interven)»tus ⟨vel (apu)d inprobos levior aut v⟩iʾlior estimare«tur, ⟨qui tot annorum reticentia⟩m nostram | p»raece⟨ptricem modʿestiae sentient(es⟩ sequi tamen ⟨no«lue)runt.",
+  "c00-p07": "Quis enim a⟩deo ⟨optumsi pec⟩tor»is et a sensu ⟨humanita⟩tis e⟨xtorris est⟩, qui ignorare ⟨«possit, | imm⟩o no⟨n senserit in⟩ venalibus re»⟨bus, (quae v⟩el in m⟨ercimon)iis⟩ aguntur vel ⟨diurna ur⟩bium «c⟨onversati⟩one tractantur, ⟨in tanʾtu⟩m se» lic⟨entiam di⟩fusisse | pretiorum, ut effrenata livido «rapien(di nec reʿrum copia ne)c annorum ubertatib»us mitigaretur? ut plane eiusmodi homines, quos haec «officia exercitos habent, | dubium non sit se»nper pendere an(imis, etiam de sideru)m motibus auras ip«sas tempestatesque captare, neque iniquitateʾ sua» perpeti posse ad spem | frugum futurarum inundari «super(is in<i>b</i>riʿbus arva) felicia; ut qui detrimentu»m sui existiment caeli ipsius temperamentis abun«dan|tiam rebus provenire.",
+  "c00-p08": "Et quibus senpe(r studium» est) in questum trahere etiam beneficia divina ac «publicae felicitatis afluentiam | stringere rur»susquʾe anni sterili(<i>tate de seminum</i>) iactibus adqu«e institorum officiis nunʿdinari; qui singuli ma»ximiṣ divitis | diffluentes, quae etiam populos ad(fa«tim explere) potuissent, consectentur pecul»ia et laceratrices centensimas persequan|tur; eo«rum avaritiae modum stat(ui, provinciales) nostri,» communis humanitatis ratioʾ persuadet.",
+  "c00-p09": "«Sed iam etiam ipsas cau|sas, quarum necessitas tande»m pro(<i>icere nos</i> ʿdiu prolata)m patientiam conpulit, expli«care debemus, ut — quamvis difficile sit toto orbe» | avaritiam saevientem speciali argum(ento vel «facto potius) revelari — iustior tamen intell»egatur remedii constitutio, cum intempera«tis|simʾi homines mentium suarum indomi(tas cupid»<i>ines desig</i>)natione quadam et notis cogʾen«tur agnoscere.",
+  "c00-p10": "Quis ergo nesciat utilita|t»ibus publicis insidiatricem audacia(m, quacumque «exerci)tus nostros dirigi communis omnium sa»lus postulat, non per vicos modo || (aut oppida, <i>sed in</i> o«mni itine)re animo sect(io)nis occurrere,ʾ pretia v»enalium rerum non quadruplo aut o(<i>ctuplo</i>, «ta exto)rquere, ut | (nom<i>e</i>n aediʿm<i>ati</i>onis et facti ex»p)licare humanae linguae ratio non possit?",
+  "c00-p11": "denique «interdum distractione unius re(i donat)ivo milit»em | (stipendioque privari? et om)nem totius orbis ad sus«tinendos exercitus collationem detestandis» quaestibus diripientium cedere? | (utʾ <i>ideo me</i>«ssem m)ilitiae suae et emeritos labores milites nostri sectoribus omniu»m comferre videantur, quo «depraedato|(res) ipsius rei publicae tantum in dies rapiant quantum (habere» cens<i>e</i>ant.",
+  "c00-p12": "«His omnibus, quae supra conprehensa sunt, iuste ac merito | p)ermoti, cum iam ipsa hu»manitas deprecari vi«deretur, non praetia venalium rerum — neque enim fieri id iustum putatur, cum | (p)lu»rima interdum pro«vinciae felicitate optatae vilitatis et velut quodam afluentiae pri»vilegio glorientur — sed «modum statuen|dum esse censuimus; ut, cum vis aliqua caritatis emergeret» — quod dii omen averterent! — avaritia, quae velut campis quada<i>m</i> <i>in</i>mensitate dif|fusis tener<i>i</i> non poter<i>at</i>, statuti nostri finibus et moderaturae legis terminis string<i>e</i>retur.",
+  "c00-p13": "Placet igitur <i>e</i>a pretia, quae | sub<i>di</i>ti brev<i>i</i>s scriptura designat, ita totius orbis nostri <i>o</i>bs<i>e</i>rvantia contineri, ut omnes intellegant egre|diendi ea<i>d</i>em licentiam sibi esse praecisam; non inpedita u<i>t</i>ique in his locis, ubi copia rerum perspicietur afluere, | vilitatis baeatitud<i>i</i>ne, <i>c</i>ui maxime providetur, dum praefinit<i>a</i> avaritia conpescit<i>u</i>r.",
+  "c00-p14": "Inter v<i>e</i>nditores autem | emptoresque, quibus consuetudo est adire portus et peregrinas obire provincias, haec communis actus debebit ess<i>e</i> | moderatio, ut, cum et ipsi sciant in caritatis necessitate statuta rebus pretia non posse transcendi, distractionis | tempore ea locorum adque discursuum totiusque negotii ratio subputetur, qua iuste placuisse perspicitur nusquam | carius vendituros esse qui transferunt.",
+  "c00-p15": "Quia igitur et apud maiores nostros hanc ferendarum legum constat fuisse | rationem, ut praescripto metu conpescer<i>e</i>tur audacia — quod rarum admodum est humanam condicionem sponte beneficam | deprehendi, et senper praeceptor metus iustissimus officiorum invenitur esse moderat<i>o</i>r — placet, ut, siquis contra formam | statuti huius conixus fuerit audentia, capitali periculo subi<i>u</i>getur.",
+  "c00-p16": "Nec quisquam duritiam statui putet, cum in promptu ad|sit perfugium declinandi periculi modestiae observantia. <i>E</i>idem autem periculo etiam ille subdetur, qui conparandi cupiditate avariti<i>ae</i> | distrahentis contra statuta consenserit.",
+  "c00-p17": "Ab <i>e</i>iusmodi quoque noxa <i>i</i>nmunis nec ille praestavitur, qui habens <i>s</i>pecies victui adque usui neces|sarias post hoc sivi temperamentum exist<i>u</i>maverit subtrahendas; cum poena vel gravior esse debeat inferentis paenuriam quam contra stat(<i>u</i>)|ta quatientis.",
+  "c00-p18": "Cohortamur ergo omnium devotionem, ut res constituta ex commodo publico benignis obsequis et debita religione <i>custodi</i>atur, m(<i>a</i>|<i>x</i>)ime cum e<i>ius</i> modi statuto non civitatibus singulis ac populis adque provinciis, sed universo orbi provisum esse videatur, in cuius pe(<i>rnici</i>)|em pauci atmodum desaebisse noscantur, quorum avaritiam nec prol<i>i</i>xitas temporum nec divitiae, quibus studuisse cernuntur, m(<i>iti</i>)|gare aut satiare potuerunt.",
+  "c00-p19": "(<i>Quae pr</i>)etia (<i>in singularum rerum venditionibus ex</i>)cedere nemini | licitum sit, (<i>hic i</i>)nfra oste(<i>nditur</i>)."
+ },
+ "notes": {
+  "c00-p01": [
+   "The Latin abbreviates every title (Imp. for imperator, p. f. inv. Aug. for pius felix invictus Augustus, trib. p. for tribunicia potestate, coss. for consul, p. p. for pater patriae, procoss. for proconsul, nobil. Caes. for nobilissimus Caesar, Fla. for Flavius, G. for Gaius). The English spells them out; the Latin is kept as printed.",
+   "Germanicus Maximus and the like are victory titles: 'greatest victor over' the Germans, the Sarmatians, the Persians, the Britons, the Carpi, the Armenians, the Medes and the people of Adiabene. A numeral after a title (VI, IIII, II) counts how many times it was taken. Adiabene was a district between the Upper Zab and the Lower Zab rivers, in northern Mesopotamia (https://en.wikipedia.org/wiki/Adiabene, read 25 November 2026); the Carpi were a people beyond the Danube, in Moldavia (https://en.wikipedia.org/wiki/Carpi_(people), read 25 November 2026).",
+   "The numbers of the tribunician power (XVIII, XVII, VIIII), of the consulships (VII, VI, III) and of the acclamations as imperator (XVIII, XVII) are given exactly as printed. They are not turned into dates here.",
+   "Diocletian and Maximian are the two senior emperors (Augusti). Flavius Valerius Constantius is the Caesar later known as Constantius I. Gaius Valerius Maximianus is the Caesar known as Galerius.",
+   "As printed, Maximian's titles lack Armeniacus Maximus, which the other three rulers have. The English follows the print.",
+   "Much of this heading rests on Mommsen's conjecture (his italic, for example the opening words from Imp. Caesar to Aug. po and the run from max. IIII Persic. to Adiabenic. max. in Maximian's titles) and on the Egyptian copy (the text between ʿ and ʾ). The English translates the restored text as printed.",
+   "Kent's English (Kent 1920, University of Pennsylvania Law Review 69, read as the Archive OCR https://archive.org/download/jstor-3314009/3314009_djvu.txt on 25 November 2026, after this English was written) does not translate the rulers' titles; there is nothing to check here.",
+   "For the preamble's sentences 1 to the middle of 11 (passages 2 to 12) Kent's English is not all his own. Kent 1920, p. 41, says he used the translation by Professors Rolfe and Tarbell, which runs 'only to the middle of the eleventh sentence', 'with such verbal changes as the present writer cares to make'; his note on p. 36 cites it as J. C. Rolfe and F. B. Tarbell, A New Fragment of the Preamble to Diocletian's Edict, Papers of the American School of Classical Studies at Athens 5 (1892), pp. 233 to 244. Where the notes on those passages say 'Kent', they mean that English as Kent revised it."
+  ],
+  "c00-p02": [
+   "The last words, from fundatam quietem to saepiamus ('fence the calm ... with the bulwarks that justice owes it'), are restored: Mommsen marks debitis, iustitiae and munimentis as partly supplied by conjecture (his italic) inside the passage missing from the Stratonicea copy.",
+   "Check against Kent (his sentence 1): he takes 'the tranquil and quiet state of the world' as what thanks are given for, where I take the ablative phrase as the circumstance ('now that the world is ...'); and he joins ut nos ... saepiamus as a purpose clause ('to the end that we ...'), where I give it as a second thing that honour and majesty demand. The sense is close; I kept my readings because the ablative absolute and the second ut clause stand as they do in the Latin. He has 'return thanks' for gratulari in the same clause order; I give 'it is that fortune we may thank', since gratulari with the dative means to thank or rejoice with, and the order follows the Latin cui ... gratulari liceat.",
+   "The opening was translated again from the Latin on 25 November 2026 (honestum publicum et Romana dignitas maiestasque desiderant, ut ... fortunam rei publicae nostrae ... disponi fideliter adque ornari decenter ... etiam pacis bonis). The last check had found that the first version shared a run of about fifteen words with Kent's sentence 1, which Kent took from Rolfe and Tarbell's translation (see the last note on passage 1). It now reads 'Roman dignity and majesty', 'require', 'have its fortune faithfully set in order and becomingly adorned with the good things of peace as well' and 'Beside the immortal gods' (iuxta inmortales deos); the ut clause that desiderant also governs is 'They require also'. Compared afterwards, the passage shares no run of four or more words with that English. The short phrases still in common, such as 'the immortal gods' (inmortales deos) and 'faithfully' (fideliter), are what the Latin forces. No clause was dropped."
+  ],
+  "c00-p03": [
+   "The Latin is a single conditional sentence ('if ... or if ..., then ...'). The English breaks it into three sentences with 'suppose' and 'then' and keeps every clause.",
+   "Check against Kent (his sentence 2): he renders eiusmodi sorte 'under their unhappy star'; I keep the plainer 'under a lot of this kind'. No difference in sense otherwise."
+  ],
+  "c00-p04": [
+   "necessitudo can mean a bond (of kinship or fellowship) or a need. I take 'the bond that all people share'; 'the common need' is also possible.",
+   "humanitas in this edict means both mankind and humane feeling; the English says 'humanity' and lets the context decide.",
+   "Mommsen marks several words here (for example sumus generis, iustitiam, potuit, provisionis) as present in the Gythion copy (⟨ ⟩); some of them are also in the Stratonicea or Plataea copies (s⟨umus | gen⟩eris lies outside ( ) and across a Stratonicea line division; ⟨provisionis⟩ lies inside « »). The marks in this line do not all pair as transcribed (a closing ⟩ after quo has no opening mark), so which copies hold each word cannot be settled from the marks alone.",
+   "quod speratum diu: the participle speratum says only that the thing was long hoped for; it does not say who hoped. The English therefore does not make humanity the one who hoped.",
+   "religio here is the sense of a binding duty, a scruple: the wicked treat it almost as a matter of conscience that avarice stops only when forced. The same word is rendered 'scruple' in passage 18.",
+   "inmodestos is rendered 'the immoderate', to keep it beside modestia, 'moderation' (passages 6 and 16).",
+   "Check against Kent (his sentence 3): he also takes necessitudo as 'ties' (of common humanity), as I do. He gives religio as 'the religious duty'; I give 'a matter of scruple', which is the same idea of a binding obligation. He gives temperamentum as 'alleviation'; I keep 'balance', since temperamentum is a due measure or balance. He also has 'the long-hoped-for result, which humanity could not achieve by itself'; my revised clause agrees with him in sense, and I kept it because it is what the participle says."
+  ],
+  "c00-p05": [
+   "a communibus iudiciis ... submoveri: I take the sense to be that the emperors hoped the offenders would themselves put an end to the abuses, so that no public verdict would be needed. The exact force of 'removed from the common judgements' is doubtful.",
+   "Mommsen marks much of this passage as present in the Gythion copy (⟨ ⟩) or the Plataea copy (« »). Words outside ( ) are in the Stratonicea copy as well (its line divisions I,13 to I,16 run through the passage); the words inside ( ) are missing from it.",
+   "noxa ('guilt') first appears here (gravis noxa, 'their grave guilt'); the same word is 'guilt' in passage 17.",
+   "Check against Kent (his sentence 4): he reads a communibus iudiciis submoveri as removal 'from the court of public opinion' by the offenders' own feeling and decision, which is the sense I give. No difference."
+  ],
+  "c00-p06": [
+   "ne ut intempestivo aut superfluo ... interventus vel apud inprobos levior aut vilior estimaretur is one complaint: ut means 'as' (as being untimely or needless) and vel means 'even' (even among the wicked).",
+   "prorumpimus is simply 'we break out'; 'long' belongs to the remedies long demanded (iam diu ... desiderata), and no 'at last' or 'promptly' is added.",
+   "Check against Kent (his sentence 5): he reads securi quidem querellarum as 'feeling no concern about complaints'; I give 'safe from the complaint', taking the point to be that after years of warning no one can fairly complain. The sense is close and I kept mine. He construes the complaint as one ('as coming unseasonably or unnecessarily, be considered cheaper or less valuable even in the eyes of the wicked'); my first version split it in two, and the revised English now agrees with him in construction because that is how ut and vel work here. He renders prorumpimus 'we proceed promptly'; 'promptly' is not in the Latin, and I give 'break out' without it. My first version had 'a lesson in restraint', near his 'a lesson in self-restraint'; praeceptricem is now 'a teacher', and modestia 'moderation'."
+  ],
+  "c00-p07": [
+   "The print as read gives optumsi; I take it as optunsi (obtunsi), 'blunted, dull'. The reading of the letters is doubtful, the sense is not.",
+   "livido (I,20) is taken as libido, 'lust, desire'; b and v are often interchanged in late Latin spelling.",
+   "The Latin is one question with a long object ('that ... '). The English asks the question and then states its content in the next sentence.",
+   "Check against Kent (his sentences 6 and 7): he gives senper pendere animis as 'always mentally calculating' and captare as 'to take advantage of'; I keep 'have their minds in suspense', the usual sense of pendere animis, and 'watch' for captare. Kent's 'so dull a breast' agrees with my reading of optumsi as 'dull'. He also has abundance coming 'to the world'; abundantiam rebus provenire says only that abundance comes to things, so the revised English gives 'that goods should come in abundance'.",
+   "caeli ipsius temperamentis (plural): 'the right balance of the sky', that is, good weather; temperamentum is rendered 'balance' throughout the preamble (see the terms list)."
+  ],
+  "c00-p08": [
+   "In sterili(tate de seminum) only the letters tate de seminum are Mommsen's conjecture (his italic); sterili is printed upright. The whole phrase de seminum iactibus adque institorum officiis nundinari ('to trade on the casting of seed and on the dealings of the retailers') is obscure, and the English is a guess at its sense.",
+   "laceratrices ('tearing', a feminine noun of agent agreeing with centensimas) is rendered 'that tear (others) apart'; the object is not in the Latin and is added in brackets. The same verb is used in passages 3 and 4 (lacerantur, lacerandis).",
+   "peculia is private property or savings, here rendered 'private wealth'.",
+   "centensimae, literally 'hundredths', is the name of a rate charged by the hundredth part; here it is taken as rates of interest or profit. The edict gives no figure, and none is added here.",
+   "institores were agents or dealers who sold on behalf of others; 'retailers' is a plain gloss.",
+   "ma»ximiṣ (I,25): the s carries a small mark below it in the print, so the reading is doubtful; 'great riches' (maximis divitiis) does not depend on it. divitis is the print's spelling of divitiis.",
+   "provinciales nostri is an address to the reader, 'our provincials', that is, the subjects who live in the provinces.",
+   "Check against Kent (his sentence 8): he gives stringere as 'to check the tide of' prosperity, where I give 'squeeze'; he also has 'haggle about the sowing of the seed' and 'ruinous percentages of profit', which agree in sense with my marked guesses. A second reader found that my first wording shared several of Kent's word choices ('private gain', 'ruinous', 'the sowing of seed', 'the business of retail dealers', 'whole peoples'); those phrases were reworked from the Latin (iactibus 'the casting', officiis 'the dealings', peculia 'private wealth', laceratrices 'that tear apart', populos 'whole populations'). The sense is unchanged."
+  ],
+  "c00-p09": [
+   "proicere nos ('to cast off ... us') is restored by Mommsen's conjecture (his italic); so are the letters ines desig in cupidines designatione.",
+   "Check against Kent (his sentence 9): no difference in sense."
+  ],
+  "c00-p10": [
+   "sectio is the buying up of goods for resale, and so profiteering or plunder; the sectores of the next passage are the men who do it.",
+   "The print shows only «ta before extorquere; it is read as the end of ita, 'so'. The English supplies 'but' for sense.",
+   "aedimationis as read is taken as aestimationis, 'of the price, of the valuation'. The letters ati are Mommsen's conjecture (his italic).",
+   "octuplo ('eightfold') and sed in ('but in') are Mommsen's conjecture (his italic).",
+   "'fourfold' and 'eightfold' translate quadruplo and octuplo exactly.",
+   "Check against Kent (his sentence 10): he takes nomen aestimationis et facti as words 'to set a proper evaluation upon their action'; I give 'a name for the price set and for the deed', keeping the two nouns apart. The sense is close. My first wording ('cannot find a word to') was near his 'cannot find words to'; it was reworked from nomen ... explicare ... ratio non possit."
+  ],
+  "c00-p11": [
+   "The Latin continues the question of the previous passage ('Who does not know ...'); the English repeats 'who does not know' for clarity.",
+   "donativum, 'donative', was a gift of money from the emperor to the soldiers, beside their regular pay, stipendium.",
+   "ut ideo ... videantur, quo ... rapiant: ideo ('for this reason') looks forward to the clause with quo and the subjunctive, which gives the purpose; the English keeps the link with 'for this very end: that ...'. Since ideo is itself Mommsen's conjecture (see the next note), the link rests partly on it; quo with the subjunctive would still give a clause of purpose without it.",
+   "censeant is 'think fit, judge right'.",
+   "collatio is the levy or contribution raised from the provinces.",
+   "ideo me in ut ideo messem ('so ... the harvest') is Mommsen's conjecture (his italic), and so is the e of censeant.",
+   "Check against Kent (end of his sentence 10): he gives distractione unius rei as 'the outlay upon a single article', where I give 'the sale of a single item'; the meaning is the same deal seen from the buyer's or the seller's side. He keeps the clause of purpose ('in order that the pillagers of the commonwealth may ...'); my first version joined it with 'and' and lost the link, and the revised English restores it. My first version also shared his 'robbed of his bounty' and 'as much as they resolve to have' (his 'all that they resolve to have'); these were reworked from the Latin as 'deprived of his donative' (privari) and 'think fit to have' (censeant). 'Profiteers' for sectores, which he also uses, is kept: it is VM's term for sectio and sectores (see the terms list) and the plain sense of the word."
+  ],
+  "c00-p12": [
+   "caritas here is dearness, high prices, the opposite of vilitas, cheapness.",
+   "plurima ... provinciae is printed so; it is taken as 'very many provinces'.",
+   "Several letters are Mommsen's conjecture (his italic): m in quadam, in in inmensitate, i in teneri, at in poterat, e in stringeretur. The English translates them.",
+   "deprecari stands without an object: it means to plead or to pray that something be averted. The English leaves the object unstated, as the Latin does.",
+   "'limit' is kept for modus alone (first shown with its Latin in passage 8). finibus is rendered 'borders' and terminis 'boundary marks' (termini are boundary stones); moderaturae legis is 'a regulating law', of the same family as moderatio, 'regulation' (passage 14), and moderator, 'regulator' (passage 15).",
+   "Check against Kent (his sentence 11): he gives modum as 'a maximum'; I keep the plainer 'a limit'. No difference in sense. He gives deprecari as 'praying for release', supplying an object; my first version supplied a different one ('pleading with us'), which is not in the Latin and has been dropped. My first version also had 'confined by the bounds of our statute and the limits', the same run of words as his; it was reworked from stringeretur, finibus and terminis."
+  ],
+  "c00-p13": [
+   "placet, literally 'it pleases (us)', is the formula of an imperial decision. The English gives it in plain modern form as 'we decide', here and in passage 15.",
+   "praefinita avaritia: 'avarice bounded beforehand'; 'limit' is kept for modus alone.",
+   "The letters printed in italic in this passage (for example e in ea, di in subditi, i in brevis, o and e in observantia) are Mommsen's corrections or conjectures; the English translates the corrected words.",
+   "Check against Kent (his sentence 12): he makes cui maxime providetur a separate statement ('ample provision is made for cheapness'); I keep it as a relative clause on 'the blessing of low prices'. The sense is close. My first version opened with 'It is our pleasure, therefore, that the prices', almost his wording ('It is our pleasure, therefore, that those prices'); it now reads 'We therefore decide'."
+  ],
+  "c00-p14": [
+   "The last clause is hard. I take it to mean that the fixed maximum holds everywhere, so that carriers must reckon their costs of place and travel within it and may not charge more than the list allows anywhere. The words are clear; how the clause fits the sentence is not.",
+   "Check against Kent (his sentence 13): his translation of the last clause, that carriers 'shall nowhere sell at an unduly high price', agrees with mine, but his summary after the preamble reads the passage as forbidding traders to buy where prices are low and sell elsewhere at the maximum. That is a different reading from my note. I kept the literal comparative carius 'at a higher price' and the doubt mark."
+  ],
+  "c00-p15": [
+   "Mommsen sets the reason ('for it is very rare ... regulator of duties') between dashes; the English puts it in brackets in the same place.",
+   "capitale periculum, 'capital danger', is the risk of a capital penalty. The edict does not say here what that penalty is.",
+   "Mommsen's italic letters here: the e in conpesceretur, the o in moderator and the u in subiugetur. The English translates the corrected words.",
+   "Check against Kent (his sentence 14): he gives praescripto metu as 'a prescribed penalty', reads humanam condicionem sponte beneficam deprehendi as finding 'a status ... which will benefit' men with their consent, and gives capitali periculo as 'capital punishment'. I kept 'a fear laid down beforehand', 'human nature ... doing good of its own accord' (condicio humana as the human condition, benefica as doing good) and 'the risk of a capital penalty', which says only what the Latin says. Where his English and my first version both had 'it is our pleasure' for placet, mine now reads 'we decide'."
+  ],
+  "c00-p16": [
+   "modestia, 'moderation', is the word first shown with its Latin in passage 6.",
+   "Mommsen's italic letters here: the E of Eidem and the ending ae of avaritiae. The construction 'makes common cause with the avarice of the seller' depends on that conjectured ending: consentire takes the dative, avaritiae. Without it the clause would have to be construed differently, and the English rests on Mommsen's restoration.",
+   "Check against Kent (his sentences 15 and 16): he reads cum in promptu adsit as 'though when the time comes', where I read 'since ... is close at hand' (cum with the subjunctive, giving the reason); and he joins contra statuta with the seller ('an avarice which retails in violation of the statutes'), where I join it with the buyer's agreeing. Both joins are possible in the Latin; I kept mine."
+  ],
+  "c00-p17": [
+   "species in late Latin means goods, commodities.",
+   "praestavitur is the print's spelling of praestabitur, 'shall be held'; sivi is its spelling of sibi.",
+   "sibi subtrahendas: sibi is taken as the dative of the agent with the gerundive ('to be withdrawn by himself'), so 'that he should withdraw them'. It could also be read as 'for himself'; the sense, that the holder keeps the goods back, is the same. '(from sale)' is added in brackets; the Latin has only subtrahendas, 'to be withdrawn'.",
+   "temperamentum is here the edict's own measure; it is rendered 'this balancing measure' to keep the word 'balance' used for temperamentum in passages 4 and 7.",
+   "Mommsen's italic letters here: the e of eiusmodi, the i of inmunis, the s of species, the u of existumaverit and the u in stat(u)ta. The English translates the corrected words.",
+   "Check against Kent (his sentence 17): he gives contra statuta quatientis as 'him who makes use of it contrary to the statutes'; I keep 'the man who strikes against the statutes', from quatere, 'to shake, to strike'. My first version had 'after this regulation', the same words as his; it now reads 'after this balancing measure'."
+  ],
+  "c00-p18": [
+   "Several words are partly restored by Mommsen's conjecture (his italic): custodiatur ('kept'), maxime ('all the more'), eius modi ('of this kind'), perniciem ('ruin') and mitigare ('soften'). The English translates the restored words.",
+   "religio, 'scruple', is the word first shown with its Latin in passage 4. in cuius perniciem refers to universo orbi, so the English names 'the world'.",
+   "Check against Kent (his sentence 18): he reads pauci atmodum as 'a few ... have raged exceedingly'; I take admodum with pauci, 'very few'. I kept mine."
+  ],
+  "c00-p19": [
+   "This heading of the price list is mostly Mommsen's conjecture (his italic): only etia, cedere nemini licitum sit, nfra and oste are printed upright. The English translates the restored text.",
+   "Kent's English does not translate this heading of the price list; there is nothing to check here."
+  ]
+ },
+ "extras": {
+  "c00-p01": {
+   "printPage": "p. 6",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c00-p02": {
+   "printPage": "p. 6",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c00-p03": {
+   "printPage": "p. 6",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c00-p04": {
+   "printPage": "pp. 6-7",
+   "doubtMarks": 1,
+   "gapMarks": 0
+  },
+  "c00-p05": {
+   "printPage": "p. 7",
+   "doubtMarks": 1,
+   "gapMarks": 0
+  },
+  "c00-p06": {
+   "printPage": "p. 7",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c00-p07": {
+   "printPage": "p. 7",
+   "doubtMarks": 1,
+   "gapMarks": 0
+  },
+  "c00-p08": {
+   "printPage": "pp. 7-8",
+   "doubtMarks": 2,
+   "gapMarks": 0
+  },
+  "c00-p09": {
+   "printPage": "p. 8",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c00-p10": {
+   "printPage": "p. 8",
+   "doubtMarks": 1,
+   "gapMarks": 0
+  },
+  "c00-p11": {
+   "printPage": "p. 8",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c00-p12": {
+   "printPage": "p. 8",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c00-p13": {
+   "printPage": "pp. 8-9",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c00-p14": {
+   "printPage": "p. 9",
+   "doubtMarks": 1,
+   "gapMarks": 0
+  },
+  "c00-p15": {
+   "printPage": "p. 9",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c00-p16": {
+   "printPage": "p. 9",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c00-p17": {
+   "printPage": "p. 9",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c00-p18": {
+   "printPage": "p. 9",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c00-p19": {
+   "printPage": "p. 9",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  }
+ }
+}

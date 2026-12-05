@@ -16,9 +16,16 @@
    characters also because some browsers cut a network voice off after about 15 seconds.
 
    Notes, tables and chapter headings are not read. A unit is what the proxy counts: PRPVoice.canon of its text, which
-   it already is, so the cost of a chapter from a point is the sum of its units' lengths, and exact. */
+   it already is, so the cost of a chapter from a point is the sum of its units' lengths, and exact.
+
+   A book Claude translated (order step 4) is spoken through the marks' own rule (bibliotheca/lib/marks.js, spokenText):
+   its doubt signs say what they hold ("⟨?word⟩" is "word"), the signs with nothing to say and the original-script runs
+   are left out, and the Salt and Iron's stage words with them; its rows, gaps and notes are not read (readable). Before
+   the first passage of such a book the narrator reads its spoken label once a visit (labelPassage, lib/narrator.js). */
 import '../../../design/prp-voice.js';
 import { isTable } from './text.js';
+import { englishScope } from './translated.js';
+import { spokenText, parseSigns, SPOKEN_LABEL } from '../../lib/marks.js';
 
 const V = globalThis.PRPVoice;
 export const MAX_UNIT = 200;
@@ -33,8 +40,11 @@ const VOLUME = /(?:\(|\bvol\.\s)(?:[ivx]{1,4}\.\s)*[ivx]{1,4}\.$|\b(?:pp?|chap|c
 /** Whether the narrator reads a paragraph: running text and verse, not a note or a table of figures. */
 export const readable = p => !!p && (p.kind === 'para' || p.kind === 'verse' || !p.kind) && !isTable(p) && /\S/.test(p.text || '');
 
-/** The paragraph's text as it is spoken: { text, map }, map[i] the offset in p.text of spoken character i. */
-export function spoken(p) {
+/** The paragraph's text as it is spoken: { text, map }, map[i] the offset in p.text of spoken character i. With ai (a
+    book Claude translated), the marks' rule in the chapter's scope (scope: 'plain' or 'manuscript'), a Salt and Iron
+    passage with a speaker losing its leading stage words. */
+export function spoken(p, { ai = false, scope = 'plain' } = {}) {
+  if (ai) return spokenText(p?.text ?? '', { stage: !!p?.speaker, scope });
   const src = String(p?.text ?? ''), drop = new Uint8Array(src.length);
   for (const m of src.matchAll(MARK)) drop.fill(1, m.index, m.index + m[0].length);
   let text = '';
@@ -69,12 +79,15 @@ function cutAt(t, pos, end) {
         say: [from, to],                  the sentence, or the short sentences read together, it belongs to
         part,                             true when it is one piece of a sentence that was cut
         asks }                            false for the later pieces of a cut sentence (the pane's rule asks once)
-    A paragraph the narrator does not read has no units. */
-export function speakable(p) {
-  const { text, map } = spoken(p);
+    A paragraph the narrator does not read has no units. opts ({ ai, scope }) as spoken takes them: a sign said in other
+    words (a doubt sign) stands whole in the unit's place in the paragraph, delimiters and all, so a mark never cuts it. */
+export function speakable(p, opts = {}) {
+  const { text, map } = spoken(p, opts);
   const out = { id: p?.id, text, map, units: [] };
   if (!readable(p) || !text) return out;
-  const at = (s, e) => [map[s], map[e - 1] + 1];
+  // where the paragraph's text ends for a spoken character: after it, or after the whole sign it stands for
+  const ends = new Map(opts.ai ? parseSigns(p.text, { scope: opts.scope || 'plain' }).filter(x => x.depth === 0).map(x => [x.s, x.e]) : []);
+  const at = (s, e) => [map[s], ends.get(map[e - 1]) ?? map[e - 1] + 1];
   const sents = [];
   let cursor = 0;
   for (const s of V.sentences(text)) {
@@ -116,12 +129,17 @@ export function speakable(p) {
   return out;
 }
 
-/** A chapter's readable paragraphs, in order, each as speakable gives it, with its index in chapter.paragraphs. */
-export function chapterPassages(chapter) {
-  const out = [];
-  (chapter?.paragraphs || []).forEach((p, pi) => { const sp = speakable(p); if (sp.units.length) out.push({ ...sp, pi }); });
+/** A chapter's readable paragraphs, in order, each as speakable gives it, with its index in chapter.paragraphs. With ai,
+    in the chapter's own scope for signs (lib/translated.js, englishScope). */
+export function chapterPassages(chapter, { ai = false } = {}) {
+  const out = [], opts = ai ? { ai, scope: englishScope(chapter) } : {};
+  (chapter?.paragraphs || []).forEach((p, pi) => { const sp = speakable(p, opts); if (sp.units.length) out.push({ ...sp, pi }); });
   return out;
 }
+
+/** The spoken label of a book Claude translated, as one passage of its own (id '@label'): the narrator reads it before
+    the first passage, once a visit (lib/narrator.js). */
+export const labelPassage = () => speakable({ id: '@label', kind: 'para', text: SPOKEN_LABEL });
 
 /** What the units of a chapter cost from a point (a paragraph id and a unit in it), in characters: what the proxy
     counts. With no point, the whole chapter. */

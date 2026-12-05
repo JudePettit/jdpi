@@ -749,7 +749,7 @@ const CATALOGUE = {
 };
 putJson('integration/catalog.json', CATALOGUE, true);
 putJson('integration/openapi.json', openapi(CATALOGUE, { site: BASE_URL }), true);
-put('llms.txt', llmsTxt(CATALOGUE, { site: BASE_URL }));
+put('llms.txt', llmsTxt(CATALOGUE, { site: BASE_URL, aiBooks: J('bibliotheca/data/index.json').books.filter(b => b.translatorKind === 'ai').length }));
 
 /* ------------------------------------------------------------------ Master Index name index */
 // Tokens of every label and alias → entity codes (qid number × 1000 + min(mentions, 99) × 10 + type), sorted by mentions.

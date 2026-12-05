@@ -1,0 +1,190 @@
+{
+ "slug": "suwar-al-kawakib-columbia-ms-or-442",
+ "chapter": 20,
+ "lang": "fa",
+ "dir": "rtl",
+ "marks": "vm",
+ "pages": [
+  {
+   "n": 120,
+   "seg": 0,
+   "leafLabel": "f. 55v",
+   "leafMark": "[f. 55v]",
+   "canvas": 120,
+   "persian": "[f. 55v]\n⟨blank⟩\n⟨catchword: جدول کواکب ⟨?مثلث⟩⟩",
+   "table": null,
+   "margins": [
+    "No leaf number (a verso). Stains at the top edge, small specks, and a creased and repaired lower left corner; no writing other than the catchword."
+   ],
+   "catchword": "جدول کواکب ⟨?مثلث⟩",
+   "notes": [
+    "JUDGE. Readers A and B agree on the whole page: a blank verso with the catchword «جدول کواکب ⟨?مثلث⟩». Checked on the picture: «جدول» (ج undotted) and «کواکب» are clear; the third word is a short group with a tall upright and dots above it, slanting upward into the damaged corner. Both readers' doubt is kept: ⟨?مثلث⟩. The title on 121 begins «جدول کواکب مثلث», which fits, but that is a test, not the source of the reading.",
+    "LEAF MARK. Image 121 carries pencil '56' at the top left, so this verso is leaf 55; Vitruvian Manager's survey of the manuscript's structure agrees.",
+    "THE CHAPTER. Image 119 ends with «تمت» and a closing mark. No description of the Triangle and no picture of it stand here or on 121; the table on 121 is the whole chapter in this copy."
+   ]
+  },
+  {
+   "n": 121,
+   "seg": 0,
+   "leafLabel": "f. 56r",
+   "leafMark": "[f. 56r]",
+   "canvas": 121,
+   "persian": "[f. 56r]\n{جدول کواکب مثلث ⟨?زادت⟩ ⟨?مب⟩ مب بر آنچه در مجسطی است}\n[column heads, right to left] ⟨blank⟩ | {نامهای کواکب} | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 1] ⟨blank⟩ | آن کوکب که بر سر مثلث است | ⟨blank⟩ ⟨blank⟩ ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 2] ⟨blank⟩ | کوکب متقدم ازان سه کوکب که بر قاعده اند | ⟨blank⟩ ⟨blank⟩ ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 3] ⟨blank⟩ | اوسط همان سه کوکب | ⟨blank⟩ ⟨blank⟩ ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 4] ⟨blank⟩ | تالی همان سه کوکب | ⟨blank⟩ ⟨blank⟩ ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\nجمله چهار کوکب اند ازان جمله از قدر سیوم {⟨?ج⟩} و از قدر پنجم {ا}\nتمام شد صورتهای شمالی و آن بیست و\nیک صورت است و بالله التوفیق\nو علیه المستعان\nتمت",
+   "table": {
+    "rows": [
+     {
+      "n": "1 (no number written)",
+      "persian": "آن کوکب که بر سر مثلث است",
+      "english": "the star that is on the head of the Triangle",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩ ⟨blank⟩ ⟨blank⟩",
+      "latitude": "⟨blank⟩ ⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "All seven numeral cells, the direction cell and the number cell are empty. «که بر» written close together.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": "2 (no number written)",
+      "persian": "کوکب متقدم ازان سه کوکب که بر قاعده اند",
+      "english": "the preceding star of the three stars that are on the base",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩ ⟨blank⟩ ⟨blank⟩",
+      "latitude": "⟨blank⟩ ⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "All cells empty. «ازان» written with an undotted ز (shape «اران»); «که بر» run together (shape «کربر»); «اند» stacked small at the line end.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": "3 (no number written)",
+      "persian": "اوسط همان سه کوکب",
+      "english": "the middle one of the same three stars",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩ ⟨blank⟩ ⟨blank⟩",
+      "latitude": "⟨blank⟩ ⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "All cells empty.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": "4 (no number written)",
+      "persian": "تالی همان سه کوکب",
+      "english": "the following one of the same three stars",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩ ⟨blank⟩ ⟨blank⟩",
+      "latitude": "⟨blank⟩ ⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "All cells empty; a single ink speck low in the last-column cell is not a letter. «تالی» written without its dots (shape «مالی»).",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     }
+    ]
+   },
+   "margins": [
+    "⟨later hand: pencil leaf number '56' at the top left⟩, with a small ink stroke and spots above it (not writing).",
+    "⟨later hand: a loose paper slip on the upper right of the page, written in pencil in Latin letters along its length: '⟨?mal place⟩ ?'. Not part of the manuscript; not counted. The slip is absent in the repeat photograph, image 123, and the paper under it is blank.⟩",
+    "Ink blots at the top right corner; not writing.",
+    "Lower left margin, level with the closing lines: a short upright ink stroke with a dot beside it; unread, perhaps a stray mark; not counted.",
+    "Under «تمت»: the scribe's closing mark, a stroke like the figure ۲ with a long tail and a short stroke beside it, as under «تمت» on image 119. An ornament, not counted as a word."
+   ],
+   "notes": [
+    "JUDGE: HOW THE PAGE WAS SETTLED. The two Persian texts were lined up with the comparison script: A 70 tokens, B 68, 65 in common (94.2%). The three runs of difference are «زادت»/«بزیادت» and the spacing of «و بالله» and «و علیه». A further difference of marking (B ⟨?پنجم⟩, A «پنجم») and the reading of the later slip were taken from the two files. Crops at x2 to x4 (title in three parts, the total line in two, the four rows, the closing lines, the catchword of 120).",
+    "DIFFERENCE 1, THE TITLE WORD AFTER «مثلث». A had ⟨?زادت⟩, B had «بزیادت» (not marked). The picture: after the long flat final stroke of «مثلث» come a ز with its dot above, an upright ا, a د, and a long ت with two dots above. ز does not join forward, and there is no tooth between ز and ا, so there is no ی; no separate ب stands before the ز. The letters are «زادت», as A read. Settled for A. The word stays marked ⟨?زادت⟩, because a ب may be hidden in the long stroke before ز and because «زادت» is not the formula's word: the sheet (§2) gives the title as «… بزیادت … بر آنچه در مجسطی است». The English gives the sense 'addition' (زیادت), marked doubtful. B's «بزیادت» is the expected wording, not what the ink shows.",
+    "DIFFERENCE 2, THE MAGNITUDE WORD IN THE TOTAL LINE. A had «پنجم» unmarked, B ⟨?پنجم⟩. The picture: a head with two teeth and dots, a ج hook with dots below, and a long descending final م. The skeleton is that of «پنجم» and of no other real word; «چهارم» (fourth) would need ا and ر, which are not there. By the sheet's rule (§1, dots supplied by sense in the standard letters) the word is written «پنجم» without a mark. Settled for A. The control disagreement (Ptolemy's fourth magnitude) is reported below, not corrected.",
+    "DIFFERENCE 3, SPACING. A «و بالله», «و علیه»; B «وبالله», «وعلیه». The scribe joins و to the next word; the sheet (§1.4) separates words as in standard Persian, so «و بالله» and «و علیه» are written. Not counted as a disagreement.",
+    "DIFFERENCE 4, THE LATER SLIP (margin, not counted). A '⟨…⟩ ⟨?place⟩ ?', B '⟨?mal place⟩ ?'. On the top half-picture the pencil reads, turned on its side, as B has it; kept doubtful because it is a later hand on a loose slip.",
+    "PLACES WHERE THE READERS AGREE, CHECKED ON THE PICTURE (eleven). (1) «جدول کواکب مثلث» at the start of the title; (2) «بر آنچه در مجسطی است» at its end, «است» stacked small at the left, «آنچه» written without madda; (3) the second red group «مب»: a closed raised loop and a long flat stroke; (4) the first red group: a smaller raised head and a shorter flat stroke, the same form as the second; it is kept ⟨?مب⟩ as both readers had it (see THIRD READING); (5) to (8) the four row descriptions, word by word; (9) «جمله چهار کوکب اند ازان جمله از قدر سیوم» (چهار written «جهار», ازان written «اران»); (10) the red hook after «سیوم», shaped like the figure 7 or ۲: by §2 it may be ج (3), ح (8) or the zero sign; kept ⟨?ج⟩ as both had it; (11) the red upright ا (1) at the end of the total line and the four closing lines «تمام شد صورتهای شمالی و آن بیست و / یک صورت است و بالله التوفیق / و علیه المستعان / تمت», with «و» raised and small like د at the end of the first line and the ا of «است» written above the line. Every check confirmed the shared reading. TABLE CELLS: all 28 numeral cells of the four rows, the direction cells and the number cells were looked at on the half picture: no letter, no red and no zero hook in any of them; the first and last cell of every row are ⟨blank⟩, as both readers had them. There is no filled row.",
+    "LAYOUT. The upper part of the page is empty except for the pencil number and the slip. The red-ruled table has a title band and seven columns, right to left: a narrow number column; the descriptions under the red head «نامهای کواکب»; a longitude-width column; a narrow column without row rules (the direction place); and three further columns. Every head cell except «نامهای کواکب» is empty. A total line in black with two red numerals runs across the foot of the table. Four centred black lines below the table close the northern figures. No catchword (a recto).",
+    "CONTROL TESTS (made after the reading; no reading was changed). (a) Star count: four rows and «چهار» (4) in the total agree with Ptolemy's four stars, P 358 to 361 (VizieR J/A+A/544/A31/ptolema), and with the list of the 48 figures in al-Sufi's order used for checking (4 in the figure, none outside, for Ptolemy and for al-Ṣūfī per Hafez). Agrees. (b) Order and descriptions: the head, the preceding of the three on the base, the middle, the following, as in the Latin descriptions of P 358 to 361 in Peters and Knobel 1915 and the French list of Knobel 1917. Agrees. (c) Magnitudes: Ptolemy has 3, 3, 4, 3, that is three of the third and one of the fourth; Ulugh Beg (vizier VizieR J/A+A/544/A31/ulughbeg) has 3, 3, 5, 3, that is three of the third and one of the fifth. The page's 'third magnitude ⟨?3⟩' agrees with both and makes the page's own sum 3 + 1 = 4; its 'fifth magnitude 1' agrees with Ulugh Beg and DISAGREES with Ptolemy's fourth. Reported, not corrected. Al-Ṣūfī's own magnitudes could not be tested: reader B found the Triangulum column of Knobel 1885's text file scrambled. (d) Title number: the sheet (§2) says the Arabic edition has «يب مب» (12 42) here, al-Ṣūfī's addition of 12° 42′; the page as read by both readers gives ⟨?مب⟩ مب (42 42). The first group DISAGREES with the control; it is kept as read and sent to a third reading. (e) 'Twenty-one figures': the list of the 48 figures in al-Sufi's order used for checking numbers the northern figures 1 to 21, Triangulum the 21st. Agrees. (f) The number columns are empty, as the sheet expects outside Cassiopeia to Aquila (images 72 to 103); there is nothing to test.",
+    "THIRD READING NEEDED (one place). Title, the first of the two red number groups between «⟨?زادت⟩» and «بر» (the right-hand group): A ⟨?مب⟩ (42), B ⟨?مب⟩ (42); the control (the Arabic edition, as the sheet reports it) has «يب» (12). At x4 the group shows a small raised head that looks closed and a short flat stroke, the same form as the clear «مب» beside it, but the head is too small to rule out two joined teeth (یب, as the sheet describes the scribe's یب). Left ⟨?مب⟩ meanwhile.",
+    "THIRD READING, SETTLED (4 December 2026). The third, blind reader read the place as «مب» (42), certainty probable: one small closed loop standing a little above the line (م), with a faint link down into a long flat stroke on the line (this scribe's undotted flat ب); no teeth, no dot, no turned or descending tail, and nothing before the loop. Alternatives the third reader weighed: a lone م (40), if the flat stroke is only the drawn-out tail of م, which cannot be ruled out; and هب (7), thought weaker because the loop shows a single closed eye with no inner stroke. Three readings: A ⟨?مب⟩, B ⟨?مب⟩, third «مب» (probable). All three agree and the third reader was probable, so the reading is settled as مب (42). It stays marked ⟨?مب⟩ in the Persian and ⟨?42⟩ in the English, because the two agreeing first readers were themselves unsure. CONTROL, compared only now: the Arabic edition, as the sheet (§2) reports it, has «يب» (12) here, giving al-Ṣūfī's addition as 12° 42′; the settled reading ⟨?مب⟩ (42) DISAGREES with the control. Reported, not corrected; the page as read gives 42 42. A side observation of the third reader, not judged here: it took the two dots just right of the group to belong to the ت of the title word, which it wrote «زیادت»; the judged reading of that word stays ⟨?زادت⟩ (DIFFERENCE 1).",
+    "NAMES AND WORDS. 'The Triangle (Muthallath)': the page writes «مثلث» without the article, so no al-; the modern name Triangulum is given once. «سر» is 'head' as the sheet's word list sets it. Words chosen in this batch (both readers agreed): «قاعده» 'base', «اوسط» 'the middle one', «همان» 'the same', «تمام شد» 'are finished', «و بالله التوفیق» 'success comes through God', «و علیه المستعان» 'and it is He whose help is sought', «تمت» 'It is finished'. The English line break inside 'twenty-one' follows the Persian line break after «بیست و».",
+    "ENGLISH. Made from A's and B's English, mended to follow the settled Persian: 'addition' marked doubtful with the title word; 'fifth' unmarked with «پنجم»; the total line rewritten as one full sentence; the Arabic formula «و بالله التوفیق» given without an added 'And', as the line before ends in a full stop.",
+    "EDITOR (northern section, 4 December 2026): Title: on the top half-picture, enlarged two times, the word after «مثلث» seems to have a tooth between ز and ا, that is «زیادت» rather than «⟨?زادت⟩» (the bi- of «بزیادت» is not written); the two numeral groups after it look alike, a small loop with a long flat stroke, and neither shows the extra tooth that «یب» would need. The judged reading is kept."
+   ]
+  },
+  {
+   "n": 122,
+   "seg": 0,
+   "leafLabel": "f. 55v",
+   "leafMark": "[f. 55v]",
+   "canvas": 122,
+   "persian": "[f. 55v]\n[Editor's note: repeat of image 120, not transcribed again.]",
+   "table": null,
+   "margins": [
+    "A loose paper slip lies on the upper middle of the blank page; both readers found no writing on its visible face. It is not on image 120."
+   ],
+   "catchword": "جدول کواکب ⟨?مثلث⟩",
+   "notes": [
+    "JUDGE. Both readers agree: a second photograph of leaf 55 verso, the same blank page and catchword, with a loose blank slip added. Image 120 is the photograph of record. Nothing counted again."
+   ],
+   "repeatOf": 120
+  },
+  {
+   "n": 123,
+   "seg": 0,
+   "leafLabel": "f. 56r",
+   "leafMark": "[f. 56r]",
+   "canvas": 123,
+   "persian": "[f. 56r]\n[Editor's note: repeat of image 121, not transcribed again.]",
+   "table": null,
+   "margins": [
+    "Pencil '56' at the top left as on 121. The pencil slip seen on 121 is absent; the paper under it is blank."
+   ],
+   "notes": [
+    "JUDGE. Both readers agree: a second photograph of leaf 56 recto, without the loose slip. Both used it to re-check the hard places of 121 (the title word «زادت», the two red title groups, the red hook in the total line, the word «پنجم») and found the same shapes there, no clearer. Image 121 is the photograph of record. Nothing counted again."
+   ],
+   "repeatOf": 121
+  }
+ ]
+}

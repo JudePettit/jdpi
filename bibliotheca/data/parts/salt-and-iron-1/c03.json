@@ -1,0 +1,653 @@
+{
+ "slug": "salt-and-iron-1",
+ "chapter": 3,
+ "lang": "lzh-Hant",
+ "dir": "ltr",
+ "marks": "none",
+ "originals": {
+  "c03-p01": "大夫曰燕之涿薊趙之邯鄲魏之温軹韓之滎陽齊之臨淄楚之宛丘鄭之陽翟三川之二周富冠海内皆爲天下名都",
+  "c03-p02": "非有助之耕其野而田其地者也居五諸侯之衢跨街衝之路也",
+  "c03-p03": "故物豐者民衍宅近市者家富富在術數不在勞身利在勢居不在力耕也",
+  "c03-p04": "文學曰荆陽南有桂林之饒内有江湖之利左陵陽之金右蜀漢之材",
+  "c03-p05": "伐木而樹榖燔萊而播粟火耕而水耨地廣而饒財",
+  "c03-p06": "然後啙窳偷生好衣甘食雖白屋草廬歌謳鼓琴日給月单朝歌暮戚",
+  "c03-p07": "趙中山帶大河纂四通神衢當天下之蹊商賈錯於路諸侯交於道",
+  "c03-p08": "然民淫好末侈靡而不務本田疇不修男女矜飾家無斗筲鳴琴在室",
+  "c03-p09": "是以楚趙之民均貧而寡冨",
+  "c03-p10": "宋衞韓梁好本稼穡編戸齊民無不家衍人給",
+  "c03-p11": "故利在自惜不在勢居街衢富在儉力趣時不在歲司羽鳩也",
+  "c03-p12": "大夫曰五行東方木而丹章有金銅之山南方火而交址有大海之川西方金而蜀隴有名材之林北方水而幽都有積沙之地",
+  "c03-p13": "此天地所以均有無而通萬物也",
+  "c03-p14": "今吳越之竹隋唐之材不可勝用而曹衞梁宋采棺轉尸江湖之魚萊黃之鮐不可勝食而鄒魯周韓藜藿𬞞食",
+  "c03-p15": "天地之利無不贍而山海之貨無不富也然百姓匱乏財用不足多寡不調而天下財不散也",
+  "c03-p16": "文學曰古者采椽不斵茅屋不翦衣布褐飯土硎鑄金爲鉏埏埴爲器",
+  "c03-p17": "工不造竒巧世不寶不可衣食之物各安其居樂其俗甘其食便其器",
+  "c03-p18": "是以遠方之物不交而昆山之玉不至",
+  "c03-p19": "今世俗壞而競於淫靡女極纎㣲工極技巧雕素樸而尚珍怪",
+  "c03-p20": "鑚山石而求金銀没深淵求珠璣設機䧟求犀𧰼張網羅求翡翠",
+  "c03-p21": "求蠻貉之物以眩中國徙卭筰之貨致之東海交萬里之財曠日費功無益於用",
+  "c03-p22": "是以褐夫匹婦勞罷力屈而衣食不足也",
+  "c03-p23": "故王者禁溢利節漏費溢利禁則反本漏費節則民用給是以生無乏資死無轉尸也",
+  "c03-p24": "大夫曰古者宫室有度輿服以庸采椽茅茨非先王之制也",
+  "c03-p25": "君子節奢刺儉儉則固",
+  "c03-p26": "昔孫叔敖相楚妻不衣帛馬不秣粟孔子曰不可大儉極下此蟋蟀所爲作也",
+  "c03-p27": "管子曰不飾宫室則材木不可勝用不充庖厨則禽獸不損其壽無味利則本業所出無黼黻則女工不施",
+  "c03-p28": "故工商梓匠邦國之用器械之備也自古有之非獨於此",
+  "c03-p29": "弦高飯牛於周五羖賃車入秦公輸子以䂓矩歐冶以鎔鑄",
+  "c03-p30": "語曰百工居肆以成其事農商交易以利本末",
+  "c03-p31": "山居澤處蓬蒿墝埆財物流通有以均之是以多者不獨衍少者不獨饉",
+  "c03-p32": "⿱艹石各居其處食其食則是橘柚不鬻朐鹵之鹽不出旃罽不市而吳唐之財不用也",
+  "c03-p33": "文學曰孟子云不違農時榖不可勝食蠶麻以時布帛不可勝衣也斧斤以時入材木不可勝用田漁以時魚肉不可勝食",
+  "c03-p34": "⿱艹石則飾宫室增臺榭梓匠斵巨爲小以圓爲方上成雲氣下成山林則材木不足用也",
+  "c03-p35": "男子去本爲末雖雕文刻鏤以𧰼禽獸窮物究變則榖不足食也",
+  "c03-p36": "婦女飾微治細以成文章極技盡巧則絲布不足衣也",
+  "c03-p37": "庖宰烹殺胎𡖉𤋎炙齊和窮極五味則魚肉不足食也",
+  "c03-p38": "當今世非患禽獸不損材木不勝患僭侈之無窮也非患無旃罽橘柚患無狹廬糠糟也"
+ },
+ "notes": {
+  "c03-p01": [
+   "大夫 dafu: here the Lord Grand Secretary (御史大夫), the government's spokesman in the debate. The chapter itself does not give his name.",
+   "Yan, Zhao, Wei (魏), Han, Qi, Chu and Zheng are states of the time before the Qin unification. Ji was the capital of Yan, Handan of Zhao and Linzi of Qi. Zhuo, Wen, Zhi, Xingyang, Wanqiu and Yangdi are cities of those states; I do not locate them further.",
+   "三川 Sanchuan, 'Three Rivers': the region of the middle Yellow River around Luoyang. 二周, 'the two Zhou', are the two small domains into which the Zhou royal house split late in its history.",
+   "海内 'within the seas': the whole known world."
+  ],
+  "c03-p02": [
+   "五諸侯 'the five lords of the states': which five states are meant is not identified."
+  ],
+  "c03-p03": [
+   "力耕 'labouring at the plough' is also the title of the previous chapter (力耕第二); the phrase does not occur in that chapter's text.",
+   "術數 shushu covers both practical technique and methods of reckoning, forecasting among them. The Literati answer it in passage 11."
+  ],
+  "c03-p04": [
+   "文學 wenxue, the Literati: the Confucian scholars called to court who speak against the monopolies.",
+   "荆陽: I read this as the regions of Jing (荊) and Yang (揚), two of the old Nine Provinces in the middle and lower Yangzi. The print writes 陽 for 揚; the two sound the same. This is my reading.",
+   "桂林 Guilin: a commandery of the far south. 陵陽 Lingyang: probably the Western Han county of that name in Danyang commandery, with its seat in present Shitai county, Anhui (zh.wikipedia.org/wiki/陵阳县, read 25 November 2026). That lies towards the east of the Jing and Yang region, which fits 'left'. The identification is mine.",
+   "Left and right: I take them on the convention of facing south, so that left is east and right is west; this fits Lingyang in the east and Shu and Han in the west.",
+   "蜀漢 Shu and Han: Shu, the Chengdu plain, and Hanzhong on the upper Han river."
+  ],
+  "c03-p05": [
+   "火耕而水耨 'plough with fire and weed with water': burning the ground before sowing and flooding the field to kill the weeds, a farming method of the wet south.",
+   "The subject, the people of Jing and Yang, is supplied from passage 4."
+  ],
+  "c03-p06": [
+   "啙窳 ziyu, 'idle and slack', is a rare compound. After 啙 the print adds a note in small type, 啙舊作鮆 ('啙 was formerly written 鮆'); it is left out of the original here, as the source file records.",
+   "单 (a form of 單) is read as 殫, 'used up': 日給月单, 'provided for by the day, exhausted by the month'.",
+   "白屋 'white house': a house with unpainted timber, the dwelling of a commoner."
+  ],
+  "c03-p07": [
+   "中山 Zhongshan: a small northern state almost surrounded by Zhao, which annexed it in 296 BC (en.wikipedia.org/wiki/Zhongshan_(state), read 25 November 2026). 大河 'the Great River' is the Yellow River.",
+   "神衢: 神 'divine, spirit' gives no clear sense beside 衢 'crossroads'. I take it as a word of praise, 'great'; the reading is doubtful.",
+   "纂 is read as 'to gather, hold together'."
+  ],
+  "c03-p08": [
+   "斗 dou: a measure of capacity, used for grain among other things. 筲 shao: a small bamboo basket for grain. 'Not a dou or a shao' means next to nothing in store; 'of grain' is my addition.",
+   "本 ben, 'the root', and 末 mo, 'the branch', are the debate's standing terms for farming and for trade and crafts."
+  ],
+  "c03-p09": [
+   "Presumably Chu here stands for the Jing and Yang of passage 4, Zhao for the Zhao and Zhongshan of passage 7.",
+   "冨 is a form of 富 'rich'."
+  ],
+  "c03-p10": [
+   "衞 Wei here is a different state from the 魏 Wei of passage 1. 梁 Liang is the region of Daliang, once the capital of 魏 Wei.",
+   "編戸齊民 bianhu qimin: households entered in the state's population registers, that is, the ordinary taxpaying people."
+  ],
+  "c03-p11": [
+   "歲司羽鳩 is obscure and may be corrupt. I read 司 as 伺 'to watch' and 歲 as 'the year', perhaps the signs of the year by which harvests were forecast; 羽鳩, 'feathers' and 'doves', I cannot explain. The phrase answers the Secretary's 術數 (passage 3), as 勢居街衢 answers his 勢居, so some form of reckoning or forecasting seems to be meant.",
+   "自惜, literally 'to cherish oneself': I take it as being careful and sparing with one's own."
+  ],
+  "c03-p12": [
+   "五行 wuxing, the Five Phases (wood, fire, earth, metal, water), each tied to a direction. The Secretary's point is that each region holds the goods of a phase not its own.",
+   "丹章 Dan and Zhang are not identified.",
+   "交址 Jiaozhi: the far south, the Red River region in present northern Vietnam. The usual writing is 交趾.",
+   "蜀隴 Shu and Long: Shu is the Chengdu plain; Long is the region of the Long mountains in the north-west.",
+   "幽都 Youdu, 'the dark capital': the old name of the far north."
+  ],
+  "c03-p13": [
+   "通 tong, 'to make pass through, to exchange', and 有 'to have' make the chapter's title, 通有."
+  ],
+  "c03-p14": [
+   "吳越 Wu and Yue: the lower Yangzi and the south-east coast.",
+   "隋唐 Sui and Tang: probably the small old states of 隨 Sui and Tang near the Han river; not identified with certainty. Tang comes back in passage 32.",
+   "采棺: I read 采 as in 采椽, the rough oak rafters of passage 16, hence 'coffins of unworked wood'. Doubtful.",
+   "轉尸 'rolled corpses': bodies left unburied. 'In the ditches' is my addition to make the image plain; the text says only 'rolled corpses'. The same words close passage 23.",
+   "曹 Cao: a former small state in the west of present Shandong.",
+   "萊黃 Lai and Huang: places on the Shandong peninsula, not more closely identified. 鮐 tai: a sea fish, not identified with a modern species.",
+   "鄒魯 Zou and Lu: the home states of Mencius and of Confucius.",
+   "藜藿, goosefoot and bean leaves, are the food of the poor. 𬞞 is a rare form which I read as 蔬 'greens'. Another copy on Wikisource (zh.wikisource.org/wiki/鹽鐵論/卷01, edition not named, marked as not proofread) has 蔬 here."
+  ],
+  "c03-p15": [
+   "散 'to scatter, to spread': I render it 'circulate'."
+  ],
+  "c03-p16": [
+   "采椽 'rough rafters': 采 is taken as a kind of oak, the rafters being unworked logs.",
+   "褐 he: coarse cloth of wool or hemp, the dress of the poor.",
+   "土硎: 硎 is read as 鉶, a food vessel; hence 'earthenware bowls'.",
+   "金 here means 'metal', not necessarily gold."
+  ],
+  "c03-p17": [
+   "安其居，樂其俗，甘其食 echo the Laozi (Daodejing), chapter 80, which has these phrases in another order. The text does not mark them as a quotation."
+  ],
+  "c03-p18": [
+   "昆山 Kunshan: the Kunlun mountains of the far west, the legendary source of jade."
+  ],
+  "c03-p19": [],
+  "c03-p20": [
+   "珠璣: round and irregular pearls. 翡翠: kingfishers, hunted for their feathers.",
+   "䧟 is a form of 陷 'pit'; 𧰼 is a form of 象 'elephant'."
+  ],
+  "c03-p21": [
+   "蠻貉 Man and Mo: names for peoples of the south and of the north-east beyond the Chinese states.",
+   "中國 'the Central States': the Chinese lands as a whole.",
+   "卭筰 Qiong and Zuo: peoples of the south-west beyond Shu.",
+   "萬里 'ten thousand li' is a round figure for 'very far'; it is not converted."
+  ],
+  "c03-p22": [
+   "褐夫匹婦, 'a man in coarse cloth and an ordinary woman': the common people. 罷 is read as 疲 'weary'."
+  ],
+  "c03-p23": [
+   "漏費 'leaking expenditure': spending that drains away to no use.",
+   "死無轉尸 'the dead are not rolled corpses': 'in the ditches' is my addition, as in passage 14."
+  ],
+  "c03-p24": [
+   "輿服以庸: I read 庸 as 'merit', as in the phrase 車服以庸 of the Book of Documents (Shangshu), where carriages and robes reward service. 庸 can also mean 'use', which would give 'according to their use'.",
+   "先王 xianwang, 'the former kings': the sage rulers of antiquity whom both sides cite as models."
+  ],
+  "c03-p25": [
+   "儉則固 'thrift leads to shabbiness' is the second clause of a saying of Confucius in the Analects (Lunyu, book 7, Shu er): 奢則不孫，儉則固；與其不孫也，甯固, 'extravagance leads to arrogance, thrift to shabbiness; better shabby than arrogant' (text read at zh.wikisource.org/wiki/論語/述而第七, 25 November 2026). The Secretary quotes only the middle clause and leaves out Confucius' preference for shabbiness. The text does not name its source.",
+   "固 gu, 'fixed, stubborn': here mean and uncouth."
+  ],
+  "c03-p26": [
+   "孫叔敖 Sunshu Ao: chief minister of Chu under King Zhuang, remembered for his frugality.",
+   "These words of Confucius are not identified in the Analects; I do not know their source. 大儉極下 is doubtful: I read 極 as 'to press to the limit' and 下 as 'those below'; it could also mean 'is the lowest extreme'.",
+   "蟋蟀 'The Cricket': a song in the Book of Songs (Shijing), among the Airs of Tang. The old Mao preface reads it as a criticism of a ruler whose thrift fell short of propriety."
+  ],
+  "c03-p27": [
+   "管子 Guanzi: Guan Zhong, chief minister of Qi in the 7th century BC, or the book that carries his name. I have not identified these words in the Guanzi, and where the quotation ends is my judgement.",
+   "不可勝用 'more than can be used': here meaning that timber would lie idle for want of demand. The Literati turn the same phrase back in passage 33.",
+   "無味利則本業所出 is hard to construe as printed: there is no verb for 'having no outlet', and 味 'flavour' sits oddly. The clause may be corrupt; my English gives the sense the argument seems to need and marks it as doubtful. Another copy on Wikisource (zh.wikisource.org/wiki/鹽鐵論/卷01, edition not named, marked as not proofread) reads 無末利，則本業無所出, 'without the profit of the branch, the root occupation has no outlet for its produce'. That gives the sense my English supplies; I keep the Sibu congkan wording as the original and keep the English marked doubtful.",
+   "黼黻 fufu: embroidered patterns on ceremonial robes."
+  ],
+  "c03-p28": [
+   "梓匠: 梓, makers of wooden vessels; 匠, builders in wood.",
+   "非獨於此 'not only here': I take 此 as 'now'."
+  ],
+  "c03-p29": [
+   "弦高 Xian Gao: a merchant of Zheng in the 7th century BC who, the story goes, saved his state from a Qin attack by presenting oxen to the Qin army.",
+   "五羖 'Five Rams': Baili Xi, called the Grandee of the Five Ram-skins, later a minister of Duke Mu of Qin. 賃車: whether he hired a cart or hired himself out with one is unclear.",
+   "公輸子 Master Gongshu: Gongshu Ban of Lu, the proverbial master builder. 歐冶 Ou Ye: Ou Yezi, the legendary swordsmith of Yue. The verb 'worked with' for these two is my supply; the text only names their tools."
+  ],
+  "c03-p30": [
+   "The first clause is in the Analects (Lunyu, book 19, Zi Zhang), as a saying of Zixia: 百工居肆以成其事，君子學以致其道 (zh.wikisource.org/wiki/論語/子張第十九, read 25 November 2026); the second clause is not in that passage. 語 may mean the Analects (論語) itself or simply 'a saying'.",
+   "Where the quotation ends is my judgement, as the print has no punctuation. I end it after the first clause, the part with a known source, and take 農商交易以利本末 as the Secretary's own application of it. The other Wikisource copy (zh.wikisource.org/wiki/鹽鐵論/卷01, edition not named, not proofread) punctuates it the same way."
+  ],
+  "c03-p31": [
+   "The subject 'people' is supplied; the text gives none."
+  ],
+  "c03-p32": [
+   "⿱艹石: the print shows here, as an image, a character made of 艹 over 石, which names no standard character. In this passage and in passage 34 I read it as a form of 若 'if', whose lower part resembles 石. Another copy on Wikisource (zh.wikisource.org/wiki/鹽鐵論/卷01, edition not named, marked as not proofread) has 若 in both places; with that support and the plain 'if ... then' (則) of this sentence, I no longer mark 'If' as doubtful here.",
+   "朐鹵: probably the salt land (鹵) of Qu (朐), a county on the east coast; not identified with certainty.",
+   "旃罽 zhanji: felt and woollen fabrics, goods of the northern peoples.",
+   "吳唐之財: 財 'wealth, goods'. In passage 14 the Secretary spoke of the 材 'timber' of Sui and Tang, and 財 may stand for 材 here."
+  ],
+  "c03-p33": [
+   "孟子 Mencius (Mengzi): the Confucian thinker of the 4th century BC. The received Mencius (book 1, King Hui of Liang, part A) has the sayings on grain and on timber; the clauses on silkworms and hemp and on hunting and fishing are not worded so there, and the quotation as a whole differs from the received text.",
+   "田 is read as 畋 'to hunt'. 'Into the forests' is supplied: the text says only 'go in'."
+  ],
+  "c03-p34": [
+   "⿱艹石: the same image-character as in passage 32, read again as 若 'if'; the other Wikisource copy (zh.wikisource.org/wiki/鹽鐵論/卷01) has 若 here too. I keep 'If' marked doubtful in this passage because 若則 'if ... then' standing together at the head of the clause is an unusual construction. 'Instead' is my addition.",
+   "梓匠 'woodworkers and builders': the Literati take up the Secretary's word from passage 28.",
+   "臺榭: raised terraces and the pavilions built on them.",
+   "上成雲氣，下成山林: I take these as carved or painted designs, clouds on the upper parts of a building and mountains and forests on the lower."
+  ],
+  "c03-p35": [
+   "雖 normally means 'although', which does not fit here. I take it loosely as 'even, going so far as to'. Doubtful."
+  ],
+  "c03-p36": [
+   "文章 here means woven or embroidered patterns, not writing."
+  ],
+  "c03-p37": [
+   "𡖉 is a rare character which I take from its pairing with 胎 'unborn young' to mean 'eggs', as a form of 卵. Another copy on Wikisource (zh.wikisource.org/wiki/鹽鐵論/卷01, edition not named, marked as not proofread) has 胎卵 here; with that support I no longer mark 'eggs' as doubtful.",
+   "𤋎 is read as 煎 'to fry'.",
+   "五味 wuwei, the five flavours: sour, bitter, pungent, salty and sweet."
+  ],
+  "c03-p38": [
+   "僭 jian: taking for oneself what belongs to a higher rank, in dwellings, dress or ritual.",
+   "The Literati answer the Secretary in his own words: 禽獸不損 and 材木不勝 take up the Guanzi passage (27), and 旃罽橘柚 his list in passage 32. 材木不勝 is short for 不可勝用 'more than can be used'.",
+   "'To live in' and 'to eat' are my additions; the text says only 'no narrow huts, husks and dregs'."
+  ]
+ },
+ "extras": {
+  "c03-p01": {
+   "djvuPages": [
+    27
+   ]
+  },
+  "c03-p02": {
+   "djvuPages": [
+    27
+   ]
+  },
+  "c03-p03": {
+   "glyphs": [
+    {
+     "shown": "衍",
+     "imageAlt": "衍",
+     "image": "https://commons.wikimedia.org/wiki/File:SKQS_2973.svg",
+     "note": "The page shows this character as an image; the text here uses the character its alt text names."
+    }
+   ],
+   "djvuPages": [
+    27,
+    28
+   ]
+  },
+  "c03-p04": {
+   "glyphs": [
+    {
+     "shown": "南",
+     "imageAlt": "南",
+     "image": "https://commons.wikimedia.org/wiki/File:SKQS_2716.svg",
+     "note": "The page shows this character as an image; the text here uses the character its alt text names."
+    }
+   ],
+   "djvuPages": [
+    28
+   ]
+  },
+  "c03-p05": {
+   "djvuPages": [
+    28
+   ]
+  },
+  "c03-p06": {
+   "omittedSmallTypeNote": [
+    {
+     "text": "啙舊作鮆",
+     "position": "interlinear double-line small type, set after 啙 and before 窳",
+     "page": 28
+    }
+   ],
+   "djvuPages": [
+    28
+   ]
+  },
+  "c03-p07": {
+   "djvuPages": [
+    28
+   ]
+  },
+  "c03-p08": {
+   "djvuPages": [
+    28
+   ]
+  },
+  "c03-p09": {
+   "djvuPages": [
+    28
+   ]
+  },
+  "c03-p10": {
+   "glyphs": [
+    {
+     "shown": "衍",
+     "imageAlt": "衍",
+     "image": "https://commons.wikimedia.org/wiki/File:SKQS_2973.svg",
+     "note": "The page shows this character as an image; the text here uses the character its alt text names."
+    }
+   ],
+   "djvuPages": [
+    28,
+    29
+   ]
+  },
+  "c03-p11": {
+   "djvuPages": [
+    29
+   ]
+  },
+  "c03-p12": {
+   "glyphs": [
+    {
+     "shown": "南",
+     "imageAlt": "南",
+     "image": "https://commons.wikimedia.org/wiki/File:SKQS_2716.svg",
+     "note": "The page shows this character as an image; the text here uses the character its alt text names."
+    }
+   ],
+   "djvuPages": [
+    29
+   ]
+  },
+  "c03-p13": {
+   "djvuPages": [
+    29
+   ]
+  },
+  "c03-p14": {
+   "djvuPages": [
+    29
+   ]
+  },
+  "c03-p15": {
+   "djvuPages": [
+    29,
+    30
+   ]
+  },
+  "c03-p16": {
+   "djvuPages": [
+    30
+   ]
+  },
+  "c03-p17": {
+   "djvuPages": [
+    30
+   ]
+  },
+  "c03-p18": {
+   "djvuPages": [
+    30
+   ]
+  },
+  "c03-p19": {
+   "djvuPages": [
+    30
+   ]
+  },
+  "c03-p20": {
+   "djvuPages": [
+    30
+   ]
+  },
+  "c03-p21": {
+   "djvuPages": [
+    30
+   ]
+  },
+  "c03-p22": {
+   "djvuPages": [
+    30,
+    31
+   ]
+  },
+  "c03-p23": {
+   "djvuPages": [
+    31
+   ]
+  },
+  "c03-p24": {
+   "djvuPages": [
+    31
+   ]
+  },
+  "c03-p25": {
+   "djvuPages": [
+    31
+   ]
+  },
+  "c03-p26": {
+   "djvuPages": [
+    31
+   ]
+  },
+  "c03-p27": {
+   "djvuPages": [
+    31
+   ]
+  },
+  "c03-p28": {
+   "glyphs": [
+    {
+     "shown": "邦",
+     "imageAlt": "邦",
+     "image": "https://commons.wikimedia.org/wiki/File:SKQS_3771.svg",
+     "note": "The page shows this character as an image; the text here uses the character its alt text names."
+    }
+   ],
+   "djvuPages": [
+    31,
+    32
+   ]
+  },
+  "c03-p29": {
+   "djvuPages": [
+    32
+   ]
+  },
+  "c03-p30": {
+   "djvuPages": [
+    32
+   ]
+  },
+  "c03-p31": {
+   "glyphs": [
+    {
+     "shown": "衍",
+     "imageAlt": "衍",
+     "image": "https://commons.wikimedia.org/wiki/File:SKQS_2973.svg",
+     "note": "The page shows this character as an image; the text here uses the character its alt text names."
+    }
+   ],
+   "djvuPages": [
+    32
+   ]
+  },
+  "c03-p32": {
+   "glyphs": [
+    {
+     "shown": "⿱艹石",
+     "imageAlt": "（⿱艹石）",
+     "image": "https://commons.wikimedia.org/wiki/File:SKQS2_0590.svg",
+     "note": "The page shows this character as an image; the text here uses the ideographic description given in its alt text, since the alt text names no standard character."
+    }
+   ],
+   "djvuPages": [
+    32
+   ]
+  },
+  "c03-p33": {
+   "glyphs": [
+    {
+     "shown": "蠶",
+     "imageAlt": "蠶",
+     "image": "https://commons.wikimedia.org/wiki/File:SKQS_3641.svg",
+     "note": "The page shows this character as an image; the text here uses the character its alt text names."
+    }
+   ],
+   "djvuPages": [
+    32
+   ]
+  },
+  "c03-p34": {
+   "glyphs": [
+    {
+     "shown": "⿱艹石",
+     "imageAlt": "（⿱艹石）",
+     "image": "https://commons.wikimedia.org/wiki/File:SKQS2_0590.svg",
+     "note": "The page shows this character as an image; the text here uses the ideographic description given in its alt text, since the alt text names no standard character."
+    }
+   ],
+   "djvuPages": [
+    32,
+    33
+   ]
+  },
+  "c03-p35": {
+   "djvuPages": [
+    33
+   ]
+  },
+  "c03-p36": {
+   "djvuPages": [
+    33
+   ]
+  },
+  "c03-p37": {
+   "djvuPages": [
+    33
+   ]
+  },
+  "c03-p38": {
+   "glyphs": [
+    {
+     "shown": "僭",
+     "imageAlt": "僭",
+     "image": "https://commons.wikimedia.org/wiki/File:SKQS_2673.svg",
+     "note": "The page shows this character as an image; the text here uses the character its alt text names."
+    }
+   ],
+   "djvuPages": [
+    33
+   ]
+  }
+ },
+ "glossary": [
+  {
+   "original": "大夫",
+   "reading": "dafu",
+   "english": "the Lord Grand Secretary",
+   "why": "Short for 御史大夫, the office of the government's spokesman; kept as a role, as the text labels speakers by role."
+  },
+  {
+   "original": "文學",
+   "reading": "wenxue",
+   "english": "the Literati",
+   "why": "Literally 'letters, learning'; here the scholars called to court. Kept as a role."
+  },
+  {
+   "original": "術數",
+   "reading": "shushu",
+   "english": "skill and calculation",
+   "why": "Covers practical technique and methods of reckoning, forecasting among them; no single English word holds both."
+  },
+  {
+   "original": "勢居",
+   "reading": "shiju",
+   "english": "a favourable position",
+   "why": "Literally 'position and dwelling'; the advantage of where one is placed, set against labour."
+  },
+  {
+   "original": "力耕",
+   "reading": "ligeng",
+   "english": "labouring at the plough",
+   "why": "The previous chapter's title and the farming ideal the Secretary sets against trade."
+  },
+  {
+   "original": "本",
+   "reading": "ben",
+   "english": "the root (farming)",
+   "why": "The debate's standing word for farming as the basic occupation; kept as an image because the text plays on root and branch."
+  },
+  {
+   "original": "末",
+   "reading": "mo",
+   "english": "the branch (trade and crafts)",
+   "why": "The secondary occupations; paired with 本 throughout."
+  },
+  {
+   "original": "編戸齊民",
+   "reading": "bianhu qimin",
+   "english": "registered households and ordinary commoners",
+   "why": "The ordinary population on the state's registers; no English term matches."
+  },
+  {
+   "original": "諸侯",
+   "reading": "zhuhou",
+   "english": "the lords of the states",
+   "why": "As in every chapter; 'feudal lords' is avoided as a European term (passages 2 and 7)."
+  },
+  {
+   "original": "天下",
+   "reading": "tianxia",
+   "english": "the world",
+   "why": "Literally 'all under Heaven'; given as 'the world' in every chapter (passages 1, 7 and 15)."
+  },
+  {
+   "original": "五行",
+   "reading": "wuxing",
+   "english": "the Five Phases",
+   "why": "Wood, fire, earth, metal, water, each tied to a direction; 'elements' would mislead, as they are phases of change."
+  },
+  {
+   "original": "通",
+   "reading": "tong",
+   "english": "to make pass between, to exchange",
+   "why": "The key word of the chapter title 通有: letting goods pass between regions."
+  },
+  {
+   "original": "有無",
+   "reading": "youwu",
+   "english": "what some have and others lack",
+   "why": "Literally 'having and not having'; the pair the Secretary says exchange evens out."
+  },
+  {
+   "original": "王者",
+   "reading": "wangzhe",
+   "english": "the true king",
+   "why": "The ruler who rules by the right way; stronger than 'a king'."
+  },
+  {
+   "original": "先王",
+   "reading": "xianwang",
+   "english": "the former kings",
+   "why": "The sage rulers of antiquity cited as models by both sides."
+  },
+  {
+   "original": "君子",
+   "reading": "junzi",
+   "english": "the gentleman",
+   "why": "The man of moral standing in Confucian usage, not a mere social rank."
+  },
+  {
+   "original": "僭",
+   "reading": "jian",
+   "english": "overreaching",
+   "why": "Taking the privileges of a higher rank; 'extravagance' alone would miss the breach of rank."
+  },
+  {
+   "original": "五味",
+   "reading": "wuwei",
+   "english": "the five flavours",
+   "why": "Sour, bitter, pungent, salty and sweet: the whole range of seasoning."
+  },
+  {
+   "original": "斗",
+   "reading": "dou",
+   "english": "dou, a measure of capacity",
+   "why": "A unit kept in the original; not converted."
+  },
+  {
+   "original": "筲",
+   "reading": "shao",
+   "english": "shao, a small bamboo grain basket",
+   "why": "Paired with 斗 for 'next to nothing in store'; its capacity is not given here."
+  },
+  {
+   "original": "里",
+   "reading": "li",
+   "english": "li, a measure of distance",
+   "why": "A unit kept in the original; 'ten thousand li' is a round figure for 'very far'."
+  },
+  {
+   "original": "琴",
+   "reading": "qin",
+   "english": "qin, a plucked zither",
+   "why": "The scholar's instrument; here a mark of idle leisure in poor households."
+  },
+  {
+   "original": "黼黻",
+   "reading": "fufu",
+   "english": "embroidered robes",
+   "why": "The embroidered patterns of ceremonial dress; no English word."
+  }
+ ],
+ "source": [
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33
+ ]
+}

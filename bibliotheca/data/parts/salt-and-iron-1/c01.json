@@ -1,0 +1,653 @@
+{
+ "slug": "salt-and-iron-1",
+ "chapter": 1,
+ "lang": "lzh-Hant",
+ "dir": "ltr",
+ "marks": "none",
+ "originals": {
+  "c01-p01": "惟始元六年有詔書使丞相御史與所舉賢良文學語問民間所疾苦",
+  "c01-p02": "文學對曰竊聞治人之道防淫佚之原廣道德之端抑末利而開仁義毋示以利然後敎化可興而風俗可移也",
+  "c01-p03": "今郡國有鹽鐡酒𣙜均輸與民争利散敦厚之樸成貪鄙之化是以百姓就本者寡趨末者衆",
+  "c01-p04": "夫文繁則質衰末盛則本𧇾末修則民淫本修則民慤民慤則財用足民侈則饑寒生",
+  "c01-p05": "願罷鹽鐡酒𣙜均輸所以進本退末廣利農業便也",
+  "c01-p06": "大夫曰匈奴背叛不臣數爲冦𭧂於邉鄙備之則勞中國之士不備則侵盜不止",
+  "c01-p07": "先帝哀邉人之乆患苦爲虜所係𫉬也故修障塞飭烽燧屯戍以備之",
+  "c01-p08": "邉用度不足故興鹽鐡設酒𣙜置均輸蕃貨長財以佐助邉費",
+  "c01-p09": "今議者欲罷之内空府庫之藏外乏執備之用使備塞乗城之士饑寒於邉將何以贍之罷之不便也",
+  "c01-p10": "文學曰孔子曰有國有家者不患寡而患不均不患貧而患不安",
+  "c01-p11": "故天子不言多少諸侯不言利害大夫不言得喪畜仁義以風之廣德行以懷之是以近者親附而遠者悅服",
+  "c01-p12": "故善克者不戰善戰者不師善師者不陣修之於廟堂而折衝還師王者行仁政無敵於天下惡用費哉",
+  "c01-p13": "大夫曰匈奴桀𭶑擅恣入塞犯厲中國殺伐郡縣朔方都尉甚悖逆不𮜿冝誅討之日乆矣",
+  "c01-p14": "陛下埀大惠哀元元之未贍不忍𭧂士大夫於原野",
+  "c01-p15": "縱然被堅執銳有北靣復匈奴之志又欲罷鹽鐡均輸憂邉用損武略無憂邉之心於其義未便也",
+  "c01-p16": "文學曰古者貴以德而賤用兵孔子曰逺人不服則修文德以來之旣來之則安之",
+  "c01-p17": "今廢道德而任兵革興師而伐之屯戍而備之𭧂兵露師以支乆長轉輸糧食無巳使邉境之士饑寒於外百姓勞苦於内",
+  "c01-p18": "立鹽鐡始張利官以給之非長䇿也故以罷之爲便也",
+  "c01-p19": "大夫曰古之立國家者開本末之途通有無之用市朝以一其求致士民聚萬貨農商工師各得所欲交易而退",
+  "c01-p20": "易曰通其變使民不倦",
+  "c01-p21": "故工不出則農用乖商不出則寶貨絕農用乏則榖不殖寶貨絕則財用匱故鹽鐡均輸所以通委財而調緩急罷之不便也",
+  "c01-p22": "文學曰夫𨗳民以德則民歸厚示民以利則民俗薄俗薄則背義而趨利趨利則百姓交於道而接於市",
+  "c01-p23": "老子曰貧國若有餘非多財也嗜慾衆而民躁也",
+  "c01-p24": "是以王者崇本退末以禮義防民欲實菽粟貨財",
+  "c01-p25": "市商不通無用之物工不作無用之器故商所以通鬱滯工所以備器械非治國之本務也",
+  "c01-p26": "大夫曰管子云國有沃野之饒而民不足於食者器械不備也有山海之貨而民不足於財者商工不備也",
+  "c01-p27": "隴蜀之丹漆旄羽荆揚之皮革骨𧰼江南之柟梓竹箭燕齊之魚鹽𣃼裘兖豫之漆絲絺紵養生送終之具也待商而通待工而成",
+  "c01-p28": "故聖人作爲舟檝之用以通川谷服牛駕馬以逹陵陸致逺窮深所以交庻物而便百姓",
+  "c01-p29": "是以先帝建鐡官以贍農用開均輸以足民財鹽鐡均輸萬民所戴仰而取給者罷之不便也",
+  "c01-p30": "文學曰國有沃野之饒而民不足於食者工商盛而本業荒也有山海之貨而民不足於財者不務民用而淫巧衆也",
+  "c01-p31": "故川源不能實漏巵山海不能贍溪壑",
+  "c01-p32": "是以盤庚萃居舜藏黃金高帝禁商賈不得仕宦所以遏貪鄙之俗而醇至誠之風也",
+  "c01-p33": "排困市井防塞利門而民猶爲非也况上之爲利乎",
+  "c01-p34": "傳曰諸侯好利則大夫鄙大夫鄙則士貪士貪則庻人盜是開利孔爲民罪梯也",
+  "c01-p35": "大夫曰往者郡國諸侯各以其物貢輸往來煩雜物多苦惡或不償其費",
+  "c01-p36": "故郡置輸官以相給運而便遠方之貢故曰均輸",
+  "c01-p37": "開委府于京以籠貨物賤即買貴即賣是以縣官不失實商賈無所貿利故曰平凖",
+  "c01-p38": "平凖則民不失職均輸則民齊勞逸故平凖均輸所以平萬物而便百姓非開利孔爲民罪梯者也",
+  "c01-p39": "文學曰古者之賦稅於民也因其所工不求所拙農人納其𫉬女工効其功",
+  "c01-p40": "今釋其所有責其所無百姓賤賣貨物以便上求",
+  "c01-p41": "間者郡國或令民作布絮吏留難與之爲市吏之所入非獨齊陶之縑蜀漢之布也亦民間之所爲耳",
+  "c01-p42": "行姦賣乎農民重苦女工再稅未見輸之均也",
+  "c01-p43": "縣官猥發闔門擅市則萬物並收萬物並收則物騰躍騰躍則商賈侔利",
+  "c01-p44": "自市則吏容姦豪而富商積貨儲物以待其急輕賈姦吏收賤以取貴未見凖之平也",
+  "c01-p45": "盖古之均輸所以齊勞逸而便貢輸非以爲利而賈萬物也"
+ },
+ "notes": {
+  "c01-p01": [
+   "始元 Shiyuan is a reign title of Emperor Zhao of Han, 86 to 80 BC, so its sixth year is 81 BC (https://en.wikipedia.org/wiki/Emperor_Zhao_of_Han, read 25 November 2026).",
+   "御史 yushi is taken as short for 御史大夫 yushi dafu, the office of the official who speaks below as 大夫 dafu; this is inference. So 'the Imperial Secretary' here and 'the Lord Grand Secretary' who speaks below are taken to be one and the same official: the two English titles follow the two Chinese words, 御史 in this narrative and 大夫 as the speaker's label. The passage names neither official; the brief identifies the 大夫 as Sang Hongyang.",
+   "賢良 xianliang and 文學 wenxue are the two groups of scholars recommended to the court. In this chapter only the 文學 speak for their side."
+  ],
+  "c01-p02": [
+   "末 mo, 'the branch', is trade and the crafts, set against 本 ben, 'the root', which is farming. Both words run through the whole debate."
+  ],
+  "c01-p03": [
+   "郡國 junguo: the commanderies, ruled by appointed officials, and the kingdoms, held by kings of the imperial house.",
+   "𣙜 is the print's form of 榷 que, a state monopoly; 酒𣙜 is the state monopoly of liquor."
+  ],
+  "c01-p04": [
+   "𧇾 is read as a form of 虧 kui, 'to wane, fall short'; the parallel with 衰 'declines' requires that sense."
+  ],
+  "c01-p05": [
+   "便 bian, 'expedient, advantageous', is the word both sides use for their verdict: the Literati say abolition is 便, the Lord Grand Secretary says it is 不便, 'not expedient'."
+  ],
+  "c01-p06": [
+   "匈奴 Xiongnu: the confederation of steppe peoples on the Han empire's northern frontier.",
+   "中國 Zhongguo, 'the Central States', here means the settled lands of the Han as against the steppe, not a modern country."
+  ],
+  "c01-p07": [
+   "先帝 xiandi, 'the former emperor', is the emperor before the one now reigning. The text does not name him. For a debate of the Shiyuan years he is Emperor Wu: Shiyuan (86 to 80 BC) is the era of Emperor Zhao, whose predecessor was Emperor Wu (https://en.wikipedia.org/wiki/Emperor_Zhao_of_Han, read 25 November 2026).",
+   "虜 lu, here 'the barbarians', is a word of contempt: 'captives, slaves', used of the Xiongnu."
+  ],
+  "c01-p08": [],
+  "c01-p09": [
+   "議者 'those who are debating' is taken to mean the Literati (and the Worthies with them, since both groups were summoned in passage 1); this is inference. The Lord Grand Secretary speaks of them in the third person.",
+   "外 'outside' is set against 内 'at home' (the treasuries): it is the frontier, not foreign lands, so it is given as 'the frontier'."
+  ],
+  "c01-p10": [
+   "The quotation is from the Analects (論語 Lunyu), in the chapter 季氏 Jishi.",
+   "家 jia here is the hereditary house of a great officer, not a private household."
+  ],
+  "c01-p11": [
+   "大夫 here is the rank of great officer in general, not the Lord Grand Secretary who speaks in this debate; the point may be aimed at him."
+  ],
+  "c01-p12": [
+   "修之於廟堂: 'it' (what is cultivated in the temple hall) has no stated object; 'the plans' is my supply. 廟堂, literally 'temple and hall', is taken as the ancestral temple and the court, where state policy was decided; it can also be read as one place, the hall of the temple.",
+   "折衝, literally 'to break the charging chariots', is a set phrase for turning back an enemy."
+  ],
+  "c01-p13": [
+   "𭶑 is read as 黠 xia, 'cunning'; 𮜿 as 軌 gui, so 不𮜿 is 'lawless'; 冝 is 宜, 'right, fitting'.",
+   "朔方 Shuofang: a commandery on the northern frontier. 都尉 duwei: the commandant, the military officer of a commandery. Taking 朔方都尉 as a second object of 殺伐 ('killed the Commandant') is my reading of the unpunctuated text; whether one or several commandants is not said."
+  ],
+  "c01-p14": [
+   "陛下 bixia: 陛 is 'the steps to the throne' and 下 'under' (https://en.wiktionary.org/wiki/陛下, read 25 November 2026), so the words say 'below the steps (of the throne)'; that literal sense is my putting together of the two characters. The compound is the usual honorific for the emperor, 'Your Majesty' or 'His Majesty' (same page). The emperor is not a party to the debate, so it is given as 'His Majesty'.",
+   "士大夫 here means the officers and men who would be sent on campaign, not the scholar officials of later usage; this is my reading."
+  ],
+  "c01-p15": [
+   "縱然 opens a concession, 'even if, granted that'; the clause it governs is not a statement of fact. The sentence states no subject. I take one subject throughout, from 被堅執銳 'put on armour' to 無憂邉之心 'have no heart that cares for the border': 'you', the Literati, whom the speaker is rebuking, since 又欲罷 'also wish to abolish' carries on the subject of the clause before it. That subject is my inference, and the sense turns on it. The words are as printed (Vitruvian Manager's note on the source, in its spot check of scan page 15).",
+   "Variant: the main zh.wikisource page of the work (https://zh.wikisource.org/wiki/鹽鐵論/卷01, oldid 11127048, read 25 November 2026; in the category '25%', not proofread, and the study advises against it as a base text) reads 縱難被堅執銳 for 縱然被堅執銳 and 擾邊用 for 憂邉用. On that reading the sentence runs: 'Even if it is hard for you to put on armour, take up sharp weapons and hold the resolve to face north and take revenge on the Xiongnu, you go further and wish to abolish ...'. That reading is smoother, and the print's 然 may be a copying error for 難, but the English keeps the print and marks the doubt.",
+   "復 here is 'to pay back, take revenge on', not repayment of a debt.",
+   "憂邉用 reads literally 'worry the border funds'. I take 憂 as causative, 'bring trouble to'; the sense is strained. The main zh.wikisource page (see the note above) reads 擾 'disrupt' here, which gives the sense the English already has; the print's 憂 is kept and the word is marked."
+  ],
+  "c01-p16": [
+   "The quotation is from the same chapter of the Analects (論語, 季氏) as the one in passage 10.",
+   "古者貴以德而賤用兵: literally 'valued [acting] by means of virtue and despised using arms'; the two halves are parallel, and the English shortens the first to 'valued virtue'.",
+   "文德 wende: 文 is given as 'refinement', as in passage 4; here it is a quality the ruler cultivates, joined with virtue."
+  ],
+  "c01-p17": [
+   "The Chinese has no subject for these verbs; the passive keeps it unstated. 無巳 is 無已, 'without end'."
+  ],
+  "c01-p18": [
+   "利官, 'profit offices', the offices that earn revenue for the state; 䇿 is 策, 'plan'."
+  ],
+  "c01-p19": [
+   "The last part echoes, without marking it as a quotation, a passage of the Xici commentary to the Book of Changes (易, 繫辭) on the first markets.",
+   "工師 is taken as 'master craftsmen'; whether 農商工師 names four groups or three is not certain."
+  ],
+  "c01-p20": [
+   "易 Yi, the Book of Changes; the words are in its Xici commentary (繫辭)."
+  ],
+  "c01-p21": [
+   "農用乖: the print has 乖 'go awry, be thwarted', given as 'fail'. The parallel clause that follows has 農用乏 'farm tools are lacking', and the main zh.wikisource page (https://zh.wikisource.org/wiki/鹽鐵論/卷01, oldid 11127048, read 25 November 2026, not proofread) reads 乏 here too; on that reading the words mean 'the farmers' tools run short'. 乖 may be a copying error for 乏, but the print is kept and the word is marked.",
+   "緩急, literally 'slack and urgent': balancing times when goods are not needed against times when they are badly needed."
+  ],
+  "c01-p22": [
+   "𨗳 is read as 導 dao, 'to lead, guide'."
+  ],
+  "c01-p23": [
+   "Laozi: the sage to whom the Daodejing is ascribed. I could not place these words in the Laozi text, and no copy was checked today; the quotation is not identified."
+  ],
+  "c01-p24": [
+   "菽粟 shu su: beans or pulses and millet, the staple crops."
+  ],
+  "c01-p25": [],
+  "c01-p26": [
+   "管子 Guanzi is Guan Zhong, minister of Duke Huan of Qi, or the book that goes under his name. No text of the Guanzi was checked today, so where these words stand in it is not identified."
+  ],
+  "c01-p27": [
+   "Places: 隴 Long, in the far northwest; 蜀 Shu, the Sichuan basin; 荆 Jing and 揚 Yang, two of the traditional Nine Provinces in the middle and lower Yangzi lands; 江南 Jiangnan, the lands south of the Yangzi; 燕 Yan, the old state of the northeast, and 齊 Qi, the old state of the east (in present-day Shandong); 兖 Yan and 豫 Yu, two of the Nine Provinces in the central plain. The two names Yan are different characters.",
+   "𧰼 is 象, 'ivory'; 𣃼 is read as 旃, 'felt'. 旄 is the yak tail used on banners. 柟 is 楠, nanmu, a fine timber tree. 絺 is fine cloth of kudzu fibre and 紵 is ramie cloth.",
+   "養生送終: food and goods for the living, and coffins and grave goods for burials."
+  ],
+  "c01-p28": [
+   "This echoes, without marking a quotation, the Xici commentary of the Book of Changes on the sages' inventions."
+  ],
+  "c01-p29": [],
+  "c01-p30": [
+   "The Literati answer the words just quoted from Guanzi, keeping his first half and changing the reason.",
+   "淫巧 yinqiao: crafts of excessive cleverness, luxury work."
+  ],
+  "c01-p31": [
+   "The ravines are taken to stand for desire that has no bottom; this is my reading."
+  ],
+  "c01-p32": [
+   "盤庚 Pan Geng: a king of the Shang dynasty, best known for moving his capital. What 萃居 ('gathered dwelling') refers to is not clear to me: perhaps plain, crowded dwelling as a sign of frugality.",
+   "舜 Shun: one of the sage kings of high antiquity. That he 'hid away gold' (so that people would not prize it) is a story the passage assumes; it is not identified further here.",
+   "高帝 Gaodi, the Exalted Emperor: the founder of the Han dynasty."
+  ],
+  "c01-p33": [],
+  "c01-p34": [
+   "傳 zhuan, 'a tradition', is a received text or commentary; which one is not identified.",
+   "大夫 here is again the rank of great officer, not the speaker of that title."
+  ],
+  "c01-p35": [],
+  "c01-p36": [
+   "輸官 shuguan: officers in charge of transport; here the officers of equalising transport."
+  ],
+  "c01-p37": [
+   "縣官 xianguan: in Han usage the imperial government (or, in a now obsolete sense, the emperor himself), not a county officer. Wiktionary (https://en.wiktionary.org/wiki/縣官, read 25 November 2026) gives 'imperial government; imperial court' and, as obsolete, 'emperor; Son of Heaven'.",
+   "不失實, 'does not lose its real value': I take 實 as the real worth of the state's stores; it may mean only that the government keeps its goods.",
+   "凖 is the print's form of 準 zhun, 'level'."
+  ],
+  "c01-p38": [
+   "The last sentence throws back the Literati's own words from passage 34."
+  ],
+  "c01-p39": [
+   "𫉬 is 獲, 'harvest'. 女工 is women's work, chiefly spinning and weaving."
+  ],
+  "c01-p40": [],
+  "c01-p41": [
+   "縑 jian: a fine, close-woven silk. 齊 Qi is the old state of the east (in present-day Shandong) and 蜀 Shu the Sichuan basin. 陶 Tao and 漢 Han, as places here, are not identified with certainty.",
+   "與之爲市, 'trade with them on their own terms': literally 'make a market with them'; 'on their own terms' is my reading of the context."
+  ],
+  "c01-p42": [
+   "行姦賣乎農民 is as printed (Vitruvian Manager's note on the source, in its spot check of scan page 20). I read 乎 as 'to, upon' and 姦賣 as 'fraudulent selling'; the line is hard and other parsings are possible. The main zh.wikisource page (https://zh.wikisource.org/wiki/鹽鐵論/卷01, oldid 11127048, read 25 November 2026, not proofread) reads 行奸賣平, 'they commit fraud in selling and in price-setting'; on that reading 農民 starts the next clause ('the farmers suffer twice over'), and the print's 乎 may be a copying error for 平. The print is kept and the words stay marked.",
+   "The farmers 'suffer twice' and the weavers are 'taxed twice' because they must first sell their own goods cheaply and then pay in goods they do not make (passage 40); this link is my inference."
+  ],
+  "c01-p43": [
+   "猥發 is literally 'recklessly sends out'; what is sent out (buyers, orders or funds) is not said, and 'its buyers' is my supply.",
+   "侔利: 侔 is read as 牟, 'to grab'."
+  ],
+  "c01-p44": [
+   "自市, 'trades on its own account': the subject, the government, is carried over from the passage before; that is inference.",
+   "輕賈 is literally 'light traders': I take it as quick dealers who move with prices; the sense is not certain."
+  ],
+  "c01-p45": [
+   "The chapter ends here with the Literati speaking; the text gives no closing narrative."
+  ]
+ },
+ "extras": {
+  "c01-p01": {
+   "djvuPages": [
+    12
+   ]
+  },
+  "c01-p02": {
+   "djvuPages": [
+    12
+   ]
+  },
+  "c01-p03": {
+   "djvuPages": [
+    12,
+    13
+   ]
+  },
+  "c01-p04": {
+   "djvuPages": [
+    13
+   ]
+  },
+  "c01-p05": {
+   "djvuPages": [
+    13
+   ]
+  },
+  "c01-p06": {
+   "djvuPages": [
+    13
+   ]
+  },
+  "c01-p07": {
+   "djvuPages": [
+    13
+   ]
+  },
+  "c01-p08": {
+   "djvuPages": [
+    13,
+    14
+   ]
+  },
+  "c01-p09": {
+   "djvuPages": [
+    14
+   ]
+  },
+  "c01-p10": {
+   "djvuPages": [
+    14
+   ]
+  },
+  "c01-p11": {
+   "djvuPages": [
+    14
+   ]
+  },
+  "c01-p12": {
+   "djvuPages": [
+    14
+   ]
+  },
+  "c01-p13": {
+   "djvuPages": [
+    14,
+    15
+   ]
+  },
+  "c01-p14": {
+   "glyphs": [
+    {
+     "shown": "忍",
+     "imageAlt": "忍",
+     "image": "https://commons.wikimedia.org/wiki/File:SKQS_2983.svg",
+     "note": "The page shows this character as an image; the text here uses the character its alt text names."
+    }
+   ],
+   "djvuPages": [
+    15
+   ]
+  },
+  "c01-p15": {
+   "djvuPages": [
+    15
+   ]
+  },
+  "c01-p16": {
+   "djvuPages": [
+    15
+   ]
+  },
+  "c01-p17": {
+   "djvuPages": [
+    15,
+    16
+   ]
+  },
+  "c01-p18": {
+   "djvuPages": [
+    16
+   ]
+  },
+  "c01-p19": {
+   "djvuPages": [
+    16
+   ]
+  },
+  "c01-p20": {
+   "djvuPages": [
+    16
+   ]
+  },
+  "c01-p21": {
+   "djvuPages": [
+    16
+   ]
+  },
+  "c01-p22": {
+   "djvuPages": [
+    16
+   ]
+  },
+  "c01-p23": {
+   "djvuPages": [
+    17
+   ]
+  },
+  "c01-p24": {
+   "djvuPages": [
+    17
+   ]
+  },
+  "c01-p25": {
+   "djvuPages": [
+    17
+   ]
+  },
+  "c01-p26": {
+   "djvuPages": [
+    17
+   ]
+  },
+  "c01-p27": {
+   "glyphs": [
+    {
+     "shown": "揚",
+     "imageAlt": "揚 --（『昜』上『旦』之『日』與『一』相連）",
+     "image": "https://commons.wikimedia.org/wiki/File:SKQS_3951.svg",
+     "note": "The page shows this character as an image; the text here uses the character its alt text names."
+    },
+    {
+     "shown": "南",
+     "imageAlt": "南",
+     "image": "https://commons.wikimedia.org/wiki/File:SKQS_2716.svg",
+     "note": "The page shows this character as an image; the text here uses the character its alt text names."
+    }
+   ],
+   "djvuPages": [
+    17,
+    18
+   ]
+  },
+  "c01-p28": {
+   "djvuPages": [
+    18
+   ]
+  },
+  "c01-p29": {
+   "djvuPages": [
+    18
+   ]
+  },
+  "c01-p30": {
+   "djvuPages": [
+    18
+   ]
+  },
+  "c01-p31": {
+   "djvuPages": [
+    18
+   ]
+  },
+  "c01-p32": {
+   "djvuPages": [
+    18,
+    19
+   ]
+  },
+  "c01-p33": {
+   "djvuPages": [
+    19
+   ]
+  },
+  "c01-p34": {
+   "djvuPages": [
+    19
+   ]
+  },
+  "c01-p35": {
+   "djvuPages": [
+    19
+   ]
+  },
+  "c01-p36": {
+   "djvuPages": [
+    19
+   ]
+  },
+  "c01-p37": {
+   "djvuPages": [
+    19
+   ]
+  },
+  "c01-p38": {
+   "djvuPages": [
+    19,
+    20
+   ]
+  },
+  "c01-p39": {
+   "djvuPages": [
+    20
+   ]
+  },
+  "c01-p40": {
+   "djvuPages": [
+    20
+   ]
+  },
+  "c01-p41": {
+   "djvuPages": [
+    20
+   ]
+  },
+  "c01-p42": {
+   "djvuPages": [
+    20
+   ]
+  },
+  "c01-p43": {
+   "djvuPages": [
+    20
+   ]
+  },
+  "c01-p44": {
+   "djvuPages": [
+    20,
+    21
+   ]
+  },
+  "c01-p45": {
+   "djvuPages": [
+    21
+   ]
+  }
+ },
+ "glossary": [
+  {
+   "original": "鹽鐡",
+   "reading": "yantie",
+   "english": "salt and iron (the state monopolies of salt and iron)",
+   "why": "The subject of the whole debate. The print writes 鐡 for 鐵. Given as 'the salt and iron monopolies' where the policy is meant."
+  },
+  {
+   "original": "酒𣙜",
+   "reading": "jiuque",
+   "english": "the liquor monopoly",
+   "why": "𣙜 is the print's form of 榷, a state monopoly; 'monopoly' is the nearest English for the state's sole right to make and sell."
+  },
+  {
+   "original": "均輸",
+   "reading": "junshu",
+   "english": "equalising transport",
+   "why": "The policy by which transport officers carried tribute goods; passage 36 explains the name. 'Equalising' keeps the word 均, 'equal, even', on which the Literati play in passage 42."
+  },
+  {
+   "original": "平凖",
+   "reading": "pingzhun",
+   "english": "price levelling",
+   "why": "The state storehouse buying cheap and selling dear (passage 37). 凖 is the print's form of 準. 'Levelling' keeps the play in passage 44, 'how this levelling is level'."
+  },
+  {
+   "original": "本",
+   "reading": "ben",
+   "english": "the root (farming)",
+   "why": "The primary occupation, agriculture. Kept as 'root' so the root and branch pair stays visible."
+  },
+  {
+   "original": "末",
+   "reading": "mo",
+   "english": "the branch (trade and crafts)",
+   "why": "The secondary occupations, commerce and manufacture, which the Literati want held back."
+  },
+  {
+   "original": "仁義",
+   "reading": "renyi",
+   "english": "humaneness and rightness",
+   "why": "The two chief Confucian virtues; no single English word covers 仁, so 'humaneness' is used throughout."
+  },
+  {
+   "original": "道德",
+   "reading": "daode",
+   "english": "the Way and virtue",
+   "why": "Not yet the later compound 'morality': here the Way (道) and the power of virtue (德) are two things."
+  },
+  {
+   "original": "德",
+   "reading": "de",
+   "english": "virtue",
+   "why": "The moral power of a ruler that draws people to him without force."
+  },
+  {
+   "original": "敎化",
+   "reading": "jiaohua",
+   "english": "moral transformation by teaching",
+   "why": "The changing of the people's ways by example and teaching; 'education' alone would miss the transformation."
+  },
+  {
+   "original": "便",
+   "reading": "bian",
+   "english": "expedient",
+   "why": "The verdict word of both sides (便 'expedient', 不便 'not expedient'). As a verb (便百姓, 便遠方之貢, 便貢輸, 以便上求) it is given as 'benefit' (passages 28 and 38), 'make easier' (passages 36 and 45) or 'meet' (passage 40); 'expedient' is kept for the verdict 便 / 不便."
+  },
+  {
+   "original": "利",
+   "reading": "li",
+   "english": "profit",
+   "why": "The most frequent key word of the chapter: used by the Literati in passages 2, 3, 5, 11, 18, 22, 33, 34, 43 and 45, and by the Lord Grand Secretary in passages 37 and 38. Given as 'profit' throughout, except in 廣利 (passage 5) and 利害 (passage 11), where it is given as 'benefit'."
+  },
+  {
+   "original": "文 / 質",
+   "reading": "wen / zhi",
+   "english": "refinement / plain substance",
+   "why": "The pair of refinement or outward form against plain substance (passage 4). The same English is used in chapter 4 (passages 9, 14 and 23) and for 文 in 文德 (passage 16)."
+  },
+  {
+   "original": "禮義",
+   "reading": "liyi",
+   "english": "ritual and rightness",
+   "why": "禮 li is the whole order of rites and proper conduct; 'ritual' is kept as the usual gloss."
+  },
+  {
+   "original": "王者",
+   "reading": "wangzhe",
+   "english": "the true king",
+   "why": "The ruler who rules by virtue, as against one who rules by force."
+  },
+  {
+   "original": "大夫",
+   "reading": "dafu",
+   "english": "the Lord Grand Secretary (as speaker); great officers (as a rank)",
+   "why": "As a speaker's label it is the government's spokesman; inside a speech (passages 11 and 34) it is the general rank of great officer."
+  },
+  {
+   "original": "御史",
+   "reading": "yushi",
+   "english": "the Imperial Secretary",
+   "why": "In passage 1 only; taken as short for 御史大夫, the office of the official who speaks as 大夫, 'the Lord Grand Secretary' (passage 1, note 2). The two English titles are taken to name one man."
+  },
+  {
+   "original": "丞相",
+   "reading": "chengxiang",
+   "english": "the Chancellor",
+   "why": "The head of the government, named in passage 1 only; he does not speak in this chapter."
+  },
+  {
+   "original": "文學",
+   "reading": "wenxue",
+   "english": "the Literati",
+   "why": "The scholars recommended to the court for their learning; they speak against the monopolies."
+  },
+  {
+   "original": "賢良",
+   "reading": "xianliang",
+   "english": "the Worthies",
+   "why": "The other group recommended to the court (passage 1); they do not speak in this chapter."
+  },
+  {
+   "original": "郡國",
+   "reading": "junguo",
+   "english": "commanderies and kingdoms",
+   "why": "The two kinds of territory of the Han realm; kept as a pair."
+  },
+  {
+   "original": "諸侯",
+   "reading": "zhuhou",
+   "english": "the lords of the states",
+   "why": "The holders of fiefs below the Son of Heaven (passages 11, 34 and 35). 'Feudal lords' is avoided as a European term; the same English is used in every chapter."
+  },
+  {
+   "original": "天下",
+   "reading": "tianxia",
+   "english": "the world",
+   "why": "Literally 'all under Heaven'. Given as 'the world' in every chapter (passage 12 here)."
+  },
+  {
+   "original": "士",
+   "reading": "shi",
+   "english": "the men of service",
+   "why": "In passage 34 the rank below the great officers; kept apart from 君子 junzi, 'the gentleman'. Elsewhere in this chapter 士 is a soldier (passages 6, 9, 14, 17) and 士民 'people of every kind' (passage 19)."
+  },
+  {
+   "original": "縣官",
+   "reading": "xianguan",
+   "english": "the government",
+   "why": "In Han usage the imperial government (https://en.wiktionary.org/wiki/縣官, read 25 November 2026), not a county official; a literal rendering would mislead."
+  },
+  {
+   "original": "中國",
+   "reading": "Zhongguo",
+   "english": "the Central States",
+   "why": "The settled Han lands as against the steppe; 'China' would import the modern state."
+  },
+  {
+   "original": "先帝",
+   "reading": "xiandi",
+   "english": "the late emperor",
+   "why": "The emperor before the reigning one; the text does not name him. For a debate of the Shiyuan era he is Emperor Wu (passage 7, note 1)."
+  },
+  {
+   "original": "鐡官",
+   "reading": "tieguan",
+   "english": "the iron offices",
+   "why": "The state offices that ran the iron monopoly."
+  },
+  {
+   "original": "委府",
+   "reading": "weifu",
+   "english": "storehouse",
+   "why": "The central store in the capital used for price levelling."
+  }
+ ],
+ "source": [
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21
+ ]
+}

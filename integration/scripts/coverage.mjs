@@ -50,6 +50,7 @@ import { readFileSync, writeFileSync, existsSync, readdirSync, statSync } from '
 import { dirname, join, resolve, relative, extname, sep } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { oldCountry } from '../../battlefield/history/old-countries.js';
+import { META_RIGHTS_AI } from '../../bibliotheca/lib/marks.js';
 
 export const TIERS = ['map', 'point', 'belligerent', 'tagged', 'linked', 'named', 'row'];
 // Tiers that show a country is part of a piece's content (not just mentioned, not just a table row).
@@ -831,7 +832,10 @@ export async function buildModel({ root, atlasDir, retroDir, today = new Date().
   for (const f of readdirSync(join(root, 'fe/learning')).filter(f => f.endsWith('.md')).sort()) named(`learning:${f.replace(/\.md$/, '')}`, 'learning', `Learning · ${f.replace(/\.md$/, '')}`, [T(`fe/learning/${f}`)]);
   const books = J('bibliotheca/data/index.json').books;
   const bookText = books.map(b => { try { const d = J(`bibliotheca/data/books/${b.slug}.json`); return (d.chapters || []).flatMap(c => [c.title, ...(c.paragraphs || []).map(p => p.text)]).filter(Boolean).join('\n'); } catch { return ''; } });
-  named('bibliotheca', 'neo-classic', 'Bibliotheca', bookText).notes.push(`${books.length} public-domain books; their place names are historical (Gibbon's "Egypt" counts as today's Egypt; "Prussia" or "Gaul" count as nothing), so this is the weakest evidence.`);
+  // the books Claude translated are not counted as public-domain books (their rights are on each book's page; second
+  // readers, step 4: truth 4)
+  const aiBooks = books.filter(b => b.translatorKind === 'ai').length;
+  named('bibliotheca', 'neo-classic', 'Bibliotheca', bookText).notes.push(`${books.length - aiBooks} public-domain books${aiBooks ? ` and ${META_RIGHTS_AI(aiBooks)}` : ''}; their place names are historical (Gibbon's "Egypt" counts as today's Egypt; "Prussia" or "Gaul" count as nothing), so this is the weakest evidence.`);
   log(`Text ${Date.now() - t0} ms`);
 
   // Tables

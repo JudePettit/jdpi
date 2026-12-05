@@ -32,6 +32,7 @@ import { listenFocus } from './lib/focus.js'; // prp:focus by ISO3 fits the map 
 import { yearsText, ownYears } from '../design/vm-click.js';
 import { yearText, readYear, ticksFor, playSteps, playStep, playSpan, nextStop, keepFiles, reachOf, gotoPlan } from './lib/time.js';
 import { fillWords, datesWords, datesEdtf } from './lib/layers.js';
+import { OMNI_AI } from '../bibliotheca/lib/marks.js'; // a book Claude translated says so where it is named (order step 4)
 
 const M = window.PRPMap, P = window.PRPPeriod;
 const $ = s => document.querySelector(s);
@@ -317,9 +318,9 @@ function fromLink(from) {
   const m = NEO.exec(from || '');
   if (!m) return from ? esc(from) : '';
   const at = new URL(`bibliotheca/neo/index.html#book=${m[1]}&ch=${m[2]}&p=${m[3]}${S.R.q ? `&t=${S.R.q}` : ''}`, SITE).href;
-  const title = S.shelf?.find(b => b.slug === m[1])?.title || m[1].replace(/-/g, ' ');
+  const row = S.shelf?.find(b => b.slug === m[1]), title = row?.title || m[1].replace(/-/g, ' ');
   const pn = /^c\d+-p0*(\d+)$/.exec(m[3]);
-  return `<a href="${esc(at)}" target="_top">Neo Book · <i>${esc(title)}</i> · chapter ${esc(m[2])} · ${pn ? `paragraph ${esc(pn[1])}` : esc(m[3])}</a>`;
+  return `<a href="${esc(at)}" target="_top">Neo Book · <i>${esc(title)}</i>${row?.translatorKind === 'ai' ? esc(OMNI_AI) : ''} · chapter ${esc(m[2])} · ${pn ? `paragraph ${esc(pn[1])}` : esc(m[3])}</a>`;
 }
 // Why the view opens on its year (2.1 rule 2), as far as the recipe tells: the reader's card says which rule chose it.
 function frameWhy(year, win) {

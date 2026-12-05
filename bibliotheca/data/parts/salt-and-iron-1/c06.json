@@ -1,0 +1,524 @@
+{
+ "slug": "salt-and-iron-1",
+ "chapter": 6,
+ "lang": "lzh-Hant",
+ "dir": "ltr",
+ "marks": "none",
+ "originals": {
+  "c06-p01": "大夫曰故扇水都尉彭祖寜歸言鹽鐡令品令品甚明",
+  "c06-p02": "卒徒衣食縣官作鑄鐡器給用甚衆無妨於民而吏或不良禁令不行故民煩苦之",
+  "c06-p03": "今意總一鹽錢非獨爲利入也將以建本抑末離朋黨禁淫侈絶并兼之路也",
+  "c06-p04": "古者名山大澤不以封爲下之專利也",
+  "c06-p05": "山海之利廣澤之畜天下之藏也皆宜屬少府陛下不私以屬大司農以佐助百姓",
+  "c06-p06": "浮食豪民好欲擅山海之貨以致富業役利細民故沮事議者衆",
+  "c06-p07": "鐡器兵刃天下之大用也非衆庻所宜事也",
+  "c06-p08": "往者豪强大家得管山海之利采鐡石鼔鑄煑鹽一家聚衆或至千餘人大抵盡收放流人民也",
+  "c06-p09": "遠去鄕里棄墳墓依𠋣大家聚深山窮澤之中成姦僞之業遂朋黨之權其輕爲非亦大矣",
+  "c06-p10": "今自廣進賢之途練擇守尉不待去鹽鐡而安民也",
+  "c06-p11": "文學曰扇水都尉所言當時之利權一切之術也不可以乆行而傳世此非明王所以君國子民之道也",
+  "c06-p12": "詩云哀哉爲猶匪先民是程匪大猶是經雜邇言是聽",
+  "c06-p13": "此詩人刺不通於王道而善爲權利者",
+  "c06-p14": "孝武皇帝攘九夷平百越師旅數起糧食不足故立田官置錢入榖射官救急贍不給",
+  "c06-p15": "今陛下繼大功之勤養勞勌之民此用麋鬻之時",
+  "c06-p16": "公卿冝思所以安集百姓致利除害輔明主以仁義修潤洪業之道",
+  "c06-p17": "明主卽位以來六年于兹公卿無請減除不急之官省罷機利之人",
+  "c06-p18": "人權縣太乆民良望於上",
+  "c06-p19": "陛下宣聖德昭明光令郡國賢良文學之士乗傳詣公車議五帝三王之道六藝之風𠕋陳安危利害之分指意粲然",
+  "c06-p20": "今公卿辯議未有所定此所謂守小節而遺大體抱小利而忘大利者也",
+  "c06-p21": "大夫曰宇宙之内鷰雀不知天地之高也坎井之鼃不知江海之大窮夫否婦不知國家之慮負荷之商不知猗頓之富",
+  "c06-p22": "先帝計外國之利料胡越之兵兵敵弱而易制用力少而功大",
+  "c06-p23": "故因𫝑變以主四夷地濱山海以屬長城北略河外開路匈奴之鄕功未卒善文王受命伐崇作邑于豐武王繼之載尸以行破商擒紂遂成王業",
+  "c06-p24": "曹沫棄三北之耻而復侵地管仲負當世之累而立霸功",
+  "c06-p25": "故志大者遺小用權者離俗",
+  "c06-p26": "有司思師望之計遂先帝之業志在絕胡貉擒單于故未遑扣扄之義而録拘儒之論",
+  "c06-p27": "文學曰鷰雀離巢宇而有鷹隼之憂坎井之鼃離其居而有蛇䑕之患况翺翔千仞而㳺四海乎其禍必大矣",
+  "c06-p28": "此李斯之所以折翼而趙高没淵也",
+  "c06-p29": "聞文武受命伐不義以安諸侯大夫未聞弊諸夏以役夷狄也",
+  "c06-p30": "昔秦常舉天下之力以事胡越竭天下之財以奉其用然衆不能畢而以百萬之師爲一夫之任此天下共聞也",
+  "c06-p31": "且數戰則民勞乆師則兵弊此百姓所疾苦而拘儒之所憂也"
+ },
+ "notes": {
+  "c06-p01": [
+   "扇水 Shanshui is a place name; the place is not identified here. 彭祖 Pengzu is the man's personal name; he is not otherwise identified.",
+   "寜歸 is read as 'came home on leave' (寜, a form of 寧, an official's leave). What kind of leave it was, to visit his family or to mourn a parent, the text does not say, and no page read for this chapter settles it. The print repeats 令品 ('the ordinances and regulations on salt and iron: the ordinances and regulations are very clear'); the English gives it once.",
+   "How far Pengzu's report runs is not marked in the print. The English takes passage 2 as still his report, given by the Grand Secretary, and passage 3 as the Grand Secretary's own words again. This is inference. Another typed text of juan 1 on Wikisource (https://zh.wikisource.org/w/index.php?title=鹽鐵論/卷01&oldid=11127048, marked not proofread, edition not named) punctuates it the same way: its inner quotation runs from 鹽、鐵令品 to 故民煩苦之.",
+   "令品 lingpin: the ordinances (令) and their detailed rules or schedules (品)."
+  ],
+  "c06-p02": [
+   "卒徒 zutu: men working for the state as conscripts (卒) or convicts (徒); the print does not say which, so the English names both.",
+   "縣官 xianguan, literally 'the county official', is the usual Han word for the government or the imperial treasury, not a county officer."
+  ],
+  "c06-p03": [
+   "The print reads 鹽錢, 'salt and money'. The subject of the chapter, and 鹽鐡 'salt and iron' in passages 1 and 10, point to 鐡 'iron'. The other typed text on Wikisource (鹽鐵論/卷01, oldid 11127048, not proofread) reads 鹽、鐵 'salt and iron' here. The English reads 'iron' and keeps the doubt mark, because the print has 錢.",
+   "The print begins 今 'now'. Whose 意 'intent' it is goes unsaid, and the English leaves it unassigned ('the purpose'). The other typed text reads 令意, 'the intent of the ordinances', for 今意; that would tie the purpose to the ordinances of passage 1.",
+   "本 ben, 'the root', is farming; 末 mo, 'the branch', is trade and the crafts.",
+   "并兼 bingjian: the swallowing up of other people's property, land and wealth, by the rich and powerful."
+  ],
+  "c06-p04": [],
+  "c06-p05": [
+   "少府 shaofu: the office that kept the emperor's own revenues.",
+   "大司農 da sinong: the minister in charge of the state's grain and money, the public treasury.",
+   "陛下 bixia, 'Your Majesty', is a form of address; here and in passages 15 and 19 it refers to the reigning emperor, who is not named in this chapter."
+  ],
+  "c06-p06": [
+   "浮食 fushi, literally 'floating eaters': people who eat without farming, such as traders and idlers.",
+   "The English divides 以致富業役利細民 as 致富業 'to build fortunes and enterprises' and 役利細民 'to use the humble people and profit from them'. The division is the translator's."
+  ],
+  "c06-p07": [],
+  "c06-p08": [
+   "鼔 is the print's form of 鼓, here 'to work the bellows'.",
+   "放流人民: people who had left, or been driven from, the places where they were registered; the English 'vagrants and people who had drifted from their homes' covers both senses."
+  ],
+  "c06-p09": [
+   "𠋣 is read as 倚, 'to lean on, attach oneself to'."
+  ],
+  "c06-p10": [
+   "The print names no subject, and the English names none. Nothing in the print marks a condition, so the sentence is read as a statement of what is now being done. It answers the complaint in passage 2 about bad officials: the remedy is better officials, not abolition.",
+   "The print has 今自. 自 is not rendered: it could mean 'of itself' (the court itself) or simply go with 今. The other typed text on Wikisource (鹽鐵論/卷01, oldid 11127048, not proofread) reads 今者 'now', with no 自.",
+   "守尉 shouwei: the governor (守) and the commandant (尉) of a commandery."
+  ],
+  "c06-p11": [
+   "權 quan: a weighing of circumstances, an expedient that departs from the standing rule. The Grand Secretary uses the word with approval in passage 25.",
+   "一切 yiqie in Han usage means 'for the time being, as a temporary measure', not 'all'.",
+   "君國子民: 'to be lord to the state and treat the people as children'; both nouns are used as verbs."
+  ],
+  "c06-p12": [
+   "The lines are from the ode Xiao min (小旻) in the Lesser Odes (小雅 Xiaoya) of the Book of Odes. Wikisource's text of the ode (https://zh.wikisource.org/w/index.php?title=詩經/小旻&oldid=8738362, headed 小雅‧節南山之什‧小旻, read 25 November 2026) has 哀哉為猶！匪先民是程，匪大猶是經。維邇言是聽.",
+   "Where this print has 雜 'mixed', the ode on that page has 維, a particle that here gives 'only', and the other typed text of the Yantie lun (鹽鐵論/卷01, oldid 11127048, not proofread) also reads 維. The English follows 維 but keeps the doubt mark, because the print it is made from has 雜. Read with 雜, the line would say 'they listen to a jumble of shallow talk'.",
+   "猶 is read as 猷, 'plan'."
+  ],
+  "c06-p13": [
+   "權利 quanli is here two words, 'expedients and profit'; it does not mean 'rights'."
+  ],
+  "c06-p14": [
+   "孝武皇帝 Emperor Xiaowu: Emperor Wu of the Han, the predecessor of the reigning emperor.",
+   "九夷 Nine Yi and 百越 Hundred Yue: conventional names for the non-Han peoples of the east and of the south.",
+   "田官 tianguan: officials in charge of state farmland.",
+   "置錢 is unclear. 'To set up money' may refer to new coinage or to a fund; the English marks its rendering doubtful.",
+   "射官 is read as 'to aim at office': office granted in return for grain (榖, the print's form of 穀) paid to the state."
+  ],
+  "c06-p15": [
+   "麋鬻 is read as 糜粥, thin gruel, the food of the sick and weak: a figure for gentle care after hardship.",
+   "勌 is read as 倦, 'weary'."
+  ],
+  "c06-p16": [
+   "公卿 gongqing: the dukes and ministers, the highest officers of the court. The Literati mean the Grand Secretary and his colleagues."
+  ],
+  "c06-p17": [
+   "六年 'six years' is as the print has it.",
+   "機利之人: men who devise schemes for profit. That the Literati mean the officials who run the monopolies is inference."
+  ],
+  "c06-p18": [
+   "人權縣太乆 is hard, and the whole reading is doubtful. 縣 is read as 懸 'to hang'. The English takes 權 as the weight of a steelyard: for the people, matters have been left hanging, as on an unsettled scale. A second reading takes 權 in the chapter's own sense of 'expedient' (passages 11, 13 and 25): the expedient measures have been left hanging over the people, that is, in force, too long. The print does not decide between them. 人權 here has nothing to do with the modern word for 'human rights'. 良 is read as 'truly, deeply'; 望 'look to, hope' is rendered once, in the second clause.",
+   "乆 is the print's form of 久, 'long'."
+  ],
+  "c06-p19": [
+   "公車 gongche: the office at the palace gate that received men summoned to court and petitions to the throne.",
+   "Five Emperors and Three Kings: the sage rulers of earliest antiquity and the founders of the Xia, Shang and Zhou dynasties.",
+   "六藝 liuyi, the Six Arts, here most likely the six classics.",
+   "𠕋 is read as a form of 冊, 'writing slips', and taken to mean the scholars' written answers. The subject 'they' is inferred: the Literati speak of their own side."
+  ],
+  "c06-p20": [],
+  "c06-p21": [
+   "宇宙 here keeps its old concrete sense, the eaves and roof beams of a house, not 'the universe'; passage 27 has 巢宇, 'nests under the eaves'.",
+   "坎井之鼃, the frog in a pit well, is an image also found in the Zhuangzi (from the translator's memory). The wording here is the speaker's own, so it is not marked as a quotation.",
+   "否 is read as pi, 'mean, lowly', to pair with 窮 'poor'; the reading is doubtful. 窮夫否婦 names two kinds of people, poor men and lowly women; it does not say they are married.",
+   "猗頓 Yi Dun: a man of the time before the Qin whose wealth was proverbial.",
+   "負 'to carry on the back' is shown as an image on the Wikisource transcription page (File:SKQS_3688.svg); the source file gives the character named in the image's alt text."
+  ],
+  "c06-p22": [
+   "先帝 'the late emperor' is taken as Emperor Wu, the 孝武皇帝 of passage 14; this is inference from the context.",
+   "胡 Hu: the peoples of the northern steppe; 越 Yue: the peoples of the south."
+  ],
+  "c06-p23": [
+   "𫝑 is read as 勢, 'power, circumstance'. The subject 'he' is taken as the late emperor of passage 22.",
+   "地濱山海以屬長城: the sense is inferred; it could also mean that he carried his lands along the mountains and seas as far as the Long Wall. 河 'the River' is the Yellow River.",
+   "功未卒善: the print's 善 is hard. Read with 功未卒, it gives 'his work was not well finished'. It may instead be a corrupt character that begins the next sentence. The other typed text on Wikisource (鹽鐵論/卷01, oldid 11127048, not proofread, edition not named) reads 功未卒。蓋文王受命…, with 蓋 'for, now it is so that' where this print has 善. The English follows that reading and marks ⟨?For⟩ doubtful; the original field keeps the print's 善.",
+   "Read with 蓋, the sentence offers Kings Wen and Wu as a precedent: the founders of Zhou also needed two reigns, the father's and the son's, to finish their work. The speaker does not spell out the comparison; this is inference. Compare the Mao preface to the ode Wen wang you sheng on the page cited below: 武王能廣文王之聲，卒其伐功也, 'King Wu was able to spread King Wen's fame and finish his work of conquest'.",
+   "King Wen and King Wu: the founders of the Zhou dynasty. Chong was a state King Wen attacked; Feng was the city he built. 伐崇作邑于豐 echoes the ode Wen wang you sheng (文王有聲) in the Greater Odes (大雅), which has 文王受命 and 既伐于崇，作邑于豐 (https://zh.wikisource.org/w/index.php?title=詩經/文王有聲&oldid=10649128, headed 大雅‧文王之什‧文王有聲, read 25 November 2026). Only 作邑于豐 matches word for word. It is not marked as a quotation because the speech does not present it as one.",
+   "尸 shi: the spirit tablet or stand-in for a dead ancestor. That it was his father King Wen's is inference.",
+   "紂 Zhou: the last king of Shang. The name is a different word from the dynasty Zhou (周)."
+  ],
+  "c06-p24": [
+   "曹沫 Cao Mo: a commander of the state of Lu, remembered for losing three battles to Qi and then forcing Qi to give back the land.",
+   "北 bei, 'to turn one's back', here means a defeat in battle.",
+   "管仲 Guan Zhong: chief minister of Duke Huan of Qi, who made Qi the leading state of the Spring and Autumn period. The English takes 'the disgrace of his day' as his earlier service to Duke Huan's rival; that is inference.",
+   "霸 ba, 'hegemon': the leading lord who kept order among the states in the Zhou king's name.",
+   "負 'bore' is shown as an image on the Wikisource transcription page (File:SKQS_3688.svg); the source file gives the character named in the image's alt text."
+  ],
+  "c06-p25": [],
+  "c06-p26": [
+   "有司 yousi: the officials responsible for a matter; the Grand Secretary means himself and his colleagues.",
+   "師望 is taken as Taigong Wang (太公望, Lü Shang), the adviser and commander of Kings Wen and Wu of Zhou. 師 is 'master, preceptor', as in his title 師尚父 (the ode line 維師尚父 is quoted on https://zh.wikipedia.org/wiki/姜太公, revision 95384530, read 25 November 2026; the same page says King Wen made him his 師). The text has only 師, so the English does not add 'Grand'.",
+   "貉 Mo: a people of the north-east, named with the Hu as northern enemies.",
+   "單于 chanyu: the title of the ruler of the Xiongnu. The English spells the title as it is read, Chanyu.",
+   "扣扄: 扄 is read as 扃, the bar of a gate. 'Knocking at the gate' may stand for scholars coming to court with advice, but the sense of the phrase is not clear.",
+   "拘儒 juru: scholars bound by narrow rules; a scornful term."
+  ],
+  "c06-p27": [
+   "仞 ren: a measure of height or depth, kept as the print has it and not converted. 千仞 'a thousand ren' is as the print has it.",
+   "䑕 is the print's form of 鼠 'rat'; 㳺 of 遊 'roam'.",
+   "The Literati turn the Grand Secretary's own images of passage 21 against him."
+  ],
+  "c06-p28": [
+   "李斯 Li Si: chancellor of Qin, later put to death. 趙高 Zhao Gao: a palace official (宦官 huanguan), traditionally said to be a eunuch, who dominated the Qin court in its last years and was killed. Chinese Wikipedia (https://zh.wikipedia.org/wiki/赵高, revision 92938217, read 25 November 2026) notes that a 宦官 of that time was not necessarily castrated (宦官不一定是阉人) and says he was killed by Han Tan (韩谈) at Ziying's order."
+  ],
+  "c06-p29": [
+   "大夫 is read here as the great officers of the Zhou states, paired with 諸侯. It could instead be the Literati addressing the Grand Secretary: '... the lords of the states. Lord Grand Secretary, we have not heard ...'. The unpunctuated print does not decide.",
+   "諸夏 zhuxia: the states of the Central Plain, as against 夷狄 yidi, the Yi and the Di, a name for the outer peoples. The 四夷 'four outer peoples' of passage 23 is a different word for the same idea.",
+   "役 is read as 'to make war on'; it could also mean 'to subjugate, put to service'."
+  ],
+  "c06-p30": [
+   "其用 'its use, its needs' is taken as the cost of Qin's undertaking against the Hu and the Yue, not the needs of the Hu and the Yue; the English names the wars to make this plain.",
+   "天下 is 'the world' throughout this passage, as in every chapter, including 天下共聞 'everyone in the world has heard'.",
+   "以百萬之師爲一夫之任 is unclear. It may mean that a vast army was left in the charge of one commander, or that an army of a million could be undone by a single man; the second would recall the commoner rising that began Qin's fall, but that is not certain. 百萬 'a million' is as the print has it."
+  ],
+  "c06-p31": [
+   "拘儒 'hidebound scholars' is the Grand Secretary's scornful word from passage 26; the Literati take it up for themselves."
+  ]
+ },
+ "extras": {
+  "c06-p01": {
+   "djvuPages": [
+    43
+   ]
+  },
+  "c06-p02": {
+   "djvuPages": [
+    43
+   ]
+  },
+  "c06-p03": {
+   "djvuPages": [
+    43
+   ]
+  },
+  "c06-p04": {
+   "djvuPages": [
+    43
+   ]
+  },
+  "c06-p05": {
+   "djvuPages": [
+    43,
+    44
+   ]
+  },
+  "c06-p06": {
+   "djvuPages": [
+    44
+   ]
+  },
+  "c06-p07": {
+   "djvuPages": [
+    44
+   ]
+  },
+  "c06-p08": {
+   "djvuPages": [
+    44
+   ]
+  },
+  "c06-p09": {
+   "djvuPages": [
+    44
+   ]
+  },
+  "c06-p10": {
+   "djvuPages": [
+    44
+   ]
+  },
+  "c06-p11": {
+   "djvuPages": [
+    44,
+    45
+   ]
+  },
+  "c06-p12": {
+   "djvuPages": [
+    45
+   ]
+  },
+  "c06-p13": {
+   "djvuPages": [
+    45
+   ]
+  },
+  "c06-p14": {
+   "djvuPages": [
+    45
+   ]
+  },
+  "c06-p15": {
+   "djvuPages": [
+    45
+   ]
+  },
+  "c06-p16": {
+   "djvuPages": [
+    45
+   ]
+  },
+  "c06-p17": {
+   "djvuPages": [
+    45
+   ]
+  },
+  "c06-p18": {
+   "djvuPages": [
+    45,
+    46
+   ]
+  },
+  "c06-p19": {
+   "djvuPages": [
+    46
+   ]
+  },
+  "c06-p20": {
+   "djvuPages": [
+    46
+   ]
+  },
+  "c06-p21": {
+   "glyphs": [
+    {
+     "shown": "負",
+     "imageAlt": "負",
+     "image": "https://commons.wikimedia.org/wiki/File:SKQS_3688.svg",
+     "note": "The page shows this character as an image; the text here uses the character its alt text names."
+    }
+   ],
+   "djvuPages": [
+    46
+   ]
+  },
+  "c06-p22": {
+   "djvuPages": [
+    46
+   ]
+  },
+  "c06-p23": {
+   "djvuPages": [
+    46,
+    47
+   ]
+  },
+  "c06-p24": {
+   "glyphs": [
+    {
+     "shown": "負",
+     "imageAlt": "負",
+     "image": "https://commons.wikimedia.org/wiki/File:SKQS_3688.svg",
+     "note": "The page shows this character as an image; the text here uses the character its alt text names."
+    }
+   ],
+   "djvuPages": [
+    47
+   ]
+  },
+  "c06-p25": {
+   "djvuPages": [
+    47
+   ]
+  },
+  "c06-p26": {
+   "djvuPages": [
+    47
+   ]
+  },
+  "c06-p27": {
+   "djvuPages": [
+    47
+   ]
+  },
+  "c06-p28": {
+   "djvuPages": [
+    47,
+    48
+   ]
+  },
+  "c06-p29": {
+   "djvuPages": [
+    48
+   ]
+  },
+  "c06-p30": {
+   "djvuPages": [
+    48
+   ]
+  },
+  "c06-p31": {
+   "djvuPages": [
+    48
+   ]
+  }
+ },
+ "glossary": [
+  {
+   "original": "大夫",
+   "reading": "dafu",
+   "english": "the Lord Grand Secretary (in passage 29, 'great officers')",
+   "why": "The government's spokesman is named only by this title. In passage 29 the same word appears in its older sense, the great officers of the Zhou states."
+  },
+  {
+   "original": "文學",
+   "reading": "wenxue",
+   "english": "the Literati",
+   "why": "The scholars' side; they are named by role, not by person."
+  },
+  {
+   "original": "賢良",
+   "reading": "xianliang",
+   "english": "the Worthies",
+   "why": "Named in passage 19 as summoned with the Literati; they do not speak in this chapter."
+  },
+  {
+   "original": "鹽鐡",
+   "reading": "yantie",
+   "english": "salt and iron (the state monopolies)",
+   "why": "The subject of the debate; 鐡 is the print's form of 鐵."
+  },
+  {
+   "original": "令品",
+   "reading": "lingpin",
+   "english": "ordinances and regulations",
+   "why": "The rules of the monopolies; 品 adds the sense of detailed schedules."
+  },
+  {
+   "original": "縣官",
+   "reading": "xianguan",
+   "english": "the government",
+   "why": "A Han word for the state or imperial treasury; 'county official' would mislead."
+  },
+  {
+   "original": "本 / 末",
+   "reading": "ben / mo",
+   "english": "the root (farming) / the branch (trade and crafts)",
+   "why": "The two poles of the whole debate; no single English word carries them."
+  },
+  {
+   "original": "并兼",
+   "reading": "bingjian",
+   "english": "the swallowing up (of other people's property)",
+   "why": "The taking over of others' land and wealth, usually by the rich and powerful; plain English is used rather than the old word 'engrossment'. The same English is used in chapter 5."
+  },
+  {
+   "original": "少府",
+   "reading": "shaofu",
+   "english": "the Privy Treasury",
+   "why": "The emperor's own purse, contrasted with the public treasury."
+  },
+  {
+   "original": "大司農",
+   "reading": "da sinong",
+   "english": "the Grand Minister of Agriculture",
+   "why": "Office in charge of the state's grain and money."
+  },
+  {
+   "original": "浮食",
+   "reading": "fushi",
+   "english": "living without productive work",
+   "why": "Literally 'floating eaters'; a moral term for those who do not farm."
+  },
+  {
+   "original": "權",
+   "reading": "quan",
+   "english": "expedient",
+   "why": "A weighing of circumstances against the standing rule; praised by the Grand Secretary (passage 25), condemned by the Literati (passages 11, 13). In passage 9 the same character means 'power' (朋黨之權, the power of factions); in passage 18 its sense is doubtful (see the note there)."
+  },
+  {
+   "original": "一切",
+   "reading": "yiqie",
+   "english": "makeshift, for the time being",
+   "why": "Han usage; the later sense 'all' would mislead."
+  },
+  {
+   "original": "王道",
+   "reading": "wangdao",
+   "english": "the kingly way",
+   "why": "Rule by virtue as against force and profit; the Literati's standard."
+  },
+  {
+   "original": "權利",
+   "reading": "quanli",
+   "english": "expedients and profit",
+   "why": "Two words here, 'expedients and profit', as passage 11 (利權) shows; the modern compound 'rights' must not be read in. In chapter 5 the same characters mean profit that gives power over others and are given there as 'commanding profit'."
+  },
+  {
+   "original": "公卿",
+   "reading": "gongqing",
+   "english": "the high ministers",
+   "why": "The dukes and ministers of the court, the Grand Secretary's side."
+  },
+  {
+   "original": "仁義",
+   "reading": "renyi",
+   "english": "humaneness and rightness",
+   "why": "The pair of Ruist virtues the Literati set against profit."
+  },
+  {
+   "original": "公車",
+   "reading": "gongche",
+   "english": "the Office of Public Carriages",
+   "why": "The gate office that received men summoned to court."
+  },
+  {
+   "original": "六藝",
+   "reading": "liuyi",
+   "english": "the Six Arts",
+   "why": "Here most likely the six classics."
+  },
+  {
+   "original": "受命",
+   "reading": "shouming",
+   "english": "to receive the mandate",
+   "why": "Heaven's charge to rule, given to the Zhou founders."
+  },
+  {
+   "original": "霸",
+   "reading": "ba",
+   "english": "hegemon",
+   "why": "The leading lord among the states; a lower ideal than the true king."
+  },
+  {
+   "original": "拘儒",
+   "reading": "juru",
+   "english": "hidebound scholars",
+   "why": "The Grand Secretary's scornful word, taken up by the Literati for themselves."
+  },
+  {
+   "original": "單于",
+   "reading": "chanyu",
+   "english": "the Chanyu",
+   "why": "Title of the Xiongnu ruler; kept as a title and spelled as it is read."
+  },
+  {
+   "original": "諸夏 / 夷狄",
+   "reading": "zhuxia / yidi",
+   "english": "the Xia states / the Yi and the Di (the outer peoples)",
+   "why": "The settled Central Plain states as against the peoples beyond them."
+  },
+  {
+   "original": "天下",
+   "reading": "tianxia",
+   "english": "the world",
+   "why": "Literally 'all under Heaven'; given as 'the world' in every chapter (passages 5, 7 and 30)."
+  },
+  {
+   "original": "仞",
+   "reading": "ren",
+   "english": "ren, a measure of height or depth",
+   "why": "Kept as a unit, not converted."
+  }
+ ],
+ "source": [
+  43,
+  44,
+  45,
+  46,
+  47,
+  48
+ ]
+}

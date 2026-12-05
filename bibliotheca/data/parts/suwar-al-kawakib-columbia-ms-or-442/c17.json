@@ -1,0 +1,198 @@
+{
+ "slug": "suwar-al-kawakib-columbia-ms-or-442",
+ "chapter": 17,
+ "lang": "fa",
+ "dir": "rtl",
+ "marks": "vm",
+ "pages": [
+  {
+   "n": 105,
+   "seg": 1,
+   "leafLabel": "f. 47r",
+   "leafMark": "[f. 47r]",
+   "canvas": 105,
+   "persian": "{کواکب قطعة الفرس}\nو آن چهار کوکبست در پس دلفین دو بیکدیگر نزدیک که میان ایشان مقدار بدستی باشد\nو بر دهن اند و دو بر سر اند میان ایشان مقدار گزی باشد و {اول} کوکب متقدم است\nاز دو کوکب جنوبی که بر سر اند از قدر چهارمست و {دوم} تالی اوست و از قدر ششم است\nو {سیم} کوکب متقدم است از دو کوکب شمالی بیکدیگر نزدیک که بر دهن اند\nو {چهارم} تالی سیم است و هر دو از اصغر قدر پنجم اند و بطلموس\n⟨?و⟩ هر چهار را از کواکب خفی نهاده و از دو کوکب\nدهن تا کوکب سر مقدار دو گز بعد باشد\nبچشم دیدار و صورت قطعة الفرس\nاست\n⟨closing mark: م⟩",
+   "table": null,
+   "notes": [
+    "JUDGE. Readers A and B lined up with the comparison script: A 240 tokens, B 242, 234 in common; agreement 97.1% of all words, 97.7% of the words both read. Six differences, each opened on the picture: three settled, three not settled (the title numerals, row 10, the last word of the total line), which stay marked and go to a third reading. All 70 table cells are empty in both readings and on the picture.",
+    "THIRD READING (4 December 2026; a third reader, blind to A, B, the judge and the controls, read only the disputed places from the pictures at two to five times enlargement). Of the three disputed places on this page one is settled (the last word of the total line, ⟨?ششم⟩, which keeps its mark) and two stay doubtful (the title numerals and the word in row 10). The controls were compared only after settling; the settled reading agrees with them.",
+    "LINE 1 OF THE EQUULEUS TEXT. A «کوکبست», B «کوکب است»: spacing only. The picture shows the joined form; kept as the scribe writes it (sheet §1, one way of writing, 4).",
+    "LINE 6 (first letter, settled in part). A began the line with «هر چهار»; B wrote ⟨?و⟩ هر. The picture shows a small د-like letter before «هر», the same shape that both readers read as «و» in «و هر دو» on line 5. A letter is there, so B is right that something stands before «هر»; it is kept as ⟨?و⟩ because it makes the sentence run \"And Ptolemy ⟨?and⟩ placed all four\". Not mended.",
+    "LINE 9 (settled: A right). A «است», B «اینست». The picture at twice enlargement shows an alif and the ordinary long «ست», the same shape as «است» at the end of row 10; there are no teeth for ی and ن. So the line is «است» and the page has no «این»: \"[this]\" in the English is not on the page and is added only because \"is\" cannot stand alone.",
+    "AGREED PLACES CHECKED ON THE PICTURE (both readers the same): row 1 (the gap and «ست»), row 4 («از مربع شبیه بمعین»), row 8 («شمالی»), row 9 («باقی اند از سه کوکب مذکور»), row 10 («و او تالی همان دو کوکب است»), the total line («ده کوکب است ازان جمله از قدر سیوم»), Equuleus line 1 («در پس دلفین»), line 2 («مقدار گزی باشد و اول کوکب متقدم است»), line 3 («و از قدر ششم است», ششم clear), line 5 («و هر دو از اصغر قدر پنجم اند و بطلموس»), line 6 («از کواکب خفی نهاده و از دو کوکب»), line 7 («دهن تا کوکب سر مقدار دو گز بعد باشد»), line 8 («بچشم دیدار و صورت قطعة الفرس»). All confirmed. The number column and the last column of every row are empty.",
+    "EQUULEUS TEXT. Nine lines narrowing to a point, then a lone black «م» below, not a catchword (both readers); counted, not translated. Red: the heading «کواکب قطعة الفرس» and the ordinals «اول», «دوم», «و سیم», «و چهارم». Dots supplied by sense (sheet §1): «در پس» (written «درلس»), «بیکدیگر» (written «سکدیگر»), «گزی», «گز», «چهارم», «پنجم», «ششم», «بچشم», «خفی» (written «حفی»), «تا» (written like «ما»). Scribe's forms kept: «سیم», «سیوم», «بطلموس», «چهارمست», «اوست», «کوکبست».",
+    "MAGNITUDES IN THE TEXT, tested after reading. First star fourth, second sixth, third and fourth \"of the lesser fifth magnitude\". Control: Ulugh Beg 4, 6, 5, 5 (VizieR J/A+A/544/A31/ulughbeg, U 309-312): they agree. Ptolemy's four Equuleus stars all carry 7 in the VizieR coding (VizieR J/A+A/544/A31/ptolema, P 311-314), which fits the page's remark that Ptolemy placed all four among the dim stars. The order, head (1, 2) then mouth (3, 4), and the head stars southern, the mouth stars northern, agree with Peters and Knobel 1915, Equuleus 1-4 (lines 14806-14812) and with Ptolemy's latitudes (head +20:30, +20:40; mouth +25:30, +25:00).",
+    "DELPHINUS COUNT AND ORDER. Ten rows, as the total says; Ptolemy 10 and al-Ṣūfī (Hafez) 10 (the list of the 48 figures in al-Sufi's order used for checking). Rows 1-7, 9 and 10 follow Peters and Knobel 1915, Delphinus 1-10 (lines 14782-14802); row 8 differs (northernmost against \"Australis\"), reported in that row.",
+    "WORDS NOT IN THE SHEET (used throughout this batch): بدست / بدستی \"span\"; گز \"cubit\"; معین \"rhombus\"; شبیه \"resembling\"; خفی \"dim\"; در پس \"behind\"; نهاده \"placed\"; مذکور \"mentioned\"; بعد \"distance\"; بچشم دیدار \"to the sight of the eye\".",
+    "NAMES. Dulfīn «دلفین», written without the article; vowels of the standard Arabic dulfīn (B notes that van Gent prints al-Dālfīn in the list of the 48 figures in al-Sufi's order used for checking; vowels of the copy's form not certain). Qiṭʿat al-Faras «قطعة الفرس», \"the Part of the Horse\" (sheet §3, figure 18).",
+    "EDITOR (northern section, 4 December 2026): The earlier part of this image (Persian lines 1 to 13: the end of the previous chapter, with its table and the judge's notes on the table and the page layout) is edited with the previous chapter."
+   ],
+   "overlapNote": "1 Persian line(s) already given under 17-delphinus were removed here, with their English.",
+   "part": "b"
+  },
+  {
+   "n": 106,
+   "seg": 0,
+   "leafLabel": "f. 47v",
+   "leafMark": "[f. 47v]",
+   "canvas": 106,
+   "persian": "[f. 47v]\nصورت قطعة الفرس چنانکه بر کره بینند (سرخ، راست)\nصورت قطعة الفرس چنانکه بر آسمان بینند (سرخ، چپ)\n{جدول کواکب قطعة الفرس بزیادت ⟨?یب⟩ ⟨?مب⟩ بر آنچه در مجسطی است}\n[row heads] ⟨blank⟩ | {نامهای کواکب} | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 1] ⟨blank⟩ | کوکب متقدم ازان دو کوکب که بر سر اند | ⟨blank⟩ ⟨blank⟩ ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 2] ⟨blank⟩ | کوکب تالی از همان دو کوکب | ⟨blank⟩ ⟨blank⟩ ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 3] ⟨blank⟩ | کوکب متقدم ازان دو کوکب که بر دهن اند | ⟨blank⟩ ⟨blank⟩ ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 4] ⟨blank⟩ | کوکب تالی از همان دو کوکب | ⟨blank⟩ ⟨blank⟩ ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\nجمله چهار کوکبست از جمله از قدر چهارم {ا} و از پنجم {⟨?ب⟩} و از ششم {ا}\n⟨catchword: کواکب فرس ⟨?اعظم⟩⟩",
+   "table": {
+    "title_persian": "جدول کواکب قطعة الفرس بزیادت ⟨?یب⟩ ⟨?مب⟩ بر آنچه در مجسطی است",
+    "title": "Table of the stars of the Part of the Horse, with an addition of ⟨?12⟩ ⟨?42⟩ over what is in the Almagest",
+    "columns": "Seven columns, right to left, as on 105: a narrow number column (empty), the names column (head «نامهای کواکب» in red), five narrow columns on the left with empty heads. Every number cell is empty.",
+    "total_persian": "جمله چهار کوکبست از جمله از قدر چهارم {ا} و از پنجم {⟨?ب⟩} و از ششم {ا}",
+    "total": "In all, four stars, of which of the fourth magnitude ا → 1, and of the fifth ⟨?ب⟩ → ⟨?2⟩, and of the sixth ا → 1.",
+    "rows": [
+     {
+      "n": "1",
+      "persian": "کوکب متقدم ازان دو کوکب که بر سر اند",
+      "english": "the preceding star of the two stars that are on the head",
+      "cells": [
+       "[\"⟨blank⟩\",\"⟨blank⟩\",\"⟨blank⟩\"]",
+       "[\"⟨blank⟩\",\"⟨blank⟩\"]",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩, direction ⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "Checked by the judge on the picture: as both read. All number cells empty. Control: \"Praecedens duarum quae sunt in capite\" (Peters and Knobel 1915, Equuleus 1, line 14806): fits.",
+      "extra": {
+       "number_cell": "⟨blank⟩",
+       "lon": [
+        "⟨blank⟩",
+        "⟨blank⟩",
+        "⟨blank⟩"
+       ],
+       "lat": [
+        "⟨blank⟩",
+        "⟨blank⟩"
+       ]
+      }
+     },
+     {
+      "n": "2",
+      "persian": "کوکب تالی از همان دو کوکب",
+      "english": "the following star of the same two stars",
+      "cells": [
+       "[\"⟨blank⟩\",\"⟨blank⟩\",\"⟨blank⟩\"]",
+       "[\"⟨blank⟩\",\"⟨blank⟩\"]",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩, direction ⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "«از همان» written joined («ازهمان»). All number cells empty. Control: \"Quae ipsam sequitur\" (Equuleus 2, line 14808): fits.",
+      "extra": {
+       "number_cell": "⟨blank⟩",
+       "lon": [
+        "⟨blank⟩",
+        "⟨blank⟩",
+        "⟨blank⟩"
+       ],
+       "lat": [
+        "⟨blank⟩",
+        "⟨blank⟩"
+       ]
+      }
+     },
+     {
+      "n": "3",
+      "persian": "کوکب متقدم ازان دو کوکب که بر دهن اند",
+      "english": "the preceding star of the two stars that are on the mouth",
+      "cells": [
+       "[\"⟨blank⟩\",\"⟨blank⟩\",\"⟨blank⟩\"]",
+       "[\"⟨blank⟩\",\"⟨blank⟩\"]",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩, direction ⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "Checked by the judge on the picture: as both read. All number cells empty. Control: \"Praecedens duarum quae in ore sunt\" (Equuleus 3, line 14810): fits.",
+      "extra": {
+       "number_cell": "⟨blank⟩",
+       "lon": [
+        "⟨blank⟩",
+        "⟨blank⟩",
+        "⟨blank⟩"
+       ],
+       "lat": [
+        "⟨blank⟩",
+        "⟨blank⟩"
+       ]
+      }
+     },
+     {
+      "n": "4",
+      "persian": "کوکب تالی از همان دو کوکب",
+      "english": "the following star of the same two stars",
+      "cells": [
+       "[\"⟨blank⟩\",\"⟨blank⟩\",\"⟨blank⟩\"]",
+       "[\"⟨blank⟩\",\"⟨blank⟩\"]",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩, direction ⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "All number cells empty. Control: \"Quae ipsam sequitur\" (Equuleus 4, line 14812): fits.",
+      "extra": {
+       "number_cell": "⟨blank⟩",
+       "lon": [
+        "⟨blank⟩",
+        "⟨blank⟩",
+        "⟨blank⟩"
+       ],
+       "lat": [
+        "⟨blank⟩",
+        "⟨blank⟩"
+       ]
+      }
+     }
+    ]
+   },
+   "picture": {
+    "description": "One picture under both red captions: two blue-grey horse heads with their necks, back to back, rising from a single rounded blue-grey body; the left head faces left and the right head faces right, mirror images of each other, both with open mouths, ears up and dark grey manes, and red star dots on the heads and necks. Inked and painted, finished. The caption \"as seen on the globe\" stands over the right head and \"as seen in the sky\" over the left. No black label on the drawing. Below the body an empty red-ruled frame runs down to the table title."
+   },
+   "margins": [
+    "No written margin note. A small red curved stroke at the right edge near the top and short ink strokes in the right margin; ink specks in the lower margin. Not writing; not transcribed."
+   ],
+   "catchword": "کواکب فرس ⟨?اعظم⟩",
+   "notes": [
+    "JUDGE. Readers A and B lined up with the comparison script: A 78 tokens, B 78, 71 in common; agreement 91.0% of all words, 92.2% of the words both read. Four differences, opened on the picture: one settled («از جمله»), one spelling only, three not settled (the title numerals, the count after «پنجم», the catchword's last word), which stay marked. All 28 table cells empty in both readings and on the picture.",
+    "THIRD READING (4 December 2026; blind, pictures only). Of the three disputed places on this page one is settled (the count after «پنجم», ⟨?ب⟩ → ⟨?2⟩, which keeps its mark) and two stay doubtful (the title numerals and the catchword's last word). The controls were compared only after settling; the settled count agrees with Ulugh Beg and with the page's own text on 105. In passing the third reader wrote the total line with «ازان جمله», as B did; that place was not sent to the third reading, and the judge's check on the picture at twice enlargement («ازحمله», no «ان») stands, but the difference is reported here for the editor.",
+    "LEAF. No pencil number (a verso): the verso of leaf 47, so [f. 47v] (both readers).",
+    "CAPTIONS. Both red, on one line above the picture: right «صورت قطعة الفرس چنانکه بر کره بینند», left «صورت قطعة الفرس چنانکه بر آسمان بینند»; «چنانکه» without the dots of چ. As both read.",
+    "TITLE (third reading: not settled). As on 105: two red groups after «بزیادت». A: a short stroke and a longer flat stroke, not read (⟨…⟩). B: ⟨?یب⟩ ⟨?مب⟩. The judge at three times enlargement could not see a closed loop or two clear teeth. The third reader read ⟨?ب⟩ ⟨?یب or مب⟩ and could not tell: the first group one short flat stroke, slightly thicker and slightly raised at its right end, with no tooth, loop or dot (2 if it is a letter); the second a longer flat stroke whose right end curves up into an open hook about one and a half tooth-heights high, with no closed loop and no dot, so 12 (یب) or 42 (مب); either group may be no more than a red filler stroke. The three readings differ and the third cannot tell, so the place is not settled: B's ⟨?یب⟩ ⟨?مب⟩ is kept as the judge left it, both marked, with ⟨?12⟩ ⟨?42⟩ in the English. No control gives this figure.",
+    "TOTAL LINE, «از جمله» (settled: A right). A «از جمله», B «ازانجمله». The picture at twice enlargement shows «ازحمله»: «از» then «جمله» with no «ان» between. «کوکبست» (A) against «کوکب است» (B) is spacing only; the joined form is on the page and kept.",
+    "TOTAL LINE, the count of the fifth magnitude (settled by the third reading as ⟨?ب⟩ → ⟨?2⟩, still doubtful). After «چهارم» a thin red upright, ا (1), and after «ششم», in the next ruled cell, a red upright, ا (1): both readers agree and the picture confirms. After «پنجم» a short red horizontal stroke: A wrote it as a stroke whose value is not read (perhaps 'none' or a placeholder); B read it ⟨?ب⟩ (2), the scribe's flat ب, with doubt; the judge saw a short, even red dash with no tooth or dot. The third reader read ⟨?ب⟩ as probable: one short horizontal red stroke on the mid-line, flat, with no upturn at either end, no tooth, loop or dot, plainly different from the two red uprights (ا) on the same line, and matching the sheet's description of this scribe's ب as a short flat stroke, usually undotted. B and the third reader agree and the third reader is probable, so the cell is settled as ⟨?ب⟩, value ⟨?2⟩; it keeps its mark because B was unsure and a plain dash (no count written) cannot be ruled out. The line's own sum (1 + 2 + 1 = 4, as «جمله چهار کوکب») was not used to decide. Control, compared only after settling: the text on 105 gives one star of the fourth magnitude, one of the sixth and two of the lesser fifth, and Ulugh Beg gives 4, 6, 5, 5 (VizieR J/A+A/544/A31/ulughbeg, U 309-312), one of the fourth, two of the fifth and one of the sixth: the settled count agrees. Ptolemy's four stars all carry 7 (dim) in the VizieR coding (VizieR J/A+A/544/A31/ptolema, P 311-314), which gives no magnitude classes to compare; the page on 105 itself says that Ptolemy placed all four among the dim stars.",
+    "CATCHWORD (third reading: not settled). At the foot, bottom left, written upright along the gutter: «کواکب فرس» clear; after it an alif and further strokes run into the gutter. A wrote ⟨…⟩ (an alif seen), B ⟨?اعظم⟩; the judge saw the alif and one or two more strokes, not enough to read the word. The third reader, with crops at three to five times and turned 31 and 60 degrees, saw an upright with a small foot (ا), a small open curl like the head of ع, a tall upright with perhaps a loop at its foot (ط or ظ), then a dark round head, possibly م, with a curved tail in a paler ink; part of the word may be lost in the binding. These shapes allow «اعظم» but are not clear enough to read it, and the third reader could not tell. So the place stays doubtful: ⟨?اعظم⟩ is kept, marked. Compared only now: the Pegasus heading on 107 (Vitruvian Manager's survey of the manuscript's structure: «کواکب فرس اعظم») would fit; it was not used to decide. Not translated.",
+    "AGREED PLACES CHECKED ON THE PICTURE: the two captions, rows 1 to 4 (all as read, «ازهمان» joined in rows 2 and 4), the words of the total line, and the empty number column and last column of every row. All confirmed.",
+    "NAMES. Qiṭʿat al-Faras as on 105."
+   ]
+  }
+ ]
+}

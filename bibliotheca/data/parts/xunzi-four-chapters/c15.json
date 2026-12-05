@@ -1,0 +1,757 @@
+{
+ "slug": "xunzi-four-chapters",
+ "chapter": 15,
+ "lang": "lzh-Hant",
+ "dir": "ltr",
+ "marks": "none",
+ "originals": {
+  "c15-p01": "臨武君與孫卿子議兵於趙孝成王前王曰請問兵要",
+  "c15-p02": "臨武君對曰上得天時下得地利觀敵之變動後之發先之至此用兵之要術也",
+  "c15-p03": "孫卿子曰不然臣所聞古之道凡用兵攻戰之本在乎壹民弓矢不調則羿不能以中微六馬不和則造父不能以致逺士民不親附則湯武不能以必勝也",
+  "c15-p04": "故善附民者是乃善用兵者也故兵要在乎善附民而已",
+  "c15-p05": "臨武君曰不然兵之所貴者埶利也所行者變詐也善用兵者感忽悠闇莫知其所從出孫吳用之無敵於天下豈必待附民哉",
+  "c15-p06": "孫卿子曰不然臣之所道仁人之兵王者之志也君之所貴權謀埶利也所行攻奪變詐者諸侯之事也仁人之兵不可詐也彼可詐者怠慢者也路亶者也君臣上下之閒滑然有離德者也",
+  "c15-p07": "故以桀詐桀猶巧拙有幸焉以桀詐堯譬之若以卵投石以指撓沸若赴水火入焉焦没耳故仁人上下百將一心三軍同力臣之於君也下之於上也若子之事父弟之事兄若手臂之扞頭目而覆胷腹也詐而襲之與先驚而後擊之一也且仁人之用十里之國則將有百里之聽用百里之國則將有千里之聽用千里之國則將有四海之聽必將聦明警戒和傳而一",
+  "c15-p08": "故仁人之兵聚則成卒散則成列延則若莫邪之長刃嬰之者斷兊則若莫邪之利鋒當之者潰圜居而方正則若盤石然觸之者角摧案角鹿埵隴種東籠而退耳且夫暴國之君將誰與至哉彼其所與至者必其民也而其民之親我歡若父母其好我芬若椒蘭彼反顧其上則若灼黥若仇讎人之情雖桀跖豈又肯爲其所惡賊其所好者哉是猶使人之子孫自賊其父母也彼必將來告之夫又何可詐也",
+  "c15-p09": "故仁人用國日明諸侯先順者安後順者危慮敵之者削反之者亡詩曰武王載發有虔秉龯如火烈烈則莫我敢遏此之謂也",
+  "c15-p10": "孝成王臨武君曰善請問王者之兵設何道何行而可",
+  "c15-p11": "孫卿子曰凡在大王將率末事也臣請遂道王者諸侯強弱存亡之效安危之埶君賢者其國治君不能者其國亂隆禮貴義者其國治𥳑禮賤義者其國亂治者強亂者弱是強弱之本也上足卬則下可用也上不足卬則下不可用也下可用則強下不可用則弱是強弱之常也",
+  "c15-p12": "隆禮效功上也重禄貴節次也上功賤節下也是強弱之凡也好士者強不好士者弱愛民者強不愛民者弱政令信者強政令不信者弱民齊者強不齊者弱賞重者強賞輕者弱刑威者強刑侮者弱械用兵革攻完便利者強械用兵革窳楛不便利者弱重用兵者強輕用兵者弱權出一者強權出二者弱是強弱之常也",
+  "c15-p13": "齊人隆技擊其技也得一首者賜贖錙金無本賞矣是事小敵毳則偷可用也事大敵堅則渙然離耳若飛鳥然傾側反覆無日是亡國之兵也兵莫弱是矣是其出賃市傭而戰之幾矣",
+  "c15-p14": "魏氏之武卒以度取之衣三屬之甲操十二石之弩負服矢五十个置戈其上冠䩜帶劔贏三日之糧日中而趨百里中試則復其户利其田宅是數年而衰而未可奪也改造則不易周也是故地雖大其稅必寡是危國之兵也",
+  "c15-p15": "秦人其生民也陿阸其使民也酷烈劫之以埶隱之以阸忸之以慶賞鰌之以刑罰使天下之民所以要利於上者非𨷖無由也阸而用之得而後功之功賞相長也五甲首而隷五家是最爲衆強長久多地以正故四世有勝非幸也數也",
+  "c15-p16": "故齊之技擊不可以遇魏氏之武卒魏氏之武卒不可以遇秦之銳士秦之銳士不可以當桓文之節制桓文之節制不可以敵湯武之仁義有遇之者若以焦熬投石焉兼是數國者皆干賞蹈利之兵也傭徒鬻賣之道也未有貴上安制綦節之理也諸侯有能微妙之以節則作而兼殆之耳故招近募選隆埶詐尚功利是漸之也禮義敎化是齊之也",
+  "c15-p17": "故以詐遇詐猶有巧拙焉以詐遇齊辟之猶以錐刀墮大山也非天下之愚人莫敢試故王者之兵不試湯武之誅桀紂也拱揖指麾而強暴之國莫不趨使誅桀紂若誅獨夫故泰誓曰獨夫紂",
+  "c15-p18": "此之謂也故兵大齊則制天下小齊則治鄰敵若夫招近募選隆埶詐尚功利之兵則勝不勝無常代翕代張代存代亡相爲雌雄耳矣夫是之謂盜兵君子不由也",
+  "c15-p19": "故齊之田單楚之莊蹻秦之衞鞅燕之繆蟣是皆世俗之所謂善用兵者也是其巧拙強弱則未有以相君也若其道一也未及和齊也掎契司詐權謀傾覆未免盜兵也齊桓𣈆文楚莊呉闔閭越句踐是皆和齊之兵也可謂入其域矣然而未有本統也故可以霸而不可以王是強弱之效也",
+  "c15-p20": "孝成王臨武君曰善請問爲將",
+  "c15-p21": "孫卿子曰知莫大乎棄疑行莫大乎無過事莫大乎無悔事至無悔而止矣成不可必也故制號政令欲嚴以威慶賞刑罰欲必以信處舍收臧欲周以固徙舉進退欲安以重欲疾以速窺敵觀變欲潛以深欲伍以參遇敵決戰必道吾所明無道吾所疑夫是之謂六術無欲將而惡廢無急勝而忘敗無威内而輕外無見其利而不顧其害凡慮事欲孰而用財欲泰夫是之謂五權所以不受命於主有三可殺而不可使處不完可殺而不可使擊不勝可殺而不可使欺百姓夫是之謂三至",
+  "c15-p22": "凡受命於主而行三軍三軍旣定百官得序羣物皆正則主不能喜敵不能怒夫是之謂至臣慮必先事而申之以敬愼終如始終始如一失是之謂大吉凡百事之成也必在敬之其敗也必在慢之",
+  "c15-p23": "故敬勝怠則吉怠勝敬則滅計勝欲則從欲勝計則凶戰如守行如戰有功如幸敬謀無壙敬事無壙敬終無壙敬衆無壙敬敵無壙夫是之謂五無壙愼行此六術五權三至而處之以恭敬無壙夫是之謂天下之將則通於神明矣",
+  "c15-p24": "臨武君曰善請問王者之軍制",
+  "c15-p25": "孫卿子曰將死鼓御死轡百吏死職士大夫死行列聞鼓聲而進聞金聲而退順命爲上有功次之令不進而進猶令不退而退也其罪惟均不殺老弱不獵禾稼服者不禽格者不舎犇命者不獲凡誅非誅其百姓也誅其亂百姓者也百姓有扞其賊則是亦賊也",
+  "c15-p26": "以故順刃者生蘇刃者死犇命者貢微子開封於宋曹觸龍斷於軍殷之服民所以養生之者也無異周人故近者歌謳而樂之逺者竭蹷而趨之無幽閒辟陋之國莫不趨使而安樂之四海之内若一家通達之屬莫不從服夫是之謂人師詩曰自西自東自南自北無思不服",
+  "c15-p27": "此之謂也王者有誅而無戰城守不攻兵格不擊上下相喜則慶之不屠城不濳軍不留衆師不越時故亂者樂其政不安其上欲其至也",
+  "c15-p28": "臨武君曰善",
+  "c15-p29": "陳囂問孫卿子曰先生議兵常以仁義爲本仁者愛人義者循理然則又何以兵爲凡所爲有兵者爲爭奪也",
+  "c15-p30": "孫卿子曰非女所知也彼仁者愛人愛人故惡人之害之也義者循理循理故惡人之亂之也彼兵者所以禁暴除害也非爭奪也故仁人之兵所存者神所過者化若時雨之降莫不說喜",
+  "c15-p31": "是以堯伐驩兠舜伐有苗禹伐共工湯伐有夏文王伐崇武王伐紂此四帝兩王皆以仁義之兵行於天下也故近者親其善逺方慕其德兵不血刃逺邇來服德盛於此施及四極詩曰淑人君子其儀不忒此之謂也",
+  "c15-p32": "李斯問孫卿子曰秦四世有勝兵強海内威行諸侯非以仁義爲之也以便從事而已",
+  "c15-p33": "孫卿子曰非女所知也女所謂便者不便之便也吾所謂仁義者大便之便也彼仁義者所以脩政者也政脩則民親其上樂其君而輕爲之死故曰凡在於軍將率末事也",
+  "c15-p34": "秦四世有勝諰諰然常恐天下之一合而軋已也此所謂末世之兵未有本統也故湯之放桀也非其逐之鳴條之時也武王之誅紂也非以甲子之朝而後勝之也皆前行素脩也此所謂仁義之兵也今女不求之於本而索之於末此世之所以亂也",
+  "c15-p35": "禮者治辨之極也強國之本也威行之道也功名之揔也王公由之所以得夫下也不由所以隕社稷也故堅甲利兵不足以爲勝髙城深池不足以爲固嚴令繁刑不足以爲威由其道則行不由其道則廢",
+  "c15-p36": "楚人鮫革犀兕以爲甲鞈如金石宛鉅鐵釶慘如蠭蠆輕利僄遬卒如飄風然而兵殆於垂沙唐篾死莊蹻起楚分而爲三四是豈無堅甲利兵也哉其所以統之者非其道故也汝潁以爲險江漢以爲池限之以鄧林縁之以方城然而秦師至而鄢郢舉若振槁然是豈無固塞隘阻也哉",
+  "c15-p37": "其所以統之者非其道故也紂刳比干囚箕子爲炮烙刑殺戮無時臣下懔然莫必其命然而周師至而令不行乎下不能用其民是豈令不嚴刑不繁也哉其所以統之者非其道故也",
+  "c15-p38": "古之兵戈矛弓矢而已矣然而敵國不待試而詘城郭不辦溝池不拑固塞不樹機變不張然而國晏然不畏外而明内者無它故焉明道而分鈞之時使而誠愛之下之和上也如影嚮有不由令者然后誅之以刑故刑一人而天下服罪人不郵其上知罪之在己也是故刑罰省而威流無它故焉由其道故也",
+  "c15-p39": "古者帝堯之治天下也蓋殺一人刑二人而天下治傳曰威厲而不試刑錯而不用此之謂也",
+  "c15-p40": "凡人之動也爲賞慶爲之則見害傷焉止矣故賞慶刑罰埶詐不足以盡人之力致人之死爲人主上者也其所以接下之百姓者無禮義忠信焉慮率用賞慶刑罰埶詐除阸其下獲其功用而已矣大宼則至使之持危城則必畔遇敵處戰則必北勞苦煩辱則必犇霍焉離耳下反制其上",
+  "c15-p41": "故賞慶刑罰埶詐之爲道者傭徒粥賣之道也不足以合大衆美國家故古之人羞而不道也故厚德音以先之明禮義以道之致忠信以愛之尚賢使能以次之爵服慶賞以申之時其事輕其任以調齊之長養之如保赤子政令以定風俗以一有離俗不順其上則百姓莫不敦惡莫不毒孼若祓不祥然後刑於是起矣是大刑之所加也辱孰大焉",
+  "c15-p42": "將以爲利耶則大刑加焉身苟不狂惑戇陋誰睹是而不改也哉然後百姓曉然皆知脩上之法像上之志而安樂之於是有能化善脩身正行積禮義尊道德百姓莫不貴敬莫不親譽然後賞於是起矣",
+  "c15-p43": "是髙爵豐禄之所加也榮孰大焉將以爲害邪則髙爵豐禄以持養之生民之屬孰不願也雕雕焉縣貴爵重賞於其前縣明刑大辱於其後雖欲無化能乎哉",
+  "c15-p44": "故民歸之如流水所存者神所爲者化而順暴悍勇力之屬爲之化而愿旁辟曲私之屬爲之化而公矜糺收繚之屬爲之化而調夫是之謂大化至一詩曰王猶允塞徐方旣來此之謂也",
+  "c15-p45": "凡兼人者有三術有以德兼人者有以力兼人者有以富兼人者彼貴我名聲美我德行欲爲我民故辟門除涂以迎吾入因其民襲其處而百姓皆安立法施令莫不順比",
+  "c15-p46": "是故得地而權彌重兼人而兵俞強是以德兼人者也非貴我名聲也非美我德行也彼畏我威劫我埶故民雖有離心不敢有畔慮若是則戎甲俞衆奉養必費是故得地而權彌輕兼人而兵俞弱是以力兼人者也非貴我名聲也非美我德行也用貧求富用飢求飽虚腹張口來歸我食",
+  "c15-p47": "若是則必發夫掌窌之粟以食之委之財貨以富之立良有司以接之已朞三年然後民可信也是故得地而權彌輕兼人而國俞貧是以富兼人者也故曰以德兼人者王以力兼人者弱以富兼人者貧古今一也",
+  "c15-p48": "兼并易能也唯堅凝之難焉齊能并宋而不能凝也故魏奪之燕能并齊而不能凝也故田單奪之韓之上地方數百里完全富足而趨趙趙不能凝也故秦奪之",
+  "c15-p49": "故能并之而不能凝則必奪不能并之又不能凝其有則必亡能凝之則必能并之矣得之則凝兼兵無強",
+  "c15-p50": "古者湯以薄武王以滈皆百里之地也天下爲一諸侯爲臣無它故焉能凝之也故凝士以禮凝民以政禮脩而士服政平而民安士服民安夫是之謂大凝以守則固以征則強令行禁止王者之事畢矣"
+ },
+ "notes": {
+  "c15-p01": [
+   "臨武君, the Lord of Linwu: Yang Liang's note takes him to be probably a general of Chu whose name is not known. He reports the view, from Liu Xiang's preface (劉向叙), that the Lord of Linwu was Sun Bin (孫臏), and doubts it (疑臨武君非此孫臏也), since by the Shiji's tables Sun Bin's victory at Maling came more than seventy years before the first year of King Xiaocheng.",
+   "孫卿子, Master Sun Qing: Xunzi himself. The chapter calls him by this name throughout; the English calls him Xunzi.",
+   "趙孝成王, King Xiaocheng of Zhao: the king of the state of Zhao before whom the debate is set. In this chapter the speakers are Xunzi, the Lord of Linwu and the king; later Chen Xiao (passage 29) and Li Si (passage 32) question Xunzi, and from passage 35 no speaker is named."
+  ],
+  "c15-p02": [
+   "天時 and 地利: Yang Liang's note gives as examples, for the first, moving in accord with the year star (太歲 Taisui), and for the second, having hills behind and on the right and water in front and on the left."
+  ],
+  "c15-p03": [
+   "羿 Yi: an archer of legend.",
+   "造父 Zaofu: a charioteer of legend.",
+   "湯 Tang and 武 Wu: Tang, founder of the Shang dynasty, and King Wu, founder of the Zhou dynasty; for Xunzi they are the models of the true king."
+  ],
+  "c15-p04": [],
+  "c15-p05": [
+   "埶 shi: position, leverage, the power that comes from where one stands. Yang Liang glosses 埶利 as riding one's position to contend for advantage.",
+   "感忽悠闇: Yang Liang says all four words describe a fleeting instant, 感忽 as blurred and sudden and 悠闇 as seen from far off and not made out. I follow him.",
+   "孫吳, Sun and Wu: Yang Liang names them as Sun Wu, general of King Helü of Wu, and Wu Qi, general of Marquis Wu of Wei."
+  ],
+  "c15-p06": [
+   "路亶: Yang Liang reads 路 as 露, exposed, and 亶 as 袒, bared: high and low do not cover one another. He records that the Xinxu (新序) has 落單 here. The reading is doubtful.",
+   "滑然: Yang Liang glosses 滑 as disorder. The other Wikisource text reads 渙然, scattered.",
+   "德 de: virtue, the power of good character. In 離德 it is the loyalty that binds people to one another."
+  ],
+  "c15-p07": [
+   "桀 Jie: the last king of Xia, the type of the tyrant. 堯 Yao: a sage ruler of high antiquity.",
+   "詐而襲之與先驚而後擊之一也: Yang Liang explains that it is like alerting the head and eyes before striking: the arms will still save them.",
+   "聽, ears: Yang Liang takes it as eyes and ears; distant people act as the ruler's eyes and ears, or, on another view he records, it means spies.",
+   "和傳而一: Yang Liang reads it as passing warnings to one another in harmony, with no divided mind, and records another reading in which 傳 is 博, the many, made one in harmony. Doubtful.",
+   "三軍: the three armies, that is, the whole army of a state. 四海, the four seas: the whole world."
+  ],
+  "c15-p08": [
+   "莫邪 Moye: a sword of legend.",
+   "兊: Yang Liang reads it as 聚, gathered close, like 隊; he records that the Xinxu has 銳, sharp.",
+   "圜居而方正: the other text reads 方止. Yang Liang takes the phrase as the troops at rest.",
+   "案角鹿埵隴種東籠: Yang Liang says the meaning is not clear and takes all of it as describing a beaten force giving way in disorder. I give only that sense.",
+   "灼黥: Yang Liang reads it as fearing them as one fears branding; 黥 is the tattooing of the face as a punishment.",
+   "跖 Zhi: Robber Zhi, a bandit of legend. 椒蘭: the fragrant pepper plant and the orchid."
+  ],
+  "c15-p09": [
+   "The ode: Yang Liang places it among the hymns of Yin (殷頌), takes the martial king as Tang and reads 發 as 斾, banner. I follow him.",
+   "龯: the other Wikisource text has 鉞, axe, which gives the sense followed.",
+   "削, lose land: literally pared away. Yang Liang says their territory is cut away."
+  ],
+  "c15-p10": [
+   "設, 道 and 行: Yang Liang takes 設 as setting things in place (制置), 道 as discoursing on teaching and orders (論說敎令), and 行 as movement and use (動用)."
+  ],
+  "c15-p11": [
+   "安危之埶, the conditions of safety and danger: 埶 here is the position or situation a state stands in, which makes for safety or danger, so I give ‘conditions’ rather than ‘power’ or ‘the advantage of position’ (see the terms list). Yang Liang gives no gloss on the word here.",
+   "卬: Yang Liang gives it as the old form of 仰, to look up to.",
+   "Yang Liang remarks that Xunzi does not answer the question about using troops directly, but turns to the way of the true king."
+  ],
+  "c15-p12": [
+   "效功, 重祿 and 節: Yang Liang reads 效功 as checking merit in war so that rewards are not given wrongly, 重祿 as not giving salaries lightly, so that no one eats without earning it, and 節 as loyalty and rightness. I follow him.",
+   "士: Yang Liang glosses it as men of worth (賢士). The English keeps 'men of service' for 士, as in 王制, so that 'men of worth' stays for 賢.",
+   "齊 qi: to make even, one and orderly. Yang Liang glosses it here as joining strength. The typed Sibu text has 不齊者弱 without 民; the other text has 民不齊者弱. The sense is the same.",
+   "攻完: Yang Liang reads 攻 as 功, fine work."
+  ],
+  "c15-p13": [
+   "齊 Qi here is the eastern state of that name, written with the same character as 齊 qi, unity, in passage 12.",
+   "技擊: Yang Liang says the men of Qi who struck and beheaded enemies by strength were called 技擊.",
+   "錙 zi: a weight of gold. Yang Liang's note says eight 兩 liang (a smaller weight) make one 錙 (八兩曰錙). No modern figure is given.",
+   "贖 and 本賞: Yang Liang explains that the state pays a 錙 of gold for each head taken. Heads are paid for even in defeat, and nothing is paid without a head even in victory, so there is no reward for the shared merit of the battle (本賞).",
+   "毳: Yang Liang reads it as 脆, brittle.",
+   "出賃: the other text reads 去賃. Yang Liang takes the sentence as asking how far this is from hiring market labourers to fight."
+  ],
+  "c15-p14": [
+   "以度取之: Yang Liang says they were taken by a standard of height, build and strength.",
+   "三屬之甲: Yang Liang quotes Ru Chun (如淳): one piece for the body, one for the thighs and one for the shins.",
+   "石 shi: a measure of weight. The source gives no conversion, and none is given here. 戈 ge: a dagger-axe, a blade set crosswise on a shaft.",
+   "置戈其上: literally ‘set a dagger-axe on top of it’, which could mean on top of the quiver. Yang Liang reads it as setting the dagger-axe on the body, that is, carrying it on the shoulder (置戈於身之上謂荷戈也). I follow him.",
+   "日中而趨百里: Yang Liang reads 日中 as within one day. It could also be read as by midday.",
+   "復其户 and 利其田宅: Yang Liang says the first is freedom from labour service and the second freedom from levies on the fields.",
+   "改造則不易周也: Yang Liang reads 改造 as choosing again, after which the same favours must be given as before. The detail is doubtful."
+  ],
+  "c15-p15": [
+   "陿阸: Yang Liang takes it as the narrow, rugged land in which Qin's people live, which enemies cannot easily harm.",
+   "隱之以阸: Yang Liang says the people are hidden within the passes so that enemies cannot reach them.",
+   "忸: Yang Liang reads it as 狃, to make used to. 鰌: he reads it as 藉, to trample.",
+   "五甲首而隷五家: Yang Liang says the man may use five households of his locality as his servants.",
+   "以正: Yang Liang says it means correct by comparison with the makeshift ways of Qi and Wei. Doubtful.",
+   "四世: Yang Liang names the four as Duke Xiao, King Hui, King Wu and King Zhao of Qin.",
+   "數 shu: method or calculation. Yang Liang glosses it as 術數, technique."
+  ],
+  "c15-p16": [
+   "桓文: Duke Huan of Qi (齊桓公) and Duke Wen of Jin (晉文公), leading lords of the Spring and Autumn period who acted as hegemons.",
+   "焦熬: Yang Liang takes it as scorched and parched things (焦熬之物), and says that Wei meeting Qin is like throwing them against a stone.",
+   "綦節 and 微妙之以節: Yang Liang reads 綦節 as going to the limit of loyalty and rightness, 微妙 as perfecting, and 節 as humaneness and rightness. 兼殆之: he takes it as capturing and destroying these states.",
+   "招近: Yang Liang says 近 is a copying error for 延; 招延 is to draw men in and 募選 to hire them with money and choose. He takes the hiring as Qi's way, power and deceit as Qin's, and merit and gain as Wei's.",
+   "漸: Yang Liang gives two readings: to advance by degrees, or to soak, so that rewards and punishments stain the outside while the heart is not won. I follow the second. Doubtful.",
+   "敎化 jiaohua: teaching that changes people."
+  ],
+  "c15-p17": [
+   "紂 Zhou: the last king of Shang, the type of the tyrant. His name is a different word from 周 Zhou, the dynasty that overthrew him.",
+   "獨夫, a lone man: a man whom all have abandoned.",
+   "泰誓: the ‘Great Declaration’, a chapter of the Book of Documents (書 Shu).",
+   "不試: Yang Liang says that one move settles the matter, so there is no need to try."
+  ],
+  "c15-p18": [
+   "代翕代張代存代亡: Yang Liang glosses 翕 as drawing in (斂), and says that drawing in and spreading out, surviving and perishing by turns, is like being strong and weak by turns (猶言代強代弱也). 雌雄, hen and cock: the weaker and the stronger.",
+   "Yang Liang takes great unity as that of Tang and Wu, and lesser unity as that of the hegemons."
+  ],
+  "c15-p19": [
+   "田單 Tian Dan: Yang Liang says he was a minister of King Xiang of Qi, the Lord of Anping.",
+   "莊蹻 Zhuang Qiao: Yang Liang cites the Shiji: a descendant of King Zhuang of Chu, sent by King Wei of Chu with an army along the river, who reached Dian and stayed there. He is named again in passage 36.",
+   "衞鞅 Wei Yang: Yang Liang says he was a minister of Duke Xiao of Qin, enfeoffed as Lord Shang (商君).",
+   "繆蟣: Yang Liang says nothing is known of him. The reading Miao for the surname 繆 is not certain.",
+   "掎契司詐: Yang Liang reads 契 as 挈, 掎挈 as picking on faults, and 司 as 伺, to watch; all of it means striking at once when the other side is in danger or weak.",
+   "楚莊 King Zhuang of Chu, 吳闔閭 Helü, king of Wu, and 越句踐 Goujian, king of Yue: rulers of the Spring and Autumn period.",
+   "本統: Yang Liang explains it as conduct practised and cultivated long before, as with Tang and Wu (see passage 34).",
+   "霸 ba: a hegemon, a lord who leads the other lords by strength, as against 王 wang, the true king who wins all by virtue."
+  ],
+  "c15-p20": [],
+  "c15-p21": [
+   "處舍 and 收臧: Yang Liang glosses them as camps and ramparts, and goods and stores.",
+   "伍以參: literally ‘in fives and in threes’. Yang Liang explains it as spies placed among the enemy in mixed groups, so that every report can be checked against others.",
+   "内 and 外, inside and outside: taken here as one's own army and the enemy.",
+   "泰: Yang Liang says it means not being stingy with rewards. 權 quan: the weight of a steelyard, hence weighing and judgement.",
+   "三至: Yang Liang says 至 means holding to one thing without change.",
+   "百姓 baixing: literally the hundred surnames, the common people."
+  ],
+  "c15-p22": [
+   "主不能喜敵不能怒: Yang Liang says the general does not bend to his lord's wishes, so the lord cannot make him glad, and is not moved by tricks, so the enemy cannot make him angry.",
+   "敬 jing: respect, care, the watchful seriousness with which a task is done. I give ‘care’.",
+   "失是之謂大吉: the typed Sibu text has 失, which makes no sense here; the other text has 夫, as in the 夫是之謂, ‘this is called’, of the passages around it. I translate 夫. Not checked against the scan (6-3 file, page 132)."
+  ],
+  "c15-p23": [
+   "壙: Yang Liang reads it as 曠, to neglect or leave empty.",
+   "敬終, careful to the end: so the typed Sibu text. The other text has 敬吏, careful with the officers. I keep the Sibu reading.",
+   "神明 shenming: the clear, spirit-like understanding that sees what others cannot. There is no good English word for it."
+  ],
+  "c15-p24": [],
+  "c15-p25": [
+   "死: Yang Liang says it means not abandoning one's place and fleeing.",
+   "獵: Yang Liang reads it as 躐, to trample.",
+   "服者, 格者 and 犇命者: Yang Liang explains them as those who withdraw without fighting, who are not pursued and captured; those who resist; and those who come running to submit, who are not made captives.",
+   "誅 zhu: to punish by killing, used of a just ruler's war on a criminal ruler (first in passage 17). Passage 27 sets it against 戰 zhan, war: 王者有誅而無戰. Yang Liang gives no gloss on that contrast."
+  ],
+  "c15-p26": [
+   "順刃, 蘇刃 and 貢: Yang Liang reads 順刃 as those who turn their backs and run without fighting, and 蘇 as 傃, to face, those who meet the blade and fight. Those who come to submit, he says, are presented to the commanding general.",
+   "微子開 Weizi Kai: Yang Liang says he was the elder half-brother of Zhou (紂), named 啓, enfeoffed in Song after going over to Zhou; 開 replaces 啓 because of a Han emperor's taboo name.",
+   "曹觸龍 Cao Chulong: not identified. Yang Liang notes that the Shuoyuan names a minister of Jie called 觸龍, and doubts that account.",
+   "故近者歌謳而樂之, ‘those near the true king’: the words ‘the true king’ are supplied. The original has only 近者, those near, and 之, him; the true king is the subject of the whole speech from passage 24.",
+   "殷 Yin: another name of the Shang dynasty.",
+   "The ode: Yang Liang names it as 文王有聲 in the Daya (大雅)."
+  ],
+  "c15-p27": [
+   "城守不攻兵格不擊: Yang Liang says this is where his virtue has not yet reached the enemy, so he does not attack; he also fears hurting his own men. It sits uneasily with ‘those who resist are not spared’ in passage 25; I keep both as the text has them.",
+   "師不越時: Yang Liang says that in antiquity service in the field did not go beyond a season."
+  ],
+  "c15-p28": [],
+  "c15-p29": [
+   "陳囂 Chen Xiao: Yang Liang says he was a disciple of Xunzi.",
+   "理 li: the pattern or order in things, a different word from 禮 li, ritual."
+  ],
+  "c15-p30": [
+   "所存者神所過者化: Yang Liang says that where they stop, people fear them as spirits, and in the states they pass through all follow them and are transformed.",
+   "女: read as 汝, you."
+  ],
+  "c15-p31": [
+   "驩兠 Huandou, 有苗 the Youmiao and 共工 Gonggong: figures whom tradition names as enemies punished by the ancient sage rulers. Yang Liang notes that the Book of Documents has Yao banish Gonggong, so that ‘Yu attacked Gonggong’ is not clear to him.",
+   "有夏: the Xia, ruled by Jie. 崇 Chong: a state attacked by King Wen of Zhou.",
+   "四帝兩王: Yang Liang says the rulers of Xia and Yin could be called either di or wang, while Zhou called its rulers only wang, so Wen and Wu are the two kings.",
+   "The ode: Yang Liang names it as 鳲鳩 in the Airs of Cao (曹風). The other Wikisource text adds two more lines of the ode. The Sibu text does not have them, and the source record says the scan of this page (6-3 file, page 139) agrees with the typed text."
+  ],
+  "c15-p32": [
+   "李斯 Li Si: Yang Liang says he was a disciple of Xunzi and later chancellor of Qin.",
+   "便 bian: what is convenient or expedient. I give ‘expedient’ and ‘expedience’, keeping ‘advantage’ for 利 li. Yang Liang says it means doing whatever suits the business in hand, such as the coercion, hiding, rewards and punishments of passage 15.",
+   "海内, within the seas: the whole land, as 四海 in passage 7."
+  ],
+  "c15-p33": [
+   "不便之便 and 大便之便: Yang Liang explains the first as taking what is not expedient for people as expedient (以不便人爲便), and the second as taking what is greatly expedient for people as expedient.",
+   "故曰, So I said: Yang Liang says Xunzi had said this to King Xiaocheng (passage 11), and his disciple knew it, so he quotes himself."
+  ],
+  "c15-p34": [
+   "諰諰: Yang Liang glosses it, through the Hanshu, as a look of fear. 軋: he quotes Zhang Yan (張晏) that it means to trample and crush (踐轢).",
+   "軋已: the typed Sibu text has 已; the other text has 己, itself, which I translate as ‘it’. 已 and 己 are often confused in prints. Read with 已 as a closing particle, the clause still means that the world will unite and crush Qin, so the sense is the same and the word is not marked. Not checked against the scan (6-3 file, page 140).",
+   "鳴條 Mingtiao: the place where, by tradition, Tang defeated Jie.",
+   "甲子 jiazi: the first day of the sixty-day cycle. Tradition dates King Wu's victory over Zhou to the morning of a jiazi day.",
+   "本 and 末, root and branch: Yang Liang says the root is humaneness and rightness and the branch is change and deceit."
+  ],
+  "c15-p35": [
+   "From here to the end of the chapter no speaker is named and no listener is addressed. The passages read as Xunzi's own continued argument.",
+   "夫下: the typed Sibu text has 夫下, which makes no sense here; the other text has 天下, the world, which I translate. Not checked against the scan (6-3 file, page 141).",
+   "強國之本: the other text has 強固之本. Yang Liang reads 強國 as making the state strong. 辨: he glosses it as distinction (別), and 揔 as the essential sum (要).",
+   "社稷 sheji: the altars of the soil and the grain, the state as a lasting thing.",
+   "道, way: Yang Liang says the way here is ritual itself."
+  ],
+  "c15-p36": [
+   "鞈: Yang Liang says it describes hardness, and that the Shiji reads 堅如金石, hard as metal or stone.",
+   "宛鉅鐵釶: Yang Liang takes 宛 as Wan, a place belonging to Nanyang, 鉅 as very hard iron (citing Xu Guang), and 釶 as a spear, 矛. The other text reads 矛.",
+   "垂沙 Chuisha: a place. Yang Liang says its site is not known, and asks whether it is the Chui township (垂鄉) that the Han geography treatise (漢地志) places in Pei commandery (沛郡).",
+   "唐篾 Tang Mie: a general of Chu. Yang Liang cites the Shiji: in the 28th year of King Huai of Chu, Qin, Qi, Han and Wei attacked Chu and killed its general Tang Mei (唐昧), whose name he takes as the same.",
+   "莊蹻起: Yang Liang cites Sima Zhen that Zhuang Qiao, a Chu general, rose in revolt and Chu then split into four, and Han Feizi that Zhuang Qiao was a robber in Chu whom the officials could not stop.",
+   "汝潁: the Ru and Ying rivers (潁 Ying is a different word from 郢 Ying, the city). 江漢: the Jiang, that is the Yangzi, and the Han.",
+   "鄧林 and 方城: Yang Liang says the first is the forest of the Deng country on Chu's northern border and the second a mountain on the same border.",
+   "鄢郢 Yan and Ying: Yang Liang says they were capitals of Chu, and that Bai Qi took them in one campaign."
+  ],
+  "c15-p37": [
+   "The first sentence answers the last question of passage 36; the source's passage break falls inside the argument.",
+   "比干 Bigan and 箕子 Jizi: by tradition, kinsmen and ministers of Zhou of Shang who reproved him.",
+   "炮烙: Yang Liang quotes the Lienü zhuan: a bronze pillar was greased and laid over coals, and the condemned were made to walk on it until they fell into the fire."
+  ],
+  "c15-p38": [
+   "試 and 詘: Yang Liang glosses them as to use and to yield.",
+   "辦: Yang Liang glosses it as 治, to keep in order. 拑: he gives it as an old form of 掘, to dig, and records the Shiji wording 城郭不集溝池不掘.",
+   "明内: Yang Liang says 内 should be 固, secure, and that the Shiji has 晏然不畏外而固. I translate 固. The typed text, which the source record takes as the print's own reading, has 明内, bright within.",
+   "分鈞之: the other text has 鈞分之; the sense, an even division, is the same. 誅之以刑: the other text has 俟, waited, for 誅.",
+   "郵: Yang Liang glosses it as 怨, to resent."
+  ],
+  "c15-p39": [
+   "Yang Liang names the one killed as Gun (鮌), at Mount Yu, and the two punished as Gonggong, exiled to Youzhou, and Huandou, banished to Mount Chong.",
+   "傳 zhuan: a received saying or commentary. The text does not name its source.",
+   "厲: Yang Liang glosses it as raised up so that people fear it."
+  ],
+  "c15-p40": [
+   "焉慮: Yang Liang glosses it as 無慮, on the whole. 除阸: he reads 除 as to drive and 阸 as to press hard, as Qin does (passage 15).",
+   "北: to run in defeat, as Yang Liang glosses it."
+  ],
+  "c15-p41": [
+   "德音 deyin: literally ‘the sound of virtue’, a good name for virtue.",
+   "粥: read as 鬻, to sell, which the other text has.",
+   "不道, did not follow it: 道 here may mean either to follow or to speak of.",
+   "敦, 毒, 孼 and 祓: Yang Liang glosses them as deep, harm, an ill omen, and purging it away."
+  ],
+  "c15-p42": [
+   "脩上之法: the other text has 循, to follow. I keep the Sibu 脩, to cultivate."
+  ],
+  "c15-p43": [
+   "雕雕: Yang Liang glosses it as clear and plain to see."
+  ],
+  "c15-p44": [
+   "而順暴悍勇力之屬: Yang Liang reads 順 as to follow, so that the clause means those who like to follow violent, fierce, brave and strong men. The other Wikisource text instead marks four characters as missing and adds 之屬為之化 before 而順. The Sibu text has no gap, and I follow it with Yang Liang.",
+   "矜糺收繚: Yang Liang explains 矜 as boastful, 糺 as fond of exposing others' faults, 收 as taking credit for others' merit and 繚 as twisted and devious.",
+   "王猶允塞: I take 猶 as 猷, plans; Yang Liang gives no gloss on the line. 徐方, the land of Xu: a region named in the ode, not identified more closely here."
+  ],
+  "c15-p45": [
+   "兼 jian: to take others into one's own state, absorbing or annexing them.",
+   "因其民襲其處: Yang Liang says it means relying on the people's goodwill and taking over their places without alarming them."
+  ],
+  "c15-p46": [
+   "俞: Yang Liang reads it as 愈, more and more."
+  ],
+  "c15-p47": [
+   "掌窌: Yang Liang says 窌 is an underground store and 掌窌 the officer in charge of the granaries.",
+   "已朞三年: Yang Liang reads 已 as past: from the end of one full year (朞) up to three years, before the newly come people can be trusted. Doubtful."
+  ],
+  "c15-p48": [
+   "凝 ning: literally to congeal. Yang Liang glosses it as to settle firmly. I give ‘consolidate’.",
+   "宋 Song, 齊 Qi, 魏 Wei, 燕 Yan, 韓 Han, 趙 Zhao and 秦 Qin: states of the time.",
+   "上地: Yang Liang identifies it as Shangdang (上黨). He cites the Shiji: when Qin attacked Shangdang and Han could not save it, its governor Feng Ting surrendered it to Zhao, and Qin's general Bai Qi then defeated Zhao at Changping and took the land.",
+   "田單 Tian Dan: see passage 19. 方數百里: several hundred li on each side."
+  ],
+  "c15-p49": [
+   "兼兵: the typed Sibu text has 兵, troops; the other text has 并, to annex, and Yang Liang's paraphrase, that there is nothing strong that cannot be annexed, also implies it. I translate that sense. Not checked against the scan (6-3 file, page 153)."
+  ],
+  "c15-p50": [
+   "薄 and 滈: Yang Liang says 薄 is the same as 亳, Bo, and 滈 the same as 鎬, Hao: the seats of Tang and of King Wu."
+  ]
+ },
+ "extras": {
+  "c15-p01": {
+   "doubtMarks": 0
+  },
+  "c15-p02": {
+   "doubtMarks": 0
+  },
+  "c15-p03": {
+   "doubtMarks": 0
+  },
+  "c15-p04": {
+   "doubtMarks": 0
+  },
+  "c15-p05": {
+   "doubtMarks": 0
+  },
+  "c15-p06": {
+   "doubtMarks": 1
+  },
+  "c15-p07": {
+   "doubtMarks": 1
+  },
+  "c15-p08": {
+   "doubtMarks": 1
+  },
+  "c15-p09": {
+   "doubtMarks": 0
+  },
+  "c15-p10": {
+   "doubtMarks": 0
+  },
+  "c15-p11": {
+   "doubtMarks": 0
+  },
+  "c15-p12": {
+   "doubtMarks": 0
+  },
+  "c15-p13": {
+   "doubtMarks": 0
+  },
+  "c15-p14": {
+   "doubtMarks": 1
+  },
+  "c15-p15": {
+   "doubtMarks": 1
+  },
+  "c15-p16": {
+   "doubtMarks": 1
+  },
+  "c15-p17": {
+   "doubtMarks": 0
+  },
+  "c15-p18": {
+   "doubtMarks": 0
+  },
+  "c15-p19": {
+   "doubtMarks": 1
+  },
+  "c15-p20": {
+   "doubtMarks": 0
+  },
+  "c15-p21": {
+   "doubtMarks": 0
+  },
+  "c15-p22": {
+   "doubtMarks": 1
+  },
+  "c15-p23": {
+   "doubtMarks": 0
+  },
+  "c15-p24": {
+   "doubtMarks": 0
+  },
+  "c15-p25": {
+   "doubtMarks": 0
+  },
+  "c15-p26": {
+   "doubtMarks": 0
+  },
+  "c15-p27": {
+   "doubtMarks": 0
+  },
+  "c15-p28": {
+   "doubtMarks": 0
+  },
+  "c15-p29": {
+   "doubtMarks": 0
+  },
+  "c15-p30": {
+   "doubtMarks": 0
+  },
+  "c15-p31": {
+   "doubtMarks": 0
+  },
+  "c15-p32": {
+   "doubtMarks": 0
+  },
+  "c15-p33": {
+   "doubtMarks": 0
+  },
+  "c15-p34": {
+   "doubtMarks": 0
+  },
+  "c15-p35": {
+   "doubtMarks": 1
+  },
+  "c15-p36": {
+   "doubtMarks": 0
+  },
+  "c15-p37": {
+   "doubtMarks": 0
+  },
+  "c15-p38": {
+   "doubtMarks": 1
+  },
+  "c15-p39": {
+   "doubtMarks": 0
+  },
+  "c15-p40": {
+   "doubtMarks": 0
+  },
+  "c15-p41": {
+   "doubtMarks": 0
+  },
+  "c15-p42": {
+   "doubtMarks": 0
+  },
+  "c15-p43": {
+   "doubtMarks": 0
+  },
+  "c15-p44": {
+   "doubtMarks": 0
+  },
+  "c15-p45": {
+   "doubtMarks": 0
+  },
+  "c15-p46": {
+   "doubtMarks": 0
+  },
+  "c15-p47": {
+   "doubtMarks": 1
+  },
+  "c15-p48": {
+   "doubtMarks": 0
+  },
+  "c15-p49": {
+   "doubtMarks": 1
+  },
+  "c15-p50": {
+   "doubtMarks": 0
+  }
+ },
+ "glossary": [
+  {
+   "original": "兵",
+   "reading": "bing",
+   "english": "warfare; troops; arms",
+   "why": "The one word covers weapons, the men who bear them and war itself. The English follows the context each time; the chapter title is ‘A Debate on Warfare’."
+  },
+  {
+   "original": "禮",
+   "reading": "li",
+   "english": "ritual",
+   "why": "The rules of conduct, rank and ceremony that order a society. ‘Ritual’ is kept for every use so that the reader can follow the word through the four chapters, although it covers more than ceremony."
+  },
+  {
+   "original": "義",
+   "reading": "yi",
+   "english": "rightness",
+   "why": "What is right and fitting to one's place. ‘Justice’ is too legal and ‘righteousness’ has a churchly tone."
+  },
+  {
+   "original": "仁 / 仁人",
+   "reading": "ren / ren ren",
+   "english": "humaneness; the humane man",
+   "why": "Care for others as a settled quality of character. ‘Benevolence’ suggests charity from above; ‘humaneness’ is plainer."
+  },
+  {
+   "original": "仁義",
+   "reading": "renyi",
+   "english": "humaneness and rightness",
+   "why": "Xunzi's pair for the true king's way, set against change and deceit. Both words are kept rather than merged into ‘morality’."
+  },
+  {
+   "original": "埶 / 埶利",
+   "reading": "shi / shili",
+   "english": "power; the advantage of position",
+   "why": "The leverage that comes from one's position and strength, the core of the Lord of Linwu's case. ‘The advantage of position’ for 埶利 (passages 5 and 6); ‘power’ alone where it is power used to coerce (passages 15, 16, 18, 40, 41 and 46). In 安危之埶 (passage 11) it is the situation a state stands in, given as ‘conditions’, with a note."
+  },
+  {
+   "original": "變詐",
+   "reading": "bianzha",
+   "english": "change and deceit",
+   "why": "Surprise manoeuvre and trickery; both halves are kept because Xunzi attacks both."
+  },
+  {
+   "original": "權謀",
+   "reading": "quanmou",
+   "english": "scheming",
+   "why": "Calculated plotting for advantage; ‘strategy’ would sound approving, which Xunzi is not."
+  },
+  {
+   "original": "壹民 / 附民",
+   "reading": "yi min / fu min",
+   "english": "making the people one; winning the people's attachment",
+   "why": "Xunzi's two phrases for the root of military strength in passages 3 and 4."
+  },
+  {
+   "original": "王者 / 王",
+   "reading": "wangzhe / wang",
+   "english": "true king",
+   "why": "Not any ruler with the title, but the one who wins all under heaven by virtue. ‘True’ marks the distinction from the hegemon."
+  },
+  {
+   "original": "霸",
+   "reading": "ba",
+   "english": "hegemon",
+   "why": "A lord who leads the other lords by strength, a rank below the true king, who wins all by virtue (passage 19)."
+  },
+  {
+   "original": "諸侯",
+   "reading": "zhuhou",
+   "english": "the lords",
+   "why": "The rulers of the separate states. 'The lords' is used for 諸侯 in all four chapters, as in 王制 and 富國."
+  },
+  {
+   "original": "齊",
+   "reading": "qi",
+   "english": "unity; to make one",
+   "why": "To make even and orderly. Kept apart from 齊 Qi, the state, which is written the same way (passage 13)."
+  },
+  {
+   "original": "節 / 節制",
+   "reading": "jie / jiezhi",
+   "english": "integrity; discipline",
+   "why": "節 is a joint or measure, hence holding to principle. Yang Liang reads it as loyalty and rightness. 節制 is controlled, measured order in an army."
+  },
+  {
+   "original": "本統",
+   "reading": "bentong",
+   "english": "the root and the main thread",
+   "why": "What lies under strength: conduct practised long before (Yang Liang). A literal rendering keeps Xunzi's root and branch image."
+  },
+  {
+   "original": "末事 / 本 / 末",
+   "reading": "moshi / ben / mo",
+   "english": "a secondary matter; root; branch",
+   "why": "末 is the branch tip as against 本, the root; ‘secondary matter’ in passages 11 and 33, ‘root’ and ‘branch’ in passage 34."
+  },
+  {
+   "original": "盜兵",
+   "reading": "daobing",
+   "english": "robber troops",
+   "why": "Literal; Yang Liang explains it as troops that win by deceit and force, like bandits."
+  },
+  {
+   "original": "誅",
+   "reading": "zhu",
+   "english": "to punish; punitive killing",
+   "why": "The just ruler's killing of a criminal ruler, first in passage 17 (湯武之誅桀紂). Xunzi sets it apart from 戰 zhan, war (passage 27)."
+  },
+  {
+   "original": "敬",
+   "reading": "jing",
+   "english": "care",
+   "why": "Respectful, watchful seriousness. ‘Reverence’ is too religious; ‘care’ fits a general's conduct."
+  },
+  {
+   "original": "無壙",
+   "reading": "wu kuang",
+   "english": "without lapse",
+   "why": "壙 is read as 曠, to leave empty or neglect (Yang Liang)."
+  },
+  {
+   "original": "六術 / 五權 / 三至",
+   "reading": "liushu / wuquan / sanzhi",
+   "english": "the six arts; the five balances; the three ultimates",
+   "why": "Xunzi's numbered lists for the general (passage 21). 權 is the weight of a steelyard, hence ‘balances’; 至 is the furthest point, held without change."
+  },
+  {
+   "original": "神明",
+   "reading": "shenming",
+   "english": "spirit-like insight",
+   "why": "Clear understanding beyond the ordinary. There is no good English word, so the Chinese is kept beside it."
+  },
+  {
+   "original": "神 / 化 / 敎化 / 大化",
+   "reading": "shen / hua / jiaohua / dahua",
+   "english": "spirit, awe as before a spirit; transformation; teaching and transformation; the great transformation",
+   "why": "化 is the change of people's character by good rule, the effect Xunzi sets against force."
+  },
+  {
+   "original": "人師",
+   "reading": "renshi",
+   "english": "teacher of men",
+   "why": "A ruler whose rule others take as their model."
+  },
+  {
+   "original": "德",
+   "reading": "de",
+   "english": "virtue",
+   "why": "The power of good character, which draws people. It first occurs in 離德 (passage 6), where it is the loyalty that binds people and is given as ‘loyalty’; it is first given as ‘virtue’, with the original, in passage 31, and so in passages 41, 42 and 45 to 47."
+  },
+  {
+   "original": "便",
+   "reading": "bian",
+   "english": "expedient; expedience",
+   "why": "What is convenient or expedient, Li Si's word (passage 32). Xunzi turns it on him (passage 33). ‘Advantage’ is kept for 利 li (passages 2, 5, 6 and 21), so that the two words stay apart. In 便利 (passage 12) the compound is given as ‘fit for use’."
+  },
+  {
+   "original": "理",
+   "reading": "li",
+   "english": "the pattern of things",
+   "why": "Order or principle in things; a different word from 禮 li, ritual."
+  },
+  {
+   "original": "兼 / 兼并",
+   "reading": "jian / jianbing",
+   "english": "to absorb; to annex",
+   "why": "Taking others' people and land into one's own state. ‘Absorb’ for 兼, ‘annex’ for 兼并."
+  },
+  {
+   "original": "凝 / 堅凝",
+   "reading": "ning / jianning",
+   "english": "to consolidate; to make hold firm",
+   "why": "Literally to congeal; Yang Liang glosses it as to settle firmly."
+  },
+  {
+   "original": "士 / 士大夫",
+   "reading": "shi / shidaifu",
+   "english": "men of service; officers / officers and grandees",
+   "why": "士 are men of the serving class who fight and govern. As in 王制, 'men of service' is used for the class a ruler honours (passages 12 and 50) and 'officers' beside 大夫; 士大夫 is 'officers and grandees'. Yang Liang glosses 士 in passage 12 as men of worth (賢士)."
+  },
+  {
+   "original": "百姓",
+   "reading": "baixing",
+   "english": "the common people",
+   "why": "Literally the hundred surnames."
+  },
+  {
+   "original": "君子",
+   "reading": "junzi",
+   "english": "gentleman",
+   "why": "The man of developed character. 'Gentleman' is used for 君子 in all four chapters; in Xunzi it names a moral standing that anyone can reach by learning, not a social class alone."
+  },
+  {
+   "original": "里",
+   "reading": "li",
+   "english": "li, a measure of distance",
+   "why": "Kept in the original with no modern figure, since no source read today gives one."
+  },
+  {
+   "original": "石",
+   "reading": "shi",
+   "english": "shi, a measure of weight",
+   "why": "Here the strength of a crossbow's draw (passage 14). No modern figure is given."
+  },
+  {
+   "original": "錙",
+   "reading": "zi",
+   "english": "zi, a weight of gold",
+   "why": "Yang Liang's note says eight 兩 liang make one 錙. No modern figure is given."
+  },
+  {
+   "original": "性",
+   "reading": "xing",
+   "english": "inborn nature",
+   "why": "Does not occur in this chapter. Listed so that the four Xunzi chapters use one rendering."
+  },
+  {
+   "original": "人之性惡 (惡)",
+   "reading": "e",
+   "english": "bad (as in ‘human nature is bad’)",
+   "why": "The thesis does not occur in this chapter; 惡 here is wu, to hate (passages 8, 21, 30 and 41). For the whole Xunzi set the decision is ‘bad’, kept throughout. 惡 is the plain opposite of 善, good, and Xunzi's claim is that inborn desires, left to themselves, lead to strife and disorder unless they are reshaped by ritual and deliberate effort. ‘Evil’ suggests a wicked force or a religious sense of sin that the Chinese word does not carry."
+  },
+  {
+   "original": "偽",
+   "reading": "wei",
+   "english": "deliberate effort",
+   "why": "Does not occur in this chapter. Never ‘falsehood’: in Xunzi it is what human effort adds to nature."
+  }
+ ],
+ "voices": "A debate. Xunzi (孫卿子, Master Sun Qing) and the Lord of Linwu (臨武君) debate before King Xiaocheng of Zhao (趙孝成王) in passages 1 to 28; Chen Xiao (陳囂) questions Xunzi in passages 29 to 31 and Li Si (李斯) in passages 32 to 34; from passage 35 no speaker is named and the text reads as Xunzi's continued argument.",
+ "source": {
+  "page": "https://zh.wikisource.org/wiki/荀子_(四部叢刊本)/卷第十",
+  "revision": 2653243,
+  "scan": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan0314-楊倞-荀子-6-3.djvu",
+  "scanRevision": 834799913,
+  "scanPages": "112-154",
+  "proofreading": "all 43 pages: level 1 未校对",
+  "fetched": "2026-11-25",
+  "scanPageRevisions": {
+   "112": 1094982,
+   "113": 1094983,
+   "114": 1094984,
+   "115": 1094985,
+   "116": 1094986,
+   "117": 1094987,
+   "118": 2705401,
+   "119": 1094989,
+   "120": 2237606,
+   "121": 2237607,
+   "122": 1094992,
+   "123": 1094993,
+   "124": 2462379,
+   "125": 1094995,
+   "126": 1094996,
+   "127": 1094997,
+   "128": 1094998,
+   "129": 1094999,
+   "130": 1095000,
+   "131": 1095001,
+   "132": 1095002,
+   "133": 1095003,
+   "134": 1095004,
+   "135": 1095005,
+   "136": 1095006,
+   "137": 1095007,
+   "138": 1095008,
+   "139": 1095009,
+   "140": 1095010,
+   "141": 1095011,
+   "142": 7911347,
+   "143": 1095013,
+   "144": 1095014,
+   "145": 1095015,
+   "146": 1095016,
+   "147": 1095017,
+   "148": 1095018,
+   "149": 1095019,
+   "150": 1095020,
+   "151": 1095021,
+   "152": 1095022,
+   "153": 1095023,
+   "154": 1095024
+  }
+ }
+}

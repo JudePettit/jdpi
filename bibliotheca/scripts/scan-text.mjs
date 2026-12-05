@@ -882,7 +882,9 @@ export function shelfWords(slug) {
   // (the forms are this book's and the shelf's: none left from a book read before it in the same process)
   forms.clear();
   const vocab = new Set();
-  for (const f of readdirSync(BOOKS).filter(f => f.endsWith('.json') && f !== `${slug}.json`)) {
+  // the SHELF's books only: the English Claude made for the translated books (translated.mjs) is no witness of a scan
+  const shelf = new Set(SHELF.map(e => `${e.slug}.json`));
+  for (const f of readdirSync(BOOKS).filter(f => f.endsWith('.json') && f !== `${slug}.json` && shelf.has(f))) {
     for (const c of JSON.parse(readFileSync(join(BOOKS, f), 'utf8')).chapters) for (const p of c.paragraphs) for (const w of p.text.split(/\s+/)) { const k = letters(w); if (k) vocab.add(k); countForm(w); }
   }
   return vocab;
@@ -969,7 +971,9 @@ export async function scanText(entry, { log = [] } = {}) {
   // (`vocab.common`: the words the other books have three times or more, which a two-scan reading must be)
   const vocab = new Set(), counts = new Map();
   const others = new Set(SHELF.filter(e => e.scan).map(e => `${e.slug}.json`));
-  for (const f of readdirSync(BOOKS).filter(f => !others.has(f))) for (const c of JSON.parse(readFileSync(join(BOOKS, f), 'utf8')).chapters) for (const p of c.paragraphs) for (const w of p.text.split(/\s+/)) { const k = letters(w); vocab.add(k); counts.set(k, (counts.get(k) || 0) + 1); }
+  // (the SHELF's books only: the English Claude made for the translated books, translated.mjs, never joins it)
+  const shelfFiles = new Set(SHELF.map(e => `${e.slug}.json`));
+  for (const f of readdirSync(BOOKS).filter(f => !others.has(f) && shelfFiles.has(f))) for (const c of JSON.parse(readFileSync(join(BOOKS, f), 'utf8')).chapters) for (const p of c.paragraphs) for (const w of p.text.split(/\s+/)) { const k = letters(w); vocab.add(k); counts.set(k, (counts.get(k) || 0) + 1); }
   vocab.common = new Set([...counts].filter(([, n]) => n >= 3).map(([k]) => k));
   vocab.shelf = new Set(counts.keys()); vocab.ed = new Map();
   for (const t of [...ed.body, ...ed.notes]) { const k = letters(t.t); vocab.add(k); vocab.ed.set(k, (vocab.ed.get(k) || 0) + 1); }

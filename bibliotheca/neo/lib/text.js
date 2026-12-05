@@ -33,17 +33,25 @@ export function validTerms(p) {
     `href(qid)` gives the link's address (the Master Index entry, through the shell when the page is embedded), so a
     term still opens its entry in a new tab with Ctrl or the middle button; a plain click is the page's to handle.
     data-jdpi-ency on the link tells the entity linker (design/jdpi-entities.js) the term is linked already, so it adds
-    no second ◈ link after it; data-qid stays for the Documentary narrator's map focus (design/jdpi-narrator.js). */
-export function paragraphHtml(p, { href = q => `#${q}` } = {}) {
+    no second ◈ link after it; data-qid stays for the Documentary narrator's map focus (design/jdpi-narrator.js).
+    A book Claude translated (lib/translated.js) passes `signs`, the marks' own markup (bibliotheca/lib/marks.js,
+    signHtml, bound to the book's scope and the passage's notes): the text between terms goes through it instead, so its
+    doubt signs and original-script runs are marked (a term never meets a sign or a run: the tagger is given the text
+    with them masked). Its kinds row (a table row of the manuscript, as given) and gap (a lost or uncopied stretch, with
+    its cause) keep the class "para" as every other paragraph does. */
+const KINDS = new Set(['note', 'verse', 'row', 'gap']);
+export function paragraphHtml(p, { href = q => `#${q}`, signs = null } = {}) {
+  const seg = signs || plain;
   let html = '', at = 0;
   for (const t of validTerms(p)) {
-    html += plain(p.text.slice(at, t.s))
+    html += seg(p.text.slice(at, t.s))
       + `<a class="term" data-qid="${t.qid}" data-jdpi-ency="${t.qid}" href="${esc(href(t.qid))}" title="${esc(t.label)} · Master Index">${esc(p.text.slice(t.s, t.e))}</a>`;
     at = t.e;
   }
-  html += plain(p.text.slice(at));
-  const kind = p.kind === 'note' || p.kind === 'verse' ? p.kind : 'para';
-  return `<p class="para${kind === 'para' ? '' : ' ' + kind}${isTable(p) ? ' table' : ''}" id="${esc(p.id)}" data-p="${esc(p.id)}">${html}</p>`;
+  html += seg(p.text.slice(at));
+  const kind = KINDS.has(p.kind) ? p.kind : 'para';
+  const cause = kind === 'gap' && p.cause ? ` data-cause="${esc(p.cause)}"` : '';
+  return `<p class="para${kind === 'para' ? '' : ' ' + kind}${isTable(p) ? ' table' : ''}" id="${esc(p.id)}" data-p="${esc(p.id)}"${cause}>${html}</p>`;
 }
 
 /** Occurrences ([{ qid, label, form }], in reading order) folded into distinct terms, in order of first appearance,

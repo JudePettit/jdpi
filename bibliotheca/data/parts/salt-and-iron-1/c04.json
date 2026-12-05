@@ -1,0 +1,602 @@
+{
+ "slug": "salt-and-iron-1",
+ "chapter": 4,
+ "lang": "lzh-Hant",
+ "dir": "ltr",
+ "marks": "none",
+ "originals": {
+  "c04-p01": "大夫曰交幣通施民事不及物有所并也",
+  "c04-p02": "計本量委民有饑者榖有所藏也",
+  "c04-p03": "智者有百人之功愚者不更本之事人君不調民有相妨之富也",
+  "c04-p04": "此其所以或儲百年之餘或不厭糟糠也",
+  "c04-p05": "民大富則不可以禄使也大疆則不可以威罰也非散聚均利者不齊",
+  "c04-p06": "故人主積其食守其用制其有餘調其不足禁溢羨厄利塗然後百姓可家給人足也",
+  "c04-p07": "文學曰古者貴德而賤利重義而輕財",
+  "c04-p08": "三王之時迭盛迭衰衰則扶之傾則定之",
+  "c04-p09": "是以夏忠殷敬周文庠序之敎恭讓之禮粲然可得而觀也",
+  "c04-p10": "及其後禮義弛崩風俗㓕息故自食禄之君子違於義而競於財大小相吞激轉相傾此所以或儲百年之餘或無以充虚蔽形也",
+  "c04-p11": "古之仕者不穡田者不漁抱關擊柝皆有常秩不得兼利盡物",
+  "c04-p12": "如此則愚智同功不相傾也",
+  "c04-p13": "詩云彼有遺秉此有滯穗伊寡婦之利言不盡物也",
+  "c04-p14": "大夫曰湯文繼衰漢興乗弊一質一文非苟易常也",
+  "c04-p15": "俗弊家法非務變古也亦所以救失扶衰也",
+  "c04-p16": "故敎與俗改弊與世易",
+  "c04-p17": "夏后以玄貝周人以紫石後世或金錢刀布物極而衰終始之運也",
+  "c04-p18": "故山澤無征則君臣同利刀幣無禁則姦貞並行",
+  "c04-p19": "夫臣冨相侈下專利則相傾也",
+  "c04-p20": "文學曰古者市朝而無刀幣各以其所有易無抱布貿絲而巳",
+  "c04-p21": "後世即有龜貝金錢交施之也",
+  "c04-p22": "幣數變而民滋僞",
+  "c04-p23": "夫救僞以質防失以禮",
+  "c04-p24": "湯文繼衰革法易化而殷周道興",
+  "c04-p25": "漢初乗弊而不改易畜利變幣欲以反本是猶以煎止燔以火止沸也",
+  "c04-p26": "上好禮則民闇飾上好貨則下死利也",
+  "c04-p27": "大夫曰文帝之時縱民得鑄錢冶鐡煑鹽",
+  "c04-p28": "吳王擅鄣海澤鄧通專西山",
+  "c04-p29": "山東姧猾咸聚吳國秦雍漢蜀因鄧氏吳鄧錢布天下故有鑄錢之禁",
+  "c04-p30": "禁禦之法立而姧僞息姧僞息則民不期於妄得而各務其職不反本何爲",
+  "c04-p31": "故統一則民不二也幣由上則下不疑也",
+  "c04-p32": "文學曰往古幣衆財通而民樂",
+  "c04-p33": "其後稍去舊幣更行白金龜龍民多巧新幣",
+  "c04-p34": "幣數易而民益疑",
+  "c04-p35": "於是廢天下諸錢而專命水衝二官作吏近侵利或不中式故有薄厚輕重",
+  "c04-p36": "農人不習物𩔖比之信故疑新不知姦真",
+  "c04-p37": "商賈以美貿惡以半易倍買則失實賣則失理其疑或滋益甚",
+  "c04-p38": "夫鑄僞金錢以有法而錢之善惡無增損於政",
+  "c04-p39": "擇錢則物稽滯而用人尤被其苦",
+  "c04-p40": "春秋曰算不及蠻夷則不行",
+  "c04-p41": "故王者外不鄣海澤以便民用内不禁刀幣以通民施"
+ },
+ "notes": {
+  "c04-p01": [
+   "大夫 dafu: the Lord Grand Secretary, the government's spokesman in the debate. The brief for this translation names him as Sang Hongyang; this chapter does not name him.",
+   "交幣通施: 施 is read as giving and receiving, that is, exchange. The chapter ends on the same phrase (通民施, passage 41).",
+   "民事不及: literally 'the people's affairs do not reach'; I take it to mean that their needs are not met.",
+   "物有所并: literally 'goods have a place where they are gathered up'. It is parallel to 榖有所藏 'grain has a place where it is hoarded' in passage 2; the Chinese does not say by whom."
+  ],
+  "c04-p02": [
+   "本 ben, the root: in this debate the word stands for farming, the basic occupation, as against trade. Here it may mean simply what is produced.",
+   "委 wei is read as stores laid up (委積)."
+  ],
+  "c04-p03": [
+   "愚者不更本之事: I read 更 as 'recover' and 本 as the outlay, so that the foolish do not even get back what they put in. The words could also mean 'do not change from their basic occupation'. Doubtful.",
+   "相妨之富: wealth that harms or obstructs others; the sense is that some grow rich at others' cost."
+  ],
+  "c04-p04": [],
+  "c04-p05": [
+   "疆 is read as 彊, strong."
+  ],
+  "c04-p06": [
+   "積其食守其用: 其 'their' has no stated owner; it may be the people's food and goods or the state's own. I have left it as 'the grain' and 'its use'.",
+   "禁溢羨厄利塗: 溢羨 is overflowing surplus; 厄 is read as 'to block' and 塗 as 'road'."
+  ],
+  "c04-p07": [
+   "文學 wenxue: the Literati, the scholars called to the debate who speak against the monopolies."
+  ],
+  "c04-p08": [
+   "三王 the Three Kings: the founding kings of the Xia, Shang and Zhou dynasties.",
+   "The subject of 扶之 'propped it up' and 定之 'made it steady' is not stated; I take it to be the kings."
+  ],
+  "c04-p09": [
+   "殷 Yin: another name for the Shang dynasty.",
+   "庠序 xiangxu: names of the schools of antiquity.",
+   "文 wen here is the cultured refinement of the Zhou; the Lord Grand Secretary sets it against 質 zhi, plainness, in passage 14."
+  ],
+  "c04-p10": [
+   "㓕 is a form of 滅, to die out.",
+   "自食禄之君子: 自 is read as 'even, starting from'; the gentlemen who drew salaries are the official class.",
+   "激轉 jizhuan: literally 'stirring and turning'. 'Spurred on by rivalry' is my guess at the sense.",
+   "充虚 'fill the empty': I take 虚 as an empty stomach."
+  ],
+  "c04-p11": [
+   "抱關擊柝: holding the gate bar and striking the wooden clapper of the night watch, a set phrase for the lowest posts in the state.",
+   "穡 se: to reap, here farming in general."
+  ],
+  "c04-p12": [
+   "同功: 功 is the 'work' of passage 3, where the clever do the work of a hundred men. The sense is that under fixed rank and pay neither could gain more than the other."
+  ],
+  "c04-p13": [
+   "The quotation is from the Book of Odes (詩 Shi), the poem 大田 Da tian in the section Xiaoya. Checked on 25 November 2026 at https://zh.wikisource.org/w/index.php?title=詩經/大田&oldid=8738377, which files it under 小雅‧甫田之什‧大田 and has the same words: 彼有遺秉，此有滯穗。伊寡婦之利。",
+   "利 here is what the widows glean. The chapter's key term 利 li is 'profit' everywhere else; only inside this quotation the English uses 'gain'.",
+   "秉 bing: a handful of cut stalks."
+  ],
+  "c04-p14": [
+   "湯 Tang: the founder of the Shang dynasty. 文 Wen: King Wen of Zhou.",
+   "乗弊: 乗 is a form of 乘, 'to ride on, follow upon'; 弊 is ruin or exhaustion.",
+   "一質一文: the idea that ages alternate between plainness and refinement."
+  ],
+  "c04-p15": [
+   "俗弊家法: as printed, 家法 means 'the law of a house', which does not fit. The parallel with the next passage seems to call for a verb of changing, and I have translated as if the text said 'the laws are changed'. This is a guess against the printed text. The Wikisource main-page text (https://zh.wikisource.org/w/index.php?title=鹽鐵論/卷01&oldid=11127048, read 25 November 2026; marked 25%, not proofread, base edition not named) reads 俗弊更法 'when customs decay, the laws are changed' here, which supports this reading. The mark stays because that text is not proofread."
+  ],
+  "c04-p16": [
+   "弊 as printed means 'abuse' or 'decay'. The next passage turns to the kinds of money, so I read it as 幣, money, which shares its sound element. If 弊 is kept, the line says 'abuses change with the age'."
+  ],
+  "c04-p17": [
+   "夏后 Xiahou: the rulers of the Xia dynasty.",
+   "玄貝 black cowries, 紫石 purple stones: as the text has them; I cannot say what objects are meant.",
+   "刀布 daobu: 刀 is knife-shaped money; 布 can be spade-shaped money or cloth used as money. I give 'spade money', but cloth is possible."
+  ],
+  "c04-p18": [
+   "山澤 shanze, mountains and marshes: the wild land outside the fields, where salt, iron and other resources are found.",
+   "刀幣 daobi: literally 'knife money', used here for money in general."
+  ],
+  "c04-p19": [
+   "冨 is a form of 富, rich."
+  ],
+  "c04-p20": [
+   "抱布貿絲 'carrying cloth to trade for silk' is a quotation from the Book of Odes, the poem 氓 Meng in the Airs of Wei (衛風). The Literati use it as an example of barter, so 布 is taken here as cloth. A second reader gives https://zh.wikisource.org/w/index.php?title=詩經/氓&oldid=2387052 as the Wikisource page for the poem; I tried five times on 25 November 2026 and the site refused each time ('too many requests'), so I have not read it.",
+   "市朝 shichao: the market place; the words can also mean 'market and court'.",
+   "巳 is printed for 已, 'and that was all'."
+  ],
+  "c04-p21": [],
+  "c04-p22": [
+   "僞 wei here means falsehood, including the forging of coin; it is not the 'deliberate effort' of the Xunzi."
+  ],
+  "c04-p23": [],
+  "c04-p24": [
+   "The Literati take up the Lord Grand Secretary's words 湯文繼衰 from passage 14 and turn them to their own case.",
+   "繼 is drawn as an image on the Wikisource page; the source file gives the character its alt text names (see the source file's glyphs field)."
+  ],
+  "c04-p25": [
+   "不改易 'made no reform' answers 革法易化 in passage 24: Tang and Wen reformed the laws and the people's ways, and the early Han did not. The sentence has one subject, the Han, throughout.",
+   "反本 'return to the root': bring the people back to farming. 'The people' is supplied.",
+   "以煎止燔: 煎 is to heat or fry, 燔 to burn; the English gives 'frying' for 煎 and 'burning' for 燔. The image is of curing heat with more heat."
+  ],
+  "c04-p26": [
+   "闇飾 anshi: 闇 'dark, unseen', 飾 'adorn'. I take it to mean that the people acquire good manners unawares. Doubtful."
+  ],
+  "c04-p27": [
+   "文帝 Emperor Wen: Emperor Wen of the Han, an earlier emperor of the reigning dynasty.",
+   "鐡 is a form of 鐵, iron; 煑 of 煮, to boil."
+  ],
+  "c04-p28": [
+   "吳王 the King of Wu: Liu Pi (劉濞), son of Liu Zhong, the elder brother of the Han founder Emperor Gao, and so the founder's nephew. Shiji 106 says so (吳王濞者，高帝兄劉仲之子也) and adds that Wu had a copper hill in Yuzhang commandery, where he cast coin, and that he boiled sea water for salt (吳有豫章郡銅山…煮海水為鹽). Read 25 November 2026 at https://zh.wikisource.org/w/index.php?title=史記_(維基文庫點校本)/卷106&oldid=13509646.",
+   "鄧通 Deng Tong: a favourite of Emperor Wen. Shiji 125: Emperor Wen gave him the copper hill of Yandao in Shu and let him cast his own coin (於是賜鄧通蜀嚴道銅山，得自鑄錢，「鄧氏錢」布天下). Read 25 November 2026 at https://zh.wikisource.org/w/index.php?title=史記_(維基文庫點校本)/卷125&oldid=13509798.",
+   "西山 the western hills: I take this to be Deng Tong's copper hill in Shu; the text does not say so."
+  ],
+  "c04-p29": [
+   "山東 Shandong, 'east of the mountains': the lands east of the passes that guard the capital region, not the modern province.",
+   "秦雍漢蜀: Qin and Yong, old names for the lands of the capital region in the north west; Han, read as the land of the Han river (Hanzhong); Shu, the western region centred on Chengdu.",
+   "鄧氏: 'the Deng family' or 'Master Deng', that is, Deng Tong.",
+   "錢布天下: I read 布 as the verb 'to spread'. It could also be the noun 'spade money', giving 'the coins and spade money of Wu and Deng filled the world'. The Shiji uses the same words as a verb of Deng Tong's coin: 「鄧氏錢」布天下, 'the Deng coins spread across the world' (Shiji 125, address in the note to passage 28).",
+   "姧 is a form of 姦, crooked."
+  ],
+  "c04-p30": [
+   "不反本何爲: literally 'not return to the root, do what?'; I read it as a rhetorical question."
+  ],
+  "c04-p31": [],
+  "c04-p32": [
+   "幣衆 'money many': either many kinds of money or plenty of money. I give 'many kinds', which fits the argument against a single coinage, but it is my choice.",
+   "財通: 財 cai is 'wealth', as in passages 7 and 10; here it is the goods and means that money moves about."
+  ],
+  "c04-p33": [
+   "白金龜龍 'white metal, tortoise, dragon': I take the tortoise and the dragon to be the designs on the pieces. The text does not say what the white metal was or which emperor issued it.",
+   "民多巧新幣: literally 'the people were much clever at the new money'. 'Faking' is supplied; the passages that follow are about false coin."
+  ],
+  "c04-p34": [],
+  "c04-p35": [
+   "水衝 as printed. I read 衝 as an error for 衡, giving 水衡 Shuiheng. The Wikisource main-page text (https://zh.wikisource.org/w/index.php?title=鹽鐵論/卷01&oldid=11127048, read 25 November 2026; marked 25%, not proofread, base edition not named) reads 水衡 here. The mark stays because that text is not proofread.",
+   "水衡 Shuiheng: the Shuiheng commandant (水衡都尉), set up in 元鼎二年 (115 BC), who ran the Shanglin park (上林苑) and also handled imperial property and coin casting (掌管上林苑，兼管皇室财物和铸钱). Read 25 November 2026 at https://zh.wikipedia.org/wiki/水衡都尉 (revision 83567190).",
+   "二官 'two offices' as printed. The Wikisource main-page text (oldid 11127048, as above) reads 三官 'three offices'. The English keeps the printed 'two' and marks it doubtful.",
+   "作吏近侵利: 作 may end the sentence before ('ordered to make them') or begin this one ('the officials who made them'). Vitruvian Manager's note on the source says these words were kept together on purpose. The Wikisource main-page text (oldid 11127048) reads 水衡三官作。吏匠侵利: 'the three offices of the Shuiheng were ordered to make them. The officials and artisans encroached on the profit'. It ends the first sentence at 作, as the English does, and has 匠 'artisans' where this print has 近. As printed, 近 is read as 'lately', which is doubtful; 'the officials and artisans' is the likely alternative.",
+   "式 shi: the prescribed standard of weight and form."
+  ],
+  "c04-p36": [
+   "𩔖 is a form of 類, kind.",
+   "物𩔖比之信故疑新: I divide it as 物類比之 'they compare things of a kind' and 信故疑新 'trust the old, doubt the new'. 'Coin' is supplied."
+  ],
+  "c04-p37": [
+   "The subject of 買 'buy' and 賣 'sell' is not stated; I take it to be the farmers of the passage before, cheated by the merchants.",
+   "疑或: 或 is read as 惑, confusion."
+  ],
+  "c04-p38": [
+   "以有法: I read 以 as 已, 'already'. Taken as printed it would mean 'by means of having laws'.",
+   "無增損於政 as printed: 'neither adds to nor takes from government'. The Wikisource main-page text (https://zh.wikisource.org/w/index.php?title=鹽鐵論/卷01&oldid=11127048, read 25 November 2026; not proofread) reads 故 for 政: 'makes no difference to how things were', that is, the laws have changed nothing. The English keeps the printed 政 and marks it doubtful, since neither text is proofread.",
+   "金錢: 'metal coin' or 'gold and coin'; I give 'metal coins', since the line is about casting false coin. In passages 17 and 21, which list kinds of money, 金錢 is taken as gold and coin.",
+   "The point seems to be that the state gains nothing in government by keeping the casting of coin to itself; this is my reading."
+  ],
+  "c04-p39": [
+   "擇錢 'choosing coins': refusing doubtful coins and taking only good ones.",
+   "用人 'users': I take it as the people who must pay and be paid in coin."
+  ],
+  "c04-p40": [
+   "The text names the Spring and Autumn. I could not identify these words in it and cannot say whether they come from the classic itself or from a commentary on it. A web search on 25 November 2026 for the words 算不及蠻夷則不行 also found no source. The Wikisource main-page text (oldid 11127048) punctuates the line as a quotation, as the English does.",
+   "算 suan: a count, a reckoning, or a levy by head; the sense here is doubtful.",
+   "蠻夷 Man and Yi: names for peoples outside the Chinese states, to the south and to the east."
+  ],
+  "c04-p41": [
+   "外 'outside' and 内 'within': I take them as the realm at large and the court's own domain; they may only mark two kinds of policy.",
+   "通民施: the chapter ends on the phrase of its first line (交幣通施)."
+  ]
+ },
+ "extras": {
+  "c04-p01": {
+   "djvuPages": [
+    34
+   ]
+  },
+  "c04-p02": {
+   "djvuPages": [
+    34
+   ]
+  },
+  "c04-p03": {
+   "djvuPages": [
+    34
+   ]
+  },
+  "c04-p04": {
+   "djvuPages": [
+    34
+   ]
+  },
+  "c04-p05": {
+   "djvuPages": [
+    34
+   ]
+  },
+  "c04-p06": {
+   "djvuPages": [
+    34
+   ]
+  },
+  "c04-p07": {
+   "djvuPages": [
+    34
+   ]
+  },
+  "c04-p08": {
+   "djvuPages": [
+    34
+   ]
+  },
+  "c04-p09": {
+   "djvuPages": [
+    34,
+    35
+   ]
+  },
+  "c04-p10": {
+   "djvuPages": [
+    35
+   ]
+  },
+  "c04-p11": {
+   "djvuPages": [
+    35
+   ]
+  },
+  "c04-p12": {
+   "djvuPages": [
+    35
+   ]
+  },
+  "c04-p13": {
+   "djvuPages": [
+    35
+   ]
+  },
+  "c04-p14": {
+   "djvuPages": [
+    35
+   ]
+  },
+  "c04-p15": {
+   "djvuPages": [
+    35,
+    36
+   ]
+  },
+  "c04-p16": {
+   "djvuPages": [
+    36
+   ]
+  },
+  "c04-p17": {
+   "djvuPages": [
+    36
+   ]
+  },
+  "c04-p18": {
+   "djvuPages": [
+    36
+   ]
+  },
+  "c04-p19": {
+   "djvuPages": [
+    36
+   ]
+  },
+  "c04-p20": {
+   "djvuPages": [
+    36
+   ]
+  },
+  "c04-p21": {
+   "djvuPages": [
+    36
+   ]
+  },
+  "c04-p22": {
+   "djvuPages": [
+    36
+   ]
+  },
+  "c04-p23": {
+   "djvuPages": [
+    36
+   ]
+  },
+  "c04-p24": {
+   "glyphs": [
+    {
+     "shown": "繼",
+     "imageAlt": "⿰糹⿱𢆶匹 -- 繼",
+     "image": "https://commons.wikimedia.org/wiki/File:SKQS_3516.svg",
+     "note": "The page shows this character as an image; the text here uses the character its alt text names."
+    }
+   ],
+   "djvuPages": [
+    36
+   ]
+  },
+  "c04-p25": {
+   "djvuPages": [
+    36
+   ]
+  },
+  "c04-p26": {
+   "djvuPages": [
+    36,
+    37
+   ]
+  },
+  "c04-p27": {
+   "djvuPages": [
+    37
+   ]
+  },
+  "c04-p28": {
+   "djvuPages": [
+    37
+   ]
+  },
+  "c04-p29": {
+   "djvuPages": [
+    37
+   ]
+  },
+  "c04-p30": {
+   "djvuPages": [
+    37
+   ]
+  },
+  "c04-p31": {
+   "djvuPages": [
+    37
+   ]
+  },
+  "c04-p32": {
+   "djvuPages": [
+    37
+   ]
+  },
+  "c04-p33": {
+   "djvuPages": [
+    37
+   ]
+  },
+  "c04-p34": {
+   "djvuPages": [
+    37
+   ]
+  },
+  "c04-p35": {
+   "djvuPages": [
+    37,
+    38
+   ]
+  },
+  "c04-p36": {
+   "djvuPages": [
+    38
+   ]
+  },
+  "c04-p37": {
+   "djvuPages": [
+    38
+   ]
+  },
+  "c04-p38": {
+   "djvuPages": [
+    38
+   ]
+  },
+  "c04-p39": {
+   "djvuPages": [
+    38
+   ]
+  },
+  "c04-p40": {
+   "djvuPages": [
+    38
+   ]
+  },
+  "c04-p41": {
+   "djvuPages": [
+    38
+   ]
+  }
+ },
+ "glossary": [
+  {
+   "original": "幣",
+   "reading": "bi",
+   "english": "money, currency",
+   "why": "The chapter's subject. The title's 錯 is doubtful (see the translator's note); 幣 is plain."
+  },
+  {
+   "original": "刀幣",
+   "reading": "daobi",
+   "english": "money (literally knife money)",
+   "why": "Used for money in general in passages 18 and 41 ('money'), and literally in passage 20 ('knife money')."
+  },
+  {
+   "original": "刀布",
+   "reading": "daobu",
+   "english": "knife money and spade money",
+   "why": "布 may also be cloth used as money; no English word covers both."
+  },
+  {
+   "original": "錢",
+   "reading": "qian",
+   "english": "coin",
+   "why": "Cast coin, as against shell, stone or metal by weight."
+  },
+  {
+   "original": "白金",
+   "reading": "baijin",
+   "english": "white metal",
+   "why": "A coinage named by its metal; the text does not say what the metal was."
+  },
+  {
+   "original": "施",
+   "reading": "shi",
+   "english": "exchange, giving and receiving",
+   "why": "No single English word; the chapter opens and closes on 通施, making exchange flow."
+  },
+  {
+   "original": "并",
+   "reading": "bing",
+   "english": "gather up, take into one's hands",
+   "why": "The government's word for private accumulation that the state must break up."
+  },
+  {
+   "original": "調",
+   "reading": "tiao",
+   "english": "adjust",
+   "why": "The ruler's work of balancing surplus and lack (passages 3 and 6); kept apart from 均 'even out' in passage 5."
+  },
+  {
+   "original": "財",
+   "reading": "cai",
+   "english": "wealth",
+   "why": "Set against 義 by the Literati (passages 7 and 10); in passage 32 the wealth that money moves about."
+  },
+  {
+   "original": "禄",
+   "reading": "lu",
+   "english": "salary, official pay",
+   "why": "The state's hold on its servants (passage 5) and the income of the official class (passage 10)."
+  },
+  {
+   "original": "式",
+   "reading": "shi",
+   "english": "the standard",
+   "why": "The prescribed weight and form of a coin, which the state's own mint failed to meet (passage 35)."
+  },
+  {
+   "original": "本",
+   "reading": "ben",
+   "english": "the root (farming)",
+   "why": "Both sides use it for farming as the basic occupation; 反本, return to the root, is the aim both claim."
+  },
+  {
+   "original": "利",
+   "reading": "li",
+   "english": "profit",
+   "why": "Distinct from 禮 li, ritual; the Literati set it against 德 and 義."
+  },
+  {
+   "original": "德",
+   "reading": "de",
+   "english": "virtue",
+   "why": "Moral force of character, honoured by the ancients in the Literati's account."
+  },
+  {
+   "original": "義",
+   "reading": "yi",
+   "english": "rightness",
+   "why": "As in every chapter (仁義 'humaneness and rightness', 禮義 'ritual and rightness')."
+  },
+  {
+   "original": "禮",
+   "reading": "li",
+   "english": "ritual, the rites",
+   "why": "The whole order of conduct and ceremony, not only ceremony; the Literati's remedy for failure."
+  },
+  {
+   "original": "質",
+   "reading": "zhi",
+   "english": "plain substance",
+   "why": "Paired with 文 in the theory that ages alternate between the plain and the refined."
+  },
+  {
+   "original": "文",
+   "reading": "wen",
+   "english": "refinement",
+   "why": "The cultured order of the Zhou; also the name of King Wen and Emperor Wen, which the English keeps apart."
+  },
+  {
+   "original": "僞",
+   "reading": "wei",
+   "english": "falsehood, forgery",
+   "why": "Here plain deceit and false coin, not the Xunzi's 'deliberate effort'. 'False' and 'falsehood' in passages 22, 23 and 38; 'forgery' in passage 30."
+  },
+  {
+   "original": "百姓",
+   "reading": "baixing",
+   "english": "the common people",
+   "why": "Literally 'the hundred surnames'."
+  },
+  {
+   "original": "山澤",
+   "reading": "shanze",
+   "english": "mountains and marshes",
+   "why": "The land outside the fields, with its salt, iron and other resources; the heart of the monopoly dispute."
+  },
+  {
+   "original": "征",
+   "reading": "zheng",
+   "english": "tax, levy",
+   "why": "To take a share of produce or trade for the state."
+  },
+  {
+   "original": "統一",
+   "reading": "tongyi",
+   "english": "one central control",
+   "why": "The government's claim that a single source of money keeps the people of one mind."
+  },
+  {
+   "original": "王者",
+   "reading": "wangzhe",
+   "english": "a true king",
+   "why": "The ruler who rules by virtue, the Literati's ideal."
+  },
+  {
+   "original": "天下",
+   "reading": "tianxia",
+   "english": "the world",
+   "why": "Literally 'all under Heaven'; given as 'the world' in every chapter."
+  },
+  {
+   "original": "大夫",
+   "reading": "dafu",
+   "english": "the Lord Grand Secretary",
+   "why": "The government's spokesman; kept as a role, as the text names him only by office."
+  },
+  {
+   "original": "文學",
+   "reading": "wenxue",
+   "english": "the Literati",
+   "why": "The scholars who argue against the monopolies; kept as a role."
+  }
+ ],
+ "source": [
+  34,
+  35,
+  36,
+  37,
+  38
+ ]
+}

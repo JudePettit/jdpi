@@ -1,0 +1,1337 @@
+{
+ "slug": "suwar-al-kawakib-columbia-ms-or-442",
+ "chapter": 40,
+ "lang": "fa",
+ "dir": "rtl",
+ "marks": "vm",
+ "pages": [
+  {
+   "n": 233,
+   "seg": 0,
+   "leafLabel": "f. 113r",
+   "leafMark": "[f. 113r]",
+   "canvas": 233,
+   "persian": "[f. 113r]\nصورت کلب اصغر چنانکه بر آسمان بینند\nجدول کواکب کلب متقدم که او را اصغر نیز خوانند بزیادت ⟨…⟩ بر آنکه در مجسطی است\nنامهای کواکب\nآن دو کوکب که بر گردن است و او مرزم است\nانک بر موخر صورت است و او شعری شامی و شعری غمیصاست\nجمله دو کوکب است از قدر اول ⟨?یکی⟩ و از قدر چهارم ⟨?ی⟩\nکواکب سفینه\nوآن چهل و پنج کوکب است از نفس صورت و خارج صورت هیچ کوکب مرصود نیست و کوکب اول متقدم دو\nکوکب است که بر طرف کشتی اند و او شمالی ترین کواکب این صورت است در پس کواکب کلب اکبر و از قدر پنجمست\nدر طرف شرقی مجره مماس دوم تالی همان ⟨?دو⟩ کوکب است از قدر سیم بعدش از اول در جانب مشرق زیاده از یک\nگز و او نزدیک مجره است بر جانب شرقی او سیوم شمالی دو کوکب متقارن است بر جنوب اول از اعظم قدر رابع و\nبطلموس مطلق از رابع آورده بعدش از اول در جنوب همان قدرست که میان اول و دوم چهارم بر جنوب سیم است بعدش\n⟨margin: از سیم مقدار بدستی از قدر پنجمست و بطلموس از قدر چهارم آورده و این هر دو کوکب\nبالا و ⟨?برمیش⟩ اند یعنی بادوان کشتی آن ⟨?برمیش⟩ که با کوثل دارد و کوثل موخر کشتی باشد پنجم\nشمالی دو کوکب است ⟨?ابر⟩ سیم و چهارم متقدم اند و هم ⟨?ح⟩⟩\nبر شکل ایشانند الا آنکه بعد میان این دو کوکب اندکی زیاده از بعد سیوم و چهارم باشد",
+   "table": {
+    "title": {
+     "persian": "جدول کواکب کلب متقدم که او را اصغر نیز خوانند بزیادت ⟨…⟩ بر آنکه در مجسطی است",
+     "english": "Table of the stars of the Preceding Dog, which they also call the Lesser, with an addition of ⟨…⟩ over what is in the Almagest"
+    },
+    "columns": "Right to left: a narrow empty column for the star's number, the wide column «نامهای کواکب» (Names of the stars), then four narrow ruled columns with no heads. Every number cell is empty. The sheet's seven cells a row are given; which of the sheet's columns is not ruled cannot be told.",
+    "total": {
+     "persian": "جمله دو کوکب است از قدر اول ⟨?یکی⟩ و از قدر چهارم ⟨?ی⟩",
+     "english": "In all, two stars: of the first magnitude ⟨?one⟩, and of the fourth magnitude ⟨?…⟩."
+    },
+    "cellNote": "Fourteen numeral cells (two rows of seven), all ⟨blank⟩ in both readings and on the picture (judge, crop). Tiny black marks in the narrow cells of the total line are specks, not numerals.",
+    "rows": [
+     {
+      "n": "1",
+      "persian": "آن دو کوکب که بر گردن است و او مرزم است",
+      "english": "The [one of the] two stars which is on the neck, and it is Mirzam",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩, direction ⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "note": "«دو» is clearly written although the verb is singular; [one of the] is not on the page. «مرزم» Mirzam, red; gloss wanted. Control: Ptolemy P 847, on the neck, magnitude 4 (vizier VizieR J/A+A/544/A31/ptolema); the cells are empty.",
+      "extra": {
+       "lastColumn": "⟨blank⟩"
+      }
+     },
+     {
+      "n": "2",
+      "persian": "انک بر موخر صورت است و او شعری شامی و شعری غمیصاست",
+      "english": "The one that is on the rear of the figure, and it is Shiʿrā Shāmī and Shiʿrā Ghumayṣā",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩, direction ⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "note": "«انک» is written without ه (judge, crop), the scribe's short form of آنکه (A; B «انکه»). A small red stroke after «شامی» is not a word (B wrote ⟨…⟩ for it; the judge records it here only). Control: P 848, magnitude 1; the cells are empty.",
+      "extra": {
+       "lastColumn": "⟨blank⟩"
+      }
+     }
+    ]
+   },
+   "picture": {
+    "description": "Above the table, a dog painted pale pink, walking to the right with its head on the right, mouth open showing teeth, tail curled up over its back; inked and painted, with two red star dots (neck or shoulder, root of the tail) and a red smear on the flank. It is the mirror image of the blue dog on 232. No black label.",
+    "caption": {
+     "persian": "صورت کلب اصغر چنانکه بر آسمان بینند",
+     "english": "The figure of the Lesser Dog as seen in the sky",
+     "colour": "red"
+    },
+    "labels": []
+   },
+   "margins": [
+    {
+     "where": "left margin, three lines written upward (read turned a quarter turn counter-clockwise), beginning at a red caret level with the end of line 12; it supplies the passage between «بعدش» (line 12) and «بر شکل ایشانند» (line 13), and is placed there in the Persian and the English",
+     "persian": [
+      "از سیم مقدار بدستی از قدر پنجمست و بطلموس از قدر چهارم آورده و این هر دو کوکب",
+      "بالا و ⟨?برمیش⟩ اند یعنی بادوان کشتی آن ⟨?برمیش⟩ که با کوثل دارد و کوثل موخر کشتی باشد پنجم",
+      "شمالی دو کوکب است ⟨?ابر⟩ سیم و چهارم متقدم اند و هم ⟨?ح⟩"
+     ]
+    }
+   ],
+   "catchword": "",
+   "notes": [
+    "Leaf mark: pencil 113 at the top left.",
+    "Table title: the name is «کلب متقدم», the Preceding Dog, with «اصغر» as its other name. The gap after «بزیادت» holds short red strokes; nothing is read and no value is supplied. «بر آنکه» spaced as standard Persian (A «برانکه»).",
+    "Total line (third reading, 4 December 2026): the red after «اول» is «یکی» (both readers, both doubtful). The red after «چهارم»: A ⟨?ی⟩, B ⟨?یکی⟩, the third reader, blind, ⟨?ے⟩, sure of the shape: one red stroke with a small hook at its upper end, turning back along the base line like a returned final ی, with no dots, no second letter and no ک stroke (the judge's crop also shows no ک). Settled for A and the third reader as the single letter ی; it stays ⟨?ی⟩ because neither could tell what it stands for, and the English leaves it ⟨?…⟩. The third reader notes that the red mark after «اول» is a similar ی-like stroke with a red dot below it, and that both may be a short sign for «یکی» (one); that is an inference only and is not adopted. Control (after settling): the control has one star of the fourth magnitude (Ptolemy P 847, magnitude 4, VizieR J/A+A/544/A31/ptolema; two stars in the list of the 48 figures in al-Sufi's order used for checking). Taken as an abjad numeral, ی is 10, which cannot stand here and differs from the control; taken as a short sign for 'one' it agrees. Reported, not corrected.",
+    "Line 9 «پنجمست»: raised at the line end; A read «پنجمست», B ⟨?پنجست⟩. Both mean 'it is of the fifth'; the fuller form is kept, as the scribe writes پنجم in the margin («پنجمست», crop).",
+    "Line 10 «⟨?دو⟩»: both readers see letters like «ده»; kept doubtful.",
+    "Line 12 «بطلموس مطلق از رابع» (judge, crop): no ی tooth in «بطلموس» (style sheet §1, rule 2); one alif only between ق and ز, so «مطلق از» (A); B «مطلقا». «همان قدرست» joined (e09).",
+    "Line 13 «ایشانند» (judge, crop): the letters are «ایشانند» (A); B «ایشان».",
+    "Margin, line 1 (judge, rotated crops): «از سیم مقدار بدستی از قدر پنجمست»; there is no «و» after «بدستی» (A; B added و).",
+    "Margin, line 2, start (judge, crop): «بالا و» then the disputed word; the «و» is written (A); B read «بالا بر متن».",
+    "Margin, line 2, the word «⟨?برمیش⟩» twice (third reading, 4 December 2026): A read «برمیش» (barmīsh) both times; B read «بر متن» and then «بر متنش» ('on the body', 'on its body'); the third reader, blind, read «برمنش» (probable) the first time and «⟨?ب⟩رمنش» (probable) the second: ب joined to ر, a closed م, one tooth with a dot above, and ش with its dots run into one blob above; in the second the ب is a ر-stroke whose head may hide the tooth, with one dot below. Settled against B: two of the three readers see one word with a single tooth between م and ش, not «متن». A and the third reader differ only in the dot of that tooth (below, ی, in A; above, ن, in the third, where the dot may also belong to ش), so the word stays ⟨?برمیش⟩, with «برمنش» as the other reading (§1, rule 3). The same word stands on 234 line 5. Note that 234 line 4 has a clear «متن». The English keeps ⟨?barmīsh⟩ (gloss wanted). No control bears on the word. The third reader adds that «بالا» before the first begins with a closed loop like «مالا», and that the «و» after it could be ر; the judge's «بالا و» is kept.",
+    "Margin, line 2 «بادوان»: written so (both readers); kept as the scribe's spelling and translated 'sail' (235 line 13 has «بادبانها», sails). A wrote ⟨?بادبان⟩.",
+    "Margin, line 2 «کوثل» (judge, crop): the second «کوثل» clearly carries three dots; by the style sheet's one way of writing the word is written کوثل everywhere in this batch (A wrote «کوتل»). Transliterated kawthal; the text itself explains it here as 'the rear of the ship' («موخر کشتی»), while 234 line 17 explains it as 'the head of the ship' («سر کشتی»). Both are kept as written (B's note).",
+    "Margin, end of line 2: the red word is «پنجم» (judge, rotated crop: a tooth, a ج-shaped loop and م), the ordinal of the fifth star, written at the end of the line as the scribe does with ordinals. A read ⟨?صح⟩ (the copyist's sign), B «پنجم». Settled for B; the margin thus begins the fifth star: 'The fifth is the northern of two stars...'.",
+    "Margin, line 3 «⟨?ابر⟩» (third reading, 4 December 2026): between «است» and «سیم» the ink shows ا and «بر». Three readings: A «ازبر» (perhaps برابر, 'opposite'), B «که بر», the third reader ⟨?ا بر⟩, perhaps ⟨?اکبر⟩, cannot tell (a free ا; a longer slanting stroke above it that is either a ک or a descender from the line above; then ب with its dot joined to ر). All three differ: not settled; the English leaves it ⟨?…⟩.",
+    "Margin, line 3, last sign «⟨?ح⟩»: a single ح-shaped mark (both readers); perhaps a sign, not a word.",
+    "Words chosen: بدستی span; گز cubit; مماس touching; کشتی ship; طرف tip; متقارن close together; بادوان sail; کوثل kawthal; برمیش barmīsh (if the reading stands; gloss wanted).",
+    "Control (after reading): forty-five stars and none outside agree with the list of the 48 figures in al-Sufi's order used for checking. Magnitudes as read: star 1 fifth (P 849: 5), star 2 third (P 850: 3), star 3 greater fourth with Ptolemy 'fourth without qualification' (P 851: 4), star 4 fifth with Ptolemy 'fourth' (margin; P 852: 4) (VizieR J/A+A/544/A31/ptolema). No disagreement in the magnitudes; for the red sign in the total line see the note on the total line.",
+    "[Editor, 4 Dec 2026: The table of the Lesser Dog stands at the top of this page; the chapter of the Ship («کواکب سفینه») begins below it and is placed with the Ship.]"
+   ]
+  },
+  {
+   "n": 234,
+   "seg": 0,
+   "leafLabel": "f. 113v",
+   "leafMark": "[f. 113v]",
+   "canvas": 234,
+   "persian": "[f. 113v]\nو بعد چهارم پنجم از در جانب مغرب مقدار یک گز باشد و از اصغر قدر پنجم است و بطلموس از\nقدر چهارم آورده ششم جنوبی همان دو کوکب است و بر جنوب پنجم است از اعظم قدر چهارم\nو بطلموس از قدر سیوم آورده و کوکب سیم که مطلقا از چهارم آورده ازو بزرگتر است بعدش\nاز پنجم در جنوب دو ثلث گزی باشد و او هم بر میانه متن است و ایشان بجنوب مایلتر از سیم\nو چهارم اند هفتم متقدم سه کوکب است که بر راستی یکدیگر اند بهم نزدیک در زیر ⟨?برمیش⟩ بر جنوب\nششم و از قدر چهارم است بعد او از ششم کمتر از یک گز باشد و از هژدهم صورت\nکلب یعنی آن کوکب روشن که بر دنبال است در شمال و مشرق مقدار یک گز ⟨?یا⟩ و نیم هشتم\nدر پس هفتم است بعدش ازو در مشرق کمتر ازو یک گز و از قدر چهارمست نهم ملاصق\nهشتم است و ازو اندکی بشمال و مشرق مایل و ⟨?هشتم⟩ بسبب او مضاعف شده و از\nقدر پنجم است و بطلموس از چهارم آورده او در میان هفتم و هشتم است بر دو بعد\nمتساوی دهم ⟨above the line: ⟨?هشتم⟩⟩ در ⟨?پس⟩ هشتم است هم بر نسق آن سه کوکب بعدش از هشتم در مشرق مقدار\nیک گز و نیم و از اصغر قدر چهارم است و بطلموس مطلقا از چهارم آورده و او به پنجم نزدیک\nتر است و این کواکب یعنی از سیم تا دهم در میان مجره اند در پس کوکب هژدهم کلب ⟨above the line: ⟨?آنکه⟩⟩ بر\nدنبال است یازدهم در پس هژدهم کلب است اندکی ازو جنوبی تر و نزدیک است بکناره\nغربی مجره از اصغر قدر پنجم و بطلموس از چهارم آورده بعدش از هژدهم کلب زیاده\nاز یک گز باشد دوازدهم بر جنوب یازدهم است و دور ازو میان هر دو نزدیک سه گز\nاز قدر سیم است و هر دو بر آن جنوب اند که کوثل یعنی سر کشتی بران ⟨?بنشیند⟩ و او مضاعفست\nچه نزدیک باو کوکبی ملاصق اوست سیزدهم میان یازدهم و دوازدهم است و از ایشان\nبمشرق مایل و او بر جنوب یازدهم است از قدر پنجم و بر ⟨?وسط⟩ کوثل است یعنی ⟨?روی⟩\n⟨…⟩ کسی که بر آنجا نشیند و بیازدهم مایلتر است بعدش از یازدهم در جنوب و مشرق دو گز و نیم\nباشد چهاردهم بر جنوب سیزدهم است هم از قدر پنجم و در پس دوازدهم است\nهم بر ⟨?حرف⟩ کوثل و با سیزدهم و دوازدهم بر شکل مثلثی است که متساوی الساقین ⟨?اند⟩\nسر مثلث دوازدهم ⟨?که⟩ روشن تر است و دو که کم رنگ تر اند بر قاعده اند بعدش از\n⟨catchword: ⟨?سیزدهم⟩⟩",
+   "table": null,
+   "catchword": "⟨?سیزدهم⟩",
+   "notes": [
+    "Leaf mark: no pencil number on this verso; it follows 113 on 233: [f. 113v].",
+    "Line 1: small black marks like «۲» stand above «چهارم» (two), «پنجم» and «از»; they look like a copyist's marks to change the order of the words. The Persian is written as it stands ('the distance of the fourth, the fifth, from'); the English gives the order the sense needs, marked ⟨?⟩. «از در جانب» is as written.",
+    "Line 3 «ازو بزرگتر» (judge, crop): «ازو», no ی (B); A «از وی». Same meaning.",
+    "Line 4 «بر میانه متن» (judge, crop): the word after «میانه» is the short «متن», not «کشتی» (B; A read «کشتی»). Translated 'on the middle of the body (matn)'. This changes the wording; the picture settles it.",
+    "Line 5 «⟨?برمیش⟩» (crop; third reading, 4 December 2026): A «برمیش», B «بر متنش», the third reader, blind, «برمنش», probable (ب joined to ر, a closed م, one tooth whose dot is not seen separately, ش with three dots above, then a space and «بر جنوب»). Settled against B as in the 233 margin: one word with one tooth between م and ش; it stays ⟨?برمیش⟩ for the dot of that tooth (ی in A, ن in the third reading).",
+    "Line 7 «⟨?یا⟩»: a tiny mark like «یا» between «گز» and «و نیم», smaller and fainter than the text; A transcribed it, B did not. Kept doubtful and not translated.",
+    "Line 8 «کمتر ازو یک گز» (judge, crop): written «ازو» (B); A «از». Translated 'less than one cubit'.",
+    "Line 9 «⟨?هشتم⟩»: both readers; the letters are teeth with dots and a final م; kept doubtful.",
+    "Line 11 (crop; third reading, 4 December 2026): small writing above «در» reads like «هشتم» (B; A did not record it): ⟨above the line: ⟨?هشتم⟩⟩. The word after «در»: A «پس» (behind), B «پیش» (ahead), the third reader, blind, ⟨?پس⟩, probable: a short tooth and a long open bowl with three short marks above the tooth, no single dot of ن and no ی dots below, so not «پیش» and less likely «بین». Settled for A and the third reader: «پس»; it stays marked ⟨?پس⟩ because the third reader marked it so (the three marks stand above, where پ does not carry its dots). Control (after settling): Ptolemy has the tenth star at longitude 104° 0′ and the eighth at 99° 20′ (P 858, P 856, VizieR J/A+A/544/A31/ptolema), so the tenth follows the eighth; this agrees with 'behind' and with 'toward the east' later in the line. No disagreement.",
+    "Line 12 «مطلقا»: ق joined to a final ا, then «از» (B); A «مطلق».",
+    "Line 13: above «کلب» at the line end stands a small word like «آنکه» (B; seen on the half picture); A read «که» in the line. Same meaning.",
+    "Line 16 «دور»: both readers (A doubtful); 'far'.",
+    "Line 17 «جنوب»: clearly «جنوب» (both readers; B doubted it on sense). «کوثل» with dots as on 233. «سر کشتی» clear (A had it doubtful). «⟨?بنشیند⟩»: A «بنشیند», B «نشینند»; the letters after «بران» are broken by a gap; kept doubtful. «مضاعفست» joined (B).",
+    "Line 19 «⟨?وسط⟩» (crop; third reading, 4 December 2026): three readings: A «موضع» (place), B «وسط» (middle), the third reader, blind, «بروش» (possibly «برومش»), probable: after «و», ب with its dot joined to ر, then و, a small filled loop (most likely the three dots of ش run together) and the ش teeth, with no second ر; so the third reader takes the ink after «و» as one word, «بروش», not «بر» and a separate word. All three differ: not settled; it stays ⟨?وسط⟩ as the judge left it, with ⟨?middle⟩ in the English only as the reading to be tested. The third reader's «بروش» is the group read on 235 line 5. No control bears on it.",
+    "Lines 19 to 20 «یعنی ⟨?روی⟩ ⟨…⟩ کسی»: line 19 ends «یعنی رو»; line 20 begins with a cut shape before «کسی», as B saw; A read «روی» and «کسی» with nothing between. The shape is kept as ⟨…⟩. «نشیند» (A; B «نشینند»).",
+    "Line 22 «⟨?حرف⟩» (crop; third reading, 4 December 2026): three readings: A ⟨?بروش⟩, B «حرف» (edge), the third reader, blind, ⟨?طرف⟩, cannot tell (letters like «ورفی» or «ورقی»: a small open loop with no ط upright on it, unlike the scribe's «طرف» on 235 line 17; a descending ر; a second loop with a mark above it; a deep returning bowl). All three differ: not settled; it stays ⟨?حرف⟩, English ⟨?edge⟩. The raised word after «الساقین»: A ⟨?اند⟩, B unread above the line; kept ⟨?اند⟩, not translated.",
+    "Line 23 «کم رنگ تر» (judge, crop): after «که» stand a small loop (م) and «رنگ», so «کم رنگ تر», 'paler' (A). B read «تاریک تر» ('darker'); the letters do not allow it. The word under the blot after «دوازدهم» shows «که» (B ⟨?که⟩; A ⟨…⟩).",
+    "Spelling: «بطلموس» throughout (no ی tooth; style sheet §1); A wrote «بطلمیوس».",
+    "Catchword at the lower left: only «…زدهم» is clear; ⟨?سیزدهم⟩ (both readers). 235 begins «سیزدهم».",
+    "Words chosen: ملاصق adjacent; مضاعف double; نسق order; کناره edge; ساق leg (of a triangle); قاعده base; ضلع side; متن body (matn); کوثل kawthal.",
+    "Control (after reading), magnitudes against Ptolemy (VizieR J/A+A/544/A31/ptolema): 5 lesser fifth, Ptolemy fourth (P 853: 4); 6 greater fourth, Ptolemy third (P 854: 3); 7 fourth (P 855: 4); 8 fourth (P 856: 4); 9 fifth, Ptolemy fourth (P 857: 4); 10 lesser fourth, Ptolemy fourth (P 858: 4); 11 lesser fifth, Ptolemy fourth (P 859: 4); 12 third (P 860: 3); 13 fifth (P 861: 5); 14 fifth (P 862: 5). All agree; no disagreement to report.",
+    "[Editor, 4 Dec 2026: The sentence at the foot runs on to image 235; read the two as one.]"
+   ]
+  },
+  {
+   "n": 235,
+   "seg": 0,
+   "leafLabel": "f. 114r",
+   "leafMark": "[f. 114r]",
+   "canvas": 235,
+   "persian": "[f. 114r]\nسیزدهم در جنوب و مشرق مقدار دو گز باشد و آن ضلع که میان او و دوازدهم است\nاز دو ساق مثلث اندکی کوتاه تر است پانزدهم و شانزدهم در پی چهاردهم اند و نزدیک\nباو و از قدر چهارم و ازشان پانزدهم شمالی تر است بعدش از چهاردهم نیم گز باشد\nو شانزدهم پس پانزدهم است و اندکی ازو جنوبی تر میان ایشان کمتر از یک گز بچشم\nدیدار و هم ⟨?بروش⟩ کوثل اند هفدهم کوکبی روشن است در پس شانزدهم و هم ⟨?بروش⟩ کوثل است\nاز قدر دوم بر جنوب مجره مماس کناره او و از بیرون بعدش از شانزدهم زیادت از دو گز\nهژدهم و نوزدهم دو کوکب تاریکند بیکدیگر نزدیک از قدر پنجم در زیر آن کوکب روشن\nنزدیک باو و ازیشان هژدهم متقدم است و جنوبی تر و نوزدهم تالی است بعد او از\nکوکب روشن مقدار بدستی و از هژدهم مقدار یک گز بیستم و بیست و یکم بالاء هفدهم اند که\nروشن اند و نزدیک باو و هر دو مماس کناره مجره اند اما از داخل و مقدم بیستم است و\nتالی بیست و یکم بعد هر یکی از کوکب روشن یعنی هفدهم مقدار بدستی باشد و هر دو از قدر\nپنجم اند بیست و دوم شمالی سه کوکب است که هر سه از قدر چهارم اند در پس هفدهم که ⟨?روشن⟩\nاست و بر ⟨?تیرشمات⟩ یعنی بادبانها اند و بر اصل دقل یعنی سر کشتی و بر کناره شرقی مجره اند\nو در طول و عرض ایشان خطایی است چه بر آسمان بخلاف آنند که بر کره می افتند\nبیست و سیوم بر جنوب بیست و دوم است در میان مجره بعدش ازو مقدار دو گز بیست و\nچهارم بر جنوب بیست و سیم است و اندکی در پیش او بعدش ازو مقدار دو گز بیست و\nپنجم و بیست و ششم دو کوکب متقارن اند از اکبر قدر چهارم و شمالی تر بیست و پنجم است و بر طرف ⟨?ع⟩\nمجره است و دیگر یک خارج مجره است نزدیک مجره بعد میان هر دو نیم گز باشد و بر جنوب\nبیست و سیم و چهارم اند بیست و هفتم و بیست و هشتم دو کوکب اند بر پهنا از جانب شمال بیست و\nسیم است و بیست و چهارم و ازیشان ⟨?دو ر⟩ میان دقل یعنی سر کشتی و شمالی تر بیست و هشتم ا\nو مماس کناره تالی مجره است از خارج ⟨?بیست و نهم⟩ بر جنوب اوست داخل مجره بعد\nمیان هر دو یک گز باشد و هر دو از قدر چهارم اند و بطلموس از سیم آورده بیست و نهم\nو سی ام دو کوکب متقارن اند بر طرف دقل بر ⟨?شمال⟩ ⟨?بیست⟩ ⟨?و سیم⟩ هر دو از اصغر قدر چهارم",
+   "table": null,
+   "catchword": "",
+   "notes": [
+    "Leaf mark: pencil 114 at the top left.",
+    "Line 3 «ازشان»: written as on 232, with no ی tooth (A; B «ازیشان»).",
+    "Line 4: one word only, «پس», stands between «شانزدهم» and «پانزدهم» (A); B read «⟨?نیز⟩ پس». Settled for A.",
+    "Lines 4 to 5 «بچشم دیدار» (judge, crops): the last word of line 4 is «بچشم» (A), not «پنجم» (B); line 5 begins «دیدار» (both). 'To the sight of the eye'.",
+    "Line 5 «⟨?بروش⟩» twice (crops; third reading, 4 December 2026): the judge saw one word after «هم», «بروش». A read «بر ⟨?بروش⟩» (an extra بر), B «بر روش» (rawish, 'course'; two ر, only one written); the third reader, blind, read the second «بروش», probable (ب with one dot below joined to ر, و, ش), and the first ⟨?بروش⟩, unable to tell «روش» from «بروش» (one ر-shaped stroke whose head may hide a ب tooth, no dot below); in both there is only one ر, so neither is «بر روش». Second: settled for A and the third reader as «بروش»; it stays ⟨?بروش⟩ because A was unsure. First: the third reader cannot tell, so not settled; it stays ⟨?بروش⟩. The word's meaning is not known, so the English leaves both ⟨?…⟩ (gloss wanted). The third reader also read this group on 234 line 19. No control bears on it.",
+    "Line 6 «او و از بیرون»: «او» and «واز» are both written (A; B left out و).",
+    "Line 9 «هفدهم» (judge, crop): after «بالاء» the word is ه, a ف-shaped loop, د ه م, so «هفدهم» (A). B read «هژدهم» ('eighteenth'); no ر-shape stands there. This changes the meaning; the picture settles it.",
+    "Line 10 «داخل» and «مقدم» (judge, crop): «اما از داخل», 'but from inside' (A); B read «در طول» ('in longitude'), which the letters (د, a short upright, خ, ل) do not give. «مقدم» has no ت tooth (B; A «متقدم»): translated 'the one ahead'. A small raised «و» ends the line (A).",
+    "Line 12 «شمالی» (judge, crop): after the red ordinal the word has a closed م loop: «شمالی», 'northern' (A). B read «تالی» ('following'). Settled for A.",
+    "Line 12, last word «⟨?روشن⟩»: the letters are «ردس» or «روس»; A read روشن, B left it unread. Kept doubtful.",
+    "Line 13 «⟨?تیرشمات⟩» (crop; third reading, 4 December 2026): the letters are like «تیرشمات» or «تر یشمات». Three readings: A ⟨?تیرشمات⟩, B unread (shape «تر تیبنات»), the third reader, blind, ⟨?تینات⟩, cannot tell (by the dots [ت/ن][ب/ی][ن/ت] ا ت, with a stray red dot above). All three differ: not settled; it stays ⟨?تیرشمات⟩. The text explains the word as «بادبانها», the sails. Gloss wanted.",
+    "Line 13 «دقل» (judge, crop): clearly د ق ل (A); B read «کوثل». The same on lines 20 and 23. The text explains «دقل» as «سر کشتی», the head of the ship. Settled for A.",
+    "Line 13 «شرقی»: drawn out with a long stroke (both readers; B doubtful).",
+    "Line 14 «می افتند» (judge, crop): ا ف ت ن د (A); B «می آید».",
+    "Line 16 «در پیش او بعدش»: «او» (A); B «اوست».",
+    "Line 17, end (crop and the half picture; third reading, 4 December 2026): the line ends «و بر طرف» and a small raised letter. A read «طرف ⟨?غربی⟩», B «⟨?داخل⟩» without «طرف»; the third reader, blind, «و بر طرف ⟨?ع…⟩», sure of «بر طرف», the raised letter probably ع (an open hook with a tail sweeping down to the left, no dot above, so ع rather than غ), with nothing after it on the line: perhaps the start of a word not finished. «طرف»: settled for A and the third reader. The raised letter: all three differ, so not settled; the Persian now gives only what is on the page, ⟨?ع⟩, and the English leaves it ⟨?…⟩: 'on the ⟨?…⟩ side of the Milky Way', as «در طرف شرقی مجره» on 233 line 9 is 'on the eastern side of the Milky Way'. A's ⟨?غربی⟩ (western) would need letters that are not written. No control bears on it.",
+    "Line 18 «دیگر یک»: one ی only after ر (A; B «دیگری ⟨?یک⟩»).",
+    "Line 19: the red ordinals «بیست و هفتم و بیست و هشتم» are faded but read; line 19 ends «شمال بیست و».",
+    "Line 20 «ازیشان ⟨?دو ر⟩ میان» (crops; third reading, 4 December 2026): «ازیشان» has a tooth before س (A; B «از ⟨?شمالی⟩»). After it: A «دو در» (two in), B «⟨?دورتر⟩ بر» (further, on), the third reader, blind, «دو ر», sure of the ink: an angled د, و, then one separate ر, with no second د (perhaps meant for «دو در»). All three differ: not settled. The Persian now gives the ink as the judge and the third reader saw it, ⟨?دو ر⟩; «در» (in) is not on the page, so 'in' stands in square brackets in the English (§4, rule 7), and the lone ر is left ⟨?…⟩. Line 20 ends with a single «ا» after «هشتم» (A); B read ⟨?است⟩.",
+    "Line 21 «و مماس کناره تالی» (judge, crop): «ومماس» with two م loops (B; A «تماس»), and «تالی», 'following', with no م loop (B; A «شمالی»). Settled for B in both. «اوست داخل» with no «در» (crop; A).",
+    "Line 21, red ordinal «⟨?بیست و نهم⟩» (crop; third reading, 4 December 2026): A ⟨?بیست و هفتم⟩ (from the sense), B ⟨?بیست و نهم⟩, the third reader, blind, «بیت و نهم», probable: a long red ب-ت stroke with one red dot below and a red mark above, a small red و, then a short faded group with one dot above at its start (ن), a small ه and the tail of final م, with no room for the ف and ت of «هفتم». Settled for B and the third reader: twenty-ninth; it stays ⟨?بیست و نهم⟩ because B was unsure (the third reader writes the first word «بیت», without the teeth of س; the spelling is not changed on one reading). Control disagreement, reading kept: the passage describes the second star of the pair named on line 19 (27 and 28), and Ptolemy puts P 875 (the 27th, latitude 51° 50′ south) south of P 876 (the 28th, 49° 0′ south), while P 877 (the 29th) is at 43° 20′ south (VizieR J/A+A/544/A31/ptolema), so the control points to 'twenty-seventh' here. Reported, not corrected.",
+    "Line 22, red at the end, in the margin (judge, crop): «بیست و نهم», with «و نهم» stacked above «بیست» (A ⟨?بیست و نهم⟩; B unread). Settled. With «و سی ام» at the start of line 23, 'the twenty-ninth and the thirtieth'.",
+    "Line 23 (crop; third reading, 4 December 2026): after «بر طرف دقل», A «⟨?برشمالی⟩ ⟨?بیست⟩ ⟨?و سیم⟩» ('on the north of the twenty-third'), B «بر ⟨?شمال⟩ ⟨…⟩ است و ⟨…⟩», the third reader, blind, «⟨?برشال⟩ ⟨?امست⟩ وسیم», sure only of «وسیم»: an undotted tooth joined to ر, ش, ا and final ل with no م loop (so «شال», not «شمال»); then ا, a small closed loop, س and final ت («امست», which may be «است» with an extra loop). «و سیم»: settled for A and the third reader; it stays ⟨?و سیم⟩ because A was unsure. «⟨?شمال⟩» and «⟨?بیست⟩»: the third reader cannot tell, so not settled; they stay doubtful, and the English 'of the twenty-third' stands only as A's reading to be tested (B and the third reader point rather to «است», 'is'). Control (after settling): Ptolemy puts the 29th and 30th (P 877, P 878, 43° 20′ and 43° 30′ south) north of the 23rd (P 871, 55° 40′ south) (VizieR J/A+A/544/A31/ptolema); this agrees with A's sense but settles nothing. The sentence runs on to 236.",
+    "Line 10 «که روشن اند»: plural on the page; the English keeps it and marks [as written].",
+    "Spelling: «بطلموس» (crop: no ی tooth); A wrote «بطلمیوس».",
+    "Words chosen: تاریک dark; بدستی span; دقل daqal; بادبان sail; خطا error; بر پهنا across the breadth; مماس touching; داخل / خارج inside / outside; مقدم the one ahead; تالی following.",
+    "Control (after reading), magnitudes against Ptolemy (VizieR J/A+A/544/A31/ptolema): 15 and 16 fourth (P 863, 864: 4); 17 second (P 865: 2); 18 and 19 fifth (P 866, 867: 5); 20 and 21 fifth (P 868, 869: 5); 22, 23, 24 fourth (P 870 to 872: 4); 25 and 26 greater fourth (P 873, 874: 4); 27 and 28 fourth, 'Ptolemy gave third' (P 875, 876: 3); 29 and 30 lesser fourth (P 877, 878: 4). All agree. The one disagreement is the red ordinal on line 21 (above).",
+    "[Editor, 4 Dec 2026: Two lines carry \"twenty-ninth\": line 21 (red, doubtful) and line 22 (settled). The control points to \"twenty-seventh\" on line 21; the reading is kept and the disagreement reported, not corrected.]",
+    "[Editor, 4 Dec 2026: The sentence at the head of this page continues from image 234; the sentence at the foot runs on to image 236; read the two as one.]"
+   ]
+  },
+  {
+   "n": 236,
+   "seg": 0,
+   "leafLabel": "f. 114v",
+   "leafMark": "f. 114v",
+   "canvas": 236,
+   "persian": "[f. 114v]\nو بطلموس مطلقا از چهارم آورده و ایشان بقدر پنجم نزدیکتر اند و متقدم بیست و\nنهم است و تالی سی ام میان هر دو یک بدست باشد و میان هر یکی ازیشان و بیست\nششم مقدار سه گز {سی و یکم} کوکبی روشن است از قدر دوم در پس بیست و سیوم\nو بیست و چهارم و خطی مستقیم که ازو بهفدهم روشن کشد میان هر دو بگذرد {سی}\n{و دوم} بر شمال سی و یکم است و ازو مشرقی تر و ازیشان هر یکی داخل مجره است\nو دیگر خارج و کنار شرقی مجره میان هر دو میگذرد و بعد میان ⟨?هر دو⟩ در شمال و مشرق\nزیاده از سه گز باشد و او از اصغر قدر سیم است و بطلموس از اصغر دوم آورده\n{سی و سیوم} در پس هفدهم است که روشن است و ازو بجنوب مایل و از اعظم قدر\nچهارم است و بطلموس مطلقا آورده و بران چوب است که ⟨…⟩ بران ⟨…⟩ و خطی\nکه ازو بهفدهم کشد که روشن است میان هژدهم و نوزدهم که تاریکند بگذرد و بعدش\nاز هفدهم در جنوب و مغرب مقدار پنج گز باشد {سی و چهارم} در پس سی و سیم است و مایل\nازو بجنوب بعدش ازو مقدار سه گز و از قدر ششم است و او کوکبی مضاعف است\nچه ملاصق او کوکبی خرد است که باو مضاعف شده است {سی و پنجم} در پس سی و چهارم\nاست و از قدر دوم است بعدش از سی و چهارم که تاریک است مقدار دو گز باشد\nو با سی و چهارم و سی و سیم بر خطی است اندک خمیده و پشت خم با جنوب دارد و چون\nتامل کنیم هژدهم را که بر دنبال کلب است با دوازدهم ازین صورت که مضاعف است\nو با سی و سیم و سی و چهارم و سی و پنجم بر خطی مقوس باهم و پشت قوس با جنوب و مشرق\nباشد {سی و ششم} بر جنوب سی و پنجمست متاخر ازو بران چوب که بنیاد کشتی\nباشد از قدر چهارم و بطلموس از قدر دوم آورده بعدش ازو مقدار چهار گز\nباشد {سی و هفتم} در پس سی و ششم باشد و با سی و پنجم و سی و ششم بر مثلثی قایم\nزاویه باشد و سی و ششم بر زاویه قایمه است و از قدر سیم است بعدش از سی و\nششم زیاده از بعد سی و پنجم است بالای سی و هفتم بر بعد یک گز کوکبی سحابی است\n{سی و هشتم} در پس سی و هفتم است و از قدر سیم است بعدش از سی و هفتم مقدار",
+   "table": null,
+   "margins": "No marginal notes. Pen marks and blots at the foot, left; not writing. No pencil leaf number (a verso).",
+   "catchword": "⟨catchword: چهار⟩",
+   "notes": [
+    "Judged from readers A and B on the half-pictures and crops enlarged two and three times. Words in curly brackets {…} are red: the ordinals of the 31st to 38th stars; the 32nd is split over lines 4 and 5.",
+    "Third reading (blind, 4 December 2026) of the three places listed for it on this page (lines 6 and 9): none is settled; see the notes to those lines. The rule: where two of the three independent readings (A, B and the blind third reader) agree and the third reader was sure or probable, that reading is taken, still marked ⟨?⟩ if the agreeing readers were unsure; where all three differ or the third cannot tell, the place stays doubtful with the three readings given. Controls were compared only after this.",
+    "Leaf mark: no pencil number on this verso; image 237 carries pencil 115, so this is [f. 114v]. Both readers agree.",
+    "Line 2: A «یک ⟨?دست⟩», B «یک بدست». The picture shows a tooth before «دست»: «بدست» (span). B right.",
+    "Line 3: A «بیست هشتم» (twenty-eighth), B «بیست ششم» (twenty-sixth). The first word of line 3 has two groups of three dots, «ششم». B right; this changes the star named.",
+    "Lines 4 and 10: A «کشد», B «کشند». The picture shows no tooth for ن in either place: «کشد». A right; the sense (is drawn / they draw) hardly changes.",
+    "Line 6: both readers have «هر دو» (B marked it doubtful and gave «هزده», eighteen, as the other reading). The second «هردو» of the line is written with a dot over the third letter and ends in a loop, like «هزده», unlike the first «هردو» of the same line. Third reading: «هژده», eighteen, sure (initial ه with a closed loop, a descending ر/ز stroke, د, a small final ه; the dots of ژ not seen). The three readings: A «هر دو», B ⟨?هردو⟩ (or «هزده»), third «هژده». A and B agree on the words, but B was unsure, and the third, sure, differs from both; the place is not settled. It stays ⟨?هر دو⟩, 'the two', with «هژده», eighteen, as the other reading, for a later decision. No control tests it (distances in cubits are not tested).",
+    "Line 9: the two words after «که» and after the second «بران» are unread. Shapes in the picture: «کوىل» and «ىىالسد» (or «ىبالسه»). A read the first ⟨?کوکب⟩, but the word ends in ل, with no final ب; B left both unread and offered «قلع … بندند» only in a note. Third reading: the first word ⟨?کویا⟩, cannot tell (ک, و, a tooth with a dot below, then a tall upright: if an alif, «کویا», that is «گویا», 'as if'; if a ل, no word); the second ⟨…⟩, cannot tell (letters seen ن, ى, ا, ل, a drawn-out stroke with small teeth, a final ه). First word: A ⟨?کوکب⟩, B ⟨…⟩, third ⟨?کویا⟩; all differ and the third cannot tell: it stays ⟨…⟩. Second word: A, B and the third all leave it unread: it stays ⟨…⟩. «و خطی» is raised at the line end.",
+    "Line 11: «مقدار پنج گز»: «پنج» is written short, «ىح» (B marked it doubtful); read پنج as both readers did.",
+    "Line 14: A «بمقدار», B «مقدار». The picture shows «مقدار» with no ب before it. B right; no change of meaning.",
+    "Line 18: «بنیاد» is written «بناد» (one tooth fewer); both readers read «بنیاد».",
+    "Line 22: A «زیاده از بعد سی و پنجم است», B «زیاده از ⟨?یکی⟩ و نیم است». The picture shows «لعدی و ںجم»: «بعد» with a short «ی» run on (the scribe's short form of «سی», as in «در پس ی و سیم» on line 11), then «و پنجم» with the ج clearly formed. A right: 'greater than the distance of the thirty-fifth [from the thirty-sixth]', as written. «سحابی» is written «سحالی» with the bowl of ح, not م: nebulous (B had also offered «شمالی»).",
+    "Line 17: «مقوس باهم» as written; the verb «باشد» opens line 18.",
+    "Words chosen for this batch (not in the style sheet): گز cubit; بدست span; مجره Milky Way; چوب timber; بنیاد foundation; کشتی ship (the vessel; سفینه the Ship, the figure); مضاعف double; ملاصق adjoin; خمیده bent; خم bend; مقوس arched; قوس arc; در پس behind; متاخر later; مایل incline.",
+    "Agreed places checked on the picture: line 1 «بیست و» (A had marked it doubtful), line 3 «سی و یکم» in red and «بیست و سیوم», line 11 «پنج», line 18 «بنیاد», line 22 «سحابی»; all stand, except line 6 above.",
+    "Controls (tested after the reading; Ptolemy, VizieR J/A+A/544/A31/ptolema, P 877 to 886, and Ulugh Beg, as both readers report them): stars 29 and 30, Ptolemy 'fourth without qualification', control 4 and 4; 31 second, control 2; 32 'lesser third', Ptolemy 'lesser second', control P 880 2 with flag f; 33 'greater fourth', Ptolemy 'without qualification', control 4; 34 sixth, control 6; 35 second, control 2; 36 fourth, Ptolemy 'second', control 2; 37 and 38 third, control 3. All agree. The order of the stars agrees with the controls. Distances in cubits and spans were not tested.",
+    "[Editor, 4 Dec 2026: The sentence at the head of this page continues from image 235; the sentence at the foot runs on to image 237; read the two as one.]"
+   ]
+  },
+  {
+   "n": 237,
+   "seg": 0,
+   "leafLabel": "f. 115r",
+   "leafMark": "f. 115r",
+   "canvas": 237,
+   "persian": "[f. 115r]\nچهار گز باشد و او با سی و هفتم و با سی و ششم بر خطی مستقیم است {سی و نهم} در پس\nسی و ششم است و ازو بجنوب مایل و با سی و هشتم و سی و هفتم بر شکل مثلثی قایم الزاویه\nاست و سی و هشتم بر زاویه قایمه است میان سی و نهم و سی و هشتم مقدار سه گز باشد\nو طول و عرض هر دو در کتاب مجسطی خطاست چه بر آسمان بخلاف آنند که بر کره می افتند\nو سی و نهم از قدر سیم است و بطلموس از قدر دوم آورده {چهلم} میان سی و\nهشتم و سی و نهم است و ازیشان متاخر و از قدر چهارمست و بطلموس از سیم\nآورده بعدش از سی و هشتم در مشرق و جنوب زیاده از گزی باشد و از سی و\nنهم در مشرق و شمال مقدار دو گز {چهل و یکم} در پس چهلم است بعدش از چهلم در مشرق\nو شمال مقدار سه گز و از قدر چهارم است از اعظم قدر و بطلموس از دوم ⟨above the line: ⟨?غلط⟩⟩ آورده\nو او بر آخر کشتی است نزدیک بکناره جنوبی مجره با سی و هشتم و سی و هفتم\nو سی و ششم بر خطی مستقیم است و بر ⟨?کره⟩ ⟨?چنین⟩ نمی افتند و بر جنوب سی و\nهفتم بر مقدار چهار گز کوکبی است از اصغر قدر سیم که بطلموس ذکر او نکرده {چهل}\n{و دویم} بر طرف سکان مقدم شمالیست و سکان دنبال کشتی باشد اما درین موضع\nمجداف میخواهد که آنرا ⟨?فه⟩ کشتی میگویند و بر جنوب آن چهار کوکب که بر ⟨?راستی⟩ ⟨?بگذرند⟩\nخارج صورت کلب و از قدر چهارم است و بطلموس از اعظم این قدر آورده\nو میان او و بزرگترین کواکب چهارگانه مذکور ⟨?باو⟩ مقدار پنج گز باشد {چهل}\n{سیوم} در پس چهل و دوم است هم برین سکان بر بعد پنج گز ازو و از اصغر قدر سیم\nاست و بطلموس مطلقا آورده {چهل و چهارم} آن کوکب روشن بزرگ\nاست که او را {سهیل} خوانند و او را بر طرف سکان تالی جنوبی است و\nجنوبی ترین کواکب سفینه است و از قدر اول است و او را بر اسطرلابها\nجنوبی نقش کنند و سهیل ⟨…⟩ کنند {چهل و پنجم} در پس چهل و چهارم است و اندکی\nبشمال مایل و هم بر سکان تالی جنوبیست و از ⟨?اضعف⟩ قدر سیم است\nو بطلموس مطلقا آورده بعدش از سهیل که چهل و چهارم است بچشم دیدار مقدار",
+   "table": null,
+   "margins": "Pencil leaf number 115 at the top left. Red strokes in the outer margin beside lines 19 to 21 (a dash and an angled stroke); not writing. An ink smear at the top.",
+   "catchword": "none (a recto)",
+   "notes": [
+    "Judged from readers A and B on the half-pictures and enlarged crops. Words in curly brackets {…} are red: the ordinals of the 39th to 45th stars and the name «سهیل» on line 19. The red ordinals of the 42nd and 43rd are split over two lines («چهل» at the line end, «و دویم» and «سیوم» at the start of the next).",
+    "Third reading (blind, 4 December 2026) of the two places listed for it on this page (lines 14 and 21): one settled (line 14, still doubtful), one not (line 21); see the notes to those lines. The rule: where two of the three independent readings (A, B and the blind third reader) agree and the third reader was sure or probable, that reading is taken, still marked ⟨?⟩ if the agreeing readers were unsure; where all three differ or the third cannot tell, the place stays doubtful with the three readings given. Controls were compared only after this.",
+    "Line 9: A has a small word above the line, ⟨?غلط⟩ (error); B has none. The enlarged picture shows a small word written like «علـه» with a dot, standing above «آورده», just after «از دوم». It is kept as A read it, doubtful, and placed after «از دوم». Whether it is the scribe's or a later reader's mark is not clear. «از دوم» itself is clear.",
+    "Line 10: «با سی و هشتم» (A had marked «هشتم» doubtful; written «دهشتم», the و run into the number). Read هشتم, as B.",
+    "Line 11: «بر ⟨?کره⟩ ⟨?چنین⟩»: both readers read these words; the letters look like «برگرد حسن». Kept doubtful. The line ends «سی» with «و» written above it (B's «سی و»).",
+    "Line 13: A «سکان متقدم», B «سکان مقدم». The picture shows «مقدم», with no ت. B right; the meaning (preceding) is the same. «بر طرف سکان مقدم شمالی» is translated 'on the tip of the preceding northern steering oar', in step with line 19 «بر طرف سکان تالی جنوبی».",
+    "Line 14: the short word after «آنرا» is written «فه» (A ⟨?فه⟩, B unread). Third reading: ⟨?فه⟩ (or «مه»), probable as two letters; no dot seen over the first loop (the dot in that area stands over «آنرا»). A and the third agree on «فه» and the third is probable: settled as «فه», still doubtful, ⟨?فه⟩, because A was unsure and the dot is not seen. No English word is made of the letters, so the English keeps ⟨…⟩. No control tests the word. At the line end A had two unread words; B read «بر ⟨?راستی⟩ ⟨?بگذرد⟩». The picture shows «که بر راستے ىکذرىد», raised at the edge, with a tooth before the final د: «بگذرند» (they pass). B's reading of the words is taken, with the plural ending; both stay doubtful. «میگویند» is written «مکوىند» («میکوبند» is the other reading of the letters, as B notes).",
+    "Line 16: A «⟨?بعد⟩» (from a shape «باد»), B «⟨?باو⟩». The picture shows «باو», as B. B right on the letters; the sense 'with it' is doubtful.",
+    "Line 17: A «هم برین سکان», B «هم بر سکان». The picture shows «برىں» with a final ن: «برین». A right.",
+    "Line 19: A «و او را بر طرف», B «و او بر طرف». The picture shows «واورا برطرف». A right; the «را» is not needed by the sense and is not translated.",
+    "Line 20 to 21: «بر اسطرلابها / جنوبی نقش کنند» (A doubtful on «اسطرلابها» and «نقش»; B sure). The letters are «اسطرلا بها» and «لعس» without dots; read as B, with the dots supplied by sense. The words may also be taken as 'they draw it on the southern astrolabes' (B's English); the English keeps the order of the page.",
+    "Line 21: the word after «سهیل» and before «کنند» is unsettled: A «⟨?تدلیف⟩», B «تعریف». The picture shows about «تولف»: a tooth, a loop like و, ل, and final ف; there is no clear ع or ر for «تعریف». Third reading: ⟨?تولف⟩, probable on the letters, the first letter cannot tell (ت, or ن with one dot, giving «نولف»); no ع, ر or ق seen. The three readings: A ⟨?تدلیف⟩, B «تعریف», third ⟨?تولف⟩; all differ: it stays unread, ⟨…⟩.",
+    "Line 22: A «از ⟨?اضعف⟩ قدر سیم», B «از اصغر قدر سیم». The picture at three times shows «از ضعف» with a dot over the ص-shape and a final ف, and no alif after «از»; compare line 17, where «از اصعر» has the alif and a final ر. A right on the letters; kept doubtful because the alif of «اضعف» is not seen (it may be merged into «از»). Translated 'faintest', as the style sheet sets «اضعف».",
+    "Line 23: A «⟨?بتخمین⟩ ⟨?مقدار⟩», B «⟨?بچشم⟩ دیدار مقدار». The picture shows «ىحشم» with three dots, then «دیدار» small and raised, then «مقدار»: «بچشم دیدار مقدار». B right. «مطلقا» is written with its final alif. A small «ش» above «بعدش» belongs to that word.",
+    "Suhayl: gloss wanted (the text gives no meaning). The 'tip' (طرف) of the steering oars and «سکان» (steering oar) follow B's wording; A's 'rudder' is replaced so that one English word is used.",
+    "Agreed places checked on the picture: line 2 «سی و ششم», line 8 «چهل و یکم» in red, line 9 «از اعظم قدر» and «از دوم», line 13 red «و دویم», line 18 «مطلقا», line 21 «و اندکی» raised at the line end. All stand.",
+    "Controls (tested after the reading; Ptolemy P 887 to 893 and Ulugh Beg, as both readers report them). Star 39: Ptolemy 'second', control 2; agrees. Star 40: Ptolemy 'third', control 3; agrees. Star 41: the page says Ptolemy gave 'the second' («از دوم», clear); control P 889 has 3: DISAGREES, reported, not changed; the doubtful word above the line (⟨?غلط⟩, error) stands over this place. Star 42: Ptolemy 'the greater of this [fourth] magnitude', control 4 with flag b; agrees. Star 43: Ptolemy 'without qualification', control P 891 3 with flag b (brighter): disagrees in the qualifier; reported. Star 44 (Suhayl): first, control 1; agrees. Star 45: Ptolemy 'without qualification', control P 893 3 with flag b: disagrees in the qualifier; reported. Ulugh Beg gives 45 flag f (fainter), which agrees with the page's own ⟨?faintest⟩ but did not decide the reading. The unnamed star south of the 37th (line 12) is not in Ptolemy's list. The figure ends with the 45th star, as in the list of the 48 figures in al-Sufi's order used for checking.",
+    "Stars 38 and 39 (line 4): the page says the Almagest's positions of both are an error. Reader A reports Ptolemy's 39th at 146° 0′, −67° 20′ and Ulugh Beg's (marked as from al-Ṣūfī) at a latitude 1° different. Reported only; not tested further.",
+    "[Editor, 4 Dec 2026: «سکان» is given as \"steering oar\" here and in the table on image 243.]",
+    "[Editor, 4 Dec 2026: The sentence at the head of this page continues from image 236; the sentence at the foot runs on to image 238; read the two as one.]"
+   ]
+  },
+  {
+   "n": 238,
+   "seg": 0,
+   "leafLabel": "f. 115v",
+   "leafMark": "f. 115v",
+   "canvas": 238,
+   "persian": "[f. 115v]\nسه گز باشد {و از عرب} در سهیل و کواکب سفینه چند روایت مختلف ⟨?کرده⟩ اند\nبعضی گفته اند ایشان این کوکب روشن بزرگ را که بر طرف سکان تالی است\nیعنی چهل و چهارم بر اطلاق سهیل گویند و دیگر کواکب روشن را که باو نزدیکند\nو از قدر دوم اند و آن ⟨?هفدهم⟩ و سی و یکم و سی و پنجم است {سهیل} ⟨…⟩ {سهیل}\n{حضار} و {سهیل ⟨?رقاش⟩} و {سهیل وزن} و {سهیل محلف} و {⟨?محنث⟩}\nخوانند مقید بان نامها و قومی دیگر گفته اند حضار و وزن ⟨?دو ستاره اند⟩\nکه پیش از سهیل برآیند و آن دو کوکب روشن اند ازجمله آن یازده کوکب که خارج\nصورت کلب است و هیچ کدام ازین دو گروه تعیین نکرده است که کدام ⟨?از سفینه⟩\nکدام نام دارد ازین نامهای مذکور و سهیل در روزگار ما در بیست و نه درجه\nو چهل ⟨?دانه⟩ دقیقه است از جوزا و بعد اول سرطان از قطب جنوبی صد و\nسیزده ⟨?درجه⟩ و سی و پنج دقیقه است و عرض سهیل در جنوب هفتاد و پنج ⟨…⟩ درجه پس\nبعد سهیل از قطب جنوبی سی و هشت درجه و سی و پنج دقیقه باشد و هر\nشهر که عرض این قدر باشد در جانب شمال از معدل النهار سهیل در آن\nشهر مماس افق شود در جانب جنوب و بالای زمین ⟨?نیاید⟩ و هر موضع که عر-\nضش ازین مقدار کمتر باشد سهیل در آن موضع چون دایره نصف النهار رسد\nاز افق در جنوب بمقدار نقصان عرض ازین مقدار مرتفع شود و ما در شهر\nشیراز که حلقه عضدی عرض افق بیست و نه درجه و سی و شش دقیقه\nیافته ایم پس ارتفاع سهیل آنجا بر دایره نصف النهار نه درجه الا ⟨?یک⟩\nدقیقه و قومی گفته اند در زیر سهیل ⟨?دو⟩ کوکب است که قدمهای سهیل اند و\nدر زیر قدمهای سهیل کوکب روشن سپید است که ⟨?بعراق⟩ نه بینند و نه\nسرزمین ⟨…⟩ از ولایت ⟨…⟩ و اهل ⟨?تهامه⟩ که آنرا می بینند {⟨?بقر⟩} خوانند\nآن کوکب را و بطلموس ازین هیچ نگفته و ما ندانیم که این\nسخن حق است یا باطل و قومی گفته ابتدا از کواکب",
+   "table": null,
+   "margins": "No marginal notes. A short red stroke or blot in the outer margin at about lines 17 to 18; not writing. Blots and small marks at the foot.",
+   "catchword": "⟨catchword: سفینه⟩",
+   "notes": [
+    "Judged from readers A and B on the half-pictures and enlarged crops. Curly brackets {…}: «و از عرب» (line 1) and «بقر» (line 21) are written in red; the Arab names on lines 4 and 5 are black with red strokes under or over them, treated as red (style sheet §1). Red strokes also stand under «سه» (line 1), under words of lines 3 and 4, under «اول سرطان» (line 10), under «سهیل در» (line 11) and under «عضدی» (line 17); which word each belongs to is not sure, and those words are not bracketed.",
+    "Third reading (blind, 4 December 2026) of the seven places listed for it on this page (lines 4, 5, 8, 10, 11 and two on 21): one settled (line 5, still doubtful), six not; see the notes to those lines. The rule: where two of the three independent readings (A, B and the blind third reader) agree and the third reader was sure or probable, that reading is taken, still marked ⟨?⟩ if the agreeing readers were unsure; where all three differ or the third cannot tell, the place stays doubtful with the three readings given. Controls were compared only after this.",
+    "Leaf mark: verso of f. 115 (pencil 115 on image 237).",
+    "Line 1: the red words are written «وار عرب»; with the dot of ز supplied, «و از عرب» (and from the Arabs). Both readers agree; the style sheet's expected «و اما عرب» is not what the letters show. Then A «⟨?خبرها⟩ و ⟨?ابیات⟩ … ⟨?زده⟩ اند», B «چند روایت … کرده اند». The picture shows «حىه رو ايت» with the dots of ت and ی: «چند روایت» (several reports). B right. The raised word at the line end is like «کر ده» with a tall stroke: ⟨?کرده⟩, as B; A's «زده» is the other reading of the letters.",
+    "Line 2: A unread, B «ایشان». The picture shows «الىشان» with the dots of ش: «ایشان» (they). B right. It is the subject of «گویند» on line 3.",
+    "Line 3: A «چهل و چهارم را اطلاق», B «چهل و چهارم بر اطلاق». The picture shows «براطلاق» joined, no separate «را»: «بر اطلاق», without qualification. B right.",
+    "Line 4: «و آن ⟨?هفدهم⟩»: both readers read 'seventeenth'; the letters are «منفدهم» with an extra tooth. Kept doubtful. The word between the two «سهیل» at the line end is unsettled: A unread followed by «و», B ⟨?یعنی⟩ ('that is'). The picture shows «ىلفن» (or «لقفن»); it is not «یعنی», which this scribe writes «ىعنى» on line 3. Third reading: ⟨?ىلفن⟩, cannot tell (a tooth with a faint mark below, ل, a closed head with one dot, a final ن with its dot; a red line above the group; compared with «یعنی» on line 3, which this scribe writes with an open ع hook, it is not «یعنی»). The three readings: A ⟨…⟩ followed by «و», B ⟨?یعنی⟩, third ⟨?ىلفن⟩; all differ and the third cannot tell: it stays ⟨…⟩.",
+    "Line 5: the names, spaced wide: «حضار», «⟨?رقاش⟩», «وزن», «محلف», «⟨?محنث⟩». A «رقاش», B «رقاص». The last letter of the second name has the teeth of س/ش, with dots above, and no closed loop of ص: the letters give «رقاش». Third reading: ⟨?رقاش⟩, probable (ر, ق with a dot, ا, a toothed final letter with a long open tail and not the closed loop of ص; one dot over the teeth, which if stray gives «رقاس»). A and the third agree and the third is probable: settled as «رقاش», still doubtful, ⟨?رقاش⟩, because both marked it so; B's «رقاص» is the other reading. Control: none of the control texts gives this name (the passage of Caussin 1831, p. 249, names ḥaḍār and al-wazn only); not tested. «⟨?محنث⟩»: the dots are not clear («مخنث» possible). Transliteration: Ḥaḍār, Raqāsh, Wazn, Muḥlif, Muḥnith; the vowels are unsure for all except Wazn. Gloss wanted for every name; the text gives no meanings.",
+    "Line 6: A «⟨?مقصد⟩ بان», B «مقید باین». The picture shows «مقىد» with ی tooth and د (B's word) and then «ىاں», three letters only (A's «بان»). Settled as «مقید بان», 'qualified by those names'. «⟨?دو ستاره اند⟩» is written as one run, like «ردوستانند»; both readers read it so (A doubtful). Kept doubtful.",
+    "Line 7: A «پیش از سهیل», B «پس از سهیل». The picture shows the ش with its three dots, which «پس» never has: «پیش» (before). A right. This reverses the sense (rise before, not after Suhayl).",
+    "Line 8: the raised word(s) at the line end after «که کدام»: A ⟨?از سفینه⟩, B ⟨?ستاره⟩. The picture shows a group like «ارنعنیه», ending «ـنیه», which is nearer «سفینه» than «ستاره», but the first letters are not clear. Third reading: ⟨…⟩, cannot tell (letters seen ا, perhaps ز, perhaps ن, a hook like the head of ع, ن, ی, a final ه: «ا[ز]نعنیه»). The three readings: A ⟨?از سفینه⟩, B ⟨?ستاره⟩, third ⟨…⟩; all differ and the third cannot tell: it stays doubtful, written as before, ⟨?از سفینه⟩.",
+    "Line 9: «در بیست و نه درجه» is written «دربیت», one tooth short; both readers read «بیست». The same short form stands on line 17.",
+    "Line 10: the minutes of Suhayl's longitude. A «و چهل ⟨?و نه⟩» (49), B «و چهل و ⟨?دو⟩» (42). The word after «چهل» is written «دانه»: د, a clear upright, ن, ه. It gives neither «و نه» (no alif) nor «و دو» cleanly. The ink does not settle it: kept as the letters show, ⟨?دانه⟩, 'forty ⟨?…⟩ minutes'; Third reading: ⟨?دانه⟩, letters probable, the number cannot tell (an angular open د, not the round closed head of this scribe's و; compared with «ونه» at the end of line 9, which has no alif). The three readings: A ⟨?و نه⟩ (49′), B «و ⟨?دو⟩» (42′), third ⟨?دانه⟩ (no number word); all differ and the third cannot tell the number: it stays ⟨?دانه⟩. Control: Ptolemy 77° 10′ + 12° 42′ = 89° 52′, that is the Twins 29° 52′ (P 892): no reading equals it, and the tens word «چهل» (forty), which all three readers read and the third calls sure, already differs from the control's 52′; reported, not used.",
+    "Line 11: «سیزده ⟨?درجه⟩» is written short, like «جزبه»; kept doubtful. «و سی و پنج» is written «وی و پنج», with «سی» in the scribe's short form, as on 236 lines 11 and 22 (A had marked it doubtful). After «هفتاد و پنج» a short group like «کو» or «کم» stands before «درجه»; unread by both. Third reading: ⟨?کم⟩, probable (ک whose foot ends in a small closed loop with no clear tail). A and B leave it unread and the third alone reads a word: no two readings agree on a word, so it stays ⟨…⟩, with the third's ⟨?کم⟩ (less) as the possible reading. At the line end A «پس», B «است»: the picture shows «درجه ںس», «پس» (so). A right.",
+    "Line 14 to 15: «عرضش» is split, «عر» at the end of line 14 and «ضش» at the start of line 15 (as B); counted as one word. «⟨?نیاید⟩»: undotted; «بیاید» (comes) would give the opposite sense. Both readers mark it doubtful.",
+    "Line 15: A «چون ⟨?بدایره⟩», B «چون دایره». The picture shows «دایرا» with no ب before it. B right.",
+    "Line 17: A «که حلقه عضدی», B «که ⟨?کلبه⟩ عضدی». The picture shows «کحلقه»: ک, then ح, ل, ق with its two dots, ه: «که حلقه». A right: 'the ʿAḍudī ring'. The text does not say here whom «عضدی» refers to; no identification is added.",
+    "Line 18: A «یافتیم اقصی ارتفاع» (we found the greatest altitude), B «یافته ایم پس ارتفاع» (we have found …; so the altitude). The picture shows «ىافته ام» or «ىافته اىم», then «ىس» with no ق, then «ارتفاع»: B right. «الا ⟨?یک⟩» is written «الالب»; kept doubtful.",
+    "Line 19: «⟨?دو⟩ کوکب»: the number is written like «ده» or «دو»; both readers read 'two' (A doubtful). Kept doubtful.",
+    "Line 20: A «کوکب روشنی هست», B «کوکب روشن سپید است». The picture shows «روشن» (perhaps «روشنی») followed by «سىدست», which cannot be «هست» alone: «سپید است», white. B right. «⟨?بعراق⟩» is written «لواق»; both readers take it as Iraq (A without the ب). B's form, doubtful.",
+    "Line 21: A «بر زمین ⟨?گذرد⟩ از ولایت ⟨…⟩», B «سرزمین ⟨…⟩ از ولایت ⟨…⟩». The picture shows «سرزمین» as one word, then a word like «کذا» (or «کذاز»), unread; then «ولایت» and a word like «خوب» (perhaps «جنوب»), unread. B right on «سرزمین»; the two unread words went to a third reading. Third reading: the word after «سرزمین» ⟨?کدا⟩, probable on the letters (ک, د, ا; the dot seen above belongs to the ن of «سرزمین»; «گدا» or «کذا» by the dots); the word after «ولایت» «خوب», probable (a dot over the head, و joined to it, a final ب; no ن tooth and no dot below, so not «جنوب»). First word: A ⟨?گذرد⟩, B ⟨…⟩, third ⟨?کدا⟩; all differ: it stays ⟨…⟩. Second word: A and B leave it unread and the third alone reads «خوب»: no two readings agree on a word, so it stays ⟨…⟩, with «خوب» as the third's reading of the letters. A «که آنرا ⟨?بینند⟩», B «که آنرا می بینند»: the picture shows «می» before «بینند». B right. «⟨?تهامه⟩» is written «بهامه»; red «⟨?بقر⟩» has one dot, like «ىڡر»: both kept doubtful. Tihāma is a place name; Baqar: gloss wanted.",
+    "Line 23: A «گفته ⟨?اند⟩ از کواکب», B «گفته ⟨blank⟩ ابتدا از کواکب». The picture shows «گفته», a space, then «ابتدا از کواکب»: no «اند» is written. B right on the words. The space is not written ⟨blank⟩: lines 22 and 23 both have wide spaces between words, the spacing of the page's last lines, not a gap left for red. The sentence runs on to image 239 (catchword «سفینه»).",
+    "Catchword: «سفینه», slanting, at the foot, bottom left; A marked it doubtful, B read it so; the survey gives the same.",
+    "Agreed places checked on the picture: line 9 «بیست و نه درجه», line 12 «سی و هشت درجه و سی و پنج دقیقه», line 17 «سی و شش دقیقه», line 18 «نه درجه», line 21 red «بقر», line 22 «هیچ نگفته». All stand as read (with the doubts noted above).",
+    "Controls (tested after the reading). Suhayl's longitude: see line 10; the minutes are unsettled and the control's 52′ was not used. Latitude 75° south: control Ptolemy −75° 0′ (P 892), Ulugh Beg −75° 0′; agrees. The page's own figures agree with one another as read: 113° 35′ less 75° gives 38° 35′ (line 12), and 38° 35′ less 29° 36′ gives 8° 59′, 'nine degrees less one minute' (lines 17 to 19). This tests the readings «سی» (line 11) and «یک» (line 18); it did not decide them. 'The eleven stars outside the figure of the Dog' (line 7) agrees with the eleven outside stars of the Greater Dog's table on image 231, as reader A reports from the survey.",
+    "[Editor, 4 Dec 2026: The sentence at the head of this page continues from image 237; the sentence at the foot runs on to image 239; read the two as one.]"
+   ]
+  },
+  {
+   "n": 239,
+   "seg": 0,
+   "leafLabel": "f. 116r",
+   "leafMark": "[f. 116r]",
+   "canvas": 239,
+   "persian": "[f. 116r]\nسفینه از نزدیک سعد بهام است و ⟨?کوثش⟩ نزدیک سمکه و سهیل بر ⟨?مجداف⟩ آن سفینه\nاست و ⟨?یکی⟩ ازیشان ⟨?آنکه⟩ یاد کرده است که در زیر شعری عبور عذاری است که آنرا\nعذرة الجوزا خوانند و برابر عذاری سهیل ⟨?بعد⟩ ازان ⟨?گفته⟩ است سهیل بر ⟨?مجدف⟩\nآن سفینه است که نزدیک دلو است تا نزدیک سمکه و ضفدع اول\nزیرش اوست و آن کوکبی روشن است که او را ⟨?فم⟩ حوت\nجنوبی خوانند و ضفدع دوم که بر ⟨?شوکه⟩ جنوبی است\nاز ذنب قیطس بر ⟨?پس⟩ اوست و این سخن\nکسی است که سفینه نشناخته است\nو نه سعود را و نه هر ضفدع را\nو صورت سفینه ⟨?اینست⟩\n⟨?تمت⟩\n[closing mark: a small م with a long vertical stroke below it]",
+   "table": null,
+   "margins": "none seen",
+   "catchword": "none (recto)",
+   "notes": [
+    "LAYOUT. Leaf 116 recto, pencil '116' at the top left. Ten lines of text narrowing to a point, then «تمت» (doubtful, skeleton «ٮمٮ») and a closing mark; the lower two thirds of the page are blank. No red ink in the text; red stains and specks are not transcribed. Line 1 opens with «سفینه», the catchword of image 238, so it continues 238's last sentence.",
+    "JUDGE, LINE 1, «⟨?کوثش⟩». A left the word unread; B read the letters ک و ث ش. The enlarged line shows و, a tall ک, a loop and a three-dotted tooth group, with no ل. Kept as B's letters, doubtful. Both readers note that «کوثلش», 'its kawthal', would fit the sense; the page explains کوثل on 242 row 10 as 'the end of the ship'. The English '⟨?kawthal⟩' rests on that reading, which is not on the page. Not settled: for the third reading.",
+    "JUDGE, LINE 1 AND LINE 3, «⟨?مجداف⟩» and «⟨?مجدف⟩». A read مجداف/مجدف, 'oar'; B read «محاذات», 'opposite', in both places. Settled for A from the ink: in line 1 ح is joined straight to د, then one alif, then a final ف with its head loop; in line 3 the word is «محدف» with no alif at all. «محاذات» needs alifs after ح and after ذ and a final ت. The undotted ج is supplied by sense (sheet §1); mijdāf, 'oar', is a word not in the sheet's list.",
+    "JUDGE, LINE 3, «سهیل ⟨?بعد⟩ ازان ⟨?گفته⟩ است». A read «سهیل العذارا آن ⟨?کوکبست⟩» ('Suhayl al-ʿAdhārā, that is a star'); B read «سهیل بعد ازان ⟨?گفته⟩ است» ('Suhayl; after that he has said'). The enlarged line shows «لعد», then «آران» with one alif after ر, then «کفه» and «ست». A's «العذارا آن» needs two alifs after ر, and «کوکبست» needs a second ک; neither is there. B's reading fits the letters if the first tooth of بعد is written tall and ز is undotted, and «کفه» lacks only the tooth of ت. Settled for B, with «بعد» and «گفته» kept doubtful. This changes the sense of the passage: the page has no name «سهیل العذاری».",
+    "JUDGE, LINE 5, «زیرش اوست». A read «نزدیک اوست» ('is near it'); B read «زیرش اوست» ('is below it'). Settled for B: the enlarged line shows ز with its dot, ی, ر, ش; there is no ک.",
+    "JUDGE, LINE 6, «⟨?شوکه⟩». A wrote ⟨?شاخه⟩, 'branch', by sense; B wrote ⟨?شوکه⟩, 'spike', from the letters. The letters are ش (three dots), و, ک, ه. Settled for B by rule 7 (written as the letters show); the sense may want another word (شاخه or شعبه, 'branch'), which is not on the page.",
+    "JUDGE, LINE 7, «بر ⟨?پس⟩». A left the group after «قیطس» unread (like «ىرلس»); B read «بر ⟨?پس⟩», 'is behind it'. The enlarged line shows ٮ + ر, then an upright that may be a tall tooth (پ without dots) or ل, then س. Not settled: kept as B's doubtful reading, for the third reading.",
+    "THIRD READING, LINE 1 (blind, 4 December 2026), «⟨?کوثش⟩». A: unread (the sense suggests کوثلش, but no ل is seen). B: ⟨?کوثش⟩ ('its stern', if it stands for کوثلش). Third: ⟨?وآخرش⟩, probable, «و» + «آخرش», 'and its end': a tall slanting stroke with a short flag (آ with madda, though a ک of this hand looks much the same), خ with one dot, ر, then one three-dotted tooth group into a final ش; the third also names «وگوشش» ('and its ear') as possible but sees only one ش. All three differ: NOT SETTLED. The word stays doubtful in the judge's form ⟨?کوثش⟩, and its English '⟨?kawthal⟩' stays doubtful. (The third's 'its end' would agree in sense with the page's own gloss on 242 row 10, «کوثل آخر کشتی باشد»; that is an observation, not a reading.) No control covers this line.",
+    "THIRD READING, LINE 7, the group after «قیطس». A: one unread group like «ىرلس». B: «بر ⟨?پس⟩», 'behind it'. Third: «برس» «اوست» («برس» sure as letters, sense doubtful): ب, ر, then three undotted teeth ending in س, with no upright between ر and س; the third suggests «برس» may stand for «بر سر», 'on the head', with a ر unwritten, and does not add it. All three differ on what stands between ر and س (A an upright like ل, B a tooth read پ, the third none): NOT SETTLED. Kept as «بر ⟨?پس⟩» ('is ⟨?behind⟩ it'); «بر» (ب and ر) is seen by all three. The third counts «قیطس» as the third word of the line; the place is the same group. No control covers this line.",
+    "LINE 2. «یکی» lacks its first tooth (A); «آنکه» has an extra tooth before it («بانکه»), read آنکه by both. LINE 7. «ذنب» is written «دنب»; dot supplied (sheet §1). LINE 8. «نشناخته» is written «نشاحته» with one tooth fewer; read by both. LINE 9. The first letter looks like ذ with a dot; read و by both. «سعود» is clear on the enlarged picture (س, ع, و, د), so it is written without a doubt mark (B had marked it doubtful because the sense might expect سهیل). LINE 10. The last word is stacked above the line end; both read ⟨?اینست⟩, and the stacked group shows more teeth than است, so the survey's «است» is not taken; it stays doubtful.",
+    "NAMES. Transliterated with the vowels of the standard Arabic words: Saʿd Bihām («سعد بهام»; A wrote Bahām, the plural form bihām is taken here; vowels unconfirmed by a source: gloss wanted), Samaka («سمکه»; 'a fish', Knobel 1917, vocabulary, samakat, as both readers cite), Suhayl, Shiʿrā ʿAbūr, ʿAdhārā, ʿUdhrat al-Jawzā, Ḍifdaʿ, Fam Ḥūt Janūbī, Suʿūd (plural of Saʿd): gloss wanted for all except Samaka. «⟨?فم⟩»: only a م-shaped loop is seen before «حوت». Suhayl's first mention in the chapter is before this page.",
+    "WORDS (one English word each through the batch): مجداف 'oar'; شوکه 'spike'; سخن 'statement'; تمت 'it is finished'; کوثل 'kawthal' (transliterated, explained by the page on 242 row 10).",
+    "CONTROL. Nothing on this page is a star description or a number; no control was used for any reading.",
+    "[Editor, 4 Dec 2026: The sentence at the head of this page continues from image 238; read the two as one.]"
+   ]
+  },
+  {
+   "n": 240,
+   "seg": 0,
+   "leafLabel": "f. 116v",
+   "leafMark": "[f. 116v]",
+   "canvas": 240,
+   "persian": "[f. 116v]\n{صورت سفینه چنانکه بر کره بینند}\n⟨catchword: صورت سفینه⟩",
+   "table": null,
+   "picture": {
+    "caption_persian": "صورت سفینه چنانکه بر کره بینند",
+    "caption_english": "The figure of the Ship as seen on the globe",
+    "caption_colour": "red, above the drawing at the upper left",
+    "description": "The Ship drawn in ink and painted: a heavy orange L-shaped hull frame, its upper bar ending at the right in a curling scroll and its long lower bar ending at the right in a pointed, star-shaped prow with a small yellow knob; inside it a pale violet post with a cross-piece pointing right, a bent olive-green piece, a small yellow oblong, and two long yellow oars with fan-shaped blades rising out at the upper left; thin lines join the scroll and the cross-piece to the lower bar. Red star dots lie on the post, the oars, the scroll and the oblong, and a loose ring of red dots stands in the empty space above the ship; black dots run down the left upright of the hull. It is the mirror image of the picture on image 241. No label is written on the drawing."
+   },
+   "margins": "none seen",
+   "catchword": "صورت سفینه",
+   "notes": [
+    "Verso of leaf 116 (no pencil number; leaf mark from 239 and 241). The catchword «صورت سفینه» stands slanting at the bottom left; it begins the caption on 241, so it agrees.",
+    "JUDGE. Both readers agree on the caption and the catchword (checked on the page). The stars are not counted or identified (sheet §6)."
+   ]
+  },
+  {
+   "n": 241,
+   "seg": 0,
+   "leafLabel": "f. 117r",
+   "leafMark": "[f. 117r]",
+   "canvas": 241,
+   "persian": "[f. 117r]\n{صورت سفینه چنانکه بر آسمان بینند}",
+   "table": null,
+   "picture": {
+    "caption_persian": "صورت سفینه چنانکه بر آسمان بینند",
+    "caption_english": "The figure of the Ship as seen in the sky",
+    "caption_colour": "red, above the drawing, centre right",
+    "description": "The mirror image of the picture on 240, inked and painted in the same colours: the hull's upright is now at the right and its lower bar runs to the left, ending in the star-shaped prow; the scroll curls at the upper left, the two yellow oars rise out at the upper right, and the violet post's cross-piece points left, with the olive-green piece and the yellow oblong inside. Red star dots lie on the figure, with a few loose red dots left of the scroll and at the upper left of the page; black dots run down the right upright of the hull and along the upper bar. The ring of red dots drawn above the ship on 240 is not repeated here. No label on the drawing; the lower part of the page is blank."
+   },
+   "margins": "none seen",
+   "catchword": "none (recto)",
+   "notes": [
+    "Leaf 117 recto, pencil '117' at the top left. «برآسمان» is written joined. Both readers agree on the caption (checked on the page)."
+   ]
+  },
+  {
+   "n": 242,
+   "seg": 0,
+   "leafLabel": "f. 117v",
+   "leafMark": "[f. 117v]",
+   "canvas": 242,
+   "persian": "[f. 117v]\n{جدول کواکب سفینه بزیادت ⟨…⟩ بر آنچه در مجسطی است}\n{نامهای کواکب}\n[row 1] ⟨blank⟩ | متقدم آن دو کوکب که بر طرف سفینه اند | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 2] ⟨blank⟩ | تالی همان دو کوکب | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 3] ⟨blank⟩ | شمالی ترین آن دو کوکب متقارن که بالاء آن ترس است که بر کوثل است یعنی بادبان کشتی | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 4] ⟨blank⟩ | شمالی ترین همان دو کوکب | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 5] ⟨blank⟩ | اکه متقدم است بران دو کوکب | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 6] ⟨blank⟩ | آن کوکب روشن که بر میان ترس است | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 7] ⟨blank⟩ | متقدم آن سه کوکب که در زیر ترس است | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 8] ⟨blank⟩ | ⟨?تالی⟩ همان سه کوکب | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 9] ⟨blank⟩ | اوسط همان سه کوکب | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 10] ⟨blank⟩ | اکه بر گردن کوثل است و کوثل آخر کشتی باشد | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 11] ⟨blank⟩ | شمالی ترین آن دو کوکب که بر آن چوب اند که ⟨?بنیاد⟩ کوثل باشد | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 12] ⟨blank⟩ | جنوبی ترین همان دو کوکب | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 13] ⟨blank⟩ | شمالی ترین آن کواکب که بر ⟨?فرش⟩ کوثل اند | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 14] ⟨blank⟩ | متقدم آن سه کوکب که تالی اویند | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 15] ⟨blank⟩ | اوسط همان سه کوکب | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 16] ⟨blank⟩ | تالی همان سه کوکب | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 17] ⟨blank⟩ | آن کوکب روشن ⟨…⟩ که تالی اوست و هم بر ⟨?فرش⟩ است | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 18] ⟨blank⟩ | متقدم دو کوکب تاریک که ⟨?ابر⟩ کوکب ⟨?روشن⟩ اند | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 19] ⟨blank⟩ | تالی همان دو کوکب | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 20] ⟨blank⟩ | متقدم دو کوکب که بالاء کوکب ⟨?روشن⟩ مذکور اند | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 21] ⟨blank⟩ | تالی همان دو کوکب | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 22] ⟨blank⟩ | شمالی سه کوکب بر ⟨?ترسات⟩ اند و ⟨?کرل⟩ بر دقل است یعنی ⟨?تیر⟩ کشتی | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 23] ⟨blank⟩ | اوسط همان سه کوکب | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n⟨catchword: باقی کواکب سفینه⟩",
+   "table": {
+    "rows": [
+     {
+      "n": 1,
+      "persian": "متقدم آن دو کوکب که بر طرف سفینه اند",
+      "english": "the preceding one of the two stars that are on the tip of the Ship",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "«متقدم» is written with a run of teeth after م («مسقدم»), here and in rows 7, 14, 18 and 20; A wrote «مقدم» in this row, B «متقدم»: the teeth are there, so «متقدم». Control: Peters and Knobel 1915, Argo 1. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 2,
+      "persian": "تالی همان دو کوکب",
+      "english": "the following one of the same two stars",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 3,
+      "persian": "شمالی ترین آن دو کوکب متقارن که بالاء آن ترس است که بر کوثل است یعنی بادبان کشتی",
+      "english": "the northernmost of the two stars close together that are above that shield which is on the kawthal, that is, the sail of the ship",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "JUDGE: A read «بادبان», 'sail'; B read «⟨?بادبانهای⟩», 'sails' (the هـا not clear to B). At three times enlargement the word after the small raised «یعنی» is ٮ ا د ٮ ا ں followed directly by «کشتی»; no ها is seen. Settled for A. «بالاء» is written «بالاو» (A «بالای», B «بالاء»: spelling only). «ترس» and «کوثل» are clear enough (both readers; A had marked them doubtful). «متقارن» is written «متفارن». Control: Peters and Knobel 1915, Argo 3, 'supra scutulum in puppi'. Agrees; the page adds 'that is, the sail of the ship'.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 4,
+      "persian": "شمالی ترین همان دو کوکب",
+      "english": "the northernmost of the same two stars",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "JUDGE (agreement checked): both readers read «شمالی ترین»; the enlarged picture shows it clearly («سمالی ترىں»). Control: Peters and Knobel 1915, Argo 4, 'Australior ipsarum' (the more southern). The page and the control are both clear and disagree: kept as the page has it, without a doubt mark (sheet rule 9), and reported.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 5,
+      "persian": "اکه متقدم است بران دو کوکب",
+      "english": "the one that precedes those two stars",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "«اکه» is the scribe's آنکه (sheet §1). Control: Argo 5. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 6,
+      "persian": "آن کوکب روشن که بر میان ترس است",
+      "english": "the bright star that is on the middle of the shield",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "Control: Argo 6. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 7,
+      "persian": "متقدم آن سه کوکب که در زیر ترس است",
+      "english": "the preceding one of the three stars that are below the shield",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "Control: Argo 7. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 8,
+      "persian": "⟨?تالی⟩ همان سه کوکب",
+      "english": "the ⟨?following⟩ of the same three stars",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "JUDGE (agreement checked): an ink blot covers the start of the first word; the rest shows ـلی. Both read تالی (A doubtful); kept doubtful. Control: Argo 8 'Sequens ipsarum'. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 9,
+      "persian": "اوسط همان سه کوکب",
+      "english": "the middle one of the same three stars",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "Control: Argo 9. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 10,
+      "persian": "اکه بر گردن کوثل است و کوثل آخر کشتی باشد",
+      "english": "the one that is on the neck of the kawthal; and the kawthal is the end of the ship",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "JUDGE: A read «گردن», 'neck'; B read «کران», 'edge'. At three times enlargement the letters after «بر» are ک, ر, an angled د, then ں: «کردن», that is گردن with گ written as ک (sheet §1). Settled for A. The page explains کوثل here itself. Control: Argo 10 'Quae in [chēniskos] sive anserculo est'. Agrees in place.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 11,
+      "persian": "شمالی ترین آن دو کوکب که بر آن چوب اند که ⟨?بنیاد⟩ کوثل باشد",
+      "english": "the northernmost of the two stars that are on that timber which is the ⟨?base⟩ of the kawthal",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "JUDGE (agreement checked): «⟨?بنیاد⟩» is a run of undotted teeth, ا and د; both read بنیاد, doubtful. «چوب» is written «حوب». «بران» on the page; written «بر آن» (sheet §1, spacing). Control: Argo 11 'in carina puppis'. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 12,
+      "persian": "جنوبی ترین همان دو کوکب",
+      "english": "the southernmost of the same two stars",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "Control: Argo 12. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 13,
+      "persian": "شمالی ترین آن کواکب که بر ⟨?فرش⟩ کوثل اند",
+      "english": "the northernmost of those stars that are on the ⟨?deck⟩ of the kawthal",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "JUDGE (agreement checked): the word is written «ورس» (no dots); both read فرش, doubtful, and so it is kept wherever it recurs (row 17; 243 rows 32, 35, 40). Control: Argo 13 'in foris puppis'. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 14,
+      "persian": "متقدم آن سه کوکب که تالی اویند",
+      "english": "the preceding one of the three stars that follow it",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "Control: Argo 14. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 15,
+      "persian": "اوسط همان سه کوکب",
+      "english": "the middle one of the same three stars",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "Control: Argo 15. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 16,
+      "persian": "تالی همان سه کوکب",
+      "english": "the following one of the same three stars",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "Control: Argo 16. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 17,
+      "persian": "آن کوکب روشن ⟨…⟩ که تالی اوست و هم بر ⟨?فرش⟩ است",
+      "english": "the bright star ⟨…⟩ that follows it and is also on the ⟨?deck⟩",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "JUDGE: B saw a short group («ىد») between «روشن» and «که» and left it unread; A wrote nothing there. The enlarged picture shows a small separate mark there, so B is followed: one unread group, perhaps a slip. «اوست» is written «ادست» and «و هم» with a small و; both read them so. Control: Argo 17 'Splendida quae istas in foris sequitur' ('follows them'); the page has «اوست», 'it': reported, not changed.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 18,
+      "persian": "متقدم دو کوکب تاریک که ⟨?ابر⟩ کوکب ⟨?روشن⟩ اند",
+      "english": "the preceding one of two dark stars that are ⟨?upon⟩ the ⟨?bright⟩ star",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "JUDGE: A read «⟨?ابر⟩», Persian abar 'upon'; B read «⟨?برابر⟩», 'opposite'. The enlarged picture shows, after the ک of «که», a hook, an upright, one tooth and ر («کرابر»). If the hook is the ه of «که», the word is «ابر» (A); «که برابر» would need a further ب and ر before the alif. The ink favours A but does not settle it: kept ⟨?ابر⟩, for the third reading. «روشن» is compressed («ردسں»). Control: Argo 18 'quae sunt sub splendida' (below the bright one); neither reading says 'below': reported, not changed. THIRD READING (blind): ⟨?ابر⟩, letters probable, the word not certain: after «که», an upright ا, one undotted tooth joined to a descending ر, then «کوکب»; no second tooth or ر before the ا. A and the third agree: SETTLED as ⟨?ابر⟩, 'upon', still doubtful because A and the third both marked it so. CONTROL (compared only after settling): Argo 18 'quae sunt sub splendida', 'below the bright one'; the settled reading says 'upon': they differ, reported, not changed.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 19,
+      "persian": "تالی همان دو کوکب",
+      "english": "the following one of the same two stars",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "Control: Argo 19. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 20,
+      "persian": "متقدم دو کوکب که بالاء کوکب ⟨?روشن⟩ مذکور اند",
+      "english": "the preceding one of two stars that are above the ⟨?bright⟩ star mentioned",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "«بالاء» is written «بالاو» as in row 3 (A «بالا»: spelling only). «مذکور» is written «مدکور». Control: Argo 20. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 21,
+      "persian": "تالی همان دو کوکب",
+      "english": "the following one of the same two stars",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "Control: Argo 21. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 22,
+      "persian": "شمالی سه کوکب بر ⟨?ترسات⟩ اند و ⟨?کرل⟩ بر دقل است یعنی ⟨?تیر⟩ کشتی",
+      "english": "the northern one of three stars [that] are on the ⟨?shields⟩, and ⟨?کرل⟩ [a word not understood, given in its letters] on the daqal, that is, the ⟨?mast⟩ of the ship",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "JUDGE, NOT SETTLED (third reading). After «کوکب» A left two groups unread («ىرىر», «ىىسامت»); B read «بر ⟨?ترسات⟩» ('on the shields', plural of ترس). At three times enlargement the shapes are ٮر, ٮر, then a group with two or three teeth before س, ا and a final stroke («ٮرٮر ٮٮسامت»); «ترسات» would have no tooth between ر and س. After «و» A left «کرل» unread; B read «⟨?گوئی⟩», 'as it were'; the picture shows ک, a ر- or و-like stroke and an upright like ل, which does not show گوئی plainly. B says the Latin agreed with both readings after they were made; the judge did not decide by it. Both readings stay doubtful, in B's form, with A's unread groups recorded here. «⟨?تیر⟩» is one tooth and ر (both readers); 'mast' follows Knobel 1917, vocabulary to Argo no. 22, as cited by B; the page explains دقل with it. Control: Argo 22 'in scutulis et est quasi in malo'. THIRD READING (blind, 4 December 2026). WORD 4: third «بر», probable (a tooth and a descending ر, with a small mark above); B «بر»; A unread («ىرىر»). B and the third agree: SETTLED as «بر», 'on', without a doubt mark (B wrote it plainly; the third probable). The judge's sight of a doubled «ٮرٮر» is recorded and not followed. WORD 5: A unread («ىىسامت»); B ⟨?ترسات⟩, 'shields'; third ⟨?بنات⟩, probable (an initial tooth, a second tooth with one dot, ا, a final ت with two dots; two teeth before the ا, no س). All three differ: NOT SETTLED; kept in the judge's form ⟨?ترسات⟩. WORD 8: A unread, shaped like «کرل»; B ⟨?گوئی⟩, 'as it were'; third ⟨?کرل⟩, letters probable, the word not certain (a tall ک with no second bar, a short ر, an upright ل with its bowl; no و loop and no tooth group). A and the third agree on the letters: SETTLED as ⟨?کرل⟩, still doubtful because both marked it so; B's ⟨?گوئی⟩ is not taken. «کرل» is not a known Persian word, so the English gives it in its letters, unexplained; the third remarks that a similar shape seems to stand in rows 3 and 10 (read «کوثل» there), unchecked, and the word is not completed to «کوثل» here. The third's line shows «ردقل» where the page has «بر دقل»; that word was not among the disputed places and is left as judged. CONTROL (compared only after settling): Argo 22 'in scutulis et est quasi in malo'. «بر» agrees with 'in'. The settled ⟨?کرل⟩ does not give the control's 'quasi', 'as it were': they differ, reported, not changed. Word 5 is not settled and is not tested.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 23,
+      "persian": "اوسط همان سه کوکب",
+      "english": "the middle one of the same three stars",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "Control: Argo 23. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     }
+    ]
+   },
+   "margins": "none seen",
+   "catchword": "باقی کواکب سفینه",
+   "notes": [
+    "LAYOUT. Verso of leaf 117 (no pencil number; leaf mark from 241 and 243). A red-ruled table of 23 rows: a narrow empty star-number column at the right, the descriptions under the red head «نامهای کواکب», and five narrow number columns at the left with empty heads. Every number cell of every row is empty; scattered specks and dots are not letters. The rows are numbered by position. The seven numeral places of each row are counted as ⟨blank⟩ (sheet §2).",
+    "TITLE. Red: «جدول کواکب سفینه بزیادت ⟨…⟩ بر آنچه در مجسطی است» («برانچه» written joined, «انچه» for آنچه). Between «بزیادت» and «بر» stand two or three flat red strokes with small teeth (A two, B three); no letter or number can be read: ⟨…⟩, one unread item. (On 72 and 79 a group there was read «مب»; nothing here is read so.)",
+    "CATCHWORD. «باقی کواکب سفینه», slanting at the bottom left; it matches the red heading of 243.",
+    "WORDS (one English word each through the batch): ترس 'shield'; کوثل 'kawthal' (transliterated, explained by the page in row 10); بادبان 'sail'; کشتی 'ship' (lower case; the figure سفینه is 'the Ship'); چوب 'timber'; بنیاد 'base'; فرش 'deck'; گردن 'neck'; مقطع 'end'; دقل 'daqal' (transliterated, explained by the page with «یعنی»); تیر 'mast'; متقارن 'close together'; ابر 'upon'; مذکور 'mentioned'; سکان 'rudder'.",
+    "CONTROL TEST (after reading). The 23 rows follow Peters and Knobel 1915's Latin for Argo 1 to 23 in order (both readers). Disagreements: row 4 'northernmost' where the control has the more southern (page clear); row 17 'it' where the control has 'them'; row 18 ⟨?upon⟩ where the control has 'below'; row 3 adds 'that is, the sail of the ship'; row 22, after the third reading, has ⟨?کرل⟩ where the control has 'quasi', 'as it were'. No number column is filled, so no coordinate or magnitude can be tested.",
+    "THIRD READING (blind, 4 December 2026), on rows 18 and 22 only. Settled: row 18 ⟨?ابر⟩ (A and the third), row 22 «بر» (B and the third) and ⟨?کرل⟩ (A and the third). Not settled: row 22 ⟨?ترسات⟩ (A unread, B ترسات, the third بنات). Details in the row notes."
+   ]
+  },
+  {
+   "n": 243,
+   "seg": 0,
+   "leafLabel": "f. 118r",
+   "leafMark": "[f. 118r]",
+   "canvas": 243,
+   "persian": "[f. 118r]\n{باقی کواکب سفینه}\n{نامهای کواکب}\n[row 24] ⟨blank⟩ | جنوبی همان سه کوکب | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 25] ⟨blank⟩ | شمالی ترین دو کوکب متقارن که در زیر آن سه کوکب اند | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 26] ⟨blank⟩ | جنوبی همان دو کوکب تر | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 27] ⟨blank⟩ | جنوبی ترین آن دو کوکب که بر میان دقل یعنی ⟨?تیر⟩ کشتی اند | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 28] ⟨blank⟩ | شمالی ترین همان دو کوکب | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 29] ⟨blank⟩ | متقدم آن دو کوکب که بر طرف دقل اند | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 30] ⟨blank⟩ | تالی همان دو کوکب | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 31] ⟨blank⟩ | اکه در زیر سه کوکب اند که بر ⟨?ترسات⟩ تالی اند | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 32] ⟨blank⟩ | اکه بر مقطع ⟨?فرش⟩ است | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 33] ⟨blank⟩ | اکه میان دو سکان است بر آن چوب که ⟨?بنیاد⟩ کشتی باشد | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 34] ⟨blank⟩ | آن کوکب تاریک که تالی اوست | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 35] ⟨blank⟩ | آن کوکب روشن که تالی اوست در زیر ⟨?فرش⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 36] ⟨blank⟩ | اکه بر ⟨?چوب⟩ اوست و کوکبی روشنست و بر آن چوب که ⟨?بنیاد⟩ کشتی است | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 37] ⟨blank⟩ | متقدم آن سه کوکب که تالی اویند | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 38] ⟨blank⟩ | اوسط همان سه کوکب | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 39] ⟨blank⟩ | تالی همان سه کوکب | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 40] ⟨blank⟩ | متقدم آن دو کوکب که تالی اویند و آنجا که مقطع ⟨?فرش⟩ است | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 41] ⟨blank⟩ | تالی همان دو کوکب | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 42] ⟨blank⟩ | متقدم آن دو کوکب که بر سکان شمالی متقدم اند | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 43] ⟨blank⟩ | تالی همان دو کوکب | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 44] ⟨blank⟩ | متقدم آن دو کوکب که بر سکان اند و او سهیل است | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 45] ⟨blank⟩ | تالی همان دو کوکب | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\nجمله چهل و پنج کوکبست ازالجمله از قدر اول {ا} و از دوم {⟨?و⟩} و از سیوم {⟨…⟩} و از چهارم {⟨?۸⟩} و از پنجم {⟨?خ⟩} و از ششم {ا}",
+   "table": {
+    "rows": [
+     {
+      "n": 24,
+      "persian": "جنوبی همان سه کوکب",
+      "english": "the southern one of the same three stars",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "A small separate stroke like ر or ز stands above the line (both readers); not read, not counted. Control: Argo 24. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 25,
+      "persian": "شمالی ترین دو کوکب متقارن که در زیر آن سه کوکب اند",
+      "english": "the northernmost of two stars close together that are below those three stars",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "Control: Argo 25. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 26,
+      "persian": "جنوبی همان دو کوکب تر",
+      "english": "the more southern of the same two stars",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "«تر» is written after «کوکب», at the end of the row (both readers); it is kept where it stands in the Persian and taken with «جنوبی» in the English ('more southern'). Control: Argo 26 'Australior ipsarum'. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 27,
+      "persian": "جنوبی ترین آن دو کوکب که بر میان دقل یعنی ⟨?تیر⟩ کشتی اند",
+      "english": "the southernmost of the two stars that are on the middle of the daqal, that is, the ⟨?mast⟩ of the ship",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "JUDGE (agreement checked): a small ا stands before «دقل» («میان ادقل»), not counted; «⟨?تیر⟩» is one tooth and ر, as on 242 row 22. Control: Argo 27 'in medio malo'. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 28,
+      "persian": "شمالی ترین همان دو کوکب",
+      "english": "the northernmost of the same two stars",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "Control: Argo 28. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 29,
+      "persian": "متقدم آن دو کوکب که بر طرف دقل اند",
+      "english": "the preceding one of the two stars that are on the tip of the daqal",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "«طرف دقل» written joined. Control: Argo 29. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 30,
+      "persian": "تالی همان دو کوکب",
+      "english": "the following one of the same two stars",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "Control: Argo 30. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 31,
+      "persian": "اکه در زیر سه کوکب اند که بر ⟨?ترسات⟩ تالی اند",
+      "english": "the one that is below three stars which are on the following ⟨?shields⟩",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "JUDGE, NOT SETTLED (third reading). A left the word after «که بر» unread (like «ىىسات»); B read «⟨?ترسات⟩», 'shields', as on 242 row 22. At three times enlargement the group is ٮر followed by teeth, س, ا and ت («ٮرٮٮسات»), with more teeth before س than ترسات has. Kept in B's doubtful form. «اکه … اند», a singular subject with a plural verb, as written. Control: Argo 31 'Quae est sub tertia in sequente scutulo' (under the third on the following little shield); the page has three stars and no 'third': reported. THIRD READING (blind, 4 December 2026): ⟨?بنات⟩, probable: an initial tooth, a second tooth with one dot, an upright ا, a final ت with two dots; two teeth before the ا and no س. A: unread («ىىسات», with س); B: ⟨?ترسات⟩. All three differ: NOT SETTLED; kept as ⟨?ترسات⟩ in the judge's form, with the English '⟨?shields⟩' doubtful. Not tested against the control, since it is not settled.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 32,
+      "persian": "اکه بر مقطع ⟨?فرش⟩ است",
+      "english": "the one that is on the end of the ⟨?deck⟩",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "«فرش» written «ورش»; a small ر after «است», not counted (both readers). Control: Argo 32 'Quae in abscissione fororum est'. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 33,
+      "persian": "اکه میان دو سکان است بر آن چوب که ⟨?بنیاد⟩ کشتی باشد",
+      "english": "the one that is between the two rudders, on that timber which is the ⟨?base⟩ of the ship",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "«بران» on the page, written «بر آن». Control: Argo 33 'Quae inter gubernacula in carina'. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 34,
+      "persian": "آن کوکب تاریک که تالی اوست",
+      "english": "the dark star that follows it",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "Control: Argo 34. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 35,
+      "persian": "آن کوکب روشن که تالی اوست در زیر ⟨?فرش⟩",
+      "english": "the bright star that follows it, below the ⟨?deck⟩",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "Control: Argo 35 'sub foris'. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 36,
+      "persian": "اکه بر ⟨?چوب⟩ اوست و کوکبی روشنست و بر آن چوب که ⟨?بنیاد⟩ کشتی است",
+      "english": "the one that is on its ⟨?timber⟩, and it is a bright star, and [it is] on that timber which is the ⟨?base⟩ of the ship",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "JUDGE: A wrote ⟨?جنوب⟩, 'south', by sense (with جوب as the letters' other reading); B wrote ⟨?چوب⟩, 'timber', from the letters. At three times enlargement the word after «بر» is ح, و, ب («حوب»), with no ن tooth between ح and و. Settled for B by rule 7 (the letters, marked doubtful). Control: Argo 36 'Splendida quae ad meridiem istius est in inferiore carina' ('to the south of it'): the sense of the control would fit جنوب, which the page does not show: reported, not changed.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 37,
+      "persian": "متقدم آن سه کوکب که تالی اویند",
+      "english": "the preceding one of the three stars that follow it",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "«آن» is written «ان». Control: Argo 37. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 38,
+      "persian": "اوسط همان سه کوکب",
+      "english": "the middle one of the same three stars",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "Control: Argo 38. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 39,
+      "persian": "تالی همان سه کوکب",
+      "english": "the following one of the same three stars",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "Control: Argo 39. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 40,
+      "persian": "متقدم آن دو کوکب که تالی اویند و آنجا که مقطع ⟨?فرش⟩ است",
+      "english": "the preceding one of the two stars that follow it, and [it is] there where the end of the ⟨?deck⟩ is",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "JUDGE (agreement checked): «آنجا» is written «انحا», run into «که»; both read آنجا (B doubtful); the picture supports it. «فرش» written «ورس». Control: Argo 40 'juxta abscissionem'. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 41,
+      "persian": "تالی همان دو کوکب",
+      "english": "the following one of the same two stars",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "Control: Argo 41. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 42,
+      "persian": "متقدم آن دو کوکب که بر سکان شمالی متقدم اند",
+      "english": "the preceding one of the two stars that are on the northern, preceding steering oar",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "Control: Argo 42. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 43,
+      "persian": "تالی همان دو کوکب",
+      "english": "the following one of the same two stars",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "Control: Argo 43. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 44,
+      "persian": "متقدم آن دو کوکب که بر سکان اند و او سهیل است",
+      "english": "the preceding one of the two stars that are on the steering oar, and it is Suhayl",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "JUDGE (agreement checked): «اند» is small and squeezed, «و او» written close, «سهیل» clear. Control: Argo 44 'Praecedens duarum reliquarum in gubernaculo', named Canopus. Agrees. [Editor's note: Peters and Knobel 1915, Argo 44, name this star Canopus.]",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     },
+     {
+      "n": 45,
+      "persian": "تالی همان دو کوکب",
+      "english": "the following one of the same two stars",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩",
+      "latitude": "⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "«دو» written with a dot («ذو»). Control: Argo 45. Agrees.",
+      "extra": {
+       "number_cell": "⟨blank⟩"
+      }
+     }
+    ]
+   },
+   "margins": "none seen",
+   "catchword": "none (recto)",
+   "notes": [
+    "LAYOUT. Leaf 118 recto, pencil '118' at the top left. Red heading «باقی کواکب سفینه», red head «نامهای کواکب», 22 rows (Argo 24 to 45, numbered on from 242), then the total line across the whole table in black with a red sign after each magnitude. Every cell of the number columns is empty; specks are not letters.",
+    "TOTAL. «جمله چهل و پنج کوکبست», 'In all, forty-five stars', agrees with the 23 + 22 rows. The next word is written «ازالجمله» (B); A wrote «از آن جمله». The enlarged picture shows ا ل joined to جمله and no ن, so B is followed (spelling of 'of which'; the sense is the same). «از قدر» stands only before «اول». The six red signs are set down in 'total.cells' and counted as numeral items, not words. They are small and some look like Persian figures (۱, ۶, ۲, ۸) as much as abjad letters; this is not settled.",
+    "CONTROL TEST (after reading). Order: the rows follow Peters and Knobel 1915's Latin for Argo 24 to 45 (both readers). Disagreements: row 36 ⟨?timber⟩ where the control has 'to the south of it'; row 31 has no 'third'. Count: 45, as Ptolemy (VizieR J/A+A/544/A31/ptolema, P 849 to 893, as cited by both readers). Counts by magnitude, Ptolemy: 1, 6, 11, 19, 7, 1. The page after the third reading: 1, ⟨?6⟩, unread, ⟨?8⟩, ⟨?خ⟩ (600 as written, no possible count), 1. It agrees for the first and sixth and, if و is right, the second; the fourth (settled ⟨?8⟩) does not agree with 19; the fifth sign as settled does not agree with 7; the third cannot be tested. Al-Ṣūfī's own counts by magnitude are in no control file, so nothing is corrected.",
+    "THIRD READING (blind, 4 December 2026), on the three disputed red signs of the total line and on row 31. Settled: the fourth-magnitude sign ⟨?۸⟩ → ⟨?8⟩ (B and the third) and the fifth-magnitude sign ⟨?خ⟩ (A and the third; value not settled). Not settled: the third-magnitude sign (all three name the same undotted hook differently) and row 31 ⟨?ترسات⟩. The third reader notes that the sign after «چهارم» is a figure, not an abjad letter, so the counts on this line may be written in figures; that is not settled for the other signs. The third also tested the sum (the signs must total 45) only after reading and found that no reading of the doubtful signs it could see reaches 45; the sum was not used to choose.",
+    "[Editor, 4 Dec 2026: The total line reads counts that cannot all stand: «⟨?خ⟩», if read as a numeral, is 600, which is impossible for one figure. The reading is kept and reported; no count is supplied from a catalogue.]"
+   ]
+  }
+ ]
+}

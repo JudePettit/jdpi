@@ -1,0 +1,82 @@
+{
+ "slug": "diocletian-edict",
+ "chapter": 17,
+ "lang": "grc",
+ "dir": "ltr",
+ "marks": "editor",
+ "originals": {
+  "c17-p01": "[ΠΕΡΙ] ΤΩΝ ΜΙΣΘΩΝ ΤΗΣ ΒΕΚΤΟΥ[Ρ]ΗΣ.",
+  "c17-p02": ". . α ἐν ἀνθρώπῳ κατὰ μείλιον . . . . . . . 𐆖 βʹ",
+  "c17-p03": ". . . . ης μισθὸς κατὰ μεῖλιν αʹ 𐆖 ιβʹ",
+  "c17-p04": "[βε]κτοῦρα κάρρου γεγομω[μέ]νου ἰς λείτρας ͵ασʹ καθʼ ἕκαστον μείλιον 𐆖 κʹ",
+  "c17-p05": "βεκτοῦρα γόμου καμήλου ἐκ λειτρῶν χʹ καθʼ ἕκαστον μείλιον 𐆖 ηʹ",
+  "c17-p06": "βεκτοῦρα ὄνου γεγομωμένου καθʼ ἕκαστον μείλιον 𐆖 δʹ"
+ },
+ "notes": {
+  "c17-p01": [
+   "Restored text: the word ΠΕΡΙ ('on') and the letter Ρ in ΒΕΚΤΟΥ[Ρ]ΗΣ are lost on the stone and restored in Mommsen's text. The English translates the restored heading.",
+   "βεκτοῦρα is the Latin word vectura (carriage, the cost of carrying goods) written in Greek letters; the heading has it in the genitive, ΒΕΚΤΟΥΡΗΣ. The edict's Greek uses the Latin word rather than a Greek one, so it is shown beside the English.",
+   "This heading opens a section of Mommsen's chapter 17 (lines 17,1 to 17,5). On the same page his chapter 17 goes on with a second section, on hay (ΠΕΡΙ ΧΟΡΤΟΥ, 17,6 to 17,8), which is not part of this file.",
+   "The section survives only in Greek, on one copy, the Megalopolis copy, as the source record says. No Latin wording of it is in Mommsen's text."
+  ],
+  "c17-p02": [
+   "The beginning of the line is lost except a final letter α, and the end of the line is lost too. Neither gap is restored in Mommsen's text, and VM does not restore them. The α could be the end of a word such as βεκτοῦρα, which opens 17,3 to 17,5, but the stone does not show this.",
+   "ἐν ἀνθρώπῳ is doubtful in sense. It could mean carriage by a man, that is a porter carrying a load, or a charge reckoned per person carried. The lost words would decide it; the English marks it as doubtful.",
+   "μείλιον (meilion, also spelt μεῖλιν in 17,2) is a word borrowed from Latin for the Roman mile, written in Greek letters. The Latin name of the mile is mille passuum or mille passus, 'a thousand paces', also shortened to mille; which Latin form the Greek word comes from is not certain. It is not converted to a modern figure. The English keeps the word itself, meilion, with the gloss 'the Roman mile' at its first use, as the wage list keeps pes and pondo (editor's change of 25 November 2026; the first version had 'Roman mile').",
+   "𐆖 βʹ: Mommsen's denarius sign followed by the Greek numeral βʹ, 2.",
+   "Kent's English of 1920, read as a check after this English was written (address in the translator's note), gives this line as 'Transportation, one person, one mile', that is a charge per person carried. VM keeps ⟨?by a man⟩ and gives both readings, because the line is broken at both ends and the lost words could point either way."
+  ],
+  "c17-p03": [
+   "The beginning of the line is lost; only the ending -ης survives. Mommsen's apparatus records a proposal by Loring, [ἁμάξ]ης, 'of a wagon', which would give 'the charge for a wagon per one mile'. The text itself does not restore it, so the English leaves the gap. Loring is named in the apparatus only; he is not identified here.",
+   "The ending -ης is most easily read as a genitive governed by μισθός ('the charge for ...'), but without the lost word this is not certain.",
+   "μεῖλιν is a variant spelling of μείλιον (17,1a). αʹ is the Greek numeral 1; ιβʹ is 12."
+  ],
+  "c17-p04": [
+   "Restored text: the letters βε at the start of [βε]κτοῦρα and μέ in γεγομω[μέ]νου are supplied in Mommsen's text. His apparatus says the stone has ΓΕΓΟΜΩΝΟΥ; the supplied syllable gives γεγομωμένου, 'loaded', the same word as in 17,5. The English translates the restored text.",
+   "ἰς is a spelling of εἰς, 'to'. With the number it gives the size of the load; whether 1,200 litrai is the exact load or the most allowed is not said.",
+   "λίτρα (litra; λείτρας here, λειτρῶν in 17,4) is the Greek word used for the Roman pound, Latin libra. It is not converted to a modern weight. The English keeps the word, plural litrai, as the wage list keeps pondo and libra (editor's change of 25 November 2026; the first version had 'pounds').",
+   "κάρρον is the Latin carrus, a wagon, written in Greek letters. The text does not describe the vehicle further.",
+   "͵ασʹ is the Greek numeral 1,200 (͵α = 1,000, σ = 200); κʹ is 20."
+  ],
+  "c17-p05": [
+   "ἐκ λειτρῶν χʹ, literally 'out of 600 litrai', gives what the camel's load consists of.",
+   "χʹ is the Greek numeral 600; ηʹ is 8."
+  ],
+  "c17-p06": [
+   "No weight is given for the donkey's load, unlike the wagon (17,3) and the camel (17,4).",
+   "δʹ is the Greek numeral 4."
+  ]
+ },
+ "extras": {
+  "c17-p01": {
+   "printPage": "p. 34",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c17-p02": {
+   "printPage": "p. 34",
+   "doubtMarks": 1,
+   "gapMarks": 2
+  },
+  "c17-p03": {
+   "printPage": "p. 34",
+   "doubtMarks": 0,
+   "gapMarks": 1
+  },
+  "c17-p04": {
+   "printPage": "p. 34",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c17-p05": {
+   "printPage": "p. 34",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c17-p06": {
+   "printPage": "p. 34",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  }
+ }
+}

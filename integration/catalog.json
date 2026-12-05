@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T14:32:56.943Z",
+  "generated": "2026-12-05T22:01:29.061Z",
   "name": "Vitruvian Manager data catalogue",
   "publisher": "JDP-Iq",
   "description": "Every public dataset in Vitruvian Manager (VM, by JDP-Iq), with its fields, size, licence and sources. Read-only; no keys. Files are static JSON on this site; the MCP server (/mcp) and the JSON API (/api/v1/) query them with row and size caps.",
@@ -1133,7 +1133,7 @@
           "description": "Soft-news class when the story is not hard news: s sport, e entertainment, l lifestyle; absent for news"
         }
       ],
-      "rows": 5275,
+      "rows": 5271,
       "licence": "Headlines, standfirsts and links © their publishers, quoted for reference; selection and metadata © JDP-Iq.",
       "sources": [
         "RSS and Atom feeds of the publishers listed in intelligence-briefing-sources",
@@ -1142,7 +1142,7 @@
       "updated": "2026-12-05",
       "refresh": "twice daily",
       "page": "q/briefing.html",
-      "bytes": 2283242
+      "bytes": 2279266
     },
     {
       "id": "intelligence-briefing-sources",
@@ -1210,7 +1210,7 @@
       "updated": "2026-12-05",
       "refresh": "twice daily",
       "page": "q/briefing.html",
-      "bytes": 2283242
+      "bytes": 2279266
     },
     {
       "id": "daily-synopsis-stories",
@@ -1422,7 +1422,7 @@
           "description": "The same item at the other outlets that carried it, each { source, url, title, access }"
         }
       ],
-      "rows": 475,
+      "rows": 474,
       "licence": "Titles, links and short summaries © their publishers, quoted for reference; classification and metadata © JDP-Iq.",
       "sources": [
         "RSS and Atom feeds of the journals, working-paper series, central banks, think tanks and economics desks listed in econ-briefing-sources"
@@ -1430,7 +1430,7 @@
       "updated": "2026-12-05",
       "refresh": "6-hourly",
       "page": "econ/briefing/index.html",
-      "bytes": 272350
+      "bytes": 272230
     },
     {
       "id": "econ-briefing-sources",
@@ -1566,7 +1566,7 @@
       "updated": "2026-12-05",
       "refresh": "6-hourly",
       "page": "econ/briefing/index.html",
-      "bytes": 272350
+      "bytes": 272230
     },
     {
       "id": "science-briefing-stories",
@@ -1659,7 +1659,7 @@
           "description": "The same item at the other outlets that carried it, each { source, url, title, access }"
         }
       ],
-      "rows": 1247,
+      "rows": 1266,
       "licence": "Titles, links and short summaries © their publishers, quoted for reference; classification and metadata © JDP-Iq.",
       "sources": [
         "RSS and Atom feeds of the journals and science desks listed in science-briefing-sources (Springer Nature, AAAS, Cell Press, PNAS, APS, Wiley, IOP, AAS, PLOS, NASA, ESA and others)"
@@ -1667,7 +1667,7 @@
       "updated": "2026-12-05",
       "refresh": "6-hourly",
       "page": "science/briefing/index.html",
-      "bytes": 732589
+      "bytes": 744228
     },
     {
       "id": "science-briefing-sources",
@@ -1793,7 +1793,7 @@
       "updated": "2026-12-05",
       "refresh": "6-hourly",
       "page": "science/briefing/index.html",
-      "bytes": 732589
+      "bytes": 744228
     },
     {
       "id": "digital-briefing-stories",
@@ -1891,7 +1891,7 @@
           "description": "The same item at the other outlets that carried it, each { source, url, title, access }"
         }
       ],
-      "rows": 1043,
+      "rows": 1062,
       "licence": "Titles, links and short summaries © their publishers, quoted for reference; classification and metadata © JDP-Iq.",
       "sources": [
         "RSS and Atom feeds of the journals, preprint servers, labs and technology desks listed in digital-briefing-sources"
@@ -1899,7 +1899,7 @@
       "updated": "2026-12-05",
       "refresh": "6-hourly",
       "page": "digital/briefing/index.html",
-      "bytes": 608367
+      "bytes": 619803
     },
     {
       "id": "digital-briefing-sources",
@@ -2045,7 +2045,7 @@
       "updated": "2026-12-05",
       "refresh": "6-hourly",
       "page": "digital/briefing/index.html",
-      "bytes": 608367
+      "bytes": 619803
     },
     {
       "id": "political-calendar",
@@ -2229,7 +2229,7 @@
           "description": "English Wikipedia article"
         }
       ],
-      "rows": 15244,
+      "rows": 15245,
       "licence": "Wikidata facts, labels and descriptions CC0; tags and links © JDP-Iq. (Wikipedia summaries, CC BY-SA 4.0, are only in the full entity records.)",
       "sources": [
         "Wikidata (CC0)",
@@ -2242,7 +2242,7 @@
         "lake/data/index.json",
         "lake/data/e/*.json"
       ],
-      "bytes": 4527433
+      "bytes": 4527735
     },
     {
       "id": "retrospective-wars",

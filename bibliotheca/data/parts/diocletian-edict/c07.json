@@ -1,0 +1,788 @@
+{
+ "slug": "diocletian-edict",
+ "chapter": 7,
+ "lang": "la",
+ "dir": "ltr",
+ "marks": "editor",
+ "originals": {
+  "c07-p01": "DE MERCEDIBVS OPER(<i>arior</i>)VM",
+  "c07-p02": "Operario rustico (<i>pasto diu</i>)rni 𐆖 viginti quinque.",
+  "c07-p03": "",
+  "c07-p04": "Lapidario stru(<i>ctori ut supra diurni</i>) 𐆖 quinquaginta.",
+  "c07-p05": "Fabro intestin(<i>ario ut supra diur</i>)ni 𐆖 quinquaginta.",
+  "c07-p06": "",
+  "c07-p07": "Calcis coctor(<i>i ut supra diurni</i>) 𐆖 quinqua(<i>ginta</i>).",
+  "c07-p08": "Marmorario (<i>ut supra diurni</i>) 𐆖 sexag(<i>inta</i>).",
+  "c07-p09": "Musaeario (<i>ut supra diurni</i>) 𐆖 sexa(<i>ginta</i>).",
+  "c07-p10": "(<i>Tessell</i>)ario ut sup(<i>ra diu</i>)rni 𐆖 qu(<i>inquaginta</i>).",
+  "c07-p11": "(<i>Picto</i>)ri parietario u(<i>t</i>) supra diurni 𐆖 septuagin(<i>ta quinque</i>).",
+  "c07-p12": "(<i>Pi</i>)ctori imaginario ut supra diurni 𐆖 centum quin(<i>quaginta</i>).",
+  "c07-p13": "Carpentario ut supra diurni 𐆖 quinqua(<i>ginta</i>).",
+  "c07-p14": "Fabro ferrario ut supra diurni 𐆖 quinquag(<i>inta</i>).",
+  "c07-p15": "Pistori ut supra diurni 𐆖 quinquagin<i>ta</i>.",
+  "c07-p16": "Naupego i<i>n</i> nabi maritima ut supra diurni 𐆖 sexaginta.",
+  "c07-p17": "I<i>n</i> nabi amnica ut supra diurni 𐆖 quinquagint(<i>a</i>).",
+  "c07-p18": "Lateris crudi ad laterculos diurnam mercedem, in lateribus quattuor pedum vinum, ita ut ipse sibi inpensam praep(<i>a</i>)ret, pasto 𐆖 duos.",
+  "c07-p19": "Item lateris ex luto diurnam mercedem, in lateribus n° octo, ita ut ipse sibi inpensam praeparet, pasto 𐆖 duos.",
+  "c07-p20": "Camelario sibe asinario et burdonario pasto diurni 𐆖 biginti q(<i>ui</i>)nque.",
+  "c07-p21": "Pastori pasto diurnos 𐆖 biginti.",
+  "c07-p22": "Mulioni pasto diurnos 𐆖 biginti quinque.",
+  "c07-p23": "Mulomedico tonsurae et aptaturae pedum in capite uno 𐆖 sex.",
+  "c07-p24": "Deple<i>tu</i>rae et purgat<i>u</i>rae capitis per singula capita 𐆖 biginti.",
+  "c07-p25": "Tonsori per homines singulos 𐆖 duos.",
+  "c07-p26": "Tonsori pecorum in uno capitae pasto 𐆖 duos.",
+  "c07-p27": "DE AERAMENTO.",
+  "c07-p28": "Aerario in orichalco mercedis in p° I 𐆖 octo.",
+  "c07-p29": "In cupri in p° I 𐆖 sex.",
+  "c07-p30": "In basculis dibersi generis in p° I 𐆖 sex.",
+  "c07-p31": "In si<i>g</i>illis vel statuis in p° I 𐆖 quattuor.",
+  "c07-p32": "Indu<i>c</i>tilis aeramenti in p° I 𐆖 sex.",
+  "c07-p33": "Plastae imaginario diurnae mercedis pasto 𐆖 septuaginta quinque.",
+  "c07-p34": "Reliquis plastis gupsariis p<i>a</i>stis diurnos 𐆖 quinquaginta.",
+  "c07-p35": "Aquario omni die operanti pasto diurnos 𐆖 biginti quinque.",
+  "c07-p36": "Cloacario omni die operanti pasto diurnos 𐆖 biginti quinque.",
+  "c07-p37": "Samiatori in spat<i>h</i>a exs usu 𐆖 biginti quinque.",
+  "c07-p38": "In casside e<i>x</i>s usu 𐆖 biginti quinque.",
+  "c07-p39": "In sequri 𐆖 sex.",
+  "c07-p40": "In bipenni 𐆖 octo.",
+  "c07-p41": "Bagina spat<i>h</i>ae 𐆖 cen(<i>tum</i>).",
+  "c07-p42": "Membranario in ///t/endone pedali pergamen(<i>ae</i>) (Đ XL)",
+  "c07-p43": "Scriptori in scr<i>i</i>ptura optima versus n̄ centum (Đ XXV)",
+  "c07-p44": "Sequ(<i>enti</i>)s scripturae bersuum n° centum (Đ XX)",
+  "c07-p45": "Tabellanioni in scriptura libelli bel tabular(um <i>in ver</i>)sibus n° centum 𐆖 (X)",
+  "c07-p46": "Bracario pro excisura et <i>o</i>rnatura pro birro qualitatis primae 𐆖 se(<i>xaginta</i>).",
+  "c07-p47": "Pro birro qualitatis secundae 𐆖 quadrag(<i>inta</i>).",
+  "c07-p48": "Pro caracalla maiori 𐆖 biginti q(<i>uinque</i>).",
+  "c07-p49": "Pro caracalli minori 𐆖 biginti.",
+  "c07-p50": "Pro bracibus 𐆖 biginti.",
+  "c07-p51": "Pro udonibus 𐆖 quattuor.",
+  "c07-p52": "Sarcinatori in beste soubtili replicaturae 𐆖 sex.",
+  "c07-p53": "Eidem aperturae cum subsutura holosericae 𐆖 quinquaginta.",
+  "c07-p54": "Eidem aperturae cum subsutura supsericae 𐆖 triginta.",
+  "c07-p55": "(<i>Sub</i>)suturae in beste grossiori 𐆖 quattuor.",
+  "c07-p56": "(<i>Ce</i>)ntunclum equestrae quoactile album sibe nigrum librarum trium 𐆖 centum.",
+  "c07-p57": "(<i>C</i>)entunclum primum ornatum ab acu ponderis s. s. 𐆖 cc quinq(<i>uaginta</i>).",
+  "c07-p58": ".....atori (<i>in</i> tuni)ca muliebri vulgari rudi 𐆖 sedecim.",
+  "c07-p59": "(Ab usu) 𐆖 decem.",
+  "c07-p60": "(I)n strictoria birili de tela 𐆖 decem.",
+  "c07-p61": "Ab usu 𐆖 sex.",
+  "c07-p62": "In infantili rude 𐆖 sex.",
+  "c07-p63": "Ab usu 𐆖 duos.",
+  "c07-p64": "Sagum sive rachanam rudem 𐆖 sedecim.",
+  "c07-p65": "Ab usu 𐆖 sex.",
+  "c07-p66": "In tapete rudi 𐆖 viginti quattuor.",
+  "c07-p67": "Ab usu 𐆖 decem.",
+  "c07-p68": "Ceromatitae in singulis discipulis menstruos 𐆖 quinquaginta.",
+  "c07-p69": "Paedagogo in singulis pueris menstruos 𐆖 quinquaginta.",
+  "c07-p70": "Magistro institutor<i>i</i> litterarum in singulis pueris menstruos 𐆖 L.",
+  "c07-p71": "Calculatori in singulis pueris menstruos 𐆖 septuaginta quinqu<i>e</i>.",
+  "c07-p72": "Notario in singulis pueris menstruos 𐆖 septuaginta quinque.",
+  "c07-p73": "Librario sibe antiquario in singulis discipulis menstruos 𐆖 quinquaginta.",
+  "c07-p74": "<i>G</i>rammatico Graeco sibe Latino et geometrae in singulis discipulis menstruos 𐆖 ducentos.",
+  "c07-p75": "Oratori sibe sofistae in singulis discipulis menstruos 𐆖 ducent<i>o</i>s quinquaginta.",
+  "c07-p76": "Advocato sive iuris perito mercedis in postulatione 𐆖 ducentos quinquaginta.",
+  "c07-p77": "In cognitione 𐆖 mille.",
+  "c07-p78": "Architecto magistro per singulos pueros menstruos 𐆖 centum.",
+  "c07-p79": "Capsario in singulis labantibus 𐆖 duos.",
+  "c07-p80": "Balnaeatori privatario in singulis lavantibus 𐆖 duos."
+ },
+ "notes": {
+  "c07-p01": [
+   "The letters \"arior\" of OPER(arior)VM are restored by Mommsen by conjecture (italic in his print). Only OPER...VM is on the stone, so \"workmen\" (operarii, labourers, workers for hire) is in square brackets.",
+   "merces: wage, pay. The same word is used for the daily wage of a brickmaker (7,15, 7,16), the wage per pondo of a bronzesmith (7,24a) and the pay of an advocate (7,72). VM gives it as \"wage\" throughout, except at 7,72, where an advocate's pay is given as \"fee\"."
+  ],
+  "c07-p02": [
+   "\"pasto diu\" is restored by Mommsen by conjecture (italic in his print); \"rni\" of diurni is on the stone. So \"with keep\" is in square brackets; \"daily\" rests on the surviving letters.",
+   "pasto, literally \"fed\": the worker is fed by the employer as well as paid the sum given. VM gives it as \"with keep\" throughout.",
+   "The sign 𐆖 is the denarius sign as Mommsen's text prints it; Blümner's introduction (p. IX) lists the denarius sign among the signs of the Latin inscriptions themselves. The sums are given in words on the stone and in words here."
+  ],
+  "c07-p03": [
+   "Mommsen leaves this line empty. His apparatus (p. 20), as quoted in the source file: \"post 1a videtur excidisse versiculus respondens in Graecis servatorum primo\", that is, a line matching the first of those kept in the Greek seems to have fallen out after 1a. The Greek is not in the source file, so nothing is supplied."
+  ],
+  "c07-p04": [
+   "\"ctori ut supra diurni\" is restored by Mommsen by conjecture (italic in his print); only \"Lapidario stru\" is on the stone. structor, \"builder\", is Mommsen's likely completion of \"stru\"; the letters do not fix it, so \"builder\" is in square brackets, as is the rest of the formula.",
+   "ut supra, \"as above\": I take it to repeat the terms of 7,1a, that is, with keep. But the \"with keep\" of 7,1a (pasto diu...) is itself restored by Mommsen, and \"ut supra\" here is restored too, so what \"as above\" repeats is not certain from the stone. \"ut supra\" is on the stone from 7,7 on, and \"pasto diurni\" is on the stone at 7,17, which makes the reading likely but does not prove it."
+  ],
+  "c07-p05": [
+   "\"ario ut supra diur\" is restored by Mommsen by conjecture (italic in his print). \"intestin\" and \"ni\" are on the stone.",
+   "faber intestinarius: a worker on the inner woodwork of a building, a joiner, as against a builder of the frame."
+  ],
+  "c07-p06": [
+   "Mommsen leaves this line empty. His apparatus (p. 20), as quoted in the source file: \"post 3 videtur excidisse fabro tignuario ut supra diurni 𐆖 quinquaginta\", that is, an entry for a carpenter (faber tignuarius) at fifty denarii a day seems to have fallen out after 3. That entry is Mommsen's guess, not the stone's, and is not put into the English."
+  ],
+  "c07-p07": [
+   "\"i ut supra diurni\" and \"ginta\" are restored by Mommsen by conjecture (italic in his print). \"quinqua\" on the stone can only begin quinquaginta, fifty. A second word (for example quinque, as Mommsen restores at 7,8) could have followed; Mommsen restores none, so the sum is given as fifty."
+  ],
+  "c07-p08": [
+   "\"ut supra diurni\" and \"inta\" are restored by Mommsen by conjecture (italic in his print). \"sexag\" on the stone can only begin sexaginta, sixty. A second word could have followed; Mommsen restores none, so the sum is given as sixty."
+  ],
+  "c07-p09": [
+   "\"ut supra diurni\" and \"ginta\" are restored by Mommsen by conjecture (italic in his print).",
+   "musaearius: a worker in mosaic (opus musivum). The edict does not say how his work differs from that of the tessellarius in 7,7."
+  ],
+  "c07-p10": [
+   "\"Tessell\" is restored by Mommsen by conjecture (italic in his print); only \"ario\" of the trade's name is on the stone, so the trade itself is a conjecture and is in square brackets. A tessellarius would be one who sets tesserae, the small cubes of a mosaic.",
+   "\"ra diu\" and \"inquaginta\" are restored by Mommsen by conjecture (italic in his print). Only \"qu\" of the sum survives, so the figure fifty is Mommsen's and is in square brackets."
+  ],
+  "c07-p11": [
+   "\"Picto\" of pictori and \"t\" of ut are restored by Mommsen by conjecture (italic in his print). \"ri parietario\" is on the stone. The figure painter of 7,9 makes \"painter\" likely, but it is restored.",
+   "\"ta quinque\" is restored by Mommsen by conjecture (italic in his print). \"septuagin\" survives, so the wage is at least seventy; the \"five\" is Mommsen's.",
+   "parietarius, \"of walls\": a painter of walls, as against the figure painter of the next line."
+  ],
+  "c07-p12": [
+   "\"Pi\" of pictori and \"quaginta\" are restored by Mommsen by conjecture (italic in his print). \"centum quin\" survives; it could begin quinque (one hundred and five) as well as quinquaginta, so \"fifty\" is in square brackets.",
+   "imaginarius, \"of images\": a painter of figures and pictures. The same word marks the modeller of figures in 7,29.",
+   "Kent 1920 (read as a check after this English was written) lists a \"Wall decorator\" at $.651 a day; at his own rate of .434 cents to the denarius that is 150 denarii, the sum of this line. The sense differs: VM keeps \"figure painter\", because the Latin sets the pictor imaginarius against the pictor parietarius, the wall painter of 7,8, who is paid less."
+  ],
+  "c07-p13": [
+   "carpentarius: a maker of carts and carriages (from carpentum, a two-wheeled carriage), not a carpenter in the English sense.",
+   "Kent 1920 lists \"Mason, carpenter\" together at $.217 a day, fifty denarii at his rate. He does not say which Latin line his \"carpenter\" renders. If it is this one, VM differs and keeps \"wagon maker\"; it could also be the joiner of 7,3, also at fifty.",
+   "\"ginta\" is restored by Mommsen by conjecture (italic in his print)."
+  ],
+  "c07-p14": [
+   "\"inta\" is restored by Mommsen by conjecture (italic in his print)."
+  ],
+  "c07-p15": [
+   "pistor: a baker, who in Roman practice also milled the grain.",
+   "The last letters \"ta\" of quinquaginta are restored by Mommsen by conjecture (italic in his print)."
+  ],
+  "c07-p16": [
+   "naupegus is the Greek ναυπηγός, shipbuilder, in Latin letters.",
+   "\"nabi\" is navi, \"ship\", with b written for v, as the stone often does (biginti, sibe, bagina, beste and others below).",
+   "The n of \"in\" is restored by Mommsen by conjecture (italic in his print)."
+  ],
+  "c07-p17": [
+   "The shipwright of 7,13 is understood.",
+   "The n of \"In\" and the final a of quinquaginta are restored by Mommsen by conjecture (italic in his print)."
+  ],
+  "c07-p18": [
+   "The line begins in the genitive, \"of unfired brick\", with no worker named; the worker is shown only by \"he himself\" (ipse) in the clause that follows.",
+   "\"ad laterculos\": laterculus is a small brick. Whether the phrase means \"into small bricks\", \"for small bricks\" or something else, such as a brick mould, I cannot settle.",
+   "\"pedum vinum\" is printed so. I read \"vinum\" as binum, \"two each\", with v written for b (the stone writes b for v elsewhere): \"four bricks of two pedes each\". This is my reading, not a sure one. The number is doubtful too: quattuor may go with pedum (\"bricks of four pedes\") as well as with lateribus (\"four bricks\"), so the whole phrase is marked ⟨?⟩. pes, the Roman foot, is kept in Latin (plural pedes) and not converted.",
+   "inpensa (impensa): outlay, and in building, the materials. What material is meant (clay, straw, fuel) is not said.",
+   "The text calls the sum a daily wage but states it per four bricks; how the two fit is not said.",
+   "The a of \"praeparet\" is restored by Mommsen by conjecture (italic in his print)."
+  ],
+  "c07-p19": [
+   "n° is the sign for numero, \"in number\"; Blümner's introduction (p. IX) lists it among the signs of the Latin inscriptions themselves.",
+   "The edict does not say how brick \"of mud\" differs from the unfired brick of 7,15. If 7,15 means four bricks, eight bricks here are paid as much as four there."
+  ],
+  "c07-p20": [
+   "burdo: a hinny or a kind of mule. The muleteer of 7,19 is named from mulus, the mule.",
+   "\"sibe\" is sive, \"or\".",
+   "The letters \"ui\" of quinque are restored by Mommsen by conjecture (italic in his print)."
+  ],
+  "c07-p21": [],
+  "c07-p22": [],
+  "c07-p23": [
+   "aptatura, \"fitting, putting in order\": whether it means dressing the hooves or fitting something to them the text does not say.",
+   "I take \"pedum\", \"of the feet\", with both nouns: the paring and the dressing of the hooves. tonsura could also stand alone, as clipping the animal.",
+   "caput, \"head\", is a head of livestock, one animal."
+  ],
+  "c07-p24": [
+   "depletura: letting of blood. purgatura capitis, \"cleaning of the head\": whether a treatment of the head itself is meant, or \"capitis\" means the animal, as in \"per singula capita\", the text does not settle.",
+   "The letters \"tu\" of depleturae and \"u\" of purgaturae are restored by Mommsen by conjecture (italic in his print)."
+  ],
+  "c07-p25": [
+   "Kent 1920, in the Archive's OCR of his article, gives the barber \".087\" dollars per man, which at his rate would be twenty denarii. The Latin here has duos, two (which would be $.0087). I read only the OCR, not the page picture, so I cannot tell whether Kent differs or the OCR has lost a nought. VM keeps two, as the stone has it."
+  ],
+  "c07-p26": [
+   "\"capitae\" is printed so, for capite.",
+   "pecus: flock animals, chiefly sheep and goats."
+  ],
+  "c07-p27": [
+   "aeramentum: bronze or copper ware. The heading covers 7,24a to 7,28."
+  ],
+  "c07-p28": [
+   "orichalcum: brass, the yellow alloy of copper.",
+   "p° is pondo, \"by weight, a pound\". The rate is per pondo of metal worked. The unit is kept in Latin and not converted."
+  ],
+  "c07-p29": [
+   "\"In cupri\" is printed so; the genitive after in is odd, but the sense \"for work in copper\" is plain."
+  ],
+  "c07-p30": [
+   "\"basculis dibersi\" is vasculis diversi, with b written for v."
+  ],
+  "c07-p31": [
+   "The g of sigillis is restored by Mommsen by conjecture (italic in his print)."
+  ],
+  "c07-p32": [
+   "inductilis is a rare word, from inducere, \"to draw over, to spread over\". It may mean bronze laid over another material, or bronze drawn out; I cannot settle which.",
+   "The c of inductilis is restored by Mommsen by conjecture (italic in his print)."
+  ],
+  "c07-p33": [
+   "plastes is the Greek πλάστης, modeller, in Latin letters."
+  ],
+  "c07-p34": [
+   "\"gupsariis\" is gypsariis, from gypsum, plaster.",
+   "The a of pastis is restored by Mommsen by conjecture (italic in his print)."
+  ],
+  "c07-p35": [
+   "aquarius, \"water man\": a water carrier or a worker on the water supply. Its place beside the sewer worker of 7,32 suggests the water supply, but the text does not say.",
+   "omni die operanti: \"working every day\". It may also mean \"working the full day\"."
+  ],
+  "c07-p36": [],
+  "c07-p37": [
+   "samiator: the word is rare. That he works on swords and helmets that have been in use, and on axes, suggests a polisher or furbisher of arms; I cannot be surer than that.",
+   "spatha: the long sword.",
+   "\"exs\" is ex. The h of spatha is restored by Mommsen by conjecture (italic in his print)."
+  ],
+  "c07-p38": [
+   "The x of \"exs\" is restored by Mommsen by conjecture (italic in his print)."
+  ],
+  "c07-p39": [
+   "\"sequri\" is securi."
+  ],
+  "c07-p40": [],
+  "c07-p41": [
+   "\"Bagina\" is vagina, scabbard, with b for v. The line is in the nominative and names an article, not a task; whether the sum is a price for the scabbard or a wage for making it, the text does not say.",
+   "The h of spathae and \"tum\" of centum are restored by Mommsen by conjecture (italic in his print)."
+  ],
+  "c07-p42": [
+   "The word \"///t/endone\" is printed so: its first letters are lost and only traces remain. I do not identify it. It names the piece of parchment work that is priced.",
+   "pedalis: one Roman foot in size.",
+   "The ae of pergamenae is restored by Mommsen by conjecture (italic in his print).",
+   "The price \"(Đ XL)\" is supplied from the Aezani copy (letters printed upright inside round brackets, p. 22 foot). Đ stands for the denarius sign printed for that copy."
+  ],
+  "c07-p43": [
+   "versus: a line of writing.",
+   "n̄ is another form of the sign for numero, \"in number\" (see 7,16).",
+   "The second i of scriptura is restored by Mommsen by conjecture (italic in his print). The price \"(Đ XXV)\" is supplied from the Aezani copy."
+  ],
+  "c07-p44": [
+   "\"enti\" of sequentis is restored by Mommsen by conjecture (italic in his print); \"Sequ\" survives.",
+   "\"bersuum\" is versuum, with b for v. The price \"(Đ XX)\" is supplied from the Aezani copy."
+  ],
+  "c07-p45": [
+   "\"Tabellanioni\" is printed so; I take it as tabellioni, a writer of legal documents.",
+   "libellus: a petition or short document. tabulae: written tablets, the deeds and records of the law.",
+   "\"bel\" is vel, \"or\". In \"tabular(um in ver)sibus\", the letters \"um\" are supplied from another copy and \"in ver\" is restored by Mommsen by conjecture (italic in his print). The price \"(X)\" is supplied from the other copy."
+  ],
+  "c07-p46": [
+   "bracarius, from bracae, trousers: a maker of trousers, here a tailor of cloaks and trousers alike (7,42 to 7,47).",
+   "birrus: a kind of cloak.",
+   "ornatura: trimming, finishing. The o of ornatura is restored by Mommsen by conjecture (italic in his print).",
+   "\"xaginta\" is restored by Mommsen by conjecture (italic in his print). Only \"se\" survives, which could also begin sedecim (sixteen) or septuaginta (seventy), so \"sixty\" is in square brackets."
+  ],
+  "c07-p47": [
+   "\"inta\" is restored by Mommsen by conjecture (italic in his print)."
+  ],
+  "c07-p48": [
+   "caracalla: a hooded garment of Gallic type, a tunic or cloak. The emperor Caracalla took his nickname from it. Source: Wikipedia, \"Caracalla\" (https://en.wikipedia.org/wiki/Caracalla, read 25 November 2026), which cites Aurelius Victor's Epitome de Caesaribus for \"a Gallic hooded tunic\" and Herodian for \"the short Gaulish cloak\". The edict itself prices a larger and a smaller one (7,44, 7,45).",
+   "\"uinque\" is restored by Mommsen by conjecture (italic in his print). Only the q survives, which could also begin quattuor (twenty-four), so \"five\" is in square brackets."
+  ],
+  "c07-p49": [
+   "\"caracalli\" is printed so."
+  ],
+  "c07-p50": [],
+  "c07-p51": [
+   "udo: a sock or soft shoe, of felt or hair."
+  ],
+  "c07-p52": [
+   "replicatura, \"folding back\": I take it as turning and hemming an edge; this is not sure.",
+   "\"beste soubtili\" is veste subtili, a fine or thin garment; \"soubtili\" is printed so."
+  ],
+  "c07-p53": [
+   "apertura: an opening, perhaps the neck or a slit; the text does not say which.",
+   "subsutura, \"sewing beneath\": an under-seam or binding of the edge. The exact work is not clear.",
+   "holosericus: wholly of silk."
+  ],
+  "c07-p54": [
+   "\"supsericae\" is subsericae, part silk, silk mixed with another fibre. subsutura as in 7,49."
+  ],
+  "c07-p55": [
+   "\"Sub\" of subsuturae is restored by Mommsen by conjecture (italic in his print); \"suturae\" survives."
+  ],
+  "c07-p56": [
+   "centunculum: a cloth of patchwork, here for a horse.",
+   "\"quoactile\" is coactile, felted. libra, the Roman pound, is the same unit as pondo in 7,24a; it is kept in Latin and not converted.",
+   "Like 7,37 and 7,60, the line names an article (centunclum is neuter, so it may be nominative or accusative) rather than a worker; whether the sum is a price or a wage is not said.",
+   "\"Ce\" is restored by Mommsen by conjecture (italic in his print)."
+  ],
+  "c07-p57": [
+   "\"s. s.\" is supra scripti, \"written above\", as Blümner's introduction (p. IX) explains it in the source file: the weight of three pounds in 7,52.",
+   "The sum is written \"cc quinq(uaginta)\": cc is two hundred in numerals. \"uaginta\" is restored by Mommsen by conjecture (italic in his print); \"quinq\" could begin quinque as well, so \"fifty\" is in square brackets.",
+   "ab acu, \"from the needle\": embroidered.",
+   "\"horse\" is understood from 7,52; equestre is not written in this line. As in 7,52, centunclum may be nominative or accusative.",
+   "The first C is restored by Mommsen by conjecture (italic in his print)."
+  ],
+  "c07-p58": [
+   "The start of the worker's name is lost; Mommsen prints five dots before \"atori\". The ending shows a trade in -ator. The trade is not identified, and so what he does to each garment (makes, cleans or mends it) is not known.",
+   "rudis, \"raw, unworked\": set against \"ab usu\", \"from use\", in the next line, it seems to mean a new garment as against a worn one. The same pair recurs in 7,56 to 7,63.",
+   "In \"(in tuni)ca\", \"tuni\" is supplied from another copy and \"in\" is restored by Mommsen by conjecture (italic in his print)."
+  ],
+  "c07-p59": [
+   "\"Ab usu\" is supplied from another copy (upright inside round brackets). ab usu, \"from use\", is taken as worn, used; see 7,54."
+  ],
+  "c07-p60": [
+   "strictoria: from strictus, \"drawn tight\"; a close-fitting tunic.",
+   "de tela, \"from the web, from the loom\": set against \"ab usu\" in the next line, it seems to mean new cloth; it could also simply mean \"of woven cloth\".",
+   "\"birili\" is virili, a man's. The I of \"In\" is supplied from another copy."
+  ],
+  "c07-p61": [],
+  "c07-p62": [
+   "The noun is not given; infantilis, \"a child's\", agrees with a tunic or garment understood. rude as in 7,54."
+  ],
+  "c07-p63": [
+   "The source file notes that the u of \"duos\" may be italic in the print; the figure two is not in doubt."
+  ],
+  "c07-p64": [
+   "sagum: the soldier's cloak.",
+   "rachana: not identified with certainty. Paired with the sagum, it is some outer garment or wrap.",
+   "Both nouns are in the accusative, as if the object of a task whose verb is not given. rudem as in 7,54."
+  ],
+  "c07-p65": [],
+  "c07-p66": [
+   "tapete: a rug, carpet or coverlet. rudi as in 7,54."
+  ],
+  "c07-p67": [],
+  "c07-p68": [
+   "ceromatites: from ceroma, the wax and oil ointment of wrestlers, and the ground where they trained. A trainer of wrestlers seems meant; the word is rare.",
+   "menstruus: monthly. The teachers from here to 7,71, and the architect in 7,74, are paid per pupil per month."
+  ],
+  "c07-p69": [
+   "paedagogus: the attendant, often a slave, who took charge of a boy and went with him to school."
+  ],
+  "c07-p70": [
+   "The sum is written in the numeral L, fifty.",
+   "The final i of institutori is restored by Mommsen by conjecture (italic in his print); the source file notes that the o before it may also be italic."
+  ],
+  "c07-p71": [
+   "The final e of quinque is restored by Mommsen by conjecture (italic in his print)."
+  ],
+  "c07-p72": [
+   "notarius: a writer of shorthand (notae); here one who teaches it."
+  ],
+  "c07-p73": [
+   "librarius and antiquarius are both copyists. antiquarius: a copyist, perhaps of books in the older book hand; the difference from librarius is not certain, and no source for it was read for this file. Here they teach writing to pupils."
+  ],
+  "c07-p74": [
+   "grammaticus: the teacher of the second stage of schooling, who taught language and the reading of the poets.",
+   "The G of Grammatico is restored by Mommsen by conjecture (italic in his print).",
+   "Kent 1920 (read as a check after this English was written; Archive OCR https://archive.org/download/jstor-3314009/3314009_djvu.txt, read 25 November 2026) gives \"Teacher of Greek and Latin\" at .808 in the OCR, without the geometry teacher. 200 denarii at his rate of .434 cents would be .868, so VM takes .808 as an OCR fault (the page picture was not seen) and keeps two hundred, as the stone has it. VM also keeps the geometry teacher, because the Latin has \"et geometrae\"."
+  ],
+  "c07-p75": [
+   "\"sofistae\" is sophistae: a teacher of rhetoric of the Greek kind.",
+   "The o of ducentos is restored by Mommsen by conjecture (italic in his print)."
+  ],
+  "c07-p76": [
+   "postulatio: the application to the court that opens a case.",
+   "merces, given as \"wage\" elsewhere in this chapter, is given here as \"fee\", the plain English for an advocate's pay. The Latin word is the same."
+  ],
+  "c07-p77": [
+   "cognitio: the judge's hearing and trial of the case."
+  ],
+  "c07-p78": [
+   "Paid per boy per month, he is a teacher of architecture, like the teachers of 7,64 to 7,71."
+  ],
+  "c07-p79": [
+   "capsarius: the keeper of the clothes boxes (capsae) at a bath.",
+   "\"labantibus\" is lavantibus, \"bathers\", with b for v; 7,76 has the v."
+  ],
+  "c07-p80": [
+   "privatarius is a rare word; I take it as \"of a private bath\", as against a public one. This is not sure, so \"private\" is marked ⟨?⟩. balneator, bath keeper, is not in doubt."
+  ]
+ },
+ "extras": {
+  "c07-p01": {
+   "printPage": "p. 20",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p02": {
+   "printPage": "p. 20",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p03": {
+   "printPage": "p. 20",
+   "doubtMarks": 0,
+   "gapMarks": 1
+  },
+  "c07-p04": {
+   "printPage": "p. 20",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p05": {
+   "printPage": "p. 20",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p06": {
+   "printPage": "p. 20",
+   "doubtMarks": 0,
+   "gapMarks": 1
+  },
+  "c07-p07": {
+   "printPage": "p. 20",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p08": {
+   "printPage": "p. 20",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p09": {
+   "printPage": "p. 20",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p10": {
+   "printPage": "p. 20",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p11": {
+   "printPage": "p. 20",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p12": {
+   "printPage": "p. 20",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p13": {
+   "printPage": "p. 20",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p14": {
+   "printPage": "p. 20",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p15": {
+   "printPage": "p. 20",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p16": {
+   "printPage": "p. 20",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p17": {
+   "printPage": "p. 20",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p18": {
+   "printPage": "p. 20",
+   "doubtMarks": 2,
+   "gapMarks": 0
+  },
+  "c07-p19": {
+   "printPage": "p. 20",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p20": {
+   "printPage": "p. 22",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p21": {
+   "printPage": "p. 22",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p22": {
+   "printPage": "p. 22",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p23": {
+   "printPage": "p. 22",
+   "doubtMarks": 1,
+   "gapMarks": 0
+  },
+  "c07-p24": {
+   "printPage": "p. 22",
+   "doubtMarks": 1,
+   "gapMarks": 0
+  },
+  "c07-p25": {
+   "printPage": "p. 22",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p26": {
+   "printPage": "p. 22",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p27": {
+   "printPage": "p. 22",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p28": {
+   "printPage": "p. 22",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p29": {
+   "printPage": "p. 22",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p30": {
+   "printPage": "p. 22",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p31": {
+   "printPage": "p. 22",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p32": {
+   "printPage": "p. 22",
+   "doubtMarks": 1,
+   "gapMarks": 0
+  },
+  "c07-p33": {
+   "printPage": "p. 22",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p34": {
+   "printPage": "p. 22",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p35": {
+   "printPage": "p. 22",
+   "doubtMarks": 1,
+   "gapMarks": 0
+  },
+  "c07-p36": {
+   "printPage": "p. 22",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p37": {
+   "printPage": "p. 22",
+   "doubtMarks": 1,
+   "gapMarks": 0
+  },
+  "c07-p38": {
+   "printPage": "p. 22",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p39": {
+   "printPage": "p. 22",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p40": {
+   "printPage": "p. 22",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p41": {
+   "printPage": "p. 22",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p42": {
+   "printPage": "p. 22",
+   "doubtMarks": 0,
+   "gapMarks": 1
+  },
+  "c07-p43": {
+   "printPage": "p. 22",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p44": {
+   "printPage": "p. 22",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p45": {
+   "printPage": "p. 22",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p46": {
+   "printPage": "p. 22",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p47": {
+   "printPage": "p. 22",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p48": {
+   "printPage": "p. 22",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p49": {
+   "printPage": "p. 22",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p50": {
+   "printPage": "p. 22",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p51": {
+   "printPage": "p. 22",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p52": {
+   "printPage": "p. 22",
+   "doubtMarks": 1,
+   "gapMarks": 0
+  },
+  "c07-p53": {
+   "printPage": "p. 22",
+   "doubtMarks": 1,
+   "gapMarks": 0
+  },
+  "c07-p54": {
+   "printPage": "p. 22",
+   "doubtMarks": 1,
+   "gapMarks": 0
+  },
+  "c07-p55": {
+   "printPage": "p. 22",
+   "doubtMarks": 1,
+   "gapMarks": 0
+  },
+  "c07-p56": {
+   "printPage": "p. 22",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p57": {
+   "printPage": "p. 24",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p58": {
+   "printPage": "p. 24",
+   "doubtMarks": 1,
+   "gapMarks": 1
+  },
+  "c07-p59": {
+   "printPage": "p. 24",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p60": {
+   "printPage": "p. 24",
+   "doubtMarks": 1,
+   "gapMarks": 0
+  },
+  "c07-p61": {
+   "printPage": "p. 24",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p62": {
+   "printPage": "p. 24",
+   "doubtMarks": 1,
+   "gapMarks": 0
+  },
+  "c07-p63": {
+   "printPage": "p. 24",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p64": {
+   "printPage": "p. 24",
+   "doubtMarks": 2,
+   "gapMarks": 0
+  },
+  "c07-p65": {
+   "printPage": "p. 24",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p66": {
+   "printPage": "p. 24",
+   "doubtMarks": 1,
+   "gapMarks": 0
+  },
+  "c07-p67": {
+   "printPage": "p. 24",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p68": {
+   "printPage": "p. 24",
+   "doubtMarks": 1,
+   "gapMarks": 0
+  },
+  "c07-p69": {
+   "printPage": "p. 24",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p70": {
+   "printPage": "p. 24",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p71": {
+   "printPage": "p. 24",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p72": {
+   "printPage": "p. 24",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p73": {
+   "printPage": "p. 24",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p74": {
+   "printPage": "p. 24",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p75": {
+   "printPage": "p. 24",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p76": {
+   "printPage": "p. 24",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p77": {
+   "printPage": "p. 24",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p78": {
+   "printPage": "p. 24",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p79": {
+   "printPage": "p. 24",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c07-p80": {
+   "printPage": "p. 24",
+   "doubtMarks": 1,
+   "gapMarks": 0
+  }
+ }
+}

@@ -1,0 +1,535 @@
+{
+ "slug": "salt-and-iron-1",
+ "chapter": 2,
+ "lang": "lzh-Hant",
+ "dir": "ltr",
+ "marks": "none",
+ "originals": {
+  "c02-p01": "大夫曰王者塞天財禁關市執凖守時以輕重御民",
+  "c02-p02": "豐年歲登則儲積以備乏絕凶年惡歲則行幣物流有餘而調不足也",
+  "c02-p03": "昔禹水湯旱百姓匱乏或相假以接衣食禹以歴山之金湯以嚴山之銅鑄幣以贈其民而天下稱仁",
+  "c02-p04": "往者財用不足戰士或不得禄而山東被災齊趙大饑頼均輸之蓄倉廩之積戰士以奉饑民以賑",
+  "c02-p05": "故均輸之物府庫之財非所以賈萬民而專奉兵師之用亦所以賑困乏而備水旱之災也",
+  "c02-p06": "文學曰古者十一而稅澤梁以時入而無禁𥠖民咸被南畝而不失其務",
+  "c02-p07": "故三年耕而餘一年之蓄九年耕有三年之蓄此禹湯所以備水旱而安百姓也",
+  "c02-p08": "草萊不闢田疇不治雖擅山海之財通百味之利猶不能贍也",
+  "c02-p09": "是以古者尚力務本而種樹繁躬耕趣時而衣食足雖累凶年而人不病也",
+  "c02-p10": "故衣食者民之本稼穡者民之務也二者修則國富而民安也詩云百室盈止婦子寜止也",
+  "c02-p11": "大夫曰賢聖治家非一室富國非一道昔管仲以權譎霸而范氏以强大亡",
+  "c02-p12": "使治家養生必於農則舜不甄陶而伊尹不爲庖",
+  "c02-p13": "故善爲國者天下之下我高天下之輕我重以末易其本以虚蕩其實",
+  "c02-p14": "今山澤之財均輸之藏所以御輕重而役諸侯也汝漢之金纎微之貢所以誘外國而釣羗胡之寶也",
+  "c02-p15": "夫中國一端之縵得匈奴累金之物而損敵國之用",
+  "c02-p16": "是以驘驢馲駞衘尾入塞驒騱騵馬盡爲我畜鼲鼦狐貉采旃文罽充於内府而璧玉珊瑚瑠璃咸爲國之寶",
+  "c02-p17": "是則外國之物内流而利不外泄也異物内流則國用饒利不外泄則民用給矣詩曰百室盈止婦子寜止",
+  "c02-p18": "文學曰古者商通物而不豫工致牢而不僞故君子耕稼田魚其實一也",
+  "c02-p19": "商則長詐工則飾罵内懷闚𨵦而心不怍是以薄夫欺而敦夫薄",
+  "c02-p20": "昔桀女樂充宫室文繡衣裳故伊尹高逝遊薄而女樂終廢其國",
+  "c02-p21": "今驘驢之用不中牛馬之功鼲鼦旃罽不益錦綈之實",
+  "c02-p22": "美玉珊瑚出於昆山珠璣犀𧰼出於桂林此距漢萬有餘里",
+  "c02-p23": "計耕桑之功資財之費是一物而售百倍其價一也一揖而中萬鍾之粟也",
+  "c02-p24": "夫上好珍怪則淫服下流貴遠方之物則貨財外充",
+  "c02-p25": "是以王者不珍無用以節其民不愛其貨以富其國故理民之道在於節用尚本分土井田而巳",
+  "c02-p26": "大夫曰自京師東西南北歴山川經郡國諸殷富大都無非街衢五通商賈之所臻萬物之所殖者",
+  "c02-p27": "故聖人因天時智者因地財上士取諸人中士勞其形",
+  "c02-p28": "長沮桀溺無百金之積蹠蹻之徒無猗頓之富",
+  "c02-p29": "宛周齊魯商偏天下故乃賈之富或累萬金追利乗羡之所致也",
+  "c02-p30": "富國何必用本農足民何必井田也",
+  "c02-p31": "文學曰洪水滔天而有禹之績河水泛濫而有宣房之功商紂𭧂虐而有孟津之謀天下煩擾而有乗羨之富",
+  "c02-p32": "夫上古至治民樸而貴本安愉而寡求",
+  "c02-p33": "當此之時道路罕行市朝生草",
+  "c02-p34": "故耕不强者無以充虚織不强者無以掩形",
+  "c02-p35": "雖有湊會之要陶室之術無所施其巧",
+  "c02-p36": "自古及今不施而得報不勞而有功者未之有也"
+ },
+ "notes": {
+  "c02-p01": [
+   "凖, as the print has it in 執凖, is a form of 準.",
+   "塞天財, literally 'blocks up Heaven's wealth': I take it as the natural resources of the mountains and marshes, kept out of private hands. The sense of 塞 here is my reading.",
+   "禁關市: 禁 means prohibitions or controls; the passage does not say whether they were tolls, bans or inspections.",
+   "輕重 qingzhong, 'light and heavy': the state's management of supply and prices, making goods scarce (heavy, dear) or plentiful (light, cheap). There is no single good English word; see the terms list."
+  ],
+  "c02-p02": [],
+  "c02-p03": [
+   "Yu (禹): legendary founder of the Xia, remembered for taming the great flood. Tang (湯): founder of the Shang.",
+   "Mount Li (歴山) and Mount Yan (嚴山): not identified.",
+   "金 jin can mean gold or metal in general. I keep 'metal' because the parallel phrase has copper."
+  ],
+  "c02-p04": [
+   "山東, 'east of the mountains': the eastern plain beyond the passes, not the modern province.",
+   "Qi (齊) and Zhao (趙): names of former states, used here for regions in the east and north of the Han empire.",
+   "The text gives no date for this shortage and famine; the event is not identified here.",
+   "均輸 junshu, equalising transport: the government's system of collecting goods as tax and moving them between regions, one of the measures under debate."
+  ],
+  "c02-p05": [
+   "非所以賈萬民而專奉兵師之用亦所以…: literally 'not that by which to trade with the myriad people and solely supply the army's use; also that by which…'. The pause before 亦 is mine; the print has no punctuation. I read 非 as denying that these are the stores' only uses, since 專, 'solely', and 亦, 'also', both assume that the trading and the army's supply stand. Another reading would have the speaker deny outright that the stores are for trading with the people, but then 亦 fits less well."
+  ],
+  "c02-p06": [
+   "𥠖 is a variant form of 黎, as in 黎民, 'the common people' (literally 'the black-haired people'). I read it so.",
+   "南畝, 'the southern fields': a stock phrase for farmland. The page draws 南 as an image; its alt text gives 南, which fits the phrase.",
+   "澤梁: marshes and fish weirs (barriers built across water to trap fish). 'People' as the subject of 入 is supplied."
+  ],
+  "c02-p07": [
+   "A saying in close wording is found in the Book of Rites (禮記 Liji), chapter 'Royal Regulations' (王制 Wangzhi). It is not introduced as a quotation here, so it is not marked as one."
+  ],
+  "c02-p08": [
+   "'A ruler' is supplied; the original has no subject. 擅, 'to take for oneself alone': as I read it, a pointed reference to the state monopolies under debate."
+  ],
+  "c02-p09": [
+   "本 ben, the root: farming, as against 末 mo, the branch (trade and crafts).",
+   "躬耕, 'ploughed in person', can refer to a ruler's own ceremonial ploughing; I take the subject to be 'the ancients' in general."
+  ],
+  "c02-p10": [
+   "The Ode: the Book of Odes (詩 Shi), the hymn 'Liangsi' (良耜) among the Hymns of Zhou (周頌). 寜 is a variant form of 寧.",
+   "The same two lines are quoted again by the Lord Grand Secretary in passage 17."
+  ],
+  "c02-p11": [
+   "一室, 'one room' or 'one house', reads oddly. The sense seems to be 'not by a single resource', and the character may be corrupt; I keep the print's word.",
+   "Guan Zhong (管仲): minister of Duke Huan of Qi, under whom Qi became the leading state. 'Qi' is supplied.",
+   "The Fan clan (范氏): a great ministerial lineage of the state of Jin, destroyed in Jin's internal wars.",
+   "以强大亡: literally 'perished by being strong and great'. I keep 以 as 'through'; it could also be read 'for all their strength'."
+  ],
+  "c02-p12": [
+   "Shun (舜): legendary sage-king. The Shiji (史記), chapter 1 (五帝本紀), says that he made pottery on the banks of the River (陶河濱) before he rose.",
+   "Yi Yin (伊尹): minister to Tang of Shang. The Shiji, chapter 3 (殷本紀), says that he came to Tang carrying cooking vessels (負鼎俎) and won him over through the art of flavours (以滋味說湯)."
+  ],
+  "c02-p13": [
+   "'Their' refers, as I read it, to other states and peoples; the next passages speak of foreign trade.",
+   "末 mo, the branch: secondary occupations, trade and crafts, and the goods they make. 下高 and 輕重 here are the vocabulary of price management (see passage 1)."
+  ],
+  "c02-p14": [
+   "The Ru (汝) and the Han (漢): rivers of central China; the passage implies that gold was got from them.",
+   "纎微, literally 'fine and slight' (纎 is a form of 纖): I take it as fine silk cloth sent as tribute; this is doubtful.",
+   "The Qiang (羗, a form of 羌): peoples of the western borderlands. The Hu (胡): a general name for the peoples of the northern and western steppe.",
+   "諸侯 zhuhou: under the Han, the kings and marquises who held fiefs."
+  ],
+  "c02-p15": [
+   "端 duan: a length of cloth, kept in the original; the passage does not give its size.",
+   "累金, 'piled jin': many jin of gold; no number is given.",
+   "縵: plain silk without a pattern.",
+   "The Xiongnu (匈奴): the nomad confederation north of the Han, its chief enemy.",
+   "中國 Zhongguo, the Central States: the Chinese lands, not the modern country."
+  ],
+  "c02-p16": [
+   "驒騱 tuoxi: a horse of the northern peoples; the exact kind is not certain, so the name is kept.",
+   "騵: the Erya (爾雅), section 釋畜, glosses it as 駵馬白腹, a 駵 horse with a white belly (read on https://zh.wikisource.org/wiki/爾雅, section 釋畜 第十九, on 25 November 2026). I take 駵 as a reddish horse; that gloss of 駵 was not checked.",
+   "鼲 hun: a small animal prized for its grey fur; the species is not identified here. 鼦 is a form of 貂, the sable or marten.",
+   "采旃: dyed felt (旃 for 氈). 文罽: patterned woollen rugs or cloth.",
+   "内府, the inner treasury: the store held for the emperor himself, as I read it.",
+   "瑠璃 liuli: glass, or a glassy stone; which is meant is doubtful."
+  ],
+  "c02-p17": [
+   "The same two lines from the Book of Odes ('Liangsi') close the Literati's speech in passage 10 in this print; here the Lord Grand Secretary turns them to his own side. Whether the earlier use belongs to the original or is a copyist's doubling cannot be told from the print alone."
+  ],
+  "c02-p18": [
+   "豫 yu here means to mislead buyers about the price, as I read it.",
+   "田 here means hunting, not fields.",
+   "其實一也, 'in substance they are one': I take it that, when trade and crafts were honest, every way of making a living was equally clean. The point of the sentence is not certain."
+  ],
+  "c02-p19": [
+   "'Today' is supplied: the contrast with 'in antiquity' in passage 18 implies it, and the sense turns on it.",
+   "飾罵, literally 'adorn and abuse': 罵 makes no clear sense here and may be corrupt. I give the general sense of making goods look better than they are.",
+   "闚𨵦: 闚 is 'to peep'; 𨵦 is a rare form, perhaps for 窬, a hole in a wall, which would give 'peeping and breaking in', the conduct of thieves. Doubtful."
+  ],
+  "c02-p20": [
+   "Jie (桀): last king of the Xia, the stock example of a bad ruler. 'Jie's' is supplied for 其.",
+   "I read 薄 as 亳, Bo, the seat of Tang of Shang; the text does not say so. The Shiji, chapter 3 (殷本紀), says that Tang first lived at 亳 (湯始居亳)."
+  ],
+  "c02-p21": [
+   "不益錦綈之實: 益 stands parallel to 不中, 'does not come up to', in the clause before, so I read it as 'to exceed, to be better than', not 'to add to'."
+  ],
+  "c02-p22": [
+   "昆山: read as the Kunlun, the mountains of the far west known for jade.",
+   "桂林 Guilin: a region of the far south, named after the commandery set up there under Qin.",
+   "珠璣: round and irregular pearls. 犀𧰼, literally 'rhinoceros and elephant' (𧰼 is a form of 象): I take it as their horn and tusks.",
+   "漢, Han: the Han realm, as I read it."
+  ],
+  "c02-p23": [
+   "一也 after 價 is awkward. I read it as 'that is one point', but it may be a copying slip.",
+   "揖 is the bow with joined hands; the sense would be that a mere courtesy fetches a vast amount of grain. Doubtful: the character may be corrupt.",
+   "I take 'one object' to be one of the far-off luxuries just named, which the Han pays for far beyond its worth. 中 here means 'to be worth', 'to equal'. 粟 is grain (millet)."
+  ],
+  "c02-p24": [
+   "外充, 'fills the outside': I take it that wealth leaves for foreign lands."
+  ],
+  "c02-p25": [
+   "不愛其貨: 愛 can mean 'to love' or 'to grudge'. I read it as not caring for such goods (the far-off luxuries just named); 'grudge' would give 'does not hold back his goods', which fits less well.",
+   "井田 jingtian, the well-field: an ideal land system in which a square of land is cut into nine plots, like the character 井.",
+   "The print has 巳 for 已 in 而巳 ('and nothing more'), a common confusion of the two forms."
+  ],
+  "c02-p26": [
+   "郡國 junguo: the commanderies, governed directly from the court, and the kingdoms held by imperial kin.",
+   "The page draws 南 as an image; its alt text gives 南, which fits 'east, west, south or north'."
+  ],
+  "c02-p27": [
+   "上士取諸人, 'the superior man takes from others': I take it as living by trade and exchange rather than by one's own toil, which suits the speaker's argument. The reading is mine."
+  ],
+  "c02-p28": [
+   "Changju (長沮) and Jieni (桀溺): two recluses ploughing in the fields whom Confucius's party met, in the Analects (論語), book 18.",
+   "Zhi (蹠) and Qiao (蹻): Robber Zhi and Zhuang Qiao, stock names for bandits.",
+   "Yi Dun (猗頓): a byword for great wealth. The Shiji, chapter 129 (貨殖列傳), says that he rose by salt (猗頓用盬鹽起)."
+  ],
+  "c02-p29": [
+   "偏 is used for 遍, 'everywhere'.",
+   "Wan (宛): a city in the Nanyang region; the Shiji, chapter 129 (貨殖列傳), describes Nanyang and adds '宛亦一都會也', Wan too is a great city. Zhou (周): probably the region of Luoyang, the seat of the later Zhou kings. Qi (齊) and Lu (魯): former states in the east.",
+   "乗羡 chengxian, 'riding on surpluses': taking advantage of plenty and shortage to buy cheap and sell dear; the method is not described. The print writes 乗羡 here and 乗羨 in passage 31: 乗 is a form of 乘, and 羡 and 羨 are variant forms of one character.",
+   "故乃賈之富: a character may be missing before 賈 (as in 商賈); the sense is clear."
+  ],
+  "c02-p30": [],
+  "c02-p31": [
+   "Xuanfang (宣房): the place where the breach of the Yellow River at Huzi (瓠子) was closed in the reign of Emperor Wu, named after the Xuanfang palace built there.",
+   "Mengjin (孟津): the ford of the Yellow River where King Wu of Zhou gathered the lords against Zhou (紂), the last king of Shang. The Shiji, chapter 4 (周本紀), tells of the lords meeting King Wu there and writes the name 盟津; I take it as the same ford. 𭧂 is a form of 暴."
+  ],
+  "c02-p32": [],
+  "c02-p33": [
+   "市朝, literally 'markets and courts': together the words usually mean the marketplace."
+  ],
+  "c02-p34": [],
+  "c02-p35": [
+   "湊會之要: a place where roads and traders converge; it answers the Lord Grand Secretary's 'roads meeting from five directions' in passage 26.",
+   "陶室 is not clear in the print. 陶 may be the city of Tao, where Fan Li made his fortune by trade: the Shiji, chapter 129 (貨殖列傳), says that he went to Tao and became Lord Zhu (之陶為朱公), judging Tao the centre of the world, where goods were exchanged. 室 makes no clear sense beside it and may be corrupt; it is left untranslated, and no second name is supplied for it. I cannot settle it from the print."
+  ],
+  "c02-p36": []
+ },
+ "extras": {
+  "c02-p01": {
+   "djvuPages": [
+    21
+   ]
+  },
+  "c02-p02": {
+   "djvuPages": [
+    21
+   ]
+  },
+  "c02-p03": {
+   "djvuPages": [
+    21
+   ]
+  },
+  "c02-p04": {
+   "djvuPages": [
+    21,
+    22
+   ]
+  },
+  "c02-p05": {
+   "djvuPages": [
+    22
+   ]
+  },
+  "c02-p06": {
+   "glyphs": [
+    {
+     "shown": "南",
+     "imageAlt": "南",
+     "image": "https://commons.wikimedia.org/wiki/File:SKQS_2716.svg",
+     "note": "The page shows this character as an image; the text here uses the character its alt text names."
+    }
+   ],
+   "djvuPages": [
+    22
+   ]
+  },
+  "c02-p07": {
+   "djvuPages": [
+    22
+   ]
+  },
+  "c02-p08": {
+   "djvuPages": [
+    22
+   ]
+  },
+  "c02-p09": {
+   "djvuPages": [
+    22,
+    23
+   ]
+  },
+  "c02-p10": {
+   "djvuPages": [
+    23
+   ]
+  },
+  "c02-p11": {
+   "djvuPages": [
+    23
+   ]
+  },
+  "c02-p12": {
+   "djvuPages": [
+    23
+   ]
+  },
+  "c02-p13": {
+   "djvuPages": [
+    23
+   ]
+  },
+  "c02-p14": {
+   "djvuPages": [
+    23
+   ]
+  },
+  "c02-p15": {
+   "djvuPages": [
+    23,
+    24
+   ]
+  },
+  "c02-p16": {
+   "djvuPages": [
+    24
+   ]
+  },
+  "c02-p17": {
+   "djvuPages": [
+    24
+   ]
+  },
+  "c02-p18": {
+   "djvuPages": [
+    24
+   ]
+  },
+  "c02-p19": {
+   "djvuPages": [
+    24
+   ]
+  },
+  "c02-p20": {
+   "djvuPages": [
+    24,
+    25
+   ]
+  },
+  "c02-p21": {
+   "djvuPages": [
+    25
+   ]
+  },
+  "c02-p22": {
+   "djvuPages": [
+    25
+   ]
+  },
+  "c02-p23": {
+   "djvuPages": [
+    25
+   ]
+  },
+  "c02-p24": {
+   "djvuPages": [
+    25
+   ]
+  },
+  "c02-p25": {
+   "djvuPages": [
+    25
+   ]
+  },
+  "c02-p26": {
+   "glyphs": [
+    {
+     "shown": "南",
+     "imageAlt": "南",
+     "image": "https://commons.wikimedia.org/wiki/File:SKQS_2716.svg",
+     "note": "The page shows this character as an image; the text here uses the character its alt text names."
+    }
+   ],
+   "djvuPages": [
+    25,
+    26
+   ]
+  },
+  "c02-p27": {
+   "djvuPages": [
+    26
+   ]
+  },
+  "c02-p28": {
+   "djvuPages": [
+    26
+   ]
+  },
+  "c02-p29": {
+   "djvuPages": [
+    26
+   ]
+  },
+  "c02-p30": {
+   "djvuPages": [
+    26
+   ]
+  },
+  "c02-p31": {
+   "djvuPages": [
+    26
+   ]
+  },
+  "c02-p32": {
+   "djvuPages": [
+    26
+   ]
+  },
+  "c02-p33": {
+   "djvuPages": [
+    26
+   ]
+  },
+  "c02-p34": {
+   "djvuPages": [
+    26,
+    27
+   ]
+  },
+  "c02-p35": {
+   "djvuPages": [
+    27
+   ]
+  },
+  "c02-p36": {
+   "djvuPages": [
+    27
+   ]
+  }
+ },
+ "glossary": [
+  {
+   "original": "大夫",
+   "reading": "dafu",
+   "english": "the Lord Grand Secretary",
+   "why": "The text names the government's spokesman only by his office (short for 御史大夫); the brief identifies him as Sang Hongyang. The role is kept in every passage."
+  },
+  {
+   "original": "文學",
+   "reading": "wenxue",
+   "english": "the Literati",
+   "why": "Scholars learned in the Classics, summoned to the debate; 'literati' keeps them a group named by learning, not by office."
+  },
+  {
+   "original": "均輸",
+   "reading": "junshu",
+   "english": "equalising transport",
+   "why": "The state's collection and movement of goods between regions; the brief's rendering, kept for all chapters."
+  },
+  {
+   "original": "輕重",
+   "reading": "qingzhong",
+   "english": "light and heavy",
+   "why": "The theory and practice of managing prices by making goods scarce or plentiful; no single English word covers it, so it is translated literally with a note."
+  },
+  {
+   "original": "凖",
+   "reading": "zhun",
+   "english": "the standard (of prices)",
+   "why": "The print's form of 準: a level or standard by which prices are judged and evened out; related to 平準 pingzhun, price levelling, which this chapter does not name."
+  },
+  {
+   "original": "本",
+   "reading": "ben",
+   "english": "the root",
+   "why": "Farming as the basic occupation; the debate's own metaphor, kept so that its pairing with 末 stays visible."
+  },
+  {
+   "original": "末",
+   "reading": "mo",
+   "english": "the branch",
+   "why": "Trade and crafts, the secondary occupations, set against 本."
+  },
+  {
+   "original": "十一",
+   "reading": "shiyi",
+   "english": "one part in ten",
+   "why": "The ideal tax rate of antiquity; 'tithe' was avoided for its church sense."
+  },
+  {
+   "original": "井田",
+   "reading": "jingtian",
+   "english": "well-field",
+   "why": "The ideal land division of antiquity in nine plots shaped like 井; the usual English name, glossed at first use."
+  },
+  {
+   "original": "霸",
+   "reading": "ba",
+   "english": "hegemon, the leading power",
+   "why": "The position of the leading state among the lords; 'hegemon' is the usual term but needs a plain gloss."
+  },
+  {
+   "original": "諸侯",
+   "reading": "zhuhou",
+   "english": "the lords of the states",
+   "why": "Under the Han, kings and marquises with fiefs; 'feudal lords' was avoided as a European term."
+  },
+  {
+   "original": "郡國",
+   "reading": "junguo",
+   "english": "commanderies and kingdoms",
+   "why": "The two kinds of Han territory: those ruled by the court's governors and those held by kings of the imperial house."
+  },
+  {
+   "original": "中國",
+   "reading": "Zhongguo",
+   "english": "the Central States",
+   "why": "The Chinese lands as against the peoples beyond the frontier; 'China' would suggest the modern state."
+  },
+  {
+   "original": "乗羡 / 乗羨 (for 乘羨)",
+   "reading": "chengxian",
+   "english": "riding on surpluses",
+   "why": "Profiting from plenty and shortage; translated literally, as the method is not described. The print writes 乗羡 in passage 29 and 乗羨 in passage 31."
+  },
+  {
+   "original": "君子",
+   "reading": "junzi",
+   "english": "the gentleman",
+   "why": "The man of moral standing; 'gentleman' is the plain usual rendering."
+  },
+  {
+   "original": "王者",
+   "reading": "wangzhe",
+   "english": "a true king",
+   "why": "The ideal ruler, as against a mere holder of power."
+  },
+  {
+   "original": "金",
+   "reading": "jin",
+   "english": "jin (of gold); metal",
+   "why": "A weight of gold used as a unit of value, kept in the original; in passage 3 it means metal in general, and in passage 14 the metal gold itself (汝漢之金)."
+  },
+  {
+   "original": "仁",
+   "reading": "ren",
+   "english": "humane",
+   "why": "The Confucian virtue of benevolence towards others; 'humane' is used as the plain adjective (passage 3)."
+  },
+  {
+   "original": "里",
+   "reading": "li",
+   "english": "li, a measure of distance",
+   "why": "Unit kept in the original; no conversion is given, as no source named here gives one."
+  },
+  {
+   "original": "鍾",
+   "reading": "zhong",
+   "english": "zhong, a measure of grain",
+   "why": "Unit kept in the original; no conversion is given."
+  },
+  {
+   "original": "端",
+   "reading": "duan",
+   "english": "a length (of cloth)",
+   "why": "A measure of cloth, kept in the original; its size is not given."
+  }
+ ],
+ "source": [
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27
+ ]
+}

@@ -24,7 +24,7 @@
       permission ends at once, and the page says why: the characters allowed have been read; the proxy says today's or
       this month's allowance is spent; or the online voice is not answering. With no device voice the reading pauses. */
 import '../../../design/prp-voice.js';
-import { chapterPassages, costFrom, permitFrom, LECTURE, SPEEDS, secondsFor } from './narrate.js';
+import { chapterPassages, costFrom, permitFrom, labelPassage, LECTURE, SPEEDS, secondsFor } from './narrate.js';
 
 const V = globalThis.PRPVoice;
 export const ENDPOINT = '/api/voice/v1/';
@@ -133,6 +133,9 @@ export class Narrator {
     this.day = dayCount(this.store, this.now);
     this.device = o.device || V.webspeech();
     this.passages = []; this.key = null; this.pos = { i: 0, k: 0 };
+    // The spoken label of a book Claude translated (narrate.js, labelPassage): due before the first passage read
+    // (preludeDue), being read (inPrelude, at its unit preK).
+    this.label = labelPassage(); this.preludeDue = false; this.inPrelude = false; this.preK = 0;
     this.playing = false; this.token = 0;
     this.permit = null;          // { voice, key, chars, total, from }: the online voice for this chapter, this many characters
     this.online = null;          // the proxy's answer: { available, voices, left, quota, about }
@@ -177,17 +180,27 @@ export class Narrator {
     if (this.playing && this.intended === 'webspeech') this.restart();
     this.o.onState?.();
   }
-  get passage() { return this.passages[this.pos.i] || null; }
-  get unit() { return this.passage?.units[this.pos.k] || null; }
+  // While the label is read (the prelude) the passage is the label's own, and the position in the chapter stays put.
+  get passage() { return this.inPrelude ? this.label : this.passages[this.pos.i] || null; }
+  get unit() { return this.inPrelude ? this.label.units[this.preK] || null : this.passage?.units[this.pos.k] || null; }
+  // What the label still to be read costs (characters, what the proxy counts), while it is due: 0 when it is not, or
+  // when its clip has been asked for already under this permission.
+  preludeCost() {
+    if (!this.preludeDue) return 0;
+    return this.label.units.reduce((n, u) => n + (this.g.has(u.text) ? 0 : u.text.length), 0);
+  }
   /** The voice now reading, or that will read the next unit: 'stream' (online) or 'webspeech' (this device). */
   get voiceKind() { return this.permit && this.covers(this.pos.i, this.pos.k) ? 'stream' : 'webspeech'; }
 
   /** A chapter to read (key: something that names it, the book and its number), from a paragraph (its index in
-      chapter.paragraphs; the first by default). A permission is for one chapter. Carries on reading if it was. */
-  load(chapter, key, where = 0) {
+      chapter.paragraphs; the first by default). A permission is for one chapter. Carries on reading if it was.
+      ai: a book Claude translated, spoken by the marks' rule; prelude: its spoken label is read first (once a visit:
+      the page says whether it has been, and is told by onPreludeEnd when it has). */
+  load(chapter, key, where = 0, { ai = false, prelude = false } = {}) {
     const same = key === this.key;
     this.stopVoice();
-    this.passages = chapterPassages(chapter); this.key = key;
+    this.passages = chapterPassages(chapter, { ai }); this.key = key;
+    this.preludeDue = !!prelude; this.inPrelude = false; this.preK = 0;
     if (!same && this.permit) this.endPermit(null);
     // The row's one-press offer for the new chapter: what is left is asked afresh (section 6.5), as for any offer, and
     // the offer waits for the answer (stale) rather than show the last one's figures.
@@ -226,8 +239,9 @@ export class Narrator {
 
   // What a paragraph still costs from a unit: its units not yet asked for under this permission (the stream asks for
   // the next unit, and the next paragraph's first, while one plays, and keeps the clips).
+  // The label, while it is due, is owed with the passage it comes before.
   owed(i, k = 0) {
-    let c = 0;
+    let c = i === this.pos.i ? this.preludeCost() : 0;
     for (const u of this.passages[i]?.units.slice(k) || []) if (!this.g.has(u.text)) c += u.text.length;
     return c;
   }
@@ -248,6 +262,19 @@ export class Narrator {
       if (!online && !this.hasDeviceVoice()) { this.playing = false; this.say('nodevice'); this.o.onState?.(); return; }
       this.intended = online ? 'stream' : 'webspeech';
       this.started = false;
+      // The label first, once, in the voice the first passage will have; paused in the middle, it is read again from
+      // its start. The position in the chapter does not move.
+      if (this.preludeDue) {
+        const L = this.label;
+        this.inPrelude = true; this.preK = 0;
+        const r = await this.reader.read({ text: L.text, units: L.units, id: L.id }, { voice: online ? this.permit.voice : this.deviceVoice, rate: this.rate, from: 0 });
+        this.inPrelude = false;
+        if (my !== this.token) return;
+        if (r.done) { this.preludeDue = false; this.o.onPreludeEnd?.(); continue; }
+        if (r.reason === 'stopped') { this.playing = false; this.o.onState?.(); return; }
+        this.playing = false; this.say('failed'); this.o.onState?.();
+        return;
+      }
       let next;
       if (online) {
         const q = this.passages[this.pos.i + 1];
@@ -268,7 +295,7 @@ export class Narrator {
   sentence(k) {
     const p = this.passage;
     if (!p) return;
-    this.pos.k = k;
+    if (this.inPrelude) this.preK = k; else this.pos.k = k; // (the label's units are not the chapter's)
     const backend = this.reader.backend;
     if (this.intended === 'stream' && backend && backend !== 'stream') this.handOver('unavailable');
     this.o.onUnit?.({ pid: p.id, k, unit: p.units[k], passage: p, backend });
@@ -292,8 +319,10 @@ export class Narrator {
       { chars, minutes, all } }. */
   figures(voiceId) {
     const v = this.online?.voices.find(x => x.id === voiceId) || { id: voiceId, name: String(voiceId).split('-').pop()?.replace(/Neural$/, '') || voiceId };
-    const p = this.passage, cost = p ? costFrom(this.passages, p.id, this.pos.k) : 0;
-    const left = this.leftNow(), allow = p ? permitFrom(this.passages, p.id, this.pos.k, left) : { chars: 0, all: false };
+    // (the chapter's passage, never the label's; the label still due counts in the cost, and is read first)
+    const pre = this.preludeCost(), p = this.passages[this.pos.i] || null, cost = p ? costFrom(this.passages, p.id, this.pos.k) + pre : 0;
+    const left = this.leftNow(), allow = p ? permitFrom(this.passages, p.id, this.pos.k, Math.max(0, left - pre)) : { chars: 0, all: false };
+    if (allow.chars > 0) allow.chars += pre;
     return { voice: v.id, name: v.name, cost, minutes: Math.max(1, Math.round(secondsFor(cost, this._speed) / 60)), today: this.online?.left?.today ?? 0,
       month: this.online?.left?.month ?? 0, about: this.online?.about !== false, allow: { chars: allow.chars, all: allow.all && allow.chars > 0, minutes: Math.max(1, Math.round(secondsFor(allow.chars, this._speed) / 60)) } };
   }

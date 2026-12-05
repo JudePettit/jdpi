@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T01:11:29.885Z",
+ "generated": "2026-12-05T21:21:16.533Z",
  "books": [
   {
    "slug": "the-prince",
@@ -336,6 +336,74 @@
    "paragraphs": 670,
    "terms": 160,
    "generated": "2026-12-05T01:11:29.530Z"
+  },
+  {
+   "slug": "diocletian-edict",
+   "title": "Diocletian's Edict on Maximum Prices",
+   "author": "Diocletian",
+   "translator": "Claude",
+   "translatorKind": "ai",
+   "year": 301,
+   "era": [
+    301,
+    301
+   ],
+   "words": 3127,
+   "chapters": 3,
+   "paragraphs": 105,
+   "terms": 0,
+   "generated": "2026-12-05T21:21:12.691Z"
+  },
+  {
+   "slug": "suwar-al-kawakib-columbia-ms-or-442",
+   "title": "The Book of the Figures of the Stars",
+   "author": "ʻAbd al-Raḥmān ibn ʻUmar al-Ṣūfī",
+   "translator": "Claude",
+   "translatorKind": "ai",
+   "year": null,
+   "era": [
+    903,
+    986
+   ],
+   "words": 88483,
+   "chapters": 48,
+   "paragraphs": 3240,
+   "terms": 0,
+   "generated": "2026-12-05T21:20:19.211Z"
+  },
+  {
+   "slug": "xunzi-four-chapters",
+   "title": "Xunzi: four chapters",
+   "author": "Xunzi (Xun Kuang)",
+   "translator": "Claude",
+   "translatorKind": "ai",
+   "year": null,
+   "era": [
+    -310,
+    -238
+   ],
+   "words": 21686,
+   "chapters": 4,
+   "paragraphs": 197,
+   "terms": 14,
+   "generated": "2026-12-05T21:21:14.579Z"
+  },
+  {
+   "slug": "salt-and-iron-1",
+   "title": "Discourses on Salt and Iron, book 1",
+   "author": "Huan Kuan",
+   "translator": "Claude",
+   "translatorKind": "ai",
+   "year": null,
+   "era": [
+    -81,
+    -81
+   ],
+   "words": 10273,
+   "chapters": 6,
+   "paragraphs": 227,
+   "terms": 21,
+   "generated": "2026-12-05T21:21:16.111Z"
   }
  ]
 }

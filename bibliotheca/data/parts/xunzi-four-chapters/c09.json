@@ -1,0 +1,750 @@
+{
+ "slug": "xunzi-four-chapters",
+ "chapter": 9,
+ "lang": "lzh-Hant",
+ "dir": "ltr",
+ "marks": "none",
+ "originals": {
+  "c09-p01": "請問為政曰賢能不待次而舉罷不能不待頃而廢元惡不待敎而誅中庸雜民不待政而化分未定也則有昭繆也雖王公士大夫之子孫也不能屬於禮義則歸之庶人",
+  "c09-p02": "雖庶人之子孫也積文學正身行能屬於禮義則歸之卿相士大夫故姦言姦説姦事姦能遁逃反側之民職而敎之須而待之勉之以慶賞懲之以刑罰安職則畜不安職則棄",
+  "c09-p03": "五疾上收而養之材而事之官施而衣食之兼覆無遺才行反時者死無赦夫是之謂天德王者之政也",
+  "c09-p04": "聽政之大分以善至者待之以禮以不善至者待之以刑兩者分别則賢不肖不雜是非不亂賢不肖不雜則英傑至是非不亂則國家治若是名聲日聞天下願令行禁止則王者之事畢矣",
+  "c09-p05": "凡聽威嚴猛厲而不好假導人則下畏恐而不親周閉而不竭若是則大事殆乎弛小事殆乎遂和解調通好假導人而無所凝止之則姦言並至甞試之説鋒起若是則聽大事煩是又傷之也",
+  "c09-p06": "故法而不議則法之所不至者必廢職而不通則職之所不及者必隊故法而議職而通無隱謀無遺善而百事無過非君子莫能",
+  "c09-p07": "故公平者職之衡也中和者聽之繩也其有法者以法行無法者以類舉聽之盡也偏黨而無經聽之辟也",
+  "c09-p08": "故有良法而亂者有之矣有君子而亂者自古及今未嘗聞也傳曰治生乎君子亂生乎小人此之謂也",
+  "c09-p09": "分均則不偏埶齊則不壹衆齊則不使有天有地而上下有差明王始立而處國有制夫兩貴之不能相事兩賤之不能相使是天數也埶位齊而欲惡同物不能澹則必爭爭則必亂亂則窮矣",
+  "c09-p10": "先王惡其亂也故制禮義以分之使有貧富貴賤之等足以相兼臨者是養天下之夲也書曰維齊非齊此之謂也",
+  "c09-p11": "馬駭輿則君子不安輿庶人駭政則君子不安位馬駭輿則莫若静之庶人駭政則莫若惠之選賢良舉篤敬興孝悌收孤寡補貧窮如是則庶人安政矣",
+  "c09-p12": "庶人安政然后君子安位傳曰君者舟也庶人者水也水則載舟水則覆舟此之謂也故君人者欲安則莫若平政愛民矣欲榮則莫若隆禮敬士矣欲立功名則莫若尚賢使能矣",
+  "c09-p13": "是君人者之大節也三節者當則其餘莫不當矣三節者不當則其餘雖曲當猶將無益也孔子曰大節是也小節是也上君也大節是也小節非也一出焉一入焉中君也大節非也小節雖是也吾無觀其餘矣",
+  "c09-p14": "成侯嗣公聚斂計數之君也未及取民也鄭子產取民者也未及為政者也管仲為政者也未及脩禮者也",
+  "c09-p15": "故脩禮者王為政者彊取民者安聚斂者亡故王者富民霸者富士僅存之國富大夫亡國富筐篋實府庫筐篋已富府庫已實而百姓貧夫是之謂上溢而下漏",
+  "c09-p16": "入不可以守出不可以戰則傾覆滅亡可立而待也故我聚之以亡敵得之以彊聚斂者召寇肥敵亡國危身之道也故明君不蹈也",
+  "c09-p17": "王奪之人霸奪之與彊奪之地奪之人者臣諸侯奪之與者友諸侯奪之地者敵諸侯臣諸侯者王友諸侯者霸敵諸侯者危",
+  "c09-p18": "用彊者人之城守人之出戰而我以力勝之也則傷人之民必甚矣傷人之民甚則人之民惡我必甚矣人之民惡我甚則日欲與我鬬人之城守人之出戰而我以力勝之則傷吾民必甚矣傷吾民甚則吾民之惡我必甚矣吾民之惡我甚則日不欲為我鬬人之民日欲與我鬭吾民日不欲為我鬭是彊者之所以反弱也",
+  "c09-p19": "地來而民去累多而功少雖守者益所以守者損是以大者之所以反削也諸侯莫不懐交接怨而不忘其敵伺彊大之間承彊大之敝也知彊大之敝此彊大之殆時也",
+  "c09-p20": "知彊大者不務彊也慮以王命全其力凝其德力全則諸侯不能弱也德凝則諸侯不能削也天下無王霸主則常勝矣是知彊道者也",
+  "c09-p21": "彼霸者不然辟田野實倉廩便備用案謹募選閲材技之士然後漸慶賞以先之嚴刑罰以糾之存亡繼絶衞弱禁暴而無兼并之心則諸侯親之矣脩友敵之道以敬接諸侯則諸侯説之矣所以親之者以不并也并之見則諸侯䟽之矣",
+  "c09-p22": "所以説之者以友敵也臣之見則諸侯離矣故明其不并之行信其友敵之道天下無王霸主則常勝矣是知霸道者也",
+  "c09-p23": "閔王毁於五國桓公劫於魯莊無它故焉非其道而慮之以王也",
+  "c09-p24": "彼王者不然仁眇天下義眇天下威眇天下仁眇天下故天下莫不親也義眇天下故天下莫不貴也威眇天下故天下莫敢敵也以不敵之威輔服人之道故不戰而勝不攻而得甲兵不勞而天下服是知王道者也知此三具者欲王而王欲霸而霸欲彊而彊矣",
+  "c09-p25": "王者之人飾動以禮義聽斷以類明振毫末舉錯應變而不窮夫是之謂有原是王者之人也",
+  "c09-p26": "王者之制道不過三代法不貳後王道過三代謂之蕩法貳後王謂之不雅衣服有制宫室有度人徒有數喪祭械用皆有等宜聲則凡非雅聲者舉廢色則凡非舊文者舉息械用則凡非舊器者舉毁夫是之謂復古是王者之制也",
+  "c09-p27": "王者之論無德不貴無能不官無功不賞無罪不罰朝無幸位民無幸生尚賢使能而等位不遺析愿禁悍而刑罰不過",
+  "c09-p28": "百姓曉然皆知夫為善於家而取賞於朝也為不善於幽而䝉刑於顯也夫是之謂定論是王者之論也",
+  "c09-p29": "王者之等賦政事財萬物所以養萬民也田野什一𨵿市幾而不征山林澤梁以時禁發而不税相地而衰政理道之遠近而致貢",
+  "c09-p30": "通流財物粟米無有滯留使相歸移也四海之内若一家故近者不隱其能遠者不疾其勞無幽閒隱僻之國莫不趨使而安樂之夫是之謂人師是王者之法也",
+  "c09-p31": "北海則有走馬吠犬焉然而中國得而畜使之南海則有羽翮齒革曾青丹干焉然而中國得而財之東海則有紫紶魚鹽焉然而中國得而衣食之西海則有皮革文旄焉然而中國得而用之",
+  "c09-p32": "故澤人足乎木山人足乎魚農夫不斵削不陶冶而足械用工賈不耕田而足菽粟故虎豹為猛矣然而君子剥而用之故天之所覆地之所載莫不盡其美致其用上以飾賢良下以養百姓而安樂之",
+  "c09-p33": "夫是之謂大神詩曰天作髙山大王荒之彼作矣文王康之此之謂也",
+  "c09-p34": "以類行雜以一行萬始則終終則始若環之無端也舍是而天下以衰矣天地者生之始也禮義者治之始也君子者禮義之始也為之貫之積重之致好之者君子之始也故天地生君子君子理天地君子者天地之參也萬物之緫也民之父母也",
+  "c09-p35": "無君子則天地不理禮義無統上無君師下無父子夫婦是之謂至亂君臣父子兄弟夫婦始則終終則始與天地同理與萬世同久夫是之謂大本故喪祭朝聘師旅一也貴賤殺生與奪一也君君臣臣父父子子兄兄弟弟一也農農士士工工商商一也",
+  "c09-p36": "水火有氣而無生草木有生而無知禽獸有知而無義人有氣有生有知亦且有義故最為天下貴也力不若牛走不若馬而牛馬為用何也曰人能羣彼不能羣也",
+  "c09-p37": "人何以能羣曰分分何以能行",
+  "c09-p38": "曰以義故義以分則和和則一一則多力多力則彊彊則勝物故宫室可得而居也故序四時裁萬物兼利天下無它故焉得之分義也",
+  "c09-p39": "故人生不能無羣羣而無分則爭爭則亂亂則離離則弱弱則不能勝物故宫室不可得而居也不可少頃舍禮義之謂也能以事親謂之孝能以事兄謂之弟能以事上謂之順能以使下謂之君",
+  "c09-p40": "君者善羣也羣道當則萬物皆得其宜六畜皆得其長羣生皆得其命故養長時則六畜育殺生時則草木殖政令時則百姓一賢良服",
+  "c09-p41": "聖主之制也草木榮華滋碩之時則斧斤不入山林不夭其生不絶其長也黿鼉魚鼈鰌鱣孕别之時罔𦊙毒藥不入澤不夭其生不絶其長也春耕夏耘秋收冬藏四者不失時故五榖不絶而百姓有餘食也",
+  "c09-p42": "汙池淵沼川澤謹其時禁故魚鼈優多而百姓有餘用也斬伐養長不失其時故山林不童而百姓有餘材也",
+  "c09-p43": "聖王之用也上察於天下錯於地塞備天地之閒加施萬物之上微而明短而長狹而廣神明博大以至約故曰一與一是為人者謂之聖人",
+  "c09-p44": "也序官宰爵知賔客祭祀饗食犧牲之牢數司徒知百宗城郭立器之數司馬知師旅甲兵乘白之數脩憲命審詩商禁淫聲以時順脩使夷俗邪音不敢亂雅大師之事也",
+  "c09-p45": "脩隄梁通溝澮行水潦安水臧以時決塞歲雖凶敗水旱使民有所耘艾司空之事也相高下視肥墝序五種省農功謹蓄臧以時順脩使農夫樸力而寡能治田之事也脩火憲養山林藪澤草木魚鼈百索以時禁發使國家足用而財物不屈虞師之事也順州里定𢋨宅養六畜閒樹藝勸教化趨孝弟以時順脩使百姓順命安樂處郷郷師之事也",
+  "c09-p46": "論百工審時事辨功苦尚完利便備用使彫琢文采不敢專造於家工師之事也相隂陽占祲兆鑚龜陳卦主攘擇五卜知其吉凶祥傴巫跛擊之事也脩採清易道路謹盜賊平室律以時順脩使賔旅安而𧵍財通治市之事也抃急禁悍防淫除邪戮之以五刑使暴悍以變姦邪不作司宼之事也",
+  "c09-p47": "本政教正法則兼聽而時稽之度其功勞論其慶賞以時順脩使百吏免盡而衆庶不偷冡宰之事也論禮樂正身行廣教化美風俗兼覆而調一之辟公之事也全道德致隆高綦文理一天下振毫末使天下莫不順比從服天王之事也故政事亂則冡宰之罪也國家失俗則辟公之過也天下不一諸侯俗反則天王非其人也",
+  "c09-p48": "具具而王具具而霸具具而存具具而亡用萬乘之國者威彊之所以立也名聲之所以美也敵人之所以屈也國之所以安危臧否也制與在此亡乎人王霸安存危殆滅亡制與在我亡乎人夫威彊未足以殆鄰敵也名聲未足以懸天下也則是國未能獨立也豈渠得免夫累乎",
+  "c09-p49": "天下脅於暴國而黨為吾所不欲於是者日與桀同事同行無害為堯是非功名之所就也非存亡安危之所墮也功名之所就存亡安危之所墮必將於愉殷赤心之所",
+  "c09-p50": "誠以其國為王者之所亦王以其國為危殆滅亡之所亦危殆滅亡殷之日案以中立無有所偏而為縱橫之事偃然案兵無動以觀夫暴國之相卒也案平政敎審節奏砥礪百姓為是之日而兵剸天下勁矣",
+  "c09-p51": "案然脩仁義伉隆髙正法則選賢良養百姓為是之日而名聲剸天下之美矣權者重之兵者勁之名聲者美之夫堯舜者一天下也不能加毫末於是矣",
+  "c09-p52": "故權謀傾覆之人退則賢良知聖之士案自進矣刑政平百姓和國俗節則兵勁城固敵國案自詘矣務本事積財物而勿忘棲遲薛越也是使羣臣百姓皆以制度行則財物積國家案自富矣三者體此而天下服暴國之君案自不能用其兵矣",
+  "c09-p53": "何則彼無與至也彼其所與至者必其民也其民之親我也歡若父母好我芳若芝蘭反顧其上則若灼黥若仇讎彼人之情性也雖桀跖豈有肯為其所惡賊其所好者哉",
+  "c09-p54": "彼以奪矣故古之人有以一國取天下者非徃行之也脩政其所莫不願如是而可以誅暴禁悍矣故周公南征而北國怨曰何獨不來也東征而西國怨曰何獨後我也",
+  "c09-p55": "孰能有與是鬭者與安以其國為是者王殷之日安以靜兵息民慈愛百姓辟田野實倉廩便備用安謹募選閲材技之士然後漸賞慶以先之嚴刑罰以防之擇士之知事者使相率貫也是以厭然畜積脩飾而物用之足也兵革器械者彼将日日暴露毁折之中原我今將脩飾之拊循之掩蓋之於府庫",
+  "c09-p56": "貨財粟米者彼將日日捿遲薛越之中野我今将畜積并聚之於倉廩材技股肱健勇爪牙之士彼將日日挫頓竭之於仇敵我今將來致之并閲之砥礪之於朝廷如是則彼日積敝我日積完彼日積貧我日積富彼日積勞我日積佚君臣上下之間者彼將厲厲焉日日相離疾也我今将頓頓焉日日相親愛也以是待其敝",
+  "c09-p57": "安以其國為是者霸立身則從傭俗事行則遵傭故進退貴賤則舉傭士之所以接下之百姓者則庸寛惠如是者則安存立身則輕楉事行則蠲疑進退貴賤則舉佞㣞之所以接下之人百姓者則好取侵奪如是者危殆立身則憍暴事行則傾覆進退貴賤則舉幽險詐故人之所以接下之人百姓者則好用其死力矣而慢其功勞好用其籍斂矣而忘其本務如是者滅亡",
+  "c09-p58": "此五等者不可不善擇也王霸安存危殆滅亡之具也善擇者制人不善擇者人制之善擇之者王不善擇之者亡夫王者之與亡者制人之與人制之也是其為相懸也亦遠矣"
+ },
+ "notes": {
+  "c09-p01": [
+   "頃: the other Wikisource text has 須. Yang Liang (楊倞, Tang commentator, whose notes are printed in this Sibu congkan text) explains 頃 as 須臾, a moment, so 頃 is this print's reading.",
+   "中庸雜民: the other text has only 中庸. Yang Liang explains 中庸民 as middling people who are easily led to good. 雜民 (mixed people) is this print's own, and the exact sense of the phrase is doubtful.",
+   "昭繆: Yang Liang reads 繆 as 穆. Zhao and mu were the alternating generations by which ancestors' tablets were ranked in the ancestral temple. He takes the line to mean that, while ranks are unsettled, the ruler sorts people into higher and lower as zhao and mu are sorted, without asking about their lineage. The reading is doubtful.",
+   "元惡: the worst offenders. Yang Liang quotes the saying that to kill without first teaching is cruelty; only the chief offenders are excepted."
+  ],
+  "c09-p02": [
+   "反側: Yang Liang explains it as people who are unsettled. 須而待之: he explains it as giving them time and waiting for them to turn to good.",
+   "棄: Yang Liang takes 'cast out' as banishment to the borderlands of the four quarters."
+  ],
+  "c09-p03": [
+   "五疾: Yang Liang lists the mute, the deaf, the lame, those with a severed limb and dwarfs. He gives as examples the blind made musicians and the deaf set to tend fires.",
+   "反時: literally 'go against the time'. The sense is doubtful; it may mean those who use their gifts against the order of the age.",
+   "天德: Yang Liang explains it as the virtue by which Heaven covers all things. The other text adds 是 before 王者之政."
+  ],
+  "c09-p04": [
+   "聽: to hear, in the sense of hearing cases and reports and deciding on them; it is the ruler's daily work of government.",
+   "願: Yang Liang explains it as everyone wishing for him."
+  ],
+  "c09-p05": [
+   "假導: Yang Liang explains it as lending people leniency and guiding them. The other text has 道 for 導.",
+   "遂: Yang Liang explains it as going on by habit without reform.",
+   "甞試之説: Yang Liang explains these as proposals put forward by way of trial. 鋒起: rising together like the points of blades, sharp and hard to fend off (his gloss).",
+   "傷之: Yang Liang says it harms government."
+  ],
+  "c09-p06": [
+   "隊: read as 墜, to fall (Yang Liang)."
+  ],
+  "c09-p07": [
+   "中和: Yang Liang explains it as leniency and severity in balance.",
+   "類: a kind or category. To proceed by 類 is to decide a new case by the cases of the same kind.",
+   "無經: the other text has 不經. 辟 is read as 僻, to stray (Yang Liang)."
+  ],
+  "c09-p08": [
+   "傳: the tradition quoted is not identified."
+  ],
+  "c09-p09": [
+   "分均則不偏: 不偏 is literally 'not to one side'. Yang Liang explains the line as noble and humble being equal, so that no one can govern another. I have read 偏 as 徧, 'reaching to all', since the passage goes on to say that goods cannot satisfy everyone. Reading 偏 as 徧 is not Yang Liang's reading. Both readings are doubtful.",
+   "埶: read as 勢, power or position. 澹: read as 贍, to suffice (Yang Liang). 窮: Yang Liang says goods are used up."
+  ],
+  "c09-p10": [
+   "書: the Book of Documents. Yang Liang names the chapter as 吕刑 (Lü xing) and explains the line as meaning that order is possible only when there are grades.",
+   "夲 is a form of 本, root."
+  ],
+  "c09-p11": [],
+  "c09-p12": [
+   "傳: the source of the tradition is not named. The same saying appears in the Xunzi's own chapter 哀公 (Duke Ai), where Confucius quotes it as something he has heard (且丘聞之). Read on 25 November 2026 at https://zh.wikisource.org/wiki/荀子/哀公篇 through the Wikisource API (action=parse)."
+  ],
+  "c09-p13": [
+   "君人者之大節: the other text has 人君之大節. This print has 小節非也 ('the small points are wrong') where the other text lacks 非也 (it reads 小節一出焉). 一出焉一入焉 is literally 'one goes out, one comes in'; Yang Liang explains it as one gained and one lost.",
+   "孔子: Kongzi, Confucius. I have not found this saying elsewhere."
+  ],
+  "c09-p14": [
+   "成侯 and 嗣公: Yang Liang says both were rulers of the state of Wei (衞). He cites the Shiji: Marquis Cheng was followed by Marquis Ping, and Marquis Ping by Lord Si. He also cites the Hanfeizi for Lord Si's habit of testing his officials by secret tricks, as an example of 計數, counting and calculating.",
+   "鄭子產: Zichan, a minister of the state of Zheng. Yang Liang quotes the Liji, which says Zichan could feed the people like a mother but could not teach them. The other text lacks 鄭 and two 者.",
+   "管仲: Guan Zhong, chief minister of the state of Qi under Duke Huan.",
+   "取民: Yang Liang explains it as winning the people's hearts."
+  ],
+  "c09-p15": [
+   "富士: Yang Liang takes 士 here as the soldiers in the ranks.",
+   "上溢而下漏: Yang Liang compares it to a vessel that spills at the top and leaks at the bottom, so that it is soon empty."
+  ],
+  "c09-p16": [
+   "可立而待: literally 'can be waited for standing', that is, it will come before one has time to sit down."
+  ],
+  "c09-p17": [
+   "人 and 與: Yang Liang takes 人 as men of worth and 與 as allied states."
+  ],
+  "c09-p18": [
+   "用彊者: Yang Liang says this is one who overcomes others by force, not one who understands the way of strength."
+  ],
+  "c09-p19": [
+   "守者 and 所以守者: Yang Liang takes the first as the land and the second as the people who guard it.",
+   "懐交接怨: Yang Liang explains 交接 as binding together, and notes that many copies have 壊 (to break) for 懐.",
+   "也知彊大之敝: these words are not in the other text. The source record says the typed text was checked against the scan at this page and matches it."
+  ],
+  "c09-p20": [
+   "慮以王命: Yang Liang says his plans always follow the royal command, so that he does not dare to invade others on his own authority. The sense is doubtful.",
+   "天下無王霸主: Yang Liang says that 主 may be an extra character; I have read 'no true king or hegemon'.",
+   "凝其德: Yang Liang explains 凝 as to settle, so that he does not act lightly."
+  ],
+  "c09-p21": [
+   "案: Yang Liang says it is an opening particle. 材技之士: he explains them as men skilled in arms beyond others, like the 材官 (picked soldiers) of the Han.",
+   "友敵: to treat as friends those who are one's equals or rivals.",
+   "The other text has 則不然 for 不然 and 疏 for 䟽之."
+  ],
+  "c09-p22": [
+   "天下無王霸主則常勝矣: the same words as in passage 20. Here Yang Liang explains them as 'if there is no true king, the hegemon always prevails', which suits this passage."
+  ],
+  "c09-p23": [
+   "閔王: King Min of Qi. Yang Liang cites the Shiji: in King Min's fortieth year Yue Yi led Yan, Zhao, Chu, Wei (魏) and Qin to break Qi, and King Min fled to Ju.",
+   "桓公: Duke Huan of Qi. Yang Liang cites the Gongyang commentary: at the covenant of Ke, Duke Huan was seized by Cao Gui, a minister of Duke Zhuang of Lu."
+  ],
+  "c09-p24": [
+   "眇: Yang Liang explains it as 盡, to reach to the end of, so that all the world feels his humaneness, is moved by his rightness and fears his might."
+  ],
+  "c09-p25": [
+   "王者之人: Yang Liang explains them as the true king's aides. 振: he explains it as to lift up, meaning that even the smallest thing is seen. 原: he explains it as the root, knowing the basis of government."
+  ],
+  "c09-p26": [
+   "三代: Yang Liang names them as Xia, Yin (Shang) and Zhou; what lies beyond them is too remote to be trusted.",
+   "後王: Yang Liang explains them as the kings of the present age, taken as the model rather than kings of the distant past.",
+   "人徒: Yang Liang explains them as soldiers and servants. 色: he explains it as the work of dyeing and painting. 舊: he explains it as the old usages of the Three Dynasties.",
+   "The other text has 二 for 貳 and lacks the first 凡."
+  ],
+  "c09-p27": [
+   "論: Yang Liang explains it as his pronouncements on rewards and punishments.",
+   "析愿禁悍: Yang Liang explains 析 as to separate, so that the honest are kept apart from the violent, and says that 'not going too far' means restraining them without harsh severity."
+  ],
+  "c09-p28": [
+   "定論: Yang Liang says that when judgements do not change, people know what to avoid and what to strive for."
+  ],
+  "c09-p29": [
+   "王者之等賦: the other text has 王者之法：等賦, 'the laws of a true king: graded taxes'. This print lacks 法, so the first sentence is read as it stands here.",
+   "財萬物: Yang Liang reads 財 as 裁, to regulate. 什一: Yang Liang explains it as a tax of one in ten.",
+   "幾: Yang Liang explains it as inspecting for wrongdoers; the Liji writes it 譏. 梁: he explains it as a stone dam across water for taking fish.",
+   "衰政: 衰 (cui) is to grade; Yang Liang notes that 政 may be read as 征, a levy. 貢: he explains it as tribute of local produce, graded by distance from the capital."
+  ],
+  "c09-p30": [
+   "歸移: Yang Liang reads 歸 as 饋, to send, and 移 as to transfer.",
+   "四海: the four seas, meaning all the lands of the known world.",
+   "謂: the other text has 為."
+  ],
+  "c09-p31": [
+   "海: Yang Liang says the 'seas' are the far-off lands at the edge of the world, not necessarily the sea itself.",
+   "曾青: Yang Liang explains it as the essence of copper, used in painting. 丹干: he explains it as 丹砂, cinnabar, with 干 read as 矸; or 干 as 玕, a precious stone.",
+   "紫紶: Yang Liang says 紶 is not found in the dictionaries and may stand for 蜐, a shellfish. He glosses 紫 as 紫具, which I take to be a slip for 紫貝, purple cowries (the Bencao note he quotes has 紫貝). He then says that in antiquity tortoise shell and cowries (龜貝, typed 龜具, with 龜 given as a rare-character code that Vitruvian Manager's note on the source reads as 龜) served as currency, which explains 'clothe and feed'. Doubtful.",
+   "文旄: yak tails; Yang Liang explains 文 as dyed in patterns.",
+   "中國: the states of the central plain, not China as a modern state."
+  ],
+  "c09-p32": [
+   "飾 and 養: Yang Liang explains the adorning as carriages and dress, and the nourishing as food and clothing.",
+   "然而: the other text has 然."
+  ],
+  "c09-p33": [
+   "大神: Yang Liang explains it as being able to change and regulate the myriad things.",
+   "詩: the Book of Odes. Yang Liang names the ode as 天作 in the Zhou hymns, explains 荒 as to make great and 康 as to give peace, and says King Tai moved from Bin to this mountain and King Wen settled it.",
+   "大王: read 太王, King Tai, grandfather of King Wen of Zhou. 文王: King Wen of Zhou."
+  ],
+  "c09-p34": [
+   "衰: Yang Liang reads it as cui, order or rank, so that the world loses its order.",
+   "始: Yang Liang explains it as the root. 貫: he explains it as to practise. 積重: to build up a great store.",
+   "參: Yang Liang explains it as sharing with Heaven and Earth in completing the growth of things. 緫: read 總; he explains it as to lead."
+  ],
+  "c09-p35": [
+   "下無父子夫婦是之謂至亂: the other text has 下無父子，夫是之謂至亂, where 夫 opens 'This is called'. This print has 夫婦 and no second 夫. I have kept the print's reading, which is doubtful.",
+   "一: Yang Liang explains each 'one' as making the people uniform, each in his proper way."
+  ],
+  "c09-p36": [
+   "知: awareness or perception, not knowledge. Yang Liang explains it as the power of feeling and recognising.",
+   "亦且: Yang Liang says the words imply that some men lack rightness."
+  ],
+  "c09-p37": [
+   "The answer to the last question opens passage 38. Yang Liang notes that without divisions there is strife, and with strife there can be no community."
+  ],
+  "c09-p38": [
+   "以義: the other text has 義 alone.",
+   "Yang Liang says division and rightness depend on each other, and explains 義 as judging and cutting. On 'overcome things' he says that things then cannot harm them."
+  ],
+  "c09-p39": [
+   "能以: Yang Liang says it means being able by ritual and rightness, which is why 'by them' is supplied.",
+   "弟: read 悌, respect for an elder brother."
+  ],
+  "c09-p40": [
+   "殺生: Yang Liang explains it as felling and cutting.",
+   "命: Yang Liang explains it as being at peace in their nature and allotted life.",
+   "The six domestic animals are not listed in the text."
+  ],
+  "c09-p41": [
+   "聖主之制也: Yang Liang's note on 時 and 服 (passage 40) stands after these words, which suggests he read them as closing passage 40 ('this is the regulation of a sage ruler'); the other text has 聖王 and opens this passage with them. I have kept them where the source file places them.",
+   "黿鼉魚鼈鰌鱣: 黿 is a great softshell turtle, 鼉 a river alligator, 鼈 a softshell turtle, 鰌 a loach and 鱣 a large river fish, perhaps a sturgeon. The identifications of 黿, 鼉 and 鱣 are doubtful.",
+   "孕别: Yang Liang cites the Guoyu and Wei Zhao's note: the fish separate from the males and carry young. 毒藥: he explains it as drugs for poisoning fish.",
+   "The five grains are not listed here."
+  ],
+  "c09-p42": [
+   "汙: Yang Liang explains it as standing water. 用: he explains it as what is left over beyond food, to be traded. 童: he says a mountain without plants is called 童, bare."
+  ],
+  "c09-p43": [
+   "用: Yang Liang explains it as the use of resources: following the seasons of heaven to nourish the goods of the earth.",
+   "微而明 and the following: Yang Liang says that by ritual and rightness what is kept is near and what is reached is far, and that the root, however great its working, is simple.",
+   "一與一是為人者: Yang Liang explains it as every act being one, with 是 meaning 'this'. The words are obscure and my English is doubtful.",
+   "The final 也 of this sentence stands at the start of passage 44."
+  ],
+  "c09-p44": [
+   "The first character, 也, closes the last sentence of passage 43 and has no English of its own here.",
+   "宰爵: Yang Liang reads 宰 as the steward of food (膳宰) and 爵 as 'in charge of'; or 爵 as official rank, the officer of rank in charge of sacrificial animals. The office is not identified with certainty.",
+   "司徒: Yang Liang cites the Zhouli, where the 大司徒 keeps the maps of the lands and the count of the people. 立器: he explains it as the implements in use in each region, counted so that no strange devices are made.",
+   "師旅: Yang Liang says that in the Zhouli 2,500 men make a 師 and 500 men a 旅.",
+   "乘白: Yang Liang explains 乘 as a chariot with three armoured men and seventy-two foot soldiers, and 白 as the conscript foot soldiers, like the 白丁 (untitled commoners) of his own day; or 白 as a mistake for 百, a hundred men. Doubtful.",
+   "詩商: Yang Liang thinks it a mistake for 誅賞, punishments and rewards, since the chapter 樂論 quotes this line as 審誅賞. Or 詩 may be the songs of the four quarters and 商 the sad shang tone. Doubtful.",
+   "淫聲: Yang Liang cites the Zhouli and Zheng Xuan: the music of Zheng and Wei. 大師: he says this is the chief of the music officers, with 大 read as 太."
+  ],
+  "c09-p45": [
+   "溝澮: Yang Liang cites the Zhouli and Zheng Xuan: a 溝 is 4 尺 (chi, a foot measure) wide and deep, and a 澮 is 2 尋 (xun, a span of the outstretched arms) wide and 2 仞 (ren, a measure of depth) deep.",
+   "安水臧: Yang Liang explains it as keeping water in its bed without leaking or overflowing; 臧 is 藏, to store. 艾: read 刈, to reap (Yang Liang).",
+   "五種: Yang Liang lists five grains, of which the first is shown in the typed text only by a rare-character code, followed by 稷 (millet), 豆 (beans), 麻 (hemp) and 麥 (wheat).",
+   "治田: Yang Liang identifies the office with the 田畯, the field officer. 樸力而寡能: he explains it as keeping the farmers honest in their labour and away from other trades.",
+   "火憲: Yang Liang explains it as the rule against burning hills and marshes out of season. 百索: he explains it as the hundred things that the ruler seeks. 虞師: he identifies them with the 山虞 and 澤虞 of the Zhouli.",
+   "𢋨宅: 𢋨 is a form of 廛. Yang Liang explains 廛 as dwellings in the market and 宅 as dwellings in the town. 閒: read 間, to space out (Yang Liang).",
+   "郷師: 郷 is a form of 鄉. Yang Liang links the office with the Zhouli's officers of the districts."
+  ],
+  "c09-p46": [
+   "功苦: Yang Liang cites Wei Zhao: 功 is well made and 苦 is badly made. 專造: he explains it as private manufacture.",
+   "祲: Yang Liang explains it as the vapours where yin and yang invade each other. 鑚龜: he explains it as boring the shell and scorching it with fire.",
+   "五卜: Yang Liang identifies them with the five forms of crack in the 洪範 chapter of the Documents: 雨 (rain), 霽 (clearing), 䝉 (mist), 驛 and 剋.",
+   "祥: the other text has 妖祥, ill and good omens; this print has 祥 alone.",
+   "擊: Yang Liang reads it as 覡, a male shaman, and says that in ancient times people with disabilities were given the work of divination and invocation.",
+   "脩採清: Yang Liang explains it as clearing filth from the roads. 室律: he explains it as the rules for inns, so that they do not shelter wrongdoers. 治市: he says that in the Zhouli this work belongs to the 野廬氏, but that in the Warring States the market officer also had charge of the roads.",
+   "抃急: Yang Liang says 抃 should be 析 and 急 should be 愿, as in 析愿禁悍 (passage 27). I have followed him; the reading is doubtful.",
+   "五刑: the five punishments are not listed in the text.",
+   "隂陽 and 司宼 are the print's forms of 陰陽 and 司寇."
+  ],
+  "c09-p47": [
+   "稽: Yang Liang explains it as to reckon and examine, and cites the Zhouli on the 太宰, who at the year's end receives the accounts of all offices and every three years holds the great reckoning. His notes in the typed text end at this word; from here to the end of the chapter the typed text has none (scan pages 82 to 90 were not checked against the images).",
+   "順脩: the other text has 慎脩. 免盡: I read 免 as 勉, to strive; doubtful.",
+   "冡宰: a form of 冢宰, the chief minister.",
+   "辟公: 辟 means lord; the rulers of the states. Rendered 'the ruling lords' to keep it apart from 諸侯, 'the lords', in the last sentence. 天王: the Son of Heaven, king over all the lords.",
+   "俗反: literally 'customs contrary'; 反 may also mean rebellious. The text does not say against whom."
+  ],
+  "c09-p48": [
+   "具具: literally 'means, means'. I read it as 'having one set of means'. Doubtful.",
+   "萬乘: ten thousand chariots, the mark of a great state.",
+   "制與: literally 'control and granting'. 亡 is read as 無, not.",
+   "懸: the other text has 縣; both mean to hang over. 豈渠: read 豈遽, how could."
+  ],
+  "c09-p49": [
+   "黨: I read it as 儻, 'if it should happen that'. It may instead mean a faction. The whole sentence is hard and my English is doubtful.",
+   "桀: Jie, the last king of the Xia, the standard example of a tyrant. 堯: Yao, a sage king of high antiquity.",
+   "愉殷: literally 'glad, abundant'. The sense is doubtful."
+  ],
+  "c09-p50": [
+   "誠: it may close the last sentence of passage 49 ('the place of a true heart's sincerity') or open this one. Doubtful.",
+   "殷之日: literally 'on the days of 殷', abundance or fullness. The sense is doubtful.",
+   "縱橫: the shifting alliances among the states, north to south and east to west.",
+   "無有所偏而為縱橫之事: literally 'has nothing to which he leans, and does the business of zong and heng'. The doer of 為 is the ruler. I take the clause as positive: being neutral, he can deal with both alliance blocs. It may instead be read with 無有所 governing both verbs: 'he has no leaning by which he would take part in the alliances'. The Wikisource punctuation (無有所偏，而為縱橫之事) allows either, and this stretch has no commentary in the typed text. Doubtful.",
+   "相卒: I read it as to finish each other off or wear each other out. 剸: I read it as 專, alone, so 'strongest in the world'."
+  ],
+  "c09-p51": [
+   "案然: an opening particle, 'thereupon'. 伉: read as 抗, to raise.",
+   "舜: Shun, the sage king who followed Yao.",
+   "權者重之兵者勁之名聲者美之: each clause puts the thing first as a topic (者) and refers back to it with 之, so I read 'his authority is made weighty' and so on, summing up the gains just described (兵剸天下勁, 名聲剸天下之美). A reading with authority, troops and fame as the agents ('his authority gives him weight') is also possible grammatically, but fits the summary less well."
+  ],
+  "c09-p52": [
+   "棲遲薛越: lying idle and scattered, that is, left to waste; compare passage 56. 勿忘 is literally 'do not forget'. The sense of the clause is doubtful.",
+   "本事: the basic work, farming.",
+   "三者: the three are the gains named above: worthy men, strong troops and wealth. 體此: doubtful.",
+   "The other text lacks the opening 故."
+  ],
+  "c09-p53": [
+   "情性: 情 (qing) is feeling, 性 (xing) is inborn nature.",
+   "芝蘭: zhi and lan, fragrant plants; lan is a fragrant herb, often called an orchid.",
+   "灼黥: branding and tattooing, punishments that marked the body.",
+   "跖: Robber Zhi, a robber chief of legend.",
+   "芳若芝蘭: the other text has 如 for 若. It also lacks 也 after 親我."
+  ],
+  "c09-p54": [
+   "莫不願: the other text has 天下莫不願, 'none in the world did not long for them'.",
+   "周公: the Duke of Zhou, brother of King Wu of Zhou."
+  ],
+  "c09-p55": [
+   "安: here and in passage 57 I read it as 案, 'then', as in passage 21. Doubtful.",
+   "殷之日: as in passage 50; doubtful.",
+   "率貫: to lead and to practise; 厭然: quietly, in contentment.",
+   "中原: the central plain, the field of war. The other text lacks 今 before 將脩飾."
+  ],
+  "c09-p56": [
+   "股肱 and 爪牙: legs and arms, claws and teeth: the men a ruler relies on and fights with.",
+   "厲厲 and 頓頓: the exact sense of these doubled words is doubtful.",
+   "捿遲: a form of 棲遲. The other text lacks 今 before the last 將."
+  ],
+  "c09-p57": [
+   "The first sentence closes the description begun in passage 55; it stands at the start of this passage in the source file.",
+   "傭: read as 庸, ordinary.",
+   "輕楉: the other text has 輕楛, light and shoddy. 蠲疑: the sense is doubtful.",
+   "佞㣞: the other text has 佞侻; flatterers and the slippery.",
+   "This print places 人 differently from the other text in the phrases 'the people below him'; the sense is the same."
+  ],
+  "c09-p58": [
+   "懸: the other text has 縣; both mean the distance between."
+  ]
+ },
+ "extras": {
+  "c09-p01": {
+   "doubtMarks": 2
+  },
+  "c09-p02": {
+   "doubtMarks": 0
+  },
+  "c09-p03": {
+   "doubtMarks": 1
+  },
+  "c09-p04": {
+   "doubtMarks": 0
+  },
+  "c09-p05": {
+   "doubtMarks": 0
+  },
+  "c09-p06": {
+   "doubtMarks": 0
+  },
+  "c09-p07": {
+   "doubtMarks": 0
+  },
+  "c09-p08": {
+   "doubtMarks": 0
+  },
+  "c09-p09": {
+   "doubtMarks": 1
+  },
+  "c09-p10": {
+   "doubtMarks": 0
+  },
+  "c09-p11": {
+   "doubtMarks": 0
+  },
+  "c09-p12": {
+   "doubtMarks": 0
+  },
+  "c09-p13": {
+   "doubtMarks": 0
+  },
+  "c09-p14": {
+   "doubtMarks": 0
+  },
+  "c09-p15": {
+   "doubtMarks": 0
+  },
+  "c09-p16": {
+   "doubtMarks": 0
+  },
+  "c09-p17": {
+   "doubtMarks": 0
+  },
+  "c09-p18": {
+   "doubtMarks": 0
+  },
+  "c09-p19": {
+   "doubtMarks": 0
+  },
+  "c09-p20": {
+   "doubtMarks": 1
+  },
+  "c09-p21": {
+   "doubtMarks": 0
+  },
+  "c09-p22": {
+   "doubtMarks": 0
+  },
+  "c09-p23": {
+   "doubtMarks": 0
+  },
+  "c09-p24": {
+   "doubtMarks": 0
+  },
+  "c09-p25": {
+   "doubtMarks": 0
+  },
+  "c09-p26": {
+   "doubtMarks": 0
+  },
+  "c09-p27": {
+   "doubtMarks": 0
+  },
+  "c09-p28": {
+   "doubtMarks": 0
+  },
+  "c09-p29": {
+   "doubtMarks": 0
+  },
+  "c09-p30": {
+   "doubtMarks": 0
+  },
+  "c09-p31": {
+   "doubtMarks": 1
+  },
+  "c09-p32": {
+   "doubtMarks": 0
+  },
+  "c09-p33": {
+   "doubtMarks": 0
+  },
+  "c09-p34": {
+   "doubtMarks": 0
+  },
+  "c09-p35": {
+   "doubtMarks": 1
+  },
+  "c09-p36": {
+   "doubtMarks": 0
+  },
+  "c09-p37": {
+   "doubtMarks": 0
+  },
+  "c09-p38": {
+   "doubtMarks": 0
+  },
+  "c09-p39": {
+   "doubtMarks": 0
+  },
+  "c09-p40": {
+   "doubtMarks": 0
+  },
+  "c09-p41": {
+   "doubtMarks": 2
+  },
+  "c09-p42": {
+   "doubtMarks": 0
+  },
+  "c09-p43": {
+   "doubtMarks": 1
+  },
+  "c09-p44": {
+   "doubtMarks": 3
+  },
+  "c09-p45": {
+   "doubtMarks": 0
+  },
+  "c09-p46": {
+   "doubtMarks": 1
+  },
+  "c09-p47": {
+   "doubtMarks": 1
+  },
+  "c09-p48": {
+   "doubtMarks": 1
+  },
+  "c09-p49": {
+   "doubtMarks": 2
+  },
+  "c09-p50": {
+   "doubtMarks": 3
+  },
+  "c09-p51": {
+   "doubtMarks": 0
+  },
+  "c09-p52": {
+   "doubtMarks": 2
+  },
+  "c09-p53": {
+   "doubtMarks": 0
+  },
+  "c09-p54": {
+   "doubtMarks": 0
+  },
+  "c09-p55": {
+   "doubtMarks": 1
+  },
+  "c09-p56": {
+   "doubtMarks": 2
+  },
+  "c09-p57": {
+   "doubtMarks": 2
+  },
+  "c09-p58": {
+   "doubtMarks": 0
+  }
+ },
+ "glossary": [
+  {
+   "original": "禮義",
+   "reading": "liyi",
+   "english": "ritual and rightness",
+   "why": "禮 li is the whole body of rites and forms of conduct; 義 yi is the sense of what is right and fitting. Xunzi uses the pair as one thing, the man-made order that divides people and keeps them in their places. 'Ritual' is kept for 禮 even where it covers manners and institutions, so that the reader sees one word."
+  },
+  {
+   "original": "禮",
+   "reading": "li",
+   "english": "ritual",
+   "why": "Used alone (passages 4, 12, 14 and 15) for the same body of rites, and in 禮樂 liyue, 'ritual and music' (passage 47)."
+  },
+  {
+   "original": "義",
+   "reading": "yi",
+   "english": "rightness",
+   "why": "'Righteousness' sounds religious in English; 'justice' is too legal. In passage 38 Xunzi makes 義 the principle by which shares are divided, so 'rightness' fits."
+  },
+  {
+   "original": "分",
+   "reading": "fen",
+   "english": "division; share; allotted portion",
+   "why": "The same word names the act of dividing people into ranks and the share each then has. 'Division' is used where the act or its result is meant (passages 1, 4, 10, 37 to 39; in passage 10 the verb, 'to divide people') and 'share' where the portion is meant (passage 9)."
+  },
+  {
+   "original": "羣",
+   "reading": "qun",
+   "english": "to form communities; community",
+   "why": "Literally a herd or flock. Xunzi's point is that humans can live and act together in organised groups; 'society' would be too modern, so 'community' is used."
+  },
+  {
+   "original": "王 / 王者",
+   "reading": "wang / wangzhe",
+   "english": "true king; to become a true king",
+   "why": "In this chapter 王 is not just any ruler but the ruler who wins the world by virtue; 'true king' marks this. As a verb it is 'become a true king'."
+  },
+  {
+   "original": "霸",
+   "reading": "ba",
+   "english": "hegemon",
+   "why": "The leading lord who heads the others by strength and good faith but not by full virtue. 'Hegemon' is the plain word for this."
+  },
+  {
+   "original": "彊",
+   "reading": "qiang",
+   "english": "strong; strength",
+   "why": "Here a third kind of ruler, below king and hegemon, who wins by force alone."
+  },
+  {
+   "original": "君子 / 小人",
+   "reading": "junzi / xiaoren",
+   "english": "gentleman / petty man",
+   "why": "Moral, not social, ranks in Xunzi. 'Gentleman' is kept for 君子 throughout; 'petty man' for 小人."
+  },
+  {
+   "original": "法",
+   "reading": "fa",
+   "english": "law; laws",
+   "why": "Laws, rules and models of conduct together; 'law' fits each use in this chapter."
+  },
+  {
+   "original": "職",
+   "reading": "zhi",
+   "english": "office; work",
+   "why": "A person's assigned work (passage 2, 'given work', where the original is first shown), or an official post and its duties (passages 6 and 7, 'offices', shown again there because the sense changes)."
+  },
+  {
+   "original": "聽",
+   "reading": "ting",
+   "english": "hearing (cases and business)",
+   "why": "The ruler's work of hearing reports and cases and deciding them. 'Hearing' keeps the Chinese image."
+  },
+  {
+   "original": "類",
+   "reading": "lei",
+   "english": "analogy; category",
+   "why": "A kind or class. To act by 類 is to decide a case by others of the same kind."
+  },
+  {
+   "original": "德",
+   "reading": "de",
+   "english": "virtue",
+   "why": "The moral power of a ruler that draws others to him."
+  },
+  {
+   "original": "仁",
+   "reading": "ren",
+   "english": "humaneness",
+   "why": "Kept as 'humaneness' rather than 'benevolence', which suggests mere kindness."
+  },
+  {
+   "original": "天德 / 天數",
+   "reading": "tiande / tianshu",
+   "english": "virtue of Heaven / pattern of Heaven",
+   "why": "天 tian is rendered 'Heaven' with a capital where it acts or has a pattern, and 'heaven' where it is paired with earth as part of the world."
+  },
+  {
+   "original": "制",
+   "reading": "zhi",
+   "english": "regulations; gradations; to control",
+   "why": "The title word. 制 is the system a king lays down; in passage 9 it is the grading of ranks. As a verb it is 'to control' (passages 48 and 58: 制與, 制人)."
+  },
+  {
+   "original": "庶人 / 百姓",
+   "reading": "shuren / baixing",
+   "english": "common people",
+   "why": "庶人 are those without rank; 百姓 (literally 'the hundred surnames') is the whole people. Both come out as 'common people' in English; the original is shown at first use."
+  },
+  {
+   "original": "士 / 大夫",
+   "reading": "shi / dafu",
+   "english": "officers; men of service / grandees",
+   "why": "士 are the lowest rank of those who serve the state; 大夫 the rank above them. 'Grandee' avoids the modern sense of 'minister'. The rule for 士: 'officers' where 士 is a rank named beside 大夫 (passages 1, 2 and 35); 'men of service' where it is the class a ruler honours or enriches (passages 12 and 15; in passage 15 Yang Liang takes them as soldiers). After a qualifier (材技之士, 知聖之士, 傭士, 擇士之知事者) 士 is plain 'men'."
+  },
+  {
+   "original": "諸侯",
+   "reading": "zhuhou",
+   "english": "the lords",
+   "why": "The rulers of the many states. 'Feudal lords' would bring in European ideas."
+  },
+  {
+   "original": "辟公",
+   "reading": "bigong",
+   "english": "the ruling lords",
+   "why": "Passage 47 only. 辟 means lord; the rulers of the states, named as an office beside the chief minister and the Heavenly King. Given its own English so that it is not confused with 諸侯, 'the lords', in the same passage."
+  },
+  {
+   "original": "孝悌 / 孝弟",
+   "reading": "xiaoti",
+   "english": "filial piety and brotherly respect",
+   "why": "孝 xiao is serving one's parents; 悌 ti (written 弟 in passages 39 and 45) is the respect owed to elder brothers. 'Brotherly respect' is used in passages 11, 39 and 45."
+  },
+  {
+   "original": "參",
+   "reading": "can",
+   "english": "third partner (of Heaven and Earth)",
+   "why": "The gentleman makes a triad with Heaven and Earth; no single English word fits."
+  },
+  {
+   "original": "情性",
+   "reading": "qingxing",
+   "english": "feelings and nature",
+   "why": "性 xing is inborn nature; 情 qing is the feelings it gives rise to. Shown in the original because 性 is the subject of chapter 23. 'Feelings and nature' is the English in 性惡 as well."
+  },
+  {
+   "original": "性惡",
+   "reading": "xing e",
+   "english": "human nature is bad",
+   "why": "Decided for all four chapters, though the phrase is not in this one. 惡 è is the plain opposite of 善 shan, 'good', which is rendered 'good' throughout. Xunzi's claim is that inborn dispositions, if simply followed, lead to strife and disorder, and that goodness comes from deliberate effort (偽 wei). English 'evil' suggests a malign force or sin, which the Chinese word does not carry, so 'bad' is kept. In this chapter 惡 mostly stands for wù, 'to hate' or 'dislike' (passages 9, 10, 18, 53; in passage 9 欲惡 is 'likes and dislikes'). In passage 1, 元惡 is è, rendered 'chief wrongdoers'."
+  },
+  {
+   "original": "偽",
+   "reading": "wei",
+   "english": "deliberate effort",
+   "why": "Not in this chapter. Fixed here for the four chapters: 偽 is what people make by effort and artifice, not falsehood."
+  },
+  {
+   "original": "萬乘",
+   "reading": "wansheng",
+   "english": "ten thousand chariots",
+   "why": "乘 sheng is a chariot with its team and men. A state of ten thousand chariots is a great state. The number is kept as the text gives it."
+  },
+  {
+   "original": "什一",
+   "reading": "shiyi",
+   "english": "one part in ten",
+   "why": "The tax on fields, kept as the text gives it."
+  }
+ ],
+ "voices": "Xunzi's own argument. It opens with an unnamed questioner (請問為政, 'someone asked how to conduct government'); the answers and the rest of the chapter are Xunzi's, with sayings quoted from a tradition (傳), from Confucius (孔子) and from the Odes (詩).",
+ "source": {
+  "page": "https://zh.wikisource.org/wiki/荀子_(四部叢刊本)/卷第五",
+  "revision": 2653238,
+  "scan": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan0313-楊倞-荀子-6-2.djvu",
+  "scanRevision": 998233343,
+  "scanPages": "48-90",
+  "proofreading": "all 43 pages: level 1 未校对",
+  "fetched": "2026-11-25",
+  "scanPageRevisions": {
+   "48": 1094783,
+   "49": 1094784,
+   "50": 1094785,
+   "51": 1094786,
+   "52": 1094787,
+   "53": 1094788,
+   "54": 1094789,
+   "55": 1094790,
+   "56": 1094791,
+   "57": 1094792,
+   "58": 1094793,
+   "59": 1094794,
+   "60": 1094795,
+   "61": 1094796,
+   "62": 1094797,
+   "63": 1094798,
+   "64": 1094799,
+   "65": 2197622,
+   "66": 1094801,
+   "67": 1094802,
+   "68": 1094803,
+   "69": 1094804,
+   "70": 1094805,
+   "71": 1094806,
+   "72": 1094807,
+   "73": 1094808,
+   "74": 2237598,
+   "75": 1094810,
+   "76": 1094811,
+   "77": 1094812,
+   "78": 2237599,
+   "79": 1094814,
+   "80": 2156637,
+   "81": 1094816,
+   "82": 1094817,
+   "83": 1094818,
+   "84": 1094819,
+   "85": 1094820,
+   "86": 1094821,
+   "87": 1094822,
+   "88": 1094823,
+   "89": 1094824,
+   "90": 1094825
+  }
+ }
+}

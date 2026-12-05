@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#f3f4f6" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0f1318" media="(prefers-color-scheme: dark)">
   <title>Neo Book · Bibliotheca · VM</title>
-  <meta name="description" content="Public-domain classics read on screen: every term the Master Index knows is highlighted, and AR Mode opens a pane beside the text with the terms on screen, a term's Master Index entry and the other screens of Vitruvian Manager for that era. Reader reads the book aloud with the text alone; AR Reader reads it aloud with the pane following the nearest term beside it.">
+  <meta name="description" content="Classics whose original texts are public domain, read on screen: every term the Master Index knows is highlighted, and AR Mode opens a pane beside the text with the terms on screen, a term's Master Index entry and the other screens of Vitruvian Manager for that era. Reader reads the book aloud with the text alone; AR Reader reads it aloud with the pane following the nearest term beside it.">
   <link rel="icon" href="../../design/brand-vm-icon.svg" type="image/svg+xml">
   <script>try{var t=localStorage.getItem('prp.theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
   <link rel="stylesheet" href="../../design/prp.css">
@@ -23,7 +23,7 @@
     <header class="nc-front">
       <p class="prp-eyebrow" data-jdpi-standalone><span>Bibliotheca <span class="sep">·</span> Neo Book</span></p>
       <h1 class="prp-title">Neo Book</h1>
-      <p class="prp-dek">Public-domain classics read on screen. Every name the Master Index knows is highlighted: use one to read its entry beside the text, or to open the other screens of Vitruvian Manager for its era.</p>
+      <p class="prp-dek">Classics whose original texts are public domain, read on screen. Every name the Master Index knows is highlighted: use one to read its entry beside the text, or to open the other screens of Vitruvian Manager for its era.</p>
       <p class="prp-meta" id="meta"><span>Loading the shelf…</span></p>
     </header>
 
@@ -42,6 +42,15 @@
               <h2 class="nc-book-title" id="book-title">…</h2>
               <p class="nc-byline" id="byline"></p>
               <p class="prp-meta" id="book-meta"></p>
+              <!-- A book Claude translated (order step 4, the marks design (b)): its label before any of its text, the
+                   rest of it with its key in a fold, and its introduction; every word filled by app.js from
+                   bibliotheca/lib/marks.js and the book's own fields. Hidden for every other book. -->
+              <aside class="prp-note bk-label" id="book-ai" role="note" data-authorship="ai" hidden>
+                <p class="bk-label-head"><b id="book-ai-head"></b></p>
+                <p id="book-ai-open"></p>
+                <details class="bk-label-more" id="book-ai-more"><summary id="book-ai-more-head"></summary><p id="book-ai-rest"></p></details>
+              </aside>
+              <details class="bk-intro" id="book-intro" hidden><summary id="book-intro-head"></summary><div id="book-intro-body"></div></details>
               <!-- Primary and secondary sources (MI-14): what this book is judged a source on, filled by app.js from
                    bibliotheca/data/source-links.json, its words from bibliotheca/lib/sources.js. -->
               <details class="nc-srcs" id="book-srcs" hidden><summary id="book-srcs-head"></summary><div id="book-srcs-body"></div></details>
@@ -61,6 +70,9 @@
                 </div>
                 <div class="nc-progress-row">
                   <div class="nc-progress" id="progress" role="progressbar" aria-label="Position in the chapter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+                  <!-- The label's chip (a book Claude translated): in the sticky head, so it is in view wherever a link
+                       lands; a button, not a "#…" link, which the page would take for a book's address. -->
+                  <button type="button" class="bk-ai-chip" id="book-ai-chip" data-authorship="ai" hidden></button>
                   <span class="pos" id="pos"></span>
                 </div>
                 <!-- The Reader and the AR Reader: the narrator's row and its message line (one line, whether or not it has

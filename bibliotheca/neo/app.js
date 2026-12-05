@@ -65,6 +65,11 @@ import { picturesFor, turnOf } from './lib/pictures.js';
 import { flatScenes } from '../../kino/lib/format.js';
 import { Narrator, KEYS } from './lib/narrator.js';
 import { WORDING, isShown, plain, cite, nameMap, linksFrom, readOn } from '../lib/sources.js';
+// The books Claude translated (order step 4): their reader (lib/translated.js) and every word their marks show, from the
+// one table (../lib/marks.js).
+import { isTranslated, translatedChapterHtml, partFills, partPath, introHtml, originalHtml } from './lib/translated.js';
+import { TRANSLATED_BY_AI, SHELF_SUFFIX, SPOKEN_LABEL, META_AUTHORSHIP, ORIGINAL_BADGE, TRANSLATION_HEAD, PICTURES_HEAD, ORIGINAL_KEY_HEAD, AI_BYLINE_TAIL, SOURCE_TRANSLATION_TAIL, WORDS_PROSE, unitWord,
+  LABEL_MORE, INTRO_HEAD, UNTAGGED, META_RIGHTS_AI, aiLabel, textCcBySa, rightsOriginal, EU_ORIGINAL_SUBJECT, PICTURES_RIGHTS, listAnd } from '../lib/marks.js';
 
 const $ = s => document.querySelector(s);
 const $$ = (s, root = document) => [...root.querySelectorAll(s)];
@@ -109,6 +114,10 @@ const S = {
   // in the address), the selection (sel=), which term and paragraph the view was made for (mapKey), the paragraph a
   // click came from (mapPid), and the click's offers and related items for the card under the frame (mapRes).
   map: null, sel: null, mapKey: null, mapPid: null, mapRes: null, mapSeq: 0, mapOwn: false,
+  // A book Claude translated: the books whose spoken label has been read this visit (labelSaid, by slug: once a book a
+  // visit, in memory only); whether the narrator is reading it now (prelude); the chapter's part files, fetched once
+  // (parts, by "slug/n"); the observer that fetches a page's picture as the reader nears it (picObs).
+  labelSaid: new Set(), prelude: false, parts: new Map(), picObs: null,
 };
 const inSide = inSidePane();
 let narr = null; // the narrator, made when the mode is first turned on
@@ -171,6 +180,7 @@ async function loadBook(slug) {
   // The old chapter's paragraphs have just left the page: nothing may ask where they are while the next book loads (a
   // frame scheduled by the observer would look for them, and a big volume takes a moment).
   S.observer?.disconnect(); S.observer = null;
+  S.picObs?.disconnect(); S.picObs = null;
   S.ci = -1; S.visible = new Set(); S.current = null; S.pin = null; S.chipsKey = '';
   let book, links = null;
   // The source links are read with the book, so their line is in the front matter before a deep link scrolls (a line
@@ -184,21 +194,33 @@ async function loadBook(slug) {
   S.labels = new Map(book.author?.qid ? [[book.author.qid, book.author.name]] : []);
   for (const c of S.chapters) for (const p of c.paragraphs) for (const t of validTerms(p)) if (!S.labels.has(t.qid)) S.labels.set(t.qid, t.label);
   $('#shelf').value = slug;
+  authorshipMeta(isTranslated(book));
   renderBookFront(); renderToc(); renderSources(); renderBookSources(links);
   return true;
+}
+// <meta name="vm-authorship"> while a book Claude translated is open (the marks design, (b)): what a machine reading the
+// page is told; gone for any other book.
+function authorshipMeta(on) {
+  let m = document.head.querySelector('meta[name="vm-authorship"]');
+  if (!on) { m?.remove(); return; }
+  if (!m) { m = document.createElement('meta'); m.name = 'vm-authorship'; document.head.append(m); }
+  m.content = META_AUTHORSHIP;
 }
 
 /* ---------- the page and the book's front matter ---------- */
 function renderMeta() {
   const n = S.shelf.length, words = S.shelf.reduce((a, b) => a + (b.words || 0), 0);
   const day = S.generated ? new Date(S.generated).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : null;
+  // The books Claude translated have their rights on their own pages (an original's, a picture's), not the shelf's.
+  const k = S.shelf.filter(b => b.translatorKind === 'ai').length;
+  const rights = k > 0 ? `<span>Rights <b>public domain in the US and the UK</b> (${n - k} books; ${esc(META_RIGHTS_AI(k))})</span>` : '<span>Rights <b>public domain in the US and the UK</b></span>';
   $('#meta').innerHTML = [`<span><b>${n}</b> book${n === 1 ? '' : 's'} on the shelf</span>`, `<span><b>${fmt(words)}</b> words</span>`,
-    '<span>Rights <b>public domain in the US and the UK</b></span>', '<span>Terms <b>the Master Index</b></span>', day ? `<span>Built <b>${esc(day)}</b></span>` : ''].join('');
+    rights, '<span>Terms <b>the Master Index</b></span>', day ? `<span>Built <b>${esc(day)}</b></span>` : ''].join('');
 }
 // Years as the companion pane gives them: 431 BC, not -431 (lib/era.js).
 const year = y => (Number.isFinite(y) ? fmtYear(y) : String(y ?? ''));
 function renderShelf() {
-  $('#shelf').innerHTML = S.shelf.map(b => `<option value="${esc(b.slug)}">${esc(b.title)} · ${esc(b.author || '')}${b.year != null ? ` (${esc(year(b.year))})` : ''}</option>`).join('');
+  $('#shelf').innerHTML = S.shelf.map(b => `<option value="${esc(b.slug)}">${esc(b.title)} · ${esc(b.author || '')}${b.year != null ? ` (${esc(year(b.year))})` : ''}${b.translatorKind === 'ai' ? esc(SHELF_SUFFIX) : ''}</option>`).join('');
 }
 const pd = v => /^(pd|public domain)$/i.test(String(v || ''));
 // The people whose death dates were not found after a reasonable search (shelf.mjs, rights.unknown: a translator of the
@@ -212,7 +234,8 @@ const euPd = r => r?.eu === 'pd';
 const euUnconfirmed = r => r?.eu === 'unconfirmed';
 // whose death year is missing: each line of euBasis.missing opens with the name, then the part in brackets
 const euMissing = r => (r?.euBasis?.missing || []).map(m => m.split(' (')[0]).filter(Boolean).join(' and ');
-function euSentence(r) {
+// subject: what the finding is about (an AI translation's record is about its original only: marks.js, EU_ORIGINAL_SUBJECT).
+function euSentence(r, subject = 'the text') {
   if (!euPd(r) && !euUnconfirmed(r)) return '';
   const b = r.euBasis || {};
   const day = s => (s ? new Date(s).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : '');
@@ -223,7 +246,7 @@ function euSentence(r) {
   };
   const deaths = (b.deaths || []).map(d => `${esc(d.name)}, ${esc(year(d.died))} (${source(d.source)})`).join('; ');
   const read = b.checked ? ` Death years as read on ${esc(day(b.checked))}: ${deaths}.` : '';
-  if (euPd(r)) return ` In the European Union (Ireland among its members) the text is in the public domain: everyone whose words it carries died more than 70 years ago. The EU term: ${esc(b.rule || 'life plus 70 years')}.${read}`;
+  if (euPd(r)) return ` In the European Union (Ireland among its members) ${esc(subject)} is in the public domain: everyone whose words it carries died more than 70 years ago. The EU term: ${esc(b.rule || 'life plus 70 years')}.${read}`;
   const decided = (r.unknown || [])[0]?.checked;
   return ` EU rights unconfirmed: the death year of ${esc(euMissing(r))} was not found, so the EU term (life plus 70 years) cannot be confirmed, and ${PRODUCT} quotes nothing from this book.${read}`
     + (decided ? ` On a reasonable search ${PRODUCT}’s editor decided on ${esc(day(decided))} to treat the translation as free in Ireland and the United Kingdom; that is a judgement of risk, not a finding.` : '');
@@ -256,16 +279,47 @@ function renderBookFront() {
   });
   const life = Number.isFinite(a.born) && Number.isFinite(a.died) ? ` (${esc(fmtEra([a.born, a.died]))})` : '';
   const co = coauthors(b).map(n => ` and ${esc(n)}`).join('');
-  // The year after the translator is the edition's (Graham's On War of 1873 is read in Maude's revision of 1908).
-  $('#byline').innerHTML = `${who}${life}${co}${t ? `, translated by ${esc(t.name)}${b.edition?.published ? ` (edition of ${esc(year(b.edition.published))})` : ''}` : ''}`;
+  const ai = isTranslated(b);
+  // The year after the translator is the edition's (Graham's On War of 1873 is read in Maude's revision of 1908). A
+  // book Claude translated says so in the byline's own words (marks.js), with the day it was made and no edition year.
+  $('#byline').innerHTML = ai ? `${who}${life}${co}${esc(SOURCE_TRANSLATION_TAIL(b.sourceTranslator))}${esc(AI_BYLINE_TAIL(t.made))}`
+    : `${who}${life}${co}${t ? `, translated by ${esc(t.name)}${b.edition?.published ? ` (edition of ${esc(year(b.edition.published))})` : ''}` : ''}`;
   const all = S.chapters.flatMap(c => c.paragraphs), terms = termCount(all);
   const words = S.chapters.reduce((x, c) => x + (c.words || 0), 0);
-  $('#book-meta').innerHTML = [`<span>${contentsLine(S.chapters)}</span>`,
-    `<span><b>${fmt(words)}</b> words</span>`, `<span><b>${fmt(terms.n)}</b> terms · <b>${terms.distinct}</b> entries</span>`,
+  const nc = S.chapters.length;
+  $('#book-meta').innerHTML = [ai ? `<span><b>${nc}</b> ${unitWord(b, nc)}</span>` : `<span>${contentsLine(S.chapters)}</span>`,
+    `<span><b>${fmt(words)}</b> ${ai && b.manuscript ? esc(WORDS_PROSE) : 'words'}</span>`, ai && !terms.n ? '' : `<span><b>${fmt(terms.n)}</b> terms · <b>${terms.distinct}</b> entries</span>`,
     b.work?.written != null ? `<span>Written <b>${esc(year(b.work.written))}</b>${b.work.published != null ? `, published <b>${esc(year(b.work.published))}</b>` : ''}</span>` : '',
-    pd(b.rights?.us) && pd(b.rights?.uk) ? (unknownDeaths(b.rights)
+    ai ? (pd(b.rights?.us) && pd(b.rights?.uk) ? `<span>${esc(ORIGINAL_BADGE)} <b>US · UK${euPd(b.rights) ? ' · EU' : ''}</b></span>` : '')
+    : pd(b.rights?.us) && pd(b.rights?.uk) ? (unknownDeaths(b.rights)
       ? `<span>Public domain <b>US</b> · <b>UK</b> on a reasonable search${euPd(b.rights) ? ' · <b>EU</b>' : euUnconfirmed(b.rights) ? ' · <b>EU rights unconfirmed</b>' : ''}</span>`
       : `<span>Public domain <b>US · UK${euPd(b.rights) ? ' · EU' : ''}</b>${euUnconfirmed(b.rights) ? ' · <b>EU rights unconfirmed</b>' : ''}</span>`) : ''].join('');
+  renderLabel(ai ? b : null);
+}
+/* The label of a book Claude translated (the marks design, (b)): at the top of the book, before any of its text, in its
+   own words (marks.js, aiLabel, from the book's fields): what shows at first, and the rest with the key in a fold, open
+   from 640 px; the chip in the sticky head, which stays in view when a link lands deep in the book; the introduction.
+   Any other book hides all three. */
+function renderLabel(b) {
+  const box = $('#book-ai'), chip = $('#book-ai-chip'), intro = $('#book-intro');
+  box.hidden = chip.hidden = intro.hidden = true;
+  if (!b) return;
+  const L = aiLabel(b);
+  $('#book-ai-head').textContent = TRANSLATED_BY_AI;
+  $('#book-ai-open').textContent = L.open.join(' ');
+  $('#book-ai-more-head').textContent = LABEL_MORE;
+  $('#book-ai-rest').textContent = L.rest.join(' ');
+  $('#book-ai-more').open = matchMedia('(min-width: 640px)').matches;
+  box.hidden = false;
+  chip.textContent = TRANSLATED_BY_AI;
+  chip.title = `${L.first} ${L.notChecked}`;
+  chip.hidden = false;
+  if (b.intro?.length) {
+    $('#book-intro-head').textContent = INTRO_HEAD;
+    $('#book-intro-body').innerHTML = introHtml(b);
+    intro.open = false;
+    intro.hidden = false;
+  }
 }
 /* Primary and secondary sources (MI-14): the subjects this book is judged a primary or a secondary source on, from the
    one file of judgements (bibliotheca/data/source-links.json), in the one table's words (../lib/sources.js): the main
@@ -336,15 +390,42 @@ function renderSources() {
   const b = S.book, e = b.edition || {}, r = b.rights || {}, a = b.author || {}, t = b.translator;
   const checked = r.checked ? new Date(r.checked).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : null;
   const terms = termCount(S.chapters.flatMap(c => c.paragraphs));
+  const ai = isTranslated(b);
+  const head = ai ? translatedSources(b, checked)
+    : `<p><b>Text.</b> ${esc(b.title)} by ${esc(a.name || '')}${coauthors(b).map(n => ` and ${esc(n)}`).join('')}${t ? `, translated by ${esc(t.name)}` : ''}${e.published ? ` (${esc(e.published)})` : ''}: ${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noreferrer">${esc(e.source || 'source')}${e.id ? ` ${esc(e.id)}` : ''}</a>` : esc(e.source || '')}. ${esc(e.licence || '')}</p>
+    <p><b>Rights.</b> ${pd(r.us) ? 'Public domain in the United States' : `United States: ${esc(r.us)}`}; ${pd(r.uk) ? (unknownDeaths(r) ? `treated as public domain in Ireland and the United Kingdom, the death date of ${esc(unknownDeaths(r))} not having been found after a reasonable search` : 'public domain in the United Kingdom') : `United Kingdom: ${esc(r.uk)}`}. ${esc(r.basis || '')}${checked ? ` Checked ${esc(checked)}.` : ''}${euSentence(r)}</p>`;
   $('#sources').innerHTML = `
-    <p><b>Text.</b> ${esc(b.title)} by ${esc(a.name || '')}${coauthors(b).map(n => ` and ${esc(n)}`).join('')}${t ? `, translated by ${esc(t.name)}` : ''}${e.published ? ` (${esc(e.published)})` : ''}: ${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noreferrer">${esc(e.source || 'source')}${e.id ? ` ${esc(e.id)}` : ''}</a>` : esc(e.source || '')}. ${esc(e.licence || '')}</p>
-    <p><b>Rights.</b> ${pd(r.us) ? 'Public domain in the United States' : `United States: ${esc(r.us)}`}; ${pd(r.uk) ? (unknownDeaths(r) ? `treated as public domain in Ireland and the United Kingdom, the death date of ${esc(unknownDeaths(r))} not having been found after a reasonable search` : 'public domain in the United Kingdom') : `United Kingdom: ${esc(r.uk)}`}. ${esc(r.basis || '')}${checked ? ` Checked ${esc(checked)}.` : ''}${euSentence(r)}</p>
-    <p><b>Terms.</b> Every highlighted term is an entry of the Master Index, matched at build time to its Wikidata labels and aliases (bibliotheca/scripts/tag-terms.mjs, with this book's own decisions): ${fmt(terms.n)} in this book, ${terms.distinct} entries. AR Mode's "On screen" tab lists those in the text on screen.</p>
+    ${head}
+    <p><b>Terms.</b> ${ai && !terms.n ? esc(UNTAGGED) : `Every highlighted term is an entry of the Master Index, matched at build time to its Wikidata labels and aliases (bibliotheca/scripts/tag-terms.mjs, with this book's own decisions): ${fmt(terms.n)} in this book, ${terms.distinct} entries. AR Mode's "On screen" tab lists those in the text on screen.`}</p>
     <p><b>In ${PRODUCT}.</b> AR Mode (the pane beside the text) offers the screens that take a year or a period in their address: the Invention Timeline a period from 3000 BC, the Kardashev Tracker its century steps, the Political Retrospective, Retrospective Battlefield and War Focus from 1926, the Historical Calendar from 1980. National Analysis has no year in its address, so it shows a country as it is today: the term’s, when the term is one of today’s countries or a place in one, or else those the book names most; with none, it is not offered.</p>
     <p><b>AR Reader.</b> The book read aloud, the sentence being read marked and kept in view, with the Master Index entry of the nearest term beside it; Hold keeps the pane still, and Screens only lets the pane fill the page with the words under it as subtitles, the screens for the book's era (the Invention Timeline, the Kardashev Tracker and, from 1926, the screens of those years) taking their turn with the entries.</p>
     <p><b>Reader.</b> The book read aloud, the sentence being read marked and kept in view, with no pane: the text alone. AR Mode’s pane, if it is open, stays as it is.</p>
     <p><b>Voice.</b> This device's own voice reads the book, and nothing leaves the browser. An online voice (Microsoft Azure, through ${PRODUCT}'s own proxy) reads only when you choose it, after it says what it will cost: each sentence it reads is then sent to Microsoft Azure to be spoken, and counts against the site's allowance of characters. It is never remembered from one visit to the next.</p>
     <p><b>Keys.</b> ← → chapters · J K paragraphs · P AR Mode · T its terms on screen · N Reader · A AR Reader · R read or pause · &lt; &gt; slower, faster · H hold the pane · D Screens only · S subtitles · F full screen · Esc closes.</p>`;
+}
+/* The sources of a book Claude translated (the marks design, (b); order step 4): where its original comes from (the
+   edition's own credit; a Chinese text's CC BY-SA credit, with its revisions and changes; the manuscript's pictures,
+   credited as given and with nothing beside the credit, as its creditNote asks), the translation's label in full, and
+   the rights of the original or of the pictures only. The English's own licence, where the owner decided one
+   (rights.english: the Xunzi's and the Salt and Iron's CC BY-SA 4.0, 5 December 2026), is the label's sentence
+   (marks.js ENGLISH_CC_BY_SA); the Edict's and the Fixed Stars' English have none (rights.english is null). */
+function translatedSources(b, checked) {
+  const e = b.edition || {}, r = b.rights || {};
+  const names = listAnd((b.language?.original || []).map(o => o.name));
+  const link = (href, text) => `<a href="${esc(href)}" target="_blank" rel="noreferrer">${esc(text)}</a>`;
+  const text = [];
+  if (b.pictures) text.push(`<p><b>${esc(PICTURES_HEAD)}</b> ${esc(b.pictures.credit)}</p>`);
+  else if (e.textLicence) {
+    const pages = e.pages?.length ? e.pages.map(p => ({ label: p.juan ?? p.label, url: p.url, revision: p.revision })) : [{ url: e.url, revision: e.revision }];
+    const segs = textCcBySa({ indexUrl: e.pages?.length ? e.url : null, indexRevision: e.pages?.length ? e.revision : null, contentsUrl: e.contents?.url ?? null, contentsRevision: e.contents?.revision ?? null, pages, licenceUrl: e.textLicence.url, changes: e.changes || [] });
+    text.push(`<p><b>Text.</b> ${segs.map(s => (s.href ? link(s.href, s.text) : esc(s.text))).join('')}</p>`);
+  } else if (e.credit) text.push(`<p><b>Text.</b> ${e.url ? link(e.url, e.credit) : esc(e.credit)}</p>`);
+  if (b.originalKey?.text) text.push(`<p><b>${esc(ORIGINAL_KEY_HEAD(b.originalKey.editor))}</b> ${originalHtml(b.originalKey.text)}</p>`); // Mommsen's italic shown as italic, as in the originals
+  const rights = r.images != null ? esc(PICTURES_RIGHTS(r))
+    : `${esc(rightsOriginal(names, r))}${r.basis ? ` ${esc(r.basis)}` : ''}${checked ? ` Checked ${esc(checked)}.` : ''}${euSentence(r, EU_ORIGINAL_SUBJECT(names))}`;
+  return `${text.join('\n')}
+    <p id="src-translation"><b>${esc(TRANSLATION_HEAD)}</b> <span>${esc(aiLabel(b).text)}</span></p>
+    <p id="src-rights"><b>Rights.</b> ${rights}</p>`;
 }
 
 /* ---------- the chapter ---------- */
@@ -358,11 +439,17 @@ function renderChapter(ci) {
   unmark(); // the marks are on ranges of the old text, which is about to go
   S.say = null;
   drawSubs(); // nothing of the new chapter is said yet
-  $('#text').innerHTML = c.paragraphs.map(p => paragraphHtml(p, { href: termHref })).join('') || '<p class="prp-empty">This chapter has no text.</p>';
+  // A book Claude translated draws its English at once, every paragraph in place for a deep link (lib/translated.js);
+  // its originals, notes and page columns are filled in when the chapter's part file comes (fillChapter).
+  const ai = isTranslated(S.book);
+  S.picObs?.disconnect(); S.picObs = null;
+  $('#text').innerHTML = (ai ? translatedChapterHtml(c, S.parts.get(partKey(c))?.data || null, S.book, { href: termHref })
+    : c.paragraphs.map(p => paragraphHtml(p, { href: termHref })).join('')) || '<p class="prp-empty">This chapter has no text.</p>';
+  if (ai) { fillChapter(c); watchPictures(); }
   S.terms = chapterTerms(c);
   if (S.tour) endTour(); // a screen of the last chapter's era
   S.turn = 0; S.since = TOUR_EVERY; // each chapter's turns begin with its picture, early
-  if (narrating()) { narr?.load(c, chapterKey(), 0); S.look = true; if (S.ar) nearHere(c.paragraphs[0]?.id); }
+  if (narrating()) { if (narr) loadNarrator(c, 0); S.look = true; if (S.ar) nearHere(c.paragraphs[0]?.id); }
   for (const [a, b, d] of [['#prev', '#prev2', -1], ['#next', '#next2', 1]]) {
     const to = S.chapters[ci + d];
     for (const el of [$(a), $(b)]) {
@@ -377,6 +464,72 @@ function renderChapter(ci) {
   highlight();
   observe();
   if (S.pane === 'vm') renderVm(); // a chapter may carry its own period
+}
+
+/* ---------- a book Claude translated: its part files and its pictures ---------- */
+// A chapter's part file (its originals, notes and pages), fetched once a visit: { promise, data }.
+const partKey = c => `${S.book?.slug}/${c.n}`;
+function partFor(c) {
+  const key = partKey(c);
+  if (!S.parts.has(key)) {
+    const rec = { data: null, promise: null };
+    rec.promise = getJson(`${DATA}${partPath(S.book.slug, c.n)}`).then(d => { rec.data = d; return d; }, e => { S.parts.delete(key); throw e; });
+    S.parts.set(key, rec);
+  }
+  return S.parts.get(key).promise;
+}
+// The part fills the chapter drawn without it, if the reader is still there (a failure leaves the originals empty).
+function fillChapter(c) {
+  if (S.parts.get(partKey(c))?.data) return; // drawn with it
+  const seq = S.bookSeq, ci = S.ci;
+  partFor(c).then(part => {
+    if (seq !== S.bookSeq || ci !== S.ci) return;
+    const text = $('#text');
+    for (const f of partFills(c, part)) {
+      const el = text.querySelector(f.sel);
+      if (!el) continue;
+      el.innerHTML = f.html;
+      if (f.show === true) el.hidden = !f.html;
+      else if (f.show === 'parent') el.parentElement.hidden = !f.html;
+    }
+  }, () => {});
+}
+// A page's picture is fetched only when the reader is near it (800 px above or below the screen), or asks for it; the
+// full picture is a plain link. One observer for the chapter, gone when the chapter or the book changes.
+function watchPictures() {
+  const imgs = $$('#text .bk-pic img[data-src]');
+  if (!imgs.length) return;
+  S.picObs = new IntersectionObserver(entries => { for (const e of entries) if (e.isIntersecting) showPicture(e.target); }, { root: document, rootMargin: '800px 0px' });
+  imgs.forEach(i => S.picObs.observe(i));
+}
+function showPicture(img) {
+  if (!img) return;
+  S.picObs?.unobserve(img);
+  if (!img.getAttribute('src')) img.src = img.dataset.src;
+  const b = img.closest('.bk-pic')?.querySelector('[data-show]');
+  if (b) b.hidden = true;
+}
+// A doubt sign (⟨?…⟩, ⟨gap⟩) opens its passage's notes, once they are there.
+async function openNotes(sign) {
+  const c = chapter();
+  if (c && isTranslated(S.book)) await partFor(c).catch(() => null);
+  const d = document.getElementById(sign.dataset.notes);
+  if (!d || d.hidden) return;
+  d.open = true;
+  S.notesFrom = { sign, notes: d };
+  d.querySelector('summary')?.focus();
+}
+// Escape over a passage's open notes (the focus in them, or on the sign that opened them) closes them and gives the
+// focus back to that sign (second readers, step 4: the page, fault 1). Whether it did.
+function closeNotes() {
+  const at = document.activeElement;
+  const fromSign = at?.closest?.('.bk-doubt[data-notes]');
+  const d = at?.closest?.('#text details.bk-notes[open]') || (fromSign && document.getElementById(fromSign.dataset.notes));
+  if (!d || !d.open) return false;
+  d.open = false;
+  const sign = fromSign || (S.notesFrom?.notes === d && S.notesFrom.sign.isConnected ? S.notesFrom.sign : null);
+  (sign || d.querySelector('summary'))?.focus({ preventScroll: true });
+  return true;
 }
 
 // The reading region in viewport coordinates: under the sticky head and the terms strip, above the pane's sheet
@@ -975,13 +1128,13 @@ function setNarrator(want, { byHand = false } = {}) {
   });
   if (want && !was) {
     makeNarrator();
-    narr.load(chapter(), chapterKey(), Math.max(0, chapter().paragraphs.findIndex(p => p.id === S.current)));
+    loadNarrator(chapter(), Math.max(0, chapter().paragraphs.findIndex(p => p.id === S.current)));
     // The proxy is asked whether it is set up (and which voices it has) when the mode is first turned on.
     if (!narr.online) narr.refresh().then(drawNar);
     deviceCheck();
   } else if (!want) {
     narr?.pause();
-    unmark(); S.say = null; S.msg = null; closeOffer();
+    unmark(); S.say = null; S.msg = null; S.prelude = false; closeOffer();
   }
   if (S.ar) {
     // The nearest term: to the unit being read, when the Reader was reading, else to the reader's paragraph.
@@ -1051,12 +1204,21 @@ function setHold(on) {
 }
 
 /* ---------- the narrator ---------- */
+// A chapter for the narrator, from a paragraph (its index): a book Claude translated is spoken by the marks' rule, and
+// its spoken label is read first until it has been read once this visit.
+function loadNarrator(c, where) {
+  const b = S.book;
+  narr.load(c, chapterKey(), where, isTranslated(b) ? { ai: true, prelude: !S.labelSaid.has(b.slug) } : {});
+  S.prelude = false;
+}
 function makeNarrator() {
   if (narr) return;
   narr = new Narrator({
     store,
     onUnit: onUnit,
-    onWord: i => subsWord(i),
+    onWord: i => { if (!S.prelude) subsWord(i); },
+    // The label has been read: not again for this book this visit.
+    onPreludeEnd: () => { if (S.book) S.labelSaid.add(S.book.slug); S.prelude = false; drawNar(); },
     onState: () => { drawNar(); keepAwake(narr.playing); },
     onMessage: m => { S.msg = m; if (m && /^(used|daily|monthly|unavailable|error)$/.test(m.why)) narr.refresh().then(drawNar); drawNar(); },
     onChapterEnd: () => chapterEnd(),
@@ -1085,6 +1247,10 @@ function toggleRead() { if (!narr) return; if (narr.playing) narr.pause(); else 
 // Each unit as it starts: marked, kept in view, the pane's rule asked (the AR Reader's), the subtitles drawn.
 function onUnit({ pid, unit }) {
   if (!narrating()) return;
+  // The spoken label of a book Claude translated: said in the message line while it is read, and nothing else moves
+  // (no mark, no scroll, no pin, no pane).
+  if (pid === '@label') { S.prelude = true; drawNar(); return; }
+  S.prelude = false;
   const prev = S.say, followed = S.look || (prev && inRegion(rangeRect(prev)));
   S.say = { pid, unit };
   S.look = false;
@@ -1363,7 +1529,8 @@ function drawNar() {
     }[m.why] || '';
   } else if (S.noDevice && !narr.permit) {
     text = narr.online?.available ? 'This browser has no voice of its own. Choose an online voice to hear the book.' : 'This browser has no voice of its own, so it cannot read the book aloud.';
-  } else if (narr.count) text = `Online voice: ${fmt(narr.count.used)} of ${fmtc(narr.count.chars)}`;
+  } else if (S.prelude) text = SPOKEN_LABEL;
+  else if (narr.count) text = `Online voice: ${fmt(narr.count.used)} of ${fmtc(narr.count.chars)}`;
   $('#nar-msg-text').textContent = text;
   const again = $('#nar-again');
   // (At a new chapter the narrator asks the proxy afresh what is left; the offer waits for that answer.)
@@ -1527,6 +1694,33 @@ function wire() {
     e.preventDefault();
     useTerm(a.dataset.qid, a);
   });
+  // A book Claude translated: a doubt sign opens its notes (a click, Enter or Space; the page's own keys then stand
+  // aside), "Show the picture" fetches a page's picture now.
+  $('#text').addEventListener('click', e => {
+    const sign = e.target.closest('.bk-doubt[data-notes]');
+    if (sign) { openNotes(sign); return; }
+    const show = e.target.closest('.bk-pic [data-show]');
+    if (show) showPicture(show.closest('.bk-pic').querySelector('img'));
+  });
+  $('#text').addEventListener('keydown', e => {
+    if (e.key !== 'Enter' && e.key !== ' ') return;
+    const sign = e.target.closest?.('.bk-doubt[data-notes]');
+    if (!sign) return;
+    e.preventDefault(); openNotes(sign);
+  });
+  // The chip in the head: the label, with its key, opened and brought into view.
+  $('#book-ai-chip').addEventListener('click', () => {
+    $('#book-ai-more').open = true;
+    S.pin = null;
+    $('#book-ai').scrollIntoView({ block: 'start', behavior: reduced() ? 'auto' : 'smooth' });
+  });
+  // Print: every fold of the text, the label and the introduction printed open, and as they were after.
+  let folds = null;
+  window.addEventListener('beforeprint', () => {
+    folds = [...$$('#text details'), $('#book-ai-more'), $('#book-intro')].filter(Boolean).map(d => [d, d.open]);
+    for (const [d] of folds) d.open = true;
+  });
+  window.addEventListener('afterprint', () => { for (const [d, open] of folds || []) d.open = open; folds = null; });
   $('#chips').addEventListener('click', e => {
     const b = e.target.closest('.nc-chip');
     if (!b) return;
@@ -1672,6 +1866,7 @@ function wire() {
     if (e.ctrlKey || e.metaKey || e.altKey || e.defaultPrevented) return;
     const typing = /^(input|select|textarea)$/i.test(e.target.tagName) || e.target.isContentEditable;
     if (e.key === 'Escape') {
+      if (closeNotes()) return;
       if (!$('#toc').hidden) { toc(false); $('#toc-toggle').focus({ preventScroll: true }); }
       else if (S.offer) { closeOffer(); $('#nar-voice').focus({ preventScroll: true }); }
       else if (!$('#notice').hidden) notice('');

@@ -1,0 +1,517 @@
+{
+ "slug": "salt-and-iron-1",
+ "chapter": 5,
+ "lang": "lzh-Hant",
+ "dir": "ltr",
+ "marks": "none",
+ "originals": {
+  "c05-p01": "大夫曰家人有寶器尚凾匣而藏之况人主之山海乎",
+  "c05-p02": "夫權利之處必在深山窮澤之中非豪民不能通其利",
+  "c05-p03": "異時鹽鐡未籠布衣有朐邴朐邴人吳王皆鹽鐡初議也君有吳王專山澤之饒薄賦其民賑贍窮小以成私威",
+  "c05-p04": "私威積而逆節之心作",
+  "c05-p05": "夫不蚤絶其源而憂其末⿱艹石決吕梁沛然其所傷必多矣",
+  "c05-p06": "太公曰一家害百家百家害諸侯諸侯害天下王法禁之",
+  "c05-p07": "今放民於權利罷鹽鐡以資𭧂彊遂其貪心",
+  "c05-p08": "衆邪羣聚私門成黨則强禦日以不制而并兼之徒姦形成也",
+  "c05-p09": "文學曰民人藏於家諸侯藏於國天子藏於海内",
+  "c05-p10": "故民人以垣墻爲藏閉天子以四海爲匣匱",
+  "c05-p11": "天子適諸侯升自阼階諸侯納管鍵執䇿而聽命示莫爲主也",
+  "c05-p12": "是以王者不畜聚下藏於民遠浮利務民之義",
+  "c05-p13": "義禮立則民化上",
+  "c05-p14": "若是雖湯武生存於世無所容其慮",
+  "c05-p15": "工商之事歐冶之任何姦之能成",
+  "c05-p16": "三栢專魯六卿分晉不以鹽鐡",
+  "c05-p17": "故權利深者不在山海在朝廷一家害百家在蕭墻而不在朐邴也",
+  "c05-p18": "大夫曰山海有禁而民不傾貴賤有平而民不疑",
+  "c05-p19": "縣官設衡立凖人從所欲雖使五尺童子適市莫之能欺",
+  "c05-p20": "今罷去之則豪民擅其用而專其利",
+  "c05-p21": "決市閭巷高下在口吻貴賤無常端坐而民豪",
+  "c05-p22": "是以養强抑弱而藏於跖也",
+  "c05-p23": "疆養弱抑則齊民消若衆穢之盛而害五榖",
+  "c05-p24": "一家害百家不在朐邴如何也",
+  "c05-p25": "文學曰山海者財用之寳也鐡器者農夫之死生也",
+  "c05-p26": "死生用則仇讐滅仇讐滅則田野闢田野闢而五榖熟",
+  "c05-p27": "寳路開則百姓贍而民用給民用給則國富",
+  "c05-p28": "國富而敎之以禮則行道有讓而工商不相豫人懷敦樸以自相接而莫相利",
+  "c05-p29": "夫秦楚燕齊士力不同剛柔異𫝑巨小之用居局之宜黨殊俗易各有所便",
+  "c05-p30": "縣官籠而一之則鐡器失其宜而農民失其便",
+  "c05-p31": "器用不便則農夫罷於壄而草萊不辟草萊不辟則民困乏",
+  "c05-p32": "故鹽冶之處大傲皆依山川近鐡炭其𫝑咸遠而作劇",
+  "c05-p33": "郡中卒踐更者多不勘責取庸代",
+  "c05-p34": "縣邑或以戸口賦鐡而賤平其凖",
+  "c05-p35": "良家以道次發僦運鹽鐡煩費邑或以戸百姓病苦之",
+  "c05-p36": "愚竊見一官之傷千里未覩其在朐邴也"
+ },
+ "notes": {
+  "c05-p01": [
+   "大夫 dafu: the Lord Grand Secretary, the government's spokesman in the debate. The brief for this translation names him as Sang Hongyang; this chapter does not name him.",
+   "家人: a commoner's household, as against the ruler (人主)."
+  ],
+  "c05-p02": [
+   "權利 quanli: here not 'rights' in the modern sense but resources whose profit gives power over others. The word comes back in passages 7 and 17."
+  ],
+  "c05-p03": [
+   "The printed words are disordered here. As they stand they read 布衣有朐邴朐邴人吳王皆鹽鐡初議也君有吳王, with 朐邴 written twice and 君有吳王 standing after 初議也. I read them as 'among commoners there was Qu Bing, among rulers (人君) there was the King of Wu', taking 人 … 君有吳王 as a displaced 人君有吳王 to match 布衣有朐邴. This is my conjecture from the shape of the sentence; Vitruvian Manager's note on the source says the print itself has these characters, and no other edition was read today.",
+   "朐邴 Qu Bing: a commoner who grew rich from salt or iron; 朐 may be his home district and 邴 his surname. He is not identified with certainty. Shiji 129 (https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷129, read today) names a family of Lu, the 曹邴氏, who 'rose by iron smelting' (以鐵冶起) and grew rich to 巨萬, and it uses 朐 as a place name ('朐、繒以北'). Whether Qu Bing is one of that family is not certain.",
+   "吳王 the King of Wu: Liu Pi (濞 in the Shiji), the Han king of Wu. Shiji 106 (https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷106, read today) says that Wu had the copper hills of Yuzhang commandery, that he drew in fugitives to cast coin and boiled sea water for salt, and 'so there was no tax' (以故無賦). Wikipedia's 'Rebellion of the Seven States' (https://en.wikipedia.org/wiki/Rebellion_of_the_Seven_States, read today) dates the revolt he led to 154 BC.",
+   "籠 long: literally to put in a cage or basket; the debate's word for the state's taking a trade into its own hands. It returns in passage 30."
+  ],
+  "c05-p04": [
+   "The subject is supplied from passage 3: the King of Wu. The Chinese states it as a general rule ('when private power accumulates, the will to rebel arises'), and it can be read that way too."
+  ],
+  "c05-p05": [
+   "⟨?like⟩: the page shows this character as an image described as ⿱艹石 (艹 over 石), which names no standard character. I take it as a written form of 若, 'like', which the sentence needs; this is my reading of the shape, not a reading from another edition.",
+   "吕梁 (呂梁) Lüliang: a place of rapids or a great weir named in old texts. Which Lüliang is meant here is not identified."
+  ],
+  "c05-p06": [
+   "太公 Taigong, the Grand Duke: Lü Shang (Jiang Ziya), who helped Kings Wen and Wu of Zhou overthrow the Shang (Wikipedia, 'Jiang Ziya', https://en.wikipedia.org/wiki/Jiang_Ziya, read today). Where this saying comes from is not identified.",
+   "Whether 'The king's law forbids it' (王法禁之) is part of the saying or the Lord Grand Secretary's own comment on it cannot be told from the unpunctuated text; I keep it inside the quotation."
+  ],
+  "c05-p07": [
+   "罷鹽鐡: literally 'to end salt and iron', that is, to abolish the monopolies; 'offices' is supplied."
+  ],
+  "c05-p08": [
+   "并兼 bingjian: to annex, to join others' land and wealth to one's own; the stock word in Han writing for the engrossing of land by the rich."
+  ],
+  "c05-p09": [
+   "文學 wenxue, the Literati: the scholars of the classical learning summoned to the debate. The Worthies (賢良) do not speak in this chapter.",
+   "海内 'within the seas': the whole realm."
+  ],
+  "c05-p10": [],
+  "c05-p11": [
+   "阼階 zuojie: the eastern steps of a hall, used by the host. By going up them the Son of Heaven acts as master of the lord's house.",
+   "執䇿 ⟨?tablets⟩: 䇿 (策) can be the bamboo tablets of records or a riding whip. I take it as the tablets, the lord presenting himself as a clerk awaiting instructions; the whip, as a groom attending the carriage, is also possible.",
+   "The passage reads like a rule of ritual and is not introduced as a quotation. It is close to the Liji, chapter Jiao te sheng (https://zh.wikisource.org/wiki/禮記/郊特牲, read today): 天子無客禮，莫敢爲主焉 (the Son of Heaven is never a guest; no one ventures to act as host) and 君適其臣，升自阼階，不敢有其室也 (when a lord visits his minister he goes up by the host's steps, for the minister does not venture to treat the house as his own). The words about keys (管鍵) and tablets (䇿) are not in that chapter, so this is an echo, not a quotation."
+  ],
+  "c05-p12": [
+   "務民之義 'what is right for the people': these four characters are word for word the reply of Confucius to Fan Chi in the Analects, chapter Yong ye (https://zh.wikisource.org/wiki/論語/雍也第六, read today: 務民之義，敬鬼神而遠之，可謂知矣). The original does not mark them as a quotation; VM puts them in quotation marks because they match the Analects exactly. The Analects is not named in the text."
+  ],
+  "c05-p13": [],
+  "c05-p14": [
+   "湯武 Tang and Wu: Tang, founder of the Shang, and King Wu of Zhou, who each overthrew the last king of the dynasty before.",
+   "無所容其慮: I take it that even founders such as these could not raise a revolt where the people were content, answering the Lord Grand Secretary's fear of the King of Wu. It could also mean that even sage kings would have nothing left to plan for."
+  ],
+  "c05-p15": [
+   "歐冶 Ou Ye: Ou Yezi, the legendary swordsmith of the Spring and Autumn period (Wikipedia, 'Ou Yezi', https://en.wikipedia.org/wiki/Ou_Yezi, read today); here he stands for the smiths and ironworkers."
+  ],
+  "c05-p16": [
+   "⟨?The Three Huan⟩: the typed text on Wikisource has 三栢 ('three cypresses'), and the print has the same: I compared scan page 40 with its image today and the character is 木 beside 百, not 桓. It makes no sense here. I read it as 三桓, the Three Huan, the three clans of Lu (Jisun, Mengsun and Shusun) who displaced the power of its dukes (Wikipedia, 'Three Huan', https://en.wikipedia.org/wiki/Three_Huan, read today). The correction is mine; no other edition was read.",
+   "六卿 the Six Ministers: the six great houses of the state of Jin (Zhao, Wei, Han, Fan, Zhi and Zhonghang), whose struggles ended in its division into Han, Zhao and Wei (Wikipedia, 'Partition of Jin', https://en.wikipedia.org/wiki/Partition_of_Jin, read today)."
+  ],
+  "c05-p17": [
+   "蕭墻 xiaoqiang: the screen wall inside a ruler's gate, and so the ruler's own household and court. The phrase recalls Confucius in the Analects, chapter Ji shi (https://zh.wikisource.org/wiki/論語/季氏第十六, read today): the trouble of the Jisun lies not in Zhuanyu but within the screen wall (吾恐季孫之憂，不在顓臾，而在蕭牆之內也). The Analects does not say whose wall is meant."
+  ],
+  "c05-p18": [
+   "民不傾 ⟨?ruined⟩: 傾 is to overturn or collapse; it could also mean that the people are not drawn away, leaning towards private dealers. I take it as ruin.",
+   "貴賤有平: literally 'dear and cheap have a level', the work of the price-levelling system (平準 pingzhun)."
+  ],
+  "c05-p19": [
+   "縣官 xianguan: literally 'the county office'; in Han usage the emperor's government, the state.",
+   "尺 chi: a measure of length, the Chinese foot. A boy of five chi is a small child.",
+   "The words about the boy sent to market are close to words in the Mencius, Teng Wen Gong part one (https://zh.wikisource.org/wiki/孟子/滕文公上, read today), where they describe the fixed prices of Xu Xing's way: 雖使五尺之童適市，莫之或欺. The wording here differs (五尺童子, 莫之能欺) and is not marked as a quotation, so I leave it as an allusion, not a quotation."
+  ],
+  "c05-p20": [],
+  "c05-p21": [
+   "端坐而民豪: literally 'sit upright and be the people's powerful ones' (民豪). I take 民豪 as the same powerful families as 豪民 in passage 20, lording it over their neighbours without work, and give it the same English."
+  ],
+  "c05-p22": [
+   "跖 Zhi: Robber Zhi (盜跖), the bandit of legend of the Spring and Autumn period, the type of the great thief (Wikipedia's 'Robber Zhi', https://en.wikipedia.org/wiki/Robber_Zhi, read today, leads to its article 'Baimei Shen', which tells his legend)."
+  ],
+  "c05-p23": [
+   "The typed text on Wikisource has 疆 ('border') where the sense needs 'strong' (passage 22 has 强). I looked at scan page 41 today: the print appears to show 疆 as typed, but at the size of the image the variant 彊 ('strong', without 土) cannot be ruled out, and if the print has 彊 there is no corruption at all. Either way I read it as 'strong'.",
+   "齊民 qimin: literally 'the level people', the ordinary commoners with no rank.",
+   "五榖 wugu: the five grains, the staple crops as a whole."
+  ],
+  "c05-p24": [],
+  "c05-p25": [],
+  "c05-p26": [
+   "仇讐 ⟨?his enemies⟩: the text does not say whose enemies. I take them to be the farmer's enemies, the weeds of passage 23, which iron tools clear away."
+  ],
+  "c05-p27": [
+   "寳路 'the road to the treasure': access to the mountains and seas of passage 25."
+  ],
+  "c05-p28": [
+   "不相豫 ⟨?cheat⟩: 豫 usually means 'beforehand' or 'at ease'. I read it in the sense of naming a false price, which fits 'artisans and merchants'; doubtful."
+  ],
+  "c05-p29": [
+   "秦楚燕齊 Qin, Chu, Yan and Qi: the old states of the far west, the south, the north-east and the east, standing for the whole realm.",
+   "⟨?soil⟩: the print has 士 ('man, officer'), so that 士力 would be 'the strength of the men'. With 剛柔 'hard and soft' following, I read it as 土 ('soil'), which differs from 士 by one stroke. The correction is mine.",
+   "居局 ⟨?straight and curved⟩: the two characters mean 'to dwell' and 'a board, a section' and make no sense together here. I take them as standing for a pair of words for straight and bent forms of tools; this is a guess.",
+   "黨 dang: a local district, not a party."
+  ],
+  "c05-p30": [],
+  "c05-p31": [
+   "草萊: land overgrown with grass and weeds, not yet brought under the plough."
+  ],
+  "c05-p32": [
+   "大傲 ⟨?for the most part⟩: 傲 means 'proud, haughty' and makes no sense here; Vitruvian Manager's note on the source says the print has it. The sentence needs a word like 'on the whole'. I suspect a miswritten character (perhaps 校, giving 大校 'in the main'); that is my conjecture.",
+   "鐡炭: iron and charcoal; I take 鐡 as the ore and 炭 as the fuel for smelting."
+  ],
+  "c05-p33": [
+   "踐更 jiangeng: a Han term of the rotating labour and garrison service. Whether it meant serving in person or paying a hired substitute is disputed. Shiji 106 (https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷106, read today) uses it of soldiers whom the King of Wu paid a fair price (卒踐更，輒與平賈). No commentary on the term could be read today, so the English says only that their turn has come.",
+   "勘 is read as 堪, 'to bear'.",
+   "責取庸代: literally 'are pressed to take hired men as substitutes'. Who presses them, the officials or need itself, the text does not say."
+  ],
+  "c05-p34": [
+   "賦鐡 … 賤平其凖 ⟨?low⟩: literally 'levy iron by households and mouths, and cheaply level its standard'. It may mean that households must deliver iron at a low fixed price, or that they are made to take iron tools whose standard of quality is debased. I cannot settle which."
+  ],
+  "c05-p35": [
+   "良家 liangjia: families of good standing, outside the callings the Han looked down on. The exact definition could not be checked today.",
+   "以道次發僦: 道次 'the stages of the road'; 僦 is carriage paid for. I take it that families along the way are made to provide transport in turn.",
+   "邑或以戸 ⟨?Some towns levy it by household.⟩: four characters that repeat the start of passage 34 and seem to break the sentence; they may be a copyist's slip. I translate them as they stand, supplying 'levy it' from passage 34."
+  ],
+  "c05-p36": [
+   "里 li: a measure of distance, the Chinese mile. 'A thousand li' means a wide region.",
+   "一官之傷千里 'one office harms a thousand li' turns the Grand Duke's 'one family harms a hundred families' (passage 6) back on the government.",
+   "愚竊見 'I, in my foolishness, humbly see': the speaker's polite form of 'I'. The Literati speak as one voice."
+  ]
+ },
+ "extras": {
+  "c05-p01": {
+   "djvuPages": [
+    38,
+    39
+   ]
+  },
+  "c05-p02": {
+   "djvuPages": [
+    39
+   ]
+  },
+  "c05-p03": {
+   "djvuPages": [
+    39
+   ]
+  },
+  "c05-p04": {
+   "djvuPages": [
+    39
+   ]
+  },
+  "c05-p05": {
+   "glyphs": [
+    {
+     "shown": "⿱艹石",
+     "imageAlt": "（⿱艹石）",
+     "image": "https://commons.wikimedia.org/wiki/File:SKQS2_0590.svg",
+     "note": "The page shows this character as an image; the text here uses the ideographic description given in its alt text, since the alt text names no standard character."
+    }
+   ],
+   "djvuPages": [
+    39
+   ]
+  },
+  "c05-p06": {
+   "djvuPages": [
+    39
+   ]
+  },
+  "c05-p07": {
+   "djvuPages": [
+    39
+   ]
+  },
+  "c05-p08": {
+   "djvuPages": [
+    39
+   ]
+  },
+  "c05-p09": {
+   "djvuPages": [
+    39,
+    40
+   ]
+  },
+  "c05-p10": {
+   "djvuPages": [
+    40
+   ]
+  },
+  "c05-p11": {
+   "djvuPages": [
+    40
+   ]
+  },
+  "c05-p12": {
+   "djvuPages": [
+    40
+   ]
+  },
+  "c05-p13": {
+   "djvuPages": [
+    40
+   ]
+  },
+  "c05-p14": {
+   "djvuPages": [
+    40
+   ]
+  },
+  "c05-p15": {
+   "djvuPages": [
+    40
+   ]
+  },
+  "c05-p16": {
+   "djvuPages": [
+    40
+   ]
+  },
+  "c05-p17": {
+   "djvuPages": [
+    40
+   ]
+  },
+  "c05-p18": {
+   "djvuPages": [
+    40,
+    41
+   ]
+  },
+  "c05-p19": {
+   "djvuPages": [
+    41
+   ]
+  },
+  "c05-p20": {
+   "djvuPages": [
+    41
+   ]
+  },
+  "c05-p21": {
+   "djvuPages": [
+    41
+   ]
+  },
+  "c05-p22": {
+   "djvuPages": [
+    41
+   ]
+  },
+  "c05-p23": {
+   "djvuPages": [
+    41
+   ]
+  },
+  "c05-p24": {
+   "djvuPages": [
+    41
+   ]
+  },
+  "c05-p25": {
+   "djvuPages": [
+    41
+   ]
+  },
+  "c05-p26": {
+   "djvuPages": [
+    41
+   ]
+  },
+  "c05-p27": {
+   "djvuPages": [
+    41
+   ]
+  },
+  "c05-p28": {
+   "djvuPages": [
+    41,
+    42
+   ]
+  },
+  "c05-p29": {
+   "djvuPages": [
+    42
+   ]
+  },
+  "c05-p30": {
+   "djvuPages": [
+    42
+   ]
+  },
+  "c05-p31": {
+   "djvuPages": [
+    42
+   ]
+  },
+  "c05-p32": {
+   "djvuPages": [
+    42
+   ]
+  },
+  "c05-p33": {
+   "djvuPages": [
+    42
+   ]
+  },
+  "c05-p34": {
+   "djvuPages": [
+    42
+   ]
+  },
+  "c05-p35": {
+   "djvuPages": [
+    42
+   ]
+  },
+  "c05-p36": {
+   "djvuPages": [
+    43
+   ]
+  }
+ },
+ "glossary": [
+  {
+   "original": "大夫",
+   "reading": "dafu",
+   "english": "the Lord Grand Secretary",
+   "why": "The government's spokesman; the title is kept as a role, as the text keeps it."
+  },
+  {
+   "original": "諸侯",
+   "reading": "zhuhou",
+   "english": "the lords of the states",
+   "why": "As in every chapter (passages 6, 9 and 11)."
+  },
+  {
+   "original": "天下",
+   "reading": "tianxia",
+   "english": "the world",
+   "why": "Literally 'all under Heaven'; given as 'the world' in every chapter (passage 6)."
+  },
+  {
+   "original": "文學",
+   "reading": "wenxue",
+   "english": "the Literati",
+   "why": "The scholars of the classical learning who argue against the monopolies; a role, not a person."
+  },
+  {
+   "original": "權利",
+   "reading": "quanli",
+   "english": "commanding profit; sources of commanding profit",
+   "why": "Not the modern 'rights': the profit from resources that gives its holder power over others. In chapter 6 (passage 13) the same two characters stand in another sense, 'expedients and profit', and are given so there."
+  },
+  {
+   "original": "豪民",
+   "reading": "haomin",
+   "english": "the powerful families",
+   "why": "Rich commoners with local power; 'magnates' is close but too English. The inverted 民豪 in passage 21 is taken as the same group and given the same English."
+  },
+  {
+   "original": "籠",
+   "reading": "long",
+   "english": "to gather into the government's hands",
+   "why": "Literally to cage or basket; the debate's word for the state's monopoly."
+  },
+  {
+   "original": "私威",
+   "reading": "siwei",
+   "english": "a power of one's own",
+   "why": "Authority built up outside the ruler's grant; the charge against the King of Wu."
+  },
+  {
+   "original": "并兼",
+   "reading": "bingjian",
+   "english": "swallowing up other people's property",
+   "why": "The Han word for the rich absorbing the land and wealth of the poor."
+  },
+  {
+   "original": "禮",
+   "reading": "li",
+   "english": "ritual",
+   "why": "The rules of conduct the Literati would teach; no English word covers both ceremony and morals."
+  },
+  {
+   "original": "義",
+   "reading": "yi",
+   "english": "rightness",
+   "why": "As in every chapter; in the Analects phrase 務民之義 (passage 12) given as 'what is right for the people'."
+  },
+  {
+   "original": "浮利",
+   "reading": "fuli",
+   "english": "fleeting profit",
+   "why": "Profit that floats, is not grounded in farming, and does not last."
+  },
+  {
+   "original": "蕭墻",
+   "reading": "xiaoqiang",
+   "english": "the screen wall of the palace",
+   "why": "The ruler's own household and court, after the Analects."
+  },
+  {
+   "original": "縣官",
+   "reading": "xianguan",
+   "english": "the government",
+   "why": "In Han usage the emperor's government; 'county office' would mislead."
+  },
+  {
+   "original": "平",
+   "reading": "ping",
+   "english": "levelling (of prices)",
+   "why": "The idea behind 平準 pingzhun, price levelling, which the Lord Grand Secretary defends."
+  },
+  {
+   "original": "衡",
+   "reading": "heng",
+   "english": "scales",
+   "why": "The balance used in the markets; with 凖 it stands for fair measure."
+  },
+  {
+   "original": "凖",
+   "reading": "zhun",
+   "english": "standard",
+   "why": "A fixed standard of price or measure, as in 平準 pingzhun."
+  },
+  {
+   "original": "齊民",
+   "reading": "qimin",
+   "english": "ordinary commoners",
+   "why": "Commoners without rank, 'the level people'; kept apart from 百姓 'the common people'. The same English is used in chapter 3 (編戸齊民)."
+  },
+  {
+   "original": "五榖",
+   "reading": "wugu",
+   "english": "the five grains",
+   "why": "The staple crops taken together; the list of five is not given here."
+  },
+  {
+   "original": "百姓",
+   "reading": "baixing",
+   "english": "the common people",
+   "why": "Literally 'the hundred surnames'; 'the common people' in every chapter, kept apart from 民 min, 'the people', where both appear (passage 27)."
+  },
+  {
+   "original": "民人",
+   "reading": "minren",
+   "english": "ordinary people",
+   "why": "The people at large as against lords and the Son of Heaven (passages 9 and 10); kept apart from 齊民 'ordinary commoners' and 百姓 'the common people'."
+  },
+  {
+   "original": "草萊",
+   "reading": "caolai",
+   "english": "waste land",
+   "why": "Land under grass and weeds, not yet ploughed."
+  },
+  {
+   "original": "踐更",
+   "reading": "jiangeng",
+   "english": "a turn of service",
+   "why": "A Han term of the rotating labour and garrison service, with no English equivalent. Whether it meant serving in person or paying a substitute is disputed and could not be checked against a commentary today."
+  },
+  {
+   "original": "良家",
+   "reading": "liangjia",
+   "english": "respectable families",
+   "why": "Families of good standing, outside the callings the Han looked down on; the exact definition could not be checked today."
+  }
+ ],
+ "source": [
+  38,
+  39,
+  40,
+  41,
+  42,
+  43
+ ]
+}

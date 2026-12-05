@@ -323,6 +323,100 @@ a.term.lit { background: var(--prp-primary-soft); box-shadow: inset 0 0 0 1.5px 
 :root[data-prp-fs] .nc-page { max-width: none; }
 :root[data-prp-fs] body { overflow-y: auto; }
 
+/* --- A book Claude translated (order step 4, the marks design): its label, its chip, the doubt signs, the original
+   beside the English, the manuscript's pages, tables, gaps and pictures (lib/translated.js) ------------------------ */
+/* The label: before any of the book's text, in the interface face; the rest of it, with the key, in a fold. */
+.bk-label { margin: 12px 0 0; padding: 10px 14px; font: var(--prp-fs-sm)/1.55 var(--prp-font-ui); color: var(--prp-text); }
+.bk-label p { margin: 0 0 6px; }
+.bk-label-head b { font-weight: 600; letter-spacing: .01em; }
+.bk-label-more > summary { cursor: pointer; color: var(--prp-link); font-weight: 500; }
+.bk-label-more[open] > summary { margin-bottom: 4px; }
+.bk-intro { margin-top: 10px; font: var(--prp-fs-sm)/1.6 var(--prp-font-ui); color: var(--prp-text-2); }
+.bk-intro > summary { cursor: pointer; color: var(--prp-link); font-weight: 500; }
+.bk-intro p { margin: 6px 0; }
+.bk-intro-src { color: var(--prp-muted); font-size: var(--prp-fs-xs); }
+/* The chip in the sticky head: always in view, a word, a hairline. */
+.bk-ai-chip { flex: none; height: 18px; padding: 0 8px; border: 1px solid var(--prp-accent); border-radius: 99px; background: var(--prp-accent-soft); color: var(--prp-text);
+  font: 500 var(--prp-fs-xs)/1 var(--prp-font-ui); white-space: nowrap; }
+.bk-ai-chip:hover { background: var(--prp-surface-3); }
+.bk-ai-chip:focus-visible { outline: 2px solid var(--prp-focus); outline-offset: 1px; }
+/* The doubt signs stay visible as printed, a dotted line under them; an original-script run in the English, and every
+   sign, isolated so neither turns the line around it. */
+.bk-doubt { unicode-bidi: isolate; text-decoration: underline dotted 1px var(--prp-muted); text-underline-offset: 3px; }
+.bk-doubt[data-notes] { cursor: pointer; }
+.bk-doubt[data-notes]:hover { background: var(--prp-surface-3); }
+.bk-doubt[data-notes]:focus-visible { outline: 2px solid var(--prp-focus); outline-offset: 1px; border-radius: 2px; }
+.bk-run { unicode-bidi: isolate; }
+/* A reference stands outside its paragraph, small, in the mono face. */
+.bk-ref { display: block; color: var(--prp-muted); font: 500 var(--prp-fs-xs)/1.4 var(--prp-font-mono); letter-spacing: .02em; }
+.bk-speaker { font-variant: small-caps; color: var(--prp-text-2); }
+.bk-orig-title { margin: 0 0 1em; color: var(--prp-text-2); font-style: italic; }
+/* A passage: its reference over it, the English and the original side by side from 640 px, one under the other
+   below that; its notes folded under both. */
+.bk-pair { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 20px; margin: 0 0 .6em; }
+.bk-pair > .bk-ref, .bk-pair > .bk-notes { grid-column: 1 / -1; }
+.bk-orig { min-width: 0; color: var(--prp-text-2); font-size: .94em; }
+.bk-orig:empty { display: none; }
+.bk-pair .bk-orig { margin: 0 0 1em; }
+.bk-orig[dir="rtl"] { text-align: right; }
+.bk-notes { margin: 0 0 1em; font: var(--prp-fs-sm)/1.55 var(--prp-font-ui); color: var(--prp-text-2); }
+.bk-notes > summary { cursor: pointer; color: var(--prp-link); }
+.bk-notes ol { margin: 4px 0 0; padding-left: 20px; }
+.bk-notes li { margin: 2px 0; overflow-wrap: anywhere; }
+.bk-gloss { margin: 1em 0; font: var(--prp-fs-sm)/1.55 var(--prp-font-ui); }
+.bk-gloss > summary { cursor: pointer; color: var(--prp-link); }
+.bk-gloss dt { margin-top: 6px; font-weight: 600; }
+.bk-gloss dd { margin: 0 0 0 16px; color: var(--prp-text-2); }
+.bk-why { color: var(--prp-muted); }
+/* The manuscript: a page of the copy (an image and its segment), its leaf and image number, the English lines beside
+   the Persian lines, its table, its picture and its notes. */
+.bk-page { margin: 0 0 1.6em; padding-top: 10px; border-top: 1px solid var(--prp-line-soft); }
+.bk-page-head { margin: 0 0 6px; color: var(--prp-muted); font: 500 var(--prp-fs-xs)/1.4 var(--prp-font-mono); letter-spacing: .04em; }
+.bk-page-head .bk-leaf { color: var(--prp-text-2); }
+.bk-page-body { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 20px; }
+.bk-line { margin: 0; }
+.bk-line > .bk-ref { margin-top: 2px; }
+.bk-line p.para { margin-bottom: .5em; }
+.bk-page .bk-orig { margin: 0 0 1em; }
+.bk-lines { white-space: pre-wrap; line-height: 1.9; }
+.bk-head-gaps { margin: 0 0 1em; }
+/* A gap's cause in words, before its text (R9). */
+.bk-cause { display: block; margin: 2px 0 2px; color: var(--prp-text-2); font: 600 var(--prp-fs-sm)/1.4 var(--prp-font-ui); }
+/* The denarius sign (U+10196), drawn: an X crossed by a bar, sized to the text, in the text's colour (R8). The character
+   stays in the text, clipped out of sight, for copying and for the narrator. */
+.bk-den { display: inline-block; position: relative; width: .72em; height: .72em; vertical-align: -.04em; margin: 0 .06em; }
+.bk-den svg { display: block; width: 100%; height: 100%; overflow: visible; fill: none; stroke: currentColor; stroke-width: 1.1; stroke-linecap: round; }
+.bk-den-c { position: absolute; left: 0; top: 0; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
+/* A row of the manuscript's table as the English gives it, its columns kept; a gap, a lost or uncopied stretch. */
+.nc-text p.row { font: var(--prp-fs-xs)/1.55 var(--prp-font-mono); white-space: pre-wrap; overflow-wrap: anywhere; hyphens: manual; -webkit-hyphens: manual; color: var(--prp-text-2); }
+.nc-text p.gap { padding: 6px 10px; border: 1px dashed var(--prp-line-strong); border-radius: var(--prp-radius-sm); color: var(--prp-text-2); font-style: italic; }
+/* The table: right to left, its blank cells kept, scrolling inside itself when wider than its column. */
+.bk-table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; margin: 8px 0; font-size: .86em; }
+.bk-table caption { padding: 0 0 4px; text-align: start; color: var(--prp-text-2); }
+.bk-table caption .bk-cap + .bk-cap { margin-inline-start: 8px; }
+.bk-table th, .bk-table td { padding: 2px 6px; border: 1px solid var(--prp-line-soft); vertical-align: top; text-align: start; }
+.bk-table th { color: var(--prp-text-2); font-weight: 500; }
+/* the table scrolls sideways, so a cell need not break after every word on a phone (an arrow cell, the reading and
+   what it gives, most of all) */
+.bk-table td { min-width: 5em; }
+.bk-table td[dir="ltr"] { min-width: 11em; }
+.bk-table td.bk-blank { min-width: 1.5em; background: var(--prp-surface-2); }
+.bk-table-meta, .bk-kv { margin: 4px 0; font-size: .86em; }
+.bk-table-meta dt, .bk-kv dt { color: var(--prp-muted); font: 500 var(--prp-fs-xs) var(--prp-font-mono); }
+.bk-table-meta dd, .bk-kv dd { margin: 0 0 4px; }
+/* The page's picture: its room kept before it comes, fetched near the page (app.js); the full picture a link. Once it
+   has come it takes its own shape ("auto": the pictures differ in size; 600 / 965 is canvas 1's). */
+.bk-pic { margin: 4px 0 10px; }
+.bk-pic img { display: block; width: 100%; max-width: 600px; height: auto; aspect-ratio: auto 600 / 965; background: var(--prp-surface-2); border: 1px solid var(--prp-line-soft); }
+.bk-pic .prp-btn { margin-top: 6px; }
+.bk-pic figcaption { margin-top: 4px; color: var(--prp-text-2); font: var(--prp-fs-xs)/1.5 var(--prp-font-ui); }
+.bk-picdesc { margin: 0 0 10px; color: var(--prp-text-2); font: var(--prp-fs-sm)/1.55 var(--prp-font-ui); }
+@media (min-width: 640px) {
+  .bk-pair { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .bk-pair > .bk-ref { grid-column: 1 / -1; }
+  .bk-page-body { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .nc-progress i, .nc-text p.para::before { transition: none; }
 }
@@ -330,4 +424,8 @@ a.term.lit { background: var(--prp-primary-soft); box-shadow: inset 0 0 0 1.5px 
   .nc-toolbar, .nc-chapter-row .prp-btn, .nc-progress, .nc-toc, .nc-pane, .nc-chapter-nav, .nc-nar, .nc-nar-msg, .nc-offer, .nc-notice { display: none !important; }
   .nc-head { position: static; }
   a.term { background: none; box-shadow: none; }
+  /* A book Claude translated: one column, the pictures left out (their link and credit print), the signs plain. */
+  .bk-pair, .bk-page-body { grid-template-columns: minmax(0, 1fr) !important; }
+  .bk-pic img, .bk-pic [data-show], #nar, #book-ai-chip { display: none !important; }
+  .bk-doubt { text-decoration: none; }
 }

@@ -38,6 +38,8 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { ROOT, shelfEntry, readBook, writeBook, writeIndex } from './shelf.mjs';
 import { caseCounts } from './text.mjs';
+import { translatedEntry } from './translated.mjs';
+import { maskForTags } from '../lib/marks.js';
 
 export const LAKE = join(ROOT, 'lake', 'data');
 const MIN_COMMON = 4;
@@ -242,10 +244,17 @@ export function tagText(text, index, { year = null, stats = null, counts = null 
 /** A book's caseCounts over every paragraph, the evidence tagText's common-word rule reads. */
 export const bookCounts = book => caseCounts(book.chapters.flatMap(c => c.paragraphs).map(p => p.text));
 
-/** Tags every paragraph of a book in place; returns the stats. */
-export function tagBook(book, index, { year = null, stats = newStats() } = {}) {
+/** Tags every paragraph of a book in place; returns the stats. With `mask` (a book Claude translated: marks.js
+    maskForTags), each paragraph is tagged on mask(text), a string of the same length with every doubt sign and every
+    original-script run blanked, so no term falls in or across a sign and every offset is still one into the text. */
+export function tagBook(book, index, { year = null, stats = newStats(), mask = null } = {}) {
   const counts = bookCounts(book);
-  for (const c of book.chapters) for (const p of c.paragraphs) { p.terms = tagText(p.text, index, { year, stats, counts }); stats.paragraphs++; }
+  for (const c of book.chapters) for (const p of c.paragraphs) {
+    const t = mask ? mask(p.text) : p.text;
+    if (t.length !== p.text.length) throw new Error(`${book.slug} ${p.id}: the mask changed the text's length`);
+    p.terms = tagText(t, index, { year, stats, counts });
+    stats.paragraphs++;
+  }
   return stats;
 }
 
@@ -280,6 +289,23 @@ export function report(book, stats, index, { top = 40, year = null } = {}) {
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const slug = process.argv[2];
   if (!slug) { console.error('usage: node bibliotheca/scripts/tag-terms.mjs <slug>'); process.exit(2); }
+  // A book Claude translated (translated.mjs): a held one is never written here; an untagged one is left as it is.
+  const t = translatedEntry(slug);
+  if (t) {
+    if (!t.served) { console.error(`${slug} is held (C2) and is built outside the repository; nothing written`); process.exit(2); }
+    if (!t.tag) { console.log(`${slug}: not tagged (${t.why})`); process.exit(0); }
+    const book = readBook(slug);
+    const index = buildAliasIndex(loadLake(), { decisions: t.decisions });
+    const year = book.work.published ?? book.era[1];
+    // masked in the book's own scope: the manuscript's (its chapters are Persian) or plain (second readers, step 4: code 2)
+    const scope = book.chapters.some(c => c.lang === 'fa') ? 'manuscript' : 'plain';
+    const stats = tagBook(book, index, { year, mask: s => maskForTags(s, { scope }) });
+    book.generated = new Date().toISOString();
+    writeBook(book);
+    writeIndex();
+    console.log(report(book, stats, index, { year }));
+    process.exit(0);
+  }
   const entry = shelfEntry(slug), book = readBook(slug);
   const index = buildAliasIndex(loadLake(), { decisions: entry.decisions });
   const year = entry.work.published;

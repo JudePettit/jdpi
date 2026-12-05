@@ -1,0 +1,534 @@
+{
+ "slug": "xunzi-four-chapters",
+ "chapter": 23,
+ "lang": "lzh-Hant",
+ "dir": "ltr",
+ "marks": "none",
+ "originals": {
+  "c23-p01": "人之性惡其善者僞也今人之性生而有好利焉順是故爭奪生而辭讓亡焉生而有疾惡焉順是故殘賊生而忠信亡焉生而有耳目之欲有好聲色焉順是故淫亂生而禮義文理亡焉然則從人之性順人之情必出於爭奪合於犯分亂理而歸於暴故必將有師法之化禮義之道然後出於辭讓合於文理而歸於治",
+  "c23-p02": "用此觀之然則人之性惡明矣其善者僞也故枸木必將待櫽括烝矯然後直鈍金必將待礱厲然後利今人之性惡必將待師法然後正得禮義然後治今人無師法則偏險而不正無禮義則悖亂而不治",
+  "c23-p03": "古者聖王以人之性惡以爲偏險而不正悖亂而不治是以爲之起禮義制法度以矯飾人之情性而正之以擾化人之情性而導之也使皆出於治合於道者也今之人化師法積文學道禮義者爲君子縱性情安恣睢而違禮義者爲小人用此觀之然則人之性惡明矣其善者僞也",
+  "c23-p04": "孟子曰人之學者其性善曰是不然是不及知人之性而不察人人之性僞之分者也凡性者天之就也不可學不可事禮義者聖人之所生也人之所學而能所事而成者也",
+  "c23-p05": "不可學不可事而在人者謂之性可學而能可事而成之在人者謂之僞是性僞之分也今人之性目可以見耳可以聽夫可以見之明不離目可以聽之聦不離耳目明而耳聦不可學明矣",
+  "c23-p06": "孟子曰今人之性善將皆失喪其性故也曰若是則過矣今人之性生而離其朴離其資必失而喪之用此觀之然則人之性惡明矣",
+  "c23-p07": "所謂性善者不離其朴而美之不離其資而利之也使夫資朴之於美心意之於善若夫可以見之明不離目可以聽之聦不離耳故曰目明而耳聦也今人之性飢而欲飽寒而欲煖勞而欲休此人之情性也今人飢見長而不敢先食者將有所讓也勞而不敢求息者將有所代也",
+  "c23-p08": "夫子之讓乎父弟之讓乎兄子之代乎父弟之代乎兄此二行者皆反於性而悖於情也然而孝子之道禮義之文理也故順情性則不辭讓矣辭讓則悖於情性矣用此觀之然則人之性惡明矣其善者僞也",
+  "c23-p09": "問者曰人之性惡則禮義惡生應之曰凡禮義者是生於聖人之僞非故生於人之性也故陶人埏埴而爲器然則器生於工人之僞非故生於人之性也故工人斵木而成器然則器生於工人之僞非故生於人之性也",
+  "c23-p10": "聖人積思慮習僞故以生禮義而起法度然則禮義法度者是生於聖人之僞非故生於人之性也若夫目好色耳好聲口好味心好利骨體膚理好愉佚是皆生於人之情性者也感而自然不待事而後生之者也夫感而不能然必且待事而後然者謂之生於僞是性僞之所生其不同之徴也",
+  "c23-p11": "故聖人化性而起僞僞起於信而生禮義禮義生而制法度然則禮義法度者是聖人之所生也故聖人之所以同於衆其不異於衆者性也所以異而過衆者僞也夫好利而欲得者此人之情性也",
+  "c23-p12": "假之人有弟兄資財而分者且順情性好利而欲得若是則兄弟相怫奪矣且化禮義之文理若是則讓乎國人矣故順情性則弟兄爭矣化禮義則讓乎國人矣凡人之欲爲善者爲性惡也夫薄願厚惡願美狹願廣貧願富賤願貴苟無之中者必求於外故富而不願財貴而不願埶苟有之中者必不及於外",
+  "c23-p13": "用此觀之人之欲爲善者爲性惡也今人之性固無禮義故彊學而求有之也性不知禮義故思慮而求知之也然則生而已則人無禮義不知禮義",
+  "c23-p14": "人無禮義則亂不知禮義則悖然則生而已則悖亂在已用此觀之人性惡明矣其善者僞也",
+  "c23-p15": "孟子曰人之性善曰是不然凡古今天下之所謂善者正理平治也所謂惡者偏險悖亂也是善惡之分也已",
+  "c23-p16": "今誠以人之性固正理平治邪則有惡用聖王惡用禮義矣哉雖有聖王禮義將曷加於正理平治也哉今不然人之性惡",
+  "c23-p17": "故古者聖人以人之性惡以爲偏險而不正悖亂而不治故爲之立君上之埶以臨之明禮義以化之起法正以治之重刑罰以禁之使天下皆出於治合於善也是聖王之治而禮義之化也今當試去君上之埶無禮義之化去法正之治無刑罰之禁𠋣而觀天下民人之相與也若是則夫彊者害弱而奪之衆者暴寡而譁之天下之悖亂而相亡不待頃矣用此觀之然則人之性惡明矣其善者僞也",
+  "c23-p18": "故善言古者必有節於今善言天者必有徴於人凡論者貴其有辨合其符驗故坐而言之起而可設張而可施行今孟子曰人之性善無辨合符驗坐而言之起而不可設張而不可施行豈不過甚矣哉",
+  "c23-p19": "故性善則去聖王息禮義矣性惡則與聖王貴禮義矣故櫽栝之生爲枸木也繩墨之起爲不直也立君上明禮義爲性惡也用此觀之然則人之性惡明矣其善者僞也",
+  "c23-p20": "直木不待櫽栝而直者其性直也枸木必將待櫽栝烝矯然後直者以其性不直也今人之性惡必將待聖王之治禮義之化然後皆出於治合於善也用此觀之然則人之性惡明矣其善者僞也",
+  "c23-p21": "問者曰禮義積僞者是人之性故聖人能生之也應之曰是不然夫陶人埏埴而生瓦然則瓦埴豈陶人之性也哉工人斵木而生器然則器木豈工人之性也哉",
+  "c23-p22": "夫聖人之於禮義也辟亦陶埏而生之也然則禮義積僞者豈人之本性也哉凡人之性者堯舜之與桀跖其性一也君子之與小人其性一也今將以禮義積僞爲人之性邪然則有曷貴堯禹曷貴君子矣哉",
+  "c23-p23": "凡所貴堯禹君子者能化性能起僞僞起而生禮義然則聖人之於禮義積僞也亦猶陶埏而生之也用此觀之然則禮義積僞者豈人之性也哉所賤於桀跖小人者從其性順其情安恣睢以出乎貪利爭奪",
+  "c23-p24": "故人之性惡明矣其善者僞也天非私曾騫孝已而外衆人也然而曾騫孝已獨厚於孝之實而全於孝之名者何也以綦於禮義故也",
+  "c23-p25": "天非私齊魯之民而外秦人也然而於父子之義夫婦之别不如齊魯之孝具敬父者何也以秦人之從情性安恣睢慢於禮義故也豈其性異矣哉",
+  "c23-p26": "塗之人可以爲禹曷謂也曰凡禹之所以爲禹者以其爲仁義法正也然則仁義法正有可知可能之理然而塗之人也皆有可以知仁義法正之質皆有可以能仁義法正之具然則其可以爲禹明矣今以仁義法正爲固無可知可能之理邪",
+  "c23-p27": "然則唯禹不知仁義法正不能仁義法正也將使塗之人固無可以知仁義法正之質而固無可以能仁義法正之具邪然則塗之人也且内不可以知父子之義外不可以知君臣之正不然",
+  "c23-p28": "今塗之人者皆内可以知父子之義外可以知君臣之正然則其可以知之質可以能之具其在塗之人明矣今使塗之人者以其可以知之質可以能之具本夫仁義之可知之理可能之具然則其可以爲禹明矣今使塗之人伏術爲學專心一志思索孰察加日縣久積善而不息則通於神明參於天地矣故聖人者人之所積而致",
+  "c23-p29": "也曰聖可積而致然而皆不可積何也曰可以而不可使也故小人可以爲君子而不肯爲君子君子可以爲小人而不肯爲小人小人君子者未甞不可以相爲也然而不相爲者可以而不可使也",
+  "c23-p30": "故塗之人可以爲禹然則塗之人能爲禹未必然也雖不能爲禹無害可以爲禹足可以徧行天下然而未甞有能徧行天下者也夫工匠農賈未甞不可以相爲事也然則未甞能相爲事也",
+  "c23-p31": "用此觀之然則可以爲未必能也雖不能無害可以爲然則能不能之與可不可其不同逺矣其不可以相爲明矣堯問於舜曰人情何如舜對曰人情甚不美又何問焉",
+  "c23-p32": "妻子具而孝衰於親嗜欲得而信衰於友爵禄盈而忠衰於君人之情乎人之情乎甚不美又何問焉",
+  "c23-p33": "唯賢者爲不然有聖人之知者有士君子之知者有小人之知者有役夫之知者多言則文而類終日議其所以言之千舉萬變其統類一也是聖人之知也少言則徑而省論而法若佚之以繩是士君子之知也其言也諂其行也悖其舉事多悔是小人之知也",
+  "c23-p34": "齊給便敏而無類雜能旁魄而母用析速粹孰而不急不恤是非不論曲直以期勝人爲意是役夫之知也有上勇者有中勇者有下勇者天下有中敢直其身先王有道敢行其意上不循於亂世之君下不俗於亂世之民仁之所在無貧窮仁之所亡無富貴天下知之則欲與天下同苦樂之天下不知之則傀然獨立天地之間而不畏是上勇也禮恭而意儉大齊信焉而輕貨財賢者敢推而尚之不肖者敢援而廢之是中勇也輕身而重貨恬禍而廣解苟免不恤是非然不然之情以期勝人爲意是下勇也",
+  "c23-p35": "繁弱鉅黍古之良弓也然而不得排㯳則不能自正桓公之葱大公之闕文王之録莊君之曶闔閭之干將莫邪鉅闕辟閭此皆古之良劒也然而不加砥厲則不能利不得人力則不能斷驊騮騹𩦸纎離緑耳此皆古之良馬也然而前必有銜轡之制後有鞭䇿之威加之以造父之馭然後一日而致千里也",
+  "c23-p36": "夫人雖有性質美而心辨知必將求賢師而事之擇賢友而友之得賢師而事之則所聞者堯舜禹湯之道也得良友而友之則所見者忠信敬讓之行也身日進於仁義而不自知也者靡使然也",
+  "c23-p37": "今與不善人處則所聞者欺誣詐僞也所見者汙漫淫邪貪利之行也身且加於刑戮而不自知者靡使然也傳曰不知其子視其友不知其君視其左右靡而已矣靡而已矣"
+ },
+ "notes": {
+  "c23-p01": [
+   "惡 e, 'bad': see the terms list for why 'bad' is used and not 'evil'.",
+   "僞 wei: in this chapter it means what people make of themselves by deliberate effort, as against what they are born with. It does not mean falsehood here (but see passage 37).",
+   "疾惡 jiwu, 'envy and hatred': here 惡 is read wu, 'to hate', not e, 'bad'.",
+   "順 shun is 'go along with' and 從 cong is 'follow' throughout the chapter, so that the three 順是 clauses and 順人之情 read alike.",
+   "分 fen: the divisions of rank and role in society. Elsewhere in the chapter the same character means a distinction or to divide (see the terms list).",
+   "禮義之道: 道 dao here is the guidance that ritual and rightness give; in passage 3 it is the Way (see the terms list).",
+   "Legge 1875 (read today at https://archive.org/stream/lifeworksofmenci00mencuoft/lifeworksofmenci00mencuoft_djvu.txt, through a reader that returns short extracts) has the first sentence as ‘The nature of man is evil; the good which it shows is factitious.’ VM keeps ‘bad’ and ‘deliberate effort’ for the reasons given in the terms list."
+  ],
+  "c23-p02": [
+   "櫽括 yinkuo: a frame into which bent wood was pressed, after steaming, to make it straight. The other Wikisource text writes it 檃栝; it is the same word."
+  ],
+  "c23-p03": [
+   "使皆出於治: the Sibu text has 使 'made'; the other Wikisource text has 始 'at first'. The Sibu reading is kept."
+  ],
+  "c23-p04": [
+   "孟子 Mencius: the Confucian thinker of the fourth and early third centuries BC (c. 371 to c. 289 BC, as https://en.wikipedia.org/wiki/Mencius, read today, gives his dates) who taught that human nature is good. This chapter is an answer to him.",
+   "人之學者其性善: the Sibu text has 人之學者 where the other Wikisource text has 今之學者 'those who learn today'. The Sibu words are taken as Mencius saying that the fact that people learn shows their nature is good. The reading is doubtful.",
+   "人人之性僞之分: the Sibu text doubles 人 where the other text has 乎人. It is read as 'the distinction, in people, between nature and deliberate effort'; the sense is not affected.",
+   "Legge 1875 (read today at https://archive.org/stream/lifeworksofmenci00mencuoft/lifeworksofmenci00mencuoft_djvu.txt, through a reader that returns short extracts) has Mencius say ‘Man has only to learn, and his nature becomes good’. That differs in sense from VM's ‘People learn because their nature is good’. The Sibu words 人之學者其性善 could bear either. VM keeps its own reading, marked doubtful, because Xunzi's reply is about whether what people learn comes from their nature, which fits a claim that the nature that learns is good."
+  ],
+  "c23-p05": [],
+  "c23-p06": [
+   "將皆失喪其性故也: the words ‘Where they go wrong’ are supplied to make the sentence run; the original has only 將, which points to what will happen. The reading is doubtful.",
+   "Legge 1875 (read today at https://archive.org/stream/lifeworksofmenci00mencuoft/lifeworksofmenci00mencuoft_djvu.txt, through a reader that returns short extracts) has Mencius say that the nature of man is good, ‘but all lose and ruin their nature, and therefore it becomes bad’. This agrees in sense with the words VM supplies."
+  ],
+  "c23-p07": [
+   "飢: the Sibu text has 飢 'hungry' in the sentence about seeing one's elders; the other Wikisource text lacks it. It is kept."
+  ],
+  "c23-p08": [],
+  "c23-p09": [
+   "惡生 wu sheng, 'where do they come from': 惡 is here the question word wu, 'where', written with the same character as e, 'bad'.",
+   "故 gu: here 'of itself, from the start', not 'therefore'.",
+   "In the potter's sentence the Sibu text has 工人 'craftsman' where the other Wikisource text has 陶人 'potter'. The Sibu reading is kept."
+  ],
+  "c23-p10": [
+   "僞故 weigu: 故 seems here to mean established ways or precedents. The pair is hard and the reading is doubtful.",
+   "耳好聲: the Sibu text has 聲 'sounds'; the other Wikisource text has 聽 'hearing'. The Sibu reading is kept.",
+   "骨體膚理: literally bones, body, skin and its grain; given as 'bones, body and skin'.",
+   "Legge 1875 (read today at https://archive.org/stream/lifeworksofmenci00mencuoft/lifeworksofmenci00mencuoft_djvu.txt, through a reader that returns short extracts) has ‘The sages pondered long in thought and gave themselves to practice’, with nothing that answers to ‘established ways’ for 僞故 in the extract read. VM keeps its reading, marked doubtful, because 故 stands as a word of its own in the Sibu text."
+  ],
+  "c23-p11": [
+   "僞起於信: the other Wikisource text lacks 於信 and reads 'deliberate effort arose and produced ritual and rightness'. 信 xin usually means good faith or trust; its sense here is not clear, and the reading is doubtful.",
+   "Legge 1875 (read today at https://archive.org/stream/lifeworksofmenci00mencuoft/lifeworksofmenci00mencuoft_djvu.txt, through a reader that returns short extracts) has ‘Thus the sages transformed their nature, and commenced their artificial work’, and then that they ‘produced propriety and righteousness’, with nothing for 於信 in the extract read. VM keeps the Sibu words and marks them doubtful."
+  ],
+  "c23-p12": [
+   "國人 guoren: the people of the state, that is strangers, as against one's own kin.",
+   "資財而分: 分 fen is here the verb 'to divide'.",
+   "惡願美: 惡 here means ugly, the opposite of 美 'beautiful'; it is not the 'bad' of the chapter's thesis.",
+   "埶 shi: power or position; the character is used here for 勢."
+  ],
+  "c23-p13": [
+   "生而已: the Sibu text has 生 'what they are born with'; the other Wikisource text has 性 'nature'. The sense is the same, and the Sibu reading is kept. The same holds in passage 14."
+  ],
+  "c23-p14": [
+   "在已: the Sibu text has 已 'already, done'; the other Wikisource text has 己 'oneself'. The two characters are often written alike, and 己 is the reading translated. The reading is doubtful."
+  ],
+  "c23-p15": [
+   "This passage gives Xunzi's own definition of good and bad. It is the reason for the choice of 'bad' over 'evil' (see the terms list)."
+  ],
+  "c23-p16": [
+   "惡用 wu yong, 'what use': 惡 is again the question word wu, not e, 'bad'."
+  ],
+  "c23-p17": [
+   "當試 is read as 嘗試, 'try'.",
+   "𠋣 is the character the source's character table gives; the other Wikisource text has 倚 'lean, stand aside', and it is read so.",
+   "Source note: The page types {{SKchar|2646}}; Module:SKchar (['2646']={\"𠋣\"}) displays it as 𠋣, given here."
+  ],
+  "c23-p18": [
+   "辨合 and 符驗: a tally (符 fu) was a token cut in two, whose halves had to match. The image is of claims that can be checked against the facts. 辨 is read here as the matching halves of such a token; the reading is doubtful.",
+   "其符驗: the other Wikisource text has 有符驗 'has tallies and tests'; the sense is the same.",
+   "Legge 1875 (read today at https://archive.org/stream/lifeworksofmenci00mencuoft/lifeworksofmenci00mencuoft_djvu.txt, through a reader that returns short extracts) speaks of divisions that ‘can be brought together’ like the halves of a token. This agrees with VM's reading of 辨合."
+  ],
+  "c23-p19": [
+   "繩墨 shengmo: a carpenter's inked cord, snapped against wood to mark a straight line."
+  ],
+  "c23-p20": [],
+  "c23-p21": [
+   "埏埴 shanzhi: to knead and mould clay."
+  ],
+  "c23-p22": [
+   "辟亦: 辟 is read as 譬 'compare'. The other Wikisource text has 辟則; the sense is the same.",
+   "堯 Yao and 舜 Shun: sage rulers of high antiquity in Chinese tradition.",
+   "桀 Jie: in tradition the last ruler of the Xia, the type of the tyrant. 跖 Zhi: Robber Zhi, the type of the bandit.",
+   "禹 Yu: in tradition the sage ruler who controlled the floods and founded the Xia."
+  ],
+  "c23-p23": [
+   "亦猶陶埏而生之: the Sibu text has 生 'produce'; the other Wikisource text has 爲 'make'. The Sibu reading is kept."
+  ],
+  "c23-p24": [
+   "曾 Zeng and 騫 Qian: Zeng Shen and Min Ziqian, disciples of Confucius known for their filial piety.",
+   "孝已: read as 孝己 Xiao Ji, as the other Wikisource text has it. In tradition he was a son of the Shang king Wu Ding, known for his filial piety."
+  ],
+  "c23-p25": [
+   "齊 Qi and 魯 Lu: states in the east, Lu being the home state of Confucius. 秦 Qin: the state in the west.",
+   "孝具敬父: the phrase is hard to construe. It is read word by word as filial piety, completeness and reverence for the father. The other Wikisource text has the same four characters. Yang Liang's commentary (on the Sibu pages and on the punctuated Wikisource page 荀子/性惡篇) explains 孝具 as being able to fulfil the way of filial piety (能具孝道), and reads 敬父 as a copying error for 敬文, 'respect with proper form', which it takes as the separation between husband and wife. VM translates the Sibu text as it stands. The reading is doubtful.",
+   "夫婦之别: the proper separation of roles between husband and wife.",
+   "Legge 1875 (read today at https://archive.org/stream/lifeworksofmenci00mencuoft/lifeworksofmenci00mencuoft_djvu.txt, through a reader that returns short extracts) speaks of ‘the rich manifestation of the filial piety’ and, after it, of the respectful observance of the proprieties belonging to the separate functions of husband and wife, where VM has ‘filial piety, completeness and reverence for fathers’. Legge seems to take 具 as fullness of display and to follow a reading like the commentary's 敬文, which differs in sense from VM's. VM keeps its word-by-word reading of the Sibu characters, marked doubtful, because the emendation is a commentator's and not the text's."
+  ],
+  "c23-p26": [
+   "塗之人 tu zhi ren: literally 'a person on the road', that is, anyone at all.",
+   "理 li here is the pattern or principle in things; it is a different character from 禮 li, ritual."
+  ],
+  "c23-p27": [
+   "唯禹: 唯 is read as 雖 'even'."
+  ],
+  "c23-p28": [
+   "本夫仁義之可知之理可能之具: the other Wikisource text has 法正 after 仁義 and 可能 after 可知 here. The Sibu text is translated as it stands.",
+   "伏術 fushu: to submit oneself to a method or discipline.",
+   "參於天地 can yu tiandi: to stand as a third beside Heaven and Earth.",
+   "The sentence 故聖人者人之所積而致也 is cut by the passage break: its last character, the closing particle 也, opens passage 29."
+  ],
+  "c23-p29": [
+   "The 也 that opens this passage closes the last sentence of passage 28 and is not translated again here. The other Wikisource text has 矣 in its place (人之所積而致矣); the sense is the same."
+  ],
+  "c23-p30": [
+   "The Sibu words 可以爲禹然則塗之人能爲禹未必然也 differ from the other Wikisource text, which has 可以爲禹則然，塗之人能爲禹則未必然也. They are read as ‘that it is possible to become a Yu is so; that one is able to become a Yu is not necessarily so’.",
+   "然則未甞能相爲事也: the Sibu text has 然則 'then'; the other text has 然而 'yet', which the argument needs, and that sense is translated. The reading is doubtful.",
+   "工匠農賈: 工匠 is taken as one word, craftsmen; 農 farmers; 賈 merchants.",
+   "Legge 1875 (read today at https://archive.org/stream/lifeworksofmenci00mencuoft/lifeworksofmenci00mencuoft_djvu.txt, through a reader that returns short extracts) has ‘the mechanic, the farmer, and the merchant’, three trades, as VM has."
+  ],
+  "c23-p31": [
+   "Shun's answer runs on into passage 32."
+  ],
+  "c23-p32": [
+   "爵禄 juelu: noble rank and official salary."
+  ],
+  "c23-p33": [
+   "唯賢者爲不然: it is not certain whether these words close Shun's answer or begin Xunzi's own comment. The other Wikisource text closes the quotation before them.",
+   "知 zhi: knowledge or intelligence, the kind of mind each sort of man has.",
+   "若佚之以繩: 佚 is hard to construe here and is taken as 'drawn straight'. Yang Liang's commentary (on the Sibu pages and on the punctuated Wikisource page) says 佚 is like 引 'draw out', and that 佚以繩 speaks of straightness (言其直也); the English follows that gloss. The reading is doubtful.",
+   "諂 'flattering': the other Wikisource text has 謟 'doubtful, deceitful'. The Sibu reading is kept.",
+   "Legge 1875 (read today at https://archive.org/stream/lifeworksofmenci00mencuoft/lifeworksofmenci00mencuoft_djvu.txt, through a reader that returns short extracts) runs Shun's answer on to include ‘It is only in the case of men of the highest worth that it is not so.’ VM closes Shun's answer before these words, as the other Wikisource text does. Both readings are possible."
+  ],
+  "c23-p34": [
+   "母用: 母 is read as 毋, 'no', as the other Wikisource text (無) has it.",
+   "旁魄 pangpo: taken as 'broad, wide-ranging'.",
+   "大齊信焉: 齊 is hard to construe here and is taken as holding good faith in great regard. Yang Liang's commentary (on the Sibu pages and on the punctuated Wikisource page) glosses 大 as 重 'to value' and 齊信 as keeping strictly to good faith; 齊 is not given a word of its own in the English. The reading is doubtful.",
+   "廣解: perhaps 'many excuses' or 'wide evasions'. Yang Liang's commentary (on the punctuated Wikisource page, and with a variant form of 解 on the Sibu pages) glosses it as 廣自解說, making wide excuses for oneself, and says it means getting the better of others with words. The reading is still marked doubtful.",
+   "Legge 1875 (read today at https://archive.org/stream/lifeworksofmenci00mencuoft/lifeworksofmenci00mencuoft_djvu.txt, through a reader that returns short extracts) has ‘to attach importance to adherence to fidelity, and set little store by material wealth’ for the middle courage, and ‘to feel complacent in calamity, and always have plenty to say for himself’ for the lowest. Both agree in sense with VM's ‘holds good faith in great regard’ and ‘makes wide excuses’.",
+   "傀然 kuiran: great, towering."
+  ],
+  "c23-p35": [
+   "The bows, swords and horses are given by their Chinese names, which are not translated.",
+   "排㯳 paijing: a frame for straightening bows; 㯳 is taken as a form of 檠.",
+   "桓公 Duke Huan: Duke Huan of Qi, a leading ruler of the seventh century BC. The source gives 桓 here from a description in its character table only; it was not checked against the scan.",
+   "繁弱 and 鉅黍: Yang Liang's commentary (on the Sibu pages and on the punctuated Wikisource page 荀子/性惡篇) calls 繁弱 the bow of Fengfu (封父), citing the Zuozhuan. It takes 鉅 as 拒 and 黍 as a copying error for 來, giving 距來, a bow name it cites from the Shiji. The Sibu text is translated as it stands, and the name Jushu is marked doubtful.",
+   "大公 and 莊君: read as 太公 Taigong and Lord Zhuang. Yang Liang's commentary (on the Sibu pages and on the punctuated Wikisource page) takes the four swords 葱, 闕, 録 and 曶 as those of Duke Huan of Qi (齊桓公), Taigong of Qi (齊太公), King Wen of Zhou (周文王) and King Zhuang of Chu (楚莊王), and says that where the sword names come from is not known (皆未詳所出). This was not checked further.",
+   "文王 King Wen: King Wen of Zhou, father of the founder of the Zhou dynasty.",
+   "録: the other Wikisource text has 禄; the name is given as the Sibu text has it.",
+   "闔閭 Helü: king of Wu, a state on the lower Yangzi, in the late sixth century BC.",
+   "闔閭之干將莫邪鉅闕辟閭: the four names follow 闔閭之 and are taken as all his, and Legge 1875 (read today, address in the note below) also gives all four to Helü. Yang Liang's commentary, as the punctuated Wikisource page gives it, ties only 干將, 莫邪 and 巨闕 to Helü, says 辟閭 is not identified (辟閭未詳), and cites the Xinxu, where 辟閭 and 巨闕 are named together as fine swords.",
+   "𩦸: the character the source's character table gives; the other Wikisource text has 驥 ji, and it is read so.",
+   "騹 is read as 騏 qi, as Yang Liang's commentary (on the Sibu pages and on the punctuated Wikisource page) reads it (騹讀爲騏). The punctuated page divides the list into five names, 驊騮、騹、驥、纖離、緑耳, and VM follows it; the split of 騹 and 𩦸 into two horses is marked doubtful.",
+   "The horses: Yang Liang's commentary calls all of them names of King Mu of Zhou's eight horses (周穆王八駿名), notes that the Liezi has 赤驥 where this text differs, and takes 纖離 as the Liezi's 盜驪. The list of King Mu's eight horses from the Mu tianzi zhuan (穆天子傳) at https://zh.wikipedia.org/wiki/八駿, read today, has 驊騮, 綠耳, 赤驥 and 盜驪 among them.",
+   "造父 Zaofu: in tradition the charioteer of King Mu of Zhou.",
+   "千里 qianli: a thousand 里 (li). No modern figure is given, as no source read today gives the conversion.",
+   "前必有: the Sibu text has 前必有; the other Wikisource text has 必前有. The sense is the same.",
+   "Source note: The page types {{SKchar|3129}}, shown on the site as an image of a variant glyph; Module:SKchar (['3129']={nil, \"桓\"}) describes it as 桓, given here. Not checked against the scan image. The page types {{SKchar|3858}}; Module:SKchar (['3858']={\"𩦸\"}) displays it as 𩦸, given here.",
+   "Legge 1875 (read today at https://archive.org/stream/lifeworksofmenci00mencuoft/lifeworksofmenci00mencuoft_djvu.txt, through a reader that returns short extracts) speaks of ‘the fan-joh, the keu, and the shoo’ as the best bows of antiquity, which seems to take 鉅黍 as two names. VM takes 繁弱 and 鉅黍 as two names of two characters each, as the punctuated Wikisource text does (繁弱、鉅黍), and marks this doubtful. Legge counts eight horses (in the OCR text, ‘The Jiwa, the lew, the le, the kce, the seen, the lei, the lull, and the urli’), taking each character as a name; VM follows the punctuated Wikisource text in reading five names, and marks the split of 騹 and 𩦸 doubtful. Legge also has ‘a thousand le in one day’, as VM has."
+  ],
+  "c23-p36": [
+   "湯 Tang: in tradition the founder of the Shang dynasty.",
+   "靡 mi: literally rubbing or wearing; the influence of the people one lives among, which wears a person into shape. No single English word fits; 'the company one keeps' is used.",
+   "擇賢友: the Sibu text has 賢友 'worthy friends' here and 良友 'good friends' in the next sentence; the other Wikisource text has 良友 in both. The Sibu reading is kept."
+  ],
+  "c23-p37": [
+   "僞 here, in 詐僞, has its ordinary sense of falsehood, not the chapter's sense of deliberate effort.",
+   "傳 zhuan: a received text or saying. Which one is meant is not identified.",
+   "Legge 1875 (read today at https://archive.org/stream/lifeworksofmenci00mencuoft/lifeworksofmenci00mencuoft_djvu.txt, through a reader that returns short extracts) ends with the saying ‘If you do not know your son, look at his friends’ and the words ‘All is the influence of association!’ This agrees in sense with VM's ‘the company one keeps’."
+  ]
+ },
+ "extras": {
+  "c23-p01": {
+   "doubtMarks": 0
+  },
+  "c23-p02": {
+   "doubtMarks": 0
+  },
+  "c23-p03": {
+   "doubtMarks": 0
+  },
+  "c23-p04": {
+   "doubtMarks": 1
+  },
+  "c23-p05": {
+   "doubtMarks": 0
+  },
+  "c23-p06": {
+   "doubtMarks": 1
+  },
+  "c23-p07": {
+   "doubtMarks": 0
+  },
+  "c23-p08": {
+   "doubtMarks": 0
+  },
+  "c23-p09": {
+   "doubtMarks": 0
+  },
+  "c23-p10": {
+   "doubtMarks": 1
+  },
+  "c23-p11": {
+   "doubtMarks": 1
+  },
+  "c23-p12": {
+   "doubtMarks": 0
+  },
+  "c23-p13": {
+   "doubtMarks": 0
+  },
+  "c23-p14": {
+   "doubtMarks": 1
+  },
+  "c23-p15": {
+   "doubtMarks": 0
+  },
+  "c23-p16": {
+   "doubtMarks": 0
+  },
+  "c23-p17": {
+   "doubtMarks": 0
+  },
+  "c23-p18": {
+   "doubtMarks": 1
+  },
+  "c23-p19": {
+   "doubtMarks": 0
+  },
+  "c23-p20": {
+   "doubtMarks": 0
+  },
+  "c23-p21": {
+   "doubtMarks": 0
+  },
+  "c23-p22": {
+   "doubtMarks": 0
+  },
+  "c23-p23": {
+   "doubtMarks": 0
+  },
+  "c23-p24": {
+   "doubtMarks": 0
+  },
+  "c23-p25": {
+   "doubtMarks": 1
+  },
+  "c23-p26": {
+   "doubtMarks": 0
+  },
+  "c23-p27": {
+   "doubtMarks": 0
+  },
+  "c23-p28": {
+   "doubtMarks": 0
+  },
+  "c23-p29": {
+   "doubtMarks": 0
+  },
+  "c23-p30": {
+   "doubtMarks": 1
+  },
+  "c23-p31": {
+   "doubtMarks": 0
+  },
+  "c23-p32": {
+   "doubtMarks": 0
+  },
+  "c23-p33": {
+   "doubtMarks": 1
+  },
+  "c23-p34": {
+   "doubtMarks": 2
+  },
+  "c23-p35": {
+   "doubtMarks": 2
+  },
+  "c23-p36": {
+   "doubtMarks": 0
+  },
+  "c23-p37": {
+   "doubtMarks": 0
+  }
+ },
+ "glossary": [
+  {
+   "original": "性",
+   "reading": "xing",
+   "english": "nature, inborn nature",
+   "why": "Xunzi defines it himself (passages 4 and 5): what Heaven has made complete in us, what cannot be learnt or worked at. 'Nature' is kept throughout; 'human nature' is used only where the English needs it."
+  },
+  {
+   "original": "惡",
+   "reading": "e",
+   "english": "bad",
+   "why": "Chosen over 'evil' and kept throughout. Xunzi defines 惡 in passage 15 as being biased, dangerous, perverse and disorderly (偏險悖亂), the opposite of correct order and good government (正理平治). That is a claim about where untaught desires lead people in society, not about a wicked will or sin, which 'evil' suggests in modern English. 'Bad' also pairs plainly with 'good' for 善. Legge (1875) uses 'evil'. Where 惡 is the question word wu, 'where, how' (passages 9 and 16), a note says so. In 疾惡 (passage 1) it is wu, 'to hate', and in 惡願美 (passage 12) it means ugly; a note in each passage says so."
+  },
+  {
+   "original": "善",
+   "reading": "shan",
+   "english": "good",
+   "why": "The plain opposite of 惡; defined in passage 15 as correct, ordered, peaceful and well governed."
+  },
+  {
+   "original": "僞",
+   "reading": "wei",
+   "english": "deliberate effort",
+   "why": "Xunzi defines it in passage 5 as what can be learnt and done, worked at and achieved. 'Artifice' or 'factitious' (Legge) suggests something false, which is not his point. In passage 37, in the compound 詐僞, the character has its ordinary sense of falsehood, and a note says so."
+  },
+  {
+   "original": "情",
+   "reading": "qing",
+   "english": "feelings",
+   "why": "The likes, dislikes and desires people have by nature. 情性 qingxing is given as 'feelings and nature', and 性情 as 'nature and feelings', keeping the original order."
+  },
+  {
+   "original": "禮義",
+   "reading": "liyi",
+   "english": "ritual and rightness",
+   "why": "禮 li is ritual in the wide sense of rules of proper conduct; 義 yi is rightness, what is fitting. 'Rightness' is used, not 'righteousness', to avoid a religious tone. The pair is kept as a pair."
+  },
+  {
+   "original": "文理",
+   "reading": "wenli",
+   "english": "refinement and order",
+   "why": "The ordered, patterned form that ritual gives to conduct."
+  },
+  {
+   "original": "師法",
+   "reading": "shifa",
+   "english": "teachers and models",
+   "why": "Teachers and the standards they hand on. 'Models' is used so as not to confuse 法 here with law (法度, 法正)."
+  },
+  {
+   "original": "法度",
+   "reading": "fadu",
+   "english": "laws and standards",
+   "why": "The measures the sage kings set up beside ritual and rightness."
+  },
+  {
+   "original": "法正",
+   "reading": "fazheng",
+   "english": "law and correct standards",
+   "why": "Kept apart from 法度 so that a reader can see which word stands in the original."
+  },
+  {
+   "original": "化",
+   "reading": "hua",
+   "english": "transform, transformation",
+   "why": "Change worked on a person from outside, by teachers, ritual or government."
+  },
+  {
+   "original": "積",
+   "reading": "ji",
+   "english": "accumulate",
+   "why": "Xunzi's word for building up learning and effort over time; 積僞 is 'accumulated deliberate effort'."
+  },
+  {
+   "original": "治",
+   "reading": "zhi",
+   "english": "good order, good government",
+   "why": "One word in Chinese for a well-ordered person and a well-governed state; the English uses whichever the sentence needs. Its opposite 亂 luan is 'disorder'."
+  },
+  {
+   "original": "聖人 / 聖王",
+   "reading": "shengren / shengwang",
+   "english": "the sages / the sage kings",
+   "why": "Usual renderings; Xunzi uses both for the founders of ritual."
+  },
+  {
+   "original": "君子 / 小人",
+   "reading": "junzi / xiaoren",
+   "english": "gentleman / petty man",
+   "why": "Moral, not social, ranks here: the man formed by learning and the man who follows his desires."
+  },
+  {
+   "original": "恣睢",
+   "reading": "zisui",
+   "english": "unruly self-indulgence",
+   "why": "Doing as one pleases without restraint."
+  },
+  {
+   "original": "仁義",
+   "reading": "renyi",
+   "english": "humaneness and rightness",
+   "why": "仁 ren is given as 'humaneness', the care proper between people."
+  },
+  {
+   "original": "質 / 具",
+   "reading": "zhi / ju",
+   "english": "stuff / means",
+   "why": "The raw capacity to know and the equipment to act, which Xunzi says everyone has (passages 26 to 28)."
+  },
+  {
+   "original": "可以 / 能",
+   "reading": "keyi / neng",
+   "english": "possible, can / able",
+   "why": "Passages 29 to 31 turn on the difference between what it is possible for a person to do and what he is in fact able to do. 'Possible' and 'able' are kept apart there."
+  },
+  {
+   "original": "靡",
+   "reading": "mi",
+   "english": "the company one keeps",
+   "why": "Literally rubbing or wearing away: the influence of the people around one. No single English word fits."
+  },
+  {
+   "original": "知",
+   "reading": "zhi",
+   "english": "knowledge",
+   "why": "In passages 33 and 34, the kind of mind or intelligence each sort of man has."
+  },
+  {
+   "original": "勇",
+   "reading": "yong",
+   "english": "courage",
+   "why": "Plain rendering; Xunzi ranks it as highest, middle and lowest."
+  },
+  {
+   "original": "分",
+   "reading": "fen",
+   "english": "social divisions; distinction; to divide",
+   "why": "In passage 1 (犯分), the divisions of rank and role that ritual sets up. In 性僞之分 and 善惡之分 (passages 4, 5 and 15), the distinction between two things. In passage 12 (資財而分), the verb 'to divide'."
+  },
+  {
+   "original": "道",
+   "reading": "dao",
+   "english": "the Way; guidance; to follow",
+   "why": "The right way of conduct and government handed down from the sage kings (passages 3, 34 and 36). In passage 1 (禮義之道) it is the guidance that ritual and rightness give; in passage 3 (道禮義) it is the verb 'to follow'; in passage 8 (孝子之道) it is 'the way of the filial son', in lower case."
+  },
+  {
+   "original": "天",
+   "reading": "tian",
+   "english": "Heaven",
+   "why": "The order of nature that gives people what they are born with."
+  },
+  {
+   "original": "里",
+   "reading": "li",
+   "english": "li, a measure of distance",
+   "why": "Kept in the original (passage 35). No modern figure is given, as no source read today gives a conversion."
+  }
+ ],
+ "voices": "Xunzi's own argument, set against Mencius (孟子), whose claim that people's nature is good is quoted and answered several times.",
+ "source": {
+  "page": "https://zh.wikisource.org/wiki/荀子_(四部叢刊本)/卷第十七",
+  "revision": 2653250,
+  "scan": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan0316-楊倞-荀子-6-5.djvu",
+  "scanRevision": 1016997945,
+  "scanPages": "78-109",
+  "proofreading": "all 32 pages: level 1 未校对",
+  "fetched": "2026-11-25",
+  "scanPageRevisions": {
+   "78": 1095263,
+   "79": 1095264,
+   "80": 1095265,
+   "81": 1095266,
+   "82": 1095267,
+   "83": 1095268,
+   "84": 1095269,
+   "85": 1095270,
+   "86": 1095271,
+   "87": 1095272,
+   "88": 1095273,
+   "89": 1095274,
+   "90": 1095275,
+   "91": 1095276,
+   "92": 1095277,
+   "93": 1095278,
+   "94": 1095279,
+   "95": 1095280,
+   "96": 1095281,
+   "97": 1095282,
+   "98": 1095283,
+   "99": 1095284,
+   "100": 1095285,
+   "101": 1095286,
+   "102": 1095287,
+   "103": 1095288,
+   "104": 1095289,
+   "105": 2237620,
+   "106": 1095291,
+   "107": 1095292,
+   "108": 1095293,
+   "109": 1095294
+  }
+ }
+}

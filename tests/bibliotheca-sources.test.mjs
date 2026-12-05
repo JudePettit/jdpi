@@ -357,7 +357,20 @@ test('every work is on the shelf, every book on the shelf has links, and the wor
     assert.equal(l.wq, book(vols[0]).work.qid, `${l.work}: the work’s id is the shelf’s`);
   }
   const covered = new Set(FILE.links.flatMap(l => volumes(l.work)));
-  for (const b of SHELF.books) assert.ok(covered.has(b.slug), `${b.slug} has no links`);
+  // The books Claude translated (bibliotheca/scripts/translated.mjs), served from order step 4, have no source links
+  // yet. Each stays listed here only while it is in the index and still has none (the check below fails otherwise).
+  const NO_LINKS_YET = {
+    'diocletian-edict': 'source links for translated books are not made in step 4',
+    'suwar-al-kawakib-columbia-ms-or-442': 'source links for translated books are not made in step 4',
+    // on the shelf since the owner's decision of 5 December 2026
+    'xunzi-four-chapters': 'source links for translated books are not made in step 4',
+    'salt-and-iron-1': 'source links for translated books are not made in step 4',
+  };
+  for (const [slug, why] of Object.entries(NO_LINKS_YET)) {
+    assert.ok(SHELF.books.some(b => b.slug === slug), `${slug} is listed as having no links yet (${why}) but is not in the index: take it off the list`);
+    assert.ok(!covered.has(slug), `${slug} now has links: take it off NO_LINKS_YET`);
+  }
+  for (const b of SHELF.books) if (!(b.slug in NO_LINKS_YET)) assert.ok(covered.has(b.slug), `${b.slug} has no links`);
 });
 
 test('every chapter named as a source or a part is in that book, under that heading', () => {

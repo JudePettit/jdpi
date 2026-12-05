@@ -12,6 +12,7 @@ import { join } from 'node:path';
 import { stripBoilerplate, normalise, roman, sentenceCase, splitChapters } from '../bibliotheca/scripts/text.mjs';
 import { buildAliasIndex, tagText, tagBook, newStats, report, firstYear, fold, loadLake, TYPE_RANK, typeRank, choose } from '../bibliotheca/scripts/tag-terms.mjs';
 import { SHELF, shelfEntry, checkRights, checkEuRights, indexEntry, bookJson, BOOKS, INDEX, ROOT, MAX_BYTES, CACHE } from '../bibliotheca/scripts/shelf.mjs';
+import { servedTranslated } from '../bibliotheca/scripts/translated.mjs';
 import { bookRecord, splitWork, splitBook, titleCase, caseCounts, sourceFile, bookText } from '../bibliotheca/scripts/build-book.mjs';
 import { readEconlib, merge as mergeReadings, sourceOf, textWords, table as tableText, renumber, straightQuotes, scribble, checkAgainst, witnessWords, shelfWords, joinBroken } from '../bibliotheca/scripts/scan-text.mjs';
 import { tidyAlias } from '../lake/scripts/aliases.mjs';
@@ -831,11 +832,20 @@ test('built: every book whose source is cached is what the current scripts make 
 
 test('built: index.json lists the shelf with the counts of the book files, a work in volumes as one set', () => {
   assert.match(shelfIndex.generated, /^\d{4}-\d{2}-\d{2}T/);
-  assert.equal(shelfIndex.books.length, SHELF.length);
-  assert.deepEqual(shelfIndex.books.map(b => b.slug), SHELF.map(b => b.slug), 'shelf order');
+  // plus the books translated by AI and served from step 4: the Edict and the Fixed Stars, and the Xunzi and the Salt
+  // and Iron since the owner's decision of 5 December 2026
+  const served = servedTranslated().filter(t => existsSync(join(BOOKS, `${t.slug}.json`)));
+  assert.equal(shelfIndex.books.length, SHELF.length + served.length);
+  assert.deepEqual(shelfIndex.books.map(b => b.slug), [...SHELF.map(b => b.slug), ...served.map(t => t.slug)], 'shelf order, then the served translated books in translated.mjs order');
   assert.equal(shelfIndex.books[0].slug, 'the-prince', 'the page opens on the Prince when its address names no book');
+  for (const t of served) {
+    const book = read(join(BOOKS, `${t.slug}.json`)), row = shelfIndex.books.find(b => b.slug === t.slug);
+    assert.deepEqual(row, indexEntry(book), `${t.slug}: the row is the book's`);
+    assert.equal(row.translatorKind, 'ai', `${t.slug}: the row says the English is by AI`);
+  }
   for (const [e, book] of shelfBooks) {
     const row = shelfIndex.books.find(b => b.slug === e.slug);
+    assert.ok(!('translatorKind' in row), `${e.slug}: a shelf book's row has no translatorKind`);
     assert.deepEqual(row, indexEntry(book), `${e.slug}: the row is the book's`);
     assert.equal(row.terms, texts(book).reduce((n, p) => n + p.terms.length, 0));
     assert.equal(row.words, book.chapters.reduce((n, c) => n + c.words, 0));

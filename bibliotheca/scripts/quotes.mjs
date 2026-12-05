@@ -39,6 +39,8 @@ export function shelfParagraphs(dir = BOOKS) {
   for (const f of readdirSync(dir).filter(f => f.endsWith('.json')).sort()) {
     const book = JSON.parse(readFileSync(join(dir, f), 'utf8'));
     if (book.rights?.eu !== 'pd') continue;
+    // A book Claude translated (translated.mjs) is no source text: its English is VM's own, not a quotable original.
+    if (book.translator?.kind === 'ai') continue;
     for (const c of book.chapters || []) for (const p of c.paragraphs || []) {
       if (p.text) paras.push({ slug: book.slug, id: p.id, url: book.edition?.url || null, text: normalise(p.text) });
     }

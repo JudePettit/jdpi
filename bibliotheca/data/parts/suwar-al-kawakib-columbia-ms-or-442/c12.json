@@ -1,0 +1,470 @@
+{
+ "slug": "suwar-al-kawakib-columbia-ms-or-442",
+ "chapter": 12,
+ "lang": "fa",
+ "dir": "rtl",
+ "marks": "vm",
+ "pages": [
+  {
+   "n": 80,
+   "seg": 1,
+   "leafLabel": "f. 35v",
+   "leafMark": "[f. 35v]",
+   "canvas": 80,
+   "persian": "کواکب ممسک الاعنه و العنان نیز گویند\nو آن صورت مردی است بر پای ایستاده در پس حامل راس الغول میان ثریا و کواکب\nاکبر و بطلموس گفته است کواکب این صورت چهارده است کوکب اول آن روشنتر\nجنوبی است از دو کوکب متقارب که بر سر صورت اند و از قدر چهارم است دوم آن\nشمالی خردتر است ازیشان و از اول تا دوم زیاده از بدستی است و دوم از قدر پنجم است و بطلموس\nهم از قدر چهارم آورده و سیوم آن کوکب روشن بزرگ است که بر منکب چپ باشد بر کناره\nشرقی از مجره از قدر اول و اورا بر اسطرلاب نقش کنند و عیوق خوانند چهارم\nبر منکب راست است ⟨?دهم⟩ کوکبی روشن است از قدر دوم که در پس سیوم که روشن بزرگست\nمی آید و پنجم بر مرفق راست است از قدر پنجم و بطلموس از چهارم آورده و او مضعف\nاست چه نزدیک او کوکبی خرد است ملاصق او میان هر دو میان چهارم بچشم دیدار زیاده\nاز دو گز باشد و ششم در پس پنجم است از ⟨?سوی⟩ سوی مشرق بمقدار گزی و از قدر سوم است\nو بطلموس از اعظم چهارم آورده و هفتم بر مرفق چپ است از عیوق مایل ⟨?بمغرب⟩ زیادت\nاز گزی از قدر چهارمست و هشتم متقدم آن دو کوکب بیکدیگر نزدیک است که بر معصم\nچپ اند و نهم جنوبی تر است ازان هر دو میان ⟨?ان⟩ هر دو در چشم دیدار کمتر از بدستی باشد\nو هر دو از قدر چهارم اند و میان ایشان و هفتم مقدار گزی باشد بچشم دیدار ⟨?و⟩ هر دو از\nهفتم ⟨?بجنوب⟩ مایل اند و این سه کوکب بر میان مجره اند و دهم بر کعب چپ است بر کنار ⟨?غربی⟩\n⟨catchword: بر مجره⟩",
+   "table": null,
+   "catchword": "بر مجره",
+   "notes": [
+    "The table ends the Perseus table (its stars outside the figure), continued from image 79. Its title and the head «نامهای کواکب» are red; the total line is black, inside the frame. Then the red heading of the Holder of the Reins and fifteen lines of text.",
+    "Star-number column: in rows 1 and 2 stand faint grey-green marks; row 3 has none. Reader B read them as the letters ⟨?کز⟩ (27) and ⟨?کح⟩ (28), continuing the 26 Perseus stars of image 79; reader A took them, with marks near the right edge of the description column, for show-through of image 79. At three times enlargement the judge sees two small strokes in each cell, which could be letters or Persian figures (۲۷, ۲۸); not settled. They are not among the seven counted cells.",
+    "Magnitudes: the column is blank; the total line says all three are of the fifth. Reader A: Ulugh Beg (VizieR) gives Per 27, 28 and 29 all as 5. Reader B: VizieR J/A+A/544/A31/ptolema gives P 217 and P 218 as 5 and P 219 a magnitude field '7', probably its code for a nebulous star (not checked); if so, the page differs for the third star. Reported, not corrected.",
+    "Line 1 end (SETTLED after the third reading): reader A read a further word ⟨?دب⟩ after «کواکب»; reader B saw none; the third reader (blind, sure) sees the final ب of «کواکب» drawn out long to the margin with a small upturn and one short stroke above its tail, no dots, and nothing after it, so that the text runs «کواکب / اکبر» across the line break. Two of three readings agree: no word after «کواکب». «دب» is not on the page; the English supplies [Bear], which the sense needs. No control covers this sentence.",
+    "Line 4 (difference): the ink shows «خرد» and then «تراست»: «خردتر است ازیشان», 'the smaller of them'. Reader A read so (خردترست); reader B read «⟨?تر⟩ ⟨?دیگر⟩ است». A is right.",
+    "Line 7 (difference): the letters are clearly «دهم» ('tenth'), which makes no sense here; the sense wants «و هم» ('and also'), which reader B wrote in the Persian. Written as the letters show, marked ⟨?⟩, by rule 7; the English gives ⟨?too⟩.",
+    "Line 9 (two differences): «بچشم» (written «بحشم») is clear in the ink, as reader B read; reader A's «پنجم» is wrong. No و stands between «ملاصق او» and «میان»; reader B's added و is not on the page. «میان هر دو میان چهارم» is as written: 'and' before 'the fourth' is not on the page and is bracketed in the English.",
+    "Line 10 (difference): a group like «سوقی» or «نسوی» stands before «سوی مشرق», a repetition of سوی, as reader A read; reader B left it out. Marked ⟨?⟩ and translated once.",
+    "Line 11 (spelling and doubt): the word after «مایل» is written like «کمرب»; reader A read بمغرب, reader B ⟨?بغرب⟩. The judge sees a م in it, which fits بمغرب; the meaning ('to the west') is the same either way; kept ⟨?⟩. The next word ends «زیادت» (A) or «زیاد» (B); the same meaning.",
+    "Line 13 (difference): after «ازان هر دو» the ink has «میان», a small group like «ان», and «هر دو», as reader A read; no و before میان (reader B). The same meaning.",
+    "Line 14 (difference): the ordinal after «میان ایشان و» is written «نفتم», the same shape as «هفتم» at the start of line 15 which both readers read هفتم; it has more letters than «نهم». Reader B's هفتم is right; reader A's نهم is wrong. The sense agrees (the seventh is on the left elbow, the pair on the left wrist).",
+    "Line 15 (difference): the word before «مایل اند» is written «کنوب» or «کموب», with a و and no ر; this fits بجنوب (reader B) and not بمغرب (reader A, read by sense from line 11, where the word has ر). Kept ⟨?بجنوب⟩, 'southward'.",
+    "Red words in the text, translated without a colour mark: اول (line 2), دوم (3), و سیوم (5), و عیوق and چهارم (6), و پنجم (8), و ششم (10), و هفتم (11), و هشتم (12), و نهم (13), و دهم (15).",
+    "Names and glosses: Mumsik al-Aʿinna 'the one who holds the reins' and aʿinna the plural of ʿinān 'the reins' (Knobel 1917, vocabulary, Auriga, reader B's lines 41768 to 41770); 'Holder of the Reins' is the style sheet's fixed name. Ghūl 'goblin, demon, ghoul' (Knobel 1917, Perseus). Thurayyā 'Pleiades' (Knobel 1917, Taurus). Majarra 'the milky way' (Knobel 1917). ʿAyyūq: gloss wanted. The rest of the gloss 'Bearer of the … Head' has no named source: to be checked.",
+    "Vocabulary chosen in this batch (not on the fixed list): گز cubit; بدست span; مایل incline; بچشم دیدار / در چشم دیدار to the eye; مضعف doubled (the text explains it); ملاصق touching; معصم wrist; کعب ankle (Knobel 1917, 'the ankle bone'); کنار، کناره edge; اسطرلاب astrolabe.",
+    "Controls for the text (both readers): fourteen stars agrees with Ptolemy's Auriga P 220 to 233. Ptolemy's magnitudes quoted on the page (second star fourth, fifth star fourth, sixth greater fourth) agree with VizieR J/A+A/544/A31/ptolema (4, 4, 4b). The page's own magnitudes agree with Ulugh Beg (reader A).",
+    "EDITOR (northern section, 4 December 2026): The earlier part of this image (Persian lines 1 to 4: the end of the previous chapter, with its table and the judge's notes on the table and the page layout) is edited with the previous chapter."
+   ],
+   "joinsNext": true,
+   "overlapNote": "1 Persian line(s) already given under 11-perseus were removed here; the English is kept whole because its lines do not pair one to one with the Persian.",
+   "part": "b"
+  },
+  {
+   "n": 81,
+   "seg": 0,
+   "leafLabel": "f. 36r",
+   "leafMark": "[f. 36r]",
+   "canvas": 81,
+   "persian": "[f. 36r]\nبر مجره از اصغر قدر سیم و هشتم و نهم که متقارب اند بجنوب مایل است بمقدار چهار گز در چشم\nدیدار و این کوکب میان عیوق و دبران است و یازدهم کوکبی روشن بزرگ است\nدر پس دهم و بر کعب راست است از قدر دوم و بطلیموس مطلق از اعظم قدر سیوم آورده\nبا اکه از چهارم که بر منکب ایمن است و اورا از قدر دوم آورده و بزرگ ترست و این کوکب\nیعنی یازدهم بر طرف سرو شمالی ثور است و میان هر دو صورت مشترکست بعدش از دهم\nدر جانب مشرق مساوی بعد دهم باشد از هشتم و نهم که بیکدیگر نزدیک اند در معصم چپ اند\nو دوازدهم از یازدهم بشمال مایل است بمقدار گزی ⟨?و هم⟩ بچشم دیدار و با یازدهم و با پنجم که\nمضعف است و بر مرفق راست است بر خطی راست ماناست و از قدر ششم است و بر\nساق راست و بطلموس اورا از قدر پنجم شمرده و گفته بر پای تابه است که بر پای ⟨…⟩ است\nو سیزدهم در پس دوازدهم است و ازو بشمال مایل بقدر گزی و از قدر ششم است\nو بطلموس از پنجم شمرده هم در طول و هم در عرض او خطاست در کتاب بطلموس چه درجات\nاو در طول از درجات دوازدهم بیشتر آورده پس باید که از پس او باشد و نه چنین است بل در ⟨?پیش⟩\nاوست و باید که بعد ازو دوازدهم در چشم دیدار بیشتر از دوازدهم از یازدهم باشد\nو نه چنین است بل کمتر از آنست و او در موضع رکبه یعنی زانو یا حرقفه یعنی سر سرون است\nاز پای راست و اما چهاردهم را بطلموس گفته است در زیر پای چپ است\nاز قدر ششم و بحسب طول و عرضی که مجسطی آورده باید که بعدش از اکه بر پای چپ است\nکمتر از بدستی باشد چه تفاوت میان طول هر دو پنجاه دقیقه آورده و میان عرض هر دو ده دقیقه\nو مقدار یک گز بچشم دیدار میان دو کوکب که بر میان آسمان باشد از بزرگترین دایره\nکه بر کره افتد بدرجات دو درجه و ثلثی باشد بتقریب ⟨?و نزدیک⟩ کوکب دهم که بر پای\nچپ است هیچ کوکب نیست که نور بصر ⟨?ازو⟩ ادراک کند و میان پای چپ و معصم چپ کواکب بسیار است\nیعنی از قدر ششم که آنرا ذکر نکرده و در قطعه از آسمان که بر گرداگرد او باشد این صورت\nو سر دب اکبر و جدی و صورت ذات الکرسی و آن پاره آسمان است مانند بیابانی که بر آن\nپاره هیچ کوکب روشن نیست و نه هیچ کوکب که آنرا رصد کرده اند بیرون این دو که بر سر صورتند",
+   "table": null,
+   "margins": [
+    "⟨margin: pencil 36 at top left (the leaf mark)⟩",
+    "⟨margin: a «+»-like ink mark and a «||» stroke in the left margin; a dot beside line 17⟩"
+   ],
+   "notes": [
+    "The upper part of the page above line 1 is blank. No catchword (a recto). Line 1 continues image 80's catchword «بر مجره».",
+    "Red words, translated without a colour mark: و یازدهم (line 2), دوازدهم (7), و سیزدهم (10), چهاردهم (15).",
+    "Line 1: 'from' (از) is not written before «هشتم»; '[From]' in the English, not on the page. «بجنوب» checked by the judge: clear.",
+    "Line 3 (spelling): the ink has the ی tooth: «بطلیموس», as reader A read; kept (style sheet §1.2). «مطلق» 'without qualification' per the fixed list.",
+    "Line 4 (difference): the ink has «با اکه» (the scribe's آنکه), as reader A read, and «و بزرگ ترست» with و; reader B wrote «با آنکه» and «بزرگ تر است» without و. The meaning is the same. «ایمن» (right) is used here for راست.",
+    "Line 5: سرو 'horn' (Knobel 1917, vocabulary, both readers). Thawr: 'the Bull' (Knobel 1917, Taurus). Peters and Knobel 1915 describe Ptolemy's eleventh as 'in talo dextro communis cum Tauri cornu', as the page says.",
+    "Line 7 (NOT SETTLED after the third reading): after «گزی» stands a group of و, a tooth and a loop, then «بحشم» (بچشم). Reader A read «و هم» ('also'); reader B read «و ⟨?نیم⟩» ('and a half'), which would make the distance a cubit and a half; the third reader (blind, probable) read «وبه», that is و and به with one small rising loop, followed by «چشم» ('and by the eye'), and saw no second closed loop for «و هم». All three readings differ: kept ⟨?و هم⟩ and English ⟨?also⟩, with the three readings here. No control covers the word.",
+    "Line 8 (agreement checked): «ماناست» is clear in the ink ('it seems, it resembles'); reader A had marked it doubtful.",
+    "Line 9 (NOT SETTLED after the third reading): the word before the last «است» is written «بحده». Reader A left it unread; reader B read ⟨?نهاده⟩ ('put') by sense, but the letters have no alif and no ن tooth for that; the third reader (blind) reads the letters ⟨?بحده⟩ (an initial tooth with no dot seen, a ح-type head with no dot, د, final ه; the skeleton could also be بجده, بخده, نجده or تحده) and found no sure sense. All three differ and the third cannot tell the word: kept unread ⟨…⟩. pāy-tāba: 'the dress wound round the foot', Hyde 'fascia pedalis' (Knobel 1917, vocabulary, Auriga 12, both readers).",
+    "Line 12: the raised last word is read پیش by both readers (B doubtful); kept ⟨?پیش⟩, the other reading پس would contradict the argument.",
+    "Line 14 (difference): the ink plainly has «سرون», as reader A read. Reader B wrote «سرین» from Knobel 1917's note that Ulugh Beg explains حرقفه as «سر سرین»; that changes the letters from a control and is not kept (rule 7). The text glosses رکبه with زانو and حرقفه with «سر سرون» itself. sarūn: gloss wanted from a named source (Knobel 1917 p. 99, reader A, says al-Ṣūfī uses ḥarqafa and sarūn for Auriga 13).",
+    "Line 15, control (reader A): the page says Ptolemy put the fourteenth «در زیر پای چپ» (below the left foot); Peters and Knobel 1915 give Ptolemy's star 14 as 'Parva quae est supra sinistrum pedem' (above the left foot). Reported, not corrected.",
+    "Line 16 (difference): the ink has «اکه», as reader A read (B «آنکه»); the same meaning.",
+    "Line 17: «ده» is written small above «دقیقه» at the line end; read as part of the line by both readers and the judge.",
+    "Lines 11, 12 and 17, controls (both readers): VizieR J/A+A/544/A31/ptolema gives Aur 13 (P 232) at 56° 20′ against Aur 12 (P 231) at 56° 0′, so Ptolemy's thirteenth stands later in longitude, as the page says; Aur 14 (P 233) 50° 40′ +10° 20′ against Aur 10 (P 229) 49° 50′ +10° 10′ gives the 50′ and 10′ the page states. Peters and Knobel's note to P 233 records that al-Ṣūfī remarks on Ptolemy's erroneous position. Agree.",
+    "Line 19: «دردیک» is read و نزدیک by both readers; kept ⟨?و نزدیک⟩.",
+    "Line 20 (spelling, not meaning): after «نور بصر» the letters look like «ازا» or «ابزا»; reader A read ⟨?آنرا⟩, reader B ازو. Both give 'it' as the object; kept ⟨?ازو⟩. The line ends with «کواکب بسیار است» stacked at the line end; the «است» is there, as reader A read (B left it out).",
+    "Line 22: Dhāt al-Kursī, 'the Lady of the Chair' by the style sheet's fixed name. Jady («جدی») stands here beside the head of the Greater Bear, not as the zodiacal figure; gloss wanted. Dabarān: gloss wanted.",
+    "Magnitudes on this page agree with Ulugh Beg (reader A: Aur 10 = 3, 11 = 2, 12 = 6, 13 = 6) and Ptolemy's values the page quotes (11 greater third, 12 fifth, 13 fifth, 14 sixth) agree with VizieR J/A+A/544/A31/ptolema (3b, 5, 5, 6), both readers."
+   ],
+   "joinsNext": true,
+   "joinsPrevious": true
+  },
+  {
+   "n": 82,
+   "seg": 0,
+   "leafLabel": "f. 36v",
+   "leafMark": "[f. 36v]",
+   "canvas": 82,
+   "persian": "[f. 36v]\nو ذکر کردیم و درین پاره آسمان چندان کوکب است که بر نتوان شمرد از بسیاری و ⟨?انبوهی⟩\nو بهم درشدگی و درمیانه کوکبی چند است از قدر پنجم و ششم که عرب آنرا ⟨?خبا⟩ خواند یعنی خیمه\nپشمین از جهت آنکه بصورت خبا ماند و دو کوکب مذکور را که بر سر این صورتند ازجمله\nخبا شمرند و آن کوکب بزرگ روشن را که بر منکب ایسر است یعنی سیم عیوق خوانند\nو هفتم را که بر مرفق چپ است عنز یعنی ماده بز و آن دو کوکب بیکدیگر نزدیک را که بر معصم\nچپ اند جدیین یعنی دو بزغاله و بدین سبب عیوق را ⟨?عناز⟩ خوانند یعنی ⟨?بزدان⟩ و بعضی عیوق را\nهم عنز خوانند چه در بسیار مواضع با ثریا بهم ⟨?برآید⟩ و بدین سبب ابو ذویب ⟨?معرلی⟩ گفته است\nفَرَدَنْ والعیوق مُقعد رابی الضربا فوق ⟨?النظم⟩ لا ⟨?یتتلع⟩ معنی این بیت اینست\nکه ⟨?گورخران⟩ بآب آمدند در وقتی که ⟨?وقتی⟩ که عیوق مانند رقیب مقامران که در پس ایشان\nجهت دیدبانی و محافظت ایستاده باشد بر زبر پروین ایستاده بود و گردن راست\nبازمی کرد و جهت برخاستن یعنی از پروین دور نمیشد مانند کسی که رقیب دیگری باشد و او را\nعیوق ثریا هم خوانند و کوکب چهارم را که بر منکب راست است و دهم و یازدهم را که بر هر\nدو کعب اند توابع عیوق و ⟨?اعدام⟩ یعنی نشانهای او خوانند و اصحاب کتب انوا در اثنا\nحکایات از عرب بازگفته اند که میان عاتق ثریا و عیوق دو کوکب است در زیر مجره که ایشان را\n⟨?مرجف⟩ و برجیس خوانند ⟨?و آنجا⟩ هیچ کوکب نیست مگر ⟨?وهم⟩ که بر کعب چپ است ازین صورت\nو بیست و یکم که بر کعب راست است از صورت حامل راس الغول و در پس عنز و جدیین است\nبقدر دو گز و بیان نکرده اند که ازان دو کدام ⟨?مرجف⟩ است و کدام برجیس و اگر این دو کوکب\n⟨?مرجف⟩ و برجیس نیستند و کوکب دیگر است تاریک تنگ بهم نزدیک که میان\nایشان کمتر از بدستی باشد میان عاتق و عنز که\nبعدشان بهر دو متساوی است و بطلیموس\nذکر ایشان نکرده از جهت اکه از اقدار\n⟨?ششگانه⟩ خارج اند\nو صورت ممسک الاعنه\nاست\n⟨catchword: صورت ممسک⟩",
+   "table": null,
+   "margins": [
+    "⟨margin: a small red circle before the verse in line 8, and a smudged black mark in the right margin beside lines 8 and 9⟩",
+    "⟨margin: an ink blot in the left margin beside lines 13 and 14⟩"
+   ],
+   "catchword": "صورت ممسک",
+   "notes": [
+    "The upper part of the page is blank above line 1. From line 18 the lines shorten and the text tapers to a point; a closing «م»-like mark stands under «است» in line 24 and is not counted as a word. No leaf number is written; [f. 36v] is the verso of f. 36 (§7.4).",
+    "Line 1 (difference): the ink has «بر نتوان», as reader B read (A «بنتوان»); the same meaning. «انبوهی» is written «ابوهی» with one tooth; kept ⟨?انبوهی⟩ ('crowding').",
+    "Line 2 (difference): the ink has «و بهم درشدگی و درمیانه», as reader B read ('their running into one another'); reader A's «و هم درشتی و در میانه» ('and also their coarseness') is wrong.",
+    "Line 2 (SETTLED after the third reading): after «آنرا» reader A read «خبا», reader B «اخبا» (Akhbā) with a further alif; the third reader (blind) sees after «آنرا» (its ن dot run over, looking like «ابزا») only a ح/ج/خ head, one tooth and an alif, no further alif, and no dot clearly above or below the head. Two of three readings agree on the letters خبا without the extra alif. The dot of خ is not seen (the third reader reads the skeleton «حبا»; the gloss «یعنی خیمه» points to خبا), so the word stays ⟨?خبا⟩, the form of lines 3 and 4. «خواند» is written with one ن, as reader A read; kept as the scribe's spelling.",
+    "Line 3 (difference): the first word has a dot below and three above: «پشمین» ('woollen'), as reader B read; reader A's «نشیمن» ('dwelling') is wrong. The text itself explains the name: «خیمه پشمین», 'a woollen tent'.",
+    "Line 4: «عیوق» is overlined in red; translated without a colour mark. «ایسر» (left) is used here for چپ.",
+    "Lines 5 and 6: the text itself gives the meanings of ʿAnz ('she-goat') and Jadyayn ('two kids').",
+    "Line 6 (difference): the word after «یعنی» ends in a clear ن bowl: «بردان», as reader A read (⟨?بزدان⟩); reader B read «بزدار» ('goat-keeper') by sense, reading the final ن as ر. Kept ⟨?بزدان⟩; gloss wanted. «⟨?عناز⟩» is written «عنا» with a short undotted final stroke; both readers read عناز, doubtful.",
+    "Line 7 (SETTLED by the majority of readings, still doubtful): readers A «برآید» and B ⟨?برآید⟩ ('rises') agree; the third reader (blind, probable) reads «برآمد» ('rose'): a tooth joined to ر, a free alif with no madda seen, a small closed loop (م) and a final د, with no second tooth for a ی; the judge, at two and a half times enlargement, also saw a small closed loop after the alif. By the rule two of three independent readings decide, so «برآید» is written, marked ⟨?برآید⟩ because B was unsure and because the third reader and the judge both see برآمد. The meaning changes only in tense. No control covers the word.",
+    "Line 7: the poet's name is written «ابو ذوب» (read ذویب, Abū Dhuʾayb, by both readers) and the next word has the letters «معرلی» with a clear ل; reader A read ⟨?معربی⟩. Kept as the letters show, ⟨?معرلی⟩, unexplained: no identification is offered here.",
+    "Line 8: the verse is red Arabic with vowel marks. The first word is «فَرَدَنْ» with no و, as reader A read (B ⟨?فوردن⟩). ⟨?النظم⟩ and ⟨?یتتلع⟩ are doubtful in the shapes for both readers. «معنی این بیت اینست» is black, its end raised. The English of the verse is VM's own tentative rendering, marked doubtful, guided only by the Persian explanation the page gives; no source was used for the Arabic words.",
+    "Line 9 (difference): after «در وقتی که» the ink repeats a group like «فرقی» or «وقی» and «که», as reader A read; reader B left it out. Marked ⟨?وقتی⟩ and translated once. «گورخران» is written «کوخران» (the ر of گور not written); kept ⟨?گورخران⟩ ('wild asses').",
+    "Line 10: Parvīn is the Persian word the explanation uses in place of the Pleiades; gloss wanted from a named source.",
+    "Line 11 (difference): the ink has «بازمی کرد و جهت», with و, as reader B read (A without و). The half-verse ends «لا ⟨?یتتلع⟩» ('not …'), while the explanation says the star was stretching its neck: reported (reader B), not changed.",
+    "Line 13: the letters are clearly «اعدام» (both readers, judge); the text's own gloss «نشانها» ('tokens') suggests اعلام. Written as the letters show, marked ⟨?⟩. After «نشانها» a small mark like ی stands before «او»: «نشانهای او», as reader B read (A «نشانها او»); the same meaning. «انوا» is written without hamza.",
+    "Lines 15, 17 and 18 (SETTLED after the third reading): reader A read «مرجف», reader B «مرحف»; the third reader (blind, probable) reads ⟨?مرجف⟩ in all three places: in line 15 one dot stands below the word under the tail, which fits the dot of ج set off to the left, and the ف has its dot above; in lines 17 and 18 the skeleton is the same and the dot under the head is not clear. Two of three readings agree on مرجف. The dots decide between two names (§1.3) and the third reader was not sure: kept ⟨?مرجف⟩ in all three places; Murjif, vowels uncertain; gloss wanted for it and for Birjīs. No control covers the name.",
+    "Line 15 (NOT SETTLED after the third reading): the word after «خوانند» is written like «والحا» or «وانحا». Reader A read «والحق» ('in truth'), reader B «و آنجا» ('and there'); the third reader (blind, probable) reads «والا» ('and otherwise'): و, a free alif, then the lam-alif ligature whose crossed curl looks like «لحا», followed by «هیچ». The judge had seen it end in an upright like alif, not in the bowl of ق. All three readings differ: kept ⟨?و آنجا⟩ and the English ⟨?And there⟩, with the three readings here. No control covers the word.",
+    "Line 15: the letters after «مگر» are «وهم» (both readers, judge); the sense, the star on the left ankle of this figure, wants «دهم» ('tenth'), as on image 80 line 15. Written as the letters show, marked ⟨?⟩.",
+    "Line 16 (difference): after «حامل راس الغول» the ink has «و در پس» (پس written «نس»), «عنز» (written «عنر») and «و جدیین» (written «وحدین»), then «است» raised: reader A's reading «و در پس عنز و جدیین است» is right; reader B left two words unread and read «نفس». The 'twenty-first' is the twenty-first star of Perseus; not tested against a control.",
+    "Line 18: «تنگ» written «تنک»; the singular «کوکب» with «بهم نزدیک» ('near each other') is as written; '[group]' in the English is not on the page.",
+    "Line 19 (difference): the line ends «میان عاتق و عنز که», as reader A read; reader B's «عیوق ⟨…⟩» is wrong.",
+    "Lines 20 and 21 (spelling): «بطلیموس» with the ی tooth and «اکه» for آنکه, as reader A read.",
+    "Line 22: a long run of teeth before «گانه»: reader A counted one too many for ششگانه (⟨?ششتگانه⟩), reader B read ششگانه; the judge cannot count the teeth surely. Kept ⟨?ششگانه⟩ ('six'); the meaning is the same.",
+    "Line 24: «این» ('this') is not on the page: '[this]' in the English.",
+    "Names: ʿAyyūq Thurayyā, Tawābiʿ ʿAyyūq and ʿĀtiq Thurayyā are written without ال and are transliterated without al- (§4.3). Anwāʾ, ʿĀtiq, Tawābiʿ, Birjīs, Parvīn: gloss wanted.",
+    "Controls: none of the controls in control/ covers the Arab star lore of this page; nothing tested."
+   ],
+   "joinsPrevious": true
+  },
+  {
+   "n": 83,
+   "seg": 0,
+   "leafLabel": "f. 37r",
+   "leafMark": "[f. 37r]",
+   "canvas": 83,
+   "persian": "[f. 37r]\nصورت ممسک الاعنه چنانکه بر کره بینند",
+   "table": null,
+   "picture": {
+    "description": "Below the red caption a standing man is drawn in ink and painted: a tall yellow cap with a brown fur brim, a cream knee-length tunic with a crossed collar, a red sash, and green boots, the feet set apart. The hand on the viewer's right raises a staff ending in a round knob; the other hand at the waist holds two long brown reins that loop down between the legs. Red star dots are set on the body (shoulders, arms, waist, knees, shanks, feet); they were not counted. The face is covered by a dark wash. This is the globe view; image 84 is its mirror image."
+   },
+   "margins": [
+    "⟨margin: pencil 37 at top left (the leaf mark)⟩"
+   ],
+   "notes": [
+    "The caption is red; translated without a colour mark. No catchword (a recto). The two readers agree word for word.",
+    "The dark wash over the face may be later defacement or discoloured paint; the picture does not show which. No label besides the caption."
+   ]
+  },
+  {
+   "n": 84,
+   "seg": 0,
+   "leafLabel": "f. 37v",
+   "leafMark": "[f. 37v]",
+   "canvas": 84,
+   "persian": "[f. 37v]\nصورت ممسک الاعنه چنانکه بر آسمان بینند\n⟨catchword: جدول کواکب ممسک⟩",
+   "table": null,
+   "picture": {
+    "description": "The same man as on image 83, in the same dress and colours (yellow cap with a brown fur brim, cream tunic, red sash, green boots), drawn as its mirror image: the staff with its round knob is raised in the hand on the viewer's left, and the other hand at the waist holds the brown reins that loop between the legs. Red star dots on the body; they were not counted. The face is again darkened."
+   },
+   "catchword": "جدول کواکب ممسک",
+   "notes": [
+    "The caption is red; translated without a colour mark. The two readers agree word for word.",
+    "The catchword «جدول کواکب ممسک», slanting at the foot, bottom left, leads to the table of the Holder of the Reins on image 85 (outside this batch)."
+   ]
+  },
+  {
+   "n": 85,
+   "seg": 0,
+   "leafLabel": "f. 38r",
+   "leafMark": "[f. 38r]",
+   "canvas": 85,
+   "persian": "[f. 38r]\n{جدول کواکب ممسک الاعنه بزیادت ⟨?مب⟩ بر آنچه مجسطی است}\nسرستون‌ها (از راست به چپ): ⟨blank⟩ | {نامهای کواکب} | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 1] ⟨blank⟩ | جنوبی ترین آن دو کوکب که بر سر صورت است | ب ⟨?ه/یه⟩ ب | ⟨blank⟩ | ل ۲ | ⟨blank⟩ | خ ر\n[row 2] ⟨blank⟩ | شمالی ترین همان دو کوکب و این کوکب بالای سر است | ب ⟨?ه⟩ ب | ⟨blank⟩ | ⟨?ل⟩ ⟨?ه⟩ | ⟨blank⟩ | خ ر\n[row 3] ⟨blank⟩ | انکه بر منکب چپ است و اوست | ب ز مب | ⟨blank⟩ | ⟨?ک⟩ ل | ⟨blank⟩ | خ د\n[row 4] ⟨blank⟩ | انکه بر منکب راست است عیوق (سرخ) | ب ⟨?ه⟩ لب | ⟨blank⟩ | ⟨?ک⟩ ۲ | ⟨blank⟩ | خ ر\n[row 5] ⟨blank⟩ | انکه بر مرفق راست است | ب ⟨?ک/ح⟩ نب | ⟨blank⟩ | ⟨?ط/ک⟩ ⟨?د/ه⟩ | ⟨blank⟩ | خ د\n[row 6] ⟨blank⟩ | انکه بر معصم راست است | ب ⟨?ط⟩ ⟨?ب⟩ | ⟨blank⟩ | ⟨?یه⟩ ⟨?ه⟩ | ⟨blank⟩ | خ د\n[row 7] ⟨blank⟩ | انکه بر مرفق چپ است | ب ⟨?ک⟩ ⟨…⟩ | ⟨blank⟩ | ⟨?ز/ح⟩ ⟨?ک/ع⟩ | ⟨blank⟩ | خ د\n[row 8] ⟨blank⟩ | کوکب تالی ازان دو که بر معصم چپ ⟨?اند⟩ و ⟨?اینها را⟩ ⟨?جدیین⟩ (سرخ) خوانند | ب ⟨?ح⟩ مب | ⟨blank⟩ | ک م | ⟨blank⟩ | خ ر\n[row 9] ⟨blank⟩ | کوکب متقدم از همان دو کوکب | ب ⟨?که⟩ ⟨?ب⟩ | ⟨blank⟩ | ⟨?یح⟩ ۲ | ⟨blank⟩ | خ ر\n[row 10] ⟨blank⟩ | انکه بر کف چپ است | ب ⟨?ک⟩ ⟨?ب⟩ | ⟨blank⟩ | ⟨?یح⟩ ⟨?۲⟩ | ⟨blank⟩ | خ ر\n[row 11] ⟨blank⟩ | انکه بر کعب راست است و او مشترک است با قرن شمالی ثور | ب ح ⟨?لب⟩ | ⟨blank⟩ | ⟨?یب⟩ ⟨blank⟩ | ⟨blank⟩ | ل ر\n[row 12] ⟨blank⟩ | انکه در جانب شمال است از لفافه که بر پای چپ است یعنی ⟨?پای تابه⟩ | ب ح مب | ⟨blank⟩ | ح ل | ⟨blank⟩ | ه د\n[row 13] ⟨blank⟩ | انکه ازو شمالی تر است و او بر حرقفه است یعنی سر سرون | ب ط ب | ⟨blank⟩ | ⟨?ط/ک/یح⟩ ⟨?ن/blank⟩ | ⟨blank⟩ | خ د\nجمله سیزده کوکب است ازان جمله از قدر اول ⟨blank⟩ و از دوم ⟨blank⟩ و از سیم ⟨blank⟩ و از چهارم ⟨blank⟩ و از پنجم ⟨blank⟩ و از ششم ⟨blank⟩",
+   "table": {
+    "rows": [
+     {
+      "n": "[row 1]",
+      "persian": "جنوبی ترین آن دو کوکب که بر سر صورت است",
+      "english": "the southernmost of the two stars which are on the head of the figure",
+      "cells": [
+       "ب",
+       "⟨?ه/یه⟩",
+       "ب",
+       "⟨blank⟩",
+       "ل",
+       "۲",
+       "⟨blank⟩",
+       "خ",
+       "ر"
+      ],
+      "longitude": "ب ⟨?ه/یه⟩ ب → 2s ⟨?5 or 15⟩° 2′",
+      "latitude": "ل ۲ → 30° 0′",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "خ ر",
+      "note": "Longitude degrees disputed: A ⟨?یه⟩ (15), changed by A after the control test because of a short upright seen at the right of the loop; B ه (5). At eight times enlargement the loop carries a small raised bump at its upper right, lower than a full tooth: it may be the ی of یه or only the pen entering the loop. Not settled; third reading. Latitude and last column: both readers and the picture agree. Control: Ptolemy + 12° 42′ = 2s 15° 12′, latitude +30° 0′ (VizieR J/A+A/544/A31/ptolema, P 220, as both readers give it). Latitude agrees; longitude minutes ب (2) against the control's 12, and degrees agree only if the group is یه. THIRD READING (places 1 and 2). Degrees: a short level stroke running into a small closed loop, with no tooth or dot: 15 (یه) if the stroke is ی, 5 (ه) if it is a lead-in or the sign stroke; the third reader cannot tell. Three readings: A ⟨?یه⟩ 15, B ه 5, third 5 or 15. Stays ⟨?ه/یه⟩. Minutes: one separate short stroke with a slight down-turn, no second tooth: ب (2), probable. A, B and the third agree: SETTLED ب (2). Control (P 220, 2s 15° 12′): the settled minutes, 2, differ from the control's 12; reported, not changed."
+     },
+     {
+      "n": "[row 2]",
+      "persian": "شمالی ترین همان دو کوکب و این کوکب بالای سر است",
+      "english": "the northernmost of the same two stars, and this star is above the head",
+      "cells": [
+       "ب",
+       "⟨?ه⟩",
+       "ب",
+       "⟨blank⟩",
+       "⟨?ل⟩",
+       "⟨?ه⟩",
+       "⟨blank⟩",
+       "خ",
+       "ر"
+      ],
+      "longitude": "ب ⟨?ه⟩ ب → 2s ⟨?5 or 15⟩° 2′",
+      "latitude": "⟨?ل⟩ ⟨?ه⟩ → ⟨?30° 5′, or one group له, 35° with minutes blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "خ ر",
+      "note": "Both readers read the same letters, ل and a loop; A takes them as one group له (35°, minutes blank), B as two, ل ه (30° 5′). On the enlargement the foot of ل runs into the loop, but this scribe also joins ک to ل in row 3, which both read as two groups. The ink cannot decide the division; third reading. «بالای» is written run on into «سر» («بالاوسر», B). Control: 2s 15° 2′, latitude +31° 50′ (P 221). Longitude degrees (5 against 15) and latitude disagree; reported, not changed. THIRD READING (places 3 and 4). Longitude degrees: a short level stroke standing apart, then a small closed loop (ه): 5, or 15 only if the stroke is ی; the third reader cannot tell. A and B read ه (5), taking the stroke as the sign ب; the third reader saw no separate sign letter in any longitude cell of this page (see the THIRD READING note below). Not settled: written ⟨?ه⟩, 5 or 15. Latitude: the third reader sees an upright ل whose foot runs without a gap into a small loop with a tail (ه; و is possible by shape, giving 36 or 30° 6′), so one group له (35) as written, but cannot tell the division. Three readings: A له, 35°, minutes blank; B ل ه, 30° 5′; third له probable, the division cannot tell. Stays ⟨?⟩. Control (P 221, 2s 15° 2′, +31° 50′): neither reading of the latitude agrees; reported."
+     },
+     {
+      "n": "[row 3]",
+      "persian": "انکه بر منکب چپ است و اوست",
+      "english": "the one which is on the left shoulder, and it is",
+      "cells": [
+       "ب",
+       "ز",
+       "مب",
+       "⟨blank⟩",
+       "⟨?ک⟩",
+       "ل",
+       "⟨blank⟩",
+       "خ",
+       "د"
+      ],
+      "longitude": "ب ز مب → 2s 7° 42′",
+      "latitude": "⟨?ک⟩ ل → ⟨?20, 22 or 24⟩° 30′",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "خ د",
+      "note": "A gap follows «و اوست»; the red «عیوق» stands at the left end of row 4's band and probably completes this row (\"and it is ʿAyyūq\"), but it is given where it is written (row 4). The degree letter is ر-shaped; ر (200) is impossible and both read ز (7). Last column: A «خ ر», B «خ د»; on the enlargement the second letter turns up to the left on the line, unlike the ر of rows 1, 2 and 4, which falls below it: د, B right. Control: 2s 7° 42′, latitude +22° 30′ (P 222). Longitude agrees; latitude degrees (both read ک, 20) disagree with 22: third reading. THIRD READING (place 5). ک (20) sure, with a small curled hook at its left end, closer to the open hook of د than to ب, and a short upright at the right that seems to be the head of the ک: 22 (کب), 24 (کد), or 20 if the curl is a zero hook in the minutes place; the third reader cannot tell. Three readings: A ک 20, B ک 20, third 20, 22 or 24. Not settled: written ⟨?ک⟩, 20 as A and B read it, 22 and 24 possible. Control (P 222, +22° 30′): the control's 22 is one of the third reader's possibilities; it is not taken, because a control never supplies a reading."
+     },
+     {
+      "n": "[row 4]",
+      "persian": "انکه بر منکب راست است عیوق (سرخ)",
+      "english": "the one which is on the right shoulder. ʿAyyūq (red)",
+      "cells": [
+       "ب",
+       "⟨?ه⟩",
+       "لب",
+       "⟨blank⟩",
+       "⟨?ک⟩",
+       "۲",
+       "⟨blank⟩",
+       "خ",
+       "ر"
+      ],
+      "longitude": "ب ⟨?ه⟩ لب → 2s ⟨?5 or 15⟩° 32′",
+      "latitude": "⟨?ک⟩ ۲ → ⟨?20⟩° 0′",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "خ ر",
+      "note": "Latitude degrees disputed: A ⟨?ط⟩ (9), B ⟨?ک⟩ (20). At eight times enlargement the letter is a closed, filled loop with a stroke rising from it, like the ط of the longitudes of rows 6 and 13 and unlike the open slanting ک of rows 3 and 8; the judge leans to ط, but the ink is not sure enough to overrule B, and the control has 20: third reading. The degree letter of the longitude is a medial ه drawn as two small loops (both readers). Control: 2s 15° 32′, latitude +20° 0′ (P 223). Longitude degrees (5 against 15) disagree, minutes agree; both readers agree on ه, so the degrees go to the third reader too. THIRD READING (places 6 and 7). Longitude degrees: a separate short level stroke, then a double loop (the medial ه; ص by shape): 5, or 15 if the stroke is ی; the third reader cannot tell. A and B ه (5): not settled, written ⟨?ه⟩, 5 or 15. Latitude degrees: a dark slanting ک with its base and, after a small gap, a little hook like the figure ۲ in the minutes place (the zero sign): ک, 20, probable. B ⟨?ک⟩ and the third agree against A ⟨?ط⟩: SETTLED ک (20), still written ⟨?ک⟩ because B was unsure. Control (P 223, 2s 15° 32′, +20° 0′): the settled latitude agrees with the control. The longitude degrees agree with the control's 15 only if the stroke is ی; reported."
+     },
+     {
+      "n": "[row 5]",
+      "persian": "انکه بر مرفق راست است",
+      "english": "the one which is on the right elbow",
+      "cells": [
+       "ب",
+       "⟨?ک/ح⟩",
+       "نب",
+       "⟨blank⟩",
+       "⟨?ط/ک⟩",
+       "⟨?د/ه⟩",
+       "⟨blank⟩",
+       "خ",
+       "د"
+      ],
+      "longitude": "ب ⟨?ک/ح⟩ نب → 2s ⟨?20 or 8⟩° 52′",
+      "latitude": "⟨?ط/ک⟩ ⟨?د/ه⟩ → ⟨?9 or 20⟩° ⟨?4 or 5⟩′",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "خ د",
+      "note": "Longitude degrees: A ⟨?ک⟩ (20), B ⟨?ح⟩ (8). The enlargement shows a tall stroke slanting up to the right from the base, which looks more like ک than this scribe's ح (a hooked 2 with a top stroke, as in row 12); not sure, third reading. Minutes ش-shaped, read نب (52) by both, as the sheet directs. Latitude: the first letter is the same closed loop with a rising stroke as in row 4 (A ط, B ک); the second is a small open hook (A د, 4; B ه, 5); third reading for both. Last column: A «خ ر», B «خ د»; the picture shows د, B right. Control: 2s 13° 52′, latitude +15° 15′ (P 224). Minutes agree; degrees and latitude disagree. THIRD READING (places 8, 9 and 10). Longitude degrees: from the right a short level stroke, a short stroke rising at a slant (this scribe's ک, or the tooth that begins ن), a small tooth and the ش-shaped minutes: 2 or 10 (the level stroke alone) or 20 (ک); the third reader cannot tell. Three readings: A ⟨?ک⟩ 20, B ⟨?ح⟩ 8, third 2, 10 or 20. Stays ⟨?ک/ح⟩. Latitude degrees: a slanting ک whose foot carries a dark filled closed loop: 25 (که), or 20 (ک) if the loop is a separate م; cannot tell. Three readings: A ط 9, B ⟨?ک⟩ 20, third 25 or 20. Stays ⟨?ط/ک⟩. Latitude minutes: a small open loop at the far left (ه, د or the zero hook), or 40 if the dark loop above is م; cannot tell. Three readings: A د 4, B ⟨?ه⟩ 5, third 5, 4, 0 or 40. Stays ⟨?د/ه⟩. Control (P 224, 2s 13° 52′, +15° 15′): no reading agrees."
+     },
+     {
+      "n": "[row 6]",
+      "persian": "انکه بر معصم راست است",
+      "english": "the one which is on the right wrist",
+      "cells": [
+       "ب",
+       "⟨?ط⟩",
+       "⟨?ب⟩",
+       "⟨blank⟩",
+       "⟨?یه⟩",
+       "⟨?ه⟩",
+       "⟨blank⟩",
+       "خ",
+       "د"
+      ],
+      "longitude": "ب ⟨?ط⟩ ⟨?ب⟩ → 2s ⟨?9⟩° ⟨?2⟩′",
+      "latitude": "⟨?یه⟩ ⟨?ه⟩ → ⟨?15⟩° ⟨?5⟩′",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "خ د",
+      "note": "An ink blot lies on the latitude. Latitude degrees: A ه (5), B ⟨?یه⟩ (15); the right-hand letter has an entry stroke that may be a ی tooth; not settled, third reading. The minutes letter is blotted (B: م, 40, is possible). Last column: A «خ ر», B «⟨?خ د⟩»; the picture shows د, B right. Control: 2s 15° 32′, latitude +13° 20′ (P 225). Longitude and latitude disagree; the longitude as read, 2s 9° 2′, is the control's value for star 13 (row 13 here reads the same). THIRD READING (places 11, 12 and 13). Longitude: the third reader sees a short stroke with a slight downward curl running into a flat closed loop (ه), then a tall upright with a base running left, ل + ب = لب (32), probable (ط, giving طب 11, if its foot closes); degrees 5, or 15 if the curled stroke is ی, cannot tell. A and B read ط ب (9° 2′). The third reading differs in both groups and cannot tell the degrees: not settled, written ⟨?ط⟩ ⟨?ب⟩, with the three readings here (A and B 9° 2′; third 5° or 15° 32′). Latitude degrees: a short stroke or tooth joined to a small loop, یه (15), probable. B ⟨?یه⟩ and the third agree against A ⟨?ه⟩ (5): SETTLED یه (15), still written ⟨?یه⟩ because B was unsure. Latitude minutes: a dark blot with a short rising stroke; a ک (20) may lie under it; not read by the third reader. Three readings: A ⟨?ه⟩ 5, B ⟨?ه⟩ 5 (perhaps م 40), third unread. Stays ⟨?ه⟩. Control (P 225, 2s 15° 32′, +13° 20′): the settled latitude degrees, 15, differ from the control's 13; reported, not changed. The third reader's longitude, 15° 32′ if the stroke is ی, would agree with the control; reported, not taken."
+     },
+     {
+      "n": "[row 7]",
+      "persian": "انکه بر مرفق چپ است",
+      "english": "the one which is on the left elbow",
+      "cells": [
+       "ب",
+       "⟨?ک⟩",
+       "⟨…⟩",
+       "⟨blank⟩",
+       "⟨?ز/ح⟩",
+       "⟨?ک/ع⟩",
+       "⟨blank⟩",
+       "خ",
+       "د"
+      ],
+      "longitude": "ب ⟨?ک⟩ ⟨…⟩ → 2s ⟨?20⟩° ⟨…⟩",
+      "latitude": "⟨?ز/ح⟩ ⟨?ک/ع⟩ → ⟨?7, 8 or 3⟩° ⟨?20, 0 or unread⟩′",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "خ د",
+      "note": "Longitude: faint dotted marks stand in the minutes place; unread by both and by the judge. Latitude: the first letter is a stroke slanting down to the left with a dot above (A ز, 7; B ح, 8, \"dotted like خ\"); the second is a cup open upward with a rising tail (A ک, 20; B unread, \"like ع\", which cannot be minutes). Neither is settled by the enlargement: third reading. Last column: A «خ ر», B «خ د»; the picture shows د, B right. Control: 2s 4° 42′, latitude +20° 40′ (P 226). All disagree. THIRD READING (places 14 to 17). Longitude degrees: a level stroke ending at the left in a small open hook turned up (this scribe's د): 4, or 14 (ید) if the stroke is ی; cannot tell. Three readings: A ک 20, B ⟨?ک⟩ 20, third 4 or 14. Not settled: written ⟨?ک⟩. Longitude minutes: only faint specks and a short curved stroke; unread by all three readers. Stays ⟨…⟩. Latitude degrees: a hook open to the left with a tail and a dot above (خ, 600, is impossible): ح (8) or ج (3); cannot tell; no ک is seen. Three readings: A ز 7, B ⟨?ح⟩ 8, third 8 or 3. Stays ⟨?ز/ح⟩. Latitude minutes: a larger hook with a long tail sweeping left, ع-shaped: the zero hook (0) or ح/ج (8 or 3); nothing like م; cannot tell. Three readings: A ک 20, B unread, third 0, 8 or 3. Stays ⟨?ک/ع⟩. Control (P 226, 2s 4° 42′, +20° 40′): the third reader's possible 4 for the degrees would agree with the control only if the stroke is the sign; reported, not taken. No cell of this row is settled."
+     },
+     {
+      "n": "[row 8]",
+      "persian": "کوکب تالی ازان دو که بر معصم چپ ⟨?اند⟩ و ⟨?اینها را⟩ ⟨?جدیین⟩ (سرخ) خوانند",
+      "english": "the following star of the two which ⟨?are⟩ on the left wrist, and these they call ⟨?al-Jadyayn⟩ (red)",
+      "cells": [
+       "ب",
+       "⟨?ح⟩",
+       "مب",
+       "⟨blank⟩",
+       "ک",
+       "م",
+       "⟨blank⟩",
+       "خ",
+       "ر"
+      ],
+      "longitude": "ب ⟨?ح⟩ مب → 2s ⟨?8⟩° 42′",
+      "latitude": "ک م → 20° 40′",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "خ ر",
+      "note": "«اند» is written like «انه». «و اینها را» (A) or «و ایشانرا» (B): the letters are «واینبدرا» or «وایشدرا», with no clear alif in the middle; the meaning (\"them, these\") is the same. The red name is written «حدمں» (A) or «حدىں» (B): ح or ج, د, a small loop or tooth, and a dotless final ن; A reads جدیین, B جدین; written ⟨?جدیین⟩, the Arabic dual, without ال on the page. Gloss: B cites Peters and Knobel 1915 (the Toronto text, line 6816), \"vocantur hoedi\"; the judge has not checked that line, so no gloss is given in the sentence. Longitude degrees: A ⟨?ح⟩ (8), B ⟨?ز⟩ (7); the letter is a small curl smaller than the ح of rows 11 and 12 and close to the ز of row 3, but not sure: third reading. Control: 2s 4° 52′, latitude +18° 0′ (P 227). Both disagree; the latitude 20° 40′ (both readers, clear on the picture) is the control's latitude for star 7, the row above, though on the page it stands on row 8's band. THIRD READING (places 18, 19 and 28). Longitude degrees: a level stroke joined to a ح/ج hook, no dot, followed by the ص-shaped minutes (مب): ح (8), probable (18 only if the stroke is ی). A ⟨?ح⟩ and the third agree against B ⟨?ز⟩: SETTLED ح (8), still written ⟨?ح⟩ because A was unsure. Latitude: ک with its base and, apart from it, a small closed loop with a short tail down, م: 20° 40′, probable (ه, 20° 5′, possible by shape). A, B and the third agree: SETTLED ک م (20° 40′). Description: the third reader reads the black words «⟨?و این دو را⟩» (probable; «واین‌درا» with one descending curve), against A «و اینها را» and B «و ایشانرا»: three readings, so they stay ⟨?اینها را⟩; the sense, \"them, these [two]\", is the same in all three. The red name: an initial hook (ع, ح or ج shape, no dot), a flat closed loop (ص rather than د), then م, a tooth and a dotless final ن: «⟨?عصمین⟩» (or «حصمین», «حدمین»); the third reader cannot tell. Three readings: A ⟨?جدیین⟩, B جدین, third ⟨?عصمین⟩. Stays ⟨?جدیین⟩. Control (P 227, 2s 4° 52′, +18° 0′): the settled longitude degrees (8 against 4) and the settled latitude (20° 40′ against 18° 0′) differ from the control; reported, not changed. 20° 40′ is the control's latitude for star 7 (P 226)."
+     },
+     {
+      "n": "[row 9]",
+      "persian": "کوکب متقدم از همان دو کوکب",
+      "english": "the preceding star of the same two stars",
+      "cells": [
+       "ب",
+       "⟨?که⟩",
+       "⟨?ب⟩",
+       "⟨blank⟩",
+       "⟨?یح⟩",
+       "۲",
+       "⟨blank⟩",
+       "خ",
+       "ر"
+      ],
+      "longitude": "ب ⟨?که⟩ ⟨?ب⟩ → 2s ⟨?25⟩° ⟨?2⟩′",
+      "latitude": "⟨?یح⟩ ۲ → ⟨?18⟩° 0′",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "خ ر",
+      "note": "Longitude: a rising stroke and a loop (که, both readers) and a trailing stroke after it; A leaves the minutes unread, B reads the trailing stroke as ب (2), as both readers do in rows 1, 2, 6 and 13. Written ⟨?ب⟩; third reading. The latitude degree group is shaped like ٤ and is read یح by both. Control: 2s 4° 42′, latitude +18° 0′ (P 228). Longitude disagrees (both readers agree on که): third reading; latitude agrees. THIRD READING (places 20 and 21). Longitude degrees: a level stroke running into a small closed loop with a short tail, more like ه than the open د of row 7: 15 (یه) or 5 (ه); cannot tell. Three readings: A ⟨?که⟩ 25, B ⟨?که⟩ 25, third 5 or 15. Stays ⟨?که⟩. Longitude minutes: a separate level stroke with a slight down-turn, no teeth and no loop: ب (2), probable. B ⟨?ب⟩ and the third agree, A unread: SETTLED ب (2), still written ⟨?ب⟩ because B was unsure. Control (P 228, 2s 4° 42′): the settled minutes, 2, differ from the control's 42; reported, not changed."
+     },
+     {
+      "n": "[row 10]",
+      "persian": "انکه بر کف چپ است",
+      "english": "the one which is on the left palm",
+      "cells": [
+       "ب",
+       "⟨?ک⟩",
+       "⟨?ب⟩",
+       "⟨blank⟩",
+       "⟨?یح⟩",
+       "⟨?۲⟩",
+       "⟨blank⟩",
+       "خ",
+       "ر"
+      ],
+      "longitude": "ب ⟨?ک⟩ ⟨?ب⟩ → 2s ⟨?20⟩° ⟨?2⟩′",
+      "latitude": "⟨?یح⟩ ⟨?۲⟩ → ⟨?18⟩° ⟨?0⟩′",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "خ ر",
+      "note": "Description: A «کف» (palm), B ⟨?کعب⟩ (ankle). The enlargement shows ک and a final ف with its loop and long tail, and no ع: «کف», A right. Longitude: the base of ک runs on to the left; A reads no minutes (⟨blank⟩), B a ب (2); third reading. Control: 2s 2° 32′, latitude +10° 10′ (P 229). Both disagree (degrees ک read by both: third reading); the latitude 18° 0′ is the control's latitude for star 9, the row above. THIRD READING (places 22, 23 and 24). Longitude degrees: a short undotted level stroke standing alone at the right edge with a clear gap after it, ب (2) or ی (10), probable as a separate group, its value cannot tell; the rest of the cell is the minutes. Three readings: A ک 20, B ⟨?ک⟩ 20, third 2 or 10. Not settled: written ⟨?ک⟩. Longitude minutes: a tall stroke rising from a base running left, کب (22) or لب (32); cannot tell. Three readings: A none written, B ⟨?ب⟩ 2, third 22 or 32. Stays ⟨?ب⟩. Latitude: a cupped hook with a long tail curving down (ح 8, ج 3, or a final ی turned back, 10), then a small ۲-like hook (the zero sign, or a small ی, 10); cannot tell. A and B ⟨?یح⟩ ۲ (18° 0′); third 8, 3 or 10 and 0 or 10. Not settled: written ⟨?یح⟩ ⟨?۲⟩. Control (P 229, 2s 2° 32′, +10° 10′): the control's 2, 32 and 10° 10′ are among the third reader's possibilities; reported, not taken."
+     },
+     {
+      "n": "[row 11]",
+      "persian": "انکه بر کعب راست است و او مشترک است با قرن شمالی ثور",
+      "english": "the one which is on the right ankle, and it is shared with the northern horn of the Bull (Thawr, «ثور»)",
+      "cells": [
+       "ب",
+       "ح",
+       "⟨?لب⟩",
+       "⟨blank⟩",
+       "⟨?یب⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "ل",
+       "ر"
+      ],
+      "longitude": "ب ح ⟨?لب⟩ → 2s 8° ⟨?32⟩′",
+      "latitude": "⟨?یب⟩ ⟨blank⟩ → ⟨?12⟩°, minutes ⟨blank⟩",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "ل ر",
+      "note": "Degrees ح (8), with its top stroke, as in row 12 (both). Minutes: A ⟨?کب⟩ (22), B ⟨?لب⟩ (32): a tall stroke rising almost upright from the base and turning slightly left at the top, which is nearer this scribe's ل than his slanting ک, but not sure: third reading. Latitude: two teeth on a base, یب by both (B: س is possible), no minutes written. Last column «ل ر» (both). Control: 2s 8° 22′, latitude +5° 0′ (P 230). Degrees agree; minutes agree only with A; latitude disagrees (both readers agree): third reading. The list of the 48 figures in al-Sufi's order used for checking notes that this star is shared with Taurus (P 400), as the text says. THIRD READING (places 25 and 26). Longitude minutes: a nearly vertical upright rising from the right end of a level base and turning slightly left at its top, straighter than the slanting ک of the latitude cells: لب (32), probable. B ⟨?لب⟩ and the third agree against A ⟨?کب⟩: SETTLED لب (32), still written ⟨?لب⟩ because B was unsure. Latitude: a long low stroke, apparently in two pieces, with two or three small bare teeth and no loop (so no ه, 5): 2 and 2, 10 and 2, or one group یب (12); cannot tell. A and B ⟨?یب⟩ with no minutes. Stays ⟨?یب⟩; the minutes cell is left ⟨blank⟩ as A and B saw it, the third reader's division into two groups being one possibility only. Control (P 230, 2s 8° 22′, +5° 0′): the settled minutes, 32, differ from the control's 22; reported, not changed."
+     },
+     {
+      "n": "[row 12]",
+      "persian": "انکه در جانب شمال است از لفافه که بر پای چپ است یعنی ⟨?پای تابه⟩",
+      "english": "the one which is on the north side of the wrapping which is on the left foot, that is, the ⟨?foot-wrap⟩",
+      "cells": [
+       "ب",
+       "ح",
+       "مب",
+       "⟨blank⟩",
+       "ح",
+       "ل",
+       "⟨blank⟩",
+       "ه",
+       "د"
+      ],
+      "longitude": "ب ح مب → 2s 8° 42′",
+      "latitude": "ح ل → 8° 30′",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "ه د",
+      "note": "Description: A ⟨?لطافه⟩, B «لفافه». The second letter is a small closed loop (ف) with no upright, so not ط: «لفافه» (wrapping), B right. The end of the cell is written «بای مابه»; B reads «پای تابه» (foot-wrap), A left the second word unread; written ⟨?پای تابه⟩. Last column: A «ه ر», B «ه د»; the second letter turns up on the line: د, B right. Control: 2s 8° 42′, latitude +8° 30′ (P 231). Both agree. THIRD READING (place 29). The third reader reads the last two words «نای مار» (probable): an undotted bowl (ن), ا and a final ی turned back; then م, ا and a short final stroke going down to the left (ر; «ماه» less likely). Three readings: A ⟨?پای⟩ ⟨…⟩, B «پای تابه» (written «بای مابه»), third «نای مار». All differ in the second word: stays ⟨?پای تابه⟩."
+     },
+     {
+      "n": "[row 13]",
+      "persian": "انکه ازو شمالی تر است و او بر حرقفه است یعنی سر سرون",
+      "english": "the one which is more northerly than it, and it is on the hip-bone, that is, the top of the buttock",
+      "cells": [
+       "ب",
+       "ط",
+       "ب",
+       "⟨blank⟩",
+       "⟨?ط/ک/یح⟩",
+       "⟨?ن/blank⟩",
+       "⟨blank⟩",
+       "خ",
+       "د"
+      ],
+      "longitude": "ب ط ب → 2s 9° 2′",
+      "latitude": "⟨?ط/ک/یح⟩ ⟨?ن/blank⟩ → ⟨?9, 20 or 18⟩° ⟨?50, or none written⟩′",
+      "direction": "⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "خ د",
+      "note": "Latitude: one group only, small teeth on the right and a tall slanting stroke on the left; A unread, B ⟨?یح⟩ (18). The judge cannot see a ح in it (the stroke could be ا or ک); unread here, third reading. Last column: A «خ ر», B «خ د»; the picture shows د, B right. Control: 2s 9° 2′, latitude +12° 10′ (P 232). Longitude agrees. THIRD READING (place 27). At the right a tall stroke curling at the top with a small loop or curl at its foot, ط (9) if the loop is closed, ک (20) if it is only the base; at the left an open undotted bowl with a small tooth, ن (50), probable (س, 60, less likely). Three readings: A degrees and minutes unread; B ⟨?یح⟩ (18), minutes blank; third ط or ک, minutes ن. All differ: written ⟨?ط/ک/یح⟩ ⟨?ن/blank⟩. Control (P 232, +12° 10′): no reading agrees."
+     }
+    ]
+   },
+   "margins": [
+    "Top left: pencil \"38\" (the leaf mark).",
+    "Upper left margin: a red ink streak; not text."
+   ],
+   "notes": [
+    "JUDGED from the two readings, 4 December 2026, on the top and bottom half-pictures with enlarged crops (every table row at five times, the disputed cells at eight times). Pencil \"38\" at the top left: [f. 38r]; a recto, no catchword. The red table title continues image 84's catchword «جدول کواکب ممسک».",
+    "TABLE TITLE. Both readers read ⟨?مب⟩ after «بزیادت». At five times the gap holds two short red strokes with no closed loop of م to be seen; kept ⟨?مب⟩ as both read it (sheet §2: 72 and 79 have the same group). «در» before «مجسطی» is not written.",
+    "TABLE COLUMNS. Number, direction and magnitude columns are empty in every row; only «نامهای کواکب» has a head. LAST COLUMN: the readers differed in six rows (A «خ ر» throughout except rows 11 and 12; B «خ د» in rows 3, 5, 6, 7, 13 and «ه د» in row 12). On the enlargements two second letters are plain: one falls below the line to the left (ر, rows 1, 2, 4, 8, 9, 10, 11) and one turns up on the line (د, rows 3, 5, 6, 7, 12, 13). B right in all six; settled.",
+    "DESCRIPTIONS. The first word of the rows is written «انکه» with a tooth before ک (B), not «اکه» (A); spelling only. Row 10: «کف» (A), not «کعب» (B): settled from the picture; it changes the meaning (palm, not ankle). Row 12: «لفافه» (B), not «لطافه» (A): settled. Row 12's end ⟨?پای تابه⟩ (B; A unread). ʿAyyūq: gloss wanted.",
+    "SHIFTED VALUES (after the reading, as both readers found). No run of rows fits the next or previous star throughout. Row 8's latitude 20° 40′ is the control's for star 7; row 10's 18° 0′ is the control's for star 9; row 6's longitude 2s 9° 2′ is the control's for star 13. Reported; no value moved.",
+    "CONTROL SUMMARY (Ptolemy + 12° 42′, VizieR J/A+A/544/A31/ptolema, P 220–232, as both readers give it; the judge did not reopen the control). Sign ب (2) agrees in all thirteen rows. Longitude agrees in full in rows 3, 12 and 13; degrees in row 11; minutes in rows 2, 4 and 5. Latitude agrees in rows 1, 9 and 12, and in row 4 only if its letter is ک. Every other cell disagrees; all are reported, none changed, and the disagreeing cells on which both readers agree were sent to the third reader with the cells they disputed (see THIRD READING below).",
+    "THIRD READING (4 December 2026; blind to A, B and the control; three times enlargement). Settled on this page, by two of three readings with the third reader sure or probable: row 1 longitude minutes ب (2; all three); row 4 latitude degrees ⟨?ک⟩ (20; B and third); row 6 latitude degrees ⟨?یه⟩ (15; B and third); row 8 longitude degrees ⟨?ح⟩ (8; A and third) and latitude ک م (20° 40′; all three); row 9 longitude minutes ⟨?ب⟩ (2; B and third); row 11 longitude minutes ⟨?لب⟩ (32; B and third). ⟨?⟩ is kept where an agreeing reader was unsure. Every other disputed place stays ⟨?…⟩ (or ⟨…⟩) with the three readings in its row's note, including cells on which A and B agreed but the third reader could not tell: row 2 longitude degrees, row 3 latitude degrees, row 4 longitude degrees, row 6 longitude, row 7 longitude degrees, row 9 longitude degrees, row 10 longitude degrees and latitude, row 11 latitude. THE LEADING STROKE. The third reader found that every longitude cell begins at the right with the same short undotted level stroke, sometimes standing apart (rows 2, 3, 4, 10, 13), sometimes running into the next letter (rows 1, 6, 8, 9, 11, 12), and that no separate sign letter is visible in any of them. A and B read this stroke as the sign ب (2) in all thirteen rows. If it is the sign, the degree groups are as read without it; if it is ی, several degree values gain 10 (5 becomes 15, 4 becomes 14). That is why the longitude degrees of rows 1, 2, 4, 6, 9 and 10 stay doubtful. SETTLED CELLS AGAINST THE CONTROL (Ptolemy + 12° 42′, VizieR J/A+A/544/A31/ptolema, P 220–232; the control values were checked again on 4 December and are as both readers gave them): row 1 longitude minutes 2 against 12; row 6 latitude degrees 15 against 13; row 8 longitude degrees 8 against 4; row 8 latitude 20° 40′ against 18° 0′; row 9 longitude minutes 2 against 42; row 11 longitude minutes 32 against 22. Row 4's settled latitude, 20, agrees. All reported in the rows' notes; none changed.",
+    "VOCABULARY (this batch): معصم wrist; کعب ankle; حرقفه hip-bone; سرون buttock; لفافه wrapping; پای تابه foot-wrap; گز cubit; قاعده base; متساوی الساقین isosceles; اسطرلاب astrolabe; ایراد کرده set down; مارافسا snake-charmer.",
+    "EDITOR (northern section, 4 December 2026): This image is shared by two chapters. Its later part (from Persian line 17) is edited with the next chapter; notes that concern that part were moved there."
+   ],
+   "part": "a"
+  }
+ ]
+}

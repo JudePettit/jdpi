@@ -1,0 +1,229 @@
+{
+ "slug": "suwar-al-kawakib-columbia-ms-or-442",
+ "chapter": 6,
+ "lang": "fa",
+ "dir": "rtl",
+ "marks": "vm",
+ "pages": [
+  {
+   "n": 53,
+   "seg": 0,
+   "leafLabel": "f. 22r",
+   "leafMark": "[f. 22r]",
+   "canvas": 53,
+   "persian": "[f. 22r]\n{کواکب اکلیل شمالی و اورا فکه خوانند}\nهشت کوکب است بر شکل دایره در پس عصای صیاح و این صورت را فکه گویند و در استدارت\nاو رخنه است و عوام آنرا کاسه درویشان خوانند بسبب آن رخنه و کوکب {اول} کوکبی\nروشن است از قدر دوم که بر اسطرلابها کنند و اورا ⟨?المنیر⟩ من الفکه خوانند و {دوم} اندکی\nدر پیش اوست و از دایره هم دران صف افتاده است که عصای صیاح است و میل شمال\nدارد و از قدر چهارم است و {سیوم} بالای دوم است از جانب شمال در همین\nنیمه و بطلموس اورا از قدر پنجم آورده و باصغر چهارم نزدیکتر است و {چهارم}\nبر کنار رخنه است و از همه کواکب فکه شمال مایلترست از قدر ششم بعد ازان و {پنجم}\nتابع کوکب اول است که روشن است در دیگر نیمه دایره از قدر چهارم و {ششم} در پی\nپنجم است هم از قدر چهارم {هفتم} اندکی شمال مایلترست از قدر چهارم و {هشتم} بر کنار\nرخنه است درین نیمه و از قدر چهارم است و صورت فکه اینست\n{صورت فکه چنانکه بر کره بینند}\n{صورت فکه چنانکه بر آسمان بینند}",
+   "table": null,
+   "picture": {
+    "description": "No figure is drawn. Under the last line of text the two red captions stand side by side, the globe view on the right and the sky view on the left, over an empty space that fills the rest of the page: no outline, no colour and no star dots, only specks and faint show-through. Neither view of the Northern Crown was drawn."
+   },
+   "margins": [
+    "none seen"
+   ],
+   "notes": [
+    "JUDGE. Readers A and B lined up with the comparison script (normalised word agreement 94.2% on this page). Every difference that changes a word was opened on the picture (crops at 2 to 3 times). Spelling follows the sheet: «بطلموس» (the scribe’s form; no ی tooth seen here or on 55, where it is clear), «عصای» for the ezafe written with a short final stroke like ر (sheet §2, final ی turning back).",
+    "LINE 4 «در پیش اوست»: A «پیش», B «پس». The ش carries its three dots (compare line 1 «در پس عصای», undotted س): پیش. A right. The table on 54 (row 2, «متقدم اوست», precedes it) agrees, but the decision is from the dots.",
+    "LINES 7 and 9 «شمال مایلترست»: A «بشمال مایلتر است», B «شمال مایلترست». No ب before «شمال» on the page in either line, and «مایلترست» is written joined. B right; the meaning is the same.",
+    "LINE 1 «صیاح»: A doubted it («صاح» without the tooth); the enlargement shows the tooth of ی. Written plain. Ṣayyāḥ is the Howler’s other name (Vitruvian Manager's survey of the manuscript's structure, chapter 5 heading); gloss wanted.",
+    "LINE 4 «صف»: A marked it ⟨?⟩; the enlargement shows «صف» clearly, written plain.",
+    "LINE 6 «نزدیکتر»: B marked it ⟨?⟩; the shape is «بردیکتر», the dots supplied by sense (sheet §1, rule 1), and no other word fits the letters. Written plain.",
+    "LINE 3 «⟨?المنیر⟩» (both readers; checked as an agreed place): written «المنز» or «المىر», with one tooth between م and the final ر/ز where المنیر needs two. Kept doubtful; the same group stands in row 1 of the table on 54. Fakka and al-Munīr min al-Fakka: gloss wanted.",
+    "«کاسه درویشان» is plain Persian and translated from its words; the text itself gives the reason for the name (the gap).",
+    "CONTROL (both readers, after reading; not used to decide any reading). Count: eight stars; Ptolemy 8 inside, 0 outside (the list of the 48 figures in al-Sufi's order used for checking; VizieR J/A+A/544/A31/ptolema P 111–118). Magnitudes: page 2, 4, \"Ptolemy fifth\", 6, 4, 4, 4, 4 against Ptolemy 2, 4, 5, 6, 4, 4, 4, 4: no disagreement. Order against Peters and Knobel 1915 (lines 5193–5209) and Ptolemy’s latitudes: the fourth, \"most northern of all\", is P 114 at +50:30, the highest of the eight. Agrees.",
+    "WORDS NEW TO THE SHEET (kept through the batch): استدارت roundness; رخنه gap (Knobel 1917 vocabulary, Corona: break, fissure); عوام the common people; اسطرلاب astrolabe; کنار edge; نیمه half; صف row; تابع follows; مایل inclines (مایلتر inclines more); میل inclination; در پی after; در پس behind; در پیش in front of."
+   ]
+  },
+  {
+   "n": 54,
+   "seg": 0,
+   "leafLabel": "f. 22v",
+   "leafMark": "[f. 22v]",
+   "canvas": 54,
+   "persian": "[f. 22v]\n{جدول کواکب فکه بزیادت ⟨?مب⟩ بر آنچه در مجسطی است}\n{نامهای کواکب}\n[row 1] ⟨blank⟩ | آن کوکب روشن از اکلیل که اورا ⟨?المنیر⟩ من الفکه خوانند | ⟨blank⟩ ⟨blank⟩ ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 2] ⟨blank⟩ | اکه متقدم اوست | ⟨blank⟩ ⟨blank⟩ ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 3] ⟨blank⟩ | اکه بالای متقدم است از سوی شمال | ⟨blank⟩ ⟨blank⟩ ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 4] ⟨blank⟩ | اکه ازو شمالی تر است | ⟨blank⟩ ⟨blank⟩ ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 5] ⟨blank⟩ | اکه تابع کوکب روشنتر در دیگر نیمه دایره از جانب جنوب | ⟨blank⟩ ⟨blank⟩ ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 6] ⟨blank⟩ | اکه تابع اوست و ازو اندکی بشمال مایل تر است | ⟨blank⟩ ⟨blank⟩ ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 7] ⟨blank⟩ | اکه تابع این کوکب است و ⟨?هم⟩ بشمال مایلترست | ⟨blank⟩ ⟨blank⟩ ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\n[row 8] ⟨blank⟩ | اکه بر کنار رخنه است ازین نیمه | ⟨blank⟩ ⟨blank⟩ ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩ ⟨blank⟩ | ⟨blank⟩ | ⟨blank⟩\nجمله هشت کوکب است ازان جمله از قدر سیوم است ⟨blank⟩ و از قدر چهارم ⟨blank⟩ و از قدر ششم ⟨blank⟩",
+   "table": {
+    "rows": [
+     {
+      "n": "1",
+      "persian": "آن کوکب روشن از اکلیل که اورا ⟨?المنیر⟩ من الفکه خوانند",
+      "english": "the bright star of the Crown, which they call ⟨?al-Munīr⟩ min al-Fakka",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩ ⟨blank⟩ ⟨blank⟩",
+      "latitude": "⟨blank⟩ ⟨blank⟩, direction ⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "A wide space between «اورا» and «المنیر» in the description cell. The red-ruled number column at the right edge is empty in every row (B saw a faint black stroke at its top edge in rows 1, 4 and 5, not a numeral; the judge agrees).",
+      "extra": {
+       "number_column": "⟨blank⟩"
+      }
+     },
+     {
+      "n": "2",
+      "persian": "اکه متقدم اوست",
+      "english": "the one which precedes it",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩ ⟨blank⟩ ⟨blank⟩",
+      "latitude": "⟨blank⟩ ⟨blank⟩, direction ⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "extra": {
+       "number_column": "⟨blank⟩"
+      }
+     },
+     {
+      "n": "3",
+      "persian": "اکه بالای متقدم است از سوی شمال",
+      "english": "the one which is above the preceding one, on the northern side",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩ ⟨blank⟩ ⟨blank⟩",
+      "latitude": "⟨blank⟩ ⟨blank⟩, direction ⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "extra": {
+       "number_column": "⟨blank⟩"
+      }
+     },
+     {
+      "n": "4",
+      "persian": "اکه ازو شمالی تر است",
+      "english": "the one which is more northern than it",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩ ⟨blank⟩ ⟨blank⟩",
+      "latitude": "⟨blank⟩ ⟨blank⟩, direction ⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "extra": {
+       "number_column": "⟨blank⟩"
+      }
+     },
+     {
+      "n": "5",
+      "persian": "اکه تابع کوکب روشنتر در دیگر نیمه دایره از جانب جنوب",
+      "english": "the one which follows the brighter star, in the other half of the circle, on the southern side",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩ ⟨blank⟩ ⟨blank⟩",
+      "latitude": "⟨blank⟩ ⟨blank⟩, direction ⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "A «روشن تر», B «روشن است». The enlargement shows «روشنتر» run together, with no alif: A right.",
+      "extra": {
+       "number_column": "⟨blank⟩"
+      }
+     },
+     {
+      "n": "6",
+      "persian": "اکه تابع اوست و ازو اندکی بشمال مایل تر است",
+      "english": "the one which follows it and inclines a little more to the north than it",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩ ⟨blank⟩ ⟨blank⟩",
+      "latitude": "⟨blank⟩ ⟨blank⟩, direction ⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "extra": {
+       "number_column": "⟨blank⟩"
+      }
+     },
+     {
+      "n": "7",
+      "persian": "اکه تابع این کوکب است و ⟨?هم⟩ بشمال مایلترست",
+      "english": "the one which follows this star and ⟨?also⟩ inclines more to the north",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩ ⟨blank⟩ ⟨blank⟩",
+      "latitude": "⟨blank⟩ ⟨blank⟩, direction ⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "note": "Both readers ⟨?هم⟩ (a long upright joined to a final م). «مایلترست» written joined (B).",
+      "extra": {
+       "number_column": "⟨blank⟩"
+      }
+     },
+     {
+      "n": "8",
+      "persian": "اکه بر کنار رخنه است ازین نیمه",
+      "english": "the one which is on the edge of the gap, of this half",
+      "cells": [
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩",
+       "⟨blank⟩"
+      ],
+      "longitude": "⟨blank⟩ ⟨blank⟩ ⟨blank⟩",
+      "latitude": "⟨blank⟩ ⟨blank⟩, direction ⟨blank⟩",
+      "magnitude": "⟨blank⟩",
+      "last": "⟨blank⟩",
+      "extra": {
+       "number_column": "⟨blank⟩"
+      }
+     }
+    ]
+   },
+   "margins": [
+    "none seen (a small ink loop above the table at the top centre, not writing)"
+   ],
+   "notes": [
+    "JUDGE. Normalised word agreement 92.6%. Table: 8 rows × 7 numeral cells = 56 cells, all ⟨blank⟩ in both readings and on the picture (checked row by row on the half picture, first and last cell of every row): 56 of 56 agree. No filled table cell, so no cell needs a third reading.",
+    "TABLE TITLE «⟨?مب⟩» (both readers): a short red stroke, then a small loop with a long tail; read as the sheet reports on 72 and 79, kept doubtful. «بر آنچه» is written «برانجه».",
+    "TOTAL LINE (checked): «ازان جمله از قدر سیوم است» is clear, followed by gaps before «و از قدر چهارم», before «و از قدر ششم» and after it: the counts were never written. The text on 53 makes star 1 of the second magnitude and none of the third. Reported, not corrected.",
+    "EDITOR (northern section, 4 December 2026): This image is shared by two chapters. Its later part (from Persian line 12) is edited with the next chapter; notes that concern that part were moved there."
+   ],
+   "part": "a"
+  }
+ ]
+}

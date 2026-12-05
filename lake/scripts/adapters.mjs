@@ -17,6 +17,7 @@ import { readAt, kinoHash } from '../../kino/lib/links.js';
 import { groupBattles, figureLine } from '../../battlefield/focus/figures.mjs';
 import { leaderText } from './resolve.mjs';
 import { CANON, CANON_LABELS, canonNote, canonContext } from './canon.mjs';
+import { LAKE_AI } from '../../bibliotheca/lib/marks.js';
 
 export const JDPI = 'https://jdpi.pages.dev/';
 const RETRO = 'https://hp-retrospective.pages.dev/';
@@ -244,13 +245,19 @@ export function bibliotheca({ jdpiDir }) {
       const w = g.where.get(ch.n) || g.where.set(ch.n, [ch.n, p.id, 0, ch.heading || null]).get(ch.n);
       w[2]++;
     }
-    const title = cast?.title ?? book.title, author = cast?.author ?? book.author?.name ?? book.author, year = cast?.year ?? book.work?.published;
+    // A book Claude translated (bibliotheca/scripts/translated.mjs) says so in its context: "(Diocletian, 301; English
+    // by AI)". A book with no year (the Fixed Stars' manuscript is undated) gives its dateText, or none, and no date.
+    const ai = book?.translator?.kind === 'ai';
+    const title = cast?.title ?? book.title, author = cast?.author ?? book.author?.name ?? book.author, year = cast?.year ?? book?.work?.published ?? null;
+    const dateText = year == null ? (book?.dateText ?? null) : year < 0 ? `${-year} BC` : String(year);
+    // no empty brackets and no leading "; " when a book has neither author nor date (second readers, step 4: code 5)
+    const paren = [[author, dateText].filter(Boolean).join(', '), ai ? LAKE_AI : ''].filter(Boolean).join('; ');
     for (const [qid, g] of byQid) {
       const times = g.marked || g.mentions, names = g.marked ? g.marks : g.names, first = g.at || g.first;
       out.push({
         key: { qid }, label: g.label, module: 'neo-classic', source: `bibliotheca:${slug}`,
-        url: `${JDPI}bibliotheca/neo/index.html#book=${slug}&ch=${first.ch}&p=${first.p}&t=${qid}`, date: String(year),
-        context: `Named in ${title} (${author}, ${year < 0 ? `${-year} BC` : year}), ${times} time${times === 1 ? '' : 's'}, as ${[...names].join(', ')}`,
+        url: `${JDPI}bibliotheca/neo/index.html#book=${slug}&ch=${first.ch}&p=${first.p}&t=${qid}`, ...(year == null ? {} : { date: String(year) }),
+        context: `Named in ${title}${paren ? ` (${paren})` : ''}, ${times} time${times === 1 ? '' : 's'}, as ${[...names].join(', ')}`,
         aliases: [...g.fed],
         // Where in the book the reader marks it (BI-19, MI-10): each chapter in book order, as [chapter number, the first
         // paragraph marked in it, the times it is marked there, the chapter's heading]; the times add up to the

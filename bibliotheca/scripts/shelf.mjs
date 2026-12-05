@@ -13,6 +13,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { wordCount } from '../../kino/lib/text.js';
+import { servedTranslated } from './translated.mjs';
 
 export const ROOT = fileURLToPath(new URL('../../', import.meta.url));
 export const DATA = join(ROOT, 'bibliotheca', 'data');
@@ -1792,9 +1793,10 @@ const EU_MISSING = {
   'Christian A. Malloch': 'Christian A. Malloch (translator): death year not found; the search of 7 November 2026 is recorded in '
     + 'rights.unknown.',
 };
+// A translator of kind "ai" (a book Claude translated, translated.mjs) is never a person: no death year, no term.
 const people = entry => [
   entry.author && { ...entry.author, role: 'author' },
-  entry.translator && { ...entry.translator, role: 'translator' },
+  entry.translator && entry.translator.kind !== 'ai' && { ...entry.translator, role: 'translator' },
   ...(entry.editors || []).map(e => ({ ...e, role: e.role || 'editor' })),
 ].filter(Boolean);
 /** The EU finding for a shelf entry, as of `year`: { eu, euBasis }. */
@@ -1877,6 +1879,77 @@ export function checkEuRights(entry, year = new Date().getUTCFullYear()) {
   if (r.eu === 'unconfirmed' && !open) throw new Error(`${entry.slug}: every death is sourced and past its EU term, so the finding should be "pd"`);
 }
 
+/** The rights rule for a book Claude translated (translated.mjs; order step 4), as of `year`: { us, uk, eu, reasons,
+    blocks }. checkRights and checkEuRights above stay the rule for the SHELF. The people whose words the book carries
+    are its author, the translator of its source (sourceTranslator: the Fixed Stars' Persian) and its editors; Claude
+    is not a person and has no term. Each finding is computed, never filled in:
+      R1  rights.english is null (no licence is stated for the English), or it is the licence the owner decided for it,
+          CC BY-SA 4.0 with that licence's address and the day of the decision (ENGLISH_LICENCE; the Xunzi and the Salt
+          and Iron, 5 December 2026); a block otherwise;
+      R1b a person the record names in rights.notCarried, with the day of the owner's decision and the record's own
+          words for why, carries no words into the served text: no term is reckoned for them (the Xunzi's Zhang Yuanji);
+      R2  the author (or issuer, or compiler: book.author) with no death year passes only when the book's era is two
+          finite years with a source (eraSource) and ends before 1700; the era dates the work, so it says nothing of
+          when an editor or the source's translator died: any of those with no death year is a block;
+      R2b a death year given as text passes only when every year of three or four digits in it is before 1700 (a year
+          marked AH, A.H., H, Sh., SH or AP counted 622 years later) and the era ends before 1700;
+          a death year passes the UK and EU terms when 70 years have run out by `year`; the EU finding is "pd" only
+          when each such year has its source (diedSource, or rights.euBasis.deaths);
+      R3  the US: published (edition.published) more than 95 years before `year`, or, with no publication year, an
+          era that ends before 1700.
+    Every "pd" the record states must be one the rule computes; a book whose rule fails, or whose stated "pd" the
+    rule does not bear out, has blocks. A careful record, not legal advice. */
+/** The one licence the owner has decided for an English Claude made (5 December 2026, the Xunzi and the Salt and Iron). */
+export const ENGLISH_LICENCE = { licence: 'CC BY-SA 4.0', url: 'https://creativecommons.org/licenses/by-sa/4.0/' };
+export const englishLicenceOk = e => !!e && typeof e === 'object' && Object.keys(e).join() === 'licence,url,decided'
+  && e.licence === ENGLISH_LICENCE.licence && e.url === ENGLISH_LICENCE.url && /^\d{4}-\d{2}-\d{2}$/.test(e.decided || '');
+export function checkTranslated(book, year = new Date().getUTCFullYear()) {
+  const r = book.rights || {}, reasons = [], blocks = [];
+  const y = n => (n < 0 ? `${-n} BC` : String(n));
+  if (r.english !== null && !englishLicenceOk(r.english)) blocks.push(`${book.slug}: rights.english must be null (no licence is stated for the English) or CC BY-SA 4.0 with its address and the day the owner decided it`);
+  const notCarried = new Map((Array.isArray(r.notCarried) ? r.notCarried : []).filter(x => x?.name && /^\d{4}-\d{2}-\d{2}$/.test(x.decided || '') && x.why).map(x => [x.name, x]));
+  const era = book.era;
+  const eraOk = Array.isArray(era) && era.length === 2 && era.every(Number.isFinite) && typeof book.eraSource === 'string' && book.eraSource.trim() !== '';
+  const early = eraOk && era[1] < 1700;
+  const euSources = new Map(((r.euBasis || {}).deaths || []).filter(d => d.source).map(d => [d.name, d.source]));
+  let uk = 'pd', eu = 'pd';
+  const who = [
+    book.author && { ...book.author, role: book.author.role || 'author', isAuthor: true },
+    book.translator && book.translator.kind !== 'ai' && { ...book.translator, role: 'translator' },
+    book.sourceTranslator && { ...book.sourceTranslator, role: 'translator of the source' },
+    ...(book.editors || []).map(e => ({ ...e, role: e.role || 'editor' })),
+  ].filter(Boolean);
+  for (const p of who) {
+    const nc = !p.isAuthor && notCarried.get(p.name);
+    if (nc) { reasons.push(`${p.name} (${p.role}): carries no words into the text, by the owner's decision of ${nc.decided}`); continue; }
+    if (p.died == null) {
+      if (early && p.isAuthor) reasons.push(`${p.name}: no death year; the book's sourced era ends in ${y(era[1])}, before 1700`);
+      else if (!p.isAuthor) { blocks.push(`${p.name} (${p.role}): no death year, and the book's era dates the work, not the ${p.role}`); uk = eu = 'unconfirmed'; }
+      else { blocks.push(`${p.name}: no death year, and ${eraOk ? `the book's era ends in ${y(era[1])}, not before 1700` : 'the book has no era with a source'}`); uk = eu = 'unconfirmed'; }
+    } else if (typeof p.died === 'string') {
+      // a year of the Hijri or the Persian solar calendar ("672 AH", "1348 Sh.") is read as at most 622 years later in
+      // the Common Era, the latest it can be (second readers, step 4: code 7)
+      const years = [...p.died.matchAll(/\b(\d{3,4})\b(?:\s*(AH|A\.H\.|Sh\.|SH|AP|H)(?!\p{L}))?/gu)].map(m => Number(m[1]) + (m[2] ? 622 : 0));
+      if (years.length && years.every(v => v < 1700) && early) reasons.push(`${p.name}: died ${p.died}, every year in it before 1700, and the book's sourced era ends in ${y(era[1])}`);
+      else { blocks.push(`${p.name}: the death year "${p.died}" is not one every year of which is before 1700${early ? '' : ', or the era does not end before 1700'}`); uk = eu = 'unconfirmed'; }
+    } else if (Number.isFinite(p.died)) {
+      if (p.died + 70 < year) {
+        reasons.push(`${p.name} died ${y(p.died)}: UK and EU terms ended 31 December ${y(p.died + 70)}`);
+        if (!p.diedSource && !euSources.has(p.name)) eu = 'unconfirmed';
+      } else { blocks.push(`${p.name} died in ${y(p.died)}, so the UK and EU terms run to 31 December ${y(p.died + 70)}`); uk = eu = 'unconfirmed'; }
+    } else { blocks.push(`${p.name}: the death year is neither a number, a text nor null`); uk = eu = 'unconfirmed'; }
+  }
+  let us = 'unconfirmed';
+  const published = book.edition?.published ?? null;
+  if (Number.isFinite(published)) {
+    if (published + 95 < year) { us = 'pd'; reasons.push(`published ${published}, before ${year - 95}: public domain in the US`); }
+    else blocks.push(`published ${published} is not before ${year - 95}, so the date alone cannot clear it in the US`);
+  } else if (early) { us = 'pd'; reasons.push(`no publication year; the book's sourced era ends in ${y(era[1])}, before 1700: public domain in the US`); }
+  else blocks.push('no publication year, and no sourced era ending before 1700, so the US term cannot be checked');
+  for (const [k, v] of [['us', us], ['uk', uk], ['eu', eu]]) if (r[k] === 'pd' && v !== 'pd') blocks.push(`the record states ${k}: "pd", which the rule does not bear out`);
+  return { us, uk, eu, reasons, blocks };
+}
+
 export const bookPath = slug => join(BOOKS, `${slug}.json`);
 export const readBook = slug => JSON.parse(readFileSync(bookPath(slug), 'utf8'));
 
@@ -1907,15 +1980,20 @@ export function writeBook(book) {
 /** One shelf entry per built book, in shelf order: the data contract's { slug, title, author, year, words, chapters,
     terms }, plus the era, the translator and the paragraph count, which a shelf card can show, and for one volume of a
     work in several its `set` ({ slug, title, volume, volumes }: the six rows of The Decline and Fall share one). */
+// A book Claude translated (translated.mjs) adds translatorKind "ai", takes its author's name or, with no author, its
+// attribution, and counts the words of its prose paragraphs only (kind "para": not the Fixed Stars' table rows, remarks
+// and gaps), as its chapters' words do; every other row is as it was.
 export function indexEntry(book) {
   const paragraphs = book.chapters.flatMap(c => c.paragraphs);
+  const ai = book.translator?.kind === 'ai';
   return {
     // a co-author (an editor whose part is "co-author …": Engels, of the Manifesto) is named with the author
     slug: book.slug, title: book.title,
-    author: [book.author.name, ...(book.editors || []).filter(e => /^co-author/.test(e.role || '')).map(e => e.name)].join(' and '),
+    author: [book.author?.name ?? book.attribution, ...(book.editors || []).filter(e => /^co-author/.test(e.role || '')).map(e => e.name)].join(' and '),
     translator: book.translator?.name || null,
+    ...(ai ? { translatorKind: 'ai' } : {}),
     year: book.work.published, era: book.era,
-    words: paragraphs.reduce((n, p) => n + wordCount(p.text), 0),
+    words: paragraphs.reduce((n, p) => n + (ai && p.kind !== 'para' ? 0 : wordCount(p.text)), 0),
     chapters: book.chapters.length, paragraphs: paragraphs.length,
     terms: paragraphs.reduce((n, p) => n + p.terms.length, 0),
     generated: book.generated,
@@ -1923,8 +2001,10 @@ export function indexEntry(book) {
   };
 }
 
+/** The index: the SHELF's built books in shelf order, then the served translated books (translated.mjs) whose files
+    exist, in that file's order. A held book is never listed. */
 export function writeIndex() {
-  const books = SHELF.filter(b => existsSync(bookPath(b.slug))).map(b => indexEntry(readBook(b.slug)));
+  const books = [...SHELF, ...servedTranslated()].filter(b => existsSync(bookPath(b.slug))).map(b => indexEntry(readBook(b.slug)));
   mkdirSync(DATA, { recursive: true });
   writeFileSync(INDEX, JSON.stringify({ generated: new Date().toISOString(), books }, null, 1) + '\n');
   return books;

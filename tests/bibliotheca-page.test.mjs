@@ -16,6 +16,7 @@ import { shellHash } from '../kino/lib/links.js';
 import { pageTest, launch, drawn } from './tools/pages.mjs';
 import { yearsText } from '../design/vm-click.js';
 import { builtOn } from './tools/as-built.mjs';
+import { aiByline } from '../bibliotheca/lib/marks.js';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const file = p => readFileSync(join(ROOT, p), 'utf8');
@@ -1143,6 +1144,12 @@ test('page: every book\'s byline links its author only to an entry the Master In
         assert.ok(href.endsWith(`encyclopedia/index.html#${qid}`), `${row.slug}: ${href}`);
       }
       assert.deepEqual(links.map(l => l[0]), q && has(q) ? [q] : [], `${row.slug}: the author is linked exactly when there is an entry`);
+      // A book Claude translated: the byline in the marks' own words (bibliotheca/lib/marks.js, aiByline), with the day
+      // the English was made (order step 4).
+      if (row.translatorKind === 'ai') {
+        const a = b.author, life = Number.isFinite(a.born) && Number.isFinite(a.died) ? ` (${fmtEra([a.born, a.died])})` : '';
+        assert.equal(await page.locator('#byline').textContent(), aiByline(a.name + life, b.translator.made, b.sourceTranslator), `${row.slug}: the AI byline`);
+      }
       seen.push([row.slug, links.length]);
     }
     // Clausewitz has had his entry since VM's canon list (25 November 2026).

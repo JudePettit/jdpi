@@ -37,12 +37,37 @@
 //   (lines kept, separated by "\n": verse, and the tables of figures that are set in lines, which keep the spaces of
 //   their columns too, the first line any indent of its own), and s/e are JavaScript string offsets into text
 //   (text.slice(s, e) is the matched term; label is the entity's name).
-//   bibliotheca/data/index.json = { generated, books: [ { slug, title, author, translator, year, era, words, chapters,
-//   paragraphs, terms, generated, set? } ] } (author and translator are names; year is the work's).
+//   bibliotheca/data/index.json = { generated, books: [ { slug, title, author, translator, translatorKind?, year, era,
+//   words, chapters, paragraphs, terms, generated, set? } ] } (author and translator are names; year is the work's;
+//   translatorKind "ai" only for a book Claude translated, whose words are those of its "para" paragraphs).
+//
+// A book Claude translated (translated.mjs; build-translated.mjs builds it, translatedRecord below checks its shape)
+// has format "vm-translated/1" and a second shape (order step 4, the marks design of 4 December 2026):
+//   bibliotheca/data/books/<slug>.json = {
+//     format, slug, title, titleOriginal, titleEnglishFull?, titleTransliteration?,
+//     author: { name, qid, born, died, role, … } (an object always), attribution (null, or a name when no author),
+//     translator: { name: "Claude", kind: "ai", model, died: null, made, reviewedBy: "ai" },
+//     sourceTranslator?: { name, language, died, finished, confidence, source } (the translator of the source text),
+//     editors: [ { name, died, diedSource?, role, … } ], work: { qid, written, published, … }, era, eraSource, dateText,
+//     language: { original: [ { name, code } ], scholarOf, english }, original: { madeBy, marks, checked },
+//     edition: { citation, source, url, … }, apparatus: [ … ], selection: { parts, text } | null,
+//     marksUsed: [ kind … ] (marks.js MARK_KINDS order), brackets: { kind, by, … } | null,
+//     refScheme: { form, edition, year, yearNote?, parts: [ { level, by, name } ], key },
+//     rights: { …, english: null | { licence, url, decided }, notCarried?: [ { name, decided, why } ] }, pictures?,
+//     manuscript?, speakers?, intro, introSources, originalKey?, labelFacts, labelCheck: { phrases },
+//     counts: { paragraphs, signs: { english, persian, persianTables }, source }, parts: { dir, chapters: [ n … ] }, generated,
+//     chapters: [ { n, key, heading, title, titleOriginal?, lang, words, pages?: [ { n, seg, leafLabel } ],
+//       paragraphs: [ { id, kind: para | row | note | gap, text, terms, ref, speaker?, page?, seg?, lines?, pointerFirst?, cause? } ] } ]
+//   }
+//   bibliotheca/data/parts/<slug>/cNN.json = { slug, chapter, lang, dir, marks, originals?: { id: text },
+//     notes?: { id: [ note ] }, extras?: { id: { … } }, glossary?, voices?, source?, pages?: [ { n, seg, leafLabel,
+//     leafMark, canvas, persian, table, picture?, margins?, catchword?, notes?, … } ] } (NN: the chapter's n, two digits)
+//   where words count the "para" paragraphs only, ids are c<NN>-<p|r|n|g><k> with one counter k per chapter (the
+//   Edict keeps its own), ref is the passage's reference by refScheme, and the English is the book's, sign for sign.
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { CACHE, shelfEntry, checkRights, writeBook, writeIndex, bookPath, ROOT, MAX_BYTES } from './shelf.mjs';
+import { CACHE, shelfEntry, checkRights, writeBook, writeIndex, bookPath, ROOT, MAX_BYTES, englishLicenceOk } from './shelf.mjs';
 import { stripBoilerplate, splitChapters, normalise, roman, caseCounts } from './text.mjs';
 import { loadLake, buildAliasIndex, tagBook, report } from './tag-terms.mjs';
 import { wordCount } from '../../kino/lib/text.js';
@@ -468,6 +493,79 @@ export function bookRecord(entry, chapters) {
     generated: new Date().toISOString(),
     chapters,
   };
+}
+
+/* The second record builder (the marks design, l.258): a translated book's record in the shape the header comment
+   gives, every field in that order. It throws on a missing field or one the shape does not have; it reads and writes
+   nothing. adapted = { head, chapters, parts }; returns { book, parts }. */
+const T_HEAD = ['format', 'slug', 'title', 'titleOriginal', 'titleEnglishFull', 'titleTransliteration', 'author', 'attribution', 'translator', 'sourceTranslator', 'editors', 'work', 'era', 'eraSource', 'dateText', 'language', 'original', 'edition', 'apparatus', 'selection', 'marksUsed', 'brackets', 'refScheme', 'rights', 'pictures', 'manuscript', 'speakers', 'intro', 'introSources', 'originalKey', 'labelFacts', 'labelCheck', 'counts', 'parts', 'generated'];
+const T_HEAD_OPT = new Set(['titleEnglishFull', 'titleTransliteration', 'sourceTranslator', 'pictures', 'manuscript', 'speakers', 'originalKey']);
+const T_CHAPTER = ['n', 'key', 'heading', 'title', 'titleOriginal', 'lang', 'words', 'pages', 'paragraphs'];
+const T_CHAPTER_OPT = new Set(['titleOriginal', 'pages']);
+const T_PARA = ['id', 'kind', 'text', 'terms', 'ref', 'speaker', 'page', 'seg', 'lines', 'pointerFirst', 'cause'];
+const T_PARA_OPT = new Set(['speaker', 'page', 'seg', 'lines', 'pointerFirst', 'cause']);
+const T_PART = ['slug', 'chapter', 'lang', 'dir', 'marks', 'originals', 'notes', 'extras', 'glossary', 'voices', 'source', 'pages'];
+const T_PART_OPT = new Set(['originals', 'notes', 'extras', 'glossary', 'voices', 'source', 'pages']);
+export const T_KINDS = ['para', 'row', 'note', 'gap'];
+const T_CAUSES = ['lost', 'never-copied', 'repeat-photo'];
+function shaped(o, keys, opt, what) {
+  if (!o || typeof o !== 'object' || Array.isArray(o)) throw new Error(`${what}: not an object`);
+  for (const k of Object.keys(o)) if (!keys.includes(k)) throw new Error(`${what}: the field "${k}" is not in the translated-book shape`);
+  const out = {};
+  for (const k of keys) {
+    if (o[k] === undefined) { if (opt.has(k)) continue; throw new Error(`${what}: the field "${k}" is missing`); }
+    out[k] = o[k];
+  }
+  return out;
+}
+export function translatedRecord({ head, chapters, parts }) {
+  const h = shaped(head, T_HEAD, T_HEAD_OPT, 'head');
+  const fail = msg => { throw new Error(`${h.slug}: ${msg}`); };
+  if (h.format !== 'vm-translated/1') fail(`format is "${h.format}"`);
+  if (!/^[a-z0-9-]+$/.test(h.slug || '')) fail('slug');
+  for (const k of ['title', 'eraSource']) if (typeof h[k] !== 'string' || !h[k]) fail(`${k} must be a non-empty string`);
+  if (!h.author || typeof h.author !== 'object' || !h.author.name) fail('author must be an object with a name');
+  if (h.translator?.kind !== 'ai' || h.translator.name !== 'Claude' || h.translator.died !== null || !/^\d{4}-\d{2}-\d{2}$/.test(h.translator.made || '')) fail('translator must be Claude, of kind "ai", with the day it was made');
+  if (h.translator.reviewedBy === 'person') fail('a translated book a person read has no label yet');
+  if (!Array.isArray(h.editors)) fail('editors must be a list');
+  if (!Array.isArray(h.era) || h.era.length !== 2 || !h.era.every(Number.isFinite)) fail('era must be two years');
+  if (!Array.isArray(h.language?.original) || !h.language.original.every(l => l.name && l.code) || !h.language.scholarOf || h.language.english !== 'en-GB') fail('language');
+  if (!['ai-transcription', 'ai-reading', 'wikisource-typing'].includes(h.original?.madeBy) || !['editor', 'vm', 'none'].includes(h.original?.marks)) fail('original');
+  if (!h.edition?.citation || !h.edition.source) fail('edition must have a citation and a source');
+  if (!Array.isArray(h.apparatus) || !Array.isArray(h.marksUsed)) fail('apparatus and marksUsed must be lists');
+  if (h.rights?.english !== null && !englishLicenceOk(h.rights?.english)) fail('rights.english must be null, or the licence the owner decided for the English (shelf.mjs ENGLISH_LICENCE) with the day of the decision');
+  const rs = h.refScheme;
+  if (!rs?.form || !rs.edition || (rs.year == null && !rs.yearNote) || !Array.isArray(rs.parts) || !rs.parts.every(p => p.level && p.by && p.name) || !rs.key) fail('refScheme');
+  if (!Array.isArray(h.labelCheck?.phrases) || !h.labelCheck.phrases.length) fail('labelCheck.phrases');
+  if (!h.counts || !Number.isInteger(h.counts.paragraphs) || !h.counts.signs || !h.counts.source || 'redactions' in h.counts) fail('counts (no redactions: nothing is cut from the notes since 5 December 2026)');
+  if (!h.parts?.dir || !Array.isArray(h.parts.chapters)) fail('parts');
+  if (!Array.isArray(chapters) || !chapters.length) fail('no chapters');
+  const ids = new Set();
+  const book = { ...h, chapters: chapters.map((c, ci) => {
+    const ch = shaped(c, T_CHAPTER, T_CHAPTER_OPT, `chapter ${ci}`);
+    if (!Number.isInteger(ch.n) || !ch.key || !ch.lang || !Number.isInteger(ch.words) || !Array.isArray(ch.paragraphs)) fail(`chapter ${ci}: n, key, lang, words and paragraphs`);
+    if (ch.pages && !ch.pages.every(p => Number.isInteger(p.n) && Number.isInteger(p.seg) && p.leafLabel)) fail(`chapter ${ch.n}: pages`);
+    ch.paragraphs = ch.paragraphs.map(p => {
+      const q = shaped(p, T_PARA, T_PARA_OPT, `chapter ${ch.n} paragraph ${p.id}`);
+      if (!/^c\d{2}-[pnvgr]\d{2,}$/.test(q.id || '') || ids.has(q.id)) fail(`the id "${q.id}" is not of the pattern, or is there twice`);
+      ids.add(q.id);
+      if (!T_KINDS.includes(q.kind)) fail(`${q.id}: kind "${q.kind}"`);
+      if (typeof q.text !== 'string' || !Array.isArray(q.terms) || typeof q.ref !== 'string' || !q.ref) fail(`${q.id}: text, terms and ref`);
+      if ((q.kind === 'gap') !== (q.cause !== undefined) || (q.cause !== undefined && !T_CAUSES.includes(q.cause))) fail(`${q.id}: a gap, and only a gap, has a cause`);
+      return q;
+    });
+    return ch;
+  }) };
+  if (book.chapters.reduce((n, c) => n + c.paragraphs.length, 0) !== h.counts.paragraphs) fail('counts.paragraphs');
+  const ns = new Set(book.chapters.map(c => c.n));
+  const outParts = (parts || []).map(p => {
+    const q = shaped(p, T_PART, T_PART_OPT, `part ${p?.chapter}`);
+    if (q.slug !== h.slug || !ns.has(q.chapter) || !q.lang || !['ltr', 'rtl'].includes(q.dir) || !q.marks) fail(`part ${q.chapter}: slug, chapter, lang, dir and marks`);
+    for (const k of ['originals', 'notes', 'extras']) if (q[k]) for (const id of Object.keys(q[k])) if (!ids.has(id)) fail(`part ${q.chapter}: ${k} names ${id}, which is no paragraph`);
+    return q;
+  });
+  if (outParts.length !== book.chapters.length || JSON.stringify(outParts.map(p => p.chapter)) !== JSON.stringify(h.parts.chapters)) fail('one part per chapter, as parts.chapters lists them');
+  return { book, parts: outParts };
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {

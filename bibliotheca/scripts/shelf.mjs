@@ -731,6 +731,51 @@ export const SHELF = [
     // follows its last chapter as a chapter of its own (499: book × 100 + 99).
     start: /^BOOK IV\.$/, parts: 2, chapters: 12,
     sections: [{ heading: /^\s*APPENDIX TO BOOK IV$/, n: 499, title: 'Appendix', part: true }],
+    // The volume's own decisions, from its cast of 6 December 2026 (bibliotheca/data/cast/wealth-of-nations-2.json, whose
+    // overrides say who or what each is): the bare names the volume means one man, place, company or battle by and other
+    // books, or volume I, may mean another by (Mary II, "William and Mary", where volume I's is Mary I; Robert II of
+    // France; Ferdinand of Aragon, Isabella's husband; the ministers, writers and colonies of Smith's day; the South
+    // Sea, Plymouth and Eastland companies; Hannibal's battles and family); then the phrases that name what the bare
+    // word does not (Sir Matthew Decker, where the lake gives "Matthew" to the Gospel; John II of France; the saints'
+    // islands, palace and orders; the Hudson's Bay and Mississippi companies; the island of St. Domingo, Hispaniola, and
+    // the French colony on it, Saint-Domingue; the statutes' "Geo. I.", "Geo. II.", "Geo. III."; the first and second
+    // Punic wars; Hutchinson's history and Du Cange's glossary in the notes; the Teutonic order by its whole phrase, the
+    // bare adjective being the Germanic peoples' in other books; Guernsey the island, as Jersey is, not the Bailiwick).
+    // "Political Economy" and "Moral Philosophy", which Smith names as sciences, stay this volume's, since other books
+    // use the words in titles ("Some Leading Principles of Political Economy"). The court of Rome is the papacy (the lake
+    // has no Holy See, so the Catholic Church), not the ancient city the shared decision gives "Rome"; the duchy of Milan
+    // is the only Milan the volume names. The ideas: Smith's "mercantile" or "commercial system" is mercantilism; his
+    // "agricultural systems" and the French "Economists" are physiocracy; the Stoics and the Peloponnesian war are named
+    // as such. Left untagged: "Henry IV. of France" (c503-p03, where the volume's other Henry IV is England's), Hamilcar's
+    // "son-in-law Asdrubal" (Hasdrubal the Fair, where the volume's other Asdrubal is Hannibal's brother), and "the
+    // council of Plymouth" (the Council for New England, not the Plymouth Company).
+    decisions: {
+      'South Sea': 'Q1210696', 'South-sea': 'Q1210696', Anne: 'Q119702', Sardinia: 'Q165154',
+      Asdrubal: 'Q311702', Colbert: 'Q188971', Mary: 'Q130812', Cromwell: 'Q44279', Protector: 'Q44279', Madeira: 'Q30188',
+      'Nova Scotia': 'Q98931415', Plymouth: 'Q917078', Bahama: 'Q5363289', Lucyan: 'Q5363289', Carthagena: 'Q657461',
+      Congo: 'Q796583', Eastland: 'Q4532868', Milanese: 'Q153529', Mun: 'Q505697',
+      Parma: 'Q165040', Pelham: 'Q244766', Surinam: 'Q7646305', Westminster: 'Q5123526', Abbeville: 'Q28520', Academy: 'Q193093',
+      Alexander: 'Q8409', Almagro: 'Q207668', Amilcar: 'Q185101', Arbuthnot: 'Q435816', Basil: 'Q78',
+      Bell: 'Q4082079', Bouchaud: 'Q3298606', Braganza: 'Q853342', Burman: 'Q730541', Caesar: 'Q1048', Calcraft: 'Q6224781',
+      Calvin: 'Q37577', Cannae: 'Q179591', Carreri: 'Q1526119', Cassendi: 'Q192315', Cato: 'Q180081',
+      Chatham: 'Q208663', Choiseul: 'Q289149', Cortes: 'Q7326', Davenant: 'Q2372111', Ferdinand: 'Q12860',
+      Guastalla: 'Q706596', Jersey: 'Q15706498', Lange: 'Q4253718', Lowndes: 'Q8014738', Lucern: 'Q12121', Luther: 'Q9554',
+      Mahomet: 'Q9458', Methuen: 'Q609058', Modena: 'Q252580', Newcastle: 'Q1425428',
+      Northumberland: 'Q23079', Oceana: 'Q7727029', Porée: 'Q2960049', Portico: 'Q936234', Riquet: 'Q714166',
+      Robert: 'Q178918', Scipio: 'Q2253', Sound: 'Q104662', Swift: 'Q41166', Trebi: 'Q271873', Troll: 'Q942376',
+      Tyrol: 'Q3161452', 'United Company of Merchants': 'Q83164', Ustaritz: 'Q4639752', Whitehall: 'Q391620', Zama: 'Q200056',
+      'Teutonic order': 'Q48189', Guernsey: 'Q3311985', 'Political Economy': 'Q47555', 'Moral Philosophy': 'Q9465',
+      'Matthew Decker': 'Q5619170', 'king John of France': 'Q169992', 'St. James': 'Q272162', 'St. Francis': 'Q676555',
+      'St. Christopher': 'Q204989', 'St. Thomas': 'Q463937', 'Hudson’s Bay company': 'Q76039', 'Mississippi company': 'Q1192494',
+      'St. Domingo': 'Q25277', 'colony of St. Domingo': 'Q861551', 'colony of St Domingo': 'Q861551',
+      'Geo. I': 'Q130805', 'Geo. II': 'Q131981', 'Geo. III': 'Q127318', 'first Punic war': 'Q6286', 'second Punic war': 'Q6271',
+      Hutchinson: 'Q1892842', 'Du Cange': 'Q442240', 'court of Rome': 'Q9592', Milan: 'Q153529',
+      'mercantile system': 'Q162527', 'commercial system': 'Q162527', 'Commercial System': 'Q162527',
+      'agricultural systems': 'Q183244', Economists: 'Q183244', economists: 'Q183244', Stoics: 'Q48235', 'Peloponnesian war': 'Q33745',
+      // The note "{See the Journal of Mr De Lange, in Bell's Travels}" (c409-p40): "Lange" is tagged, and the words
+      // before it, left standing alone, are the note's, not a name.
+      ...untag('Henry IV. of France', 'son-in-law Asdrubal', 'council of Plymouth', 'See the Journal of Mr'),
+    },
   }),
   gibbon(1, {
     gutenberg: 731, first: 1, count: 15, written: 1775, published: 1776, appeared: '1776 (London: W. Strahan and T. Cadell)',

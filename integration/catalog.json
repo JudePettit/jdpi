@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T14:31:52.432Z",
+  "generated": "2026-12-06T16:36:14.946Z",
   "name": "Vitruvian Manager data catalogue",
   "publisher": "JDP-Iq",
   "description": "Every public dataset in Vitruvian Manager (VM, by JDP-Iq), with its fields, size, licence and sources. Read-only; no keys. Files are static JSON on this site; the MCP server (/mcp) and the JSON API (/api/v1/) query them with row and size caps.",
@@ -1133,16 +1133,16 @@
           "description": "Soft-news class when the story is not hard news: s sport, e entertainment, l lifestyle; absent for news"
         }
       ],
-      "rows": 5302,
+      "rows": 5311,
       "licence": "Headlines, standfirsts and links © their publishers, quoted for reference; selection and metadata © JDP-Iq.",
       "sources": [
         "RSS and Atom feeds of the publishers listed in intelligence-briefing-sources",
         "Political positions: AllSides Media Bias Ratings, otherwise Media Bias/Fact Check, adjusted to five steps"
       ],
-      "updated": "2026-12-05",
+      "updated": "2026-12-06",
       "refresh": "twice daily",
       "page": "q/briefing.html",
-      "bytes": 2289996
+      "bytes": 2296324
     },
     {
       "id": "intelligence-briefing-sources",
@@ -1207,10 +1207,10 @@
         "Media Bias/Fact Check",
         "The publishers' own feeds"
       ],
-      "updated": "2026-12-05",
+      "updated": "2026-12-06",
       "refresh": "twice daily",
       "page": "q/briefing.html",
-      "bytes": 2289996
+      "bytes": 2296324
     },
     {
       "id": "daily-synopsis-stories",
@@ -2229,7 +2229,7 @@
           "description": "English Wikipedia article"
         }
       ],
-      "rows": 15902,
+      "rows": 16171,
       "licence": "Wikidata facts, labels and descriptions CC0; tags and links © JDP-Iq. (Wikipedia summaries, CC BY-SA 4.0, are only in the full entity records.)",
       "sources": [
         "Wikidata (CC0)",
@@ -2242,7 +2242,7 @@
         "lake/data/index.json",
         "lake/data/e/*.json"
       ],
-      "bytes": 4709947
+      "bytes": 4784147
     },
     {
       "id": "retrospective-wars",

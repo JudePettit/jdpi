@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T12:36:43.586Z",
+ "generated": "2026-12-06T16:07:17.754Z",
  "books": [
   {
    "slug": "the-prince",
@@ -89,8 +89,8 @@
    "words": 217807,
    "chapters": 14,
    "paragraphs": 1194,
-   "terms": 1279,
-   "generated": "2026-12-05T01:10:59.201Z",
+   "terms": 2698,
+   "generated": "2026-12-06T16:07:17.144Z",
    "set": {
     "slug": "wealth-of-nations",
     "title": "The Wealth of Nations",

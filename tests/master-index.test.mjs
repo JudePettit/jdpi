@@ -1442,9 +1442,11 @@ test('page: the Duchy of Milan appears in one place, Bibliotheca · Augmented Bo
   const milan = await card('Q153529'), lake = read(`lake/data/e/${153529 % 512}.json`).Q153529;
   assert.equal(milan.head, `Appears in Vitruvian Manager · ${lake.mentions.length}`);
   assert.deepEqual(milan.suites.find(([s]) => s === 'Bibliotheca'), ['Bibliotheca', ['Augmented Books']], JSON.stringify(milan.suites));
-  const w = lake.mentions.find(m => m.m === 'neo-classic').w;
-  assert.equal(milan.chapters.length, w.length, 'a link for each chapter it is named in');
-  for (const [[label, hash], [ch, p, n, heading]] of milan.chapters.map((c, i) => [c, w[i]])) {
+  // The Prince's line (since the re-tag of 6 December 2026 Wealth of Nations II names the Duchy too, on a line of its own).
+  const w = lake.mentions.find(m => m.m === 'neo-classic' && String(m.u).includes('#book=the-prince&')).w;
+  const prince = milan.chapters.filter(([, hash]) => hash.includes('#book=the-prince&'));
+  assert.equal(prince.length, w.length, 'a link for each chapter it is named in');
+  for (const [[label, hash], [ch, p, n, heading]] of prince.map((c, i) => [c, w[i]])) {
     assert.equal(label, `${heading || `Chapter ${ch}`}${n > 1 ? ` (${n})` : ''}`);
     assert.match(hash, new RegExp(`#book=the-prince&ch=${ch}&p=${p}&t=Q153529$`));
   }

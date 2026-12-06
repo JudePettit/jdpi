@@ -1,0 +1,90 @@
+Karl Marx and the Close of His System: the cast — 52 names the lake does not know, seen at least twice (Wikidata: 0 requests, 466 answers from the cache)
+  resolved 18 into 15 records: 15 auto (fed to the lake), 0 review (fed once a human flips them); 21 unresolved; 13 skipped by the overrides
+  threshold 0.75; 25 overrides; era 1867–1896, names bound to 1896 (1896 for a name only a note uses)
+
+Auto: fed to the lake: 15
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.87  Q58031     person       1863–1941   Sombart (45) + Werner Sombart                   Werner Sombart — German economist, sociologist, historian (1863-1941)
+  0.73  Q1126986   person       1863–1932   Schmidt (10) + Conrad Schmidt                   Conrad Schmidt — German journalist (1863–1932)
+  0.39  Q4212911   work                     Geschichte (5)                                  Capital and Interest — book by Eugen von Böhm-Bawerk
+  0.82  Q64265     person       1821–1898   Karl Knies (4) + Knies                          Karl Knies — German economist and university lecturer (1821-1898)
+  0.60  Q63695     person       1805–1875   Rodbertus (4)                                   Johann Karl Rodbertus — economist from Germany (1805-1875)
+  0.85  Q58784     work         1867–       Das Kapital (3)                                 Capital: A Critique of Political Economy — foundational theoretical text of Karl Marx
+  0.52  Q2256907   person       1857–1943   Loria (3)                                       Achille Loria — Italian economist (1857–1943)
+  0.48  Q95287     person       1863–1908   Adler (2)                                       Georg Adler — German economist (1863–1908)
+  0.51  Q1984850   person       1640–1698   Barbon (2)                                      Nicholas Barbon — English economist, physician and financial speculator
+  0.83  Q64        polity       1244–       Berlin (2)                                      Berlin — federated state, capital and largest city of Germany
+  0.88  Q1735      place        1234–       Innsbruck (2)                                   Innsbruck — capital of the state of Tyrol, Austria
+  0.52  Q2108217   null         1843–       Macmillan (2)                                   Macmillan Publishers — international publishing company
+  0.63  Q8018517   person       1853–1915   Smart (2)                                       William Smart — British economist
+  0.68  Q1022      polity                   Stuttgart (2)                                   Stuttgart — city on the Neckar river and capital of the federal state Baden-Württemberg, Germany
+  0.87  Q3806      place        1078–       Tübingen (2)                                    Tübingen — town in central Baden-Württemberg, Germany
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 4, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Schmidt": 'Q1126986', // Conrad Schmidt (in the shelf)
+  "Adler": 'Q95287', // Georg Adler (in the shelf)
+  "Smart": 'Q8018517', // William Smart (in the shelf)
+  None proposed for 1, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "Geschichte" (Q4212911 Capital and Interest): the author’s Geschichte und Kritik der Kapitalzinstheorieen (Innsbruck, 1884), the first volume of Capital and Interest, five times; the bare word is never tagged or fed: the shelf tags the whole title as the text cites it (“Geschichte und Kritik der Kapitalzinstheorieen”, “Geschichte und Kritik”, and in English “History and Criticism of Theories of Capital and Interest”), and this record brings the work into the lake
+
+Skipped by the overrides: 13
+  "English" (6) → Q34640 English Channel: the language five times (“English translation”, “an English dress”, “in plain English”) and Bonar’s “our own English socialists” once: an adjective, which the tagger gives to a country only by a shelf decision, and none fits the language
+  "Kritik" (6) → Q220002 Critique of Pure Reason: a word of German titles (Geschichte und Kritik, Zur Kritik, Kritik der Marxschen Werttheorie, Adler’s Grundlagen der Karl Marxschen Kritik), never Kant’s Critique of Pure Reason; a title is tagged only whole
+  "Archiv" (4) → Q166118 archives: the journal Archiv für soziale Gesetzgebung und Statistik, where Sombart’s article stood (chapters II, III and V): a journal, which the cast does not feed, not archives in general
+  "Zur Kritik" (4) → Q230317 A Contribution to the Critique of Political Economy: Sombart’s article Zur Kritik des ökonomischen Systems von Karl Marx (Archiv für soziale Gesetzgebung, vol. vii, part 4; chapters III and V), not Marx’s Zur Kritik der politischen Ökonomie of 1859; Wikidata’s search returned no item for the article
+  "Engl" (3) → Q21 England: an abbreviation, “Engl. Transl.”, English translation, not England
+  "Carlo" (2) → Q165534 Carlo Goldoni: Marx’s given name in the Italian title of Loria’s article, “L’opera postuma di Carlo Marx”, where Marx is tagged; not Carlo Goldoni
+  "Das Geld" (2) → Q607232 L'Argent: Knies’s Das Geld (Berlin, 1873), cited in chapter IV’s notes, not Zola’s novel; Wikidata’s search returned no item for Knies’s book
+  "Jahrb" (2) → Q56512538 Märkisches Jahrbuch für Geschichte: an abbreviation, “Jahrb. f. Nationalök.”, the journal Jahrbücher für Nationalökonomie und Statistik (the Introduction’s note 4): a journal, which the cast does not feed, not an almanac of Brandenburg history
+  "March" (2) → Q2569076 March: the month (“He died in March, 1883”; “March, 1895”), not the town in Cambridgeshire
+  "Nationalök" (2) → Q12328360 The Danish Economic Society: an abbreviation in “Jahrb. f. Nationalök.”, the journal’s title, not a Danish society
+  "OCR" (2) → Q1788299 Knights of the Cross with the Red Star: the shelf’s own bracketed note on the two tables the scans’ OCR cannot read (chapter II), not the author’s text and not a religious order
+  "Pref" (2) → Q1164859 Préfailles: an abbreviation, “Pref.”, Engels’s preface to Capital’s second and third volumes (Bonar’s preface), not a commune in France
+  "Russian" (2) → Q34266 Russian Empire: the language (“translated from the Russian”, Bonar’s preface) and Loria’s figure “the Russian campaign” of the Marxian system (chapter III): neither is the Russian Empire, and the text does not name the campaign it alludes to
+
+Unresolved: 21
+  "Ibid" (7): no candidate fits: Q5984045 Ibid (first dated 1928, after 1896)
+        c02-n15: …tain the strict answer to the problem given ([Ibid]., p. 564). We shall by and by have to deal m…
+  "July" (5): no candidate fits: Q16183076 July (first dated 1980, after 1896)
+        c00-n26: …i, and Graziadei in the Critica Sociale from [July] to November, 1894.
+  "November" (4): no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)
+        c00-n26: …raziadei in the Critica Sociale from July to [November], 1894.
+  "Kapitalzinstheorieen" (3): Wikidata has no item of that name
+        c01-n12: … in another place (Geschichte und Kritik der [Kapitalzinstheorieen], 1884, pp. 421 seq.; English translation by …
+  "Die Durchschnittsprofitrate" (2): Wikidata has no item of that name
+        c00-n26: …5, new series, vol. xi. pp. 452–65; Schmidt, [Die Durchschnittsprofitrate] auf Grund des Marxschen Wertgesetzes, Stuttg…
+  "February" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-n26: …uma di Carlo Marx, Nuova Antologia, vol. i., [February], 1895, p. 18), which contains some essays no…
+  "Gesetzgebung" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-n10: …ems von Karl Marx, in the Archiv fur sociale [Gesetzgebung], vol. vii., part 4, pp. 571 seq.
+  "Grundlagen" (2): no candidate fits: Q108744738 Grundlagen und Fortschritte im Garten- und Weinbau (undated and little known (0 sitelinks): a namesake); Q5612089 Grundlagen der Mathematik (dated 1934, after 1896); Q107625715 Foundations of Analysis (dated 1930, after 1896)
+        c01-n04: …5,17, 49, 87, and often. Compare also Adler, [Grundlagen] der Karl Marxschen Kritik der bestehenden Vo…
+  "Jahrbücher" (2): no candidate fits: Q13554324 Jahrbücher der Gewächskunde (undated and little known (3 sitelinks): a namesake)
+        c00-n26: …contains some essays not known to me; Lexis, [Jahrbücher] für Nationalökonomie, 1885, new series, vol.…
+  "Karl Marxschen Kritik" (2): Wikidata has no item of that name
+        c01-n04: …nd often. Compare also Adler, Grundlagen der [Karl Marxschen Kritik] der bestehenden Volkswirtschaft, Tübingen, 1…
+  "L’opera" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-n26: …on of Loria’s, I draw up the following list ([L’opera] postuma di Carlo Marx, Nuova Antologia, vol.…
+  "Marxschen Wertgesetzes" (2): Wikidata has no item of that name
+        c00-n26: …t, Die Durchschnittsprofitrate auf Grund des [Marxschen Wertgesetzes], Stuttgart, 1889; a discussion of the latter…
+  "May-flies" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p30: …ion that animals of all kinds, elephants and [May-flies] included, have the same length of life; for …
+  "Nationalökonomie" (2): no candidate fits: Q295347 Economic and Philosophic Manuscripts of 1844 (dated 1932, after 1896)
+        c00-n26: …ssays not known to me; Lexis, Jahrbücher für [Nationalökonomie], 1885, new series, vol. xi. pp. 452–65; Schm…
+  "Neue Zeit" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-n26: …ol. ii. (1891), pp. 352 seq.; Schmidt again, [Neue Zeit], 1892–3, Nos. 4 and 5; Landé, in the same, N…
+  "Nos" (2): no candidate fits: Q1515393 Nederlandse Omroep Stichting (first dated 1969, after 1896)
+        c00-n26: … 352 seq.; Schmidt again, Neue Zeit, 1892–3, [Nos]. 4 and 5; Landé, in the same, Nos. 19 and 20…
+  "Nuova Antologia" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-n26: …llowing list (L’opera postuma di Carlo Marx, [Nuova Antologia], vol. i., February, 1895, p. 18), which cont…
+  "On Value" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p41: …he celebrated fourth section of the chapter “[On Value],” clearly and definitely stated that by the …
+  "Prof" (2): no candidate fits: Q17489794 Prof (first dated 1984, after 1896)
+        c01-n12: …, 1884, pp. 421 seq.; English translation by [Prof]. Smart: Macmillan, 1890, pp. 367 seq.) an ex…
+  "Professor Sombart" (2): Wikidata has no item of that name
+        c00-p11: The criticism of [Professor Sombart], with which the essay ends, seems to dispose…
+  "Tübinger Zeitschrift" (2): Wikidata has no item of that name
+        c00-n26: …scussion of the latter work by myself in the [Tübinger Zeitschrift] f. d. ges. Staatsw., 1890, p. 590 seq. by Lo…

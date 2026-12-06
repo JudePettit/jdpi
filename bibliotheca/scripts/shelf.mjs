@@ -1481,6 +1481,18 @@ export const SHELF = [
       ...untag('natural law'),
       // Bonar writes the author's name unhyphenated, "Professor Böhm Bawerk"
       'Böhm-Bawerk': 'Q311535', 'Böhm Bawerk': 'Q311535', Marx: 'Q9061', Engels: 'Q34787', Smith: 'Q9381', Ricardo: 'Q160270', Hegel: 'Q9235',
+      // The book's own names for three men its cast feeds the lake without them ("local" in the cast's overrides,
+      // bibliotheca/data/cast/karl-marx-and-the-close-of-his-system.json), since elsewhere the bare surnames mean others or
+      // are words: Conrad Schmidt (Gibbon's Schmidt is a historian of the Mongols), Georg Adler and "Prof. Smart", William Smart.
+      Schmidt: 'Q1126986', Adler: 'Q95287', Smart: 'Q8018517',
+      // The author's Geschichte und Kritik der Kapitalzinstheorieen (Innsbruck, 1884), the first volume of Capital and
+      // Interest, tagged as the whole title the text cites, never by its bare first word (the cast's record brings the work
+      // into the lake): in full, short, and in English (chapter IV, "my History and Criticism of Theories of Capital and Interest").
+      'Geschichte und Kritik der Kapitalzinstheorieen': 'Q4212911', 'Geschichte und Kritik': 'Q4212911', 'History and Criticism of Theories of Capital and Interest': 'Q4212911',
+      // The ideas the Master Index has that the book names by an adjective: "the Marxian system", "the Marxian theory", "the
+      // Marxian literature" (64 times) are Marxism's; "the so-called Austrian economists" (chapter V) are the Austrian school;
+      // Bonar's "French Economists of the eighteenth century, who assigned it to land" (the preface) are the physiocrats.
+      Marxian: 'Q7264', 'Austrian economists': 'Q203411', 'French Economists': 'Q183244',
     },
   },
   /* Wieser's Der natürliche Werth (Vienna, 1889) in Christian A. Malloch's translation, edited by William Smart: Natural

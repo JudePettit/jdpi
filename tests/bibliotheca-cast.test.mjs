@@ -460,6 +460,30 @@ test('built: every book with a cast is tagged with it (re-tagged after the lake 
   }
 });
 
+// The owner's tagging request of 15 November 2026 (ledger row BI-18: "a test reports any name left untagged"): every name
+// the cast's first step sees in a book with a cast that the reader leaves untagged (against the whole lake and the shelf's
+// decisions, as the book is tagged) is in its cast, as a review record, a book-only name, a skipped name or an unresolved
+// one, each with its reason in the cast file and its report; a name it does not account for is reported here.
+// KNOWN_GAPS holds what the test found when it was written (6 December 2026), so they stay in sight until fixed: the
+// Prince's cast was made on 31 October, before its own entities were in the lake, and now that "Orsini" and "Agathocles"
+// are tagged the first names before them stand alone ("Nicolo" is Nicolo Orsini, Nicolo Vitelli and Machiavelli himself,
+// "the Sicilian" Agathocles); cast.mjs cannot be run again for the Prince until its first-run error is mended (decision
+// "Milan" names Q153529, which lakeWithoutCast takes out of the lake because only the Prince's tags mention it).
+const KNOWN_GAPS = { 'the-prince': ['Nicolo', 'Sicilian'] };
+test('built: every name the reader leaves untagged in a book with a cast is in its cast, with its reason', () => {
+  assert.ok(casts.some(c => c.slug === 'karl-marx-and-the-close-of-his-system'), 'Böhm-Bawerk’s Karl Marx and the Close of His System has a cast (step 7’s first book)');
+  const lake = loadLake();
+  for (const cast of casts) {
+    const entry = shelfEntry(cast.slug), book = readBook(cast.slug);
+    const names = extractNames(book, buildAliasIndex(lake, { decisions: entry.decisions }), { year: entry.work.published, common: commonWords(book) });
+    const known = new Set([...cast.records.flatMap(r => [r.name, ...r.aliases]), ...cast.skipped.flatMap(s => [s.name, ...(s.aliases || [])]), ...cast.unresolved.map(u => u.name)].map(nameKey));
+    const missing = names.filter(n => ![n.name, ...n.spellings].some(s => known.has(nameKey(s))));
+    assert.deepEqual(missing.map(n => n.name), KNOWN_GAPS[cast.slug] || [], `${cast.slug}: names left untagged that its cast does not account for (run cast.mjs ${cast.slug}): ${missing.map(n => `${n.name} (${n.mentions}; ${n.contexts[0]})`).join('; ')}`);
+    for (const u of cast.unresolved) assert.ok(u.why, `${cast.slug} "${u.name}": why it is left`);
+    for (const s of cast.skipped) assert.ok(s.note, `${cast.slug} "${s.name}": why it is skipped`);
+  }
+});
+
 // The small points of 4 December 2026: the cast holds a canon item's names as the lake does (its reviewed list, not
 // Wikidata's first six), and drops the misleading shared names the lake drops (aliases.mjs ALIAS_DROP), by QID.
 test('lakeAliases: a canon item keeps the canon’s reviewed names, and a name ALIAS_DROP takes goes, as in the lake build', async () => {

@@ -1,5 +1,15 @@
-/* Bibliotheca · Neo Book (its own module since November 2026; it was Kino's): public-domain classics read on screen, every term the Master Index knows
+/* Bibliotheca · Augmented Books (called Neo Book until December 2026; its own module since November 2026; it was
+   Kino's): classics read on screen (marks.js SHELVES says what the shelf holds), every term the Master Index knows
    highlighted, and a companion pane beside the text (AR Mode) with the terms on screen, a term's entry and the era's screens.
+
+   The shelves (order step 5, BI-32): one reader for four shelves, Books, Articles, Papers and Antiquity (marks.js
+   SHELVES, the one table of their names and lines). Each index row says which it stands on (shelf); the shelf control
+   is shown only when two shelves or more hold a text, and the page's name, its dek's first sentence, the text control's
+   label and the counts are the open text's shelf's. Today every text is on Books, so the page is as it was apart from
+   its name. The address needs no shelf: a text's slug says where it stands.
+   The marks of step 5 (the marks design of 4 December 2026): the mark (a) on a paragraph whose record says by "ai" (lib/text.js),
+   the context mark "!" beside the title of a text whose row has a context record, and the work's and the author's
+   positions under the byline, all from marks.js, and one popover for the marks (openPop).
 
    Data, built by bibliotheca/scripts/build-book.mjs (its header holds the contract):
      ../data/index.json            the shelf: { generated, books: [{ slug, title, author, translator, year, era, words, … }] }
@@ -69,7 +79,8 @@ import { WORDING, isShown, plain, cite, nameMap, linksFrom, readOn } from '../li
 // one table (../lib/marks.js).
 import { isTranslated, translatedChapterHtml, partFills, partPath, introHtml, originalHtml } from './lib/translated.js';
 import { TRANSLATED_BY_AI, SHELF_SUFFIX, SPOKEN_LABEL, META_AUTHORSHIP, ORIGINAL_BADGE, TRANSLATION_HEAD, PICTURES_HEAD, ORIGINAL_KEY_HEAD, AI_BYLINE_TAIL, SOURCE_TRANSLATION_TAIL, WORDS_PROSE, unitWord,
-  LABEL_MORE, INTRO_HEAD, UNTAGGED, META_RIGHTS_AI, aiLabel, textCcBySa, rightsOriginal, EU_ORIGINAL_SUBJECT, PICTURES_RIGHTS, listAnd } from '../lib/marks.js';
+  LABEL_MORE, INTRO_HEAD, UNTAGGED, META_RIGHTS_AI, aiLabel, textCcBySa, rightsOriginal, EU_ORIGINAL_SUBJECT, PICTURES_RIGHTS, shortNames,
+  shelfOf, shelfById, shelvesHeld, SHELF_LABEL, RENAMED, CONTEXT_NAME, contextLines, positionsView, positionChip, POSITION_HEADS } from '../lib/marks.js';
 
 const $ = s => document.querySelector(s);
 const $$ = (s, root = document) => [...root.querySelectorAll(s)];
@@ -95,7 +106,7 @@ const store = {
 };
 
 const S = {
-  shelf: [], generated: null, row: null, book: null, chapters: [], ci: -1, labels: new Map(),
+  shelf: [], kind: 'books', generated: null, row: null, book: null, chapters: [], ci: -1, labels: new Map(),
   visible: new Set(), current: null, pin: null, p: null, chipsKey: '',
   term: null, pane: null, eraOf: 'book', vmShown: null, pendingShow: null, vmSeq: 0, bookSeq: 0,
   entities: new Map(), observer: null, headH: 56,
@@ -193,6 +204,10 @@ async function loadBook(slug) {
   S.book = book; S.row = S.shelf.find(b => b.slug === slug) || null; S.chapters = book.chapters || []; S.ci = -1;
   S.labels = new Map(book.author?.qid ? [[book.author.qid, book.author.name]] : []);
   for (const c of S.chapters) for (const p of c.paragraphs) for (const t of validTerms(p)) if (!S.labels.has(t.qid)) S.labels.set(t.qid, t.label);
+  // A text on another shelf: the page takes that shelf's name, list and counts.
+  const kind = shelfOf(S.row);
+  if (kind !== S.kind) { S.kind = kind; renderShelf(); renderMeta(); }
+  $('#shelf-kind').value = kind;
   $('#shelf').value = slug;
   authorshipMeta(isTranslated(book));
   renderBookFront(); renderToc(); renderSources(); renderBookSources(links);
@@ -208,19 +223,38 @@ function authorshipMeta(on) {
 }
 
 /* ---------- the page and the book's front matter ---------- */
+/* The shelves (order step 5, BI-32): the rows on the open text's shelf (S.kind), the shelf control (only when two
+   shelves or more hold a text), and the page's name and dek line, all from marks.js's SHELVES. */
+const onShelf = () => S.shelf.filter(b => shelfOf(b) === S.kind);
+const capital = w => w.charAt(0).toUpperCase() + w.slice(1);
+function renderShelfPick() {
+  const held = shelvesHeld(S.shelf);
+  $('#shelf-kind-label').textContent = SHELF_LABEL;
+  $('#shelf-kind').innerHTML = held.map(s => `<option value="${esc(s.id)}">${esc(s.name)}</option>`).join('');
+  $('#shelf-kind').value = S.kind;
+  $('#shelf-pick').hidden = held.length < 2;
+}
 function renderMeta() {
-  const n = S.shelf.length, words = S.shelf.reduce((a, b) => a + (b.words || 0), 0);
+  const s = shelfById(S.kind), rows = onShelf();
+  $('#shelf-name').textContent = s.name;
+  const eyebrow = $('.nc-front .prp-eyebrow > span')?.lastChild; // "Bibliotheca · <the shelf's name>"
+  if (eyebrow?.nodeType === Node.TEXT_NODE) eyebrow.textContent = ` ${s.name}`;
+  $('#shelf-line').textContent = s.line;
+  const n = rows.length, words = rows.reduce((a, b) => a + (b.words || 0), 0);
   const day = S.generated ? new Date(S.generated).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : null;
   // The books Claude translated have their rights on their own pages (an original's, a picture's), not the shelf's.
-  const k = S.shelf.filter(b => b.translatorKind === 'ai').length;
-  const rights = k > 0 ? `<span>Rights <b>public domain in the US and the UK</b> (${n - k} books; ${esc(META_RIGHTS_AI(k))})</span>` : '<span>Rights <b>public domain in the US and the UK</b></span>';
-  $('#meta').innerHTML = [`<span><b>${n}</b> book${n === 1 ? '' : 's'} on the shelf</span>`, `<span><b>${fmt(words)}</b> words</span>`,
+  // The rights clause is Books' own finding (every book of it is checked public domain in the US and the UK: the data
+  // test); a shelf to come says its own when its design gives it.
+  const k = rows.filter(b => b.translatorKind === 'ai').length;
+  const rights = s.id !== 'books' ? '' : k > 0 ? `<span>Rights <b>public domain in the US and the UK</b> (${n - k} ${s.many}; ${esc(META_RIGHTS_AI(k))})</span>` : '<span>Rights <b>public domain in the US and the UK</b></span>';
+  $('#meta').innerHTML = [`<span><b>${n}</b> ${n === 1 ? s.one : s.many} on the shelf</span>`, `<span><b>${fmt(words)}</b> words</span>`,
     rights, '<span>Terms <b>the Master Index</b></span>', day ? `<span>Built <b>${esc(day)}</b></span>` : ''].join('');
 }
 // Years as the companion pane gives them: 431 BC, not -431 (lib/era.js).
 const year = y => (Number.isFinite(y) ? fmtYear(y) : String(y ?? ''));
 function renderShelf() {
-  $('#shelf').innerHTML = S.shelf.map(b => `<option value="${esc(b.slug)}">${esc(b.title)} · ${esc(b.author || '')}${b.year != null ? ` (${esc(year(b.year))})` : ''}${b.translatorKind === 'ai' ? esc(SHELF_SUFFIX) : ''}</option>`).join('');
+  $('#shelf-label').textContent = capital(shelfById(S.kind).one);
+  $('#shelf').innerHTML = onShelf().map(b => `<option value="${esc(b.slug)}">${esc(b.title)} · ${esc(b.author || '')}${b.year != null ? ` (${esc(year(b.year))})` : ''}${b.translatorKind === 'ai' ? esc(SHELF_SUFFIX) : ''}</option>`).join('');
 }
 const pd = v => /^(pd|public domain)$/i.test(String(v || ''));
 // The people whose death dates were not found after a reasonable search (shelf.mjs, rights.unknown: a translator of the
@@ -267,7 +301,7 @@ function contentsLine(chapters) {
 const coauthors = b => (b.editors || []).filter(e => /^co-author/.test(e.role || '')).map(e => e.name);
 function renderBookFront() {
   const b = S.book, a = b.author || {}, t = b.translator;
-  document.title = `${b.title} · Neo Book · Bibliotheca · ${SHORT}`;
+  document.title = `${b.title} · ${shelfById(S.kind).name} · Bibliotheca · ${SHORT}`;
   $('#book-title').textContent = b.title;
   // The author's name links to his Master Index entry only once the entry is found: a shelf author the Master Index has
   // no record of (Clausewitz, Gibbon and Wieser in November 2026) is named plainly, not linked to an empty address.
@@ -295,6 +329,7 @@ function renderBookFront() {
       ? `<span>Public domain <b>US</b> · <b>UK</b> on a reasonable search${euPd(b.rights) ? ' · <b>EU</b>' : euUnconfirmed(b.rights) ? ' · <b>EU rights unconfirmed</b>' : ''}</span>`
       : `<span>Public domain <b>US · UK${euPd(b.rights) ? ' · EU' : ''}</b>${euUnconfirmed(b.rights) ? ' · <b>EU rights unconfirmed</b>' : ''}</span>`) : ''].join('');
   renderLabel(ai ? b : null);
+  renderMarks(b);
 }
 /* The label of a book Claude translated (the marks design, (b)): at the top of the book, before any of its text, in its
    own words (marks.js, aiLabel, from the book's fields): what shows at first, and the rest with the key in a fold, open
@@ -320,6 +355,100 @@ function renderLabel(b) {
     intro.open = false;
     intro.hidden = false;
   }
+}
+/* The marks of order step 5 (the marks design (c) and (d)), from the text's index row: the context mark "!" beside the
+   title, for a row with a context record (its popover's lines from marks.js contextLines; the same lines printed
+   inline after the title, styles.css), and the positions under the byline, for a row with any (marks.js
+   positionsView: each chip with its year and source, or VM's course placement with its note, which is imported from
+   lake/scripts/thinkers.mjs only when a row needs it; the disputed words, bibliotheca/lib/sources.js's). No text of
+   today's shelf has either, so both stay hidden. */
+const courseNote = once(() => import('../../lake/scripts/thinkers.mjs').then(m => m.POSITION_NOTE));
+async function renderMarks(b) {
+  const row = S.row, ctx = $('#book-context'), print = $('#book-context-print'), pos = $('#book-pos');
+  ctx.hidden = print.hidden = pos.hidden = true;
+  if (closePop.for === ctx) closePop();
+  const authorList = [].concat(row?.authorPosition || []);
+  const hasPos = !!(row?.positions?.length || row?.positionNone || authorList.length);
+  if (!row?.context && !hasPos) return;
+  const needsNote = [...(row.positions || []), ...authorList].some(p => p?.by === 'vm-course');
+  const note = needsNote ? await courseNote().catch(() => '') : '';
+  if (S.book !== b) return;
+  const opts = { courseNote: note, disputedWords: WORDING.flag.DISPUTED };
+  const work = positionsView(row.positions, row.positionNone ?? null, opts);
+  const author = authorList.map(p => positionChip(p, opts));
+  const workLine = [...work.chips, work.blank].filter(Boolean).join('; ');
+  if (hasPos) {
+    const chip = t => `<span class="prp-kind">${esc(t)}</span>`;
+    pos.innerHTML = [`<span class="bk-pos-part"><b>${esc(POSITION_HEADS.work)}</b> ${[...work.chips, work.blank].filter(Boolean).map(chip).join(' ')}${work.disputed ? ` <span class="nc-src-bit">${esc(work.disputed)}</span>` : ''}</span>`,
+      work.change ? `<span class="bk-pos-part">${esc(work.change)}</span>` : '',
+      author.length ? `<span class="bk-pos-part"><b>${esc(POSITION_HEADS.author)}</b> ${author.map(chip).join(' ')}</span>` : ''].join('');
+    pos.hidden = false;
+  }
+  if (row.context) {
+    const lines = contextLines(row, { positionLine: [workLine && row.positions?.length ? workLine : '', ...author].filter(Boolean).join('; ') });
+    ctx.setAttribute('aria-label', CONTEXT_NAME);
+    ctx.title = CONTEXT_NAME;
+    ctx.dataset.pop = lines.join('\n');
+    ctx.hidden = false;
+    print.textContent = lines.join(' ');
+    print.hidden = false;
+  }
+}
+/* The marks' one popover (the marks design (a) and (c)): a mark (.bk-mark, with its lines in data-pop) opens it on
+   hover, focus, a tap, a click, Enter or Space; it stays open while the pointer is over the mark or the popover, and
+   closes with Escape, a click elsewhere, or the pointer leaving both (WCAG 1.4.13: dismissable, hoverable,
+   persistent). The mark's aria-expanded says whether it is open; the popover describes it while open. */
+function openPop(mark) {
+  const pop = $('#mark-pop');
+  if (closePop.for && closePop.for !== mark) closePop();
+  clearTimeout(closePop.timer);
+  pop.innerHTML = String(mark.dataset.pop || '').split('\n').filter(Boolean).map(l => `<p>${esc(l)}</p>`).join('');
+  pop.hidden = false;
+  mark.setAttribute('aria-expanded', 'true');
+  mark.setAttribute('aria-describedby', 'mark-pop');
+  closePop.for = mark;
+  const r = mark.getBoundingClientRect(), w = Math.min(320, innerWidth - 16);
+  pop.style.width = `${w}px`;
+  pop.style.left = `${Math.max(8, Math.min(r.left, innerWidth - w - 8))}px`;
+  const below = r.bottom + 6, h = pop.offsetHeight;
+  pop.style.top = `${below + h > innerHeight - 8 && r.top - h - 6 > 8 ? r.top - h - 6 : below}px`;
+}
+function closePop() {
+  const mark = closePop.for;
+  clearTimeout(closePop.timer);
+  $('#mark-pop').hidden = true;
+  if (!mark) return false;
+  mark.setAttribute('aria-expanded', 'false');
+  mark.removeAttribute('aria-describedby');
+  closePop.for = null;
+  return true;
+}
+closePop.for = null; closePop.timer = 0; closePop.downOpen = null;
+const closeSoon = () => { clearTimeout(closePop.timer); closePop.timer = setTimeout(closePop, 300); };
+function wireMarks() {
+  const markOf = e => e.target.closest?.('.bk-mark[data-pop]');
+  document.addEventListener('pointerover', e => {
+    const m = markOf(e);
+    if (m && e.pointerType === 'mouse') openPop(m);
+    else if (e.target.closest?.('#mark-pop')) clearTimeout(closePop.timer);
+  });
+  document.addEventListener('pointerout', e => {
+    if (!closePop.for || e.pointerType !== 'mouse') return;
+    const to = e.relatedTarget;
+    if (to?.closest?.('#mark-pop') || (to && closePop.for.contains(to))) return;
+    if (markOf(e) === closePop.for || e.target.closest?.('#mark-pop')) closeSoon();
+  });
+  document.addEventListener('pointerdown', e => { const m = markOf(e); closePop.downOpen = m && closePop.for === m ? m : null; }, true);
+  document.addEventListener('focusin', e => { const m = markOf(e); if (m) openPop(m); });
+  document.addEventListener('focusout', e => { if (markOf(e) && closePop.for === markOf(e) && !e.relatedTarget?.closest?.('#mark-pop')) closePop(); });
+  // a click or a tap opens it (a second one on the same mark closes it); Enter and Space are a button's own click
+  document.addEventListener('click', e => {
+    const m = markOf(e);
+    // A second tap closes it; the first tap's focus has already opened it, so only a mark open before the press counts.
+    if (m) { e.preventDefault(); e.stopPropagation(); if (closePop.downOpen === m && e.detail > 0 && e.pointerType !== 'mouse') closePop(); else openPop(m); return; }
+    if (closePop.for && !e.target.closest('#mark-pop')) closePop();
+  }, true);
+  window.addEventListener('scroll', () => { if (closePop.for && !closePop.for.matches(':hover, :focus')) closePop(); }, { passive: true });
 }
 /* Primary and secondary sources (MI-14): the subjects this book is judged a primary or a secondary source on, from the
    one file of judgements (bibliotheca/data/source-links.json), in the one table's words (../lib/sources.js): the main
@@ -401,7 +530,8 @@ function renderSources() {
     <p><b>AR Reader.</b> The book read aloud, the sentence being read marked and kept in view, with the Master Index entry of the nearest term beside it; Hold keeps the pane still, and Screens only lets the pane fill the page with the words under it as subtitles, the screens for the book's era (the Invention Timeline, the Kardashev Tracker and, from 1926, the screens of those years) taking their turn with the entries.</p>
     <p><b>Reader.</b> The book read aloud, the sentence being read marked and kept in view, with no pane: the text alone. AR Mode’s pane, if it is open, stays as it is.</p>
     <p><b>Voice.</b> This device's own voice reads the book, and nothing leaves the browser. An online voice (Microsoft Azure, through ${PRODUCT}'s own proxy) reads only when you choose it, after it says what it will cost: each sentence it reads is then sent to Microsoft Azure to be spoken, and counts against the site's allowance of characters. It is never remembered from one visit to the next.</p>
-    <p><b>Keys.</b> ← → chapters · J K paragraphs · P AR Mode · T its terms on screen · N Reader · A AR Reader · R read or pause · &lt; &gt; slower, faster · H hold the pane · D Screens only · S subtitles · F full screen · Esc closes.</p>`;
+    <p><b>Keys.</b> ← → chapters · J K paragraphs · P AR Mode · T its terms on screen · N Reader · A AR Reader · R read or pause · &lt; &gt; slower, faster · H hold the pane · D Screens only · S subtitles · F full screen · Esc closes.</p>
+    <p><b>Name.</b> ${esc(RENAMED)}</p>`;
 }
 /* The sources of a book Claude translated (the marks design, (b); order step 4): where its original comes from (the
    edition's own credit; a Chinese text's CC BY-SA credit, with its revisions and changes; the manuscript's pictures,
@@ -411,7 +541,8 @@ function renderSources() {
    (marks.js ENGLISH_CC_BY_SA); the Edict's and the Fixed Stars' English have none (rights.english is null). */
 function translatedSources(b, checked) {
   const e = b.edition || {}, r = b.rights || {};
-  const names = listAnd((b.language?.original || []).map(o => o.name));
+  // the languages' short names ("The Classical Chinese text and its edition"), from the book's own records
+  const names = shortNames(b.language?.original);
   const link = (href, text) => `<a href="${esc(href)}" target="_blank" rel="noreferrer">${esc(text)}</a>`;
   const text = [];
   if (b.pictures) text.push(`<p><b>${esc(PICTURES_HEAD)}</b> ${esc(b.pictures.credit)}</p>`);
@@ -435,7 +566,7 @@ function renderChapter(ci) {
   $('#chapter-no').textContent = l.no.replace(/^chapter\s+/i, ''); // the head is narrow: "XII" says it
   $('#chapter-name').textContent = l.title;
   $('#chapter-title').title = [l.no, l.title].filter(Boolean).join(': ');
-  document.title = `${S.book.title}${l.no ? `, ${l.no}` : `: ${l.title}`} · Neo Book · Bibliotheca · ${SHORT}`;
+  document.title = `${S.book.title}${l.no ? `, ${l.no}` : `: ${l.title}`} · ${shelfById(S.kind).name} · Bibliotheca · ${SHORT}`;
   unmark(); // the marks are on ranges of the old text, which is about to go
   S.say = null;
   drawSubs(); // nothing of the new chapter is said yet
@@ -1687,6 +1818,7 @@ async function applyHash({ first = false } = {}) {
 
 /* ---------- events ---------- */
 function wire() {
+  wireMarks();
   // A term in the text or the byline: a plain click uses it; Ctrl, Shift or the middle button open its entry.
   for (const box of [$('#text'), $('#byline')]) box.addEventListener('click', e => {
     const a = e.target.closest('a.term');
@@ -1744,6 +1876,14 @@ function wire() {
     e.preventDefault(); goChapter(S.ci + d);
   });
 
+  // Another shelf (the control is shown only when two shelves or more hold a text): its first text, as another book.
+  $('#shelf-kind').addEventListener('change', async () => {
+    const first = S.shelf.find(b => shelfOf(b) === $('#shelf-kind').value);
+    if (!first) return;
+    history.replaceState(history.state, '', writeHash({ book: first.slug, ch: null }));
+    await applyHash({ first: true });
+    window.scrollTo({ top: Math.max(0, $('#layout').getBoundingClientRect().top + window.scrollY - 8), behavior: 'auto' });
+  });
   // Another book: its first chapter, with the page at the book's own front matter.
   $('#shelf').addEventListener('change', async () => {
     history.replaceState(history.state, '', writeHash({ book: $('#shelf').value, ch: null }));
@@ -1866,6 +2006,7 @@ function wire() {
     if (e.ctrlKey || e.metaKey || e.altKey || e.defaultPrevented) return;
     const typing = /^(input|select|textarea)$/i.test(e.target.tagName) || e.target.isContentEditable;
     if (e.key === 'Escape') {
+      if (closePop()) return; // a mark's popover first, the innermost thing open
       if (closeNotes()) return;
       if (!$('#toc').hidden) { toc(false); $('#toc-toggle').focus({ preventScroll: true }); }
       else if (S.offer) { closeOffer(); $('#nar-voice').focus({ preventScroll: true }); }
@@ -1915,7 +2056,9 @@ async function init() {
     return;
   }
   if (!S.shelf.length) { $('#meta').innerHTML = '<span>The shelf is empty.</span>'; $('#text').innerHTML = '<p class="prp-empty">No book to show.</p>'; return; }
-  renderShelf(); renderMeta();
+  // The shelf the address's text stands on (or the first row's), then its list, its counts and the shelf control.
+  S.kind = shelfOf(S.shelf.find(b => b.slug === readHash(location.hash).book) || S.shelf[0]);
+  renderShelf(); renderMeta(); renderShelfPick();
   await applyHash({ first: true });
 }
 init();

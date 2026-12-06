@@ -15,6 +15,15 @@
 // The data contract, shared by every Bibliotheca script and page:
 //   bibliotheca/data/books/<slug>.json = {
 //     slug, title,
+//     shelf: "books" | "articles" | "papers" | "antiquity",  the reader's shelf the text stands on (order step 5,
+//                                               BI-32; bibliotheca/lib/marks.js SHELVES): the shelf entry's own, else
+//                                               "books" (shelf.mjs shelfFor), written by this builder and by
+//                                               build-translated.mjs, and copied to the index row
+//     context?: { kind, decided, describedAs?, lawChecked }, the context mark "!" (the marks design (c); marks.js
+//                                               contextProblems gives its shape); on no book of today's shelf
+//     positions?: [ { value, sourceValue?, when, year, by: "source" | "vm-course", source } ], positionNone?, the
+//                                               work's positions (the marks design (d); marks.js positionProblems); on
+//                                               no book of today's shelf
 //     author: { name, qid, born, died },
 //     translator: { name, died } | null,        died null: the death date was not found (rights.unknown says so)
 //     editors?: [ { name, died, role } ],      others whose words the edition carries (an editor's notes, a preface)
@@ -25,8 +34,13 @@
 //     rights: { us, uk, basis, checked, unknown? },  unknown: [{ name, searched, checked, decision }], a person whose
 //                                               death date a reasonable search did not find (shelf.mjs, checkRights)
 //     generated,
-//     chapters: [ { n, heading, title, part?, words, paragraphs: [ { id, kind, note?, text, terms: [ { s, e, qid, label } ] } ] } ]
+//     chapters: [ { n, heading, title, part?, words, paragraphs: [ { id, kind, note?, text, terms: [ { s, e, qid, label } ],
+//       by?, model?, made?, from?, reviewedBy?, reviewer? } ] } ]
 //   }
+//   by (the marks design (a)): absent for the book's own text; "ai" for a paragraph or note an AI model wrote for VM,
+//   with model ("Claude"), made (ISO date), from (optional), reviewedBy ("none" or "person") and reviewer ({ name,
+//   date }, only with "person"), which the reader marks "Written by AI"; "rules" for one a script filled in from data
+//   (no mark). No paragraph of today's shelf has one.
 //   where n is the chapter's number, unique in the book and rising in reading order: the book's own chapter number when
 //   it numbers its chapters once through (The Prince, Thucydides, Darwin, Gibbon across his six volumes), what comes
 //   before chapter 1 being chapter 0 (several pieces there share it, each under a heading paragraph of its own); and
@@ -37,19 +51,23 @@
 //   (lines kept, separated by "\n": verse, and the tables of figures that are set in lines, which keep the spaces of
 //   their columns too, the first line any indent of its own), and s/e are JavaScript string offsets into text
 //   (text.slice(s, e) is the matched term; label is the entity's name).
-//   bibliotheca/data/index.json = { generated, books: [ { slug, title, author, translator, translatorKind?, year, era,
-//   words, chapters, paragraphs, terms, generated, set? } ] } (author and translator are names; year is the work's;
-//   translatorKind "ai" only for a book Claude translated, whose words are those of its "para" paragraphs).
+//   bibliotheca/data/index.json = { generated, books: [ { slug, title, shelf, author, translator, translatorKind?, year,
+//   era, words, chapters, paragraphs, terms, generated, set?, context?, positions?, positionNone?, authorPosition? } ] }
+//   (author and translator are names; year is the work's; translatorKind "ai" only for a book Claude translated, whose
+//   words are those of its "para" paragraphs; context, positions and positionNone the book's own; authorPosition, the
+//   author's position as the lake gives it, is on no row today).
 //
 // A book Claude translated (translated.mjs; build-translated.mjs builds it, translatedRecord below checks its shape)
 // has format "vm-translated/1" and a second shape (order step 4, the marks design of 4 December 2026):
 //   bibliotheca/data/books/<slug>.json = {
-//     format, slug, title, titleOriginal, titleEnglishFull?, titleTransliteration?,
+//     format, slug, title, shelf, context?, positions?, positionNone?, titleOriginal, titleEnglishFull?, titleTransliteration?,
 //     author: { name, qid, born, died, role, … } (an object always), attribution (null, or a name when no author),
 //     translator: { name: "Claude", kind: "ai", model, died: null, made, reviewedBy: "ai" },
 //     sourceTranslator?: { name, language, died, finished, confidence, source } (the translator of the source text),
 //     editors: [ { name, died, diedSource?, role, … } ], work: { qid, written, published, … }, era, eraSource, dateText,
-//     language: { original: [ { name, code } ], scholarOf, english }, original: { madeBy, marks, checked },
+//     language: { original: [ { name, short?, code } ], scholarOf, english }, original: { madeBy, marks, checked },
+//       (short: the language's short name where its name says more, "Classical Chinese" for "Classical Chinese,
+//       traditional characters, unpunctuated as printed": the rights line names the original by it),
 //     edition: { citation, source, url, … }, apparatus: [ … ], selection: { parts, text } | null,
 //     marksUsed: [ kind … ] (marks.js MARK_KINDS order), brackets: { kind, by, … } | null,
 //     refScheme: { form, edition, year, yearNote?, parts: [ { level, by, name } ], key },
@@ -67,7 +85,8 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { CACHE, shelfEntry, checkRights, writeBook, writeIndex, bookPath, ROOT, MAX_BYTES, englishLicenceOk } from './shelf.mjs';
+import { CACHE, shelfEntry, checkRights, writeBook, writeIndex, bookPath, ROOT, MAX_BYTES, englishLicenceOk, shelfFor } from './shelf.mjs';
+import { SHELF_IDS, contextProblems, positionProblems } from '../lib/marks.js';
 import { stripBoilerplate, splitChapters, normalise, roman, caseCounts } from './text.mjs';
 import { loadLake, buildAliasIndex, tagBook, report } from './tag-terms.mjs';
 import { wordCount } from '../../kino/lib/text.js';
@@ -481,7 +500,7 @@ export function bookRecord(entry, chapters) {
         + 'without the Project Gutenberg trademark, as its licence provides (gutenberg.org/policy/license.html).',
     };
   return {
-    slug: entry.slug, title: entry.title,
+    slug: entry.slug, title: entry.title, shelf: shelfFor(entry),
     author: { ...entry.author },
     translator: entry.translator ? { ...entry.translator } : null,
     ...(entry.editors?.length ? { editors: entry.editors.map(e => ({ ...e })) } : {}),
@@ -490,16 +509,37 @@ export function bookRecord(entry, chapters) {
     era: [...entry.era],
     edition: source,
     rights: { ...entry.rights },
+    ...marksOf(entry),
     generated: new Date().toISOString(),
     chapters,
   };
+}
+/** A shelf entry's context record and positions (the marks design (c) and (d); order step 5), passed through to the
+    book as they are, after their shape is checked (marks.js contextProblems, positionProblems). None today. */
+export function marksOf(entry) {
+  const out = {};
+  if (entry.context) {
+    const bad = contextProblems(entry.context);
+    if (bad.length) throw new Error(`${entry.slug}: ${bad.join('; ')}`);
+    out.context = structuredClone(entry.context);
+  }
+  if (entry.positions?.length) {
+    const bad = positionProblems(entry.positions);
+    if (bad.length) throw new Error(`${entry.slug}: ${bad.join('; ')}`);
+    out.positions = structuredClone(entry.positions);
+  }
+  if (entry.positionNone) {
+    if (entry.positionNone !== 'applies-none') throw new Error(`${entry.slug}: positionNone is "applies-none" or absent`);
+    out.positionNone = entry.positionNone;
+  }
+  return out;
 }
 
 /* The second record builder (the marks design, l.258): a translated book's record in the shape the header comment
    gives, every field in that order. It throws on a missing field or one the shape does not have; it reads and writes
    nothing. adapted = { head, chapters, parts }; returns { book, parts }. */
-const T_HEAD = ['format', 'slug', 'title', 'titleOriginal', 'titleEnglishFull', 'titleTransliteration', 'author', 'attribution', 'translator', 'sourceTranslator', 'editors', 'work', 'era', 'eraSource', 'dateText', 'language', 'original', 'edition', 'apparatus', 'selection', 'marksUsed', 'brackets', 'refScheme', 'rights', 'pictures', 'manuscript', 'speakers', 'intro', 'introSources', 'originalKey', 'labelFacts', 'labelCheck', 'counts', 'parts', 'generated'];
-const T_HEAD_OPT = new Set(['titleEnglishFull', 'titleTransliteration', 'sourceTranslator', 'pictures', 'manuscript', 'speakers', 'originalKey']);
+const T_HEAD = ['format', 'slug', 'title', 'shelf', 'context', 'positions', 'positionNone', 'titleOriginal', 'titleEnglishFull', 'titleTransliteration', 'author', 'attribution', 'translator', 'sourceTranslator', 'editors', 'work', 'era', 'eraSource', 'dateText', 'language', 'original', 'edition', 'apparatus', 'selection', 'marksUsed', 'brackets', 'refScheme', 'rights', 'pictures', 'manuscript', 'speakers', 'intro', 'introSources', 'originalKey', 'labelFacts', 'labelCheck', 'counts', 'parts', 'generated'];
+const T_HEAD_OPT = new Set(['context', 'positions', 'positionNone', 'titleEnglishFull', 'titleTransliteration', 'sourceTranslator', 'pictures', 'manuscript', 'speakers', 'originalKey']);
 const T_CHAPTER = ['n', 'key', 'heading', 'title', 'titleOriginal', 'lang', 'words', 'pages', 'paragraphs'];
 const T_CHAPTER_OPT = new Set(['titleOriginal', 'pages']);
 const T_PARA = ['id', 'kind', 'text', 'terms', 'ref', 'speaker', 'page', 'seg', 'lines', 'pointerFirst', 'cause'];
@@ -524,6 +564,10 @@ export function translatedRecord({ head, chapters, parts }) {
   if (h.format !== 'vm-translated/1') fail(`format is "${h.format}"`);
   if (!/^[a-z0-9-]+$/.test(h.slug || '')) fail('slug');
   for (const k of ['title', 'eraSource']) if (typeof h[k] !== 'string' || !h[k]) fail(`${k} must be a non-empty string`);
+  if (!SHELF_IDS.includes(h.shelf)) fail(`shelf "${h.shelf}" is not one of ${SHELF_IDS.join(', ')}`);
+  if (h.context) { const bad = contextProblems(h.context); if (bad.length) fail(bad.join('; ')); }
+  if (h.positions) { const bad = positionProblems(h.positions); if (bad.length) fail(bad.join('; ')); }
+  if (h.positionNone !== undefined && h.positionNone !== 'applies-none') fail('positionNone is "applies-none" or absent');
   if (!h.author || typeof h.author !== 'object' || !h.author.name) fail('author must be an object with a name');
   if (h.translator?.kind !== 'ai' || h.translator.name !== 'Claude' || h.translator.died !== null || !/^\d{4}-\d{2}-\d{2}$/.test(h.translator.made || '')) fail('translator must be Claude, of kind "ai", with the day it was made');
   if (h.translator.reviewedBy === 'person') fail('a translated book a person read has no label yet');

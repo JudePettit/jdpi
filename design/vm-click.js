@@ -1,7 +1,7 @@
 /* The researcher's click (PRP-SCHOLAR-USP-DESIGN.md 2.1, 2.2, 2.5 and "The contract for the reader-pane job"). Pure:
    no DOM, no fetch; the page hands in the lake records and files it has loaded, and the tests call it directly.
 
-   Contract 1, the click event. Neo Book's term click dispatches `vm:click` on window (and across frames by postMessage,
+   Contract 1, the click event. Augmented Books' term click dispatches `vm:click` on window (and across frames by postMessage,
    checked against location.origin) with the detail clickDetail() returns:
      { v: 1, subject: { qid, key?, label, kind },
        from: { module: 'neo-classic' | 'kino' | 'omni-news' | <id>, at,
@@ -379,7 +379,7 @@ export function resolve(entry, from = {}, ctx = {}) {
   const little = missing.length >= 2 ? `VM holds little on ${label} yet: ${missing.map(m => WORDS[m]).join(', ')}. What VM has is shown below.` : '';
   let thin = little ? { missing, text: little } : false;
   if (kind === 'series') {
-    // True on every page: Neo Book opens the entry, and elsewhere the card leads with it.
+    // True on every page: Augmented Books opens the entry, and elsewhere the card leads with it.
     const note = `${label} is a series, a grouping of other entries: its Master Index entry lists them.`;
     thin = { missing, text: little ? `${note} ${little}` : note };
   } else if (kind === 'period' && !own) {

@@ -1,4 +1,4 @@
-// Tags a book's paragraphs with the terms the Master Index knows, so NEO CLASSIC can highlight them and open their
+// Tags a book's paragraphs with the terms the Master Index knows, so Augmented Books can highlight them and open their
 // entries. The dictionary is every label and alias in the lake (lake/data/e/*.json, built by lake/scripts/build.mjs
 // from Wikidata's labels and aliases); the rules are:
 //   - whole words only: a match starts and ends at a word boundary (letters and digits make a word; a hyphen or an

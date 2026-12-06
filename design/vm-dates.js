@@ -1,5 +1,5 @@
 /* VM's dates at their recorded precision (PRP-SCHOLAR-USP-DESIGN.md 3.2 and 5.2). Pure: no DOM, no fetch, so the
-   Omni-Map, Neo Book and the tests share it.
+   Omni-Map, Augmented Books and the tests share it.
 
    Everything VM stores counts years as history does: signed, with no year 0 (-0356 is 356 BC, -1 is 1 BC and 1 is AD 1),
    as the lake keeps them (lake/scripts/dates.mjs). EDTF, which counts astronomically (1 BC is 0000), appears only at

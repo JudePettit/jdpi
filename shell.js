@@ -16,7 +16,7 @@
    (In registry.json the modules are "suites" and their submodules "modules", as before.)
    Old links keep working: suite and submodule aliases (q → rt, hp → rs, fe → mm, trade-desk → markets, …), submodules
    that moved between modules (the four briefings into Highbrowse: #/rt/briefing, #/ns/science-briefing,
-   #/mm/econ-briefing, #/ds/digital-briefing; Kino's Bibliotheca, now Neo Book in the Bibliotheca module, by its old id
+   #/mm/econ-briefing, #/ds/digital-briefing; Kino's Bibliotheca, now Augmented Books (Neo Book until December 2026) in the Bibliotheca module, by its old id
    as an alias: #/kino/bibliotheca and #/kino/bibliotheca/neo-classic land on #/bibliotheca/neo-classic), and old sub-entries that became views or their own submodule are
    redirected. A lone submodule id or alias opens its submodule, so the old Workspace's #/workspace (and
    #/home/workspace) lands on the Dashboard; #/home lands on the Home page.
@@ -511,7 +511,9 @@ async function loadHealth() {
 const SHELL_PAGES = new Map([['dashboard', renderDashboard]]);
 
 // A module's overview: its submodules, each with its freshness line (where the Kind, Status and Host columns were), and
-// "About this module" at its foot, which says where they are hosted.
+// "About this module" at its foot, which says where they are hosted. A module's own paragraphs for it (the registry's
+// optional suite "notes": [{ head, text }], plain text; Bibliotheca's "Written by AI." line, order step 5, the marks
+// design (a)) follow Pictures.
 function renderSuite(suite) {
   // The module's picture of Vitruvius at the head of its overview, large enough to see what he holds; decorative (no
   // alt text), since the module's name is the heading beside it. Each submodule's picture beside its name and words.
@@ -533,7 +535,8 @@ function renderSuite(suite) {
       <div class="prp-panel-body">
         <p><b>Hosting.</b> ${esc(fresh.mod ? fresh.mod.hostingAbout(suite) : '')}</p>
         <p><b>Last update.</b> Each line is worked out from the data's own time and its refresh's schedule, never written by hand; times are UTC. A line says Late when its data is older than twice its schedule plus three hours, or when the daily data check found its store failing. A page with no timed data says what it is instead: on demand, a course, reference data, or private.</p>
-        <p><b>Pictures.</b> ${creditLine()}</p>
+        <p><b>Pictures.</b> ${creditLine()}</p>${(suite.notes || []).map(n => `
+        <p><b>${esc(n.head)}</b> ${esc(n.text)}</p>`).join('')}
       </div>
     </section>
   </div>`;

@@ -1,7 +1,7 @@
 /* Digital Science · Omni-Map (PRP-SCHOLAR-USP-DESIGN.md S1, the flagship): a view drawn from a recipe in the address.
 
    The address is a VR/1 recipe (design/vm-recipe.js): omni/index.html#vr=1&t=1446..1514&at=1494&show=frame&step=y&
-   base=plain&fill=borders&l=battles&focus=Q70972,Q153529&q=Q236853&from=neo:the-prince/3/c03-p03 (Neo Book's click
+   base=plain&fill=borders&l=battles&focus=Q70972,Q153529&q=Q236853&from=neo:the-prince/3/c03-p03 (Augmented Books' click
    writes it, design/vm-click.js), with host=neo when the page is the reader's Map tab (a frame-only key, outside VR/1).
    With no recipe the page opens on the borders VM holds, from their first year. As the frame moves the page writes
    the recipe back to its own address (replaceState), and in the reader's frame posts { type: 'vm:view', recipe, state }
@@ -32,7 +32,8 @@ import { listenFocus } from './lib/focus.js'; // prp:focus by ISO3 fits the map 
 import { yearsText, ownYears } from '../design/vm-click.js';
 import { yearText, readYear, ticksFor, playSteps, playStep, playSpan, nextStop, keepFiles, reachOf, gotoPlan } from './lib/time.js';
 import { fillWords, datesWords, datesEdtf } from './lib/layers.js';
-import { OMNI_AI } from '../bibliotheca/lib/marks.js'; // a book Claude translated says so where it is named (order step 4)
+// a book Claude translated says so where it is named (order step 4); the reader's name is its shelf's (order step 5)
+import { OMNI_AI, shelfById, shelfOf } from '../bibliotheca/lib/marks.js';
 
 const M = window.PRPMap, P = window.PRPPeriod;
 const $ = s => document.querySelector(s);
@@ -130,7 +131,7 @@ const battleRow = q => (S.battles?.rows || []).find(r => r.q === q) || null;
 const labelOf = q => records.get(q)?.label || battleRow(q)?.label || S.qids?.entries?.[q]?.[0]?.name || null;
 // The places of a recipe VM may need a record for: those its crosswalk cannot outline (a name or a point to give).
 const unoutlined = R => (R.focus || []).filter(x => /^Q\d+$/.test(x) && !S.qids?.entries?.[x]?.length);
-// The shelf, for a book's title where a view came from Neo Book (a small file, read only then, once).
+// The shelf, for a book's title where a view came from Augmented Books (a small file, read only then, once).
 let shelfRead = null;
 function loadShelf(R) {
   if (!NEO.test(R?.from || '')) return null;
@@ -320,7 +321,7 @@ function fromLink(from) {
   const at = new URL(`bibliotheca/neo/index.html#book=${m[1]}&ch=${m[2]}&p=${m[3]}${S.R.q ? `&t=${S.R.q}` : ''}`, SITE).href;
   const row = S.shelf?.find(b => b.slug === m[1]), title = row?.title || m[1].replace(/-/g, ' ');
   const pn = /^c\d+-p0*(\d+)$/.exec(m[3]);
-  return `<a href="${esc(at)}" target="_top">Neo Book · <i>${esc(title)}</i>${row?.translatorKind === 'ai' ? esc(OMNI_AI) : ''} · chapter ${esc(m[2])} · ${pn ? `paragraph ${esc(pn[1])}` : esc(m[3])}</a>`;
+  return `<a href="${esc(at)}" target="_top">${esc(shelfById(shelfOf(row)).name)} · <i>${esc(title)}</i>${row?.translatorKind === 'ai' ? esc(OMNI_AI) : ''} · chapter ${esc(m[2])} · ${pn ? `paragraph ${esc(pn[1])}` : esc(m[3])}</a>`;
 }
 // Why the view opens on its year (2.1 rule 2), as far as the recipe tells: the reader's card says which rule chose it.
 function frameWhy(year, win) {

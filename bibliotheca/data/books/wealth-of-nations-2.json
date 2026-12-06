@@ -1,6 +1,7 @@
 {
  "slug": "wealth-of-nations-2",
  "title": "The Wealth of Nations, Volume II",
+ "shelf": "books",
  "author": {"name":"Adam Smith","qid":"Q9381","born":1723,"died":1790},
  "translator": null,
  "set": {"slug":"wealth-of-nations","title":"The Wealth of Nations","volume":2,"volumes":2},

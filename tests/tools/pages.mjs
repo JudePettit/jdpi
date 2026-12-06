@@ -52,7 +52,7 @@ export async function settled(page, more) {
     a change it was just given has run: a ResizeObserver, an IntersectionObserver's first report, the work they ask for
     with requestAnimationFrame. A click or a key can be answered by a handler, and every wait for that answer can pass
     on its first check, before the page has drawn once; on a busy machine the test's next step can then arrive first
-    (27 November 2026: Neo Book's pin, which AR Mode's opening sets and the page's next rendering marks as seen, held a
+    (27 November 2026: Augmented Books' pin, which AR Mode's opening sets and the page's next rendering marks as seen, held a
     scripted scroll made before that rendering and scrolled the page back). Frame work the page asks for in the first
     frame runs in the second, in the same frame as this wait's last callback, before the test's next command; work it
     asks for later (after a fetch, a timer) is not covered, and needs a wait of its own. A page that does not draw

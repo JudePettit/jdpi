@@ -363,7 +363,7 @@ test('the four types: a polity and a site are clicked as a place; a period by it
   const card = cardOf(balkan, { today: '2026-11-21' });
   assert.deepEqual(card.offers.map(o => o.id), ['entry', 'wiki'], 'the Master Index entry first, no Omni-Map view');
   assert.equal(card.offers[0].at, 'encyclopedia/index.html#Q165725');
-  // The note holds on every page (review R2, 21 November 2026): Neo Book opens the entry, other pages open this card
+  // The note holds on every page (review R2, 21 November 2026): Augmented Books opens the entry, other pages open this card
   // with the entry first, so it says what the entry holds, not that VM opened it; and no map is offered for a series, so
   // the lack of a place it can map is not listed against it.
   assert.equal(card.thin.text, 'Balkan Wars is a series, a grouping of other entries: its Master Index entry lists them.');

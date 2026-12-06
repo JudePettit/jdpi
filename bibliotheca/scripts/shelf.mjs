@@ -1,4 +1,4 @@
-// The Bibliotheca shelf: the public-domain books NEO CLASSIC reads, one entry each, with everything the build needs
+// The Bibliotheca shelf: the books Augmented Books reads (their original texts public domain), one entry each, with everything the build needs
 // to fetch, split and tag a book, the rights finding that lets PRP redistribute it, and the tagging decisions a human
 // took after reading the tagger's report. This file is the one place a book is described; the scripts read it.
 //   build-book.mjs  downloads the Gutenberg text, cuts its boilerplate, splits chapters and paragraphs, tags, writes
@@ -14,6 +14,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { wordCount } from '../../kino/lib/text.js';
 import { servedTranslated } from './translated.mjs';
+import { SHELF_IDS } from '../lib/marks.js';
 
 export const ROOT = fileURLToPath(new URL('../../', import.meta.url));
 export const DATA = join(ROOT, 'bibliotheca', 'data');
@@ -1983,12 +1984,14 @@ export function writeBook(book) {
 // A book Claude translated (translated.mjs) adds translatorKind "ai", takes its author's name or, with no author, its
 // attribution, and counts the words of its prose paragraphs only (kind "para": not the Fixed Stars' table rows, remarks
 // and gaps), as its chapters' words do; every other row is as it was.
+// Every row carries its book's shelf (order step 5), and the book's context and positions where it has them (the marks
+// design (c) and (d); no book of today's shelf has either).
 export function indexEntry(book) {
   const paragraphs = book.chapters.flatMap(c => c.paragraphs);
   const ai = book.translator?.kind === 'ai';
   return {
     // a co-author (an editor whose part is "co-author …": Engels, of the Manifesto) is named with the author
-    slug: book.slug, title: book.title,
+    slug: book.slug, title: book.title, shelf: book.shelf,
     author: [book.author?.name ?? book.attribution, ...(book.editors || []).filter(e => /^co-author/.test(e.role || '')).map(e => e.name)].join(' and '),
     translator: book.translator?.name || null,
     ...(ai ? { translatorKind: 'ai' } : {}),
@@ -1998,7 +2001,20 @@ export function indexEntry(book) {
     terms: paragraphs.reduce((n, p) => n + p.terms.length, 0),
     generated: book.generated,
     ...(book.set ? { set: { ...book.set } } : {}),
+    ...(book.context ? { context: structuredClone(book.context) } : {}),
+    ...(book.positions?.length ? { positions: structuredClone(book.positions) } : {}),
+    ...(book.positionNone ? { positionNone: book.positionNone } : {}),
   };
+}
+
+/** The shelf a text stands on (order step 5, BI-32; bibliotheca/lib/marks.js SHELVES): its entry's own `shelf`, else
+    "books". Every book of today's shelf is on Books; the three ancient texts Claude translated (the Edict, the Xunzi and
+    the Salt and Iron) stay on Books until the Augmented Antiquity design (order step 9) decides where they stand. An
+    entry naming a shelf the table does not list stops the build. */
+export function shelfFor(entry) {
+  const s = entry?.shelf ?? 'books';
+  if (!SHELF_IDS.includes(s)) throw new Error(`${entry?.slug}: shelf "${s}" is not one of ${SHELF_IDS.join(', ')}`);
+  return s;
 }
 
 /** The index: the SHELF's built books in shelf order, then the served translated books (translated.mjs) whose files

@@ -1,6 +1,7 @@
 {
  "slug": "capital-and-interest",
  "title": "Capital and Interest",
+ "shelf": "books",
  "author": {"name":"Eugen von Böhm-Bawerk","qid":"Q311535","born":1851,"died":1914},
  "translator": {"name":"William Smart","died":1915},
  "work": {"qid":"Q4212911","written":1884,"published":1884},

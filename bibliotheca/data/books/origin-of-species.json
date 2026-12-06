@@ -1,6 +1,7 @@
 {
  "slug": "origin-of-species",
  "title": "On the Origin of Species",
+ "shelf": "books",
  "author": {"name":"Charles Darwin","qid":"Q1035","born":1809,"died":1882},
  "translator": null,
  "work": {"qid":"Q20124","written":1859,"published":1859},

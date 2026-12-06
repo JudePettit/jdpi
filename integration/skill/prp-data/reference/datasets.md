@@ -1,6 +1,6 @@
 # Vitruvian Manager datasets
 
-Generated 2026-12-05 from https://jdpi.pages.dev/integration/catalog.json. Read the live catalogue for current row counts.
+Generated 2026-12-06 from https://jdpi.pages.dev/integration/catalog.json. Read the live catalogue for current row counts.
 
 ## Realtime Geopolitics
 
@@ -94,9 +94,9 @@ National Analysis: key indicator time series. Yearly values since 1980 for every
 
 ### upcoming-political-events
 
-Realtime Calendar: recent and upcoming events. The Realtime Calendar's window: political events from six months ago to eighteen months ahead (2026-06-05 to 2028-06-05 at the last build): elections, referendums, summits, new leaders, coups, ceasefires, protests, court rulings and more.
+Realtime Calendar: recent and upcoming events. The Realtime Calendar's window: political events from six months ago to eighteen months ahead (2026-06-06 to 2028-06-06 at the last build): elections, referendums, summits, new leaders, coups, ceasefires, protests, court rulings and more.
 
-- Rows: 307 · refresh: daily · licence: Summaries from Wikipedia, CC BY-SA 4.0 (credit Wikipedia); facts from Wikidata (CC0) and UCDP/PRIO (CC BY 4.0); compilation © JDP-Iq. Leaders to 2015 after Archigos 4.1 (Goemans, Gleditsch and Chiozza), whose page states no licence: kept with its citation until VM’s owner decides.
+- Rows: 306 · refresh: daily · licence: Summaries from Wikipedia, CC BY-SA 4.0 (credit Wikipedia); facts from Wikidata (CC0) and UCDP/PRIO (CC BY 4.0); compilation © JDP-Iq. Leaders to 2015 after Archigos 4.1 (Goemans, Gleditsch and Chiozza), whose page states no licence: kept with its citation until VM’s owner decides.
 - File: https://jdpi.pages.dev/integration/data/upcoming-political-events.json (records at `records`)
 - Fields: `date` (date), `country` (string), `title` (string), `type` (string), `status` (string), `source` (string), `summary` (string), `ref` (string), `refName` (string), `level` (string), `iso3` (string), `class` (string), `precision` (string)
 
@@ -106,7 +106,7 @@ Realtime Calendar: recent and upcoming events. The Realtime Calendar's window: p
 
 Political Briefing: stories. Every story from the Political Briefing's publishers over the last seven days, ten active publishers for each of five political positions (far left to far right). Join `s` to intelligence-briefing-sources for the outlet's name and position.
 
-- Rows: 5,271 · refresh: twice daily · licence: Headlines, standfirsts and links © their publishers, quoted for reference; selection and metadata © JDP-Iq.
+- Rows: 5,302 · refresh: twice daily · licence: Headlines, standfirsts and links © their publishers, quoted for reference; selection and metadata © JDP-Iq.
 - File: https://jdpi.pages.dev/briefing/data/latest.json (records at `items`)
 - Fields: `s` (string), `t` (string), `u` (string), `p` (date), `d` (string), `c` (string)
 
@@ -340,7 +340,7 @@ Kino: documentaries and courses. Every Kino documentary and Great Thinkers cours
 
 ### bibliotheca-source-links
 
-Bibliotheca: primary and secondary sources. Every judgement of a Bibliotheca book as a primary or a secondary source, one row per link between one work on the shelf and one subject (a happening, an idea or a person): its tag (primary, secondary or none), the basis of the tag, any note standing beside it or in its place (flags), the evidence in one sentence, the sources it rests on (statements on Wikidata read on the day judged, the book’s own chapters), its confidence and the day judged. A tag belongs to the link, never to the book as a whole. Rows with `shown` true (strong or fair evidence, with a tag or a note) are the ones the Master Index and Neo Book show; the others are kept with the reason they are held. Each judgement was made for Vitruvian Manager by an AI model (Claude), reading the evidence named, and checked by Vitruvian Manager’s rules; no person checked it. `entry` says whether the subject has a Master Index entry today; get_entity gives an entry’s shown links as source_links, and a book’s own entry the subjects it is a source on as source_links_from.
+Bibliotheca: primary and secondary sources. Every judgement of a Bibliotheca book as a primary or a secondary source, one row per link between one work on the shelf and one subject (a happening, an idea or a person): its tag (primary, secondary or none), the basis of the tag, any note standing beside it or in its place (flags), the evidence in one sentence, the sources it rests on (statements on Wikidata read on the day judged, the book’s own chapters), its confidence and the day judged. A tag belongs to the link, never to the book as a whole. Rows with `shown` true (strong or fair evidence, with a tag or a note) are the ones the Master Index and Augmented Books show; the others are kept with the reason they are held. Each judgement was made for Vitruvian Manager by an AI model (Claude), reading the evidence named, and checked by Vitruvian Manager’s rules; no person checked it. `entry` says whether the subject has a Master Index entry today; get_entity gives an entry’s shown links as source_links, and a book’s own entry the subjects it is a source on as source_links_from.
 
 - Rows: 63 · refresh: on change · licence: Judgements, evidence sentences and wording © JDP-Iq; the Wikidata statements they cite are CC0.
 - File: https://jdpi.pages.dev/integration/data/bibliotheca-source-links.json (records at `records`)

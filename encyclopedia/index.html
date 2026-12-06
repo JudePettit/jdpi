@@ -171,7 +171,7 @@ const LAKE = '../lake/data/', SHELL = new URL('../', location.href).href;
 const embedded = (() => { try { return window.self !== window.top; } catch { return true; } })();
 // Every submodule's module in Vitruvian Manager (registry.json): rt Realtime Geopolitics, hb Highbrowse (the four
 // briefings), rs Retrospective Geopolitics, oi Intelligence Collection, mm Wealth Automation, ns Natural Science, kino Kino,
-// bibliotheca Bibliotheca (its reader, Neo Book, was Kino's "bibliotheca" until November 2026). Old ids (q, hp, fe)
+// bibliotheca Bibliotheca (its reader, Augmented Books, was Kino's "bibliotheca" until November 2026). Old ids (q, hp, fe)
 // are not used here any more. Every module a lake adapter reports must be here
 // (tests/master-index.test.mjs), or its links open outside the shell.
 const MODULE_SUITE = {
@@ -193,13 +193,13 @@ const MODULE_NAME = {
 };
 const modName = m => MODULE_NAME[m] || idx?.modules?.[m] || m;
 // An entry's appearances read module, submodule, then the submodule's own place (Jude, 15 November 2026, BI-19 and
-// MI-10): "Bibliotheca", "Neo Book", then the book and where in it. The module and submodule names are registry.json's
+// MI-10): "Bibliotheca", "Augmented Books", then the book and where in it. The module and submodule names are registry.json's
 // (tests/master-index.test.mjs holds them to it); MODULE_NAME above stays the name the stored "Appears in" tags carry.
 const SUITE_NAME = { rt: 'Realtime Geopolitics', hb: 'Omni News', rs: 'Retrospective Geopolitics', oi: 'Intelligence Collection', mm: 'Wealth Automation', ns: 'Natural Science', kino: 'Kino', bibliotheca: 'Bibliotheca' };
 const PLACE_NAME = {
   volatility: 'Geopolitical Volatility', pestle: 'National Analysis', battlefield: 'Realtime Battlefield', monthly: 'Month by Month', calendar: 'Realtime Calendar',
   retrospective: 'Political Retrospective', 'historical-calendar': 'Historical Calendar', 'battlefield-history': 'Retrospective Battlefield', 'war-focus': 'War Focus', kardashev: 'Kardashev Tracker', 'learning-politics': 'Learning · Politics',
-  traders: 'Auto Trader', learning: 'Learning · Finance & Economics', progress: 'Invention Timeline', 'neo-classic': 'Neo Book',
+  traders: 'Auto Trader', learning: 'Learning · Finance & Economics', progress: 'Invention Timeline', 'neo-classic': 'Augmented Books',
   'kino-political-events': 'Political Events', 'kino-political-figures': 'Political Figures', 'kino-political-parties': 'Political Parties', 'kino-wars': 'Wars', 'kino-geopolitical-events': 'Geopolitical Events', 'kino-great-thinkers': 'Great Thinkers',
   encyclopedia: 'Master Index',
 };

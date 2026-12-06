@@ -8,8 +8,11 @@
 //   (a) "Written by AI": text an AI model wrote for VM (a summary, a note), its chip and its sentence;
 //   (b) "Translated by AI": the label at the top of a book Claude translated, its chip, its byline, its spoken form,
 //       the catalogue's and the Master Index's lines;
-//   (c) the context mark "!" (its strings only; the component is step 5's);
+//   (c) the context mark "!": its strings and the lines of its popover (the component, in the reader, is step 5's);
+//   (d) positions: a work's chips, each with its source and year or VM's course note, both where sources differ;
 //   (e) numbering: a passage's ref and the label's numbering key.
+// Step 5 (BI-32) adds the shelves: each shelf's name and one line (SHELVES), the one table the reader, the catalogue
+// and llms.txt take them from.
 // Wording the design gives is here verbatim; wording step 4 added for the reader's interface is marked "step 4's
 // wording" below and waits for the main session's word (the architect's specification, 10.3).
 //
@@ -37,11 +40,96 @@ export const SPOKEN_WRITTEN = {
 };
 export const CATALOGUE_WRITTEN = 'Text marked "Written by AI" was written for Vitruvian Manager by an AI model (Claude); each such record carries authorship "ai" and says whether a person read it.';
 
+/** A paragraph or note an AI model wrote for Vitruvian Manager (its `by` "ai"; the design's fields model, made, from,
+    reviewedBy, reviewer): the chip's sentence, or null for any other paragraph (the book's own text, or "rules"). */
+export const writtenBy = p => (p?.by === 'ai' ? writtenSentence({ from: p.from ?? null, reviewedBy: p.reviewedBy, reviewer: p.reviewer ?? null }) : null);
+export const AUTHORSHIP_VALUES = ['ai', 'rules'];
+
 /* ---------- (c) the context mark ---------- */
 export const CONTEXT_NAME = 'Context note';
 export const CONTEXT_SENTENCE = 'Bibliotheca carries this text as a source for study and comparison, not as an endorsement of it.';
 export const classedAs = (text, source) => `Classed as ${text} by ${source}.`;
 export const RESTRICTED_LINE = 'Whether this text may lawfully be published or read in each country has not yet been checked.';
+export const CONTEXT_KINDS = ['sensitive', 'restricted'];
+/** What the context mark's popover says, line by line, from an index row (order step 5): the one sentence every such
+    text has, whichever side it stands on; the author and year, with the position chips of (d) (positionLine); a class
+    with its source, only where the record has describedAs; the legality line for kind "restricted" whose law check is
+    pending. No prose written for one text. Empty for a row with no context. */
+export function contextLines(row, { positionLine = '' } = {}) {
+  const c = row?.context;
+  if (!c) return [];
+  const who = [row.author, row.year == null ? '' : (row.year < 0 ? `${-row.year} BC` : String(row.year))].filter(Boolean).join(', ');
+  const second = [who, positionLine].filter(Boolean).join('. ');
+  return [CONTEXT_SENTENCE, second ? `${second}.` : '', c.describedAs ? classedAs(c.describedAs.text, c.describedAs.source.name) : '',
+    c.kind === 'restricted' && c.lawChecked == null ? RESTRICTED_LINE : ''].filter(Boolean).map(s => s.replace(/\.\.$/, '.'));
+}
+/** What is wrong with a context record, as sentences (none: it is well formed). describedAs.text is a short class phrase,
+    never in quotation marks, with a named source and its locator. */
+export function contextProblems(c) {
+  const out = [];
+  if (!c || typeof c !== 'object') return ['context is not an object'];
+  for (const k of Object.keys(c)) if (!['kind', 'decided', 'describedAs', 'lawChecked'].includes(k)) out.push(`context has the field "${k}"`);
+  if (!CONTEXT_KINDS.includes(c.kind)) out.push(`context.kind "${c.kind}" is not one of ${CONTEXT_KINDS.join(', ')}`);
+  if (typeof c.decided !== 'string' || !c.decided.trim()) out.push('context.decided names no ledger id');
+  if (!(c.lawChecked === null || /^\d{4}-\d{2}-\d{2}$/.test(c.lawChecked ?? ''))) out.push('context.lawChecked is neither null nor an ISO date');
+  const d = c.describedAs;
+  if (d !== undefined) {
+    if (!d?.text || /["“”‘’']/.test(d.text)) out.push('describedAs.text is missing or quoted');
+    if (!d?.source?.name || !d.source.url || !d.source.read || !d.source.locator) out.push('describedAs.source needs a name, an address, the day it was read and a locator');
+  }
+  return out;
+}
+
+/* ---------- (d) positions (order step 5): a work's positions, each with its source and its year, or VM's course
+   placement with its note; both when sources differ; the disputed word when they are more than a step apart ---------- */
+export const POSITION_STEPS = ['Far left', 'Left', 'Centre', 'Right', 'Far right'];
+export const NOT_PLACED = 'Not placed by any source yet';
+export const NO_POSITION = 'No position applies';
+/** Step 5's wording for the reader: the heads of the work's chips and the author's (for the main session's word). */
+export const POSITION_HEADS = { work: 'Work', author: 'Author' };
+const yearText = y => (y == null ? '' : y < 0 ? `${-y} BC` : String(y));
+/** One position as its chip: "{value} · {year} · {source}" (with the source's own value where it differs, "Left
+    (centre-left)"), or "{value} · {courseNote}" for VM's course placement. courseNote is lake/scripts/thinkers.mjs's
+    POSITION_NOTE, passed in by the caller (this file imports nothing). */
+export function positionChip(p, { courseNote = '' } = {}) {
+  if (p.by === 'vm-course') return `${p.value} · ${courseNote}`;
+  const value = p.sourceValue && p.sourceValue !== p.value ? `${p.value} (${p.sourceValue})` : p.value;
+  return [value, yearText(p.year), p.source?.name].filter(Boolean).join(' · ');
+}
+/** The positions of a work as the reader sees them: { chips, change, disputed, blank }. chips: every position's chip
+    (every one shows, so sourced values that differ both show); change: "At the time of writing (…): … (…). Later
+    (…): … (…)." where the work has a sourced position at the time of writing and a later one that differs; disputed:
+    the disputed words (bibliotheca/lib/sources.js's WORDING.flag.DISPUTED, passed in) when two sourced values stand
+    more than one step apart, else ''; blank: NOT_PLACED or NO_POSITION when there are none. */
+export function positionsView(positions, positionNone = null, { courseNote = '', disputedWords = '' } = {}) {
+  const list = Array.isArray(positions) ? positions : [];
+  if (!list.length) return { chips: [], change: '', disputed: '', blank: positionNone === 'applies-none' ? NO_POSITION : NOT_PLACED };
+  const chips = list.map(p => positionChip(p, { courseNote }));
+  const sourced = list.filter(p => p.by === 'source');
+  const steps = sourced.map(p => POSITION_STEPS.indexOf(p.value));
+  const disputed = steps.length > 1 && Math.max(...steps) - Math.min(...steps) > 1 ? disputedWords : '';
+  const then = sourced.find(p => p.when === 'writing'), later = sourced.find(p => p.when === 'later');
+  const change = then && later && then.value !== later.value
+    ? `At the time of writing (${yearText(then.year)}): ${then.value} (${then.source.name}). Later (${yearText(later.year)}): ${later.value} (${later.source.name}).` : '';
+  return { chips, change, disputed, blank: '' };
+}
+/** What is wrong with a list of positions, as sentences: every value one of the five; every one by a source (with a
+    name, an address, the day read and a year) or VM's course placement (no source); none made by an AI model. */
+export function positionProblems(positions) {
+  const out = [];
+  if (!Array.isArray(positions)) return ['positions is not a list'];
+  positions.forEach((p, i) => {
+    if (!POSITION_STEPS.includes(p?.value)) out.push(`position ${i}: "${p?.value}" is not one of the five`);
+    if (p?.by === 'source') {
+      if (!p.source?.name || !p.source.url || !p.source.read) out.push(`position ${i}: a sourced position needs its source's name, address and the day read`);
+      if (!Number.isInteger(p.year)) out.push(`position ${i}: a sourced position needs its year`);
+      if (!['writing', 'later'].includes(p.when)) out.push(`position ${i}: when is "writing" or "later"`);
+    } else if (p?.by === 'vm-course') {
+      if (p.source != null) out.push(`position ${i}: a course placement names no source`);
+    } else out.push(`position ${i}: by "${p?.by}" (a position is by a source or VM's course placement, never by an AI model)`);
+  });
+  return out;
+}
 
 /* ---------- (b) "Translated by AI" ---------- */
 export const TRANSLATED_BY_AI = 'Translated by AI';
@@ -79,6 +167,30 @@ export const META_RIGHTS_AI = k => `${k} translated by AI: rights on each book's
 /** What the reading room holds, said of every book without calling an English made by AI public domain (R10, step 4
     round 3): neo/index.html's description and heading and llms.txt take these words. */
 export const ORIGINAL_TEXTS_PD = 'whose original texts are public domain';
+
+/* ---------- the shelves (order step 5, BI-32): one reader, one shelf control, four shelves ---------- */
+/** Each shelf's name and its one line, read by the page (its shelf control), the catalogue script and llms.mjs. A
+    shelf with no text on it is never offered to the reader. one/many: what the page counts on it. The reader and its
+    first shelf are Augmented Books (called Neo Book until December 2026; its registry id stays neo-classic, and its
+    folder bibliotheca/neo/). */
+export const SHELVES = [
+  { id: 'books', name: 'Augmented Books', line: `Classics ${ORIGINAL_TEXTS_PD}, read on screen.`, one: 'book', many: 'books' },
+  { id: 'articles', name: 'Augmented Articles', line: 'Articles, read on screen.', one: 'article', many: 'articles' },
+  { id: 'papers', name: 'Augmented Papers', line: 'Research papers, read on screen.', one: 'paper', many: 'papers' },
+  { id: 'antiquity', name: 'Augmented Antiquity', line: 'Ancient texts and inscriptions, read on screen.', one: 'text', many: 'texts' },
+];
+export const SHELF_IDS = SHELVES.map(s => s.id);
+/** The reader's name (registry.json's label for neo-classic): its first shelf's. */
+export const READER_NAME = SHELVES[0].name;
+/** Said once where an old name may be met (the reader's sources, the registry's notes, the READMEs). */
+export const RENAMED = `${READER_NAME} was called Neo Book until December 2026.`;
+/** A row's shelf (a row with none, or one no table lists, is on Books, the shelf every text was on before step 5). */
+export const shelfOf = row => (SHELF_IDS.includes(row?.shelf) ? row.shelf : 'books');
+export const shelfById = id => SHELVES.find(s => s.id === id) || SHELVES[0];
+/** The shelves that hold at least one of the rows, in the table's order: the only ones the reader is offered. */
+export const shelvesHeld = rows => SHELVES.filter(s => (rows || []).some(r => shelfOf(r) === s.id));
+/** The shelf control's label (step 5's wording, for the main session's word). */
+export const SHELF_LABEL = 'Shelf';
 /** A gap's cause in words, before its text (R9, step 4 round 3), one phrase per cause value the builder gives. */
 export const GAP_CAUSE = { lost: 'Lost from this copy', 'never-copied': 'Never copied into this copy', 'repeat-photo': 'A repeated photograph' };
 /** The book front's count of words: the manuscript's counts its prose only (R5). */
@@ -117,7 +229,10 @@ export function textCcBySa({ indexUrl = null, indexRevision = null, contentsUrl 
   if (changes.length) out.push({ text: ` Changes: ${changes.join(' ')}` });
   return out;
 }
-/** The original text's own rights, the 'pd' findings for the US and the UK only: never "null". */
+/** The original text's own rights, the 'pd' findings for the US and the UK only: never "null". names: the
+    languages' short names (shortNames), "The Classical Chinese text and its edition", not the full name the language
+    record gives ("Classical Chinese, traditional characters, unpunctuated as printed"). */
+export const shortNames = languages => listAnd((languages || []).map(o => o.short || o.name));
 export function rightsOriginal(names, r = {}) {
   const where = [r.us === 'pd' && 'the United States', r.uk === 'pd' && 'the United Kingdom'].filter(Boolean);
   return `The ${names} text and its edition: ${where.length ? `public domain in ${listAnd(where)}.` : 'no public-domain finding is recorded for it here.'}`;
@@ -138,7 +253,7 @@ export const KEY_DOUBT = { kinds: ['doubt'], text: "⟨?⟩ marks a doubtful wor
 export const KEY_DOUBT_GAP = { kinds: ['doubt', 'gap'], text: "⟨?⟩ marks a doubtful word or reading and ⟨gap⟩ a gap in the source, each explained in the passage's notes." };
 export const KEY_MANUSCRIPT = {
   kinds: ['doubt', 'unread', 'blank', 'margin', 'above', 'laterhand', 'catchword', 'red', 'row', 'image', 'editorNote', 'other'],
-  text: '⟨?⟩ marks a doubtful reading, with the Persian as read in the note; ⟨…⟩ or ⟨… 3 words⟩ words that could not be read; ⟨blank⟩ a space or cell the scribe left empty; ⟨margin: …⟩, ⟨above the line: …⟩, ⟨later hand: …⟩ and ⟨catchword: …⟩ writing outside the main lines; (red) words in red ink, as {…} and (سرخ) do in the Persian and labels such as [caption, red] in the English, though not every word in red ink is marked; [row n] Vitruvian Manager\'s count of a table row whose number is empty, and [out row n], [outside row n], [outside n], [below row n] and [row oN] are the same readers\' labels for other rows; other words in ⟨ ⟩ say what else is on the page, such as a struck word.',
+  text: '⟨?⟩ marks a doubtful reading, which a note on the page may explain; ⟨…⟩ or ⟨… 3 words⟩ words that could not be read; ⟨blank⟩ a space or cell the scribe left empty; ⟨margin: …⟩, ⟨above the line: …⟩, ⟨later hand: …⟩ and ⟨catchword: …⟩ writing outside the main lines; (red) words in red ink, as {…} and (سرخ) do in the Persian and labels such as [caption, red] in the English, though not every word in red ink is marked; [row n] Vitruvian Manager\'s count of a table row whose number is empty, and [out row n], [outside row n], [outside n], [below row n] and [row oN] are the same readers\' labels for other rows; other words in ⟨ ⟩ say what else is on the page, such as a struck word.',
 };
 export const KEYS = [KEY_DOUBT, KEY_DOUBT_GAP, KEY_MANUSCRIPT];
 /** The key whose kinds are the book's marksUsed, as a set; throws when none is. */

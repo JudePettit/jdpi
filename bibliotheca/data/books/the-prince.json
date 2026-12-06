@@ -1,6 +1,7 @@
 {
  "slug": "the-prince",
  "title": "The Prince",
+ "shelf": "books",
  "author": {"name":"Niccolò Machiavelli","qid":"Q1399","born":1469,"died":1527},
  "translator": {"name":"W. K. Marriott","died":1927},
  "work": {"qid":"Q131719","written":1513,"published":1532},

@@ -669,7 +669,7 @@ describe('calendars, skill and llms.txt', () => {
   });
   test('llms.txt names Bibliotheca’s reader once and files its one dataset, the source links, under Bibliotheca', () => {
     const t = readFileSync(join(ROOT, 'llms.txt'), 'utf8');
-    assert.equal((t.match(/\[Bibliotheca · Neo Book\]/g) || []).length, 1);
+    assert.equal((t.match(/\[Bibliotheca · Augmented Books\]/g) || []).length, 1);
     assert.match(t, /### Bibliotheca\r?\n\r?\n- \[bibliotheca-source-links\]/);
     assert.match(t, /\(https:\/\/jdpi\.pages\.dev\/bibliotheca\/neo\/index\.html\)/);
     assert.ok(!/kino\/bibliotheca|Kino · Bibliotheca/.test(t), 'not filed under Kino');

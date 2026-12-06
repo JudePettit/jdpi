@@ -2,7 +2,7 @@
 // reading bibliotheca/data/source-links.json (lake/scripts/source-links.mjs) onto a subject's Master Index entry and a
 // work's own entry, the citations in plain words (bibliotheca/lib/sources.js cite), the committed lake held to the
 // file as it is today, the catalogue's dataset, the MCP server's get_entity and their documents; then, with JDPI_URL
-// set, the Master Index entry page and Neo Book's book side in a browser, in both themes, 1440 and 390 wide.
+// set, the Master Index entry page and Augmented Books' book side in a browser, in both themes, 1440 and 390 wide.
 // PRP_PAGES=0 leaves the browser tests out. The rule and the file themselves are tests/bibliotheca-sources.test.mjs.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
@@ -309,7 +309,7 @@ test('page: a work’s own entry lists the subjects it is a primary or a seconda
   }
 });
 
-test('page: Neo Book’s book side lists what the book is a source on, its parts by other hands apart, each subject linked where it has an entry', PAGE, async t => {
+test('page: Augmented Books’ book side lists what the book is a source on, its parts by other hands apart, each subject linked where it has an entry', PAGE, async t => {
   const browser = await launch({ args: ['--mute-audio'] });
   t.after(() => browser.close());
   for (const [width, height] of SIZES) for (const theme of THEMES) {
@@ -390,10 +390,10 @@ test('X6: wherever a judgement is served or filtered, it is said that an AI mode
   for (const t of tagged) assert.equal(origin.tag_notes[t], WORDING.tagNote, t);
 });
 
-// X7: Neo Book read a subject's entry through a loader that kept a failed read as "no entry", so one failed request
+// X7: Augmented Books read a subject's entry through a loader that kept a failed read as "no entry", so one failed request
 // labelled an existing entry as absent until the page was loaded again. A failure now settles nothing and is asked
 // again the next time the list is opened. And a book with no shown link shows no list (the file served emptied).
-test('page: Neo Book says a subject has no entry only when the lake says so; a failed lookup is asked again', PAGE, async t => {
+test('page: Augmented Books says a subject has no entry only when the lake says so; a failed lookup is asked again', PAGE, async t => {
   const browser = await launch({ args: ['--mute-audio'] });
   t.after(() => browser.close());
   const { page, context } = await open(browser, { width: 1440, height: 900, theme: 'light' }, 'bibliotheca/neo/index.html#book=on-war');
@@ -434,7 +434,7 @@ test('page: Neo Book says a subject has no entry only when the lake says so; a f
   await context.close();
 });
 
-test('page files: the entry page and Neo Book read the links through the one rule module, and type no wording of their own', () => {
+test('page files: the entry page and Augmented Books read the links through the one rule module, and type no wording of their own', () => {
   // The facets' order names the two tag groups (a literal list tests/encyclopedia.test.mjs reads): that line aside.
   const ency = text('encyclopedia/index.html').replace(/^const FACET_ORDER = .*$/m, ''), app = text('bibliotheca/neo/app.js');
   assert.match(text('encyclopedia/index.html'), /'Primary source on', 'Secondary source on'/, 'the work entry’s groups have their place among the facets');

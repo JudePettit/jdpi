@@ -24,7 +24,7 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync, rmSync, readdirSync, statSync } from 'node:fs';
 import { join, resolve, relative, extname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { ROOT, DATA, MAX_BYTES, bookJson, writeBook, writeIndex, checkTranslated, bookPath, ENGLISH_LICENCE } from './shelf.mjs';
+import { ROOT, DATA, MAX_BYTES, bookJson, writeBook, writeIndex, checkTranslated, bookPath, ENGLISH_LICENCE, shelfFor } from './shelf.mjs';
 import { translatedEntry, heldOut, sourceBook, insideRepo, TRANSLATED, VM_TRANSLATIONS } from './translated.mjs';
 import { translatedRecord } from './build-book.mjs';
 import { loadLake, buildAliasIndex, tagBook, report } from './tag-terms.mjs';
@@ -32,6 +32,10 @@ import { wordCount } from '../../kino/lib/text.js';
 import { MARK_KINDS, KEY_MANUSCRIPT, keyFor, aiLabel, parseSigns, maskForTags, pictureUrls, longDate, listAnd } from '../lib/marks.js';
 
 export const FORMAT = 'vm-translated/1';
+/** A language's short name, where its name says more after a comma ("Classical Chinese, traditional characters,
+    unpunctuated as printed" is "Classical Chinese"): { short } for the language record, or nothing when the name is
+    short already. The rights line names the original by it (marks.js shortNames; order step 5). */
+export const shortName = name => { const s = String(name ?? '').split(',')[0].trim(); return s && s !== name ? { short: s } : {}; };
 export const PARTS = join(DATA, 'parts');
 const pad2 = n => String(n).padStart(2, '0');
 /** A part file's path under a data folder (bibliotheca/data, or a held book's built folder). */
@@ -495,7 +499,7 @@ function adaptEdict(t, E) {
   must(E.translation.scholarReview.includes(`No scholar of ${scholar} has checked`), 'the Edict\'s translation.scholarReview does not name the scholar its label names');
   const head = {
     format: FORMAT, slug: t.slug,
-    title: E.title.short, titleOriginal: E.title.original, titleEnglishFull: E.title.english,
+    title: E.title.short, shelf: shelfFor(t), titleOriginal: E.title.original, titleEnglishFull: E.title.english,
     author: { name: E.issuer.name, qid: E.issuer.qid, born: null, died: null, role: 'issuer', datesNote: E.issuer.datesNote },
     attribution: null,
     translator: aiTranslator(E.translation.date),
@@ -596,14 +600,14 @@ function adaptChinese(t, B, kind) {
   const tl = B.licence.sourceText;
   const head = {
     format: FORMAT, slug: t.slug,
-    title: B.title, titleOriginal: B.titles.original,
+    title: B.title, shelf: shelfFor(t), titleOriginal: B.titles.original,
     author: { name: B.author.name, original: B.author.original, qid: null, born: null, died: null, role: salt ? B.author.role : 'author', dates: B.author.dates },
     attribution: null,
     translator: aiTranslator(B.translator.made),
     editors: salt ? [] : B.editors.map(e => ({ ...e })),
     work: { qid: B.work.qid, written: B.work.written, published: B.work.published, dateText: B.work.date },
     era: [...B.era], eraSource: salt ? B.work.date : B.eraNote, dateText: null,
-    language: { original: [{ name: B.language.original.name, code: 'lzh-Hant' }], scholarOf: scholarOf(label), english: 'en-GB' },
+    language: { original: [{ name: B.language.original.name, ...shortName(B.language.original.name), code: 'lzh-Hant' }], scholarOf: scholarOf(label), english: 'en-GB' },
     original: { madeBy: 'wikisource-typing', marks: 'none', checked },
     edition: salt
       ? { citation: cm[2], source: 'Chinese Wikisource', url: B.edition.url, revision: B.edition.revision, changes: [...B.edition.changes], textLicence: { name: tl.name, url: tl.url }, obligations: [...tl.obligations] }
@@ -658,7 +662,7 @@ function adaptFixedStars(t, F) {
   must(F.author.born === 903 && F.author.died === 986, 'the Fixed Stars\' author is not 903 to 986');
   const head = {
     format: FORMAT, slug: t.slug,
-    title: F.title.english, titleOriginal: F.title.persian, titleTransliteration: F.title.transliteration,
+    title: F.title.english, shelf: shelfFor(t), titleOriginal: F.title.persian, titleTransliteration: F.title.transliteration,
     author: { name: F.author.name, short: F.author.short, qid: null, born: F.author.born, died: F.author.died, role: 'author', source: F.author.source },
     attribution: null,
     translator: aiTranslator(F.englishVersion.date),

@@ -1,4 +1,4 @@
-// Neo Book's pages of the books Claude translated (order step 4, Builder B; the specification's 6.5): the label before
+// Augmented Books' pages of the books Claude translated (order step 4, Builder B; the specification's 6.5): the label before
 // any chapter text, and the chip that brings it back from a deep link; the doubt signs in the English and the original,
 // and the notes they open; the references beside the text; the original beside the English (a grid on a desktop, one
 // column on a phone), left to right or right to left as its language is; the Fixed Stars' tables and gaps; its page
@@ -38,7 +38,7 @@ const DESKTOP = { width: 1280, height: 800 }, PHONE = { width: 375, height: 812 
 const JPEG = Buffer.from('/9j/4AAQSkZJRgABAQEASABIAAD/2wBDAP//////////////////////////////////////////////////////////////////////////////////////wgALCAABAAEBAREA/8QAFBABAAAAAAAAAAAAAAAAAAAAAP/aAAgBAQABPxA=', 'base64');
 const local = u => /^(127\.0\.0\.1|localhost|\[::1\])$/.test(new URL(u).hostname) || !/^https?:/.test(u);
 
-/** A page of Neo Book in a fresh context with the routes above, the speech engine faked and the voice proxy not set
+/** A page of Augmented Books in a fresh context with the routes above, the speech engine faked and the voice proxy not set
     up. { ctx, page, errors, iiif, elsewhere }. `allow` (a RegExp of hosts) are refused without failing the test. */
 async function open(browser, path, { viewport = DESKTOP, speech = {}, allow = null, routes = null, context = {} } = {}) {
   const ctx = await browser.newContext({ viewport, ...context });

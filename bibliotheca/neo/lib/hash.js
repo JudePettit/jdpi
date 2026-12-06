@@ -1,4 +1,4 @@
-/* The Neo Book reader's address:
+/* The Augmented Books reader's address:
      #book=<slug>&ch=<chapter number>&p=<paragraph id>&t=<QID of the term in use>&pane=<terms|ency|vm|map>&show=<screen>&era=term
        &map=<the Omni-Map's VR/1 recipe, percent-encoded once>&sel=<pid>:<s>-<e>[,…]
    Pure (no DOM), so the tests read and write it in Node. Every key is optional:

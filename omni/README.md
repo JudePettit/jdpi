@@ -176,7 +176,7 @@ place it cannot outline.
 
 ## How a click sets the view
 
-A click on a tagged name in Neo Book (design/vm-click.js) turns the name's Master Index record into a view, by these
+A click on a tagged name in Augmented Books (design/vm-click.js) turns the name's Master Index record into a view, by these
 rules:
 
 - **The years shown (the window).** Where the paragraph has a periods record checked by a second reader, its period,

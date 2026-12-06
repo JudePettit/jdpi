@@ -1,5 +1,5 @@
 // Digital Science · Omni-Map (omni/), stage S1 of PRP-SCHOLAR-USP-DESIGN.md: the flagship. Its pure and file parts in
-// Node (the reader's map pane in Neo Book's address, the page-test launcher's flag, the test script, the registration
+// Node (the reader's map pane in Augmented Books' address, the page-test launcher's flag, the test script, the registration
 // in Digital Science, the page's one outside script with its Subresource Integrity hash); then, when JDPI_URL is set
 // (npm run test:e2e -- tests/omni.test.mjs serves the site locally and sets it), the design's "Tests" paragraph for S1,
 // clause by clause, in Microsoft Edge:
@@ -232,7 +232,7 @@ test('registration: omni-map in Digital Science, its freshness line, llms.txt, t
   const llms = file('llms.txt');
   assert.equal((llms.match(/\[Digital Science · Omni-Map\]/g) || []).length, 1);
   assert.match(llms, /\(https:\/\/jdpi\.pages\.dev\/omni\/index\.html\)/);
-  assert.ok(llms.indexOf('[Digital Science · Omni-Map]') > llms.indexOf('[Bibliotheca · Neo Book]'));
+  assert.ok(llms.indexOf('[Digital Science · Omni-Map]') > llms.indexOf('[Bibliotheca · Augmented Books]'));
   assert.match(file('integration/scripts/llms.mjs'), /Digital Science · Omni-Map\]\(\$\{site\}omni\/index\.html\)/);
   const skill = file('integration/skill/prp-data/SKILL.md');
   assert.match(skill, /Cliopatria v0\.2\.1 \(Bennett et al\. 2025\)/);
@@ -282,7 +282,7 @@ test('the page: the site\'s shell and contract; MapLibre GL JS at its exact vers
   assert.match(src.termsUrl, /maplibre-gl-js\/blob\/v5\.24\.0\/LICENSE\.txt$/);
 });
 
-test('Neo Book: a Map tab and its frame (contract 4); the click dispatches vm:click', () => {
+test('Augmented Books: a Map tab and its frame (contract 4); the click dispatches vm:click', () => {
   const html = file('bibliotheca/neo/index.html');
   assert.match(html, /role="tab" id="tab-map"[^>]*aria-controls="panel-map"/);
   assert.match(html, /id="panel-map" role="tabpanel" aria-labelledby="tab-map"/);
@@ -808,7 +808,7 @@ test('page: the review\'s findings on the Omni-Map itself (S1, S3, S4, S5, S6, S
     const focus = await page.textContent('#focus-body');
     assert.match(focus, /Kingdom of France[\s\S]*matched by name; Cliopatria's own Wikidata id for it, Q207162, was rejected/);
     assert.match(focus, /Duchy of Milan[\s\S]*by Cliopatria's own Wikidata id/);
-    assert.match(focus, /Neo Book · The Prince · chapter 3 · paragraph 3/);
+    assert.match(focus, /Augmented Books · The Prince · chapter 3 · paragraph 3/);
     assert.match(await page.textContent('#frame-why'), /1494/, 'S1: the frame is explained beside it');
     const links = await page.$$eval('#battles-list .om-src a', as => as.map(a => a.href));
     assert.ok(links.includes('https://www.wikidata.org/wiki/Q764793#P585'), `S14: source lines link (${links})`);
@@ -949,7 +949,7 @@ test('page: "Open a saved view" of another recipe takes the saved view whole: re
   } finally { await browser.close(); }
 });
 
-test('page: in Neo Book a click on a tagged name opens the map; a second click names its own subject (R1, R2, S1, R8, R11e, E10b)', PAGE, async () => {
+test('page: in Augmented Books a click on a tagged name opens the map; a second click names its own subject (R1, R2, S1, R8, R11e, E10b)', PAGE, async () => {
   const browser = await launch({ args: ['--mute-audio'] });
   try {
     const page = await browser.newPage({ viewport: { width: 1440, height: 900 }, acceptDownloads: true });
@@ -1121,7 +1121,7 @@ test('page: the second review: names escaped (X1), what a saved view\'s pin cove
   } finally { await browser.close(); }
 });
 
-test('page: Neo Book opens a map= view whole, with no reader term (t=) in its address (X6)', PAGE, async () => {
+test('page: Augmented Books opens a map= view whole, with no reader term (t=) in its address (X6)', PAGE, async () => {
   const browser = await launch({ args: ['--mute-audio'] });
   try {
     const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });

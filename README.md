@@ -23,7 +23,7 @@ registry ids and storage keys keep it, and only what people read says Vitruvian 
 | **Natural Science**: science through history | NS | Invention Timeline |
 | **Digital Science**: computing, AI and the digital world | DS | Data Analytics · Integration Hub (with its Agents tab) · IoT Connect (your own smart devices through the bridge, with Hermes Messenger, an MQTT and Sparkplug link and your phone as the remote) |
 | **Kino**: documentaries that play across the suite | KN | Political Events · Political Figures · Political Parties · Wars · Geopolitical Events · Great Thinkers |
-| **Bibliotheca**: the reading room, public-domain books with the Master Index beside the text (Kino's submodule until November 2026) | BT | Neo Book (the reader: the shelf, the Master Index's terms marked through the text, the Links pane and Augmented Reading) |
+| **Bibliotheca**: the reading room, books whose original texts are public domain, with the Master Index beside the text (Kino's submodule until November 2026) | BT | Augmented Books (the reader, called Neo Book until December 2026: the shelf, the Master Index's terms marked through the text, the Links pane and Augmented Reading) |
 
 (In `registry.json` the ten modules are "suites" and their submodules "modules"; a suite's `name` is what the sidebar
 shows, its `title` what its overview page, its box on the Home page and page eyebrows show, and its `summary` the line
@@ -31,7 +31,7 @@ or two on the back of its box: what you can do with it. The old ids `q`, `hp` an
 the addresses of submodules that moved to another module: the four briefings, which came to the module now called Omni News in November 2026
 from Realtime Geopolitics, Natural Science, Money Management (now Wealth Automation) and Digital Science, still open at `#/rt/briefing`,
 `#/ns/science-briefing`, `#/mm/econ-briefing` and `#/ds/digital-briefing`. A submodule given a new id keeps its old one as an alias:
-Neo Book, Bibliotheca's reader, was Kino's `bibliotheca` until November 2026, and `#/kino/bibliotheca` still opens it, in
+Augmented Books, Bibliotheca's reader (called Neo Book until December 2026), was Kino's `bibliotheca` until November 2026, and `#/kino/bibliotheca` still opens it, in
 Bibliotheca, at `#/bibliotheca/neo-classic` (its id from when it was named Neo Classic, until 15 November 2026). Submodules
 merged into one keep their addresses as its views: Tally Stick, the old Auto Trader page and Algo Trader became Auto
 Trader's three parts on 15 November 2026, and `#/mm/tally-stick` opens Omni Trade (`#/mm/traders/omni-trade`),

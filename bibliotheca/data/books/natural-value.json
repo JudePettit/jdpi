@@ -1,6 +1,7 @@
 {
  "slug": "natural-value",
  "title": "Natural Value",
+ "shelf": "books",
  "author": {"name":"Friedrich von Wieser","qid":"Q84482","born":1851,"died":1926},
  "translator": {"name":"Christian A. Malloch","died":null},
  "editors": [{"name":"William Smart","died":1915,"role":"editor; Editor’s preface, and the translation of the Author’s preface"}],

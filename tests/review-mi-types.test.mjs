@@ -1,5 +1,5 @@
 // Reviewer's test (21 November 2026, the four types job, MI-12/MI-13/MI-07): choice 7 says a click on a series opens
-// its Master Index entry. In Neo Book a click in the text on a tagged series stays on the Map tab and shows the series'
+// its Master Index entry. In Augmented Books a click in the text on a tagged series stays on the Map tab and shows the series'
 // card, whose own note says "VM opens its Master Index entry". The vm:click listener (bibliotheca/neo/app.js, the
 // window 'vm:click' handler) calls renderMap() a second time after useTerm has already set S.mapByClick back to false,
 // and the first call, the only one that saw the click, is superseded by S.mapSeq. No book tags a series yet, so the
@@ -12,7 +12,7 @@ import { pageTest, launch } from './tools/pages.mjs';
 
 const BASE = (process.env.JDPI_URL || 'https://jdpi.pages.dev').replace(/\/$/, '');
 
-test('Neo Book: a click in the text on a series opens its Master Index entry (choice 7)', pageTest, async () => {
+test('Augmented Books: a click in the text on a series opens its Master Index entry (choice 7)', pageTest, async () => {
   const browser = await launch({ args: ['--mute-audio'] });
   try {
     const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });

@@ -2,6 +2,7 @@
  "format": "vm-translated/1",
  "slug": "diocletian-edict",
  "title": "Diocletian's Edict on Maximum Prices",
+ "shelf": "books",
  "titleOriginal": "EDICTVM DIOCLETIANI ET COLLEGARVM DE PRETIIS RERVM VENALIVM",
  "titleEnglishFull": "The edict of Diocletian and his colleagues on the prices of goods for sale",
  "author": {"name":"Diocletian","qid":"Q43107","born":null,"died":null,"role":"issuer","datesNote":"The sources read today differ, so no single year is set here. Wikipedia (https://en.wikipedia.org/w/index.php?title=Diocletian&action=raw, read 25 November 2026) gives his death as 3 December 311/312 and his birth as c. 242 to 245. Wikidata Q43107, date of death (P570), read 25 November 2026 through https://www.wikidata.org/w/api.php?action=wbgetclaims&entity=Q43107&property=P570&format=json, gives 3 December 316 (preferred rank) and 313 (normal rank, year only). Any of these years is far past every copyright term."},

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f3f4f6" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0f1318" media="(prefers-color-scheme: dark)">
-  <title>Neo Book · Bibliotheca · VM</title>
+  <title>Augmented Books · Bibliotheca · VM</title>
   <meta name="description" content="Classics whose original texts are public domain, read on screen: every term the Master Index knows is highlighted, and AR Mode opens a pane beside the text with the terms on screen, a term's Master Index entry and the other screens of Vitruvian Manager for that era. Reader reads the book aloud with the text alone; AR Reader reads it aloud with the pane following the nearest term beside it.">
   <link rel="icon" href="../../design/brand-vm-icon.svg" type="image/svg+xml">
   <script>try{var t=localStorage.getItem('prp.theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
@@ -21,15 +21,21 @@
 <body>
   <div class="nc-page">
     <header class="nc-front">
-      <p class="prp-eyebrow" data-jdpi-standalone><span>Bibliotheca <span class="sep">·</span> Neo Book</span></p>
-      <h1 class="prp-title">Neo Book</h1>
-      <p class="prp-dek">Classics whose original texts are public domain, read on screen. Every name the Master Index knows is highlighted: use one to read its entry beside the text, or to open the other screens of Vitruvian Manager for its era.</p>
+      <!-- The reader's name is its shelf's (order step 5, BI-32: Augmented Books, called Neo Book until December 2026;
+           Articles, Papers and Antiquity when a text stands on them), and so is the dek's first sentence: app.js writes
+           both from bibliotheca/lib/marks.js (SHELVES). -->
+      <p class="prp-eyebrow" data-jdpi-standalone><span>Bibliotheca <span class="sep">·</span> Augmented Books</span></p>
+      <h1 class="prp-title" id="shelf-name">Augmented Books</h1>
+      <p class="prp-dek"><span id="shelf-line">Classics whose original texts are public domain, read on screen.</span> Every name the Master Index knows is highlighted: use one to read its entry beside the text, or to open the other screens of Vitruvian Manager for its era.</p>
       <p class="prp-meta" id="meta"><span>Loading the shelf…</span></p>
     </header>
 
     <main>
       <div class="nc-toolbar" role="group" aria-label="Book and reading options">
-        <label class="prp-label" for="shelf">Book</label>
+        <!-- The shelf control: shown only when two shelves or more hold a text (one today, Books). -->
+        <span class="nc-shelf-pick" id="shelf-pick" hidden><label class="prp-label" for="shelf-kind" id="shelf-kind-label">Shelf</label>
+        <select id="shelf-kind" class="prp-select"></select></span>
+        <label class="prp-label" for="shelf" id="shelf-label">Book</label>
         <select id="shelf" class="prp-select"></select>
         <span class="spacer"></span>
         <span class="keys" aria-hidden="true"><kbd>←</kbd> <kbd>→</kbd> chapters · <kbd>J</kbd> <kbd>K</kbd> paragraphs · <kbd>P</kbd> AR Mode · <kbd>T</kbd> terms on screen · <kbd>N</kbd> Reader · <kbd>A</kbd> AR Reader · <kbd>R</kbd> read · <kbd>F</kbd> full screen</span>
@@ -39,9 +45,15 @@
         <article class="nc-book" id="book" aria-labelledby="book-title">
           <div class="nc-col">
             <header class="nc-book-front">
-              <h2 class="nc-book-title" id="book-title">…</h2>
+              <!-- The context mark "!" (order step 5, the marks design (c)) stands beside the title of a text whose row
+                   carries a context record: a button opening the shared popover below; hidden for every other text. -->
+              <div class="nc-title-row"><h2 class="nc-book-title" id="book-title">…</h2><button type="button" class="bk-mark bk-context" id="book-context" aria-expanded="false" hidden><span aria-hidden="true">!</span></button></div>
+              <p class="bk-context-print" id="book-context-print" hidden></p>
               <p class="nc-byline" id="byline"></p>
               <p class="prp-meta" id="book-meta"></p>
+              <!-- Positions (the marks design (d)): the work's, each with its source and year (or VM's course placement
+                   with its note), and the author's; shown only for a text whose row records any. -->
+              <p class="prp-meta bk-pos" id="book-pos" hidden></p>
               <!-- A book Claude translated (order step 4, the marks design (b)): its label before any of its text, the
                    rest of it with its key in a fold, and its introduction; every word filled by app.js from
                    bibliotheca/lib/marks.js and the book's own fields. Hidden for every other book. -->
@@ -158,5 +170,8 @@
       </div>
     </main>
   </div>
+  <!-- The marks' popover (the marks design (a) and (c)), shared by every mark: it opens on hover, focus, a tap, a click,
+       Enter or Space, stays open while the pointer is over it, and closes with Escape (WCAG 1.4.13). -->
+  <div class="bk-pop" id="mark-pop" role="tooltip" hidden></div>
 </body>
 </html>

@@ -1,6 +1,7 @@
 {
  "slug": "origin-of-money",
  "title": "On the Origin of Money",
+ "shelf": "books",
  "author": {"name":"Carl Menger","qid":"Q84177","born":1840,"died":1921},
  "translator": {"name":"Caroline A. Foley","died":1942},
  "work": {"qid":null,"written":1892,"published":1892},

@@ -4,6 +4,7 @@
   {
    "slug": "the-prince",
    "title": "The Prince",
+   "shelf": "books",
    "author": "Niccolò Machiavelli",
    "translator": "W. K. Marriott",
    "year": 1532,
@@ -20,6 +21,7 @@
   {
    "slug": "peloponnesian-war",
    "title": "The History of the Peloponnesian War",
+   "shelf": "books",
    "author": "Thucydides",
    "translator": "Richard Crawley",
    "year": -400,
@@ -36,6 +38,7 @@
   {
    "slug": "origin-of-species",
    "title": "On the Origin of Species",
+   "shelf": "books",
    "author": "Charles Darwin",
    "translator": null,
    "year": 1859,
@@ -52,6 +55,7 @@
   {
    "slug": "wealth-of-nations-1",
    "title": "The Wealth of Nations, Volume I",
+   "shelf": "books",
    "author": "Adam Smith",
    "translator": null,
    "year": 1776,
@@ -74,6 +78,7 @@
   {
    "slug": "wealth-of-nations-2",
    "title": "The Wealth of Nations, Volume II",
+   "shelf": "books",
    "author": "Adam Smith",
    "translator": null,
    "year": 1776,
@@ -96,6 +101,7 @@
   {
    "slug": "decline-and-fall-1",
    "title": "The History of the Decline and Fall of the Roman Empire, Volume I",
+   "shelf": "books",
    "author": "Edward Gibbon",
    "translator": null,
    "year": 1776,
@@ -118,6 +124,7 @@
   {
    "slug": "decline-and-fall-2",
    "title": "The History of the Decline and Fall of the Roman Empire, Volume II",
+   "shelf": "books",
    "author": "Edward Gibbon",
    "translator": null,
    "year": 1781,
@@ -140,6 +147,7 @@
   {
    "slug": "decline-and-fall-3",
    "title": "The History of the Decline and Fall of the Roman Empire, Volume III",
+   "shelf": "books",
    "author": "Edward Gibbon",
    "translator": null,
    "year": 1781,
@@ -162,6 +170,7 @@
   {
    "slug": "decline-and-fall-4",
    "title": "The History of the Decline and Fall of the Roman Empire, Volume IV",
+   "shelf": "books",
    "author": "Edward Gibbon",
    "translator": null,
    "year": 1788,
@@ -184,6 +193,7 @@
   {
    "slug": "decline-and-fall-5",
    "title": "The History of the Decline and Fall of the Roman Empire, Volume V",
+   "shelf": "books",
    "author": "Edward Gibbon",
    "translator": null,
    "year": 1788,
@@ -206,6 +216,7 @@
   {
    "slug": "decline-and-fall-6",
    "title": "The History of the Decline and Fall of the Roman Empire, Volume VI",
+   "shelf": "books",
    "author": "Edward Gibbon",
    "translator": null,
    "year": 1788,
@@ -228,6 +239,7 @@
   {
    "slug": "on-war",
    "title": "On War",
+   "shelf": "books",
    "author": "Carl von Clausewitz",
    "translator": "J. J. Graham",
    "year": 1832,
@@ -244,6 +256,7 @@
   {
    "slug": "communist-manifesto",
    "title": "Manifesto of the Communist Party",
+   "shelf": "books",
    "author": "Karl Marx and Frederick Engels",
    "translator": "Samuel Moore",
    "year": 1848,
@@ -260,6 +273,7 @@
   {
    "slug": "capital-and-interest",
    "title": "Capital and Interest",
+   "shelf": "books",
    "author": "Eugen von Böhm-Bawerk",
    "translator": "William Smart",
    "year": 1884,
@@ -276,6 +290,7 @@
   {
    "slug": "positive-theory-of-capital",
    "title": "The Positive Theory of Capital",
+   "shelf": "books",
    "author": "Eugen von Böhm-Bawerk",
    "translator": "William Smart",
    "year": 1889,
@@ -292,6 +307,7 @@
   {
    "slug": "origin-of-money",
    "title": "On the Origin of Money",
+   "shelf": "books",
    "author": "Carl Menger",
    "translator": "Caroline A. Foley",
    "year": 1892,
@@ -308,6 +324,7 @@
   {
    "slug": "karl-marx-and-the-close-of-his-system",
    "title": "Karl Marx and the Close of His System",
+   "shelf": "books",
    "author": "Eugen von Böhm-Bawerk",
    "translator": "Alice M. Macdonald",
    "year": 1896,
@@ -324,6 +341,7 @@
   {
    "slug": "natural-value",
    "title": "Natural Value",
+   "shelf": "books",
    "author": "Friedrich von Wieser",
    "translator": "Christian A. Malloch",
    "year": 1889,
@@ -340,6 +358,7 @@
   {
    "slug": "diocletian-edict",
    "title": "Diocletian's Edict on Maximum Prices",
+   "shelf": "books",
    "author": "Diocletian",
    "translator": "Claude",
    "translatorKind": "ai",
@@ -357,6 +376,7 @@
   {
    "slug": "suwar-al-kawakib-columbia-ms-or-442",
    "title": "The Book of the Figures of the Stars",
+   "shelf": "books",
    "author": "ʻAbd al-Raḥmān ibn ʻUmar al-Ṣūfī",
    "translator": "Claude",
    "translatorKind": "ai",
@@ -374,6 +394,7 @@
   {
    "slug": "xunzi-four-chapters",
    "title": "Xunzi: four chapters",
+   "shelf": "books",
    "author": "Xunzi (Xun Kuang)",
    "translator": "Claude",
    "translatorKind": "ai",
@@ -391,6 +412,7 @@
   {
    "slug": "salt-and-iron-1",
    "title": "Discourses on Salt and Iron, book 1",
+   "shelf": "books",
    "author": "Huan Kuan",
    "translator": "Claude",
    "translatorKind": "ai",

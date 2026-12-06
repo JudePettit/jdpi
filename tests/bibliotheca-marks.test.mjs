@@ -28,10 +28,13 @@ const xunzi = served['xunzi-four-chapters'], salt = served['salt-and-iron-1'];
 // says not every red word is marked; R7 (a) gives the sentence on the copy's end as "The copy breaks off in the
 // Southern Fish chapter: …". Changed again on 5 December 2026 to their new true wording, by the owner's decisions: the
 // redaction sentence ("[…] stands where a note quoted the words of another translator or editor …") is gone, since
-// nothing is cut from the notes; the Chinese books' labels end with the English's licence (ENGLISH_CC_BY_SA).
+// nothing is cut from the notes; the Chinese books' labels end with the English's licence (ENGLISH_CC_BY_SA). Changed
+// in order step 5 (BI-32): the manuscript key's ⟨?⟩ entry no longer promises a note on every doubtful reading (the
+// Fixed Stars' 2,606 doubt signs stand in passages with no note of their own; each page with one has page notes, which
+// may or may not explain it), so it says a note on the page may explain one.
 const EDICT_LABEL = `This English, with its introduction and notes, was made by Claude, an AI model, for Vitruvian Manager on 25 November 2026, from Theodor Mommsen's Latin and Greek text of the edict, as printed in Hugo Blümner, Der Maximaltarif des Diocletian (Berlin, 1893). It is a selection: the titles and preamble, chapter 7, and chapter 17, lines 1 to 5. The Latin and Greek were typed by the same AI model from pictures of the 1893 print, keeping Mommsen's own signs; no person has compared them with the print. It has not been checked by a scholar of Latin or Greek; the readers who checked it were also AI models. ⟨?⟩ marks a doubtful word or reading and ⟨gap⟩ a gap in the source, each explained in the passage's notes. In chapter 7, words in square brackets rest on Mommsen's conjecture. Numbers are Mommsen's: his sections in the preamble (I,1 to IV,1.2) and his chapter and line in chapters 7 and 17.`;
 // The key and the bracket sentence, pinned here as the specification (2.2) gives them.
-const KEY_MANUSCRIPT_TEXT = "⟨?⟩ marks a doubtful reading, with the Persian as read in the note; ⟨…⟩ or ⟨… 3 words⟩ words that could not be read; ⟨blank⟩ a space or cell the scribe left empty; ⟨margin: …⟩, ⟨above the line: …⟩, ⟨later hand: …⟩ and ⟨catchword: …⟩ writing outside the main lines; (red) words in red ink, as {…} and (سرخ) do in the Persian and labels such as [caption, red] in the English, though not every word in red ink is marked; [row n] Vitruvian Manager's count of a table row whose number is empty, and [out row n], [outside row n], [outside n], [below row n] and [row oN] are the same readers' labels for other rows; other words in ⟨ ⟩ say what else is on the page, such as a struck word.";
+const KEY_MANUSCRIPT_TEXT = "⟨?⟩ marks a doubtful reading, which a note on the page may explain; ⟨…⟩ or ⟨… 3 words⟩ words that could not be read; ⟨blank⟩ a space or cell the scribe left empty; ⟨margin: …⟩, ⟨above the line: …⟩, ⟨later hand: …⟩ and ⟨catchword: …⟩ writing outside the main lines; (red) words in red ink, as {…} and (سرخ) do in the Persian and labels such as [caption, red] in the English, though not every word in red ink is marked; [row n] Vitruvian Manager's count of a table row whose number is empty, and [out row n], [outside row n], [outside n], [below row n] and [row oN] are the same readers' labels for other rows; other words in ⟨ ⟩ say what else is on the page, such as a struck word.";
 const NOT_ON_PAGE = "Words in square brackets are not on the page and stand only where the sentence cannot be read without them; [Editor's note: …] is Vitruvian Manager's, and so are the other bracketed remarks on the page or its reading, such as [so written; see note] or [picture: …], and the pointers [continued from image 125] and [continues on image 126].";
 const STARS_LABEL = `This English, with its introduction, notes and descriptions of the pictures, was made by Claude, an AI model, for Vitruvian Manager on 4 December 2026, from the page pictures of one manuscript: Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib, which is undated. The Persian text shown is Claude's reading of those pictures, checked by other AI readers and by no person; its signs are Vitruvian Manager's, as in the key. Columbia's catalogue names no translator. Vitruvian Manager's AI survey identifies the text from its wording, with high confidence but not certainty, as Naṣīr al-Dīn al-Ṭūsī's Persian translation of al-Ṣūfī's Book of the Fixed Stars, finished in 1250. The opening is lost, with the translator's preface and name. Leaves are lost in several chapters, the Corvus chapter entirely. The Triangulum description was never copied. The copy breaks off in the Southern Fish chapter: its table and any colophon are lost. Some leaves are bound out of order; they are shown here in the order of the text, each with its image number. Each gap is noted where it falls. It has not been checked by a scholar of Persian or of the history of astronomy; the readers who checked it were also AI models. Each number is shown as the letters read on the page, followed by the value Claude reads in them; a doubtful one is marked in both and never guessed. ${KEY_MANUSCRIPT_TEXT} ${NOT_ON_PAGE} Leaf numbers [f. 26r] follow the manuscript's pencil foliation, counted on from the nearest numbered leaf where none is visible; [image 118] is the scan's image number. Page pictures: Columbia University, Rare Book & Manuscript Library, MS Or 442, public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR.`;
 const CHINESE_TAIL = 'The Chinese text is from Chinese Wikisource under CC BY-SA 4.0; credits, revisions and changes are given below the text. The English is offered under CC BY-SA 4.0.';
@@ -423,7 +426,7 @@ test('rights: the Edict is cleared by the rule as its record states', () => {
 // ---- The index row (3.6).
 test('index: a translated book\'s row takes the issuer\'s name, and an attribution when there is no author', () => {
   const book = {
-    slug: 'a-fixture', title: 'A Fixture', author: null, attribution: 'Anonymous',
+    slug: 'a-fixture', title: 'A Fixture', shelf: 'books', author: null, attribution: 'Anonymous',
     translator: { name: 'Claude', kind: 'ai', model: 'Claude', died: null, made: '2026-11-25', reviewedBy: 'ai' }, editors: [],
     work: { published: null }, era: [100, 200], generated: '2026-12-05T00:00:00.000Z',
     chapters: [{ n: 0, words: 3, paragraphs: [{ id: 'c00-p01', kind: 'para', text: 'One two three.', terms: [] }, { id: 'c00-r02', kind: 'row', text: 'a | b | c', terms: [] }, { id: 'c00-g03', kind: 'gap', text: 'A leaf is lost.', terms: [], cause: 'lost' }] }],
@@ -435,7 +438,7 @@ test('index: a translated book\'s row takes the issuer\'s name, and an attributi
   assert.equal(row.year, null);
   assert.equal(row.words, 3, 'words count the paragraphs read aloud only');
   assert.equal(row.paragraphs, 3);
-  assert.deepEqual(Object.keys(row), ['slug', 'title', 'author', 'translator', 'translatorKind', 'year', 'era', 'words', 'chapters', 'paragraphs', 'terms', 'generated']);
+  assert.deepEqual(Object.keys(row), ['slug', 'title', 'shelf', 'author', 'translator', 'translatorKind', 'year', 'era', 'words', 'chapters', 'paragraphs', 'terms', 'generated']);
   const index = read(INDEX);
   const er = index.books.find(b => b.slug === 'diocletian-edict');
   assert.equal(edict.author.role, 'issuer');
@@ -481,11 +484,12 @@ test('marks-gap-cause: every gap\'s cause has its words in marks.js (R9)', () =>
   assert.deepEqual(M.GAP_CAUSE, { lost: 'Lost from this copy', 'never-copied': 'Never copied into this copy', 'repeat-photo': 'A repeated photograph' });
 });
 
-test('marks-public-domain: Neo Book\'s page and llms.txt call the original texts public domain, not every book (R10)', async () => {
+test('marks-public-domain: Augmented Books\' page and llms.txt call the original texts public domain, not every book (R10)', async () => {
   const html = readFileSync('bibliotheca/neo/index.html', 'utf8');
   assert.equal(M.ORIGINAL_TEXTS_PD, 'whose original texts are public domain');
   assert.ok(html.includes(`content="Classics ${M.ORIGINAL_TEXTS_PD}, read on screen:`), 'the description');
-  assert.ok(html.includes(`<p class="prp-dek">Classics ${M.ORIGINAL_TEXTS_PD}, read on screen.`), 'the dek');
+  // the dek's first sentence is Books' line (order step 5: marks.js SHELVES, which the page writes for the open shelf)
+  assert.ok(html.includes(`<p class="prp-dek"><span id="shelf-line">Classics ${M.ORIGINAL_TEXTS_PD}, read on screen.</span>`), 'the dek');
   assert.ok(!/public-domain classics|public-domain books/i.test(html), 'no "public-domain classics"');
   const { llmsTxt } = await import('../integration/scripts/llms.mjs');
   const txt = llmsTxt({ datasets: [] });

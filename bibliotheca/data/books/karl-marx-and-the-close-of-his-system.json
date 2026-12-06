@@ -1,6 +1,7 @@
 {
  "slug": "karl-marx-and-the-close-of-his-system",
  "title": "Karl Marx and the Close of His System",
+ "shelf": "books",
  "author": {"name":"Eugen von Böhm-Bawerk","qid":"Q311535","born":1851,"died":1914},
  "translator": {"name":"Alice M. Macdonald","died":null},
  "editors": [{"name":"James Bonar","died":1941,"role":"preface (13 January 1898)"}],

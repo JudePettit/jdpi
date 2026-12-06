@@ -51,8 +51,9 @@ const scopeOf = x => (x.t.from === 'fixed-stars' ? 'manuscript' : 'plain');
 const starsSource = existsSync(sourceBook(stars.t)) ? read(sourceBook(stars.t)) : null;
 
 // ---- contract (1.2–1.5)
-const HEAD = ['format', 'slug', 'title', 'titleOriginal', 'titleEnglishFull', 'titleTransliteration', 'author', 'attribution', 'translator', 'sourceTranslator', 'editors', 'work', 'era', 'eraSource', 'dateText', 'language', 'original', 'edition', 'apparatus', 'selection', 'marksUsed', 'brackets', 'refScheme', 'rights', 'pictures', 'manuscript', 'speakers', 'intro', 'introSources', 'originalKey', 'labelFacts', 'labelCheck', 'counts', 'parts', 'generated', 'chapters'];
-const HEAD_ONLY = { titleEnglishFull: ['diocletian-edict'], titleTransliteration: ['fixed-stars'], sourceTranslator: ['fixed-stars'], pictures: ['fixed-stars'], manuscript: ['fixed-stars'], speakers: ['salt-and-iron'], originalKey: ['diocletian-edict'] };
+const HEAD = ['format', 'slug', 'title', 'shelf', 'context', 'positions', 'positionNone', 'titleOriginal', 'titleEnglishFull', 'titleTransliteration', 'author', 'attribution', 'translator', 'sourceTranslator', 'editors', 'work', 'era', 'eraSource', 'dateText', 'language', 'original', 'edition', 'apparatus', 'selection', 'marksUsed', 'brackets', 'refScheme', 'rights', 'pictures', 'manuscript', 'speakers', 'intro', 'introSources', 'originalKey', 'labelFacts', 'labelCheck', 'counts', 'parts', 'generated', 'chapters'];
+// context, positions and positionNone (the marks design (c) and (d), order step 5) are on none of the four
+const HEAD_ONLY = { context: [], positions: [], positionNone: [], titleEnglishFull: ['diocletian-edict'], titleTransliteration: ['fixed-stars'], sourceTranslator: ['fixed-stars'], pictures: ['fixed-stars'], manuscript: ['fixed-stars'], speakers: ['salt-and-iron'], originalKey: ['diocletian-edict'] };
 const PARA = ['id', 'kind', 'text', 'terms', 'ref', 'speaker', 'page', 'seg', 'lines', 'pointerFirst', 'cause'];
 const PAGE = ['n', 'seg', 'leafLabel', 'leafMark', 'canvas', 'persian', 'table', 'picture', 'margins', 'catchword', 'notes', 'repeatOf', 'intruded', 'joinsNext', 'joinsPrevious', 'overlapNote', 'overlapTable', 'lines', 'part'];
 const inOrder = (keys, order) => keys.every((k, i) => order.includes(k) && (!i || order.indexOf(keys[i - 1]) < order.indexOf(k)));
@@ -65,6 +66,8 @@ test('contract: every field of the translated-book shape, in its order, and no o
     assert.deepEqual(Object.keys(book), HEAD.filter(k => !HEAD_ONLY[k] || HEAD_ONLY[k].includes(t.from)), `${t.slug}: the head's fields`);
     assert.equal(book.format, FORMAT);
     assert.equal(book.slug, t.slug);
+    // every book stands on a shelf (step 5, BI-32); the ancient translations stay on Books until the Antiquity design
+    assert.equal(book.shelf, 'books', `${t.slug}: shelf`);
     assert.equal(book.attribution, null);
     assert.deepEqual(book.translator, { name: 'Claude', kind: 'ai', model: 'Claude', died: null, made: book.translator.made, reviewedBy: 'ai' });
     assert.match(book.translator.made, /^\d{4}-\d{2}-\d{2}$/);
@@ -136,6 +139,8 @@ test('contract: every field of the translated-book shape, in its order, and no o
     assert.equal(x.book.original.marks, 'none');
     assert.equal(x.book.language.scholarOf, 'Classical Chinese');
     assert.deepEqual(x.book.language.original.map(l => l.code), ['lzh-Hant']);
+    // the short name the rights line uses (step 5, BI-32): the language's name before its first comma
+    assert.deepEqual(x.book.language.original.map(l => l.short), ['Classical Chinese']);
     assert.ok(x.parts.every(p => p.lang === 'lzh-Hant' && p.marks === 'none'));
   }
   const xz = byFrom('xunzi'), salt = byFrom('salt-and-iron');

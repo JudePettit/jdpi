@@ -1,6 +1,7 @@
 {
  "slug": "peloponnesian-war",
  "title": "The History of the Peloponnesian War",
+ "shelf": "books",
  "author": {"name":"Thucydides","qid":"Q41683","born":-460,"died":-395},
  "translator": {"name":"Richard Crawley","died":1893},
  "work": {"qid":"Q639493","written":-431,"published":-400},

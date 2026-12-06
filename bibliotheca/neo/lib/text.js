@@ -7,6 +7,9 @@
    its lines separated by "\n". A term that breaks the offset rule is skipped here rather than corrupting the text,
    since the data test (tests/bibliotheca-data.test.mjs) is where it is reported. */
 
+// The "Written by AI" mark (order step 5, the marks design (a)): its words from the one table.
+import { WRITTEN_BY_AI, writtenBy } from '../../lib/marks.js';
+
 export const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const QID = /^Q[1-9]\d*$/;
 
@@ -38,7 +41,11 @@ export function validTerms(p) {
     signHtml, bound to the book's scope and the passage's notes): the text between terms goes through it instead, so its
     doubt signs and original-script runs are marked (a term never meets a sign or a run: the tagger is given the text
     with them masked). Its kinds row (a table row of the manuscript, as given) and gap (a lost or uncopied stretch, with
-    its cause) keep the class "para" as every other paragraph does. */
+    its cause) keep the class "para" as every other paragraph does.
+    A paragraph an AI model wrote for Vitruvian Manager (by "ai": a note or summary added to a book; the marks design
+    (a)) starts with its "Written by AI" mark: a button whose popover, accessible name and title give the sentence
+    marks.js builds from the record (writtenBy). The book's own text, and anything a script filled in (by "rules"), has
+    none. No paragraph of the shelf carries by "ai" today. */
 const KINDS = new Set(['note', 'verse', 'row', 'gap']);
 export function paragraphHtml(p, { href = q => `#${q}`, signs = null } = {}) {
   const seg = signs || plain;
@@ -49,6 +56,8 @@ export function paragraphHtml(p, { href = q => `#${q}`, signs = null } = {}) {
     at = t.e;
   }
   html += seg(p.text.slice(at));
+  const ai = writtenBy(p);
+  if (ai) html = `<button type="button" class="bk-mark bk-ai" data-authorship="ai" aria-expanded="false" aria-label="${esc(`${WRITTEN_BY_AI}. ${ai}`)}" title="${esc(ai)}" data-pop="${esc(ai)}"><span class="prp-kind">${esc(WRITTEN_BY_AI)}</span></button> ${html}`;
   const kind = KINDS.has(p.kind) ? p.kind : 'para';
   const cause = kind === 'gap' && p.cause ? ` data-cause="${esc(p.cause)}"` : '';
   return `<p class="para${kind === 'para' ? '' : ' ' + kind}${isTable(p) ? ' table' : ''}" id="${esc(p.id)}" data-p="${esc(p.id)}"${cause}>${html}</p>`;

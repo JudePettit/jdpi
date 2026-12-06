@@ -8,7 +8,7 @@
 //            none on an author's: an author is a subject of his book, never its work. Each such tag carries a note
 //            (tn) saying who made the judgement, which the Explorer shows beside it.
 // Only shown links are carried (high or medium confidence, with a tag or a flag); a low one stays in the file. No entry
-// is made: a subject with no entry has its link on the book side only (Neo Book), and gains it here the day the lake
+// is made: a subject with no entry has its link on the book side only (Augmented Books), and gains it here the day the lake
 // holds it, with no change to the file. Every run takes away what the last file gave before giving what this one does,
 // so a full build and an --only build give the same records.
 import { readFileSync, existsSync } from 'node:fs';

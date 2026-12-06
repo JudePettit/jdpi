@@ -5,27 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Vitruvian Manager Realtime Calendar
 X-WR-CALDESC:Political events from six months ago to eighteen months ahead 
- (2026-06-05 to 2028-06-05)\, from Vitruvian Manager's Realtime Calendar.
+ (2026-06-06 to 2028-06-06)\, from Vitruvian Manager's Realtime Calendar.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VEVENT
-UID:f72058177d728fb9@jdpi.pages.dev
-DTSTAMP:20261205T143232Z
-DTSTART;VALUE=DATE:20260605
-DTEND;VALUE=DATE:20260606
-SUMMARY:South Korea's election commission chairperson resigns
-DESCRIPTION:South Korea's election commission chairperson resigns after bal
- lot shortages affect dozens of polling stations during elections\, prompti
- ng protests.\n\nResignation: South Korea\nReported by AFP via UCA News: ht
- tps://www.ucanews.com/amp/south-korea-election-chief-resigns-after-ballot-
- shortage-protests/113643\nSource: https://en.wikipedia.org/wiki/2026_South
- _Korean_local_elections\nText: Wikipedia (CC BY-SA 4.0)\, via Vitruvian Ma
- nager (jdpi.pages.dev).
-CATEGORIES:Resignation
-URL:https://en.wikipedia.org/wiki/2026_South_Korean_local_elections
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 BEGIN:VEVENT
 UID:8e5cefefabc924ad@jdpi.pages.dev
 DTSTAMP:20261205T143232Z

@@ -1,6 +1,7 @@
 {
  "slug": "on-war",
  "title": "On War",
+ "shelf": "books",
  "author": {"name":"Carl von Clausewitz","qid":"Q76430","born":1780,"died":1831},
  "translator": {"name":"J. J. Graham","died":1883},
  "editors": [{"name":"Marie von Clausewitz","died":1836,"role":"preface to the first edition (1832)"},{"name":"F. N. Maude","died":1933,"role":"editor: introduction and notes to the revised edition (1908)"}],

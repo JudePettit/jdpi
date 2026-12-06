@@ -1,6 +1,7 @@
 {
  "slug": "communist-manifesto",
  "title": "Manifesto of the Communist Party",
+ "shelf": "books",
  "author": {"name":"Karl Marx","qid":"Q9061","born":1818,"died":1883},
  "translator": {"name":"Samuel Moore","died":1911},
  "editors": [{"name":"Frederick Engels","died":1895,"role":"co-author; preface to the English edition (1888) and its notes"}],

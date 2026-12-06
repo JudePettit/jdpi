@@ -1,6 +1,7 @@
 {
  "slug": "decline-and-fall-6",
  "title": "The History of the Decline and Fall of the Roman Empire, Volume VI",
+ "shelf": "books",
  "author": {"name":"Edward Gibbon","qid":"Q161841","born":1737,"died":1794},
  "translator": null,
  "editors": [{"name":"H. H. Milman","died":1868,"role":"editor: notes and preface (1838–39, revised 1845), with his translations of Guizot’s and Wenck’s notes"},{"name":"François Guizot","died":1874,"role":"notes to his French edition (1812), translated by Milman"},{"name":"F. A. W. Wenck","died":1810,"role":"notes to the German translation (1779–), translated by Milman"}],

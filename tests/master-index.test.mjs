@@ -61,8 +61,8 @@ const EXEMPT = {
   // 17 November; its mentions reached the lake with the full build of 18 November 2026 (MI-12).
   'iot-connect': 'Controls the user’s own devices through the local bridge; names no people, places or events',
   // The Omni-Map (S1, 17 November 2026): its outlines are Cliopatria's rows, named as the source names them, not Master Index
-  // entities; its battles are the Master Index's own (read from the lake), and its click comes from Neo Book, which reports.
-  'omni-map': 'a map of other sources’ dated borders and of battles the Master Index already holds, opened from Neo Book’s tagged names; names no entities of its own',
+  // entities; its battles are the Master Index's own (read from the lake), and its click comes from Augmented Books, which reports.
+  'omni-map': 'a map of other sources’ dated borders and of battles the Master Index already holds, opened from Augmented Books’ tagged names; names no entities of its own',
   // Tally Stick and Algo Trader were exempt here (private) until 15 November 2026, when they became views of Auto
   // Trader (Omni Trade and Algo Trader); the traders adapter reports Auto Trader's public part, Investor Impersonator.
 };
@@ -324,7 +324,7 @@ test('committed lake: the new submodules’ mentions where their adapters put th
   // Kino names Cesare Borgia (a portrait in Machiavelli's course), whom the Prince names "Duke Valentino": a module
   // that gives no names leaves the record's as they were (build.mjs, onlyMerge), the book's among them.
   const borgia = entity('Q187998');
-  assert.ok(borgia.mentions.some(x => x.m === 'kino-great-thinkers') && borgia.mentions.some(x => x.m === 'neo-classic'), 'Cesare Borgia in Kino and the Bibliotheca (its reader, Neo Book)');
+  assert.ok(borgia.mentions.some(x => x.m === 'kino-great-thinkers') && borgia.mentions.some(x => x.m === 'neo-classic'), 'Cesare Borgia in Kino and the Bibliotheca (its reader, Augmented Books)');
   assert.ok(borgia.aliases.includes('Duke Valentino'), `the Prince's name for him: ${borgia.aliases.join(', ')}`);
 });
 
@@ -1092,9 +1092,9 @@ test('committed lake: every record with an article has its summary, or says why 
   assert.ok(none.filter(r => r.ns === 'unfetched').length <= withArticle.length / 100, 'at most one in a hundred left for the next build to ask again');
 });
 
-// ---- Fix 7. Every Neo Book link opens a paragraph that marks the name (sweep 2a): four cast names the reader did not
+// ---- Fix 7. Every Augmented Books link opens a paragraph that marks the name (sweep 2a): four cast names the reader did not
 // mark (the Prince's Caesar, Scipio, Maximinus, Julian) linked to paragraphs with no tag.
-test('committed lake: every Neo Book link’s term is marked in the paragraph it opens', () => {
+test('committed lake: every Augmented Books link’s term is marked in the paragraph it opens', () => {
   const books = new Map(), bad = [];
   for (const r of lakeRecords().values()) for (const m of r.mentions) {
     if (m.m !== 'neo-classic') continue;
@@ -1354,10 +1354,10 @@ test('page: framed as in the shell, an entry opens its Kino, National Analysis a
     [[route('kino', 'kino-geopolitical-events', 'kino/index.html?cat=geopolitical-events#doc=end-of-empire-in-africa&s=legacy'), 'The End of Empire in Africa, 1951–1980']]);
   const borgia = await entry('Q187998');
   assert.deepEqual(borgia['Great Thinkers']?.map(a => a.href), [route('kino', 'kino-great-thinkers', 'kino/index.html?cat=great-thinkers#doc=niccolo-machiavelli&s=cesare-borgia')], JSON.stringify(borgia));
-  assert.ok(borgia['Neo Book']?.length, 'and his Bibliotheca appearance (its reader, Neo Book) beside it');
-  // Bibliotheca is a module of its own (November 2026): the book opens in its reader, Neo Book, there; so does each of
+  assert.ok(borgia['Augmented Books']?.length, 'and his Bibliotheca appearance (its reader, Augmented Books) beside it');
+  // Bibliotheca is a module of its own (November 2026): the book opens in its reader, Augmented Books, there; so does each of
   // the chapters its line lists.
-  for (const a of borgia['Neo Book']) assert.ok(a.href.startsWith(`${BASE}/#/bibliotheca/neo-classic?at=${encodeURIComponent(`${BASE}/bibliotheca/neo/index.html#book=`)}`), a.href);
+  for (const a of borgia['Augmented Books']) assert.ok(a.href.startsWith(`${BASE}/#/bibliotheca/neo-classic?at=${encodeURIComponent(`${BASE}/bibliotheca/neo/index.html#book=`)}`), a.href);
   // And back: a Volatility country's Master Index button opens its entry (#Q117), not the Explorer.
   await page.goto(`${BASE}/q/volatility.html#country=GHA`, { waitUntil: 'domcontentloaded', timeout: 30000 });
   const button = page.locator('#profile a', { hasText: 'Master Index' });
@@ -1417,14 +1417,14 @@ test('page: Alexander the Great’s facts read 356 BC and 323 BC, and the Duchy 
   await facts('Q153529');
   const card = await page.$eval('#entity .card:has(.group, .note) h3', h => h.closest('.card').innerText);
   assert.doesNotMatch(card, /· 0\b|Not mentioned directly/, card);
-  // Under its module (shown in capitals) and submodule, Neo Book (MI-10).
-  assert.match(card, /BIBLIOTHECA\s+Neo Book[\s\S]*Named in The Prince \(Niccolò Machiavelli, 1532\), \d+ times, as Milan/, card);
+  // Under its module (shown in capitals) and submodule, Augmented Books (MI-10).
+  assert.match(card, /BIBLIOTHECA\s+Augmented Books[\s\S]*Named in The Prince \(Niccolò Machiavelli, 1532\), \d+ times, as Milan/, card);
   assert.deepEqual(errors, []);
 });
 
 // MI-10's fix 10 on the page: the header counts places (a book is one), each line reads module, submodule, then the
 // submodule's place, and a book's line lists the chapters the name occurs in, each opening the book there.
-test('page: the Duchy of Milan appears in one place, Bibliotheca · Neo Book · The Prince, with the chapters it is named in', BASE ? pageTest : { skip: 'set JDPI_URL to test the page' }, async t => {
+test('page: the Duchy of Milan appears in one place, Bibliotheca · Augmented Books · The Prince, with the chapters it is named in', BASE ? pageTest : { skip: 'set JDPI_URL to test the page' }, async t => {
   const browser = await launch();
   t.after(() => browser.close());
   const page = await browser.newPage({ viewport: { width: 1300, height: 900 } });
@@ -1441,7 +1441,7 @@ test('page: the Duchy of Milan appears in one place, Bibliotheca · Neo Book · 
   };
   const milan = await card('Q153529'), lake = read(`lake/data/e/${153529 % 512}.json`).Q153529;
   assert.equal(milan.head, `Appears in Vitruvian Manager · ${lake.mentions.length}`);
-  assert.deepEqual(milan.suites.find(([s]) => s === 'Bibliotheca'), ['Bibliotheca', ['Neo Book']], JSON.stringify(milan.suites));
+  assert.deepEqual(milan.suites.find(([s]) => s === 'Bibliotheca'), ['Bibliotheca', ['Augmented Books']], JSON.stringify(milan.suites));
   const w = lake.mentions.find(m => m.m === 'neo-classic').w;
   assert.equal(milan.chapters.length, w.length, 'a link for each chapter it is named in');
   for (const [[label, hash], [ch, p, n, heading]] of milan.chapters.map((c, i) => [c, w[i]])) {

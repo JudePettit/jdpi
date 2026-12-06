@@ -1,0 +1,404 @@
+// Order step 5 (BI-32): Augmented Books (called Neo Book until December 2026), one reader for four shelves (Books,
+// Articles, Papers, Antiquity), and the marks of the design of 4 December 2026 that step 5 builds: "Written by AI" (a),
+// the context mark "!" (c) and the positions (d). The pure parts in Node: the shelves' one table (marks.js SHELVES) and
+// who reads it; the shelf on every index row and book file, written by the builders; the shelf control offered only
+// for shelves that hold a text (a made-up "articles" row offers the second); the marks' lines from made-up rows, since
+// no text of today's shelf has a context record, a position or a paragraph written by AI; the home line; the
+// public-domain wording; the rights line's short language name; the manuscript key's doubt entry; the chapter landing.
+// The page tests (a browser, with JDPI_URL) open the reader with made-up rows routed in place of the shelf's own.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync, readdirSync } from 'node:fs';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import * as M from '../bibliotheca/lib/marks.js';
+import { WORDING } from '../bibliotheca/lib/sources.js';
+import { POSITION_NOTE } from '../lake/scripts/thinkers.mjs';
+import { indexEntry, shelfFor } from '../bibliotheca/scripts/shelf.mjs';
+import { translatedRecord, marksOf } from '../bibliotheca/scripts/build-book.mjs';
+import { shortName } from '../bibliotheca/scripts/build-translated.mjs';
+import { paragraphHtml } from '../bibliotheca/neo/lib/text.js';
+import { pageTest, launch } from './tools/pages.mjs';
+
+const ROOT = fileURLToPath(new URL('..', import.meta.url));
+const file = p => readFileSync(join(ROOT, p), 'utf8');
+const read = p => JSON.parse(file(p));
+const INDEX = read('bibliotheca/data/index.json');
+const BOOK_FILES = readdirSync(join(ROOT, 'bibliotheca/data/books')).filter(f => f.endsWith('.json')).sort();
+const book = slug => read(`bibliotheca/data/books/${slug}.json`);
+const REGISTRY = read('registry.json');
+const SUITE = REGISTRY.suites.find(s => s.id === 'bibliotheca');
+const READER = SUITE.modules.find(m => m.id === 'neo-classic');
+
+// A made-up row on the Articles shelf: the shelf's own Prince row under another slug, title and shelf. No such text exists.
+const PRINCE_ROW = INDEX.books.find(b => b.slug === 'the-prince');
+const ARTICLE_ROW = { ...PRINCE_ROW, slug: 'a-made-up-article', title: 'A Made-up Article', shelf: 'articles' };
+// A made-up context record and positions (the marks design (c) and (d)): every field the design gives, none of it about
+// a real text's standing. The source is named example.org and was read on no real day.
+const SOURCE = { name: 'An Example Source', url: 'https://example.org/positions', read: '2026-12-05' };
+const CONTEXT = { kind: 'restricted', decided: 'BI-32', describedAs: { text: 'a made-up class', source: { ...SOURCE, locator: 'p. 1' } }, lawChecked: null };
+const POSITIONS = [
+  { value: 'Left', sourceValue: 'centre-left', when: 'writing', year: 1600, by: 'source', source: SOURCE },
+  { value: 'Far right', when: 'later', year: 1900, by: 'source', source: { ...SOURCE, name: 'Another Example Source' } },
+];
+const AUTHOR_POSITION = [{ value: 'Far left', by: 'vm-course', source: null }];
+const MARKED_ROW = { ...PRINCE_ROW, context: CONTEXT, positions: POSITIONS, authorPosition: AUTHOR_POSITION };
+
+/* ---------- the name and the shelves' one table ---------- */
+test('shelves-one-table: four shelves, each with its name and line, in marks.js only; the reader is Augmented Books', () => {
+  assert.deepEqual(M.SHELVES.map(s => s.id), ['books', 'articles', 'papers', 'antiquity']);
+  assert.deepEqual(M.SHELF_IDS, ['books', 'articles', 'papers', 'antiquity']);
+  assert.deepEqual(M.SHELVES.map(s => s.name), ['Augmented Books', 'Augmented Articles', 'Augmented Papers', 'Augmented Antiquity']);
+  for (const s of M.SHELVES) assert.ok(s.line && s.one && s.many, `${s.id}: a line and its counting words`);
+  assert.equal(M.READER_NAME, 'Augmented Books');
+  assert.equal(M.RENAMED, 'Augmented Books was called Neo Book until December 2026.');
+  assert.equal(M.SHELVES[0].line, `Classics ${M.ORIGINAL_TEXTS_PD}, read on screen.`, 'Books says only that the original texts are public domain');
+  // the registry's label is the table's; its id and address stay
+  assert.deepEqual([READER.id, READER.name, READER.url, READER.aliases], ['neo-classic', M.READER_NAME, 'bibliotheca/neo/index.html', ['bibliotheca']]);
+  assert.equal(SUITE.modules.length, 1, 'no submodule for an empty shelf');
+  // the page's own words before its script runs are Books' (a page with one shelf looks as it did, apart from its name)
+  const html = file('bibliotheca/neo/index.html');
+  assert.ok(html.includes(`<title>${M.READER_NAME} · Bibliotheca · VM</title>`));
+  assert.ok(html.includes(`<h1 class="prp-title" id="shelf-name">${M.READER_NAME}</h1>`));
+  assert.ok(html.includes(`<span id="shelf-line">${M.SHELVES[0].line}</span>`));
+  assert.match(html, /<span class="nc-shelf-pick" id="shelf-pick" hidden>/, 'the shelf control starts hidden');
+  // who reads the table: the page, the catalogue script and llms.mjs; none types a shelf's name of its own
+  const app = file('bibliotheca/neo/app.js');
+  assert.match(app, /shelfOf, shelfById, shelvesHeld, SHELF_LABEL, RENAMED/);
+  for (const f of ['bibliotheca/neo/app.js', 'integration/scripts/llms.mjs', 'integration/scripts/build-catalog.mjs', 'omni/app.js']) {
+    const src = file(f);
+    for (const s of M.SHELVES.slice(1)) assert.ok(!src.includes(s.name), `${f} types "${s.name}"`);
+    assert.ok(!src.includes("'Augmented Books'") && !src.includes('"Augmented Books"'), `${f} types the reader's name: take it from marks.js`);
+  }
+  assert.match(file('integration/scripts/build-catalog.mjs'), /import \{ READER_NAME \} from '\.\.\/\.\.\/bibliotheca\/lib\/marks\.js'/);
+  assert.match(file('integration/scripts/llms.mjs'), /\[Bibliotheca · \$\{READER_NAME\}\]/);
+});
+
+test('the name: no page, script or document a reader or a program sees still calls the reader Neo Book, but where it says it was', () => {
+  // the files that say once that the reader was called Neo Book until December 2026; the built files (llms.txt, the
+  // catalogue, the skill's reference) are rebuilt when the change lands
+  const SAYS_ONCE = /called Neo Book until December 2026|Neo Book until December 2026|with Neo Book its one view|was called Neo Book|when it was named Neo Classic/;
+  const files = ['registry.json', 'README.md', 'OPERATIONS.md', 'shell.js', 'design/PRP-STYLE.md', 'design/prp-bar.js', 'design/vm-click.js', 'design/vm-dates.js',
+    'encyclopedia/index.html', 'omni/index.html', 'omni/app.js', 'omni/README.md', 'kino/kino.js', 'kino/lib/related.js', 'lake/README.md', 'lake/scripts/adapters.mjs',
+    'lake/scripts/source-links.mjs', 'lake/scripts/build.mjs', 'integration/scripts/llms.mjs', 'integration/scripts/build-catalog.mjs', 'bibliotheca/neo/index.html',
+    'bibliotheca/neo/app.js', 'bibliotheca/neo/styles.css', 'bibliotheca/neo/lib/hash.js', 'bibliotheca/lib/marks.js', 'bibliotheca/scripts/cast.mjs', 'bibliotheca/data/periods/index.json'];
+  for (const f of files) for (const line of file(f).split('\n')) if (/Neo Book|Neo Classic/.test(line)) assert.match(line, SAYS_ONCE, `${f}: ${line.trim().slice(0, 120)}`);
+  assert.match(file('encyclopedia/index.html'), /'neo-classic': 'Augmented Books'/, "the Master Index's names: registry.json's");
+});
+
+/* ---------- the shelf on every row and book ---------- */
+test('shelf-on-every-row: every index row and book file stands on a shelf of the table, the row\'s the book\'s; all on Books today', () => {
+  assert.equal(INDEX.books.length, 22);
+  assert.equal(BOOK_FILES.length, 22);
+  for (const r of INDEX.books) {
+    assert.ok(M.SHELF_IDS.includes(r.shelf), `${r.slug}: shelf ${r.shelf}`);
+    assert.deepEqual(Object.keys(r).slice(0, 3), ['slug', 'title', 'shelf'], `${r.slug}: the shelf after the title`);
+    // the three ancient translations (the Edict, the Xunzi, the Salt and Iron) stay on Books until the Antiquity design
+    assert.equal(r.shelf, 'books', `${r.slug}: on Books`);
+  }
+  for (const f of BOOK_FILES) {
+    const b = JSON.parse(file(`bibliotheca/data/books/${f}`));
+    assert.equal(b.shelf, 'books', `${f}: on Books`);
+    assert.equal(INDEX.books.find(r => r.slug === b.slug).shelf, b.shelf, `${f}: its row's shelf`);
+  }
+  // the builders' rule: an entry's own shelf, else Books; a shelf the table does not list is refused
+  assert.equal(shelfFor({ slug: 'x' }), 'books');
+  assert.equal(shelfFor({ slug: 'x', shelf: 'papers' }), 'papers');
+  assert.throws(() => shelfFor({ slug: 'x', shelf: 'pamphlets' }), /pamphlets/);
+  // the translated books' contract refuses a book with no shelf, or one the table does not list
+  const edict = book('diocletian-edict');
+  const { chapters, ...head } = edict;
+  const parts = edict.parts.chapters.map(n => read(`bibliotheca/data/parts/diocletian-edict/c${String(n).padStart(2, '0')}.json`));
+  assert.doesNotThrow(() => translatedRecord({ head: structuredClone(head), chapters: structuredClone(chapters), parts: structuredClone(parts) }));
+  assert.throws(() => translatedRecord({ head: { ...structuredClone(head), shelf: 'pamphlets' }, chapters: structuredClone(chapters), parts: structuredClone(parts) }), /shelf/);
+  // the index row carries the book's shelf, and its context and positions when it has them
+  const fixture = { slug: 'a-fixture', title: 'A Fixture', shelf: 'articles', author: { name: 'A. Writer' }, translator: null, work: { published: 1900 }, era: [1900, 1900],
+    generated: '2026-12-05T00:00:00.000Z', context: CONTEXT, positions: POSITIONS, chapters: [{ n: 0, words: 2, paragraphs: [{ id: 'c00-p01', kind: 'para', text: 'Two words.', terms: [] }] }] };
+  const row = indexEntry(fixture);
+  assert.equal(row.shelf, 'articles');
+  assert.deepEqual(row.context, CONTEXT);
+  assert.deepEqual(row.positions, POSITIONS);
+  assert.ok(!('context' in indexEntry({ ...fixture, context: undefined, positions: undefined })), 'none on a row whose book has none');
+});
+
+test('shelf-control: offered only for shelves that hold a text; a made-up "articles" row offers the second', () => {
+  assert.deepEqual(M.shelvesHeld(INDEX.books).map(s => s.id), ['books'], 'one shelf today: no control');
+  assert.deepEqual(M.shelvesHeld([...INDEX.books, ARTICLE_ROW]).map(s => s.name), ['Augmented Books', 'Augmented Articles']);
+  assert.deepEqual(M.shelvesHeld([ARTICLE_ROW, { slug: 'x', shelf: 'antiquity' }]).map(s => s.id), ['articles', 'antiquity'], 'in the table\'s order');
+  assert.equal(M.shelfOf({}), 'books', 'a row with no shelf is on Books');
+  assert.equal(M.shelfOf({ shelf: 'pamphlets' }), 'books', 'and so is one the table does not list');
+  assert.equal(M.shelfById('papers').name, 'Augmented Papers');
+});
+
+/* ---------- (a) "Written by AI" ---------- */
+test('marks-written (a): a paragraph by "ai" starts with the mark and its sentence; the book\'s own text and "rules" have none, and no shelf paragraph is by "ai"', () => {
+  const p = { id: 'c00-p09', kind: 'note', text: 'A made-up note.', terms: [], by: 'ai', model: 'Claude', made: '2026-12-05', from: 'the work\'s Wikidata record', reviewedBy: 'none' };
+  const sentence = 'Written for Vitruvian Manager by an AI model (Claude), from the work\'s Wikidata record; no person checked it.';
+  assert.equal(M.writtenBy(p), sentence);
+  const html = paragraphHtml(p);
+  assert.match(html, /^<p class="para note" id="c00-p09" data-p="c00-p09"><button type="button" class="bk-mark bk-ai" data-authorship="ai" aria-expanded="false"/);
+  assert.ok(html.includes('<span class="prp-kind">Written by AI</span></button> A made-up note.'));
+  assert.ok(html.includes(`data-pop="${sentence.replace(/'/g, '&#39;')}"`));
+  assert.equal(M.writtenBy({ ...p, reviewedBy: 'person', reviewer: { name: 'A. Reader', date: '2026-12-06' } }), 'Written for Vitruvian Manager by an AI model (Claude), from the work\'s Wikidata record; read before publication by A. Reader on 2026-12-06.');
+  assert.equal(M.writtenBy({ ...p, from: undefined }), 'Written for Vitruvian Manager by an AI model (Claude); no person checked it.', 'no "from" where the record has none');
+  for (const by of [undefined, 'rules']) assert.ok(!paragraphHtml({ ...p, by }).includes('bk-ai'), `by ${by}: no mark`);
+  // what the data holds today: no paragraph of any book is by "ai" or "rules"
+  for (const f of BOOK_FILES) {
+    const b = JSON.parse(file(`bibliotheca/data/books/${f}`));
+    for (const c of b.chapters) for (const q of c.paragraphs) assert.ok(!('by' in q), `${q.id} of ${f}`);
+  }
+});
+
+test('marks-home-line (a): the registry\'s Bibliotheca notes are marks.HOME_LINE, and renderSuite prints a suite\'s notes in "About this module"', () => {
+  assert.deepEqual(SUITE.notes, [{ head: M.HOME_LINE_HEAD, text: M.HOME_LINE }]);
+  const shell = file('shell.js');
+  assert.match(shell, /<p><b>Pictures\.<\/b> \$\{creditLine\(\)\}<\/p>\$\{\(suite\.notes \|\| \[\]\)\.map\(n => `\n\s*<p><b>\$\{esc\(n\.head\)\}<\/b> \$\{esc\(n\.text\)\}<\/p>`\)\.join\(''\)\}/);
+  for (const s of REGISTRY.suites.filter(x => x.notes)) assert.ok(s.notes.every(n => typeof n.head === 'string' && typeof n.text === 'string'), `${s.id}: notes`);
+});
+
+/* ---------- (c) the context mark ---------- */
+test('marks-context-same-words (c): the popover\'s lines from a made-up row, the same at either end; its record checked; no row of today carries one', () => {
+  const left = { ...PRINCE_ROW, context: { kind: 'sensitive', decided: 'BI-32', lawChecked: null } };
+  assert.deepEqual(M.contextLines(left), [M.CONTEXT_SENTENCE, 'Niccolò Machiavelli, 1532.']);
+  const lines = M.contextLines(MARKED_ROW, { positionLine: 'Far left · VM’s own placement' });
+  assert.deepEqual(lines, [M.CONTEXT_SENTENCE, 'Niccolò Machiavelli, 1532. Far left · VM’s own placement.', 'Classed as a made-up class by An Example Source.', M.RESTRICTED_LINE]);
+  assert.equal(M.CONTEXT_SENTENCE, 'Bibliotheca carries this text as a source for study and comparison, not as an endorsement of it.');
+  assert.ok(!M.contextLines({ ...MARKED_ROW, context: { ...CONTEXT, lawChecked: '2026-12-05' } }).includes(M.RESTRICTED_LINE), 'no legality line once the law is checked');
+  assert.deepEqual(M.contextLines(PRINCE_ROW), [], 'a row with no context has no mark');
+  assert.deepEqual(M.contextProblems(CONTEXT), []);
+  assert.ok(M.contextProblems({ ...CONTEXT, kind: 'warning' }).length);
+  assert.ok(M.contextProblems({ ...CONTEXT, describedAs: { ...CONTEXT.describedAs, text: '"quoted"' } }).length, 'a class is never in quotation marks');
+  assert.throws(() => marksOf({ slug: 'x', context: { kind: 'sensitive' } }), /decided/, 'the builder refuses a context record without its ledger id');
+  for (const r of INDEX.books) assert.ok(!('context' in r) && !('positions' in r) && !('authorPosition' in r) && !('positionNone' in r), `${r.slug}: no context or position today`);
+});
+
+/* ---------- (d) positions ---------- */
+test('marks-position-sourced (d): each position with its year and source, or VM\'s course note; both when sources differ, disputed past a step', () => {
+  const opts = { courseNote: POSITION_NOTE, disputedWords: WORDING.flag.DISPUTED };
+  const v = M.positionsView(POSITIONS, null, opts);
+  assert.deepEqual(v.chips, ['Left (centre-left) · 1600 · An Example Source', 'Far right · 1900 · Another Example Source']);
+  assert.equal(v.change, 'At the time of writing (1600): Left (An Example Source). Later (1900): Far right (Another Example Source).');
+  assert.equal(v.disputed, 'the sources disagree', 'more than a step apart: sources.js\'s DISPUTED words');
+  assert.equal(M.positionsView([POSITIONS[0], { ...POSITIONS[1], value: 'Centre' }], null, opts).disputed, '', 'a step apart: both shown, not called disputed');
+  assert.deepEqual(M.positionsView(AUTHOR_POSITION, null, opts).chips, [`Far left · ${POSITION_NOTE}`]);
+  assert.equal(M.positionsView([], null, opts).blank, 'Not placed by any source yet');
+  assert.equal(M.positionsView([], 'applies-none', opts).blank, 'No position applies');
+  assert.deepEqual(M.positionProblems(POSITIONS), []);
+  assert.deepEqual(M.positionProblems(AUTHOR_POSITION), []);
+  assert.ok(M.positionProblems([{ value: 'Left', by: 'ai' }]).length, 'no position is made by an AI model');
+  assert.ok(M.positionProblems([{ value: 'Left', by: 'source', when: 'writing', year: 1600, source: { name: 'x' } }]).length, 'a sourced position names its address and the day read');
+  assert.ok(M.positionProblems([{ value: 'Centre-left', by: 'vm-course', source: null }]).length, 'one of the five');
+});
+
+/* ---------- the left-overs and the public-domain wording ---------- */
+test('public-domain wording: the registry and the page call the original texts public domain, never every book', () => {
+  for (const t of [SUITE.summary, SUITE.description, READER.description]) {
+    assert.ok(!/public-domain (books|classics)/i.test(t), t);
+    assert.ok(t.includes(M.ORIGINAL_TEXTS_PD), t);
+  }
+  assert.ok(!/public-domain (books|classics)/i.test(file('bibliotheca/neo/index.html')));
+  assert.ok(!/public-domain (books|classics)/i.test(file('README.md')));
+});
+
+test('rights line: the original named by its short language name, from the book\'s own record', () => {
+  for (const slug of ['xunzi-four-chapters', 'salt-and-iron-1']) {
+    const b = book(slug);
+    assert.deepEqual(b.language.original.map(l => l.short), ['Classical Chinese']);
+    assert.ok(M.rightsOriginal(M.shortNames(b.language.original), b.rights).startsWith('The Classical Chinese text and its edition: '), slug);
+  }
+  assert.ok(M.rightsOriginal(M.shortNames(book('diocletian-edict').language.original), {}).startsWith('The Latin and Greek text and its edition: '), 'a name with nothing to shorten stays');
+  assert.deepEqual(shortName('Classical Chinese, traditional characters, unpunctuated as printed'), { short: 'Classical Chinese' });
+  assert.deepEqual(shortName('Persian'), {}, 'no short name where the name is short');
+  assert.match(file('bibliotheca/neo/app.js'), /const names = shortNames\(b\.language\?\.original\);/);
+});
+
+test('the manuscript key: its doubt entry promises no note it may not have', () => {
+  assert.ok(M.KEY_MANUSCRIPT.text.startsWith('⟨?⟩ marks a doubtful reading, which a note on the page may explain; '));
+  assert.ok(!/as read in the note/.test(M.KEY_MANUSCRIPT.text));
+});
+
+test('the chapter landing: the text starts below the head\'s shadow (styles.css)', () => {
+  const css = file('bibliotheca/neo/styles.css');
+  const pad = /\.nc-text \{ padding-top: (\d+)px; \}/.exec(css), shadow = /\.nc-head::after \{[^}]*height: (\d+)px;[^}]*margin-bottom: -(\d+)px;/.exec(css);
+  assert.ok(pad && shadow, 'both rules found');
+  assert.ok(+pad[1] >= +shadow[2], `the text's top padding (${pad[1]} px) clears the shadow laid over it (${shadow[2]} px)`);
+});
+
+/* ---------- the page (a browser) ---------- */
+const BASE = (process.env.JDPI_URL || '').replace(/\/$/, '');
+const PAGE = BASE ? pageTest : { skip: 'set JDPI_URL to test the page (node tests/tools/run.mjs e2e tests/bibliotheca-shelves.test.mjs)' };
+const DESKTOP = { width: 1280, height: 800 }, PHONE = { width: 390, height: 844 };
+const local = u => /^(127\.0\.0\.1|localhost|\[::1\])$/.test(new URL(u).hostname) || !/^https?:/.test(u);
+/** The reader in a fresh context: requests to other hosts refused (the fonts' stylesheet answered empty), and the
+    shelf (index.json) and any book given in `books` answered with the made-up versions. */
+async function open(browser, hash, { viewport = DESKTOP, rows = null, books = {}, hasTouch = false } = {}) {
+  const ctx = await browser.newContext({ viewport, hasTouch });
+  const elsewhere = [];
+  await ctx.route(r => !local(r.href), route => {
+    const u = new URL(route.request().url());
+    if (u.hostname === 'fonts.googleapis.com') return route.fulfill({ status: 200, contentType: 'text/css', body: '' });
+    elsewhere.push(u.href);
+    return route.abort();
+  });
+  if (rows) await ctx.route('**/bibliotheca/data/index.json', r => r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ generated: INDEX.generated, books: rows }) }));
+  for (const [slug, b] of Object.entries(books)) await ctx.route(`**/bibliotheca/data/books/${slug}.json`, r => r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(b) }));
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', e => errors.push(`pageerror: ${e.message}`));
+  await page.goto(`${BASE}/bibliotheca/neo/${hash}`, { waitUntil: 'domcontentloaded' });
+  await page.waitForSelector('#text p.para', { timeout: 30000 });
+  return { ctx, page, errors, elsewhere };
+}
+async function done(o) {
+  assert.deepEqual(o.elsewhere, [], 'no request left the computer');
+  assert.deepEqual(o.errors, []);
+  await o.ctx.close();
+}
+
+test('page: one shelf today, no shelf control and the page named Augmented Books; a made-up "articles" row offers the second shelf, and choosing it opens its text', PAGE, async () => {
+  const browser = await launch({ args: ['--mute-audio'] });
+  try {
+    let o = await open(browser, '#book=the-prince');
+    const one = await o.page.evaluate(() => ({ pick: document.querySelector('#shelf-pick').hidden, h1: document.querySelector('h1').textContent, label: document.querySelector('#shelf-label').textContent,
+      eyebrow: document.querySelector('.prp-eyebrow').textContent.replace(/\s+/g, ' ').trim(), n: document.querySelectorAll('#shelf option').length, title: document.title, meta: document.querySelector('#meta').textContent }));
+    assert.deepEqual([one.pick, one.h1, one.label, one.eyebrow, one.n], [true, 'Augmented Books', 'Book', 'Bibliotheca · Augmented Books', 22]);
+    assert.match(one.title, /^The Prince\b.* · Augmented Books · Bibliotheca · VM$/); // the page opens past the front matter, at the Dedication
+    assert.match(one.meta, /^22 books on the shelf/);
+    await done(o);
+
+    const article = { ...book('the-prince'), slug: ARTICLE_ROW.slug, title: ARTICLE_ROW.title, shelf: 'articles' };
+    o = await open(browser, '#book=the-prince', { rows: [...INDEX.books, ARTICLE_ROW], books: { [ARTICLE_ROW.slug]: article } });
+    const two = await o.page.evaluate(() => ({ pick: document.querySelector('#shelf-pick').hidden, shelves: [...document.querySelectorAll('#shelf-kind option')].map(x => x.textContent),
+      value: document.querySelector('#shelf-kind').value, n: document.querySelectorAll('#shelf option').length, name: document.querySelector('#shelf-kind').labels[0].textContent }));
+    assert.deepEqual(two, { pick: false, shelves: ['Augmented Books', 'Augmented Articles'], value: 'books', n: 22, name: 'Shelf' });
+    await o.page.selectOption('#shelf-kind', 'articles');
+    await o.page.waitForFunction(() => document.querySelector('#book-title').textContent === 'A Made-up Article');
+    const art = await o.page.evaluate(() => ({ hash: location.hash, h1: document.querySelector('h1').textContent, label: document.querySelector('#shelf-label').textContent,
+      options: [...document.querySelectorAll('#shelf option')].map(x => x.value), title: document.title, meta: document.querySelector('#meta').textContent, line: document.querySelector('#shelf-line').textContent }));
+    assert.match(art.hash, /book=a-made-up-article/);
+    assert.deepEqual([art.h1, art.label, art.options, art.line], ['Augmented Articles', 'Article', ['a-made-up-article'], M.shelfById('articles').line]);
+    assert.match(art.title, /· Augmented Articles · Bibliotheca · VM$/);
+    assert.match(art.meta, /^1 article on the shelf/);
+    assert.ok(!/Rights/.test(art.meta), 'the rights clause is Books\' own finding');
+    // and back by the address: a text on Books gives the page Books' name again
+    await o.page.evaluate(() => { location.hash = '#book=on-war'; });
+    await o.page.waitForFunction(() => document.querySelector('h1').textContent === 'Augmented Books' && document.querySelector('#shelf-kind').value === 'books');
+    await done(o);
+  } finally { await browser.close(); }
+});
+
+test('page: the context mark "!" and the positions of a made-up row; the popover opens on hover, focus, click, Enter and a tap, and closes with Escape (marks-context-accessible)', PAGE, async () => {
+  const browser = await launch({ args: ['--mute-audio'] });
+  try {
+    // today's shelf: no mark and no positions
+    let o = await open(browser, '#book=the-prince');
+    assert.deepEqual(await o.page.evaluate(() => [document.querySelector('#book-context').hidden, document.querySelector('#book-pos').hidden]), [true, true]);
+    await done(o);
+
+    const rows = INDEX.books.map(r => (r.slug === 'the-prince' ? MARKED_ROW : r));
+    o = await open(browser, '#book=the-prince', { rows });
+    const { page } = o;
+    await page.waitForFunction(() => !document.querySelector('#book-context').hidden && !document.querySelector('#book-pos').hidden);
+    const mark = page.locator('#book-context');
+    assert.equal(await mark.getAttribute('aria-label'), 'Context note');
+    assert.equal(await mark.getAttribute('aria-expanded'), 'false');
+    const pos = await page.textContent('#book-pos');
+    assert.ok(pos.includes('Left (centre-left) · 1600 · An Example Source') && pos.includes('Far right · 1900 · Another Example Source'), pos);
+    assert.ok(pos.includes('the sources disagree') && pos.includes('At the time of writing (1600)') && pos.includes(`Far left · ${POSITION_NOTE}`), pos);
+    const popText = () => page.evaluate(() => (document.querySelector('#mark-pop').hidden ? null : [...document.querySelectorAll('#mark-pop p')].map(p => p.textContent)));
+    const shut = async () => { await page.keyboard.press('Escape'); assert.equal(await popText(), null, 'Escape closes it'); assert.equal(await mark.getAttribute('aria-expanded'), 'false'); };
+    // hover, and it stays open while the pointer moves onto the popover
+    await mark.hover();
+    const lines = await popText();
+    assert.equal(lines[0], M.CONTEXT_SENTENCE);
+    assert.ok(lines.includes(M.RESTRICTED_LINE) && lines.includes('Classed as a made-up class by An Example Source.'), JSON.stringify(lines));
+    assert.equal(await mark.getAttribute('aria-expanded'), 'true');
+    await page.locator('#mark-pop').hover();
+    await page.waitForTimeout(500);
+    assert.ok(await popText(), 'the popover stays open under the pointer (WCAG 1.4.13)');
+    await shut();
+    await page.mouse.move(5, 5);
+    // focus (the keyboard), then Enter after Escape
+    await mark.focus();
+    assert.ok(await popText(), 'focus opens it');
+    await shut();
+    await page.keyboard.press('Enter');
+    assert.ok(await popText(), 'Enter opens it');
+    await shut();
+    await page.keyboard.press('Space');
+    assert.ok(await popText(), 'Space opens it');
+    await shut();
+    await page.evaluate(() => document.activeElement?.blur());
+    await mark.click();
+    assert.ok(await popText(), 'a click opens it');
+    await page.mouse.click(5, 400);
+    assert.equal(await popText(), null, 'a click elsewhere closes it');
+    // print writes the lines inline after the title
+    await page.emulateMedia({ media: 'print' });
+    assert.equal(await page.evaluate(() => getComputedStyle(document.querySelector('#book-context-print')).display), 'block');
+    assert.ok((await page.textContent('#book-context-print')).startsWith(M.CONTEXT_SENTENCE));
+    await page.emulateMedia({ media: 'screen' });
+    assert.equal(await page.evaluate(() => getComputedStyle(document.querySelector('#book-context-print')).display), 'none', 'not on screen');
+    await done(o);
+
+    // a tap on a phone
+    o = await open(browser, '#book=the-prince', { rows, viewport: PHONE, hasTouch: true });
+    await o.page.waitForFunction(() => !document.querySelector('#book-context').hidden);
+    await o.page.tap('#book-context');
+    assert.ok(await o.page.evaluate(() => !document.querySelector('#mark-pop').hidden), 'a tap opens it');
+    const box = await o.page.evaluate(() => { const r = document.querySelector('#mark-pop').getBoundingClientRect(); return [r.left, r.right, innerWidth]; });
+    assert.ok(box[0] >= 0 && box[1] <= box[2], `inside the screen: ${box}`);
+    await o.page.tap('#book-context');
+    assert.ok(await o.page.evaluate(() => document.querySelector('#mark-pop').hidden), 'a second tap closes it');
+    await o.page.tap('#book-context');
+    assert.ok(await o.page.evaluate(() => !document.querySelector('#mark-pop').hidden), 'a third tap opens it again');
+    await done(o);
+  } finally { await browser.close(); }
+});
+
+test('page: a made-up paragraph by "ai" starts with "Written by AI", whose popover gives its sentence', PAGE, async () => {
+  const browser = await launch({ args: ['--mute-audio'] });
+  try {
+    const b = book('the-prince');
+    const p = b.chapters[1].paragraphs[0];
+    Object.assign(p, { by: 'ai', model: 'Claude', made: '2026-12-05', reviewedBy: 'none' });
+    const o = await open(browser, '#book=the-prince&ch=1', { books: { 'the-prince': b } });
+    const chip = o.page.locator(`#${p.id} .bk-ai`);
+    assert.equal(await chip.textContent(), 'Written by AI');
+    assert.equal(await chip.getAttribute('aria-label'), 'Written by AI. Written for Vitruvian Manager by an AI model (Claude); no person checked it.');
+    await chip.hover();
+    assert.deepEqual(await o.page.evaluate(() => [...document.querySelectorAll('#mark-pop p')].map(x => x.textContent)), ['Written for Vitruvian Manager by an AI model (Claude); no person checked it.']);
+    assert.equal(await o.page.locator(`#text .bk-ai`).count(), 1, 'only that paragraph');
+    await done(o);
+  } finally { await browser.close(); }
+});
+
+test('page: a chapter opened from its address lands with its first paragraph below the head\'s shadow, on a phone and a desktop', PAGE, async () => {
+  const browser = await launch({ args: ['--mute-audio'] });
+  try {
+    for (const viewport of [PHONE, DESKTOP]) {
+      const o = await open(browser, '#book=the-prince&ch=3', { viewport });
+      await o.page.evaluate(() => document.fonts.ready);
+      await o.page.waitForTimeout(800);
+      const m = await o.page.evaluate(() => ({ head: document.querySelector('#head').getBoundingClientRect().bottom, first: document.querySelector('#text p.para').getBoundingClientRect().top, id: document.querySelector('#text p.para').id }));
+      assert.equal(m.id, 'c03-p01');
+      assert.ok(m.first >= m.head - 0.5, `${viewport.width}px: the first paragraph (${m.first}) starts below the head and its shadow (${m.head})`);
+      assert.ok(m.first - m.head < 24, `${viewport.width}px: and close under it (${m.first - m.head} px)`);
+      await done(o);
+    }
+  } finally { await browser.close(); }
+});
+
+test('page: the Bibliotheca module\'s "About this module" ends with the home line', PAGE, async () => {
+  const browser = await launch({ args: ['--mute-audio'] });
+  const ctx = await browser.newContext({ viewport: DESKTOP });
+  try {
+    await ctx.route(r => !local(r.href), route => route.abort());
+    const page = await ctx.newPage();
+    await page.goto(`${BASE}/#/bibliotheca`, { waitUntil: 'domcontentloaded' });
+    await page.waitForSelector('.about .prp-panel-body p');
+    const paras = await page.$$eval('.about .prp-panel-body p', ps => ps.map(p => p.textContent));
+    assert.equal(paras.at(-1), `${M.HOME_LINE_HEAD} ${M.HOME_LINE}`);
+    assert.ok(paras.at(-2).startsWith('Pictures.'));
+  } finally { await ctx.close(); await browser.close(); }
+});

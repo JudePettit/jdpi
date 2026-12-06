@@ -40,17 +40,20 @@ const SALT_BASIS = {
   rests: [['licence.work', '此作品在全世界都屬於公有領域'], ['licence.work', 'main page licence box'], ['licence.work', 'oldid 1398237'], ['licence.scan', "'a mere mechanical scan or photocopy of a public domain original'"], ['licence.scan', 'revision 834750916'],
     ['author.dates', 'fl. 1st century BC (Wikimedia Commons, file description, read 25 November 2026'], ['licence.sourceText.url', 'https://creativecommons.org/licenses/by-sa/4.0/']],
 };
+// shelf: the reader's shelf the book stands on (order step 5, BI-32; bibliotheca/lib/marks.js SHELVES; shelf.mjs
+// shelfFor). The three ancient texts (the Edict, the Xunzi and the Salt and Iron) stay on Books, with the Fixed Stars,
+// until the Augmented Antiquity design (order step 9) decides where they stand.
 export const TRANSLATED = [
   // "Augustus" in the Edict is the rulers' title (c00-p01: "… Diocletianus, Pious, Fortunate, Unconquered, Augustus"),
   // which the tagger took for the emperor Augustus (Q1405): left untagged (Builder A's decision of 5 December 2026,
   // after reading the tagging report; for the main session's word).
-  { slug: 'diocletian-edict', from: 'diocletian-edict', served: true, tag: true, decisions: { Augustus: null } },
-  { slug: 'suwar-al-kawakib-columbia-ms-or-442', from: 'fixed-stars', served: true, tag: false, why: 'No person has read a tagging report for this book; it is served untagged in step 4.' },
+  { slug: 'diocletian-edict', from: 'diocletian-edict', shelf: 'books', served: true, tag: true, decisions: { Augustus: null } },
+  { slug: 'suwar-al-kawakib-columbia-ms-or-442', from: 'fixed-stars', shelf: 'books', served: true, tag: false, why: 'No person has read a tagging report for this book; it is served untagged in step 4.' },
   // The Xunzi's English writes both 紂, the last Shang king, and 周, the dynasty, as "Zhou": of the nine the tagger sent
   // to the Zhou dynasty (Q35216), six are the king (c15-p17 three times, c15-p31, c15-p34, c15-p37 "Zhou (紂) cut open
   // Bigan") and one is the Duke of Zhou (c09-p54), a person; the tagger cannot tell them apart, so "Zhou" is left
   // untagged (the builder's decision of 5 December 2026, after reading the tagging report; for the main session's word).
-  { slug: 'xunzi-four-chapters', from: 'xunzi', served: true, tag: true, decisions: { Zhou: null }, english: { licence: 'CC BY-SA 4.0', decided: DECIDED_C2 }, notCarried: { 'Zhang Yuanji': { decided: DECIDED_C2 } }, basis: XUNZI_BASIS },
+  { slug: 'xunzi-four-chapters', from: 'xunzi', shelf: 'books', served: true, tag: true, decisions: { Zhou: null }, english: { licence: 'CC BY-SA 4.0', decided: DECIDED_C2 }, notCarried: { 'Zhang Yuanji': { decided: DECIDED_C2 } }, basis: XUNZI_BASIS },
   // The Salt and Iron's wrong terms in its tagging report, each left untagged as the span the text gives (the builder's
   // decisions of 5 December 2026, for the main session's word): "Yi Yin" (c02-p12, c02-p20), a minister of the Shang,
   // is no "Yin" (the Shang dynasty); "Zhou of Shang" (c02-p31) and "captured Zhou (紂)" (c06-p23) are the king, no Zhou
@@ -59,7 +62,7 @@ export const TRANSLATED = [
   // c04-p29; "the Ru and Han rivers", c02-p14) or the Warring States state of Han ("Xingyang in Han", c03-p01; "Song,
   // Wei, Han and Liang", c03-p10; "Zou, Lu, Zhou and Han", c03-p14). "Han" for the dynasty (c02-p22, c04-p14, c04-p25)
   // stays a term.
-  { slug: 'salt-and-iron-1', from: 'salt-and-iron', served: true, tag: true, english: { licence: 'CC BY-SA 4.0', decided: DECIDED_C2 }, basis: SALT_BASIS,
+  { slug: 'salt-and-iron-1', from: 'salt-and-iron', shelf: 'books', served: true, tag: true, english: { licence: 'CC BY-SA 4.0', decided: DECIDED_C2 }, basis: SALT_BASIS,
     decisions: { 'Yi Yin': null, 'Zhou of Shang': null, 'captured Zhou': null, 'balance of power': null, 'Shu and Han': null, 'Han and Shu': null, 'Han rivers': null, 'Xingyang in Han': null, 'Han and Liang': null, 'Zhou and Han': null } },
 ];
 

@@ -1,5 +1,5 @@
-/* Bibliotheca · Neo Book: a reading page for public-domain classics with the Master Index's terms
-   highlighted and a companion pane beside the text (AR Mode), whose first tab lists the terms on screen. Written against the tokens
+/* Bibliotheca · Augmented Books (called Neo Book until December 2026): a reading page for classics whose original texts
+   are public domain, its shelves (order step 5) and its marks, with the Master Index's terms highlighted and a companion pane beside the text (AR Mode), whose first tab lists the terms on screen. Written against the tokens
    in design/prp.css only (no colour is set here that is not a token), so light and dark both follow the system or the
    shell. The accent is Bibliotheca's own (--prp-bb); a copy of prp.css without it falls back to Natural Science's, as
    kino.css does.
@@ -31,6 +31,10 @@ button { cursor: pointer; }
 .nc-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin: 4px 0 16px; }
 .nc-toolbar .prp-label { flex: none; }
 .nc-toolbar .prp-select { min-width: 0; flex: 0 1 380px; }
+/* The shelf control (order step 5): only when two shelves or more hold a text, before the text's own list. */
+.nc-shelf-pick { display: contents; }
+.nc-shelf-pick[hidden] { display: none; }
+.nc-toolbar #shelf-kind { flex: 0 1 200px; }
 .nc-toolbar .spacer { flex: 1 1 auto; }
 .nc-toolbar .keys { color: var(--prp-muted); font: var(--prp-fs-xs) var(--prp-font-mono); }
 .nc-toolbar .keys kbd { font: inherit; padding: 0 4px; border: 1px solid var(--prp-line); border-radius: 3px; background: var(--prp-surface); color: var(--prp-text-2); }
@@ -56,6 +60,8 @@ button { cursor: pointer; }
 
 /* The book's own front matter (scrolls away). */
 .nc-book-front { padding: 2px 0 14px; margin-bottom: 4px; border-bottom: 1px solid var(--prp-line-soft); }
+/* The title and, beside it, the context mark "!" (the marks design (c)) of a text whose row has a context record. */
+.nc-title-row { display: flex; align-items: baseline; gap: 8px; }
 .nc-book-title { margin: 0; font: 600 var(--prp-fs-xl)/1.2 var(--prp-font-serif); letter-spacing: -.01em; color: var(--prp-text); }
 .nc-byline { margin: 6px 0 0; color: var(--prp-text-2); font: italic var(--prp-fs-md)/1.5 var(--prp-font-serif); }
 .nc-byline a.term { font-style: normal; }
@@ -127,7 +133,11 @@ a.nc-src-subj { color: var(--prp-link); }
 .nc-terms .none { margin: 0; color: var(--prp-muted); font: var(--prp-fs-sm)/1.5 var(--prp-font-ui); }
 
 /* --- The text ------------------------------------------------------------------------------------------------------- */
-.nc-text { padding-top: 6px; }
+/* The text starts below the head's shadow (.nc-head::after: the last 12 px of the head, whose negative margin lays
+   them over the text's top), so a chapter opened at the head (app.js, scrollToReader) shows its first line whole and
+   clear of the shadow: with 6 px the first paragraph began 6 px up inside the shadow (order step 5's left-over); with
+   14 px it begins 2 px below it, at 390 px and on a desktop alike. */
+.nc-text { padding-top: 14px; }
 /* A jump lands a paragraph 12px under the head, and under the terms strip when it is open (--nc-bar, its depth below
    the head, set by app.js; 0 since BI-23, when the strip went). */
 .nc-text p.para { position: relative; margin: 0 0 1em; scroll-margin-top: calc(var(--nc-head, 56px) + var(--nc-bar, 0px) + 12px); hyphens: auto; -webkit-hyphens: auto; }
@@ -340,6 +350,22 @@ a.term.lit { background: var(--prp-primary-soft); box-shadow: inset 0 0 0 1.5px 
   font: 500 var(--prp-fs-xs)/1 var(--prp-font-ui); white-space: nowrap; }
 .bk-ai-chip:hover { background: var(--prp-surface-3); }
 .bk-ai-chip:focus-visible { outline: 2px solid var(--prp-focus); outline-offset: 1px; }
+/* The marks of order step 5 (the marks design (a), (c) and (d)): "Written by AI" at the start of a paragraph an AI
+   model wrote, the round "!" by a title, the positions under the byline, and their one popover. */
+.bk-mark { display: inline-flex; align-items: center; justify-content: center; padding: 0; border: 0; background: none; color: inherit; cursor: pointer; vertical-align: baseline; }
+.bk-mark:focus-visible { outline: 2px solid var(--prp-focus); outline-offset: 2px; border-radius: 99px; }
+.bk-ai { margin-right: 6px; font: var(--prp-fs-xs)/1 var(--prp-font-ui); }
+.bk-context { flex: none; width: 20px; height: 20px; border: 1px solid var(--prp-line-strong); border-radius: 50%; background: var(--prp-surface); color: var(--prp-text-2);
+  font: 700 var(--prp-fs-xs)/1 var(--prp-font-ui); align-self: center; }
+.bk-context:hover, .bk-context[aria-expanded="true"] { background: var(--prp-surface-3); color: var(--prp-text); }
+.bk-context-print { display: none; }
+.bk-pos { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.bk-pos-part b { font-weight: 500; color: var(--prp-text-2); margin-right: 4px; }
+.bk-pos .prp-kind + .prp-kind { margin-left: 4px; }
+.bk-pop { position: fixed; z-index: 40; max-width: calc(100vw - 16px); padding: 8px 10px; border: 1px solid var(--prp-line-strong); border-radius: var(--prp-radius-sm);
+  background: var(--prp-surface); color: var(--prp-text); box-shadow: var(--prp-shadow-2); font: var(--prp-fs-sm)/1.5 var(--prp-font-ui); }
+.bk-pop p { margin: 0 0 4px; }
+.bk-pop p:last-child { margin-bottom: 0; }
 /* The doubt signs stay visible as printed, a dotted line under them; an original-script run in the English, and every
    sign, isolated so neither turns the line around it. */
 .bk-doubt { unicode-bidi: isolate; text-decoration: underline dotted 1px var(--prp-muted); text-underline-offset: 3px; }
@@ -428,4 +454,7 @@ a.term.lit { background: var(--prp-primary-soft); box-shadow: inset 0 0 0 1.5px 
   .bk-pair, .bk-page-body { grid-template-columns: minmax(0, 1fr) !important; }
   .bk-pic img, .bk-pic [data-show], #nar, #book-ai-chip { display: none !important; }
   .bk-doubt { text-decoration: none; }
+  /* the context mark's sentences inline after the title, in place of the button and its popover */
+  .bk-context, .bk-pop { display: none !important; }
+  .bk-context-print:not([hidden]) { display: block; margin: 4px 0 0; font: var(--prp-fs-sm)/1.5 var(--prp-font-ui); color: var(--prp-text-2); }
 }

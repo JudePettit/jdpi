@@ -35,10 +35,10 @@ test('review: a part by another hand in one volume of a set is marked on that vo
   assert.deepEqual(x.vols, ['set-2'], 'the encyclopedia marks every appearance whose book is in vols');
 });
 
-// 3. Neo Book inside the VM shell: a plain click on a subject in "Primary and secondary sources" loads the whole shell
-//    inside Neo Book's frame (the link is the shell's route, with no target), instead of moving the shell to the entry.
+// 3. Augmented Books inside the VM shell: a plain click on a subject in "Primary and secondary sources" loads the whole shell
+//    inside Augmented Books' frame (the link is the shell's route, with no target), instead of moving the shell to the entry.
 const BASE = (process.env.JDPI_URL || '').replace(/\/$/, '');
-test('review page: in the shell, a source subject in Neo Book moves the shell to its entry, not a shell into the frame', BASE ? pageTest : { skip: 'set JDPI_URL to test the page' }, async t => {
+test('review page: in the shell, a source subject in Augmented Books moves the shell to its entry, not a shell into the frame', BASE ? pageTest : { skip: 'set JDPI_URL to test the page' }, async t => {
   const browser = await launch({ args: ['--mute-audio'] });
   t.after(() => browser.close());
   const context = await browser.newContext({ viewport: { width: 1440, height: 900 } });
@@ -47,7 +47,7 @@ test('review page: in the shell, a source subject in Neo Book moves the shell to
   await page.goto(`${BASE}/#/bibliotheca/neo-classic?at=${at}`, { waitUntil: 'domcontentloaded' });
   let frame = null;
   for (let i = 0; i < 60 && !frame; i++) { await page.waitForTimeout(500); frame = page.frames().find(f => f.url().startsWith(`${BASE}/bibliotheca/neo`)); }
-  assert.ok(frame, 'Neo Book opens in the shell');
+  assert.ok(frame, 'Augmented Books opens in the shell');
   await frame.waitForSelector('#book-srcs:not([hidden])', { state: 'attached', timeout: 30000 });
   await frame.locator('#book-srcs').scrollIntoViewIfNeeded();
   await frame.locator('#book-srcs > summary').click();

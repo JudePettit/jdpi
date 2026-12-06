@@ -492,12 +492,11 @@ test('built: every book with a cast is tagged with it (re-tagged after the lake 
 // the cast's first step sees in a book with a cast that the reader leaves untagged (against the whole lake and the shelf's
 // decisions, as the book is tagged) is in its cast, as a review record, a book-only name, a skipped name or an unresolved
 // one, each with its reason in the cast file and its report; a name it does not account for is reported here.
-// KNOWN_GAPS holds what the test found when it was written (6 December 2026), so they stay in sight until fixed: the
-// Prince's cast was made on 31 October, before its own entities were in the lake, and now that "Orsini" and "Agathocles"
-// are tagged the first names before them stand alone ("Nicolo" is Nicolo Orsini, Nicolo Vitelli and Machiavelli himself,
-// "the Sicilian" Agathocles); cast.mjs cannot be run again for the Prince until its first-run error is mended (decision
-// "Milan" names Q153529, which lakeWithoutCast takes out of the lake because only the Prince's tags mention it).
-const KNOWN_GAPS = { 'the-prince': ['Nicolo', 'Sicilian'] };
+// KNOWN_GAPS holds a gap found and not yet fixed, by book, so it stays in sight. It is empty: the two the test found when
+// it was written (6 December 2026), the Prince's "Nicolo" (Nicolo Orsini, Nicolo Vitelli and Machiavelli himself) and "the
+// Sicilian" (Agathocles), standing alone once the lake had "Orsini" and "Agathocles", are closed by shelf decisions for
+// the whole names (shelf.mjs, the Prince's entry), without a new run of its cast.
+const KNOWN_GAPS = {};
 test('built: every name the reader leaves untagged in a book with a cast is in its cast, with its reason', () => {
   assert.ok(casts.some(c => c.slug === 'karl-marx-and-the-close-of-his-system'), 'Böhm-Bawerk’s Karl Marx and the Close of His System has a cast (step 7’s first book)');
   const lake = loadLake();

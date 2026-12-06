@@ -1,5 +1,5 @@
 {
   "format": "vm-periods-index/1",
   "about": "The books that have a periods file in this folder (contract item 5), so Augmented Books asks only for those. Whoever adds a periods file adds its book here; tests/omni-data.test.mjs checks the two agree.",
-  "books": ["the-prince", "karl-marx-and-the-close-of-his-system", "origin-of-money", "communist-manifesto", "natural-value"]
+  "books": ["the-prince", "karl-marx-and-the-close-of-his-system", "origin-of-money", "communist-manifesto", "natural-value", "positive-theory-of-capital"]
 }

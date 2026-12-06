@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:51:51.938Z",
+ "generated": "2026-12-06T08:11:58.917Z",
  "books": [
   {
    "slug": "the-prince",
@@ -15,8 +15,8 @@
    "words": 32453,
    "chapters": 27,
    "paragraphs": 254,
-   "terms": 581,
-   "generated": "2026-12-05T01:10:49.714Z"
+   "terms": 583,
+   "generated": "2026-12-06T07:36:31.319Z"
   },
   {
    "slug": "peloponnesian-war",
@@ -301,8 +301,8 @@
    "words": 168361,
    "chapters": 53,
    "paragraphs": 1146,
-   "terms": 112,
-   "generated": "2026-12-05T01:11:23.216Z"
+   "terms": 630,
+   "generated": "2026-12-06T08:11:58.569Z"
   },
   {
    "slug": "origin-of-money",

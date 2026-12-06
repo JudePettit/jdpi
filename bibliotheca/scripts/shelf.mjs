@@ -513,6 +513,20 @@ export const SHELF = [
       Julian: 'Q1440',
       Caesar: 'Q1048',
       'title of Caesar': null,
+      // The whole names before which "Nicolo" stood alone once the lake had "Orsini" and "Machiavelli" (the untagged-
+      // names test, 6 December 2026): the author himself in two quotations of the notes (chapter XVIII's note 10,
+      // "Nicolo Machiavel, laid down this for a master rule", and chapter XX's note 7, Fortunati's "Nicolo Machiavelli, a
+      // learned young Florentine noble"); and two men the lake has no entry for, so their names are left untagged whole:
+      // Nicolo Orsini, Count of Pitigliano (1442–1510, chapter XII's note 13), a man, not the House of Orsini his surname
+      // alone would open, and Niccolò Vitelli (chapter XX, "Messer Nicolo Vitelli in our times has been seen to demolish
+      // two fortresses in Citta di Castello"), father of Paolo and Vitellozzo, the two Vitelli the lake has. "The
+      // Sicilian", both times, is Agathocles (chapter VIII, "Agathocles, the Sicilian, became King of Syracuse", and its
+      // note 1).
+      'Nicolo Machiavel': 'Q1399', 'Nicolo Machiavelli': 'Q1399', Sicilian: 'Q312326',
+      ...untag('Nicolo Orsini', 'Nicolo Vitelli'),
+      // Sir John Hawkwood "was born about 1320 at Sible Hedingham, a village in Essex" (chapter XII's note 11): the
+      // county, not the Anglo-Saxon kingdom (527–825) the lake has under the word.
+      ...untag('Essex'),
     },
   },
   {
@@ -1205,7 +1219,41 @@ export const SHELF = [
     // and II) is a law of nature, not the philosophy of law that is the lake's entry (natural law); a science that
     // allows "its representatives liberty to call" ten things capital gives leave, not liberty.
     decisions: { ...untag('degree of capitalism', 'degrees of capitalism', 'joint capitalism', 'degrees of “Capitalism', 'African'),
-      ...untag('natural law', 'liberty to call') },
+      ...untag('natural law', 'liberty to call'),
+      // The cast of 6 December 2026 (bibliotheca/data/cast/positive-theory-of-capital.json, whose overrides say who each
+      // is). Men and places the lake has from the other casts, by the book's forms: Emil Sax, "E. Sax (Grundlegung der
+      // theoretischen Staatswirthschaft)", sixteen times; Johannes Conrad, every time "Conrad's Jahrbücher"; Nassau Senior
+      // ("Senior calls it Abstinence"); N. G. Pierson's Leerboek (Haarlem, 1884); Charles Gide's Principes d'Économie
+      // Politique (Paris, 1884); the two prefaces' signatures in capitals; Leipzig as Smart spells it ("Leipsic, 1885").
+      Sax: 'Q85337', Conrad: 'Q86753', Senior: 'Q687552', Pierson: 'Q1375247', Gide: 'Q1064547', GLASGOW: 'Q4093', INNSBRUCK: 'Q1735', Leipsic: 'Q2079',
+      // The cast's local names (its overrides' "local"), surnames other books' men share or words: Adolph Wagner, Gustav
+      // Cohn, Camillo Supino, F. B. W. von Hermann, Gustav von Schönberg ("Schönberg's Handbuch"), Robert Meyer, the Earl
+      // of Lauderdale, Luigi Cossa, H. C. Carey, F. J. Neumann, Simon Spitzer ("Spitzer's Tables"), N.-F. Canard, Ernst
+      // Engel, Bruno Hildebrand ("Hildebrand's Jahrbücher"), J. F. E. Lotz, John Rae, K. H. Rau, Johann Schön, Karl Diehl,
+      // Albert Maria Weiss, Heinrich Dietzel ("H. Dietzel"), Wilhelm Lexis (both of whose surnames the cast keeps the book's,
+      // as given names Wikidata does not give them); and "the discovery of America", the Americas.
+      Dietzel: 'Q3741978', Lexis: 'Q64383',
+      Wagner: 'Q58845', Cohn: 'Q71853', Supino: 'Q3651576', Hermann: 'Q91166', Schönberg: 'Q86922', Meyer: 'Q12049516', Lauderdale: 'Q333300',
+      Cossa: 'Q707884', Carey: 'Q957065', Neumann: 'Q104321', Spitzer: 'Q40566172', Canard: 'Q3339958', Engel: 'Q61664', Hildebrand: 'Q77667',
+      Lotz: 'Q55125091', Rae: 'Q1381624', Rau: 'Q216111', Schön: 'Q49464503', Diehl: 'Q109449', Weiss: 'Q23854140', America: 'Q828',
+      // Whole names: "Glossarium of Dufresne du Cange" (the man; his Glossarium, which has no item the book's words
+      // settle, is left untagged, so that the word does not stand alone before his name); "Anton Menger, Das Recht auf
+      // den vollen Arbeitsertrag" (Carl Menger's brother, whom the bare "Menger" would make Carl); "Professor M'Cormick,
+      // of Dundee".
+      'Dufresne du Cange': 'Q442240', 'Anton Menger': 'Q428255', 'M’Cormick': 'Q8019024', ...untag('Glossarium'),
+      // Works by the whole titles the book cites: the author's first volume as Smart's preface gives its German title,
+      // and Menger's Grundsätze as the notes spell it (every time Menger's); the bare words are never tagged.
+      'Geschichte und Kritik der Kapitalzins-Theorieen': 'Q4212911', 'Grundsätze der Volkswirthschaftslehre': 'Q4338113',
+      // The ideas and peoples the Master Index has, by the book's words: Bonar's article "The Austrian economists and their
+      // view of value" (the Austrian school); "the Socialists" who call profit surplus value (socialism, as the
+      // Manifesto's are); "a mine opened by the Romans" (Ancient Rome).
+      'Austrian economists': 'Q203411', Socialists: 'Q7272', Romans: 'Q1747689',
+      // "Das Kapital" here is mostly Rodbertus's (1884: "Rodbertus (Das Kapital, p. 301)", eight more) and Umpfenbach's Das
+      // Kapital in seiner Kulturbedeutung (1879, three times), and Marx's only three times ("Marx (Das Kapital, i. second
+      // edition, p. 619)"); the lake's string is Marx's Capital, so the title is left untagged rather than give the other
+      // two men's books to Marx. "Mit der nackten Faust" (Book I, chapter II) is the German fist, not the Faust of the legend
+      // the lake has from Natural Value.
+      ...untag('Das Kapital', 'Faust') },
   }),
   /* Carl Menger's essay on the origin of money, written for The Economic Journal and published there in Caroline A.
      Foley's translation (vol. 2, no. 6, June 1892, pp. 239–255), signed "Karl Menger". No transcription of it is free to

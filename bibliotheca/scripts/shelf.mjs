@@ -1148,7 +1148,58 @@ export const SHELF = [
     proper: ['Say-Hermann'],
     // "The secession of such prominent men as Pufendorf and Leibnitz to the new doctrine" is no state's secession (the
     // re-tag of 4 December 2026).
-    decisions: { ...untag('secession') },
+    decisions: { ...untag('secession'),
+      // The cast of 6 December 2026 (bibliotheca/data/cast/capital-and-interest.json, whose overrides say who each is,
+      // by the work and date the text or its note cites). The book's local names (its overrides' "local"): surnames other
+      // books' men share, a given name, a word: F. B. W. von Hermann, the Earl of Lauderdale, H. C. Carey, Dumoulin
+      // (Molinaeus), Henry George ("George's interest theory"), Courcelle-Seneuil, Calvin, Lotz, Pellegrino Rossi, Canard,
+      // A. F. Riedel, Sir James Steuart, Storch, the physiocrat Mirabeau (the father, not the orator), Adolph Wagner, Justi,
+      // Étienne Laspeyres, Count Soden, Joseph Droz, Bastiat's Harmonies, Bruno Hildebrand ("Hildebrand's Jahrbücher"),
+      // Molinari, J. H. Böhmer, F. X. Funk, L. J. Gerstner, J. G. Hoffmann, Karl Marlo, Rau, Schönberg ("Schönberg's
+      // Handbuch"), Vasco, Bacon, Bernhardi, Cairnes, Cato the Elder, Cherbuliez, Josiah Child ("Child's Discourses"),
+      // Cossa, Daire, Heinrich Dietzel ("H. Dietzel"; Karl Dietzel is named in full), Gaius the jurist, Germain Garnier
+      // (the bare "Garnier" after "Germain Garnier, Canard, and Droz"), Justinian, Kozak, Platter, Schmalz, Scrope,
+      // Wollemborg as a note spells him, Aveling and Moore (the translators of Das Kapital), Büsch, Chalmers, Chrysostom,
+      // F. K. von Fulda, J. C. Glaser, William Godwin, Levin Goldschmidt, the Index of forbidden books, L. H. von Jakob,
+      // Richard Jones, C. J. Kraus, Lassalle as the translation misspells him, Lueder, Luther, Lyon, Melanchthon, Melon, Erwin Nasse, Dudley North, Daniel Sanders, G. F. Sartorius, Johann
+      // Schön and "the holy Thomas" (Aquinas).
+      Hermann: 'Q91166', Lauderdale: 'Q333300', Carey: 'Q957065', Dumoulin: 'Q2341395', George: 'Q355245', Courcelle: 'Q3166064',
+      Calvin: 'Q37577', Lotz: 'Q55125091', Rossi: 'Q673256', Canard: 'Q3339958', Riedel: 'Q365353', Steuart: 'Q257107', Storch: 'Q108814',
+      Mirabeau: 'Q947485', Wagner: 'Q58845', Justi: 'Q64145', Laspeyres: 'Q64618', Soden: 'Q103911', Droz: 'Q2615445', Harmonies: 'Q14911216',
+      Hildebrand: 'Q77667', Molinari: 'Q468473', Böhmer: 'Q76243', Funk: 'Q91494', Gerstner: 'Q1874618', Hoffmann: 'Q124523', Marlo: 'Q90667',
+      Rau: 'Q216111', Schönberg: 'Q86922', Vasco: 'Q18559953', Bacon: 'Q37388', Bernhardi: 'Q214288', Cairnes: 'Q324037', Cato: 'Q180081',
+      Cherbuliez: 'Q772409', Child: 'Q707695', Cossa: 'Q707884', Daire: 'Q18012159', Dietzel: 'Q3741978', Gaius: 'Q313439', Garnier: 'Q3104116',
+      Justinian: 'Q41866', Kozak: 'Q59533135', Platter: 'Q6051557', Schmalz: 'Q214603', Scrope: 'Q707126', Wollenborg: 'Q3830563',
+      Aveling: 'Q2735441', Büsch: 'Q214583', Chalmers: 'Q563069', Chrysostom: 'Q43706', Fulda: 'Q15906434', Glaser: 'Q94827192',
+      Godwin: 'Q188569', Goldschmidt: 'Q71335', Index: 'Q22765', Jakob: 'Q91535', Jones: 'Q4160426', Kraus: 'Q77881', Lasalle: 'Q75784',
+      Lueder: 'Q101944', Luther: 'Q9554', Lyons: 'Q456', Melanchthon: 'Q76325', Melon: 'Q778125', Moore: 'Q19551496',
+      Nasse: 'Q98448', North: 'Q2493511', Sanders: 'Q65791', Sartorius: 'Q73090', Schön: 'Q49464503', Thomas: 'Q9438',
+      // Men the lake has from the other casts, by this book's forms: Nassau Senior, the first apostle of the Abstinence
+      // theory (Book IV); Robert Torrens, "this diffuse and short-sighted writer" (Book I, chapter V), his Essay on the
+      // Production of Wealth (London, 1821); "the Salmasian doctrine" (Book I, chapter II), Salmasius's; Wilhelm Roscher
+      // and Karl Menger by their given names and surnames; the translator's signature in capitals.
+      Senior: 'Q687552', Torrens: 'Q1346375', Salmasian: 'Q605328', 'Wilhelm Roscher': 'Q62842', 'Karl Menger': 'Q84177', GLASGOW: 'Q4093',
+      // Whole names the cast feeds without their parts: E. Peshine Smith, whose bare "Smith" the lake gives Adam Smith; the
+      // physiocrat Mercier de la Rivière; Proudhon's Système des contradictions économiques, ou Philosophie de la misère, by
+      // the two forms the book cites (its bare words are never tagged).
+      'Peshine Smith': 'Q27999694', 'Mercier de la Rivière': 'Q1926227', 'Philosophie de la Misère': 'Q3962164', 'Contradictions Economiques': 'Q3962164',
+      // "Das Kapital": Marx's in the five notes of Book VI, chapter III ("I quote from Das Kapital as the book in which Marx
+      // stated his views last and most in detail"); Rodbertus's in the one of chapter II ("published under Rodbertus's
+      // bequest by Adolf Wagner and Kozak under the name Das Kapital"), which is left untagged whole, so the lake's string
+      // (Marx's Capital) does not give Rodbertus's book to Marx.
+      ...untag('name Das Kapital'),
+      // The bare "Smith" of Book II, chapter III's pages on Carey's disciple is E. Peshine Smith, not Adam Smith, whom the
+      // lake gives the word: "Smith obviously considers it self-evident", "where Smith speaks for the first time of
+      // profit", "Smith begins to apply his rules", "Smith makes it with all deliberation", "Smith is able, finally, to
+      // proclaim Carey's ..."; the five are left untagged (the decisions tag a whole string, and the word alone is Adam
+      // Smith's everywhere else in the book).
+      ...untag('Smith obviously considers', 'where Smith speaks', 'Smith begins to apply', 'Smith makes it with', 'Smith is able'),
+      // "this liberal decision of Rome, 18th August 1830" (Book I, chapter II, note) is the Holy See's, not ancient Rome's,
+      // which the lake gives the word (rightly, in Book I, chapter I's "In Rome, after the Twelve Tables").
+      ...untag('decision of Rome'),
+      // The one idea of the book the Master Index has an entry for under another form: "the leading representatives of the
+      // historical school in Germany" (Book II, chapter III), the German historical school of economics.
+      'historical school': 'Q1366712' },
   }),
   bohmBawerk({
     slug: 'positive-theory-of-capital',

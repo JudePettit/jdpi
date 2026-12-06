@@ -1,0 +1,1142 @@
+Capital and Interest: the cast — 700 names the lake does not know, seen at least once (Wikidata: 0 requests, 4994 answers from the cache)
+  resolved 192 into 171 records: 168 auto (fed to the lake), 3 review (fed once a human flips them); 365 unresolved; 143 skipped by the overrides
+  threshold 0.75; 344 overrides; era 1776–1884, names bound to 1884 (1884 for a name only a note uses)
+
+Auto: fed to the lake: 168
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.61  Q91166     person       1795–1868   Hermann (87)                                    Friedrich von Hermann — German economist and statistician (1795-1868)
+  0.54  Q333300    person       1759–1839   Lauderdale (41) + Lord Lauderdale               James Maitland, 8th Earl of Lauderdale — British diplomat (1759-1839)
+  0.63  Q957065    person       1793–1879   Carey (39) + Henry Carey                        Henry Charles Carey — American economist and publisher (1793–1879)
+  0.82  Q13515     person       1801–1850   Bastiat (31) + Frédéric Bastiat                 Frédéric Bastiat — French classical liberal theorist, political economist, and member of the Frenc
+  0.68  Q2341395   person       1500–1566   Molinaeus (31) + Carolus Molinaeus, Dumoulin    Charles Dumoulin — French jurist (1500-1566)
+  0.82  Q355245    person       1839–1897   George (21) + Henry George                      Henry George — American political economist and journalist (1839–1897)
+  0.70  Q3166064   person       1813–1892   Courcelle (16) + Courcelle-Seneuil, Courcelle   Jean-Gustave Courcelle-Seneuil — French economist (1813–1892)
+  0.66  Q37577     person       1509–1564   Calvin (15)                                     John Calvin — French Protestant reformer (1509–1564)
+  0.65  Q643683    person       1825–1899   Endemann (15)                                   Wilhelm Endemann — German jurist and politician (NLP), MdR (1825-1899)
+  0.77  Q979496    person       1728–1787   Galiani (11)                                    Ferdinando Galiani — Italian economist
+  0.94  Q271666    person       1773–1836   James Mill (11)                                 James Mill — Scottish historian, economist, political theorist and philosopher (1773-1836)
+  0.55  Q55125091  person       1770–1838   Lotz (11)                                       Johann Friedrich Eusebius Lotz
+  0.61  Q673256    person       1787–1848   Rossi (11)                                      Pellegrino Rossi — Italian economist, politician and jurist naturalized French (1787-1848)
+  0.63  Q99371     person       1577–1638   Besold (10)                                     Christopher Besoldus — German jurist (1577-1638)
+  0.69  Q25932529  person       1851–1926   Pierstorff (9)                                  Julius Pierstorff
+  0.75  Q215122    person       1732–1817   Sonnenfels (9)                                  Joseph von Sonnenfels — Austrian noble (1733-1817)
+  0.60  Q3339958   person       1754–1833   Canard (8)                                      Nicolas-François Canard — French mathematician, philosopher and economist
+  0.55  Q365353    person       1809–1872   Riedel (7)                                      Adolph Friedrich Riedel — German regional historian and archivist (1809-1872)
+  0.80  Q257107    person       1712–1780   Steuart (7) + James Steuart                     James Steuart — Scottish economist
+  0.56  Q108814    person       1766–1835   Storch (7)                                      Heinrich Friedrich von Storch — Baltic German economist (1766-1835)
+  0.68  Q5605111   person       1843–1917   Cauwes (6) + Cauwès                             Paul Cauwès — French economist (1843-1917)
+  0.70  Q2814      place                    Halle (6)                                       Halle (Saale) — city in the German state of Saxony-Anhalt
+  0.50  Q947485    person       1715–1789   Mirabeau (6)                                    Victor de Riqueti, marquis de Mirabeau — French physiocrat economist (1715–1789)
+  0.59  Q58845     person       1835–1917   Wagner (6)                                      Adolph Wagner — German economist (1835-1917)
+  0.89  Q23436     polity       601–        Edinburgh (5)                                   Edinburgh — capital city of Scotland, UK
+  0.69  Q64145     person       1717–1771   Justi (5)                                       Johann Heinrich Gottlob Justi — German economist
+  0.56  Q64618     person       1834–1913   Laspeyres (5)                                   Étienne Laspeyres — German economist and statistician (1834–1913)
+  0.69  Q214591    person       1784–1857   Nebenius (5)                                    Karl Friedrich Nebenius — German politician (1784-1857)
+  0.55  Q666880    person       1699–1772   Pothier (5)                                     Robert Joseph Pothier — French jurist (1699-1772)
+  0.66  Q103911    person       1754–1831   Soden (5) + Count Soden                         Julius von Soden — German writer, playwright and librettist (1754-1831)
+  0.69  Q2615445   person       1773–1850   Droz (4)                                        Joseph Droz — French philosopher, historian, moralist (1773-1850)
+  0.71  Q14911216  work         1850–       Harmonies (4) + Harmonies Economiques           Economic Harmonies — work of Frédéric Bastiat
+  0.55  Q77667     person       1812–1878   Hildebrand (4)                                  Bruno Hildebrand — German economist (1812-1878)
+  0.71  Q1706772   person       1813–1881   Josef Garnier (4) + Joseph Garnier              Joseph Garnier — French economist and politician (1813-1881)
+  0.56  Q3371692   person       1843–1916   Leroy-Beaulieu (4)                              Paul Leroy-Beaulieu — French economist (1843-1916)
+  0.50  Q468473    person       1819–1912   Molinari (4)                                    Gustave de Molinari — Belgian political economist and classical liberal theorist (1819–1912)
+  0.66  Q27999694  person       1814–1882   Peshine (4)                                     Erasmus Peshine Smith — American economist
+  0.65  Q29168315  person       1810–1875   Wiskemann (4)                                   Heinrich Wiskemann — German historian and high school teacher (1810-1875)
+  0.72  Q223723    person       1738–1794   Beccaria (3)                                    Cesare Beccaria — jurist, philosopher and politician from Italy (1738-1794)
+  0.50  Q76243     person       1674–1749   Böhmer (3)                                      Justus Henning Böhmer — German jurist (1674-1749)
+  0.52  Q3962164   work         1846–       Contradictions Economiques (3) + Misère, Philo  The System of Economic Contradictions, or The Philosophy of Poverty — essay by Pierre-Joseph Proud
+  0.66  Q91494     person       1840–1907   Funk (3)                                        Franz Xaver von Funk — German Catholic theologian and historian (1840–1907)
+  0.64  Q1874618   person       1830–1883   Gerstner (3)                                    Ludwig Josef Gerstner — German politician (1830-1883)
+  0.69  Q2594969   person       1787–1869   Hodgskin (3)                                    Thomas Hodgskin — British writer (1787-1869)
+  0.51  Q124523    person       1765–1847   Hoffmann (3)                                    Johann Gottfried Hoffmann — German economist (1765-1847)
+  0.53  Q90667     person       1810–1865   Marlo (3) + Carl Marlo                          Karl Marlo — German economist (1810–1865)
+  0.75  Q96582     person       1822–1900   Max Wirth (3)                                   Max Wirth — German economist and journalist (1822-1900)
+  0.53  Q216111    person       1792–1870   Rau (3)                                         Karl Heinrich Rau — German economist (1792-1870)
+  0.52  Q86922     person       1839–1908   Schönberg (3)                                   Gustav von Schönberg — German economist (1839-1908)
+  0.48  Q15823067  person       1811–1875   Schüz (3)                                       Carl Wolfgang Christoph Schüz — German economist
+  0.81  Q3536742   work         1803–       Traité d’Economie Politique (3)                 Traité d'Économie Politique — Work by Jean-Baptiste Say
+  0.52  Q18559953  person       1733–1796   Vasco (3)                                       Giambattista Vasco — economist from Italy
+  0.80  Q727       place        1300–       Amsterdam (2)                                   Amsterdam — capital and most populous city of the Netherlands
+  0.65  Q37388     person       1561–1626   Bacon (2)                                       Francis Bacon — English philosopher and statesman (1561–1626)
+  0.42  Q214288    person       1803–1887   Bernhardi (2)                                   Q214288 — German diplomat, author, historian and economist (1803-1887)
+  0.62  Q324037    person       1823–1875   Cairnes (2)                                     John Elliott Cairnes — Irish economist
+  0.55  Q180081    person       234 BC–149 BC Cato (2)                                        Cato the Elder — Roman politician, soldier and writer (234–149 BC)
+  0.50  Q772409    person       1797–1869   Cherbuliez (2)                                  Antoine-Elisée Cherbuliez — Swiss economist and professor at ETH Zurich (1797–1869)
+  0.68  Q707695    person       1630–1699   Child (2) + Josiah Child                        Sir Josiah Child, 1st Baronet — English merchant and politician (1630-1699)
+  0.50  Q707884    person       1831–1896   Cossa (2)                                       Luigi Cossa — Italian economist (1831–1896)
+  0.63  Q1220593   person       1512–1577   Covarruvias (2)                                 Diego de Covarubias y Leyva — Spanish bishop (1512-1577)
+  0.61  Q18012159  person       1798–1847   Daire (2)                                       Eugène Daire — French economist (1798-1847)
+  0.53  Q3741978   person       1857–1935   Dietzel (2)                                     Heinrich Dietzel — German economist and jurist (1857–1935)
+  0.62  Q89713     person       1785–1865   Eiselen (2)                                     Johann Friedrich Gottfried Eiselen — German economist and author (1785-1865)
+  0.58  Q3086035   person       1722–1800   Forbonnais (2)                                  François Véron Duverger de Forbonnais — French political economist
+  0.68  Q313439    person       120–180     Gaius (2)                                       Gaius — Roman jurist (2nd century AD)
+  0.76  Q3104116   person       1754–1821   Garnier (2) + Germain Garnier                   Germain Garnier — French writer, politician and economist (1754–1821)
+  0.75  Q707221    person       1647–1725   Gerhard Noodt (2) + Noodt                       Gerhard Noodt — Dutch lawyer (1647-1725)
+  0.63  Q85730631  person       1626–1678   Gonzalez Tellez (2)                             Manuel González Téllez — Spanish jurist
+  0.87  Q3033      place        953–        Göttingen (2)                                   Göttingen — large city in Lower Saxony, Germany
+  0.80  Q2966      place                    Heidelberg (2)                                  Heidelberg — large city in Karlsruhe Government Region, Baden-Württemberg, Germany
+  0.73  Q38370     person       1491–1547   Henry VIII (2)                                  Henry VIII of England — King of England from 1509 to 1547 (1491–1547)
+  0.57  Q41866     person       482–565     Justinian (2)                                   Justinian I — Eastern Roman Emperor who ruled from 527 to 565 (482-565)
+  0.56  Q63695     person       1805–1875   Karl Rodbertus-Jagetzow (2) + Rodbertus-Jagetz  Johann Karl Rodbertus — economist from Germany (1805-1875)
+  0.43  Q59533135  person       1852–1913   Kozak (2)                                       Theophil Kozak — born:1852|died:1913|; Kozak, Theophil, 1852-1913
+  0.70  Q39939     work         85–         Luke (2)                                        Gospel of Luke — book of the New Testament
+  0.58  Q1587432   person       1675–1755   Marchese Maffei (2)                             Francesco Scipione, marchese di Maffei — Italian historian, diplomatics, paleographer, playwriter 
+  0.46  Q1926227   person       1719–1801   Mercier (2) + Rivière                           Pierre-Paul Lemercier de La Rivière de Saint-Médard — French economist
+  0.63  Q6051557   person       1844–1923   Platter (2)                                     Julius Platter — (1844-1923)
+  0.85  Q47160     person       250 BC–184 BC Plautus (2)                                     Plautus — Roman comic playwright (c. 254 – 184 BC)
+  0.48  Q100878    person       1772–1838   Pölitz (2)                                      Karl Heinrich Ludwig Pölitz — German historian of modern age (1772-1838)
+  0.81  Q584       place                    Rhine (2)                                       Rhine — river in Western Europe to the North Sea
+  0.64  Q86187     person       1834–1894   Roesler (2)                                     Hermann Roesler — German economist (1834–1894)
+  0.48  Q214603    person       1760–1831   Schmalz (2)                                     Theodor von Schmalz — German jurist (1760-1831)
+  0.66  Q215961    person       1808–1883   Schulze-Delitzsch (2) + Schülze-Delitzsch       Franz Hermann Schulze-Delitzsch — German economist (1808-1883)
+  0.64  Q2857453   person       1817–1877   Scialoja (2)                                    Antonio Scialoja — Italian economist and politician (1817-1877)
+  0.56  Q707126    person       1797–1876   Scrope (2)                                      George Julius Poulett Scrope — English geologist, political economist and politician (1797-1876)
+  0.72  Q84502     person       1802–1884   Von Kirchmann (2)                               Julius von Kirchmann — German jurist and philosopher (1802-1884)
+  0.59  Q3830563   person       1859–1932   Wollemborg (2) + Wollenborg                     Leone Wollemborg — Italian economist and politician (1859–1932)
+  0.71  Q4678889   person       1571–1635   Adam Contzen (1)                                Adam Contzen — German economist
+  0.68  Q43689     person       339–397     Ambrosius (1)                                   Ambrose — Roman theologian and Bishop of Milan (c. 340–397)
+  0.61  Q122443    place                    Attica (1)                                      Attica — historical region of Greece, including the city of Athens
+  0.79  Q8018      person       354–430     Augustine (1)                                   Augustine of Hippo — Christian theologian, philosopher, and saint (354–430)
+  0.48  Q2735441   person       1849–1898   Aveling (1)                                     Edward Aveling — British biologist (1849-1898)
+  0.59  Q117818    person       1674–1744   Barbeyrac (1)                                   Jean Barbeyrac — French jurist
+  0.72  Q37776     place                    Besançon (1)                                    Besançon — commune in Doubs, France
+  0.55  Q55123438  person       1565–1625   Bornitz (1)                                     Jacob Bornitz — jurist (ca 1560-1625)
+  0.61  Q738477    person       1612–1653   Boxhorn (1)                                     Marcus Zuerius van Boxhorn — Dutch linguist (1612–1653)
+  0.46  Q214583    person       1728–1800   Büsch (1)                                       Johann Georg Büsch — German mathematics teacher and writer (1728-1800)
+  0.67  Q64361     person       1500–1574   Camerarius (1)                                  Joachim Camerarius — German humanist, polymath and poet (1500-1574)
+  0.80  Q191663    work         1387–       Canterbury Tales (1)                            The Canterbury Tales — collection of stories written in Middle English by Geoffrey Chaucer
+  0.48  Q563069    person       1780–1847   Chalmers (1)                                    Thomas Chalmers — Scottish mathematician and leader of the Free Church of Scotlandl (1780-1847)
+  0.79  Q5683      person       1343–1400   Chaucer (1)                                     Geoffrey Chaucer — 14th century English poet and author (1343–1400)
+  0.66  Q43706     person       349–407     Chrysostom (1)                                  John Chrysostom — Church father, Archbishop of Constantinople and Christian saint (c. 347–407)
+  0.55  Q67147     person       1774–1845   Count Cancrin (1)                               Georg von Cancrin — Economist, politician (1774-1845)
+  0.76  Q42614     work                     Deuteronomy (1)                                 Deuteronomy — fifth book of the Torah and Christian Old Testament
+  0.64  Q76583     person       1833–1921   Dühring (1)                                     Eugen Dühring — German antisemitic philosopher and economist (1833-1921)
+  0.62  Q83229     person       1537–1553   Edward VI (1)                                   Edward VI of England — king of England and Ireland from 1547 to 1553
+  0.45  Q2915400   work                     Encyclopaedia Metropolitana (1)                 Encyclopædia Metropolitana — Nineteenth century British encyclopædia
+  0.51  Q3701909   person       1687–1756   Fra Daniello Concina (1)                        Daniele Concina — Italian presbyter, member of the Dominican order
+  0.43  Q15906434  person       1774–1847   Fulda (1)                                       Friedrich Karl von Fulda — German economist
+  0.44  Q94827192  person       1814–1894   Glaser (1)                                      Johann Karl Glaser
+  0.64  Q4093      place                    GLASGOW (1)                                     Glasgow — city in Scotland, United Kingdom
+  0.51  Q188569    person       1756–1836   Godwin (1)                                      William Godwin — English journalist, political philosopher and novelist (1756–1836)
+  0.46  Q71335     person       1829–1897   Goldschmidt (1)                                 Levin Goldschmidt — German jurist and academic (1829-1897)
+  0.58  Q5280819   person       1600–1666   Graswinckel (1)                                 Dirk Graswinckel — Dutch lawyer, writer, poet and translator (1600-1666)
+  0.68  Q13298     place                    Graz (1)                                        Graz — capital of Styria, Austria
+  0.60  Q74420     person       1760–1817   Hufeland (1)                                    Gottlieb Hufeland — German economist (1760-1817)
+  0.31  Q22765     null         1571–1962   Index (1)                                       Index Librorum Prohibitorum — list of publications prohibited by the Catholic Church from 1559 to 
+  0.46  Q91535     person       1759–1827   Jakob (1)                                       Ludwig Heinrich von Jakob — German economist (1759–1827)
+  0.46  Q4160426   person       1790–1855   Jones (1)                                       Richard Jones — economist from England
+  0.64  Q817565    person       1817–1893   Jowett (1)                                      Benjamin Jowett — English writer and classical scholar (1817–1893)
+  0.73  Q106134    person       1829–1884   Karl Dietzel (1)                                Karl Dietzel — German economist (1829-1884)
+  0.78  Q2865      place        1330–       Kassel (1)                                      Kassel — city in Hesse, Germany
+  0.50  Q6215732   person       1592–1652   Kloppenburg (1)                                 Johann Cloppenburg — theologian (1592–1652)
+  0.46  Q77881     person       1753–1807   Kraus (1)                                       Christian Jakob Kraus — German linguist (1753-1807)
+  0.79  Q209102    person       240–317     Lactantius (1)                                  Lactantius — Roman Christian author (c. 250 - c. 325)
+  0.44  Q75784     person       1825–1864   Lasalle (1)                                     Ferdinand Lassalle — German jurist and socialist (1825–1864)
+  0.76  Q41490     work                     Leviticus (1)                                   Leviticus — third book of the Bible
+  0.77  Q286107    person       1801–1881   Littré (1)                                      Émile Littré — French lexicographer and philosopher (1801-1881)
+  0.77  Q7742      person       1638–1715   Louis XIV (1)                                   Louis XIV of France — King of France and Navarre from 1643 to 1715 (1638-1715)
+  0.44  Q101944    person       1760–1819   Lueder (1)                                      August Ferdinand Lueder — German economist
+  0.57  Q9554      person       1483–1546   Luther (1)                                      Martin Luther — German priest and theologian (1483–1546)
+  0.39  Q456       place                    Lyons (1)                                       Lyon — city of France
+  0.58  Q1525677   person       1599–1673   Maresius (1)                                    Samuel Maresius — French theologian (1599-1673)
+  0.58  Q392302    work                     Matthew (1)                                     Gospel of Matthew — book of the New Testament
+  0.62  Q76325     person       1497–1560   Melanchthon (1)                                 Philipp Melanchthon — German theologian and reformer (1497-1560)
+  0.43  Q778125    person       1675–1738   Melon (1)                                       Jean-François Melon — French economist
+  0.44  Q19551496  person       1838–1911   Moore (1)                                       Samuel Moore — translator
+  0.70  Q1235754   work                     Mostellaria (1)                                 Mostellaria — Ancient Roman play by Plautus
+  0.58  Q1462870   person       1779–1853   Murhard (1)                                     Friedrich Wilhelm August Murhard — German opinion journalist (1779-1853)
+  0.66  Q2634      place                    Naples (1)                                      Naples — capital city of Campania, Italy
+  0.45  Q98448     person       1829–1890   Nasse (1)                                       Erwin Nasse — German economist (1829-1890)
+  0.82  Q18813     work         100–        New Testament (1)                               New Testament — second division of the Christian biblical canon
+  0.70  Q474537    work                     Nichomachean Ethics (1)                         Nicomachean Ethics — literary work by Aristotle
+  0.45  Q2493511   person       1641–1691   North (1)                                       Dudley North — English politician and businessman (1641-1692)
+  0.54  Q123450    person       1482–1531   Oekolampadius (1)                               Johannes Oecolampadius — German religious reformer (1482-1531)
+  0.72  Q656       place        1703–       Petersburg (1)                                  Saint Petersburg — federal city and former capital of Russia
+  0.70  Q131463    person       1264–1314   Pope Clement V (1)                              Clement V — pope of the Catholic Church from 1305 to 1314 (1264–1314)
+  0.63  Q57186     person       1632–1694   Pufendorf (1)                                   Samuel von Pufendorf — German philosopher (1632–1694)
+  0.72  Q7207      person       1533–1603   Queen Elizabeth (1)                             Elizabeth I of England — Queen of England and Ireland from 1558 to 1603 (1533–1603)
+  0.83  Q5597      person       1483–1520   Raphael (1)                                     Raphael — Italian painter and architect (1483–1520)
+  0.84  Q2861      place        1201–       Rostock (1)                                     Rostock — city in Mecklenburg-Vorpommern, Germany
+  0.61  Q7372143   person       1744–1833   Rowland Hill (1)                                Rowland Hill — British preacher; (1744-1833)
+  0.52  Q65791     person       1819–1897   Sanders (1)                                     Daniel Sanders — German lexicographer (1819–1897)
+  0.46  Q73090     person       1765–1828   Sartorius (1)                                   Georg Friedrich Sartorius — German historian (1765-1828)
+  0.59  Q91354     person       1853–1931   Schanz (1)                                      Georg von Schanz — German jurist (1853–1931)
+  0.54  Q55900102  person       1821–1901   Schellwien (1)                                  Robert Schellwien
+  0.41  Q49464503  person       1802–1839   Schön (1)                                       Johann Schön — (1802-1839)
+  0.77  Q1747160   work         1759–       Tableau Economique (1)                          Tableau économique — 18th century physiocratic economic model
+  0.60  Q9438      person       1225–1274   Thomas (1)                                      Thomas Aquinas — Italian Dominican friar, philosopher, Catholic priest, and Doctor of the Church (
+  0.34  Q4251069   person       1578–1662   Thomas Culpepper (1)                            Thomas Colepeper — English Royalist politician and writer on usury
+  0.62  Q203686    null         464 BC–     Twelve Tables (1)                               Twelve Tables — Roman statute
+  0.84  Q3012      place        1181–       Ulm (1)                                         Ulm — large city in Baden-Württemberg, Germany
+  0.79  Q310076    person       170–228     Ulpian (1)                                      Ulpian — early 3rd century Roman jurist
+  0.48  Q2997652   person       1787–1863   Whately (1)                                     Richard Whately — British rhetorician, logician, economist, and theologian (1787-1863)
+  0.57  Q1338205   person       1360–1417   Zabarella (1)                                   Francesco Zabarella — Italian cardinal
+  0.65  Q123034    person       1484–1531   Zwingli (1)                                     Huldrych Zwingli — Protestant Reformation leader in Switzerland, Swiss Reformed Church founder (14
+
+Review: not fed until a human flips them (overrides): 3
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.83  Q77186     person       1867–1946   Neumann (5)                                     Oscar Neumann — German ornithologist (1867-1946)
+        override (review): the author of Geschichte des Wuchers in Deutschland (Halle, 1865), cited five times in the notes to Book I: Max Neumann, for whom Wikidata’s search gives no fitting item (painters, victims of the Holocaust); not Oscar Neumann the ornithologist the first run picked, nor F. J. Neumann of the Positive Theory, so not fed; the name is one of its aliases; 1867–1946, in the era 1776–1884; 15 sitelinks; 5 mentions; no other candidate; held: a one-word name for an item known to 15 sites
+  0.70  Q77066     person       1720–1797   Munchausen (2)                                  Baron Munchausen — German nobleman
+        override (review): “the old anecdote of Munchausen, in which Munchausen lets himself down by …” (Book III, chapter VII): the liar of the tales, whom Wikidata’s item of the real nobleman (1720–1797) does not settle; not fed; the name is one word of its name; 1720–1797, in the era 1776–1884; 58 sitelinks; 2 mentions; no other candidate
+  0.64  Q9190      work         1958–       Exodus (1)                                      Exodus — second book of the Bible
+        override: the second book of the Bible, “Exodus xxii. 25”, the Mosaic prohibition (Book I, note); Wikidata’s item carries a date of 1958 (an edition’s), after the bound, so the cast cannot feed it; held (but dated 1958, after 1884); the name is its label; dated 1958, after 1884; 152 sitelinks; 1 mention; no other candidate
+
+Book-only names: 79, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Hermann": 'Q91166', // Friedrich von Hermann (in the shelf)
+  "Lauderdale": 'Q333300', // James Maitland, 8th Earl of Lauderdale (in the shelf)
+  "Carey": 'Q957065', // Henry Charles Carey (in the shelf)
+  "Dumoulin": 'Q2341395', // Charles Dumoulin (in the shelf)
+  "George": 'Q355245', // Henry George (in the shelf)
+  "Courcelle": 'Q3166064', // Jean-Gustave Courcelle-Seneuil (in the shelf)
+  "Calvin": 'Q37577', // John Calvin (in the shelf)
+  "Lotz": 'Q55125091', // Johann Friedrich Eusebius Lotz (in the shelf)
+  "Rossi": 'Q673256', // Pellegrino Rossi (in the shelf)
+  "Canard": 'Q3339958', // Nicolas-François Canard (in the shelf)
+  "Riedel": 'Q365353', // Adolph Friedrich Riedel (in the shelf)
+  "Steuart": 'Q257107', // James Steuart (in the shelf)
+  "Storch": 'Q108814', // Heinrich Friedrich von Storch (in the shelf)
+  "Mirabeau": 'Q947485', // Victor de Riqueti, marquis de Mirabeau (in the shelf)
+  "Wagner": 'Q58845', // Adolph Wagner (in the shelf)
+  "Justi": 'Q64145', // Johann Heinrich Gottlob Justi (in the shelf)
+  "Laspeyres": 'Q64618', // Étienne Laspeyres (in the shelf)
+  "Soden": 'Q103911', // Julius von Soden (in the shelf)
+  "Droz": 'Q2615445', // Joseph Droz (in the shelf)
+  "Harmonies": 'Q14911216', // Economic Harmonies (in the shelf)
+  "Hildebrand": 'Q77667', // Bruno Hildebrand (in the shelf)
+  "Molinari": 'Q468473', // Gustave de Molinari (in the shelf)
+  "Böhmer": 'Q76243', // Justus Henning Böhmer (in the shelf)
+  "Funk": 'Q91494', // Franz Xaver von Funk (in the shelf)
+  "Gerstner": 'Q1874618', // Ludwig Josef Gerstner (in the shelf)
+  "Hoffmann": 'Q124523', // Johann Gottfried Hoffmann (in the shelf)
+  "Marlo": 'Q90667', // Karl Marlo (in the shelf)
+  "Rau": 'Q216111', // Karl Heinrich Rau (in the shelf)
+  "Schönberg": 'Q86922', // Gustav von Schönberg (in the shelf)
+  "Vasco": 'Q18559953', // Giambattista Vasco (in the shelf)
+  "Bacon": 'Q37388', // Francis Bacon (in the shelf)
+  "Bernhardi": 'Q214288', // Q214288 (in the shelf)
+  "Cairnes": 'Q324037', // John Elliott Cairnes (in the shelf)
+  "Cato": 'Q180081', // Cato the Elder (in the shelf)
+  "Cherbuliez": 'Q772409', // Antoine-Elisée Cherbuliez (in the shelf)
+  "Child": 'Q707695', // Sir Josiah Child, 1st Baronet (in the shelf)
+  "Cossa": 'Q707884', // Luigi Cossa (in the shelf)
+  "Daire": 'Q18012159', // Eugène Daire (in the shelf)
+  "Dietzel": 'Q3741978', // Heinrich Dietzel (in the shelf)
+  "Gaius": 'Q313439', // Gaius (in the shelf)
+  "Garnier": 'Q3104116', // Germain Garnier (in the shelf)
+  "Justinian": 'Q41866', // Justinian I (in the shelf)
+  "Kozak": 'Q59533135', // Theophil Kozak (in the shelf)
+  "Platter": 'Q6051557', // Julius Platter (in the shelf)
+  "Schmalz": 'Q214603', // Theodor von Schmalz (in the shelf)
+  "Scrope": 'Q707126', // George Julius Poulett Scrope (in the shelf)
+  "Wollenborg": 'Q3830563', // Leone Wollemborg (in the shelf)
+  "Aveling": 'Q2735441', // Edward Aveling (in the shelf)
+  "Büsch": 'Q214583', // Johann Georg Büsch (in the shelf)
+  "Chalmers": 'Q563069', // Thomas Chalmers (in the shelf)
+  "Chrysostom": 'Q43706', // John Chrysostom (in the shelf)
+  "Fulda": 'Q15906434', // Friedrich Karl von Fulda (in the shelf)
+  "Glaser": 'Q94827192', // Johann Karl Glaser (in the shelf)
+  "Godwin": 'Q188569', // William Godwin (in the shelf)
+  "Goldschmidt": 'Q71335', // Levin Goldschmidt (in the shelf)
+  "Index": 'Q22765', // Index Librorum Prohibitorum (in the shelf)
+  "Jakob": 'Q91535', // Ludwig Heinrich von Jakob (in the shelf)
+  "Jones": 'Q4160426', // Richard Jones (in the shelf)
+  "Kraus": 'Q77881', // Christian Jakob Kraus (in the shelf)
+  "Lasalle": 'Q75784', // Ferdinand Lassalle (in the shelf)
+  "Lueder": 'Q101944', // August Ferdinand Lueder (in the shelf)
+  "Luther": 'Q9554', // Martin Luther (in the shelf)
+  "Lyons": 'Q456', // Lyon (in the shelf)
+  "Melanchthon": 'Q76325', // Philipp Melanchthon (in the shelf)
+  "Melon": 'Q778125', // Jean-François Melon (in the shelf)
+  "Moore": 'Q19551496', // Samuel Moore (in the shelf)
+  "Nasse": 'Q98448', // Erwin Nasse (in the shelf)
+  "North": 'Q2493511', // Dudley North (in the shelf)
+  "Sanders": 'Q65791', // Daniel Sanders (in the shelf)
+  "Sartorius": 'Q73090', // Georg Friedrich Sartorius (in the shelf)
+  "Schön": 'Q49464503', // Johann Schön (in the shelf)
+  "Thomas": 'Q9438', // Thomas Aquinas (in the shelf)
+  None proposed for 7, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "Peshine" (Q27999694 Erasmus Peshine Smith): Erasmus Peshine Smith (1814–1882), the American economist, “Henry Carey and Peshine Smith”, “his disciple E. Peshine Smith, whose Manual of Political Economy (1853)” (Book II, chapter III); a shelf decision tags “Peshine Smith” whole, so that Smith is not Adam Smith; the word stays the book’s (local), since in other books it may mean something else; a shelf decision gives it to the entity here, or (shelf: false) the whole title or name is tagged instead
+    "Contradictions Economiques" (Q3962164 The System of Economic Contradictions, or The Philosophy of Poverty): the same book of Proudhon’s by the first words of its title, “the author of the Contradictions Economiques, P. J. Proudhon” (Book VI, chapter I); a shelf decision gives the book’s form to it; the word stays the book’s (local), since in other books it may mean something else; a shelf decision gives it to the entity here, or (shelf: false) the whole title or name is tagged instead
+    "Misère" (Q3962164 The System of Economic Contradictions, or The Philosophy of Poverty): Proudhon’s Système des contradictions économiques, ou Philosophie de la misère (1846), “Philosophie de la Misère (pp. 62, 287 of the German translation)” (Book VI, note); not Marx’s Poverty of Philosophy, the first run’s pick; a shelf decision tags the whole title; the word stays the book’s (local), since in other books it may mean something else; a shelf decision gives it to the entity here, or (shelf: false) the whole title or name is tagged instead
+    "Philosophie" (Q3962164 The System of Economic Contradictions, or The Philosophy of Poverty): the first word of the same title of Proudhon’s; the bare word is never tagged; the word stays the book’s (local), since in other books it may mean something else; a shelf decision gives it to the entity here, or (shelf: false) the whole title or name is tagged instead
+    "Mercier" (Q1926227 Pierre-Paul Lemercier de La Rivière de Saint-Médard): Pierre-Paul Lemercier de La Rivière (1719–1801), the physiocrat, “Mercier de la Rivière, more correctly, recognises …”, his L’Ordre Naturel (Edition Daire) (Book I, chapter III); the first word of his name, which a shelf decision tags whole; not the town in Quebec; the word stays the book’s (local), since in other books it may mean something else; a shelf decision gives it to the entity here, or (shelf: false) the whole title or name is tagged instead
+    "Rivière" (Q1926227 Pierre-Paul Lemercier de La Rivière de Saint-Médard): the last word of the same physiocrat’s name, “Mercier de la Rivière”, which a shelf decision tags whole; the word stays the book’s (local), since in other books it may mean something else; a shelf decision gives it to the entity here, or (shelf: false) the whole title or name is tagged instead
+    "GLASGOW" (Q4093 Glasgow): Glasgow, in capitals, where the translator signed his preface, “GLASGOW, April 1890”; the lake has the city, and a shelf decision gives the capitals to it here; the word stays the book’s (local), since in other books it may mean something else; a shelf decision gives it to the entity here, or (shelf: false) the whole title or name is tagged instead
+
+Skipped by the overrides: 143
+  "English" (27) → Q34640 English Channel: the language and the nation’s writers, not the English Channel
+  "French" (17) → Q30971 French Polynesia: the adjective (“the French jurist Dumoulin”), not French Polynesia, the first run’s automatic pick
+  "Lehre" (13) → Q644249 Lehre: a German word of titles (“der kanonistischen Lehre”, “Die Lehre vom Unternehmergewinn”), not a municipality
+  "Strasburger" (13) → Q58834 Eduard Strasburger: “two essays of K. Strasburger, published in 1871 in Hildebrand’s Jahrbücher”: an economist the book’s words do not identify further; not Eduard Strasburger the botanist (as in the Positive Theory)
+  "Bau" (12) → Q14835 Bautzen: the first word of Schäffle’s Bau und Leben des sozialen Körpers, which has no item the book’s words settle; not Bautzen
+  "Rechte" (11) → Q508908 Rechtenbach: the first word of the author’s Rechte und Verhältnisse vom Standpunkte der volkswirthschaftlichen Güterlehre (Innsbruck, 1881), which has no Wikidata item
+  "Studien" (11) → Q945133 Studienka: the first word of Endemann’s Studien in der romanisch-kanonistischen Wirthschafts- und Rechtslehre, cited by the bare word
+  "Grundsätze" (10) → Q4338113 Principles of Economics: the first word of several titles (Endemann’s National-ökonomische Grundsätze, Fulda’s, Jakob’s, Roesler’s, Menger’s); a bare word is never tagged
+  "James" (9) → Q43999 Saint James the Elder: James, who lends a plane to William in Bastiat’s illustration (Translator’s preface; Book IV), not Saint James
+  "Kapital" (9) → Q58784 Capital: A Critique of Political Economy: the author’s Kapital und Kapitalzins and German words; in this book Marx’s Das Kapital is tagged whole by the lake’s string where the text means it, never by the bare word
+  "Traité" (9) → Q3536742 Traité d'Économie Politique: Say’s Traité cited by the bare word, “On one occasion in the Traité he says” (as in the Positive Theory, the bare word is never tagged)
+  "William" (9) → Q129987 William III of England: William, who borrows the plane in Bastiat’s illustration, not William III
+  "Geld" (8) → Q775 Gelderland: Knies’s Geld und Kredit cited by its first word (as in the Positive Theory), not Gelderland
+  "Professor" (8) → Q283111 Professor Moriarty: the title before a name (“Professor Böhm-Bawerk”), not Moriarty
+  "Kritik" (7) → Q220002 Critique of Pure Reason: a German word of titles (“Kritik der Gründe”, “Kritik der Lehre vom Arbeitslohn”), not Kant’s Critique of Pure Reason
+  "Roman" (6) → Q202458 Roman: the adjective (“between Roman citizens”), not the city in Romania
+  "American" (5) → Q8676 American Civil War: the adjective (“the great American and German economists”), not the American Civil War
+  "Mémoire" (5) → Q4184 autobiography: the first word of Turgot’s Mémoire sur les Prêts d’Argent and another title, not an autobiography
+  "Persian" (5) → Q9168 Persian: the adjective, “a Persian carpet”, not the language, the first run’s automatic pick
+  "Ansichten" (4) → Q20022422 Views of the Ports of France: a German word of titles (“national-ökonomischen Ansichten”)
+  "God" (4) → Q302 Jesus Christ: the deity to whom “appeal is made” (Book I), not a person of history; not Jesus, the first run’s pick
+  "Principles of Political Economy" (4) → Q5946782 Principles of Political Economy: four different books under the one title in this book’s notes (Steuart’s Inquiry into the Principles of Political Economy, 1767; Malthus’s, London, 1820; M’Culloch’s, Edinburgh, 1825; Scrope’s, London, 1833) and Ricardo’s with “and Taxation”, never Mill’s, the first run’s pick
+  "Catholic" (3) → Q9592 Catholic Church: the adjective (“as a Catholic might be compelled”), not the Church as an organisation
+  "Zeit" (3) → Q16087 Zeitz: a German word of a title (“zur Zeit der Reformation”), not Zeitz
+  "B’s" (2) → Q2876601 B's: a letter of the book’s illustration, “B’s gain”
+  "Belli" (2) → Q64044 Bellinzona: Latin, Grotius’s De Jure Pacis ac Belli
+  "Christian" (2) → Q34651 Christian Church: the adjective (“the Christian Middle Ages”)
+  "Cours" (2) → Q1348248 Cours: Say’s Cours Complet cited by the bare word, not a commune
+  "Darstellung" (2) → Q140414775 Darstellungen aus Italien: the first word of Wiskemann’s title
+  "Essai" (2) → Q35760 essay: the first word of Leroy-Beaulieu’s Essai sur la Répartition des Richesses
+  "Gründe" (2) → Q103998622 Grunde Nilsen Vegard: a German word of Bernhardi’s title
+  "Guth" (2) → Q979456 Guthrie: “Guth, for example, takes this position” (Book VI, chapter I), a socialist writer the book’s words do not identify further; not Guthrie in Texas
+  "Ital" (2) → Q172579 Kingdom of Italy: an abbreviation, “Scritt. Class. Ital.”
+  "Kapitel" (2) → Q5429578 Novo Mesto Cathedral: the first word of Schulze-Delitzsch’s title, not a cathedral
+  "Massalia" (2) → Q23482 Marseille: the pseudonym “Alexius a Massalia” under which Salmasius wrote the Diatriba de Mutuo (Book I, chapter II), not Marseille
+  "Moneta" (2) → Q680381 Monétay-sur-Allier: Galiani’s Della Moneta cited by its last word
+  "Réflexions" (2) → Q3454751 Reflections; or Sentences and Moral Maxims: the first word of Turgot’s Réflexions sur la Formation et la Distribution des Richesses, whose Wikidata item has no label (as in the Positive Theory); not La Rochefoucauld’s
+  "Ricardian" (2) → Q169492 Neukölln: the adjective of “the Ricardian theory of value”; the Master Index has no entry for Ricardian economics
+  "Staatswissenschaft" (2) → Q124476999 Q124476999: the last word of the Zeitschrift für die gesammte Staatswissenschaft
+  "Tractatus" (2) → Q68014208 Tractatus: Molinaeus’s Tractatus cited by the bare word
+  "Abhandlungen" (1) → Q5655070 Abhandlungen der Senckenbergischen Naturforschenden Gesellschaft: a German word of a title
+  "Abnutzung" (1) → Q831550 attrition warfare: German, “using up”, not attrition warfare
+  "Alexis" (1) → Q156426 Alexej von Jawlensky: the same pseudonym, “under the pseudonym of Alexis a Massalia” (Book I, note), not the painter Jawlensky the first run picked
+  "Alexius" (1) → Q41600 Alexios I Komnenos: the first word of Salmasius’s pseudonym “Alexius a Massalia” (Book I, chapter II), not Alexios I Komnenos
+  "Amid" (1) → Q83387 Diyarbakır: a sentence’s first word
+  "Arare" (1) → Q2020998 Ararendá: Latin, in Cicero’s quotation
+  "Assizes" (1) → Q2867198 Assizes of Jerusalem: the court of Proudhon’s defence at Besançon, not the Assizes of Jerusalem
+  "Audent" (1) → Q263896 Audentius: Latin, in Augustine’s words
+  "August" (1) → Q84 London: the month, “18th August 1830”
+  "Banques" (1) → Q319845 investment bank: French, the last word of Law’s Mémoire sur les Banques
+  "Beggar" (1) → Q111646276 Beggar: the game, “a game of Beggar my Neighbour”
+  "Bischof" (1) → Q62778 Gustav Bischof: “H. Bischof, Grundzüge eines Systems der National-Oekonomik, Graz, 1876”: Wikidata has no fitting item; not the geologist Gustav Bischof
+  "Boden" (1) → Q586179 Boden: German, a word of Hoffmann’s title
+  "Causa" (1) → Q2665676 Causantín mac Fergusa: Latin, a reference in the Decretum
+  "Christi" (1) → Q160422 Theo van Doesburg: Latin, “Christi sententia”
+  "Christian Church" (1) → Q34651 Christian Church: “The Christian Church lent its arm” (Book I, chapter I): the Church of the Middle Ages, which Wikidata’s pick, an ecclesiological term, does not fit
+  "Civ" (1) → Q8676 American Civil War: an abbreviation in a canon-law reference, “Jus. Civ.”
+  "Clem" (1) → Q42887 Clement: an abbreviation of the Clementines in a canon-law reference
+  "Co" (1) → Q1261 Colorado: the abbreviation in “Guillaumin and Co.”, not Colorado, the first run’s automatic pick
+  "Council" (1) → Q1515281 Council: “the Council of Vienna in 1311”, cited by the word
+  "Customs" (1) → Q156386 Henri Rousseau: the word in the same quotation, “the King in his Customs”
+  "d’Economie Politique" (1) → Q3536742 Traité d'Économie Politique: the end of Courcelle-Seneuil’s title, “Traité théorique et pratique d’Economie Politique” (Book V, note)
+  "Danista" (1) → Q769657 Conseil d'État: Latin, a moneylender, in Plautus
+  "Das Kapital" (1) → Q58784 Capital: A Critique of Political Economy: Rodbertus’s Das Kapital, “published under Rodbertus’s bequest by Adolf Wagner and Kozak under the name Das Kapital” (Book VI, chapter II, note): not Marx’s book, which the lake’s string means; a shelf decision leaves “name Das Kapital” untagged, and Marx’s five in chapter III stay tagged by the lake
+  "Delitzsch" (1) → Q12052 Delitzsch: the end of the same mocking name, “Herr Bastiat-Schulze von Delitzsch” (Book VI, note), not the town
+  "Deo" (1) → Q40730 Demeter: Latin, “ludere cum Deo” in Calvin’s letter, not Demeter, the first run’s automatic pick
+  "Die Lehre" (1) → Q19177491 Die Lehre der Bescheidenheit: the first words of Pierstorff’s title
+  "Discourses" (1) → Q5687101 Kephalaia: Child’s Discourses cited by the bare word, not a Manichaean work
+  "Divin" (1) → Q906587 Divín: an abbreviation, “Divin. Inst.”
+  "Divines" (1) → Q1793145 Divinésia: the word in a quotation, “all the Divines that ever were”
+  "Elemente" (1) → Q172891 Elements: a German word of Sartorius’s title, not Euclid’s Elements
+  "Esprit" (1) → Q663914 Esprit Requien: the first word of Montesquieu’s Esprit des Lois, cited by abbreviation
+  "Geschichte Englands" (1) → Q11755949 history of England: the end of Held’s title, Zur sozialen Geschichte Englands
+  "Gesell" (1) → Q530819 Berlin Geographical Society: an abbreviation of Schäffle’s Gesellschaftliche System
+  "Graeci" (1) → Q41 Greece: Latin, “Graeci τόκον nomine appellarunt” (Book I, note), not Greece
+  "Grat" (1) → Q13298 Graz: the abbreviation of the Decretum Gratiani, “Decret. Grat.” (Book I, note), not Graz
+  "Greek" (1) → Q9129 Greek: the language, “the Greek expression τόκος”
+  "Grundlegung" (1) → Q42190617 Grundlegung einer deutschen Sprachkunst: a word of Wagner’s title (“part i. Grundlegung”), not Gottsched’s work
+  "Guillaumin" (1) → Q436844 Armand Guillaumin: the Paris publisher, “Guillaumin and Co.”, not the painter Armand Guillaumin
+  "Gut" (1) → Q3771 Gütersloh: German, “good”
+  "Handels" (1) → Q1421630 Handelsbanken: a German word of Murhard’s title
+  "Hanover" (1) → Q1715 Hanover: the lake already tags it (Ep. 383, “Hanover, 1597”); the cast does not feed the city item in its place, which would retag every other book
+  "Historically" (1) → Q1620945 historically black college or university: a sentence’s first word
+  "Homily" (1) → Q27982568 Homily of St. Dominic in Recanati: the word of a reference, “Homily 56”
+  "Il" (1) → Q1204 Illinois: French, “Il ajourne la possibilité”, not Illinois, the first run’s automatic pick
+  "Ils" (1) → Q529928 Ilsenburg: French, the first word of a quotation
+  "Indian" (1) → Q1415 Indiana: the adjective, “Indian penitents”
+  "Inst" (1) → Q859363 Paris Institute of Political Studies: an abbreviation, “Divin. Inst.”
+  "Jo" (1) → Q193727 Johns Hopkins University: an abbreviation of a Latin given name, “Jo. Jacobo Vissembachio”
+  "Julian" (1) → Q156386 Henri Rousseau: “der ökonomische Julian”, Lassalle’s figure in the same title (Book VI, note), not a person the book names
+  "Kapitale" (1) → Q58784 Capital: A Critique of Political Economy: a German word of a title, “Zur Kritik der Lehre Marx’ vom Kapitale”
+  "Kapitals" (1) → Q58784 Capital: A Critique of Political Economy: the end of the author’s title Die Positive Theorie des Kapitals
+  "Kegan Paul" (1) → Q5079707 Charles Kegan Paul: the London publishing house of Progress and Poverty, “Kegan Paul, 1885”, not Charles Kegan Paul the man
+  "King" (1) → Q302 Jesus Christ: the word in a quotation, “doth bite the King in his Customs”
+  "Kursus" (1) → Q1999150 Bestuzhev Courses: the first word of Dühring’s title
+  "Lichte" (1) → Q637559 Lichte: a German word of Pölitz’s title
+  "Lois" (1) → Q462440 Lois Weber: the last word of Montesquieu’s Esprit des Lois
+  "Majores" (1) → Q668818 Maiorești: Latin, in Cato’s words
+  "Manchester" (1) → Q18125 Manchester: the adjective of “the so-called Manchester school” (Book VII, chapter I), not the city; the Master Index has no entry for the Manchester school
+  "Mosis" (1) → Q9077 Moses: Latin, “Lex vero Mosis politica” in Calvin’s letter (Book I, note), the Law of Moses as a word of the quotation
+  "N’a" (1) → Q49 North America: French, in Leroy-Beaulieu’s words
+  "Niederländer" (1) → Q46937666 Dutchmen Embarking onto a Yacht: a German word of Laspeyres’s title
+  "Noli" (1) → Q270968 Noli: Latin, in Chrysostom’s words
+  "Nov" (1) → Q1952 Nova Scotia: an abbreviation in a canon-law reference
+  "Nutzen" (1) → Q551412 Nützen: German, utility
+  "October" (1) → Q116476883 October: the month
+  "Oh" (1) → Q1397 Ohio: the interjection, “Oh no!”, not Ohio, the first run’s automatic pick
+  "Pausing" (1) → Q1449698 Franz Xaver von Pausinger: a sentence’s first word
+  "Pickering" (1) → Q386626 Pickering: the London publisher of Malthus’s second edition, “Pickering, 1836”, not the city in Ontario
+  "Piety" (1) → Q17323740 Piety: the word in a quotation, “all works of Piety”
+  "Platonic" (1) → Q193093 Platonic Academy: the adjective, “a Platonic utterance”
+  "Principes d’Economie Politique" (1) → Q4338113 Principles of Economics: Canard’s Principes d’Economie Politique (Paris, 1801), not Menger’s book, which Wikidata gives the French title as an alias
+  "Principes de l’Economie Politique" (1) → Q5946782 Principles of Political Economy: the end of the title “Abrégé Elémentaire des Principes de l’Economie Politique” (Paris, 1796), not Mill’s book
+  "Prot" (1) → Q473972 protected area: an abbreviation, “Jus Eccles. Prot.”
+  "Recht" (1) → Q178373 Rasht: German, a word of Schellwien’s title
+  "Rechten" (1) → Q508908 Rechtenbach: a German word in Sanders’s definition, “Grundstücken, Kapitalien, and Rechten”
+  "Renten" (1) → Q565978 Renthendorf: German, a word of Hoffmann’s title
+  "Republica" (1) → Q414 Argentina: Bodin’s De Republica cited by its Latin title word, not Argentina
+  "Rhodus" (1) → Q43048 Rhodes: the proverb “Hic Rhodus, hic salta!” quoted by Marx
+  "Romance" (1) → Q19814 Romance: the adjective, “the Romance tongues”
+  "Ruskin" (1) → Q179126 John Ruskin: the lake already tags him, John Ruskin (“Mr. Ruskin’s sarcasm”); nothing for the cast to feed
+  "Schriften" (1) → Q140982700 Schriften: a German word of Hoffmann’s title, “Sammlung der kleiner Schriften”, not Novalis’s collection
+  "Secundo" (1) → Q890523 Secondo Pia: Latin, “secondly”
+  "Seminar" (1) → Q14911880 Catholic seminary: the word, “his economical Seminar”
+  "Senate" (1) → Q66096 United States Senate: the Roman senate of a decree, cited by the word, not the United States Senate
+  "Sivers" (1) → Q191238 Donets: “Sivers, Turgots Stellung, etc., Hildebrand’s Jahrbücher, vol. xxii.”: a writer the book’s words do not identify further
+  "Socii" (1) → Q12085822 Bursuci: Latin, the Roman allies
+  "St" (1) → Q656 Saint Petersburg: the abbreviation in “St. Petersburg”
+  "Staat" (1) → Q170109 Berlin State Library: the last word of Thünen’s Der isolirte Staat
+  "Talis" (1) → Q316500 Talisay: Latin, in Ambrose’s words
+  "Theologiae" (1) → Q109593228 Greek Theology: Latin, a word of the Summa’s title
+  "Ueber" (1) → Q635405 Ueberstrass: the German preposition opening titles
+  "University" (1) → Q3918 university: the word in “Glasgow University”
+  "Unternehmung" (1) → Q4830453 business: German, an undertaking, the translator’s note
+  "Versuch" (1) → Q140619798 Versuch einer deutschen Prosodie: the first word of Bernhardi’s title
+  "Vertue" (1) → Q930477 George Vertue: the word in a quotation, “of Vertue, and Glory”
+  "Vis" (1) → Q203767 Vis: Latin, “Vis scire”
+  "Vitae" (1) → Q842337 Parallel Lives: the first word of Besold’s Vitae et Mortis Consideratio Politica
+  "Volkswirtschaftslehre" (1) → Q4338113 Principles of Economics: a German title by its last word, “Volkswirtschaftslehre, Stuttgart, 1868”, not Menger’s book
+  "Vorlesungen" (1) → Q2490966 Vorlesungen über Zahlentheorie: the first word of Roesler’s Vorlesungen über Volkswirthschaft
+  "Wirken" (1) → Q137902910 Q137902910: German, “working”
+  "Yes" (1) → Q302 Jesus Christ: a sentence’s first word
+  "Zinsen" (1) → Q340674 Česká: German, interest
+
+Unresolved: 365
+  "Nutzung" (116): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-n02: …ders defines Rente as “Einkünfte die man als [Nutzung] von Grundstücken, Kapitalien, and Rechten be…
+  "Gebrauch" (44): no candidate fits: Q135110094 Common Quarter of the city of Bern (undated and little known (0 sitelinks): a namesake); Q115451796 Gebrauchsanweisung fürs Zugreisen (dated 2021, after 1884); Q124005192 Gebrauchsanweisung für Pferde (dated 2019, after 1884)
+        c301-p06: …. Besides the substance of capital, the use ([Gebrauch] or Nutzung) of capital is an object of indep…
+  "German" (34): no candidate fits: Q16957 East Germany (first dated 1949, after 1884); Q183 Germany (first dated 1949, after 1884); Q189266 Eastern Front (first dated 1941, after 1884)
+        c00-p32: …of Wealth of Nations, the great American and [German] economists should be devoting so much of the…
+  "Naïve Productivity" (25): Wikidata has no item of that name
+        c201-p39: …l group these together under the name of the [Naïve Productivity] theories. The paucity of argument, which is …
+  "Ibid" (20): no candidate fits: Q5984045 Ibid (first dated 1928, after 1884)
+        c102-n43: [15] Roscher, [Ibid]. p. 188.
+  "Soziale Frage" (14): no candidate is a person, place, polity, battle, war, organisation or work
+        c602-n08: [3] [Soziale Frage], p. 71.
+  "Kredit" (13): no candidate fits: Q64152745 Kredit (first dated 2019, after 1884); Q3439639 Kreditbanken (first dated 1923, after 1884)
+        c102-n152: …les Prêts d’Argent, § 26; and also by Knies, [Kredit], part i. p. 347. It runs thus: “It is a fair…
+  "National-Oekonomie" (13): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-n08: [5] Die [National-Oekonomie], Ulm, 1823, p. 145. See also p. 164, where t…
+  "Leben" (12): no candidate fits: Q11931287 Leben (undated and little known (6 sitelinks): a namesake); Q1005287 Food Federation Germany (first dated 1955, after 1884)
+        c302-p96: …en in his later systematic work, the Bau und [Leben] des sozialen Körpers,[36] Schäffle’s views h…
+  "Erklärung" (11): no candidate is a person, place, polity, battle, war, organisation or work
+        c501-n44: [10] Zur [Erklärung] und Abhülfe der heutigen Kreditnoth des Grun…
+  "Verbrauch" (11): no candidate fits: Q2514275 Public German Consumer Protection Organisation (undated and little known (3 sitelinks): a namesake); Q115120900 Verbraucherschutzverein Berlin/Brandenburg (undated and little known (1 sitelinks): a namesake); Q117843329 Baden-Württemberg consumer advice center (undated and little known (0 sitelinks): a namesake)
+        c307-p28: …shable good, unless through the consumption ([Verbrauch]) of the corn itself, say as seed; but that h…
+  "Verhältnisse" (11): no candidate is a person, place, polity, battle, war, organisation or work
+        c201-n29: …the putting of the problem see my Rechte und [Verhaltnisse], Innsbruck, 1881, p. 107, etc.
+  "Material Services" (10): no candidate is a person, place, polity, battle, war, organisation or work
+        c302-p07: …n what, in another place, I have called the “[Material Services]” (Nutzleistungen) of goods.[2] It is what ou…
+  "Geschichte" (9): no candidate fits: Q89782055 Geschichte der Anarchie (dated 1925, after 1884)
+        c101-n06: …llschaft, vol. x. Leipzig, 1861). Laspeyres, [Geschichte] der volkwirthschaftlichen Ansichten der Nied…
+  "Katheder Socialists" (9): Wikidata has no item of that name
+        c501-p40: …a prominent school of German economists, the [Katheder Socialists], to use a term which has been acclimatised.[…
+  "Say-Hermann" (9): Wikidata has no item of that name
+        c303-p11: …h has to do with the conception given by the [Say-Hermann] school, while the second will deal with Meng…
+  "Der Kredit" (7): no candidate is a person, place, polity, battle, war, organisation or work
+        c101-n06: …unk, Zins und Wucher, Tübingen, 1868. Knies, [Der Kredit], part i., Berlin, 1876, p. 328, etc. Above a…
+  "Handbuch" (7): no candidate fits: Q14823899 Handbuch der Systematischen Botanik (dated 1935, after 1884); Q74631752 Handbuch Quantitative Methoden (dated 1996, after 1884)
+        c105-n04: [1] [Handbuch] der Staatswirthschaft, Berlin, 1796, particu…
+  "Unternehmergewinn" (7): Wikidata has no item of that name
+        c01-n35: …whole question see Pierstorff, Die Lehre vom [Unternehmergewinn] Berlin, 1875.
+  "Δt" (7): no candidate is a person, place, polity, battle, war, organisation or work
+        c701-p26: …e by an additional investment of capital t + [Δt], and further, the product obtainable by a de…
+  "Deutschland" (6): no candidate fits: Q183 Germany (first dated 1949, after 1884)
+        c101-n06: … Vienna, 1859. Wiskemann, Darstellung der in [Deutschland] zur Zeit der Reformation herrschenden nation…
+  "Italian" (6): no candidate fits: Q38 Italy (first dated 1946, after 1884)
+        c102-p127: On the other hand, no [Italian] writer appears to have made any open theoret…
+  "Nutzungen" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c304-p09: … unfitly, be designated by the name of Uses ([Nutzungen]). I have already, in another place, treated …
+  "Staatswirthschaft" (6): Wikidata has no item of that name
+        c102-p81: …of our period, Justi and Sonnenfels. Justi’s [Staatswirthschaft][36] does not contain a single line relating …
+  "Cours d’Economie Politique" (5): no candidate fits: Q42188288 Cours d'Economie Politique (undated and little known (0 sitelinks): a namesake); Q141808265 Q141808265 (undated and little known (0 sitelinks): a namesake)
+        c102-n173: … portion of the French clergy, see Molinari, [Cours d’Economie Politique], second edition, vol. i. p. 333.
+  "Gesellschaftliche System" (5): Wikidata has no item of that name
+        c302-p93: In his first great work, the [Gesellschaftliche System] der menschlichen Wirtschaft,[34] Schäffle st…
+  "Indirect Productivity" (5): Wikidata has no item of that name
+        c201-p40: …n into the sphere of value, I shall call the [Indirect Productivity] theories. They are distinguished by the fact…
+  "Jahrbücher" (5): no candidate fits: Q13554324 Jahrbücher der Gewächskunde (undated and little known (3 sitelinks): a namesake)
+        c103-n11: …Sivers, Turgots Stellung, etc., Hildebrand’s [Jahrbücher], vol. xxii. pp. 175, 183, etc.) This is a mi…
+  "Jews" (5): no candidate fits: Q104635702 Jews (undated and little known (0 sitelinks): a namesake); Q78691551 People (first dated 1919, after 1884)
+        c101-n10: …er, only forbade lending at interest between [Jews], not lending by Jews to strangers, Exodus xx…
+  "Political Economy" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-n79: [27] Principles of [Political Economy], first edition, Edinburgh, 1825; fifth editi…
+  "Abhilfe" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c602-n02: …n Frage; also of the tract Zur Erklärung und [Abhilfe] der heutigen Kreditnoth des Grundbesitzes; a…
+  "December" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p29: …use” of the plane over 365 days; and by 31st [December] the plane would have been consumed. As thing…
+  "Holy Writ" (4): no candidate fits: Q2375917 Scripture (undated and little known (8 sitelinks): a namesake)
+        c101-p22: …de to God and His revelation, to passages of [Holy Writ], to the commandments concerning charity, rig…
+  "January" (4): no candidate fits: Q223786 January Jones (first dated 1978, after 1884); Q117454349 January (undated and little known (0 sitelinks): a namesake)
+        c00-p29: …put it another way. If William on the 1st of [January] had bought the plane outright from James, he…
+  "Labour Principle" (4): Wikidata has no item of that name
+        c603-p37: …ere our old master Adam Smith introduces the [Labour Principle] into the theory of value is as far as possib…
+  "Physical Productivity" (4): Wikidata has no item of that name
+        c201-p07: …ity of capital to produce more goods as its “[Physical Productivity]”; its capacity to produce more value as its …
+  "Volkswirthschaftslehre" (4): Wikidata has no item of that name
+        c105-p32: …. Even in the eighth and last edition of his [Volkswirthschaftslehre], which appeared in 1868, he contented himsel…
+  "Wuchers" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c101-n06: …ays, Leipzig, 1863). Neumann, Geschichte des [Wuchers] in Deutschland, Halle, 1865. Funk, Zins und …
+  "A’s" (3): no candidate fits: Q500131 Arkansas State University (first dated 1909, after 1884); Q77958799 Alexei Safonov (undated and little known (0 sitelinks): a namesake); Q4659809 A Stitch in Time (dated 2000, after 1884)
+        c00-p44: …available to wider circles. In this category [A’s] gain is B’s gain. To the second category bel…
+  "Ausbeutung" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c601-p36: …ot scruple to introduce the harsh expression [Ausbeutung] for this fact as terminus technicus. Finally…
+  "Diatriba de Mutuo" (3): Wikidata has no item of that name
+        c102-p58: …d under the pseudonym of Alexius a Massalia: [Diatriba de Mutuo]: mutuum non esse alienationem, 1640.[23] The…
+  "Edition Daire" (3): Wikidata has no item of that name
+        c102-n147: …es; Economistes Financiers du xviii. Siècle, [Edition Daire], Paris, 1851, p. 571.
+  "Friday" (3): no candidate fits: Q1641639 Friday (first dated 1982, after 1884); Q437603 Linda Friday (first dated 1971, after 1884)
+        c203-p59: “[Friday] had no canoe, nor had he acquired the mental…
+  "German Katheder Socialists" (3): Wikidata has no item of that name
+        c501-p40: …en acclimatised.[9] The Labour theory of the [German Katheder Socialists] is, however, only loosely connected with the…
+  "Germans" (3): no candidate fits: Q2429732 Germansweek (undated and little known (11 sitelinks): a namesake); Q779169 Germans Abroad (undated and little known (3 sitelinks): a namesake); Q265891 Germansen River (undated and little known (5 sitelinks): a namesake)
+        c402-p39: …s, Rossi, Molinari, and Josef Garnier; among [Germans], particularly Roscher and his numerous follo…
+  "Grundlagen" (3): no candidate fits: Q108744738 Grundlagen und Fortschritte im Garten- und Weinbau (undated and little known (0 sitelinks): a namesake); Q5612089 Grundlagen der Mathematik (dated 1934, after 1884); Q107625715 Foundations of Analysis (dated 1930, after 1884)
+        c201-n09: [1] [Grundlagen] der National-Oekonomie, tenth edition, § 189…
+  "Kapitalzins" (3): Wikidata has no item of that name
+        c00-p01: …ucid, as Professor Böhm-Bawerk’s Kapital und [Kapitalzins], are that I think it may be advisable to put…
+  "Labour Value" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p42: … in Book VI. The crushing confutation of the [Labour Value] theory is work that will not require to be d…
+  "Limited Liability Company" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p04: …nterest most easily studied in the case of a [Limited Liability Company], where the personal exertion of the sharehol…
+  "Natural Interest" (3): no candidate fits: Q139709218 Natural Interests (undated and little known (0 sitelinks): a namesake)
+        c00-p10: … be to make the common mistake of explaining [Natural Interest] by Contract Interest, which is very much the…
+  "Nutzleistung" (3): Wikidata has no item of that name
+        c305-n12: [3] I have already introduced this term [Nutzleistung] in my Rechte und Verhältnisse; before that I…
+  "Prêts d’Argent" (3): Wikidata has no item of that name
+        c102-n152: …n quoted by Rizy; by Turgot, Mémoire sur les [Prêts d’Argent], § 26; and also by Knies, Kredit, part i. p.…
+  "Value Productivity" (3): Wikidata has no item of that name
+        c201-p07: …; its capacity to produce more value as its “[Value Productivity].” It is perhaps not unnecessary to say that,…
+  "Volkswirthschaft" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-n31: [15] Die Lehre von der [Volkswirthschaft], Halle, 1843.
+  "Whoever" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c800-p14: … cut out in previous stages of their career. [Whoever] wishes really to understand the distribution…
+  "Zur Beleuchtung" (3): Wikidata has no item of that name
+        c403-n13: [4] See, e.g. Rodbertus, [Zur Beleuchtung], i. p. 116, etc.; Pierstorff, p. 202.
+  "April" (2): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1884); Q2858967 April (first dated 1996, after 1884)
+        c00-n53: [3] Quarterly Journal of Economics, [April] 1889.
+  "Arbeit" (2): no candidate fits: Q627481 Arbeitsgemeinschaft Deutscher Waldbesitzerverbände (first dated 1948, after 1884); Q627602 Arbeitsgemeinschaft der Evangelischen Jugend (first dated 1946, after 1884)
+        c402-n04: [1] Kapital und [Arbeit], Berlin, 1864, p. 110.
+  "Arbeitslohn" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-n150: [20] Kritik der Lehre vom [Arbeitslohn], 1861. Grundsätze der Volkswirthschaftslehre…
+  "Atqui" (2): Wikidata has no item of that name
+        c102-n66: …m admensus fuerit, an id injustum habebitur? [Atqui] poteram, si eas servassem, carius fortasse i…
+  "Beitrag" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-n53: …ast with greater thoroughness and care. See “[Beitrag] zum Lehre vom Kapital” (Hildebrand’s Jahrbüc…
+  "Benutzung" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c302-p93: …al subject by means of wealth; as a “using” ([Benutzung]) of wealth for fruitful production; as a “de…
+  "Consols" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p08: …curity. We count the 2¾ per cent interest of [Consols] an absolutely safe return, because the Briti…
+  "Cours Complet" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p04: …xclusively for a statement of his views. The [Cours Complet] avoids suggestive expressions almost entirel…
+  "Das Geld" (2): no candidate fits: Q607232 L'Argent (dated 1891, after 1884)
+        c603-n52: …tion to the logical blunder here criticised ([Das Geld], Berlin, 1873, p. 123, etc.)
+  "Economical Philosophy" (2): Wikidata has no item of that name
+        c105-n105: …litical Economy, London, 1858; Principles of [Economical Philosophy], second edition, London, 1872.
+  "Foenore Trapezitico" (2): Wikidata has no item of that name
+        c102-p58: … De Usuris, 1638; De Modo Usurarum, 1639; De [Foenore Trapezitico], 1640. To these may be added some shorter co…
+  "Frage" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c602-n02: …der the name of Zur Beleuchtung der sozialen [Frage]; also of the tract Zur Erklärung und Abhilfe…
+  "Ft" (2): no candidate fits: Q42283 File Transfer Protocol (first dated 1971, after 1884)
+        c701-p28: (F(t + Δt) − [Ft]) / (Δt · Ft)[13]
+  "Gebräuche" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c308-p03: …understand that there are two Nutzungen, two [Gebräuche] of the same good—not, it must be remembered,…
+  "Grundbesitzes" (2): Wikidata has no item of that name
+        c501-n44: …rung und Abhülfe der heutigen Kreditnoth des [Grundbesitzes], second edition, 1876, ii. p. 273, etc.
+  "Grundzüge" (2): no candidate fits: Q1550801 Grundzüge der Mengenlehre (dated 1914, after 1884); Q139876187 Grundzüge einer neuen Theorie des Denkens in Hegels Logik (undated and little known (0 sitelinks): a namesake)
+        c701-n16: …rticularly pp. 70, 285, 296, etc. Max Wirth, [Grundzüge] der National-Oekonomie, third edition, i. p.…
+  "Gütern" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-n29: … wenn das überlassene Kapital aus dauerbaren [Gütern] bestand. Es heisst Zinsen oder Interessen, w…
+  "Handlungswissenschaft" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-p83: … But even he, in the earlier editions of his [Handlungswissenschaft][37] never once touches on the controversy as…
+  "Inhalts" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c501-n70: …er kleiner Schriften staatswirthschaftlichen [Inhalts], Berlin, 1843, p. 566). As regards Hoffmann,…
+  "Intorno" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-n41: …thus, who put it into words. See Wollenborg, [Intorno] al costo relativo di Produzione, Bologna, 18…
+  "Jure Pacis" (2): Wikidata has no item of that name
+        c102-n52: [20] See Grotius, De [Jure Pacis] ac Belli, book ii. chap. xii. p. 22.
+  "Kreditnoth" (2): Wikidata has no item of that name
+        c501-n44: [10] Zur Erklärung und Abhülfe der heutigen [Kreditnoth] des Grundbesitzes, second edition, 1876, ii.…
+  "L’Usura Libera" (2): Wikidata has no item of that name
+        c102-n126: [58] See the historical works of Vasco, [L’Usura Libera] (Scrittori Classici Italiani Parte Moderna, …
+  "Later Fructification" (2): Wikidata has no item of that name
+        c103-n20: [6] See the chapter on Henry George’s [Later Fructification] theory.
+  "Material Service" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c305-n12: …g.NOTE BY TRANSLATOR.After much deliberation [Material Service] is the nearest rendering I can give to the w…
+  "Mehrwerth" (2): Wikidata has no item of that name
+        c501-n52: …complete, and less greedy of surplus value” ([Mehrwerth] schluckende), iii p. 422.
+  "Modo Usurarum" (2): Wikidata has no item of that name
+        c102-p58: … the most important are: De Usuris, 1638; De [Modo Usurarum], 1639; De Foenore Trapezitico, 1640. To thes…
+  "National-Oekonomik" (2): Wikidata has no item of that name
+        c102-n42: …otle’s Politics; see Roscher, Geschichte der [National-Oekonomik] in Deutschland, p. 54.
+  "National-ökonomische Grundsätze" (2): Wikidata has no item of that name
+        c101-n20: …of the prohibition of interest see Endemann, [National-ökonomische Grundsätze], p. 8, etc.; Studien in der romanisch-kanoni…
+  "Natural Grounds of Right" (2): Wikidata has no item of that name
+        c203-n54: [12] An Inquiry into the [Natural Grounds of Right] to Vendible Property or Wealth. Edinburgh, 1…
+  "Nutzleistungen" (2): Wikidata has no item of that name
+        c302-p07: …lace, I have called the “Material Services” ([Nutzleistungen]) of goods.[2] It is what our current science…
+  "Nutzverbrauch" (2): Wikidata has no item of that name
+        c307-p38: …eed is here again only the same thing as the [Nutzverbrauch] which obtained the harvest. But, thanks to t…
+  "Parte Moderna" (2): Wikidata has no item of that name
+        c102-n128: … Galiani, Della Moneta (Scritt. Class. Ital. [Parte Moderna], vol. iv. p. 240, etc.)
+  "Philosophie Rurale" (2): Wikidata has no item of that name
+        c102-p153: … more zeal than success—by the author of the [Philosophie Rurale], Mirabeau.[71] Mirabeau’s lucubrations on in…
+  "Phlogiston" (2): no candidate fits: Q1060172 Spelljammer (undated and little known (7 sitelinks): a namesake); Q123071946 Eirik Suhrke (first dated 1988, after 1884)
+        c311-p08: … times that worked with the mystical element [Phlogiston]; or with that older theory of heat that work…
+  "Précis" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c402-n42: [4] [Précis] de la Science Economique, Paris, 1862; parti…
+  "Productive Power" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c201-p01: … Adam Smith began to explain interest by the [Productive Power] of capital. J. B. Say led the way in 1803. A…
+  "Rizy" (2): no candidate fits: Q130930979 Rizy (undated and little known (0 sitelinks): a namesake); Q7339141 Rizyal (undated and little known (4 sitelinks): a namesake)
+        c101-n06: …Protestantium, Halle, 1736, vol. v. tit. 19. [Rizy], Ueber Zinstaxen und Wuchergesetze, Vienna, …
+  "Scritt" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-n128: [59] Galiani, Della Moneta ([Scritt]. Class. Ital. Parte Moderna, vol. iv. p. 240…
+  "Staatswirthschaftliche Untersuchungen" (2): Wikidata has no item of that name
+        c01-n05: [2] Thus Hermann in his [Staatswirthschaftliche Untersuchungen], p. 211, defines capital as “Vermögen, das s…
+  "Staatswirtschaftliche Untersuchungen" (2): Wikidata has no item of that name
+        c302-p33: …he perfecting of the Use theory by Hermann’s [Staatswirtschaftliche Untersuchungen], published in 1832.
+  "Statistik" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-p153: …rand’s Jahrbücher für National-Oekonomie und [Statistik].[21]
+  "Surplus Value" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c201-p28: …plain interest must explain the emergence of [Surplus Value]. The problem, more exactly stated, will ther…
+  "Travail d’Epargne" (2): Wikidata has no item of that name
+        c501-p17: …our which consists in the saving of capital ([Travail d’Epargne]). This theory is carried out most thoroughly…
+  "Vendible Property" (2): Wikidata has no item of that name
+        c203-n54: …Inquiry into the Natural Grounds of Right to [Vendible Property] or Wealth. Edinburgh, 1829.
+  "Wirthschafts-und Rechtslehre" (2): Wikidata has no item of that name
+        c101-n06: … his Studien in der romanisch-kanonistischen [Wirthschafts-und Rechtslehre], vol. i. Berlin, 1874; vol. ii. 1883.
+  "Word of God" (2): no candidate fits: Q8034334 Word of God (first dated 1967, after 1884)
+        c101-p21: … matter had again become practical. Once the [Word of God] was made victorious on earth, a hostility im…
+  "Wucher" (2): no candidate fits: Q102403654 Wucherl Yoo (undated and little known (0 sitelinks): a namesake)
+        c101-n06: … in Deutschland, Halle, 1865. Funk, Zins und [Wucher], Tübingen, 1868. Knies, Der Kredit, part i.,…
+  "Zins" (2): no candidate fits: Q21508 Zinswiller (first dated 1992, after 1884)
+        c101-n06: …s Wuchers in Deutschland, Halle, 1865. Funk, [Zins] und Wucher, Tübingen, 1868. Knies, Der Kredi…
+  "A Small Treatise" (1): no candidate fits: Q20916815 A Small Treatise on the Great Virtues (dated 1995, after 1884)
+        c102-n100: [47] E.g. in “[A Small Treatise] against Usury,” annexed to Child’s Discourse…
+  "Abhülfe" (1): Wikidata has no item of that name
+        c501-n44: [10] Zur Erklärung und [Abhülfe] der heutigen Kreditnoth des Grundbesitzes, s…
+  "Abrégé Elémentaire" (1): Wikidata has no item of that name
+        c105-n121: [46] [Abrégé Elémentaire] des Principes de l’Economie Politique, Paris…
+  "Allgemeine Volkswirthschaftslehre" (1): Wikidata has no item of that name
+        c701-n16: …24; fifth edition, i. 327. See further Huhn, [Allgemeine Volkswirthschaftslehre], Leipzig, 1862, p. 204; H. Bischof, Grundzüg…
+  "Arbeiterkatechismus" (1): Wikidata has no item of that name
+        c701-n16: …chülze-Delitzsch, Kapitel zu einem deutschen [Arbeiterkatechismus], pp. 23, 27, 28, etc.
+  "Auerswald" (1): no candidate fits: Q759295 Auerswald (undated and little known (2 sitelinks): a namesake)
+        c105-n06: [3] Staatswirthschaft, [Auerswald]’s edition, 1808–11, particularly vol. i. pp.…
+  "B the Gebrauch" (1): Wikidata has no item of that name
+        c308-p07: … and B inhabits it, then A has given over to [B the Gebrauch] of the house, and B has taken the Gebrauch o…
+  "Baron Rothschild" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c402-p03: …s fellows, as head penitent and ascetic, the [Baron Rothschild]! This is the condition of society! how could…
+  "Bedürfniss" (1): no candidate fits: Q131300841 Need (dated 1960, after 1884)
+        c01-n05: …ng, wie ein immer neues Gut, fortdauernd dem [Bedürfniss] darbietet, ohne an seinem Tauschwerth abzune…
+  "Beleuchtung" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c602-n06: [2] Zur [Beleuchtung] der sozialen Frage, pp. 68, 69.
+  "Beneficiis" (1): Wikidata has no item of that name
+        c101-n12: …s bono cum jure quam Danisticum.” Seneca, De [Beneficiis], vii. 10: “Quid enim ista sunt, quid foenus …
+  "Bestimmung" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c501-n70: …dorns human life” (Ueber die wahre Natur und [Bestimmung] der Renten aus Boden—und Kapitaleigenthum, S…
+  "Bono Mortis" (1): Wikidata has no item of that name
+        c101-n28: …terius necessitate praedetur.” Ambrosius, De [Bono Mortis], chap. xii.: “Si quis usuram acciperit, rapi…
+  "Brief Observations" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-n102: [48] In his introduction to [Brief Observations] concerning Trade, 1668.
+  "British Constitution" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p08: …nsols an absolutely safe return, because the [British Constitution] is pledged for the annual payment of this am…
+  "But I" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c402-p45: …tely into what they have said on the subject [But I] must make more careful mention of a writer w…
+  "BY TRANSLATOR" (1): Wikidata has no item of that name
+        c305-n12: …ther occasions he uses the word Nutzung.NOTE [BY TRANSLATOR].After much deliberation Material Service is …
+  "Catholic France" (1): Wikidata has no item of that name
+        c102-p143: [Catholic France] was all this time far behind, both in theory…
+  "Catonis" (1): no candidate fits: Q1229481 Distichs of Cato (dated 1922, after 1884)
+        c101-n12: … end: “Ex quo genere comparationis illud est [Catonis] senis: a quo cum quaereretur, quid maxime in…
+  "Catos" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c101-p11: …riters, again—like Plato, Aristotle, the two [Catos], Cicero, Seneca, Plautus, and others—usually…
+  "Civil Government" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-n113: [53] Of [Civil Government], vol. ii. chap. v. § 40. See also Roscher, p…
+  "Claims of Capital" (1): Wikidata has no item of that name
+        c601-p15: …gnificant title “Labour defended against the [Claims of Capital]”[6] —do not seem to have had any extensive i…
+  "Clariss" (1): no candidate fits: Q2565830 Clarissa Pinkola Estés (first dated 1945, after 1884); Q114313658 Clarisse Rovery (undated and little known (0 sitelinks): a namesake); Q114369536 Clarissa Valim (undated and little known (0 sitelinks): a namesake)
+        c102-n73: …t non minus judicio quam eruditione insinis, [Clariss]. Noodtii” (De Jure Belli ac Pacis: edition o…
+  "Code" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-n38: …of the permission of interest in Justinian’s [Code]) “nunquam in se fuit iniqua. Sed ut tempore …
+  "Commentaria" (1): no candidate fits: Q813323 Commentary on the Apocalypse (undated and little known (7 sitelinks): a namesake)
+        c101-n34: [12] [Commentaria] perpetua in singulos textus quinque librorum…
+  "Competition of Wealth" (1): Wikidata has no item of that name
+        c702-n19: [5] See my remarks on “[Competition of Wealth]” in Rechte und Verhältnisse, p. 80, etc.
+  "Compounds" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-n13: [4] [Compounds] like Kapitalstücke and Kapitalgüter I usuall…
+  "Conductio" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-p60: …be paid for, the transaction is a Locatio or [Conductio]. In the case where the article in question i…
+  "Confutatio Diatribae" (1): Wikidata has no item of that name
+        c102-n64: … suspect—that he has drawn from them. In the [Confutatio Diatribae] mentioned above (p. 36) it is said in one pl…
+  "Confutatio Diatribae de Mutuo" (1): Wikidata has no item of that name
+        c102-n59: …ng, also undoubtedly traceable to Salmasius, [Confutatio Diatribae de Mutuo] tribus disputationibus ventilatae, auctore e…
+  "Consequences of the Lowering of Interest" (1): Wikidata has no item of that name
+        c601-n08: [2] Considerations of the [Consequences of the Lowering of Interest], 1691, p. 24. See above, p. 45.
+  "Consolidated National Debt" (1): Wikidata has no item of that name
+        c00-p10: …t as expressed in the annual payments on the [Consolidated National Debt] would be to make the common mistake of expla…
+  "Constantinopolitani" (1): Wikidata has no item of that name
+        c102-n66: …ερικόν imposuerunt vectigal singulis domibus [Constantinopolitani] imperatores, aërem sterilem esse pati non po…
+  "Constitutorum" (1): Wikidata has no item of that name
+        c102-p29: … Contractuum et Usurarum redituumque pecunia [Constitutorum],[10] published in 1546. The first part of it…
+  "Contract Interest" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p10: …on mistake of explaining Natural Interest by [Contract Interest], which is very much the same as explaining w…
+  "Contractus Contractuum" (1): Wikidata has no item of that name
+        c102-n64: …m Molinaeus’s chief work on the subject, the [Contractus Contractuum] et Usurarum. One of them (De Usuris, p. 21) …
+  "Cours Complet d’Economie Politique Pratique" (1): Wikidata has no item of that name
+        c202-p04: …, the Traité d’Economie Politique[1] and the [Cours Complet d’Economie Politique Pratique],[2] it is on the former that we must rely al…
+  "Danisticum" (1): Wikidata has no item of that name
+        c101-n12: …ominum tetrius, nec minus bono cum jure quam [Danisticum].” Seneca, De Beneficiis, vii. 10: “Quid enim…
+  "Declar" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c101-n39: [15] Lib. i. Nov. [Declar]. Jus. Civ. chap. xiv. quoted in Böhmer’s Jus…
+  "Decret" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c101-n28: …leno… et maleficus.” The same (quoted in the [Decret]. Grat. chap. i. Causa xiv. quaest. 3): “Si p…
+  "Decretalium Gregorii IX" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c101-n34: …perpetua in singulos textus quinque librorum [Decretalium Gregorii IX]. v. chap. iii.; De Usuris, v. chap. xix. No.…
+  "Defence of Usury" (1): no candidate fits: Q42188698 Defence of Usury (undated and little known (0 sitelinks): a namesake)
+        c102-p123: …ect, towards the end of that century, in his [Defence of Usury], 1787. He no longer thinks of seriously atte…
+  "Depreciation Fund" (1): Wikidata has no item of that name
+        c00-p05: …alance sheet will generally show two funds—a [Depreciation Fund] and an Insurance Fund. The former, sometimes…
+  "Der Ausgangspunkt" (1): Wikidata has no item of that name
+        c310-n06: …the acute remarks of H. Dietzel in the tract [Der Ausgangspunkt] der Sozialwirthschaftslehre und ihr Grundbeg…
+  "Der Kapitalgewinn" (1): Wikidata has no item of that name
+        c104-n07: …mergewinn, Berlin, 1875, p. 6; and Platter, “[Der Kapitalgewinn] bei Adam Smith” (Hildebrand’s Jahrbücher, vo…
+  "Deutschen Arbeiterkatechismus" (1): Wikidata has no item of that name
+        c202-n53: …rom contradictions, see his Kapitel zu einem [Deutschen Arbeiterkatechismus], Leipzig, 1863, p. 24. In the German edition…
+  "Die Arbeit" (1): no candidate fits: Q1211072 Die Arbeitslosen von Marienthal (dated 1933, after 1884); Q139776666 Die Arbeiterfrage zu Beginn des modernen Kapitalismus in Brandenburg-Preussen 1685-1806 (undated and little known (0 sitelinks): a namesake)
+        c702-n04: …tement and criticism of Schellwien’s theory ([Die Arbeit] und ihr Recht, Berlin, 1882, p. 195. etc.) w…
+  "Die Positive Theorie" (1): Wikidata has no item of that name
+        c00-p48: …contents of the second volume now published, [Die Positive Theorie] des Kapitals. The reader will find the essen…
+  "Dijonicus Burgundus" (1): Wikidata has no item of that name
+        c102-n59: …es the whole style of writing, to Salmasius ([Dijonicus Burgundus]). There is besides in the same year an anony…
+  "Discourse of Trade" (1): Wikidata has no item of that name
+        c102-n103: [49] “New [Discourse of Trade],” 1690. See Roscher, p. 59, etc.
+  "Disquisitio de Mutuo" (1): Wikidata has no item of that name
+        c102-n59: …orks mentioned in the text. There is, e.g. a [Disquisitio de Mutuo], qua probatur non esse alienationem, of the …
+  "Droit d’Aubaine" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c601-n40: …p. 185), evidently borrowing from Proudhon’s [Droit d’Aubaine], he explains interest as a “toll” imposed in…
+  "Economie Politique" (1): no candidate fits: Q107203750 Q107203750 (dated 1966, after 1884)
+        c105-p130: Droz, who writes some thirty years later ([Economie Politique], Paris, 1829), has to choose between the Eng…
+  "Economistes Financiers" (1): Wikidata has no item of that name
+        c102-n147: [67] E.g.II de. Mémoire sur les Banques; [Economistes Financiers] du xviii. Siècle, Edition Daire, Paris, 1851…
+  "Einkommen" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c601-n37: [12] Die Lehre vom [Einkommen] in dessen Gesammtzweigen, 1869. I quote from…
+  "Einkünfte" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-n02: …ll as Kapitalzins. Sanders defines Rente as “[Einkünfte] die man als Nutzung von Grundstücken, Kapita…
+  "Elementi di Economia Politica" (1): Wikidata has no item of that name
+        c701-p17: …ry scanty hints that occur in his well-known [Elementi di Economia Politica].[8] From it one would judge Cossa to be an e…
+  "Elementi di Economia Pubblica" (1): no candidate fits: Q42189319 Elementi di economia pubblica (undated and little known (0 sitelinks): a namesake)
+        c102-n138: [63] [Elementi di Economia Pubblica], written 1769–71; first printed, 1804, in th…
+  "Englische Handelspolitik" (1): Wikidata has no item of that name
+        c102-n95: [44] See Schanz, [Englische Handelspolitik], Leipzig, 1881, vol. i. p. 552, etc.
+  "English Usurer" (1): Wikidata has no item of that name
+        c102-p101: …ich appeared in 1634 under the title of “The [English Usurer].” Further, he frequently calls interest the …
+  "Ep" (1): no candidate fits: Q475488 EPUB (dated 2007, after 1884)
+        c102-n22: [8] [Ep]. 383, in the collection of his letters and a…
+  "Equalisation of Dividend Fund" (1): Wikidata has no item of that name
+        c00-p05: …ay in dividend. The latter, sometimes called [Equalisation of Dividend Fund], is a provision for averaging the losses tha…
+  "Erörterungen" (1): Wikidata has no item of that name
+        c302-p100: Knies was not always a Use theorist. In his [Erörterungen] über den Kredit,[38] published in 1859, he l…
+  "Essai Politique" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-n148: [68] [Essai Politique] sur le Commerce, ebenda p. 742.
+  "Extracted" (1): no candidate fits: Q76516815 Extracted remarks upon the wars and troubles of the Jews : a present theme of serious consideration to the French (undated and little known (0 sitelinks): a namesake)
+        c401-n02: [1] [Extracted] from the Encyclopaedia Metropolitana, London…
+  "Extricatio Labyrinthi" (1): Wikidata has no item of that name
+        c102-n30: …to this, in the same year, was published the [Extricatio Labyrinthi] de eo quod Interest, in which the question o…
+  "Facilis" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-n66: …he argument of the unfruitfulness of money: “[Facilis] responsio. Nihil non sterile est, quod tibi …
+  "February" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c601-n30: …Defence before the Assizes at Besançon on 3d [February] 1842 (collected edition, Paris, 1868, ii.)
+  "Finanzwesen" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-n13: …omie der menschlichen Gesellschaften und das [Finanzwesen], Stuttgart, 1845, p. 19.
+  "Foecundus" (1): Wikidata has no item of that name
+        c101-n28: …umanitas, ut spolietis etiam dum subvenitis. [Foecundus] vobis etiam pauper est ad quaestum. Usurariu…
+  "Fortified" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-p159: [Fortified] by reasoning like this, his condemnation of …
+  "France Say" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p54: In [France Say]’s Productivity theory obtained as much popul…
+  "Frenchman" (1): no candidate fits: Q21890950 Frenchman (undated and little known (1 sitelinks): a namesake); Q3087497 Frenchman Bay (undated and little known (5 sitelinks): a namesake); Q77503469 Frenchman (undated and little known (0 sitelinks): a namesake)
+        c601-p31: …gment, though certainly behind the impetuous [Frenchman] in power of statement, is the German Rodbert…
+  "Fruits of the Land" (1): Wikidata has no item of that name
+        c102-n100: … bite the King in his Customs, doth bite the [Fruits of the Land], and most of all the Land itself: doth bite …
+  "Gebrauchshandlung" (1): Wikidata has no item of that name
+        c304-p07: …ally ambiguous word; or, more significantly, [Gebrauchshandlung]. And, on the other hand, it indicates an obj…
+  "Geldumlauf" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c601-n11: [5] [Geldumlauf], book iii. p. 26.
+  "Genussgüter" (1): Wikidata has no item of that name
+        c201-p05: …sition to “goods for immediate consumption” ([Genussgüter]). Indeed the smallest degree of productive e…
+  "German Gut" (1): no candidate fits: Q3104238 German Gutierrez (undated and little known (3 sitelinks): a namesake); Q1514313 Germán Cueto (first dated 1893, after 1884); Q5878699 Germán Gutiérrez (first dated 1968, after 1884)
+        c305-n15: …ersonally have not scrupled to translate the [German Gut] by the English “good.” There is, indeed, rea…
+  "German Labour" (1): no candidate fits: Q312526 German Labor Front (first dated 1933, after 1884); Q1513938 German Labour Delegation (undated and little known (2 sitelinks): a namesake); Q105962875 German Labour Party of Poland (undated and little known (1 sitelinks): a namesake)
+        c501-p42: The origin of the [German Labour] theory may be found in a somewhat incidental…
+  "German Miethzins" (1): Wikidata has no item of that name
+        c01-p28: …h. It is called Hire, and sometimes Rent (in [German Miethzins] and Pachtzins) when the capital handed over …
+  "German Motivirte" (1): Wikidata has no item of that name
+        c203-n02: …use the unsatisfactory word Indirect for the [German Motivirte] (reasoned or motivated). The place taken by …
+  "German Rent of Capital" (1): Wikidata has no item of that name
+        c01-p23: …that flows from capital, sometimes called in [German Rent of Capital], we shall simply call Interest.[4]
+  "Germany Say" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p40: In [Germany Say]’s catchword, the productivity of capital, qu…
+  "Ges" (1): no candidate fits: Q481497 GEMA (first dated 1933, after 1884)
+        c302-n95: [35] [Ges]. System, third edition, i. p. 266; ii. p. 45…
+  "Gesammtzweigen" (1): Wikidata has no item of that name
+        c601-n37: [12] Die Lehre vom Einkommen in dessen [Gesammtzweigen], 1869. I quote from the second edition of 18…
+  "Gesellschaften" (1): no candidate fits: Q1210843 Gemeinschaft and Gesellschaft (undated and little known (16 sitelinks): a namesake)
+        c105-n13: [9] Die Oekonomie der menschlichen [Gesellschaften] und das Finanzwesen, Stuttgart, 1845, p. 19.
+  "Glory" (1): no candidate fits: Q892206 Glory (first dated 2012, after 1884); Q241511 Glory Alozie (first dated 1977, after 1884); Q91463601 Glory (dated 2007, after 1884)
+        c102-n100: …doth bite all works of Piety, of Vertue, and [Glory] to the State; no man can deny but ten in the…
+  "Greensleaves" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-n32: …d Undertaking. Rowland Hill, when he adapted [Greensleaves] to a psalm, said he did not see why the devi…
+  "Grundbegriff" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c310-n06: …ngspunkt der Sozialwirthschaftslehre und ihr [Grundbegriff] (Tübinger Zeitschrift für die gesammte Staat…
+  "Grundbegriffe" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-n25: [11] In Lotz’s former work, the Revision der [Grundbegriffe], 1811–14, there are some rather interesting …
+  "Grundeigenthum" (1): Wikidata has no item of that name
+        c302-n84: …ritik der Gründe die für grosses und kleines [Grundeigenthum] angeführt werden, St. Petersburg, 1849.
+  "Grundstücken" (1): Wikidata has no item of that name
+        c01-n02: … Rente as “Einkünfte die man als Nutzung von [Grundstücken], Kapitalien, and Rechten bezieht.” So Littré…
+  "Güterlehre" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c304-n10: …se vom Standpunkte der volkwirthschaftlichen [Güterlehre], Innsbruck, 1881, p. 51.
+  "Handelsrechtes" (1): Wikidata has no item of that name
+        c309-n07: [3] Goldschmidt, Handbuch des [Handelsrechtes], second edition, Stuttgart, 1883, vol. ii. p…
+  "Handlung" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-n181: [80] E.g. Sonnenfels, [Handlung], fifth edition, pp. 488, 497; Steuart, book …
+  "Heptarchy" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c401-p22: …e before the conquest, or perhaps before the [Heptarchy]” (p. 68).
+  "Herr Bastiat-Schulze" (1): Wikidata has no item of that name
+        c601-n34: …brilliantly displays his agitator genius, is [Herr Bastiat-Schulze] von Delitzsch, der ökonomische Julian, oder …
+  "Huhn" (1): no candidate fits: Q1652164 Hühnerdieb (first dated 1913, after 1884)
+        c701-n16: …. p. 324; fifth edition, i. 327. See further [Huhn], Allgemeine Volkswirthschaftslehre, Leipzig,…
+  "Ideo" (1): no candidate fits: Q682435 IDEO (first dated 1991, after 1884)
+        c101-n28: …od impendat non habet.” So also chap. xiv.: “[Ideo] audiant quid lex dicat: Neque usuram, inquit…
+  "Impiego del Danaro" (1): Wikidata has no item of that name
+        c102-n129: [60] [Impiego del Danaro]. Unfortunately I have not seen the book.
+  "Insurance Fund" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p05: …ly show two funds—a Depreciation Fund and an [Insurance Fund]. The former, sometimes called Sinking, Wear …
+  "Interessen" (1): no candidate fits: Q1135696 Interessentskabet Hardangeren (undated and little known (2 sitelinks): a namesake); Q65952644 Interessengemeinschaft Hamburger Musikwirtschaft (undated and little known (1 sitelinks): a namesake); Q1653617 IG Autorinnen Autoren (first dated 1971, after 1884)
+        c01-n29: …rbaren Gütern bestand. Es heisst Zinsen oder [Interessen], wenn das Kapital aus verbrauchlichen oder v…
+  "Jacobo Vissembachio" (1): Wikidata has no item of that name
+        c102-n59: …ationibus ventilatae, auctore et preside Jo. [Jacobo Vissembachio], etc. Those named in the text, however, were…
+  "Jahrgang" (1): no candidate fits: Q106602832 Class 1902 (dated 1928, after 1884)
+        c310-n06: …schrift für die gesammte Staatswissenschaft, [Jahrgang], 39), p. 78, etc. On the other hand, I canno…
+  "Josef Gamier" (1): Wikidata has no item of that name
+        c202-p54: …ential writers—with Rossi and Molinari, with [Josef Gamier], and quite lately with Cauwès and Leroy-Beau…
+  "Jure Belli" (1): Wikidata has no item of that name
+        c102-n73: …am eruditione insinis, Clariss. Noodtii” (De [Jure Belli] ac Pacis: edition of Amsterdam, 1720, p. 384…
+  "Jus Eccles" (1): Wikidata has no item of that name
+        c101-n39: …lar. Jus. Civ. chap. xiv. quoted in Böhmer’s [Jus Eccles]. Prot. Halle, 1736, p. 340.
+  "Jus Ecclesiasticum Protestantium" (1): Wikidata has no item of that name
+        c101-n06: … specially mentioned the following:— Böhmer, [Jus Ecclesiasticum Protestantium], Halle, 1736, vol. v. tit. 19. Rizy, Ueber Z…
+  "Kameralwissenschaften" (1): Wikidata has no item of that name
+        c105-n30: …] Grundsätze der ökonomisch-politischen oder [Kameralwissenschaften], second edition, Tübingen, 1820.
+  "Kapitaleigenthum" (1): Wikidata has no item of that name
+        c501-n70: …atur und Bestimmung der Renten aus Boden—und [Kapitaleigenthum], Sammlung der kleiner Schriften staatswirths…
+  "Kapitales" (1): Wikidata has no item of that name
+        c01-n21: … the publication of the Positive Theorie des [Kapitales], Innsbruck, 1889.—W. S.
+  "Kapitalgüter I" (1): Wikidata has no item of that name
+        c203-n13: [4] Compounds like Kapitalstücke and [Kapitalgüter I] usually translate “Real Capital.”—W.S.
+  "Kapitalien" (1): Wikidata has no item of that name
+        c01-n02: …künfte die man als Nutzung von Grundstücken, [Kapitalien], and Rechten bezieht.” So Littré gives Rente…
+  "Kapitalrente" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-n02: [1] Many German economists use the word [Kapitalrente] as well as Kapitalzins. Sanders defines Rent…
+  "Kapitalstücke" (1): Wikidata has no item of that name
+        c203-n13: [4] Compounds like [Kapitalstücke] and Kapitalgüter I usually translate “Real C…
+  "Katheder Socialist" (1): Wikidata has no item of that name
+        c701-p70: …ase with Mill. I shall only mention here the [Katheder Socialist] whom we have already met repeatedly in the c…
+  "Kirchenrecht" (1): no candidate fits: Q1629967 Kirchenrechtliches Institut der Evangelischen Kirche in Deutschland (first dated 1945, after 1884)
+        c102-n73: …eighteenth century; e.g. by Böhmer, Protest. [Kirchenrecht], vol. v. p. 19 passim. Barbeyrac, the editor…
+  "Kleine Schriften" (1): no candidate fits: Q107172730 Kleine Schriften des Nordeuropa-Instituts (undated and little known (0 sitelinks): a namesake)
+        c701-n58: [26] [Kleine Schriften] staatswirthschaftlichen Inhalts, Berlin, 184…
+  "Körpers" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c302-p96: …tematic work, the Bau und Leben des sozialen [Körpers],[36] Schäffle’s views have not developed int…
+  "Kräfteleistungen" (1): Wikidata has no item of that name
+        c305-n13: … es sind im eigenstlichen Wortsinn nützliche [Kräfteleistungen], die von den Sachgütern ausgehen.”—W. S.
+  "L’Ordre Naturel" (1): no candidate fits: Q133042663 Q133042663 (undated and little known (0 sitelinks): a namesake); Q89411972 Q89411972 (dated 1992, after 1884)
+        c103-n06: [2] [L’Ordre Naturel], Edition Daire, p. 459.
+  "L’outil" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c403-n11: … capital de produire un intérêt.” On p. 54, “[L’outil] met l’emprunteur à même de faire des profits…
+  "Labour Defended" (1): Wikidata has no item of that name
+        c701-n42: …ent against Godwin, and the anonymous tract “[Labour Defended].”
+  "Labour of Man" (1): Wikidata has no item of that name
+        c105-p130: …productive powers: the Labour of Nature, the [Labour of Man], and the Saving which accumulates capitals (…
+  "Labour of Nature" (1): Wikidata has no item of that name
+        c105-p130: …thus recognises three productive powers: the [Labour of Nature], the Labour of Man, and the Saving which acc…
+  "Labour of Saving" (1): Wikidata has no item of that name
+        c501-p24: … which its author has taken to represent the [Labour of Saving] as a real labour cannot efface the stamp of …
+  "Labour Power" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c603-p17: …This commodity is the capacity of labour, or [Labour Power]. It is offered for sale on the market under …
+  "Leading Principles of Political Economy" (1): Wikidata has no item of that name
+        c402-n41: [3] Some [Leading Principles of Political Economy], 1874, chap. iii.
+  "Leihe" (1): no candidate fits: Q14096729 Leihe Town (undated and little known (1 sitelinks): a namesake); Q1815077 Q1815077 (undated and little known (1 sitelinks): a namesake); Q1128768 Géza Leiher (first dated 1921, after 1884)
+        c102-p44: … payment—which is perfectly allowable—to the [Leihe], where no payment is required (commodatum). …
+  "Lex Gabinia" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c101-n10: ….C. 322. Later, by the Lex Sempronia and the [Lex Gabinia], the prohibition was extended to Socii and t…
+  "Lex Genucia" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c101-n10: …Roman citizens was entirely forbidden by the [Lex Genucia], B.C. 322. Later, by the Lex Sempronia and t…
+  "Lex Sempronia" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c101-n10: … by the Lex Genucia, B.C. 322. Later, by the [Lex Sempronia] and the Lex Gabinia, the prohibition was ext…
+  "Lezioni di Economia Civile" (1): Wikidata has no item of that name
+        c102-n137: [62] [Lezioni di Economia Civile], 1769 (Scritt. Class. Ital. Parte Moderna, v…
+  "Manual of Political Economy" (1): no candidate fits: Q42192654 Manual of Political Economy (undated and little known (0 sitelinks): a namesake); Q51845351 Manual of Political Economy (dated 1906, after 1884)
+        c203-p92: …self is his disciple E. Peshine Smith, whose [Manual of Political Economy] (1853) has lately obtained a wide circulatio…
+  "Merchants" (1): no candidate fits: Q155026 United Parcel Service (first dated 1907, after 1884); Q6818448 Merchants of Doubt (dated 2010, after 1884)
+        c101-p15: …lly so limited as that of gratuitous credit. [Merchants] and practical men were, without exception, s…
+  "Meretricem" (1): Wikidata has no item of that name
+        c102-n66: …m hic cogites; natura potius victum quaerit. [Meretricem] me dicere nemo non sentit…. De pecunia quod …
+  "Mieth-oder Pachtzins" (1): Wikidata has no item of that name
+        c01-n29: [5] “Es heisst [Mieth-oder Pachtzins], wenn das überlassene Kapital aus dauerbaren…
+  "Miethzins" (1): Wikidata has no item of that name
+        c302-n09: …will be well to remember that the word Hire ([Miethzins] in German) is properly used of the lending o…
+  "Miss Christian Brown" (1): Wikidata has no item of that name
+        c00-p54: …y hope of his approval; to my former student [Miss Christian Brown], of Paisley, whose assistance in minute and …
+  "Mons de Piété" (1): Wikidata has no item of that name
+        c102-p07: … as direct exceptions: the privileges of the [Mons de Piété], the toleration of other kinds of banks, and…
+  "Morality" (1): no candidate fits: Q6909161 Morality (dated 2009, after 1884)
+        c00-p47: …reconstitution of things which is Socialism. [Morality] and practical statesmanship may determine th…
+  "Mortis Consideratio Politica" (1): Wikidata has no item of that name
+        c102-n45: … form, as he says, in another work, Vitae et [Mortis Consideratio Politica] (1623), in which it occupies the fifth chapt…
+  "Mosaic Code" (1): Wikidata has no item of that name
+        c101-n10: [2] E.g. the prohibition of interest by the [Mosaic Code], which, however, only forbade lending at int…
+  "Name Nutzleistung" (1): Wikidata has no item of that name
+        c305-n13: …the words: “Und andererseits scheint mir der [Name Nutzleistung] in der That ausserordentlich prägnant zu sei…
+  "National-Oekononik" (1): Wikidata has no item of that name
+        c701-n16: …204; H. Bischof, Grundzüge eines Systems der [National-Oekononik], Graz, 1876, p. 459, and particularly note o…
+  "National-und Sozialökonomie" (1): Wikidata has no item of that name
+        c601-n40: [14] Kursus der [National-und Sozialökonomie], Berlin, 1873, p. 183. A little further on (…
+  "Nationalreichthums" (1): Wikidata has no item of that name
+        c105-n04: …Even his later Abhandlungen die Elemente des [Nationalreichthums] und die Staatswirthschaft betreffend (Göttin…
+  "Natur" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c501-n70: …les, and adorns human life” (Ueber die wahre [Natur] und Bestimmung der Renten aus Boden—und Kapi…
+  "Nestor of the Use" (1): Wikidata has no item of that name
+        c307-p01: …, however, the contribution made by Say, the [Nestor of the Use] theory, and by Schäffle, deserve our conside…
+  "Net Interest" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-p22: … not the thing that was to be explained, the [Net Interest] or profit; but only the gross return to the …
+  "Neue Grundlegung" (1): Wikidata has no item of that name
+        c105-n07: [4] [Neue Grundlegung], Vienna, 1815, p. 221.
+  "Neue Untersuchung" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-n42: [14] [Neue Untersuchung] der National-Oekonomie, Stuttgart and Tübing…
+  "Noodtii" (1): Wikidata has no item of that name
+        c102-n73: …us judicio quam eruditione insinis, Clariss. [Noodtii]” (De Jure Belli ac Pacis: edition of Amsterd…
+  "Nouveaux Principes d’Economie Politique" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c601-p18: …fly to consider is his great and influential [Nouveaux Principes d’Economie Politique].[7] In it Sismondi connects with Adam Smith.…
+  "Nozione del Capitale" (1): Wikidata has no item of that name
+        c701-n18: [7] La [Nozione del Capitale], in the Saggi di Economia Politica, Mailand,…
+  "Nullum" (1): no candidate fits: Q21905653 Nullum State Forest (undated and little known (1 sitelinks): a namesake); Q117807969 Nullum Tempus (Ireland) Act 1876 (undated and little known (0 sitelinks): a namesake)
+        c101-n12: …ista qui sit? genus quod improbissimum est…. [Nullum] edepol hodie genus est hominum tetrius, nec …
+  "Nutzgebrauch" (1): Wikidata has no item of that name
+        c307-p38: …rred,” one might quite well imagine that the [Nutzgebrauch] of the seed is here again only the same thin…
+  "Nutzung of the Use" (1): Wikidata has no item of that name
+        c308-p11: … is no need to argue further against the net [Nutzung of the Use] theorists.
+  "Oeffentliche Credit" (1): Wikidata has no item of that name
+        c302-n21: [7] [Oeffentliche Credit]. I quote from the second edition, 1829.
+  "Oekonomie" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-n13: [9] Die [Oekonomie] der menschlichen Gesellschaften und das Fina…
+  "Officiis" (1): Wikidata has no item of that name
+        c101-n12: …, and take more than they ought.” Cicero, De [Officiis], ii. at end: “Ex quo genere comparationis il…
+  "One-tenth" (1): no candidate fits: Q105025245 One Tenth Percent (dated 2006, after 1884)
+        c501-p09: …se, is calculated to last exactly ten years. [One-tenth] of the fruit of a hundred days’ labour is th…
+  "Open Sesame" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-p176: … an unfortunate chance that no one found the [Open Sesame] which had the power to discover the mysterio…
+  "Origin of Public Wealth" (1): Wikidata has no item of that name
+        c203-n05: [2] An Inquiry into the Nature and [Origin of Public Wealth], Edinburgh, 1804.
+  "Outlines of the Science of Political Economy" (1): Wikidata has no item of that name
+        c401-p01: …e the University of Oxford, and later in his [Outlines of the Science of Political Economy].[1]
+  "Pachtzins" (1): Wikidata has no item of that name
+        c01-p28: … and sometimes Rent (in German Miethzins and [Pachtzins]) when the capital handed over consists of du…
+  "Pacis" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-n73: …insinis, Clariss. Noodtii” (De Jure Belli ac [Pacis]: edition of Amsterdam, 1720, p. 384).
+  "Pierstaff" (1): Wikidata has no item of that name
+        c203-p42: …althus’s contemporary Torrens, and as lately [Pierstaff] has done in harsh terms—much too harsh, in m…
+  "Political Economy Nos" (1): Wikidata has no item of that name
+        c203-n39: …p. 84, and many other places; Definitions in [Political Economy Nos]. 40, 41.
+  "Popular Political Economy" (1): Wikidata has no item of that name
+        c601-p15: Hodgskin’s writings—a little known [Popular Political Economy] and an anonymous publication under the signi…
+  "Positive Theorie" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-n21: …mise now fulfilled by the publication of the [Positive Theorie] des Kapitales, Innsbruck, 1889.—W. S.
+  "Potens" (1): no candidate fits: Q24555019 Potensaari (undated and little known (2 sitelinks): a namesake)
+        c102-n66: …re quod tuum est, videlicet usum aeris tuae. [Potens] sane argumentum. Atqui non fit tuum, nisi ha…
+  "Précis d’Economie Politique" (1): Wikidata has no item of that name
+        c701-n47: [19] [Précis d’Economie Politique], second edition, Paris, 1881.
+  "Principî della Economia Sociale" (1): Wikidata has no item of that name
+        c202-n57: [18] [Principî della Economia Sociale], Naples, 1840.
+  "Principles of Social Science" (1): Wikidata has no item of that name
+        c203-n56: [13] His chief work is the [Principles of Social Science], 1858.
+  "Prize Essays" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c101-n06: …Ansichten der Niederländer (vol. xi. of same [Prize Essays], Leipzig, 1863). Neumann, Geschichte des Wuc…
+  "Prize Essays of the Fürstliche Jablonowski’sche Gesellschaft" (1): Wikidata has no item of that name
+        c101-n06: …errschenden national-ökonomischen Ansichten ([Prize Essays of the Fürstliche Jablonowski’sche Gesellschaft], vol. x. Leipzig, 1861). Laspeyres, Geschich…
+  "Prize Essays of the Jablonowski’sche Society" (1): Wikidata has no item of that name
+        c102-n15: …errschenden national-ökonomischen Ansichten ([Prize Essays of the Jablonowski’sche Society], vol. x. p. 71).
+  "Production of Wealth" (1): Wikidata has no item of that name
+        c105-n74: [26] An Essay on the [Production of Wealth], London, 1821.
+  "Productive Surplus Result" (1): Wikidata has no item of that name
+        c202-p93: …woven by the misuse of that ambiguous term, “[Productive Surplus Result]” of capital.
+  "Productivity of Capital" (1): Wikidata has no item of that name
+        c202-p43: …ecial paragraph to which he gives the title “[Productivity of Capital],” and in the course of this he expresses him…
+  "Produzione" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-n41: …See Wollenborg, Intorno al costo relativo di [Produzione], Bologna, 1882, p. 26.
+  "Prologue" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-n02: …en they ynough and rent.”— Canterbury Tales, [Prologue], l. 375. In English we still retain the word…
+  "Public Credit" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c302-p20: In his celebrated work on [Public Credit],[7] Nebenius has devoted a brief considerati…
+  "Purity" (1): no candidate fits: Q3020443 Purity and Danger (dated 1966, after 1884); Q141223754 Purity (first dated 2026, after 1884)
+        c601-p31: Equal to Proudhon in the [Purity] of his intentions, and far surpassing him in…
+  "Quanto" (1): no candidate fits: Q11143109 Quantou (undated and little known (2 sitelinks): a namesake); Q100924513 Quantone Smith (first dated 1979, after 1884)
+        c101-n12: …em dupli condemnare, foeneratorem quadrupli. [Quanto] pejorem civem existimarunt foeneratorem quam…
+  "Questiones Aliquot de Usuris" (1): Wikidata has no item of that name
+        c102-p44: …canon doctrine in the dissertations entitled [Questiones Aliquot de Usuris], (1598), the work with which he began his ve…
+  "Re Rustica" (1): Wikidata has no item of that name
+        c101-n12: …o, quid hominem, inquit, occidere? “Cato, De [Re Rustica]: “Majores nostri sic habuerunt et ita in leg…
+  "Real Capital" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-n13: …stücke and Kapitalgüter I usually translate “[Real Capital].”—W.S.
+  "Réconnaissons" (1): Wikidata has no item of that name
+        c403-n20: [8] “[Réconnaissons] donc que le mécanisme social naturel est ass…
+  "Reichsabschied" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-n77: [32] In the last [Reichsabschied]. On the disputed interpretation of the passa…
+  "Relativo di Produzione" (1): Wikidata has no item of that name
+        c402-n43: [5] Intorno al costo [Relativo di Produzione], etc., Bologna, 1882.
+  "Replacement of Capital Fund" (1): Wikidata has no item of that name
+        c00-p05: …s called Sinking, Wear and Tear, Repairs, or [Replacement of Capital Fund], secures that fixed capital, or its value, i…
+  "Reserving" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c601-p33: [Reserving] meanwhile his formulation of the Exploitatio…
+  "Rezension" (1): no candidate fits: Q110966998 Rezension zu Borislav Chernev: Twilight of Empire. The Brest-Litovsk Conference and the Remaking of East-Central-Europe, 1917-1918. Toronto et al.: Toronto UP, 2017 (dated 2021, after 1884)
+        c302-n99: …Kredit, ii. part ii. p. 35. See also Nasse’s [Rezension] in vol. xxxv of the Jahrbücher für National-…
+  "Roman Penitentiary" (1): Wikidata has no item of that name
+        c102-p172: …ly, in our century this also ended. When the [Roman Penitentiary] pronounced the taking of interest to be allo…
+  "Sachgüter" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c305-p01: All material goods ([Sachgüter]) are of use to mankind through the action of…
+  "Sachgütern" (1): Wikidata has no item of that name
+        c305-n13: …sinn nützliche Kräfteleistungen, die von den [Sachgütern] ausgehen.”—W. S.
+  "Saggi" (1): no candidate fits: Q125422654 Saggio sulla storia naturale del Chili (undated and little known (4 sitelinks): a namesake)
+        c701-n20: [9] P. 34, and more at length in the [Saggi].
+  "Saggi di Economia Politica" (1): Wikidata has no item of that name
+        c701-n18: [7] La Nozione del Capitale, in the [Saggi di Economia Politica], Mailand, 1878, p. 155.
+  "Sammlung" (1): no candidate fits: Q666331 Foundation E.G. Bührle Collection (first dated 1960, after 1884); Q102282983 Sammlung (undated and little known (0 sitelinks): a namesake)
+        c501-n70: …g der Renten aus Boden—und Kapitaleigenthum, [Sammlung] der kleiner Schriften staatswirthschaftliche…
+  "Satis" (1): no candidate fits: Q13635837 Satis (undated and little known (8 sitelinks): a namesake); Q4409015 Satis (undated and little known (6 sitelinks): a namesake); Q325393 Satish Dhawan (first dated 1920, after 1884)
+        c101-n12: …ret, respondit, bene pascere. Quid secundum? [Satis] bene pascere. Quid tertium? Male pascere. Qu…
+  "Science Economique" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c402-n42: [4] Précis de la [Science Economique], Paris, 1862; particularly vol. i. pp. 161, …
+  "Scripturae" (1): no candidate fits: Q117384058 Scripturae Linguaeque Phoeniciae (undated and little known (2 sitelinks): a namesake)
+        c102-n23: [9] “Ac primum nullo testimonio [Scripturae] mihi constat usuras omnino damnatas esse. Il…
+  "Scrittori" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-n138: …irst printed, 1804, in the collection of the [Scrittori], vols. xi. and xii., particularly part iv. c…
+  "Scrittori Classici Italiani Parte Moderna" (1): Wikidata has no item of that name
+        c102-n126: …e historical works of Vasco, L’Usura Libera ([Scrittori Classici Italiani Parte Moderna], vol. xxxiv. p. 182, etc.; particularly pp. …
+  "See Endemann" (1): Wikidata has no item of that name
+        c102-n30: …efinite side taken on the interest question.—[See Endemann], Studien, i. p. 63.
+  "Sermones Fideles" (1): Wikidata has no item of that name
+        c102-n50: [19] [Sermones Fideles], cap. xxxix. (1597)
+  "Seuter" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-p03: …but treat it more freely, as Hufeland[4] and [Seuter].[5] Others assume that interest requires no …
+  "Siècle" (1): no candidate fits: Q18380271 The Century Trilogy (undated and little known (1 sitelinks): a namesake); Q137846725 Siècle Vaëlban (undated and little known (0 sitelinks): a namesake)
+        c102-n147: …es Banques; Economistes Financiers du xviii. [Siècle], Edition Daire, Paris, 1851, p. 571.
+  "Sinking" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p05: …Insurance Fund. The former, sometimes called [Sinking], Wear and Tear, Repairs, or Replacement of C…
+  "Social Letter" (1): Wikidata has no item of that name
+        c602-n02: …ditnoth des Grundbesitzes; and of the fourth [Social Letter] to Von Kirchmann (Berlin, 1884), published u…
+  "Social Letters" (1): Wikidata has no item of that name
+        c602-n02: …de use by preference of the second and third [Social Letters] to Von Kirchmann in the (somewhat altered) c…
+  "Social Political-School of National Economy" (1): Wikidata has no item of that name
+        c501-n41: [9] The name they themselves use is the “[Social Political-School of National Economy].”
+  "Some Considerations of the Consequences" (1): Wikidata has no item of that name
+        c102-p107: …ct on the origin of loan interest, entitled “[Some Considerations of the Consequences] of lowering the Interest and raising the Val…
+  "Sonnenschein" (1): no candidate fits: Q33057214 Sonnenschein (dated 1928, after 1884)
+        c603-n02: …2. English translation by Moore and Aveling, [Sonnenschein], 1887. I quote from Das Kapital as the book …
+  "Sorely" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-p161: … interest may be justified in certain cases. [Sorely] against his inclination, therefore, he is co…
+  "Sozialwirthschaftslehre" (1): Wikidata has no item of that name
+        c310-n06: …. Dietzel in the tract Der Ausgangspunkt der [Sozialwirthschaftslehre] und ihr Grundbegriff (Tübinger Zeitschrift f…
+  "Staatsanleihen" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c402-n44: [6] System der [Staatsanleihen], Heidelberg, 1855, p. 48: “The lender of cap…
+  "Staatswissenschaften" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-n09: [6] [Staatswissenschaften] im Lichte unserer Zeit, part ii. Leipzig, 18…
+  "Staatswissenschaftliche Seminar" (1): Wikidata has no item of that name
+        c203-p152: …ition of its author, who, as a member of the [Staatswissenschaftliche Seminar] in Jena, and therefore in close scientific r…
+  "Staatswissenschaftslehre" (1): Wikidata has no item of that name
+        c105-p20: This acute writer, in his Handbuch der [Staatswissenschaftslehre], Erlangen, 1821, goes very exhaustively into…
+  "Standpunkte" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c304-n10: [2] See my Rechte und Verhältnisse vom [Standpunkte] der volkwirthschaftlichen Güterlehre, Innsbr…
+  "Stöpel" (1): no candidate fits: Q537565 Kurt Stöpel (first dated 1908, after 1884)
+        c203-p92: …tained a wide circulation in Germany through [Stöpel]’s translation.
+  "Stulta" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-p36: …, is foolish, pernicious, and superstitious ([Stulta] illa et non minus perniciosa quam superstiti…
+  "Tafelhalterstreit" (1): Wikidata has no item of that name
+        c102-p70: …winckel.[27] A little later, about 1644, the [Tafelhalterstreit][28] gave occasion to a fiery literary feud b…
+  "Tauschwerth" (1): Wikidata has no item of that name
+        c01-n05: …rnd dem Bedürfniss darbietet, ohne an seinem [Tauschwerth] abzunehmen.”
+  "Taxation" (1): no candidate fits: Q13112255 Taxation Enquiry Commission of India (undated and little known (1 sitelinks): a namesake)
+        c105-p37: …i of his Principles of Political Economy and [Taxation].[17] The contents of these passages, so far …
+  "Theorie" (1): no candidate fits: Q42196396 Theorie des operations lineaires (dated 1932, after 1884)
+        c105-n10: [7] [Theorie] des Handels, Göttingen, 1831.
+  "Tobia" (1): no candidate fits: Q3112958 Tobias Billström (first dated 1973, after 1884); Q952026 Tobias Krantz (first dated 1971, after 1884); Q112820246 Tobias Flick (undated and little known (0 sitelinks): a namesake)
+        c101-n28: … rapinam facit, vita non vivit.” The same De [Tobia], chap. iii.: “Talia sunt vestra, divites! be…
+  "Tractatus Contractuum" (1): Wikidata has no item of that name
+        c102-p29: …liverance of Molinaeus on the subject is the [Tractatus Contractuum] et Usurarum redituumque pecunia Constitutoru…
+  "Tractatus de Usuris" (1): Wikidata has no item of that name
+        c102-n64: …ith the similar writings of Molinaeus in his [Tractatus de Usuris]. But this expression must only relate to his…
+  "Tübinger Zeitschrift" (1): Wikidata has no item of that name
+        c310-n06: …ozialwirthschaftslehre und ihr Grundbegriff ([Tübinger Zeitschrift] für die gesammte Staatswissenschaft, Jahrgan…
+  "Turgots Stellung" (1): Wikidata has no item of that name
+        c103-n11: …at Turgot does not explain interest (Sivers, [Turgots Stellung], etc., Hildebrand’s Jahrbücher, vol. xxii. p…
+  "Ueber Nationalindustrie" (1): Wikidata has no item of that name
+        c105-n05: [2] [Ueber Nationalindustrie] und Staatswirthschaft, 1800–1804 particularl…
+  "Ueber Zinstaxen" (1): Wikidata has no item of that name
+        c101-n06: …tantium, Halle, 1736, vol. v. tit. 19. Rizy, [Ueber Zinstaxen] und Wuchergesetze, Vienna, 1859. Wiskemann, …
+  "Una" (1): no candidate fits: Q20510866 Una (undated and little known (5 sitelinks): a namesake); Q113864126 Una (undated and little known (0 sitelinks): a namesake)
+        c102-n66: …potest. Hunc tamen in redditu habet medicus. [Una] res est aegroto sterilior, nempe mortuus…. H…
+  "Unciarum Foenus" (1): Wikidata has no item of that name
+        c101-n10: …me, after the Twelve Tables had permitted an [Unciarum Foenus], the taking of interest between Roman citize…
+  "Unhappily" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c201-p02: …wever, we should be completely disappointed. [Unhappily] the most important conceptions connected wit…
+  "Unternehmer" (1): no candidate fits: Q1508029 Lower Saxony business associations (undated and little known (1 sitelinks): a namesake); Q56241403 Unternehmerinnen-Zentrum Hannover (undated and little known (1 sitelinks): a namesake); Q21040644 Q21040644 (first dated 1950, after 1884)
+        c01-n32: [6] I think it advisable to translate [Unternehmer] and Unternehmung throughout by Undertaker an…
+  "Usurarius" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c101-n28: …oecundus vobis etiam pauper est ad quaestum. [Usurarius] est egenus, cogentibus nobis, habet quod red…
+  "Utrobique" (1): Wikidata has no item of that name
+        c102-n66: …in terram jacitur, et cum in foenus locatur. [Utrobique] foenus est. Nam et terra id reddit cum foeno…
+  "Vaconius Vacuna" (1): Wikidata has no item of that name
+        c101-p38: …the hurt of another.” And still more sharply [Vaconius Vacuna]:[15] “Therefore he who gets fruit from that …
+  "Value of Money" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-p107: …ces of lowering the Interest and raising the [Value of Money]” 1691. He begins with a few propositions tha…
+  "Variorum Resolutionum" (1): Wikidata has no item of that name
+        c101-n35: [13] [Variorum Resolutionum], iii. chap. i. No. 5.
+  "Vermögen" (1): no candidate fits: Q140446655 Vermögen ist kein Zufall (dated 2026, after 1884)
+        c01-n05: … Untersuchungen, p. 211, defines capital as “[Vermögen], das seine Nutzung, wie ein immer neues Gut,…
+  "Videturne" (1): Wikidata has no item of that name
+        c101-n12: …i.” Plautus, Mostellaria, Act iii. scene 1: “[Videturne] obsecro hercle idoneus, Danista qui sit? gen…
+  "Volkwirthschaftslehre" (1): Wikidata has no item of that name
+        c501-n55: [17] Allgemeine oder theoretische [Volkwirthschaftslehre], part i. Grundlegung, second edition. Leipzi…
+  "Wantonness" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c603-p55: … other common properties overlooked by Marx? [Wantonness] in assertion and carelessness in reasoning c…
+  "Warm Fluid" (1): Wikidata has no item of that name
+        c311-p08: …that older theory of heat that worked with a [Warm Fluid]. Phlogiston and warm fluid turned out to be …
+  "Weltökonomie" (1): Wikidata has no item of that name
+        c302-p25: …’s standpoint; Carl Marlo, in his System der [Weltökonomie].[10]
+  "Whichever" (1): no candidate fits: Q111948458 Whichever Music (dated 2009, after 1884)
+        c202-p90: To sum up. [Whichever] of the two meanings we give to the expressio…
+  "Wirthschaft" (1): no candidate fits: Q2577994 Podgorica (undated and little known (14 sitelinks): a namesake)
+        c701-p71: …he Gesellschaftliche System der menschlichen [Wirthschaft], and has left evident traces even in the Bau…
+  "Wirthschaftslehre" (1): Wikidata has no item of that name
+        c203-n149: [19] Die allgemeine [Wirthschaftslehre] oder National-Oekonomie, Berlin, 1852.
+  "Wirtschaft" (1): no candidate fits: Q278044 Vienna University of Economics and Business (first dated 1898, after 1884); Q2585840 Wirtschaftsförderungsinstitut (undated and little known (4 sitelinks): a namesake); Q16974387 Economic Council Germany (first dated 1963, after 1884)
+        c302-p93: …he Gesellschaftliche System der menschlichen [Wirtschaft],[34] Schäffle states his entire theory of in…
+  "Wortsinn" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c305-n13: …h prägnant zu sein: es sind im eigenstlichen [Wortsinn] nützliche Kräfteleistungen, die von den Sach…
+  "Wuchergesetze" (1): Wikidata has no item of that name
+        c101-n06: …, vol. v. tit. 19. Rizy, Ueber Zinstaxen und [Wuchergesetze], Vienna, 1859. Wiskemann, Darstellung der in…
+  "Zeitschrift" (1): no candidate fits: Q186844 German Union Catalogue of Serials (undated and little known (4 sitelinks): a namesake)
+        c302-n101: [38] [Zeitschrift] für die gesammte Staatswissenschaft, vol. xv…
+  "Zur Erklärung" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c602-n02: …chtung der sozialen Frage; also of the tract [Zur Erklärung] und Abhilfe der heutigen Kreditnoth des Grun…
+  "Δ M" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c603-p12: … process therefore is M—C—M’, where M’ = M + [Δ M]; that is, the sum originally advanced plus a…

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T08:11:58.917Z",
+ "generated": "2026-12-06T10:21:31.483Z",
  "books": [
   {
    "slug": "the-prince",
@@ -284,8 +284,8 @@
    "words": 168907,
    "chapters": 31,
    "paragraphs": 1736,
-   "terms": 460,
-   "generated": "2026-12-05T01:11:20.919Z"
+   "terms": 1791,
+   "generated": "2026-12-06T10:21:31.129Z"
   },
   {
    "slug": "positive-theory-of-capital",

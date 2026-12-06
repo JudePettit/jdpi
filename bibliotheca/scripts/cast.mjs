@@ -1,15 +1,19 @@
 // A book's cast: the people, places, states, battles, wars, organisations and works its text names that the
 // Master Index's lake does not know yet, each resolved to its Wikidata item (CC0), so the lake's Bibliotheca adapter
 // (lake/scripts/adapters.mjs) feeds them into the lake and the tagger (tag-terms.mjs) finds them in the text.
-//   node bibliotheca/scripts/cast.mjs <slug> [--refresh] [--offline]
-//     --refresh   ask Wikidata again, though the cache has the answer
-//     --offline   the cache alone: a name it has nothing for is left unresolved
+//   node bibliotheca/scripts/cast.mjs <slug> [--refresh] [--offline] [--min-mentions=N]
+//     --refresh          ask Wikidata again, though the cache has the answer
+//     --offline          the cache alone: a name it has nothing for is left unresolved
+//     --min-mentions=N   the book's minMentions (below), written into its cast file and kept by every later run
 //   then  node lake/scripts/build.mjs --only bibliotheca   (adds the cast to the committed lake; the monthly refresh
 //                                                           builds it with everything else)
 //   and   node bibliotheca/scripts/tag-terms.mjs <slug>    (the monthly refresh re-tags every book itself)
 // The steps, each a pure function the tests run on fixtures (tests/bibliotheca-cast.test.mjs):
 //   1. names (extractNames): capitalised words and runs of them, joined by of/the/de/da/di (and del, della, dei,
-//      degli, delle, ad), that the lake does not tag, seen at least twice. A one-word name that is also a lower-case
+//      degli, delle, ad), that the lake does not tag, seen at least twice (the book's minMentions: MIN_MENTIONS unless
+//      its cast file's header sets another, as it sets the threshold; a short book whose real names often stand once,
+//      Menger's Origin of Money, Wieser's Natural Value, has 1, and its review weeds out the noise a single mention
+//      lets in: a sentence's first word, a word of a title). A one-word name that is also a lower-case
 //      word of the book is a common word wherever it stands ("Fortune", "Duke", a sentence's "Therefore"); one the
 //      book never writes in lower case stays a name though it only opens sentences (a note's "Machiavelli"). A
 //      sentence-initial common word before a name goes ("Thus Louis" is Louis); a title before a name stays ("Pope
@@ -54,7 +58,7 @@
 // another entity or made book-only takes those terms from the other books at their next re-tag (tag-terms.mjs; the
 // monthly refresh re-tags them all). After a change to a cast, re-tag every book and read the counts.
 // The cast file, bibliotheca/data/cast/<slug>.json (castJson: the head a field a line, every record on a line):
-//   { slug, title, author, year, era, bound: { text, notes }, generated, threshold, rules, counts,
+//   { slug, title, author, year, era, bound: { text, notes }, generated, threshold, minMentions, rules, counts,
 //     overrides: [ { name | qid, qid? , decision?, local?, shelf?, note } ],
 //     records: [ { name, aliases, local, qid, label, type, dates, description, mentions, first: { ch, p }, contexts,
 //                  confidence, decision: 'auto' | 'review', why } ],
@@ -76,7 +80,17 @@ export const castPath = slug => join(CAST, `${slug}.json`);
 export const reportPath = slug => join(CAST, `${slug}.txt`);
 export const WD_CACHE = join(CACHE, 'wikidata');
 export const DEFAULT_THRESHOLD = 0.75;
+// The fewest mentions a name needs to be a cast name, unless the book's cast file says otherwise (settings).
 export const MIN_MENTIONS = 2;
+const TIMES = n => (n === 1 ? 'once' : n === 2 ? 'twice' : `${n} times`);
+
+/** A run's settings: the threshold and minMentions the cast file's header holds (a new file: the defaults), a
+    minMentions given to the run (--min-mentions) taking the file's place, so the next run keeps it. */
+export function settings(previous = null, { minMentions } = {}) {
+  const m = minMentions ?? previous?.minMentions ?? MIN_MENTIONS;
+  if (!Number.isInteger(m) || m < 1) throw new Error(`minMentions ${JSON.stringify(m)}: a whole number, 1 or more`);
+  return { threshold: previous?.threshold ?? DEFAULT_THRESHOLD, minMentions: m };
+}
 export const KINDS = ['person', 'place', 'polity', 'battle', 'war', 'organisation', 'work'];
 // How well known an item is: the Wikimedia sites with a page on it (sitelinks), on a log scale, full at about 200.
 // The people and places a classic names are nearly always known across Wikipedias; a namesake with an exact label
@@ -221,8 +235,10 @@ const PAGE_RELATIONS = new Set(['Party', 'Ideology', 'Movement', 'Country', 'Cit
     only this book's cast mentions, the related entities the lake build fetched for those alone (no mentions, and no
     entity that stays relates to them: the Crown of Aragon of Ferdinand of Aragon), and the names the cast gave the
     others. A name the cast found stays the cast's when the lake has learnt it from the cast, so a run after a lake
-    build finds the same cast as the run before it. */
-export function lakeWithoutCast(slug, previous = null, dir = LAKE) {
+    build finds the same cast as the run before it. `keep` lists entities that stay whatever mentions them: the ones
+    the shelf's own decisions name (shelfEntities), which are in the lake because of the shelf, not the cast (the
+    Prince's "Milan" is the Duchy of Milan by decision, and only the Prince's tags mention it). */
+export function lakeWithoutCast(slug, previous = null, dir = LAKE, keep = []) {
   const manifest = JSON.parse(readFileSync(join(dir, 'manifest.json'), 'utf8'));
   const own = new Set((previous?.records || []).flatMap(r => [r.name, ...(r.aliases || [])]).map(nameKey));
   // The lake files a book's mentions under Augmented Books, the reader (registry id neo-classic; "bibliotheca" until November 2026).
@@ -230,9 +246,10 @@ export function lakeWithoutCast(slug, previous = null, dir = LAKE) {
   const all = new Map();
   for (let i = 0; i < manifest.shards.entities; i++) for (const [q, r] of Object.entries(JSON.parse(readFileSync(join(dir, `e/${i}.json`), 'utf8')))) all.set(q, r);
   const related = r => Object.entries(r.rel || {}).filter(([k]) => PAGE_RELATIONS.has(k)).flatMap(([, list]) => list.map(([x]) => x));
-  const gone = new Set([...all].filter(([, r]) => r.mentions?.length && r.mentions.every(mine)).map(([q]) => q));
+  const stay = new Set(keep);
+  const gone = new Set([...all].filter(([q, r]) => !stay.has(q) && r.mentions?.length && r.mentions.every(mine)).map(([q]) => q));
   const kept = new Set([...all].filter(([q, r]) => !gone.has(q) && r.mentions?.length).flatMap(([, r]) => related(r)));
-  for (const q of [...gone]) for (const x of related(all.get(q))) if (all.has(x) && !all.get(x).mentions?.length && !kept.has(x)) gone.add(x);
+  for (const q of [...gone]) for (const x of related(all.get(q))) if (all.has(x) && !all.get(x).mentions?.length && !kept.has(x) && !stay.has(x)) gone.add(x);
   const entities = new Map();
   for (const [q, r] of all) {
     if (gone.has(q)) continue;
@@ -613,7 +630,7 @@ export const order = f => f.ch * 1000 + +String(f.p).split('-')[1].slice(1);
 
 /* ---------- The file and the report ---------- */
 
-export const RULES = 'Names the lake does not know, seen at least twice, resolved against Wikidata. A record at or over the threshold is auto and '
+export const RULES = 'Names the lake does not know, seen at least minMentions times (twice unless the head says otherwise), resolved against Wikidata. A record at or over the threshold is auto and '
   + 'fed to the lake (lake/scripts/adapters.mjs, bibliotheca); under it, review, fed only once a human flips it. Overrides, kept by every run: '
   + '{ "name": "<as in the text>", "qid": "Q…" } (the name means that item: auto, or the decision given with it), { "name", "decision": '
   + '"auto" | "review" | "skip" } (skip: a false positive, never fed), { "qid", "decision": "skip" } (that item under any name), each '
@@ -642,7 +659,7 @@ const span = d => { const a = yearOf(d.born ?? d.founded ?? d.start ?? d.date ??
     (the shelf entry's) marks the book-only names the shelf already gives back. */
 export function report(cast, { wd = null, decisions = {} } = {}) {
   const c = cast.counts, out = [];
-  out.push(`${cast.title}: the cast — ${c.names} names the lake does not know, seen at least twice${wd ? ` (Wikidata: ${wd.requests} requests, ${wd.cached} answers from the cache)` : ''}`);
+  out.push(`${cast.title}: the cast — ${c.names} names the lake does not know, seen at least ${TIMES(cast.minMentions ?? MIN_MENTIONS)}${wd ? ` (Wikidata: ${wd.requests} requests, ${wd.cached} answers from the cache)` : ''}`);
   out.push(`  resolved ${c.resolved} into ${c.entities} records: ${c.auto} auto (fed to the lake), ${c.review} review (fed once a human flips them); ${c.unresolved} unresolved; ${c.skipped} skipped by the overrides`);
   out.push(`  threshold ${cast.threshold}; ${cast.overrides.length} override${cast.overrides.length === 1 ? '' : 's'}; era ${fmtYear(cast.era[0])}–${fmtYear(cast.era[1])}, names bound to ${fmtYear(cast.bound.text)} (${fmtYear(cast.bound.notes)} for a name only a note uses)`);
   const line = r => `  ${r.confidence.toFixed(2)}  ${r.qid.padEnd(10)} ${String(r.type).padEnd(12)} ${span(r.dates).padEnd(11)} ${`${r.name} (${r.mentions})${r.aliases.length ? ` + ${r.aliases.join(', ')}` : ''}`.slice(0, 46).padEnd(47)} ${r.label}${r.description ? ` — ${r.description}` : ''}`.slice(0, 190);
@@ -677,20 +694,26 @@ export function castDecisions(decisions = {}, { previous = null, overrides = [] 
   return Object.fromEntries(Object.entries(decisions || {}).filter(([k, v]) => /^Q\d+$/.test(k) || !fed.has(v)));
 }
 
+/** The entities a set of decisions names (a string sent to an entity): what lakeWithoutCast keeps in the lake. */
+export function shelfEntities(decisions = {}) {
+  return [...new Set(Object.entries(decisions || {}).filter(([k, v]) => !/^Q\d+$/.test(k) && /^Q\d+$/.test(v || '')).map(([, v]) => v))];
+}
+
 /** Makes a book's cast (the steps in the header) and writes the cast file and its report. Returns { cast, text }. */
-export async function makeCast(slug, { refresh = false, offline = false, log = console.log } = {}) {
+export async function makeCast(slug, { refresh = false, offline = false, minMentions: given, log = console.log } = {}) {
   const entry = shelfEntry(slug), book = readBook(slug);
   const path = castPath(slug), previous = existsSync(path) ? JSON.parse(readFileSync(path, 'utf8')) : null;
-  const threshold = previous?.threshold ?? DEFAULT_THRESHOLD, overrides = previous?.overrides || [];
-  const index = buildAliasIndex(lakeWithoutCast(slug, previous), { decisions: castDecisions(entry.decisions, { previous, overrides }) });
+  const { threshold, minMentions } = settings(previous, { minMentions: given }), overrides = previous?.overrides || [];
+  const decisions = castDecisions(entry.decisions, { previous, overrides });
+  const index = buildAliasIndex(lakeWithoutCast(slug, previous, LAKE, shelfEntities(decisions)), { decisions });
   const year = entry.work.published, era = [...entry.era];
   const bound = { text: Math.max(era[1], year), notes: year };
   const common = commonWords(book);
-  const names = extractNames(book, index, { year, common });
+  const names = extractNames(book, index, { year, minMentions, common });
   // The strings that tag something in the book now (with the lake less the cast), for the hazards.
   const termStrings = new Map(), caseOf = bookCounts(book);
   for (const c of book.chapters) for (const p of c.paragraphs) for (const t of tagText(p.text, index, { year, counts: caseOf })) termStrings.set(fold(clean(p.text.slice(t.s, t.e))), t.qid);
-  log(`${entry.title}: ${names.length} names the lake does not know, seen at least twice; asking Wikidata (cached in ${WD_CACHE.slice(ROOT.length).replace(/\\/g, '/')})`);
+  log(`${entry.title}: ${names.length} names the lake does not know, seen at least ${TIMES(minMentions)}; asking Wikidata (cached in ${WD_CACHE.slice(ROOT.length).replace(/\\/g, '/')})`);
   const wd = wikidata({ refresh, offline, log });
   const found = new Map();
   for (const [i, n] of names.entries()) {
@@ -718,7 +741,7 @@ export async function makeCast(slug, { refresh = false, offline = false, log = c
   });
   const { records, skipped, unresolved, counts } = decide(resolved, { threshold, common, termStrings });
   const cast = {
-    slug, title: entry.title, author: entry.author.name, year, era, bound, generated: new Date().toISOString(), threshold, rules: RULES, counts,
+    slug, title: entry.title, author: entry.author.name, year, era, bound, generated: new Date().toISOString(), threshold, minMentions, rules: RULES, counts,
     overrides, records, skipped, unresolved,
   };
   mkdirSync(CAST, { recursive: true });
@@ -732,8 +755,9 @@ export async function makeCast(slug, { refresh = false, offline = false, log = c
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const args = process.argv.slice(2), slug = args.find(a => !a.startsWith('--'));
-  if (!slug) { console.error('usage: node bibliotheca/scripts/cast.mjs <slug> [--refresh] [--offline]'); process.exit(2); }
-  const { text, cast } = await makeCast(slug, { refresh: args.includes('--refresh'), offline: args.includes('--offline') });
+  if (!slug) { console.error('usage: node bibliotheca/scripts/cast.mjs <slug> [--refresh] [--offline] [--min-mentions=N]'); process.exit(2); }
+  const mm = args.find(a => a.startsWith('--min-mentions='));
+  const { text, cast } = await makeCast(slug, { refresh: args.includes('--refresh'), offline: args.includes('--offline'), minMentions: mm ? +mm.split('=')[1] : undefined });
   console.log(text);
   console.log(`wrote ${castPath(slug).slice(ROOT.length).replace(/\\/g, '/')} (${cast.records.length} records) and ${reportPath(slug).slice(ROOT.length).replace(/\\/g, '/')}`);
   console.log(`next: node lake/scripts/build.mjs --only bibliotheca, then node bibliotheca/scripts/tag-terms.mjs ${slug}`);

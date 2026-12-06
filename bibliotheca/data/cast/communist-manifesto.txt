@@ -1,0 +1,233 @@
+Manifesto of the Communist Party: the cast — 147 names the lake does not know, seen at least once (Wikidata: 0 requests, 1231 answers from the cache)
+  resolved 44 into 39 records: 37 auto (fed to the lake), 2 review (fed once a human flips them); 61 unresolved; 42 skipped by the overrides
+  threshold 0.75; 78 overrides; era 1847–1888, names bound to 1888 (1848 for a name only a note uses)
+
+Auto: fed to the lake: 37
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.83  Q46        place                    European (9) + Europe, Continent                Europe — terrestrial continent located in north-western Eurasia
+  0.84  Q84        place        47–         London (6)                                      London — capital and largest city of England and the United Kingdom
+  0.42  Q193974    null                     Chartists (2)                                   Chartism — British political movement
+  0.73  Q365       place                    Cologne (2)                                     Cologne — most populous city in North Rhine-Westphalia, Germany
+  0.68  Q339624    work         1845–       Condition of the Working Class (2) + Working C  The Condition of the Working Class in England in 1844 — non-fiction work by Friedrich Engels
+  0.50  Q3962164   work         1846–       Misère (2) + Philosophie                        The System of Economic Contradictions, or The Philosophy of Poverty — essay by Pierre-Joseph Proud
+  0.65  Q60        polity       1624–       New York (2)                                    New York City — most populous city in the United States
+  0.79  Q90        place        300 BC–     Paris (2)                                       Paris — capital and most populous city in France
+  0.57  Q189714    person       1760–1797   Baboeuf (1)                                     François-Noël Babeuf — French political agitator and journalist (1760-1797)
+  0.70  Q239       place                    Brussels (1)                                    Brussels — municipality in the Brussels-Capital Region and capital of Belgium
+  0.77  Q289478    person       1788–1856   Cabet (1)                                       Étienne Cabet — French philosopher (1788–1856)
+  0.85  Q99        polity       1850–       California (1)                                  California — state of the United States of America
+  0.44  Q4092      place                    Cape (1)                                        Cape of Good Hope — headland of Cape Peninsula, South Africa
+  0.54  Q3047072   work         1871–       Civil War (1)                                   The Civil War in France — 1871 political pamphlet by Karl Marx
+  0.73  Q16869     place        330–1922    Constantinople (1)                              Constantinople — capital of the Eastern Roman, Latin and Ottoman Empires, currently Istanbul, Turk
+  0.82  Q1748      place        1167–       Copenhagen (1)                                  Copenhagen — capital and largest city of Denmark
+  0.54  Q31487     place                    Cracow (1)                                      Kraków — capital city of Lesser Poland Voivodeship in southern Poland
+  0.60  Q13222423  organisation             French Legitimists (1)                          Legitimists — political mouvement in France
+  0.78  Q1396742   person       1817–1897   George Julian Harney (1)                        George Julian Harney — British activist (1817-1897)
+  0.57  Q215808    person       1808–1871   Germany of Weitling (1)                         Wilhelm Weitling — German-American socialist (1808–1871)
+  0.66  Q157324    person       1787–1874   Guizot (1)                                      François Guizot — French historian, orator and statesman (1787–1874)
+  0.62  Q77015     person       1792–1866   Haxthausen (1)                                  August von Haxthausen — German agriculturalist, economist, lawyer, and folk song collector (1792–1
+  0.63  Q75784     person       1825–1864   Lassalle (1)                                    Ferdinand Lassalle — German jurist and socialist (1825–1864)
+  0.63  Q1382222   person       1807–1874   Ledru-Rollin (1)                                Alexandre Auguste Ledru-Rollin — French politician (1807-1874)
+  0.79  Q355112    person       1811–1882   Louis Blanc (1)                                 Louis Blanc — French politician and historian (1811-1882)
+  0.48  Q78126     person       1790–1872   Maurer (1)                                      Georg Ludwig von Maurer — German historian and politician (1790-1872)
+  0.67  Q45662     person       1773–1859   Metternich (1)                                  Klemens von Metternich — Austrian diplomat, foreign minister and Chancellor (1773–1859)
+  0.51  Q5702747   person       1818–1860   Miss Helen Macfarlane (1)                       Helen Macfarlane — Scottish Chartist Journalist and Marxist (1818–1860)
+  0.57  Q313458    person       1818–1881   Morgan (1)                                      Lewis H. Morgan — American anthropologist (1818–1881)
+  0.65  Q19551496  person       1838–1911   Samuel Moore (1)                                Samuel Moore — translator
+  0.71  Q5428      place                    Siberia (1)                                     Siberia — geographical region of Russia comprising North Asia
+  0.56  Q124073    person       1773–1842   Sismondi (1)                                    Jean Charles Léonard de Sismondi — Swiss economist and historian (1773-1842)
+  0.75  Q23051     place        1158–       Swansea (1)                                     Swansea — city in Wales
+  0.72  Q909656    polity                   Third Estate (1)                                Third Estate — one of the three main social strata of medieval and early modern Europe
+  0.59  Q21812825  person       1809–1899   Truelove (1)                                    Edward Truelove — English radical publisher and freethinker
+  0.58  Q234980    person       1849–1919   Vera Zasulitch (1)                              Vera Zasulich — Russian revolutionary, editor (1849-1919)
+  0.67  Q8058095   organisation             Young England (1)                               Young England — former political group
+
+Review: not fed until a human flips them (overrides): 2
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.36  Q3073993   person       1859–1932   Florence K (2) + Wischnewetzky                  Florence Kelley — American activist (1859–1932)
+        override: Florence Kelley (1859–1932), “Translated by Florence K. Wischnewetzky” (Engels’s note to the preface); she stays under review, not fed: the note is Engels’s of 1888, but the cast bounds a name only a note uses by the work’s year, 1848, and she was born in 1859 (but first dated 1859, after 1848); only the start of its name matches; first dated 1859, after 1848; 21 sitelinks; 1 mention; no other candidate; noted: only the start of its name matches; also as Wischnewetzky (1)
+  0.37  Q1197765   work         1884–       Ursprung (1)                                    The origin of the family, private property and the state — book by Friedrich Engels
+        override: Engels’s “Der Ursprung der Familie, des Privateigenthums und des Staats,” 2nd edit., Stuttgart, 1886 (his note to Section I); it stays under review, not fed, since the cast bounds a name only a note uses by the work’s year, 1848, and the book is of 1884 (but dated 1884, after 1848); only the start of its name matches; dated 1884, after 1848; 31 sitelinks; 1 mention; no other candidate; noted: only the start of its name matches; a one-word name for an item known to 31 sites
+
+Book-only names: 12, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "European": 'Q46', // Europe (in the shelf)
+  "Continent": 'Q46', // Europe (in the shelf)
+  "New York": 'Q60', // New York City (in the shelf)
+  "Cape": 'Q4092', // Cape of Good Hope (in the shelf)
+  "Maurer": 'Q78126', // Georg Ludwig von Maurer (in the shelf)
+  "Morgan": 'Q313458', // Lewis H. Morgan (in the shelf)
+  None proposed for 6, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "Condition of the Working Class" (Q339624 The Condition of the Working Class in England in 1844): Engels’s “Condition of the Working Class in England” (the preface), The Condition of the Working Class in England in 1844; the words are never fed: the shelf tags the whole title, and this record brings the work into the lake
+    "Working Class" (Q339624 The Condition of the Working Class in England in 1844): the same work in Engels’s note to the preface, “The condition of the Working Class in England in 1844”, which the shelf tags whole
+    "Misère" (Q3962164 The System of Economic Contradictions, or The Philosophy of Poverty): the last word of “Proudhon’s Philosophie de la Misère” (Section III), his Système des contradictions économiques, ou Philosophie de la misère (1846), not Marx’s reply, The Poverty of Philosophy; the bare word is never tagged or fed: the shelf tags the whole title, and this record brings the work into the lake
+    "Philosophie" (Q3962164 The System of Economic Contradictions, or The Philosophy of Poverty): the first word of the same title, “Philosophie de la Misère” (see Misère)
+    "Civil War" (Q3047072 The Civil War in France): the first words of “The Civil War in France” (the preface’s citation of the Address of the General Council, London, Truelove, 1871): Marx’s pamphlet, not the American Civil War; the bare words are never fed: the lake tags the whole title by the item’s own label
+    "Germany of Weitling" (Q215808 Wilhelm Weitling): “in France of Cabet, and in Germany of Weitling” (the preface): the name finder joins the run through “of”, and the record brings Wilhelm Weitling (1808–1871) into the lake; the phrase is never fed, and the shelf tags “Weitling” alone
+
+Skipped by the overrides: 42
+  "French" (21) → Q30971 French Polynesia: the adjective and the language, 21 times (“the French revolution of February 24”, “A French translation”, “French radicals”): no one entity, and not French Polynesia
+  "America" (8) → Q828 Americas: the continent three times (“The discovery of America”, “the colonization of America”) and the United States four (“brought out in America”, “the Agrarian Reformers in America”): the text gives the one name to both, so it is tagged with neither
+  "English" (6) → Q34640 English Channel: the language and the adjective (“The first English translation”, “the English reform agitation”), not the English Channel
+  "Danish" (3) → Q756617 Kingdom of Denmark: the language (“A Danish and a Polish edition”, “Danish languages”), not the Kingdom of Denmark
+  "Unions" (3) → Q224922 Unionskirche: the English “Trades’ Unions” (the preface, Section I), not a church
+  "Chinese" (2) → Q8733 Qing dynasty: an adjective, “The East Indian and Chinese markets”, “all Chinese walls” (Section I): a figure and a market, not the Qing dynasty
+  "Gospel" (2) → Q34274 Gospel: a figure, “the new social Gospel” (Section III), not the gospels of the Bible
+  "New Jerusalem" (2) → Q622633 Nampa: a figure, “the social New Jerusalem”, “duodecimo editions of the New Jerusalem” (Section III), not a city in Idaho
+  "October" (2) → Q116476883 October: the month (“tried in October, 1852”, “from October 4”)
+  "American" (1) → Q11268 United States Congress: an adjective, “his American Communist colony” (Engels’s note to Section III), not the United States Congress
+  "Armenian" (1) → Q683724 Armenian Apostolic Church: the language, “An Armenian translation” (the preface), not the Armenian Church
+  "British" (1) → Q6373 British Museum: an adjective, “The wealthier British aristocracy” (Engels’s note to Section III), not the British Museum
+  "Claflin" (1) → Q2666670 Claflin: a word of the same title, “Woodhull and Claflin’s Weekly”, not a town in Kansas
+  "Clerical" (1) → Q177826 clergy: an adjective, “Clerical Socialism with Feudal Socialism” (Section III)
+  "Confiscation" (1) → Q24049360 Ecclesiastical confiscations of Mendizábal: the first word of a measure, “4. Confiscation of the property of all emigrants and rebels” (Section II)
+  "Congress" (1) → Q11268 United States Congress: “a Congress of the League, held in London in November, 1847” (the preface): a meeting of the Communist League, which the shelf tags as “League”; not the United States Congress
+  "Conservation" (1) → Q473972 protected area: a sentence’s first word, “Conservation of the old modes of production” (Section I)
+  "Continental" (1) → Q48 Asia: an adjective in a quotation, “Continental Socialism has lost its terrors for us” (the preface)
+  "Czar" (1) → Q16869 Constantinople: a title, “Pope and Czar, Metternich and Guizot” (the opening): the text names no man
+  "East" (1) → Q77 Uruguay: “the East on the West” and “The East Indian … markets” (Section I): a quarter of the world, not Uruguay
+  "Familie" (1) → Q25295 language family: a word of Engels’s title “Der Ursprung der Familie, des Privateigenthums und des Staats” (see Ursprung), not language families
+  "Flemish" (1) → Q1950513 Royal Flemish Theatre: the language, “English, French, German, Italian, Flemish and Danish languages” (the opening)
+  "Freeman" (1) → Q18911874 Freeman Marius O'Donoghue: a sentence’s first word, “Freeman and slave, patrician and plebeian” (Section I)
+  "Gens" (1) → Q899409 gens: the Roman clan as a kind, “the true nature of the Gens and its relation to the Tribe” (Engels’s note to Section I): an idea, which the cast does not feed
+  "Icaria" (1) → Q209576 Icaria: Cabet’s imagined commonwealth, “Icaria was the name given by Cabet to his Utopia”, and “Little Icaria” (Section III and Engels’s note), not the Greek island
+  "Justice" (1) → Q105985 judiciary: one of the “eternal truths, such as Freedom, Justice, etc.” (Section II): an idea, not the judiciary
+  "Mother Church" (1) → Q14549937 Mother Church of Erice: “monastic life and Mother Church” (Section III): the Church as a figure, not a church in Sicily
+  "Parisian" (1) → Q7137461 Parisian: an adjective, “the Parisian insurrection of June, 1848” (the preface), not a department store
+  "Polish" (1) → Q172107 Polish–Lithuanian Commonwealth: the language, “A Danish and a Polish edition” (the preface)
+  "Pope" (1) → Q33923 Saint Peter: a title, “Pope and Czar” (the opening): the text names no man, and not Saint Peter
+  "President" (1) → Q34296 Woodrow Wilson: the unnamed president of the Trades’ Unions’ congress “last year at Swansea” (the preface), not Woodrow Wilson
+  "Reforme" (1) → Q101849 Reformed Christianity: the Paris daily La Réforme, “in the daily press by the Reforme” (Engels’s note to Section IV): a newspaper, which the cast does not feed
+  "Republican" (1) → Q7270 republic: a word of the title “Red Republican” (Harney’s paper) and “the Democratic or Republican party” (Engels’s note to Section IV): neither is the form of government
+  "Russian" (1) → Q34266 Russian Empire: the language, “The first Russian translation” (the preface)
+  "Social-Democrats" (1) → Q212101 Social Democrats: the French party of 1848 of Ledru-Rollin and Louis Blanc (Section IV and its note), not the Danish party of 1871; Wikidata’s search offered no item for it
+  "Spanish" (1) → Q24049360 Ecclesiastical confiscations of Mendizábal: the language, “a Spanish version” (the preface)
+  "Staats" (1) → Q170109 Berlin State Library: the last word of the same title (see Ursprung), not a library
+  "Teutonic" (1) → Q48189 Teutonic Order: an adjective, “all Teutonic races” (Engels’s note to Section I), not the Teutonic Order
+  "Trades" (1) → Q634009 Trades: a word of “Trades’ Unions” (Section I), not a commune in the Rhône
+  "Tribe" (1) → Q1061126 Tribehou: “the Gens and its relation to the Tribe” (Engels’s note to Section I): an idea, not a commune in Manche
+  "West" (1) → Q134411 West Azerbaijan Province: “the East on the West” (Section I): a quarter of the world, not Cape Town
+  "Woodhull" (1) → Q3626269 Woodhull: a word of the title “Woodhull and Claflin’s Weekly” (the preface): a newspaper, which the cast does not feed
+
+Unresolved: 61
+  "German" (25): no candidate fits: Q16957 East Germany (first dated 1949, after 1888); Q183 Germany (first dated 1949, after 1888); Q189266 Eastern Front (first dated 1941, after 1888)
+        c00-p02: … workingmen’s association, first exclusively [German], later on international, and, under the poli…
+  "Hence" (4): no candidate fits: Q138569371 Hence (undated and little known (0 sitelinks): a namesake); Q5713089 Henceforward... (undated and little known (1 sitelinks): a namesake); Q114403004 Hence J M Verhagen (undated and little known (0 sitelinks): a namesake)
+        c01-p35: …ily acquired knack, that is required of him. [Hence], the cost of production of a workman is rest…
+  "February" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p02: … a few weeks before the French revolution of [February] 24. A French translation was brought out in …
+  "Utopian" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p07: …n the one hand, the adherents of the various [Utopian] systems: Owenites in England, Fourierists in…
+  "Critical-Utopian" (2): Wikidata has no item of that name
+        c03-p51: 3. [CRITICAL-UTOPIAN] SOCIALISM AND COMMUNISM.
+  "English Trades" (2): Wikidata has no item of that name
+        c00-p04: …ogramme broad enough to be acceptable to the [English Trades]’ Unions, to the followers of Proudhon in Fra…
+  "Fourierists" (2): Wikidata has no item of that name
+        c00-p07: …arious Utopian systems: Owenites in England, [Fourierists] in France, both of them already reduced to t…
+  "January" (2): no candidate fits: Q223786 January Jones (first dated 1978, after 1888); Q117454349 January (undated and little known (0 sitelinks): a namesake)
+        c00-p02: …ical party programme. Drawn up in German, in [January], 1848, the manuscript was sent to the printe…
+  "June" (2): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c00-p02: …in Paris, shortly before the insurrection of [June], 1848. The first English translation, by Mis…
+  "Le Socialiste" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p06: …is English version a French one was made in “[Le Socialiste]” of New York. Since then at least two more E…
+  "Modern Industry" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p12: …place of manufacture was taken by the giant, [Modern Industry], the place of the industrial middle class, b…
+  "November" (2): no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)
+        c00-p02: … a Congress of the League, held in London in [November], 1847, Marx and Engels were commissioned to …
+  "Owenites" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p07: …he adherents of the various Utopian systems: [Owenites] in England, Fourierists in France, both of t…
+  "Reactionists" (2): Wikidata has no item of that name
+        c01-p21: …l display of vigor in the middle ages, which [Reactionists] so much admire, found its fitting complement…
+  "Thereupon" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p12: …rising. Even manufacture no longer sufficed. [Thereupon] steam and machinery revolutionized industria…
+  "Address of the General Council" (1): Wikidata has no item of that name
+        c00-p12: …wn purposes.’ (See ‘The Civil War in France; [Address of the General Council] of the International Workingmen’s Associatio…
+  "Agrarian Reformers" (1): Wikidata has no item of that name
+        c04-p01: …es, such as the Chartists in England and the [Agrarian Reformers] in America.
+  "Alienation of Humanity" (1): Wikidata has no item of that name
+        c03-p29: … the economic functions of money they wrote “[Alienation of Humanity],” and beneath the French criticism of the bo…
+  "Catholic Saints" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p29: …ell known how the monks wrote silly lives of [Catholic Saints] over the manuscripts on which the classical …
+  "Central Board" (1): no candidate fits: Q2944404 Central Board of Film Certification (first dated 1951, after 1888); Q5060462 Central Board of Film Censors (undated and little known (4 sitelinks): a namesake); Q5060458 Central Board of Education, Ajmer, Delhi (first dated 1957, after 1888)
+        c00-p03: …own. Thus the Prussian police hunted out the [Central Board] of the Communist League, then located in Col…
+  "Democratic Socialists" (1): no candidate fits: Q164182 Democratic Socialists of America (first dated 1982, after 1888); Q8058060 Young Democratic Socialists of America (undated and little known (4 sitelinks): a namesake); Q1186331 Democratic Socialists (first dated 1982, after 1888)
+        c04-p04: …consists of antagonistic elements, partly of [Democratic Socialists], in the French sense, partly of radical bour…
+  "Dethronement of the Category of the General" (1): Wikidata has no item of that name
+        c03-p29: …criticism of the bourgeois State they wrote “[Dethronement of the Category of the General],” and so forth.
+  "East Indian" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p10: …fresh ground for the rising bourgeoisie. The [East Indian] and Chinese markets, the colonization of Ame…
+  "English Restoration" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-n04: [1] Not the [English Restoration] 1660 to 1689, but the French Restoration 181…
+  "Exoduses" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p21: …expeditions that put in the shade all former [Exoduses] of nations and crusades.
+  "France of Cabet" (1): Wikidata has no item of that name
+        c00-p07: …g class to produce the Utopian Communism, in [France of Cabet], and in Germany of Weitling. Thus, Socialism…
+  "French Restoration" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-n04: …he English Restoration 1660 to 1689, but the [French Restoration] 1814 to 1830.
+  "French Socialist" (1): no candidate fits: Q170972 Socialist Party (first dated 1969, after 1888); Q3366757 French Socialist Party (undated and little known (4 sitelinks): a namesake); Q2379359 French Socialist Party (first dated 1902, after 1888)
+        c03-p31: The [French Socialist] and Communist literature was thus completely…
+  "German Science" (1): no candidate fits: Q3630988 science and technology in Germany (undated and little known (10 sitelinks): a namesake); Q95757864 Jacob Beautemps (first dated 1993, after 1888)
+        c03-p30: …d “Philosophy of Action,” “True Socialism,” “[German Science] of Socialism,” “Philosophical Foundation of …
+  "Gothic" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p21: …sing Egyptian pyramids, Roman aqueducts, and [Gothic] cathedrals; it has conducted expeditions tha…
+  "Hard-won" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p15: [Hard-won], self-acquired, self-earned property! Do you…
+  "Holy Water" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p15: …other Church? Christian Socialism is but the [Holy Water] with which the priest consecrates the heart-…
+  "Home Colonies" (1): Wikidata has no item of that name
+        c03-p63: …ng isolated “phalansteres,” of establishing “[Home Colonies],” of setting up a “Little Icaria”[3]—duodeci…
+  "Italian" (1): no candidate fits: Q38 Italy (first dated 1946, after 1888)
+        c00-p23: …be published in the English, French, German, [Italian], Flemish and Danish languages.
+  "July" (1): no candidate fits: Q16183076 July (first dated 1980, after 1888)
+        c03-p03: …urgeois society. In the French revolution of [July], 1830, and in the English reform agitation, …
+  "Kolokol" (1): no candidate fits: Q3802770 Kolokol (undated and little known (6 sitelinks): a namesake); Q25020124 Kolokoloang Island (undated and little known (2 sitelinks): a namesake)
+        c00-p06: …ade by Bakounine, was published at Herzen’s “[Kolokol]” office in Geneva, about 1863; a second one,…
+  "Lassalleanism" (1): Wikidata has no item of that name
+        c00-p04: …d found them in 1864. Proudhonism in France, [Lassalleanism] in Germany, were dying out, and even the con…
+  "Lassalleans" (1): Wikidata has no item of that name
+        c00-p04: …France, Belgium, Italy and Spain, and to the [Lassalleans][1] in Germany. Marx, who drew up this progra…
+  "Little Icaria" (1): Wikidata has no item of that name
+        c03-p63: …tablishing “Home Colonies,” of setting up a “[Little Icaria]”[3]—duodecimo editions of the New Jerusalem,…
+  "Meantime" (1): no candidate fits: Q116205573 Meantime (dated 2022, after 1888); Q6804100 Meantime (dated 2012, after 1888); Q6804103 Meantime Brewery (first dated 2000, after 1888)
+        c01-p12: [Meantime] the markets kept ever growing, the demand ev…
+  "Middle-class Radicals" (1): Wikidata has no item of that name
+        c00-p03: …, and to the position of extreme wing of the [Middle-class Radicals]. Wherever independent proletarian movements …
+  "Nevertheless" (1): no candidate fits: Q130281508 Tesseracts Twenty-One (dated 2018, after 1888)
+        c02-p72: [Nevertheless] in the most advanced countries the following…
+  "OR BOURGEOIS" (1): Wikidata has no item of that name
+        c03-p42: 2. CONSERVATIVE [OR BOURGEOIS] SOCIALISM.
+  "Petty Bourgeois" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p16: (b) [Petty Bourgeois] Socialism.
+  "Philosophical Foundation" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p30: … Socialism,” “German Science of Socialism,” “[Philosophical Foundation] of Socialism,” and so on.
+  "Philosophy of Action" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p30: …he French historical criticisms they dubbed “[Philosophy of Action],” “True Socialism,” “German Science of Socia…
+  "Practical Reason" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p26: …ution were nothing more than the demands of “[Practical Reason]” in general, and the utterances of the will …
+  "Precisely" (1): no candidate fits: Q7239510 Precisely (undated and little known (1 sitelinks): a namesake); Q7662279 Precisely (first dated 1968, after 1888)
+        c02-p29: …ith intending to do away with your property. [Precisely] so: that is just what we intend.
+  "Prison Reform" (1): no candidate fits: Q7245758 Prison Reform Trust (first dated 1981, after 1888)
+        c03-p49: …uties: for the benefit of the working class. [Prison Reform]: for the benefit of the working class. This …
+  "Privateigenthums" (1): Wikidata has no item of that name
+        c01-n03: …ssolution in: “Der Ursprung der Familie, des [Privateigenthums] und des Staats,” 2nd edit., Stuttgart, 1886.
+  "Protective Duties" (1): Wikidata has no item of that name
+        c03-p49: …Trade: for the benefit of the working class. [Protective Duties]: for the benefit of the working class. Priso…
+  "Proudhonism" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p04: …ent men from what it had found them in 1864. [Proudhonism] in France, Lassalleanism in Germany, were dy…
+  "Red Republican" (1): no candidate fits: Q21008773 Red Republican Party (first dated 1976, after 1888); Q7304784 Red Republicans (undated and little known (0 sitelinks): a namesake)
+        c00-p02: …farlane, appeared in George Julian Harney’s “[Red Republican],” London, 1850. A Danish and a Polish editio…
+  "Réformistes" (1): no candidate fits: Q3454797 Reformists of Vojvodina (first dated 1990, after 1888)
+        c03-p66: … respectively, oppose the Chartists and the “[Réformistes].”
+  "Social-Democracy" (1): no candidate fits: Q212101 Social Democrats (first dated 1871, after 1848); Q980083 Social Democracy of Poland (first dated 2004, after 1848); Q967759 Social Democracy of the Kingdom of Poland and Lithuania (first dated 1893, after 1848)
+        c04-n03: … the daily press by the Reforme. The name of [Social-Democracy] signified, with these its inventors, a secti…
+  "Socialdemokratisk Bibliothek" (1): Wikidata has no item of that name
+        c00-p06: …882. A new Danish edition is to be found in “[Socialdemokratisk Bibliothek],” Copenhagen, 1885; a fresh French translati…
+  "Socialist Literature" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p06: …ad, the most international production of all [Socialist Literature], the common platform acknowledged by million…
+  "Ultimately" (1): no candidate fits: Q122765794 Ultimately, power stems from below (first dated 2018, after 1888)
+        c03-p23: [Ultimately], when stubborn historical facts had disperse…
+  "Utopia" (1): no candidate fits: Q21042749 Utopia (undated and little known (1 sitelinks): a namesake); Q745835 Utopia (dated 2003, after 1848)
+        c03-n64: …r; Icaria was the name given by Cabet to his [Utopia] and, later on, to his American Communist col…
+  "Utopias" (1): no candidate fits: Q121535182 Utopías (undated and little known (2 sitelinks): a namesake); Q105516044 Utopiastadt (undated and little known (3 sitelinks): a namesake); Q126094023 Utopías del 68. De París y Praga a China y México (undated and little known (0 sitelinks): a namesake)
+        c03-p63: … of experimental realization of their social [Utopias], of founding isolated “phalansteres,” of est…
+  "Weekly" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p06: …ion was published in “Woodhull and Claflin’s [Weekly].” From this English version a French one was…

@@ -1064,6 +1064,31 @@ export const SHELF = [
       // the Republic of Geneva (1534 to 1815, its entry) the lake has under the word (the re-tag after VM's canon list,
       // 25 November 2026).
       Geneva: null,
+      // The book itself: its heading, and "the Manifesto" fourteen times in the preface, always this one.
+      'Manifesto of the Communist Party': 'Q40591', Manifesto: 'Q40591',
+      // The ideas the Master Index has that the book names by their adherents or an adjective (BI-18, 6 December 2026):
+      // "the Communists" (23), "the Communist" party, literature and revolution, "Communistic" are communism's; "Socialists"
+      // socialism's; "Christian Socialism" and "the Utopian Communism" of Cabet and Weitling (the preface) the entries of their
+      // names; the bare "Christian" ("Christian ideas", "Christian asceticism") Christianity's. "The Congress of the League"
+      // and "the League was formally dissolved" (the preface) are the Communist League.
+      Communists: 'Q6186', Communist: 'Q6186', Communistic: 'Q6186', Socialists: 'Q7272',
+      'Christian Socialism': 'Q739609', 'Utopian Communism': 'Q192447', Christian: 'Q5043', League: 'Q642562',
+      // "The Prussian police" of 1852 and "the Prussian bourgeoisie" are the Kingdom of Prussia's; "Egyptian pyramids, Roman
+      // aqueducts" (Section I) ancient Egypt's and ancient Rome's.
+      Prussian: 'Q27306', Egyptian: 'Q11768', Roman: 'Q1747689',
+      // The book's own names for people and works its cast feeds the lake without them ("local" in the cast's overrides,
+      // bibliotheca/data/cast/communist-manifesto.json): New York, the city of the translation of 1872 (Smith's New York is
+      // the colony); the Cape of Good Hope ("the rounding of the Cape"); Europe as "European" and "the Continent"; Maurer
+      // and Morgan of Engels's note to Section I; Weitling, whom the name finder reads only inside "Germany of Weitling";
+      // and two titles tagged whole, never by their words: Proudhon's Philosophie de la Misère (1846) and Engels's
+      // Condition of the Working Class in England, as the preface and its note cite it. Engels's signature in capitals
+      // under the preface goes to him, whom the lake has already.
+      'FREDERICK ENGELS': 'Q34787', 'New York': 'Q60', Cape: 'Q4092', European: 'Q46', Continent: 'Q46',
+      Maurer: 'Q78126', Morgan: 'Q313458', Weitling: 'Q215808',
+      // Vera Zasulich, born in 1849, whose translation of 1882 the preface of 1888 names: the tagger's era rule (the work's
+      // year, 1848) passes over a later person named short of her full name, as the translation spells her.
+      'Vera Zasulitch': 'Q234980',
+      'Philosophie de la Misère': 'Q3962164', 'Condition of the Working Class in England': 'Q339624', 'condition of the Working Class in England in 1844': 'Q339624',
     },
   },
   bohmBawerk({
@@ -1265,6 +1290,13 @@ export const SHELF = [
     decisions: {
       ...untag(...LATER_STATES),
       Menger: 'Q84177', Smith: 'Q9381',
+      // The signature in capitals (Section IX), which the lake has only as Carl Menger; "the Roman jurists" (Section II),
+      // named with Plato and Aristotle as holding money a creation of the state, are ancient Rome's.
+      'KARL MENGER': 'Q84177', Roman: 'Q1747689',
+      // The translator in the closing line, "Translated by CAROLINE A. FOLEY, M.A.", Caroline Rhys Davids as she became,
+      // whom the book's cast feeds the lake without either half of the name ("local" in its overrides,
+      // bibliotheca/data/cast/origin-of-money.json): tagged as the whole name, never by its halves.
+      'CAROLINE A. FOLEY': 'Q622047',
     },
   },
   /* Böhm-Bawerk's Zum Abschluss des Marxschen Systems (1896), his essay on the third volume of Marx's Capital, in Alice M.
@@ -1744,6 +1776,26 @@ export const SHELF = [
       'Böhm-Bawerk': 'Q311535', Menger: 'Q84177', Smith: 'Q9381', Ricardo: 'Q160270', Marx: 'Q9061', Malthus: 'Q13526',
       // Jevons's "paper before the British Association" is no material; Walras's Éléments are not Euclid's
       ...untag('paper', 'Éléments', 'Elements'),
+      // The book's own forms of men and things the lake has (the cast of 6 December 2026): "the classical theory of Mill"
+      // and "Cairnes's attack on Mill" (John Stuart Mill); "Marshall, Principles of Economics" and "Marshall's
+      // Principles" in Smart's notes (Alfred Marshall); "the mathematician Daniel Bernoulli … Bernoulli maintains";
+      // Proudhon's antinomy of value; the Phoenicians of the fable of glass; "European consumption"; the editor's
+      // signature in capitals; the school the editor's preface names four times, whose lake entry is "Austrian school".
+      Mill: 'Q50020', Marshall: 'Q13529', Bernoulli: 'Q122366', Proudhon: 'Q5749', Phoenicians: 'Q41642', European: 'Q46',
+      'WILLIAM SMART': 'Q8018517', 'Austrian School': 'Q203411',
+      // Smart's "Professor Wieser", three times: the cast, which reads the book without its own entities, sees the whole
+      // name, and the reader, which tags "Wieser", would leave "Professor" standing alone
+      'Professor Wieser': 'Q84482',
+      // Menger's Grundsätze as note 4 spells it (the lake's alias has the later spelling, Volkswirtschaftslehre), and
+      // Böhm-Bawerk's Geschichte und Kritik der Capitalzinstheorien (1884), "translated as Capital and Interest"; the
+      // bare words of either title are never tagged.
+      'Grundsätze der Volkswirthschaftslehre': 'Q4338113', 'Geschichte und Kritik der Capitalzinstheorien': 'Q4212911',
+      // Smart's note of 1893 cites Marshall's Principles of Economics (1890), whose words the lake gives to Menger's
+      // Grundsätze (its English title); Marshall's book is after the book's own year, so the cast cannot feed it.
+      ...untag('Principles of Economics'),
+      // the cast's local names (the overrides' notes say who each is)
+      Sax: 'Q85337', Conrad: 'Q86753', Senior: 'Q687552', Pierson: 'Q1375247', Torrens: 'Q1346375', Faust: 'Q332885',
+      PRAG: 'Q1085', GLASGOW: 'Q4093', Cairnes: 'Q324037',
     },
   },
 ];

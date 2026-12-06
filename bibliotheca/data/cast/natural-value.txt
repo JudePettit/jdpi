@@ -1,0 +1,262 @@
+Natural Value: the cast — 152 names the lake does not know, seen at least once (Wikidata: 0 requests, 1223 answers from the cache)
+  resolved 39 into 36 records: 36 auto (fed to the lake), 0 review (fed once a human flips them); 86 unresolved; 27 skipped by the overrides
+  threshold 0.75; 55 overrides; era 1871–1889, names bound to 1889 (1889 for a name only a note uses)
+
+Auto: fed to the lake: 36
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.61  Q85337     person       1845–1927   Sax (26)                                        Emil Sax — Austrian politician (1845-1927)
+  0.80  Q84482     person       1851–1926   Wieser (19) + WIESER                            Friedrich von Wieser — Austrian economist (1851-1926)
+  0.75  Q312546    person       1835–1882   Jevons (17)                                     William Stanley Jevons — English economist and logician
+  0.68  Q62835     person       1810–1858   Gossen (14)                                     Hermann Heinrich Gossen — Prussian economist (1810–1858)
+  0.73  Q76787     person       1783–1850   Thünen (8)                                      Johann Heinrich von Thünen — German economist
+  0.81  Q13509     person       1834–1910   Walras (8) + Leon Walras                        Léon Walras — French mathematical economist (*1834 – †1910)
+  0.53  Q6096410   person       1837–1911   Scharling (6)                                   H. William Scharling — Danish economist (1837-1911)
+  0.65  Q12292447  person       1632–       Robinson Crusoe (5) + Crusoe                    Robinson Crusoe — literary character
+  0.68  Q1346375   person       1780–1864   Torrens (4)                                     Robert Torrens — Anglo-Irish Royal Marine, economist, and chair of South Australian Colonisation C
+  0.52  Q86753     person       1839–1915   Conrad (3)                                      Johannes Conrad — German economist (1839-1915)
+  0.82  Q807       place                    Lausanne (3)                                    Lausanne — capital city of the canton of Vaud, Switzerland
+  0.84  Q1741      polity       100 BC–     Vienna (3)                                      Vienna — capital of and state in Austria
+  0.73  Q2773      place        861–        Braunschweig (2) + Brunswick                    Brunswick — city in Lower Saxony, Germany
+  0.62  Q324037    person       1823–1875   Cairnes (2)                                     John Elliott Cairnes — Irish economist
+  0.50  Q4338113   work         1871–       Grundsätze (2)                                  Principles of Economics — non-fiction work by Carl Menger
+  0.81  Q18        place                    South America (2)                               South America — continent located mainly in the southwestern quadrant of the Earth
+  0.76  Q4455149   work         1871–       Theory of Political Economy (2)                 The Theory of Political Economy
+  0.74  Q786234    person       1801–1866   Auguste Walras (1)                              Auguste Walras — French economist (1801–1866)
+  0.55  Q918782    null         1831–       British Association (1)                         British Science Association — British learned society
+  0.78  Q1064547   person       1847–1932   Charles Gide (1)                                Charles Gide — French economist and historian (1847–1932)
+  0.42  Q272119    person       1714–1780   Condillac (1)                                   Étienne Bonnot de Condillac — French academic
+  0.61  Q1353362   person       1804–1866   Dupuit (1)                                      Jules Dupuit — French economist and civil engineer (1804-1866)
+  0.40  Q3186872   null         1841–1940   Economistes (1)                                 Journal des Économistes — nineteenth-century French academic journal on political economy
+  0.75  Q171800    place                    Evreux (1)                                      Évreux — commune in Eure, France
+  0.64  Q332885    person       –1540       Faust (1)                                       Faust — protagonist of a classic German legend
+  0.55  Q602201    person       1713–1769   Genovesi (1)                                    Antonio Genovesi — Italian economist (1713-1769)
+  0.64  Q4093      place                    GLASGOW (1)                                     Glasgow — city in Scotland, United Kingdom
+  0.77  Q9920      place        1185–       Haarlem (1)                                     Haarlem — municipality in the Netherlands and capital city of North Holland
+  0.61  Q78098     person       1832–1918   Launhardt (1)                                   Wilhelm Launhardt — German mathematician and economist (1832-1918)
+  0.77  Q2079      place                    Leipzig (1)                                     Leipzig — largest city in Saxony, Germany
+  0.48  Q1375247   person       1839–1909   Pierson (1)                                     Nicolaas Pierson — Dutch politician (1839-1909)
+  0.49  Q1085      polity       800–        PRAG (1)                                        Prague — capital city of the Czech Republic
+  0.62  Q70650     person       1831–1903   Schaffle (1)                                    Albert Schäffle — German economist, 1871 Austrian minister of trade (1831–1903)
+  0.62  Q687552    person       1790–1864   Senior (1)                                      Nassau William Senior — British lawyer and economist (1790-1864)
+  0.62  Q151952    null         140 BC–     Venus de Milo (1)                               Venus de Milo — ancient Greek marble statue of a woman
+  0.80  Q233562    work         1776–       Wealth of Nations (1)                           The Wealth of Nations — 1776 work on economics by Adam Smith
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 11, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Sax": 'Q85337', // Emil Sax (in the shelf)
+  "Torrens": 'Q1346375', // Robert Torrens (in the shelf)
+  "Conrad": 'Q86753', // Johannes Conrad (in the shelf)
+  "Cairnes": 'Q324037', // John Elliott Cairnes (in the shelf)
+  "Faust": 'Q332885', // Faust (in the shelf)
+  "GLASGOW": 'Q4093', // Glasgow (in the shelf)
+  "Pierson": 'Q1375247', // Nicolaas Pierson (in the shelf)
+  "PRAG": 'Q1085', // Prague (in the shelf)
+  "Senior": 'Q687552', // Nassau William Senior (in the shelf)
+  None proposed for 2, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "Grundsätze" (Q4338113 Principles of Economics): Menger’s Grundsätze der Volkswirthschaftslehre (Vienna, 1871), note 4 and “Menger’s Grundsätze” (Editor’s preface): his Principles of Economics; the bare word is never tagged: a shelf decision tags the whole title as this book spells it, and this record brings the work into the lake
+    "Economistes" (Q3186872 Journal des Économistes): the last word of “the Journal des Economistes”, where Walras’s essay of 1885 appeared (Book I): the French periodical (1841–1940); the bare word is never tagged: the lake tags the whole title by the item’s own Wikidata alias
+
+Skipped by the overrides: 27
+  "Ursprung" (19) → Q18616128 Alfred Ursprung: the author’s own Ursprung und Hauptgesetze des wirthschaftlichen Werthes (Vienna, 1884), most often “Ursprung des Werthes”; Wikidata’s search returned no item for the book, only a Swiss botanist; a title is tagged only whole
+  "English" (12) → Q34640 English Channel: the language and the nation’s readers (“English readers”, “English economists”, “the English School”), not the English Channel
+  "Werth" (10) → Q61912 Wertheim: Böhm-Bawerk’s Grundzüge der Theorie des wirthschaftlichen Güterwerths (1886), cited as “Böhm-Bawerk’s Werth”, and Gossen’s “Werth des letzten Atoms”: the German word for value, not Wertheim
+  "Grundlegung" (4) → Q42190617 Grundlegung einer deutschen Sprachkunst: the first word of Sax’s Grundlegung der theoretischen Staatswirthschaft (1887); Wikidata’s search returned no item for it, only Gottsched’s Grundlegung einer deutschen Sprachkunst; a title is tagged only whole
+  "Austrian" (2) → Q131964 Austrian Empire: the adjective of “the Austrian School” (tagged whole by a shelf decision) and “the Austrian economists”, not the Austrian Empire
+  "Entwicklung" (2) → Q509858 Socialism: Utopian and Scientific: the first word of Gossen’s Entwicklung der Gesetze des menschlichen Verkehrs (1854); Wikidata’s search returned no item for it, only Engels’s Socialism: Utopian and Scientific; a title is tagged only whole
+  "Grosste" (2) → Q146516 Tiachiv: Gossen’s German, “the Grosste an Genuss, the greatest possible enjoyment” (Book I), not Tiachiv
+  "Utopian" (2) → Q509858 Socialism: Utopian and Scientific: the adjective, “the Utopian state of communism” (Book VI), not Engels’s book
+  "Argus" (1) → Q189821 Argus Panoptes: the idiom, “guarded with an Argus eye” (Book I), not a figure the book speaks of
+  "Continental" (1) → Q48 Asia: the adjective, “the works of Continental economists”, not Asia
+  "God" (1) → Q302 Jesus Christ: “the religious dreams of a kingdom of God on the earth” (Book II), not Jesus Christ
+  "Hodge" (1) → Q3239948 Hodge: the proverbial farm labourer, “because Hodge is to get as much as the squire” (Editor’s preface), not a village in Louisiana
+  "Jack" (1) → Q45765 Jack London: the proverb, “because Jack is as good as his master” (Editor’s preface), not Jack London
+  "Kent" (1) → Q23298 Kent: the scan’s misreading of “Rent” in “Rent does not determine the value of products but is determined by that value” (Author’s preface); not the county; the text is not changed here
+  "Malloch" (1) → Q6256017 John Russell Malloch: the translator, “the translation is Mrs. Malloch’s” (Editor’s preface), Christian A. Malloch (the shelf’s translator); Wikidata’s search returned no item for her, only an entomologist
+  "Monnaie" (1) → Q1172014 Monnaie: the last word of Walras’s Théorie de la Monnaie (Lausanne, 1886), note 5, not the commune in Indre-et-Loire
+  "Paradise" (1) → Q984542 Paradise: “In Paradise nothing would have value but satisfactions” (Book I): a state the book imagines, not a place in Nevada
+  "Petropoli" (1) → Q189043 Petrópolis: the Latin imprint of Bernoulli’s Specimen theoriae novae de mensura sortis, “Petropoli, 1738” (Author’s preface, note 1); the book does not name the city in its own words; not Petrópolis in Brazil
+  "Philosophy of Nature" (1) → Q5075857 Charles Bucke: “when men spoke of Natural Rights and the Philosophy of Nature” (Book V): an idea of the age, not Charles Bucke’s book
+  "Physicians" (1) → Q2170997 Royal College of Physicians of Edinburgh: a sentence’s first word (“Physicians even, who know their pathology”), not the Royal College of Physicians of Edinburgh
+  "Princip" (1) → Q228 Andorra: Sax’s German, “what Sax calls the Princip des allgemeinen Genussgutes” (Book VI), not Andorra
+  "Principes" (1) → Q461216 Marie of Lorraine: the first word of Gide’s Principes d’économie politique (Paris, 1884), note 7; Wikidata’s search gave no item of the book; a title is tagged only whole
+  "Ran" (1) → Q37995 Yangon: “Ran, too, with his ‘concrete Gebrauchswerth’ may be included” (Author’s preface, note 1): the book’s words do not settle who is meant; not Yangon
+  "Sinn" (1) → Q627276 Sinn: German, “klareren und tieferen Sinn” in the author’s letter quoted in the Editor’s preface, not the municipality in Hesse
+  "Teutonic" (1) → Q48189 Teutonic Order: the adjective, “a work typical of Teutonic thoroughness and strength” (Editor’s preface), not the Teutonic Order
+  "Ties" (1) → Q735195 Tieste-Uragnoux: a sentence’s first word (“Ties of family and of friendship”), not a commune in Gers
+  "Werih" (1) → Q1686793 Q1686793: the scan’s misreading of “Werth” in “Böhm-Bawerk’s Werih, pp. 61 and 534” (Book V, note 8)
+
+Unresolved: 86
+  "Werthes" (17): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p02: …prung und Hauptgesetze des wirthschaftlichen [Werthes]. The Positive Theory of Capital of Böhm-Bawe…
+  "German" (7): no candidate fits: Q16957 East Germany (first dated 1949, after 1889); Q183 Germany (first dated 1949, after 1889); Q189266 Eastern Front (first dated 1941, after 1889)
+        c01-p16: …of value. For this Menger is indebted to the [German] school of national economists with its patie…
+  "Natural Value" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p01: … one of my former students. The rendering of [Natural Value] which follows will, I think, justify at once…
+  "Théorie" (4): no candidate fits: Q139874412 Theories of Distinction (undated and little known (0 sitelinks): a namesake); Q42196396 Theorie des operations lineaires (dated 1932, after 1889)
+        c01-n15: [5] Éléments d’économie politique pure ou [Théorie] de la richesse sociale. Lausanne, 1874–77.—T…
+  "Use Value" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p18: … value as thus conceived — thereafter called [Use Value] or Natural Value — with exchange value or th…
+  "Jahrbücher" (3): no candidate fits: Q13554324 Jahrbücher der Gewächskunde (undated and little known (3 sitelinks): a namesake)
+        c01-n21: … des wirthschaftlichen Güterwerths. Conrad’s [Jahrbücher], N.F. vol. xiii. Jena, 1886.
+  "Professor Wieser" (3): Wikidata has no item of that name
+        c00-p01: … Austrian School, I said that, in justice to [Professor Wieser], I stopped short of his application of the v…
+  "Cost Goods" (2): Wikidata has no item of that name
+        c00-p64: … monopolies, are what Wieser conceives of as [Cost Goods]; that is, goods of many and various employme…
+  "Gebrauchswerth" (2): Wikidata has no item of that name
+        c01-n10: [1] Ran, too, with his “concrete [Gebrauchswerth]” may be included. There is a notable treatis…
+  "Genuss" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-p04: …s to secure what Gossen calls the Grosste an [Genuss], the greatest possible enjoyment, we shall d…
+  "Gesetze" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-n12: [2] Entwicklung der [Gesetze] des menschlichen Verkehrs und der daraus fli…
+  "Handeln" (2): no candidate fits: Q74435523 Handeln statt Hoffen (dated 2019, after 1889); Q142264748 Handeln, ohne entschieden zu haben: die Reichweite religiöser Antworten, das Problem des Übels, das Schweigen Gottes und die Verantwortung dessen, der handelt, bevor er weiß (dated 2026, after 1889)
+        c01-n12: …araus fliessenden Regeln für das menschliche [Handeln]. Braunschweig, 1854.
+  "Hauptgesetze" (2): Wikidata has no item of that name
+        c00-p02: … followed, in 1884, by Wieser’s Ursprung und [Hauptgesetze] des wirthschaftlichen Werthes. The Positive …
+  "Marginal Law" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p03: …production within the compass of the general [Marginal Law] in Book V. If an editor’s preface has any fu…
+  "Marginal Utility" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p02: …are now the chief exponents, is the Final or [Marginal Utility] theory, best known to English economists thr…
+  "Positive Theory of Capital" (2): no candidate fits: Q42194479 Positive Theory of Capital (undated and little known (0 sitelinks): a namesake)
+        c00-p02: …ptgesetze des wirthschaftlichen Werthes. The [Positive Theory of Capital] of Böhm-Bawerk (1889) contains a masterly ex…
+  "Productive Contribution" (2): Wikidata has no item of that name
+        c00-p30: The [Productive Contribution] of any element of production is that portion…
+  "Regeln" (2): no candidate fits: Q644466 Rules for the Human Zoo (dated 2000, after 1889); Q142369424 Regeln für die Umschrift des Japanischen in schriftlichen Arbeiten (undated and little known (0 sitelinks): a namesake)
+        c01-n12: …chlichen Verkehrs und der daraus fliessenden [Regeln] für das menschliche Handeln. Braunschweig, 1…
+  "Staatswirthschaft" (2): Wikidata has no item of that name
+        c01-n22: [10] Grundlegung der theoretischen [Staatswirthschaft]. Vienna, 1887.
+  "Verkehrs" (2): no candidate fits: Q1247628 Verkehrsbetriebe Kreis Plön (undated and little known (2 sitelinks): a namesake); Q644958 Verkehrsbetriebe Karlsruhe (first dated 1997, after 1889); Q2516162 Verkehrsclub Deutschland (first dated 1986, after 1889)
+        c01-n12: [2] Entwicklung der Gesetze des menschlichen [Verkehrs] und der daraus fliessenden Regeln für das me…
+  "Volkswirthschaftslehre" (2): Wikidata has no item of that name
+        c01-n14: [4] Grundsätze der [Volkswirthschaftslehre], Vienna, 1871.
+  "Werthes I" (2): Wikidata has no item of that name
+        c304-n12: …ated by various writers; in the Ursprung des [Werthes I] have myself pointed to a similar solution. P…
+  "Abstinence Theory" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c411-p05: …irectly consuming it. This is the well-known [Abstinence Theory], which regards interest as a wage for the ab…
+  "Augmentations" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c111-p06: …, because it also gives the greater utility. [Augmentations] of value arising from intentional destructio…
+  "Beitrag" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p29: … to call this the “productive contribution” ([Beitrag]).
+  "Books III" (1): Wikidata has no item of that name
+        c00-p03: … Book I., the application to distribution in [Books III]. and IV., and the bringing of the law of cos…
+  "Commentarii Academiae Scientiarum" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-n10: …: Specimen theoriae novae de mensura sortis ([Commentarii Academiae Scientiarum] imperialis Petropolitanae, tomus V. Ad annos…
+  "CONNECTIONS MAY BE EXACTLY ENUMERATED" (1): Wikidata has no item of that name
+        c509-p12: THESE [CONNECTIONS MAY BE EXACTLY ENUMERATED].
+  "Copernican" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c103-p02: …lthough its author had hoped to win for it a [Copernican] fame. Any one who reads the book will unders…
+  "Creator" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c302-p08: …f the earth suggests to a religious mind the [Creator] of all things. A scientific investigator is …
+  "Defenders" (1): no candidate fits: Q609250 Defenders (undated and little known (17 sitelinks): a namesake)
+        c206-p08: …, as for those who wish to evolve a new one. [Defenders] of the existing order of things, equally wit…
+  "Die Positive Theorie" (1): Wikidata has no item of that name
+        c317-n19: …k has published the second part of his work, [Die Positive Theorie] des Capitals (Innsbruck, 1888), translated b…
+  "English School" (1): no candidate fits: Q3103237 English art (undated and little known (9 sitelinks): a namesake); Q5378370 English Schools' Football Association (first dated 1904, after 1889)
+        c601-p06: …to broaden the private economic views of the [English School], in such a way as to make them as far as pos…
+  "Every-day" (1): no candidate fits: Q25217527 Every Day (dated 2012, after 1889); Q5417484 Every Day the Same Dream (dated 2009, after 1889)
+        c310-p11: [Every-day] experience makes the changes of relation, wh…
+  "Exchange Value" (1): no candidate fits: Q5419594 Exchange Value (undated and little known (1 sitelinks): a namesake)
+        c01-p06: …at Use Value has now been put by the side of [Exchange Value], and that, besides the economic life of the …
+  "Executing" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p62: … of cost is that of the commission merchant. [Executing] an export order means to him simply the purc…
+  "General Law of Value" (1): Wikidata has no item of that name
+        c108-p06: …e now to trace. It might be described as the [General Law of Value], since it holds in almost every case. Almost…
+  "GENERAL PRINCIPLES OF IMPUTATION" (1): Wikidata has no item of that name
+        c301-p01: PART I. THE [GENERAL PRINCIPLES OF IMPUTATION]
+  "Genussgutes" (1): Wikidata has no item of that name
+        c602-p11: …o what Sax calls the Princip des allgemeinen [Genussgutes]. They are transactions on a great scale, wor…
+  "Germans" (1): no candidate fits: Q2429732 Germansweek (undated and little known (11 sitelinks): a namesake); Q779169 Germans Abroad (undated and little known (3 sitelinks): a namesake); Q265891 Germansen River (undated and little known (5 sitelinks): a namesake)
+        c408-p04: … building, and, besides, to provide what the [Germans] conveniently call “amortisation” of the same…
+  "Grundzüge" (1): no candidate fits: Q1550801 Grundzüge der Mengenlehre (dated 1914, after 1889); Q139876187 Grundzüge einer neuen Theorie des Denkens in Hegels Logik (undated and little known (0 sitelinks): a namesake)
+        c01-n21: [9] [Grundzüge] der Theorie des wirthschaftlichen Güterwerth…
+  "Güterwerths" (1): Wikidata has no item of that name
+        c01-n21: … Grundzüge der Theorie des wirthschaftlichen [Güterwerths]. Conrad’s Jahrbücher, N.F. vol. xiii. Jena, …
+  "Happily" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c307-p07: …, and would be badly off if he did not know. [Happily] the same instinct which directs him is posse…
+  "Happiness" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c107-p03: … and breaks the expected line of enjoyments. [Happiness] and sorrow are dependent on our possessions;…
+  "Herein" (1): no candidate fits: Q116958600 HEREIN LIES WHAT THE MOUNTAIN-LIONS LEFT OF MUCHABONGO. GONE TO THE HAPPY HUNTING GROUNDS, WHERE GAME IS EVER PLENTIFUL, AND THE WHITE MAN NEVER INTRUDES. (first dated 1900, after 1889); Q19035548 Herein a Blossom lies — (dated 1945, after 1889)
+        c509-p13: …rdship entailed can be reasonably performed. [Herein], moreover, is contained the reason why labou…
+  "Hostility" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p06: … and practical politics is strikingly shown. [Hostility] to the individualist reading of the concepti…
+  "Ihrer Uebersetzung" (1): Wikidata has no item of that name
+        c00-p67: …says regarding it: — “der Text schien mir in [Ihrer Uebersetzung] wieder klareren und tieferen Sinn gewonnen z…
+  "Intensity Rent" (1): Wikidata has no item of that name
+        c315-p06: …erable powers of the soil may be called the “[Intensity Rent],” because it emerges and rises according as …
+  "Isolirter Staat" (1): Wikidata has no item of that name
+        c318-p01: … meaning clear. Thünen, for instance (in his [Isolirter Staat], 2nd edition, Book II., division I., p. 74) …
+  "Journal" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c103-p02: …so Walras, in an essay which appeared in the [Journal] des Economistes in 1885, have given somewhat…
+  "Labour Theories" (1): Wikidata has no item of that name
+        c508-p04: … cost theories may be marked by the title of [Labour Theories], as the element of labour forms their theore…
+  "Labour Theory" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c509-p03: The opponents of the [Labour Theory] do not in my opinion give it full justice. T…
+  "LAND RENT" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c314-p01: PART II. NATURAL [LAND RENT]
+  "Leerboek" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-n18: [6] [Leerboek] der staathuishoudkunde. Haarlem, 1884.
+  "Marginal Buyer" (1): Wikidata has no item of that name
+        c201-p08: …for the whole market. If we give the name of [Marginal Buyer] (following an expression of Böhm-Bawerk’s) t…
+  "Marginal Contribution" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c308-p01: …t of this particular item or quantity — the “[Marginal Contribution]” as I have already called it (Ursprung des W…
+  "Marginal Product" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c308-p01: …g at it from a different point of view, the “[Marginal Product].” Böhm-Bawerk has drawn attention (Werth, p.…
+  "Marginal Satisfaction" (1): Wikidata has no item of that name
+        c00-p11: … obtainable in the circumstances. It is this [Marginal Satisfaction] that determines the value of goods to us.
+  "Mathematische Begründung" (1): Wikidata has no item of that name
+        c01-n20: [8] [Mathematische Begründung] der Volkswirthschaftslehre. Leipzig, 1885.
+  "Morally" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c303-p04: …s of production do as compared with himself. [Morally] considered, things are auxiliaries to him, b…
+  "NATURAL RETURN TO CAPITAL" (1): Wikidata has no item of that name
+        c317-p01: PART III. THE [NATURAL RETURN TO CAPITAL]
+  "Natural Rights" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c510-p08: …ence belonging to the time when men spoke of [Natural Rights] and the Philosophy of Nature. At that period…
+  "Open Sesame" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c401-p03: … an unfortunate chance that no one found the [Open Sesame] which had the power to discover the mysterio…
+  "PARADOX OF VALUE" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c109-p10: THE [PARADOX OF VALUE]
+  "Péages" (1): no candidate fits: Q134328377 Q134328377 (undated and little known (2 sitelinks): a namesake); Q109041049 Q109041049 (undated and little known (1 sitelinks): a namesake)
+        c01-n10: …en the original. Dupuit’s De l’influence des [Péages], 1849, mentioned by Jevons, I have not been …
+  "Petropolitanae" (1): Wikidata has no item of that name
+        c01-n10: …Commentarii Academiae Scientiarum imperialis [Petropolitanae], tomus V. Ad annos 1730 et 1731. Petropoli, …
+  "Premature" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-p05: … of goods destined to cover periods of time. [Premature] and extravagant indulgence should not impose…
+  "Productionsverwandt" (1): Wikidata has no item of that name
+        c501-p06: …s which have one productive factor in common [Productionsverwandt], which may be rendered in English as “cognat…
+  "Prof" (1): no candidate fits: Q17489794 Prof (first dated 1984, after 1889)
+        c01-n10: …rom another of his books. By the kindness of [Prof]. Menger I have seen the original. Dupuit’s D…
+  "Proteus" (1): no candidate fits: Q3822894 Proteus (dated 1979, after 1889)
+        c411-p06: … actually chosen, — for production is a very [Proteus] in its capability of taking various shapes; …
+  "September" (1): no candidate fits: Q230066 Petra Marklund (first dated 1984, after 1889); Q150812 1939 Invasion of Poland (first dated 1939, after 1889)
+        c01-p27: PRAG, [September] 1888.
+  "Specimen" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-n10: …atise of the mathematician Daniel Bernoulli: [Specimen] theoriae novae de mensura sortis (Commentari…
+  "Steuerpolitik" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c604-p03: Schaffle ([Steuerpolitik], p. 17) has already laid down the principle …
+  "Strangely" (1): no candidate fits: Q138858909 Strangely Enough! (undated and little known (0 sitelinks): a namesake); Q140309507 Strangely Familiar (dated 2021, after 1889)
+        c00-p24: …e parts of the return to individual factors. [Strangely] enough, the few writers who have seen that t…
+  "Theoretischen Staatswirthschaft" (1): Wikidata has no item of that name
+        c601-p07: …ly published work of E. Sax (Grundlegung der [Theoretischen Staatswirthschaft]) is the first to complete the transition fro…
+  "Theory of Value" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p01: In the preface to my Introduction to the [Theory of Value], in which I attempted to make clear to Engli…
+  "TO PAGE" (1): Wikidata has no item of that name
+        c603-p11: NOTE [TO PAGE] 229.
+  "Uncivilised" (1): no candidate fits: Q126551269 Uncivilised (dated 1936, after 1889)
+        c106-p03: … of the struggle between impulse and reason. [Uncivilised] races are only to a small extent capable of …
+  "UnJust" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c509-n17: … conclusions he draws, when he says: “If the [UnJust] connected with the want in question (i.e. th…
+  "Unlust" (1): no candidate fits: Q33056101 Q33056101 (dated 1919, after 1889)
+        c509-n17: …onnected with the want in question (i.e. the [Unlust] which originates from the want not being sat…
+  "Up of the Analytical Table of Contents" (1): Wikidata has no item of that name
+        c00-p67: …ion of the Author’s Preface, and the drawing [Up of the Analytical Table of Contents], I alone am to blame. In all other respects …
+  "Valeur" (1): no candidate fits: Q61992223 Q61992223 (first dated 2019, after 1889)
+        c01-p09: … Nature de la Richesse et de l’Origine de la [Valeur], Evreux, 1831), and also Condillac, Genovesi…
+  "Werthgesetz" (1): Wikidata has no item of that name
+        c508-n05: [1] In his Werththeorien und [Werthgesetz], in Conrad’s Jahrbücher for 1888, “W. Scharl…
+  "Werthstand" (1): Wikidata has no item of that name
+        c604-p05: …iar to it, has what Sax calls an “individual [Werthstand],” The same amounts of goods are valued diffe…
+  "Werththeorien" (1): Wikidata has no item of that name
+        c508-n05: [1] In his [Werththeorien] und Werthgesetz, in Conrad’s Jahrbücher for …
+  "Zur Theorie" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c317-p08: …these pages went to press, Menger’s treatise [Zur Theorie] des Capitals appeared in Conrad’s Jahrbucher…

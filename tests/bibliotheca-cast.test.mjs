@@ -12,10 +12,11 @@ import { fileURLToPath } from 'node:url';
 import {
   extractNames, sentenceInitial, commonWords, queries, romanOrdinals, untitled, kindOf, eraFit, lakeFirst, within, matchOf,
   candidates, confidence, hazards, holds, isLocal, overrideFor, decide, castJson, wdTime, trimEntity, nameKey, order, CAST,
-  castPath, reportPath, DEFAULT_THRESHOLD, MIN_MENTIONS, KINDS, lakeAliases, report, castDecisions,
+  castPath, reportPath, DEFAULT_THRESHOLD, MIN_MENTIONS, KINDS, lakeAliases, report, castDecisions, shelfEntities,
+  lakeWithoutCast, settings,
 } from '../bibliotheca/scripts/cast.mjs';
 import { buildAliasIndex, loadLake, firstYear, fold } from '../bibliotheca/scripts/tag-terms.mjs';
-import { bookPath, readBook, shelfEntry } from '../bibliotheca/scripts/shelf.mjs';
+import { bookPath, readBook, shelfEntry, SHELF } from '../bibliotheca/scripts/shelf.mjs';
 import { bibliotheca } from '../lake/scripts/adapters.mjs';
 import { tidyAlias, recordAliases } from '../lake/scripts/aliases.mjs';
 
@@ -278,6 +279,29 @@ test('report: the book-only names with the shelf decisions that give them back, 
   assert.match(text, /None proposed for 1[^\n]*\n {4}"Charles" \(Q134452 Charles VIII of France\): three kings/);
 });
 
+// The step 7 books of 6 December 2026: about thirty real people in Böhm-Bawerk's Karl Marx stand once only (Wieser,
+// Lexis, Lafargue), so a book may set its own minMentions in its cast file's header, as it sets its threshold.
+test('settings: minMentions is MIN_MENTIONS unless the cast file or the run sets it, kept from run to run and written into the head', () => {
+  assert.deepEqual(settings(null), { threshold: DEFAULT_THRESHOLD, minMentions: MIN_MENTIONS }, 'a new cast: the defaults');
+  assert.deepEqual(settings({ threshold: 0.8 }), { threshold: 0.8, minMentions: 2 }, 'a cast file made before the setting: twice');
+  assert.deepEqual(settings(null, { minMentions: 1 }), { threshold: DEFAULT_THRESHOLD, minMentions: 1 }, 'the run’s --min-mentions');
+  assert.deepEqual(settings({ threshold: 0.75, minMentions: 1 }), { threshold: 0.75, minMentions: 1 }, 'the file’s, kept by a later run');
+  assert.deepEqual(settings({ minMentions: 1 }, { minMentions: 3 }).minMentions, 3, 'the run’s takes the file’s place');
+  for (const bad of [0, 1.5, '1', -1]) assert.throws(() => settings(null, { minMentions: bad }), /a whole number/);
+  // Seen once: Mr Burd (an honorific off) and Romagna, Asia and Naples, which the fixture's lake does not know, come in;
+  // a name seen twice is counted as before, and a common word or a shelf string stays out however often it stands.
+  const once = new Map(extractNames(BOOK, INDEX, { year: 1532, minMentions: 1 }).map(n => [n.name, n]));
+  for (const n of ['Burd', 'Romagna', 'Asia', 'Naples', 'Lombardy', 'Machiavelli']) assert.ok(once.has(n), `${n} is a name seen at least once`);
+  assert.equal(once.get('Burd').mentions, 1);
+  assert.equal(once.get('Machiavelli').mentions, 3);
+  for (const n of ['France', 'Italy', 'Fortune', 'Therefore', 'Thus']) assert.ok(!once.has(n), `${n} is still no cast name`);
+  assert.ok(extractNames(BOOK, INDEX, { year: 1532 }).every(n => once.has(n.name)), 'every name seen twice is seen once');
+  const head = castJson({ slug: 't', title: 'T', threshold: 0.75, minMentions: 1, overrides: [], records: [], skipped: [], unresolved: [] });
+  assert.match(head, /^ "threshold": 0\.75,\n "minMentions": 1,$/m, 'written into the head beside the threshold');
+  const text = report({ title: 'T', threshold: 0.75, minMentions: 1, era: [1494, 1527], bound: { text: 1532, notes: 1532 }, counts: { names: 0, resolved: 0, entities: 0, auto: 0, review: 0, unresolved: 0, skipped: 0 }, overrides: [], records: [], skipped: [], unresolved: [] });
+  assert.match(text, /^T: the cast — 0 names the lake does not know, seen at least once/);
+});
+
 test('the file: the head a field a line, every override, record and name on a line; Wikidata’s answers trimmed', () => {
   const cast = { slug: 't', title: 'T', threshold: 0.75, overrides: [{ name: 'A', qid: 'Q1', note: 'n' }], records: [{ name: 'A', qid: 'Q1' }, { name: 'B', qid: 'Q2' }], skipped: [], unresolved: [{ name: 'C' }] };
   const text = castJson(cast);
@@ -368,6 +392,7 @@ test('built: every cast file follows its contract, written by castJson, under 2 
     assert.ok(existsSync(reportPath(cast.slug)) && readFileSync(reportPath(cast.slug), 'utf8').startsWith(`${cast.title}: the cast`), `${cast.slug}: the report`);
     for (const k of ['slug', 'title', 'author', 'year', 'era', 'bound', 'generated', 'threshold', 'rules', 'counts', 'overrides', 'records', 'skipped', 'unresolved']) assert.ok(k in cast, `${cast.slug} has ${k}`);
     assert.ok(cast.threshold > 0 && cast.threshold <= 1);
+    assert.ok(!('minMentions' in cast) || (Number.isInteger(cast.minMentions) && cast.minMentions >= 1), `${cast.slug}: minMentions, a whole number, 1 or more`);
     assert.ok(existsSync(bookPath(cast.slug)), `${cast.slug}: the book is built`);
     const book = readBook(cast.slug);
     assert.deepEqual([cast.title, cast.year, cast.era], [book.title, book.work.published, book.era], `${cast.slug}: the book's own title, year and era`);
@@ -381,7 +406,7 @@ test('built: every cast file follows its contract, written by castJson, under 2 
       assert.ok(['auto', 'review'].includes(r.decision), at);
       assert.ok(KINDS.includes(r.type) || /^override/.test(r.why), `${at}: a ${r.type}`);
       assert.ok(r.confidence >= 0 && r.confidence <= 1, at);
-      assert.ok(r.mentions >= MIN_MENTIONS, at);
+      assert.ok(r.mentions >= settings(cast).minMentions, at);
       assert.ok(ids.has(r.first.p) && r.first.p.startsWith(`c${String(r.first.ch).padStart(2, '0')}-`), `${at}: first named at ${r.first.p}`);
       assert.ok(r.local.every(s => [r.name, ...r.aliases].includes(s)), `${at}: its book-only names are its names`);
       // Auto means over the threshold and unheld, or a human's override; review means neither.
@@ -412,8 +437,11 @@ test('built: every auto record’s entity is in the lake, with the book’s name
       assert.ok(e, `${at} is in the lake`);
       const strings = new Set([e.label, ...e.aliases].map(s => fold(s)));
       for (const s of [r.name, ...r.aliases].filter(x => !r.local.includes(x))) assert.ok(strings.has(fold(s)), `${at}: the lake has the name "${s}"`);
+      // The cast's bound for a name the text uses (bound.text: the later of the era's end and the work's year); a name only
+      // a note uses is held to bound.notes by the cast itself (eraFit), and every term to its paragraph's bound by the data
+      // test. The two were the same year until the Manifesto (1848, its preface of 1888 naming California, a state of 1850).
       const first = firstYear(e.facts);
-      assert.ok(first === null || first <= cast.bound.notes, `${at}: first dated ${first}, after ${cast.bound.notes}`);
+      assert.ok(first === null || first <= cast.bound.text, `${at}: first dated ${first}, after ${cast.bound.text}`);
       const ms = record(r.qid).mentions.filter(m => m.m === 'neo-classic' && m.u.includes(`#book=${cast.slug}&`));
       assert.equal(ms.length, 1, `${at}: one mention of the book`);
       assert.match(ms[0].u, new RegExp(`^https://jdpi\\.pages\\.dev/bibliotheca/neo/index\\.html#book=${cast.slug}&ch=\\d+&p=[cnpv0-9-]+&t=${r.qid}$`), at);
@@ -475,13 +503,36 @@ test('built: every name the reader leaves untagged in a book with a cast is in i
   const lake = loadLake();
   for (const cast of casts) {
     const entry = shelfEntry(cast.slug), book = readBook(cast.slug);
-    const names = extractNames(book, buildAliasIndex(lake, { decisions: entry.decisions }), { year: entry.work.published, common: commonWords(book) });
+    const names = extractNames(book, buildAliasIndex(lake, { decisions: entry.decisions }), { year: entry.work.published, minMentions: settings(cast).minMentions, common: commonWords(book) });
     const known = new Set([...cast.records.flatMap(r => [r.name, ...r.aliases]), ...cast.skipped.flatMap(s => [s.name, ...(s.aliases || [])]), ...cast.unresolved.map(u => u.name)].map(nameKey));
     const missing = names.filter(n => ![n.name, ...n.spellings].some(s => known.has(nameKey(s))));
     assert.deepEqual(missing.map(n => n.name), KNOWN_GAPS[cast.slug] || [], `${cast.slug}: names left untagged that its cast does not account for (run cast.mjs ${cast.slug}): ${missing.map(n => `${n.name} (${n.mentions}; ${n.contexts[0]})`).join('; ')}`);
     for (const u of cast.unresolved) assert.ok(u.why, `${cast.slug} "${u.name}": why it is left`);
     for (const s of cast.skipped) assert.ok(s.note, `${cast.slug} "${s.name}": why it is skipped`);
   }
+});
+
+// The first-run fault found on 6 December 2026: lakeWithoutCast took out every entity only one book's tags mention,
+// the ones the shelf's own decisions name among them, so cast.mjs stopped before its first step for the Prince, the
+// Communist Manifesto, On War and the Peloponnesian War ('decision "Milan" names Q153529, which the lake has no entry
+// for'). The entities the run's decisions name now stay, and the cast's first step runs for every book on the shelf.
+test('shelfEntities: the entities a book’s decisions send strings to, not the strings left untagged or the entities left out', () => {
+  assert.deepEqual(shelfEntities({ Milan: 'Q153529', Milanese: 'Q153529', France: 'Q70972', Italy: null, Q30974: null }), ['Q153529', 'Q70972']);
+  assert.deepEqual(shelfEntities(), []);
+});
+test('built: the cast’s first step runs for every book on the shelf (the shelf’s own entities stay in the lake less the cast)', () => {
+  const shelf = SHELF.map(e => e.slug);
+  assert.ok(shelf.length >= 18, `the shelf’s books (${shelf.length})`);
+  for (const slug of shelf) {
+    const entry = shelfEntry(slug);
+    const previous = existsSync(castPath(slug)) ? read(castPath(slug)) : null;
+    const decisions = castDecisions(entry.decisions, { previous, overrides: previous?.overrides || [] });
+    const lake = lakeWithoutCast(slug, previous, undefined, shelfEntities(decisions));
+    for (const q of shelfEntities(decisions)) assert.ok(lake.has(q), `${slug}: ${q}, which a shelf decision names, stays in the lake less the cast`);
+    assert.doesNotThrow(() => buildAliasIndex(lake, { decisions }), `${slug}: the index of the cast’s first step`);
+  }
+  // Without the shelf's entities kept, the Prince's Duchy of Milan goes, as it did before the mend.
+  assert.equal(lakeWithoutCast('the-prince', read(castPath('the-prince'))).has('Q153529'), false, 'the Duchy of Milan is in the lake only by the Prince’s tags');
 });
 
 // The small points of 4 December 2026: the cast holds a canon item's names as the lake does (its reviewed list, not

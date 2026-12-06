@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T04:47:33.746Z",
+ "generated": "2026-12-06T06:51:51.938Z",
  "books": [
   {
    "slug": "the-prince",
@@ -267,8 +267,8 @@
    "words": 13630,
    "chapters": 5,
    "paragraphs": 243,
-   "terms": 104,
-   "generated": "2026-12-05T01:11:18.507Z"
+   "terms": 229,
+   "generated": "2026-12-06T06:51:51.598Z"
   },
   {
    "slug": "capital-and-interest",
@@ -318,8 +318,8 @@
    "words": 6990,
    "chapters": 9,
    "paragraphs": 67,
-   "terms": 7,
-   "generated": "2026-12-05T01:11:25.358Z"
+   "terms": 17,
+   "generated": "2026-12-06T06:51:49.786Z"
   },
   {
    "slug": "karl-marx-and-the-close-of-his-system",
@@ -352,8 +352,8 @@
    "words": 103935,
    "chapters": 68,
    "paragraphs": 670,
-   "terms": 160,
-   "generated": "2026-12-05T01:11:29.530Z"
+   "terms": 341,
+   "generated": "2026-12-06T06:51:48.014Z"
   },
   {
    "slug": "diocletian-edict",

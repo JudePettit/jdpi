@@ -1,6 +1,8 @@
 name: Check Kino
 # Every change to Kino: validate the documentary scripts and their links into PRP, then run the Kino tests
 # (schema, ISO codes, sources, built data, speech rules). No network needed: the built files are committed.
+# Beside it, the books' pictures (BI-10): rebuilt offline from their cache, the built files up to date, and their tests.
+# (The monthly check that reads Commons afresh, build-pictures.mjs --check, is in kino-refresh.yml.)
 on:
   push:
     paths:
@@ -13,10 +15,19 @@ on:
       - 'science/progress/data/events.json'
       - 'kardashev/data/**'
       - 'fe/learning/*.md'
+      - 'bibliotheca/data/pictures-wanted.json'
+      - 'bibliotheca/data/pictures/**'
+      - 'bibliotheca/scripts/build-pictures.mjs'
+      - 'bibliotheca/scripts/pictures-cache.json'
+      - 'bibliotheca/neo/lib/stills.js'
+      - 'tests/bibliotheca-pictures.test.mjs'
   pull_request:
     paths:
       - 'kino/**'
       - 'tests/kino.test.mjs'
+      - 'bibliotheca/data/pictures-wanted.json'
+      - 'bibliotheca/data/pictures/**'
+      - 'bibliotheca/scripts/build-pictures.mjs'
   workflow_dispatch:
 permissions:
   contents: read
@@ -37,3 +48,10 @@ jobs:
         env:
           PRP_PAGES: '0'
         run: node --test tests/kino.test.mjs
+      - run: node bibliotheca/scripts/build-pictures.mjs --offline
+      - name: The books' picture files are up to date
+        run: git diff --exit-code -- bibliotheca/data/pictures || (echo "Run node bibliotheca/scripts/build-pictures.mjs and commit bibliotheca/data/pictures." && exit 1)
+      - name: The books' picture tests
+        env:
+          PRP_PAGES: '0'
+        run: node --test tests/bibliotheca-pictures.test.mjs

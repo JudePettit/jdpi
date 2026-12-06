@@ -1,0 +1,46 @@
+{
+ "slug": "decline-and-fall-3",
+ "built": "2026-12-06",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "gibbon-walton",
+   "place": "front",
+   "file": "File:Edward Gibbon by Henry Walton.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Edward_Gibbon_by_Henry_Walton.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Edward_Gibbon_by_Henry_Walton.jpg/500px-Edward_Gibbon_by_Henry_Walton.jpg",
+   "width": 500,
+   "height": 630,
+   "title": "Edward Gibbon",
+   "author": "Henry Walton",
+   "date": "1773",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Henry Walton",
+     "year": 1813,
+     "source": "https://www.wikidata.org/wiki/Q16848823"
+    }
+   ],
+   "bytes": 60535,
+   "read": "2026-12-06",
+   "alt": "Edward Gibbon, painted by Henry Walton",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     20,
+     1.14
+    ],
+    "seconds": 22
+   }
+  }
+ ]
+}

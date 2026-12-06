@@ -1,0 +1,46 @@
+{
+ "slug": "natural-value",
+ "built": "2026-12-06",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "wieser-schmutzer",
+   "place": "front",
+   "file": "File:Friedrich Freiherr von Wieser (1851–1926) by Ferdinand Schmutzer (1870–1928) 3832923.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Friedrich_Freiherr_von_Wieser_(1851%E2%80%931926)_by_Ferdinand_Schmutzer_(1870%E2%80%931928)_3832923.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Friedrich_Freiherr_von_Wieser_%281851%E2%80%931926%29_by_Ferdinand_Schmutzer_%281870%E2%80%931928%29_3832923.jpg/500px-Friedrich_Freiherr_von_Wieser_%281851%E2%80%931926%29_by_Ferdinand_Schmutzer_%281870%E2%80%931928%29_3832923.jpg",
+   "width": 500,
+   "height": 695,
+   "title": "Friedrich von Wieser (1851–1926), Austrian economist of the Austrian School of economics. Etching by Ferdinand Schmutzer.",
+   "author": "Ferdinand Schmutzer",
+   "date": "circa 1910",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Ferdinand Schmutzer",
+     "year": 1928,
+     "source": "https://www.wikidata.org/wiki/Q370800"
+    }
+   ],
+   "bytes": 47320,
+   "read": "2026-12-06",
+   "alt": "Friedrich von Wieser, an etching by Ferdinand Schmutzer",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     20,
+     1.14
+    ],
+    "seconds": 22
+   }
+  }
+ ]
+}

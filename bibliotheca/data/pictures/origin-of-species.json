@@ -1,0 +1,227 @@
+{
+ "slug": "origin-of-species",
+ "built": "2026-12-06",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "origin-title-page-1859",
+   "place": "front",
+   "file": "File:Origin of Species title page.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Origin_of_Species_title_page.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Origin_of_Species_title_page.jpg/500px-Origin_of_Species_title_page.jpg",
+   "width": 500,
+   "height": 803,
+   "title": "Origin of Species title page",
+   "author": "John Murray, Publisher",
+   "date": "1859",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "John Murray",
+     "year": 1892,
+     "source": "https://www.wikidata.org/wiki/Q1701176"
+    }
+   ],
+   "bytes": 71536,
+   "read": "2026-12-06",
+   "alt": "The title page of On the Origin of Species, in John Murray's edition of 1859",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     15,
+     1.04
+    ],
+    "to": [
+     50,
+     45,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "beagle-martens",
+   "place": {
+    "chapters": [
+     0,
+     0
+    ]
+   },
+   "file": "File:HMS Beagle by Conrad Martens.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:HMS_Beagle_by_Conrad_Martens.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HMS_Beagle_by_Conrad_Martens.jpg/500px-HMS_Beagle_by_Conrad_Martens.jpg",
+   "width": 500,
+   "height": 332,
+   "title": "HMS Beagle by Conrad Martens",
+   "author": "Conrad Martens (1801 - 21 August 1878)",
+   "date": "between 1832 and 1836",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Conrad Martens",
+     "year": 1878,
+     "source": "https://www.wikidata.org/wiki/Q1126926"
+    }
+   ],
+   "bytes": 61323,
+   "read": "2026-12-06",
+   "alt": "HMS Beagle at Tierra del Fuego, painted by Conrad Martens",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     35,
+     50,
+     1.04
+    ],
+    "to": [
+     65,
+     50,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "pigeon-skulls",
+   "place": {
+    "chapters": [
+     1,
+     1
+    ]
+   },
+   "file": "File:Darwin pigeon skulls.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Darwin_pigeon_skulls.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Darwin_pigeon_skulls.jpg/500px-Darwin_pigeon_skulls.jpg",
+   "width": 500,
+   "height": 444,
+   "title": "Pigeon skulls, as drawn by Darwin",
+   "author": "Charles Darwin and Francis Darwin",
+   "date": "1868",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Charles Darwin",
+     "year": 1882,
+     "source": "https://www.wikidata.org/wiki/Q1035"
+    },
+    {
+     "name": "Francis Darwin",
+     "year": 1925,
+     "source": "https://www.wikidata.org/wiki/Q1333425"
+    }
+   ],
+   "bytes": 45380,
+   "read": "2026-12-06",
+   "alt": "Pigeon skulls, as drawn by Darwin",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     70,
+     1.1
+    ],
+    "seconds": 24
+   }
+  },
+  {
+   "id": "darwin-tree-of-life",
+   "place": {
+    "chapters": [
+     4,
+     4
+    ]
+   },
+   "file": "File:Darwin's tree of life.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Darwin%27s_tree_of_life.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Darwin%27s_tree_of_life.jpg/500px-Darwin%27s_tree_of_life.jpg",
+   "width": 500,
+   "height": 273,
+   "title": "Darwin's tree of life",
+   "author": "Charles Darwin",
+   "date": "1859",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Charles Darwin",
+     "year": 1882,
+     "source": "https://www.wikidata.org/wiki/Q1035"
+    }
+   ],
+   "bytes": 31179,
+   "read": "2026-12-06",
+   "alt": "Darwin's tree of life, his diagram of 1859",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     70,
+     1.04
+    ],
+    "to": [
+     50,
+     30,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "galapagos-finches-gould",
+   "place": {
+    "chapters": [
+     13,
+     13
+    ]
+   },
+   "file": "File:Darwin's finches by Gould.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Darwin%27s_finches_by_Gould.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Darwin%27s_finches_by_Gould.jpg/500px-Darwin%27s_finches_by_Gould.jpg",
+   "width": 500,
+   "height": 377,
+   "title": "Darwin's finches by Gould",
+   "author": "John Gould (14.Sep.1804 - 3.Feb.1881)",
+   "date": "before 1882",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "John Gould",
+     "year": 1881,
+     "source": "https://www.wikidata.org/wiki/Q313787"
+    }
+   ],
+   "bytes": 47810,
+   "read": "2026-12-06",
+   "alt": "Darwin's finches, or Galapagos finches: four heads drawn by John Gould for the Journal of researches of the Beagle's voyage",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     40,
+     40,
+     1.04
+    ],
+    "to": [
+     60,
+     60,
+     1.12
+    ],
+    "seconds": 24
+   }
+  }
+ ]
+}

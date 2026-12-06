@@ -1,0 +1,46 @@
+{
+ "slug": "capital-and-interest",
+ "built": "2026-12-06",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "boehm-bawerk-1901",
+   "place": "front",
+   "file": "File:EugenBoehm1901.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:EugenBoehm1901.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/EugenBoehm1901.jpg/500px-EugenBoehm1901.jpg",
+   "width": 500,
+   "height": 389,
+   "title": "Eugen Böhm von Bawerk (1851-1914), Minister of Finance of Austria, at his office.",
+   "author": "Charles Scolik",
+   "date": "1901",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-old",
+   "died": [
+    {
+     "name": "Charles Scolik",
+     "year": 1928,
+     "source": "https://www.wikidata.org/wiki/Q1066029"
+    }
+   ],
+   "bytes": 80146,
+   "read": "2026-12-06",
+   "alt": "Eugen Böhm von Bawerk, Minister of Finance of Austria, at his office, photographed by Charles Scolik",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     40,
+     50,
+     1.04
+    ],
+    "to": [
+     60,
+     40,
+     1.12
+    ],
+    "seconds": 22
+   }
+  }
+ ]
+}

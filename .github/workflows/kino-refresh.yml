@@ -40,6 +40,19 @@ jobs:
         with:
           paths: kino/data/index.json kino/data/media.json kino/data/iso.json kino/scripts/cache.json
           message: 'Kino: monthly Wikidata and Commons refresh'
+  # The books' pictures (bibliotheca/scripts/build-pictures.mjs, BI-10): each month every Commons file and manuscript
+  # page is read afresh and compared with the built files (bibliotheca/data/pictures). A file moved, renamed,
+  # relicensed or gone, a changed author or a thumbnail that moved fails this job; it writes and commits nothing, so
+  # Kino's refresh and the deploy go on, and the red run says which picture to look at.
+  pictures:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node bibliotheca/scripts/build-pictures.mjs --check
   # Tests the whole suite on main as this refresh left it, and deploys that commit only if it passed (pages-deploy.yml).
   deploy:
     needs: refresh

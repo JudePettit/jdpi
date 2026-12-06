@@ -1,0 +1,51 @@
+{
+ "slug": "communist-manifesto",
+ "built": "2026-12-06",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "manifest-1848-cover",
+   "place": "front",
+   "file": "File:Manifest der kommunistischen Partei (Marx) 001.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Manifest_der_kommunistischen_Partei_(Marx)_001.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Manifest_der_kommunistischen_Partei_%28Marx%29_001.jpg/500px-Manifest_der_kommunistischen_Partei_%28Marx%29_001.jpg",
+   "width": 500,
+   "height": 888,
+   "title": "de:Manifest der kommunistischen Partei : veröffentlicht im Februar 1848",
+   "author": "Karl Marx , Friedrich Engels",
+   "date": null,
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Karl Marx",
+     "year": 1883,
+     "source": "https://www.wikidata.org/wiki/Q9061"
+    },
+    {
+     "name": "Friedrich Engels",
+     "year": 1895,
+     "source": "https://www.wikidata.org/wiki/Q34787"
+    }
+   ],
+   "bytes": 36804,
+   "read": "2026-12-06",
+   "alt": "The cover of the Manifest der kommunistischen Partei, published in February 1848",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     15,
+     1.04
+    ],
+    "to": [
+     50,
+     45,
+     1.12
+    ],
+    "seconds": 26
+   }
+  }
+ ]
+}

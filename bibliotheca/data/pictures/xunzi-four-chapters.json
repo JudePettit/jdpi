@@ -1,0 +1,40 @@
+{
+ "slug": "xunzi-four-chapters",
+ "built": "2026-12-06",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "xun-kuang-yuan-album",
+   "place": "front",
+   "file": "File:至聖先賢半身像 冊-088-荀況.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E8%87%B3%E8%81%96%E5%85%88%E8%B3%A2%E5%8D%8A%E8%BA%AB%E5%83%8F_%E5%86%8A-088-%E8%8D%80%E6%B3%81.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/%E8%87%B3%E8%81%96%E5%85%88%E8%B3%A2%E5%8D%8A%E8%BA%AB%E5%83%8F_%E5%86%8A-088-%E8%8D%80%E6%B3%81.jpg/500px-%E8%87%B3%E8%81%96%E5%85%88%E8%B3%A2%E5%8D%8A%E8%BA%AB%E5%83%8F_%E5%86%8A-088-%E8%8D%80%E6%B3%81.jpg",
+   "width": 500,
+   "height": 703,
+   "title": "至聖先賢半身像 冊-088-荀況",
+   "author": "Unknown author",
+   "unknownAuthor": true,
+   "date": "Yuan dynasty (1271-1368)",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "bytes": 66348,
+   "read": "2026-12-06",
+   "alt": "Xun Kuang, a half-length portrait from the Yuan dynasty album Half Portraits of the Great Sage and Virtuous Men of Old",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     20,
+     1.14
+    ],
+    "seconds": 22
+   }
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "slug": "diocletian-edict",
+ "built": "2026-12-06",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "edict-berlin-piece",
+   "place": "front",
+   "file": "File:Edict on Maximum Prices Diocletian piece in Berlin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Edict_on_Maximum_Prices_Diocletian_piece_in_Berlin.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Edict_on_Maximum_Prices_Diocletian_piece_in_Berlin.jpg/500px-Edict_on_Maximum_Prices_Diocletian_piece_in_Berlin.jpg",
+   "width": 500,
+   "height": 433,
+   "title": "Piece of Edict on Maximum Prices: Here a molded Copy in the Antikensammlung Berlin/Pergamonmuseum, Property of the Münzkabinett Berlin",
+   "author": "User:MatthiasKabel",
+   "date": "2007-02-15",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "basis": "photographer",
+   "threeD": true,
+   "bytes": 74875,
+   "read": "2026-12-06",
+   "alt": "A piece of the Edict on Maximum Prices: a moulded copy in the Pergamonmuseum, Berlin, photographed by MatthiasKabel",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     35,
+     50,
+     1.04
+    ],
+    "to": [
+     65,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "tetrarchs-venice",
+   "place": {
+    "chapters": [
+     0,
+     0
+    ]
+   },
+   "file": "File:Portrait of the Four Tetrarchs (Diocletian, Maximianus, Galerius & Constantius), a porphyry sculpture sacked from the Byzantine Philadelphion palace in 1204, c. 305 AD, Venice (19865111416).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_the_Four_Tetrarchs_(Diocletian,_Maximianus,_Galerius_%26_Constantius),_a_porphyry_sculpture_sacked_from_the_Byzantine_Philadelphion_palace_in_1204,_c._305_AD,_Venice_(19865111416).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Portrait_of_the_Four_Tetrarchs_%28Diocletian%2C_Maximianus%2C_Galerius_%26_Constantius%29%2C_a_porphyry_sculpture_sacked_from_the_Byzantine_Philadelphion_palace_in_1204%2C_c._305_AD%2C_Venice_%2819865111416%29.jpg/500px-thumbnail.jpg",
+   "width": 500,
+   "height": 332,
+   "title": "Portrait of the Four Tetrarchs (Diocletian, Maximianus, Galerius & Constantius), a porphyry sculpture sacked from the Byzantine Philadelphion palace in 1204,…",
+   "author": "Carole Raddato from FRANKFURT, Germany",
+   "date": "2015-07-02 16:02",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "basis": "photographer",
+   "threeD": true,
+   "bytes": 67765,
+   "read": "2026-12-06",
+   "alt": "The Four Tetrarchs, Diocletian, Maximianus, Galerius and Constantius: a porphyry sculpture in Venice, photographed by Carole Raddato",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     35,
+     50,
+     1.04
+    ],
+    "to": [
+     65,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  }
+ ]
+}

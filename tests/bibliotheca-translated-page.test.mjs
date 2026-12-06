@@ -7,8 +7,8 @@
 // The Xunzi and the Salt and Iron are on the shelf since the owner's decision of 5 December 2026 (the hold dropped, their
 // English offered under CC BY-SA 4.0): their label and box, the Chinese beside the English, their refs and the
 // Wikisource credit in their sources are tested from the repository's own files, as the other two books' are.
-// Nothing leaves the computer: the fonts' stylesheet is answered empty, every Internet Archive picture with a tiny
-// JPEG (and recorded), and any other request to another host is refused and fails the test (the Omni test refuses
+// Nothing leaves the computer: the fonts' stylesheet is answered empty, every Internet Archive picture and every
+// Wikimedia thumbnail (the books' stills, BI-10) with a tiny JPEG (and recorded), and any other request to another host is refused and fails the test (the Omni test refuses
 // the map library's CDN too, and expects the page's own message for it).
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
@@ -42,10 +42,13 @@ const local = u => /^(127\.0\.0\.1|localhost|\[::1\])$/.test(new URL(u).hostname
     up. { ctx, page, errors, iiif, elsewhere }. `allow` (a RegExp of hosts) are refused without failing the test. */
 async function open(browser, path, { viewport = DESKTOP, speech = {}, allow = null, routes = null, context = {} } = {}) {
   const ctx = await browser.newContext({ viewport, ...context });
-  const iiif = [], elsewhere = [], refused = [];
+  const iiif = [], elsewhere = [], refused = [], stills = [];
   await ctx.route(r => !local(r.href), route => {
     const u = new URL(route.request().url());
     if (u.hostname === 'fonts.googleapis.com') return route.fulfill({ status: 200, contentType: 'text/css', body: '' });
+    // The books' stills (BI-10): the front picture and the chapter bands, Wikimedia's 500 px thumbnails and the
+    // manuscript's pages at 500 px, answered with the tiny JPEG and kept apart from the page pictures (iiif).
+    if (u.hostname === 'upload.wikimedia.org' || (u.hostname === 'iiif.archive.org' && u.pathname.includes('/full/500,/'))) { stills.push(u.href); return route.fulfill({ status: 200, contentType: 'image/jpeg', body: JPEG }); }
     if (u.hostname === 'iiif.archive.org') { iiif.push(u.href); return route.fulfill({ status: 200, contentType: 'image/jpeg', body: JPEG }); }
     if (allow?.test(u.hostname)) { refused.push(u.href); return route.abort(); }
     elsewhere.push(u.href);
@@ -64,7 +67,7 @@ async function open(browser, path, { viewport = DESKTOP, speech = {}, allow = nu
   await fakeProxy(page, { available: false });
   if (routes) await routes(page);
   await page.goto(`${BASE}${path}`, { waitUntil: 'domcontentloaded' });
-  return { ctx, page, errors, iiif, elsewhere, refused };
+  return { ctx, page, errors, iiif, elsewhere, refused, stills };
 }
 const neo = hash => `/bibliotheca/neo/${hash}`;
 // The chapter drawn (its paragraphs in #text) and, where it has originals, its part filled in.

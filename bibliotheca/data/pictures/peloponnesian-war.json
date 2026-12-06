@@ -1,0 +1,46 @@
+{
+ "slug": "peloponnesian-war",
+ "built": "2026-12-06",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "thucydides-plut-69-2",
+   "place": "front",
+   "file": "File:Thucydides, Florence, Plut. 69.2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Thucydides,_Florence,_Plut._69.2.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Thucydides%2C_Florence%2C_Plut._69.2.jpg/500px-Thucydides%2C_Florence%2C_Plut._69.2.jpg",
+   "width": 500,
+   "height": 728,
+   "title": "Thucydides, Florence, Plut. 69.2",
+   "author": "Thucydides",
+   "date": "first half of the 10th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Thucydides",
+     "year": -395,
+     "source": "https://www.wikidata.org/wiki/Q41683"
+    }
+   ],
+   "bytes": 135455,
+   "read": "2026-12-06",
+   "alt": "A page of the earliest surviving manuscript of Thucydides, Florence, Biblioteca Medicea Laurenziana, Plut. 69.2",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     20,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.12
+    ],
+    "seconds": 26
+   }
+  }
+ ]
+}

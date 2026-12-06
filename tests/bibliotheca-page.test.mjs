@@ -2557,3 +2557,284 @@ test('page: a series clicked in the text, then the Map tab chosen before its vie
     }
   } finally { await browser.close(); }
 });
+
+/* ---------- the books' stills (BI-10, step 6; VM-BOOK-PICTURES-DESIGN-6DEC.md, sections 5 and 9) ----------
+   The front picture and the chapter bands, on the real Prince (a front picture and bands in chapters 6, 7, 11, 12, 21
+   and 25) and the other books' picture files. No image comes from Wikimedia or the Internet Archive: every request for
+   one is answered here with a tiny JPEG (or refused, to see a failure), and recorded with whether the chapter's text was
+   drawn when it was asked for. */
+const STILLS = slug => read(`bibliotheca/data/pictures/${slug}.json`);
+const STILL_JPEG = Buffer.from('/9j/4AAQSkZJRgABAQEASABIAAD/2wBDAP//////////////////////////////////////////////////////////////////////////////////////wgALCAABAAEBAREA/8QAFBABAAAAAAAAAAAAAAAAAAAAAP/aAAgBAQABPxA=', 'base64');
+async function stillsPage(browser, hash, { viewport = { width: 1366, height: 768 }, context = {}, init = null, fail = null, speech = null } = {}) {
+  const ctx = await browser.newContext({ viewport, ...context });
+  const asked = [];
+  await ctx.route(/^https:\/\/(upload\.wikimedia\.org|iiif\.archive\.org)\//, async route => {
+    const url = route.request().url();
+    const text = await route.request().frame().evaluate(() => !!document.querySelector('#text p.para')).catch(() => null);
+    asked.push({ url, text });
+    if (fail?.test(url)) return route.abort();
+    return route.fulfill({ status: 200, contentType: 'image/jpeg', body: STILL_JPEG });
+  });
+  const page = await ctx.newPage();
+  const errors = watch(page);
+  if (init) await page.addInitScript(init);
+  if (speech) await page.addInitScript(FAKE_SPEECH, speech);
+  await fakeProxy(page, { available: false });
+  await page.goto(`${BASE}/bibliotheca/neo/${hash}`, { waitUntil: 'domcontentloaded' });
+  await page.waitForSelector('#text p.para', { timeout: 30000 });
+  return { ctx, page, errors, asked };
+}
+const P7 = STILLS('the-prince');
+const FRONT = P7.pictures.find(p => p.place === 'front'), BAND7 = P7.pictures.find(p => p.place.chapters?.[0] === 7);
+const animState = (page, sel) => page.evaluate(s => [...document.querySelectorAll(s)].map(img => ({ states: img.getAnimations().map(a => a.playState), name: getComputedStyle(img).animationName })), sel);
+
+test('the front picture comes after the text and only near the screen', PAGE, async () => {
+  const browser = await launch({ args: ['--mute-audio'] });
+  try {
+    // opened at the book's start: the front picture is asked for once, after the first chapter's text is drawn
+    let o = await stillsPage(browser, '#book=the-prince');
+    await o.page.waitForSelector('.bk-front img[src]', { timeout: 10000 });
+    await o.page.waitForFunction(() => document.querySelector('.bk-front').classList.contains('loaded'), null, { timeout: 10000 });
+    const front = o.asked.filter(a => a.url === FRONT.src);
+    assert.equal(front.length, 1, 'asked for once');
+    assert.equal(front[0].text, true, 'after the first chapter\'s text');
+    assert.equal(await o.page.getAttribute('.bk-front img', 'alt'), FRONT.alt);
+    assert.equal(o.asked.length, 1, 'nothing else: the dedication has no picture of its own');
+    assert.deepEqual(o.errors, []);
+    await o.ctx.close();
+    // opened at the end of chapter 7: the band at its head and the front picture are far above, and not asked for
+    o = await stillsPage(browser, '#book=the-prince&ch=7&p=c07-p18');
+    await o.page.waitForTimeout(1500);
+    const far = await o.page.evaluate(() => [...document.querySelectorAll('.bk-still')].map(f => f.getBoundingClientRect().bottom));
+    assert.ok(far.every(b => b < -800), `both more than 800 px above the screen (${far})`);
+    assert.deepEqual(o.asked, [], 'nothing asked for far from the screen');
+    // brought near: asked for then
+    await o.page.evaluate(() => document.querySelector('.bk-band').scrollIntoView({ block: 'center' }));
+    await o.page.waitForFunction(src => document.querySelector(`.bk-band img[src="${src}"]`), BAND7.src, { timeout: 10000 });
+    // the route records a request once it has looked at the page, a moment after the request is made
+    for (let i = 0; i < 50 && !o.asked.some(a => a.url === BAND7.src); i++) await o.page.waitForTimeout(100);
+    assert.ok(o.asked.some(a => a.url === BAND7.src));
+    assert.deepEqual(o.errors, []);
+    await o.ctx.close();
+  } finally { await browser.close(); }
+});
+
+test('Save-Data shows a button, not an image; a picture that fails keeps its credit and link', PAGE, async () => {
+  const browser = await launch({ args: ['--mute-audio'] });
+  try {
+    const saveData = () => Object.defineProperty(Navigator.prototype, 'connection', { configurable: true, get: () => ({ saveData: true, effectiveType: '4g', addEventListener() {}, removeEventListener() {} }) });
+    let o = await stillsPage(browser, '#book=the-prince&ch=7', { init: saveData });
+    await o.page.waitForTimeout(1500);
+    const shown = await o.page.evaluate(() => [...document.querySelectorAll('.bk-still')].map(f => ({ asks: f.classList.contains('asks'), frame: getComputedStyle(f.querySelector('.bk-still-frame')).display, button: !f.querySelector('[data-show-still]').hidden, src: f.querySelector('img').getAttribute('src'), credit: f.querySelector('figcaption').textContent })));
+    assert.equal(shown.length, 2, 'the front picture and chapter 7\'s band');
+    for (const f of shown) {
+      assert.deepEqual([f.asks, f.frame, f.button, f.src], [true, 'none', true, null], JSON.stringify(f));
+      assert.match(f.credit, /^Image: /, 'the credit stays');
+    }
+    assert.deepEqual(o.asked, [], 'no image asked for');
+    assert.equal(await o.page.textContent('.bk-band [data-show-still]'), 'Show the picture');
+    await o.page.click('.bk-band [data-show-still]');
+    await o.page.waitForFunction(() => document.querySelector('.bk-band').classList.contains('loaded'), null, { timeout: 10000 });
+    assert.deepEqual(o.asked.map(a => a.url), [BAND7.src], 'the one asked for');
+    assert.equal(await o.page.evaluate(() => getComputedStyle(document.querySelector('.bk-band .bk-still-frame')).display), 'block');
+    assert.equal(await o.page.isHidden('.bk-band [data-show-still]'), true);
+    assert.deepEqual(o.errors, []);
+    await o.ctx.close();
+    // an image that does not load: the frame goes, the credit and its links stay
+    o = await stillsPage(browser, '#book=the-prince&ch=7', { fail: /Cesare-Borgia/ });
+    await o.page.waitForFunction(() => document.querySelector('.bk-band').classList.contains('failed'), null, { timeout: 10000 });
+    assert.equal(await o.page.evaluate(() => getComputedStyle(document.querySelector('.bk-band .bk-still-frame')).display), 'none');
+    assert.equal(await o.page.getAttribute('.bk-band figcaption a.bk-still-page', 'href'), BAND7.page);
+    assert.equal(await o.page.isVisible('.bk-band figcaption'), true);
+    await o.ctx.close();
+    // one that fails above the reading place closes its frame without moving the text the reader is at
+    o = await stillsPage(browser, '#book=the-prince&ch=7&p=c07-p18');
+    let release;
+    const gate = new Promise(r => { release = r; });
+    await o.page.route(/Cesare-Borgia/, async route => { await gate; await route.abort(); });
+    await o.page.evaluate(() => { const b = document.querySelector('.bk-band'), head = document.querySelector('#head').getBoundingClientRect().bottom; window.scrollBy(0, b.getBoundingClientRect().bottom - head + 200); });
+    await o.page.waitForSelector('.bk-band img[src]', { timeout: 10000 });
+    const at = () => o.page.evaluate(() => { const head = document.querySelector('#head').getBoundingClientRect().bottom, p = [...document.querySelectorAll('#text p.para')].find(e => e.getBoundingClientRect().top > head); return { id: p.id, top: p.getBoundingClientRect().top, band: document.querySelector('.bk-band').getBoundingClientRect().height }; });
+    const before = await at();
+    release();
+    await o.page.waitForFunction(() => document.querySelector('.bk-band').classList.contains('failed'), null, { timeout: 10000 });
+    await o.page.waitForTimeout(200);
+    const after = await o.page.evaluate(id => ({ top: document.getElementById(id).getBoundingClientRect().top, band: document.querySelector('.bk-band').getBoundingClientRect().height }), before.id);
+    assert.ok(after.band < before.band - 100, `the frame closed (${before.band} → ${after.band})`);
+    assert.ok(Math.abs(after.top - before.top) <= 1, `the text stayed where it was (${before.top} → ${after.top})`);
+    await o.ctx.close();
+  } finally { await browser.close(); }
+});
+
+test('reduced motion: nothing moves', PAGE, async () => {
+  const browser = await launch({ args: ['--mute-audio'] });
+  try {
+    const o = await stillsPage(browser, '#book=the-prince&ch=7', { context: { reducedMotion: 'reduce' } });
+    await o.page.waitForFunction(() => document.querySelector('.bk-band').classList.contains('loaded'), null, { timeout: 10000 });
+    await o.page.waitForTimeout(500);
+    for (const a of await animState(o.page, '.bk-still img')) assert.deepEqual(a, { states: [], name: 'none' }, 'no animation');
+    assert.equal(await o.page.evaluate(() => document.querySelector('.bk-band').classList.contains('running')), false);
+    assert.equal(await o.page.isVisible('.bk-band .bk-still-pause'), false, 'no pause button: nothing to pause');
+    // it stands at its "to" framing
+    const [x, y] = BAND7.motion.to;
+    assert.equal(await o.page.evaluate(() => getComputedStyle(document.querySelector('.bk-band img')).objectPosition), `${x}% ${y}%`);
+    assert.deepEqual(o.errors, []);
+    await o.ctx.close();
+  } finally { await browser.close(); }
+});
+
+test('the pause button and Still pictures stop the motion, and the setting is remembered', PAGE, async () => {
+  const browser = await launch({ args: ['--mute-audio'] });
+  try {
+    const o = await stillsPage(browser, '#book=the-prince&ch=7'), { page } = o;
+    await page.waitForFunction(() => document.querySelector('.bk-band').classList.contains('running'), null, { timeout: 10000 });
+    assert.deepEqual((await animState(page, '.bk-band img'))[0].states, ['running'], 'the band pans while on screen');
+    assert.equal(await page.getAttribute('.bk-band .bk-still-pause', 'aria-label'), 'Pause the picture');
+    // the pause button: this picture only
+    await page.click('.bk-band .bk-still-pause');
+    assert.deepEqual((await animState(page, '.bk-band img'))[0].states, ['paused']);
+    assert.equal(await page.getAttribute('.bk-band .bk-still-pause', 'aria-pressed'), 'true');
+    assert.equal(await page.getAttribute('.bk-band .bk-still-pause', 'aria-label'), 'Move the picture');
+    await page.click('.bk-band .bk-still-pause');
+    assert.deepEqual((await animState(page, '.bk-band img'))[0].states, ['running']);
+    // off screen: it stops
+    await page.evaluate(() => document.querySelector('#text p.para:last-of-type').scrollIntoView());
+    await page.waitForFunction(() => !document.querySelector('.bk-band').classList.contains('running'), null, { timeout: 5000 });
+    await page.evaluate(() => document.querySelector('.bk-band').scrollIntoView({ block: 'center' }));
+    await page.waitForFunction(() => document.querySelector('.bk-band').classList.contains('running'), null, { timeout: 5000 });
+    // the tab out of view: it stops
+    await page.evaluate(() => { Object.defineProperty(document, 'hidden', { configurable: true, get: () => true }); document.dispatchEvent(new Event('visibilitychange')); });
+    assert.equal(await page.evaluate(() => document.querySelector('.bk-band').classList.contains('running')), false);
+    await page.evaluate(() => { delete document.hidden; document.dispatchEvent(new Event('visibilitychange')); });
+    assert.equal(await page.evaluate(() => document.querySelector('.bk-band').classList.contains('running')), true);
+    // "Still pictures": every picture, remembered
+    assert.equal(await page.textContent('#stills-toggle'), 'Still pictures');
+    assert.equal(await page.getAttribute('#stills-toggle', 'aria-pressed'), 'false');
+    await page.click('#stills-toggle');
+    assert.equal(await page.getAttribute('#stills-toggle', 'aria-pressed'), 'true');
+    for (const a of await animState(page, '.bk-still img')) assert.ok(!a.states.includes('running'), JSON.stringify(a));
+    assert.equal(await page.evaluate(() => localStorage.getItem('prp.bibliotheca.stills')), 'true');
+    await page.reload({ waitUntil: 'domcontentloaded' });
+    await page.waitForFunction(() => document.querySelector('.bk-band')?.classList.contains('loaded'), null, { timeout: 10000 });
+    await page.waitForTimeout(300);
+    assert.equal(await page.getAttribute('#stills-toggle', 'aria-pressed'), 'true', 'remembered');
+    assert.equal(await page.evaluate(() => document.querySelector('.bk-band').classList.contains('running')), false);
+    await page.click('#stills-toggle');
+    await page.waitForFunction(() => document.querySelector('.bk-band').classList.contains('running'), null, { timeout: 5000 });
+    assert.equal(await page.evaluate(() => localStorage.getItem('prp.bibliotheca.stills')), 'false');
+    assert.deepEqual(o.errors, []);
+    await o.ctx.close();
+  } finally { await browser.close(); }
+});
+
+test('print leaves the image out and prints its credit', PAGE, async () => {
+  const browser = await launch({ args: ['--mute-audio'] });
+  try {
+    const o = await stillsPage(browser, '#book=the-prince&ch=7'), { page } = o;
+    await page.waitForFunction(() => document.querySelector('.bk-band').classList.contains('loaded'), null, { timeout: 10000 });
+    await page.emulateMedia({ media: 'print' });
+    const printed = await page.evaluate(() => [...document.querySelectorAll('.bk-still')].map(f => ({
+      frame: getComputedStyle(f.querySelector('.bk-still-frame')).display, credit: getComputedStyle(f.querySelector('figcaption')).display,
+      after: getComputedStyle(f.querySelector('a.bk-still-page'), '::after').content, buttons: [...f.querySelectorAll('button')].map(b => getComputedStyle(b).display),
+    })));
+    assert.equal(printed.length, 2);
+    for (const [i, p] of printed.entries()) {
+      const pic = i ? BAND7 : FRONT;
+      assert.equal(p.frame, 'none', 'the image left out');
+      assert.notEqual(p.credit, 'none', 'the credit printed');
+      assert.equal(p.after, `" (${pic.page})"`, 'with the file page\'s address');
+      assert.ok(p.buttons.every(d => d === 'none'), 'no buttons');
+    }
+    await o.ctx.close();
+  } finally { await browser.close(); }
+});
+
+test('on a 375 × 812 phone the front picture is at most 40% of the screen\'s height', PAGE, async () => {
+  const browser = await launch({ args: ['--mute-audio'] });
+  try {
+    for (const slug of ['the-prince', 'origin-of-species', 'suwar-al-kawakib-columbia-ms-or-442', 'xunzi-four-chapters']) {
+      const o = await stillsPage(browser, `#book=${slug}`, { viewport: { width: 375, height: 812 } }), { page } = o;
+      await page.waitForSelector('.bk-front img[src]', { timeout: 10000 });
+      const m = await page.evaluate(() => {
+        const box = s => document.querySelector(s).getBoundingClientRect();
+        return { frame: box('.bk-front .bk-still-frame'), byline: box('#byline'), meta: box('#book-meta'), page: document.documentElement.scrollWidth };
+      });
+      assert.ok(m.frame.height <= 0.4 * 812, `${slug}: ${Math.round(m.frame.height)} px of 812`);
+      assert.ok(m.frame.top >= m.byline.bottom, `${slug}: under the byline`);
+      assert.ok(m.frame.bottom <= m.meta.top, `${slug}: before the book's counts`);
+      assert.ok(m.frame.width <= 375 && m.page <= 375, `${slug}: nothing wider than the phone`);
+      assert.deepEqual(o.errors, []);
+      await o.ctx.close();
+    }
+  } finally { await browser.close(); }
+});
+
+test('the sources footer names every picture shown in the book', PAGE, async () => {
+  const browser = await launch({ args: ['--mute-audio'] });
+  try {
+    for (const slug of ['the-prince', 'origin-of-species', 'diocletian-edict', 'suwar-al-kawakib-columbia-ms-or-442', 'wealth-of-nations-1', 'communist-manifesto', 'xunzi-four-chapters']) {
+      const file = STILLS(slug);
+      const o = await stillsPage(browser, `#book=${slug}`), { page } = o;
+      await page.waitForSelector('#src-stills', { timeout: 20000 });
+      const f = await page.evaluate(() => {
+        const p = document.querySelector('#src-stills');
+        return { head: p.querySelector('b').textContent, text: p.textContent, links: [...p.querySelectorAll('a')].map(a => a.getAttribute('href')), count: document.querySelectorAll('#sources p b').length, heads: [...document.querySelectorAll('#sources p > b:first-child')].map(b => b.textContent) };
+      });
+      assert.equal(f.head, 'Pictures.');
+      assert.equal(f.heads.filter(h => h === 'Pictures.').length, 1, `${slug}: one "Pictures." paragraph`);
+      for (const p of file.pictures) {
+        assert.ok(f.links.includes(p.page), `${slug}: ${p.id}'s page`);
+        if (p.licenceUrl) assert.ok(f.links.includes(p.licenceUrl), `${slug}: ${p.id}'s licence, linked`);
+        if (!p.iiif) assert.ok(f.text.includes(p.title) && f.text.includes(p.unknownAuthor ? 'Unknown author (as the file page states)' : p.author) && (!p.date || f.text.includes(p.date)), `${slug}: ${p.id}'s title, author and date`);
+      }
+      assert.ok(f.text.includes('read 6 December 2026'), `${slug}: the day read`);
+      assert.match(f.text, /PD-Art policy, and Article 14 of Directive \(EU\) 2019\/790/, `${slug}: decision 4's sentence`);
+      // and every picture the reader sees in the book is one of those (the front now, a chapter's band at its chapter)
+      const shown = await page.evaluate(() => [...document.querySelectorAll('.bk-still')].map(f => f.dataset.still));
+      for (const id of shown) assert.ok(file.pictures.some(p => p.id === id), `${slug}: ${id}`);
+      assert.deepEqual(o.errors, []);
+      await o.ctx.close();
+    }
+  } finally { await browser.close(); }
+});
+
+test('the narrator reads no caption, credit or alt text, and a picture does not pause it', PAGE, async () => {
+  const browser = await launch({ args: ['--mute-audio'] });
+  try {
+    const { page, errors, ctx } = await reading(browser, '#book=the-prince&ch=7', { speech: { ms: 120 }, ar: false });
+    await page.keyboard.press('n');
+    await page.waitForSelector('#nar:not([hidden])');
+    await page.keyboard.press('r');
+    await page.waitForFunction(() => window.__spoken.length >= 4, null, { timeout: 20000 });
+    const said = (await page.evaluate(() => window.__spoken.map(s => s.text))).join(' ');
+    for (const words of ['Image:', 'Wikimedia Commons', 'Public domain', BAND7.alt, BAND7.author, FRONT.alt]) assert.ok(!said.includes(words), `not read: ${words}`);
+    assert.equal((await narAt(page)).playing, true, 'still reading with the band on screen');
+    assert.deepEqual(errors, []);
+    await ctx.close();
+  } finally { await browser.close(); }
+});
+
+test('Screens only: a still takes its turn, with its credit on the stage', PAGE, async () => {
+  const browser = await launch({ args: ['--mute-audio'] });
+  try {
+    // Diocletian's Edict has no Kino scene: its first picture turn is chapter 0's own still, the Tetrarchs
+    const edict = STILLS('diocletian-edict'), band = edict.pictures.find(p => p.place.chapters?.[0] === 0);
+    const o = await stillsPage(browser, '#book=diocletian-edict&ch=0', { speech: { ms: 400 } }), { page } = o;
+    await page.keyboard.press('a');
+    await page.waitForSelector('#nar:not([hidden])');
+    await page.keyboard.press('d');
+    await page.waitForSelector('#layout.fill');
+    await page.keyboard.press('r');
+    await page.waitForSelector('#picture:not([hidden])', { timeout: 60000 });
+    assert.equal(await page.getAttribute('#picture-stage', 'data-key'), `still:${band.id}`);
+    await page.waitForFunction(src => document.querySelector(`#picture-stage .kn-v-portrait .frame img[src="${src}"]`), band.src, { timeout: 10000 });
+    const credit = await page.evaluate(() => { const c = document.querySelector('#picture-stage .kn-credit'); return { text: c.textContent, links: [...c.querySelectorAll('a')].map(a => a.getAttribute('href')) }; });
+    assert.equal(credit.text, `Image: ${band.author}, ${band.date} · ${band.licence} · Wikimedia Commons`);
+    assert.deepEqual(credit.links, [band.licenceUrl, band.page], 'the licence and the file page, linked');
+    assert.equal(await page.textContent('#picture-cap'), `${band.title} · a picture shown with ${read('bibliotheca/data/books/diocletian-edict.json').title}`);
+    assert.equal(await page.getAttribute('#picture-stage .kn-v-portrait .frame img', 'alt'), band.alt);
+    await page.keyboard.press('Escape');
+    assert.deepEqual(o.errors, []);
+    await o.ctx.close();
+  } finally { await browser.close(); }
+});

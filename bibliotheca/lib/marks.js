@@ -200,6 +200,32 @@ export const unitWord = (b, n) => `${b?.selection ? 'part' : 'chapter'}${n === 1
 export const SHOW_PICTURE = 'Show the picture';
 export const fullPicture = n => `Full picture (image ${n})`;
 export const pictureAlt = n => `Image ${n} of the manuscript`;
+
+/* ---------- the books' stills (BI-10, step 6; VM-BOOK-PICTURES-DESIGN-6DEC.md, section 5) ----------
+   A picture at the book's front and at some chapters' heads, panned slowly (bibliotheca/neo/lib/stills.js). Every word
+   the reader sees about them is here: the setting, the pause button, the credit under each picture and the sources'
+   "Pictures." paragraph. */
+export const STILL_PICTURES = 'Still pictures';
+export const STILL_PICTURES_TITLE = 'Still pictures: stop every moving picture in the books. This device remembers it.';
+export const PAUSE_PICTURE = 'Pause the picture';
+export const PLAY_PICTURE = 'Move the picture';
+export const NEXT_PICTURE = 'Next picture';
+export const UNKNOWN_AUTHOR = 'Unknown author (as the file page states)';
+export const IMAGE_PREFIX = 'Image: ';
+export const COMMONS = 'Wikimedia Commons';
+export const STILL_AT_FRONT = 'at the front';
+export const stillAtChapter = label => `with ${label}`;
+export const stillRead = iso => `read ${longDate(iso)}`;
+/** A still's turn in Screens only: the caption under Kino's stage (the credit is on the stage). */
+export const stillTurn = book => `a picture shown with ${book}`;
+/** One picture from Wikimedia Commons in the sources: "Title (at the front): author, date. Licence. Wikimedia Commons,
+    read 6 December 2026." The licence and the last words are links (app.js). */
+export const stillSource = ({ title, place, author, date }) => `${title} (${place}): ${[author, date].filter(Boolean).join(', ')}.`;
+export const COMMONS_PAGE = 'Wikimedia Commons file page';
+/** The manuscript's pages shown as stills (the Fixed Stars): one sentence, each page a link. */
+export const manuscriptStills = ({ licence, read }) => `Pages of this manuscript are also shown at the front and at chapter heads. Each is ${licence.charAt(0).toLowerCase()}${licence.slice(1)}, ${stillRead(read)}:`;
+/** Decision 4 of the design (6 December 2026), said once under the pictures. */
+export const PD_ART = 'Vitruvian Manager treats a faithful photograph of a public-domain picture as public domain. It follows Wikimedia Commons\' PD-Art policy, and Article 14 of Directive (EU) 2019/790. A photograph of a thing in three dimensions, such as a coin, a carving or an inscription, is used only under its photographer\'s own licence.';
 export const SIGN_NAMES = {
   doubt: 'Doubtful reading', gap: 'Gap in the source', unread: 'Words not read', blank: 'Left blank',
   margin: 'In the margin', above: 'Above the line', laterhand: 'In a later hand', catchword: 'Catchword',

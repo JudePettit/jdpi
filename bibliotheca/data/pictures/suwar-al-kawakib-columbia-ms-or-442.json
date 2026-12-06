@@ -1,0 +1,1682 @@
+{
+ "slug": "suwar-al-kawakib-columbia-ms-or-442",
+ "built": "2026-12-06",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "image-216",
+   "place": "front",
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0215.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0215.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 216 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 216,
+   "bytes": 61591,
+   "read": "2026-12-06",
+   "alt": "Image 216 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-29",
+   "place": {
+    "chapters": [
+     1,
+     1
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0028.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0028.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 29 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 29,
+   "bytes": 79230,
+   "read": "2026-12-06",
+   "alt": "Image 29 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-33",
+   "place": {
+    "chapters": [
+     2,
+     2
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0032.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0032.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 33 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 33,
+   "bytes": 73027,
+   "read": "2026-12-06",
+   "alt": "Image 33 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-40",
+   "place": {
+    "chapters": [
+     3,
+     3
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0039.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0039.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 40 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 40,
+   "bytes": 71188,
+   "read": "2026-12-06",
+   "alt": "Image 40 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-45",
+   "place": {
+    "chapters": [
+     4,
+     4
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0044.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0044.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 45 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 45,
+   "bytes": 85207,
+   "read": "2026-12-06",
+   "alt": "Image 45 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-50",
+   "place": {
+    "chapters": [
+     5,
+     5
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0049.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0049.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 50 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 50,
+   "bytes": 62167,
+   "read": "2026-12-06",
+   "alt": "Image 50 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-58",
+   "place": {
+    "chapters": [
+     7,
+     7
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0057.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0057.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 58 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 58,
+   "bytes": 64947,
+   "read": "2026-12-06",
+   "alt": "Image 58 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-62",
+   "place": {
+    "chapters": [
+     8,
+     8
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0061.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0061.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 62 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 62,
+   "bytes": 74425,
+   "read": "2026-12-06",
+   "alt": "Image 62 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-65",
+   "place": {
+    "chapters": [
+     9,
+     9
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0064.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0064.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 65 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 65,
+   "bytes": 60542,
+   "read": "2026-12-06",
+   "alt": "Image 65 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-71",
+   "place": {
+    "chapters": [
+     10,
+     10
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0070.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0070.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 71 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 71,
+   "bytes": 78066,
+   "read": "2026-12-06",
+   "alt": "Image 71 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-77",
+   "place": {
+    "chapters": [
+     11,
+     11
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0076.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0076.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 77 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 77,
+   "bytes": 64427,
+   "read": "2026-12-06",
+   "alt": "Image 77 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-83",
+   "place": {
+    "chapters": [
+     12,
+     12
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0082.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0082.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 83 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 83,
+   "bytes": 59605,
+   "read": "2026-12-06",
+   "alt": "Image 83 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-92",
+   "place": {
+    "chapters": [
+     13,
+     13
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0091.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0091.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 92 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 92,
+   "bytes": 68843,
+   "read": "2026-12-06",
+   "alt": "Image 92 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-97",
+   "place": {
+    "chapters": [
+     14,
+     14
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0096.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0096.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 97 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 97,
+   "bytes": 49777,
+   "read": "2026-12-06",
+   "alt": "Image 97 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-102",
+   "place": {
+    "chapters": [
+     15,
+     15
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0101.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0101.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 102 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 102,
+   "bytes": 84774,
+   "read": "2026-12-06",
+   "alt": "Image 102 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-104",
+   "place": {
+    "chapters": [
+     16,
+     16
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0103.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0103.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 104 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 104,
+   "bytes": 76231,
+   "read": "2026-12-06",
+   "alt": "Image 104 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-106",
+   "place": {
+    "chapters": [
+     17,
+     17
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0105.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0105.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 106 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 106,
+   "bytes": 64203,
+   "read": "2026-12-06",
+   "alt": "Image 106 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-109",
+   "place": {
+    "chapters": [
+     18,
+     18
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0108.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0108.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 109 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 109,
+   "bytes": 57097,
+   "read": "2026-12-06",
+   "alt": "Image 109 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-113",
+   "place": {
+    "chapters": [
+     19,
+     19
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0112.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0112.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 113 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 113,
+   "bytes": 92626,
+   "read": "2026-12-06",
+   "alt": "Image 113 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-127",
+   "place": {
+    "chapters": [
+     22,
+     22
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0126.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0126.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 127 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 127,
+   "bytes": 80543,
+   "read": "2026-12-06",
+   "alt": "Image 127 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-136",
+   "place": {
+    "chapters": [
+     23,
+     23
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0135.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0135.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 136 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 136,
+   "bytes": 57732,
+   "read": "2026-12-06",
+   "alt": "Image 136 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-143",
+   "place": {
+    "chapters": [
+     24,
+     24
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0142.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0142.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 143 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 143,
+   "bytes": 63758,
+   "read": "2026-12-06",
+   "alt": "Image 143 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-148",
+   "place": {
+    "chapters": [
+     25,
+     25
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0147.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0147.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 148 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 148,
+   "bytes": 70114,
+   "read": "2026-12-06",
+   "alt": "Image 148 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-154",
+   "place": {
+    "chapters": [
+     26,
+     26
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0153.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0153.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 154 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 154,
+   "bytes": 57905,
+   "read": "2026-12-06",
+   "alt": "Image 154 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-162",
+   "place": {
+    "chapters": [
+     27,
+     27
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0161.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0161.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 162 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 162,
+   "bytes": 76005,
+   "read": "2026-12-06",
+   "alt": "Image 162 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-167",
+   "place": {
+    "chapters": [
+     28,
+     28
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0166.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0166.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 167 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 167,
+   "bytes": 57480,
+   "read": "2026-12-06",
+   "alt": "Image 167 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-172",
+   "place": {
+    "chapters": [
+     29,
+     29
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0171.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0171.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 172 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 172,
+   "bytes": 70902,
+   "read": "2026-12-06",
+   "alt": "Image 172 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-180",
+   "place": {
+    "chapters": [
+     30,
+     30
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0179.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0179.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 180 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 180,
+   "bytes": 74374,
+   "read": "2026-12-06",
+   "alt": "Image 180 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-193",
+   "place": {
+    "chapters": [
+     32,
+     32
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0192.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0192.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 193 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 193,
+   "bytes": 66801,
+   "read": "2026-12-06",
+   "alt": "Image 193 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-201",
+   "place": {
+    "chapters": [
+     33,
+     33
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0200.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0200.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 201 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 201,
+   "bytes": 63298,
+   "read": "2026-12-06",
+   "alt": "Image 201 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-208",
+   "place": {
+    "chapters": [
+     34,
+     34
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0207.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0207.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 208 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 208,
+   "bytes": 58837,
+   "read": "2026-12-06",
+   "alt": "Image 208 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-215",
+   "place": {
+    "chapters": [
+     35,
+     35
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0214.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0214.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 215 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 215,
+   "bytes": 62715,
+   "read": "2026-12-06",
+   "alt": "Image 215 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-222",
+   "place": {
+    "chapters": [
+     36,
+     36
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0221.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0221.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 222 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 222,
+   "bytes": 55440,
+   "read": "2026-12-06",
+   "alt": "Image 222 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-226",
+   "place": {
+    "chapters": [
+     37,
+     37
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0225.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0225.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 226 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 226,
+   "bytes": 78008,
+   "read": "2026-12-06",
+   "alt": "Image 226 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-229",
+   "place": {
+    "chapters": [
+     38,
+     38
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0228.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0228.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 229 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 229,
+   "bytes": 93178,
+   "read": "2026-12-06",
+   "alt": "Image 229 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-240",
+   "place": {
+    "chapters": [
+     40,
+     40
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0239.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0239.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 240 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 240,
+   "bytes": 65368,
+   "read": "2026-12-06",
+   "alt": "Image 240 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-248",
+   "place": {
+    "chapters": [
+     41,
+     41
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0247.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0247.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 248 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 248,
+   "bytes": 60388,
+   "read": "2026-12-06",
+   "alt": "Image 248 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-252",
+   "place": {
+    "chapters": [
+     42,
+     42
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0251.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0251.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 252 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 252,
+   "bytes": 73727,
+   "read": "2026-12-06",
+   "alt": "Image 252 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-259",
+   "place": {
+    "chapters": [
+     44,
+     44
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0258.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0258.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 259 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 259,
+   "bytes": 72306,
+   "read": "2026-12-06",
+   "alt": "Image 259 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-268",
+   "place": {
+    "chapters": [
+     45,
+     45
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0267.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0267.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 268 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 268,
+   "bytes": 67529,
+   "read": "2026-12-06",
+   "alt": "Image 268 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-263",
+   "place": {
+    "chapters": [
+     46,
+     46
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0262.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0262.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 263 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 263,
+   "bytes": 59132,
+   "read": "2026-12-06",
+   "alt": "Image 263 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "image-266",
+   "place": {
+    "chapters": [
+     47,
+     47
+    ]
+   },
+   "file": null,
+   "page": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0265.jp2/full/max/0/default.jpg",
+   "src": "https://iiif.archive.org/image/iiif/3/ldpd_14649868_000%2Fldpd_14649868_000_jp2.zip%2Fldpd_14649868_000_jp2%2Fldpd_14649868_000_0265.jp2/full/500,/0/default.jpg",
+   "width": 500,
+   "height": 804,
+   "title": "Image 266 of the manuscript",
+   "author": "Columbia University, Rare Book & Manuscript Library, MS Or 442",
+   "date": "undated, probably copied in the 18th or 19th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "licenceText": "Public domain (Public Domain Mark 1.0), as published by OPenn",
+   "basis": "pd-art",
+   "credit": "Columbia University, Rare Book & Manuscript Library, MS Or 442, Kitāb-i Ṣuwar al-kawākib. Images: public domain (Public Domain Mark 1.0), via OPenn and the Internet Archive (ldpd_14649868_000). Digitised by the Muslim World Manuscripts Project, funded by CLIR. Catalogue description: CC0 1.0.",
+   "iiif": 266,
+   "bytes": 61144,
+   "read": "2026-12-06",
+   "alt": "Image 266 of the manuscript",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  }
+ ]
+}

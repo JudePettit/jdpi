@@ -1,0 +1,27 @@
+{
+ "note": "The books that have a picture file in this folder; written by bibliotheca/scripts/build-pictures.mjs.",
+ "books": [
+  "capital-and-interest",
+  "communist-manifesto",
+  "decline-and-fall-1",
+  "decline-and-fall-2",
+  "decline-and-fall-3",
+  "decline-and-fall-4",
+  "decline-and-fall-5",
+  "decline-and-fall-6",
+  "diocletian-edict",
+  "karl-marx-and-the-close-of-his-system",
+  "natural-value",
+  "on-war",
+  "origin-of-money",
+  "origin-of-species",
+  "peloponnesian-war",
+  "positive-theory-of-capital",
+  "salt-and-iron-1",
+  "suwar-al-kawakib-columbia-ms-or-442",
+  "the-prince",
+  "wealth-of-nations-1",
+  "wealth-of-nations-2",
+  "xunzi-four-chapters"
+ ]
+}

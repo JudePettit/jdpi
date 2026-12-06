@@ -1,0 +1,310 @@
+{
+ "slug": "the-prince",
+ "built": "2026-12-06",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "machiavelli-santi-di-tito",
+   "place": "front",
+   "file": "File:Portrait of Niccolò Machiavelli by Santi di Tito.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Niccol%C3%B2_Machiavelli_by_Santi_di_Tito.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Portrait_of_Niccol%C3%B2_Machiavelli_by_Santi_di_Tito.jpg/500px-Portrait_of_Niccol%C3%B2_Machiavelli_by_Santi_di_Tito.jpg",
+   "width": 500,
+   "height": 643,
+   "title": "Portrait of Niccolò Machiavelli",
+   "author": "Santi di Tito",
+   "date": "between 1550 and 1600",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Santi di Tito",
+     "year": 1603,
+     "source": "https://www.wikidata.org/wiki/Q206697"
+    }
+   ],
+   "bytes": 57250,
+   "read": "2026-12-06",
+   "alt": "Portrait of Niccolò Machiavelli, painted by Santi di Tito",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     20,
+     1.14
+    ],
+    "seconds": 22
+   }
+  },
+  {
+   "id": "savonarola-fra-bartolomeo",
+   "place": {
+    "chapters": [
+     6,
+     6
+    ]
+   },
+   "file": "File:Fra Bartolomeo - Portrait of Girolamo Savonarola - WGA01376.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fra_Bartolomeo_-_Portrait_of_Girolamo_Savonarola_-_WGA01376.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Fra_Bartolomeo_-_Portrait_of_Girolamo_Savonarola_-_WGA01376.jpg/500px-Fra_Bartolomeo_-_Portrait_of_Girolamo_Savonarola_-_WGA01376.jpg",
+   "width": 500,
+   "height": 707,
+   "title": "Portrait of Girolamo Savonarola",
+   "author": "Fra Bartolomeo",
+   "date": "circa 1498",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Fra Bartolomeo",
+     "year": 1517,
+     "source": "https://www.wikidata.org/wiki/Q7780"
+    }
+   ],
+   "bytes": 95398,
+   "read": "2026-12-06",
+   "alt": "Portrait of Girolamo Savonarola, painted by Fra Bartolomeo",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     20,
+     1.04
+    ],
+    "to": [
+     50,
+     40,
+     1.12
+    ],
+    "seconds": 24
+   }
+  },
+  {
+   "id": "cesare-borgia-leonardo",
+   "place": {
+    "chapters": [
+     7,
+     7
+    ]
+   },
+   "file": "File:Cesare-Borgia-sketches-by-Leonardo-da-Vinci.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cesare-Borgia-sketches-by-Leonardo-da-Vinci.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Cesare-Borgia-sketches-by-Leonardo-da-Vinci.jpg/500px-Cesare-Borgia-sketches-by-Leonardo-da-Vinci.jpg",
+   "width": 500,
+   "height": 191,
+   "title": "Three sketches of the head of a man by Leonardo da Vinci, executed during the period in which he worked as chief engineer and architect for Cesare Borgia, who…",
+   "author": "Leonardo da Vinci",
+   "date": "between summer 1502 and January 1503",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Leonardo da Vinci",
+     "year": 1519,
+     "source": "https://www.wikidata.org/wiki/Q762"
+    }
+   ],
+   "bytes": 32412,
+   "read": "2026-12-06",
+   "alt": "Three sketches of the head of a man by Leonardo da Vinci, thought to be Cesare Borgia",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     20,
+     50,
+     1.04
+    ],
+    "to": [
+     80,
+     50,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "alexander-vi-pinturicchio",
+   "place": {
+    "chapters": [
+     11,
+     11
+    ]
+   },
+   "file": "File:Alexander VI - Pinturicchio detail.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexander_VI_-_Pinturicchio_detail.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Alexander_VI_-_Pinturicchio_detail.jpg/500px-Alexander_VI_-_Pinturicchio_detail.jpg",
+   "width": 500,
+   "height": 588,
+   "title": "Detail showing Pope Alexander VI . (Rodrigo Borgia)",
+   "author": "Pinturicchio",
+   "date": "between 1492 and 1495",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Pinturicchio",
+     "year": 1513,
+     "source": "https://www.wikidata.org/wiki/Q5591"
+    }
+   ],
+   "bytes": 148280,
+   "read": "2026-12-06",
+   "alt": "Pope Alexander VI (Rodrigo Borgia), a detail of Pinturicchio's fresco of the Resurrection",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     45,
+     1.12
+    ],
+    "seconds": 24
+   }
+  },
+  {
+   "id": "charles-viii-bassano",
+   "place": {
+    "chapters": [
+     12,
+     12
+    ]
+   },
+   "file": "File:Battle scene Charles VIII receiving the crown of Napoli-Francesco Bassano-MBA Lyon A166-IMG 0305.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Battle_scene_Charles_VIII_receiving_the_crown_of_Napoli-Francesco_Bassano-MBA_Lyon_A166-IMG_0305.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Battle_scene_Charles_VIII_receiving_the_crown_of_Napoli-Francesco_Bassano-MBA_Lyon_A166-IMG_0305.jpg/500px-Battle_scene_Charles_VIII_receiving_the_crown_of_Napoli-Francesco_Bassano-MBA_Lyon_A166-IMG_0305.jpg",
+   "width": 500,
+   "height": 315,
+   "title": "Battle scene, said \" Charles VIII receiving the crown of Napoli\"",
+   "author": "Francesco Bassano the Younger",
+   "date": "circa 1585",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Francesco Bassano the Younger",
+     "year": 1592,
+     "source": "https://www.wikidata.org/wiki/Q705079"
+    }
+   ],
+   "bytes": 57049,
+   "read": "2026-12-06",
+   "alt": "A battle scene by Francesco Bassano the Younger, said to show Charles VIII receiving the crown of Naples",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     30,
+     50,
+     1.04
+    ],
+    "to": [
+     70,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "ferdinand-sittow",
+   "place": {
+    "chapters": [
+     21,
+     21
+    ]
+   },
+   "file": "File:Michel Sittow 004.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michel_Sittow_004.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Michel_Sittow_004.jpg/500px-Michel_Sittow_004.jpg",
+   "width": 500,
+   "height": 670,
+   "title": "Ferdinand II of Aragon, the Catholic",
+   "author": "Michael Sittow",
+   "date": "late 15 th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Michael Sittow",
+     "year": 1525,
+     "source": "https://www.wikidata.org/wiki/Q372203"
+    }
+   ],
+   "bytes": 108051,
+   "read": "2026-12-06",
+   "alt": "Ferdinand II of Aragon, painted by Michael Sittow",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     20,
+     1.04
+    ],
+    "to": [
+     50,
+     40,
+     1.12
+    ],
+    "seconds": 24
+   }
+  },
+  {
+   "id": "julius-ii-raphael",
+   "place": {
+    "chapters": [
+     25,
+     25
+    ]
+   },
+   "file": "File:Raffaello Sanzio - Ritratto di Papa Giulio II (National Gallery, London).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Raffaello_Sanzio_-_Ritratto_di_Papa_Giulio_II_(National_Gallery,_London).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Raffaello_Sanzio_-_Ritratto_di_Papa_Giulio_II_%28National_Gallery%2C_London%29.jpg/500px-Raffaello_Sanzio_-_Ritratto_di_Papa_Giulio_II_%28National_Gallery%2C_London%29.jpg",
+   "width": 500,
+   "height": 677,
+   "title": "Portrait of Pope Julius II",
+   "author": "Raphael",
+   "date": "1511",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Raphael",
+     "year": 1520,
+     "source": "https://www.wikidata.org/wiki/Q5597"
+    }
+   ],
+   "bytes": 63275,
+   "read": "2026-12-06",
+   "alt": "Portrait of Pope Julius II, painted by Raphael",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     20,
+     1.04
+    ],
+    "to": [
+     50,
+     40,
+     1.12
+    ],
+    "seconds": 24
+   }
+  }
+ ]
+}

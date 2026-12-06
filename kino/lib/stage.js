@@ -374,12 +374,23 @@ export class Stage {
   titleHtml(v, doc) {
     return `<div class="kicker">${esc(v.kicker || 'Kino')}</div><h3>${esc(v.heading || doc.title)}</h3><div class="rule"></div>${v.sub ? `<div class="sub">${esc(v.sub)}</div>` : ''}`;
   }
-  image(v) { const m = this.opts.media || {}; const file = v.file || m.qids?.[v.qid]; return file ? { file, ...(m.files?.[file] || {}) } : null; }
+  /* The picture of a portrait: a Commons file of media.json (by file or by Wikidata QID), or a direct record carried by
+     the scene itself, v.image = { src, author, date, licence, licenceUrl, page, pageLabel, alt } (Bibliotheca's stills,
+     BI-10: their credit comes with them, read by bibliotheca/scripts/build-pictures.mjs). */
+  image(v) {
+    if (v.image?.src && v.image?.page && v.image?.licence) {
+      const d = v.image;
+      return { direct: true, src: d.src, artist: d.author, date: d.date, licence: d.licence, licenceUrl: d.licenceUrl || null, page: d.page, pageLabel: d.pageLabel || null, title: d.alt };
+    }
+    const m = this.opts.media || {}; const file = v.file || m.qids?.[v.qid]; return file ? { file, ...(m.files?.[file] || {}) } : null;
+  }
   portraitHtml(v) {
     const img = this.image(v), pos = esc(v.position || '50% 25%');
     if (img?.src) {
       const who = img.artist || img.credit || 'Unknown author';
-      this.credit.innerHTML = `Image: ${esc(who.length > 70 ? who.slice(0, 68) + '…' : who)}${img.date ? `, ${esc(img.date)}` : ''} · ${esc(img.licence || 'see licence')} · <a href="${esc(img.page)}" target="_blank" rel="noopener">Wikimedia Commons</a>`;
+      // a direct record's licence is linked to its address, and its page may be other than a Commons file page
+      const licence = img.direct && img.licenceUrl ? `<a href="${esc(img.licenceUrl)}" target="_blank" rel="noopener">${esc(img.licence)}</a>` : esc(img.licence || 'see licence');
+      this.credit.innerHTML = `Image: ${esc(who.length > 70 ? who.slice(0, 68) + '…' : who)}${img.date ? `, ${esc(img.date)}` : ''} · ${licence} · <a href="${esc(img.page)}" target="_blank" rel="noopener">${esc((img.direct && img.pageLabel) || 'Wikimedia Commons')}</a>`;
     }
     return `${img?.src ? `<img class="bg" src="${esc(img.src)}" alt="" aria-hidden="true">` : ''}
       <div class="text"><div class="rule"></div><h3>${esc(v.heading || this.scene.title)}</h3>${v.sub ? `<div class="sub">${esc(v.sub)}</div>` : ''}</div>

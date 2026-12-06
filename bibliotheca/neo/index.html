@@ -37,6 +37,8 @@
         <select id="shelf-kind" class="prp-select"></select></span>
         <label class="prp-label" for="shelf" id="shelf-label">Book</label>
         <select id="shelf" class="prp-select"></select>
+        <!-- The books' stills (BI-10): one setting stops every moving picture, remembered on this device (app.js). -->
+        <button type="button" class="prp-btn sm" id="stills-toggle" aria-pressed="false" hidden></button>
         <span class="spacer"></span>
         <span class="keys" aria-hidden="true"><kbd>←</kbd> <kbd>→</kbd> chapters · <kbd>J</kbd> <kbd>K</kbd> paragraphs · <kbd>P</kbd> AR Mode · <kbd>T</kbd> terms on screen · <kbd>N</kbd> Reader · <kbd>A</kbd> AR Reader · <kbd>R</kbd> read · <kbd>F</kbd> full screen</span>
       </div>
@@ -45,6 +47,10 @@
         <article class="nc-book" id="book" aria-labelledby="book-title">
           <div class="nc-col">
             <header class="nc-book-front">
+              <!-- The book's front picture (BI-10): beside the title on a wide screen, under the byline on a phone; drawn by
+                   app.js from bibliotheca/data/pictures/<slug>.json (lib/stills.js), asked for after the first chapter's
+                   text and only near the screen. Empty for a book with none. -->
+              <div class="nc-front-still" id="book-still" hidden></div>
               <!-- The context mark "!" (order step 5, the marks design (c)) stands beside the title of a text whose row
                    carries a context record: a button opening the shared popover below; hidden for every other text. -->
               <div class="nc-title-row"><h2 class="nc-book-title" id="book-title">…</h2><button type="button" class="bk-mark bk-context" id="book-context" aria-expanded="false" hidden><span aria-hidden="true">!</span></button></div>

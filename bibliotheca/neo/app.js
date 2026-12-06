@@ -72,6 +72,8 @@ import { shellHash, shellUrl } from '../../kino/lib/links.js';
 import { SPEEDS } from './lib/narrate.js';
 import { chapterTerms, span, nearestTerm, follow, fresh, tour, SCREEN, TOUR_EVERY } from './lib/follow.js';
 import { picturesFor, turnOf } from './lib/pictures.js';
+// The books' stills (BI-10, step 6): the front picture and the chapters' bands (lib/stills.js).
+import { STILL_KEY, frontStill, chapterStills, moves, lowData, stillHtml, sourcesParts, partsHtml, stillScene } from './lib/stills.js';
 import { flatScenes } from '../../kino/lib/format.js';
 import { Narrator, KEYS } from './lib/narrator.js';
 import { WORDING, isShown, plain, cite, nameMap, linksFrom, readOn } from '../lib/sources.js';
@@ -80,7 +82,8 @@ import { WORDING, isShown, plain, cite, nameMap, linksFrom, readOn } from '../li
 import { isTranslated, translatedChapterHtml, partFills, partPath, introHtml, originalHtml } from './lib/translated.js';
 import { TRANSLATED_BY_AI, SHELF_SUFFIX, SPOKEN_LABEL, META_AUTHORSHIP, ORIGINAL_BADGE, TRANSLATION_HEAD, PICTURES_HEAD, ORIGINAL_KEY_HEAD, AI_BYLINE_TAIL, SOURCE_TRANSLATION_TAIL, WORDS_PROSE, unitWord,
   LABEL_MORE, INTRO_HEAD, UNTAGGED, META_RIGHTS_AI, aiLabel, textCcBySa, rightsOriginal, EU_ORIGINAL_SUBJECT, PICTURES_RIGHTS, shortNames,
-  shelfOf, shelfById, shelvesHeld, SHELF_LABEL, RENAMED, CONTEXT_NAME, contextLines, positionsView, positionChip, POSITION_HEADS } from '../lib/marks.js';
+  shelfOf, shelfById, shelvesHeld, SHELF_LABEL, RENAMED, CONTEXT_NAME, contextLines, positionsView, positionChip, POSITION_HEADS,
+  STILL_PICTURES, STILL_PICTURES_TITLE, PAUSE_PICTURE, PLAY_PICTURE, stillTurn } from '../lib/marks.js';
 
 const $ = s => document.querySelector(s);
 const $$ = (s, root = document) => [...root.querySelectorAll(s)];
@@ -129,6 +132,10 @@ const S = {
   // visit, in memory only); whether the narrator is reading it now (prelude); the chapter's part files, fetched once
   // (parts, by "slug/n"); the observer that fetches a page's picture as the reader nears it (picObs).
   labelSaid: new Set(), prelude: false, parts: new Map(), picObs: null,
+  // The books' stills (BI-10): the open book's picture file (stills, null for a book with none); the observer that asks
+  // for a picture as the reader nears it (stillObs) and the one that knows which are on screen (moveObs); "Still
+  // pictures", remembered (stillsOff).
+  stills: null, stillObs: null, moveObs: null, stillsOff: store.get(STILL_KEY, false) === true,
 };
 const inSide = inSidePane();
 let narr = null; // the narrator, made when the mode is first turned on
@@ -166,6 +173,10 @@ const once = f => { let p = null; return () => (p ||= f().catch(e => { p = null;
 const loadRegistry = once(() => getJson(new URL('registry.json', SHELL)));
 const loadWars = once(() => getJson(new URL('battlefield/focus/data/index.json', SHELL)).then(d => d.wars || []));
 const loadEnergy = once(() => getJson(new URL('kardashev/data/energy.json', SHELL)));
+// The books that have a picture file (bibliotheca/data/pictures/index.json), so a book with none asks for nothing; then
+// the book's own file. Either missing: no pictures, and the book reads as before.
+const loadStillsIndex = once(() => getJson(`${DATA}pictures/index.json`).then(d => new Set(d.books || []), () => new Set()));
+const loadStills = slug => loadStillsIndex().then(has => (has.has(slug) ? getJson(`${DATA}pictures/${encodeURIComponent(slug)}.json`) : null)).catch(() => null);
 // National Analysis's countries by Wikidata ID (its brief, the small file Geopolitical Volatility reads): QID → ISO3,
 // for the row that opens one country as it is today (lib/era.js, todayCountries).
 const loadNational = once(() => getJson(new URL('national/data/brief.json', SHELL)).then(d => new Map((d.countries || []).filter(c => c.qid && c.iso3).map(c => [c.qid, c.iso3]))));
@@ -192,16 +203,19 @@ async function loadBook(slug) {
   // frame scheduled by the observer would look for them, and a big volume takes a moment).
   S.observer?.disconnect(); S.observer = null;
   S.picObs?.disconnect(); S.picObs = null;
+  S.stillObs?.disconnect(); S.stillObs = null; S.moveObs?.disconnect(); S.moveObs = null;
   S.ci = -1; S.visible = new Set(); S.current = null; S.pin = null; S.chipsKey = '';
-  let book, links = null;
+  let book, links = null, stills = null;
   // The source links are read with the book, so their line is in the front matter before a deep link scrolls (a line
-  // added afterwards would push the paragraph down from under the head).
-  try { [book, links] = await Promise.all([getJson(`${DATA}books/${encodeURIComponent(slug)}.json`), loadLinks().catch(() => null)]); } catch (e) {
+  // added afterwards would push the paragraph down from under the head); so is the picture file, whose front picture
+  // keeps its room from the start (the image itself is asked for later).
+  try { [book, links, stills] = await Promise.all([getJson(`${DATA}books/${encodeURIComponent(slug)}.json`), loadLinks().catch(() => null), loadStills(slug)]); } catch (e) {
     if (seq === S.bookSeq) $('#text').innerHTML = `<p class="prp-empty">This book could not load: ${esc(e.message)}</p>`;
     return false;
   }
   if (seq !== S.bookSeq) return false;
   S.book = book; S.row = S.shelf.find(b => b.slug === slug) || null; S.chapters = book.chapters || []; S.ci = -1;
+  S.stills = stills?.slug === slug ? stills : null;
   S.labels = new Map(book.author?.qid ? [[book.author.qid, book.author.name]] : []);
   for (const c of S.chapters) for (const p of c.paragraphs) for (const t of validTerms(p)) if (!S.labels.has(t.qid)) S.labels.set(t.qid, t.label);
   // A text on another shelf: the page takes that shelf's name, list and counts.
@@ -210,7 +224,7 @@ async function loadBook(slug) {
   $('#shelf-kind').value = kind;
   $('#shelf').value = slug;
   authorshipMeta(isTranslated(book));
-  renderBookFront(); renderToc(); renderSources(); renderBookSources(links);
+  renderBookFront(); drawFrontStill(); renderToc(); renderSources(); renderBookSources(links);
   return true;
 }
 // <meta name="vm-authorship"> while a book Claude translated is open (the marks design, (b)): what a machine reading the
@@ -520,9 +534,15 @@ function renderSources() {
   const checked = r.checked ? new Date(r.checked).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : null;
   const terms = termCount(S.chapters.flatMap(c => c.paragraphs));
   const ai = isTranslated(b);
-  const head = ai ? translatedSources(b, checked)
+  // The books' stills (BI-10): every picture the book shows, with its title, author, date, licence, file page and the
+  // day it was read, and the sentence on photographs of public-domain pictures (lib/stills.js; marks.js's words).
+  const label = n => { const c = S.chapters.find(x => x.n === n); const l = c ? chapterLabel(c) : null; return l ? (l.no || l.title) : `chapter ${n}`; };
+  const stills = partsHtml(sourcesParts(S.stills, label));
+  const ownPictures = ai && !!b.pictures; // the Fixed Stars: its "Pictures." paragraph takes the stills too
+  const stillsP = stills && !ownPictures ? `<p id="src-stills"><b>${esc(PICTURES_HEAD)}</b> ${stills}</p>` : '';
+  const head = ai ? translatedSources(b, checked, ownPictures ? stills : '') + stillsP
     : `<p><b>Text.</b> ${esc(b.title)} by ${esc(a.name || '')}${coauthors(b).map(n => ` and ${esc(n)}`).join('')}${t ? `, translated by ${esc(t.name)}` : ''}${e.published ? ` (${esc(e.published)})` : ''}: ${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noreferrer">${esc(e.source || 'source')}${e.id ? ` ${esc(e.id)}` : ''}</a>` : esc(e.source || '')}. ${esc(e.licence || '')}</p>
-    <p><b>Rights.</b> ${pd(r.us) ? 'Public domain in the United States' : `United States: ${esc(r.us)}`}; ${pd(r.uk) ? (unknownDeaths(r) ? `treated as public domain in Ireland and the United Kingdom, the death date of ${esc(unknownDeaths(r))} not having been found after a reasonable search` : 'public domain in the United Kingdom') : `United Kingdom: ${esc(r.uk)}`}. ${esc(r.basis || '')}${checked ? ` Checked ${esc(checked)}.` : ''}${euSentence(r)}</p>`;
+    <p><b>Rights.</b> ${pd(r.us) ? 'Public domain in the United States' : `United States: ${esc(r.us)}`}; ${pd(r.uk) ? (unknownDeaths(r) ? `treated as public domain in Ireland and the United Kingdom, the death date of ${esc(unknownDeaths(r))} not having been found after a reasonable search` : 'public domain in the United Kingdom') : `United Kingdom: ${esc(r.uk)}`}. ${esc(r.basis || '')}${checked ? ` Checked ${esc(checked)}.` : ''}${euSentence(r)}</p>${stillsP}`;
   $('#sources').innerHTML = `
     ${head}
     <p><b>Terms.</b> ${ai && !terms.n ? esc(UNTAGGED) : `Every highlighted term is an entry of the Master Index, matched at build time to its Wikidata labels and aliases (bibliotheca/scripts/tag-terms.mjs, with this book's own decisions): ${fmt(terms.n)} in this book, ${terms.distinct} entries. AR Mode's "On screen" tab lists those in the text on screen.`}</p>
@@ -539,13 +559,14 @@ function renderSources() {
    the rights of the original or of the pictures only. The English's own licence, where the owner decided one
    (rights.english: the Xunzi's and the Salt and Iron's CC BY-SA 4.0, 5 December 2026), is the label's sentence
    (marks.js ENGLISH_CC_BY_SA); the Edict's and the Fixed Stars' English have none (rights.english is null). */
-function translatedSources(b, checked) {
+function translatedSources(b, checked, stills = '') {
   const e = b.edition || {}, r = b.rights || {};
   // the languages' short names ("The Classical Chinese text and its edition"), from the book's own records
   const names = shortNames(b.language?.original);
   const link = (href, text) => `<a href="${esc(href)}" target="_blank" rel="noreferrer">${esc(text)}</a>`;
   const text = [];
-  if (b.pictures) text.push(`<p><b>${esc(PICTURES_HEAD)}</b> ${esc(b.pictures.credit)}</p>`);
+  // the manuscript's own pictures and, in the same paragraph, its pages shown as stills (one "Pictures." paragraph)
+  if (b.pictures) text.push(`<p${stills ? ' id="src-stills"' : ''}><b>${esc(PICTURES_HEAD)}</b> ${esc(b.pictures.credit)}${stills ? ` ${stills}` : ''}</p>`);
   else if (e.textLicence) {
     const pages = e.pages?.length ? e.pages.map(p => ({ label: p.juan ?? p.label, url: p.url, revision: p.revision })) : [{ url: e.url, revision: e.revision }];
     const segs = textCcBySa({ indexUrl: e.pages?.length ? e.url : null, indexRevision: e.pages?.length ? e.revision : null, contentsUrl: e.contents?.url ?? null, contentsRevision: e.contents?.revision ?? null, pages, licenceUrl: e.textLicence.url, changes: e.changes || [] });
@@ -574,9 +595,13 @@ function renderChapter(ci) {
   // its originals, notes and page columns are filled in when the chapter's part file comes (fillChapter).
   const ai = isTranslated(S.book);
   S.picObs?.disconnect(); S.picObs = null;
-  $('#text').innerHTML = (ai ? translatedChapterHtml(c, S.parts.get(partKey(c))?.data || null, S.book, { href: termHref })
-    : c.paragraphs.map(p => paragraphHtml(p, { href: termHref })).join('')) || '<p class="prp-empty">This chapter has no text.</p>';
+  // The chapter's own picture, if it has one, in a band before its first paragraph (lib/stills.js).
+  const band = chapterStills(S.stills, c.n);
+  $('#text').innerHTML = (band.length ? stillHtml(band, { kind: 'band', low: lowData(navigator.connection) }) : '')
+    + ((ai ? translatedChapterHtml(c, S.parts.get(partKey(c))?.data || null, S.book, { href: termHref })
+    : c.paragraphs.map(p => paragraphHtml(p, { href: termHref })).join('')) || '<p class="prp-empty">This chapter has no text.</p>');
   if (ai) { fillChapter(c); watchPictures(); }
+  watchStills(); // the band, and the front picture once the first chapter's text is drawn
   S.terms = chapterTerms(c);
   if (S.tour) endTour(); // a screen of the last chapter's era
   S.turn = 0; S.since = TOUR_EVERY; // each chapter's turns begin with its picture, early
@@ -639,6 +664,120 @@ function showPicture(img) {
   if (!img.getAttribute('src')) img.src = img.dataset.src;
   const b = img.closest('.bk-pic')?.querySelector('[data-show]');
   if (b) b.hidden = true;
+}
+
+/* ---------- the books' stills (BI-10, step 6; VM-BOOK-PICTURES-DESIGN-6DEC.md, sections 5 and 9) ---------- */
+// The front picture, drawn with the book; its image waits for the first chapter's text (watchStills) and the screen.
+function drawFrontStill() {
+  const box = $('#book-still'), p = frontStill(S.stills);
+  box.innerHTML = p ? stillHtml(p, { kind: 'front', low: lowData(navigator.connection) }) : '';
+  box.hidden = !p;
+  drawStillsToggle();
+}
+// A picture is asked for only when the reader is near it (800 px above or below the screen, as the page pictures are),
+// unless the connection saves data: then it waits for "Show the picture". One observer for the page's stills, made
+// again with each chapter (the front picture's observed then too, if it has not come yet); a second knows which are on
+// screen, for the motion.
+function watchStills() {
+  S.stillObs?.disconnect(); S.moveObs?.disconnect();
+  const figs = $$('.bk-still');
+  if (!figs.length) { S.stillObs = S.moveObs = null; return; }
+  S.stillObs = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) loadStill(e.target); }, { root: document, rootMargin: '800px 0px' });
+  S.moveObs = new IntersectionObserver(es => { for (const e of es) e.target.classList.toggle('seen', e.isIntersecting); runStills(); }, { root: document });
+  for (const f of figs) {
+    if (!f.classList.contains('asks') && !f.classList.contains('loaded')) S.stillObs.observe(f);
+    if (moves(stillOf(f))) S.moveObs.observe(f);
+  }
+  runStills();
+}
+const stillOf = f => (S.stills?.pictures || []).find(p => p.id === f?.dataset.still) || null;
+// Set the figure's images going (the first now, a fade's others behind it); a failed image hides its frame and keeps
+// the credit and its links (decision 1).
+function loadStill(f, asked = false) {
+  if (!f || (f.classList.contains('asks') && !asked)) return;
+  S.stillObs?.unobserve(f);
+  f.classList.remove('asks');
+  f.querySelector('[data-show-still]').hidden = true;
+  for (const img of f.querySelectorAll('img[data-src]')) {
+    if (img.getAttribute('src')) continue;
+    img.addEventListener('load', () => { f.classList.add('loaded'); runStills(); }, { once: true });
+    img.addEventListener('error', () => { holdPlace(f, () => f.classList.add('failed')); runStills(); }, { once: true });
+    img.src = img.dataset.src;
+  }
+}
+// A frame that closes above the reading place (a picture that failed after a jump down the chapter) would pull the
+// text the reader is at up and out of view. The first paragraph under the head is held where it stood: a browser that
+// anchors the scroll itself has done so by the next frame, and then nothing is moved here.
+function holdPlace(f, change) {
+  const head = $('#head')?.getBoundingClientRect().bottom || 0;
+  if (f.getBoundingClientRect().bottom > head + 1) { change(); return; }
+  const p = $$('#text p.para').find(e => e.getBoundingClientRect().top >= head), top = p?.getBoundingClientRect().top;
+  change();
+  if (p) requestAnimationFrame(() => { const moved = p.getBoundingClientRect().top - top; if (Math.abs(moved) > 0.5) window.scrollBy({ top: moved, behavior: 'instant' }); });
+}
+// The motion runs only on a picture that has come, is on screen, is not paused, with the tab in view, "Still pictures"
+// off and no wish for reduced motion; else it stands at its last framing (styles.css: .bk-still.running).
+function runStills() {
+  const still = S.stillsOff || reduced() || document.hidden;
+  for (const f of $$('.bk-still.moving')) {
+    const on = !still && f.classList.contains('seen') && f.classList.contains('loaded') && !f.classList.contains('paused') && !f.classList.contains('failed');
+    f.classList.toggle('running', on);
+    const pause = f.querySelector('.bk-still-pause');
+    if (pause) pause.hidden = S.stillsOff || reduced();
+    if (f.classList.contains('fade')) fadeStill(f, on);
+  }
+}
+// A fade: each picture held 8 seconds, then the next over 1.2 seconds (styles.css); under reduced motion or "Still
+// pictures" the first stands with "Next picture" beside it.
+function fadeStill(f, on) {
+  const imgs = [...f.querySelectorAll('img')];
+  const next = f.querySelector('.bk-still-next');
+  if (next) next.hidden = !(S.stillsOff || reduced());
+  if (on && !f._fade) f._fade = setInterval(() => stepFade(f), 9200);
+  if (!on && f._fade) { clearInterval(f._fade); f._fade = null; }
+  if (!imgs.some(i => i.classList.contains('on'))) imgs[0]?.classList.add('on');
+}
+function stepFade(f) {
+  const imgs = [...f.querySelectorAll('img')], i = imgs.findIndex(x => x.classList.contains('on'));
+  imgs.forEach((x, k) => x.classList.toggle('on', k === (i + 1) % imgs.length));
+}
+// "Still pictures": one setting for every moving picture, remembered on this device; shown while the book has a picture.
+function drawStillsToggle() {
+  const b = $('#stills-toggle');
+  b.textContent = STILL_PICTURES;
+  b.title = STILL_PICTURES_TITLE;
+  b.setAttribute('aria-pressed', String(S.stillsOff));
+  b.hidden = !(S.stills?.pictures || []).some(moves);
+  document.documentElement.classList.toggle('nc-stills-off', S.stillsOff); // Kino's stage in Screens only stands still too
+}
+function setStillsOff(on) {
+  S.stillsOff = !!on;
+  store.set(STILL_KEY, S.stillsOff);
+  drawStillsToggle();
+  runStills();
+}
+function wireStills() {
+  $('#stills-toggle').addEventListener('click', () => setStillsOff(!S.stillsOff));
+  // The pause button on each moving picture, and "Show the picture" where the connection saves data (the front picture
+  // is outside #text, so the page listens on the column).
+  $('#book').addEventListener('click', e => {
+    const pause = e.target.closest('.bk-still-pause');
+    if (pause) {
+      const f = pause.closest('.bk-still'), paused = !f.classList.contains('paused');
+      f.classList.toggle('paused', paused);
+      pause.setAttribute('aria-pressed', String(paused));
+      pause.setAttribute('aria-label', paused ? PLAY_PICTURE : PAUSE_PICTURE);
+      pause.title = paused ? PLAY_PICTURE : PAUSE_PICTURE;
+      runStills();
+      return;
+    }
+    const show = e.target.closest('[data-show-still]');
+    if (show) { loadStill(show.closest('.bk-still'), true); return; }
+    const next = e.target.closest('.bk-still-next');
+    if (next) stepFade(next.closest('.bk-still'));
+  });
+  document.addEventListener('visibilitychange', runStills);
+  matchMedia('(prefers-reduced-motion: reduce)').addEventListener?.('change', runStills);
 }
 // A doubt sign (⟨?…⟩, ⟨gap⟩) opens its passage's notes, once they are there.
 async function openNotes(sign) {
@@ -1478,9 +1617,23 @@ function keepInView() {
   S.pin = null;
   // A unit taller than the room under the reading line (a phone, with the sheet) sits as low as it can and still
   // clear the foot of the region; one taller than the region, at its top.
-  let want = top + h * 0.3;
-  if (r.height > bottom - want - 4) want = Math.max(top + 4, bottom - r.height - 4);
-  window.scrollBy({ top: Math.round(r.top - want), behavior: reduced() ? 'auto' : 'smooth' });
+  const wantAt = t => { const w = t + (bottom - t) * 0.3; return r.height > bottom - w - 4 ? Math.max(t + 4, bottom - r.height - 4) : w; };
+  let d = r.top - wantAt(top);
+  // The head is where the region starts, and it moves with the scroll until it sticks: seen from the book's front (a
+  // front picture, a label or an introduction above the chapter) it can stand far down the screen, or below it, before
+  // the jump. The scroll is reckoned from where the head will stand after it.
+  const after = headAfter();
+  for (let i = 0; i < 4; i++) d = r.top - wantAt(after(d));
+  window.scrollBy({ top: Math.round(d), behavior: reduced() ? 'auto' : 'smooth' });
+}
+// Where the reading region will start once the page has scrolled by d: the head's foot, at its own place in the page
+// moved by d, but no higher than where a sticky head stops (styles.css .nc-head; on a phone it is not sticky).
+function headAfter() {
+  const head = $('#head'), cs = getComputedStyle(head), hr = head.getBoundingClientRect();
+  const reader = $('#reader').getBoundingClientRect(), sticky = cs.position === 'sticky';
+  const natural = sticky ? reader.top + parseFloat(getComputedStyle($('#reader')).paddingTop || 0) + parseFloat(cs.marginTop || 0) : hr.top;
+  const stop = sticky ? parseFloat(cs.top) || 0 : -Infinity;
+  return d => Math.max(0, Math.max(natural - d, stop) + hr.height);
 }
 
 /* ---------- Screens only, and the subtitles ---------- */
@@ -1552,6 +1705,10 @@ async function loadTour() {
     const film = doc ? { title: doc.title, link: placeLink('kino', `kino-${p.film.split('/')[0]}`, `kino/index.html?cat=${p.film.split('/')[0]}#doc=${doc.id}&s=${scene.id}`) } : null;
     pictures.push({ key: p.key, picture: true, scene, doc: doc || { title: S.book.title, sources: [] }, film, name: scene.title, place: film ? `from the Kino film ${film.title}` : `made for ${S.book.title}` });
   }
+  // The books' stills (BI-10): the chapter's own picture, or the front picture, takes its turn after the scenes, drawn
+  // as a portrait with its credit on the stage.
+  const still = stillScene(S.stills, n, S.book.title);
+  if (still) pictures.push({ key: `still:${still.still.id}`, picture: true, still: true, scene: still, doc: { title: S.book.title, sources: [] }, film: null, name: still.title, place: stillTurn(S.book.title) });
   if (seq !== tourSeq || key !== chapterKey()) return;
   S.tourList = { key, list, pictures };
 }
@@ -1562,7 +1719,7 @@ async function drawPicture(t) {
   const el = $('#picture-stage');
   el.setAttribute('aria-label', t.name);
   el.dataset.key = t.key;
-  $('#picture-cap').innerHTML = `<b>${esc(t.name)}</b> · ${t.film ? `from the Kino film ${esc(t.film.title)}` : `a picture made for ${esc(S.book.title)}`}`;
+  $('#picture-cap').innerHTML = `<b>${esc(t.name)}</b> · ${t.still ? esc(t.place) : t.film ? `from the Kino film ${esc(t.film.title)}` : `a picture made for ${esc(S.book.title)}`}`;
   try {
     stagePromise ||= Promise.all([import('../../kino/lib/stage.js'), loadMedia().catch(() => ({ files: {}, qids: {} }))])
       .then(([m, media]) => new m.Stage(el, { media, base: KINO_DATA, embedded, moduleInfo: () => ({}), onLink: () => {} }));
@@ -1819,6 +1976,7 @@ async function applyHash({ first = false } = {}) {
 /* ---------- events ---------- */
 function wire() {
   wireMarks();
+  wireStills();
   // A term in the text or the byline: a plain click uses it; Ctrl, Shift or the middle button open its entry.
   for (const box of [$('#text'), $('#byline')]) box.addEventListener('click', e => {
     const a = e.target.closest('a.term');

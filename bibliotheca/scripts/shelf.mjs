@@ -101,6 +101,9 @@ const GIBBON = {
     France: 'Q70972',
     Hungary: 'Q171150',
     Switzerland: 'Q435583', Swiss: 'Q435583',
+    // England keeps the entry it has had, the Kingdom of England (the main session's decision of 6 December 2026, as for
+    // The Wealth of Nations): the lake has gained an England (Q21) that a re-tag would otherwise move its 119 mentions to.
+    England: 'Q179876',
     // "The second, or German Empire of the West" is Charlemagne's and the Ottos', not the empire of 1871.
     'German Empire': 'Q12548',
     // Gibbon's "reformation" is a reform in lower case far more often than his Reformation of the sixteenth century,
@@ -255,7 +258,7 @@ function gibbon(volume, { gutenberg, first, count, start, written, published, ap
    (Book I, Chapter XI's "Digression concerning the variations in the value of silver", Book V's "Part III … Article
    I") are paragraphs of their chapters. The tables of the prices of wheat at the end of Book I, and the accounts of the
    appendix, keep their lines; the file heads the first "# PRICES OF WHEAT", its only "#". */
-function smith(volume, { start, end, parts, chapters, sections }) {
+function smith(volume, { start, end, parts, chapters, sections, decisions = {} }) {
   return {
     slug: `wealth-of-nations-${volume}`,
     title: `The Wealth of Nations, Volume ${VOLUME[volume]}`,
@@ -309,6 +312,28 @@ function smith(volume, { start, end, parts, chapters, sections }) {
       // c105-p07) gives up his own leisure, not political liberty (the second readers of 5 December 2026). Volume II's
       // "this liberty" and "the liberty of exporting" are the liberty of trade Smith argues for, and keep the tag.
       ...untag(...LIBERTY_IDIOMS, 'ease, his liberty'),
+      // The countries keep the entries they had before the casts (the main session's decision of 6 December 2026), so
+      // that their mentions gather on one entry whatever the lake learns: England is the Kingdom of England (the lake
+      // gained an England, Q21, with no mentions, which would otherwise take the word), Great Britain the kingdom of
+      // 1707, Scotland and Wales the countries, and the others as they were. Smith's Ireland is the Kingdom of Ireland
+      // of 1542–1800 ("the union with Ireland", "the common people of Ireland"), and his Britain the kingdom of 1707;
+      // his Holland the Dutch Republic ("the republican governments of Holland", "the trade of Holland"), except where
+      // he names the province ("The province of Holland"), which the lake has no entry for. The church of Rome is the
+      // Catholic Church ("the constitution of the church of Rome"), not ancient Rome, which the lake gives the word.
+      England: 'Q179876', 'Great Britain': 'Q161885', Britain: 'Q161885', Scotland: 'Q22', Wales: 'Q25', Spain: 'Q29',
+      Portugal: 'Q45', Poland: 'Q172107', China: 'Q29520', Japan: 'Q205662', Sweden: 'Q34', Denmark: 'Q35', Persia: 'Q83311',
+      Castile: 'Q217196', Ireland: 'Q215530', Holland: 'Q170072', ...untag('province of Holland'), 'church of Rome': 'Q9592',
+      // From volume I's cast of 6 December 2026 (bibliotheca/data/cast/wealth-of-nations-1.json, whose overrides say who
+      // each is), the names both volumes use one way: Smith's Romans are the ancient Romans, his America the New World
+      // ("the discovery of America"), his Elizabeth Elizabeth I by her statutes ("the 5th of Elizabeth"), his Mr Hume and
+      // Mr Locke David Hume and John Locke, his Lyons Lyon; Cochin China is Cochinchina, not China, whose word the lake
+      // tags inside it; New Granada the viceroyalty, the South-sea company the South Sea Company of 1711, the Hanseatic
+      // league and the Hanse Towns the Hanseatic League. Virginia and Maryland are the colonies of 1776 ("In Virginia and
+      // Maryland, the cultivation of tobacco is preferred"), not the present states.
+      Romans: 'Q1747689', America: 'Q828', Elizabeth: 'Q7207', Hume: 'Q37160', Locke: 'Q9353', Lyons: 'Q456',
+      'Cochin China': 'Q505503', 'New Granada': 'Q8965', 'South-sea company': 'Q1210696', 'Hanseatic league': 'Q42908', 'Hanse Towns': 'Q42908',
+      Virginia: 'Q1070529', Maryland: 'Q2452027',
+      ...decisions,
     },
   };
 }
@@ -668,6 +693,38 @@ export const SHELF = [
     // Smith's Introduction and Plan of the Work (0) and Books I–III; the volume ends where Book IV begins.
     end: /^BOOK IV\.$/, parts: 3, chapters: 20,
     sections: [{ heading: /^INTRODUCTION AND PLAN OF THE WORK\.$/, n: 0, title: 'Introduction and plan of the work' }],
+    // The volume's own decisions, from its cast of 6 December 2026 (bibliotheca/data/cast/wealth-of-nations-1.json, whose
+    // overrides say who each is): the bare names the volume means one man or place by and the other books, or volume
+    // II, may mean another by (Mary I, "Philip and Mary", where volume II's is Mary II; Queen Anne by her statutes; Louis
+    // VI, "his son Lewis"; Henry Percy, fifth earl of Northumberland; Warwick the Kingmaker; the regent Orléans; Henry
+    // Pelham; Charles Davenant; Blackstone; Richard Burn; Bishop Fleetwood; Dr William Douglass; William Lowndes; John
+    // Byron; Tavernier; C. F. Pfeffel; Thomas Madox, J.-B. Denisart and Vettor Sandi in the notes'
+    // "See …"; Robert Brady; Palladius on agriculture; Cato the Elder; Timaeus the
+    // historian; Diogenes the stoic; Alexander the Great; Homer's Diomedes and Glaucus; Norfolk, Halifax and Newcastle
+    // upon Tyne; Stowe and Wilton, the houses; the houses of York and Lancaster and of Suabia, the Hohenstaufen); the
+    // Spanish colony of St. Domingo, which volume II's island is not; New York City in "Boston, New-York, and
+    // Philadelphia" (the province is the cast's "New York"); Raynal's history by its whole English title; John Law and
+    // William Borlase as the volume spells them ("Mr Lawe", "the Rev. Mr Borlace").
+    decisions: {
+      Lawe: 'Q312694', Borlace: 'Q450914',
+      Mary: 'Q82674', Anne: 'Q119702', Lewis: 'Q165883', Henry: 'Q3784903', 'Earl of Warwick': 'Q437571', 'Duke of Orleans': 'Q155596',
+      Pelham: 'Q244766', Davenant: 'Q2372111', Blackstone: 'Q332449', Burn: 'Q15503531', Fleetwood: 'Q8009143', Douglas: 'Q8007956',
+      Lowndes: 'Q8014738', Byron: 'Q507665', Tavernier: 'Q145030', Pfeffel: 'Q2964980', Madox: 'Q15440038',
+      Denisart: 'Q3164016', Sandi: 'Q55875476', Brady: 'Q7342306', Palladius: 'Q561353', Cato: 'Q180081',
+      Timaeus: 'Q367298', Diogenes: 'Q434203', Alexander: 'Q8409', Diomede: 'Q208256', Glaucus: 'Q1081453',
+      Norfolk: 'Q67535211', Halifax: 'Q826561', Newcastle: 'Q1425428', Stowe: 'Q2352431', Wilton: 'Q1429120', York: 'Q105285',
+      Lancaster: 'Q105278', 'house of Suabia': 'Q130875', 'House of Suabia': 'Q130875', 'St. Domingo': 'Q2919465', 'New-York': 'Q60',
+      'Philosophical and Political History of the Establishment of the Europeans in the two Indies': 'Q3137499',
+      // The measures named for Troyes ("our Troyes pound", "a pound, Troyes weight") are not the city; "as at Rome,
+      // Versailles" (c203-p12) is the papal city of Smith's day, not ancient Rome, which the lake gives the word; and the
+      // "law of James II" of 1449 (c302-p15) is the Scottish king's, where the volume's other James II is England's. The
+      // note's "See Sandi Istoria civile de Vinezia" (c303-p19) is Vettor Sandi's history of Venice: "Sandi" is
+      // tagged, and "Istoria", left standing after it, is the first word of the title, not a name.
+      // Philip is Philip II of Spain, king with Mary ("the reign of Philip and Mary"), except c110-p94's "his father,
+      // Philip", Philip II of Macedon, whom the lake has no entry for.
+      Philip: 'Q34417',
+      ...untag('Troyes pound', 'Troyes weight', 'as at Rome', 'law of James II', 'Istoria', 'father, Philip'),
+    },
   }),
   smith(2, {
     // Books IV and V, and the appendix Smith added to Book IV in 1784 (the accounts of the herring bounty), which

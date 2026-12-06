@@ -1,0 +1,547 @@
+The Wealth of Nations, Volume I: the cast — 391 names the lake does not know, seen at least once (Wikidata: 0 requests, 3417 answers from the cache)
+  resolved 239 into 230 records: 230 auto (fed to the lake), 0 review (fed once a human flips them); 96 unresolved; 56 skipped by the overrides
+  threshold 0.75; 306 overrides; era 1763–1776, names bound to 1776 (1776 for a name only a note uses)
+
+Auto: fed to the lake: 230
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.61  Q828       place                    America (32)                                    Americas — North America and South America taken together as a single continent or landmass
+  0.81  Q49        place                    North America (23)                              North America — continent in the Americas
+  0.67  Q7207      person       1533–1603   Elizabeth (15)                                  Elizabeth I of England — Queen of England and Ireland from 1558 to 1603 (1533–1603)
+  0.53  Q60140     place                    Indostan (11)                                   Indian subcontinent — physiographical region in South Asia
+  0.76  Q80338     place                    Bengal (9)                                      Bengal — historical and geographical region in the east region of the Indian subcontinent
+  0.76  Q213137    place                    East Indies (9)                                 East Indies — region encompassing Southeast and South Asia
+  0.79  Q129247    person       1312–1377   Edward III (9)                                  Edward III of England — King of England from 1327 to 1377
+  0.41  Q1070529   null         1607–1776   Virginia (9)                                    Colony of Virginia — former British colony in North America
+  0.74  Q157070    polity       866–1797    Flanders (8)                                    County of Flanders — county and historic territory in the Low Countries
+  0.53  Q8009143   person       1656–1723   Fleetwood (8) + Bishop Fleetwood                William Fleetwood — Anglican bishop (1656-1723)
+  0.70  Q464955    place                    Windsor (8)                                     Windsor — town in the Royal Borough of Windsor and Maidenhead in Berkshire, England
+  0.95  Q2256      polity       601–        Birmingham (7)                                  Birmingham — large city in the West Midlands region of England; classed as the 'second city' of th
+  0.90  Q318317    person       4–70        Columella (7)                                   Columella — Roman writer on agriculture
+  0.69  Q16572     place                    Canton (6)                                      Guangzhou — capital city of Guangdong Province, China
+  0.87  Q35045     place        1545–       Potosi (6)                                      Potosí — city ​​in Bolivia
+  0.71  Q163       polity                   Yorkshire (6)                                   Yorkshire — historic county of England
+  0.65  Q763808    polity       1541–1818   Chili (5)                                       Captaincy General of Chile — Spanish 1541-1818 possession in South America
+  0.75  Q23148     polity                   Cornwall (5)                                    Cornwall — historic county of England and Celtic nation
+  0.59  Q15503531  person       1709–1785   Doctor Burn (5) + Burn                          Richard Burn — British legal writer; (1709-1785)
+  0.62  Q3339956   person       1695–1774   Dupré de St Maur (5)                            Nicolas-François Dupré de Saint-Maur — French academic
+  0.83  Q127318    person       1738–1820   George III (5)                                  George III of Great Britain — King of Great Britain and Ireland from 1760 to 1820 (1738–1820)
+  0.76  Q597       place                    Lisbon (5)                                      Lisbon — municipality and capital city of Portugal
+  0.63  Q82631     person       1594–1612   Prince Henry (5)                                Henry Frederick, Prince of Wales — eldest son and heir apparent of James VI and I
+  0.72  Q119702    person       1665–1714   Queen Anne (5) + Anne                           Anne of Great Britain — Queen of Great Britain and Ireland from 1702 to 1714 (1665–1714)
+  0.85  Q42448     place        701–        Sheffield (5)                                   Sheffield — city in South Yorkshire, England, United Kingdom
+  0.85  Q470306    person       1716–1795   Ulloa (5)                                       Antonio de Ulloa — Spanish explorer, naval officer, colonial official, and naturalist
+  0.67  Q129987    person       1650–1702   William III (5) + King William                  William III of England — King of England, Scotland, and Ireland from 1689 to 1702 (1650–1702)
+  0.65  Q122553    person       1630–1685   Charles II (4)                                  Charles II of England — King of England, Scotland, and Ireland (1630–1685)
+  0.75  Q192088    organisation 1440–       Eton (4)                                        Eton College — school in Windsor and Maidenhead, UK
+  0.69  Q160311    person       1207–1272   Henry III (4)                                   Henry III of England — King of England from 1216 to 1272
+  0.69  Q37160     person       1711–1776   Hume (4)                                        David Hume — Scottish philosopher, economist, and historian (1711-1776)
+  0.51  Q2452027   null         1632–1776   Maryland (4)                                    Province of Maryland — former colony in North America, part of Great Britain
+  0.71  Q4918      place                    Mediterranean (4)                               Mediterranean Sea — sea between Europe, Africa and Asia
+  0.77  Q30974     place                    Rouen (4)                                       Rouen — commune in Seine-Maritime, France
+  0.61  Q111180987 place                    Spanish America (4)                             Spanish America — Spanish America encompasses all American Spanish possessions, when had during it
+  0.78  Q5489      place                    Troyes (4)                                      Troyes — commune in Aube, France
+  0.82  Q81398     place        1520–       Acapulco (3)                                    Acapulco de Juárez — municipal seat of Acapulco, State of Guerrero, Mexico
+  0.66  Q545       place                    Baltic (3)                                      Baltic Sea — inland sea of the Atlantic Ocean basin
+  0.54  Q1479      place        500 BC–     Bourdeaux (3)                                   Bordeaux — city and commune in Gironde, New Aquitaine, France
+  0.43  Q2088324   null         1500–1815   Brazils (3)                                     Colonial Brazil — Portuguese possession in South America (1500–1808)
+  0.68  Q1486      place        1580–       Buenos Ayres (3)                                Buenos Aires — capital and largest city of Argentina
+  0.84  Q15682     place        1100 BC–    Cadiz (3)                                       Cádiz — municipality and capital city of the province of Cádiz, Spain
+  0.65  Q192896    polity                   Carlisle (3)                                    Carlisle — city in Cumberland, Cumbria, England
+  0.49  Q8007956   person       1691–1752   Douglas (3) + Doctor Douglas                    William Douglass — Wrote pamphlets on medicine, economics and politics that were often polemical
+  0.64  Q652035    place                    Dumfries (3)                                    Dumfries — town in Dumfries and Galloway, Scotland, UK
+  0.83  Q160341    person       1442–1483   Edward IV (3)                                   Edward IV of England — King of England from 1461 to 1470 and 1471 to 1483
+  0.81  Q2736087   person       1682–1773   Frezier (3)                                     Amédée-François Frézier — French scientist, spy and explorer (1682-1773)
+  0.63  Q79972     person       1566–1625   James I (3)                                     James VI and I — King of Scotland from 1567 to 1625, King of England and Ireland from 1603 to 1625
+  0.78  Q1018540   place                    Leith (3)                                       Leith — suburb of Edinburgh and former municipal burgh in Scotland
+  0.75  Q13373     place                    Lucca (3)                                       Lucca — city and comune in Tuscany, Central Italy
+  0.45  Q456       place                    Lyons (3)                                       Lyon — city of France
+  0.47  Q20750861  person       1734–1796   Messance (3)                                    Louis Messance — French demographer (1734-1796)
+  0.59  Q1425428   place        200–        Newcastle (3)                                   Newcastle upon Tyne — city in Tyne and Wear, England, UK
+  0.83  Q3392      place                    Nile (3)                                        Nile — major river in northeastern Africa
+  0.46  Q2475732   null         1681–1787   Pennsylvania (3)                                Province of Pennsylvania — former colony in North America, part of Great Britain
+  0.57  Q34417     person       1527–1598   Philip (3)                                      Philip II of Spain — King of Spain, Portugal, Naples and Sicily; King consort of England, lived 15
+  0.56  Q15440038  person       1666–1727   See Madox (3)                                   Thomas Madox — British historian
+  0.70  Q47134     polity                   Shetland (3)                                    Shetland Islands — subarctic archipelago, county and council area of Scotland that lies north-east
+  0.79  Q83971     place                    Tartary (3)                                     Tartary — European geographical term describing the region of Central and Northern Asia, sometimes
+  0.80  Q641       polity       421–        Venice (3)                                      Venice — capital city of Veneto, Italy
+  0.81  Q669037    place                    West Indies (3)                                 West Indies — island region in the Caribbean
+  0.70  Q1219206   person       1 BC–46     Asinius Celer (2)                               Servius Asinius Celer — 1st century AD Roman senator and suffect consul
+  0.80  Q70        place        1191–       Berne (2)                                       Bern — city in Switzerland, capital of the canton of Bern and de facto capital of Switzerland
+  0.54  Q332449    person       1723–1780   Blackstone (2)                                  William Blackstone — English jurist, judge, and politician (1723–1780)
+  0.58  Q1348      polity                   Calcutta (2)                                    Kolkata — capital city of West Bengal, India
+  0.83  Q284994    person       213 BC–129 BC Carneades (2)                                   Carneades — ancient Greek philosopher
+  0.51  Q2919465   polity       1493–1821   Domingo (2)                                     Captaincy General of Santo Domingo — Spanish 1493-1821 possession in the Caribbean
+  0.68  Q57798     person       1239–1307   Edward I (2)                                    Edward I of England — King of England from 1272 to 1307
+  0.78  Q83164     organisation 1600–1874   English East India (2)                          East India Company — British trading company (1600–1874)
+  0.77  Q166       place                    Euxine (2)                                      Black Sea — sea between Europe and Asia
+  0.72  Q5089      place                    Ganges (2)                                      Ganges — major river in India
+  0.65  Q130805    person       1660–1727   George I (2)                                    George I of Great Britain — King of Great Britain and Ireland from 1714 to 1727
+  0.78  Q973491    person       1648–1712   Gregory King (2)                                Gregory King — British herald, engraver, and political economist
+  0.63  Q675493    person       1457–1509   Henry VII (2)                                   Henry VII of England — King of England from 1485 to 1509
+  0.84  Q221182    person       436 BC–338 BC Isocrates (2)                                   Isocrates — Greek rhetorician and writer (436–338 BC)
+  0.61  Q126188    person       1633–1701   James II (2)                                    James II of England — King of England, Scotland, and Ireland from 1685 to 1688 (1633–1701)
+  0.53  Q130059    person       1609–1676   Judge Hales (2) + Lord-chief-justice Hales      Matthew Hale — English jurist and scholar (1609–1676)
+  0.67  Q719204    person       1716–1779   Kalm (2)                                        Pehr Kalm — Swedish scientist and priest (1716-1779)
+  0.57  Q165883    person       1081–1137   Lewis (2) + Lewis the Fat                       Louis VI of France — king of the Franks from 1108 to 1137
+  0.69  Q9353      person       1632–1704   Locke (2)                                       John Locke — English philosopher and physician (1632-1704)
+  0.45  Q8014738   person       1652–1724   Lowndes (2)                                     William Lowndes — English politician, Secretary to the Treasury; (1652-1724)
+  0.54  Q1461      place        1571–       Manilla (2)                                     Manila — capital city of the Philippines
+  0.54  Q82674     person       1516–1558   Mary (2)                                        Mary I — Queen of England and Ireland from 1553 to 1558 (1516-1558)
+  0.45  Q769668    null         1664–1783   New York (2)                                    Province of New York — former colony in North America, part of Great Britain
+  0.52  Q2964980   person       1726–1807   Pfeffel (2) + See Pfeffel                       Christian-Frédéric Pfeffel — French diplomat (1726-1807)
+  0.57  Q7793672   person       1674–1757   Ruddiman (2) + See Ruddiman                     Thomas Ruddiman — Scottish scholar (1674–1757)
+  0.83  Q192998    person       600 BC–535 BC Servius Tullius (2)                             Servius Tullius — legendary sixth king of Rome
+  0.74  Q123219    place                    Spitalfields (2)                                Spitalfields — area in the London Borough of Tower Hamlets
+  0.81  Q206119    person       116 BC–27 BC Varro (2)                                       Marcus Terentius Varro — Roman scholar, polymath and author (116–27 BC)
+  0.74  Q621       place        1624–       Versailles (2)                                  Versailles — French city and commune in Yvelines, in Île-de-France
+  0.85  Q37594     person       1028–1087   William the Conqueror (2)                       William the Conqueror — King of England from 1066 to 1087, Duke of Normandy from 1035 to 1087 (102
+  0.87  Q126269    place        985–        Wolverhampton (2)                               Wolverhampton — city in the West Midlands, England, United Kingdom
+  0.59  Q12536     polity       750–1258    Abassides (1)                                   Abbasid Caliphate — third Islamic caliphate (750–1517)
+  0.74  Q782831    person       1715–1778   Abbé Terray (1)                                 Joseph Marie Terray — French politician (1715-1778)
+  0.77  Q9181      person                   Abraham (1)                                     Abraham — foundational legendary figure among adherents of the eponymous Abrahamic religions
+  0.73  Q13924     place                    Adriatic (1)                                    Adriatic Sea — body of water between the Italian Peninsula and the Balkan Peninsula
+  0.63  Q154732    person       15–59       Agrippina (1)                                   Agrippina the Younger — Roman empress and member of the Julio-Claudian dynasty (AD 15–59)
+  0.77  Q8409      person       356 BC–323 BC Alexander (1)                                   Alexander the Great — king of Macedonia and conqueror of Achaemenid Persia (356–323 BC)
+  0.60  Q60843     person       1078–1124   Alexander the First (1)                         Alexander I of Scotland — King of the Scots (1078–1124)
+  0.64  Q12892     place                    Antwerp (1)                                     Antwerp — city and municipality in the Flemish Region of Belgium; capital and largest city of Antw
+  0.59  Q31945     place                    Arabia (1)                                      Arabian Peninsula — peninsula in Western Asia
+  0.72  Q793283    polity                   Ayrshire (1)                                    Ayrshire — county in Scotland
+  0.76  Q5684      polity       1894 BC–1   Babylon (1)                                     Babylon — capital city of Babylonia and an archaeological site in modern-day Iraq
+  0.43  Q501768    place                    Barbary (1)                                     Barbary Coast — name used to designate the territory of the Barbary and going from Libya to Morocc
+  0.77  Q22889     polity       43–         Bath (1)                                        Bath — city in Somerset, England, United Kingdom
+  0.72  Q256961    polity       1623–1805   Bavaria (1)                                     Electorate of Bavaria — state in the Holy Roman Empire
+  0.64  Q42585     polity       1198–1918   Bohemia (1)                                     Kingdom of Bohemia — monarchy in Central Europe, predecessor of modern Czechia
+  0.54  Q450914    person       1695–1772   Borlace (1)                                     William Borlase — English antiquarian, geologist and naturalist (1695-1772)
+  0.81  Q100       polity       1630–       Boston (1)                                      Boston — capital city of the U.S. state of Massachusetts and seat of Suffolk County
+  0.41  Q7342306   person       1627–1700   Brady (1)                                       Robert Brady — English historian
+  0.65  Q12994     place                    Bruges (1)                                      Bruges — city in West Flanders, Belgium
+  0.66  Q172248    person       85 BC–42 BC Brutus (1)                                      Marcus Junius Brutus — assassin of Julius Caesar
+  0.51  Q507665    person       1723–1786   Byron (1)                                       John Byron — British Royal Navy officer and politician; (1723-1786)
+  0.64  Q5294139   person       1700–1748   Cameron of Lochiel (1)                          Donald Cameron of Lochiel — Scottish Jacobite and clan chief (c. 1695 – 1748)
+  0.63  Q29303     polity                   Canterbury (1)                                  Canterbury — cathedral city in Kent, England
+  0.62  Q364975    person       1675–1734   Cantillon (1)                                   Richard Cantillon — Irish-French economist and banker
+  0.46  Q5484      place                    Caspian (1)                                     Caspian Sea — largest landlocked salt lake, located between Europe and Asia
+  0.77  Q1049990   person       1281–1328   Castruccio Castracani (1)                       Castruccio Castracani — Italian condottiero
+  0.51  Q180081    person       234 BC–149 BC Cato (1)                                        Cato the Elder — Roman politician, soldier and writer (234–149 BC)
+  0.39  Q546266    polity       967–1314    Champaign (1)                                   County of Champagne — countship
+  0.58  Q81506     person       1600–1649   Charles I (1)                                   Charles I of England — King of England, Scotland, and Ireland from 1625 to 1649 (1600–1649)
+  0.62  Q134309    person       1550–1574   Charles IX (1)                                  Charles IX of France — King of France (1550–1574)
+  0.59  Q32500     person       1500–1558   Charles V (1)                                   Charles V, Holy Roman Emperor — Holy Roman Emperor from 1519 to 1556 (1500–1558)
+  0.49  Q6176003   person       1674–1726   Chief-Baron Gilbert (1)                         Jeffrey Gilbert — Judge and Lord Chief Baron of the Exchequer in England and Ireland
+  0.52  Q180871    place                    Compeigne (1)                                   Compiègne — French commune in Oise
+  0.62  Q1792      place        997–        Dantzic (1)                                     Gdańsk — city and capital of the Pomeranian Voivodeship on the Baltic coast of northern Poland
+  0.77  Q1653      place                    Danube (1)                                      Danube — second-longest river in Europe
+  0.60  Q2372111   person       1656–1714   Davenant (1)                                    Charles Davenant — British economist (1656-1714)
+  0.75  Q75459     polity                   Delphi (1)                                      Delphi — ancient town in Fokida, Greece
+  0.47  Q434203    person       240 BC–150 BC Diogenes (1)                                    Diogenes of Babylon — ancient Greek philosopher of the Stoic school
+  0.41  Q208256    person                   Diomede (1)                                     Diomedes — hero son of Tydeus in Greek mythology, king of Argos
+  0.54  Q556043    person       1705–1766   Doctor Birch (1)                                Thomas Birch — English historian (1705-1766)
+  0.56  Q1291915   person       1704–1765   Doctor Pocock (1)                               Richard Pococke — English-born churchman, travel writer and Church of Ireland bishop (1704-1765)
+  0.57  Q19867     work         1100–       Doomsday-book (1)                               Domesday Book — manuscript record of the "Great Survey" of much of England and parts of Wales comp
+  0.46  Q2758308   person       1684–1770   Du Verney (1)                                   Joseph Paris Duverney — French banker
+  0.62  Q211950    place                    Dunfermline (1)                                 Dunfermline — city and former Royal Burgh in Fife, Scotland, UK
+  0.55  Q437571    person       1428–1471   Earl of Warwick (1)                             Richard Neville — jure uxoris 16th Earl of Warwick and suo jure 6th Earl of Salisbury (1428-1471)
+  0.59  Q733414    place                    Elbeuf (1)                                      Elbeuf — commune in Seine-Maritime, France
+  0.68  Q6775384   person                   Ephron (1)                                      Efron — son of Zohar the Hittite, biblical character (Genesis 23)
+  0.80  Q220822    person       1791 BC–1654 BC Esau (1)                                        Esau — in Genesis, the older son of Isaac and the brother of Jacob
+  0.52  Q3093719   person       1649–1728   Father Daniel (1)                               Gabriel Daniel — French historian
+  0.52  Q182872    place                    Fontainbleau (1)                                Fontainebleau — commune in Seine-et-Marne, France
+  0.62  Q130221    person       1194–1250   Frederick II (1)                                Frederick II, Holy Roman Emperor — King of Sicily, Holy Roman Emperor (1194–1250, 1220–1250)
+  0.72  Q213663    organisation 1664–1794   French East India (1)                           French East India Company — company
+  0.52  Q5077      place                    Garronne (1)                                    Garonne — river in southwest France and northern Spain
+  0.69  Q131981    person       1683–1760   George II (1)                                   George II of Great Britain — King of Great Britain and Ireland from 1727 to 1760 (1683–1760)
+  0.49  Q179785    person       483 BC–375 BC Georgias (1)                                    Gorgias — Greek presocratic philosopher and sophist (483–375 BC)
+  0.68  Q1296      place                    Ghent (1)                                       Ghent — city in the province of East Flanders, Belgium
+  0.61  Q1081453   person                   Glaucus (1)                                     Glaucus — mythical son of Hippolochus
+  0.59  Q4141623   place                    Golconda (1)                                    Golconda — fortified citadel and former city in central Hyderabad, Telangana, India
+  0.62  Q25287     place        1621–       Gottenburgh (1)                                 Gothenburg — second-largest city in Sweden and capital of the Västra Götaland County
+  0.51  Q8965      polity       1717–1819   Granada (1)                                     Viceroyalty of New Granada — viceroyalty of the Spanish Empire in the Americas (1717-1819)
+  0.67  Q44601     person       1483–1540   Guicciardini (1)                                Francesco Guicciardini — Italian writer, historian and politician (1483-1540)
+  0.69  Q849324    polity                   Guienne (1)                                     Guyenne — medieval duchy in the Kingdom of France
+  0.58  Q826561    place                    Halifax (1)                                     Halifax — minster town in West Yorkshire, England, United Kingdom
+  0.54  Q1055      polity                   Hamburgh (1)                                    Hamburg — city and state in the North of Germany
+  0.53  Q42908     polity       1358–1862   Hanseatic (1)                                   Hanseatic League — 1200s–1669 trade confederation in Northern Europe
+  0.44  Q3784903   person       1478–1527   Henry (1)                                       Henry Percy, 5th Earl of Northumberland — English noble
+  0.63  Q102140    person       1133–1189   Henry II (1)                                    Henry II of England — King of England from 1154 to 1189
+  0.59  Q38370     person       1491–1547   Henry the VIII (1)                              Henry VIII of England — King of England from 1509 to 1547 (1491–1547)
+  0.64  Q210573    person       443 BC–399 BC Hippias (1)                                     Hippias — 5th century BC Greek sophist
+  0.76  Q25277     place                    Hispaniola (1)                                  Hispaniola — island in the Caribbean
+  0.67  Q37621     person       1588–1679   Hobbes (1)                                      Thomas Hobbes — English philosopher (1588–1679)
+  0.71  Q278697    organisation             Inns of Court (1)                               Inns of Court — professional associations for barristers in England and Wales
+  0.70  Q129308    person       1166–1216   King John (1)                                   John, King of England — King of England from 1199 to 1216
+  0.60  Q23077     polity                   Lancashire (1)                                  Lancashire — ceremonial county in North-West England, United Kingdom
+  0.42  Q105278    organisation –1471       Lancaster (1)                                   House of Lancaster — noble family
+  0.69  Q1048669   place                    Latium (1)                                      Latium — historical Italian region
+  0.52  Q2980589   person       1723–1793   Laverdy (1)                                     Clément Charles François de Laverdy — French politician
+  0.56  Q312694    person       1671–1729   Lawe (1)                                        John Law — Scottish economist and banker (1671-1729)
+  0.76  Q39121     place                    Leeds (1)                                       Leeds — city in West Yorkshire, England, United Kingdom
+  0.74  Q213485    place                    Lerwick (1)                                     Lerwick — town and port on Shetland, and capital of the Shetland Islands, Scotland, UK
+  0.63  Q81483     place                    Levant (1)                                      Levant — geographic and cultural region consisting of the eastern Mediterranean between Anatolia a
+  0.82  Q2868      place        1535–       Lima (1)                                        Lima — capital and largest city of Peru
+  0.48  Q1142571   place                    Lionnois (1)                                    Lyonnais — historical province of France
+  0.74  Q463871    place                    Lower Egypt (1)                                 Lower Egypt — northernmost region of Egypt
+  0.51  Q204200    place                    Machpelah (1)                                   Cavern of the Patriarchs — series of caves located in the heart of the old city of Hebron
+  0.52  Q41986     place                    Maese (1)                                       Meuse — river in western Europe
+  0.73  Q18125     polity       1301–       Manchester (1)                                  Manchester — city in Greater Manchester, England
+  0.83  Q6101      person       1254–1324   Marco Polo (1)                                  Marco Polo — Venetian explorer and merchant who travelled through Asia (1254–1324)
+  0.28  Q1192494   null         1684–1721   Mississippi (1)                                 Mississippi Company — monopoly in French colonies in North America and the West Indies
+  0.72  Q3827      place                    Moluccas (1)                                    Maluku Islands — archipelago in eastern Indonesia, also called the Spice Islands
+  0.75  Q43266     place                    Moravia (1)                                     Moravia — historical land in the Czech Republic
+  0.75  Q48335     place                    Newfoundland (1)                                Newfoundland — island portion of Newfoundland and Labrador, Canada
+  0.51  Q67535211  polity                   Norfolk (1)                                     Norfolk — historic county of England
+  0.71  Q130191    polity       1004–       Norwich (1)                                     Norwich — city in Norfolk, England
+  0.48  Q155596    person       1674–1723   Orleans (1)                                     Philippe II, Duke of Orléans — member of the royal family of France, Regent of the Kingdom from 17
+  0.75  Q23169     polity                   Oxfordshire (1)                                 Oxfordshire — county in England, UK
+  0.46  Q561353    person       301–301     Palladius (1)                                   Rutilius Taurus Aemilianus Palladius — 4th/5th century Greco-Roman writer
+  0.74  Q956       place                    Pekin (1)                                       Beijing — capital city of China
+  0.49  Q244766    person       1694–1754   Pelham (1)                                      Henry Pelham — Prime Minister of Great Britain; (1695-1754)
+  0.76  Q1345      polity       1682–       Philadelphia (1)                                Philadelphia — largest city in the U.S. state of Pennsylvania and seat of Philadelphia County
+  0.56  Q58907     person       1052–1108   Philip I (1)                                    Philip I of France — king of the Franks from 1060 to 1108
+  0.71  Q13375     place                    Pisa (1)                                        Pisa — city in Tuscany, Central Italy
+  0.77  Q106151    organisation 1126–1485   Plantagenets (1)                                House of Plantagenet — English royal dynasty in medieval England
+  0.74  Q41523     person       40–120      Plutarch (1)                                    Plutarch — Greek philosopher and historian (c. AD 46 – after AD 119)
+  0.67  Q562       person       1719–1786   Poivre (1)                                      Pierre Poivre — French horticulturalist (1719–1786)
+  0.68  Q42194424  work         1752–       Political Discourses (1)                        Political Discourses
+  0.32  Q3137499   null         1770–       Political History of the Establishment of the   Histoire philosophique et politique des établissements et du commerce des Européens dans les deux 
+  0.55  Q442783    person       1633–1714   Ramuzzini (1)                                   Bernardino Ramazzini — Italian malariologist (1633-1714)
+  0.66  Q3931803   work                     Regiam Majestatem (1)                           Regiam majestatem — early Scottish Law
+  0.85  Q1773      polity       1201–       Riga (1)                                        Riga — capital and largest city of Latvia
+  0.69  Q187312    person       1274–1329   Robert Bruce (1)                                Robert I of Scotland — King of Scotland (1306–1329)
+  0.58  Q160126    organisation 1727–       Royal Bank (1)                                  The Royal Bank of Scotland — Britain retail banking institution
+  0.58  Q7114618   person       1723–1769   Ruffhead (1)                                    Owen Ruffhead — writer
+  0.79  Q845909    polity       800 BC–400 BC Scythia (1)                                     Scythia — multinational region of Central Eurasia in the classical era
+  0.51  Q3164016   person       1713–1765   See Denisart (1)                                Jean-Baptiste Denisart — French jurist (1713-1765)
+  0.50  Q55875476  person       1703–1784   See Sandi Istoria (1)                           Vettor Sandi — (1703-1784)
+  0.75  Q23103     polity                   Shropshire (1)                                  Shropshire — ceremonial county in the United Kingdom
+  0.55  Q3187841   person       1575–1655   Solorzano (1)                                   Juan de Solórzano Pereira — Spanish jurist
+  0.29  Q1210696   null         1711–1853   South-sea (1)                                   South Sea Company — British joint-stock company founded in 1711
+  0.44  Q42716     place                    St Etienne (1)                                  Saint-Étienne — commune in Loire, France
+  0.29  Q7604640   null         1562–       Statute of Apprenticeship (1)                   Statute of Artificers 1562 — English act of parliament
+  0.48  Q1413849   null         1351–       Statute of Labourers (1)                        Statute of Labourers 1351 — English wage control law
+  0.38  Q2352431   polity                   Stowe (1)                                       Stowe House — country house located in Stowe, Buckinghamshire, England, UK
+  0.43  Q130875    organisation 1079–1318   Suabia (1)                                      House of Hohenstaufen — German dynasty
+  0.56  Q145030    person       1605–1689   Tavernier (1)                                   Jean-Baptiste Tavernier — French writer
+  0.76  Q219484    person       400 BC–260 BC Theocritus (1)                                  Theocritus — 3rd-century BCE Greek poet
+  0.80  Q192236    person       1119–1170   Thomas Becket (1)                               Thomas Becket — English archbishop and martyr, 1119/1120–1170
+  0.63  Q367298    person       345 BC–260 BC Timaeus (1)                                     Timaeus — Greek historian (died c. 260 BC)
+  0.57  Q101978    organisation 1485–1603   Tudors (1)                                      House of Tudor — Welsh royal house
+  0.56  Q83821     polity       1490–1686   Visiapour (1)                                   Bijapur Sultanate — sultanate in southern India (1490-1686); based in the city of Bijapur
+  0.70  Q1934075   polity                   West Riding of Yorkshire (1)                    West Riding of Yorkshire — one of the historic subdivisions of Yorkshire, England
+  0.41  Q114004148 null         1097–       Westminster-hall (1)                            Westminster Hall — Westminster Hall, the oldest existing part of the Palace of Westminster
+  0.54  Q23326     polity                   Westmoreland (1)                                Westmorland — historic county of England
+  0.77  Q102005    person       1060–1100   William Rufus (1)                               William II of England — King of England from 1087 to 1100
+  0.28  Q8019389   person                   William Thorn (1)                               William Thorne — British historian
+  0.38  Q1429120   polity                   Wilton (1)                                      Wilton House — historic house and museum in Wilton, near Salisbury, Wiltshire, England, UK
+  0.42  Q105285    organisation 1385–1485   York (1)                                        House of York — cadet branch of the English royal House of Plantagenet
+  0.72  Q130978    place                    Yucatan (1)                                     Yucatán Peninsula — peninsula in Central America
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 53, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "America": 'Q828', // Americas (in the shelf)
+  "Elizabeth": 'Q7207', // Elizabeth I of England (in the shelf)
+  "Virginia": 'Q1070529', // Colony of Virginia (in the shelf)
+  "Fleetwood": 'Q8009143', // William Fleetwood (in the shelf)
+  "Burn": 'Q15503531', // Richard Burn (in the shelf)
+  "Anne": 'Q119702', // Anne of Great Britain (in the shelf)
+  "Hume": 'Q37160', // David Hume (in the shelf)
+  "Maryland": 'Q2452027', // Province of Maryland (in the shelf)
+  "Douglas": 'Q8007956', // William Douglass (in the shelf)
+  "Lyons": 'Q456', // Lyon (in the shelf)
+  "Newcastle": 'Q1425428', // Newcastle upon Tyne (in the shelf)
+  "Philip": 'Q34417', // Philip II of Spain (in the shelf)
+  "Blackstone": 'Q332449', // William Blackstone (in the shelf)
+  "Lewis": 'Q165883', // Louis VI of France (in the shelf)
+  "Locke": 'Q9353', // John Locke (in the shelf)
+  "Lowndes": 'Q8014738', // William Lowndes (in the shelf)
+  "Mary": 'Q82674', // Mary I (in the shelf)
+  "Pfeffel": 'Q2964980', // Christian-Frédéric Pfeffel (in the shelf)
+  "Alexander": 'Q8409', // Alexander the Great (in the shelf)
+  "Borlace": 'Q450914', // William Borlase (in the shelf)
+  "Brady": 'Q7342306', // Robert Brady (in the shelf)
+  "Byron": 'Q507665', // John Byron (in the shelf)
+  "Cato": 'Q180081', // Cato the Elder (in the shelf)
+  "Davenant": 'Q2372111', // Charles Davenant (in the shelf)
+  "Diogenes": 'Q434203', // Diogenes of Babylon (in the shelf)
+  "Diomede": 'Q208256', // Diomedes (in the shelf)
+  "Earl of Warwick": 'Q437571', // Richard Neville (in the shelf)
+  "Glaucus": 'Q1081453', // Glaucus (in the shelf)
+  "Halifax": 'Q826561', // Halifax (in the shelf)
+  "Henry": 'Q3784903', // Henry Percy, 5th Earl of Northumberland (in the shelf)
+  "Lancaster": 'Q105278', // House of Lancaster (in the shelf)
+  "Lawe": 'Q312694', // John Law (in the shelf)
+  "Norfolk": 'Q67535211', // Norfolk (in the shelf)
+  "Palladius": 'Q561353', // Rutilius Taurus Aemilianus Palladius (in the shelf)
+  "Pelham": 'Q244766', // Henry Pelham (in the shelf)
+  "Stowe": 'Q2352431', // Stowe House (in the shelf)
+  "Tavernier": 'Q145030', // Jean-Baptiste Tavernier (in the shelf)
+  "Timaeus": 'Q367298', // Timaeus (in the shelf)
+  "Wilton": 'Q1429120', // Wilton House (in the shelf)
+  "York": 'Q105285', // House of York (in the shelf)
+  None proposed for 13, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "See Madox" (Q15440038 Thomas Madox): Thomas Madox, historian of the Exchequer: "See Madox, Firma Burgi", "History of the Exchequer"; the shelf decision "Madox" tags the surname inside the note; the name stays the book’s (local) and no decision gives it back (shelf: false): the shelf decision named tags the whole phrase, or the entity’s own Wikidata names tag it
+    "Domingo" (Q2919465 Captaincy General of Santo Domingo): the Spanish colony of Santo Domingo: "the mines of Cuba and St. Domingo", "The poor inhabitants of Cuba and St. Domingo, when they were first discovered by the Spaniards"; the shelf decision "St. Domingo" (this volume’s) tags it whole; not Saint Dominic the first run picked; the name stays the book’s (local) and no decision gives it back (shelf: false): the shelf decision named tags the whole phrase, or the entity’s own Wikidata names tag it
+    "See Pfeffel" (Q2964980 Christian-Frédéric Pfeffel): the same in a note, "{See Pfeffel.}"; the surname is tagged inside it by the shelf decision; the name stays the book’s (local) and no decision gives it back (shelf: false): the shelf decision named tags the whole phrase, or the entity’s own Wikidata names tag it
+    "See Ruddiman" (Q7793672 Thomas Ruddiman): the same in a note, "See Ruddiman’s Preface to Anderson’s Diplomata"; the surname is tagged inside it; the name stays the book’s (local) and no decision gives it back (shelf: false): the shelf decision named tags the whole phrase, or the entity’s own Wikidata names tag it
+    "Granada" (Q8965 Viceroyalty of New Granada): the Viceroyalty of New Granada: "New Granada, the Yucatan, Paraguay"; the shelf decision "New Granada" tags the whole name, so the Spanish city’s name is not given it; the name stays the book’s (local) and no decision gives it back (shelf: false): the shelf decision named tags the whole phrase, or the entity’s own Wikidata names tag it
+    "Hanseatic" (Q42908 Hanseatic League): the Hanseatic League: "the famous Hanseatic league", "the Hanse Towns"; the shelf decisions tag both phrases whole; the name stays the book’s (local) and no decision gives it back (shelf: false): the shelf decision named tags the whole phrase, or the entity’s own Wikidata names tag it
+    "Mississippi" (Q1192494 Mississippi Company): the Mississippi Company: "what is called the Mississippi scheme", Law’s company, whose Wikidata alias "Mississippi scheme" tags the phrase; not the river; the name stays the book’s (local) and no decision gives it back (shelf: false): the shelf decision named tags the whole phrase, or the entity’s own Wikidata names tag it
+    "Orleans" (Q155596 Philippe II, Duke of Orléans): Philippe II, Duke of Orléans: "the Duke of Orleans, at that time regent of France" (Law’s system); the shelf decision "Duke of Orleans" tags him, so the city’s name is not given him; the name stays the book’s (local) and no decision gives it back (shelf: false): the shelf decision named tags the whole phrase, or the entity’s own Wikidata names tag it
+    "Political History of the Establishment of the Europeans" (Q3137499 Histoire philosophique et politique des établissements et du commerce des Européens dans les deux Indes): Raynal’s Histoire des deux Indes: "the author of the Philosophical and Political History of the Establishment of the Europeans in the two Indies"; the shelf decision tags the whole title; the name stays the book’s (local) and no decision gives it back (shelf: false): the shelf decision named tags the whole phrase, or the entity’s own Wikidata names tag it
+    "See Denisart" (Q3164016 Jean-Baptiste Denisart): Jean-Baptiste Denisart (1713–1765), the jurist: "See Denisart, Article Taux des Interests"; the shelf decision "Denisart" tags the surname; the name stays the book’s (local) and no decision gives it back (shelf: false): the shelf decision named tags the whole phrase, or the entity’s own Wikidata names tag it
+    "See Sandi Istoria" (Q55875476 Vettor Sandi): Vettor Sandi (1703–1784), author of the Storia civile veneziana: "See Sandi Istoria civile de Vinezia"; the shelf decision "Sandi" tags the surname; the name stays the book’s (local) and no decision gives it back (shelf: false): the shelf decision named tags the whole phrase, or the entity’s own Wikidata names tag it
+    "South-sea" (Q1210696 South Sea Company): the South Sea Company: "the bank purchased of the South-sea company"; the shelf decision "South-sea company" tags it whole, since the bare word may be the sea; the name stays the book’s (local) and no decision gives it back (shelf: false): the shelf decision named tags the whole phrase, or the entity’s own Wikidata names tag it
+    "Suabia" (Q130875 House of Hohenstaufen): the House of Hohenstaufen: "the unprosperous reigns of the princes of the house of Suabia", Pfeffel’s "Successors of the House of Suabia"; the shelf decisions tag "house of Suabia" whole, not the duchy, the first run’s pick; the name stays the book’s (local) and no decision gives it back (shelf: false): the shelf decision named tags the whole phrase, or the entity’s own Wikidata names tag it
+
+Skipped by the overrides: 56
+  "English" (49) → Q83164 East India Company: an adjective or a people’s name, not a name of an entity the cast feeds
+  "European" (35) → Q46 Europe: an adjective or a people’s name, not a name of an entity the cast feeds
+  "British" (24) → Q6373 British Museum: an adjective or a people’s name, not a name of an entity the cast feeds
+  "French" (21) → Q213663 French East India Company: an adjective or a people’s name, not a name of an entity the cast feeds
+  "Roman" (17) → Q202458 Roman: an adjective or a people’s name, not a name of an entity the cast feeds
+  "Spanish" (17) → Q8965 Viceroyalty of New Granada: an adjective or a people’s name, not a name of an entity the cast feeds
+  "Dutch" (11) → Q115148 Dutchess County: an adjective or a people’s name, not a name of an entity the cast feeds
+  "Tower" (11) → Q62378 Tower of London: in "Tower weight", "the Tower pound": the mint’s measure, not the castle
+  "North American" (7) → Q49 North America: an adjective or a people’s name, not a name of an entity the cast feeds
+  "American" (6) → Q49 North America: an adjective or a people’s name, not a name of an entity the cast feeds
+  "East India" (5) → Q83164 East India Company: the adjective of "the East India trade", "East India goods"; the companies are tagged by their whole names
+  "Indian" (5) → Q60140 Indian subcontinent: an adjective or a people’s name, not a name of an entity the cast feeds
+  "Portuguese" (4) → Q45 Portugal: an adjective or a people’s name, not a name of an entity the cast feeds
+  "Saxon" (4) → Q69572 Saxon: an adjective or a people’s name, not a name of an entity the cast feeds
+  "Essay" (3) → Q35760 essay: the first word of "the Essay on the Policy of Grain"
+  "Latin" (3) → Q19814 Romance: an adjective or a people’s name, not a name of an entity the cast feeds
+  "Anderson" (2) → Q491461 Anderson: James Anderson (1662–1728), whose Diplomata Scotiae Ruddiman prefaced: no Wikidata item for him was found; not the city in Indiana
+  "Arabian" (2) → Q23406 Red Sea: an adjective or a people’s name, not a name of an entity the cast feeds
+  "Chinese" (2) → Q8733 Qing dynasty: an adjective or a people’s name, not a name of an entity the cast feeds
+  "Greek" (2) → Q9129 Greek: an adjective or a people’s name, not a name of an entity the cast feeds
+  "Northumberland" (2) → Q23079 Northumberland: in the earl’s title, "the fifth earl of Northumberland", tagged under the earl (Henry)
+  "Seius" (2) → Q963677 Seius Sallustius: Marcus Seius in Pliny, who "bought a white nightingale": Wikidata’s Seius is Seius Sallustius, the usurper of 227
+  "Sicilian" (2) → Q1141784 Sicilian Baroque: an adjective or a people’s name, not a name of an entity the cast feeds
+  "St" (2) → Q656 Saint Petersburg: the abbreviation in "St. Domingo", tagged whole by a shelf decision
+  "Winchester" (2) → Q492355 Winchester: in "nine Winchester bushels": the measure
+  "African" (1) → Q15 Africa: an adjective or a people’s name, not a name of an entity the cast feeds
+  "Americans" (1) → Q141817 German Americans: an adjective or a people’s name, not a name of an entity the cast feeds
+  "Arabs" (1) → Q143487 Arab world: an adjective or a people’s name, not a name of an entity the cast feeds
+  "Argyll" (1) → Q652539 Argyll: in the duke’s title, "a vassal of the Duke of Argyll", which does not name which duke
+  "Babylonian" (1) → Q47690 Babylonia: an adjective or a people’s name, not a name of an entity the cast feeds
+  "Burgundy" (1) → Q530670 Kingdom of Burgundy: the wine province of 1776, "as in Burgundy, Guienne, and the Upper Languedoc": Wikidata has the medieval duchy (918–1482) and the region of 1960–2015, neither of which is meant; not the kingdom of 411–1030 the first run picked
+  "Christian" (1) → Q76349 Christian Gottfried Daniel Nees von Esenbeck: an adjective or a people’s name, not a name of an entity the cast feeds
+  "Danes" (1) → Q5064390 Daneș: an adjective or a people’s name, not a name of an entity the cast feeds
+  "Drummond" (1) → Q959155 Drummond: "One of Mr Drummond’s notes for five-and-twenty or fifty guineas": a London banker the text does not identify further
+  "East" (1) → Q83164 East India Company: "the goods of the East and West Indies"
+  "Ed" (1) → Q23436 Edinburgh: the abbreviation in "25, Ed. III."
+  "Et" (1) → Q220 Rome: Latin, the statute’s "Et sic deinceps"
+  "First Book" (1) → Q9184 Book of Genesis: Smith’s own Book I
+  "Fishermen" (1) → Q83901339 Fishermen: the word opening a sentence
+  "Franks" (1) → Q167654 Frans Hals: an adjective or a people’s name, not a name of an entity the cast feeds
+  "German" (1) → Q141817 German Americans: an adjective or a people’s name, not a name of an entity the cast feeds
+  "Hercules" (1) → Q122248 Heracles: in "the pillars of Hercules, that is, … the straits of Gibraltar": the strait’s old name, not the hero
+  "Indies" (1) → Q83164 East India Company: never alone: "the two Indies"
+  "Muscovites" (1) → Q45823 Barents Sea: an adjective or a people’s name, not a name of an entity the cast feeds
+  "Phoenicians" (1) → Q41642 Phoenicia: an adjective or a people’s name, not a name of an entity the cast feeds
+  "Plin" (1) → Q82778 Pliny the Elder: the abbreviation in "Pliny (Plin. Hist Nat.)": Pliny is tagged by his name
+  "Rev" (1) → Q1770 Tallinn: the abbreviation in "the Rev. Mr Borlace"
+  "Scythian" (1) → Q749834 Scythian: an adjective or a people’s name, not a name of an entity the cast feeds
+  "Seymour" (1) → Q1998315 Seymour: "a seat of the family of Seymour": a family, not a person or a house Wikidata has
+  "Siam" (1) → Q869 Thailand: in "the gulfs of … Siam": the gulf; and Thailand, the first run’s pick, is not the kingdom of 1776
+  "Swedish" (1) → Q34 Sweden: an adjective or a people’s name, not a name of an entity the cast feeds
+  "Tartar" (1) → Q8733 Qing dynasty: an adjective or a people’s name, not a name of an entity the cast feeds
+  "Tartars" (1) → Q60493439 Tartars Hunting in a Mountain Landscape: an adjective or a people’s name, not a name of an entity the cast feeds
+  "Travels" (1) → Q181488 Gulliver's Travels: the last word of "Kalm’s Travels"
+  "Venetian" (1) → Q4948 Republic of Venice: an adjective or a people’s name, not a name of an entity the cast feeds
+  "West India" (1) → Q1151567 West India: an adjective or a people’s name, not a name of an entity the cast feeds
+
+Unresolved: 96
+  "Scotch" (28): no candidate fits: Q1086381 Christophe Arleston (first dated 1963, after 1776); Q22933427 Hiromitsu Morofushi (undated and little known (0 sitelinks): a namesake); Q22549643 Scotch River (undated and little known (1 sitelinks): a namesake)
+        c106-p15: …iegated stones commonly known by the name of [Scotch] pebbles. The price which is paid to them by …
+  "West Indian" (5): no candidate fits: Q119362942 West Indian (first dated 1973, after 1776)
+        c106-p20: …. The greater part of our North American and [West Indian] planters are in this situation. They farm, t…
+  "Europeans" (4): no candidate fits: Q1276239 Europeans United for Democracy (first dated 2005, after 1776); Q110723730 Europeans Throughout The World (first dated 1984, after 1776)
+        c111-p57: …, before their country was discovered by the [Europeans], with whom they now exchange their surplus p…
+  "Italian" (4): no candidate fits: Q38 Italy (first dated 1946, after 1776)
+        c108-p42: …uliar species of work. Ramuzzini, an eminent [Italian] physician, has written a particular book con…
+  "Spaniards" (4): no candidate fits: Q19170352 Ispantsy (first dated 1830, after 1776); Q66107741 Spaniards (first dated 1879, after 1776)
+        c111-p89: …ingo, when they were first discovered by the [Spaniards], used to wear little bits of gold as ornamen…
+  "Scots" (3): no candidate fits: Q1256956 Scottish Greens (first dated 1978, after 1776); Q7435799 Scotsburn (undated and little known (2 sitelinks): a namesake)
+        c104-p09: …arket were generally known and esteemed. The [Scots] money pound contained, from the time of Alex…
+  "Spanish West Indies" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c111-p85: …rth the working. Before the discovery of the [Spanish West Indies], the most fertile mines in Europe may have a…
+  "Athenians" (2): no candidate fits: Q97016174 Athenians being Delivered to the Minotaur in the Cretan Labyrinth (first dated 1855, after 1776)
+        c110-p94: …he like profession in the present times. The [Athenians] sent Carneades the academic, and Diogenes th…
+  "Digression" (2): no candidate fits: Q23943664 Digression (first dated 1944, after 1776)
+        c111-p98: [Digression] concerning the Variations in the value of Si…
+  "Egyptians" (2): no candidate fits: Q140286746 Egyptians (undated and little known (0 sitelinks): a namesake); Q19923925 Egyptians Raising Water from the Nile (first dated 1890, after 1776); Q406382 Egyptians Party (first dated 2011, after 1776)
+        c103-p06: …. It is remarkable, that neither the ancient [Egyptians], nor the Indians, nor the Chinese, encourage…
+  "Firma Burgi" (2): Wikidata has no item of that name
+        c303-p03: …y answerable for the whole rent. {See Madox, [Firma Burgi], p. 18; also History of the Exchequer, chap.…
+  "History of the Poor Laws" (2): Wikidata has no item of that name
+        c108-p32: …e for the maintenance of the poor, in Burn’s [History of the Poor Laws].}. In 1688, Mr Gregory King, whose skill in …
+  "Indians" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c103-p06: … that neither the ancient Egyptians, nor the [Indians], nor the Chinese, encouraged foreign commerc…
+  "Meggens" (2): Wikidata has no item of that name
+        c111-p174: According to Mr [Meggens] {Postscript to the Universal Merchant p. 15 …
+  "Preface" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c111-p120: …ur present money. Mr Ruddiman seems {See his [Preface] to Anderson’s Diplomata Scotiae.} to conclud…
+  "Produce of Land" (2): Wikidata has no item of that name
+        c111-p10: PART I.—Of the [Produce of Land] which always affords Rent.
+  "Saxons" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c104-p09: …twenty, and forty pennies. Among the ancient [Saxons], a shilling appears at one time to have cont…
+  "Value of Silver" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c111-p193: Grounds of the suspicion that the [Value of Silver] still continues to decrease.
+  "A’s" (1): no candidate fits: Q500131 Arkansas State University (first dated 1909, after 1776); Q77958799 Alexei Safonov (undated and little known (0 sitelinks): a namesake); Q4659809 A Stitch in Time (dated 2000, after 1776)
+        c202-p68: …o A in Edinburgh; but he agrees to accept of [A’s] bill, upon condition, that before the term o…
+  "Apothecaries" (1): no candidate fits: Q8037099 Worshipful Society of Apothecaries of London (undated and little known (3 sitelinks): a namesake); Q4780740 Apothecaries Act 1815 (undated and little known (1 sitelinks): a namesake); Q106158976 Apothecaries Amendment Act 1825 (undated and little known (0 sitelinks): a namesake)
+        c110-p38: [Apothecaries]’ profit is become a bye-word, denoting somet…
+  "Appendix" (1): no candidate fits: Q620858 Appendix Vergiliana (undated and little known (18 sitelinks): a namesake)
+        c111-p26: In the [Appendix] to the life of Prince Henry, Doctor Birch ha…
+  "Article Taux" (1): Wikidata has no item of that name
+        c109-p08: … regulated by the market rate {See Denisart, [Article Taux] des Interests, tom. iii, p.13}. In 1720, int…
+  "Ask" (1): no candidate fits: Q2490307 Askham (undated and little known (14 sitelinks): a namesake); Q56869 Asker (first dated 1837, after 1776); Q732159 Askola (first dated 1896, after 1776)
+        c204-p02: …equently as we are sometimes apt to imagine. [Ask] any rich man of common prudence, to which of…
+  "Bench" (1): no candidate fits: Q108451820 Reigning Dynasty (undated and little known (0 sitelinks): a namesake); Q56993791 Driss Benchekroun (first dated 1967, after 1776)
+        c110-p113: … sign a certificate; but the Court of King’s [Bench] rejected the motion as a very strange attemp…
+  "Boroughs" (1): no candidate fits: Q113126832 self-governing city part or city district in the Czech Republic (undated and little known (3 sitelinks): a namesake)
+        c303-p02: …ee Brady’s Historical Treatise of Cities and [Boroughs], p. 3. etc.}
+  "BOTH INCLUSIVE" (1): Wikidata has no item of that name
+        c111-p283: …N LADY DAY AND MICHAELMAS, FROM 1595 TO 1764 [BOTH INCLUSIVE]; THE PRICE OF EACH YEAR BEING THE MEDIUM BET…
+  "Burcester" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c111-p222: …rom an account in 1425, between the prior of [Burcester] Oxford and one of his canons, gives us their…
+  "Carolina" (1): no candidate fits: Q990293 Carolina (first dated 1857, after 1776); Q20261193 Carolina (undated and little known (4 sitelinks): a namesake); Q65329668 Carolina (undated and little known (2 sitelinks): a namesake)
+        c111-p47: …g to the landlord than in corn countries. In [Carolina], where the planters, as in other British col…
+  "Carron" (1): no candidate fits: Q5046678 Carron (undated and little known (9 sitelinks): a namesake); Q1045216 Carron (undated and little known (6 sitelinks): a namesake); Q190919 Cadel Evans (first dated 1977, after 1776)
+        c108-p32: …ise in the demand for labour, about Glasgow, [Carron], Ayrshire, etc. In England, the improvements…
+  "Carthaginians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c103-p04: … It was late before even the Phoenicians and [Carthaginians], the most skilful navigators and ship-builde…
+  "Corn Trade" (1): Wikidata has no item of that name
+        c111-p160: …less than £ 324,176:10:6. {See Tracts on the [Corn Trade], Tract 3,} It is unnecessary to observe how …
+  "Course of the Four" (1): Wikidata has no item of that name
+        c111-p98: …Variations in the value of Silver during the [Course of the Four] last Centuries.
+  "Court of King" (1): no candidate fits: Q106142121 Court of King's Bench Act 1817 (undated and little known (0 sitelinks): a namesake); Q106154327 Court of King's Bench, Westminster Act 1821 (undated and little known (0 sitelinks): a namesake)
+        c110-p113: …and overseers to sign a certificate; but the [Court of King]’s Bench rejected the motion as a very strang…
+  "Daedalian" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p87: …hey are thus, as it were, suspended upon the [Daedalian] wings of paper money, as when they travel ab…
+  "Diplomata" (1): no candidate fits: Q18377286 Diplomatarium Danicum (undated and little known (1 sitelinks): a namesake)
+        c111-p185: …mewhat {See Ruddiman’s Preface to Anderson’s [Diplomata], etc. Scotiae.}, as it appears by the accoun…
+  "Diplomata Scotiae" (1): Wikidata has no item of that name
+        c111-p120: …uddiman seems {See his Preface to Anderson’s [Diplomata Scotiae].} to conclude from this, that three shilling…
+  "Du Tot" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p79: …Reflections upon commerce and finances of Mr [Du Tot], that I shall not give any account of them. …
+  "Effects of the Progress of Improvement" (1): Wikidata has no item of that name
+        c111-p197: Different [Effects of the Progress of Improvement] upon three different sorts of rude Produce.
+  "Examination of the Political Reflections" (1): Wikidata has no item of that name
+        c202-p79: …er and distinctness, by Mr Du Verney, in his [Examination of the Political Reflections] upon commerce and finances of Mr Du Tot, tha…
+  "February" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c111-p222: …alf-a-crown the stone, which at this moment ([February] 1773) I understand to be the common price, s…
+  "Greeks" (1): no candidate fits: Q141446915 Greeks (undated and little known (1 sitelinks): a namesake)
+        c302-p08: …ilder kind than that known among the ancient [Greeks] and Romans, or even in our West Indian colon…
+  "Half-a-dozen" (1): no candidate fits: Q124083476 Half-a-Dozen Daughters (dated 1871, after 1776); Q124092142 Half-a-Dozen Transgressions (dated 1896, after 1776)
+        c110-p77: …nds, run most easily into such combinations. [Half-a-dozen] wool-combers, perhaps, are necessary to keep…
+  "Hanse Towns" (1): Wikidata has no item of that name
+        c304-p24: …ve been possessed by the greater part of the [Hanse Towns], except in the obscure histories of the thir…
+  "Hist Nat" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c104-p05: …or coinage. Thus we are told by Pliny (Plin. [Hist Nat]. lib. 33, cap. 3), upon the authority of Tim…
+  "Historical Treatise of Cities" (1): Wikidata has no item of that name
+        c303-p02: …amount only of all those taxes. {see Brady’s [Historical Treatise of Cities] and Boroughs, p. 3. etc.}
+  "History of the Exchequer" (1): Wikidata has no item of that name
+        c303-p03: …e rent. {See Madox, Firma Burgi, p. 18; also [History of the Exchequer], chap. 10, sect. v, p. 223, first edition.} …
+  "History of the Public Revenue" (1): Wikidata has no item of that name
+        c202-p81: …s at twenty per cent. {James Postlethwaite’s [History of the Public Revenue], p.301.} During the great re-coinage of the …
+  "Irish" (1): no candidate fits: Q27 Ireland (first dated 1937, after 1776); Q129821 Oireachtas (first dated 1937, after 1776)
+        c111-p221: …onsistent with justice and fair dealing, the [Irish] can work up but a smaller part of their own …
+  "James Postlethwaite" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p81: …iscount, and bank notes at twenty per cent. {[James Postlethwaite]’s History of the Public Revenue, p.301.} Dur…
+  "July" (1): no candidate fits: Q16183076 July (first dated 1980, after 1776)
+        c202-p80: …rter under the great seal, dated the 27th of [July] 1694. It at that time advanced to government…
+  "Latin Coloni Partiarii" (1): Wikidata has no item of that name
+        c302-p11: … by the name of metayers. They are called in [Latin Coloni Partiarii]. They have been so long in disuse in England…
+  "Lochaber" (1): no candidate fits: Q6665046 Lochaber (undated and little known (4 sitelinks): a namesake); Q3257723 Lochaber (first dated 1855, after 1776); Q63758789 Lochaber (undated and little known (0 sitelinks): a namesake)
+        c304-p08: … since Mr Cameron of Lochiel, a gentleman of [Lochaber] in Scotland, without any legal warrant whate…
+  "Lombardy" (1): no candidate fits: Q1210 Lombardy (first dated 1948, after 1776); Q25617977 Lombardy (undated and little known (5 sitelinks): a namesake); Q6669398 Lombardy (undated and little known (2 sitelinks): a namesake)
+        c304-p24: …e commerce and manufactures of the cities of [Lombardy] and Tuscany, those countries still continue …
+  "Mahometan" (1): no candidate fits: Q110020434 Mahometan Devotee (undated and little known (0 sitelinks): a namesake)
+        c109-p16: …the law. The high rate of interest among all [Mahometan] nations is accounted for by M. Montesquieu, …
+  "Memoirs of Wool" (1): Wikidata has no item of that name
+        c111-p220: …ngs of the money of those times {See Smith’s [Memoirs of Wool], vol. i c. 5, 6, 7. also vol. ii.}, containi…
+  "Norman" (1): no candidate fits: Q40347 Norman (first dated 1889, after 1776); Q18677875 Normandy (first dated 2016, after 1776); Q127959 Norman Lockyer (first dated 1836, after 1776)
+        c304-p08: …at before the Conquest as that of any of the [Norman] lords after it. But the feudal law is not su…
+  "November" (1): no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)
+        c111-p26: …unds weight. Prince Henry died on the 6th of [November] 1612, in the nineteenth year of his age.
+  "ON LADY DAY AND MICHAELMAS" (1): Wikidata has no item of that name
+        c111-p283: …T OR HIGHEST PRICED WHEAT AT WINDSOR MARKET, [ON LADY DAY AND MICHAELMAS], FROM 1595 TO 1764 BOTH INCLUSIVE; THE PRICE…
+  "Peruvians" (1): no candidate fits: Q23783750 Peruvians for Change (first dated 2014, after 1776)
+        c111-p168: …tars of the Ukraine are at present. Even the [Peruvians], the more civilized nation of the two, thoug…
+  "Philosophe" (1): no candidate fits: Q2529224 Philosophe British Cemetery (first dated 1915, after 1776); Q21672089 Philosopher (first dated 1853, after 1776)
+        c111-p42: …y, as we are told by Mr Poivre {Voyages d’un [Philosophe].}, a very careful observer of the agricultur…
+  "Philosophical" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c111-p175: …, and sometimes well-informed, author of the [Philosophical] and Political History of the Establishment o…
+  "Pillory" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c111-p119: In the statute of Tumbrel and [Pillory], enacted nearly about the same time, the pri…
+  "Police of Grain" (1): Wikidata has no item of that name
+        c111-p157: …Messance, and the author of the Essay on the [Police of Grain]. But in France, till 1764, the exportation o…
+  "Policy of Grain" (1): Wikidata has no item of that name
+        c111-p111: …nd by the elegant author of the Essay on the [Policy of Grain]. Its price, during the same period, had prob…
+  "PRICE OF EACH YEAR BEING THE MEDIUM BETWEEN THE HIGHEST PRICES OF THESE TWO MARKET DAYS" (1): Wikidata has no item of that name
+        c111-p283: …ELMAS, FROM 1595 TO 1764 BOTH INCLUSIVE; THE [PRICE OF EACH YEAR BEING THE MEDIUM BETWEEN THE HIGHEST PRICES OF THESE TWO MARKET DAYS].
+  "Price of Manufactures" (1): Wikidata has no item of that name
+        c111-p246: …of the Progress of Improvement upon the real [Price of Manufactures].
+  "Progress of Improvement" (1): Wikidata has no item of that name
+        c111-p246: Effects of the [Progress of Improvement] upon the real Price of Manufactures.
+  "Punic" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-p24: …oney till within five years before the first [Punic] war (Pliny, lib. xxxiii. cap. 3), when they …
+  "QUARTER OF NINE BUSHELS OF THE BEST OR HIGHEST PRICED WHEAT AT WINDSOR MARKET" (1): Wikidata has no item of that name
+        c111-p283: PRICES OF THE [QUARTER OF NINE BUSHELS OF THE BEST OR HIGHEST PRICED WHEAT AT WINDSOR MARKET], ON LADY DAY AND MICHAELMAS, FROM 1595 TO 17…
+  "Ralph de Born" (1): Wikidata has no item of that name
+        c111-p102: In 1309, [Ralph de Born], prior of St Augustine’s, Canterbury, gave a…
+  "Saracens" (1): no candidate fits: Q20264132 Saracens and Crusaders (first dated 1846, after 1776)
+        c303-p13: …ire as long as it subsisted, and that of the [Saracens] during the reigns of the Abassides. Such, to…
+  "Scotiae" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c111-p185: …iman’s Preface to Anderson’s Diplomata, etc. [Scotiae].}, as it appears by the accounts of the mint…
+  "See Idyllium" (1): Wikidata has no item of that name
+        c110-p07: … have been so since the time of Theocritus. {[See Idyllium] xxi.}. A poacher is everywhere a very poor m…
+  "See Madox Firma Burgi" (1): Wikidata has no item of that name
+        c110-p72: …ission to exercise their usurped privileges {[See Madox Firma Burgi] p. 26 etc.}. The immediate inspection of all…
+  "See Smith" (1): Wikidata has no item of that name
+        c111-p220: …n ten shillings of the money of those times {[See Smith]’s Memoirs of Wool, vol. i c. 5, 6, 7. also v…
+  "See the Statute of Labourers" (1): Wikidata has no item of that name
+        c110-p89: … present money, that of a journeyman mason. {[See the Statute of Labourers], 25, Ed. III.} The wages of both these labou…
+  "See Tracts" (1): Wikidata has no item of that name
+        c111-p160: …id amounted to no less than £ 324,176:10:6. {[See Tracts] on the Corn Trade, Tract 3,} It is unnecessa…
+  "Silver Coin" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c111-p148: … fivepence an ounce, {Lowndes’s Essay on the [Silver Coin], 68.} which is fifteen pence above the mint …
+  "Some French" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-p01: …roductive, the latter, unproductive labour. {[Some French] authors of great learning and ingenuity have…
+  "Spartans" (1): no candidate fits: Q270222 Michigan State University (first dated 1855, after 1776)
+        c104-p04: …mon instrument of commerce among the ancient [Spartans], copper among the ancient Romans, and gold a…
+  "Successors of the House of Suabia" (1): Wikidata has no item of that name
+        c303-p06: …emarkable events under Frederick II. and his [Successors of the House of Suabia].}
+  "Summary" (1): no candidate fits: Q20783960 Summary (first dated 1973, after 1776); Q51521123 Précis des caractères génériques des insectes, disposés dans un ordre naturel (dated 1796, after 1776)
+        c111-p43: … years, we are told by Dr Douglas {Douglas’s [Summary], vol. ii. p. 379, 373.} (I suspect he has be…
+  "Sunday" (1): no candidate fits: Q2366171 Sunday (first dated 1987, after 1776); Q131457038 Sunday (undated and little known (3 sitelinks): a namesake); Q15935273 Sunday (undated and little known (1 sitelinks): a namesake)
+        c110-p105: …the publication of such notice in writing on [Sunday] in the church, immediately after divine serv…
+  "Swedes" (1): no candidate fits: Q140668453 Swedes in Spain (undated and little known (1 sitelinks): a namesake); Q119156418 Swedes (first dated 1905, after 1776); Q40144307 Swedes and Indians (dated 1922, after 1776)
+        c111-p169: … of the present. The East India trade of the [Swedes] and Danes began in the course of the present…
+  "Tartar Khan" (1): Wikidata has no item of that name
+        c304-p16: …alogies; and there is a history written by a [Tartar Khan], which has been translated into several Euro…
+  "Tartars of the Ukraine" (1): Wikidata has no item of that name
+        c111-p168: …inhabitants were much more ignorant than the [Tartars of the Ukraine] are at present. Even the Peruvians, the more…
+  "Tract" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c111-p160: …324,176:10:6. {See Tracts on the Corn Trade, [Tract] 3,} It is unnecessary to observe how much th…
+  "Treasure-trove" (1): no candidate fits: Q104155766 Hikmatnoma: Oʻzbek maqollarining izohli lugʻati (dated 1990, after 1776)
+        c201-p31: …uring the violence of the feudal government. [Treasure-trove] was, in those times, considered as no contem…
+  "Tumbrel" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c111-p119: In the statute of [Tumbrel] and Pillory, enacted nearly about the same t…
+  "Turks" (1): no candidate fits: Q18221 Turks and Caicos Islands (first dated 1973, after 1776); Q2590736 Ruud Feltkamp (first dated 1989, after 1776); Q2670634 Turks Fruit (dated 1969, after 1776)
+        c303-p13: … too, was Egypt till it was conquered by the [Turks], some part of the coast of Barbary, and all …
+  "Universal Merchant" (1): no candidate fits: Q19604603 Universal Merchant Bank (first dated 1972, after 1776); Q140798488 Universal Merchant Bank Limited (first dated 1972, after 1776)
+        c111-p174: According to Mr Meggens {Postscript to the [Universal Merchant] p. 15 and 16. This postscript was not printe…
+  "Unwholesomeness" (1): Wikidata has no item of that name
+        c110-p34: … wages of labour are always remarkably high. [Unwholesomeness] is a species of disagreeableness, and its ef…
+  "Upper Languedoc" (1): Wikidata has no item of that name
+        c111-p37: …oducing it: as in Burgundy, Guienne, and the [Upper Languedoc]. The numerous hands employed in the one spec…
+  "Values of Gold" (1): Wikidata has no item of that name
+        c111-p180: …ons in the Proportion between the respective [Values of Gold] and Silver.
+  "Valuing" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c111-p253: …arters and more than three bushels of wheat. [Valuing] a quarter of wheat in the present times at e…
+  "Vinezia" (1): Wikidata has no item of that name
+        c303-p19: …lk manufacture. {See Sandi Istoria civile de [Vinezia], part 2 vol. i, page 247 and 256.} Their off…

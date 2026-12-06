@@ -229,6 +229,7 @@ const BASE = (process.env.JDPI_URL || '').replace(/\/$/, '');
 const PAGE = BASE ? pageTest : { skip: 'set JDPI_URL to test the page (node tests/tools/run.mjs e2e tests/bibliotheca-shelves.test.mjs)' };
 const DESKTOP = { width: 1280, height: 800 }, PHONE = { width: 390, height: 844 };
 const local = u => /^(127\.0\.0\.1|localhost|\[::1\])$/.test(new URL(u).hostname) || !/^https?:/.test(u);
+const STILL_JPEG = Buffer.from('/9j/4AAQSkZJRgABAQEASABIAAD/2wBDAP//////////////////////////////////////////////////////////////////////////////////////wgALCAABAAEBAREA/8QAFBABAAAAAAAAAAAAAAAAAAAAAP/aAAgBAQABPxA=', 'base64');
 /** The reader in a fresh context: requests to other hosts refused (the fonts' stylesheet answered empty), and the
     shelf (index.json) and any book given in `books` answered with the made-up versions. */
 async function open(browser, hash, { viewport = DESKTOP, rows = null, books = {}, hasTouch = false } = {}) {
@@ -237,6 +238,9 @@ async function open(browser, hash, { viewport = DESKTOP, rows = null, books = {}
   await ctx.route(r => !local(r.href), route => {
     const u = new URL(route.request().url());
     if (u.hostname === 'fonts.googleapis.com') return route.fulfill({ status: 200, contentType: 'text/css', body: '' });
+    // The books' stills (BI-10): a front picture or a chapter band asks Wikimedia or the manuscript's picture service
+    // for an image; it is answered here with a tiny JPEG, so the test never depends on either answering.
+    if (route.request().resourceType() === 'image' && (u.hostname === 'upload.wikimedia.org' || u.hostname === 'iiif.archive.org')) return route.fulfill({ status: 200, contentType: 'image/jpeg', body: STILL_JPEG });
     elsewhere.push(u.href);
     return route.abort();
   });

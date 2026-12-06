@@ -1,8 +1,16 @@
 {
  "format": "vm-daily-synopsis-index/1",
- "generated": "2026-12-05T02:31:44.593Z",
- "latest": "2026-12-05",
+ "generated": "2026-12-06T17:15:36.835Z",
+ "latest": "2026-12-06",
  "days": [
+  {
+   "day": "2026-12-06",
+   "authorship": "rules",
+   "written": "missing",
+   "stories": 10,
+   "fiveWritten": 0,
+   "corrections": 0
+  },
   {
    "day": "2026-12-05",
    "authorship": "rules",

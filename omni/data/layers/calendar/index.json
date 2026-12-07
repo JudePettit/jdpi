@@ -1,7 +1,7 @@
 {
  "format": "vm-calendar-index/1",
  "layer": "calendar-events",
- "built": "2026-12-06T14:31:27Z",
+ "built": "2026-12-07T17:14:32Z",
  "files": [
   {
    "from": 1980,
@@ -35,9 +35,9 @@
    "to": 2019,
    "file": "2010s.json",
    "rows": 1246,
-   "bytes": 607815,
-   "gzip": 66604,
-   "sha256": "ae9e5800e67597645f471b5bf9c5b780c1be49c2653eb8f62335a4a9b055462f"
+   "bytes": 607813,
+   "gzip": 66612,
+   "sha256": "72cf322e5b0eafbc1e6d124a9c7ea88587d4fdd3debc2285a692fce736e30f20"
   },
   {
    "from": 2020,
@@ -45,8 +45,8 @@
    "file": "2020s.json",
    "rows": 1459,
    "bytes": 727875,
-   "gzip": 85575,
-   "sha256": "1528cbf321be2d1d8b159162d9351a3d8920784f48c1147281338cc87baa8f64"
+   "gzip": 85581,
+   "sha256": "3440cd5e5e4d49310bfb5701b29387ee3d717c8fc32e9c0724fa43db7810d4d2"
   }
  ]
 }

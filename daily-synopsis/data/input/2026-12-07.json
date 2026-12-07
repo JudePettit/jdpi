@@ -1,0 +1,1258 @@
+{
+ "format": "vm-daily-synopsis-input/1",
+ "day": "2026-12-07",
+ "id": "2026-12-07-b9f3f1df8055",
+ "generated": "2026-12-07T01:55:58.811Z",
+ "window": {
+  "from": "2026-12-06T00:06:00.916Z",
+  "to": "2026-12-07T00:06:00.916Z"
+ },
+ "storeGenerated": "2026-12-07T00:06:00.916Z",
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 21,
+   "sides": {
+    "far_left": 0,
+    "left": 3,
+    "centre": 7,
+    "right": 6,
+    "far_right": 5
+   },
+   "written5": true,
+   "lead": "s1-1",
+   "items": [
+    {
+     "id": "s1-1",
+     "side": "left",
+     "outlet": "Mother Jones",
+     "outletId": "motherjones",
+     "caution": false,
+     "access": "free",
+     "headline": "Chuck Schumer Will Retire In 2028",
+     "url": "https://www.motherjones.com/politics/2026/12/chuck-schumer-will-retire-senate-in-2028/",
+     "published": "2026-12-06T17:53:43.000Z",
+     "summary": "Senator Chuck Schumer, who fended off a challenge to his longtime top leadership position in the Democratic Party, will not seek reelection in 2028. “It’s time to pass the torch,” Schumer said in an interview with the New York Times. The se"
+    },
+    {
+     "id": "s1-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Senate Democratic leader Chuck Schumer to retire in 2028",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/chuck-schumer-retirement-age-senator-b3097541.html",
+     "published": "2026-12-06T13:30:03.000Z",
+     "summary": "Democrats last week elected the 76-year-old as Senate majority leader after rejecting an insurgent challenge from Sen. Chris Van Hollen"
+    },
+    {
+     "id": "s1-3",
+     "side": "left",
+     "outlet": "Vox",
+     "outletId": "vox",
+     "caution": false,
+     "access": "paid",
+     "headline": "Why Chuck Schumer’s retirement matters",
+     "url": "https://www.vox.com/politics/513456/chuck-schumers-retirement-2028",
+     "published": "2026-12-06T17:40:00.000Z",
+     "summary": "Sen. Chuck Schumer (D-NY) said on Sunday he’ll be stepping down in 2028, with one last run as Democratic leader before retiring from the Senate. His announcement brought to a close a 50-plus-year career in politics — and promises to have ma"
+    },
+    {
+     "id": "s1-4",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "AOC walks up to the line of replacing Chuck Schumer, but doesn’t cross it — yet",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/aoc-chuck-schumer-retire-b3097603.html",
+     "published": "2026-12-06T16:58:33.000Z",
+     "summary": "The New York representative said she looks forward to continuing to work with Schumer as Democrats take control of Congress in January"
+    },
+    {
+     "id": "s1-5",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Chuck Schumer won't seek reelection in 2028",
+     "url": "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028",
+     "published": "2026-12-06T11:56:08.000Z",
+     "summary": "Incoming Senate Majority Leader Chuck Schumer (D-N.Y.) will not seek reelection in 2028, he told The New York Times in an interview published early Sunday morning. Why it matters: The giant of Democratic politics will spend his final two ye"
+    },
+    {
+     "id": "s1-6",
+     "side": "centre",
+     "outlet": "The Christian Science Monitor",
+     "outletId": "csmonitor",
+     "caution": false,
+     "access": "paid",
+     "headline": "Chuck Schumer won’t seek reelection in 2028",
+     "url": "https://www.csmonitor.com/USA/2026/1206/Schumer-retiring-2028-Democratic-leadership?icid=rss",
+     "published": "2026-12-06T14:23:17.000Z",
+     "summary": "Senate Minority Leader Chuck Schumer says he will not run again in 2028 after he finishes another two years in leadership. The announcement signals the end of the New Yorker’s decades-long political career."
+    },
+    {
+     "id": "s1-7",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+     "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o",
+     "published": "2026-12-06T18:02:44.000Z",
+     "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\"."
+    },
+    {
+     "id": "s1-8",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Chuck Schumer to retire from US Senate in 2029",
+     "url": "https://www.dw.com/en/chuck-schumer-to-retire-from-us-senate-in-2029/a-80153184?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-06T15:55:00.000Z",
+     "summary": "Chuck Schumer's planned departure opens two contests: who will fill his New York seat and who will lead the Senate Democrats after him."
+    },
+    {
+     "id": "s1-9",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Sen. Chuck Schumer announces plans to retire in 2028",
+     "url": "https://www.upi.com/Top_News/US/2026/12/06/chuck-schumer-retires/3611796566267/",
+     "published": "2026-12-06T15:22:56.000Z",
+     "summary": "Sen. Chuck Schumer announced Sunday he plans to retire in 2028 after five decades in politics."
+    },
+    {
+     "id": "s1-10",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
+     "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
+     "published": "2026-12-06T17:21:36.000Z",
+     "summary": "Schumer's retirement will set off a rare open primary to replace him in New York."
+    },
+    {
+     "id": "s1-11",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Schumer to retire in 2028: ‘It’s time to pass the torch’",
+     "url": "https://thehill.com/homenews/senate/6261878-chuck-schumer-announces-retirement/",
+     "published": "2026-12-06T12:25:27.000Z",
+     "summary": "Sen. Chuck Schumer (D-N.Y.), who just survived a bruising race to be re-elected leader, says he will not seek re-election in 2028, heeding colleagues’ calls for a generational change in leadership. Schumer, who is 76, told The New York Time"
+    },
+    {
+     "id": "s1-12",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Chuck Schumer to retire in 2028 after nearly 50 years in Congress",
+     "url": "https://www.foxnews.com/politics/chuck-schumer-retire-2028-nearly-50-years-congress",
+     "published": "2026-12-06T11:18:08.000Z",
+     "summary": "Senate Minority Leader Chuck Schumer will announce Sunday he won't seek re-election in 2028, ending a nearly half-century career on Capitol Hill."
+    },
+    {
+     "id": "s1-13",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Sen Chuck Schumer Announces Intent To Retire After 2028",
+     "url": "https://dailycaller.com/2026/12/06/chuck-schumer-announces-retiring-2028-senate-majority-leader-new-york-times",
+     "published": "2026-12-06T15:26:03.000Z",
+     "summary": "Newly Elected Senate Majority Leader Announces Retirement Intent"
+    },
+    {
+     "id": "s1-14",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Obama, Ocasio-Cortez lead Democratic praise as Chuck Schumer announces 2028 retirement",
+     "url": "https://www.foxnews.com/politics/obama-ocasio-cortez-lead-democratic-praise-chuck-schumer-announces-2028-retirement",
+     "published": "2026-12-06T18:43:01.000Z",
+     "summary": "Barack Obama hailed Chuck Schumer for passing the baton after midterm gains, as Ocasio-Cortez, Jeffries and Hochul praised his nearly 50-year career."
+    },
+    {
+     "id": "s1-15",
+     "side": "right",
+     "outlet": "National Review",
+     "outletId": "nationalreview",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Chuck Schumer Sees the Writing on the Wall",
+     "url": "https://www.nationalreview.com/article/chuck-schumer-sees-the-writing-on-the-wall",
+     "published": "2026-12-06T17:17:18.000Z",
+     "summary": "His retirement announcement is an indication that the Democratic Party is moving in a very different direction."
+    },
+    {
+     "id": "s1-16",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Chuck Schumer, 76, will retire at the end of his current term saying 'it's time to pass the torch' just days after narrowly shutting down Democratic rebellion",
+     "url": "https://www.dailymail.com/news/article-16348861/Chuck-Schumer-retire-end-current-term.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-06T14:54:42.000Z",
+     "summary": "Schumer has faced questions about whether he could win another term in New York, with some Democrats demanding a change at the top."
+    },
+    {
+     "id": "s1-17",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Schumer to retire in 2028 after securing Senate leadership bid",
+     "url": "https://www.washingtonexaminer.com/news/senate/4824433/chuck-schumer-retire-2028-senate-leader/",
+     "published": "2026-12-06T13:11:22.000Z",
+     "summary": "Senate Minority Leader Chuck Schumer (D-NY) will retire in 2028 after a successful leadership bid to lead Democrats in the upper chamber and 40 years representing New York. A spokesperson for Schumer confirmed his plans, which were reported"
+    },
+    {
+     "id": "s1-18",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Chuck Schumer's rival shades retiring veteran Democrat as he backs Alexandria Ocasio-Cortez to replace him: 'She has the right values'",
+     "url": "https://www.dailymail.com/news/article-16349009/Chuck-Schumer-Chris-Van-Hollen-Democrat-backs-Alexandria-Ocasio-Cortez.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-06T15:23:06.000Z",
+     "summary": "Amid long-term Democrat Chuck Schumer's retirement from the U.S. Senate, the race to replace him is already on."
+    },
+    {
+     "id": "s1-19",
+     "side": "right",
+     "outlet": "New York Post",
+     "outletId": "nypost",
+     "caution": true,
+     "access": "free",
+     "headline": "Inside Sen. Chuck Schumer’s five decades in NY politics — including ‘Assault Weapons Ban’",
+     "url": "https://nypost.com/2026/12/06/us-news/inside-sen-chuck-schumers-five-decades-in-ny-politics-including-assault-weapons-ban/",
+     "published": "2026-12-06T23:21:13.000Z",
+     "summary": "His re-election for a fifth Senate term in 2022 saw him become New York's longest-serving US Senator, surpassing Daniel Patrick Moynihan and Jacob Javits."
+    },
+    {
+     "id": "s1-20",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "JUST IN: Senate Democratic Leader Chuck Schumer Will Not Seek Reelection in 2028 After 50 Years in Congress",
+     "url": "https://www.thegatewaypundit.com/2026/12/just-chuck-schumer-will-not-seek-reelection-2028/",
+     "published": "2026-12-06T14:30:39.000Z",
+     "summary": "Senate Minority Leader Chuck Schumer said Sunday that he will not seek reelection to the Senate in 2028, ending a five-decade run in Congress. The post JUST IN: Senate Democratic Leader Chuck Schumer Will Not Seek Reelection in 2028 After 5"
+    },
+    {
+     "id": "s1-21",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Report: Chuck Schumer Will Not Stand for Reelection in 2028",
+     "url": "https://www.breitbart.com/politics/2026/12/06/chuck-schumer-will-not-stand-for-reelection-in-2028/",
+     "published": "2026-12-06T11:45:15.000Z",
+     "summary": "Sen. Chuck Schumer (D-NY), the incoming Senate majority leader, will head to retirement in 2028 rather than seek reelection he revealed in an interview Sunday with the New York Times. The post Report: Chuck Schumer Will Not Stand for Reelec"
+    },
+    {
+     "id": "s1-22",
+     "side": "far_right",
+     "outlet": "WND",
+     "outletId": "wnd",
+     "caution": true,
+     "access": "free",
+     "headline": "'He's dead': Watch Chuck Schumer create 'seismic move' by announcing he's done with Senate after 2028 elections",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZW5Ca3MwYWYzRDhsWnMtNkxfX3hJQW5ZWkdocDFjWFEtWXdRZnQzc2NuQ05RYTFuQVZGOEs4SFN5NllBeGxXeEFYTWtXUXRsazRQSlNRNEdjeEhydWZqSDBQXzlUX2xJY1A3UXhnRW9qODJxa1FHcGEyVVdJczUyN2lpQQ?oc=5",
+     "published": "2026-12-06T16:09:46.000Z",
+     "summary": "'He's dead': Watch Chuck Schumer create 'seismic move' by announcing he's done with Senate after 2028 elections WorldNetDaily"
+    },
+    {
+     "id": "s1-23",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Schumer not seeking reelection in 2028: ‘Time to pass the torch’",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWGdTVjBIYmVOcjFKQUZDYnFoVE9HTkczcmlSSmRuLVVQcWRnRFhjUVR6Tjg0eEhYVThnNHY0TjZaMkhIQU9NdjNsVXl4ZlV3dWduR3YxVVQwQmcxZlo5UkhiTW9OOXpxOG9XLWo1anhxd1VlWThybl9NU1JiSW5MaGtYSkRmQnQ0dzE5UVE3RDlMWU9MRHA0?oc=5",
+     "published": "2026-12-06T23:09:25.000Z",
+     "summary": "Schumer not seeking reelection in 2028: ‘Time to pass the torch’ One America News Network"
+    },
+    {
+     "id": "s1-24",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "\"It's Time To Pass The Torch\": Schumer Won't Seek Reelection, Five Days After Crushing A Leadership Revolt",
+     "url": "https://www.zerohedge.com/political/its-time-pass-torch-schumer-wont-seek-reelection-five-days-after-crushing-leadership",
+     "published": "2026-12-06T13:45:00.000Z",
+     "summary": "\"It's Time To Pass The Torch\": Schumer Won't Seek Reelection, Five Days After Crushing A Leadership Revolt Senate Democratic leader Chuck Schumer will not run for a sixth term in 2028, closing out an unbroken run in public office that dates"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 13,
+   "sides": {
+    "far_left": 1,
+    "left": 2,
+    "centre": 8,
+    "right": 2,
+    "far_right": 0
+   },
+   "written5": true,
+   "lead": "s2-8",
+   "items": [
+    {
+     "id": "s2-1",
+     "side": "far_left",
+     "outlet": "Morning Star",
+     "outletId": "morningstar",
+     "caution": false,
+     "access": "metered",
+     "headline": "Eisenkot expected to announce new Israeli coalition government",
+     "url": "https://morningstaronline.co.uk/article/eisenkot-expected-announce-new-israeli-coalition-government",
+     "published": "2026-12-06T14:40:49.000Z",
+     "summary": "ISRAEL’s opposition leader Gadi Eisenkot was expected to inform President Isaac Herzog today that he had secured enough backing to form a new coalition government. But, as the Star went to press, Mr Eisenkot was still awaiting a decision fr"
+    },
+    {
+     "id": "s2-2",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+     "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+     "published": "2026-12-06T23:34:57.000Z",
+     "summary": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote."
+    },
+    {
+     "id": "s2-3",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Israel’s Eisenkot says he has formed a government for parliament approval in bid to unseat Netanyahu",
+     "url": "https://www.independent.co.uk/news/world/middle-east/eisenkot-israel-government-formation-netanyahu-b3097647.html",
+     "published": "2026-12-06T21:01:31.000Z",
+     "summary": "Eisenkot issued a statement late Sunday, shortly before a midnight deadline"
+    },
+    {
+     "id": "s2-4",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Here are 5 things to know about Gadi Eisenkot.",
+     "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/here-are-5-things-to-know-about-gadi-eisenkot",
+     "published": "2026-12-06T19:55:10.000Z",
+     "summary": ""
+    },
+    {
+     "id": "s2-5",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
+     "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
+     "published": "2026-12-06T15:05:08.000Z",
+     "summary": "Gadi Eisenkot, Benjamin Netanyahu’s chief rival, has until midnight to announce a new government. However, he may request more time from the president."
+    },
+    {
+     "id": "s2-6",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "What now for the Palestinians as Eisenkot tells Israel’s president he is ready to form a new government",
+     "url": "https://www.independent.co.uk/news/world/middle-east/israel-palestine-gaza-election-eisenkot-netanyahu-b3097657.html",
+     "published": "2026-12-06T20:37:19.000Z",
+     "summary": "As Gadi Eisenkot announces a government for parliamentary approval, Maira Butt looks at where all the Israeli parties stand on the issue of Palestinian rights and the expansion of illegal settlements in the West Bank"
+    },
+    {
+     "id": "s2-7",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Gadi Eisenkot: The former army chief who lost son in Gaza and looks set to topple Netanyahu",
+     "url": "https://www.independent.co.uk/news/world/middle-east/gadi-eisenkot-who-israel-election-results-netanyahu-b3097653.html",
+     "published": "2026-12-06T20:39:45.000Z",
+     "summary": "After millions of Israelis cast their votes, Gadi Eisenkot looks set to bring to an end Netanyahu’s long-standing dominance of Israeli politics. Suha Kidwai reports"
+    },
+    {
+     "id": "s2-8",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Israel's Gadi Eisenkot says he has formed a government as he looks to replace Netanyahu as PM",
+     "url": "https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government",
+     "published": "2026-12-06T19:55:45.000Z",
+     "summary": "Eisenkot told Israel's president on Sunday evening that he has enough votes to form a government, which he is set to present to parliament for approval."
+    },
+    {
+     "id": "s2-9",
+     "side": "centre",
+     "outlet": "The Christian Science Monitor",
+     "outletId": "csmonitor",
+     "caution": false,
+     "access": "paid",
+     "headline": "Israel’s Eisenkot announces ‘emergency government’ to oust Netanyahu",
+     "url": "https://www.csmonitor.com/World/Middle-East/2026/1206/eisenkot-israel-netanyahu-coalition-elections-arab-parties?icid=rss",
+     "published": "2026-12-06T23:13:21.000Z",
+     "summary": "Gadi Eisenkot says he has formed a government to oust Benjamin Netanyahu before he knows the full details. The pledge to bring a new government before parliament does not guarantee that he will succeed."
+    },
+    {
+     "id": "s2-10",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Israel: Gadi Eisenkot tells president he can form government",
+     "url": "https://www.dw.com/en/israel-gadi-eisenkot-tells-president-he-can-form-government/a-80110414?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-06T19:20:00.000Z",
+     "summary": "Israel's opposition leader Gadi Eisenkot says he can form a government after weeks of talks. The former military chief still needs to win a vote in parliament before he can replace Benjamin Netanyahu."
+    },
+    {
+     "id": "s2-11",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Eisenkot faces deadline to form a new Israeli government and unseat Netanyahu",
+     "url": "https://www.france24.com/en/eisenkot-faces-deadline-to-form-a-new-israeli-government-and-unseat-netanyahu",
+     "published": "2026-12-06T14:29:20.000Z",
+     "summary": "Israeli opposition leader Gadi Eisenkot has until midnight to cobble together a coalition government if he wants to wrest power from Benjamin Netanyahu, the longest-serving prime minister in Israel’s history."
+    },
+    {
+     "id": "s2-12",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Gadi Eisenkot says he has formed new Israeli coalition government",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/06/eisenkot-netanyahu/4801796592105/",
+     "published": "2026-12-06T21:56:56.000Z",
+     "summary": "Israeli opposition leader Gadi Eisenkot said Sunday he has formed a new government and will seek a vote of confidence in parliament this week."
+    },
+    {
+     "id": "s2-13",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Israel's Eisenkot races to form government as Sunday deadline looms",
+     "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu",
+     "published": "2026-12-06T08:32:22.000Z",
+     "summary": "Gadi Eisenkot faces a midnight deadline on Sunday to form an Israeli government that would push Prime Minister Benjamin Netanyahu out of power, or else ask for a two-week extension. The former army chief said Friday he would put a governmen"
+    },
+    {
+     "id": "s2-14",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Israel's Eisenkot says he's formed a government, vote expected this week",
+     "url": "https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu",
+     "published": "2026-12-06T19:54:48.000Z",
+     "summary": "Israel's opposition leader Gadi Eisenkot announced Sunday that he's succeeded in forming a new government and will seek a vote of confidence in the next few days to replace Prime Minister Benjamin Netanyahu. Why it matters: Though Eisenkot'"
+    },
+    {
+     "id": "s2-15",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Eisenkot says he's ready to form Israeli government",
+     "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno",
+     "published": "2026-12-06T22:43:46.000Z",
+     "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government."
+    },
+    {
+     "id": "s2-16",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Israel's Eisenkot faces deadline in bid to end Netanyahu era",
+     "url": "https://www.france24.com/en/video/20261206-israel-s-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era",
+     "published": "2026-12-06T07:16:55.000Z",
+     "summary": "Israel's ex-military chief Gadi Eisenkot, who is vying to unseat Prime Minister Benjamin Netanyahu, faces a Sunday night deadline to announce he has managed to form a new government or request another two weeks to try to do so. FRANCE 24's"
+    },
+    {
+     "id": "s2-17",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Gadi Eisenkot: A former IDF general and Israel's next prime minister",
+     "url": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-next-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-06T19:30:00.000Z",
+     "summary": "Gadi Eisenkot looks set to take on Israel's top job. A former military chief who lost a son in the Gaza conflict, he may not be a radical departure from Benjamin Netanyahu. But some key points stand out."
+    },
+    {
+     "id": "s2-18",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Deadline looms for Israeli political leader trying to form government to oust Netanyahu",
+     "url": "https://news.sky.com/story/can-netanyahu-be-ousted-rival-faces-crucial-deadline-to-form-government-13620674",
+     "published": "2026-12-06T08:28:00.000Z",
+     "summary": "Israel's opposition leader Gadi Eisenkot faces a crucial deadline in his bid to unseat Prime Minister Benjamin Netanyahu, with the country's political future hanging in the balance."
+    },
+    {
+     "id": "s2-19",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Watch: What hurdles remain before a new Israeli government forms?",
+     "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko",
+     "published": "2026-12-06T22:51:59.000Z",
+     "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain."
+    },
+    {
+     "id": "s2-20",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Netanyahu's rival Eisenkot tells Israeli President he 'can form a government'",
+     "url": "https://www.dailymail.com/news/article-16349427/Netanyahu-rival-Eisenkot-Israeli-President-government.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-06T23:56:53.000Z",
+     "summary": "The former military chief has been attempting to replace Prime Minister Benjamin Netanyahu ever since he beat the veteran politician in an election on October 27."
+    },
+    {
+     "id": "s2-21",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Israeli opposition leader Gadi Eisenkot says he has formed a new government for parliament approval",
+     "url": "https://www.washingtonexaminer.com/news/world/4824532/israel-gadi-eisenkot-new-government-knesset/",
+     "published": "2026-12-06T20:20:18.000Z",
+     "summary": "JERUSALEM (AP) — Israeli opposition leader Gadi Eisenkot said Sunday he has formed a new government for parliament approval, a significant step toward his coalition’s goal to unseat Benjamin Netanyahu, the longest-serving prime minister in"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 9,
+   "sides": {
+    "far_left": 0,
+    "left": 2,
+    "centre": 4,
+    "right": 1,
+    "far_right": 2
+   },
+   "written5": true,
+   "lead": "s3-3",
+   "items": [
+    {
+     "id": "s3-1",
+     "side": "left",
+     "outlet": "The Intercept",
+     "outletId": "intercept",
+     "caution": false,
+     "access": "signup",
+     "headline": "Witnesses React to Nidal Hasan’s “Surreal” Firing Squad Execution",
+     "url": "https://theintercept.com/2026/12/06/nidal-hasan-firing-squad-execution/",
+     "published": "2026-12-06T15:38:24.000Z",
+     "summary": "Despite Hegseth’s promise to livestream Hasan’s execution, it was highly orchestrated, sanitized, and witnessed only by invited guests. The post Witnesses React to Nidal Hasan’s “Surreal” Firing Squad Execution appeared first on The Interce"
+    },
+    {
+     "id": "s3-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Mike Waltz says he’ll be a ‘blocker’ and ‘fighter’ for Trump as next press secretary",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/mike-waltz-trump-press-secretary-b3097563.html",
+     "published": "2026-12-06T14:58:59.000Z",
+     "summary": "Waltz said Trump offered him the job on Friday while they were on Air Force One"
+    },
+    {
+     "id": "s3-3",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
+     "url": "https://www.france24.com/en/us-army-executes-fort-hood-shooter-nidal-hasan-by-firing-squad",
+     "published": "2026-12-06T15:37:26.000Z",
+     "summary": "A firing squad executed Fort Hood gunman Nidal Hasan on Saturday for his deadly 2009 shooting rampage, marking the first time the US military has put a soldier to death in 65 years."
+    },
+    {
+     "id": "s3-4",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "US military carries out execution of Fort Hood attacker by firing squad",
+     "url": "https://www.euronews.com/2026/12/06/us-military-carries-out-execution-of-fort-hood-attacker-by-firing-squad",
+     "published": "2026-12-06T06:51:13.000Z",
+     "summary": "Nidal Hasan was pronounced dead at 1:17 pm local time on Saturday, the US army said in a press release. President Donald Trump called the execution an \"act of justice.\""
+    },
+    {
+     "id": "s3-5",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+     "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo",
+     "published": "2026-12-06T02:39:16.000Z",
+     "summary": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas."
+    },
+    {
+     "id": "s3-6",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Fort Hood shooter’s attorney calls execution a ‘barbaric and politicized spectacle’",
+     "url": "https://thehill.com/homenews/administration/6261761-fort-hood-attorney-barbaric/",
+     "published": "2026-12-06T02:22:31.000Z",
+     "summary": "The attorney for Fort Hood shooter Nidal Hasan denounced the former Army major’s execution by firing squad Saturday, calling it unlawful after last-minute legal attempts to halt the execution failed. “I understand how easily we can misdirec"
+    },
+    {
+     "id": "s3-7",
+     "side": "right",
+     "outlet": "New York Post",
+     "outletId": "nypost",
+     "caution": true,
+     "access": "free",
+     "headline": "Army filmed Fort Hood shooter Nidal Hasan’s firing squad execution after controversy about public livestream",
+     "url": "https://nypost.com/2026/12/06/us-news/army-filmed-fort-hood-shooter-nidal-hasans-firing-squad-execution-from-multiple-angles/",
+     "published": "2026-12-06T14:26:53.000Z",
+     "summary": "The Pentagon had soldiers film the firing squad execution of Fort Hood shooter Nidal Hasan’ — and it would one day be released."
+    },
+    {
+     "id": "s3-8",
+     "side": "far_right",
+     "outlet": "American Greatness",
+     "outletId": "amgreatness",
+     "caution": true,
+     "access": "free",
+     "headline": "Army Executes Fort Hood Terrorist Nidal Hasan by Firing Squad",
+     "url": "https://amgreatness.com/2026/12/06/army-executes-fort-hood-terrorist-nidal-hasan-by-firing-squad/",
+     "published": "2026-12-06T08:52:13.000Z",
+     "summary": "The former Army psychiatrist who murdered 13 soldiers in 2009 became the first person executed by the Army since 1961. Source"
+    },
+    {
+     "id": "s3-9",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "WATCH: “I Wish I Was the One… I Want His Neck in My Hands” – Fort Hood Survivor Alonzo Lunsford Speaks to Reporters Following “Coward” Nidal Hasan’s Execution",
+     "url": "https://www.thegatewaypundit.com/2026/12/watch-i-wish-i-was-one-i-want/",
+     "published": "2026-12-06T01:40:42.000Z",
+     "summary": "Alonzo Lunsford, one of the surviving victims of the 2009 Fort Hood shooting by Nidal Hasan, addressed the media on Saturday and revealed that he would have been more satisfied if he had been the one to kill Hasan, and not with a gun. \"I wa"
+    },
+    {
+     "id": "s3-10",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "WATCH: Fort Hood Survivor Staff Sgt. Alonzo Lunsford Gives the Perfect Response to Death Penalty Opponents Who Tried to Save Fort Hood Terrorist Nidal Hasan",
+     "url": "https://www.thegatewaypundit.com/2026/12/watch-fort-hood-survivor-staff-sgt-alonzo-lunsford/",
+     "published": "2026-12-06T20:30:37.000Z",
+     "summary": "Retired Army Staff Sergeant and 2009 Fort Hood shooting survivor Alonzo Lunsford responded to opponents of Jihadist Nidal Hasan's execution on Sunday with the perfect argument for why Hasan deserved to die-- as if you even need one. Hasan w"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 6,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 5,
+    "right": 0,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s4-2",
+   "items": [
+    {
+     "id": "s4-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Hamas military leader in Gaza killed in overnight strike, says Israel",
+     "url": "https://www.independent.co.uk/news/world/middle-east/hamas-nafiz-sabih-gaza-war-israel-b3097464.html",
+     "published": "2026-12-06T10:15:47.000Z",
+     "summary": "Nafiz Sabih’s identity was kept secret by Hamas and subject to censorship in Israel before his death"
+    },
+    {
+     "id": "s4-2",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Hamas military chief killed in overnight Gaza strike",
+     "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo",
+     "published": "2026-12-06T12:17:02.000Z",
+     "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\"."
+    },
+    {
+     "id": "s4-3",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Hamas military chief killed in overnight Gaza strike, says IDF",
+     "url": "https://www.bbc.co.uk/news/videos/c9143m34epz2o",
+     "published": "2026-12-06T12:09:25.000Z",
+     "summary": "Israeli Prime Minister Benjamin Netanyahu said the leader of Hamas's military wing, Nafez Sabih, was targeted in a joint operation by the IDF and Shin Bet."
+    },
+    {
+     "id": "s4-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Middle East live: Israel kills head of Hamas military wing in Gaza strike",
+     "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+     "published": "2026-12-06T06:15:29.000Z",
+     "summary": "The Israeli army killed Nafez Sabih, the commander of Hamas's military wing, in an overnight strike in Gaza, Israel's Prime Minister Benjamin Netanyahu said Sunday. It comes as the US military is investigating whether friendly fire led to"
+    },
+    {
+     "id": "s4-5",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
+     "url": "https://www.france24.com/en/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike",
+     "published": "2026-12-06T16:37:53.000Z",
+     "summary": "Israel's military said on Sunday it had killed the head of Hamas' armed wing, Nafez Sbeih, in an overnight air strike on Gaza City that the militant group said had also killed three of its commanders."
+    },
+    {
+     "id": "s4-6",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Israel says its forces killed head of Hamas' military wing in Gaza",
+     "url": "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza",
+     "published": "2026-12-06T07:39:22.000Z",
+     "summary": "Nafez Sabih is the fifth Hamas military wing chief to have been targeted since the Gaza war began in October 2023."
+    },
+    {
+     "id": "s4-7",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Israel says it killed Hamas commander in Gaza strike",
+     "url": "https://thehill.com/policy/international/6262365-idf-kills-hamas-commander-sabih/",
+     "published": "2026-12-06T22:19:02.000Z",
+     "summary": "The Israeli Defense Forces (IDF) on Sunday announced that it killed the commander of Hamas’s military wing, Nafez Sabih, in an overnight air strike in Gaza City. “Recently, Hamas under his leadership continued efforts to restore its capabil"
+    },
+    {
+     "id": "s4-8",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Israeli airstrike kills Hamas military leader Nafid Zibeh",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/06/israel-hamas-leader-killed/7821796571828/",
+     "published": "2026-12-06T16:55:21.000Z",
+     "summary": "An Israeli airstrike in Gaza City early Sunday killed the leader of Hamas' military wing in Gaza, Nafiz Subaih, the Israeli military confirmed."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 5,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 4,
+    "right": 0,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s5-2",
+   "items": [
+    {
+     "id": "s5-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Surfer in his 20s killed in shark attack off Australian beach",
+     "url": "https://www.independent.co.uk/news/world/australasia/australia-shark-attack-death-surfer-new-south-wales-b3097451.html",
+     "published": "2026-12-06T07:49:04.000Z",
+     "summary": "Police say human remains and ‘part of a surfboard’ have been found as beaches in area are closed off"
+    },
+    {
+     "id": "s5-2",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Human remains found after shark attack on surfer in Australia",
+     "url": "https://www.dw.com/en/human-remains-found-after-shark-attack-on-surfer-in-australia/a-80151431?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-06T01:49:00.000Z",
+     "summary": "A surfboard was also found by the search and rescue operation launched after the reported shark attack."
+    },
+    {
+     "id": "s5-3",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Human remains found after shark attacks surfer in Australia",
+     "url": "https://news.sky.com/story/human-remains-found-after-shark-attack-on-surfer-in-australia-13620642",
+     "published": "2026-12-06T02:30:00.000Z",
+     "summary": "A man has died after being mauled by a shark while surfing at a beach in Australia's New South Wales state, police have said."
+    },
+    {
+     "id": "s5-4",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Surfer dies in shark attack in eastern Australia",
+     "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo",
+     "published": "2026-12-06T13:24:41.000Z",
+     "summary": "Police identified the surfer as 22-year-old Phillip Davies, local media report."
+    },
+    {
+     "id": "s5-5",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Shark believed to have killed surfer at Australian beach",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/06/australia-shark-attack-surfer-dead/6781796578249/",
+     "published": "2026-12-06T19:46:17.000Z",
+     "summary": "Police in eastern Australia said they believe a shark killed a surfer after finding human remains and broken pieces of a surfboard."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rank": 6,
+   "outlets": 4,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 3,
+    "right": 0,
+    "far_right": 1
+   },
+   "written5": false,
+   "lead": "s6-1",
+   "items": [
+    {
+     "id": "s6-1",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "France's Le Pen meets Meloni with eye on new European alliances",
+     "url": "https://www.france24.com/en/france-s-le-pen-meets-meloni-with-eye-on-new-european-alliances",
+     "published": "2026-12-06T10:16:44.000Z",
+     "summary": "French presidential election frontrunner Marine Le Pen meets Italian Prime Minister Giorgia Meloni on Sunday as she looks to build key alliances in Europe in case of victory."
+    },
+    {
+     "id": "s6-2",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "France's Le Pen to meet Meloni in Rome with eye on new European alliances",
+     "url": "https://www.france24.com/en/europe/20261206-france-s-le-pen-to-meet-meloni-in-rome-with-eye-on-new-european-alliances",
+     "published": "2026-12-06T06:23:21.000Z",
+     "summary": "French far-right presidential candidate Marine Le Pen is due to address an annual gathering of Italian Prime Minister Giorgia Meloni's ruling Brothers of Italy party in Rome on Sunday, looking to build future alliances with likeminded leade"
+    },
+    {
+     "id": "s6-3",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Le Pen meets Italian PM Meloni as she eyes European alliances",
+     "url": "https://www.euronews.com/2026/12/06/le-pen-meets-italian-pm-meloni-as-she-eyes-european-alliances",
+     "published": "2026-12-06T10:33:39.000Z",
+     "summary": "The meeting comes after Le Pen said this week that France could form a blocking minority in the EU Council alongside other right-wing governments if she wins the election."
+    },
+    {
+     "id": "s6-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Meloni meets Le Pen : the rise of far-right parties in Europe",
+     "url": "https://www.france24.com/en/meloni-meets-le-pen-the-rise-of-far-right-parties-in-europe",
+     "published": "2026-12-06T10:35:23.000Z",
+     "summary": "Richard Werly, France & Europe correspondent for swiss media Blick, is our guest."
+    },
+    {
+     "id": "s6-5",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Marine Le Pen & Giorgia Meloni: Who gains from the reunion?",
+     "url": "https://www.france24.com/en/tv-shows/spotlight/20261206-marine-le-pen-giorgia-meloni-who-gains-from-the-reunion",
+     "published": "2026-12-06T20:03:35.000Z",
+     "summary": "French presidential frontrunner Marine Le Pen is the headline draw of a political festival this weekend that was founded by Georgia Meloni, Italy’s prime minister. It’s the first meeting between the two right wing nationalist leaders in a d"
+    },
+    {
+     "id": "s6-6",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+     "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo",
+     "published": "2026-12-06T17:18:09.000Z",
+     "summary": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event."
+    },
+    {
+     "id": "s6-7",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Le Pen Calls for Freedom of Movement to Be Limited to European Citizens Ahead of Meeting with Meloni",
+     "url": "https://www.breitbart.com/europe/2026/12/06/le-pen-calls-for-freedom-of-movement-to-be-limited-to-european-citizens-ahead-of-meeting-with-meloni/",
+     "published": "2026-12-06T12:59:48.000Z",
+     "summary": "French presidential frontrunner Marine Le Pen has said that the \"freedom of movement\" scheme should only apply to European citizens as she prepares to meet with Italian Prime Minister Giorgia Meloni in Rome. The post Le Pen Calls for Freedo"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rank": 7,
+   "outlets": 4,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 3,
+    "right": 0,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s7-2",
+   "items": [
+    {
+     "id": "s7-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Thousands gather on Bondi Beach to mark anniversary of Hanukkah shooting",
+     "url": "https://www.independent.co.uk/news/world/australasia/australia-bondi-beach-anniversary-hanukkah-shooting-b3097501.html",
+     "published": "2026-12-06T11:24:39.000Z",
+     "summary": "Attack saw two gunmen target a Jewish community gathering, leaving 15 people dead"
+    },
+    {
+     "id": "s7-2",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+     "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo",
+     "published": "2026-12-06T10:51:18.000Z",
+     "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration."
+    },
+    {
+     "id": "s7-3",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Crowds gather at Sydney's Bondi Beach to mark anniversary of deadly anti-Semitic attack",
+     "url": "https://www.france24.com/en/asia-pacific/20261206-man-arrested-sydney-bondi-beach-crowds-gather-mark-shooting-anniversary",
+     "published": "2026-12-06T10:12:51.000Z",
+     "summary": "Crowds gathered at Bondi Beach in Sydney on Sunday during the Jewish festival of Hanukkah to mark the first anniversary of the deadly shooting there that left 16 people dead and dozens injured. Police said a 32-year-old man was arrested hou"
+    },
+    {
+     "id": "s7-4",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Thousands gather at Bondi Beach for one-year anniversary of terror attack",
+     "url": "https://news.sky.com/story/thousands-to-gather-at-bondi-beach-on-one-year-anniversary-of-terror-attack-13620666",
+     "published": "2026-12-06T07:46:00.000Z",
+     "summary": "Thousands of people have gathered at Sydney's Bondi Beach for an event to commemorate a year since a deadly terror attack saw 15 people killed at a Hanukkah celebration."
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rank": 8,
+   "outlets": 3,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 1,
+    "right": 1,
+    "far_right": 1
+   },
+   "written5": false,
+   "lead": "s8-3",
+   "items": [
+    {
+     "id": "s8-1",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "US says American aircraft mistakenly targeted F-16 downed near Iran",
+     "url": "https://www.dw.com/en/us-says-american-aircraft-mistakenly-targeted-f-16-downed-near-iran/a-80154172?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-06T23:26:00.000Z",
+     "summary": "The US military says a preliminary assessment points to \"incorrect targeting\" by another American aircraft. Meanwhile, the Pentagon says it will no longer refer to such incidents as \"friendly fire.\""
+    },
+    {
+     "id": "s8-2",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "F-16 downed by ‘incorrect targeting’ from another US aircraft",
+     "url": "https://www.washingtonexaminer.com/policy/defense/4824546/f-16-downed-incorrect-targeting-us-aircraft/",
+     "published": "2026-12-06T21:24:21.000Z",
+     "summary": "U.S. Central Command confirmed on Sunday that the F-16 fighter jet that went down near the Strait of Hormuz on Friday was the result of “incorrect targeting.” “CENTCOM’s preliminary assessment indicates that a U.S. Air Force F-16 pilot cond"
+    },
+    {
+     "id": "s8-3",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "JUST IN: US Central Command Confirms F-16 Pilot Ejected Near Iran After “Incorrect Targeting by Another U.S. Aircraft”",
+     "url": "https://www.thegatewaypundit.com/2026/12/just-us-central-command-confirms-f-16-pilot/",
+     "published": "2026-12-06T21:30:29.000Z",
+     "summary": "The US military confirmed on Sunday that a pilot ejected from an F-16 fighter jet near Iran last week after a targeting error involving another US aircraft. The Gateway Pundit reported on Friday that the jet had crashed, and the pilot was q"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rank": 9,
+   "outlets": 3,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 1,
+    "right": 0,
+    "far_right": 2
+   },
+   "written5": false,
+   "lead": "s9-2",
+   "items": [
+    {
+     "id": "s9-1",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "US military disables tanker attempting to break Iran naval blockade in Gulf of Oman",
+     "url": "https://thehill.com/policy/defense/6262548-u-s-military-disables-tanker-iran-naval-blockade/",
+     "published": "2026-12-06T23:22:19.000Z",
+     "summary": "The U.S. military disabled a commercial tanker that it said was trying to break the Iran blockade, according to U.S. Central Command (Centcom). Centcom said in a press release that on Sunday in the Gulf of Oman, it “disabled” the commercial"
+    },
+    {
+     "id": "s9-2",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "US Military Disables Commercial Tanker Attempting to Violate Naval Blockade in Gulf of Oman (VIDEO)",
+     "url": "https://www.thegatewaypundit.com/2026/12/us-military-disables-commercial-tanker-gulf-oman-video/",
+     "published": "2026-12-06T22:20:49.000Z",
+     "summary": "The US military on Sunday disabled a commercial tanker attempting to violate the naval blockade in the Gulf of Oman. The post US Military Disables Commercial Tanker Attempting to Violate Naval Blockade in Gulf of Oman (VIDEO) appeared first"
+    },
+    {
+     "id": "s9-3",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "CENTCOM: U.S. forces disable tanker in Gulf of Oman",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZWlXcVJyWm01ZWRLUENqNUY1Q0U5ZzNhSUxDdkR1UTBheC1ydmxtc2xpZHR4OG5ubXVPd090Wm9JUmJ1WnRCMjRDTDBkVjY2WlQyZzE5SzFEdHZBQ2N2dlZDMzhqQ015d3BpdlFlNllzSjk5OEdvcExOUm1oc0FoS2hraXNqaVU?oc=5",
+     "published": "2026-12-06T21:46:06.000Z",
+     "summary": "CENTCOM: U.S. forces disable tanker in Gulf of Oman One America News Network"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rank": 10,
+   "outlets": 3,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 2,
+    "right": 0,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s10-2",
+   "items": [
+    {
+     "id": "s10-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
+     "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
+     "published": "2026-12-06T21:15:58.000Z",
+     "summary": "Adama Barrow, the leader of Gambia, once said he would be a transitional leader of his tiny West African nation."
+    },
+    {
+     "id": "s10-2",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Gambia: President Adama Barrow wins re-election",
+     "url": "https://www.dw.com/en/gambia-president-adama-barrow-wins-re-election/a-80153819?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-06T18:11:00.000Z",
+     "summary": "Gambia's electoral commission says incumbent Adama Barrow, who came to power a decade ago, has secured a third term."
+    },
+    {
+     "id": "s10-3",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Incumbent Gambian President Barrow secures third term after marble count",
+     "url": "https://www.france24.com/en/africa/20261206-gambia-calm-as-citizens-await-presidential-election-marble-count",
+     "published": "2026-12-06T16:07:15.000Z",
+     "summary": "Gambian President Adama Barrow has won in the nation's presidential election, according to Gambia's electoral commission. His win comes in spite of concerns around rising prices, unemployment, and irregular migration. The leader's success m"
+    }
+   ]
+  }
+ ]
+}

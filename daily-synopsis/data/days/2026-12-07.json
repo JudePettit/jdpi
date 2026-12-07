@@ -1,0 +1,1610 @@
+{
+ "format": "vm-daily-synopsis-day/1",
+ "day": "2026-12-07",
+ "input": "2026-12-07-b9f3f1df8055",
+ "generated": "2026-12-07T01:55:58.811Z",
+ "updated": "2026-12-07T01:55:58.811Z",
+ "window": {
+  "from": "2026-12-06T00:06:00.916Z",
+  "to": "2026-12-07T00:06:00.916Z"
+ },
+ "storeGenerated": "2026-12-07T00:06:00.916Z",
+ "authorship": "rules",
+ "model": null,
+ "label": {
+  "text": "This digest was assembled by rules, with no AI model: Vitruvian Manager’s code picked the stories and grouped the outlets’ own headlines beneath them, and no person checked it. The linked reports are the sources.",
+  "five": "The 5 Sided Analysis under each story lays out the outlets’ own headlines by side, far left to far right, by rules alone.",
+  "notProof": "A side with no headline here was not found among Vitruvian Manager’s outlets, which is not proof that the side did not report it.",
+  "meta": "Assembled by rules, with no AI model; no person checked it"
+ },
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "written": {
+  "status": "missing",
+  "note": "The written digest is not available for this day.",
+  "attempts": []
+ },
+ "lead": null,
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 21,
+   "lead": "s1-1",
+   "headlines": [
+    {
+     "id": "s1-1",
+     "side": "left",
+     "outlet": "Mother Jones",
+     "outletId": "motherjones",
+     "caution": false,
+     "access": "free",
+     "headline": "Chuck Schumer Will Retire In 2028",
+     "url": "https://www.motherjones.com/politics/2026/12/chuck-schumer-will-retire-senate-in-2028/",
+     "published": "2026-12-06T17:53:43.000Z"
+    },
+    {
+     "id": "s1-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Senate Democratic leader Chuck Schumer to retire in 2028",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/chuck-schumer-retirement-age-senator-b3097541.html",
+     "published": "2026-12-06T13:30:03.000Z"
+    },
+    {
+     "id": "s1-3",
+     "side": "left",
+     "outlet": "Vox",
+     "outletId": "vox",
+     "caution": false,
+     "access": "paid",
+     "headline": "Why Chuck Schumer’s retirement matters",
+     "url": "https://www.vox.com/politics/513456/chuck-schumers-retirement-2028",
+     "published": "2026-12-06T17:40:00.000Z"
+    },
+    {
+     "id": "s1-4",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "AOC walks up to the line of replacing Chuck Schumer, but doesn’t cross it — yet",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/aoc-chuck-schumer-retire-b3097603.html",
+     "published": "2026-12-06T16:58:33.000Z"
+    },
+    {
+     "id": "s1-5",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Chuck Schumer won't seek reelection in 2028",
+     "url": "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028",
+     "published": "2026-12-06T11:56:08.000Z"
+    },
+    {
+     "id": "s1-6",
+     "side": "centre",
+     "outlet": "The Christian Science Monitor",
+     "outletId": "csmonitor",
+     "caution": false,
+     "access": "paid",
+     "headline": "Chuck Schumer won’t seek reelection in 2028",
+     "url": "https://www.csmonitor.com/USA/2026/1206/Schumer-retiring-2028-Democratic-leadership?icid=rss",
+     "published": "2026-12-06T14:23:17.000Z"
+    },
+    {
+     "id": "s1-7",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+     "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o",
+     "published": "2026-12-06T18:02:44.000Z"
+    },
+    {
+     "id": "s1-8",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Chuck Schumer to retire from US Senate in 2029",
+     "url": "https://www.dw.com/en/chuck-schumer-to-retire-from-us-senate-in-2029/a-80153184?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-06T15:55:00.000Z"
+    },
+    {
+     "id": "s1-9",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Sen. Chuck Schumer announces plans to retire in 2028",
+     "url": "https://www.upi.com/Top_News/US/2026/12/06/chuck-schumer-retires/3611796566267/",
+     "published": "2026-12-06T15:22:56.000Z"
+    },
+    {
+     "id": "s1-10",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
+     "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
+     "published": "2026-12-06T17:21:36.000Z"
+    },
+    {
+     "id": "s1-11",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Schumer to retire in 2028: ‘It’s time to pass the torch’",
+     "url": "https://thehill.com/homenews/senate/6261878-chuck-schumer-announces-retirement/",
+     "published": "2026-12-06T12:25:27.000Z"
+    },
+    {
+     "id": "s1-12",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Chuck Schumer to retire in 2028 after nearly 50 years in Congress",
+     "url": "https://www.foxnews.com/politics/chuck-schumer-retire-2028-nearly-50-years-congress",
+     "published": "2026-12-06T11:18:08.000Z"
+    },
+    {
+     "id": "s1-13",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Sen Chuck Schumer Announces Intent To Retire After 2028",
+     "url": "https://dailycaller.com/2026/12/06/chuck-schumer-announces-retiring-2028-senate-majority-leader-new-york-times",
+     "published": "2026-12-06T15:26:03.000Z"
+    },
+    {
+     "id": "s1-14",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Obama, Ocasio-Cortez lead Democratic praise as Chuck Schumer announces 2028 retirement",
+     "url": "https://www.foxnews.com/politics/obama-ocasio-cortez-lead-democratic-praise-chuck-schumer-announces-2028-retirement",
+     "published": "2026-12-06T18:43:01.000Z"
+    },
+    {
+     "id": "s1-15",
+     "side": "right",
+     "outlet": "National Review",
+     "outletId": "nationalreview",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Chuck Schumer Sees the Writing on the Wall",
+     "url": "https://www.nationalreview.com/article/chuck-schumer-sees-the-writing-on-the-wall",
+     "published": "2026-12-06T17:17:18.000Z"
+    },
+    {
+     "id": "s1-16",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Chuck Schumer, 76, will retire at the end of his current term saying 'it's time to pass the torch' just days after narrowly shutting down Democratic rebellion",
+     "url": "https://www.dailymail.com/news/article-16348861/Chuck-Schumer-retire-end-current-term.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-06T14:54:42.000Z"
+    },
+    {
+     "id": "s1-17",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Schumer to retire in 2028 after securing Senate leadership bid",
+     "url": "https://www.washingtonexaminer.com/news/senate/4824433/chuck-schumer-retire-2028-senate-leader/",
+     "published": "2026-12-06T13:11:22.000Z"
+    },
+    {
+     "id": "s1-18",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Chuck Schumer's rival shades retiring veteran Democrat as he backs Alexandria Ocasio-Cortez to replace him: 'She has the right values'",
+     "url": "https://www.dailymail.com/news/article-16349009/Chuck-Schumer-Chris-Van-Hollen-Democrat-backs-Alexandria-Ocasio-Cortez.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-06T15:23:06.000Z"
+    },
+    {
+     "id": "s1-19",
+     "side": "right",
+     "outlet": "New York Post",
+     "outletId": "nypost",
+     "caution": true,
+     "access": "free",
+     "headline": "Inside Sen. Chuck Schumer’s five decades in NY politics — including ‘Assault Weapons Ban’",
+     "url": "https://nypost.com/2026/12/06/us-news/inside-sen-chuck-schumers-five-decades-in-ny-politics-including-assault-weapons-ban/",
+     "published": "2026-12-06T23:21:13.000Z"
+    },
+    {
+     "id": "s1-20",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "JUST IN: Senate Democratic Leader Chuck Schumer Will Not Seek Reelection in 2028 After 50 Years in Congress",
+     "url": "https://www.thegatewaypundit.com/2026/12/just-chuck-schumer-will-not-seek-reelection-2028/",
+     "published": "2026-12-06T14:30:39.000Z"
+    },
+    {
+     "id": "s1-21",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Report: Chuck Schumer Will Not Stand for Reelection in 2028",
+     "url": "https://www.breitbart.com/politics/2026/12/06/chuck-schumer-will-not-stand-for-reelection-in-2028/",
+     "published": "2026-12-06T11:45:15.000Z"
+    },
+    {
+     "id": "s1-22",
+     "side": "far_right",
+     "outlet": "WND",
+     "outletId": "wnd",
+     "caution": true,
+     "access": "free",
+     "headline": "'He's dead': Watch Chuck Schumer create 'seismic move' by announcing he's done with Senate after 2028 elections",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZW5Ca3MwYWYzRDhsWnMtNkxfX3hJQW5ZWkdocDFjWFEtWXdRZnQzc2NuQ05RYTFuQVZGOEs4SFN5NllBeGxXeEFYTWtXUXRsazRQSlNRNEdjeEhydWZqSDBQXzlUX2xJY1A3UXhnRW9qODJxa1FHcGEyVVdJczUyN2lpQQ?oc=5",
+     "published": "2026-12-06T16:09:46.000Z"
+    },
+    {
+     "id": "s1-23",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Schumer not seeking reelection in 2028: ‘Time to pass the torch’",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWGdTVjBIYmVOcjFKQUZDYnFoVE9HTkczcmlSSmRuLVVQcWRnRFhjUVR6Tjg0eEhYVThnNHY0TjZaMkhIQU9NdjNsVXl4ZlV3dWduR3YxVVQwQmcxZlo5UkhiTW9OOXpxOG9XLWo1anhxd1VlWThybl9NU1JiSW5MaGtYSkRmQnQ0dzE5UVE3RDlMWU9MRHA0?oc=5",
+     "published": "2026-12-06T23:09:25.000Z"
+    },
+    {
+     "id": "s1-24",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "\"It's Time To Pass The Torch\": Schumer Won't Seek Reelection, Five Days After Crushing A Leadership Revolt",
+     "url": "https://www.zerohedge.com/political/its-time-pass-torch-schumer-wont-seek-reelection-five-days-after-crushing-leadership",
+     "published": "2026-12-06T13:45:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 3,
+      "headlines": [
+       "s1-1",
+       "s1-2",
+       "s1-3",
+       "s1-4"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 7,
+      "headlines": [
+       "s1-5",
+       "s1-6",
+       "s1-7",
+       "s1-8",
+       "s1-9",
+       "s1-10",
+       "s1-11"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 6,
+      "headlines": [
+       "s1-12",
+       "s1-13",
+       "s1-14",
+       "s1-15",
+       "s1-16",
+       "s1-17",
+       "s1-18",
+       "s1-19"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 5,
+      "headlines": [
+       "s1-20",
+       "s1-21",
+       "s1-22",
+       "s1-23",
+       "s1-24"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 13,
+   "lead": "s2-8",
+   "headlines": [
+    {
+     "id": "s2-1",
+     "side": "far_left",
+     "outlet": "Morning Star",
+     "outletId": "morningstar",
+     "caution": false,
+     "access": "metered",
+     "headline": "Eisenkot expected to announce new Israeli coalition government",
+     "url": "https://morningstaronline.co.uk/article/eisenkot-expected-announce-new-israeli-coalition-government",
+     "published": "2026-12-06T14:40:49.000Z"
+    },
+    {
+     "id": "s2-2",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+     "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+     "published": "2026-12-06T23:34:57.000Z"
+    },
+    {
+     "id": "s2-3",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Israel’s Eisenkot says he has formed a government for parliament approval in bid to unseat Netanyahu",
+     "url": "https://www.independent.co.uk/news/world/middle-east/eisenkot-israel-government-formation-netanyahu-b3097647.html",
+     "published": "2026-12-06T21:01:31.000Z"
+    },
+    {
+     "id": "s2-4",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Here are 5 things to know about Gadi Eisenkot.",
+     "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/here-are-5-things-to-know-about-gadi-eisenkot",
+     "published": "2026-12-06T19:55:10.000Z"
+    },
+    {
+     "id": "s2-5",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
+     "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
+     "published": "2026-12-06T15:05:08.000Z"
+    },
+    {
+     "id": "s2-6",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "What now for the Palestinians as Eisenkot tells Israel’s president he is ready to form a new government",
+     "url": "https://www.independent.co.uk/news/world/middle-east/israel-palestine-gaza-election-eisenkot-netanyahu-b3097657.html",
+     "published": "2026-12-06T20:37:19.000Z"
+    },
+    {
+     "id": "s2-7",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Gadi Eisenkot: The former army chief who lost son in Gaza and looks set to topple Netanyahu",
+     "url": "https://www.independent.co.uk/news/world/middle-east/gadi-eisenkot-who-israel-election-results-netanyahu-b3097653.html",
+     "published": "2026-12-06T20:39:45.000Z"
+    },
+    {
+     "id": "s2-8",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Israel's Gadi Eisenkot says he has formed a government as he looks to replace Netanyahu as PM",
+     "url": "https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government",
+     "published": "2026-12-06T19:55:45.000Z"
+    },
+    {
+     "id": "s2-9",
+     "side": "centre",
+     "outlet": "The Christian Science Monitor",
+     "outletId": "csmonitor",
+     "caution": false,
+     "access": "paid",
+     "headline": "Israel’s Eisenkot announces ‘emergency government’ to oust Netanyahu",
+     "url": "https://www.csmonitor.com/World/Middle-East/2026/1206/eisenkot-israel-netanyahu-coalition-elections-arab-parties?icid=rss",
+     "published": "2026-12-06T23:13:21.000Z"
+    },
+    {
+     "id": "s2-10",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Israel: Gadi Eisenkot tells president he can form government",
+     "url": "https://www.dw.com/en/israel-gadi-eisenkot-tells-president-he-can-form-government/a-80110414?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-06T19:20:00.000Z"
+    },
+    {
+     "id": "s2-11",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Eisenkot faces deadline to form a new Israeli government and unseat Netanyahu",
+     "url": "https://www.france24.com/en/eisenkot-faces-deadline-to-form-a-new-israeli-government-and-unseat-netanyahu",
+     "published": "2026-12-06T14:29:20.000Z"
+    },
+    {
+     "id": "s2-12",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Gadi Eisenkot says he has formed new Israeli coalition government",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/06/eisenkot-netanyahu/4801796592105/",
+     "published": "2026-12-06T21:56:56.000Z"
+    },
+    {
+     "id": "s2-13",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Israel's Eisenkot races to form government as Sunday deadline looms",
+     "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu",
+     "published": "2026-12-06T08:32:22.000Z"
+    },
+    {
+     "id": "s2-14",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Israel's Eisenkot says he's formed a government, vote expected this week",
+     "url": "https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu",
+     "published": "2026-12-06T19:54:48.000Z"
+    },
+    {
+     "id": "s2-15",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Eisenkot says he's ready to form Israeli government",
+     "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno",
+     "published": "2026-12-06T22:43:46.000Z"
+    },
+    {
+     "id": "s2-16",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Israel's Eisenkot faces deadline in bid to end Netanyahu era",
+     "url": "https://www.france24.com/en/video/20261206-israel-s-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era",
+     "published": "2026-12-06T07:16:55.000Z"
+    },
+    {
+     "id": "s2-17",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Gadi Eisenkot: A former IDF general and Israel's next prime minister",
+     "url": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-next-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-06T19:30:00.000Z"
+    },
+    {
+     "id": "s2-18",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Deadline looms for Israeli political leader trying to form government to oust Netanyahu",
+     "url": "https://news.sky.com/story/can-netanyahu-be-ousted-rival-faces-crucial-deadline-to-form-government-13620674",
+     "published": "2026-12-06T08:28:00.000Z"
+    },
+    {
+     "id": "s2-19",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Watch: What hurdles remain before a new Israeli government forms?",
+     "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko",
+     "published": "2026-12-06T22:51:59.000Z"
+    },
+    {
+     "id": "s2-20",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Netanyahu's rival Eisenkot tells Israeli President he 'can form a government'",
+     "url": "https://www.dailymail.com/news/article-16349427/Netanyahu-rival-Eisenkot-Israeli-President-government.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-06T23:56:53.000Z"
+    },
+    {
+     "id": "s2-21",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Israeli opposition leader Gadi Eisenkot says he has formed a new government for parliament approval",
+     "url": "https://www.washingtonexaminer.com/news/world/4824532/israel-gadi-eisenkot-new-government-knesset/",
+     "published": "2026-12-06T20:20:18.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 1,
+      "headlines": [
+       "s2-1"
+      ]
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 2,
+      "headlines": [
+       "s2-2",
+       "s2-3",
+       "s2-4",
+       "s2-5",
+       "s2-6",
+       "s2-7"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 8,
+      "headlines": [
+       "s2-8",
+       "s2-9",
+       "s2-10",
+       "s2-11",
+       "s2-12",
+       "s2-13",
+       "s2-14",
+       "s2-15",
+       "s2-16",
+       "s2-17",
+       "s2-18",
+       "s2-19"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 2,
+      "headlines": [
+       "s2-20",
+       "s2-21"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 9,
+   "lead": "s3-3",
+   "headlines": [
+    {
+     "id": "s3-1",
+     "side": "left",
+     "outlet": "The Intercept",
+     "outletId": "intercept",
+     "caution": false,
+     "access": "signup",
+     "headline": "Witnesses React to Nidal Hasan’s “Surreal” Firing Squad Execution",
+     "url": "https://theintercept.com/2026/12/06/nidal-hasan-firing-squad-execution/",
+     "published": "2026-12-06T15:38:24.000Z"
+    },
+    {
+     "id": "s3-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Mike Waltz says he’ll be a ‘blocker’ and ‘fighter’ for Trump as next press secretary",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/mike-waltz-trump-press-secretary-b3097563.html",
+     "published": "2026-12-06T14:58:59.000Z"
+    },
+    {
+     "id": "s3-3",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
+     "url": "https://www.france24.com/en/us-army-executes-fort-hood-shooter-nidal-hasan-by-firing-squad",
+     "published": "2026-12-06T15:37:26.000Z"
+    },
+    {
+     "id": "s3-4",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "US military carries out execution of Fort Hood attacker by firing squad",
+     "url": "https://www.euronews.com/2026/12/06/us-military-carries-out-execution-of-fort-hood-attacker-by-firing-squad",
+     "published": "2026-12-06T06:51:13.000Z"
+    },
+    {
+     "id": "s3-5",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+     "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo",
+     "published": "2026-12-06T02:39:16.000Z"
+    },
+    {
+     "id": "s3-6",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Fort Hood shooter’s attorney calls execution a ‘barbaric and politicized spectacle’",
+     "url": "https://thehill.com/homenews/administration/6261761-fort-hood-attorney-barbaric/",
+     "published": "2026-12-06T02:22:31.000Z"
+    },
+    {
+     "id": "s3-7",
+     "side": "right",
+     "outlet": "New York Post",
+     "outletId": "nypost",
+     "caution": true,
+     "access": "free",
+     "headline": "Army filmed Fort Hood shooter Nidal Hasan’s firing squad execution after controversy about public livestream",
+     "url": "https://nypost.com/2026/12/06/us-news/army-filmed-fort-hood-shooter-nidal-hasans-firing-squad-execution-from-multiple-angles/",
+     "published": "2026-12-06T14:26:53.000Z"
+    },
+    {
+     "id": "s3-8",
+     "side": "far_right",
+     "outlet": "American Greatness",
+     "outletId": "amgreatness",
+     "caution": true,
+     "access": "free",
+     "headline": "Army Executes Fort Hood Terrorist Nidal Hasan by Firing Squad",
+     "url": "https://amgreatness.com/2026/12/06/army-executes-fort-hood-terrorist-nidal-hasan-by-firing-squad/",
+     "published": "2026-12-06T08:52:13.000Z"
+    },
+    {
+     "id": "s3-9",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "WATCH: “I Wish I Was the One… I Want His Neck in My Hands” – Fort Hood Survivor Alonzo Lunsford Speaks to Reporters Following “Coward” Nidal Hasan’s Execution",
+     "url": "https://www.thegatewaypundit.com/2026/12/watch-i-wish-i-was-one-i-want/",
+     "published": "2026-12-06T01:40:42.000Z"
+    },
+    {
+     "id": "s3-10",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "WATCH: Fort Hood Survivor Staff Sgt. Alonzo Lunsford Gives the Perfect Response to Death Penalty Opponents Who Tried to Save Fort Hood Terrorist Nidal Hasan",
+     "url": "https://www.thegatewaypundit.com/2026/12/watch-fort-hood-survivor-staff-sgt-alonzo-lunsford/",
+     "published": "2026-12-06T20:30:37.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 2,
+      "headlines": [
+       "s3-1",
+       "s3-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 4,
+      "headlines": [
+       "s3-3",
+       "s3-4",
+       "s3-5",
+       "s3-6"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s3-7"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 2,
+      "headlines": [
+       "s3-8",
+       "s3-9",
+       "s3-10"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 6,
+   "lead": "s4-2",
+   "headlines": [
+    {
+     "id": "s4-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Hamas military leader in Gaza killed in overnight strike, says Israel",
+     "url": "https://www.independent.co.uk/news/world/middle-east/hamas-nafiz-sabih-gaza-war-israel-b3097464.html",
+     "published": "2026-12-06T10:15:47.000Z"
+    },
+    {
+     "id": "s4-2",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Hamas military chief killed in overnight Gaza strike",
+     "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo",
+     "published": "2026-12-06T12:17:02.000Z"
+    },
+    {
+     "id": "s4-3",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Hamas military chief killed in overnight Gaza strike, says IDF",
+     "url": "https://www.bbc.co.uk/news/videos/c9143m34epz2o",
+     "published": "2026-12-06T12:09:25.000Z"
+    },
+    {
+     "id": "s4-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Middle East live: Israel kills head of Hamas military wing in Gaza strike",
+     "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+     "published": "2026-12-06T06:15:29.000Z"
+    },
+    {
+     "id": "s4-5",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
+     "url": "https://www.france24.com/en/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike",
+     "published": "2026-12-06T16:37:53.000Z"
+    },
+    {
+     "id": "s4-6",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Israel says its forces killed head of Hamas' military wing in Gaza",
+     "url": "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza",
+     "published": "2026-12-06T07:39:22.000Z"
+    },
+    {
+     "id": "s4-7",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Israel says it killed Hamas commander in Gaza strike",
+     "url": "https://thehill.com/policy/international/6262365-idf-kills-hamas-commander-sabih/",
+     "published": "2026-12-06T22:19:02.000Z"
+    },
+    {
+     "id": "s4-8",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Israeli airstrike kills Hamas military leader Nafid Zibeh",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/06/israel-hamas-leader-killed/7821796571828/",
+     "published": "2026-12-06T16:55:21.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s4-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 5,
+      "headlines": [
+       "s4-2",
+       "s4-3",
+       "s4-4",
+       "s4-5",
+       "s4-6",
+       "s4-7",
+       "s4-8"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 5,
+   "lead": "s5-2",
+   "headlines": [
+    {
+     "id": "s5-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Surfer in his 20s killed in shark attack off Australian beach",
+     "url": "https://www.independent.co.uk/news/world/australasia/australia-shark-attack-death-surfer-new-south-wales-b3097451.html",
+     "published": "2026-12-06T07:49:04.000Z"
+    },
+    {
+     "id": "s5-2",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Human remains found after shark attack on surfer in Australia",
+     "url": "https://www.dw.com/en/human-remains-found-after-shark-attack-on-surfer-in-australia/a-80151431?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-06T01:49:00.000Z"
+    },
+    {
+     "id": "s5-3",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Human remains found after shark attacks surfer in Australia",
+     "url": "https://news.sky.com/story/human-remains-found-after-shark-attack-on-surfer-in-australia-13620642",
+     "published": "2026-12-06T02:30:00.000Z"
+    },
+    {
+     "id": "s5-4",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Surfer dies in shark attack in eastern Australia",
+     "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo",
+     "published": "2026-12-06T13:24:41.000Z"
+    },
+    {
+     "id": "s5-5",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Shark believed to have killed surfer at Australian beach",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/06/australia-shark-attack-surfer-dead/6781796578249/",
+     "published": "2026-12-06T19:46:17.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s5-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 4,
+      "headlines": [
+       "s5-2",
+       "s5-3",
+       "s5-4",
+       "s5-5"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s6",
+   "rank": 6,
+   "outlets": 4,
+   "lead": "s6-1",
+   "headlines": [
+    {
+     "id": "s6-1",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "France's Le Pen meets Meloni with eye on new European alliances",
+     "url": "https://www.france24.com/en/france-s-le-pen-meets-meloni-with-eye-on-new-european-alliances",
+     "published": "2026-12-06T10:16:44.000Z"
+    },
+    {
+     "id": "s6-2",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "France's Le Pen to meet Meloni in Rome with eye on new European alliances",
+     "url": "https://www.france24.com/en/europe/20261206-france-s-le-pen-to-meet-meloni-in-rome-with-eye-on-new-european-alliances",
+     "published": "2026-12-06T06:23:21.000Z"
+    },
+    {
+     "id": "s6-3",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Le Pen meets Italian PM Meloni as she eyes European alliances",
+     "url": "https://www.euronews.com/2026/12/06/le-pen-meets-italian-pm-meloni-as-she-eyes-european-alliances",
+     "published": "2026-12-06T10:33:39.000Z"
+    },
+    {
+     "id": "s6-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Meloni meets Le Pen : the rise of far-right parties in Europe",
+     "url": "https://www.france24.com/en/meloni-meets-le-pen-the-rise-of-far-right-parties-in-europe",
+     "published": "2026-12-06T10:35:23.000Z"
+    },
+    {
+     "id": "s6-5",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Marine Le Pen & Giorgia Meloni: Who gains from the reunion?",
+     "url": "https://www.france24.com/en/tv-shows/spotlight/20261206-marine-le-pen-giorgia-meloni-who-gains-from-the-reunion",
+     "published": "2026-12-06T20:03:35.000Z"
+    },
+    {
+     "id": "s6-6",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+     "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo",
+     "published": "2026-12-06T17:18:09.000Z"
+    },
+    {
+     "id": "s6-7",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Le Pen Calls for Freedom of Movement to Be Limited to European Citizens Ahead of Meeting with Meloni",
+     "url": "https://www.breitbart.com/europe/2026/12/06/le-pen-calls-for-freedom-of-movement-to-be-limited-to-european-citizens-ahead-of-meeting-with-meloni/",
+     "published": "2026-12-06T12:59:48.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 3,
+      "headlines": [
+       "s6-1",
+       "s6-2",
+       "s6-3",
+       "s6-4",
+       "s6-5",
+       "s6-6"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s6-7"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s7",
+   "rank": 7,
+   "outlets": 4,
+   "lead": "s7-2",
+   "headlines": [
+    {
+     "id": "s7-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Thousands gather on Bondi Beach to mark anniversary of Hanukkah shooting",
+     "url": "https://www.independent.co.uk/news/world/australasia/australia-bondi-beach-anniversary-hanukkah-shooting-b3097501.html",
+     "published": "2026-12-06T11:24:39.000Z"
+    },
+    {
+     "id": "s7-2",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+     "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo",
+     "published": "2026-12-06T10:51:18.000Z"
+    },
+    {
+     "id": "s7-3",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Crowds gather at Sydney's Bondi Beach to mark anniversary of deadly anti-Semitic attack",
+     "url": "https://www.france24.com/en/asia-pacific/20261206-man-arrested-sydney-bondi-beach-crowds-gather-mark-shooting-anniversary",
+     "published": "2026-12-06T10:12:51.000Z"
+    },
+    {
+     "id": "s7-4",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Thousands gather at Bondi Beach for one-year anniversary of terror attack",
+     "url": "https://news.sky.com/story/thousands-to-gather-at-bondi-beach-on-one-year-anniversary-of-terror-attack-13620666",
+     "published": "2026-12-06T07:46:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s7-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 3,
+      "headlines": [
+       "s7-2",
+       "s7-3",
+       "s7-4"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s8",
+   "rank": 8,
+   "outlets": 3,
+   "lead": "s8-3",
+   "headlines": [
+    {
+     "id": "s8-1",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "US says American aircraft mistakenly targeted F-16 downed near Iran",
+     "url": "https://www.dw.com/en/us-says-american-aircraft-mistakenly-targeted-f-16-downed-near-iran/a-80154172?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-06T23:26:00.000Z"
+    },
+    {
+     "id": "s8-2",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "F-16 downed by ‘incorrect targeting’ from another US aircraft",
+     "url": "https://www.washingtonexaminer.com/policy/defense/4824546/f-16-downed-incorrect-targeting-us-aircraft/",
+     "published": "2026-12-06T21:24:21.000Z"
+    },
+    {
+     "id": "s8-3",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "JUST IN: US Central Command Confirms F-16 Pilot Ejected Near Iran After “Incorrect Targeting by Another U.S. Aircraft”",
+     "url": "https://www.thegatewaypundit.com/2026/12/just-us-central-command-confirms-f-16-pilot/",
+     "published": "2026-12-06T21:30:29.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s8-1"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s8-2"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s8-3"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s9",
+   "rank": 9,
+   "outlets": 3,
+   "lead": "s9-2",
+   "headlines": [
+    {
+     "id": "s9-1",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "US military disables tanker attempting to break Iran naval blockade in Gulf of Oman",
+     "url": "https://thehill.com/policy/defense/6262548-u-s-military-disables-tanker-iran-naval-blockade/",
+     "published": "2026-12-06T23:22:19.000Z"
+    },
+    {
+     "id": "s9-2",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "US Military Disables Commercial Tanker Attempting to Violate Naval Blockade in Gulf of Oman (VIDEO)",
+     "url": "https://www.thegatewaypundit.com/2026/12/us-military-disables-commercial-tanker-gulf-oman-video/",
+     "published": "2026-12-06T22:20:49.000Z"
+    },
+    {
+     "id": "s9-3",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "CENTCOM: U.S. forces disable tanker in Gulf of Oman",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZWlXcVJyWm01ZWRLUENqNUY1Q0U5ZzNhSUxDdkR1UTBheC1ydmxtc2xpZHR4OG5ubXVPd090Wm9JUmJ1WnRCMjRDTDBkVjY2WlQyZzE5SzFEdHZBQ2N2dlZDMzhqQ015d3BpdlFlNllzSjk5OEdvcExOUm1oc0FoS2hraXNqaVU?oc=5",
+     "published": "2026-12-06T21:46:06.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s9-1"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 2,
+      "headlines": [
+       "s9-2",
+       "s9-3"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s10",
+   "rank": 10,
+   "outlets": 3,
+   "lead": "s10-2",
+   "headlines": [
+    {
+     "id": "s10-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
+     "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
+     "published": "2026-12-06T21:15:58.000Z"
+    },
+    {
+     "id": "s10-2",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Gambia: President Adama Barrow wins re-election",
+     "url": "https://www.dw.com/en/gambia-president-adama-barrow-wins-re-election/a-80153819?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-06T18:11:00.000Z"
+    },
+    {
+     "id": "s10-3",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Incumbent Gambian President Barrow secures third term after marble count",
+     "url": "https://www.france24.com/en/africa/20261206-gambia-calm-as-citizens-await-presidential-election-marble-count",
+     "published": "2026-12-06T16:07:15.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s10-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s10-2",
+       "s10-3"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  }
+ ]
+}

@@ -1,0 +1,970 @@
+{
+ "format": "vm-daily-synopsis-input/1",
+ "day": "2026-12-08",
+ "id": "2026-12-08-d91034bb61de",
+ "generated": "2026-12-08T20:34:55.819Z",
+ "window": {
+  "from": "2026-12-07T18:06:23.644Z",
+  "to": "2026-12-08T18:06:23.644Z"
+ },
+ "storeGenerated": "2026-12-08T18:06:23.644Z",
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 8,
+   "sides": {
+    "far_left": 0,
+    "left": 3,
+    "centre": 1,
+    "right": 1,
+    "far_right": 3
+   },
+   "written5": true,
+   "lead": "s1-7",
+   "items": [
+    {
+     "id": "s1-1",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "AOC Announces 2028 Run—for Senate",
+     "url": "https://newrepublic.com/post/218745/aoc-announces-2028-run-for-senate",
+     "published": "2026-12-08T13:32:27.000Z",
+     "summary": "New York Democratic Representative Alexandria Ocasio-Cortez is running for Senate. “Since our election in 2018, everyday people across New York state and the country have begun to elect a new generation of elected officials. Leaders who rej"
+    },
+    {
+     "id": "s1-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "AOC calls out ‘brutality and corruption’ of Trump as she reveals 2028 Senate run",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/aoc-senate-2028-elections-b3098810.html",
+     "published": "2026-12-08T16:25:55.000Z",
+     "summary": "The New York Democrat and progressive standard-bearer made the announcement on social media"
+    },
+    {
+     "id": "s1-3",
+     "side": "left",
+     "outlet": "Vox",
+     "outletId": "vox",
+     "caution": false,
+     "access": "paid",
+     "headline": "AOC isn’t running for president. What will the left do now?",
+     "url": "https://www.vox.com/politics/513588/aoc-left-senate-president-candidate-2028",
+     "published": "2026-12-08T17:30:00.000Z",
+     "summary": "The first domino in Democrats’ 2028 presidential contest fell Tuesday morning, as Rep. Alexandria Ocasio-Cortez (D-NY) announced her intention to run for US Senate — not the presidency. The announcement takes one of Democrats’ and the left’"
+    },
+    {
+     "id": "s1-4",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "AOC is running for Senate. Some supporters still see a future president.",
+     "url": "https://www.axios.com/2026/12/08/aoc-senate-run-2028-president-ny",
+     "published": "2026-12-08T14:46:30.000Z",
+     "summary": "Rep. Alexandria Ocasio-Cortez's announcement that she will run for Chuck Schumer's Senate seat in 2028 has already reshaped the political calculus for Democrats. The big picture: Ocasio-Cortez's decision takes a prominent progressive conten"
+    },
+    {
+     "id": "s1-5",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "AOC says she'll run for Senate in New York in 2028",
+     "url": "https://www.axios.com/2026/12/08/aoc-senate-2028-president",
+     "published": "2026-12-08T14:26:06.000Z",
+     "summary": "Rep. Alexandria Ocasio-Cortez (D-N.Y.) said Tuesday she will run for Chuck Schumer's Senate seat in 2028. Why it matters: It ends speculation that she might seek the presidency instead. Incoming Majority Leader Chuck Schumer's (D-N.Y.) week"
+    },
+    {
+     "id": "s1-6",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "AOC Won’t Make A White House Run In 2028, Will Run For Senate Instead",
+     "url": "https://dailycaller.com/2026/12/08/aoc-chuck-schumer-2028-senate-race",
+     "published": "2026-12-08T13:37:06.000Z",
+     "summary": "‘I do not make this decision lightly.’"
+    },
+    {
+     "id": "s1-7",
+     "side": "far_right",
+     "outlet": "The National Pulse",
+     "outletId": "nationalpulse",
+     "caution": true,
+     "access": "free",
+     "headline": "AOC is Running for Senate.",
+     "url": "https://thenationalpulse.com/2026/12/08/aoc-is-running-for-senate/",
+     "published": "2026-12-08T14:15:09.000Z",
+     "summary": "\"Squad\" Democrat Alexandria Ocasio-Cortez (AOC) is running for the New York Senate seat that Minority Leader Chuck Schumer is giving up in 2028, just two days after insisting that \"there will never be another New Yorker\" like him. The congr"
+    },
+    {
+     "id": "s1-8",
+     "side": "far_right",
+     "outlet": "TheBlaze",
+     "outletId": "blaze",
+     "caution": true,
+     "access": "unknown",
+     "headline": "AOC says she's running for Senate",
+     "url": "https://www.theblaze.com/news/aoc-says-shes-going-to-run-for-the-senate",
+     "published": "2026-12-08T15:00:00.000Z",
+     "summary": "After spending nearly eight years in Congress, Rep. Alexandria Ocasio-Cortez (D-N.Y.) has her eyes on higher office. AOC — a 37-year-old democratic socialist who advocated for \"generational change\" in the Democratic Party — announced in a v"
+    },
+    {
+     "id": "s1-9",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "AOC announces intent to run for Senate in 2028",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeGd0bTc4X0VZSG9UWVZ3X2pqN2lESjFoS01VQ2Z1Qi1yNDNIdWpGX1ZSS2JUcExHTHpmb1l1NTdRNkVFSVlSYjcxVndLRU1kc0hvczhiQy1HdXNkVVdOcjR1dFlNN21TLURhempsWW9KaWY5XzRVV3ZPb25Kb1o1bWhxYw?oc=5",
+     "published": "2026-12-08T16:49:26.000Z",
+     "summary": "AOC announces intent to run for Senate in 2028 One America News Network"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 8,
+   "sides": {
+    "far_left": 2,
+    "left": 0,
+    "centre": 2,
+    "right": 2,
+    "far_right": 2
+   },
+   "written5": true,
+   "lead": "s2-8",
+   "items": [
+    {
+     "id": "s2-1",
+     "side": "far_left",
+     "outlet": "Truthout",
+     "outletId": "truthout",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump Uses $300M TikTok Settlement to Fund His Vanity Construction Projects",
+     "url": "https://truthout.org/articles/trump-uses-300m-tiktok-settlement-to-fund-his-vanity-construction-projects/",
+     "published": "2026-12-07T19:11:04.000Z",
+     "summary": "It is highly unorthodox for settlement deals of this magnitude to be used for executive branch construction projects."
+    },
+    {
+     "id": "s2-2",
+     "side": "far_left",
+     "outlet": "Common Dreams",
+     "outletId": "commondreams",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump Bypasses Congressional Authorization to Fund Obsession with Vanity Projects through TikTok Settlement",
+     "url": "https://www.commondreams.org/newswire/trump-bypasses-congressional-authorization-to-fund-obsession-with-vanity-projects-through-tiktok-settlement",
+     "published": "2026-12-07T20:15:20.000Z",
+     "summary": "On Sunday, the Washington Post reported that the Trump Administration plans to use more than $300 million of the TikTok lawsuit settlement to fund D.C. “beautification projects” through the National Park Service. Public Citizen Co-President"
+    },
+    {
+     "id": "s2-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Murkowski: ‘Wrong’ for Trump administration to use TikTok settlement money to fund DC projects",
+     "url": "https://thehill.com/homenews/senate/6265171-murkowski-trump-tiktok-settlement-funds/",
+     "published": "2026-12-08T13:26:32.000Z",
+     "summary": "Sen. Lisa Murkowski (R-Alaska) on Monday said it is “wrong” for the Trump administration to use $300 million from the Department of Justice’s (DOJ) settlement with TikTok to fund President Trump’s various construction projects across Washin"
+    },
+    {
+     "id": "s2-4",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump says he’s ‘entitled’ to use TikTok settlement money for triumphal arch",
+     "url": "https://thehill.com/homenews/administration/6264820-trump-tiktok-settlement-arch/",
+     "published": "2026-12-08T01:38:06.000Z",
+     "summary": "President Trump said Monday that he’s “entitled” to use the TikTok settlement money for his planned triumphal arch and other projects in Washington, D.C. “I made $10 billion for the country with that, and I’m entitled to use it for the enha"
+    },
+    {
+     "id": "s2-5",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump admin. defends use of TikTok settlement funds for D.C. projects",
+     "url": "https://www.upi.com/Top_News/US/2026/12/07/Trump-defends-settlement-funds-projects/8721796699140/",
+     "published": "2026-12-08T04:42:58.000Z",
+     "summary": "The Trump administration defended its use of settlement funds to finance the president's construction and restoration projects in Washington, D.C."
+    },
+    {
+     "id": "s2-6",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump defends using funds from TikTok settlement to build triumphal arch: 'We're allowed to use that money'",
+     "url": "https://www.foxnews.com/politics/trump-defends-using-funds-tiktok-settlement-build-triumphal-arch-allowed-use-money",
+     "published": "2026-12-08T08:12:17.000Z",
+     "summary": "President Donald Trump defended using TikTok settlement funds for his 250-foot arch near Arlington National Cemetery as the project faces legal challenges."
+    },
+    {
+     "id": "s2-7",
+     "side": "right",
+     "outlet": "Reason",
+     "outletId": "reason",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump Aims To Circumvent Congress by Using $300 Million in TikTok Settlement Money To Pay for His Arch",
+     "url": "https://reason.com/2026/12/07/trump-aims-to-circumvent-congress-by-using-300-million-in-tiktok-settlement-money-to-pay-for-his-arch/",
+     "published": "2026-12-07T21:35:28.000Z",
+     "summary": "The previously secret arrangement supposedly is justified by a legal memo we are not allowed to see."
+    },
+    {
+     "id": "s2-8",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump Administration Plans to Fund Triumphal Arch with TikTok Settlement Money",
+     "url": "https://www.breitbart.com/tech/2026/12/07/trump-administration-plans-to-fund-triumphal-arch-with-tiktok-settlement-money/",
+     "published": "2026-12-07T18:27:52.000Z",
+     "summary": "Trump administration officials plan to fund President Donald Trump's triumphal arch and other construction projects with money received from a recent TikTok settlement. The post Trump Administration Plans to Fund Triumphal Arch with TikTok"
+    },
+    {
+     "id": "s2-9",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Capital beautification: WH plans to use $300M from TikTok settlement for D.C. construction projects",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTDEtTnZ6bnZ6UDlXRGd2VTlJemFHZzgzS1Fjb1BaMnBpRVNKX2NXNy1SOEE2SXA5QlNzeVNtdEhraWVMdTE4dU1DRm1jRjU0SjRrN2l2Q216RDNEeHA1SnhVZUlIZUUwaGdyZ0EyWGRHV1cycS1EcExGNWxxd09OUEgySnBKbzhqTlBZbWlUSzdWdEp6SFlLR2taUWlYTUs4LVRnOTlrWmtLYXVaV3dWVjUxdkZLeFpheVZIQTFtQTQwTlliTmc?oc=5",
+     "published": "2026-12-07T23:16:11.000Z",
+     "summary": "Capital beautification: WH plans to use $300M from TikTok settlement for D.C. construction projects One America News Network"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 7,
+   "sides": {
+    "far_left": 1,
+    "left": 2,
+    "centre": 3,
+    "right": 0,
+    "far_right": 1
+   },
+   "written5": true,
+   "lead": "s3-6",
+   "items": [
+    {
+     "id": "s3-1",
+     "side": "far_left",
+     "outlet": "Morning Star",
+     "outletId": "morningstar",
+     "caution": false,
+     "access": "metered",
+     "headline": "AfD victory marks first time the far-right gains control of a German state since WWII",
+     "url": "https://morningstaronline.co.uk/article/shock-far-right-afd-gains-control-german-state-first-time-wwii",
+     "published": "2026-12-08T16:22:23.000Z",
+     "summary": "A MEMBER of the far-right Alternative for Germany (AfD) party became governor of one of Germany’s 16 states today, with Chancellor Fredrick Merz calling the shock election victory “a profound turning point” for the country. More than 2,000"
+    },
+    {
+     "id": "s3-2",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II",
+     "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
+     "published": "2026-12-08T17:18:32.000Z",
+     "summary": "The Alternative for Germany, or AfD, won the premiership of the small state of Saxony-Anhalt, breaking eight decades of centrist party dominance of state and federal politics."
+    },
+    {
+     "id": "s3-3",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Germany’s AfD forms first far-right state government since Second World War",
+     "url": "https://www.independent.co.uk/news/world/europe/germany-afd-far-right-saxony-anhalt-b3098560.html",
+     "published": "2026-12-08T17:23:31.000Z",
+     "summary": "Anti-immigration AfD designated a ‘right-wing extremist’ organisation in Saxony-Anhalt"
+    },
+    {
+     "id": "s3-4",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Far-Right Party to Govern Part of Germany for 1st Time Since 1945",
+     "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
+     "published": "2026-12-08T17:32:10.000Z",
+     "summary": "The Alternative for Germany party, or AfD, won a vote to formally take power in the state of Saxony-Anhalt, breaking a blockade against far-right parties since the end of the Nazi era."
+    },
+    {
+     "id": "s3-5",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Far-right AfD could form regional government for first time since 1945 in ‘watershed’ moment for Germany",
+     "url": "https://www.independent.co.uk/news/world/europe/germany-afd-party-far-right-merz-siegmund-b3098558.html",
+     "published": "2026-12-08T10:16:46.000Z",
+     "summary": "Germany is due to hold a general election by 2029, but Merz’s unpopular government will face more tests in April with another three regional elections"
+    },
+    {
+     "id": "s3-6",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Germany's AfD becomes first far-right party to lead a state since WWII",
+     "url": "https://www.dw.com/en/germany-s-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-08T12:07:00.000Z",
+     "summary": "In the second round of voting, Ulrich Siegmund became Germany's first far-right state premier since the Nazis were defeated in 1945. Follow DW."
+    },
+    {
+     "id": "s3-7",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "'Extremist' AfD to lead Germany's first far-right state government since World War II",
+     "url": "https://www.france24.com/en/video/20261208-extremist-afd-to-lead-germany-s-first-far-right-state-government-since-world-war-ii",
+     "published": "2026-12-08T16:39:56.000Z",
+     "summary": "Germany's far-right AfD party took power in one of Germany's 16 federal states on Tuesday for the first time since the end of World War Two, in what Chancellor Friedrich Merz described as a \"profound turning point\" for the country. The ant"
+    },
+    {
+     "id": "s3-8",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Far-right party to govern German state for first time since Second World War",
+     "url": "https://news.sky.com/story/far-right-party-to-govern-german-state-for-first-time-since-second-world-war-13621391",
+     "published": "2026-12-08T06:10:00.000Z",
+     "summary": "A far-right party has taken charge of a German state for the first time since 1945 and the collapse of the Nazis."
+    },
+    {
+     "id": "s3-9",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "'Dark day for democracy': Far-right party to lead a German state for first time since Nazi era",
+     "url": "https://www.france24.com/en/video/20261208-dark-day-for-democracy-far-right-party-to-lead-a-german-state-for-first-time-since-nazi-era",
+     "published": "2026-12-08T13:45:30.000Z",
+     "summary": "A far-right government will lead a German state for the first time since World War II. Regional lawmakers voted Tuesday for Ulrich Siegmund, the Alternative for Germany party’s candidate, to be the governor of Saxony-Anhalt. Siegmund lost t"
+    },
+    {
+     "id": "s3-10",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Far-right party gains power in German state in historic win",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWWRlNTRvN1otUHBvVjZCdHNTWUlDMU1WbmNQNldFTlMzdlp5dE5Sb0tueURVZ2ZjbVVDSGhyNWswVzNzeEp0TkJYMmI2eV9YNHdXdlRkcmhGSEt2ZkZFYXJ5NGhpdXpEZUgySUp4dnlDYm5rSW1uaDF3QjAtd20xRDRFYTdZOUEtdlpiWlB6WFgxNkZU?oc=5",
+     "published": "2026-12-08T16:29:17.000Z",
+     "summary": "Far-right party gains power in German state in historic win One America News Network"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 6,
+   "sides": {
+    "far_left": 0,
+    "left": 2,
+    "centre": 3,
+    "right": 1,
+    "far_right": 0
+   },
+   "written5": true,
+   "lead": "s4-3",
+   "items": [
+    {
+     "id": "s4-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+     "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+     "published": "2026-12-08T17:51:44.000Z",
+     "summary": "Federal prosecutors singled out Megaspeed in the first criminal charge since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset."
+    },
+    {
+     "id": "s4-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "CEO working for Megaspeed helped divert Nvidia AI chips to China: DOJ indictment",
+     "url": "https://www.independent.co.uk/news/world/americas/megaspeed-nvidia-chips-china-divert-b3099017.html",
+     "published": "2026-12-08T17:20:35.000Z",
+     "summary": "During his appearance before lawmakers last week, Jensen Huang stated that California-based Nvidia had found no evidence showing Megaspeed diverted its hardware."
+    },
+    {
+     "id": "s4-3",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+     "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
+     "published": "2026-12-08T17:54:28.000Z",
+     "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia."
+    },
+    {
+     "id": "s4-4",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Three people charged with conspiring to divert Nvidia technology to China",
+     "url": "https://news.sky.com/story/three-people-charged-with-conspiring-to-divert-nvidia-technology-to-china-13621512",
+     "published": "2026-12-08T12:08:00.000Z",
+     "summary": "Three people, including one believed to have links to the Chinese military, have been charged with conspiring to divert Nvidia chips to China, the US justice department has said."
+    },
+    {
+     "id": "s4-5",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+     "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+     "published": "2026-12-08T17:20:05.000Z",
+     "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China."
+    },
+    {
+     "id": "s4-6",
+     "side": "right",
+     "outlet": "New York Post",
+     "outletId": "nypost",
+     "caution": true,
+     "access": "free",
+     "headline": "Chinese businessman charged with conspiring with Megaspeed to divert Nvidia chips to China",
+     "url": "https://nypost.com/2026/12/08/business/chinese-businessman-charged-with-conspiring-with-megaspeed-to-divert-nvidia-chips-to-china/",
+     "published": "2026-12-08T18:02:34.000Z",
+     "summary": "An indictment unsealed Tuesday alleges Shuwei “Sam” Shao, 52, the owner of several Chinese businesses, conspired to divert Nvidia chips to China."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 6,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 0,
+    "right": 1,
+    "far_right": 4
+   },
+   "written5": true,
+   "lead": "s5-3",
+   "items": [
+    {
+     "id": "s5-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Suspected scammers fed thoroughbred horses out of a Tesla in $730 million Obamacare fraud, JD Vance claims",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/vance-trump-health-insurance-fraud-b3098778.html",
+     "published": "2026-12-08T12:50:17.000Z",
+     "summary": "Federal prosecutors have charged 31 people with fraudulently signing up individuals for subsidized health insurance in a scheme that made them millions of dollars"
+    },
+    {
+     "id": "s5-2",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Editor Daily Rundown: Feds Bust $730M Obamacare Fraud Ring",
+     "url": "https://dailycaller.com/2026/12/08/vance-blanche-oz-patel-obamacare-illegal-aliens-fbi-treasury",
+     "published": "2026-12-08T14:17:02.000Z",
+     "summary": "’31 foreign nationals indicted in today’s case’"
+    },
+    {
+     "id": "s5-3",
+     "side": "far_right",
+     "outlet": "American Greatness",
+     "outletId": "amgreatness",
+     "caution": true,
+     "access": "free",
+     "headline": "31 Foreign Nationals, Including Illegal Aliens, Charged in $730 Million Obamacare Fraud Scheme",
+     "url": "https://amgreatness.com/2026/12/08/31-foreign-nationals-including-illegal-aliens-charged-in-730-million-obamacare-fraud-scheme/",
+     "published": "2026-12-08T08:38:12.000Z",
+     "summary": "\"The Trump Administration does not tolerate fraudulent theft of taxpayer-funded programs,\" Blanche said. Source"
+    },
+    {
+     "id": "s5-4",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Vance: 16 Illegal Aliens Arrested in $730 Million Obamacare Fraud Scheme, 31 Charged",
+     "url": "https://www.breitbart.com/crime/2026/12/07/vance-16-illegal-aliens-arrested-730-million-obamacare-fraud-scheme-31-charged/",
+     "published": "2026-12-07T22:57:43.000Z",
+     "summary": "Vice President JD Vance announced on Monday that 16 illegal aliens have been arrested for stealing from the Obamacare exchanges. The post Vance: 16 Illegal Aliens Arrested in $730 Million Obamacare Fraud Scheme, 31 Charged appeared first on"
+    },
+    {
+     "id": "s5-5",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "JD Vance and AG Todd Blanche Announce Indictment of 31 Illegal Aliens, Including Cross Dresser, in $730M Obamacare Fraud Scheme – Stolen Money Used to Buy Horses, Houses, Luxury Cars (VIDEO)",
+     "url": "https://www.thegatewaypundit.com/2026/12/jd-vance-ag-todd-blanche-announce-indictment-31/",
+     "published": "2026-12-08T02:20:44.000Z",
+     "summary": "Officials from the White House Task Force to Eliminate Fraud, chaired by Vice President JD Vance, and the Department of Justice announced a new indictment in a $730 million fraud scheme targeting the Affordable Care Act Marketplace. Vance h"
+    },
+    {
+     "id": "s5-6",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Federal prosecutors charge 31 foreign nationals in $730M Obamacare fraud scheme",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdFlHcGNQWUlXbk9yM3lyek1pUi1tb1RaMTVzRTNCS09Mci1GZjdETVFyVUpNWlo5cUFGMWZoSG5KaFUxZmdhMDNpOGlLeWxQVjFya0dTSG1QdVRtSExZYllwNXVTU05uOXpVdG9HR3dFRjI0U2RDU3hibXg5Ulk1cnhXRXBlTG5CUVJPTDRZNzlRbzJub2FPT09HcmJUd3ZXNnVRLWxUMXdMTGI2VUE?oc=5",
+     "published": "2026-12-08T02:02:13.000Z",
+     "summary": "Federal prosecutors charge 31 foreign nationals in $730M Obamacare fraud scheme One America News Network"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rank": 6,
+   "outlets": 6,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 3,
+    "right": 0,
+    "far_right": 2
+   },
+   "written5": true,
+   "lead": "s6-2",
+   "items": [
+    {
+     "id": "s6-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Who is Ulrich Siegmund?",
+     "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/ulrich-siegmund-saxony-anhalt",
+     "published": "2026-12-08T08:29:38.000Z",
+     "summary": "Ulrich Siegmund, 36, once sold air fresheners. Now his far-right party is the favorite to win a state election in eastern Germany on Sunday."
+    },
+    {
+     "id": "s6-2",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Who is Ulrich Siegmund, Germany's first AfD premier?",
+     "url": "https://www.dw.com/en/who-is-ulrich-siegmund-germany-s-first-afd-premier/a-80164823?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-08T11:35:00.000Z",
+     "summary": "From salesman to state premier: Ulrich Siegmund has become the first Alternative for Germany (AfD) politician to gain real political power. In Saxony-Anhalt, he will now set out to change the course of the state."
+    },
+    {
+     "id": "s6-3",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Moment AfD's Siegmund is elected and sworn in as German state premier",
+     "url": "https://www.euronews.com/video/2026/12/08/moment-afds-siegmund-is-elected-and-sworn-in-as-german-state-premier",
+     "published": "2026-12-08T13:15:26.000Z",
+     "summary": "The far-right Alternative for Germany (AfD) has secured the premiership of Saxony-Anhalt, making it the first far-right party to lead a German state government since the end of World War II."
+    },
+    {
+     "id": "s6-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "🔴 Germany’s Siegmund elected first far-right premier in eastern state since WWII",
+     "url": "https://www.france24.com/en/europe/20261208-far-right-afd-on-brink-of-taking-power-in-east-german-state",
+     "published": "2026-12-08T11:41:38.000Z",
+     "summary": ""
+    },
+    {
+     "id": "s6-5",
+     "side": "far_right",
+     "outlet": "Remix News",
+     "outletId": "remix",
+     "caution": true,
+     "access": "free",
+     "headline": "Historic AfD breakthrough: Ulrich Siegmund elected first AfD minister-president of a German state",
+     "url": "https://rmx.news/article/historic-afd-breakthrough-ulrich-siegmund-elected-first-afd-minister-president-of-a-german-state/",
+     "published": "2026-12-08T12:56:57.000Z",
+     "summary": "“In Saxony-Anhalt the political turning point begins today. The firewall has fallen.” The post Historic AfD breakthrough: Ulrich Siegmund elected first AfD minister-president of a German state appeared first on Remix News."
+    },
+    {
+     "id": "s6-6",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "\"This Is Historic\": AfD Party's Ulrich Siegmund To Lead Germany's Saxony-Anhalt",
+     "url": "https://www.zerohedge.com/political/historic-afd-partys-ulrich-siegmund-lead-germanys-saxony-anhalt",
+     "published": "2026-12-08T13:00:00.000Z",
+     "summary": "\"This Is Historic\": AfD Party's Ulrich Siegmund To Lead Germany's Saxony-Anhalt The globalists are in panic mode yet again as Alternative for Germany gained even more power in Europe's largest economy after winning a parliamentary vote on T"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rank": 7,
+   "outlets": 5,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 3,
+    "right": 2,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s7-1",
+   "items": [
+    {
+     "id": "s7-1",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
+     "url": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
+     "published": "2026-12-08T13:12:17.000Z",
+     "summary": "Trump threatened to cut military aid to Ukraine and pull U.S. troops from overseas if Congress fails to reach a funding deal and the government shuts down."
+    },
+    {
+     "id": "s7-2",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+     "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
+     "published": "2026-12-08T12:18:11.000Z",
+     "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline."
+    },
+    {
+     "id": "s7-3",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump threatens Ukraine aid cuts if US government shuts down",
+     "url": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-08T04:53:00.000Z",
+     "summary": "US President Donald Trump's warning comes as Republicans and Democrats continue to be at odds over a government spending plan, with a Friday deadline looming."
+    },
+    {
+     "id": "s7-4",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Pentagon preps ‘serious’ plan to cut Ukraine aid, pull nearly all troops from Europe if government shuts down",
+     "url": "https://www.foxnews.com/politics/pentagon-preps-serious-plan-cut-ukraine-aid-pull-nearly-all-troops-europe-government-shuts-down",
+     "published": "2026-12-08T14:21:39.000Z",
+     "summary": "A Pentagon memo obtained by Fox News Digital orders a halt to Ukraine aid and a troop withdrawal from NATO if the government shutdown takes effect."
+    },
+    {
+     "id": "s7-5",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump Threatens To Cut Ukraine Aid, Pull Troops From NATO Countries If Congress Allows Gov’t Shutdown",
+     "url": "https://dailycaller.com/2026/12/07/donald-trump-threatens-cut-ukraine-aid-global-troop-withdrawal-government-shutdown",
+     "published": "2026-12-08T03:12:06.000Z",
+     "summary": "‘we will not be in a position to give any further Foreign Aid’"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rank": 8,
+   "outlets": 5,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 4,
+    "right": 0,
+    "far_right": 1
+   },
+   "written5": false,
+   "lead": "s8-1",
+   "items": [
+    {
+     "id": "s8-1",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Watch: NASA unveils first images from its new Roman Space Telescope",
+     "url": "https://www.euronews.com/video/2026/12/08/watch-nasa-unveils-first-images-from-its-new-roman-space-telescope",
+     "published": "2026-12-08T08:55:33.000Z",
+     "summary": "NASA has unveiled the first images from its Nancy Grace Roman Space Telescope, offering extraordinary views of star-forming regions, distant galaxies and the centre of the Milky Way."
+    },
+    {
+     "id": "s8-2",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "NASA: Stunning first images from Nancy Grace Roman Space Telescope",
+     "url": "https://www.france24.com/en/video/20261208-nasa-stunning-first-images-from-nancy-grace-roman-space-telescope",
+     "published": "2026-12-08T11:54:40.000Z",
+     "summary": "NASA released the first set of images on Monday from the new $4.3bn Nancy Grace Roman Space Telescope, showing breathtaking cosmic scenes including vast gas clouds, a “ghost galaxy” and the teeming centre of the Milky Way."
+    },
+    {
+     "id": "s8-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "NASA releases first images from Nancy Grace Roman telescope",
+     "url": "https://www.upi.com/Top_News/US/2026/12/07/nasa-releases-first-images-from-nancy-grace-roman-telescope/5281796694094/",
+     "published": "2026-12-08T01:54:03.000Z",
+     "summary": "NASA released seven new images from the Nancy Grace Roman Space Telescope on Monday, showcasing panoramic pictures of our solar system and others."
+    },
+    {
+     "id": "s8-4",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Nasa publishes first images of the Universe from new space telescope",
+     "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o",
+     "published": "2026-12-07T21:42:06.000Z",
+     "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe."
+    },
+    {
+     "id": "s8-5",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "NASA releases first images from newly launched Roman Space Telescope",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYjZZVHJ2ak40Y1lLcE1wYmI2N1RfRTg5enppRHZpR09IV2swdHRReU9xd0VoMXluSVV4SE9QbGpjbm9TNkc0ZWZlNlNzYkZ0MVN5aDRCeUxkZm04ejdxdlgydUdRbER6bHdMenJRWEpLS21aZWhmQTk4aFo1aWdCTlRiLUtYLTRZS0h2WTBjTE4xS2t2cWM1eWtZc1d1R0hE?oc=5",
+     "published": "2026-12-07T23:08:38.000Z",
+     "summary": "NASA releases first images from newly launched Roman Space Telescope One America News Network"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rank": 9,
+   "outlets": 4,
+   "sides": {
+    "far_left": 0,
+    "left": 2,
+    "centre": 1,
+    "right": 1,
+    "far_right": 0
+   },
+   "written5": true,
+   "lead": "s9-4",
+   "items": [
+    {
+     "id": "s9-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Woman Escapes Prison by Swapping Clothes With Her Teen Daughter",
+     "url": "https://www.nytimes.com/2026/12/07/world/europe/daughter-swap-prison-escape-belgium.html",
+     "published": "2026-12-08T16:55:18.000Z",
+     "summary": "Jessica Lancini, convicted of murdering her husband, escaped a Belgian prison on Sunday after a private visit with her daughter, who stayed in the facility."
+    },
+    {
+     "id": "s9-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Woman who murdered husband on the run after swapping clothes with daughter during prison visit",
+     "url": "https://www.independent.co.uk/news/world/europe/jessica-lancini-haren-prison-escape-belgium-b3098687.html",
+     "published": "2026-12-08T11:51:47.000Z",
+     "summary": "Jessica Lancini swapped clothes with her 15-year-old daughter during a family visit to Belgium’s Haren prison. She is now among Europe’s most wanted"
+    },
+    {
+     "id": "s9-3",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Murderer escapes after swapping clothes with daughter",
+     "url": "https://news.sky.com/story/murderer-escapes-prison-in-belgium-after-swapping-clothes-with-daughter-13621378",
+     "published": "2026-12-08T00:42:00.000Z",
+     "summary": "A convicted murderer has been placed on Europe's most-wanted list after she escaped from a prison in Belgium by swapping clothes with her teenage daughter."
+    },
+    {
+     "id": "s9-4",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Woman, 44, who murdered her husband escapes Belgian prison... after swapping clothes with her 15-year-old daughter",
+     "url": "https://www.dailymail.com/news/article-16351275/Woman-murdered-ex-husband-escapes-Belgian-prison-swapping-places-daughter-15.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-07T20:30:46.000Z",
+     "summary": "Jessica Lancini, 44, walked out of Haren jail in Brussels while the teenager remained behind after the pair switches clothes in a private room."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rank": 10,
+   "outlets": 4,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 1,
+    "right": 2,
+    "far_right": 1
+   },
+   "written5": false,
+   "lead": "s10-2",
+   "items": [
+    {
+     "id": "s10-1",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Knicks owner gifts Trump championship ring during White House visit without players",
+     "url": "https://thehill.com/policy/sports-gaming/6264584-dolan-gifts-trump-nba-ring/",
+     "published": "2026-12-07T23:35:56.000Z",
+     "summary": "James Dolan, owner of the New York Knicks, on Monday gifted President Trump with a championship ring and a special jersey at the White House, without the players in attendance. “On behalf of the New York Knicks, it is an honor to present Pr"
+    },
+    {
+     "id": "s10-2",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Knicks Owner James Dolan Visits President Trump Without Team, Gifts Him Championship Ring",
+     "url": "https://dailycaller.com/2026/12/07/new-york-knicks-james-dolan-white-house-donald-trump-championship-ring",
+     "published": "2026-12-07T23:19:30.000Z",
+     "summary": "James Dolan is a real one"
+    },
+    {
+     "id": "s10-3",
+     "side": "right",
+     "outlet": "New York Post",
+     "outletId": "nypost",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump gifted Knicks jersey, first NBA championship ring during White House visit",
+     "url": "https://nypost.com/2026/12/07/sports/trump-gifted-knicks-jersey-nba-championship-ring-after-players-skip-white-house-visit/",
+     "published": "2026-12-07T18:30:00.000Z",
+     "summary": "Trump became the first sitting president to attend a Finals game when he and his entourage took in Game 3 between the Knicks and San Antonio Spurs at MSG this past June."
+    },
+    {
+     "id": "s10-4",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Knicks Owner James Dolan Presents Trump with Championship Ring in Special Ceremony",
+     "url": "https://www.breitbart.com/sports/2026/12/07/knicks-owner-james-dolan-presents-trump-championship-ring-special-ceremony/",
+     "published": "2026-12-08T02:05:53.000Z",
+     "summary": "Trump is set to be presented with a personalized NY Knicks jersey and an NBA championship ring by Knicks owner James Dolan. The post Knicks Owner James Dolan Presents Trump with Championship Ring in Special Ceremony appeared first on Breitb"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1326 @@
+{
+ "format": "vm-daily-synopsis-day/1",
+ "day": "2026-12-08",
+ "input": "2026-12-08-d91034bb61de",
+ "generated": "2026-12-08T20:34:55.819Z",
+ "updated": "2026-12-08T20:34:55.819Z",
+ "window": {
+  "from": "2026-12-07T18:06:23.644Z",
+  "to": "2026-12-08T18:06:23.644Z"
+ },
+ "storeGenerated": "2026-12-08T18:06:23.644Z",
+ "authorship": "rules",
+ "model": null,
+ "label": {
+  "text": "This digest was assembled by rules, with no AI model: Vitruvian Manager’s code picked the stories and grouped the outlets’ own headlines beneath them, and no person checked it. The linked reports are the sources.",
+  "five": "The 5 Sided Analysis under each story lays out the outlets’ own headlines by side, far left to far right, by rules alone.",
+  "notProof": "A side with no headline here was not found among Vitruvian Manager’s outlets, which is not proof that the side did not report it.",
+  "meta": "Assembled by rules, with no AI model; no person checked it"
+ },
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "written": {
+  "status": "missing",
+  "note": "The written digest is not available for this day.",
+  "attempts": []
+ },
+ "lead": null,
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 8,
+   "lead": "s1-7",
+   "headlines": [
+    {
+     "id": "s1-1",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "AOC Announces 2028 Run—for Senate",
+     "url": "https://newrepublic.com/post/218745/aoc-announces-2028-run-for-senate",
+     "published": "2026-12-08T13:32:27.000Z"
+    },
+    {
+     "id": "s1-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "AOC calls out ‘brutality and corruption’ of Trump as she reveals 2028 Senate run",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/aoc-senate-2028-elections-b3098810.html",
+     "published": "2026-12-08T16:25:55.000Z"
+    },
+    {
+     "id": "s1-3",
+     "side": "left",
+     "outlet": "Vox",
+     "outletId": "vox",
+     "caution": false,
+     "access": "paid",
+     "headline": "AOC isn’t running for president. What will the left do now?",
+     "url": "https://www.vox.com/politics/513588/aoc-left-senate-president-candidate-2028",
+     "published": "2026-12-08T17:30:00.000Z"
+    },
+    {
+     "id": "s1-4",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "AOC is running for Senate. Some supporters still see a future president.",
+     "url": "https://www.axios.com/2026/12/08/aoc-senate-run-2028-president-ny",
+     "published": "2026-12-08T14:46:30.000Z"
+    },
+    {
+     "id": "s1-5",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "AOC says she'll run for Senate in New York in 2028",
+     "url": "https://www.axios.com/2026/12/08/aoc-senate-2028-president",
+     "published": "2026-12-08T14:26:06.000Z"
+    },
+    {
+     "id": "s1-6",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "AOC Won’t Make A White House Run In 2028, Will Run For Senate Instead",
+     "url": "https://dailycaller.com/2026/12/08/aoc-chuck-schumer-2028-senate-race",
+     "published": "2026-12-08T13:37:06.000Z"
+    },
+    {
+     "id": "s1-7",
+     "side": "far_right",
+     "outlet": "The National Pulse",
+     "outletId": "nationalpulse",
+     "caution": true,
+     "access": "free",
+     "headline": "AOC is Running for Senate.",
+     "url": "https://thenationalpulse.com/2026/12/08/aoc-is-running-for-senate/",
+     "published": "2026-12-08T14:15:09.000Z"
+    },
+    {
+     "id": "s1-8",
+     "side": "far_right",
+     "outlet": "TheBlaze",
+     "outletId": "blaze",
+     "caution": true,
+     "access": "unknown",
+     "headline": "AOC says she's running for Senate",
+     "url": "https://www.theblaze.com/news/aoc-says-shes-going-to-run-for-the-senate",
+     "published": "2026-12-08T15:00:00.000Z"
+    },
+    {
+     "id": "s1-9",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "AOC announces intent to run for Senate in 2028",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeGd0bTc4X0VZSG9UWVZ3X2pqN2lESjFoS01VQ2Z1Qi1yNDNIdWpGX1ZSS2JUcExHTHpmb1l1NTdRNkVFSVlSYjcxVndLRU1kc0hvczhiQy1HdXNkVVdOcjR1dFlNN21TLURhempsWW9KaWY5XzRVV3ZPb25Kb1o1bWhxYw?oc=5",
+     "published": "2026-12-08T16:49:26.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 3,
+      "headlines": [
+       "s1-1",
+       "s1-2",
+       "s1-3"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s1-4",
+       "s1-5"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s1-6"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 3,
+      "headlines": [
+       "s1-7",
+       "s1-8",
+       "s1-9"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 8,
+   "lead": "s2-8",
+   "headlines": [
+    {
+     "id": "s2-1",
+     "side": "far_left",
+     "outlet": "Truthout",
+     "outletId": "truthout",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump Uses $300M TikTok Settlement to Fund His Vanity Construction Projects",
+     "url": "https://truthout.org/articles/trump-uses-300m-tiktok-settlement-to-fund-his-vanity-construction-projects/",
+     "published": "2026-12-07T19:11:04.000Z"
+    },
+    {
+     "id": "s2-2",
+     "side": "far_left",
+     "outlet": "Common Dreams",
+     "outletId": "commondreams",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump Bypasses Congressional Authorization to Fund Obsession with Vanity Projects through TikTok Settlement",
+     "url": "https://www.commondreams.org/newswire/trump-bypasses-congressional-authorization-to-fund-obsession-with-vanity-projects-through-tiktok-settlement",
+     "published": "2026-12-07T20:15:20.000Z"
+    },
+    {
+     "id": "s2-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Murkowski: ‘Wrong’ for Trump administration to use TikTok settlement money to fund DC projects",
+     "url": "https://thehill.com/homenews/senate/6265171-murkowski-trump-tiktok-settlement-funds/",
+     "published": "2026-12-08T13:26:32.000Z"
+    },
+    {
+     "id": "s2-4",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump says he’s ‘entitled’ to use TikTok settlement money for triumphal arch",
+     "url": "https://thehill.com/homenews/administration/6264820-trump-tiktok-settlement-arch/",
+     "published": "2026-12-08T01:38:06.000Z"
+    },
+    {
+     "id": "s2-5",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump admin. defends use of TikTok settlement funds for D.C. projects",
+     "url": "https://www.upi.com/Top_News/US/2026/12/07/Trump-defends-settlement-funds-projects/8721796699140/",
+     "published": "2026-12-08T04:42:58.000Z"
+    },
+    {
+     "id": "s2-6",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump defends using funds from TikTok settlement to build triumphal arch: 'We're allowed to use that money'",
+     "url": "https://www.foxnews.com/politics/trump-defends-using-funds-tiktok-settlement-build-triumphal-arch-allowed-use-money",
+     "published": "2026-12-08T08:12:17.000Z"
+    },
+    {
+     "id": "s2-7",
+     "side": "right",
+     "outlet": "Reason",
+     "outletId": "reason",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump Aims To Circumvent Congress by Using $300 Million in TikTok Settlement Money To Pay for His Arch",
+     "url": "https://reason.com/2026/12/07/trump-aims-to-circumvent-congress-by-using-300-million-in-tiktok-settlement-money-to-pay-for-his-arch/",
+     "published": "2026-12-07T21:35:28.000Z"
+    },
+    {
+     "id": "s2-8",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump Administration Plans to Fund Triumphal Arch with TikTok Settlement Money",
+     "url": "https://www.breitbart.com/tech/2026/12/07/trump-administration-plans-to-fund-triumphal-arch-with-tiktok-settlement-money/",
+     "published": "2026-12-07T18:27:52.000Z"
+    },
+    {
+     "id": "s2-9",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Capital beautification: WH plans to use $300M from TikTok settlement for D.C. construction projects",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTDEtTnZ6bnZ6UDlXRGd2VTlJemFHZzgzS1Fjb1BaMnBpRVNKX2NXNy1SOEE2SXA5QlNzeVNtdEhraWVMdTE4dU1DRm1jRjU0SjRrN2l2Q216RDNEeHA1SnhVZUlIZUUwaGdyZ0EyWGRHV1cycS1EcExGNWxxd09OUEgySnBKbzhqTlBZbWlUSzdWdEp6SFlLR2taUWlYTUs4LVRnOTlrWmtLYXVaV3dWVjUxdkZLeFpheVZIQTFtQTQwTlliTmc?oc=5",
+     "published": "2026-12-07T23:16:11.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 2,
+      "headlines": [
+       "s2-1",
+       "s2-2"
+      ]
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s2-3",
+       "s2-4",
+       "s2-5"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 2,
+      "headlines": [
+       "s2-6",
+       "s2-7"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 2,
+      "headlines": [
+       "s2-8",
+       "s2-9"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 7,
+   "lead": "s3-6",
+   "headlines": [
+    {
+     "id": "s3-1",
+     "side": "far_left",
+     "outlet": "Morning Star",
+     "outletId": "morningstar",
+     "caution": false,
+     "access": "metered",
+     "headline": "AfD victory marks first time the far-right gains control of a German state since WWII",
+     "url": "https://morningstaronline.co.uk/article/shock-far-right-afd-gains-control-german-state-first-time-wwii",
+     "published": "2026-12-08T16:22:23.000Z"
+    },
+    {
+     "id": "s3-2",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II",
+     "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
+     "published": "2026-12-08T17:18:32.000Z"
+    },
+    {
+     "id": "s3-3",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Germany’s AfD forms first far-right state government since Second World War",
+     "url": "https://www.independent.co.uk/news/world/europe/germany-afd-far-right-saxony-anhalt-b3098560.html",
+     "published": "2026-12-08T17:23:31.000Z"
+    },
+    {
+     "id": "s3-4",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Far-Right Party to Govern Part of Germany for 1st Time Since 1945",
+     "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
+     "published": "2026-12-08T17:32:10.000Z"
+    },
+    {
+     "id": "s3-5",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Far-right AfD could form regional government for first time since 1945 in ‘watershed’ moment for Germany",
+     "url": "https://www.independent.co.uk/news/world/europe/germany-afd-party-far-right-merz-siegmund-b3098558.html",
+     "published": "2026-12-08T10:16:46.000Z"
+    },
+    {
+     "id": "s3-6",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Germany's AfD becomes first far-right party to lead a state since WWII",
+     "url": "https://www.dw.com/en/germany-s-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-08T12:07:00.000Z"
+    },
+    {
+     "id": "s3-7",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "'Extremist' AfD to lead Germany's first far-right state government since World War II",
+     "url": "https://www.france24.com/en/video/20261208-extremist-afd-to-lead-germany-s-first-far-right-state-government-since-world-war-ii",
+     "published": "2026-12-08T16:39:56.000Z"
+    },
+    {
+     "id": "s3-8",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Far-right party to govern German state for first time since Second World War",
+     "url": "https://news.sky.com/story/far-right-party-to-govern-german-state-for-first-time-since-second-world-war-13621391",
+     "published": "2026-12-08T06:10:00.000Z"
+    },
+    {
+     "id": "s3-9",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "'Dark day for democracy': Far-right party to lead a German state for first time since Nazi era",
+     "url": "https://www.france24.com/en/video/20261208-dark-day-for-democracy-far-right-party-to-lead-a-german-state-for-first-time-since-nazi-era",
+     "published": "2026-12-08T13:45:30.000Z"
+    },
+    {
+     "id": "s3-10",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Far-right party gains power in German state in historic win",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWWRlNTRvN1otUHBvVjZCdHNTWUlDMU1WbmNQNldFTlMzdlp5dE5Sb0tueURVZ2ZjbVVDSGhyNWswVzNzeEp0TkJYMmI2eV9YNHdXdlRkcmhGSEt2ZkZFYXJ5NGhpdXpEZUgySUp4dnlDYm5rSW1uaDF3QjAtd20xRDRFYTdZOUEtdlpiWlB6WFgxNkZU?oc=5",
+     "published": "2026-12-08T16:29:17.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 1,
+      "headlines": [
+       "s3-1"
+      ]
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 2,
+      "headlines": [
+       "s3-2",
+       "s3-3",
+       "s3-4",
+       "s3-5"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 3,
+      "headlines": [
+       "s3-6",
+       "s3-7",
+       "s3-8",
+       "s3-9"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s3-10"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 6,
+   "lead": "s4-3",
+   "headlines": [
+    {
+     "id": "s4-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+     "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+     "published": "2026-12-08T17:51:44.000Z"
+    },
+    {
+     "id": "s4-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "CEO working for Megaspeed helped divert Nvidia AI chips to China: DOJ indictment",
+     "url": "https://www.independent.co.uk/news/world/americas/megaspeed-nvidia-chips-china-divert-b3099017.html",
+     "published": "2026-12-08T17:20:35.000Z"
+    },
+    {
+     "id": "s4-3",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+     "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
+     "published": "2026-12-08T17:54:28.000Z"
+    },
+    {
+     "id": "s4-4",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Three people charged with conspiring to divert Nvidia technology to China",
+     "url": "https://news.sky.com/story/three-people-charged-with-conspiring-to-divert-nvidia-technology-to-china-13621512",
+     "published": "2026-12-08T12:08:00.000Z"
+    },
+    {
+     "id": "s4-5",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+     "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+     "published": "2026-12-08T17:20:05.000Z"
+    },
+    {
+     "id": "s4-6",
+     "side": "right",
+     "outlet": "New York Post",
+     "outletId": "nypost",
+     "caution": true,
+     "access": "free",
+     "headline": "Chinese businessman charged with conspiring with Megaspeed to divert Nvidia chips to China",
+     "url": "https://nypost.com/2026/12/08/business/chinese-businessman-charged-with-conspiring-with-megaspeed-to-divert-nvidia-chips-to-china/",
+     "published": "2026-12-08T18:02:34.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 2,
+      "headlines": [
+       "s4-1",
+       "s4-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 3,
+      "headlines": [
+       "s4-3",
+       "s4-4",
+       "s4-5"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s4-6"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 6,
+   "lead": "s5-3",
+   "headlines": [
+    {
+     "id": "s5-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Suspected scammers fed thoroughbred horses out of a Tesla in $730 million Obamacare fraud, JD Vance claims",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/vance-trump-health-insurance-fraud-b3098778.html",
+     "published": "2026-12-08T12:50:17.000Z"
+    },
+    {
+     "id": "s5-2",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Editor Daily Rundown: Feds Bust $730M Obamacare Fraud Ring",
+     "url": "https://dailycaller.com/2026/12/08/vance-blanche-oz-patel-obamacare-illegal-aliens-fbi-treasury",
+     "published": "2026-12-08T14:17:02.000Z"
+    },
+    {
+     "id": "s5-3",
+     "side": "far_right",
+     "outlet": "American Greatness",
+     "outletId": "amgreatness",
+     "caution": true,
+     "access": "free",
+     "headline": "31 Foreign Nationals, Including Illegal Aliens, Charged in $730 Million Obamacare Fraud Scheme",
+     "url": "https://amgreatness.com/2026/12/08/31-foreign-nationals-including-illegal-aliens-charged-in-730-million-obamacare-fraud-scheme/",
+     "published": "2026-12-08T08:38:12.000Z"
+    },
+    {
+     "id": "s5-4",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Vance: 16 Illegal Aliens Arrested in $730 Million Obamacare Fraud Scheme, 31 Charged",
+     "url": "https://www.breitbart.com/crime/2026/12/07/vance-16-illegal-aliens-arrested-730-million-obamacare-fraud-scheme-31-charged/",
+     "published": "2026-12-07T22:57:43.000Z"
+    },
+    {
+     "id": "s5-5",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "JD Vance and AG Todd Blanche Announce Indictment of 31 Illegal Aliens, Including Cross Dresser, in $730M Obamacare Fraud Scheme – Stolen Money Used to Buy Horses, Houses, Luxury Cars (VIDEO)",
+     "url": "https://www.thegatewaypundit.com/2026/12/jd-vance-ag-todd-blanche-announce-indictment-31/",
+     "published": "2026-12-08T02:20:44.000Z"
+    },
+    {
+     "id": "s5-6",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Federal prosecutors charge 31 foreign nationals in $730M Obamacare fraud scheme",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdFlHcGNQWUlXbk9yM3lyek1pUi1tb1RaMTVzRTNCS09Mci1GZjdETVFyVUpNWlo5cUFGMWZoSG5KaFUxZmdhMDNpOGlLeWxQVjFya0dTSG1QdVRtSExZYllwNXVTU05uOXpVdG9HR3dFRjI0U2RDU3hibXg5Ulk1cnhXRXBlTG5CUVJPTDRZNzlRbzJub2FPT09HcmJUd3ZXNnVRLWxUMXdMTGI2VUE?oc=5",
+     "published": "2026-12-08T02:02:13.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s5-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s5-2"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 4,
+      "headlines": [
+       "s5-3",
+       "s5-4",
+       "s5-5",
+       "s5-6"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s6",
+   "rank": 6,
+   "outlets": 6,
+   "lead": "s6-2",
+   "headlines": [
+    {
+     "id": "s6-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Who is Ulrich Siegmund?",
+     "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/ulrich-siegmund-saxony-anhalt",
+     "published": "2026-12-08T08:29:38.000Z"
+    },
+    {
+     "id": "s6-2",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Who is Ulrich Siegmund, Germany's first AfD premier?",
+     "url": "https://www.dw.com/en/who-is-ulrich-siegmund-germany-s-first-afd-premier/a-80164823?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-08T11:35:00.000Z"
+    },
+    {
+     "id": "s6-3",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Moment AfD's Siegmund is elected and sworn in as German state premier",
+     "url": "https://www.euronews.com/video/2026/12/08/moment-afds-siegmund-is-elected-and-sworn-in-as-german-state-premier",
+     "published": "2026-12-08T13:15:26.000Z"
+    },
+    {
+     "id": "s6-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "🔴 Germany’s Siegmund elected first far-right premier in eastern state since WWII",
+     "url": "https://www.france24.com/en/europe/20261208-far-right-afd-on-brink-of-taking-power-in-east-german-state",
+     "published": "2026-12-08T11:41:38.000Z"
+    },
+    {
+     "id": "s6-5",
+     "side": "far_right",
+     "outlet": "Remix News",
+     "outletId": "remix",
+     "caution": true,
+     "access": "free",
+     "headline": "Historic AfD breakthrough: Ulrich Siegmund elected first AfD minister-president of a German state",
+     "url": "https://rmx.news/article/historic-afd-breakthrough-ulrich-siegmund-elected-first-afd-minister-president-of-a-german-state/",
+     "published": "2026-12-08T12:56:57.000Z"
+    },
+    {
+     "id": "s6-6",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "\"This Is Historic\": AfD Party's Ulrich Siegmund To Lead Germany's Saxony-Anhalt",
+     "url": "https://www.zerohedge.com/political/historic-afd-partys-ulrich-siegmund-lead-germanys-saxony-anhalt",
+     "published": "2026-12-08T13:00:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s6-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 3,
+      "headlines": [
+       "s6-2",
+       "s6-3",
+       "s6-4"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 2,
+      "headlines": [
+       "s6-5",
+       "s6-6"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s7",
+   "rank": 7,
+   "outlets": 5,
+   "lead": "s7-1",
+   "headlines": [
+    {
+     "id": "s7-1",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
+     "url": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
+     "published": "2026-12-08T13:12:17.000Z"
+    },
+    {
+     "id": "s7-2",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+     "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
+     "published": "2026-12-08T12:18:11.000Z"
+    },
+    {
+     "id": "s7-3",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump threatens Ukraine aid cuts if US government shuts down",
+     "url": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-08T04:53:00.000Z"
+    },
+    {
+     "id": "s7-4",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Pentagon preps ‘serious’ plan to cut Ukraine aid, pull nearly all troops from Europe if government shuts down",
+     "url": "https://www.foxnews.com/politics/pentagon-preps-serious-plan-cut-ukraine-aid-pull-nearly-all-troops-europe-government-shuts-down",
+     "published": "2026-12-08T14:21:39.000Z"
+    },
+    {
+     "id": "s7-5",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump Threatens To Cut Ukraine Aid, Pull Troops From NATO Countries If Congress Allows Gov’t Shutdown",
+     "url": "https://dailycaller.com/2026/12/07/donald-trump-threatens-cut-ukraine-aid-global-troop-withdrawal-government-shutdown",
+     "published": "2026-12-08T03:12:06.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 3,
+      "headlines": [
+       "s7-1",
+       "s7-2",
+       "s7-3"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 2,
+      "headlines": [
+       "s7-4",
+       "s7-5"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s8",
+   "rank": 8,
+   "outlets": 5,
+   "lead": "s8-1",
+   "headlines": [
+    {
+     "id": "s8-1",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Watch: NASA unveils first images from its new Roman Space Telescope",
+     "url": "https://www.euronews.com/video/2026/12/08/watch-nasa-unveils-first-images-from-its-new-roman-space-telescope",
+     "published": "2026-12-08T08:55:33.000Z"
+    },
+    {
+     "id": "s8-2",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "NASA: Stunning first images from Nancy Grace Roman Space Telescope",
+     "url": "https://www.france24.com/en/video/20261208-nasa-stunning-first-images-from-nancy-grace-roman-space-telescope",
+     "published": "2026-12-08T11:54:40.000Z"
+    },
+    {
+     "id": "s8-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "NASA releases first images from Nancy Grace Roman telescope",
+     "url": "https://www.upi.com/Top_News/US/2026/12/07/nasa-releases-first-images-from-nancy-grace-roman-telescope/5281796694094/",
+     "published": "2026-12-08T01:54:03.000Z"
+    },
+    {
+     "id": "s8-4",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Nasa publishes first images of the Universe from new space telescope",
+     "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o",
+     "published": "2026-12-07T21:42:06.000Z"
+    },
+    {
+     "id": "s8-5",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "NASA releases first images from newly launched Roman Space Telescope",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYjZZVHJ2ak40Y1lLcE1wYmI2N1RfRTg5enppRHZpR09IV2swdHRReU9xd0VoMXluSVV4SE9QbGpjbm9TNkc0ZWZlNlNzYkZ0MVN5aDRCeUxkZm04ejdxdlgydUdRbER6bHdMenJRWEpLS21aZWhmQTk4aFo1aWdCTlRiLUtYLTRZS0h2WTBjTE4xS2t2cWM1eWtZc1d1R0hE?oc=5",
+     "published": "2026-12-07T23:08:38.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 4,
+      "headlines": [
+       "s8-1",
+       "s8-2",
+       "s8-3",
+       "s8-4"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s8-5"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s9",
+   "rank": 9,
+   "outlets": 4,
+   "lead": "s9-4",
+   "headlines": [
+    {
+     "id": "s9-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Woman Escapes Prison by Swapping Clothes With Her Teen Daughter",
+     "url": "https://www.nytimes.com/2026/12/07/world/europe/daughter-swap-prison-escape-belgium.html",
+     "published": "2026-12-08T16:55:18.000Z"
+    },
+    {
+     "id": "s9-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Woman who murdered husband on the run after swapping clothes with daughter during prison visit",
+     "url": "https://www.independent.co.uk/news/world/europe/jessica-lancini-haren-prison-escape-belgium-b3098687.html",
+     "published": "2026-12-08T11:51:47.000Z"
+    },
+    {
+     "id": "s9-3",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Murderer escapes after swapping clothes with daughter",
+     "url": "https://news.sky.com/story/murderer-escapes-prison-in-belgium-after-swapping-clothes-with-daughter-13621378",
+     "published": "2026-12-08T00:42:00.000Z"
+    },
+    {
+     "id": "s9-4",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Woman, 44, who murdered her husband escapes Belgian prison... after swapping clothes with her 15-year-old daughter",
+     "url": "https://www.dailymail.com/news/article-16351275/Woman-murdered-ex-husband-escapes-Belgian-prison-swapping-places-daughter-15.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-07T20:30:46.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 2,
+      "headlines": [
+       "s9-1",
+       "s9-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s9-3"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s9-4"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s10",
+   "rank": 10,
+   "outlets": 4,
+   "lead": "s10-2",
+   "headlines": [
+    {
+     "id": "s10-1",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Knicks owner gifts Trump championship ring during White House visit without players",
+     "url": "https://thehill.com/policy/sports-gaming/6264584-dolan-gifts-trump-nba-ring/",
+     "published": "2026-12-07T23:35:56.000Z"
+    },
+    {
+     "id": "s10-2",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Knicks Owner James Dolan Visits President Trump Without Team, Gifts Him Championship Ring",
+     "url": "https://dailycaller.com/2026/12/07/new-york-knicks-james-dolan-white-house-donald-trump-championship-ring",
+     "published": "2026-12-07T23:19:30.000Z"
+    },
+    {
+     "id": "s10-3",
+     "side": "right",
+     "outlet": "New York Post",
+     "outletId": "nypost",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump gifted Knicks jersey, first NBA championship ring during White House visit",
+     "url": "https://nypost.com/2026/12/07/sports/trump-gifted-knicks-jersey-nba-championship-ring-after-players-skip-white-house-visit/",
+     "published": "2026-12-07T18:30:00.000Z"
+    },
+    {
+     "id": "s10-4",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Knicks Owner James Dolan Presents Trump with Championship Ring in Special Ceremony",
+     "url": "https://www.breitbart.com/sports/2026/12/07/knicks-owner-james-dolan-presents-trump-championship-ring-special-ceremony/",
+     "published": "2026-12-08T02:05:53.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s10-1"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 2,
+      "headlines": [
+       "s10-2",
+       "s10-3"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s10-4"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  }
+ ]
+}

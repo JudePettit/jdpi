@@ -1,0 +1,778 @@
+{
+ "format": "vm-daily-synopsis-input/1",
+ "day": "2026-12-09",
+ "id": "2026-12-09-214b03e91747",
+ "generated": "2026-12-09T23:31:00.952Z",
+ "window": {
+  "from": "2026-12-08T20:38:08.370Z",
+  "to": "2026-12-09T20:38:08.370Z"
+ },
+ "storeGenerated": "2026-12-09T20:38:08.370Z",
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 8,
+   "sides": {
+    "far_left": 0,
+    "left": 4,
+    "centre": 4,
+    "right": 0,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s1-1",
+   "items": [
+    {
+     "id": "s1-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Israel’s Eisenkot set to oust Netanyahu after sealing coalition deal",
+     "url": "https://www.independent.co.uk/news/world/middle-east/israel-netanyahu-eisenkot-coalition-deal-b3099635.html",
+     "published": "2026-12-09T14:07:26.000Z",
+     "summary": "Gadi Eisenkot must win a Knesset confidence vote to replace Netanyahu and his far-right allies"
+    },
+    {
+     "id": "s1-2",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu",
+     "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
+     "published": "2026-12-09T19:38:42.000Z",
+     "summary": "Gadi Eisenkot’s agreement with an ultra-Orthodox Jewish party sets the stage for a vote in Parliament on the coalition on Thursday."
+    },
+    {
+     "id": "s1-3",
+     "side": "left",
+     "outlet": "The Atlantic",
+     "outletId": "atlantic",
+     "caution": false,
+     "access": "metered",
+     "headline": "Gadi Eisenkot Wants to Make Israel Rational Again",
+     "url": "https://www.theatlantic.com/international/2026/12/eisenkot-israel-government/689716/",
+     "published": "2026-12-09T16:17:08.000Z",
+     "summary": "Whether he can instate his government may be the first test."
+    },
+    {
+     "id": "s1-4",
+     "side": "left",
+     "outlet": "Vox",
+     "outletId": "vox",
+     "caution": false,
+     "access": "paid",
+     "headline": "Gadi Eisenkot is about to become Israel’s prime minister. What will (and won’t) change?",
+     "url": "https://www.vox.com/politics/513645/eisenkot-netanyahu-israel-government-west-bank-gaza",
+     "published": "2026-12-09T15:15:00.000Z",
+     "summary": "Benjamin Netanyahu has led Israel for roughly 15 and a half of the past 17 years (and 19 of the past 30). But the prime minister’s long dominance of Israeli politics may be ending. No party won a decisive mandate in Israel’s late October el"
+    },
+    {
+     "id": "s1-5",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Israel's Eisenkot set to oust Netanyahu after sealing deal with ultra-Orthodox party",
+     "url": "https://www.france24.com/en/video/20261209-israel-s-eisenkot-set-to-oust-netanyahu-after-sealing-deal-with-ultra-orthodox-party",
+     "published": "2026-12-09T14:59:13.000Z",
+     "summary": "Israel's ex-military chief Gadi Eisenkot appeared set to oust Prime Minister Benjamin Netanyahu in a key vote in parliament this week after clinching a coalition deal on Wednesday with an ultra-Orthodox Jewish party to join his emerging go"
+    },
+    {
+     "id": "s1-6",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Israel's Eisenkot seals coalition deal in major step towards ousting Netanyahu, his party says",
+     "url": "https://news.sky.com/story/israels-gadi-eisenkot-seals-coalition-deal-in-major-step-towards-ousting-benjamin-netanyahu-his-party-says-13621894",
+     "published": "2026-12-09T12:57:00.000Z",
+     "summary": "Israel's Gadi Eisenkot has sealed a coalition deal with United Torah Judaism (UTJ) for the alliance to join his emerging government, his Yashar party has said."
+    },
+    {
+     "id": "s1-7",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Israel: Eisenkot strikes deal with ultra-Orthodox party",
+     "url": "https://www.dw.com/en/israel-eisenkot-strikes-deal-with-ultra-orthodox-party/a-80184874?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-09T19:54:00.000Z",
+     "summary": "Gadi Eisenkot's chances of forming a minority government received a boost on Wednesday when he reached a deal with United Torah Judaism. But reported compromises on military service exemptions could upset supporters."
+    },
+    {
+     "id": "s1-8",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+     "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo",
+     "published": "2026-12-09T18:53:01.000Z",
+     "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 6,
+   "sides": {
+    "far_left": 0,
+    "left": 2,
+    "centre": 3,
+    "right": 1,
+    "far_right": 0
+   },
+   "written5": true,
+   "lead": "s2-3",
+   "items": [
+    {
+     "id": "s2-1",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "Andrew Tate Hit With More Charges of Sexual Activity With a Child",
+     "url": "https://newrepublic.com/post/218808/andrew-tate-new-charges-sexual-activity-child",
+     "published": "2026-12-09T17:38:32.000Z",
+     "summary": "Prosecutors in London charged Andrew Tate on Wednesday with four counts relating to sexual acts with a child. The 40-year-old manosphere influencer allegedly engaged in sexual acts with a 15-year-old girl in 2012, according to a news releas"
+    },
+    {
+     "id": "s2-2",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Andrew Tate Faces New Charges of Sex With Minor in Britain",
+     "url": "https://www.nytimes.com/2026/12/09/world/europe/andrew-tate-criminal-charges-uk.html",
+     "published": "2026-12-09T19:35:10.000Z",
+     "summary": "The new charges relate to sexual activity with a 15-year-old girl in 2012, the authorities said. Mr. Tate is being held in federal detention in Florida and faces extradition."
+    },
+    {
+     "id": "s2-3",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "UK prosecutors charge Andrew Tate with four new counts of sexual activity with a minor",
+     "url": "https://www.france24.com/en/europe/20261209-uk-police-charge-misogynist-influencer-andrew-tate-with-four-new-counts-of-sexual-activity",
+     "published": "2026-12-09T16:21:21.000Z",
+     "summary": "UK prosecutors on Wednesday charged self-described misogynist influencer Andrew Tate with four counts of committing sexual acts with a 15-year-old girl. In addition to the four new charges, Tate faces 42 counts in the UK including for rape,"
+    },
+    {
+     "id": "s2-4",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "UK prosecutors charge Andrew Tate with sexual offences against 15-year-old girl",
+     "url": "https://www.euronews.com/2026/12/09/uk-prosecutors-charge-andrew-tate-with-sexual-offences-against-15-year-old-girl",
+     "published": "2026-12-09T19:52:59.000Z",
+     "summary": "British prosecutors have brought four additional charges against controversial social media influencer Andrew Tate over alleged sexual offences involving a 15-year-old girl, the Crown Prosecution Service (CPS) announced on Wednesday."
+    },
+    {
+     "id": "s2-5",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Andrew Tate: 4 new sex assault charges filed in Britain involving teen",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/09/andrew-tate-4-new-charges-teen-girl/9161796836327/",
+     "published": "2026-12-09T17:39:24.000Z",
+     "summary": "Britain's Crown Prosecution Service announced four new charges against Andrew Tate involving sex with a 15-year-old girl."
+    },
+    {
+     "id": "s2-6",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "UK charges Andrew Tate with sexual activity with a 15-year-old girl",
+     "url": "https://www.washingtonexaminer.com/news/crime/4828310/uk-charge-andrew-tate-sexual-activity-15-year-old-girl/",
+     "published": "2026-12-09T19:49:27.000Z",
+     "summary": "British prosecutors charged internet personality Andrew Tate with four new counts of sexual activity with a minor as he awaits extradition to the United Kingdom on multiple rape and sex trafficking charges. Tate and his brother, Tristan Tat"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 6,
+   "sides": {
+    "far_left": 0,
+    "left": 2,
+    "centre": 4,
+    "right": 0,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s3-3",
+   "items": [
+    {
+     "id": "s3-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "The Far-Right AfD’s Win in Germany Rattles Europe",
+     "url": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html",
+     "published": "2026-12-09T10:09:29.000Z",
+     "summary": "A system built to prevent a rerun of Nazism worked for decades to marginalize parties deemed extreme. That’s over now, and Europe is rattled."
+    },
+    {
+     "id": "s3-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Germany’s far-right party promise ‘more Bismarck and less Hitler’. But what will they do with state power?",
+     "url": "https://www.independent.co.uk/news/world/europe/afd-saxony-anhalt-germany-far-right-b3099395.html",
+     "published": "2026-12-09T16:38:35.000Z",
+     "summary": "The AfD will have wide powers in education, domestic security and culture in the eastern state of Saxony-Anhalt after forming a government this week, writes James C. Reynolds"
+    },
+    {
+     "id": "s3-3",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "AfD government in Saxony-Anhalt: How far-right is it?",
+     "url": "https://www.dw.com/en/afd-government-in-saxony-anhalt-how-far-right-is-it/a-80183494?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-09T16:42:00.000Z",
+     "summary": "The AfD has appointed an all-male cabinet for Saxony-Anhalt. Several of the new state ministers have neo-Nazi backgrounds or stand accused of having had ties to far-right extremist groups in the past."
+    },
+    {
+     "id": "s3-4",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+     "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo",
+     "published": "2026-12-09T15:45:58.000Z",
+     "summary": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt."
+    },
+    {
+     "id": "s3-5",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "AfD takes power in Saxony-Anhalt",
+     "url": "https://www.france24.com/en/video/20261209-afd-takes-power-in-saxony-anhalt",
+     "published": "2026-12-09T16:44:31.000Z",
+     "summary": "A first for Germany: Ulrich Siegmund has become the first #AfD premier of the eastern state of #SaxonyAnhalt. Marcus Böick tells #F24Spotlight how Germany’s political centre is losing ground while parties on the margins gain."
+    },
+    {
+     "id": "s3-6",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Far-right AfD threatens to cut funding for 'modern-thinking' culture",
+     "url": "https://www.dw.com/en/far-right-afd-threatens-to-cut-funding-for-modern-thinking-culture/a-78071511?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-09T09:22:00.000Z",
+     "summary": "The AfD has become the first far-right party to lead a German state since WWII. Their cultural program targets, among others, Bauhaus, Holocaust remembrance culture and diversity in theater."
+    },
+    {
+     "id": "s3-7",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Thousands rally across Germany after far right takes power in Saxony-Anhalt",
+     "url": "https://www.france24.com/en/video/20261209-thousands-rally-across-germany-after-far-right-takes-power-in-saxony-anhalt",
+     "published": "2026-12-09T13:00:33.000Z",
+     "summary": "In Germany, for the first time since World War Two, a far-right government has come to power in the state of Saxony-Anhalt. The AfD says it is not associated with Neo-Nazism, although some eastern branches have been designated as extremist"
+    },
+    {
+     "id": "s3-8",
+     "side": "centre",
+     "outlet": "The Christian Science Monitor",
+     "outletId": "csmonitor",
+     "caution": false,
+     "access": "paid",
+     "headline": "The far right now runs a German state. Its bigger test lies ahead.",
+     "url": "https://www.csmonitor.com/World/Europe/2026/1208/afd-germany-saxony-anhalt-politics-siegmund-coalition?icid=rss",
+     "published": "2026-12-08T21:00:10.000Z",
+     "summary": "The AfD’s Ulrich Siegmund has become the first far-right premier of a German state since the Nazi era."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 5,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 3,
+    "right": 0,
+    "far_right": 1
+   },
+   "written5": true,
+   "lead": "s4-7",
+   "items": [
+    {
+     "id": "s4-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Princess Diana’s iconic ‘revenge dress’ sells for record-breaking $5.8 million at auction",
+     "url": "https://www.independent.co.uk/news/uk/home-news/princess-diana-revenge-dress-auction-b3099802.html",
+     "published": "2026-12-09T18:04:17.000Z",
+     "summary": "Diana wore the dress on the same evening that Prince Charles publicly admitted his infidelity on national television"
+    },
+    {
+     "id": "s4-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Why Princess Diana’s black ‘revenge’ dress set a new world record price at auction",
+     "url": "https://www.independent.co.uk/news/world/americas/princess-diana-revenge-dress-auction-charles-affair-b3099916.html",
+     "published": "2026-12-09T20:19:29.000Z",
+     "summary": "Designer item considered a piece of history thanks to princess’s ‘enduring legacy and power of fashion to communicate without words’"
+    },
+    {
+     "id": "s4-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Princess Diana’s ‘revenge dress’ sells for nearly $7.2 million at auction",
+     "url": "https://thehill.com/blogs/in-the-know/6269241-princess-diana-revenge-dress-sothebys-auction/",
+     "published": "2026-12-09T18:21:45.000Z",
+     "summary": "Princess Diana's famous \"revenge dress\" sold for nearly $7.2 million Wednesday at Sotheby's in New York, setting a new record."
+    },
+    {
+     "id": "s4-4",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Princess Diana’s iconic ‘revenge dress’ sells for nearly €6.5 million",
+     "url": "https://www.euronews.com/2026/12/09/princess-dianas-iconic-revenge-dress-sells-for-nearly-65-million",
+     "published": "2026-12-09T18:21:54.000Z",
+     "summary": "The figure-hugging black dress worn by Princess Diana on the night her then-husband, Prince Charles, publicly admitted his infidelity has fetched nearly $7.2 million (€6.5 million) at auction in New York, making it the most expensive dress"
+    },
+    {
+     "id": "s4-5",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+     "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o",
+     "published": "2026-12-09T19:29:10.000Z",
+     "summary": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record."
+    },
+    {
+     "id": "s4-6",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
+     "url": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo",
+     "published": "2026-12-09T16:55:04.000Z",
+     "summary": "The strapless evening dress was worn by the princess to a dinner in 1994, hours after the then-Prince Charles admitted to an affair during their marriage."
+    },
+    {
+     "id": "s4-7",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdk5FQXZZVml4YklSU2NLZkRvZVJYRDZGaTE3cndkczByeGpRam5SMnA1QTJXQ252TWhpZjNNUVQ5V3ZuWTBNOHNmY3lndGtVOEY5eEtrNG1hZ1ZBM0Z4cmNuT2U1QWhNVkR5cjBVRzI3MVBOWTByaVlObnNYaHEyU2pEUmdfUWJ1TEQ0R3FFRHpyb3ppNUJTa0Z1S1FHQmVSdDFicXdmbUVIV1czZlEwWQ?oc=5",
+     "published": "2026-12-09T18:06:00.000Z",
+     "summary": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million One America News Network"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 4,
+   "sides": {
+    "far_left": 1,
+    "left": 2,
+    "centre": 0,
+    "right": 0,
+    "far_right": 1
+   },
+   "written5": true,
+   "lead": "s5-2",
+   "items": [
+    {
+     "id": "s5-1",
+     "side": "far_left",
+     "outlet": "Truthout",
+     "outletId": "truthout",
+     "caution": false,
+     "access": "free",
+     "headline": "Natalie Harp, on Behalf of Trump, Pressured Fed to Lower Interest Rates",
+     "url": "https://truthout.org/articles/natalie-harp-on-behalf-of-trump-pressured-fed-to-lower-interest-rates/",
+     "published": "2026-12-09T17:54:56.000Z",
+     "summary": "The Federal Reserve board is expected to increase rates on Wednesday to deal with rising inflation."
+    },
+    {
+     "id": "s5-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Natalie Harp emailed Fed board demanding interest rate cut on behalf of Trump: report",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-federal-reserve-interest-rates-natalie-harp-b3099410.html",
+     "published": "2026-12-09T14:11:18.000Z",
+     "summary": "President Trump later demanded central bank bend to his will and claims there is no inflation in Truth Social rant"
+    },
+    {
+     "id": "s5-3",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "Natalie Harp Helped Trump Try to Bully the Federal Reserve",
+     "url": "https://newrepublic.com/post/218798/natalie-harp-donald-trump-bully-federal-reserve-inflation",
+     "published": "2026-12-09T15:08:38.000Z",
+     "summary": "President Donald Trump begged members of the Federal Reserve on Saturday to lower interest rates, with the help of none other than his favorite aide, Natalie Harp. In an email sent by Harp, Trump reiterated his view that the United States s"
+    },
+    {
+     "id": "s5-4",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "REPORT: Trump Aide Natalie Harp Blasts Fed Board in Email Demanding Rate Cuts Ahead of Expected Rate Hike Today – Trump Demands “Lowest Interest Rate of any Country in the World”",
+     "url": "https://www.thegatewaypundit.com/2026/12/report-trump-aide-natalie-harp-blasts-fed-board/",
+     "published": "2026-12-09T16:15:33.000Z",
+     "summary": "President Trump's top assistant, Natalie Harp, reportedly fired off an email to the Federal Reserve Board of Governors over the weekend, demanding an interest rate cut ahead of the Fed's decision on interest rates this afternoon. The Federa"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rank": 6,
+   "outlets": 3,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 1,
+    "right": 0,
+    "far_right": 1
+   },
+   "written5": true,
+   "lead": "s6-2",
+   "items": [
+    {
+     "id": "s6-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Zelensky claims Trump doesn’t want Ukraine to win war and warns of ‘horrifying’ winter ahead",
+     "url": "https://www.independent.co.uk/news/world/europe/zelensky-ukraine-winter-trump-b3099577.html",
+     "published": "2026-12-09T15:02:46.000Z",
+     "summary": "Ukrainian leader says he is ‘frustrated’ by Trump’s actions during the war with Russia, just as the US president threatens to cut off all support"
+    },
+    {
+     "id": "s6-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump doesn’t want Ukraine to win war against Russia, Zelensky says",
+     "url": "https://thehill.com/policy/defense/6269107-zelensky-doubts-trump-wants-ukraine-win/",
+     "published": "2026-12-09T17:23:39.000Z",
+     "summary": "Ukrainian President Volodymyr Zelensky said he doesn’t believe the Trump administration wants Ukraine to win its war with Russia. “No. No, of course they don’t want because they understand that if we will win, Russia will lose,” Zelensky sa"
+    },
+    {
+     "id": "s6-3",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Zelensky: Trump Only Offering 'Minimum Support' to Ukraine, Doesn't Want Kyiv to Win War",
+     "url": "https://www.breitbart.com/europe/2026/12/09/zelensky-trump-white-house-doesnt-want-kyiv-to-win-the-war/",
+     "published": "2026-12-09T14:15:15.000Z",
+     "summary": "Americans are gullible to believe \"liar\" Putin, President Zelensky said in one of his clearest criticisms of the Trump Presidency yet. The post Zelensky: Trump Only Offering ‘Minimum Support’ to Ukraine, Doesn’t Want Kyiv to Win War appeare"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rank": 7,
+   "outlets": 3,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 1,
+    "right": 0,
+    "far_right": 1
+   },
+   "written5": true,
+   "lead": "s7-3",
+   "items": [
+    {
+     "id": "s7-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Pakistan and Afghanistan Widen Their Conflict After Attack on Mining Project",
+     "url": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html",
+     "published": "2026-12-09T14:54:21.000Z",
+     "summary": "An insurgent attack on Pakistan’s most ambitious mining project inflamed tensions between the two countries, expanding their ‘open war’ to a new region."
+    },
+    {
+     "id": "s7-2",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Taliban-run Afghanistan claims strikes on Pakistan after deadly attack on mining project",
+     "url": "https://www.euronews.com/2026/12/09/taliban-run-afghanistan-claims-strikes-on-pakistan-after-deadly-attack-on-mining-project",
+     "published": "2026-12-09T13:16:45.000Z",
+     "summary": "An attack on a major copper and gold project has fuelled fresh fighting between Pakistan and the Taliban-run Afghanistan. The two sides have disputed casualties and blamed each other for supporting militants, while the mine’s operator has s"
+    },
+    {
+     "id": "s7-3",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Afghanistan & Pakistan Trade Heavy Fire After Terror Attack On Barrick Mine Which Killed Foreigners",
+     "url": "https://www.zerohedge.com/geopolitical/afghanistan-pakistan-trade-heavy-fire-after-terror-attack-barrick-mine-which-killed",
+     "published": "2026-12-09T13:45:00.000Z",
+     "summary": "Afghanistan & Pakistan Trade Heavy Fire After Terror Attack On Barrick Mine Which Killed Foreigners Afghanistan under the Taliban has launched more strikes on southwestern Pakistan (allegedly via drones), following a series of cross-border"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rank": 8,
+   "outlets": 3,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 2,
+    "right": 1,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s8-1",
+   "items": [
+    {
+     "id": "s8-1",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+     "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o",
+     "published": "2026-12-09T19:25:51.000Z",
+     "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia."
+    },
+    {
+     "id": "s8-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Rubio calls Zelensky ‘ungrateful’ over critical remarks toward Trump",
+     "url": "https://thehill.com/homenews/administration/6269574-rubio-accuses-zelensky-ungrateful/",
+     "published": "2026-12-09T19:29:15.000Z",
+     "summary": "Secretary of State Marco Rubio on Wednesday accused Ukrainian President Volodymyr Zelensky of being “ungrateful” after the leader said he doesn’t believe the Trump administration wants Kyiv to win its war with Russia. “I don’t like hearing"
+    },
+    {
+     "id": "s8-3",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Rubio says Zelenskyy ‘ungrateful’ over claims Trump doesn’t want Ukraine to win",
+     "url": "https://www.foxnews.com/politics/rubio-says-zelenskyy-ungrateful-claims-trump-doesnt-want-ukraine-win",
+     "published": "2026-12-09T19:35:03.000Z",
+     "summary": "Marco Rubio called Volodymyr Zelenskyy \"ungrateful\" after the Ukraine leader claimed Donald Trump does not want his country to win its war against Russia."
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rank": 9,
+   "outlets": 3,
+   "sides": {
+    "far_left": 1,
+    "left": 0,
+    "centre": 2,
+    "right": 0,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s9-2",
+   "items": [
+    {
+     "id": "s9-1",
+     "side": "far_left",
+     "outlet": "Jacobin",
+     "outletId": "jacobin",
+     "caution": false,
+     "access": "free",
+     "headline": "AOC Won’t Be President, but the Left Can Still Win in 2028",
+     "url": "https://jacobin.com/2026/12/aoc-president-2028-van-hollen",
+     "published": "2026-12-09T18:53:34.678Z",
+     "summary": "After Alexandria Ocasio-Cortez’s announcement that she is running for Senate rather than the presidency, left doomsaying is misplaced. The US socialist movement is the strongest it has been in a century, and we can play a central role in 20"
+    },
+    {
+     "id": "s9-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Khanna says he is ‘surprised’ AOC isn’t running for president",
+     "url": "https://thehill.com/homenews/campaign/6269204-khanna-considers-presidential-bid/",
+     "published": "2026-12-09T17:44:49.000Z",
+     "summary": "Rep. Ro Khanna (D-Calif.) said Rep. Alexandria Ocasio-Cortez’s (D-N.Y.) decision not to run for president has changed his own calculation on a potential White House bid, something he says he would “like to” do. In a Wednesday morning conver"
+    },
+    {
+     "id": "s9-3",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "What AOC's Senate run could mean for her political future",
+     "url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo",
+     "published": "2026-12-08T21:24:03.000Z",
+     "summary": "Democratic congresswoman Alexandria Ocasio-Cortez has announced a 2028 Senate run, putting to rest speculation that she could run for president in two years."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rank": 10,
+   "outlets": 3,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 2,
+    "right": 0,
+    "far_right": 1
+   },
+   "written5": false,
+   "lead": "s10-1",
+   "items": [
+    {
+     "id": "s10-1",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Supreme Court to hear arguments on third-country deportations",
+     "url": "https://www.upi.com/Top_News/US/2026/12/09/supreme-court-third-country-deportations/1831796831153/",
+     "published": "2026-12-09T15:59:20.000Z",
+     "summary": "The Supreme Court will hear arguments Wednesday to decide on the rights of immigrants whom the government wants to deport to third countries."
+    },
+    {
+     "id": "s10-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Supreme Court calls into question judge’s block on ‘third-country’ deportations",
+     "url": "https://thehill.com/regulation/court-battles/6268014-supreme-court-trump-administration-third-country-deportations/",
+     "published": "2026-12-09T18:38:01.000Z",
+     "summary": "The Supreme Court’s conservatives questioned on Wednesday whether a judge wrongly restricted the Trump administration from deporting migrants to countries where they have no ties. The justices are mulling whether deportees must be provided"
+    },
+    {
+     "id": "s10-3",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "SCOTUS hears oral arguments on DHS third-country deportation policy",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUEZkZnVWM0dpNkVSc0RBRlBnVThFZ2VFbjNtWlNlWVVtdjFSSmE5R0NHVlBDZnlDYWNfSW5ZVl9PdjF6alRIYXp2QzMtSXFzT2lZM2NfbE5JVEkzZ0VyWktYYUYxbDB3ZTNMNWtTWkV3NklOa091WnUwbVFCOS1kdDdKWHB3ajJScXNucldxbDRCYVo0TFhaUkV1dGRnbm8?oc=5",
+     "published": "2026-12-09T17:31:49.000Z",
+     "summary": "SCOTUS hears oral arguments on DHS third-country deportation policy One America News Network"
+    }
+   ]
+  }
+ ]
+}

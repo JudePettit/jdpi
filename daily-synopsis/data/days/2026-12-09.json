@@ -1,0 +1,1128 @@
+{
+ "format": "vm-daily-synopsis-day/1",
+ "day": "2026-12-09",
+ "input": "2026-12-09-214b03e91747",
+ "generated": "2026-12-09T23:31:00.952Z",
+ "updated": "2026-12-09T23:31:00.952Z",
+ "window": {
+  "from": "2026-12-08T20:38:08.370Z",
+  "to": "2026-12-09T20:38:08.370Z"
+ },
+ "storeGenerated": "2026-12-09T20:38:08.370Z",
+ "authorship": "rules",
+ "model": null,
+ "label": {
+  "text": "This digest was assembled by rules, with no AI model: Vitruvian Manager’s code picked the stories and grouped the outlets’ own headlines beneath them, and no person checked it. The linked reports are the sources.",
+  "five": "The 5 Sided Analysis under each story lays out the outlets’ own headlines by side, far left to far right, by rules alone.",
+  "notProof": "A side with no headline here was not found among Vitruvian Manager’s outlets, which is not proof that the side did not report it.",
+  "meta": "Assembled by rules, with no AI model; no person checked it"
+ },
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "written": {
+  "status": "missing",
+  "note": "The written digest is not available for this day.",
+  "attempts": []
+ },
+ "lead": null,
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 8,
+   "lead": "s1-1",
+   "headlines": [
+    {
+     "id": "s1-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Israel’s Eisenkot set to oust Netanyahu after sealing coalition deal",
+     "url": "https://www.independent.co.uk/news/world/middle-east/israel-netanyahu-eisenkot-coalition-deal-b3099635.html",
+     "published": "2026-12-09T14:07:26.000Z"
+    },
+    {
+     "id": "s1-2",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu",
+     "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
+     "published": "2026-12-09T19:38:42.000Z"
+    },
+    {
+     "id": "s1-3",
+     "side": "left",
+     "outlet": "The Atlantic",
+     "outletId": "atlantic",
+     "caution": false,
+     "access": "metered",
+     "headline": "Gadi Eisenkot Wants to Make Israel Rational Again",
+     "url": "https://www.theatlantic.com/international/2026/12/eisenkot-israel-government/689716/",
+     "published": "2026-12-09T16:17:08.000Z"
+    },
+    {
+     "id": "s1-4",
+     "side": "left",
+     "outlet": "Vox",
+     "outletId": "vox",
+     "caution": false,
+     "access": "paid",
+     "headline": "Gadi Eisenkot is about to become Israel’s prime minister. What will (and won’t) change?",
+     "url": "https://www.vox.com/politics/513645/eisenkot-netanyahu-israel-government-west-bank-gaza",
+     "published": "2026-12-09T15:15:00.000Z"
+    },
+    {
+     "id": "s1-5",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Israel's Eisenkot set to oust Netanyahu after sealing deal with ultra-Orthodox party",
+     "url": "https://www.france24.com/en/video/20261209-israel-s-eisenkot-set-to-oust-netanyahu-after-sealing-deal-with-ultra-orthodox-party",
+     "published": "2026-12-09T14:59:13.000Z"
+    },
+    {
+     "id": "s1-6",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Israel's Eisenkot seals coalition deal in major step towards ousting Netanyahu, his party says",
+     "url": "https://news.sky.com/story/israels-gadi-eisenkot-seals-coalition-deal-in-major-step-towards-ousting-benjamin-netanyahu-his-party-says-13621894",
+     "published": "2026-12-09T12:57:00.000Z"
+    },
+    {
+     "id": "s1-7",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Israel: Eisenkot strikes deal with ultra-Orthodox party",
+     "url": "https://www.dw.com/en/israel-eisenkot-strikes-deal-with-ultra-orthodox-party/a-80184874?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-09T19:54:00.000Z"
+    },
+    {
+     "id": "s1-8",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+     "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo",
+     "published": "2026-12-09T18:53:01.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 4,
+      "headlines": [
+       "s1-1",
+       "s1-2",
+       "s1-3",
+       "s1-4"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 4,
+      "headlines": [
+       "s1-5",
+       "s1-6",
+       "s1-7",
+       "s1-8"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 6,
+   "lead": "s2-3",
+   "headlines": [
+    {
+     "id": "s2-1",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "Andrew Tate Hit With More Charges of Sexual Activity With a Child",
+     "url": "https://newrepublic.com/post/218808/andrew-tate-new-charges-sexual-activity-child",
+     "published": "2026-12-09T17:38:32.000Z"
+    },
+    {
+     "id": "s2-2",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Andrew Tate Faces New Charges of Sex With Minor in Britain",
+     "url": "https://www.nytimes.com/2026/12/09/world/europe/andrew-tate-criminal-charges-uk.html",
+     "published": "2026-12-09T19:35:10.000Z"
+    },
+    {
+     "id": "s2-3",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "UK prosecutors charge Andrew Tate with four new counts of sexual activity with a minor",
+     "url": "https://www.france24.com/en/europe/20261209-uk-police-charge-misogynist-influencer-andrew-tate-with-four-new-counts-of-sexual-activity",
+     "published": "2026-12-09T16:21:21.000Z"
+    },
+    {
+     "id": "s2-4",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "UK prosecutors charge Andrew Tate with sexual offences against 15-year-old girl",
+     "url": "https://www.euronews.com/2026/12/09/uk-prosecutors-charge-andrew-tate-with-sexual-offences-against-15-year-old-girl",
+     "published": "2026-12-09T19:52:59.000Z"
+    },
+    {
+     "id": "s2-5",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Andrew Tate: 4 new sex assault charges filed in Britain involving teen",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/09/andrew-tate-4-new-charges-teen-girl/9161796836327/",
+     "published": "2026-12-09T17:39:24.000Z"
+    },
+    {
+     "id": "s2-6",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "UK charges Andrew Tate with sexual activity with a 15-year-old girl",
+     "url": "https://www.washingtonexaminer.com/news/crime/4828310/uk-charge-andrew-tate-sexual-activity-15-year-old-girl/",
+     "published": "2026-12-09T19:49:27.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 2,
+      "headlines": [
+       "s2-1",
+       "s2-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 3,
+      "headlines": [
+       "s2-3",
+       "s2-4",
+       "s2-5"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s2-6"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 6,
+   "lead": "s3-3",
+   "headlines": [
+    {
+     "id": "s3-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "The Far-Right AfD’s Win in Germany Rattles Europe",
+     "url": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html",
+     "published": "2026-12-09T10:09:29.000Z"
+    },
+    {
+     "id": "s3-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Germany’s far-right party promise ‘more Bismarck and less Hitler’. But what will they do with state power?",
+     "url": "https://www.independent.co.uk/news/world/europe/afd-saxony-anhalt-germany-far-right-b3099395.html",
+     "published": "2026-12-09T16:38:35.000Z"
+    },
+    {
+     "id": "s3-3",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "AfD government in Saxony-Anhalt: How far-right is it?",
+     "url": "https://www.dw.com/en/afd-government-in-saxony-anhalt-how-far-right-is-it/a-80183494?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-09T16:42:00.000Z"
+    },
+    {
+     "id": "s3-4",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+     "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo",
+     "published": "2026-12-09T15:45:58.000Z"
+    },
+    {
+     "id": "s3-5",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "AfD takes power in Saxony-Anhalt",
+     "url": "https://www.france24.com/en/video/20261209-afd-takes-power-in-saxony-anhalt",
+     "published": "2026-12-09T16:44:31.000Z"
+    },
+    {
+     "id": "s3-6",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Far-right AfD threatens to cut funding for 'modern-thinking' culture",
+     "url": "https://www.dw.com/en/far-right-afd-threatens-to-cut-funding-for-modern-thinking-culture/a-78071511?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-09T09:22:00.000Z"
+    },
+    {
+     "id": "s3-7",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Thousands rally across Germany after far right takes power in Saxony-Anhalt",
+     "url": "https://www.france24.com/en/video/20261209-thousands-rally-across-germany-after-far-right-takes-power-in-saxony-anhalt",
+     "published": "2026-12-09T13:00:33.000Z"
+    },
+    {
+     "id": "s3-8",
+     "side": "centre",
+     "outlet": "The Christian Science Monitor",
+     "outletId": "csmonitor",
+     "caution": false,
+     "access": "paid",
+     "headline": "The far right now runs a German state. Its bigger test lies ahead.",
+     "url": "https://www.csmonitor.com/World/Europe/2026/1208/afd-germany-saxony-anhalt-politics-siegmund-coalition?icid=rss",
+     "published": "2026-12-08T21:00:10.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 2,
+      "headlines": [
+       "s3-1",
+       "s3-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 4,
+      "headlines": [
+       "s3-3",
+       "s3-4",
+       "s3-5",
+       "s3-6",
+       "s3-7",
+       "s3-8"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 5,
+   "lead": "s4-7",
+   "headlines": [
+    {
+     "id": "s4-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Princess Diana’s iconic ‘revenge dress’ sells for record-breaking $5.8 million at auction",
+     "url": "https://www.independent.co.uk/news/uk/home-news/princess-diana-revenge-dress-auction-b3099802.html",
+     "published": "2026-12-09T18:04:17.000Z"
+    },
+    {
+     "id": "s4-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Why Princess Diana’s black ‘revenge’ dress set a new world record price at auction",
+     "url": "https://www.independent.co.uk/news/world/americas/princess-diana-revenge-dress-auction-charles-affair-b3099916.html",
+     "published": "2026-12-09T20:19:29.000Z"
+    },
+    {
+     "id": "s4-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Princess Diana’s ‘revenge dress’ sells for nearly $7.2 million at auction",
+     "url": "https://thehill.com/blogs/in-the-know/6269241-princess-diana-revenge-dress-sothebys-auction/",
+     "published": "2026-12-09T18:21:45.000Z"
+    },
+    {
+     "id": "s4-4",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Princess Diana’s iconic ‘revenge dress’ sells for nearly €6.5 million",
+     "url": "https://www.euronews.com/2026/12/09/princess-dianas-iconic-revenge-dress-sells-for-nearly-65-million",
+     "published": "2026-12-09T18:21:54.000Z"
+    },
+    {
+     "id": "s4-5",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+     "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o",
+     "published": "2026-12-09T19:29:10.000Z"
+    },
+    {
+     "id": "s4-6",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
+     "url": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo",
+     "published": "2026-12-09T16:55:04.000Z"
+    },
+    {
+     "id": "s4-7",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdk5FQXZZVml4YklSU2NLZkRvZVJYRDZGaTE3cndkczByeGpRam5SMnA1QTJXQ252TWhpZjNNUVQ5V3ZuWTBNOHNmY3lndGtVOEY5eEtrNG1hZ1ZBM0Z4cmNuT2U1QWhNVkR5cjBVRzI3MVBOWTByaVlObnNYaHEyU2pEUmdfUWJ1TEQ0R3FFRHpyb3ppNUJTa0Z1S1FHQmVSdDFicXdmbUVIV1czZlEwWQ?oc=5",
+     "published": "2026-12-09T18:06:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s4-1",
+       "s4-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 3,
+      "headlines": [
+       "s4-3",
+       "s4-4",
+       "s4-5",
+       "s4-6"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s4-7"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 4,
+   "lead": "s5-2",
+   "headlines": [
+    {
+     "id": "s5-1",
+     "side": "far_left",
+     "outlet": "Truthout",
+     "outletId": "truthout",
+     "caution": false,
+     "access": "free",
+     "headline": "Natalie Harp, on Behalf of Trump, Pressured Fed to Lower Interest Rates",
+     "url": "https://truthout.org/articles/natalie-harp-on-behalf-of-trump-pressured-fed-to-lower-interest-rates/",
+     "published": "2026-12-09T17:54:56.000Z"
+    },
+    {
+     "id": "s5-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Natalie Harp emailed Fed board demanding interest rate cut on behalf of Trump: report",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-federal-reserve-interest-rates-natalie-harp-b3099410.html",
+     "published": "2026-12-09T14:11:18.000Z"
+    },
+    {
+     "id": "s5-3",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "Natalie Harp Helped Trump Try to Bully the Federal Reserve",
+     "url": "https://newrepublic.com/post/218798/natalie-harp-donald-trump-bully-federal-reserve-inflation",
+     "published": "2026-12-09T15:08:38.000Z"
+    },
+    {
+     "id": "s5-4",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "REPORT: Trump Aide Natalie Harp Blasts Fed Board in Email Demanding Rate Cuts Ahead of Expected Rate Hike Today – Trump Demands “Lowest Interest Rate of any Country in the World”",
+     "url": "https://www.thegatewaypundit.com/2026/12/report-trump-aide-natalie-harp-blasts-fed-board/",
+     "published": "2026-12-09T16:15:33.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 1,
+      "headlines": [
+       "s5-1"
+      ]
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 2,
+      "headlines": [
+       "s5-2",
+       "s5-3"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s5-4"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s6",
+   "rank": 6,
+   "outlets": 3,
+   "lead": "s6-2",
+   "headlines": [
+    {
+     "id": "s6-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Zelensky claims Trump doesn’t want Ukraine to win war and warns of ‘horrifying’ winter ahead",
+     "url": "https://www.independent.co.uk/news/world/europe/zelensky-ukraine-winter-trump-b3099577.html",
+     "published": "2026-12-09T15:02:46.000Z"
+    },
+    {
+     "id": "s6-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump doesn’t want Ukraine to win war against Russia, Zelensky says",
+     "url": "https://thehill.com/policy/defense/6269107-zelensky-doubts-trump-wants-ukraine-win/",
+     "published": "2026-12-09T17:23:39.000Z"
+    },
+    {
+     "id": "s6-3",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Zelensky: Trump Only Offering 'Minimum Support' to Ukraine, Doesn't Want Kyiv to Win War",
+     "url": "https://www.breitbart.com/europe/2026/12/09/zelensky-trump-white-house-doesnt-want-kyiv-to-win-the-war/",
+     "published": "2026-12-09T14:15:15.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s6-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s6-2"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s6-3"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s7",
+   "rank": 7,
+   "outlets": 3,
+   "lead": "s7-3",
+   "headlines": [
+    {
+     "id": "s7-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Pakistan and Afghanistan Widen Their Conflict After Attack on Mining Project",
+     "url": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html",
+     "published": "2026-12-09T14:54:21.000Z"
+    },
+    {
+     "id": "s7-2",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Taliban-run Afghanistan claims strikes on Pakistan after deadly attack on mining project",
+     "url": "https://www.euronews.com/2026/12/09/taliban-run-afghanistan-claims-strikes-on-pakistan-after-deadly-attack-on-mining-project",
+     "published": "2026-12-09T13:16:45.000Z"
+    },
+    {
+     "id": "s7-3",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Afghanistan & Pakistan Trade Heavy Fire After Terror Attack On Barrick Mine Which Killed Foreigners",
+     "url": "https://www.zerohedge.com/geopolitical/afghanistan-pakistan-trade-heavy-fire-after-terror-attack-barrick-mine-which-killed",
+     "published": "2026-12-09T13:45:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s7-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s7-2"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s7-3"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s8",
+   "rank": 8,
+   "outlets": 3,
+   "lead": "s8-1",
+   "headlines": [
+    {
+     "id": "s8-1",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+     "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o",
+     "published": "2026-12-09T19:25:51.000Z"
+    },
+    {
+     "id": "s8-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Rubio calls Zelensky ‘ungrateful’ over critical remarks toward Trump",
+     "url": "https://thehill.com/homenews/administration/6269574-rubio-accuses-zelensky-ungrateful/",
+     "published": "2026-12-09T19:29:15.000Z"
+    },
+    {
+     "id": "s8-3",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Rubio says Zelenskyy ‘ungrateful’ over claims Trump doesn’t want Ukraine to win",
+     "url": "https://www.foxnews.com/politics/rubio-says-zelenskyy-ungrateful-claims-trump-doesnt-want-ukraine-win",
+     "published": "2026-12-09T19:35:03.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s8-1",
+       "s8-2"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s8-3"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s9",
+   "rank": 9,
+   "outlets": 3,
+   "lead": "s9-2",
+   "headlines": [
+    {
+     "id": "s9-1",
+     "side": "far_left",
+     "outlet": "Jacobin",
+     "outletId": "jacobin",
+     "caution": false,
+     "access": "free",
+     "headline": "AOC Won’t Be President, but the Left Can Still Win in 2028",
+     "url": "https://jacobin.com/2026/12/aoc-president-2028-van-hollen",
+     "published": "2026-12-09T18:53:34.678Z"
+    },
+    {
+     "id": "s9-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Khanna says he is ‘surprised’ AOC isn’t running for president",
+     "url": "https://thehill.com/homenews/campaign/6269204-khanna-considers-presidential-bid/",
+     "published": "2026-12-09T17:44:49.000Z"
+    },
+    {
+     "id": "s9-3",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "What AOC's Senate run could mean for her political future",
+     "url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo",
+     "published": "2026-12-08T21:24:03.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 1,
+      "headlines": [
+       "s9-1"
+      ]
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s9-2",
+       "s9-3"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s10",
+   "rank": 10,
+   "outlets": 3,
+   "lead": "s10-1",
+   "headlines": [
+    {
+     "id": "s10-1",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Supreme Court to hear arguments on third-country deportations",
+     "url": "https://www.upi.com/Top_News/US/2026/12/09/supreme-court-third-country-deportations/1831796831153/",
+     "published": "2026-12-09T15:59:20.000Z"
+    },
+    {
+     "id": "s10-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Supreme Court calls into question judge’s block on ‘third-country’ deportations",
+     "url": "https://thehill.com/regulation/court-battles/6268014-supreme-court-trump-administration-third-country-deportations/",
+     "published": "2026-12-09T18:38:01.000Z"
+    },
+    {
+     "id": "s10-3",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "SCOTUS hears oral arguments on DHS third-country deportation policy",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUEZkZnVWM0dpNkVSc0RBRlBnVThFZ2VFbjNtWlNlWVVtdjFSSmE5R0NHVlBDZnlDYWNfSW5ZVl9PdjF6alRIYXp2QzMtSXFzT2lZM2NfbE5JVEkzZ0VyWktYYUYxbDB3ZTNMNWtTWkV3NklOa091WnUwbVFCOS1kdDdKWHB3ajJScXNucldxbDRCYVo0TFhaUkV1dGRnbm8?oc=5",
+     "published": "2026-12-09T17:31:49.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s10-1",
+       "s10-2"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s10-3"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  }
+ ]
+}

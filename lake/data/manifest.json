@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-10T22:13:30.964Z",
+ "generated": "2026-12-10T22:49:48.574Z",
  "fullBuild": "2026-12-05T01:10:20.958Z",
  "entities": 16666,
- "withMentions": 14733,
- "mentions": 24020,
+ "withMentions": 14734,
+ "mentions": 24021,
  "types": {
   "election": 2862,
   "topic": 1441,
@@ -38,7 +38,7 @@
   "learning": 96,
   "learning-politics": 129,
   "progress": 1722,
-  "neo-classic": 2528,
+  "neo-classic": 2529,
   "kino-political-events": 23,
   "kino-political-figures": 20,
   "kino-political-parties": 26,

@@ -1304,7 +1304,9 @@ test('built: the re-tag of 4 December 2026 leaves the false matches of the new e
   assert.equal(gibbon.filter(t => t.qid === 'Q201038').length, 0, 'Gibbon’s Roman monarchy is not the Roman Kingdom');
   const all = SHELF.flatMap(b => terms(b.slug));
   assert.deepEqual(all.filter(t => t.qid === 'Q2979' && /\b(at|take the|took the|taking the|takes the) $/i.test(t.before)).map(t => t.id), [], 'no idiom of leave is liberty');
-  assert.ok(all.filter(t => t.qid === 'Q2979').length >= 250, 'political liberty keeps its tags');
+  // 248 since the owner's decision of 10 December 2026 (WR-35): Smith's "system of natural liberty" (c409-p51, twice) is
+  // economic liberalism, one term, and takes the two "liberty" tags inside it (the test below).
+  assert.ok(all.filter(t => t.qid === 'Q2979').length >= 248, 'political liberty keeps its tags');
   for (const slug of ['karl-marx-and-the-close-of-his-system', 'on-war', 'positive-theory-of-capital']) assert.equal(terms(slug).filter(t => t.qid === 'Q29524').length, 0, `${slug}: a law of nature is not natural law`);
   assert.ok(terms('wealth-of-nations-1').some(t => t.qid === 'Q29524'), 'Smith’s natural law of succession keeps its tag');
   assert.equal(shelfEntry('origin-of-species').decisions.Saussure, null);
@@ -1340,4 +1342,28 @@ test('built: the second readers’ decisions of 5 December 2026 hold in the book
   assert.ok(gibbon.filter(t => t.qid === 'Q1405').length >= 240, 'the man keeps his tags');
   assert.ok(gibbon.filter(t => t.qid === 'Q83418').length >= 60, 'the Normans of Italy and the crusade keep theirs');
   assert.ok(gibbon.filter(t => t.qid === 'Q7269').length >= 200, 'monarchy keeps its tags');
+});
+
+// The owner's decision of 10 December 2026 (WR-35, "One entry, see-also"): Smith's "system of natural liberty" is
+// economic liberalism (Q729119), one term over the whole phrase, which takes the two "liberty" tags inside it; laissez-
+// faire is offered beside it on the Master Index page (lake/scripts/relations.mjs). "natural liberty" alone keeps liberty.
+test('built: Smith’s "system of natural liberty" is economic liberalism, one term, with no term inside it', () => {
+  assert.equal(shelfEntry('wealth-of-nations-2').decisions['system of natural liberty'], 'Q729119');
+  const book = read(join(BOOKS, 'wealth-of-nations-2.json')), uses = [];
+  for (const p of texts(book)) for (let i = p.text.indexOf('system of natural liberty'); i >= 0; i = p.text.indexOf('system of natural liberty', i + 1)) {
+    const inside = (p.terms || []).filter(t => t.s < i + 25 && t.e > i);
+    uses.push([p.id, inside.map(t => [t.s - i, t.e - i, t.qid])]);
+  }
+  assert.deepEqual(uses, [['c409-p51', [[0, 25, 'Q729119']]], ['c409-p51', [[0, 25, 'Q729119']]]], 'both uses: the whole phrase, economic liberalism, and nothing inside it');
+  // "natural liberty" outside the phrase keeps its "liberty" (8 uses in the two volumes).
+  let alone = 0;
+  for (const slug of ['wealth-of-nations-1', 'wealth-of-nations-2']) for (const p of texts(read(join(BOOKS, `${slug}.json`)))) {
+    for (const m of p.text.matchAll(/natural liberty/gi)) {
+      if (/system of $/i.test(p.text.slice(Math.max(0, m.index - 10), m.index))) continue;
+      alone++;
+      const l = m.index + 8;
+      assert.ok((p.terms || []).some(t => t.s === l && t.e === l + 7 && t.qid === 'Q2979'), `${slug} ${p.id}: "natural liberty" keeps its liberty`);
+    }
+  }
+  assert.equal(alone, 8);
 });

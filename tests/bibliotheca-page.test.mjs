@@ -2649,12 +2649,18 @@ test('Save-Data shows a button, not an image; a picture that fails keeps its cre
     await o.ctx.close();
     // one that fails above the reading place closes its frame without moving the text the reader is at
     o = await stillsPage(browser, '#book=the-prince&ch=7&p=c07-p18');
+    // The deep link's place is restored a frame or two after the text comes, and again after the fonts: the page has to
+    // stand still first, or its own scroll undoes this test's (the band then never comes near enough to be asked for,
+    // GitHub's run of 10 December 2026) or moves the text under the measure below (the same evening, on this machine).
+    await o.page.evaluate(() => document.fonts.ready);
+    await still(o.page, 10, '#c07-p18');
     let release;
     const gate = new Promise(r => { release = r; });
     await o.page.route(/Cesare-Borgia/, async route => { await gate; await route.abort(); });
     await o.page.evaluate(() => { const b = document.querySelector('.bk-band'), head = document.querySelector('#head').getBoundingClientRect().bottom; window.scrollBy(0, b.getBoundingClientRect().bottom - head + 200); });
     await o.page.waitForSelector('.bk-band img[src]', { timeout: 10000 });
     const at = () => o.page.evaluate(() => { const head = document.querySelector('#head').getBoundingClientRect().bottom, p = [...document.querySelectorAll('#text p.para')].find(e => e.getBoundingClientRect().top > head); return { id: p.id, top: p.getBoundingClientRect().top, band: document.querySelector('.bk-band').getBoundingClientRect().height }; });
+    await still(o.page, 10);
     const before = await at();
     release();
     await o.page.waitForFunction(() => document.querySelector('.bk-band').classList.contains('failed'), null, { timeout: 10000 });

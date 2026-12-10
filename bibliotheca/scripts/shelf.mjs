@@ -771,6 +771,11 @@ export const SHELF = [
       'Geo. I': 'Q130805', 'Geo. II': 'Q131981', 'Geo. III': 'Q127318', 'first Punic war': 'Q6286', 'second Punic war': 'Q6271',
       Hutchinson: 'Q1892842', 'Du Cange': 'Q442240', 'court of Rome': 'Q9592', Milan: 'Q153529',
       'mercantile system': 'Q162527', 'commercial system': 'Q162527', 'Commercial System': 'Q162527',
+      // The owner's decision of 10 December 2026 (WR-35): Smith's "system of natural liberty" (twice, c409-p51) is
+      // economic liberalism, one entry, with laissez-faire offered beside it on the Master Index page by a sourced "See
+      // also" (lake/scripts/relations.mjs). The phrase takes the two "liberty" tags inside it; "natural liberty" alone,
+      // elsewhere in the two volumes, keeps its "liberty" tag.
+      'system of natural liberty': 'Q729119',
       'agricultural systems': 'Q183244', Economists: 'Q183244', economists: 'Q183244', Stoics: 'Q48235', 'Peloponnesian war': 'Q33745',
       // The note "{See the Journal of Mr De Lange, in Bell's Travels}" (c409-p40): "Lange" is tagged, and the words
       // before it, left standing alone, are the note's, not a name.

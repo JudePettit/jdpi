@@ -30,6 +30,7 @@ import { schoolSelfTags } from './thinkers.mjs';
 import { applySourceLinks, readSourceLinks } from './source-links.mjs';
 import { beliefTags, branchTags, spans, living, floruitClaim, FLORUIT_NOTE } from './beliefs.mjs';
 import { indexNote } from './index-notes.mjs';
+import { applySeeAlso } from './relations.mjs';
 
 const here = fileURLToPath(new URL('.', import.meta.url));
 const jdpiDir = resolve(here, '../..');
@@ -508,6 +509,14 @@ if (offList.length) console.log(`${offList.length} political alignment statement
 // "Albert II"): a short name another entry also shows, or has as its label, is taken back, on every record written.
 const namesBack = uniqueNames(records);
 if (namesBack.length) console.log(`${namesBack.length} short names kept as labels, another entry being shown by them (${namesBack.slice(0, 8).join(', ')}${namesBack.length > 8 ? ', …' : ''})`);
+// "See also" between two entries, from the hand-kept, sourced table (relations.mjs SEE_ALSO; the owner's decision of 10
+// December 2026, WR-35): a final pass over every record about to be written, in a full build and in --only alike, so a
+// record --only keeps as committed (an entry that is only someone's related entry, as laissez-faire is) has it too. It
+// runs after onlyMerge's "no mentions and nobody's page relation" rule and adds no relation that rule reads, so it
+// keeps and drops nothing; a row whose entry the lake does not hold is named here and skipped.
+const seeAlso = applySeeAlso(records);
+console.log(`See also: ${seeAlso.on.length} entries (${seeAlso.on.join(', ') || 'none'})`);
+for (const s of seeAlso.skipped) console.log(`See also skipped: ${s}`);
 // A school's entry carries its own School value, also when it is in the lake only as a thinker's related entry
 // (thinkers.mjs schoolSelfTags), in a full build and in --only alike.
 const ownSchools = schoolSelfTags(records);

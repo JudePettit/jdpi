@@ -1458,6 +1458,29 @@ test('page: the Duchy of Milan appears in one place, Bibliotheca · Augmented Bo
   assert.deepEqual(errors, []);
 });
 
+// A relation kept by hand (lake/scripts/relations.mjs, WR-35): its Facts row links the other entry and names its source,
+// linked to the revision read; economic liberalism also links back.
+test('page: laissez-faire’s See also links economic liberalism and names its source; economic liberalism links back', BASE ? pageTest : { skip: 'set JDPI_URL to test the page' }, async t => {
+  const browser = await launch({ args: ['--mute-audio'] });
+  t.after(() => browser.close());
+  const page = await browser.newPage({ viewport: { width: 1300, height: 900 } });
+  const errors = [];
+  page.on('pageerror', e => errors.push(e.message));
+  const seeAlso = async q => {
+    await page.goto(`${BASE}/encyclopedia/index.html#${q}`, { waitUntil: 'domcontentloaded', timeout: 30000 });
+    await page.waitForSelector('#entity .ehead h2', { timeout: 30000 });
+    return page.$$eval('#entity .facts dt', dts => { const dt = dts.find(d => d.textContent === 'See also'); const dd = dt?.nextElementSibling;
+      return dd ? { text: dd.textContent, links: [...dd.querySelectorAll('a')].map(a => [a.textContent, a.getAttribute('href')]) } : null; });
+  };
+  const lf = await seeAlso('Q171990');
+  assert.ok(lf, 'laissez-faire has a See also row');
+  assert.deepEqual(lf.links, [['economic liberalism', '#Q729119'], ['“Laissez-faire”', 'https://en.wikipedia.org/w/index.php?title=Laissez-faire&oldid=1385566308']]);
+  assert.equal(lf.text, 'economic liberalism (Wikipedia, “Laissez-faire”, read 10 December 2026)');
+  const el = await seeAlso('Q729119');
+  assert.deepEqual(el?.links, [['laissez faire', '#Q171990'], ['“Economic liberalism”', 'https://en.wikipedia.org/w/index.php?title=Economic_liberalism&oldid=1388126769']]);
+  assert.deepEqual(errors, []);
+});
+
 // Month by Month's adapter (17 November 2026): every link it gives the Master Index opens the Marks tab at that mark.
 test('page: each Month by Month mention opens its mark at the top of the Marks tab, on a wide screen and a phone', BASE ? pageTest : { skip: 'set JDPI_URL to test the page' }, async () => {
   const mentions = ADAPTERS.monthly({ jdpiDir: ROOT });
@@ -2394,6 +2417,69 @@ test('committed lake: no entry holds a name ALIAS_DROP takes from it', async (t)
     if ((rows.get(q)?.[5] || []).some(n => String(n).toLowerCase() === alias.toLowerCase())) bad.push(`${q} row ${alias}`);
   }
   assert.deepEqual(bad, []);
+});
+
+// "See also" kept by hand (lake/scripts/relations.mjs SEE_ALSO; the owner's decision of 10 December 2026, WR-35): each
+// row sourced and dated, shown on both entries with its source, in a full build and in --only alike.
+test('relations: every See also row names its source, at a revision, read on a day; one pair today, laissez-faire and economic liberalism', async () => {
+  const { SEE_ALSO } = await import('../lake/scripts/relations.mjs');
+  const ok = (s, why, at) => {
+    assert.ok(s && s.title && Number.isInteger(s.revision) && s.revision > 0, `${at}: a title and a revision`);
+    assert.ok(new URL(s.url).searchParams.get('oldid') === String(s.revision), `${at}: the URL holds the revision read (${s.url})`);
+    assert.match(s.read, /^\d{4}-\d{2}-\d{2}$/, `${at}: the day read`);
+    assert.ok(String(why || '').length >= 40 && why.includes(s.title), `${at}: why, naming the source`);
+  };
+  for (const r of SEE_ALSO) {
+    assert.ok(QID.test(r.q) && QID.test(r.target) && r.q !== r.target, `${r.q} ${r.target}`);
+    ok(r.source, r.why, `${r.q} → ${r.target}`);
+    if (r.back) ok(r.back.source, r.back.why, `${r.target} → ${r.q}`);
+  }
+  const pairs = SEE_ALSO.map(r => [r.q, r.target].sort().join(' '));
+  assert.equal(new Set(pairs).size, pairs.length, 'one row per pair');
+  assert.deepEqual(SEE_ALSO.map(r => [r.q, r.target, r.source.url, r.back?.source.url]), [['Q171990', 'Q729119',
+    'https://en.wikipedia.org/w/index.php?title=Laissez-faire&oldid=1385566308', 'https://en.wikipedia.org/w/index.php?title=Economic_liberalism&oldid=1388126769']]);
+  assert.match(SEE_ALSO[0].why, /"it is synonymous with economic liberalism"/);
+  assert.match(SEE_ALSO[0].back.why, /"\[A\]t the center of classical liberal theory \[in Europe\] was the idea of laissez-faire"/);
+});
+
+test('relations: the pass puts each row on both entries with the source that names the other, made again each build; a row whose entry is missing is skipped', async () => {
+  const { applySeeAlso } = await import('../lake/scripts/relations.mjs');
+  const src = (title, n) => ({ title, url: `https://en.wikipedia.org/w/index.php?title=${title}&oldid=${n}`, revision: n, read: '2026-12-10' });
+  const rows = [{ q: 'Q1', target: 'Q2', source: src('One', 11), why: 'x', back: { source: src('Two', 22), why: 'y' } }, { q: 'Q3', target: 'Q9', source: src('Three', 33), why: 'z' }];
+  const records = new Map([['Q1', { q: 'Q1', label: 'one', rel: { Ideology: [['Q5', 'five']] } }], ['Q2', { q: 'Q2', label: 'two', rel: {} }],
+    ['Q3', { q: 'Q3', label: 'three', rel: { 'See also': [['Q4', 'stale']] }, relSrc: { 'See also': [['Q4', 'Old', 'u', '2026-01-01']] } }]]);
+  const r = applySeeAlso(records, rows);
+  assert.deepEqual(r.on.sort(), ['Q1', 'Q2']);
+  assert.deepEqual(r.skipped, ['Q3 and Q9: the lake holds no entry for Q9']);
+  assert.deepEqual(records.get('Q1').rel, { Ideology: [['Q5', 'five']], 'See also': [['Q2', 'two']] }, 'beside the relations Wikidata gives');
+  assert.deepEqual(records.get('Q1').relSrc, { 'See also': [['Q2', 'One', 'https://en.wikipedia.org/w/index.php?title=One&oldid=11', '2026-12-10']] });
+  assert.deepEqual(records.get('Q2').rel, { 'See also': [['Q1', 'one']] });
+  assert.deepEqual(records.get('Q2').relSrc, { 'See also': [['Q1', 'Two', 'https://en.wikipedia.org/w/index.php?title=Two&oldid=22', '2026-12-10']] }, 'the inverse cites the source that names the other');
+  assert.deepEqual([records.get('Q3').rel, records.get('Q3').relSrc], [{}, undefined], 'a See also the table no longer holds goes');
+  const once = JSON.stringify([...records]);
+  applySeeAlso(records, rows);
+  assert.equal(JSON.stringify([...records]), once, 'made again, not added twice');
+  // The build runs it over the records it writes, after --only's merge and its "no mentions and nobody's page relation"
+  // rule, which reads PAGE_RELATIONS only.
+  const build = text('lake/scripts/build.mjs');
+  assert.ok(build.indexOf('const seeAlso = applySeeAlso(records);') > build.indexOf('const records = only ? only.out'), 'a final pass over the records');
+  assert.ok(!constant('lake/scripts/build.mjs', 'REL')['See also'] && !Object.values(constant('lake/scripts/build.mjs', 'REL')).includes('See also'), 'no Wikidata relation is named See also');
+});
+
+test('committed lake: each See also row is on both its entries, naming the other and its source; neither entry is dropped', async () => {
+  const { SEE_ALSO, seeAlsoPairs } = await import('../lake/scripts/relations.mjs');
+  const recs = lakeRecords(), rows = new Set(read('lake/data/index.json').rows.map(r => r[0]));
+  for (const r of SEE_ALSO) for (const q of [r.q, r.target]) assert.ok(recs.has(q) && rows.has(q), `${q} is in the lake and its index`);
+  for (const { q, other, source } of seeAlsoPairs()) {
+    const r = recs.get(q);
+    assert.deepEqual(r.rel['See also'], [[other, recs.get(other).label]], `${q} See also ${other}`);
+    assert.deepEqual(r.relSrc?.['See also'], [[other, source.title, source.url, source.read]], `${q}: the source beside it`);
+  }
+  // No other record carries a See also.
+  assert.deepEqual([...recs.values()].filter(r => r.rel?.['See also'] || r.relSrc).map(r => r.q).sort(), [...new Set(SEE_ALSO.flatMap(r => [r.q, r.target]))].sort());
+  // Laissez-faire is held as the Ideology of other entries (not by the See also); economic liberalism by Smith's phrase.
+  assert.ok([...recs.values()].some(r => (r.rel?.Ideology || []).some(([x]) => x === 'Q171990')), 'laissez-faire is some entry’s Ideology');
+  assert.match(recs.get('Q729119').mentions.find(m => m.m === 'neo-classic' && m.u.includes('book=wealth-of-nations-2'))?.c || '', /, 2 times, as system of natural liberty$/);
 });
 
 // C. The small points: Wikidata's multilingual aliases by rule, not by hand; Montesquieu's label pinned.

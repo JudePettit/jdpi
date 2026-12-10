@@ -463,7 +463,12 @@ async function renderEntity(q) {
   // shown as the source's words with their notes, never as a position (lake/scripts/positions.mjs unfiledAlignments).
   if (e.pa?.length) factRows.push(`<dt>Political alignment</dt><dd>${e.pa.map(([w, n]) => `${esc(w)} <small class="tnote">${esc(n)}; filed under none of the five positions</small>`).join('<br>')}</dd>`);
   if (e.lr) factRows.push(`<dt>Left–right score</dt><dd>${esc(lrText(e.lr.v))} <small class="tnote">${esc(e.lr.src)}; a fixed figure, not filed under a position</small></dd>`);
-  const relRows = Object.entries(e.rel).map(([k, list]) => `<dt>${esc(k)}</dt><dd>${list.map(([rq, l, span]) => (byQid.has(rq) ? `<a href="#${rq}">${esc(l)}</a>` : esc(l)) + (span ? ` (${esc(span)})` : '')).join(', ')}</dd>`);
+  // A relation kept by hand ("See also", lake/scripts/relations.mjs) names its source beside it (e.relSrc: the other
+  // entry, the source's title, its address at the revision read, the day read), linked to that revision.
+  const relSrcOf = (k, rq) => { const s = (e.relSrc?.[k] || []).find(([x]) => x === rq);
+    const where = s && (/(^|\.)wikipedia\.org$/.test(new URL(s[2]).hostname) ? 'Wikipedia' : new URL(s[2]).hostname);
+    return s ? ` <small class="tnote">(${esc(where)}, <a href="${esc(s[2])}" target="_blank" rel="noreferrer">“${esc(s[1])}”</a>, read ${esc(fmtDate(s[3]))})</small>` : ''; };
+  const relRows = Object.entries(e.rel).map(([k, list]) => `<dt>${esc(k)}</dt><dd>${list.map(([rq, l, span]) => (byQid.has(rq) ? `<a href="#${rq}">${esc(l)}</a>` : esc(l)) + (span ? ` (${esc(span)})` : '') + relSrcOf(k, rq)).join(', ')}</dd>`);
   // Appearances by module, then submodule (registry.json's names), then each place the submodule gives: the book, the
   // war, the country, the film, the lesson. Long lists open in a pop-out.
   const groups = new Map();

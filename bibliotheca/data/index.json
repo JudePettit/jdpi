@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T16:07:17.754Z",
+ "generated": "2026-12-10T22:13:34.375Z",
  "books": [
   {
    "slug": "the-prince",
@@ -250,8 +250,8 @@
    "words": 291958,
    "chapters": 130,
    "paragraphs": 3210,
-   "terms": 441,
-   "generated": "2026-12-05T01:11:16.522Z"
+   "terms": 2201,
+   "generated": "2026-12-10T22:13:33.989Z"
   },
   {
    "slug": "communist-manifesto",

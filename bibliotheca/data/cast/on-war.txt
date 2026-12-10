@@ -1,0 +1,1274 @@
+On War: the cast — 823 names the lake does not know, seen at least once (Wikidata: 0 requests, 5962 answers from the cache)
+  resolved 401 into 345 records: 331 auto (fed to the lake), 14 review (fed once a human flips them); 334 unresolved; 88 skipped by the overrides
+  threshold 0.75; 441 overrides; era 1792–1815, names bound to 1832 (1832 for a name only a note uses)
+
+Auto: fed to the lake: 331
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.80  Q517       person       1769–1821   Buonaparte (169)                                Napoleon — French military leader, French Emperor 1804–1814 and again in 1815 (1769–1821)
+  0.92  Q649       place                    Moscow (55)                                     Moscow — capital and most populous city of Russia
+  0.62  Q93365     person       1705–1766   Daun (36) + Field Marshal Daun, Field-Marshal   Leopold Joseph von Daun — Austrian marshal
+  0.81  Q153522    person       1742–1819   Blücher (35)                                    Gebhard Leberecht von Blücher — Prussian field marshal (1742–1819)
+  0.78  Q76430     person       1780–1831   Clausewitz (28) + General Carl Von Clausewitz,  Carl von Clausewitz — German-Prussian general and military theorist (1780–1831)
+  0.79  Q42585     polity       1198–1918   Bohemia (20)                                    Kingdom of Bohemia — monarchy in Central Europe, predecessor of modern Czechia
+  0.72  Q163755    person       1771–1820   Schwartzenberg (19) + Prince Schwartzenberg, S  Karl Philipp, Prince of Schwarzenberg — Austrian field marshal (1771–1820)
+  0.94  Q1731      place        1206–       Dresden (18)                                    Dresden — capital city of the Free State of Saxony in Germany
+  0.84  Q1678      place                    Saale (17) + Saal                               Saale — river in Germany
+  0.67  Q1799      place        1214–       Breslau (14)                                    Wrocław — city in the Lower Silesian Voivodeship, southwestern Poland, and historical capital of S
+  0.93  Q2337      place        863–        Smolensk (12)                                   Smolensk — city and administrative center of Smolensk Oblast in central Russia
+  0.74  Q303216    person       1611–1675   Turenne (11)                                    Henri de la Tour d'Auvergne, Vicomte de Turenne — French nobleman, general, Marshal of France
+  0.60  Q65432     person       1759–1830   York (10) + General York                        Ludwig Yorck von Wartenburg — Prussian field marshal (1759-1830)
+  0.74  Q954610    place                    Drissa (9)                                      Vyerkhnyadzvinsk — city in Belarus
+  0.79  Q1644      place                    Elbe (9)                                        Elbe — major river in Central Europe
+  0.83  Q5622      place                    Niemen (9)                                      Neman — river in eastern Europe
+  0.86  Q6477      place                    Pirna (9)                                       Pirna — town in the Free State of Saxony, Germany
+  0.88  Q48314     battle       1815–       Waterloo (9) + Belle-Alliance, Belle Alliance   Battle of Waterloo — 1815 battle during the War of the Seventh Coalition
+  0.74  Q432580    person       1768–1843   Wittgenstein (9) + Count Wittgenstein, General  Peter, 1st Prince of Sayn-Wittgenstein-Ludwigsburg — Russian army officer in the Napoleonic wars (
+  0.80  Q134114    battle       1805–       Austerlitz (8)                                  Battle of Austerlitz — 1805 battle during the War of the Third Coalition
+  0.50  Q695925    battle       1758–       Hochkirch (8)                                   Battle of Hochkirch — 1758 battle of the Third Silesian War
+  0.58  Q440276    person       1717–1790   Laudon (8) + General Laudon                     Ernst Gideon von Laudon — Austrian general (1717–1790)
+  0.91  Q81137     polity       1017–       Olmütz (8)                                      Olomouc — city in Czechia
+  0.61  Q170340    person       1755–1813   Scharnhorst (8) + General Scharnhorst           Gerhard von Scharnhorst — Prussian general, reformer and freedom fighter (1755-1813)
+  0.75  Q84201     person       1771–1847   Archduke (7) + Archduke Charles                 Archduke Charles, Duke of Teschen — Archduke of Austria (1771-1847)
+  0.53  Q58773     person       1735–1806   Brunswick (7)                                   Charles William Ferdinand, Duke of Brunswick-Wolfenbüttel — Prince of Brunswick-Wolfenbüttel and D
+  0.58  Q310837    person       1621–1686   Condé (7)                                       Louis, Grand Condé — Prince of the Condé branch of the House of Bourbon, French general and famous
+  0.46  Q219110    place                    Landshut (7)                                    Kamienna Góra — town in Kamienna Góra County, Lower Silesian Voivodeship in south-western Poland
+  0.48  Q695314    battle       1745–       Soor (7) + Sohr                                 Battle of Soor — 1745 battle
+  0.60  Q105781    person       1737–1807   Tempelhof (7) + Templehof                       Georg Friedrich von Tempelhoff — German mathematician and historian (1737-1807)
+  0.81  Q187843    place                    Vosges (7)                                      Vosges Mountains — medium mountain range in France
+  0.57  Q63023     person       1755–1816   Bulow (6) + Bülow, General Bulow                Friedrich Wilhelm Bülow von Dennewitz — Prussian general, composer and freedom fighter (1755-1816)
+  0.67  Q57180     person       1795–1861   Crown Prince (6)                                Frederick William IV of Prussia — King of Prussia (1795–1861)
+  0.59  Q152428    person       1663–1736   Eugene (6)                                      Eugene of Savoy — prince of the house of Savoy, then commander in chief of the armies of the Holy 
+  0.69  Q150907    place                    Franconia (6)                                   Franconia — region in the south of Germany
+  0.64  Q313435    battle       1757–       Leuthen (6)                                     Battle of Leuthen — 1757 battle of the Seven Years' War
+  0.87  Q298784    person       1765–1840   Macdonald (6)                                   Étienne Jacques Joseph Alexandre Macdonald — Marshal of France (1765-1840)
+  0.82  Q917319    place                    Torres Vedras (6)                               Torres Vedras — municipality in Lisboa District, Portugal
+  0.62  Q216       place        1201–       Wilna (6)                                       Vilnius — capital and largest city of Lithuania
+  0.59  Q67913     person       1770–1848   Ziethen (6) + General Ziethen                   Hans Ernst Karl, Graf von Zieten — Field Marshal of Prussia (1770-1848)
+  0.50  Q170265    battle       1813–1813   Bautzen (5)                                     Battle of Bautzen — 1813 battle during the War of the Sixth Coalition
+  0.64  Q239260    person       1765–1812   Bragathion (5) + Bagration                      Pyotr Bagration — General of the Imperial Russian Army (1765–1812)
+  0.57  Q329534    battle       1813–       Gorschen (5) + Gross-gorschen, Grosz Gorchen,   Battle of Lützen — 1813 battle during the War of the Sixth Coalition
+  0.54  Q696782    person       1746–1818   Hohenlohe (5) + Prince Hohenlohe                Frederick Louis, Prince of Hohenlohe-Ingelfingen — German general (1746–1818)
+  0.55  Q127299    battle       1757–       Kollin (5) + Battle of Kollen                   Battle of Kolín — 1757 battle of the Third Silesian War
+  0.49  Q426026    battle       1814–1814   Laon (5)                                        Battle of Laon — 1814 battle during the War of the Sixth Coalition
+  0.65  Q111990    person       1725–1801   Lascy (5)                                       Franz Moritz von Lacy — Austrian field marshal (1725-1801)
+  0.76  Q6247      place                    Mantua (5)                                      Mantua — Italian comune and city
+  0.53  Q84477     person       1758–1827   Massenbach (5) + Colonel Massenbach             Christian Karl August Ludwig von Massenbach — German soldier and mathematician (1758-1827)
+  0.70  Q112009    person       1729–1806   Melas (5) + Mela                                Michael von Melas — Austrian general
+  0.52  Q467777    battle       1809–1809   Wagram (5)                                      Battle of Wagram — 1809 battle during the War of the Fifth Coalition
+  0.66  Q102217    place        974–        Witepsk (5) + Witebsk                           Vitebsk — city in Belarus
+  0.85  Q860109    organisation 1792–1801   Army of Italy (4)                               Army of Italy — field army of the French Revolutionary Army
+  0.59  Q157632    person       1761–1818   Barclay (4) + General Barclay                   Michael Andreas Barclay de Tolly — Baltic German general (1761-1818)
+  0.68  Q207927    place                    Beresina (4)                                    Berezina — river in Belarus
+  0.48  Q763551    battle       1814–       Brienne (4)                                     Battle of Brienne — 1814 battle during the War of the Sixth Coalition
+  0.61  Q219817    null         1795–1799   Directory (4) + French Directory                French Directory — five-member executive committee of Revolutionary France (1795-1799)
+  0.50  Q241108    battle       1807–       Friedland (4)                                   Battle of Friedland — 1807 battle during the War of the Fourth Coalition
+  0.62  Q72748     person       1789–1868   General Brandt (4)                              Heinrich von Brandt — German general
+  0.75  Q6938      place                    Hof (4)                                         Hof — town in Bavaria, Germany
+  0.62  Q688448    battle       1745–       Hohenfriedberg (4)                              Battle of Hohenfriedberg — 1745 battle
+  0.61  Q1085401   battle       1813–       Katzbach (4) + Katsbach                         Battle of Katzbach — 1813 battle during the War of the Sixth Coalition
+  0.49  Q855429    battle       1815–       Ligny (4)                                       Battle of Ligny — 1815 battle during the War of the Seventh Coalition
+  0.73  Q1469      place                    Loire (4)                                       Loire — longest river in France
+  0.47  Q357136    person       1628–1695   Luxemburg (4)                                   François-Henri de Montmorency, duc de Luxembourg — French general (1628-1695)
+  0.80  Q312676    person       1774–1852   Marmont (4)                                     Auguste de Marmont — French General, nobleman and Marshal of France (1774-1852)
+  0.64  Q165519    person       1760–1831   Marshal Gneisenau (4) + Field-Marshal Count Gn  August Neidhardt von Gneisenau — Prussian field marshal (1760-1831)
+  0.46  Q699758    battle       1759–       Maxen (4)                                       Battle of Maxen — 1759 battle
+  0.59  Q815721    place                    Neiss (4) + Neisse                              Nysa — city of Poland
+  0.63  Q50993     person       1726–1802   Prince Henry (4)                                Prince Heinrich of Prussia — Prince of Prussia (1726-1802)
+  0.48  Q573972    battle       1757–       Rosbach (4)                                     Battle of Rossbach — 1757 battle
+  0.64  Q1078222   organisation 1721–1917   Russian Army (4)                                Imperial Russian Army — land armed force of the Russian Empire
+  0.78  Q387396    place        1200–       Schwednitz (4) + Schweidnitz                    Świdnica — city and urban gmina of Poland
+  0.57  Q650226    place                    Sombreff (4)                                    Sombreffe — municipality in Wallonia, Belgium
+  0.65  Q159072    battle       1805–1805   Ulm (4)                                         Battle of Ulm — 1805 battle during the War of the Third Coalition
+  0.79  Q131691    person       1769–1852   Wellington (4)                                  Arthur Wellesley, 1st Duke of Wellington — British Field Marshal, Prime Minister of the United Kin
+  0.81  Q8614      place        1815–       Westphalia (4)                                  Westphalia — region in Germany
+  0.90  Q2749      place        15 BC–      Augsburg (3)                                    Augsburg — city in Bavaria, Germany
+  0.29  Q206752    null         1797–       Campo Formio (3)                                Treaty of Campo Formio — Closing treaty of the War of the First Coalition
+  0.78  Q456490    place                    Ciney (3)                                       Ciney — municipality in Wallonia, Belgium
+  0.84  Q110011    place        1000–       Colberg (3)                                     Kołobrzeg — city and urban gmina of Poland
+  0.57  Q274545    person       –203 BC     Fabius (3) + Fabius Cunctator                   Quintus Fabius Maximus Verrucosus — Roman statesman and general (c. 280 – 203 BC)
+  0.59  Q92221     person       1757–1826   General Phul (3)                                Karl Ludwig von Phull — German general (1757-1826)
+  0.61  Q76109     person       1754–1823   General Rüchel (3) + Ruchel, Ruechel            Ernst von Rüchel — German general
+  0.52  Q657406    battle       1745–       Hennersdorf (3) + Katholisch Hennersdorf        Battle of Hennersdorf — 1745 battle
+  0.54  Q695325    battle       1745–       Kealteldorf (3) + Kesseldorf, Kesselsdorf       Battle of Kesselsdorf — battle of Kingdom of Prussia and the combined forces of the Archduchy of A
+  0.87  Q1899      place        482–        Kiew (3)                                        Kyiv — capital and largest city of Ukraine
+  0.57  Q701139    battle       1760–       Leignitz (3) + Liegnitz                         Battle of Liegnitz — 1760 Prussian victory over Austrian army in the Seven Years' War
+  0.80  Q3992      place        800–        Liége (3)                                       Liège — city of the province of Liège within the region of Wallonia, in Belgium, Europe
+  0.74  Q32530     place                    Lusatia (3)                                     Lusatia — historical region in Central Europe
+  0.68  Q41983     place                    Marne (3)                                       Marne — river in France
+  0.72  Q44205     person       1800–1891   Moltke (3)                                      Helmuth von Moltke the Elder — German Field Marshal (1800–1891)
+  0.45  Q976655    battle       1814–       Montereau (3)                                   Battle of Montereau — 1814 battle during the War of the Sixth Coalition
+  0.46  Q745543    battle       1814–       Montmirail (3)                                  Battle of Montmirail — 1814 battle during the War of the Sixth Coalition
+  0.81  Q43266     place                    Moravia (3)                                     Moravia — historical land in the Czech Republic
+  0.56  Q333806    person       1763–1813   Moreau (3)                                      Jean Victor Marie Moreau — French General (1763–1813)
+  0.62  Q935       person       1642–1727   Newton (3)                                      Isaac Newton — English mathematician and physicist (1642–1727)
+  0.60  Q156373    person       1767–1847   Oudinot (3)                                     Nicolas Oudinot — Marshal of France (1767-1847)
+  0.52  Q978018    place                    Schmotseifen (3)                                Pławna Górna — village of Poland
+  0.74  Q46519     place                    South Germany (3)                               Southern Germany — geographic region in Germany
+  0.75  Q1237299   place                    South of France (3)                             Southern France — region of France
+  0.66  Q11812551  place                    Swabia (3)                                      Swabia — cultural, historic and linguistic region of Germany
+  0.56  Q2065064   person       1767–1849   Tschitschagow (3) + Tschitschagof               Pavel Chichagov — Russian admiral
+  0.73  Q153809    place        1140–       Tyrol (3)                                       Tyrol — region across the Alps
+  0.68  Q163795    place                    Valenciennes (3)                                Valenciennes — French commune in Nord, Hauts-de-France
+  0.46  Q158654    person       1653–1734   Villars (3)                                     Claude Louis Hector de Villars — Marshal General of France
+  0.61  Q1333965   polity       1796–1925   Volhynia (3)                                    Volhynian Governorate — governorate of the Russian Empire
+  0.63  Q81518     person       1811–1888   Bazaine (2)                                     François Achille Bazaine — French general (1811-1888)
+  0.70  Q52927     person       1763–1844   Bernadotte (2)                                  Charles XIV John of Sweden — King of Sweden and Norway between 1818–1844. Prince of Ponte Corvo 18
+  0.48  Q47135     place                    Chalons (2)                                     Châlons-en-Champagne — commune in Marne, France
+  0.60  Q3103683   person       1783–1848   Chambray (2)                                    Georges de Chambray — French soldier and officer (1783-1848)
+  0.79  Q81046     place                    Charleroi (2)                                   Charleroi — city in Wallonia, Belgium
+  0.62  Q158778    person       1770–1823   Davoust (2)                                     Louis-Nicolas Davout — Marshal of France (1770–1823)
+  0.77  Q212959    place                    Denain (2)                                      Denain — commune in Nord, France
+  0.44  Q647827    battle       1813–       Dennewitz (2)                                   Battle of Dennewitz — 1813 battle during the War of the Sixth Coalition
+  0.57  Q331725    battle       1758–       Domstädtel (2)                                  Battle of Domstadtl — 1758 battle between the Habsburg Monarchy and the Kingdom of Prussia
+  0.60  Q215480    person       1721–1792   Duke Ferdinand (2)                              Duke Ferdinand of Brunswick-Wolfenbüttel — German general (1721–1792)
+  0.76  Q152727    person       1620–1688   Elector (2) + Great Elector                     Frederick William of Brandenburg — Elector of Brandenburg and Duke of Prussia
+  0.65  Q1729      polity       742–        Erfurth (2)                                     Erfurt — capital city of the German federal state of Thuringia
+  0.78  Q183104    place        1218–       Feldkirch (2)                                   Feldkirch — urban municipality in the Feldkirch District, Vorarlberg, Austria
+  0.41  Q587269    person       1648–1711   Feuquieres (2)                                  Antoine de Pas de Feuquières — French writer and military general (1648-1711)
+  0.41  Q72350     person       1718–1766   Fink (2)                                        Friedrich August von Finck — German general (1718–1766)
+  0.48  Q554431    person       1698–1774   Fouqué (2)                                      Heinrich August de la Motte Fouqué — German general (1698-1774)
+  0.51  Q1794      place        100–        Frankfort (2)                                   Frankfurt — most populated city of Hesse, Germany
+  0.76  Q1076619   organisation             French Army (2)                                 French Army — land warfare branch of France's military
+  0.60  Q703307    person       1785–1831   General Diebitsch (2)                           Hans Karl von Diebitsch — Russian general (1785-1831)
+  0.55  Q70858     person       1765–1824   General Thielman (2) + Thielman                 Johann von Thielmann — Saxon soldier of the Napoleonic Wars
+  0.52  Q72388     person       1712–1782   General Wedel (2) + Wedel                       Carl Heinrich von Wedel — Prussian general (1712-1782)
+  0.58  Q873972    person       1746–1821   Gravert (2) + Grawert                           Julius von Grawert — German general (1746-1821)
+  0.44  Q543994    battle       1813–       Hanau (2)                                       Battle of Hanau — 1813 battle during the War of the Sixth Coalition
+  0.61  Q1255813   person       1766–1819   Kiesewetter (2)                                 Johann Gottfried Carl Christian Kiesewetter — German philosopher (1766-1819)
+  0.45  Q48253     battle       1813–1813   Kulm (2)                                        Battle of Kulm — 1813 battle during the War of the Sixth Coalition
+  0.59  Q170400    battle       1759–       Kunersdorf (2)                                  Battle of Kunersdorf — 1759 battle of the Seven Years' War
+  0.50  Q632808    place                    Landreci (2) + Landrecy                         Landrecies — commune in Nord, France
+  0.48  Q661908    null                     Landwehr (2)                                    Landwehr — German language term used in referring to certain national armies or militias found in 
+  0.73  Q203293    place                    Langres (2)                                     Langres — commune in Haute-Marne, France
+  0.62  Q1606988   person       1720–1783   Lloyd (2)                                       Henry Lloyd — Welsh army officer and military writer (1720–1783)
+  0.77  Q7742      person       1638–1715   Louis (2) + Louis the Fourteenth                Louis XIV of France — King of France and Navarre from 1643 to 1715 (1638-1715)
+  0.76  Q1733      polity                   Magdeburg (2)                                   Magdeburg — capital city of the German state of Saxony-Anhalt
+  0.41  Q1670      place                    Maine (2)                                       Main — right tributary of Rhine river in Germany
+  0.69  Q2119      place                    Manheim (2) + Mannheim                          Mannheim — city in Karlsruhe Government Region, Baden-Württemberg, Germany
+  0.36  Q913821    battle       1645–       Mariendal (2) + Mergentheim                     Battle of Herbsthausen — 1645 battle of the Thirty Years War
+  0.46  Q153803    person       1650–1722   Marlborough (2)                                 John Churchill, 1st Duke of Marlborough — English soldier and statesman (1650-1722)
+  0.54  Q242609    person       1758–1817   Massena (2)                                     André Masséna — French military commander during the Revolutionary and Napoleonic Wars (1758-1817)
+  0.85  Q1720      place        12 BC–      Mayence (2)                                     Mainz — capital of the federal state Rhineland-Palatinate, Germany
+  0.59  Q78802     person       1736–1818   Minister Thugut (2)                             Johann Amadeus Francis de Paula, Baron of Thugut — Austrian noble
+  0.58  Q663435    battle       1741–       Mollwitz (2)                                    Battle of Mollwitz — 1741 battle
+  0.55  Q151173    person       1767–1815   Murat (2)                                       Joachim Murat — Grand Duke of Berg and Cleves, The king of Naples (1767-1815)
+  0.27  Q213214    null                     Perekop (2)                                     Isthmus of Perekop — isthmus in Ukraine
+  0.42  Q268       place                    Posen (2)                                       Poznań — capital of the Greater Poland Voivodeship in west-central Poland
+  0.58  Q158232    person       1712–1780   Prince Charles (2)                              Prince Charles Alexander of Lorraine — Austrian general (1712-1780)
+  0.40  Q337960    battle       1809–       Ratisbon (2) + Ratisbonne                       Battle of Ratisbon — 1809 battle of the War of the Fifth Coalition
+  0.60  Q251103    person       1771–1814   Regmer (2)                                      Jean Reynier — French general (1771-1814)
+  0.85  Q22670     person       1759–1805   Schiller (2)                                    Friedrich Schiller — German playwright, poet, philosopher and historian (1759–1805)
+  0.72  Q1471      place                    Seine (2)                                       Seine — river in France
+  0.66  Q580447    polity       1180–1918   Styria (2)                                      Duchy of Styria — former state of the Holy Roman Empire and one-time crown land of Austria-Hungary
+  0.76  Q747929    place                    Tagliamento (2)                                 Tagliamento — river in Italy
+  0.43  Q688802    battle       1760–       Torgau (2)                                      Battle of Torgau — battle of "Seven Years War"
+  0.56  Q2621718   person       1752–1819   Tormasoff (2) + Tormassow                       Alexander Tormasov — Russian general
+  0.76  Q7943      place                    Upper Lusatia (2)                               Upper Lusatia — historical region in Germany and Poland
+  0.62  Q506328    person       1770–1830   Vandamme (2)                                    Dominique Vandamme — French general (1770-1830)
+  0.76  Q548       place                    Vistula (2)                                     Vistula — river in East-Central Europe
+  0.78  Q1650      place                    Weser (2)                                       Weser — river in north-western Germany
+  0.73  Q457865    place                    Züllichau (2)                                   Sulechów — city of Poland
+  0.82  Q228655    place        –1932       Zuyder Zee (2)                                  Zuiderzee — former bay of the North Sea in the Netherlands, now a separate inland sea or artificia
+  0.74  Q13696     place                    Adige (1)                                       Adige — river in northern Italy
+  0.58  Q1967803   place                    Aller (1)                                       Aller — river in Germany, tributary of the Weser
+  0.56  Q608030    person       1735–1810   Alvinzi (1)                                     József Alvinczi — soldier in the Habsburg Army and Field Marshal of the Austrian Empire
+  0.41  Q776552    battle       1814–1814   Arcis (1)                                       Battle of Arcis-sur-Aube — 1814 battle during the War of the Sixth Coalition
+  0.80  Q185790    person                   Arjuna (1)                                      Arjuna — central character of Indian epic Mahabharata
+  0.57  Q541626    battle       1809–1809   Aspern (1)                                      Battle of Aspern-Essling — 1809 battle during the War of the Fifth Coalition
+  0.58  Q548466    place                    Aube (1)                                        Aube — river in France
+  0.71  Q167600    place                    Auxerre (1)                                     Auxerre — prefecture and commune in Bourgogne-Franche-Comté, France
+  0.41  Q1277480   person       1763–1839   Bassano (1)                                     Hugues-Bernard Maret, duc de Bassano — French statesman and journalist (1763-1839)
+  0.48  Q563424    person       1725–1819   Beaulieu (1)                                    Johann Peter Beaulieu — Walloon military officer (1725–1819)
+  0.48  Q698430    person       1756–1845   Bellegarde (1)                                  Heinrich Joseph Johann von Bellegarde — Austrian marshal (1756-1845)
+  0.51  Q78563     person       1804–1881   Benedek (1)                                     Ludwig von Benedek — Austrian marshall (1804-1881)
+  0.41  Q154635    battle       1704–       Blenheim (1)                                    Battle of Blenheim — 1704 major battle of the War of the Spanish Succession
+  0.52  Q207294    place        1387–       Bobruisk (1)                                    Babruysk — city in Belarus
+  0.73  Q632348    place                    Bouchain (1)                                    Bouchain — commune in Nord, France
+  0.58  Q525632    place                    Burg (1)                                        Burg — municipality in Saxony-Anhalt, Germany
+  0.52  Q321192    person       1694–1767   Butturlin (1)                                   Alexander Buturlin — Russian general and courtier (1694-1767)
+  0.71  Q181285    place                    Cambray (1)                                     Cambrai — commune in Nord, France
+  0.52  Q310767    person       1753–1823   Carnot (1)                                      Lazare Carnot — French political, engineering and mathematical figure (1753–1823)
+  0.60  Q1048      person       100 BC–44 BC Cesar (1)                                       Julius Caesar — Roman general and dictator
+  0.42  Q642517    battle       1814–       Champ-Aubert (1)                                Battle of Champaubert — 1814 battle during the War of the Sixth Coalition
+  0.71  Q52934     person       1682–1718   Charles the Twelfth (1)                         Carl XII of Sweden — The fifth and last emperor of Sweden (1697–1718)
+  0.47  Q289149    person       1719–1785   Choiseul (1)                                    Étienne François, duc de Choiseul — French general, diplomat and statesman (1719–1785)
+  0.63  Q3104      place                    Coblenz (1)                                     Koblenz — German city on the banks of the Rhine and of the Moselle
+  0.64  Q7835      place                    Crimea (1)                                      Crimea — Eastern European peninsula, in the Black Sea and Sea of Azov, disputed between Ukraine (d
+  0.58  Q170398    person       1781–1864   Crown Prince of Wartemberg (1)                  Wilhelm I of Württemberg — king of Württemberg
+  0.54  Q688504    battle       1742–       Czaslau (1)                                     Battle of Chotusitz — 1742 battle
+  0.55  Q1373441   person       1786–1857   Cznernitschef (1)                               Alexander Ivanovich Chernyshev — Russian general, diplomat and statesman (1786-1857)
+  0.43  Q1085211   person       1702–1762   Dohna (1)                                       Christoph von Dohna-Schlodien — German military personnel (1702-1762)
+  0.56  Q819181    place                    Dornburg (1)                                    Dornburg-Camburg — municipality of Germany
+  0.56  Q699665    battle       1805–       Dürrenstein (1)                                 Battle of Dürenstein — 1805 battle during the War of the Third Coalition
+  0.51  Q15987     place                    Duttlingen (1)                                  Tuttlingen — city in Baden-Württemberg, Germany
+  0.37  Q8197      place                    Dwina (1)                                       Daugava — river in Latvia, Belarus and Russia
+  0.64  Q10965     place                    Ebro (1)                                        Ebro — river in Spain
+  0.42  Q44729     place                    Elster (1)                                      White Elster — river in the Czech Republic and Germany, tributary of the Saale
+  0.45  Q130834    person       1768–1835   Emperor Francis (1)                             Francis II, Holy Roman Emperor — also known as Francis I, Emperor of Austria (1768-1835)
+  0.72  Q290418    place                    Etoges (1)                                      Étoges — commune in Marne, France
+  0.32  Q989527    place                    Eule (1)                                        Wielka Sowa — mountain in Owl Mountains
+  0.43  Q331347    battle       1807–1807   Eylau (1)                                       Battle of Eylau — 1807 battle during the War of the Fourth Coalition
+  0.48  Q312903    person       1545–1592   Farnese (1)                                     Alexander Farnese, Duke of Parma — duke of Parma and Piacenza, lived (1545-1592); duke of Castro, 
+  0.83  Q16394     place        –2015       Franche-Comte (1)                               Franche-Comté — cultural and historical region of France
+  0.38  Q677892    battle       1762–       Freiberg (1)                                    Battle of Freiberg — battle in 1762 in Germany
+  0.75  Q38060     polity                   Gaul (1)                                        Gaul — historical region of Western Europe inhabited by Celtic tribes
+  0.54  Q73253     person       1737–1818   General Kalkreuth (1)                           Friedrich Adolf, Count von Kalckreuth — German general
+  0.55  Q66808     person       1724–1816   General Mollendorf (1)                          Wichard Joachim Heinrich von Möllendorf — Generalfeldmarschall of the Kingdom of Prussia
+  0.52  Q896755    person       1609–1650   General Ranzan (1)                              Josias von Rantzou — Danish military, marshal of France
+  0.36  Q144242    null         1810–1914   General War School (1)                          Prussian Military Academy — school
+  0.70  Q284604    place                    Glatz (1)                                       Kłodzko — city and urban gmina of Poland
+  0.70  Q66013     place                    Glogau (1)                                      Głogów — city and urban gmina in the Lower Silesian Voivodeship, Poland
+  0.61  Q65591     person       1816–1880   Goeben (1)                                      August Karl von Goeben — Prussian general (1816-1880)
+  0.39  Q541647    battle       1813–       Goehrde (1)                                     Battle of the Göhrde — 1813 battle during the War of the Sixth Coalition
+  0.54  Q161899    place                    Goldberg (1)                                    Złotoryja — city in Lower Silesian Voivodeship in southwestern Poland
+  0.80  Q192785    person       1100 BC–1023 BC Goliath (1)                                     Goliath — giant Philistine warrior
+  0.70  Q244327    place                    Gorcum (1)                                      Gorinchem — Dutch municipality in South Holland
+  0.58  Q504721    organisation 1804–1815   Grand Army (1)                                  Grande Armée — Field Army of the French Imperial Army during the Napoleonic Wars
+  0.61  Q749       place                    Groningen (1)                                   Groningen — capital city of the province of Groningen, the Netherlands
+  0.43  Q339052    battle       1813–       Gross Beeren (1)                                Battle of Großbeeren — 1813 battle during the War of the Sixth Coalition
+  0.64  Q333821    person       1766–1847   Grouchy (1)                                     Emmanuel de Grouchy, Marquis de Grouchy — French general and marshal (1766-1847)
+  0.66  Q20135     polity       1806–1918   Hesse (1)                                       Grand Duchy of Hesse — member state of the German Confederation & the German Empire (1806–1918)
+  0.64  Q367042    person       1768–1797   Hoche (1)                                       Lazare Hoche — French general (1768–1797)
+  0.42  Q705813    battle       1800–       Hohenlinden (1)                                 Battle of Hohenlinden — 1800 battle during the War of the Second Coalition
+  0.70  Q184366    person       1825–1895   Huxley (1)                                      Thomas Henry Huxley — British biologist and comparative anatomist (1825–1895)
+  0.53  Q686601    person       1616–1690   Imperial General Bournonville (1)               Alexander von Bournonville — Flemish noble and general (1616-1690)
+  0.71  Q4394526   place                    International Law (1)                           international law — regulations governing international relations
+  0.50  Q151087    person       1784–1860   Jerome (1)                                      Jérôme Bonaparte — Napoleon I's brother (1784–1860)
+  0.64  Q115652    person       1779–1869   Jomini (1)                                      Antoine-Henri Jomini — French-Swiss officer who served as a general with the French and Russian ar
+  0.57  Q9312      person       1724–1804   Kant (1)                                        Immanuel Kant — German philosopher (1724-1804)
+  0.49  Q566043    place                    Kappellendorf (1)                               Kapellendorf — municipality of Germany
+  0.34  Q324624    null                     Kloster Seeven (1)                              Convention of Klosterzeven — armistice between France and Hanover
+  0.82  Q42891     person       3228 BC–3102 BC Krishna (1)                                     Krishna — Hindu deity
+  0.62  Q7052      place                    Landau (1)                                      Landau in der Pfalz — town in Rhineland-Palatinate, Germany
+  0.21  Q1346429   null         1797–       Leoben (1)                                      Treaty of Leoben — 1797 treaty during the War of the First Coalition
+  0.52  Q57554     person       1742–1799   Lichtenberg (1)                                 Georg Christoph Lichtenberg — German scientist and satirist (1742-1799)
+  0.69  Q648       place                    Lille (1)                                       Lille — city and commune in Nord, Hauts-de-France, Northern France
+  0.42  Q900945    battle       1796–       Lodi (1)                                        Battle of Lodi — 1796 battle of the Napoleonic Wars
+  0.39  Q1149445   person       1800–1857   Lord Ellesmere (1)                              Francis Egerton, 1st Earl of Ellesmere — British politician, writer, traveller and patron of the a
+  0.69  Q58755     person       1655–1707   Louis of Baden (1)                              Louis William, Margrave of Baden-Baden — Margrave of Baden-Baden and chief commander of the German
+  0.39  Q118958    place                    Louvain (1)                                     Leuven — capital city of Flemish Brabant, Belgium
+  0.74  Q476033    place                    Low Countries (1)                               Low Countries — historical coastal landscape in north western Europe
+  0.68  Q219382    place                    Lowenberg (1)                                   Lwówek Śląski — town in Lower Silesian Voivodeship, Poland
+  0.54  Q694478    battle       1756–       Lowositz (1)                                    Battle of Lobositz — 1756 battle in the Seven Years' War
+  0.64  Q93489     person       1752–1828   Mack (1)                                        Karl Mack von Leiberich — Austrian general
+  0.52  Q214628    person       1783–1850   Major O’Etzel (1)                               Franz August von Etzel — German soldier and author (1783–1850)
+  0.56  Q598090    battle       1812–       Malo Jaroslewetz (1)                            Battle of Maloyaroslavets — 1812 battle during the French invasion of Russia
+  0.38  Q4870989   battle       1796–       Maltsch (1)                                     Battle of Ettlingen — 1796 battle of the French Revolutionary Wars
+  0.50  Q31900     battle       490 BC–     Marathon (1)                                    Battle of Marathon — 490 BCE battle in the Greco-Persian wars
+  0.20  Q573662    null         1787–       Marble Palace (1)                               Marmorpalais — château in Potsdam, Brandenburg, Germany
+  0.58  Q273011    battle       1800–       Marengo (1)                                     Battle of Marengo — 1800 battle during the War of the Second Coalition
+  0.61  Q131706    person       1717–1780   Maria Theresa (1)                               Maria Theresa of Austria — ruler of the Habsburg Dominions (1717-1780)
+  0.68  Q71317     person       1779–1836   MARIE VON CLAUSEWITZ (1)                        Marie von Brühl — German noblewoman
+  0.73  Q705830    person       1704–1771   Marquis d’Argens (1)                            Jean-Baptiste de Boyer, Marquis d'Argens — French philosopher and writer (1704-1771)
+  0.56  Q76723     person       1696–1750   Marshal Saxe (1)                                Maurice de Saxe — Marshal General of France (1696-1750)
+  0.75  Q8738      place                    Meissen (1)                                     Meissen — town in Meissen District, Saxony, Germany
+  0.71  Q776965    place        1252–       Memel (1)                                       Klaipėda — port city in Lithuania
+  0.70  Q936688    place                    Mincio (1)                                      Mincio — river in Northern Italy
+  0.39  Q683044    battle       1759–       Minden (1)                                      Battle of Minden — 1759 battle
+  0.68  Q10957559  polity       1346–1859   Moldavia (1)                                    Principality of Moldavia — principality in Southeast Europe between 1346–1859
+  0.41  Q1093666   person       1714–1800   Montalembert (1)                                Marc René, marquis de Montalembert — French general (1714–1800)
+  0.56  Q454789    person       1609–1680   Montecuculi (1)                                 Raimondo, Prince Montecuccoli — politician and military commander of the Holy Roman Empire (1609-1
+  0.43  Q974166    battle       1796–       Montenotte (1)                                  Battle of Montenotte — 1796 battle
+  0.53  Q273883    person       1768–1835   Mortier (1)                                     Édouard Adolphe Casimir Joseph Mortier — French diplomat (1768-1835)
+  0.71  Q1667      place                    Mosel (1)                                       Moselle — river in Western Europe
+  0.73  Q9949      place                    Naarden (1)                                     Naarden — town in Gooise Meren, Netherlands
+  0.61  Q134121    place                    Namur (1)                                       Namur — capital of Wallonia, Belgium
+  0.41  Q155726    battle       1700–       Narva (1)                                       Battle of Narva — 1700 battle of the Great Northern War
+  0.71  Q1059047   organisation 1789–       National Guard (1)                              National Guard of France (1789-1872) — 1789–1872 military reserve and police branch of France's mi
+  0.39  Q1767332   battle       1693–       Neerwinden (1)                                  Battle of Landen — 1693 battle of the Nine Years' War
+  0.61  Q112124    person       1684–1774   Neipperg (1)                                    Wilhelm Reinhard von Neipperg — Austrian field marshal (1684–1774)
+  0.38  Q1217073   battle       1796–       Neresheim (1)                                   Battle of Neresheim — 1796 battle during the War of the First Coalition
+  0.51  Q40756     person       1769–1815   Ney (1)                                         Michel Ney — French general (1769–1815)
+  0.63  Q6548      place                    Orleans (1)                                     Orléans — large city and commune in Loiret, Centre-Val de Loire, France
+  0.47  Q481283    person       1777–1864   Pahlen (1)                                      Peter von der Pahlen — Russian military commander (1777-1864)
+  0.49  Q2055907   place                    Passarge (1)                                    Pasłęka — river in Poland
+  0.60  Q541161    place                    Philippsburg (1)                                Philippsburg — town in Germany, in the district of Karlsruhe in Baden-Württemberg
+  0.48  Q162993    place                    Pleiss (1)                                      Pleiße — river in Germany
+  0.74  Q104520    place                    Pomerania (1)                                   Pomerania — historical region in Poland and Germany
+  0.70  Q1711      polity                   Potsdam (1)                                     Potsdam — capital city of the German state of Brandenburg
+  0.69  Q5611      place                    Pregel (1)                                      Pregolya — river in Kaliningrad Oblast, Russia
+  0.57  Q244407    person       1825–1904   President Kruger (1)                            Paul Kruger — South African politician and President of the South African Republic (1825–1904)
+  0.41  Q706514    person       1787–1857   Prince Eugene (1)                               Duke Eugen of Württemberg — Russian general (1787–1857)
+  0.71  Q279924    person       1711–1794   Prince Kaunitz (1)                              Wenzel Anton, Prince of Kaunitz-Rietberg — Bohemian nobleman (1711-1794)
+  0.55  Q555336    person       1772–1806   Prince Louis (1)                                Prince Louis Ferdinand of Prussia — prince of Prussia and composer
+  0.59  Q3159768   person       1769–1837   Puthod (1)                                      Jacques-Pierre-Louis Puthod — French military commander (1769–1837)
+  0.37  Q794545    person       1656–1743   Puysegur (1)                                    Jacques François de Chastenet de Puységur — French military personnel
+  0.50  Q159589    place                    Rauhe Alp (1)                                   Swabian Jura — low mountain range in Germany
+  0.53  Q41876     place                    Rheims (1)                                      Reims — city in Marne, France
+  0.72  Q602       place                    Rhone (1)                                       Rhône — river in Switzerland and France
+  0.60  Q2746      place        1095–       Riazan (1)                                      Ryazan — city in Russia
+  0.41  Q1069936   battle       1797–1797   Rivoli (1)                                      Battle of Rivoli — 1797 battle during the War of the First Coalition
+  0.61  Q15193     person       1777–1825   Russian Emperor (1)                             Alexander I of Russia — The tenth Emperor of Russia (1777–1825)
+  0.81  Q155984    place        700–        Saalfeld (1)                                    Saalfeld — capital of the Saalfeld-Rudolstadt District of Thuringia, Germany
+  0.62  Q657799    person       1752–1837   Sacken (1)                                      Fabian Gottlieb von der Osten-Sacken — Russian general of Baltic German origin (1752-1837)
+  0.74  Q37620     place                    Scheldt (1)                                     Scheldt — river in France, Belgium and the Netherlands
+  0.46  Q70874     person       1684–1757   Schwerin (1)                                    Kurt Christoph Graf von Schwerin — German general
+  0.77  Q233702    war          1744–1745   Second Silesian War (1)                         Second Silesian War — part of the War of the Austrian Succession
+  0.40  Q2087497   person       1780–1873   Ségur (1)                                       Philippe Paul, comte de Ségur — French general and historian (1780-1873)
+  0.48  Q992929    place                    Silberberg (1)                                  Srebrna Góra — village of Lower Silesian Voivodeship, Poland
+  0.41  Q699849    war          1740–1763   Silesian War (1)                                Silesian Wars — three conflicts between the Kingdom of Prussia and the Austrian Habsburg Monarchy 
+  0.74  Q207989    place                    Southern Italy (1)                              Southern Italy — macroregion of Italy
+  0.53  Q1636652   battle       1692–       Stienkirk (1)                                   Battle of Steenkerque — 1692 battle
+  0.32  Q6553642   null         1703–       Stollhofen (1)                                  Lines of Stollhofen
+  0.75  Q14294     place                    Tagus (1)                                       Tagus — longest river in the Iberian Peninsula
+  0.40  Q1083718   battle       1812–       Tarutino (1)                                    Battle of Tarutino — 1812 battle during the French invasion of Russia
+  0.62  Q75738     person       1760–1824   Tauentzien (1)                                  Bogislav Friedrich Emanuel von Tauentzien — Prussian general (1760–1824)
+  0.20  Q1736806   null         1812–       Tauroggen (1)                                   Convention of Tauroggen — Armistice during the Napoleonic Wars
+  0.73  Q4210      place                    Thuringian Forest (1)                           Thuringian Forest — mountain range in Thuringia, Germany
+  0.55  Q675595    person       1770–1857   Tolstoy-Osterman (1)                            Alexander Ivanovich Ostermann-Tolstoy — Russian general and noble (1772-1857)
+  0.56  Q173219    place                    Tournay (1)                                     Tournai — city in Wallonia, Belgium
+  0.46  Q3138      place        16 BC–      Trèves (1)                                      Trier — city in Rhineland-Palatinate, Germany
+  0.69  Q495       place                    Turin (1)                                       Turin — city and commune in Italy
+  0.50  Q4411      battle       1792–       Valmy (1)                                       Battle of Valmy — 1792 battle during the War of the First Coalition
+  0.39  Q706624    person       1772–1845   Vaudancourt (1)                                 Guillaume de Vaudoncourt — French writer, historian and officer (1772–1845)
+  0.61  Q1897253   place                    Vecht (1)                                       Vecht — river in the Netherlands
+  0.73  Q483522    place                    Villach (1)                                     Villach — city in Carinthia, Austria
+  0.55  Q623374    place                    Vitry (1)                                       Vitry-le-François — commune in Marne, France
+  0.53  Q38981     polity                   Vorarlsberg (1)                                 Vorarlberg — federal state of Austria
+  0.60  Q216171    place                    Waal (1)                                        Waal — river in the Netherlands
+  0.63  Q738237    place                    Walcheren (1)                                   Walcheren — peninsula in Zeeland, Netherlands
+  0.74  Q814235    war          1813–1814   Wars of Liberation (1)                          German campaign of 1813 — conflict
+  0.66  Q270       place                    Warsaw (1)                                      Warsaw — capital and largest city of Poland
+  0.38  Q1099951   battle       1813–       Wartenburg (1)                                  Battle of Wartenburg — 1813 battle during the War of the Sixth Coalition
+  0.41  Q920107    battle       1815–1815   Wavre (1)                                       Battle of Wavre — 1815 battle during the War of the Seventh Coalition
+  0.54  Q64442     person       1770–1818   Winzurgerode (1)                                Ferdinand von Wintzingerode — German soldier
+  0.61  Q2684      place        990–        Wladimir (1)                                    Vladimir — city in the center of European Russia
+  0.52  Q64759     person       1767–1838   Wrede (1)                                       Carl Philipp von Wrede — German field marshal (1767-1838)
+  0.62  Q78691     person       1724–1797   Wurmser (1)                                     Dagobert Sigmund von Wurmser — Austrian marshall
+
+Review: not fed until a human flips them (overrides): 14
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.65  Q2862955   organisation 1810–1820   Army of the North (2)                           Army of the North — field army of the United Provinces of the Río de la Plata
+        override (review): the Allied Army of the North of 1813 under Bernadotte: Wikidata’s Army of the North is Argentina’s; the name is its label; 1810–1820, in the era 1792–1815; 7 sitelinks; 2 mentions; next: Q967617 Army of the North; held: Q967617 Army of the North is close behind
+  0.61  Q574237    place                    Bevern (2)                                      Bevern — municipality in Pinneberg district, Schleswig-Holstein, Germany
+        override (review): August Wilhelm, Duke of Brunswick-Bevern, defeated at Breslau (1757): no item found under his names; the name is its label; undated; 35 sitelinks; 2 mentions; next: Q649769 Bevern; held: Q649769 Bevern is close behind; a one-word name for an item known to 35 sites
+  0.54  Q1035      person       1809–1882   Charles (2) + Duke Charles                      Charles Darwin — English naturalist and biologist (1809–1882)
+        override (review): twice: "After Charles’s abdication" (c809, Charles V) and "Duke Charles of Lorraine" (c630-p84, Prince Charles Alexander, tagged by the shelf decision for the whole name); a decision for the bare word would take the Archduke’s and Prince Charles’s names, so Charles V’s use is left untagged; the name is one word of its name; 1809–1882, in the era 1792–1815; 279 sitelinks; 1 mention; next: Q5686 Charles Dickens; held: Q5686 Charles Dickens is close behind; the book's longer names give "Charles" to Q84201 Archduke Charles, Duke of Teschen (Archduke Charles) and Q158232 Prince Charles Alexander of Lorraine (Prince Charles) and Q52934 Carl XII of Sweden (Charles the Twelfth) and Q1035 Charles Darwin (Duke Charles); also as Duke Charles (1)
+  0.63  Q1459779   place                    Mormant (2)                                     Mormant — commune in Seine-et-Marne, France
+        override (review): the combat of Mormant (1814): no item of it found; the run picked the commune; the name is its label; undated; 37 sitelinks; 2 mentions; next: Q1391547 Mormant-sur-Vernisson; held: Q1391547 Mormant-sur-Vernisson is close behind; a one-word name for an item known to 37 sites
+  0.58  Q124261    person       1827–1905   Alvensleben (1)                                 Gustav Hermann von Alvensleben — Prussian general of the cavalry (1827–1905)
+        override (review): Maude’s "von Alvensleben, rescued him" (1870): Constantin or Gustav von Alvensleben, not settled by the note; the name is one word of its name; 1827–1905, before the era; 6 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 6 sites
+  0.49  Q898464    polity                   Brandeis (1)                                    Brandýs nad Orlicí — town in the Czech Republic
+        override (review): Brandeis on the Elbe (Brandýs nad Labem): its Wikidata item is the town merged in 1960, after the bound, and the run picked Brandýs nad Orlicí; only the start of its name matches; undated; 28 sitelinks; 1 mention; no other candidate; held: only the start of its name matches; a one-word name for an item known to 28 sites
+  0.58  Q195110    place                    Champagne (1)                                   Champagne — commune in Ardèche, France
+        override (review): the province of Champagne (1792): no item of the old province found; the run picked a commune; the name is its label; undated; 45 sitelinks; 1 mention; next: Q1080717 Champagne; held: Q1080717 Champagne is close behind
+  0.72  Q3241334   place                    Dunkirk (1)                                     Dunkirk — city in Indiana, United States
+        override (review): "from Dunkirk to Genoa": the town; the run picked another item; the name is its label; undated; 36 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 36 sites
+  0.72  Q314922    place                    Fleurus (1)                                     Fleurus — city in Wallonia, Belgium
+        override (review): Luxembourg’s battle of Fleurus (1690): no item of that battle found; the run picked the town; the name is its label; undated; 38 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 38 sites
+  0.58  Q50872     place                    Mockern (1)                                     Möckern — town in Saxony-Anhalt, Germany
+        override (review): "Mockern (Leipsic)": York’s combat at Möckern on 16 October 1813, a part of the battle of Leipzig; Wikidata’s Battle of Möckern (Q1497923, the run’s pick) is the action of 5 April 1813, and a search of 10 December 2026 found no item of the October combat; the name is its label; undated; 38 sitelinks; 1 mention; next: Q658953 Möckern; held: Q658953 Möckern is close behind; a one-word name for an item known to 38 sites
+  0.57  Q860024    place                    Mons (1)                                        Mons — commune in Gard, France
+        override (review): Mons in Hainaut (Q83407): "by Liége, Louvain, Brussels, Mons, and Valenciennes to Paris". Not fed: the item’s label is the bare word, which other books use for "Mons." (Monsieur, Gibbon’s notes), the "Mons de Piété" (Capital and Interest) and Van Mons (the Origin of Species), and a local name may not be its entity’s label; the name is its label; undated; 40 sitelinks; 1 mention; next: Q815711 Mons; held: Q815711 Mons is close behind
+  0.38  Q213315    place                    Parth (1)                                       Parthenay — commune in Deux-Sèvres, France
+        override (review): the Parthe, the river at Leipzig: no item found; only the start of its name matches; undated; 53 sitelinks; 1 mention; next: Q10757 Parthenstein; held: only the start of its name matches; Q10757 Parthenstein is close behind
+  0.38  Q1678      place                    Thuringia (1)                                   Saale — river in Germany
+        override (review): Thuringia of 1806, the region: Wikidata’s Thuringia is the modern state; only the start of its name matches; undated; 63 sitelinks; 1 mention; next: Q4210 Thuringian Forest; held: only the start of its name matches; Q4210 Thuringian Forest is close behind
+  0.64  Q153545    person       1583–1634   Wallenstein (1)                                 Albrecht von Wallenstein — Bohemian military leader and statesman who fought on the Catholic side 
+        override (review): Schiller’s Wallenstein, the trilogy (Q525580): "Much like Schiller’s Wallenstein, he asked"; not the general the run picked. Not fed: the trilogy’s Wikidata label is the bare name, which would become the lake’s for the general in every book, and a local name may not be its entity’s alias; the name is one word of its name; 1583–1634, before the era; 53 sitelinks; 1 mention; no other candidate
+
+Book-only names: 143, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Daun": 'Q93365', // Leopold Joseph von Daun (in the shelf)
+  "Schwartzenburg": 'Q163755', // Karl Philipp, Prince of Schwarzenberg (in the shelf)
+  "Schwarzenberg": 'Q163755', // Karl Philipp, Prince of Schwarzenberg (in the shelf)
+  "York": 'Q65432', // Ludwig Yorck von Wartenburg (in the shelf)
+  "Belle-Alliance": 'Q48314', // Battle of Waterloo (in the shelf)
+  "Belle Alliance": 'Q48314', // Battle of Waterloo (in the shelf)
+  "Wittgenstein": 'Q432580', // Peter, 1st Prince of Sayn-Wittgenstein-Ludwigsburg (in the shelf)
+  "Hochkirch": 'Q695925', // Battle of Hochkirch (in the shelf)
+  "Laudon": 'Q440276', // Ernst Gideon von Laudon (in the shelf)
+  "Scharnhorst": 'Q170340', // Gerhard von Scharnhorst (in the shelf)
+  "Archduke": 'Q84201', // Archduke Charles, Duke of Teschen (in the shelf)
+  "Brunswick": 'Q58773', // Charles William Ferdinand, Duke of Brunswick-Wolfenbüttel (in the shelf)
+  "Condé": 'Q310837', // Louis, Grand Condé (in the shelf)
+  "Landshut": 'Q219110', // Kamienna Góra (in the shelf)
+  "Soor": 'Q695314', // Battle of Soor (in the shelf)
+  "Sohr": 'Q695314', // Battle of Soor (in the shelf)
+  "Tempelhof": 'Q105781', // Georg Friedrich von Tempelhoff (in the shelf)
+  "Templehof": 'Q105781', // Georg Friedrich von Tempelhoff (in the shelf)
+  "Bulow": 'Q63023', // Friedrich Wilhelm Bülow von Dennewitz (in the shelf)
+  "Bülow": 'Q63023', // Friedrich Wilhelm Bülow von Dennewitz
+  "Crown Prince": 'Q57180', // Frederick William IV of Prussia (in the shelf)
+  "Eugene": 'Q152428', // Eugene of Savoy (in the shelf)
+  "Leuthen": 'Q313435', // Battle of Leuthen (in the shelf)
+  "Wilna": 'Q216', // Vilnius (in the shelf)
+  "Ziethen": 'Q67913', // Hans Ernst Karl, Graf von Zieten (in the shelf)
+  "Bautzen": 'Q170265', // Battle of Bautzen (in the shelf)
+  "Bagration": 'Q239260', // Pyotr Bagration (in the shelf)
+  "Gorschen": 'Q329534', // Battle of Lützen (in the shelf)
+  "Gross-gorschen": 'Q329534', // Battle of Lützen (in the shelf)
+  "Grosz Gorchen": 'Q329534', // Battle of Lützen (in the shelf)
+  "Lutzen": 'Q329534', // Battle of Lützen (in the shelf)
+  "Hohenlohe": 'Q696782', // Frederick Louis, Prince of Hohenlohe-Ingelfingen (in the shelf)
+  "Kollin": 'Q127299', // Battle of Kolín (in the shelf)
+  "Laon": 'Q426026', // Battle of Laon (in the shelf)
+  "Massenbach": 'Q84477', // Christian Karl August Ludwig von Massenbach (in the shelf)
+  "Melas": 'Q112009', // Michael von Melas (in the shelf)
+  "Mela": 'Q112009', // Michael von Melas (in the shelf)
+  "Wagram": 'Q467777', // Battle of Wagram (in the shelf)
+  "Barclay": 'Q157632', // Michael Andreas Barclay de Tolly (in the shelf)
+  "Brienne": 'Q763551', // Battle of Brienne (in the shelf)
+  "Directory": 'Q219817', // French Directory (in the shelf)
+  "Friedland": 'Q241108', // Battle of Friedland (in the shelf)
+  "Katzbach": 'Q1085401', // Battle of Katzbach (in the shelf)
+  "Katsbach": 'Q1085401', // Battle of Katzbach (in the shelf)
+  "Ligny": 'Q855429', // Battle of Ligny (in the shelf)
+  "Luxemburg": 'Q357136', // François-Henri de Montmorency, duc de Luxembourg (in the shelf)
+  "Maxen": 'Q699758', // Battle of Maxen (in the shelf)
+  "Prince Henry": 'Q50993', // Prince Heinrich of Prussia (in the shelf)
+  "Rosbach": 'Q573972', // Battle of Rossbach (in the shelf)
+  "Ulm": 'Q159072', // Battle of Ulm (in the shelf)
+  "Fabius": 'Q274545', // Quintus Fabius Maximus Verrucosus (in the shelf)
+  "Hennersdorf": 'Q657406', // Battle of Hennersdorf (in the shelf)
+  "Katholisch Hennersdorf": 'Q657406', // Battle of Hennersdorf (in the shelf)
+  "Kealteldorf": 'Q695325', // Battle of Kesselsdorf (in the shelf)
+  "Kesseldorf": 'Q695325', // Battle of Kesselsdorf (in the shelf)
+  "Kesselsdorf": 'Q695325', // Battle of Kesselsdorf (in the shelf)
+  "Leignitz": 'Q701139', // Battle of Liegnitz (in the shelf)
+  "Liegnitz": 'Q701139', // Battle of Liegnitz (in the shelf)
+  "Moltke": 'Q44205', // Helmuth von Moltke the Elder (in the shelf)
+  "Montereau": 'Q976655', // Battle of Montereau (in the shelf)
+  "Montmirail": 'Q745543', // Battle of Montmirail (in the shelf)
+  "Moreau": 'Q333806', // Jean Victor Marie Moreau (in the shelf)
+  "Newton": 'Q935', // Isaac Newton (in the shelf)
+  "Villars": 'Q158654', // Claude Louis Hector de Villars (in the shelf)
+  "Bernadotte": 'Q52927', // Charles XIV John of Sweden (in the shelf)
+  "Dennewitz": 'Q647827', // Battle of Dennewitz (in the shelf)
+  "Elector": 'Q152727', // Frederick William of Brandenburg (in the shelf)
+  "Fink": 'Q72350', // Friedrich August von Finck (in the shelf)
+  "Fouqué": 'Q554431', // Heinrich August de la Motte Fouqué (in the shelf)
+  "Thielman": 'Q70858', // Johann von Thielmann (in the shelf)
+  "Wedel": 'Q72388', // Carl Heinrich von Wedel (in the shelf)
+  "Hanau": 'Q543994', // Battle of Hanau (in the shelf)
+  "Kulm": 'Q48253', // Battle of Kulm (in the shelf)
+  "Kunersdorf": 'Q170400', // Battle of Kunersdorf (in the shelf)
+  "Lloyd": 'Q1606988', // Henry Lloyd (in the shelf)
+  "Louis": 'Q7742', // Louis XIV of France (in the shelf)
+  "Maine": 'Q1670', // Main (in the shelf)
+  "Mariendal": 'Q913821', // Battle of Herbsthausen (in the shelf)
+  "Mergentheim": 'Q913821', // Battle of Herbsthausen (in the shelf)
+  "Marlborough": 'Q153803', // John Churchill, 1st Duke of Marlborough (in the shelf)
+  "Massena": 'Q242609', // André Masséna (in the shelf)
+  "Murat": 'Q151173', // Joachim Murat (in the shelf)
+  "Prince Charles": 'Q158232', // Prince Charles Alexander of Lorraine (in the shelf)
+  "Ratisbon": 'Q337960', // Battle of Ratisbon (in the shelf)
+  "Ratisbonne": 'Q337960', // Battle of Ratisbon (in the shelf)
+  "Torgau": 'Q688802', // Battle of Torgau (in the shelf)
+  "Arcis": 'Q776552', // Battle of Arcis-sur-Aube (in the shelf)
+  "Aspern": 'Q541626', // Battle of Aspern-Essling (in the shelf)
+  "Bassano": 'Q1277480', // Hugues-Bernard Maret, duc de Bassano (in the shelf)
+  "Beaulieu": 'Q563424', // Johann Peter Beaulieu (in the shelf)
+  "Bellegarde": 'Q698430', // Heinrich Joseph Johann von Bellegarde (in the shelf)
+  "Benedek": 'Q78563', // Ludwig von Benedek (in the shelf)
+  "Blenheim": 'Q154635', // Battle of Blenheim (in the shelf)
+  "Carnot": 'Q310767', // Lazare Carnot (in the shelf)
+  "Cesar": 'Q1048', // Julius Caesar (in the shelf)
+  "Champ-Aubert": 'Q642517', // Battle of Champaubert (in the shelf)
+  "Choiseul": 'Q289149', // Étienne François, duc de Choiseul (in the shelf)
+  "Czaslau": 'Q688504', // Battle of Chotusitz (in the shelf)
+  "Dohna": 'Q1085211', // Christoph von Dohna-Schlodien (in the shelf)
+  "Dürrenstein": 'Q699665', // Battle of Dürenstein (in the shelf)
+  "Elster": 'Q44729', // White Elster (in the shelf)
+  "Emperor Francis": 'Q130834', // Francis II, Holy Roman Emperor (in the shelf)
+  "Eylau": 'Q331347', // Battle of Eylau (in the shelf)
+  "Freiberg": 'Q677892', // Battle of Freiberg (in the shelf)
+  "Goehrde": 'Q541647', // Battle of the Göhrde (in the shelf)
+  "Gross Beeren": 'Q339052', // Battle of Großbeeren (in the shelf)
+  "Hohenlinden": 'Q705813', // Battle of Hohenlinden (in the shelf)
+  "Jerome": 'Q151087', // Jérôme Bonaparte (in the shelf)
+  "Leoben": 'Q1346429', // Treaty of Leoben (in the shelf)
+  "Lichtenberg": 'Q57554', // Georg Christoph Lichtenberg (in the shelf)
+  "Lodi": 'Q900945', // Battle of Lodi (in the shelf)
+  "Lowositz": 'Q694478', // Battle of Lobositz (in the shelf)
+  "Mack": 'Q93489', // Karl Mack von Leiberich (in the shelf)
+  "Malo Jaroslewetz": 'Q598090', // Battle of Maloyaroslavets (in the shelf)
+  "Maltsch": 'Q4870989', // Battle of Ettlingen (in the shelf)
+  "Marathon": 'Q31900', // Battle of Marathon (in the shelf)
+  "Marengo": 'Q273011', // Battle of Marengo (in the shelf)
+  "Minden": 'Q683044', // Battle of Minden (in the shelf)
+  "Montalembert": 'Q1093666', // Marc René, marquis de Montalembert (in the shelf)
+  "Montenotte": 'Q974166', // Battle of Montenotte (in the shelf)
+  "Mortier": 'Q273883', // Édouard Adolphe Casimir Joseph Mortier (in the shelf)
+  "Narva": 'Q155726', // Battle of Narva (in the shelf)
+  "Neerwinden": 'Q1767332', // Battle of Landen (in the shelf)
+  "Neresheim": 'Q1217073', // Battle of Neresheim (in the shelf)
+  "Ney": 'Q40756', // Michel Ney (in the shelf)
+  "Pahlen": 'Q481283', // Peter von der Pahlen (in the shelf)
+  "Prince Louis": 'Q555336', // Prince Louis Ferdinand of Prussia (in the shelf)
+  "Puysegur": 'Q794545', // Jacques François de Chastenet de Puységur (in the shelf)
+  "Rivoli": 'Q1069936', // Battle of Rivoli (in the shelf)
+  "Russian Emperor": 'Q15193', // Alexander I of Russia (in the shelf)
+  "Schwerin": 'Q70874', // Kurt Christoph Graf von Schwerin (in the shelf)
+  "Ségur": 'Q2087497', // Philippe Paul, comte de Ségur (in the shelf)
+  "Stienkirk": 'Q1636652', // Battle of Steenkerque (in the shelf)
+  "Tarutino": 'Q1083718', // Battle of Tarutino (in the shelf)
+  "Tauroggen": 'Q1736806', // Convention of Tauroggen (in the shelf)
+  "Valmy": 'Q4411', // Battle of Valmy (in the shelf)
+  "Vaudancourt": 'Q706624', // Guillaume de Vaudoncourt (in the shelf)
+  "Wartenburg": 'Q1099951', // Battle of Wartenburg (in the shelf)
+  "Wavre": 'Q920107', // Battle of Wavre (in the shelf)
+  "Wladimir": 'Q2684', // Vladimir (in the shelf)
+  "Wrede": 'Q64759', // Carl Philipp von Wrede (in the shelf)
+  None proposed for 2, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "Farnese" (Q312903 Alexander Farnese, Duke of Parma): Alexander Farnese, Duke of Parma: "Alexander Farnese" (c809), whose first name the shelf gives Alexander the Great; the shelf decision "Alexander Farnese" tags the whole name; the name stays the book’s (local) and no decision gives it back (shelf: false): a shelf decision tags the whole phrase
+    "Prince Eugene" (Q706514 Duke Eugen of Württemberg): Duke Eugen of Württemberg (1788–1857), the Russian corps commander of 1813: "under Prince Eugene of Wurtemberg" (c313-p14), its one use; the shelf decision tags the whole phrase; the name stays the book’s (local) and no decision gives it back (shelf: false): a shelf decision tags the whole phrase
+
+Skipped by the overrides: 88
+  "French" (122) → Q179250 French invasion of Russia: an adjective or a people’s name, left as the earlier books leave them
+  "Austrians" (57) → Q303649 culture of Austria: an adjective or a people’s name, left as the earlier books leave them
+  "Prussian" (38) → Q706042 Prussian Army: an adjective or a people’s name, left as the earlier books leave them
+  "Russian" (34) → Q34266 Russian Empire: an adjective or a people’s name, left as the earlier books leave them
+  "Austrian" (21) → Q131964 Austrian Empire: an adjective or a people’s name, left as the earlier books leave them
+  "August" (13) → Q84 London: not a name of an entity: a common word, a title, a heading word or an abbreviation
+  "German" (11) → Q141817 German Americans: an adjective or a people’s name, left as the earlier books leave them
+  "Silesian" (10) → Q699849 Silesian Wars: an adjective or a people’s name, left as the earlier books leave them
+  "Emperor" (8) → Q130834 Francis II, Holy Roman Emperor: not a name of an entity: a common word, a title, a heading word or an abbreviation
+  "English" (8) → Q34640 English Channel: an adjective or a people’s name, left as the earlier books leave them
+  "October" (8) → Q116476883 October: not a name of an entity: a common word, a title, a heading word or an abbreviation
+  "Dutch" (7) → Q115148 Dutchess County: an adjective or a people’s name, left as the earlier books leave them
+  "European" (7) → Q46 Europe: an adjective or a people’s name, left as the earlier books leave them
+  "Tartars" (5) → Q60493439 Tartars Hunting in a Mountain Landscape: an adjective or a people’s name, left as the earlier books leave them
+  "Tartar" (4) → Q8733 Qing dynasty: an adjective or a people’s name, left as the earlier books leave them
+  "ED" (3) → Q23436 Edinburgh: not a name of an entity: a common word, a title, a heading word or an abbreviation
+  "Poles" (3) → Q1027274 Polesí: an adjective or a people’s name, left as the earlier books leave them
+  "Polish" (3) → Q172107 Polish–Lithuanian Commonwealth: an adjective or a people’s name, left as the earlier books leave them
+  "Romans" (3) → Q48203 Epistle to the Romans: an adjective or a people’s name, left as the earlier books leave them
+  "Saxon" (3) → Q212746 Anglo-Saxon Chronicle: an adjective or a people’s name, left as the earlier books leave them
+  "British" (2) → Q6373 British Museum: an adjective or a people’s name, left as the earlier books leave them
+  "Col" (2) → Q739 Colombia: not a name of an entity: a common word, a title, a heading word or an abbreviation
+  "Continent" (2) → Q46 Europe: not a name of an entity: a common word, a title, a heading word or an abbreviation
+  "Grande Guerre" (2) → Q151616 Great Northern War: not a name of an entity: a common word, a title, a heading word or an abbreviation
+  "Napoleonic" (2) → Q78994 Napoleonic Wars: an adjective or a people’s name, left as the earlier books leave them
+  "Roman" (2) → Q202458 Roman: an adjective or a people’s name, left as the earlier books leave them
+  "St" (2) → Q656 Saint Petersburg: not a name of an entity: a common word, a title, a heading word or an abbreviation
+  "Swiss" (2) → Q39 Switzerland: an adjective or a people’s name, left as the earlier books leave them
+  "Treffen" (2) → Q661948 Treffen: not a name of an entity: a common word, a title, a heading word or an abbreviation
+  "Woe" (2) → Q5128 Woerden: not a name of an entity: a common word, a title, a heading word or an abbreviation
+  "Alexanders" (1) → Q241455 The Battle of Alexander at Issus: not a name of an entity: a common word, a title, a heading word or an abbreviation
+  "Americans" (1) → Q849680 American Indian Wars: an adjective or a people’s name, left as the earlier books leave them
+  "Anglo-Dutch" (1) → Q916495 Second Anglo-Dutch War: an adjective or a people’s name, left as the earlier books leave them
+  "Anglo-Saxon" (1) → Q212746 Anglo-Saxon Chronicle: an adjective or a people’s name, left as the earlier books leave them
+  "ART OF WAR" (1) → Q8251 The Art of War: a heading’s words, not Sun Tzu’s book the run picked
+  "Bd" (1) → Q30 United States: not a name of an entity: a common word, a title, a heading word or an abbreviation
+  "Beeren" (1) → Q809318 Bartholomeus Breenbergh: not a name of an entity: a common word, a title, a heading word or an abbreviation
+  "Belle" (1) → Q332310 Bailleul: not a name of an entity: a common word, a title, a heading word or an abbreviation
+  "Bernhardi" (1) → Q75982 Gottfried Bernhardy: after the book’s bound (1832): Maude’s notes of 1908 on 1866, 1870 or 1904, not an entity the cast may feed
+  "Bishop" (1) → Q583637 Bishop: not a name of an entity: a common word, a title, a heading word or an abbreviation
+  "Bonnal" (1) → Q834523 Bonnal: after the book’s bound (1832): Maude’s notes of 1908 on 1866, 1870 or 1904, not an entity the cast may feed
+  "Borny" (1) → Q2911217 Borny: after the book’s bound (1832): Maude’s notes of 1908 on 1866, 1870 or 1904, not an entity the cast may feed
+  "Colonial Wars" (1) → Q849680 American Indian Wars: an adjective or a people’s name, left as the earlier books leave them
+  "Continental" (1) → Q48 Asia: an adjective or a people’s name, left as the earlier books leave them
+  "Crimean" (1) → Q7835 Crimea: an adjective or a people’s name, left as the earlier books leave them
+  "Danaides" (1) → Q210883 Danaus: a figure of speech
+  "Dec" (1) → Q146307 Děčín: not a name of an entity: a common word, a title, a heading word or an abbreviation
+  "Directors" (1) → Q21010176 Directie van de Levantse handel en de Navigatie op de Middellandse Zee: not a name of an entity: a common word, a title, a heading word or an abbreviation
+  "Dornberg" (1) → Q566980 Dörnberg: Wilhelm von Dörnberg is not settled by the sentence, and the run’s pick is a place
+  "Ehrgeiz" (1) → Q135913344 Q135913344: not a name of an entity: a common word, a title, a heading word or an abbreviation
+  "Excellency" (1) → Q70596 Count Otto von Bray-Steinburg: not a name of an entity: a common word, a title, a heading word or an abbreviation
+  "Field-Marshal" (1) → Q131691 Arthur Wellesley, 1st Duke of Wellington: not a name of an entity: a common word, a title, a heading word or an abbreviation
+  "Flandre" (1) → Q234 Flanders: not a name of an entity: a common word, a title, a heading word or an abbreviation
+  "French General" (1) → Q118985983 French Generals Arriving before a Town: not a name of an entity: a common word, a title, a heading word or an abbreviation
+  "Gefecht" (1) → Q135583527 Q135583527: not a name of an entity: a common word, a title, a heading word or an abbreviation
+  "God of War" (1) → Q317846 Lü Bu: Mars as a figure of speech, not Lü Bu the run picked
+  "Goltz" (1) → Q27017 Kinsky Palace: after the book’s bound (1832): Maude’s notes of 1908 on 1866, 1870 or 1904, not an entity the cast may feed
+  "GRAHAM" (1) → Q153183 Graham: the translator’s name on the title page, not the item the run picked
+  "Gravelotte" (1) → Q22008 Gravelotte: after the book’s bound (1832): Maude’s notes of 1908 on 1866, 1870 or 1904, not an entity the cast may feed
+  "Histoire" (1) → Q2635218 Histoire de Gil Blas de Santillane: not a name of an entity: a common word, a title, a heading word or an abbreviation
+  "Königgrätz" (1) → Q180139 Hradec Králové: after the book’s bound (1832): Maude’s notes of 1908 on 1866, 1870 or 1904, not an entity the cast may feed
+  "Liao-Yang" (1) → Q75203 Liaoyang: after the book’s bound (1832): Maude’s notes of 1908 on 1866, 1870 or 1904, not an entity the cast may feed
+  "Mars" (1) → Q31348 Mars: the god as a figure of speech
+  "Marshal" (1) → Q131691 Arthur Wellesley, 1st Duke of Wellington: not a name of an entity: a common word, a title, a heading word or an abbreviation
+  "MAUDE" (1) → Q899601 Maudétour-en-Vexin: the editor’s signature
+  "Moravian" (1) → Q4571902 Moravian University: an adjective or a people’s name, left as the earlier books leave them
+  "Murray" (1) → Q984364 Murray: John Murray, the publisher of a later edition, named in a bibliographic line; not the place the run picked
+  "Noric" (1) → Q131434 Noricum: an adjective or a people’s name, left as the earlier books leave them
+  "North" (1) → Q1454 North Carolina: not a name of an entity: a common word, a title, a heading word or an abbreviation
+  "Nossen" (1) → Q8751 Nossen: "Laudon the march to Nossen, near Neisse": a Silesian village (Nysa county), not the Saxon town the run picked
+  "Nov" (1) → Q6046 Novara: not a name of an entity: a common word, a title, a heading word or an abbreviation
+  "Piccolomini" (1) → Q611733 Piccolomini: Schiller’s Piccolomini (the play), not the family the run picked; not settled
+  "Plundering" (1) → Q116741325 Plundering: not a name of an entity: a common word, a title, a heading word or an abbreviation
+  "Royal Couple" (1) → Q21716813 Royal Couple Mourning for their Dead Daughter: not a name of an entity: a common word, a title, a heading word or an abbreviation
+  "Russian Campaign" (1) → Q179250 French invasion of Russia: Clausewitz’s own work on 1812 (the Ellesmere translation), named as a book, not the invasion the run picked
+  "Scorn" (1) → Q584825 Scornicești: not a name of an entity: a common word, a title, a heading word or an abbreviation
+  "Second Book" (1) → Q209748 2 Maccabees: not a name of an entity: a common word, a title, a heading word or an abbreviation
+  "Sedan" (1) → Q184371 Sedan: after the book’s bound (1832): Maude’s notes of 1908 on 1866, 1870 or 1904, not an entity the cast may feed
+  "Sept" (1) → Q1442 Septimius Severus: not a name of an entity: a common word, a title, a heading word or an abbreviation
+  "South German" (1) → Q46519 Southern Germany: an adjective or a people’s name, left as the earlier books leave them
+  "Spicheren" (1) → Q22756 Spicheren: after the book’s bound (1832): Maude’s notes of 1908 on 1866, 1870 or 1904, not an entity the cast may feed
+  "Third Book" (1) → Q223169 3 Maccabees: not a name of an entity: a common word, a title, a heading word or an abbreviation
+  "Vionville" (1) → Q22760 Vionville: after the book’s bound (1832): Maude’s notes of 1908 on 1866, 1870 or 1904, not an entity the cast may feed
+  "Weimar" (1) → Q3955 Weimar: the Weimar corps of 1806 (the Duke of Saxe-Weimar’s): not the town the run picked, and no item of the corps
+  "Westphalian" (1) → Q153943 Kingdom of Westphalia: an adjective or a people’s name, left as the earlier books leave them
+  "Witt" (1) → Q6837 Lutherstadt Wittenberg: the brothers de Witt together: "the De Witts" (two men)
+  "Woerth" (1) → Q22762 Wœrth: after the book’s bound (1832): Maude’s notes of 1908 on 1866, 1870 or 1904, not an entity the cast may feed
+  "Zeck" (1) → Q376233 Săcueni: the run’s pick is not what the book means, and no item fits the sentence
+
+Unresolved: 334
+  "Russians" (49): no candidate fits: Q19216930 Russians (first dated 1923, after 1832)
+        c308-p10: …ttle of Narva, we cannot well quote, for the [Russians] were at that time hardly to be regarded as E…
+  "Prussians" (15): no candidate is a person, place, polity, battle, war, organisation or work
+        c305-p12: …under Gustavus Adolphus and Charles XII, the [Prussians] under Frederick the Great, and the French un…
+  "EDITOR" (14): no candidate fits: Q16766305 Atom (first dated 2014, after 1832)
+        c108-n07: …mer in Turkey and Syria, the latter in Spain—[EDITOR].
+  "Theatre of War" (10): no candidate fits: Q134170444 Theatre of War (dated 1977, after 1832); Q7777528 Theatre of War (dated 1994, after 1832)
+        c502-p02: 1.—[Theatre of War].
+  "Bunzelwitz" (8): Wikidata has no item of that name
+        c206-p15: …is only necessary to mention the position of [Bunzelwitz][2] in support of the assertion.
+  "July" (7): no candidate fits: Q16183076 July (first dated 1980, after 1832)
+        c02-p08: Berlin, 10th [July], 1827.
+  "June" (5): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c01-p14: Written at the Marble Palace, Potsdam, 30th [June], 1832.
+  "November" (5): no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)
+        c01-p09: …n. When he returned from there to Breslau in [November] after the melancholy event which had taken p…
+  "September" (5): no candidate fits: Q230066 Petra Marklund (first dated 1984, after 1832); Q150812 1939 Invasion of Poland (first dated 1939, after 1832)
+        c318-p12: The cannonade of Valmy, [September] 20, 1792, decided more than the battle of Ho…
+  "Tr" (5): no candidate fits: Q43 Turkey (first dated 1923, after 1832); Q754 Trinidad and Tobago (first dated 1962, after 1832)
+        c205-n65: …icksal,” a familiar quotation from Schiller.—[TR].
+  "General of Division" (4): Wikidata has no item of that name
+        c104-p02: … a scene in a theatre, we get to the nearest [General of Division]; here ball follows ball, and the noise of ou…
+  "German States" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c717-p22: …ode of proceeding, were his contempt for the [German States]’ imperial army, and his desire to take Dresd…
+  "Germans" (4): no candidate fits: Q2429732 Germansweek (undated and little known (11 sitelinks): a namesake); Q779169 Germans Abroad (undated and little known (3 sitelinks): a namesake); Q265891 Germansen River (undated and little known (5 sitelinks): a namesake)
+        c00-p01: The [Germans] interpret their new national colours—black, …
+  "Hinterlassene Werke" (4): Wikidata has no item of that name
+        c205-n27: [1] Compare [Hinterlassene Werke], 2nd edition, vol. iv. p. 276 et seq.
+  "Saxons" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c613-p24: cc. When we can count upon relief like the [Saxons] at Pirna, 1756, and as took place in the mai…
+  "Socialists" (4): no candidate fits: Q752521 Socialist Party of Serbia (first dated 1990, after 1832); Q110780090 Revolutionary Socialist Party (first dated 2022, after 1832); Q2055003 Socialists' Party of Catalonia (first dated 1978, after 1832)
+        c00-p12: The recent set-back experienced by the [Socialists] in Germany is an illustration of my position…
+  "Spanish" (4): no candidate fits: Q10859 Spanish Civil War (first dated 1936, after 1832); Q478249 Spanish River (undated and little known (9 sitelinks): a namesake); Q41705771 Spanish Biographical Dictionary (dated 2011, after 1832)
+        c305-p12: …lexander, the Roman legions under Cesar, the [Spanish] infantry under Alexander Farnese, the Swedes…
+  "Chief of the Staff" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p09: …n December recalled to Berlin, and appointed [Chief of the Staff] to Field-Marshal Count Gneisenau (for the te…
+  "European States" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p98: … things as it finds them in the community of [European States], and observes where very different condition…
+  "February" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c205-p39: When Buonaparte, in [February], 1814,[3] after gaining the battles at Etoge…
+  "General d’Auvray" (3): Wikidata has no item of that name
+        c04-p01: … headquarters with two letters, one was from [General d’Auvray], the Chief of the Staff of Wittgenstein’s ar…
+  "Italian" (3): no candidate fits: Q38 Italy (first dated 1946, after 1832)
+        c616-p37: …d be better able to defend her states on the [Italian] side than on the side of the Rhine. On the o…
+  "January" (3): no candidate fits: Q223786 January Jones (first dated 1978, after 1832); Q117454349 January (undated and little known (0 sitelinks): a namesake)
+        c413-n10: [3] [January] 30, 1814.
+  "Plan of War" (3): Wikidata has no item of that name
+        c608-p08: …ful effect, until we come to the Book on the [Plan of War]; and as on the other hand, the defensive act…
+  "Schlacht" (3): no candidate fits: Q105045601 Schlacht (undated and little known (1 sitelinks): a namesake); Q27981810 Schlacht (undated and little known (0 sitelinks): a namesake)
+        c409-n01: … but modern usage employs only the word “die [Schlacht]” to designate the decisive act of a whole ca…
+  "Spaniards" (3): no candidate fits: Q19170352 Ispantsy (dated 1857, after 1832); Q66107741 Spaniards (first dated 1879, after 1832)
+        c305-p05: …eat things like the Swiss, the Americans, or [Spaniards], without displaying this military virtue. A …
+  "Aide-de-camp" (2): no candidate fits: Q115575464 Aide-de-Camp Cephas Kent (undated and little known (0 sitelinks): a namesake)
+        c04-p01: …nhorst. In the campaign of 1806 he served as [Aide-de-camp] to Prince Augustus of Prussia; and being wou…
+  "Almighty" (2): no candidate fits: Q127362 Chief Keef (first dated 1995, after 1832); Q2453974 Don Republic (first dated 1918, after 1832); Q96476080 Almighty (first dated 1995, after 1832)
+        c01-p09: …complete it in the course of the winter. The [Almighty] has willed it should be otherwise. On the 7t…
+  "Asiatic States" (2): Wikidata has no item of that name
+        c803-p35: …tion, he overthrew the decayed fabric of the [Asiatic States]; without rest, and regardless of risks, he t…
+  "Austrian States" (2): no candidate fits: Q123125682 Austrian statesman Klemens von Metternich (1773-1859) (undated and little known (0 sitelinks): a namesake)
+        c205-p29: …a, then his advance against the heart of the [Austrian States] was no longer without purpose, and its value…
+  "B’s" (2): no candidate fits: Q2876601 B's (first dated 1860, after 1832); Q89108863 Barney S. Graham (first dated 1953, after 1832); Q53284152 Barbara Sciascia (undated and little known (0 sitelinks): a namesake)
+        c101-p71: …at present, but four weeks hence, then it is [B’s] interest to be attacked, not four weeks henc…
+  "Bavarians" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c412-n29: [4] At Hanau (October 30, 1813), the [Bavarians] some 50,000 strong threw themselves across t…
+  "Chapters IV" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c722-n01: [1] See [Chapters IV]. and V.
+  "Chief Commander" (2): no candidate fits: Q982857 Ebenezer Obey (first dated 1942, after 1832)
+        c105-p04: …nal physical exertion of Generals and of the [Chief Commander] must not be overlooked. Having brought the a…
+  "Coblentz" (2): no candidate fits: Q5138928 Coblentz Peak (undated and little known (7 sitelinks): a namesake); Q1938029 William Coblentz (first dated 1873, after 1832); Q5138929 Coblentz Society (undated and little known (2 sitelinks): a namesake)
+        c01-p03: …quent works. But it was in the year 1816, at [Coblentz], that he first devoted himself again to scie…
+  "Emperors of Germany" (2): Wikidata has no item of that name
+        c504-p38: …he Crusaders, or the masses who followed the [Emperors of Germany] on their Roman expeditions. It was in realit…
+  "Envy" (2): no candidate fits: Q1345926 Envy (first dated 1987, after 1832); Q96100230 Envy Technologies Indonesia (undated and little known (0 sitelinks): a namesake); Q139576744 Envy (first dated 1971, after 1832)
+        c202-p53: …ld activity of the passions of good and bad. [Envy] and generosity, pride and humility, fiercene…
+  "Firstly" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c628-p30: [Firstly], there is always in this case, as we know, a…
+  "Greeks" (2): no candidate fits: Q141446915 Greeks (undated and little known (1 sitelinks): a namesake)
+        c308-p08: …as now stated, it is just as well suited for [Greeks] and Persians, or for Englishmen and Mahratta…
+  "La Belle Alliance" (2): no candidate fits: Q2051992 La Belle Alliance Cemetery (first dated 1916, after 1832); Q111746491 Q111746491 (undated and little known (0 sitelinks): a namesake)
+        c412-p10: …ncreased, of this the battles of Leuthen and [La Belle Alliance][1] are examples.
+  "Lombardy" (2): no candidate fits: Q1210 Lombardy (first dated 1948, after 1832); Q25617977 Lombardy (undated and little known (5 sitelinks): a namesake); Q6669398 Lombardy (undated and little known (2 sitelinks): a namesake)
+        c616-p38: …pain would be stronger without the Pyrenees; [Lombardy] more difficult of access without the Alps, a…
+  "Military Act" (2): no candidate fits: Q5872758 military activity in the Antarctic (undated and little known (6 sitelinks): a namesake)
+        c802-p01: The Plan of the War comprehends the whole [Military Act]; through it that Act becomes a whole, which …
+  "Netherlanders" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c809-p125: …he capital. Part of the allies; the English, [Netherlanders], Prussian, and North German States have thei…
+  "Norican" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c205-p26: …d ground, and left open the passages, of the [Norican] Alps. Now to what use could Buonaparte turn …
+  "North Germany" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c616-p38: …ithout the Alps, and a level country such as [North Germany] more difficult to conquer than a mountainous…
+  "Ortsinn" (2): Wikidata has no item of that name
+        c103-p59: …which is known by the—too restricted—term of [Ortsinn] sense of locality. It is the power of quickl…
+  "Science of War" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p02: Formerly by the term “Art of War,” or “[Science of War],” nothing was understood but the totality of…
+  "Socialist" (2): no candidate fits: Q881 Vietnam (first dated 1976, after 1832); Q16957 East Germany (first dated 1949, after 1832); Q83286 Socialist Federal Republic of Yugoslavia (first dated 1946, after 1832)
+        c00-p12: …rmany is an illustration of my position. The [Socialist] leaders of that country are far behind the r…
+  "Sudetics" (2): Wikidata has no item of that name
+        c611-p25: …derick the Great on one of the ridges of the [Sudetics], has, from the complete alteration in circum…
+  "Swedes" (2): no candidate fits: Q140668453 Swedes in Spain (undated and little known (1 sitelinks): a namesake); Q119156418 Swedes (first dated 1905, after 1832); Q40144307 Swedes and Indians (dated 1922, after 1832)
+        c305-p12: …panish infantry under Alexander Farnese, the [Swedes] under Gustavus Adolphus and Charles XII, the…
+  "A CONTINUANCE OF ACTION WILL ENSUE WHICH WILL ADVANCE TOWARDS A CLIMAX" (1): Wikidata has no item of that name
+        c101-p62: 14. THUS [A CONTINUANCE OF ACTION WILL ENSUE WHICH WILL ADVANCE TOWARDS A CLIMAX].
+  "A FAULT OF THE FEELINGS" (1): Wikidata has no item of that name
+        c103-p54: …nding is the power of judgment. Obstinacy is [A FAULT OF THE FEELINGS] or heart. This inflexibility of will, this i…
+  "A RULE THEY EXCLUDE GENIUS" (1): Wikidata has no item of that name
+        c202-p28: 13. AS [A RULE THEY EXCLUDE GENIUS].
+  "A SECOND GROUND CONSISTS IN THE IMPERFECT KNOWLEDGE OF CIRCUMSTANCES" (1): Wikidata has no item of that name
+        c101-p76: 18 [A SECOND GROUND CONSISTS IN THE IMPERFECT KNOWLEDGE OF CIRCUMSTANCES].
+  "A’s" (1): no candidate fits: Q500131 Arkansas State University (first dated 1909, after 1832); Q77958799 Alexei Safonov (undated and little known (0 sitelinks): a namesake); Q4659809 A Stitch in Time (dated 2000, after 1832)
+        c101-p71: …ut only by the same form of action. If it is [A’s] interest not to attack his enemy at present,…
+  "Academy" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p08: …ccording to the existing organisation of the [Academy], the scientific part of the course is not un…
+  "Advantages of the Defensive" (1): Wikidata has no item of that name
+        c601-p03: 2.—[Advantages of the Defensive].
+  "AIM IS TO DISARM THE ENEMY" (1): Wikidata has no item of that name
+        c101-p17: 4. THE [AIM IS TO DISARM THE ENEMY].
+  "Ambassadors" (1): no candidate fits: Q4741053 ambassador-at-large (undated and little known (13 sitelinks): a namesake); Q107022423 ambassador of Guinea (undated and little known (0 sitelinks): a namesake); Q110620461 ambassador of former countries and unions (undated and little known (0 sitelinks): a namesake)
+        c00-p16: …hrough the medieval formalities of recalling [Ambassadors] and exchanging ultimatums.
+  "Amselvoen" (1): Wikidata has no item of that name
+        c714-p01: …ndation line, and got in rear of the post of [Amselvoen]. If the Dutch had had a couple of armed vess…
+  "AN HARMONIOUS ASSOCIATION OF POWERS" (1): Wikidata has no item of that name
+        c103-p03: …ich is unserviceable for War, but that it is [AN HARMONIOUS ASSOCIATION OF POWERS], in which one or other may predominate, but …
+  "AND CEASES TO BE IN CONTRADICTION TO PRACTICE" (1): Wikidata has no item of that name
+        c202-p72: … THIS POINT OF VIEW THEORY BECOMES POSSIBLE, [AND CEASES TO BE IN CONTRADICTION TO PRACTICE].
+  "AND DEFENCE ARE THINGS DIFFERING IN KIND AND OF UNEQUAL FORCE" (1): Wikidata has no item of that name
+        c101-p68: 16. ATTACK [AND DEFENCE ARE THINGS DIFFERING IN KIND AND OF UNEQUAL FORCE]. POLARITY IS, THEREFORE, NOT APPLICABLE TO T…
+  "AND EVERYTHING ASCRIBED TO NATURAL TALENTS" (1): Wikidata has no item of that name
+        c202-p105: …HIS ACCOUNT ALL USE OF KNOWLEDGE WAS DENIED, [AND EVERYTHING ASCRIBED TO NATURAL TALENTS].
+  "AND IN THAT ELEMENT IT IS LEAST OF ALL DEFICIENT" (1): Wikidata has no item of that name
+        c101-p81: …HANCE ONLY IS WANTING TO MAKE OF WAR A GAME, [AND IN THAT ELEMENT IT IS LEAST OF ALL DEFICIENT].
+  "AND MAKE IT STILL MORE A CALCULATION OF PROBABILITIES" (1): Wikidata has no item of that name
+        c101-p79: … IN WAR REMOVE IT FURTHER FROM THE ABSOLUTE, [AND MAKE IT STILL MORE A CALCULATION OF PROBABILITIES].
+  "AND MEANS IN" (1): Wikidata has no item of that name
+        c202-p87: 34. END [AND MEANS IN] STRATEGY.
+  "AND ON THE FOUNDATIONS OF THEORY" (1): Wikidata has no item of that name
+        c101-p99: …THE RIGHT UNDERSTANDING OF MILITARY HISTORY, [AND ON THE FOUNDATIONS OF THEORY].
+  "AND THIS SEEMS TO BE ONLY POSSIBLE ON ONE SIDE IN ANY CASE" (1): Wikidata has no item of that name
+        c101-p57: …ONLY ONE CAUSE WHICH CAN SUSPEND THE ACTION, [AND THIS SEEMS TO BE ONLY POSSIBLE ON ONE SIDE IN ANY CASE].
+  "AND THUS THE SUSPENSION OF ACTION IN WAR IS EXPLAINED" (1): Wikidata has no item of that name
+        c101-p72: … SUPERIORITY OF THE DEFENCE OVER THE ATTACK, [AND THUS THE SUSPENSION OF ACTION IN WAR IS EXPLAINED].
+  "AND WHY A GENERAL IS NOT A MAN OF LEARNING" (1): Wikidata has no item of that name
+        c202-p101: …EXPLAINS THE RAPID GROWTH OF GREAT GENERALS, [AND WHY A GENERAL IS NOT A MAN OF LEARNING].
+  "Armies of European" (1): Wikidata has no item of that name
+        c304-p02: …t is true, however, that in modern times the [Armies of European] states have arrived very much at a par as re…
+  "Army of Observation" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p10: …on after nominated Chief of the Staff to the [Army of Observation], under Marshal Gneisenau on the Polish front…
+  "Army of the Allies" (1): Wikidata has no item of that name
+        c205-p39: …ged the course of the campaign, and that the [Army of the Allies], instead of marching to Paris, would have re…
+  "Army of the Archduke Charles" (1): Wikidata has no item of that name
+        c205-p28: …at the Austrians had no reserves between the [Army of the Archduke Charles] and Vienna, then we see that Vienna became t…
+  "Army of the Vendeans" (1): Wikidata has no item of that name
+        c502-p06: … unnoticed that it surprises no one when the [Army of the Vendeans] in the Revolutionary War is spoken of, and y…
+  "Assistance of the Theatre of War" (1): Wikidata has no item of that name
+        c603-p18: The fourth principle, the [Assistance of the Theatre of War], is naturally an advantage on the side of th…
+  "AT THE SAME TIME" (1): no candidate fits: Q130779594 At the Same Time (undated and little known (2 sitelinks): a namesake)
+        c202-p109: …HE KNOWLEDGE IN WAR IS VERY SIMPLE, BUT NOT, [AT THE SAME TIME], VERY EASY.
+  "Auflage" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c512-n12: …are taken from Chambray. Vergl. Bd. vii. 2te [Auflage], § 80, ff.
+  "Austrian Commanders" (1): Wikidata has no item of that name
+        c809-p111: …and placed his troops under the Prussian and [Austrian Commanders].
+  "Austrian Court" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c803-n12: …d the idea of marching to Vienna to make the [Austrian Court] tremble, and gain a peace directly. This, in…
+  "Austrian Government" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c205-p29: …nd consideration is the question whether the [Austrian Government], instead of seriously weighing the possible …
+  "Austrian Staff" (1): Wikidata has no item of that name
+        c301-n41: …pter is directed against the theories of the [Austrian Staff] in 1814. It may be taken as the foundation o…
+  "Because Buonaparte" (1): Wikidata has no item of that name
+        c608-p46: …d to offer Daun and his contemporaries. Why?—[Because Buonaparte] knew right well that all depended on the tac…
+  "Belgian" (1): no candidate fits: Q1095 Limburg (first dated 1839, after 1832); Q1126 Luxembourg Province (first dated 1839, after 1832); Q645787 Socialist Party (first dated 1978, after 1832)
+        c809-p102: … The Austrians had certainly to defend their [Belgian] provinces in that quarter, and any conquests…
+  "Belligerent Act" (1): Wikidata has no item of that name
+        c802-p04: In the chapter on the suspension of the [Belligerent Act], we have shown how the simple principle of h…
+  "Beware" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c305-p14: …ps, the strength grows into the full armour. [Beware] then of confusing the SPIRIT of an Army with…
+  "Biesbosch" (1): no candidate fits: Q108202525 Biesbosch (first dated 1996, after 1832)
+        c620-p25: … Gorcum on the Waal, that is properly to the [Biesbosch], its extent being about eight miles. For the…
+  "Biology" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p03: What Darwin accomplished for [Biology] generally Clausewitz did for the Life-Histor…
+  "Blut" (1): no candidate fits: Q886513 Blutch (first dated 1967, after 1832)
+        c00-p01: …d, and white—by the saying, “Durch Nacht und [Blut] zur licht.” (“Through night and blood to lig…
+  "Board of Studies" (1): no candidate fits: Q4931375 Board of Studies (first dated 1990, after 1832); Q16843713 Board of Studies, Teaching and Educational Standards (first dated 2014, after 1832)
+        c01-p08: …s not under the Director, but conducted by a [Board of Studies]. Free as he was from all petty vanity, from …
+  "Bohemain" (1): Wikidata has no item of that name
+        c809-p11: …ffect on all the parts. If he had beaten the [Bohemain] grand army, and marched upon Vienna by Pragu…
+  "Born Countess Brühl" (1): Wikidata has no item of that name
+        c01-p15: MARIE VON CLAUSEWITZ, [Born Countess Brühl], Oberhofmeisterinn to H.R.H. the Princess Wi…
+  "Bourtang Moor" (1): Wikidata has no item of that name
+        c620-p01: Very large wide swamps, such as the [Bourtang Moor] in North Germany, are so uncommon that it is…
+  "Brace" (1): no candidate fits: Q4953229 Bracebridge Heath (undated and little known (12 sitelinks): a namesake)
+        c00-v25: … . . . . Therefore arise, thou Son of Kunti! [Brace] Thine arm for conflict; nerve thy heart to m…
+  "Brahmins" (1): no candidate fits: Q15156207 Brahmin dynasty of Sindh (undated and little known (11 sitelinks): a namesake)
+        c411-p16: …d, and the theory of War—a real business for [Brahmins]—was to be specially directed to teaching thi…
+  "Breadth of the Base" (1): Wikidata has no item of that name
+        c630-p76: …ries of strategy published in our times, the [Breadth of the Base], in Bulow, and the Position on Interior Line…
+  "Brigadier" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c104-p02: …nfusion. From the General of Division to the [Brigadier]. He, a man of acknowledged bravery, keeps ca…
+  "Brothers Belleisle" (1): Wikidata has no item of that name
+        c806-p39: …litary and political affairs than by the two [Brothers Belleisle] and the Duke of Choiseul, although all three…
+  "Buller" (1): no candidate fits: Q2507378 Walter Lawry Buller (first dated 1838, after 1832); Q836930 Buller River (undated and little known (12 sitelinks): a namesake); Q4996762 Buller (undated and little known (1 sitelinks): a namesake)
+        c306-n12: [1] Beaulieu, Benedek, Bazaine, [Buller], Melas, Mack. &c. &c.
+  "Burgundians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c206-p28: …les between the Swiss and the Austrians, the [Burgundians] and French, still we find in them unmistakab…
+  "But I" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p03: … After this was settled, the General added, “[But I] will not do the thing by halves, I will get …
+  "BUT NOT" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p109: 44. THE KNOWLEDGE IN WAR IS VERY SIMPLE, [BUT NOT], AT THE SAME TIME, VERY EASY.
+  "Carnegie" (1): no candidate fits: Q190080 Carnegie Mellon University (first dated 1900, after 1832)
+        c00-p17: … get the better of them in commerce? Did Mr. [Carnegie], the arch-priest of Peace at any price, when…
+  "Carthaginan" (1): Wikidata has no item of that name
+        c206-p28: … Romans in the second Punic War attacked the [Carthaginan] possessions in Spain and Africa, while Hanni…
+  "Chief of the Second Artillery District" (1): Wikidata has no item of that name
+        c01-p09: …nt to Breslau in August of the same year, as [Chief of the Second Artillery District], but in December recalled to Berlin, and app…
+  "Chief of the Staff of General Walmoden" (1): Wikidata has no item of that name
+        c04-p07: In 1814, he became [Chief of the Staff of General Walmoden]’s Russo-German Corps, which formed part of t…
+  "Chief of the Staff of Wittgenstein" (1): Wikidata has no item of that name
+        c04-p01: … letters, one was from General d’Auvray, the [Chief of the Staff of Wittgenstein]’s army, to General Diebitsch, showing the ar…
+  "Colonel" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p03: …” The General ordered candles, and called in [Colonel] von Roeder, the chief of his staff, from the…
+  "Colonel Grawert of the Prussian" (1): Wikidata has no item of that name
+        c630-p32: Thus in the year 1793 and 1794, [Colonel Grawert of the Prussian] army, who was the animating spirit of the st…
+  "COMBATS ARE ON ACCOUNT OF THEIR RESULTS TO BE LOOKED UPON AS REAL ONES" (1): Wikidata has no item of that name
+        c301-p27: 1. POSSIBLE [COMBATS ARE ON ACCOUNT OF THEIR RESULTS TO BE LOOKED UPON AS REAL ONES].
+  "Combination of Arms" (1): Wikidata has no item of that name
+        c505-p27: 2.—[Combination of Arms].
+  "Commanders-in-Chief" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c103-p68: …hich have shone in the highest rank, that of [Commanders-in-Chief]. The reason is that here, in point of fact, …
+  "Conception of Defence" (1): Wikidata has no item of that name
+        c601-p01: 1.—[Conception of Defence].
+  "Conduct of War" (1): Wikidata has no item of that name
+        c201-p08: …nd we cannot give it a better name than the “[Conduct of War].” On the other hand, in a wider sense all ac…
+  "Conqueror of the World" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c205-p64: … therefore, of genius, skill, and energy the [Conqueror of the World] applied to the task, this last question addr…
+  "Continental Nation" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p11: …ich one-half of the male population of every [Continental Nation] has been subjected for two to three years of…
+  "Court of Arbitration" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p16: …e and practical patriotism by an appeal to a [Court of Arbitration], and the further delays which must arise by …
+  "Crimean Tartars" (1): no candidate fits: Q105404584 Crimean Tartars on the Sea Shore (first dated 1850, after 1832)
+        c606-p21: …l of Poland as in the silent conquest of the [Crimean Tartars]; the Turks had a greater interest in upholdi…
+  "Crusaders" (1): no candidate fits: Q3442566 Crusaders (first dated 1945, after 1832)
+        c504-p38: …f men on foot who composed the armies of the [Crusaders], or the masses who followed the Emperors of …
+  "Cyr" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c809-p89: …artzenberg, Regmer, Victor, Oudinot, and St. [Cyr], had still 80,000 effective. The most cautio…
+  "December" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p09: …ief of the Second Artillery District, but in [December] recalled to Berlin, and appointed Chief of t…
+  "DEDUCES ONLY FROM EXPERIENCE THE ENDS AND MEANS TO BE EXAMINED" (1): Wikidata has no item of that name
+        c202-p94: 37. STRATEGY [DEDUCES ONLY FROM EXPERIENCE THE ENDS AND MEANS TO BE EXAMINED].
+  "Defence Commission" (1): Wikidata has no item of that name
+        c620-p29: …ince of Orange, was entrusted to a so called [Defence Commission] in 1787, which although it included in its n…
+  "DIFFICULTIES ARE NOT EVERYWHERE EQUALLY GREAT" (1): Wikidata has no item of that name
+        c202-p65: …EANS LEFT BY WHICH A THEORY IS POSSIBLE (THE [DIFFICULTIES ARE NOT EVERYWHERE EQUALLY GREAT]).
+  "DIFFICULTY OF A THEORY FOR THE CONDUCT OF WAR" (1): Wikidata has no item of that name
+        c202-p42: 16. PRINCIPAL [DIFFICULTY OF A THEORY FOR THE CONDUCT OF WAR].
+  "DIFFICULTY OF THEORY AS SOON AS MORAL QUANTITIES COME INTO CONSIDERATION" (1): Wikidata has no item of that name
+        c202-p32: 14. THE [DIFFICULTY OF THEORY AS SOON AS MORAL QUANTITIES COME INTO CONSIDERATION].
+  "Director" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p08: …ientific part of the course is not under the [Director], but conducted by a Board of Studies. Free a…
+  "Director of the General Academy of War" (1): Wikidata has no item of that name
+        c01-p08: …was not until 1818, after his appointment as [Director of the General Academy of War] at Berlin, that he had the leisure to expand…
+  "Director of the Military School" (1): Wikidata has no item of that name
+        c04-p09: …Rhine. In 1818, he became Major-General, and [Director of the Military School] at which he had been previously educated.
+  "DIVERSITY IN MENTAL INDIVIDUALITIES ARISES THE DIVERSITY OF WAYS LEADING TO THE END" (1): Wikidata has no item of that name
+        c202-p56: 22. FROM THE [DIVERSITY IN MENTAL INDIVIDUALITIES ARISES THE DIVERSITY OF WAYS LEADING TO THE END].
+  "DOES NOT CONSIST OF A SINGLE INSTANTANEOUS BLOW" (1): Wikidata has no item of that name
+        c101-p31: 8. WAR [DOES NOT CONSIST OF A SINGLE INSTANTANEOUS BLOW].
+  "Dominiallieferungen" (1): Wikidata has no item of that name
+        c514-p07: … deliveries in kind from the landed estates ([Dominiallieferungen]), consequently from distant points, and lodg…
+  "Durch Nacht" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p01: …olours—black, red, and white—by the saying, “[Durch Nacht] und Blut zur licht.” (“Through night and blo…
+  "Dynamic Law of War" (1): Wikidata has no item of that name
+        c318-p01: The [Dynamic Law of War]
+  "EFFECT OF POLARITY IS OFTEN DESTROYED BY THE SUPERIORITY OF THE DEFENCE OVER THE ATTACK" (1): Wikidata has no item of that name
+        c101-p72: 17. THE [EFFECT OF POLARITY IS OFTEN DESTROYED BY THE SUPERIORITY OF THE DEFENCE OVER THE ATTACK], AND THUS THE SUSPENSION OF ACTION IN WAR IS…
+  "ELEMENT OF CHANCE ONLY IS WANTING TO MAKE OF WAR A GAME" (1): Wikidata has no item of that name
+        c101-p81: 20. THEREFORE, THE [ELEMENT OF CHANCE ONLY IS WANTING TO MAKE OF WAR A GAME], AND IN THAT ELEMENT IT IS LEAST OF ALL DEFI…
+  "ENDS AND MEANS IN TACTICS" (1): Wikidata has no item of that name
+        c202-p74: …EFORE CONSIDERS THE NATURE OF ENDS AND MEANS—[ENDS AND MEANS IN TACTICS].
+  "Englishmen" (1): no candidate fits: Q5378708 Englishmen for My Money (undated and little known (2 sitelinks): a namesake); Q22411917 Englishmen Lake (undated and little known (1 sitelinks): a namesake); Q110020710 Englishmen Promenading (undated and little known (0 sitelinks): a namesake)
+        c308-p08: … well suited for Greeks and Persians, or for [Englishmen] and Mahrattas, as for French and Germans. Bu…
+  "ESSENCE OF MILITARY GENIUS" (1): Wikidata has no item of that name
+        c103-p03: …ch common tendencies we may look upon as the [ESSENCE OF MILITARY GENIUS]. We say “common,” for just therein consists …
+  "European Armies" (1): Wikidata has no item of that name
+        c00-p14: …e or less immediate readiness for war of all [European Armies] is due, and since the organisation of these …
+  "European Powers" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c206-p05: …nown that there are troops in the service of [European Powers] at the present moment who would easily be di…
+  "Europeans" (1): no candidate fits: Q1276239 Europeans United for Democracy (first dated 2005, after 1832); Q110723730 Europeans Throughout The World (first dated 1984, after 1832)
+        c308-p10: …s were at that time hardly to be regarded as [Europeans], also the principal circumstances, even of t…
+  "EXERTION OF POWERS" (1): Wikidata has no item of that name
+        c101-p20: 5. UTMOST [EXERTION OF POWERS].
+  "EXPECTATION OF A MORE FAVOURABLE MOMENT" (1): Wikidata has no item of that name
+        c101-p59: …rms, but that it ends in the question of the [EXPECTATION OF A MORE FAVOURABLE MOMENT].
+  "EXPLAINS THE RAPID GROWTH OF GREAT GENERALS" (1): Wikidata has no item of that name
+        c202-p101: 40. THIS [EXPLAINS THE RAPID GROWTH OF GREAT GENERALS], AND WHY A GENERAL IS NOT A MAN OF LEARNING.
+  "Fahnenjunker" (1): no candidate fits: Q111640803 Fahnenjunker "Russian soldiers" (first dated 1875, after 1832)
+        c04-p01: …g, in 1780, and entered the Prussian Army as [Fahnenjunker] (i.e., ensign) in 1792. He served in the cam…
+  "FAR THE ANALYSIS OF THE MEANS SHOULD BE CARRIED" (1): Wikidata has no item of that name
+        c202-p97: 38. HOW [FAR THE ANALYSIS OF THE MEANS SHOULD BE CARRIED].
+  "Federal Imperial Army" (1): Wikidata has no item of that name
+        c411-p23: … disengage his rear from the Russians or the [Federal Imperial Army].
+  "Field Marshals" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p108: …es if he holds a higher situation. There are [Field Marshals] who would not have shone at the head of a ca…
+  "Fifth Book" (1): no candidate fits: Q521768 5 Maccabees (undated and little known (8 sitelinks): a namesake)
+        c610-p37: … may have the efficacy of an advanced corps ([Fifth Book], eighth Chapter).
+  "FIRST CONCEPTION" (1): Wikidata has no item of that name
+        c202-p01: 1. THE [FIRST CONCEPTION] OF THE “ART OF WAR” WAS MERELY THE PREPARATI…
+  "Foch" (1): no candidate fits: Q192615 Ferdinand Foch (first dated 1851, after 1832); Q1011728 Fochabers (undated and little known (14 sitelinks): a namesake); Q136714361 Foch Film (first dated 2006, after 1832)
+        c407-n32: …ench General Staff. See the works of Bonnal, [Foch], &C.—EDITOR
+  "FOR THEORY" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c101-p103: 28. RESULT [FOR THEORY].
+  "Forgetfulness" (1): no candidate fits: Q19031788 Forgetfulness (undated and little known (1 sitelinks): a namesake)
+        c403-p09: …is object is only a weak modification of it. [Forgetfulness] of this led to completely false views before…
+  "FORM NEW MEANS" (1): Wikidata has no item of that name
+        c202-p91: 36. THESE [FORM NEW MEANS].
+  "Fortifying" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c804-p36: 3. [Fortifying] important points, as, magazines, bridges, po…
+  "Fourthly" (1): Wikidata has no item of that name
+        c103-p36: [Fourthly], and lastly, those who cannot be moved by sl…
+  "Frage" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c205-n65: [4] “[Frage] an der Schicksal,” a familiar quotation from…
+  "French General Staff" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p18: …is work, though the recent researches of the [French General Staff] into the records and documents of the Napole…
+  "French Government" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c806-p52: …e changes were not brought about because the [French Government] had, to a certain extent, delivered itself f…
+  "French Marshals" (1): Wikidata has no item of that name
+        c716-p03: … was perpetually the case in the wars of the [French Marshals] in the time of Louis XIV. It makes a very im…
+  "French Marshals Macdonald" (1): Wikidata has no item of that name
+        c507-p12: …rrying on war in more modern times. Even the [French Marshals Macdonald] in Silesia, Oudinot and Ney in the Mark (Bra…
+  "Frenchmen" (1): no candidate fits: Q122551250 Frenchmens Estates (undated and little known (0 sitelinks): a namesake)
+        c809-p15: …would not only neutralise the same number of [Frenchmen], but would, besides, give the English and th…
+  "Future Wars" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c412-n26: … treated by von Bernhardi in his “Cavalry in [Future Wars].” London: Murray, 1906.
+  "General Commanding" (1): Wikidata has no item of that name
+        c313-p01: …er the command and at the disposition of the [General Commanding] in the action, and accordingly would be a ta…
+  "General-in Chief" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c806-p42: The influence of any military man except the [General-in Chief] in the cabinet, is extremely dangerous; it v…
+  "Generals-in-Chief" (1): Wikidata has no item of that name
+        c306-p14: Although Strategy is only the province of [Generals-in-Chief] or Commanders in the higher positions, still…
+  "German Con-federation" (1): Wikidata has no item of that name
+        c809-p120: If Austria, Prussia, the [German Con-federation], the Netherlands and England, determine on a…
+  "German of General Von Clausewitz" (1): Wikidata has no item of that name
+        c04-n05: …aign in Russia in 1812”; translated from the [German of General Von Clausewitz] (by Lord Ellesmere).
+  "Giant" (1): no candidate fits: Q703557 Giant Bicycles (first dated 1972, after 1832); Q124272845 Jamie Bigg (first dated 1985, after 1832)
+        c617-p15: …ystem, than the defence of the Vosges or the [Giant] mountains.
+  "Grand Army Headquarters" (1): Wikidata has no item of that name
+        c309-n17: …been withdrawn without warning to him by the [Grand Army Headquarters] under Schwartzenberg.
+  "Great Commander" (1): Wikidata has no item of that name
+        c00-p23: … a century ago. It is this reaction that the [Great Commander] has to understand and prepare himself to con…
+  "Great Emperor" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p18: …had never grasped the essential point of the [Great Emperor]’s strategic method, yet it is admitted that …
+  "Great Napoleonic" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c304-n03: [1] Written shortly after the [Great Napoleonic] campaigns.
+  "Great Nation" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p17: …aster of millions? Surely the Directors of a [Great Nation] may consider the interests of their sharehol…
+  "Gustav de Bon" (1): Wikidata has no item of that name
+        c00-p11: …who have not familiarised themselves with M. [Gustav de Bon]’s exposition of the laws governing the forma…
+  "Hague Conference" (1): no candidate fits: Q4130823 Hague Conference on Private International Law (first dated 1893, after 1832)
+        c00-p05: As I read the teaching of the recent [Hague Conference], no responsible Government on the Continent …
+  "Hague Conferences" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-n09: …great nations is only a question of time. No [Hague Conferences] can avert it—EDITOR.
+  "Hauptschlacht" (1): Wikidata has no item of that name
+        c409-n01: [1] Clausewitz still uses the word “die [Hauptschlacht]” but modern usage employs only the word “die…
+  "Headquarters of the Bohemian Army" (1): Wikidata has no item of that name
+        c02-n16: …re his mind the endless consultations at the [Headquarters of the Bohemian Army] in the Leipsic Campaign 1813.
+  "Hides" (1): no candidate fits: Q102280405 Hideshi Takayanagi (undated and little known (0 sitelinks): a namesake); Q114328213 Hideshi Ishii (undated and little known (0 sitelinks): a namesake); Q114399657 Hideshi Niimura (undated and little known (0 sitelinks): a namesake)
+        c00-v25: …is Life within all living things, my Prince, [Hides] beyond harm. Scorn thou to suffer, then, For…
+  "Honour of Victory" (1): Wikidata has no item of that name
+        c412-p13: … particularly in this point. The conception, [Honour of Victory] seemed to Generals so much by far the chief …
+  "If I" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c715-p07: …then, for every assailant to ask himself is, [If I] am successful in the battle, what is the fir…
+  "IMPRESSIONS OF DANGER" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p48: 18. THE [IMPRESSIONS OF DANGER]. (COURAGE.)
+  "IN THE NATURE OF WARS" (1): Wikidata has no item of that name
+        c101-p94: 25. DIVERSITY [IN THE NATURE OF WARS].
+  "IN THE REALITY" (1): Wikidata has no item of that name
+        c101-p22: 6. MODIFICATION [IN THE REALITY].
+  "INFLUENCE OF DANGER" (1): Wikidata has no item of that name
+        c202-p50: 19. EXTENT OF THE [INFLUENCE OF DANGER].
+  "Inquirer" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c301-p06: …only makes itself known in the total result. [Inquirer] who, tracing back from the final result, doe…
+  "Inspector of Artillery" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p10: In 1830, he was appointed [Inspector of Artillery] at Breslau, but soon after nominated Chief o…
+  "Instrument of Policy" (1): Wikidata has no item of that name
+        c806-p12: B. War as an [Instrument of Policy]
+  "Interior Lines" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c630-p76: …h of the Base, in Bulow, and the Position on [Interior Lines], in Jomini, if applied to the defence of a t…
+  "IS A GAME BOTH OBJECTIVELY AND SUBJECTIVELY" (1): Wikidata has no item of that name
+        c101-p83: 21. WAR [IS A GAME BOTH OBJECTIVELY AND SUBJECTIVELY].
+  "IS A MERE CONTINUATION OF POLICY BY OTHER MEANS" (1): Wikidata has no item of that name
+        c101-p92: 24. WAR [IS A MERE CONTINUATION OF POLICY BY OTHER MEANS].
+  "IS ALWAYS A SERIOUS MEANS FOR A SERIOUS OBJECT" (1): Wikidata has no item of that name
+        c101-p89: 23. WAR [IS ALWAYS A SERIOUS MEANS FOR A SERIOUS OBJECT]. ITS MORE PARTICULAR DEFINITION.
+  "IS NEVER AN ISOLATED ACT" (1): Wikidata has no item of that name
+        c101-p29: 7. WAR [IS NEVER AN ISOLATED ACT].
+  "IS ONLY ONE CAUSE WHICH CAN SUSPEND THE ACTION" (1): Wikidata has no item of that name
+        c101-p57: 13. THERE [IS ONLY ONE CAUSE WHICH CAN SUSPEND THE ACTION], AND THIS SEEMS TO BE ONLY POSSIBLE ON ONE S…
+  "IS PART OF THE INTERCOURSE OF THE HUMAN RACE" (1): Wikidata has no item of that name
+        c203-p07: 3. WAR [IS PART OF THE INTERCOURSE OF THE HUMAN RACE].
+  "IS THE OBJECT" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-p01: … SCIENCE WHEN MERE KNOWING; ART, WHEN DOING, [IS THE OBJECT].)
+  "Italian States" (1): Wikidata has no item of that name
+        c809-p120: …tant and too disadvantageously situated; the [Italian States] are at present too brittle and powerless.
+  "Janissaries" (1): no candidate fits: Q135376991 Janissaries (undated and little known (0 sitelinks): a namesake); Q6154663 Janissaries (dated 1979, after 1832); Q17151146 Janissaries series (undated and little known (1 sitelinks): a namesake)
+        c306-p13: …ame leap pursued by a troop of head-chopping [Janissaries] he is only resolute. But the farther off the…
+  "JUDGMENT ACCORDING TO THE RESULT" (1): Wikidata has no item of that name
+        c205-p63: …e soundness of a measure. This may be called [JUDGMENT ACCORDING TO THE RESULT]. Such a judgment appears at first sight inad…
+  "Jupiter" (1): no candidate fits: Q6314575 Jupiter (dated 2000, after 1832)
+        c608-p44: …lanets from the great space between Mars and [Jupiter].
+  "Kämmer" (1): no candidate fits: Q1687367 Kammer (undated and little known (3 sitelinks): a namesake); Q18719779 Franco Kämmer (first dated 1945, after 1832)
+        c301-n41: …e Prussian General Staff. See especially von [Kämmer].—ED.
+  "KNOWLEDGE IN WAR IS VERY SIMPLE" (1): Wikidata has no item of that name
+        c202-p109: 44. THE [KNOWLEDGE IN WAR IS VERY SIMPLE], BUT NOT, AT THE SAME TIME, VERY EASY.
+  "KNOWLEDGE MUST BE MADE SUITABLE TO THE POSITION" (1): Wikidata has no item of that name
+        c202-p107: 43. THE [KNOWLEDGE MUST BE MADE SUITABLE TO THE POSITION].
+  "Kouroupatkin" (1): Wikidata has no item of that name
+        c407-n02: … manœuvre depending on it may collapse—e.g., [Kouroupatkin] at Liao-Yang, September 1904.
+  "Kshittriya" (1): Wikidata has no item of that name
+        c00-v25: …But if thou shunn’st This honourable field—a [Kshittriya]— If, knowing thy duty and thy task, thou bid…
+  "La Belle-Alliance" (1): no candidate fits: Q2051992 La Belle Alliance Cemetery (first dated 1916, after 1832); Q111746491 Q111746491 (undated and little known (0 sitelinks): a namesake)
+        c413-p05: …bstinately contested. The battle of Jena and [La Belle-Alliance] show how impossible anything like a regular …
+  "Laon Blücher" (1): Wikidata has no item of that name
+        c630-p92: …ücher alone wrested from him the victory; at [Laon Blücher] might have entirely ruined him, and if he di…
+  "LAWS OF PROBABILITY" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c101-p45: …nished by the facts of the real world by the [LAWS OF PROBABILITY]. Once the belligerents are no longer mere co…
+  "LEFT BY WHICH A THEORY IS POSSIBLE" (1): Wikidata has no item of that name
+        c202-p65: 26. MEANS [LEFT BY WHICH A THEORY IS POSSIBLE] (THE DIFFICULTIES ARE NOT EVERYWHERE EQUALLY…
+  "Life-History of Nations" (1): Wikidata has no item of that name
+        c00-p03: …for Biology generally Clausewitz did for the [Life-History of Nations] nearly half a century before him, for both h…
+  "Lines of Communication" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c506-p26: … lines of communication are more secure (see [Lines of Communication]), it is only then that the wings become weak…
+  "LIVING REACTION" (1): Wikidata has no item of that name
+        c202-p58: 23. SECOND PECULIARITY.—[LIVING REACTION].
+  "Macedonians" (1): no candidate fits: Q2014136 Makedni Municipal Unit (undated and little known (7 sitelinks): a namesake); Q98972862 Macedonians in Kladnik (undated and little known (0 sitelinks): a namesake)
+        c305-p12: …s already done, we see in the history of the [Macedonians] under Alexander, the Roman legions under Ces…
+  "Magnitude of the Object of the War" (1): Wikidata has no item of that name
+        c803-p17: B. On the [Magnitude of the Object of the War], and the Efforts to be Made.
+  "Mahrattas" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c308-p08: …r Greeks and Persians, or for Englishmen and [Mahrattas], as for French and Germans. But we shall tak…
+  "Major-General" (1): no candidate fits: Q10872969 Shao Jiang (undated and little known (1 sitelinks): a namesake)
+        c04-p09: …n a command on the Rhine. In 1818, he became [Major-General], and Director of the Military School at whic…
+  "MAY ALL BE REGARDED AS POLITICAL ACTS" (1): Wikidata has no item of that name
+        c101-p97: 26. THEY [MAY ALL BE REGARDED AS POLITICAL ACTS].
+  "Members of Parliament" (1): no candidate fits: Q105842548 Members of Parliament (Bankruptcy) Act 1812 (undated and little known (0 sitelinks): a namesake)
+        c00-p10: …ause and effect is absolutely unknown to our [Members of Parliament], elected by popular representation, that all…
+  "METHODISMUS" (1): no candidate fits: Q113371200 Methodism in Sichuan (first dated 1882, after 1832)
+        c204-p08: …t of several possible ones; and Methodicism ([METHODISMUS]) is that which is determined by methods inst…
+  "Military School" (1): no candidate fits: Q1935049 military school (undated and little known (10 sitelinks): a namesake)
+        c04-p01: …es of his profession. In 1801 he entered the [Military School] at Berlin, and remained there till 1803. Dur…
+  "Military Virtue of the Army" (1): Wikidata has no item of that name
+        c304-p01: These are The Talents of the Commander; The [Military Virtue of the Army]; Its National feeling. Which of these is the…
+  "Moldavian" (1): no candidate fits: Q907112 Transnistria (first dated 1991, after 1832); Q170895 Moldavian Soviet Socialist Republic (first dated 1940, after 1832); Q2351845 football in Moldova (undated and little known (11 sitelinks): a namesake)
+        c624-p06: …e latter was quite plainly the design of the [Moldavian] army which, under Tschitschagof, marched aga…
+  "Mollwitz the Prussian" (1): Wikidata has no item of that name
+        c504-p39: …ops armed with this weapon. At the battle of [Mollwitz the Prussian] army had brought the fire of their infantry …
+  "Montecuculis" (1): Wikidata has no item of that name
+        c713-p14: …1759 and 1760, and against Laudon, 1761, and [Montecuculis] against Turenne in 1673, 1675, have always b…
+  "MORAL FORCES AND THEIR EFFECTS" (1): Wikidata has no item of that name
+        c202-p44: 17. FIRST SPECIALITY.—[MORAL FORCES AND THEIR EFFECTS]. (HOSTILE FEELING.)
+  "MORAL QUANTITIES MUST NOT BE EXCLUDED IN WAR" (1): Wikidata has no item of that name
+        c202-p35: 15. THE [MORAL QUANTITIES MUST NOT BE EXCLUDED IN WAR].
+  "MORE PARTICULAR DEFINITION" (1): Wikidata has no item of that name
+        c101-p89: …YS A SERIOUS MEANS FOR A SERIOUS OBJECT. ITS [MORE PARTICULAR DEFINITION].
+  "MUST BE OF THE NATURE OF OBSERVATIONS NOT OF DOCTRINE" (1): Wikidata has no item of that name
+        c202-p68: 27. THEORY [MUST BE OF THE NATURE OF OBSERVATIONS NOT OF DOCTRINE].
+  "MUST BECOME ART" (1): Wikidata has no item of that name
+        c202-p115: 46. SCIENCE [MUST BECOME ART].
+  "National Armament" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c606-p10: 4.—The [National Armament],
+  "National Defences" (1): Wikidata has no item of that name
+        c00-p10: …e by securing efficiency with economy in our [National Defences] have been rendered nugatory.
+  "Nations of the Continent" (1): Wikidata has no item of that name
+        c00-p03: …at spirit that, one after the other, all the [Nations of the Continent], taught by such drastic lessons as Königgrät…
+  "NATURE OF THIS KNOWLEDGE" (1): Wikidata has no item of that name
+        c202-p111: 45. OF THE [NATURE OF THIS KNOWLEDGE].
+  "North German States" (1): Wikidata has no item of that name
+        c809-p125: …s; the English, Netherlanders, Prussian, and [North German States] have their natural point of assembly in that…
+  "NOT APPLICABLE TO THEM" (1): Wikidata has no item of that name
+        c101-p68: …ND OF UNEQUAL FORCE. POLARITY IS, THEREFORE, [NOT APPLICABLE TO THEM].
+  "Nought" (1): no candidate fits: Q7063819 Noughts & Crosses (dated 2001, after 1832); Q3055173 Noughts & Crosses (dated 2001, after 1832); Q28471548 Nought and crosses, series 2, no. 4 (first dated 1976, after 1832)
+        c00-v25: …rt! Be mindful of thy name, and tremble not. [Nought] better can betide a martial soul Than lawful…
+  "Oberhofmeisterinn" (1): Wikidata has no item of that name
+        c01-p15: MARIE VON CLAUSEWITZ, Born Countess Brühl, [Oberhofmeisterinn] to H.R.H. the Princess William.
+  "OBJECT OF THE COMBAT" (1): Wikidata has no item of that name
+        c301-p32: 2. TWOFOLD [OBJECT OF THE COMBAT].
+  "ON MILITARY EVENTS BROUGHT ABOUT THE WANT OF A THEORY" (1): Wikidata has no item of that name
+        c202-p09: 5. REFLECTIONS [ON MILITARY EVENTS BROUGHT ABOUT THE WANT OF A THEORY].
+  "On Subsistence" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c630-p54: …e already treated in the fourteenth chapter ([On Subsistence]).
+  "Pandav" (1): no candidate fits: Q2449488 Pandavapura (undated and little known (19 sitelinks): a namesake); Q3423302 Pandavkhani (undated and little known (7 sitelinks): a namesake); Q73785706 Vijasan Caves (undated and little known (3 sitelinks): a namesake)
+        c00-p24: … launching his Army against the hosts of the [Pandav]’s:
+  "PERIODS OF INACTION IN WAR REMOVE IT FURTHER FROM THE ABSOLUTE" (1): Wikidata has no item of that name
+        c101-p79: 19. FREQUENT [PERIODS OF INACTION IN WAR REMOVE IT FURTHER FROM THE ABSOLUTE], AND MAKE IT STILL MORE A CALCULATION OF PRO…
+  "Persians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c308-p08: …ed, it is just as well suited for Greeks and [Persians], or for Englishmen and Mahrattas, as for Fre…
+  "Piktrepohnen" (1): Wikidata has no item of that name
+        c04-p03: …h them, which brings me an order to march on [Piktrepohnen], in order there to effect our junction. All …
+  "Plan of the War" (1): Wikidata has no item of that name
+        c802-p01: The [Plan of the War] comprehends the whole Military Act; through …
+  "Plans of Wars" (1): Wikidata has no item of that name
+        c608-p58: … the whole will be methodised in the Book on [Plans of Wars] and Campaigns.
+  "Point of Victory" (1): Wikidata has no item of that name
+        c803-p05: … Book VII., Chapters IV. and V. (Culminating [Point of Victory]).
+  "POLITICAL OBJECT NOW REAPPEARS" (1): Wikidata has no item of that name
+        c101-p47: 11. THE [POLITICAL OBJECT NOW REAPPEARS].
+  "Poschenen" (1): Wikidata has no item of that name
+        c04-p03: …e must confer early to-morrow at the mill of [Poschenen], and that I am now firmly determined to sepa…
+  "POWER AND KNOWLEDGE" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-p01: 1.—USAGE STILL UNSETTLED ([POWER AND KNOWLEDGE]. SCIENCE WHEN MERE KNOWING; ART, WHEN DOING,…
+  "POWERS OF FEELING" (1): Wikidata has no item of that name
+        c202-p52: 20. OTHER [POWERS OF FEELING].
+  "PRINCIPLE OF POLARITY IS BROUGHT INTO REQUISITION" (1): Wikidata has no item of that name
+        c101-p65: 15. HERE, THEREFORE, THE [PRINCIPLE OF POLARITY IS BROUGHT INTO REQUISITION].
+  "Privat-Gravelotte" (1): Wikidata has no item of that name
+        c00-p21: …ore modern instance, viz., the battle of St. [Privat-Gravelotte], August 18, 1870, where the Germans were abl…
+  "PROBABILITIES OF REAL LIFE TAKE THE PLACE OF THE CONCEPTIONS OF THE EXTREME AND THE ABSOLUTE" (1): Wikidata has no item of that name
+        c101-p44: 10. THE [PROBABILITIES OF REAL LIFE TAKE THE PLACE OF THE CONCEPTIONS OF THE EXTREME AND THE ABSOLUTE].
+  "Prussian Court" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p01: …rk, but for a military justification, if the [Prussian Court] should require one as against the French, it…
+  "Prussian General Staff" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c301-n41: …the foundation of the modern teaching of the [Prussian General Staff]. See especially von Kämmer.—ED.
+  "Prussian Generals" (1): Wikidata has no item of that name
+        c204-p23: …ational criticism. When in the year 1806 the [Prussian Generals], Prince Louis at Saalfeld, Tauentzien on the…
+  "Qu’on" (1): no candidate fits: Q122054020 Q122054020 (undated and little known (0 sitelinks): a namesake)
+        c514-p56: …e; on the other hand Buonaparte used to say “[Qu’on] ne me parle pas des vivres!”
+  "Quartermaster-General" (1): no candidate fits: Q58421016 Quartermaster General's Branch (undated and little known (0 sitelinks): a namesake)
+        c103-p60: …s not to be denied. Puysegur, the celebrated [Quartermaster-General] of the famous Luxemburg, used to say that he…
+  "Railways" (1): no candidate fits: Q393524 Railways of the Slovak Republic (first dated 1993, after 1832); Q139209654 Railways (undated and little known (0 sitelinks): a namesake); Q104771036 Railways (first dated 1971, after 1832)
+        c309-n09: [1] [Railways], steamships, and telegraphs have, however, e…
+  "RAISES ITSELF ABOVE RULES" (1): Wikidata has no item of that name
+        c202-p29: …f science—and was the field of genius, which [RAISES ITSELF ABOVE RULES].
+  "REAL CONDUCT OF WAR ONLY MADE ITS APPEARANCE INCIDENTALLY AND INCOGNITO" (1): Wikidata has no item of that name
+        c202-p07: 4. THE [REAL CONDUCT OF WAR ONLY MADE ITS APPEARANCE INCIDENTALLY AND INCOGNITO].
+  "REAL CRITICAL INQUIRY" (1): Wikidata has no item of that name
+        c205-p05: …he tracing of effects to causes. This is the [REAL CRITICAL INQUIRY]; it is indispensable to theory, for everythi…
+  "RESULT IN WAR IS NEVER ABSOLUTE" (1): Wikidata has no item of that name
+        c101-p42: 9. THE [RESULT IN WAR IS NEVER ABSOLUTE].
+  "Roeder" (1): no candidate fits: Q66194598 Roeder (undated and little known (0 sitelinks): a namesake); Q59752277 Mario Roederer (undated and little known (0 sitelinks): a namesake)
+        c04-p03: …l ordered candles, and called in Colonel von [Roeder], the chief of his staff, from the ante-chamb…
+  "Ruhmsucht" (1): Wikidata has no item of that name
+        c103-p29: …s in the words Ehrgeiz (greed of honour) and [Ruhmsucht] (hankering after glory). No doubt it is just…
+  "Russo-German Corps" (1): Wikidata has no item of that name
+        c04-p07: …ame Chief of the Staff of General Walmoden’s [Russo-German Corps], which formed part of the Army of the North …
+  "Schicksal" (1): no candidate fits: Q108632301 Schicksale einer Seele (dated 1899, after 1832); Q132471962 Schicksale hinter Schreibmaschinen (dated 1930, after 1832)
+        c205-n65: [4] “Frage an der [Schicksal],” a familiar quotation from Schiller.—TR.
+  "Secrecy" (1): no candidate fits: Q63489839 Secrecy (undated and little known (0 sitelinks): a namesake); Q7443921 Secrecy (dated 1998, after 1832); Q137431706 Secrecy: The American Experience (first dated 1998, after 1832)
+        c309-p05: [Secrecy] and rapidity are the two factors in this pro…
+  "Self-imposed" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c101-p06: …cience in order to contend against violence. [Self-imposed] restrictions, almost imperceptible and hardl…
+  "SEPARATING PERCEPTION FROM JUDGMENT" (1): Wikidata has no item of that name
+        c203-p03: 2. DIFFICULTY OF [SEPARATING PERCEPTION FROM JUDGMENT]. (ART OF WAR.)
+  "Silesian Army" (1): Wikidata has no item of that name
+        c502-p06: …e relations antecedent to the war (1813, the [Silesian Army], the Army of the North, etc), and although w…
+  "SIMPLIFICATION OF THE KNOWLEDGE REQUIRED" (1): Wikidata has no item of that name
+        c202-p99: 39. GREAT [SIMPLIFICATION OF THE KNOWLEDGE REQUIRED].
+  "Smooth-Bore" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c402-n03: …ne played a great part in the battles of the [Smooth-Bore] era; it was necessitated by the fouling of t…
+  "Socialistic" (1): no candidate fits: Q881 Vietnam (first dated 1976, after 1832); Q83286 Socialist Federal Republic of Yugoslavia (first dated 1946, after 1832); Q211092 Socialist Republic of Slovenia (first dated 1945, after 1832)
+        c00-p12: … their arrangements to prevent the spread of [Socialistic] propaganda beyond certain useful limits. As …
+  "Son of Kunti" (1): Wikidata has no item of that name
+        c00-v25: …han death! . . . . . . Therefore arise, thou [Son of Kunti]! Brace Thine arm for conflict; nerve thy hea…
+  "South Lithuania" (1): Wikidata has no item of that name
+        c625-p67: … corps could not possibly maintain itself in [South Lithuania] so near to the rear of the main body of the …
+  "Spirit of War" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c305-p03: … regulations, laws and customs in which the “[Spirit of War]” by preference finds its expression. And so …
+  "State-unity" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c803-p41: …nd those that took place bear the stamp of a [State-unity] not yet well cemented.
+  "Steel Trust" (1): Wikidata has no item of that name
+        c00-p17: … of Peace at any price, when he built up the [Steel Trust], notify his competitors when and how he prop…
+  "Strategic Doctrine of the French General Staff" (1): Wikidata has no item of that name
+        c407-n32: … rescued him. This is the essence of the new [Strategic Doctrine of the French General Staff]. See the works of Bonnal, Foch, &C.—EDITOR
+  "Suddenness" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c809-p61: …ect of surprise at the opening of the scene. [Suddenness] and irresistible impetuosity are its stronge…
+  "SUPREME DECISION" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c313-p12: …s not difficult to determine: it lies in the [SUPREME DECISION]. Employment must be given to all the forces …
+  "SUSPENSION IN THE ACTION OF WAR UNEXPLAINED BY ANYTHING SAID AS YET" (1): Wikidata has no item of that name
+        c101-p52: 12. A [SUSPENSION IN THE ACTION OF WAR UNEXPLAINED BY ANYTHING SAID AS YET].
+  "TACTICS TRIED TO FIND ITS WAY IN THE SAME DIRECTION" (1): Wikidata has no item of that name
+        c202-p05: 3. THEN [TACTICS TRIED TO FIND ITS WAY IN THE SAME DIRECTION].
+  "Talents of the Commander" (1): Wikidata has no item of that name
+        c304-p01: These are The [Talents of the Commander]; The Military Virtue of the Army; Its Nation…
+  "Tartars of the Crimea" (1): Wikidata has no item of that name
+        c606-p20: …te, which instead of being located, like the [Tartars of the Crimea], on the Black Sea, on the confines of the te…
+  "Tel" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c306-p10: “[Tel] brille au second qui s’éclipse au premier.”
+  "Terrain" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c517-p01: …n the full meaning of the French expression “[Terrain].”
+  "THAT HE WAITS FOR A MORE FAVOURABLE MOMENT FOR ACTION" (1): Wikidata has no item of that name
+        c101-p58: …r side by one single motive alone, which is, [THAT HE WAITS FOR A MORE FAVOURABLE MOMENT FOR ACTION]. Now, at first sight, it appears that this m…
+  "Theatres of War" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c502-p09: … all military events which happen in all the [Theatres of War] in one year is often called a Campaign, stil…
+  "THEN A FALSE VALUE IS GIVEN TO OTHER THINGS" (1): Wikidata has no item of that name
+        c301-p37: 4. WHEN THIS VIEW IS NOT TAKEN, [THEN A FALSE VALUE IS GIVEN TO OTHER THINGS].
+  "THEORY IS IMPOSSIBLE" (1): Wikidata has no item of that name
+        c202-p63: 25. POSITIVE [THEORY IS IMPOSSIBLE].
+  "Theory of the Conduct of War" (1): Wikidata has no item of that name
+        c201-p37: …all “The Art of War” in a limited sense, or “[Theory of the Conduct of War],” or “Theory of the Employment of Armed Forc…
+  "Theory of the Employment of Armed Forces" (1): Wikidata has no item of that name
+        c201-p37: …ense, or “Theory of the Conduct of War,” or “[Theory of the Employment of Armed Forces],” all of them denoting for us the same thing…
+  "Theory of War" (1): no candidate fits: Q7782430 Theory of War (dated 1992, after 1832)
+        c101-p108: … solved we shall examine in the book on the “[Theory of War].” In every case the conception of War, as he…
+  "THEREFORE CONSIDERS THE NATURE OF ENDS AND MEANS" (1): Wikidata has no item of that name
+        c202-p74: 29. THEORY [THEREFORE CONSIDERS THE NATURE OF ENDS AND MEANS]—ENDS AND MEANS IN TACTICS.
+  "THESE ATTEMPTS ARE OPEN TO OBJECTION" (1): Wikidata has no item of that name
+        c202-p23: 12. ALL [THESE ATTEMPTS ARE OPEN TO OBJECTION].
+  "Thine" (1): no candidate fits: Q1994266 Thines (undated and little known (6 sitelinks): a namesake); Q21588609 Thines, Ileia (undated and little known (2 sitelinks): a namesake); Q107139887 Thinelle Anys (first dated 1908, after 1832)
+        c00-v25: … . Therefore arise, thou Son of Kunti! Brace [Thine] arm for conflict; nerve thy heart to meet, A…
+  "THIS ACCORDS BEST WITH THE HUMAN MIND IN GENERAL" (1): Wikidata has no item of that name
+        c101-p86: 22. HOW [THIS ACCORDS BEST WITH THE HUMAN MIND IN GENERAL].
+  "THIS ACCOUNT ALL USE OF KNOWLEDGE WAS DENIED" (1): Wikidata has no item of that name
+        c202-p105: 42. ON [THIS ACCOUNT ALL USE OF KNOWLEDGE WAS DENIED], AND EVERYTHING ASCRIBED TO NATURAL TALENTS.
+  "THIS POINT OF VIEW THEORY BECOMES POSSIBLE" (1): Wikidata has no item of that name
+        c202-p72: 28. BY [THIS POINT OF VIEW THEORY BECOMES POSSIBLE], AND CEASES TO BE IN CONTRADICTION TO PRACTI…
+  "THIS VIEW IS NOT TAKEN" (1): Wikidata has no item of that name
+        c301-p37: 4. WHEN [THIS VIEW IS NOT TAKEN], THEN A FALSE VALUE IS GIVEN TO OTHER THINGS…
+  "THIS VIEW ON THE RIGHT UNDERSTANDING OF MILITARY HISTORY" (1): Wikidata has no item of that name
+        c101-p99: 27. INFLUENCE OF [THIS VIEW ON THE RIGHT UNDERSTANDING OF MILITARY HISTORY], AND ON THE FOUNDATIONS OF THEORY.
+  "Titanic" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c103-p44: …lame, are the best adapted by means of their [Titanic] strength to roll away the enormous masses by…
+  "TO ESTABLISH A POSITIVE THEORY" (1): Wikidata has no item of that name
+        c202-p11: 6. ENDEAVOURS [TO ESTABLISH A POSITIVE THEORY].
+  "TO MATERIAL OBJECTS" (1): Wikidata has no item of that name
+        c202-p13: 7. LIMITATION [TO MATERIAL OBJECTS].
+  "Turks" (1): no candidate fits: Q18221 Turks and Caicos Islands (first dated 1973, after 1832); Q2590736 Ruud Feltkamp (first dated 1989, after 1832); Q2670634 Turks Fruit (dated 1969, after 1832)
+        c606-p21: … silent conquest of the Crimean Tartars; the [Turks] had a greater interest in upholding the latt…
+  "UNCERTAINTY OF ALL DATA" (1): Wikidata has no item of that name
+        c202-p60: 24. THIRD PECULIARITY.—[UNCERTAINTY OF ALL DATA].
+  "Unmistakably" (1): no candidate fits: Q134727086 Unmistakably the Finest (dated 1984, after 1832)
+        c314-p02: …active are for the moment quite neutralised. [Unmistakably] this idea is bound up with the principles co…
+  "Upper Dwina" (1): Wikidata has no item of that name
+        c809-p36: …ian army he would compel their forces on the [Upper Dwina] to succumb. He left at first only the corps …
+  "Upper Italy" (1): Wikidata has no item of that name
+        c514-p46: …ormerly in the Netherlands, on the Rhine, in [Upper Italy], Silesia, and Saxony; for what country can c…
+  "Upper Moselle" (1): no candidate fits: Q1506566 Upper Moselle (undated and little known (4 sitelinks): a namesake)
+        c618-p67: …, as their point of concentration lay on the [Upper Moselle]. Only Macdonald, who, as is known, was at Ni…
+  "Upper Saar" (1): Wikidata has no item of that name
+        c411-n24: … on May 7. 1870, pointing to a battle on the [Upper Saar] as his primary purpose.—EDITOR.
+  "Upper Seine" (1): no candidate fits: Q22395780 Upper Seine Bay (undated and little known (1 sitelinks): a namesake)
+        c809-p133: …therlands, their direction being towards the [Upper Seine], and from thence towards the Loire, with a v…
+  "USAGE STILL UNSETTLED" (1): Wikidata has no item of that name
+        c203-p01: 1.—[USAGE STILL UNSETTLED] (POWER AND KNOWLEDGE. SCIENCE WHEN MERE KNOW…
+  "USE OF FORCE" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c101-p07: 3. UTMOST [USE OF FORCE].
+  "Vedettes" (1): no candidate fits: Q2405662 Vedettes de Paris (first dated 1976, after 1832)
+        c806-p24: … does not sink deep into the details of war, [Vedettes] are not planted, patrols do not make their r…
+  "Vendéans" (1): Wikidata has no item of that name
+        c305-p05: Soldiers may fight bravely like the [Vendéans], and do great things like the Swiss, the Ame…
+  "Vergl" (1): no candidate fits: Q111530778 Dying Down (first dated 1940, after 1832); Q139690674 Vergleichendes Wörterbuch der gotischen Sprache (dated 1939, after 1832)
+        c512-n12: …] All these figures are taken from Chambray. [Vergl]. Bd. vii. 2te Auflage, § 80, ff.
+  "VERY EASY" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p109: …R IS VERY SIMPLE, BUT NOT, AT THE SAME TIME, [VERY EASY].
+  "WAR FIRST APPEARS IN THE ART OF SIEGES" (1): Wikidata has no item of that name
+        c202-p03: 2. TRUE [WAR FIRST APPEARS IN THE ART OF SIEGES].
+  "Wars of the Great King" (1): Wikidata has no item of that name
+        c301-p13: … this campaign, but throughout all the three [Wars of the Great King]!
+  "WAS MERELY THE PREPARATION OF THE ARMED FORCES" (1): Wikidata has no item of that name
+        c202-p01: 1. THE FIRST CONCEPTION OF THE “ART OF WAR” [WAS MERELY THE PREPARATION OF THE ARMED FORCES].
+  "WHEN DOING" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-p01: …D KNOWLEDGE. SCIENCE WHEN MERE KNOWING; ART, [WHEN DOING], IS THE OBJECT.)
+  "WHEN MERE KNOWING" (1): Wikidata has no item of that name
+        c203-p01: …TILL UNSETTLED (POWER AND KNOWLEDGE. SCIENCE [WHEN MERE KNOWING]; ART, WHEN DOING, IS THE OBJECT.)
+  "WHICH ALWAYS ATTEND THE APPLICATION OF THE MEANS" (1): Wikidata has no item of that name
+        c202-p77: 30. CIRCUMSTANCES [WHICH ALWAYS ATTEND THE APPLICATION OF THE MEANS].
+  "WHICH ATTEND THE APPLICATION OF THE MEANS" (1): Wikidata has no item of that name
+        c202-p89: 35. CIRCUMSTANCES [WHICH ATTEND THE APPLICATION OF THE MEANS] OF STRATEGY.
+  "Will of the Commander" (1): Wikidata has no item of that name
+        c103-p27: …f the mass gradually rests its weight on the [Will of the Commander]: by the spark in his breast, by the light of…
+  "Your Excellency" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p03: …seemed still to hesitate, the Author added, “[Your Excellency] will not surely place me in the embarrassmen…
+  "Zischbowitz" (1): Wikidata has no item of that name
+        c718-p04: …side of that convoy, from falling upon it at [Zischbowitz] sooner and more boldly than he did? The fear…

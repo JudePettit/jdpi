@@ -71,10 +71,12 @@ export function mulKept(en = [], mul = [], committed = []) {
 // English aliases Wikidata holds vandalised (build.mjs, record; and the Bibliotheca cast, cast.mjs lakeAliases, so the two
 // cannot drift: the second readers of 5 December 2026): the record keeps the names given here instead of Wikidata's first six, as
 // a canon item keeps its reviewed names (aliases.mjs recordAliases). Each list is the one the lake held before the
-// build that met the damage (3 December 2026), with the day Wikidata was read. An entry leaves the list once Wikidata's English
+// build that met the damage (3 December 2026 for the first two, 10 December 2026 for Cyrus and Cortés), with the day Wikidata was read. An entry leaves the list once Wikidata's English
 // aliases are right again.
 export const ALIAS_OVERRIDES = [
   { q: 'Q18071930', names: ['Siege of Kobani', 'Siege of Kobane', 'Battle of Kobanê', 'Battle of Kobani', 'Battle of Kobane'], why: 'the Siege of Kobanî: its first English aliases are "Siege of Ken alarabi" and "Siege of en alarab Battle of Kobanê", and "Siege of Kobani", "Siege of Kobane" and "Battle of Kobanê" are gone (its English label is damaged too: LABEL_OVERRIDES)', read: '2026-12-03' },
   { q: 'Q834456', names: ['SARS outbreak'], why: 'the 2002–2004 SARS outbreak: its first English alias is a sentence, not a name ("SARS2outbreak contagios a España en 2002 dejando 80.000 muertos."), and its second "Consalud"; "SARS outbreak" is gone', read: '2026-12-03' },
+  { q: 'Q8423', names: ['King of Persia Kyros', 'Cyrus II the Elder', 'King Cyrus', 'King of Persia Cyrus II', 'Kabir Kurushi', 'King of Persia Siroe'], why: 'Cyrus the Great: every English alias is in Thai script (fourteen of them, the first three the Thai for "King of Persia Kyros", "Cyrus II the Elder" and "King Cyrus"), so the Peloponnesian War’s "King Cyrus" lost its entry; the list is the one the lake held before the build of 10 December 2026', read: '2026-12-10' },
+  { q: 'Q7326', names: ['Hernando Corteés Valle de Oaxaca', 'Hernan Cortes', 'Hernán, marqués del Valle de Oaxaca Cortés', 'Hernando Corteés, marqueés del Valle de Oaxaca', 'Hernando Cortees Valle de Oaxaca', 'Fernando Cortees'], why: 'Hernán Cortés: his fifth English alias has a greeting added to it ("Hernando Cortees Valle de Oaxaca hola. cómo estás"); the list is the one the lake held before the build of 10 December 2026', read: '2026-12-10' },
 ];
 export const ALIAS_OVERRIDE = new Map(ALIAS_OVERRIDES.map(({ q, names }) => [q, names]));

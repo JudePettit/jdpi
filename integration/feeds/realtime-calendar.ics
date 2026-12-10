@@ -5,84 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Vitruvian Manager Realtime Calendar
 X-WR-CALDESC:Political events from six months ago to eighteen months ahead 
- (2026-06-08 to 2028-06-08)\, from Vitruvian Manager's Realtime Calendar.
+ (2026-06-10 to 2028-06-10)\, from Vitruvian Manager's Realtime Calendar.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VEVENT
-UID:9d313c7900aad1dd@jdpi.pages.dev
-DTSTAMP:20261208T165325Z
-DTSTART;VALUE=DATE:20260608
-DTEND;VALUE=DATE:20260609
-SUMMARY:Former Supreme Court justice and United Nations High Commissioner f
- or Human Rights Louise Arbour is sworn in as the… (Canada)
-DESCRIPTION:Former Supreme Court justice and United Nations High Commission
- er for Human Rights Louise Arbour is sworn in as the 31st Governor General
-  of Canada.\n\nInauguration: Canada\nReported by CTV: https://www.ctvnews.
- ca/politics/article/louise-arbour-becomes-canadas-31st-governor-general/\n
- Source: https://en.wikipedia.org/wiki/Louise_Arbour\nText: Wikipedia (CC B
- Y-SA 4.0)\, via Vitruvian Manager (jdpi.pages.dev).
-CATEGORIES:Inauguration
-URL:https://en.wikipedia.org/wiki/Louise_Arbour
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:0ac1436dfe79cefb@jdpi.pages.dev
-DTSTAMP:20261208T165325Z
-DTSTART;VALUE=DATE:20260608
-DTEND;VALUE=DATE:20260609
-SUMMARY:Earthquake: 2026 Mindanao earthquake (Philippines)
-DESCRIPTION:On June 8\, 2026\, at 07:37:40 PhST\, a Mw 7.8 earthquake struc
- k offshore southern Mindanao in the Philippines. The United States Geologi
- cal Survey located the epicenter approximately 25 km (16 mi) southwest of 
- Kablalan at a depth of about 57 km (35 mi)\, while the Philippine Institut
- e of Volcanology and Seismology located it 32 km (20 mi) south of Maasim\,
- …\n\nCrisis: Philippines\nSource: https://en.wikipedia.org/wiki/2026_Min
- danao_earthquake\nText: Wikipedia (CC BY-SA 4.0)\, via Vitruvian Manager (
- jdpi.pages.dev).
-CATEGORIES:Crisis
-URL:https://en.wikipedia.org/wiki/2026_Mindanao_earthquake
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:9340a47e39ae36c0@jdpi.pages.dev
-DTSTAMP:20261208T165325Z
-DTSTART;VALUE=DATE:20260609
-DTEND;VALUE=DATE:20260610
-SUMMARY:2026 state visit by Xi Jinping to North Korea
-DESCRIPTION:From 8 to 9 June 2026\, Xi Jinping\, the general secretary of t
- he Chinese Communist Party and president of China\, and his wife Peng Liyu
- an made a state visit to North Korea\, received by Kim Jong Un\, the gener
- al secretary of the Workers' Party of Korea and the president of the State
-  Affairs Commission\, and his wife Ri Sol-ju.\n\nSummit: North Korea\nSour
- ce: https://en.wikipedia.org/wiki/2026_state_visit_by_Xi_Jinping_to_North_
- Korea\nText: Wikipedia (CC BY-SA 4.0)\, via Vitruvian Manager (jdpi.pages.
- dev).
-CATEGORIES:Summit
-URL:https://en.wikipedia.org/wiki/2026_state_visit_by_Xi_Jinping_to_North_K
- orea
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:73460be6ea1d46bc@jdpi.pages.dev
-DTSTAMP:20261208T165325Z
-DTSTART;VALUE=DATE:20260609
-DTEND;VALUE=DATE:20260610
-SUMMARY:2026 Northern Ireland riots (United Kingdom)
-DESCRIPTION:On 9 June 2026\, riots broke out across Belfast following a sta
- bbing attack allegedly committed by an African man the previous evening. F
- urther protests were reported across Northern Ireland and in Glasgow and E
- dinburgh in Scotland\, as well as Southampton in England.\n\nProtest: Unit
- ed Kingdom\nSource: https://en.wikipedia.org/wiki/2026_Northern_Ireland_ri
- ots\nText: Wikipedia (CC BY-SA 4.0)\, via Vitruvian Manager (jdpi.pages.de
- v).
-CATEGORIES:Protest
-URL:https://en.wikipedia.org/wiki/2026_Northern_Ireland_riots
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 BEGIN:VEVENT
 UID:ee820bd95ea3b941@jdpi.pages.dev
 DTSTAMP:20261208T165325Z

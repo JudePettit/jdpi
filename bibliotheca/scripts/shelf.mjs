@@ -1104,6 +1104,93 @@ export const SHELF = [
       // victory's "sphere of influence" (c627-p06) is its reach, not the international-relations concept; Prince
       // Augustus of Prussia (c04-p01) is not the Roman emperor.
       ...untag(...LIBERTY_IDIOMS, 'liberty of choice', 'liberty of action', 'natural law', 'sphere of influence', 'Prince Augustus'),
+      // The cast of 10 December 2026 (step 7, BI-18). Its book-only names (the cast file's "local" overrides: surnames
+      // and places other books give other men, and battles named by their places), given back to their entities here.
+      Daun: 'Q93365', York: 'Q65432', Luxemburg: 'Q357136', Schwartzenburg: 'Q163755', Schwarzenberg: 'Q163755',
+      Laudon: 'Q440276', Eugene: 'Q152428', Scharnhorst: 'Q170340', Bulow: 'Q63023', Hohenlohe: 'Q696782',
+      'Prince Charles': 'Q158232', Archduke: 'Q84201', 'Crown Prince': 'Q57180', 'Russian Emperor': 'Q15193',
+      'Emperor Francis': 'Q130834', Barclay: 'Q157632', Moreau: 'Q333806', Villars: 'Q158654', Bagration: 'Q239260',
+      Fink: 'Q72350', 'Fouqué': 'Q554431', Marlborough: 'Q153803', Massena: 'Q242609', Murat: 'Q151173',
+      Bassano: 'Q1277480', Beaulieu: 'Q563424', Bellegarde: 'Q698430', Carnot: 'Q310767', Choiseul: 'Q289149',
+      Lichtenberg: 'Q57554', Mela: 'Q112009', Melas: 'Q112009', Montalembert: 'Q1093666', Mortier: 'Q273883', Ney: 'Q40756',
+      'Ségur': 'Q2087497', Vaudancourt: 'Q706624', Wedel: 'Q72388', Wrede: 'Q64759', Wittgenstein: 'Q432580',
+      Tempelhof: 'Q105781', Templehof: 'Q105781', Moltke: 'Q44205', Lloyd: 'Q1606988', Mack: 'Q93489',
+      Massenbach: 'Q84477', Jerome: 'Q151087', Schwerin: 'Q70874', 'Prince Louis': 'Q555336', Brunswick: 'Q58773',
+      Dohna: 'Q1085211', Pahlen: 'Q481283', Puysegur: 'Q794545', Cesar: 'Q1048', Elector: 'Q152727',
+      Fabius: 'Q274545', Hanau: 'Q543994', Eylau: 'Q331347', Narva: 'Q155726', Ratisbon: 'Q337960',
+      Ratisbonne: 'Q337960', Ulm: 'Q159072', Hochkirch: 'Q695925', Soor: 'Q695314', Sohr: 'Q695314',
+      Wagram: 'Q467777', Brienne: 'Q763551', Friedland: 'Q241108', Kollin: 'Q127299', Ligny: 'Q855429',
+      Maxen: 'Q699758', Rosbach: 'Q573972', Montereau: 'Q976655', Montmirail: 'Q745543', Arcis: 'Q776552',
+      Blenheim: 'Q154635', 'Champ-Aubert': 'Q642517', Freiberg: 'Q677892', Goehrde: 'Q541647',
+      'Gross Beeren': 'Q339052', Hohenlinden: 'Q705813', Kesselsdorf: 'Q695325', Kesseldorf: 'Q695325',
+      Kealteldorf: 'Q695325', Leoben: 'Q1346429', Liegnitz: 'Q701139', Leignitz: 'Q701139', Lodi: 'Q900945',
+      Maltsch: 'Q4870989', Marathon: 'Q31900', Mergentheim: 'Q913821', Mariendal: 'Q913821', Minden: 'Q683044',
+      Montenotte: 'Q974166', Neerwinden: 'Q1767332', Stienkirk: 'Q1636652',
+      Neresheim: 'Q1217073', Rivoli: 'Q1069936', Tarutino: 'Q1083718', Tauroggen: 'Q1736806', Valmy: 'Q4411',
+      Wartenburg: 'Q1099951', Wavre: 'Q920107', Leuthen: 'Q313435', Katzbach: 'Q1085401', Katsbach: 'Q1085401',
+      Dennewitz: 'Q647827', Kunersdorf: 'Q170400', Czaslau: 'Q688504', 'Dürrenstein': 'Q699665', Lowositz: 'Q694478',
+      'Malo Jaroslewetz': 'Q598090', Marengo: 'Q273011', Aspern: 'Q541626', Kulm: 'Q48253', Hennersdorf: 'Q657406',
+      'Katholisch Hennersdorf': 'Q657406', Torgau: 'Q688802', Bautzen: 'Q170265', Laon: 'Q426026',
+      Gorschen: 'Q329534', Lutzen: 'Q329534', 'Gross-gorschen': 'Q329534', 'Grosz Gorchen': 'Q329534',
+      Landshut: 'Q219110', Directory: 'Q219817', 'Condé': 'Q310837', 'Prince Henry': 'Q50993',
+      // and the names the cast keeps the book's by itself (one-word names Wikidata has a given-name item of):
+      Wilna: 'Q216', Newton: 'Q935', Bernadotte: 'Q52927', Thielman: 'Q70858', Benedek: 'Q78563', Elster: 'Q44729',
+      Wladimir: 'Q2684', Ziethen: 'Q67913', 'General Von Clausewitz': 'Q76430',
+      Coblentz: 'Q3104', // the memoir's "in the year 1816, at Coblentz": Koblenz, the cast's Coblenz
+      // The one idea of the book's own the Master Index has an entry for: strategy, "the theory of the use of combats
+      // for the object of the War" (Book II, chapter 1), which the lake holds as military strategy without the bare word.
+      strategy: 'Q219087', Strategy: 'Q219087', STRATEGY: 'Q219087',
+      // Names the lake gives other men, which here are the sentence's: "Frederick", "Frederick II." and "Frederick the
+      // Second" are Frederick the Great (not the emperor of 1194–1250 the lake gives "Frederick II"); "Alexander" is
+      // Alexander the Great ("could not be an Alexander") and the "Emperor Alexander" Alexander I, as is the "firmness
+      // of Alexander" of 1812 (c205-p66), which is left untagged, as is the bare "Charles" of "After Charles’s
+      // abdication" (Charles V: a decision for the bare word would take the "Charles" of the Archduke's and Prince
+      // Charles's names from the cast); "Duke Charles of Lorraine" is Prince Charles Alexander, "Alexander Farnese"
+      // the Duke of Parma, the "Louis" of "Turenne and Louis in person" Louis XIV; Maude's "Darwin" Charles Darwin and
+      // his "Great Emperor" and Clausewitz's "Conqueror of the World" Napoleon; the Prince of Orange of 1672 William
+      // III; the Crown Prince of Sweden Bernadotte; the Prince Eugene of c313-p14 Eugen of Württemberg (1788–1857).
+      Frederick: 'Q33550', 'Frederick II': 'Q33550', 'Frederick the Second': 'Q33550',
+      Alexander: 'Q8409', 'Emperor Alexander': 'Q15193', ...untag('firmness of Alexander'),
+      'Duke Charles': 'Q158232', Louis: 'Q7742', Darwin: 'Q1035', 'Alexander Farnese': 'Q312903',
+      'Great Emperor': 'Q517', 'Conqueror of the World': 'Q517', 'Prince of Orange': 'Q129987',
+      'Crown Prince of Sweden': 'Q52927', 'Prince Eugene of Wurtemberg': 'Q706514',
+      // The lake's bare entries that this book's names do not mean: Brunswick is always the Duke (seven times: 1787,
+      // 1792, 1806), never the city; Ulm the battle and capitulation of 1805 three times in four (c611-p11 is the
+      // city, in a list of towns); "Prince Henry" Frederick's brother Henry of Prussia (1726–1802), not Henry Frederick,
+      // Prince of Wales. Leaving the lake's city, city and prince out of this book lets the cast see the names.
+      Q2773: null, Q3012: null, Q82631: null,
+      // The "Maine" of "the army of Wrede to the Maine" and "Frankfort on the Maine" is the river Main, not the French
+      // province the lake gives the word (left out of this book).
+      Q732738: null, Maine: 'Q1670',
+      // "Henry IV. (of France)" (c103-p70) and "Under Henry IV." (c803-p39) are Henry IV of France, whose Wikidata
+      // alias the bare words are, as they are England's Henry IV's: fed, the words would be both kings' in every book,
+      // so they are left untagged here. "the Princess William" (Marianne of Hesse-Homburg, wife of Prince William of
+      // Prussia) is not William III; Maude's "the ethics of the struggle" is not the discipline.
+      ...untag('Henry IV', 'Princess William', 'ethics'),
+      // Battles named by their places: Jena is the battle of 1806 ten times in twelve, the town where "near Jena"
+      // (twice); Auerstadt the same battle; Leipsic the battle of 1813 ten times in fourteen (three times the town,
+      // once the campaign, the German campaign of 1813: "the Leipsic Campaign"); Belle-Alliance, Waterloo.
+      Jena: 'Q154426', ...untag('near Jena'), Auerstadt: 'Q154426', Leipsic: 'Q151005', 'Leipsic Campaign': 'Q814235',
+      'Belle-Alliance': 'Q48314', 'Belle Alliance': 'Q48314', 'La Belle Alliance': 'Q48314', 'La Belle-Alliance': 'Q48314',
+      // Wars: "the first Silesian War" is the war of 1740–1742, "the Silesian wars" all three; "the second Punic War",
+      // the wars of the Austrian and the Spanish Succession; the French "Revolutionary Wars".
+      'first Silesian War': 'Q559181', 'first Silesian war': 'Q559181', 'Silesian wars': 'Q699849', 'second Punic War': 'Q6271',
+      'Austrian Succession': 'Q32929', 'Spanish Succession': 'Q150701', 'War of the Spanish': 'Q150701', 'Revolutionary Wars': 'Q207318',
+      // Places the lake has under other names: Brandenburg is the Margraviate ("the Mark"), Nuremburg Nuremberg.
+      Brandenburg: 'Q148499', Nuremburg: 'Q2090',
+      // "Memel", where "the Campaign of 1812 terminate[s]", is the town (Klaipėda); Wikidata gives the river (the
+      // Neman, the book's "Niemen") the same alias.
+      Memel: 'Q776965',
+      // The Condé who is a town (c809-p102, "Condé and Valenciennes"); Bülow the writer (c630-p76 "in Bulow", c413-n07
+      // "Lloyd Bülow", c301-n08 "Lloyd, Bülow"), whom no name of the book feeds alone, so his name is left untagged.
+      ...untag('Condé and Valenciennes', 'in Bulow', 'Lloyd Bülow', 'Lloyd, Bülow'),
+      // Read against their sentences on 10 December 2026: the "Burgundy" of "the canal of Burgundy" (c625-p48) and of
+      // Charles V's monarchy, "composed of Spain, Burgundy, Germany, and Italy" (c803-p44: the Burgundian lands of the
+      // Low Countries), is not the Kingdom of Burgundy the lake gives the word; a "nucleus of resistance" (four
+      // times) is no cell's. "Mockern (Leipsic)" (c512-p16) is York's combat of 16 October 1813, a part of the battle
+      // of Leipzig, and Wikidata's Battle of Möckern is the action of 5 April 1813, so the cast holds the name for
+      // review and it stays untagged.
+      ...untag('Burgundy', 'nucleus'),
     },
   },
   {

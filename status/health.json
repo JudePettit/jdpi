@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-08T21:29:49.447Z",
+  "generated": "2026-12-10T00:16:18.845Z",
   "ok": false,
-  "problems": 8,
+  "problems": 6,
   "failing": [
     {
-      "name": "Scientific, Economics and Digital Briefings refresh",
-      "what": "briefings-refresh.yml",
-      "detail": "last scheduled run failure on 2026-12-08 19:47 UTC: https://github.com/JudePettit/jdpi/actions/runs/48146300914"
+      "name": "Calendars and Integration Hub refresh",
+      "what": "calendar-refresh.yml",
+      "detail": "last scheduled run failure on 2026-12-09 19:05 UTC: https://github.com/JudePettit/jdpi/actions/runs/48381769183"
     },
     {
       "name": "Realtime Battlefield refresh",
@@ -29,20 +29,10 @@
       "detail": "last scheduled run failure on 2026-12-05 04:42 UTC: https://github.com/JudePettit/jdpi/actions/runs/47480083049"
     },
     {
-      "name": "Scientific Briefing on the site",
-      "what": "live science/briefing/data/stories.json",
-      "detail": "the site serves a copy 17 h older than the repository"
-    },
-    {
-      "name": "Economics Briefing on the site",
-      "what": "live econ/briefing/data/stories.json",
-      "detail": "the site serves a copy 17 h older than the repository"
-    },
-    {
-      "name": "Digital Briefing on the site",
-      "what": "live digital/briefing/data/stories.json",
-      "detail": "the site serves a copy 17 h older than the repository"
+      "name": "OSINT sanctions index refresh",
+      "what": "sanctions-refresh.yml",
+      "detail": "last scheduled run failure on 2026-12-09 22:24 UTC: https://github.com/JudePettit/jdpi/actions/runs/48419792970"
     }
   ],
-  "run": "https://github.com/JudePettit/jdpi/actions/runs/48165773246"
+  "run": "https://github.com/JudePettit/jdpi/actions/runs/48438155411"
 }

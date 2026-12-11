@@ -1,0 +1,1144 @@
+The History of the Peloponnesian War: the cast — 773 names the lake does not know, seen at least twice
+  resolved 371 into 358 records: 332 auto (fed to the lake), 26 review (fed once a human flips them); 302 unresolved; 100 skipped by the overrides
+  threshold 0.75; 472 overrides; era 431 BC–411 BC, names bound to 400 BC (400 BC for a name only a note uses)
+
+Auto: fed to the lake: 332
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.93  Q187982    person       450 BC–404 BC Alcibiades (112)                                Alcibiades — Athenian statesman
+  0.95  Q311742    person       500 BC–422 BC Brasidas (105)                                  Brasidas — 5th century BC Spartan general
+  0.95  Q355727    person       445 BC–395 BC Tissaphernes (98)                               Tissaphernes — Persian Satrap of Lydia and Ionia (445–395 BC)
+  0.85  Q315822    person       500 BC–413 BC Nicias (96)                                     Nicias — 5th c. BCE Athenian politician and general, son of Niceratus
+  0.77  Q1363688   polity       900 BC–146 BC Corinth (95)                                    Ancient Corinth — city-state in ancient Greece
+  0.94  Q504986    person       412 BC–413 BC Demosthenes (93)                                Demosthenes — 5th-century BC Athenian military general
+  0.96  Q11772     polity       1200 BC–600 Hellas (88)                                     Ancient Greece — Greek civilization from 1200 BC to 600 AD
+  0.52  Q189901    polity                   Argos (83)                                      Argos, Peloponnese — city in Argolis, Peloponnese, Greece
+  0.70  Q5035174   place                    Pylos (57) + Coryphasium                        Cape Zonchio — cape in Pylos-Nestor municipality, Greece
+  0.69  Q3693378   polity                   Corcyra (52)                                    Corcyra — ancient city in Greece
+  0.65  Q318426    person       500 BC–413 BC Perdiccas (52)                                  Perdiccas II of Macedon — king of Macedonia
+  0.82  Q748832    place        900 BC–     Chios (50)                                      Chios — Greek town on the homonymous island
+  0.92  Q504975    person       500 BC–460 BC Gylippus (50)                                   Gylippus — Ancient Spartan general
+  0.79  Q202826    person       470 BC–398 BC Agis (47) + King Agis                           Agis II — Eurypontid king of Sparta from 427/6 to 400/399 BC
+  0.84  Q752355    person       500 BC–460 BC Astyochus (47)                                  Astyochus — 5th-century BC Spartan navarch
+  0.86  Q173096    place                    Euboea (47)                                     Euboea — Greek island
+  0.66  Q42307600  polity                   Megara (45)                                     Megara — ancient Greek city-state
+  0.64  Q999468    polity                   Potidæa (45)                                    Potidaea — ancient city of Chalcidice
+  0.85  Q782278    place                    Naupactus (44)                                  Nafpaktos — town in Greece
+  0.96  Q217414    polity       437 BC–     Amphipolis (41) + Ennea Hodoi, Nine Ways        Amphipolis — ancient city of Macedonia, Greece
+  0.89  Q41741     polity                   Thrace (40)                                     Thrace — geographical and historical region in Southeast Europe
+  0.76  Q187570    place                    Boeotia (38)                                    Boeotia — historical region in Central Greece
+  0.90  Q58976     place                    Piraeus (35)                                    Piraeus — city and port of Attica region, Greece
+  0.87  Q6514      place                    Hellespont (34)                                 Dardanelles — strait in northwestern Turkey
+  0.89  Q128087    place                    Lesbos (34)                                     Lesbos — Greek island located in the northeastern Aegean Sea
+  0.62  Q189059    place                    Mitylene (33)                                   Mytilene — city on the Greek island of Lesbos
+  0.72  Q314518    person                   Pausanias (33)                                  Pausanias — Spartan general and regent (died c. 477 BC)
+  0.85  Q298220    person       500 BC–422 BC Cleon (32)                                      Cleon — Athenian statesman and general (died 422 BC)
+  0.69  Q2537089   place                    Nisaea (30)                                     Nisaea — port in ancient Megara, Greece
+  0.65  Q1903      place        729 BC–     Catana (29)                                     Catania — city in Sicily, Italy
+  0.66  Q313731    person       450 BC–420 BC Archidamus (25)                                 Archidamus II — Eurypontid king of Sparta from 469/8 to 427/6 BC
+  0.94  Q13666     polity       800 BC–     Messina (25) + Zancle                           Messina — Italian comune in Sicily
+  0.99  Q80398     person       494 BC–429 BC Pericles (25)                                   Pericles — Athenian statesman, orator and general (c. 495 – 429 BC)
+  0.85  Q2338787   person       –428 BC     Phormio (25)                                    Phormio — Athenian general and admiral
+  0.80  Q233576    polity                   Epidaurus (24)                                  Epidaurus — ancient city in Argolis, Greece
+  0.60  Q3589176   place                    Epipolae (24)                                   Epipoli — district of ancient Syracuse, Sicily
+  0.77  Q620874    place                    Ionia (24)                                      Ionia — historic region in western Asia Minor (modern-day Turkey)
+  0.83  Q11931074  place                    Laconia (24)                                    Laconia — historical region of ancient Greece
+  0.87  Q742538    polity                   Plataea (24)                                    Plataea — ancient city, located in Greece in southeastern Boeotia
+  0.89  Q191082    place                    Aegina (23)                                     Aegina — Greek island of the Saronic Gulf
+  0.83  Q972556    person       450 BC–413 BC Eurymedon (23)                                  Eurymedon — Athenian general (died 413 BC)
+  0.76  Q462484    null                     Helots (23)                                     helots — Greek population ruled by Sparta
+  0.85  Q190138    polity                   Leucas (23) + Leucadia                          Lefkada — Greek island in the Ionian Sea
+  0.67  Q8471      place        800 BC–     Rhegium (22)                                    Reggio Calabria — commune of Italy
+  0.94  Q1263300   person       499 BC–424 BC Sitalces (22)                                   Sitalces — 5th century BC king of Thracian Odrysia
+  0.87  Q416070    place                    Acarnania (20)                                  Acarnania — historical region in West Greece
+  0.90  Q367407    person       500 BC–408 BC Hermocrates (20)                                Hermocrates — 5th-century BC Syracusan politician and strategos
+  0.78  Q37340     null                     Apollo (19) + Delian Apollo, Pythian Apollo     Apollo — god in Greek and later Roman mythology
+  0.85  Q83431346  person       450 BC–412 BC Chalcideus (19)                                 Chalcideus — 5th c. BCE Spartan admiral
+  0.66  Q1006561   null                     Decelea (19)                                    Decelea — ancient Athenian deme
+  0.72  Q1184284   null                     Delium (18)                                     Delium — lost sanctuary of Apollo on coast of Boeotia
+  0.89  Q173148    place                    Delos (18)                                      Delos — island in Greece with famous Apollo sanctuary
+  0.65  Q692847    place                    Egesta (17)                                     Segesta — ancient city
+  0.85  Q313467    person       600 BC–490 BC Hippias (17)                                    Hippias — Tyrant of Athens from 527 to 510 BC
+  0.49  Q1160195   polity                   Mantinea (17)                                   Mantineia — ruined ancient city in Arcadia, Greece
+  0.52  Q1553409   person       450 BC–500 BC Pisander (17)                                   Peisandros — 5th-century BC Athenian magistrate and politician
+  0.84  Q963571    polity                   Scione (17)                                     Scione — ancient Greek city
+  0.95  Q179552    person       524 BC–459 BC Themistocles (17)                               Themistocles — Athenian politician and general (c. 524–459 BC)
+  0.63  Q83285     place                    Epidamnus (16)                                  Durrës — city in Albania
+  0.83  Q12882434  place                    Panactum (16)                                   Panactum — ancient Athenian fortress of Parnitha mountain, Greece
+  0.91  Q11337385  person       –411 BC     Pedaritus (16)                                  Pedaritus — 5th c. BCE Spartan admiral, son of Leon
+  0.77  Q572507    person       500 BC–411 BC Phrynichus (16)                                 Phrynichus — Athenian politician and general (died 411 BC)
+  0.84  Q1268859   polity                   Eion (15)                                       Eion — ancient city on the Strymon river, Greece
+  0.85  Q21546504  person       –514 BC     Harmodius (15)                                  Harmodius — Athenian tyrant-slayer
+  0.90  Q3271807   person       499 BC–401 BC Alcidas (14)                                    Alcidas — 5th-century BC Spartan admiral
+  0.86  Q854843    polity       599 BC–853  Camarina (14)                                   Kamarina — ancient city on the southern coast of Sicily
+  0.80  Q749640    person       475 BC–418 BC Laches (14)                                     Laches — Athenian aristocrat and general (c. 475–418 BCE)
+  0.84  Q106299847 person       420 BC–     Paches (14)                                     Paches
+  0.84  Q207239    place                    Cythera (13)                                    Kythira — Greek island in the Ionian Sea
+  0.81  Q6536845   place                    Elis (13)                                       Ancient Elis — region of Ancient Greece
+  0.88  Q1352188   person       450 BC–400 BC Hagnon (13)                                     Hagnon — 5th-century BC Athenian general and statesman
+  0.84  Q204127    place                    Strymon (13)                                    Struma — river in Bulgaria and Greece
+  0.73  Q166919    place                    Thessaly (13)                                   Thessaly — geographic region of Greece
+  0.70  Q336446    polity                   Abydos (12)                                     Abydos — ancient city of Mysia in modern-day Turkey
+  0.96  Q23725     polity       667 BC–330  Byzantium (12)                                  Byzantium — ancient Greek city, precursor of Constantinople
+  0.77  Q11914082  person                   Clearidas (12)                                  Clearidas — Spartan general
+  0.80  Q60748920  person                   Cnemus (12)                                     Cnemus — Spartan navarch from 430 to 429/428 BC
+  0.90  Q690575    polity       1100 BC–    Cnidus (12)                                     Knidos — ancient city of Caria in modern-day Turkey
+  0.66  Q2625955   place                    Pallene (12)                                    Kassandra Peninsula — peninsula of Chalkidiki, Greece
+  0.87  Q458256    person       500 BC–     Pharnabazus (12)                                Pharnabazus II — Persian satrap of Hellespontine Phrygia from 413 to 374 BC
+  0.85  Q43048     polity       1600 BC–    Rhodes (12)                                     Rhodes — island in Aegean sea, Greece
+  0.69  Q202422    polity                   Salamis (12)                                    Salamis Island — island in the Saronic Gulf near Piraeus, Greece
+  0.89  Q1663876   person       450 BC–404 BC Strombichides (12)                              Strombichides — late 5th-century BC Athenian admiral and politician
+  0.83  Q645234    polity                   Tegea (12)                                      Tegea — ancient polis and archaeological site in Peloponnese, Greece
+  0.93  Q139083    person       450 BC–403 BC Theramenes (12)                                 Theramenes — Athenian statesman (died 404 BC)
+  0.67  Q34201     null                     Zeus (12) + Olympian Zeus                       Zeus — Greek god of the sky and king of the gods
+  0.70  Q21552855  person       –514 BC     Aristogiton (11)                                Aristogiton — Athenian tyrant-slayer
+  0.49  Q1019919   null                     Boeotarchs (11)                                 Boeotarch — federal official of ancient Boeotia
+  0.76  Q1018197   place                    Eresus (11)                                     Eresos — village on the Greek island of Lesbos
+  0.85  Q659791    place                    Locris (11)                                     Locris — historical region
+  0.68  Q3305786   polity                   Mende (11)                                      Mende — ancient Greek city
+  0.79  Q16613536  place                    Olpae (11)                                      Olpae — town of ancient Amphilochia
+  0.84  Q952173    polity       628 BC–250 BC Selinus (11)                                    Selinunte — city of Sicily
+  0.81  Q633757    polity                   Aspendus (10)                                   Aspendos — ancient Greco-Roman city in Antalya province of Turkey
+  0.65  Q608095    polity                   Caunus (10)                                     Kaunos — ancient city in Turkey
+  0.79  Q204728    place                    Chalcidice (10)                                 Chalkidiki — peninsula of Macedonia, Greece
+  0.96  Q39971     polity       689 BC–     Gela (10)                                       Gela — Italian comune
+  0.92  Q523070    person       469 BC–414 BC Lamachus (10)                                   Lamachus — 5th-century BC Athenian general
+  0.78  Q2016870   polity                   Oeniadae (10)                                   Oiniadai — town of ancient Acarnania, Greece
+  0.83  Q1141669   polity       –318 BC     Olynthus (10)                                   Olynthus — ancient city in Chalkidiki, Greece
+  0.80  Q18073696  polity                   Oropus (10)                                     Oropus — an ancient Greek city at the border of Attica and Boeotia
+  0.91  Q371564    person       500 BC–408 BC Pleistoanax (10) + King Pleistoanax             Pleistoanax — 5th century BC Agiad King of Sparta
+  0.82  Q488240    place                    Leontini (9)                                    Lentini — Italian comune
+  0.73  Q11225429  polity       2000 BC–    Thebes (9)                                      Thebes — ancient Greek city-state
+  0.88  Q22647     polity       3000 BC–500 Troy (9) + Ilium                                Troy — ancient Homeric-era city in northwest Asia Minor; it is known as the setting for the Greek 
+  0.74  Q144880    polity                   Zacynthus (9)                                   Zakynthos — Greek island in the Ionian Sea
+  0.77  Q2790451   place                    Achaea (8) + Achaia                             Achaea — ancient region in Peloponnese
+  0.80  Q12873561  polity                   Anactorium (8)                                  Anactorium — ancient town of Acarnania, Greece
+  0.79  Q34374     place                    Crete (8)                                       Crete — island of Greece
+  0.87  Q1226901   person       450 BC–406 BC Diomedon (8)                                    Diomedon — 5th c. BCE Athenian military
+  0.84  Q320367    place                    Eretria (8)                                     Eretria — town in Euboea, Greece
+  0.91  Q1111219   polity       648 BC–409 BC Himera (8)                                      Himera — ancient city
+  0.77  Q5860679   polity                   Lepreum (8)                                     Lepreon — ancient city in Ilia, Greece
+  0.82  Q203979    polity                   Melos (8)                                       Milos — island of the Cyclades, Greece
+  0.70  Q132198    place                    Methymna (8)                                    Mithymna — modern village on the island Lesbos, Greece
+  0.58  Q935675    polity                   Pegae (8)                                       Pagae — ancient coastal town of the Megarid
+  0.80  Q3561270   polity                   Siphae (8)                                      Siphae — fortified coastal town of Boeotia
+  0.86  Q354403    person       440 BC–389 BC Thrasybulus (8)                                 Thrasybulus — Athenian general and politician (c. 440 – 388 BC)
+  0.89  Q2244996   person       450 BC–406 BC Thrasyllus (8)                                  Thrasyllus — Athenian general and statesman (died 406 BC)
+  0.73  Q661559    polity                   Ambracia (7)                                    Ambracia — ancient city in Greece
+  0.67  Q12898802  place                    Arcadia (7)                                     Arcadia — historical region of ancient Greece
+  0.47  Q178488    place                    Cephallenia (7)                                 Cephalonia — Greek island in the Ionian Sea
+  0.80  Q200133    place                    Chalcis (7)                                     Chalkída — Greek city in Central Greece region
+  0.47  Q3774282   place                    Chersonese (7)                                  Thracian Chersonese — ancient name of the Gallipoli peninsula
+  0.78  Q5376153   person                   Endius (7)                                      Endius — late 5th-century BC Spartan ephor
+  0.74  Q38012     null                     Hera (7)                                        Hera — Greek goddess, wife and sister of Zeus
+  0.80  Q376693    work                     Hermae (7)                                      herma — type of sculpture with a head and often a torso above a plain lower section, often with ma
+  0.81  Q602538    place                    Ithome (7)                                      Ithome — mountain in Messenia, Peloponnese, Greece
+  0.50  Q76026     null         499 BC–449 BC Median War (7)                                  Greco-Persian Wars — series of conflicts between the Achaemenid Empire of Persia and poleis of t
+  0.64  Q645572    place                    Megarid (7)                                     Megaris — historical region west of Attica, in ancient Greece
+  0.88  Q1476333   person       500 BC–410 BC Mindarus (7)                                    Mindarus — Spartan general
+  0.89  Q242172    person       550 BC–527 BC Pisistratus (7)                                 Pisistratus — 6th century BCE tyrant of ancient Athens
+  0.74  Q11946456  person                   Ramphias (7)                                    Ramphias — Spartan officer (5th century BCE)
+  0.67  Q928689    null                     Sciritae (7)                                    Sciritae — Spartan class
+  0.84  Q368628    polity       2000 BC–    Sicyon (7)                                      Sicyon — ancient Greek city state Sicyon situated in the northern Peloponnesus
+  0.72  Q1172765   person       –445 BC     Teres (7)                                       Teres I — first king of Odrysian state
+  0.73  Q204096    place                    Thasos (7)                                      Thasos — Greek island in north Aegean Sea
+  0.84  Q1756498   person       500 BC–412 BC Therimenes (7)                                  Therimenes
+  0.70  Q581494    place                    Troezen (7)                                     Troezen — modern village and ancient town in Greece
+  0.88  Q129165    person       519 BC–465 BC Xerxes (7)                                      Xerxes I — fifth Achaemenid emperor (486–465 BC)
+  0.59  Q4670000   place                    Acharnae (6)                                    Acharnes — northern suburb of Athens, Greece
+  0.72  Q297086    person       –454 BC     Alexander (6)                                   Alexandros I of Macedon — ruler of Macedonia from c. 498 to 454 BC
+  0.76  Q4897312   person       412 BC–412 BC Amorges (6)                                     Amorges — late 5th-century BC Carian rebel leader
+  0.83  Q193214    place                    Caria (6)                                       Caria — historical region of Asia Minor
+  0.77  Q111565756 place                    Cenchreae (6)                                   Cenchreae — eastern port town of ancient Corinth
+  0.82  Q218102    person       510 BC–450 BC Cimon (6)                                       Cimon — Athenian statesman
+  0.68  Q243456    polity       –1207       Cuma (6)                                        Cumae — ancient Roman city near Naples, Italy
+  0.61  Q7595052   place                    Cyllene (6)                                     Kyllini, Elis — town & port in Greece, Peloponnese, Elis
+  0.68  Q204905    place                    Eleusis (6)                                     Elefsina — modern city in West Attica, Greece
+  0.66  Q723091    polity                   Erythrae (6)                                    Erythrae — ruined city of the Ionian League in present day Izmir, Turkey
+  0.61  Q279048    polity                   Iasus (6)                                       Iasos — ancient city of Caria in modern-day Turkey
+  0.81  Q1229422   polity                   Lampsacus (6)                                   Lampsacus — ancient city of Troas in modern-day Turkey
+  0.68  Q1412043   polity                   Phlius (6)                                      Phlius — ancient city in Corinthia, Greece
+  0.81  Q963666    person       500 BC–460 BC Pissuthnes (6)                                  Pisutnes — Achaemenid satrap of Lydia from c. 440 to 415 BCE
+  0.70  Q11949702  person       450 BC–400 BC Sicanus (6)                                     Sicanus — ancient Syracusan officer, son of Execestes
+  0.73  Q25408797  polity                   Stratus (6)                                     Stratos — ancient polis of Aetolia
+  0.69  Q779310    place                    Tanagra (6)                                     Tanagra — modern village in Boeotia, Greece
+  0.81  Q380401    person       525 BC–475 BC Xanthippus (6)                                  Xanthippus — Athenian politician and father of Pericles (c.525–475 BC)
+  0.78  Q203923    place                    Achelous (5)                                    Achelous River — river in central Greece
+  0.78  Q2861005   polity                   Argilus (5)                                     Argilus — ancient city in Macedonia, Greece
+  0.47  Q37122     war                      Athene (5)                                      Athena — goddess of wisdom and war in ancient Greek religion and mythology
+  0.81  Q549874    place                    Chaeronea (5)                                   Chaeronea — modern village in Boeotia, Greece
+  0.58  Q917162    polity                   Chalce (5)                                      Halki — island in Greece
+  0.85  Q3271893   person       450 BC–403 BC Charicles (5)                                   Charicles — 5th-century BC Athenian politician, one of the Thirty Tyrants
+  0.77  Q536598    polity                   Clazomenae (5)                                  Klazomenai — ancient city of Ionia, in modern-day Turkey
+  0.55  Q530532    person       401 BC–401 BC Clearchus (5)                                   Clearchus of Sparta — Spartan general
+  0.72  Q41680     null                     Dionysus (5)                                    Dionysus — ancient Greek god of winemaking and wine
+  0.77  Q1234913   polity                   Elaeus (5)                                      Elaeus — ancient city of Thrace in modern-day Turkey
+  0.75  Q11919461  person                   Epitadas (5)                                    Epitadas
+  0.42  Q994564    place                    Hermione (5)                                    Ermioni — small town in Argolis, Peloponnese, Greece
+  0.73  Q11926887  person                   Ischagoras (5)                                  Ischagoras — 5th c. BCE Spartan officer
+  0.83  Q192483    place                    Lemnos (5)                                      Lemnos — island of Greece
+  0.80  Q1163616   place                    Long Walls (5)                                  Long Walls — city wall in ancient Athens
+  0.80  Q1330828   place                    Mycale (5)                                      Mycale — mountain range
+  0.65  Q612914    null                     Neodamodes (5)                                  Neodamodes — spartan military, helot (slave) soldiers
+  0.83  Q2067668   person       500 BC–427 BC Peithias (5)                                    Peithias — Leader of Corcyra
+  0.68  Q288216    null                     Perioeci (5)                                    Perioeci — Spartan free non-citizens
+  0.71  Q2084734   person       450 BC–413 BC Phaeax (5)                                      Phaeax — 5th-century BC Athenian orator and statesman
+  0.66  Q41127     null                     Poseidon (5)                                    Poseidon — one of the twelve Olympians presiding over the sea, storms, earthquakes and horses
+  0.80  Q593737    polity                   Sestos (5)                                      Sestos — ancient city in Thrace
+  0.56  Q705260    person       450 BC–405 BC Seuthes (5)                                     Seuthes I — 5th-century BC king of the Odrysians in Thrace
+  0.72  Q4894643   polity                   Spartolus (5)                                   Spartolos — ancient Greek city
+  0.44  Q429430    polity                   Syme (5)                                        Symi — Greek island in Dodecanese
+  0.68  Q17586     polity                   Teos (5)                                        Teos — maritime city of Ionia
+  0.80  Q602564    polity                   Thurii (5)                                      Thurii — city of Magna Graecia, situated on the Tarentine gulf
+  0.77  Q3036391   polity                   Thyrea (5)                                      Thyrea — ancient city in Cynuria, Greece
+  0.75  Q65088955  place                    Triopium (5)                                    Triopium — ancient city of Caria, in modern-day Turkey
+  0.73  Q11955344  person                   Xenares (5)                                     Xenares — 5th-century BCE Spartan ephor
+  0.80  Q26857     place                    Aetolia (4)                                     Aetolia — mountainous region of western Greece
+  0.77  Q5698407   person       450 BC–500 BC Agesandridas (4)                                Hegesandridas — spartan general during the Peloponnesian War
+  0.75  Q4721377   person                   Alexicles (4)                                   Alexicles — Athenian general (5th-century BC)
+  0.75  Q4748292   polity                   Amphilochian Argos (4)                          Amphilochian Argos — town of ancient Amphilochia
+  0.77  Q571082    polity                   Antandrus (4)                                   Antandrus — ancient city of Troas in modern-day Turkey
+  0.79  Q42434557  polity       800 BC–     Antissa (4)                                     Antissa — ancient city on Lesbos, Greece
+  0.86  Q294942    person       540 BC–468 BC Aristides (4)                                   Aristides — Athenian general and statesman (530–468 BC)
+  0.47  Q347628    person       600 BC–450 BC Artabazus (4)                                   Artabazos I of Phrygia — 5th-century BC Persian general and satrap
+  0.73  Q130321    place                    Athos (4)                                       Mount Athos — mountain in northeastern Greece
+  0.74  Q593295    polity                   Coronea (4)                                     Koroneia — ancient city in Boeotia, Greece
+  0.69  Q433466    person       700 BC–700 BC Cylon (4)                                       Cylon of Athens — 7th century BC Athenian noble and coup leader
+  0.86  Q212087    person                   Eurystheus (4)                                  Eurystheus — king of Mycenae in Greek mythology
+  0.83  Q37495     place                    Ionian Sea (4)                                  Ionian Sea — elongated bay of the Mediterranean Sea, south of the Adriatic Sea, bounded by Souther
+  0.40  Q1247667   place                    Lyncus (4)                                      Lynkestis — historical region
+  0.68  Q212150    place                    Marathon (4)                                    Marathon — modern town in Attica, Greece
+  0.75  Q1529070   polity                   Mycalessus (4)                                  Mycalessus — ancient city of Boeotia
+  0.80  Q748108    place                    Nemea (4)                                       Nemea — ancient sanctuary of Zeus in Corinthia, Greece
+  0.82  Q38888     polity                   Olympia (4)                                     Olympia — town on the Peloponnese peninsula in Greece, site of the ancient Olympic Games
+  0.70  Q1855083   polity                   Orchomenos (4)                                  Orchomenus — ancient Greek city-state of Arcadia
+  0.64  Q13574822  polity                   Orchomenus (4)                                  Orchomenus — ancient Greek city-state of Boeotia
+  0.80  Q1397559   person       434 BC–360 BC Pagondas (4)                                    Pagondas — 5th-century BC Theban general and statesman
+  0.55  Q627458    person       500 BC–460 BC Pharnaces (4)                                   Pharnaces II of Phrygia — 5th-century BCE ruler of the satrapy of Hellespontine Phrygia
+  0.87  Q595329    polity       700 BC–     Phaselis (4)                                    Phaselis — Greek and Roman city on the coast of ancient Lycia; ruins north of the modern town Teki
+  0.84  Q3563531   place        –551        Pheia (4)                                       Pheia — ancient coastal town of western Greece
+  0.47  Q166       place                    Pontus (4)                                      Black Sea — sea between Europe and Asia
+  0.73  Q20101728  person                   Salynthius (4)                                  Salynthius — king of the Agraeans in the 5th century BC
+  0.42  Q849911    place                    Taenarus (4)                                    Cape Matapan — cape at south tip of Greece, ancient Taenarum
+  0.81  Q194450    place                    Thermopylae (4)                                 Thermopylae — ancient fortified passage in central Greece
+  0.77  Q1057414   place                    Trachis (4)                                     Trachis — region and city-state in ancient Greece
+  0.78  Q284841    place                    Ambracian Gulf (3)                              Ambracian Gulf — bay in Greece, between Epirus and West Greece
+  0.69  Q335560    person       480 BC–411 BC Antiphon (3)                                    Antiphon of Rhamnus — 5th century BC Athenian orator
+  0.72  Q5709417   person                   Asopius (3)                                     Asopius — Athenian admiral
+  0.56  Q370485    place                    Atalanta (3)                                    Atalanti Island — island of Greece
+  0.74  Q182483    person       559 BC–522 BC Cambyses (3)                                    Cambyses II — The second Achaemenid emperor (530–522 BC)
+  0.71  Q718102    person       600 BC–480 BC Cleombrotus (3)                                 Cleombrotus — Regent of Sparta between 480 and 479 BC
+  0.71  Q1789784   place                    Crommyon (3)                                    Krommyon — ancient settlement in the Corinthia, Greece
+  0.37  Q19262713  null                     Demiurgi (3)                                    demiurge — magistrate in Ancient Greece
+  0.79  Q725269    person       500 BC–500 BC Diodotus (3)                                    Diodotus — 5th-century BC Athenian politician
+  0.73  Q11774448  place                    Doberus (3)                                     Doberus — ancient town and archaeological site
+  0.70  Q12877135  polity                   Epidaurus Limera (3)                            Epidauros Limera — ancient city in Lakonia, Greece
+  0.62  Q1137741   place                    Euripus (3)                                     Euripus Strait — strait in Greece, separating Euboea from the mainland
+  0.81  Q468608    person       600 BC–478 BC Gelo (3)                                        Gelo — Tyrant of Syracuse (died 478 BC)
+  0.76  Q749507    place                    Geraneia (3)                                    Geraneia — mountain range in Corinthia Regional Unit, Greece
+  0.87  Q122248    person                   Heracles (3)                                    Heracles — divine hero in Greek mythology, son of Zeus and Alcmene
+  0.79  Q658437    polity                   Imbros (3)                                      Imbros — island off the northwestern coast of Turkey
+  0.65  Q189689    person       500 BC–424 BC King Artaxerxes (3)                             Artaxerxes I — sixth Achaemenid emperor (475–424 BC)
+  0.80  Q18927     place                    Lycia (3)                                       Lycia — geopolitical region in Anatolia
+  0.77  Q549658    place                    Malian Gulf (3)                                 Malian Gulf — bay east of Lamia, Central Greece
+  0.71  Q137799341 person                   Melesippus (3)                                  Melesippus — son of the Spartan Diacritus
+  0.45  Q1611219   null                     Munychia (3)                                    Munichia — hill and harbor with Artemis sanctuary in Piraeus, Greece
+  0.80  Q132564    polity       3000 BC–    Mycenæ (3)                                      Mycenae — ancient city, now an archaeological site in Argolis, Greece
+  0.76  Q639861    place                    Mygdonia (3)                                    Mygdonia — historical region of Macedonia, Greece
+  0.82  Q2011740   person       450 BC–500 BC Myronides (3)                                   Myronides — 5th-century BC Athenian general
+  0.61  Q119771    polity                   Notium (3)                                      Notion — ancient city of Ionia, in modern-day Turkey
+  0.72  Q11939252  place                    Oeneon (3)                                      Oeneon — town of ancient Locris, Greece
+  0.73  Q7103538   polity                   Orneae (3)                                      Orneae — ancient city of the Argolid
+  0.77  Q133123    place                    Patrae (3)                                      Patras — city in Greece
+  0.56  Q985596    place                    Pharsalus (3)                                   Farsala — town in Thessaly, Greece
+  0.77  Q2637650   place                    Phocis (3)                                      Phocis — historical region of Greece
+  0.82  Q4957784   polity       –430 BC     Prasiae (3)                                     Prasiae — ruined Spartan port town in Laconia in ancient Greece that was sacked by Athens
+  0.65  Q639126    place                    Pydna (3)                                       Archaia Pydna — modern village in Pieria, Greece
+  0.49  Q6489      place                    Rhodope (3)                                     Rhodope Mountains — mountain range in southeastern Balkans
+  0.73  Q11950686  polity                   Sollium (3)                                     Sollium — ancient Greek town in Acarnania
+  0.74  Q1136637   place                    Sunium (3)                                      Sounion — cape and archaeological site in Lavreotiki municipality, Attica, Greece
+  0.79  Q9355443   person       500 BC–460 BC Tamos (3)                                       Tamos — late 5th-century BC Egyptian mercenary admiral
+  0.71  Q65068781  place                    Teichiussa (3)                                  Teichiussa — ancient Greek town
+  0.82  Q1370557   person       500 BC–447 BC Tolmides (3)                                    Tolmides — Athenian general during the First Peloponnesian War
+  0.87  Q42937     war          1258 BC–1180 BC Trojan War (3)                                  Trojan War — legendary war in Greek mythology
+  0.69  Q188615    place                    Abdera (2)                                      Abdera — modern town in Xanthi, Greece
+  0.73  Q216551    place                    Actium (2)                                      Akri — cape with ancient Apollo sanctuary in western Greece
+  0.78  Q684871    person       800 BC–760 BC Ameinocles (2)                                  Ameinocles — ancient Corinthian shipbuilder
+  0.74  Q13074886  place                    Amyclae (2)                                     Amyclae — ancient settlement and Apollo sanctuary in Lakonoia
+  0.65  Q175741    place                    Andros (2)                                      Andros — Greek island in the Cyclades
+  0.67  Q21556058  person       550 BC–     Archedice (2)                                   Archedice — Daughter of Hippias, the 6th-century BC tyrant of Athens
+  0.72  Q25105448  place                    Artemisium (2)                                  Cape Artemisio — cape in Istiaia-Aidipsos municipality, Euboea, Greece
+  0.81  Q192469    person                   Atreus (2)                                      Atreus — king of Mycenae, father of Agamemnon
+  0.73  Q378855    place                    Bottiaea (2)                                    Bottiaea — historical region in Imathia, Macedonia, Greece
+  0.73  Q508186    polity                   Casmenae (2)                                    Casmenae — ancient settlement in Sicily
+  0.26  Q630974    null                     Ceramicus (2)                                   Kerameikos — ancient graveyard and neighborhood in Athens
+  0.76  Q11912302  person       427 BC–427 BC Charoeades (2)                                  Charoeades — Athenian general killed in Sicily427 BCE
+  0.38  Q1147780   place                    Cithaeron (2)                                   Kithairon — mountain range between West Attica and Boeotia, Greece
+  0.81  Q475679    person       500 BC–     Cleandridas (2)                                 Cleandridas — 5th century BCE Spartan general
+  0.81  Q363832    person       401 BC–390 BC Conon (2)                                       Conon — ancient Athenian general and admiral
+  0.71  Q11915699  polity                   Coronta (2)                                     Coronta — ancient city of Acarnania
+  0.68  Q1786468   polity                   Cranii (2)                                      Kranioi — ancient city in Greece
+  0.73  Q2542709   place                    Crestonia (2)                                   Crestonia — ancient region of Macedonia
+  0.78  Q171132    place                    Cyclades (2)                                    Cyclades — Greek island group in the Aegean Sea
+  0.83  Q8423      person       600 BC–530 BC Cyrus (2)                                       Cyrus the Great — founder of the Achaemenid Empire (559–529 BC)
+  0.62  Q615449    polity                   Cyzicus (2)                                     Cyzicus — ancient city of Mysia in modern-day Turkey
+  0.47  Q190103    null                     Dioscuri (2)                                    Castor and Pollux — Greek mythical siblings
+  0.62  Q1245027   person       500 BC–395 BC Dorieus (2)                                     Dorieus of Rhodes — 5th-century BC Greek boxer and Olympic victor
+  0.64  Q11917732  place                    Drabescus (2)                                   Drabeskos — ancient town of northern Greece
+  0.73  Q1231662   polity                   Dyme (2)                                        Dyme — ancient Greek city in Achaea
+  0.69  Q65070079  place                    Embatum (2)                                     Embatum — ancient city of Ionia, in modern-day Turkey
+  0.69  Q65070090  place                    Erae (2)                                        Erae — Ionian town
+  0.69  Q60790821  place                    Eupalium (2)                                    Eupalium — ancient town of central Greece
+  0.73  Q5518433   polity                   Galepsus (2)                                    Galepsus — ancient Greek city
+  0.70  Q15616542  place                    Graea (2)                                       Graea — region or city of ancient Greece
+  0.72  Q336428    person                   Hellen (2)                                      Hellen — mythological progenitor of the Hellenes
+  0.74  Q207323    place                    Hiera (2)                                       Vulcano — small volcanic island north of Sicily
+  0.61  Q3080551   null                     Hyacinthia (2)                                  Hyacinthia — ancient Spartan religious festival
+  0.74  Q490793    place                    Hyccara (2)                                     Carini — Italian comune
+  0.72  Q11926258  place                    Hysiae (2)                                      Hysiae — ancient Argive garrison town in Argolis, Greece
+  0.40  Q209576    place                    Icarus (2)                                      Icaria — Greek island in the Aegean Sea
+  0.55  Q668956    person       500 BC–500 BC Inaros (2)                                      Inaros II — 5th century BC Egyptian ruler
+  0.78  Q1569087   person       500 BC–410 BC Lampon (2)                                      Lampon — Athenian soothsayer and interpreter of dreams and oracles
+  0.67  Q178405    polity                   Larisa (2)                                      Larissa — city and capital of Thessaly region, Greece
+  0.73  Q3219865   place                    Laurium (2)                                     Lavrio — town in Attica, Greece
+  0.77  Q426893    place                    Leros (2)                                       Leros — island in the Aegean Sea
+  0.68  Q11931948  polity                   Limnaea (2)                                     Limnaia — ancient city of Acarnania, Greece
+  0.59  Q1432674   polity                   Magnesia (2)                                    Magnesia on the Maeander — ancient city of Ionia, in modern-day Turkey
+  0.69  Q11936412  person                   Melesander (2)                                  Melesander — Athenian military officer
+  0.87  Q5715      place        3100 BC–    Memphis (2)                                     Memphis — ancient capital of Egypt
+  0.75  Q1925381   place                    Methana (2)                                     Methana — harbor town on the Methana Peninsula, Greece
+  0.80  Q210350    person       550 BC–489 BC Miltiades (2)                                   Miltiades — Greek Athenian statesman and general (c.550–489 BC)
+  0.84  Q23168     person                   Minos (2)                                       Minos — Greek mythology character, son of Zeus and Europa, king of Crete
+  0.55  Q487929    polity                   Mylae (2)                                       Milazzo — Italian urban comune
+  0.64  Q7071204   person       450 BC–400 BC Nymphodorus (2)                                 Nymphodorus of Abdera — ancient Greek Proxenos
+  0.70  Q60790130  place                    Oenophyta (2)                                   Oenophyta — ancient city of Boeotia
+  0.48  Q7101662   polity                   Orestheum (2)                                   Oresthasium — ancient city in Arkadia
+  0.70  Q12872620  person                   Oroedus (2)                                     Oroedus — king of king of the Parauaeans
+  0.76  Q249561    place                    Paeonia (2)                                     Paeonia — ancient region and kingdom in the Balkans
+  0.35  Q16341464  null                     Panathenaea (2)                                 Panathenaeae — ancient Greek festival
+  0.51  Q865111    person                   Pandion (2)                                     Pandion I — legendary king of Athens
+  0.62  Q213679    polity                   Pella (2)                                       Pella — capital of the ancient kingdom of Macedon
+  0.80  Q192485    person                   Pelops (2)                                      Pelops — son of Tantalus in Greek mythology, king of Pisa in the Peloponnesus region
+  0.83  Q212827    person                   Philoctetes (2)                                 Philoctetes — mythological character
+  0.70  Q428732    polity                   Phocaea (2)                                     Phocaea — ancient city of Ionia, in modern-day Turkey
+  0.52  Q1232814   place                    Phthiotis (2)                                   Phthia — in Greek mythology city or district in ancient Thessaly
+  0.40  Q947374    null                     Polemarchs (2)                                  polemarch — military rank
+  0.72  Q294840    person       574 BC–522 BC Polycrates (2)                                  Polycrates — 6th century BC tyrant of Samos
+  0.70  Q60792267  polity                   Proschium (2)                                   Proschium — ancient city of Aetolia
+  0.48  Q3475000   place                    Scandea (2)                                     Scandeia — ancient Greek city
+  0.71  Q15079762  person                   Scironides (2)                                  Scironides — ancient Athenian strategos
+  0.68  Q3960039   place                    Sicania (2)                                     Sicania — region of the Sicani ancient people of Sicily
+  0.71  Q1583181   polity       –168 BC     Sigeum (2)                                      Sigeion — ancient city of Thrace, in modern-day Turkey
+  0.71  Q3973090   person                   Sthenelaidas (2)                                Sthenelaidas — Spartan ephor in 432 BC
+  0.73  Q211817    place                    Tenedos (2)                                     Bozcaada — island off the northwestern coast of Turkey
+  0.82  Q1138506   person                   Tereus (2)                                      Tereus — Thracian king in Greek mythology
+  0.69  Q11951694  person                   Teutiaplus (2)                                  Teutiaplus — 5th c. BCE Elean military leader
+  0.70  Q17631597  polity                   Thyssus (2)                                     Thyssus — town of Chalcidice in ancient Macedon
+  0.69  Q15961462  place                    Tripodiscus (2)                                 Tripodiscus — ancient town of the Megarid, Greece
+  0.66  Q111217589 place                    Trogilus (2)                                    Trogilus — ancient coastal settlement near Syracuse in Sicily
+  0.39  Q206730    place                    Tyrrhenia (2)                                   Etruria — region of Central Italy
+
+Review: not fed until a human flips them (overrides): 26
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.70  Q1638072   polity                   Torone (15)                                     Toroni — village in Greece
+        override (review): Torone in Chalcidice: only the modern village (Toroni) found, no item of the ancient city; the name is one of its aliases; undated; 21 sitelinks; 15 mentions; next: Q106448339 Torone; held: a one-word name for an item known to 21 sites
+  0.73  Q188527    place                    Naxos (13)                                      Naxos Island — largest island of the Cyclades in the Aegean Sea
+        override (review): Naxos in Sicily (11 of 13 uses) has no ancient item, only the modern comune; the island (c04-p07, c05-p20) cannot be split from it by the bare name; the name is one of its aliases; undated; 80 sitelinks; 13 mentions; next: Q530644 Naxos
+  0.69  Q10264221  person       500 BC–359 BC King Darius (10) + Darius                       Darius — son of Artaxerxes II
+        override (review): Darius I and Darius II: the bare name means more than one man or place in this book, and the tagger cannot split it by the name alone; left untagged; the name is its label; 500 BC–359 BC, in the era 431 BC–411 BC; 6 sitelinks; 4 mentions; next: Q10264223 Darius; held: Q10264223 Darius is close behind; a one-word name for an item known to 6 sites; also as Darius (4)
+  0.75  Q29789244  person       450 BC–     Pythodorus (8)                                  Pythodorus — Athenian general
+        override (review): the archon of 432 (c06-p02) and the general of 426–424: the bare name means more than one man or place in this book, and the tagger cannot split it by the name alone; left untagged; the name is its label; 450 BC–360 BC, in the era 431 BC–411 BC; 2 sitelinks; 8 mentions; next: Q138786442 Pythodorus; held: a one-word name for an item known to 2 sites
+  0.63  Q1286112   person                   Sybota (8)                                      Sybotas — ancient king of Messenia
+        override (review): the Sybota isles and the harbour of Sybota on the mainland: the bare name means more than one man or place in this book, and the tagger cannot split it by the name alone; left untagged; only the start of its name matches; of legend; 8 sitelinks; 8 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 8 sites
+  0.84  Q9143205   person                   Acanthus (7)                                    Acanthus — son of Autonous in Greek mythology
+        override (review): Acanthus, the Andrian colony, and Acanthus the Spartan signatory (c15-p27): no item of the city found; the name is its label; of legend; 5 sitelinks; 7 mentions; no other candidate; held: a one-word name for an item known to 5 sites
+  0.70  Q52327     place                    Heraclea (7)                                    Policoro — Italian comune
+        override (review): Heraclea in Trachis has no item of its own (Trachis is the region); the name is one of its aliases; undated; 58 sitelinks; 7 mentions; next: Q302511 Heraclea Pontica
+  0.57  Q970958    person       520 BC–446 BC Callias (5)                                     Callias II — 5th-century BC Greek statesman, soldier and diplomat
+        override (review): Callias, father of Callicrates, and Callias, son of Calliades, the general at Potidæa: the bare name means more than one man or place in this book, and the tagger cannot split it by the name alone; left untagged; the name is one word of its name; 520 BC–446 BC, before the era; 27 sitelinks; 5 mentions; next: Q24081455 Callias; held: Q24081455 Callias is close behind; a one-word name for an item known to 27 sites
+  0.74  Q1082828   place                    Cos (5)                                         Cos — commune in Ariège, France
+        override (review): the island of Cos: no item reached in this run; the name is its label; undated; 38 sitelinks; 5 mentions; next: Q8693 Coswig; held: a one-word name for an item known to 38 sites
+  0.64  Q570434    person                   Idomene (5)                                     Idomeneus — Greek mythical character, King of Crete
+        override (review): Idomene in Amphilochia and in Macedonia: the bare name means more than one man or place in this book, and the tagger cannot split it by the name alone; left untagged; only the start of its name matches; of legend; 32 sitelinks; 5 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 32 sites
+  0.59  Q134178    polity       3300 BC–1100 BC Minoa (5)                                       Minoan civilization — Bronze Age civilization flourishing on Crete and other Aegean islands fr
+        override (review): the island off Megara: no item found; only the start of its name matches; 3300 BC–1100 BC, before the era; 84 sitelinks; 5 mentions; next: Q432472 Minoa Pediada Municipality; held: only the start of its name matches
+  0.94  Q7235      person       496 BC–406 BC Sophocles (5)                                   Sophocles — ancient Greek playwright
+        override (review): Sophocles, son of Sostratides, the general: the item found is the playwright or one of the Thirty; the name is its label; 496 BC–406 BC, in the era 431 BC–411 BC; 217 sitelinks; 5 mentions; no other candidate
+  0.55  Q1388775   person       500 BC–500 BC Theagenes (5)                                   Theagenes of Thasos — ancient Greek boxer
+        override (review): Theagenes, tyrant of Megara (c05-p08), and the Athenian envoy and signatory: the bare name means more than one man or place in this book, and the tagger cannot split it by the name alone; left untagged; the name is one word of its name; 500 BC–500 BC, before the era; 18 sitelinks; 5 mentions; next: Q183495 Theagenes of Megara; held: Q183495 Theagenes of Megara is close behind; a one-word name for an item known to 18 sites
+  0.74  Q15783227  person                   Anaia (4)                                       Anaea — Amazon in Greek myth
+        override (review): Anaia opposite Samos: no item found; the name is one of its aliases; of legend; 1 sitelinks; 4 mentions; no other candidate; held: a one-word name for an item known to 1 sites
+  0.82  Q622809    person                   Pyrrha (4)                                      Pyrrha — daughter of Epimetheus and Pandora in Greek mythology
+        override (review): Pyrrha in Lesbos: no item found; the name is its label; of legend; 36 sitelinks; 4 mentions; next: Q64073707 Pyrrha; held: a one-word name for an item known to 36 sites
+  0.80  Q3607385   polity       663 BC–     Acrae (3)                                       Akrai — Greek colony founded in Sicily by the Syracusans in 663 BC
+        override: Acrae, the Syracusan colony, is right here (c18-p05 and two more), but its Wikidata alias "Acre" would tag Acre in Palestine in the Decline and Fall (24 in a dry re-tag of 11 December 2026): held until the alias is dropped (but the shelf leaves it out of this book); the name is one of its aliases; 663 BC–, in the era 431 BC–411 BC; 12 sitelinks; 3 mentions; no other candidate; noted: a one-word name for an item known to 12 sites
+  0.74  Q138658740 person                   Asine (3)                                       Asine — daughter of Lacedaemon in Greek mythology
+        override (review): the Messenian and the Laconian Asine: the bare name means more than one man or place in this book, and the tagger cannot split it by the name alone; left untagged; the name is its label; of legend; 0 sitelinks; 3 mentions; no other candidate; held: a one-word name for an item known to 0 sites
+  0.76  Q6050752   person                   Astacus (3)                                     Astacus — son of Poseidon and the nymph Olbia
+        override (review): Astacus in Acarnania: only the modern town found; the name is its label; of legend; 1 sitelinks; 3 mentions; no other candidate; held: a one-word name for an item known to 1 sites
+  0.70  Q793862    person       450 BC–428 BC Lysicles (3)                                    Lysicles — Athenian politician and general (died 428 BC)
+        override (review): the father of Abronichus (c04-p02) and the general of 428: the bare name means more than one man or place in this book, and the tagger cannot split it by the name alone; left untagged; the name is its label; 450 BC–428 BC, in the era 431 BC–411 BC; 12 sitelinks; 3 mentions; next: Q2778552 Lysicles; held: Q2778552 Lysicles is close behind; a one-word name for an item known to 12 sites
+  0.77  Q1764704   person                   Methone (3)                                     Methone — mythological character
+        override (review): Methone in Laconia and in Macedonia: the bare name means more than one man or place in this book, and the tagger cannot split it by the name alone; left untagged; the name is its label; of legend; 2 sitelinks; 3 mentions; no other candidate; held: a one-word name for an item known to 2 sites
+  0.70  Q966927    place                    Arne (2)                                        Arné — commune in Hautes-Pyrénées, France
+        override (review): Arne in Chalcidice and the Boeotian Arne: the bare name means more than one man or place in this book, and the tagger cannot split it by the name alone; left untagged; the name is its label; undated; 37 sitelinks; 2 mentions; next: Q935744 Wałcz; held: a one-word name for an item known to 37 sites
+  0.55  Q44005     person       600 BC–489 BC Cleomenes (2)                                   Cleomenes I — Agiad King of Sparta from c.524 BC to c.490 BC
+        override (review): Cleomenes I (c05-p08) and Cleomenes the regent, brother of Pleistoanax (c09-p26), who has no item: the bare name means more than one man or place in this book, and the tagger cannot split it by the name alone; left untagged; the name is one word of its name; 600 BC–489 BC, before the era; 38 sitelinks; 2 mentions; next: Q202262 Cleomenes; held: a one-word name for an item known to 38 sites
+  0.47  Q2275983   place        1 BC–       Eryx (2)                                        Eryx — ancient city of Sicily
+        override: the city of the Elymi in Sicily (but first dated 1 BC, after 400 BC); the name is its label; first dated 1 BC, after 400 BC; 15 sitelinks; 2 mentions; next: Q430157 Eryx; noted: Q430157 Eryx is close behind; a one-word name for an item known to 15 sites
+  0.39  Q1089391   place                    Lade (2)                                        Ladern-sur-Lauquet — commune in Aude, France
+        override (review): the island off Miletus: no item found; only the start of its name matches; undated; 43 sitelinks; 2 mentions; next: Q608732 Ladevèze-Ville; held: only the start of its name matches; Q608732 Ladevèze-Ville is close behind
+  0.54  Q55918     place                    Melitia (2)                                     Melizzano — Italian comune
+        override (review): Melitia in Achaia Phthiotis: no item found; only the start of its name matches; undated; 50 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches
+  0.53  Q1324137   place                    Therme (2)                                      Thermes-Magnoac — commune in Hautes-Pyrénées, France
+        override (review): Therme on the Thermaic Gulf: no item found; only the start of its name matches; undated; 34 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 34 sites
+
+Book-only names: 41, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Pylos": 'Q5035174', // Cape Zonchio (in the shelf)
+  "Perdiccas": 'Q318426', // Perdiccas II of Macedon (in the shelf)
+  "Agis": 'Q202826', // Agis II (in the shelf)
+  "King Agis": 'Q202826', // Agis II (in the shelf)
+  "Ennea Hodoi": 'Q217414', // Amphipolis (in the shelf)
+  "Nine Ways": 'Q217414', // Amphipolis (in the shelf)
+  "Epipolae": 'Q3589176', // Epipoli (in the shelf)
+  "Delian Apollo": 'Q37340', // Apollo (in the shelf)
+  "Pythian Apollo": 'Q37340', // Apollo (in the shelf)
+  "Egesta": 'Q692847', // Segesta (in the shelf)
+  "Pisander": 'Q1553409', // Peisandros (in the shelf)
+  "Olympian Zeus": 'Q34201', // Zeus (in the shelf)
+  "King Pleistoanax": 'Q371564', // Pleistoanax (in the shelf)
+  "Pegae": 'Q935675', // Pagae (in the shelf)
+  "Cephallenia": 'Q178488', // Cephalonia (in the shelf)
+  "Median War": 'Q76026', // Greco-Persian Wars (in the shelf)
+  "Teres": 'Q1172765', // Teres I (in the shelf)
+  "Alexander": 'Q297086', // Alexandros I of Macedon (in the shelf)
+  "Cuma": 'Q243456', // Cumae (in the shelf)
+  "Athene": 'Q37122', // Athena (in the shelf)
+  "Chalce": 'Q917162', // Halki (in the shelf)
+  "Clearchus": 'Q530532', // Clearchus of Sparta (in the shelf)
+  "Hermione": 'Q994564', // Ermioni (in the shelf)
+  "Seuthes": 'Q705260', // Seuthes I (in the shelf)
+  "Syme": 'Q429430', // Symi (in the shelf)
+  "Lyncus": 'Q1247667', // Lynkestis (in the shelf)
+  "Pontus": 'Q166', // Black Sea (in the shelf)
+  "Taenarus": 'Q849911', // Cape Matapan (in the shelf)
+  "Demiurgi": 'Q19262713', // demiurge (in the shelf)
+  "King Artaxerxes": 'Q189689', // Artaxerxes I (in the shelf)
+  "Rhodope": 'Q6489', // Rhodope Mountains (in the shelf)
+  "Ceramicus": 'Q630974', // Kerameikos (in the shelf)
+  "Cithaeron": 'Q1147780', // Kithairon (in the shelf)
+  "Cyrus": 'Q8423', // Cyrus the Great (in the shelf)
+  "Icarus": 'Q209576', // Icaria (in the shelf)
+  "Nymphodorus": 'Q7071204', // Nymphodorus of Abdera (in the shelf)
+  "Orestheum": 'Q7101662', // Oresthasium (in the shelf)
+  "Panathenaea": 'Q16341464', // Panathenaeae (in the shelf)
+  "Polemarchs": 'Q947374', // polemarch (in the shelf)
+  "Scandea": 'Q3475000', // Scandeia (in the shelf)
+  "Tyrrhenia": 'Q206730', // Etruria (in the shelf)
+
+Skipped by the overrides: 100
+  "Athenian" (310) → Q395367 Ancient Agora of Athens: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Peloponnesian" (59) → Q33745 Peloponnesian War: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Hellenic" (58) → Q2042538 Hellenic: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Syracusan" (52) → Q18747429 Syracusan Expedition to Elba and Corsica: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Argive" (31) → Q189901 Argos, Peloponnese: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Thracian" (26) → Q35958 Bosporus Strait: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Mede" (25) → Q41045 Mede: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Boeotian" (24) → Q833665 Boeotian confederation: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Chalcidian" (22) → Q2042616 Chalkidian League: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Medes" (22) → Q100837 Medesano: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Chian" (19) → Q16963 Jiangsu: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Leon" (14) → Q274987 Leon: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Thracians" (14) → Q41741 Thrace: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Arrhabaeus" (12) → Q12224011 Arrhabaeus: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Eurylochus" (12) → Q993387 Eurylochus: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Persian" (12) → Q9168 Persian: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Olympic" (11) → Q807 Lausanne: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Ionian" (10) → Q37495 Ionian Sea: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Niceratus" (10) → Q1747169 Niceratus: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Philip" (10) → Q176912 Philip: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Attic" (9) → Q1116966 Attiches: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Laconian" (9) → Q589877 Laconian Gulf: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Nicostratus" (9) → Q1154304 Nicostratus: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Lichas" (8) → Q922330 Lichas: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Macedonian" (8) → Q83958 Macedonia: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Plataean" (8) → Q588892 Serpent Column: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Samian" (7) → Q10261 Pythagoras: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Alcamenes" (6) → Q505640 Alcamenes: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Aristocrates" (6) → Q666652 Aristokrates: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Clinias" (6) → Q1400157 Cleinias of Tarentum: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Iapygian" (6) → Q17077415 Iapygian-Tarentine Wars: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Phoenicians" (6) → Q41642 Phoenicia: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Aristonymus" (5) → Q30277457 Aristonymus: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Messenian" (5) → Q5555632 First Messenian War: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Panormus" (5) → Q2656 Palermo: Panormus in Achaia and in Milesia, not Palermo: no item found
+  "Paralus" (5) → Q11944102 Paralus: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Tellis" (5) → Q19672524 Tellis of Sicyon: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Timocrates" (5) → Q20102047 Timocrates: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Aetolian" (4) → Q4688764 Aetolian Campaign: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Euthydemus" (4) → Q6499786 Euthydemus: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Hermon" (4) → Q2750544 Hermon: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Procles" (4) → Q1164796 Procles: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Admetus" (3) → Q192109 Admetus: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Aeolian" (3) → Q179883 Aeolian Islands: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Andrian" (3) → Q373802 Andrian: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Antisthenes" (3) → Q179149 Antisthenes: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Arcesilaus" (3) → Q2860691 Arcesilaus: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Aristocles" (3) → Q859 Plato: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Chaereas" (3) → Q106879595 Chaereas: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Cleobulus" (3) → Q365950 Cleobulus of Lindos: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Epicles" (3) → Q3726840 Epicles: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Euphemus" (3) → Q749123 Euphemus: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Isthmian" (3) → Q18385210 Poseidon Temple of Isthmia: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Menander" (3) → Q1232560 Menander: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Menas" (3) → Q1570626 Menasha: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Paeonians" (3) → Q249561 Paeonia: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Timagoras" (3) → Q1123808 Timagoras: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Trojan" (3) → Q42937 Trojan War: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Zeuxidamus" (3) → Q1266218 Zeuxidamus: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Aeantides" (2) → Q403401 Aiantides: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Aeginetan" (2) → Q12279474 Aeginetan War: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Aeolus" (2) → Q172549 Aeolus: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Agatharchus" (2) → Q174063 Agatharchus: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Agrianes" (2) → Q396585 Ergene: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Amyntas" (2) → Q482105 Amyntas: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Amyrtaeus" (2) → Q318000 Amyrtaeus: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Androcles" (2) → Q27892783 Androcles: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Andromedes" (2) → Q18281870 Andromedes: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Archestratus" (2) → Q15078203 Archestratus: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Arsaces" (2) → Q704100 Arsaces: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Artaphernes" (2) → Q312893 Artaphernes: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Autocles" (2) → Q786919 Autocles: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Callimachus" (2) → Q364492 Callimachus: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Carneus" (2) → Q5044177 Carnus: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Chionis" (2) → Q819979 Mount Olympus: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Cleaenetus" (2) → Q81639388 Cleaenetus: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Cleopompus" (2) → Q58024617 Cleopompus: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Crenae" (2) → Q10548629 Crenaeus: "Crenae, or the Wells", an Amphilochian spot: no item found
+  "Derdas" (2) → Q1199983 Derdas: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Egyptian" (2) → Q180568 Egyptian Empire: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Eucles" (2) → Q1373668 Eucles: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Euctemon" (2) → Q167157 Euctemon: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Eurymachus" (2) → Q3060909 Eurymachus: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Evarchus" (2) → Q1372075 Evarchus: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Heraclides" (2) → Q1383804 Heracleides of Cyme: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Illyrian" (2) → Q35976 Illyrian: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Learchus" (2) → Q1462644 Learchus: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Lycomedes" (2) → Q1330532 Lycomedes: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Megabazus" (2) → Q1917012 Megabazus: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Metagenes" (2) → Q862593 Metagenes: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Myrtilus" (2) → Q615912 Myrtilus: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Nemean" (2) → Q199438 Nemean lion: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Odrysian" (2) → Q870517 Odrysian kingdom: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts
+  "Orestes" (2) → Q192407 Orestes: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Proteas" (2) → Q7251219 Proteas of Macedon: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Rhium" (2) → Q2665646 Battle of Rhium: the Rhium of Achaia and of Molycrium (two capes): no item found for either
+  "Tantalus" (2) → Q182101 Tantalus: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Thessalus" (2) → Q1995551 Thessalus: a man (or hero) of the book whom no Wikidata item found fits: the run’s pick is another man or a thing; left untagged
+  "Tyrrhenian" (2) → Q38882 Tyrrhenian Sea: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts (the Tyrrhenian sea of c12-p31 and c23-p10 included: the word is the adjective)
+  "Yes" (2) → Q35581 Hokkaidō: not a name: a word at a sentence’s head
+
+Unresolved: 302
+  "Athenians" (1142): no candidate fits: Q97016174 Athenians being Delivered to the Minotaur in the Cretan Labyrinth (first dated 1855, after 400 BC)
+        c01-p01: …f the war between the Peloponnesians and the [Athenians], beginning at the moment that it broke out, …
+  "Lacedaemonians" (469): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p06: … with modern ideas, was first adopted by the [Lacedaemonians], the rich doing their best to assimilate the…
+  "Syracusans" (228): Wikidata has no item of that name
+        c10-p37: …des, son of Euphiletus, to Sicily, where the [Syracusans] and Leontines were at war. The Syracusans ha…
+  "Peloponnesians" (224): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p01: …an, wrote the history of the war between the [Peloponnesians] and the Athenians, beginning at the moment t…
+  "Argives" (144): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p03: …lenes: in his poems they are called Danaans, [Argives], and Achaeans. He does not even use the term…
+  "Corinthians" (136): no candidate fits: Q123808 Second Epistle to the Corinthians (first dated 56, after 400 BC)
+        c01-p14: …more closely to the sea. It is said that the [Corinthians] were the first to approach the modern style …
+  "Boeotians" (107): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p13: …years after the capture of Ilium, the modern [Boeotians] were driven out of Arne by the Thessalians, …
+  "Hellenes" (107): no candidate fits: Q41 Greece (first dated 1821, after 400 BC)
+        c01-p01: …vement yet known in history, not only of the [Hellenes], but of a large part of the barbarian world—…
+  "Corcyraeans" (64): Wikidata has no item of that name
+        c01-p14: …t in history was between the Corinthians and [Corcyraeans]; this was about two hundred and sixty years …
+  "Lacedaemonian" (61): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p21: …. For instance, there is the notion that the [Lacedaemonian] kings have two votes each, the fact being th…
+  "Plataeans" (59): Wikidata has no item of that name
+        c06-p03: …nd of the sudden occupation of the town, the [Plataeans] concluded in their alarm that more had enter…
+  "Mantineans" (54): Wikidata has no item of that name
+        c11-p27: …ell-mell together, with the exception of the [Mantineans], who were massed on the left, without howeve…
+  "Chians" (49): no candidate fits: Q32128284 Chianse (undated and little known (1 sitelinks): a namesake); Q113565533 ChianShu Chen (undated and little known (0 sitelinks): a namesake); Q45486884 Yang Baoyi (first dated 1852, after 400 BC)
+        c06-p09: …an confederacy. That of Athens comprised the [Chians], Lesbians, Plataeans, the Messenians in Naup…
+  "Corinthian" (44): no candidate fits: Q11302755 Corinthian (undated and little known (1 sitelinks): a namesake)
+        c01-p14: …alleys were built; and we have Ameinocles, a [Corinthian] shipwright, making four ships for the Samian…
+  "Thebans" (43): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p03: …zen two, Leucas ten, and Ambracia eight. The [Thebans] and Phliasians were asked for money, the Ele…
+  "Acarnanians" (40): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p06: …an Locrians for instance, the Aetolians, the [Acarnanians], and that region of the continent; and the c…
+  "Ambraciots" (40): Wikidata has no item of that name
+        c02-p03: … made for volunteer settlers, and a force of [Ambraciots], Leucadians, and Corinthians was dispatched.…
+  "Mitylenians" (38): Wikidata has no item of that name
+        c09-p02: …i of Athens, informed the Athenians that the [Mitylenians] were forcibly uniting the island under their…
+  "Chalcidians" (35): Wikidata has no item of that name
+        c02-p29: …lt of Potidæa. He also made overtures to the [Chalcidians] in the direction of Thrace, and to the Botti…
+  "Eleans" (34): Wikidata has no item of that name
+        c02-p03: …ans and Phliasians were asked for money, the [Eleans] for hulls as well; while Corinth herself fur…
+  "Megarians" (31): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p02: …de their several accusations; among them the [Megarians], in a long list of grievances, called specia…
+  "Sicels" (31): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p02: … day. These islands lie off the coast of the [Sicels] and Messinese, and were allies of the Syracu…
+  "Four Hundred" (29): no candidate is a person, place, polity, battle, war, organisation or work
+        c25-p29: …in setting up this very government, when the [Four Hundred] were overthrown and hardly dealt with by the…
+  "Messenians" (26): Wikidata has no item of that name
+        c04-p08: …f the Helots were the descendants of the old [Messenians] that were enslaved in the famous war; and so…
+  "Melians" (24): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p05: …ias, son of Niceratus; wishing to reduce the [Melians], who, although islanders, refused to be subj…
+  "Ionians" (23): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p14: …ch a large revenue affords. Subsequently the [Ionians] attained to great naval strength in the reig…
+  "Dorians" (21): no candidate fits: Q25757154 Dorian Finney-Smith (first dated 1993, after 400 BC); Q27119798 Dorian Godon (first dated 1996, after 400 BC)
+        c01-p13: …expedition to Ilium. Twenty years later, the [Dorians] and the Heraclids became masters of Peloponn…
+  "Egestaeans" (21): Wikidata has no item of that name
+        c18-p06: …voked their aid more urgently than ever. The [Egestaeans] had gone to war with their neighbours the Se…
+  "Milesians" (20): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p20: …truce, war broke out between the Samians and [Milesians] about Priene. Worsted in the war, the Milesi…
+  "Locrians" (19): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p18: …e Boeotian exiles from Orchomenus, with some [Locrians] and Euboean exiles, and others who were of t…
+  "Siceliots" (19): Wikidata has no item of that name
+        c11-p04: …the different belligerents in Sicily; by the [Siceliots] themselves against each other, and by the At…
+  "Spartan" (19): no candidate fits: Q21193874 John Diggle (undated and little known (4 sitelinks): a namesake); Q270222 Michigan State University (first dated 1855, after 400 BC); Q773325 Spartanburg (first dated 1831, after 400 BC)
+        c04-p03: …e the counsels of their government: besides, [Spartan] feeling was at that time very friendly towar…
+  "Corcyraean" (17): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p03: … the route by sea being avoided from fear of [Corcyraean] interruption. When the Corcyraeans heard of …
+  "Phoenician" (17): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p16: …ng only left to be subdued by Darius and the [Phoenician] navy.
+  "Aeginetans" (16): Wikidata has no item of that name
+        c02-p18: …want of ships of war for the war against the [Aeginetans], before the Persian invasion, Corinth suppli…
+  "Aetolians" (16): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p06: …hion, the Ozolian Locrians for instance, the [Aetolians], the Acarnanians, and that region of the con…
+  "Lesbians" (16): no candidate fits: Q110269508 Lesbians in Nazi Germany (undated and little known (9 sitelinks): a namesake); Q6530271 Lesbians and Gays Support the Miners (first dated 1984, after 400 BC); Q64735694 Les lesbiennes dépassent les frontières (first dated 2011, after 400 BC)
+        c06-p09: …deracy. That of Athens comprised the Chians, [Lesbians], Plataeans, the Messenians in Naupactus, mos…
+  "Samians" (16): Wikidata has no item of that name
+        c01-p14: …nthian shipwright, making four ships for the [Samians]. Dating from the end of this war, it is near…
+  "Spartans" (16): no candidate fits: Q270222 Michigan State University (first dated 1855, after 400 BC)
+        c04-p05: …o surrender. This event took place while the [Spartans] were still supreme. But the violence of Paus…
+  "Thessalians" (16): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p13: …ern Boeotians were driven out of Arne by the [Thessalians], and settled in the present Boeotia, the for…
+  "Leontines" (15): no candidate fits: Q12117664 Leontinești (first dated 1399, after 400 BC)
+        c10-p37: …hiletus, to Sicily, where the Syracusans and [Leontines] were at war. The Syracusans had for allies a…
+  "Potidæans" (15): Wikidata has no item of that name
+        c02-p29: …ion, and Athens suspected her hostility. The [Potidæans], who inhabit the isthmus of Pallene, being a…
+  "Sicilian" (15): no candidate fits: Q217981 Allied invasion of Sicily (first dated 1943, after 400 BC); Q1458155 Sicilian Mafia (first dated 1801, after 400 BC); Q1141784 Sicilian Baroque (first dated 1600, after 400 BC)
+        c01-p14: …f Darius the successor of Cambyses, that the [Sicilian] tyrants and the Corcyraeans acquired any lar…
+  "Sicyonians" (15): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p14: …s, and in a descent upon Sicyon defeated the [Sicyonians] in battle.
+  "Epidaurians" (14): Wikidata has no item of that name
+        c04-p12: …, were engaged by a force of Corinthians and [Epidaurians]; and the Corinthians were victorious. Afterw…
+  "Phocians" (14): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p13: …erum and that towards Piraeus. Meanwhile the [Phocians] made an expedition against Doris, the old ho…
+  "Macedonians" (13): no candidate fits: Q2014136 Makedni Municipal Unit (undated and little known (7 sitelinks): a namesake); Q98972862 Macedonians in Kladnik (undated and little known (0 sitelinks): a namesake)
+        c02-p29: …but Perdiccas, son of Alexander, king of the [Macedonians], had from an old friend and ally been made a…
+  "Aristeus" (12): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p05: …cyraeans. The fleet was under the command of [Aristeus], son of Pellichas, Callicrates, son of Calli…
+  "Median" (12): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p18: …n neutral. So that the whole period from the [Median] war to this, with some peaceful intervals, w…
+  "Plemmyrium" (12): Wikidata has no item of that name
+        c21-p04: …d to them. Nicias also determined to fortify [Plemmyrium], a promontory over against the city, which j…
+  "Scionaeans" (12): Wikidata has no item of that name
+        c14-p56: … from Athens, and went over to Brasidas. The [Scionaeans] say that they are Pallenians from Peloponnes…
+  "Theban" (12): no candidate fits: Q3531157 TT69 (undated and little known (9 sitelinks): a namesake); Q140073626 Theban Mountain (undated and little known (1 sitelinks): a namesake)
+        c06-p02: … Potidæa, just at the beginning of spring, a [Theban] force a little over three hundred strong, un…
+  "Dorian" (11): no candidate fits: Q1244995 Dorian Harewood (first dated 1950, after 400 BC); Q465417 Dorian Gray (first dated 1928, after 400 BC); Q124741346 Dorian (undated and little known (0 sitelinks): a namesake)
+        c02-p01: …oined by some Corinthians, and others of the [Dorian] race. Now, as time went on, the city of Epid…
+  "Amphilochians" (10): Wikidata has no item of that name
+        c07-p24: …eir present Hellenic speech, the rest of the [Amphilochians] being barbarians. After a time the Ambraciot…
+  "Camarinaeans" (10): Wikidata has no item of that name
+        c13-p24: … end the war, each keeping what they had—the [Camarinaeans] taking Morgantina at a price fixed to be pai…
+  "Megarian" (10): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p23: …an was as follows: on the right wing lay the [Megarian] and Ambraciot ships, in the centre the rest …
+  "Selinuntines" (10): Wikidata has no item of that name
+        c18-p06: …ns had gone to war with their neighbours the [Selinuntines] upon questions of marriage and disputed terr…
+  "Arcadians" (9): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p09: … was the largest contingent, and that of the [Arcadians] was furnished by him; this at least is what …
+  "Five Thousand" (9): no candidate fits: Q104862850 Five Thousand a Year (undated and little known (1 sitelinks): a namesake); Q109590657 India: Five Thousand Years of Indian Art (dated 1959, after 400 BC)
+        c26-p07: …ountry during their government; that all the [Five Thousand] would have their proper share in the governm…
+  "Leucadians" (9): Wikidata has no item of that name
+        c02-p03: …lunteer settlers, and a force of Ambraciots, [Leucadians], and Corinthians was dispatched. They marche…
+  "Messinese" (9): no candidate fits: Q104831897 Q104831897 (undated and little known (1 sitelinks): a namesake)
+        c11-p02: … islands lie off the coast of the Sicels and [Messinese], and were allies of the Syracusans. The Athe…
+  "Odrysians" (9): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p32: … first to establish the great kingdom of the [Odrysians] on a scale quite unknown to the rest of Thra…
+  "Phliasians" (9): Wikidata has no item of that name
+        c02-p03: …cas ten, and Ambracia eight. The Thebans and [Phliasians] were asked for money, the Eleans for hulls a…
+  "Sicilians" (9): no candidate fits: Q207327 Sicilian Vespers (first dated 1282, after 400 BC); Q1458155 Sicilian Mafia (first dated 1801, after 400 BC); Q1141784 Sicilian Baroque (first dated 1600, after 400 BC)
+        c07-p21: …original adversaries, joined not only by the [Sicilians], but also by their own allies nearly all in …
+  "Ambraciot" (8): Wikidata has no item of that name
+        c02-p23: …lows: on the right wing lay the Megarian and [Ambraciot] ships, in the centre the rest of the allies …
+  "Geloans" (8): Wikidata has no item of that name
+        c18-p04: …ight years after the foundation of Gela, the [Geloans] founded Acragas (Agrigentum), so called from…
+  "Leontine" (8): no candidate fits: Q79016 Leontine Sagan (first dated 1889, after 400 BC); Q3271745 Léontine Lippmann (first dated 1844, after 400 BC); Q3491380 Leontine Ruiters (first dated 1967, after 400 BC)
+        c10-p37: …e for the Syracusans, the Rhegians for their [Leontine] kinsmen. The allies of the Leontines now sen…
+  "Methymnians" (8): Wikidata has no item of that name
+        c09-p02: …ians, with whom they were at enmity, and the [Methymnians], and some factious persons in Mitylene itsel…
+  "Olympieum" (8): Wikidata has no item of that name
+        c20-p03: …e army having told them of the spot near the [Olympieum], which they afterwards occupied. In pursuanc…
+  "Rhegians" (8): Wikidata has no item of that name
+        c10-p37: …ly the Locrians were for the Syracusans, the [Rhegians] for their Leontine kinsmen. The allies of th…
+  "Tegeans" (8): Wikidata has no item of that name
+        c14-p70: …iet by the armistice; but the Mantineans and [Tegeans], and their respective allies, fought a battl…
+  "Thapsus" (8): no candidate fits: Q948682 Thapsus (undated and little known (14 sitelinks): a namesake); Q849653 Battle of Thapsus (first dated 46 BC, after 400 BC)
+        c18-p04: …Leontini, was driven out by them and founded [Thapsus]. After his death his companions were driven …
+  "Achaeans" (7): no candidate fits: Q59107435 ACHAEANS AND HITTITES. By G. L. Huxley. Oxford, 1960. pp. 54. 5s (dated 1961, after 400 BC)
+        c01-p03: … poems they are called Danaans, Argives, and [Achaeans]. He does not even use the term barbarian, pr…
+  "Agraeans" (7): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p33: …indus through Dolopia and the country of the [Agraeans] and Amphilochians and the plain of Acarnania…
+  "Bottiaeans" (7): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p29: …dians in the direction of Thrace, and to the [Bottiaeans], to persuade them to join in the revolt; for…
+  "Chaonians" (7): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p24: …ected this armament among themselves and the [Chaonians], and other of the neighbouring barbarians. A…
+  "Edonians" (7): Wikidata has no item of that name
+        c04-p08: …n gaining possession of Ennea Hodoi from the [Edonians], but on advancing into the interior of Thrac…
+  "Lesbian" (7): no candidate fits: Q76256637 Poppy Islay Sutherland Janson (first dated 2008, after 400 BC)
+        c04-p21: …ships from Athens, and twenty-five Chian and [Lesbian] vessels, the Athenians landed, and having th…
+  "Leucadian" (7): Wikidata has no item of that name
+        c08-p21: …le Athenian ship remaining being chased by a [Leucadian] far ahead of the rest. But there happened to…
+  "Mendaeans" (7): Wikidata has no item of that name
+        c14-p59: …the women and children of the Scionaeans and [Mendaeans], and sent over to them five hundred Peloponn…
+  "Toronaeans" (7): Wikidata has no item of that name
+        c14-p38: …ers by degrees got up close to the town. The [Toronaeans] inside at work with the party that had enter…
+  "Acarnanian" (6): no candidate fits: Q3566421 Acarnanian Mountains (undated and little known (13 sitelinks): a namesake); Q24915809 Acarnanian League (undated and little known (3 sitelinks): a namesake)
+        c06-p34: … failing in an attempt on some places on the [Acarnanian] coast which they were desirous of gaining, b…
+  "Arcadian" (6): no candidate fits: Q111671296 Arcadian (undated and little known (0 sitelinks): a namesake)
+        c09-p34: …lit up into factions, one of which called in [Arcadian] and barbarian mercenaries from Pissuthnes an…
+  "Carystians" (6): Wikidata has no item of that name
+        c13-p01: … accompanied by the Milesians, Andrians, and [Carystians] from the allies, under the command of Nicias…
+  "Diitrephes" (6): no candidate fits: Q1528083 Diitrephes (undated and little known (2 sitelinks): a namesake)
+        c10-p26: …ay the Athenian general, Nicostratus, son of [Diitrephes], came up from Naupactus with twelve ships an…
+  "Elean" (6): no candidate fits: Q83396 Eleanor Roosevelt (first dated 1884, after 400 BC); Q104358 Billie Holiday (first dated 1915, after 400 BC); Q237399 Eleanor Parker (first dated 1922, after 400 BC)
+        c02-p22: …rom the sea, lies the city of Ephyre, in the [Elean] district. By this city the Acherusian lake p…
+  "Locrian" (6): no candidate fits: Q11350184 Locrian Masaoka (first dated 1945, after 400 BC)
+        c11-p05: …xty ships coasted alongshore and ravaged the [Locrian] seaboard, and so returned home.
+  "Malea" (6): no candidate fits: Q6745198 Maléa (undated and little known (6 sitelinks): a namesake); Q11934700 Malea (undated and little known (3 sitelinks): a namesake); Q834940 Malea (first dated 1956, after 400 BC)
+        c09-p03: …ly refrained from going out to the temple at [Malea], and moreover barricaded and kept guard roun…
+  "Milesian" (6): no candidate fits: Q664886 Milesian tale (undated and little known (7 sitelinks): a namesake)
+        c13-p13: …he Athenians with ten ships and two thousand [Milesian] heavy infantry took the town of Scandea, on …
+  "Peripoli" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c13-p26: …ment of Plataean light troops and another of [Peripoli], placed himself in ambush in the precinct of…
+  "Rhodians" (6): Wikidata has no item of that name
+        c23-p08: …oeotians, did so upon a just quarrel. Of the [Rhodians] and Cytherians, both Dorians, the latter, La…
+  "Sicel" (6): no candidate fits: Q21580140 Phiwa Nkambule (first dated 1992, after 400 BC); Q125558782 Sicelo Hlatshwayo (first dated 1994, after 400 BC); Q130251643 Sicelo Buthelezi (first dated 1999, after 400 BC)
+        c11-p18: … with their Hellenic allies, and such of the [Sicel] subjects or allies of Syracuse as had revolt…
+  "Spiraeum" (6): Wikidata has no item of that name
+        c24-p11: …nd chased him on his passage alongshore into [Spiraeum], a desert Corinthian port on the edge of the…
+  "Thucles" (6): Wikidata has no item of that name
+        c10-p31: …ucas, under the command of Eurymedon, son of [Thucles]; which had been sent off by the Athenians up…
+  "Acanthians" (5): Wikidata has no item of that name
+        c14-p10: “[Acanthians], the Lacedaemonians have sent out me and my …
+  "Amphilochia" (5): no candidate fits: Q21234899 Amphilochia (undated and little known (3 sitelinks): a namesake); Q9149997 Amphilochia Municipality (undated and little known (7 sitelinks): a namesake); Q4748292 Amphilochian Argos (undated and little known (7 sitelinks): a namesake)
+        c07-p24: …Argives was this. This Argos and the rest of [Amphilochia] were colonized by Amphilochus, son of Amphia…
+  "Anapus" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p12: …nemus hastily drew off his army to the river [Anapus], about nine miles from Stratus, recovering h…
+  "Andrians" (5): no candidate fits: Q109723888 Andriansyah (undated and little known (0 sitelinks): a namesake); Q85988802 Andriansyah Fikri (first dated 1969, after 400 BC); Q109426932 Andriansyah (first dated 1984, after 400 BC)
+        c13-p01: …se transports, accompanied by the Milesians, [Andrians], and Carystians from the allies, under the c…
+  "Aristarchus" (5): no candidate fits: Q140188 Aristarchus of Samos (first dated 310 BC, after 400 BC); Q312114 Aristarchus of Samothrace (first dated 217 BC, after 400 BC); Q12079021 Aristarchus (undated and little known (1 sitelinks): a namesake)
+        c26-p11: …with Alcibiades during his command at Samos, [Aristarchus] the bitter and inveterate enemy of the commo…
+  "Carians" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p04: …ch he sent the first colonies, expelling the [Carians] and appointing his own sons governors; and t…
+  "Catanians" (5): Wikidata has no item of that name
+        c11-p35: …er occasions, and destroyed some land of the [Catanians], who live upon Mount Etna, which is the larg…
+  "Charminus" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c24-p34: … by thirty-five more vessels from home under [Charminus], Strombichides, and Euctemon, called in thei…
+  "Chrysis" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p02: …e forty-eighth year of the priestess-ship of [Chrysis] at Argos, in the ephorate of Aenesias at Spa…
+  "Crissaean Gulf" (5): Wikidata has no item of that name
+        c04-p13: … their retreat. The route by sea, across the [Crissaean Gulf], exposed them to the risk of being stopped b…
+  "Delians" (5): Wikidata has no item of that name
+        c15-p01: …ing the armistice the Athenians expelled the [Delians] from Delos, concluding that they must have b…
+  "Eetionia" (5): Wikidata has no item of that name
+        c26-p11: … effort for peace, and had built the wall in [Eetionia]—now redoubled their exertions when their env…
+  "Epidamnians" (5): Wikidata has no item of that name
+        c02-p01: …r those in the city by sea and land; and the [Epidamnians], finding themselves hard pressed, sent ambas…
+  "Eretrians" (5): Wikidata has no item of that name
+        c14-p59: …olted, a town in Pallene and a colony of the [Eretrians], and was received without scruple by Brasida…
+  "Heraclids" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p09: … Eurystheus had been killed in Attica by the [Heraclids]. Atreus was his mother’s brother; and to the…
+  "Italiots" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c19-p13: …should await the decision of the rest of the [Italiots], and do as they did. Upon this the Athenians…
+  "Lecythus" (5): Wikidata has no item of that name
+        c14-p40: …two ships on the station, and took refuge in [Lecythus], a fort garrisoned by their own men in the c…
+  "Naxians" (5): Wikidata has no item of that name
+        c12-p33: …ghbour, Naxos. The first day they forced the [Naxians] to keep their walls, and laid waste their co…
+  "Paralian" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p11: … plain, the Peloponnesians advanced into the [Paralian] region as far as Laurium, where the Athenian…
+  "Pellenians" (5): Wikidata has no item of that name
+        c06-p09: …d by the Corinthians, Megarians, Sicyonians, [Pellenians], Eleans, Ambraciots, and Leucadians; and cav…
+  "Philocharidas" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p55: …etimides, Athenaeus, son of Pericleidas, and [Philocharidas], son of Eryxidaidas, Lacedaemonians; Aeneas,…
+  "Salaminia" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p28: …an ships, amongst which were the two vessels [Salaminia] and Paralus.
+  "Stratians" (5): Wikidata has no item of that name
+        c08-p11: …e enterprise. While they were coming on, the [Stratians], becoming aware how things stood, and thinki…
+  "Thespian" (5): no candidate fits: Q94626879 Polyandrion of the Thespians (undated and little known (0 sitelinks): a namesake); Q56063403 Thespianz Theatre (first dated 2005, after 400 BC)
+        c14-p02: …town of Siphae, in the bay of Crisae, in the [Thespian] territory, was to be betrayed to them by one…
+  "Thesprotis" (5): no candidate fits: Q18692166 Thesprotis (undated and little known (1 sitelinks): a namesake)
+        c02-p06: …encampment at Actium and about Chimerium, in [Thesprotis], for the protection of Leucas and the rest o…
+  "Thessalian" (5): no candidate fits: Q203447 Sporades (first dated 2011, after 400 BC); Q4483200 Thessalian plain (undated and little known (11 sitelinks): a namesake); Q490583 Phthiotic Thebes (undated and little known (10 sitelinks): a namesake)
+        c04-p13: …cavalry also joined the Athenians from their [Thessalian] allies; but these went over to the Lacedaemo…
+  "Thrasycles" (5): Wikidata has no item of that name
+        c15-p27: …emus, Procles, Pythodorus, Hagnon, Myrtilus, [Thrasycles], Theagenes, Aristocrates, Iolcius, Timocrate…
+  "Amphipolitans" (4): Wikidata has no item of that name
+        c14-p30: …came master of all the property outside; the [Amphipolitans] having houses all over the quarter.
+  "Cerdylium" (4): Wikidata has no item of that name
+        c15-p05: … part took up a position of observation upon [Cerdylium], a place situated in the Argilian country on…
+  "Chimerium" (4): Wikidata has no item of that name
+        c02-p06: …who formed an encampment at Actium and about [Chimerium], in Thesprotis, for the protection of Leucas…
+  "Clazomenians" (4): Wikidata has no item of that name
+        c24-p15: …nae, and made that city revolt also; and the [Clazomenians] immediately crossed over to the mainland and…
+  "Colophonians" (4): Wikidata has no item of that name
+        c09-p34: …, at Notium, the port of Colophon, where the [Colophonians] had settled after the capture of the upper t…
+  "Cytherians" (4): Wikidata has no item of that name
+        c13-p13: … inhabitants encamped. A battle ensuing, the [Cytherians] held their ground for some little while, and…
+  "Dium" (4): no candidate fits: Q9207638 ancient Dion (undated and little known (12 sitelinks): a namesake); Q15696538 Dium (undated and little known (4 sitelinks): a namesake); Q21484003 Dium (undated and little known (3 sitelinks): a namesake)
+        c14-p04: …ho are subjects of Thessaly, set him down at [Dium] in the dominions of Perdiccas, a Macedonian …
+  "Egyptians" (4): no candidate fits: Q140286746 Egyptians (undated and little known (0 sitelinks): a namesake); Q19923925 Egyptians Raising Water from the Nile (first dated 1890, after 400 BC); Q406382 Egyptians Party (first dated 2011, after 400 BC)
+        c04-p11: …ns and Medes who had taken refuge there, and [Egyptians] who had not joined the rebellion.
+  "Epidaurian" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p55: … Megarians; and Amphias, son of Eupaidas, an [Epidaurian]; and the Athenian generals Nicostratus, son …
+  "Erineus" (4): no candidate fits: Q12877275 Erineus (undated and little known (4 sitelinks): a namesake); Q48781609 Erineus (undated and little known (3 sitelinks): a namesake); Q60790615 Erineus (undated and little known (2 sitelinks): a namesake)
+        c21-p37: …ttle inferior to the Athenians, anchored off [Erineus] in Achaia in the Rhypic country. The place o…
+  "Erythraeans" (4): Wikidata has no item of that name
+        c24-p05: …as engaged with the Lesbians, the Chians and [Erythraeans], who were also ready to revolt, applied, not…
+  "Erythraeid" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p29: …now the truth, they put into Embatum, in the [Erythraeid], about seven days after the capture of the t…
+  "Gongylus" (4): no candidate fits: Q11925071 Gongylus of Corinth (undated and little known (1 sitelinks): a namesake); Q125178683 Gongylos (undated and little known (1 sitelinks): a namesake); Q60791952 Gongylos (dated 69 BC, after 400 BC)
+        c05-p10: …d from him. He managed this with the help of [Gongylus], an Eretrian, whom he had placed in charge o…
+  "Illyrians" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p03: …ration, and also secured the services of the [Illyrians]. Sitting down before the city, they issued a…
+  "Imbrians" (4): Wikidata has no item of that name
+        c09-p05: …ho came to the aid of the Athenians with the [Imbrians] and Lemnians and some few of the other allie…
+  "Lemnians" (4): Wikidata has no item of that name
+        c09-p05: …e aid of the Athenians with the Imbrians and [Lemnians] and some few of the other allies. The Mityle…
+  "Lepreans" (4): Wikidata has no item of that name
+        c16-p07: …e time back there had been a war between the [Lepreans] and some of the Arcadians; and the Eleans be…
+  "Leukimme" (4): Wikidata has no item of that name
+        c02-p06: …ngagement the Corcyraeans set up a trophy on [Leukimme], a headland of Corcyra, and slew all their c…
+  "Ozolian Locrians" (4): Wikidata has no item of that name
+        c01-p06: … of Hellas still follow the old fashion, the [Ozolian Locrians] for instance, the Aetolians, the Acarnanians…
+  "Pasitelidas" (4): Wikidata has no item of that name
+        c14-p68: …aridas, son of Cleonymus, in Amphipolis, and [Pasitelidas], son of Hegesander, in Torone.
+  "Persians" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p14: …in the reign of Cyrus, the first king of the [Persians], and of his son Cambyses, and while they wer…
+  "Pleistolas" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c15-p27: The treaty begins from the ephoralty of [Pleistolas] in Lacedaemon, on the 27th day of the month …
+  "Polydamidas" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p59: …lcidian targeteers, all under the command of [Polydamidas].
+  "Pythian" (4): no candidate fits: Q3411444 Pythian Odes (undated and little known (4 sitelinks): a namesake)
+        c06-p18: … and there was also an ominous fragment of a [Pythian] oracle which said:
+  "Rhegian" (4): Wikidata has no item of that name
+        c12-p01: …ium. Meanwhile, the Locrians had invaded the [Rhegian] territory with all their forces, to prevent …
+  "Salaethus" (4): no candidate fits: Q16599639 Salaethus (undated and little known (1 sitelinks): a namesake)
+        c09-p25: Towards the close of the same winter, [Salaethus], a Lacedaemonian, was sent out in a galley f…
+  "Tanagraeans" (4): Wikidata has no item of that name
+        c04-p14: …and Phocis. They dismantled the walls of the [Tanagraeans], took a hundred of the richest men of the Op…
+  "Teians" (4): Wikidata has no item of that name
+        c24-p17: …fled towards Samos, chased by the enemy. The [Teians] at first would not receive the land forces, …
+  "Thasians" (4): Wikidata has no item of that name
+        c04-p08: …ime afterwards occurred the defection of the [Thasians], caused by disagreements about the marts on …
+  "Thurian" (4): no candidate fits: Q118205 Max Thurian (first dated 1921, after 400 BC); Q18708218 Thuriang Kilns (undated and little known (2 sitelinks): a namesake); Q108151247 Thuria (undated and little known (0 sitelinks): a namesake)
+        c21-p38: …river Sybaris, and then led them through the [Thurian] country. Arrived at the river Hylias, they h…
+  "Thurians" (4): Wikidata has no item of that name
+        c20-p46: … Nicias heard of his approach, but, like the [Thurians], despised the scanty number of his ships, an…
+  "Tolmaeus" (4): Wikidata has no item of that name
+        c04-p14: …led round Peloponnese under Tolmides, son of [Tolmaeus], burnt the arsenal of Lacedaemon, took Chalc…
+  "Zacynthians" (4): Wikidata has no item of that name
+        c06-p09: …s, most of the Acarnanians, the Corcyraeans, [Zacynthians], and some tributary cities in the following …
+  "Achaean Rhium" (3): Wikidata has no item of that name
+        c08-p16: …he mouth of the Crissaean gulf. At this, the [Achaean Rhium], not far off Panormus, where their army lay,…
+  "Acharnians" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p23: … as the three thousand heavy infantry of the [Acharnians] would refuse to submit to the ruin of their …
+  "Aeolic" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p31: …us, to seize one of the Ionian cities or the [Aeolic] town of Cyme, to use as a base for effecting…
+  "Agrigentines" (3): Wikidata has no item of that name
+        c21-p34: … by which they could even attempt it, as the [Agrigentines] would not give them a passage through their …
+  "Alcisthenes" (3): Wikidata has no item of that name
+        c11-p05: … round Peloponnese under Demosthenes, son of [Alcisthenes], and Procles, son of Theodorus, and sixty ot…
+  "Amphilochian" (3): no candidate fits: Q4748292 Amphilochian Argos (undated and little known (7 sitelinks): a namesake)
+        c07-p24: …d in the Ambraciots, their neighbours on the [Amphilochian] border, to join their colony; and it was by …
+  "Anactorians" (3): Wikidata has no item of that name
+        c06-p09: …tians, Phocians, Ambraciots, Leucadians, and [Anactorians]. Of these, ships were furnished by the Corin…
+  "Apollo Temenites" (3): Wikidata has no item of that name
+        c20-p13: … to the city, so as to take in the statue of [Apollo Temenites], all along the side looking towards Epipolae…
+  "Athenagoras" (3): no candidate fits: Q309772 Athenagoras of Athens (first dated 133, after 400 BC); Q68359 I. Athenagoras (first dated 1886, after 400 BC); Q112829559 Athenagoras (undated and little known (1 sitelinks): a namesake)
+        c19-p04: …ocrates and feared for the future. Meanwhile [Athenagoras], the leader of the people and very powerful …
+  "Brazen House" (3): Wikidata has no item of that name
+        c05-p10: …to drive out the curse of the goddess of the [Brazen House]; the history of which is as follows. After P…
+  "Cephallenians" (3): Wikidata has no item of that name
+        c11-p08: … except Oeniadae, and by the Zacynthians and [Cephallenians] and fifteen ships from Corcyra. While the Le…
+  "Cleonaeans" (3): Wikidata has no item of that name
+        c16-p53: …he Argives, and after them their allies, the [Cleonaeans] and Orneans, and lastly the Athenians on the…
+  "Corycus" (3): no candidate fits: Q2167586 Corycus (undated and little known (18 sitelinks): a namesake); Q19568899 Corycus (undated and little known (3 sitelinks): a namesake); Q65077764 Corycus (undated and little known (1 sitelinks): a namesake)
+        c24-p15: …ent news of their coming, and let them go at [Corycus], the first point which they touched at in th…
+  "Cretans" (3): no candidate fits: Q40965771 Cretans Bringing Gifts (undated and little known (0 sitelinks): a namesake); Q96185075 Cretans Bringing Gifts of Metal and Jewelry, Tomb of Rekhmire (first dated 1504, after 400 BC); Q96185077 Cretans Bringing Gifts, Tomb of Rekhmire (first dated 1479, after 400 BC)
+        c19-p12: …d eighty archers in all, eighty of whom were [Cretans], seven hundred slingers from Rhodes, one hun…
+  "Diomilus" (3): no candidate fits: Q11917482 Diomilus (undated and little known (2 sitelinks): a namesake)
+        c20-p38: …ed body of six hundred, under the command of [Diomilus], an exile from Andros, to guard Epipolae, an…
+  "Doric" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p31: … in front with orders to address them in the [Doric] dialect, and thus to inspire confidence in t…
+  "Doris" (3): no candidate fits: Q40874 Doris Lessing (first dated 1919, after 400 BC); Q104372 Doris Day (first dated 1922, after 400 BC); Q200639 Paul Valéry (first dated 1871, after 400 BC)
+        c04-p13: …hile the Phocians made an expedition against [Doris], the old home of the Lacedaemonians, contain…
+  "Euboeans" (3): Wikidata has no item of that name
+        c14-p17: …ut to the last. Look at the condition of the [Euboeans] and of most of the rest of Hellas, and be co…
+  "Euryelus" (3): Wikidata has no item of that name
+        c20-p39: … to Epipolae, and succeeded in getting up by [Euryelus] before the Syracusans perceived them, or cou…
+  "Getae" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p26: …dope and the Euxine and Hellespont; next the [Getae] beyond Haemus, and the other hordes settled …
+  "Helorine" (3): Wikidata has no item of that name
+        c20-p05: …at they did not offer to engage, crossed the [Helorine] road and encamped for the night.
+  "Himeraeans" (3): Wikidata has no item of that name
+        c21-p01: …rst sail to Himera and, taking with them the [Himeraeans] and any others that might agree to join them…
+  "Ionian Gulf" (3): Wikidata has no item of that name
+        c08-p27: …sperity surpassing all in Europe between the [Ionian Gulf] and the Euxine, and in numbers and military …
+  "Laeaeans" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p26: … others as volunteers; also the Agrianes and [Laeaeans], and the rest of the Paeonian tribes in his …
+  "Medism" (3): no candidate fits: Q132102540 Q132102540 (first dated 2017, after 400 BC)
+        c04-p05: … guilty; it must be known that the charge of [Medism] formed one of the principal, and to all appe…
+  "Medize" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p13: …hat they were the only Boeotians who did not [Medize]; and this is where they most glorify themsel…
+  "Menedaius" (3): Wikidata has no item of that name
+        c11-p15: …chus, a Spartan, accompanied by Macarius and [Menedaius], also Spartans.
+  "Mitylenian" (3): Wikidata has no item of that name
+        c09-p36: … guilty. This was no sooner perceived by the [Mitylenian] ambassadors at Athens and their Athenian sup…
+  "Myrcinian" (3): Wikidata has no item of that name
+        c15-p05: …horse and targeteers; he also had a thousand [Myrcinian] and Chalcidian targeteers, besides those in …
+  "Olynthians" (3): Wikidata has no item of that name
+        c15-p02: …g exchanged against other prisoners with the [Olynthians]. About the same time Panactum, a fortress on…
+  "Ophionians" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p09: …was to attack first the Apodotians, next the [Ophionians], and after these the Eurytanians, who are th…
+  "Orchomenians" (3): Wikidata has no item of that name
+        c14-p18: … on the left the Thespians, Tanagraeans, and [Orchomenians], the cavalry and the light troops being at t…
+  "Orneans" (3): Wikidata has no item of that name
+        c16-p53: … after them their allies, the Cleonaeans and [Orneans], and lastly the Athenians on the extreme lef…
+  "Parrhasian" (3): no candidate fits: Q112495322 Johann Christoph Rüdiger (dated 1641, after 400 BC)
+        c16-p09: …e Mantineans had built and garrisoned in the [Parrhasian] territory, to annoy the district of Sciritis…
+  "Pelasgian" (3): no candidate fits: Q4789708 Pelasgian Argos (undated and little known (4 sitelinks): a namesake)
+        c01-p03: …f the different tribes, in particular of the [Pelasgian]. It was not till Hellen and his sons grew st…
+  "Pythen" (3): no candidate fits: Q108865085 Pythaenetus (undated and little known (0 sitelinks): a namesake)
+        c20-p46: … Ionian Sea to Tarentum with the Corinthian, [Pythen], two Laconian, and two Corinthian vessels, l…
+  "Rhenea" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p14: … reduced many of the islands, and among them [Rhenea], which he consecrated to the Delian Apollo. …
+  "Sicanians" (3): Wikidata has no item of that name
+        c18-p02: … may be generally known concerning them. The [Sicanians] appear to have been the next settlers, altho…
+  "Solygia" (3): no candidate fits: Q2003428 Solyghia Municipal Unit (undated and little known (9 sitelinks): a namesake)
+        c13-p01: …rinth, and where a village now stands called [Solygia]. The beach where the fleet came to is about …
+  "Stagirus" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p13: …es whom he might bring over. Not long after, [Stagirus], a colony of the Andrians, followed their ex…
+  "Styphon" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p47: …y was held between Cleon and Demosthenes and [Styphon], son of Pharax, on the other side; since Epi…
+  "Tegean" (3): no candidate fits: Q124616584 Plain of Tegea (undated and little known (0 sitelinks): a namesake)
+        c07-p23: …odemus, envoys from Lacedaemon, Timagoras, a [Tegean], and a private individual named Pollis from …
+  "Thespians" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p18: … people around the lake, and on the left the [Thespians], Tanagraeans, and Orchomenians, the cavalry …
+  "Thracian Chalcidians" (3): Wikidata has no item of that name
+        c16-p07: …mediately after them the Corinthians and the [Thracian Chalcidians] became allies of Argos. Meanwhile the Boeoti…
+  "Thrasylus" (3): Wikidata has no item of that name
+        c16-p46: … city. Two men, however, in the Argive army, [Thrasylus], one of the five generals, and Alciphron, th…
+  "Thriasian" (3): no candidate fits: Q3708916 Dipylon (undated and little known (16 sitelinks): a namesake); Q7798122 Thriasian Plain (undated and little known (7 sitelinks): a namesake)
+        c06-p22: …was in command. Encamping in Eleusis and the [Thriasian] plain, they began their ravages, and putting…
+  "Trojans" (3): no candidate fits: Q140179967 Trojans (undated and little known (0 sitelinks): a namesake); Q17036322 Trojans (dated 2013, after 400 BC)
+        c01-p12: …f supplies. This was what really enabled the [Trojans] to keep the field for ten years against them…
+  "Acte" (2): no candidate fits: Q256439 Claudia Acte (first dated 40, after 400 BC); Q2823584 Actes Sud (first dated 1978, after 400 BC)
+        c14-p36: …f Amphipolis marched with his allies against [Acte], a promontory running out from the King’s di…
+  "Agesander" (2): no candidate fits: Q983432 Agesander of Rhodes (first dated 50 BC, after 400 BC); Q465762 Laocoön and His Sons (first dated 42 BC, after 400 BC)
+        c05-p23: …e ambassadors were Ramphias, Melesippus, and [Agesander]. Not a word was said on any of the old subje…
+  "Alcinadas" (2): Wikidata has no item of that name
+        c15-p27: …, Philocharidas, Zeuxidas, Antippus, Tellis, [Alcinadas], Empedias, Menas, and Laphilus: for the Athe…
+  "Ameiniades" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p23: …mbassadors—Learchus, son of Callimachus, and [Ameiniades], son of Philemon—who persuaded Sitalces’ son…
+  "Antandrians" (2): Wikidata has no item of that name
+        c26-p30: …e Peloponnesians were in the Hellespont, the [Antandrians], a people of Aeolic extraction, conveyed by …
+  "Anthemus" (2): no candidate fits: Q56401299 Anthemus (undated and little known (1 sitelinks): a namesake)
+        c08-p29: … to the other tribes, which are still theirs—[Anthemus], Crestonia, Bisaltia, and much of Macedonia …
+  "Antippus" (2): Wikidata has no item of that name
+        c15-p27: …aithus, Ischagoras, Philocharidas, Zeuxidas, [Antippus], Tellis, Alcinadas, Empedias, Menas, and Lap…
+  "Archias" (2): no candidate fits: Q218251 Aulus Licinius Archias (first dated 121 BC, after 400 BC); Q11906643 Archias of Cyprus (first dated 200 BC, after 400 BC); Q3621511 Archias (first dated 250 BC, after 400 BC)
+        c12-p33: …as about to be betrayed to the Syracusans by [Archias] and his party, sailed thither; and the Messi…
+  "Artemis" (2): no candidate fits: Q43262764 Artemis (first dated 2017, after 400 BC)
+        c19-p13: …d a camp outside the city in the precinct of [Artemis], where a market was also provided for them, …
+  "Athenaeus" (2): no candidate fits: Q294923 Athenaeus (first dated 170, after 400 BC); Q11907104 Athenaeus (undated and little known (2 sitelinks): a namesake); Q4813399 Athenaeus (first dated 110 BC, after 400 BC)
+        c14-p55: …he libation were Taurus, son of Echetimides, [Athenaeus], son of Pericleidas, and Philocharidas, son …
+  "Atramyttium" (2): Wikidata has no item of that name
+        c15-p01: …l of the graves of the dead. The Delians had [Atramyttium] in Asia given them by Pharnaces, and settled…
+  "Atticism" (2): no candidate fits: Q2870091 Q2870091 (undated and little known (2 sitelinks): a namesake)
+        c14-p69: …d the wall of the Thespians on the charge of [Atticism], having always wished to do so, and now find…
+  "Axius" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p29: …in Paeonia of a narrow strip along the river [Axius] extending to Pella and the sea; the district…
+  "Brasideans" (2): Wikidata has no item of that name
+        c16-p57: …flanked it too far, ordered the Sciritae and [Brasideans] to move out from their place in the ranks an…
+  "Bricinniae" (2): Wikidata has no item of that name
+        c15-p03: …aeae, a quarter of the town of Leontini, and [Bricinniae], a strong place in the Leontine country, and…
+  "Byzantines" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p20: …pared for an expedition against Miletus. The [Byzantines] also revolted with them.
+  "Calligeitus" (2): Wikidata has no item of that name
+        c24-p06: … effect the same object, about the same time [Calligeitus], son of Laophon, a Megarian, and Timagoras, …
+  "Camarinaean" (2): Wikidata has no item of that name
+        c20-p16: “As for the [Camarinaean] who says that it is the Syracusan, not he, t…
+  "Carnean" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c16-p61: …mselves dismissed their allies, and kept the [Carnean] holidays, which happened to be at that time.…
+  "Clarus" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p33: …iling from Athens, while still at anchor off [Clarus]; and fearing pursuit he now made across the …
+  "Cnidian" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p02: …se islands are occupied by the Liparaeans, a [Cnidian] colony, who live in one of them of no great …
+  "Cranians" (2): Wikidata has no item of that name
+        c06-p33: …s, and consists of four states, the Paleans, [Cranians], Samaeans, and Pronaeans. Not long afterward…
+  "Cydonians" (2): Wikidata has no item of that name
+        c08-p15: …o oblige the Polichnitans, neighbours of the [Cydonians]. He accordingly went with the ships to Crete…
+  "Cynossema" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c26-p26: …ir left had by this time passed the point of [Cynossema]. This, however, obliged them to thin and wea…
+  "Cynurian" (2): Wikidata has no item of that name
+        c13-p15: …of the country, and so came to Thyrea in the [Cynurian] territory, upon the Argive and Laconian bord…
+  "Cypsela" (2): no candidate fits: Q6452298 Cypsela (undated and little known (5 sitelinks): a namesake); Q20053342 Cypsela (Arcadia) (undated and little known (3 sitelinks): a namesake)
+        c16-p09: … meant to demolish, if possible, the fort of [Cypsela] which the Mantineans had built and garrisone…
+  "Daithus" (2): Wikidata has no item of that name
+        c15-p27: …as, Damagetis, Chionis, Metagenes, Acanthus, [Daithus], Ischagoras, Philocharidas, Zeuxidas, Antipp…
+  "Daphnus" (2): no candidate fits: Q15651516 Daphnus (undated and little known (4 sitelinks): a namesake)
+        c24-p27: …t the authors of the revolt, who withdrew to [Daphnus]; and thus Clazomenae became once more Atheni…
+  "Delian" (2): no candidate fits: Q24884001 Delian Island (undated and little known (3 sitelinks): a namesake); Q45560334 Delian (undated and little known (0 sitelinks): a namesake); Q107253230 Delian Stateff (first dated 1994, after 400 BC)
+        c11-p20: …first time, the quinquennial festival of the [Delian] games. Once upon a time, indeed, there was a…
+  "Delphians" (2): Wikidata has no item of that name
+        c04-p17: …the temple at Delphi, it in the hands of the [Delphians]. Immediately after their retreat, the Atheni…
+  "Delphinium" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c24-p47: …eing master by sea and land began to fortify [Delphinium], a place naturally strong on the land side, …
+  "Dii" (2): no candidate fits: Q25017725 Dii Island (undated and little known (1 sitelinks): a namesake); Q50816762 DII (first dated 1974, after 400 BC)
+        c08-p26: … hill Thracian independent swordsmen, called [Dii] and mostly inhabiting Mount Rhodope, some of…
+  "Dionysia" (2): no candidate fits: Q320902 Quintus Hortensius (first dated 114 BC, after 400 BC); Q111456899 Dionysia (undated and little known (0 sitelinks): a namesake); Q124400391 Dionysia (undated and little known (0 sitelinks): a namesake)
+        c06-p16: … Marshes, the same in whose honour the older [Dionysia] are to this day celebrated in the month of A…
+  "Diotimus" (2): no candidate fits: Q11917489 Diotimus (undated and little known (1 sitelinks): a namesake); Q125181932 Diotimus (undated and little known (1 sitelinks): a namesake); Q95374197 Diotimus (undated and little known (1 sitelinks): a namesake)
+        c02-p21: …ommanded by Lacedaemonius, the son of Cimon, [Diotimus], the son of Strombichus, and Proteas, the so…
+  "Edonian" (2): Wikidata has no item of that name
+        c14-p34: …polis and in the neighbourhood. Myrcinus, an [Edonian] town, also came over to him; the Edonian kin…
+  "Elaphebolion" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p54: …hat very day, the fourteenth of the month of [Elaphebolion]; during which time ambassadors and heralds s…
+  "Elymi" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c18-p02: …t to the Sicanians under the general name of [Elymi]; their towns being called Eryx and Egesta. W…
+  "Empedias" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c15-p27: …idas, Zeuxidas, Antippus, Tellis, Alcinadas, [Empedias], Menas, and Laphilus: for the Athenians, Lam…
+  "Enomoties" (2): Wikidata has no item of that name
+        c16-p52: …in to the Enomotarchs, and these last to the [Enomoties]. In short all orders required pass in the sa…
+  "Eretrian" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p10: …e managed this with the help of Gongylus, an [Eretrian], whom he had placed in charge of Byzantium a…
+  "Euphamidas" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p34: …me mercenaries. In command of the force were [Euphamidas], son of Aristonymus, Timoxenus, son of Timoc…
+  "Euthycles" (2): no candidate fits: Q11921310 Euthycles (undated and little known (1 sitelinks): a namesake); Q130394045 Euthycles (undated and little known (1 sitelinks): a namesake); Q55010475 Q55010475 (undated and little known (0 sitelinks): a namesake)
+        c02-p22: …eing under the command of Xenoclides, son of [Euthycles], with four colleagues. Sailing from Leucas, …
+  "Great Harbour" (2): no candidate fits: Q5672275 Great Harbour Cay (undated and little known (12 sitelinks): a namesake); Q5599294 Great Harbour Deep (undated and little known (2 sitelinks): a namesake); Q112072076 Great Harbour (undated and little known (0 sitelinks): a namesake)
+        c21-p04: … which juts out and narrows the mouth of the [Great Harbour]. He thought that the fortification of this p…
+  "Haliae" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p12: …ians, making a descent from their fleet upon [Haliae], were engaged by a force of Corinthians and …
+  "Hegesander" (2): no candidate fits: Q1057347 Hegesander (first dated 150 BC, after 400 BC)
+        c14-p68: …ymus, in Amphipolis, and Pasitelidas, son of [Hegesander], in Torone.
+  "Helot" (2): no candidate fits: Q106411620 Helotonio Carvalho (undated and little known (0 sitelinks): a namesake)
+        c05-p10: …. The Lacedaemonians had once raised up some [Helot] suppliants from the temple of Poseidon at Ta…
+  "Heracleots" (2): Wikidata has no item of that name
+        c16-p38: …er following a battle took place between the [Heracleots] in Trachinia and the Aenianians, Dolopians, …
+  "Hybla" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c20-p01: … half their own force to the hostile town of [Hybla] in the territory of Gela, but did not succee…
+  "Hylias" (2): no candidate fits: Q17637129 Fiumenicà (undated and little known (3 sitelinks): a namesake); Q29592819 Lake Hylia (undated and little known (0 sitelinks): a namesake)
+        c21-p38: …gh the Thurian country. Arrived at the river [Hylias], they here received a message from the Croto…
+  "Hyllaic" (2): Wikidata has no item of that name
+        c10-p23: …mselves there, having also possession of the [Hyllaic] harbour; their adversaries occupying the mar…
+  "Iberians" (2): no candidate fits: Q7162990 Peninsular Spanish (undated and little known (13 sitelinks): a namesake)
+        c18-p02: …borigines; but the facts show that they were [Iberians], driven by the Ligurians from the river Sica…
+  "Iolcius" (2): no candidate fits: Q12878455 Iolcius (undated and little known (1 sitelinks): a namesake)
+        c15-p27: …rtilus, Thrasycles, Theagenes, Aristocrates, [Iolcius], Timocrates, Leon, Lamachus, and Demosthenes…
+  "Kytinium" (2): Wikidata has no item of that name
+        c11-p10: …st the Boeotians by way of Ozolian Locris to [Kytinium] in Doris, keeping Parnassus on his right unt…
+  "Labdalum" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c20-p39: …to meet them, reascended and built a fort at [Labdalum], upon the edge of the cliffs of Epipolae, lo…
+  "Laphilus" (2): Wikidata has no item of that name
+        c15-p27: …pus, Tellis, Alcinadas, Empedias, Menas, and [Laphilus]: for the Athenians, Lampon, Isthmonicus, Nic…
+  "Las" (2): no candidate fits: Q23768 Las Vegas (first dated 1905, after 400 BC); Q3218202 Las (undated and little known (1 sitelinks): a namesake)
+        c26-p12: … by the Euboeans and were already riding off [Las] in Laconia preparing for the voyage to Euboe…
+  "Leprean" (2): Wikidata has no item of that name
+        c16-p07: …ar, and leaving the land in the hands of its [Leprean] occupiers had imposed upon them the tribute …
+  "Libyan" (2): no candidate fits: Q81545 Libyan Civil War (first dated 2011, after 400 BC); Q203824 Italo-Turkish War (first dated 1911, after 400 BC); Q16911838 Libyan Civil War (first dated 2014, after 400 BC)
+        c04-p11: Meanwhile Inaros, son of Psammetichus, a [Libyan] king of the Libyans on the Egyptian border, …
+  "Libyans" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p11: …s, son of Psammetichus, a Libyan king of the [Libyans] on the Egyptian border, having his headquart…
+  "Lyncestians" (2): Wikidata has no item of that name
+        c14-p05: …all wished to reduce Arrhabaeus, king of the [Lyncestians]. It had been less difficult for them to get …
+  "Lysimachus" (2): no candidate fits: Q32133 Lysimachus (first dated 361 BC, after 400 BC); Q1878976 Lysimachus (first dated 200 BC, after 400 BC); Q6710205 Lysimachus (first dated 297 BC, after 400 BC)
+        c04-p02: …chus, son of Lysicles, and Aristides, son of [Lysimachus], with the news that the wall was sufficientl…
+  "Macarius" (2): no candidate fits: Q43920 Macarius of Egypt (first dated 300, after 400 BC); Q2743919 Macarius of Alexandria (first dated 297, after 400 BC); Q1451727 Macarius (first dated 1050, after 400 BC)
+        c11-p15: …and of Eurylochus, a Spartan, accompanied by [Macarius] and Menedaius, also Spartans.
+  "Maenalians" (2): Wikidata has no item of that name
+        c16-p53: …f Heraea at their side. After these were the [Maenalians], and on the right wing the Tegeans with a fe…
+  "Malians" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p06: …achis, their object being the following: the [Malians] form in all three tribes, the Paralians, the…
+  "Mantinean" (2): Wikidata has no item of that name
+        c16-p02: …ns of it which occurred on both sides in the [Mantinean] and Epidaurian wars and other instances, and…
+  "Melanchridas" (2): Wikidata has no item of that name
+        c24-p07: … to send ten of these forty themselves, with [Melanchridas] their admiral; but afterwards, an earthquake…
+  "Metapontines" (2): Wikidata has no item of that name
+        c21-p36: … Italy. Here they persuaded their allies the [Metapontines] to send with them three hundred darters and …
+  "Molycrium" (2): Wikidata has no item of that name
+        c08-p14: …taking most of the men out of them sailed to [Molycrium], and after setting up a trophy on the promon…
+  "Mount Istone" (2): Wikidata has no item of that name
+        c10-p36: … becoming masters of the country, went up to [Mount Istone], and fortifying themselves there, began to a…
+  "Mount Parnes" (2): Wikidata has no item of that name
+        c06-p26: …harnae and ravaged some of the demes between [Mount Parnes] and Brilessus. While they were in Attica the…
+  "Mount Scombrus" (2): Wikidata has no item of that name
+        c08-p26: …ians and the river Strymon, which flows from [Mount Scombrus] through the country of the Agrianes and Laea…
+  "Oetaeans" (2): Wikidata has no item of that name
+        c11-p06: … severely in a war with their neighbours the [Oetaeans], at first intended to give themselves up to …
+  "Opicans" (2): Wikidata has no item of that name
+        c18-p02: …from their first home Italy, flying from the [Opicans], as tradition says and as seems not unlikely…
+  "Oropians" (2): Wikidata has no item of that name
+        c06-p26: …the territory of Graea, which is held by the [Oropians] from Athens, and reaching Peloponnese broke …
+  "Parrhasians" (2): Wikidata has no item of that name
+        c16-p09: …f Pausanias, king of Lacedaemon, against the [Parrhasians], who were subjects of Mantinea, and a factio…
+  "Pentecostyes" (2): Wikidata has no item of that name
+        c16-p52: …lemarchs; they to the Lochages; these to the [Pentecostyes]; these again to the Enomotarchs, and these l…
+  "Phaleric" (2): Wikidata has no item of that name
+        c06-p14: …he resident aliens who had heavy armour. The [Phaleric] wall ran for four miles, before it joined th…
+  "Phanotis" (2): no candidate fits: Q2002148 Panopeus (undated and little known (10 sitelinks): a namesake)
+        c14-p02: …ng the frontier town of Boeotia and close to [Phanotis] in Phocia. Meanwhile the Athenians were to s…
+  "Phœbus" (2): no candidate fits: Q902182 Phoebus Levene (first dated 1869, after 400 BC); Q1405487 Phoebus (first dated 1971, after 400 BC)
+        c05-p15: …, great Pausanias raised This monument, that [Phœbus] might be praised.
+  "Point Cynossema" (2): Wikidata has no item of that name
+        c26-p26: …ships than the enemy, and as the coast round [Point Cynossema] formed a sharp angle which prevented their s…
+  "Polichna" (2): no candidate fits: Q2390209 Policzna, Masovian Voivodeship (undated and little known (11 sitelinks): a namesake); Q7209631 Polichna (undated and little known (8 sitelinks): a namesake); Q60791963 Polichna (undated and little known (4 sitelinks): a namesake)
+        c24-p15: …ed over to the mainland and began to fortify [Polichna], in order to retreat there, in case of neces…
+  "Polichnitans" (2): Wikidata has no item of that name
+        c08-p15: …tile town; his real wish being to oblige the [Polichnitans], neighbours of the Cydonians. He accordingly…
+  "Pteleum" (2): no candidate fits: Q12883982 Pteleum (undated and little known (4 sitelinks): a namesake); Q17626253 Pteleum (undated and little known (4 sitelinks): a namesake); Q16622926 Pteleum (undated and little known (3 sitelinks): a namesake)
+        c24-p28: …f Chios, and from their forts of Sidussa and [Pteleum] in the Erythraeid, and from Lesbos, carried …
+  "Rhodian" (2): no candidate fits: Q24914870 Rhodian Peraia (undated and little known (8 sitelinks): a namesake); Q110819570 Rhodian oration (undated and little known (0 sitelinks): a namesake); Q113801174 Rhodian G. Munyenyembe (undated and little known (0 sitelinks): a namesake)
+        c19-p12: … and thirty-four galleys in all (besides two [Rhodian] fifty-oars), of which one hundred were Athen…
+  "Rhoeteum" (2): Wikidata has no item of that name
+        c13-p11: …ese, and others levied on the spot, and took [Rhoeteum], but restored it without injury on the recei…
+  "Sadocus" (2): no candidate fits: Q11946593 Sadocus (undated and little known (4 sitelinks): a namesake)
+        c06-p32: … the alliance with Sitalces and made his son [Sadocus] an Athenian citizen, and promised to finish …
+  "Salaminian" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p33: …l in haste and fled. He had been seen by the [Salaminian] and Paralian galleys, which happened to be s…
+  "Sane" (2): no candidate fits: Q16499882 Leroy Sané (first dated 1996, after 400 BC); Q7417556 Sane (undated and little known (3 sitelinks): a namesake); Q677804 Sanem (first dated 1795, after 400 BC)
+        c14-p36: …rds the Aegean Sea. In it are various towns, [Sane], an Andrian colony, close to the canal, and …
+  "Scythians" (2): no candidate fits: Q135906279 Scythians in Donbass (undated and little known (1 sitelinks): a namesake)
+        c08-p26: …e Euxine, who, like the Getae, border on the [Scythians] and are armed in the same manner, being all …
+  "Siceliot" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c23-p10: …r, with these foreign auxiliaries, the great [Siceliot] cities furnished more in every department—nu…
+  "Sicyonian" (2): no candidate fits: Q136226011 Sicyonian culture (undated and little known (0 sitelinks): a namesake)
+        c14-p27: …ch he had on board, to make a descent on the [Sicyonian] coast. Before however all his ships had come…
+  "Sintians" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p28: …e desolate range of Cercine that divides the [Sintians] and Paeonians, crossing by a road which he h…
+  "Syracusan Hermocrates" (2): Wikidata has no item of that name
+        c23-p25: …heir minds to retreat by land. Meanwhile the [Syracusan Hermocrates]—suspecting their intention, and impressed by…
+  "Tenedians" (2): Wikidata has no item of that name
+        c09-p02: …ere engaged in fetching from the Pontus, the [Tenedians], with whom they were at enmity, and the Meth…
+  "Tenians" (2): Wikidata has no item of that name
+        c23-p08: …stians from Euboea; the Ceans, Andrians, and [Tenians] from the islands; and the Milesians, Samians…
+  "Terias" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c19-p19: …usan party in the town, went on to the river [Terias]. Here they bivouacked, and the next day sail…
+  "Three Hundred" (2): no candidate fits: Q462449 Three Hundred Tang Poems (dated 1763, after 400 BC); Q7797537 Three Hundred Years Hence (dated 1836, after 400 BC)
+        c25-p34: …y anywhere themselves. Accordingly, when the [Three Hundred] attacked the people, all these came to the r…
+  "Trachinians" (2): Wikidata has no item of that name
+        c11-p06: …tribes, the Paralians, the Hiereans, and the [Trachinians]. The last of these having suffered severely …
+  "Triballi" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p26: …dependent Paeonians begins. Bordering on the [Triballi], also independent, were the Treres and Tilat…
+  "Tyrrhenians" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c23-p04: …sels by the shore being friendly ground. The [Tyrrhenians] who guarded this point for the Athenians, se…
+  "Zeuxidas" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c15-p27: …canthus, Daithus, Ischagoras, Philocharidas, [Zeuxidas], Antippus, Tellis, Alcinadas, Empedias, Mena…

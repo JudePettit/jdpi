@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T09:25:28.956Z",
+ "generated": "2026-12-11T12:27:33.098Z",
  "books": [
   {
    "slug": "the-prince",
@@ -15,8 +15,8 @@
    "words": 32453,
    "chapters": 27,
    "paragraphs": 254,
-   "terms": 583,
-   "generated": "2026-12-06T07:36:31.319Z"
+   "terms": 603,
+   "generated": "2026-12-11T12:27:32.688Z"
   },
   {
    "slug": "peloponnesian-war",
@@ -32,8 +32,8 @@
    "words": 204119,
    "chapters": 26,
    "paragraphs": 998,
-   "terms": 1185,
-   "generated": "2026-12-05T01:10:52.234Z"
+   "terms": 5207,
+   "generated": "2026-12-11T12:27:30.472Z"
   },
   {
    "slug": "origin-of-species",

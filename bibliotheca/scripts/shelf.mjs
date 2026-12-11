@@ -552,6 +552,20 @@ export const SHELF = [
       // Sir John Hawkwood "was born about 1320 at Sible Hedingham, a village in Essex" (chapter XII's note 11): the
       // county, not the Anglo-Saxon kingdom (527–825) the lake has under the word.
       ...untag('Essex'),
+      // The re-tag of 11 December 2026, after other books' casts gave the lake these strings. "Rouen" is the Cardinal of
+      // Rouen, Georges d’Amboise (the cast's skip: "the cap to Rouen", "I spoke at Nantes with Rouen", "consented to
+      // Rouen"), not the city, and the lake has no entry for him; Machiavelli's Burgundy (chapter III, with Brittany,
+      // Gascony and Normandy "bound to France") is the French duchy, not the lake's Kingdom of Burgundy (411–1030); "Fra
+      // Luca", Maximilian's man of affairs (chapter XXIII), is Luca Rainaldi, not Lucca, whose Latin name the lake holds.
+      ...untag('Rouen', 'Burgundy', 'Luca'),
+      // "His son Antoninus" of Severus (chapter XIX) is Caracalla, as the cast's local name says, not Marcus Aurelius,
+      // who has the bare name on Wikidata.
+      Antoninus: 'Q1446',
+      // "Philip of Macedon" is two kings (the cast's skip): Philip II in chapter XII, Philip V ("not the father of
+      // Alexander the Great, but he who was conquered by Titus Quintius") in chapter XXIV. The lake now has the phrase
+      // as Philip II's alias, which would take the words from "Macedon", the kingdom both ruled; Philip II, whom this
+      // book tags nowhere else, is left out of it, so both stay the kingdom.
+      Q130650: null,
     },
   },
   {
@@ -612,6 +626,64 @@ export const SHELF = [
       // philosopher of Colophon. The "country once called Aeolis, and now Calydon and Pleuron" is in Aetolia, not the
       // Aeolis of Asia whose town is Cyme.
       ...untag('Euripides', 'Xenophanes', 'Aeolis'),
+      // The re-tag of 11 December 2026, after the book's cast. The Persia of "the King of Persia" (c01-p16) is the
+      // Achaemenid realm, not the lake's Persian Empire to 1979. Thucydides "with Hagnon and Phormio" (c04-p21) is
+      // the general of 440 BC and "Thucydides the Pharsalian" (c26-p13) a Thessalian, not the historian; "Isocrates"
+      // (c08-p13) is a Corinthian commander, not the orator.
+      Persia: 'Q389688',
+      ...untag('Thucydides the Pharsalian', 'with thucydides', 'Isocrates'),
+      // Hippias, son of Pisistratus, is the tyrant (the cast's override), not the sophist of Elis the lake gave the
+      // bare name; Hippias, "the commander of the Arcadians" at Notium (c09-p34), is neither.
+      Q210573: null,
+      Hippias: 'Q313467',
+      ...untag('invited hippias', 'took hippias into'),
+      // Namesakes the bare name cannot split (the cast's notes): King Pausanias, son of Pleistoanax (c09-p26), and
+      // Pausanias of Macedon (c02-p32) beside the regent; Cyrus the Younger, "the King's son" (c07-p21), beside Cyrus
+      // the Great; Aristides, son of Archippus (c13-p09, c14-p01), beside Aristides the Just; the river Eurymedon
+      // (c04-p08) beside the general; Salamis in Cyprus beside the island; the Boeotian Erythrae and Hysiae (c09-p24)
+      // beside the Ionian and the Argive towns; the Corinthian Chersonese (c13-p01, c13-p02) beside the Thracian.
+      ...untag('King Pausanias', 'philip and pausanias', 'king’s son, cyrus', 'aristides, son of archippus',
+        'demodocus and aristides', 'river eurymedon', 'Salamis in Cyprus', 'to erythrae and hysiae', 'between chersonese',
+        'front of chersonese'),
+      // Megara Hyblaea, the Sicilian Megara (c18-p04, c19-p18, c20-p13, c20-p36, c20-p39, c21-p27), and the Amphilochian
+      // Argos where the bare name means it (chapters VII and XI).
+      ...untag('die in nemea', 'hyblaean megara', 'make megara their', 'fort at megara', 'shore to megara', 'epipolae, looking towards megara',
+        'twenty ships at megara'),
+      ...untag('this argos and the rest', 'named it argos', 'took argos by storm', 'arrived before argos', 'join them before argos',
+        'city of argos upon', 'forces to the relief of argos', 'gone to the relief of argos', 'city of argos and the acarnanian', 'already arrived at argos', 'pursued it to argos',
+        'trophy, returned to argos'),
+      // The cast's local names (overrides with "local"), given back in this book.
+      Pontus: 'Q166', Athene: 'Q37122', Hermione: 'Q994564', Icarus: 'Q209576', Pisander: 'Q1553409',
+      Cephallenia: 'Q178488', Clearchus: 'Q530532', Seuthes: 'Q705260', Syme: 'Q429430', Lyncus: 'Q1247667',
+      Taenarus: 'Q849911', Tyrrhenia: 'Q206730', Rhodope: 'Q6489', Ceramicus: 'Q630974', Cithaeron: 'Q1147780',
+      'Ennea Hodoi': 'Q217414', Pylos: 'Q5035174', Agis: 'Q202826', 'King Agis': 'Q202826', Egesta: 'Q692847',
+      'Olympian Zeus': 'Q34201', 'Pythian Apollo': 'Q37340', 'Delian Apollo': 'Q37340', Pegae: 'Q935675',
+      Teres: 'Q1172765', Alexander: 'Q297086', Cuma: 'Q243456', Chalce: 'Q917162', Orestheum: 'Q7101662',
+      Scandea: 'Q3475000', 'Median War': 'Q76026', 'Nine Ways': 'Q217414', Epipolae: 'Q3589176',
+      // And the cast's own book-only names (a given name Wikidata does not give the man in this form).
+      Perdiccas: 'Q318426', 'King Artaxerxes': 'Q189689', Nymphodorus: 'Q7071204', 'King Pleistoanax': 'Q371564',
+      Demiurgi: 'Q19262713', Panathenaea: 'Q16341464', Polemarchs: 'Q947374',
+      // Whole phrases whose last word the cast gave an item, so the first is not left alone: the statue of Apollo
+      // Temenites, Asiatic Magnesia, Mount Rhodope and Mount Geraneia. "Hereupon" opens a sentence, and Hipponoidas,
+      // one of "the Polemarchs Hipponoidas and Aristocles" (c16-p57), has no item.
+      // Crawley spells the Arcadian city Orchomenos (chapter XVI) and the Boeotian Orchomenus; Wikidata gives both items both.
+      Orchomenos: 'Q1855083', Orchomenus: 'Q13574822',
+      'Apollo Temenites': 'Q37340', 'Asiatic Magnesia': 'Q1432674', 'Mount Rhodope': 'Q6489', 'Mount Geraneia': 'Q749507',
+      ...untag('Hereupon', 'Hipponoidas'),
+      // Acrae (Akrai) is right in c18-p05, but its Wikidata alias "Acre" would tag Acre in Palestine in the Decline and
+      // Fall (24): the cast holds it, and it is left out of the book so the lake drops it.
+      Q3607385: null,
+      // Read in their sentences after the build (11 Dec). Oenoe is the Athenian fort on the Boeotian border (c06-p21,
+      // c26-p19), not Oeneon in Locris, whose Wikidata alias it is; Alcaeus is the archon of 421 (c15-p27, c16-p01),
+      // not Heracles, whose alias it is.
+      ...untag('Oenoe', 'Alcaeus'),
+      // Namesakes with no item of their own, each phrase standing once: the Aeolian Cyme that Crawley also spells
+      // Cuma (the Italian Cumae keeps c18-p04), Larisa in the Troad, Atalanta in Macedonia, Chalcis in Aetolia,
+      // Phormio's father Asopius, the elder Pharnaces who was Artabazus's father, Nicias of Gortys and Hagnon's father.
+      ...untag('Cuma, under', 'Cuma, while', 'Cuma to join', 'associates, from Cuma', 'Lectum, Larisa',
+        'Gortynia, Atalanta', 'took Chalcis', 'from Chalcis and the river', 'son of Asopius',
+        'Pharnaces, to the sea', 'Nicias, a Cretan', 'son of Nicias'),
+      Cyrus: 'Q8423',
     },
   },
   {

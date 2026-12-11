@@ -13,9 +13,10 @@ import {
   extractNames, sentenceInitial, commonWords, queries, romanOrdinals, untitled, kindOf, eraFit, lakeFirst, within, matchOf,
   candidates, confidence, hazards, holds, isLocal, overrideFor, decide, castJson, wdTime, trimEntity, nameKey, order, CAST,
   castPath, reportPath, DEFAULT_THRESHOLD, MIN_MENTIONS, KINDS, lakeAliases, report, castDecisions, shelfEntities,
-  lakeWithoutCast, settings,
+  lakeWithoutCast, settings, lakeEntry,
 } from '../bibliotheca/scripts/cast.mjs';
-import { buildAliasIndex, loadLake, firstYear, fold, bookLake, readLake, castFeeds, tagText, tagBook } from '../bibliotheca/scripts/tag-terms.mjs';
+import { buildAliasIndex, loadLake, firstYear, fold, bookLake, readLake, castFeeds, tagText, tagBook, placeDecisions, placeSpans, unappliedPlaces, newStats } from '../bibliotheca/scripts/tag-terms.mjs';
+import { TRANSLATED } from '../bibliotheca/scripts/translated.mjs';
 import { ADOPTED, KNOWN } from '../bibliotheca/scripts/adopted.mjs';
 import { castLakeBefore } from '../bibliotheca/scripts/adopt.mjs';
 import { bookPath, readBook, shelfEntry, SHELF } from '../bibliotheca/scripts/shelf.mjs';
@@ -314,9 +315,11 @@ test('the file: the head a field a line, every override, record and name on a li
   assert.equal(wdTime({ time: '+1494-00-00T00:00:00Z', precision: 9 }), '1494');
   const e = trimEntity({ id: 'Q2', labels: { en: { value: 'Cesare Borgia' } }, descriptions: {}, aliases: { en: [{ value: 'Caesar Borgia' }] },
     claims: { P31: [{ mainsnak: { datavalue: { value: { id: 'Q5' } } } }, { rank: 'deprecated', mainsnak: { datavalue: { value: { id: 'Q1' } } } }],
-      P569: [{ mainsnak: { datavalue: { value: { time: '+1475-09-13T00:00:00Z', precision: 11 } } } }] },
+      P569: [{ mainsnak: { datavalue: { value: { time: '+1475-09-13T00:00:00Z', precision: 11 } } } }],
+      P27: [{ mainsnak: { datavalue: { value: { id: 'Q148540' } } } }], P106: [{ mainsnak: { datavalue: { value: { id: 'Q82955' } } } }] },
     sitelinks: { enwiki: { title: 'Cesare Borgia' }, itwiki: { title: 'Cesare Borgia' } } });
-  assert.deepEqual(e, { id: 'Q2', label: 'Cesare Borgia', description: '', aliases: ['Caesar Borgia'], p31: ['Q5'], dates: { born: '1475-09-13' }, sitelinks: 2, wiki: 'Cesare Borgia' });
+  // The relations that bring a related entity into a book's lake (citizenship here; an occupation does not).
+  assert.deepEqual(e, { id: 'Q2', label: 'Cesare Borgia', description: '', aliases: ['Caesar Borgia'], p31: ['Q5'], dates: { born: '1475-09-13' }, sitelinks: 2, wiki: 'Cesare Borgia', rel: ['Q148540'] });
   assert.equal(order({ ch: 7, p: 'c07-n12' }), 7012);
 });
 
@@ -649,4 +652,137 @@ test('built: every book with a cast, tagged from its own lake, has exactly the t
     const W = new Set(was), N = new Set(now), gone = was.filter(x => !N.has(x)), come = now.filter(x => !W.has(x));
     assert.deepEqual([gone, come], [[], []], `${cast.slug}: terms it ships the re-tag drops (first list) or adds (second): run tag-terms.mjs ${cast.slug}`);
   }
+});
+
+// ---- Decisions for one place (11 December 2026): "<paragraph id>: <string>" (" #<n>" for the nth time the string
+// stands there) → a QID or null, for that span alone (tag-terms.mjs, the rules; shelf.mjs, the form at untag).
+const PLACE_TEXT = 'Demosthenes sailed from Lacedaemon, which is Sparta; Demosthenes came back.';
+const placeTerms = (slug, decisions, id = 'c01-p01', opts = {}) => {
+  const index = buildAliasIndex(bookLake(slug, { all: LEAK_LAKE, feeds: LEAK_FEEDS, adopted: {}, keep: shelfEntities(decisions), ...opts }), { decisions });
+  const stats = newStats();
+  const terms = tagText(PLACE_TEXT, index, { id, stats }).map(t => `${PLACE_TEXT.slice(t.s, t.e)}@${t.s} ${t.qid}`);
+  return { terms, missed: unappliedPlaces(stats) };
+};
+
+test('a decision for one place tags that occurrence and leaves the other', () => {
+  // Gibbon's lake has no Demosthenes (only the war's cast feeds him): the place brings him there alone.
+  assert.deepEqual(placeTerms('gibbon', {}).terms, ['Sparta@45 Q3']);
+  assert.deepEqual(placeTerms('gibbon', { 'c01-p01: Demosthenes #2': 'Q1' }).terms, ['Sparta@45 Q3', 'Demosthenes@53 Q1']);
+  assert.deepEqual(placeTerms('gibbon', { 'c01-p01: Demosthenes #1': 'Q1' }).terms, ['Demosthenes@0 Q1', 'Sparta@45 Q3']);
+  // Another paragraph is not that place.
+  assert.deepEqual(placeTerms('gibbon', { 'c01-p01: Demosthenes #2': 'Q1' }, 'c01-p02').terms, ['Sparta@45 Q3']);
+});
+
+test('a null decision for one place leaves that span untagged and the name beside it tagged', () => {
+  assert.deepEqual(placeTerms('pelop', {}).terms, ['Demosthenes@0 Q1', 'Lacedaemon@24 Q3', 'Sparta@45 Q3', 'Demosthenes@53 Q1']);
+  const { terms, missed } = placeTerms('pelop', { 'c01-p01: Lacedaemon': null, 'c01-p01: Demosthenes #2': null });
+  assert.deepEqual(terms, ['Demosthenes@0 Q1', 'Sparta@45 Q3']);
+  assert.deepEqual(missed, []);
+});
+
+test('a decision for one place beats the book’s decision for the string, at its place only', () => {
+  const decisions = { Lacedaemon: null, Demosthenes: 'Q2', 'c01-p01: Lacedaemon': 'Q3', 'c01-p01: Demosthenes #2': 'Q1' };
+  assert.deepEqual(placeTerms('pelop', decisions).terms, ['Demosthenes@0 Q2', 'Lacedaemon@24 Q3', 'Sparta@45 Q3', 'Demosthenes@53 Q1']);
+  assert.deepEqual(placeTerms('pelop', decisions, 'c01-p02').terms, ['Demosthenes@0 Q2', 'Sparta@45 Q3', 'Demosthenes@53 Q2']);
+});
+
+test('a decision for one place that does not apply is listed, and a malformed one is refused', () => {
+  const missed = d => placeTerms('pelop', d).missed;
+  assert.match(missed({ 'c01-p01: Demosthenes': null })[0], /stands 2 times in c01-p01: say which/);
+  assert.match(missed({ 'c01-p01: Demosthenes #3': null })[0], /stands 2 times in c01-p01, not 3/);
+  assert.match(missed({ 'c01-p01: Athens': null })[0], /"Athens" does not stand in c01-p01/);
+  assert.match(missed({ 'c01-p01: Lacedaemon': null, 'c01-p01: Lacedaemon, which': null })[0], /overlaps/);
+  assert.throws(() => placeDecisions({ 'c01-p01 Lacedaemon': null }), /a decision for one place is/);
+  assert.throws(() => placeDecisions({ 'c01-p01: Lacedaemon': 'Sparta' }), /an entity's QID or null/);
+  assert.throws(() => buildAliasIndex(bookLake('gibbon', { all: LEAK_LAKE, feeds: LEAK_FEEDS, adopted: {} }), { decisions: { 'c01-p01: Lacedaemon': 'Q99' } }), /Q99, which the lake has no entry for/);
+  // A whole book: a place in a paragraph it does not have.
+  const book = { title: 'A Test', chapters: [{ n: 1, paragraphs: [para('c01-p01', PLACE_TEXT)] }] };
+  const decisions = { 'c09-p09: Sparta': null };
+  const stats = tagBook(book, buildAliasIndex(bookLake('pelop', { all: LEAK_LAKE, feeds: LEAK_FEEDS, adopted: {} }), { decisions }));
+  assert.deepEqual(unappliedPlaces(stats), ['"c09-p09: Sparta" → untagged: did not apply, the book has no paragraph c09-p09']);
+});
+
+/** What is wrong with a book's decisions for one place, as the shipped shelf is held to them: each names a paragraph
+    the book has, a string that stands there (once, or at least as many times as its #n), clear of the paragraph's other
+    places, and an entity the lake holds. */
+function stalePlaces(decisions, book, lake) {
+  const paras = new Map(book.chapters.flatMap(c => c.paragraphs.map(p => [p.id, p])));
+  const { places } = placeDecisions(decisions), out = [];
+  const byId = Map.groupBy(places, d => d.id);
+  for (const [id, list] of byId) {
+    const p = paras.get(id);
+    if (!p) { out.push(...list.map(d => `"${d.key}": the book has no paragraph ${id}`)); continue; }
+    out.push(...placeSpans(p.text, list).unapplied.map(u => `"${u.d.key}": ${u.why}`));
+  }
+  for (const d of places) if (d.q && !lake.has(d.q)) out.push(`"${d.key}": ${d.q} is not in the lake`);
+  return out;
+}
+
+test('shelf: every decision for one place applies to the book it ships (the paragraph, the string, the occurrence)', () => {
+  const all = readLake();
+  let n = 0;
+  for (const e of [...SHELF, ...TRANSLATED]) {
+    if (!existsSync(bookPath(e.slug))) continue;
+    const { places } = placeDecisions(e.decisions);
+    if (!places.length) continue;
+    n += places.length;
+    assert.deepEqual(stalePlaces(e.decisions, readBook(e.slug), all), [], `${e.slug}: put each right in shelf.mjs`);
+  }
+  assert.ok(n >= 13, `the shelf's decisions for one place (${n}): the Peloponnesian War has 13`);
+  // A stale one fails it: the paragraph gone, the string moved, an occurrence that is not there.
+  const war = readBook('peloponnesian-war');
+  assert.deepEqual(stalePlaces({ 'c99-p99: Cuma': null, 'c24-p26: Larisa': null, 'c24-p35: Cuma #3': null, 'c24-p35: Cuma': null, 'c26-p22: Larisa': 'Q1' }, war, new Map()), [
+    '"c99-p99: Cuma": the book has no paragraph c99-p99',
+    '"c24-p26: Larisa": "Larisa" does not stand in c24-p26',
+    '"c24-p35: Cuma #3": "Cuma" stands 2 times in c24-p35, not 3',
+    '"c24-p35: Cuma": "Cuma" stands 2 times in c24-p35: say which (#1 … #2)',
+    '"c26-p22: Larisa": Q1 is not in the lake',
+  ]);
+});
+
+test('cast run: a name the shelf decides at every place it stands is no name of the cast’s; one decided at some places is', () => {
+  const book = { title: 'A Test War', chapters: [{ n: 1, paragraphs: [para('c01-p01', 'The army marched into Thrace in spring, and the fleet sailed for Thrace in the autumn.')] }] };
+  const lake = bookLake('gibbon', { all: LEAK_LAKE, feeds: LEAK_FEEDS, adopted: {} });
+  const find = decisions => extractNames(book, buildAliasIndex(lake, { decisions }), { minMentions: 2 }).map(n => `${n.name} ${n.mentions}`);
+  assert.deepEqual(find({}), ['Thrace 2']);
+  assert.deepEqual(find({ 'c01-p01: Thrace #1': null }), ['Thrace 2'], 'its record counts the place decided too');
+  assert.deepEqual(find({ 'c01-p01: Thrace #1': null, 'c01-p01: Thrace #2': null }), []);
+});
+
+// ---- A cast counts before the lake build (11 December 2026): an 'auto' record whose entity the lake lacks makes the
+// entity in its own book's lake, from the record and its `lake` field (cast.mjs lakeEntry), with the names its cast feeds.
+const NEW_CAST = { records: [
+  { name: 'Brasidas', aliases: ['Brasides'], local: [], qid: 'Q7', label: 'Brasidas', type: 'person', dates: { born: '-0470' }, decision: 'auto', lake: { type: 'person', aliases: ['Brasidas of Sparta'], rel: ['Q5'] } },
+  { name: 'Phormio', aliases: [], local: [], qid: 'Q9', label: 'Phormio', type: 'person', dates: {}, decision: 'review', lake: { type: 'person', aliases: [] } },
+] };
+const NEW_LAKE = new Map([...LEAK_LAKE, ['Q5', lakeRecord('Laconia', ['Lakonia'], [bookMention('prince')], 'place')]]);
+const NEW_FEEDS = new Map([...LEAK_FEEDS, ['Q7', new Map([['pelop', new Set(['Brasidas', 'Brasides'])]])], ['Q5', new Map([['prince', new Set(['Laconia'])]])]]);
+const NEW_TEXT = 'Brasidas of Sparta, whom some call Brasides, left Laconia; Phormio stayed.';
+const newTerms = (slug, opts = {}) => tagText(NEW_TEXT, buildAliasIndex(bookLake(slug, { all: NEW_LAKE, feeds: NEW_FEEDS, adopted: {}, ...opts }))).map(t => `${NEW_TEXT.slice(t.s, t.e)} ${t.qid}`);
+
+test('bookLake: an entity only the book’s cast holds is tagged from its record, before the lake build', () => {
+  assert.deepEqual(newTerms('pelop', { cast: NEW_CAST }), ['Brasidas of Sparta Q7', 'Brasides Q7', 'Laconia Q5']);
+  const e = bookLake('pelop', { all: NEW_LAKE, feeds: NEW_FEEDS, adopted: {}, cast: NEW_CAST }).get('Q7');
+  assert.deepEqual(e, { q: 'Q7', label: 'Brasidas', type: 'person', aliases: ['Brasidas of Sparta', 'Brasides'], facts: { born: '-0470' }, total: 1, cast: true });
+  // Without the cast (the lake build has not run) only the lake's Sparta; and a 'review' record (Phormio) is not fed.
+  assert.deepEqual(newTerms('pelop', { cast: null }), ['Sparta Q3']);
+  // Laconia, which the Prince's cast feeds, is in the war's lake as a page relation of its Brasidas (the record's
+  // lake.rel), as it would be after the build; without the relation it waits for the build.
+  assert.deepEqual(newTerms('pelop', { cast: { records: [{ ...NEW_CAST.records[0], lake: { ...NEW_CAST.records[0].lake, rel: undefined } }] } }), ['Brasidas of Sparta Q7', 'Brasides Q7']);
+  // A record written before the lake field: its kind for the type, its label and fed names alone.
+  assert.deepEqual(newTerms('pelop', { cast: { records: [{ ...NEW_CAST.records[0], lake: undefined }] } }), ['Brasidas Q7', 'Sparta Q3', 'Brasides Q7']);
+});
+
+test('bookLake: another book is not tagged by a cast’s new entity, nor is the cast’s own run', () => {
+  assert.deepEqual(newTerms('gibbon', { cast: null }), ['Sparta Q3']);
+  assert.deepEqual(newTerms('gibbon'), ['Sparta Q3'], 'Gibbon reads its own cast, which has none of them');
+  assert.deepEqual(newTerms('pelop', { cast: NEW_CAST, own: false }), ['Sparta Q3'], 'the run reads no cast');
+  assert.ok(!lakeWithoutCast('pelop', NEW_CAST, undefined, [], { all: NEW_LAKE, feeds: NEW_FEEDS, adopted: {}, known: {} }).has('Q7'));
+});
+
+test('lakeEntry: what the lake build makes of an item, as the cast record carries it', () => {
+  const item = { q: 'Q2', label: 'Cesare Borgia', aliases: ['Caesar Borgia', 'Duke Valentino'], p31: ['Q5'], dates: { born: '1475-09-13', died: '1507-03-12' }, wiki: 'Cesare Borgia', rel: ['Q148540'] };
+  assert.deepEqual(lakeEntry(item), { type: 'person', aliases: ['Caesar Borgia', 'Duke Valentino'], rel: ['Q148540'] });
+  assert.equal(lakeEntry({ q: 'Q3', label: 'Battle of Agnadello', aliases: [], p31: ['Q178561'], dates: { date: '1509-05-14' } }).type, 'conflict');
+  assert.equal(lakeEntry({ q: 'Q4', label: 'Euboea', aliases: [], p31: ['Q23442'], dates: {} }).rel, undefined, 'an item cached before the relations has none');
 });

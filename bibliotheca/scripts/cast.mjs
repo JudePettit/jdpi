@@ -5,9 +5,28 @@
 //     --refresh          ask Wikidata again, though the cache has the answer
 //     --offline          the cache alone: a name it has nothing for is left unresolved
 //     --min-mentions=N   the book's minMentions (below), written into its cast file and kept by every later run
-//   then  node lake/scripts/build.mjs --only bibliotheca   (adds the cast to the committed lake; the monthly refresh
+//   then  node bibliotheca/scripts/tag-terms.mjs <slug>    (the cast counts before the lake build: tag-terms.mjs
+//                                                           bookLake makes its new entities from the records' `lake`)
+//   and, once the book's name pass is done,
+//         node lake/scripts/build.mjs --only bibliotheca   (adds the cast to the committed lake; the monthly refresh
 //                                                           builds it with everything else)
-//   and   node bibliotheca/scripts/tag-terms.mjs <slug>    (the monthly refresh re-tags every book itself)
+//         node bibliotheca/scripts/tag-terms.mjs <slug>    (the book's terms from the built lake; the monthly refresh
+//                                                           re-tags every book itself)
+// A name pass on a book, so: run the cast; tag the book; read the report and the terms; decide (the cast file's
+// overrides, the shelf's decisions, for a string or for one place: shelf.mjs); run the cast again and tag again, as
+// often as the reading needs, with no lake build between (the run reads the lake less every cast, so it needs none,
+// and the tagger reads the book's cast itself); then ONE lake build, and the book tagged once more from the built lake,
+// whose terms are the ones it ships. That last tagging is the in-memory one bar what the build alone knows (proved on
+// the Peloponnesian War and the Prince, 11 December 2026: 5,206 of the war's 5,207 terms and all the Prince's 603 the
+// same before the build as after it): a page relation the build fetches that the lake did not hold (the war's
+// "Assinarus": the lake gives the battle a page as one of the conflicts of Nicias, Demosthenes and Gylippus); an
+// item that has no English label (the record keeps the QID, the build the multilingual label); a type the build reads
+// from a capital (P36: Euboea, Aegina, Crete are a topic here and a place after it); a first year from Wikidata's
+// preferred statement where the run reads the first (Miltiades); Wikidata changed between the run and the build; and an
+// item the cache kept before 11 December 2026, which has no page relations (the record's `lake.rel`) until the run
+// asks again (--refresh): the war's cast, whose items were all cached before, would leave 205 "Lacedaemon" and
+// "Sparta" for the build, Sparta being in its lake as the citizenship of Brasidas, Gylippus and others of its cast.
+// None of the others changed a term in the two books.
 // The steps, each a pure function the tests run on fixtures (tests/bibliotheca-cast.test.mjs):
 //   1. names (extractNames): capitalised words and runs of them, joined by of/the/de/da/di (and del, della, dei,
 //      degli, delle, ad), that the lake does not tag, seen at least twice (the book's minMentions: MIN_MENTIONS unless
@@ -18,7 +37,10 @@
 //      book never writes in lower case stays a name though it only opens sentences (a note's "Machiavelli"). A
 //      sentence-initial common word before a name goes ("Thus Louis" is Louis); a title before a name stays ("Pope
 //      Alexander"), a title of a place is the place ("the Duke of Urbino" names Urbino), an honorific goes ("Messer
-//      Giorgio Scali"); a string the shelf has decided (shelf.mjs, `decisions`) is the shelf's, not the cast's. The
+//      Giorgio Scali"); a string the shelf has decided (shelf.mjs, `decisions`) is the shelf's, not the cast's, and so
+//      is a name the shelf decides at every place it stands (decisions for one place), while one decided at some of its
+//      places only is still found and its record counts them all (the Peloponnesian War's "Cuma", untagged at four of
+//      its six places, has its record and its six mentions). The
 //      lake here is the lake less every book's cast and this cast's own entities and names (lakeWithoutCast: since 11
 //      December 2026, BI-18, no other book's cast either, bar the names the book adopted or its run knew then,
 //      adopted.mjs), so a run after a lake build finds the cast the run before it found, whatever other books are
@@ -66,7 +88,9 @@
 //   { slug, title, author, year, era, bound: { text, notes }, generated, threshold, minMentions, rules, counts,
 //     overrides: [ { name | qid, qid? , decision?, local?, shelf?, note } ],
 //     records: [ { name, aliases, local, qid, label, type, dates, description, mentions, first: { ch, p }, contexts,
-//                  confidence, decision: 'auto' | 'review', why } ],
+//                  confidence, decision: 'auto' | 'review', why, lake: { type, aliases, rel? } } ],   lake: what
+//                  the build will make of the entity (lakeEntry), read by the tagger until the build has it; a record
+//                  written before 11 December 2026 has none
 //     skipped: [ { name, aliases, qid, label, mentions, note } ],      the overrides' 'skip', for the record
 //     unresolved: [ { name, mentions, first, contexts, why } ] }
 // and its report, bibliotheca/data/cast/<slug>.txt (report). Wikidata is asked through its API with a descriptive
@@ -76,10 +100,12 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { ROOT, DATA, CACHE, shelfEntry, readBook } from './shelf.mjs';
-import { LAKE, BOOK_MODULE, PAGE_RELATIONS, buildAliasIndex, tagText, bookCounts, fold, bookLake, readLake, shelfEntities } from './tag-terms.mjs';
+import { LAKE, BOOK_MODULE, PAGE_RELATIONS, buildAliasIndex, tagText, bookCounts, fold, bookLake, readLake, shelfEntities, placeSpans } from './tag-terms.mjs';
 import { ADOPTED, KNOWN } from './adopted.mjs';
 import { recordAliases, ALIAS_OVERRIDE } from '../../lake/scripts/aliases.mjs';
 import { CANON_BY_QID } from '../../lake/scripts/canon.mjs';
+import { typeOf } from '../../lake/scripts/types.mjs';
+import { titleAlias, shownName } from '../../lake/scripts/resolve.mjs';
 
 export const CAST = join(DATA, 'cast');
 export const castPath = slug => join(CAST, `${slug}.json`);
@@ -176,6 +202,7 @@ const context = (text, s, e) => {
 export function extractNames(book, index, { year = null, minMentions = MIN_MENTIONS, common = commonWords(book) } = {}) {
   const found = new Map(), counts = bookCounts(book);
   const isCommon = w => common.has(lower(fold(w)));
+  let placedHere = [];
   const add = (run, p, ch) => {
     const t = p.text;
     let r = run.slice();
@@ -196,12 +223,14 @@ export function extractNames(book, index, { year = null, minMentions = MIN_MENTI
     f.n++;
     if (sentenceInitial(t, r[0].s)) f.initial++;
     if (p.kind === 'note') f.notes++;
-    f.occ.push({ ch, p: p.id, text: t, s: r[0].s, e: r.at(-1).e });
+    f.occ.push({ ch, p: p.id, text: t, s: r[0].s, e: r.at(-1).e, placed: placedHere.some(x => x.s === r[0].s && x.e === r.at(-1).e) });
     found.set(k, f);
   };
   for (const c of book.chapters) for (const p of c.paragraphs) {
     const t = p.text, taken = new Uint8Array(t.length);
-    for (const term of tagText(t, index, { year, counts })) taken.fill(1, term.s, term.e);
+    for (const term of tagText(t, index, { year, counts, id: p.id })) taken.fill(1, term.s, term.e);
+    // The shelf's decisions for one place in this paragraph (a place sent to an entity is a term above, so taken).
+    placedHere = index.places?.get(p.id) ? placeSpans(t, index.places.get(p.id)).spans : [];
     const toks = [];
     for (const m of t.matchAll(WORD)) {
       let w = m[0], e = m.index + w.length, poss = false;
@@ -226,6 +255,8 @@ export function extractNames(book, index, { year = null, minMentions = MIN_MENTI
     if (f.n < minMentions) continue;
     const [name] = [...f.spellings].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0];
     if (index.decided?.has(fold(clean(name)))) continue;
+    // A name the shelf decides at every place it stands (decisions for one place, left untagged) is the shelf's too.
+    if (f.occ.every(o => o.placed)) continue;
     const seen = new Set(), contexts = [];
     for (const o of f.occ) { if (seen.has(o.p) || contexts.length >= 3) continue; seen.add(o.p); contexts.push(`${o.p}: ${context(o.text, o.s, o.e)}`); }
     out.push({ name, spellings: [...f.spellings.keys()].filter(s => s !== name), mentions: f.n, initial: f.initial, notesOnly: f.notes === f.n,
@@ -283,15 +314,22 @@ export function wdTime(v) {
     (lake/scripts/build.mjs: the label, else the English Wikipedia title; the first six aliases), and each date is the
     first statement's, as the lake's facts have it, so the era the cast checks is the era the tagger and the data test
     will read. */
+// The relations by which the lake build gives a related entity a page (lake/scripts/build.mjs PAGE_RELATIONS: party,
+// ideology, movement, country, citizenship, conflicts, influenced by): an entity related so to a book's own is in the
+// book's lake (tag-terms.mjs bookLake), so the record's `lake` carries them (lakeEntry).
+const PAGE_RELATION_PROPS = ['P102', 'P1142', 'P135', 'P17', 'P27', 'P607', 'P737'];
 export function trimEntity(e) {
   const value = c => c?.mainsnak?.datavalue?.value;
+  const ids = p => (e.claims?.[p] || []).filter(c => c.rank !== 'deprecated').map(c => value(c)?.id).filter(Boolean);
   const dates = {};
   for (const [p, k] of Object.entries(DATE_PROPS)) { const d = wdTime(value((e.claims?.[p] || [])[0])); if (d) dates[k] = d; }
+  // As the build keeps them: each relation's first twelve (an item cached before 11 December 2026 has no `rel`).
+  const rel = [...new Set(PAGE_RELATION_PROPS.flatMap(p => [...new Set(ids(p))].slice(0, 12)))];
   return {
     id: e.id, label: e.labels?.en?.value || e.sitelinks?.enwiki?.title || null, description: e.descriptions?.en?.value || '',
     aliases: (e.aliases?.en || []).map(a => a.value),
-    p31: (e.claims?.P31 || []).filter(c => c.rank !== 'deprecated').map(c => value(c)?.id).filter(Boolean),
-    dates, sitelinks: Object.keys(e.sitelinks || {}).length, wiki: e.sitelinks?.enwiki?.title || null,
+    p31: ids('P31'),
+    dates, sitelinks: Object.keys(e.sitelinks || {}).length, wiki: e.sitelinks?.enwiki?.title || null, rel,
   };
 }
 
@@ -514,6 +552,29 @@ export function confidence(pick, runnerUp, mentions) {
     keeps those names, as the build does (the second readers of 5 December 2026). */
 export const lakeAliases = item => recordAliases(item.aliases || [], item.label, [], CANON_BY_QID.get(item.q)?.aliases ?? ALIAS_OVERRIDE.get(item.q), item.q);
 
+/** A Wikidata date as the run keeps it ("1475-09-13", "1494-08", "-0356") as the statement typeOf reads. */
+const timeClaim = d => {
+  const m = String(d).match(/^(-?)(\d+)(?:-(\d\d))?(?:-(\d\d))?$/);
+  return m && [{ rank: 'normal', mainsnak: { snaktype: 'value', datavalue: { type: 'time', value: { time: `${m[1] || '+'}${m[2]}-${m[3] || '00'}-${m[4] || '00'}T00:00:00Z`, precision: m[4] ? 11 : m[3] ? 10 : 9 } } } }];
+};
+const DATE_CLAIMS = { born: 'P569', dissolved: 'P576', end: 'P582', date: 'P585', start: 'P580' };
+/** What the lake build will make of an item besides the book's own names (the record's `lake`: tag-terms.mjs bookLake
+    reads it until the build has the entity): { type, aliases }. The type is lake/scripts/types.mjs typeOf on the classes
+    (P31) and the dates the run read; the run does not read a capital (P36), by which typeOf makes a place of an island or
+    a region with no place class (the Peloponnesian War's Euboea, Aegina and Crete: 11 of its 324 entities are a topic
+    here and a place after the build). The aliases are lakeAliases', with the English Wikipedia title a person's record
+    adds (resolve.mjs titleAlias). `rel` are the entities it is related to by a relation that gives a page (trimEntity),
+    by which the book's lake holds them too (without them the Peloponnesian War's 205 "Lacedaemon" and "Sparta" wait
+    for the build: Sparta is in its lake as the citizenship of Brasidas, Gylippus and others of its cast); an item the
+    cache kept before 11 December 2026 has none, and the record then has no `rel`. */
+export function lakeEntry(item) {
+  const claims = { P31: (item.p31 || []).map(id => ({ rank: 'normal', mainsnak: { snaktype: 'value', datavalue: { value: { id } } } })) };
+  for (const [k, p] of Object.entries(DATE_CLAIMS)) { const c = item.dates?.[k] && timeClaim(item.dates[k]); if (c) claims[p] = c; }
+  const type = typeOf({ id: item.q, labels: item.label ? { en: { value: item.label } } : {}, claims });
+  const aliases = titleAlias(lakeAliases(item), { label: item.label, name: shownName(item.label, type, { title: item.wiki }), title: item.wiki, type });
+  return { type, aliases, ...(item.rel ? { rel: item.rel } : {}) };
+}
+
 /** What feeding a pick would do to the book besides naming it (the steps in the header, 3): its names as the tagger
     would hold them (the label, the first six aliases, the book's own names) that are a common word of the book, or a
     string that tags something else in it now. */
@@ -706,20 +767,21 @@ export function castDecisions(decisions = {}, { previous = null, overrides = [] 
 // tagger's bookLake does (tag-terms.mjs, where it lives since 11 December 2026).
 export { shelfEntities };
 
-/** Makes a book's cast (the steps in the header) and writes the cast file and its report. Returns { cast, text }. */
-export async function makeCast(slug, { refresh = false, offline = false, minMentions: given, log = console.log } = {}) {
+/** Makes a book's cast (the steps in the header) and writes the cast file and its report (not with `write` false).
+    `lake` is the lake's directory (a copy, for a proof). Returns { cast, text, json }. */
+export async function makeCast(slug, { refresh = false, offline = false, minMentions: given, log = console.log, lake = LAKE, write = true } = {}) {
   const entry = shelfEntry(slug), book = readBook(slug);
   const path = castPath(slug), previous = existsSync(path) ? JSON.parse(readFileSync(path, 'utf8')) : null;
   const { threshold, minMentions } = settings(previous, { minMentions: given }), overrides = previous?.overrides || [];
   const decisions = castDecisions(entry.decisions, { previous, overrides });
-  const index = buildAliasIndex(lakeWithoutCast(slug, previous, LAKE, shelfEntities(decisions)), { decisions });
+  const index = buildAliasIndex(lakeWithoutCast(slug, previous, lake, shelfEntities(decisions)), { decisions });
   const year = entry.work.published, era = [...entry.era];
   const bound = { text: Math.max(era[1], year), notes: year };
   const common = commonWords(book);
   const names = extractNames(book, index, { year, minMentions, common });
   // The strings that tag something in the book now (with the lake less the cast), for the hazards.
   const termStrings = new Map(), caseOf = bookCounts(book);
-  for (const c of book.chapters) for (const p of c.paragraphs) for (const t of tagText(p.text, index, { year, counts: caseOf })) termStrings.set(fold(clean(p.text.slice(t.s, t.e))), t.qid);
+  for (const c of book.chapters) for (const p of c.paragraphs) for (const t of tagText(p.text, index, { year, counts: caseOf, id: p.id })) termStrings.set(fold(clean(p.text.slice(t.s, t.e))), t.qid);
   log(`${entry.title}: ${names.length} names the lake does not know, seen at least ${TIMES(minMentions)}; asking Wikidata (cached in ${WD_CACHE.slice(ROOT.length).replace(/\\/g, '/')})`);
   const wd = wikidata({ refresh, offline, log });
   const found = new Map();
@@ -747,17 +809,17 @@ export async function makeCast(slug, { refresh = false, offline = false, minMent
     return { ...n, cands, override: overrideFor(overrides, n.name, cands.find(c => !c.rejected)?.q), givenName: givenName(n) };
   });
   const { records, skipped, unresolved, counts } = decide(resolved, { threshold, common, termStrings });
+  // What the lake build will make of each record's entity, so the tagger can tag the book with it before that build.
+  for (const r of records) { const e = entities.get(r.qid); if (e) r.lake = lakeEntry({ ...e, q: r.qid }); }
   const cast = {
     slug, title: entry.title, author: entry.author.name, year, era, bound, generated: new Date().toISOString(), threshold, minMentions, rules: RULES, counts,
     overrides, records, skipped, unresolved,
   };
-  mkdirSync(CAST, { recursive: true });
   const json = castJson(cast);
   if (Buffer.byteLength(json) > 2 * 1024 * 1024) throw new Error(`${path} would be over 2 MB`);
-  writeFileSync(path, json);
   const text = report(cast, { wd: wd.stats, decisions: entry.decisions });
-  writeFileSync(reportPath(slug), text);
-  return { cast, text, stats: wd.stats };
+  if (write) { mkdirSync(CAST, { recursive: true }); writeFileSync(path, json); writeFileSync(reportPath(slug), text); }
+  return { cast, text, json, stats: wd.stats };
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
@@ -767,5 +829,5 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const { text, cast } = await makeCast(slug, { refresh: args.includes('--refresh'), offline: args.includes('--offline'), minMentions: mm ? +mm.split('=')[1] : undefined });
   console.log(text);
   console.log(`wrote ${castPath(slug).slice(ROOT.length).replace(/\\/g, '/')} (${cast.records.length} records) and ${reportPath(slug).slice(ROOT.length).replace(/\\/g, '/')}`);
-  console.log(`next: node lake/scripts/build.mjs --only bibliotheca, then node bibliotheca/scripts/tag-terms.mjs ${slug}`);
+  console.log(`next: node bibliotheca/scripts/tag-terms.mjs ${slug} (the cast counts before the lake build); when the name pass is done, node lake/scripts/build.mjs --only bibliotheca once, then tag the book again`);
 }

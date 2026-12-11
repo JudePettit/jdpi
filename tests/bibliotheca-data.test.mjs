@@ -10,7 +10,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, statSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { stripBoilerplate, normalise, roman, sentenceCase, splitChapters } from '../bibliotheca/scripts/text.mjs';
-import { buildAliasIndex, tagText, tagBook, newStats, report, firstYear, fold, loadLake, TYPE_RANK, typeRank, choose } from '../bibliotheca/scripts/tag-terms.mjs';
+import { buildAliasIndex, tagText, tagBook, newStats, report, firstYear, fold, loadLake, TYPE_RANK, typeRank, choose, placeDecisions, placeSpans } from '../bibliotheca/scripts/tag-terms.mjs';
 import { SHELF, shelfEntry, checkRights, checkEuRights, indexEntry, bookJson, BOOKS, INDEX, ROOT, MAX_BYTES, CACHE } from '../bibliotheca/scripts/shelf.mjs';
 import { servedTranslated } from '../bibliotheca/scripts/translated.mjs';
 import { bookRecord, splitWork, splitBook, titleCase, caseCounts, sourceFile, bookText } from '../bibliotheca/scripts/build-book.mjs';
@@ -462,6 +462,12 @@ test('shelf: every book has an EU finding, "pd" only when every death is 70 year
 const prince = read(join(BOOKS, 'the-prince.json'));
 const shelfIndex = read(INDEX);
 const shelfBooks = SHELF.map(e => [e, read(join(BOOKS, `${e.slug}.json`))]);
+// A book's decisions for one place (tag-terms.mjs placeDecisions) by paragraph, each with its span: "<id> <s>-<e>" → QID or null.
+const placedSpans = (e, book) => {
+  const byId = Map.groupBy(placeDecisions(e.decisions).places, d => d.id), out = new Map();
+  for (const c of book.chapters) for (const p of c.paragraphs) if (byId.has(p.id)) for (const x of placeSpans(p.text, byId.get(p.id)).spans) out.set(`${p.id} ${x.s}-${x.e}`, x.d.q);
+  return out;
+};
 const range = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
 // What each book on the shelf is stated to be: its chapter numbers (n, as the contract numbers them), how many books
 // it is divided into, its footnotes and how many of those have no mark in their chapter's text (a note on a heading),
@@ -658,7 +664,8 @@ test('built: the first and last words of the new books are where their layouts p
 test('built: every term has valid offsets, a whole word, a known string of its entity, and an entity the lake has', () => {
   const lake = loadLake();
   for (const [e, book] of shelfBooks) {
-    const decided = new Map(Object.entries(e.decisions || {}).filter(([k]) => !/^Q\d+$/.test(k)).map(([k, v]) => [fold(k.replace(/^the\s+/i, '')), v]));
+    const { book: forString } = placeDecisions(e.decisions), placed = placedSpans(e, book);
+    const decided = new Map(Object.entries(forString).filter(([k]) => !/^Q\d+$/.test(k)).map(([k, v]) => [fold(k.replace(/^the\s+/i, '')), v]));
     const excluded = new Set(Object.entries(e.decisions || {}).filter(([k, v]) => /^Q\d+$/.test(k) && v === null).map(([k]) => k));
     for (const c of book.chapters) for (const p of c.paragraphs) {
       let last = 0;
@@ -675,9 +682,11 @@ test('built: every term has valid offsets, a whole word, a known string of its e
         assert.ok(ent, `${at}: ${t.qid} is in the lake`);
         assert.equal(t.label, ent.label, `${at}: label is the lake's`);
         assert.ok(!excluded.has(t.qid), `${at}: ${t.qid} is left out of this book`);
-        const key = fold(matched);
-        // A string the shelf decides goes where it says, and one it leaves untagged is never a term.
-        if (decided.has(key)) assert.equal(decided.get(key), t.qid, `${at}: "${matched}" follows the shelf's decision`);
+        const key = fold(matched), here = `${p.id} ${t.s}-${t.e}`;
+        // A place the shelf decides (one span) is tagged as it says, and never where it says null; then a string the
+        // shelf decides goes where it says, and one it leaves untagged is never a term.
+        if (placed.has(here)) assert.equal(placed.get(here), t.qid, `${at}: "${matched}" follows the shelf's decision for its place`);
+        else if (decided.has(key)) assert.equal(decided.get(key), t.qid, `${at}: "${matched}" follows the shelf's decision`);
         else {
           const known = [ent.label, ...ent.aliases].map(s => fold(s.replace(/^the\s+/i, '')));
           assert.ok(known.some(k => k === key || (k === k.toLowerCase() && k === key.toLowerCase())), `${at}: "${matched}" is a name of ${t.qid} ${ent.label}`);
@@ -768,10 +777,10 @@ test('built: no term is a common word of its book, a name only where it opens a 
   const lake = lakeNow(), common = [];
   for (const [e, book] of shelfBooks) {
     const all = texts(book), counts = caseCounts(all.map(p => p.text));
-    const decided = new Set(Object.keys(e.decisions || {}).filter(k => !/^Q\d+$/.test(k)).map(filed));
+    const decided = new Set(Object.keys(placeDecisions(e.decisions).book).filter(k => !/^Q\d+$/.test(k)).map(filed)), placed = placedSpans(e, book);
     for (const p of all) for (const t of p.terms) {
       const s = p.text.slice(t.s, t.e), c = counts.get(s.toLowerCase());
-      if (!c || c.lower <= c.upper || !/^\p{Lu}\p{Ll}+$/u.test(s) || decided.has(fold(s))) continue;
+      if (!c || c.lower <= c.upper || !/^\p{Lu}\p{Ll}+$/u.test(s) || decided.has(fold(s)) || placed.has(`${p.id} ${t.s}-${t.e}`)) continue;
       // A common noun matched by its own name in any case ("Paper" for paper) is the tagger's rule, not a name's.
       const ent = lake.get(t.qid);
       if (![ent.label, ...ent.aliases].some(a => filed(a) === fold(s))) continue;
@@ -808,7 +817,7 @@ test('built: the next full lake build keeps every alias as the books were tagged
     const now = buildAliasIndex(lake, { decisions: e.decisions }), then = buildAliasIndex(next, { decisions: e.decisions });
     const key = ts => ts.map(t => `${t.s}-${t.e}-${t.qid}`).join(',');
     for (const p of hits) {
-      const a = tagText(p.text, now, { year: e.work.published }), b = tagText(p.text, then, { year: e.work.published });
+      const a = tagText(p.text, now, { year: e.work.published, id: p.id }), b = tagText(p.text, then, { year: e.work.published, id: p.id });
       if (key(a) !== key(b)) changed.push(`${e.slug} ${p.id}: ${key(a)} → ${b.map(t => `"${p.text.slice(t.s, t.e)}" ${t.qid}`).join(', ')}`);
     }
   }

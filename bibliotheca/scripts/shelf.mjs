@@ -31,6 +31,16 @@ export const MAX_BYTES = 2 * 1024 * 1024;
 
 // Tagging decisions that leave strings untagged (decisions below): untag('Italy', 'Greece') is { Italy: null, Greece: null }.
 const untag = (...names) => Object.fromEntries(names.map(n => [n, null]));
+// A decision for one place in a book (11 December 2026): its key is the paragraph's id in the book file, a colon and the
+// string as it stands there, case and all ("c26-p22: Larisa"), and " #2" after it for the second time the string stands
+// in that paragraph (an occurrence must be given when it stands more than once); its value an entity's QID or null, so
+// untag('c26-p22: Larisa') leaves that one Larisa untagged and 'c24-p35: Cuma #2': 'Q243456' sends the second Cuma of
+// c24-p35 to Cumae. It wins over the book's other decisions and over the tagger's choice for that span alone; every other
+// term of the paragraph is tagged as before (tag-terms.mjs, the header). Its entity must be in the book's lake (a QID the
+// lake has, or the book's own cast gives), and comes into the book by that place alone. A place decision that stops
+// standing (the book rebuilt, the paragraph renumbered) fails the data test of the shipped shelf and is listed in the
+// tagger's report. Use one where a book uses one name in two senses, rather than a phrase around it: a phrase left
+// untagged blocks every other name inside it.
 // Present-day states the lake has under their exact names, which the tagger therefore lets through whatever the book's
 // era, and which every book here written before 1900 uses for something older: a region, a Roman province, a colony,
 // a kingdom gone since (the Prince's Italy and Greece). The data test would refuse most of them (first dated after
@@ -451,7 +461,8 @@ export const SHELF = [
     // Tagging decisions, read after the tagger's report (tag-terms.mjs): a string → the entity it means in this book
     // (added when the lake lacks the word, retargeted when the lake's match is wrong), a string → null to leave it
     // untagged, an entity's QID → null to leave that entity out of this book altogether. Strings are matched whole,
-    // as names (case and all) when they start with a capital. A leading "the" is ignored.
+    // as names (case and all) when they start with a capital. A leading "the" is ignored. One place in the book →
+    // an entity or null for that place alone ("c26-p22: Larisa", the form at untag above).
     decisions: {
       // Lorenzo gives his counsellors "only the liberty of speaking the truth to him": leave, not liberty (the re-tag of 4 December 2026).
       ...untag('liberty of speaking'),
@@ -677,12 +688,15 @@ export const SHELF = [
       // c26-p19), not Oeneon in Locris, whose Wikidata alias it is; Alcaeus is the archon of 421 (c15-p27, c16-p01),
       // not Heracles, whose alias it is.
       ...untag('Oenoe', 'Alcaeus'),
-      // Namesakes with no item of their own, each phrase standing once: the Aeolian Cyme that Crawley also spells
-      // Cuma (the Italian Cumae keeps c18-p04), Larisa in the Troad, Atalanta in Macedonia, Chalcis in Aetolia,
-      // Phormio's father Asopius, the elder Pharnaces who was Artabazus's father, Nicias of Gortys and Hagnon's father.
-      ...untag('Cuma, under', 'Cuma, while', 'Cuma to join', 'associates, from Cuma', 'Lectum, Larisa',
-        'Gortynia, Atalanta', 'took Chalcis', 'from Chalcis and the river', 'son of Asopius',
-        'Pharnaces, to the sea', 'Nicias, a Cretan', 'son of Nicias'),
+      // Namesakes with no item of their own, left untagged at their places: the Aeolian Cyme that Crawley also spells
+      // Cuma (c24-p26, twice in c24-p35, c26-p21; the Italian Cumae keeps c18-p04), Larisa in the Troad (c26-p22),
+      // Atalanta in Macedonia (c08-p30), Chalcis in Aetolia (c04-p14, c08-p13), Phormio's father Asopius (c02-p34), the
+      // elder Pharnaces who was Artabazus's father (c05-p11), Nicias of Gortys (c08-p15) and Hagnon's father (c07-p14,
+      // c14-p29). Until 11 December 2026 these were the phrases "Cuma, under", "Lectum, Larisa", "son of Nicias" and the
+      // like, chosen so that no other name fell inside them; the places tag the book the same.
+      ...untag('c24-p26: Cuma', 'c24-p35: Cuma #1', 'c24-p35: Cuma #2', 'c26-p21: Cuma', 'c26-p22: Larisa',
+        'c08-p30: Atalanta', 'c04-p14: Chalcis', 'c08-p13: Chalcis', 'c02-p34: Asopius',
+        'c05-p11: Pharnaces', 'c08-p15: Nicias', 'c07-p14: Nicias', 'c14-p29: Nicias'),
       Cyrus: 'Q8423',
     },
   },

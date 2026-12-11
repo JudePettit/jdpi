@@ -27,7 +27,7 @@ import { fileURLToPath } from 'node:url';
 import { ROOT, DATA, MAX_BYTES, bookJson, writeBook, writeIndex, checkTranslated, bookPath, ENGLISH_LICENCE, shelfFor } from './shelf.mjs';
 import { translatedEntry, heldOut, sourceBook, insideRepo, TRANSLATED, VM_TRANSLATIONS } from './translated.mjs';
 import { translatedRecord } from './build-book.mjs';
-import { bookLake, shelfEntities, buildAliasIndex, tagBook, report } from './tag-terms.mjs';
+import { bookLake, shelfEntities, buildAliasIndex, tagBook, report, unappliedPlaces } from './tag-terms.mjs';
 import { wordCount } from '../../kino/lib/text.js';
 import { MARK_KINDS, KEY_MANUSCRIPT, keyFor, aiLabel, parseSigns, maskForTags, pictureUrls, longDate, listAnd } from '../lib/marks.js';
 
@@ -935,6 +935,8 @@ export function buildTranslated(t, src, { tag = true, sources = [] } = {}) {
     // masked in the book's own scope (second readers, step 4: code 2), as the signs were counted
     const stats = tagBook(book0, index, { year, mask: s => maskForTags(s, { scope }) });
     tagReport = report(book0, stats, index, { year });
+    const missed = unappliedPlaces(stats);
+    ck(!missed.length, `every decision for one place applies${missed.length ? ` (not: ${missed.join('; ')})` : ''}`);
   }
   // 6. the rights
   const rights = checkTranslated(head);

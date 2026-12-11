@@ -96,7 +96,7 @@ export function knownNames(slug, { all = readLake(), feeds = castFeeds(), book =
   ].map(nameKey));
   const before = buildAliasIndex(castLakeBefore(slug, previous, { all, keep }), { decisions });
   const tb = new Map();
-  for (const c of book.chapters) for (const p of c.paragraphs) tb.set(p.id, tagText(p.text, before, { year, counts }));
+  for (const c of book.chapters) for (const p of c.paragraphs) tb.set(p.id, tagText(p.text, before, { year, counts, id: p.id }));
   // The names the run found with the lake before, today: a record's name it no longer finds there either went with the
   // lake since the last run (another module now gives the name), not with the rule.
   const namesBefore = new Set(extractNames(book, before, { year, minMentions, common }).flatMap(n => [n.name, ...n.spellings]).map(nameKey));

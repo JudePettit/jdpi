@@ -18,7 +18,15 @@
 // 1,943 terms other books' casts had given them, unread, so that a re-tag takes nothing from the live books: a volume's
 // own name pass begins by dropping its adoption and reading those names through its own cast. Where a name comes from
 // is read from the cast files themselves, not the lake: a name a cast feeds that Wikidata also gives the same entity is
-// taken for the cast's (two such names on 11 December 2026: "Hesse", "John Herschel"). The rules are:
+// taken for the cast's (two such names on 11 December 2026: "Hesse", "John Herschel").
+// The book's own cast counts before the lake build that adds it (bookLake, `cast`): an entity its 'auto' records give
+// that the lake does not hold yet is made from the record (its label; the type and Wikidata aliases the cast's run wrote
+// in its `lake` field as the lake build will make them; its dates as facts; the casts feeding it as its mentions) with
+// the names the cast feeds, and with the lake's entities it relates to by a relation that gives a page (`lake.rel`),
+// as the book's lake holds them for an entity the lake holds; and a name the cast feeds an entity the lake holds is
+// added to that entity. So a name pass runs cast, re-tag, read, decide and round again with no lake build between, and
+// one build ends it (cast.mjs, the header, says what that build may still change, and so which re-tag counts). The
+// rules are:
 //   - whole words only: a match starts and ends at a word boundary (letters and digits make a word; a hyphen or an
 //     apostrophe between letters stays inside it, and a possessive ’s straight after a match is allowed);
 //   - longest match first, and never a match inside another match (nor inside a longest string the era rule below
@@ -46,7 +54,15 @@
 //     left out, a word the lake lacks added. A string left untagged is left untagged whole: it stands in the dictionary
 //     as a span with no entity, so where it is the longest match the shorter names inside it are not terms either
 //     (Gibbon's "Two Sicilies" are not the Bourbons' kingdom through its alias "Sicilies", nor Darwin's "South Africa"
-//     the continent).
+//     the continent);
+//   - a decision for one place (shelf.mjs, "c26-p22: Larisa" or "c24-p35: Cuma #2": a paragraph's id, the string as it
+//     stands there, case and all, and which time it stands there when more than once; placeDecisions) wins over all of
+//     these at that span alone: the span is the entity it names, or no term, and every other term of the paragraph is
+//     tagged as before (a longer match that would cross the span is cut short of it, so a book-level phrase around the
+//     place no longer holds there). Its entity comes into the book's lake by that place alone (shelfEntities, `keep`). A
+//     place decision that finds no paragraph, no such string, no such occurrence, or the string more than once with no
+//     occurrence given, does not apply: the report lists it, the command line warns, and the data test of the shipped
+//     shelf fails (tests/bibliotheca-cast.test.mjs).
 // Every choice is counted and printed in the report, so a human can read the top matches, the strings skipped by the
 // era rule and the shared strings resolved, and put a wrong one right with a decision in the shelf.
 //   node bibliotheca/scripts/tag-terms.mjs <slug>    re-tag bibliotheca/data/books/<slug>.json in place, rewrite the
@@ -117,10 +133,42 @@ export function castFeeds(dir = CAST_DIR) {
   return feeds;
 }
 
-/** The entities a book's decisions send a string to (a string → an entity; not a string left untagged, nor an entity
-    left out): the book's lake keeps them, by the decided strings alone. */
+/** A book's cast file (bibliotheca/data/cast/<slug>.json), or null when it has none. */
+export function readCast(slug, dir = CAST_DIR) {
+  const f = join(dir, `${slug}.json`);
+  return existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : null;
+}
+
+// The lake's type for a cast's kind, for a record its run wrote before the `lake` field (11 December 2026): only the
+// tagger's choice between entities that share a string reads it.
+const KIND_TYPE = { person: 'person', place: 'place', polity: 'polity', battle: 'conflict', war: 'conflict', organisation: 'organisation', work: 'topic' };
+
+/** The entities a book's decisions send a string to (a string → an entity, at every place or at one; not a string left
+    untagged, nor an entity left out): the book's lake keeps them, by the decided strings or places alone. */
 export function shelfEntities(decisions = {}) {
   return [...new Set(Object.entries(decisions || {}).filter(([k, v]) => !/^Q\d+$/.test(k) && /^Q\d+$/.test(v || '')).map(([, v]) => v))];
+}
+
+// A decision for one place in a book (shelf.mjs): "<paragraph id>: <string>", with " #<n>" for the nth time the string
+// stands in the paragraph. A key that starts like a paragraph's id but has not this form is refused, so a typo does not
+// become a decision for a string no book has.
+export const PLACE = /^(c\d+-[a-z]\d+): (.+?)(?: #([1-9]\d*))?$/;
+const PLACE_LIKE = /^c\d+-[a-z]\d+\b/;
+/** A book's decisions split in two: `book`, the decisions for a string or an entity wherever it stands (an object, as
+    before), and `places`, the decisions for one place: [{ key, id, text, n (null: the string stands once), q }]. */
+export function placeDecisions(decisions = {}) {
+  const book = {}, places = [];
+  for (const [k, v] of Object.entries(decisions || {})) {
+    const m = k.match(PLACE);
+    if (!m) {
+      if (PLACE_LIKE.test(k)) throw new Error(`decision "${k}": a decision for one place is "<paragraph id>: <string>" or "<paragraph id>: <string> #<n>"`);
+      book[k] = v;
+      continue;
+    }
+    if (v !== null && !/^Q\d+$/.test(v || '')) throw new Error(`decision "${k}": a place's decision is an entity's QID or null`);
+    places.push({ key: k, id: m[1], text: m[2], n: m[3] ? +m[3] : null, q: v });
+  }
+  return { book, places };
 }
 
 /** The lake as one book reads it (the three sources in the header), in loadLake's shape. `slug` is the book; `own`
@@ -129,8 +177,11 @@ export function shelfEntities(decisions = {}) {
     `adopted` its adopted names (ADOPTED[slug]: lake string → QID), each put back on its entity, which comes by that name
     alone where the view lacks it. An entity in the view by `keep` or `adopted` only has `names` (the strings it may be
     matched by), which buildAliasIndex reads instead of its label and aliases. `all` and `feeds` may be given, read once
-    for many books (readLake, castFeeds). */
-export function bookLake(slug, { dir = LAKE, all = readLake(dir), feeds = castFeeds(), own = true, keep = [], adopted = ADOPTED[slug] || {} } = {}) {
+    for many books (readLake, castFeeds). With `own`, the book's cast (`cast`, its file by default: readCast) counts
+    before the lake build that adds it: an 'auto' record's entity the lake does not hold yet is made from the record
+    (`cast: true` on it) with the lake's entities related to it by a page relation (the record's `lake.rel`), and a
+    name the cast feeds an entity the lake holds without it is added (the header). */
+export function bookLake(slug, { dir = LAKE, all = readLake(dir), feeds = castFeeds(), own = true, keep = [], adopted = ADOPTED[slug] || {}, cast } = {}) {
   const related = q => Object.entries(all.get(q)?.rel || {}).filter(([k]) => PAGE_RELATIONS.has(k)).flatMap(([, list]) => list.map(([x]) => x)).filter(x => all.has(x));
   const fed = new Set([...feeds.keys()].filter(q => all.has(q)));
   const traced = new Set([...fed, ...[...fed].flatMap(related)]);
@@ -149,9 +200,35 @@ export function bookLake(slug, { dir = LAKE, all = readLake(dir), feeds = castFe
     const theirs = others(q), ours = ownNames(q);
     entities.set(q, { q, label: r.label, type: r.type, aliases: (r.aliases || []).filter(a => !theirs.has(a) || ours.has(a)), facts: r.facts || {}, total: r.total || 0 });
   }
+  if (own) {
+    // The book's cast before the lake build: its entities the lake lacks, made from their records, as the build will
+    // make them (label, type, Wikidata's aliases as the lake keeps them, dates; one mention a cast that feeds it) …
+    if (cast === undefined) cast = readCast(slug);
+    for (const r of cast?.records || []) {
+      const q = r.qid;
+      if (r.decision !== 'auto' || !/^Q\d+$/.test(q || '') || all.has(q) || entities.has(q)) continue;
+      const theirs = others(q), ours = ownNames(q);
+      entities.set(q, { q, label: r.label || q, type: r.lake?.type || KIND_TYPE[r.type] || 'topic', aliases: (r.lake?.aliases || []).filter(a => a !== r.label && (!theirs.has(a) || ours.has(a))),
+        facts: r.dates || {}, total: feeds.get(q)?.size || 1, cast: true });
+      // … with the lake's entities it relates to by a relation that gives a page (the record's `lake.rel`), as `mine`
+      // has them for an entity the lake holds …
+      for (const x of r.lake?.rel || []) {
+        const e = all.get(x);
+        if (!e || entities.has(x)) continue;
+        const them = others(x), us = ownNames(x);
+        entities.set(x, { q: x, label: e.label, type: e.type, aliases: (e.aliases || []).filter(a => !them.has(a) || us.has(a)), facts: e.facts || {}, total: e.total || 0 });
+      }
+    }
+    // … and the names it feeds, on every entity of its own, where the lake does not hold them yet.
+    for (const [q, by] of feeds) {
+      const e = by.has(slug) && entities.get(q);
+      if (!e || e.names) continue;
+      for (const n of by.get(slug)) if (n !== e.label && !e.aliases.includes(n)) e.aliases.push(n);
+    }
+  }
   const only = (q, name) => {
     const r = all.get(q);
-    if (!r) return;
+    if (!r && !entities.has(q)) return;
     const e = entities.get(q) || entities.set(q, { q, label: r.label, type: r.type, aliases: [], names: [], facts: r.facts || {}, total: r.total || 0 }).get(q);
     if (name == null) return;
     if (e.names) { if (!e.names.includes(name)) e.names.push(name); } else if (name !== e.label && !e.aliases.includes(name)) e.aliases.push(name);
@@ -200,13 +277,14 @@ function addTo(trie, key, entry) {
   if (!ends) node.set(END, (ends = []));
   ends.push(entry);
 }
-/** The longest dictionary string starting at t[i] that ends at a word boundary: { e, ends } or null. */
-function longest(trie, t, i) {
+/** The longest dictionary string starting at t[i] that ends at a word boundary, and no later than `limit` (a place
+    decision's span, which no other match may cross): { e, ends } or null. */
+function longest(trie, t, i, limit = Infinity) {
   let node = trie, j = i, best = null;
   for (;;) {
     const ends = node.get(END);
     if (ends && j > i && endsWord(t, j)) best = { e: j, ends };
-    if (j >= t.length) break;
+    if (j >= t.length || j >= limit) break;
     const next = node.get(t[j]);
     if (!next) break;
     node = next; j++;
@@ -216,11 +294,24 @@ function longest(trie, t, i) {
 
 /** The dictionary: two tries, names (matched exactly) and common nouns (matched in any case), from every entity's
     label and aliases under the rules above, with the book's decisions applied. An entry is
-    { q, label, alias, exact (the alias is the entity's full name), proper, type, first (year), total, decided }. */
+    { q, label, alias, exact (the alias is the entity's full name), proper, type, first (year), total, decided }.
+    `places` holds the decisions for one place, by paragraph id: Map id → [{ key, id, text, n, q, entry (null: left
+    untagged) }], which tagText applies to the paragraph it is given the id of. */
 export function buildAliasIndex(entities, { decisions = {} } = {}) {
   const exact = new Map(), loose = new Map();
   const decided = new Map(); // folded string → { text, q } (q null: left untagged)
   const excluded = new Set();
+  const split = placeDecisions(decisions), places = new Map();
+  for (const d of split.places) {
+    let entry = null;
+    if (d.q) {
+      const e = entities.get(d.q);
+      if (!e) throw new Error(`decision "${d.key}" names ${d.q}, which the lake has no entry for`);
+      entry = { q: e.q, label: e.label, alias: d.text, exact: true, proper: /^\p{Lu}/u.test(d.text), type: e.type, first: firstYear(e.facts), total: e.total, decided: true };
+    }
+    (places.get(d.id) || places.set(d.id, []).get(d.id)).push({ ...d, entry });
+  }
+  decisions = split.book;
   for (const [k, v] of Object.entries(decisions)) {
     if (/^Q\d+$/.test(k)) { if (v === null) excluded.add(k); else throw new Error(`decision ${k}: an entity's decision can only be null (left out)`); } else decided.set(fold(clean(k)), { text: clean(k), q: v });
   }
@@ -256,7 +347,26 @@ export function buildAliasIndex(entities, { decisions = {} } = {}) {
     if (proper) addTo(exact, key, entry); else addTo(loose, lower(key), entry);
     strings++;
   }
-  return { exact, loose, strings, decided, excluded };
+  return { exact, loose, strings, decided, excluded, places };
+}
+
+/** Where a paragraph's place decisions (buildAliasIndex `places`, for its id) stand in its text: { spans: [{ s, e, d }]
+    in text order, unapplied: [{ d, why }] }. The string is found as it stands (accents folded, case kept), at word
+    boundaries; with no occurrence given it must stand once. */
+export function placeSpans(text, list = []) {
+  const t = fold(text), spans = [], unapplied = [];
+  for (const d of list) {
+    const k = fold(d.text), at = [];
+    for (let i = t.indexOf(k); i >= 0; i = t.indexOf(k, i + 1)) if (startsWord(t, i) && endsWord(t, i + k.length)) at.push(i);
+    const why = !at.length ? `"${d.text}" does not stand in ${d.id}`
+      : d.n == null && at.length > 1 ? `"${d.text}" stands ${at.length} times in ${d.id}: say which (#1 … #${at.length})`
+      : d.n != null && d.n > at.length ? `"${d.text}" stands ${at.length === 1 ? 'once' : `${at.length} times`} in ${d.id}, not ${d.n}` : null;
+    if (why) { unapplied.push({ d, why }); continue; }
+    const s = at[(d.n ?? 1) - 1], e = s + k.length, clash = spans.find(x => x.s < e && s < x.e);
+    if (clash) { unapplied.push({ d, why: `it overlaps "${clash.d.key}"` }); continue; }
+    spans.push({ s, e, d });
+  }
+  return { spans: spans.sort((a, b) => a.s - b.s), unapplied };
 }
 
 /** The counts a human reads: per entity (with the strings it was matched as and one context), per entity skipped by
@@ -268,6 +378,7 @@ export function newStats() {
     skipped: new Map(),  // q → { q, label, type, first, alias, count }
     ambiguous: new Map(), // "text → q (over q2, q3)" → n
     common: new Map(),   // a name passed over as a common word of the book (tagText) → n
+    places: new Map(),   // a place decision's key → { d, applied (0 or 1), why (when it did not apply) }
   };
 }
 function context(text, s, e) {
@@ -303,12 +414,36 @@ export function commonWord(s, counts) {
 }
 
 /** The terms of one text: [{ s, e, qid, label }], offsets into `text`, sorted and non-overlapping. `counts` is the
-    book's caseCounts; without it no word is held to be a common word of the book. */
-export function tagText(text, index, { year = null, stats = null, counts = null } = {}) {
+    book's caseCounts; without it no word is held to be a common word of the book. `id` is the paragraph's, for the
+    place decisions the index holds for it (placeSpans): each span is its decision's entity or no term, and no other
+    match crosses it. */
+export function tagText(text, index, { year = null, stats = null, counts = null, id = null } = {}) {
   const t = fold(text), tl = lower(t), out = [];
+  const placed = id != null && index.places?.get(id) ? placeSpans(text, index.places.get(id)) : { spans: [], unapplied: [] };
+  if (stats) {
+    for (const { d, why } of placed.unapplied) stats.places.set(d.key, { d, applied: 0, why });
+    for (const { d } of placed.spans) stats.places.set(d.key, { d, applied: 1, why: null });
+  }
+  let k = 0;
   for (let i = 0; i < t.length;) {
+    const place = placed.spans[k];
+    if (place && i === place.s) {
+      const c = place.d.entry;
+      if (c) {
+        out.push({ s: i, e: place.e, qid: c.q, label: c.label });
+        if (stats) {
+          stats.terms++;
+          const matched = text.slice(i, place.e);
+          const r = stats.byEntity.get(c.q) || { q: c.q, label: c.label, type: c.type, first: c.first, count: 0, aliases: new Map(), example: context(text, i, place.e) };
+          r.count++; r.aliases.set(matched, (r.aliases.get(matched) || 0) + 1); stats.byEntity.set(c.q, r);
+        }
+      }
+      i = place.e; k++;
+      continue;
+    }
     if (!isWord(t[i]) || !startsWord(t, i)) { i++; continue; }
-    const a = longest(index.exact, t, i), b = longest(index.loose, tl, i);
+    const limit = place ? place.s : Infinity;
+    const a = longest(index.exact, t, i, limit), b = longest(index.loose, tl, i, limit);
     let hit = a && (!b || a.e >= b.e) ? a : b;
     if (!hit) { i++; continue; }
     let c = choose(hit.ends, year, stats);
@@ -347,11 +482,17 @@ export function tagBook(book, index, { year = null, stats = newStats(), mask = n
   for (const c of book.chapters) for (const p of c.paragraphs) {
     const t = mask ? mask(p.text) : p.text;
     if (t.length !== p.text.length) throw new Error(`${book.slug} ${p.id}: the mask changed the text's length`);
-    p.terms = tagText(t, index, { year, stats, counts });
+    p.terms = tagText(t, index, { year, stats, counts, id: p.id });
     stats.paragraphs++;
   }
+  // A place decision whose paragraph the book does not have.
+  const ids = new Set(book.chapters.flatMap(c => c.paragraphs.map(p => p.id)));
+  for (const [id, list] of index.places || []) if (!ids.has(id)) for (const d of list) stats.places.set(d.key, { d, applied: 0, why: `the book has no paragraph ${id}` });
   return stats;
 }
+
+/** The place decisions that did not apply, as lines of text (the report, and the command line's warning). */
+export const unappliedPlaces = stats => [...stats.places.values()].filter(p => !p.applied).map(p => `"${p.d.key}" → ${p.d.q ?? 'untagged'}: did not apply, ${p.why}`);
 
 const fmt = n => n.toLocaleString('en-GB');
 /** The report as text. */
@@ -378,6 +519,10 @@ export function report(book, stats, index, { top = 40, year = null } = {}) {
   out.push('', `Decisions from the shelf: ${fmt(dec.length + index.excluded.size)}`);
   for (const d of dec) out.push(`  "${d.text}" → ${d.q ? `${d.q} ${stats.byEntity.get(d.q)?.label || ''} (${fmt(stats.byEntity.get(d.q)?.aliases.get(d.text) || 0)} matches)` : 'left untagged'}`);
   for (const q of index.excluded) out.push(`  ${q} left out`);
+  const places = [...stats.places.values()], missed = unappliedPlaces(stats);
+  out.push('', `Decisions for one place: ${fmt(places.length)}, ${fmt(places.length - missed.length)} applied${missed.length ? `, ${fmt(missed.length)} DID NOT APPLY (put each right in shelf.mjs):` : ''}`);
+  for (const l of missed) out.push(`  ${l}`);
+  for (const p of places.filter(p => p.applied)) out.push(`  "${p.d.key}" → ${p.d.q ? `${p.d.q} ${p.d.entry?.label || ''}` : 'left untagged'}`);
   return out.join('\n');
 }
 
@@ -399,6 +544,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
     writeBook(book);
     writeIndex();
     console.log(report(book, stats, index, { year }));
+    for (const l of unappliedPlaces(stats)) console.error(`WARNING ${slug}: ${l}`);
     process.exit(0);
   }
   const entry = shelfEntry(slug), book = readBook(slug);
@@ -409,4 +555,5 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   writeBook(book);
   writeIndex();
   console.log(report(book, stats, index, { year }));
+  for (const l of unappliedPlaces(stats)) console.error(`WARNING ${slug}: ${l}`);
 }

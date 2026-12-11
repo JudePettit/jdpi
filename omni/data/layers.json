@@ -1,6 +1,6 @@
 {
   "format": "vm-layers/1",
-  "generated": "2026-12-10T15:29:12Z",
+  "generated": "2026-12-11T16:36:07Z",
   "layers": [
     {
       "id": "borders",
@@ -2664,7 +2664,7 @@
         "step": "d",
         "precision": "day",
         "first": "2026-09-26",
-        "last": "2026-12-09",
+        "last": "2026-12-10",
         "shows": "the last day held of the frame’s year"
       },
       "data": "omni/data/layers/gvi/index.json",
@@ -2688,22 +2688,22 @@
       },
       "legend": "Volatility score: VM’s own Geopolitical Volatility Index, from GDELT 2.0’s events (free for any use, with citation), on Natural Earth’s countries of today",
       "source": "vm-volatility",
-      "method": "VM’s own text. VM’s Geopolitical Volatility Index (Volatility, q/volatility.html; method gvi-1.2-q96), one score from 0 to 100 for each country and day, from 2026-09-26 to 2026-12-09: five components scored from GDELT 2.0’s events that day (conflict and security, political escalation, civil unrest, economic disruption, cross-border spread), each ranked against the trailing 90 days and shrunk towards the middle where there are few reports (volatility/scripts/gvi.mjs). It is VM’s own score, not a measurement: a day with too few events or sources is not scored and the country is left blank. The days are kept by volatility/scripts/ingest.mjs in volatility/data/kept/ before Volatility’s index drops days older than a year, so every day since 2026-09-26 stays. The map shows one day, the last VM holds of the frame’s year; each country’s coverage that day (high, medium, low) is in the bundle. Drawn on Natural Earth’s countries of today, joined by ISO 3166 alpha-3 code. The classes are VM’s, at Volatility’s own bands (40 and over elevated, 70 and over high) with steps of ten between (omni/scripts/build-gvi.mjs).",
+      "method": "VM’s own text. VM’s Geopolitical Volatility Index (Volatility, q/volatility.html; method gvi-1.2-q96), one score from 0 to 100 for each country and day, from 2026-09-26 to 2026-12-10: five components scored from GDELT 2.0’s events that day (conflict and security, political escalation, civil unrest, economic disruption, cross-border spread), each ranked against the trailing 90 days and shrunk towards the middle where there are few reports (volatility/scripts/gvi.mjs). It is VM’s own score, not a measurement: a day with too few events or sources is not scored and the country is left blank. The days are kept by volatility/scripts/ingest.mjs in volatility/data/kept/ before Volatility’s index drops days older than a year, so every day since 2026-09-26 stays. The map shows one day, the last VM holds of the frame’s year; each country’s coverage that day (high, medium, low) is in the bundle. Drawn on Natural Earth’s countries of today, joined by ISO 3166 alpha-3 code. The classes are VM’s, at Volatility’s own bands (40 and over elevated, 70 and over high) with steps of ten between (omni/scripts/build-gvi.mjs).",
       "open": true,
       "pinnable": true,
-      "built": "2026-12-10T15:29:12Z",
+      "built": "2026-12-11T16:36:07Z",
       "files": [
         {
           "file": "omni/data/layers/gvi/index.json",
           "bytes": 399,
-          "gzip": 249,
-          "sha256": "c2a964b83984a115400066526bb0db3e2df2bac18fd36db4828f7f97b69f0b3d"
+          "gzip": 247,
+          "sha256": "eb936907f37f4f37a5631a59397127ea8e475630327ff0abc86d2a9cd4d8a591"
         },
         {
           "file": "omni/data/layers/gvi/2026.json",
-          "bytes": 79705,
-          "gzip": 17059,
-          "sha256": "4d055986051043ef83a88f0518752823bc48f6147adeff3cebba18f50990ffbe"
+          "bytes": 81186,
+          "gzip": 17307,
+          "sha256": "ee6cfe06d04f6e3a1c35b334132db10051ef0b1cf7369b713d533ec88a5970ca"
         }
       ]
     },

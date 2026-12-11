@@ -1,17 +1,32 @@
 {
-  "generated": "2026-12-10T00:16:18.845Z",
+  "generated": "2026-12-11T02:48:27.028Z",
   "ok": false,
-  "problems": 6,
+  "problems": 8,
   "failing": [
+    {
+      "name": "Realtime Calendar",
+      "what": "calendar/data/2020s.json",
+      "detail": "2 days old, limit 2 days (calendar-refresh.yml)"
+    },
+    {
+      "name": "Month by Month",
+      "what": "monthly/data/marks.json",
+      "detail": "2 days old, limit 2 days (calendar-refresh.yml)"
+    },
     {
       "name": "Calendars and Integration Hub refresh",
       "what": "calendar-refresh.yml",
-      "detail": "last scheduled run failure on 2026-12-09 19:05 UTC: https://github.com/JudePettit/jdpi/actions/runs/48381769183"
+      "detail": "last scheduled run failure on 2026-12-10 20:59 UTC: https://github.com/JudePettit/jdpi/actions/runs/48646212860"
     },
     {
       "name": "Realtime Battlefield refresh",
       "what": "battlefield-refresh.yml",
       "detail": "last scheduled run failure on 2026-11-30 19:09 UTC: https://github.com/JudePettit/jdpi/actions/runs/46492166387"
+    },
+    {
+      "name": "Geopolitical Volatility refresh",
+      "what": "volatility-refresh.yml",
+      "detail": "last scheduled run failure on 2026-12-10 15:28 UTC: https://github.com/JudePettit/jdpi/actions/runs/48580827220"
     },
     {
       "name": "War Focus refresh",
@@ -27,12 +42,7 @@
       "name": "National Analysis refresh",
       "what": "national-refresh.yml",
       "detail": "last scheduled run failure on 2026-12-05 04:42 UTC: https://github.com/JudePettit/jdpi/actions/runs/47480083049"
-    },
-    {
-      "name": "OSINT sanctions index refresh",
-      "what": "sanctions-refresh.yml",
-      "detail": "last scheduled run failure on 2026-12-09 22:24 UTC: https://github.com/JudePettit/jdpi/actions/runs/48419792970"
     }
   ],
-  "run": "https://github.com/JudePettit/jdpi/actions/runs/48438155411"
+  "run": "https://github.com/JudePettit/jdpi/actions/runs/48700960535"
 }

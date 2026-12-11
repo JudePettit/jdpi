@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T18:03:28.849Z",
+  "generated": "2026-12-11T21:40:08.145Z",
   "name": "Vitruvian Manager data catalogue",
   "publisher": "JDP-Iq",
   "description": "Every public dataset in Vitruvian Manager (VM, by JDP-Iq), with its fields, size, licence and sources. Read-only; no keys. Files are static JSON on this site; the MCP server (/mcp) and the JSON API (/api/v1/) query them with row and size caps.",
@@ -2173,7 +2173,8 @@
         "integration/data/encyclopaedia-entities/19.json",
         "integration/data/encyclopaedia-entities/20.json",
         "integration/data/encyclopaedia-entities/21.json",
-        "integration/data/encyclopaedia-entities/22.json"
+        "integration/data/encyclopaedia-entities/22.json",
+        "integration/data/encyclopaedia-entities/23.json"
       ],
       "format": "json",
       "records": "records",
@@ -2229,7 +2230,7 @@
           "description": "English Wikipedia article"
         }
       ],
-      "rows": 17337,
+      "rows": 17777,
       "licence": "Wikidata facts, labels and descriptions CC0; tags and links © JDP-Iq. (Wikipedia summaries, CC BY-SA 4.0, are only in the full entity records.)",
       "sources": [
         "Wikidata (CC0)",
@@ -2242,7 +2243,7 @@
         "lake/data/index.json",
         "lake/data/e/*.json"
       ],
-      "bytes": 5100140
+      "bytes": 5216728
     },
     {
       "id": "retrospective-wars",

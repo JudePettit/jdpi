@@ -41,6 +41,12 @@ const untag = (...names) => Object.fromEntries(names.map(n => [n, null]));
 // standing (the book rebuilt, the paragraph renumbered) fails the data test of the shipped shelf and is listed in the
 // tagger's report. Use one where a book uses one name in two senses, rather than a phrase around it: a phrase left
 // untagged blocks every other name inside it.
+// Many places of one string at once: at('Tacitus', null, 'c12-p09', 'c12-p11#2') is { 'c12-p09: Tacitus': null,
+// 'c12-p11: Tacitus #2': null } (the same keys written out; '#2' is the second time the string stands there).
+const at = (string, qid, ...places) => Object.fromEntries(places.map(p => {
+  const [id, n] = p.split('#');
+  return [`${id}: ${string}${n ? ` #${n}` : ''}`, qid];
+}));
 // Present-day states the lake has under their exact names, which the tagger therefore lets through whatever the book's
 // era, and which every book here written before 1900 uses for something older: a region, a Roman province, a colony,
 // a kingdom gone since (the Prince's Italy and Greece). The data test would refuse most of them (first dated after
@@ -951,10 +957,7 @@ export const SHELF = [
     era: [98, 324],
     // Rome, to 476, is Ancient Rome (the lake's bare "Rome" is the Republic alone); Germany is the barbarians' Germania.
     // Moses is more often Moses of Chorene, the historian of Armenia, than the lawgiver; "Marcus Aurelius Antoninus" is
-    // Marcus Aurelius as often as Caracalla, whose name the lake files it under. The bare "Severus" is Septimius Severus
-    // most often, but a quarter of the time "Alexander [Severus]" (Severus Alexander), Severus II, the Caesar of
-    // chapter XIV, or the historian Sulpicius Severus, so it is left untagged here as in the later volumes; "Septimius
-    // Severus" in full is still a term. Cyrus is the founder of Persia every time in this volume ("the empire of
+    // Marcus Aurelius as often as Caracalla, whose name the lake files it under. (The bare "Severus": see below.) Cyrus is the founder of Persia every time in this volume ("the empire of
     // Cyrus", Xerxes "the descendant of Cyrus"), a name the Prince's cast feeds the lake without (the later volumes'
     // Cyrus are others).
     // Milman's population table of 1845 (note to chapter II, from the Almanach de Gotha) counts the Poland of the
@@ -964,8 +967,173 @@ export const SHELF = [
     // balance of power established by Diocletian" among his co-emperors and Constantine's "balance of power in the
     // divided empire", not the lake's balance of power among states (Q1125082), so it is left untagged here (the second
     // reader, 26 November 2026; the four of the later volumes are between powers, and stay).
-    decisions: { Rome: 'Q1747689', Germany: null, Moses: null, 'Marcus Aurelius Antoninus': null, Severus: null, Cyrus: 'Q8423',
-      ...untag('Prussian and Austrian Poland', 'including Poland', 'balance of power') },
+    // The volume's own cast (step 7, 11 December 2026) settles its namesakes by the place. The bare "Severus" is now
+    // Septimius Severus, which it is everywhere but chapter XIV (Severus II, the Caesar and Augustus of 305–307) and one
+    // note's "Sulp. Severus", which are left untagged by their places; "Alexander Severus" and "Sulpicius Severus" are
+    // terms of their own. "Brutus" is the Brutus of the Ides every time, "Pius" Antoninus Pius every time, and "Maximin"
+    // Maximin the Thracian outside chapter XIV, whose Maximin is Daia (left untagged by its places). The bare "Pliny" is
+    // left untagged wherever the sentence makes him the younger, who has no entry. "Cæsar" is Julius Caesar (the cast
+    // keeps the name its own) except where it is the title, the family name or a book "in Cæsar.". The bare
+    // "Antoninus" is Antoninus Pius, Marcus, Caracalla and Elagabalus in turn, the wall of Antoninus and the name passed
+    // down as a title, so it is left untagged and each place where the sentence settles the man is given him. "nucleus"
+    // (c10-n119, Gatterer's "the nucleus of the Alemannic nation") is a figure, and "Aristo of Pella" (c15-n49) is not
+    // Aristotle. "G." is M. Guizot's signature to his notes, not Virgil's Georgics, an alias of which it is.
+    // "Herculius" is Maximian ("the one of Jovius, the other of Herculius"), whom Wikidata does not call so, not
+    // Constantius Chlorus, whom it does. "Asia" stays the continent, as it was tagged before the cast ("the confines of
+    // Europe and Asia"), not the Roman province of Asia the lake also files the name under.
+    decisions: { Rome: 'Q1747689', Germany: null, Moses: null, 'Marcus Aurelius Antoninus': null, Cyrus: 'Q8423',
+      Severus: 'Q1442', Brutus: 'Q172248', Pius: 'Q1429', Maximin: 'Q1777', Cæsar: 'Q1048', Antoninus: null, 'G.': null,
+      Herculius: 'Q46768', Asia: 'Q48',
+      // Celsus is the philosopher Origen answers (chapter XV), but the usurper in Africa of chapters X–XI and the jurist
+      // Julius Celsus (c02-n158) are others, who have no entry.
+      ...at('Celsus', null, 'c02-n158', 'c10-n216', 'c10-p218', 'c11-p20'),
+      // The river Po: the tagger takes no proper name under three letters from the dictionary, so each place is given it.
+      ...at('Po', 'Q643', 'c01-p100', 'c11-p02', 'c11-p49', 'c14-p84'),
+      // Names seen once, which the volume's adopted names gave their entities before its cast and the cast does not
+      // look at (it reads names seen twice): kept as they were.
+      'Antoninus Caracalla': 'Q1446', 'Didius Julianus': 'Q1440', Heliogabalus: 'Q1762', 'Scipio Africanus': 'Q2253',
+      Genoa: 'Q1449', Romagna: 'Q244482', Theseus: 'Q1320718',
+      // The cast's book-only names (its report's list: names Wikidata does not give the man, so the lake does not learn
+      // them), given back here; the places where the same name is another man are left untagged: Augustus's father
+      // C. Octavius, Mahomet the Second, Ruricius Pompeianus (Constantine's war, chapter XIV). "Gen." (Genesis, c15-n99)
+      // is a reference's abbreviation, the tag would end on its full stop.
+      Vopiscus: 'Q534986', Constantius: 'Q131195', Artaxerxes: 'Q371319', Lyons: 'Q456', Diodor: 'Q171241',
+      Matt: 'Q43600', Numa: 'Q200031', Chrysostom: 'Q43706', Helena: 'Q170164', Justinian: 'Q41866',
+      Pompeianus: 'Q947726', Mahomet: 'Q9458', Octavius: 'Q1405', Melito: 'Q359945', Papias: 'Q273053', 'Gen.': null,
+      ...at('Octavius', null, 'c03-n48#2'), ...at('Mahomet', null, 'c00-p58'),
+      ...at('Pompeianus', null, 'c14-p89#1', 'c14-p89#2', 'c14-p89#3'),
+      // c09-n53's "Paul Diaconus" and "Paul's followers" are Paul the Deacon, who has no entry.
+      ...at('Paul', null, 'c09-n53#1', 'c09-n53#2'),
+      // Whole names, as the cast's run reads them (its own names out of the lake, so "Tertullian de Idololatria" is one
+      // run there and "Idololatria" alone in the tagged book): decided here, so that no name the reader leaves untagged
+      // is one its cast did not see (the Prince's "Nicolo" and "the Sicilian", closed the same way). A book's title goes to
+      // its author; "the Danish Varro" is Suhm, not Varro; the rest are left untagged whole.
+      'Tertullian de Idololatria': 'Q174929', 'Cyprian de Lapsis': 'Q190240', 'Apollo Palatine': 'Q37340',
+      ...untag('Severini Pannonia', 'Vienna Jahrbuch', 'Danish Varro', 'Friths of Dumbarton', 'Brigantes of Britain',
+        'Notitia of Gaul', 'Pytheas of Marseilles', 'Olympus of Scandinavia', 'Lucius Commodus Hercules', 'Balista Victorinus Celsus'),
+      ...untag('Prussian and Austrian Poland', 'including Poland', 'balance of power'),
+      ...at('nucleus', null, 'c10-n119'), ...at('Aristo', null, 'c15-n49'),
+      // Held back for the file's size alone (MAX_BYTES above): with every name its cast settles, the volume would carry
+      // some 7,700 terms and weigh 2.15 MB. The sources the notes cite most ("Dion, l. lxxii. p. 1203", "Herodian, l. i.
+      // p. 12"), nine times in ten or more in a note, keep their first place in the volume and leave the rest, 1,221 in
+      // all; each is the right man or book, the entity is still fed, and they come back when the volume is split or the
+      // terms' labels are shortened.
+      ...at('Dion', null, 'c01-n36', 'c01-n42', 'c02-n23#2', 'c02-n23#3', 'c02-n23#4', 'c02-n35', 'c02-n63', 'c03-n04', 'c03-n07#1', 'c03-n07#2', 'c03-n08', 'c03-n11', 'c03-n14', 'c03-n22', 'c03-n26', 'c03-n35#1', 'c03-n35#2', 'c03-n35#3', 'c03-n49', 'c03-n56', 'c03-n70', 'c03-n73', 'c03-n74', 'c03-n88', 'c03-n89#1', 'c03-n94', 'c04-n24', 'c04-n31#1', 'c04-n31#2', 'c04-n31#3', 'c04-n31#4', 'c04-n31#5', 'c04-n31#6', 'c04-n31#7', 'c04-n39', 'c04-n40', 'c04-n43', 'c04-n52', 'c04-n53', 'c04-n56', 'c04-n61', 'c04-n64', 'c04-n65#1', 'c04-n65#2', 'c04-n69', 'c04-n82', 'c04-n85', 'c04-n86', 'c04-n87', 'c04-n94', 'c04-n95', 'c05-n09', 'c05-n15', 'c05-n18', 'c05-n21', 'c05-n22', 'c05-n24', 'c05-n35', 'c05-n48', 'c05-n49', 'c05-n54', 'c05-n57', 'c05-n59', 'c05-n74#1', 'c05-n74#2', 'c05-n76', 'c05-n77', 'c05-n78#1', 'c05-n78#2', 'c05-n78#3', 'c05-p81', 'c05-n84#1', 'c05-n84#2', 'c05-n84#3', 'c05-n84#4', 'c05-n86', 'c05-n88', 'c05-n90', 'c05-n93', 'c05-n104', 'c05-n107', 'c05-n108#1', 'c05-n108#2', 'c05-n109', 'c06-n06#1', 'c06-n06#2', 'c06-n11', 'c06-n18', 'c06-n22', 'c06-n24', 'c06-n25', 'c06-n26', 'c06-n33', 'c06-n35', 'c06-n36', 'c06-n40', 'c06-n41', 'c06-n42#1', 'c06-n42#2', 'c06-n44', 'c06-n47', 'c06-n54', 'c06-n55#1', 'c06-n55#2', 'c06-n55#3', 'c06-n57', 'c06-n58', 'c06-n59#1', 'c06-n59#2', 'c06-n59#3', 'c06-n59#4', 'c06-n62', 'c06-n67', 'c06-n69', 'c06-n72', 'c06-n74', 'c06-n75', 'c06-n77', 'c06-n81', 'c06-n82', 'c06-n84', 'c06-n86', 'c06-n88', 'c06-n92', 'c06-n96', 'c06-n97', 'c06-n102', 'c06-n104', 'c06-n111#1', 'c06-n111#2', 'c06-n127#1', 'c06-n127#2', 'c06-n129', 'c06-n130', 'c06-n137', 'c06-n146', 'c06-n174#2', 'c06-n190', 'c08-n64', 'c08-n70', 'c08-n71', 'c08-n74', 'c09-n114', 'c09-n119', 'c10-n39', 'c12-n134', 'c15-p16#1'),
+      ...at('Dion Cassius', null, 'c01-n05', 'c01-n07', 'c01-n21', 'c01-n24', 'c01-n29', 'c01-n75', 'c01-n87', 'c01-n121', 'c02-n23', 'c02-n46', 'c02-n61', 'c02-n108', 'c02-n157', 'c03-n09', 'c03-n18', 'c03-n37', 'c03-n89', 'c04-n08', 'c04-n14', 'c04-n21', 'c04-n46', 'c05-n05', 'c05-n20', 'c05-n75', 'c05-n83', 'c05-n113', 'c06-n03', 'c06-n09', 'c06-p126', 'c06-n132', 'c06-n174', 'c08-n12', 'c10-n118', 'c12-n135', 'c13-n75', 'c15-p16', 'c15-n21', 'c15-n49', 'c15-n303'),
+      ...at('Herodian', null, 'c04-n18', 'c04-n24', 'c04-n31#1', 'c04-n31#2', 'c04-n31#3', 'c04-n31#4', 'c04-n34', 'c04-n40', 'c04-n43', 'c04-n45', 'c04-n46', 'c04-n57', 'c04-n69', 'c04-n71', 'c04-n87', 'c04-n95', 'c05-n15#1', 'c05-n15#2', 'c05-n36', 'c05-n39', 'c05-n43', 'c05-n49', 'c05-n54', 'c05-n57', 'c05-n61', 'c05-n65', 'c05-n70', 'c05-n74#1', 'c05-n74#2', 'c05-n75', 'c05-n77', 'c05-n78#1', 'c05-n78#2', 'c05-n83', 'c05-n84#1', 'c05-n84#2', 'c05-n88', 'c05-n98', 'c05-n100', 'c05-n103', 'c05-n109', 'c06-n16', 'c06-n18', 'c06-n26', 'c06-n28#1', 'c06-n28#2', 'c06-n29', 'c06-n31', 'c06-n34', 'c06-n35', 'c06-n42', 'c06-n55', 'c06-n62', 'c06-n63', 'c06-n65', 'c06-n69', 'c06-n77#1', 'c06-n77#2', 'c06-n81', 'c06-n86', 'c06-n88#1', 'c06-n88#2', 'c06-n89', 'c06-n92', 'c06-n96', 'c06-n102', 'c06-n111#1', 'c06-n111#2', 'c06-n113', 'c06-n115#1', 'c06-n115#2', 'c06-n137#1', 'c06-n137#2', 'c06-n138', 'c07-n08', 'c07-n13', 'c07-n17', 'c07-n22', 'c07-n25', 'c07-n31', 'c07-n35', 'c07-n41', 'c07-n43', 'c07-n45', 'c07-n52', 'c07-n55', 'c07-n56', 'c07-n59#1', 'c07-n59#2', 'c07-n60', 'c07-n63', 'c07-n70', 'c07-n72', 'c07-n76', 'c08-n12', 'c08-n71', 'c08-n78', 'c08-n83', 'c08-n85', 'c08-n90', 'c08-n93', 'c09-n09', 'c09-n35'),
+      ...at('Zosimus', null, 'c06-n127', 'c07-n45', 'c07-n87', 'c07-n92', 'c07-n96', 'c10-n03', 'c10-n05', 'c10-n54', 'c10-n65', 'c10-n68', 'c10-n78', 'c10-n81', 'c10-n87', 'c10-n105', 'c10-n125', 'c10-n142', 'c10-n147', 'c10-n153', 'c10-n158', 'c10-n163', 'c10-n170', 'c10-n175', 'c10-n191', 'c10-n194', 'c10-n197#1', 'c10-n197#2', 'c10-n198', 'c10-n201', 'c10-n258', 'c11-n05', 'c11-n26', 'c11-n32', 'c11-n33', 'c11-n41', 'c11-n50', 'c11-n78', 'c11-n96', 'c11-n98', 'c11-n103', 'c11-n107', 'c11-n109', 'c11-n113', 'c11-n121', 'c11-n124', 'c11-n142', 'c11-n147', 'c11-n152', 'c11-n157', 'c12-n05', 'c12-n31#1', 'c12-n31#2', 'c12-n33', 'c12-n37', 'c12-n52', 'c12-n57', 'c12-n58', 'c12-n73', 'c12-n77', 'c14-n17', 'c14-n21#1', 'c14-n21#2', 'c14-n22', 'c14-n36', 'c14-n63', 'c14-n69', 'c14-n70', 'c14-n73', 'c14-n78', 'c14-n82', 'c14-n88', 'c14-n104', 'c14-n105', 'c14-n107', 'c14-n112', 'c14-n113', 'c14-n116', 'c14-n117', 'c14-n130#1', 'c14-n130#2', 'c14-n132', 'c14-n134', 'c14-n146', 'c14-n151', 'c14-n152', 'c14-p155', 'c14-n156', 'c14-n158', 'c14-n159', 'c14-n162', 'c14-n163'),
+      ...at('Zosim', null, 'c07-n22', 'c12-n53', 'c12-n74', 'c12-n79', 'c12-n86', 'c13-n48', 'c14-n49', 'c14-n55', 'c14-n58'),
+      ...at('Lactantius', null, 'c13-n11', 'c13-n12', 'c13-n89', 'c13-n92', 'c13-n133', 'c13-n134', 'c13-n146', 'c14-n09#1', 'c14-n09#2', 'c14-n09#3', 'c14-n09#4', 'c14-n09#5', 'c14-n11', 'c14-n12', 'c14-n13', 'c14-n21', 'c14-n22', 'c14-n26', 'c14-n28', 'c14-n33', 'c14-n36', 'c14-n46#1', 'c14-n46#2', 'c14-n49', 'c14-n52', 'c14-n55', 'c14-n57', 'c14-n58', 'c14-n61', 'c14-n63', 'c14-n97', 'c14-n104', 'c14-n105', 'c14-n109', 'c14-n117', 'c14-n119', 'c14-n120', 'c14-n121', 'c14-n122', 'c14-n123#1', 'c14-n123#2', 'c14-n124', 'c14-n136#1', 'c14-n136#2', 'c14-n136#3', 'c15-n74', 'c15-p105', 'c15-n107', 'c15-n109', 'c15-n114#1', 'c15-n114#2', 'c15-p236', 'c15-p261', 'c15-p280', 'c15-n295'),
+      ...at('Lactant', null, 'c13-n51', 'c13-n74', 'c13-n123', 'c13-n129', 'c13-n130', 'c13-n148', 'c15-n153'),
+      ...at('Tillemont', null, 'c04-n11', 'c04-n45', 'c05-n55', 'c05-n63', 'c05-n77', 'c06-n06#1', 'c06-n06#2', 'c06-n15', 'c06-n104', 'c06-n115', 'c06-n137', 'c07-n55', 'c07-n56', 'c07-n79', 'c07-n92', 'c08-n83', 'c10-n31', 'c10-n65', 'c10-n90', 'c10-n93', 'c10-n98', 'c10-n131', 'c10-n209', 'c10-n222', 'c10-n236', 'c11-n81', 'c11-n86', 'c11-n105', 'c12-n112', 'c13-n09', 'c13-n16', 'c13-n19#1', 'c13-n19#2', 'c13-n113', 'c13-n141', 'c13-n158', 'c14-n17', 'c14-n40', 'c14-n51', 'c14-n104', 'c15-n54', 'c15-n88', 'c15-n118', 'c15-n242', 'c15-n264#1', 'c15-n264#2', 'c15-n265', 'c15-n273', 'c15-n282'),
+      ...at('Augustan History', null, 'c01-n33', 'c01-n37', 'c01-n39', 'c01-n56', 'c02-n73', 'c04-n29', 'c05-n27', 'c05-n34', 'c05-n88', 'c06-n16', 'c06-n69', 'c06-n99', 'c06-n117', 'c06-n137#1', 'c06-n137#2', 'c06-n185', 'c07-n30', 'c07-n38', 'c07-n47', 'c07-n55', 'c07-n64', 'c07-n67', 'c07-n78', 'c07-n92', 'c08-n70', 'c08-n85', 'c10-n35', 'c10-n53', 'c10-n106', 'c10-n133', 'c10-n205', 'c10-n213', 'c10-p218', 'c10-n224', 'c10-n241', 'c10-n246', 'c11-n19', 'c11-n35', 'c11-n92', 'c11-n143', 'c12-n23', 'c15-n251'),
+      ...at('Eutropius', null, 'c01-n28', 'c04-n95', 'c05-n53', 'c06-n138', 'c07-n63', 'c10-n86', 'c10-n87', 'c10-n193', 'c10-n258', 'c11-n78', 'c11-n111', 'c11-n139', 'c11-n147', 'c11-n152', 'c12-n33', 'c12-n97', 'c12-n106', 'c12-n114', 'c12-n116', 'c12-n127', 'c12-n159', 'c12-n162', 'c12-n163', 'c13-p13', 'c13-n33#1', 'c13-n33#2', 'c13-n34', 'c13-n41', 'c13-n44', 'c13-n52', 'c13-n93', 'c13-n117', 'c13-n124', 'c13-n144', 'c13-n162', 'c14-n17', 'c14-n58', 'c14-n67', 'c14-n134', 'c14-n151', 'c14-n163'),
+      ...at('Eutrop', null, 'c07-n87', 'c08-n70', 'c10-n04', 'c10-n111', 'c11-n05', 'c11-n26', 'c11-n45', 'c11-n86', 'c11-n157', 'c12-n90', 'c12-n158', 'c13-n02', 'c13-n15', 'c13-n30', 'c13-n62', 'c13-n103', 'c13-n152', 'c14-n06', 'c14-n58'),
+      ...at('Eusebius', null, 'c13-n52', 'c13-n63', 'c13-n155', 'c14-n03', 'c14-n22', 'c14-n28', 'c14-n61', 'c14-n63', 'c14-n73', 'c14-n88', 'c14-n100', 'c14-n104', 'c14-n105', 'c14-n142#1', 'c14-n142#2', 'c14-p143', 'c14-n149', 'c14-n161', 'c14-n163', 'c15-n45', 'c15-n48', 'c15-n50', 'c15-n52', 'c15-n53', 'c15-n65', 'c15-n68', 'c15-n107', 'c15-n130', 'c15-n162', 'c15-n197', 'c15-n201', 'c15-n237', 'c15-n250', 'c15-n258', 'c15-n264', 'c15-n274', 'c15-n283', 'c15-n293#1', 'c15-n293#2'),
+      ...at('Euseb', null, 'c08-n70', 'c10-n251', 'c10-n258', 'c10-n260', 'c11-n26', 'c11-n78', 'c11-n86', 'c11-n142', 'c12-n97', 'c13-n23', 'c13-n58', 'c13-n74', 'c13-n122', 'c14-n72', 'c14-n77', 'c14-n134', 'c15-n47', 'c15-n49', 'c15-n65', 'c15-n220', 'c15-n226', 'c15-n241', 'c15-n275', 'c15-n281'),
+      ...at('Strabo', null, 'c01-n05#2', 'c01-n05#3', 'c01-n05#4', 'c01-n05#5', 'c01-n05#6', 'c01-n94', 'c01-n119#1', 'c01-n119#2', 'c01-n119#3', 'c01-n123', 'c02-n49', 'c02-n55', 'c02-n121', 'c02-p134', 'c02-n138', 'c02-n146', 'c03-n22', 'c06-n150', 'c06-n158', 'c06-n161', 'c08-n05', 'c08-n68', 'c09-n05', 'c09-n99', 'c09-n117', 'c10-n20', 'c10-n39', 'c10-n138', 'c10-n143', 'c10-n161', 'c10-p166', 'c10-n168', 'c10-n178', 'c10-n180', 'c10-n253', 'c12-n66', 'c13-n64', 'c15-p13'),
+      ...at('Zonaras', null, 'c07-n19', 'c07-n50', 'c10-n03', 'c10-n05', 'c10-n49', 'c10-n61', 'c10-n68', 'c10-n73', 'c10-n83', 'c10-n129', 'c10-n170', 'c10-n183', 'c10-n186', 'c10-n194', 'c10-n200', 'c10-n258', 'c11-n05', 'c11-n15', 'c11-n17', 'c11-n19', 'c11-n26', 'c11-n28', 'c11-n98', 'c12-n05', 'c12-n13', 'c12-n31', 'c12-n33', 'c12-n37', 'c12-n80', 'c12-n116', 'c14-n79', 'c14-n163'),
+      ...at('Mosheim', null, 'c15-n50', 'c15-n61', 'c15-n66', 'c15-n68', 'c15-n88', 'c15-n106', 'c15-n111', 'c15-n134', 'c15-n165', 'c15-n174', 'c15-n175', 'c15-n177', 'c15-n184#1', 'c15-n184#2', 'c15-n189', 'c15-n193', 'c15-n195', 'c15-n199', 'c15-n203', 'c15-n207#1', 'c15-n207#2', 'c15-n210', 'c15-n225', 'c15-n265', 'c15-n266', 'c15-n270', 'c15-n271'),
+      ...at('Plin', null, 'c02-n17', 'c02-n47', 'c02-n54', 'c02-n86', 'c02-n115', 'c02-n116', 'c02-n133', 'c02-n137', 'c02-n140', 'c02-n144', 'c02-n146', 'c02-n151', 'c03-n65', 'c06-n143', 'c06-n159', 'c08-n58', 'c08-n67', 'c10-n100', 'c10-n169', 'c10-n178', 'c10-n243', 'c11-n73', 'c12-n137', 'c12-n145', 'c15-n300', 'c15-n301'),
+      ...at('Plutarch', null, 'c01-n96', 'c02-n13', 'c02-n46', 'c02-n66', 'c02-n68', 'c02-n158#1', 'c02-n158#2', 'c03-n18', 'c05-n13', 'c06-n143', 'c06-n148', 'c06-n149#1', 'c06-n149#2', 'c06-n149#3', 'c09-n17', 'c09-n49', 'c09-n85', 'c10-n39', 'c10-n58', 'c10-n160', 'c12-n08', 'c13-n94', 'c15-p290', 'c15-n291', 'c15-n303'),
+      ...at('Livy', null, 'c01-n69', 'c02-n26', 'c02-n113', 'c03-n16', 'c03-n17', 'c05-n11', 'c05-n13', 'c06-n142', 'c07-n95', 'c09-n58', 'c10-n04', 'c10-n39', 'c10-n75#1', 'c10-n75#2', 'c11-n67', 'c13-n126', 'c15-p255', 'c15-n257', 'c15-n268', 'c15-n303'),
+      ...at('Sueton', null, 'c02-n94', 'c02-n157', 'c03-n05', 'c03-n60', 'c03-n64', 'c03-n65', 'c03-n94', 'c03-n104', 'c04-n79', 'c05-n04', 'c05-n05', 'c05-n09', 'c05-n30', 'c11-n133', 'c13-n127', 'c15-n25', 'c15-n78'),
+      ...at('Suet', null, 'c01-n71#2', 'c02-n130', 'c02-n138', 'c03-n35', 'c03-n68', 'c06-n146', 'c06-n163'),
+      ...at('Suetonius', null, 'c02-n63', 'c02-n157', 'c02-n158', 'c03-n07', 'c03-n09', 'c03-n11', 'c03-n34', 'c03-n37', 'c03-n50', 'c03-n56', 'c04-n59', 'c04-n80'),
+      ...at('Appian', null, 'c01-n96', 'c02-n34', 'c02-n71', 'c02-n113', 'c02-n158', 'c03-n04', 'c03-n18', 'c05-n112', 'c06-n146', 'c06-n147', 'c06-n149', 'c06-n154', 'c08-n57', 'c10-n139', 'c10-n160', 'c15-n303'),
+      ...at('Orosius', null, 'c03-n04#1', 'c03-n04#2', 'c07-n87', 'c10-p107', 'c10-n123', 'c10-n140', 'c10-n170', 'c10-n258', 'c13-n52', 'c13-n62', 'c13-n93#1', 'c13-n93#2', 'c13-n97', 'c14-n03', 'c14-n17', 'c15-n293'),
+      ...at('Lipsius', null, 'c01-n81', 'c01-n87', 'c01-n91', 'c02-n54', 'c03-n32', 'c04-n59', 'c04-n60', 'c04-n94', 'c05-n03', 'c06-n34', 'c06-n163#1', 'c09-n112', 'c11-n75', 'c12-n16', 'c14-n18'),
+      ...at('Eumenius', null, 'c11-n29', 'c11-n87', 'c11-n90', 'c13-n26', 'c13-n34', 'c13-n37', 'c13-n56', 'c13-n62', 'c13-n161', 'c13-n178', 'c14-n25', 'c14-n26', 'c14-n28', 'c14-n58', 'c14-n66'),
+      ...at('Juvenal', null, 'c02-n15', 'c02-n16', 'c02-n60', 'c02-n157', 'c04-n60', 'c05-n99', 'c06-n118', 'c10-n04', 'c15-p13', 'c15-n22', 'c15-n93', 'c15-n96'),
+      ...at('Jerome', null, 'c11-n111', 'c12-n116', 'c13-n52', 'c14-n163', 'c15-n52', 'c15-n159', 'c15-n180#1', 'c15-n180#2', 'c15-n237#1', 'c15-n293#1', 'c15-n293#2'),
+      ...at('Hieronym', null, 'c11-n78', 'c11-n138', 'c12-n158', 'c12-n159', 'c13-n15', 'c15-n121', 'c15-n281'),
+      ...at('Arrian', null, 'c01-n65#2', 'c01-n72', 'c01-n77', 'c01-n78', 'c01-n117', 'c02-n149', 'c02-n158', 'c08-n61', 'c10-n146', 'c10-n149', 'c10-n151'),
+      ...at('Ammian', null, 'c07-n19', 'c07-n86', 'c08-n38', 'c08-n50', 'c09-n116', 'c10-n50', 'c10-n249', 'c13-n97', 'c14-n19', 'c14-n87', 'c15-n253'),
+      ...at('Ammianus', null, 'c08-n93', 'c09-n111', 'c10-n197#2', 'c13-n102', 'c13-n113', 'c13-n130', 'c14-n18'),
+      ...at('Ammianus Marcellinus', null, 'c07-n87', 'c08-n06', 'c08-n90', 'c10-n197', 'c12-n141', 'c13-n79', 'c13-n89', 'c14-n45'),
+      ...at('Dexippus', null, 'c10-n123', 'c10-p166', 'c10-n170#1', 'c10-n170#2', 'c10-n170#3', 'c11-n33', 'c11-n50', 'c11-n52', 'c11-n53', 'c11-n58', 'c11-n62'),
+      ...at('Cluver', null, 'c09-n16', 'c09-n34', 'c09-n69', 'c09-n106', 'c09-n111', 'c10-n38', 'c10-n97', 'c10-n102', 'c10-n114', 'c11-n03', 'c12-n59'),
+      ...at('Vegetius', null, 'c01-n59', 'c01-n60', 'c01-n61', 'c01-n77', 'c01-n78', 'c01-n80', 'c01-n81', 'c01-n84', 'c01-n91', 'c13-n135'),
+      ...at('Casaubon', null, 'c04-n29', 'c04-n44', 'c05-n42', 'c07-n45', 'c11-n133', 'c12-n22', 'c12-n24', 'c12-n40', 'c12-n125', 'c15-n25'),
+      ...at('Kleuker', null, 'c08-n18#1', 'c08-n18#2', 'c08-n18#3', 'c08-n18#4', 'c08-n22', 'c08-n25', 'c08-n27', 'c08-n28#1', 'c08-n28#2', 'c08-n28#3'),
+      ...at('Ovid', null, 'c02-n23', 'c03-n106', 'c04-n33', 'c09-n09', 'c09-n81', 'c13-n81', 'c15-n87', 'c15-n299', 'c15-n302'),
+      ...at('Niebuhr', null, 'c01-n44#2', 'c01-n102', 'c01-n103', 'c02-n33', 'c07-n98', 'c10-n170', 'c12-n115#1', 'c12-n115#2', 'c12-n115#3'),
+      ...at('Josephus', null, 'c02-n114#1', 'c02-n114#2', 'c02-n133', 'c03-n56', 'c15-n23', 'c15-n27', 'c15-n59#1', 'c15-n59#2', 'c15-n107'),
+      ...at('Eckhel', null, 'c06-n104#1', 'c06-n104#2', 'c06-n138#1', 'c06-n138#2', 'c07-n56#1', 'c07-n56#2', 'c10-n106#1', 'c10-n106#2', 'c11-n81'),
+      ...at('Velleius Paterculus', null, 'c02-n34', 'c02-n55', 'c03-n64', 'c05-n38', 'c05-n45', 'c06-n136', 'c06-n151', 'c07-n57'),
+      ...at('Procopius', null, 'c02-n128', 'c09-n05', 'c10-n10', 'c10-n27', 'c10-n206', 'c11-n96', 'c13-n66', 'c13-n112'),
+      ...at('Salmasius', null, 'c06-n88', 'c06-n192', 'c07-n28', 'c11-n39', 'c12-n24', 'c12-n40', 'c12-n125', 'c12-n149'),
+      ...at('Malte Brun', null, 'c10-n10#1', 'c10-n10#2', 'c10-n10#3', 'c10-n29', 'c12-n57', 'c12-n59#1', 'c12-n59#2'),
+      ...at('Lucan', null, 'c03-n46', 'c05-n62', 'c09-n88', 'c09-n96', 'c13-n168', 'c14-n47', 'c15-n302'),
+      ...at('John Malala', null, 'c10-n199', 'c10-n206', 'c12-n100', 'c12-n148', 'c13-n47', 'c13-n62', 'c15-n247'),
+      ...at('Moses of Chorene', null, 'c08-n50', 'c08-n84', 'c13-n73', 'c13-n79', 'c13-n89', 'c13-n109', 'c15-n271'),
+      ...at('Schlozer', null, 'c09-n02#2', 'c09-n05#1', 'c09-n05#2', 'c09-n05#3', 'c09-n26#1', 'c09-n26#2', 'c10-n21'),
+      ...at('Grotius', null, 'c10-n08', 'c10-n12', 'c10-n46', 'c14-n62', 'c15-n43', 'c15-n104', 'c15-n207'),
+      ...at('Epitom', null, 'c03-n78', 'c04-n95', 'c10-n04', 'c10-n258', 'c11-n05', 'c11-n26'),
+      ...at('Basnage', null, 'c08-n54', 'c15-n22', 'c15-n36', 'c15-n39', 'c15-n250#1', 'c15-n250#2'),
+      ...at('Gatterer', null, 'c09-n05#2', 'c09-n05#3', 'c10-n10', 'c10-n28', 'c10-n119', 'c12-n57'),
+      ...at('Nazarius', null, 'c14-n78', 'c14-n104', 'c14-n107', 'c14-n113', 'c14-n139', 'c14-n144'),
+      ...at('Anonym', null, 'c14-n20', 'c14-n22', 'c14-n55', 'c14-n132', 'c14-n134', 'c14-n162'),
+      ...at('Epiphanius', null, 'c15-n53', 'c15-n67', 'c15-n71', 'c15-n237', 'c15-n240#1', 'c15-n240#2'),
+      ...at('Quintus Curtius', null, 'c07-n79#2', 'c07-n79#3', 'c07-n79#4', 'c07-n79#5', 'c08-n80'),
+      ...at('Sozomen', null, 'c08-n54', 'c14-n134', 'c14-n163', 'c15-n55', 'c15-n68'),
+      ...at('Sextus Rufus', null, 'c10-n205', 'c11-n45', 'c11-n111', 'c14-n60'),
+      ...at('Tournefort', null, 'c06-n161', 'c10-n144', 'c10-n151', 'c14-n158'),
+      ...at('Apuleius', null, 'c02-n56', 'c02-n85', 'c15-n234', 'c15-n263'),
+      ...at('Gruter', null, 'c03-n30', 'c09-n05', 'c11-n68', 'c14-n32'),
+      ...at('Philostrat', null, 'c02-n104', 'c02-n118', 'c02-n157#1', 'c02-n157#2'),
+      ...at('Agathias', null, 'c08-n45', 'c08-n60', 'c10-n120', 'c12-n110'),
+      // Augustus → untagged (4): the imperial title or the name itself ("if to Cæsar and Augustus", "that of Augustus was chosen", "Augustus was therefore a personal, Cæsar a family distinction"), and "St. Augustus", a slip for St. Augustine (c15-n237)
+      ...at('Augustus', null, 'c11-n56', 'c15-n237', 'c03-p47#1', 'c03-p47#2'),
+      // Tacitus → untagged (25): the emperor Marcus Claudius Tacitus (275–276), whom no name form of this volume brings into the lake
+      ...at('Tacitus', null, 'c12-n06', 'c12-p09', 'c12-p11#1', 'c12-p11#2', 'c12-p11#3', 'c12-n15', 'c12-p17#2', 'c12-p19#1', 'c12-p19#2', 'c12-p19#3', 'c12-n20', 'c12-p21#1', 'c12-p21#2', 'c12-p21#3', 'c12-n23', 'c12-p27', 'c12-p29', 'c12-p32#1', 'c12-p32#2', 'c12-p35', 'c12-p36', 'c12-p38#1', 'c12-p38#2', 'c12-p38#3', 'c12-p41'),
+      // Severus → untagged (16): Severus II, the Caesar and Augustus of 305–307 (chapter XIV), and Sulpicius Severus ("Sulp. Severus", c15-n264), not Septimius
+      ...at('Severus', null, 'c14-p10#1', 'c14-p10#2', 'c14-p23', 'c14-p35', 'c14-p37', 'c14-p38', 'c14-p39#1', 'c14-p39#2', 'c14-p39#3', 'c14-n40', 'c14-p43#1', 'c14-p43#2', 'c14-p50', 'c14-p53', 'c14-p118', 'c15-n264'),
+      // Cæsar → untagged (62): the title Caesar (a rank, "the new Cæsar", "the Cæsar Galerius"), the name ("Octavianus, surnamed Cæsar", "the house of Cæsar"), and the books named so ("Victor in Cæsar.", "Julian in Cæsar.", "Sueton. in Cæsar.", "Plutarch in Cæsar.", Spanheim's notes on Julian's Caesars), not Julius Caesar
+      ...at('Cæsar', null, 'c02-n49', 'c03-p03#1', 'c03-p03#2', 'c03-n05#2', 'c03-p47#1', 'c03-p47#2', 'c03-p47#3', 'c03-n50#1', 'c03-n50#2', 'c03-n50#3', 'c03-n50#4', 'c03-p57', 'c03-p76', 'c03-n83', 'c04-p81', 'c05-n09', 'c05-p25', 'c05-p71#1', 'c05-p71#2', 'c06-n88', 'c06-p101#1', 'c06-p101#2', 'c07-p51', 'c07-p77', 'c07-n87', 'c07-p91', 'c10-n193', 'c10-n227', 'c10-n258', 'c11-n05', 'c11-n26', 'c11-n56', 'c12-p105', 'c13-p08', 'c13-p72', 'c13-p98', 'c13-p104', 'c13-n127#2', 'c13-p154', 'c14-p10#1', 'c14-p10#2', 'c14-n11', 'c14-p15#1', 'c14-p15#2', 'c14-n21', 'c14-p23#1', 'c14-p23#2', 'c14-n29', 'c14-p35', 'c14-p50#1', 'c14-p50#2', 'c14-n51', 'c14-n58', 'c14-p59', 'c14-n109', 'c14-p118', 'c14-p125#1', 'c14-p125#2', 'c14-p128', 'c14-p143', 'c14-p157', 'c15-n303'),
+      // Pliny → untagged (21): Pliny the Younger, whom no name form of this volume brings into the lake: his Panegyric and Epistles, his government of Bithynia and his tribunal there ("the younger Pliny", "the humane Pliny"), the friend of Tacitus; and the places the note does not settle (Seneca, Pliny and Plutarch on slaves, c02-n68; a phrase quoted without a book, c11-n74; "the elder and the younger Pliny", c15-p290). Every other bare Pliny is the Elder's Natural History or geography
+      ...at('Pliny', null, 'c01-n20', 'c02-n68', 'c02-p93', 'c02-n96', 'c02-n131', 'c03-p101', 'c03-n102', 'c06-p178', 'c06-n185', 'c06-n188', 'c10-n57#2', 'c11-n74', 'c13-n139#1', 'c13-n139#2', 'c15-p143', 'c15-p239', 'c15-n243', 'c15-p255', 'c15-p284', 'c15-p290', 'c15-n291#1'),
+      // Ptolemy → untagged (2): "King Ptolemy" of Egypt (c15-p13), and "in the time of Ptolemy" (c02-n02), which the note does not settle; every other Ptolemy is the geographer
+      ...at('Ptolemy', null, 'c15-p13', 'c02-n02'),
+      // Julian → Q1440 (18): Didius Julianus, who bought the empire in 193 (chapter V); every other bare Julian is Julian the Apostate, the author of the Cæsars and the Orations
+      ...at('Julian', 'Q1440', 'c05-p16', 'c05-n17', 'c05-p19#1', 'c05-p19#2', 'c05-p19#3', 'c05-n20', 'c05-n21#1', 'c05-n21#2', 'c05-p23#1', 'c05-p23#2', 'c05-p25', 'c05-p40', 'c05-p44#2', 'c05-p46#1', 'c05-p46#2', 'c05-p50', 'c05-p52#1', 'c05-p52#2'),
+      // Julian → untagged (3): "the Julian line", the house of Caesar (c03-p47), and the usurper Julian who took the purple at Carthage in Diocletian's reign (c13-p57, c13-n59)
+      ...at('Julian', null, 'c03-p47', 'c13-p57', 'c13-n59'),
+      // Maximin → untagged (25): Maximin Daia (Daza), Galerius's nephew and Caesar, emperor 310–313 (chapter XIV), not Maximin the Thracian of chapter VII
+      ...at('Maximin', null, 'c14-p10', 'c14-p50#1', 'c14-p50#2', 'c14-n52#1', 'c14-n52#2', 'c14-n58', 'c14-p59#1', 'c14-p59#2', 'c14-n63', 'c14-n109', 'c14-p115#1', 'c14-p115#2', 'c14-p115#3', 'c14-p115#4', 'c14-n116', 'c14-n117', 'c14-p118#1', 'c14-p118#2', 'c14-p118#3', 'c14-p118#4', 'c14-p118#5', 'c14-p118#6', 'c14-p118#7', 'c14-n120', 'c14-p125'),
+      // Claudius → untagged (3): Claudius Civilis, the Batavian (c03-n61), the consul Claudius Julianus (c07-n67), and the name "Claudius" as the emperor Tacitus's family name (c12-n12)
+      ...at('Claudius', null, 'c03-n61#2', 'c07-n67', 'c12-n12'),
+      // Philip → Q130650 (5): "the son of Philip", Alexander the Great's father, Philip II of Macedon; every other bare Philip is the emperor Philip the Arab
+      ...at('Philip', 'Q130650', 'c01-p26', 'c06-p60', 'c08-p03', 'c08-p79', 'c10-p242'),
+      // Philip → Q34417 (1): "the last illness of Philip II. of Spain"
+      ...at('Philip', 'Q34417', 'c14-n62'),
+      // Philip → untagged (5): Cicero's Philippics ("Cicero in Philip. ii."), Paul's Epistle to the Philippians ("Philip. i. 1.", "Philip. iv 22"), and Philip the Asiarch of Smyrna (c15-n235)
+      ...at('Philip', null, 'c03-n48', 'c06-n181', 'c15-n177', 'c15-n235', 'c15-n289'),
+      // Constantius → untagged (3): Manso's book "Leben Constantius des Grossen" (Constantine's life, c10-n219, c13-n14) and Julius Constantius, Constantine's half-brother (c14-n29); every other bare Constantius is Constantius Chlorus
+      ...at('Constantius', null, 'c10-n219', 'c13-n14', 'c14-n29'),
+      // Maximian → untagged (1): "the younger Maximian", Galerius (c13-p13); every other Maximian is Maximian Herculius
+      ...at('Maximian', null, 'c13-p13#1'),
+      // Constantine → untagged (2): "the young Constantine" and "the younger Constantine", Constantine II; every other bare Constantine is Constantine the Great
+      ...at('Constantine', null, 'c14-p131#6', 'c14-n134'),
+      // Licinius → untagged (2): "the younger Licinius", Licinius II, the emperor's son; every other bare Licinius is the emperor Licinius
+      ...at('Licinius', null, 'c14-p131#5', 'c14-n134'),
+      // Valerian → untagged (1): Valerian the younger, "the brother of Gallienus"; every other bare Valerian is the emperor
+      ...at('Valerian', null, 'c10-n236'),
+      // Galerius → untagged (1): "M. Galerius", the son of Antoninus Pius who died young; every other Galerius is the emperor
+      ...at('Galerius', null, 'c03-n80'),
+      // Antoninus → Q1429 (5): Antoninus Pius ("the elder Antoninus", "the pious Antoninus", "Antoninus had two sons", "Hadrian, Antoninus &c.")
+      ...at('Antoninus', 'Q1429', 'c01-p41', 'c03-p72', 'c03-n80#2', 'c03-p82#2', 'c15-n293'),
+      // Antoninus → Q1446 (5): Caracalla, who reigned as Antoninus ("son of Antoninus and grandson of Severus", c06-p83)
+      ...at('Antoninus', 'Q1446', 'c05-n84', 'c06-n13', 'c06-n22', 'c06-n36', 'c06-p83#3'),
+      // Antoninus → Q1762 (5): Elagabalus, who took the name Antoninus ("the victory of Antoninus" over Macrinus, c06-p83)
+      ...at('Antoninus', 'Q1762', 'c06-p73', 'c06-p78', 'c06-n80', 'c06-p83#1', 'c06-p87'),
+      // Antoninus → Q1430 (1): "M. Antoninus", Marcus Aurelius
+      ...at('Antoninus', 'Q1430', 'c03-n62'),
+      // Justin → untagged (2): "Justin, (xli. 5,)" and "Justin xxxvi. 2, 3", Justinus, the epitomator of Trogus, not Justin Martyr, the Justin of every other place
+      ...at('Justin', null, 'c13-n79', 'c15-n21'),
+      // Peter → untagged (9): Peter the Patrician, the Byzantine historian of the embassies ("Peter Patricius in Excerpt. Leg."), who has no entry; the one other bare Peter, "Peter was called Cephas" (c15-n198), is the apostle
+      ...at('Peter', null, 'c10-n31', 'c10-n194', 'c10-n204', 'c10-n207', 'c13-n105#1', 'c13-n105#2', 'c13-n111', 'c13-n113', 'c13-n120'),
+    },
     // After the contents: the editor's preface and Gibbon's three share chapter 0 (the Gutenberg heads them all
     // "Introduction", a label of its own that goes). Chapter I's long title is the file's "Introduction." block and
     // the title after it, joined as Milman prints them. Three words of the long titles are broken in the file, in its

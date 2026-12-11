@@ -27,7 +27,7 @@ import { fileURLToPath } from 'node:url';
 import { ROOT, DATA, MAX_BYTES, bookJson, writeBook, writeIndex, checkTranslated, bookPath, ENGLISH_LICENCE, shelfFor } from './shelf.mjs';
 import { translatedEntry, heldOut, sourceBook, insideRepo, TRANSLATED, VM_TRANSLATIONS } from './translated.mjs';
 import { translatedRecord } from './build-book.mjs';
-import { loadLake, buildAliasIndex, tagBook, report } from './tag-terms.mjs';
+import { bookLake, shelfEntities, buildAliasIndex, tagBook, report } from './tag-terms.mjs';
 import { wordCount } from '../../kino/lib/text.js';
 import { MARK_KINDS, KEY_MANUSCRIPT, keyFor, aiLabel, parseSigns, maskForTags, pictureUrls, longDate, listAnd } from '../lib/marks.js';
 
@@ -929,7 +929,7 @@ export function buildTranslated(t, src, { tag = true, sources = [] } = {}) {
   // 5. the terms
   let tagReport = null;
   if (tag && t.tag) {
-    const index = buildAliasIndex(loadLake(), { decisions: t.decisions || {} });
+    const index = buildAliasIndex(bookLake(t.slug, { keep: shelfEntities(t.decisions) }), { decisions: t.decisions || {} }); // the book's lake (tag-terms.mjs, BI-18)
     const year = head.work.published ?? head.era[1];
     const book0 = { ...head, chapters };
     // masked in the book's own scope (second readers, step 4: code 2), as the signs were counted

@@ -15,7 +15,9 @@ import {
   castPath, reportPath, DEFAULT_THRESHOLD, MIN_MENTIONS, KINDS, lakeAliases, report, castDecisions, shelfEntities,
   lakeWithoutCast, settings,
 } from '../bibliotheca/scripts/cast.mjs';
-import { buildAliasIndex, loadLake, firstYear, fold } from '../bibliotheca/scripts/tag-terms.mjs';
+import { buildAliasIndex, loadLake, firstYear, fold, bookLake, readLake, castFeeds, tagText, tagBook } from '../bibliotheca/scripts/tag-terms.mjs';
+import { ADOPTED, KNOWN } from '../bibliotheca/scripts/adopted.mjs';
+import { castLakeBefore } from '../bibliotheca/scripts/adopt.mjs';
 import { bookPath, readBook, shelfEntry, SHELF } from '../bibliotheca/scripts/shelf.mjs';
 import { bibliotheca } from '../lake/scripts/adapters.mjs';
 import { tidyAlias, recordAliases } from '../lake/scripts/aliases.mjs';
@@ -489,8 +491,9 @@ test('built: every book with a cast is tagged with it (re-tagged after the lake 
 });
 
 // The owner's tagging request of 15 November 2026 (ledger row BI-18: "a test reports any name left untagged"): every name
-// the cast's first step sees in a book with a cast that the reader leaves untagged (against the whole lake and the shelf's
-// decisions, as the book is tagged) is in its cast, as a review record, a book-only name, a skipped name or an unresolved
+// the cast's first step sees in a book with a cast that the reader leaves untagged (against the book's lake and the shelf's
+// decisions, as the book is tagged: the whole lake until 11 December 2026, tag-terms.mjs bookLake since, BI-18) is in its
+// cast, as a review record, a book-only name, a skipped name or an unresolved
 // one, each with its reason in the cast file and its report; a name it does not account for is reported here.
 // KNOWN_GAPS holds a gap found and not yet fixed, by book, so it stays in sight. It is empty: the two the test found when
 // it was written (6 December 2026), the Prince's "Nicolo" (Nicolo Orsini, Nicolo Vitelli and Machiavelli himself) and "the
@@ -499,9 +502,10 @@ test('built: every book with a cast is tagged with it (re-tagged after the lake 
 const KNOWN_GAPS = {};
 test('built: every name the reader leaves untagged in a book with a cast is in its cast, with its reason', () => {
   assert.ok(casts.some(c => c.slug === 'karl-marx-and-the-close-of-his-system'), 'Böhm-Bawerk’s Karl Marx and the Close of His System has a cast (step 7’s first book)');
-  const lake = loadLake();
+  const all = readLake(), feeds = castFeeds();
   for (const cast of casts) {
     const entry = shelfEntry(cast.slug), book = readBook(cast.slug);
+    const lake = bookLake(cast.slug, { all, feeds, keep: shelfEntities(entry.decisions) });
     const names = extractNames(book, buildAliasIndex(lake, { decisions: entry.decisions }), { year: entry.work.published, minMentions: settings(cast).minMentions, common: commonWords(book) });
     const known = new Set([...cast.records.flatMap(r => [r.name, ...r.aliases]), ...cast.skipped.flatMap(s => [s.name, ...(s.aliases || [])]), ...cast.unresolved.map(u => u.name)].map(nameKey));
     const missing = names.filter(n => ![n.name, ...n.spellings].some(s => known.has(nameKey(s))));
@@ -559,4 +563,90 @@ test('lakeAliases: an item of ALIAS_OVERRIDES keeps its held names, as in the la
   assert.equal(ALIAS_OVERRIDE.get('Q834456')?.[0], 'SARS outbreak');
   assert.match(readFileSync(new URL('../bibliotheca/scripts/cast.mjs', import.meta.url), 'utf8'), /CANON_BY_QID\.get\(item\.q\)\?\.aliases \?\? ALIAS_OVERRIDE\.get\(item\.q\)/);
   assert.match(readFileSync(new URL('../lake/scripts/build.mjs', import.meta.url), 'utf8'), /import \{[^}]*ALIAS_OVERRIDE[^}]*\} from '\.\/aliases\.mjs'/, 'the build reads the same list');
+});
+
+// ---- BI-18 (11 December 2026): a book is tagged from the lake less every other book's cast, its own cast, its shelf
+// decisions and the names it adopted (tag-terms.mjs bookLake, adopted.mjs); a cast's run reads the lake less every cast
+// (cast.mjs lakeWithoutCast). On a lake made up here: Demosthenes only the Peloponnesian War's cast feeds (Gibbon was
+// tagged with him through it: the leak), Pericles another module gives, Sparta another module gives under the name
+// "Lacedaemon" that the cast fed, and Thrace the cast feeds and the Prince adopted.
+const bookMention = slug => ({ m: 'neo-classic', u: `https://jdpi.pages.dev/bibliotheca/neo/index.html#book=${slug}&ch=1&p=c01-p01&t=Q1` });
+const lakeRecord = (label, aliases, mentions, type = 'person') => ({ label, type, aliases, facts: {}, total: mentions.length, mentions, rel: {} });
+const LEAK_LAKE = new Map([
+  ['Q1', lakeRecord('Demosthenes', [], [bookMention('pelop'), bookMention('gibbon')])],
+  ['Q2', lakeRecord('Pericles', [], [{ m: 'progress', u: 'https://jdpi.pages.dev/x' }])],
+  ['Q3', lakeRecord('Sparta', ['Lacedaemon'], [{ m: 'progress', u: 'https://jdpi.pages.dev/x' }, bookMention('pelop')], 'place')],
+  ['Q4', lakeRecord('Thrace', [], [bookMention('pelop'), bookMention('prince')], 'place')],
+]);
+const LEAK_FEEDS = new Map([['Q1', ['Demosthenes']], ['Q3', ['Lacedaemon']], ['Q4', ['Thrace']]].map(([q, ns]) => [q, new Map([['pelop', new Set(ns)]])]));
+const LEAK_TEXT = 'Demosthenes and Pericles sailed from Lacedaemon, which is Sparta, to Thrace.';
+const leakTerms = (slug, opts = {}) => tagText(LEAK_TEXT, buildAliasIndex(bookLake(slug, { all: LEAK_LAKE, feeds: LEAK_FEEDS, adopted: {}, ...opts }))).map(t => `${LEAK_TEXT.slice(t.s, t.e)} ${t.qid}`);
+
+test('bookLake: a name another book’s cast fed does not tag a book; the lake’s own names and the book’s own cast do', () => {
+  assert.deepEqual(leakTerms('gibbon'), ['Pericles Q2', 'Sparta Q3'], 'Gibbon: no Demosthenes, no Lacedaemon, no Thrace');
+  assert.deepEqual(leakTerms('pelop'), ['Demosthenes Q1', 'Pericles Q2', 'Lacedaemon Q3', 'Sparta Q3', 'Thrace Q4'], 'the Peloponnesian War: its own cast');
+  assert.deepEqual(leakTerms('pelop', { own: false }), ['Pericles Q2', 'Sparta Q3'], 'its cast’s run: no cast at all');
+  // A shelf decision brings its entity by the decided string alone.
+  assert.deepEqual(tagText('Demosthenes of Athens', buildAliasIndex(bookLake('gibbon', { all: LEAK_LAKE, feeds: LEAK_FEEDS, adopted: {}, keep: ['Q1'] }), { decisions: { 'Demosthenes of Athens': 'Q1' } })).map(t => t.qid), ['Q1']);
+});
+
+test('bookLake: an adopted name tags its book, by that name and entity alone', () => {
+  assert.deepEqual(leakTerms('prince', { adopted: { Thrace: 'Q4' } }), ['Pericles Q2', 'Sparta Q3', 'Thrace Q4']);
+  assert.deepEqual(leakTerms('prince', { adopted: { Lacedaemon: 'Q3' } }), ['Pericles Q2', 'Lacedaemon Q3', 'Sparta Q3']);
+  const e = bookLake('prince', { all: LEAK_LAKE, feeds: LEAK_FEEDS, adopted: { Thrace: 'Q4' } }).get('Q4');
+  assert.deepEqual(e.names, ['Thrace'], 'an entity the book’s lake lacks comes by the adopted name only');
+});
+
+test('lakeWithoutCast: a cast’s run keeps a record whose entity another book is also tagged with (the Peloponnesian War’s Thrace)', () => {
+  const book = { title: 'A Test War', chapters: [{ n: 1, paragraphs: [para('c01-p01', 'The army marched into Thrace in spring, and the fleet sailed for Thrace in the autumn.')] }] };
+  const previous = { records: [{ name: 'Thrace', aliases: [], local: [], qid: 'Q4', decision: 'auto' }] };
+  const find = lake => extractNames(book, buildAliasIndex(lake), { minMentions: 2 }).map(n => n.name);
+  assert.deepEqual(find(lakeWithoutCast('pelop', previous, undefined, [], { all: LEAK_LAKE, feeds: LEAK_FEEDS, adopted: {}, known: {} })), ['Thrace'], 'found again, so its record stays');
+  assert.deepEqual(find(castLakeBefore('pelop', previous, { all: LEAK_LAKE })), [], 'the rule before 11 December 2026 lost it once the Prince was tagged with Thrace');
+  // A name the run knew before the rule (adopted.mjs KNOWN) is no name of the cast's.
+  assert.deepEqual(find(lakeWithoutCast('prince', null, undefined, [], { all: LEAK_LAKE, feeds: LEAK_FEEDS, adopted: {}, known: {} })), ['Thrace']);
+  assert.deepEqual(find(lakeWithoutCast('prince', null, undefined, [], { all: LEAK_LAKE, feeds: LEAK_FEEDS, adopted: {}, known: { Thrace: 'Q4' } })), []);
+});
+
+test('castFeeds: the names each cast feeds the lake, as the lake’s Bibliotheca adapter feeds them', () => {
+  const feeds = castFeeds();
+  const castSlugs = new Set(casts.map(c => c.slug));
+  let n = 0;
+  for (const m of bibliotheca({ jdpiDir: fileURLToPath(ROOT) })) {
+    const slug = m.source.slice('bibliotheca:'.length);
+    if (!castSlugs.has(slug)) continue;
+    assert.deepEqual(new Set(m.aliases), feeds.get(m.key.qid)?.get(slug) || new Set(), `${slug} ${m.key.qid}`);
+    n += m.aliases.length;
+  }
+  assert.ok(n > 1000, `the casts’ names (${n})`);
+});
+
+test('adopted.mjs: every adopted or known name is a name of its entity in the lake, for a book on the shelf', () => {
+  const all = readLake(), shelf = new Set(SHELF.map(e => e.slug));
+  for (const [list, what] of [[ADOPTED, 'adopted'], [KNOWN, 'known']]) for (const [slug, names] of Object.entries(list)) {
+    assert.ok(shelf.has(slug), `${what}: ${slug} is on the shelf`);
+    for (const [name, q] of Object.entries(names)) {
+      const r = all.get(q);
+      assert.ok(r, `${slug} ${what} "${name}": ${q} is in the lake`);
+      assert.ok([r.label, ...(r.aliases || [])].includes(name), `${slug} ${what} "${name}": a name of ${q} ${r.label} in the lake`);
+    }
+  }
+  assert.equal(ADOPTED['peloponnesian-war'].Sicily, 'Q4951156', 'the Peloponnesian War keeps Sicily, which the Prince’s cast gave the lake');
+  assert.equal(ADOPTED['the-prince'].Thrace, 'Q41741', 'and the Prince the Peloponnesian War’s Thrace');
+});
+
+// The migration's proof A, kept: every book with a cast, tagged again in memory from its lake, has exactly the terms it
+// ships (the same paragraph, start, end, entity and label), so the rule of 11 December 2026 took no term from a book
+// that was read with it. A difference means the book was not tagged again after its cast or the lake changed.
+test('built: every book with a cast, tagged from its own lake, has exactly the terms it ships', () => {
+  const all = readLake(), feeds = castFeeds();
+  for (const cast of casts) {
+    const entry = shelfEntry(cast.slug), shipped = readBook(cast.slug), book = readBook(cast.slug);
+    tagBook(book, buildAliasIndex(bookLake(cast.slug, { all, feeds, keep: shelfEntities(entry.decisions) }), { decisions: entry.decisions }), { year: entry.work.published });
+    const key = (p, t) => `${p.id} ${t.s}-${t.e} ${t.qid} ${t.label} "${p.text.slice(t.s, t.e)}"`;
+    const was = shipped.chapters.flatMap(c => c.paragraphs.flatMap(p => (p.terms || []).map(t => key(p, t))));
+    const now = book.chapters.flatMap(c => c.paragraphs.flatMap(p => (p.terms || []).map(t => key(p, t))));
+    const W = new Set(was), N = new Set(now), gone = was.filter(x => !N.has(x)), come = now.filter(x => !W.has(x));
+    assert.deepEqual([gone, come], [[], []], `${cast.slug}: terms it ships the re-tag drops (first list) or adds (second): run tag-terms.mjs ${cast.slug}`);
+  }
 });

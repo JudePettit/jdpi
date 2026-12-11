@@ -1,6 +1,24 @@
 // Tags a book's paragraphs with the terms the Master Index knows, so Augmented Books can highlight them and open their
-// entries. The dictionary is every label and alias in the lake (lake/data/e/*.json, built by lake/scripts/build.mjs
-// from Wikidata's labels and aliases); the rules are:
+// entries. The dictionary is every label and alias in the book's lake (bookLake): the lake (lake/data/e/*.json, built by
+// lake/scripts/build.mjs from Wikidata's labels and aliases and the modules' mentions) as this book may read it, from
+// three sources only (BI-18, 11 December 2026):
+//   (a) the lake less what any book's cast alone put there: the entities other modules give (a mention that is not a
+//       book's), the page relations the build fetches for them, and any entity no cast can be traced to, with their
+//       names, but not an entity only casts feed (bibliotheca/data/cast/<slug>.json, auto records: castFeeds), nor the
+//       page relations fetched for those alone, nor a name another book's cast gave an entity;
+//   (b) the book's own cast: its records' entities (and their page relations) and the names it feeds;
+//   (c) the book's own shelf decisions (shelf.mjs): a string sent to an entity brings that entity, by that string only;
+//   and the names the book adopted (adopted.mjs ADOPTED: a name another book's cast gave the lake, which this book was
+//   tagged with and read at its landing before the rule, kept by name and entity in this book alone).
+// So a name one book's cast feeds no longer tags every other book unread at its next re-tag (Gibbon's Demosthenes as
+// the general, Pausanias as the regent, through the Peloponnesian War's cast), and a cast's run reads the lake without
+// any book's cast (cast.mjs lakeWithoutCast; bar the names its book adopted, and the few its run found in the lake through
+// another book's cast before the rule, adopted.mjs KNOWN, which this tagger does not read), so its result does not hang
+// on what other books are tagged with. The six volumes of Gibbon, which had no cast on 11 December 2026, adopted the
+// 1,943 terms other books' casts had given them, unread, so that a re-tag takes nothing from the live books: a volume's
+// own name pass begins by dropping its adoption and reading those names through its own cast. Where a name comes from
+// is read from the cast files themselves, not the lake: a name a cast feeds that Wikidata also gives the same entity is
+// taken for the cast's (two such names on 11 December 2026: "Hesse", "John Herschel"). The rules are:
 //   - whole words only: a match starts and ends at a word boundary (letters and digits make a word; a hyphen or an
 //     apostrophe between letters stays inside it, and a possessive ’s straight after a match is allowed);
 //   - longest match first, and never a match inside another match (nor inside a longest string the era rule below
@@ -33,15 +51,21 @@
 // era rule and the shared strings resolved, and put a wrong one right with a decision in the shelf.
 //   node bibliotheca/scripts/tag-terms.mjs <slug>    re-tag bibliotheca/data/books/<slug>.json in place, rewrite the
 //                                                    shelf index and print the report
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { ROOT, shelfEntry, readBook, writeBook, writeIndex } from './shelf.mjs';
+import { ROOT, DATA, shelfEntry, readBook, writeBook, writeIndex } from './shelf.mjs';
 import { caseCounts } from './text.mjs';
 import { translatedEntry } from './translated.mjs';
+import { ADOPTED } from './adopted.mjs';
 import { maskForTags } from '../lib/marks.js';
 
 export const LAKE = join(ROOT, 'lake', 'data');
+export const CAST_DIR = join(DATA, 'cast');
+// The module the lake files a book's mentions under (Augmented Books, the reader; "bibliotheca" until November 2026).
+export const BOOK_MODULE = 'neo-classic';
+// The lake build's relations that bring an entity a page of its own (build.mjs, PAGE_RELATIONS, by their REL names).
+export const PAGE_RELATIONS = new Set(['Party', 'Ideology', 'Movement', 'Country', 'Citizenship', 'Conflicts', 'Influenced by']);
 const MIN_COMMON = 4;
 // Which of two entities sharing a string a text of a given era is likelier to mean, all else equal.
 export const TYPE_RANK = ['place', 'person', 'conflict', 'event', 'organisation', 'party', 'idea', 'topic', 'election'];
@@ -64,6 +88,76 @@ export function loadLake(dir = LAKE) {
       entities.set(q, { q, label: r.label, type: r.type, aliases: r.aliases || [], facts: r.facts || {}, total: r.total || 0 });
     }
   }
+  return entities;
+}
+
+/** The lake's records as the build wrote them (mentions and relations too): Map qid → record. */
+export function readLake(dir = LAKE) {
+  const manifest = JSON.parse(readFileSync(join(dir, 'manifest.json'), 'utf8'));
+  const all = new Map();
+  for (let i = 0; i < manifest.shards.entities; i++) for (const [q, r] of Object.entries(JSON.parse(readFileSync(join(dir, `e/${i}.json`), 'utf8')))) all.set(q, r);
+  return all;
+}
+
+/** What each book's cast feeds the lake, read from the cast files as the lake's Bibliotheca adapter reads them
+    (lake/scripts/adapters.mjs bibliotheca: the auto records, and each one's names less its book-only `local` ones):
+    Map qid → Map slug → Set of names. */
+export function castFeeds(dir = CAST_DIR) {
+  const feeds = new Map();
+  if (!existsSync(dir)) return feeds;
+  for (const f of readdirSync(dir).filter(f => f.endsWith('.json')).sort()) {
+    const cast = JSON.parse(readFileSync(join(dir, f), 'utf8'));
+    for (const r of cast.records || []) {
+      if (r.decision !== 'auto' || !/^Q\d+$/.test(r.qid || '')) continue;
+      const by = feeds.get(r.qid) || feeds.set(r.qid, new Map()).get(r.qid);
+      const names = by.get(cast.slug) || by.set(cast.slug, new Set()).get(cast.slug);
+      for (const n of [r.name, ...(r.aliases || [])]) if (!(r.local || []).includes(n)) names.add(n);
+    }
+  }
+  return feeds;
+}
+
+/** The entities a book's decisions send a string to (a string → an entity; not a string left untagged, nor an entity
+    left out): the book's lake keeps them, by the decided strings alone. */
+export function shelfEntities(decisions = {}) {
+  return [...new Set(Object.entries(decisions || {}).filter(([k, v]) => !/^Q\d+$/.test(k) && /^Q\d+$/.test(v || '')).map(([, v]) => v))];
+}
+
+/** The lake as one book reads it (the three sources in the header), in loadLake's shape. `slug` is the book; `own`
+    false leaves its own cast out too (what cast.mjs reads, so a cast's run hangs on no book's cast); `keep` are the
+    entities its decisions name (shelfEntities), there by the decided strings alone where the view lacks them;
+    `adopted` its adopted names (ADOPTED[slug]: lake string → QID), each put back on its entity, which comes by that name
+    alone where the view lacks it. An entity in the view by `keep` or `adopted` only has `names` (the strings it may be
+    matched by), which buildAliasIndex reads instead of its label and aliases. `all` and `feeds` may be given, read once
+    for many books (readLake, castFeeds). */
+export function bookLake(slug, { dir = LAKE, all = readLake(dir), feeds = castFeeds(), own = true, keep = [], adopted = ADOPTED[slug] || {} } = {}) {
+  const related = q => Object.entries(all.get(q)?.rel || {}).filter(([k]) => PAGE_RELATIONS.has(k)).flatMap(([, list]) => list.map(([x]) => x)).filter(x => all.has(x));
+  const fed = new Set([...feeds.keys()].filter(q => all.has(q)));
+  const traced = new Set([...fed, ...[...fed].flatMap(related)]);
+  // The lake's own: an entity another module mentions, or one no cast can be traced to; then their page relations.
+  const seeds = [...all].filter(([q, r]) => (r.mentions || []).some(m => m.m !== BOOK_MODULE) || !traced.has(q)).map(([q]) => q);
+  const base = new Set(seeds);
+  for (const q of seeds) for (const x of related(q)) base.add(x);
+  // The book's own cast: its entities and their page relations, where nothing else brings them.
+  const mine = new Set();
+  if (own) for (const [q, by] of feeds) if (by.has(slug) && all.has(q)) { mine.add(q); for (const x of related(q)) mine.add(x); }
+  const ownNames = q => (own && feeds.get(q)?.get(slug)) || new Set();
+  const others = q => new Set([...(feeds.get(q) || [])].filter(([s]) => !own || s !== slug).flatMap(([, names]) => [...names]));
+  const entities = new Map();
+  for (const [q, r] of all) {
+    if (!base.has(q) && !mine.has(q)) continue;
+    const theirs = others(q), ours = ownNames(q);
+    entities.set(q, { q, label: r.label, type: r.type, aliases: (r.aliases || []).filter(a => !theirs.has(a) || ours.has(a)), facts: r.facts || {}, total: r.total || 0 });
+  }
+  const only = (q, name) => {
+    const r = all.get(q);
+    if (!r) return;
+    const e = entities.get(q) || entities.set(q, { q, label: r.label, type: r.type, aliases: [], names: [], facts: r.facts || {}, total: r.total || 0 }).get(q);
+    if (name == null) return;
+    if (e.names) { if (!e.names.includes(name)) e.names.push(name); } else if (name !== e.label && !e.aliases.includes(name)) e.aliases.push(name);
+  };
+  for (const q of keep) only(q, null);
+  for (const [name, q] of Object.entries(adopted)) only(q, name);
   return entities;
 }
 
@@ -134,7 +228,8 @@ export function buildAliasIndex(entities, { decisions = {} } = {}) {
   for (const e of entities.values()) {
     if (excluded.has(e.q)) continue;
     const label = clean(e.label), seen = new Set();
-    for (const raw of [e.label, ...e.aliases]) {
+    // An entity a book's lake holds only for a decision or an adopted name is matched by those strings alone (bookLake).
+    for (const raw of e.names ?? [e.label, ...e.aliases]) {
       const s = clean(raw);
       if (!s) continue;
       const key = fold(s);
@@ -295,7 +390,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
     if (!t.served) { console.error(`${slug} is held (C2) and is built outside the repository; nothing written`); process.exit(2); }
     if (!t.tag) { console.log(`${slug}: not tagged (${t.why})`); process.exit(0); }
     const book = readBook(slug);
-    const index = buildAliasIndex(loadLake(), { decisions: t.decisions });
+    const index = buildAliasIndex(bookLake(slug, { keep: shelfEntities(t.decisions) }), { decisions: t.decisions });
     const year = book.work.published ?? book.era[1];
     // masked in the book's own scope: the manuscript's (its chapters are Persian) or plain (second readers, step 4: code 2)
     const scope = book.chapters.some(c => c.lang === 'fa') ? 'manuscript' : 'plain';
@@ -307,7 +402,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
     process.exit(0);
   }
   const entry = shelfEntry(slug), book = readBook(slug);
-  const index = buildAliasIndex(loadLake(), { decisions: entry.decisions });
+  const index = buildAliasIndex(bookLake(slug, { keep: shelfEntities(entry.decisions) }), { decisions: entry.decisions });
   const year = entry.work.published;
   const stats = tagBook(book, index, { year });
   book.generated = new Date().toISOString();

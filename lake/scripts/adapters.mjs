@@ -202,7 +202,9 @@ export function progress({ jdpiDir }) {
 
 /** Bibliotheca (the module; Kino's until November 2026): every entity a book's reader tags, and each book's cast.
  *  The tags are the book's own (bibliotheca/data/books/<slug>.json, each paragraph's `terms`, made by
- *  bibliotheca/scripts/tag-terms.mjs against the whole lake): every entity Augmented Books marks in the text counts there,
+ *  bibliotheca/scripts/tag-terms.mjs against the book's lake: since 11 December 2026 (BI-18) the lake less every other
+ *  book's cast, with this book's cast and the names it adopted then, bibliotheca/scripts/adopted.mjs; until then the
+ *  whole lake, so a name one book's cast fed here tagged every book): every entity Augmented Books marks in the text counts there,
  *  as many times as it is marked, whether the lake knew it from another module (the Prince's "Milan", the Duchy of
  *  Milan, a related entry of the Retrospective's) or from this book's cast; until November 2026 only the cast was read,
  *  so an entity the reader marks showed "Appears in Vitruvian Manager · 0". The cast, bibliotheca/data/cast/<slug>.json
@@ -215,6 +217,9 @@ export function progress({ jdpiDir }) {
  *  under Augmented Books (registry id neo-classic, the module's reader; "bibliotheca" until November 2026, now its alias).
  *  Its context gives the times the reader marks it and the names it marks; its aliases are only the cast's names (the
  *  tags' names are the lake's already), which build.mjs adds to the entity's so the tagger finds them in the text.
+ *  The lake record keeps no trace of which names came from which cast: the tagger and cast.mjs read that from the cast
+ *  files themselves (tag-terms.mjs castFeeds: each 'auto' record's names less its `local`, as this adapter feeds them),
+ *  so a change to what is fed here must be made there too (tests/bibliotheca-cast.test.mjs holds the two together).
  *  `source` records which book gave the mention ("bibliotheca:<slug>"); the build reads the module and the url. */
 export function bibliotheca({ jdpiDir }) {
   const castDir = join(jdpiDir, 'bibliotheca/data/cast'), booksDir = join(jdpiDir, 'bibliotheca/data/books');

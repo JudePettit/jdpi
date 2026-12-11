@@ -88,7 +88,7 @@ import { fileURLToPath } from 'node:url';
 import { CACHE, shelfEntry, checkRights, writeBook, writeIndex, bookPath, ROOT, MAX_BYTES, englishLicenceOk, shelfFor } from './shelf.mjs';
 import { SHELF_IDS, contextProblems, positionProblems } from '../lib/marks.js';
 import { stripBoilerplate, splitChapters, normalise, roman, caseCounts } from './text.mjs';
-import { loadLake, buildAliasIndex, tagBook, report } from './tag-terms.mjs';
+import { bookLake, shelfEntities, buildAliasIndex, tagBook, report } from './tag-terms.mjs';
 import { wordCount } from '../../kino/lib/text.js';
 
 const UA = { 'User-Agent': 'PRP-Bibliotheca/1.0 (https://jdpi.pages.dev; bibliotheca/scripts/build-book.mjs)', Accept: 'text/plain' };
@@ -627,7 +627,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   console.log(`${chapters.length} chapters, ${paragraphs.toLocaleString('en-GB')} paragraphs, ${words.toLocaleString('en-GB')} words`);
   if (notes.notes) console.log(`${notes.notes.toLocaleString('en-GB')} notes, ${notes.unmarked.length} with no mark found in the text before them${notes.unmarked.length ? `: ${notes.unmarked.slice(0, 12).join('; ')}${notes.unmarked.length > 12 ? ' …' : ''}` : ''}`);
   if (!args.includes('--no-tag')) {
-    const index = buildAliasIndex(loadLake(), { decisions: entry.decisions });
+    const index = buildAliasIndex(bookLake(slug, { keep: shelfEntities(entry.decisions) }), { decisions: entry.decisions }); // the book's lake (tag-terms.mjs, BI-18)
     const stats = tagBook(book, index, { year: entry.work.published });
     console.log(report(book, stats, index, { year: entry.work.published }));
   }

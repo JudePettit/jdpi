@@ -19,8 +19,10 @@
 //      sentence-initial common word before a name goes ("Thus Louis" is Louis); a title before a name stays ("Pope
 //      Alexander"), a title of a place is the place ("the Duke of Urbino" names Urbino), an honorific goes ("Messer
 //      Giorgio Scali"); a string the shelf has decided (shelf.mjs, `decisions`) is the shelf's, not the cast's. The
-//      lake here is the lake less this cast's own entities and names (lakeWithoutCast), so a run after a lake build
-//      finds the cast the run before it found;
+//      lake here is the lake less every book's cast and this cast's own entities and names (lakeWithoutCast: since 11
+//      December 2026, BI-18, no other book's cast either, bar the names the book adopted or its run knew then,
+//      adopted.mjs), so a run after a lake build finds the cast the run before it found, whatever other books are
+//      tagged with;
 //   2. candidates (candidates): Wikidata's search (wbsearchentities) for the name as written, with its ordinals as
 //      Roman numerals ("Louis the Twelfth" → "Louis XII") and without its title; each result read (wbgetentities)
 //      for its type (P31, through its classes' labels), dates (P569/P570 born and died, P571/P576 founded and
@@ -53,10 +55,13 @@
 //      A shelf decision that gives a name to an entity the cast feeds (an 'auto' record's, or an override's) is the
 //      cast's to keep: the run leaves it out of its own dictionary, so the name is still found and its record, and the
 //      entity the decision names, stay in the lake.
-// The lake is the shelf's: an entity a cast feeds is tagged in every book that names it (the Prince's cast brought
-// Africa, Asia, Sicily and Septimius Severus, whom Gibbon and Smith are tagged with too), so a record dropped, moved to
-// another entity or made book-only takes those terms from the other books at their next re-tag (tag-terms.mjs; the
-// monthly refresh re-tags them all). After a change to a cast, re-tag every book and read the counts.
+// A cast is its book's (BI-18, 11 December 2026): what it feeds tags its own book only (tag-terms.mjs bookLake). Until
+// then the lake was the shelf's: an entity a cast fed was tagged in every book that named it (the Prince's cast brought
+// Africa, Asia, Sicily and Septimius Severus, whom Gibbon and Smith were tagged with too). The names a book with a cast
+// was tagged with that way when it was read were adopted (adopted.mjs ADOPTED, written by adopt.mjs from the committed
+// terms), so its terms did not change; a book without a cast keeps such terms until its next re-tag (the monthly
+// refresh re-tags them all). A record dropped, moved to another entity or made book-only changes its own book's terms
+// alone, and a book that adopted the name keeps it. After a change to a cast, re-tag its book and read the counts.
 // The cast file, bibliotheca/data/cast/<slug>.json (castJson: the head a field a line, every record on a line):
 //   { slug, title, author, year, era, bound: { text, notes }, generated, threshold, minMentions, rules, counts,
 //     overrides: [ { name | qid, qid? , decision?, local?, shelf?, note } ],
@@ -71,7 +76,8 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { ROOT, DATA, CACHE, shelfEntry, readBook } from './shelf.mjs';
-import { LAKE, buildAliasIndex, tagText, bookCounts, fold } from './tag-terms.mjs';
+import { LAKE, BOOK_MODULE, PAGE_RELATIONS, buildAliasIndex, tagText, bookCounts, fold, bookLake, readLake, shelfEntities } from './tag-terms.mjs';
+import { ADOPTED, KNOWN } from './adopted.mjs';
 import { recordAliases, ALIAS_OVERRIDE } from '../../lake/scripts/aliases.mjs';
 import { CANON_BY_QID } from '../../lake/scripts/canon.mjs';
 
@@ -228,32 +234,34 @@ export function extractNames(book, index, { year = null, minMentions = MIN_MENTI
   return out.sort((a, b) => b.mentions - a.mentions || a.name.localeCompare(b.name));
 }
 
-// The lake build's relations that bring an entity a page of its own (build.mjs, PAGE_RELATIONS, by their REL names).
-const PAGE_RELATIONS = new Set(['Party', 'Ideology', 'Movement', 'Country', 'Citizenship', 'Conflicts', 'Influenced by']);
-
-/** The lake as the tagger reads it (tag-terms.mjs, loadLake), less what this book's own cast put there: the entities
-    only this book's cast mentions, the related entities the lake build fetched for those alone (no mentions, and no
-    entity that stays relates to them: the Crown of Aragon of Ferdinand of Aragon), and the names the cast gave the
-    others. A name the cast found stays the cast's when the lake has learnt it from the cast, so a run after a lake
-    build finds the same cast as the run before it. `keep` lists entities that stay whatever mentions them: the ones
-    the shelf's own decisions name (shelfEntities), which are in the lake because of the shelf, not the cast (the
-    Prince's "Milan" is the Duchy of Milan by decision, and only the Prince's tags mention it). */
-export function lakeWithoutCast(slug, previous = null, dir = LAKE, keep = []) {
-  const manifest = JSON.parse(readFileSync(join(dir, 'manifest.json'), 'utf8'));
+/** The lake as a cast's run reads it: the lake less every book's cast (tag-terms.mjs bookLake with `own` false: no
+    entity only casts feed, nor the page relations fetched for those alone, nor a name any cast gave an entity), with the
+    book's adopted names (adopted.mjs ADOPTED, which its terms hold) and known names (adopted.mjs KNOWN: names the run
+    before 11 December 2026 found in the lake through another book's cast, so they were not this cast's) and the entities
+    its decisions name (`keep`, shelfEntities, by the decided strings alone); less this cast's own entities, those only
+    this book is tagged with, and their page relations nothing else relates to; and less every name of this cast's last
+    run on any entity (`previous`: its records, auto and review), so a run after a lake build finds the same cast as the
+    run before it. Until 11 December 2026 this was the whole lake less this book's entities and names: a name another
+    book's cast fed was a term here, so the name was not found, and an entity of this cast that another book was since
+    tagged with counted as that book's too and was dropped (the Peloponnesian War's Thrace, Ionia and Thebes once the
+    Prince was tagged with them: 358 records fell to 355; BI-18). Now the run hangs on no other book's cast: two books may
+    each hold a record for one entity, which the lake merges by QID. `all` and `feeds` may be given (tag-terms.mjs
+    readLake, castFeeds); `adopted` and `known` default to the book's lists. */
+export function lakeWithoutCast(slug, previous = null, dir = LAKE, keep = [], { all = readLake(dir), feeds, adopted = ADOPTED[slug] || {}, known = KNOWN[slug] || {} } = {}) {
   const own = new Set((previous?.records || []).flatMap(r => [r.name, ...(r.aliases || [])]).map(nameKey));
-  // The lake files a book's mentions under Augmented Books, the reader (registry id neo-classic; "bibliotheca" until November 2026).
-  const mine = m => m.m === 'neo-classic' && String(m.u).includes(`#book=${slug}&`);
-  const all = new Map();
-  for (let i = 0; i < manifest.shards.entities; i++) for (const [q, r] of Object.entries(JSON.parse(readFileSync(join(dir, `e/${i}.json`), 'utf8')))) all.set(q, r);
-  const related = r => Object.entries(r.rel || {}).filter(([k]) => PAGE_RELATIONS.has(k)).flatMap(([, list]) => list.map(([x]) => x));
-  const stay = new Set(keep);
-  const gone = new Set([...all].filter(([q, r]) => !stay.has(q) && r.mentions?.length && r.mentions.every(mine)).map(([q]) => q));
-  const kept = new Set([...all].filter(([q, r]) => !gone.has(q) && r.mentions?.length).flatMap(([, r]) => related(r)));
-  for (const q of [...gone]) for (const x of related(all.get(q))) if (all.has(x) && !all.get(x).mentions?.length && !kept.has(x) && !stay.has(x)) gone.add(x);
-  const entities = new Map();
-  for (const [q, r] of all) {
-    if (gone.has(q)) continue;
-    entities.set(q, { q, label: r.label, type: r.type, aliases: (r.aliases || []).filter(a => !own.has(nameKey(a))), facts: r.facts || {}, total: r.total || 0 });
+  const entities = bookLake(slug, { dir, all, own: false, keep, ...(feeds ? { feeds } : {}), adopted: { ...adopted, ...known } });
+  // The book's own entities, as the rule before 11 December 2026 had them: those only this book is tagged with (the
+  // lake files a book's mentions under Augmented Books, registry id neo-classic), and their bare page relations.
+  const related = q => Object.entries(all.get(q)?.rel || {}).filter(([k]) => PAGE_RELATIONS.has(k)).flatMap(([, list]) => list.map(([x]) => x));
+  const mine = m => m.m === BOOK_MODULE && String(m.u).includes(`#book=${slug}&`);
+  const stay = new Set([...keep, ...Object.values(adopted), ...Object.values(known)]);
+  const gone = new Set([...entities.keys()].filter(q => !stay.has(q) && all.get(q)?.mentions?.length && all.get(q).mentions.every(mine)));
+  const kept = new Set([...all].filter(([q, r]) => !gone.has(q) && r.mentions?.length).flatMap(([q]) => related(q)));
+  for (const q of [...gone]) for (const x of related(q)) if (entities.has(x) && !all.get(x)?.mentions?.length && !kept.has(x) && !stay.has(x)) gone.add(x);
+  for (const q of gone) entities.delete(q);
+  for (const e of entities.values()) {
+    e.aliases = e.aliases.filter(a => !own.has(nameKey(a)));
+    if (e.names) e.names = e.names.filter(a => a === e.label || !own.has(nameKey(a)));
   }
   return entities;
 }
@@ -694,10 +702,9 @@ export function castDecisions(decisions = {}, { previous = null, overrides = [] 
   return Object.fromEntries(Object.entries(decisions || {}).filter(([k, v]) => /^Q\d+$/.test(k) || !fed.has(v)));
 }
 
-/** The entities a set of decisions names (a string sent to an entity): what lakeWithoutCast keeps in the lake. */
-export function shelfEntities(decisions = {}) {
-  return [...new Set(Object.entries(decisions || {}).filter(([k, v]) => !/^Q\d+$/.test(k) && /^Q\d+$/.test(v || '')).map(([, v]) => v))];
-}
+// The entities a set of decisions names (a string sent to an entity): what lakeWithoutCast keeps in the lake, as the
+// tagger's bookLake does (tag-terms.mjs, where it lives since 11 December 2026).
+export { shelfEntities };
 
 /** Makes a book's cast (the steps in the header) and writes the cast file and its report. Returns { cast, text }. */
 export async function makeCast(slug, { refresh = false, offline = false, minMentions: given, log = console.log } = {}) {

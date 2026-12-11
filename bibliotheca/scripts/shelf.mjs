@@ -687,6 +687,79 @@ export const SHELF = [
       // Saussure, whose observations on the Alps' glaciers Darwin cites (c06-p27), is Horace-Bénédict de Saussure, not
       // the linguist Ferdinand (born 1857) whose canon names the lake gained; the string is left untagged (the re-tag of 4 December 2026).
       Saussure: null,
+      // The re-tag of 11 December 2026. The lake's entries these words do not mean here, left out of this book so the
+      // cast sees the names: Valenciennes is the naturalist Achille Valenciennes, not the town; "Matthew" is Patrick
+      // Matthew, not the Gospel; "Windsor" is in "Mr. Windsor Earl"; "Solomon" the Solomon Islands ("the Andaman and
+      // Solomon groups"), not the king; "Norfolk" is in "Norfolk Island", not the county; Nova Scotia is the province of
+      // 1867, not the colony; Persia is Qajar Iran, not the Persian Empire of every age.
+      Q163795: null, Q392302: null, Q464955: null, Q37085: null, Q67535211: null, Q98931415: null, Q83311: null,
+      // Darwin's Japan of 1872 is the Empire of 1868, not the Tokugawa shogunate; his Cape of Good Hope (its flora, its
+      // chalk, "the Cape") is the colony, which has the words as an alias, not the headland, which has them as its label.
+      Japan: 'Q188712', 'Cape of Good Hope': 'Q370736',
+      // Sir William Thompson is Lord Kelvin, not William III; Alexander Agassiz is "Mr. Agassiz" in c07-p47–49; Patrick
+      // Matthew's and Van Mons' given names stay theirs; Isidore Geoffroy is "Isid. Geoffroy" and "Geoffroy St. Hilaire"
+      // (the son: the father is "Geoffroy Saint-Hilaire" and "the elder Geoffroy"); Alphonse de Candolle is "A." and
+      // "Alph."; Dr. Darwin is Erasmus, Mr. Darwin Charles; Bory de Saint-Vincent is "Bory St. Vincent".
+      'William Thompson': 'Q122701', 'Alexander Agassiz': 'Q122968', 'Mr. Agassiz': 'Q122968', 'Van Mons': 'Q445843',
+      'Isid. Geoffroy': 'Q521190', 'Geoffroy St. Hilaire': 'Q521190', 'elder Geoffroy': 'Q192428',
+      'A. de Candolle': 'Q123807', 'Alph. de Candolle': 'Q123807', 'Alph. De Candolle': 'Q123807',
+      'Dr. Darwin': 'Q234050', 'Mr. Darwin': 'Q1035', 'Bory St. Vincent': 'Q1345319', 'Solomon Islands': 'Q148966',
+      // His bare Britain is the island's fauna and rocks and the country of its breeds: the state of his Great Britain.
+      Britain: 'Q174193',
+      // The lake knows Augustin-Pyramus de Candolle under "Candolle" and "De Candolle"; Darwin's bare and "De" forms are
+      // Alphonse in c02-p16 and not settled in c07-p14–15, so only "the elder De Candolle" (c03-p04, c05-p25, c14-p35)
+      // goes to the father. "Professor Silliman" of the Kentucky caves is Benjamin Silliman, father or son (both Yale
+      // professors): the text does not settle which. "Boston" is a word of the "Boston Journal of Nat. Hist." title.
+      'elder De Candolle': 'Q123057', ...untag('Candolle', 'De Candolle', 'Silliman', 'Boston'),
+      // Colonel Hamilton Smith (c05-p53) is held for review in the cast, so the bare "Smith" inside his name is not given
+      // to Frederick Smith below. The cast's own given-name holds, given back: Dr. Günther of the fishes, Dr. Crüger of
+      // the Coryanthes, the island of Ascension, the epigraph's BACON, Falconer and Cautley, Hensen's memoir.
+      // "Micropterus of Eyton" (c06-p23) is a genus, left untagged as every taxon of the book is.
+      ...untag('Colonel Hamilton Smith', 'Micropterus'), Günther: 'Q57514', Crüger: 'Q20987271', Ascension: 'Q46197', BACON: 'Q37388',
+      Cautley: 'Q952421', Hensen: 'Q70116',
+      // Words the lake tags that mean something else here: "Alpine" is the alpine zone of any range, not the Alps;
+      // Aix sponsa is a duck, the Toulouse goose a breed, the Jerusalem artichoke a plant; the telescope's glasses are
+      // lenses; "county of Cambridge" is not the university; the globe's "primordial nucleus" is no cell's; "Mr. D.
+      // Forbes" is David Forbes, not Edward; "La Plata" is the region (left for review), not the estuary of "the Plata";
+      // the Atlas of "Johnston's Physical Atlas" is no mountain range. Darwin's "paper" is nine times a scientific
+      // paper (the material only in c10-p15's "strip of paper" and c10-p26's "weighing the paper").
+      ...untag('Alpine', 'Aix', 'Toulouse', 'Jerusalem artichoke', 'glasses', 'county of Cambridge', 'nucleus', 'D. Forbes',
+        'La Plata', 'Physical Atlas', 'his paper', 'this paper', 'well-known paper', 'short paper', 'admirable paper',
+        'paper, by remarking', 'interesting paper', 'able paper', 'remarkable paper'),
+      // The "Isles" of Von Buch's French title, "Description Physique des Isles Canaries" (c00-p17), are the Canaries,
+      // not the British Isles the lake's alias gave them.
+      ...untag('Isles Canaries'),
+      // The cast's local names (bibliotheca/data/cast/origin-of-species.json, the overrides' "local"), given back here;
+      // eighteen of them (Wollaston, Walsh, Dawson, Baer, Bartlett, Bentham, Eyton, Lowe, Clausen, Elliot, Gardner, Hector,
+      // Perrier, Richardson, Natal, Murie, Valenciennes, Persia) Wikidata gives the entity, so the lake has them, and the
+      // decisions hold them to Darwin's men and places against any other holder.
+      // Floreana Island ("Charles Island", c13-p26) is left out until its Wikidata alias "Charles" is dropped: fed, it
+      // tagged every bare Charles of the shelf (the cast holds it for review).
+      Q1048209: null,
+      Hooker: 'Q157501', Forbes: 'Q1248394', Herbert: 'Q954928', Wells: 'Q3180413',
+      Wollaston: 'Q347283', Cordillera: 'Q5456', Falconer: 'Q223013', Smith: 'Q1375075', Hudson: 'Q1359140',
+      Walsh: 'Q2896047', Bakewell: 'Q3499315', Dawson: 'Q1702168', Fabre: 'Q313348',
+      'Geoffroy Saint-Hilaire': 'Q192428', Jussieu: 'Q377094', Thompson: 'Q122701', Wagner: 'Q4102225',
+      Westwood: 'Q1236294', Amazon: 'Q3783', Baer: 'Q57190', Bartlett: 'Q329942', Beagle: 'Q35926',
+      Bentham: 'Q731808', Campbell: 'Q3593036', Eyton: 'Q729185', Chatham: 'Q115459', Clarke: 'Q8005870',
+      Dalton: 'Q67413', 'Lord Spencer': 'Q386213', Hopkins: 'Q983369', Sebright: 'Q7528054', 'Le Roy': 'Q249412',
+      Logan: 'Q937429', Lowe: 'Q938919', Plata: 'Q35827', Sedgwick: 'Q350891', Thuret: 'Q1556688', Andaman: 'Q186233',
+      Auckland: 'Q326951', Baker: 'Q376087', Berkeley: 'Q662338', Birch: 'Q2742058', Borrow: 'Q2137717',
+      Bosquet: 'Q21502557', Boue: 'Q61610', Brent: 'Q139945922', Broca: 'Q311276', Caroline: 'Q118350',
+      Carpenter: 'Q1235238', Clausen: 'Q7173297', Lund: 'Q723809', Cunningham: 'Q7348142', Downing: 'Q505402',
+      Elliot: 'Q3565753', Farnham: 'Q643160', Fuegia: 'Q82601', Gardner: 'Q2404423', Geikie: 'Q633167',
+      Harcourt: 'Q3048714', Hartung: 'Q89073', Hearne: 'Q715285', Hector: 'Q675726', Hofmeister: 'Q215935',
+      Hunter: 'Q505981', Johnston: 'Q1378365', Jukes: 'Q1706597', Knight: 'Q940986',
+      Livingstone: 'Q48373', Lockwood: 'Q18911944', 'Lord Morton': 'Q5538590', 'Lord Somerville': 'Q18819532',
+      Macleay: 'Q1237875', Martin: 'Q2139341', Matteucci: 'Q280250', Matthews: 'Q3345956', Maupertuis: 'Q164374',
+      McDonnell: 'Q18060790', Newton: 'Q935', Pacini: 'Q631304', Paley: 'Q433739', Perrier: 'Q927667',
+      Pouchet: 'Q2375353', Radcliffe: 'Q16944064', Rogers: 'Q5720192', Schlegel: 'Q60725', Seemann: 'Q64899',
+      Tait: 'Q843488', Ural: 'Q35600', Verneuil: 'Q274483', Watson: 'Q1616636', Busk: 'Q605320', Lewes: 'Q1275943',
+      Richardson: 'Q545944', Helena: 'Q34497', Gmelin: 'Q58068', Natal: 'Q1301901', Mississippi: 'Q1497',
+      Tasmania: 'Q3593416', Madeira: 'Q30188', Dana: 'Q315366', Freke: 'Q22018662', Babington: 'Q549729',
+      Brace: 'Q5080337', Clift: 'Q8006904', Murie: 'Q11865835', Prestwich: 'Q1436290', Traquair: 'Q2275693',
+      Whitaker: 'Q1341310', Atlas: 'Q130135', 'Zoological Gardens': 'Q270263', Valenciennes: 'Q340257',
+      Matthew: 'Q3345956', Persia: 'Q63158027', Solomon: 'Q148966',
     },
   },
   smith(1, {
@@ -724,6 +797,10 @@ export const SHELF = [
       // Philip", Philip II of Macedon, whom the lake has no entry for.
       Philip: 'Q34417',
       ...untag('Troyes pound', 'Troyes weight', 'as at Rome', 'law of James II', 'Istoria', 'father, Philip'),
+      // The re-tag of 11 December 2026: Smith's Burgundy (c111-p37, "the wine provinces … Burgundy, Guienne, and the
+      // Upper Languedoc") is the French province of his day, not the lake's Kingdom of Burgundy (411–1030); his two
+      // Northumberlands (c111-p107, c111-p110) are the fifth earl and his household book, not the county.
+      ...untag('Burgundy', 'Northumberland'),
     },
   }),
   smith(2, {

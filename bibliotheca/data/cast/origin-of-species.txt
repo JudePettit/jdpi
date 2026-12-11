@@ -1,0 +1,1423 @@
+On the Origin of Species: the cast — 885 names the lake does not know, seen at least once (Wikidata: 0 requests, 7607 answers from the cache)
+  resolved 346 into 323 records: 305 auto (fed to the lake), 18 review (fed once a human flips them); 419 unresolved; 120 skipped by the overrides
+  threshold 0.75; 633 overrides; era 1831–1872, names bound to 1872 (1859 for a name only a note uses)
+
+Auto: fed to the lake: 305
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.56  Q62242     person       1772–1850   Gärtner (35)                                    Karl Friedrich von Gaertner — German botanist (1772-1850)
+  0.90  Q1386779   person       1827–1900   Mivart (34) + George Mivart                     St. George Jackson Mivart — English biologist and critic of natural selection (1827–1900)
+  0.66  Q157501    person       1817–1911   Hooker (32)                                     Joseph Dalton Hooker — British botanist, lichenologist, and surgeon (1817–1911)
+  0.70  Q5333      person       1797–1875   Lyell (23)                                      Charles Lyell — British geologist (1797–1875)
+  0.57  Q30188     place                    Madeira (21)                                    Madeira Island — island of Portugal
+  0.85  Q38095     place                    Galapagos Archipelago (17) + Galapagos Islands  Galapagos Islands — Archipelago in the Pacific Ocean, part of Ecuador since 1832
+  0.87  Q1248394   person       1815–1854   Forbes (15) + Edward Forbes                     Edward Forbes — Manx naturalist (1815–1854)
+  0.75  Q64281     person       1733–1806   Kölreuter (15)                                  Joseph Gottlieb Kölreuter — German botanist and zoologist (1733-1806)
+  0.84  Q62086     person       1822–1897   Fritz Müller (14)                               Fritz Müller — German-Brazilian biologist (1822–1897)
+  0.88  Q208643    place                    Malay Archipelago (13) + Malayan Archipelago    Malay Archipelago — archipelago between mainland Southeast Asia and Australia
+  0.60  Q1616636   person       1804–1881   Watson (12)                                     Hewett Watson — English botanist (1804–1881)
+  0.92  Q347356    person       1810–1888   Asa Gray (11) + Professor Asa Gray              Asa Gray — American botanist (1810–1888)
+  0.61  Q183189    person       1821–1890   Croll (11)                                      James Croll — British scientist (1821-1890)
+  0.59  Q98        null                     Pacific (11) + Pacific Ocean                    Pacific Ocean — ocean between Asia, Australia and the Americas
+  0.75  Q118957    person       1809–1872   Pictet (10) + Professor Pictet                  François-Jules Pictet de la Rive — Swiss scientist, entomologist and paleontologist (1809-1872)
+  0.74  Q347283    person       1822–1878   Wollaston (10)                                  Thomas Vernon Wollaston — English entomologist (1822-1878)
+  0.88  Q547714    person       1799–1883   Barrande (9)                                    Joachim Barrande — geologist, paleontologist and engineer (1799–1883)
+  0.77  Q370308    person       1825–1892   Bates (8)                                       Henry Walter Bates — English naturalist and explorer (1825–1892)
+  0.71  Q64395     person       1800–1862   Bronn (8)                                       Heinrich Georg Bronn — German scientist (1800-1862)
+  0.54  Q5456      place                    Cordillera (7)                                  Andes — mountain range running along the western side of South America
+  0.58  Q223013    person       1808–1865   Falconer (7)                                    Hugh Falconer — Scottish scientist (1808–1865)
+  0.58  Q954928    person       1778–1847   Herbert (7)                                     William Herbert — British botanist, botanical illustrator, poet, and clergyman (1778–1847)
+  0.75  Q312503    person       1834–1913   Lubbock (7) + John Lubbock                      John Lubbock, 1st Baron Avebury — English banker, Liberal politician, philanthropist, scientist an
+  0.58  Q1375075   person       1805–1879   Smith (7)                                       Frederick Smith (entomologist) — British entomologist (1805–1879)
+  0.79  Q528545    person       1810–1888   Waterhouse (7)                                  George Robert Waterhouse — English scientist (1810–1888)
+  0.79  Q5879      person       1749–1832   Goethe (6)                                      Johann Wolfgang von Goethe — German writer, artist, natural scientist and politician (1749–1832)
+  0.62  Q57514     person       1830–1914   Günther (6)                                     Albert Günther — Anglo-German zoologist (1830–1914)
+  0.66  Q2870947   person       1821–1882   Malm (6)                                        August Wilhelm Malm — Swedish zoologist, entomologist and malacologist (1821-1882)
+  0.77  Q82601     place                    Tierra del Fuego (6) + Fuegia                   Tierra del Fuego — archipelago off the south of South America
+  0.71  Q358754    person       1810–1873   Blyth (5)                                       Edward Blyth — English zoologist and pharmacist (1810–1873)
+  0.79  Q171969    person       1769–1832   Cuvier (5)                                      Georges Cuvier — French naturalist, zoologist and paleontologist (1769–1832)
+  0.92  Q144535    person       1820–1903   Herbert Spencer (5)                             Herbert Spencer — English philosopher and political theorist (1820–1903)
+  0.77  Q5451      place                    Himalaya (5) + Himalayas                        Himalayas — mountain range in Asia
+  0.57  Q1359140   person       1841–1922   Hudson (5)                                      William Henry Hudson — British-Argentinian ornithologist (1841-1922)
+  0.77  Q3345956   person       1790–1874   Matthew (5) + Matthews, Patrick Matthew         Patrick Matthew — British scientist
+  0.66  Q505173    person       1800–1885   Milne Edwards (5)                               Henri Milne-Edwards — French zoologist (1800-1885)
+  0.63  Q921566    person       1815–1884   Schiödte (5)                                    Jørgen Matthias Christian Schiødte — Danish entomologist (1815–1884)
+  0.76  Q57190     person       1792–1876   Baer (4) + Von Baer                             Karl Ernst von Baer — Baltic German scientist (1792-1876)
+  0.55  Q605320    person       1807–1886   Busk (4)                                        George Busk — surgeon, zoologist and palaeontologist (1807-1886)
+  0.72  Q31878253  place                    Cape Verde Islands (4) + Cape de Verde Archipe  Cape Verde Islands — Island group in Cape Verde
+  0.51  Q20987271  person       1818–1864   Crüger (4)                                      Hermann Crüger — botanist (1818-1864)
+  0.73  Q313787    person       1804–1881   Gould (4)                                       John Gould — English ornithologist (1804–1881)
+  0.84  Q521190    person       1805–1861   Isidore Geoffroy Saint-Hilaire (4) + Isidore G  Isidore Geoffroy Saint-Hilaire — French zoologist (1805-1861)
+  0.57  Q361900    person       1792–1871   Murchison (4)                                   Roderick Murchison, 1st Baronet — British geologist (1792-1871)
+  0.82  Q2245197   person       1815–1899   Naudin (4)                                      Charles Victor Naudin — French naturalist and botanist (1815-1899)
+  0.82  Q174807    place                    Old World (4)                                   Old World — collectively Africa, Asia and Europe
+  0.63  Q670054    person       1831–1899   Professor Flower (4)                            William Henry Flower — English comparative anatomist, surgeon and museum curator (1831–1899)
+  0.54  Q64331     person       1750–1816   Sprengel (4)                                    Christian Konrad Sprengel — German botanist (1750-1816)
+  0.65  Q2896047   person       1808–1869   Walsh (4)                                       Benjamin Dann Walsh — American entomologist (1808–1869)
+  0.67  Q8020676   person       1776–1847   Youatt (4)                                      William Youatt — English veterinarian
+  0.74  Q940986    person       1759–1838   Andrew Knight (3) + Knight                      Thomas Andrew Knight — British botanist (1759-1838)
+  0.75  Q182882    person       1785–1851   Audubon (3)                                     John James Audubon — French-American ornithologist, naturalist, and painter (1785–1851)
+  0.50  Q3499315   person       1725–1795   Bakewell (3)                                    Robert Bakewell — British agriculturalist (1725–1795)
+  0.69  Q315366    person       1813–1895   Dana (3) + Professor Dana                       James Dwight Dana — American mineralogist, scientist and zoologist (1813-1895)
+  0.66  Q1702168   person       1820–1899   Dawson (3)                                      John William Dawson — Canadian geologist, principal of McGill University (1820–1899)
+  0.60  Q313348    person       1823–1915   Fabre (3)                                       Jean-Henri Fabre — French entomologist and author (1823-1915)
+  0.89  Q9648      place        1833–       Falkland Islands (3) + Falklands                Falkland Islands — archipelago in the South Atlantic Ocean, and a British Overseas Territory, disp
+  0.66  Q192428    person       1772–1844   Geoffroy Saint-Hilaire (3)                      Étienne Geoffroy Saint-Hilaire — French naturalist who established the principle of "unity of comp
+  0.82  Q3757      place                    Java (3)                                        Java — island of Indonesia
+  0.48  Q377094    person       1797–1853   Jussieu (3)                                     Adrien-Henri de Jussieu — French botanist (1797-1853)
+  0.75  Q1408929   place                    Kattywar (3)                                    Kathiawar — peninsula in Gujarat, India
+  0.90  Q1603      polity       1792–       Kentucky (3)                                    Kentucky — state of the United States of America
+  0.69  Q704696    person       1847–1929   Lankester (3)                                   Ray Lankester — British zoologist (1847-1929)
+  0.55  Q1275943   person       1817–1878   Lewes (3)                                       George Henry Lewes — British philosopher (1817-1878)
+  0.72  Q1912473   person       1817–1866   Max Wichura (3)                                 Max Ernst Wichura — German botanist (1817-1866)
+  0.70  Q123876    person       1817–1891   Nägeli (3)                                      Carl Nägeli — Swiss botanist (1817–1891)
+  0.58  Q155914    person       1741–1811   Pallas (3)                                      Peter Simon Pallas — German zoologist and botanist (1741–1811)
+  0.69  Q25374203  person       1777–1840   Pierre Huber (3)                                Pierre Huber — Swiss entomologist (1777-1840)
+  0.79  Q27320     place                    Porto Santo (3)                                 Porto Santo — municipality in the Autonomous Region of Madeira, Portugal
+  0.77  Q23276     polity                   Surrey (3)                                      Surrey — county of England
+  0.63  Q122701    person       1825–1907   Thompson (3)                                    William Thomson, 1st Baron Kelvin — British physicist and engineer (1824–1907)
+  0.91  Q1370      polity       1788–       Virginia (3)                                    Virginia — state of the United States of America
+  0.51  Q3180413   person       1757–1817   Wells (3)                                       William Charles Wells — Scottish-American physician and printer
+  0.54  Q1236294   person       1805–1893   Westwood (3)                                    John Obadiah Westwood — English entomologist and archaeologist (1805-1893)
+  0.74  Q186233    place                    Andaman (2) + Andaman Islands                   Andaman Islands — archipelago in the Bay of Bengal
+  0.75  Q168159    place                    Anglesea (2)                                    Anglesey — island in north-west Wales, UK
+  0.73  Q326951    place                    Auckland (2) + Auckland Islands                 Auckland Islands — group of subantarctic islands that are part of New Zealand
+  0.63  Q471014    person       1742–1821   Azara (2)                                       Félix de Azara — Spanish scientist (1742-1821)
+  0.63  Q329942    person       1812–1897   Bartlett (2)                                    Abraham Dee Bartlett — British zoologist (1812-1897)
+  0.47  Q35926     null                     Beagle (2)                                      HMS Beagle — 1820 Cherokee-class brig-sloop
+  0.65  Q731808    person       1800–1884   Bentham (2)                                     George Bentham — British botanist (1800-1884)
+  0.71  Q36117     place                    Borneo (2)                                      Borneo — third largest island in the world by area, located in south-east Asia
+  0.60  Q1345319   person       1778–1846   Bory St (2)                                     Jean-Baptiste Bory de Saint-Vincent — French naturalist, geographer and officer (1778-1846)
+  0.69  Q193474    polity                   Carniola (2)                                    Carniola — traditional region of Slovenia
+  0.75  Q630566    place                    Catskill Mountains (2)                          Catskill Mountains — mountain range in the southeastern portion of the U.S. state of New York
+  0.58  Q855652    place                    Chatham Island (2)                              San Cristóbal Island — island in the Galápagos archipelago
+  0.78  Q726365    person       1830–1875   Chauncey Wright (2)                             Chauncey Wright — American philosopher and mathematician (1830–1875)
+  0.49  Q8005870   person       1798–1878   Clarke (2)                                      William Branwhite Clarke — British geologist and clergyman (1798–1878)
+  0.43  Q67413     person       1772–1840   Dalton (2)                                      Eduard Joseph d'Alton — German engraver and naturalist (1772-1840)
+  0.75  Q23156     polity                   Devonshire (2)                                  Devon — ceremonial county of England
+  0.74  Q205022    place                    Fernando Po (2)                                 Bioko — northern island of Equatorial Guinea, Central Africa
+  0.60  Q22018662  person       1813–1888   Freke (2)                                       Henry Freke — Irish physician (1813–1888)
+  0.79  Q41430     place                    Gulf of Guinea (2)                              Gulf of Guinea — gulf on the west coast of Africa
+  0.79  Q117021    person       1809–1883   Heer (2) + Oswald Heer                          Oswald Heer — Swiss naturalist (1809–1883)
+  0.52  Q983369    person       1793–1866   Hopkins (2)                                     William Hopkins — English mathematician and geologist (1793-1866)
+  0.81  Q1239      place                    Indian Ocean (2)                                Indian Ocean — ocean bounded by Africa, Asia, Australia, and Antarctica
+  0.55  Q46772     place                    Kerguelen Land (2)                              Kerguelen Islands — archipelago in the southern Indian Ocean, and one of the districts of the Fren
+  0.74  Q380307    place        1763–       Labrador (2)                                    Labrador — region in the province of Newfoundland and Labrador, Canada
+  0.77  Q3131471   person       1802–1871   Lecoq (2)                                       Henri Lecoq — French botanist (1802-1871)
+  0.55  Q867447    null         1788–       Linnean Society (2)                             Linnean Society of London — learned society for the study and dissemination of taxonomy and natura
+  0.52  Q937429    person       1798–1875   Logan (2)                                       William Edmond Logan — British-Canadian geologist (1798–1875)
+  0.64  Q938919    person       1802–1874   Lowe (2)                                        Richard Thomas Lowe — British botanist, ichthyologist, malacologist and cleric (1802-1874)
+  0.71  Q13526     person       1766–1834   Malthus (2)                                     Thomas Robert Malthus — British political economist (1766–1834)
+  0.62  Q1497      place                    Mississippi (2)                                 Mississippi River — primary river of the largest drainage basin in the United States
+  0.66  Q63158027  polity       1789–1925   Persia (2)                                      Qajar Iran — country in Western Asia (1789–1925)
+  0.63  Q35827     place                    Plata (2)                                       Río de la Plata — estuary formed by the confluence of the Uruguay River and the Paraná River on th
+  0.62  Q298933    person       1840–1897   Professor Cope (2)                              Edward Drinker Cope — American paleontologist, geologist, and biologist (1840–1897)
+  0.59  Q908116    person       1801–1880   Professor Miller (2)                            William Hallowes Miller — Welsh mineralogist & crystallographer (1801–1880)
+  0.58  Q506810    person       1814–1891   Professor Ramsay (2)                            Andrew Ramsay — Scottish geologist (1814-1891)
+  0.55  Q116261    person       1825–1895   Professor Rütimeyer (2) + Rütimeyer             Ludwig Ruetimeyer — Swiss zoologist (1825-1895)
+  0.62  Q76465     person       1834–1914   Professor Weismann (2)                          August Weismann — German evolutionary biologist (1834-1914)
+  0.57  Q1686512   person       1814–1874   Professor Wyman (2)                             Jeffries Wyman — American physician and natural scientist (1814-1874)
+  0.79  Q3407794   person       1808–1885   Prosper Lucas (2)                               Prosper Lucas — French psychiatrist (1808–1885)
+  0.65  Q545944    person       1787–1865   Richardson (2)                                  John Richardson — Scottish naval surgeon, naturalist and arctic explorer (1787–1865)
+  0.89  Q8678      place        1565–       Rio de Janeiro (2)                              Rio de Janeiro — city of Rio de Janeiro state, Brazil
+  0.57  Q2871651   person       1763–1851   Sagaret (2)                                     Augustin Sageret — French botanist (1763-1851)
+  0.71  Q933058    person       1835–1898   Salvin (2)                                      Osbert Salvin — English naturalist (1835–1898)
+  0.80  Q21195     place                    Scandinavia (2)                                 Scandinavia — region in Northern Europe
+  0.53  Q350891    person       1785–1873   Sedgwick (2)                                    Adam Sedgwick — English geologist (1785–1873)
+  0.78  Q23105     polity                   Staffordshire (2)                               Staffordshire — ceremonial county in England
+  0.58  Q3593416   place                    Tasmania (2)                                    Tasmania — island of Australia (for the state of Australia consisting of this island and nearby is
+  0.64  Q3568435   person       1816–1912   Tegetmeier (2)                                  William Bernhardt Tegetmeier — British naturalist (1816–1912)
+  0.51  Q1556688   person       1817–1875   Thuret (2)                                      Gustave Thuret — French diplomat and botanist (1817-1875)
+  0.50  Q4102225   person       1829–1907   Wagner (2)                                      Nikolai Wagner — Russian zoologist (1829-1907)
+  0.60  Q8597      person       1542–1605   Akber Khan (1)                                  Akbar — the third and greatest Mughal emperor from 1556 to 1605
+  0.49  Q122968    person       1835–1910   Alexander (1)                                   Alexander Agassiz — Swiss-American zoologist and engineer (1835-1910)
+  0.77  Q123807    person       1806–1893   Alphonse de Candolle (1)                        Alphonse Pyramus de Candolle — Swiss botanist (1806-1893)
+  0.51  Q16389282  work         1837–       Amaryllidaceæ (1)                               Amaryllidaceae; Preceded by an Attempt to Arrange the Monocotyledonous Orders — book by William He
+  0.67  Q3783      place                    Amazon (1)                                      Amazon River — river in South America
+  0.45  Q46197     polity                   Ascension (1)                                   Ascension Island — equatorial island in the Atlantic Ocean, a British overseas territory belonging
+  0.59  Q130135    place                    Atlas (1)                                       Atlas Mountains — North African mountain range
+  0.63  Q549729    person       1808–1895   Babington (1)                                   Charles Cardale Babington — English botanist and archaeologist (1808-1895)
+  0.61  Q37388     person       1561–1626   BACON (1)                                       Francis Bacon — English philosopher and statesman (1561–1626)
+  0.74  Q1071769   person       1796–1860   Baden Powell (1)                                Baden Powell — English mathematician (1796-1860)
+  0.49  Q376087    person       1821–1893   Baker (1)                                       Samuel Baker — British explorer, officer, naturalist, big game hunter, engineer, writer and abolit
+  0.49  Q662338    person       1803–1889   Berkeley (1)                                    Miles Joseph Berkeley — British botanist (1803-1889)
+  0.46  Q2742058   person       1813–1885   Birch (1)                                       Samuel Birch — British Egyptologist and antiquary (1813–1885)
+  0.73  Q243634    place                    Bonin Islands (1)                               Bonin Islands — North Pacific island group belonging to Japan
+  0.57  Q2137717   person       1803–1881   Borrow (1)                                      George Borrow — English author (1803–1881)
+  0.42  Q21502557  person       1814–1880   Bosquet (1)                                     Joseph A.H. Bosquet — Belgian paleontologist (1814-1880)
+  0.49  Q61610     person       1794–1881   Boue (1)                                        Ami Boué — Austrian geologist, physician and botanist (1794-1881)
+  0.60  Q5080337   person       1826–1890   Brace (1)                                       Charles Loring Brace — American philanthropist 1826-1890
+  0.63  Q155112    person       1829–1884   Brehm (1)                                       Alfred Brehm — German naturalist (1829-1884)
+  0.34  Q139945922 person       1822–1867   Brent (1)                                       Q139945922 — bird-fancier and author (1822–1867)
+  0.72  Q131491    place                    Brighton (1)                                    Brighton — part of Brighton & Hove, East Sussex, England
+  0.72  Q34640     place                    British Channel (1)                             English Channel — arm of the Atlantic Ocean that separates southern England from northern France
+  0.72  Q38272     place                    British Islands (1)                             British Isles — group of islands in northwest Europe
+  0.58  Q311276    person       1824–1880   Broca (1)                                       Paul Broca — French physician, anatomist and anthropologist (1824-1880)
+  0.75  Q725855    person       1817–1894   Brown-Sequard (1)                               Charles-Édouard Brown-Séquard — Mauritian physiologist and neurologist (1817–1894)
+  0.78  Q312389    person       1784–1856   Buckland (1)                                    William Buckland — English clergyman, geologist and palaeontologist (1784-1856)
+  0.63  Q215645    person       1776–1847   Burdach (1)                                     Karl Friedrich Burdach — German physiologist (1776-1847)
+  0.47  Q218322    person       1692–1752   BUTLER (1)                                      Joseph Butler — English bishop and philosopher (1692–1752)
+  0.51  Q190562    place                    Cameroon Mountains (1)                          Mount Cameroon — active volcano in Cameroon near the Gulf of Guinea
+  0.41  Q3593036   place                    Campbell (1)                                    Campbell Island / Motu Ihupuku — island in New Zealand
+  0.59  Q946721    place                    Cape Comorin (1)                                Cape Comorin — cape in Tamil Nadu, India
+  0.53  Q118350    place                    Caroline (1)                                    Caroline Islands — archipelago of tiny islands in the western Pacific Ocean, divided between the F
+  0.47  Q1235238   person       1813–1885   Carpenter (1)                                   William Benjamin Carpenter — English biologist (1813–1885)
+  0.61  Q952421    person       1802–1871   Cautley (1)                                     Proby Thomas Cautley — British palaeontologist (1802-1871)
+  0.43  Q115459    place                    Chatham (1)                                     Chatham Islands — remote group of inhabited islands in New Zealand
+  0.57  Q7173297   person       1801–1872   Clausen (1)                                     Peter Clausen — Danish natural history collector (1801–1872)
+  0.59  Q8006904   person       1775–1849   Clift (1)                                       William Clift — British naturalist
+  0.41  Q63106     person       1815–1891   Count Keyserling (1)                            Alexander Keyserling — Baltic German scientist (1815-1891)
+  0.43  Q7348142   person       1841–1918   Cunningham (1)                                  Robert Oliver Cunningham — British naturalist (1841-1918)
+  0.77  Q344661    person       1802–1857   D’Orbigny (1)                                   Alcide d'Orbigny — French scientist (1802–1857)
+  0.56  Q27923     place                    Desertas (1)                                    Desertas Islands — small Portuguese archipelago, part of Madeira archipelago
+  0.48  Q505402    person       1815–1852   Downing (1)                                     Andrew Jackson Downing — American horticulturist, nurseryman and landscape architect (1815 - 1852)
+  0.70  Q55030753  person       1798–1874   Elie de Beaumont (1)                            Jean Baptiste Armand Louis Léonée Elie de Beaumont — French geologist
+  0.58  Q3565753   person       1803–1887   Elliot (1)                                      Walter Elliot — naturalist (1803-1887)
+  0.77  Q234050    person       1731–1802   Erasmus Darwin (1)                              Erasmus Darwin — English physician (1731-1802)
+  0.75  Q729185    person       1809–1880   Eyton (1)                                       Thomas Campbell Eyton — English naturalist and ornithologist (1809–1880)
+  0.57  Q643160    place                    Farnham (1)                                     Farnham — town in Surrey, England, UK
+  0.57  Q467962    person       1773–1838   Frederick Cuvier (1)                            Frédéric Cuvier — French biologist (1773-1838)
+  0.59  Q2404423   person       1812–1849   Gardner (1)                                     George Gardner — British scientist (1812-1849)
+  0.77  Q327351    person       1823–1895   Gaston de Saporta (1)                           Gaston de Saporta — French palaeobotanist (1823-1895)
+  0.64  Q972830    person       1827–1908   Gaudry (1)                                      Jean Albert Gaudry — French scientist (1827–1908)
+  0.52  Q633167    person       1835–1924   Geikie (1)                                      Archibald Geikie — British geologist (1835–1924)
+  0.61  Q42190326  work         1866–       Generelle Morphologie (1)                       Generelle Morphologie der Organismen
+  0.79  Q9184      work         500 BC–     Genesis (1)                                     Book of Genesis — first book of the Bible
+  0.64  Q2959219   person       1773–1856   Girou de Buzareingues (1)                       Charles Girou de Buzareingues — French agronomist and physiologist
+  0.48  Q58068     person       1709–1755   Gmelin (1)                                      Johann Georg Gmelin — German and Russian scientist (1709-1755)
+  0.62  Q975562    person       1807–1880   Godron (1)                                      Dominique Alexandre Godron — French botanist (1807-1880)
+  0.71  Q443062    person       1810–1888   Gosse (1)                                       Philip Henry Gosse — English naturalist (1810-1888)
+  0.61  Q650667    place                    Guiana (1)                                      Guyanas — region in northeastern South America
+  0.76  Q213922    person       1822–1887   Haast (1)                                       Julius von Haast — German-born New Zealand geologist (1822-1887)
+  0.65  Q23204     polity                   Hampshire (1)                                   Hampshire — ceremonial county of England
+  0.46  Q3048714   person       1825–1891   Harcourt (1)                                    Edward William Harcourt — British politician
+  0.45  Q89073     person       1821–1891   Hartung (1)                                     Georg Hartung — pioneering German geologist (1821–1891)
+  0.46  Q715285    person       1745–1792   Hearne (1)                                      Samuel Hearne — British explorer
+  0.59  Q675726    person       1834–1907   Hector (1)                                      James Hector — Scottish born New Zealand geologist, naturalist, and surgeon (1834-1907)
+  0.45  Q34497     place                    Helena (1)                                      Saint Helena — island in the South Atlantic Ocean
+  0.62  Q70116     person       1835–1924   Hensen (1)                                      Victor Hensen — German zoologist (1835-1924)
+  0.60  Q92528     person       1792–1883   Heusinger (1)                                   Karl Friedrich Heusinger — German pathologist (1792–1883)
+  0.74  Q105603    person       1839–1904   Hilgendorf (1)                                  Franz Martin Hilgendorf — German zoologist and paleontologist (1839–1904)
+  0.55  Q215935    person       1824–1877   Hofmeister (1)                                  Wilhelm Hofmeister — German botanist (1824-1877)
+  0.47  Q505981    person       1728–1793   Hunter (1)                                      John Hunter — Scottish surgeon (1728-1793)
+  0.85  Q1204      polity       1818–       Illinois (1)                                    Illinois — state of the United States of America
+  0.84  Q1546      polity       1846–       Iowa (1)                                        Iowa — state of the United States of America
+  0.78  Q14278     person       1792–1871   John Herschel (1)                               John Frederick William Herschel — English polymath, mathematician, astronomer, chemist, inventor a
+  0.48  Q1378365   person       1804–1871   Johnston (1)                                    Alexander Keith Johnston — Scottish geographer (1804–1871)
+  0.42  Q131915214 person       1828–1888   Jones (1)                                       John Matthew Jones — British naturalist (1828-1888)
+  0.57  Q156325    place                    Juan Fernandez (1)                              Juan Fernández Islands — South Pacific Ocean island group, off the coast of Chile
+  0.44  Q1706597   person       1811–1869   Jukes (1)                                       Joseph Jukes — British geologist (1811–1869)
+  0.62  Q544651    person       1759–1850   Kirby (1)                                       William Kirby — British entomologist (1759-1850)
+  0.63  Q313363    person       1756–1825   Lacepede (1)                                    Bernard Germain de Lacépède — French naturalist (1756-1825)
+  0.61  Q939416    null         1823–       Lancet (1)                                      The Lancet — peer-reviewed general medical journal
+  0.62  Q99784     person       1835–1905   Landois (1)                                     Hermann Landois — German zoologist (1835–1905)
+  0.50  Q249412    person       1723–1789   Le Roy (1)                                      Charles-Georges Le Roy — French encyclopedist (1723-1789)
+  0.53  Q48373     person       1813–1873   Livingstone (1)                                 David Livingstone — Scottish missionary and explorer (1813-1873)
+  0.34  Q18911944  person       1819–1894   Lockwood (1)                                    Q18911944 — American naturalist
+  0.37  Q5538590   person       1761–1827   Lord Morton (1)                                 George Douglas, 16th Earl of Morton — British politician (1761-1827)
+  0.47  Q18819532  person       1765–1819   Lord Somerville (1)                             John Southey Somerville, 15th  Lord Somerville — agriculturist
+  0.40  Q386213    person       1782–1845   Lord Spencer (1)                                John Spencer, 3rd Earl Spencer — British politician (1782-1845)
+  0.48  Q723809    person       1801–1880   Lund (1)                                        Peter Wilhelm Lund — Danish scientist (1801-1880)
+  0.48  Q1237875   person       1792–1865   Macleay (1)                                     William Sharp Macleay — British civil servant and entomologist, active in Cuba and New South Wales
+  0.57  Q2666855   null                     Mammoth Cave (1)                                Mammoth Cave — cave system in Kentucky, United States of America
+  0.52  Q153732    place                    Marianne Archipelagoes (1)                      Mariana Islands — archipelago in western North Pacific Ocean
+  0.46  Q2139341   person       1798–1864   Martin (1)                                      William Charles Linnaeus Martin — British scientist
+  0.49  Q280250    person       1811–1868   Matteucci (1)                                   Carlo Matteucci — Italian politician and physicist (1811–1868)
+  0.49  Q164374    person       1698–1759   Maupertuis (1)                                  Pierre-Louis Moreau de Maupertuis — French mathematician, philosopher and man of letters
+  0.42  Q18060790  person       1828–1889   McDonnell (1)                                   Robert McDonnell — Irish surgeon
+  0.78  Q577711    polity       1284–1974   Merionethshire (1)                              Merionethshire — historic county of Wales
+  0.46  Q445843    person       1765–1842   Mons (1)                                        Jean-Baptiste Van Mons — Belgian chemist (1765–1842)
+  0.75  Q55068622  person       1804–1863   Moquin-Tandon (1)                               Alfred Moquin-Tandon — French naturalist (1804-1863)
+  0.79  Q68757     person       1813–1887   Moritz Wagner (1)                               Moritz Wagner — German naturalist (1813-1887)
+  0.67  Q254       person       1756–1791   Mozart (1)                                      Wolfgang Amadeus Mozart — Austrian composer of the Classical period (1756–1791)
+  0.70  Q11865835  person       1832–1925   Murie (1)                                       James Murie — Scottish born physician and naturalist (1832–1925)
+  0.42  Q1301901   null         1843–1910   Natal (1)                                       Colony of Natal — British colony from 1843 to 1910
+  0.72  Q92106     person       1809–1879   Nathusius (1)                                   Hermann von Nathusius — German zoologist and animal breeder (1809-1879)
+  0.50  Q10094     place                    Neilgherrie Mountains (1)                       Nilgiri Mountains — mountain range in Tamil Nadu, South India
+  0.52  Q935       person       1642–1727   Newton (1)                                      Isaac Newton — English mathematician and physicist (1642–1727)
+  0.60  Q214907    person       1845–1902   Nitsche (1)                                     Hinrich Nitsche — German zoologist (1845–1902)
+  0.51  Q8437343   place                    Norfolk Island (1)                              Norfolk Island — main island in the group of islands comprising the Australian external territory 
+  0.53  Q7054291   null                     North British Review (1)                        North British Review
+  0.74  Q4069      place                    North Cape (1)                                  North Cape — cape on the island of Magerøya in Northern Norway
+  0.66  Q1058785   place                    Northern India (1)                              North India — group of Northern Indian states
+  0.84  Q1952      place        1867–       Nova Scotia (1)                                 Nova Scotia — province of Canada
+  0.76  Q55069834  person       1779–1851   Oken (1)                                        Lorenz Oken — German naturalist (1779-1851)
+  0.45  Q21288679  place                    Organ Mountains (1)                             Serra dos Órgãos — mountain range in the state of Rio de Janeiro, Brazil
+  0.48  Q631304    person       1812–1883   Pacini (1)                                      Filippo Pacini — 19th-century Italian anatomist
+  0.47  Q433739    person       1743–1805   Paley (1)                                       William Paley — Christian apologist, natural theologian, utilitarian; (1743-1805)
+  0.75  Q704620    person       1794–1865   Pander (1)                                      Christian Heinrich Pander — Baltic German zoologist and palaeontologist (1794-1865)
+  0.60  Q927667    person       1844–1921   Perrier (1)                                     Edmond Perrier — French zoologist (1844-1921)
+  0.50  Q1051198   work                     Physicæ Auscultationes (1)                      Physics — treatise by Aristotle
+  0.63  Q966539    person       1755–1834   Poiret (1)                                      Jean Louis Marie Poiret — French botanist (1755-1834)
+  0.46  Q2375353   person       1833–1894   Pouchet (1)                                     Georges Pouchet — French naturalist and anatomist (1833-1894)
+  0.61  Q1436290   person       1812–1896   Prestwich (1)                                   Joseph Prestwich — British geologist and businessman (1812-1896)
+  0.42  Q62855     person       1805–1877   Professor Braun (1)                             Alexander Braun — German botanist and university teacher (1805–1877)
+  0.55  Q116148    person       1832–1871   Professor Claparède (1)                         René-Édouard Claparède — Swiss zoologist (1832-1871)
+  0.57  Q433721    person       1816–1879   Professor Gervais (1)                           Paul Gervais — French paleontologist and entomologist (1816-1879)
+  0.57  Q679861    person       1793–1874   Professor Grant (1)                             Robert Edmond Grant — British anatomist and zoologist (1793-1874)
+  0.60  Q48246     person       1834–1919   Professor Haeckel (1)                           Ernst Haeckel — German zoologist (1834-1919)
+  0.54  Q980187    person       1812–1880   Professor Haldeman (1)                          Samuel Stehman Haldeman — American naturalist and philologist (1812–1880)
+  0.57  Q703925    person       1796–1861   Professor Henslow (1)                           John Stevens Henslow — British botanist, priest and geologist (1796-1861)
+  0.58  Q77231     person       1810–1884   Professor Lepsius (1)                           Karl Richard Lepsius — German archaeologist, egyptologist and librarian (1810-1884)
+  0.57  Q1334862   person       1829–1907   Professor Newton (1)                            Alfred Newton — English zoologist and ornithologist (1829-1907)
+  0.61  Q700275    person       1810–1892   Quatrefages (1)                                 Armand de Quatrefages de Bréau — French biologist (1810–1892)
+  0.43  Q16944064  person       1822–1889   Radcliffe (1)                                   Charles Bland Radcliffe — English physician (1822–1889)
+  0.77  Q364857    person       1783–1840   Rafinesque (1)                                  Constantine Samuel Rafinesque — French naturalist (1783-1840)
+  0.73  Q640494    person       1755–1827   Ramond (1)                                      Louis Ramond de Carbonnières — French mountaineer, geologist, botanist (1755-1827)
+  0.61  Q122581    person       1795–1832   Rengger (1)                                     Johann Rudolf Rengger — Swiss zoologist (1795-1832)
+  0.55  Q6107276   null         1829–1974   Revue Horticole (1)                             Revue Horticole — Paris: Librairie agricole de la maison rustique, 1829-1974.
+  0.76  Q5463      place                    Rocky Mountains (1)                             Rocky Mountains — major mountain range in western North America
+  0.44  Q5720192   person       1808–1866   Rogers (1)                                      Henry Darwin Rogers — United States geologist (1808-1866)
+  0.74  Q123885    organisation 1660–       Royal Society (1)                               Royal Society of London — English learned society for science
+  0.50  Q65860     person       1805–1864   Rudolph Wagner (1)                              Rudolf Wagner — German scientist (1805–1864)
+  0.72  Q5394460   person       1825–1897   Salter (1)                                      Samuel James Augustus Salter — English dentist and naturalist (1825-1897)
+  0.61  Q67115     person       1816–1893   Schaaffhausen (1)                               Hermann Schaaffhausen — German anatomist (1816–1893)
+  0.74  Q1612559   person       1814–1864   Schacht (1)                                     Hermann Schacht — German botanist (1814–1864)
+  0.49  Q60725     person       1804–1884   Schlegel (1)                                    Hermann Schlegel — German ornithologist and herpetologist (1804-1884)
+  0.44  Q7528054   person       1767–1846   Sebright (1)                                    Sir John Sebright, 7th Baronet — English politician and agricultural innovator
+  0.48  Q64899     person       1825–1871   Seemann (1)                                     Berthold Carl Seemann — German botanist (1825–1871)
+  0.76  Q3960459   polity       1642–1975   Sikkim (1)                                      Kingdom of Sikkim — former kingdom, corresponding to the current Indian state
+  0.64  Q2620894   person       1839–1904   Smitt (1)                                       Fredrik Adam Smitt — Swedish zoologist (1839-1904)
+  0.50  Q572949    place                    Solenhofen (1)                                  Solnhofen — municipality of Germany
+  0.42  Q148966    place                    Solomon (1)                                     Solomon Islands — archipelago in the South Pacific
+  0.65  Q7354      null                     Southern Ocean (1)                              Southern Ocean — ocean around Antarctica
+  0.63  Q701104    person       1813–1897   Steenstrup (1)                                  Japetus Steenstrup — Danish zoologist (1813–1897)
+  0.52  Q48365     place                    Straits of Magellan (1)                         Strait of Magellan — body of water in Chile connecting Atlantic and Pacific Oceans
+  0.75  Q1387751   person       1811–1853   Strickland (1)                                  Hugh Edwin Strickland — British geologist and zoologist (1811-1853)
+  0.46  Q843488    person       1845–1899   Tait (1)                                        Lawson Tait — British gynaecologist and antivivisectionist (1845–1899)
+  0.74  Q2332119   person       1793–1848   Tausch (1)                                      Ignaz Friedrich Tausch — Bohemian botanist (1793-1848)
+  0.78  Q31621     person       1778–1858   Temminck (1)                                    Coenraad Jacob Temminck — Dutch aristocrat and zoologist (1778–1858)
+  0.73  Q523100    person       1746–1824   Thouin (1)                                      André Thouin — French botanist (1746-1824)
+  0.75  Q2656749   person       1812–1882   Thwaites (1)                                    George Henry Kendrick Thwaites — English botanist and entomologist (1812–1882)
+  0.69  Q647141    person       1823–1904   Tomes (1)                                       Robert Fisher Tomes — English zoologist (1823-1904)
+  0.61  Q2275693   person       1840–1912   Traquair (1)                                    Ramsay Traquair — Scottish palaeoichthyologist (1840-1912)
+  0.60  Q23071977  person       1817–1902   Trautschold (1)                                 Hermann Trautschold — German-Russian geologist and paleontologist (1817-1902)
+  0.60  Q932702    person       1840–1916   Trimen (1)                                      Roland Trimen — British entomologist (1840-1916)
+  0.69  Q78805     person       1800–1870   Unger (1)                                       Franz Unger — Austrian botanist and paleontologist (1800-1870)
+  0.45  Q35600     place                    Ural (1)                                        Ural Mountains — mountain range in Eurasia
+  0.66  Q340257    person       1794–1865   Valenciennes (1)                                Achille Valenciennes — French zoologist, ichthyologist, and malacologist (1794–1865)
+  0.40  Q274483    person       1805–1873   Verneuil (1)                                    Édouard de Verneuil — French paleontologist (1805-1873)
+  0.69  Q1814215   work         1844–       Vestiges of Creation (1)                        Vestiges of the Natural History of Creation — essay by Robert Chambers
+  0.67  Q76432     person       1821–1902   Virchow (1)                                     Rudolf Virchow — German doctor, anthropologist, public health activist, pathologist, prehistorian,
+  0.43  Q2389513   place                    Viti Archipelago (1)                            Fijian Archipelago — archipelago in the Pacific Ocean
+  0.72  Q55021352  person       1774–1853   Von Buch (1)                                    Christian Leopold von Buch — German geologist (1774-1853)
+  0.67  Q96667     person       1777–1855   Von Eschwege (1)                                Wilhelm Ludwig von Eschwege — German geologist and geographer
+  0.68  Q21392043  person       1838–1911   Weale (1)                                       James Philip Mansel Weale — writer, farmer and botanist (1838-1911)
+  0.65  Q333922    person       1794–1866   WHEWELL (1)                                     William Whewell — English philosopher and historian of science (1794–1866)
+  0.61  Q1341310   person       1836–1925   Whitaker (1)                                    William Whitaker — British geologist (1836-1925)
+  0.56  Q1556007   place                    White Mountains (1)                             White Mountains — subrange of the Appalachian Mountains in New Hampshire and Maine, United States
+  0.67  Q5546435   person       1813–1865   Windsor Earl (1)                                George Windsor Earl — British ethnographer (1813–1865)
+  0.56  Q45096     person       1784–1856   Yarrel (1)                                      William Yarrell — English zoologist, naturalist and bookseller
+  0.38  Q270263    null         1828–       Zoological Gardens (1)                          London Zoo — world's oldest scientific zoo, in London, England
+  0.57  Q1980731   null         1794–       Zoonomia (1)                                    Zoonomia — medical work by Erasmus Darwin
+
+Review: not fed until a human flips them (overrides): 18
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.73  Q100       polity       1630–       America (26)                                    Boston — capital city of the U.S. state of Massachusetts and seat of Suffolk County
+        override (review): the continent or the two continents together: the lake’s Americas (Q828) has no "America" alias, and each of the 27 uses was not read here; the name is one word of its name; 1630–, in the era 1831–1872; 217 sitelinks; 26 mentions; next: Q18 South America
+  0.78  Q4502038   person       1867–1914   Huber (13)                                      Jacques Huber — Swiss-Brazilian botanist (1867–1914)
+        override (review): mixed: Pierre Huber on ants and his father François Huber on bees; not settled use by use; the name is one of its aliases; 1867–1914, in the era 1831–1872; 12 sitelinks; 13 mentions; next: Q548205 Hubert Robert; held: a one-word name for an item known to 12 sites
+  0.72  Q61390     person       1804–1863   Müller (7)                                      Salomon Müller — German naturalist (1804-1863)
+        override (review): mixed: Fritz Müller is tagged by his full name; c06-p35’s bare "Müller" is not settled; the name is one of its aliases; 1804–1863, in the era 1831–1872; 27 sitelinks; 7 mentions; next: Q61366 Philipp Ludwig Statius Müller; held: Q61366 Philipp Ludwig Statius Müller is close behind; a one-word name for an item known to 27 sites
+  0.61  Q166646    person       1866–1937   Ramsay (5)                                      Ramsay MacDonald — British prime minister in 1924 and 1929 to 1935 (1866–1937)
+        override (review): mixed: Edward Pierson Ramsay on Australian cuckoos (chapter 8) and Andrew Ramsay the geologist (chapter 10); "Professor Ramsay" is tagged whole; the name is one word of its name; 1866–1937, in the era 1831–1872; 78 sitelinks; 5 mentions; next: Q560792 Allan Ramsay; held: Q560792 Allan Ramsay is close behind
+  0.66  Q2173029   place                    Woodward (4)                                    Woodward — city in Oklahoma, United States
+        override (review): mixed or unsettled: "Bronn and Woodward" (Samuel Pickworth Woodward, the Manual of the Mollusca) and "discovered by Mr. Woodward in the upper chalk" (Samuel Pickworth or Henry Woodward); the name is its label; undated; 44 sitelinks; 4 mentions; next: Q2231974 Woodward; held: Q2231974 Woodward is close behind
+  0.73  Q4526612   place                    Ceylon (3)                                      Sri Lanka — main island in the nation of Sri Lanka
+        override (review): the lake tags Ceylon already; these are the uses inside untagged spans; the name is one of its aliases; undated; 21 sitelinks; 3 mentions; no other candidate; held: a one-word name for an item known to 21 sites
+  0.60  Q1048209   place                    Charles Island (3)                              Floreana Island — Island in Ecuador's Galapagos Archipelago
+        override: Floreana Island is right here (c13-p26), but its Wikidata alias "Charles" would tag every bare Charles of the shelf (93 in the Decline and Fall, the Prince and On War, in a dry re-tag of 11 December 2026): held until the alias is dropped (but the shelf leaves it out of this book); the name is one of its aliases; undated; 33 sitelinks; 3 mentions; next: Q1062516 Española Island; noted: Q1062516 Española Island is close behind
+  0.70  Q521190    person       1805–1861   Geoffroy (3)                                    Isidore Geoffroy Saint-Hilaire — French zoologist (1805-1861)
+        override (review): mixed: Isidore ("Isid. Geoffroy") and Étienne ("The elder Geoffroy and Goethe", "Geoffroy seems to have relied"); full names are tagged whole; the name is one of its aliases; 1805–1861, in the era 1831–1872; 30 sitelinks; 3 mentions; next: Q192428 Étienne Geoffroy Saint-Hilaire; held: a one-word name for an item known to 30 sites; the book's longer names give "Geoffroy" to Q192428 Étienne Geoffroy Saint-Hilaire (Geoffroy Saint-Hilaire) and Q521190 Isidore Geoffroy Saint-Hilaire (Isidore Geoffroy Saint-Hilaire, Isidore Geoffroy St)
+  0.41  Q10780     place                    Grimm (2)                                       Grimma — town in the Free State of Saxony, Germany
+        override (review): "Grimm has shown that another fly, a Chironomus" (Oscar von Grimm, 1845–1921): the only item found has no description or dates; only the start of its name matches; undated; 60 sitelinks; 2 mentions; next: Q2218363 Samuel Hieronymus Grimm; held: only the start of its name matches; Q2218363 Samuel Hieronymus Grimm is close behind
+  0.72  Q52996     polity       1841–       Marshall (2)                                    Marshall — small city and county seat of Harrison County, Texas, United States
+        override (review): "the great agriculturist Marshall": William Marshall (1745–1818), not found among the items; the name is its label; 1841–, in the era 1831–1872; 55 sitelinks; 2 mentions; next: Q2195634 Marshall; held: Q2195634 Marshall is close behind
+  0.70  Q482822    place        1848–       Murray (2)                                      Murray — city in Salt Lake County, Utah, United States
+        override (review): two men: "the Hon. C. Murray from Persia" (Charles Augustus Murray) and "Mr. Murray observes" on cave beetles (Andrew Murray the entomologist, not found); the name is its label; 1848–, in the era 1831–1872; 45 sitelinks; 2 mentions; next: Q984364 Murray; held: Q984364 Murray is close behind
+  0.61  Q1035      person       1809–1882   Darwin (1)                                      Charles Darwin — English naturalist and biologist (1809–1882)
+        override (review): mixed: Dr. Erasmus Darwin (c00-n11, twice) and "Mr. Darwin’s theory" (Charles Darwin, quoted, c07-p29); shelf decisions tag "Dr. Darwin" and "Mr. Darwin"; the name is one word of its name; 1809–1882, in the era 1831–1872; 279 sitelinks; 1 mention; next: Q234050 Erasmus Darwin
+  0.45  Q43512     place                    Godwin-Austen (1)                               K2 — 2nd-highest mountain on Earth
+        override (review): "I fully agree with Mr. Godwin-Austen": Robert Godwin-Austen the geologist (1808–1884), whose item was not found; Henry Haversham is his son; the name is one word of its name; undated; 111 sitelinks; 1 mention; next: Q948618 Henry Haversham Godwin-Austen; held: Q948618 Henry Haversham Godwin-Austen is close behind
+  0.67  Q2723190   person       1780–1849   Hicks (1)                                       Edward Hicks — American artist (1780-1849)
+        override (review): "Mr Hicks has found South Wales beds rich in trilobites": Henry Hicks (1837–1899), not found; the name is one of its aliases; 1780–1849, in the era 1831–1872; 23 sitelinks; 1 mention; next: Q1507303 George Elgar Hicks; held: a one-word name for an item known to 23 sites
+  0.67  Q133063    person       1020–1085   Hildebrand (1)                                  Gregory VII — Pope of the Catholic Church from 1073 to 1085
+        override (review): "Hildebrand and others have shown": Friedrich Hildebrand the botanist (1835–1915), not found; the run picked Pope Gregory VII; the name is one of its aliases; 1020–1085, before the era; 91 sitelinks; 1 mention; next: Q537100 Nicolaas Beets
+  0.44  Q270658    person       1593–1678   Jourdain (1)                                    Jacob Jordaens — Flemish painter, draftsman and designer of prints and tapestries (1593–1678)
+        override (review): "according to M. Jourdain": not settled; only the start of its name matches; 1593–1678, before the era; 44 sitelinks; 1 mention; next: Q1707904 Roger Jourdain; held: only the start of its name matches; Q1707904 Roger Jourdain is close behind
+  0.70  Q16801520  person       1856–1927   Martens (1)                                     Willy Martens — Dutch artist and museum director (1856–1927)
+        override (review): "M. Martens tried similar ones": Charles Martins or a Martens, not settled; the name is one of its aliases; 1856–1927, in the era 1831–1872; 2 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 2 sites
+  0.54  Q21521750  person       1804–1870   Morren (1)                                      Auguste Morren — botanist (1804-1870)
+        override (review): "Morren found in several species of Oxalis": Charles or Édouard Morren, not settled; the name is one of its aliases; 1804–1870, in the era 1831–1872; 1 sitelinks; 1 mention; next: Q68940 Morrens; held: Q68940 Morrens is close behind; a one-word name for an item known to 1 sites
+
+Book-only names: 108, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Hooker": 'Q157501', // Joseph Dalton Hooker (in the shelf)
+  "Lyell": 'Q5333', // Charles Lyell
+  "Madeira": 'Q30188', // Madeira Island (in the shelf)
+  "Forbes": 'Q1248394', // Edward Forbes (in the shelf)
+  "Watson": 'Q1616636', // Hewett Watson (in the shelf)
+  "Cordillera": 'Q5456', // Andes (in the shelf)
+  "Falconer": 'Q223013', // Hugh Falconer (in the shelf)
+  "Herbert": 'Q954928', // William Herbert (in the shelf)
+  "Smith": 'Q1375075', // Frederick Smith (entomologist) (in the shelf)
+  "Günther": 'Q57514', // Albert Günther (in the shelf)
+  "Fuegia": 'Q82601', // Tierra del Fuego (in the shelf)
+  "Hudson": 'Q1359140', // William Henry Hudson (in the shelf)
+  "Matthew": 'Q3345956', // Patrick Matthew (in the shelf)
+  "Matthews": 'Q3345956', // Patrick Matthew (in the shelf)
+  "Busk": 'Q605320', // George Busk (in the shelf)
+  "Crüger": 'Q20987271', // Hermann Crüger (in the shelf)
+  "Knight": 'Q940986', // Thomas Andrew Knight (in the shelf)
+  "Bakewell": 'Q3499315', // Robert Bakewell (in the shelf)
+  "Dana": 'Q315366', // James Dwight Dana (in the shelf)
+  "Fabre": 'Q313348', // Jean-Henri Fabre (in the shelf)
+  "Geoffroy Saint-Hilaire": 'Q192428', // Étienne Geoffroy Saint-Hilaire (in the shelf)
+  "Jussieu": 'Q377094', // Adrien-Henri de Jussieu (in the shelf)
+  "Lewes": 'Q1275943', // George Henry Lewes (in the shelf)
+  "Thompson": 'Q122701', // William Thomson, 1st Baron Kelvin (in the shelf)
+  "Wells": 'Q3180413', // William Charles Wells (in the shelf)
+  "Westwood": 'Q1236294', // John Obadiah Westwood (in the shelf)
+  "Andaman": 'Q186233', // Andaman Islands (in the shelf)
+  "Auckland": 'Q326951', // Auckland Islands (in the shelf)
+  "Beagle": 'Q35926', // HMS Beagle (in the shelf)
+  "Clarke": 'Q8005870', // William Branwhite Clarke (in the shelf)
+  "Dalton": 'Q67413', // Eduard Joseph d'Alton (in the shelf)
+  "Freke": 'Q22018662', // Henry Freke (in the shelf)
+  "Hopkins": 'Q983369', // William Hopkins (in the shelf)
+  "Logan": 'Q937429', // William Edmond Logan (in the shelf)
+  "Mississippi": 'Q1497', // Mississippi River (in the shelf)
+  "Plata": 'Q35827', // Río de la Plata (in the shelf)
+  "Sedgwick": 'Q350891', // Adam Sedgwick (in the shelf)
+  "Tasmania": 'Q3593416', // Tasmania (in the shelf)
+  "Thuret": 'Q1556688', // Gustave Thuret (in the shelf)
+  "Wagner": 'Q4102225', // Nikolai Wagner (in the shelf)
+  "Amazon": 'Q3783', // Amazon River (in the shelf)
+  "Ascension": 'Q46197', // Ascension Island (in the shelf)
+  "Atlas": 'Q130135', // Atlas Mountains (in the shelf)
+  "Babington": 'Q549729', // Charles Cardale Babington (in the shelf)
+  "BACON": 'Q37388', // Francis Bacon (in the shelf)
+  "Baker": 'Q376087', // Samuel Baker (in the shelf)
+  "Berkeley": 'Q662338', // Miles Joseph Berkeley (in the shelf)
+  "Birch": 'Q2742058', // Samuel Birch (in the shelf)
+  "Borrow": 'Q2137717', // George Borrow (in the shelf)
+  "Bosquet": 'Q21502557', // Joseph A.H. Bosquet (in the shelf)
+  "Boue": 'Q61610', // Ami Boué (in the shelf)
+  "Brace": 'Q5080337', // Charles Loring Brace (in the shelf)
+  "Brent": 'Q139945922', // Q139945922 (in the shelf)
+  "Broca": 'Q311276', // Paul Broca (in the shelf)
+  "Campbell": 'Q3593036', // Campbell Island / Motu Ihupuku (in the shelf)
+  "Caroline": 'Q118350', // Caroline Islands (in the shelf)
+  "Carpenter": 'Q1235238', // William Benjamin Carpenter (in the shelf)
+  "Cautley": 'Q952421', // Proby Thomas Cautley (in the shelf)
+  "Chatham": 'Q115459', // Chatham Islands (in the shelf)
+  "Clift": 'Q8006904', // William Clift (in the shelf)
+  "Cunningham": 'Q7348142', // Robert Oliver Cunningham (in the shelf)
+  "Downing": 'Q505402', // Andrew Jackson Downing (in the shelf)
+  "Farnham": 'Q643160', // Farnham (in the shelf)
+  "Geikie": 'Q633167', // Archibald Geikie (in the shelf)
+  "Gmelin": 'Q58068', // Johann Georg Gmelin (in the shelf)
+  "Harcourt": 'Q3048714', // Edward William Harcourt (in the shelf)
+  "Hartung": 'Q89073', // Georg Hartung (in the shelf)
+  "Hearne": 'Q715285', // Samuel Hearne (in the shelf)
+  "Helena": 'Q34497', // Saint Helena (in the shelf)
+  "Hensen": 'Q70116', // Victor Hensen (in the shelf)
+  "Hofmeister": 'Q215935', // Wilhelm Hofmeister (in the shelf)
+  "Hunter": 'Q505981', // John Hunter (in the shelf)
+  "Johnston": 'Q1378365', // Alexander Keith Johnston (in the shelf)
+  "Jukes": 'Q1706597', // Joseph Jukes (in the shelf)
+  "Le Roy": 'Q249412', // Charles-Georges Le Roy (in the shelf)
+  "Livingstone": 'Q48373', // David Livingstone (in the shelf)
+  "Lockwood": 'Q18911944', // Q18911944 (in the shelf)
+  "Lord Morton": 'Q5538590', // George Douglas, 16th Earl of Morton (in the shelf)
+  "Lord Somerville": 'Q18819532', // John Southey Somerville, 15th  Lord Somerville (in the shelf)
+  "Lord Spencer": 'Q386213', // John Spencer, 3rd Earl Spencer (in the shelf)
+  "Lund": 'Q723809', // Peter Wilhelm Lund (in the shelf)
+  "Macleay": 'Q1237875', // William Sharp Macleay (in the shelf)
+  "Martin": 'Q2139341', // William Charles Linnaeus Martin (in the shelf)
+  "Matteucci": 'Q280250', // Carlo Matteucci (in the shelf)
+  "Maupertuis": 'Q164374', // Pierre-Louis Moreau de Maupertuis (in the shelf)
+  "McDonnell": 'Q18060790', // Robert McDonnell (in the shelf)
+  "Newton": 'Q935', // Isaac Newton (in the shelf)
+  "Pacini": 'Q631304', // Filippo Pacini (in the shelf)
+  "Paley": 'Q433739', // William Paley (in the shelf)
+  "Pouchet": 'Q2375353', // Georges Pouchet (in the shelf)
+  "Prestwich": 'Q1436290', // Joseph Prestwich (in the shelf)
+  "Radcliffe": 'Q16944064', // Charles Bland Radcliffe (in the shelf)
+  "Rogers": 'Q5720192', // Henry Darwin Rogers (in the shelf)
+  "Schlegel": 'Q60725', // Hermann Schlegel (in the shelf)
+  "Sebright": 'Q7528054', // Sir John Sebright, 7th Baronet (in the shelf)
+  "Seemann": 'Q64899', // Berthold Carl Seemann (in the shelf)
+  "Solomon": 'Q148966', // Solomon Islands (in the shelf)
+  "Tait": 'Q843488', // Lawson Tait (in the shelf)
+  "Traquair": 'Q2275693', // Ramsay Traquair (in the shelf)
+  "Ural": 'Q35600', // Ural Mountains (in the shelf)
+  "Verneuil": 'Q274483', // Édouard de Verneuil (in the shelf)
+  "Whitaker": 'Q1341310', // William Whitaker (in the shelf)
+  "Zoological Gardens": 'Q270263', // London Zoo (in the shelf)
+  None proposed for 5, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "Isidore Geoffroy St" (Q521190 Isidore Geoffroy Saint-Hilaire): Isidore Geoffroy Saint-Hilaire: "Isidore Geoffroy St. Hilaire’s great work"; the shelf decision tags "Geoffroy St. Hilaire"; the name stays the book’s (local) and no decision gives it back (shelf: false): shelf decisions tag the whole phrases
+    "Bory St" (Q1345319 Jean-Baptiste Bory de Saint-Vincent): Jean-Baptiste Bory de Saint-Vincent (1778–1846): "Bory St. Vincent, Burdach, Poiret and Fries"; the shelf decision tags "Bory St. Vincent"; the name stays the book’s (local) and no decision gives it back (shelf: false): shelf decisions tag the whole phrases
+    "Alexander" (Q122968 Alexander Agassiz): Alexander Agassiz (1835–1910): "Alexander Agassiz has seen an Echinus" (c07-p46) and "Mr. Agassiz" in c07-p47–49; not Alexander the Great the run picked; shelf decisions tag "Alexander Agassiz" and "Mr. Agassiz"; the name stays the book’s (local) and no decision gives it back (shelf: false): shelf decisions tag the whole phrases
+    "Jones" (Q131915214 John Matthew Jones): John Matthew Jones (1828–1888): "Mr. J.M. Jones’s admirable account of Bermuda"; the lake tags "J.M. Jones", his Wikidata alias, whole; the name stays the book’s (local) and no decision gives it back (shelf: false): shelf decisions tag the whole phrases
+    "Mons" (Q445843 Jean-Baptiste Van Mons): Jean-Baptiste Van Mons (1765–1842): "Van Mons, in his treatise on pears and apples"; the shelf decision tags "Van Mons"; the name stays the book’s (local) and no decision gives it back (shelf: false): shelf decisions tag the whole phrases
+
+Skipped by the overrides: 120
+  "European" (32) → Q46 Europe: an adjective or a people’s name, left as the earlier books leave them
+  "American" (30) → Q18 South America: an adjective or a people’s name, left as the earlier books leave them
+  "Cambrian" (24) → Q1028218 Cambrian Mountains: a geological period or system: the Master Index has no entry the tagger can reach, and no new mechanism is built
+  "Professor" (21) → Q283111 Professor Moriarty: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Australian" (15) → Q1429325 flora of Australia: an adjective or a people’s name, left as the earlier books leave them
+  "English" (15) → Q34640 English Channel: an adjective or a people’s name, left as the earlier books leave them
+  "Summary" (14) → Q51521123 Précis des caractères génériques des insectes, disposés dans un ordre naturel: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Alph" (12) → Q188697 Alphonse de Lamartine: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "British" (12) → Q1973 British Columbia: an adjective or a people’s name, left as the earlier books leave them
+  "Silurian" (12) → Q42195600 The Silurian System: a geological period or system: the Master Index has no entry the tagger can reach, and no new mechanism is built
+  "Hilaire" (9) → Q46373 Edgar Degas: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Indian" (8) → Q1415 Indiana: an adjective or a people’s name, left as the earlier books leave them
+  "Rev" (7) → Q1770 Tallinn: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "St" (7) → Q656 Saint Petersburg: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "African" (5) → Q15 Africa: an adjective or a people’s name, left as the earlier books leave them
+  "South American" (5) → Q18 South America: an adjective or a people’s name, left as the earlier books leave them
+  "Egyptian" (4) → Q173959 Al-Azhar University: an adjective or a people’s name, left as the earlier books leave them
+  "God" (4) → Q302 Jesus Christ: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Hon" (4) → Q783 Honduras: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "North American" (4) → Q49 North America: an adjective or a people’s name, left as the earlier books leave them
+  "Chinese" (3) → Q8733 Qing dynasty: an adjective or a people’s name, left as the earlier books leave them
+  "Gallus" (3) → Q180936 Saint Gall: a taxon
+  "Laurentian" (3) → Q856419 Biblioteca Medicea Laurenziana: a geological period or system: the Master Index has no entry the tagger can reach, and no new mechanism is built
+  "Swedish" (3) → Q34 Sweden: an adjective or a people’s name, left as the earlier books leave them
+  "Zealand" (3) → Q705 Zeeland: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Amazons" (2) → Q177567 Amazon rainforest: the river inside a title, Bates’s “Naturalist on the Amazons”: a work is tagged only by its whole title
+  "Asiatic" (2) → Q51614 Anatolia: an adjective or a people’s name, left as the earlier books leave them
+  "Aug" (2) → Q84 London: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "August" (2) → Q84 London: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Belgian" (2) → Q1095 Limburg: an adjective or a people’s name, left as the earlier books leave them
+  "Columba" (2) → Q236326 Columba: a taxon
+  "Dutch" (2) → Q115148 Dutchess County: an adjective or a people’s name, left as the earlier books leave them
+  "Essays" (2) → Q624852 Essays: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Fuci" (2) → Q914789 Fucine Lake: a taxon
+  "Générale" (2) → Q1512800 Société Générale de Belgique: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Hereford" (2) → Q204720 Hereford: a taxon (a breed named after a place, not the place)
+  "Jacobin" (2) → Q179885 Jacobins: a taxon (a breed named after a place, not the place)
+  "John" (2) → Q44015 John the Apostle: "Mr. St. John", on cats bringing home game: Charles St John is not found, and the run picked the apostle
+  "Messrs" (2) → Q911673 Longman: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Pierce" (2) → Q156459 Pierce County: "Mr. Pierce" (or "Pierce") is a breeder or correspondent the sentence does not settle further, and the run’s pick is a place or another man
+  "Romans" (2) → Q48203 Epistle to the Romans: an adjective or a people’s name, left as the earlier books leave them
+  "Thylacinus" (2) → Q31621 Coenraad Jacob Temminck: a taxon
+  "Vincent" (2) → Q5582 Vincent van Gogh: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Adolf Müller" (1) → Q363465 Adolf Müller: Adolf Müller the ornithologist, on the cuckoo: not the actor the run picked, and no item of him found
+  "Ægyptian" (1) → Q111636431 Aegyptian princess with maids: an adjective or a people’s name, left as the earlier books leave them
+  "An Account" (1) → Q813031 Kojiki: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Anat" (1) → Q42443 Anatole France: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Ancylus" (1) → Q282927 Ancylus Lake: a taxon
+  "Andean" (1) → Q118574 Altiplano: an adjective or a people’s name, left as the earlier books leave them
+  "Arabian" (1) → Q23406 Red Sea: an adjective or a people’s name, left as the earlier books leave them
+  "Arabs" (1) → Q143487 Arab world: a taxon
+  "Australian Flora" (1) → Q1429325 flora of Australia: inside a title, Hooker’s “Introduction to the Australian Flora”: a work is tagged only by its whole title
+  "Aylesbury" (1) → Q213474 Aylesbury: a taxon (a breed named after a place, not the place)
+  "Blenheim" (1) → Q883831 Blenheim: a taxon (a breed named after a place, not the place)
+  "Bos" (1) → Q100 Boston: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Bot" (1) → Q46395 British Overseas Territories: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Brazilian" (1) → Q177567 Amazon rainforest: an adjective or a people’s name, left as the earlier books leave them
+  "Bruxelles" (1) → Q239 Brussels: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Buckley" (1) → Q2671603 Buckley: "Mr. Buckley" (or "Buckley") is a breeder or correspondent the sentence does not settle further, and the run’s pick is a place or another man
+  "Burgess" (1) → Q966035 Burgess: "Mr. Burgess" (or "Burgess") is a breeder or correspondent the sentence does not settle further, and the run’s pick is a place or another man
+  "Cambridge" (1) → Q350 Cambridge: "the county of Cambridge", which a shelf decision leaves untagged
+  "Ces" (1) → Q16506 České Budějovice: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Coccus" (1) → Q110606489 William Cock: a taxon
+  "Collins" (1) → Q2076243 Collins: "Mr. Collins" (or "Collins") is a breeder or correspondent the sentence does not settle further, and the run’s pick is a place or another man
+  "Craven" (1) → Q869556 Craven Arms: the Craven fault: not the town the run picked, and no item of the fault
+  "Dew" (1) → Q26712 DeWitt County: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Dorking" (1) → Q540333 Dorking: a taxon (a breed named after a place, not the place)
+  "Edwards" (1) → Q761949 William Henry Edwards: "Mr. W.W. Edwards" on the race-horse: no item found; the run picked another Edwards
+  "Egyptians" (1) → Q27882942 Egyptians 3,000 years ago: an adjective or a people’s name, left as the earlier books leave them
+  "Flemish" (1) → Q1950513 Royal Flemish Theatre: an adjective or a people’s name, left as the earlier books leave them
+  "French" (1) → Q30971 French Polynesia: an adjective or a people’s name, left as the earlier books leave them
+  "Fulmar" (1) → Q1393180 Fairey Fulmar: a taxon
+  "Géograph" (1) → Q82794 region: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Granting" (1) → Q22893751 Granting of the Constitution of the Duchy of Warsaw by Napoleon, 22 VII 1807.: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Hewitt" (1) → Q2060399 Hewitt: "Mr. Hewitt" (or "Hewitt") is a breeder or correspondent the sentence does not settle further, and the run’s pick is a place or another man
+  "Hippocampus" (1) → Q48360 hippocampus: a taxon
+  "His Majesty" (1) → Q62378 Tower of London: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Isid" (1) → Q521190 Isidore Geoffroy Saint-Hilaire: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Jerusalem" (1) → Q1218 Jerusalem: the Jerusalem artichoke, a plant, which a shelf decision leaves untagged; not the city the run picked
+  "King Charles" (1) → Q32500 Charles V, Holy Roman Emperor: a taxon (a breed named after a place, not the place)
+  "Leicester" (1) → Q83065 Leicester: a taxon (a breed named after a place, not the place)
+  "Ligurian" (1) → Q42820 Ligurian Sea: a taxon (a breed named after a place, not the place)
+  "Mag" (1) → Q1733 Magdeburg: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Manual" (1) → Q1338914 handbook: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "March" (1) → Q2569076 March: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Merganser" (1) → Q116959120 Merganser Drake Decoy: a taxon
+  "Modes" (1) → Q132682 Modest Petrovich Mussorgsky: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Mus" (1) → Q160112 Museo del Prado: a taxon
+  "Mussel" (1) → Q37718 Musselburgh: a taxon
+  "Naturforscher" (1) → Q124714285 Riga Naturalist Society: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Naturhist" (1) → Q1286799 Natural History Museum of Bern: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Nauplius" (1) → Q833826 Nauplius: a taxon
+  "Negro" (1) → Q132959 sub-Saharan Africa: an adjective or a people’s name, left as the earlier books leave them
+  "Onites" (1) → Q11798351 Hodites: a taxon
+  "Portillo" (1) → Q1919648 Portillo: the Portillo valley in the Andes: not the Spanish municipality the run picked
+  "Preuss" (1) → Q38872 Prussia: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Prodromus" (1) → Q19771621 Prodromus systematis mammalium et avium: De Candolle’s Prodromus, not the work the run picked
+  "Professor H" (1) → Q701669 Hans Gude: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Rheinlands" (1) → Q27020717 landscape near the Rhine: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Rhod" (1) → Q1387 Rhode Island: a taxon
+  "Richard" (1) → Q1511 Richard Wagner: "M. Richard sagaciously saw" (Achille Richard, the botanist, most likely): not the composer the run picked; not settled further
+  "Rollin" (1) → Q110476365 ROLLin: "Mr. Rollin" (or "Rollin") is a breeder or correspondent the sentence does not settle further, and the run’s pick is a place or another man
+  "Roman" (1) → Q202458 Roman: an adjective or a people’s name, left as the earlier books leave them
+  "Rosa" (1) → Q7231 Rosa Luxemburg: a taxon
+  "Rowley" (1) → Q2302509 Rowley: "Mr. Rowley" (or "Rowley") is a breeder or correspondent the sentence does not settle further, and the run’s pick is a place or another man
+  "Roy" (1) → Q1753535 Royal College of Art: a fragment of "Le Roy", which is tagged whole
+  "Soc" (1) → Q36380 Society of Jesus: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Society" (1) → Q36380 Society of Jesus: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Spaniard" (1) → Q7573107 Spaniard's Bay: an adjective or a people’s name, left as the earlier books leave them
+  "Spaniards" (1) → Q19170352 Ispantsy: an adjective or a people’s name, left as the earlier books leave them
+  "Tanais" (1) → Q1229 Don: a taxon
+  "Tasmanian" (1) → Q34366 Tasmania: an adjective or a people’s name, left as the earlier books leave them
+  "Turkish" (1) → Q12560 Ottoman Empire: an adjective or a people’s name, left as the earlier books leave them
+  "Turkoman" (1) → Q7855425 Turkoman invasions of Georgia: an adjective or a people’s name, left as the earlier books leave them
+  "Une" (1) → Q1577653 Une: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Untersuchungen" (1) → Q19232342 Untersuchungen über Thierstaaten: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Uria" (1) → Q650446 Uriah Tracy: a taxon
+  "Vereins" (1) → Q317402 Berliner Kindl: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Voilà" (1) → Q608864 Voila: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+  "Zoolog" (1) → Q220198 Zoological Society of London: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
+
+Unresolved: 419
+  "Natural Selection" (17): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p33: …uctory remarks to this volume, the theory of [Natural Selection] is promulgated by Mr. Wallace with admirable…
+  "Creator" (9): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p30: … say, that in these cases it has pleased the [Creator] to cause a being of one type to take the pla…
+  "Melipona" (9): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p34: …y described and figured by Pierre Huber. The [Melipona] itself is intermediate in structure between …
+  "New Worlds" (9): no candidate fits: Q7012627 New Worlds (undated and little known (1 sitelinks): a namesake); Q135093155 New Worlds (dated 1997, after 1872); Q7012636 New Worlds for Old (dated 1963, after 1872)
+        c05-p14: … the inhabitants of the caves of the Old and [New Worlds] should be closely related, we might expect f…
+  "Ithomia" (7): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p29: …ts of South America, where, for instance, an [Ithomia] abounds in gaudy swarms, another butterfly, …
+  "Natural System" (7): no candidate fits: Q131872470 Natural system (first dated 2002, after 1872); Q138573978 Q138573978 (undated and little known (0 sitelinks): a namesake)
+        c14-p05: …amilies in each class, on what is called the [Natural System]. But what is meant by this system? Some auth…
+  "Articulata" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p35: In the great class of the [Articulata], we may start from an optic nerve simply coa…
+  "Leptalis" (6): Wikidata has no item of that name
+        c14-p29: …n gaudy swarms, another butterfly, namely, a [Leptalis], is often found mingled in the same flock; a…
+  "Pleuronectidæ" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p39: The [Pleuronectidæ], or Flat-fish, are remarkable for their asym…
+  "Compositæ" (5): no candidate fits: Q5780104 Compositae Indicae (undated and little known (3 sitelinks): a namesake); Q110686037 Compositae - William Catto (first dated 1903, after 1872)
+        c05-p24: …hape of the seeds in the ray-florets of some [Compositæ] countenances this idea; but with the Umbelli…
+  "Formica" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p26: …arkable instinct was first discovered in the [Formica] (Polyerges) rufescens by Pierre Huber, a bet…
+  "Lepidosiren" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p47: …own in the world, as the Ornithorhynchus and [Lepidosiren], which, like fossils, connect to a certain e…
+  "Natura" (5): no candidate fits: Q309388 Natural History Museum (first dated 1881, after 1872)
+        c06-p01: …tion—Modes of transition—Cases of difficulty—[Natura] non facit saltum—Organs of small importance—…
+  "Balænoptera" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p32: …hree, in another eighteen inches, and in the [Balænoptera] rostrata only about nine inches in length. T…
+  "Colonel Poole" (4): Wikidata has no item of that name
+        c05-p50: …operly has none; and I have been informed by [Colonel Poole] that foals of this species are generally str…
+  "Conditions of Existence" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p01: … perfect—The law of Unity of Type and of the [Conditions of Existence] embraced by the theory of Natural Selection.
+  "Divergence of Character" (4): Wikidata has no item of that name
+        c04-p01: …ction—Extinction caused by Natural Selection—[Divergence of Character], related to the diversity of inhabitants of …
+  "Geoffroy St" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p23: …the bond is frequently quite obscure. M. Is. [Geoffroy St]. Hilaire has forcibly remarked that certain …
+  "Helix" (4): no candidate fits: Q99573566 Helix (first dated 2013, after 1872); Q107478236 Helix (first dated 2020, after 1872)
+        c13-p21: … sea-water during seven days. One shell, the [Helix] pomatia, after having been thus treated, and…
+  "Hist" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p10: …sequently, 1815, in the Introduction to his “[Hist]. Nat. des Animaux sans Vertébres”. In these …
+  "Lobelia" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p24: …eafter have occasion to show that the exotic [Lobelia] fulgens is never visited in my garden by ins…
+  "Old Worlds" (4): no candidate fits: Q111452342 Old Worlds: Egypt, Southwest Asia, India, and Russia in Early Modern English Writing (undated and little known (0 sitelinks): a namesake)
+        c12-p02: …cal distribution is that between the New and [Old Worlds]; yet if we travel over the vast American con…
+  "Polar Circle" (4): no candidate fits: Q18408261 Polar Circle Zakaznik (first dated 1990, after 1872)
+        c12-p31: …the Pliocene period further north, under the [Polar Circle], in latitude 66°–67°; and that the present a…
+  "Scotch" (4): no candidate fits: Q1086381 Christophe Arleston (first dated 1963, after 1872); Q22933427 Hiromitsu Morofushi (undated and little known (0 sitelinks): a namesake); Q22549643 Scotch River (undated and little known (1 sitelinks): a namesake)
+        c03-p22: …wenty-five years previously and planted with [Scotch] fir. The change in the native vegetation of …
+  "Umbelliferæ" (4): no candidate fits: Q16643711 Umbelliferae World (undated and little known (3 sitelinks): a namesake)
+        c05-p24: …mpositæ countenances this idea; but with the [Umbelliferæ] it is by no means, as Dr. Hooker informs me,…
+  "Verbascum" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p10: …vidual plants of certain species of Lobelia, [Verbascum] and Passiflora, can easily be fertilised by …
+  "Canidæ" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p20: … the conclusion that several wild species of [Canidæ] have been tamed, and that their blood, in so…
+  "Cecidomyia" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p52: … of the larva or maggot of a fly, namely the [Cecidomyia], producing asexually other larvæ, and these …
+  "Chironomus" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p53: … already Grimm has shown that another fly, a [Chironomus], reproduces itself in nearly the same manner…
+  "Echinus" (3): no candidate fits: Q5332587 Echinos (undated and little known (4 sitelinks): a namesake)
+        c07-p46: …ny object; and Alexander Agassiz has seen an [Echinus] or sea-urchin rapidly passing particles of e…
+  "Eozoon" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p56: …e at these periods; and the existence of the [Eozoon] in the Laurentian formation of Canada is gen…
+  "Galeopithecus" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p22: Now look at the [Galeopithecus] or so-called flying lemur, which was formerl…
+  "Geographical Distribution" (3): no candidate fits: Q21071497 geographical distribution of Ukrainian speakers (undated and little known (3 sitelinks): a namesake); Q5535084 geographical distribution of Macedonian speakers (undated and little known (3 sitelinks): a namesake); Q59436289 Batavophone (undated and little known (2 sitelinks): a namesake)
+        c02-p26: …g widely will be discussed in our chapter on [Geographical Distribution].
+  "German" (3): no candidate fits: Q16957 East Germany (first dated 1949, after 1872); Q183 Germany (first dated 1949, after 1872); Q189266 Eastern Front (first dated 1941, after 1872)
+        c02-p15: … oak, how closely it has been studied; yet a [German] author makes more than a dozen species out o…
+  "Hipparion" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p67: …e differences between the extinct three-toed [Hipparion] and the horse arose suddenly. He thinks it d…
+  "Hippeastrum" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p10: …lising other plants or species. In the genus [Hippeastrum], in Corydalis as shown by Professor Hildebra…
+  "Ibid" (3): no candidate fits: Q5984045 Ibid (first dated 1928, after 1872)
+        c00-p23: …with the words “no doubt the type-form,” &c.([Ibid]., vol. i, page xxxv), that Professor Owen ad…
+  "July" (3): no candidate fits: Q16183076 July (first dated 1980, after 1872)
+        c00-p33: …f the Linnean Society” contains papers, read [July] 1, 1858, by Mr. Wallace and myself, in which…
+  "June" (3): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c00-p35: In [June], 1859, Professor Huxley gave a lecture befor…
+  "Malpighiaceæ" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p13: …mber of five to three. In one section of the [Malpighiaceæ] the closed flowers, according to A. de Jussi…
+  "Mastodon" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p12: …ooth of a horse embedded with the remains of [Mastodon], Megatherium, Toxodon and other extinct mons…
+  "Nat" (3): no candidate fits: Q7320 Nazi Party (first dated 1920, after 1872); Q214867 National Gallery of Art (first dated 1937, after 1872); Q666063 National Library of Wales (first dated 1907, after 1872)
+        c00-p10: …tly, 1815, in the Introduction to his “Hist. [Nat]. des Animaux sans Vertébres”. In these works…
+  "Nicotiana" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p21: …ifference; for instance, the many species of [Nicotiana] have been more largely crossed than the spec…
+  "Phytophagic" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p13: …e United States, has described what he calls [Phytophagic] varieties and Phytophagic species. Most vege…
+  "Red Grouse" (3): no candidate fits: Q119677255 Red Grouse (undated and little known (0 sitelinks): a namesake); Q119717252 Red Grouse (undated and little known (0 sitelinks): a namesake)
+        c00-p22: …y adding that when such cases as that of the [Red Grouse] are “enumerated by the zoologist as evidence…
+  "Sitaris" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p69: … from some ancient form. The curious case of [Sitaris]—a beetle which passes through certain unusua…
+  "Survival of the Fittest" (3): no candidate fits: Q18618555 Survival of the Fittest (first dated 1941, after 1872)
+        c03-p03: …on often used by Mr. Herbert Spencer, of the [Survival of the Fittest], is more accurate, and is sometimes equally …
+  "Unity of Type" (3): Wikidata has no item of that name
+        c06-p01: …t in all cases absolutely perfect—The law of [Unity of Type] and of the Conditions of Existence embraced …
+  "Welsh" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p51: … seen a dun Devonshire pony, and a small dun [Welsh] pony has been carefully described to me, bot…
+  "Action of Natural Selection" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p01: …ants of any small area and to naturalisation—[Action of Natural Selection], through Divergence of Character and Extinct…
+  "Archeopteryx" (2): Wikidata has no item of that name
+        c10-p49: … still more recently, that strange bird, the [Archeopteryx], with a long lizard-like tail, bearing a pai…
+  "Ateuchus" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p09: …sent, but in a rudimentary condition. In the [Ateuchus] or sacred beetle of the Egyptians, they are …
+  "Brachiopod" (2): no candidate fits: Q4953335 Brachiopod Mountain (undated and little known (6 sitelinks): a namesake); Q22582230 Brachiopod Lake (undated and little known (1 sitelinks): a namesake)
+        c02-p06: …ng plants, several genera of insects, and of [Brachiopod] shells. In most polymorphic genera some of t…
+  "C’est" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p12: …ergoing modification; and, as his son adds, “[C’est] donc un problème à réserver entièrement à l’…
+  "Calceolaria" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p11: … manner the species of Pelargonium, Fuchsia, [Calceolaria], Petunia, Rhododendron, &c., have been cross…
+  "Captain Hutton" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p15: …ly instinctive in them, for I am informed by [Captain Hutton] that the young chickens of the parent stock,…
+  "Catasetum" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p57: …n another closely allied orchid, namely, the [Catasetum], is widely different, though serving the sam…
+  "Cephalopoda" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p51: …en’s admirable memoir on these organs in the [Cephalopoda]. It is impossible for me here to enter on de…
+  "Cercopithecus" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p43: …k. Brehm saw the young of an African monkey ([Cercopithecus]) clinging to the under surface of their moth…
+  "Ceroxylus" (2): Wikidata has no item of that name
+        c07-p31: …n by Mr. Wallace, of a walking-stick insect ([Ceroxylus] laceratus), which resembles “a stick grown o…
+  "Chthamalus" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p18: …ry formation: yet it is known that the genus [Chthamalus] existed during the Chalk period. Lastly, man…
+  "Coccidæ" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p53: …e Cecidomyia with the parthenogenesis of the [Coccidæ];” the term parthenogenesis implying that the…
+  "Colaptes" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p27: … hardly a tree grows, there is a woodpecker ([Colaptes] campestris) which has two toes before and tw…
+  "Colonel Newman" (2): Wikidata has no item of that name
+        c03-p24: …ce, which destroy their combs and nests; and [Colonel Newman], who has long attended to the habits of humb…
+  "Columbidæ" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p27: …ok in vain through the whole great family of [Columbidæ] for a beak like that of the English carrier,…
+  "Coryanthes" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p56: …s that lately described by Dr. Crüger in the [Coryanthes]. This orchid has part of its labellum or low…
+  "Crinum" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p09: …ample, namely, that “every ovule in a pod of [Crinum] capense fertilised by C. revolutum produced …
+  "Cypridina" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p11: … remarked, in the same group of crustaceans, [Cypridina] is furnished with a heart, while in two clos…
+  "Deity" (2): no candidate fits: Q100355428 Deity (undated and little known (0 sitelinks): a namesake); Q100355527 Deity (undated and little known (0 sitelinks): a namesake); Q100366769 Deity (undated and little known (0 sitelinks): a namesake)
+        c04-p03: …k of natural selection as an active power or [Deity]; but who objects to an author speaking of th…
+  "Dianthus" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p19: …he limits of the same genus, for instance in [Dianthus], these two opposite cases occur.
+  "Dinosaurians" (2): Wikidata has no item of that name
+        c11-p13: …onsters as the Mastodon and the more ancient [Dinosaurians] having become extinct; as if mere bodily str…
+  "Disuse of Parts" (2): Wikidata has no item of that name
+        c01-p08: Effects of Habit and of the Use or [Disuse of Parts]; Correlated Variation; Inheritance.
+  "Domestic Varieties" (2): Wikidata has no item of that name
+        c01-p15: Character of [Domestic Varieties]; difficulty of distinguishing between Variet…
+  "Foraminifera" (2): no candidate fits: Q28531533 Foraminiferal genera and their classification (dated 1988, after 1872)
+        c11-p44: …ed. It is not an insuperable difficulty that [Foraminifera] have not, as insisted on by Dr. Carpenter, p…
+  "Furthermore" (2): no candidate fits: Q136769590 Furthermore (undated and little known (0 sitelinks): a namesake); Q124845790 FURTHERMORE grants in publishing (first dated 1945, after 1872)
+        c00-p47: …species are the descendants of that species. [Furthermore], I am convinced that natural selection has b…
+  "Ganoid" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p47: …sh water basins that we find seven genera of [Ganoid] fishes, remnants of a once preponderant orde…
+  "Insectivora" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p22: …g bats, but is now believed to belong to the [Insectivora]. An extremely wide flank-membrane stretches …
+  "Italian" (2): no candidate fits: Q38 Italy (first dated 1946, after 1872)
+        c01-p21: … believe that animals closely resembling the [Italian] greyhound, the bloodhound, the bull-dog, pug…
+  "Larger Genera" (2): Wikidata has no item of that name
+        c02-p25: Species of the [Larger Genera] in each Country vary more Frequently than th…
+  "Lingula" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p54: …f the most ancient animals, as the Nautilus, [Lingula], &c., do not differ much from living species…
+  "Living Forms" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p28: …ies of Extinct Species to each other, and to [Living Forms].
+  "Lythrum" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p43: …plants; for instance, the mid-styled form of [Lythrum] salicaria was illegitimately fertilised with…
+  "Maurandia" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p58: …, namely, of the young flower-peduncles of a [Maurandia] which revolved slightly and irregularly, lik…
+  "Myrmica" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p54: …ers in nearly the same condition as those of [Myrmica]. For the workers of Myrmica have not even ru…
+  "Nature of Limbs" (2): Wikidata has no item of that name
+        c00-p22: Professor Owen, in 1849 (“[Nature of Limbs]”, page 86), wrote as follows: “The archetypa…
+  "Nelumbium" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c13-p08: …ze of the seeds of that fine water-lily, the [Nelumbium], and remembered Alph. de Candolle’s remarks …
+  "Niata" (2): no candidate fits: Q3559273 Niata Municipality (undated and little known (6 sitelinks): a namesake); Q7024122 Niatak refugee camp (undated and little known (6 sitelinks): a namesake); Q21601169 Niata, Laconia (undated and little known (3 sitelinks): a namesake)
+        c07-p21: … a great advantage to it during dearths. The [Niata] cattle in South America show us how small a …
+  "Norwegian" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p12: …d grouse as only a strongly marked race of a [Norwegian] species, whereas the greater number rank it …
+  "November" (2): no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)
+        c00-p37: … first edition of this work was published on [November] 24, 1859, and the second edition on January …
+  "Oxalis" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p59: … touched. Morren found in several species of [Oxalis] that the leaves and their foot-stalks moved,…
+  "Parus" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p26: …ish. In our own country the larger titmouse ([Parus] major) may be seen climbing branches, almost…
+  "Passiflora" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p10: …of certain species of Lobelia, Verbascum and [Passiflora], can easily be fertilised by the pollen from…
+  "Phascolomys" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p35: …supials, as Mr. Waterhouse has remarked, the [Phascolomys] resembles most nearly, not any one species, …
+  "Prof" (2): no candidate fits: Q17489794 Prof (first dated 1984, after 1872)
+        c00-p34: … respect, expressed about the year 1859 (see [Prof]. Rudolph Wagner, “Zoologisch-Anthropologisch…
+  "Professor Silliman" (2): Wikidata has no item of that name
+        c05-p13: …rat (Neotoma), two of which were captured by [Professor Silliman] at above half a mile distance from the mouth…
+  "Proteolepas" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p29: …and in a truly extraordinary manner with the [Proteolepas]: for the carapace in all other cirripedes co…
+  "Psychology" (2): no candidate fits: Q7256412 Psychology Today (first dated 1967, after 1872)
+        c00-p26: …mstances. The author (1855) has also treated [Psychology] on the principle of the necessary acquiremen…
+  "Pyrgoma" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p35: …ra; but in the several species of one genus, [Pyrgoma], these valves present a marvellous amount of…
+  "Quercus" (2): no candidate fits: Q2122830 Quercus (first dated 1985, after 1872)
+        c02-p16: …pontaneous varieties and sub-varieties. Thus [Quercus] robur has twenty-eight varieties, all of whi…
+  "Ratio of Increase" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p07: Geometrical [Ratio of Increase].
+  "Scott" (2): no candidate fits: Q49221 Scottsdale (first dated 1894, after 1872); Q10658 Scottish National Party (first dated 1934, after 1872); Q211113 Scottish Borders (first dated 1975, after 1872)
+        c09-p10: …ldebrand, in various orchids as shown by Mr. [Scott] and Fritz Müller, all the individuals are in…
+  "Sirenia" (2): no candidate fits: Q22631056 Sirenia Mountain (undated and little known (1 sitelinks): a namesake); Q978730 Sirenian Shores (dated 2004, after 1872); Q123050890 Sirenia Martínez (first dated 1956, after 1872)
+        c11-p29: … cannot be placed in any existing order. The [Sirenia] form a very distinct group of the mammals, a…
+  "Spanish" (2): no candidate fits: Q10859 Spanish Civil War (first dated 1936, after 1872); Q478249 Spanish River (undated and little known (9 sitelinks): a namesake); Q41705771 Spanish Biographical Dictionary (dated 2011, after 1872)
+        c01-p41: … and yet so effectually that, though the old [Spanish] pointer certainly came from Spain, Mr. Borro…
+  "Summary of Chapter" (2): Wikidata has no item of that name
+        c04-p94: [Summary of Chapter].
+  "Theory of Natural Selection" (2): Wikidata has no item of that name
+        c06-p75: … the Conditions of Existence embraced by the [Theory of Natural Selection].
+  "Toxodon" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p12: …d with the remains of Mastodon, Megatherium, [Toxodon] and other extinct monsters, which all co-exi…
+  "Trifolium" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p24: …; for instance twenty heads of Dutch clover ([Trifolium] repens) yielded 2,290 seeds, but twenty othe…
+  "Ungulata" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p21: …us obtain food beyond the reach of the other [Ungulata] or hoofed animals inhabiting the same countr…
+  "Viola" (2): no candidate fits: Q10857454 Zdena Walterová (first dated 1877, after 1872)
+        c03-p24: …able to the fertilisation of the heartsease ([Viola] tricolor), for other bees do not visit this …
+  "Aborted Organs" (1): Wikidata has no item of that name
+        c14-p73: Rudimentary, Atrophied, and [Aborted Organs].
+  "Absence of Batrachians" (1): Wikidata has no item of that name
+        c13-p01: …ctions—On the inhabitants of oceanic islands—[Absence of Batrachians] and of terrestrial Mammals—On the relation o…
+  "Absence of Numerous Intermediate Varieties" (1): Wikidata has no item of that name
+        c10-p28: On the [Absence of Numerous Intermediate Varieties] in any Single Formation.
+  "Acaridæ" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p54: …lt. He shows that there are parasitic mites ([Acaridæ]), belonging to distinct sub-families and fam…
+  "Affinities of Extinct Species" (1): Wikidata has no item of that name
+        c11-p28: On the [Affinities of Extinct Species] to each other, and to Living Forms.
+  "Alisma" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p58: …Müller discovered that the young stems of an [Alisma] and of a Linum—plants which do not climb and…
+  "Alternate Glacial" (1): Wikidata has no item of that name
+        c12-p01: …al means—Dispersal during the Glacial period—[Alternate Glacial] periods in the North and South.
+  "Amblyopsis" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p14: …as remarked in regard to the blind fish, the [Amblyopsis], and as is the case with the blind Proteus, …
+  "Amphioxus" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p88: … co-existence of the shark and the lancelet ([Amphioxus]), which latter fish in the extreme simplicit…
+  "Anagallis" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p06: … such as the common red and blue pimpernels ([Anagallis] arvensis and coerulea), which the best botan…
+  "Anomma" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p55: …cimens from the same nest of the driver ant ([Anomma]) of West Africa. The reader will perhaps bes…
+  "Anophthalmus" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p14: …dapted to dark caverns. Another blind genus ([Anophthalmus]) offers this remarkable peculiarity, that th…
+  "Antechinus" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p23: …ween the mouse and a small marsupial animal ([Antechinus]) of Australia. These latter resemblances may…
+  "Antirrhinideæ" (1): Wikidata has no item of that name
+        c07-p15: …requently that of the Rhinanthideæ as of the [Antirrhinideæ], to which latter tribe the genus belongs. Au…
+  "Appearance of Groups" (1): Wikidata has no item of that name
+        c10-p53: On the sudden [Appearance of Groups] of allied Species in the lowest known Fossil…
+  "April" (1): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1872); Q2858967 April (first dated 1996, after 1872)
+        c00-p16: …tion to it in the “Gardeners’ Chronicle”, on [April] 7, 1860. The differences of Mr. Matthew’s vi…
+  "Apteryx of New Zealand" (1): Wikidata has no item of that name
+        c00-p22: …ke our confidence in the conclusion that the [Apteryx of New Zealand] and the Red Grouse of England were distinct …
+  "Aralo-Caspian Sea" (1): Wikidata has no item of that name
+        c11-p49: …inct and living brackish water-shells of the [Aralo-Caspian Sea].
+  "Arboriculture" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p16: …thew published his work on “Naval Timber and [Arboriculture]”, in which he gives precisely the same view …
+  "Asclepias" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p51: … gland, is apparently the same in Orchis and [Asclepias], genera almost as remote as is possible amon…
+  "Aspicarpa" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p10: … and thus laugh at our classification.” When [Aspicarpa] produced in France, during several years, on…
+  "Aucapitaine" (1): Wikidata has no item of that name
+        c13-p21: …ging to four other species of Helix tried by [Aucapitaine] recovered. It is, however, not at all probab…
+  "Balanidæ" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p45: …he small frena, serving for respiration. The [Balanidæ] or sessile cirripedes, on the other hand, ha…
+  "Balanus" (1): no candidate fits: Q4076410 Balanus (undated and little known (3 sitelinks): a namesake)
+        c06-p13: …e between well-marked varieties in the genus [Balanus]. And it would appear from information given …
+  "Baron Aucapitaine" (1): Wikidata has no item of that name
+        c13-p21: …er, and again it recovered and crawled away. [Baron Aucapitaine] has since tried similar experiments. He plac…
+  "Bathyscia" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p14: …eir other productions. As a blind species of [Bathyscia] is found in abundance on shady rocks far fro…
+  "Beside" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p45: …st decisive of all trials—the law of battle. [Beside] these inherent difficulties in deciding whic…
+  "Bivalve" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p55: …d the two wings with the elytra of a beetle. [Bivalve] shells are made to open and shut, but on wha…
+  "Bombyx" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p13: …ages states that the hybrids from two moths ([Bombyx] cynthia and arrindia) were proved in Paris t…
+  "Boston Journal of Nat" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p19: In 1843–44 Professor Haldeman (“[Boston Journal of Nat]. Hist. U. States”, vol. iv, page 468) has ab…
+  "Brazilian Crustaceans" (1): Wikidata has no item of that name
+        c02-p07: …xtraordinary cases with the males of certain [Brazilian Crustaceans]: thus, the male of a Tanais regularly occurs…
+  "Bridgewater Treatise" (1): no candidate fits: Q1322363 Bridgewater Treatises (undated and little known (4 sitelinks): a namesake)
+        c00-p02: WHEWELL: [Bridgewater Treatise].
+  "British Adoxa" (1): Wikidata has no item of that name
+        c07-p14: …flowers on the plant are tetramerous. In the [British Adoxa] the uppermost flower generally has two calyx…
+  "British F" (1): no candidate fits: Q904663 football in the United Kingdom (undated and little known (14 sitelinks): a namesake); Q260528 British Film Institute (first dated 1933, after 1872)
+        c08-p32: …d out to a much less extent even than in our [British F]. sanguinea, which, as we have seen, is less …
+  "Bruce" (1): no candidate fits: Q2680 Bruce Willis (first dated 1955, after 1872); Q1225 Bruce Springsteen (first dated 1949, after 1872); Q111724601 Bruce G. Gibbard (undated and little known (0 sitelinks): a namesake)
+        c11-p13: …t in India, check its increase; and this was [Bruce]’s conclusion with respect to the African ele…
+  "Bud-variations" (1): Wikidata has no item of that name
+        c07-p08: …s apparently plays a quite subordinate part. [Bud-variations], such as the appearance of a moss-rose on a …
+  "Bulletin" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p29: …3 a celebrated geologist, Count Keyserling (“[Bulletin] de la Soc. Geolog.”, 2nd Ser., tom. x, page …
+  "Bulletins de l’Acad" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p21: …blished in an excellent though short paper (“[Bulletins de l’Acad]. Roy. Bruxelles”, tom. xiii, page 581) his o…
+  "Caccabis" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p22: …n sent me the leg of a red-legged partridge ([Caccabis] rufa) which had been wounded and could not f…
+  "Cape Verde Archipelagos" (1): Wikidata has no item of that name
+        c13-p23: …ze of the islands, between the Galapagos and [Cape Verde Archipelagos]: but what an entire and absolute difference …
+  "Carthamus" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p14: …tly in form, colour and other characters. In [Carthamus] and some other Compositæ the central achenes…
+  "Causes of the Sterility" (1): Wikidata has no item of that name
+        c09-p31: Origin and [Causes of the Sterility] of first Crosses and of Hybrids.
+  "Cervulus" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p13: …have reason to believe that the hybrids from [Cervulus] vaginalis and Reevesii, and from Phasianus c…
+  "Cetacea" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p23: …ost abnormal in their dermal covering, viz., [Cetacea] (whales) and Edentata (armadilloes, scaly an…
+  "Cetacean" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p38: …hing improbable in supposing that some early [Cetacean] form was provided with similar points of hor…
+  "Changes of Habit" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p11: Inherited [Changes of Habit] or Instinct in Domesticated Animals.
+  "Character of Domestic Varieties" (1): Wikidata has no item of that name
+        c01-p01: …se of Parts—Correlated Variation—Inheritance—[Character of Domestic Varieties]—Difficulty of distinguishing between Varieti…
+  "Character Proper" (1): Wikidata has no item of that name
+        c05-p45: …hat a Variety of one Species often assumes a [Character Proper] to an allied Species, or reverts to some of …
+  "Chenalopex" (1): Wikidata has no item of that name
+        c07-p36: …p of the same family. In the Egyptian goose ([Chenalopex]) the beak closely resembles that of the comm…
+  "Chitons" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p48: …few serial homologies; such as the valves of [Chitons], can be indicated; that is, we are seldom en…
+  "Chlöeon" (1): Wikidata has no item of that name
+        c14-p52: …ough concealed. A certain ephemerous insect ([Chlöeon]) during its development, moults, as shown by…
+  "Chronicle" (1): no candidate fits: Q5114023 Chronicle Books (first dated 1967, after 1872)
+        c00-p16: …self drew attention to it in the “Gardeners’ [Chronicle]”, on April 7, 1860. The differences of Mr. M…
+  "Chthamalinæ" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p18: …ed. For instance, the several species of the [Chthamalinæ] (a sub-family of sessile cirripedes) coat th…
+  "Clair Grece" (1): Wikidata has no item of that name
+        c00-n09: …organisation; and adds (as translated by Mr. [Clair Grece], who first pointed out the passage to me), “…
+  "Cnestis" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p07: …gether, they appear insufficient to separate [Cnestis] from Connarus.” To give an example among ins…
+  "Cobites" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p41: … the larva of the dragon-fly and in the fish [Cobites] the alimentary canal respires, digests, and …
+  "Codlin-apple" (1): Wikidata has no item of that name
+        c01-p32: …eral sorts, for instance a Ribston-pippin or [Codlin-apple], could ever have proceeded from the seeds of…
+  "Colymbetes" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c13-p06: …it; and a water-beetle of the same family, a [Colymbetes], once flew on board the “Beagle,” when forty…
+  "Common Ancestor" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p64: …cter and Extinction, on the Descendants of a [Common Ancestor].
+  "Complication" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p31: Organs of extreme Perfection and [Complication].
+  "Compositous" (1): Wikidata has no item of that name
+        c05-p24: … between the outer and inner flowers in some [Compositous] and Umbelliferous plants. Everyone is famili…
+  "Compsognathus" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p30: …t Archeopteryx, and on the other hand by the [Compsognathus], one of the Dinosaurians—that group which in…
+  "Connaraceæ" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p07: …, in another work he says, the genera of the [Connaraceæ] “differ in having one or more ovaria, in the…
+  "Connarus" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p07: …appear insufficient to separate Cnestis from [Connarus].” To give an example among insects: in one g…
+  "Coral Reefs" (1): no candidate fits: Q18111384 Coral reefs in India (undated and little known (5 sitelinks): a namesake); Q5705361 Coral reefs in Spain (undated and little known (1 sitelinks): a namesake)
+        c10-p58: …d. The coloured map appended to my volume on [Coral Reefs], led me to conclude that the great oceans ar…
+  "Correlated Variation" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p01: …cts of Habit and the use and disuse of Parts—[Correlated Variation]—Inheritance—Character of Domestic Varieties—…
+  "Corydalis" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p10: …nts or species. In the genus Hippeastrum, in [Corydalis] as shown by Professor Hildebrand, in various…
+  "Creative Cause" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p22: …e islands owed their origin to a great first [Creative Cause].” If we interpret these sentences given in t…
+  "Criblatores" (1): Wikidata has no item of that name
+        c07-p33: …er; and the family has sometimes been called [Criblatores], or sifters. I hope that I may not be miscon…
+  "Cryptocerus" (1): Wikidata has no item of that name
+        c08-p53: … and instincts extraordinarily different: in [Cryptocerus], the workers of one caste alone carry a wond…
+  "Ctenomys" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p12: …erica, a burrowing rodent, the tuco-tuco, or [Ctenomys], is even more subterranean in its habits tha…
+  "Curculio" (1): no candidate fits: Q1215764 Curculio (undated and little known (11 sitelinks): a namesake)
+        c04-p09: …nned fruits suffer far more from a beetle, a [Curculio], than those with down; that purple plums suf…
+  "Cyclostoma" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c13-p21: …of importance, as out of twelve specimens of [Cyclostoma] elegans, which is thus furnished, eleven rev…
+  "Cypripedium" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p55: …t at the base of the orchidaceous series, in [Cypripedium], we can see how the threads were probably fi…
+  "Cypris" (1): no candidate fits: Q63490081 Cypris (undated and little known (0 sitelinks): a namesake)
+        c14-p11: …, while in two closely allied genera, namely [Cypris] and Cytherea, there is no such organ; one sp…
+  "Cytherea" (1): no candidate fits: Q238500 Cytherea (first dated 1981, after 1872)
+        c14-p11: …two closely allied genera, namely Cypris and [Cytherea], there is no such organ; one species of Cypr…
+  "Dean Herbert" (1): no candidate fits: Q20676950 Dean Herbert (developer) (first dated 1982, after 1872); Q21228986 Dean Herbert (first dated 1956, after 1872)
+        c00-p27: …lection acts under nature. He believes, like [Dean Herbert], that species, when nascent, were more plast…
+  "December" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p36: In [December], 1859, Dr. Hooker published his “Introductio…
+  "Description Physique" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p17: … and naturalist, Von Buch, in his excellent “[Description Physique] des Isles Canaries” (1836, page 147), clearl…
+  "Devonian" (1): no candidate fits: Q50866 Devonian shores of Oredezh river (first dated 1976, after 1872); Q106775885 Devonian Period, New York (undated and little known (0 sitelinks): a namesake); Q106774649 Devonian Life of the old red sandstone (first dated 1876, after 1872)
+        c11-p38: …mely, the manner in which the fossils of the [Devonian] system, when this system was first discovere…
+  "Diffculties of the Theory of Natural Selection" (1): Wikidata has no item of that name
+        c06-p47: Special [Diffculties of the Theory of Natural Selection].
+  "Dipsacus" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p34: …l contrivance, is only a variety of the wild [Dipsacus]; and this amount of change may have suddenly…
+  "Domestic Pigeon" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p22: Breeds of the [Domestic Pigeon], their Differences and Origin.
+  "Domestic Pigeons" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p01: … Domestic Varieties from one or more Species—[Domestic Pigeons], their Differences and Origin—Principles of …
+  "Domestic Productions" (1): Wikidata has no item of that name
+        c01-p01: … Unconscious Selection—Unknown Origin of our [Domestic Productions]—Circumstances favourable to Man’s power of S…
+  "Domesticated Animals" (1): no candidate fits: Q59168405 Domesticated Animals from Early Times. By J. Clutton-Brock. 25.5 × 20 cm. Pp. 208 + 100 figs. + 48 b/w, 12 col. pls. London: Heinemann and British Museum (Natural History), 1981. ISBN 434-13950-5. £9.95.--- Either ISSN or Journal title must be supp (dated 1983, after 1872)
+        c08-p11: Inherited Changes of Habit or Instinct in [Domesticated Animals].
+  "Dublin Medical Press" (1): Wikidata has no item of that name
+        c00-p25: … issued it appears that Dr. Freke, in 1851 (“[Dublin Medical Press]”, page 322), propounded the doctrine that al…
+  "Dyak" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p31: …So close was this resemblance, that a native [Dyak] maintained that the foliaceous excrescences …
+  "Dyticus" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c13-p06: …rivulet. Sir Charles Lyell informs me that a [Dyticus] has been caught with an Ancylus (a fresh-wat…
+  "Eastern Islands" (1): no candidate fits: Q3803227 Vostochnye Islands (undated and little known (7 sitelinks): a namesake); Q1278187 Eastern Islands (undated and little known (3 sitelinks): a namesake); Q1278192 Eastern Islands (undated and little known (1 sitelinks): a namesake)
+        c08-p48: …kable than that which leads the swift of the [Eastern Islands] to make its nest wholly of inspissated saliv…
+  "Echinoderm" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p64: …ding how the branched spines of some ancient [Echinoderm], which served as a defence, became developed…
+  "Echinoneus" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p47: …n which the third arm is completely lost. In [Echinoneus], the shell is described by M. Perrier as bea…
+  "Eciton" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p53: … any two genera of the same family. Thus, in [Eciton], there are working and soldier neuters, with…
+  "Eclipse" (1): no candidate fits: Q937756 Eclipse Foundation (first dated 2004, after 1872); Q5332985 Eclipse (dated 2005, after 1872); Q106212040 Eclipse (dated 2021, after 1872)
+        c01-p54: …ss, which depends on many bodily characters, [Eclipse] was far fleeter, and a dray-horse is compara…
+  "Economy of Growth" (1): Wikidata has no item of that name
+        c05-p27: Compensation and [Economy of Growth].
+  "Effects of Habit" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p01: Causes of Variability—[Effects of Habit] and the use and disuse of Parts—Correlated V…
+  "Encyclopædias" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p18: …n in agricultural works, even in the ancient [Encyclopædias] of China, to be very cautious in transportin…
+  "Engidæ" (1): Wikidata has no item of that name
+        c05-p43: … to very large groups of beetles, but in the [Engidæ], as Westwood has remarked, the number varies…
+  "Entwickelungs-Gesetze" (1): Wikidata has no item of that name
+        c00-n28: …ferences in Bronn’s “Untersuchungen über die [Entwickelungs-Gesetze]”, it appears that the celebrated botanist an…
+  "Esquimaux" (1): no candidate fits: Q2841841 Groswater Bay (undated and little known (2 sitelinks): a namesake); Q77982930 Esquimaux Idiom (first dated 1946, after 1872)
+        c01-p39: … draught cattle by colour, as do some of the [Esquimaux] their teams of dogs. Livingstone states that…
+  "Etudes" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p31: … French botanist, M. Lecoq, writes in 1854 (“[Etudes] sur Géograph.” Bot. tom. i, page 250), “On v…
+  "Europæo-Asiatic" (1): Wikidata has no item of that name
+        c04-p47: …alia now yielding before those of the larger [Europæo-Asiatic] area. Thus, also, it is that continental pro…
+  "European Chalk" (1): Wikidata has no item of that name
+        c11-p20: …imultaneously throughout the world. Thus our [European Chalk] formation can be recognised in many distant …
+  "Europeans" (1): no candidate fits: Q1276239 Europeans United for Democracy (first dated 2005, after 1872); Q110723730 Europeans Throughout The World (first dated 1984, after 1872)
+        c01-p39: …erior of Africa who have not associated with [Europeans]. Some of these facts do not show actual sele…
+  "Explains the Grouping" (1): Wikidata has no item of that name
+        c04-p01: …ion, on the descendants from a common parent—[Explains the Grouping] of all organic beings—Advance in organisatio…
+  "Explicit" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p39: …ly given in an ancient Chinese encyclopædia. [Explicit] rules are laid down by some of the Roman cla…
+  "Faroe" (1): no candidate fits: Q4628 Faroe Islands (first dated 1948, after 1872); Q739479 Faroe Islands Premier League (first dated 1942, after 1872)
+        c05-p17: …ent; for they live under the cold climate of [Faroe] in the north and of the Falklands in the sou…
+  "February" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c13-p07: … give only the most striking case: I took in [February] three tablespoonfuls of mud from three diffe…
+  "Felidæ" (1): no candidate fits: Q365412 Felidae (dated 1989, after 1872); Q5441823 Felidae Conservation Fund (undated and little known (1 sitelinks): a namesake)
+        c13-p28: …layed in Bats, and in a lesser degree in the [Felidæ] and Canidæ. We see the same rule in the dist…
+  "Fifty-fifth Lecture" (1): Wikidata has no item of that name
+        c00-p15: …odification. This same view was given in his [Fifty-fifth Lecture], published in the “Lancet” in 1834.
+  "Flora of New Zealand" (1): no candidate fits: Q1429291 flora of New Zealand (undated and little known (4 sitelinks): a namesake); Q20897699 Flora of New Zealand (undated and little known (3 sitelinks): a namesake)
+        c12-p43: …gions. In the admirable “Introduction to the [Flora of New Zealand],” by Dr. Hooker, analogous and striking fact…
+  "Flysch" (1): no candidate fits: Q125926721 Flyschlandschaft Haglere - Glaubenberg - Schlieren (undated and little known (1 sitelinks): a namesake); Q60764976 Flyschberge bei Bad Wiessee (first dated 2004, after 1872)
+        c10-p18: …f the most striking instances is that of the [Flysch] formation, which consists of shale and sands…
+  "Forms of Life" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p19: On the [Forms of Life] changing almost simultaneously throughout th…
+  "Fossil Sessile Cirripedes" (1): Wikidata has no item of that name
+        c10-p50: … own eyes has much struck me. In a memoir on [Fossil Sessile Cirripedes], I stated that, from the large number of exi…
+  "Fossil Sloths" (1): Wikidata has no item of that name
+        c00-n28: …on, likewise, in Pander and Dalton’s work on [Fossil Sloths], expressed, in 1821, a similar belief. Simil…
+  "Fossiliferous Strata" (1): Wikidata has no item of that name
+        c10-p53: …Groups of allied Species in the lowest known [Fossiliferous Strata].
+  "Fuchsia" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p11: …licated a manner the species of Pelargonium, [Fuchsia], Calceolaria, Petunia, Rhododendron, &c., ha…
+  "Fumariaceous" (1): Wikidata has no item of that name
+        c07-p14: …matic importance. Professor Braun mentions a [Fumariaceous] genus, in which the flowers in the lower par…
+  "Galaxias" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c13-p04: …r. But Dr. Günther has lately shown that the [Galaxias] attenuatus inhabits Tasmania, New Zealand, t…
+  "Gallinaceæ" (1): Wikidata has no item of that name
+        c08-p24: …ds. This habit is not very uncommon with the [Gallinaceæ], and throws some light on the singular insti…
+  "Garrulus" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p19: … with a young jay in the nest of a blue jay ([Garrulus] cristatus); and as both were nearly full fea…
+  "Generic Characters" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p39: Specific Characters more Variable than [Generic Characters].
+  "Geolog" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p29: …gist, Count Keyserling (“Bulletin de la Soc. [Geolog].”, 2nd Ser., tom. x, page 357), suggested th…
+  "Geological Record" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c15-p14: … years, or that we know how imperfect is the [Geological Record]. Serious as these several objections are, in…
+  "Geological Succession" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p86: …ore conveniently discussed in our chapter on [Geological Succession].
+  "Glacial Period" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p25: Dispersal during the [Glacial Period].
+  "Glacial Periods" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p36: Alternate [Glacial Periods] in the North and South.
+  "Glancing" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c15-p29: [Glancing] at instincts, marvellous as some are, they o…
+  "Gomphia" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p15: …towards the southern extreme of the range of [Gomphia] oleæformis two forms which he did not at fir…
+  "Goodwood Races" (1): Wikidata has no item of that name
+        c01-p42: … that the latter, by the regulations for the [Goodwood Races], are favoured in the weights which they carr…
+  "Gordian" (1): no candidate fits: Q1537910 Gordian Maugg (first dated 1966, after 1872); Q1537921 Gordian Troeller (first dated 1917, after 1872); Q104639028 Gordian Troeller (undated and little known (0 sitelinks): a namesake)
+        c12-p16: …united to some continent. This view cuts the [Gordian] knot of the dispersal of the same species to…
+  "Graba" (1): no candidate fits: Q1540705 Graba (undated and little known (2 sitelinks): a namesake); Q67220220 Marc Grabalosa Gándara (undated and little known (0 sitelinks): a namesake)
+        c04-p22: … fact several instances could be given. Thus [Graba] estimates that about one-fifth of the guille…
+  "Grallatores" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p29: …ng toes, not furnished with membrane, of the [Grallatores], are formed for walking over swamps and floa…
+  "Hairless" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p10: …as they alone have a good chance of living.” [Hairless] dogs have imperfect teeth; long-haired and c…
+  "Halitherium" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p29: … even a rudiment being left; but the extinct [Halitherium] had, according to Professor Flower, an ossif…
+  "Helianthemum" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p15: … panicle, with either one or two ovaries. In [Helianthemum] the capsule has been described as unilocular…
+  "Helosciadium" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p17: …eds afterwards germinated: the ripe seeds of [Helosciadium] sank in two days, when dried they floated fo…
+  "Herons" (1): no candidate fits: Q108628544 Hérons (undated and little known (0 sitelinks): a namesake); Q112199243 Herons (undated and little known (0 sitelinks): a namesake); Q94443303 Herons (first dated 1989, after 1872)
+        c13-p08: …as of the yellow water-lily and Potamogeton. [Herons] and other birds, century after century, have…
+  "Hieracium" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p06: … varieties. We may instance Rubus, Rosa, and [Hieracium] among plants, several genera of insects, and…
+  "Hippoglossus" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p39: …f forms exhibiting a gradual transition from [Hippoglossus] pinguis, which does not in any considerable …
+  "Historical Sketch" (1): no candidate fits: Q139807782 Historical sketch of Zion Church, Maury County, Tennessee and genealogy of the Frierson family, 1730-1887 (undated and little known (0 sitelinks): a namesake); Q96047358 Historical Sketch of the New York African Society for Mutual Aid (undated and little known (0 sitelinks): a namesake); Q142312982 Historical Sketches of Statesmen who Flourished in the Time of George III (undated and little known (0 sitelinks): a namesake)
+        c00-n28: …hat of the thirty-four authors named in this [Historical Sketch], who believe in the modification of species,…
+  "Holothuriæ" (1): Wikidata has no item of that name
+        c07-p49: …llariæ of sea-urchins and the anchors of the [Holothuriæ], also belonging to the same great class.
+  "Hornbills" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p61: … does our British thrush; how it is that the [Hornbills] of Africa and India have the same extraordin…
+  "Horticultural Transactions" (1): Wikidata has no item of that name
+        c00-p14: … of Manchester, in the fourth volume of the “[Horticultural Transactions]”, 1822, and in his work on the “Amaryllidace…
+  "Hydra" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p41: …anal respires, digests, and excretes. In the [Hydra], the animal may be turned inside out, and th…
+  "Hydrophyllaceæ" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p17: …r badly; seven species of the allied orders, [Hydrophyllaceæ] and Polemoniaceæ, were all killed by a month…
+  "Hyoseris" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p14: …es alone are furnished with a pappus; and in [Hyoseris] the same head yields achenes of three differ…
+  "Hyperoodon" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p38: Returning to the whales. The [Hyperoodon] bidens is destitute of true teeth in an effi…
+  "Ibla" (1): no candidate fits: Q3240594 International Baseball League of Australia (first dated 1999, after 1872)
+        c05-p29: … or carapace. This is the case with the male [Ibla], and in a truly extraordinary manner with th…
+  "India the Kattywar" (1): Wikidata has no item of that name
+        c05-p52: In the northwest part of [India the Kattywar] breed of horses is so generally striped, tha…
+  "Indian Government" (1): no candidate fits: Q2767140 Government of India (first dated 1991, after 1872); Q121078894 Indian Government Information Service (undated and little known (0 sitelinks): a namesake)
+        c05-p52: …lonel Poole, who examined this breed for the [Indian Government], a horse without stripes is not considered a…
+  "Indians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p15: …ighting, bellowing, and whirling round, like [Indians] in a war-dance, for the possession of the fe…
+  "Inhabitants of Oceanic Islands" (1): Wikidata has no item of that name
+        c13-p10: On the [Inhabitants of Oceanic Islands].
+  "Intercrossing of Individuals" (1): Wikidata has no item of that name
+        c04-p28: On the [Intercrossing of Individuals].
+  "Invertebrata" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p30: … of all terrestrial reptiles. Turning to the [Invertebrata], Barrande asserts, a higher authority could …
+  "Jan" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p24: … appeared in the “Revue et Mag. de Zoolog.”, [Jan]., 1851), briefly gives his reason for believ…
+  "January" (1): no candidate fits: Q223786 January Jones (first dated 1978, after 1872); Q117454349 January (undated and little known (0 sitelinks): a namesake)
+        c00-p37: …November 24, 1859, and the second edition on [January] 7, 1860.
+  "Journal" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p40: …d it is published in the third volume of the [Journal] of that Society. Sir C. Lyell and Dr. Hooker…
+  "Journal of the Linnean Society" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p33: The third volume of the “[Journal of the Linnean Society]” contains papers, read July 1, 1858, by Mr. …
+  "Juncus" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p22: … and this contained a seed of the toad-rush ([Juncus] bufonius) which germinated and flowered. Mr.…
+  "Jurassic" (1): no candidate fits: Q756866 Jurassic Park (dated 1990, after 1872)
+        c10-p51: …ge majority of existing species. But certain [Jurassic] and Triassic forms are now commonly admitted…
+  "Karl Meding" (1): Wikidata has no item of that name
+        c00-n11: …emarked (“Goethe als Naturforscher”, von Dr. [Karl Meding], s. 34) that the future question for natural…
+  "Kitty-wrens" (1): Wikidata has no item of that name
+        c08-p61: …k-nests,” to roost in, like the males of our [Kitty-wrens],—a habit wholly unlike that of any other kno…
+  "Lachnanthes" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p10: …formed him that the pigs ate the paint-root ([Lachnanthes]), which coloured their bones pink, and which…
+  "Lapse of Time" (1): no candidate fits: Q25217644 Lapse of Time (dated 1982, after 1872)
+        c10-p07: On the [Lapse of Time], as inferred from the rate of deposition and…
+  "Law of Unity of Type" (1): Wikidata has no item of that name
+        c06-p75: Summary: the [Law of Unity of Type] and of the Conditions of Existence embraced …
+  "Leader" (1): no candidate fits: Q355384 Gary Glitter (first dated 1944, after 1872)
+        c00-p26: …r, in an Essay (originally published in the “[Leader]”, March, 1852, and republished in his “Essay…
+  "Lepidoptera of the Malay Archipelago" (1): Wikidata has no item of that name
+        c14-p31: …l equally striking cases of imitation in the [Lepidoptera of the Malay Archipelago] and Africa, and with some other insects. Mr.…
+  "Lepralia" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p54: …s, with the avicularia of several species of [Lepralia], the movable mandible is so much produced an…
+  "Lighten" (1): no candidate fits: Q49297521 Lightening and the Rock (first dated 2017, after 1872); Q49300309 Lightening (first dated 2017, after 1872)
+        c03-p13: …g each generation or at recurrent intervals. [Lighten] any check, mitigate the destruction ever so …
+  "Linnean Journal" (1): Wikidata has no item of that name
+        c00-p16: …propounded by Mr. Wallace and myself in the “[Linnean Journal]”, and as that enlarged in the present volume…
+  "Linum" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p58: …d that the young stems of an Alisma and of a [Linum]—plants which do not climb and are widely sep…
+  "Lower Cambrian" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p56: …ian system; and now, still lower down in the [Lower Cambrian] formation, Mr Hicks has found South Wales be…
+  "Lowly-organised Structures" (1): Wikidata has no item of that name
+        c05-p31: Multiple, Rudimentary, and [Lowly-organised Structures] are Variable.
+  "Malayan" (1): no candidate fits: Q3450837 Malayan (undated and little known (9 sitelinks): a namesake); Q2354629 Malayan Emergency (first dated 1948, after 1872)
+        c08-p57: …ace, of the equally complex case, of certain [Malayan] butterflies regularly appearing under two or…
+  "Manual of the Flora of the Northern" (1): no candidate fits: Q15304612 Manual of the Flora of the northern States and Canada (undated and little known (3 sitelinks): a namesake); Q15304607 Manual of the Flora of the northern States and Canada (ed. 3) (undated and little known (2 sitelinks): a namesake); Q15304609 Manual of the Flora of the northern States and Canada (ed. 2) (undated and little known (2 sitelinks): a namesake)
+        c04-p61: …ance: in the last edition of Dr. Asa Gray’s “[Manual of the Flora of the Northern] United States,” 260 naturalised plants are e…
+  "Matthiola" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p23: …ed it even between closely related forms (as [Matthiola] annua and glabra) which many botanists rank …
+  "Medico-Chirurgical Review" (1): Wikidata has no item of that name
+        c07-p65: … in an able article lately published in the “[Medico-Chirurgical Review].”
+  "Merganetta" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p35: …ifting is concerned, through the beak of the [Merganetta] armata, and in some respects through that of…
+  "Merrill" (1): no candidate fits: Q1569608 Merrill (first dated 1881, after 1872); Q334122 Merrill (first dated 1914, after 1872); Q2208399 Merrill (first dated 1903, after 1872)
+        c08-p19: …rds’ nests; but I have lately heard from Dr. [Merrill], of Iowa, that he once found in Illinois a y…
+  "Mexican Colaptes" (1): Wikidata has no item of that name
+        c06-p27: …n of the varied habits of this genus, that a [Mexican Colaptes] has been described by De Saussure as boring …
+  "Mexican Melipona" (1): Wikidata has no item of that name
+        c08-p34: … of the humble-bee, we have the cells of the [Mexican Melipona] domestica, carefully described and figured b…
+  "Mexican Myrmecocystus" (1): Wikidata has no item of that name
+        c08-p53: …s, the use of which is quite unknown: in the [Mexican Myrmecocystus], the workers of one caste never leave the ne…
+  "Micropterus of Eyton" (1): Wikidata has no item of that name
+        c06-p23: …ly as flappers, like the logger headed duck ([Micropterus of Eyton]); as fins in the water and as front legs on …
+  "Mimulus" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p15: …or Asa Gray states that with some species of [Mimulus], the æstivation is almost as frequently that…
+  "Mirabilis" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p23: … observed by Kölreuter. To give an instance: [Mirabilis] jalapa can easily be fertilised by the polle…
+  "Modes of Transition" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p39: [Modes of Transition].
+  "Mollusca" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p24: …water-breathing classes as the Crustacea and [Mollusca] are adapted to live on the land; and seeing …
+  "Monachanthus" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p20: … them. As soon as the three Orchidean forms, [Monachanthus], Myanthus, and Catasetum, which had previous…
+  "Mongrel Offspring" (1): Wikidata has no item of that name
+        c09-p48: …lity of Varieties when Crossed, and of their [Mongrel Offspring], not universal.
+  "Motacillæ" (1): Wikidata has no item of that name
+        c12-p22: … informs me that he has often shot wagtails ([Motacillæ]), wheatears, and whinchats (Saxicolæ), on th…
+  "Mustela" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p19: … adapted to its place in nature. Look at the [Mustela] vison of North America, which has webbed fee…
+  "Myanthus" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p20: … as the three Orchidean forms, Monachanthus, [Myanthus], and Catasetum, which had previously been ra…
+  "Mylodon" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p21: … they have thus changed: if the Megatherium, [Mylodon], Macrauchenia, and Toxodon had been brought …
+  "Natur-Philosophie" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-n28: …wn, been maintained by Oken in his mystical “[Natur-Philosophie]”. From other references in Godron’s work “Su…
+  "Nature of the Affinities" (1): Wikidata has no item of that name
+        c14-p33: On the [Nature of the Affinities] connecting Organic Beings.—As the modified d…
+  "Nautilus" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p54: …al. Some of the most ancient animals, as the [Nautilus], Lingula, &c., do not differ much from livin…
+  "Naval Timber" (1): Wikidata has no item of that name
+        c00-p16: …1 Mr. Patrick Matthew published his work on “[Naval Timber] and Arboriculture”, in which he gives precis…
+  "Neotoma" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p13: … of the blind animals, namely, the cave-rat ([Neotoma]), two of which were captured by Professor Si…
+  "New Flora" (1): no candidate fits: Q5394938 New flora and botany of North America (undated and little known (3 sitelinks): a namesake); Q104502358 New Flora of the British Isles (undated and little known (0 sitelinks): a namesake); Q65954332 New flora of Japan: Pteridophyta (dated 1992, after 1872)
+        c00-p18: Rafinesque, in his “[New Flora] of North America”, published in 1836, wrote …
+  "Niatas" (1): Wikidata has no item of that name
+        c07-p21: … are then driven; so that at these times the [Niatas] perish, if not fed by their owners. Before c…
+  "Nouvelles Archives" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p27: …, page 102; since partly republished in the “[Nouvelles Archives] du Muséum”, tom. i, p. 171), his belief that…
+  "Nucula" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p55: …e long row of neatly interlocking teeth in a [Nucula] to the simple ligament of a Mussel! Seeds ar…
+  "Oceanic Islands" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c13-p16: …ce of Batrachians and Terrestrial mammals on [Oceanic Islands].
+  "Ononis" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p13: …he pollen-grains are reduced in diameter. In [Ononis] columnæ five of the alternate stamens are ru…
+  "Ophiurians" (1): Wikidata has no item of that name
+        c07-p49: …ariæ of the star-fishes and the hooks of the [Ophiurians], another group of the Echinodermata; and aga…
+  "Orchidean" (1): Wikidata has no item of that name
+        c14-p20: …ams of separating them. As soon as the three [Orchidean] forms, Monachanthus, Myanthus, and Catasetum…
+  "Orchis" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p51: …an adhesive gland, is apparently the same in [Orchis] and Asclepias, genera almost as remote as is…
+  "Organic Affinity" (1): Wikidata has no item of that name
+        c00-p25: … Essay on the “Origin of Species by means of [Organic Affinity]”, the difficult attempt to give any idea of …
+  "Organic Beings" (1): Wikidata has no item of that name
+        c14-p33: On the Nature of the Affinities connecting [Organic Beings].—As the modified descendants of dominant spe…
+  "Origin of Domestic Varieties" (1): Wikidata has no item of that name
+        c01-p01: …distinguishing between Varieties and Species—[Origin of Domestic Varieties] from one or more Species—Domestic Pigeons, t…
+  "Ornithorhyncus" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p44: … at first without a nipple, as we see in the [Ornithorhyncus], at the base of the mammalian series. Throug…
+  "Pallasian" (1): Wikidata has no item of that name
+        c09-p50: …d being fertilised by, other species. If the [Pallasian] doctrine of the elimination of sterility thr…
+  "Papaver" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p15: …at, according to De Candolle, the flowers of [Papaver] bracteatum offer either two sepals with four…
+  "Parime" (1): no candidate fits: Q7137116 Parimé River (undated and little known (4 sitelinks): a namesake); Q50086595 Parimelazhagan Thangaraj (first dated 1973, after 1872)
+        c10-p26: …st cannot be doubted: the granitic region of [Parime] is described by Humboldt as being at least n…
+  "Peninsula of India" (1): Wikidata has no item of that name
+        c12-p45: …he whole of equatorial Africa, and along the [Peninsula of India], to Ceylon and the Malay Archipelago, and in…
+  "Penoeus" (1): Wikidata has no item of that name
+        c14-p59: …t certain shrimp-like crustaceans (allied to [Penoeus]) first appear under the simple nauplius-form…
+  "Persistent Types" (1): Wikidata has no item of that name
+        c00-p35: …y of nature. If, on the other hand, we view ‘[Persistent Types]’ in relation to that hypothesis which suppos…
+  "Persistent Types of Animal Life" (1): Wikidata has no item of that name
+        c00-p35: …lecture before the Royal Institution on the ‘[Persistent Types of Animal Life]’. Referring to such cases, he remarks, “It i…
+  "Petunia" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p11: …pecies of Pelargonium, Fuchsia, Calceolaria, [Petunia], Rhododendron, &c., have been crossed, yet m…
+  "Phasianus" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p13: …om Cervulus vaginalis and Reevesii, and from [Phasianus] colchicus with P. torquatus, are perfectly f…
+  "Philosophical Journal" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p15: …aragraph in his well-known paper (“Edinburgh [Philosophical Journal]”, vol. XIV, page 283) on the Spongilla, clea…
+  "Philosophy of Creation" (1): Wikidata has no item of that name
+        c00-p32: The “[Philosophy of Creation]” has been treated in a masterly manner by th…
+  "Pigeon Clubs" (1): Wikidata has no item of that name
+        c01-p23: …ave been permitted to join two of the London [Pigeon Clubs]. The diversity of the breeds is something as…
+  "Planorbis" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p29: … most curious case of ten graduated forms of [Planorbis] multiformis in the successive beds of a fres…
+  "Pleuronectoids" (1): Wikidata has no item of that name
+        c07-p41: …explanation of the abnormal condition of the [Pleuronectoids].”
+  "Polemoniaceæ" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p17: …ies of the allied orders, Hydrophyllaceæ and [Polemoniaceæ], were all killed by a month’s immersion. For…
+  "Polyerges" (1): Wikidata has no item of that name
+        c08-p26: …nstinct was first discovered in the Formica ([Polyerges]) rufescens by Pierre Huber, a better observe…
+  "Pontella" (1): no candidate fits: Q100240041 Pontella Mason (first dated 1948, after 1872)
+        c05-p43: …fer excellent illustrations of this law. “In [Pontella], for instance, the sexual characters are aff…
+  "Poorness of Palæontological Collections" (1): Wikidata has no item of that name
+        c10-p17: On the [Poorness of Palæontological Collections].
+  "Potamogeton" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c13-p08: …derate size, as of the yellow water-lily and [Potamogeton]. Herons and other birds, century after centu…
+  "Power of Selection" (1): Wikidata has no item of that name
+        c01-p51: Circumstances favourable to Man’s [Power of Selection].
+  "Principles of Selection" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p01: …mestic Pigeons, their Differences and Origin—[Principles of Selection], anciently followed, their Effects—Methodica…
+  "Prion" (1): no candidate fits: Q24724413 prion protein family (undated and little known (0 sitelinks): a namesake)
+        c07-p34: … resemble the plates of baleen. In the genus [Prion], a member of the distinct family of the Petr…
+  "Probable Effects of the Action of Natural Selection" (1): Wikidata has no item of that name
+        c04-p64: The [Probable Effects of the Action of Natural Selection] through Divergence of Character and Extincti…
+  "Proctotrupes" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p28: …insects are terrestrial, excepting the genus [Proctotrupes], which Sir John Lubbock has discovered to be…
+  "Professor Hildebrand" (1): Wikidata has no item of that name
+        c09-p10: … genus Hippeastrum, in Corydalis as shown by [Professor Hildebrand], in various orchids as shown by Mr. Scott an…
+  "Proteaceæ" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p07: …n, who, in speaking of certain organs in the [Proteaceæ], says their generic importance, “like that o…
+  "Proteus" (1): no candidate fits: Q3822894 Proteus (dated 1979, after 1872)
+        c05-p14: …mblyopsis, and as is the case with the blind [Proteus], with reference to the reptiles of Europe, I…
+  "Protozoa" (1): no candidate fits: Q131849173 Frank Asiedu Bekoe (undated and little known (0 sitelinks): a namesake)
+        c11-p44: …tted for this end than these lowly organised [Protozoa]? Such objections as the above would be fatal…
+  "Puffinuria" (1): Wikidata has no item of that name
+        c06-p28: …in the quiet sounds of Tierra del Fuego, the [Puffinuria] berardi, in its general habits, in its aston…
+  "Rarity of Transitional Varieties" (1): Wikidata has no item of that name
+        c06-p08: On the Absence or [Rarity of Transitional Varieties].—As natural selection acts solely by the pre…
+  "Red Grouse of England" (1): Wikidata has no item of that name
+        c00-p22: …sion that the Apteryx of New Zealand and the [Red Grouse of England] were distinct creations in and for those isl…
+  "Reevesii" (1): Wikidata has no item of that name
+        c09-p13: …that the hybrids from Cervulus vaginalis and [Reevesii], and from Phasianus colchicus with P. torqua…
+  "Relations of the Inhabitants of Islands" (1): Wikidata has no item of that name
+        c13-p22: On the [Relations of the Inhabitants of Islands] to those of the nearest Mainland.
+  "Revealed Religion" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p04: BUTLER: Analogy of [Revealed Religion].
+  "Revue" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p24: … in 1850 (of which a Résumé appeared in the “[Revue] et Mag. de Zoolog.”, Jan., 1851), briefly gi…
+  "Rhea" (1): no candidate fits: Q234058 Rhea Perlman (first dated 1948, after 1872)
+        c12-p06: … of Magellan are inhabited by one species of [Rhea] (American ostrich), and northward the plains…
+  "Rhinanthideæ" (1): Wikidata has no item of that name
+        c07-p15: …tivation is almost as frequently that of the [Rhinanthideæ] as of the Antirrhinideæ, to which latter tri…
+  "Rhododendron" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p11: … Pelargonium, Fuchsia, Calceolaria, Petunia, [Rhododendron], &c., have been crossed, yet many of these h…
+  "Ribston-pippin" (1): no candidate fits: Q119147177 Ribston Pippins in a Rush Basket with Mistletoe Sprig (first dated 1895, after 1872)
+        c01-p32: …ieves that the several sorts, for instance a [Ribston-pippin] or Codlin-apple, could ever have proceeded f…
+  "Robinia" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p29: …ting; for Thouin found that three species of [Robinia], which seeded freely on their own roots, and…
+  "Rubus" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p06: … as species or as varieties. We may instance [Rubus], Rosa, and Hieracium among plants, several g…
+  "Rutaceæ" (1): no candidate fits: Q6114484 Rutaceae. Fragmenta botanica (undated and little known (2 sitelinks): a namesake)
+        c07-p15: …nus Zanthoxylon belongs to a division of the [Rutaceæ] with a single ovary, but in some species flo…
+  "Salamandra" (1): no candidate fits: Q302073 Józef Retinger (first dated 1888, after 1872)
+        c14-p75: …d passes its existence in the water; but the [Salamandra] atra, which lives high up among the mountain…
+  "Saponaria" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p15: …pericarpe et le placenta.” In the flowers of [Saponaria] officinalis Dr. Masters has observed instanc…
+  "Saurophagus" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p26: …n: I have often watched a tyrant flycatcher ([Saurophagus] sulphuratus) in South America, hovering over…
+  "Saxicolæ" (1): Wikidata has no item of that name
+        c12-p22: …tails (Motacillæ), wheatears, and whinchats ([Saxicolæ]), on their first arrival on our shores, befo…
+  "Schöbl" (1): no candidate fits: Q117317904 Barbara Schoblocher (first dated 1993, after 1872)
+        c07-p10: …al use, I may mention that, according to Dr. [Schöbl], the external ears of the common mouse are s…
+  "Scoresby" (1): no candidate fits: Q321279 Ittoqqortoormiit (first dated 1925, after 1872)
+        c07-p32: …le lamina being in one species, according to [Scoresby], four feet, in another three, in another eig…
+  "Scotch-fir" (1): no candidate fits: Q22549480 Scotch Fir Point (undated and little known (1 sitelinks): a namesake); Q119147649 Scotch Fir near Wilton Dean (first dated 1896, after 1872); Q119154289 Scotch Firs, Rothiemurchus (first dated 1903, after 1872)
+        c08-p27: …, and marching along the same road to a tall [Scotch-fir] tree, twenty-five yards distant, which they …
+  "Scrophulariaceæ" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p78: …n monstrous individuals. Thus in most of the [Scrophulariaceæ] the fifth stamen is utterly aborted; yet we …
+  "Sexual Characters Variable" (1): Wikidata has no item of that name
+        c05-p42: Secondary [Sexual Characters Variable].—I think it will be admitted by naturalists,…
+  "Sexual Selection" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p01: …ance—its power at all ages and on both sexes—[Sexual Selection]—On the generality of intercrosses between in…
+  "Silene" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p21: …st readily be crossed; and another genus, as [Silene], in which the most persevering efforts have …
+  "Silla of Caraccas" (1): Wikidata has no item of that name
+        c12-p40: …in the low intervening hot countries. On the [Silla of Caraccas] the illustrious Humboldt long ago found spec…
+  "Silurian Lingula" (1): Wikidata has no item of that name
+        c11-p04: … reptiles in the sub-Himalayan deposits. The [Silurian Lingula] differs but little from the living species o…
+  "Silurian Molluscs" (1): Wikidata has no item of that name
+        c11-p04: …ies of this genus; whereas most of the other [Silurian Molluscs] and all the Crustaceans have changed greatly…
+  "Single Formation" (1): Wikidata has no item of that name
+        c10-p28: …ce of Numerous Intermediate Varieties in any [Single Formation].
+  "Single Vision" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p13: …ed until his famous “Two Essays upon Dew and [Single Vision]” appeared in 1818. In this paper he distinct…
+  "Sorbus" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p29: …arren. On the other hand, certain species of [Sorbus], when grafted on other species, yielded twic…
+  "Sorex" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p23: …semblance between a mouse and a shrew-mouse ([Sorex]), which belong to different orders; and the …
+  "Southwestern Australia" (1): Wikidata has no item of that name
+        c13-p12: … the species which swarm over equal areas in [Southwestern Australia] or at the Cape of Good Hope, we must admit t…
+  "Spatangus" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p47: …ing those of Echinus, and the other those of [Spatangus]; and such cases are always interesting as af…
+  "Spatula" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p34: The beak of a shoveller-duck ([Spatula] clypeata) is a more beautiful and complex st…
+  "Species of the Smaller Genera" (1): Wikidata has no item of that name
+        c02-p25: …n each Country vary more Frequently than the [Species of the Smaller Genera].
+  "Sphegidæ" (1): Wikidata has no item of that name
+        c08-p25: …up food for their own young. Some species of [Sphegidæ] (wasp-like insects) are likewise parasitic; …
+  "Spongilla" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p15: …ophical Journal”, vol. XIV, page 283) on the [Spongilla], clearly declares his belief that species ar…
+  "Squalodon" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p29: …ther mammals, but the tertiary Zeuglodon and [Squalodon], which have been placed by some naturalists …
+  "State of Development of Ancient" (1): Wikidata has no item of that name
+        c11-p42: On the [State of Development of Ancient] compared with Living Forms.
+  "Sterile Insects" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p47: …election as applied to Instincts: Neuter and [Sterile Insects].
+  "Sur l’Espèce" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-n28: …ie”. From other references in Godron’s work “[Sur l’Espèce]”, it seems that Bory St. Vincent, Burdach, P…
+  "Swaysland" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p22: …bufonius) which germinated and flowered. Mr. [Swaysland], of Brighton, who during the last forty year…
+  "Tachytes" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p25: …good reason for believing that, although the [Tachytes] nigra generally makes its own burrow and sto…
+  "Trachypterus" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p41: …nfirmation of the above view, that the adult [Trachypterus] arcticus, which is not a member of the Pleur…
+  "Transition of Organic Beings" (1): Wikidata has no item of that name
+        c06-p19: On the Origin and [Transition of Organic Beings] with peculiar Habits and Structure.—It has b…
+  "Tree of Life" (1): no candidate fits: Q2300489 Tree of Life Web Project (first dated 1995, after 1872); Q1020197 Böðvar Guðmundsson (first dated 1939, after 1872)
+        c04-p99: …eration I believe it has been with the great [Tree of Life], which fills with its dead and broken branch…
+  "Triassic" (1): no candidate fits: Q7840196 Triassic Nunatak (undated and little known (7 sitelinks): a namesake); Q106772739 Triassic Life of Germany (undated and little known (0 sitelinks): a namesake); Q106776539 Triassic Life of Great Britain (first dated 1887, after 1872)
+        c10-p51: …f existing species. But certain Jurassic and [Triassic] forms are now commonly admitted to be teleos…
+  "Trigonia" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p16: …e competition. For instance, some species of [Trigonia], a great genus of shells in the secondary fo…
+  "Troglodytes" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p61: …when hatched; how it is that the male wrens ([Troglodytes]) of North America, build “cock-nests,” to ro…
+  "Turan" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p31: …en with the court. “The monarchs of Iran and [Turan] sent him some very rare birds;” and, continu…
+  "Two Essays" (1): no candidate fits: Q17038523 Two Essays on Analytical Psychology (undated and little known (3 sitelinks): a namesake); Q110719980 Two Essays on Payout Policy: Strategic Interaction Effects and Union Effects (first dated 2012, after 1872); Q110720006 Two Essays on Corporate Finance: Financing Frictions and Corporate Decisions (first dated 2013, after 1872)
+        c00-p13: …is paper was not published until his famous “[Two Essays] upon Dew and Single Vision” appeared in 1818…
+  "Typotherium" (1): Wikidata has no item of that name
+        c11-p29: …nnecting link in the chain of mammals is the [Typotherium] from South America, as the name given to it …
+  "Umbelliferous" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p24: …er and inner flowers in some Compositous and [Umbelliferous] plants. Everyone is familiar with the differ…
+  "Unconscious Selection" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p01: …ently followed, their Effects—Methodical and [Unconscious Selection]—Unknown Origin of our Domestic Productions—C…
+  "Unity of Worlds" (1): Wikidata has no item of that name
+        c00-p32: …the Rev. Baden Powell, in his “Essays on the [Unity of Worlds]”, 1855. Nothing can be more striking than th…
+  "Unknown Origin" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p01: …Effects—Methodical and Unconscious Selection—[Unknown Origin] of our Domestic Productions—Circumstances fa…
+  "Verhand" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p30: …aaffhausen published an excellent pamphlet (“[Verhand]. des Naturhist. Vereins der Preuss. Rheinlan…
+  "Verlot" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p52: …etter and real illustration: According to M. [Verlot], some varieties of the double annual stock, …
+  "Vertébres" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p10: …oduction to his “Hist. Nat. des Animaux sans [Vertébres]”. In these works he up holds the doctrine th…
+  "Wealden" (1): no candidate fits: Q73072817 Wealden District Council (undated and little known (0 sitelinks): a namesake)
+        c10-p10: …e, that the great lines of escarpment in the [Wealden] district and those ranging across England, w…
+  "West Indian Islands" (1): no candidate fits: Q106255916 West Indian Islands Relief Act 1844 (undated and little known (0 sitelinks): a namesake); Q117799829 West Indian Islands (Telegraph) Act 1924 (undated and little known (0 sitelinks): a namesake)
+        c13-p19: …he islands near the shores of Australia. The [West Indian Islands], on the other hand, stand on a deeply submer…
+  "Western America" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p05: …amed three approximate faunas of Eastern and [Western America] and the eastern Pacific islands, yet many fi…
+  "Wheresoever" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-n09: …re appears to exist an adaptation to an end. [Wheresoever], therefore, all things together (that is all…
+  "White Female" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p13: …ad before the Royal Society “An Account of a [White Female], part of whose skin resembles that of a Negr…
+  "Whoever" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c15-p43: …oth sides of the question with impartiality. [Whoever] is led to believe that species are mutable w…
+  "Wide-ranging" (1): no candidate fits: Q57891683 Wide-Ranging Perspectives on Archaeology and Material Studies (dated 2010, after 1872)
+        c02-p22: [Wide-ranging], much-diffused, and common Species vary most…
+  "Zanthoxylon" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p15: …Hilaire gives the following cases: the genus [Zanthoxylon] belongs to a division of the Rutaceæ with a …
+  "Zeuglodon" (1): no candidate fits: Q135088688 Zeuglodon (dated 2012, after 1872)
+        c11-p29: …ent from all other mammals, but the tertiary [Zeuglodon] and Squalodon, which have been placed by som…
+  "Zoologisch-Anthropologische Untersuchungen" (1): Wikidata has no item of that name
+        c00-p34: …ut the year 1859 (see Prof. Rudolph Wagner, “[Zoologisch-Anthropologische Untersuchungen]”, 1861, s. 51) his conviction, chiefly groun…

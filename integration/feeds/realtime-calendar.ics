@@ -5,27 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Vitruvian Manager Realtime Calendar
 X-WR-CALDESC:Political events from six months ago to eighteen months ahead 
- (2026-06-10 to 2028-06-10)\, from Vitruvian Manager's Realtime Calendar.
+ (2026-06-11 to 2028-06-11)\, from Vitruvian Manager's Realtime Calendar.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VEVENT
-UID:ee820bd95ea3b941@jdpi.pages.dev
-DTSTAMP:20261208T165325Z
-DTSTART;VALUE=DATE:20260610
-DTEND;VALUE=DATE:20260611
-SUMMARY:Protests against the 2026 Iran war (Lebanon)
-DESCRIPTION:Hundreds of people rally in Hezbollah strongholds in southern s
- uburbs of Beirut\, Lebanon\, in support of Iran and its allies during the 
- war. Additionally\, the Al-Masirah\, a TV channel run by the Houthis\, rep
- orts a similar gathering in Sanaa\, Yemen.\n\nProtest: Lebanon\nReported b
- y AFP via Arab News: https://www.arabnews.com/node/2646693/middle-east\nSo
- urce: https://en.wikipedia.org/wiki/Protests_against_the_2026_Iran_war\nTe
- xt: Wikipedia (CC BY-SA 4.0)\, via Vitruvian Manager (jdpi.pages.dev).
-CATEGORIES:Protest
-URL:https://en.wikipedia.org/wiki/Protests_against_the_2026_Iran_war
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 BEGIN:VEVENT
 UID:72c509b1e8c48fb9@jdpi.pages.dev
 DTSTAMP:20261208T165325Z

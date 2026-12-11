@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T23:50:29.561Z",
+  "generated": "2026-12-11T09:26:21.986Z",
   "name": "Vitruvian Manager data catalogue",
   "publisher": "JDP-Iq",
   "description": "Every public dataset in Vitruvian Manager (VM, by JDP-Iq), with its fields, size, licence and sources. Read-only; no keys. Files are static JSON on this site; the MCP server (/mcp) and the JSON API (/api/v1/) query them with row and size caps.",
@@ -56,7 +56,7 @@
       "sources": [
         "The outlets' own RSS feeds, or Google News restricted to the outlet's site"
       ],
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "refresh": "static",
       "page": "q/headlines.html?view=current",
       "derivedFrom": [
@@ -1000,7 +1000,7 @@
       "title": "Realtime Calendar: recent and upcoming events",
       "module": "rt",
       "submodule": "calendar",
-      "description": "The Realtime Calendar's window: political events from six months ago to eighteen months ahead (2026-06-10 to 2028-06-10 at the last build): elections, referendums, summits, new leaders, coups, ceasefires, protests, court rulings and more.",
+      "description": "The Realtime Calendar's window: political events from six months ago to eighteen months ahead (2026-06-11 to 2028-06-11 at the last build): elections, referendums, summits, new leaders, coups, ceasefires, protests, court rulings and more.",
       "url": "integration/data/upcoming-political-events.json",
       "format": "json",
       "records": "records",
@@ -1071,7 +1071,7 @@
           "description": "month, when the date is known only to the month; absent when the day is known"
         }
       ],
-      "rows": 289,
+      "rows": 288,
       "licence": "Summaries from Wikipedia, CC BY-SA 4.0 (credit Wikipedia); facts from Wikidata (CC0) and UCDP/PRIO (CC BY 4.0); compilation © JDP-Iq. Leaders to 2015 after Archigos 4.1 (Goemans, Gleditsch and Chiozza), whose page states no licence: kept with its citation until VM’s owner decides.",
       "sources": [
         "Wikipedia national electoral calendars and lists of summits",
@@ -1091,7 +1091,7 @@
         "calendar/data/2010s.json",
         "calendar/data/2020s.json"
       ],
-      "bytes": 156986
+      "bytes": 156400
     },
     {
       "id": "intelligence-briefing-stories",
@@ -1422,15 +1422,15 @@
           "description": "The same item at the other outlets that carried it, each { source, url, title, access }"
         }
       ],
-      "rows": 483,
+      "rows": 476,
       "licence": "Titles, links and short summaries © their publishers, quoted for reference; classification and metadata © JDP-Iq.",
       "sources": [
         "RSS and Atom feeds of the journals, working-paper series, central banks, think tanks and economics desks listed in econ-briefing-sources"
       ],
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "refresh": "6-hourly",
       "page": "econ/briefing/index.html",
-      "bytes": 274449
+      "bytes": 269783
     },
     {
       "id": "econ-briefing-sources",
@@ -1563,10 +1563,10 @@
       "sources": [
         "RSS and Atom feeds of the journals, working-paper series, central banks, think tanks and economics desks listed in econ-briefing-sources"
       ],
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "refresh": "6-hourly",
       "page": "econ/briefing/index.html",
-      "bytes": 274449
+      "bytes": 269783
     },
     {
       "id": "science-briefing-stories",
@@ -1659,15 +1659,15 @@
           "description": "The same item at the other outlets that carried it, each { source, url, title, access }"
         }
       ],
-      "rows": 1392,
+      "rows": 1347,
       "licence": "Titles, links and short summaries © their publishers, quoted for reference; classification and metadata © JDP-Iq.",
       "sources": [
         "RSS and Atom feeds of the journals and science desks listed in science-briefing-sources (Springer Nature, AAAS, Cell Press, PNAS, APS, Wiley, IOP, AAS, PLOS, NASA, ESA and others)"
       ],
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "refresh": "6-hourly",
       "page": "science/briefing/index.html",
-      "bytes": 811148
+      "bytes": 785726
     },
     {
       "id": "science-briefing-sources",
@@ -1790,10 +1790,10 @@
       "sources": [
         "RSS and Atom feeds of the journals and science desks listed in science-briefing-sources (Springer Nature, AAAS, Cell Press, PNAS, APS, Wiley, IOP, AAS, PLOS, NASA, ESA and others)"
       ],
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "refresh": "6-hourly",
       "page": "science/briefing/index.html",
-      "bytes": 811148
+      "bytes": 785726
     },
     {
       "id": "digital-briefing-stories",
@@ -1891,15 +1891,15 @@
           "description": "The same item at the other outlets that carried it, each { source, url, title, access }"
         }
       ],
-      "rows": 1197,
+      "rows": 1143,
       "licence": "Titles, links and short summaries © their publishers, quoted for reference; classification and metadata © JDP-Iq.",
       "sources": [
         "RSS and Atom feeds of the journals, preprint servers, labs and technology desks listed in digital-briefing-sources"
       ],
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "refresh": "6-hourly",
       "page": "digital/briefing/index.html",
-      "bytes": 709706
+      "bytes": 674900
     },
     {
       "id": "digital-briefing-sources",
@@ -2042,10 +2042,10 @@
       "sources": [
         "RSS and Atom feeds of the journals, preprint servers, labs and technology desks listed in digital-briefing-sources"
       ],
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "refresh": "6-hourly",
       "page": "digital/briefing/index.html",
-      "bytes": 709706
+      "bytes": 674900
     },
     {
       "id": "political-calendar",
@@ -2229,20 +2229,20 @@
           "description": "English Wikipedia article"
         }
       ],
-      "rows": 16666,
+      "rows": 16980,
       "licence": "Wikidata facts, labels and descriptions CC0; tags and links © JDP-Iq. (Wikipedia summaries, CC BY-SA 4.0, are only in the full entity records.)",
       "sources": [
         "Wikidata (CC0)",
         "Every Vitruvian Manager submodule that mentions the entity"
       ],
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "refresh": "monthly",
       "page": "encyclopedia/index.html",
       "derivedFrom": [
         "lake/data/index.json",
         "lake/data/e/*.json"
       ],
-      "bytes": 4921035
+      "bytes": 5011680
     },
     {
       "id": "retrospective-wars",
@@ -3638,7 +3638,7 @@
       "sources": [
         "registry.json"
       ],
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "refresh": "on change",
       "page": "index.html",
       "derivedFrom": [

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T18:54:04.717Z",
+  "generated": "2026-12-12T23:51:44.911Z",
   "name": "Vitruvian Manager data catalogue",
   "publisher": "JDP-Iq",
   "description": "Every public dataset in Vitruvian Manager (VM, by JDP-Iq), with its fields, size, licence and sources. Read-only; no keys. Files are static JSON on this site; the MCP server (/mcp) and the JSON API (/api/v1/) query them with row and size caps.",
@@ -1071,7 +1071,7 @@
           "description": "month, when the date is known only to the month; absent when the day is known"
         }
       ],
-      "rows": 286,
+      "rows": 290,
       "licence": "Summaries from Wikipedia, CC BY-SA 4.0 (credit Wikipedia); facts from Wikidata (CC0) and UCDP/PRIO (CC BY 4.0); compilation © JDP-Iq. Leaders to 2015 after Archigos 4.1 (Goemans, Gleditsch and Chiozza), whose page states no licence: kept with its citation until VM’s owner decides.",
       "sources": [
         "Wikipedia national electoral calendars and lists of summits",
@@ -1081,7 +1081,7 @@
         "Wikidata (CC0)",
         "Wikipedia Current events portal (CC BY-SA), from January 2026"
       ],
-      "updated": "2026-12-08",
+      "updated": "2026-12-12",
       "refresh": "daily",
       "page": "q/calendar.html?period=contemporary",
       "derivedFrom": [
@@ -1091,7 +1091,7 @@
         "calendar/data/2010s.json",
         "calendar/data/2020s.json"
       ],
-      "bytes": 155277
+      "bytes": 157712
     },
     {
       "id": "intelligence-briefing-stories",
@@ -1134,16 +1134,16 @@
           "description": "Soft-news class when the story is not hard news: s sport, e entertainment, l lifestyle; absent for news"
         }
       ],
-      "rows": 5444,
+      "rows": 5312,
       "licence": "Headlines, standfirsts and links © their publishers, quoted for reference; selection and metadata © JDP-Iq.",
       "sources": [
         "RSS and Atom feeds of the publishers listed in intelligence-briefing-sources",
         "Political positions: AllSides Media Bias Ratings, otherwise Media Bias/Fact Check, adjusted to five steps"
       ],
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "refresh": "twice daily",
       "page": "q/briefing.html",
-      "bytes": 2350368
+      "bytes": 2293657
     },
     {
       "id": "intelligence-briefing-sources",
@@ -1208,10 +1208,10 @@
         "Media Bias/Fact Check",
         "The publishers' own feeds"
       ],
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "refresh": "twice daily",
       "page": "q/briefing.html",
-      "bytes": 2350368
+      "bytes": 2293657
     },
     {
       "id": "daily-synopsis-stories",
@@ -2129,7 +2129,7 @@
           "description": "month, when the date is known only to the month; absent when the day is known"
         }
       ],
-      "rows": 5886,
+      "rows": 5893,
       "licence": "Summaries from Wikipedia, CC BY-SA 4.0 (credit Wikipedia); facts from Wikidata (CC0) and UCDP/PRIO (CC BY 4.0); compilation © JDP-Iq. Leaders to 2015 after Archigos 4.1 (Goemans, Gleditsch and Chiozza), whose page states no licence: kept with its citation until VM’s owner decides.",
       "sources": [
         "Wikipedia national electoral calendars and lists of summits",
@@ -2139,10 +2139,10 @@
         "Wikidata (CC0)",
         "Wikipedia Current events portal (CC BY-SA), from January 2026"
       ],
-      "updated": "2026-12-08",
+      "updated": "2026-12-12",
       "refresh": "daily",
       "page": "q/calendar.html?period=history",
-      "bytes": 2909746
+      "bytes": 2913783
     },
     {
       "id": "encyclopaedia-entities",

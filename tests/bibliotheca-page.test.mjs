@@ -17,13 +17,14 @@ import { pageTest, launch, drawn } from './tools/pages.mjs';
 import { yearsText } from '../design/vm-click.js';
 import { builtOn } from './tools/as-built.mjs';
 import { aiByline } from '../bibliotheca/lib/marks.js';
+import { expandBook } from '../bibliotheca/lib/terms.js'; // a book file's terms in the full form
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const file = p => readFileSync(join(ROOT, p), 'utf8');
 const read = p => JSON.parse(file(p));
 const FIXTURE = read('bibliotheca/neo/fixture.json');
 const SHELF = read('bibliotheca/data/index.json');
-const PRINCE = read('bibliotheca/data/books/the-prince.json');
+const PRINCE = expandBook(read('bibliotheca/data/books/the-prince.json'));
 const TODAY = new Date('2026-10-30T12:00:00Z');
 // The only routes the shell accepts from a page (shell.js, 'prp:navigate').
 const SHELL_ROUTE = /^#\/[a-z-]+(\/[\w-]+){0,2}(\?at=[^#\s]*)?$/;
@@ -196,7 +197,7 @@ test('era: the National Analysis row opens the country it is about, or is left o
   const { todayCountries } = await import('../bibliotheca/neo/lib/era.js');
   const brief = read('national/data/brief.json'), byQid = new Map(brief.countries.filter(c => c.qid).map(c => [c.qid, c.iso3]));
   const lake = q => read(`lake/data/e/${+q.slice(1) % 512}.json`)[q];
-  const termsOf = slug => read(`bibliotheca/data/books/${slug}.json`).chapters.flatMap(c => c.paragraphs.flatMap(p => p.terms || []));
+  const termsOf = slug => expandBook(read(`bibliotheca/data/books/${slug}.json`)).chapters.flatMap(c => c.paragraphs.flatMap(p => p.terms || []));
   const manifesto = termsOf('communist-manifesto'), prince = termsOf('the-prince'), onWar = termsOf('on-war');
   const pestle = cs => eraRows([1847, 1848], { countries: cs, today: TODAY }).filter(r => r.module === 'pestle').map(r => [r.id, r.at, r.today, r.place]);
   // The built books by shape, whatever the day: three countries at most, each one National Analysis lists, the book's
@@ -303,7 +304,7 @@ test('frames: a pane frame moves by hash on its own page, and loads anything els
 /* ---------- the data as the page reads it ---------- */
 test('data: every term of every book on the shelf renders, and every paragraph can be addressed', () => {
   for (const row of SHELF.books) {
-    const book = read(`bibliotheca/data/books/${row.slug}.json`);
+    const book = expandBook(read(`bibliotheca/data/books/${row.slug}.json`));
     assert.equal(book.slug, row.slug);
     assert.deepEqual(readHash(writeHash({ book: row.slug })).book, row.slug, `${row.slug} is a slug the address keeps`);
     const ns = book.chapters.map(c => c.n);
@@ -1133,7 +1134,7 @@ test('page: every book\'s byline links its author only to an entry the Master In
     const { page, errors, ctx } = await reading(browser, `#book=${SHELF.books[0].slug}`, { viewport: { width: 1440, height: 900 }, ar: false });
     const seen = [];
     for (const row of SHELF.books) {
-      const b = read(`bibliotheca/data/books/${row.slug}.json`), q = b.author?.qid;
+      const b = expandBook(read(`bibliotheca/data/books/${row.slug}.json`)), q = b.author?.qid;
       await page.goto(`${BASE}/bibliotheca/neo/#book=${row.slug}`, { waitUntil: 'domcontentloaded' });
       await page.waitForFunction(([t, name]) => document.querySelector('#book-title')?.textContent === t && document.querySelector('#byline')?.textContent.startsWith(name), [b.title, b.author.name], { timeout: 20000 });
       // An entry is looked up before the name is linked: wait for the link where there is an entry.

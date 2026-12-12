@@ -37,6 +37,11 @@
 //     chapters: [ { n, heading, title, part?, words, paragraphs: [ { id, kind, note?, text, terms: [ { s, e, qid, label } ],
 //       by?, model?, made?, from?, reviewedBy?, reviewer? } ] } ]
 //   }
+//   as every script and page reads it (shelf.mjs readBook; bibliotheca/lib/terms.js expandBook). The file stores the
+//   terms in a smaller form (since December 2026; lib/terms.js, written by shelf.mjs bookJson): the head has
+//   entities: [[qid, label], …] (each entity once, in order of first appearance) just before chapters, and a paragraph
+//   with terms has t: [s, e, k, …] (k the entity's place in the table) after its text in place of terms; a paragraph
+//   with none has neither.
 //   by (the marks design (a)): absent for the book's own text; "ai" for a paragraph or note an AI model wrote for VM,
 //   with model ("Claude"), made (ISO date), from (optional), reviewedBy ("none" or "person") and reviewer ({ name,
 //   date }, only with "person"), which the reader marks "Written by AI"; "rules" for one a script filled in from data

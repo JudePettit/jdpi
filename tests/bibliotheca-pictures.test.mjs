@@ -11,6 +11,7 @@ import { fileURLToPath } from 'node:url';
 import { refusals, uploadSrc, LIMITS as BUILDER_LIMITS } from '../bibliotheca/scripts/build-pictures.mjs';
 import { LIMITS, STILL_KEY, frontStill, chapterStills, moves, motionVars, lowData, creditParts, stillHtml, sourcesParts, sourcePages, authorText, partsHtml, stillScene } from '../bibliotheca/neo/lib/stills.js';
 import { UNKNOWN_AUTHOR, COMMONS, PD_ART, SHOW_PICTURE, PAUSE_PICTURE, fullPicture, stillRead } from '../bibliotheca/lib/marks.js';
+import { expandBook } from '../bibliotheca/lib/terms.js'; // a book file's terms in the full form
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const read = p => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
@@ -21,7 +22,7 @@ const CACHE = read('bibliotheca/scripts/pictures-cache.json');
 const INDEX = read(`${DIR}/index.json`);
 const FILES = readdirSync(join(ROOT, DIR)).filter(f => f.endsWith('.json') && f !== 'index.json').sort();
 const PICS = Object.fromEntries(FILES.map(f => [f.replace(/\.json$/, ''), read(`${DIR}/${f}`)]));
-const book = slug => read(`bibliotheca/data/books/${slug}.json`);
+const book = slug => expandBook(read(`bibliotheca/data/books/${slug}.json`));
 const all = () => Object.entries(PICS).flatMap(([slug, f]) => f.pictures.map(p => ({ slug, p })));
 const ISO_DAY = /^\d{4}-\d{2}-\d{2}$/;
 const LICENCE = /^(Public domain|CC0( 1\.0)?|CC BY \d\.\d|CC BY-SA \d\.\d)$/;

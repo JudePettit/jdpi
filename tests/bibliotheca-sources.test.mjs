@@ -12,6 +12,7 @@ import {
   check, checkFile, derive, scriptBasis, plain, isShown, basisText, flagText, readerTexts, linksOn, linksFrom, kindOfType, yearsFrom,
 } from '../bibliotheca/lib/sources.js';
 import { builtOn, readAfter } from './tools/as-built.mjs';
+import { expandBook } from '../bibliotheca/lib/terms.js'; // a book file's terms in the full form
 
 const read = p => JSON.parse(readFileSync(new URL('../' + p, import.meta.url), 'utf8'));
 const ID = /\b(?:ACT|PART|WIT|OWN|BORNAFTER|FROMOTHERS|OUTSIDE|RETROSPECTIVE|CONTEMPORARY|UNKNOWN|FORERUNNER|POLEMIC|AS-TOLD-TO|DISPUTED)\b|\bQ\d+\b|\bP\d+\b/;
@@ -289,7 +290,7 @@ test('the Master Index types map onto the three kinds', () => {
 // ---- The reviewed file against the rule, the shelf and the Master Index.
 const FILE = read(LINKS_PATH);
 const SHELF = read('bibliotheca/data/index.json');
-const book = slug => read(`bibliotheca/data/books/${slug}.json`);
+const book = slug => expandBook(read(`bibliotheca/data/books/${slug}.json`));
 const volumes = slug => SHELF.books.filter(b => b.slug === slug || b.set?.slug === slug).map(b => b.slug);
 const lake = q => { const s = read(`lake/data/e/${+q.slice(1) % 512}.json`); return s[q] || null; };
 

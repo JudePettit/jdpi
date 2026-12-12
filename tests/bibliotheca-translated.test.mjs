@@ -15,6 +15,7 @@ import { join, extname, basename } from 'node:path';
 import { tmpdir } from 'node:os';
 import { spawnSync, execFileSync } from 'node:child_process';
 import { BOOKS, INDEX, ROOT, MAX_BYTES, checkTranslated, bookJson, ENGLISH_LICENCE } from '../bibliotheca/scripts/shelf.mjs';
+import { expandBook } from '../bibliotheca/lib/terms.js';
 import { TRANSLATED, servedTranslated, heldOut, sourceBook, insideRepo, VM_TRANSLATIONS } from '../bibliotheca/scripts/translated.mjs';
 import { translatedRecord, T_KINDS } from '../bibliotheca/scripts/build-book.mjs';
 import { PARTS, FORMAT, ID_RE, EDICT_CITATION, FS_CITATION, haystack, tableStrings, restoreItem, partJson, writeTranslated, listFiles, servedWorkingRefs, workingRefs, workingRefsDeep, readerText, PAGE_FIELDS, PICTURE_PAGE, quotedSpans, foundIn, quoteList, apparatusStrings, NOT_MATCHED } from '../bibliotheca/scripts/build-translated.mjs';
@@ -34,7 +35,7 @@ const CHINESE = ['xunzi', 'salt-and-iron'];
 function load(t) {
   const dir = t.served ? join(ROOT, 'bibliotheca', 'data') : heldOut(t);
   const file = t.served ? join(BOOKS, `${t.slug}.json`) : join(dir, `${t.slug}.json`);
-  const book = read(file);
+  const book = expandBook(read(file)); // its terms in the full form (bibliotheca/lib/terms.js)
   const parts = book.parts.chapters.map(n => {
     const f = join(t.served ? PARTS : join(dir, 'parts'), t.slug, `c${pad2(n)}.json`);
     return { file: f, part: read(f) };

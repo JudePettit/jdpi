@@ -23,12 +23,13 @@ import { aiLabel, aiByline, longDate, parseSigns, pictureUrls, fullPicture, text
 import { pageStrings, englishScope, translatedChapterHtml, partPath } from '../bibliotheca/neo/lib/translated.js';
 import { labelPassage } from '../bibliotheca/neo/lib/narrate.js';
 import { fmtEra } from '../bibliotheca/neo/lib/era.js';
+import { expandBook } from '../bibliotheca/lib/terms.js'; // a book file's terms in the full form
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const read = p => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
 const SHELF = read('bibliotheca/data/index.json');
 const EDICT = 'diocletian-edict', STARS = 'suwar-al-kawakib-columbia-ms-or-442', XUNZI = 'xunzi-four-chapters', SALT = 'salt-and-iron-1';
-const book = slug => read(`bibliotheca/data/books/${slug}.json`);
+const book = slug => expandBook(read(`bibliotheca/data/books/${slug}.json`));
 const part = (slug, n) => read(`bibliotheca/data/${partPath(slug, n)}`);
 const pad = n => String(n).padStart(2, '0');
 const BASE = (process.env.JDPI_URL || '').replace(/\/$/, '');

@@ -5,46 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Vitruvian Manager Realtime Calendar
 X-WR-CALDESC:Political events from six months ago to eighteen months ahead 
- (2026-06-11 to 2028-06-11)\, from Vitruvian Manager's Realtime Calendar.
+ (2026-06-12 to 2028-06-12)\, from Vitruvian Manager's Realtime Calendar.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VEVENT
-UID:72c509b1e8c48fb9@jdpi.pages.dev
-DTSTAMP:20261208T165325Z
-DTSTART;VALUE=DATE:20260611
-DTEND;VALUE=DATE:20260612
-SUMMARY:China imposes sanctions on Philippine defense secretary Gilbert Teo
- doro (Philippines)
-DESCRIPTION:China imposes sanctions on Philippine defense secretary Gilbert
-  Teodoro\, citing remarks he made at the recent Shangri-La Dialogue that C
- hina said undermined its interests and bilateral relations. China also ban
- s him\, his wife\, and their son from entering the mainland\, Hong Kong\, 
- and Macau.\n\nSanctions: Philippines\nReported by AFP via The Star: https:
- //www.thestar.com.my/aseanplus/aseanplus-news/2026/06/11/china-sanctions-p
- hilippine-defence-chief-for-039irresponsible-remarks039\nSource: https://e
- n.wikipedia.org/wiki/China%E2%80%93Philippines_relations\nText: Wikipedia 
- (CC BY-SA 4.0)\, via Vitruvian Manager (jdpi.pages.dev).
-CATEGORIES:Sanctions
-URL:https://en.wikipedia.org/wiki/China%E2%80%93Philippines_relations
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:6f0c8f6efe2b1ae6@jdpi.pages.dev
-DTSTAMP:20261208T165325Z
-DTSTART;VALUE=DATE:20260611
-DTEND;VALUE=DATE:20260612
-SUMMARY:John Healey resigns as Secretary of State for Defence (United Kingd
- om)
-DESCRIPTION:John Healey resigned as Secretary of State for Defence on 11 Ju
- ne 2026\, having held the office since 5 July 2024.\n\nResignation: United
-  Kingdom\nSource: https://en.wikipedia.org/wiki/John_Healey\nText: Wikiped
- ia (CC BY-SA 4.0)\, via Vitruvian Manager (jdpi.pages.dev).
-CATEGORIES:Resignation
-URL:https://en.wikipedia.org/wiki/John_Healey
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 BEGIN:VEVENT
 UID:5c7bfe5815ffbbb2@jdpi.pages.dev
 DTSTAMP:20261208T165325Z

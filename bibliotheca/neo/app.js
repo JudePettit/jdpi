@@ -14,7 +14,8 @@
    Data, built by bibliotheca/scripts/build-book.mjs (its header holds the contract):
      ../data/index.json            the shelf: { generated, books: [{ slug, title, author, translator, year, era, words, … }] }
      ../data/books/<slug>.json     one book: { …, chapters: [{ n, heading, title, words, paragraphs: [{ id, kind, text,
-                                   terms: [{ s, e, qid, label }] }] }] }, s/e being string offsets into text
+                                   terms: [{ s, e, qid, label }] }] }] }, s/e being string offsets into text (as
+                                   ../lib/terms.js expandBook reads them from the file's smaller stored form)
    Address (lib/hash.js): #book=<slug>&ch=<n>&p=<paragraph id>&t=<QID>&pane=<terms|ency|vm>&show=<screen>&era=term (show:
    the screen shown in the pane, with pane=vm; era=term: the term's own era chosen there). The page writes it with
    history.replaceState as the reader moves, so the shell's Back and Forward stay the shell's own, and re-reads it on
@@ -66,6 +67,7 @@ import { clickDetail, isPlaceKind, kindOf, opensOn, readPeriods, resolve, yearsT
 import { formatSpan } from '../../design/vm-dates.js';
 import { readMode, writeMode } from './lib/mode.js';
 import { esc, paragraphHtml, distinctTerms, termCount, chapterLabel, validTerms } from './lib/text.js';
+import { expandBook } from '../lib/terms.js';
 import { eraRows, eraFromFacts, bookEra, fmtEra, fmtYear, kardashevStep, kardashevPolity, todayCountries, KARDASHEV_STEPS } from './lib/era.js';
 import { inSidePane, sideFrame, splitter, fullScreen, skipFrontMatter as skipMatter, watchEntry, shellGo, SHELL_ROUTE, canFrame, card } from '../../design/prp-split.js';
 import { shellHash, shellUrl } from '../../kino/lib/links.js';
@@ -209,7 +211,9 @@ async function loadBook(slug) {
   // The source links are read with the book, so their line is in the front matter before a deep link scrolls (a line
   // added afterwards would push the paragraph down from under the head); so is the picture file, whose front picture
   // keeps its room from the start (the image itself is asked for later).
-  try { [book, links, stills] = await Promise.all([getJson(`${DATA}books/${encodeURIComponent(slug)}.json`), loadLinks().catch(() => null), loadStills(slug)]); } catch (e) {
+  // A book file stores its terms in the smaller form (../lib/terms.js); expandBook gives every paragraph its terms in
+  // full, and passes a file in the full form (the fixture, a file from before December 2026) as it is.
+  try { [book, links, stills] = await Promise.all([getJson(`${DATA}books/${encodeURIComponent(slug)}.json`).then(expandBook), loadLinks().catch(() => null), loadStills(slug)]); } catch (e) {
     if (seq === S.bookSeq) $('#text').innerHTML = `<p class="prp-empty">This book could not load: ${esc(e.message)}</p>`;
     return false;
   }

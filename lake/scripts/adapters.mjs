@@ -18,6 +18,7 @@ import { groupBattles, figureLine } from '../../battlefield/focus/figures.mjs';
 import { leaderText } from './resolve.mjs';
 import { CANON, CANON_LABELS, canonNote, canonContext } from './canon.mjs';
 import { LAKE_AI } from '../../bibliotheca/lib/marks.js';
+import { expandBook } from '../../bibliotheca/lib/terms.js';
 
 export const JDPI = 'https://jdpi.pages.dev/';
 const RETRO = 'https://hp-retrospective.pages.dev/';
@@ -201,7 +202,7 @@ export function progress({ jdpiDir }) {
 }
 
 /** Bibliotheca (the module; Kino's until November 2026): every entity a book's reader tags, and each book's cast.
- *  The tags are the book's own (bibliotheca/data/books/<slug>.json, each paragraph's `terms`, made by
+ *  The tags are the book's own (bibliotheca/data/books/<slug>.json, each paragraph's `terms` as expandBook reads them, made by
  *  bibliotheca/scripts/tag-terms.mjs against the book's lake: since 11 December 2026 (BI-18) the lake less every other
  *  book's cast, with this book's cast and the names it adopted then, bibliotheca/scripts/adopted.mjs; until then the
  *  whole lake, so a name one book's cast fed here tagged every book): every entity Augmented Books marks in the text counts there,
@@ -230,7 +231,8 @@ export function bibliotheca({ jdpiDir }) {
   const slugs = [...new Set([...casts.keys(), ...files(booksDir).map(f => f.slice(0, -5))])].sort();
   const out = [];
   for (const slug of slugs) {
-    const cast = casts.get(slug), path = join(booksDir, `${slug}.json`), book = existsSync(path) ? json(path) : null;
+    // the book's terms in the full form, whichever form its file stores them in (bibliotheca/lib/terms.js)
+    const cast = casts.get(slug), path = join(booksDir, `${slug}.json`), book = existsSync(path) ? expandBook(json(path)) : null;
     const byQid = new Map(), group = (qid, label) => byQid.get(qid) || byQid.set(qid, { label, names: new Set(), fed: new Set(), mentions: 0, first: null, marked: 0, marks: new Set(), at: null, where: new Map() }).get(qid);
     for (const r of cast?.records || []) {
       if (r.decision !== 'auto' || !/^Q\d+$/.test(r.qid || '')) continue;

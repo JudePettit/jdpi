@@ -13,11 +13,12 @@ import { parseSigns, GAP_CAUSE, WORDS_PROSE, ORIGINAL_TEXTS_PD, ENGLISH_CC_BY_SA
 import { tableStrings, TABLE_SKIP as BUILD_SKIP } from '../bibliotheca/scripts/build-translated.mjs';
 import { pageStrings, TABLE_SKIP, translatedChapterHtml, partFills, originalHtml, tableHtml, englishScope, partPath, DENARIUS, DENARIUS_HTML, DENARIUS_LABEL, denariusHtml } from '../bibliotheca/neo/lib/translated.js';
 import { paragraphHtml } from '../bibliotheca/neo/lib/text.js';
+import { expandBook } from '../bibliotheca/lib/terms.js'; // a book file's terms in the full form
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const read = p => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
 const EDICT = 'diocletian-edict', STARS = 'suwar-al-kawakib-columbia-ms-or-442';
-const book = slug => read(`bibliotheca/data/books/${slug}.json`);
+const book = slug => expandBook(read(`bibliotheca/data/books/${slug}.json`));
 const part = (slug, n) => read(`bibliotheca/data/${partPath(slug, n)}`);
 const count = (html, cls) => (html.match(new RegExp(`class="${cls}"`, 'g')) || []).length;
 const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');

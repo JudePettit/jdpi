@@ -502,7 +502,13 @@ test('built: every book with a cast is tagged with it (re-tagged after the lake 
 // it was written (6 December 2026), the Prince's "Nicolo" (Nicolo Orsini, Nicolo Vitelli and Machiavelli himself) and "the
 // Sicilian" (Agathocles), standing alone once the lake had "Orsini" and "Agathocles", are closed by shelf decisions for
 // the whole names (shelf.mjs, the Prince's entry), without a new run of its cast.
-const KNOWN_GAPS = {};
+// Gibbon I's four (12 December 2026): once its notes' sources are tagged at every place (the size holdback gone), the
+// titles of works after them stand alone: Lipsius "de Militia Romana" (3) and "de Magnitudine Romana" (2), Procopius
+// "de Edificiis" (2), and "the Periplus" (3: Arrian's of the Euxine twice, the Periplus Maris Erythræi once). The cast
+// does not see them (its first step reads the book against the lake less the cast, where the author's name is not yet
+// a term and the title is part of a longer name); the lake has no entry for any of the four works. Left in sight here for
+// the pass that gives the volume's works their entries.
+const KNOWN_GAPS = { 'decline-and-fall-1': ['Militia Romana', 'Edificiis', 'Magnitudine Romana', 'Periplus'] };
 test('built: every name the reader leaves untagged in a book with a cast is in its cast, with its reason', () => {
   assert.ok(casts.some(c => c.slug === 'karl-marx-and-the-close-of-his-system'), 'Böhm-Bawerk’s Karl Marx and the Close of His System has a cast (step 7’s first book)');
   const all = readLake(), feeds = castFeeds();

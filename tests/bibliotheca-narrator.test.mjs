@@ -19,12 +19,13 @@ import { loadContext, validateScript } from '../kino/scripts/validate.mjs';
 import { readMode, writeMode } from '../bibliotheca/neo/lib/mode.js';
 import { readHash, writeHash } from '../bibliotheca/neo/lib/hash.js';
 import { gate, dayCount, probe, Narrator, KEYS } from '../bibliotheca/neo/lib/narrator.js';
+import { expandBook } from '../bibliotheca/lib/terms.js'; // a book file's terms in the full form
 
 const V = globalThis.PRPVoice;
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const read = p => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
 const SHELF = read('bibliotheca/data/index.json');
-const BOOKS = SHELF.books.map(b => read(`bibliotheca/data/books/${b.slug}.json`));
+const BOOKS = SHELF.books.map(b => expandBook(read(`bibliotheca/data/books/${b.slug}.json`)));
 const PRINCE = BOOKS.find(b => b.slug === 'the-prince');
 const FIXTURE = read('bibliotheca/neo/fixture.json');
 const flush = () => new Promise(r => setImmediate(r));

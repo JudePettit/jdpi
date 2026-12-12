@@ -14,12 +14,13 @@ import {
   signHtml, maskForTags, spokenText, SIGN_NAMES, AI_BYLINE_TAIL, longDate, signDir,
 } from '../bibliotheca/lib/marks.js';
 import { BOOKS, INDEX, checkTranslated, indexEntry } from '../bibliotheca/scripts/shelf.mjs';
+import { expandBook } from '../bibliotheca/lib/terms.js';
 import { servedTranslated } from '../bibliotheca/scripts/translated.mjs';
 import { PARTS } from '../bibliotheca/scripts/build-translated.mjs';
 
 const read = p => JSON.parse(readFileSync(p, 'utf8'));
 const pad2 = n => String(n).padStart(2, '0');
-const served = Object.fromEntries(servedTranslated().map(t => [t.slug, read(join(BOOKS, `${t.slug}.json`))]));
+const served = Object.fromEntries(servedTranslated().map(t => [t.slug, expandBook(read(join(BOOKS, `${t.slug}.json`)))]));
 const edict = served['diocletian-edict'], stars = served['suwar-al-kawakib-columbia-ms-or-442'];
 const xunzi = served['xunzi-four-chapters'], salt = served['salt-and-iron-1'];
 

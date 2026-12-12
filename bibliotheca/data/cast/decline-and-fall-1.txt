@@ -1,8 +1,8 @@
-The History of the Decline and Fall of the Roman Empire, Volume I: the cast — 1415 names the lake does not know, seen at least twice (Wikidata: 0 requests, 12286 answers from the cache)
-  resolved 764 into 724 records: 471 auto (fed to the lake), 253 review (fed once a human flips them); 428 unresolved; 223 skipped by the overrides
+The History of the Decline and Fall of the Roman Empire, Volume I: the cast — 1423 names the lake does not know, seen at least twice (Wikidata: 0 requests, 12337 answers from the cache)
+  resolved 772 into 729 records: 480 auto (fed to the lake), 249 review (fed once a human flips them); 428 unresolved; 223 skipped by the overrides
   threshold 0.75; 1002 overrides; era 98–324, names bound to 1776 (1776 for a name only a note uses)
 
-Auto: fed to the lake: 471
+Auto: fed to the lake: 480
   conf  qid        type         dates       name (mentions) + other forms                  label — description
   0.85  Q8413      person       272–337     Constantine (176)                               Constantine the Great — Roman emperor from 306 to 337 and first to convert to Christianity (272–33
   0.96  Q43107     person       244–316     Diocletian (150)                                Diocletian — Augustus of the Eastern Roman Empire (244-311)
@@ -27,7 +27,9 @@ Auto: fed to the lake: 471
   0.89  Q184549    person       263–325     Licinius (64)                                   Licinius — Roman emperor from 308 to 324
   0.92  Q584       place                    Rhine (64)                                      Rhine — river in Western Europe to the North Sea
   0.79  Q142999    person       265–339     Eusebius (63) + Euseb                           Eusebius of Caesarea — Greek Christian scholar, c. 260–c. 339
+  0.84  Q314694    person       363–370     Eutropius (60) + Eutrop                         Eutropius — 4th century Roman historian and official
   0.97  Q182070    person       278–312     Maxentius (57)                                  Maxentius — Roman emperor (r. 306–312)
+  0.96  Q275606    person       320–390     Aurelius Victor (55)                            Aurelius Victor — 4th century Roman historian and politician
   0.42  Q534986    null         201–301     Vopiscus (55) + Vopisc                          Flavius Vopiscus — one of the supposed authors of Historia Augusta
   0.97  Q46750     person       200–260     Valerian (53)                                   Valerian — Roman emperor
   0.98  Q174929    person       150–220     Tertullian (49)                                 Tertullian — Roman Christian theologian and writer (c. 155 – c. 220)
@@ -38,6 +40,7 @@ Auto: fed to the lake: 471
   0.91  Q34589     place                    Euphrates (42)                                  Euphrates — river in Asia
   0.89  Q302       person       7 BC–30     Christ (40)                                     Jesus Christ — central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)
   0.83  Q131195    person       250–306     Constantius (39) + Chlorus                      Constantius Chlorus — Roman emperor (250-306)
+  0.96  Q209102    person       240–317     Lactantius (39) + Lactant                       Lactantius — Roman Christian author (c. 250 - c. 325)
   0.89  Q87        polity       331 BC–     Alexandria (38)                                 Alexandria — port city on the Mediterranean coast of Egypt
   0.91  Q45936     person       64 BC–23    Strabo (38)                                     Strabo — Greek geographer, philosopher and historian (64/63 BC–c.24 AD)
   0.95  Q10133     person       70–126      Sueton (38) + Suetonius, Suet                   Suetonius — late 1st/early 2nd-century Roman historian
@@ -45,14 +48,15 @@ Auto: fed to the lake: 471
   0.97  Q187004    person       222–283     Carus (33)                                      Carus — Roman emperor
   0.98  Q1762      person       203–222     Elagabalus (33)                                 Elagabalus — Roman Emperor (218-222)
   0.78  Q32052     person       1074–1145   Zonaras (33)                                    John Zonaras — 12th century Byzantine chronicler and theologian
-  0.96  Q209102    person       240–317     Lactantius (32)                                 Lactantius — Roman Christian author (c. 250 - c. 325)
   0.67  Q371319    person       180–242     Artaxerxes (31) + Ardshir                       Ardashir I — founder of the Sassanid Empire (r. 224–242)
   0.87  Q6343      polity       801 BC–146 BC Carthage (30)                                   Carthage — historical city in Tunisia
   0.89  Q1413      person       37–68       Nero (30)                                       Nero — fifth and last Roman Emperor of Julio-Claudian dynasty (54–68)
   0.75  Q753824    place                    Illyricum (29)                                  Illyricum — Roman province from 27 BC to 69/79 AD
   0.93  Q33941     person       331–363     Julian (28)                                     Julian — last Pagan Roman emperor, reigned 361 to 363
   0.90  Q1286      place                    Alps (27)                                       Alps — major mountain range system in central Europe
+  0.92  Q172198    person       330–395     Ammian (27) + Ammianus Marcellinus, Ammianus    Ammianus Marcellinus — 4th-century Roman historian and author of the Res Gestae
   0.92  Q1218      place        4000 BC–    Jerusalem (27)                                  Jerusalem — city in the Middle East, holy to the three Abrahamic religions
+  0.73  Q65260     person       1693–1755   Mosheim (27)                                    Johann Lorenz von Mosheim — German church historian
   0.93  Q1830      person       201–251     Decius (26)                                     Decius — Roman Emperor (201-251)
   0.84  Q1407      person       42 BC–37    Tiberius (26)                                   Tiberius — second Roman Emperor from 14 to 37 AD
   0.91  Q41523     person       40–120      Plutarch (25)                                   Plutarch — Greek philosopher and historian (c. AD 46 – after AD 119)
@@ -69,8 +73,6 @@ Auto: fed to the lake: 471
   0.97  Q170062    place        20–107      Pannonia (22)                                   Pannonia — province of the Roman Empire (20 - 107 AD)
   1.00  Q490       polity       600 BC–     Milan (21)                                      Milan — Italian commune and capital city of Lombardy
   0.65  Q172520    person       250–330     Tiridates (21)                                  Tiridates III of Armenia — King of Armenia and Saint
-  0.92  Q172198    person       330–395     Ammian (20) + Ammianus Marcellinus              Ammianus Marcellinus — 4th-century Roman historian and author of the Res Gestae
-  0.60  Q314694    person       363–370     Eutrop (20)                                     Eutropius — 4th century Roman historian and official
   0.89  Q183089    person       189–211     Geta (20)                                       Geta — Roman emperor from 209 to 211
   0.83  Q2039      person       59 BC–17    Livy (20)                                       Titus Livius — Roman historian (59 BC – AD 17)
   0.92  Q170472    person       185–254     Origen (20)                                     Origen — Christian scholar, ascetic, and theologian (c. 185 – c. 253)
@@ -107,6 +109,7 @@ Auto: fed to the lake: 471
   0.80  Q628720    person       200–190     Cleander (13)                                   Marcus Aurelius Cleander — Freedman and favourite of emperor Commodus (died 190)
   0.83  Q16869     place        330–1922    Constantinople (13)                             Constantinople — capital of the Eastern Roman, Latin and Ottoman Empires, currently Istanbul, Turk
   0.74  Q1363688   polity       900 BC–146 BC Corinth (13)                                    Ancient Corinth — city-state in ancient Greece
+  0.93  Q185223    person       150–229     Dion Cassius (13)                               Cassius Dio — Greco-Roman statesman and historian (c. 155–c. 235)
   0.86  Q6514      place                    Hellespont (13)                                 Dardanelles — strait in northwestern Turkey
   0.79  Q11767     polity                   Mesopotamia (13)                                Mesopotamia — historical region within the Tigris–Euphrates river system
   0.95  Q46821     person       254–284     Numerian (13)                                   Numerian — Roman emperor (r. 283–284)
@@ -130,6 +133,7 @@ Auto: fed to the lake: 471
   0.60  Q312603    person       250–269     Posthumus (11)                                  Postumus — 3rd-century Roman usurper
   0.90  Q21195     place                    Scandinavia (11)                                Scandinavia — region in Northern Europe
   0.88  Q316098    person       19 BC–31    Velleius Paterculus (11) + Vell                 Marcus Velleius Paterculus — Roman historian, soldier and senator (c.19 BC - c. AD 31)
+  0.69  Q330089    person       1731–1805   Anquetil (10)                                   Abraham Hyacinthe Anquetil-Duperron — French orientalist (1731–1805)
   0.85  Q42040     work                     Apocalypse (10)                                 Book of Revelation — final book of the New Testament
   0.94  Q31845     person       89–175      Arrian (10)                                     Arrian — philosopher, historian, priest
   0.87  Q312910    person       220–268     Aureolus (10)                                   Aureolus — usurper of the Roman Empire (died 268)
@@ -142,10 +146,12 @@ Auto: fed to the lake: 471
   0.82  Q9200      person       5–66        Paul (10)                                       Paul the Apostle — Early Christian apostle and missionary (c. AD 5 – c. 64/65)
   0.81  Q2186      person       771 BC–717 BC Romulus (10)                                    Romulus — legendary founder and first king of Rome
   0.61  Q410453    place                    Æthiopia (9)                                    Aethiopia — ancient name for the greater region of Africa
+  0.58  Q8018      person       354–430     Augustin (9)                                    Augustine of Hippo — Christian theologian, philosopher, and saint (354–430)
   0.81  Q190827    place                    Autun (9)                                       Autun — commune in Saône-et-Loire, France
   0.90  Q171241    person       90 BC–20 BC Diodorus Siculus (9) + Diodor                   Diodorus Siculus — 1st-century BC Greek historian
   0.79  Q1190403   polity       302 BC–     Edessa (9)                                      Edessa — ancient city in upper Mesopotamia, modern day Urfa, Southeast Turkey
   0.90  Q199946    person       232–276     Florianus (9)                                   Florian — Roman emperor (276)
+  0.74  Q315871    person       1547–1606   Lipsius (9)                                     Justus Lipsius — Flemish philologist, philosopher and legal scholar (1547-1606)
   0.60  Q60586     person       1776–1831   Niebuhr (9)                                     Barthold Georg Niebuhr — Danish-German statesman and historian (1776–1831)
   0.91  Q7198      person       43 BC–17    Ovid (9)                                        Ovid — Roman poet (43 BC – 17/18 AD)
   0.93  Q315765    person       142–211     Papinian (9)                                    Papinian — Roman jurist (142–212)
@@ -188,6 +194,7 @@ Auto: fed to the lake: 471
   0.55  Q68320     person       1727–1799   Gatterer (7)                                    Johann Christoph Gatterer — German historian (1727-1799)
   0.64  Q170164    person       250–330     Helena (7)                                      Helena Augusta — saint, first wife of Roman emperor Constantius Chlorus, and mother of Emperor Con
   0.86  Q913582    place        290 BC–476  Italia (7) + Roman Italy                        Roman Italy — Italy in Ancient Roman times
+  0.67  Q312491    person       490–578     John Malala (7)                                 John Malalas — 6th-century Byzantine Greek chronicler
   0.63  Q41866     person       482–565     Justinian (7)                                   Justinian I — Eastern Roman Emperor who ruled from 527 to 565 (482-565)
   0.75  Q670338    person       300–400     Nazarius (7)                                    Nazarius — Latin rhetorician and panegyrist
   0.96  Q18813     work         100–        New Testament (7)                               New Testament — second division of the Christian biblical canon
@@ -200,6 +207,7 @@ Auto: fed to the lake: 471
   0.70  Q39193     polity                   Bohemia (6)                                     Bohemia — historical region in the Czech Republic
   0.38  Q3660711   place                    Carrhæ (6)                                      Carrhae — major ancient city in Upper Mesopotamia
   0.84  Q175121    person       115 BC–53 BC Crassus (6)                                     Marcus Licinius Crassus — member of the First Triumvirate
+  0.65  Q426008    work         444–        Epitom (6)                                      Epitome de Caesaribus — 4th century Latin historical work
   0.81  Q34274     work                     Gospels (6)                                     Gospel — book which describes the life and teachings of Jesus
   0.75  Q154959    person       1583–1645   Grotius (6)                                     Hugo Grotius — Dutch jurist and scholar (1583-1645)
   0.78  Q1048669   place                    Latium (6)                                      Latium — historical Italian region
@@ -207,6 +215,7 @@ Auto: fed to the lake: 471
   0.83  Q185126    person       134 BC–63 BC Mithridates (6)                                 Mithridates VI of Pontus — ruler of the Kingdom of Pontus from 120 to 63 BC
   0.48  Q129259    place                    Naissus (6)                                     Niš — city in southern Serbia
   0.84  Q104520    place                    Pomerania (6)                                   Pomerania — historical region in Poland and Germany
+  0.79  Q186153    person       500–565     Procopius (6)                                   Procopius — 6th-century historian
   0.75  Q5959      person       100–50      Quintus Curtius (6)                             Quintus Curtius Rufus — Roman historian
   0.78  Q1471      place                    Seine (6)                                       Seine — river in France
   0.88  Q354350    person       400–450     Sozomen (6)                                     Sozomen — Byzantine historian
@@ -476,7 +485,7 @@ Auto: fed to the lake: 471
   0.70  Q871525    place        100–        Vindobona (2)                                   Vindobona — former Celtic settlement and Roman military camp on the site of Vienna
   0.53  Q69208     place                    Vindonissa (2)                                  Windisch — municipality in the canton Aargau, Switzerland
 
-Review: not fed until a human flips them (overrides): 253
+Review: not fed until a human flips them (overrides): 249
   conf  qid        type         dates       name (mentions) + other forms                  label — description
   0.72  Q1924501   place                    Gibbon (138)                                    Gibbon — city in Minnesota, United States
         override (review): no item Wikidata returned for this name is the book’s man or place (the run’s pick is a namesake); left untagged; the name is its label; undated; 37 sitelinks; 138 mentions; next: Q958312 Gibbon; held: Q958312 Gibbon is close behind; a one-word name for an item known to 37 sites
@@ -484,16 +493,14 @@ Review: not fed until a human flips them (overrides): 253
         override (review): Alexander Severus (most often in chapters VI–VIII) and Alexander the Great: the bare name means more than one man or place in this book, and the tagger cannot split it by the name alone; left untagged; the name is one of its aliases; 356 BC–323 BC, before the era; 267 sitelinks; 79 mentions; next: Q1769 Severus Alexander
   0.87  Q1411      person       10 BC–54    Claudius (64)                                   Claudius — fourth Roman emperor (41–54)
         override (review): Claudius Gothicus (chapters X–XII) and the emperor Claudius (chapters I–V); Wikidata returned only the first emperor, so the name is held and both are left untagged: the bare name means more than one man or place in this book, and the tagger cannot split it by the name alone; left untagged; the name is its label; 10 BC–54, before the era; 110 sitelinks; 64 mentions; next: Q1413 Nero
-  0.96  Q275606    person       320–390     Aurelius Victor (55)                            Aurelius Victor — 4th century Roman historian and politician
-        override (review): held: not confirmed in the review of 11 December 2026 (the run’s pick Q275606, Aurelius Victor); the name is its label; 320–390, in the era 98–324; 51 sitelinks; 55 mentions; no other candidate
   0.79  Q31966     person       12–68       Marcus (51)                                     Mark the Evangelist — credited author of the Gospel of Mark and Christian saint; traditionally ide
         override (review): Marcus Aurelius most often, but Wikidata returned only Mark the Evangelist and given names: the bare name means more than one man or place in this book, and the tagger cannot split it by the name alone; left untagged; the name is one of its aliases; 12–68, before the era; 97 sitelinks; 51 mentions; next: Q1430 Marcus Aurelius; held: Q1430 Marcus Aurelius is close behind; "Mark" is a common word of the book
   0.74  Q82778     person       20–79       Plin (40)                                       Pliny the Elder — Roman military commander and writer (AD23/24–79)
         override (review): held: not confirmed in the review of 11 December 2026 (the run’s pick Q82778, Pliny the Elder); only the start of its name matches; 20–79, before the era; 127 sitelinks; 40 mentions; no other candidate; held: only the start of its name matches
   0.89  Q1405      person       63 BC–14    Augustus (34)                                   Augustus — first emperor of the Roman Empire and founder of the Julio-Claudian dynasty
         override (review): the bare Augustus the lake leaves untagged is the imperial title, inside the shared decisions’ phrases: the bare name means more than one man or place in this book, and the tagger cannot split it by the name alone; left untagged; the name is its label; 63 BC–14, before the era; 248 sitelinks; 34 mentions; next: Q1430 Marcus Aurelius
-  0.79  Q207370    person       82 BC–42 BC Cassius (34)                                    Gaius Cassius Longinus — ancient Roman politician, known for his role in the assassination of Juli
-        override (review): Avidius Cassius, Dion Cassius’s second name in the notes, and Cassius the tyrannicide: the bare name means more than one man or place in this book, and the tagger cannot split it by the name alone; left untagged; the name is one of its aliases; 82 BC–42 BC, before the era; 48 sitelinks; 34 mentions; next: Q693017 Sainte-Maxime
+  0.78  Q207370    person       82 BC–42 BC Cassius (34)                                    Gaius Cassius Longinus — ancient Roman politician, known for his role in the assassination of Juli
+        override (review): Avidius Cassius, Dion Cassius’s second name in the notes, and Cassius the tyrannicide: the bare name means more than one man or place in this book, and the tagger cannot split it by the name alone; left untagged; the name is one of its aliases; 82 BC–42 BC, before the era; 48 sitelinks; 34 mentions; next: Q185223 Cassius Dio; held: Q185223 Cassius Dio is close behind; the book's longer names give "Cassius" to Q185223 Cassius Dio (Dion Cassius) and Q299291 Avidius Cassius (Avidius Cassius)
   0.65  Q928       polity       1565–       Philip (31)                                     Philippines — archipelagic country in Southeast Asia
         override (review): no item Wikidata returned for this name is the book’s man or place (the run’s pick is a namesake); left untagged; only the start of its name matches; 1565–, before the era; 335 sitelinks; 31 mentions; next: Q312678 Philip Miller; held: only the start of its name matches; "Philip" tags Q34417 in the book now
   0.81  Q1782      person       159–238     Gordian (30) + Gordianus                        Gordian I — Roman Emperor
@@ -528,8 +535,6 @@ Review: not fed until a human flips them (overrides): 253
         override (review): held: not confirmed in the review of 11 December 2026 (the run’s pick Q242733, Sremska Mitrovica); the name is one of its aliases; undated; 61 sitelinks; 13 mentions; next: Q833060 Sirmium; held: Q833060 Sirmium is close behind
   0.75  Q355350    person       363–301     Marius (12) + Servius                           Servius — late 4th/early 5th century Roman grammarian
         override (review): Gaius Marius and Marius the Gallic emperor of 268: the bare name means more than one man or place in this book, and the tagger cannot split it by the name alone; left untagged; the name is one word of its name; 363–301, before the era; 38 sitelinks; 10 mentions; no other candidate; held: a one-word name for an item known to 38 sites; also as Servius (2)
-  0.69  Q330089    person       1731–1805   Anquetil (10)                                   Abraham Hyacinthe Anquetil-Duperron — French orientalist (1731–1805)
-        override (review): held: not confirmed in the review of 11 December 2026 (the run’s pick Q330089, Abraham Hyacinthe Anquetil-Duperron); the name is one word of its name; 1731–1805, before the era; 28 sitelinks; 10 mentions; next: Q2852414 Anquetil of Harcourt; held: a one-word name for an item known to 28 sites
   0.87  Q180936    person       550–645     Gallus (10)                                     Saint Gall — Irish disciple and saint
         override (review): held: not confirmed in the review of 11 December 2026 (the run’s pick Q180936, Saint Gall); the name is one of its aliases; 550–645, before the era; 30 sitelinks; 10 mentions; no other candidate; held: a one-word name for an item known to 30 sites
   0.81  Q83198     person       95–150      Pius (10)                                       Pius I — pope
@@ -538,8 +543,6 @@ Review: not fed until a human flips them (overrides): 253
         override (review): held: not confirmed in the review of 11 December 2026 (the run’s pick Q1388871, Pollionnay); only the start of its name matches; undated; 34 sitelinks; 10 mentions; next: Q4370322 Pollio of Cybalae; held: only the start of its name matches; Q4370322 Pollio of Cybalae is close behind; a one-word name for an item known to 34 sites
   0.50  Q515593    organisation             Rhætia (10)                                     Rhaeto-Romance — proposed branch of Gallo-Rhaetian consisting of Friulian, Ladin, and Romansh
         override (review): held: not confirmed in the review of 11 December 2026 (the run’s pick Q515593, Rhaeto-Romance); only the start of its name matches; undated; 51 sitelinks; 10 mentions; next: Q1277 Rhaetian Alps; held: only the start of its name matches; Q1277 Rhaetian Alps is close behind
-  0.58  Q8018      person       354–430     Augustin (9)                                    Augustine of Hippo — Christian theologian, philosopher, and saint (354–430)
-        override (review): held: not confirmed in the review of 11 December 2026 (the run’s pick Q8018, Augustine of Hippo); only the start of its name matches; 354–430, before the era; 229 sitelinks; 9 mentions; next: Q937652 Augustin; held: only the start of its name matches; Q937652 Augustin is close behind
   0.64  Q1762      person       203–222     Bassianus (9)                                   Elagabalus — Roman Emperor (218-222)
         override (review): Caracalla’s, Elagabalus’s and the Caesar Bassianus’s name: the bare name means more than one man or place in this book, and the tagger cannot split it by the name alone; left untagged; the name is one word of its name; 203–222, in the era 98–324; 85 sitelinks; 9 mentions; next: Q1769 Severus Alexander; held: Q1769 Severus Alexander is close behind
   0.76  Q1216324   person       250–        Capitolinus (9)                                 Capitolinus — Roman consul 274 AD
@@ -980,17 +983,17 @@ Review: not fed until a human flips them (overrides): 253
         override (review): held: not confirmed in the review of 11 December 2026 (the run’s pick Q1252393, Thraseas); only the start of its name matches; 100–170, in the era 98–324; 6 sitelinks; 2 mentions; next: Q1540981 Grave relief of Thraseas and Euandria; held: only the start of its name matches; Q1540981 Grave relief of Thraseas and Euandria is close behind; a one-word name for an item known to 6 sites
   0.66  Q1439380   person       350–451     Varanes (2)                                     Varanes — Roman general and politician, consul 410
         override (review): held: not confirmed in the review of 11 December 2026 (the run’s pick Q1439380, Varanes); the name is its label; 350–451, before the era; 10 sitelinks; 2 mentions; next: Q310215 Bahram I; held: Q310215 Bahram I is close behind; a one-word name for an item known to 10 sites
-  0.80  Q641       polity       421–        Venetia (2)                                     Venice — capital city of Veneto, Italy
-        override (review): the Roman region, not the city of Venice: the bare name means more than one man or place in this book, and the tagger cannot split it by the name alone; left untagged; the name is one of its aliases; 421–, before the era; 232 sitelinks; 2 mentions; next: Q4948 Republic of Venice
   0.66  Q165763    polity       1180–1918   Waldeck (2)                                     Principality of Waldeck — former principality in Germany
         override (review): held: not confirmed in the review of 11 December 2026 (the run’s pick Q165763, Principality of Waldeck); the name is one of its aliases; 1180–1918, before the era; 41 sitelinks; 2 mentions; next: Q540107 Waldeck; held: Q540107 Waldeck is close behind
 
-Book-only names: 16, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+Book-only names: 18, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
   "Cæsar": 'Q1048', // Julius Caesar (in the shelf)
   "Vopiscus": 'Q534986', // Flavius Vopiscus (in the shelf)
   "Constantius": 'Q131195', // Constantius Chlorus (in the shelf)
   "Artaxerxes": 'Q371319', // Ardashir I (in the shelf)
+  "Anquetil": 'Q330089', // Abraham Hyacinthe Anquetil-Duperron (in the shelf)
   "Lyons": 'Q456', // Lyon (in the shelf)
+  "Augustin": 'Q8018', // Augustine of Hippo (in the shelf)
   "Diodor": 'Q171241', // Diodorus Siculus (in the shelf)
   "Matt": 'Q43600', // Matthew the Apostle (in the shelf)
   "Numa": 'Q200031', // Numa Pompilius (in the shelf)

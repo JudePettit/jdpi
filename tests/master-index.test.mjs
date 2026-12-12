@@ -27,6 +27,7 @@ import { groupBattles, figureLine } from '../battlefield/focus/figures.mjs';
 import { CANON, CANON_REFS, CANON_TYPES, CANON_LABELS, CANON_BY_QID, canonNote, canonContext } from '../lake/scripts/canon.mjs';
 import { TAG_GROUPS } from '../lake/scripts/thinkers.mjs';
 import { recordAliases } from '../lake/scripts/aliases.mjs';
+import { expandBook } from '../bibliotheca/lib/terms.js'; // a book file's terms in the full form
 
 const ROOT = fileURLToPath(new URL('../', import.meta.url));
 const text = p => readFileSync(join(ROOT, p), 'utf8');
@@ -378,7 +379,7 @@ test('committed lake: every entity a book is tagged with appears in that book, a
   const shards = new Map(), entity = q => { const i = +q.slice(1) % 512; if (!shards.has(i)) shards.set(i, read(`lake/data/e/${i}.json`)); return shards.get(i)[q]; };
   const missing = [];
   for (const f of readdirSync(join(ROOT, 'bibliotheca/data/books')).filter(x => x.endsWith('.json'))) {
-    const book = read(`bibliotheca/data/books/${f}`), counts = new Map();
+    const book = expandBook(read(`bibliotheca/data/books/${f}`)), counts = new Map();
     for (const c of book.chapters) for (const p of c.paragraphs) for (const t of p.terms || []) counts.set(t.qid, (counts.get(t.qid) || 0) + 1);
     for (const [q, n] of counts) {
       const r = entity(q);
@@ -1099,7 +1100,7 @@ test('committed lake: every Augmented Books link’s term is marked in the parag
   for (const r of lakeRecords().values()) for (const m of r.mentions) {
     if (m.m !== 'neo-classic') continue;
     const h = new URLSearchParams(new URL(m.u).hash.slice(1)), slug = h.get('book');
-    if (!books.has(slug)) books.set(slug, read(`bibliotheca/data/books/${slug}.json`));
+    if (!books.has(slug)) books.set(slug, expandBook(read(`bibliotheca/data/books/${slug}.json`)));
     const p = books.get(slug).chapters.find(c => c.n === +h.get('ch'))?.paragraphs.find(x => x.id === h.get('p'));
     if (!p?.terms?.some(t => t.qid === h.get('t'))) bad.push(`${r.q} ${r.label}: ${slug} ${h.get('p')}`);
   }

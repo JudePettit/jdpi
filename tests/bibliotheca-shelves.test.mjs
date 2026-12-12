@@ -19,13 +19,14 @@ import { translatedRecord, marksOf } from '../bibliotheca/scripts/build-book.mjs
 import { shortName } from '../bibliotheca/scripts/build-translated.mjs';
 import { paragraphHtml } from '../bibliotheca/neo/lib/text.js';
 import { pageTest, launch } from './tools/pages.mjs';
+import { expandBook } from '../bibliotheca/lib/terms.js'; // a book file's terms in the full form
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const file = p => readFileSync(join(ROOT, p), 'utf8');
 const read = p => JSON.parse(file(p));
 const INDEX = read('bibliotheca/data/index.json');
 const BOOK_FILES = readdirSync(join(ROOT, 'bibliotheca/data/books')).filter(f => f.endsWith('.json')).sort();
-const book = slug => read(`bibliotheca/data/books/${slug}.json`);
+const book = slug => expandBook(read(`bibliotheca/data/books/${slug}.json`));
 const REGISTRY = read('registry.json');
 const SUITE = REGISTRY.suites.find(s => s.id === 'bibliotheca');
 const READER = SUITE.modules.find(m => m.id === 'neo-classic');
@@ -97,7 +98,7 @@ test('shelf-on-every-row: every index row and book file stands on a shelf of the
     assert.equal(r.shelf, 'books', `${r.slug}: on Books`);
   }
   for (const f of BOOK_FILES) {
-    const b = JSON.parse(file(`bibliotheca/data/books/${f}`));
+    const b = expandBook(JSON.parse(file(`bibliotheca/data/books/${f}`)));
     assert.equal(b.shelf, 'books', `${f}: on Books`);
     assert.equal(INDEX.books.find(r => r.slug === b.slug).shelf, b.shelf, `${f}: its row's shelf`);
   }
@@ -144,7 +145,7 @@ test('marks-written (a): a paragraph by "ai" starts with the mark and its senten
   for (const by of [undefined, 'rules']) assert.ok(!paragraphHtml({ ...p, by }).includes('bk-ai'), `by ${by}: no mark`);
   // what the data holds today: no paragraph of any book is by "ai" or "rules"
   for (const f of BOOK_FILES) {
-    const b = JSON.parse(file(`bibliotheca/data/books/${f}`));
+    const b = expandBook(JSON.parse(file(`bibliotheca/data/books/${f}`)));
     for (const c of b.chapters) for (const q of c.paragraphs) assert.ok(!('by' in q), `${q.id} of ${f}`);
   }
 });

@@ -7,11 +7,12 @@
 // time (no term dated after its text). Pure: no server, no network.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync, statSync, existsSync } from 'node:fs';
+import { readFileSync, statSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { stripBoilerplate, normalise, roman, sentenceCase, splitChapters } from '../bibliotheca/scripts/text.mjs';
 import { buildAliasIndex, tagText, tagBook, newStats, report, firstYear, fold, loadLake, TYPE_RANK, typeRank, choose, placeDecisions, placeSpans } from '../bibliotheca/scripts/tag-terms.mjs';
 import { SHELF, shelfEntry, checkRights, checkEuRights, indexEntry, bookJson, BOOKS, INDEX, ROOT, MAX_BYTES, CACHE } from '../bibliotheca/scripts/shelf.mjs';
+import { expandBook, compactBook, isCompact } from '../bibliotheca/lib/terms.js';
 import { servedTranslated } from '../bibliotheca/scripts/translated.mjs';
 import { bookRecord, splitWork, splitBook, titleCase, caseCounts, sourceFile, bookText } from '../bibliotheca/scripts/build-book.mjs';
 import { readEconlib, merge as mergeReadings, sourceOf, textWords, table as tableText, renumber, straightQuotes, scribble, checkAgainst, witnessWords, shelfWords, joinBroken } from '../bibliotheca/scripts/scan-text.mjs';
@@ -19,6 +20,8 @@ import { tidyAlias } from '../lake/scripts/aliases.mjs';
 import { wordCount } from '../kino/lib/text.js';
 
 const read = p => JSON.parse(readFileSync(p, 'utf8'));
+// A book file with its terms in the full form, as every script and the reader take it (bibliotheca/lib/terms.js).
+const readBookFile = p => expandBook(read(p));
 const texts = book => book.chapters.flatMap(c => c.paragraphs);
 
 // ---- Fixtures: a Gutenberg-shaped file (CRLF, header, contents list, a dedication, two chapters with a footnote,
@@ -459,9 +462,9 @@ test('shelf: every book has an EU finding, "pd" only when every death is 70 year
 });
 
 // ---- The built files.
-const prince = read(join(BOOKS, 'the-prince.json'));
+const prince = readBookFile(join(BOOKS, 'the-prince.json'));
 const shelfIndex = read(INDEX);
-const shelfBooks = SHELF.map(e => [e, read(join(BOOKS, `${e.slug}.json`))]);
+const shelfBooks = SHELF.map(e => [e, readBookFile(join(BOOKS, `${e.slug}.json`))]);
 // A book's decisions for one place (tag-terms.mjs placeDecisions) by paragraph, each with its span: "<id> <s>-<e>" → QID or null.
 const placedSpans = (e, book) => {
   const byId = Map.groupBy(placeDecisions(e.decisions).places, d => d.id), out = new Map();
@@ -612,6 +615,77 @@ test('built: every book on the shelf follows the data contract, with the chapter
   }
 });
 
+// The stored form (bibliotheca/lib/terms.js, December 2026): each entity once in a table at the head of the file, a term
+// only its place and its entity's key, so a volume of Gibbon keeps every name its cast settles under MAX_BYTES.
+test('form: a book file stores each entity once and a term as its place and key; expandBook gives the full terms back and refuses a term whose entity the table lacks', () => {
+  const full = { slug: 'x', title: 'X', generated: 'g', chapters: [{ n: 1, paragraphs: [
+    { id: 'c01-p01', kind: 'para', text: 'Rome and Milan and Rome', terms: [{ s: 0, e: 4, qid: 'Q220', label: 'Rome' }, { s: 9, e: 14, qid: 'Q490', label: 'Milan' }, { s: 19, e: 23, qid: 'Q220', label: 'Rome' }] },
+    { id: 'c01-p02', kind: 'para', text: 'Nothing here.', terms: [], ref: 'r' }] }] };
+  const stored = compactBook(full);
+  assert.deepEqual(stored.entities, [['Q220', 'Rome'], ['Q490', 'Milan']], 'each entity once, in order of first appearance');
+  assert.deepEqual(stored.chapters[0].paragraphs[0].t, [0, 4, 0, 9, 14, 1, 19, 23, 0], 'a term is its start, its end and its entity');
+  assert.deepEqual(Object.keys(stored.chapters[0].paragraphs[0]), ['id', 'kind', 'text', 't']);
+  assert.deepEqual(Object.keys(stored.chapters[0].paragraphs[1]), ['id', 'kind', 'text', 'ref'], 'a paragraph with no term carries neither');
+  assert.deepEqual(Object.keys(stored), ['slug', 'title', 'generated', 'entities', 'chapters'], 'the table just before the chapters');
+  assert.equal(full.chapters[0].paragraphs[0].terms.length, 3, 'compactBook leaves the book it is given as it was');
+  assert.equal(JSON.stringify(expandBook(structuredClone(stored))), JSON.stringify(full), 'expandBook gives the full form back, every key in its place');
+  assert.equal(expandBook(full), full, 'a book in the full form is read as it is (the fixture, a file from before the change)');
+  const refused = (change, re, why) => { const b = structuredClone(stored); change(b); assert.throws(() => expandBook(b), re, why); };
+  refused(b => { b.chapters[0].paragraphs[0].t[5] = 2; }, /x c01-p01: a term names entity 2, which the table \(2\) does not have/, 'a term whose entity is not in the table');
+  refused(b => { b.chapters[0].paragraphs[0].t.pop(); }, /c01-p01: its terms \(t\) are not whole numbers in threes/, 'a term cut short');
+  refused(b => { b.chapters[0].paragraphs[0].t[0] = 1.5; }, /whole numbers in threes/, 'an offset that is no whole number');
+  refused(b => { b.entities[1] = ['Milan', 'Milan']; }, /entities\[1\] is not \[qid, label\]/, 'a table row with no QID');
+  refused(b => { b.entities.push(['Q220', 'Rome']); }, /in the table twice/, 'an entity twice');
+  refused(b => { b.chapters[0].paragraphs[1].terms = []; }, /c01-p02: a paragraph of a file in the stored form has terms/, 'the two forms mixed');
+  assert.throws(() => compactBook({ slug: 'y', chapters: [{ paragraphs: [{ id: 'c01-p01', text: 'Rome', terms: [{ s: 0, e: 4, qid: 'Rome', label: 'Rome' }] }] }] }), /not \{ s, e, qid, label \}/);
+  assert.throws(() => compactBook(stored), /already in the stored form/);
+  // bookJson writes the stored form from either form, the same text.
+  assert.equal(bookJson(full), bookJson(stored));
+  assert.match(bookJson(full), /\n "entities": \[\["Q220","Rome"\],\["Q490","Milan"\]\],\n "chapters": \[\n/);
+  assert.match(bookJson(full), /\n    \{"id":"c01-p01","kind":"para","text":"Rome and Milan and Rome","t":\[0,4,0,9,14,1,19,23,0\]\},\n/);
+  // Every book file on the shelf is in the stored form, every entity of its table is a term's, every paragraph reads
+  // with its terms, expanding and writing it again gives the file back, and it weighs less than MAX_BYTES, which
+  // stays at 2 MiB.
+  assert.equal(MAX_BYTES, 2 * 1024 * 1024);
+  const files = readdirSync(BOOKS).filter(f => f.endsWith('.json'));
+  assert.equal(files.length, 22);
+  for (const f of files) {
+    const text = readFileSync(join(BOOKS, f), 'utf8'), raw = JSON.parse(text);
+    assert.ok(isCompact(raw), `${f}: the stored form`);
+    const keys = raw.chapters.flatMap(c => c.paragraphs.flatMap(p => (p.t || []).filter((_, i) => i % 3 === 2)));
+    assert.equal(new Set(keys).size, raw.entities.length, `${f}: every entity of the table is a term's`);
+    const book = expandBook(raw);
+    assert.equal(keys.length, book.chapters.reduce((n, c) => n + c.paragraphs.reduce((m, p) => m + p.terms.length, 0), 0), `${f}: every term read`);
+    assert.ok(book.chapters.every(c => c.paragraphs.every(p => Array.isArray(p.terms) && !('t' in p))) && !('entities' in book), `${f}: the full form`);
+    assert.equal(bookJson(book), text, `${f}: written again, the same file`);
+    assert.ok(Buffer.byteLength(text) < MAX_BYTES, `${f}: ${Buffer.byteLength(text)} bytes, under MAX_BYTES`);
+  }
+});
+
+// Volume I with every name its cast settles (December 2026): the 1,221 later places of the sources its notes cite,
+// held back for the file's size alone until the stored form, are tagged; the three records held at the cast's review
+// and confirmed after its lake build are fed; "Venetia", the Roman province, is not the city of Venice.
+test('built: Gibbon I tags the sources its notes cite at every place, and its three confirmed records', () => {
+  assert.ok(!readFileSync(join(ROOT, 'bibliotheca/scripts/shelf.mjs'), 'utf8').includes('Held back for the file'), 'no place held back for the size of the file');
+  const book = shelfBooks.find(([e]) => e.slug === 'decline-and-fall-1')[1], all = texts(book);
+  const named = (id, str) => { const p = all.find(x => x.id === id), out = []; for (let i = p.text.indexOf(str); i >= 0; i = p.text.indexOf(str, i + 1)) out.push(p.terms.find(t => t.s === i && t.e === i + str.length)?.qid || null); return out; };
+  assert.deepEqual(named('c01-n36', 'Dion'), ['Q185223'], '"Dion, l. lxix. p. 1158": Dion Cassius');
+  assert.ok(named('c04-n31', 'Dion').length >= 7 && named('c04-n31', 'Dion').every(q => q === 'Q185223'), 'every Dion of a note that cites him seven times');
+  assert.ok(named('c04-n31', 'Herodian').length >= 4 && named('c04-n31', 'Herodian').every(q => q === 'Q313056'), 'and every Herodian');
+  for (const [id, str, qid] of [['c05-n15', 'Herodian', 'Q313056'], ['c10-n03', 'Zosimus', 'Q226858'], ['c15-n50', 'Mosheim', 'Q65260'], ['c15-n52', 'Eusebius', 'Q142999'], ['c14-n09', 'Lactantius', 'Q209102'],
+    ['c01-n24', 'Aurelius Victor', 'Q275606'], ['c15-n72', 'Augustin', 'Q8018'], ['c08-n22', 'Anquetil', 'Q330089']]) assert.ok(named(id, str).length && named(id, str).every(q => q === qid), `${id}: ${str} is ${qid}`);
+  const count = qid => all.reduce((n, p) => n + p.terms.filter(t => t.qid === qid).length, 0);
+  assert.ok(count('Q275606') >= 50, `Aurelius Victor at ${count('Q275606')} places`);
+  assert.ok(count('Q8018') >= 9 && count('Q330089') >= 10, 'St Augustine and Anquetil-Duperron');
+  // The father of Constantius is no historian; "Livy Epitom." is no Epitome de Caesaribus; Venetia is no city.
+  assert.deepEqual(named('c13-p13', 'Eutropius'), [null]);
+  assert.deepEqual(named('c03-n16', 'Epitom'), [null]);
+  const venetia = all.filter(p => p.text.includes('Venetia'));
+  assert.ok(venetia.length >= 2, 'the volume names Venetia');
+  for (const p of venetia) assert.ok(named(p.id, 'Venetia').every(q => q === null), `${p.id}: Venetia carries no term`);
+  assert.ok(all.reduce((n, p) => n + p.terms.length, 0) >= 7800, 'the volume’s terms');
+});
+
 test('built: the first and last words of the new books are where their layouts put them', () => {
   const book = slug => shelfBooks.find(([e]) => e.slug === slug)[1];
   const first = (slug, n) => book(slug).chapters.find(c => c.n === n).paragraphs[0].text;
@@ -750,7 +824,7 @@ test('built: every term is of its text’s time: first dated by the time the tex
   const ALLOWED = new Set(['Q209842']);
   const lake = loadLake(), late = [];
   for (const row of shelfIndex.books) {
-    const book = read(join(BOOKS, `${row.slug}.json`));
+    const book = readBookFile(join(BOOKS, `${row.slug}.json`));
     for (const c of book.chapters) for (const p of c.paragraphs) {
       const bound = p.kind === 'note' ? book.edition.published : Math.max(book.era[1], book.work.published);
       for (const t of p.terms) {
@@ -848,7 +922,7 @@ test('built: index.json lists the shelf with the counts of the book files, a wor
   assert.deepEqual(shelfIndex.books.map(b => b.slug), [...SHELF.map(b => b.slug), ...served.map(t => t.slug)], 'shelf order, then the served translated books in translated.mjs order');
   assert.equal(shelfIndex.books[0].slug, 'the-prince', 'the page opens on the Prince when its address names no book');
   for (const t of served) {
-    const book = read(join(BOOKS, `${t.slug}.json`)), row = shelfIndex.books.find(b => b.slug === t.slug);
+    const book = readBookFile(join(BOOKS, `${t.slug}.json`)), row = shelfIndex.books.find(b => b.slug === t.slug);
     assert.deepEqual(row, indexEntry(book), `${t.slug}: the row is the book's`);
     assert.equal(row.translatorKind, 'ai', `${t.slug}: the row says the English is by AI`);
   }
@@ -1287,14 +1361,14 @@ test('built: the second shelf’s reviews put right (the witness rule, the OCR�
 test('built: On War’s Borodino is the battle of 1812, and Gibbon VI’s "sovereignty of the sea" is no sovereignty', () => {
   assert.equal(shelfEntry('on-war').decisions.Borodino, 'Q184320');
   assert.equal(shelfEntry('on-war').decisions['battle of Borodino'], 'Q184320');
-  const onWar = read(join(BOOKS, 'on-war.json')), uses = [];
+  const onWar = readBookFile(join(BOOKS, 'on-war.json')), uses = [];
   for (const p of texts(onWar)) for (let i = p.text.indexOf('Borodino'); i >= 0; i = p.text.indexOf('Borodino', i + 1)) uses.push([p.id, (p.terms || []).find(t => t.s <= i && t.e >= i + 8)?.qid || null]);
   assert.equal(uses.length, 16);
   // Every use but one: "Borodino is ninety miles from the frontier" (c625-p21) is the place, untagged since the second
   // readers of 5 December 2026.
   assert.deepEqual(uses.filter(([, q]) => q !== 'Q184320'), [['c625-p21', null]], 'every use tagged as the battle, but the distance to the place');
   assert.equal(shelfEntry('decline-and-fall-6').decisions['sovereignty of the sea'], null);
-  const six = read(join(BOOKS, 'decline-and-fall-6.json')), p = texts(six).find(x => x.id === 'c63-p73'), at = p.text.indexOf('sovereignty of the sea');
+  const six = readBookFile(join(BOOKS, 'decline-and-fall-6.json')), p = texts(six).find(x => x.id === 'c63-p73'), at = p.text.indexOf('sovereignty of the sea');
   assert.ok(at >= 0);
   assert.ok(!(p.terms || []).some(t => t.s >= at && t.s < at + 22), 'the phrase carries no term');
   assert.ok(texts(six).flatMap(x => x.terms || []).filter(t => t.qid === 'Q42008').length >= 17, 'the other uses of sovereignty keep their tag');
@@ -1305,7 +1379,7 @@ test('built: On War’s Borodino is the battle of 1812, and Gibbon VI’s "sover
 // natural law as a law of nature, Darwin's Saussure (Horace-Bénédict), Gibbon VI's New France and IV's Persian Wars
 // (Procopius's books) carry no term; the man Augustus, political liberty and Smith's natural law of succession keep theirs.
 test('built: the re-tag of 4 December 2026 leaves the false matches of the new entries untagged', () => {
-  const terms = slug => texts(read(join(BOOKS, `${slug}.json`))).flatMap(p => (p.terms || []).map(t => ({ ...t, id: p.id, before: p.text.slice(Math.max(0, t.s - 40), t.s), str: p.text.slice(t.s, t.e) })));
+  const terms = slug => texts(readBookFile(join(BOOKS, `${slug}.json`))).flatMap(p => (p.terms || []).map(t => ({ ...t, id: p.id, before: p.text.slice(Math.max(0, t.s - 40), t.s), str: p.text.slice(t.s, t.e) })));
   const gibbon = [1, 2, 3, 4, 5, 6].flatMap(v => terms(`decline-and-fall-${v}`));
   const aug = gibbon.filter(t => t.qid === 'Q1405');
   assert.ok(aug.length >= 250, 'the man keeps his tags');
@@ -1328,8 +1402,8 @@ test('built: the re-tag of 4 December 2026 leaves the false matches of the new e
 // The second readers of 5 December 2026: more of the re-tag's false matches, each read in its paragraph, put right by the
 // shelf (bibliotheca/scripts/shelf.mjs); a decision that sends a string to another entry sends it there.
 test('built: the second readers’ decisions of 5 December 2026 hold in the books', () => {
-  const terms = slug => texts(read(join(BOOKS, `${slug}.json`))).flatMap(p => (p.terms || []).map(t => ({ ...t, id: p.id, str: p.text.slice(t.s, t.e) })));
-  const at = (slug, id, str) => { const p = texts(read(join(BOOKS, `${slug}.json`))).find(x => x.id === id), i = p.text.indexOf(str); assert.ok(i >= 0, `${slug} ${id}: ${str}`); return (p.terms || []).filter(t => t.s < i + str.length && t.e > i).map(t => t.qid); };
+  const terms = slug => texts(readBookFile(join(BOOKS, `${slug}.json`))).flatMap(p => (p.terms || []).map(t => ({ ...t, id: p.id, str: p.text.slice(t.s, t.e) })));
+  const at = (slug, id, str) => { const p = texts(readBookFile(join(BOOKS, `${slug}.json`))).find(x => x.id === id), i = p.text.indexOf(str); assert.ok(i >= 0, `${slug} ${id}: ${str}`); return (p.terms || []).filter(t => t.s < i + str.length && t.e > i).map(t => t.qid); };
   const G = v => `decline-and-fall-${v}`;
   // The imperial title, the popes' monarchy and a man's own liberty carry no term.
   for (const [v, id, str] of [[1, 'c13-p08', 'afterwards that of Augustus'], [1, 'c10-n92', 'that of Augustus from the senate'], [1, 'c14-p23', 'place of Augustus'],
@@ -1358,7 +1432,7 @@ test('built: the second readers’ decisions of 5 December 2026 hold in the book
 // faire is offered beside it on the Master Index page (lake/scripts/relations.mjs). "natural liberty" alone keeps liberty.
 test('built: Smith’s "system of natural liberty" is economic liberalism, one term, with no term inside it', () => {
   assert.equal(shelfEntry('wealth-of-nations-2').decisions['system of natural liberty'], 'Q729119');
-  const book = read(join(BOOKS, 'wealth-of-nations-2.json')), uses = [];
+  const book = readBookFile(join(BOOKS, 'wealth-of-nations-2.json')), uses = [];
   for (const p of texts(book)) for (let i = p.text.indexOf('system of natural liberty'); i >= 0; i = p.text.indexOf('system of natural liberty', i + 1)) {
     const inside = (p.terms || []).filter(t => t.s < i + 25 && t.e > i);
     uses.push([p.id, inside.map(t => [t.s - i, t.e - i, t.qid])]);
@@ -1366,7 +1440,7 @@ test('built: Smith’s "system of natural liberty" is economic liberalism, one t
   assert.deepEqual(uses, [['c409-p51', [[0, 25, 'Q729119']]], ['c409-p51', [[0, 25, 'Q729119']]]], 'both uses: the whole phrase, economic liberalism, and nothing inside it');
   // "natural liberty" outside the phrase keeps its "liberty" (8 uses in the two volumes).
   let alone = 0;
-  for (const slug of ['wealth-of-nations-1', 'wealth-of-nations-2']) for (const p of texts(read(join(BOOKS, `${slug}.json`)))) {
+  for (const slug of ['wealth-of-nations-1', 'wealth-of-nations-2']) for (const p of texts(readBookFile(join(BOOKS, `${slug}.json`)))) {
     for (const m of p.text.matchAll(/natural liberty/gi)) {
       if (/system of $/i.test(p.text.slice(Math.max(0, m.index - 10), m.index))) continue;
       alone++;

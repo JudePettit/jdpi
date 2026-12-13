@@ -1,0 +1,801 @@
+{
+ "format": "vm-daily-synopsis-day/1",
+ "day": "2026-12-13",
+ "input": "2026-12-13-e89184b9d0cb",
+ "generated": "2026-12-13T23:54:34.796Z",
+ "updated": "2026-12-13T23:54:34.796Z",
+ "window": {
+  "from": "2026-12-12T21:19:50.692Z",
+  "to": "2026-12-13T21:19:50.692Z"
+ },
+ "storeGenerated": "2026-12-13T21:19:50.692Z",
+ "authorship": "rules",
+ "model": null,
+ "label": {
+  "text": "This digest was assembled by rules, with no AI model: Vitruvian Manager’s code picked the stories and grouped the outlets’ own headlines beneath them, and no person checked it. The linked reports are the sources.",
+  "five": "The 5 Sided Analysis under each story lays out the outlets’ own headlines by side, far left to far right, by rules alone.",
+  "notProof": "A side with no headline here was not found among Vitruvian Manager’s outlets, which is not proof that the side did not report it.",
+  "meta": "Assembled by rules, with no AI model; no person checked it"
+ },
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "written": {
+  "status": "missing",
+  "note": "The written digest is not available for this day.",
+  "attempts": []
+ },
+ "lead": null,
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 11,
+   "lead": "s1-5",
+   "headlines": [
+    {
+     "id": "s1-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Serbia begins three days of mourning after factory explosion kills 14 and injures over 1,700 people",
+     "url": "https://www.independent.co.uk/news/world/europe/serbia-explosions-belgrade-factory-blast-mourning-toll-b3101766.html",
+     "published": "2026-12-13T18:55:46.000Z"
+    },
+    {
+     "id": "s1-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "What caused Serbia factory explosion: PM hints blast is ‘suspicious’",
+     "url": "https://www.independent.co.uk/news/world/europe/serbia-belgrade-factory-explosion-cause-b3101801.html",
+     "published": "2026-12-13T12:58:26.000Z"
+    },
+    {
+     "id": "s1-3",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Serbian Factory Blasts Fit a Pattern of Mayhem",
+     "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html",
+     "published": "2026-12-13T20:46:43.000Z"
+    },
+    {
+     "id": "s1-4",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Death Toll Rises to 13 in Serbia Explosions",
+     "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html",
+     "published": "2026-12-13T10:59:29.000Z"
+    },
+    {
+     "id": "s1-5",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Three days of mourning begin after deadly blast at Serbia explosives factory",
+     "url": "https://news.sky.com/story/three-days-of-mourning-begin-after-deadly-blast-at-serbia-explosives-factory-13623247",
+     "published": "2026-12-13T04:06:00.000Z"
+    },
+    {
+     "id": "s1-6",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "What we know about the deadly Serbia factory blast",
+     "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo",
+     "published": "2026-12-13T20:26:25.000Z"
+    },
+    {
+     "id": "s1-7",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Serbian prosecutors probe deadly blast at explosives factory",
+     "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-13T19:29:00.000Z"
+    },
+    {
+     "id": "s1-8",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Serbia: Death toll from factory blast rises to 13",
+     "url": "https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13",
+     "published": "2026-12-13T13:43:09.000Z"
+    },
+    {
+     "id": "s1-9",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Serbia factory explosion death toll rises to 13; blasts linger",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/13/serbia-factory-explosion-deaths/1541797174838/",
+     "published": "2026-12-13T16:54:45.000Z"
+    },
+    {
+     "id": "s1-10",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Serbia begins national mourning after deadly factory blast",
+     "url": "https://www.euronews.com/2026/12/13/serbia-begins-national-mourning-after-deadly-factory-blast",
+     "published": "2026-12-13T06:52:37.000Z"
+    },
+    {
+     "id": "s1-11",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Serbia: Volunteer vets care for dogs rescued after deadly factory blasts",
+     "url": "https://www.euronews.com/video/2026/12/13/serbia-volunteer-vets-care-for-dogs-rescued-after-deadly-factory-blasts",
+     "published": "2026-12-13T14:54:32.000Z"
+    },
+    {
+     "id": "s1-12",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Barič residents in shock over devastated homes in aftermath of deadly Serbian factory blast",
+     "url": "https://www.euronews.com/2026/12/13/baric-residents-in-shock-over-devastated-homes-in-aftermath-of-deadly-serbian-factory-blas",
+     "published": "2026-12-13T17:26:53.000Z"
+    },
+    {
+     "id": "s1-13",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "The week in pictures: Hezbollah supporters protest, new Israeli PM, blast rips Serbian factory",
+     "url": "https://www.france24.com/en/middle-east/20261213-the-week-in-pictures-hezbollah-supporters-protest-new-israeli-pm-blast-rips-serbian-factory",
+     "published": "2026-12-13T11:15:34.000Z"
+    },
+    {
+     "id": "s1-14",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Serbia explosion death toll rises to 14 as thousands still displaced",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o",
+     "published": "2026-12-13T20:59:41.000Z"
+    },
+    {
+     "id": "s1-15",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Massive Blast At Explosives Factory Kills 13, Injures Over 1,700",
+     "url": "https://dailycaller.com/2026/12/13/serbia-prva-iskra-explosives-plant-blasts-kill-13-injure-1700",
+     "published": "2026-12-13T16:24:50.000Z"
+    },
+    {
+     "id": "s1-16",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Town in ruins after explosion tears through Serbian arms factory: 11 killed and 1,770 hurt - as defence minister warns it may have been 'sabotage'",
+     "url": "https://www.dailymail.com/news/article-16364331/Massive-explosion-levels-Serbian-chemical-factory-apocalyptic-scenes-fires-rage-night-hundreds-rushed-hospital.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-12T21:54:42.000Z"
+    },
+    {
+     "id": "s1-17",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Serbian Authorities Consider Potential Sabotage Attack After Explosive Factory Destroyed in Enormous Blast",
+     "url": "https://www.breitbart.com/europe/2026/12/13/serbian-authorities-consider-potential-sabotage-attack-after-explosive-factory-destroyed-in-enormous-blast/",
+     "published": "2026-12-13T12:35:53.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 2,
+      "headlines": [
+       "s1-1",
+       "s1-2",
+       "s1-3",
+       "s1-4"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 6,
+      "headlines": [
+       "s1-5",
+       "s1-6",
+       "s1-7",
+       "s1-8",
+       "s1-9",
+       "s1-10",
+       "s1-11",
+       "s1-12",
+       "s1-13",
+       "s1-14"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 2,
+      "headlines": [
+       "s1-15",
+       "s1-16"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s1-17"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 7,
+   "lead": "s2-7",
+   "headlines": [
+    {
+     "id": "s2-1",
+     "side": "far_left",
+     "outlet": "Morning Star",
+     "outletId": "morningstar",
+     "caution": false,
+     "access": "metered",
+     "headline": "Israel’s new PM Gadi Eisenkot to launch October 7 security failures probe",
+     "url": "https://morningstaronline.co.uk/article/israels-eisenkot-launch-october-security-failures-probe",
+     "published": "2026-12-13T14:23:23.000Z"
+    },
+    {
+     "id": "s2-2",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Eisenkot Gets to Work in Israel Even as Protests Erupt",
+     "url": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html",
+     "published": "2026-12-13T19:47:40.000Z"
+    },
+    {
+     "id": "s2-3",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Israel's Eisenkot expected to meet Trump in Florida later this month",
+     "url": "https://www.france24.com/en/middle-east/20261213-israel-s-eisenkot-expected-to-meet-trump-in-florida-later-this-month",
+     "published": "2026-12-13T21:07:59.000Z"
+    },
+    {
+     "id": "s2-4",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Israel to return ambassador to Spain as Eisenkot government seeks to mend ties",
+     "url": "https://www.euronews.com/2026/12/13/israel-to-return-ambassador-to-spain-as-eisenkot-government-seeks-to-mend-ties",
+     "published": "2026-12-13T19:54:07.000Z"
+    },
+    {
+     "id": "s2-5",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Trump to meet Israel's Eisenkot at Mar-a-Lago as he weighs Iran strikes",
+     "url": "https://www.axios.com/2026/12/13/trump-eisenkot-israel-mar-a-lago-iran",
+     "published": "2026-12-13T18:37:27.000Z"
+    },
+    {
+     "id": "s2-6",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump to meet with Eisenkot next week",
+     "url": "https://thehill.com/policy/international/6277626-trump-eisenkot-mar-a-lago-meeting/",
+     "published": "2026-12-13T20:19:23.000Z"
+    },
+    {
+     "id": "s2-7",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Thousands Rally Against Israel's Eisenkot Government — Netanyahu: ‘We've Only Just Begun’",
+     "url": "https://www.breitbart.com/politics/2026/12/12/thousands-rally-against-israels-eisenkot-government-netanyahu-weve-only-just-begun/",
+     "published": "2026-12-13T03:17:54.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 1,
+      "headlines": [
+       "s2-1"
+      ]
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s2-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 4,
+      "headlines": [
+       "s2-3",
+       "s2-4",
+       "s2-5",
+       "s2-6"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s2-7"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 5,
+   "lead": "s3-2",
+   "headlines": [
+    {
+     "id": "s3-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "GiveSendGo crowdfunding site removes campaign for Milwaukee mosque shooter",
+     "url": "https://www.independent.co.uk/news/world/americas/milwaukee-mosque-shooter-givesendgo-b3101833.html",
+     "published": "2026-12-13T14:58:39.000Z"
+    },
+    {
+     "id": "s3-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Mamdani says Milwaukee mosque shooting has prompted ‘silence’ among Republicans",
+     "url": "https://thehill.com/homenews/state-watch/6277334-mamdani-condemns-gop-silence/",
+     "published": "2026-12-13T18:51:30.000Z"
+    },
+    {
+     "id": "s3-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Christian crowdfunding site removes campaign for Milwaukee mosque shooter’s family",
+     "url": "https://thehill.com/homenews/state-watch/6277233-milwaukee-mosque-shooting-fundraiser-removed/",
+     "published": "2026-12-13T13:52:07.000Z"
+    },
+    {
+     "id": "s3-4",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Mamdani blames ‘normalization of bigotry’ for rise in mosque attacks after Milwaukee shooting",
+     "url": "https://www.washingtonexaminer.com/news/crime/4832934/mamdani-bigotry-mosque-attacks-milwaukee-shooting/",
+     "published": "2026-12-13T17:37:21.000Z"
+    },
+    {
+     "id": "s3-5",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "Marxist Muslim NYC Mayor Zohran Mamdani Sparks Anger After Spreading This DISGUSTING Lie About the Milwaukee Mosque Shooting (VIDEO)",
+     "url": "https://www.thegatewaypundit.com/2026/12/marxist-muslim-nyc-mayor-zohran-mamdani-sparks-anger/",
+     "published": "2026-12-13T18:30:28.000Z"
+    },
+    {
+     "id": "s3-6",
+     "side": "far_right",
+     "outlet": "The National Pulse",
+     "outletId": "nationalpulse",
+     "caution": true,
+     "access": "free",
+     "headline": "Milwaukee Mosque Gunman ‘Decided to Attack’ After Reading Rupert Lowe’s Rape Gang Report.",
+     "url": "https://thenationalpulse.com/2026/12/13/milwaukee-mosque-gunman-decided-to-attack-after-reading-rupert-lowes-rape-gang-report/",
+     "published": "2026-12-13T15:30:47.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s3-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s3-2",
+       "s3-3"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s3-4"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 2,
+      "headlines": [
+       "s3-5",
+       "s3-6"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 5,
+   "lead": "s4-3",
+   "headlines": [
+    {
+     "id": "s4-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
+     "url": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
+     "published": "2026-12-13T20:17:28.000Z"
+    },
+    {
+     "id": "s4-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Pope Leo names seven new cardinals in first move to shape his succession",
+     "url": "https://www.independent.co.uk/news/world/europe/pope-leo-cardinals-new-york-westminster-b3101852.html",
+     "published": "2026-12-13T15:22:28.000Z"
+    },
+    {
+     "id": "s4-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Pope Leo XIV announces seven new cardinals; to be created in February",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/13/vatican-pope-leo-new-cardinals/3651797181205/",
+     "published": "2026-12-13T19:05:45.000Z"
+    },
+    {
+     "id": "s4-4",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Pope Leo XIV appoints 7 new cardinals in first papal picks",
+     "url": "https://www.dw.com/en/pope-leo-xiv-appoints-7-new-cardinals-in-first-papal-picks/a-80212320?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-13T13:24:00.000Z"
+    },
+    {
+     "id": "s4-5",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Pope Leo announces his first new cardinals, including Paris archbishop",
+     "url": "https://www.france24.com/en/europe/20261213-pope-leo-announces-his-first-new-cardinals-including-paris-archbishop",
+     "published": "2026-12-13T13:11:05.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 2,
+      "headlines": [
+       "s4-1",
+       "s4-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 3,
+      "headlines": [
+       "s4-3",
+       "s4-4",
+       "s4-5"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 4,
+   "lead": "s5-1",
+   "headlines": [
+    {
+     "id": "s5-1",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Republicans win last two House seats of midterms following Louisiana runoffs",
+     "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o",
+     "published": "2026-12-13T11:33:40.000Z"
+    },
+    {
+     "id": "s5-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Republican wins Louisiana runoff for Letlow seat",
+     "url": "https://thehill.com/homenews/house/6275454-firment-wins-louisiana-runoff/",
+     "published": "2026-12-13T02:57:57.000Z"
+    },
+    {
+     "id": "s5-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Republican wins Fields’s redistricted House seat in Louisiana",
+     "url": "https://thehill.com/homenews/house/6272844-miguez-wins-louisiana-house-runoff/",
+     "published": "2026-12-13T02:46:09.000Z"
+    },
+    {
+     "id": "s5-4",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Live results: Louisana holds House runoff for redistricted Fields seat",
+     "url": "https://thehill.com/homenews/house/6265872-live-results-louisana-house-runoff-miguez-banks/",
+     "published": "2026-12-12T22:00:00.000Z"
+    },
+    {
+     "id": "s5-5",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Democrats’ Midterm Winning Streak Ends After Republicans Eke Out Wins In Louisiana Runoff Elections",
+     "url": "https://dailycaller.com/2026/12/13/democrats-2026-midterm-winning-streak-ends-republicans-gabe-firment-blake-miguez-win-louisiana-house-runoffs",
+     "published": "2026-12-13T05:12:43.000Z"
+    },
+    {
+     "id": "s5-6",
+     "side": "far_right",
+     "outlet": "WND",
+     "outletId": "wnd",
+     "caution": true,
+     "access": "free",
+     "headline": "WATCH: Dem midterm winning streak ends after Republicans eke out wins in Louisiana congressional runoff elections",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRFJMV253UklWZVk0T2ozclZxTnNUMnVCcDdoRVpNekI4V0l2VElUd2FBVjd4d2NybkFNOG9YdHFpU25WQWJtOVF3QW1KTTlnQmdvc1p1eExSWVpBVll3V1d6QVF1elFJRFVkZ2ZfWVVmeDJIeGZpUUZta3Zub3dZWjNmc3d4a2FsWVRRUQ?oc=5",
+     "published": "2026-12-13T16:17:51.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s5-1",
+       "s5-2",
+       "s5-3",
+       "s5-4"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s5-5"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s5-6"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  }
+ ]
+}

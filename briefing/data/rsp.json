@@ -6,7 +6,7 @@
  "licence": "CC BY-SA 4.0",
  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
  "changes": "Vitruvian Manager kept each row’s name, its status and its anchor only, and joined the rows to the Political Briefing’s publishers by their own web addresses and names. It copied none of the list’s summaries, discussions or uses.",
- "read": "2026-12-07T17:29:18.834Z",
+ "read": "2026-12-14T23:18:22.336Z",
  "revisions": [
   {
    "page": "Wikipedia:Reliable sources/Perennial sources",
@@ -40,15 +40,15 @@
   },
   {
    "page": "Wikipedia:Reliable sources/Perennial sources/3",
-   "revid": 1386826562,
-   "timestamp": "2026-11-20T21:06:45Z",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1386826562"
+   "revid": 1391031244,
+   "timestamp": "2026-12-12T00:07:13Z",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391031244"
   },
   {
    "page": "Wikipedia:Reliable sources/Perennial sources/4",
-   "revid": 1386834316,
-   "timestamp": "2026-11-20T22:15:38Z",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1386834316"
+   "revid": 1391214917,
+   "timestamp": "2026-12-13T01:59:15Z",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391214917"
   },
   {
    "page": "Wikipedia:Reliable sources/Perennial sources/5",
@@ -58,9 +58,9 @@
   },
   {
    "page": "Wikipedia:Reliable sources/Perennial sources/6",
-   "revid": 1386018991,
-   "timestamp": "2026-11-16T12:02:19Z",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1386018991"
+   "revid": 1391362398,
+   "timestamp": "2026-12-13T22:05:20Z",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391362398"
   },
   {
    "page": "Wikipedia:Reliable sources/Perennial sources/7",
@@ -76,9 +76,9 @@
   },
   {
    "page": "Wikipedia:Reliable sources/Perennial sources/X",
-   "revid": 1389980377,
-   "timestamp": "2026-12-06T21:16:30Z",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1389980377"
+   "revid": 1390144642,
+   "timestamp": "2026-12-07T19:49:01Z",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390144642"
   }
  ],
  "pages": [

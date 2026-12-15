@@ -310,7 +310,7 @@ test('page: the committed days, with the freshness line the sidebar gives', PAGE
   await page.goto(`${BASE}/daily-synopsis/index.html`, { waitUntil: 'domcontentloaded' });
   await shown(page, index.latest);
   assert.equal(await page.isVisible('#fixture'), false, 'no fixture notice on the real days');
-  await page.waitForFunction(() => /Digest for/.test(document.querySelector('#meta')?.textContent || ''), null, { timeout: 15000 });
+  await page.waitForFunction(() => /digest for/i.test(document.querySelector('#meta')?.textContent || ''), null, { timeout: 15000 });
   assert.match(await page.textContent('#meta'), /^(Late: digest|Digest) for \d{1,2} [A-Z][a-z]{2}( \d{4})? · daily, checked four times a day$/);
   const a = await authorship(page);
   const day = await (await fetch(`${BASE}/daily-synopsis/data/days/${index.latest}.json`)).json();

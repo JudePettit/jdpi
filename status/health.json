@@ -1,33 +1,8 @@
 {
-  "generated": "2026-12-14T01:13:16.699Z",
+  "generated": "2026-12-15T06:54:23.787Z",
   "ok": false,
-  "problems": 15,
+  "problems": 3,
   "failing": [
-    {
-      "name": "Scientific, Economics and Digital Briefings refresh",
-      "what": "briefings-refresh.yml",
-      "detail": "last scheduled run failure on 2026-12-13 23:11 UTC: https://github.com/JudePettit/jdpi/actions/runs/49177152008"
-    },
-    {
-      "name": "Political Briefing refresh",
-      "what": "briefing-refresh.yml",
-      "detail": "last scheduled run failure on 2026-12-13 21:19 UTC: https://github.com/JudePettit/jdpi/actions/runs/49165279415"
-    },
-    {
-      "name": "Calendars and Integration Hub refresh",
-      "what": "calendar-refresh.yml",
-      "detail": "last scheduled run failure on 2026-12-13 20:03 UTC: https://github.com/JudePettit/jdpi/actions/runs/49157092771"
-    },
-    {
-      "name": "Realtime Battlefield refresh",
-      "what": "battlefield-refresh.yml",
-      "detail": "last scheduled run failure on 2026-11-30 19:09 UTC: https://github.com/JudePettit/jdpi/actions/runs/46492166387"
-    },
-    {
-      "name": "Geopolitical Volatility refresh",
-      "what": "volatility-refresh.yml",
-      "detail": "last scheduled run failure on 2026-12-13 14:33 UTC: https://github.com/JudePettit/jdpi/actions/runs/49122200908"
-    },
     {
       "name": "War Focus refresh",
       "what": "warfocus-refresh.yml",
@@ -42,42 +17,7 @@
       "name": "National Analysis refresh",
       "what": "national-refresh.yml",
       "detail": "last scheduled run failure on 2026-12-05 04:42 UTC: https://github.com/JudePettit/jdpi/actions/runs/47480083049"
-    },
-    {
-      "name": "OSINT sanctions index refresh",
-      "what": "sanctions-refresh.yml",
-      "detail": "last scheduled run failure on 2026-12-13 22:48 UTC: https://github.com/JudePettit/jdpi/actions/runs/49174759922"
-    },
-    {
-      "name": "Scientific Briefing on the site",
-      "what": "live science/briefing/data/stories.json",
-      "detail": "the site serves a copy 2 days older than the repository"
-    },
-    {
-      "name": "Economics Briefing on the site",
-      "what": "live econ/briefing/data/stories.json",
-      "detail": "the site serves a copy 2 days older than the repository"
-    },
-    {
-      "name": "Digital Briefing on the site",
-      "what": "live digital/briefing/data/stories.json",
-      "detail": "the site serves a copy 2 days older than the repository"
-    },
-    {
-      "name": "Realtime Calendar on the site",
-      "what": "live calendar/data/2020s.json",
-      "detail": "the site serves a copy 5 days older than the repository"
-    },
-    {
-      "name": "Month by Month on the site",
-      "what": "live monthly/data/marks.json",
-      "detail": "the site serves a copy 5 days older than the repository"
-    },
-    {
-      "name": "Geopolitical Volatility on the site",
-      "what": "live volatility/data/index.json",
-      "detail": "the site serves a copy 2 days older than the repository"
     }
   ],
-  "run": "https://github.com/JudePettit/jdpi/actions/runs/49190194401"
+  "run": "https://github.com/JudePettit/jdpi/actions/runs/49483191361"
 }

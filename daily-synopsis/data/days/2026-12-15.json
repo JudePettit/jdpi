@@ -1,0 +1,1106 @@
+{
+ "format": "vm-daily-synopsis-day/1",
+ "day": "2026-12-15",
+ "input": "2026-12-15-9c16c468bc4e",
+ "generated": "2026-12-15T05:20:46.141Z",
+ "updated": "2026-12-15T05:20:46.141Z",
+ "window": {
+  "from": "2026-12-14T01:22:45.319Z",
+  "to": "2026-12-15T01:22:45.319Z"
+ },
+ "storeGenerated": "2026-12-15T01:22:45.319Z",
+ "authorship": "rules",
+ "model": null,
+ "label": {
+  "text": "This digest was assembled by rules, with no AI model: Vitruvian Manager’s code picked the stories and grouped the outlets’ own headlines beneath them, and no person checked it. The linked reports are the sources.",
+  "five": "The 5 Sided Analysis under each story lays out the outlets’ own headlines by side, far left to far right, by rules alone.",
+  "notProof": "A side with no headline here was not found among Vitruvian Manager’s outlets, which is not proof that the side did not report it.",
+  "meta": "Assembled by rules, with no AI model; no person checked it"
+ },
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "written": {
+  "status": "missing",
+  "note": "The written digest is not available for this day.",
+  "attempts": []
+ },
+ "lead": null,
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 12,
+   "lead": "s1-3",
+   "headlines": [
+    {
+     "id": "s1-1",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "Trump-Appointed Judge Tosses DOJ’s Case Against James Comey",
+     "url": "https://newrepublic.com/post/218986/trump-judge-dismisses-case-james-comey",
+     "published": "2026-12-14T20:52:24.000Z"
+    },
+    {
+     "id": "s1-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump DOJ’s ‘Frankenstein’ case against ex-FBI director James Comey is tossed by judge",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/james-comey-criminal-case-doj-dismissed-b3102647.html",
+     "published": "2026-12-14T21:03:38.000Z"
+    },
+    {
+     "id": "s1-3",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Judge tosses charges against James Comey",
+     "url": "https://www.axios.com/2026/12/14/james-comey-charges-tossed-judge",
+     "published": "2026-12-14T21:23:58.000Z"
+    },
+    {
+     "id": "s1-4",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Judge dismisses classified information case against James Comey",
+     "url": "https://www.upi.com/Top_News/US/2026/12/14/judge-dismisses-another-comey-case/4731797288559/",
+     "published": "2026-12-14T23:03:12.000Z"
+    },
+    {
+     "id": "s1-5",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "US judge dismisses latest criminal case against former FBI director James Comey",
+     "url": "https://www.france24.com/en/americas/20261214-us-judge-dismisses-latest-criminal-case-against-former-fbi-director-james-comey",
+     "published": "2026-12-14T23:54:23.000Z"
+    },
+    {
+     "id": "s1-6",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Federal judge halts prosecution of Comey on leak charges, citing statute of limitations",
+     "url": "https://thehill.com/homenews/6279817-comey-prosecution-attempt-leaks-statute-limitations/",
+     "published": "2026-12-14T21:15:23.000Z"
+    },
+    {
+     "id": "s1-7",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump-nominated judge dismisses DOJ's third attempt to prosecute James Comey",
+     "url": "https://www.foxnews.com/politics/trump-nominated-judge-dismisses-dojs-third-attempt-prosecute-james-comey",
+     "published": "2026-12-14T21:01:28.000Z"
+    },
+    {
+     "id": "s1-8",
+     "side": "right",
+     "outlet": "Reason",
+     "outletId": "reason",
+     "caution": false,
+     "access": "free",
+     "headline": "Court Dismisses Classified Document Case Against James Comey",
+     "url": "https://reason.com/volokh/2026/12/14/court-dismisses-classified-document-case-against-james-comey/",
+     "published": "2026-12-14T21:07:24.000Z"
+    },
+    {
+     "id": "s1-9",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump-Appointed Judge Throws Out Comey Charge",
+     "url": "https://dailycaller.com/2026/12/14/judge-throws-out-comey-charge",
+     "published": "2026-12-14T21:18:37.000Z"
+    },
+    {
+     "id": "s1-10",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "BREAKING: Judge Dismisses Classified Leak Charges Against James Comey – Trump Responds (VIDEO)",
+     "url": "https://www.thegatewaypundit.com/2026/12/breaking-judge-dismisses-classified-leak-charges-against-james/",
+     "published": "2026-12-14T21:20:46.000Z"
+    },
+    {
+     "id": "s1-11",
+     "side": "far_right",
+     "outlet": "WND",
+     "outletId": "wnd",
+     "caution": true,
+     "access": "free",
+     "headline": "'Very unfair': Watch Trump respond as judge dismisses classified-leak charges against James Comey",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR2ZldkUzaDRVVWZXeUh1LW9fcVFtclRTMTN3N3NJamFjdDNybnlNeF91M3lmLVpKTHpSSGFoTGFlRGxjanllVkk2LVM0anIyNDRMNmsyR0ZVTjVESzZkQ3hWRWpneVhmYmtVWHhBWXpDUGpSMkx2QUlNN0tsZGJhUFU3ai1pUQ?oc=5",
+     "published": "2026-12-14T21:54:22.000Z"
+    },
+    {
+     "id": "s1-12",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Federal judge tosses leaking charges against fmr FBI Director Comey",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU0RBUnRKRGxoZFBaTFdrM2NNM3JHVm9SQXNqY1VhZHp0b1NaVnliMXlvUTlmeTlYQzlPanhYYng0MHdGZjcxZW9BRWZ3MktXbDJPVHROTWlDdFY1ODJ4bS1lNVM3dDUxREhWR3V1VlI0OXFTTjBJeU5JeEhxR2xWSFdKUEtkQ2ZUeWtFM0w1S0lWd0dRanJLTHQ3cWFzemc?oc=5",
+     "published": "2026-12-15T00:22:30.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 2,
+      "headlines": [
+       "s1-1",
+       "s1-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 4,
+      "headlines": [
+       "s1-3",
+       "s1-4",
+       "s1-5",
+       "s1-6"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 3,
+      "headlines": [
+       "s1-7",
+       "s1-8",
+       "s1-9"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 3,
+      "headlines": [
+       "s1-10",
+       "s1-11",
+       "s1-12"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 7,
+   "lead": "s2-2",
+   "headlines": [
+    {
+     "id": "s2-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Russia claims it will observe Christmas ceasefire with Ukraine",
+     "url": "https://www.independent.co.uk/news/world/europe/putin-ukraine-ceasefire-christmas-russia-b3102371.html",
+     "published": "2026-12-14T17:44:59.000Z"
+    },
+    {
+     "id": "s2-2",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Trump: Putin agrees to extend holiday ceasefire with Ukraine",
+     "url": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump",
+     "published": "2026-12-14T17:25:20.000Z"
+    },
+    {
+     "id": "s2-3",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Russia confirms three holiday ceasefires in Ukraine",
+     "url": "https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine",
+     "published": "2026-12-14T15:12:51.000Z"
+    },
+    {
+     "id": "s2-4",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+     "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o",
+     "published": "2026-12-14T16:23:19.000Z"
+    },
+    {
+     "id": "s2-5",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Russia confirms three Christmas and New Year ceasefires in Ukraine",
+     "url": "https://www.dw.com/en/russia-confirms-three-christmas-and-new-year-ceasefires-in-ukraine/a-80222328?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-14T16:26:00.000Z"
+    },
+    {
+     "id": "s2-6",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Russian defence ministry confirms holiday ceasefires",
+     "url": "https://www.euronews.com/2026/12/14/russian-defence-ministry-confirms-holiday-ceasefires",
+     "published": "2026-12-14T18:11:30.000Z"
+    },
+    {
+     "id": "s2-7",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Russia Announces Christmas Holiday Ceasefires, Says it Will Silence Artillery, Missiles, if Ukraine Reciprocates",
+     "url": "https://www.breitbart.com/europe/2026/12/14/russia-announces-christmas-holiday-ceasefires-says-it-will-silence-artillery-missiles-if-ukraine-reciprocates/",
+     "published": "2026-12-14T16:22:55.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s2-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 5,
+      "headlines": [
+       "s2-2",
+       "s2-3",
+       "s2-4",
+       "s2-5",
+       "s2-6"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s2-7"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 4,
+   "lead": "s3-2",
+   "headlines": [
+    {
+     "id": "s3-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
+     "url": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
+     "published": "2026-12-14T10:24:59.000Z"
+    },
+    {
+     "id": "s3-2",
+     "side": "right",
+     "outlet": "Washington Free Beacon",
+     "outletId": "freebeacon",
+     "caution": true,
+     "access": "free",
+     "headline": "Democrats Hate Israel Even With Netanyahu Gone",
+     "url": "https://freebeacon.com/democrats/democrats-hate-israel-even-with-netanyahu-gone/",
+     "published": "2026-12-14T22:00:08.000Z"
+    },
+    {
+     "id": "s3-3",
+     "side": "far_right",
+     "outlet": "American Greatness",
+     "outletId": "amgreatness",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump to Host New Israeli Prime Minister Eisenkot at Mar-a-Lago for Talks on Iran and Gaza",
+     "url": "https://amgreatness.com/2026/12/14/trump-to-host-new-israeli-prime-minister-eisenkot-at-mar-a-lago-for-talks-on-iran-and-gaza/",
+     "published": "2026-12-14T08:18:45.000Z"
+    },
+    {
+     "id": "s3-4",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Trump and Eisenkot set to meet for the first time at Mar-a-Lago",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaGxCNWVIS3hvMlBObGxXdGFZVzRETGMwUEdXSFZlcEZHZ3h6a1hEOGRBSnk2dFRtN21jamx6azB4OUlPRFJ2RzVMcldJRzVPWWZVV01qdEhfb0VNeXZxTnpMSm1oaFVSTE9rd3R5MUREc1c2Wk9WU1ZReWdZRTZ6WFlsblFmRTJlOUVpcGVUclVnTGVvT3NDMk13?oc=5",
+     "published": "2026-12-14T03:48:12.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s3-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s3-2"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 2,
+      "headlines": [
+       "s3-3",
+       "s3-4"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 4,
+   "lead": "s4-4",
+   "headlines": [
+    {
+     "id": "s4-1",
+     "side": "far_left",
+     "outlet": "The Nation",
+     "outletId": "thenation",
+     "caution": false,
+     "access": "metered",
+     "headline": "The Milwaukee Mosque Shooting Spurs a Right-Wing Hate Fest",
+     "url": "https://www.thenation.com/article/society/milwaukee-mosque-shooting-kaiden-fitterer/",
+     "published": "2026-12-14T13:22:47.000Z"
+    },
+    {
+     "id": "s4-2",
+     "side": "far_left",
+     "outlet": "World Socialist Web Site",
+     "outletId": "wsws",
+     "caution": false,
+     "access": "free",
+     "headline": "Neo-Nazi inspired by Trump, Republican Party, attacks Milwaukee mosque, killing 1 and injuring another",
+     "url": "https://www.wsws.org/en/articles/2026/12/14/vxqq-d14.html",
+     "published": "2026-12-14T04:43:58.000Z"
+    },
+    {
+     "id": "s4-3",
+     "side": "left",
+     "outlet": "Democracy Now!",
+     "outletId": "democracynow",
+     "caution": false,
+     "access": "free",
+     "headline": "Salah Sarsour on Milwaukee Mosque Attack, Politicians \"Spreading Hate\" & ICE Threats to Deport Him",
+     "url": "http://www.democracynow.org/2026/12/14/milwaukee_mosque_shooting_islamophobia",
+     "published": "2026-12-14T13:16:28.000Z"
+    },
+    {
+     "id": "s4-4",
+     "side": "far_right",
+     "outlet": "American Greatness",
+     "outletId": "amgreatness",
+     "caution": true,
+     "access": "free",
+     "headline": "Mamdani Blames Republican ‘Normalization of Bigotry’ for Violence After Milwaukee Mosque Shooting",
+     "url": "https://amgreatness.com/2026/12/14/mamdani-blames-republican-normalization-of-bigotry-for-violence-after-milwaukee-mosque-shooting/",
+     "published": "2026-12-14T08:17:18.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 2,
+      "headlines": [
+       "s4-1",
+       "s4-2"
+      ]
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s4-3"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s4-4"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 4,
+   "lead": "s5-2",
+   "headlines": [
+    {
+     "id": "s5-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died",
+     "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
+     "published": "2026-12-14T23:23:23.000Z"
+    },
+    {
+     "id": "s5-2",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Brazilian Indigenous leader Raoni Metuktire dies at 94",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/14/latam-brazil-raoni-metuktire-dies/9591797276160/",
+     "published": "2026-12-14T19:46:43.000Z"
+    },
+    {
+     "id": "s5-3",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies",
+     "url": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-14T21:34:00.000Z"
+    },
+    {
+     "id": "s5-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "🔴Brazilian Indigenous leader Raoni, Amazon rainforest defender, dies at 94",
+     "url": "https://www.france24.com/en/americas/20261214-brazilian-indigenous-leader-raoni-amazon-rainforest-defender-dies-at-94",
+     "published": "2026-12-14T18:28:26.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s5-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 3,
+      "headlines": [
+       "s5-2",
+       "s5-3",
+       "s5-4"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s6",
+   "rank": 6,
+   "outlets": 3,
+   "lead": "s6-2",
+   "headlines": [
+    {
+     "id": "s6-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Warren Buffett’s will includes gifts for all longtime employees - and $3 million for his assistant",
+     "url": "https://www.independent.co.uk/news/world/americas/warren-buffett-will-details-assistant-employees-b3102546.html",
+     "published": "2026-12-14T18:15:34.000Z"
+    },
+    {
+     "id": "s6-2",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Billionaire Warren Buffett leaves millions for longtime employees",
+     "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo",
+     "published": "2026-12-14T23:27:58.000Z"
+    },
+    {
+     "id": "s6-3",
+     "side": "far_right",
+     "outlet": "WND",
+     "outletId": "wnd",
+     "caution": true,
+     "access": "free",
+     "headline": "Warren Buffett: More of a misanthropist than philanthropist * WorldNetDaily * by Don Feder",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVUluNFpvLU1sRktQeFFjTVhvanNXX0xmbjRwVWpvdFBQT3p5SkdKS2xYMHRudVJfNkk0aHJJSkF0MmRlZGpSQVZGYURnNTk2eVp2ZEluV1V4NnNDSlZJVi04Y2ZNUE1SYjZncUt1M2pzWHNNTU9LUGdYeFA2QWJESVF3TTBKMERqX2c?oc=5",
+     "published": "2026-12-14T23:43:52.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s6-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s6-2"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s6-3"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s7",
+   "rank": 7,
+   "outlets": 3,
+   "lead": "s7-3",
+   "headlines": [
+    {
+     "id": "s7-1",
+     "side": "left",
+     "outlet": "HuffPost",
+     "outletId": "huffpost",
+     "caution": false,
+     "access": "free",
+     "headline": "Netanyahu Says 'We've Only Just Begun' After Protest Ends In Violence",
+     "url": "https://www.huffpost.com/entry/netanyahu-israel-protests_n_6b1f73b0e4b06df78a80f406",
+     "published": "2026-12-14T04:48:26.000Z"
+    },
+    {
+     "id": "s7-2",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Violence Erupts In Israel As Netanyahu Rallies Supporters Against New Government",
+     "url": "https://dailycaller.com/2026/12/14/violence-erupts-israel-protests-benjamin-netanyahu-gadi-eisenkot",
+     "published": "2026-12-14T18:35:55.000Z"
+    },
+    {
+     "id": "s7-3",
+     "side": "far_right",
+     "outlet": "WND",
+     "outletId": "wnd",
+     "caution": true,
+     "access": "free",
+     "headline": "'We have only just begun': Watch violence erupt in Israel as Netanyahu rallies supporters against new government",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVelYwbDJtTi1XVTE2eEZfbVk2Qmw2Q2VQT3Y1TXNZVXNndU9GclBtOHFVQ0pzZ19kOUxPUGhiT0tIcEF5U2drcm9lVjQxekFJU2ZWdmlEc1R3elpMRHoxMnFrZDZvR1hEcHdQVTBsQmxqc2FFcUlqVHc4aHZ2UQ?oc=5",
+     "published": "2026-12-14T20:50:37.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s7-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s7-2"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s7-3"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s8",
+   "rank": 8,
+   "outlets": 3,
+   "lead": "s8-2",
+   "headlines": [
+    {
+     "id": "s8-1",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Vietnam announces Trump Tower Hanoi approval",
+     "url": "https://thehill.com/policy/international/6278303-vietnam-announces-trump-tower-hanoi-approval/",
+     "published": "2026-12-14T15:37:32.000Z"
+    },
+    {
+     "id": "s8-2",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump Announces Two New Trade Deals with Vietnam and India During G20 in Miami – Deals Eliminate Tariffs, India Deal Worth $500 Billion",
+     "url": "https://www.thegatewaypundit.com/2026/12/trump-announces-two-new-trade-deals-vietnam-india/",
+     "published": "2026-12-15T00:20:07.000Z"
+    },
+    {
+     "id": "s8-3",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Trump, Vietnam’s Tô Lâm sign trade pact slashing tariffs, locking in $2.6B in U.S. farm goods and 20 Boeing jets",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMTFWSlRCZE1MdkVia1NPaUtWdEU2a3RaSVBmR2paTFc3UGNERWp6aDBGc0I2OXJjVjZZZVJZVEhCWVRjeDRyczh3cjRMcGZKRWcwWmVPWVZRa0NGUHc5dDF2anhpM3A5OVhCV05Db0trSG5kTGliMHZ2VjlHeWY2WjQ2cEJXM2xCU1g2NVpVN3k2ZGxOQzRRMGJWUWpUT0NGU01zNjN3TnhJQjJDWTJwRG5fbVN0YUxFRS1BR2syUWJONU1GQUZQbVpSeDh0dEF5Ni1Jag?oc=5",
+     "published": "2026-12-15T00:30:25.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s8-1"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 2,
+      "headlines": [
+       "s8-2",
+       "s8-3"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s9",
+   "rank": 9,
+   "outlets": 3,
+   "lead": "s9-1",
+   "headlines": [
+    {
+     "id": "s9-1",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+     "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+     "published": "2026-12-14T13:08:19.000Z"
+    },
+    {
+     "id": "s9-2",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Meta resolved outages affecting Facebook, Instagram, WhatsApp",
+     "url": "https://www.upi.com/Top_News/US/2026/12/14/meta-outage-facebook-instagram-whatsapp/8771797267699/",
+     "published": "2026-12-14T17:48:38.000Z"
+    },
+    {
+     "id": "s9-3",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Meta resolves 'technical issue' behind outage: Facebook, Instagram and WhatsApp owner rules out 'cyber attack' after users hit by disruption",
+     "url": "https://www.dailymail.com/news/article-16367439/Meta-outage-sparks-chaos-Tech-giant-says-users-having-trouble-accessing-Facebook-Instagram-WhatsApp-hit-high-disruptions.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-14T15:29:13.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s9-1",
+       "s9-2"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s9-3"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s10",
+   "rank": 10,
+   "outlets": 3,
+   "lead": "s10-2",
+   "headlines": [
+    {
+     "id": "s10-1",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump to host new Israeli PM in Florida next week",
+     "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o",
+     "published": "2026-12-14T05:17:58.000Z"
+    },
+    {
+     "id": "s10-2",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "LIVE CHAT: G20 summit in Florida as Trump hosts world leaders",
+     "url": "https://www.foxnews.com/politics/live-chat-g20-summit-florida-trump-hosts-world-leaders",
+     "published": "2026-12-14T13:28:07.000Z"
+    },
+    {
+     "id": "s10-3",
+     "side": "right",
+     "outlet": "Reason",
+     "outletId": "reason",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump Hosts G20",
+     "url": "https://reason.com/2026/12/14/trump-hosts-g20/",
+     "published": "2026-12-14T14:30:38.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s10-1"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 2,
+      "headlines": [
+       "s10-2",
+       "s10-3"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  }
+ ]
+}

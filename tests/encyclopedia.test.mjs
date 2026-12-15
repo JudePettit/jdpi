@@ -167,8 +167,10 @@ test('data: no scholar or critic of a movement carries its position; the members
   }
   // Beveridge is the left's (the centre names his report only in a quiz), Mill the centre's, Deng the far left's, and
   // the Christian democrats the centre's, where the course teaches them, so "Centre right" has gone.
-  for (const [name, p] of [['William Beveridge', 'Left'], ['John Stuart Mill', 'Centre'], ['Deng Xiaoping', 'Far left'], ['Konrad Adenauer', 'Centre'],
+  for (const [name, p] of [['John Stuart Mill', 'Centre'], ['Deng Xiaoping', 'Far left'], ['Konrad Adenauer', 'Centre'],
     ['Ludwig Erhard', 'Centre'], ['Christian democracy', 'Centre'], ['Benito Mussolini', 'Far right'], ['Jean-Marie Le Pen', 'Far right'], ['fascism', 'Far right']]) assert.deepEqual(position(byLabel.get(name)), [p], name);
+  // By his item: since 15 December 2026 the lake also has the bishop of St Asaph of that name, whom Gibbon's notes cite.
+  assert.deepEqual(position(all.find(r => r.q === 'Q335049')), ['Left'], 'William Beveridge');
   // Former values, as table D3 maps them.
   for (const [name, tags] of [
     ['Robert Paxton', ['Field:Fascism studies']], ['Roger Griffin', ['Field:Fascism studies', 'Field:Political science']], ['Cas Mudde', ['Field:Far-right politics', 'Field:Political science']],

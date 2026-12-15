@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T09:52:29.167Z",
+ "generated": "2026-12-15T17:23:36.083Z",
  "books": [
   {
    "slug": "the-prince",
@@ -67,7 +67,7 @@
    "chapters": 22,
    "paragraphs": 950,
    "terms": 1689,
-   "generated": "2026-12-11T09:05:30.248Z",
+   "generated": "2026-12-15T17:12:59.250Z",
    "set": {
     "slug": "wealth-of-nations",
     "title": "The Wealth of Nations",
@@ -135,8 +135,8 @@
    "words": 288405,
    "chapters": 11,
    "paragraphs": 2082,
-   "terms": 1042,
-   "generated": "2026-12-05T01:11:04.456Z",
+   "terms": 10403,
+   "generated": "2026-12-15T17:23:35.686Z",
    "set": {
     "slug": "decline-and-fall",
     "title": "The History of the Decline and Fall of the Roman Empire",

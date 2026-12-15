@@ -5,46 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Vitruvian Manager Realtime Calendar
 X-WR-CALDESC:Political events from six months ago to eighteen months ahead 
- (2026-06-14 to 2028-06-14)\, from Vitruvian Manager's Realtime Calendar.
+ (2026-06-15 to 2028-06-15)\, from Vitruvian Manager's Realtime Calendar.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VEVENT
-UID:6ab227f620193974@jdpi.pages.dev
-DTSTAMP:20261214T225557Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:Pakistani prime minister Shehbaz Sharif and United States president
-  Donald Trump announce that Iran and the U.S. have…
-DESCRIPTION:Pakistani prime minister Shehbaz Sharif and United States presi
- dent Donald Trump announce that Iran and the U.S. have reached an agreemen
- t to end the war\, extend the ceasefire by 60 more days\, and reopen the S
- trait of Hormuz\, with the deal set to be officially signed in Switzerland
-  on Friday.\n\nCeasefire: Iran\nReported by Reuters: https://www.reuters.c
- om/world/asia-pacific/us-iran-reach-peace-deal-signing-set-friday-pakistan
- -says-2026-06-14/\nSource: https://en.wikipedia.org/wiki/Pakistan_in_the_2
- 026_Iran_war\nText: Wikipedia (CC BY-SA 4.0)\, via Vitruvian Manager (jdpi
- .pages.dev).
-CATEGORIES:Ceasefire
-URL:https://en.wikipedia.org/wiki/Pakistan_in_the_2026_Iran_war
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:f3fb8d5ef045789a@jdpi.pages.dev
-DTSTAMP:20261214T225557Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
-SUMMARY:2026 Swiss referendums (Switzerland)
-DESCRIPTION:Several referendums were held in Switzerland during 2026\, with
-  national votes on 8 March\, 14 June\, 27 September and 29 November.\n\nRe
- ferendum: Switzerland\nSource: https://en.wikipedia.org/wiki/2026_Swiss_re
- ferendums\nText: Wikipedia (CC BY-SA 4.0)\, via Vitruvian Manager (jdpi.pa
- ges.dev).
-CATEGORIES:Referendum
-URL:https://en.wikipedia.org/wiki/2026_Swiss_referendums
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 BEGIN:VEVENT
 UID:8e34aadc1a9549da@jdpi.pages.dev
 DTSTAMP:20261214T225557Z

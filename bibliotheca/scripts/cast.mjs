@@ -74,6 +74,10 @@
 //      Riario's), a name the other books give other men ("Cyrus": Thucydides' is Cyrus the Younger), or a name the book
 //      means one thing by and the lake another ("Naples": the Prince's is the Kingdom); its "shelf": false proposes no
 //      decision, its note saying why (the Prince's bare "Charles" is Charles VIII, Charles VII and Charles the Bold).
+//      An override's "placed": true brings in an entity no name of the run reaches, since the book calls it by a name
+//      that is another's (Gibbon III's younger Theodosius, whom the text calls Theodosius, as it calls the Great): its
+//      "name" is the fullest the book gives it, its "qid" the item, and the shelf's decisions give it the places where
+//      it is meant; its record is made from those places and the name's own (placedNames), and needs minMentions of them.
 //      A shelf decision that gives a name to an entity the cast feeds (an 'auto' record's, or an override's) is the
 //      cast's to keep: the run leaves it out of its own dictionary, so the name is still found and its record, and the
 //      entity the decision names, stay in the lake.
@@ -100,7 +104,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { ROOT, DATA, CACHE, shelfEntry, readBook } from './shelf.mjs';
-import { LAKE, BOOK_MODULE, PAGE_RELATIONS, buildAliasIndex, tagText, bookCounts, fold, bookLake, readLake, shelfEntities, placeSpans } from './tag-terms.mjs';
+import { LAKE, BOOK_MODULE, PAGE_RELATIONS, buildAliasIndex, tagText, bookCounts, fold, bookLake, readLake, shelfEntities, placeDecisions, placeSpans, startsWord, endsWord } from './tag-terms.mjs';
 import { ADOPTED, KNOWN } from './adopted.mjs';
 import { recordAliases, ALIAS_OVERRIDE } from '../../lake/scripts/aliases.mjs';
 import { CANON_BY_QID } from '../../lake/scripts/canon.mjs';
@@ -263,6 +267,30 @@ export function extractNames(book, index, { year = null, minMentions = MIN_MENTI
       first: { ch: f.occ[0].ch, p: f.occ[0].p }, contexts });
   }
   return out.sort((a, b) => b.mentions - a.mentions || a.name.localeCompare(b.name));
+}
+
+/** The names the overrides bring in themselves ("placed", the header, 4): for each, a row of extractNames' form from the
+    places the shelf's decisions for one place give its entity and those where its own name stands in the text. One
+    whose name the run finds (`names`) needs none and is refused, as is one with fewer places than minMentions. */
+export function placedNames(book, overrides = [], decisions = {}, { minMentions = MIN_MENTIONS, names = [] } = {}) {
+  const { places } = placeDecisions(decisions), out = [];
+  const held = new Set(names.flatMap(n => [n.name, ...n.spellings]).map(nameKey));
+  for (const o of overrides.filter(o => o.placed)) {
+    const at = `override ${JSON.stringify(o.name)}`;
+    if (!o.name || !o.qid) throw new Error(`${at}: "placed" needs a name and a qid`);
+    if (held.has(nameKey(o.name))) throw new Error(`${at}: the run finds that name, so it needs no "placed"`);
+    const occ = [], k = fold(clean(o.name));
+    for (const c of book.chapters) for (const p of c.paragraphs) {
+      const t = fold(p.text), spans = placeSpans(p.text, places.filter(d => d.id === p.id && d.q === o.qid)).spans.map(x => [x.s, x.e]);
+      for (let i = t.indexOf(k); i >= 0; i = t.indexOf(k, i + 1)) if (startsWord(t, i) && endsWord(t, i + k.length) && !spans.some(([a, b]) => a < i + k.length && i < b)) spans.push([i, i + k.length]);
+      for (const [a, b] of spans.sort((x, y) => x[0] - y[0])) occ.push({ ch: c.n, p, s: a, e: b });
+    }
+    if (occ.length < minMentions) throw new Error(`${at}: ${occ.length} places, fewer than ${minMentions}`);
+    const seen = new Set(), contexts = [];
+    for (const x of occ) { if (seen.has(x.p.id) || contexts.length >= 3) continue; seen.add(x.p.id); contexts.push(`${x.p.id}: ${context(x.p.text, x.s, x.e)}`); }
+    out.push({ name: o.name, spellings: [], mentions: occ.length, initial: 0, notesOnly: occ.every(x => x.p.kind === 'note'), first: { ch: occ[0].ch, p: occ[0].p.id }, contexts });
+  }
+  return out;
 }
 
 /** The lake as a cast's run reads it: the lake less every book's cast (tag-terms.mjs bookLake with `own` false: no
@@ -609,7 +637,7 @@ export function overrideFor(overrides, name, qid) {
     if (o.decision && !DECISIONS.has(o.decision)) throw new Error(`override ${JSON.stringify(o)}: a decision is auto, review or skip`);
     if (!o.name && !o.qid) throw new Error(`override ${JSON.stringify(o)}: it needs a name or a qid`);
     if (o.qid && !/^Q[1-9]\d*$/.test(o.qid)) throw new Error(`override ${JSON.stringify(o)}: ${o.qid} is not a Wikidata ID`);
-    for (const k of ['local', 'shelf']) if (k in o && typeof o[k] !== 'boolean') throw new Error(`override ${JSON.stringify(o)}: "${k}" is true or false`);
+    for (const k of ['local', 'shelf', 'placed']) if (k in o && typeof o[k] !== 'boolean') throw new Error(`override ${JSON.stringify(o)}: "${k}" is true or false`);
     if ((o.local || o.shelf === false) && !o.name) throw new Error(`override ${JSON.stringify(o)}: "local" and "shelf" are a name's`);
   }
   const rev = [...(overrides || [])].reverse();
@@ -704,7 +732,7 @@ export const RULES = 'Names the lake does not know, seen at least minMentions ti
   + '{ "name": "<as in the text>", "qid": "Q…" } (the name means that item: auto, or the decision given with it), { "name", "decision": '
   + '"auto" | "review" | "skip" } (skip: a false positive, never fed), { "qid", "decision": "skip" } (that item under any name), each '
   + 'with a "note" saying why; "local": true with a name keeps the name out of the lake though its entity is fed (a title, or a name '
-  + 'other books give other men), and "shelf": false proposes no shelf decision for it. A record\'s local names (one-word given names '
+  + 'other books give other men), and "shelf": false proposes no shelf decision for it, and "placed": true brings in an entity whose only name in the book is another\'s, at the places the shelf gives it. A record\'s local names (one-word given names '
   + 'the entity lacks on Wikidata, and the overrides\' local names) are kept out of the lake; the report proposes shelf decisions '
   + 'that give them back to it in this book.';
 
@@ -779,6 +807,7 @@ export async function makeCast(slug, { refresh = false, offline = false, minMent
   const bound = { text: Math.max(era[1], year), notes: year };
   const common = commonWords(book);
   const names = extractNames(book, index, { year, minMentions, common });
+  names.push(...placedNames(book, overrides, entry.decisions, { minMentions, names }));
   // The strings that tag something in the book now (with the lake less the cast), for the hazards.
   const termStrings = new Map(), caseOf = bookCounts(book);
   for (const c of book.chapters) for (const p of c.paragraphs) for (const t of tagText(p.text, index, { year, counts: caseOf, id: p.id })) termStrings.set(fold(clean(p.text.slice(t.s, t.e))), t.qid);

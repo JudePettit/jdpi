@@ -10,7 +10,7 @@ import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import {
-  extractNames, sentenceInitial, commonWords, queries, romanOrdinals, untitled, kindOf, eraFit, lakeFirst, within, matchOf,
+  extractNames, placedNames, sentenceInitial, commonWords, queries, romanOrdinals, untitled, kindOf, eraFit, lakeFirst, within, matchOf,
   candidates, confidence, hazards, holds, isLocal, overrideFor, decide, castJson, wdTime, trimEntity, nameKey, order, CAST,
   castPath, reportPath, DEFAULT_THRESHOLD, MIN_MENTIONS, KINDS, lakeAliases, report, castDecisions, shelfEntities,
   lakeWithoutCast, settings, lakeEntry,
@@ -18,7 +18,7 @@ import {
 import { buildAliasIndex, loadLake, firstYear, fold, bookLake, readLake, castFeeds, tagText, tagBook, placeDecisions, placeSpans, unappliedPlaces, newStats } from '../bibliotheca/scripts/tag-terms.mjs';
 import { TRANSLATED } from '../bibliotheca/scripts/translated.mjs';
 import { ADOPTED, KNOWN } from '../bibliotheca/scripts/adopted.mjs';
-import { castLakeBefore } from '../bibliotheca/scripts/adopt.mjs';
+import { adoption, castLakeBefore } from '../bibliotheca/scripts/adopt.mjs';
 import { bookPath, readBook, shelfEntry, SHELF } from '../bibliotheca/scripts/shelf.mjs';
 import { bibliotheca } from '../lake/scripts/adapters.mjs';
 import { tidyAlias, recordAliases } from '../lake/scripts/aliases.mjs';
@@ -606,6 +606,21 @@ test('bookLake: an adopted name tags its book, by that name and entity alone', (
   assert.deepEqual(e.names, ['Thrace'], 'an entity the book’s lake lacks comes by the adopted name only');
 });
 
+test('adoption: a term a decision for one place of the book settles is settled, not adopted and not a problem', () => {
+  // Volume I of Gibbon calls Didius Julianus "Julian": no name of his in the lake, so only the place decision gives it.
+  const text = 'Demos bought the empire, and Demos lost it; Thrace was quiet.', slug = 'decline-and-fall-1', id = 'c05-p40';
+  const at = (w, qid, from = 0) => ({ s: text.indexOf(w, from), e: text.indexOf(w, from) + w.length, qid });
+  const book = { chapters: [{ n: 5, paragraphs: [{ id, text, terms: [at('Demos', 'Q1'), at('Demos', 'Q1', 10), at('Thrace', 'Q4')] }] }] };
+  const run = decisions => adoption(slug, { all: LEAK_LAKE, feeds: LEAK_FEEDS, book, decisions });
+  assert.equal(run({}).problems.length, 2, 'undecided, neither "Demos" is a name of its entity');
+  const { adopt, problems } = run({ [`${id}: Demos #1`]: 'Q1', [`${id}: Demos #2`]: 'Q1' });
+  assert.deepEqual(problems, []);
+  assert.deepEqual([...adopt.keys()], ['Thrace'], 'the other book’s name is adopted as before');
+  // The decision settles its own place alone, and only the entity it names.
+  assert.equal(run({ [`${id}: Demos #1`]: 'Q1' }).problems.length, 1);
+  assert.equal(run({ [`${id}: Demos #1`]: 'Q2', [`${id}: Demos #2`]: null }).problems.length, 2);
+});
+
 test('lakeWithoutCast: a cast’s run keeps a record whose entity another book is also tagged with (the Peloponnesian War’s Thrace)', () => {
   const book = { title: 'A Test War', chapters: [{ n: 1, paragraphs: [para('c01-p01', 'The army marched into Thrace in spring, and the fleet sailed for Thrace in the autumn.')] }] };
   const previous = { records: [{ name: 'Thrace', aliases: [], local: [], qid: 'Q4', decision: 'auto' }] };
@@ -753,6 +768,24 @@ test('cast run: a name the shelf decides at every place it stands is no name of 
   assert.deepEqual(find({}), ['Thrace 2']);
   assert.deepEqual(find({ 'c01-p01: Thrace #1': null }), ['Thrace 2'], 'its record counts the place decided too');
   assert.deepEqual(find({ 'c01-p01: Thrace #1': null, 'c01-p01: Thrace #2': null }), []);
+});
+
+// "placed" (15 December 2026): an entity the book calls only by another's name ("Theodosius" the younger, in Gibbon III)
+// has no name the run finds, so the override brings it in, at the places the shelf gives it.
+test('placedNames: an override’s "placed" entity has a record from the places the shelf gives it and its own name’s', () => {
+  const one = 'Theodosius died; Theodosius reigned after him.', two = 'In the reign of the younger Theodosius the wall fell, says Theodosius.';
+  const book = { title: 'A Test', chapters: [{ n: 1, paragraphs: [para('c01-p01', one), { ...para('c01-n02', two), kind: 'note' }] }] };
+  const overrides = [{ name: 'younger Theodosius', qid: 'Q9', placed: true, note: 'why' }, { name: 'Theodosius', qid: 'Q8', note: 'why' }];
+  const decisions = { 'c01-p01: Theodosius #2': 'Q9', 'c01-n02: Theodosius #1': 'Q9', 'c01-n02: Theodosius #2': null };
+  const [row, ...rest] = placedNames(book, overrides, decisions);
+  assert.deepEqual(rest, []);
+  assert.deepEqual([row.name, row.mentions, row.notesOnly, row.first], ['younger Theodosius', 2, false, { ch: 1, p: 'c01-p01' }], 'the name’s own place and the decision inside it count once');
+  assert.match(row.contexts[0], /died; \[Theodosius\] reigned/);
+  // Too few places, a name the run finds itself, and no item are refused.
+  assert.throws(() => placedNames(book, overrides, {}), /1 places, fewer than 2/);
+  assert.throws(() => placedNames(book, overrides, decisions, { names: [{ name: 'Younger Theodosius', spellings: [] }] }), /the run finds that name/);
+  assert.throws(() => placedNames(book, [{ name: 'younger Theodosius', placed: true }], decisions), /needs a name and a qid/);
+  assert.throws(() => overrideFor([{ name: 'x', qid: 'Q9', placed: 1 }], 'x'), /"placed" is true or false/);
 });
 
 // ---- A cast counts before the lake build (11 December 2026): an 'auto' record whose entity the lake lacks makes the

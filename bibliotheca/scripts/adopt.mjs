@@ -2,8 +2,10 @@
 // (tag-terms.mjs, the header's three sources), so that the rule of 11 December 2026 (BI-18) takes no term from a book
 // whose terms were read at its landing. For each book named, every term of its file (bibliotheca/data/books/<slug>.json)
 // whose string the book's lake without adoption (bookLake, `adopted` empty) no longer gives its entity, and that no shelf
-// decision of the book decides, is adopted: the lake's string (the label or alias that matched, as the lake holds it) →
-// the term's QID, with the casts it came from and the times the book is tagged with it. The other books' entries are kept.
+// decision of the book decides (for the string, or for that one place: volume I of Gibbon's "Julian" who bought the
+// empire is Didius Julianus where its place decisions say so), is adopted: the lake's string (the label or alias that
+// matched, as the lake holds it) → the term's QID, with the casts it came from and the times the book is tagged with it.
+// The other books' entries are kept.
 // A string the lake's other names would take elsewhere or a term on an entity no cast gives is reported, not adopted.
 //   node bibliotheca/scripts/adopt.mjs <slug> …            print what each book would adopt
 //   node bibliotheca/scripts/adopt.mjs <slug> … --write    and write adopted.mjs
@@ -12,7 +14,7 @@ import { writeFileSync, readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { ROOT, shelfEntry, readBook } from './shelf.mjs';
-import { LAKE, BOOK_MODULE, readLake, castFeeds, bookLake, shelfEntities, buildAliasIndex, tagText, bookCounts, fold, PAGE_RELATIONS } from './tag-terms.mjs';
+import { LAKE, BOOK_MODULE, readLake, castFeeds, bookLake, shelfEntities, buildAliasIndex, tagText, bookCounts, fold, placeDecisions, placeSpans, PAGE_RELATIONS } from './tag-terms.mjs';
 import { castPath, castDecisions, lakeWithoutCast, nameKey, settings, commonWords, extractNames } from './cast.mjs';
 import { translatedEntry } from './translated.mjs';
 import { ADOPTED, KNOWN } from './adopted.mjs';
@@ -23,9 +25,14 @@ const key = s => fold(clean(s));
 const lowerKey = s => key(s).toLowerCase();
 
 /** What a book must adopt to keep its terms: { adopt: Map name → { q, label, from, why, terms }, problems: [text] }. */
-export function adoption(slug, { all = readLake(), feeds = castFeeds(), book = readBook(slug) } = {}) {
-  const decisions = translatedEntry(slug)?.decisions || shelfEntry(slug).decisions || {};
-  const decided = new Set(Object.keys(decisions).filter(k => !/^Q\d+$/.test(k)).map(key));
+export function adoption(slug, { all = readLake(), feeds = castFeeds(), book = readBook(slug), decisions = translatedEntry(slug)?.decisions || shelfEntry(slug).decisions || {} } = {}) {
+  const { book: strings, places } = placeDecisions(decisions);
+  const decided = new Set(Object.keys(strings).filter(k => !/^Q\d+$/.test(k)).map(key));
+  // The spans the book's decisions for one place settle, by paragraph: the tagger puts the decision's entity there
+  // itself, whatever names the entity has.
+  const at = new Map();
+  for (const d of places) (at.get(d.id) || at.set(d.id, []).get(d.id)).push(d);
+  const placed = (p, t) => at.has(p.id) && placeSpans(p.text, at.get(p.id)).spans.some(x => x.s === t.s && x.e === t.e && x.d.q === t.qid);
   const view = bookLake(slug, { all, feeds, keep: shelfEntities(decisions), adopted: {} });
   const adopt = new Map(), problems = [];
   // The casts each entity came by: those feeding it, and those feeding an entity it is a page relation of.
@@ -38,7 +45,7 @@ export function adoption(slug, { all = readLake(), feeds = castFeeds(), book = r
   const has = (names, s) => names.some(n => key(n) === key(s) || (clean(n) === clean(n).toLowerCase() && lowerKey(n) === lowerKey(s)));
   for (const c of book.chapters) for (const p of c.paragraphs) for (const t of p.terms || []) {
     const s = p.text.slice(t.s, t.e);
-    if (decided.has(key(s))) continue;
+    if (decided.has(key(s)) || placed(p, t)) continue;
     const e = view.get(t.qid);
     if (e && has(e.names ?? [e.label, ...e.aliases], s)) continue;
     const r = all.get(t.qid);

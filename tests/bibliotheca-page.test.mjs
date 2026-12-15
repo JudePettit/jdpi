@@ -591,6 +591,10 @@ test('page: the fixture: terms as links, AR Mode\'s "On screen" follows the term
     assert.equal(await page.locator('#era-rows li[data-key="progress"]').getAttribute('aria-current'), 'true');
     assert.match(page.url(), /&t=Q70972&pane=vm&show=progress&era=term$/);
 
+    // The reload above landed on the address's paragraph; the browser does not then put back its own remembered scroll
+    // (until 15 December 2026 it did in about half of all reloads, and moved the text 23 px as this test measured it).
+    assert.equal(await page.evaluate(() => history.scrollRestoration), 'manual');
+
     // Closing the pane gives the text the width back, the paragraph being read where it was.
     const before = await page.evaluate(() => { const p = document.querySelector('#text p.current'); return { id: p.id, top: p.getBoundingClientRect().top }; });
     await page.click('#pane-close');

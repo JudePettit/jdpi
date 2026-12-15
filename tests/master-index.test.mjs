@@ -971,7 +971,13 @@ test('dates: a Century tag only from a date at least as precise as a century', (
   assert.equal(centuryTag(null), null);
 });
 test('committed lake: no Century tag comes from a date coarser than a century', t => {
-  const fromCoarse = r => { const k = ['born', 'date', 'start', 'founded'].find(f => r.facts[f]); return k && (r.fp?.[k] ?? 9) < 7 && r.tags.some(x => x.startsWith('Century:')); };
+  // A tag the record says comes from the floruit (beliefs.mjs; its note in `tn`) is held to the floruit's own precision:
+  // Hengist, born in the first millennium and known to have been active in the 5th century, is of the 5th (15 December 2026).
+  const byFloruit = (r, x) => /^Wikidata, floruit \(P1317\)/.test(r.tn?.[x] || '') && !!r.facts.floruit && (r.fp?.floruit ?? 9) >= 7;
+  const fromCoarse = r => { const k = ['born', 'date', 'start', 'founded'].find(f => r.facts[f]); return k && (r.fp?.[k] ?? 9) < 7 && r.tags.some(x => x.startsWith('Century:') && !byFloruit(r, x)); };
+  const hengist = { facts: { born: '0400', floruit: '0401' }, fp: { born: 6, floruit: 7 }, tags: ['Century:5th century'], tn: { 'Century:5th century': 'Wikidata, floruit (P1317): the years' } };
+  assert.ok(!fromCoarse(hengist), 'a floruit at a century gives its century');
+  assert.ok(fromCoarse({ ...hengist, tn: {} }) && fromCoarse({ ...hengist, fp: { born: 6, floruit: 6 } }), 'a millennium gives none, by birth or by floruit');
   // Moses, made again by the Bibliotheca run of 16 November, binds now; every record from the next full build.
   assert.equal(fromCoarse(lakeRecords().get('Q9077')), false, 'Moses');
   if (!afterFullBuild(t)) return;

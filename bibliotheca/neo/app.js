@@ -2206,6 +2206,9 @@ function stepSpeed(d) {
 }
 
 async function init() {
+  // The address says which paragraph to open at (&p=), so the browser must not also put back the scroll it remembers
+  // from before a reload: it did so up to half a second after the page had landed, and moved the text a line or more.
+  try { history.scrollRestoration = 'manual'; } catch { /* the browser's own way stands */ }
   EMPTY_ENCY = $('#ency-empty').innerHTML;
   wire();
   try {

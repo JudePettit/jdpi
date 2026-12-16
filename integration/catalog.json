@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T14:37:17.245Z",
+  "generated": "2026-12-16T16:07:07.623Z",
   "name": "Vitruvian Manager data catalogue",
   "publisher": "JDP-Iq",
   "description": "Every public dataset in Vitruvian Manager (VM, by JDP-Iq), with its fields, size, licence and sources. Read-only; no keys. Files are static JSON on this site; the MCP server (/mcp) and the JSON API (/api/v1/) query them with row and size caps.",
@@ -1092,7 +1092,7 @@
         "calendar/data/2010s.json",
         "calendar/data/2020s.json"
       ],
-      "bytes": 155209
+      "bytes": 155371
     },
     {
       "id": "intelligence-briefing-stories",
@@ -1416,6 +1416,11 @@
           "description": "Other outlets that carried the same item"
         },
         {
+          "name": "undated",
+          "type": "boolean",
+          "description": "True when the feed gave no date (the time is when Vitruvian Manager first saw it)"
+        },
+        {
           "name": "access",
           "type": "string",
           "description": "How the item can be read, where it is not free: signup (a free account), metered (a few free articles, then payment) or paid (design/prp-access.json)"
@@ -1426,7 +1431,7 @@
           "description": "The same item at the other outlets that carried it, each { source, url, title, access }"
         }
       ],
-      "rows": 513,
+      "rows": 562,
       "licence": "Titles, links and short summaries © their publishers, quoted for reference; classification and metadata © JDP-Iq.",
       "sources": [
         "RSS and Atom feeds of the journals, working-paper series, central banks, think tanks and economics desks listed in econ-briefing-sources"
@@ -1434,7 +1439,7 @@
       "updated": "2026-12-16",
       "refresh": "6-hourly",
       "page": "econ/briefing/index.html",
-      "bytes": 293444
+      "bytes": 322085
     },
     {
       "id": "econ-briefing-sources",
@@ -1570,7 +1575,7 @@
       "updated": "2026-12-16",
       "refresh": "6-hourly",
       "page": "econ/briefing/index.html",
-      "bytes": 293444
+      "bytes": 322085
     },
     {
       "id": "science-briefing-stories",
@@ -1663,7 +1668,7 @@
           "description": "The same item at the other outlets that carried it, each { source, url, title, access }"
         }
       ],
-      "rows": 1185,
+      "rows": 1193,
       "licence": "Titles, links and short summaries © their publishers, quoted for reference; classification and metadata © JDP-Iq.",
       "sources": [
         "RSS and Atom feeds of the journals and science desks listed in science-briefing-sources (Springer Nature, AAAS, Cell Press, PNAS, APS, Wiley, IOP, AAS, PLOS, NASA, ESA and others)"
@@ -1671,7 +1676,7 @@
       "updated": "2026-12-16",
       "refresh": "6-hourly",
       "page": "science/briefing/index.html",
-      "bytes": 709057
+      "bytes": 713385
     },
     {
       "id": "science-briefing-sources",
@@ -1797,7 +1802,7 @@
       "updated": "2026-12-16",
       "refresh": "6-hourly",
       "page": "science/briefing/index.html",
-      "bytes": 709057
+      "bytes": 713385
     },
     {
       "id": "digital-briefing-stories",
@@ -1895,7 +1900,7 @@
           "description": "The same item at the other outlets that carried it, each { source, url, title, access }"
         }
       ],
-      "rows": 1172,
+      "rows": 1189,
       "licence": "Titles, links and short summaries © their publishers, quoted for reference; classification and metadata © JDP-Iq.",
       "sources": [
         "RSS and Atom feeds of the journals, preprint servers, labs and technology desks listed in digital-briefing-sources"
@@ -1903,7 +1908,7 @@
       "updated": "2026-12-16",
       "refresh": "6-hourly",
       "page": "digital/briefing/index.html",
-      "bytes": 698181
+      "bytes": 707850
     },
     {
       "id": "digital-briefing-sources",
@@ -2049,7 +2054,7 @@
       "updated": "2026-12-16",
       "refresh": "6-hourly",
       "page": "digital/briefing/index.html",
-      "bytes": 698181
+      "bytes": 707850
     },
     {
       "id": "political-calendar",
@@ -2146,7 +2151,7 @@
       "updated": "2026-12-16",
       "refresh": "daily",
       "page": "q/calendar.html?period=history",
-      "bytes": 2914967
+      "bytes": 2915129
     },
     {
       "id": "encyclopaedia-entities",

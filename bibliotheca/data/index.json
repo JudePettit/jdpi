@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T04:42:21.774Z",
+ "generated": "2026-12-16T06:22:53.545Z",
  "books": [
   {
    "slug": "the-prince",
@@ -227,8 +227,8 @@
    "words": 233699,
    "chapters": 13,
    "paragraphs": 1520,
-   "terms": 1090,
-   "generated": "2026-12-05T01:11:14.119Z",
+   "terms": 10224,
+   "generated": "2026-12-16T06:22:53.177Z",
    "set": {
     "slug": "decline-and-fall",
     "title": "The History of the Decline and Fall of the Roman Empire",

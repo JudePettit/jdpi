@@ -62,38 +62,6 @@ export const ADOPTED = {
     "Justin": "Q185117", // Justin Martyr; name from decline-and-fall-2; 11 terms
     "Porphyry": "Q203445", // Porphyry; entity from decline-and-fall-2; 4 terms
   },
-  "decline-and-fall-6": {
-    "Africa": "Q15", // Africa; entity from decline-and-fall-1, decline-and-fall-2, decline-and-fall-3, decline-and-fall-4, decline-and-fall-5, the-prince; 5 terms
-    "Alexander the Sixth": "Q108316", // Alexander VI; entity from the-prince; 1 term
-    "Antoninus Caracalla": "Q1446", // Caracalla; entity from decline-and-fall-1, decline-and-fall-2, decline-and-fall-4, the-prince; 1 term
-    "Asia": "Q48", // Asia; entity from decline-and-fall-1, decline-and-fall-2, decline-and-fall-3, decline-and-fall-4, decline-and-fall-5, the-prince; 94 terms
-    "Bologna": "Q1891", // Bologna; entity from decline-and-fall-3, decline-and-fall-5, the-prince; 10 terms
-    "Capua": "Q58477", // Capua; entity from decline-and-fall-1, decline-and-fall-3, decline-and-fall-4, decline-and-fall-5, the-prince; 1 term
-    "Charles VIII": "Q134452", // Charles VIII of France; entity from the-prince; 1 term
-    "Colonna": "Q327202", // House of Colonna; entity from the-prince; 60 terms
-    "Ferrara": "Q13362", // Ferrara; entity from the-prince; 22 terms
-    "Genoa": "Q1449", // Genoa; entity from decline-and-fall-3, decline-and-fall-4, decline-and-fall-5, the-prince; 26 terms
-    "John Hawkwood": "Q323446", // John Hawkwood; entity from the-prince; 1 term
-    "Julius II": "Q80516", // Julius II; entity from the-prince; 1 term
-    "Julius the Second": "Q80516", // Julius II; entity from the-prince; 2 terms
-    "King David": "Q41370", // David; entity from decline-and-fall-1, decline-and-fall-3, decline-and-fall-5, the-prince; 1 term
-    "Moses": "Q9077", // Moses; entity from decline-and-fall-3, decline-and-fall-5, the-prince; 5 terms
-    "Perugia": "Q3437", // Perugia; entity from decline-and-fall-4, the-prince; 3 terms
-    "Ravenna": "Q13364", // Ravenna; entity from decline-and-fall-1, decline-and-fall-3, decline-and-fall-4, decline-and-fall-5, the-prince; 7 terms
-    "Rimini": "Q13369", // Rimini; entity from decline-and-fall-2, decline-and-fall-3, decline-and-fall-4, the-prince; 3 terms
-    "Romagna": "Q244482", // Romagna; entity from the-prince; 2 terms
-    "Romulus": "Q2186", // Romulus; entity from decline-and-fall-1, decline-and-fall-2, decline-and-fall-3, decline-and-fall-4, decline-and-fall-5, the-prince; 2 terms
-    "Sicilia": "Q4951156", // Sicily; entity from decline-and-fall-1, decline-and-fall-2, decline-and-fall-3, decline-and-fall-4, decline-and-fall-5, the-prince; 1 term
-    "Sicily": "Q4951156", // Sicily; entity from decline-and-fall-1, decline-and-fall-2, decline-and-fall-3, decline-and-fall-4, decline-and-fall-5, the-prince; 21 terms
-    "Sienna": "Q2751", // Siena; entity from the-prince; 4 terms
-    "Sparta": "Q5690", // Sparta; entity from decline-and-fall-1, decline-and-fall-2, decline-and-fall-3, decline-and-fall-4, decline-and-fall-5, the-prince, peloponnesian-war, wealth-of-nations-2; 4 terms
-    "St. John the Baptist": "Q40662", // John the Baptist; entity from decline-and-fall-1, decline-and-fall-2, decline-and-fall-3, decline-and-fall-4, decline-and-fall-5; 1 term
-    "St. Paul": "Q9200", // Paul the Apostle; entity from decline-and-fall-1, decline-and-fall-3, decline-and-fall-4, decline-and-fall-5; 7 terms
-    "Theseus": "Q1320718", // Theseus; entity from the-prince; 1 term
-    "Tuscany": "Q1273", // Tuscany; entity from decline-and-fall-1, decline-and-fall-3, decline-and-fall-4, decline-and-fall-5, the-prince; 5 terms
-    "Urbino": "Q2759", // Urbino; entity from decline-and-fall-4, the-prince; 2 terms
-    "Xenophon": "Q129772", // Xenophon; entity from decline-and-fall-1, decline-and-fall-2, decline-and-fall-3, decline-and-fall-4, decline-and-fall-5, the-prince; 6 terms
-  },
   "natural-value": {
     "Capital and Interest": "Q4212911", // Capital and Interest; entity from karl-marx-and-the-close-of-his-system; 3 terms
     "Europe": "Q46", // Europe; entity from communist-manifesto, decline-and-fall-1, decline-and-fall-2, decline-and-fall-3, decline-and-fall-4, decline-and-fall-5; 1 term

@@ -144,6 +144,8 @@ export const TYPE_OVERRIDES = {
   Q1055599: 'topic', Q838526: 'topic',
   // The Peace and Truce of God was a movement of the medieval Church against private war, not a war.
   Q924432: 'topic',
+  // The Catalan Company is a company of soldiers and the Mamluks were soldiers; their classes read as events.
+  Q1501196: 'organisation', Q947784: 'topic',
   // Wikidata makes it a school of thought, as it does the Frankfurt School; it was a group of philosophers and
   // scientists ("former group of philosophers and scientists", its Wikidata description), so an organisation.
   Q208238: 'organisation',

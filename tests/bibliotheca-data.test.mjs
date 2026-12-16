@@ -799,8 +799,13 @@ test('built: every term has valid offsets, a whole word, a known string of its e
   // Review D2 (21 November 2026): Gibbon's Abyssinia is mostly the Aksumite kingdom of the 4th to 6th centuries
   // (Frumentius, Justinian's Negus, Abrahah), not the Ethiopian Empire of 1270 to 1975, now a polity whose click opens
   // the Omni-Map on those years; the shelf leaves the word untagged in Decline and Fall. Darwin's and Smith's Abyssinia
-  // is the state of their own day and keeps its tag.
-  for (let v = 1; v <= 6; v++) assert.ok(!qids(`decline-and-fall-${v}`).has('Q207521'), `decline-and-fall-${v}: no Ethiopian Empire for Gibbon's Abyssinia`);
+  // is the state of their own day and keeps its tag. Volume IV settles the word place by place since 15 December 2026, now
+  // the lake has the Kingdom of Aksum: Justinian's Negus rules Aksum, and the Empire is tagged only where the Portuguese
+  // and the Jesuits of the sixteenth and seventeenth centuries, or their historians, are in the sentence.
+  for (const v of [1, 2, 3, 5, 6]) assert.ok(!qids(`decline-and-fall-${v}`).has('Q207521'), `decline-and-fall-${v}: no Ethiopian Empire for Gibbon's Abyssinia`);
+  assert.deepEqual(new Set(texts(book('decline-and-fall-4')).filter(p => p.terms.some(t => t.qid === 'Q207521')).map(p => p.id)),
+    new Set(['c42-n130', 'c47-n154', 'c47-p202', 'c47-n206', 'c47-p207', 'c47-n210']), 'decline-and-fall-4: the Ethiopian Empire only in the time of the Portuguese');
+  assert.equal(termAt(book('decline-and-fall-4'), 'c42-p128', 'Abyssinia')?.qid, 'Q139377', 'Justinian’s Abyssinia is the Kingdom of Aksum');
   assert.ok(qids('origin-of-species').has('Q207521') && qids('wealth-of-nations-1').has('Q207521'), 'Darwin’s and Smith’s Abyssinia is the Ethiopian Empire');
   // Master Index canon review, finding 30 (26 November 2026): the four "Origin of Species" of the Historical Sketch
   // (chapter 0) mean the question or another man's work, not Darwin's book (shelf.mjs), so they are left untagged; the

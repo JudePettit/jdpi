@@ -137,6 +137,11 @@ export const SERIES = new Set(['Q20937557', 'Q104212151', 'Q130525743', 'Q183405
 
 // The few entries whose classes cannot tell them apart from what they are not, each with its reason (18 November 2026).
 export const TYPE_OVERRIDES = {
+  // "The Vandalic War" is Procopius's book ("work of Procopius", class written work, Q47461344): the word "War" in its
+  // name made it a conflict. The war itself is Q1136575.
+  Q110739416: 'topic',
+  // Justinian's Institutes and Digest are law books, not events: filed as his Code (Q735763) is.
+  Q1055599: 'topic', Q838526: 'topic',
   // Wikidata makes it a school of thought, as it does the Frankfurt School; it was a group of philosophers and
   // scientists ("former group of philosophers and scientists", its Wikidata description), so an organisation.
   Q208238: 'organisation',

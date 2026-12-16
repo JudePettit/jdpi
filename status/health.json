@@ -1,13 +1,8 @@
 {
-  "generated": "2026-12-16T04:29:20.522Z",
+  "generated": "2026-12-16T19:33:08.422Z",
   "ok": false,
-  "problems": 4,
+  "problems": 3,
   "failing": [
-    {
-      "name": "Calendars and Integration Hub refresh",
-      "what": "calendar-refresh.yml",
-      "detail": "last scheduled run failure on 2026-12-16 01:21 UTC: https://github.com/JudePettit/jdpi/actions/runs/49691974705"
-    },
     {
       "name": "War Focus refresh",
       "what": "warfocus-refresh.yml",
@@ -24,5 +19,5 @@
       "detail": "last scheduled run failure on 2026-12-05 04:42 UTC: https://github.com/JudePettit/jdpi/actions/runs/47480083049"
     }
   ],
-  "run": "https://github.com/JudePettit/jdpi/actions/runs/49718576044"
+  "run": "https://github.com/JudePettit/jdpi/actions/runs/49885699168"
 }

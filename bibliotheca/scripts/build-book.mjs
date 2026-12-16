@@ -1,6 +1,7 @@
 // Builds one book of the Bibliotheca shelf (shelf.mjs) from its Project Gutenberg plain-text file, or for a book the
 // shelf has from a scan (an entry with `scan`: no Gutenberg edition exists) from the text scan-text.mjs made of the
-// scan's OCR, checked against the other readings the entry names (cache/<scan id>.txt):
+// scan's OCR, checked against the other readings the entry names (cache/<scan id>.txt), or for one Wikisource has (an
+// entry with `wikisource`) from the text wikisource.mjs makes of its pages (cache/ws-<slug>.txt):
 //   1. checks the rights finding (both US and UK must be "pd", and the dates must bear it out), else stops;
 //   2. downloads the UTF-8 text (kept in scripts/cache/, which is not committed) unless --source gives a local file;
 //   3. cuts the Gutenberg header, footer and licence, splits chapters and paragraphs, sets the typography (text.mjs,
@@ -22,8 +23,8 @@
 //     context?: { kind, decided, describedAs?, lawChecked }, the context mark "!" (the marks design (c); marks.js
 //                                               contextProblems gives its shape); on no book of today's shelf
 //     positions?: [ { value, sourceValue?, when, year, by: "source" | "vm-course", source } ], positionNone?, the
-//                                               work's positions (the marks design (d); marks.js positionProblems); on
-//                                               no book of today's shelf
+//                                               work's positions (the marks design (d); marks.js positionProblems):
+//                                               the books added since 16 December 2026 have one or the other
 //     author: { name, qid, born, died },
 //     translator: { name, died } | null,        died null: the death date was not found (rights.unknown says so)
 //     editors?: [ { name, died, role } ],      others whose words the edition carries (an editor's notes, a preface)
@@ -94,6 +95,7 @@ import { CACHE, shelfEntry, checkRights, writeBook, writeIndex, bookPath, ROOT, 
 import { SHELF_IDS, contextProblems, positionProblems } from '../lib/marks.js';
 import { stripBoilerplate, splitChapters, normalise, roman, caseCounts } from './text.mjs';
 import { bookLake, shelfEntities, buildAliasIndex, tagBook, report, unappliedPlaces } from './tag-terms.mjs';
+import { sourceOf as wikisourceText, wikisourceUrl } from './wikisource.mjs';
 import { wordCount } from '../../kino/lib/text.js';
 
 const UA = { 'User-Agent': 'PRP-Bibliotheca/1.0 (https://jdpi.pages.dev; bibliotheca/scripts/build-book.mjs)', Accept: 'text/plain' };
@@ -101,7 +103,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 /** The Gutenberg plain-text file (UTF-8) for a shelf entry, from the cache, a local file or gutenberg.org. The file
     is checked for its START marker before it is cached, so a maintenance page or an error body is never kept. */
-export const sourceFile = entry => join(CACHE, entry.scan ? `${entry.scan.id}.txt` : `pg${entry.gutenberg}.txt`);
+export const sourceFile = entry => join(CACHE, entry.scan ? `${entry.scan.id}.txt` : entry.wikisource ? `ws-${entry.slug}.txt` : `pg${entry.gutenberg}.txt`);
 export async function sourceText(entry, { refresh = false, source = null } = {}) {
   if (source) return readFileSync(resolve(source), 'utf8');
   mkdirSync(CACHE, { recursive: true });
@@ -110,6 +112,7 @@ export async function sourceText(entry, { refresh = false, source = null } = {})
     if (refresh || !existsSync(cached)) throw new Error(`${cached} is made from the scan by scan-text.mjs: node bibliotheca/scripts/scan-text.mjs ${entry.slug}`);
     return readFileSync(cached, 'utf8');
   }
+  if (entry.wikisource) return wikisourceText(entry, cached, { refresh }); // made afresh from the pages it keeps
   if (!refresh && existsSync(cached)) return readFileSync(cached, 'utf8');
   const url = `https://www.gutenberg.org/cache/epub/${entry.gutenberg}/pg${entry.gutenberg}.txt`;
   for (let attempt = 1; ; attempt++) {
@@ -128,8 +131,8 @@ export async function sourceText(entry, { refresh = false, source = null } = {})
   }
 }
 /** The book's text from its source file: a Gutenberg file without its header, footer and licence (text.mjs), a text
-    made from a scan as it is (it has no boilerplate), line endings "\n". */
-export const bookText = (entry, raw) => (entry.scan ? String(raw).replace(/^﻿/, '').replace(/\r\n?/g, '\n') : stripBoilerplate(raw));
+    made from a scan or from Wikisource's pages as it is (it has no boilerplate), line endings "\n". */
+export const bookText = (entry, raw) => (entry.scan || entry.wikisource ? String(raw).replace(/^﻿/, '').replace(/\r\n?/g, '\n') : stripBoilerplate(raw));
 
 /* ---------- the layouts text.mjs's splitChapters does not cover ----------
    splitChapters reads a book of one level of chapters set flush left, the Prince's shape. The other books of the shelf
@@ -146,12 +149,16 @@ export const bookText = (entry, raw) => (entry.scan ? String(raw).replace(/^﻿/
                heading is a regexp for the line that opens one, its first group the numeral, its second (with 'line')
                the title; 'block' takes the title from the rest of the heading's lines
      chapter   { heading, title: 'line' | 'block' | 'next', within, continued, first, count, case }: heading as above;
-               'next' takes the title from the next block (Thucydides, and Gibbon's long titles after the short ones);
+               'next' takes the title from the next block (Thucydides, and Gibbon's long titles after the short ones), and with
+               titleMore, a regexp, the block after it too when its first line matches (The Federalist's "(Other
+               Defects of the Present Confederation)" under "The Same Subject Continued");
                within: the chapters are numbered within each part (n = part × 100 + chapter); continued: a regexp for
                a heading block that only carries the chapter on (the Gutenberg Gibbon cuts every chapter into "Part I",
                "Part II" …, which are no divisions of Gibbon's: its first group is the part's numeral, and any part after
                the first joins the chapter before); first and count: the numbers the chapters run through (checked);
                case 'text' sets a title printed in Title Case in sentence case too (a title in capitals always is);
+               base: added to the chapters' numbers (100: chapter I is n = 101), when more than one section comes
+               before them (Sorel's two introductions are 1 and 2);
                label: what the book calls its divisions, 'Chapter' unless it says otherwise (the Communist Manifesto's
                four are sections: "Section I")
      sections  [{ heading, n, title, part, after }]: pieces kept as chapters of their own (an introduction, a preface, a
@@ -170,7 +177,18 @@ export const bookText = (entry, raw) => (entry.scan ? String(raw).replace(/^﻿/
                together at the end of each section, the mark "(a)" against its word anywhere in the section): each
                becomes a 'note' numbered "[n] …", and its mark in the paragraph before it becomes "[n]" too; notes are
                numbered by the edition (Gibbon), or 1, 2 … through each chapter (a letter by its place, a = 1); a
-               letter note is set after the paragraph that cites it, as the others stand, and one on a heading first
+               letter note is set after the paragraph that cites it, as the others stand, and one on a heading first.
+               'end' (Mill, Keynes, Proudhon): notes "[n] …" listed under a line "FOOTNOTES:" at the end of a chapter, or
+               of the whole book, numbered through it, their marks "[n]" already in the text: each is set after the
+               paragraph that cites it (placeEndNotes), a block of the list with no "[n]" going on with the note
+               before it, and a table inside a note keeping its lines as a block of its own, the note's "[n] …" again
+               after it; a list's note may be "[Footnote n: … ]" too; a block "[n] …" outside such a list is a note
+               where it stands, as in 'bracket';
+               or 'end-list' (Burke, The Federalist, Sorel): the notes stand together, "[n] …", at the end of each chapter or,
+               with `notesFrom` (the line that heads them: "FOOTNOTES:"), at the end of the book, each running over
+               blocks up to the next "[n]" (verse in one keeps its lines, a table is a block of its own); each is set
+               after the paragraph that cites it and numbered 1, 2 … through the chapter; one no paragraph cites, or a
+               mark with no note, stops the build
      indent    the text's own left margin, so a file with every line indented (Smith, Gibbon) is not all verse
      verse     false: no block is verse by its indentation (Gibbon's and Darwin's indents are quotations and asides
                rewrapped as prose); otherwise a block with a line indented four spaces past the margin keeps its lines
@@ -296,8 +314,27 @@ const bracketDepth = s => { let d = 0; for (const c of s) { if (c === '[') d++; 
 const RETURN = /^\s*(\d+)([a-z]?)\]?\s*\(return\)\s*(\[?)\s*/;
 const STAR = /^\s*\((\*+)\)\s*/;
 const BRACKET = /^\s*\[(\d+)\]\s/;
+const FOOTNOTE = /^\s*\[Footnote (\d+):\s*/; // Proudhon's list: "[Footnote 2: … ]", its bracket closing the note's last block
 // A number after these is a date or a reference, never a note's mark (abbreviations only: "the new sect. 143" is one).
 const NOT_A_MARK = /(?:A\.\s?D\.|B\.\s?C\.|\b(?:p|pp|l|c|cap|vol|tom|chap|ch|No|n|lib|Ep|v|ver|fol|col)\.)\s*$/i;
+
+/** The notes set together at a chapter's or a book's end (`notes` 'end-list'): Map n → its blocks, the "[n]" of the first
+    gone (a block that was the mark alone goes with it). */
+function listedNotes(list) {
+  const notes = new Map();
+  let open = null;
+  for (const b of list) {
+    const m = b.lines[0].match(/^\s*\[(\d+)\](?:\s+|$)/);
+    if (m) {
+      if (notes.has(+m[1])) throw new Error(`two notes are numbered ${m[1]}`);
+      notes.set(+m[1], (open = []));
+    }
+    if (!open) throw new Error(`"${b.lines[0].slice(0, 60)}" stands before the first note`);
+    const lines = m ? [b.lines[0].slice(m[0].length), ...b.lines.slice(1)] : b.lines;
+    if (lines.some(l => l.trim())) open.push({ ...b, lines });
+  }
+  return notes;
+}
 
 /** Puts note `num`'s mark into the paragraph that cites it: the first `label` (Gibbon: "12", or "12a" for the note the
     file labels "12a") at or after the paragraph's last mark that is a number of its own (not inside another, and not
@@ -321,11 +358,32 @@ function placeMark(p, find, num, { suffix = '' } = {}) {
   return false;
 }
 
+/** The notes of a layout with notes 'end' set where they are cited: each of `list` ({ num, items: [{ kind, text }],
+    at: the chapter whose list it stands in }) goes after the last paragraph, in that chapter or failing that in an
+    earlier one, that has its mark "[num]", and after the notes already there; the mark is set close against its word.
+    One with no mark anywhere stays at the end of the chapter its list closes. */
+function placeEndNotes(chapters, list, stats) {
+  for (const { num, items, at } of list) {
+    const mark = `[${num}]`;
+    let ch = at, host = null;
+    for (let i = chapters.indexOf(at); i >= 0 && !host; i--) { ch = chapters[i]; host = ch.ps.findLast(p => p.kind !== 'note' && p.text.includes(mark)); }
+    stats.notes++;
+    if (!host) { stats.unmarked.push(`${at.heading}: note ${num}`); at.ps.push(...items); continue; }
+    if (host.kind === 'para') host.text = host.text.replace(new RegExp(`\\s+\\[${num}\\]`), mark);
+    let k = ch.ps.indexOf(host) + 1;
+    while (ch.ps[k]?.ofNote || ch.ps[k]?.kind === 'note') k++;
+    ch.ps.splice(k, 0, ...items);
+  }
+}
+
 /** The book's chapters from the stripped text by a layout of the keys above: [{ n, heading, title, part?, words,
     paragraphs: [{ id, kind, note?, text, terms: [] }] }] in reading order. `stats` (optional) counts the notes whose
     mark was not found in the text before them, for the build's report. */
 export function splitWork(text, layout, stats = { notes: 0, unmarked: [] }) {
-  const lines = cut(text, layout), bl = blocks(lines);
+  const lines = cut(text, layout), endOf = layout.notesFrom ? lines.findIndex(l => layout.notesFrom.test(l)) : -1;
+  if (layout.notesFrom && endOf < 0) throw new Error('the layout\'s `notesFrom` line was not found: the source file has changed shape');
+  const bl = blocks(endOf < 0 ? lines : lines.slice(0, endOf));
+  const bookNotes = endOf < 0 ? null : listedNotes(blocks(lines.slice(endOf + 1)));
   const C = layout.chapter, P = layout.part, margin = layout.indent || 0;
   const counts = caseCounts(bl.map(joined));
   const titleOf = (s, mode) => {
@@ -336,13 +394,22 @@ export function splitWork(text, layout, stats = { notes: 0, unmarked: [] }) {
   };
   const chapters = [];
   let part = null, ch = null, numbered = false;
-  const open = c => { ch = { ...c, ps: [], notes: 0 }; chapters.push(ch); return ch; };
-  const front = () => chapters.find(c => c.n === 0) || open({ n: 0, heading: layout.front.title, title: layout.front.title });
+  const endNotes = []; // notes 'end': what their lists give, set in place after the last block
+  let listing = false;
+  let opener = ''; // the block being read: a heading with a note's mark ("INTRODUCTION TO THE FIRST PUBLICATION[1]")
+  const open = c => { ch = { headNote: layout.notes === 'end-list' ? +(opener.match(/\[(\d+)\]/)?.[1] ?? 0) : 0, ...c, ps: [], notes: 0 }; chapters.push(ch); return ch; };
+  const front = () => chapters.find(c => c.n === 0) || open({ n: 0, heading: layout.front.title, title: layout.front.title, headNote: 0 });
   const textParas = c => c.ps.filter(p => p.kind !== 'note' && !p.head);
+  const isTable = b => {
+    const inner = b.lines.filter(l => /\S {3,}\S/.test(l.trim())).length;
+    return layout.tables === 'rows' ? inner > 0 && inner * 2 >= b.lines.length : !!layout.tables && b.lines.length >= 3 && inner * 2 >= b.lines.length;
+  };
 
   for (let k = 0; k < bl.length; k++) {
     const b = bl[k], line = b.lines[0], whole = joined(b);
     if ((layout.drop || []).some(re => re.test(whole))) continue;
+    opener = whole;
+    if (layout.notes === 'end' && /^FOOTNOTES?:$/.test(whole)) { listing = true; continue; }
     // A part (a book of the work).
     const pm = P && line.match(P.heading);
     if (pm) {
@@ -363,11 +430,16 @@ export function splitWork(text, layout, stats = { notes: 0, unmarked: [] }) {
       }
       if (C.within && !part) throw new Error(`chapter ${cm[1]} (line ${b.at + 1}) comes before any ${P?.label || 'part'}`);
       let title;
-      if (C.title === 'next') { title = titleOf(joined(bl[++k] || { lines: [''] }), C.case); }
+      if (C.title === 'next') {
+        let t = joined(bl[++k] || { lines: [''] });
+        if (C.titleMore?.test(bl[k + 1]?.lines[0] ?? '')) t += ` ${joined(bl[++k])}`;
+        title = titleOf(t, C.case);
+      }
       else if (C.title === 'line') title = titleOf([cm[2] || '', ...b.lines.slice(1)].join(' '), C.case);
       else title = titleOf(b.lines.slice(1).join(' '), C.case);
-      const n = C.within ? part.n * 100 + num : num;
+      const n = C.within ? part.n * 100 + num : (C.base || 0) + num;
       const label = `${C.label || 'Chapter'} ${cm[1].toUpperCase()}`;
+      listing = false;
       open({ n, num, heading: part ? `${part.heading}, ${label}` : label, title, ...(part ? { part: { ...part } } : {}) });
       numbered = true;
       continue;
@@ -376,12 +448,13 @@ export function splitWork(text, layout, stats = { notes: 0, unmarked: [] }) {
     // book), or one of the pieces sharing chapter 0.
     const s = (layout.sections || []).find(x => (x.part ? part : x.after ? numbered : !numbered) && x.heading.test(line));
     if (s) {
+      listing = false;
       if (s.part) open({ n: s.n, heading: `${part.heading}, ${s.title}`, title: s.title, part: { ...part } });
       else { open({ n: s.n, heading: s.title, title: s.title }); if (s.after) part = null; }
       continue;
     }
     const f = !numbered && layout.front && layout.front.pieces.find(x => x.heading.test(line));
-    if (f) { ch = front(); ch.ps.push({ kind: 'para', head: true, text: f.title }); continue; }
+    if (f) { listing = false; ch = front(); ch.ps.push({ kind: 'para', head: true, text: f.title }); continue; }
     // Text with no chapter open: a part's own introduction, chapter 0's epigraph, or what the title page leaves over.
     if (!ch) {
       if (part && layout.intro) {
@@ -391,6 +464,7 @@ export function splitWork(text, layout, stats = { notes: 0, unmarked: [] }) {
       else continue;
     }
     // Notes.
+    if (layout.notes === 'end-list' && !bookNotes && (ch.ended || BRACKET.test(line))) { (ch.ended ||= []).push(b); continue; }
     if (layout.notes === 'return') {
       const m = line.match(RETURN);
       if (m) {
@@ -449,17 +523,66 @@ export function splitWork(text, layout, stats = { notes: 0, unmarked: [] }) {
         continue;
       }
     }
-    if (layout.notes === 'bracket') {
+    if (layout.notes === 'bracket' || (layout.notes === 'end' && !listing)) {
       const m = line.match(BRACKET);
       if (m) { stats.notes++; ch.ps.push({ kind: 'note', note: +m[1], text: normalise(whole) }); continue; }
     }
     // Prose, verse, a table.
-    const inner = b.lines.filter(l => /\S {3,}\S/.test(l.trim())).length;
-    const table = layout.tables === 'rows' ? inner > 0 && inner * 2 >= b.lines.length : layout.tables && b.lines.length >= 3 && inner * 2 >= b.lines.length;
+    const table = isTable(b);
     const verse = table || (layout.keep || []).some(re => re.test(line)) || (layout.verse !== false && b.lines.some(l => indentOf(l) >= margin + 4));
     // A table keeps its columns: the spaces inside its lines, less the indent they share (text.mjs, normalise).
     const t = table ? normalise(b.lines.join('\n'), { columns: true }) : verse ? normalise(b.lines.join('\n')) : normalise(whole);
+    if (listing) {
+      const f = line.match(FOOTNOTE);
+      if (f) {
+        const body = [whole.replace(FOOTNOTE, '')];
+        while (bracketDepth(body.join(' ')) >= 0) {
+          if (!bl[k + 1] || FOOTNOTE.test(bl[k + 1].lines[0])) throw new Error(`note ${f[1]} (line ${b.at + 1}) has no closing bracket`);
+          body.push(joined(bl[++k]));
+        }
+        endNotes.push({ num: +f[1], at: ch, items: [{ kind: 'note', note: +f[1], text: `[${f[1]}] ${normalise(body.join('\n').replace(/\]\s*$/, ''))}` }] });
+        continue;
+      }
+      const m = line.match(BRACKET), cur = endNotes.at(-1);
+      // (a note that is a table from its first line, Keynes's list of estimates, keeps its lines, each a row)
+      if (m) endNotes.push({ num: +m[1], at: ch, items: [{ kind: 'note', note: +m[1], text: table ? normalise(b.lines.join('\n')) : normalise(whole) }] });
+      else if (!cur) throw new Error(`"${whole.slice(0, 70)}" (line ${b.at + 1}) stands in the list of notes before any note`);
+      else if (table) cur.items.push({ kind: 'verse', text: t, ofNote: true });
+      else if (cur.items.at(-1).kind === 'note') cur.items.at(-1).text += `\n${t}`;
+      else cur.items.push({ kind: 'note', note: cur.num, text: `[${cur.num}] ${t}` });
+      continue;
+    }
     if (t) ch.ps.push({ kind: verse && (t.includes('\n') || table) ? 'verse' : 'para', text: t });
+  }
+  placeEndNotes(chapters, endNotes, stats);
+
+  if (layout.notes === 'end-list') {
+    const cited = new Set();
+    for (const c of chapters) {
+      const list = bookNotes || listedNotes(c.ended || []), used = new Map(), ps = [];
+      for (const p of [...(c.headNote ? [{ kind: 'head', text: `[${c.headNote}]` }] : []), ...c.ps]) {
+        const here = [];
+        p.text = p.text.replace(/\[(\d+)\]/g, (m, n) => {
+          if (!list.has(+n)) throw new Error(`${c.heading}: the mark [${n}] has no note`);
+          if (!used.has(+n)) { used.set(+n, used.size + 1); here.push(+n); cited.add(list.get(+n)); }
+          return `[${used.get(+n)}]`;
+        });
+        if (p.kind !== 'head') ps.push(p); // a note on the heading comes first
+        for (const n of here) {
+          let said = [];
+          const num = used.get(n), say = () => { if (said.length) ps.push({ kind: 'note', note: num, text: `[${num}] ${said.join('\n')}` }); said = []; };
+          for (const b of list.get(n)) {
+            if (isTable(b)) { say(); ps.push({ kind: 'verse', text: normalise(b.lines.join('\n'), { columns: true }) }); continue; }
+            said.push(b.lines.some(l => indentOf(l) >= margin + 4) ? normalise(b.lines.join('\n')) : normalise(joined(b)));
+          }
+          say();
+          stats.notes++; if (p.kind === 'head') stats.unmarked.push(`${c.heading}: note ${num}`);
+        }
+      }
+      c.ps = ps;
+      if (!bookNotes) for (const [n, x] of list) if (!cited.has(x)) throw new Error(`${c.heading}: nothing cites note ${n}`);
+    }
+    if (bookNotes && cited.size !== bookNotes.size) throw new Error(`${bookNotes.size - cited.size} of the notes at the end of the book are cited nowhere`);
   }
 
   // Ids, words and the checks.
@@ -498,6 +621,7 @@ export function bookRecord(entry, chapters) {
   // A book from a scan names the scan, and the reading its OCR was checked against, in the shelf's own words.
   const source = entry.scan
     ? { source: 'Internet Archive', id: entry.scan.id, url: `https://archive.org/details/${entry.scan.id}`, published: entry.published, licence: entry.scan.licence }
+    : entry.wikisource ? { source: 'Wikisource', id: entry.wikisource.index, url: wikisourceUrl(entry.wikisource), published: entry.published, licence: entry.wikisource.licence }
     : {
       source: 'Project Gutenberg', id, url: `https://www.gutenberg.org/ebooks/${entry.gutenberg}`, published: entry.published,
       licence: `Project Gutenberg eBook #${entry.gutenberg} (${edition ? `${edition}, ` : ''}${entry.published}). `
@@ -520,7 +644,7 @@ export function bookRecord(entry, chapters) {
   };
 }
 /** A shelf entry's context record and positions (the marks design (c) and (d); order step 5), passed through to the
-    book as they are, after their shape is checked (marks.js contextProblems, positionProblems). None today. */
+    book as they are, after their shape is checked (marks.js contextProblems, positionProblems). */
 export function marksOf(entry) {
   const out = {};
   if (entry.context) {

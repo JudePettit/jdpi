@@ -366,6 +366,10 @@ test('every work is on the shelf, every book on the shelf has links, and the wor
     // on the shelf since the owner's decision of 5 December 2026
     'xunzi-four-chapters': 'source links for translated books are not made in step 4',
     'salt-and-iron-1': 'source links for translated books are not made in step 4',
+    // on the shelf since 16 December 2026, their links still to be judged
+    'on-liberty': 'no source link is judged yet',
+    'economic-consequences-of-the-peace': 'no source link is judged yet',
+    'what-is-property': 'no source link is judged yet',
   };
   for (const [slug, why] of Object.entries(NO_LINKS_YET)) {
     assert.ok(SHELF.books.some(b => b.slug === slug), `${slug} is listed as having no links yet (${why}) but is not in the index: take it off the list`);

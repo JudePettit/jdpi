@@ -1,0 +1,673 @@
+Reflections on the Revolution in France: the cast — 454 names the lake does not know, seen at least once (Wikidata: 0 requests, 3948 answers from the cache)
+  resolved 235 into 218 records: 211 auto (fed to the lake), 7 review (fed once a human flips them); 152 unresolved; 67 skipped by the overrides
+  threshold 0.75; 298 overrides; era 1789–1790, names bound to 1790 (1790 for a name only a note uses)
+
+Auto: fed to the lake: 211
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.82  Q876424    organisation 1789–       National Assembly (63)                          National Constituent Assembly — former political body formed from the National Assembly on 9 July 
+  0.92  Q90        place        300 BC–     Paris (57)                                      Paris — capital and most populous city in France
+  0.77  Q123062    person       1732–1804   Necker (23) + Monsieur Necker                   Jacques Necker — Genevan minister resident in France, French statesman, and finance minister of Lo
+  0.92  Q46        place                    Europe (17)                                     Europe — terrestrial continent located in north-western Eurasia
+  0.89  Q7318691   organisation 1788–       Revolution Society (17)                         Revolution Society — political party
+  0.61  Q5914852   null         1707–1800   House of Commons (15) + British House of Commo  House of Commons of Great Britain — British Parliament lower house from 1707 to 1801
+  0.70  Q7084306   null                     Old Jewry (13)                                  Old Jewry — street in the City of London
+  0.89  Q23540     organisation 1517–       Protestant (12) + Protestants                   Protestantism — branch of Christianity that emerged following the Protestant Reformation of the 16
+  0.64  Q437832    person       1734–1802   Calonne (10)                                    Charles Alexandre de Calonne — French statesman and art collector (1734-1802); his collection was 
+  0.51  Q219447    null         1689–       Declaration of Right (9)                        Bill of Rights 1689 — act of the English Parliament guaranteeing certain rights
+  0.75  Q129987    person       1650–1702   King William (9)                                William III of England — King of England, Scotland, and Ireland from 1689 to 1702 (1650–1702)
+  0.48  Q784210    null                     British Constitution (8)                        constitution of the United Kingdom — principles, institutions and law of political governance in t
+  0.67  Q126188    person       1633–1701   King James (8) + King James the Second          James II of England — King of England, Scotland, and Ireland from 1685 to 1688 (1633–1701)
+  0.72  Q936976    person       1553–1610   Henry the Fourth (7) + Henry of Navarre         Henry IV of France — King of Navarre from 1572 to 1610 and King of France from 1589 to 1610 (1553-
+  0.51  Q110314449 null         1707–1800   House of Lords (7) + House of Peers             House of Lords of Great Britain — historic British upper house of Parliament between 1707 and 1800
+  0.66  Q79972     person       1566–1625   James the First (6) + King James the First      James VI and I — King of Scotland from 1567 to 1625, King of England and Ireland from 1603 to 1625
+  0.95  Q84        place        47–         London (6)                                      London — capital and largest city of England and the United Kingdom
+  0.69  Q1865480   place        1370–1789   Bastile (5)                                     Bastille — former fortress in Paris, France
+  0.55  Q5932277   person       1598–1660   Peters (5) + Reverend Hugh Peters               Hugh Peters — English preacher, political advisor and soldier
+  0.79  Q621       place        1624–       Versailles (5)                                  Versailles — French city and commune in Yvelines, in Île-de-France
+  0.58  Q1685301   person       1736–1793   Bailly (4)                                      Jean Sylvain Bailly — French astronomer, mathematician, freemason, and political leader (1736-1793
+  0.67  Q7325      null                     Jews (4) + Jew                                  Jewish people — ethnoreligious group and nation from the Levant
+  0.46  Q666715    person       1727–1794   La Tour (4)                                     Jean-Frédéric de la Tour du Pin-Gouvernet — French noble and statesman (1727-1794)
+  0.83  Q7732      person       1754–1793   Louis the Sixteenth (4)                         Louis XVI of France — King of France and Navarre from 1774 to 1791, then King of the French from 1
+  0.57  Q130812    person       1662–1694   Mary (4) + Queen Mary                           Mary II of England — Queen of England, Scotland, and Ireland from 1689 to 1694 (1662-1694)
+  0.55  Q1340801   person       1758–1806   Mounier (4)                                     Jean Joseph Mounier — French politician and judge (1758-1806)
+  0.56  Q57224     person       1630–1714   Princess Sophia (4) + Electress Sophia          Sophia of Hanover — Princess of the Palatinate, Electress of Hanover, heir presumptive and ancesto
+  0.77  Q7207      person       1533–1603   Queen Elizabeth (4) + Elizabeth                 Elizabeth I of England — Queen of England and Ireland from 1558 to 1603 (1533–1603)
+  0.57  Q909656    polity                   Tiers État (4)                                  Third Estate — one of the three main social strata of medieval and early modern Europe
+  0.88  Q1479      place        500 BC–     Bordeaux (3)                                    Bordeaux — city and commune in Gironde, New Aquitaine, France
+  0.74  Q712264    person       1524–1574   Cardinal of Lorraine (3)                        Charles, Cardinal of Lorraine — French Catholic cardinal of the House of Guise (1524-1574)
+  0.60  Q4132699   null                     Gallican Church (3)                             Gallican Church — French Roman Catholic Church from 1682 to 1790
+  0.82  Q179885    organisation 1789–1794   Jacobins (3)                                    Jacobins — political club during the French Revolution
+  0.83  Q7742      person       1638–1715   Louis the Fourteenth (3)                        Louis XIV of France — King of France and Navarre from 1643 to 1715 (1638-1715)
+  0.65  Q12519     work         1215–       Magna Charta (3)                                Magna Carta — charter of rights agreed between King John of England and the nobility in 1215
+  0.34  Q1192494   null         1684–1721   Mississippi (3)                                 Mississippi Company — monopoly in French colonies in North America and the West Indies
+  0.62  Q1822183   null         1188–       Newgate (3)                                     Newgate Prison — former prison in London
+  0.65  Q584063    null         1628–       Petition of Right (3)                           Petition of Right — English constitutional document, 1628
+  0.45  Q189508    null         1688–1689   Revolution of 1688 (3)                          Glorious Revolution — British revolution of 1688
+  0.68  Q6527      person       1712–1778   Rousseau (3)                                    Jean-Jacques Rousseau — Genevan philosopher, writer, and composer (1712-1778)
+  0.63  Q47465     place                    Aix (2)                                         Aix-en-Provence — French commune in Bouches-du-Rhône, Provence-Alpes-Côte d'Azur
+  0.52  Q332449    person       1723–1780   Blackstone (2)                                  William Blackstone — English jurist, judge, and politician (1723–1780)
+  0.52  Q332470    person       1678–1751   Bolingbroke (2)                                 Henry St John, 1st Viscount Bolingbroke — English politician and Viscount (1678-1751)
+  0.49  Q2250014   person       1643–1715   Burnet (2)                                      Gilbert Burnet — Minister of the Church of Scotland, Scottish theologian and historian, and Bishop
+  0.58  Q2933279   null         1767–1793   Caisse d’Escompte (2)                           Caisse d'escompte — French Bank (1767-1793)
+  0.63  Q677472    person       1740–1804   Camus (2)                                       Armand-Gaston Camus — French archivist and revolutionary (1740–1804)
+  0.55  Q2256452   person       1712–1800   Cardinal Archbishop of Rouen (2) + Cardinal de  Dominique de La Rochefoucauld — Catholic cardinal (1712-1800)
+  0.70  Q26702     person       1585–1642   Cardinal de Richelieu (2) + Richelieus          Armand-Jean du Plessis, duc de Richelieu — French clergyman, cardinal, noble and statesman (1585-1
+  0.60  Q9592      organisation 1–          Catholic (2)                                    Catholic Church — largest Christian Church, made up of 24 autonomous Churches in communion with th
+  0.53  Q193506    person       95 BC–46 BC Cato (2)                                        Cato the Younger — Roman statesman, general and writer (95–46 BC)
+  0.58  Q81506     person       1600–1649   Charles the First (2) + King Charles            Charles I of England — King of England, Scotland, and Ireland from 1625 to 1649 (1600–1649)
+  0.64  Q1541      person       106 BC–43 BC Cic (2)                                         Cicero — Roman statesman, lawyer, orator, and philosopher (106–43 BC)
+  0.66  Q30216     null                     Common Law (2)                                  common law — legal tradition originating in medieval England, characterized by the importance of j
+  0.46  Q7552090   organisation             Constitutional Society (2)                      Society for Constitutional Information — political party in United Kingdom
+  0.65  Q23148     polity                   Cornwall (2)                                    Cornwall — historic county of England and Celtic nation
+  0.57  Q44279     person       1599–1658   Cromwell (2)                                    Oliver Cromwell — English military and political leader (1599–1658)
+  0.57  Q3261005   person       1743–1792   Duke de Rochefoucault (2)                       Louis Alexandre de La Rochefoucauld d'Enville — French aristocrat and politician (1743–1792)
+  0.79  Q123709    place                    Dundee (2)                                      Dundee — city in Scotland, UK
+  0.69  Q334067    person       1753–1816   Earl Stanhope (2) + Lord Stanhope               Charles Stanhope, 3rd Earl Stanhope — British scientist (1753-1816)
+  0.52  Q1336538   organisation             Guises (2)                                      House of Guise — noble family
+  0.74  Q190302    person       1715–1771   Helvetius (2) + Helvétius                       Claude Adrien Helvétius — French philosopher; (1715-1771)
+  0.44  Q133957    null         1776–1785   Illuminatenordens (2)                           Illuminati — Enlightenment-era secret society founded on 1st May 1776
+  0.57  Q20746232  null                     London Tavern (2)                               London Tavern — notable pub and meeting place in London in the 18th and 19th centuries
+  0.42  Q2855776   person       1651–1716   Lord Somers (2)                                 John Somers, 1st Baron Somers — British Baron
+  0.64  Q1399      person       1469–1527   Machiavelian (2)                                Niccolò Machiavelli — Florentine statesman, diplomat, and political theorist (1469–1527)
+  0.43  Q947784    null         801–        Mamelukes (2)                                   Mamluk — slave soldiers, mercenaries, or warriors of the Islamic world (9th-19th centuries)
+  0.40  Q1255534   null                     Nayres (2)                                      Nair — a caste group in India
+  0.38  Q855303    organisation             Orsini (2)                                      House of Orsini — Italian noble family
+  0.82  Q329948    place        1628–       Palais Royal (2)                                Palais-Royal — palace and an associated garden located in the 1st arrondissement of Paris
+  0.74  Q1242473   organisation             Parliament of Paris (2)                         Parliament of Paris — French institution from the Old Regime
+  0.61  Q846848    null         1660–1714   Restoration (2)                                 Stuart Restoration — restoration of the monarchy in the British Isles
+  0.49  Q1747689   polity       753 BC–476  Romans (2)                                      Ancient Rome — country that began growing on the Italian Peninsula from the 8th century BC
+  0.76  Q207304    organisation 1302–1789   States-General (2)                              Estates General — unelected tricameral parliament in the Kingdom of France from 1302 to 1789
+  0.44  Q379953    person       1559–1641   Sully (2)                                       Maximilien de Béthune, Duke of Sully — French duke (1560-1641)
+  0.71  Q2161      person       56–120      Tac (2) + Tacitus                               Tacitus — Roman historian and senator (c. 56 – c. 120)
+  0.55  Q63978457  organisation             Vitelli (2)                                     Vitelli — prominent family of Umbria, rulers of Città di Castello
+  0.78  Q294344    person       1748–1836   Abbé Sièyes (1)                                 Emmanuel Joseph Sieyès — French priest and statesman (1748-1836)
+  0.71  Q172549    person                   Æolus (1)                                       Aeolus — god of winds, son of Hippotes in Greek mythology
+  0.41  Q16990     null         3000 BC–    Ætnam (1)                                       Mount Etna — active stratovolcano on the east coast of Sicily, Italy
+  0.63  Q154732    person       15–59       Agrippina (1)                                   Agrippina the Younger — Roman empress and member of the Julio-Claudian dynasty (AD 15–59)
+  0.55  Q691882    war          1534–1535   Anabaptists of Munster (1)                      Münster rebellion — Anabaptist rebellion
+  0.75  Q317331    person       271 BC–213 BC Aratus of Sicyon (1)                            Aratus of Sicyon — Greek statesman, general and Achaean League strategos (271-213 BC)
+  0.61  Q202487    null                     Areopagus (1)                                   Areopagus — rock outcropping in Athens, associated with ancient legislative and judicial bodies
+  0.60  Q868       person       384 BC–322 BC Arist (1)                                       Aristotle — Greek philosopher
+  0.65  Q48        place                    Asia (1)                                        Asia — part of terrestrial continent, mainly in the northeastern quadrant
+  0.62  Q97        null                     Atlantic (1)                                    Atlantic Ocean — ocean between Europe, Africa and the Americas
+  0.68  Q8240859   polity                   Balnibarbi (1)                                  Balnibarbi — fictional island in Gulliver's Travels by Jonathan Swift
+  0.49  Q551481    person       1761–1793   Barnave (1)                                     Antoine Barnave — French politician (1761-1793)
+  0.77  Q70        place        1191–       Berne (1)                                       Bern — city in Switzerland, capital of the canton of Bern and de facto capital of Switzerland
+  0.64  Q42585     polity       1198–1918   Bohemia (1)                                     Kingdom of Bohemia — monarchy in Central Europe, predecessor of modern Czechia
+  0.59  Q294100    person       1627–1704   Bossuet (1)                                     Jacques Bénigne Bossuet — French bishop and theologian (1627-1704)
+  0.55  Q37577     person       1509–1564   Calvin (1)                                      John Calvin — French Protestant reformer (1509–1564)
+  0.36  Q251668    null         1763–1791   Canada (1)                                      Province of Quebec — British colony of Quebec from 1763 to 1791
+  0.63  Q29303     polity                   Canterbury (1)                                  Canterbury — cathedral city in Kent, England
+  0.81  Q166056    person       1602–1661   Cardinal Mazarin (1)                            Cardinal Mazarin — French cardinal and statesman
+  0.65  Q220979    organisation 1084–       Carthusian (1)                                  Carthusian Order — Roman Catholic religious order
+  0.74  Q75826     person       108 BC–62 BC Catiline (1)                                    Catiline — Roman politician, senator and soldier (c.108–62 BC)
+  0.58  Q711766    person       93 BC–63 BC Cethegus (1)                                    Gaius Cornelius Cethegus — Roman senator and politician (died 63 BC)
+  0.74  Q217925    place                    Champ de Mars (1)                               Champ de Mars — large public green space in Paris, France
+  0.50  Q5419553   null                     Change Alley (1)                                Exchange Alley — alleyway in an old neighbourhood of the City of London, England
+  0.62  Q134309    person       1550–1574   Charles the Ninth (1)                           Charles IX of France — King of France (1550–1574)
+  0.71  Q52934     person       1682–1718   Charles the Twelfth (1)                         Carl XII of Sweden — The fifth and last emperor of Sweden (1697–1718)
+  0.39  Q673526    null         –1808       Châtelet (1)                                    Grand Châtelet — fortress and prison, headquarters of the Prévôt de Paris
+  0.77  Q52937     person       1626–1689   Christina (1)                                   Christina of Sweden — Queen of Sweden, ruled from 1632 until abdication in 1654 (1626–1689)
+  0.58  Q5698152   person       1679–1747   Chubb (1)                                       Thomas Chubb — British philosopher (1679-1747)
+  0.39  Q187602    null                     Circean (1)                                     Circe — enchantress-goddess in Greek mythology
+  0.45  Q1108284   organisation             Colignys (1)                                    Coligny — noble family
+  0.46  Q573040    person       1676–1729   Collins (1)                                     Anthony Collins — English philosopher (1676-1729)
+  0.42  Q895184    organisation 1557–1830   Condés (1)                                      Princes of Condé — French princely house and a cadet branch of the House of Bourbon
+  0.44  Q201477    person       1743–1794   Condorcet (1)                                   Jean-Antoine-Nicolas de Caritat de Condorcet — French philosopher, mathematician, and political sc
+  0.68  Q77089685  work         1642–       Cooper’s Hill (1)                               Cooper's Hill — poem by Denham
+  0.54  Q747       person       1606–1684   Corneille (1)                                   Pierre Corneille — French tragedian (1606–1684)
+  0.71  Q34374     place                    Crete (1)                                       Crete — island of Greece
+  0.74  Q153232    person       1717–1783   D’Alembert (1)                                  Jean Le Rond d'Alembert — French mathematician, mechanician, physicist, philosopher and music theo
+  0.74  Q173148    place                    Delos (1)                                       Delos — island in Greece with famous Apollo sanctuary
+  0.59  Q448       person       1713–1784   Diderot (1)                                     Denis Diderot — French Enlightenment philosopher writer and encyclopædist (1713–1784)
+  0.54  Q1195178   null                     Dissenters (1)                                  English Dissenters — protestant Separatists from the Church of England
+  0.46  Q1347043   person       1625–1696   Domat (1)                                       Jean Domat — French jurist
+  0.73  Q722359    person       1720–1788   Duke d’Aiguillon (1)                            Emmanuel-Armand de Richelieu, duc d'Aiguillon — French noble and politician (1720-1788)
+  0.74  Q289149    person       1719–1785   Duke de Choiseul (1)                            Étienne François, duc de Choiseul — French general, diplomat and statesman (1719–1785)
+  0.55  Q463728    person       1675–1755   Duke de Saint-Simon (1)                         Louis de Rouvroy, duc de Saint-Simon — French writer (1675-1755)
+  0.19  Q3028559   null                     Durham (1)                                      Diocese of Durham — Church of England diocese
+  0.65  Q3131912   person       1590–1649   Earl of Holland (1)                             Henry Rich, 1st Earl of Holland — English courtier, peer and soldier (1590-1649)
+  0.77  Q155980    work         200 BC–     Ecclesiasticus (1)                              Sirach — Jewish wisdom text from the early 2nd century BCE, part of the Catholic and Eastern Ortho
+  0.73  Q332435    person       1552–1634   Edward Coke (1)                                 Edward Coke — English lawyer and judge; (c.1552-1634)
+  0.81  Q83375     person       490 BC–430 BC Empedocles (1)                                  Empedocles — 5th century BC Greek philosopher
+  0.42  Q447       work         1751–       Encyclopædia (1)                                Encyclopédie — general encyclopedia published in Paris, France between 1751 and 1772
+  0.56  Q1137741   place                    Euripus (1)                                     Euripus Strait — strait in Greece, separating Euboea from the mainland
+  0.77  Q310002    person       1651–1715   Fénelon (1)                                     François Fénelon — French archbishop, theologian and writer (1651–1715)
+  0.49  Q1908027   null         1649–1661   Fifth Monarchy (1)                              Fifth Monarchists — English radical puritan group, 1649–1660
+  0.39  Q210115    null                     Freethinkers (1)                                freethought — school of thought
+  0.64  Q222390    person       1717–1779   Garrick (1)                                     David Garrick — British actor, playwright, theatre manager and producer (1717–1779)
+  0.62  Q273854    null                     Gauls (1)                                       Gauls — Celtic inhabitants of a large part of Europe called Gaul, before the Roman domination
+  0.71  Q1449      place                    Genoa (1)                                       Genoa — Italian city
+  0.69  Q131981    person       1683–1760   George the Second (1)                           George II of Great Britain — King of Great Britain and Ireland from 1727 to 1760 (1683–1760)
+  0.25  Q42193     null         100–1475    Goth (1)                                        Goths — East Germanic ethnolinguistic group
+  0.69  Q849324    polity                   Guienne (1)                                     Guyenne — medieval duchy in the Kingdom of France
+  0.81  Q181488    work         1726–       Gulliver’s Travels (1)                          Gulliver's Travels — 1726 novel by Jonathan Swift
+  0.55  Q492004    null         1679–       Habeas Corpus (1)                               Habeas Corpus Act 1679 — United Kingdom law
+  0.45  Q42908     polity       1358–1862   Hanse (1)                                       Hanseatic League — 1200s–1669 trade confederation in Northern Europe
+  0.59  Q38370     person       1491–1547   Harry the Eighth (1)                            Henry VIII of England — King of England from 1509 to 1547 (1491–1547)
+  0.63  Q101384    person       1068–1135   Henry the First (1)                             Henry I of England — King of England from 1100 to 1135 (1068–1135)
+  0.75  Q102911    place                    Holland (1)                                     Holland — region and former province in the western Netherlands
+  0.44  Q157217    organisation 1700–       House of Brunswick (1)                          House of Hanover — European royal dynasty of German origin
+  0.59  Q37160     person       1711–1776   Hume (1)                                        David Hume — Scottish philosopher, economist, and historian (1711-1776)
+  0.80  Q36380     organisation 1540–       Jesuits (1)                                     Society of Jesus — Catholic order of priests and brothers founded by Ignatius of Loyola and his co
+  0.67  Q1248337   person       1615–1669   JOHN DENHAM (1)                                 John Denham — English poet and courtier (1615-1669)
+  0.70  Q129308    person       1166–1216   King John (1)                                   John, King of England — King of England from 1199 to 1216
+  0.43  Q314975    person       1645–1696   La Bruyère (1)                                  Jean de La Bruyère — 17th-century French writer and philosopher (1645–1696)
+  0.39  Q1355148   person       1724–1794   Laborde (1)                                     Jean-Joseph de Laborde — French politician, entrepreneur and banker
+  0.39  Q725675    person       1751–1830   Lally Tollendal (1)                             Gérard de Lally-Tollendal — French politician (1751-1830)
+  0.81  Q206221    place        1271–1790   Languedoc (1)                                   Languedoc — historical province of France
+  0.70  Q543170    polity                   Laputa (1)                                      Laputa — fictional floating island in Gulliver's Travels
+  0.39  Q103107    null                     Latonian (1)                                    Leto — Greek mythological figure and mother of Apollo and Artemis
+  0.59  Q535158    null         1640–1660   Long Parliament (1)                             Long Parliament — English Parliament which lasted from 1640 until 1660
+  0.62  Q333120    person       1751–1793   Lord George Gordon (1)                          Lord George Gordon — British politician (1752-1793)
+  0.67  Q8058      person       1423–1483   Louis the Eleventh (1)                          Louis XI of France — king of France from 1461 to 1483 (1423–1483)
+  0.69  Q7738      person       1710–1774   Louis the Fifteenth (1)                         Louis XV of France — King of France and Navarre 1715 to 1774 (1710–1774)
+  0.69  Q737533    person       1601–1643   Louis the Thirteenth (1)                        Louis XIII of France — King of France and Navarre from 1610 to 1643 (1601–1643)
+  0.59  Q441378    person       1641–1691   Louvois (1)                                     François-Michel le Tellier, Marquis de Louvois — Secretary of State for War under Louis XIV (1641-
+  0.71  Q188646    person       39–65       Lucan (1)                                       Lucan — Roman poet (39–65)
+  0.39  Q456       place                    Lyons (1)                                       Lyon — city of France
+  0.42  Q473181    place                    Malabar (1)                                     Malabar Coast — coastline on the southwestern shore line of the mainland Indian subcontinent
+  0.57  Q177975    person       157 BC–86 BC Mariuses (1)                                    Gaius Marius — Roman general, statesman and military reformer (157-86 BC)
+  0.79  Q186652    person       1757–1834   Marquis de La Fayette (1)                       Gilbert du Motier, Marquis de Lafayette — French general and politician (1757–1834)
+  0.50  Q23482     place        600 BC–     Marseilles (1)                                  Marseille — French city and commune
+  0.59  Q163891    null         1572–1572   massacre of St. Bartholomew (1)                 St. Bartholomew's Day massacre — massacre of the Huguenots (French Calvinist Protestants) by the F
+  0.69  Q218747    person       1749–1791   Mirabeau (1)                                    Honoré Gabriel Riqueti, comte de Mirabeau — French writer, orator and statesman (1749-1791)
+  0.58  Q1526268   person       1626–1657   Monaldeschi (1)                                 Giovanni Rinaldo Monaldeschi — Italian courtier of Queen Kristina of Sweden, who had him executed 
+  0.40  Q1932165   person       1745–1792   Montmorin (1)                                   Armand Marc, Count of Montmorin — French diplomat
+  0.51  Q1726      place        1158–       München (1)                                     Munich — capital and most populous city of Bavaria, Germany
+  0.76  Q40898     place                    Nancy (1)                                       Nancy — city and commune in Meurthe-et-Moselle, Grand Est, France
+  0.70  Q12191     place                    Nantes (1)                                      Nantes — city in Loire-Atlantique, Pays de la Loire, France
+  0.81  Q1413      person       37–68       Nero (1)                                        Nero — fifth and last Roman Emperor of Julio-Claudian dynasty (54–68)
+  0.30  Q429410    organisation             Noailles (1)                                    House of Noailles — French noble family
+  0.36  Q1144064   null                     Non-Conformity (1)                              Nonconformists — Protestant Christians in Wales and England who did not follow the Church of Engla
+  0.57  Q200031    person       753 BC–671 BC Numas (1)                                       Numa Pompilius — legendary second king of Rome, succeeding Romulus
+  0.68  Q7094482   place                    Onondaga (1)                                    Onondaga — historic village of the Onondaga people
+  0.59  Q105261    place                    Parnassus (1)                                   Mount Parnassus — mountain in Phthiotis Regional Unit, Greece
+  0.61  Q705427    person       1660–1707   Patkul (1)                                      Johann Reinhold von Patkul — Baltic German nobleman and politician (1660–1707)
+  0.35  Q680161    place                    Pisgah (1)                                      Mount Nebo — mountain in Jordan
+  0.49  Q208663    person       1708–1778   Pitt (1)                                        William Pitt, 1st Earl of Chatham — Prime Minister of Great Britain from 1766 to 1768 (1708–1778)
+  0.55  Q158252    person       1596–1662   Princess Elizabeth (1)                          Elizabeth Stuart, Queen of Bohemia — Electress consort of the Palatine and Queen of Bohemia (1596-
+  0.64  Q119702    person       1665–1714   Queen Anne (1)                                  Anne of Great Britain — Queen of Great Britain and Ireland from 1702 to 1714 (1665–1714)
+  0.33  Q1460618   null                     Quinze-Vingt (1)                                Quinze-Vingts National Eye Hospital — hospital in France
+  0.55  Q322697    person       1743–1793   Rabaut de St. Étienne (1)                       Jean-Paul Rabaut Saint-Étienne — French pastor & politician (1743-1793)
+  0.63  Q155596    person       1674–1723   Regent (1)                                      Philippe II, Duke of Orléans — member of the royal family of France, Regent of the Kingdom from 17
+  0.80  Q302       person       7 BC–30     Saviour (1)                                     Jesus Christ — central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)
+  0.47  Q735697    person       1584–1654   Selden (1)                                      John Selden — English jurist and scholar of England's ancient laws and constitution, and of Jewish
+  0.52  Q1587523   place                    Serbonian (1)                                   Serbonian Bog — lake
+  0.79  Q192998    person       600 BC–535 BC Servius Tullius (1)                             Servius Tullius — legendary sixth king of Rome
+  0.65  Q234746    person       1755–1831   Siddons (1)                                     Sarah Siddons — Welsh actress (1755-1831)
+  0.63  Q345205    person       –100        Simeon (1)                                      Simeon — in the Gospel according to Luke, a man who meets Mary, Joseph, and baby Jesus (Luke 2:25–
+  0.57  Q1500894   null                     Solemn League and Covenant (1)                  Solemn League and Covenant — 1643 agreement between Scottish Covenanters and Parliamentarians
+  0.54  Q133337    person       638 BC–558 BC Solons (1)                                      Solon — Athenian legislator
+  0.36  Q1210696   null         1711–1853   South Sea (1)                                   South Sea Company — British joint-stock company founded in 1711
+  0.26  Q48235     null         300 BC–     Stoic (1)                                       stoicism — school of Hellenistic philosophy who held that the practice of virtue suffices to attai
+  0.65  Q179840    organisation 1371–       Stuart (1)                                      House of Stuart — British royal house of Scottish origin
+  0.58  Q483783    person       138 BC–78 BC Syllas (1)                                      Sulla — Roman dictator and general
+  0.75  Q43290     work                     Talmud (1)                                      Talmud — central text of Rabbinic Judaism
+  0.58  Q192868    person       1688–1747   Thamas Kouli Khân (1)                           Nader Shah — Shah of Iran (r. 1736–47) and founder of the Afsharid dynasty
+  0.60  Q1381974   person       1653–1733   Tindal (1)                                      Matthew Tindal — philosopher
+  0.63  Q335820    person       1670–1722   Toland (1)                                      John Toland — Irish philosopher (1670-1722)
+  0.81  Q499956    organisation 1678–1834   Tories (1)                                      Tories — British political party (1678–1834), precursor of the modern Conservative Party
+  0.64  Q154728    place                    Toul (1)                                        Toul — commune in Meurthe-et-Moselle, France
+  0.72  Q221303    person       1727–1781   Turgot (1)                                      Anne Robert Jacques Turgot — French economist and statesman (1727–1781)
+  0.49  Q12560     polity       1302–1922   Turk (1)                                        Ottoman Empire — empire with the monarchs from the Ottoman dynasty (1299–1922)
+  0.45  Q3526506   person       1731–1818   Vernier (1)                                     Théodore Vernier — French politician
+  0.57  Q114004148 null         1097–       Westminster Hall (1)                            Westminster Hall — Westminster Hall, the oldest existing part of the Palace of Westminster
+  0.48  Q391620    place        1530–1698   Whitehall (1)                                   Palace of Whitehall — former building in the City of Westminster, London
+  0.19  Q3300687   null         660–        Winchester (1)                                  Diocese of Winchester — Diocese of the Church of England
+
+Review: not fed until a human flips them (overrides): 7
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.62  Q656       place        1703–       St (3)                                          Saint Petersburg — federal city and former capital of Russia
+        the name is one word of its name; 1703–, in the era 1789–1790; 273 sitelinks; 3 mentions; next: Q12512 St. Peter's Basilica; held: Q12512 St. Peter's Basilica is close behind
+  0.68  Q129987    person       1650–1702   William (2)                                     William III of England — King of England, Scotland, and Ireland from 1689 to 1702 (1650–1702)
+        the name is one of its aliases; 1650–1702, before the era; 90 sitelinks; 2 mentions; next: Q692 William Shakespeare; held: Q692 William Shakespeare is close behind
+  0.60  Q83164     organisation 1600–1874   East India (1)                                  East India Company — British trading company (1600–1874)
+        the name’s words are in its name; 1600–1874, in the era 1789–1790; 95 sitelinks; 1 mention; next: Q159766 Dutch East India Company; held: Q159766 Dutch East India Company is close behind
+  0.52  Q77089685  work         1642–       Hill (1)                                        Cooper's Hill — poem by Denham
+        the name is one word of its name; 1642, before the era; 0 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 0 sites
+  0.66  Q44279     person       1599–1658   Protector (1)                                   Oliver Cromwell — English military and political leader (1599–1658)
+        the name is one word of its name; 1599–1658, before the era; 125 sitelinks; 1 mention; no other candidate
+  0.69  Q9592      organisation 1–          Roman Catholic (1)                              Catholic Church — largest Christian Church, made up of 24 autonomous Churches in communion with th
+        the name’s words are in its name; 1–, in the era 1789–1790; 207 sitelinks; 1 mention; next: Q1841 Catholicism
+  0.49  Q302       person       7 BC–30     Yes (1)                                         Jesus Christ — central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)
+        only the start of its name matches; 7 BC–30, before the era; 348 sitelinks; 1 mention; next: Q35581 Hokkaidō; held: only the start of its name matches
+
+Book-only names: 62, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Necker": 'Q123062', // Jacques Necker (in the shelf)
+  "House of Commons": 'Q5914852', // House of Commons of Great Britain (in the shelf)
+  "British House of Commons": 'Q5914852', // House of Commons of Great Britain (in the shelf)
+  "Declaration of Right": 'Q219447', // Bill of Rights 1689 (in the shelf)
+  "British Constitution": 'Q784210', // constitution of the United Kingdom (in the shelf)
+  "King James": 'Q126188', // James II of England (in the shelf)
+  "House of Lords": 'Q110314449', // House of Lords of Great Britain (in the shelf)
+  "House of Peers": 'Q110314449', // House of Lords of Great Britain (in the shelf)
+  "Peters": 'Q5932277', // Hugh Peters (in the shelf)
+  "Bailly": 'Q1685301', // Jean Sylvain Bailly (in the shelf)
+  "La Tour": 'Q666715', // Jean-Frédéric de la Tour du Pin-Gouvernet (in the shelf)
+  "Mary": 'Q130812', // Mary II of England (in the shelf)
+  "Queen Mary": 'Q130812', // Mary II of England (in the shelf)
+  "Princess Sophia": 'Q57224', // Sophia of Hanover (in the shelf)
+  "Elizabeth": 'Q7207', // Elizabeth I of England (in the shelf)
+  "Mississippi": 'Q1192494', // Mississippi Company (in the shelf)
+  "Rousseau": 'Q6527', // Jean-Jacques Rousseau (in the shelf)
+  "Blackstone": 'Q332449', // William Blackstone (in the shelf)
+  "Bolingbroke": 'Q332470', // Henry St John, 1st Viscount Bolingbroke (in the shelf)
+  "Burnet": 'Q2250014', // Gilbert Burnet (in the shelf)
+  "Cardinal Archbishop of Rouen": 'Q2256452', // Dominique de La Rochefoucauld (in the shelf)
+  "Cato": 'Q193506', // Cato the Younger (in the shelf)
+  "King Charles": 'Q81506', // Charles I of England (in the shelf)
+  "Cromwell": 'Q44279', // Oliver Cromwell (in the shelf)
+  "Lord Stanhope": 'Q334067', // Charles Stanhope, 3rd Earl Stanhope (in the shelf)
+  "Machiavelian": 'Q1399', // Niccolò Machiavelli (in the shelf)
+  "Romans": 'Q1747689', // Ancient Rome (in the shelf)
+  "Sully": 'Q379953', // Maximilien de Béthune, Duke of Sully (in the shelf)
+  "Tac": 'Q2161', // Tacitus (in the shelf)
+  "Ætnam": 'Q16990', // Mount Etna (in the shelf)
+  "Arist": 'Q868', // Aristotle (in the shelf)
+  "Calvin": 'Q37577', // John Calvin (in the shelf)
+  "Canada": 'Q251668', // Province of Quebec (in the shelf)
+  "Cethegus": 'Q711766', // Gaius Cornelius Cethegus (in the shelf)
+  "Circean": 'Q187602', // Circe (in the shelf)
+  "Collins": 'Q573040', // Anthony Collins (in the shelf)
+  "Corneille": 'Q747', // Pierre Corneille (in the shelf)
+  "Durham": 'Q3028559', // Diocese of Durham (in the shelf)
+  "Encyclopædia": 'Q447', // Encyclopédie (in the shelf)
+  "Freethinkers": 'Q210115', // freethought (in the shelf)
+  "Garrick": 'Q222390', // David Garrick (in the shelf)
+  "Goth": 'Q42193', // Goths (in the shelf)
+  "Hume": 'Q37160', // David Hume (in the shelf)
+  "Latonian": 'Q103107', // Leto (in the shelf)
+  "Lyons": 'Q456', // Lyon (in the shelf)
+  "Malabar": 'Q473181', // Malabar Coast (in the shelf)
+  "Non-Conformity": 'Q1144064', // Nonconformists (in the shelf)
+  "Pisgah": 'Q680161', // Mount Nebo (in the shelf)
+  "Pitt": 'Q208663', // William Pitt, 1st Earl of Chatham (in the shelf)
+  "Princess Elizabeth": 'Q158252', // Elizabeth Stuart, Queen of Bohemia (in the shelf)
+  "Quinze-Vingt": 'Q1460618', // Quinze-Vingts National Eye Hospital (in the shelf)
+  "Regent": 'Q155596', // Philippe II, Duke of Orléans (in the shelf)
+  "Selden": 'Q735697', // John Selden (in the shelf)
+  "Serbonian": 'Q1587523', // Serbonian Bog (in the shelf)
+  "Siddons": 'Q234746', // Sarah Siddons (in the shelf)
+  "South Sea": 'Q1210696', // South Sea Company (in the shelf)
+  "Stoic": 'Q48235', // stoicism (in the shelf)
+  "Tindal": 'Q1381974', // Matthew Tindal (in the shelf)
+  "Toland": 'Q335820', // John Toland (in the shelf)
+  "Turk": 'Q12560', // Ottoman Empire (in the shelf)
+  "Whitehall": 'Q391620', // Palace of Whitehall (in the shelf)
+  "Winchester": 'Q3300687', // Diocese of Winchester (in the shelf)
+
+Skipped by the overrides: 67
+  "Parliament" (17) → Q1242473 Parliament of Paris: the English and the British Parliament together, and no one body (“the majority in Parliament” of 1689, “eager politicians out of Parliament”)
+  "English" (14) → Q83164 East India Company: an adjective
+  "God" (12) → Q302 Jesus Christ: God, not Jesus Christ
+  "Christian" (10) → Q23540 Protestantism: the faith (“truly Christian politicians”), not the Protestants
+  "British" (9) → Q6373 British Museum: an adjective
+  "October" (6) → Q116476883 October: the month
+  "Roman" (6) → Q202458 Roman: an adjective
+  "Pin" (5) → Q65 Los Angeles: a piece of “M. de La Tour du Pin”
+  "Lorraine" (3) → Q1137 Lorraine: a piece of the Cardinal of Lorraine
+  "James" (2) → Q43999 Saint James the Elder: “the preceding acts of Elizabeth and James” is James I, and St. James’s a palace
+  "Mons" (2) → Q860024 Mons: Monsieur
+  "Oh" (2) → Q4915 Ohio River: an exclamation
+  "Woe" (2) → Q5128 Woerden: a common word
+  "African" (1) → Q15 Africa: an adjective
+  "Agin" (1) → Q287413 Agincourt: the note’s Latin
+  "Alphius" (1) → Q3611089 Alfius Avitus: Horace’s usurer, with no item found
+  "Annal" (1) → Q275655 Annalen der Physik: Tacitus’s Annals, abbreviated
+  "Armenian" (1) → Q683724 Armenian Apostolic Church: the Armenian religion, in a list
+  "Babylonian" (1) → Q47690 Babylonia: an adjective
+  "Bartholomew" (1) → Q43982 Bartholomew the Apostle: “the infamous massacre of St. Bartholomew”: the massacre
+  "Beatus" (1) → Q553113 Beatus of Liébana: the first words of Horace’s second Epode
+  "Brunswick" (1) → Q2773 Brunswick: “the Brunswick line” is the House of Hanover
+  "Condo" (1) → Q209802 Condom: Horace’s Latin
+  "Credat" (1) → Q46735 Creazzo: Horace’s Latin
+  "Denis" (1) → Q448 Denis Diderot: “Paris and St. Denis”: the place
+  "Deo" (1) → Q40730 Demeter: a word of Cicero’s Latin (“principi et præpotenti Deo”)
+  "Diet" (1) → Q504648 Dietfurt: a common word
+  "Edwards" (1) → Q5342741 Edward Edwards: the kings of that name
+  "Electress" (1) → Q158252 Elizabeth Stuart, Queen of Bohemia: a title
+  "Étienne" (1) → Q192428 Étienne Geoffroy Saint-Hilaire: a piece of Rabaut de St. Étienne
+  "European" (1) → Q46 Europe: an adjective
+  "Fisherman" (1) → Q20379650 Fisher: the signet of the Fisherman
+  "Folgen" (1) → Q466661 Folgensbourg: a title’s German
+  "François" (1) → Q542035 François: “the French”, in French
+  "Gascons" (1) → Q191085 Gascony: a people
+  "Græcus" (1) → Q3303321 Graecus: the note’s Latin
+  "Greek" (1) → Q9129 Greek: the Greek religion, in a list
+  "Gulliver" (1) → Q1068229 Lemuel Gulliver: the hero, in the name of the book
+  "Hanoverian" (1) → Q1203216 German Chancery: an adjective
+  "Judæus Apella" (1) → Q3093907 Gabriel Peignot: Horace’s credulous Jew
+  "Justa" (1) → Q1714127 Justa: Livy’s Latin
+  "Latin" (1) → Q19814 Romance langages: a language
+  "Lordship" (1) → Q62158 Aach: a title
+  "Mai" (1) → Q490 Milan: the month, in French
+  "Messieurs" (1) → Q127171 Jean-Honoré Fragonard: a form of address
+  "Millennium" (1) → Q847022 Millennium: a common idea of prophecy, not an item of the Master Index
+  "Morgan" (1) → Q11989934 Morgan: the freethinker Thomas Morgan, with no item found
+  "Muse" (1) → Q33506 museum: a poet’s address
+  "Nationale" (1) → Q876424 National Constituent Assembly: a piece of “Assemblée Nationale”
+  "Nov" (1) → Q6046 Novara: the month
+  "Nunc" (1) → Q157037 nuncio: a word of “Nunc dimittis”
+  "Orange" (1) → Q187796 Orange: “the Prince of Orange” is William III
+  "Oriental" (1) → Q1239 Indian Ocean: an adjective
+  "Papal" (1) → Q12512 St. Peter's Basilica: an adjective
+  "Passio" (1) → Q526318 Santana de Parnaíba: a logical term
+  "Pater" (1) → Q731533 Jean-Baptiste Pater: Virgil’s Latin
+  "Popes" (1) → Q732243 Popești: the popes together
+  "Quicquid" (1) → Q117713036 Quicquid homo scribat (In fine): Lucan’s Latin
+  "Revelation" (1) → Q42040 Book of Revelation: divine revelation
+  "Reverend Dr" (1) → Q563069 Thomas Chalmers: Dr. Price
+  "Richard Roe" (1) → Q16846027 Richard Roe: a name of law pleadings
+  "Second Letter" (1) → Q123808 Second Epistle to the Corinthians: Lally Tollendal’s
+  "Stat" (1) → Q17 Japan: Virgil’s Latin
+  "Temporal" (1) → Q744385 temporal lobe: “the Lords Spiritual and Temporal”
+  "Thracian" (1) → Q35958 Bosporus Strait: an adjective
+  "Travels" (1) → Q181488 Gulliver's Travels: a piece of Gulliver’s Travels
+  "War Department" (1) → Q1143596 United States Department of War: the French ministry
+
+Unresolved: 152
+  "French" (26): no candidate fits: Q142 France (first dated 1958, after 1790); Q30971 French Polynesia (first dated 1842, after 1790); Q691791 French River (undated and little known (14 sitelinks): a namesake)
+        c02-p35: …iples of our own domestic laws, that you, my [French] friend, should begin to know, and that we sh…
+  "Englishmen" (4): no candidate fits: Q5378708 Englishmen for My Money (undated and little known (2 sitelinks): a namesake); Q22411917 Englishmen Lake (undated and little known (1 sitelinks): a namesake); Q110020710 Englishmen Promenading (undated and little known (0 sitelinks): a namesake)
+        c04-p04: …“as the rights of men,” but as the rights of [Englishmen], and as a patrimony derived from their foref…
+  "Dissenting" (3): no candidate fits: Q131378654 Dissenting POWs: From Vietnam's Hoa Lo Prison to America Today (undated and little known (1 sitelinks): a namesake); Q142123750 Dissenting opinion on the protocol of the commission on irrigation of free state lands (1907) (dated 1907, after 1790)
+        c02-p01: …orming minister of eminence, preached at the [Dissenting] meeting-house of the Old Jewry, to his club …
+  "Frenchmen" (3): no candidate fits: Q122551250 Frenchmens Estates (undated and little known (0 sitelinks): a namesake)
+        c10-p105: …land think of waging inexpiable war upon all [Frenchmen] for the evils which they have brought upon u…
+  "Majesties" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p21: …f God to this nation, to preserve their said [Majesties]’ royal persons most happily to reign over us…
+  "Parisian" (3): no candidate fits: Q13917 Île-de-France (first dated 1960, after 1790); Q7137461 Parisian (first dated 1877, after 1790); Q29932625 Parisian (first dated 1910, after 1790)
+        c08-p16: …ut, and have not so far conformed to the new [Parisian] mode of good breeding as to think it quite i…
+  "Parisians" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p109: … those who could think of retaliating on the [Parisians] of this day the abominations and horrors of …
+  "April" (2): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1790); Q2858967 April (first dated 1996, after 1790)
+        c12-p17: …hurch booty, they came, on the fourteenth of [April], 1790, to a solemn resolution on the subject…
+  "Committee of Research" (2): Wikidata has no item of that name
+        c11-p88: …bunal, subservient to their inquisition, the [Committee of Research], will extinguish the last sparks of liberty …
+  "July" (2): no candidate fits: Q16183076 July (first dated 1980, after 1790)
+        c11-n111: [10] Courrier François, 30 [July], 1790. Assemblée Nationale, Numero 210.
+  "Abbé Morangis" (1): Wikidata has no item of that name
+        c10-p116: …y. One of these gentlemen is since dead: the [Abbé Morangis]. I pay this tribute without reluctance to th…
+  "Abstractedly" (1): Wikidata has no item of that name
+        c01-p10: …cal scheme beneficial or noxious to mankind. [Abstractedly] speaking, government, as well as liberty, is…
+  "Act of Recognition" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p21: …es.” The legislature plainly had in view the [Act of Recognition] of the first of Queen Elizabeth, chap. 3rd, …
+  "Actio" (1): no candidate fits: Q2823641 Action Bronson (first dated 1983, after 1790); Q343624 Action Against Hunger France (first dated 2009, after 1790)
+        c11-n44: [4] Qualitas, Relatio, [Actio], Passio, Ubi, Quando, Situs, Habitus.
+  "Addressing" (1): no candidate fits: Q139875007 Addressing Base Erosion and Profit Shifting (undated and little known (0 sitelinks): a namesake); Q110719666 Addressing Issues With the Stepped Wedge Design of Cluster-randomized Clinical Trials (first dated 2013, after 1790)
+        c11-p92: …ws it so well; no man can express it better. [Addressing] himself to the National Assembly, he says,—
+  "American" (1): no candidate fits: Q32396 American Airlines (first dated 1926, after 1790)
+        c08-p10: … a spectacle more resembling a procession of [American] savages entering into Onondaga after some of…
+  "Ask" (1): no candidate fits: Q2490307 Askham (undated and little known (14 sitelinks): a namesake); Q56869 Asker (first dated 1837, after 1790); Q732159 Askola (first dated 1896, after 1790)
+        c09-p15: …eads Bolingbroke? Who ever read him through? [Ask] the booksellers of London what is become of …
+  "Betwixt" (1): no candidate fits: Q138846463 Betwixt (undated and little known (0 sitelinks): a namesake); Q139677489 Betwixt (undated and little known (0 sitelinks): a namesake); Q3203180 Betwixt and Between (dated 1937, after 1790)
+        c10-n56: …s. Is there no temperate region can be known [Betwixt] their frigid and our torrid zone? Could we n…
+  "Bretons" (1): no candidate fits: Q161955 André Breton (first dated 1896, after 1790); Q134776155 Bretons (first dated 1905, after 1790); Q21722826 Bretons (first dated 1907, after 1790)
+        c11-p67: …people should be no longer Gascons, Picards, [Bretons], Normans,—but Frenchmen, with one country, o…
+  "Bruyère of Bossuet" (1): Wikidata has no item of that name
+        c12-n15: [2] La [Bruyère of Bossuet].
+  "Caisse d’Église" (1): Wikidata has no item of that name
+        c11-p59: They will cultivate the [Caisse d’Église], under the sacred auspices of this prelate, …
+  "Calamitous" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p08: …fore this most unnatural alliance be broken. [Calamitous], no doubt, will that time be. But what convu…
+  "Capulets" (1): no candidate fits: Q2937718 Capulets (undated and little known (2 sitelinks): a namesake)
+        c09-p15: …sors will go to the family vault of “all the [Capulets].” But whatever they were, or are, with us th…
+  "Catonem" (1): Wikidata has no item of that name
+        c11-p11: … persons who lived about his time,—pede nudo [Catonem]. Mr. Hume told me that he had from Rousseau …
+  "Cedo" (1): no candidate fits: Q1473405 Čedomir Pavičević (first dated 1978, after 1790); Q111522238 Intercultural Center for the Study of Deserts and Oceans (first dated 1988, after 1790)
+        c12-p05: …th them, of the strength of a great kingdom.—[Cedo] quî vestram rempublicam tantam amisistis tam…
+  "Chancellor" (1): no candidate fits: Q102282904 Chancellor (undated and little known (0 sitelinks): a namesake)
+        c06-p20: The [Chancellor] of France, at the opening of the States, sai…
+  "Church Establishment" (1): Wikidata has no item of that name
+        c10-p01: First I beg leave to speak of our [Church Establishment], which is the first of our prejudices,—not a…
+  "Committee of Constitution" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p22: …hts of men and the privileges of riches. The [Committee of Constitution] do as good as admit that they are wholly irr…
+  "Committee of Finances" (1): Wikidata has no item of that name
+        c12-p04: … I find, by a report of M. Vernier, from the [Committee of Finances], of the second of August last, that the amou…
+  "Committee of Supply" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p25: …tion are not among the ways and means of our [Committee of Supply]. The Jews in Change Alley have not yet dared…
+  "Comparing" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p10: …politicians have been cruel, not economical. [Comparing] the expenses of the former prodigal governme…
+  "Constitution-mongers" (1): Wikidata has no item of that name
+        c11-p50: …tion is changed; nor can any corrective your [Constitution-mongers] have devised render him anything else than w…
+  "Constitutional Information" (1): no candidate fits: Q7552090 Society for Constitutional Information (undated and little known (2 sitelinks): a namesake)
+        c01-p05: …f the Constitutional Society, or Society for [Constitutional Information], or by some such title, is, I believe, of se…
+  "Cooper" (1): no candidate fits: Q974249 Cooper (first dated 1870, after 1790); Q26272185 Marcus Cooper Walz (first dated 1994, after 1790); Q5167757 Cooper (undated and little known (1 sitelinks): a namesake)
+        c10-n56: …When such th’ effects of our devotions are?” [Cooper]’s Hill, by Sir JOHN DENHAM.
+  "Corinthian" (1): no candidate fits: Q5170681 Corinthian (undated and little known (3 sitelinks): a namesake); Q11302755 Corinthian (undated and little known (1 sitelinks): a namesake)
+        c10-p102: …ceful ornament to the civil order. It is the [Corinthian] capital of polished society. “Omnes boni nob…
+  "Courrier François" (1): Wikidata has no item of that name
+        c11-n111: [10] [Courrier François], 30 July, 1790. Assemblée Nationale, Numero …
+  "Covenant" (1): no candidate fits: Q4118781 Covenant Theological Seminary (first dated 1956, after 1790)
+        c02-p03: …nce, or in the days of our Solemn League and [Covenant] in England, have ever breathed less of the s…
+  "Criticism" (1): no candidate fits: Q33770154 Criticism (undated and little known (1 sitelinks): a namesake)
+        c11-p08: …iculties occur in what has never been tried. [Criticism] is almost baffled in discovering the defects…
+  "Dauphiness" (1): Wikidata has no item of that name
+        c08-p27: …rs since I saw the queen of France, then the [Dauphiness], at Versailles; and surely never lighted on …
+  "Dépenses" (1): no candidate fits: Q3072520 public finance of France (undated and little known (2 sitelinks): a namesake)
+        c10-v92: …tation de grains  5,671,907     235,329  9 2 [Dépenses] relatives aux subsistances,   déduction fait…
+  "Deserters" (1): no candidate fits: Q126489177 Deserters (undated and little known (1 sitelinks): a namesake); Q16960020 Deserters Group (undated and little known (3 sitelinks): a namesake); Q16960025 Deserters Island (undated and little known (3 sitelinks): a namesake)
+        c09-p03: …uch as these they never elevate their voice. [Deserters] from principle, listed with fortune, they ne…
+  "Diis" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p57: …t of any additional skill or encouragement. “[Diis] immortalibus sero,” said an old Roman, when …
+  "Directeur-Général" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-n58: [8] Rapport de Mons. le [Directeur-Général] des Finances, fait par Ordre du Roi à Versai…
+  "Divine Humanity" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p20: … grateful thanksgiving, to be offered to the [Divine Humanity] with fervent prayer and enthusiastic ejacula…
+  "Duchess Dowager of Hanover" (1): Wikidata has no item of that name
+        c02-p34: …ost excellent Princess Sophia, Electress and [Duchess Dowager of Hanover], is daughter of the most excellent Princess …
+  "Einige Originalschriften" (1): Wikidata has no item of that name
+        c10-n132: [24] See two books entitled, “[Einige Originalschriften] des Illuminatenordens,”—“System und Folgen d…
+  "Embracing" (1): no candidate fits: Q23058731 Tobwaan Kiribati Party (first dated 2016, after 1790); Q111482953 Embracing my shadow (dated 2020, after 1790)
+        c08-p12: … plans for the good order of future society. [Embracing] in their arms the carcasses of base criminal…
+  "Episcopacy" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p03: …s the House of Lords to be voted useless? Is [Episcopacy] to be abolished? Are the Church lands to be …
+  "Evil Principle" (1): Wikidata has no item of that name
+        c08-p13: …have a power given to them, like that of the [Evil Principle], to subvert and destroy,—but none to constru…
+  "Extract of M" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-n23: …them, have taken the lead in public affairs. [Extract of M]. de Lally Tollendal’s Second Letter to a Fri…
+  "Flushed" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p124: …when it despises those of legal proprietors. [Flushed] with the insolence of their first inglorious…
+  "Founder" (1): no candidate fits: Q131117 Maria Montessori (first dated 1870, after 1790); Q4384042 Founder Group (first dated 1986, after 1790); Q1439864 Founders Fund (first dated 2005, after 1790)
+        c10-p03: …t trust to the one great Master, Author, and [Founder] of society.
+  "French Assembly" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p02: …ining the same. In this state of things, the [French Assembly] found something in their revenues to preserv…
+  "French Constitution" (1): no candidate fits: Q69323 French constitutional monarchy (first dated 1791, after 1790)
+        c11-p51: …t concern him for two years more. By the new [French Constitution] the best and the wisest representatives go e…
+  "Frenchman" (1): no candidate fits: Q21890950 Frenchman (undated and little known (1 sitelinks): a namesake); Q3087497 Frenchman Bay (undated and little known (5 sitelinks): a namesake); Q77503469 Frenchman (undated and little known (0 sitelinks): a namesake)
+        c11-p47: … quite so sanguinely as he does: but he is a [Frenchman], and has a closer duty relative to those obj…
+  "Future State of Rewards" (1): Wikidata has no item of that name
+        c11-p99: …rticular Superintending Providence, and on a [Future State of Rewards] and Punishments, are sent down to the soldie…
+  "Generality of Lisle" (1): Wikidata has no item of that name
+        c10-p78: …respond to the indulgence of Nature.[11] The [Generality of Lisle], (this I admit is the strongest example,) up…
+  "Goaded" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p113: … a violent, litigious spirit of controversy? [Goaded] on with the ambition of intellectual soverei…
+  "God Himself" (1): Wikidata has no item of that name
+        c10-p01: …of men, in which they stand in the person of [God Himself], should have high and worthy notions of thei…
+  "Gothic" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p17: …ively produce them. And after all, with this [Gothic] and monkish education, (for such it is in th…
+  "Græciam" (1): Wikidata has no item of that name
+        c10-n131: … vero solum ipsa cecidit, sed etiam reliquam [Græciam] evertit contagionibus malorum, quæ a Lacedæm…
+  "Habitus" (1): no candidate fits: Q115919010 Habitus (first dated 2014, after 1790); Q61052820 Q61052820 (dated 2018, after 1790)
+        c11-n44: … Relatio, Actio, Passio, Ubi, Quando, Situs, [Habitus].
+  "Hebrew" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p06: …m your side of the water, to please your new [Hebrew] brethren, shall ransom him. He may then be e…
+  "Henceforward" (1): no candidate fits: Q5713089 Henceforward... (undated and little known (1 sitelinks): a namesake)
+        c01-p06: …ing the principles of the National Assembly. [Henceforward] we must consider them as a kind of privilege…
+  "Henrys" (1): no candidate fits: Q4497256 Henrys Fork (undated and little known (8 sitelinks): a namesake); Q5731294 Henrysin (undated and little known (9 sitelinks): a namesake); Q1399883 Henrys Fork (undated and little known (4 sitelinks): a namesake)
+        c10-p105: …ple of France by the unjust invasions of our [Henrys] and our Edwards. Indeed, we should be mutual…
+  "Herald" (1): no candidate fits: Q104789541 HMS Barbadoes (undated and little known (1 sitelinks): a namesake); Q17017393 HMS Scourge (undated and little known (1 sitelinks): a namesake)
+        c08-p16: …bly, and is allowed his rank and arms in the [Herald]’s College of the rights of men, would be too…
+  "Hippocratica" (1): Wikidata has no item of that name
+        c11-p41: …world with the symptoms of death; the facies [Hippocratica] forms the character of its physiognomy and t…
+  "Hominem" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p37: …actions, the passions, the interests of men. [Hominem] non sapiunt.
+  "Idibus" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-v58: …ius, Jam jam futurus rusticus, Omnem relegit [Idibus] pecuniam, Quærit Calendis ponere.
+  "Immortality of the Soul" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p99: …, D’Alembert, Diderot, and Helvétius, on the [Immortality of the Soul], on a Particular Superintending Providence, …
+  "Indulging" (1): no candidate fits: Q27956660 Indulging (first dated 1832, after 1790)
+        c01-p13: … eye, and continue to address myself to you. [Indulging] myself in the freedom of epistolary intercou…
+  "Infidels" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p15: …nt, homely style, commonly call Atheists and [Infidels]? If it be, I admit that we, too, have had wr…
+  "Institutor" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p12: …cter to perform their national homage to the [Institutor] and Author and Protector of civil society, w…
+  "Intendants" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p77: …ority for his own time at least equal to the [Intendants] for theirs, reckons, and upon apparently sur…
+  "Intendants of the Generalities" (1): Wikidata has no item of that name
+        c10-p77: …evous government. About sixty years ago, the [Intendants of the Generalities] of France made, with other matters, a report…
+  "Io Pæan" (1): Wikidata has no item of that name
+        c08-p21: … discretion: I mean, the circumstance of the [Io Pæan] of the triumph, the animating cry which call…
+  "J’avois" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-n23: …ochée de moi. Je rougirois de m’en défendre. [J’avois] encore reçû sur la route de la part de ce pe…
+  "John Doe" (1): no candidate fits: Q217533 The Joker (first dated 1940, after 1790); Q3181360 John Doe (first dated 1954, after 1790); Q13417737 Éditions John Doe / Chibi (undated and little known (1 sitelinks): a namesake)
+        c12-p08: …d the failure of the patriotic contribution. [John Doe] was to become security for Richard Roe. By t…
+  "June" (1): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c11-p92: M. de La Tour du Pin, on the fourth of last [June], comes to give an account of the state of hi…
+  "Justicia" (1): no candidate fits: Q1053668 Justicialist Party (first dated 1946, after 1790)
+        c03-p08: …ution knows nothing of a magistrate like the [Justicia] of Aragon,—nor of any court legally appointe…
+  "Justifying" (1): no candidate fits: Q24962851 Justifying Belief: Stanley Fish and the Work of Rhetoric (undated and little known (1 sitelinks): a namesake); Q97627836 Justifying Genocide: Germany and the Armenians from Bismarck to Hitler (dated 2016, after 1790); Q139709214 Justifying Genocide (undated and little known (0 sitelinks): a namesake)
+        c09-p02: …an through the highway of the moral virtues. [Justifying] perfidy and murder for public benefit, publi…
+  "Knight of the Sorrowful Countenance" (1): Wikidata has no item of that name
+        c01-p10: …, and their heroic deliverer, the metaphysic [Knight of the Sorrowful Countenance].
+  "l’Assemblée Nationale" (1): no candidate fits: Q193582 National Assembly (first dated 1958, after 1790); Q3202466 The Danish Constituent Assembly (first dated 1861, after 1790); Q131144554 Q131144554 (undated and little known (0 sitelinks): a namesake)
+        c10-n128: …e aux vues d’ordre général qui out déterminé [l’Assemblée Nationale], ils voient, sans se plaindre, supprimer cet…
+  "Lacedæmonii Lysandrum Ephorum" (1): Wikidata has no item of that name
+        c10-n131: …buit amittat? Ac, propter hoc injuriæ genus, [Lacedæmonii Lysandrum Ephorum] expulerunt; Agin regem (quod nunquam antea a…
+  "Lacedæmoniis" (1): Wikidata has no item of that name
+        c10-n131: …Græciam evertit contagionibus malorum, quæ a [Lacedæmoniis] profectæ manarunt latius.”—After speaking of…
+  "Legibus" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-n17: …rebunt ab utili et a vera sententia.—Cic. de [Legibus], l. 2.
+  "Lest I" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-n101: … d’union entre les citoyens et les troupes.”—[Lest I] should not be credited, I insert the words a…
+  "Levanter" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p11: …ut let them not break prison to burst like a [Levanter], to sweep the earth with their hurricane, an…
+  "Liceat" (1): Wikidata has no item of that name
+        c07-p19: …benefit; for though a pleasant writer said, “[Liceat] perire poetis,” when one of them, in cold bl…
+  "Limbus Patrum" (1): no candidate fits: Q77568556 Limbus Patrum #3 (first dated 2009, after 1790)
+        c11-p51: …ntatives go equally with the worst into this [Limbus Patrum]. Their bottoms are supposed foul, and they m…
+  "Looking" (1): no candidate fits: Q60992149 Looking (dated 2006, after 1790)
+        c12-n11: …ch effects those causes will always produce. [Looking] over that account with a pretty strict eye, …
+  "Lords of Articles" (1): Wikidata has no item of that name
+        c10-n63: … approved by them. This committee was called [Lords of Articles].
+  "Lords Spiritual" (1): no candidate fits: Q20647649 Lords Spiritual (Women) Act 2015 (undated and little known (3 sitelinks): a namesake); Q133887567 Lords Spiritual (Women) Act 2015 (Extension) Act 2025 (undated and little known (1 sitelinks): a namesake)
+        c02-p24: …ciples by this society imputed to them:—“The [Lords Spiritual] and Temporal, and Commons, do, in the name o…
+  "Magna Charta of King John" (1): Wikidata has no item of that name
+        c04-p02: …eavor to prove that the ancient charter, the [Magna Charta of King John], was connected with another positive charter…
+  "Majesté" (1): no candidate fits: Q3456366 Majesteit (undated and little known (1 sitelinks): a namesake)
+        c11-n101: [8] “Comme sa [Majesté] a reconnu, non un système d’associations par…
+  "Maroon" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p02: … been content to be represented as a gang of [Maroon] slaves, suddenly broke loose from the house …
+  "Memoirs of the Duke de Saint-Simon" (1): Wikidata has no item of that name
+        c12-p08: …ugh it had been so abundantly exposed in the [Memoirs of the Duke de Saint-Simon],—if to reasonable men it had wanted any argu…
+  "Mess-Johns" (1): Wikidata has no item of that name
+        c02-p05: …ions. I should only stipulate that these new [Mess-Johns] in robes and coronets should keep some sort …
+  "Minister of Finance" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p66: …ublic exigencies pressed upon all sides. The [Minister of Finance] reiterated his call for supply with, a most …
+  "Multosque" (1): Wikidata has no item of that name
+        c02-v30: [Multosque] per annos Stat fortuna domûs, et avi numeran…
+  "National Assembly I" (1): Wikidata has no item of that name
+        c11-p01: …to observe whether in the proceedings of the [National Assembly I] might not find reasons to change or to quali…
+  "NECESSARIA" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p10: … civil war, can be just. “Justa bella quibus [NECESSARIA].” The question of dethroning, or, if these g…
+  "Non-Conforming" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p01: …th of November last, Doctor Richard Price, a [Non-Conforming] minister of eminence, preached at the Dissen…
+  "November" (1): no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)
+        c02-p01: On the forenoon of the fourth of [November] last, Doctor Richard Price, a Non-Conforming…
+  "Oppose" (1): no candidate fits: Q20880707 Opposed Rotation (undated and little known (0 sitelinks): a namesake); Q130123395 Oppose and Propose: Lessons from Movement for a New Society (dated 2011, after 1790); Q109852266 Opposetel (first dated 2016, after 1790)
+        c11-p31: [Oppose] to this one canton two others of the remaini…
+  "Ordre" (1): no candidate fits: Q163700 Legion of Honour (first dated 1802, after 1790); Q716909 Ordre des Arts et des Lettres (first dated 1957, after 1790); Q391911 National Order of Quebec (first dated 1984, after 1790)
+        c10-n58: … le Directeur-Général des Finances, fait par [Ordre] du Roi à Versailles. Mai 5, 1789.
+  "Oubliant" (1): Wikidata has no item of that name
+        c10-n128: …x tracasseries des ennemis de la Révolution. [Oubliant] leurs plus grands intérêts pour rendre homma…
+  "Parlons" (1): no candidate fits: Q21680113 Parlons peinture (Let's Talk About Paintings) (undated and little known (0 sitelinks): a namesake)
+        c08-n23: …ally Tollendal’s Second Letter to a Friend. “[Parlons] du parti que j’ai pris; il est bien justifé …
+  "Particular Superintending Providence" (1): Wikidata has no item of that name
+        c11-p99: …vétius, on the Immortality of the Soul, on a [Particular Superintending Providence], and on a Future State of Rewards and Punish…
+  "Patron" (1): no candidate fits: Q126899110 Patron (undated and little known (1 sitelinks): a namesake)
+        c10-p111: …erred upon us by the bounty of the universal [Patron], who in all things eminently favors and prot…
+  "Petites Maisons" (1): no candidate fits: Q70781225 Small Houses in Pontoise (first dated 1873, after 1790); Q17494983 Q17494983 (first dated 1912, after 1790); Q98208223 Q98208223 (first dated 1923, after 1790)
+        c11-n09: … assembly not sitting at Quinze-Vingt or the [Petites Maisons], and composed of persons giving themselves o…
+  "Physically" (1): no candidate fits: Q7119209 PHAMALY (first dated 1989, after 1790); Q38336579 Physically Based Rendering (dated 2016, after 1790)
+        c11-p114: …t even go by the names of our ancient lords. [Physically] they may be the same men,—though we are not …
+  "Picards" (1): no candidate fits: Q123491592 Picardschool Koersel (undated and little known (0 sitelinks): a namesake); Q54807220 Q54807220 (first dated 1995, after 1790)
+        c11-p67: …that the people should be no longer Gascons, [Picards], Bretons, Normans,—but Frenchmen, with one c…
+  "Popery" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p121: … carried over the men of the finest parts to [Popery] was this: they brought themselves to doubt o…
+  "Popish Archbishop of Paris" (1): Wikidata has no item of that name
+        c09-p06: …usurped by the Gallican Church. Send us your [Popish Archbishop of Paris], and we will send you our Protestant Rabbin.…
+  "Prance" (1): no candidate fits: Q142 France (first dated 1958, after 1790); Q2653458 Ghillean Prance (first dated 1937, after 1790); Q16713332 Prančejkava (undated and little known (8 sitelinks): a namesake)
+        c11-p74: …acter of culprits. The ministers of state in [Prance] are the only persons in that country who are…
+  "President of the Assembly" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p08: …ceives a sort of friendly reprimand from the [President of the Assembly].
+  "Primes" (1): no candidate fits: Q131472161 Primes (dated 2000, after 1790); Q137704223 Příměstský les Důlňák, Vratimov (undated and little known (1 sitelinks): a namesake); Q126849940 Primesh Patel (undated and little known (0 sitelinks): a namesake)
+        c10-v92: …                  1,671,417      69,642  7 6 [Primes] pour l’importation de grains  5,671,907     …
+  "Privilegium" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p20: …ial case and regarding an individual person. [Privilegium] non transit in exemplum. If ever there was a…
+  "Protestant Rabbin" (1): Wikidata has no item of that name
+        c09-p06: …rchbishop of Paris, and we will send you our [Protestant Rabbin]. We shall treat the person you send us in ex…
+  "Ps" (1): no candidate fits: Q170972 Socialist Party (first dated 1969, after 1790)
+        c02-n04: [1] [Ps]. cxlix.
+  "Quærit Calendis" (1): Wikidata has no item of that name
+        c11-v58: …rus rusticus, Omnem relegit Idibus pecuniam, [Quærit Calendis] ponere.
+  "Qualitas" (1): no candidate fits: Q126478582 Quálitas Insurance México (undated and little known (0 sitelinks): a namesake); Q109627103 QUALITAS REAL ESTATE INCOME FUND (undated and little known (0 sitelinks): a namesake)
+        c11-n44: [4] [Qualitas], Relatio, Actio, Passio, Ubi, Quando, Situs,…
+  "Quando" (1): no candidate fits: Q97164617 Quando (dated 2018, after 1790)
+        c11-n44: [4] Qualitas, Relatio, Actio, Passio, Ubi, [Quando], Situs, Habitus.
+  "Rabaut de St" (1): Wikidata has no item of that name
+        c11-n09: [1] A leading member of the Assembly, M. [Rabaut de St]. Étienne, has expressed the principle of all…
+  "Rapport de Mons" (1): Wikidata has no item of that name
+        c10-n58: [8] [Rapport de Mons]. le Directeur-Général des Finances, fait par…
+  "Relatio" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-n44: [4] Qualitas, [Relatio], Actio, Passio, Ubi, Quando, Situs, Habitus.
+  "Respecting" (1): no candidate fits: Q7275893 Respecting Aboriginal Values & Environmental Needs (undated and little known (1 sitelinks): a namesake); Q140582036 Respecting the Soul (undated and little known (0 sitelinks): a namesake)
+        c05-p02: … the example to whose imitation you aspired. [Respecting] your forefathers, you would have been taught…
+  "Rights of Men" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p52: …ntation:—“Philosophy, Light, Liberality, the [Rights of Men].”
+  "Roman Mariuses" (1): Wikidata has no item of that name
+        c10-p52: …d, as he was not better enlightened than the [Roman Mariuses] and Syllas, and had not studied in your new …
+  "Scotch" (1): no candidate fits: Q1086381 Christophe Arleston (first dated 1963, after 1790); Q22549643 Scotch River (undated and little known (1 sitelinks): a namesake)
+        c12-p22: …a dog’s ear of their most rumpled and ragged [Scotch] paper for twenty of your fairest assignats.
+  "See Mons" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-n23: …as the peaceable gentlemen of the Old Jewry.—[See Mons]. Mounier’s narrative of these transactions: …
+  "Seekers" (1): no candidate fits: Q4443366 Seekers (undated and little known (6 sitelinks): a namesake); Q55169347 Seekers (undated and little known (0 sitelinks): a namesake); Q111940512 Seekers of Lice (undated and little known (0 sitelinks): a namesake)
+        c02-p05: …easonable, though somewhat new. If the noble [Seekers] should find nothing to satisfy their pious f…
+  "September" (1): no candidate fits: Q230066 Petra Marklund (first dated 1984, after 1790); Q150812 1939 Invasion of Poland (first dated 1939, after 1790)
+        c11-p13: … the journals of the Assembly of the 29th of [September], 1789, and to the subsequent proceedings whi…
+  "Servant of Servants" (1): Wikidata has no item of that name
+        c03-p04: …upon by the foot of one calling himself “The [Servant of Servants]”; and mandates for deposing sovereigns were …
+  "Sic" (1): no candidate fits: Q1460 Sicily (first dated 1946, after 1790)
+        c10-n131: …ch was in a very different spirit, he says,—“[Sic] par est agere cum civibus; non (ut bis jam v…
+  "Situs" (1): no candidate fits: Q6441391 Şituşağı (undated and little known (7 sitelinks): a namesake)
+        c11-n44: …alitas, Relatio, Actio, Passio, Ubi, Quando, [Situs], Habitus.
+  "Solemn League" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p03: …your League in France, or in the days of our [Solemn League] and Covenant in England, have ever breathed …
+  "Spartam" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p135: …bsolute destruction or unreformed existence. [Spartam] nactus es; hanc exorna. This is, in my opini…
+  "Supreme Director" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p01: …n kings are hurled from their thrones by the [Supreme Director] of this great drama, and become the objects …
+  "Suspicions" (1): no candidate fits: Q7649269 Suspicions about the Hidden Realities of the Air (undated and little known (3 sitelinks): a namesake)
+        c12-p30: …l produce something more splendidly popular. [Suspicions] will be raised of his fidelity to his cause.…
+  "Thenceforward" (1): Wikidata has no item of that name
+        c11-p75: …nius will tell him his ancestors were kings. [Thenceforward] his object must be to assert himself and to …
+  "These Theban" (1): Wikidata has no item of that name
+        c08-p20: …fervent prayer and enthusiastic ejaculation?—[These Theban] and Thracian orgies, acted in France, and ap…
+  "This I" (1): no candidate fits: Q2567510 This Immortal (dated 1965, after 1790)
+        c10-p137: …sh it by a permanent and standing influence.—[This I] do not mean to dispute; but this ought not t…
+  "TOUS LES ÉVÊQUES À LA LANTERNE" (1): Wikidata has no item of that name
+        c08-n23: … assassins, ces femmes cannibales,—ce cri de [TOUS LES ÉVÊQUES À LA LANTERNE], dans le moment où le roi entre sa capitale …
+  "Travaux" (1): no candidate fits: Q19928634 Travaux (first dated 1974, after 1790)
+        c10-v92: [Travaux] de charité pour subvenir   au manque de trav…
+  "Trials" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-n08: [2] State [Trials], Vol. II. p. 360, 363.
+  "Twixt" (1): no candidate fits: Q3055213 Twixt Land and Sea (dated 1912, after 1790); Q21761840 Twixt hope and fear (first dated 1895, after 1790)
+        c10-n56: …, When nothing but the name of zeal appears ’[Twixt] our best actions and the worst of theirs, Wh…
+  "Utinam" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p08: But I may say of our preacher, “[Utinam] nugis tota illa dedisset et tempora sævitiæ.…
+  "Was’t" (1): no candidate fits: Q4645527 9-11 (dated 2001, after 1790); Q19898190 Was This Man a Genius? (dated 2001, after 1790)
+        c10-v55: …d any Christian king incense To such a rage? [Was’t] luxury, or lust Was he so temperate, so chas…
+  "Western" (1): no candidate fits: Q3206 Western Australia (first dated 1901, after 1790); Q1144262 University of Western Ontario (first dated 1878, after 1790)
+        c10-p116: … erudition, ancient and modern, Oriental and [Western],—particularly in their own profession. They …
+  "Yielding" (1): no candidate fits: Q1522159 Yelden (undated and little known (10 sitelinks): a namesake); Q34973649 Yielding Mill Creek (undated and little known (1 sitelinks): a namesake); Q112648174 Yielding (first dated 1982, after 1790)
+        c08-p18: [Yielding] to reasons at least as forcible as those whi…

@@ -29,7 +29,11 @@ const LICENCE = /^(Public domain|CC0( 1\.0)?|CC BY \d\.\d|CC BY-SA \d\.\d)$/;
 const STARS = 'suwar-al-kawakib-columbia-ms-or-442';
 
 // Books with no front picture yet, each with its reason; stale once the book has one. None in the first build.
-const NO_FRONT_PICTURE_YET = {};
+const NO_FRONT_PICTURE_YET = {
+  'reflections-on-the-revolution-in-france': 'on the shelf since 16 December 2026; its pictures are not chosen yet',
+  'the-federalist': 'on the shelf since 16 December 2026; its pictures are not chosen yet',
+  'reflections-on-violence': 'on the shelf since 16 December 2026; its pictures are not chosen yet',
+};
 
 test('the index lists every picture file, and every file is a book of the shelf', () => {
   assert.deepEqual(INDEX.books, FILES.map(f => f.replace(/\.json$/, '')), 'index.json names exactly the files there');
@@ -198,7 +202,7 @@ test('every book has a front picture', () => {
     if (NO_FRONT_PICTURE_YET[b.slug]) continue;
     assert.ok(frontStill(PICS[b.slug]), `${b.slug} has a front picture`);
   }
-  assert.equal(SHELF.books.length, 22, 'the 22 books of the first build');
+  assert.equal(SHELF.books.length - Object.keys(NO_FRONT_PICTURE_YET).length, 25, 'the 22 books of the first build and three of 16 December 2026');
 });
 
 test('a book\'s picture file is small', () => {

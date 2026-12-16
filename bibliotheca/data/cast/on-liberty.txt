@@ -1,0 +1,324 @@
+On Liberty: the cast — 207 names the lake does not know, seen at least once (Wikidata: 0 requests, 1864 answers from the cache)
+  resolved 95 into 93 records: 93 auto (fed to the lake), 0 review (fed once a human flips them); 66 unresolved; 46 skipped by the overrides
+  threshold 0.75; 178 overrides; era 1851–1901, names bound to 1901 (1859 for a name only a note uses)
+
+Auto: fed to the lake: 93
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.81  Q46        place                    Europe (10) + Continent                         Europe — terrestrial continent located in north-western Eurasia
+  0.92  Q1055881   work         1859–       On Liberty (9)                                  On Liberty — non-fiction work by John Stuart Mill
+  0.64  Q151403    person       1795–1881   Carlyle (8)                                     Thomas Carlyle — Scottish essayist, historian and philosopher (1795–1881)
+  0.87  Q21        polity       927–        England (8)                                     England — country in north-west Europe, part of the United Kingdom
+  0.61  Q240782    person       1807–1858   Taylor (8)                                      Harriet Taylor Mill — British philosopher (1807–1858)
+  0.90  Q302       person       7 BC–30     Christ (7)                                      Jesus Christ — central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)
+  0.60  Q5946782   work         1848–       Political Economy (6)                           Principles of Political Economy — non-fiction work by John Stuart Mill
+  0.66  Q19053628  work         1874–       Autobiography (5)                               Autobiography — book by John Stuart Mill
+  0.82  Q1430      person       121–180     Marcus Aurelius (4)                             Marcus Aurelius — 16th Roman Emperor from 161 to 180 and Stoic philosopher
+  0.60  Q6527      person       1712–1778   Rousseau (4)                                    Jean-Jacques Rousseau — Genevan philosopher, writer, and composer (1712-1778)
+  0.47  Q17056522  organisation 1853–       Alliance (3)                                    United Kingdom Alliance — former British temperance organisation
+  0.74  Q6397      place                    Avignon (3)                                     Avignon — city and commune in Vaucluse, France
+  0.54  Q1364848   person       1794–1871   Grote (3)                                       George Grote — English historian and political radical (1794–1871)
+  0.54  Q866804    null         1729–1861   India House (3)                                 East India House — headquarters of East India company
+  0.69  Q18389     place                    New England (3)                                 New England — region of the northeasternmost United States
+  0.88  Q18813     work         100–        New Testament (3)                               New Testament — second division of the Christian biblical canon
+  0.65  Q200263    null                     Parsees (3)                                     Parsi — predominately Zoroastrian ethnic group
+  0.66  Q137073    null                     Puritans (3) + Puritanism                       Puritans — subclass of English Reformed Protestants
+  0.85  Q3407659   work         1869–       Subjection of Women (3)                         The Subjection of Women — 1869 English essay by J. S. Mill, based on ideas he developed with his w
+  0.61  Q12718     person       1798–1857   Comte (2)                                       Auguste Comte — French philosopher, mathematician and sociologist (1798–1857)
+  0.78  Q189937    person       1514–1572   John Knox (2)                                   John Knox — Scottish clergyman, writer and historian (1514–1572)
+  0.57  Q183266    person       1709–1784   Johnson (2)                                     Samuel Johnson — English writer and lexicographer (1709–1784)
+  0.78  Q84        place        47–         London (2) + LONDON                             London — capital and largest city of England and the United Kingdom
+  0.58  Q6736591   null         1851–1856   Maine Law (2)                                   Maine law — 1851 anti-liquor law
+  0.62  Q234570    person       1802–1876   Miss Harriet Martineau (2)                      Harriet Martineau — English writer and sociologist (1802–1876)
+  0.83  Q11010     organisation 1801–       Parliament (2)                                  Parliament of the United Kingdom — supreme legislative body of the United Kingdom
+  0.85  Q80398     person       494 BC–429 BC Pericles (2)                                    Pericles — Athenian statesman, orator and general (c. 495 – 429 BC)
+  0.57  Q7228779   null                     Poor Law Board (2)                              Poor Law Board — government body that replaced the Poor Law Commission
+  0.49  Q6219504   person       1802–1879   Roebuck (2)                                     John Arthur Roebuck — British politician
+  0.76  Q7735255   work         1837–       The French Revolution: A History (2)            The French Revolution: A History — book by Thomas Carlyle
+  0.80  Q8597      person       1542–1605   Akbar (1)                                       Akbar — the third and greatest Mughal emperor from 1556 to 1605
+  0.25  Q161696    null         1100–1321   Albigeois (1)                                   Catharism — Christian dualist movement that thrived in some areas of Southern Europe
+  0.61  Q828       place                    America (1)                                     Americas — North America and South America taken together as a single continent or landmass
+  0.64  Q273668    work         395 BC–     Apologia (1)                                    Apology — work by Plato
+  0.78  Q456806    person       1100–1155   Arnold of Brescia (1)                           Arnold of Brescia — Canon regular and revolutionary
+  0.47  Q519645    person       1793–1867   Austin (1)                                      Sarah Austin — English editor/translator from German
+  0.53  Q384882    person       1818–1903   Bain (1)                                        Alexander Bain — Scottish philosopher and educationalist (1818–1903)
+  0.49  Q889888    polity                   Bodmin Assizes (1)                              Bodmin — town in Cornwall, England
+  0.48  Q170516    null                     Calvary (1)                                     Calvary — site outside Jerusalem where Jesus was crucified according to the Gospels
+  0.57  Q122553    person       1630–1685   Charles II (1)                                  Charles II of England — King of England, Scotland, and Ireland (1630–1685)
+  0.54  Q82409     person       1772–1834   Coleridge (1)                                   Samuel Taylor Coleridge — English poet, literary critic and philosopher (1772–1834)
+  0.79  Q330362    polity       1649–1653   Commonwealth of England (1)                     Commonwealth of England — historic republic on the British Isles (1649–1660)
+  0.68  Q8413      person       272–337     Constantine (1)                                 Constantine the Great — Roman emperor from 306 to 337 and first to convert to Christianity (272–33
+  0.61  Q23148     polity                   Cornwall (1)                                    Cornwall — historic county of England and Celtic nation
+  0.75  Q21812825  person       1809–1899   Edward Truelove (1)                             Edward Truelove — English radical publisher and freethinker
+  0.64  Q582268    person                   Egeria (1)                                      Egeria — legendary wife of Roman king Numa and minor goddess
+  0.63  Q234       place                    Flanders (1)                                    Flanders — ethnic territory of the Flemish people
+  0.60  Q1755603   person       1786–1864   Fox (1)                                         William Johnson Fox — British politician, Unitarian minister (1786-1864)
+  0.77  Q448586    person       1250–1307   Fra Dolcino (1)                                 Fra Dolcino — Italian preacher (1250-1307)
+  0.46  Q718512    person       1835–1906   Garnett (1)                                     Richard Garnett — British scholar, librarian, biographer and poet (1835-1906)
+  0.49  Q7748056   work         1731–       George Barnwell (1)                             The London Merchant — 5-act tragedy written by George Lillo
+  0.76  Q719365    person       1817–1906   George Jacob Holyoake (1)                       George Holyoake — British secularist, co-operator, and newspaper editor (1817-1906)
+  0.72  Q160852    person       1809–1898   Gladstone (1)                                   William Ewart Gladstone — British Liberal prime minister (1809–1898)
+  0.66  Q34274     work                     Gospel (1)                                      Gospel — book which describes the life and teachings of Jesus
+  0.63  Q23666     place                    Great Britain (1)                               Great Britain — island in the North Atlantic Ocean off the northwest coast of continental Europe
+  0.66  Q157324    person       1787–1874   Guizot (1)                                      François Guizot — French historian, orator and statesman (1787–1874)
+  0.61  Q462484    null                     Helots (1)                                      helots — Greek population ruled by Sparta
+  0.62  Q11005     null         1801–       House of Commons (1)                            House of Commons — lower house in the Parliament of the United Kingdom
+  0.59  Q131372    null                     Hussites (1)                                    Hussites — Czech pre-Protestant Christian movement
+  0.83  Q8275      work         800 BC–     Iliad (1)                                       Iliad — epic poem attributed to Homer
+  0.78  Q769779    polity       1858–1947   India Office (1)                                India Office — British government department in London (established 1858)
+  0.75  Q60140     place                    Indian subcontinent (1)                         Indian subcontinent — physiographical region in South Asia
+  0.62  Q36380     organisation 1540–       Jesuit (1)                                      Society of Jesus — Catholic order of priests and brothers founded by Ignatius of Loyola and his co
+  0.80  Q428       work         631–        Koran (1)                                       Qur’an — foundational Islamic religious text
+  0.55  Q731652    null                     Lollards (1)                                    Lollardy — pre-Protestant Christian religious reform movement in England initially led by John Wyc
+  0.41  Q332789    person       1826–1893   Lord Stanley (1)                                Edward Stanley, 15th Earl of Derby — British politician (1826–1893)
+  0.56  Q310791    person       1798–1874   Michelet (1)                                    Jules Michelet — French historian; popularized the historical concept of the Renaissance
+  0.55  Q2381797   null         1769–1865   Morning Chronicle (1)                           The Morning Chronicle — newspaper founded in 1769 in London, England
+  0.55  Q6152913   person       1801–1866   Mrs. Carlyle (1)                                Jane Welsh Carlyle — Scottish writer (1801–1866)
+  0.52  Q5664138   person       1792–1878   Mrs. Grote (1)                                  Harriet Grote — British writer, known also for her salon (1792–1878)
+  0.33  Q34221     null                     Niagara (1)                                     Niagara Falls — three waterfalls that straddle the international border between Canada and the Uni
+  0.82  Q35160     work         800 BC–     Odyssey (1)                                     Odyssey — epic poem attributed to Homer
+  0.59  Q1194829   null                     Old Bailey (1)                                  Old Bailey — court in London and one of a number of buildings housing the Crown Court
+  0.77  Q19786     work                     Old Testament (1)                               Old Testament — first division of the Christian biblical canon
+  0.60  Q956       place                    Pekin (1)                                       Beijing — capital city of China
+  0.46  Q3490518   work                     Philosophie Positive of M (1)                   The Course in Positive Philosophy — book by Auguste Comte
+  0.63  Q82674     person       1516–1558   Queen Mary (1)                                  Mary I — Queen of England and Ireland from 1553 to 1558 (1516-1558)
+  0.65  Q9200      person       5–66        Saint Paul (1)                                  Paul the Apostle — Early Christian apostle and missionary (c. AD 5 – c. 64/65)
+  0.72  Q464168    person       1757–1831   Samuel Bentham (1)                              Samuel Bentham — British mechanical engineer and naval architect
+  0.64  Q164823    person       1452–1498   Savonarola (1)                                  Girolamo Savonarola — Italian Dominican friar and preacher (1452-1498)
+  0.71  Q5428      place                    Siberia (1)                                     Siberia — geographical region of Russia comprising North Asia
+  0.43  Q632032    null                     Simonians (1)                                   Saint-Simonianism — French political, religious and social movement
+  0.46  Q176472    person       1825–1891   Smith (1)                                       William Henry Smith — English bookseller, newsagent and politician (1825–1891)
+  0.76  Q27449     place                    Southern Europe (1)                             Southern Europe — southern region of the European continent
+  0.44  Q5690      polity       900 BC–192 BC Spartans (1)                                    Sparta — city and city-state in ancient Greece
+  0.44  Q6259067   person       1806–1844   Sterling (1)                                    John Sterling — British author
+  0.51  Q4659938   work         1843–       System of Logic (1)                             A System of Logic, Ratiocinative and Inductive — book by John Stuart Mill
+  0.57  Q173869    person       1809–1892   Tennyson (1)                                    Alfred Tennyson — British Poet Laureate (1809–1892)
+  0.41  Q3509336   work                     Traité de Politique Positive (1)                System of Positive Polity
+  0.44  Q101978    organisation 1485–1603   Tudors (1)                                      House of Tudor — Welsh royal house
+  0.64  Q5399415   work         1844–       Unsettled Questions (1)                         Essays on Some Unsettled Questions of Political Economy — Treatise by John Stuart Mill (1844)
+  0.47  Q201620    null         1200–       Vaudois (1)                                     Waldensians — mediaval Christian movement
+  0.81  Q77888     person       1767–1835   WILHELM VON HUMBOLDT (1)                        Wilhelm von Humboldt — Prussian philosopher, government official, diplomat, and educator (1767–183
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 37, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Carlyle": 'Q151403', // Thomas Carlyle (in the shelf)
+  "Political Economy": 'Q5946782', // Principles of Political Economy (in the shelf)
+  "Rousseau": 'Q6527', // Jean-Jacques Rousseau (in the shelf)
+  "Alliance": 'Q17056522', // United Kingdom Alliance (in the shelf)
+  "Grote": 'Q1364848', // George Grote (in the shelf)
+  "India House": 'Q866804', // East India House (in the shelf)
+  "Subjection of Women": 'Q3407659', // The Subjection of Women (in the shelf)
+  "Comte": 'Q12718', // Auguste Comte (in the shelf)
+  "Miss Harriet Martineau": 'Q234570', // Harriet Martineau (in the shelf)
+  "Roebuck": 'Q6219504', // John Arthur Roebuck (in the shelf)
+  "Albigeois": 'Q161696', // Catharism (in the shelf)
+  "America": 'Q828', // Americas (in the shelf)
+  "Apologia": 'Q273668', // Apology (in the shelf)
+  "Coleridge": 'Q82409', // Samuel Taylor Coleridge (in the shelf)
+  "Egeria": 'Q582268', // Egeria (in the shelf)
+  "George Barnwell": 'Q7748056', // The London Merchant (in the shelf)
+  "Jesuit": 'Q36380', // Society of Jesus (in the shelf)
+  "Lord Stanley": 'Q332789', // Edward Stanley, 15th Earl of Derby (in the shelf)
+  "Michelet": 'Q310791', // Jules Michelet (in the shelf)
+  "Niagara": 'Q34221', // Niagara Falls (in the shelf)
+  "Spartans": 'Q5690', // Sparta (in the shelf)
+  "Sterling": 'Q6259067', // John Sterling (in the shelf)
+  "System of Logic": 'Q4659938', // A System of Logic, Ratiocinative and Inductive (in the shelf)
+  "Tennyson": 'Q173869', // Alfred Tennyson (in the shelf)
+  "Traité de Politique Positive": 'Q3509336', // System of Positive Polity (in the shelf)
+  None proposed for 12, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "Continent" (Q46 Europe): “the political thinkers of the Continent” (Chapter I), “the rest of the Continent”: continental Europe, as in the Communist Manifesto
+    "Taylor" (Q240782 Harriet Taylor Mill): Harriet Taylor Mill (1807–1858), “Mrs. Taylor” (the introduction), not a city in Michigan; “Mr. Taylor’s house” is her first husband’s, so the shelf gives her only “Mrs. Taylor”
+    "Johnson" (Q183266 Samuel Johnson): “Dr. Johnson” (Chapter II, twice): Samuel Johnson (1709–1784), who held that persecution is an ordeal through which truth ought to pass
+    "Austin" (Q519645 Sarah Austin): “Mrs. Austin”, among those who remarked on the attachment of Mill and Mrs. Taylor (the introduction): Sarah Austin (1793–1867), the translator, whom Wikidata also calls Mrs. J. Austin; the bare surname stays the book’s (local)
+    "Bain" (Q384882 Alexander Bain): “Dr. Bain” (the introduction): Alexander Bain (1818–1903), the philosopher and Mill’s biographer
+    "Bodmin Assizes" (Q889888 Bodmin): where Thomas Pooley was tried on 31 July 1857 (the note to Chapter II): the town
+    "Fox" (Q1755603 William Johnson Fox): “W. J. Fox”, at the dinner of 1831 (the introduction): William Johnson Fox (1786–1864)
+    "Garnett" (Q718512 Richard Garnett): “Dr. Garnett … in his Life of Carlyle” (the introduction): Richard Garnett (1835–1906)
+    "Philosophie Positive of M" (Q3490518 The Course in Positive Philosophy): Comte’s Cours de philosophie positive, “the Philosophie Positive of M. Auguste Comte” (the introduction)
+    "Simonians" (Q632032 Saint-Simonianism): the “St. Simonians”, from whose speculations Mill learnt that the modes of distribution depend on human will (the introduction)
+    "Smith" (Q176472 William Henry Smith): “Mr. W. H. Smith”, who defeated Mill at the general election of 1868 (the introduction): the politician and bookseller (1825–1891)
+    "Unsettled Questions" (Q5399415 Essays on Some Unsettled Questions of Political Economy): “His Essays on Unsettled Questions in Political Economy”, written 1830–31, published 1844 (the introduction)
+
+Skipped by the overrides: 46
+  "English" (8) → Q34640 English Channel: an adjective or a people’s name, not the namesake Wikidata’s search puts first
+  "European" (7) → Q46 Europe: the adjective of Europe, which the shelf gives to Europe (as in the Communist Manifesto)
+  "Chinese" (5) → Q8733 Qing dynasty: an adjective (“a Chinese lady’s foot”, “a Chinese mandarin”), or the Chinese as a people; the lake’s China is the country
+  "Greek" (3) → Q9129 Greek: an adjective or a people’s name, not the namesake Wikidata’s search puts first
+  "Wilhelm" (3) → Q77888 Wilhelm von Humboldt: the name finder’s piece of “Wilhelm von Humboldt”, which the shelf tags whole
+  "Americans" (2) → Q141817 German Americans: an adjective or a people’s name, not the namesake Wikidata’s search puts first
+  "August" (2) → Q12718 Auguste Comte: the month
+  "British" (2) → Q6373 British Museum: an adjective or a people’s name, not the namesake Wikidata’s search puts first
+  "Crown" (2) → Q129286 British Raj: the Crown as the state (“the transfer of India to the Crown”, “a free pardon from the Crown”), not the British Raj
+  "East" (2) → Q77 Uruguay: “the whole East” (Chapter III): the Orient, not Uruguay
+  "Pagan" (2) → Q29317 Bagan: the adjective (“the best Pagan nations”), not the city of Bagan
+  "St" (2) → Q656 Saint Petersburg: a piece of “St. Simonians” or “St. Paul”
+  "Alcibiades" (1) → Q173869 Alfred Tennyson: the Athenian, whom the lake has
+  "Antoninus" (1) → Q1430 Marcus Aurelius: Marcus Aurelius, whom the cast feeds by that name; the shelf tags the other forms
+  "Apostles" (1) → Q16167540 Apostles: a common word of the text, not the namesake
+  "Baron" (1) → Q173869 Alfred Tennyson: Humboldt’s and de Gleichen’s title
+  "Baron Wilhelm" (1) → Q77033 Wilhelm von Gloeden: the name finder’s piece of “Wilhelm von Humboldt”, which the shelf tags whole
+  "Board" (1) → Q269770 boarding school: a common word of the text, not the namesake
+  "Cf" (1) → Q30 United States: a common word of the text, not the namesake
+  "Churchman" (1) → Q3376642 Peter Heylin: a common word of the text, not the namesake
+  "Continental" (1) → Q48 Asia: an adjective or a people’s name, not the namesake Wikidata’s search puts first
+  "Czar" (1) → Q16869 Constantinople: a common word of the text, not the namesake
+  "Deorum" (1) → Q130945366 Deorum consessus, sive Apollinis ac Minervae querela: a common word of the text, not the namesake
+  "Dutch" (1) → Q115148 Dutchess County: an adjective or a people’s name, not the namesake Wikidata’s search puts first
+  "Emperor Marcus Aurelius" (1) → Q1430 Marcus Aurelius: Marcus Aurelius, whom the cast feeds by that name; the shelf tags the other forms
+  "Englishmen" (1) → Q106683343 Englishmen in the Alps: an adjective or a people’s name, not the namesake Wikidata’s search puts first
+  "French" (1) → Q30971 French Polynesia: an adjective or a people’s name, not the namesake Wikidata’s search puts first
+  "General Sir Samuel" (1) → Q1407717 Sam Browne: a piece of a longer name the shelf or the cast has whole
+  "German" (1) → Q141817 German Americans: an adjective or a people’s name, not the namesake Wikidata’s search puts first
+  "Hebrews" (1) → Q128608 Epistle to the Hebrews: “an obscure sect of the despised Hebrews” (Chapter II): the people, not the Epistle
+  "Innocence" (1) → Q87742808 Innocence: a common word of the text, not the namesake
+  "James" (1) → Q43999 Saint James the Elder: a piece of a longer name the shelf or the cast has whole
+  "John" (1) → Q44015 John the Apostle: a person the lake has or the cast feeds by his full name: the shelf gives him the word where the book means him
+  "John Taylor" (1) → Q540244 John Taylor: “To Mrs. John Taylor” (the dedication of the Political Economy): Harriet Taylor by her husband’s name, whom the shelf tags by the whole phrase
+  "Knox" (1) → Q2198053 Knox: a person the lake has or the cast feeds by his full name: the shelf gives him the word where the book means him
+  "Marcus Antoninus" (1) → Q1430 Marcus Aurelius: Marcus Aurelius, whom the cast feeds by that name; the shelf tags the other forms
+  "Museums" (1) → Q33506 museum: no one person, place or work the sentence names, or none found in Wikidata
+  "Paul" (1) → Q9200 Paul the Apostle: what it names the lake has, and the shelf gives the word to it
+  "Persian" (1) → Q9168 Persian: “the Persian fire-worshippers” (the note on the Parsees): an adjective, not the language
+  "Popes" (1) → Q732243 Popești: no one person, place or work the sentence names, or none found in Wikidata
+  "Roman" (1) → Q202458 Roman: an adjective or a people’s name, not the namesake Wikidata’s search puts first
+  "Romans" (1) → Q48203 Epistle to the Romans: what it names the lake has, and the shelf gives the word to it
+  "Spaniards" (1) → Q19170352 Ispantsy: no one person, place or work the sentence names, or none found in Wikidata
+  "Thomas Pooley" (1) → Q132205030 Thomas Pooley: no one person, place or work the sentence names, or none found in Wikidata
+  "Western India" (1) → Q1151567 West India: a piece of a longer name the shelf or the cast has whole
+  "Westminster" (1) → Q11010 Parliament of the United Kingdom: no one person, place or work the sentence names, or none found in Wikidata
+
+Unresolved: 66
+  "Europeans" (3): no candidate fits: Q1276239 Europeans United for Democracy (first dated 2005, after 1901); Q110723730 Europeans Throughout The World (first dated 1984, after 1901)
+        c02-p34: …hteen centuries, is still nearly confined to [Europeans] and the descendants of Europeans. Even with …
+  "July" (3): no candidate fits: Q16183076 July (first dated 1980, after 1901)
+        c00-p23: LONDON, [July] 5th, 1901.
+  "Sunday" (3): no candidate fits: Q2366171 Sunday (first dated 1987, after 1901); Q131457038 Sunday (undated and little known (3 sitelinks): a namesake); Q15935273 Sunday (undated and little known (1 sitelinks): a namesake)
+        c04-p21: …ctly right in thinking that if all worked on [Sunday], seven days’ work would have to be given for…
+  "Thirdly" (3): Wikidata has no item of that name
+        c01-p12: …ink our conduct foolish, perverse, or wrong. [Thirdly], from this liberty of each individual, follo…
+  "Apart" (2): no candidate fits: Q11686561 Apart (first dated 1983, after 1901)
+        c00-p15: …oughts is suggested or prompted by the wife. [Apart] from this “general tone,” Mill tells us that…
+  "Duties of Government" (2): Wikidata has no item of that name
+        c00-p25: … diversity.—WILHELM VON HUMBOLDT: Sphere and [Duties of Government].
+  "Examiners" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p04: …In 1823 he was appointed junior clerk in the [Examiners]’ Office at the India House.
+  "Greeks" (2): no candidate fits: Q141446915 Greeks (undated and little known (1 sitelinks): a namesake)
+        c02-p42: …a pre-existing morality, namely, that of the [Greeks] and Romans; and his advice to Christians is …
+  "Jews" (2): no candidate fits: Q104635702 Jews (undated and little known (0 sitelinks): a namesake); Q78691551 People (first dated 1919, after 1901)
+        c02-p14: …if they had lived in his time, and been born [Jews], would have acted precisely as he did. Ortho…
+  "Secretary" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p20: …licity given to a correspondence between its [Secretary] and one of the very few English public men w…
+  "Sociology" (2): no candidate fits: Q23764325 Sociology (undated and little known (0 sitelinks): a namesake)
+        c00-p06: …consideration, but, like an earlier study of [Sociology], it never was written. He died in 1873, his …
+  "Tyrannicide" (2): no candidate fits: Q19166733 Tyrannicide (undated and little known (3 sitelinks): a namesake)
+        c02-n02: …eemed an immoral doctrine, the lawfulness of [Tyrannicide]. If the arguments of the present chapter are…
+  "Almighty" (1): no candidate fits: Q127362 Chief Keef (first dated 1995, after 1901); Q2453974 Don Republic (first dated 1918, after 1901); Q96476080 Almighty (first dated 1995, after 1901)
+        c02-p14: …ent centuries have done homage to him as the [Almighty] in person, was ignominiously put to death, a…
+  "Analysis of the Mind" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p06: …rs. He completed his edition of his father’s [Analysis of the Mind], and also produced, in addition to less impo…
+  "Armed" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p11: …ty has itself to blame for the consequences. [Armed] not only with all the powers of education, b…
+  "Banded" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p22: …vity and progressiveness of the body itself. [Banded] together as they are—working a system which,…
+  "Baron de Gleichen" (1): Wikidata has no item of that name
+        c02-n22: [9] [Baron de Gleichen], Marlborough-Street Police Court, August 4, …
+  "British Government" (1): no candidate fits: Q60347735 British government and administration : studies presented to S. B. Chrimes (undated and little known (0 sitelinks): a namesake)
+        c02-n24: …erstition which they called religion, by the [British Government], had had the effect of retarding the ascende…
+  "Caliphs" (1): no candidate fits: Q5021381 Caliphs and Kings (dated 1966, after 1859); Q84482871 Caliphs Zvinowanda (undated and little known (0 sitelinks): a namesake)
+        c04-n15: … flying from their native country before the [Caliphs], arrived in Western India, they were admitte…
+  "Carlyles" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p09: …ife were brought into close contact with the [Carlyles] is well known. The manuscript of the first v…
+  "Claims of Labour" (1): Wikidata has no item of that name
+        c00-p05: …ation he expected. Next year there were the “[Claims of Labour]” and “Guizot,” and in 1847 his articles on I…
+  "Conceding" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p30: [Conceding] to this view of the subject the utmost that …
+  "COURTNEY" (1): no candidate fits: Q222071 Courtney Love (first dated 1964, after 1901); Q230180 Courtney Thorne-Smith (first dated 1967, after 1901); Q710169 Courtney B. Vance (first dated 1960, after 1901)
+        c00-p22: W. L. [COURTNEY].
+  "December" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-n20: …as Pooley, Bodmin Assizes, July 31, 1857. In [December] following, he received a free pardon from th…
+  "Deity" (1): no candidate fits: Q100355428 Deity (undated and little known (0 sitelinks): a namesake); Q100355527 Deity (undated and little known (0 sitelinks): a namesake); Q100366769 Deity (undated and little known (0 sitelinks): a namesake)
+        c04-p14: …ink that it is forbidden and abhorred by the [Deity]. Neither could the prohibition be censured a…
+  "Diis" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p21: …earnestly protested against. “Deorum injuriæ [Diis] curæ.” It remains to be proved that society …
+  "Emancipated" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p23: … acquired in one place available for others. [Emancipated] from the petty prejudices and narrow views o…
+  "Emperors" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p07: …pline, like the Popes struggling against the [Emperors], asserted a power over the whole man, claimi…
+  "For I" (1): no candidate fits: Q444353 For Inspiration and Recognition of Science and Technology (first dated 1989, after 1901); Q65072923 Procreate (first dated 2011, after 1901); Q116116636 For I Have Touched the Sky (dated 1989, after 1901)
+        c00-p11: …on which is made in the following sentence:—“[For I] had always a humble opinion of my own powers…
+  "Fornication" (1): no candidate fits: Q26707511 Fornication Rites (undated and little known (1 sitelinks): a namesake); Q106049454 A short romance ... (first dated 1924, after 1901); Q5470386 Fornication in Delirium (dated 1992, after 1901)
+        c05-p08: …t. Ought this to be interfered with, or not? [Fornication], for example, must be tolerated, and so must…
+  "Frenchmen" (1): no candidate fits: Q122551250 Frenchmens Estates (undated and little known (0 sitelinks): a namesake)
+        c03-p21: …st important work, remarks how much more the [Frenchmen] of the present day resemble one another, tha…
+  "General Election" (1): no candidate fits: Q25052149 2017 United Kingdom general election (first dated 2017, after 1901); Q30173038 2019 United Kingdom general election (first dated 2019, after 1901); Q215622 2010 United Kingdom general election (first dated 2010, after 1901)
+        c00-p06: …s in Parliament, he was defeated at the next [General Election] by Mr. W. H. Smith. He retired to Avignon, t…
+  "German of Baron Wilhelm" (1): Wikidata has no item of that name
+        c03-n03: …he Sphere and Duties of Government, from the [German of Baron Wilhelm] von Humboldt, pp. 11–13.
+  "Government Press Prosecutions" (1): Wikidata has no item of that name
+        c02-n02: …them an emphatic contradiction, occurred the [Government Press Prosecutions] of 1858. That ill-judged interference with t…
+  "Ibid" (1): no candidate fits: Q5984045 Ibid (first dated 1928, after 1859)
+        c00-n14: [3] [Ibid]., p. 242.
+  "Irish" (1): no candidate fits: Q27 Ireland (first dated 1937, after 1901); Q129821 Oireachtas (first dated 1937, after 1901)
+        c00-p05: …r” and “Guizot,” and in 1847 his articles on [Irish] affairs in the Morning Chronicle. These year…
+  "Judaical" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p42: …s people. St. Paul, a declared enemy to this [Judaical] mode of interpreting the doctrine and fillin…
+  "Life of Carlyle" (1): Wikidata has no item of that name
+        c00-p09: … two hours. But Dr. Garnett tells us, in his [Life of Carlyle], that Mill made a substantial reparation for…
+  "Locrians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p17: …d stand, as stood, in the legislation of the [Locrians], the proposer of a new law, with a halter ro…
+  "Maker" (1): no candidate fits: Q261506 Makerere University (first dated 1922, after 1901); Q117453594 Maker (first dated 1993, after 1901); Q55230438 Maker (dated 2004, after 1901)
+        c03-p09: …eings thus cramped and dwarfed, are as their [Maker] designed them to be; just as many have thoug…
+  "Marlborough-Street Police Court" (1): Wikidata has no item of that name
+        c02-n22: [9] Baron de Gleichen, [Marlborough-Street Police Court], August 4, 1857.
+  "Meanwhile" (1): no candidate fits: Q103844506 Meanwhile (undated and little known (0 sitelinks): a namesake); Q16386946 Meanwhile (dated 1927, after 1901)
+        c03-p14: … have a chance of being themselves original. [Meanwhile], recollecting that nothing was ever yet done…
+  "Ministry" (1): no candidate fits: Q1143261 Ministry of Defence (first dated 1964, after 1859); Q3564646 Ministry of Defence (first dated 1992, after 1859); Q11781499 Ministry of the Interior of the Czech Republic (first dated 1969, after 1859)
+        c02-n24: … government of this country, under a liberal [Ministry], maintains the doctrine that all who do not …
+  "Nobleness" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p42: …ve rather than active; Innocence rather than [Nobleness]; Abstinence from Evil, rather than energetic…
+  "November" (1): no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)
+        c02-n24: …delivered to his constituents on the 12th of [November], 1857, is reported to have said: “Toleration…
+  "Nowhere" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p16: …escence by the multitude of their adherents? [Nowhere] (except in some monastic institutions) is di…
+  "Paganism" (1): no candidate fits: Q25448016 Paganism in modern Russia (undated and little known (1 sitelinks): a namesake); Q97700391 Paganism: a very short introduction (dated 2011, after 1901)
+        c02-p42: …ion; it is, in great part, a protest against [Paganism]. Its ideal is negative rather than positive;…
+  "Papist" (1): no candidate fits: Q3894886 Papisto Boy (first dated 1951, after 1901)
+        c01-p07: …; another can tolerate everybody, short of a [Papist] or a Unitarian; another, every one who belie…
+  "Parliamentary Reform" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p05: …ed shortly after, as well as the Thoughts on [Parliamentary Reform], and no year passed without Mill making impo…
+  "Poor Rate" (1): no candidate fits: Q106185543 Poor Rate Exemption Act 1833 (undated and little known (0 sitelinks): a namesake); Q106237822 Poor Rate Exemption Act 1840 (undated and little known (0 sitelinks): a namesake); Q106412169 Poor Rate Assessment and Collection Act 1869 (undated and little known (0 sitelinks): a namesake)
+        c05-p23: …d to exercise over the administrators of the [Poor Rate] throughout the country. Whatever powers the …
+  "Probable Future of the Labouring Classes" (1): Wikidata has no item of that name
+        c00-p15: …ce on opinion than all the rest, that on the [Probable Future of the Labouring Classes], is entirely due to her. In the first draft …
+  "Pursuit of Good" (1): Wikidata has no item of that name
+        c02-p42: … Abstinence from Evil, rather than energetic [Pursuit of Good]: in its precepts (as has been well said) “th…
+  "Sabbatarian" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p21: …ong since carried into triumphant effect, is [Sabbatarian] legislation. Without doubt, abstinence on on…
+  "Self-will" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p08: …ing to that, the one great offence of man is [Self-will]. All the good of which humanity is capable, …
+  "Similarly" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p19: …dify the conclusions of the earlier thinker. [Similarly], in his Political Economy, he desires to imp…
+  "Social State" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p19: …nsibilities; that they deliberately formed a [Social State], either by a contract or otherwise; and that…
+  "Socratici" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p38: …alectics which formed the intellects of the “[Socratici] viri”: but the modern mind owes far more to …
+  "Spanish" (1): no candidate fits: Q10859 Spanish Civil War (first dated 1936, after 1901); Q478249 Spanish River (undated and little known (10 sitelinks): a namesake); Q41705771 Spanish Biographical Dictionary (dated 2011, after 1901)
+        c04-p16: …ic; and no other public worship is lawful on [Spanish] soil. The people of all Southern Europe look…
+  "Supreme Being" (1): no candidate fits: Q127790188 Ainz Ooal Gown (undated and little known (0 sitelinks): a namesake)
+        c04-p16: …iety, offensive in the highest degree to the [Supreme Being], to worship him in any other manner than the…
+  "Supreme Goodness" (1): Wikidata has no item of that name
+        c02-p43: …sing to or sympathising in the conception of [Supreme Goodness]. I believe that other ethics than any which …
+  "Supreme Will" (1): Wikidata has no item of that name
+        c02-p43: …submit itself as it may to what it deems the [Supreme Will], is incapable of rising to or sympathising i…
+  "To Mrs" (1): no candidate fits: Q7811053 To Mrs Siddons (undated and little known (1 sitelinks): a namesake); Q19106014 To Mrs. D--- (undated and little known (1 sitelinks): a namesake); Q19106016 To Mrs. Kean (undated and little known (1 sitelinks): a namesake)
+        c00-p08: …Economy, he wrote the following dedication:—“[To Mrs]. John Taylor, who, of all persons known to t…
+  "Traveller" (1): no candidate fits: Q2164069 Traveller (undated and little known (13 sitelinks): a namesake)
+        c00-p05: Mill’s first essays were written in the [Traveller] about a year before he entered the India Hou…
+  "Under-Secretary of State" (1): no candidate fits: Q23900472 Theodore Barrow (undated and little known (0 sitelinks): a namesake)
+        c02-n24: … to any but real or pretended Christians. An [Under-Secretary of State], in a speech delivered to his constituents o…
+  "Universal Church" (1): no candidate fits: Q3288732 Rainbow Theatre (undated and little known (11 sitelinks): a namesake); Q7893907 Universal Church of Truth (undated and little known (2 sitelinks): a namesake); Q12523278 Universal Church of the Master (undated and little known (1 sitelinks): a namesake)
+        c01-p07: …rst broke the yoke of what called itself the [Universal Church], were in general as little willing to permit…
+  "Waiving" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p27: …fore the slightest semblance of an argument. [Waiving], however, this possibility—assuming that the…

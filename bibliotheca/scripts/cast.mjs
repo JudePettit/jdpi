@@ -83,6 +83,9 @@
 //      A shelf decision that gives a name to an entity the cast feeds (an 'auto' record's, or an override's) is the
 //      cast's to keep: the run leaves it out of its own dictionary, so the name is still found and its record, and the
 //      entity the decision names, stay in the lake.
+//      An override's "late": true lets in an item first dated after the bound that is all the same what the book names
+//      (16 December 2026: the Federalist's Rhode Island and Vermont, States of 1787 by the book's own word, which
+//      Wikidata dates by their admission to the Union, 1790 and 1791); the data test's ALLOWED names each with its reason.
 // A cast is its book's (BI-18, 11 December 2026): what it feeds tags its own book only (tag-terms.mjs bookLake). Until
 // then the lake was the shelf's: an entity a cast fed was tagged in every book that named it (the Prince's cast brought
 // Africa, Asia, Sicily and Septimius Severus, whom Gibbon and Smith were tagged with too). The names a book with a cast
@@ -541,7 +544,7 @@ export function matchOf(entity, name, { searched = true } = {}) {
     `pooled` the book's other names' picks, which count only when the name matches them (a short name of the book is
     often its longer one: "Cesare" for Cesare Borgia, which the search for "Cesare" does not return). `entities` and
     `classLabels` are Maps from the Wikidata client. */
-export function candidates(name, ids, entities, classLabels, { era, bound, excluded = new Set(), pooled = [] }) {
+export function candidates(name, ids, entities, classLabels, { era, bound, excluded = new Set(), pooled = [], late = new Set() }) {
   const out = [], searched = new Set(ids);
   for (const q of [...new Set([...ids, ...pooled])]) {
     const e = entities.get(q);
@@ -557,7 +560,7 @@ export function candidates(name, ids, entities, classLabels, { era, bound, exclu
     // refused by the data test, and one the shelf leaves out is never tagged in the book.
     if (excluded.has(q)) { c.rejected = 'the shelf leaves it out of this book'; c.hard = true; }
     else if (!kind) c.rejected = fit.why;
-    else if (!fit.fit) { c.rejected = fit.why; c.hard = true; }
+    else if (!fit.fit && !late.has(q)) { c.rejected = fit.why; c.hard = true; }
     else if (fit.fit === ERA.undated && e.sitelinks < UNDATED_SITELINKS) c.rejected = `undated and little known (${e.sitelinks} sitelinks): a namesake`;
     c.rank = round(RANK.match * MATCH[match] + RANK.era * c.era + RANK.known * c.known);
     out.push(c);
@@ -641,7 +644,7 @@ export function overrideFor(overrides, name, qid) {
     if (o.decision && !DECISIONS.has(o.decision)) throw new Error(`override ${JSON.stringify(o)}: a decision is auto, review or skip`);
     if (!o.name && !o.qid) throw new Error(`override ${JSON.stringify(o)}: it needs a name or a qid`);
     if (o.qid && !/^Q[1-9]\d*$/.test(o.qid)) throw new Error(`override ${JSON.stringify(o)}: ${o.qid} is not a Wikidata ID`);
-    for (const k of ['local', 'shelf', 'placed', 'event']) if (k in o && typeof o[k] !== 'boolean') throw new Error(`override ${JSON.stringify(o)}: "${k}" is true or false`);
+    for (const k of ['local', 'shelf', 'placed', 'event', 'late']) if (k in o && typeof o[k] !== 'boolean') throw new Error(`override ${JSON.stringify(o)}: "${k}" is true or false`);
     if (o.event && !o.placed) throw new Error(`override ${JSON.stringify(o)}: "event" is a "placed" override's`);
     if ((o.local || o.shelf === false) && !o.name) throw new Error(`override ${JSON.stringify(o)}: "local" and "shelf" are a name's`);
   }
@@ -829,7 +832,8 @@ export async function makeCast(slug, { refresh = false, offline = false, minMent
   }
   const entities = await wd.entities([...new Set([...found.values()].flat())]);
   const classLabels = await wd.classes([...new Set([...entities.values()].filter(Boolean).flatMap(e => e.p31))]);
-  const evaluate = (n, pooled = []) => candidates(n.name, found.get(n.name), entities, classLabels, { era, bound: n.notesOnly ? bound.notes : bound.text, excluded: index.excluded, pooled });
+  const late = new Set(overrides.filter(o => o.late).map(o => o.qid));
+  const evaluate = (n, pooled = []) => candidates(n.name, found.get(n.name), entities, classLabels, { era, bound: n.notesOnly ? bound.notes : bound.text, excluded: index.excluded, pooled, late });
   // Twice: the second time with the first's picks (and the overrides' entities) as candidates for every name, so a
   // short name may be one of the book's longer ones (the steps in the header, 3).
   const picks = [...new Set(names.map(n => overrideFor(overrides, n.name, null)?.qid || evaluate(n).find(c => !c.rejected)?.q).filter(Boolean))];

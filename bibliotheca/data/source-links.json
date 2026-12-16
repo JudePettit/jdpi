@@ -1,6 +1,6 @@
 {
  "judged": "2026-11-22",
- "about": "Judged by an AI model (Claude) for ledger MI-14, from Wikidata statements read on the day judged and the chapters of the books on the shelf, then read again by a second AI review the same day and corrected where it found the evidence wanting; no person checked it. The rule and its wording are in bibliotheca/lib/sources.js.",
+ "about": "Judged by an AI model (Claude) for ledger MI-14, from Wikidata statements read on the day judged and the chapters of the books on the shelf, then read again by a second AI review the same day and corrected where it found the evidence wanting; no person checked it. The rule and its wording are in bibliotheca/lib/sources.js. The links whose own day is 16 December 2026 were judged once, in the same way, from the same kinds of evidence, and were not read again by a second review.",
  "links": [
   {
    "work": "the-prince",
@@ -1980,6 +1980,394 @@
    "note": "Engels’s preface of 1888 and the preamble are held in one chapter, and his notes are not marked by hand on the shelf; only the Manifesto’s own text is tagged.",
    "judged": "2026-11-22",
    "entry": false
+  },
+  {
+   "work": "reflections-on-the-revolution-in-france",
+   "wq": "Q2287584",
+   "part": null,
+   "subject": {
+    "q": "Q165792",
+    "label": "Edmund Burke",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "In the opening note the author tells how the book grew from a correspondence between himself and a young gentleman at Paris who had asked his opinion of events there.",
+   "source": [
+    {
+     "book": "reflections-on-the-revolution-in-france",
+     "ch": 0
+    }
+   ],
+   "confidence": "high",
+   "why": "His own book, in his own voice throughout.",
+   "judged": "2026-12-16",
+   "entry": true
+  },
+  {
+   "work": "reflections-on-the-revolution-in-france",
+   "wq": "Q2287584",
+   "part": null,
+   "subject": {
+    "q": "Q6534",
+    "label": "French Revolution",
+    "kind": "happening"
+   },
+   "tag": null,
+   "basis": null,
+   "flags": [
+    {
+     "id": "CONTEMPORARY"
+    }
+   ],
+   "evidence": "The opening note says the book was written as a letter to a gentleman at Paris about events then under way; for the king’s removal from Versailles chapter VIII leans on the words of others, a letter of Lally Tollendal among them. The author lived through the Revolution’s first eight years, and these chapters do not show that he saw any of it himself.",
+   "source": [
+    {
+     "book": "reflections-on-the-revolution-in-france",
+     "ch": 0
+    },
+    {
+     "book": "reflections-on-the-revolution-in-france",
+     "ch": 8
+    },
+    {
+     "wd": "Q6534",
+     "p": "P580"
+    },
+    {
+     "wd": "Q6534",
+     "p": "P582"
+    }
+   ],
+   "dates": {
+    "born": [
+     1729,
+     "Q165792",
+     "P569"
+    ],
+    "died": [
+     1797,
+     "Q165792",
+     "P570"
+    ],
+    "start": [
+     1789,
+     "Q6534",
+     "P580"
+    ],
+    "end": [
+     1799,
+     "Q6534",
+     "P582"
+    ],
+    "written": [
+     1790,
+     "shelf"
+    ]
+   },
+   "confidence": "medium",
+   "why": "The Revolution in France is the subject of the book, as its title says.",
+   "judged": "2026-12-16",
+   "entry": true
+  },
+  {
+   "work": "reflections-on-the-revolution-in-france",
+   "wq": "Q2287584",
+   "part": null,
+   "subject": {
+    "q": "Q189508",
+    "label": "Glorious Revolution",
+    "kind": "happening"
+   },
+   "tag": "secondary",
+   "basis": "BORNAFTER",
+   "flags": [],
+   "evidence": "Wikidata gives the author’s birth as 1729, forty years after the Revolution of 1688 ended.",
+   "source": [
+    {
+     "wd": "Q165792",
+     "p": "P569"
+    },
+    {
+     "wd": "Q189508",
+     "p": "P582"
+    },
+    {
+     "book": "reflections-on-the-revolution-in-france",
+     "ch": 2
+    },
+    {
+     "book": "reflections-on-the-revolution-in-france",
+     "ch": 3
+    }
+   ],
+   "dates": {
+    "born": [
+     1729,
+     "Q165792",
+     "P569"
+    ],
+    "end": [
+     1689,
+     "Q189508",
+     "P582"
+    ]
+   },
+   "confidence": "high",
+   "why": "Chapters II and III argue at length over what was settled in England in 1688 and by the Declaration of Right, against the reading a preacher had given it.",
+   "judged": "2026-12-16",
+   "entry": true
+  },
+  {
+   "work": "the-federalist",
+   "wq": "Q858036",
+   "part": null,
+   "subject": {
+    "q": "Q178903",
+    "label": "Alexander Hamilton",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The first paper and many after it bear Hamilton’s name as their author in this edition, and the shelf names him first of the work’s three authors.",
+   "source": [
+    {
+     "book": "the-federalist",
+     "ch": 1
+    },
+    {
+     "book": "the-federalist",
+     "ch": 9
+    }
+   ],
+   "confidence": "high",
+   "why": "He wrote the larger part of the papers as this edition gives them.",
+   "note": "Some papers bear a doubtful author’s line in this edition (Hamilton or Madison); the tag rests on the papers it gives to Hamilton alone as well as on the whole work, and settles none of them.",
+   "judged": "2026-12-16",
+   "entry": true
+  },
+  {
+   "work": "the-federalist",
+   "wq": "Q858036",
+   "part": null,
+   "subject": {
+    "q": "Q11698",
+    "label": "United States Constitution",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "In No. I the author calls on the people of New York to deliberate on a new Constitution, says the papers will show its worth and lays out their plan; the papers then defend it part by part in the authors’ own voice.",
+   "source": [
+    {
+     "book": "the-federalist",
+     "ch": 1
+    },
+    {
+     "book": "the-federalist",
+     "ch": 39
+    },
+    {
+     "book": "the-federalist",
+     "ch": 85
+    }
+   ],
+   "confidence": "medium",
+   "why": "The whole series was written to win consent to the Constitution then proposed.",
+   "judged": "2026-12-16",
+   "entry": true
+  },
+  {
+   "work": "the-federalist",
+   "wq": "Q858036",
+   "part": null,
+   "subject": {
+    "q": "Q204886",
+    "label": "federalism",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "No. IX argues for a confederate republic of States, and No. XXXIX weighs in the author’s own voice how far the proposed government is federal and how far national.",
+   "source": [
+    {
+     "book": "the-federalist",
+     "ch": 9
+    },
+    {
+     "book": "the-federalist",
+     "ch": 39
+    }
+   ],
+   "confidence": "medium",
+   "why": "How a union of States should be governed is the argument of the whole series.",
+   "judged": "2026-12-16",
+   "entry": true
+  },
+  {
+   "work": "the-federalist",
+   "wq": "Q858036",
+   "part": null,
+   "subject": {
+    "q": "Q79896",
+    "label": "separation of powers",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "Nos. XLVII, XLVIII and LI set out in the author’s own voice why the legislative, executive and judiciary powers must not gather in the same hands, and by what means each is to be kept in its place.",
+   "source": [
+    {
+     "book": "the-federalist",
+     "ch": 47
+    },
+    {
+     "book": "the-federalist",
+     "ch": 48
+    },
+    {
+     "book": "the-federalist",
+     "ch": 51
+    }
+   ],
+   "confidence": "medium",
+   "why": "Five papers together, Nos. XLVII to LI, are given to the subject.",
+   "note": "This edition gives Nos. XLVII and XLVIII to Madison and No. LI to Hamilton or Madison.",
+   "judged": "2026-12-16",
+   "entry": true
+  },
+  {
+   "work": "reflections-on-violence",
+   "wq": "Q7307304",
+   "part": null,
+   "subject": {
+    "q": "Q313666",
+    "label": "Georges Sorel",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The introduction is a letter in which the author tells how he taught himself after his schooling and how he came to write the book.",
+   "source": [
+    {
+     "book": "reflections-on-violence",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own book, opened by an account of his own way of working.",
+   "judged": "2026-12-16",
+   "entry": true
+  },
+  {
+   "work": "reflections-on-violence",
+   "wq": "Q7307304",
+   "part": null,
+   "subject": {
+    "q": "Q49775",
+    "label": "general strike",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "Chapter IV sets out in the author’s own voice the general strike as the idea that holds the whole of Socialism, and the introduction names it a myth in his sense of the word.",
+   "source": [
+    {
+     "book": "reflections-on-violence",
+     "ch": 1
+    },
+    {
+     "book": "reflections-on-violence",
+     "ch": 104
+    },
+    {
+     "book": "reflections-on-violence",
+     "ch": 105
+    }
+   ],
+   "confidence": "medium",
+   "why": "Chapters IV and V are both on the general strike, the workers’ and the politicians’.",
+   "judged": "2026-12-16",
+   "entry": false
+  },
+  {
+   "work": "reflections-on-violence",
+   "wq": "Q7307304",
+   "part": null,
+   "subject": {
+    "q": "Q1744607",
+    "label": "class struggle",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "Chapter I sorts the senses in which others speak of the class war and chapter IV takes it as the point of departure of all Socialist thought, in the author’s own voice.",
+   "source": [
+    {
+     "book": "reflections-on-violence",
+     "ch": 101
+    },
+    {
+     "book": "reflections-on-violence",
+     "ch": 104
+    }
+   ],
+   "confidence": "medium",
+   "why": "The class war is the ground of the book’s case for the violence of the proletariat.",
+   "judged": "2026-12-16",
+   "entry": true
+  },
+  {
+   "work": "reflections-on-violence",
+   "wq": "Q7307304",
+   "part": null,
+   "subject": {
+    "q": "Q6534",
+    "label": "French Revolution",
+    "kind": "happening"
+   },
+   "tag": "secondary",
+   "basis": "BORNAFTER",
+   "flags": [],
+   "evidence": "Wikidata gives the author’s birth as 1847, long after the Revolution ended in 1799.",
+   "source": [
+    {
+     "wd": "Q313666",
+     "p": "P569"
+    },
+    {
+     "wd": "Q6534",
+     "p": "P582"
+    },
+    {
+     "book": "reflections-on-violence",
+     "ch": 103
+    }
+   ],
+   "dates": {
+    "born": [
+     1847,
+     "Q313666",
+     "P569"
+    ],
+    "end": [
+     1799,
+     "Q6534",
+     "P582"
+    ]
+   },
+   "confidence": "high",
+   "why": "Chapter III is a study of the Revolution’s violence and of how later generations judged it.",
+   "judged": "2026-12-16",
+   "entry": true
   },
   {
    "work": "capital-and-interest",

@@ -1,0 +1,46 @@
+{
+ "slug": "on-liberty",
+ "built": "2026-12-16",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "mill-watts",
+   "place": "front",
+   "file": "File:Stuart Mill G F Watts.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stuart_Mill_G_F_Watts.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Stuart_Mill_G_F_Watts.jpg/500px-Stuart_Mill_G_F_Watts.jpg",
+   "width": 500,
+   "height": 623,
+   "title": "John Stuart Mill",
+   "author": "George Frederic Watts",
+   "date": "1873",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "George Frederic Watts",
+     "year": 1904,
+     "source": "https://www.wikidata.org/wiki/Q183245"
+    }
+   ],
+   "bytes": 52757,
+   "read": "2026-12-16",
+   "alt": "John Stuart Mill, painted by George Frederic Watts",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     20,
+     1.14
+    ],
+    "seconds": 22
+   }
+  }
+ ]
+}

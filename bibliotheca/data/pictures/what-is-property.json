@@ -1,0 +1,46 @@
+{
+ "slug": "what-is-property",
+ "built": "2026-12-16",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "proudhon-courbet",
+   "place": "front",
+   "file": "File:Portrait of Pierre Joseph Proudhon 1865.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Pierre_Joseph_Proudhon_1865.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Portrait_of_Pierre_Joseph_Proudhon_1865.jpg/500px-Portrait_of_Pierre_Joseph_Proudhon_1865.jpg",
+   "width": 500,
+   "height": 651,
+   "title": "Pierre-Joseph Proudhon",
+   "author": "Gustave Courbet",
+   "date": "1865",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Gustave Courbet",
+     "year": 1877,
+     "source": "https://www.wikidata.org/wiki/Q34618"
+    }
+   ],
+   "bytes": 59361,
+   "read": "2026-12-16",
+   "alt": "Pierre-Joseph Proudhon, painted by Gustave Courbet",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     20,
+     1.14
+    ],
+    "seconds": 22
+   }
+  }
+ ]
+}

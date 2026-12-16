@@ -306,17 +306,20 @@ function euSentence(r, subject = 'the text') {
 /* The book's chapters as it numbers them ("Chapter XII", "Book II, Chapter III"), and what else it has: the one other
    piece by its title ("26 chapters and the dedication", "15 chapters and the prefaces"), or how many there are (Smith's
    introductions and appendix, the five pieces before On War's Book I). A book divided into sections counts sections
-   (the Communist Manifesto's four). */
+   (the Communist Manifesto's four), and one of numbered papers ("No. XLIX", the Federalist) its papers. A lone piece
+   with a title too long to name here (the note before Burke's letter) is counted. */
 function contentsLine(chapters) {
-  const unit = chapters.some(c => /\bSection [IVXLCDM]+$/.test(c.heading || '')) ? 'Section' : 'Chapter';
-  const isNumbered = c => new RegExp(`\\b${unit} [IVXLCDM]+$`).test(c.heading || '');
+  const unit = chapters.some(c => /\bSection [IVXLCDM]+$/.test(c.heading || '')) ? 'Section' : chapters.every(c => /^No\. [IVXLCDM]+$/.test(c.heading || '')) ? 'No.' : 'Chapter';
+  const isNumbered = c => unit === 'No.' || new RegExp(`\\b${unit} [IVXLCDM]+$`).test(c.heading || '');
   const numbered = chapters.filter(isNumbered).length, other = chapters.length - numbered;
-  const rest = other === 1 ? ` and the ${(chapters.find(c => !isNumbered(c)).title || 'front matter').toLowerCase()}`
+  const lone = other === 1 ? chapters.find(c => !isNumbered(c)).title || 'front matter' : '', name = unit === 'No.' ? 'paper' : unit.toLowerCase();
+  const rest = other === 1 ? (lone.length > 40 ? ' and 1 other piece' : ` and the ${lone.toLowerCase()}`)
     : other > 1 ? ` and ${other} other pieces` : '';
-  return `<b>${numbered}</b> ${unit.toLowerCase()}${numbered === 1 ? '' : 's'}${esc(rest)}`;
+  return `<b>${numbered}</b> ${name}${numbered === 1 ? '' : 's'}${esc(rest)}`;
 }
 // A second author stands with the edition's others, his part named "co-author" (shelf.mjs: Engels, of the Manifesto).
-const coauthors = b => (b.editors || []).filter(e => /^co-author/.test(e.role || '')).map(e => e.name);
+// What follows the author's name: " and Friedrich Engels"; of two, ", James Madison and John Jay".
+const coauthors = b => (b.editors || []).filter(e => /^co-author/.test(e.role || '')).map((e, i, all) => `${i === all.length - 1 ? ' and ' : ', '}${esc(e.name)}`).join('');
 function renderBookFront() {
   const b = S.book, a = b.author || {}, t = b.translator;
   document.title = `${b.title} · ${shelfById(S.kind).name} · Bibliotheca · ${SHORT}`;
@@ -330,7 +333,7 @@ function renderBookFront() {
     el.outerHTML = `<a class="term" id="byline-author" data-qid="${esc(a.qid)}" data-jdpi-ency="${esc(a.qid)}" href="${esc(termHref(a.qid))}" title="${esc(a.name)} · Master Index">${esc(a.name)}</a>`;
   });
   const life = Number.isFinite(a.born) && Number.isFinite(a.died) ? ` (${esc(fmtEra([a.born, a.died]))})` : '';
-  const co = coauthors(b).map(n => ` and ${esc(n)}`).join('');
+  const co = coauthors(b);
   const ai = isTranslated(b);
   // The year after the translator is the edition's (Graham's On War of 1873 is read in Maude's revision of 1908). A
   // book Claude translated says so in the byline's own words (marks.js), with the day it was made and no edition year.
@@ -545,7 +548,7 @@ function renderSources() {
   const ownPictures = ai && !!b.pictures; // the Fixed Stars: its "Pictures." paragraph takes the stills too
   const stillsP = stills && !ownPictures ? `<p id="src-stills"><b>${esc(PICTURES_HEAD)}</b> ${stills}</p>` : '';
   const head = ai ? translatedSources(b, checked, ownPictures ? stills : '') + stillsP
-    : `<p><b>Text.</b> ${esc(b.title)} by ${esc(a.name || '')}${coauthors(b).map(n => ` and ${esc(n)}`).join('')}${t ? `, translated by ${esc(t.name)}` : ''}${e.published ? ` (${esc(e.published)})` : ''}: ${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noreferrer">${esc(e.source || 'source')}${e.id ? ` ${esc(e.id)}` : ''}</a>` : esc(e.source || '')}. ${esc(e.licence || '')}</p>
+    : `<p><b>Text.</b> ${esc(b.title)} by ${esc(a.name || '')}${coauthors(b)}${t ? `, translated by ${esc(t.name)}` : ''}${e.published ? ` (${esc(e.published)})` : ''}: ${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noreferrer">${esc(e.source || 'source')}${e.id ? ` ${esc(e.id)}` : ''}</a>` : esc(e.source || '')}. ${esc(e.licence || '')}</p>
     <p><b>Rights.</b> ${pd(r.us) ? 'Public domain in the United States' : `United States: ${esc(r.us)}`}; ${pd(r.uk) ? (unknownDeaths(r) ? `treated as public domain in Ireland and the United Kingdom, the death date of ${esc(unknownDeaths(r))} not having been found after a reasonable search` : 'public domain in the United Kingdom') : `United Kingdom: ${esc(r.uk)}`}. ${esc(r.basis || '')}${checked ? ` Checked ${esc(checked)}.` : ''}${euSentence(r)}</p>${stillsP}`;
   $('#sources').innerHTML = `
     ${head}

@@ -1,0 +1,960 @@
+The Economic Consequences of the Peace: the cast — 592 names the lake does not know, seen at least once (Wikidata: 0 requests, 4242 answers from the cache)
+  resolved 192 into 188 records: 185 auto (fed to the lake), 3 review (fed once a human flips them); 282 unresolved; 118 skipped by the overrides
+  threshold 0.75; 304 overrides; era 1870–1920, names bound to 1920 (1919 for a name only a note uses)
+
+Auto: fed to the lake: 185
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.48  Q687013    war                      Reparation (127)                                World War I reparations — war reparations
+  0.85  Q46        place                    Europe (121)                                    Europe — terrestrial continent located in north-western Eurasia
+  0.70  Q34296     person       1856–1924   President (83)                                  Woodrow Wilson — 28th President of the United States (1913–1921)
+  0.86  Q2144947   organisation 1919–1930   Reparation Commission (54)                      Inter-Allied Reparations Commission — body established by the Treaty of Versailles
+  0.88  Q134982    person       1863–1945   Prime Minister (41) + Lloyd George              David Lloyd George — Prime Minister of the United Kingdom from 1916 to 1922
+  0.61  Q253224    null         1918–       Armistice (38)                                  Armistice of Compiègne — armistice during First World War between Allies and Germany
+  0.91  Q90        place        300 BC–     Paris (32)                                      Paris — capital and most populous city in France
+  0.88  Q81011     place                    Upper Silesia (24)                              Upper Silesia — part of the historical region of Silesia in Poland and Czechia
+  0.93  Q155144    place        1871–1918   Alsace-Lorraine (21)                            Alsace–Lorraine — 1871–1918 territory of the German Empire
+  0.96  Q28513     polity       1867–1918   Austria-Hungary (19) + Austro-Hungarian         Austria–Hungary — 1867–1918 empire in Central Europe
+  0.95  Q171730    person       1841–1929   Clemenceau (19)                                 Georges Clemenceau — Prime Minister of France, 1906–1909 and 1917–1920 (1841–1929)
+  0.72  Q38130     organisation 1919–1946   League (18)                                     League of Nations — 20th-century international organisation, predecessor to the United Nations
+  0.62  Q199820    null         1919–1920   Conference (17)                                 Paris Peace Conference — meeting of the Allied Powers after World War I
+  0.91  Q584       place                    Rhine (14)                                      Rhine — river in Western Europe to the North Sea
+  0.93  Q1137      place        –2016       Lorraine (12)                                   Lorraine — cultural region in France
+  0.93  Q560183    organisation 1876–1945   Reichsbank (12)                                 Reichsbank — bank
+  0.84  Q27509     place                    Central Europe (11)                             Central Europe — region of Europe
+  0.67  Q35236     person       1874–1964   Hoover (11)                                     Herbert Hoover — president of the United States from 1929 to 1933 (1874–1964)
+  0.60  Q179586    person       1868–1930   Klotz (11)                                      Louis-Lucien Klotz — French journalist and politician (1868-1930)
+  0.59  Q55        polity       1795–       Holland (9)                                     Netherlands — one of the four autonomous countries of the Kingdom of the Netherlands; with territo
+  0.59  Q32        polity       1815–       Luxemburg (8)                                   Luxembourg — country in Western Europe
+  0.87  Q1653      place                    Danube (6)                                      Danube — second-longest river in Europe
+  0.76  Q1644      place                    Elbe (6)                                        Elbe — major river in Central Europe
+  0.84  Q84        place        47–         London (6)                                      London — capital and largest city of England and the United Kingdom
+  0.84  Q174807    place                    Old World (6)                                   Old World — collectively Africa, Asia and Europe
+  0.67  Q2906848   null         1914–1919   Blockade of Germany (5)                         Blockade of Germany — 1914 WWI naval blockade
+  0.66  Q578269    polity       1066–       British Treasury (5)                            HM Treasury — economic and finance ministry of the United Kingdom government, managing public spen
+  0.74  Q11268     organisation 1789–       Congress (5)                                    United States Congress — bicameral legislature of the United States
+  0.75  Q2677      person       1859–1941   Kaiser (5) + German Emperor                     Wilhelm II — as King of Prussia last German Emperor from 1888 to 1918 (1859–1941)
+  0.66  Q1394      person       1870–1924   Lenin (5)                                       Vladimir Lenin — Russian revolutionary, politician, political theorist, and founder of the Soviet 
+  0.78  Q552       place                    Oder (5)                                        Oder — river in Central Europe flowing from the Czech Republic and along the Poland–Germany border
+  0.50  Q26167     polity       1058–1866   Schleswig (5)                                   Duchy of Schleswig — a Danisch duchy, existing until 1864/1866 now divided between Germany and Den
+  0.77  Q3042701   polity       1918–       1918 United Kingdom general election (4)        1918 United Kingdom general election — general election held in the United Kingdom
+  0.84  Q27468     place                    Eastern Europe (4)                              Eastern Europe — eastern part of Europe
+  0.56  Q2788498   person       1872–1931   Loucheur (4)                                    Louis Loucheur — French politician (1872–1931)
+  0.68  Q828       place                    New World (4)                                   Americas — North America and South America taken together as a single continent or landmass
+  0.78  Q5622      place                    Niemen (4)                                      Neman — river in eastern Europe
+  0.64  Q151993    place                    Ruhr (4)                                        Ruhr Region — urban area in North Rhine-Westphalia, Germany
+  0.79  Q81720     place                    Silesia (4)                                     Silesia — region of Central Europe now located mostly in Poland, with small parts in the Czech Rep
+  0.60  Q8442      person       1815–1898   Bismarck (3)                                    Otto von Bismarck — German statesman and Chancellor (1815-1898)
+  0.63  Q3888431   null                     Carthaginian Peace (3)                          Carthaginian peace — brutal peace imposed after war
+  0.68  Q1792      place        997–        Danzig (3)                                      Gdańsk — city and capital of the Pomeranian Voivodeship on the Baltic coast of northern Poland
+  0.84  Q215669    organisation 1914–1918   Entente (3)                                     Allies of the First World War — opposing side to the Central Powers in World War I
+  0.56  Q152666    person       1862–1952   Hughes (3)                                      Billy Hughes — Australian politician (1862–1952), 7th Prime Minister of Australia from 1915 to 192
+  0.57  Q297793    person       1860–1952   Orlando (3)                                     Vittorio Emanuele Orlando — Italian diplomat (1860–1952)
+  0.82  Q21195     place                    Scandinavia (3)                                 Scandinavia — region in Northern Europe
+  0.72  Q7509160   person       1857–1932   Sidney Low (3)                                  Sidney James Mark Low — British journalist and historian (1857-1932)
+  0.62  Q156607    organisation 1914–1918   Spartacism (3) + Spartacus                      Spartacus League — Marxist revolutionary movement in Germany during World War I
+  0.69  Q50008     null         1785–       Times (3)                                       The Times — British daily national newspaper based in London
+  0.77  Q621       place        1624–       Versailles (3)                                  Versailles — French city and commune in Yvelines, in Île-de-France
+  0.82  Q27496     place                    Western Europe (3)                              Western Europe — western part of the European continent
+  0.50  Q746232    person       1859–1940   Barnes (2)                                      George Barnes — Scottish politician (1859-1940)
+  0.66  Q688332    person       1846–1923   Bilinski (2)                                    Leon Biliński — Polish and Austrian politician (1846–1923)
+  0.64  Q39193     polity                   Bohemia (2)                                     Bohemia — historical region in the Czech Republic
+  0.86  Q166663    person       1858–1923   Bonar Law (2)                                   Bonar Law — Prime Minister of the United Kingdom from 1922 to 1923
+  0.60  Q81997     place                    Boulogne (2)                                    Boulogne-sur-Mer — French commune in Pas-de-Calais, Hauts-de-France
+  0.45  Q700264    null         1815–1947   Brandenburg (2)                                 Province of Brandenburg — province of Prussia, Germany (1815–1947)
+  0.74  Q239       place                    Brussels (2)                                    Brussels — municipality in the Brussels-Capital Region and capital of Belgium
+  0.65  Q6454      place                    Calais (2)                                      Calais — commune in Pas-de-Calais, France
+  0.75  Q350       polity       1–          Cambridge (2)                                   Cambridge — city in Cambridgeshire, England
+  0.74  Q152283    organisation 1914–1918   Central Powers (2)                              Central Powers — military coalition in World War I
+  0.57  Q3810352   person       1880–1941   Dr. Stamp (2)                                   Josiah Stamp, 1st Baron Stamp — British industrialist, economist, civil servant, statistician, wri
+  0.49  Q3261768   person       1859–1946   Dubois (2)                                      Louis Dubois — French politician (1859-1946)
+  0.74  Q4198      place                    Erzgebirge (2)                                  Ore Mountains — mountain range in central Europe
+  0.61  Q3566048   null                     Freedom of the Seas (2)                         freedom of the seas — principle in the law of the sea
+  0.62  Q214321    person       1870–1950   General Smuts (2)                               Jan Christiaan Smuts — South African statesman and military leader (1870–1950)
+  0.36  Q877351    null                     George Washington (2)                           SS George Washington — ship
+  0.61  Q155707    null         1834–1919   German Customs Union (2)                        Zollverein — coalition of German states formed to manage tariffs and economic policies within thei
+  0.81  Q268970    polity       1918–1919   German-Austria (2)                              Republic of German-Austria — country comprising areas with a predominantly German-speaking or ethn
+  0.66  Q67018     person       1872–1924   Helfferich (2)                                  Karl Theodor Helfferich — German politician, diplomat and banker (1872-1924)
+  0.80  Q335193    person       1865–1922   Lord Northcliffe (2)                            Alfred Harmsworth, 1st Viscount Northcliffe — British noble (1865–1922)
+  0.69  Q13526     person       1766–1834   Malthus (2)                                     Thomas Robert Malthus — British political economist (1766–1834)
+  0.68  Q386496    polity       1910–1918   Montenegro (2)                                  Kingdom of Montenegro — 1910–1918 kingdom in Southeastern Europe
+  0.52  Q12661     null         1790–       Nord (2)                                        Nord — French department in Hauts-de-France
+  0.43  Q12689     null         1790–       Pas de Calais (2)                               Pas-de-Calais — French department
+  0.62  Q1692699   null         1834–       Royal Statistical Society (2)                   Royal Statistical Society — British learned society
+  0.75  Q5428      place                    Siberia (2)                                     Siberia — geographical region of Russia comprising North Asia
+  0.63  Q39865     place                    Spa (2)                                         Spa — city in Wallonia, Belgium
+  0.70  Q7645030   organisation             Supreme Economic Council (2)                    Supreme Economic Council — council established at the Paris Peace Conference in February 1919
+  0.65  Q192924    null         1919–       Treaty of Saint-Germain-en-Laye (2)             Treaty of Saint-Germain-en-Laye — treaty signed on 10 September 1919
+  0.82  Q1741      polity       100 BC–     Vienna (2)                                      Vienna — capital of and state in Austria
+  0.58  Q61        place        1790–       Washington (2)                                  Washington, D.C. — capital city of the United States of America
+  0.78  Q35525     place        1800–       White House (2)                                 White House — official residence and office of the President of the United States
+  0.52  Q108375649 null                     Act of Algeciras (1)                            Act of Algeciras — act resulting through the Algeciras Conference that led to France controlling M
+  0.73  Q13924     place                    Adriatic (1)                                    Adriatic Sea — body of water between the Italian Peninsula and the Balkan Peninsula
+  0.65  Q15        place                    Africa (1)                                      Africa — continent
+  0.55  Q466663    organisation 1919–1923   American Relief Commission (1)                  American Relief Administration — US military effort to prevent starvation in Europe
+  0.67  Q41604     place                    Amiens (1)                                      Amiens — commune in Somme, France
+  0.64  Q12892     place                    Antwerp (1)                                     Antwerp — city and municipality in the Flemish Region of Belgium; capital and largest city of Antw
+  0.48  Q627083    null         1889–       Arbeiter Zeitung (1)                            Arbeiter-Zeitung — daily newspaper of the Social Democrat Party and published in Austria (1889-199
+  0.52  Q19008     person       1848–1930   Balfour (1)                                     Arthur Balfour — British Prime Minister, Conservative politician, and statesman (1848-1930)
+  0.72  Q23522     place                    Balkans (1)                                     Balkans — geopolitical and cultural region of Southeast Europe
+  0.55  Q506620    person       1864–1931   Ballod (1)                                      Kārlis Balodis — Economist and Member of the Parliament of Latvia (1864-1931)
+  0.80  Q5092      place        1729–       Baltimore (1)                                   Baltimore — city in Maryland, United States
+  0.82  Q183231    organisation 1694–       Bank of England (1)                             Bank of England — central bank of the United Kingdom
+  0.62  Q1799      place        1214–       Breslan (1)                                     Wrocław — city in the Lower Silesian Voivodeship, southwestern Poland, and historical capital of S
+  0.73  Q23154     polity       1155–       Bristol (1)                                     Bristol — city in South West England, United Kingdom
+  0.76  Q222595    organisation 1707–       British Army (1)                                British Army — United Kingdom military land warfare branch of the British Armed Forces
+  0.76  Q38272     place                    British Isles (1)                               British Isles — group of islands in northwest Europe
+  0.63  Q213622    person       1869–1928   Brockdorff-Rantzau (1)                          Ulrich von Brockdorff-Rantzau — German diplomat (1869-1928)
+  0.38  Q269267    null         1919–       Bulgarian Treaty (1)                            Treaty of Neuilly-sur-Seine — 1919 peace treaty between Bulgarian and the Allies after World War I
+  0.65  Q18869     place                    Caucasus (1)                                    Caucasus — region spanning Europe and Asia
+  0.78  Q1064547   person       1847–1932   Charles Gide (1)                                Charles Gide — French economist and historian (1847–1932)
+  0.63  Q3104      place                    Coblenz (1)                                     Koblenz — German city on the banks of the Rhine and of the Moselle
+  0.69  Q365       place                    Cologne (1)                                     Cologne — most populous city in North Rhine-Westphalia, Germany
+  0.75  Q704368    person       1858–1938   Colonel House (1)                               Edward Mandell House — American diplomat with important role in WW I peace negotiations (1858-1938
+  0.61  Q309135    null         1876–       Corriere della Sera (1)                         Corriere della Sera — Italian newspaper
+  0.29  Q5172538   null                     Council of Foreign Bondholders (1)              Corporation of Foreign Bondholders — UK business
+  0.61  Q218819    null                     customs union (1)                               customs union — type of trade bloc with a free trade area and common external tariff
+  0.68  Q29552     organisation 1828–       Democratic (1)                                  Democratic Party — American political party
+  0.53  Q944201    person                   Don Quixote (1)                                 Alonso Quijano — protagonist of Don Quixote
+  0.72  Q193826    place                    Douai (1)                                       Douai — commune in Nord, France
+  0.78  Q1731      place        1206–       Dresden (1)                                     Dresden — capital city of the Free State of Saxony in Germany
+  0.74  Q7731298   work         1904–       Dynasts (1)                                     The Dynasts — 1904 play by Thomas Hardy
+  0.62  Q103801    null         1773–1945   East Prussia (1)                                East Prussia — province of Prussia
+  0.78  Q959198    person       1875–1937   Eric Geddes (1)                                 Eric Geddes — British politician (1875-1937)
+  0.62  Q361       war          1914–1918   European War (1)                                World War I — 1914–1918 global conflict
+  0.72  Q1647      place                    Fiume (1)                                       Rijeka — city and settlement in Primorje-Gorski Kotar County, Croatia
+  0.67  Q192615    person       1851–1929   Foch (1)                                        Ferdinand Foch — French marchal and military theorist (1851–1929)
+  0.80  Q46083     war          1870–1871   Franco-German war (1)                           Franco-Prussian War — 1870–1871 military conflict of the Second French Empire versus Prussia and i
+  0.58  Q33785776  organisation –1942       French Senate (1)                               french senate — upper chamber of France
+  0.62  Q9215      person       1856–1939   Freudian (1)                                    Sigmund Freud — Austrian psychiatrist and founder of psychoanalysis (1856–1939)
+  0.62  Q170306    null         1918–       German Revolution of 1918–1919 (1)              German Revolution of 1918–1919 — revolution between 1918-19 in Germany
+  0.64  Q4093      place                    Glasgow (1)                                     Glasgow — city in Scotland, United Kingdom
+  0.55  Q132805    person       1840–1928   Hardy (1)                                       Thomas Hardy — English novelist and poet (1840–1928)
+  0.47  Q764182    person       1871–1944   Hervé (1)                                       Gustave Hervé — French politician (1871-1944)
+  0.46  Q1665901   null         1920–       Inter-Allied Rhineland Commission (1)           Inter-Allied Rhineland High Commission — commission overseeing the Rhineland occupation 1920–1930
+  0.70  Q4394526   place                    International Law (1)                           international law — regulations governing international relations
+  0.68  Q15979     place                    Kehl (1)                                        Kehl — town in southwest Germany
+  0.45  Q924289    null         1441–       King’s College (1)                              King's College — college of the University of Cambridge
+  0.55  Q1795887   null         1798–1945   Kölnische Zeitung (1)                           Kölnische Zeitung — German newspaper, 1798-1945
+  0.67  Q622441    organisation 1859–1988   Liberal Party (1)                               Liberal Party — major political party in the United Kingdom from 1859 to 1988
+  0.69  Q648       place                    Lille (1)                                       Lille — city and commune in Nord, Hauts-de-France, Northern France
+  0.72  Q2353353   place                    Lower Silesia (1)                               Lower Silesia — western part of historical region of Silesia
+  0.76  Q1733      polity                   Magdeburg (1)                                   Magdeburg — capital city of the German state of Saxony-Anhalt
+  0.63  Q4918      place                    Mediterranean (1)                               Mediterranean Sea — sea between Europe, Africa and Asia
+  0.75  Q1667      place                    Moselle (1)                                     Moselle — river in Western Europe
+  0.46  Q731635    null         1756–       Mount Vernon (1)                                Mount Vernon — plantation estate of George Washington, in Fairfax County, Virginia, United States
+  0.57  Q685918    organisation 1850–       National Bank (1)                               National Bank of Belgium — central bank
+  0.57  Q2919142   null         1864–       Neue Freie Presse (1)                           Neue Freie Presse — Viennese newspaper founded on 1 September 1864
+  0.61  Q60        polity       1624–       New York (1)                                    New York City — most populous city in the United States
+  0.53  Q1425428   place        200–        Newcastle (1)                                   Newcastle upon Tyne — city in Tyne and Wear, England, UK
+  0.62  Q40787     person       1868–1918   Nicholas (1)                                    Nicholas II of Russia — 14th and last Emperor of Russia (1894–1917)
+  0.55  Q367132    person       1868–1953   Nitti (1)                                       Francesco Saverio Nitti — Italian economist and political figure (1868–1953)
+  0.70  Q27479     place                    Northern Europe (1)                             Northern Europe — northern region of the European continent
+  0.81  Q47231     person                   Odysseus (1)                                    Odysseus — legendary Greek king of Ithaca
+  0.50  Q70054479  place                    Olympus (1)                                     Olympus — mountain home of the gods in Greek mythology
+  0.82  Q12996     place        1265–       Ostend (1)                                      Ostend — coastal city in West Flanders, Belgium
+  0.64  Q162062    work                     Pentateuch (1)                                  Pentateuch — first five books of the Bible
+  0.82  Q80398     person       494 BC–429 BC Pericles (1)                                    Pericles — Athenian statesman, orator and general (c. 495 – 429 BC)
+  0.64  Q1545354   place                    Port of London (1)                              Port of London — port along the banks of the River Thames
+  0.57  Q739275    person       1866–1927   Professor Starling (1)                          Ernest Starling — British physiologist (1866–1927)
+  0.57  Q1779710   null         –1941       Queen’s Hall (1)                                Queen's Hall — former concert hall in Langham Place, London (1893-1941)
+  0.44  Q160208    null         –1918       Reichstag (1)                                   Reichstag — parliament of Germany from 1871 to 1918
+  0.67  Q41876     place                    Reims (1)                                       Reims — city in Marne, France
+  0.45  Q1780279   organisation             Relief Commission (1)                           Commission for Relief in Belgium — organization
+  0.56  Q29468     organisation 1854–       Republican (1)                                  Republican Party — American political party
+  0.77  Q34370     place                    Rotterdam (1)                                   Rotterdam — city in South Holland, the Netherlands
+  0.77  Q34001     place                    Roubaix (1)                                     Roubaix — commune in Nord, France
+  0.53  Q4408811   person       1852–1938   Sartorius v. Waltershausen (1)                  August Sartorius von Waltershausen — German economist (1852-1938)
+  0.59  Q743521    place                    Scarborough (1)                                 Scarborough — town and civil parish in North Yorkshire, England
+  0.64  Q62833     person       1838–1917   Schmoller (1)                                   Gustav von Schmoller — German economist (1838–1917)
+  0.48  Q869       polity       1768–       Siam (1)                                        Thailand — country in Southeast Asia
+  0.44  Q377485    place                    Sinai (1)                                       Mount Sinai — mountain in the Sinai Peninsula of Egypt
+  0.77  Q472       place                    Sofia (1)                                       Sofia — capital city of Bulgaria
+  0.67  Q182744    place                    St. Quentin (1)                                 Saint-Quentin — commune in Aisne, France
+  0.38  Q393       place                    Stettin (1)                                     Szczecin — capital city of the West Pomeranian Voivodeship, Poland
+  0.50  Q6602      polity       12 BC–      Strassburg (1)                                  Strasbourg — capital and largest city of Grand Est, located in the historical region of Alsace
+  0.65  Q899       null                     Suez Canal (1)                                  Suez Canal — artificial sea-level waterway in Egypt
+  0.49  Q346648    person       1876–1945   Tardieu (1)                                     André Tardieu — Prime Minister of France (1876–1945)
+  0.41  Q639137    null         1861–1942   Temps (1)                                       Le Temps — French newspaper (1861-1942)
+  0.74  Q7709876   organisation 1857–1974   Thames Conservancy (1)                          Thames Conservancy — body responsible for the management of the River Thames in England from 1857 
+  0.61  Q7243      person       1828–1910   Tolstoy (1)                                     Leo Tolstoy — Russian author (1828–1910)
+  0.38  Q740724    null         1814–       Treaty of Paris of 1814 (1)                     Treaty of Paris — 1814 treaty
+  0.37  Q233688    null         1815–       Treaty of Paris of 1815 (1)                     Treaty of Paris — 1815 treaty to close the napoleonoc wars
+  0.46  Q3138      place        16 BC–      Trèves (1)                                      Trier — city in Rhineland-Palatinate, Germany
+  0.84  Q3012      place        1181–       Ulm (1)                                         Ulm — large city in Baden-Württemberg, Germany
+  0.83  Q66096     organisation 1789–       United States Senate (1)                        United States Senate — upper house of the United States Congress
+  0.57  Q675003    null         1721–       Vossische Zeitung (1)                           Vossische Zeitung — newspaper published in Berlin, Germany (1751–1934)
+  0.81  Q161531    work         1863–       War and Peace (1)                               War and Peace — 1869 novel by Leo Tolstoy
+  0.66  Q270       place                    Warsaw (1)                                      Warsaw — capital and largest city of Poland
+  0.59  Q189960    place                    Westminster (1)                                 Westminster — area of the City of Westminster in the London Region in England
+  0.73  Q8614      place        1815–       Westphalia (1)                                  Westphalia — region in Germany
+  0.83  Q126269    place        985–        Wolverhampton (1)                               Wolverhampton — city in the West Midlands, England, United Kingdom
+  0.74  Q102728    place                    Ypres (1)                                       Ypres — city in West Flanders, Belgium
+
+Review: not fed until a human flips them (overrides): 3
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.85  Q578269    polity       1066–       Treasury (5)                                    HM Treasury — economic and finance ministry of the United Kingdom government, managing public spen
+        the name is one of its aliases; 1066–, in the era 1870–1920; 30 sitelinks; 5 mentions; no other candidate; held: a one-word name for an item known to 30 sites
+  0.88  Q28513     polity       1867–1918   Austro-Hungarian Empire (4)                     Austria–Hungary — 1867–1918 empire in Central Europe
+        the name is one of its aliases; 1867–1918, in the era 1870–1920; 149 sitelinks; 4 mentions; no other candidate; held: "Austria" tags Q40 in the book now
+  0.66  Q83372     organisation 1903–       Bolshevism (4)                                  Bolsheviks — faction of the Marxist Russian Social Democratic Labour Party; a major faction in the
+        only the start of its name matches; 1903–, in the era 1870–1920; 92 sitelinks; 4 mentions; next: Q115139224 Bolshevism and Armenia; held: only the start of its name matches
+
+Book-only names: 71, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Reparation": 'Q687013', // World War I reparations (in the shelf)
+  "President": 'Q34296', // Woodrow Wilson (in the shelf)
+  "Prime Minister": 'Q134982', // David Lloyd George (in the shelf)
+  "Armistice": 'Q253224', // Armistice of Compiègne (in the shelf)
+  "League": 'Q38130', // League of Nations (in the shelf)
+  "Conference": 'Q199820', // Paris Peace Conference (in the shelf)
+  "Hoover": 'Q35236', // Herbert Hoover (in the shelf)
+  "Klotz": 'Q179586', // Louis-Lucien Klotz (in the shelf)
+  "Holland": 'Q55', // Netherlands (in the shelf)
+  "Luxemburg": 'Q32', // Luxembourg (in the shelf)
+  "Congress": 'Q11268', // United States Congress (in the shelf)
+  "Lenin": 'Q1394', // Vladimir Lenin (in the shelf)
+  "Schleswig": 'Q26167', // Duchy of Schleswig (in the shelf)
+  "Loucheur": 'Q2788498', // Louis Loucheur (in the shelf)
+  "New World": 'Q828', // Americas (in the shelf)
+  "Bismarck": 'Q8442', // Otto von Bismarck (in the shelf)
+  "Carthaginian Peace": 'Q3888431', // Carthaginian peace (in the shelf)
+  "Hughes": 'Q152666', // Billy Hughes (in the shelf)
+  "Orlando": 'Q297793', // Vittorio Emanuele Orlando (in the shelf)
+  "Spartacism": 'Q156607', // Spartacus League (in the shelf)
+  "Times": 'Q50008', // The Times (in the shelf)
+  "Barnes": 'Q746232', // George Barnes (in the shelf)
+  "Bilinski": 'Q688332', // Leon Biliński (in the shelf)
+  "Dr. Stamp": 'Q3810352', // Josiah Stamp, 1st Baron Stamp (in the shelf)
+  "Dubois": 'Q3261768', // Louis Dubois (in the shelf)
+  "George Washington": 'Q877351', // SS George Washington (in the shelf)
+  "Pas de Calais": 'Q12689', // Pas-de-Calais (in the shelf)
+  "Washington": 'Q61', // Washington, D.C. (in the shelf)
+  "Arbeiter Zeitung": 'Q627083', // Arbeiter-Zeitung (in the shelf)
+  "Balfour": 'Q19008', // Arthur Balfour (in the shelf)
+  "Ballod": 'Q506620', // Kārlis Balodis (in the shelf)
+  "Breslan": 'Q1799', // Wrocław (in the shelf)
+  "Brockdorff-Rantzau": 'Q213622', // Ulrich von Brockdorff-Rantzau (in the shelf)
+  "Bulgarian Treaty": 'Q269267', // Treaty of Neuilly-sur-Seine (in the shelf)
+  "Council of Foreign Bondholders": 'Q5172538', // Corporation of Foreign Bondholders (in the shelf)
+  "Democratic": 'Q29552', // Democratic Party (in the shelf)
+  "European War": 'Q361', // World War I (in the shelf)
+  "Foch": 'Q192615', // Ferdinand Foch (in the shelf)
+  "Franco-German war": 'Q46083', // Franco-Prussian War (in the shelf)
+  "Freudian": 'Q9215', // Sigmund Freud (in the shelf)
+  "Hardy": 'Q132805', // Thomas Hardy (in the shelf)
+  "Hervé": 'Q764182', // Gustave Hervé (in the shelf)
+  "Inter-Allied Rhineland Commission": 'Q1665901', // Inter-Allied Rhineland High Commission (in the shelf)
+  "New York": 'Q60', // New York City (in the shelf)
+  "Newcastle": 'Q1425428', // Newcastle upon Tyne (in the shelf)
+  "Nicholas": 'Q40787', // Nicholas II of Russia (in the shelf)
+  "Professor Starling": 'Q739275', // Ernest Starling (in the shelf)
+  "Relief Commission": 'Q1780279', // Commission for Relief in Belgium (in the shelf)
+  "Republican": 'Q29468', // Republican Party (in the shelf)
+  "Sartorius v. Waltershausen": 'Q4408811', // August Sartorius von Waltershausen (in the shelf)
+  "Siam": 'Q869', // Thailand (in the shelf)
+  "Sinai": 'Q377485', // Mount Sinai (in the shelf)
+  "Strassburg": 'Q6602', // Strasbourg (in the shelf)
+  "Tardieu": 'Q346648', // André Tardieu (in the shelf)
+  "Temps": 'Q639137', // Le Temps (in the shelf)
+  "Tolstoy": 'Q7243', // Leo Tolstoy (in the shelf)
+  None proposed for 15, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "Lloyd George" (Q134982 David Lloyd George): David Lloyd George, the Prime Minister of the Conference
+    "British Treasury" (Q578269 HM Treasury): to which the author was attached during the war (the preface)
+    "Kaiser" (Q2677 Wilhelm II): the Emperor whose abdication and whose trial are in question (Chapters IV and V): Wilhelm II
+    "Spartacus" (Q156607 Spartacus League): “Therefore Paris does not love Spartacus” (Chapter VII): the Spartacus League, the German revolutionaries of 1918–19, not the gladiator
+    "Cambridge" (Q350 Cambridge): where Sir Eric Geddes spoke (Chapter V)
+    "General Smuts" (Q214321 Jan Christiaan Smuts): “President Wilson and General Smuts” (Chapter VII), whose statement on signing the Treaty it quotes: Jan Smuts (1870–1950)
+    "American Relief Commission" (Q466663 American Relief Administration): “The American Relief Commission, and they only, saw the European position” (Chapter VII): Hoover’s American Relief Administration
+    "Dynasts" (Q7731298 The Dynasts): Hardy’s The Dynasts, whose Spirits of the Years and of the Pities speak in Chapter I
+    "East Prussia" (Q103801 East Prussia): whose frontier the Niemen now is (Chapter IV)
+    "King’s College" (Q924289 King's College): “King’s College, Cambridge, November, 1919”, under the preface: Keynes’s college
+    "National Bank" (Q685918 National Bank of Belgium): “cash deposit in the National Bank of Belgium” (a note to Chapter V)
+    "Nitti" (Q367132 Francesco Saverio Nitti): “Signor Nitti, the Prime Minister” of Italy (Chapter VI): Francesco Saverio Nitti (1868–1953)
+    "Olympus" (Q70054479 Olympus): “he could write Notes from Sinai or Olympus” (Chapter III): the mountain home of the gods
+    "Treaty of Paris of 1814" (Q740724 Treaty of Paris): “the first Treaty of Paris in 1814”, which left a part of the Saar to France (Chapter IV)
+    "Treaty of Paris of 1815" (Q233688 Treaty of Paris): “the second Treaty of Paris in 1815” (Chapter IV)
+
+Skipped by the overrides: 118
+  "German" (183) → Q2677 Wilhelm II: an adjective or a people’s name: the shelf gives “European” to Europe and leaves the rest, as the other volumes do
+  "French" (62) → Q30971 French Polynesia: an adjective or a people’s name: the shelf gives “European” to Europe and leaves the rest, as the other volumes do
+  "Commission" (49) → Q2144947 Inter-Allied Reparations Commission: the Reparation Commission in most places, another in some: the shelf says which
+  "European" (49) → Q46 Europe: an adjective or a people’s name: the shelf gives “European” to Europe and leaves the rest, as the other volumes do
+  "British" (27) → Q1973 British Columbia: an adjective or a people’s name: the shelf gives “European” to Europe and leaves the rest, as the other volumes do
+  "German Government" (25) → Q159493 politics of Germany: the government that asked for the Armistice and signed: the lake’s entry is the political system of today’s Germany
+  "American" (18) → Q29468 Republican Party: an adjective or a people’s name: the shelf gives “European” to Europe and leaves the rest, as the other volumes do
+  "October" (14) → Q116476883 October: a month
+  "November" (13) → Q19075784 Besides the Autumn poets sing: a month
+  "Belgian" (12) → Q1095 Limburg: an adjective or a people’s name: the shelf gives “European” to Europe and leaves the rest, as the other volumes do
+  "Russian" (12) → Q34266 Russian Empire: an adjective or a people’s name: the shelf gives “European” to Europe and leaves the rest, as the other volumes do
+  "Besides" (7) → Q19075784 Besides the Autumn poets sing: a month
+  "Polish" (7) → Q172107 Polish–Lithuanian Commonwealth: an adjective or a people’s name: the shelf gives “European” to Europe and leaves the rest, as the other volumes do
+  "Addresses" (5) → Q655413 Address to the German Nation: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Austrian" (4) → Q131964 Austrian Empire: an adjective or a people’s name: the shelf gives “European” to Europe and leaves the rest, as the other volumes do
+  "English" (4) → Q34640 English Channel: an adjective or a people’s name: the shelf gives “European” to Europe and leaves the rest, as the other volumes do
+  "Englishmen" (4) → Q106683343 Englishmen in the Alps: an adjective or a people’s name: the shelf gives “European” to Europe and leaves the rest, as the other volumes do
+  "Serbian" (4) → Q241748 Kingdom of Serbia: an adjective or a people’s name; the lake’s entry is the country, the language or a painting
+  "Wilson" (4) → Q34296 Woodrow Wilson: a person the lake has or the run feeds by his name in full: the shelf gives him the word where it stands for him
+  "Ally" (3) → Q1115759 Ally: an ally of the war, not the village of Ally; the shelf tags the Allies and the Allied and Associated Powers
+  "Americans" (3) → Q141817 German Americans: an adjective or a people’s name: the shelf gives “European” to Europe and leaves the rest, as the other volumes do
+  "Jan" (3) → Q214321 Jan Christiaan Smuts: a month, an adjective or a piece of a longer name
+  "Mar" (3) → Q1279 Marche: a month
+  "March" (3) → Q2569076 March: a month
+  "Presbyterian" (3) → Q6674241 Presbyterian University and Theological Seminary: a word of the sentence, of a table of goods or of a title, not the namesake
+  "South" (3) → Q258 South Africa: a month, an adjective or a piece of a longer name
+  "Apr" (2) → Q42891 Krishna: a month
+  "Argentine" (2) → Q414 Argentina: an adjective or a people’s name; the lake’s entry is the country, the language or a painting
+  "Coalition Party" (2) → Q1771380 Coalition Party: Lloyd George’s Coalition of 1918 (Chapter V), not a party of Norway or of Chile
+  "Empire" (2) → Q60 New York City: a word of a longer name or of the sentence, not the namesake
+  "George" (2) → Q48438 Saint George: a person the lake has or the run feeds by his name in full: the shelf gives him the word where it stands for him
+  "Grand Duchy" (2) → Q32 Luxembourg: “The Grand Duchy” (a note to Chapter IV): Luxemburg, which the shelf gives it
+  "Guerre" (2) → Q60158 Guerrero: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Hun" (2) → Q28 Hungary: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Mandatory" (2) → Q193714 Mandatory Palestine: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Oct" (2) → Q23441 Octave Mirbeau: a month
+  "Peace Negotiations" (2) → Q17320911 Peace Negotiations between Claudius Civilis and Cerealis: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Senate" (2) → Q66096 United States Senate: the French Senate in Chapter V, the American in Chapter VII: the shelf says which
+  "Sept" (2) → Q1442 Septimius Severus: a month
+  "South American" (2) → Q18 South America: a month, an adjective or a piece of a longer name
+  "Toys" (2) → Q6168 Töysä: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Albanian" (1) → Q8748 Albanian: an adjective or a people’s name; the lake’s entry is the country, the language or a painting
+  "Almighty" (1) → Q2453974 Don Republic: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Annexes" (1) → Q43879252 Annexes in Alsace: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Associate" (1) → Q40469 Associated Press: an ally of the war, not the village of Ally; the shelf tags the Allies and the Allied and Associated Powers
+  "Aug" (1) → Q84 London: a month
+  "Austrians" (1) → Q303649 culture of Austria: an adjective or a people’s name; the lake’s entry is the country, the language or a painting
+  "Bourse" (1) → Q843874 Bourseul: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Bulgarian" (1) → Q219 Bulgaria: an adjective or a people’s name; the lake’s entry is the country, the language or a painting
+  "Catholic" (1) → Q9592 Catholic Church: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Chinese Government" (1) → Q936190 government of the People's Republic of China: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Christians" (1) → Q2415 Kristiansand Municipality: a name in the list of estimates of Germany’s wealth (a note to Chapter V), given by surname and year alone: who he was is not certain, and not the namesake
+  "Coalition" (1) → Q5137896 Coalition: Lloyd George’s Coalition of 1918 (Chapter V), not a party of Norway or of Chile
+  "College" (1) → Q189004 college: a month, an adjective or a piece of a longer name
+  "Count Brockdorff-Rantzau" (1) → Q213622 Ulrich von Brockdorff-Rantzau: the name finder’s longer form of Brockdorff-Rantzau
+  "Crazy" (1) → Q44555 Crazy Horse: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Danish" (1) → Q756617 Kingdom of Denmark: an adjective or a people’s name; the lake’s entry is the country, the language or a painting
+  "Dunkerque" (1) → Q104774040 Dunkerque: the Channel port (Chapter V): Wikidata’s item of the town is dated from its present commune of 2010, after the book
+  "Dutch" (1) → Q115148 Dutchess County: an adjective or a people’s name; the lake’s entry is the country, the language or a painting
+  "Eldorado" (1) → Q664419 Eldorado: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Fish" (1) → Q49870423 Fish: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Flax" (1) → Q1017425 Flaxweiler: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Fr" (1) → Q1794 Frankfurt: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Franco-German" (1) → Q46083 Franco-Prussian War: the Saar by its French name (M. Hervé), and an adjective: the shelf gives each its phrase, not the village in Aosta
+  "Frankfurt" (1) → Q1794 Frankfurt: among Hamburg, Magdeburg, Dresden, Stettin, Breslau and Ulm (Chapter IV): on the Oder or on the Main, the sentence does not say
+  "Gas" (1) → Q11432 gas: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Germanic" (1) → Q21200 Germanic languages: an adjective or a people’s name; the lake’s entry is the country, the language or a painting
+  "Glass" (1) → Q11469 glass: a word of the sentence, of a table of goods or of a title, not the namesake
+  "God" (1) → Q302 Jesus Christ: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Greek" (1) → Q9129 Greek: an adjective or a people’s name; the lake’s entry is the country, the language or a painting
+  "Guildhall" (1) → Q81279 Guildhall: “in the Guildhall at Cambridge” (Chapter V): Cambridge’s, not London’s
+  "Hall" (1) → Q103691 Halland County: a word of a longer name or of the sentence, not the namesake
+  "Halle" (1) → Q2814 Halle (Saale): a name in the list of estimates of Germany’s wealth (a note to Chapter V), given by surname and year alone: who he was is not certain, and not the namesake
+  "Hans David" (1) → Q76664 Jakob van Hoddis: a name in the list of estimates of Germany’s wealth (a note to Chapter V), given by surname and year alone: who he was is not certain, and not the namesake
+  "Herein" (1) → Q116958600 HEREIN LIES WHAT THE MOUNTAIN-LIONS LEFT OF MUCHABONGO. GONE TO THE HAPPY HUNTING GROUNDS, WHERE GAME IS EVER PLENTIFUL, AND THE WHITE MAN NEVER INTRUDES.: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Horses" (1) → Q27950849 Horses: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Hungarian" (1) → Q28513 Austria–Hungary: an adjective or a people’s name; the lake’s entry is the country, the language or a painting
+  "Ischchanian" (1) → Q13052362 Bakhshi Ishkhanyan: Dr. B. Ischchanian, the author of the 1911 estimate (Chapter V): the item found is of an Armenian politician and economist, and no page read says he is the same man
+  "Jute" (1) → Q123709 Dundee: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Kingdom" (1) → Q29 Spain: a word of a longer name or of the sentence, not the namesake
+  "L’Emancipation" (1) → Q47088175 L'émancipation à la Réunion - Sarda Garriga - Le 20-10-1848: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Maroi" (1) → Q666180 Maroilles: the Italian statistician Maroi (Chapter V): no item was found
+  "Marshal Foch" (1) → Q104224058 Marshal Foch: the Marshal himself, whom the run feeds by his surname, not a painting of him
+  "Mk" (1) → Q96 Mexico: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Municipal" (1) → Q8686 Shanghai: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Napoleonic" (1) → Q78994 Napoleonic Wars: a word of the sentence, of a table of goods or of a title, not the namesake
+  "North American" (1) → Q49 North America: a month, an adjective or a piece of a longer name
+  "Nov" (1) → Q408 Australia: a month
+  "Pianos" (1) → Q208114 Pianosa: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Pistorius" (1) → Q1289558 Eduard Pistorius: a name in the list of estimates of Germany’s wealth (a note to Chapter V), given by surname and year alone: who he was is not certain, and not the namesake
+  "Pities" (1) → Q462582 Pythias: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Poultry" (1) → Q104774306 Poultry: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Pyramids" (1) → Q83901315 Pyramids: a month, an adjective or a piece of a longer name
+  "Queen" (1) → Q36074 Queensland: a word of a longer name or of the sentence, not the namesake
+  "Quentin" (1) → Q182744 Saint-Quentin: a piece of “St. Quentin”
+  "Quixote" (1) → Q944201 Alonso Quijano: a piece of “Don Quixote”
+  "Richesse" (1) → Q233562 The Wealth of Nations: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Rot" (1) → Q34370 Rotterdam: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Saltpetre" (1) → Q152004 War of the Pacific: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Sartorius" (1) → Q175835 Sartorius AG: pieces of “Sartorius v. Waltershausen”
+  "Scandinavian" (1) → Q106085 North Germanic: an adjective or a people’s name; the lake’s entry is the country, the language or a painting
+  "Silesian" (1) → Q633849 Silesian Beskids: an adjective or a people’s name; the lake’s entry is the country, the language or a painting
+  "Southern" (1) → Q1472347 Southern Illinois University Carbondale: a word of a longer name or of the sentence, not the namesake
+  "Soviet" (1) → Q2184 Russian Soviet Federative Socialist Republic: a word of the sentence, of a table of goods or of a title, not the namesake
+  "St" (1) → Q656 Saint Petersburg: a piece of “St. Quentin”
+  "Swedish" (1) → Q34 Sweden: an adjective or a people’s name; the lake’s entry is the country, the language or a painting
+  "Swedish Press" (1) → Q7654820 Swedish Press Council: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Turkish" (1) → Q12560 Ottoman Empire: an adjective or a people’s name; the lake’s entry is the country, the language or a painting
+  "Turks" (1) → Q20531759 Turks: an adjective or a people’s name; the lake’s entry is the country, the language or a painting
+  "University" (1) → Q3918 university: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Valley" (1) → Q16556 Phoenix: a month, an adjective or a piece of a longer name
+  "Viennese" (1) → Q1501458 Meister der Wunder von Mariazell: an adjective or a people’s name; the lake’s entry is the country, the language or a painting
+  "Waltershausen" (1) → Q506743 Waltershausen: pieces of “Sartorius v. Waltershausen”
+  "Western" (1) → Q3206 Western Australia: a word of a longer name or of the sentence, not the namesake
+  "Western Galicia" (1) → Q132705777 Western Galician Conservators Circle: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Westminster I" (1) → Q119859737 Westminster in the Moonlight: a word of the sentence, of a table of goods or of a title, not the namesake
+  "Westphalian" (1) → Q153943 Kingdom of Westphalia: an adjective or a people’s name; the lake’s entry is the country, the language or a painting
+  "York" (1) → Q42462 York: a piece of “New York” with a note’s mark between
+
+Unresolved: 282
+  "Germans" (23): no candidate fits: Q2429732 Germansweek (undated and little known (11 sitelinks): a namesake); Q779169 Germans Abroad (undated and little known (3 sitelinks): a namesake); Q265891 Germansen River (undated and little known (5 sitelinks): a namesake)
+        c03-p02: …urse of the Peace Conference proper with the [Germans] themselves. These tactics were justified by …
+  "Associated Powers" (15): Wikidata has no item of that name
+        c03-p36: …ween that State and the Principal Allied and [Associated Powers]; she agrees that this independence shall be …
+  "Reparation Chapter" (15): Wikidata has no item of that name
+        c04-p18: …ng, however, for the next my comments on the [Reparation Chapter] and on Germany’s capacity to meet the paymen…
+  "Allied Governments" (12): Wikidata has no item of that name
+        c03-p40: … to be persuaded that the expenditure of the [Allied Governments] on pensions and separation allowances could …
+  "June" (12): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c00-p02: …entative at the Paris Peace Conference up to [June] 7, 1919; he also sat as deputy for the Chanc…
+  "Annex I" (10): no candidate fits: Q131399024 Annex I Expert Group on the United Nations Framework Convention on Climate Change (undated and little known (0 sitelinks): a namesake)
+        c05-p97: …air, and in general all damage as defined in [Annex I]. hereto.”[104] The words italicized being pr…
+  "July" (10): no candidate fits: Q16183076 July (first dated 1980, after 1920)
+        c04-p09: … at Baltimore on April 6; at Mount Vernon on [July] 4; and at New York on September 27, the last…
+  "Italian" (9): no candidate fits: Q38 Italy (first dated 1946, after 1920); Q214195 Italian National Institute of Statistics (first dated 1926, after 1920)
+        c03-p29: …ts in the program of his French, British, or [Italian] colleague, as the case might be, of which he…
+  "Peace Treaty" (9): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p08: …many questions requiring a settlement in the [Peace Treaty] are not touched on, nevertheless, there are …
+  "September" (9): no candidate fits: Q230066 Petra Marklund (first dated 1984, after 1920); Q150812 1939 Invasion of Poland (first dated 1939, after 1920)
+        c04-p09: …t Mount Vernon on July 4; and at New York on [September] 27, the last of these being specially referr…
+  "Associated Governments" (8): Wikidata has no item of that name
+        c04-p04: …rms of such a character as to “ensure to the [Associated Governments] the unrestricted power to safeguard and enfo…
+  "Council of Four" (7): no candidate fits: Q1431729 Council of Four Lands (undated and little known (11 sitelinks): a namesake); Q100285747 Council of the Governor General of India (undated and little known (0 sitelinks): a namesake); Q112240272 council of four persons (undated and little known (0 sitelinks): a namesake)
+        c03-p04: …au was by far the most eminent member of the [Council of Four], and he had taken the measure of his colleag…
+  "December" (7): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p76: On [December] 6, the Prime Minister issued a statement of …
+  "February" (7): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p09: …t are four in number,—before the Congress on [February] 11; at Baltimore on April 6; at Mount Vernon…
+  "Peace Conference" (7): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p42: It was the task of the [Peace Conference] to honor engagements and to satisfy justice;…
+  "Annex II" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-n121: [112] This is the effect of Para. 12 (c) of [Annex II]. of the Reparation Chapter, leaving minor co…
+  "Armistice Terms" (6): Wikidata has no item of that name
+        c04-p03: …sapprehension. Many persons believe that the [Armistice Terms] constituted the first Contract concluded bet…
+  "Associated Power" (6): Wikidata has no item of that name
+        c04-p46: …of claims by the nationals of such Allied or [Associated Power] with regard to their property, rights, and i…
+  "French Government" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p36: … in Alsace-Lorraine, except in so far as the [French Government] may choose to grant exceptions.[18] This is …
+  "April" (5): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1920); Q2858967 April (first dated 1996, after 1920)
+        c04-p09: …the Congress on February 11; at Baltimore on [April] 6; at Mount Vernon on July 4; and at New Yor…
+  "Armies of Occupation" (5): Wikidata has no item of that name
+        c05-p117: …, this sum is to include the expenses of the [Armies of Occupation] since the Armistice (a large charge of the o…
+  "Frenchmen" (5): no candidate fits: Q122551250 Frenchmens Estates (undated and little known (0 sitelinks): a namesake)
+        c03-p08: …ance; and one disillusion—mankind, including [Frenchmen], and his colleagues not least. His principle…
+  "January" (5): no candidate fits: Q223786 January Jones (first dated 1978, after 1920); Q117454349 January (undated and little known (0 sitelinks): a namesake)
+        c04-p04: …ress to the Congress of the United States on [January] 8, 1918 (the Fourteen Points), and the princ…
+  "Treaty of Peace" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p01: …the economic and financial provisions of the [Treaty of Peace] with Germany. But it will be easier to appre…
+  "Central Empires" (4): Wikidata has no item of that name
+        c02-p25: …ope as a whole, and were not peculiar to the [Central Empires]. But all of what follows was common to the w…
+  "Commissions" (4): no candidate fits: Q106351603 Commissions of Assize in County Palatine of Lancaster Act 1855 (undated and little known (0 sitelinks): a namesake)
+        c04-p152: …ommissions.[69] The ultimate powers of these [Commissions] are to be determined by “a General Conventio…
+  "Englishman" (4): no candidate fits: Q5378706 Englishman River (undated and little known (7 sitelinks): a namesake); Q5378707 Englishman River (undated and little known (3 sitelinks): a namesake); Q28736310 Englishman (undated and little known (0 sitelinks): a namesake)
+        c01-p04: …n psychic and economic bonds. At any rate an [Englishman] who took part in the Conference of Paris and…
+  "General Election" (4): no candidate fits: Q3042701 1918 United Kingdom general election (undated and little known (16 sitelinks): a namesake); Q25052149 2017 United Kingdom general election (first dated 2017, after 1920); Q30173038 2019 United Kingdom general election (first dated 2019, after 1920)
+        c05-p70: …f his influence and his authority, decreed a [General Election]. It was widely recognized at the time as an …
+  "German Delegation" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p119: …facilities for purchasing their produce. The [German Delegation] made strong efforts to secure the inclusion …
+  "Governments of Europe" (4): Wikidata has no item of that name
+        c06-p16: …ness the same malpractices. But further, the [Governments of Europe], being many of them at this moment reckless …
+  "Members of the League" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p18: …m time to time advise the reconsideration by [Members of the League] of treaties which have become inapplicable a…
+  "Separation Allowances" (4): Wikidata has no item of that name
+        c05-p103: … In fact the case for including Pensions and [Separation Allowances] largely depends on exploiting the rather arb…
+  "South-Eastern Europe" (4): no candidate fits: Q7565276 South-Eastern European Digitization Initiative, SEEDI (undated and little known (1 sitelinks): a namesake)
+        c04-p110: …ing prevalent. Nowadays money in Central and [South-Eastern Europe] is seldom a true measure of value in exchang…
+  "Assembly" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p18: “The [Assembly] may from time to time advise the reconsidera…
+  "Associated States" (3): Wikidata has no item of that name
+        c04-p67: …character “operating in any of the Allied or [Associated States], or in Austria, Hungary, Bulgaria or Turkey,…
+  "Belgian Government" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-n29: …mbarrassment and great potential loss to the [Belgian Government], inasmuch as on their recovery of the countr…
+  "Cmd" (3): no candidate fits: Q5142759 Coleg Meirion-Dwyfor (undated and little known (2 sitelinks): a namesake); Q752877 William Riker (first dated 2335, after 1919); Q5059762 Center for Media and Democracy (first dated 1993, after 1919)
+        c05-n118: …ess in respect of Reparation. A White Paper ([Cmd]. 240) has, however, been issued, in which is…
+  "Committee" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p74: …ies of the case: “We have appointed a strong [Committee] of experts, representing every shade of opin…
+  "Council of Ten" (3): no candidate fits: Q123156441 council of Tendring District Council (undated and little known (0 sitelinks): a namesake)
+        c03-p26: …Council of Four, who, by the break-up of the [Council of Ten], completed the isolation which the President…
+  "Empires" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p17: …ed millions of people lived within the three [Empires] of Russia, Germany, and Austria-Hungary. The…
+  "European Allies" (3): Wikidata has no item of that name
+        c07-p61: …with the intense popular feeling amongst the [European Allies] on the question of indemnities,—a feeling wh…
+  "Finance Ministers" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p107: …ctations as to Reparation receipts, by which [Finance Ministers] have deceived their publics, will be heard o…
+  "Percentage" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-v193: …                                 | Amount: | [Percentage] of German Exports, 1913                     …
+  "Public Trustees" (3): Wikidata has no item of that name
+        c04-p46: …e large properties now within the custody of [Public Trustees] and similar officials in the Allied countrie…
+  "Revision of the Treaty" (3): Wikidata has no item of that name
+        c07-p10: 1. The [Revision of the Treaty].
+  "Addresses of the President" (2): Wikidata has no item of that name
+        c04-p07: …f the peace are to be in accordance with the [Addresses of the President], and the purpose of the Peace Conference is …
+  "Allied Government" (2): Wikidata has no item of that name
+        c04-p30: …vernment, are also injuriously affected. The [Allied Government] exercising authority in any former German co…
+  "Annex V" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p85: …lds of her northern Provinces. In para. 2 of [Annex V]. to the Reparation Chapter, “Germany underta…
+  "Article of the Treaty" (2): Wikidata has no item of that name
+        c04-n142: …e corresponding privileges which, under this [Article of the Treaty], they would have been forced to give to Alli…
+  "Austrian Treaty" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p235: …, analogous articles mutatis mudandis in the [Austrian Treaty][135] and in the Bulgarian Treaty.[136]
+  "British Prime Minister" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p21: … every one immediately round him? To see the [British Prime Minister] watching the company, with six or seven sens…
+  "By United" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-v47: …--+-----------+---------- Loans to         | [By United]  | By United  | By France | Total           …
+  "Capitalist System" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p27: … lay, in fact, the main justification of the [Capitalist System]. If the rich had spent their new wealth on t…
+  "Chancellor of the Exchequer" (2): no candidate fits: Q106156722 Chancellor of the Exchequer (Ireland) Act 1823 (undated and little known (0 sitelinks): a namesake)
+        c00-p02: … June 7, 1919; he also sat as deputy for the [Chancellor of the Exchequer] on the Supreme Economic Council. He resigned…
+  "Chapters IV" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p01: In [Chapters IV]. and V. I shall study in some detail the eco…
+  "Danish Government" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-n178: …Art. 114) leaves it very dubious how far the [Danish Government] is under an obligation to make payments to t…
+  "Egyptian Government" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p61: …le 150 ordinary liberties are withdrawn, the [Egyptian Government] being accorded “complete liberty of action i…
+  "Europeans" (2): no candidate fits: Q1276239 Europeans United for Democracy (first dated 2005, after 1920); Q110723730 Europeans Throughout The World (first dated 1984, after 1920)
+        c03-p25: …ptable. The President’s slowness amongst the [Europeans] was noteworthy. He could not, all in a minut…
+  "Final Note" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-n81: …ncessions accorded to Germany in the Allies’ [Final Note], and one for which Mr. Lloyd George, who nev…
+  "Financial Clauses" (2): Wikidata has no item of that name
+        c04-p50: …in other countries. Under Article 260 of the [Financial Clauses] it is provided that the Reparation Commissio…
+  "French Chamber" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p49: …9. A speech delivered by M. Klotz before the [French Chamber] six months later (Sept. 5, 1919) was less ex…
+  "German Governments" (2): Wikidata has no item of that name
+        c05-n29: …l certainly be desirable for the Belgian and [German Governments] to come to some arrangement as to its dispos…
+  "German Imports" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-v194: …                   | Amount: | Percentage of [German Imports], 1913                     | Million | Total …
+  "Governments of the Allied Powers" (2): Wikidata has no item of that name
+        c04-p04: …communicated the above correspondence to the [Governments of the Allied Powers] “with the suggestion that, if these Governme…
+  "Great Powers" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p14: …e part of a solemn contract to which all the [Great Powers] of the world had put their signature. But it…
+  "Inter-Ally War Debt" (2): Wikidata has no item of that name
+        c07-p78: … had been established by the cancellation of [Inter-Ally War Debt], should be lent and should be borrowed with …
+  "International Commissions" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p151: …is principle has long been recognized in the [International Commissions] which regulate the Rhine and the Danube. But…
+  "Japanese" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p166: …ities which have not been sequestered, a few [Japanese] perhaps, and a more substantial value of fir…
+  "Moreover" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-n229: …ring of the standard of life acts both ways. [Moreover], we are without experience of the psychology…
+  "States of Europe" (2): Wikidata has no item of that name
+        c05-p90: …urn for help to the United States to put the [States of Europe], including Germany, on to their feet again. …
+  "Supreme Council of the Allies" (2): Wikidata has no item of that name
+        c04-p115: …thods of transport. The establishment by the [Supreme Council of the Allies] in August, 1919, of a European Coal Commissi…
+  "Terms of Peace" (2): Wikidata has no item of that name
+        c00-p02: …ned of substantial modification in the draft [Terms of Peace]. The grounds of his objection to the Treaty,…
+  "Total Imports" (2): Wikidata has no item of that name
+        c05-v194: …mports, 1913                     | Million | [Total Imports]                                          | D…
+  "Treaty of Paris" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p77: …s in all. When, on the occasion of the first [Treaty of Paris] in 1814, a small portion of the territory no…
+  "War Cabinet" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p71: …icapped by the lack of an effective cry. The [War Cabinet] was demanding a further lease of authority o…
+  "White Paper" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-n139: …ered for the present has been published as a [White Paper] [Cd. 222]. The supreme authority is to be in…
+  "Accompany" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-n47: …f three years are only beginning to walk.... [Accompany] me to a school in the Erzgebirge. You think …
+  "ACCORDING TO DESTINATION AND ORIGIN" (1): Wikidata has no item of that name
+        c05-p204: GERMAN TRADE (1913) [ACCORDING TO DESTINATION AND ORIGIN].
+  "Address of September" (1): Wikidata has no item of that name
+        c04-p04: …n his subsequent Addresses, particularly the [Address of September] 27, and that it is ready to discuss the deta…
+  "Agreement of Brussels" (1): Wikidata has no item of that name
+        c05-n148: …arch 4–5, 1919) were at last followed by the [Agreement of Brussels] (March 14, 1919). The unwillingness of the G…
+  "All the European Allies" (1): Wikidata has no item of that name
+        c05-p76: …ificant emphasis on the word European, that “[All the European Allies] have accepted the principle that the Central…
+  "Allied Armies" (1): no candidate fits: Q4732545 Allied Armies in Italy (undated and little known (2 sitelinks): a namesake)
+        c05-p110: … the casualties in each class of the various [Allied Armies]. None of these figures are available in deta…
+  "Allied Ministers" (1): Wikidata has no item of that name
+        c04-p105: …tribution of 40,000,000 tons annually. Those [Allied Ministers], who have told their peoples that she can, h…
+  "Allied Powers" (1): no candidate fits: Q4732587 Allied Powers (Maritime Courts) Act 1941 (undated and little known (2 sitelinks): a namesake); Q117766286 Allied Powers (War Service) Act 1942 (undated and little known (0 sitelinks): a namesake)
+        c05-p64: …tion of the pre-Armistice engagements of the [Allied Powers] which is adopted above, would assuredly be f…
+  "Allied States" (1): Wikidata has no item of that name
+        c05-n217: … greater than the total war debts of all the [Allied States]. Why should not some portion of this wealth …
+  "Allied Treasuries" (1): Wikidata has no item of that name
+        c07-p53: …een the British, the American, and the other [Allied Treasuries], I believe this to be an act of generosity f…
+  "Alsace-Lorrainers" (1): Wikidata has no item of that name
+        c05-n165: …deduction for securities in the ownership of [Alsace-Lorrainers] and others who have now ceased to be German …
+  "Alsatians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-n79: …the coup de force which detached from us our [Alsatians] and Lorrainers. But if less brutal, it is mo…
+  "American Commission of Relief" (1): Wikidata has no item of that name
+        c07-p53: …919 through the agency of Mr. Hoover and the [American Commission of Relief]. Never was a nobler work of disinterested go…
+  "American Treasury" (1): Wikidata has no item of that name
+        c07-p57: …which the British Treasury borrowed from the [American Treasury], after the latter came into the war, were ap…
+  "Annex III" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p159: …survey of the Treaty are now familiar. Under [Annex III]. of the Reparation Chapter Germany is to ced…
+  "Annex VII" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p177: …he German submarine cables transferred under [Annex VII]. of the Reparation Chapter.
+  "Annuaire Statistique" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p39: The [Annuaire Statistique] de la France, 1917, values the entire house …
+  "April-June" (1): no candidate fits: Q131179409 April June (undated and little known (0 sitelinks): a namesake)
+        c07-v04: …r.  1919     547,890     245,610     302,280 [April-June] 1919     557,015     312,315     244,700 Jul…
+  "Arbeiter Zeitung of Vienna" (1): Wikidata has no item of that name
+        c06-n46: …cts of that State’s desperate situation. The [Arbeiter Zeitung of Vienna] on June 4, 1919, commented on them as follow…
+  "Armistice Convention" (1): Wikidata has no item of that name
+        c05-p266: …e territorial integrity corresponding to the [Armistice Convention],[140] that she shall keep her colonial posse…
+  "Article V" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p20: …indeed two disastrous blots on the Covenant,—[Article V]., which prescribes unanimity, and the much-c…
+  "Article X" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p20: …rescribes unanimity, and the much-criticized [Article X]., by which “The Members of the League undert…
+  "Article XIX" (1): Wikidata has no item of that name
+        c07-p17: …m it? The relevant passage is to be found in [Article XIX]. of the Covenant, which runs as follows:
+  "Articles XI" (1): Wikidata has no item of that name
+        c07-p21: …a powerful instrument of peace, and which in [Articles XI].-XVII.[159] has already accomplished a great…
+  "Assembly of the League" (1): no candidate fits: Q123743055 League of Nations assembly (undated and little known (2 sitelinks): a namesake)
+        c07-p19: …t to put the business through. Even when the [Assembly of the League] is unanimous it can only “advise” reconsider…
+  "Associated Powers the Report of the German Economic Commission" (1): Wikidata has no item of that name
+        c06-p05: …ed to the Peace Conference of the Allied and [Associated Powers the Report of the German Economic Commission] charged with the study of the effect of the …
+  "Austrian Ministry of Finance" (1): Wikidata has no item of that name
+        c05-p161: …rds (ii.)—according to a census taken by the [Austrian Ministry of Finance] on the 31st December, 1912, the nominal valu…
+  "Austro-Hungarian Bank" (1): no candidate fits: Q19606622 Bank on Obala (undated and little known (4 sitelinks): a namesake)
+        c05-p253: 11. The Commission will liquidate the [Austro-Hungarian Bank], and will supervise the withdrawal and repla…
+  "Bankers" (1): no candidate fits: Q4856261 Bankers (first dated 1939, after 1920); Q140452857 Bankers Research Institute (undated and little known (0 sitelinks): a namesake)
+        c07-p65: … to those which it is still hoped to borrow. [Bankers] are used to this system, and believe it to b…
+  "Belgian Belief" (1): Wikidata has no item of that name
+        c05-p19: …l demands on this ground.[79] As the cost of [Belgian Belief] under (g), as well as her general war costs,…
+  "Belgian Customs Union" (1): Wikidata has no item of that name
+        c04-n134: …ther Luxemburg should join the French or the [Belgian Customs Union], which decided by a substantial majority in …
+  "Belgian Governments" (1): Wikidata has no item of that name
+        c05-p145: …er, more particularly because the French and [Belgian Governments], being holders of a very large volume of mar…
+  "Belgians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-n30: … for example, the profits and earnings which [Belgians] might reasonably have expected to earn if th…
+  "Bolshevist" (1): no candidate fits: Q112240388 Bolshevistic party festivity 1930 (undated and little known (0 sitelinks): a namesake)
+        c06-p16: …ised, from necessity or incompetence, what a [Bolshevist] might have done from design. Even now, when …
+  "Books" (1): no candidate fits: Q284115 Apple Books (first dated 2010, after 1920)
+        c05-v193: … goods                  |   21.35 |      0.9 [Books], maps, and music                   |   18.55…
+  "British Ministry of Munitions" (1): Wikidata has no item of that name
+        c04-n123: [54] In April, 1919, the [British Ministry of Munitions] despatched an expert Commission to examine t…
+  "British National Debt" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p84: …-Christ and the assumption by Germany of the [British National Debt].
+  "British Press" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p29: …The almost unanimous voice of the French and [British Press] could be anticipated. Thus, if he threw down…
+  "Budget Commission of the Chamber" (1): Wikidata has no item of that name
+        c05-p46: …heless, M. Dubois, speaking on behalf of the [Budget Commission of the Chamber], has given the figure of $13,000,000,000 (65…
+  "Bulgarian Inter-Ally Commission" (1): Wikidata has no item of that name
+        c05-n237: …with its seat at Sofia. In some respects the [Bulgarian Inter-Ally Commission] appears to have powers and authority indepen…
+  "Bunkers" (1): no candidate fits: Q139746524 Bunkers Conservation Reserve (first dated 2001, after 1920)
+        c04-v95: … Gas, water, and electricity   12,500,000  “ [Bunkers]                        6,500,000  “ House-fu…
+  "Cabinet" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p82: …d, a Committee appointed by direction of the [Cabinet] believe that it can be done.[100] Four days …
+  "Carthaginian Peace of M" (1): Wikidata has no item of that name
+        c04-p02: …he Fourteen Points of the President, and the [Carthaginian Peace of M]. Clemenceau. Yet only one of these was entit…
+  "Caught" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p30: …his fortunes the President was a lonely man. [Caught] up in the toils of the Old World, he stood i…
+  "Cd" (1): no candidate fits: Q974 Democratic Republic of the Congo (first dated 1960, after 1919); Q49762 Christian Democratic Union (first dated 1945, after 1919); Q273749 Christian Democratic Appeal (first dated 1980, after 1919)
+        c04-n139: …present has been published as a White Paper [[Cd]. 222]. The supreme authority is to be in the…
+  "Central Government" (1): no candidate fits: Q2767140 Government of India (first dated 1991, after 1920); Q111947720 Central Government Industrial Tribunal (undated and little known (2 sitelinks): a namesake)
+        c04-p100: … and it is improbable that the powers of the [Central Government] will be adequate to restore them to their fo…
+  "Chap" (1): no candidate fits: Q2361780 Chapel-en-le-Frith (undated and little known (18 sitelinks): a namesake)
+        c04-n76: [37] Part IV. Section IV. Annex, [Chap]. III.
+  "Charriaut" (1): Wikidata has no item of that name
+        c05-n45: …a Liquidation financière de la Guerre, by H. [Charriaut] and R. Hacault. The general magnitude of my …
+  "Château Villette" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p142: …es, at Spa, at Brussels, and subsequently at [Château Villette] and Versailles, between representatives of t…
+  "Clearing House" (1): no candidate fits: Q5130863 Clearing House (undated and little known (1 sitelinks): a namesake); Q5130865 Clearing House Association, LLC (undated and little known (2 sitelinks): a namesake)
+        c04-p46: …tual settlement of enemy debts by means of a [Clearing House]. Under this proposal it was hoped to avoid m…
+  "Commissions the States" (1): Wikidata has no item of that name
+        c04-p151: …gulate the Rhine and the Danube. But on such [Commissions the States] concerned should be represented more or less…
+  "Conference of Paris" (1): Wikidata has no item of that name
+        c01-p04: … any rate an Englishman who took part in the [Conference of Paris] and was during those months a member of the …
+  "Conferences of Trèves" (1): Wikidata has no item of that name
+        c05-n148: …lays in the supply of food, but the abortive [Conferences of Trèves] and Spa (January 16, February 14–16, and Mar…
+  "Congress of January" (1): Wikidata has no item of that name
+        c04-p05: …eace laid down in the President’s Address to [Congress of January] 8, 1918, and the principles of settlement en…
+  "Congressional" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p29: …an. The President’s mistaken policy over the [Congressional] election had weakened his personal position …
+  "Controversies" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p57: [Controversies] as to relative sacrifice are very barren and…
+  "Council of the Allies" (1): Wikidata has no item of that name
+        c07-p85: …f purpose is apparent in the attitude of the [Council of the Allies] at Paris towards the present Government of G…
+  "Council of the League" (1): no candidate fits: Q11833355 Council of the League of Nations (undated and little known (4 sitelinks): a namesake)
+        c03-p36: …he Treaty provides that for this purpose the [Council of the League] must be unanimous.
+  "Councils of Paris" (1): Wikidata has no item of that name
+        c07-n55: …of the European situation, imported into the [Councils of Paris], when he took part in them, precisely that a…
+  "Crucifixion of Anti-Christ" (1): Wikidata has no item of that name
+        c05-p84: …. A vote for a Coalition candidate meant the [Crucifixion of Anti-Christ] and the assumption by Germany of the British…
+  "Custodians of Enemy Property" (1): Wikidata has no item of that name
+        c05-p154: …, have been sequestrated by Public Trustees, [Custodians of Enemy Property], and similar officials, and are not availabl…
+  "Customs Régime" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p137: One other Article affects the [Customs Régime] of Germany which, if it was applied, would b…
+  "Czecho-Slovakian" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p80: … its population is mixed Polish, German, and [Czecho-Slovakian], the precise proportions of which are disput…
+  "Darlehenskassenscheine" (1): Wikidata has no item of that name
+        c06-n24: [146] Including the [Darlehenskassenscheine] somewhat more.
+  "Decree of August" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-n151: …] This census was carried out by virtue of a [Decree of August] 23, 1918. On March 22, 1917, the German Gove…
+  "Delegates of the Allied" (1): Wikidata has no item of that name
+        c06-p05: …e doubt,” the report concludes, “whether the [Delegates of the Allied] and Associated Powers realize the inevitable…
+  "Deutsche Ueberseeische Elektrizitätsgesellschaft" (1): Wikidata has no item of that name
+        c04-p55: …man enterprise in South America known as the [Deutsche Ueberseeische Elektrizitätsgesellschaft] (the D.U.E.G.), and dispose of it to Allied …
+  "Diouritch" (1): Wikidata has no item of that name
+        c05-n58: [95] Dr. [Diouritch] in his “Economic and Statistical Survey of t…
+  "Doubling" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p211: …orable trade balance of $250,000,000 a year. [Doubling] this to allow for the rise in pre-war prices…
+  "Economic Clauses" (1): Wikidata has no item of that name
+        c04-p128: (i.) The miscellaneous [Economic Clauses] commence with a number of provisions which w…
+  "Economic Clauses of the Treaty" (1): Wikidata has no item of that name
+        c04-p164: Thus the [Economic Clauses of the Treaty] are comprehensive, and little has been overl…
+  "Election Manifesto" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p74: …f November he and Mr. Bonar Law issued their [Election Manifesto]. It contains no allusion of any kind either …
+  "Enemy Powers" (1): Wikidata has no item of that name
+        c04-p46: …hts, and interests in the territory of other [Enemy Powers],” as, for example, Turkey, Bulgaria, and Aus…
+  "Enemy Property Custodians" (1): Wikidata has no item of that name
+        c07-p29: …dated or in the hands of Public Trustees and [Enemy Property Custodians] in the Allied countries and in the United St…
+  "European Civil War" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p04: …e significance of the Peace of Paris. If the [European Civil War] is to end with France and Italy abusing thei…
+  "European Coal Commission" (1): Wikidata has no item of that name
+        c04-p115: … Council of the Allies in August, 1919, of a [European Coal Commission], consisting of delegates from Great Britain,…
+  "European Governments" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p16: …ng hatred against this class, therefore, the [European Governments] are carrying a step further the fatal proces…
+  "European States" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p53: …her wealth, immensely less than those of the [European States]. This could hardly have been otherwise. It w…
+  "Failing" (1): no candidate fits: Q139810092 Failing Forward (undated and little known (0 sitelinks): a namesake)
+        c07-p60: [Failing] such a settlement as is now proposed, the wa…
+  "Feb" (1): no candidate fits: Q2291067 Brazilian Expeditionary Force (first dated 1943, after 1919); Q40137254 Febo Cincotti (undated and little known (0 sitelinks): a namesake)
+        c04-n65: …906, and by the Franco-German Agreements, of [Feb]. 9, 1909, and Nov. 4, 1911....”
+  "Federal States" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p41: …any the total expenditure of the Empire, the [Federal States], and the Communes in 1919–20 is estimated at…
+  "Final Manifesto of Six Points" (1): Wikidata has no item of that name
+        c05-p79: …r 11 the Prime Minister had capitulated. His [Final Manifesto of Six Points] issued on that day to the electorate furnish…
+  "Finance Ministers of the Allied" (1): Wikidata has no item of that name
+        c05-p117: …ce. The clause, as it is drafted, allows the [Finance Ministers of the Allied] countries to hold out to their electorates t…
+  "Finance Ministry" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p31: … of Belgian wealth, published in 1913 by the [Finance Ministry] of Belgium, which was as follows:
+  "Firstly" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p275: This offer is subject to three conditions. “[Firstly], the German authorities will be expected, be…
+  "Food Conditions" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-n10: [145] Professor Starling’s Report on [Food Conditions] in Germany. (Cmd. 280.)
+  "Foreign Securities" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p150: (c) [Foreign Securities].—Prior to the census of foreign securities c…
+  "Franco-German Agreements" (1): Wikidata has no item of that name
+        c04-n65: …ct of Algeciras of April 7, 1906, and by the [Franco-German Agreements], of Feb. 9, 1909, and Nov. 4, 1911....”
+  "French Minister of Finance" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p49: …1919) was less excusable. In this speech the [French Minister of Finance] estimated the total French claims for damage…
+  "French Ministry of Finance" (1): Wikidata has no item of that name
+        c06-p38: …t cover much more than half this amount. The [French Ministry of Finance] have no plan or policy whatever for meeting …
+  "French Saloons of State" (1): Wikidata has no item of that name
+        c01-p04: … indeed amid the theatrical trappings of the [French Saloons of State], one could wonder if the extraordinary visag…
+  "Frenchman" (1): no candidate fits: Q21890950 Frenchman (undated and little known (1 sitelinks): a namesake); Q3087497 Frenchman Bay (undated and little known (5 sitelinks): a namesake); Q77503469 Frenchman (undated and little known (0 sitelinks): a namesake)
+        c04-p159: … Strassburg for seven years and managed by a [Frenchman] to be nominated by the new Rhine Commission.
+  "General Act of Algeciras of April" (1): Wikidata has no item of that name
+        c04-n65: …itles and privileges conferred on her by the [General Act of Algeciras of April] 7, 1906, and by the Franco-German Agreements…
+  "General Convention" (1): no candidate fits: Q9872850 General Convention of the Assemblies of God in Brazil (undated and little known (4 sitelinks): a namesake); Q4135339 General Convention of the Episcopal Church in the United States of America (undated and little known (3 sitelinks): a namesake)
+        c04-p152: …these Commissions are to be determined by “a [General Convention] drawn up by the Allied and Associated Powers…
+  "General Election of December" (1): Wikidata has no item of that name
+        c05-p90: …ding Germany, on to their feet again. If the [General Election of December], 1918, had been fought on lines of prudent g…
+  "German Counter-Proposals" (1): Wikidata has no item of that name
+        c05-p264: V. The [German Counter-Proposals]
+  "German Exports" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-v193: …                   | Amount: | Percentage of [German Exports], 1913                     | Million | Total …
+  "German Indemnity" (1): Wikidata has no item of that name
+        c05-p92: … them listen to reason on the subject of the [German Indemnity], unless one could at the same time point out…
+  "German Note of October" (1): Wikidata has no item of that name
+        c04-p03: …ry, of the negotiations which began with the [German Note of October] 5, 1918, and concluded with President Wilson…
+  "German Rhine" (1): Wikidata has no item of that name
+        c04-p159: …75] Finally the administration of the purely [German Rhine] port of Kehl lying on the eastern bank of th…
+  "German Settlement" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-n10: …those which have no special relevance to the [German Settlement]. The second of the Fourteen Points, which re…
+  "German State" (1): no candidate fits: Q2325024 German state church law (undated and little known (1 sitelinks): a namesake); Q2283759 German State Party (first dated 1930, after 1920)
+        c04-p80: …uctive blow at the economic structure of the [German State].[41]
+  "German States" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-n66: …ssions in Egypt of the German Empire and the [German States] pass to the Egyptian Government without paym…
+  "German Stock Exchanges" (1): Wikidata has no item of that name
+        c05-p150: …s the admission of foreign securities to the [German Stock Exchanges], the receipts of the stamp duties, consular …
+  "GERMAN TRADE" (1): no candidate fits: Q586581 Confederation of German Trade Unions (first dated 1949, after 1920)
+        c05-p204: [GERMAN TRADE] (1913) ACCORDING TO DESTINATION AND ORIGIN.
+  "German Treaty" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p09: … repetitions, which are most relevant to the [German Treaty]. The parts I omit add to, rather than detrac…
+  "Good Peace" (1): Wikidata has no item of that name
+        c07-n55: …other quarters also, would have given us the [Good Peace].
+  "Governments of the Allied" (1): Wikidata has no item of that name
+        c07-p45: …ss (that is to say, indebtedness between the [Governments of the Allied] and Associated countries) incurred for the p…
+  "Governments of the Principal Allied" (1): Wikidata has no item of that name
+        c05-p117: …od and raw materials as may be judged by the [Governments of the Principal Allied] and Associated Powers to be essential to ena…
+  "Hacault" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-n45: …ancière de la Guerre, by H. Charriaut and R. [Hacault]. The general magnitude of my estimate is fur…
+  "Hague Convention" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p101: …ict letter, but may be justifiable under the [Hague Convention] and involves a very small sum.
+  "Hoover Mission" (1): Wikidata has no item of that name
+        c06-n47: …e Zeitung, June 5, 1919, who accompanied the [Hoover Mission] to the Erzgebirge: “I visited large country …
+  "House of Commons" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p85: …rate, was swept out of existence.[101] A new [House of Commons] came into being, a majority of whose members…
+  "House-fuel" (1): Wikidata has no item of that name
+        c04-v95: … Bunkers                        6,500,000  “ [House-fuel], small industry   and agriculture           …
+  "Hover" (1): no candidate fits: Q5917108 Hoveringham (undated and little known (7 sitelinks): a namesake)
+        c03-v34: Fair is foul, and foul is fair, [Hover] through the fog and filthy air.
+  "Hungarians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p40: … all our recent enemies, Germans, Austrians, [Hungarians], and the rest, are children of the devil, th…
+  "If the Commission" (1): Wikidata has no item of that name
+        c05-p239: …will, however, have no voice in fixing them, [If the Commission] is to discharge adequately its numerous func…
+  "Immanent Unrecking" (1): Wikidata has no item of that name
+        c01-v06: …s these throngs now driven to demonry By the [Immanent Unrecking]. Nought remains But vindictiveness here amid…
+  "In the Peace Treaty" (1): Wikidata has no item of that name
+        c05-n21: …m on behalf of Belgium was actually included [In the Peace Treaty], and was accepted by the German representati…
+  "Income of the Chief Powers" (1): Wikidata has no item of that name
+        c05-n34: [83] “The Wealth and [Income of the Chief Powers],” by J.C. Stamp (Journal of the Royal Statis…
+  "Indemnity Policy" (1): Wikidata has no item of that name
+        c05-p82: … and laid down four principles to govern his [Indemnity Policy], of which the chief were: First, we have an …
+  "Inter-Ally Conferences" (1): Wikidata has no item of that name
+        c07-p20: …come, as any one with an experience of large [Inter-Ally Conferences] must know, an unwieldy polyglot debating soc…
+  "Internally" (1): no candidate fits: Q6047965 internally displaced persons in Iraq (undated and little known (4 sitelinks): a namesake); Q5970069 internally displaced persons in the United States (undated and little known (2 sitelinks): a namesake); Q60764566 internally displaced persons in Syria (undated and little known (2 sitelinks): a namesake)
+        c06-p04: …icient; in particular it cannot feed Itself. [Internally] the population is not evenly distributed, bu…
+  "International Loan" (1): Wikidata has no item of that name
+        c07-p70: 3. An [International Loan]
+  "Italian Press" (1): Wikidata has no item of that name
+        c04-n99: …ission has no discretion to modify this. The [Italian Press] has not failed to notice the significance of…
+  "Jesuitical" (1): Wikidata has no item of that name
+        c03-p33: …gan the weaving of that web of sophistry and [Jesuitical] exegesis that was finally to clothe with ins…
+  "Jew-baiting" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p86: … economic impossibility with no industry but [Jew-baiting]. And when Poland finds that the seductive po…
+  "Journal of Royal Statistical Society" (1): Wikidata has no item of that name
+        c05-n58: …stical Survey of the Southern Slav Nations” ([Journal of Royal Statistical Society], May, 1919), quotes some extraordinary figur…
+  "Journal of the Royal Statistical Society" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-n34: … Income of the Chief Powers,” by J.C. Stamp ([Journal of the Royal Statistical Society], July, 1919).
+  "Judgment Day" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p99: …time than it ever will again between now and [Judgment Day]. For substance we must turn to Annex I.
+  "July-Aug" (1): no candidate fits: Q28071521 July August Productions (first dated 2004, after 1920)
+        c06-v36: …une 1919     331,035      69,250     261,785 [July-Aug]. 1919     223,535      84,515     139,020
+  "July-Sept" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-v04: …une 1919     557,015     312,315     244,700 [July-Sept]. 1919     679,635     344,315     335,320
+  "La Liquidation" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-n45: …pressions of opinion, forming chapter iv. of [La Liquidation] financière de la Guerre, by H. Charriaut and…
+  "La Victorie" (1): Wikidata has no item of that name
+        c04-n79: …hmen of them in fifteen years?” (M. Hervé in [La Victorie], May 31, 1919).
+  "Lastly" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-n58: …n and young people are estimated at 200,000. [Lastly], during over three years of enemy occupation…
+  "Lorrainers" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-n79: …rce which detached from us our Alsatians and [Lorrainers]. But if less brutal, it is more hypocritical…
+  "Mandated States" (1): Wikidata has no item of that name
+        c07-p35: …ustro-Hungarian and Turkish Empires, and the [Mandated States] should be compelled to adhere to this Union …
+  "Mark-paper" (1): no candidate fits: Q6769151 Mark Papermaster (first dated 1961, after 1919)
+        c05-n20: [78] [Mark-paper] or mark-credits owned in ex-occupied territo…
+  "Medical Faculties of Holland" (1): Wikidata has no item of that name
+        c06-n47: …. The Commission of Doctors appointed by the [Medical Faculties of Holland], Sweden, and Norway to examine the condition…
+  "Mercantile Marine" (1): no candidate fits: Q106328583 Mercantile Marine Act 1850 (undated and little known (0 sitelinks): a namesake); Q106345679 Mercantile Marine Act Amendment Act 1851 (undated and little known (0 sitelinks): a namesake)
+        c05-n148: … transfer to them of the greater part of the [Mercantile Marine], to be operated by them for the purpose of s…
+  "Minister of Industrial Reconstruction" (1): Wikidata has no item of that name
+        c05-p46: …s of public monuments.” And M. Loucheur, the [Minister of Industrial Reconstruction], stated before the Senate on the 17th Februa…
+  "Ministers of Finance" (1): Wikidata has no item of that name
+        c05-p91: …emy was not practicable, the position of the [Ministers of Finance] of France and Italy became untenable.
+  "Mittel-Europa" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p40: …towards realizing the former German dream of [Mittel-Europa]. If other countries were so foolish as to re…
+  "National Debt" (1): no candidate fits: Q100161480 National Debt Act 1972 (undated and little known (1 sitelinks): a namesake); Q100161483 National Debt Commissioners Act 1818 (undated and little known (0 sitelinks): a namesake); Q100161486 National Debt Reduction Act 1823 (undated and little known (0 sitelinks): a namesake)
+        c06-p40: …ne-fifth of the imports from abroad. (4) The [National Debt] is increasing by about a milliard lire per m…
+  "Nonconformist" (1): no candidate fits: Q76518655 Nonconformist registers of Wales (undated and little known (0 sitelinks): a namesake); Q77209466 Nonconformist statistics in wales and Monmouthshire : examined, (undated and little known (0 sitelinks): a namesake); Q106255878 Nonconformists Chapels Act 1844 (undated and little known (0 sitelinks): a namesake)
+        c03-p23: …d was illuminating. The President was like a [Nonconformist] minister, perhaps a Presbyterian. His though…
+  "Northern Neutrals" (1): Wikidata has no item of that name
+        c07-p34: …States of Central and Eastern Europe, of the [Northern Neutrals], and of Switzerland. Its authority should be…
+  "Nought" (1): no candidate fits: Q7063819 Noughts & Crosses (dated 2001, after 1920); Q3055173 Noughts & Crosses (dated 2001, after 1920); Q28471548 Nought and crosses, series 2, no. 4 (first dated 1976, after 1920)
+        c01-v06: …driven to demonry By the Immanent Unrecking. [Nought] remains But vindictiveness here amid the str…
+  "Nowadays" (1): no candidate fits: Q119442126 Nowadays I Know What to Do When I Greet Beauty (first dated 2001, after 1920)
+        c04-p110: … international barter is becoming prevalent. [Nowadays] money in Central and South-Eastern Europe is…
+  "Paris Conference" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p24: …commonly believed at the commencement of the [Paris Conference] that the President had thought out, with the…
+  "Paris Press" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p30: …is arrival in Europe was already dimmed; the [Paris Press] jeered at him openly; his political opponent…
+  "Peace Conference of the Allied" (1): Wikidata has no item of that name
+        c06-p05: …9, Count Brockdorff-Rantzau addressed to the [Peace Conference of the Allied] and Associated Powers the Report of the Germ…
+  "Peace of Paris" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p04: …his lies the destructive significance of the [Peace of Paris]. If the European Civil War is to end with Fr…
+  "Peace of the World" (1): Wikidata has no item of that name
+        c07-p40: …he future of international relations and the [Peace of the World]. If we take the view that for at least a gen…
+  "Peace of Versailles" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p09: …ss a program, for those who believe that the [Peace of Versailles] cannot stand, under the following heads:
+  "Petroleum" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-v194: …                  |   23.50 |      0.9       [Petroleum]                          |   17.45 |      0.…
+  "Polish Customs" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p37: …ty, but includes this “Free” City within the [Polish Customs] frontier, entrusts to Poland the control of …
+  "Polish Diet" (1): Wikidata has no item of that name
+        c06-n42: …Bilinski made his financial statement to the [Polish Diet]. He estimated his expenditure for the next n…
+  "Polish Government" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p37: …r and railway system, and provides that “the [Polish Government] shall undertake the conduct of the foreign r…
+  "Polish State" (1): no candidate fits: Q11821686 Polish State Police (undated and little known (3 sitelinks): a namesake); Q2892963 Teatr Żydowski im. Ester Rachel Kamińskiej (first dated 1950, after 1919)
+        c04-n81: …, the bankruptcy and incompetence of the new [Polish State] might deter those who were disposed to vote …
+  "Political Correspondent" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p77: …eals with the issues of to-day,” wrote their [Political Correspondent], “who adopts Mr. Barnes’s phrase about ‘hang…
+  "Political Economy" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p03: …h deep-seated melancholy the founders of our [Political Economy]. Before the eighteenth century mankind enter…
+  "Polling Day" (1): no candidate fits: Q119400114 Polling Day at The Antelope (after Hogarth) (first dated 1984, after 1920)
+        c05-p77: But it was now little more than a week to [Polling Day], and still he had not said enough to satisfy…
+  "Porcelain" (1): no candidate fits: Q43784456 Porcelain (dated 2016, after 1920); Q7229963 Porcelain (dated 1996, after 1920)
+        c05-v193: …                        |   13.70 |      0.5 [Porcelain]                                |   12.65 |  …
+  "Powers of Continental Europe" (1): Wikidata has no item of that name
+        c04-p158: …ign jurisdiction. It is almost as though the [Powers of Continental Europe] were to be placed in a majority on the Thame…
+  "Preface" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p01: [Preface]
+  "Principal Allied" (1): Wikidata has no item of that name
+        c03-p36: …fixed in a Treaty between that State and the [Principal Allied] and Associated Powers; she agrees that this …
+  "Prussian State System" (1): Wikidata has no item of that name
+        c04-n147: …ch lines being regarded as detached from the [Prussian State System].”
+  "Psychology of Society" (1): Wikidata has no item of that name
+        c02-p26: III. The [Psychology of Society]
+  "Punishment" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-v80: “1. Trial of the Kaiser. 2. [Punishment] of those responsible for atrocities. 3. Full…
+  "Pupin" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p46: …00 (75 milliard francs),—more than double M. [Pupin]’s estimate of the entire wealth of their inh…
+  "Railways Chapter" (1): Wikidata has no item of that name
+        c05-p177: … surrendered under the Ports, Waterways, and [Railways Chapter], and the value of the German submarine cable…
+  "Relation of the Old World" (1): Wikidata has no item of that name
+        c02-p33: IV. The [Relation of the Old World] to the New
+  "Relations of Central Europe" (1): Wikidata has no item of that name
+        c07-p82: 4. The [Relations of Central Europe] to Russia
+  "René Pupin" (1): Wikidata has no item of that name
+        c05-p39: …firmed in this estimate by the opinion of M. [René Pupin], the author of the most comprehensive and sc…
+  "Reparation Chapter of the Treaty" (1): Wikidata has no item of that name
+        c05-p235: …own in Articles 233–241 and Annex II. of the [Reparation Chapter of the Treaty] with Germany. But the same Commission is to …
+  "Report of the Council of Foreign Bondholders" (1): Wikidata has no item of that name
+        c05-p161: …5,000,000, of which, according to the latest [Report of the Council of Foreign Bondholders], $162,500,000 was held by German nationals i…
+  "Resales" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p162: [Resales] and the pledging as collateral of securities…
+  "Revanche" (1): no candidate fits: Q11707366 HMS Hobart (undated and little known (2 sitelinks): a namesake)
+        c03-p10: …ion and thus the probability of a subsequent [Revanche] by Germany, made necessary yet further provi…
+  "Revue Bleue" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-n45: [89] [Revue Bleue], February 3, 1919. This is quoted in a very …
+  "Riots" (1): no candidate fits: Q139778590 Riots and Community Politics in England and Wales, 1790–1810 (undated and little known (0 sitelinks): a namesake); Q28663911 Popular uprisings in Argentina between 1969 and 1972 (first dated 1969, after 1920)
+        c07-p94: …of sudden or dramatic developments anywhere. [Riots] and revolutions there may be, but not such, …
+  "Romanians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p09: …her other troubles, has been pillaged by the [Romanians] immediately after harvest. Austria will have…
+  "Russian Bolshevism" (1): Wikidata has no item of that name
+        c06-p45: …to him on the air. As I write, the flames of [Russian Bolshevism] seem, for the moment at least, to have burnt…
+  "Russian Government" (1): no candidate fits: Q4377076 Russian government prize for science and technology (undated and little known (3 sitelinks): a namesake)
+        c05-p161: …. Waltershausen estimated her investments in [Russian Government] securities at $750,000,000. This gives a tot…
+  "Serbian Medical Authorities" (1): Wikidata has no item of that name
+        c05-n58: …tright in the European War. In addition, the [Serbian Medical Authorities] estimate that about 300,000 people have died…
+  "Settlement of Inter-Ally Indebtedness" (1): Wikidata has no item of that name
+        c07-p42: 2. The [Settlement of Inter-Ally Indebtedness]
+  "States of Central" (1): Wikidata has no item of that name
+        c07-p34: …ude representatives of Germany and the other [States of Central] and Eastern Europe, of the Northern Neutrals…
+  "Statistical Survey of the Southern Slav Nations" (1): Wikidata has no item of that name
+        c05-n58: [95] Dr. Diouritch in his “Economic and [Statistical Survey of the Southern Slav Nations]” (Journal of Royal Statistical Society, May,…
+  "Supreme Economic Council of the Allied Powers" (1): Wikidata has no item of that name
+        c01-p04: … and was during those months a member of the [Supreme Economic Council of the Allied Powers], was bound to become, for him a new experien…
+  "Supreme Economic Council of the Allies" (1): Wikidata has no item of that name
+        c05-p143: …t gold was accorded to the Reichsbank by the [Supreme Economic Council of the Allies].
+  "Term of Years" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p186: 3. Annual Payments spread over a [Term of Years]
+  "Terms of the Treaty" (1): Wikidata has no item of that name
+        c05-p67: II. The Conference and the [Terms of the Treaty]
+  "Thirdly" (1): Wikidata has no item of that name
+        c05-p275: …e unambiguous and must be precise and clear. [Thirdly], they must accept the categories and the Rep…
+  "Tiny" (1): no candidate fits: Q4116595 Tiny (undated and little known (7 sitelinks): a namesake); Q979347 Tiny Tim (first dated 1932, after 1919); Q67130262 Eva Elfie (first dated 2000, after 1919)
+        c06-n47: …these are children of seven and eight years. [Tiny] faces, with large dull eyes, overshadowed by…
+  "Today" (1): no candidate fits: Q19854632 Today (dated 1999, after 1919)
+        c06-n47: …ied of tuberculosis, in Vienna alone 12,000. [Today] we have to reckon with a number of at least …
+  "Total Exports" (1): Wikidata has no item of that name
+        c05-v193: …xports, 1913                     | Million | [Total Exports]                                          | D…
+  "Transferable Wealth" (1): Wikidata has no item of that name
+        c05-p138: 1. Immediately [Transferable Wealth]
+  "Treaty Austrian" (1): Wikidata has no item of that name
+        c05-n236: … any kind being mentioned in the text of the [Treaty Austrian] questions are to be handled by a special sec…
+  "Trial of the Kaiser" (1): Wikidata has no item of that name
+        c05-v80: “1. [Trial of the Kaiser]. 2. Punishment of those responsible for atro…
+  "Turkish External Debt" (1): Wikidata has no item of that name
+        c05-p161: …,500,000 was held by German nationals in the [Turkish External Debt]. No estimates are available to me of Germany…
+  "United Sates" (1): Wikidata has no item of that name
+        c07-p57: …ngdom has been about three times that of the [United Sates], or in proportion to capacity between seven …
+  "Upper Silesian" (1): no candidate fits: Q2010924 Upper Silesian Industrial Region (undated and little known (15 sitelinks): a namesake)
+        c04-n83: …,000 tons from Upper Silesia (out of a total [Upper Silesian] output of 43,500,000 tons), and the balance …
+  "Utopia" (1): no candidate fits: Q21042749 Utopia (undated and little known (1 sitelinks): a namesake); Q745835 Utopia (dated 2003, after 1920)
+        c02-p02: … In this economic Eldorado, in this economic [Utopia], as the earlier economists would have deemed…
+  "Utopian" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p90: …icable. There is nothing in them quixotic or [Utopian]. And they would have opened up for Europe so…
+  "Weltwirtschaftszeitung" (1): Wikidata has no item of that name
+        c05-n152: …r estimates. [C] This estimate, given in the [Weltwirtschaftszeitung] (June 13, 1919), is an estimate of the value…
+  "Western Europe the Immanent Will" (1): Wikidata has no item of that name
+        c06-p17: …e by its own hand. In the complexer world of [Western Europe the Immanent Will] may achieve its ends more subtly and bring i…
+  "White Paper of October" (1): Wikidata has no item of that name
+        c07-n46: …ment. The British figures are taken from the [White Paper of October] 23, 1919 (Cmd. 377). In any actual settlemen…

@@ -114,6 +114,8 @@ const GIBBON = {
   // Tagging decisions shared by the six volumes (see the Prince's for the form); each volume adds its own, for the
   // words whose meaning moves with the centuries the volume covers (Rome, Germany, Mahomet, Athens).
   decisions: {
+    // Come to the lake by a relation of another book's entity (16 December 2026: Heine's, Manzoni's) and not read here.
+    'Lord Byron': null, 'Walter Scott': null, Agrigentum: null,
     ...untag(...LATER_STATES, 'Spain', 'Mexico', 'Brazil', 'Canada', 'Romania'),
     // Gibbon's own day, which his text and his notes compare: France is the kingdom of 1788, Hungary the Habsburg
     // kingdom (not the republic the lake has under the bare word), the Swiss the Old Confederacy.
@@ -428,6 +430,22 @@ function bohmBawerk({ slug, title, work, era, published, edition, scan, econlib,
   };
 }
 
+// The openings of the twelve parts after the first that the edition of Burke's Reflections sets apart by a row of
+// asterisks, as the file has them up to the words that title them here (its entry's layout, below): [number, words].
+const BURKE_SECTIONS = [
+  ['II', 'On the forenoon of the fourth of November last'],
+  ['III', 'The second claim of the Revolution Society'],
+  ['IV', 'The third head of right asserted by the pulpit of the Old Jewry'],
+  ['V', 'You might, if you pleased, have profited of our example'],
+  ['VI', 'This unforced choice, this fond election of evil'],
+  ['VII', 'If this be your actual situation'],
+  ['VIII', 'The kind of anniversary sermons'],
+  ['IX', 'Why do I feel so differently from the Reverend Dr. Price'],
+  ['X', 'First I beg leave to speak of our Church Establishment'],
+  ['XI', 'This letter is grown to a great length'],
+  ['XII', 'Having concluded my few remarks on the constitution of the supreme\npower'],
+  ['XIII', 'But am I so unreasonable as to see nothing at all that deserves\ncommendation'],
+];
 export const SHELF = [
   {
     slug: 'the-prince',
@@ -1968,6 +1986,9 @@ export const SHELF = [
     // canon list, 25 November 2026: the lake's Geneva is the Republic of 1534 to 1815, its entry). "Plutarch in
     // Pyrrho" is his Life of Pyrrhus, not Pyrrho the sceptic.
     decisions: {
+      // Cynicism, which What Is Property?’s cast reaches through Diogenes (16 December 2026), given back here.
+      Cynic: 'Q485459', Cynics: 'Q485459',
+      ...at('Walter Scott', null, 'c34-p77'), // held as it stood: the lake has the novelist since the books of 16 December 2026
       ...at('Alcoran', 'Q428', 'c33-n64'), // held here: volume V's cast feeds the name since 16 December 2026
       Rome: 'Q1747689', ...untag('Pyrrho', 'Geneva'),
       // "The secession of such numbers into inactive and unproductive celibacy" (Milman, c38-n229) is no state's
@@ -7265,6 +7286,784 @@ export const SHELF = [
       PRAG: 'Q1085', GLASGOW: 'Q4093', Cairnes: 'Q324037',
     },
   },
+  /* Mill's On Liberty (London: John W. Parker, 1859), in the Walter Scott Publishing Co.'s edition with William Leonard
+     Courtney's introduction, signed "London, July 5th, 1901": Project Gutenberg eBook #34901. The words are Mill's and
+     Courtney's alone. */
+  {
+    slug: 'on-liberty',
+    title: 'On Liberty',
+    author: { name: 'John Stuart Mill', qid: 'Q50020', born: 1806, died: 1873 },
+    translator: null,
+    editors: [{ name: 'W. L. Courtney', died: 1928, role: 'introduction (1901)' }],
+    // The work: published in 1859 (Courtney's introduction says so, and that its revision was never finished). Its era
+    // runs from 1851, the year of the Maine Law it argues against and of Mill's marriage to Harriet Taylor, with whom he
+    // planned it (the introduction), to the introduction's own year.
+    work: { qid: 'Q1055881', written: 1859, published: 1859 },
+    era: [1851, 1901],
+    gutenberg: 34901,
+    published: 1901,
+    edition: 'the Walter Scott Publishing Co.’s edition, with an introduction by W. L. Courtney',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'John Stuart Mill died on 8 May 1873 and W. L. Courtney, who wrote the introduction, on 1 November 1928 (Wikidata Q50020 and '
+        + 'Q8014491; Wikisource gives the same years), so the last term in Ireland and the UK (life plus 70 years: Copyright and Related '
+        + 'Rights Act 2000, s.24; CDPA s.12) ended on 31 December 1998. The text is the Walter Scott Publishing Co.’s edition (London and '
+        + 'Felling-on-Tyne), whose title page has no year and whose introduction is dated 5 July 1901, and every work published before 1931 '
+        + 'is in the public domain in the United States. The Project Gutenberg licence allows the text to be used freely once its header, '
+        + 'footer and licence are removed (gutenberg.org/policy/license.html).',
+      checked: '2026-12-16',
+    },
+    // The position: VM's Politics course teaches Mill by this book, "John Stuart Mill, in On Liberty (1859), defended
+    // individual freedom limited only by the harm principle", in its unit on the centre (fe/learning/politics.md, "Centre ·
+    // Liberal centrism and the Third Way", "Thinkers of the centre"), and the Master Index tags him so by that unit
+    // (lake/scripts/thinkers.mjs). No other source is cited.
+    positions: [{ value: 'Centre', by: 'vm-course', source: null }],
+    // Mill's dedication to his wife, Courtney's introduction in three numbered parts, and the epigraph from Humboldt
+    // under the book's own title share chapter 0; then the five chapters, each with its title in capitals in the block
+    // after its number. The title page and the contents go (`start`, `skip`); the epigraph, which the file sets just
+    // before the half-title "ON LIBERTY.", is put just after it (`fix`), so that it stands under the book's title and not
+    // under Courtney's name. The fourteen notes, numbered through the book, are listed under "FOOTNOTES:" at each
+    // chapter's end (`notes`: 'end').
+    layout: {
+      start: /^_To the beloved and deplored memory/,
+      fix: [['The grand, leading principle, towards which every argument\nunfolded in these pages directly converges, is the absolute and\nessential importance of human development in its richest\ndiversity.--WILHELM VON HUMBOLDT: _Sphere and Duties of\nGovernment_.\n\n\n\n\nON LIBERTY.\n',
+        'ON LIBERTY.\n\nThe grand, leading principle, towards which every argument\nunfolded in these pages directly converges, is the absolute and\nessential importance of human development in its richest\ndiversity.--WILHELM VON HUMBOLDT: _Sphere and Duties of\nGovernment_.\n']],
+      skip: [{ from: /^CONTENTS\.$/, to: /^ON LIBERTY\.$/ }],
+      front: {
+        title: 'Dedication and introduction',
+        pieces: [{ heading: /^INTRODUCTION\.$/, title: 'Introduction' }, { heading: /^ON LIBERTY\.$/, title: 'On Liberty' }],
+      },
+      chapter: { heading: /^CHAPTER ([IVX]+)\.$/, title: 'next', count: 5 },
+      notes: 'end', verse: false,
+    },
+    // Tagging decisions (see the Prince's for the form).
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // The author, his father ("the elder Mill") and his wife as Courtney's introduction names them; his brother George
+      // has no entry. "Mr. Taylor's house" is her first husband's.
+      Mill: 'Q50020', 'elder Mill': 'Q271666', 'George Mill': null,
+      'Mrs. Taylor': 'Q240782', 'Mrs. John Taylor': 'Q240782', 'Mrs. Mill': 'Q240782',
+      // The book by its own title ("Mill wrote his Liberty", "the treatise on Liberty", "the tract on Liberty", "Mill's
+      // Liberty"), and the half-title over the epigraph; the "Liberty of the Will" Mill sets aside is free will, not the
+      // liberty he writes of, and the doctrine opposed to it, "Philosophical Necessity", determinism.
+      'On Liberty': 'Q1055881', ...at('Liberty', 'Q1055881', 'c00-p05', 'c00-p08#1', 'c00-p08#2', 'c00-p15', 'c00-p19#1', 'c00-p19#2', 'c00-p20#1', 'c00-p20#2'),
+      'Liberty of the Will': null, 'Philosophical Necessity': 'Q131133',
+      'Miss Harriet Martineau': 'Q234570', 'Emperor Marcus Aurelius': 'Q1430', 'Baron Wilhelm von Humboldt': 'Q77888', Bombay: 'Q1156',
+      'Walter Scott': null, // the publisher of the Life the first note cites, not the novelist
+      // Mill's other works as the introduction names them, and Carlyle's French Revolution, whose manuscript was burnt in
+      // Mill's keeping (twice; once, in Chapter I, the words are the event). "Unsettled Questions in Political Economy" is
+      // tagged whole.
+      'Political Economy': 'Q5946782', 'System of Logic': 'Q4659938', ...at('Logic', 'Q4659938', 'c00-p05#2', 'c00-p19'),
+      'Essays on Unsettled Questions in Political Economy': 'Q5399415', 'Subjection of Women': 'Q3407659',
+      ...at('French Revolution', 'Q7735255', 'c00-p05', 'c00-p09'),
+      'Philosophie Positive': 'Q3490518', 'Traité de Politique Positive': 'Q3509336', Apologia: 'Q273668',
+      'George Barnwell': 'Q7748056',
+      // People by the names the book gives them. Humboldt is Wilhelm, who wrote the Sphere and Duties of Government, never
+      // Alexander, whom the lake gives the bare surname; Bentham is Jeremy in Chapter V ("preappointed evidence") and his
+      // brother the general in the introduction; "Antoninus" and "Marcus Antoninus" are Marcus Aurelius.
+      Humboldt: 'Q77888', 'Von Humboldt': 'Q77888', 'Wilhelm von Humboldt': 'Q77888',
+      Bentham: 'Q60887', 'Sir Samuel Bentham': 'Q464168',
+      Carlyle: 'Q151403', 'Mrs. Carlyle': 'Q6152913', Grote: 'Q1364848', 'Mrs. Grote': 'Q5664138', 'Mrs. Austin': 'Q519645',
+      Roebuck: 'Q6219504', 'W. J. Fox': 'Q1755603', 'Harriet Martineau': 'Q234570', 'W. H. Smith': 'Q176472',
+      'Dr. Bain': 'Q384882', 'Dr. Garnett': 'Q718512', Comte: 'Q12718', Coleridge: 'Q82409', Michelet: 'Q310791',
+      Tennyson: 'Q173869', Guizot: 'Q157324', Hume: 'Q37160', Ricardo: 'Q160270', Egeria: 'Q582268', Sterling: 'Q6259067', 'Lord Stanley': 'Q332789',
+      Rousseau: 'Q6527', Locke: 'Q9353', Kant: 'Q9312', 'Dr. Johnson': 'Q183266', 'de Tocqueville': 'Q140694',
+      'Marcus Antoninus': 'Q1430', Antoninus: 'Q1430', Constantine: 'Q8413', Luther: 'Q9554', Calvin: 'Q37577',
+      'Charles II': 'Q122553', 'Queen Mary': 'Q82674', 'Queen Elizabeth': 'Q7207', 'Saint Paul': 'Q9200', 'St. Paul': 'Q9200',
+      Tudors: 'Q101978', Newtonian: 'Q935', Goethian: 'Q5879', Fichtean: 'Q102585', ...at('Knox', 'Q189937', 'c02-p34'),
+      // Faiths and schools by their adherents or their adjective, as the Manifesto's "Christian" is Christianity's (the
+      // Master Index's entries); the Church of Rome is the Catholic Church, "the Catholic church of the first five
+      // centuries" too; "non-Catholics" and "anti-Christian" likewise.
+      Christian: 'Q5043', Christians: 'Q5043', Protestants: 'Q23540', Catholic: 'Q9592', 'Roman Catholic': 'Q9592',
+      'Christian Church': 'Q5043', Calvinism: 'Q101849', Calvinistic: 'Q101849', Calvinists: 'Q101849', Methodists: 'Q33203',
+      Unitarian: 'Q106687', Evangelical: 'Q194253', Mahomedans: 'Q432', Mahomedan: 'Q432', Mussulmans: 'Q432',
+      Hindoos: 'Q9089', Hindoo: 'Q9089', Buddhist: 'Q748', Confucian: 'Q9581', Mormonite: 'Q747802', Mormon: 'Q747802',
+      Stoical: 'Q48235', atheists: 'Q7066', atheist: 'Q7066', Socialist: 'Q7272', 'St. Simonians': 'Q632032',
+      'laisser-faire': 'Q171990', Platonic: 'Q859', Socratic: 'Q913', Lollards: 'Q731652', Albigeois: 'Q161696', Jesuit: 'Q36380',
+      // Places and states. England in 1859 is the country, not the kingdom of 927–1707, save where Mill names it in history
+      // beside Greece and Rome and in Queen Mary's reign; "Great Britain at the time of the Commonwealth" is the island
+      // under the Commonwealth of England (1649–1660), which "Commonwealth" names there; Greece with "Rome, and England" is
+      // ancient Greece, and Rome ancient Rome, not the Republic alone. The "New England States" are New England's.
+      England: 'Q21', ...at('England', 'Q179876', 'c01-p02', 'c02-p18'),
+      'New England': 'Q18389', 'New England States': 'Q18389',
+      'Great Britain': 'Q23666', ...at('Commonwealth', 'Q330362', 'c04-p17'), ...at('Commonwealth', null, 'c00-p19'),
+      ...at('Greece', 'Q11772', 'c01-p02#1', 'c01-p02#2'), Rome: 'Q1747689', Spartans: 'Q5690', Helots: 'Q462484',
+      'Austrian empire': 'Q153136', 'Russian empire': 'Q34266', 'Roman empire': 'Q2277', 'Western Empire': 'Q42834', European: 'Q46', America: 'Q828',
+      'Western India': 'Q60140', ...at('India', 'Q60140', 'c00-p05#4'), 'India House': 'Q866804', Pekin: 'Q956', Niagara: 'Q34221',
+      Bodmin: 'Q889888', Alliance: 'Q17056522', 'Sepoy insurrection': 'Q129864',
+    },
+  },
+  /* Keynes's Economic Consequences of the Peace (London: Macmillan, December 1919), in the first American edition (New
+     York: Harcourt, Brace and Howe, 1920), whose figures are in dollars: Project Gutenberg eBook #15776. The words are
+     Keynes's alone; his preface is dated November 1919. */
+  {
+    slug: 'economic-consequences-of-the-peace',
+    title: 'The Economic Consequences of the Peace',
+    author: { name: 'John Maynard Keynes', qid: 'Q9317', born: 1883, died: 1946 },
+    translator: null,
+    // The work, written in the months after he left Paris in June 1919 and published that December. Its era runs from
+    // 1870, where his Europe before the war begins ("Before 1870", "After 1870": Chapter II), to the edition's year.
+    work: { qid: 'Q2299605', written: 1919, published: 1919 },
+    era: [1870, 1920],
+    gutenberg: 15776,
+    published: 1920,
+    edition: 'the first American edition (New York: Harcourt, Brace and Howe, 1920)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'John Maynard Keynes died on 21 April 1946 (Wikidata Q9317; Wikisource gives the same year), so the term in Ireland and the UK '
+        + '(life plus 70 years: Copyright and Related Rights Act 2000, s.24; CDPA s.12) ended on 31 December 2016. The book was '
+        + 'published in 1919 and this edition in 1920, and every work published before 1931 is in the public domain in the United States. '
+        + 'The Project Gutenberg licence allows the text to be used freely once its header, footer and licence are removed '
+        + '(gutenberg.org/policy/license.html).',
+      checked: '2026-12-16',
+    },
+    // No position: VM's Economics course teaches Keynes by the General Theory of 1936 and places neither him nor this
+    // book on the scale, the Politics course does not name it, and no source that places the book was read. So the row
+    // has no `positions` and shows "Not placed by any source yet"; `positionNone` ("No position applies") would be
+    // untrue of a book of political argument.
+    //
+    // The preface, then seven chapters, each with its title in the block after its number; the contents and the
+    // half-title go (`skip`), and so do the rows of asterisks between sections and "THE END" (`drop`). Chapters II and V
+    // keep their sections' headings ("I. Population") as paragraphs. The 168 notes are numbered through the book and
+    // listed under "FOOTNOTES:" at each chapter's end (`notes`: 'end'); five of them hold a table. Every table of figures
+    // keeps its columns (`tables`), and only the lines of verse (Hardy's Dynasts, Macbeth, Shelley's Prometheus Unbound and
+    // the line on America), the Prime Minister's six points and the five classes of exports keep their lines (`keep`).
+    layout: {
+      start: /^PREFACE$/,
+      // The file's accented letters were read in the wrong alphabet ("rÙle", "TrËves"): each word is put right, as the
+      // book prints it (Wikisource's copy of the same text reads rôle, régime, Trèves).
+      fix: [
+        ['rÙle', 'rôle', 4], ['rÈgime', 'régime', 7], ['RÈgime', 'Régime'], ['TrËves', 'Trèves', 2], ['kilomËtres', 'kilomètres', 2], [' mËtres', ' mètres'],
+        ['financiËre', 'financière'], ['HervÈ', 'Hervé'], ['RenÈ', 'René'], ['Ch‚teau', 'Château'], ['Elektrizit‰ts', 'Elektrizitäts'], ['Kˆlnische', 'Kölnische'],
+        // Hardy's speakers, on lines of their own above their speeches, go with them.
+        ['_Spirit of the Years_\n\n', '_Spirit of the Years_\n', 2], ['_Spirit of the Pities_\n\n', '_Spirit of the Pities_\n'],
+        // The headings of the three tables of trade in the notes (151, 152, 157) go with their figures, whose columns they head.
+        ['Average          $1,000      $1,000      $1,000\n\n', 'Average          $1,000      $1,000      $1,000\n', 3],
+      ],
+      skip: [{ from: /^CONTENTS$/, to: /^CHAPTER I$/ }],
+      front: { title: 'Preface', pieces: [{ heading: /^PREFACE$/, title: 'Preface' }] },
+      chapter: { heading: /^CHAPTER ([IVX]+)$/, title: 'next', count: 7 },
+      drop: [/^\*(\s+\*)+$/, /^THE END$/],
+      notes: 'end', verse: false, tables: true,
+      keep: [/^\s+_Spirit of the (Years|Pities)_$/, /^\s+Fair is foul/, /^\s+"1\. Trial of the Kaiser/, /^\s+\(1\) Iron goods/, /^\s+Remote from Europe/,
+        /^\s+In each human heart/],
+    },
+    // Tagging decisions (see the Prince's for the form). The states of 1919 are given to the polity of the day: "Germany"
+    // is the republic born on 9 November 1918 (the Weimar Republic) but where the sentence is of the Germany before or in
+    // the war (all of Chapter II, the Note exchanges of October 1918, the trade figures of 1913 …), which is the Empire;
+    // "Austria" is the republic of 12 November 1918, "Russia" the country, but the Empire in the sentences on the years
+    // before 1914. "The Treaty", "the Conference", "the President", "the Prime Minister", "the League", "the Congress"
+    // and "the Commission" each mean one thing in this book, and were read place by place for the exceptions below.
+    decisions: {
+      ...untag(...LATER_STATES, ...['Scotland', 'Republic', 'paper', 'Paper', 'telephone', 'liberty', 'Titan', 'Koch', 'Potassium', 'Phosphorus',
+        'States', 'Kingdom of Poland', 'Brussels Agreement', 'Cambridge', 'North', 'New States', 'Swiss', 'Roumanian']),
+      Germany: 'Q41304', France: 'Q70802', Italy: 'Q172579', Greece: 'Q209065', India: 'Q129286', Japan: 'Q188712', Turkey: 'Q12560', Austria: 'Q40',
+      'Austrian Republic': 'Q40', Australia: 'Q408', Norway: 'Q20', England: 'Q21', 'Great Britain': 'Q174193', Britain: 'Q174193', Holland: 'Q55',
+      Serbia: 'Q241748', Montenegro: 'Q386496', 'Jugo-Slavia': 'Q15102440', 'Serb-Croat-Slovene State': 'Q15102440', Luxemburg: 'Q32', 'Grand Duchy': 'Q32',
+      America: 'Q30', 'South America': 'Q18', 'North America': 'Q49', 'North and South America': 'Q828', 'New World': 'Q828', European: 'Q46', Continent: 'Q46',
+      'Turkish Empires': 'Q12560', 'Central Empires': 'Q152283', Saar: 'Q170361', Sarre: 'Q170361', 'Saar Basin': 'Q170361', Brandenburg: 'Q700264',
+      Breslan: 'Q1799', // "Breslan", as the edition prints it
+      ...at('Germany', 'Q43287', 'c01-p01', 'c01-p04#2', 'c02-p07#1', 'c02-p07#2', 'c02-p07#3', 'c02-n08', 'c02-p10', 'c02-p12', 'c02-p17', 'c02-p19#1',
+        'c02-p19#2', 'c02-p19#3', 'c02-p20#1', 'c02-p20#2', 'c02-p21', 'c02-p22', 'c02-p23#1', 'c02-p23#2', 'c03-p08#1', 'c03-p08#2', 'c03-p09#1', 'c03-p09#2',
+        'c03-p09#3', 'c03-p11#1', 'c04-p04#1', 'c04-p04#2', 'c04-p05#1', 'c04-p05#2', 'c04-p05#3', 'c04-p05#4', 'c04-p07#1', 'c04-p07#2', 'c04-p07#3', 'c04-n24',
+        'c04-p36#2', 'c04-n38#1', 'c04-n38#2', 'c04-n66', 'c04-n106#1', 'c04-p110#3', 'c04-p117', 'c04-n118', 'c04-p120#1', 'c04-p120#2', 'c04-p120#3',
+        'c04-p121#1', 'c04-p130#2', 'c04-n147', 'c05-p02#1', 'c05-p02#2', 'c05-n04', 'c05-p05', 'c05-p22#2', 'c05-p33', 'c05-p74#1', 'c05-p97#2', 'c05-p97#3',
+        'c05-p103', 'c05-p139', 'c05-p150', 'c05-n152#2', 'c05-p155', 'c05-p161#1', 'c05-p161#2', 'c05-p187', 'c05-p191#1', 'c05-p191#2', 'c05-p192',
+        'c05-p198#1', 'c05-p198#5', 'c05-n199', 'c05-p200#1', 'c05-p200#2', 'c05-n201', 'c05-p203', 'c05-v205#1', 'c05-v205#2', 'c05-p207#2', 'c05-p209',
+        'c05-p214#2', 'c05-p222#1', 'c05-p225#2', 'c05-p225#3', 'c05-p226#3', 'c06-p05#1', 'c06-p05#2', 'c06-p05#3', 'c06-p09', 'c07-p32#3', 'c07-p32#5',
+        'c07-p39', 'c07-p61#6'),
+      ...at('Russia', 'Q34266', 'c02-p12#1', 'c02-p12#2', 'c02-p12#3', 'c02-p17', 'c02-p20#1', 'c02-p20#2', 'c02-p22', 'c02-p23', 'c02-p37', 'c05-p161',
+        'c05-p203', 'c05-v205', 'c07-p39', 'c07-p89#1'),
+      ...at('Austria', 'Q28513', 'c06-p34', 'c06-n47'), ...at('Russian', 'Q34266', 'c04-p50'), ...at('Austro-Hungarian', 'Q28513', 'c04-p50', 'c07-p35'),
+      ...at('Egypt', 'Q11768', 'c02-p28'), ...at('America', 'Q828', 'c02-p37#1'), ...at('Poland', 'Q221457', 'c02-n13'), ...at('Cambridge', 'Q350', 'c05-p78'),
+      'King’s College, Cambridge': 'Q924289',
+      // Persons by their office or a part of their name.
+      Washington: 'Q61', 'George Washington': 'Q877351', // the ship that carried the President, both times
+      President: 'Q34296', Wilson: 'Q34296', 'Prime Minister': 'Q134982', ...at('Prime Minister', 'Q367132', 'c06-p40'), ...at('Mr. George', 'Q134982', 'c05-p85'),
+      Dubois: 'Q3261768', 'J.M. Keynes': 'Q9317',
+      // Names the book gives by a surname, an old spelling or a part, to the person, place or paper the cast feeds.
+      ...{ Hoover: 'Q35236', Klotz: 'Q179586', Lenin: 'Q1394', Schleswig: 'Q26167', Loucheur: 'Q2788498', Bismarck: 'Q8442', 'Carthaginian Peace': 'Q3888431',
+        Hughes: 'Q152666', Orlando: 'Q297793', Spartacism: 'Q156607', Barnes: 'Q746232', Bilinski: 'Q688332', Boulogne: 'Q81997', Malthus: 'Q13526',
+        'Pas de Calais': 'Q12689', Balfour: 'Q19008', Ballod: 'Q506620', 'Brockdorff-Rantzau': 'Q213622', Democratic: 'Q29552', Foch: 'Q192615', Freudian: 'Q9215',
+        Hardy: 'Q132805', Hervé: 'Q764182', 'Inter-Allied Rhineland Commission': 'Q1665901', Newcastle: 'Q1425428', Nicholas: 'Q40787',
+        'Professor Starling': 'Q739275', Republican: 'Q29468', Schmoller: 'Q62833', Siam: 'Q869', Sinai: 'Q377485', Strassburg: 'Q6602', Tardieu: 'Q346648',
+        Temps: 'Q639137', Tolstoy: 'Q7243', Times: 'Q50008', 'Dr. Stamp': 'Q3810352', 'J.C. Stamp': 'Q3810352',
+        'Arbeiter Zeitung': 'Q627083', 'Council of Foreign Bondholders': 'Q5172538', 'Liberal Party': 'Q622441', 'New York': 'Q60',
+        'Sartorius v. Waltershausen': 'Q4408811' },
+      // The war, its sides, and the treaties and conferences.
+      'European War': 'Q361', 'European Civil War': 'Q361', 'late German war': 'Q361', 'Franco-German war': 'Q46083', ...at('War', 'Q361', 'c06-p03#1', 'c06-p03#2', 'c06-p05'),
+      'Allied and Associated Powers': 'Q215669', 'Allied and Associated Governments': 'Q215669', 'Allied and Associated States': 'Q215669',
+      'Allied or Associated Power': 'Q215669', 'Allied or Associated States': 'Q215669', 'Allied Powers': 'Q215669', 'Allied Governments': 'Q215669', 'Allied Government': 'Q215669',
+      'Allied States': 'Q215669',
+      Treaty: 'Q8736', Conference: 'Q199820', 'Peace of Paris': 'Q199820', League: 'Q38130', Congress: 'Q11268', Armistice: 'Q253224', Reparation: 'Q687013',
+      'Peace Treaty': 'Q8736', 'Treaty of Peace': 'Q8736', 'Treaty of Peace with Germany': 'Q8736', 'Treaty with Germany': 'Q8736', 'Peace of Versailles': 'Q8736',
+      ...at('Treaty', null, 'c03-p36#2', 'c04-p53#2'), ...at('Treaty of Paris', 'Q740724', 'c04-p77#1'), ...at('Treaty of Paris', 'Q233688', 'c04-p77#2'),
+      ...at('Peace Treaty', 'Q192924', 'c06-n46'), ...at('Treaty', 'Q192924', 'c06-n46#2'), 'Austrian Treaty': 'Q192924', 'Bulgarian Treaty': 'Q269267',
+      'Paris Conference': 'Q199820', 'Conference of Paris': 'Q199820', 'Peace Conference': 'Q199820', 'Paris Peace Conference': 'Q199820',
+      Covenant: 'Q1769635', ...at('Blockade', 'Q2906848', 'c06-p05#1', 'c06-p05#2', 'c06-p22'), ...at('blockade', 'Q2906848', 'c04-p100', 'c06-p23'),
+      ...at('General Election', 'Q3042701', 'c05-p70', 'c05-p74', 'c05-p90', 'c07-p43'), ...at('Revolution', 'Q170306', 'c05-p187'),
+      // The Commission: the Reparation Commission, but for the other commissions by their own names.
+      Commission: 'Q2144947', 'American Commission of Relief': 'Q466663', 'Relief Commission': 'Q1780279',
+      ...untag('Allied Commission', 'Coal Commission', 'expert Commission', 'Allied Governing Commission', 'Elbe Commission', 'Oder Commission', 'Rhine Commission',
+        'Danube Commission', 'Budget Commission', 'Inter-Ally Commission of Control', 'Inter-Ally Commission', 'separate Commission',
+        'German Financial Commission', 'German Economic Commission', 'Commission of Doctors'),
+      ...at('Treasury', null, 'c07-n54#2', 'c07-p57#2', 'c07-n69#1', 'c07-n69#3', 'c07-p73'), // the American one
+      ...at('Senate', 'Q33785776', 'c05-p46'), ...at('Senate', 'Q66096', 'c07-p15'),
+      'Journal of the Royal Statistical Society': 'Q1692699', 'Journal of Royal Statistical Society': 'Q1692699',
+      ...at('Customs Union', 'Q218819', 'c04-n134'), 'Free Trade Union': 'Q200435', 'non-intervention': 'Q1203128',
+      'Marshal Foch': 'Q192615', 'Count Brockdorff-Rantzau': 'Q213622',
+      // What the name finder leaves of a longer name once its other words are linked; no item is meant by any of them.
+      ...untag('South-Eastern', 'Supreme Council', 'Councils', 'Governments of the Principal', 'Immanent Will', 'Medical Faculties', 'Mission', 'Powers of Continental',
+        'Report of the German Economic Commission'),
+    },
+  },
+  /* Proudhon's What Is Property? (Qu'est-ce que la propriété?, Paris 1840) with his second memoir, the Letter to M.
+     Blanqui (1841), in Benjamin R. Tucker's English (Princeton, Massachusetts, 1876): Project Gutenberg eBook #360. The
+     volume opens with J. A. Langlois's life of Proudhon, from the first volume of Proudhon's correspondence, and the
+     preface carries Adolphe Blanqui's letter to the author: every one of the four died more than 70 years ago. */
+  {
+    slug: 'what-is-property',
+    title: 'What Is Property?',
+    author: { name: 'Pierre-Joseph Proudhon', qid: 'Q5749', born: 1809, died: 1865 },
+    translator: { name: 'Benjamin R. Tucker', died: 1939 },
+    editors: [{ name: 'J. A. Langlois', died: 1902, role: 'the life of Proudhon' }, { name: 'Adolphe Blanqui', died: 1854, role: 'the letter in the preface' }],
+    // The work: the first memoir was published in 1840 (its dedication to the Academy of Besançon is dated 30 June 1840),
+    // the second, the Letter to M. Blanqui, is dated 1 April 1841. Its era runs from 1789, whose declarations of rights
+    // and constitutions Chapter II takes to pieces, to the translation's own year: Langlois's life, which the volume opens
+    // with, tells Proudhon's years to 1865 and was written after 1873 (it dates a daughter's death to that year).
+    work: { qid: 'Q2713465', written: 1840, published: 1840 },
+    era: [1789, 1876],
+    gutenberg: 360,
+    published: 1876,
+    edition: 'Benjamin R. Tucker’s translation (Princeton, Massachusetts, 1876), with the second memoir and J. A. Langlois’s life of Proudhon',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Pierre-Joseph Proudhon died on 19 January 1865, Adolphe Blanqui, whose letter the preface prints, on 29 January 1854, Amédée Jérôme '
+        + 'Langlois, who wrote the life, on 25 September 1902, and Benjamin R. Tucker, the translator, on 22 June 1939 (Wikidata Q5749, '
+        + 'Q365753, Q2844675 and Q505871; Wikisource or Wikipedia gives the same years), so the last term in Ireland and the UK (life plus 70 '
+        + 'years: Copyright and Related Rights Act 2000, s.24; CDPA s.12) ended on 31 December 2009. Wikisource’s copy of the translation is dated 1876, and every '
+        + 'work published before 1931 is in the public domain in the United States. The Project Gutenberg licence allows the text to be '
+        + 'used freely once its header, footer and licence are removed (gutenberg.org/policy/license.html).',
+      checked: '2026-12-16',
+    },
+    // The position: VM's Politics course teaches Proudhon by this book ("Anarchists such as Pierre-Joseph Proudhon
+    // ("Property is theft", 1840)") in its unit on the far left (fe/learning/politics.md). No other source is cited.
+    positions: [{ value: 'Far left', by: 'vm-course', source: null }],
+    // Langlois's life, the preface (the letter to the Academy of Besançon, Blanqui's answer) and the first memoir's
+    // epigraph share chapter 0; then the first memoir's five chapters, whose sections ("§ 1.", in the file "% 1."),
+    // propositions and parts are paragraphs of their own, and the second memoir as a chapter after them. The title page, the
+    // contents and the half-titles go (`start`, `drop`). The notes are numbered 1 to 75 through the book and listed
+    // under "FOOTNOTES:" at its end (`notes`: 'end'); four more the file left in their places, every one numbered 1, are
+    // here 76 to 79 (`fix`), so that no two share a number.
+    layout: {
+      start: /^P\. J\. PROUDHON: HIS LIFE AND HIS WORKS\.$/,
+      fix: [
+        // The translator's note on the life: the file left its second half in the text.
+        ['He would, however, caution readers against accepting the biographer\'s\ninterpretation of the author\'s views as in any sense authoritative;\nadvising them, rather, to await the publication of the remainder\nof Proudhon\'s writings, that they may form an opinion for\nthemselves.--Translator.\n', ''],
+        ['introducing the author to the American public.]', 'introducing the author to the American public. He would, however, caution readers against accepting the biographer\'s interpretation of the author\'s views as in any sense authoritative; advising them, rather, to await the publication of the remainder of Proudhon\'s writings, that they may form an opinion for themselves.--Translator.]'],
+        // The sections' sign; Chapters II and V have their full titles in a block under the heading.
+        ['\n% ', '\n§ ', 17],
+        ['CHAPTER II. PROPERTY CONSIDERED AS A NATURAL RIGHT\n\n     PROPERTY CONSIDERED AS A NATURAL RIGHT.--OCCUPATION AND\n     CIVIL', 'CHAPTER II. PROPERTY CONSIDERED AS A NATURAL RIGHT.--OCCUPATION AND\nCIVIL'],
+        ['CHAPTER V. PSYCHOLOGICAL EXPOSITION OF THE IDEA OF JUSTICE\n\n\n     PSYCHOLOGICAL EXPOSITION OF THE IDEA OF JUSTICE AND\n', 'CHAPTER V. PSYCHOLOGICAL EXPOSITION OF THE IDEA OF JUSTICE AND\n'],
+        // The four notes left in their places, and a mark the second memoir has not (the print has "society!").
+        ['capacity.[1]\n\n[1] In St. Simon\'s', 'capacity.[76]\n\n[76] In St. Simon\'s'], ['arithmetic.[1]\n\n[1] Fourier, having', 'arithmetic.[77]\n\n[77] Fourier, having'],
+        ['primary cause.[1] Now', 'primary cause.[78] Now'], ['\n[1] "The financial situation', '\n[78] "The financial situation'],
+        ['\n[1] "The problem of the origin of language', '\n[79] "The problem of the origin of language'], ['words by\ninstinct;[1] he', 'words by\ninstinct;[79] he'],
+        ['long-deluded society[1] know', 'long-deluded society! know'],
+        // Note 58's mark is printed as a second 59.
+        ['_wehrgeld_ [59] peculiar', '_wehrgeld_ [58] peculiar'],
+        // Verse and figures: the line from Horace on its own, the two rows in their columns, Auber's couplet in its lines.
+        ['nihil non arroget armis_," [27]\nand by', 'nihil non arroget armis_," [27]\n\nand by'],
+        ['          100 .  200 .  300 .  400 .  500.\n           3  .   6  .   9  .   12 .   15.\n', '          100 .   200 .   300 .   400 .   500.\n            3 .     6 .     9 .    12 .    15.\n'],
+        ['[Footnote 42:               _Seme le champ, proletaire; C\'est l l\'oisif\nqui recoltera_.]', '[Footnote 42: _Sème le champ, prolétaire;_\n\n_C\'est l\'oisif qui récoltera._]'],
+        // What the file's reader could not read or misread in the notes, as the print has it (Wikisource's proof-read copy of
+        // the same edition): the Greek words, the Latin of Sallust and St. Cyprian, and the proof-reader's own question.
+        ['{GREEK e ncg } examiner', 'σκεπτικος, examiner'], ['({GREEK n n f e },from which', '(ελεημοσυνη, from which'], ['{GREEK, ?n n \'},--greater', 'Πλεονεξια,--greater'],
+        ['no more,--{GREEK, \' nf g h g g."}--Michelet:Origin', 'no more,--και εμιγνυντο φιλοτητι."--Michelet: Origin'],
+        ['distant relative of the Translator.]', 'distant relative of the author.--Translator.]'], ['on{sic} such', 'on such'],
+        ['{--NOTE: what does this refer to? This is\nat bottom of pg 341 in MS} ', ''],
+        ['animal--{GREEK \' c g}--said', 'animal--ζωον λογικον και πολιτικον--said'],
+        ['Greek {GREEK m }, from {GREEK m }, Latin', 'Greek φορ, from φηρω, Latin'], ['latter from {GREEK \'i }, I play', 'latter from λαθρω, I play'], ['from {GREEK i }, Latin _lateo_', 'from ληθω, Latin _lateo_'],
+        ['{GREEK ncg }, from {GREEK ncg }, I filch', 'κλεπτης, from κλεπτω, I filch'], ['as those of {GREEK \' cg }, I cover', 'as those of καλυπτω, I cover'],
+        ['strongest, {GREEK \' eg }, and', 'strongest, αριστος, and'], ['best, {GREEK \' eg }, is', 'best, αριστος, is'], ['equality, {GREEK g e  }, seriously refutes.  It', 'equality, τον ισον, seriously refutes. It'],
+        ['and {GREEK, \' k }; hence', 'and κληροι Ουανδιλων; hence'], ['GUNIUS {???}, and FORTUNE', 'GENIUS and FORTUNE'],
+        ['auctertas', 'auctoritas'], ['lendingat interest', 'lending at interest'], ['Nov. 27,1840', 'Nov. 27, 1840'], ['put him or their\nlevel', 'put him on their\nlevel'],
+        ['_Dees hominesque', '_Deos hominesque'], ['foeneraterum, plerique patriae, sed omncsfarna atque', 'foeneratorum, plerique patriae, sed omnes fama atque'],
+        ['amisso patrimonio, libferum corpus', 'amisso patrimonio, liberum corpus'], ['divina prouratione contempta', 'divina procuratione contempta'],
+        ['saeularium fieri, derelicta cathedra, plebe leserta', 'saecularium fieri, derelicta cathedra, plebe deserta'],
+        ['nundinas au uucu-,\npari, esurientibus', 'nundinas aucupari,\nesurientibus'], ['argentum largitur velle', 'argentum largiter velle'], ['fundos insidi.sis fraudibus', 'fundos insidiosis fraudibus'],
+        // Accents the file leaves off and words it misreads, as Wikisource’s copy of the same edition prints them.
+        ['L\'iniquite a menti a elle-meme', 'L\'iniquité a menti à elle-même'], ['CONDITION OF THE MERE NUMEROUS', 'CONDITION OF THE MORE NUMEROUS'],
+        ['Revolution Democratique', 'Révolution Démocratique'], ['proprietor a l\'engrais', 'proprietor à l\'engrais'],
+        ['PROPERTY the sum these', 'PROPERTY the sum of these'], ['a trough is a coward', 'a trough is a cow-yard'], ['excellent resume of', 'excellent résumé of'],
+        ['Revue Democratique', 'Revue Démocratique'], ['complete resume of', 'complete résumé of'], ['Comedie-Francaise', 'Comédie-Française'],
+        ['after a days walk', 'after a day\'s walk'], ['ne quis re re sua', 'ne quis re sua'], ['Theatre-Francais', 'Théâtre-Français', 2],
+        ['benefit the role', 'benefit the rôle'], ['a l\'americaine', 'à l\'américaine'], ['l\'Indifference', 'l\'Indifférence'],
+        ['chef-d\'\noeuvre', 'chef-d\'oeuvre'], ['of their role;', 'of their rôle;'], ['Franche-Comte', 'Franche-Comté', 2], ['the resume of', 'the résumé of'],
+        ['--a resume of', '--a résumé of'], ['can easily e\n', 'can easily be\n'], ['Independante', 'Indépendante'], ['Representant', 'Représentant', 5],
+        ['Poissonniere', 'Poissonnière', 2], ['His role and', 'His rôle and'], ['Coup d\' Etat', 'Coup d\'État'], ['Considerant', 'Considérant', 21],
+        ['reestablish', 'reëstablish'], ['Now my role', 'Now my rôle'], ['in exorable', 'inexorable'], ['coup d\'Etat', 'coup d\'État', 2],
+        ['Coup d\'Etat', 'Coup d\'État'], ['coup d\'etat', 'coup d\'état', 2], ['Duchatelet', 'Duchâtelet'], ['seign iors', 'seigniors'],
+        ['Mouillere', 'Mouillère', 2], ['Stephanie', 'Stéphanie', 2], ['Publicite', 'Publicité'], ['nouvelete', 'nouveleté'], ['monu-ment', 'monument'],
+        ['OPINIONSS', 'OPINIONS'], ['Tournesi', 'Tournési'], ['maitrise', 'maîtrise'], ['Explique', 'Expliqué'], ['facultes', 'facultés'], ['proteges', 'protégés'],
+        ['confrere', 'confrère'], ['Besancon', 'Besançon', 24], ['with out', 'without', 2], ['Pelagie', 'Pélagie', 3], ['Piegard', 'Piégard'],
+        ['Duchene', 'Duchêne'], ['chateau', 'château', 2], ['entites', 'entités', 9], ['emeutes', 'émeutes', 2], ['regime ', 'régime ', 4],
+        ['regime,', 'régime,', 2], ['regime.', 'régime.', 2], ['Amedde', 'Améddé'], ['Eugene', 'Eugène'], ['Resume', 'Résumé'], ['Senart', 'Sénart'],
+        ['Sieyes', 'Sieyès', 2], ['Equite', 'Equité', 5], ['verite', 'vérité'], ['debris', 'débris'], ['perira', 'périra'], ['Jerome', 'Jérôme'],
+        ['equite', 'équité', 12], ['entite', 'entité', 8], ['Drome', 'Drôme'], ['Felix', 'Félix', 2], ['Helie', 'Hélie'], ['roles', 'rôles'], ['Pages', 'Pagès', 4],
+        ['RUGHT', 'RIGHT'], ['Abbe', 'Abbé', 4], ['Grun', 'Grün', 2],
+      ],
+      front: {
+        title: 'Life and preface',
+        pieces: [{ heading: /^P\. J\. PROUDHON: HIS LIFE AND HIS WORKS\.$/, title: 'P. J. Proudhon: His Life and His Works' }, { heading: /^PREFACE\.$/, title: 'Preface' },
+          { heading: /^FIRST MEMOIR\.$/, title: 'First Memoir' }],
+      },
+      chapter: { heading: /^CHAPTER ([IVX]+)\. (.*)$/, title: 'line', count: 5 },
+      sections: [{ heading: /^WHAT IS PROPERTY\? SECOND MEMOIR$/, n: 6, title: 'Second Memoir: A Letter to M. Blanqui on Property', after: true }],
+      drop: [/^WHAT IS PROPERTY\? OR,/, /^AN INQUIRY INTO THE PRINCIPLE OF RIGHT AND OF GOVERNMENT\.$/, /^END OF FIRST MEMOIR\.$/, /^A LETTER TO M\. BLANQUI\.$/, /^SECOND MEMOIR\.$/],
+      notes: 'end', verse: false, tables: 'rows',
+      keep: [/^\s+_Adversus hostem/, /^\s+Against the enemy/, /^\s+_Ego primam tollo/, /^\s+"I am the contractor/, /^\s+Seme le champ/],
+    },
+    // Tagging decisions (see the Prince's for the form). The French state of the July Monarchy has no entry, so "France" is
+    // plain; "Rome" and "the Romans" are ancient Rome, whose Republic and Empire the second memoir follows as one history.
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS, 'States', 'US', 'paper', 'Simon', 'Peter', 'Persian', 'Hebrews', 'Mosaic', 'TEN THOUSAND',
+        'Leon Durocher', 'Chamber of Deputies', 'Translation', 'Cuviers', 'Christian era', 'Christian Church', 'Italian Republics'),
+      Rome: 'Q1747689', Romans: 'Q1747689', England: 'Q21', 'Great Britain': 'Q174193', Latin: 'Q397', ...at('China', 'Q8733', 'c06-p72', 'c06-p74'),
+      Christian: 'Q5043', 'Roman Catholicism': 'Q9592', ...at('Church', 'Q9592', 'c00-p77#1', 'c00-p77#2', 'c00-p78'), Jerusalem: 'Q1218', 'Cape of Good Hope': 'Q4092',
+      ...at('Egypt', 'Q491507', 'c06-p71'), ...at('Ireland', 'Q22890', 'c05-p176', 'c06-p72'),
+      // The life: the people, the papers, the events of 1848 to 1861.
+      'jurist Proudhon': 'Q3557519', Weiss: 'Q2960427', Suard: 'Q786579', 'Madame Suard': 'Q2844776', 'Abbé Bergier': 'Q977519', Mauvais: 'Q16027002',
+      'Améddé Jaubert': 'Q1378109', Reinaud: 'Q1123408', 'Abbé Doney': 'Q3167639', Vivien: 'Q2833344', Blanqui: 'Q365753', BLANQUI: 'Q365753',
+      Tissot: 'Q16650492', 'Academy of Moral and Political Sciences': 'Q337543', 'Academy of Moral Sciences': 'Q337543', 'Academy of Sciences': 'Q188771',
+      'Academy of Inscriptions and Belles-lettres': 'Q337526', 'Academy of Inscriptions': 'Q337526', Institute: 'Q377066', Moniteur: 'Q1410997',
+      'La Phalange': 'Q63532991', 'System of Economical Contradictions': 'Q3962164', 'Philosophy of Misery': 'Q3962164', 'Federative Principle': 'Q3704890',
+      'Confessions of a Revolutionist': 'Q19209537', Lacordaire: 'Q605534', 'Charles Grün': 'Q69543', Guillaumin: 'Q3105737',
+      'Le Représentant du Peuple': 'Q71521550', 'La Voix du Peuple': 'Q71521951', Luxembourg: 'Q657529', 'fatal days of June': 'Q671542',
+      'national workshops': 'Q1330971', 'National workshops': 'Q1330971', 'NATIONAL WORKSHOPS': 'Q1330971',
+      'election of a President of the Republic': 'Q2997855', 'coup d’État': 'Q1315743', 'Coup d’État': 'Q1315743', ...at('coup d’état', null, 'c06-p89', 'c06-p99'), '13th of June, 1849': 'Q3187019',
+      Thiers: 'Q5738', 'General Cavaignac': 'Q379702', Sénart: 'Q587009', Dufaure: 'Q182701', 'Mathieu of Drôme': 'Q3298925',
+      'Louis Bonaparte': 'Q7721', Raspail: 'Q682230', 'Rue de Chabrol': 'Q3450641', 'Rue du Faubourg-Poissonnière': 'Q3452298', 'Gare du Nord': 'Q745942',
+      'Sainte-Pélagie': 'Q1641986', Leroux: 'Q704649', Bastiat: 'Q13515', Cremieux: 'Q260047', Seine: 'Q1142326', Duchêne: 'Q28044851',
+      'concordat of 1802': 'Q1428015', 'Monseigneur Mathieu': 'Q2518312', 'Chaix d’Est Ange': 'Q3121249', 'Italian war': 'Q540978',
+      'treaties of 1815': 'Q46362', 'treaty of Westphalia': 'Q150995', ...at('expedition', 'Q228284', 'c00-p83'), 'battle of Castelfidardo': 'Q1887932',
+      'Italian Unity': 'Q51122', 'Italian unity': 'Q51122', Vaud: 'Q12771', 'Faubourg d’Ixelles': 'Q208713', Ponsart: 'Q617539', Bopp: 'Q76934',
+      Helvetius: 'Q190302', Holbach: 'Q7104', Bailly: 'Q1685301', Tennemann: 'Q90617', Hume: 'Q37160', Bacon: 'Q37388', Locke: 'Q9353',
+      'contrat social': 'Q190126', Charron: 'Q463846', Mountain: 'Q820122', Montagnards: 'Q820122', Hegelian: 'Q906313',
+      ...at('federation', 'Q204886', 'c00-p83#1', 'c00-p85'), 'Revue Indépendante': 'Q3821109', 'Stock Exchange': 'Q178513', 'Stock-Exchange': 'Q178513',
+      // The jurists, economists and philosophers.
+      Toullier: 'Q2958572', Duranton: 'Q11685281', Pothier: 'Q666880', Cousin: 'Q434346', Say: 'Q13513', ...at('Say', null, 'c02-p111'),
+      Comte: 'Q2958772', 'Ch. Comte': 'Q2958772', 'Charles Comte': 'Q2958772', Wolowski: 'Q707676', Guizot: 'Q157324', Michelet: 'Q310791', Meyer: 'Q2442486',
+      Giraud: 'Q2959217', Rossi: 'Q673256', Humann: 'Q1684870', Arago: 'Q154353', 'Garnier-Pagès': 'Q289785', 'Louis Blanc': 'Q355112',
+      Raybaud: 'Q3263003', 'De Tocqueville': 'Q140694', 'Democracy in the United States': 'Q784882', Droz: 'Q2615445', Duchatel: 'Q713867',
+      Malthus: 'Q13526', Ricardo: 'Q160270', MacCulloch: 'Q1388348', Mill: 'Q271666', ...at('Smith', 'Q9381', 'c04-p52', 'c04-p68'),
+      'Parent Duchâtelet': 'Q2833944', Pinheiro: 'Q10371546', 'Pinheiro-Ferreira': 'Q10371546', Reid: 'Q316347', Ancillon: 'Q643868', Hennequin: 'Q15969142',
+      Bonald: 'Q316674', Flourens: 'Q964160', Cuvier: 'Q467962', 'Frederic Cuvier': 'Q467962', Vico: 'Q178709', Nicole: 'Q719942', Arnaud: 'Q353887',
+      Escobar: 'Q129402', 'Provincial Letters': 'Q1279437', Burlamaqui: 'Q966930', Wolf: 'Q76510', Heineccius: 'Q65409', Deutz: 'Q3484254', Damiron: 'Q743006',
+      Noel: 'Q506728', Chapsal: 'Q1063429', Montalembert: 'Q577504', Portalis: 'Q519797', Lanjuinais: 'Q344816', Savigny: 'Q76892', Grimm: 'Q6701',
+      Corneille: 'Q747', Mazaniello: 'Q735619', 'Lord Ripon': 'Q312591', Grouchy: 'Q333821', Augereau: 'Q314135', Mandrin: 'Q136684', Beranger: 'Q324998',
+      Duprez: 'Q583649', Baboeuf: 'Q189714', Marat: 'Q122290', 'Discourse on Universal History': 'Q22908977', 'Louis Philippe': 'Q7771', Newton: 'Q935',
+      Franklin: 'Q34969', Vanini: 'Q553128', Bergmann: 'Q1462886', Nicholas: 'Q130734', 'L’Imitation': 'Q670350', 'Le Roi s’amuse': 'Q1473603', Papinius: 'Q315765',
+      'St. Simon': 'Q82934', 'Saint Simon': 'Q82934', 'St. Simonians': 'Q632032', 'St. Simonian': 'Q632032', 'St.-Simonian': 'Q632032',
+      Fourierists: 'Q18355989', Fourierist: 'Q18355989', Fourieristic: 'Q18355989', Fourierstic: 'Q18355989',
+      // Kings, states and their institutions.
+      'King John': 'Q169992', 'James II': 'Q126188', 'Charles II': 'Q122553', William: 'Q129987', Elizabeth: 'Q7207', 'Francis I': 'Q129857', Richelieu: 'Q26702',
+      ...at('Convention', 'Q219825', 'c01-p72', 'c04-p221', 'c06-p440'), Directory: 'Q219817', ...at('Consul', 'Q877619', 'c01-p72'),
+      ...at('Emperor', 'Q517', 'c01-p72', 'c06-p487'), ...at('Restoration', 'Q207162', 'c06-p487'), 'revolution of July': 'Q214028',
+      ...at('Constituent Assembly', null, 'c00-p57', 'c00-p61', 'c00-p62#1', 'c00-p62#2'), ...at('Constituent', 'Q876424', 'c03-p31'),
+      'Revolution of 1789': 'Q6534', 'Revolution of ’89': 'Q6534', ...at('Revolution', 'Q6534', 'c04-p83#2', 'c06-p195', 'c06-p197#1'),
+      'Revolution of 1848': 'Q622774', 'National Guard': 'Q1059047', 'Code Napoleon': 'Q151060', 'Civil Code': 'Q151060', ...at('Code', 'Q151060', 'c02-p47', 'c06-p329'),
+      'charters of 1814': 'Q601516', ...at('1830', 'Q2578326', 'c01-p80'), 'Declaration of Rights': 'Q1899798', 'Declaration of ’93': 'Q1899798',
+      'Constitution of ’93': 'Q598887', 'constitution of 1793': 'Q598887', 'State Council': 'Q769657', 'Council of the State': 'Q769657', 'Council of State': null,
+      Conservatory: 'Q524289', 'Palace of the Tuileries': 'Q234364', 'Le Journal des Debats': 'Q2565164', 'Oriental question': 'Q735165', Lyons: 'Q456',
+      // Antiquity.
+      ...at('Senate', 'Q130614', 'c06-p99', 'c06-p106', 'c06-p112', 'c06-p117#1', 'c06-p117#2', 'c06-p117#3', 'c06-p117#4', 'c06-p122', 'c06-p124', 'c06-p130', 'c06-p134#1', 'c06-p134#2'),
+      Fabricius: 'Q1196109', Menenius: 'Q396971', 'Menenius Agrippa': 'Q396971', Pausanias: 'Q314518', Sylla: 'Q483783', Gracchi: 'Q3135206', Marius: 'Q177975',
+      Brutus: 'Q172248', ...at('Cato', 'Q193506', 'c05-p117', 'c06-p124', 'c06-p125'), ...at('Cato', 'Q180081', 'c06-p162'), Gaius: 'Q313439', Antoninus: 'Q1429',
+      'Tancred de Hauteville': 'Q26731', Apollonius: 'Q297040', 'bishop of Hippo': 'Q8018', Antium: 'Q241717', Balthasar: 'Q225198', Mahomet: 'Q9458',
+      'Persian war': 'Q76026', 'Persian War': 'Q76026', 'battle of Salamis': 'Q178850', 'battle of Pharsalus': 'Q203681', 'conspiracy of Catiline': 'Q1051202',
+      'Bellum Catilinarium': 'Q776615', 'secession of the commonalty': 'Q845114', 'Mons Sacer': 'Q1234576', 'captivity of Babylon': 'Q175447',
+      'Twelve Tables': 'Q203686', 'TWELVE TABLES': 'Q203686',
+      // The sects, the schools, and the persons of plays and tales.
+      Arian: 'Q83922', Arians: 'Q83922', 'Semi-Arian': 'Q3296549', 'Semi-Arians': 'Q3296549', Manichean: 'Q131165', Manicheans: 'Q131165', Manlchean: 'Q131165',
+      Gnostic: 'Q48420', Gnostics: 'Q48420', Pelagian: 'Q122398', Pelagians: 'Q122398', Socinian: 'Q848929', Socinians: 'Q848929', Jansenists: 'Q1287',
+      Sceptic: 'Q1395219', Platonist: 'Q193589', Platonists: 'Q193589', stoics: 'Q48235', 'Real Presence': 'Q2134873',
+      Socialist: 'Q7272', socialists: 'Q7272', Communist: 'Q6186', communist: 'Q6186', communists: 'Q6186',
+      anarchist: 'Q6199', ...at('anarchy', 'Q6199', 'c05-p196', 'c05-n198', 'c05-p219', 'c05-p247'),
+      // Names the lake gives to more than one entity, each one man or thing in this book.
+      Proudhon: 'Q5749', PROUDHON: 'Q5749', Rousseau: 'Q6527', 'Jean Jacques': 'Q6527', 'J. J. Rousseau': 'Q6527', Caesar: 'Q1048', Numa: 'Q200031', Pascal: 'Q1290', Lamartine: 'Q188697', Galileo: 'Q307', Robespierre: 'Q44197',
+      Clovis: 'Q82339', Po: 'Q643',
+      ...at('Italy', 'Q913582', 'c06-p96', 'c06-p121', 'c06-p122', 'c06-p132', 'c06-p142', 'c06-p143#1', 'c06-p143#2', 'c06-p143#3'), ...at('Italy', 'Q145694', 'c06-p197#1', 'c06-p197#2', 'c06-p203'),
+      ...at('CHRISTIANITY', 'Q5043', 'c01-p55'),
+      Alexander: 'Q8409', Fourier: 'Q181707', Fallot: 'Q1556706', Delescluze: 'Q621029', 'actress Rachel': 'Q267985', ...at('Catherine', 'Q36450', 'c03-p239#2'),
+      ...at('Bonaparte', 'Q517', 'c02-p47', 'c05-p114', 'c06-p510'), 'd’Alembert': 'Q153232', Mohatra: 'Q6893719', Guelphs: 'Q12363203', Ghibellines: 'Q1010181',
+      Gorgias: 'Q264241', 'Essai sur l’Indifférence': 'Q42189561', Epicureans: 'Q179541', Confucian: 'Q9581', 'Aristotelian philosophy': 'Q263307',
+      'Psalm 139': 'Q41064', ...at('Gen', 'Q9184', 'c05-p150'), ...at('Scriptures', 'Q1845', 'c04-p30', 'c06-p86'), ...at('Scripture', 'Q1845', 'c06-p384'),
+      ...at('Syria', 'Q13415123', 'c06-p71', 'c06-p72'), European: 'Q46', 'Eternal City': 'Q1747689', Montalte: 'Q1290', Jesuit: 'Q36380', scepticism: 'Q1395219',
+      'prince of cynics': 'Q485459',
+      'Robert Macaire': 'Q3435797', 'Blue Beard': 'Q161138', 'Ass’s Skin': 'Q835505', 'Perrin-Dandin': 'Q3375585', 'Sans-Souci': 'Q151330',
+      'Treaties of 1815': 'Q46362', 'Victor Considérant': 'Q2628355', 'Antoine Escobar de Valladolid': 'Q129402', Aix: 'Q47465',
+      // What the name finder leaves of a longer name once its other words are linked; no item is meant by any of them.
+      ...untag('ADMITTED HIS ERROR', 'Cardinal-Archbishop', 'Father', 'Fourth Class', 'His Highness', 'Le Messager', 'Members of the Academy', 'Police Magistrate', 'Trismegistus',
+        'SHOULD BE IN OPERATION ONLY DURING PERIODS OF STAGNATION IN ORDINARY INDUSTRIES', 'SHOULD DEEM BEST FITTED FOR A LITERARY OR SCIENTIFIC CAREER'),
+    },
+  },
+  /* Burke's Reflections on the Revolution in France (1790), from the third of the twelve volumes of his Works (London: John
+     C. Nimmo, 1887): Project Gutenberg eBook #15679, which has the book with other pieces of Burke's before it (`start`);
+     the volume's notes stand together at its end (layout.notes 'end'). Gutenberg has no file of the book alone. */
+  {
+    slug: 'reflections-on-the-revolution-in-france',
+    title: 'Reflections on the Revolution in France',
+    author: { name: 'Edmund Burke', qid: 'Q165792', born: 1729, died: 1797 },
+    translator: null,
+    // The work: begun as a letter late in 1789 and published in November 1790 (Wikidata Q2287584). Its era is the two years
+    // of the Revolution it judges, from the Estates General of 1789 to the army's condition in the summer of 1790.
+    work: { qid: 'Q2287584', written: 1790, published: 1790 },
+    era: [1789, 1790],
+    gutenberg: 15679,
+    published: 1887,
+    edition: 'The Works of the Right Honourable Edmund Burke, in twelve volumes, volume III, London: John C. Nimmo',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Edmund Burke died on 9 July 1797, so the term in Ireland and the UK (life plus 70 years: Copyright and Related Rights Act '
+        + '2000, s.24; CDPA s.12) ended on 31 December 1867. The book was first published in November 1790, and this text is that of the '
+        + 'third volume of his Works (London: John C. Nimmo, 1887); every work published before 1931 is in the public domain in the '
+        + 'United States. The edition names no editor, and its notes are unsigned: they are printed as Burke’s own. One of them (“See '
+        + 'the fate of Bailly and Condorcet”, in the eighth section) speaks of deaths of 1793 and 1794, so it was added after the first edition, and '
+        + 'the edition does not say by whom. The Project Gutenberg licence allows the text to be used freely once its header, footer '
+        + 'and licence are removed (gutenberg.org/policy/license.html).',
+      checked: '2026-12-16',
+    },
+    // The position of the work is VM's own course's: the unit of the Politics course on the right teaches Burke by this
+    // book (fe/learning/politics.md, "Edmund Burke … attacked the French revolutionaries in Reflections on the Revolution
+    // in France (1790)"; lake/scripts/thinkers.mjs gives him the unit's position).
+    positions: [{ value: 'Right', by: 'vm-course', source: null }],
+    // Burke wrote one letter with no chapters. The edition breaks it twelve times (a row of asterisks), and those breaks
+    // open the sections here; as the book gives them neither number nor title, each is numbered by its place and titled
+    // by its own opening words. Burke's note on how the letter came to be written stands before it (chapter 0), under the
+    // last line of the title page. The note's number is the order in its section; the file's run through the volume (77 to 133).
+    layout: {
+      start: /^It may not be unnecessary to inform the reader/,
+      notesFrom: /^FOOTNOTES:$/,
+      end: /^END OF VOL\. III\.$/,
+      fix: [
+        ['\nDear Sir,--You are pleased to call again,', '\n§ I. Dear Sir,--You are pleased to call again\n\nDear Sir,--You are pleased to call again,'],
+        ...BURKE_SECTIONS.map(([n, words]) => [`\n       *       *       *       *       *\n\n${words}`, `\n§ ${n}. ${words.replace('\n', ' ')}\n\n${words}`]),
+        ["whilst 't is changed", 'whilst ’t is changed'], ["on 'Change,", 'on ’Change,'], ["'Twixt our best", '’Twixt our best'],
+        // Five slips of the file's typing, each put right from its own sentence.
+        ['the detail. Ho spent', 'the detail. He spent'], ['allowance? Prom the', 'allowance? From the'], ['upon any pretest of', 'upon any pretext of'],
+        ['fait des reconvrements', 'fait des recouvrements'], ['\nscront à votre charge', '\nseront à votre charge'],
+      ],
+      drop: [/^REFLECTIONS$/, /^ON$/, /^THE REVOLUTION IN FRANCE\.$/],
+      front: { title: 'In a letter intended to have been sent to a gentleman in Paris', pieces: [] },
+      chapter: { heading: /^§ ([IVX]+)\. (.+)$/, title: 'line', count: 13, label: 'Section' },
+      notes: 'end-list', tables: true,
+    },
+    // Tagging decisions (see the Prince's for the form).
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      Bailly: 'Q1685301',
+      // The Revolution is England's of 1688 by default; France's is said by its place or its whole phrase.
+      'the Revolution': 'Q189508', 'Revolution in France': 'Q6534', 'Revolution in 1688': 'Q189508',
+      ...at('the Revolution', 'Q6534', 'c10-p64', 'c10-p75', 'c10-n93', 'c11-p78', 'c11-p91', 'c12-p04', 'c12-p27'),
+      ...at('Revolution', 'Q6534', 'c08-p33', 'c10-p70', 'c10-p88', 'c10-p94', 'c10-p118', 'c11-p62', 'c11-p78#2'),
+      ...at('Révolution', 'Q6534', 'c10-n128#1', 'c10-n128#2'),
+      // Mary I in "Queen Mary and Queen Elizabeth" and in her own statute; Rome under the emperors is no republic.
+      'c02-p22: Queen Mary': 'Q82674', 'c02-n23: Mary': 'Q82674',
+      ...at('Rome', 'Q1747689', 'c11-p41', 'c12-p27#1', 'c12-p27#2', 'c12-p27#3'), 'c10-p77: United Kingdom': 'Q161885',
+      'Servant of the People': null, 'paper': null, 'c11-p67: Normans': null, 'rule of law': null, 'c12-p26: gunpowder': null,
+      'Long Parliament': 'Q535158', 'Parliament of Paris': 'Q1242473', 'Petition of Right': 'Q584063',
+      'c02-p29: Conquest': 'Q200485', 'c06-p19: civil war #2': 'Q673175',
+      France: 'Q70972', Germany: 'Q12548', Prussia: 'Q27306',
+      'taken the liberty': null, 'c11-p40: Greece': 'Q11772',
+      // the Houses of 1688 are England's; the titles and the jest of an exchange of prisoners name no one
+      'c07-p07: House of Lords #2': null, 'c07-p07: House of Commons #2': null, Memoirs: null, 'Popish Archbishop': null, Rabbin: null,
+      // ideas and bodies named in the book's own small letters
+      'third estate': 'Q909656', 'c03-p10: just war': 'Q847198', Italy: 'Q145694', education: 'Q2512021',
+      // Names the cast feeds that Wikidata does not give the item, or that stand only as part of another name.
+      Mary: 'Q130812', 'Queen Mary': 'Q130812', Mississippi: 'Q1192494', 'South Sea': 'Q1210696', 'Lord Stanhope': 'Q334067',
+      'King James': 'Q126188', Peters: 'Q5932277', 'La Tour': 'Q666715', 'Princess Sophia': 'Q57224', Romans: 'Q1747689',
+      'massacre of St. Bartholomew': 'Q163891', 'King Charles': 'Q81506', Durham: 'Q3028559', Winchester: 'Q3300687',
+      Elizabeth: 'Q7207', 'Princess Elizabeth': 'Q158252', 'Encyclopædia': 'Q447', 'Rabaut de St. Étienne': 'Q322697',
+      'Gulliver’s Travels': 'Q181488', Malabar: 'Q473181', Pisgah: 'Q680161', Stoic: 'Q48235', Tac: 'Q2161', Turk: 'Q12560',
+      Whitehall: 'Q391620', 'Declaration of Right': 'Q219447', 'House of Commons': 'Q5914852', 'British House of Commons': 'Q5914852',
+      'House of Lords': 'Q110314449', 'House of Peers': 'Q110314449', 'Cardinal Archbishop of Rouen': 'Q2256452',
+      Machiavelian: 'Q1399', 'La Bruyère': 'Q314975', Bossuet: 'Q294100', Circean: 'Q187602', 'Solemn League and Covenant': 'Q1500894',
+      Freethinkers: 'Q210115', 'Fifth Monarchy': 'Q1908027', Latonian: 'Q103107', 'Duke de Saint-Simon': 'Q463728',
+      'Non-Conformity': 'Q1144064', 'Quinze-Vingt': 'Q1460618', Regent: 'Q155596', Mariuses: 'Q177975', Serbonian: 'Q1587523',
+      'Ætnam': 'Q16990', 'Revolution of 1688': 'Q189508', 'Cooper’s Hill': 'Q77089685', 'Cardinal of Lorraine': 'Q712264',
+      Restoration: 'Q846848', 'British Constitution': 'Q784210', 'King John': 'Q129308', Canada: 'Q251668', Necker: 'Q123062',
+      Rousseau: 'Q6527', Blackstone: 'Q332449', Bolingbroke: 'Q332470', Burnet: 'Q2250014', Cato: 'Q193506', Cromwell: 'Q44279',
+      Sully: 'Q379953', Arist: 'Q868', Calvin: 'Q37577', Cethegus: 'Q711766', Collins: 'Q573040', Corneille: 'Q747',
+      Garrick: 'Q222390', Goth: 'Q42193', Hume: 'Q37160', Lyons: 'Q456', Pitt: 'Q208663', Selden: 'Q735697', Siddons: 'Q234746',
+      Tindal: 'Q1381974', Toland: 'Q335820',
+    },
+  },
+  /* The Federalist (1787 to 1788), the eighty-five papers signed "Publius": Project Gutenberg eBook #18, which keeps the
+     papers' own notes and gives the papers whose author is disputed as disputed; #1404 gives those to Madison and marks
+     none. The file's text was "compiled for Project Gutenberg by scholars who drew on many available versions of the
+     papers" (the Library of Congress, guides.loc.gov/federalist-papers/full-text, read 16 December 2026). */
+  {
+    slug: 'the-federalist',
+    title: 'The Federalist',
+    // Three authors: the contract has one, so the other two stand with the editors, their part named, as Engels does.
+    // Hamilton's birth is 1757 on Gutenberg's page; Wikidata (Q178903) has 1755 beside it.
+    author: { name: 'Alexander Hamilton', qid: 'Q178903', born: 1757, died: 1804 },
+    translator: null,
+    editors: [
+      { name: 'James Madison', died: 1836, role: 'co-author' },
+      { name: 'John Jay', died: 1829, role: 'co-author' },
+    ],
+    work: { qid: 'Q858036', written: 1788, published: 1788 },
+    era: [1787, 1788],
+    gutenberg: 18,
+    published: 1788,
+    edition: 'the papers as compiled for Project Gutenberg from several editions',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Alexander Hamilton died on 12 July 1804, John Jay on 17 May 1829 and James Madison on 28 June 1836, so the last term in '
+        + 'Ireland and the UK (life plus 70 years: Copyright and Related Rights Act 2000, s.24; CDPA s.12) ended on 31 December 1906. The '
+        + 'papers were printed in New York newspapers from October 1787 and as a book in 1788, and every work published before 1931 is in '
+        + 'the public domain in the United States. The text carries no editor’s words: its notes are the papers’ own. Each paper gives its author as '
+        + 'this text does. Who wrote some of them is disputed: Nos. 49 to 57, 62 and 63 stand here as “Hamilton or Madison”, and Nos. 18 '
+        + 'to 20 as “Hamilton and Madison”, as they do in the Library of Congress’s list, which says that the assignment of authorship may '
+        + 'vary with different editions (guides.loc.gov/federalist-papers/full-text, read on 16 December 2026); nothing here settles it. '
+        + 'The Project Gutenberg licence allows the text to be used freely once its header, footer and licence are removed '
+        + '(gutenberg.org/policy/license.html).',
+      checked: '2026-12-16',
+    },
+    // No position: neither the site's course nor a source read for this entry places the papers on the line from left to
+    // right (they argue for ratifying a constitution, before the words left and right had that sense).
+    positionNone: 'applies-none',
+    // The eighty-five papers, "No. I." to "No. LXXXV.", each a title, the newspaper and day, the author and the paper,
+    // its notes "[1] …" at its end. The half-title over each ("THE FEDERALIST.") goes with the contents list. The file
+    // prints No. LXX twice, the second differing in a paragraph break and a slip ("good se se"): the first is kept, and
+    // the file's two lines about it go.
+    layout: {
+      start: /^No\. I\.$/,
+      fix: [
+        ['THE FEDERALIST.\nNo. ', 'No. ', 86],
+        ['(There are two slightly different versions of No. 70 included here.)\n\n', ''],
+        // Slips of this file's typing (a letter dropped or changed, a hyphen or a space lost, the bracketed "(says he)"
+        // misread), each right in Project Gutenberg's other text of the papers (ebook 1404, read on 16 December 2026),
+        // whose readings these are. Where the two texts differ in a word that makes sense in both, this one stands. No. LXX
+        // stands twice in the file, so its slips do too.
+        ['wellbalanced', 'well-balanced'], ['widespreading', 'wide-spreading'], ['pursuaded', 'persuaded'], ['pursuade the', 'persuade the'],
+        ['can have a good pretext', 'can have no good pretext'], ['wellconstructed', 'well-constructed'], ['fluctations', 'fluctuations'],
+        ['inperceptible', 'imperceptible'], ['wash there shores', 'wash their shores'], ['inbecility', 'imbecility'],
+        ['the Abb 300 de St. Croix', 'the Abbe de St. Croix'], ['heriditary', 'hereditary'], ['accomodating', 'accommodating'],
+        ['confedracy', 'confederacy'], ['reason to reget', 'reason to regret'], ['Deleware', 'Delaware'], ['indispensible', 'indispensable'],
+        ['of their bils of', 'of their bills of'], ['perserverance', 'perseverance'], ['calamaties', 'calamities'],
+        ['selfpreservation', 'self-preservation', 2], ['culumniated', 'calumniated'], ['co monly', 'commonly'], ['secureties', 'securities'],
+        ['State government will have the advant', 'State governments will have the advant'], ['preorgatives', 'prerogatives'],
+        ['selfappointed', 'self-appointed'], ['are numberous', 'are numerous'], ['under on alarm', 'under an alarm'],
+        ['by t\ne local affairs', 'by the local affairs'], ['regulatious', 'regulations'], ['sixtyfive', 'sixty-five'], ['must allbe', 'must all be'],
+        ['primative', 'primitive'], ['uniformed mass', 'uninformed mass'], ['introduce a a system', 'introduce a system'],
+        ['wellestablished', 'well-established'], ['Pennsylvanis', 'Pennsylvania'], ['to fill up ?? VACANCIES', 'to fill up ALL VACANCIES'],
+        ['anycounterbalancing', 'any counterbalancing', 2], ['scrunity', 'scrutiny', 2], ['repub lican', 'republican', 2],
+        ['pub lic', 'public', 2], ['is nattainable', 'is unattainable', 2], ['selfdefense', 'self-defense'], ['welltimed', 'well-timed'],
+        ['judicary', 'judiciary'], ['inconviences', 'inconveniences'], ['judical power', 'judicial power'], ['AUTHORUZE', 'AUTHORIZE'],
+        ['rules of COMMONSENSE', 'rules of COMMON SENSE'], ['life, Usays he,e or by', 'life, (says he) or by'],
+        ['society Usays hee, whether', 'society (says he), whether'],
+      ],
+      skip: [{ from: /^\*There are two slightly different versions/, to: /^No\. LXXI\.$/ }],
+      chapter: { heading: /^No\. ([IVXL]+)\.$/, title: 'next', titleMore: /^\(/, count: 85, label: 'No.' },
+      notes: 'end-list', verse: false,
+    },
+    // Tagging decisions (see the Prince's for the form).
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // The Revolution is America's; England's of 1688 by its place. The late war is America's own, the treaty of peace its end.
+      'the Revolution': 'Q192769', ...at('revolution', 'Q192769', 'c23-p14', 'c37-p19', 'c85-p09'),
+      'c26-p07: revolution #2': 'Q189508', 'c26-p08: revolution': 'Q189508', 'c52-p06: revolution': 'Q189508',
+      ...at('late war', 'Q40949', 'c22-p11', 'c25-p12', 'c29-p19', 'c34-p12'),
+      ...at('treaty of peace', 'Q217450', 'c03-p13', 'c07-p05', 'c14-p10'),
+      'c19-p11: war of thirty years': 'Q2487', ...at('Annapolis', 'Q2996243', 'c40-p05#1', 'c40-p05#2', 'c40-p06'),
+      // New York the city in an edition's imprint and where a sentence says so; Philip V of Macedon and Philip II.
+      ...at('New York', 'Q60', 'c57-p10#1', 'c61-p06#3', 'c61-p06#4', 'c78-p01', 'c79-p01', 'c80-p01', 'c81-p01', 'c82-p01', 'c83-p01', 'c84-p01', 'c85-p01'),
+      ...at('Philip', 'Q237248', 'c18-p22#1', 'c18-p22#2'),
+      // Holland the province; Pennsylvania's own Bill of Rights.
+      ...at('Holland', 'Q762943', 'c20-p19', 'c20-p23'), 'c25-p13: Bill of Rights': null,
+      England: 'Q179876', France: 'Q70972', Germany: 'Q12548', Prussia: 'Q27306', Lacedaemon: 'Q5690', 'at full liberty': null, States: null, 'paper': null, 'barometer': null, 'c61-p06: Cambridge': null,
+      // The Constitution by the phrases that can mean no other (the bare word is left: it is also a State's or any), and the Confederation, the Articles'.
+      'proposed Constitution': 'Q11698', 'new Constitution': 'Q11698', 'federal Constitution': 'Q11698', Confederation: 'Q493620',
+      'articles of Confederation': 'Q493620', 'articles of confederation': 'Q493620', 'ARTICLES OF THE CONFEDERATION': 'Q493620', 'articles of the Confederation': 'Q493620',
+      ...at('federal Constitution', null, 'c39-p19', 'c40-p05', 'c41-p04'),
+      'c07-p04: federal constitution': null,
+      'Lycian confederacy': 'Q1485014',
+      // Number 13's Flanders is the county; number 1's and 80's capitals name the Constitution proposed; the rest of the
+      // capitals are emphasis, the Cosmi the magistrates of Crete (no entry), and the Protest of Pennsylvania's minority has none.
+      'PROPOSED CONSTITUTION': 'Q11698', Flanders: 'Q157070', Cosmi: null, 'FUNDAMENTAL PRINCIPLES': null, 'President of Confederated': null,
+      'ALTERATIONS AND PROVISIONS IN': null, 'ARE THE ONLY INSTANCES IN WHICH': null, 'Protest of the Minority of the Convention': null,
+      'DIRECTLY CONTEMPLATES THE COGNIZANCE OF DISPUTES BETWEEN THE CITIZENS OF THE SAME STATE': null,
+      'TO THE ATTAINMENT OF THIS OBJECT THE CONFORMITY': null,
+      'TO THE TRUE PRINCIPLES OF REPUBLICAN GOVERNMENT ITS ANALOGY TO YOUR OWN STATE CONSTITUTION': null,
+      // ideas named in small letters; the Ireland of its own Parliament; Italy the peninsula
+      'common law': 'Q30216', Ireland: 'Q215530', Italy: 'Q145694', Protestant: 'Q23540', education: 'Q2512021', 'c31-p05: ethics': 'Q9465',
+      // Names the cast feeds that Wikidata does not give the item, or that stand only as part of another name.
+      'New York': 'Q1384', MADISON: 'Q11813', JAY: 'Q310847', Britain: 'Q161885', 'Rhode Island': 'Q1387', 'North Carolina': 'Q1454',
+      Georgia: 'Q1428', Vermont: 'Q16551', Kentucky: 'Q1603', Maine: 'Q724', 'State of North Carolina': 'Q1454',
+      'State of Rhode Island': 'Q1387', Lacedaemonians: 'Q5690', Lacedaemonian: 'Q5690', Athenians: 'Q844930', Achaeans: 'Q244796',
+      'Achaean league': 'Q244796', 'Amphictyonic council': 'Q182875', 'Amphictyonic confederacy': 'Q182875', Amphictyons: 'Q182875',
+      Locrians: 'Q3836325', Philip: 'Q130650', Alexander: 'Q8409', 'second Punic War': 'Q6271', 'PELOPONNESIAN war': 'Q33745',
+      'battle of Leuctra': 'Q461599', 'war with Xerxes': 'Q1122337', AEtolians: 'Q245273', Thebans: 'Q5760', SAMNIANS: 'Q156882',
+      MEGARENSIANS: 'Q184864', Delphos: 'Q75459', Greeks: 'Q11772', Romans: 'Q1747689', Mississippi: 'Q1497',
+      'West India Islands': 'Q669037', Holland: 'Q170072', 'Union of the Netherlands': 'Q216165', 'union of Utrecht': 'Q216165',
+      Commentaries: 'Q2986212', Essays: 'Q5399391', 'Abbe Mably': 'Q202555', 'Abbe Milot': 'Q949412', Thuanus: 'Q1312086',
+      Pfeffel: 'Q2964980', Encyclopedia: 'Q447', Neckar: 'Q123062', 'Notes on the State of Virginia': 'Q4261404', Lolme: 'Q116870',
+      Rutherford: 'Q7793697', Martin: 'Q540530', 'Prince of Orange': 'Q129987', Marlborough: 'Q19176', 'treaty of Hanover': 'Q2472006',
+      'peace of Westphalia': 'Q150995', 'treaty of Westphalia': 'Q150995', 'Imperial Chamber': 'Q707604', Donawerth: 'Q53742',
+      Doge: 'Q3712541', Venice: 'Q4948', Ottoman: 'Q12560', 'PETITION OF RIGHT': 'Q584063', 'Bill of Rights': 'Q219447',
+      'Long Parliament of Charles I': 'Q535158', 'House of Commons': 'Q5914852', 'British House of Commons': 'Q5914852',
+      'House of Lords': 'Q110314449', 'Scotch Parliament': 'Q1650523', 'British Constitution': 'Q784210', Montgomery: 'Q487572',
+      'Montgomery County': 'Q487572', Saratoga: 'Q518097', Wyoming: 'Q604264', 'Polish Diet': 'Q2660626',
+      'Roman Tribuneship': 'Q11704729', 'American Revolution': 'Q192769', 'Congress of 1774': 'Q252612',
+      'existing Congress': 'Q1195929', 'present Congress': 'Q1195929', 'late convention': 'Q405475', 'revolution in 1688': 'Q189508',
+      'Annapolis Convention': 'Q2996243', 'Philip V of Macedon': 'Q237248', 'Declaration of Independence': 'Q127912',
+      Canada: 'Q251668', America: 'Q30', Blackstone: 'Q332449', Brutus: 'Q223440', Burgh: 'Q6130488', Caesar: 'Q1048',
+      Cromwell: 'Q44279', Fox: 'Q438131', Hume: 'Q37160', Jefferson: 'Q11812', Jenkinson: 'Q2654558', Maximilian: 'Q150726',
+      Numa: 'Q200031', Scipio: 'Q2253', Wolsey: 'Q206512',
+    },
+  },
+  /* Georges Sorel's Reflections on Violence (1908), in T. E. Hulme's authorised translation (London: George Allen &
+     Unwin, 1915). Project Gutenberg has no edition; English Wikisource has the book's pages typed from a scan and
+     checked against it (wikisource.mjs reads them). */
+  {
+    slug: 'reflections-on-violence',
+    title: 'Reflections on Violence',
+    author: { name: 'Georges Sorel', qid: 'Q313666', born: 1847, died: 1922 },
+    translator: { name: 'T. E. Hulme', died: 1917 },
+    // The work: articles in the Mouvement Socialiste in the first six months of 1906 (the book's own note), a book in
+    // May 1908 (the note to the third French edition). Its era is those years, from the strikes of 1905 it speaks of.
+    work: { qid: 'Q7307304', written: 1906, published: 1908 },
+    era: [1905, 1908],
+    wikisource: {
+      work: 'Reflections on Violence',
+      index: 'Georges Sorel, Reflections On Violence (1915).djvu',
+      // The dedication, the note to the third French edition, the text and the appendix; not the half-title, the title page,
+      // the contents and the publisher's list of other books.
+      pages: '9,11,15-56,57-65,66-87,88-113,114-139,140-181,182-218,219-265,266-309,311-313',
+      read: '2026-12-16',
+      licence: 'English Wikisource, Reflections on Violence, typed from a scan of T. E. Hulme’s translation (London: George Allen & Unwin, '
+        + '1915), each page marked there as proofread. The book is in the public domain; Wikisource and its contributors, whose own additions are '
+        + 'under CC BY-SA 4.0, are credited for the typing. The headers, page numbers and links of their pages have been removed.',
+    },
+    published: 1915,
+    edition: 'T. E. Hulme’s authorised translation, London: George Allen & Unwin',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Georges Sorel died on 29 August 1922 and the translator Thomas Ernest Hulme on 28 September 1917, so the last term in '
+        + 'Ireland and the UK (life plus 70 years: Copyright and Related Rights Act 2000, s.24; CDPA s.12) ended on 31 December 1992. The '
+        + 'book first appeared in Paris in 1908 and this translation in London in 1915, and every work published before 1931 is in the '
+        + 'public domain in the United States. The edition carries no one else’s words: its notes are Sorel’s, with a few of the translator’s.',
+      checked: '2026-12-16',
+    },
+    // No position: the site's course does not teach Sorel, and no source read for this entry places this book by one of
+    // the five values. Its place is disputed: he wrote it as a revolutionary syndicalist, and was close to the
+    // nationalist right a few years later. Two sources that differ would be shown side by side here (marks.js).
+    positionNone: 'applies-none',
+    // The dedication and the note to the third French edition share chapter 0; the letter to Halévy (the book's
+    // Introduction) is 1, the introduction to the first publication 2, the seven chapters 101 to 107 and the appendix
+    // 800. A chapter opens with its summary, as printed, and its parts are numbered "I", "II" ….
+    layout: {
+      // Slips of the typing at Wikisource (a scanner's readings left standing: "Pamell" for "Parnell"), each put back to
+      // the word the edition prints: the whole text was compared with the OCR of two copies of the edition at the
+      // Internet Archive (reflectionsonvio00soreuoft, cu31924074961735), and the names read on the first one's page images. A slip that
+      // is the edition's own stays ("catholiques soceaun", "De Mutz", "Gérault-Richaurd", "Anatol France").
+      fix: [
+        ['upside dovn', 'upside down'], ['difiicult', 'difficult'], ['corporative exclusivehess', 'corporative exclusiveness'],
+        ['Système hisiorique', 'Système historique'], ['This miltary epic', 'This military epic'], ['municipahty', 'municipality'],
+        ["conditions of'modern", 'conditions of modern'], ['their ontemporaries', 'their contemporaries'], ['pimishment', 'punishment'],
+        ['This poUcy', 'This policy'], ['the poUticians', 'the politicians'], ['des syndieats', 'des syndicats'],
+        ['socicaldémocratie', 'socialdémocratie'], ['Études socicalistes', 'Études socialistes'], ['Socialisme thorique', 'Socialisme théorique'],
+        ['Insegnamenti sodali', 'Insegnamenti sociali'], ['Insegnanitnti sociali', 'Insegnamenti sociali'], ['syndicates o£', 'syndicates of'],
+        ['disappeared;one', 'disappeared; one'], ['that the the was bound', 'that the type was bound'], ['how as the formation', 'how was the formation'],
+        ['Due de Guise', 'Duc de Guise'], ['Pamell', 'Parnell', 4], ['Femand Pelloutier', 'Fernand Pelloutier'], ['Léon de Sellhac', 'Léon de Seilhac'],
+        ['says Hamack', 'says Harnack'], ['observed that bis conception', 'observed that his conception'], ['Vut according to Molinari', 'But according to Molinari'], ['la 1égalité', 'la légalité'], ['Febniary', 'February'], ['Member of Parhament', 'Member of Parliament'],
+        ['Petite Répuhlique', 'Petite République'], ['Fé1ix Faure', 'Félix Faure'], ['F. de Pressensè', 'F. de Pressensé'], ['workmen\'s féte', 'workmen\'s fête'],
+      ],
+      opens: /^(A NOTE TO THE THIRD|INTRODUCTION\b|CHAPTER [IVX]+$|APPENDIX$)/,
+      start: /^A LA MÉMOIRE/,
+      end: /^THE END$/,
+      drop: [/^INTRODUCTION$/, /^APOLOGY FOR VIOLENCE$/],
+      front: {
+        title: 'A note to the third French edition',
+        pieces: [{ heading: /^A NOTE TO THE THIRD FRENCH EDITION$/, title: 'A note to the third French edition' }],
+      },
+      sections: [
+        { heading: /^LETTER TO DANIEL HALEVY$/, n: 1, title: 'Introduction: letter to Daniel Halevy' },
+        { heading: /^INTRODUCTION TO THE FIRST PUBLICATION/, n: 2, title: 'Introduction to the first publication' },
+        { heading: /^APPENDIX$/, n: 800, title: 'Appendix: apology for violence', after: true },
+      ],
+      chapter: { heading: /^CHAPTER ([IVX]+)$/, title: 'next', count: 7, base: 100 },
+      notes: 'end-list', verse: false,
+    },
+    // Tagging decisions (see the Prince's for the form).
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // The Revolution is France's of 1789; that of 1848 by its place, and the proletarian one to come left untagged.
+      'the Revolution': 'Q6534', 'c101-n72: the Revolution': 'Q622774',
+      ...at('the Revolution', null, 'c104-p80', 'c107-p77', 'c107-p123', 'c107-p124#1', 'c107-p124#2'),
+      'Spanish war in the time of Napoleon': 'Q152499',
+      // The League is the Catholic one of the wars of religion, but that of the Rights of Man in chapter 6's later pages.
+      ...at('League', 'Q1429947', 'c106-p88#1', 'c106-p88#3', 'c106-p88#4'),
+      'c102-p51: Georges Renard': 'Q14869771', 'c102-n53: Renard #1': null, 'c106-n116: Georges Renard': null,
+      ...at('Empire', 'Q2277', 'c102-p77#1', 'c102-p77#2', 'c102-p80'),
+      'liberty of the slaughter-houses': null,
+      ...at('Emperor', 'Q517', 'c103-p22', 'c107-n151'),
+      ...at('Empire', 'Q71084', 'c102-p71', 'c102-p72#1', 'c102-p72#2', 'c103-p13', 'c107-p148', 'c800-p09'), 'c106-p98: Empire': 'Q71092',
+      // Rome under the emperors is no republic, and the Rome of the popes and of 1871 is neither; the Republic is France's third.
+      ...at('Rome', 'Q1747689', 'c102-p77', 'c102-p78', 'c107-p72'), ...at('Rome', null, 'c104-n69', 'c106-p114', 'c106-p155'),
+      ...at('Republic', 'Q70802', 'c101-n25', 'c101-p37', 'c103-p64', 'c106-p80', 'c106-p105', 'c107-p16'), 'c106-p79: Republic': 'Q17167',
+      // Parties: the French ones of 1908, not their later or foreign namesakes.
+      ...untag('Republic', 'Conservatives', 'Republicans', 'Republican Party', 'Liberals', 'Congress', 'paper', 'nucleus', 'barometer', 'Geneva'),
+      'Unified Socialist Party': 'Q1332068', England: 'Q21', Bruno: 'Q36330', Ruskin: 'Q179126', 'Giordano Bruno': 'Q36330', Shakespeare: 'Q692', 'wars of Liberty': 'Q207318', 'd’Estournelles de Constant': 'Q238731',
+      'c103-p36: King’s': null, 'c01-p37: Jerusalem': null, 'c102-p43: natural law': null, 'c105-n61: Saxony': 'Q153015', 'c107-n40: Saxe-Weimar': 'Q155570',
+      // the volume of Jaurès's history, not the party of 2023 that bears the name
+      'La Convention': null,
+      Owen: 'Q179374', Capital: 'Q58784', 'Queen Nathalie': 'Q263949',
+      Madame: null, 'Municipal Council': null, Northern: null, 'Sixteenth-century': null,
+      // ideas named in small letters, and the reviews as the notes write them
+      'class war': 'Q1744607', education: 'Q2512021', ethics: 'Q9465', Protestant: 'Q23540', Protestants: 'Q23540', protestantism: 'Q23540',
+      'anti-Semitism': 'Q22649', antisemites: 'Q22649', 'Mouvement socialiste': 'Q4473337', 'Cahiers de la quinzaine': 'Q2933126',
+      'Journal des économistes': 'Q3186872', 'l’Humanité': 'Q1137404', 'c102-p12: Ireland': 'Q22890',
+      'wars of liberty': 'Q207318',
+      // Names the cast feeds that Wikidata does not give the item, or that stand only as part of another name.
+      Church: 'Q9592', 'Louis Dreyfus': 'Q3262554', 'Dreyfus affair': 'Q173457', 'Origin of Tragedy': 'Q1053359',
+      'Généalogie': 'Q230302', Molinari: 'Q468473', Provinciales: 'Q1279437', 'Roman Empire': 'Q2277',
+      'Chamber of Deputies': 'Q320283', 'General André': 'Q666579', League: 'Q696189', 'L’Humanité': 'Q1137404', Bureau: 'Q61764346',
+      Commune: 'Q133132', Greeks: 'Q11772', Romans: 'Q1747689', 'Foundations of the Metaphysic of Custom': 'Q1550565',
+      'L’Ancien Régime': 'Q3178724', 'Guérard': 'Q3059912', Bon: 'Q294572', Bourdeau: 'Q2956366', Concordat: 'Q1428015',
+      Guieysse: 'Q8323043', Maine: 'Q1195523', Acilii: 'Q11924317', Allemanistes: 'Q2705289', Bonnier: 'Q1063760',
+      'Court of Cassation': 'Q1138599', 'battle of Fleurus': 'Q678227', Renard: 'Q14869771', Mountain: 'Q820122',
+      'Saint Simon': 'Q82934', 'Abbé Loisy': 'Q918361', Alexander: 'Q8409', 'Anatol France': 'Q42443',
+      'Minna von Barnhelm': 'Q1209859', Blanquists: 'Q881698', Braunschvieg: 'Q951066', 'Bréhier': 'Q81497', Brentano: 'Q62830',
+      'Brentano of Munich': 'Q62830', 'Champ-de-Flore': 'Q28303', Buffet: 'Q2847400', 'Lur-Saluces': 'Q3060240', Cavaignac: 'Q573739',
+      'Chant du Départ': 'Q1365006', 'Chénier': 'Q736424', 'Confédération Générale du Travail': 'Q1125638',
+      'Confédération du Travail': 'Q1125638', Corsica: 'Q14112', 'Time and Free Will': 'Q185825', Creusot: 'Q329664', Croce: 'Q192348',
+      'd’Hulst': 'Q3301022', 'Robert Owen': 'Q179374', Duma: 'Q1649453', Roy: 'Q274358', Flocon: 'Q3068564', 'Méline': 'Q459914',
+      'Grand Duke Sergius': 'Q248900', Guesdistes: 'Q2451197', 'Hébrard': 'Q2825190', Holland: 'Q170072', Jansen: 'Q67635',
+      Jansenist: 'Q1287', Jellinck: 'Q61954', Jemmapes: 'Q855271', Valmy: 'Q4411', Jeremiah: 'Q131590', Judet: 'Q3057017',
+      Kapital: 'Q58784', Manifesto: 'Q40591', 'Struggles of the Classes': 'Q8486557', Leipzig: 'Q151005', Seilhac: 'Q55672250',
+      'Don Juan': 'Q210372', Nimrod: 'Q201861', 'Victor Hugo': 'Q535', 'Paul Tennery': 'Q177139', Peguy: 'Q334965', Quixotes: 'Q480',
+      Raynal: 'Q727782', 'Saint Polycarpe': 'Q192371', 'society of Saint Vincent de Paul': 'Q1528836', 'Saint-Cyr': 'Q1132066',
+      Sudekum: 'Q123399', 'Tammany Hall': 'Q432139', 'Théodore Koerner': 'Q84204', Tousseil: 'Q445317', Turot: 'Q3132097',
+      Vandevelde: 'Q286556', 'Vendéens': 'Q8628', 'Vilredo Pareto': 'Q11031', Crusades: 'Q12546', 'War of Secession': 'Q8676',
+      'war of 1870': 'Q46083', 'coup d’état of 1851': 'Q1315743', 'revolution of 1848': 'Q622774',
+      'Declaration of the Rights of Man': 'Q169759', 'League of the Rights of Man': 'Q1429947', 'Bourses du Travail': 'Q17049335',
+      'Bourse du Travail': 'Q17049335', 'Napoleon III': 'Q7721', 'Professor Bougie': 'Q710052', 'Débats': 'Q2565164',
+      Correspondant: 'Q591512', 'Cahiers de la Quinzaine': 'Q2933126', 'Panama scandal': 'Q766534', 'Panama affair': 'Q766534',
+      Temps: 'Q639137', 'insurrection of the month of June': 'Q671542', 'English Parliament': 'Q2739604', 'New York': 'Q60',
+      Monceau: 'Q457728', 'Monceaules Mines': 'Q457728', 'Pressensé': 'Q3081753', Algeria: 'Q218272', Florac: 'Q20097', Marx: 'Q9061',
+      'Jaurès': 'Q12688', Renan: 'Q157155', Hartmann: 'Q77057', Pascal: 'Q1290', Taine: 'Q297726', America: 'Q30', Sorel: 'Q313666',
+      Allard: 'Q970329', Tocqueville: 'Q140694', Escobar: 'Q129402', Newman: 'Q44490', Rousseau: 'Q6527', Robespierre: 'Q44197', Aurore: 'Q2599521', Parnell: 'Q317436',
+      Witte: 'Q155329', 'Hervé': 'Q764182', Mazzini: 'Q187336', 'Métin': 'Q2831425', 'Vogüé': 'Q16053', Boileau: 'Q188857',
+      Calvin: 'Q37577', Deville: 'Q1489558', 'Louis-Philippe': 'Q7771', Luther: 'Q9554', Malet: 'Q589205', Murat: 'Q151173',
+      Priscilla: 'Q2462868', Spencer: 'Q144535', Vico: 'Q178709', Bellamy: 'Q455776', Blackstone: 'Q332449', Caesar: 'Q1048',
+      Carnegie: 'Q484265', Galileo: 'Q307', Gervinus: 'Q61648', MacMahon: 'Q158838', Mahomet: 'Q9458', Matin: 'Q3224404',
+      Morny: 'Q965335', Roosevelt: 'Q33866', Zola: 'Q504',
+    },
+  },
 ];
 
 /* The EU term (S0 of the scholar design, 16 November 2026). Copyright in the European Union lasts for the life of the
@@ -7280,7 +8079,10 @@ export const SHELF = [
 const EU_CHECKED = '2026-11-16';
 export const EU_RULE = 'life plus 70 years, from 1 January of the year after the death (Directive 2006/116/EC, articles 1 and 8; '
   + 'Ireland, Copyright and Related Rights Act 2000, s.24)';
-const wd = (qid, died) => `Wikidata ${qid}, date of death (P570) ${died < 0 ? `${-died} BC` : died}, read 16 November 2026`;
+const wd = (qid, died, day = '16 November 2026') => `Wikidata ${qid}, date of death (P570) ${died < 0 ? `${-died} BC` : died}, read ${day}`;
+// The books added on 16 December 2026 (their findings' `checked` is the day theirs were read).
+const wdDec = (qid, died, page) => `${wd(qid, died, '16 December 2026')}; Wikisource, ${page}, gives the same year, read the same day`;
+const wdLater = (qid, died, day) => `Wikidata ${qid}, date of death (P570) ${died}, read ${day}`;
 const DEATH_SOURCES = {
   'Niccolò Machiavelli': wd('Q1399', 1527),
   // The second reader (16 November 2026): the two are no independent record of each other, and no other was found.
@@ -7316,6 +8118,20 @@ const DEATH_SOURCES = {
   'Caroline A. Foley': 'Wikidata Q622047 (Caroline Rhys Davids, her married name), date of death (P570) 1942, read 16 November 2026',
   'James Bonar': wd('Q5581489', 1941),
   'Friedrich von Wieser': wd('Q84482', 1926),
+  'John Stuart Mill': wdDec('Q50020', 1873, 'Author:John Stuart Mill'),
+  'W. L. Courtney': wdDec('Q8014491', 1928, 'Author:William Leonard Courtney'),
+  'John Maynard Keynes': wdDec('Q9317', 1946, 'Author:John Maynard Keynes'),
+  'Pierre-Joseph Proudhon': wdDec('Q5749', 1865, 'Author:Pierre-Joseph Proudhon'),
+  'Benjamin R. Tucker': wdDec('Q505871', 1939, 'Author:Benjamin Ricketson Tucker'),
+  'J. A. Langlois': `${wd('Q2844675', 1902, '16 December 2026')}; the French Wikipedia’s Amédée Jérôme Langlois gives 25 September 1902, read the same day`,
+  'Adolphe Blanqui': `${wd('Q365753', 1854, '16 December 2026')}; the French Wikisource’s Auteur:Adolphe Blanqui gives the same year, read the same day`,
+  // The books of 16 December 2026.
+  'Edmund Burke': wdLater('Q165792', 1797, '16 December 2026'),
+  'Alexander Hamilton': wdLater('Q178903', 1804, '16 December 2026'),
+  'James Madison': wdLater('Q11813', 1836, '16 December 2026'),
+  'John Jay': wdLater('Q310847', 1829, '16 December 2026'),
+  'Georges Sorel': wdLater('Q313666', 1922, '16 December 2026'),
+  'T. E. Hulme': wdLater('Q2624836', 1917, '16 December 2026'),
 };
 // What is missing for an "unconfirmed" book, beyond the bare fact that a death year was not found.
 const EU_MISSING = {
@@ -7337,7 +8153,7 @@ export function euFinding(entry, year = Number(EU_CHECKED.slice(0, 4))) {
   const deaths = all.filter(p => Number.isFinite(p.died)).map(p => ({ name: p.name, role: p.role, died: p.died, source: DEATH_SOURCES[p.name] || '' }));
   const missing = all.filter(p => !Number.isFinite(p.died)).map(p => EU_MISSING[p.name] || `${p.name} (${p.role}): death year not found.`);
   const clear = !missing.length && deaths.every(d => d.died + 70 < year && d.source);
-  return { eu: clear ? 'pd' : 'unconfirmed', euBasis: { rule: EU_RULE, deaths, ...(missing.length ? { missing } : {}), checked: EU_CHECKED } };
+  return { eu: clear ? 'pd' : 'unconfirmed', euBasis: { rule: EU_RULE, deaths, ...(missing.length ? { missing } : {}), checked: entry.rights.checked > EU_CHECKED ? entry.rights.checked : EU_CHECKED } };
 }
 for (const e of SHELF) Object.assign(e.rights, euFinding(e));
 
@@ -7512,6 +8328,8 @@ export function writeBook(book) {
   writeFileSync(bookPath(book.slug), bookJson(book));
 }
 
+/** The authors' names as a line gives them: "A", "A and B", "A, B and C". */
+const andNames = names => (names.length > 2 ? `${names.slice(0, -1).join(', ')} and ${names.at(-1)}` : names.join(' and '));
 /** One shelf entry per built book, in shelf order: the data contract's { slug, title, author, year, words, chapters,
     terms }, plus the era, the translator and the paragraph count, which a shelf card can show, and for one volume of a
     work in several its `set` ({ slug, title, volume, volumes }: the six rows of The Decline and Fall share one). */
@@ -7519,14 +8337,14 @@ export function writeBook(book) {
 // attribution, and counts the words of its prose paragraphs only (kind "para": not the Fixed Stars' table rows, remarks
 // and gaps), as its chapters' words do; every other row is as it was.
 // Every row carries its book's shelf (order step 5), and the book's context and positions where it has them (the marks
-// design (c) and (d); no book of today's shelf has either).
+// design (c) and (d); no book has a context yet).
 export function indexEntry(book) {
   const paragraphs = book.chapters.flatMap(c => c.paragraphs);
   const ai = book.translator?.kind === 'ai';
   return {
     // a co-author (an editor whose part is "co-author …": Engels, of the Manifesto) is named with the author
     slug: book.slug, title: book.title, shelf: book.shelf,
-    author: [book.author?.name ?? book.attribution, ...(book.editors || []).filter(e => /^co-author/.test(e.role || '')).map(e => e.name)].join(' and '),
+    author: andNames([book.author?.name ?? book.attribution, ...(book.editors || []).filter(e => /^co-author/.test(e.role || '')).map(e => e.name)]),
     translator: book.translator?.name || null,
     ...(ai ? { translatorKind: 'ai' } : {}),
     year: book.work.published, era: book.era,

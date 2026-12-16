@@ -1,0 +1,1321 @@
+Reflections on Violence: the cast — 844 names the lake does not know, seen at least once (Wikidata: 0 requests, 6948 answers from the cache)
+  resolved 548 into 509 records: 386 auto (fed to the lake), 123 review (fed once a human flips them); 252 unresolved; 44 skipped by the overrides
+  threshold 0.75; 483 overrides; era 1905–1908, names bound to 1908 (1908 for a name only a note uses)
+
+Auto: fed to the lake: 386
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.68  Q9061      person       1818–1883   Marx (92)                                       Karl Marx — German-born philosopher (1818–1883)
+  0.82  Q12688     person       1859–1914   Jaurès (78)                                     Jean Jaurès — French / Occitan socialist leader (1859-1914)
+  0.65  Q157155    person       1823–1892   Renan (70)                                      Ernest Renan — French philosopher and writer (1823–1892)
+  0.76  Q9592      organisation 1–          Church (52) + Roman Church                      Catholic Church — largest Christian Church, made up of 24 autonomous Churches in communion with th
+  0.77  Q5749      person       1809–1865   Proudhon (35)                                   Pierre-Joseph Proudhon — French politician, philosopher, anarchist and socialist (1809-1865)
+  0.94  Q171826    person       1859–1935   Dreyfus (22)                                    Alfred Dreyfus — French artillery officer (1859–1935)
+  0.77  Q358452    person       1846–1904   Waldeck-Rousseau (21)                           Pierre Waldeck-Rousseau — Prime Minister of France (1846-1904)
+  0.83  Q42156     person       1859–1941   Bergson (20)                                    Henri Bergson — French philosopher (1859–1941)
+  0.85  Q140694    person       1805–1859   Tocqueville (20)                                Alexis de Tocqueville — French political thinker and historian, minister of Foreign Affairs (1805-
+  0.81  Q274540    person       1859–1943   Millerand (19)                                  Alexandre Millerand — French lawyer and statesman (1859–1943)
+  0.68  Q234081    null         1500–1789   Old Régime (18) + Ancien Régime                 Ancien Régime — 1400s–1789 sociopolitical system of the Kingdom of France
+  0.67  Q77057     person       1842–1906   Hartmann (17)                                   Eduard von Hartmann — German philosopher (1842–1906)
+  0.76  Q18117857  person       1857–1934   Rousiers (17) + Paul de Rousiers                Paul de Rousiers — French economist
+  0.69  Q75786     person       1850–1932   Bernstein (16)                                  Eduard Bernstein — German politician and theorist (1850–1932)
+  0.67  Q34787     person       1820–1895   Engels (16)                                     Friedrich Engels — German philosopher, sociologist and economist (1820–1895)
+  0.82  Q9358      person       1844–1900   Nietzsche (16)                                  Friedrich Nietzsche — German philosopher (1844-1900)
+  0.94  Q171730    person       1841–1929   Clemenceau (15) + Clémenceau                    Georges Clemenceau — Prime Minister of France, 1906–1909 and 1917–1920 (1841–1929)
+  0.86  Q76586     person       1854–1938   Kautsky (14) + Karl Kautsky                     Karl Kautsky — Czech-Austrian Marxist theorist (1854–1938)
+  0.56  Q468473    person       1819–1912   Molinari (14)                                   Gustave de Molinari — Belgian political economist and classical liberal theorist (1819–1912)
+  0.81  Q1290      person       1623–1662   Pascal (13)                                     Blaise Pascal — French mathematician, physicist, inventor, writer, and Christian philosopher (1623
+  0.71  Q297726    person       1828–1893   Taine (13)                                      Hippolyte Taine — French literary critic and historian (1828-1893)
+  0.62  Q30        polity       1776–       America (12)                                    United States — country located primarily in North America
+  0.77  Q274297    person       1844–1917   Drumont (12)                                    Édouard Drumont — French journalist and writer (1844–1917)
+  0.88  Q172161    person       1856–1921   Joseph Reinach (10) + Reinach                   Joseph Reinach — French politician (1856-1921)
+  0.76  Q35230     null                     Satan (10)                                      Satan — entity in the Abrahamic religions that tells others to do sinful actions
+  0.63  Q313666    person       1847–1922   Sorel (10)                                      Georges Sorel — French philosopher and sociologist
+  0.89  Q46        place                    Europe (9)                                      Europe — terrestrial continent located in north-western Eurasia
+  0.60  Q1137404   null         1904–       L’Humanité (9) + Humanité                       L'Humanité — French daily newspaper
+  0.86  Q302       person       7 BC–30     Christ (8)                                      Jesus Christ — central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)
+  0.38  Q2565164   null         1789–1944   Débats (8)                                      Journal des débats — French daily (1789-1944)
+  0.84  Q249982    person       1843–1928   Guyot (8) + Yves Guyot                          Yves Guyot — French politician and economist (1843-1928)
+  0.87  Q90        place        300 BC–     Paris (8)                                       Paris — capital and most populous city in France
+  0.57  Q970329    person       1841–1916   Allard (7)                                      Paul Allard — archaeologist, historian & jurist (1841–1916)
+  0.85  Q273607    person       1841–1932   Buisson (7) + Ferdinand Buisson                 Ferdinand Buisson — French academic and politician (1841-1932)
+  0.60  Q275020    person       1835–1921   Combes (7)                                      Émile Combes — French statesman (1835-1921)
+  0.69  Q696189    organisation             League (7)                                      Catholic League — Catholic faction in French Wars of Religion
+  0.60  Q44490     person       1801–1890   Newman (7)                                      John Henry Newman — English cleric and cardinal (1801–1890)
+  0.59  Q831299    null         1876–1944   Petit Parisien (7)                              Le Petit Parisien — periodical published in Paris
+  0.80  Q2277      polity       27 BC–476   Roman Empire (7)                                Roman Empire — period of Ancient Rome following the Republic
+  0.69  Q6527      person       1712–1778   Rousseau (7) + Jean Jacques Rousseau            Jean-Jacques Rousseau — Genevan philosopher, writer, and composer (1712-1778)
+  0.85  Q729578    person       1849–1906   Brunetière (6)                                  Ferdinand Brunetière — French writer (1849–1906)
+  0.53  Q61764346  person       1865–1923   Bureau (6)                                      Paul Bureau — French lawyer and sociologist
+  0.73  Q133132    place        1871–1871   Commune (6)                                     Paris Commune — revolutionary city council of Paris in 1871
+  0.70  Q11772     polity       1200 BC–600 Greeks (6)                                      Ancient Greece — Greek civilization from 1200 BC to 600 AD
+  0.87  Q43173     organisation 1184–       Inquisition (6)                                 Inquisition — religious procedure in the ancient régime to persecute those not aligned with Cathol
+  0.71  Q7325      null                     Jews (6)                                        Jewish people — ethnoreligious group and nation from the Levant
+  0.76  Q44197     person       1758–1794   Robespierre (6)                                 Maximilien Robespierre — French revolutionary, lawyer and politician (1758–1794)
+  0.76  Q215987    organisation 1859–       Senate (6)                                      Senate — upper house of the French Parliament
+  0.29  Q2599521   null         1897–1914   Aurore (5)                                      L'Aurore — French newspaper (1897-1914)
+  0.78  Q1125638   organisation 1895–       Confédération du Travail (5) + Confédération G  General Confederation of Labour (France) — French trade federation
+  0.67  Q448       person       1713–1784   Diderot (5)                                     Denis Diderot — French Enlightenment philosopher writer and encyclopædist (1713–1784)
+  0.71  Q173457    null         1894–1906   Dreyfus affair (5)                              Dreyfus affair — 1894–1906 political scandal in France
+  0.89  Q36380     organisation 1540–       Jesuits (5)                                     Society of Jesus — Catholic order of priests and brothers founded by Ignatius of Loyola and his co
+  0.63  Q9312      person       1724–1804   Kant (5)                                        Immanuel Kant — German philosopher (1724-1804)
+  0.55  Q3178724   work                     L’Ancien Régime (5)                             The Old Regime and the Revolution — essay by Alexis de Tocqueville
+  0.64  Q1429947   organisation 1898–       League of the Rights of Man (5)                 Human Rights League — association under the French law of 1901
+  0.56  Q317436    person       1846–1891   Parnell (5)                                     Charles Stewart Parnell — Irish politician (1846-1891)
+  0.39  Q3211559   null         1876–1938   Petite République (5)                           La Petite République — former French newspaper
+  0.81  Q909656    polity                   Third Estate (5)                                Third Estate — one of the three main social strata of medieval and early modern Europe
+  0.57  Q274464    person       1840–1915   Vaillant (5)                                    Édouard Vaillant — politician (1840-1915)
+  0.64  Q155329    person       1849–1915   Witte (5)                                       Sergei Witte — Russian statesman and first Prime Minister of the Russian Empire (1849-1915)
+  0.65  Q1282961   null                     Acts of the Martyrs (4)                         Acts of the Martyrs — accounts of the suffering and death of Christian martyrs collected and used 
+  0.86  Q192348    person       1866–1952   Benedetto Croce (4) + Croce                     Benedetto Croce — Italian philosopher (1866-1952)
+  0.58  Q17049335  null                     Bourse du Travail (4) + Bourses du Travail      Bourse du Travail — French form of the labour council
+  0.79  Q249313    person       1760–1794   Desmoulins (4) + Camille Desmoulins             Camille Desmoulins — French journalist, politician and revolutionary (1760-1794)
+  0.82  Q462597    person       1830–1889   Fustel de Coulanges (4)                         Numa Denis Fustel de Coulanges — French historian (1830–1889)
+  0.62  Q14869771  person       1847–1930   Georges Renard (4) + Renard                     Georges Renard — French poet, political activist and historian (1847-1930)
+  0.50  Q3059912   person       1859–1931   Guérard (4)                                     Eugène Guérard
+  0.73  Q164699    person       1851–1930   Harnack (4)                                     Adolf von Harnack — Baltic German theologian and prominent church historian (1851–1930)
+  0.55  Q764182    person       1871–1944   Hervé (4)                                       Gustave Hervé — French politician (1871-1944)
+  0.65  Q317152    person       1842–1911   Lafargue (4)                                    Paul Lafargue — writer, journalist, literary critic and revolutionary; also known for being Karl M
+  0.69  Q20827909  person       1860–1934   Martin Saint-Léon (4) + Martin Saint Léon       Étienne Martin Saint-Léon — French librarian (1860-1934)
+  0.54  Q4473337   null         1899–1914   Mouvement Socialiste (4) + Mouvément Socialist  Le Mouvement socialiste — French magazine
+  0.40  Q124787855 person       1845–1929   Rocquigny (4)                                   Henri Marie Robert Comte de Rocquigny — French official (19th century)
+  0.74  Q1195523   person       1822–1888   Sumner Maine (4) + Maine                        Henry James Sumner Maine — British jurist and historian (1822–1888)
+  0.55  Q286556    person       1866–1938   Vandervelde (4) + Vandevelde                    Émile Vandervelde — Belgian politician (1866-1938)
+  0.57  Q431074    person       1863–1925   Viviani (4)                                     René Viviani — Prime Minister of France (1862-1925)
+  0.58  Q294572    person       1841–1931   Bon (3)                                         Gustave Le Bon — French psychologist (1841-1931)
+  0.73  Q1063760   person       1863–1926   Bonnier (3) + Charles Bonnier                   Charles Bonnier — French linguist (1863-1926)
+  0.51  Q2956366   person       1848–1928   Bourdeau (3)                                    Jean Bourdeau — French philosopher
+  0.49  Q1428015   null         1801–1905   Concordat (3)                                   Concordat of 1801 — peace treaty
+  0.65  Q169759    null         1790–       Declaration of the Rights of Man (3)            Declaration of the Rights of Man and of the Citizen — foundational document of the French Revoluti
+  0.79  Q3022877   person       1832–1905   Denis Poulot (3)                                Denis Poulot — French politician
+  0.50  Q129402    person       1589–1669   Escobar (3)                                     Antonio Escobar y Mendoza — Jesuit theologian
+  0.70  Q181707    person       1772–1837   Fourier (3)                                     Charles Fourier — French utopian socialist and philosopher (1772–1837)
+  0.70  Q295090    person       1838–1882   Gambetta (3)                                    Léon Gambetta — French politician (1838-1882)
+  0.56  Q666579    person       1838–1913   General André (3)                               Louis André — French politician (1838-1913)
+  0.47  Q8323043   person       1868–1920   Guieysse (3)                                    Charles Guieysse
+  0.86  Q309854    person       1753–1821   Joseph de Maistre (3)                           Joseph de Maistre — Savoyard philosopher, writer, lawyer, and diplomat (1753-1821)
+  0.75  Q452627    person       1806–1882   Le Play (3)                                     Pierre Guillaume Frédéric Le Play — French engineer, sociologist and economist (1806-1882)
+  0.88  Q217706    person       1851–1925   Léon Bourgeois (3)                              Léon Bourgeois — French statesman (1851-1925)
+  0.74  Q55672250  person       1861–1920   Léon de Seilhac (3) + Seilhac                   Léon de Seilhac
+  0.83  Q974458    person       1864–1926   Lucien Herr (3)                                 Lucien Herr — French intellectual and librarian (1864–1926)
+  0.71  Q187336    person       1805–1872   Mazzini (3)                                     Giuseppe Mazzini — Italian nationalist activist, politician, journalist and philosopher
+  0.66  Q2831425   person       1871–1918   Métin (3)                                       Albert Métin — French politician (1871–1918)
+  0.60  Q3330804   null                     Musée Social (3)                                Musée social — museum in France
+  0.88  Q7721      person       1808–1873   Napoleon III (3)                                Napoleon III — President of the Second French Republic, Emperor of the Second French Empire and la
+  0.40  Q766534    null         1892–       Panama affair (3) + Panama scandal              Panama scandals — 1892 French corruption affair
+  0.68  Q669733    person       1865–1941   Rappoport (3)                                   Charles Rappoport — French writer (1865-1941)
+  0.81  Q332442    person       1859–1947   Sidney Webb (3)                                 Sidney Webb — English socialist economist (1859–1947)
+  0.87  Q174929    person       150–220     Tertullian (3)                                  Tertullian — Roman Christian theologian and writer (c. 155 – c. 220)
+  0.56  Q16053     person       1848–1910   Vogüé (3) + Vicomte de Vogüé                    Melchior de Vogüé — French diplomat, orientalist, travel writer, archaeologist, philanthropist and
+  0.86  Q129772    person       430 BC–354 BC Xenophon (3)                                    Xenophon — Greek philosopher, historian, and soldier (c.430–355/354 BC)
+  0.42  Q11924317  null                     Acilii (2)                                      Acilii Glabriones — branch of the gens Acilia
+  0.71  Q101437    person       1405–1464   Aeneas Sylvius (2) + Pope Pius II               Pius II — pope of the Catholic Church from 1458 to 1464 (1405–1464)
+  0.34  Q218272    null         1832–1962   Algeria (2)                                     French Algeria — French colony in Northern Africa from 1830 to 1962
+  0.58  Q2705289   organisation 1890–1905   Allemanistes (2)                                Revolutionary Socialist Workers' Party — French political party 1890-1902
+  0.84  Q174546    person                   Antichrist (2)                                  Antichrist — in Christian theology, an imposter, anti-messiah, and enemy of Christ mentioned in th
+  0.76  Q348159    person       1853–1925   Arthur Chuquet (2) + Chuquet                    Arthur Chuquet — French historian (1853–1925)
+  0.72  Q2865098   person       1860–1931   Arthur Fontaine (2)                             Arthur Fontaine — French engineer (1860–1931)
+  0.64  Q5345386   person       1831–1915   Beesly (2)                                      Edward Spencer Beesly — British historian and philosopher
+  0.83  Q64        polity       1244–       Berlin (2)                                      Berlin — federated state, capital and largest city of Germany
+  0.55  Q188857    person       1636–1711   Boileau (2)                                     Nicolas Boileau-Despréaux — French poet and critic (1636–1711)
+  0.56  Q62830     person       1844–1931   Brentano (2) + Brentano of Munich               Lujo Brentano — German economist and social reformer (1844–1931)
+  0.55  Q37577     person       1509–1564   Calvin (2)                                      John Calvin — French Protestant reformer (1509–1564)
+  0.83  Q101849    organisation 1519–       Calvinism (2)                                   Reformed Christianity — branch of Protestantism
+  0.46  Q320283    null         1814–1942   Chamber of Deputies (2)                         Chamber of Deputies — name of several parliamentary bodies of France in the 19th and 20th centurie
+  0.69  Q2958523   person       1861–1936   Charles Benoist (2)                             Charles Benoist — French politician, journalist and diplomat (1861-1936)
+  0.76  Q717539    person       1854–1914   Colonel Picquart (2) + Picquart                 Georges Picquart — French general (1854-1914)
+  0.82  Q1138599   polity       1790–       Court of Cassation (2)                          Court of Cassation — highest jurisdiction in the French judiciary order
+  0.78  Q966745    person       1872–1962   Daniel Halévy (2) + Halevy                      Daniel Halévy — French historian (1872-1962)
+  0.81  Q184623    person       1759–1794   Danton (2)                                      Georges Danton — French revolutionary (1759–1794)
+  0.89  Q16554     polity       1858–       Denver (2)                                      Denver — consolidated city-county and capital of the U.S. state of Colorado
+  0.49  Q1489558   person       1854–1940   Deville (2)                                     Gabriel Deville — French politician and diplomat (1854-1940)
+  0.77  Q274358    person       1870–1954   Edouard Le Roy (2) + Roy                        Édouard Le Roy — French mathematician and philosopher (1870-1954)
+  0.64  Q20882     person       1832–1923   Eiffel (2)                                      Gustave Eiffel — French chemical engineer and architect (1832–1923)
+  0.79  Q1383791   person       1867–1901   Fernand Pelloutier (2)                          Fernand Pelloutier — French anarchist (1867-1901)
+  0.76  Q3081753   person       1853–1914   Francis de Pressensé (2) + Pressensé            Francis de Pressensé — French politician and journalist (1853-1914)
+  0.79  Q956253    person       1853–1944   Gabriel Hanotaux (2) + Hanotaux                 Gabriel Hanotaux — French statesman and historian (1853-1944)
+  0.78  Q607202    person       1823–1908   Gaston Boissier (2)                             Gaston Boissier — French classical scholar, and secretary of the Académie française (1823–1908)
+  0.63  Q2835289   person       1860–1911   Gérault-Richard (2)                             Alfred Léon Gérault-Richard — French journalist and politician (1860–1911)
+  0.79  Q207776    organisation 1792–1793   Girondins (2) + Girondists                      Girondists — political faction
+  0.76  Q3113348   work         1870–       Grammar of Assent (2)                           Grammar of Assent — essay by John Henry Newman
+  0.63  Q929238    person       1874–1922   Griffuelhes (2)                                 Victor Griffuelhes — French activist (1874-1922)
+  0.68  Q379699    person       1845–1922   Guesde (2)                                      Jules Guesde — French socialist journalist and politician (1845–1922)
+  0.75  Q3132097   person       1865–1920   Henri Turot (2) + Turot                         Henri Turot — French journalist (1865–1920)
+  0.57  Q51926334  null         1888–       L’Eclair (2)                                    L'Éclair — French newspaper from Paris
+  0.83  Q92562     person       1867–1942   Léon Daudet (2)                                 Léon Daudet — French journalist and writer (1867-1942)
+  0.51  Q3210026   null         1892–1924   Libre Parole (2)                                La Libre Parole — newspaper in France
+  0.81  Q7750      person       1755–1824   Louis XVIII (2)                                 Louis XVIII of France — King of France and Navarre from 1814 to 1815 and from 1815 to 1824 (1755-1
+  0.54  Q7771      person       1773–1850   Louis-Philippe (2)                              Louis-Philippe I — King of the French from 1830 to 1848 (1773-1850)
+  0.61  Q9554      person       1483–1546   Luther (2)                                      Martin Luther — German priest and theologian (1483–1546)
+  0.57  Q589205    person       1754–1812   Malet (2)                                       Claude François de Malet — French general (1754–1812)
+  0.49  Q2015151   person       1841–1893   Malon (2)                                       Benoît Malon — French Socialist, writer, communard, and political leader (1841-1893)
+  0.80  Q1930688   person       1806–1879   Michel Chevalier (2)                            Michel Chevalier — French statesman (1806–1879)
+  0.58  Q457728    place        1856–       Monceau (2) + Monceaules Mines                  Montceau-les-Mines — commune in Saône-et-Loire, France
+  0.82  Q820122    organisation 1793–1795   Mountain (2)                                    The Mountain — political group during the French Revolution
+  0.53  Q151173    person       1767–1815   Murat (2)                                       Joachim Murat — Grand Duke of Berg and Cleves, The king of Naples (1767-1815)
+  0.85  Q1413      person       37–68       Nero (2)                                        Nero — fifth and last Roman Emperor of Julio-Claudian dynasty (54–68)
+  0.88  Q10288     place        500 BC–     Parthenon (2)                                   Parthenon — former temple of Athena on the Athenian Acropolis, Greece
+  0.76  Q3371692   person       1843–1916   Paul Leroy Beaulieu (2) + Paul Leroy-Beaulieu   Paul Leroy-Beaulieu — French economist (1843-1916)
+  0.78  Q7756941   work         1869–       Philosophy of the Unconscious (2)               The Philosophy of the Unconscious — book by Karl Robert Eduard von Hartmann
+  0.38  Q2462868   place                    Priscilla (2)                                   Catacomb of Priscilla — cemetery in Rome, Italy; an archaeological site on the Via Salaria in Rome
+  0.63  Q131018    person       1494–1553   Rabelais (2)                                    François Rabelais — 16th-century French writer and humanist (1494–1553)
+  0.56  Q622774    null         1848–1848   revolution of 1848 (2)                          French Revolution of 1848 — one of a wave of revolutions in 1848 in Europe
+  0.49  Q1747689   polity       753 BC–476  Romans (2)                                      Ancient Rome — country that began growing on the Italian Peninsula from the 8th century BC
+  0.62  Q2410604   person       1855–1927   Rouanet (2)                                     Gustave Rouanet — French journalist and politician (1855–1927)
+  0.46  Q82934     person       1760–1825   Saint Simon (2)                                 Claude Henri de Rouvroy, comte de Saint-Simon — French early socialist theorist (1760-1825)
+  0.55  Q144535    person       1820–1903   Spencer (2)                                     Herbert Spencer — English philosopher and political theorist (1820–1903)
+  0.62  Q8329566   person       1865–1911   Tarbouriech (2)                                 Ernest Tarbouriech — French politician
+  0.53  Q178709    person       1668–1744   Vico (2)                                        Giambattista Vico — Italian philosopher, rhetorician, historian and jurist
+  0.65  Q272912    person       1814–1879   Viollet-le-Duc (2)                              Eugène Viollet-le-Duc — French architect (1814-1879)
+  0.57  Q918361    person       1857–1940   Abbé Loisy (1)                                  Alfred Loisy — French theologian (1857-1940)
+  0.32  Q2820737   null                     Abbey of Thelema (1)                            Abbaye de Thélème
+  0.81  Q41746     person                   Achilles (1)                                    Achilles — Greek mythological hero of the Trojan War
+  0.65  Q181238    place        146 BC–439  Africa (1)                                      Africa — Roman province on the northern African coast covering parts of present-day Tunisia, Alger
+  0.70  Q8409      person       356 BC–323 BC Alexander (1)                                   Alexander the Great — king of Macedonia and conqueror of Achaemenid Persia (356–323 BC)
+  0.62  Q539458    person       1843–1935   Allemane (1)                                    Jean Allemane — French typographer, trade union leader, and politician (1843-1935)
+  0.81  Q228546    person       1840–1897   Alphonse Daudet (1)                             Alphonse Daudet — French novelist, playwright, and poet (1840–1897)
+  0.72  Q1286      place                    Alps (1)                                        Alps — major mountain range system in central Europe
+  0.62  Q42443     person       1844–1924   Anatol France (1)                               Anatole France — French writer (1844–1924)
+  0.49  Q282132    person       1866–1933   Andler (1)                                      Charles Andler — French germanist and philosopher (1866-1933)
+  0.72  Q2864445   person       1849–1902   Arsène Dumont (1)                               Arsène Dumont — French demographer (1849–1902)
+  0.55  Q506620    person       1864–1931   Atlanticus (1)                                  Kārlis Balodis — Economist and Member of the Parliament of Latvia (1864-1931)
+  0.60  Q653621    person       1855–1931   Augagneur (1)                                   Victor Augagneur — French politician (1855-1931)
+  0.30  Q51237919  null         1886–       Autorité (1)                                    L'Autorité — French newspaper
+  0.65  Q678227    battle       1794–       battle of Fleurus (1)                           Battle of Fleurus — 1794 battle during the War of the First Coalition
+  0.63  Q455776    person       1850–1898   Bellamy (1)                                     Edward Bellamy — American author and socialist (1850–1898)
+  0.75  Q174019    place                    Beziers (1)                                     Béziers — city in Hérault, Occitanie, France
+  0.48  Q332449    person       1723–1780   Blackstone (1)                                  William Blackstone — English jurist, judge, and politician (1723–1780)
+  0.37  Q881698    null                     Blanquists (1)                                  Blanquism — socialist current
+  0.82  Q1479      place        500 BC–     Bordeaux (1)                                    Bordeaux — city and commune in Gironde, New Aquitaine, France
+  0.43  Q895042    null                     Boulangism (1)                                  Boulangism — political movement
+  0.48  Q58389     organisation 1272–       Bourbons (1)                                    House of Bourbon — European royal house of French origin
+  0.56  Q951066    person       1869–1944   Braunschvieg (1)                                Léon Brunschvicg — French philosopher (1869–1944)
+  0.48  Q81497     person       1868–1951   Bréhier (1)                                     Louis Bréhier — French historian (1868–1951)
+  0.58  Q179888    person       1862–1932   Briand (1)                                      Aristide Briand — politician, statesman, and Nobel Peace Prize laureate from France (1862-1932)
+  0.49  Q669725    person       1835–1912   Brisson (1)                                     Henri Brisson — French politician (1835-1912)
+  0.70  Q239       place                    Brussels (1)                                    Brussels — municipality in the Brussels-Capital Region and capital of Belgium
+  0.42  Q2847400   person       1857–1909   Buffet (1)                                      André Buffet
+  0.52  Q1048      person       100 BC–44 BC Caesar (1)                                      Julius Caesar — Roman general and dictator
+  0.54  Q2933126   null         1900–1914   Cahiers de la Quinzaine (1)                     Cahiers de la Quinzaine
+  0.56  Q484265    person       1835–1919   Carnegie (1)                                    Andrew Carnegie — Scottish-American industrialist and philanthropist (1835–1919)
+  0.71  Q6343      polity       801 BC–146 BC Carthage (1)                                    Carthage — historical city in Tunisia
+  0.45  Q3372467   person       1842–1904   Cassagnac (1)                                   Paul Adolphe Marie Prosper Granier de Cassagnac — French newspaper founder (1842–1904)
+  0.80  Q5705      polity       801–        Catalonia (1)                                   Catalonia — nationality and autonomous community of Spain
+  0.47  Q573739    person       1853–1905   Cavaignac (1)                                   Jacques Marie Eugène Godefroy Cavaignac — French politician (1853-1905)
+  0.66  Q166092    person       1810–1861   Cavour (1)                                      Camillo Benso di Cavour — first Prime Minister of the Kingdom of Italy from March to June in 1861
+  0.76  Q27433     place                    Central Africa (1)                              Central Africa — core region of the African continent
+  0.37  Q28303     null                     Champ-de-Flore (1)                              Campo de' Fiori — square in Rome, Italy
+  0.50  Q1365006   null         1794–       Chant du Départ (1)                             Chant du départ — French revolutionary composed by Étienne Méhul, lyrics by Marie-Joseph Chénier
+  0.51  Q736424    person       1764–1811   Chénier (1)                                     Marie-Joseph Chénier — French poet, dramatist and politician (1764-1811)
+  0.78  Q3667188   place        –2000       Cherbourg (1)                                   Cherbourg — former commune of Manche, France
+  0.60  Q3592114   person       1864–1936   Clémentel (1)                                   Étienne Clémentel — French politician (1864-1936)
+  0.37  Q6645      null                     Cokaigne (1)                                    Cockaigne — medieval mythical land of plenty
+  0.42  Q201477    person       1743–1794   Condorcet (1)                                   Jean-Antoine-Nicolas de Caritat de Condorcet — French philosopher, mathematician, and political sc
+  0.68  Q8413      person       272–337     Constantine (1)                                 Constantine the Great — Roman emperor from 306 to 337 and first to convert to Christianity (272–33
+  0.65  Q876424    organisation 1789–       Constituent Assembly (1)                        National Constituent Assembly — former political body formed from the National Assembly on 9 July 
+  0.39  Q591512    null         1829–1937   Correspondant (1)                               Le Correspondant — French Catholic review
+  0.53  Q14112     place        1970–       Corsica (1)                                     Corsica — French single territorial collectivity and island in the Mediterranean Sea
+  0.34  Q640021    null         300–        Council of Gangres (1)                          Synod of Gangra — synod held between 340 and 357
+  0.50  Q1315743   null         1851–       coup d’état of 1851 (1)                         1851 French coup d'état — coup d'état staged by Louis-Napoléon Bonaparte
+  0.78  Q1132319   work         1907–       Creative Evolution (1)                          Creative Evolution — essay by Henri Bergson
+  0.58  Q329664    place                    Creusot (1)                                     Le Creusot — commune in Saône-et-Loire, France
+  0.60  Q870851    null         1788–       Critique of Practical Reason (1)                Critique of Practical Reason — 1788 work by Immanuel Kant
+  0.83  Q12546     war          1095–1291   Crusades (1)                                    Crusades — mass military expeditions and wars initiated by the Catholic Church in the High Middle 
+  0.73  Q238731    person       1852–1924   d’Estournelles de Constant (1)                  Paul-Henri-Benjamin d'Estournelles de Constant — French politician (1852-1924)
+  0.59  Q3301022   person       1841–1896   d’Hulst (1)                                     Maurice d'Hulst — French priest (1841-1896)
+  0.46  Q551648    person       1838–1902   Dalou (1)                                       Jules Dalou — French sculptor (1838–1902)
+  0.63  Q1094964   person       1846–1914   Déroulède (1)                                   Paul Déroulède — French author and politician (1846-1914)
+  0.48  Q522308    person       1863–1936   Destrée (1)                                     Jules Destrée — Belgian lawyer and politician (1863–1936)
+  0.82  Q6674      person                   Devil (1)                                       devil — mythical personification of evil
+  0.59  Q3048214   person       1877–1954   Dolléans (1)                                    Édouard Dolléans — French historian (1877–1954)
+  0.62  Q210372    person                   Don Juan (1)                                    Don Juan — legendary, fictional libertine
+  0.48  Q3361      null         1790–       Doubs (1)                                       Doubs — French department with 3 arrondissements
+  0.55  Q313700    person       1550–1588   Duc de Guise (1)                                Henry I of Lorraine, duke of Guise — Duke of Guise (1550-1588)
+  0.50  Q1649453   organisation 1906–1917   Duma (1)                                        State Duma — legislative assembly in the Russian Empire
+  0.55  Q15948     person       1858–1917   Durkheim (1)                                    Émile Durkheim — French sociologist (1858–1917)
+  0.78  Q20875     person       1841–1910   Edward VII (1)                                  Edward VII — King of the United Kingdom from 1901 to 1910
+  0.40  Q2739604   organisation 1707–1800   English Parliament (1)                          Parliament of Great Britain — United English and Scottish parliament 1707–1800
+  0.67  Q3054635   person       1875–1940   Enrico Leone (1)                                Enrico Leone — Italian journalist
+  0.78  Q408673    work         62–         Ephesians (1)                                   Epistle to the Ephesians — New Testament epistle attributed to Paul
+  0.74  Q3057004   person       1826–1898   Ernest Hamel (1)                                Ernest Hamel — French politician, lawyer, writer and poet
+  0.80  Q296076    person       1841–1899   Félix Faure (1)                                 Félix Faure — 7th President of the French Republic (1841–1899)
+  0.49  Q940942    person       1856–1929   Ferri (1)                                       Enrico Ferri — criminologist (1856-1929)
+  0.58  Q170284    null                     Finns (1)                                       Finns — Baltic Finnic ethnic group indigenous to Finland
+  0.45  Q528393    person       1846–1919   Flach (1)                                       Geoffroi Jacques Flach — French jurist and historian (1846–1919)
+  0.59  Q3068564   person       1800–1866   Flocon (1)                                      Ferdinand Flocon — French politician and journalist
+  0.81  Q20097     place        –2015       Florac (1)                                      Florac — former commune in Lozère, France
+  0.56  Q195086    null         1899–       Fort Chabrol (1)                                Fort Chabrol — rocambolesque episode that took place in France, summer of 1899
+  0.37  Q1550565   null         1785–       Foundations of the Metaphysic of Custom (1)     Groundwork of the Metaphysic of Morals — philosophical tract by Immanuel Kant
+  0.44  Q161806    null         1635–       French Academy (1)                              Académie Française — pre-eminent council for the French language
+  0.67  Q307       person       1564–1642   Galileo (1)                                     Galileo Galilei — Italian polymath (1564–1642)
+  0.69  Q38060     polity                   Gaul (1)                                        Gaul — historical region of Western Europe inhabited by Celtic tribes
+  0.62  Q273854    null                     Gauls (1)                                       Gauls — Celtic inhabitants of a large part of Europe called Gaul, before the Roman domination
+  0.56  Q3099751   null         1798–1991   Gazette de Lausanne (1)                         Gazette de Lausanne — Swiss newspaper
+  0.62  Q230302    work         1887–       Généalogie (1)                                  On the Genealogy of Morality — essay by Friedrich Nietzsche
+  0.59  Q61648     person       1805–1871   Gervinus (1)                                    Georg Gottfried Gervinus — German historian and politician (national liberalism), (1805-1871)
+  0.67  Q5879      person       1749–1832   Goethe (1)                                      Johann Wolfgang von Goethe — German writer, artist, natural scientist and politician (1749–1832)
+  0.58  Q248900    person       1857–1905   Grand Duke Sergius (1)                          Grand Duke Sergei Alexandrovich of Russia — Russian grand duke (1857–1905); seventh child and fift
+  0.75  Q504721    organisation 1804–1815   Grande Armée (1)                                Grande Armée — Field Army of the French Imperial Army during the Napoleonic Wars
+  0.53  Q2451197   organisation 1882–1902   Guesdistes (1)                                  French Workers' Party — Socialist party during the French Third Republic
+  0.43  Q2825190   person       1833–1914   Hébrard (1)                                     Adrien Hébrard — French journalist and politician (1834–1914)
+  0.83  Q44403     person       1797–1856   Heinrich Heine (1)                              Heinrich Heine — German poet, writer and literary critic (1797–1856)
+  0.43  Q936976    person       1553–1610   Henri IV (1)                                    Henry IV of France — King of Navarre from 1572 to 1610 and King of France from 1589 to 1610 (1553-
+  0.73  Q377169    person       1867–1952   Henry Bérenger (1)                              Victor Henri Bérenger — French diplomat (1867-1952)
+  0.69  Q38370     person       1491–1547   Henry VIII (1)                                  Henry VIII of England — King of England from 1509 to 1547 (1491–1547)
+  0.43  Q170072    polity       1581–1795   Holland (1)                                     Dutch Republic — predecessor state of the Netherlands (1581–1795)
+  0.75  Q159583    polity                   Holy See (1)                                    Holy See — jurisdiction of the Bishop of Rome and the sovereign entity presiding over Vatican City
+  0.63  Q101935    null                     Huguenots (1)                                   Huguenots — ethnoreligious group of French Calvinists
+  0.83  Q8275      work         800 BC–     Iliad (1)                                       Iliad — epic poem attributed to Homer
+  0.56  Q1470431   null         1875–       Institut Catholique de Paris (1)                Catholic University of Paris — private Catholic university in Paris, France
+  0.54  Q671542    war          1848–1848   insurrection of the month of June (1)           June Days Uprising — June 1848 revolt in France
+  0.38  Q67635     person       1829–1891   Jansen (1)                                      Johannes Janssen — German historian and politician (1829-1891)
+  0.39  Q1287      null         1653–       Jansenist (1)                                   Jansenism — Christian theological movement founded by Cornelius Jansen
+  0.57  Q61954     person       1851–1911   Jellinck (1)                                    Georg Jellinek — German philosopher (1851-1911)
+  0.54  Q855271    battle       1792–       Jemmapes (1)                                    Battle of Jemappes — 1792 battle during the War of the First Coalition
+  0.66  Q3150      place                    Jena (1)                                        Jena — city in Thuringia, Germany
+  0.60  Q131590    work                     Jeremiah (1)                                    Jeremiah — book of the Bible
+  0.83  Q7226      person       1412–1431   Joan of Arc (1)                                 Joan of Arc — French folk heroine (1412–1431), military leader who crowned Charles VII and Roman C
+  0.60  Q104028    polity                   Judea (1)                                       Judea — region of ancient Israel
+  0.42  Q3057017   person       1851–1943   Judet (1)                                       Ernest Judet — French journalist
+  0.57  Q648255    null                     Kabyles (1)                                     Kabyle people — Amazigh (Berber) ethnic group indigenous to Kabylia
+  0.58  Q46178     place                    Kabylie (1)                                     Kabylia — region in northern Algeria
+  0.65  Q58784     work         1867–       Kapital (1)                                     Capital: A Critique of Political Economy — foundational theoretical text of Karl Marx
+  0.65  Q82185     place                    La Rochelle (1)                                 La Rochelle — French commune and prefecture of Charente-Maritime, New Aquitaine
+  0.71  Q104154    person       1811–1877   Le Verrier (1)                                  Urbain Le Verrier — French astronomer (1811-1877)
+  0.42  Q151005    battle       1813–1813   Leipzig (1)                                     Battle of Leipzig — major battle during the War of the Sixth Coalition against Napoleon (1813)
+  0.80  Q583065    person       1854–1907   Léo Taxil (1)                                   Léo Taxil — French writer (1854–1907)
+  0.70  Q102276265 work         1905–       Les Morticoles (1)                              Les morticoles — book
+  0.53  Q34628     person       1729–1781   Lessing (1)                                     Gotthold Ephraim Lessing — German writer, philosopher, publicist, and art critic (1729-1781)
+  0.70  Q45656     place                    Limoges (1)                                     Limoges — commune in Haute-Vienne, France
+  0.62  Q318535    place                    Longwy (1)                                      Longwy — French commune in Meurthe-et-Moselle, Grand Est
+  0.51  Q3262554   person       1867–1940   Louis Dreyfus (1)                               Louis Louis-Dreyfus — French politician (1867–1940)
+  0.77  Q7742      person       1638–1715   Louis XIV (1)                                   Louis XIV of France — King of France and Navarre from 1643 to 1715 (1638-1715)
+  0.51  Q3060240   person       1852–1922   Lur-Saluces (1)                                 Eugène de Lur-Saluces — French journalist (1852-1922)
+  0.58  Q158838    person       1808–1893   MacMahon (1)                                    Patrice de MacMahon — third President of the French Republic (1808–1893)
+  0.45  Q9458      person       571–632     Mahomet (1)                                     Muhammad — Arabian political leader and the founder of Islam (c. 570–632)
+  0.66  Q81126     place                    Manchuria (1)                                   Manchuria — geographic region in Northeast Asia
+  0.66  Q40591     work         1848–       Manifesto (1)                                   The Communist Manifesto — 1848 publication written by Karl Marx and Friedrich Engels
+  0.59  Q1064      person       1785–1873   Manzoni (1)                                     Alessandro Manzoni — Italian writer and poet (1785–1873)
+  0.77  Q2019775   person       1862–1922   Marcel Sembat (1)                               Marcel Sembat — French politician (1862–1922)
+  0.57  Q41180     null         1792–       Marseillaise (1)                                La Marseillaise — national anthem of France
+  0.47  Q23482     place        600 BC–     Marseilles (1)                                  Marseille — French city and commune
+  0.62  Q89370218  place                    Martinique (1)                                  Martinique — island in the Lesser Antilles
+  0.61  Q3224404   organisation 1883–1944   Matin (1)                                       Le Matin — French newspaper
+  0.75  Q3302630   person       1873–1957   Maxime Leroy (1)                                Maxime Leroy — jurist, social historian (1873-1957)
+  0.58  Q459914    person       1838–1925   Méline (1)                                      Jules Méline — French politician (1838-1925)
+  0.56  Q1373343   work                     Memorabilia (1)                                 Memorabilia — 371 BCE collection of Socratic dialogues
+  0.71  Q59488     organisation             Merovingians (1)                                Merovingian dynasty — Frankish aristocratic family that ruled from the 5th century to 751
+  0.76  Q1209859   work         1764–       Minna von Barnhelm (1)                          Minna von Barnhelm — play written by Gotthold Ephraim Lessing
+  0.83  Q687       person       1622–1673   Molière (1)                                     Molière — French playwright and actor (1622–1673)
+  0.53  Q561583    person       1846–1929   Monis (1)                                       Ernest Monis — French politician (1846-1929)
+  0.57  Q138681    null         120–        Montanists (1)                                  Montanism — 2nd century Christian movement
+  0.54  Q965335    person       1811–1865   Morny (1)                                       Charles de Morny, Duke of Morny — French statesman (1811-1865)
+  0.40  Q2475967   person       1841–1914   Mun (1)                                         Adrien Albert Marie de Mun — French politician (1841–1914)
+  0.69  Q12191     place                    Nantes (1)                                      Nantes — city in Loire-Atlantique, Pays de la Loire, France
+  0.61  Q219825    null         1792–1795   National Convention (1)                         National Convention — single-chamber assembly in France from 21 September 1792 to 26 October 1795
+  0.65  Q332       null                     Neptune (1)                                     Neptune — eighth and farthest planet from the Sun in the Solar System, mainly composed of ice and 
+  0.61  Q60        polity       1624–       New York (1)                                    New York City — most populous city in the United States
+  0.50  Q1002432   place        1814–       New-Harmony (1)                                 New Harmony — human settlement in Posey County, Indiana, United States of America
+  0.80  Q201861    person       1751 BC–1638 BC Nimrod (1)                                      Nimrod — king of Shinar (Genesis 10)
+  0.60  Q2981      place        1163–       Notre Dame (1)                                  Notre-Dame de Paris — cathedral in Paris
+  0.70  Q12901244  place                    Numidia (1)                                     Numidia — Roman province
+  0.84  Q23441     person       1848–1917   Octave Mirbeau (1)                              Octave Mirbeau — French writer, art critic and journalist (1848–1917)
+  0.77  Q19786     work                     Old Testament (1)                               Old Testament — first division of the Christian biblical canon
+  0.56  Q1053359   work         1872–       Origin of Tragedy (1)                           The Birth of Tragedy — 1872 essay by Friedrich Nietzsche
+  0.40  Q330199    person       1854–1921   Ostrogorski (1)                                 Moisey Ostrogorsky — Belarusian academic (1854-1921)
+  0.74  Q735370    person       1833–1886   Paul Bert (1)                                   Paul Bert — French zoologist, physiologist and politician (1833-1886)
+  0.65  Q3383454   person       1841–1914   Paul Guieysse (1)                               Pierre-Paul Guieysse — French politician (1841–1914)
+  0.54  Q177139    person       1843–1904   Paul Tennery (1)                                Paul Tannery — French mathematician (1843–1904)
+  0.66  Q334965    person       1873–1914   Peguy (1)                                       Charles Péguy — French poet, essayist, and editor (1873–1914)
+  0.81  Q1400      polity       1787–       Pennsylvania (1)                                Pennsylvania — state of the United States of America
+  0.78  Q17360856  work         1670–       Pensées (1)                                     Pensées — work by Blaise Pascal
+  0.58  Q749040    person       1805–1875   Perdiguier (1)                                  Agricol Perdiguier — French joiner, writer and politician (1805-1875)
+  0.82  Q80398     person       494 BC–429 BC Pericles (1)                                    Pericles — Athenian statesman, orator and general (c. 495 – 429 BC)
+  0.50  Q2115162   null         1863–1944   Petit Journal (1)                               Le Petit Journal — Parisian daily newspaper (1863-1944)
+  0.46  Q273626    null         1794–       Polytechnique (1)                               École polytechnique — French engineering grande école (selective higher education institution)
+  0.72  Q1027800   polity       1806–       Pottsville (1)                                  Pottsville — city in central Schuylkill County, Pennsylvania, United States
+  0.78  Q1167658   work         1847–       Poverty of Philosophy (1)                       The Poverty of Philosophy — essay by Karl Marx
+  0.55  Q710052    person       1870–1940   Professor Bougie (1)                            Célestin Bouglé — French philosopher (1870-1940)
+  0.48  Q83160     null                     Prometheus (1)                                  Prometheus — Titan, culture hero, and trickster figure in Greek mythology who defied the gods; son
+  0.60  Q1279437   work         1657–       Provinciales (1)                                Lettres provinciales — book by Blaise Pascal
+  0.76  Q12431     place                    Pyrenees (1)                                    Pyrenees — range of mountains in southwest Europe
+  0.56  Q13575     person       1694–1774   Quesnay (1)                                     François Quesnay — French economist (1694–1774)
+  0.59  Q480       work         1605–       Quixotes (1)                                    Don Quixote — 1605 and 1615 novel by Miguel de Cervantes
+  0.49  Q727782    person       1713–1796   Raynal (1)                                      Guillaume Thomas François Raynal — French writer (1713-1796)
+  0.49  Q463441    person       1839–1916   Ribot (1)                                       Théodule-Armand Ribot — French psychologist (1839-1916)
+  0.79  Q179374    person       1771–1858   Robert Owen (1)                                 Robert Owen — Welsh textile manufacturer and social reformer (1771–1858)
+  0.76  Q5463      place                    Rocky Mountains (1)                             Rocky Mountains — major mountain range in western North America
+  0.54  Q33866     person       1858–1919   Roosevelt (1)                                   Theodore Roosevelt — 26th President of the United States from 1901 to 1909 (1858–1919)
+  0.45  Q1918252   null                     Rosinante (1)                                   Rocinante — horse of Don Quixote
+  0.41  Q159386    organisation             Rothschilds (1)                                 Rothschild family — family descending from Mayer Amschel Rothschild
+  0.42  Q192371    person       69–155      Saint Polycarpe (1)                             Polycarp — bishop of Smyrna and martyr (69–155)
+  0.22  Q1132066   null         1802–       Saint-Cyr (1)                                   École Spéciale Militaire de Saint-Cyr — French military academy
+  0.68  Q42716     place                    Saint-Etienne (1)                               Saint-Étienne — commune in Loire, France
+  0.56  Q208889    place                    Saint-Ouen (1)                                  Saint-Ouen-sur-Seine — French commune in Seine-Saint-Denis, Île-de-France
+  0.67  Q1063392   person       1804–1869   Sainte-Beuve (1)                                Charles-Augustin Sainte-Beuve — French literary critic (1804–1869)
+  0.46  Q2862890   organisation 1794–       Sambre-et-Meuse (1)                             Army of Sambre-et-Meuse — one of the armies of the French Revolution formed on 29 June 1794
+  0.79  Q22670     person       1759–1805   Schiller (1)                                    Friedrich Schiller — German playwright, poet, philosopher and historian (1759–1805)
+  0.63  Q71092     polity       1852–1870   Second Empire (1)                               Second French Empire — government of France under Napoleon III, from 1852 to 1870
+  0.60  Q3057186   person       1866–1955   Seillière (1)                                   Ernest Seillière — French writer (1866-1955)
+  0.74  Q218578    work         1849–       Seven Lamps of Architecture (1)                 The Seven Lamps of Architecture — Essay on architecture by John Ruskin
+  0.75  Q81720     place                    Silesia (1)                                     Silesia — region of Central Europe now located mostly in Poland, with small parts in the Czech Rep
+  0.56  Q124073    person       1773–1842   Sismondi (1)                                    Jean Charles Léonard de Sismondi — Swiss economist and historian (1773-1842)
+  0.78  Q1528836   organisation 1833–       society of Saint Vincent de Paul (1)            Society of Saint Vincent de Paul — international charity organization of lay Catholics
+  0.60  Q48235     null         300 BC–     Stoics (1)                                      stoicism — school of Hellenistic philosophy who held that the practice of virtue suffices to attai
+  0.46  Q8486557   work                     Struggles of the Classes (1)                    The Class Struggles in France, 1848 to 1850 — essay by Karl Marx
+  0.60  Q123399    person       1871–1944   Sudekum (1)                                     Albert Südekum — German politician (1871-1944)
+  0.76  Q3492      place                    Sumatra (1)                                     Sumatra — island in western Indonesia, westernmost of the Sunda Islands
+  0.80  Q432139    organisation 1789–1967   Tammany Hall (1)                                Tammany Hall — New York political organization
+  0.54  Q315372    person       1843–1904   Tarde (1)                                       Gabriel Tarde — French sociologist (1843–1904)
+  0.41  Q639137    null         1861–1942   Temps (1)                                       Le Temps — French newspaper (1861-1942)
+  0.58  Q84204     person       1873–1957   Théodore Koerner (1)                            Theodor Körner — Soldier, mayor of Vienna, federal president of Austria (1873-1957)
+  0.70  Q194450    place                    Thermopylae (1)                                 Thermopylae — ancient fortified passage in central Greece
+  0.81  Q140527    work         1844–       Three Musketeers (1)                            The Three Musketeers — 1844 novel by Alexandre Dumas
+  0.68  Q185825    work                     Time and Free Will (1)                          Time and Free Will — Henri Bergson's doctoral thesis, first published in 1889
+  0.59  Q637206    person       1828–1897   Tolain (1)                                      Henri Tolain — Leading member of the French trade union and socialist movement (1828-1897)
+  0.57  Q622778    place                    Tonkin (1)                                      Tonkin — northern part of Vietnam, to the west of the Gulf of Tonkin
+  0.51  Q445317    person       1803–1885   Tousseil (1)                                    Alphonse Toussenel — French naturalist, writer and journalist (1803–1885)
+  0.76  Q234364    place        1564–1883   Tuileries (1)                                   Tuileries Palace — royal and imperial palace in Paris which stood on the right bank of the River S
+  0.72  Q221303    person       1727–1781   Turgot (1)                                      Anne Robert Jacques Turgot — French economist and statesman (1727–1781)
+  0.39  Q372608    null         1460–       University of Bâle (1)                          University of Basel — public university in Basel, Switzerland
+  0.60  Q508185    person       1778–1857   Ure (1)                                         Andrew Ure — Scottish doctor and chemist
+  0.48  Q4411      battle       1792–       Valmy (1)                                       Battle of Valmy — 1792 battle during the War of the First Coalition
+  0.64  Q192839    person       1633–1707   Vauban (1)                                      Sébastien Le Prestre de Vauban — French military engineer (1633–1707)
+  0.57  Q8628      war          1793–1796   Vendéens (1)                                    War in the Vendée — 1793–1796 set of battles between the French revolutionaries and the royalists
+  0.71  Q621       place        1624–       Versailles (1)                                  Versailles — French city and commune in Yvelines, in Île-de-France
+  0.83  Q535       person       1802–1885   Victor Hugo (1)                                 Victor Hugo — French novelist, poet, dramatist and politician (1802–1885)
+  0.47  Q2401710   null         1793–       Vieux Cordelier (1)                             Le Vieux Cordelier — French journal (published 1793–1794)
+  0.60  Q11031     person       1848–1923   Vilredo Pareto (1)                              Vilfredo Pareto — Italian economist and sociologist (1848-1923)
+  0.75  Q209821    place        –2016       Vouziers (1)                                    Vouziers — former commune in Ardennes, France
+  0.79  Q464017    person                   Wandering Jew (1)                               Wandering Jew — European Christian legendary figure of a Jew who taunted Jesus and was cursed to i
+  0.78  Q46083     war          1870–1871   war of 1870 (1)                                 Franco-Prussian War — 1870–1871 military conflict of the Second French Empire versus Prussia and i
+  0.60  Q8676      war          1861–1865   War of Secession (1)                            American Civil War — 1861–1865 civil war in the United States between the North and the South over
+  0.67  Q504       person       1840–1902   Zola (1)                                        Émile Zola — French novelist, journalist, playwright, and poet (1840–1902)
+
+Review: not fed until a human flips them (overrides): 123
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.78  Q19075784  work         1891–       November (9) + Besides                          Besides the Autumn poets sing — poem by Emily Dickinson
+        the name is one of its aliases; 1891, before the era; 1 sitelinks; 8 mentions; no other candidate; held: a one-word name for an item known to 1 sites; also as Besides (1)
+  0.83  Q1130553   organisation 1642–1678   Parliamentarians (5)                            Roundhead — name given to the supporters of the Parliament during the English Civil War
+        the name is one of its aliases; 1642–1678, before the era; 32 sitelinks; 5 mentions; no other candidate; held: a one-word name for an item known to 32 sites
+  0.58  Q7186      person       1867–1934   Mme (4)                                         Marie Curie — Polish-born French physicist and chemist (1867–1934)
+        only the start of its name matches; 1867–1934, in the era 1905–1908; 252 sitelinks; 4 mentions; next: Q213163 Élisabeth Louise Vigée Le Brun; held: only the start of its name matches
+  0.81  Q7137461   organisation 1877–2013   Parisian (4)                                    Parisian — defunct American department store chain
+        the name is its label; 1877–2013, in the era 1905–1908; 3 sitelinks; 4 mentions; no other candidate; held: a one-word name for an item known to 3 sites
+  0.67  Q101849    organisation 1519–       Réforme (4) + Calvinist                         Reformed Christianity — branch of Protestantism
+        the name is one word of its name; 1519–, in the era 1905–1908; 95 sitelinks; 1 mention; next: Q1926952 Calvinist Republic of Ghent; also as Calvinist (1)
+  0.76  Q34266     polity       1721–1917   Russian (4)                                     Russian Empire — former empire in Eurasia and North America (1721–1917)
+        the name is one word of its name; 1721–1917, in the era 1905–1908; 156 sitelinks; 4 mentions; no other candidate; held: "Russia" tags Q159 in the book now
+  0.69  Q1371109   place                    Stock Exchange (4)                              Palácio da Bolsa — building in Porto, Porto District, Portugal
+        the name’s words are in its name; undated; 21 sitelinks; 4 mentions; no other candidate
+  0.47  Q141817    polity                   Americans (3)                                   German Americans — ethnic group; Americans of German birth or descent
+        the name is one word of its name; undated; 31 sitelinks; 3 mentions; next: Q19128351 Americans; held: Q19128351 Americans is close behind; a one-word name for an item known to 31 sites
+  0.41  Q843874    place                    Bourse (3)                                      Bourseul — commune in Côtes-d'Armor, France
+        only the start of its name matches; undated; 44 sitelinks; 3 mentions; next: Q1090644 Bourseville; held: only the start of its name matches; Q1090644 Bourseville is close behind
+  0.72  Q76048     polity       1885–1908   État (3)                                        Congo Free State — area in Central Africa controlled by Leopold II of Belgium (1885–1908)
+        the name is one word of its name; 1885–1908, in the era 1905–1908; 66 sitelinks; 3 mentions; no other candidate
+  0.52  Q46        place                    European (3)                                    Europe — terrestrial continent located in north-western Eurasia
+        the name is one word of its name; undated; 408 sitelinks; 3 mentions; next: Q1286 Alps; held: Q1286 Alps is close behind
+  0.69  Q464017    person                   Jew (3)                                         Wandering Jew — European Christian legendary figure of a Jew who taunted Jesus and was cursed to i
+        the name is one word of its name; of legend; 40 sitelinks; 3 mentions; no other candidate
+  0.74  Q19814     organisation             Latin (3)                                       Romance langages — group of Indo-European languages, direct descendants of Vulgar Latin
+        the name is one of its aliases; undated; 161 sitelinks; 3 mentions; next: Q597526 Latin Church
+  0.58  Q138745269 work         1795–       Mélanges (3)                                    Mêlanges militaires, littéraires et sentimentaires — series of works by Charles Joseph de Ligne, 1
+        the name is one word of its name; 1795, before the era; 0 sitelinks; 3 mentions; no other candidate; held: a one-word name for an item known to 0 sites
+  0.63  Q676078    organisation 1848–       National Council (3)                            National Council of Switzerland — lower house
+        the name’s words are in its name; 1848–, in the era 1905–1908; 34 sitelinks; 3 mentions; next: Q1127198 National Council; held: Q1127198 National Council is close behind
+  0.59  Q34503     person       1432–1481   Sultan (3)                                      Mehmed II — seventh Sultan of the Ottoman Empire (1444–1446, 1451–1481)
+        the name is one word of its name; 1432–1481, before the era; 123 sitelinks; 3 mentions; next: Q1505643 Sultan; held: Q1505643 Sultan is close behind
+  0.70  Q12612     place                    West (3) + Far West                             Western United States — region comprising the westernmost states of the United States
+        the name is one of its aliases; undated; 57 sitelinks; 1 mention; no other candidate; also as Far West (1)
+  0.62  Q6861027   war          146 BC–     Achaean (2)                                     Achaean War — 146 BCE war between Rome and the Achaean League
+        the name is one word of its name; 146 BC–146 BC, before the era; 16 sitelinks; 2 mentions; next: Q107033914 Achaean–Byzantine War; held: a one-word name for an item known to 16 sites
+  0.56  Q21        polity       927–        Angleterre (2)                                  England — country in north-west Europe, part of the United Kingdom
+        only the start of its name matches; 927–, in the era 1905–1908; 328 sitelinks; 2 mentions; next: Q179876 Kingdom of England; held: only the start of its name matches
+  0.58  Q2095705   work         1903–       Bourses (2)                                     Traveling Scholarships — novel by Jules Verne
+        only the start of its name matches; 1903, before the era; 20 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 20 sites
+  0.60  Q5705      polity       801–        Catalogne (2)                                   Catalonia — nationality and autonomous community of Spain
+        only the start of its name matches; 801–, in the era 1905–1908; 219 sitelinks; 2 mentions; next: Q15581 Principality of Catalonia; held: only the start of its name matches
+  0.58  Q77        polity       1825–       East (2) + Oriental                             Uruguay — sovereign state in South America
+        the name is one word of its name; 1825–, in the era 1905–1908; 325 sitelinks; 1 mention; next: Q1239 Indian Ocean; also as Oriental (1)
+  0.53  Q624852    work                     Essais (2)                                      Essays — work by Michel de Montaigne
+        only the start of its name matches; undated; 31 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 31 sites
+  0.63  Q41        polity       1821–       Hellenic (2)                                    Greece — country in Southeast Europe
+        the name is one word of its name; 1821–, in the era 1905–1908; 377 sitelinks; 2 mentions; next: Q2042538 Hellenic
+  0.66  Q36380     organisation 1540–       Jesuit (2)                                      Society of Jesus — Catholic order of priests and brothers founded by Ignatius of Loyola and his co
+        the name is one word of its name; 1540–, in the era 1905–1908; 117 sitelinks; 2 mentions; next: Q688472 Jesuit Church
+  0.64  Q3778533   work         1894–       La Guerre (2)                                   La Guerre — painting by Henri Rousseau
+        the name is its label; 1894, before the era; 7 sitelinks; 2 mentions; next: Q2897108 Louis Laguerre; held: Q2897108 Louis Laguerre is close behind
+  0.75  Q652038    work         1664–       Le Monde (2)                                    The World — book by René Descartes
+        the name is one of its aliases; 1664, before the era; 9 sitelinks; 2 mentions; no other candidate; held: "World" is a common word of the book
+  0.41  Q3455379   organisation 1869–       Le Régime (2)                                   Le Régiment de la Chaudière — Canadian Armed Forces Reserve infantry regiment
+        only the start of its name matches; 1869–, in the era 1905–1908; 3 sitelinks; 2 mentions; next: Q3226737 Le Régiment du Saguenay; held: only the start of its name matches; Q3226737 Le Régiment du Saguenay is close behind
+  0.56  Q2092894   work         1837–       Les Illusions (2)                               Illusions perdues — novel by Honoré de Balzac between 1837 and 1843; consists of three parts, star
+        only the start of its name matches; 1837, before the era; 26 sitelinks; 2 mentions; next: Q6684066 Lost Illusions; held: only the start of its name matches
+  0.55  Q1430      person       121–180     Marc Aurèle (2) + Marc-Aurèle                   Marcus Aurelius — 16th Roman Emperor from 161 to 180 and Stoic philosopher
+        only the start of its name matches; 121–180, before the era; 178 sitelinks; 1 mention; next: Q260166 Marc-Aurèle de Foy Suzor-Coté; held: only the start of its name matches; also as Marc-Aurèle (1)
+  0.76  Q6950087   work         1870–       Mémoires (2)                                    Mémoires — 1870 memoir by Hector Berlioz
+        the name is its label; 1870, before the era; 3 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 3 sites
+  0.73  Q19675     organisation 1793–       Musée (2)                                       Louvre Museum — art and archeology museum in Paris, France
+        the name is one word of its name; 1793–, in the era 1905–1908; 171 sitelinks; 2 mentions; no other candidate
+  0.62  Q36        polity       1000–       Pole (2) + Pologne                              Poland — country in Central Europe
+        only the start of its name matches; 1000–, in the era 1905–1908; 391 sitelinks; 1 mention; no other candidate; held: only the start of its name matches; also as Pologne (1)
+  0.52  Q1027274   polity                   Poles (2)                                       Polesí — village in Czechia
+        only the start of its name matches; undated; 25 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 25 sites
+  0.43  Q3543      place                    Potenz (2)                                      Potenza — Italian comune
+        only the start of its name matches; undated; 108 sitelinks; 2 mentions; next: Q16249 province of Potenza; held: only the start of its name matches; Q16249 province of Potenza is close behind
+  0.73  Q1435869   place                    Prairial (2)                                    Saint-Léonard-des-Parcs — commune in Orne, France
+        the name is one of its aliases; undated; 38 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 38 sites
+  0.50  Q142710    person       1576–1639   Rolland (2)                                     Roelant Savery — Flemish painter and printmaker (1576–1639)
+        the name is one word of its name; 1576–1639, before the era; 27 sitelinks; 2 mentions; next: Q21607354 Léon Louis Rolland; held: Q21607354 Léon Louis Rolland is close behind; a one-word name for an item known to 27 sites
+  0.72  Q20531759  work         1851–       Turks (2)                                       Turks — painting by Miner Kilbourne Kellogg
+        the name is its label; 1851, before the era; 0 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 0 sites
+  0.47  Q30        polity       1776–       Amérique (1)                                    United States — country located primarily in North America
+        only the start of its name matches; 1776–, in the era 1905–1908; 427 sitelinks; 1 mention; next: Q155 Brazil; held: only the start of its name matches; Q155 Brazil is close behind; "States" is a common word of the book; "US" is a common word of the book
+  0.59  Q31945     place                    Arabia (1)                                      Arabian Peninsula — peninsula in Western Asia
+        the name is one of its aliases; undated; 151 sitelinks; 1 mention; next: Q221353 Arabia Petraea; held: Q221353 Arabia Petraea is close behind
+  0.60  Q414       polity       1816–       Argentine (1)                                   Argentina — country in South America
+        the name is one word of its name; 1816–, in the era 1905–1908; 372 sitelinks; 1 mention; next: Q511643 Argentine
+  0.42  Q395367    place                    Athenian (1)                                    Ancient Agora of Athens — major archaeological site of Athens
+        the name is one word of its name; undated; 35 sitelinks; 1 mention; next: Q2661131 James Stuart; held: Q2661131 James Stuart is close behind; a one-word name for an item known to 35 sites
+  0.40  Q18358     place                    Battifol (1)                                    Battifollo — Italian comune
+        only the start of its name matches; undated; 53 sitelinks; 1 mention; next: Q3903157 Piero Bargellini; held: only the start of its name matches
+  0.55  Q31        polity       1830–       Belgique (1)                                    Belgium — country in western Europe
+        only the start of its name matches; 1830–, in the era 1905–1908; 385 sitelinks; 1 mention; next: Q206443 Gallia Belgica; held: only the start of its name matches
+  0.55  Q1405      person       63 BC–14    Cæsar (1)                                       Augustus — first emperor of the Roman Empire and founder of the Julio-Claudian dynasty
+        the name is one word of its name; 63 BC–14, before the era; 248 sitelinks; 1 mention; next: Q1048 Julius Caesar; held: Q1048 Julius Caesar is close behind
+  0.62  Q818036    place                    Chambre (1)                                     La Chambre — commune in Savoie, France
+        the name is one of its aliases; undated; 39 sitelinks; 1 mention; next: Q21714 Chambrey; held: a one-word name for an item known to 39 sites
+  0.42  Q43407     place                    Chant (1)                                       Shandong — province in East China
+        only the start of its name matches; undated; 128 sitelinks; 1 mention; next: Q126675 Chantilly; held: only the start of its name matches
+  0.60  Q636113    person       1593–1661   Cornelian (1)                                   Cornelis Janssens van Ceulen — Dutch-English painter (1593-1661)
+        the name is one word of its name; 1593–1661, before the era; 16 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 16 sites
+  0.59  Q939602    polity       1848–       Corsican (1)                                    Corsicana — city in and county seat of Navarro County, Texas, United States
+        only the start of its name matches; 1848–, in the era 1905–1908; 51 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.35  Q664393    place                    Coubé (1)                                       Coubeyrac — commune in Gironde, France
+        only the start of its name matches; undated; 39 sitelinks; 1 mention; next: Q899322 Coubert; held: only the start of its name matches; Q899322 Coubert is close behind; a one-word name for an item known to 39 sites
+  0.45  Q125054955 work         1799–       Counter-revolution (1)                          Counter-revolutionary allegory — painting by anonymous
+        only the start of its name matches; 1799, before the era; 0 sitelinks; 1 mention; no other candidate; held: only the start of its name matches; a one-word name for an item known to 0 sites
+  0.50  Q998678    place                    Croiset (1)                                     Croisette — commune in Pas-de-Calais, France
+        only the start of its name matches; undated; 46 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.56  Q16869     place        330–1922    Czar (1)                                        Constantinople — capital of the Eastern Roman, Latin and Ottoman Empires, currently Istanbul, Turk
+        only the start of its name matches; 330–1922, in the era 1905–1908; 130 sitelinks; 1 mention; next: Q51438 Czarnków; held: only the start of its name matches
+  0.51  Q146307    polity                   Dec (1)                                         Děčín — town in Ústí nad Labem Region, Czech Republic
+        only the start of its name matches; undated; 70 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.53  Q42138     organisation             Devoir (1)                                      citizenship — enjoyment by a citizen of civil and political rights of a polity, as well as incurri
+        only the start of its name matches; undated; 127 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.61  Q1210353   work         1818–       Dictionnaire (1)                                Dictionnaire Infernal — book on demonology by Jacques Auguste Simon Collin de Plancy
+        the name is one word of its name; 1818, before the era; 22 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 22 sites
+  0.60  Q213789    person       1722–1789   Directeur (1)                                   Johann Heinrich Tischbein — painter from Germany (1722-1789)
+        the name is one word of its name; 1722–1789, before the era; 15 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 15 sites
+  0.73  Q153104    person       1891–1969   Dix (1)                                         Otto Dix — German painter and printmaker (1891–1969)
+        the name is one of its aliases; 1891–1969, in the era 1905–1908; 67 sitelinks; 1 mention; next: Q113602 Dixon
+  0.72  Q1470363   place                    Dry (1)                                         Dry — commune in Loiret, France
+        the name is its label; undated; 36 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 36 sites
+  0.52  Q83259     organisation 1794–       École (1)                                       École Normale Supérieure — French "grande école" (ENS Paris)
+        the name is one word of its name; 1794–, in the era 1905–1908; 71 sitelinks; 1 mention; next: Q273441 École; held: Q273441 École is close behind
+  0.48  Q1710383   place        1844–       Église (1)                                      Saint-Vincent-de-Paul church — church in Paris
+        the name is one word of its name; 1844–, in the era 1905–1908; 19 sitelinks; 1 mention; next: Q1010858 Église-Neuve-de-Vergt; held: Q1010858 Église-Neuve-de-Vergt is close behind; a one-word name for an item known to 19 sites
+  0.51  Q1413      person       37–68       Emperor (1)                                     Nero — fifth and last Roman Emperor of Julio-Claudian dynasty (54–68)
+        the name is one word of its name; 37–68, before the era; 138 sitelinks; 1 mention; next: Q7721 Napoleon III; held: Q7721 Napoleon III is close behind; "Emperor" tags Q517 in the book now
+  0.52  Q106683343 work         1882–       Englishmen (1)                                  Englishmen in the Alps — painting by Jaroslav Věšín
+        the name is one word of its name; 1882, before the era; 0 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 0 sites
+  0.51  Q48203     work         57–         Epistle (1)                                     Epistle to the Romans — New Testament epistle attributed to Paul
+        the name is one word of its name; 57, before the era; 121 sitelinks; 1 mention; next: Q128620 Epistle to the Galatians; held: Q128620 Epistle to the Galatians is close behind; its name "Romans" is the book's for Q1747689 Ancient Rome
+  0.62  Q1953      place        782 BC–     Ère (1)                                         Yerevan — capital and largest city of Armenia
+        only the start of its name matches; 782 BC–, in the era 1905–1908; 214 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.42  Q35760     work                     Essai (1)                                       essay — piece of writing often written from an author's personal point of view
+        only the start of its name matches; undated; 120 sitelinks; 1 mention; next: Q467361 Esaias van de Velde; held: only the start of its name matches
+  0.38  Q6813432   organisation             Etat-Major (1)                                  military staff — group of military officers that are responsible for the needs of a unit
+        only the start of its name matches; undated; 52 sitelinks; 1 mention; next: Q495430 general staff; held: only the start of its name matches; Q495430 general staff is close behind
+  0.70  Q26713336  work         1638–       Eucharist (1)                                   Eucharist — painting by Nicolas Poussin
+        the name is its label; 1638, before the era; 1 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 1 sites
+  0.58  Q1408      polity       1787–       Gard (1)                                        New Jersey — state of the United States of America
+        only the start of its name matches; 1787–, in the era 1905–1908; 232 sitelinks; 1 mention; next: Q492374 Gardelegen; held: only the start of its name matches
+  0.53  Q1206189   organisation 1844–       German Catholic (1)                             German Catholics — German catholic dissidence movement
+        only the start of its name matches; 1844–, in the era 1905–1908; 7 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.68  Q83232     place        1900–       Giron (1)                                       Kiruna — urban area in Kiruna Municipality, Sweden
+        the name is one of its aliases; 1900–, in the era 1905–1908; 81 sitelinks; 1 mention; next: Q243028 Giron
+  0.56  Q937284    place                    Greco-Roman (1)                                 Greco-Roman world — regions historically influenced by the language, culture, government and relig
+        the name is one word of its name; undated; 26 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 26 sites
+  0.58  Q517353    place        1201–       Grèves (1)                                      Grevesmühlen — municipality in Germany
+        only the start of its name matches; 1201–, in the era 1905–1908; 42 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.60  Q62378     place        1066–       His Majesty (1)                                 Tower of London — castle in central London, United Kingdom
+        only the start of its name matches; 1066–, in the era 1905–1908; 88 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.66  Q159834    person       655–727     Hubert (1)                                      Hubertus — Christian saint, first bishop of Liège (c.656-727)
+        the name is one of its aliases; 655–727, before the era; 36 sitelinks; 1 mention; next: Q548205 Hubert Robert; held: a one-word name for an item known to 36 sites
+  0.59  Q28872314  work         1901–       International Congress (1)                      International Congress for the History of Religions (1900), Actes — book by collectief
+        the name’s words are in its name; 1901, before the era; 0 sitelinks; 1 mention; no other candidate
+  0.68  Q19904661  work         1887–       Invasion of the Barbarians (1)                  Invasion of the Barbarians — painting by Ulpiano Checa
+        the name is its label; 1887, before the era; 0 sitelinks; 1 mention; no other candidate
+  0.52  Q193748    polity       1200 BC–586 BC Israelite (1)                                   ancient Israel and Judah — ancient civilization of the Levant
+        the name is one word of its name; 1200 BC–586 BC, before the era; 41 sitelinks; 1 mention; next: Q51669 Israelites
+  0.74  Q51669     polity                   Israelites (1)                                  Israelites — Iron Age Hebrew tribal people in Canaan
+        the name is its label; undated; 63 sitelinks; 1 mention; next: Q106776692 Israelites Crossing the Red Sea
+  0.52  Q6527      person       1712–1778   Jacques (1)                                     Jean-Jacques Rousseau — Genevan philosopher, writer, and composer (1712-1778)
+        the name is one word of its name; 1712–1778, before the era; 237 sitelinks; 1 mention; next: Q42443 Anatole France; held: Q42443 Anatole France is close behind
+  0.56  Q25        polity       500–        Kimri (1)                                       Wales — country in north-west Europe, part of the United Kingdom
+        only the start of its name matches; 500–, in the era 1905–1908; 263 sitelinks; 1 mention; next: Q187890 Strait of Kerch; held: only the start of its name matches
+  0.61  Q1418996   place                    L’Union (1)                                     L'Union — commune in Haute-Garonne, France
+        the name is its label; undated; 41 sitelinks; 1 mention; next: Q199347 Saint-Ybard
+  0.70  Q106730331 work         1877–       La Déclaration (1)                              La déclaration — painting by Joseph Caraud
+        the name is its label; 1877, before the era; 1 sitelinks; 1 mention; no other candidate
+  0.68  Q63809249  work         1904–       La France (1)                                   La France — sculpture in the National Gallery of Art (NGA 1002)
+        the name is its label; 1904, before the era; 0 sitelinks; 1 mention; no other candidate
+  0.53  Q17492049  work         1890–       La Lutte (1)                                    La Lutte bretonne — painting by Paul Sérusier
+        the name’s words are in its name; 1890, before the era; 3 sitelinks; 1 mention; next: Q3837491 Jacob Wrestling with the Angel
+  0.52  Q3210806   work         1889–       La Morale (1)                                   La morale anarchiste — essay by Peter Kropotkin first published in 1889
+        the name’s words are in its name; 1889, before the era; 2 sitelinks; 1 mention; next: Q136681794 La Morale universelle, ou les devoirs de l'homme fondés sur sa nature
+  0.68  Q20972873  work         1795–       La Philosophie (1)                              Philosophy in the Bedroom — 1795 novel by Marquis de Sade
+        the name’s words are in its name; 1795, before the era; 19 sitelinks; 1 mention; no other candidate
+  0.50  Q2713465   work         1840–       La Propriété (1)                                What Is Property? — work by Proudhon
+        only the start of its name matches; 1840, before the era; 13 sitelinks; 1 mention; next: Q21679356 The Jacquemotte’s Country Estate in Uccle (Brussels); held: only the start of its name matches
+  0.73  Q17275221  work         1896–       La Vérité (1)                                   Truth Coming Out of Her Well — painting by Jean-Léon Gérôme
+        the name is one of its aliases; 1896, before the era; 18 sitelinks; 1 mention; no other candidate
+  0.58  Q58784     work         1867–       Le Capital (1)                                  Capital: A Critique of Political Economy — foundational theoretical text of Karl Marx
+        only the start of its name matches; 1867, before the era; 89 sitelinks; 1 mention; no other candidate; held: only the start of its name matches; "Capital" is a common word of the book
+  0.66  Q3222461   organisation 1901–       Le Droit (1)                                    Le Droit Humain – French Federation
+        the name’s words are in its name; 1901–, in the era 1905–1908; 4 sitelinks; 1 mention; no other candidate
+  0.51  Q3225376   work         1734–       Le Paysan (1)                                   Le Paysan parvenu — novel by Pierre de Marivaux
+        the name’s words are in its name; 1734, before the era; 5 sitelinks; 1 mention; next: Q3225368 Le Paysan du Danube; held: Q3225368 Le Paysan du Danube is close behind
+  0.47  Q309704    person       1818–1894   Leçon (1)                                       Charles Marie René Leconte de Lisle — French poet (1818–1894)
+        only the start of its name matches; 1818–1894, before the era; 61 sitelinks; 1 mention; next: Q83534 John Lawrence LeConte; held: only the start of its name matches
+  0.63  Q1095490   place                    Les Églises (1)                                 Les Églises-d'Argenteuil — commune in Charente-Maritime, France
+        the name’s words are in its name; undated; 36 sitelinks; 1 mention; no other candidate
+  0.63  Q3233798   work         1853–       Les Maîtres (1)                                 Les Maîtres sonneurs — novel by George Sand
+        the name’s words are in its name; 1853, before the era; 3 sitelinks; 1 mention; no other candidate
+  0.54  Q340061    place                    Lion (1)                                        Lion-en-Sullias — commune in Loiret, France
+        the name is one of its aliases; undated; 36 sitelinks; 1 mention; next: Q1410362 Lion-devant-Dun; held: Q1410362 Lion-devant-Dun is close behind; a one-word name for an item known to 36 sites
+  0.50  Q3209638   work         1902–       Lo Sciopero (1)                                 La Grève des électeurs — essay by Octave Mirbeau
+        only the start of its name matches; 1902, before the era; 5 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.53  Q529       person       1822–1895   Louis (1)                                       Louis Pasteur — French chemist and microbiologist (1822–1895)
+        the name is one word of its name; 1822–1895, before the era; 216 sitelinks; 1 mention; next: Q7742 Louis XIV of France; held: Q7742 Louis XIV of France is close behind; the book's longer names give "Louis" to Q7750 Louis XVIII of France (Louis XVIII) and Q7742 Louis XIV of France (Louis XIV) and Q3262554 Louis Louis-Dreyfus (Louis Dreyfus)
+  0.54  Q6727032   person       1872–1920   Madelin (1)                                     Madeline McDowell Breckinridge — American suffragist (1872-1920)
+        only the start of its name matches; 1872–1920, in the era 1905–1908; 10 sitelinks; 1 mention; no other candidate; held: only the start of its name matches; a one-word name for an item known to 10 sites
+  0.72  Q3293786   person       1863–1940   Marius Devèze (1)                               Marius Devèze — French politician (1863–1940)
+        the name is its label; 1863–1940, in the era 1905–1908; 1 sitelinks; 1 mention; no other candidate
+  0.66  Q31348     place        –2018       Mars (1)                                        Mars — commune in Gard, France
+        the name is its label; –2018, in the era 1905–1908; 30 sitelinks; 1 mention; next: Q23482 Marseille; held: Q23482 Marseille is close behind; a one-word name for an item known to 30 sites
+  0.49  Q1063712   polity                   Mauritanias (1)                                 history of Mauritania — aspect of history
+        only the start of its name matches; undated; 25 sitelinks; 1 mention; no other candidate; held: only the start of its name matches; a one-word name for an item known to 25 sites
+  0.42  Q355213    person       1629–1667   Mutz (1)                                        Gabriel Metsu — Dutch painter (1629-1667)
+        only the start of its name matches; 1629–1667, before the era; 37 sitelinks; 1 mention; next: Q22390 Mutzig; held: only the start of its name matches; Q22390 Mutzig is close behind; a one-word name for an item known to 37 sites
+  0.59  Q949699    organisation 1826–       National Congress (1)                           National Congress of Brazil — national legislature of Brazil
+        the name’s words are in its name; 1826–, in the era 1905–1908; 48 sitelinks; 1 mention; next: Q646190 Argentine National Congress; held: Q646190 Argentine National Congress is close behind
+  0.54  Q20        polity       1905–       Norwège (1)                                     Norway — country in Northern Europe
+        only the start of its name matches; 1905–, in the era 1905–1908; 394 sitelinks; 1 mention; next: Q47545 Norwegian Sea; held: only the start of its name matches
+  0.52  Q127834    place                    Nouveau Monde (1)                               New World — Collective term for the Americas and Oceania
+        only the start of its name matches; undated; 100 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.62  Q23441     person       1848–1917   Oct (1)                                         Octave Mirbeau — French writer, art critic and journalist (1848–1917)
+        only the start of its name matches; 1848–1917, in the era 1905–1908; 161 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.56  Q118206691 organisation 1600–       Originally (1)                                  Church of Saint Sebastian, Chiclana — parish church XVI-XVIII century
+        the name is one word of its name; 1600–, in the era 1905–1908; 1 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 1 sites
+  0.60  Q665934    work         625–        Origines (1)                                    Etymologiae — etymological encyclopedia compiled by Isidore of Seville
+        the name is one of its aliases; 625, before the era; 22 sitelinks; 1 mention; next: Q170472 Origen; held: Q170472 Origen is close behind; a one-word name for an item known to 22 sites; "Origins" is a common word of the book
+  0.43  Q17307     person                   Pantalon (1)                                    Pantalone — principal character found in commedia dell'arte
+        only the start of its name matches; undated; 25 sitelinks; 1 mention; next: Q3362446 Pantaloncina; held: only the start of its name matches; a one-word name for an item known to 25 sites
+  0.68  Q3141290   organisation 1901–1972   Radical Socialist (1)                           Radical-Socialist and Radical Republican Party — French political party
+        the name’s words are in its name; 1901–1972, in the era 1905–1908; 10 sitelinks; 1 mention; no other candidate
+  0.74  Q7270      polity                   Republican Government (1)                       republic — form of government where the head of state is elected
+        the name is one of its aliases; undated; 210 sitelinks; 1 mention; no other candidate
+  0.50  Q179374    person       1771–1858   Robert (1)                                      Robert Owen — Welsh textile manufacturer and social reformer (1771–1858)
+        the name is one word of its name; 1771–1858, before the era; 80 sitelinks; 1 mention; next: Q155764 Robert Brown; held: Q155764 Robert Brown is close behind
+  0.58  Q69572     place                    Saxon (1)                                       Saxon — municipality in the canton of Valais, Switzerland
+        the name is its label; undated; 26 sitelinks; 1 mention; next: Q153015 Kingdom of Saxony; held: Q153015 Kingdom of Saxony is close behind; a one-word name for an item known to 26 sites
+  0.58  Q106085    organisation             Scandinavian (1)                                North Germanic — branch of the Germanic languages spoken in the Nordic countries, Estonia, Germany
+        the name is one of its aliases; undated; 84 sitelinks; 1 mention; next: Q21195 Scandinavia; held: Q21195 Scandinavia is close behind
+  0.66  Q241748    polity       1882–1918   Servia (1)                                      Kingdom of Serbia — 1882–1918 kingdom in Southeastern Europe
+        the name is one of its aliases; 1882–1918, in the era 1905–1908; 63 sitelinks; 1 mention; next: Q403 Serbia; held: Q403 Serbia is close behind
+  0.43  Q270222    organisation 1855–       Spartan (1)                                     Michigan State University — public research university in East Lansing, Michigan, United States
+        only the start of its name matches; 1855–, in the era 1905–1908; 50 sitelinks; 1 mention; next: Q773325 Spartanburg; held: only the start of its name matches; Q773325 Spartanburg is close behind
+  0.57  Q656       place        1703–       St (1)                                          Saint Petersburg — federal city and former capital of Russia
+        the name is one word of its name; 1703–, in the era 1905–1908; 273 sitelinks; 1 mention; next: Q1754 Stockholm; held: Q1754 Stockholm is close behind
+  0.44  Q42716     place                    St-Etienne (1)                                  Saint-Étienne — commune in Loire, France
+        only the start of its name matches; undated; 124 sitelinks; 1 mention; next: Q1351690 Toul Cathedral; held: only the start of its name matches
+  0.61  Q429149    place                    Sud-Ouest (1)                                   Djôrô — Sud-Ouest Region of Burkina Faso
+        the name is one of its aliases; undated; 35 sitelinks; 1 mention; next: Q607499 Southwest; held: a one-word name for an item known to 35 sites
+  0.47  Q914       place        1589–       Tsar (1)                                        Volgograd — city and administrative center of Volgograd Oblast in southern Russia
+        only the start of its name matches; 1589–, in the era 1905–1908; 159 sitelinks; 1 mention; next: Q34266 Russian Empire; held: only the start of its name matches; Q34266 Russian Empire is close behind
+  0.56  Q27885055  work         1624–       Unconscious (1)                                 Unconscious Patient (Allegory of Smell) — painting by Rembrandt, Leiden Collection
+        the name is one word of its name; 1624, before the era; 3 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 3 sites
+  0.47  Q1105983   place        1880–       Veri (1)                                        Vérin — commune in Loire, France
+        only the start of its name matches; 1880–, in the era 1905–1908; 37 sitelinks; 1 mention; next: Q1438968 Vérines; held: only the start of its name matches; a one-word name for an item known to 37 sites
+
+Book-only names: 126, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Marx": 'Q9061', // Karl Marx (in the shelf)
+  "Jaurès": 'Q12688', // Jean Jaurès (in the shelf)
+  "Renan": 'Q157155', // Ernest Renan (in the shelf)
+  "Church": 'Q9592', // Catholic Church (in the shelf)
+  "Tocqueville": 'Q140694', // Alexis de Tocqueville (in the shelf)
+  "Hartmann": 'Q77057', // Eduard von Hartmann (in the shelf)
+  "Molinari": 'Q468473', // Gustave de Molinari (in the shelf)
+  "Pascal": 'Q1290', // Blaise Pascal (in the shelf)
+  "Taine": 'Q297726', // Hippolyte Taine (in the shelf)
+  "America": 'Q30', // United States (in the shelf)
+  "Sorel": 'Q313666', // Georges Sorel (in the shelf)
+  "Allard": 'Q970329', // Paul Allard (in the shelf)
+  "League": 'Q696189', // Catholic League (in the shelf)
+  "Newman": 'Q44490', // John Henry Newman (in the shelf)
+  "Rousseau": 'Q6527', // Jean-Jacques Rousseau (in the shelf)
+  "Bureau": 'Q61764346', // Paul Bureau (in the shelf)
+  "Commune": 'Q133132', // Paris Commune (in the shelf)
+  "Greeks": 'Q11772', // Ancient Greece (in the shelf)
+  "Robespierre": 'Q44197', // Maximilien Robespierre (in the shelf)
+  "Aurore": 'Q2599521', // L'Aurore (in the shelf)
+  "L’Ancien Régime": 'Q3178724', // The Old Regime and the Revolution (in the shelf)
+  "Parnell": 'Q317436', // Charles Stewart Parnell (in the shelf)
+  "Witte": 'Q155329', // Sergei Witte (in the shelf)
+  "Croce": 'Q192348', // Benedetto Croce (in the shelf)
+  "Renard": 'Q14869771', // Georges Renard (in the shelf)
+  "Guérard": 'Q3059912', // Eugène Guérard (in the shelf)
+  "Hervé": 'Q764182', // Gustave Hervé (in the shelf)
+  "Maine": 'Q1195523', // Henry James Sumner Maine (in the shelf)
+  "Vandevelde": 'Q286556', // Émile Vandervelde (in the shelf)
+  "Bon": 'Q294572', // Gustave Le Bon (in the shelf)
+  "Bonnier": 'Q1063760', // Charles Bonnier (in the shelf)
+  "Bourdeau": 'Q2956366', // Jean Bourdeau (in the shelf)
+  "Concordat": 'Q1428015', // Concordat of 1801 (in the shelf)
+  "Escobar": 'Q129402', // Antonio Escobar y Mendoza (in the shelf)
+  "General André": 'Q666579', // Louis André (in the shelf)
+  "Guieysse": 'Q8323043', // Charles Guieysse (in the shelf)
+  "Seilhac": 'Q55672250', // Léon de Seilhac (in the shelf)
+  "Mazzini": 'Q187336', // Giuseppe Mazzini (in the shelf)
+  "Métin": 'Q2831425', // Albert Métin (in the shelf)
+  "Vogüé": 'Q16053', // Melchior de Vogüé (in the shelf)
+  "Acilii": 'Q11924317', // Acilii Glabriones (in the shelf)
+  "Algeria": 'Q218272', // French Algeria (in the shelf)
+  "Allemanistes": 'Q2705289', // Revolutionary Socialist Workers' Party (in the shelf)
+  "Boileau": 'Q188857', // Nicolas Boileau-Despréaux (in the shelf)
+  "Brentano": 'Q62830', // Lujo Brentano (in the shelf)
+  "Brentano of Munich": 'Q62830', // Lujo Brentano (in the shelf)
+  "Calvin": 'Q37577', // John Calvin (in the shelf)
+  "Chamber of Deputies": 'Q320283', // Chamber of Deputies (in the shelf)
+  "Court of Cassation": 'Q1138599', // Court of Cassation (in the shelf)
+  "Deville": 'Q1489558', // Gabriel Deville (in the shelf)
+  "Roy": 'Q274358', // Édouard Le Roy (in the shelf)
+  "Pressensé": 'Q3081753', // Francis de Pressensé (in the shelf)
+  "Turot": 'Q3132097', // Henri Turot (in the shelf)
+  "Louis-Philippe": 'Q7771', // Louis-Philippe I (in the shelf)
+  "Luther": 'Q9554', // Martin Luther (in the shelf)
+  "Malet": 'Q589205', // Claude François de Malet (in the shelf)
+  "Monceau": 'Q457728', // Montceau-les-Mines (in the shelf)
+  "Monceaules Mines": 'Q457728', // Montceau-les-Mines (in the shelf)
+  "Mountain": 'Q820122', // The Mountain (in the shelf)
+  "Murat": 'Q151173', // Joachim Murat (in the shelf)
+  "Priscilla": 'Q2462868', // Catacomb of Priscilla (in the shelf)
+  "Romans": 'Q1747689', // Ancient Rome (in the shelf)
+  "Saint Simon": 'Q82934', // Claude Henri de Rouvroy, comte de Saint-Simon (in the shelf)
+  "Spencer": 'Q144535', // Herbert Spencer (in the shelf)
+  "Vico": 'Q178709', // Giambattista Vico (in the shelf)
+  "Abbé Loisy": 'Q918361', // Alfred Loisy (in the shelf)
+  "Alexander": 'Q8409', // Alexander the Great (in the shelf)
+  "Anatol France": 'Q42443', // Anatole France (in the shelf)
+  "Bellamy": 'Q455776', // Edward Bellamy (in the shelf)
+  "Blackstone": 'Q332449', // William Blackstone (in the shelf)
+  "Blanquists": 'Q881698', // Blanquism (in the shelf)
+  "Braunschvieg": 'Q951066', // Léon Brunschvicg (in the shelf)
+  "Bréhier": 'Q81497', // Louis Bréhier (in the shelf)
+  "Buffet": 'Q2847400', // André Buffet (in the shelf)
+  "Caesar": 'Q1048', // Julius Caesar (in the shelf)
+  "Carnegie": 'Q484265', // Andrew Carnegie (in the shelf)
+  "Cavaignac": 'Q573739', // Jacques Marie Eugène Godefroy Cavaignac (in the shelf)
+  "Champ-de-Flore": 'Q28303', // Campo de' Fiori (in the shelf)
+  "Chénier": 'Q736424', // Marie-Joseph Chénier (in the shelf)
+  "Correspondant": 'Q591512', // Le Correspondant (in the shelf)
+  "Creusot": 'Q329664', // Le Creusot (in the shelf)
+  "Duma": 'Q1649453', // State Duma (in the shelf)
+  "English Parliament": 'Q2739604', // Parliament of Great Britain (in the shelf)
+  "Flocon": 'Q3068564', // Ferdinand Flocon (in the shelf)
+  "Foundations of the Metaphysic of Custom": 'Q1550565', // Groundwork of the Metaphysic of Morals (in the shelf)
+  "Galileo": 'Q307', // Galileo Galilei (in the shelf)
+  "Généalogie": 'Q230302', // On the Genealogy of Morality (in the shelf)
+  "Gervinus": 'Q61648', // Georg Gottfried Gervinus (in the shelf)
+  "Grand Duke Sergius": 'Q248900', // Grand Duke Sergei Alexandrovich of Russia (in the shelf)
+  "Guesdistes": 'Q2451197', // French Workers' Party (in the shelf)
+  "Hébrard": 'Q2825190', // Adrien Hébrard (in the shelf)
+  "Holland": 'Q170072', // Dutch Republic (in the shelf)
+  "Jansen": 'Q67635', // Johannes Janssen (in the shelf)
+  "Jansenist": 'Q1287', // Jansenism (in the shelf)
+  "Jellinck": 'Q61954', // Georg Jellinek (in the shelf)
+  "Jemmapes": 'Q855271', // Battle of Jemappes (in the shelf)
+  "Jeremiah": 'Q131590', // Jeremiah (in the shelf)
+  "Judet": 'Q3057017', // Ernest Judet (in the shelf)
+  "Kapital": 'Q58784', // Capital: A Critique of Political Economy (in the shelf)
+  "Leipzig": 'Q151005', // Battle of Leipzig (in the shelf)
+  "Lur-Saluces": 'Q3060240', // Eugène de Lur-Saluces (in the shelf)
+  "MacMahon": 'Q158838', // Patrice de MacMahon (in the shelf)
+  "Mahomet": 'Q9458', // Muhammad (in the shelf)
+  "Manifesto": 'Q40591', // The Communist Manifesto (in the shelf)
+  "Matin": 'Q3224404', // Le Matin (in the shelf)
+  "Méline": 'Q459914', // Jules Méline (in the shelf)
+  "Morny": 'Q965335', // Charles de Morny, Duke of Morny (in the shelf)
+  "New York": 'Q60', // New York City (in the shelf)
+  "Origin of Tragedy": 'Q1053359', // The Birth of Tragedy (in the shelf)
+  "Paul Tennery": 'Q177139', // Paul Tannery (in the shelf)
+  "Peguy": 'Q334965', // Charles Péguy (in the shelf)
+  "Professor Bougie": 'Q710052', // Célestin Bouglé (in the shelf)
+  "Quixotes": 'Q480', // Don Quixote (in the shelf)
+  "Raynal": 'Q727782', // Guillaume Thomas François Raynal (in the shelf)
+  "Roosevelt": 'Q33866', // Theodore Roosevelt (in the shelf)
+  "Saint Polycarpe": 'Q192371', // Polycarp (in the shelf)
+  "Saint-Cyr": 'Q1132066', // École Spéciale Militaire de Saint-Cyr (in the shelf)
+  "Struggles of the Classes": 'Q8486557', // The Class Struggles in France, 1848 to 1850 (in the shelf)
+  "Sudekum": 'Q123399', // Albert Südekum (in the shelf)
+  "Temps": 'Q639137', // Le Temps (in the shelf)
+  "Théodore Koerner": 'Q84204', // Theodor Körner (in the shelf)
+  "Tousseil": 'Q445317', // Alphonse Toussenel (in the shelf)
+  "Valmy": 'Q4411', // Battle of Valmy (in the shelf)
+  "Vendéens": 'Q8628', // War in the Vendée (in the shelf)
+  "Vilredo Pareto": 'Q11031', // Vilfredo Pareto (in the shelf)
+  "Zola": 'Q504', // Émile Zola (in the shelf)
+
+Skipped by the overrides: 44
+  "French" (45) → Q30971 French Polynesia: an adjective
+  "Christian" (31) → Q22670 Friedrich Schiller: an adjective, or a Christian
+  "Greek" (18) → Q9129 Greek: an adjective
+  "Histoire" (16) → Q2635218 Histoire de Gil Blas de Santillane: the first word of several titles
+  "Napoleonic" (14) → Q78994 Napoleonic Wars: an adjective
+  "American" (13) → Q8676 American Civil War: an adjective
+  "Catholics" (13) → Q1206189 German Catholics: the Church’s people
+  "Christians" (13) → Q2415 Kristiansand Municipality: the people
+  "Eng" (13) → Q21 England: an abbreviation
+  "August" (12) → Q84 London: the month
+  "German" (12) → Q46083 Franco-Prussian War: an adjective
+  "June" (11) → Q671542 June Days Uprising: the month
+  "October" (11) → Q116476883 October: the month
+  "English" (10) → Q34640 English Channel: an adjective
+  "La Vie" (9) → Q1799228 La Vie: the first words of Rousiers’s title, La Vie américaine
+  "Roman" (8) → Q202458 Roman: an adjective
+  "Belgian" (7) → Q1095 Limburg: an adjective
+  "Chamber" (7) → Q165090 Chambéry: a piece of the Chamber of Deputies
+  "Parliament" (7) → Q11010 Parliament of the United Kingdom: France’s Chamber, in Clémenceau’s words on the Socialists
+  "Confédération" (4) → Q1125638 General Confederation of Labour (France): a piece of the Confédération générale du travail
+  "Empire" (3) → Q60 New York City: the First Empire, the Second and Rome’s by turns
+  "Bousquet" (2) → Q66597447 Denis Bousquet: one of the accused of 1907
+  "Coburg" (2) → Q2104308 Coburg: a title (“the Princess of Coburg”)
+  "Comte" (2) → Q82934 Claude Henri de Rouvroy, comte de Saint-Simon: L. Comte, the pastor of St-Etienne; Auguste Comte by his full name
+  "Fleurus" (2) → Q314922 Fleurus: the place of the battle
+  "Jacobin" (2) → Q179885 Jacobins: an adjective
+  "Marmande" (2) → Q84590785 Marmande: the town, whose item Wikidata dates 2003
+  "Seine" (2) → Q1471 Seine: the department, in a court’s name
+  "Barnhelm" (1) → Q1209859 Minna von Barnhelm: a piece of Minna von Barnhelm
+  "Confédération Générale" (1) → Q1125638 General Confederation of Labour (France): a piece of the Confédération générale du travail
+  "Hegelian" (1) → Q142294151 Hegelianism and Personality: an adjective
+  "Joseph Prudhomme" (1) → Q2566423 Henry Monnier: Monnier’s bourgeois; Wikidata gives the name to Monnier himself
+  "Juan" (1) → Q210372 Don Juan: a piece of Don Juan
+  "Merovingian" (1) → Q59488 Merovingian dynasty: an adjective
+  "Minna" (1) → Q994105 Minna: a piece of Minna von Barnhelm
+  "Northern Africa" (1) → Q27381 North Africa: the same shore, by its present name
+  "Numa Roumestan" (1) → Q108649525 Q108649525: Daudet’s novel, whose item (Q108649525) has no English label
+  "Oh" (1) → Q1397 Ohio: an exclamation
+  "Port Royal" (1) → Q1373887 Port Royal: Sainte-Beuve’s book, with no item found
+  "Richelieu" (1) → Q142306 Richelieu: a street
+  "Saint Vincent de Paul" (1) → Q1710383 Saint-Vincent-de-Paul church: a piece of the Society of Saint Vincent de Paul
+  "Semitic" (1) → Q34049 Semitic: an adjective (“the other Semitic religions”)
+  "Son of God" (1) → Q302 Jesus Christ: Christ, by a title
+  "Vazeilles" (1) → Q244763 Vazeilles-près-Saugues: a deputy
+
+Unresolved: 252
+  "Utopias" (24): no candidate fits: Q121535182 Utopías (undated and little known (2 sitelinks): a namesake); Q105516044 Utopiastadt (undated and little known (3 sitelinks): a namesake); Q126094023 Utopías del 68. De París y Praga a China y México (undated and little known (0 sitelinks): a namesake)
+        c01-p46: …ourse of things; and inversely the makers of [Utopias] have always claimed that the actual state of…
+  "Marxian" (19): no candidate fits: Q109331196 Marxiáns (undated and little known (1 sitelinks): a namesake); Q112516025 Marxiano Melotti (first dated 1970, after 1908)
+        c101-p10: …to group together forces which, according to [Marxian] conceptions, should normally be antagonistic…
+  "Parliamentary Socialists" (18): Wikidata has no item of that name
+        c101-p10: Nowadays [Parliamentary Socialists] no longer entertain the idea of insurrection…
+  "Utopists" (15): no candidate is a person, place, polity, battle, war, organisation or work
+        c104-p25: …story, is a return to the old methods of the [Utopists]. There is no process by which the future can…
+  "Utopia" (10): no candidate fits: Q21042749 Utopia (undated and little known (1 sitelinks): a namesake); Q745835 Utopia (dated 2003, after 1908)
+        c01-p103: …ns employed by them is to represent it, as a [Utopia]; this is easy enough, because there are very…
+  "December" (9): no candidate is a person, place, polity, battle, war, organisation or work
+        c101-n46: [16] The French law of [December] 27, 1892, seems to have foreseen this possib…
+  "July" (9): no candidate fits: Q16183076 July (first dated 1980, after 1908)
+        c01-p128: [July] 15th, 1907
+  "September" (9): no candidate fits: Q230066 Petra Marklund (first dated 1984, after 1908); Q150812 1939 Invasion of Poland (first dated 1939, after 1908)
+        c102-p17: …ct in the best interests of the proletariat ([September] 17, 1905); but how is it possible to know wh…
+  "Dreyfusards" (7): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p58: …e syndicalists to the former position of the [Dreyfusards]; for the moment they are weak, but they are …
+  "Insegnamenti" (7): no candidate fits: Q1580960 Instructions of Amenemhat (undated and little known (15 sitelinks): a namesake)
+        c02-n05: [3] In the [Insegnamenti] sociali della economia contemporanea (writte…
+  "Italian" (7): no candidate fits: Q38 Italy (first dated 1946, after 1908); Q214195 Italian National Institute of Statistics (first dated 1926, after 1908)
+        c01-p80: …eyond good arguments. He considered that the [Italian] philosopher wished to supplement his inadequ…
+  "January" (6): no candidate fits: Q223786 January Jones (first dated 1978, after 1908); Q117454349 January (undated and little known (0 sitelinks): a namesake)
+        c103-p88: …rs, for the suppression of war” (Socialiste, [January] 20, 1906). All this is very clever, but the …
+  "Radicals" (6): no candidate fits: Q1765651 Radicals for Capitalism (dated 2007, after 1908); Q139727816 Radicals and the Republic (undated and little known (0 sitelinks): a namesake); Q3416486 Radicals of the Left (first dated 2004, after 1908)
+        c101-p20: …“the Socialists that I know[8] are excellent [Radicals] who, thinking that social reforms do not adv…
+  "Études" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-n38: [10] Battifol, [Études] d’histoire et de théologie positive, 2nd ser…
+  "Feuilles" (5): no candidate fits: Q59549104 Feuilles d'automne, lac Massawippi (undated and little known (0 sitelinks): a namesake)
+        c01-n06: … must be an exercise involving some effort” ([Feuilles] détachées, p. 231).
+  "Germans" (5): no candidate fits: Q2429732 Germansweek (undated and little known (11 sitelinks): a namesake); Q779169 Germans Abroad (undated and little known (3 sitelinks): a namesake); Q265891 Germansen River (undated and little known (5 sitelinks): a namesake)
+        c01-p118: …must be preserved from the experience of the [Germans] who conquered the Roman Empire; the latter w…
+  "Jewish" (5): no candidate fits: Q666186 Jewish Telegraphic Agency (first dated 1917, after 1908)
+        c01-p73: …ed in accordance with the conceptions of the [Jewish] thinker. “They laboured, they wore themselve…
+  "Le Système" (5): no candidate fits: Q3227495 Le Système Ribadier (undated and little known (4 sitelinks): a namesake); Q139734117 Le système politique suisse (undated and little known (0 sitelinks): a namesake); Q50133847 Le Système Le Pen (undated and little known (0 sitelinks): a namesake)
+        c01-n81: … of certain special circumstances (G. Sorel, [Le Système] historique de Renan, p. 335).
+  "Marxians" (5): no candidate fits: Q109331196 Marxiáns (undated and little known (1 sitelinks): a namesake)
+        c102-n48: …they are no longer threatened by intractable [Marxians], and who have fallen into the snare of the c…
+  "Marxist" (5): no candidate fits: Q499632 Marxist–Leninist Party of Germany (first dated 1982, after 1908); Q2344321 Communist Party of Canada (Marxist–Leninist) (first dated 1970, after 1908); Q550026 Marxist–Leninist Party of Quebec (first dated 1970, after 1908)
+        c02-p06: …ral years. Since the new school calls itself [Marxist], syndicalist, revolutionary, it should have …
+  "Mouvement" (5): no candidate fits: Q533384 Reformist Movement (first dated 2002, after 1908); Q3082595 Mouvement des Entreprises de France (first dated 1946, after 1908); Q28465839 Mouvement Conservateur (first dated 2013, after 1908)
+        c101-n11: …du parti ouvrier français, translated in the [Mouvement] socialiste. October 15, 1900, p. 453. It has…
+  "Utopians" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-p34: … the organisation of labour, to effect which [Utopians] have brought forward so many naive or stupid…
+  "Bloc" (4): no candidate fits: Q735105 Bloc Québécois (first dated 1991, after 1908)
+        c02-p11: …r was not one of those vulgar members of the [Bloc] whose intelligence is hardly superior to tha…
+  "Cahiers" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-n54: …working class against the capitalist class” ([Cahiers] de la Quinzaine, 16ᵉ de la IIᵉ série, pp. 15…
+  "Hence" (4): no candidate fits: Q138569371 Hence (undated and little known (0 sitelinks): a namesake); Q5713089 Henceforward... (undated and little known (1 sitelinks): a namesake); Q114403004 Hence J M Verhagen (undated and little known (0 sitelinks): a namesake)
+        c01-n14: …t action, not by any syllogistic compulsion. [Hence] it is that an intellectual school will alway…
+  "Trades Unions" (4): no candidate fits: Q106412192 Trades Unions Funds Protection Act (undated and little known (0 sitelinks): a namesake)
+        c106-p166: …be too much admired. The great object of the [Trades Unions] is to obtain a recognition of the right to e…
+  "April" (3): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1908); Q2858967 April (first dated 1996, after 1908)
+        c01-n60: …ed me of giving the workers hooligan advice ([April] 7, 1907).
+  "Belgians" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c104-p113: …abhors. Positivism is still admired by a few [Belgians], the employees of the Office du Travail,[43]…
+  "Chagot" (3): no candidate fits: Q19852228 Chagotsang Namgyel Dorje (undated and little known (1 sitelinks): a namesake); Q27317442 Jagotigol (undated and little known (1 sitelinks): a namesake)
+        c106-p102: …akes violent attacks on the priests, and the [Chagot] family is denounced because it forces the mi…
+  "Dreyfusism" (3): Wikidata has no item of that name
+        c102-p22: …ectuals who have come to Socialism by way of [Dreyfusism] from drawing back in horror before the class…
+  "French Socialists" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c101-p04: …cient formula. I remember hearing well-known [French Socialists] say that they found it easier to accept the …
+  "Guesdist" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-p17: … has long been the principal theorist of the [Guesdist] party, would like the Socialists to follow c…
+  "Parliaments" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c104-p03: …re parts in thought—Economic incompetence of [Parliaments].
+  "Saggi" (3): no candidate fits: Q125422654 Saggio sulla storia naturale del Chili (undated and little known (4 sitelinks): a namesake)
+        c104-n26: …merous and sometimes enormous (cf. G. Sorel, [Saggi] di critica del marxismo, pp. 51–57).
+  "Utopian" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p103: … few myths which are perfectly free from any [Utopian] element.
+  "Anti-Semites" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c103-p73: …o accused him of being hand in hand with the [Anti-Semites], he might have answered that his duty as a p…
+  "Bergsonian" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p89: …y, utilising the enlightenment we owe to the [Bergsonian] philosophy. The attempt I am about to submit…
+  "Bonapartists" (2): no candidate fits: Q35184828 Bonapartists (undated and little known (3 sitelinks): a namesake)
+        c01-p56: … that of justice” (to borrow a phrase of the [Bonapartists]); when they could not overthrow the governme…
+  "Bousquet-Levy" (2): Wikidata has no item of that name
+        c01-p58: …fore the Cours d’Assises de la Seine, in the [Bousquet-Levy] case, Jaurès said, “I have no superstitious …
+  "Colonel Hartmann" (2): Wikidata has no item of that name
+        c103-p64: …ut this affair was that Jaurès asserted that [Colonel Hartmann], who protested against the system of fiches …
+  "Court of Assizes of the Seine" (2): Wikidata has no item of that name
+        c103-n23: …wspapers, Jaurès, in his evidence before the [Court of Assizes of the Seine] on June 5, 1907, in the Bousquet-Lévy trial,…
+  "English Liberal" (2): no candidate fits: Q6540661 English Liberal Democrats (first dated 1988, after 1908)
+        c101-p73: …ice very much resembles the cowardice of the [English Liberal] party, which constantly proclaims its absolu…
+  "Englishman" (2): no candidate fits: Q5378706 Englishman River (undated and little known (7 sitelinks): a namesake); Q5378707 Englishman River (undated and little known (3 sitelinks): a namesake); Q28736310 Englishman (undated and little known (0 sitelinks): a namesake)
+        c102-p12: …osal, but mainly upon the terror which every [Englishman] felt at the bare announcement of agrarian tr…
+  "February" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c101-p60: … the Government cropped up several times: on [February] 5, 1902, the president of the commission tol…
+  "Fourth Estate" (2): no candidate fits: Q30607187 Fourth Estate Public Benefit Corporation (undated and little known (1 sitelinks): a namesake)
+        c105-n25: … the whole body of Government employees “the [Fourth Estate],” and those in private employment “the Fifth…
+  "L’Allemagne" (2): no candidate fits: Q120070503 L'Allemagne et nous (dated 1945, after 1908); Q141854375 Q141854375 (undated and little known (0 sitelinks): a namesake); Q109629449 l'Allemagne dynastique Tome II: Anhalt-Lippe-Wurtemberg (dated 1979, after 1908)
+        c105-n64: [22] Jansen, [L’Allemagne] et la Réforme, French trans., tome i. p. 361…
+  "La Fin" (2): no candidate fits: Q141790947 Q141790947 (undated and little known (0 sitelinks): a namesake); Q141791116 Q141791116 (undated and little known (0 sitelinks): a namesake); Q141791864 Q141791864 (undated and little known (0 sitelinks): a namesake)
+        c102-n79: [25] Gaston Boissier, [La Fin] du paganisme, livre iv. chap. iii.
+  "La Question" (2): no candidate fits: Q2092954 Question (undated and little known (17 sitelinks): a namesake); Q139734174 La question kurde (undated and little known (0 sitelinks): a namesake); Q20507967 Q20507967 (dated 1913, after 1908)
+        c101-n11: [3] Engels, [La Question] agraire et le socialisme. Critique du progra…
+  "Le Socialisme" (2): no candidate fits: Q139709012 Le socialisme devant ses choix (undated and little known (0 sitelinks): a namesake)
+        c104-n24: [8] Métin, [Le Socialisme] en Angleterre, p. 210. This writer has recei…
+  "Parisians" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c103-p63: …e Fort Chabrol was arranged in order to make [Parisians] believe that they had been on the eve of a c…
+  "Parliamentary Socialist" (2): Wikidata has no item of that name
+        c102-p01: …thods—Casuistry; fundamental identity of the [Parliamentary Socialist] groups.
+  "Psychologie" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c104-n71: [28] G. Le Bon, [Psychologie] du socialisme, 3rd ed. p. 111 and pp. 457–45…
+  "Quand" (2): no candidate fits: Q79140675 Quand (first dated 1969, after 1908)
+        c106-p50: …ow-workers. “The notorious When’s it to be? ([Quand] est-ce?)[20] would be started; everybody get…
+  "Subise" (2): Wikidata has no item of that name
+        c106-p53: …ere pariahs in the “Devoirs de Jacques et de [Subise]”:[24] “Compagnons (carpenters) have been kno…
+  "Terrorists" (2): no candidate fits: Q113019233 Terrorists (undated and little known (0 sitelinks): a namesake); Q139778536 Terrorists and Social Democrats (undated and little known (0 sitelinks): a namesake)
+        c103-p75: …rruptions, and all the dreams with which the [Terrorists] fed their infatuated imaginations; he is eve…
+  "XIXᵉ" (2): no candidate fits: Q134594561 Xixëllonjat School, Prishtinë (undated and little known (1 sitelinks): a namesake); Q108049131 Xixëll Martanesh (first dated 2002, after 1908)
+        c102-n14: …ers (Garilhe, Le clergé séculier français au [XIXᵉ] siècle, pp. 88–89). Syndicalism has no head …
+  "Yankee" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c107-p79: …e singular analogies which exist between the [Yankee], ready for any kind of enterprise, and the a…
+  "Admiral Maréchal" (1): Wikidata has no item of that name
+        c107-n57: …d the ignorance of good manners exhibited by [Admiral Maréchal]. The socialist code has its mysteries; the w…
+  "Aimez-vous" (1): no candidate fits: Q1136202 Aimez-vous Brahms? (dated 1959, after 1908)
+        c107-p17: …known verse of Boileau might not be applied: [Aimez-vous] la muscade? On en a mis partout.[7] I do not…
+  "Americanism" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c104-n76: …or the French middle class; but his ideal is [Americanism], i.e. a very young and very active capitalis…
+  "Antimilitarism" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c103-p03: …ccess and his hatred for the vanquished. IV. [Antimilitarism] as a proof of an abandonment of middle-class…
+  "Architect" (1): no candidate fits: Q16687468 Architect (undated and little known (0 sitelinks): a namesake)
+        c107-n153: … not contradict what we read in the article “[Architect].” From that we learn that the builders often…
+  "Aryan" (1): no candidate fits: Q4802633 Aryan (undated and little known (3 sitelinks): a namesake); Q717920 Aryan Nations (first dated 1970, after 1908); Q21122374 Aryan Khan (first dated 1997, after 1908)
+        c107-n15: …eproach to the Jews, that of having poisoned [Aryan] thought, so elevated and broad, with Hebraic…
+  "Aubervilles" (1): Wikidata has no item of that name
+        c107-n57: …ing listened to the preaching of P. Coubé at [Aubervilles], and he demands that she be admonished by th…
+  "Aurore of September" (1): Wikidata has no item of that name
+        c104-p13: … lost all sense of honest discussion. In the [Aurore of September] 4, 1905, Clemenceau accuses Jaurès of muddli…
+  "Avant-Garde of October" (1): Wikidata has no item of that name
+        c105-n50: [18] In the [Avant-Garde of October] 29, 1905, may be read the report of Lucien R…
+  "Avenir" (1): no candidate fits: Q505337 Avenir (first dated 1988, after 1908); Q4430103 Avenir Sofin (first dated 1909, after 1908)
+        c104-n56: [22] G. Sorel, [Avenir] socialiste des syndicats, p. 12.
+  "Basoche" (1): no candidate fits: Q812679 Basoche (undated and little known (7 sitelinks): a namesake); Q132076958 Q132076958 (first dated 2020, after 1908)
+        c103-n37: [10] [Basoche] was a name given somewhat ironically to all …
+  "Beaux-Arts" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p120: …o little did I think of asking the École des [Beaux-Arts] to provide a teaching suitable to the prolet…
+  "Belgian Sociologists" (1): Wikidata has no item of that name
+        c104-p110: …en been accused, while French Socialists and [Belgian Sociologists], on the contrary, … !
+  "Bibliothèque" (1): no candidate fits: Q193563 Bibliothèque nationale de France (first dated 1994, after 1908); Q2901478 National Library of the Kingdom of Morocco (first dated 1924, after 1908)
+        c107-n66: …lectures given by several professors) in the [Bibliothèque] des sciences sociales, p. 328.
+  "Bill of Rights" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p89: …ly inspired by the admiration excited by the [Bill of Rights] placed at the head of each American constitu…
+  "Bismarckian" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c106-p172: …hich was taken very seriously as long as the [Bismarckian] persecutions maintained a warlike spirit in …
+  "Brothers" (1): no candidate fits: Q4975653 Brothers (dated 1973, after 1908)
+        c106-p47: …ayed a very great part in this progress; the [Brothers] applied the old principles of clerical pedag…
+  "Cabinet" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p62: …hension of Viviani and his companions in the [Cabinet] that people may attempt an insurrection when…
+  "Cæsars" (1): no candidate fits: Q105724045 Caesares (undated and little known (0 sitelinks): a namesake)
+        c106-p110: …lies, the luxuries, and the brutality of the [Cæsars]. Moreover, when unforeseen circumstances bro…
+  "Calvinists" (1): no candidate fits: Q20586943 Calvinists Incorporated (undated and little known (1 sitelinks): a namesake)
+        c01-p39: …y force. In each locality they conquered the [Calvinists] brought about a real catastrophic revolution…
+  "Chapters IV" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p46: … the special meaning that I have given it in [Chapters IV]. and V.), it cannot be reconciled with my co…
+  "Cherry Creek" (1): no candidate fits: Q3459847 Cherry Creek (undated and little known (13 sitelinks): a namesake); Q2962773 Cherry Creek (undated and little known (5 sitelinks): a namesake); Q7995273 White River (undated and little known (5 sitelinks): a namesake)
+        c106-p12: …above the little wooden bridge thrown across [Cherry Creek].”[3]
+  "Clear-headed" (1): Wikidata has no item of that name
+        c02-p19: …es. What then was the use of writing at all? [Clear-headed] people will say that these studies are addre…
+  "Clos-Vougeot" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-n53: …lved the grave question as to who will drink [Clos-Vougeot] in the society of the future (G. Renard, Le …
+  "Colonel Lafaille" (1): Wikidata has no item of that name
+        c103-n79: … the occasion of innumerable atrocities, but [Colonel Lafaille] says that in Catalonia the murders and cruel…
+  "Conciliators" (1): Wikidata has no item of that name
+        c101-p40: …le occupying a high position in the country. [Conciliators] stake their vanity on succeeding, and they w…
+  "Constitution of Virginia" (1): no candidate fits: Q2995091 Constitution of Virginia (undated and little known (6 sitelinks): a namesake)
+        c01-n90: [32] The [Constitution of Virginia] dates from June 1776. The American constitut…
+  "Contrat de Travail" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c107-n146: …eau has devoted a chapter of his book on the [Contrat de Travail] to an explanation of the reasons which justi…
+  "Cours d’Assises" (1): Wikidata has no item of that name
+        c01-p58: Giving evidence on June 5, 1907, before the [Cours d’Assises] de la Seine, in the Bousquet-Levy case, Jaur…
+  "Court of Assizes" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-n38: …ird trial, should not be brought up before a [Court of Assizes]; a court martial can be more easily packed t…
+  "Critica of July" (1): Wikidata has no item of that name
+        c107-n38: …s is what Benedetto Croce pointed out in the [Critica of July] 17, 1907, pp. 317–319. This writer is well k…
+  "Czarism" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-p08: …iticians had prophesied the imminent fall of [Czarism] at the time of the Manchurian defeats, but t…
+  "D’Oudet" (1): Wikidata has no item of that name
+        c106-p105: …roduced by means of an amendment proposed by [D’Oudet], the senator for Doubs.[50]
+  "Débats of August" (1): Wikidata has no item of that name
+        c104-n105: …taat. E. Seillière reviewed this book in the [Débats of August] 16, 1899.
+  "Débats of July" (1): Wikidata has no item of that name
+        c102-n70: …omes to this conclusion in an article in the [Débats of July] 6, 1907, on the prefects of Napoleon I.
+  "Départ" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c107-n128: …mphs of the revolutionary army. The Chant du [Départ] was written by J. M. Chénier shortly before …
+  "Departments" (1): no candidate fits: Q112572558 Departments of the Roman Curia (undated and little known (0 sitelinks): a namesake)
+        c105-p20: …f the “Mountain” were afraid of alarming the [Departments]), admires exceedingly any movement which is …
+  "Deputés" (1): no candidate fits: Q3044925 Non-Attached Members (France) (undated and little known (6 sitelinks): a namesake)
+        c02-n20: …realised; for in a speech in the Chambre des [Deputés] on May 11, 1907, Jaurès called me “the metap…
+  "Devoirs de Jacques" (1): Wikidata has no item of that name
+        c106-p53: …were treated as if they were pariahs in the “[Devoirs de Jacques] et de Subise”:[24] “Compagnons (carpenters) …
+  "Director of the Office" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c106-n119: [55] Millerand did not keep on the former [Director of the Office] du Travail, who was doubtless not pliant eno…
+  "Dogme" (1): no candidate fits: Q2606891 Dogmersfield (undated and little known (12 sitelinks): a namesake); Q17528381 Dogmersfield Park (undated and little known (4 sitelinks): a namesake)
+        c01-n97: [35] E. Le Roy, [Dogme] et critique, p. 239.
+  "Donop" (1): no candidate fits: Q1242042 Donop (undated and little known (1 sitelinks): a namesake); Q60690282 Donoperteich-Hiddeser Bent (first dated 1999, after 1908); Q21996404 Donoperteich-Hiddeser Bent (first dated 1950, after 1908)
+        c107-n151: [66] General [Donop] strongly insists on the incapacity of Napole…
+  "Dreyfusard" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-p31: …t they have invented Socialism, and to a few [Dreyfusard] financiers?
+  "Dumay" (1): no candidate fits: Q767725 Augustin Dumay (first dated 1949, after 1908); Q12211946 Dimeira (undated and little known (2 sitelinks): a namesake); Q32746773 Dumayas Creek (undated and little known (1 sitelinks): a namesake)
+        c106-p114: … the policy pursued in regard to the Church. [Dumay], the Minister of Public Worship, had succeed…
+  "Ein Blick" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c104-n105: [40] Atlanticus, [Ein Blick] in den Zukunftsstaat. E. Seillière reviewed …
+  "Empire the Government" (1): Wikidata has no item of that name
+        c106-p98: At the time of the [Empire the Government] had tried to manipulate the benefit societie…
+  "Enfeebled" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-p40: … the moment by a frenzied desire for renown. [Enfeebled] classes habitually put their trust in people…
+  "English Trade Unionism" (1): Wikidata has no item of that name
+        c107-p112: …hey served to protect routine. If we examine [English Trade Unionism] closely, we find that it also is strongly im…
+  "Established Church" (1): no candidate fits: Q139685194 Established Church, Sectarian People (undated and little known (0 sitelinks): a namesake)
+        c106-p155: … Protestant peoples, the more vigorously the [Established Church] is assailed by dissident sects the greater t…
+  "Failing" (1): no candidate fits: Q139810092 Failing Forward (undated and little known (0 sitelinks): a namesake)
+        c106-p112: …ry VIII., to directly influence the Church. “[Failing] that method,” said Taine, “he adopts another…
+  "Fifth Estate" (1): no candidate fits: Q16992134 Fifth Estate Theatre Company (undated and little known (1 sitelinks): a namesake)
+        c105-n25: …state,” and those in private employment “the [Fifth Estate]”; he said that the first tended to form here…
+  "Florac of Louis Dreyfus" (1): Wikidata has no item of that name
+        c105-n50: …e Unified Socialist Party on the election at [Florac of Louis Dreyfus], a speculator in grain and shareholder of L’…
+  "Free Will" (1): no candidate fits: Q185825 Time and Free Will (undated and little known (6 sitelinks): a namesake); Q21283464 Free Will (dated 2012, after 1908)
+        c01-n93: [33] Bergson, Time and [Free Will], Eng. trans., pp. 231–232. In this philosoph…
+  "French Commissioner-General" (1): Wikidata has no item of that name
+        c104-n24: …tificate of socialism; on July 26, 1904, the [French Commissioner-General] at the St. Louis exhibition said: “M. Métin …
+  "Frenchmen" (1): no candidate fits: Q122551250 Frenchmens Estates (undated and little known (0 sitelinks): a namesake)
+        c104-n77: …sons to earn their own living; he often met “[Frenchmen] who were profoundly shocked by what they cal…
+  "Garilhe" (1): Wikidata has no item of that name
+        c102-n14: … which the Government could discuss matters ([Garilhe], Le clergé séculier français au XIXᵉ siècle,…
+  "General Duhesne" (1): Wikidata has no item of that name
+        c107-p148: … “I have been overwhelmed with praise,” said [General Duhesne], “for things which would not have been notic…
+  "General Jourdain" (1): Wikidata has no item of that name
+        c107-n128: [57] [The battle of Fleurus, won in 1794 by [General Jourdain], was one of the first decisive triumphs of t…
+  "Gérault-Richaurd" (1): Wikidata has no item of that name
+        c107-n57: …Autorité of his having been taken to task by [Gérault-Richaurd], who had given him lessons in good manners.
+  "German Jews" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c101-n13: …ileged brokers. Many of them are naturalised [German Jews], and the licensed brokers utilise this fact …
+  "German Socialist" (1): no candidate fits: Q289166 German Socialist Party (first dated 1918, after 1908); Q5551248 German Socialist Labour Party of Poland (first dated 1925, after 1908); Q5551242 German Socialist Labour Party in Poland – Left (first dated 1931, after 1908)
+        c106-p172: The [German Socialist] party drew its strength particularly from th…
+  "German Socialists" (1): Wikidata has no item of that name
+        c101-p12: …; and there are oppressed in all classes:[4] [German Socialists] have taken a great interest in the adventure…
+  "Germany the Government" (1): Wikidata has no item of that name
+        c102-p12: …s would settle the particular difference. In [Germany the Government] enters into negotiations with the Church eac…
+  "God-State" (1): Wikidata has no item of that name
+        c103-p59: …our fathers were by this superstition of the [God-State], to which they sacrificed so many victims. T…
+  "Gothic" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c107-p152: …information which we possess about the great [Gothic] artists has often been pointed out. Among th…
+  "Government of Méline" (1): Wikidata has no item of that name
+        c106-p79: …ioned to manifest patriotic indignation; the [Government of Méline] protected these antics, which for some month…
+  "Government of Republican Defence" (1): Wikidata has no item of that name
+        c106-p111: …h confidence in the higher officials of the “[Government of Republican Defence].”
+  "Grecque" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-n34: …. and M. Croiset, Histoire de la littérature [Grecque], vol. iii. pp. 472–474).
+  "Gribouille" (1): no candidate fits: Q631323 Gribouille (first dated 1941, after 1908); Q22559195 Lac Gribouille (undated and little known (0 sitelinks): a namesake); Q107226858 Q107226858 (undated and little known (0 sitelinks): a namesake)
+        c104-p10: …. This method of reasoning resembles that of [Gribouille], who threw himself into the water in order t…
+  "Hague Conference the German" (1): Wikidata has no item of that name
+        c101-n24: [9] At The [Hague Conference the German] delegate declared that his country bore the …
+  "Heaven" (1): no candidate fits: Q5694612 Heaven (dated 2004, after 1908)
+        c01-p59: …gnificent gesture, extinguished the lamps of [Heaven], he assumes the attitudes of a matador, at w…
+  "Hebraic" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c107-n15: …d Aryan thought, so elevated and broad, with [Hebraic] monotheism.” He demanded the introduction of…
+  "Hebrew" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c107-p86: …, and prayers recited in ragged clothes. The [Hebrew] poets sang the hope of revenge which existed…
+  "History of the People of Israel" (1): Wikidata has no item of that name
+        c107-p49: …veral months before, the fifth volume of his [History of the People of Israel], and this volume, having been printed from t…
+  "Hulme" (1): no candidate fits: Q3966704 Hulme Walfield (undated and little known (16 sitelinks): a namesake); Q56661250 Hulme (undated and little known (0 sitelinks): a namesake); Q16185391 Charles Hulme (first dated 1953, after 1908)
+        c104-n52: …way his own disciple.” [Eng. trans, by T. E. [Hulme].]
+  "Humanité of February" (1): Wikidata has no item of that name
+        c02-p11: … of the Grand Duke Sergius which appeared in [Humanité of February] 18, 1905; the author was not one of those vu…
+  "If the Syndicalist" (1): Wikidata has no item of that name
+        c105-p40: (2) [If the Syndicalist] general strike is connected with the idea of…
+  "IIᵉ" (1): no candidate fits: Q355045 Iie Sumirat (first dated 1950, after 1908); Q6040460 Institute of International Education (first dated 1919, after 1908); Q4201512 Institute of Immunological Engineering (undated and little known (1 sitelinks): a namesake)
+        c105-n54: …t class” (Cahiers de la Quinzaine, 16ᵉ de la [IIᵉ] série, pp. 159–160). This number contains th…
+  "Il Divenire" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p28: …rticles which appeared in an Italian review, [Il Divenire] sociale,[11] a review which maintains, on th…
+  "In French" (1): no candidate fits: Q28471850 In French’s Forest (undated and little known (0 sitelinks): a namesake)
+        c01-n86: [30] Translator’s Note.—[In French], “braves gens.” Sorel is using the words iro…
+  "Initiation" (1): no candidate fits: Q50383576 Initiation (undated and little known (0 sitelinks): a namesake)
+        c106-p53: …es extracts from really barbarous songs.[23] [Initiation] into the lodge was accompanied by the severe…
+  "Insegnamente" (1): Wikidata has no item of that name
+        c106-n161: …the case of a priest who has lost his faith ([Insegnamente] sociali, pp. 344–345).
+  "International Socialist Congress" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-p53: …an organism having a life of its own. At the [International Socialist Congress] of 1900, the party was warned against the da…
+  "Internationale" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-n50: …(kings of the time) speak in the name of our [Internationale], of our red flag, of our principles, and cry…
+  "Internationalism" (1): no candidate fits: Q2918158 Internationalism (first dated 1964, after 1908); Q2356698 Internationalism or Russification? (dated 1965, after 1908); Q19964308 Internationalismus Buchladen (undated and little known (2 sitelinks): a namesake)
+        c104-p10: …t be subordinated to national solidarity.[1] [Internationalism] is an article of faith about which the most …
+  "Irish" (1): no candidate fits: Q27 Ireland (first dated 1937, after 1908); Q129821 Oireachtas (first dated 1937, after 1908)
+        c102-p13: …f diplomacy is difficult to conduct, and the [Irish] after the death of Parnell do not seem to ha…
+  "Italy Ferri" (1): Wikidata has no item of that name
+        c105-p39: …r intelligence of the Socialist movement. In [Italy Ferri] has symbolised this unison in a rather comic…
+  "Jacques Bardaux" (1): Wikidata has no item of that name
+        c101-n53: … correcting this proof, I read an article by [Jacques Bardaux], pointing out that a carpenter and a miner h…
+  "Japanese" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-n36: … the members of the Duma had congratulated a [Japanese] journalist on the victories of his compatrio…
+  "Jehovah" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p21: …eamed of so much destruction to avenge their [Jehovah] as these literary people dreamed of to satis…
+  "Journal" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c106-n07: … came beaming into the editorial room of the [Journal] des débats. His first words were: ‘I have ac…
+  "Judging" (1): no candidate fits: Q139712724 Judging Rights (undated and little known (0 sitelinks): a namesake)
+        c101-p18: …olt that they would not recognise the facts. [Judging] all things from the abstract point of view o…
+  "Just Reprisals" (1): Wikidata has no item of that name
+        c02-p11: … know what they are talking about. The title [Just Reprisals] warns us that the question is to be treated …
+  "Kaffir" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c101-n13: … only allowed to deal in certain markets—the [Kaffir], Argentine, etc. They are constantly conduct…
+  "Kantism" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c106-p143: … of the Stoics, it was no less remarkable in [Kantism], and it does not seem as if the practical in…
+  "L’Alliance" (1): no candidate fits: Q1324668 Alliance (first dated 2004, after 1908); Q3201715 L'Alliance (dated 2000, after 1908); Q5501796 L'Alliance New York (first dated 1971, after 1908)
+        c105-n80: [26] [L’Alliance] de la démocratie socialiste, p. 15. Marx acc…
+  "L’Humanité of November" (1): Wikidata has no item of that name
+        c103-n65: [22] In [L’Humanité of November] 17, 1904, there is a letter from Paul Guieys…
+  "La Crise" (1): no candidate fits: Q106937999 La crise (undated and little known (0 sitelinks): a namesake); Q2725329 La Crise de la conscience europeenne, 1680-1715 (dated 1935, after 1908); Q118482412 The Crisis of the Mind (dated 1919, after 1908)
+        c01-n69: [21] P. Bureau, [La Crise] morale des temps nouveaux, p. 213. The autho…
+  "LA MÉMOIRE DE LA COMPAGNE DE MA JEUNESSE JE DÉDIE CE LIVRE TOUT INSPIRÉ PAR SON ESPRIT" (1): Wikidata has no item of that name
+        c00-p01: A [LA MÉMOIRE DE LA COMPAGNE DE MA JEUNESSE JE DÉDIE CE LIVRE TOUT INSPIRÉ PAR SON ESPRIT]
+  "La Monarchie" (1): no candidate fits: Q42193082 La Monarchie universelle (undated and little known (0 sitelinks): a namesake)
+        c102-n83: [27] Fustel de Coulanges, [La Monarchie] franque, p. 650.
+  "Lafaille" (1): no candidate fits: Q1388432 Jean-Christophe Lafaille (first dated 1965, after 1908)
+        c107-n149: [64] [Lafaille], Mémoires sur les campagnes de Catalogne de …
+  "Lamp of Truth" (1): Wikidata has no item of that name
+        c107-n140: …skin’s Seven Lamps of Architecture entitled “[Lamp of Truth].”
+  "Latin Quarter" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c103-p32: …the vicious and bohemian middle class of the [Latin Quarter]; the popular element, amid this dreadful cri…
+  "Latins" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p31: …luence of Roman law,[7] but also because the [Latins], having a more elevated conception of the im…
+  "Law Courts" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c103-p02: …judicial Third Estate and the history of the [Law Courts]—Capitalism against the cult of the State.
+  "Le Compagnonnage" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c106-n55: [23] Martin Saint-Léon, [Le Compagnonnage], pp. 115, 125, 270–273, 277–278.
+  "Le Régime Moderne" (1): no candidate fits: Q42194928 Le Regime moderne (undated and little known (0 sitelinks): a namesake)
+        c01-n32: [7] Taine, [Le Régime Moderne], vol. ii. pp. 121–122.
+  "Le Sublime" (1): no candidate fits: Q130365298 Q130365298 (dated 2010, after 1908)
+        c106-n52: [21] Denis Poulot, [Le Sublime], pp. 150–153. I quote from the edition of 18…
+  "Les Congres" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-n124: …to the high qualities of Fernand Pelloutier ([Les Congres] ouvriers en France, p. 272).
+  "Les Juifs" (1): no candidate fits: Q92677402 Les Juifs dans l'histoire (dated 2011, after 1908)
+        c105-n50: … the reign of Louis-Philippe a book entitled [Les Juifs] rois de l’époque, in which he attacked the g…
+  "Les Origines" (1): no candidate fits: Q42193903 Les Origines de l'homme americain (undated and little known (0 sitelinks): a namesake); Q124744578 Les Origines du plan Marshall (dated 2023, after 1908); Q141699976 The Origins of the Ottoman Empire (dated 1935, after 1908)
+        c103-n85: … spinning wheel and the bronze axe” (Engels, [Les Origines] de la Société, French trans, p. 281).
+  "Les Syndicats" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c106-n106: [47] De Rocquigny, [Les Syndicats] agricoles et leur œuvre, pp. 42, 391–394.
+  "Les Transformations" (1): no candidate fits: Q14099104 Q14099104 (undated and little known (1 sitelinks): a namesake)
+        c105-n125: …defence of the syndicates of civil servants ([Les Transformations] de la puissance publique, p. 216).
+  "Lille of the Guesdist" (1): Wikidata has no item of that name
+        c105-n18: [5] In 1890 the National Congress at [Lille of the Guesdist] party passed a resolution by which it declar…
+  "Lovelace" (1): no candidate fits: Q28608475 Robert Lovelace (undated and little known (3 sitelinks): a namesake)
+        c105-n83: …rator, a swordsman, a sophist, a Don Juan, a [Lovelace], a nobleman full of wit, fancy, and fellow-f…
+  "Lucien Rolland" (1): Wikidata has no item of that name
+        c105-n50: … October 29, 1905, may be read the report of [Lucien Rolland] to the National Council of the Unified Socia…
+  "Machiavelianism" (1): Wikidata has no item of that name
+        c104-p43: …e social reforms, Clemenceau brought out the [Machiavelianism] in the attitude of Jaurès, when he is confro…
+  "Madame Renan" (1): Wikidata has no item of that name
+        c107-p61: …in him by his mother; we know, in fact, that [Madame Renan] was a woman of lofty character. But the sour…
+  "Malays" (1): no candidate fits: Q833 Malaysia (first dated 1963, after 1908); Q1547025 Malaysian Islamic Party (first dated 1951, after 1908)
+        c106-n66: …tly praised the simplicity of life among the [Malays]; there must surely be a considerable element…
+  "Manchurian" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-p08: … imminent fall of Czarism at the time of the [Manchurian] defeats, but the Russian army in the presenc…
+  "Manifeste" (1): no candidate fits: Q2291024 Surrealist Manifesto (dated 1924, after 1908); Q115681358 Manifeste (first dated 1972, after 1908)
+        c103-n86: [32] [Manifeste] communiste, translated, Andler, tome i. p. 3…
+  "Matin of April" (1): Wikidata has no item of that name
+        c101-p18: …tinction,” wrote Joseph Reinach sadly in the [Matin of April] 19, 1895; “but they spring up again at every…
+  "Matin of May" (1): Wikidata has no item of that name
+        c00-p03: …ology for Violence” which I published in the [Matin of May] 18, 1908, on the day when the first edition …
+  "Méderbe" (1): no candidate fits: Q133818818 Mederbek Israilov (first dated 1973, after 1908)
+        c106-n128: …escription of the character of the barrister [Méderbe]. “The latter was a curious character, tall, …
+  "Member of Parliament" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c101-p10: … normally be antagonistic. Besides, cannot a [Member of Parliament] be of service to electors of every economic …
+  "Merovingian Government" (1): Wikidata has no item of that name
+        c102-p81: … Empire with a little acceleration.[26] “The [Merovingian Government],” he said, “is more than three parts the con…
+  "Mgr" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-n71: …the subject of the beyond (cf. an article by [Mgr]. d’Hulst in the Correspondant on October 25,…
+  "Minister of Commerce" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c101-n61: [22] This imbecile has become [Minister of Commerce], All his speeches on this question are full …
+  "Minister of Justice" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c106-p127: …fluence. It is for this reason that a former [Minister of Justice] is always sure of getting remunerative law-s…
+  "Minister of Public Worship" (1): Wikidata has no item of that name
+        c106-p114: … pursued in regard to the Church. Dumay, the [Minister of Public Worship], had succeeded in creating a docile episcopa…
+  "Minister of War" (1): no candidate fits: Q11249274 Ministry of War (undated and little known (3 sitelinks): a namesake)
+        c103-p61: …ightened public against the practices of the [Minister of War] was so great that for a moment it might have…
+  "Municipal Council of Paris" (1): Wikidata has no item of that name
+        c106-n82: [35] At a meeting of the [Municipal Council of Paris] on March 26, 1906, the Prefect of Police sai…
+  "National Council of the Socialist" (1): Wikidata has no item of that name
+        c103-p88: …ondemning Hervé and the antimilitarists, the [National Council of the Socialist] party passed a resolution branding this “ver…
+  "Nineteenth Century" (1): no candidate fits: Q80587764 Nineteenth century New Zealand artists: a guide and handbook (dated 1980, after 1908)
+        c107-p07: …urch is entitled “The State of Morals in the [Nineteenth Century]. Invasion of moral scepticism; society in da…
+  "Nouvelles Études" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-n81: [28] Renan, [Nouvelles Études] d’histoire religieuse, p. vii. Previously he…
+  "October-November" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-n04: [2] Cf. “Les Grèves” in the Science sociale, [October-November] 1900.
+  "Parliamentary Government" (1): no candidate fits: Q42194058 Parliamentary Government in England: A Commentary (undated and little known (0 sitelinks): a namesake)
+        c105-p13: …ons. It seems to be an admitted principle of [Parliamentary Government] that the majority cannot persist in pursuing…
+  "Parnellian" (1): Wikidata has no item of that name
+        c102-p12: …mentary group were exceedingly useful to the [Parnellian] policy, just as they are useful to the polic…
+  "Prefect of La Manche" (1): Wikidata has no item of that name
+        c106-n101: …nuary 25, 1904) a notice announcing that the [Prefect of La Manche], delegated by the Government, together with …
+  "Prefect of Police" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c106-n82: …ipal Council of Paris on March 26, 1906, the [Prefect of Police] said that the resistance was organised by a …
+  "Prière" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c104-p118: …his monument; it seems to me that the famous [Prière] sur l’Acropole, so often praised as one of t…
+  "Prosperous" (1): no candidate fits: Q2528850 Prosperous (undated and little known (14 sitelinks): a namesake); Q887193 Prosperous Armenia (first dated 2004, after 1908); Q1511101 Prosperous Justice Party (first dated 2002, after 1908)
+        c105-p40: …en and the conditions under which they live. [Prosperous] classes may often act very imprudently, beca…
+  "Protectionism" (1): no candidate fits: Q7251366 protectionism in the United States (undated and little known (3 sitelinks): a namesake)
+        c101-p55: …acturers.[20] There is nothing settled about [Protectionism]; the custom duties are fixed so as to satisf…
+  "Protectionist Government" (1): Wikidata has no item of that name
+        c101-p55: …ial politics proceed in the same manner. The [Protectionist Government] professes to have knowledge which permits it…
+  "Protectionists" (1): Wikidata has no item of that name
+        c101-p59: …s by which the Government is influenced. The [Protectionists] succeed by subsidising a few important party…
+  "Provinciales Pascal" (1): Wikidata has no item of that name
+        c102-n21: …ts; opposed to them were the laxists. In the [Provinciales Pascal] defends the tutiorist position, the Jesuits …
+  "Psychologists" (1): no candidate fits: Q7256394 Psychologists League (undated and little known (2 sitelinks): a namesake); Q130760964 psychologists in Bermuda (undated and little known (0 sitelinks): a namesake); Q97162931 Psychologists/Psychotherapists for Future (first dated 2019, after 1908)
+        c104-p34: …vent us from continuing to make resolutions. [Psychologists] say that there is heterogeneity between the …
+  "Public Worship" (1): no candidate fits: Q7257675 Public Worship Regulation Act 1874 (undated and little known (3 sitelinks): a namesake)
+        c107-p14: …livered during a discussion of the budget of [Public Worship], January 26, 1903: “At the present moment we…
+  "Quand Auguste" (1): Wikidata has no item of that name
+        c102-p31: … an illustration of the celebrated proverb: “[Quand Auguste] avait bu, la Pologne était ivre.” A socialis…
+  "Radical Government" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c106-p83: …onry has been able to render services to the [Radical Government] of exactly the same kind as those which Cath…
+  "Rejecting" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c104-p93: …an era having no relationship with the past. [Rejecting] all Utopias, these two founders of modern So…
+  "Religion of the Future" (1): Wikidata has no item of that name
+        c01-n40: [11] Hartmann, The [Religion of the Future], Eng. trans., p. 23.
+  "Représentant" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-n83: … love of pleasure. That is why he was Nero” ([Représentant] du peuple, April 29, 1848).
+  "Republican Defence" (1): no candidate fits: Q7314588 Republican Defence Army (first dated 2006, after 1908)
+        c106-n128: …rister, before they made him the demi-god of [Republican Defence]. [In the Panama affair, Eiffel was prosecute…
+  "Revolutionary Socialist Workmen" (1): Wikidata has no item of that name
+        c01-n63: …is was the name given to the members of the “[Revolutionary Socialist Workmen]’s Party” because Allemane was the best-known…
+  "Revue" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c106-n26: [9] [Revue] des questions historiques, July 1905.
+  "Romish" (1): no candidate fits: Q18719494 Romish Jalilov (first dated 1995, after 1908)
+        c106-p80: …public ran in the continued existence of the [Romish] faction; the laws about the congregations, a…
+  "Russian Liberals" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-p35: It seems, indeed, that the [Russian Liberals] had hoped to see something of the kind happe…
+  "Russians" (1): no candidate fits: Q19216930 Russians (first dated 1923, after 1908)
+        c107-p155: …rance.” The Greeks had fought for glory; the [Russians] and the Turks seek death because they expect…
+  "Sacred Duty" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c104-n12: …ber 8, 1905, it published an article on “The [Sacred Duty]” and on “The Worship of this Tricolor Flag w…
+  "Saint-Simonian" (1): no candidate fits: Q139868050 Saint-Simonians in Nineteenth-Century France (undated and little known (0 sitelinks): a namesake)
+        c107-p148: …te to what he had accomplished; this was the [Saint-Simonian] principle already coming into practice, and …
+  "Saturn" (1): no candidate fits: Q9334013 Saturn (undated and little known (3 sitelinks): a namesake)
+        c01-p49: …ssession, right has its epochs, the entry of [Saturn] into the constellation of the Lion marks to …
+  "School of Law" (1): no candidate fits: Q6770485 School of Law and Economics (first dated 1935, after 1908)
+        c104-p135: …o many medical students and nurslings of the [School of Law]. I am convinced that Jaurès is even now unab…
+  "Scourge of the Foxes" (1): Wikidata has no item of that name
+        c106-p53: …n,” says Perdiguier, “to call themselves the [Scourge of the Foxes] (candidates for admission), the Terror of th…
+  "Sixteenth-century Calvinism" (1): Wikidata has no item of that name
+        c01-p39: [Sixteenth-century Calvinism] presents a spectacle which is perhaps even m…
+  "Smyrniotes" (1): Wikidata has no item of that name
+        c106-n35: …no accounts prior to the year 155 (letter of [Smyrniotes] telling of the death of Saint Polycarpe), an…
+  "Social Catholics" (1): Wikidata has no item of that name
+        c106-p130: The [Social Catholics][60] have a way of looking at economic questi…
+  "Socialist Government" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-p37: …istory that it will always be possible for a [Socialist Government] to bring rebels to reason. Moreover, are not…
+  "Socialist State" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-p121: …r used it, and end finally by establishing a [Socialist State] which will replace the middle-class State.
+  "Socialist-sociologists" (1): Wikidata has no item of that name
+        c104-p18: …ggle would present. It is the opinion of the [Socialist-sociologists], as also of the politicians, that the genera…
+  "Socialiste of June" (1): Wikidata has no item of that name
+        c107-n30: [15] See, for example, the [Socialiste of June] 30, 1901. “As in a communist society the mor…
+  "Socialiste of November" (1): Wikidata has no item of that name
+        c105-p29: …ions, and Ch. Bonnier was right when, in the [Socialiste of November] 18, 1905, he cast doubt on the truth of the …
+  "Socialiste of October" (1): Wikidata has no item of that name
+        c105-n50: …ed from the official report published in the [Socialiste of October] 28, 1905, will have gained a singularly fals…
+  "Socialiste of September" (1): Wikidata has no item of that name
+        c105-p09: …nd would probably have been defeated. In the [Socialiste of September] 14, 1902, a Guesdist denounced this conduct,…
+  "Socialists of Parliament" (1): Wikidata has no item of that name
+        c102-p26: …be controlled by the so-called revolutionary [Socialists of Parliament].
+  "Sortir" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-n91: … the well-known phrase of the Bonapartists: “[Sortir] de la légalité pour rentrer dans le droit.”
+  "Spanish" (1): no candidate fits: Q10859 Spanish Civil War (first dated 1936, after 1908); Q478249 Spanish River (undated and little known (10 sitelinks): a namesake); Q41705771 Spanish Biographical Dictionary (dated 2011, after 1908)
+        c103-n79: …urders and cruelties were never committed by [Spanish] soldiers who had been enlisted for some time…
+  "Speculations" (1): no candidate fits: Q9340210 Speculations (dated 1985, after 1908); Q1955877 Speculations About Jakob (dated 1959, after 1908); Q115972944 Speculations: The Subjunctivity of Science Fiction (dated 1973, after 1908)
+        c107-p67: …show that the decadence is henceforth fatal. [Speculations] on the harmony of the Universe (even when th…
+  "State of Morals" (1): Wikidata has no item of that name
+        c107-p07: …evolution and in the Church is entitled “The [State of Morals] in the Nineteenth Century. Invasion of moral…
+  "State-workers" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-p23: …strialism and the constitution of a class of [State-workers] who would be firmly disciplined under the ir…
+  "Statute" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-p37: …of madness, still carefully preserved on the [Statute] books? They are stigmatised as rascally laws…
+  "Suisse of July" (1): Wikidata has no item of that name
+        c102-n53: [16] Mme. G. Renard has published in the [Suisse of July] 26, 1900, an article full of lofty psycholog…
+  "Systèmes" (1): no candidate fits: Q139704537 Systèmes agraires et progrès agricole (undated and little known (0 sitelinks): a namesake)
+        c102-n48: …into the snare of the conciliatory Marxians ([Systèmes] socialistes, tome ii. p. 453).
+  "Tammany Hall of New York" (1): Wikidata has no item of that name
+        c107-p32: … it even necessary to conceal his rascality. [Tammany Hall of New York] has always been cited as the most perfect ty…
+  "Terror of the Foxes" (1): Wikidata has no item of that name
+        c106-p53: …of the Foxes (candidates for admission), the [Terror of the Foxes]. … In the provinces, a ‘fox’ rarely works in…
+  "Trade Unionism" (1): no candidate fits: Q111358797 trade unions in Slovakia (undated and little known (2 sitelinks): a namesake); Q1995844 Trade unionism of Belgium (first dated 1934, after 1908)
+        c106-p04: …in morality—Proudhon—No moral development in [Trade Unionism]—The “sublime” in Germany and the catastrophi…
+  "Trade-unionisme" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c101-n53: …body blaming them for it (P. de Rousiers. Le [Trade-unionisme] en Angleterre, p. 309 and p. 322). While cor…
+  "Tricolor Flag" (1): no candidate fits: Q142476860 Tricolor Flag Trail (undated and little known (0 sitelinks): a namesake)
+        c104-n12: …The Sacred Duty” and on “The Worship of this [Tricolor Flag] which has carried all over the World our Glo…
+  "Vigilance Committee" (1): no candidate fits: Q450421 vigilance committee (undated and little known (11 sitelinks): a namesake)
+        c106-p12: …s than a quarter of an hour, if an energetic [Vigilance Committee] could get hold of him. The American who happ…
+  "Vigilance Committee of New Orleans" (1): Wikidata has no item of that name
+        c106-p14: …ite otherwise.”[4] He highly approved of the [Vigilance Committee of New Orleans] which, in 1890, “to the great satisfaction o…
+  "VIth" (1): no candidate fits: Q112607555 Vithal Rajan (undated and little known (0 sitelinks): a namesake); Q114449382 Vithaya Chaithiraphan (undated and little known (0 sitelinks): a namesake)
+        c106-n90: [39] Cahiers de la quinzaine 9th of the [VIth] series, p. 9. F. de Pressensé was at the tim…
+  "Voix" (1): no candidate fits: Q3562519 Voix du Sahel (first dated 1958, after 1908)
+        c106-n119: …and do not appear to have been very serious ([Voix] du peuple, December 18, 25, 1904, January 1,…
+  "When I" (1): no candidate fits: Q7992621 When It Changed (dated 1972, after 1908)
+        c107-p07: …r generation are worse than their fathers. … [When I] say that France has lost its morals I mean t…
+  "Worship" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c104-n12: … an article on “The Sacred Duty” and on “The [Worship] of this Tricolor Flag which has carried all …
+  "Zukunftsstaat" (1): Wikidata has no item of that name
+        c104-n105: [40] Atlanticus, Ein Blick in den [Zukunftsstaat]. E. Seillière reviewed this book in the Déba…

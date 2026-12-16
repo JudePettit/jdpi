@@ -1,0 +1,1104 @@
+The Federalist: the cast — 649 names the lake does not know, seen at least once (Wikidata: 0 requests, 3910 answers from the cache)
+  resolved 246 into 223 records: 193 auto (fed to the lake), 30 review (fed once a human flips them); 364 unresolved; 39 skipped by the overrides
+  threshold 0.75; 271 overrides; era 1787–1788, names bound to 1788 (1788 for a name only a note uses)
+
+Auto: fed to the lake: 193
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.62  Q30        polity       1776–       America (108)                                   United States — country located primarily in North America
+  0.83  Q178903    person       1757–1804   HAMILTON (51)                                   Alexander Hamilton — American Founding Father and statesman (1755/1757–1804)
+  0.90  Q1384      polity       1788–       New York (48) + State of New York               New York — state of the United States of America
+  0.67  Q131139213 null                     New York Packet (47)                            The New York Packet
+  0.92  Q46        place                    Europe (42)                                     Europe — terrestrial continent located in north-western Eurasia
+  0.96  Q1400      polity       1787–       Pennsylvania (34)                               Pennsylvania — state of the United States of America
+  1.00  Q771       polity       1788–       Massachusetts (28)                              Massachusetts — state of the United States of America
+  0.67  Q161885    polity       1707–1801   Britain (27)                                    Kingdom of Great Britain — constitutional monarchy in Western Europe (1707–1800)
+  0.68  Q7741820   null         1783–       Independent Journal (26)                        The Independent Journal — New York City journal and newspaper in the late 18th century
+  1.00  Q779       polity       1788–       Connecticut (23) + State of Connecticut         Connecticut — state of the United States of America
+  0.87  Q5690      polity       900 BC–192 BC Sparta (17) + Lacedaemonians, Lacedaemonian     Sparta — city and city-state in ancient Greece
+  1.00  Q1370      polity       1788–       Virginia (16)                                   Virginia — state of the United States of America
+  0.73  Q11813     person       1751–1836   MADISON (15)                                    James Madison — President of the United States from 1809 to 1817 (1751–1836)
+  0.64  Q1387      polity       1790–       Rhode Island (15) + State of Rhode Island       Rhode Island — state of the United States of America
+  0.67  Q244796    null         280 BC–146 BC Achaeans (13) + Achaean league                  Achaean League — Hellenistic-era confederation of Greek city states
+  0.97  Q1393      polity       1787–       Delaware (13) + State of Delaware               Delaware — state of the United States of America
+  0.68  Q1195929   organisation 1781–1789   existing Congress (13) + present Congress       Congress of the Confederation — governing body of the United States of America that existed from M
+  0.98  Q1408      polity       1787–       New Jersey (12)                                 New Jersey — state of the United States of America
+  0.83  Q1428      polity       1788–       Georgia (11)                                    Georgia — state of the United States of America
+  0.57  Q5914852   null         1707–1800   House of Commons (11) + British House of Commo  House of Commons of Great Britain — British Parliament lower house from 1707 to 1801
+  0.91  Q1391      polity       1788–       Maryland (11)                                   Maryland — state of the United States of America
+  0.98  Q759       polity       1788–       New Hampshire (11)                              New Hampshire — state of the United States of America
+  0.95  Q1456      polity       1788–       South Carolina (10) + State of South Carolina   South Carolina — state of the United States of America
+  0.63  Q182875    null         800 BC–200 BC Amphictyons (9) + Amphictyonic council, Amphic  amphictyonic league — pre-polis type of ancient Greek confederacy
+  0.65  Q1454      polity       1789–       North Carolina (8) + State of North Carolina    North Carolina — state of the United States of America
+  0.48  Q784210    null                     British Constitution (7)                        constitution of the United Kingdom — principles, institutions and law of political governance in t
+  0.72  Q2429397   polity       814 BC–146 BC Carthage (7)                                    Ancient Carthage — Phoenician city-state and empire
+  0.81  Q170072    polity       1581–1795   United Netherlands (7) + Holland                Dutch Republic — predecessor state of the Netherlands (1581–1795)
+  0.62  Q97        null                     Atlantic (6)                                    Atlantic Ocean — ocean between Europe, Africa and the Americas
+  0.83  Q1497      place                    Mississippi (6)                                 Mississippi River — primary river of the largest drainage basin in the United States
+  0.81  Q49042     place                    Southern States (6)                             Southern United States — cultural region in the southeastern and south-central United States
+  0.67  Q13417577  organisation 1464–1796   States-General (6) + States-General of the Net  States General of the Netherlands — assembly of delegates of the provincial States of the Province
+  0.67  Q844930    polity       508 BC–     Athenians (5)                                   Classical Athens — city-state in ancient Greece
+  0.57  Q332449    person       1723–1780   Blackstone (5)                                  William Blackstone — English jurist, judge, and politician (1723–1780)
+  0.66  Q49297     null                     Indians (5)                                     Indigenous peoples of the United States in North America — indigenous peoples of the United States
+  0.75  Q310847    person       1745–1829   JAY (5)                                         John Jay — Founding Father, U.S. Chief Justice from 1789 to 1795
+  0.72  Q211326    person       800 BC–730 BC Lycurgus (5)                                    Lycurgus of Sparta — legislator of Sparta
+  0.59  Q130650    person       385 BC–336 BC Philip (5)                                      Philip II of Macedon — King of Macedon from 359 to 336 BC
+  0.64  Q11704729  null                     Tribunes (5) + Roman Tribuneship                tribune of the plebs — ancient Roman title
+  0.86  Q24861     polity       1686–       Albany (4)                                      Albany — capital city of the U.S. state of New York and seat of Albany County
+  0.55  Q192769    null         1775–1783   American Revolution (4)                         American Revolution — revolution establishing the United States of America
+  0.85  Q28271     polity       1649–       Annapolis (4)                                   Annapolis — capital city of the U.S. state of Maryland and seat of Anne Arundel County
+  0.59  Q219447    null         1689–       Bill of Rights (4) + English Bill of Rights     Bill of Rights 1689 — act of the English Parliament guaranteeing certain rights
+  0.65  Q122553    person       1630–1685   Charles II (4)                                  Charles II of England — King of England, Scotland, and Ireland (1630–1685)
+  0.67  Q11772     polity       1200 BC–600 Greeks (4)                                      Ancient Greece — Greek civilization from 1200 BC to 600 AD
+  0.45  Q405475    null         1787–1787   late convention (4)                             Constitutional Convention — event taking place from May 25 to September 17, 1787 in Philadelphia, 
+  0.70  Q487572    polity       1772–       Montgomery (4) + Montgomery County              Montgomery County — county in New York, United States
+  0.82  Q174807    place                    Old World (4)                                   Old World — collectively Africa, Asia and Europe
+  0.47  Q189508    null         1688–1689   revolution in 1688 (4)                          Glorious Revolution — British revolution of 1688
+  0.52  Q1747689   polity       753 BC–476  Romans (4)                                      Ancient Rome — country that began growing on the Italian Peninsula from the 8th century BC
+  0.83  Q133337    person       638 BC–558 BC Solon (4)                                       Solon — Athenian legislator
+  0.59  Q202555    person       1709–1785   Abbe Mably (3) + l’Abbé de Mably                Gabriel Bonnot de Mably — French philosopher, historian, and writer (1709–1785)
+  0.63  Q2996243   null         1786–1786   Annapolis Convention (3)                        Annapolis Convention — 1786 political convention among US states on inter-state trade
+  0.53  Q310811    person       260 BC–219 BC Cleomenes (3)                                   Cleomenes III — king of Sparta
+  0.49  Q2986212   work         1760–       Commentaries (3)                                Commentaries on the Laws of England — Influential 18th-century treatise on the common law of Engla
+  0.47  Q110314449 null         1707–1800   House of Lords (3)                              House of Lords of Great Britain — historic British upper house of Parliament between 1707 and 1800
+  0.81  Q1345      polity       1682–       Philadelphia (3)                                Philadelphia — largest city in the U.S. state of Pennsylvania and seat of Philadelphia County
+  0.80  Q41523     person       40–120      Plutarch (3)                                    Plutarch — Greek philosopher and historian (c. AD 46 – after AD 119)
+  0.61  Q129987    person       1650–1702   Prince of Orange (3) + William III              William III of England — King of England, Scotland, and Ireland from 1689 to 1702 (1650–1702)
+  0.70  Q4948      polity       697–1797    Venice (3)                                      Republic of Venice — former state (697–1797) controlling, at various times, parts of northeastern 
+  0.59  Q16551     polity       1791–       Vermont (3)                                     Vermont — state of the United States of America
+  0.78  Q669037    place                    West Indies (3) + West India Islands            West Indies — island region in the Caribbean
+  0.75  Q8409      person       356 BC–323 BC Alexander (2)                                   Alexander the Great — king of Macedonia and conqueror of Achaemenid Persia (356–323 BC)
+  0.63  Q317331    person       271 BC–213 BC Aratus (2)                                      Aratus of Sicyon — Greek statesman, general and Achaean League strategos (271-213 BC)
+  0.65  Q493620    null                     Articles of Confederation (2) + ARTICLES OF CO  Articles of Confederation — first constitution of the United States (1781–1789)
+  0.39  Q251668    null         1763–1791   Canada (2)                                      Province of Quebec — British colony of Quebec from 1763 to 1791
+  0.67  Q133372    person       1403–1461   Charles VII (2)                                 Charles VII of France — monarch of the House of Valois who ruled as King of France (1403-1461)
+  0.56  Q138747619 null                     Council of Censors (2)                          Council of Censors — periodic constitutional review body in Pennsylvania (1776–1790)
+  0.68  Q18389     place                    Eastern States (2)                              New England — region of the northeasternmost United States
+  0.77  Q32500     person       1500–1558   Emperor Charles V (2)                           Charles V, Holy Roman Emperor — Holy Roman Emperor from 1519 to 1556 (1500–1558)
+  0.41  Q109432    null                     Ephori (2)                                      Ephor — Leaders of ancient Sparta
+  0.69  Q154959    person       1583–1645   Grotius (2)                                     Hugo Grotius — Dutch jurist and scholar (1583-1645)
+  0.63  Q1603      polity       1792–       Kentucky (2)                                    Kentucky — state of the United States of America
+  0.81  Q7742      person       1638–1715   Louis XIV (2)                                   Louis XIV of France — King of France and Navarre from 1643 to 1715 (1638-1715)
+  0.75  Q143559    person       401 BC–395 BC Lysander (2)                                    Lysander — Spartan military and political leader (died 395 BC)
+  0.62  Q12519     work         1215–       Magna Charta (2) + MAGNA CHARTA                 Magna Carta — charter of rights agreed between King John of England and the nobility in 1215
+  0.44  Q19176     person       1660–1744   Marlborough (2)                                 Sarah Churchill, Duchess of Marlborough — British duchess (1660-1744)
+  0.79  Q4261404   work         1784–       Notes on the State of Virginia (2)              Notes on the State of Virginia — book by Thomas Jefferson
+  0.59  Q150995    null         1648–       peace of Westphalia (2) + treaty of Westphalia  Peace of Westph — peace treaty ending the Thirty and Eighty Years' Wars
+  0.85  Q80398     person       494 BC–429 BC Pericles (2)                                    Pericles — Athenian statesman, orator and general (c. 495 – 429 BC)
+  0.84  Q177302    person       490 BC–430 BC Phidias (2)                                     Phidias — Greek sculptor, painter and architect (c.480–430 BC)
+  0.83  Q237248    person       238 BC–179 BC Philip V of Macedon (2)                         Philip V of Macedon — king of Macedon
+  0.54  Q21095133  null                     Phocians (2)                                    Phocians — ancient Greek people of Phocis
+  0.63  Q5760      place        2000 BC–    Thebans (2)                                     Thebes — modern city in Boeotia, Greece
+  0.61  Q200859    person       710 BC–642 BC Tullius Hostilius (2)                           Tullus Hostilius — King of Rome from 672 to 640 BC
+  0.61  Q216165    null         1579–       Union of the Netherlands (2) + union of Utrech  Union of Utrecht — treaty signed in Utrecht, unifying the northern provinces of the Netherlands, u
+  0.72  Q2248538   person       1628–1699   William Temple (2)                              Sir William Temple, 1st Baronet — English statesman and essayist
+  0.76  Q129165    person       519 BC–465 BC Xerxes (2)                                      Xerxes I — fifth Achaemenid emperor (486–465 BC)
+  0.52  Q949412    person       1726–1785   Abbe Milot (1)                                  Claude-François-Xavier Millot — French historian (1726-1785)
+  0.71  Q330718    person       1724–1796   Abraham Yates (1)                               Abraham Yates, Jr. — American politician (1724-1796)
+  0.64  Q607170    person                   Achaeus (1)                                     Achaeus — Greek mythological figure, son of Xuthus
+  0.51  Q2790451   place                    Achaia (1)                                      Achaea — ancient region in Peloponnese
+  0.38  Q245273    null         400 BC–188 BC AEtolians (1)                                   Aetolian League — confederation of tribal communities and cities in ancient Greece
+  0.77  Q15        place                    Africa (1)                                      Africa — continent
+  0.80  Q11698     work         1787–       American Constitution (1)                       United States Constitution — supreme law of the United States of America since March 4th, 1789
+  0.76  Q474854    person                   Amphictyon (1)                                  Amphictyon — son of Deucalion in Greek mythology
+  0.49  Q37340     null                     Apollo (1)                                      Apollo — god in Greek and later Roman mythology
+  0.39  Q193379    null                     Archons (1)                                     archon — title of various ruling offices in the ancient world
+  0.65  Q48        place                    Asia (1)                                        Asia — part of terrestrial continent, mainly in the northeastern quadrant
+  0.72  Q228564    person       470 BC–400 BC Aspasia (1)                                     Aspasia — 5th-century BC partner of Athenian statesman Pericles
+  0.79  Q461599    battle       371 BC–     battle of Leuctra (1)                           Battle of Leuctra — battle between Thebes and Sparta, 371 BCE
+  0.43  Q47261     polity       907–1805    Bavaria (1)                                     Duchy of Bavaria — Duchy of the Holy Roman Empire (907–1805)
+  0.77  Q70        place        1191–       Berne (1)                                       Bern — city in Switzerland, capital of the canton of Bern and de facto capital of Switzerland
+  0.71  Q58389     organisation 1272–       BOURBON (1)                                     House of Bourbon — European royal house of French origin
+  0.76  Q2739604   organisation 1707–1800   British Parliament (1)                          Parliament of Great Britain — United English and Scottish parliament 1707–1800
+  0.48  Q223440    person       540 BC–509 BC Brutus (1)                                      Lucius Junius Brutus — semi-legendary 6th-century BC founder of Roman Republic
+  0.41  Q6130488   person       1714–1775   Burgh (1)                                       James Burgh — British politician (1714-1775)
+  0.52  Q1048      person       100 BC–44 BC Caesar (1)                                      Julius Caesar — Roman general and dictator
+  0.58  Q81506     person       1600–1649   Charles I (1)                                   Charles I of England — King of England, Scotland, and Ireland from 1625 to 1649 (1600–1649)
+  0.37  Q1114852   null                     COMITIA CENTURIATA (1)                          Century Assembly — Roman assembly that elected all magistrates holding imperium
+  0.50  Q1412050   null                     COMITIA TRIBUTA (1)                             Tribal Assembly — assembly of the Roman Republic
+  0.37  Q252612    null         1774–1774   Congress of 1774 (1)                            First Continental Congress — 1774 meeting of delegates from twelve British colonies of what would 
+  0.76  Q196171    polity       1779–       Constitution of Massachusetts (1)               Constitution of Massachusetts — state constitution
+  0.71  Q34374     place                    Crete (1)                                       Crete — island of Greece
+  0.53  Q44279     person       1599–1658   Cromwell (1)                                    Oliver Cromwell — English military and political leader (1599–1658)
+  0.37  Q305016    null                     Decemvirs (1)                                   decemviri — commission in the Roman Republic
+  0.60  Q127912    null         1776–       Declaration of Independence (1)                 United States Declaration of Independence — 1776 assertion of colonial America's independence from
+  0.54  Q7729518   null         1689–       Declaration of Right (1)                        Declaration of Right — English constitutional document adopted in 1689
+  0.37  Q75459     polity                   Delphos (1)                                     Delphi — ancient town in Fokida, Greece
+  0.74  Q117253    person       384 BC–322 BC Demosthenes (1)                                 Demosthenes — classical Athenian statesman and orator (384–322 BC)
+  0.27  Q3712541   null         1339–1797   Doge (1)                                        Doge of Genoa — ruler of the Republic of Genoa
+  0.59  Q53742     place        1100–       Donawerth (1)                                   Donauwörth — city in Bavaria, Germany
+  0.71  Q332487    person       1694–1773   Earl of Chesterfield (1)                        Philip Stanhope, 4th Earl of Chesterfield — 18th-century British statesman and man of letters; (16
+  0.49  Q447       work         1751–       Encyclopedia (1)                                Encyclopédie — general encyclopedia published in Paris, France between 1751 and 1772
+  0.35  Q5399391   work                     Essays (1)                                      Essays, Moral, Political, and Literary — book by David Hume
+  0.52  Q5440222   null                     Federal Farmer (1)                              Federal Farmer — Pseudonym of an Anti-Federalist opposed to the ratification of the Constitution.
+  0.65  Q438131    person       1749–1806   Fox (1)                                         Charles James Fox — British Whig statesman (1749–1806)
+  0.48  Q43482     null                     Franks (1)                                      Franks — historical Germanic ethnic group
+  0.62  Q273854    null                     Gauls (1)                                       Gauls — Celtic inhabitants of a large part of Europe called Gaul, before the Roman domination
+  0.45  Q174306    polity       1005–1797   Genoa (1)                                       Republic of Genoa — medieval and early modern maritime republic from (1005-1797)
+  0.69  Q131981    person       1683–1760   George II (1)                                   George II of Great Britain — King of Great Britain and Ireland from 1727 to 1760 (1683–1760)
+  0.47  Q102059    null                     Gorgons (1)                                     gorgon — type of female creature in Greek mythology
+  0.77  Q36456     person       247 BC–183 BC Hannibal (1)                                    Hannibal — Carthaginian general (247–183/181 BC)
+  0.69  Q38370     person       1491–1547   Henry VIII (1)                                  Henry VIII of England — King of England from 1509 to 1547 (1491–1547)
+  0.59  Q37160     person       1711–1776   Hume (1)                                        David Hume — Scottish philosopher, economist, and historian (1711-1776)
+  0.37  Q707604    null         –1806       Imperial Chamber (1)                            Reichskammergericht — Reichskammergericht
+  0.57  Q126188    person       1633–1701   James II (1)                                    James II of England — King of England, Scotland, and Ireland from 1685 to 1688 (1633–1701)
+  0.69  Q11812     person       1743–1826   Jefferson (1)                                   Thomas Jefferson — Founding Father, U.S. president from 1801 to 1809 (1743–1826)
+  0.42  Q2654558   person       1727–1808   Jenkinson (1)                                   Charles Jenkinson, 1st Earl of Liverpool — British politician
+  0.70  Q129308    person       1166–1216   King John (1)                                   John, King of England — King of England from 1199 to 1216
+  0.73  Q68467     place                    Lake Champlain (1)                              Lake Champlain — lake in New York, Vermont and Quebec
+  0.75  Q5492      place                    Lake Erie (1)                                   Lake Erie — one of the Great Lakes in North America
+  0.48  Q13212246  organisation             League of Cambray (1)                           League of Cambrai — military alliance 1508
+  0.66  Q87208371  work                     Life of Pericles (1)                            Life of Pericles — biography by Plutarch
+  0.46  Q3836325   polity                   Locrians (1)                                    Epizephyrian Locris — ancient city of south Italy
+  0.39  Q116870    person       1740–1806   Lolme (1)                                       Jean-Louis de Lolme — Genevan and English political theorist and writer on constitutional matters
+  0.37  Q535158    null         1640–1660   Long Parliament of Charles I (1)                Long Parliament — English Parliament which lasted from 1640 until 1660
+  0.38  Q4191      place                    Luzerne (1)                                     Lucerne — city at Lake Lucerne, in central Switzerland
+  0.74  Q18927     place                    Lycia (1)                                       Lycia — geopolitical region in Anatolia
+  0.32  Q1485014   null         –43         Lycian Confederacy (1)                          Lycian League — association of cities in Lycia
+  0.75  Q230670    person       1635–1719   Madame de Maintenon (1)                         Françoise d'Aubigné, Marquise de Maintenon — Mistress and later secret wife of King Louis XIV of F
+  0.73  Q188965    person       1721–1764   Madame de Pompadour (1)                         Madame de Pompadour — chief mistress of Louis XV of France (1721-1764)
+  0.50  Q724       polity       1820–       Maine (1)                                       Maine — state of the United States of America
+  0.46  Q540530    person       1748–1826   Martin (1)                                      Luther Martin — American politician and leading Anti-Federalist (1748–1826)
+  0.52  Q150726    person       1459–1519   Maximilian (1)                                  Maximilian I — Holy Roman Emperor (1459-1519)
+  0.51  Q184864    place                    MEGARENSIANS (1)                                Megara — city in western Attica, Greece
+  0.67  Q1022117   polity       371 BC–     Messene (1)                                     Messene — ancient Greek city in Peloponnese
+  0.75  Q126916    war                      Minerva (1)                                     Minerva — Roman goddess of wisdom and sponsor of arts, trade, and defense
+  0.80  Q23168     person                   Minos (1)                                       Minos — Greek mythology character, son of Zeus and Europa, king of Crete
+  0.44  Q123062    person       1732–1804   Neckar (1)                                      Jacques Necker — Genevan minister resident in France, French statesman, and finance minister of Lo
+  0.62  Q200031    person       753 BC–671 BC Numa (1)                                        Numa Pompilius — legendary second king of Rome, succeeding Romulus
+  0.60  Q12560     polity       1302–1922   Ottoman (1)                                     Ottoman Empire — empire with the monarchs from the Ottoman dynasty (1299–1922)
+  0.80  Q33745     war          431 BC–404 BC PELOPONNESIAN war (1)                           Peloponnesian War — war fought between Athens and Sparta (431–404 BCE)
+  0.67  Q78967     place                    Peloponnesus (1)                                Peloponnese — large peninsula and geographic region in southern Greece
+  0.59  Q584063    null         1628–       PETITION OF RIGHT (1)                           Petition of Right — English constitutional document, 1628
+  0.44  Q2964980   person       1726–1807   Pfeffel (1)                                     Christian-Frédéric Pfeffel — French diplomat (1726-1807)
+  0.78  Q366117    person       253 BC–183 BC Philopoemen (1)                                 Philopoemen — ancient Greek general
+  0.36  Q2660626   null         1569–       Polish Diet (1)                                 General sejm — parliament of the Polish–Lithuanian Commonwealth.
+  0.68  Q39643140  work         1774–       Political Disquisitions (1)                     Political Disquisitions — multi-volume political work by James Burgh
+  0.77  Q131169    person       200 BC–120 BC Polybius (1)                                    Polybius — Ancient Greek historian and politician of the 2nd century BC
+  0.72  Q80516     person       1443–1513   Pope Julius II (1)                              Julius II — pope of the Catholic Church from 1503 to 1513 (1443–1513)
+  0.78  Q35045     place        1545–       Potosi (1)                                      Potosí — city ​​in Bolivia
+  0.64  Q119702    person       1665–1714   Queen Anne (1)                                  Anne of Great Britain — Queen of Great Britain and Ireland from 1702 to 1714 (1665–1714)
+  0.69  Q2186      person       771 BC–717 BC Romulus (1)                                     Romulus — legendary founder and first king of Rome
+  0.40  Q7793697   person       1712–1771   Rutherford (1)                                  Thomas Rutherforth — British archdeacon
+  0.51  Q134750    place                    Saint Lawrence (1)                              St. Lawrence River — major river in eastern Canada and the United States, flowing into the Gulf of
+  0.52  Q156882    polity                   SAMNIANS (1)                                    Samos — Greek island in Aegean Sea
+  0.56  Q518097    place                    Saratoga (1)                                    Saratoga — town in New York State
+  0.57  Q2253      person       235 BC–183 BC Scipio (1)                                      Scipio Africanus — Roman general and politician (236/235–183 BC)
+  0.55  Q1650523   organisation 1235–1707   Scotch Parliament (1)                           Parliament of Scotland — historical legislature of the Kingdom of Scotland until 1707
+  0.80  Q6271      war          218 BC–201 BC second Punic War (1)                            Second Punic War — second war between the Roman Republic and Carthage, fought between 218 and 20
+  0.47  Q1162700   person       1747–1825   Shays (1)                                       Daniel Shays — American soldier, revolutionary, leader of Shays' Rebellion
+  0.36  Q11812551  place                    Suabia (1)                                      Swabia — cultural, historic and linguistic region of Germany
+  0.73  Q83971     place                    Tartary (1)                                     Tartary — European geographical term describing the region of Central and Northern Asia, sometimes
+  0.81  Q1320718   person                   Theseus (1)                                     Theseus — legendary king of Athens, son of Aegeus and Aethra; famous for slaying the Minotaur
+  0.54  Q1312086   person       1553–1617   Thuanus (1)                                     Jacques Auguste de Thou — French historian (1553-1617)
+  0.57  Q2472006   null         1725–       treaty of Hanover (1)                           Treaty of Hanover — 1725 alliance between Britain, Hanover, France, and Prussia
+  0.59  Q209579    person       1666–1732   Victor Amadeus of Savoy (1)                     Victor Amadeus II of Savoy — Duke of Savoy and King of Sardinia (1666–1732)
+  0.55  Q1122337   war          480 BC–479 BC war with Xerxes (1)                             Second Persian invasion of Greece — 480–479 BC phase of the Greco-Persian Wars
+  0.49  Q206512    person       1473–1530   Wolsey (1)                                      Thomas Wolsey — English political figure, archbishop of York and cardinal-priest of Santa Cecilia 
+  0.52  Q604264    place                    Wyoming (1)                                     Wyoming Valley — metropolitan area in Pennsylvania, United States
+  0.77  Q145090    person       663 BC–600 BC Zaleucus (1)                                    Zaleucus — 7th-century BC Greek lawgiver
+  0.69  Q705       place        1012–       Zealand (1)                                     Zeeland — province of the Netherlands
+
+Review: not fed until a human flips them (overrides): 30
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.82  Q981896    place                    McLEAN (7) + MCLEAN                             McLean — town in Gray County, Texas, United States
+        the name is its label; undated; 26 sitelinks; 7 mentions; no other candidate; held: a one-word name for an item known to 26 sites
+  0.66  Q19128351  work         1788–       Americans (3)                                   Americans — opera by Ivan Krylov
+        the name is its label; 1788, in the era; 3 sitelinks; 3 mentions; next: Q141817 German Americans; held: Q141817 German Americans is close behind; a one-word name for an item known to 3 sites
+  0.65  Q1634608   person       1773–1829   Grecian (3)                                     Hugh William Williams — Scottish landscape painter (1773-1829)
+        the name is one word of its name; 1773–1829, in the era 1787–1788; 5 sitelinks; 3 mentions; no other candidate; held: a one-word name for an item known to 5 sites
+  0.62  Q556632    place                    Thursday (3)                                    Thursday Island — island in Queensland, Australia
+        the name is one word of its name; undated; 28 sitelinks; 3 mentions; no other candidate; held: a one-word name for an item known to 28 sites
+  0.39  Q1064976   person       1658–1743   Abbe de St (1)                                  Charles-Irénée Castel de Saint-Pierre — French author
+        only the start of its name matches; 1658–1743, before the era; 17 sitelinks; 1 mention; next: Q1150798 César Vichard de Saint-Réal; held: only the start of its name matches; Q1150798 César Vichard de Saint-Réal is close behind
+  0.48  Q43103     polity                   Américains (1)                                  European Americans — Americans of European descent
+        only the start of its name matches; undated; 21 sitelinks; 1 mention; no other candidate; held: only the start of its name matches; a one-word name for an item known to 21 sites
+  0.44  Q29386020  work         1783–       An Address (1)                                  An Address to the Workmen in the Pottery on the Subject of Entering into the Service of Foreign Ma
+        the name’s words are in its name; 1783, before the era; 0 sitelinks; 1 mention; next: Q39638127 An address to the people of England, Ireland, and Scotland, on the present important crisis of affairs; held: Q39638127 An address to the people of England, Ireland, and Scotland, on the present important crisis of affairs is close behind
+  0.60  Q51614     place                    Asiatic (1)                                     Anatolia — peninsula in Western Asia
+        the name is one word of its name; undated; 146 sitelinks; 1 mention; no other candidate
+  0.66  Q4268      place                    ATLANTIC COAST (1)                              East Coast of the United States — easternmost coast of the United States, located near the North A
+        the name is one of its aliases; undated; 47 sitelinks; 1 mention; next: Q756832 Atlantic Coastal Plain
+  0.59  Q18378977  war          1720–1747   Campaigns (1)                                   Campaigns of Nader Shah — military campaigns of Iranian general and king Nader Shah
+        the name is one word of its name; 1720–1747, before the era; 11 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 11 sites
+  0.74  Q222249    place                    CIVIL LAW (1)                                   civil law — as a branch of law, civil law regulates non-criminal legal relationships between indiv
+        the name is its label; undated; 70 sitelinks; 1 mention; no other candidate
+  0.64  Q6781295   polity       1776–       Court of Appeals (1)                            Supreme Court of Maryland — highest court in the U.S. state of Maryland
+        the name’s words are in its name; 1776–, in the era 1787–1788; 2 sitelinks; 1 mention; no other candidate
+  0.61  Q239091    place                    Croix (1)                                       Croix — commune in Nord, France
+        the name is its label; undated; 58 sitelinks; 1 mention; next: Q849346 Croix-Fonsomme; held: Q849346 Croix-Fonsomme is close behind
+  0.51  Q1048      person       100 BC–44 BC Dictator (1)                                    Julius Caesar — Roman general and dictator
+        only the start of its name matches; 100 BC–44 BC, before the era; 285 sitelinks; 1 mention; next: Q31378 M. Bison; held: only the start of its name matches
+  0.54  Q173959    organisation 970–        Egyptian (1)                                    Al-Azhar University — public university in Cairo, Egypt
+        the name is one word of its name; 970–, in the era 1787–1788; 88 sitelinks; 1 mention; next: Q180568 Egyptian Empire; held: Q180568 Egyptian Empire is close behind
+  0.60  Q1401      person       1304–1374   FRANCE (1)                                      Petrarch — Italian scholar and poet (1304-1374)
+        only the start of its name matches; 1304–1374, before the era; 165 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.63  Q1520966   organisation             General Assembly (1)                            New Zealand Parliament — unicameral legislature of New Zealand
+        the name’s words are in its name; undated; 35 sitelinks; 1 mention; no other candidate
+  0.58  Q1203216   organisation 1714–1837   Hanoverian (1)                                  German Chancery — former government agency in London, Britain, representing Hanover
+        the name is one word of its name; 1714–1837, in the era 1787–1788; 3 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 3 sites
+  0.45  Q21727843  work         1715–       HARDSHIP (1)                                    Hardships of War — painting by Antoine Watteau (ГЭ-1159)
+        only the start of its name matches; 1715, before the era; 0 sitelinks; 1 mention; no other candidate; held: only the start of its name matches; a one-word name for an item known to 0 sites
+  0.50  Q371558    work         1536–       Institutes (1)                                  Institutes of the Christian Religion — theological work by John Calvin
+        the name is one word of its name; 1536, before the era; 29 sitelinks; 1 mention; next: Q1367984 Rites of Zhou; held: a one-word name for an item known to 29 sites
+  0.57  Q297838    person       1591–1652   JUS (1)                                         Jusepe de Ribera — Spanish painter (1591–1652)
+        only the start of its name matches; 1591–1652, before the era; 69 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.49  Q814935    polity                   Négociations (1)                                accession of Turkey to the European Union — ongoing accession process of Turkey to the European Un
+        only the start of its name matches; undated; 25 sitelinks; 1 mention; no other candidate; held: only the start of its name matches; a one-word name for an item known to 25 sites
+  0.61  Q1384      polity       1788–       NEW STATES (1)                                  New York — state of the United States of America
+        the name’s words are in its name; 1788–, in the era 1787–1788; 249 sitelinks; 1 mention; next: Q1408 New Jersey; held: Q1408 New Jersey is close behind; "New York" tags Q60 in the book now
+  0.67  Q172107    polity       1569–1795   Polish (1)                                      Polish–Lithuanian Commonwealth — historical multinational monarchist state in Eastern Europe (Crow
+        the name is one word of its name; 1569–1795, in the era 1787–1788; 105 sitelinks; 1 mention; no other candidate
+  0.54  Q461216    person       1674–1724   Principes (1)                                   Marie of Lorraine — Monegasque princess (1674-1724)
+        only the start of its name matches; 1674–1724, before the era; 19 sitelinks; 1 mention; no other candidate; held: only the start of its name matches; a one-word name for an item known to 19 sites
+  0.67  Q178903    person       1757–1804   Secretary (1)                                   Alexander Hamilton — American Founding Father and statesman (1755/1757–1804)
+        the name is one word of its name; 1757–1804, in the era 1787–1788; 107 sitelinks; 1 mention; no other candidate
+  0.50  Q200441    place        300 BC–1268 Syrian (1)                                      Antioch — ancient Greek city in southern Turkey
+        the name is one word of its name; 300 BC–1268, before the era; 81 sitelinks; 1 mention; next: Q943676 history of Syria; held: Q943676 history of Syria is close behind
+  0.69  Q12560     polity       1302–1922   Turkish (1)                                     Ottoman Empire — empire with the monarchs from the Ottoman dynasty (1299–1922)
+        the name is one word of its name; 1302–1922, in the era 1787–1788; 213 sitelinks; 1 mention; no other candidate
+  0.73  Q1151567   place                    West India (1)                                  West India — geographic region of India
+        the name is its label; undated; 47 sitelinks; 1 mention; no other candidate
+  0.49  Q302       person       7 BC–30     Yes (1)                                         Jesus Christ — central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)
+        only the start of its name matches; 7 BC–30, before the era; 348 sitelinks; 1 mention; next: Q35581 Hokkaidō; held: only the start of its name matches
+
+Book-only names: 69, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "America": 'Q30', // United States (in the shelf)
+  "New York": 'Q1384', // New York (in the shelf)
+  "Britain": 'Q161885', // Kingdom of Great Britain (in the shelf)
+  "Lacedaemonians": 'Q5690', // Sparta (in the shelf)
+  "Lacedaemonian": 'Q5690', // Sparta (in the shelf)
+  "MADISON": 'Q11813', // James Madison (in the shelf)
+  "Achaeans": 'Q244796', // Achaean League (in the shelf)
+  "House of Commons": 'Q5914852', // House of Commons of Great Britain (in the shelf)
+  "British House of Commons": 'Q5914852', // House of Commons of Great Britain (in the shelf)
+  "Amphictyons": 'Q182875', // amphictyonic league (in the shelf)
+  "British Constitution": 'Q784210', // constitution of the United Kingdom (in the shelf)
+  "Holland": 'Q170072', // Dutch Republic (in the shelf)
+  "Mississippi": 'Q1497', // Mississippi River (in the shelf)
+  "Athenians": 'Q844930', // Classical Athens (in the shelf)
+  "Blackstone": 'Q332449', // William Blackstone (in the shelf)
+  "JAY": 'Q310847', // John Jay (in the shelf)
+  "Philip": 'Q130650', // Philip II of Macedon (in the shelf)
+  "Roman Tribuneship": 'Q11704729', // tribune of the plebs (in the shelf)
+  "Bill of Rights": 'Q219447', // Bill of Rights 1689 (in the shelf)
+  "Greeks": 'Q11772', // Ancient Greece (in the shelf)
+  "Montgomery": 'Q487572', // Montgomery County (in the shelf)
+  "Montgomery County": 'Q487572', // Montgomery County (in the shelf)
+  "Romans": 'Q1747689', // Ancient Rome (in the shelf)
+  "Abbe Mably": 'Q202555', // Gabriel Bonnot de Mably (in the shelf)
+  "Commentaries": 'Q2986212', // Commentaries on the Laws of England (in the shelf)
+  "House of Lords": 'Q110314449', // House of Lords of Great Britain (in the shelf)
+  "Venice": 'Q4948', // Republic of Venice (in the shelf)
+  "West India Islands": 'Q669037', // West Indies (in the shelf)
+  "Alexander": 'Q8409', // Alexander the Great (in the shelf)
+  "Canada": 'Q251668', // Province of Quebec (in the shelf)
+  "Marlborough": 'Q19176', // Sarah Churchill, Duchess of Marlborough (in the shelf)
+  "Thebans": 'Q5760', // Thebes (in the shelf)
+  "Union of the Netherlands": 'Q216165', // Union of Utrecht (in the shelf)
+  "Abbe Milot": 'Q949412', // Claude-François-Xavier Millot (in the shelf)
+  "AEtolians": 'Q245273', // Aetolian League (in the shelf)
+  "Brutus": 'Q223440', // Lucius Junius Brutus (in the shelf)
+  "Burgh": 'Q6130488', // James Burgh (in the shelf)
+  "Caesar": 'Q1048', // Julius Caesar (in the shelf)
+  "Cromwell": 'Q44279', // Oliver Cromwell (in the shelf)
+  "Delphos": 'Q75459', // Delphi (in the shelf)
+  "Doge": 'Q3712541', // Doge of Genoa (in the shelf)
+  "Donawerth": 'Q53742', // Donauwörth (in the shelf)
+  "Encyclopedia": 'Q447', // Encyclopédie (in the shelf)
+  "Essays": 'Q5399391', // Essays, Moral, Political, and Literary (in the shelf)
+  "Fox": 'Q438131', // Charles James Fox (in the shelf)
+  "Hume": 'Q37160', // David Hume (in the shelf)
+  "Imperial Chamber": 'Q707604', // Reichskammergericht (in the shelf)
+  "Jefferson": 'Q11812', // Thomas Jefferson (in the shelf)
+  "Jenkinson": 'Q2654558', // Charles Jenkinson, 1st Earl of Liverpool (in the shelf)
+  "Locrians": 'Q3836325', // Epizephyrian Locris (in the shelf)
+  "Lolme": 'Q116870', // Jean-Louis de Lolme (in the shelf)
+  "Long Parliament of Charles I": 'Q535158', // Long Parliament (in the shelf)
+  "Martin": 'Q540530', // Luther Martin (in the shelf)
+  "Maximilian": 'Q150726', // Maximilian I (in the shelf)
+  "MEGARENSIANS": 'Q184864', // Megara (in the shelf)
+  "Neckar": 'Q123062', // Jacques Necker (in the shelf)
+  "Numa": 'Q200031', // Numa Pompilius (in the shelf)
+  "Ottoman": 'Q12560', // Ottoman Empire (in the shelf)
+  "PETITION OF RIGHT": 'Q584063', // Petition of Right (in the shelf)
+  "Pfeffel": 'Q2964980', // Christian-Frédéric Pfeffel (in the shelf)
+  "Polish Diet": 'Q2660626', // General sejm (in the shelf)
+  "Rutherford": 'Q7793697', // Thomas Rutherforth (in the shelf)
+  "SAMNIANS": 'Q156882', // Samos (in the shelf)
+  "Saratoga": 'Q518097', // Saratoga (in the shelf)
+  "Scipio": 'Q2253', // Scipio Africanus (in the shelf)
+  "Scotch Parliament": 'Q1650523', // Parliament of Scotland (in the shelf)
+  "Thuanus": 'Q1312086', // Jacques Auguste de Thou (in the shelf)
+  "Wolsey": 'Q206512', // Thomas Wolsey (in the shelf)
+  "Wyoming": 'Q604264', // Wyoming Valley (in the shelf)
+
+Skipped by the overrides: 39
+  "Congress" (113) → Q1195929 Congress of the Confederation: three bodies by turns: the Congress of 1774, the one sitting under the Confederation and the one the plan proposes; each is linked where a phrase names it
+  "PUBLIUS" (85) → Q178903 Alexander Hamilton: the three authors’ common signature, no one man’s name
+  "Supreme Court" (40) → Q6781295 Supreme Court of Maryland: the court the plan proposes, set up in 1789, and the States’ own supreme courts
+  "American" (23) → Q11698 United States Constitution: an adjective
+  "British" (22) → Q6373 British Museum: an adjective
+  "European" (12) → Q46 Europe: an adjective
+  "York" (10) → Q42462 York: a piece of New York
+  "Achaean" (7) → Q6861027 Achaean War: an adjective
+  "English" (6) → Q34640 English Channel: an adjective
+  "Germanic" (4) → Q21200 Germanic languages: an adjective
+  "Roman" (4) → Q202458 Roman: an adjective
+  "Vice-President" (4) → Q179090 Aaron Burr: an office the plan proposes
+  "Athenian" (3) → Q395367 Ancient Agora of Athens: an adjective
+  "Dutch" (3) → Q170072 Dutch Republic: an adjective
+  "Hampshire" (3) → Q759 New Hampshire: a piece of New Hampshire
+  "Jersey" (3) → Q1408 New Jersey: a piece of New Jersey
+  "Macedonian" (3) → Q83958 Macedonia: an adjective
+  "Peloponnesian" (3) → Q33745 Peloponnesian War: an adjective
+  "Providence" (3) → Q18383 Providence: God’s care (“Providence has in a particular manner blessed us”)
+  "Carolina" (2) → Q1456 South Carolina: a piece of North and of South Carolina
+  "Catholic" (2) → Q9592 Catholic Church: an adjective
+  "German" (2) → Q21200 Germanic languages: an adjective
+  "JUDICIAL POWER" (2) → Q105985 judiciary: a phrase of the plan’s own third article
+  "Notes" (2) → Q4261404 Notes on the State of Virginia: a piece of the name of Jefferson’s book
+  "Orange" (2) → Q187796 Orange: a piece of “the Prince of Orange”
+  "State of Virginia" (2) → Q1370 Virginia: a piece of the name of Jefferson’s book
+  "Swiss" (2) → Q39 Switzerland: an adjective
+  "Westphalia" (2) → Q962207 Westphalia: a piece of “the peace of Westphalia”
+  "Austrian" (1) → Q41358 Styria: an adjective
+  "Callicrates" (1) → Q114112 Callicrates: the Achaean leader, with no item found
+  "CATO" (1) → Q283676 Robert R. Livingston: the signature of an opponent of the plan, whose man is disputed
+  "COMMON SENSE" (1) → Q843940 Common Sense: good sense (“rules of COMMON SENSE, adopted by the courts”)
+  "Hanover" (1) → Q1715 Hanover: a piece of “the treaty of Hanover”
+  "Junius" (1) → Q1567581 Hadrianus Junius: the unknown writer of the Letters, whose item Wikidata dates 1800
+  "Lacedaemon" (1) → Q5690 Sparta: given by the shelf: the lake has Sparta by that name already, and the books that read it there would lose it
+  "Persian" (1) → Q9168 Persian: an adjective (“the Persian arms”)
+  "Punic War" (1) → Q6271 Second Punic War: a piece of “the second Punic War”
+  "TAMONY" (1) → Q10856337 Tamon'yama Castle: the signature of an opponent of the plan
+  "Utrecht" (1) → Q803 Utrecht: a piece of “The union of Utrecht”
+
+Unresolved: 364
+  "People of the State of New York" (86): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p03: To the [People of the State of New York]:
+  "House of Representatives" (60): no candidate fits: Q233262 House of Representatives (first dated 1815, after 1788); Q1112381 House of Representatives (first dated 1960, after 1788); Q914226 House of Representatives of Thailand (first dated 1932, after 1788)
+        c26-p14: …t he took his seat in the national Senate or [House of Representatives], would commence a traitor to his constituent…
+  "Tuesday" (25): no candidate fits: Q239818 Tuesday Weld (first dated 1943, after 1788); Q2469007 Tuesday Knight (first dated 1969, after 1788); Q7851422 Tuesday (dated 1991, after 1788)
+        c07-n15: …roposed to publish them four times a week—on [Tuesday] in the New York Packet and on Thursday in th…
+  "Friday" (22): no candidate fits: Q1641639 Friday (first dated 1982, after 1788); Q437603 Linda Friday (first dated 1971, after 1788)
+        c10-p02: [Friday], November 23, 1787.
+  "February" (15): no candidate is a person, place, polity, battle, war, organisation or work
+        c40-p05: …eptember, 1786, or to that from Congress, in [February], 1787, it will be sufficient to recur to the…
+  "HAMILTON OR MADISON" (11): Wikidata has no item of that name
+        c49-p02: [HAMILTON OR MADISON]
+  "January" (11): no candidate fits: Q223786 January Jones (first dated 1978, after 1788); Q117454349 January (undated and little known (0 sitelinks): a namesake)
+        c29-p02: Thursday, [January] 10, 1788
+  "Chief Magistrate" (8): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p15: …ers in a proper line of subordination to the [Chief Magistrate], will, as it were, consolidate them into one…
+  "Indian" (8): no candidate fits: Q1415 Indiana (first dated 1816, after 1788); Q6346 Indianapolis (first dated 1821, after 1788); Q1091034 Indian Motorcycle (first dated 1901, after 1788)
+        c03-p17: …r two States than of the Union. Not a single [Indian] war has yet been occasioned by aggressions o…
+  "December" (7): no candidate is a person, place, polity, battle, war, organisation or work
+        c16-p02: Tuesday, [December] 4, 1787.
+  "Edition" (7): no candidate fits: Q273837 Éditions du Cerf (first dated 1929, after 1788)
+        c79-p01: From MCLEAN’s [Edition], New York.
+  "Amphictyonic" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c18-p04: … the Grecian republics, associated under the [Amphictyonic] council. From the best accounts transmitted …
+  "CONFEDERATE REPUBLIC" (5): Wikidata has no item of that name
+        c06-p33: …r common weakness forces them to league in a [CONFEDERATE REPUBLIC], and their constitution prevents the differe…
+  "Daily Advertiser" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-n15: …n the New York Packet and on Thursday in the [Daily Advertiser].
+  "November" (5): no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)
+        c08-p02: Tuesday, [November] 20, 1787.
+  "FREE CITIZENS" (3): no candidate fits: Q5499781 Free Citizens (first dated 2011, after 1788); Q141302303 Free Citizens' Front (undated and little known (1 sitelinks): a namesake)
+        c42-p08: …entitled to all privileges and immunities of [FREE CITIZENS] in the several States; and THE PEOPLE of eac…
+  "FREE INHABITANTS" (3): Wikidata has no item of that name
+        c42-p08: … the Confederation, it is declared “that the [FREE INHABITANTS] of each of these States, paupers, vagabonds,…
+  "HAMILTON AND MADISON" (3): Wikidata has no item of that name
+        c18-p02: [HAMILTON AND MADISON]
+  "Ibid" (3): no candidate fits: Q5984045 Ibid (first dated 1928, after 1788)
+        c06-n09: [2] [Ibid].
+  "POSSE COMITATUS" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c29-p08: …he proposed Constitution for calling out the [POSSE COMITATUS], to assist the magistrate in the execution o…
+  "Senate of Maryland" (3): Wikidata has no item of that name
+        c39-p08: …e Senate, like the present Congress, and the [Senate of Maryland], derives its appointment indirectly from the…
+  "Spanish" (3): no candidate fits: Q10859 Spanish Civil War (first dated 1936, after 1788); Q478249 Spanish River (undated and little known (10 sitelinks): a namesake); Q41705771 Spanish Biographical Dictionary (dated 2011, after 1788)
+        c03-p18: The neighborhood of [Spanish] and British territories, bordering on some S…
+  "SUPREME LAW" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c27-p10: …objects of its jurisdiction, will become the [SUPREME LAW] of the land; to the observance of which all …
+  "ALL VACANCIES" (2): Wikidata has no item of that name
+        c67-p13: …: “The President shall have power to fill up [ALL VACANCIES] that may happen DURING THE RECESS OF THE SEN…
+  "Almighty" (2): no candidate fits: Q127362 Chief Keef (first dated 1995, after 1788); Q2453974 Don Republic (first dated 1918, after 1788); Q96476080 Almighty (first dated 1995, after 1788)
+        c37-p15: …and novelty of the objects defined. When the [Almighty] himself condescends to address mankind in th…
+  "American Confederacy" (2): no candidate fits: Q81931 Confederate States of America (first dated 1861, after 1788)
+        c21-p05: …he specimens which have been cited, that the [American Confederacy], in this particular, stands discriminated fr…
+  "April" (2): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1788); Q2858967 April (first dated 1996, after 1788)
+        c76-p02: Tuesday, [April] 1, 1788.
+  "Chief Magistrate of the Union" (2): Wikidata has no item of that name
+        c69-p07: …nclude that a duration of FOUR years for the [Chief Magistrate of the Union] is a degree of permanency far less to be dre…
+  "COMMON COUNCIL" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p21: … largest were entitled to THREE votes in the [COMMON COUNCIL], those of the middle class to TWO, and the s…
+  "CONSOLIDATION of the States" (2): Wikidata has no item of that name
+        c09-p19: … has been raised between a CONFEDERACY and a [CONSOLIDATION of the States]. The essential characteristic of the first i…
+  "Draco" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c38-p06: …f the Locrians. Theseus first, and after him [Draco] and Solon, instituted the government of Athe…
+  "DURING THE RECESS OF THE SENATE" (2): Wikidata has no item of that name
+        c67-p13: …wer to fill up ALL VACANCIES that may happen [DURING THE RECESS OF THE SENATE], by granting commissions which shall EXPIRE …
+  "ELECTED BY THE PEOPLE" (2): Wikidata has no item of that name
+        c63-p15: … afterwards of six hundred members, annually [ELECTED BY THE PEOPLE]; and PARTIALLY representing them in their LE…
+  "EX-OFFICIO" (2): no candidate fits: Q140274568 Ex Officio (undated and little known (0 sitelinks): a namesake)
+        c47-p08: …he members of the executive council are made [EX-OFFICIO] justices of peace throughout the State. In D…
+  "EXCEPT IN CASES OF IMPEACHMENT" (2): Wikidata has no item of that name
+        c69-p10: …dons for offenses against the United States, [EXCEPT IN CASES OF IMPEACHMENT]; to recommend to the consideration of Congre…
+  "Executives" (2): no candidate fits: Q655126 Executives of Construction Party (first dated 1996, after 1788); Q50406273 Executives II (undated and little known (0 sitelinks): a namesake)
+        c67-p10: …rument reported is EXPRESSLY allotted to the [Executives] of the individual States. I mean the power o…
+  "French" (2): no candidate fits: Q142 France (first dated 1958, after 1788); Q30971 French Polynesia (first dated 1842, after 1788); Q691791 French River (undated and little known (14 sitelinks): a namesake)
+        c06-p27: …t the antipathies of the English against the [French], seconding the ambition, or rather the avari…
+  "Hearken" (2): no candidate fits: Q109376457 Hearken (undated and little known (0 sitelinks): a namesake)
+        c14-p16: …he advocates for disunion would conduct you. [Hearken] not to the unnatural voice which tells you t…
+  "Irish" (2): no candidate fits: Q27 Ireland (first dated 1937, after 1788); Q129821 Oireachtas (first dated 1937, after 1788)
+        c52-p07: The ability also of the [Irish] parliament to maintain the rights of their c…
+  "Italian" (2): no candidate fits: Q38 Italy (first dated 1946, after 1788); Q214195 Italian National Institute of Statistics (first dated 1926, after 1788)
+        c06-p23: …ition, till, becoming an object to the other [Italian] states, Pope Julius II. found means to accom…
+  "Lycian" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p21: In the [Lycian] confederacy, which consisted of twenty-three…
+  "NATIONAL INTERESTS" (2): no candidate fits: Q141655920 Q141655920 (undated and little known (0 sitelinks): a namesake)
+        c23-p15: … be an unsafe and improper depositary of the [NATIONAL INTERESTS]. Wherever THESE can with propriety be confid…
+  "ONE WHOLE" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c82-p09: …he light of kindred systems, and as parts of [ONE WHOLE], the inference seems to be conclusive, that …
+  "SHALL BE VESTED" (2): Wikidata has no item of that name
+        c82-p08: …ge: “The JUDICIAL POWER of the United States [SHALL BE VESTED] in one Supreme Court, and in SUCH inferior c…
+  "Supreme Court of Appeals" (2): no candidate fits: Q7644877 Supreme Court of Appeals of West Virginia (first dated 1863, after 1788)
+        c47-p08: …r surrogate of the State; is a member of the [Supreme Court of Appeals], and president, with a casting vote, of one …
+  "UNIFORM RULE" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c32-p06: …t Congress shall have power “to establish an [UNIFORM RULE] of naturalization throughout the United Stat…
+  "United America" (2): no candidate fits: Q7887384 United American Indians of New England (undated and little known (3 sitelinks): a namesake); Q462059 United American Lines (first dated 1920, after 1788); Q30288940 United American Indian Involvement (undated and little known (0 sitelinks): a namesake)
+        c03-p08: …JUST causes of war are likely to be given by [UNITED AMERICA] as by DISUNITED America; for if it should tu…
+  "WITHOUT THE CONSENT OF THE LEGISLATURE" (2): Wikidata has no item of that name
+        c24-n10: …berty, and ought not to be raised or kept up [WITHOUT THE CONSENT OF THE LEGISLATURE]”; which is a formal admission of the authori…
+  "A BILL OF RIGHTS" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c84-p18: …rational sense, and to every useful purpose, [A BILL OF RIGHTS]. The several bills of rights in Great Britai…
+  "A CONCURRENT JURISDICTION" (1): Wikidata has no item of that name
+        c34-p15: …on which has been elsewhere laid down, that “[A CONCURRENT JURISDICTION] in the article of taxation was the only admi…
+  "A FIRM NATIONAL GOVERNMENT" (1): Wikidata has no item of that name
+        c40-p05: …onvention was to establish, in these States, [A FIRM NATIONAL GOVERNMENT]; 2d, that this government was to be such as …
+  "A MORE DANGEROUS ENGINE" (1): Wikidata has no item of that name
+        c84-p08: … less public, a less striking, and therefore [A MORE DANGEROUS ENGINE] of arbitrary government.” And as a remedy fo…
+  "A POWER OVER A MAN" (1): Wikidata has no item of that name
+        c79-p04: …here. In the general course of human nature, [A POWER OVER A MAN]’s SUBSISTENCE AMOUNTS TO A POWER OVER HIS WI…
+  "A STATE" (1): no candidate fits: Q500131 Arkansas State University (first dated 1909, after 1788); Q139705276 A State of Mixture (undated and little known (0 sitelinks): a namesake)
+        c81-p18: …c ministers, and consuls, and those in which [A STATE] shall be a party.” Public ministers of every…
+  "A VERY NARROW COMPASS" (1): Wikidata has no item of that name
+        c34-p07: …ates will naturally reduce themselves within [A VERY NARROW COMPASS]; and in the interim, the United States will,…
+  "Abandoning" (1): no candidate fits: Q115411055 Abandoning a Cat (dated 2019, after 1788); Q115907430 Abandoning Ship (first dated 1882, after 1788); Q125417682 Abandoning the Arctic Exploration Ship Jeanette on June 12th 1891 (first dated 1883, after 1788)
+        c15-p13: … being, at least, consistent and practicable [Abandoning] all views towards a confederate government, …
+  "Abolish the Union" (1): Wikidata has no item of that name
+        c45-p04: …tent with the public happiness, it would be, [Abolish the Union]. In like manner, as far as the sovereignty o…
+  "ACT EVASIVELY" (1): Wikidata has no item of that name
+        c16-p13: … the Union, they have only NOT TO ACT, or to [ACT EVASIVELY], and the measure is defeated. This neglect o…
+  "ACTIONS AT" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c83-p33: …rent States, every issue of fact, arising in [ACTIONS AT] COMMON LAW, may be tried by a jury if the pa…
+  "ACTIVE COMMERCE" (1): Wikidata has no item of that name
+        c11-p05: …d of depriving us, as far as possible, of an [ACTIVE COMMERCE] in our own bottoms. This would answer the th…
+  "ACTIVE RESISTANCE" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c16-p13: …tween a mere NON-COMPLIANCE and a DIRECT and [ACTIVE RESISTANCE]. If the interposition of the State legislatu…
+  "ADDITIONAL SECURITY WHICH ITS ADOPTION WILL AFFORD TO THE PRESERVATION OF THAT SPECIES OF GOVERNMENT" (1): Wikidata has no item of that name
+        c01-p12: … YOUR OWN STATE CONSTITUTION and lastly, THE [ADDITIONAL SECURITY WHICH ITS ADOPTION WILL AFFORD TO THE PRESERVATION OF THAT SPECIES OF GOVERNMENT], TO LIBERTY, AND TO PROP
+  "ADEQUATE GOVERNMENT" (1): Wikidata has no item of that name
+        c40-p06: …ariance with each other; that a NATIONAL and [ADEQUATE GOVERNMENT] could not possibly, in the judgment of the c…
+  "ADEQUATE TO THE EXIGENCIES OF GOVERNMENT" (1): Wikidata has no item of that name
+        c40-p05: …t this government was to be such as would be [ADEQUATE TO THE EXIGENCIES OF GOVERNMENT] and THE PRESERVATION OF THE UNION; 3d, that …
+  "ADEQUATE TO THE EXIGENCIES OF THE UNION" (1): Wikidata has no item of that name
+        c40-p05: …r the Constitution of the federal government [ADEQUATE TO THE EXIGENCIES OF THE UNION]; and to report such an act for that purpose,…
+  "Adverting" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c84-p18: …to, in a variety of cases, in the same plan. [Adverting] therefore to the substantial meaning of a bi…
+  "Africans" (1): no candidate fits: Q4689923 African Studies Association (first dated 1957, after 1788)
+        c42-p06: …Union. Happy would it be for the unfortunate [Africans], if an equal prospect lay before them of bei…
+  "AFTER SECURING A SUFFICIENT NUMBER FOR THE PURPOSES OF SAFETY" (1): Wikidata has no item of that name
+        c58-p04: …forever admonish them that, on the contrary, [AFTER SECURING A SUFFICIENT NUMBER FOR THE PURPOSES OF SAFETY], OF LOCAL INFORMATION, AND OF DIFFUSIVE SYMP…
+  "ALL PARTIES" (1): no candidate fits: Q2722920 All Parties Hurriyat Conference (first dated 1993, after 1788); Q4729248 All Parties Democratic Movement (first dated 2000, after 1788); Q11905065 Āl Pārṭīz Naishnal Alāʼins (undated and little known (1 sitelinks): a namesake)
+        c70-p22: …me cases, indeed, have been so flagrant that [ALL PARTIES] have agreed in the impropriety of the thing.…
+  "ALL THE POWERS of the Union" (1): Wikidata has no item of that name
+        c75-p11: …t Congress, who now are solely invested with [ALL THE POWERS of the Union], rarely consist of a greater number of perso…
+  "ALTERATIONS AND FURTHER PROVISIONS" (1): Wikidata has no item of that name
+        c40-p06: …e of change which lies within the compass of [ALTERATIONS AND FURTHER PROVISIONS], and that which amounts to a TRANSMUTATION o…
+  "ALTERATIONS AND PROVISIONS IN THE ARTICLES OF CONFEDERATION" (1): Wikidata has no item of that name
+        c40-p05: …, that these purposes were to be effected by [ALTERATIONS AND PROVISIONS IN THE ARTICLES OF CONFEDERATION], as it is expressed in the act of Congress, …
+  "ALTERATIONS AND PROVISIONS THEREIN" (1): Wikidata has no item of that name
+        c40-p05: …o Congress and the several legislatures such [ALTERATIONS AND PROVISIONS THEREIN], as shall, when agreed to in Congress, and c…
+  "ALTERING the Constitution" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c50-p04: …ticularly considering them as provisions for [ALTERING the Constitution] itself. In the first view, appeals to the pe…
+  "American States" (1): no candidate fits: Q123759 Organization of American States (first dated 1948, after 1788); Q16974884 American States Water (first dated 1929, after 1788); Q106829813 American States Public Service (first dated 1928, after 1788)
+        c21-p09: …rallel were to be run between several of the [American States], it would furnish a like result. Let Virgini…
+  "American Union" (1): no candidate fits: Q55603821 American Union of Decorative Artists and Craftsmen (first dated 1928, after 1788); Q17985524 American Union of Associationists (first dated 1846, after 1788); Q4745295 American Union Against Militarism (first dated 1915, after 1788)
+        c41-p04: … It is an avowed and essential object of the [American Union]. The powers requisite for attaining it must …
+  "AN OPPRESSOR" (1): Wikidata has no item of that name
+        c47-p06: … JUDGE might behave with all the violence of [AN OPPRESSOR]. “ Some of these reasons are more fully expl…
+  "AND OF DIFFUSIVE SYMPATHY WITH THE WHOLE SOCIETY" (1): Wikidata has no item of that name
+        c58-p04: …HE PURPOSES OF SAFETY, OF LOCAL INFORMATION, [AND OF DIFFUSIVE SYMPATHY WITH THE WHOLE SOCIETY], they will counteract their own views by eve…
+  "AND THE AUTHORITY OF TRAINING THE MILITIA ACCORDING TO THE DISCIPLINE PRESCRIBED BY CONGRESS" (1): Wikidata has no item of that name
+        c29-p06: …ESPECTIVELY THE APPOINTMENT OF THE OFFICERS, [AND THE AUTHORITY OF TRAINING THE MILITIA ACCORDING TO THE DISCIPLINE PRESCRIBED BY CONGRESS].”
+  "AND TO PROPERTY" (1): Wikidata has no item of that name
+        c01-p12: …N OF THAT SPECIES OF GOVERNMENT, TO LIBERTY, [AND TO PROPERTY].
+  "ARE THE ONLY INSTANCES IN WHICH THE PROPOSED CONSTITUTION DIRECTLY CONTEMPLATES THE COGNIZANCE OF DISPUTES BETWEEN THE CITIZENS OF THE SAME STATE" (1): Wikidata has no item of that name
+        c80-p23: …TATES. These fall within the last class, and [ARE THE ONLY INSTANCES IN WHICH THE PROPOSED CONSTITUTION DIRECTLY CONTEMPLATES THE COGNIZANCE OF DISPUTES BETWEEN THE CITIZEN
+  "ARISING UNDER THE CONSTITUTION" (1): Wikidata has no item of that name
+        c80-p16: First. To all cases in law and equity, [ARISING UNDER THE CONSTITUTION] and THE LAWS OF THE UNITED STATES. This corr…
+  "ARTICLES OF THE CONFEDERATION" (1): Wikidata has no item of that name
+        c40-p06: …er; that no ALTERATIONS or PROVISIONS in THE [ARTICLES OF THE CONFEDERATION] could possibly mould them into a national an…
+  "AS FAR AS ITS JUST AND CONSTITUTIONAL AUTHORITY EXTENDS" (1): Wikidata has no item of that name
+        c27-p10: …to the operations of the national government [AS FAR AS ITS JUST AND CONSTITUTIONAL AUTHORITY EXTENDS]; and will be rendered auxiliary to the enfor…
+  "AS IS CONSISTENT WITH THAT CHAIN OF CONNECTION THAT BINDS THE WHOLE FABRIC OF THE CONSTITUTION IN ONE INDISSOLUBLE BOND OF UNITY AND AMITY" (1): Wikidata has no item of that name
+        c47-p07: …E NATURE OF A FREE GOVERNMENT WILL ADMIT; OR [AS IS CONSISTENT WITH THAT CHAIN OF CONNECTION THAT BINDS THE WHOLE FABRIC OF THE CONSTITUTION IN ONE INDISSOLUBLE BOND OF UNI
+  "AS SUCH" (1): no candidate fits: Q2053494 Al-Sukhnah (undated and little known (19 sitelinks): a namesake)
+        c83-p25: …tate individually, yet in the United States, [AS SUCH], it is at this time altogether unknown, beca…
+  "AS THE NATURE OF A FREE GOVERNMENT WILL ADMIT" (1): Wikidata has no item of that name
+        c47-p07: …eparate from, and independent of, each other [AS THE NATURE OF A FREE GOVERNMENT WILL ADMIT]; OR AS IS CONSISTENT WITH THAT CHAIN OF CONN…
+  "AT LIBERTY" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c26-p13: …the face of their constituents. They are not [AT LIBERTY] to vest in the executive department permanen…
+  "BECAUSE IT IS IMPOSSIBLE TO FORESEE OR DEFINE THE EXTENT AND VARIETY OF NATIONAL EXIGENCIES" (1): Wikidata has no item of that name
+        c23-p08: …se powers ought to exist without limitation, [BECAUSE IT IS IMPOSSIBLE TO FORESEE OR DEFINE THE EXTENT AND VARIETY OF NATIONAL EXIGENCIES], OR THE CORRESPONDENT EXTENT AND 
+  "BECAUSE IT WAS THERE TEMPERED BY THE GENERAL AUTHORITY AND LAWS OF THE CONFEDERACY" (1): Wikidata has no item of that name
+        c18-p19: …ders in the members of the Achaean republic, [BECAUSE IT WAS THERE TEMPERED BY THE GENERAL AUTHORITY AND LAWS OF THE CONFEDERACY].
+  "Belgic" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c20-p15: Such is the nature of the celebrated [Belgic] confederacy, as delineated on parchment. Wha…
+  "Board of Treasury" (1): Wikidata has no item of that name
+        c84-p27: …Affairs, a Secretary for Domestic Affairs, a [Board of Treasury], consisting of three persons, a Treasurer, a…
+  "BULWARK of the British Constitution" (1): Wikidata has no item of that name
+        c84-p08: …corpus act, which in one place he calls “the [BULWARK of the British Constitution].”[2]
+  "BY A CHANGE IN THE FORM OF THEIR CIVIL GOVERNMENT" (1): Wikidata has no item of that name
+        c84-p22: …RE DISCHARGED FROM ANY OF THEIR OBLIGATIONS, [BY A CHANGE IN THE FORM OF THEIR CIVIL GOVERNMENT].”[4]
+  "BY AND WITH THE ADVICE AND CONSENT OF THE SENATE" (1): Wikidata has no item of that name
+        c64-p06: …econd section gives power to the President, “[BY AND WITH THE ADVICE AND CONSENT OF THE SENATE], TO MAKE TREATIES, PROVIDED TWO THIRDS OF TH…
+  "BY THE LEGISLATURE THEREOF" (1): Wikidata has no item of that name
+        c67-p16: …osed of two Senators from each State, chosen [BY THE LEGISLATURE THEREOF] for six years”; and the latter directs, that…
+  "Chronol" (1): no candidate fits: Q162478 Köchel catalogue (dated 1862, after 1788)
+        c19-n16: [1] Pfeffel, “Nouvel Abrég. [Chronol]. de l’Hist., etc., d’Allemagne,” says the pr…
+  "Circumstantial" (1): no candidate fits: Q6773182 Mars is Heaven! (dated 1948, after 1788)
+        c63-p12: …ion of the senate in the last is less known. [Circumstantial] evidence makes it probable that it was not d…
+  "CIVIL CAUSES" (1): Wikidata has no item of that name
+        c83-p04: …ere silence of the Constitution in regard to [CIVIL CAUSES], is represented as an abolition of the trial…
+  "CLAIMING LANDS UNDER GRANTS OF DIFFERENT STATES" (1): Wikidata has no item of that name
+        c80-p23: …ases between the citizens of the same State, [CLAIMING LANDS UNDER GRANTS OF DIFFERENT STATES]. These fall within the last class, and ARE T…
+  "COERCION of the MAGISTRACY" (1): Wikidata has no item of that name
+        c20-p28: … the SWORD in place of the mild and salutary [COERCION of the MAGISTRACY].
+  "COERCION of the SWORD" (1): Wikidata has no item of that name
+        c20-p28: …VIOLENCE in place of LAW, or the destructive [COERCION of the SWORD] in place of the mild and salutary COERCION o…
+  "COLLECTIVE CAPACITIES" (1): Wikidata has no item of that name
+        c15-p10: …STATES or GOVERNMENTS, in their CORPORATE or [COLLECTIVE CAPACITIES], and as contradistinguished from the INDIVID…
+  "Commons" (1): no candidate fits: Q38366566 Commons (first dated 2017, after 1788)
+        c84-p13: …laration of Right presented by the Lords and [Commons] to the Prince of Orange in 1688, and afterwa…
+  "CONCEITED NEIGHBOR" (1): Wikidata has no item of that name
+        c65-p15: …erion for the FALLIBLE criterion of his more [CONCEITED NEIGHBOR]? To answer the purpose of the adversaries of…
+  "CONCURRENT JURISDICTION" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c33-p12: …It will be shown in the next paper that this [CONCURRENT JURISDICTION] in the article of taxation was the only admi…
+  "Confederation of the American States" (1): Wikidata has no item of that name
+        c18-p04: …re a very instructive analogy to the present [Confederation of the American States].
+  "CONFIDENCE ENOUGH IN ITS OWN SITUATION" (1): Wikidata has no item of that name
+        c65-p10: …ent? What other body would be likely to feel [CONFIDENCE ENOUGH IN ITS OWN SITUATION], to preserve, unawed and uninfluenced, the n…
+  "Congress MAY ALL" (1): Wikidata has no item of that name
+        c40-p06: …nd under the Confederation, the delegates to [Congress MAY ALL] be appointed immediately by the people, and …
+  "CONSENT OF THE PEOPLE" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c22-p26: …pire ought to rest on the solid basis of THE [CONSENT OF THE PEOPLE]. The streams of national power ought to flow…
+  "Constitution ADEQUATE TO THE EXIGENCIES OF GOVERNMENT AND THE PRESERVATION OF THE UNION" (1): Wikidata has no item of that name
+        c40-p05: … confirmed by the States, render the federal [Constitution ADEQUATE TO THE EXIGENCIES OF GOVERNMENT AND THE PRESERVATION OF THE UNION]. “From these two acts, it appears, 1s
+  "Constitution of the House of Representatives" (1): Wikidata has no item of that name
+        c58-p03: … patriotic principles. In this review of the [Constitution of the House of Representatives], I have passed over the circumstances of eco…
+  "Constitution OTHERWISE PROVIDED FOR" (1): Wikidata has no item of that name
+        c67-p13: …ted States whose appointments are NOT in the [Constitution OTHERWISE PROVIDED FOR], and WHICH SHALL BE ESTABLISHED BY LAW.” Imm…
+  "CORRECTING BREACHES OF IT" (1): Wikidata has no item of that name
+        c49-p05: … necessary for altering the constitution, or [CORRECTING BREACHES OF IT], a convention shall be called for the purpos…
+  "Cosmi of Crete" (1): Wikidata has no item of that name
+        c63-p16: …lmost in their PLENIPOTENTIARY capacity. The [Cosmi of Crete] were also annually ELECTED BY THE PEOPLE, an…
+  "CRIMINAL CAUSES" (1): Wikidata has no item of that name
+        c83-p04: … only to every species of civil, but even to [CRIMINAL CAUSES]. To argue with respect to the latter would, …
+  "DECIDED RIGHTS" (1): Wikidata has no item of that name
+        c48-p07: …s. They have accordingly, IN MANY instances, [DECIDED RIGHTS] which should have been left to JUDICIARY CON…
+  "DEPOSITS" (1): no candidate fits: Q19908501 Deposits of Yakutia (undated and little known (4 sitelinks): a namesake); Q6169630 Deposits of the mouth of the Algarrobo River (undated and little known (2 sitelinks): a namesake); Q97633679 Desembocadura del río Vélez (undated and little known (2 sitelinks): a namesake)
+        c17-p16: …he strength of the community into particular [DEPOSITS], in one case at the disposal of individuals,…
+  "DESPERATE DEBTOR" (1): Wikidata has no item of that name
+        c06-p18: …ned among ourselves. If Shays had not been a [DESPERATE DEBTOR], it is much to be doubted whether Massachuse…
+  "DIRECTION OF THE EXECUTIVE" (1): Wikidata has no item of that name
+        c48-p07: … been left to JUDICIARY CONTROVERSY, and THE [DIRECTION OF THE EXECUTIVE], DURING THE WHOLE TIME OF THEIR SESSION, IS …
+  "DISCRETIONARY SUPERINTENDENCE" (1): Wikidata has no item of that name
+        c15-p13: … other, and to drop the project of a general [DISCRETIONARY SUPERINTENDENCE], the scheme would indeed be pernicious, and …
+  "DISTINCT NATIONS" (1): Wikidata has no item of that name
+        c05-p13: …gn enemy? The proposed confederacies will be [DISTINCT NATIONS]. Each of them would have its commerce with f…
+  "DISTINCT RULE" (1): Wikidata has no item of that name
+        c32-p06: …cause if each State had power to prescribe a [DISTINCT RULE], there could not be a UNIFORM RULE.
+  "DISUNITED America" (1): Wikidata has no item of that name
+        c03-p08: …e likely to be given by UNITED AMERICA as by [DISUNITED America]; for if it should turn out that United Ameri…
+  "Domestic Affairs" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c84-p27: …ecretary of Foreign Affairs, a Secretary for [Domestic Affairs], a Board of Treasury, consisting of three pe…
+  "DURING GOOD BEHAVIOR" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c78-p09: … the United States are to hold their offices [DURING GOOD BEHAVIOR]; which is conformable to the most approved o…
+  "DURING THE RECESS OF THE LEGISLATURE OF ANY STATE" (1): Wikidata has no item of that name
+        c67-p16: …y should happen by resignation or otherwise, [DURING THE RECESS OF THE LEGISLATURE OF ANY STATE], the Executive THEREOF may make temporary ap…
+  "DURING THE WHOLE TIME OF THEIR SESSION" (1): Wikidata has no item of that name
+        c48-p07: …ROVERSY, and THE DIRECTION OF THE EXECUTIVE, [DURING THE WHOLE TIME OF THEIR SESSION], IS BECOMING HABITUAL AND FAMILIAR. “The oth…
+  "DUTIES ON IMPORTS" (1): Wikidata has no item of that name
+        c32-p06: …ch qualification, it now only extends to the [DUTIES ON IMPORTS]. This answers to the second case. The third …
+  "ELECTED BY THE PEOPLE AT LARGE" (1): Wikidata has no item of that name
+        c63-p15: …thens was governed by nine Archons, annually [ELECTED BY THE PEOPLE AT LARGE]. The degree of power delegated to them seems…
+  "ELECTED BY THE WHOLE BODY OF THE PEOPLE" (1): Wikidata has no item of that name
+        c63-p16: …odies, small indeed in numbers, but annually [ELECTED BY THE WHOLE BODY OF THE PEOPLE], and considered as the REPRESENTATIVES of th…
+  "ELECTIVE DESPOTISM" (1): Wikidata has no item of that name
+        c48-p06: …il us, that they are chosen by ourselves. An [ELECTIVE DESPOTISM] was not the government we fought for; but on…
+  "ENABLED TO RESIST ALL ITS ENEMIES" (1): Wikidata has no item of that name
+        c05-p04: …apprehensions of different interest, will be [ENABLED TO RESIST ALL ITS ENEMIES].” “We most earnestly recommend to you calmne…
+  "ENFORCING the Constitution" (1): Wikidata has no item of that name
+        c50-p04: …ents, I confine myself to their aptitude for [ENFORCING the Constitution], by keeping the several departments of power…
+  "English Constitution" (1): no candidate fits: Q142151917 John Rayner (undated and little known (1 sitelinks): a namesake); Q110527463 English Constitution Party (first dated 2021, after 1788)
+        c52-p06: …t Britain. The history of this branch of the [English Constitution], anterior to the date of Magna Charta, is to…
+  "ENLARGEMENT of the ORBIT" (1): Wikidata has no item of that name
+        c09-p06: …bjection to the new Constitution; I mean the [ENLARGEMENT of the ORBIT] within which such systems are to revolve, ei…
+  "ESTABLISHED BY THE CONSTITUTION" (1): Wikidata has no item of that name
+        c67-p14: …IDED FOR in the Constitution,[2] and who are [ESTABLISHED BY THE CONSTITUTION], and will not require a future establishment…
+  "Estimating" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c55-p08: … of representatives to at least one hundred. [Estimating] the negroes in the proportion of three fifth…
+  "Europeans" (1): no candidate fits: Q1276239 Europeans United for Democracy (first dated 2005, after 1788); Q110723730 Europeans Throughout The World (first dated 1984, after 1788)
+        c11-p17: … supported these arrogant pretensions of the [Europeans]. It belongs to us to vindicate the honor of …
+  "EVER WAS AND IS" (1): Wikidata has no item of that name
+        c69-n11: …nd, and of all forts and places of strength, [EVER WAS AND IS] the undoubted right of his Majesty and his r…
+  "EVERY GOVERNMENT OUGHT TO CONTAIN IN ITSELF THE MEANS OF ITS OWN PRESERVATION" (1): Wikidata has no item of that name
+        c59-p04: …the evidence of this plain proposition, that [EVERY GOVERNMENT OUGHT TO CONTAIN IN ITSELF THE MEANS OF ITS OWN PRESERVATION]. Every just reasoner will, at first sight, a…
+  "EXCEPT THOSE OF IMPEACHMENT" (1): Wikidata has no item of that name
+        c69-p10: …spect to pardons, would extend to all cases, [EXCEPT THOSE OF IMPEACHMENT]. The governor of New York may pardon in all …
+  "EXCLUSIVE LEGISLATION" (1): Wikidata has no item of that name
+        c32-p06: …ides expressly that Congress shall exercise “[EXCLUSIVE LEGISLATION]” over the district to be appropriated as the…
+  "Executive THEREOF" (1): Wikidata has no item of that name
+        c67-p16: … RECESS OF THE LEGISLATURE OF ANY STATE, the [Executive THEREOF] may make temporary appointments until the NE…
+  "EXIGENCIES OF GOVERNMENT" (1): Wikidata has no item of that name
+        c40-p05: …frame a NATIONAL GOVERNMENT, adequate to the [EXIGENCIES OF GOVERNMENT], and OF THE UNION; and to reduce the article…
+  "EXISTENCE of MATTER" (1): Wikidata has no item of that name
+        c83-p04: …tless as to attempt the serious proof of the [EXISTENCE of MATTER], or to demonstrate any of those propositions…
+  "Exorbitant" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c35-p05: …all extremes are pernicious in various ways. [Exorbitant] duties on imported articles would beget a ge…
+  "EXPIRE AT THE END OF THEIR NEXT SESSION" (1): Wikidata has no item of that name
+        c67-p13: … SENATE, by granting commissions which shall [EXPIRE AT THE END OF THEIR NEXT SESSION].” It is from this last provision that the pr…
+  "EXTRAORDINARY ASSEMBLIES" (1): Wikidata has no item of that name
+        c20-p25: …ade no less than four regular experiments by [EXTRAORDINARY ASSEMBLIES], convened for the special purpose, to apply …
+  "FAREWELL" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p17: …eason to exclaim, in the words of the poet: “[FAREWELL]! A LONG FAREWELL TO ALL MY GREATNESS.”
+  "FEDERAL PRINCIPLE" (1): Wikidata has no item of that name
+        c51-p04: … a judicious modification and mixture of the [FEDERAL PRINCIPLE].
+  "Federalists" (1): no candidate fits: Q42189 Federalist Party (first dated 1792, after 1788); Q129908092 Federalists (first dated 2024, after 1788); Q3740873 Federalists and Liberal Democrats (first dated 1994, after 1788)
+        c10-p27: …g the spirit and supporting the character of [Federalists].
+  "Felony" (1): no candidate fits: Q3068195 Felony (first dated 1979, after 1788)
+        c42-p05: …ies on the high seas is evidently requisite. [Felony] is a term of loose signification, even in th…
+  "Fifthly" (1): Wikidata has no item of that name
+        c50-p09: [Fifthly]. I have never understood that the decisions …
+  "FINITE" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c31-p06: … other words, the INFINITE divisibility of a [FINITE] thing, extending even to the minutest atom, …
+  "FOR WHICH HE WAS ELECTED" (1): Wikidata has no item of that name
+        c76-p15: …ator or representative shall during the time [FOR WHICH HE WAS ELECTED], be appointed to any civil office under the …
+  "FOREIGN ARMS AND INFLUENCE" (1): Wikidata has no item of that name
+        c03-p07: …ranquillity, as well as against dangers from [FOREIGN ARMS AND INFLUENCE], as from dangers of the LIKE KIND arising fr…
+  "FORMIDABLE ONLY TO EACH OTHER" (1): Wikidata has no item of that name
+        c05-p11: …some nations doubtless wish to see us, viz., [FORMIDABLE ONLY TO EACH OTHER].
+  "FROM THE MERE POWER OF ASSENTING OR DISAGREEING TO THE IMPOSITION OF A NEW TAX" (1): Wikidata has no item of that name
+        c71-p11: …of Commons, from the most feeble beginnings, [FROM THE MERE POWER OF ASSENTING OR DISAGREEING TO THE IMPOSITION OF A NEW TAX], have, by rapid strides, reduced the preroga…
+  "FROM WHOM" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c40-p06: …n all cases, ought surely to be, not so much [FROM WHOM] the advice comes, as whether the advice be G…
+  "FUNDAMENTAL PRINCIPLES of the Confederation" (1): Wikidata has no item of that name
+        c40-p06: …n in contemplation. Will it be said that the [FUNDAMENTAL PRINCIPLES of the Confederation] were not within the purview of the conventio…
+  "GOOD BEHAVIOR" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c78-p28: …f those constitutions which have established [GOOD BEHAVIOR] as the tenure of their judicial offices, in …
+  "Governor of New York" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c69-p17: …gregate, possess more or less power than the [Governor of New York]. And it appears yet more unequivocally, that…
+  "Grand Seignior" (1): Wikidata has no item of that name
+        c69-p06: …tain, there is not less a resemblance to the [Grand Seignior], to the khan of Tartary, to the Man of the S…
+  "Heaven" (1): no candidate fits: Q5694612 Heaven (dated 2004, after 1788)
+        c20-p25: …, let our gratitude mingle an ejaculation to [Heaven], for the propitious concord which has distin…
+  "Heresies" (1): no candidate fits: Q119407102 Heresies No. 7 (first dated 1986, after 1788)
+        c01-p07: … aim at making proselytes by fire and sword. [Heresies] in either can rarely be cured by persecution…
+  "HIS ACCUSERS" (1): Wikidata has no item of that name
+        c65-p10: …used, and the REPRESENTATIVES OF THE PEOPLE, [HIS ACCUSERS]?
+  "House of Assembly" (1): no candidate fits: Q1297237 House of Assembly of Dominica (undated and little known (17 sitelinks): a namesake); Q1138357 House of Assembly of Saint Vincent and the Grenadines (undated and little known (15 sitelinks): a namesake); Q1281107 House of Assembly of Kiribati (first dated 1979, after 1788)
+        c47-p08: …of county courts shall be eligible to either [House of Assembly]. “ Yet we find not only this express excepti…
+  "Houses of Parliament" (1): no candidate fits: Q468623 Houses of Parliament series (undated and little known (14 sitelinks): a namesake); Q109866792 Houses of Parliament (first dated 1952, after 1788); Q25452449 Houses of Parliament, stormy sky (first dated 1904, after 1788)
+        c47-p05: … be removed by him on the address of the two [Houses of Parliament], and form, when he pleases to consult them, …
+  "Idem" (1): no candidate fits: Q11058846 Idemili North (undated and little known (11 sitelinks): a namesake); Q2216770 Idemitsu Kosan (first dated 1911, after 1788); Q875294 IDEMIA (first dated 1982, after 1788)
+        c78-n13: [2] [Idem], page 181.
+  "IMPOSTS AND EXCISES" (1): Wikidata has no item of that name
+        c32-p06: … Congress “TO LAY AND COLLECT TAXES, DUTIES, [IMPOSTS AND EXCISES]”; and the second clause of the tenth section…
+  "IN EVERY STAGE OF ITS EXISTENCE" (1): Wikidata has no item of that name
+        c30-p10: …RESS OF THINGS, THE NECESSITIES OF A NATION, [IN EVERY STAGE OF ITS EXISTENCE], WILL BE FOUND AT LEAST EQUAL TO ITS RESOURC…
+  "IN EXTRAORDINARY CASES" (1): Wikidata has no item of that name
+        c83-p29: …y use of a court of equity is to give relief [IN EXTRAORDINARY CASES], which are EXCEPTIONS[2] to general rules. T…
+  "IN MANY" (1): no candidate fits: Q19884575 In many of the communities the Negro press was read continually because of its attitude and its encouragement of the movement (undated and little known (0 sitelinks): a namesake); Q113952569 In Many Fanes (dated 1889, after 1788); Q19065657 In many and reportless places (dated 1945, after 1788)
+        c48-p07: …n the other branches. They have accordingly, [IN MANY] instances, DECIDED RIGHTS which should have …
+  "IN PURSUANCE THEREOF" (1): Wikidata has no item of that name
+        c33-p05: …ution and the laws of the United States made [IN PURSUANCE THEREOF], and the treaties made by their authority sh…
+  "IN THE TOTAL EXCLUSION OF THE PEOPLE" (1): Wikidata has no item of that name
+        c63-p17: …een these and the American governments, lies [IN THE TOTAL EXCLUSION OF THE PEOPLE], IN THEIR COLLECTIVE CAPACITY, from any shar…
+  "IN THE USUAL PROGRESS OF THINGS" (1): Wikidata has no item of that name
+        c30-p10: …n warranted by the history of mankind, that, [IN THE USUAL PROGRESS OF THINGS], THE NECESSITIES OF A NATION, IN EVERY STAGE…
+  "IN THEIR COLLECTIVE CAPACITY" (1): Wikidata has no item of that name
+        c63-p17: …, lies IN THE TOTAL EXCLUSION OF THE PEOPLE, [IN THEIR COLLECTIVE CAPACITY], from any share in the LATTER, and not in th…
+  "IN THEIR RECESS" (1): Wikidata has no item of that name
+        c67-p16: …nt of officers and as vacancies might happen [IN THEIR RECESS], which it might be necessary for the public …
+  "IN TIME OF PEACE" (1): no candidate fits: Q119145215 In Time of Peace (undated and little known (0 sitelinks): a namesake)
+        c25-p09: …would be to admit that they might be kept up [IN TIME OF PEACE], against threatening or impending danger, wh…
+  "INCONVENIENT DISTANCE" (1): Wikidata has no item of that name
+        c61-p06: …ne, that when the place of election is at an [INCONVENIENT DISTANCE] from the elector, the effect upon his conduc…
+  "INDEFINITE NUMBER" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c38-p14: …NGLE BODY of men, who can RAISE TROOPS to an [INDEFINITE NUMBER], and appropriate money to their support for …
+  "INDEFINITE PERIOD OF TIME" (1): Wikidata has no item of that name
+        c38-p14: …nd appropriate money to their support for an [INDEFINITE PERIOD OF TIME]. And yet there are men, who have not only be…
+  "INDEFINITE POWER" (1): Wikidata has no item of that name
+        c41-p04: …elf-defense. But was it necessary to give an [INDEFINITE POWER] of raising TROOPS, as well as providing flee…
+  "INFERIOR TO THE SUPREME COURT" (1): Wikidata has no item of that name
+        c81-n14: …e Constitution are, to constitute “tribunals [INFERIOR TO THE SUPREME COURT]”; and the evident design of the provision is…
+  "INFINITE DIVISIBILITY" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c31-p06: …ld be led to entertain upon the subject. The [INFINITE DIVISIBILITY] of matter, or, in other words, the INFINITE …
+  "INFLUENCE OVER the Senate" (1): Wikidata has no item of that name
+        c77-p07: …o this: the President would have an improper [INFLUENCE OVER the Senate], because the Senate would have the power of …
+  "INFORMAL AND UNAUTHORIZED PROPOSITIONS" (1): Wikidata has no item of that name
+        c40-p06: …tial that such changes be instituted by some [INFORMAL AND UNAUTHORIZED PROPOSITIONS], made by some patriotic and respectable citi…
+  "Ingratitude" (1): no candidate fits: Q113016644 Ingratitude (dated 2022, after 1788)
+        c57-p06: [Ingratitude] is a common topic of declamation against hum…
+  "INSUFFICIENCY OF THE PRESENT CONFEDERATION TO PRESERVE THAT UNION THE NECESSITY OF A GOVERNMENT AT LEAST EQUALLY ENERGETIC WITH THE ONE PROPOSED" (1): Wikidata has no item of that name
+        c01-p12: THE [INSUFFICIENCY OF THE PRESENT CONFEDERATION TO PRESERVE THAT UNION THE NECESSITY OF A GOVERNMENT AT LEAST EQUALLY ENERGETIC WITH THE ONE PROPOSED], TO THE ATTAINMENT OF 
+  "INTEND the PUBLIC GOOD" (1): Wikidata has no item of that name
+        c71-p06: …a just observation, that the people commonly [INTEND the PUBLIC GOOD]. This often applies to their very errors. Bu…
+  "INTERESTS of the Union" (1): Wikidata has no item of that name
+        c34-p15: …ld have amounted to a sacrifice of the great [INTERESTS of the Union] to the POWER of the individual States. The c…
+  "INVITING" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p13: …keep them in SUCH A SITUATION as, instead of [INVITING] war, will tend to repress and discourage it.…
+  "IS BECOMING HABITUAL AND FAMILIAR" (1): Wikidata has no item of that name
+        c48-p07: …IVE, DURING THE WHOLE TIME OF THEIR SESSION, [IS BECOMING HABITUAL AND FAMILIAR]. “The other State which I shall take for an …
+  "JOINT AGENCY of the Chief Magistrate of the Union" (1): Wikidata has no item of that name
+        c66-p18: …haracters of those who are to make them. The [JOINT AGENCY of the Chief Magistrate of the Union], and of two thirds of the members of a body …
+  "JUDICIARY CONTROVERSY" (1): Wikidata has no item of that name
+        c48-p07: …ECIDED RIGHTS which should have been left to [JUDICIARY CONTROVERSY], and THE DIRECTION OF THE EXECUTIVE, DURING …
+  "July" (1): no candidate fits: Q16183076 July (first dated 1980, after 1788)
+        c05-p04: Queen Anne, in her letter of the 1st [July], 1706, to the Scotch Parliament, makes some …
+  "KEEPING THEM UP" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c25-p09: …end; whether to raising armies as well as to [KEEPING THEM UP] in a season of tranquillity or not. If it be…
+  "Kings of Egypt" (1): no candidate fits: Q19926002 Kings of Egypt III (first dated 1982, after 1788); Q55416670 Kings of Egypt II (first dated 1982, after 1788)
+        c18-p21: …uced the league to court the alliance of the [Kings of Egypt] and Syria, who, as successors of Alexander, …
+  "LAWS OF THE UNITED STATES" (1): Wikidata has no item of that name
+        c80-p16: …uity, ARISING UNDER THE CONSTITUTION and THE [LAWS OF THE UNITED STATES]. This corresponds with the two first classes…
+  "LAY ANY IMPOSTS OR DUTIES ON IMPORTS OR EXPORTS" (1): Wikidata has no item of that name
+        c32-p06: …TATE SHALL, without the consent of Congress, [LAY ANY IMPOSTS OR DUTIES ON IMPORTS OR EXPORTS], except for the purpose of executing its ins…
+  "LEGAL MAXIMS" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c83-p05: …lacy have attempted to support it by certain [LEGAL MAXIMS] of interpretation, which they have perverted…
+  "LEGISLATIVE POWER" (1): no candidate fits: Q10350680 Legislative Power of Brazil (undated and little known (1 sitelinks): a namesake)
+        c33-p07: … power of laying and collecting taxes, but a [LEGISLATIVE POWER], or a power of MAKING LAWS, to lay and colle…
+  "Legislature of Rhode Island" (1): Wikidata has no item of that name
+        c07-p12: …equence of the enormities perpetrated by the [Legislature of Rhode Island]; and we reasonably infer that, in similar ca…
+  "LEGISLATURES OF ALL THE STATES" (1): Wikidata has no item of that name
+        c40-p06: …ing a plan requiring the confirmation OF THE [LEGISLATURES OF ALL THE STATES], they have reported a plan which is to be co…
+  "Leuctra" (1): no candidate fits: Q2606004 Leuctra (undated and little known (13 sitelinks): a namesake); Q56761602 Leuctra (undated and little known (5 sitelinks): a namesake)
+        c18-p07: … at a subsequent period, after the battle of [Leuctra], the Thebans had their turn of domination.
+  "Lieutenant-Governor" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c68-p17: …st the constitution of this State. We have a [Lieutenant-Governor], chosen by the people at large, who presides…
+  "LIKE KIND" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p07: …N ARMS AND INFLUENCE, as from dangers of the [LIKE KIND] arising from domestic causes. As the former …
+  "LOCAL INFORMATION" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c58-p04: …ICIENT NUMBER FOR THE PURPOSES OF SAFETY, OF [LOCAL INFORMATION], AND OF DIFFUSIVE SYMPATHY WITH THE WHOLE SO…
+  "LOCALITY" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c61-p06: …ion of New York makes no other provision for [LOCALITY] of elections, than that the members of the A…
+  "LONG FAREWELL TO ALL MY GREATNESS" (1): Wikidata has no item of that name
+        c02-p17: …laim, in the words of the poet: “FAREWELL! A [LONG FAREWELL TO ALL MY GREATNESS].”
+  "MAJORITY of the States" (1): Wikidata has no item of that name
+        c39-p14: … the people of the Union, nor from that of a [MAJORITY of the States]. It must result from the UNANIMOUS assent of…
+  "MAKING LAWS" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c33-p07: …axes, but a LEGISLATIVE POWER, or a power of [MAKING LAWS], to lay and collect taxes? What are the prop…
+  "Man of the Seven Mountains" (1): Wikidata has no item of that name
+        c69-p06: …and Seignior, to the khan of Tartary, to the [Man of the Seven Mountains], or to the governor of New York.
+  "McLEAN’S Edition" (1): Wikidata has no item of that name
+        c78-p01: From [McLEAN’S Edition], New York.
+  "Mechanics" (1): no candidate fits: Q2337123 Mechanics (undated and little known (8 sitelinks): a namesake); Q2140778 Rochester Institute of Technology (first dated 1829, after 1788)
+        c35-p09: …he thing would never take place in practice. [Mechanics] and manufacturers will always be inclined, w…
+  "MEMBERS of the Union" (1): Wikidata has no item of that name
+        c09-p09: …duction of the SIZE of the more considerable [MEMBERS of the Union], but would not militate against their being …
+  "MERITING" (1): Wikidata has no item of that name
+        c72-p08: …rmitted to entertain a hope of OBTAINING, by [MERITING], a continuance of them. This position will n…
+  "Middle States" (1): no candidate fits: Q28455158 Middle States League (undated and little known (1 sitelinks): a namesake); Q6841600 Middle States Association of Colleges and Schools (first dated 1887, after 1788); Q23303245 Middle States Commission on Higher Education (first dated 1887, after 1788)
+        c11-p14: …nal economy. Some of the Southern and of the [Middle States] yield a greater plenty of iron, and of bette…
+  "Mistress of the World" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p17: …ined has tempted her to plume herself as the [Mistress of the World], and to consider the rest of mankind as crea…
+  "Monday of May" (1): Wikidata has no item of that name
+        c40-p05: …Congress it is expedient, that on the second [Monday of May] next a convention of delegates, who shall ha…
+  "NATIONAL GOVERNMENT" (1): no candidate fits: Q2308761 National Government of the Republic of China (first dated 1925, after 1788); Q136767052 National Government (undated and little known (0 sitelinks): a namesake); Q7784906 National Government of 1935-1937 (first dated 1935, after 1788)
+        c40-p05: …h the convention acted. They were to frame a [NATIONAL GOVERNMENT], adequate to the EXIGENCIES OF GOVERNMENT, a…
+  "NATIONAL INQUEST" (1): Wikidata has no item of that name
+        c65-p09: …on itself? Is it not designed as a method of [NATIONAL INQUEST] into the conduct of public men? If this be t…
+  "NATIONAL LEGISLATURE" (1): no candidate fits: Q4902948 National Legislature (undated and little known (12 sitelinks): a namesake); Q715869 Legislative Yuan (first dated 1928, after 1788); Q5018721 National Legislature of South Sudan (first dated 2011, after 1788)
+        c83-p10: …ower of Congress, or, in other words, of the [NATIONAL LEGISLATURE], shall extend to certain enumerated cases. T…
+  "NECESSARY AND PROPER" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c29-p08: …surd to doubt, that a right to pass all laws [NECESSARY AND PROPER] to execute its declared powers, would includ…
+  "NECESSITATING" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c72-p14: …ction of stability in the administration. By [NECESSITATING] a change of men, in the first office of the …
+  "NECESSITIES OF A NATION" (1): Wikidata has no item of that name
+        c30-p10: …, that, IN THE USUAL PROGRESS OF THINGS, THE [NECESSITIES OF A NATION], IN EVERY STAGE OF ITS EXISTENCE, WILL BE FO…
+  "NEGATIVE PREGNANT" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c32-p07: …n in question amounts to what lawyers call a [NEGATIVE PREGNANT] that is, a NEGATION of one thing, and an AFF…
+  "NEW POWERS" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c45-p10: …oposes consists much less in the addition of [NEW POWERS] to the Union, than in the invigoration of it…
+  "NEXT MEETING OF THE LEGISLATURE" (1): Wikidata has no item of that name
+        c67-p16: …OF may make temporary appointments until the [NEXT MEETING OF THE LEGISLATURE], which shall then fill such vacancies.” Here…
+  "NINE STATES ONLY" (1): Wikidata has no item of that name
+        c40-p06: …he PEOPLE, and may be carried into effect by [NINE STATES ONLY]. It is worthy of remark that this objection,…
+  "NO BARRIER WAS PROVIDED BETWEEN THESE SEVERAL POWERS" (1): Wikidata has no item of that name
+        c48-p07: … more than one of them at the same time. BUT [NO BARRIER WAS PROVIDED BETWEEN THESE SEVERAL POWERS]. The judiciary and the executive members wer…
+  "NO STATE SHALL" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c32-p06: … section of the same article declares that, “[NO STATE SHALL], without the consent of Congress, LAY ANY IM…
+  "NOR ARE DISCHARGED FROM ANY OF THEIR OBLIGATIONS" (1): Wikidata has no item of that name
+        c84-p22: …at “STATES NEITHER LOSE ANY OF THEIR RIGHTS, [NOR ARE DISCHARGED FROM ANY OF THEIR OBLIGATIONS], BY A CHANGE IN THE FORM OF THEIR CIVIL GOVE…
+  "Northern Confederacy" (1): Wikidata has no item of that name
+        c13-p05: …be the determination of Pennsylvania, if the [Northern Confederacy] includes New Jersey, there is no likelihood …
+  "NORTHERN HIVE" (1): Wikidata has no item of that name
+        c05-p10: …No sooner would this become evident than the [NORTHERN HIVE] would excite the same ideas and sensations i…
+  "NOT NECESSARY OR PROPER" (1): Wikidata has no item of that name
+        c44-p09: … described the residue by the general terms, [NOT NECESSARY OR PROPER], it must have happened that the enumeration …
+  "NOT OTHERWISE PROVIDED FOR" (1): Wikidata has no item of that name
+        c67-p14: …nting such officers, “whose appointments are [NOT OTHERWISE PROVIDED FOR] in the Constitution, and which SHALL BE ESTA…
+  "NOT PROVIDED FOR" (1): Wikidata has no item of that name
+        c83-p05: …nance the surmise that a thing which is only [NOT PROVIDED FOR], is entirely ABOLISHED. Every man of discern…
+  "NOT PURSUANT" (1): Wikidata has no item of that name
+        c33-p11: …ine that acts of the large society which are [NOT PURSUANT] to its constitutional powers, but which are …
+  "NOT TO ACT" (1): Wikidata has no item of that name
+        c16-p13: …ct to a measure of the Union, they have only [NOT TO ACT], or to ACT EVASIVELY, and the measure is def…
+  "Nouvel Abrég" (1): Wikidata has no item of that name
+        c19-n16: [1] Pfeffel, “[Nouvel Abrég]. Chronol. de l’Hist., etc., d’Allemagne,” sa…
+  "ONE SIDE" (1): no candidate fits: Q141988906 One Side (undated and little known (0 sitelinks): a namesake)
+        c12-p14: …s to the principal part of our commerce, but [ONE SIDE] to guard—the ATLANTIC COAST. Vessels arrivin…
+  "OPERATION OF THE GOVERNMENT" (1): Wikidata has no item of that name
+        c39-p16: …nd national government, as it relates to the [OPERATION OF THE GOVERNMENT], is supposed to consist in this, that in the…
+  "OR THE CORRESPONDENT EXTENT AND VARIETY OF THE MEANS WHICH MAY BE NECESSARY TO SATISFY THEM" (1): Wikidata has no item of that name
+        c23-p08: …E EXTENT AND VARIETY OF NATIONAL EXIGENCIES, [OR THE CORRESPONDENT EXTENT AND VARIETY OF THE MEANS WHICH MAY BE NECESSARY TO SATISFY THEM]. The circumstances that endanger 
+  "ORIGINAL POWERS" (1): Wikidata has no item of that name
+        c45-p10: …o the Union, than in the invigoration of its [ORIGINAL POWERS]. The regulation of commerce, it is true, is …
+  "OTHERWISE PROVIDED FOR" (1): Wikidata has no item of that name
+        c67-p14: …intments of senators, whose appointments are [OTHERWISE PROVIDED FOR] in the Constitution,[2] and who are ESTABLIS…
+  "OUGHT NOT" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c26-p10: …g armies SHALL NOT BE kept up, but that they [OUGHT NOT] to be kept up, in time of peace. This ambigu…
+  "OUGHT NOT TO EXIST" (1): Wikidata has no item of that name
+        c34-p06: …uch reasonings might be to show that a thing [OUGHT NOT TO EXIST], they are wholly to be rejected when they ar…
+  "OUGHT TO DELEGATE TO ANY GOVERNMENT" (1): Wikidata has no item of that name
+        c23-p15: …sted with all the powers which a free people [OUGHT TO DELEGATE TO ANY GOVERNMENT], would be an unsafe and improper depositary …
+  "OUGHT TO POSSESS THE MEANS OF EXECUTING ITS OWN PROVISIONS BY ITS OWN AUTHORITY" (1): Wikidata has no item of that name
+        c80-p12: …it be a just principle that every government [OUGHT TO POSSESS THE MEANS OF EXECUTING ITS OWN PROVISIONS BY ITS OWN AUTHORITY], it will follow, that in order to the inviol…
+  "PARTIAL AGENCY" (1): Wikidata has no item of that name
+        c47-p05: …mean that these departments ought to have no [PARTIAL AGENCY] in, or no CONTROL over, the acts of each oth…
+  "PARTICULAR POWERS" (1): Wikidata has no item of that name
+        c44-p08: …very new application of a general power, the [PARTICULAR POWERS], which are the means of attaining the OBJECT…
+  "PARTICULARLY THE STATE OF NEW YORK" (1): Wikidata has no item of that name
+        c40-p05: … to remedy which, several of the States, and [PARTICULARLY THE STATE OF NEW YORK], by express instructions to their delegates …
+  "PASSIVE COMMERCE" (1): Wikidata has no item of that name
+        c11-p11: …ld in effect destroy it, and confine us to a [PASSIVE COMMERCE]. We should then be compelled to content ours…
+  "PEACE of the CONFEDERACY" (1): Wikidata has no item of that name
+        c80-p05: …a party; 4th, to all those which involve the [PEACE of the CONFEDERACY], whether they relate to the intercourse betw…
+  "Perspicuity" (1): Wikidata has no item of that name
+        c37-p15: …sment. The use of words is to express ideas. [Perspicuity], therefore, requires not only that the ideas…
+  "PLENIPOTENTIARY" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c63-p16: …PRESENTATIVES of the people, almost in their [PLENIPOTENTIARY] capacity. The Cosmi of Crete were also annua…
+  "POLITICAL POWER AND SUPREMACY" (1): Wikidata has no item of that name
+        c33-p11: …a government, which is only another word for [POLITICAL POWER AND SUPREMACY]. But it will not follow from this doctrine t…
+  "Premising" (1): Wikidata has no item of that name
+        c76-p08: …by a man of abilities, at least respectable. [Premising] this, I proceed to lay it down as a rule, th…
+  "PRESERVATION OF THE UNION" (1): Wikidata has no item of that name
+        c40-p05: …UATE TO THE EXIGENCIES OF GOVERNMENT and THE [PRESERVATION OF THE UNION]; 3d, that these purposes were to be effected…
+  "President of Confederated America" (1): Wikidata has no item of that name
+        c69-p08: …circumstance of personal responsibility, the [President of Confederated America] would stand upon no better ground than a gov…
+  "President of the Senate" (1): no candidate fits: Q11699 Vice President of the United States (first dated 1789, after 1788)
+        c68-p17: …his seat as senator, to place him in that of [President of the Senate], would be to exchange, in regard to the Stat…
+  "President of the Union" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c69-p10: …omplices and adherents an entire impunity. A [President of the Union], on the other hand, though he may even pardo…
+  "PREVENTING AND CORRECTING INFRACTIONS OF THE CONSTITUTION" (1): Wikidata has no item of that name
+        c50-p04: …appeals are the proper and adequate means of [PREVENTING AND CORRECTING INFRACTIONS OF THE CONSTITUTION]. It will be attended to, that in the examina…
+  "Protest of the Minority of the Convention of Pennsylvania" (1): Wikidata has no item of that name
+        c78-n24: [3] Vide [Protest of the Minority of the Convention of Pennsylvania], Martin’s Speech, etc.
+  "PROVIDED TWO THIRDS OF THE SENATORS PRESENT CONCUR" (1): Wikidata has no item of that name
+        c64-p06: …AND CONSENT OF THE SENATE, TO MAKE TREATIES, [PROVIDED TWO THIRDS OF THE SENATORS PRESENT CONCUR].”
+  "Provocations" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c25-p10: …y Spain or Britain, would always be at hand. [Provocations] to produce the desired appearances might eve…
+  "PURSUANT TO THE CONSTITUTION" (1): Wikidata has no item of that name
+        c33-p11: …PRESSLY confines this supremacy to laws made [PURSUANT TO THE CONSTITUTION]; which I mention merely as an instance of ca…
+  "RAISE TROOPS" (1): Wikidata has no item of that name
+        c38-p14: …o the hands of a SINGLE BODY of men, who can [RAISE TROOPS] to an INDEFINITE NUMBER, and appropriate mon…
+  "REASON RIGHT" (1): Wikidata has no item of that name
+        c71-p06: …adulator who should pretend that they always [REASON RIGHT] about the MEANS of promoting it. They know f…
+  "Recherches" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-n18: [1] “[Recherches] philosophiques sur les Américains.”
+  "REPRESENTATIVES OF THE PEOPLE" (1): Wikidata has no item of that name
+        c65-p10: …ality between an INDIVIDUAL accused, and the [REPRESENTATIVES OF THE PEOPLE], HIS ACCUSERS?
+  "REPUBLICAN CAUSE" (1): Wikidata has no item of that name
+        c51-p04: …l be of self-government. And happily for the [REPUBLICAN CAUSE], the practicable sphere may be carried to a …
+  "REQUIRE of the States" (1): Wikidata has no item of that name
+        c45-p10: …esent Congress have as complete authority to [REQUIRE of the States] indefinite supplies of money for the common …
+  "REQUIRE TIME" (1): Wikidata has no item of that name
+        c26-p14: …o subvert the liberties of a great community [REQUIRE TIME] to mature them for execution. An army, so la…
+  "RESERVING TO THE STATES RESPECTIVELY THE APPOINTMENT OF THE OFFICERS" (1): Wikidata has no item of that name
+        c29-p06: …mployed in the service of the United States, [RESERVING TO THE STATES RESPECTIVELY THE APPOINTMENT OF THE OFFICERS], AND THE AUTHORITY OF TRAINING THE MILITIA A…
+  "Resuming" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c46-p04: [Resuming] the subject of the last paper, I proceed to …
+  "REVISING THE ARTICLES OF CONFEDERATION" (1): Wikidata has no item of that name
+        c40-p05: …delphia, for the sole and express purpose OF [REVISING THE ARTICLES OF CONFEDERATION], and reporting to Congress and the several l…
+  "Rise of Arts" (1): Wikidata has no item of that name
+        c85-n21: [3] Hume’s Essays, vol. i., page 128: “The [Rise of Arts] and Sciences.”
+  "Scotch" (1): no candidate fits: Q1086381 Christophe Arleston (first dated 1963, after 1788); Q22549643 Scotch River (undated and little known (1 sitelinks): a namesake)
+        c04-p16: …tia obeyed the government of England, if the [Scotch] militia obeyed the government of Scotland, a…
+  "SECOND YEAR" (1): no candidate fits: Q77192241 Second year of EPD evaluation form (undated and little known (0 sitelinks): a namesake); Q77192246 Second year of EPD planning form (undated and little known (0 sitelinks): a namesake)
+        c41-p07: …REELY by the WHOLE BODY of the people, every [SECOND YEAR], cannot be safely intrusted with the discret…
+  "Secretary of Foreign Affairs" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c84-p27: …the new. There are now a Secretary of War, a [Secretary of Foreign Affairs], a Secretary for Domestic Affairs, a Board o…
+  "Secretary of War" (1): no candidate fits: Q7172014 Pete Hegseth (first dated 1980, after 1788); Q99535356 Secretary of War (first dated 1958, after 1788)
+        c84-p27: …l be required under the new. There are now a [Secretary of War], a Secretary of Foreign Affairs, a Secretary…
+  "Sections VIII" (1): Wikidata has no item of that name
+        c84-n23: … XV. Vide also Grotius, Book II, Chapter IX, [Sections VIII] and IX.
+  "Sections XIV" (1): Wikidata has no item of that name
+        c84-n23: …rd’s Institutes, Vol. 2, Book II, Chapter X, [Sections XIV] and XV. Vide also Grotius, Book II, Chapter …
+  "Senate JOINTLY" (1): Wikidata has no item of that name
+        c67-p16: …appointment is confined to the President and [Senate JOINTLY], and can therefore only be exercised during …
+  "Senates of New York" (1): Wikidata has no item of that name
+        c39-p08: … Maryland, and but two more than that of the [Senates of New York] and Virginia. The President is to continue i…
+  "September" (1): no candidate fits: Q230066 Petra Marklund (first dated 1984, after 1788); Q150812 1939 Invasion of Poland (first dated 1939, after 1788)
+        c40-p05: …mmendation from the meeting at Annapolis, in [September], 1786, or to that from Congress, in February…
+  "Seventh" (1): no candidate fits: Q104319 Seventh-day Adventist Church (first dated 1863, after 1788); Q48739799 Seventh Lake (undated and little known (4 sitelinks): a namesake); Q100902510 Ai Mikami (undated and little known (0 sitelinks): a namesake)
+        c80-p24: [Seventh]. To cases between a State and the citizens t…
+  "SEVERAL STATES" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c40-p06: …ts; and that CONVENTIONS were ELECTED in THE [SEVERAL STATES] for establishing the constitutions under whi…
+  "SHALL BE ESTABLISHED BY LAW" (1): Wikidata has no item of that name
+        c67-p14: … PROVIDED FOR in the Constitution, and which [SHALL BE ESTABLISHED BY LAW]”; of course it cannot extend to the appointm…
+  "SHALL NOT BE" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c26-p10: …bitory. It is not said, that standing armies [SHALL NOT BE] kept up, but that they OUGHT NOT to be kept …
+  "SHALL NOT RECEIVE WITHIN THAT PERIOD ANY OTHER EMOLUMENT" (1): Wikidata has no item of that name
+        c73-p06: …FOR WHICH HE SHALL HAVE BEEN ELECTED; and he [SHALL NOT RECEIVE WITHIN THAT PERIOD ANY OTHER EMOLUMENT] from the United States, or any of them.” It …
+  "Shame" (1): no candidate fits: Q126005202 Shame (undated and little known (1 sitelinks): a namesake); Q117453935 Shame (first dated 2000, after 1788)
+        c18-p21: …rpers springing out of their own confusions. [Shame] and oppression erelong awaken their love of …
+  "SHOULD BE READY TO DENOMINATE INJURIES THOSE THINGS WHICH WERE IN REALITY THE JUSTIFIABLE ACTS OF INDEPENDENT SOVEREIGNTIES CONSULTING A DISTINCT INTEREST" (1): Wikidata has no item of that name
+        c07-p08: …ly have independent of this circumstance. WE [SHOULD BE READY TO DENOMINATE INJURIES THOSE THINGS WHICH WERE IN REALITY THE JUSTIFIABLE ACTS OF INDEPENDENT SOVEREIGNTIES CO
+  "SINGLE BODY" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c38-p14: …nd of revenue is passing into the hands of a [SINGLE BODY] of men, who can RAISE TROOPS to an INDEFINIT…
+  "SINGLE MEMBER" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c57-p10: …ur purpose, the whole city actually elects a [SINGLE MEMBER] for the executive council. This is the case …
+  "SOLE AND EXCLUSIVE APPOINTMENT OF THE OFFICERS" (1): Wikidata has no item of that name
+        c29-p13: … while the particular States are to have the [SOLE AND EXCLUSIVE APPOINTMENT OF THE OFFICERS]? If it were possible seriously to indulge a …
+  "SOLE POSSESSOR" (1): Wikidata has no item of that name
+        c69-p18: … the formation of treaties; the other is the [SOLE POSSESSOR] of the power of making treaties. The one wou…
+  "Spaniards" (1): no candidate fits: Q19170352 Ispantsy (first dated 1830, after 1788); Q66107741 Spaniards (first dated 1879, after 1788)
+        c06-p30: …part, produced severities on the part of the [Spaniards], towards the subjects of Great Britain, whic…
+  "SPIRIT of the Constitution" (1): Wikidata has no item of that name
+        c81-p07: …ower of construing the laws according to the [SPIRIT of the Constitution], will enable that court to mould them into w…
+  "STANDING ARMIES" (1): Wikidata has no item of that name
+        c08-p09: The institutions chiefly alluded to are [STANDING ARMIES] and the correspondent appendages of military…
+  "State Executive" (1): no candidate fits: Q113039506 State Executive Council (undated and little known (2 sitelinks): a namesake)
+        c69-p12: …e federal Executive would exceed that of any [State Executive]. But this arises naturally from the sovereig…
+  "State Executives" (1): Wikidata has no item of that name
+        c67-p16: …iven, in clear and unambiguous terms, to the [State Executives], to fill casual vacancies in the Senate, by …
+  "STATED TIMES" (1): Wikidata has no item of that name
+        c79-p04: …at the judges of the United States “shall at [STATED TIMES] receive for their services a compensation wh…
+  "States A FIRM NATIONAL GOVERNMENT" (1): Wikidata has no item of that name
+        c40-p05: … most probable mean of establishing in these [States A FIRM NATIONAL GOVERNMENT]: “Resolved, That in the opinion of Congress …
+  "States ALL CAUSES" (1): Wikidata has no item of that name
+        c81-p24: …a jury, because in the courts of some of the [States ALL CAUSES] are tried in this mode;[4] and such an excep…
+  "STATES NEITHER LOSE ANY OF THEIR RIGHTS" (1): Wikidata has no item of that name
+        c84-p22: …established doctrine of political law, that “[STATES NEITHER LOSE ANY OF THEIR RIGHTS], NOR ARE DISCHARGED FROM ANY OF THEIR OBLIGA…
+  "States of the Union" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c83-p35: …cting the courts that subsist in the several [States of the Union], and the different powers exercised by them,…
+  "States WHEN CALLED INTO THE ACTUAL SERVICE" (1): Wikidata has no item of that name
+        c74-p05: …ed States, and of the militia of the several [States WHEN CALLED INTO THE ACTUAL SERVICE] of the United States.” The propriety of this…
+  "STRUCK" (1): no candidate fits: Q972580 Struck (undated and little known (2 sitelinks): a namesake); Q6012902 Michael Struck (first dated 1953, after 1788); Q113239459 Struck Aune (first dated 1859, after 1788)
+        c42-p07: …ress is restrained to the regulation of coin [STRUCK] by their own authority, or that of the respe…
+  "Suabian" (1): no candidate fits: Q1691613 Suabian Volcano (undated and little known (2 sitelinks): a namesake)
+        c19-p05: …between the death of the last emperor of the [Suabian], and the accession of the first emperor of t…
+  "SUBJECT TO THE CONTROL" (1): Wikidata has no item of that name
+        c32-p07: …, and to leave them at liberty to lay others [SUBJECT TO THE CONTROL] of the national legislature. The restraining…
+  "SUBSISTENCE AMOUNTS TO A POWER OVER HIS WILL" (1): Wikidata has no item of that name
+        c79-p04: …course of human nature, A POWER OVER A MAN’s [SUBSISTENCE AMOUNTS TO A POWER OVER HIS WILL]. And we can never hope to see realized in pr…
+  "SUCH A SITUATION" (1): Wikidata has no item of that name
+        c04-p13: …ernment as necessary to put and keep them in [SUCH A SITUATION] as, instead of INVITING war, will tend to re…
+  "SUCH FURTHER PROVISIONS" (1): Wikidata has no item of that name
+        c40-p05: …he situation of the United States; to devise [SUCH FURTHER PROVISIONS] as shall appear to them necessary to render …
+  "SUCH FURTHER PROVISIONS AS SHOULD APPEAR NECESSARY" (1): Wikidata has no item of that name
+        c40-p05: …t is expressed in the act of Congress, or by [SUCH FURTHER PROVISIONS AS SHOULD APPEAR NECESSARY], as it stands in the recommendatory act from…
+  "SUCH REGULATIONS" (1): Wikidata has no item of that name
+        c59-p04: …ress may, at any time, by law, make or alter [SUCH REGULATIONS], except as to the PLACES of choosing senator…
+  "SUPPORT of the NATIONAL FORCES" (1): Wikidata has no item of that name
+        c23-p10: …er essential to the FORMATION, DIRECTION, or [SUPPORT of the NATIONAL FORCES].
+  "SUPREME TRIBUNAL" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c22-p22: … to be submitted, in the last resort, to one [SUPREME TRIBUNAL]. And this tribunal ought to be instituted un…
+  "SYSTEM OF EACH STATE WITHIN THAT STATE" (1): Wikidata has no item of that name
+        c36-p12: …The national legislature can make use of the [SYSTEM OF EACH STATE WITHIN THAT STATE]. The method of laying and collecting this sp…
+  "THAT RELATIVE TO THE WANT OF A CONSTITUTIONAL PROVISION" (1): Wikidata has no item of that name
+        c83-p04: …d perhaps in several of the other States, is [THAT RELATIVE TO THE WANT OF A CONSTITUTIONAL PROVISION] for the trial by jury in civil cases. The di…
+  "THEY OUGHT NOT" (1): Wikidata has no item of that name
+        c24-n10: …s in time of peace are dangerous to liberty, [THEY OUGHT NOT] to be kept up.” This is, in truth, rather a …
+  "THIRTY THOUSAND INHABITANTS" (1): Wikidata has no item of that name
+        c56-p06: …t assurance, that a representative for every [THIRTY THOUSAND INHABITANTS] will render the latter both a safe and compe…
+  "TITLES OF NOBILITY" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c84-p08: …he prohibition of ex-post-facto laws, and of [TITLES OF NOBILITY], TO WHICH WE HAVE NO CORRESPONDING PROVISION…
+  "TO BE DONE" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c22-p18: …afe, because nothing improper will be likely [TO BE DONE], but we forget how much good may be prevente…
+  "TO LAY AND COLLECT TAXES" (1): Wikidata has no item of that name
+        c32-p06: …lause of the same section empowers Congress “[TO LAY AND COLLECT TAXES], DUTIES, IMPOSTS AND EXCISES”; and the secon…
+  "TO MAKE TREATIES" (1): Wikidata has no item of that name
+        c64-p06: …D WITH THE ADVICE AND CONSENT OF THE SENATE, [TO MAKE TREATIES], PROVIDED TWO THIRDS OF THE SENATORS PRESENT…
+  "TO THE ATTAINMENT OF THIS OBJECT THE CONFORMITY OF THE PROPOSED CONSTITUTION TO THE TRUE PRINCIPLES OF REPUBLICAN GOVERNMENT ITS ANALOGY TO YOUR OWN STATE CONSTITUTION" (1): Wikidata has no item of that name
+        c01-p12: …AST EQUALLY ENERGETIC WITH THE ONE PROPOSED, [TO THE ATTAINMENT OF THIS OBJECT THE CONFORMITY OF THE PROPOSED CONSTITUTION TO THE TRUE PRINCIPLES OF REPUBLICAN GOVERNMENT I
+  "TO THE PEOPLE THEMSELVES" (1): Wikidata has no item of that name
+        c40-p06: …o be framed and proposed was to be submitted [TO THE PEOPLE THEMSELVES], the disapprobation of this supreme authorit…
+  "TO WHICH WE HAVE NO CORRESPONDING PROVISION IN OUR CONSTITUTION" (1): Wikidata has no item of that name
+        c84-p08: …-post-facto laws, and of TITLES OF NOBILITY, [TO WHICH WE HAVE NO CORRESPONDING PROVISION IN OUR CONSTITUTION], are perhaps greater securities to liberty a…
+  "TOTAL EXCLUSION OF THE REPRESENTATIVES OF THE PEOPLE" (1): Wikidata has no item of that name
+        c63-p17: …from any share in the LATTER, and not in the [TOTAL EXCLUSION OF THE REPRESENTATIVES OF THE PEOPLE] from the administration of the FORMER. The d…
+  "TRANSMUTATION" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c40-p06: …THER PROVISIONS, and that which amounts to a [TRANSMUTATION] of the government. Will it be said that the …
+  "Treasurer" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c84-p27: … of Treasury, consisting of three persons, a [Treasurer], assistants, clerks, etc. These officers are…
+  "Tuesday January" (1): Wikidata has no item of that name
+        c36-p02: [Tuesday January] 8, 1788.
+  "Turning" (1): no candidate fits: Q27941549 Turning Point USA (first dated 2012, after 1788)
+        c53-p04: …on one side, why not also on the other side? [Turning] our attention to the periods established amo…
+  "TWENTY-EIGHT THOUSAND SIX HUNDRED AND SEVENTY" (1): Wikidata has no item of that name
+        c56-p06: …tain the rights and explain the situation OF [TWENTY-EIGHT THOUSAND SIX HUNDRED AND SEVENTY] constitutents, in an assembly exposed to the…
+  "TWO YEARS" (1): no candidate fits: Q232055 Two Years' Vacation (first dated 1888, after 1788); Q24806696 Two Years Eight Months and Twenty-Eight Nights (dated 2015, after 1788); Q3024921 Two Years Before the Mast (dated 1840, after 1788)
+        c41-p07: …ns, expressly limited to the short period of [TWO YEARS]? A bad cause seldom fails to betray itself. …
+  "Union of America" (1): no candidate fits: Q1130842 Union for Reform Judaism (first dated 1873, after 1788)
+        c41-p06: …cherish in his heart a due attachment to the [Union of America], and be able to set a due value on the means…
+  "Union of the States" (1): Wikidata has no item of that name
+        c09-p10: …ieu from standing in opposition to a general [Union of the States], that he explicitly treats of a CONFEDERATE …
+  "UNITE THE PUBLIC COUNCILS" (1): Wikidata has no item of that name
+        c20-p25: …s their laudable zeal found it impossible to [UNITE THE PUBLIC COUNCILS] in reforming the known, the acknowledged, th…
+  "UNLESS CONTROLLED" (1): Wikidata has no item of that name
+        c32-p07: …and that they might tax every other article, [UNLESS CONTROLLED] by the same body. If this was the intention,…
+  "UNLESS WITH THE CONSENT OF PARLIAMENT" (1): Wikidata has no item of that name
+        c26-p07: …ng army within the kingdom in time of peace, [UNLESS WITH THE CONSENT OF PARLIAMENT], was against law.”
+  "UNRESTRAINED COURSE" (1): Wikidata has no item of that name
+        c81-p16: …ry thing calculated to give, in practice, an [UNRESTRAINED COURSE] to appeals, as a source of public and privat…
+  "USE THEIR UTMOST ENDEAVORS TO PREVENT OR DELAY THIS UNION" (1): Wikidata has no item of that name
+        c05-p04: …emies, who will doubtless, on this occasion, [USE THEIR UTMOST ENDEAVORS TO PREVENT OR DELAY THIS UNION].”
+  "USURPED THE POWER" (1): Wikidata has no item of that name
+        c40-p06: … he has in reserve for the twelve States who [USURPED THE POWER] of sending deputies to the convention, a bod…
+  "UTILITY OF THE UNION TO YOUR POLITICAL PROSPERITY" (1): Wikidata has no item of that name
+        c01-p11: THE [UTILITY OF THE UNION TO YOUR POLITICAL PROSPERITY]
+  "Utopian" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p05: A man must be far gone in [Utopian] speculations who can seriously doubt that, i…
+  "VERY FEW" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c40-p06: …oted. They had seen the LIBERTY ASSUMED by a [VERY FEW] deputies from a VERY FEW States, convened at…
+  "VERY FEW States" (1): Wikidata has no item of that name
+        c40-p06: …IBERTY ASSUMED by a VERY FEW deputies from a [VERY FEW States], convened at Annapolis, of recommending a gr…
+  "VETO" (1): no candidate fits: Q3442620 Vetovo (undated and little known (12 sitelinks): a namesake)
+        c73-p17: …ight be afraid to defeat a law by his single [VETO], might not scruple to return it for reconsid…
+  "Virginians" (1): no candidate fits: Q7772832 The Virginians (dated 1857, after 1788); Q7934730 Virginians Against Drug Violence (undated and little known (1 sitelinks): a namesake)
+        c29-p17: …e refractory haughtiness of the aristocratic [Virginians]. Do the persons who rave at this rate imagin…
+  "Welsh" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p16: …beyed the government of Scotland, and if the [Welsh] militia obeyed the government of Wales? Supp…
+  "WHICH SHALL BE ESTABLISHED BY LAW" (1): Wikidata has no item of that name
+        c67-p13: …the Constitution OTHERWISE PROVIDED FOR, and [WHICH SHALL BE ESTABLISHED BY LAW].” Immediately after this clause follows anot…
+  "WHICH SHALL NEITHER BE INCREASED NOR DIMINISHED DURING THE PERIOD FOR WHICH HE SHALL HAVE BEEN ELECTED" (1): Wikidata has no item of that name
+        c73-p06: …mes, receive for his services a compensation [WHICH SHALL NEITHER BE INCREASED NOR DIMINISHED DURING THE PERIOD FOR WHICH HE SHALL HAVE BEEN ELECTED]; and he SHALL NOT RECE
+  "WHOLE BODY" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c41-p07: … of the United States, elected FREELY by the [WHOLE BODY] of the people, every SECOND YEAR, cannot be …
+  "Wilful" (1): no candidate fits: Q120142523 Wilful Blindness (undated and little known (1 sitelinks): a namesake); Q18788033 Wilful Disregard (dated 2015, after 1788); Q7711746 The 12.30 from Croydon (dated 1934, after 1788)
+        c83-p19: …al cases, will afford the security aimed at. [Wilful] abuses of a public authority, to the oppress…
+  "WILL BE FOUND AT LEAST EQUAL TO ITS RESOURCES" (1): Wikidata has no item of that name
+        c30-p10: …F A NATION, IN EVERY STAGE OF ITS EXISTENCE, [WILL BE FOUND AT LEAST EQUAL TO ITS RESOURCES].
+  "WITH RESPECT TO THE TIME OF ADJOURNMENT" (1): Wikidata has no item of that name
+        c69-p10: …m, and, in case of disagreement between them [WITH RESPECT TO THE TIME OF ADJOURNMENT], to adjourn them to such time as he shall th…
+  "WITH THE ADVICE AND CONSENT OF THE SENATE" (1): Wikidata has no item of that name
+        c69-p15: The President is to nominate, and, [WITH THE ADVICE AND CONSENT OF THE SENATE], to appoint ambassadors and other public min…
+  "WITH THE CONSENT" (1): Wikidata has no item of that name
+        c32-p07: …bsurd conclusion; which is, that the States, [WITH THE CONSENT] of the national legislature, might tax impor…
+  "WITHOUT ITS CONSENT" (1): Wikidata has no item of that name
+        c81-p19: … to be amenable to the suit of an individual [WITHOUT ITS CONSENT]. This is the general sense, and the general …
+  "WITHOUT THE CONSENT OF CONGRESS" (1): Wikidata has no item of that name
+        c32-p07: …itory clause only says, that they shall not, [WITHOUT THE CONSENT OF CONGRESS], lay such duties; and if we are to understan…

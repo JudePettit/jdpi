@@ -342,6 +342,23 @@ test('splitWork: Darwin’s shape: an epigraph and two pieces sharing chapter 0,
   assert.ok(!chapters.flatMap(c => c.paragraphs).some(p => /Not the book|Contents|ORIGIN|editions of this ebook|TITLE PAGE/.test(p.text)));
 });
 
+test('splitWork: notes listed under FOOTNOTES (notes \'end\'): each after the paragraph that cites it, a table inside one kept, "[Footnote n: …]" read', () => {
+  const text = stripBoilerplate(gutenberg(
+    'CHAPTER I', 'OF PEACE', '', 'The first claim [1] and the second.[2]', '', 'A paragraph with no note.', '',
+    'FOOTNOTES:', '', '[1] A note with a table:', '', '        Coal      10     12', '        Iron       3      4', '', 'and its end.', '', '[2] The second note', 'running on.', '',
+    'CHAPTER II', 'OF WAR', '', 'A third claim.[3]', '', 'Outside.[4]', '', '[4] A note that stands where it is cited.', '',
+    'FOOTNOTES:', '', '[Footnote 3: A note [in brackets].', '', 'Its second paragraph.]'));
+  const stats = { notes: 0, unmarked: [] };
+  const chapters = splitWork(text, { start: /^CHAPTER I$/, notes: 'end', verse: false, tables: 'rows', chapter: { heading: /^CHAPTER ([IVX]+)$/, title: 'block', count: 2 } }, stats);
+  assert.deepEqual(paras(chapters[0]), [['c01-p01', 'para', 'The first claim[1] and the second.[2]'], ['c01-n02', 'note', 1, '[1] A note with a table:'],
+    ['c01-v03', 'verse', 'Coal      10     12\nIron       3      4'], ['c01-n04', 'note', 1, '[1] and its end.'], ['c01-n05', 'note', 2, '[2] The second note running on.'],
+    ['c01-p06', 'para', 'A paragraph with no note.']]);
+  assert.deepEqual(paras(chapters[1]), [['c02-p01', 'para', 'A third claim.[3]'], ['c02-n02', 'note', 3, '[3] A note [in brackets].\nIts second paragraph.'],
+    ['c02-p03', 'para', 'Outside.[4]'], ['c02-n04', 'note', 4, '[4] A note that stands where it is cited.']]);
+  assert.deepEqual([stats.notes, stats.unmarked], [4, []]);
+  assert.equal(normalise('Coal  --  1\n------------\nIron  2--', { columns: true }), 'Coal  —   1\n------------\nIron  2—', 'a table’s rule of hyphens and the width of a cell that is a dash are kept');
+});
+
 test('titleCase: sentence case by the text’s own usage, regnal numbers, an item’s numeral, a verb by its kin', () => {
   const counts = caseCounts(['the death of Severus was a tyranny of Caracalla, and Richard the First of England, and the reign of Odoacer, the first barbarian king',
     'the empress and the factions of the circus in the reign of Justinian', 'he invaded Italy; the discouragement of agriculture in Europe']);
@@ -360,9 +377,11 @@ test('shelf: every book is public domain in the US and the UK by its dates, and 
     const chapter = e.layout?.chapter instanceof RegExp ? e.layout.chapter : e.layout?.chapter?.heading;
     // Its source: a Project Gutenberg file, or (for a book Gutenberg lacks) an Internet Archive scan with the
     // transcription its OCR is checked against, the scan's pages and the licence in words (scan-text.mjs); or, where
-    // no transcription is free to reuse, a scan read on its own against a second scan (`witness`, no `econlib`).
+    // no transcription is free to reuse, a scan read on its own against a second scan (`witness`, no `econlib`); or the
+    // proofread pages of a scan at English Wikisource (`wikisource`: wikisource.mjs).
     const reading = e.scan && (e.scan.econlib ? /^https:\/\/www\.econlib\.org\//.test(e.scan.econlib) && Number.isInteger(e.scan.files) : /^[\w.-]+$/.test(e.scan.witness || ''));
-    const source = Number.isInteger(e.gutenberg) !== Boolean(e.scan)
+    const source = [Number.isInteger(e.gutenberg), Boolean(e.scan), Boolean(e.wikisource)].filter(Boolean).length === 1
+      && (!e.wikisource || (/\.djvu$/.test(e.wikisource.index) && /^\d+(-\d+)?(,\d+(-\d+)?)*$/.test(e.wikisource.pages) && /public domain.*CC BY-SA 4\.0/.test(e.wikisource.licence)))
       && (!e.scan || (/^[\w.-]+$/.test(e.scan.id) && reading && /^\d+-\d+(,\d+-\d+)*$/.test(e.scan.pages) && /public domain/.test(e.scan.licence)));
     assert.ok(e.title && e.author?.qid && source && chapter instanceof RegExp && Number.isInteger(e.work?.published) && e.era?.length === 2, `${e.slug} is complete`);
     // A reason for every person whose words the edition carries, and one for the publication; the finding in words
@@ -506,6 +525,18 @@ const STATED = {
   'karl-marx-and-the-close-of-his-system': { n: range(0, 5), notes: 54, verse: 2, words: [41300, 42300] },
   'natural-value': { n: [0, 1, ...range(101, 111), ...range(201, 207), ...range(301, 319), ...range(401, 411), ...range(501, 513), ...range(601, 605)],
     books: 6, notes: 69, unmarked: 1, verse: 7, words: [103400, 104500] },
+  // The books of 16 December 2026, their notes listed at the end of the file or of the chapter (notes 'end'). Mill's
+  // dedication and Courtney's introduction (0); Keynes's preface (0), his tables in columns, one of them inside a note,
+  // which goes on after it; Langlois's life of Proudhon and the preface (0), and the Second Memoir after Chapter V (6).
+  'on-liberty': { n: range(0, 5), notes: 14, verse: 0, words: [51500, 52400] },
+  'economic-consequences-of-the-peace': { n: range(0, 7), notes: 170, verse: 21, words: [69400, 70300] },
+  'what-is-property': { n: range(0, 6), notes: 79, verse: 4, words: [151900, 153300] },
+  // The three of 16 December 2026. Burke's letter undivided in the edition but for twelve rows of asterisks, so its
+  // note (0) and thirteen sections; the Federalist's eighty-five papers; Sorel's note to the third French edition with
+  // the dedication, the letter to Halévy, the introduction (its first note on the title), seven chapters, the appendix.
+  'reflections-on-the-revolution-in-france': { n: range(0, 13), notes: 57, verse: 7, words: [97400, 98400] },
+  'the-federalist': { n: range(1, 85), notes: 66, verse: 0, words: [190000, 192000] },
+  'reflections-on-violence': { n: [0, 1, 2, ...range(101, 107), 800], notes: 378, unmarked: 1, verse: 0, words: [96700, 97800] },
 };
 
 test('built: the-prince.json follows the data contract', () => {
@@ -554,6 +585,10 @@ test('built: every book on the shelf follows the data contract, with the chapter
       assert.deepEqual([book.edition.source, book.edition.id, book.edition.url], ['Internet Archive', e.scan.id, `https://archive.org/details/${e.scan.id}`], at('edition'));
       if (e.scan.econlib) assert.match(book.edition.licence, /OCR checked word by word against Econlib’s transcription.*public domain/, at('licence'));
       else assert.match(book.edition.licence, new RegExp(`OCR checked word by word against the OCR of a second (?:copy|scan).*archive\\.org/details/${e.scan.witness}.*No transcription is used.*public domain`), at('licence'));
+    } else if (e.wikisource) {
+      assert.deepEqual([book.edition.source, book.edition.id], ['Wikisource', e.wikisource.index], at('edition'));
+      assert.match(book.edition.url, /^https:\/\/en\.wikisource\.org\/wiki\//, at('edition url'));
+      assert.match(book.edition.licence, /public domain.*CC BY-SA 4\.0/, at('licence'));
     } else {
       assert.match(book.edition.licence, /header, footer and licence have been removed/, at('licence'));
       assert.equal(book.edition.url, `https://www.gutenberg.org/ebooks/${e.gutenberg}`, at('edition url'));
@@ -648,7 +683,7 @@ test('form: a book file stores each entity once and a term as its place and key;
   // stays at 2 MiB.
   assert.equal(MAX_BYTES, 2 * 1024 * 1024);
   const files = readdirSync(BOOKS).filter(f => f.endsWith('.json'));
-  assert.equal(files.length, 22);
+  assert.equal(files.length, 28);
   for (const f of files) {
     const text = readFileSync(join(BOOKS, f), 'utf8'), raw = JSON.parse(text);
     assert.ok(isCompact(raw), `${f}: the stored form`);
@@ -684,6 +719,28 @@ test('built: Gibbon I tags the sources its notes cite at every place, and its th
   assert.ok(venetia.length >= 2, 'the volume names Venetia');
   for (const p of venetia) assert.ok(named(p.id, 'Venetia').every(q => q === null), `${p.id}: Venetia carries no term`);
   assert.ok(all.reduce((n, p) => n + p.terms.length, 0) >= 7800, 'the volume’s terms');
+});
+
+test('built: the first and last words of the three books of 16 December 2026, and Keynes\'s tables in their columns', () => {
+  const book = slug => shelfBooks.find(([e]) => e.slug === slug)[1], ch = (slug, n) => book(slug).chapters.find(c => c.n === n);
+  const ends = (slug, n, a, z) => { const ps = ch(slug, n).paragraphs; assert.match(ps[0].text, a, `${slug} ${n} begins`); assert.match(ps.at(-1).text, z, `${slug} ${n} ends`); };
+  ends('on-liberty', 0, /^To the beloved and deplored memory of her/, /WILHELM VON HUMBOLDT: Sphere and Duties of Government\.$/);
+  ends('on-liberty', 1, /^The subject of this Essay is not the so-called Liberty of the Will/, /I venture on one discussion more\.$/);
+  ends('on-liberty', 5, /^The principles asserted in these pages/, /it has preferred to banish\.$/);
+  ends('economic-consequences-of-the-peace', 0, /^Preface$/, /King’s College, Cambridge, November, 1919\.$/);
+  ends('economic-consequences-of-the-peace', 1, /^The power to become habituated to his surroundings/, /but may also create a new world\.$/);
+  ends('economic-consequences-of-the-peace', 7, /^It is difficult to maintain true perspective in large affairs/, /I dedicate this book\.$/);
+  assert.equal(ch('economic-consequences-of-the-peace', 5).title, 'Reparation');
+  ends('what-is-property', 1, /^If I were asked to answer the following question: WHAT IS SLAVERY\?/, /might conquer by the pen!$/);
+  ends('what-is-property', 5, /^Property is impossible; equality does not exist/, /O God of liberty and equality!$/);
+  ends('what-is-property', 6, /^PARIS, April 1, 1841\.$/, /incomprehensible, contradictory, impossible, and absurd\.$/);
+  // Keynes's ruled tables: every row has its bars where the rule above it has its crosses.
+  const ruled = texts(book('economic-consequences-of-the-peace')).filter(p => p.kind === 'verse' && /^-+\+/.test(p.text));
+  assert.equal(ruled.length, 5, 'five ruled tables');
+  for (const p of ruled) {
+    const [rule, ...rows] = p.text.split('\n'), at = [...rule].flatMap((c, i) => (c === '+' ? [i] : []));
+    for (const r of rows) if (r.includes('|') || r.includes('+')) assert.deepEqual([...r].flatMap((c, i) => (c === '|' || c === '+' ? [i] : [])), at, `${p.id}: "${r}" stands in its columns`);
+  }
 });
 
 test('built: the first and last words of the new books are where their layouts put them', () => {
@@ -826,7 +883,10 @@ test('built: every term is of its text’s time: first dated by the time the tex
   //   Master Index's entry is the university of 1150 to 1970 (its summary, and the Invention Timeline's Roger Bacon of
   //   1267 and Oresme of 1350), but Wikidata now prefers the refoundation of 1896 for its date (volume V's decision
   //   'University of Paris': 'Q209842' in shelf.mjs).
-  const ALLOWED = new Set(['Q209842']);
+  // - Rhode Island, North Carolina, Vermont, Kentucky and Maine in the Federalist of 1787 and 1788: places and States of
+  //   the book's own day, which Wikidata dates by their admission to the Union, 1789 to 1820 (the overrides marked "late"
+  //   in bibliotheca/data/cast/the-federalist.json); so too Corsica, the island, in Sorel's of 1908 (dated 1970, its region's).
+  const ALLOWED = new Set(['Q209842', 'Q1387', 'Q1454', 'Q16551', 'Q1603', 'Q724', 'Q14112']);
   const lake = loadLake(), late = [];
   for (const row of shelfIndex.books) {
     const book = readBookFile(join(BOOKS, `${row.slug}.json`));
@@ -1315,13 +1375,14 @@ test('scan-text: a word the scan reads as a word stands against the witness with
   assert.equal(a.map(x => x.t).join(' '), 'in so fat as will satisfy', 'without it, a low-confidence word goes to the witness');
   assert.equal(b.map(x => x.t).join(' '), 'in so far as will satisfy', 'with it, the scan’s word stands');
   assert.equal(shelfEntry('natural-value').scan.trustScan, true);
-  // (Böhm-Bawerk's "ill-written" is his book's alone: read after another book, the shelf's words must not count it)
+  // (Böhm-Bawerk's "head-shaking" is his book's alone, as "ill-written" was until the Federalist came to the shelf: read after
+  // another book, the shelf's words must not count it)
   shelfWords('karl-marx-and-the-close-of-his-system');
-  const alone = joinBroken('ill-', 'written');
+  const alone = joinBroken('head-', 'shaking');
   shelfWords('origin-of-money');
   shelfWords('karl-marx-and-the-close-of-his-system');
-  assert.equal(joinBroken('ill-', 'written'), alone);
-  assert.equal(alone, 'illwritten');
+  assert.equal(joinBroken('head-', 'shaking'), alone);
+  assert.equal(alone, 'headshaking');
 });
 
 test('built: the second shelf’s reviews put right (the witness rule, the OCR’s slips, quotation marks, tables, titles, rights wording)', () => {

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T12:59:34.224Z",
+ "generated": "2026-12-16T18:39:35.884Z",
  "books": [
   {
    "slug": "the-prince",
@@ -50,7 +50,7 @@
    "chapters": 16,
    "paragraphs": 972,
    "terms": 1313,
-   "generated": "2026-12-11T09:25:28.622Z"
+   "generated": "2026-12-16T18:39:25.032Z"
   },
   {
    "slug": "wealth-of-nations-1",
@@ -67,7 +67,7 @@
    "chapters": 22,
    "paragraphs": 950,
    "terms": 1695,
-   "generated": "2026-12-16T12:59:27.485Z",
+   "generated": "2026-12-16T18:39:28.373Z",
    "set": {
     "slug": "wealth-of-nations",
     "title": "The Wealth of Nations",
@@ -90,7 +90,7 @@
    "chapters": 14,
    "paragraphs": 1194,
    "terms": 2700,
-   "generated": "2026-12-16T12:59:33.570Z",
+   "generated": "2026-12-16T18:39:31.712Z",
    "set": {
     "slug": "wealth-of-nations",
     "title": "The Wealth of Nations",
@@ -113,7 +113,7 @@
    "chapters": 16,
    "paragraphs": 2415,
    "terms": 10430,
-   "generated": "2026-12-16T12:58:29.408Z",
+   "generated": "2026-12-16T18:39:00.812Z",
    "set": {
     "slug": "decline-and-fall",
     "title": "The History of the Decline and Fall of the Roman Empire",
@@ -136,7 +136,7 @@
    "chapters": 11,
    "paragraphs": 2082,
    "terms": 11170,
-   "generated": "2026-12-16T12:58:36.414Z",
+   "generated": "2026-12-16T18:39:05.281Z",
    "set": {
     "slug": "decline-and-fall",
     "title": "The History of the Decline and Fall of the Roman Empire",
@@ -159,7 +159,7 @@
    "chapters": 12,
    "paragraphs": 1718,
    "terms": 10688,
-   "generated": "2026-12-16T12:58:42.368Z",
+   "generated": "2026-12-16T18:39:09.240Z",
    "set": {
     "slug": "decline-and-fall",
     "title": "The History of the Decline and Fall of the Roman Empire",
@@ -182,7 +182,7 @@
    "chapters": 10,
    "paragraphs": 1642,
    "terms": 11856,
-   "generated": "2026-12-16T12:58:48.356Z",
+   "generated": "2026-12-16T18:39:13.223Z",
    "set": {
     "slug": "decline-and-fall",
     "title": "The History of the Decline and Fall of the Roman Empire",
@@ -205,7 +205,7 @@
    "chapters": 10,
    "paragraphs": 1698,
    "terms": 12125,
-   "generated": "2026-12-16T12:58:55.066Z",
+   "generated": "2026-12-16T18:39:17.972Z",
    "set": {
     "slug": "decline-and-fall",
     "title": "The History of the Decline and Fall of the Roman Empire",
@@ -228,7 +228,7 @@
    "chapters": 13,
    "paragraphs": 1520,
    "terms": 10429,
-   "generated": "2026-12-16T12:59:01.578Z",
+   "generated": "2026-12-16T18:39:21.710Z",
    "set": {
     "slug": "decline-and-fall",
     "title": "The History of the Decline and Fall of the Roman Empire",
@@ -251,7 +251,7 @@
    "chapters": 130,
    "paragraphs": 3210,
    "terms": 2202,
-   "generated": "2026-12-16T12:59:07.039Z"
+   "generated": "2026-12-16T18:39:35.414Z"
   },
   {
    "slug": "communist-manifesto",
@@ -354,6 +354,131 @@
    "paragraphs": 670,
    "terms": 341,
    "generated": "2026-12-06T06:51:48.014Z"
+  },
+  {
+   "slug": "on-liberty",
+   "title": "On Liberty",
+   "shelf": "books",
+   "author": "John Stuart Mill",
+   "translator": null,
+   "year": 1859,
+   "era": [
+    1851,
+    1901
+   ],
+   "words": 51924,
+   "chapters": 6,
+   "paragraphs": 157,
+   "terms": 512,
+   "generated": "2026-12-16T18:38:33.323Z",
+   "positions": [
+    {
+     "value": "Centre",
+     "by": "vm-course",
+     "source": null
+    }
+   ]
+  },
+  {
+   "slug": "economic-consequences-of-the-peace",
+   "title": "The Economic Consequences of the Peace",
+   "shelf": "books",
+   "author": "John Maynard Keynes",
+   "translator": null,
+   "year": 1919,
+   "era": [
+    1870,
+    1920
+   ],
+   "words": 69849,
+   "chapters": 8,
+   "paragraphs": 688,
+   "terms": 2766,
+   "generated": "2026-12-16T18:38:41.711Z"
+  },
+  {
+   "slug": "what-is-property",
+   "title": "What Is Property?",
+   "shelf": "books",
+   "author": "Pierre-Joseph Proudhon",
+   "translator": "Benjamin R. Tucker",
+   "year": 1840,
+   "era": [
+    1789,
+    1876
+   ],
+   "words": 152600,
+   "chapters": 7,
+   "paragraphs": 1822,
+   "terms": 2097,
+   "generated": "2026-12-16T18:38:46.163Z",
+   "positions": [
+    {
+     "value": "Far left",
+     "by": "vm-course",
+     "source": null
+    }
+   ]
+  },
+  {
+   "slug": "reflections-on-the-revolution-in-france",
+   "title": "Reflections on the Revolution in France",
+   "shelf": "books",
+   "author": "Edmund Burke",
+   "translator": null,
+   "year": 1790,
+   "era": [
+    1789,
+    1790
+   ],
+   "words": 97889,
+   "chapters": 14,
+   "paragraphs": 477,
+   "terms": 1107,
+   "generated": "2026-12-16T18:38:49.610Z",
+   "positions": [
+    {
+     "value": "Right",
+     "by": "vm-course",
+     "source": null
+    }
+   ]
+  },
+  {
+   "slug": "the-federalist",
+   "title": "The Federalist",
+   "shelf": "books",
+   "author": "Alexander Hamilton, James Madison and John Jay",
+   "translator": null,
+   "year": 1788,
+   "era": [
+    1787,
+    1788
+   ],
+   "words": 190960,
+   "chapters": 85,
+   "paragraphs": 1444,
+   "terms": 1891,
+   "generated": "2026-12-16T18:38:53.486Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "reflections-on-violence",
+   "title": "Reflections on Violence",
+   "shelf": "books",
+   "author": "Georges Sorel",
+   "translator": "T. E. Hulme",
+   "year": 1908,
+   "era": [
+    1905,
+    1908
+   ],
+   "words": 97225,
+   "chapters": 11,
+   "paragraphs": 1040,
+   "terms": 2061,
+   "generated": "2026-12-16T18:38:56.845Z",
+   "positionNone": "applies-none"
   },
   {
    "slug": "diocletian-edict",

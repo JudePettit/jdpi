@@ -253,6 +253,11 @@ test('decide: auto over the threshold and unheld, review under it, one record pe
   const late = decide([row('Cesare Borgia', ['Q1'], { override: { name: 'Cesare Borgia', qid: 'Q1', note: 'wrong' } })]).records[0];
   assert.equal(late.decision, 'review');
   assert.match(late.why, /but first dated 1980, after 1527/);
+  // Its "late": true lets in an item dated after the bound that the book names all the same (the Federalist's Vermont).
+  const letIn = evaluate('Cesare Borgia', ['Q1'], { late: new Set(['Q1']) });
+  assert.equal(letIn[0].rejected, undefined);
+  assert.equal(decide([row('Cesare Borgia', ['Q1'], { cands: letIn, override: { name: 'Cesare Borgia', qid: 'Q1', late: true, note: 'it is he' } })]).records[0].decision, 'auto');
+  assert.throws(() => overrideFor([{ name: 'x', qid: 'Q9', late: 1 }], 'x'), /"late" is true or false/);
   // Overrides: the last for a name, else one for the entity; a malformed one is refused.
   const os = [{ name: 'Vaila', decision: 'review' }, { name: 'vaila', qid: 'Q12' }, { qid: 'Q2', decision: 'skip' }];
   assert.deepEqual(overrideFor(os, 'Vaila', null), { name: 'vaila', qid: 'Q12' });
@@ -449,7 +454,9 @@ test('built: every auto record’s entity is in the lake, with the book’s name
       // a note uses is held to bound.notes by the cast itself (eraFit), and every term to its paragraph's bound by the data
       // test. The two were the same year until the Manifesto (1848, its preface of 1888 naming California, a state of 1850).
       const first = firstYear(e.facts);
-      assert.ok(first === null || first <= cast.bound.text, `${at}: first dated ${first}, after ${cast.bound.text}`);
+      // An item an override marks "late" is dated after the bound and named by the book all the same (cast.mjs, the header).
+      const late = cast.overrides.some(o => o.late && o.qid === r.qid);
+      assert.ok(first === null || first <= cast.bound.text || late, `${at}: first dated ${first}, after ${cast.bound.text}`);
       const ms = record(r.qid).mentions.filter(m => m.m === 'neo-classic' && m.u.includes(`#book=${cast.slug}&`));
       assert.equal(ms.length, 1, `${at}: one mention of the book`);
       assert.match(ms[0].u, new RegExp(`^https://jdpi\\.pages\\.dev/bibliotheca/neo/index\\.html#book=${cast.slug}&ch=\\d+&p=[cnpv0-9-]+&t=${r.qid}$`), at);
@@ -546,9 +553,10 @@ test('built: the cast’s first step runs for every book on the shelf (the shelf
     for (const q of shelfEntities(decisions)) assert.ok(lake.has(q), `${slug}: ${q}, which a shelf decision names, stays in the lake less the cast`);
     assert.doesNotThrow(() => buildAliasIndex(lake, { decisions }), `${slug}: the index of the cast’s first step`);
   }
-  // Without the shelf's entities kept, the Prince's Republic of Venice goes, as his Duchy of Milan did before the mend
-  // (the Duchy now has Wealth of Nations II's mentions too, since the re-tag of 6 December 2026, so it stays either way).
-  assert.equal(lakeWithoutCast('the-prince', read(castPath('the-prince'))).has('Q4948'), false, 'the Republic of Venice is in the lake only by the Prince’s tags');
+  // Without the shelf's entities kept, the Prince's Republic of Pisa goes, as his Duchy of Milan did before the mend
+  // (the Duchy has Wealth of Nations II's mentions too since the re-tag of 6 December 2026, and the Republic of Venice the
+  // Federalist's since 16 December, so both stay either way).
+  assert.equal(lakeWithoutCast('the-prince', read(castPath('the-prince'))).has('Q1365493'), false, 'the Republic of Pisa is in the lake only by the Prince’s tags');
 });
 
 // The small points of 4 December 2026: the cast holds a canon item's names as the lake does (its reviewed list, not

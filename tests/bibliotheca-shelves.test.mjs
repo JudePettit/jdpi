@@ -89,8 +89,8 @@ test('the name: no page, script or document a reader or a program sees still cal
 
 /* ---------- the shelf on every row and book ---------- */
 test('shelf-on-every-row: every index row and book file stands on a shelf of the table, the row\'s the book\'s; all on Books today', () => {
-  assert.equal(INDEX.books.length, 22);
-  assert.equal(BOOK_FILES.length, 22);
+  assert.equal(INDEX.books.length, 28);
+  assert.equal(BOOK_FILES.length, 28);
   for (const r of INDEX.books) {
     assert.ok(M.SHELF_IDS.includes(r.shelf), `${r.slug}: shelf ${r.shelf}`);
     assert.deepEqual(Object.keys(r).slice(0, 3), ['slug', 'title', 'shelf'], `${r.slug}: the shelf after the title`);
@@ -170,7 +170,16 @@ test('marks-context-same-words (c): the popover\'s lines from a made-up row, the
   assert.ok(M.contextProblems({ ...CONTEXT, kind: 'warning' }).length);
   assert.ok(M.contextProblems({ ...CONTEXT, describedAs: { ...CONTEXT.describedAs, text: '"quoted"' } }).length, 'a class is never in quotation marks');
   assert.throws(() => marksOf({ slug: 'x', context: { kind: 'sensitive' } }), /decided/, 'the builder refuses a context record without its ledger id');
-  for (const r of INDEX.books) assert.ok(!('context' in r) && !('positions' in r) && !('authorPosition' in r) && !('positionNone' in r), `${r.slug}: no context or position today`);
+  for (const r of INDEX.books) assert.ok(!('context' in r) && !('authorPosition' in r), `${r.slug}: no context today`);
+  // The books that state a position, or the reason they have none: those added since 16 December 2026.
+  const stated = INDEX.books.filter(r => 'positions' in r || 'positionNone' in r).map(r => [r.slug, r.positions?.map(p => `${p.value} · ${p.by}`).join('; ') ?? r.positionNone]);
+  assert.deepEqual(stated, [
+    ['on-liberty', 'Centre · vm-course'],
+    ['what-is-property', 'Far left · vm-course'],
+    ['reflections-on-the-revolution-in-france', 'Right · vm-course'],
+    ['the-federalist', 'applies-none'],
+    ['reflections-on-violence', 'applies-none'],
+  ]);
 });
 
 /* ---------- (d) positions ---------- */
@@ -266,16 +275,16 @@ test('page: one shelf today, no shelf control and the page named Augmented Books
     let o = await open(browser, '#book=the-prince');
     const one = await o.page.evaluate(() => ({ pick: document.querySelector('#shelf-pick').hidden, h1: document.querySelector('h1').textContent, label: document.querySelector('#shelf-label').textContent,
       eyebrow: document.querySelector('.prp-eyebrow').textContent.replace(/\s+/g, ' ').trim(), n: document.querySelectorAll('#shelf option').length, title: document.title, meta: document.querySelector('#meta').textContent }));
-    assert.deepEqual([one.pick, one.h1, one.label, one.eyebrow, one.n], [true, 'Augmented Books', 'Book', 'Bibliotheca · Augmented Books', 22]);
+    assert.deepEqual([one.pick, one.h1, one.label, one.eyebrow, one.n], [true, 'Augmented Books', 'Book', 'Bibliotheca · Augmented Books', 28]);
     assert.match(one.title, /^The Prince\b.* · Augmented Books · Bibliotheca · VM$/); // the page opens past the front matter, at the Dedication
-    assert.match(one.meta, /^22 books on the shelf/);
+    assert.match(one.meta, /^28 books on the shelf/);
     await done(o);
 
     const article = { ...book('the-prince'), slug: ARTICLE_ROW.slug, title: ARTICLE_ROW.title, shelf: 'articles' };
     o = await open(browser, '#book=the-prince', { rows: [...INDEX.books, ARTICLE_ROW], books: { [ARTICLE_ROW.slug]: article } });
     const two = await o.page.evaluate(() => ({ pick: document.querySelector('#shelf-pick').hidden, shelves: [...document.querySelectorAll('#shelf-kind option')].map(x => x.textContent),
       value: document.querySelector('#shelf-kind').value, n: document.querySelectorAll('#shelf option').length, name: document.querySelector('#shelf-kind').labels[0].textContent }));
-    assert.deepEqual(two, { pick: false, shelves: ['Augmented Books', 'Augmented Articles'], value: 'books', n: 22, name: 'Shelf' });
+    assert.deepEqual(two, { pick: false, shelves: ['Augmented Books', 'Augmented Articles'], value: 'books', n: 28, name: 'Shelf' });
     await o.page.selectOption('#shelf-kind', 'articles');
     await o.page.waitForFunction(() => document.querySelector('#book-title').textContent === 'A Made-up Article');
     const art = await o.page.evaluate(() => ({ hash: location.hash, h1: document.querySelector('h1').textContent, label: document.querySelector('#shelf-label').textContent,

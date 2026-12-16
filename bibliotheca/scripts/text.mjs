@@ -33,7 +33,7 @@ export function normalise(text, { columns = false } = {}) {
     .replace(/ /g, ' ')
     .replace(/_/g, '')
     .replace(/(\d)-(?=\d)/g, '$1–')
-    .replace(/--/g, '—')
+    .replace(columns ? /(?<!-)--(?!-)/g : /--/g, columns ? (m, at, s) => (s[at + 2] === ' ' ? '— ' : '—') : '—') // a table's rule of hyphens (Keynes's) keeps its width, and so does a cell that ends in a dash
     .replace(/(^|[\s(\[—–/])"/g, '$1“').replace(/"/g, '”')
     .replace(/(^|[\s(\[—–/])'(?=\p{L})/gu, '$1‘').replace(/'/g, '’');
   if (!columns) return t.replace(/[ \t]+/g, ' ').split('\n').map(l => l.trim()).join('\n').trim();

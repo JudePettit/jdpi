@@ -158,6 +158,34 @@
           "motion": { "kind": "pan", "from": [50, 30, 1.04], "to": [50, 20, 1.14], "seconds": 22 } }
       ]
     },
+    "on-liberty": {
+      "pictures": [
+        { "id": "mill-watts", "place": "front", "file": "File:Stuart Mill G F Watts.jpg", "basis": "pd-art",
+          "alt": "John Stuart Mill, painted by George Frederic Watts",
+          "died": [{ "name": "George Frederic Watts", "year": 1904, "source": "https://www.wikidata.org/wiki/Q183245" }],
+          "motion": { "kind": "pan", "from": [50, 30, 1.04], "to": [50, 20, 1.14], "seconds": 22 } }
+      ]
+    },
+    "economic-consequences-of-the-peace": {
+      "pictures": [
+        { "id": "keynes-title-page-1920", "place": "front", "file": "File:The Economic consequences of peace.jpg", "basis": "pd-art",
+          "alt": "The title page of the American edition of The Economic Consequences of the Peace, 1920",
+          "died": [{ "name": "John Maynard Keynes", "year": 1946, "source": "https://www.wikidata.org/wiki/Q9317" }],
+          "motion": { "kind": "pan", "from": [50, 15, 1.04], "to": [50, 45, 1.12], "seconds": 26 } },
+        { "id": "hall-of-mirrors-orpen", "place": { "chapters": [4, 4] }, "file": "File:William Orpen - The Signing of Peace in the Hall of Mirrors.jpg", "basis": "pd-art",
+          "alt": "The Signing of Peace in the Hall of Mirrors, Versailles, 28th June 1919, painted by William Orpen",
+          "died": [{ "name": "William Orpen", "year": 1931, "source": "https://www.wikidata.org/wiki/Q922483" }],
+          "motion": { "kind": "pan", "from": [50, 60, 1.04], "to": [50, 80, 1.14], "seconds": 26 } }
+      ]
+    },
+    "what-is-property": {
+      "pictures": [
+        { "id": "proudhon-courbet", "place": "front", "file": "File:Portrait of Pierre Joseph Proudhon 1865.jpg", "basis": "pd-art",
+          "alt": "Pierre-Joseph Proudhon, painted by Gustave Courbet",
+          "died": [{ "name": "Gustave Courbet", "year": 1877, "source": "https://www.wikidata.org/wiki/Q34618" }],
+          "motion": { "kind": "pan", "from": [50, 30, 1.04], "to": [50, 20, 1.14], "seconds": 22 } }
+      ]
+    },
     "diocletian-edict": {
       "pictures": [
         { "id": "edict-berlin-piece", "place": "front", "file": "File:Edict on Maximum Prices Diocletian piece in Berlin.jpg", "basis": "photographer", "threeD": true, "titleFrom": "description",

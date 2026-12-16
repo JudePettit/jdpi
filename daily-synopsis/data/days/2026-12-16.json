@@ -1,0 +1,1117 @@
+{
+ "format": "vm-daily-synopsis-day/1",
+ "day": "2026-12-16",
+ "input": "2026-12-16-c77e9c569561",
+ "generated": "2026-12-16T03:47:44.297Z",
+ "updated": "2026-12-16T03:47:44.297Z",
+ "window": {
+  "from": "2026-12-15T02:12:25.355Z",
+  "to": "2026-12-16T02:12:25.355Z"
+ },
+ "storeGenerated": "2026-12-16T02:12:25.355Z",
+ "authorship": "rules",
+ "model": null,
+ "label": {
+  "text": "This digest was assembled by rules, with no AI model: Vitruvian Manager’s code picked the stories and grouped the outlets’ own headlines beneath them, and no person checked it. The linked reports are the sources.",
+  "five": "The 5 Sided Analysis under each story lays out the outlets’ own headlines by side, far left to far right, by rules alone.",
+  "notProof": "A side with no headline here was not found among Vitruvian Manager’s outlets, which is not proof that the side did not report it.",
+  "meta": "Assembled by rules, with no AI model; no person checked it"
+ },
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "written": {
+  "status": "missing",
+  "note": "The written digest is not available for this day.",
+  "attempts": []
+ },
+ "lead": null,
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 12,
+   "lead": "s1-10",
+   "headlines": [
+    {
+     "id": "s1-1",
+     "side": "left",
+     "outlet": "Mother Jones",
+     "outletId": "motherjones",
+     "caution": false,
+     "access": "free",
+     "headline": "Border Patrol Agent Charged With Murder of Alex Pretti",
+     "url": "https://www.motherjones.com/politics/2026/12/alex-pretti-murder-cbp-jesus-ochoa-charges/",
+     "published": "2026-12-15T22:09:51.000Z"
+    },
+    {
+     "id": "s1-2",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "Federal Agent Charged With Murder of Alex Pretti",
+     "url": "https://newrepublic.com/post/219052/minnesota-charges-federal-agent-murder-alex-pretti",
+     "published": "2026-12-15T19:56:14.000Z"
+    },
+    {
+     "id": "s1-3",
+     "side": "left",
+     "outlet": "Slate",
+     "outletId": "slate",
+     "caution": false,
+     "access": "metered",
+     "headline": "Trump Lied to Protect the ICE Agent Charged With Alex Pretti’s Murder. He’s Not Done Yet.",
+     "url": "https://slate.com/news-and-politics/2026/12/jesus-ochoa-charged-alex-pretti-murder-trump-plans.html?via=rss",
+     "published": "2026-12-15T22:42:38.000Z"
+    },
+    {
+     "id": "s1-4",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Immigration officer charged with murder over Alex Pretti killing during Trump’s Minnesota deportation surge",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/alex-pretti-border-patrol-jesus-ochao-shooting-charges-b3103364.html",
+     "published": "2026-12-15T22:20:59.000Z"
+    },
+    {
+     "id": "s1-5",
+     "side": "left",
+     "outlet": "Vox",
+     "outletId": "vox",
+     "caution": false,
+     "access": "paid",
+     "headline": "Why Minnesota’s prosecution of Alex Pretti’s killer faces such long odds",
+     "url": "https://www.vox.com/politics/514486/supreme-court-alex-pretti-murder-jesus-ochoa",
+     "published": "2026-12-15T21:55:19.000Z"
+    },
+    {
+     "id": "s1-6",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Border Patrol agent charged with murder in killing of Alex Pretti",
+     "url": "https://www.upi.com/Top_News/US/2026/12/15/alex-pretti-murder-charges-border-patrol/5731797366743/",
+     "published": "2026-12-15T20:49:31.000Z"
+    },
+    {
+     "id": "s1-7",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "US immigration officer charged over fatal shooting of nurse Alex Pretti",
+     "url": "https://www.euronews.com/2026/12/15/us-immigration-officer-charged-over-fatal-shooting-of-nurse-alex-pretti",
+     "published": "2026-12-15T21:05:12.000Z"
+    },
+    {
+     "id": "s1-8",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Minnesota prosecutors charge federal agent in Alex Pretti's killing",
+     "url": "https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge",
+     "published": "2026-12-15T20:05:05.000Z"
+    },
+    {
+     "id": "s1-9",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Minnesota brings charges against officer for fatal shooting of Alex Pretti",
+     "url": "https://thehill.com/homenews/state-watch/6282778-minnesota-officer-charged-pretti-killing/",
+     "published": "2026-12-15T20:05:03.000Z"
+    },
+    {
+     "id": "s1-10",
+     "side": "far_right",
+     "outlet": "TheBlaze",
+     "outletId": "blaze",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Border Patrol agent charged with murder in Alex Pretti shooting",
+     "url": "https://www.theblaze.com/news/minnesota-alex-pretti-murder-charges",
+     "published": "2026-12-15T21:52:00.000Z"
+    },
+    {
+     "id": "s1-11",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Border Patrol Agent Charged in Fatal Shooting of Alex Pretti",
+     "url": "https://www.breitbart.com/politics/2026/12/15/border-patrol-agent-charged-in-fatal-shooting-of-alex-pretti/",
+     "published": "2026-12-15T22:17:38.000Z"
+    },
+    {
+     "id": "s1-12",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Minn.: Border Patrol agent charged with second-degree murder following Jan. shooting of anti-ICE protester Alex Pretti",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPT1B1YUxMV3NyTkhJdndtYktMU1BRR0ZIZi1maVBoYkVTUmVmb2h4NUw5el9vR3ZDdnhYQWdBTVFYU1l4QnAyaS1PTkszZzRRWGc1T2FCbTJLQjg0V09pLTVuZnc0X2pUbkpieXBHYlBZNVhYeWFlVVQ1bkdOdXBFVHZBUFl3eEg2cEtPYTJUa3NweWdHLUlCODJYbGNYYWVlUVlZQjI5MGFobEtxVDVqVExUemFiQ3cyTHdfQnRFZlB1X3FQM0FOTVBlazl2QXJpR2pNa1J1ZWQyYl9YUjJV?oc=5",
+     "published": "2026-12-16T00:10:26.000Z"
+    },
+    {
+     "id": "s1-13",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Democrat Prosecutor Charges Border Agent with Murder in Pretti Shooting",
+     "url": "https://www.breitbart.com/local/2026/12/15/democrat-prosecutor-charges-border-agent-with-murder-in-pretti-shooting/",
+     "published": "2026-12-15T23:27:27.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 5,
+      "headlines": [
+       "s1-1",
+       "s1-2",
+       "s1-3",
+       "s1-4",
+       "s1-5"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 4,
+      "headlines": [
+       "s1-6",
+       "s1-7",
+       "s1-8",
+       "s1-9"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 3,
+      "headlines": [
+       "s1-10",
+       "s1-11",
+       "s1-12",
+       "s1-13"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 5,
+   "lead": "s2-3",
+   "headlines": [
+    {
+     "id": "s2-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump tells G20 world leaders he doesn’t respect some of them ‘in the slightest’",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/donald-trump-g20-respect-putin-burnham-b3102813.html",
+     "published": "2026-12-15T12:41:38.000Z"
+    },
+    {
+     "id": "s2-2",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "Trump Straight Up Tells G20 Leaders He Doesn’t Like Some of Them",
+     "url": "https://newrepublic.com/post/218997/donald-trump-insults-g20-leaders",
+     "published": "2026-12-15T13:55:12.000Z"
+    },
+    {
+     "id": "s2-3",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "'A few of them I don't respect even in the slightest,' Trump says of G20 leaders",
+     "url": "https://www.euronews.com/2026/12/15/a-few-of-them-i-dont-respect-even-in-the-slightest-trump-says-of-g20-leaders",
+     "published": "2026-12-15T14:34:18.000Z"
+    },
+    {
+     "id": "s2-4",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "'Some of them I do not like': Trump on G20 leaders",
+     "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo",
+     "published": "2026-12-15T07:42:28.000Z"
+    },
+    {
+     "id": "s2-5",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump at G20 Banquet Says There Are a Few Leaders Here 'I Don't Respect Even in the Slightest'",
+     "url": "https://www.breitbart.com/politics/2026/12/15/trump-at-g20-banquet-says-there-are-a-few-leaders-here-i-dont-respect-even-in-the-slightest/",
+     "published": "2026-12-15T16:51:13.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 2,
+      "headlines": [
+       "s2-1",
+       "s2-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s2-3",
+       "s2-4"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s2-5"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 4,
+   "lead": "s3-1",
+   "headlines": [
+    {
+     "id": "s3-1",
+     "side": "far_left",
+     "outlet": "Novara Media",
+     "outletId": "novara",
+     "caution": true,
+     "access": "free",
+     "headline": "Israel Has Killed at Least Three Children Since Gadi Eisenkot Became PM",
+     "url": "https://novaramedia.com/2026/12/15/israel-has-killed-at-least-three-children-since-gadi-eisenkot-became-pm/",
+     "published": "2026-12-15T17:23:39.000Z"
+    },
+    {
+     "id": "s3-2",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
+     "url": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
+     "published": "2026-12-15T10:02:23.000Z"
+    },
+    {
+     "id": "s3-3",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Israel's new PM Eisenkot stirs hopes, reservations across the region",
+     "url": "https://www.dw.com/en/israel-s-new-pm-eisenkot-stirs-hopes-reservations-across-the-region/a-80231995?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-15T19:52:00.000Z"
+    },
+    {
+     "id": "s3-4",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump Signals Iran Decision in Talks with Gadi Eisenkot — Says His Policy ‘Not Much Different’ from Netanyahu’s",
+     "url": "https://www.breitbart.com/politics/2026/12/15/trump-signals-iran-decision-in-talks-with-gadi-eisenkot-says-his-policy-not-much-different-from-netanyahus/",
+     "published": "2026-12-15T19:49:51.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 1,
+      "headlines": [
+       "s3-1"
+      ]
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s3-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s3-3"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s3-4"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 4,
+   "lead": "s4-1",
+   "headlines": [
+    {
+     "id": "s4-1",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Saxony-Anhalt: AfD premier to establish 'remigration office'",
+     "url": "https://www.dw.com/en/saxony-anhalt-afd-premier-to-establish-remigration-office/live-80226710?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-15T09:11:00.000Z"
+    },
+    {
+     "id": "s4-2",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "AfD premier plans office to organise 'remigration' from eastern German state",
+     "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go",
+     "published": "2026-12-15T17:02:38.000Z"
+    },
+    {
+     "id": "s4-3",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Saxony-Anhalt's AfD government moves to defund public broadcaster",
+     "url": "https://www.dw.com/en/saxony-anhalt-s-afd-government-moves-to-defund-public-broadcaster/a-80227523?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-15T09:34:00.000Z"
+    },
+    {
+     "id": "s4-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Germany's first far-right premier since Nazi era to set up 'remigration' office",
+     "url": "https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office",
+     "published": "2026-12-15T12:26:31.000Z"
+    },
+    {
+     "id": "s4-5",
+     "side": "far_right",
+     "outlet": "The National Pulse",
+     "outletId": "nationalpulse",
+     "caution": true,
+     "access": "free",
+     "headline": "Germany’s First AfD State Premier Announces Remigration Office to Run Mass Deportations",
+     "url": "https://thenationalpulse.com/2026/12/15/germanys-first-afd-state-premier-announces-remigration-office-to-coordinate-mass-deportations/",
+     "published": "2026-12-15T16:45:26.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 3,
+      "headlines": [
+       "s4-1",
+       "s4-2",
+       "s4-3",
+       "s4-4"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s4-5"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 4,
+   "lead": "s5-3",
+   "headlines": [
+    {
+     "id": "s5-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Russia and Ukraine to hold biggest prisoner swap of the war over the next two days",
+     "url": "https://www.independent.co.uk/news/world/europe/ukrain-russia-prisoner-swap-belarus-b3102941.html",
+     "published": "2026-12-15T10:25:04.000Z"
+    },
+    {
+     "id": "s5-2",
+     "side": "left",
+     "outlet": "HuffPost",
+     "outletId": "huffpost",
+     "caution": false,
+     "access": "free",
+     "headline": "Russia And Ukraine Say Major Prisoner Swap Is Underway",
+     "url": "https://www.huffpost.com/entry/russia-ukraine-prisoner-exchange_n_6b215d05e4b0a3b641e9cff4",
+     "published": "2026-12-15T15:37:02.000Z"
+    },
+    {
+     "id": "s5-3",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Russia, Ukraine exchange 500 prisoners of war each in first leg of major swap",
+     "url": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says",
+     "published": "2026-12-15T14:38:06.000Z"
+    },
+    {
+     "id": "s5-4",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+     "published": "2026-12-15T21:32:38.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 2,
+      "headlines": [
+       "s5-1",
+       "s5-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s5-3",
+       "s5-4"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s6",
+   "rank": 6,
+   "outlets": 3,
+   "lead": "s6-3",
+   "headlines": [
+    {
+     "id": "s6-1",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Piers Morgan responds to Milwaukee mosque shooter citing him as ‘inspiration’",
+     "url": "https://thehill.com/media/6282755-piers-morgan-milwaukee-shooting/",
+     "published": "2026-12-15T21:02:47.000Z"
+    },
+    {
+     "id": "s6-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "1 dead, 3 injured in South Carolina shopping center shooting: Police",
+     "url": "https://thehill.com/homenews/state-watch/6282956-at-least-1-dead-3-injured-in-south-carolina-shopping-center-shooting-police/",
+     "published": "2026-12-15T20:44:30.000Z"
+    },
+    {
+     "id": "s6-3",
+     "side": "right",
+     "outlet": "The Washington Times",
+     "outletId": "washingtontimes",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Hundreds pray at the funeral for the man killed in Milwaukee mosque shooting",
+     "url": "https://www.washingtontimes.com/news/2026/dec/15/hundreds-pray-funeral-man-killed-milwaukee-mosque-shooting/",
+     "published": "2026-12-15T21:44:17.000Z"
+    },
+    {
+     "id": "s6-4",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Report: Milwaukee Mosque Attacker 'Legally Permitted' to Purchase, Possess Rifle and Body Armor",
+     "url": "https://www.breitbart.com/2nd-amendment/2026/12/15/report-milwaukee-mosque-attacker-legally-permitted-to-purchase-possess-rifle-and-body-armor/",
+     "published": "2026-12-15T16:05:51.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s6-1",
+       "s6-2"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s6-3"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s6-4"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s7",
+   "rank": 7,
+   "outlets": 3,
+   "lead": "s7-1",
+   "headlines": [
+    {
+     "id": "s7-1",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "🔴Live: President Trump give press conference to conclude G20 summit",
+     "url": "https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus",
+     "published": "2026-12-15T21:59:02.000Z"
+    },
+    {
+     "id": "s7-2",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "President Trump declares America 'undisputed leader of the world' as G20 summit concludes",
+     "url": "https://www.foxnews.com/politics/trump-declares-america-undisputed-leader-world-g20-summit-concludes",
+     "published": "2026-12-16T00:35:55.000Z"
+    },
+    {
+     "id": "s7-3",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "WATCH LIVE: President Trump Holds a Press Conference at the G20 Summit – 4 PM ET",
+     "url": "https://www.thegatewaypundit.com/2026/12/watch-live-president-trump-holds-press-conference-g20/",
+     "published": "2026-12-15T21:00:29.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s7-1"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s7-2"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s7-3"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s8",
+   "rank": 8,
+   "outlets": 3,
+   "lead": "s8-1",
+   "headlines": [
+    {
+     "id": "s8-1",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump to sit for January deposition in $10B BBC defamation case",
+     "url": "https://thehill.com/homenews/administration/6282193-trump-deposition-bbc-defamation-case-jan-6-capitol-riot/",
+     "published": "2026-12-15T17:52:22.000Z"
+    },
+    {
+     "id": "s8-2",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Trump to sit for deposition in BBC case next month",
+     "url": "https://www.axios.com/2026/12/15/trump-bbc-defamation-lawsuit-deposition-january",
+     "published": "2026-12-15T18:48:54.000Z"
+    },
+    {
+     "id": "s8-3",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Trump to sit for deposition starting Jan. 19 in $10B defamation lawsuit against BBC",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeUNzWDV1RDJjcE1FR01nT2dCbmdJb2MxU09MaEJSWGZPSHBKRnk2NHFRZ01GR3J0RU5vZHVfaEtJNkRKemxNMGVaQUREQVd3NjhfMlV1d0tpV3NxY0pvMUdIaE9IRHVPNFNIVzFRZy1pT3R6dFczTFY2YmQ5MWljWDdfZjN1VnhGeHR3bjBaTlFEaUdROW42Vm5malprcmpYVHV5X3dMX1VldS1qQXBPM093?oc=5",
+     "published": "2026-12-16T01:50:06.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s8-1",
+       "s8-2"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s8-3"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s9",
+   "rank": 9,
+   "outlets": 3,
+   "lead": "s9-3",
+   "headlines": [
+    {
+     "id": "s9-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "G20 Live Updates: Trump Says He Will Discuss A.I. Guardrails at Xi Dinner",
+     "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+     "published": "2026-12-16T01:43:47.000Z"
+    },
+    {
+     "id": "s9-2",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "G20 leaders rally around international AI regulations as Trump and Xi discuss guardrails",
+     "url": "https://www.washingtonexaminer.com/news/white-house/4835518/g20-international-ai-guardrails-trump-xi-and-other-world-leaders-social-compact/",
+     "published": "2026-12-15T23:39:34.000Z"
+    },
+    {
+     "id": "s9-3",
+     "side": "right",
+     "outlet": "The Washington Times",
+     "outletId": "washingtontimes",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Trump, Xi meet for private dinner to discuss trade and AI",
+     "url": "https://www.washingtontimes.com/news/2026/dec/15/trump-xi-meet-private-dinner-discuss-trade-ai/",
+     "published": "2026-12-15T23:55:56.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s9-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 2,
+      "headlines": [
+       "s9-2",
+       "s9-3"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s10",
+   "rank": 10,
+   "outlets": 3,
+   "lead": "s10-1",
+   "headlines": [
+    {
+     "id": "s10-1",
+     "side": "right",
+     "outlet": "The Washington Times",
+     "outletId": "washingtontimes",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Grand jury refused to indict ex-FBI chief Comey in classified leak case, prosecutor says",
+     "url": "https://www.washingtontimes.com/news/2026/dec/15/prosecutor-says-grand-jury-refused-indict-ex-fbi-chief-comey/",
+     "published": "2026-12-16T00:04:39.000Z"
+    },
+    {
+     "id": "s10-2",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Grand jury declines to indict James Comey over alleged leak to New York Times",
+     "url": "https://www.washingtonexaminer.com/news/justice/4835480/grand-jury-declines-to-indict-james-comey-over-alleged-leak-to-new-york-times/",
+     "published": "2026-12-15T23:19:59.000Z"
+    },
+    {
+     "id": "s10-3",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "BREAKING: Grand Jury Rejects Federal Indictment Against James Comey in Classified Leaks Case",
+     "url": "https://www.thegatewaypundit.com/2026/12/breaking-grand-jury-rejects-indictment-against-comey/",
+     "published": "2026-12-15T22:20:25.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 2,
+      "headlines": [
+       "s10-1",
+       "s10-2"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s10-3"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  }
+ ]
+}

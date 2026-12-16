@@ -1,0 +1,766 @@
+{
+ "format": "vm-daily-synopsis-input/1",
+ "day": "2026-12-16",
+ "id": "2026-12-16-c77e9c569561",
+ "generated": "2026-12-16T03:47:44.297Z",
+ "window": {
+  "from": "2026-12-15T02:12:25.355Z",
+  "to": "2026-12-16T02:12:25.355Z"
+ },
+ "storeGenerated": "2026-12-16T02:12:25.355Z",
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 12,
+   "sides": {
+    "far_left": 0,
+    "left": 5,
+    "centre": 4,
+    "right": 0,
+    "far_right": 3
+   },
+   "written5": true,
+   "lead": "s1-10",
+   "items": [
+    {
+     "id": "s1-1",
+     "side": "left",
+     "outlet": "Mother Jones",
+     "outletId": "motherjones",
+     "caution": false,
+     "access": "free",
+     "headline": "Border Patrol Agent Charged With Murder of Alex Pretti",
+     "url": "https://www.motherjones.com/politics/2026/12/alex-pretti-murder-cbp-jesus-ochoa-charges/",
+     "published": "2026-12-15T22:09:51.000Z",
+     "summary": "In January of this year, Minneapolis nurse Alex Pretti was shot point-blank and killed by Border Patrol officers as he tried to film immigration agents. On Tuesday, one of the officers who shot him was charged with murder. Jesus Ochoa, a 44"
+    },
+    {
+     "id": "s1-2",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "Federal Agent Charged With Murder of Alex Pretti",
+     "url": "https://newrepublic.com/post/219052/minnesota-charges-federal-agent-murder-alex-pretti",
+     "published": "2026-12-15T19:56:14.000Z",
+     "summary": "A Minnesota judge issued an arrest warrant on Tuesday for Border Patrol agent Jesus Ochoa, who has been charged with the second-degree murder of U.S. citizen Alex Pretti. If convicted, Ochoa could face up to 40 years in prison. Minnesota pr"
+    },
+    {
+     "id": "s1-3",
+     "side": "left",
+     "outlet": "Slate",
+     "outletId": "slate",
+     "caution": false,
+     "access": "metered",
+     "headline": "Trump Lied to Protect the ICE Agent Charged With Alex Pretti’s Murder. He’s Not Done Yet.",
+     "url": "https://slate.com/news-and-politics/2026/12/jesus-ochoa-charged-alex-pretti-murder-trump-plans.html?via=rss",
+     "published": "2026-12-15T22:42:38.000Z",
+     "summary": "As for those who put Minneapolis through hell and then lied about what happened there, they do not seem to be backing down."
+    },
+    {
+     "id": "s1-4",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Immigration officer charged with murder over Alex Pretti killing during Trump’s Minnesota deportation surge",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/alex-pretti-border-patrol-jesus-ochao-shooting-charges-b3103364.html",
+     "published": "2026-12-15T22:20:59.000Z",
+     "summary": "Border Patrol officer Jesus Ochoa faces second-degree murder charges after firing eight rounds into ICU nurse, prosecutors say"
+    },
+    {
+     "id": "s1-5",
+     "side": "left",
+     "outlet": "Vox",
+     "outletId": "vox",
+     "caution": false,
+     "access": "paid",
+     "headline": "Why Minnesota’s prosecution of Alex Pretti’s killer faces such long odds",
+     "url": "https://www.vox.com/politics/514486/supreme-court-alex-pretti-murder-jesus-ochoa",
+     "published": "2026-12-15T21:55:19.000Z",
+     "summary": "On Tuesday, prosecutors in Hennepin County, Minnesota announced that they are charging Jesus Ochoa, the US Border Patrol agent who fatally shot Alex Pretti during the Trump administration’s occupation of Minneapolis nearly a year ago, with"
+    },
+    {
+     "id": "s1-6",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Border Patrol agent charged with murder in killing of Alex Pretti",
+     "url": "https://www.upi.com/Top_News/US/2026/12/15/alex-pretti-murder-charges-border-patrol/5731797366743/",
+     "published": "2026-12-15T20:49:31.000Z",
+     "summary": "A U.S. Border Patrol agent was charged with second-degree murder Tuesday in the fatal shooting of Alex Pretti in Minneapolis 11 months ago."
+    },
+    {
+     "id": "s1-7",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "US immigration officer charged over fatal shooting of nurse Alex Pretti",
+     "url": "https://www.euronews.com/2026/12/15/us-immigration-officer-charged-over-fatal-shooting-of-nurse-alex-pretti",
+     "published": "2026-12-15T21:05:12.000Z",
+     "summary": "In a statement, Minneapolis Mayor Jacob Frey said Pretti had \"dedicated his life to caring for others and died trying to protect his Minneapolis neighbors.\""
+    },
+    {
+     "id": "s1-8",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Minnesota prosecutors charge federal agent in Alex Pretti's killing",
+     "url": "https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge",
+     "published": "2026-12-15T20:05:05.000Z",
+     "summary": "The Hennepin County Attorney's Office filed murder charges Tuesday against a Border Patrol agent who prosecutors say shot and killed Alex Pretti in January. Why it matters: The state-level charges against agent Jesus Ochoa set the stage for"
+    },
+    {
+     "id": "s1-9",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Minnesota brings charges against officer for fatal shooting of Alex Pretti",
+     "url": "https://thehill.com/homenews/state-watch/6282778-minnesota-officer-charged-pretti-killing/",
+     "published": "2026-12-15T20:05:03.000Z",
+     "summary": "Minnesota authorities have filed second-degree murder charges against the immigration officer who shot nurse Alex Pretti during a January protest of President Trump’s enforcement sweep of the city. Jesus Ochoa, 44, was seen firing at Pretti"
+    },
+    {
+     "id": "s1-10",
+     "side": "far_right",
+     "outlet": "TheBlaze",
+     "outletId": "blaze",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Border Patrol agent charged with murder in Alex Pretti shooting",
+     "url": "https://www.theblaze.com/news/minnesota-alex-pretti-murder-charges",
+     "published": "2026-12-15T21:52:00.000Z",
+     "summary": "Hennepin County Attorney Mary Moriarty has charged a Border Patrol agent with two counts of second-degree murder in connection with the death of Alex Pretti. A Minnesota judge issued an arrest warrant for Jesus Ochoa, described as a Border"
+    },
+    {
+     "id": "s1-11",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Border Patrol Agent Charged in Fatal Shooting of Alex Pretti",
+     "url": "https://www.breitbart.com/politics/2026/12/15/border-patrol-agent-charged-in-fatal-shooting-of-alex-pretti/",
+     "published": "2026-12-15T22:17:38.000Z",
+     "summary": "A Border Patrol agent was charged with second-degree murder on Tuesday regarding the fatal shooting of Alex Pretti in January. The post Border Patrol Agent Charged in Fatal Shooting of Alex Pretti appeared first on Breitbart."
+    },
+    {
+     "id": "s1-12",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Minn.: Border Patrol agent charged with second-degree murder following Jan. shooting of anti-ICE protester Alex Pretti",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPT1B1YUxMV3NyTkhJdndtYktMU1BRR0ZIZi1maVBoYkVTUmVmb2h4NUw5el9vR3ZDdnhYQWdBTVFYU1l4QnAyaS1PTkszZzRRWGc1T2FCbTJLQjg0V09pLTVuZnc0X2pUbkpieXBHYlBZNVhYeWFlVVQ1bkdOdXBFVHZBUFl3eEg2cEtPYTJUa3NweWdHLUlCODJYbGNYYWVlUVlZQjI5MGFobEtxVDVqVExUemFiQ3cyTHdfQnRFZlB1X3FQM0FOTVBlazl2QXJpR2pNa1J1ZWQyYl9YUjJV?oc=5",
+     "published": "2026-12-16T00:10:26.000Z",
+     "summary": "Minn.: Border Patrol agent charged with second-degree murder following Jan. shooting of anti-ICE protester Alex Pretti One America News Network"
+    },
+    {
+     "id": "s1-13",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Democrat Prosecutor Charges Border Agent with Murder in Pretti Shooting",
+     "url": "https://www.breitbart.com/local/2026/12/15/democrat-prosecutor-charges-border-agent-with-murder-in-pretti-shooting/",
+     "published": "2026-12-15T23:27:27.000Z",
+     "summary": "A federal immigration officer accused of killing Minneapolis nurse Alex Pretti in January was charged Tuesday with two counts of second-degree murder, Democrat Hennepin County Attorney Mary Moriarty announced. The post Democrat Prosecutor C"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 5,
+   "sides": {
+    "far_left": 0,
+    "left": 2,
+    "centre": 2,
+    "right": 0,
+    "far_right": 1
+   },
+   "written5": true,
+   "lead": "s2-3",
+   "items": [
+    {
+     "id": "s2-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump tells G20 world leaders he doesn’t respect some of them ‘in the slightest’",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/donald-trump-g20-respect-putin-burnham-b3102813.html",
+     "published": "2026-12-15T12:41:38.000Z",
+     "summary": "Trump balanced praise with pointed jabs as he hosted some of the world’s most powerful leaders at his Doral resort in Florida"
+    },
+    {
+     "id": "s2-2",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "Trump Straight Up Tells G20 Leaders He Doesn’t Like Some of Them",
+     "url": "https://newrepublic.com/post/218997/donald-trump-insults-g20-leaders",
+     "published": "2026-12-15T13:55:12.000Z",
+     "summary": "President Donald Trump declared Monday that he neither liked nor respected some of the world leaders he invited to the G20 summit. Addressing a candlelit dinner after the first day of the summit, which he insisted be held at at two of his M"
+    },
+    {
+     "id": "s2-3",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "'A few of them I don't respect even in the slightest,' Trump says of G20 leaders",
+     "url": "https://www.euronews.com/2026/12/15/a-few-of-them-i-dont-respect-even-in-the-slightest-trump-says-of-g20-leaders",
+     "published": "2026-12-15T14:34:18.000Z",
+     "summary": "The 80-year-old Republican's decision to host the G20 festivities at two of his own properties has sparked accusations that he is blurring the lines between his business interests and the presidency."
+    },
+    {
+     "id": "s2-4",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "'Some of them I do not like': Trump on G20 leaders",
+     "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo",
+     "published": "2026-12-15T07:42:28.000Z",
+     "summary": "Donald Trump hosted a banquet at Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders."
+    },
+    {
+     "id": "s2-5",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump at G20 Banquet Says There Are a Few Leaders Here 'I Don't Respect Even in the Slightest'",
+     "url": "https://www.breitbart.com/politics/2026/12/15/trump-at-g20-banquet-says-there-are-a-few-leaders-here-i-dont-respect-even-in-the-slightest/",
+     "published": "2026-12-15T16:51:13.000Z",
+     "summary": "President Donald Trump told world leaders at the G20 banquet Monday that while he holds most of them in high regard, there are some he does not \"respect even in the slightest.\" The post Trump at G20 Banquet Says There Are a Few Leaders Here"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 4,
+   "sides": {
+    "far_left": 1,
+    "left": 1,
+    "centre": 1,
+    "right": 0,
+    "far_right": 1
+   },
+   "written5": true,
+   "lead": "s3-1",
+   "items": [
+    {
+     "id": "s3-1",
+     "side": "far_left",
+     "outlet": "Novara Media",
+     "outletId": "novara",
+     "caution": true,
+     "access": "free",
+     "headline": "Israel Has Killed at Least Three Children Since Gadi Eisenkot Became PM",
+     "url": "https://novaramedia.com/2026/12/15/israel-has-killed-at-least-three-children-since-gadi-eisenkot-became-pm/",
+     "published": "2026-12-15T17:23:39.000Z",
+     "summary": "Israel has killed at least three children since Gadi Eisenkot became the country’s prime minister less than five days ago, according to reports from Gaza and the West Bank. A new death toll tracker, eisenkot.website, reported 35 total Pales"
+    },
+    {
+     "id": "s3-2",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
+     "url": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
+     "published": "2026-12-15T10:02:23.000Z",
+     "summary": "Even Gadi Eisenkot thought the odds were against him after a disappointing election result. The former military chief overcame repeated hurdles to oust Benjamin Netanyahu."
+    },
+    {
+     "id": "s3-3",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Israel's new PM Eisenkot stirs hopes, reservations across the region",
+     "url": "https://www.dw.com/en/israel-s-new-pm-eisenkot-stirs-hopes-reservations-across-the-region/a-80231995?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-15T19:52:00.000Z",
+     "summary": "What does Israel's newly elected government mean for the Middle East? Lebanon and Syria are weighing the prospects, while Morocco appointed its first ambassador. Saudi Arabia faces growing US pressure to normalize ties."
+    },
+    {
+     "id": "s3-4",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump Signals Iran Decision in Talks with Gadi Eisenkot — Says His Policy ‘Not Much Different’ from Netanyahu’s",
+     "url": "https://www.breitbart.com/politics/2026/12/15/trump-signals-iran-decision-in-talks-with-gadi-eisenkot-says-his-policy-not-much-different-from-netanyahus/",
+     "published": "2026-12-15T19:49:51.000Z",
+     "summary": "President Donald Trump indicated Tuesday that he expects to determine the path forward on Iran during talks with Israeli Prime Minister Gadi Eisenkot next week, describing the new Israeli leader’s policy toward Tehran as “not much different"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 4,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 3,
+    "right": 0,
+    "far_right": 1
+   },
+   "written5": false,
+   "lead": "s4-1",
+   "items": [
+    {
+     "id": "s4-1",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Saxony-Anhalt: AfD premier to establish 'remigration office'",
+     "url": "https://www.dw.com/en/saxony-anhalt-afd-premier-to-establish-remigration-office/live-80226710?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-15T09:11:00.000Z",
+     "summary": "Ulrich Siegmund, the first state premier from the far-right AfD, has presented his government's agenda in Saxony-Anhalt. DW followed events in Magdeburg as they unfolded."
+    },
+    {
+     "id": "s4-2",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "AfD premier plans office to organise 'remigration' from eastern German state",
+     "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go",
+     "published": "2026-12-15T17:02:38.000Z",
+     "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader."
+    },
+    {
+     "id": "s4-3",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Saxony-Anhalt's AfD government moves to defund public broadcaster",
+     "url": "https://www.dw.com/en/saxony-anhalt-s-afd-government-moves-to-defund-public-broadcaster/a-80227523?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-15T09:34:00.000Z",
+     "summary": "Just days after assuming control, the far-right Alternative for Germany government in Saxony-Anhalt has begun its long-cherished plan to cancel the state's contract with the regional public broadcaster."
+    },
+    {
+     "id": "s4-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Germany's first far-right premier since Nazi era to set up 'remigration' office",
+     "url": "https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office",
+     "published": "2026-12-15T12:26:31.000Z",
+     "summary": "Germany's new far-right state premier, Ulrich Siegmund, pledged to press ahead with a hardline immigration agenda in his first parliamentary address in Saxony-Anhalt on Tuesday."
+    },
+    {
+     "id": "s4-5",
+     "side": "far_right",
+     "outlet": "The National Pulse",
+     "outletId": "nationalpulse",
+     "caution": true,
+     "access": "free",
+     "headline": "Germany’s First AfD State Premier Announces Remigration Office to Run Mass Deportations",
+     "url": "https://thenationalpulse.com/2026/12/15/germanys-first-afd-state-premier-announces-remigration-office-to-coordinate-mass-deportations/",
+     "published": "2026-12-15T16:45:26.000Z",
+     "summary": "Germany's first state premier from the right-wing populist Alternative for Germany (AfD) party has announced plans to establish a government office coordinating the removal of illegal migrants and rejected asylum seekers, taking advantage o"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 4,
+   "sides": {
+    "far_left": 0,
+    "left": 2,
+    "centre": 2,
+    "right": 0,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s5-3",
+   "items": [
+    {
+     "id": "s5-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Russia and Ukraine to hold biggest prisoner swap of the war over the next two days",
+     "url": "https://www.independent.co.uk/news/world/europe/ukrain-russia-prisoner-swap-belarus-b3102941.html",
+     "published": "2026-12-15T10:25:04.000Z",
+     "summary": "The first 501 will be swapped on Tuesday"
+    },
+    {
+     "id": "s5-2",
+     "side": "left",
+     "outlet": "HuffPost",
+     "outletId": "huffpost",
+     "caution": false,
+     "access": "free",
+     "headline": "Russia And Ukraine Say Major Prisoner Swap Is Underway",
+     "url": "https://www.huffpost.com/entry/russia-ukraine-prisoner-exchange_n_6b215d05e4b0a3b641e9cff4",
+     "published": "2026-12-15T15:37:02.000Z",
+     "summary": "The Russian Defense Ministry said 500 servicemen from each side were exchanged in a border region of Belarus."
+    },
+    {
+     "id": "s5-3",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Russia, Ukraine exchange 500 prisoners of war each in first leg of major swap",
+     "url": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says",
+     "published": "2026-12-15T14:38:06.000Z",
+     "summary": "Ukraine and Russia on Tuesday both confirmed they had exchanged 500 prisoners of war each in the largest ever prisoner swap since the start of the almost five-year war. US President Donald Trump, who brokered the deal, said on Friday that"
+    },
+    {
+     "id": "s5-4",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+     "published": "2026-12-15T21:32:38.000Z",
+     "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rank": 6,
+   "outlets": 3,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 1,
+    "right": 1,
+    "far_right": 1
+   },
+   "written5": false,
+   "lead": "s6-3",
+   "items": [
+    {
+     "id": "s6-1",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Piers Morgan responds to Milwaukee mosque shooter citing him as ‘inspiration’",
+     "url": "https://thehill.com/media/6282755-piers-morgan-milwaukee-shooting/",
+     "published": "2026-12-15T21:02:47.000Z",
+     "summary": "British broadcaster Piers Morgan on Monday responded to reports that the man behind a deadly shooting at a Milwaukee mosque last week was inspired by the former CNN host. Morgan took to his online show “Piers Morgan Uncensored” to quote New"
+    },
+    {
+     "id": "s6-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "1 dead, 3 injured in South Carolina shopping center shooting: Police",
+     "url": "https://thehill.com/homenews/state-watch/6282956-at-least-1-dead-3-injured-in-south-carolina-shopping-center-shooting-police/",
+     "published": "2026-12-15T20:44:30.000Z",
+     "summary": "The shooting happened at the Ashley Crossing Shopping Center and there were multiple victims, officials said."
+    },
+    {
+     "id": "s6-3",
+     "side": "right",
+     "outlet": "The Washington Times",
+     "outletId": "washingtontimes",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Hundreds pray at the funeral for the man killed in Milwaukee mosque shooting",
+     "url": "https://www.washingtontimes.com/news/2026/dec/15/hundreds-pray-funeral-man-killed-milwaukee-mosque-shooting/",
+     "published": "2026-12-15T21:44:17.000Z",
+     "summary": "Hundreds gathered Tuesday at the funeral of a 21-year-old who was killed at a Milwaukee mosque last week, mourning a man whom community members have called a hero who protected others from the targeted shooting."
+    },
+    {
+     "id": "s6-4",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Report: Milwaukee Mosque Attacker 'Legally Permitted' to Purchase, Possess Rifle and Body Armor",
+     "url": "https://www.breitbart.com/2nd-amendment/2026/12/15/report-milwaukee-mosque-attacker-legally-permitted-to-purchase-possess-rifle-and-body-armor/",
+     "published": "2026-12-15T16:05:51.000Z",
+     "summary": "A report from the Milwaukee Journal Sentinel indicates that a criminal records search on Friday's alleged Milwaukee mosque attacker indicated he would have been \"legally permitted\" to purchase a rifle and body armor. The post Report: Milwau"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rank": 7,
+   "outlets": 3,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 1,
+    "right": 1,
+    "far_right": 1
+   },
+   "written5": false,
+   "lead": "s7-1",
+   "items": [
+    {
+     "id": "s7-1",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "🔴Live: President Trump give press conference to conclude G20 summit",
+     "url": "https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus",
+     "published": "2026-12-15T21:59:02.000Z",
+     "summary": ""
+    },
+    {
+     "id": "s7-2",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "President Trump declares America 'undisputed leader of the world' as G20 summit concludes",
+     "url": "https://www.foxnews.com/politics/trump-declares-america-undisputed-leader-world-g20-summit-concludes",
+     "published": "2026-12-16T00:35:55.000Z",
+     "summary": "Donald Trump touted $625 billion in investments as the G20 summit closed with the Doral Declaration, deals with India and Vietnam, and a ceasefire."
+    },
+    {
+     "id": "s7-3",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "WATCH LIVE: President Trump Holds a Press Conference at the G20 Summit – 4 PM ET",
+     "url": "https://www.thegatewaypundit.com/2026/12/watch-live-president-trump-holds-press-conference-g20/",
+     "published": "2026-12-15T21:00:29.000Z",
+     "summary": "President Trump will hold a press conference today at the G20 Summit in Miami, Florida, after a whirlwind two days of meetings with world leaders. Trump's press conference comes near the end of the Summit, where Trump and leaders from 34 co"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rank": 8,
+   "outlets": 3,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 2,
+    "right": 0,
+    "far_right": 1
+   },
+   "written5": false,
+   "lead": "s8-1",
+   "items": [
+    {
+     "id": "s8-1",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump to sit for January deposition in $10B BBC defamation case",
+     "url": "https://thehill.com/homenews/administration/6282193-trump-deposition-bbc-defamation-case-jan-6-capitol-riot/",
+     "published": "2026-12-15T17:52:22.000Z",
+     "summary": "President Trump will sit for a deposition next month as a part of his $10 billion defamation case against the BBC. According to the court scheduling order released on Tuesday, Trump is slated to sit for the deposition on Jan. 19 and 20. Jud"
+    },
+    {
+     "id": "s8-2",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Trump to sit for deposition in BBC case next month",
+     "url": "https://www.axios.com/2026/12/15/trump-bbc-defamation-lawsuit-deposition-january",
+     "published": "2026-12-15T18:48:54.000Z",
+     "summary": "President Trump is set to sit for a deposition Jan. 19 in his $10 billion defamation lawsuit against the BBC. The big picture: Trump's legal offensive against the media could put a sitting president in the unusual position of answering ques"
+    },
+    {
+     "id": "s8-3",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Trump to sit for deposition starting Jan. 19 in $10B defamation lawsuit against BBC",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeUNzWDV1RDJjcE1FR01nT2dCbmdJb2MxU09MaEJSWGZPSHBKRnk2NHFRZ01GR3J0RU5vZHVfaEtJNkRKemxNMGVaQUREQVd3NjhfMlV1d0tpV3NxY0pvMUdIaE9IRHVPNFNIVzFRZy1pT3R6dFczTFY2YmQ5MWljWDdfZjN1VnhGeHR3bjBaTlFEaUdROW42Vm5malprcmpYVHV5X3dMX1VldS1qQXBPM093?oc=5",
+     "published": "2026-12-16T01:50:06.000Z",
+     "summary": "Trump to sit for deposition starting Jan. 19 in $10B defamation lawsuit against BBC One America News Network"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rank": 9,
+   "outlets": 3,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 0,
+    "right": 2,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s9-3",
+   "items": [
+    {
+     "id": "s9-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "G20 Live Updates: Trump Says He Will Discuss A.I. Guardrails at Xi Dinner",
+     "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+     "published": "2026-12-16T01:43:47.000Z",
+     "summary": "President Trump discussed his plans with reporters at the end of the two-day G20 summit. The two leaders are scheduled to meet this evening."
+    },
+    {
+     "id": "s9-2",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "G20 leaders rally around international AI regulations as Trump and Xi discuss guardrails",
+     "url": "https://www.washingtonexaminer.com/news/white-house/4835518/g20-international-ai-guardrails-trump-xi-and-other-world-leaders-social-compact/",
+     "published": "2026-12-15T23:39:34.000Z",
+     "summary": "President Donald Trump’s opposition to international AI regulations received some support at the G20, though most world leaders reiterated their concerns regarding the pace of AI development and their desire for at least the United States a"
+    },
+    {
+     "id": "s9-3",
+     "side": "right",
+     "outlet": "The Washington Times",
+     "outletId": "washingtontimes",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Trump, Xi meet for private dinner to discuss trade and AI",
+     "url": "https://www.washingtontimes.com/news/2026/dec/15/trump-xi-meet-private-dinner-discuss-trade-ai/",
+     "published": "2026-12-15T23:55:56.000Z",
+     "summary": "President Trump met Chinese President Xi Jinping for a private dinner Tuesday evening at his Florida golf resort, with the two leaders expected to discuss placing restrictions on artificial intelligence as their nations jockey for dominance"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rank": 10,
+   "outlets": 3,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 0,
+    "right": 2,
+    "far_right": 1
+   },
+   "written5": false,
+   "lead": "s10-1",
+   "items": [
+    {
+     "id": "s10-1",
+     "side": "right",
+     "outlet": "The Washington Times",
+     "outletId": "washingtontimes",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Grand jury refused to indict ex-FBI chief Comey in classified leak case, prosecutor says",
+     "url": "https://www.washingtontimes.com/news/2026/dec/15/prosecutor-says-grand-jury-refused-indict-ex-fbi-chief-comey/",
+     "published": "2026-12-16T00:04:39.000Z",
+     "summary": "A federal grand jury declined to return an indictment last week against former FBI Director James Comey, a prosecutor told a judge Tuesday, in yet another setback for President Donald Trump's relentless pursuit of his longtime foe."
+    },
+    {
+     "id": "s10-2",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Grand jury declines to indict James Comey over alleged leak to New York Times",
+     "url": "https://www.washingtonexaminer.com/news/justice/4835480/grand-jury-declines-to-indict-james-comey-over-alleged-leak-to-new-york-times/",
+     "published": "2026-12-15T23:19:59.000Z",
+     "summary": "A federal grand jury in Washington declined to indict former FBI Director James Comey over allegations that he authorized a leak of classified information to the New York Times in 2016, a federal prosecutor revealed in court Tuesday. Dustin"
+    },
+    {
+     "id": "s10-3",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "BREAKING: Grand Jury Rejects Federal Indictment Against James Comey in Classified Leaks Case",
+     "url": "https://www.thegatewaypundit.com/2026/12/breaking-grand-jury-rejects-indictment-against-comey/",
+     "published": "2026-12-15T22:20:25.000Z",
+     "summary": "A DC grand jury rejected a federal indictment against former FBI Director James Comey in the classified leaks case. The post BREAKING: Grand Jury Rejects Federal Indictment Against James Comey in Classified Leaks Case appeared first on The"
+    }
+   ]
+  }
+ ]
+}

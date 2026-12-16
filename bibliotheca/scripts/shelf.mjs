@@ -1123,7 +1123,9 @@ export const SHELF = [
     // read otherwise: "Chi" is the Greek letter (the people of Antioch's attachment "to the Chi, (Christ,) and the
     // Kappa, (Constantius.)"), not the Chinese state of Qi, whose Wikidata alias it is; Geneva is Isaac's see of the
     // fifth century, not the Republic of Geneva the lake has under the word (founded 1534, its entry).
-    decisions: { Rome: 'Q1747689', Germany: null, ...untag('Severus', 'Cyrus', 'David', 'Moses', 'Bentivoglio'),
+    decisions: {
+      ...at('Hems', 'Q131301', 'c23-n126'), // held here: volume V's cast feeds the name since 16 December 2026
+      Rome: 'Q1747689', Germany: null, ...untag('Severus', 'Cyrus', 'David', 'Moses', 'Bentivoglio'),
       ...untag('Lucian', 'Lucianus', 'Boethius', 'Syrianus', 'St. Peter, St. Paul, and St. John Lateran'), ...untag('Chi', 'Geneva'),
       // The second readers of 5 December 2026: the lake's Normans (Q83418) are "a population arising in the medieval Duchy
       // of Normandy from the intermingling between Norse Viking settlers and locals of West Francia" (English Wikipedia,
@@ -1551,7 +1553,9 @@ export const SHELF = [
     // Calvin's city and an eighteenth-century librarian's, so the word is left untagged here (the re-tag after VM's
     // canon list, 25 November 2026: the lake's Geneva is the Republic of 1534 to 1815, its entry). "Plutarch in
     // Pyrrho" is his Life of Pyrrhus, not Pyrrho the sceptic.
-    decisions: { Rome: 'Q1747689', ...untag('Pyrrho', 'Geneva'),
+    decisions: {
+      ...at('Alcoran', 'Q428', 'c33-n64'), // held here: volume V's cast feeds the name since 16 December 2026
+      Rome: 'Q1747689', ...untag('Pyrrho', 'Geneva'),
       // "The secession of such numbers into inactive and unproductive celibacy" (Milman, c38-n229) is no state's
       // secession (the re-tag of 4 December 2026).
       ...untag('secession'),
@@ -2123,6 +2127,7 @@ export const SHELF = [
     // embassies is the twelfth century's Rus'; "The Persian Wars and Edifices" (c40-n168) are Procopius's books; and
     // "the Porphyry of Egypt" is the stone (the shared block).
     decisions: {
+      ...at('Alcoran', 'Q428', 'c42-n71'), // held here: volume V's cast feeds the name since 16 December 2026
       'Abbe Renaudot': 'Q710804', Acacius: 'Q415483', Agnellus: 'Q662424', Albano: 'Q191115', Albinus: 'Q2695924',
       Alciat: 'Q464471', Alexander: 'Q8409', 'Alexander Severus': 'Q1769', Alexius: 'Q41600', Alvarez: 'Q1344575',
       Amelot: 'Q2667383', America: 'Q828', Anastasius: 'Q173470', Anchialus: 'Q407372', Andrew: 'Q43399',
@@ -2267,6 +2272,9 @@ export const SHELF = [
       ...at('Constantine', 'Q41663', 'c48-p47#1', 'c48-p47#2', 'c48-p47#3', 'c48-p49#2', 'c48-p49#3'),
       // Constantine → Q41660 (2): Constantine X Ducas, whom Gibbon numbers the Eleventh
       ...at('Constantine', 'Q41660', 'c48-p51#1', 'c48-p51#2'),
+      // Theodora is Justinian's empress here; said since volume V brought Theophilus's Theodora to the lake by her own
+      // name (16 December 2026). The others of the name are told apart at their places below.
+      Theodora: 'Q204843',
       // Theodora → Q3621594 (2): the sister of the khan of the Chozars, wife of Justinian II
       ...at('Theodora', 'Q3621594', 'c48-p16#1', 'c48-p16#2'),
       // Theodora → Q230001 (5): the wife of Theophilus, mother of Michael III
@@ -2860,35 +2868,943 @@ export const SHELF = [
     // From Mahomet's birth (570) and the worship of images to the First Crusade (1099).
     era: [570, 1099],
     start: /^ {6}Chapter XLIX:/,
-    // Germany is the Empire's ("the constitution of the Germanic body"); Russia the Russians of the ninth to the
-    // eleventh century, not the empire of 1721. Poland is the dukes' and kings' of the tenth and eleventh centuries
-    // ("the dukes of Poland and Bohemia", "the duke of Poland" of 1000), which the lake's Polish–Lithuanian
-    // Commonwealth (1569) is not and its Kingdom of Poland (1025–1385) only in part, so it is left untagged. The
-    // University of Paris of Milman's note to chapter LVIII (its students' joke "not later than A.D. 1200") is the
-    // Master Index's University of Paris, whose entry is the university of 1150 to 1970 although Wikidata now prefers
-    // its refoundation of 1896 for the date (the data test allows it, with this decision).
+    // The volume's own cast (step 7, 15 December 2026; bibliotheca/data/cast/decline-and-fall-5.json) feeds the men,
+    // places and works its sentences settle. The strings below are the book's alone. A bare royal name goes to the man
+    // who bears it most often here (Leo VI, Constantine the Great, Basil I, Nicephorus Phocas, Romanus Diogenes, Gregory
+    // II, Henry IV, Otho the Great, Charlemagne by his own name), and the others of the name are decided place by place
+    // below it. Rome is the city of the popes, and Ancient Rome where the text looks back on the Republic and the
+    // Caesars; Italy and Spain are the peninsulas, Syria the country of the Greeks and the caliphs, and Egypt medieval
+    // Egypt from the conquest of Amrou, the Roman province before it and the Egypt of its own kings by places. Greece is
+    // ancient Greece in its places and left elsewhere.
+    // Germany is the Empire's ("the constitution of the Germanic body") and France the Kingdom of France; Charlemagne's
+    // and the Merovingians' France, the kingdom of the East Franks and the Germany of the old peoples are decided by
+    // places. Russia is the Russia of the princes of Kiow in the ninth to the eleventh century (Kievan Rus') in its
+    // places; the Russia of Gibbon's and Milman's own century (Bayer's service, Coxe's travels, the empress) is the
+    // Russian Empire. Poland is the dukes' and kings' of the tenth and eleventh centuries ("the dukes
+    // of Poland and Bohemia", "the duke of Poland" of 1000), which the lake's Polish–Lithuanian Commonwealth (1569) is
+    // not and its Kingdom of Poland (1025–1385) only in part, so it is left untagged. Francia is the France the crusaders
+    // left (c58-n43, "qui in Francia residerant"), the Kingdom of France; Muscovy the realm whose dukes preserved the
+    // Byzantine ceremonies "in the last age" (c53-p59), the century before Gibbon wrote: the Tsardom of Russia ("from 1547
+    // to 1721", its entry), not the Grand Principality of Moscow. The University of Paris of Milman's note to chapter
+    // LVIII (its students' joke "not later than A.D. 1200") is the Master Index's University of Paris, whose entry is the
+    // university of 1150 to 1970 although Wikidata now prefers its refoundation of 1896 for the date (the data test
+    // allows it, with this decision).
     // "Human rights" are men's as against God's ("the imperfection of human rights was supplied and armed by the
     // plenitude of divine power"), and "the dearest of human rights, religion and property": not the doctrine of the
-    // lake's entry (the re-tag after VM's canon list, 25 November 2026).
-    decisions: { Rome: null, Germany: 'Q12548', Socrates: null, Russia: null, ...untag('Severus', 'Cyrus', 'David', 'Pope Alexander'),
-      Poland: null, 'University of Paris': 'Q209842', ...untag('human rights'),
-      // The second readers of 5 December 2026, each match read. "Her grandson Octavian, otherwise called John XII., was
-      // pope" (c49-n175) and "his son and heir Octavian assumed, with the pontificate, the name of John" (c49-p178) are a
-      // pope, whom the lake lacks, not Augustus (c51-n224's "Cesar Octavian" stays). "The triumph of Unitarianism"
-      // (c57-n103) is in Milman's note on "the religion of the Druses", not the Christian movement of the lake's entry.
-      // Francia is the France the crusaders left (c58-n43, "qui in Francia residerant"), the Kingdom of France ("from 987
-      // to 1792", its entry); Muscovy the realm whose dukes preserved the Byzantine ceremonies "in the last age" (c53-p59),
-      // the century before Gibbon wrote: the Tsardom of Russia ("from 1547 to 1721", its entry), not the Grand
-      // Principality of Moscow ("1263–1547"). The lake's Normans are the people of the Duchy of Normandy (English
-      // Wikipedia, Normans, revision 1385903792: "a population arising in the medieval Duchy of Normandy from the
-      // intermingling between Norse Viking settlers and locals of West Francia"; its settlements followed the siege of
-      // Chartres in 911); chapter LV's Normans are the Northmen of Russia and the Baltic ("the brethren of the Swedes and
-      // Normans", "the Russians and Normans", Julin "enriched by the Normans", "the Normans, the Hungarians, and the
-      // Russians"), and c49-p148's are those whose "destructive progress" Charlemagne beheld, before 911: left untagged.
-      // The volume's Normans of Italy and of the crusade stay.
-      ...untag('grandson Octavian', 'heir Octavian', 'Unitarianism'), Francia: 'Q70972', Muscovy: 'Q186096',
-      ...untag('progress of the Normans', 'Swedes and Normans', 'Normans, who had so long', 'same people as the Normans',
-        'Russians and Normans', 'enriched by the Normans', 'Normans, the Hungarians') },
+    // lake's entry. "The triumph of Unitarianism" (c57-n103) is in Milman's note on "the religion of the Druses", not the
+    // Christian movement of the lake's entry. Octavian, the grandson and heir of the Roman house, is tagged by his name as
+    // pope, John XII, and not by his own (the second readers’ decision of 5 December 2026); "Cesar Octavian" (c51-n224)
+    // is Augustus. The other peoples are counted and not linked, but the
+    // Normans of Italy and of the crusade keep their entry (the second readers' decision of 5 December 2026, which a test
+    // holds): the lake's Normans (Q83418) are the people of the Duchy of Normandy (English Wikipedia, Normans, revision
+    // 1385903792), so chapter LV's, the Northmen of Russia and the Baltic, and those whose "destructive progress"
+    // Charlemagne beheld before 911 (c49-p148) are left untagged.
+    // "St. Martin" in Milman's notes is M. Saint-Martin, the editor of Le Beau. "G." is Guizot's and "M." Milman's signature.
+    decisions: {
+      Aaron: 'Q51676', Abbas: 'Q293599', 'Abbe de Mably': 'Q202555', 'Abbe de Vertot': 'Q1529470',
+      Abdallah: 'Q423552', Abdalrahman: 'Q29000', Abdelaziz: 'Q307133', Abderame: 'Q29000',
+      'Abdol Motalleb': 'Q380479', 'Abu Ayub': 'Q334813', 'Abu Sophian': 'Q335430', 'Abu Taher': 'Q325220',
+      'Abu Taleb': 'Q297913', 'Abu Talib': 'Q297913', Abubeker: 'Q334923', Abulpharag: 'Q380295', Abydus: 'Q336446',
+      Achelous: 'Q203923', Acre: 'Q126084', 'Acts of the Apostles': 'Q40309', Adam: 'Q70899', Adhemar: 'Q49967',
+      'Administrando Imperio': 'Q463903', Administrat: 'Q463903', 'Administratione Imperii': 'Q463903',
+      Adrian: 'Q103292', 'Adrian the First': 'Q103292', Aegean: 'Q34575', Agamemnon: 'Q128176', Agathias: 'Q233136',
+      Agiles: 'Q4273', Agnellus: 'Q662424', Agrigentum: 'Q13678', 'Aix-la-Chapelle': 'Q1017', Akbah: 'Q423772',
+      'Al Beidawi': 'Q287573', Alankavah: 'Q2504245', Alberic: 'Q506632', Alcoran: 'Q428', Alexander: 'Q8409',
+      'Alexander Severus': 'Q1769', 'Alexander the Third': 'Q160116', Alexius: 'Q41600', 'Alexius Comnenus': 'Q41600',
+      Algezire: 'Q484552', Ali: 'Q39619', Almansor: 'Q31066', Almus: 'Q250708', Amiens: 'Q41604', Amina: 'Q257935',
+      Ammian: 'Q172198', Anacletus: 'Q314025', Anastasius: 'Q125984', Anbar: 'Q2829204', Andalusia: 'Q123559',
+      Andronicus: 'Q41830', Anjou: 'Q107426', Anna: 'Q179284', Anne: 'Q179284', Antwerp: 'Q12892', Apennine: 'Q1285',
+      Aphdal: 'Q551601', Apocalypse: 'Q42040', Apollo: 'Q37340', Apollonius: 'Q180109', Aquitain: 'Q7703611',
+      Arbela: 'Q132754', Arcadius: 'Q159369', 'Archbishop Baldric': 'Q804774', Archipelago: 'Q34575',
+      Ardennes: 'Q151985', Argos: 'Q189901', Arnobius: 'Q342416', Arnulph: 'Q154936', Arragon: 'Q199442',
+      Artavasdes: 'Q235097', Asia: 'Q48', Assyria: 'Q3627700', Athenaeus: 'Q294923', Athos: 'Q130321',
+      Attila: 'Q36724', Augustin: 'Q8018', Augustus: 'Q1405', Austrasia: 'Q105098', Awsites: 'Q777586',
+      Azzo: 'Q706730', Balch: 'Q182159', Baldric: 'Q804774', Baldwin: 'Q51717', Banduri: 'Q1091050',
+      Baratier: 'Q95831', Bartolus: 'Q439050', Basil: 'Q41592', Basilacius: 'Q195670', Basiliscus: 'Q193056',
+      Bayle: 'Q214816', Beausobre: 'Q608155', Beder: 'Q486124', Beidawi: 'Q287573', Belisarius: 'Q174943',
+      Beretti: 'Q11762604', Bernard: 'Q188411', Bertha: 'Q60040730', 'Besançon': 'Q37776', Bianchini: 'Q1440942',
+      Blondel: 'Q330538', Bodleian: 'Q82133', Boetica: 'Q219415', Bohadin: 'Q253568', Bohemond: 'Q220806',
+      Bongarsius: 'Q1440822', Borak: 'Q332242', Borneo: 'Q36117', Botoniates: 'Q41689', Bouillon: 'Q843310',
+      Boulogne: 'Q81997', Bouquet: 'Q268093', Bourbon: 'Q58389', Bourdeaux: 'Q1479', Brandenburgh: 'Q148499',
+      Brosses: 'Q725718', Bryennius: 'Q1246496', Buda: 'Q193478', Burckhardt: 'Q39691', Burnet: 'Q2250014',
+      Cadmus: 'Q27613', Caesarea: 'Q319242', Cahina: 'Q284295', Calabria: 'Q1458', Caled: 'Q26918', Calvin: 'Q37577',
+      Camden: 'Q364239', Candia: 'Q160544', Cannae: 'Q568611', Capetian: 'Q179544', Caracalla: 'Q1446',
+      Carbeas: 'Q3082181', Cardonne: 'Q3022657', Carloman: 'Q191003', Carthagena: 'Q2727884', Casaub: 'Q436002',
+      Cashgar: 'Q170521', Cassiodorus: 'Q192365', Castille: 'Q217196', 'Castle of St. Angelo': 'Q486382',
+      Catana: 'Q1903', Cato: 'Q193506', Cava: 'Q20410033', 'Ceremoniale Aulae Byzant': 'Q2336046',
+      'Cesar Octavian': 'Q1405', Chaibar: 'Q27125', Chalcedon: 'Q337381', Chalcis: 'Q979091', Chardin: 'Q714834',
+      Charegites: 'Q581780', Charles: 'Q3301', 'Charles Martel': 'Q3301', 'Charles du Fresne du Cange': 'Q442240',
+      Charrae: 'Q3660711', Cherson: 'Q638445', Childeric: 'Q295157', Chosroes: 'Q212732',
+      'Chosroes Nushirvan': 'Q207381', Chrysopolis: 'Q3515347', Chrysostom: 'Q43706', Civitella: 'Q61100',
+      Clarke: 'Q962778', Claudian: 'Q205947', Claudius: 'Q1411', Clermont: 'Q42168', Clovis: 'Q82339',
+      Cogni: 'Q79857', Coliseum: 'Q10285', Columella: 'Q318317', Comana: 'Q2140586', Conde: 'Q2362149',
+      Constance: 'Q3834', Constans: 'Q41613', Constantia: 'Q170335', Constantine: 'Q8413', Corduba: 'Q5818',
+      Corfu: 'Q121378', Corinth: 'Q1363688', Cotelier: 'Q1054508', 'Council of Nice': 'Q133331',
+      'Count Baldwin': 'Q51717', 'Count Julian': 'Q2990983', 'Count Raymond': 'Q299612', Coxe: 'Q2614067',
+      Crescentius: 'Q178289', Crusades: 'Q12546', Curland: 'Q185072', Cutulmish: 'Q2720703', Cyclades: 'Q171132',
+      Cyril: 'Q44079', Cyropaedia: 'Q1145374', Cyrrhus: 'Q536924', Cyrus: 'Q8423', Cyzicus: 'Q615449',
+      'Cæsarea': 'Q319242', Dacier: 'Q518173', Dagobert: 'Q109860', Damascen: 'Q51884', Dandulus: 'Q353193',
+      Daniel: 'Q171724', Danielis: 'Q3294742', Dardania: 'Q827501', Darius: 'Q44387', David: 'Q41370',
+      Deipnosophist: 'Q1244416', Delisle: 'Q1389662', Derar: 'Q12220516', Desiderius: 'Q297520',
+      Deuteronomy: 'Q42614', Dioclesian: 'Q43107', Diocletian: 'Q43107', Diodor: 'Q171241', Dion: 'Q185223',
+      'Dion Cassius': 'Q185223', 'Dion. Cassius': 'Q185223', Dionysius: 'Q1226993', Dodwell: 'Q3132744',
+      Dorylaeum: 'Q1250866', Dow: 'Q2833104', Drogo: 'Q426192', Dupin: 'Q3261837', 'Eastern empire': 'Q12544',
+      Ebro: 'Q10965', Edris: 'Q438601', 'Edward I': 'Q57798', 'Edward VI': 'Q83229', Egypt: 'Q11696332',
+      Elzevir: 'Q602323', Enoch: 'Q213027', Epidamnus: 'Q83285', Epiphanius: 'Q313922', Epirus: 'Q565751',
+      Este: 'Q34607', Eudes: 'Q269536', Eudocia: 'Q232223', Eusebius: 'Q142999', Eustathius: 'Q453465',
+      Eutychius: 'Q1378989', Evagrius: 'Q365678', Fabricius: 'Q61894', Fatima: 'Q180123', Fatimite: 'Q160307',
+      Fatimites: 'Q160307', Ferrara: 'Q13362', Firouz: 'Q1362174', Fischer: 'Q4485192', Flanders: 'Q157070',
+      Fleury: 'Q929742', Forster: 'Q60082641', 'Fra Paolo': 'Q1349158', Fraehn: 'Q77445', France: 'Q70972',
+      Francia: 'Q70972', Frankfort: 'Q1794', Fredegarius: 'Q947108', Frederic: 'Q79789', 'Frederic I': 'Q79789',
+      'Frederic the First': 'Q79789', Freret: 'Q320870', 'Friar Bacon': 'Q171677', Fulcher: 'Q5630',
+      Gabriel: 'Q81989', Gagnier: 'Q13522418', Gaillard: 'Q3093558', Galatia: 'Q26847', Gallicia: 'Q369692',
+      Gassan: 'Q733668', Gatterer: 'Q68320', Gaubil: 'Q586221', Geisa: 'Q298298', Genesius: 'Q385651',
+      'George Palaeologus': 'Q2618491', Germania: 'Q62646', Germany: 'Q12548', Gibbon: 'Q161841', Glaber: 'Q708539',
+      Glycas: 'Q581550', Gnosticism: 'Q48420', Goar: 'Q3159003', Godfrey: 'Q76721', 'Gog and Magog': 'Q629060',
+      Gratian: 'Q549041', Gregor: 'Q133063', Gregory: 'Q103321', 'Gregory I': 'Q42827', 'Gregory II': 'Q103321',
+      'Gregory the Great': 'Q42827', 'Gregory the Second': 'Q103321', Gronov: 'Q642604', Guibert: 'Q4289',
+      Guibertus: 'Q4289', Guicciardini: 'Q44601', Guignes: 'Q1708317', Guiscard: 'Q203792', Guizot: 'Q157324',
+      'Gulf of Finland': 'Q14686', Hadrian: 'Q1427', Hakem: 'Q342137', Hallam: 'Q1234977', Halle: 'Q2814',
+      Halys: 'Q257785', Hamadanites: 'Q837187', Hamburgh: 'Q1055', Hamza: 'Q770033', Hannibal: 'Q36456',
+      Haran: 'Q3660711', Harun: 'Q131002', 'Harun Al Rashid': 'Q131002', 'Harun al Rashid': 'Q131002', Hase: 'Q70329',
+      Hashem: 'Q553241', Hashemites: 'Q4987', Hassan: 'Q182914', Heliopolis: 'Q178835', Helots: 'Q462484',
+      Hems: 'Q131301', Henda: 'Q1093767', Henry: 'Q60094', 'Henry I': 'Q150620', 'Henry the Fourth': 'Q60094',
+      'Henry the Sixth': 'Q150953', 'Henry the Third': 'Q153023', Heraclea: 'Q302511', Heraclius: 'Q41852',
+      Hercules: 'Q122248', Hierapolis: 'Q1400802', 'Hilary of Poitiers': 'Q44344', Hincmar: 'Q712257',
+      Hindostan: 'Q60140', Hira: 'Q310799', Hobhouse: 'Q332595', Holwan: 'Q1625297', 'Holy Sepulchre': 'Q187702',
+      Honain: 'Q2300090', Honorius: 'Q159798', Hosein: 'Q112128', Hugh: 'Q328755', 'Hugh Capet': 'Q159575',
+      'Hugh the Great': 'Q328755', Hugo: 'Q378763', Hume: 'Q37160', Humphrey: 'Q982697', Hyde: 'Q641882',
+      Iconium: 'Q79857', Igor: 'Q203501', India: 'Q60140', Ingulphus: 'Q947245', Institutes: 'Q1055599',
+      'Ionian Sea': 'Q37495', Irak: 'Q3627700', Irene: 'Q206737', Isaac: 'Q37135', 'Isaac Newton': 'Q935',
+      Isauria: 'Q914218', 'Isidore Pacensis': 'Q19060329', 'Isidore of Badajoz': 'Q19060329', Ismael: 'Q470988',
+      Isocrates: 'Q221182', Istria: 'Q639912', Italia: 'Q145694', Italy: 'Q145694', Jaafar: 'Q1147498',
+      Jabalah: 'Q2083483', Jacob: 'Q45261', Jacobite: 'Q210540', Jacobites: 'Q210540',
+      'Jacobus de Vitriaco': 'Q654608', 'Jacques de Vitry': 'Q654608', 'James Gronovius': 'Q642604',
+      'James II': 'Q126188', 'James a Vitriaco': 'Q654608', 'James de Vitry': 'Q654608', Jaroslaus: 'Q188943',
+      Jauffer: 'Q1147498', Jerom: 'Q44248', Jerome: 'Q44248', 'John Malala': 'Q312491', 'John Sagorninus': 'Q3768443',
+      'John the Baptist': 'Q40662', Johnson: 'Q183266', Joinville: 'Q328747', Josephus: 'Q134461', Joshua: 'Q47680',
+      Judah: 'Q48685', Julian: 'Q2990983', Justinian: 'Q41866', Katona: 'Q1105585', Kemaleddin: 'Q846536',
+      Kerman: 'Q171714', Khaled: 'Q26918', 'Kilidge-Arslan': 'Q345544', 'Kilidje Arslan': 'Q345544',
+      Kinnisrin: 'Q979091', Kinnoge: 'Q614890', Kirman: 'Q171714', Klaproth: 'Q77068', 'La Roque': 'Q3175511',
+      Laconia: 'Q11931074', Lactantius: 'Q209102', Lampridius: 'Q833542', Laodicea: 'Q200030', Lardner: 'Q6969728',
+      Latium: 'Q1048669', Launoy: 'Q6171754', 'Le Beau': 'Q2959595', 'Le Blanc': 'Q21441138', 'Le Clerc': 'Q116022',
+      Lenfant: 'Q6120679', Leo: 'Q41618', 'Leo Grammaticus': 'Q1625599', 'Leo the Fourth': 'Q228205',
+      'Leo the Third': 'Q31755', Leon: 'Q175276', Leucadia: 'Q190138', Leveque: 'Q3382927', Levesque: 'Q3382927',
+      Lewis: 'Q43974', 'Lewis II': 'Q215204', 'Lewis the Fat': 'Q165883', 'Lewis the Pious': 'Q43974',
+      'Lewis the Second': 'Q215204', Limborch: 'Q691944', Longuerue: 'Q3261757', Lorraine: 'Q155019',
+      Lothaire: 'Q77189', 'Lothaire the Second': 'Q77189', 'Louis VI': 'Q165883', 'Louis the Fat': 'Q165883',
+      'Louis the Pious': 'Q43974', 'Louis the Sixth': 'Q165883', 'Low Countries': 'Q476033', Lucania: 'Q1452',
+      'Lucas Holstenius': 'Q322331', Lucca: 'Q13373', Luther: 'Q9554', Luxemburgh: 'Q5177890', Lychnidus: 'Q1456371',
+      Lycia: 'Q18927', Lycurgus: 'Q211326', Mahadi: 'Q293482', Mahadia: 'Q466054', Mahmud: 'Q189271',
+      'Mahmud the Gaznevide': 'Q189271', Mahomet: 'Q9458', Maillet: 'Q2896680', Majo: 'Q578280', Malazkerd: 'Q746811',
+      Malcolm: 'Q1700959', Malek: 'Q311482', 'Malte Brun': 'Q980235', Manasses: 'Q561934', Maniaces: 'Q367718',
+      Mansi: 'Q939189', Mantua: 'Q6247', Manuel: 'Q41610', Mariana: 'Q939889', Marius: 'Q177975',
+      'Mark Antony': 'Q51673', Marmol: 'Q3074895', Marsham: 'Q7527919', Marsigli: 'Q470543', Martin: 'Q133704',
+      'Martin of Tours': 'Q133704', Martyropolis: 'Q945404', Maru: 'Q193325', Massoud: 'Q936594', Maurice: 'Q181764',
+      Meander: 'Q211089', Melo: 'Q168393', Menander: 'Q118992', Mentz: 'Q1720', Merab: 'Q335478', Merida: 'Q1583842',
+      Merou: 'Q193325', Merovingians: 'Q59488', Mervan: 'Q128371', Meursius: 'Q547901', Michael: 'Q210564',
+      Michaelis: 'Q68133', Michaud: 'Q1041329', Milan: 'Q490', Moawiyah: 'Q181154', Moctader: 'Q201465',
+      Mohammed: 'Q9458', Mokawkas: 'Q1651009', Montasser: 'Q284012', Moravia: 'Q43266', Moses: 'Q9077',
+      Moslemah: 'Q31974', Motassem: 'Q284550', Motaz: 'Q281989', 'Mount Athos': 'Q130321',
+      'Mount Garganus': 'Q763332', 'Mount Haemus': 'Q170427', 'Mount Hera': 'Q850602', Muratori: 'Q471529',
+      Musa: 'Q301261', Muscovy: 'Q186096', Muta: 'Q1639459', Narbonnese: 'Q26897', Narni: 'Q10866',
+      Navarre: 'Q200262', Necker: 'Q123062', Nehavend: 'Q603549', 'Neo-Caesarea': 'Q513980', Neptune: 'Q3954',
+      Nestor: 'Q320935', Nicephor: 'Q41625', Nicephorus: 'Q41625', 'Nicephorus Bryennius': 'Q383003',
+      Nicetas: 'Q297340', Nicopolis: 'Q943637', Nismes: 'Q42807', Nissa: 'Q129259', Nizam: 'Q298427',
+      Nocera: 'Q51933', Novogorod: 'Q2235', Numidia: 'Q12901244', Nuremberg: 'Q2090', Obeidollah: 'Q2617539',
+      Olearius: 'Q76363', Oleg: 'Q6131983', Olga: 'Q193198', Omar: 'Q8467', Ommiyah: 'Q2746812', Orosius: 'Q311456',
+      Ossian: 'Q15837802', Othman: 'Q37731', Otho: 'Q43915', 'Otho the First': 'Q43915', 'Otho the Great': 'Q43915',
+      'Otho the Third': 'Q151090', Otter: 'Q16650110', Pagi: 'Q4775521', Patrae: 'Q133123', Pausanias: 'Q192931',
+      Pekin: 'Q956', Pelagius: 'Q14655', Pelops: 'Q192485', Pentapolis: 'Q1746044', Pepin: 'Q81212',
+      Pergamus: 'Q18986', Pericles: 'Q80398', Peristhlaba: 'Q243616', Petavius: 'Q1187608', Peter: 'Q311845',
+      Petra: 'Q5788', Pfeffel: 'Q2964980', Phasis: 'Q203409', Phidias: 'Q177302', Philip: 'Q58907',
+      'Philip the First': 'Q58907', Philopoemen: 'Q366117', Philostorg: 'Q380943', Photius: 'Q243187',
+      Picardy: 'Q1249603', Placentia: 'Q13329', Plautus: 'Q47160', Plin: 'Q82778', Po: 'Q643', Pocock: 'Q1748131',
+      Poitiers: 'Q6616', 'Pomponius Mela': 'Q297515', 'Pope Adrian': 'Q103292', 'Pope Adrian the First': 'Q103292',
+      Porphyry: 'Q203445', Prideaux: 'Q5941597', Procop: 'Q186153', Procopius: 'Q186153', Puy: 'Q184359',
+      Pyrrhus: 'Q172353', 'Queen Elizabeth': 'Q7207', Quintilian: 'Q193769', Radulph: 'Q266447', Rainulf: 'Q559516',
+      Rashid: 'Q131002', Raumer: 'Q70855', Raymond: 'Q299612', 'Raymond of Tholouse': 'Q299612', Raynal: 'Q727782',
+      Reggio: 'Q8471', Rei: 'Q636188', Renaudot: 'Q710804', Rimini: 'Q13369', Robert: 'Q203792',
+      'Robert Guiscard': 'Q203792', Robertson: 'Q1113461', Roderic: 'Q243573', Roger: 'Q193901', Roma: 'Q220',
+      Romagna: 'Q244482', Romanus: 'Q41834', 'Romanus Diogenes': 'Q41834', Rome: 'Q220',
+      'Romuald of Salerno': 'Q1095179', Roum: 'Q975405', Ruric: 'Q7990', Rustam: 'Q937670', Rycaut: 'Q3372144',
+      Saana: 'Q2471', Sabianism: 'Q2144747', Sacy: 'Q507774', Sagorninus: 'Q3768443', Sale: 'Q5544232',
+      Salmas: 'Q605328', Samara: 'Q170047', Sanut: 'Q1898561', Saone: 'Q187834', Sardinia: 'Q1462',
+      Sarmatia: 'Q2528503', Sassanides: 'Q83891', Savary: 'Q2627488', Savigny: 'Q76892', Schlosser: 'Q67667',
+      Schmidt: 'Q1927962', Scutari: 'Q326339', Sebectagi: 'Q32853', Seine: 'Q1471', Selden: 'Q735697',
+      Selinus: 'Q952173', Seljukides: 'Q3708255', Serapis: 'Q214554', Seth: 'Q107626', Shaw: 'Q3525561',
+      'Shaw Abbas': 'Q171349', Sidon: 'Q163490', Sienna: 'Q2751', Sihon: 'Q483159', Silesia: 'Q81720',
+      Silvester: 'Q47149', Simeon: 'Q192264', Simon: 'Q1345478', 'Simon Metaphrastes': 'Q439491',
+      'Simon the Metaphrast': 'Q439491', Sirmond: 'Q352520', Socrates: 'Q913', Soissons: 'Q167152',
+      Soliman: 'Q730338', Solon: 'Q133337', Sonna: 'Q234764', Sophronius: 'Q317773', Sozopetra: 'Q18280896',
+      Spain: 'Q12837', Spanheim: 'Q325341', Spitalfields: 'Q123219', 'St. Andrew': 'Q43399',
+      'St. Andrew the Apostle': 'Q43399', 'St. Basil': 'Q44258', 'St. Bernard': 'Q188411', 'St. George': 'Q48438',
+      'St. Luke': 'Q128538', 'St. Martin of Tours': 'Q133704', 'St. Maurice': 'Q316599', 'St. Michael': 'Q45581',
+      'St. Peter': 'Q33923', 'St. Sophia': 'Q12506', 'St. Theodore': 'Q2363350', Stephen: 'Q316006',
+      'Stephen of Chartres': 'Q316006', 'Stephen the Third': 'Q211789', Strasburg: 'Q6602', Stritter: 'Q15060970',
+      Struvius: 'Q1016438', Strymon: 'Q204127', Sueton: 'Q10133', Sufetula: 'Q1536583', Susa: 'Q180773',
+      Swinburne: 'Q2413284', Syria: 'Q13415123', Tadmor: 'Q5747', Tagus: 'Q14294', Taherites: 'Q373981',
+      Taitsong: 'Q9701', Tamerlane: 'Q8462', Tancred: 'Q51720', Tarik: 'Q230497', Tasso: 'Q168962', Tauris: 'Q80053',
+      Tavernier: 'Q145030', Tayef: 'Q182640', Telha: 'Q1647787', Tephrice: 'Q743587', Thames: 'Q19686',
+      Thapsacus: 'Q1284954', Thebais: 'Q768515', Thebes: 'Q11225429', Theobald: 'Q3322658', Theodemir: 'Q1236376',
+      Gengiscan: 'Q720', Assemanni: 'Q554853', Heineccius: 'Q65409',
+      Theodora: 'Q230001', Theodoret: 'Q317029', Theodoric: 'Q105105', Theodosius: 'Q46696', Theophan: 'Q297584',
+      Theophanes: 'Q297584', Theophano: 'Q464081', Theophilus: 'Q60199', Thevenot: 'Q956547', Tholouse: 'Q7880',
+      Thomassin: 'Q943337', Thoulouse: 'Q7880', Thuanus: 'Q1312086', Thule: 'Q671008', Tiberias: 'Q151920',
+      Tiberius: 'Q1407', Tillemont: 'Q1361139', Titus: 'Q1421', Togrul: 'Q144565', Transylvania: 'Q39473',
+      Tripoli: 'Q3579', Troyes: 'Q5489', Turin: 'Q495', 'University of Paris': 'Q209842', 'Upper Egypt': 'Q203751',
+      Urban: 'Q30578', Usher: 'Q333481', Utica: 'Q166523', Valens: 'Q172471', Valla: 'Q214115', Vell: 'Q316098',
+      Venusia: 'Q52691', Verdun: 'Q154748', Vermandois: 'Q328755', Vienna: 'Q1741', 'Virgin Mary': 'Q345',
+      Vitriaco: 'Q654608', Vossius: 'Q785925', Walid: 'Q284003', Watson: 'Q7329838', Wesseling: 'Q1443967',
+      Wessex: 'Q105313', 'Western empire': 'Q42834', Wetstein: 'Q124713', Wilken: 'Q110207', 'William I': 'Q367415',
+      'William II': 'Q367387', 'William Jones': 'Q273969', 'William Rufus': 'Q102005', 'William of Apulia': 'Q168443',
+      'William of Malmsbury': 'Q345524', 'William the Bad': 'Q367415', 'William the First': 'Q367415',
+      'William the Second': 'Q367387', Wiscard: 'Q203792', Witikind: 'Q320348', Wolf: 'Q95322', Wotton: 'Q3404845',
+      Xerxes: 'Q129165', Yathreb: 'Q35484', Yermouk: 'Q194226', Yermuk: 'Q194226', Yezid: 'Q217442', Zeid: 'Q34418',
+      Zeineb: 'Q144396', Zeirides: 'Q205718', Zendavesta: 'Q83426', Zendecan: 'Q26493', Zenobia: 'Q189705',
+      Zobeir: 'Q293565', Zuinglius: 'Q123034', 'castle of St. Angelo': 'Q486382', 'council of Nice': 'Q133331',
+      crusades: 'Q12546', 'eastern empire': 'Q12544', 'empire of the East': 'Q12544', 'empire of the West': 'Q42834',
+      'holy sepulchre': 'Q187702',
+      // Left out of this book altogether: the peoples (Goths, Visigoths, Vandals), counted and not linked, as in
+      // the earlier volumes; Jacobitism (the Stuarts' party: the Jacobites here are the church of Jacob Baradaeus); and
+      // modern Syria.
+      Q42193: null, Q23693: null, Q42211: null, Q212983: null, Q858: null,
+      ...untag('Afer', 'Alcaeus', 'Amid', 'Burgundy', 'Caesar', 'Carte', 'Claudius Rich', 'Conrad', 'Constantinus',
+      'Curopalata', 'Dane', 'Don Quixote', 'Dromones', 'Franciscan', 'Frisingen', 'Gentoos', 'George', 'Gerard',
+      'Gulf', 'Itinerary', 'John', 'John, or Mansur', 'Levant', 'Life of Charlemagne', 'Lombardy', 'Macedonian',
+      'Mansur', 'Memoirs', 'Mercator', 'Normans, the Hungarians', 'Normans, who had so long', 'Octavian', 'Pharaohs',
+      'Poland', 'Pope Alexander', 'Rome, Italy', 'Russians and Normans', 'Sergius', 'Sicard', 'Siculus', 'Sir',
+      'Sophia', 'Spaniard', 'Specimen Historiae Arabum', 'St. Martin', 'Swedes and Normans', 'Teutonici', 'Thomas',
+      'Tudele', 'Unitarianism', 'Waset', 'Werdan', 'enriched by the Normans', 'human rights',
+      'progress of the Normans', 'same people as the Normans'),
+      // Leo → Q31755 (17): Leo III the Isaurian
+      ...at('Leo', 'Q31755', 'c49-n19', 'c49-p23#2', 'c49-p27#1', 'c49-p27#2', 'c49-p27#3', 'c49-n30', 'c49-n31', 'c49-n33', 'c49-p44#1', 'c49-p44#2', 'c49-p44#3', 'c49-p49#1', 'c49-p49#2', 'c49-n53', 'c49-n54', 'c49-p62', 'c52-p16'),
+      // Leo → Q41645 (1): Leo IV the Chazar, the son of Copronymus
+      ...at('Leo', 'Q41645', 'c53-p69'),
+      // Leo → Q41641 (2): Leo V the Armenian
+      ...at('Leo', 'Q41641', 'c54-p14', 'c49-p102'),
+      // Leo → Q132086 (7): Pope Leo III, who crowned Charlemagne
+      ...at('Leo', 'Q132086', 'c49-n120', 'c49-p116#1', 'c49-p116#2', 'c49-p116#3', 'c49-p116#4', 'c49-p116#5', 'c49-p116#6'),
+      // Leo → Q228205 (5): Pope Leo IV, who walled the Vatican
+      ...at('Leo', 'Q228205', 'c49-n171#2', 'c52-p115#2', 'c52-p118#1', 'c52-p118#2', 'c52-p118#4'),
+      // Leo the Fourth → Q228205 (2): Pope Leo IV, not the emperor
+      ...at('Leo the Fourth', 'Q228205', 'c52-p115', 'c52-p118'),
+      // Leo the Fourth → Q41645 (1): the emperor Leo IV
+      ...at('Leo the Fourth', 'Q41645', 'c49-p101'),
+      // Leo → Q58559 (4): Pope Leo IX, taken by the Normans at Civitella
+      ...at('Leo', 'Q58559', 'c56-p37#2', 'c56-p42', 'c56-n43', 'c56-n52'),
+      // Leo → Q49237 (2): Pope Leo X
+      ...at('Leo', 'Q49237', 'c49-n98', 'c51-n181#2'),
+      // Leo → Q332790 (2): Leo Africanus, the geographer
+      ...at('Leo', 'Q332790', 'c51-n181#3', 'c51-n213#2'),
+      // Leo → Q681601 (3): Leo the Philosopher, archbishop of Thessalonica
+      ...at('Leo', 'Q681601', 'c53-p128#1', 'c53-n129#1', 'c53-n129#2'),
+      // Leo → Q362589 (5): Leo the Deacon
+      ...at('Leo', 'Q362589', 'c52-n160#1', 'c52-n160#2', 'c52-n162#1', 'c55-n87#2', 'c56-n28'),
+      // Leo → untagged (1): Leo of Ostia, the chronicler of Cassino (no name of the volume brings him, or it, into the lake)
+      ...at('Leo', null, 'c56-n32'),
+      // Leo → untagged (1): Leo, archbishop of Ravenna
+      ...at('Leo', null, 'c49-n90'),
+      // Leo → Q183776 (1): Leo I the emperor (A.D. 470)
+      ...at('Leo', 'Q183776', 'c53-n53'),
+      // Constantine → Q41635 (8): Constantine V Copronymus
+      ...at('Constantine', 'Q41635', 'c49-p23#1', 'c49-p23#2', 'c49-p101', 'c49-n54#2', 'c49-p27', 'c49-n30', 'c49-n31', 'c54-p27'),
+      // Constantine the Fourth → Q41635 (1): the father of Leo IV, whom the sentence means, is Constantine V Copronymus
+      ...at('Constantine the Fourth', 'Q41635', 'c53-p69'),
+      // Constantine → Q41615 (2): Constantine III, the eldest son of Heraclius
+      ...at('Constantine', 'Q41615', 'c51-p111', 'c51-n113#2'),
+      // Constantine → Q41608 (27): Constantine VII Porphyrogenitus
+      ...at('Constantine', 'Q41608', 'c51-n122', 'c53-p01#2', 'c53-p01#3', 'c53-n03', 'c53-n05', 'c53-p09#1', 'c53-p09#2', 'c53-p09#3', 'c53-n15', 'c53-n20', 'c53-n26', 'c53-n45', 'c53-p69#1', 'c53-n74', 'c53-p93#2', 'c53-p93#3', 'c53-n94', 'c53-n97', 'c53-n107', 'c53-p109', 'c55-n24#1', 'c55-n24#2', 'c55-n61', 'c55-p62', 'c55-n68', 'c56-n31', 'c57-n07'),
+      // Constantine → Q41605 (2): Constantine IV Pogonatus, the grandson’s son of Heraclius
+      ...at('Constantine', 'Q41605', 'c52-n06', 'c55-p01#1'),
+      // Constantine → Q41661 (2): Constantine VI, the son of Irene
+      ...at('Constantine', 'Q41661', 'c52-p100#1', 'c52-p100#2'),
+      // Constantine → Q323972 (4): Constantine Sylvanus, the founder of the Paulicians
+      ...at('Constantine', 'Q323972', 'c54-p03#1', 'c54-p03#2', 'c54-p03#3', 'c54-p14'),
+      // Constantine → Q30594 (3): Constantine IX Monomachus
+      ...at('Constantine', 'Q30594', 'c57-n103#3', 'c56-p37#2', 'c56-p42#1'),
+      // Constantine → untagged (1): Constantine the African (no name of the volume brings him, or it, into the lake)
+      ...at('Constantine', null, 'c56-p59'),
+      // Constantine → Q727828 (2): the son of Michael VII, betrothed to Guiscard’s daughter
+      ...at('Constantine', 'Q727828', 'c56-p75#1', 'c56-p75#2'),
+      // Constantine → untagged (1): Constantine X Ducas (no name of the volume brings him, or it, into the lake)
+      ...at('Constantine', null, 'c57-n53'),
+      // Constantine → untagged (3): Constantine l’Empereur the Hebraist, and the emperor of a letter which the note leaves between two
+      ...at('Constantine', null, 'c53-n44', 'c57-n103#1', 'c57-n103#2'),
+      // Gregory → untagged (2): "the second and third Gregory", two popes in one name
+      ...at('Gregory', null, 'c49-p36', 'c49-p49#2'),
+      // Gregory → Q103268 (1): the note corrects "the first" to Gregory III
+      ...at('Gregory', 'Q103268', 'c49-p68'),
+      // Gregory → Q133063 (6): Pope Gregory VII
+      ...at('Gregory', 'Q133063', 'c56-p102#2', 'c56-p102#3', 'c56-p102#4', 'c56-p102#5', 'c56-p110', 'c58-p15'),
+      // Gregory → Q718985 (5): the præfect of Africa slain at Sufetula
+      ...at('Gregory', 'Q718985', 'c51-p178#1', 'c51-p178#2', 'c51-n182', 'c51-p183#1', 'c51-p183#2'),
+      // Gregory → Q337537 (2): Gregory Thaumaturgus, bishop of Neo-Cæsarea
+      ...at('Gregory', 'Q337537', 'c54-p14', 'c54-n18#1'),
+      // Gregor → Q133063 (2): the letters of Pope Gregory VII
+      ...at('Gregor', 'Q133063', 'c51-n275', 'c58-n07'),
+      // Greg → Q44011 (1): Gregory Nazianzen
+      ...at('Greg', 'Q44011', 'c50-n207'),
+      // Adrian → Q1427 (1): the temple of the emperor Hadrian at Cyzicus
+      ...at('Adrian', 'Q1427', 'c53-n40'),
+      // Hadrian → Q103292 (4): Pope Adrian I
+      ...at('Hadrian', 'Q103292', 'c49-n89', 'c49-n108', 'c49-n114', 'c49-n120'),
+      // Stephen → Q211789 (3): the pope who crossed the Alps to Pepin, now numbered Stephen II
+      ...at('Stephen', 'Q211789', 'c49-p68#2', 'c49-p68#3', 'c49-p84'),
+      // Stephen the Third → Q211789 (2): the pope who crossed the Alps to Pepin, now numbered Stephen II
+      ...at('Stephen the Third', 'Q211789', 'c49-p68', 'c49-p75'),
+      // Stephen IV → Q320531 (1): the pope who opposed the Lombard marriage, now numbered Stephen III
+      ...at('Stephen IV', 'Q320531', 'c49-n72'),
+      // Stephanus III → Q211789 (1): the successor of Zachary in the Codex, now numbered Stephen II
+      ...at('Stephanus III', 'Q211789', 'c49-n42'),
+      // Stephanus IV → Q320531 (1): the successor of Paul in the Codex, now numbered Stephen III
+      ...at('Stephanus IV', 'Q320531', 'c49-n42'),
+      // Stephen → untagged (3): Stephen of Perche, Stephen of Albemarle, and the saint of the gate of Jerusalem
+      ...at('Stephen', null, 'c56-n157', 'c58-n109', 'c58-p155'),
+      // Charles → Q3044 (2): Charlemagne
+      ...at('Charles', 'Q3044', 'c49-p116', 'c49-n162'),
+      // Charles → Q155669 (4): the emperor Charles IV
+      ...at('Charles', 'Q155669', 'c49-p201#2', 'c49-p201#3', 'c49-p204#1', 'c49-p208'),
+      // Carloman → Q83066 (3): Coloman king of Hungary, as the note says
+      ...at('Carloman', 'Q83066', 'c58-p82#1', 'c58-p82#2', 'c58-n83'),
+      // Pepin → Q91392 (2): "the elder Pepin", of Herstal
+      ...at('Pepin', 'Q91392', 'c52-p36', 'c52-p45'),
+      // Otho → untagged (1): Otho the Illustrious, duke of Saxony, the father of Henry the Fowler (no name of the volume brings him, or it, into the lake)
+      ...at('Otho', null, 'c49-n157'),
+      // Otho → untagged (1): "the second Otho" (no name of the volume brings him, or it, into the lake)
+      ...at('Otho', null, 'c49-p178#4'),
+      // Otho → Q151090 (2): Otho the Third
+      ...at('Otho', 'Q151090', 'c49-p178#6', 'c53-p70#2'),
+      // Otho → Q435942 (5): Otho, bishop of Frisingen, the historian
+      ...at('Otho', 'Q435942', 'c56-n136', 'c58-n54', 'c49-n190', 'c53-n28', 'c56-n141'),
+      // Henry → Q150620 (2): Henry the Fowler
+      ...at('Henry', 'Q150620', 'c55-p46#2', 'c55-p46#3'),
+      // Henry I → Q150620 (1): Henry I the Fowler, king of Germany
+      ...at('Henry I', 'Q150620', 'c49-n159'),
+      // Henry I → untagged (1): Henry I king of France (no name of the volume brings him, or it, into the lake)
+      ...at('Henry I', null, 'c53-p70'),
+      // Henry I → untagged (1): Henry I king of England (no name of the volume brings him, or it, into the lake)
+      ...at('Henry I', null, 'c56-n116'),
+      // Henry the Third → Q60094 (1): "Henry the Third or Fourth", the king of Germany and Italy who is the fourth of the name
+      ...at('Henry the Third', 'Q60094', 'c56-p102'),
+      // Henry the Fourth → untagged (1): Shakespeare’s play, its First Part
+      ...at('Henry the Fourth', null, 'c58-n27'),
+      // Henry → Q153023 (1): Henry III, who sent the Germans of Civitella
+      ...at('Henry', 'Q153023', 'c56-p42'),
+      // Henry → Q150953 (3): the emperor Henry VI
+      ...at('Henry', 'Q150953', 'c56-p167#1', 'c56-p167#2', 'c56-n171'),
+      // Henry → untagged (3): Henry Valesius and Henry Brencman
+      ...at('Henry', null, 'c53-n08', 'c56-n07', 'c56-n62'),
+      // Lewis → Q215204 (3): the emperor Lewis II, who took Bari
+      ...at('Lewis', 'Q215204', 'c56-p01#1', 'c56-p01#2', 'c56-p06'),
+      // Lewis → untagged (1): Lewis the Child, the son of Arnulph (no name of the volume brings him, or it, into the lake)
+      ...at('Lewis', null, 'c55-p39'),
+      // Lothaire → Q150735 (2): the emperor Lothaire I
+      ...at('Lothaire', 'Q150735', 'c49-p153#1', 'c49-p153#2'),
+      // Conrad → untagged (1): Conrad III, whose promise Frederic renewed (no name of the volume brings him, or it, into the lake)
+      ...at('Conrad', null, 'c56-n141'),
+      // Conrad → untagged (1): Conrad the Red, duke of the Franconians, slain at the Lech (no name of the volume brings him, or it, into the lake)
+      ...at('Conrad', null, 'c55-p46'),
+      // Conrad → untagged (1): Conrad, the rebel son of Henry IV (no name of the volume brings him, or it, into the lake)
+      ...at('Conrad', null, 'c58-p06'),
+      // Robert → Q220994 (5): Robert duke of Normandy
+      ...at('Robert', 'Q220994', 'c58-p62#1', 'c58-p62#2', 'c58-p62#3', 'c58-n109', 'c58-n131'),
+      // Robert → Q333306 (1): Robert II count of Flanders
+      ...at('Robert', 'Q333306', 'c58-p62#4'),
+      // Robert → Q5376 (7): Robert the Monk, the historian of the crusade
+      ...at('Robert', 'Q5376', 'c58-n13', 'c58-n20', 'c58-n22', 'c58-n86', 'c58-n111', 'c58-n130', 'c58-n134'),
+      // Robert → untagged (3): the baron supposed to be Robert of Paris
+      ...at('Robert', null, 'c58-p101#1', 'c58-p101#2', 'c58-n102'),
+      // Roger → Q315297 (8): Roger I, the great count of Sicily
+      ...at('Roger', 'Q315297', 'c56-p67#1', 'c56-p67#2', 'c56-p67#3', 'c56-p67#4', 'c56-p67#5', 'c56-n68', 'c56-p102', 'c56-p121#1'),
+      // Roger → Q468687 (4): Roger Borsa, the son of Guiscard and brother of Bohemond
+      ...at('Roger', 'Q468687', 'c56-p75', 'c56-p110', 'c58-n119#1', 'c58-n119#2'),
+      // William → Q559539 (2): William of the iron arm, count of Apulia
+      ...at('William', 'Q559539', 'c56-p37', 'c56-p47'),
+      // William of Apulia → untagged (1): the duke, the grandson of Guiscard, not the poet (no name of the volume brings him, or it, into the lake)
+      ...at('William of Apulia', null, 'c56-p121'),
+      // William II → Q37594 (2): William the Conqueror, the second duke of the name in Normandy
+      ...at('William II', 'Q37594', 'c56-n50#1', 'c56-n50#2'),
+      // William → Q367415 (1): William I of Sicily
+      ...at('William', 'Q367415', 'c56-p155#2'),
+      // William → untagged (2): both Williams of Sicily, and the viscount of Melun
+      ...at('William', null, 'c56-p155#1', 'c58-p135'),
+      // William → Q311822 (2): William, archbishop of Tyre
+      ...at('William', 'Q311822', 'c57-n22', 'c57-n91'),
+      // William → Q367387 (1): William II of Sicily
+      ...at('William', 'Q367387', 'c56-p155#5'),
+      // Tancred → Q26731 (3): Tancred of Hauteville
+      ...at('Tancred', 'Q26731', 'c56-p47#1', 'c56-n50#2', 'c56-p67'),
+      // Tancred → untagged (1): Tancred, the last Norman king of Sicily (no name of the volume brings him, or it, into the lake)
+      ...at('Tancred', null, 'c56-p167'),
+      // Raymond → Q4273 (3): Raymond d’Aguilers, the chaplain and historian
+      ...at('Raymond', 'Q4273', 'c58-n73', 'c58-n111', 'c58-n145'),
+      // Hugh → Q378763 (1): Hugh, king of Italy, the husband of Marozia
+      ...at('Hugh', 'Q378763', 'c49-p178'),
+      // Hugh → Q159575 (1): Hugh Capet
+      ...at('Hugh', 'Q159575', 'c58-p15#2'),
+      // Hugh → untagged (2): Hugh the son of Azzo, and Hugh de Reiteste
+      ...at('Hugh', null, 'c56-n77', 'c58-n43'),
+      // Peter → Q328156 (2): Peter of Sicily, the historian of the Paulicians
+      ...at('Peter', 'Q328156', 'c54-n11', 'c54-n02'),
+      // Peter → untagged (1): Petrus Teutoburgicus
+      ...at('Peter', null, 'c55-n67'),
+      // Alexius → Q37065 (1): the Alexius whose Life Nicetas wrote: Alexius III Angelus
+      ...at('Alexius', 'Q37065', 'c56-n171#2'),
+      // Alexius Comnenus → Q37065 (1): the degenerate successor of 1197 is Alexius III Angelus
+      ...at('Alexius Comnenus', 'Q37065', 'c56-n171'),
+      // Alexius → Q177359 (1): "the Alexius of Anna Comnena", the Alexiad
+      ...at('Alexius', 'Q177359', 'c49-n107'),
+      // Theodora → untagged (2): the Theodora of Marozia’s family
+      ...at('Theodora', null, 'c49-p167', 'c49-n171'),
+      // Theophilus → untagged (1): Theophilus of Edessa, the Maronite who translated Homer (no name of the volume brings him, or it, into the lake)
+      ...at('Theophilus', null, 'c52-n95'),
+      // Theophilus → untagged (1): one of Justinian’s triumvirs
+      ...at('Theophilus', null, 'c53-n119'),
+      // Michael → Q41652 (1): Michael I Rangabe
+      ...at('Michael', 'Q41652', 'c49-n164'),
+      // Michael → Q41640 (1): Michael II the Stammerer
+      ...at('Michael', 'Q41640', 'c49-p102#2'),
+      // Michael → Q45581 (3): the archangel
+      ...at('Michael', 'Q45581', 'c53-p25', 'c54-p22#2', 'c56-p18'),
+      // Michael → Q41622 (3): Michael III, the son of Theophilus and Theodora
+      ...at('Michael', 'Q41622', 'c53-p34', 'c54-p22#1', 'c55-p70'),
+      // Michael → untagged (4): the impostor of Salerno, and Michael the son of Seljuk
+      ...at('Michael', null, 'c56-p75#2', 'c56-p75#3', 'c56-p92', 'c57-p27'),
+      // Basil → Q41833 (6): Basil II
+      ...at('Basil', 'Q41833', 'c55-p91', 'c53-p34#2', 'c53-n37', 'c55-p15', 'c57-p39', 'c57-p40#1'),
+      // Basil → Q78 (2): Basel, where the books were printed
+      ...at('Basil', 'Q78', 'c53-n06', 'c53-n137'),
+      // Basil → untagged (1): Basil, a monk
+      ...at('Basil', null, 'c54-n32'),
+      // Nicephorus → Q116639 (10): Nicephorus the patriarch, the author of the Breviary
+      ...at('Nicephorus', 'Q116639', 'c49-n24', 'c51-n17#1', 'c51-n17#2', 'c51-n147', 'c51-n207', 'c52-n05', 'c52-n10', 'c52-n23', 'c52-n25', 'c55-n05'),
+      // Nicephorus → Q208754 (12): Nicephorus I, the enemy of Harun and of the Bulgarians
+      ...at('Nicephorus', 'Q208754', 'c49-p102', 'c49-p160#1', 'c49-p160#2', 'c49-n166', 'c52-p100#1', 'c52-p100#2', 'c52-p101#1', 'c52-p101#2', 'c54-p14', 'c55-p15#1', 'c55-p15#2', 'c55-p15#3'),
+      // Nicephorus → Q383003 (1): Nicephorus Bryennius the historian
+      ...at('Nicephorus', 'Q383003', 'c57-n56'),
+      // Nicephorus → untagged (1): "of either chief Nicephorus was the common name"
+      ...at('Nicephorus', null, 'c57-p80'),
+      // Romanus → Q41847 (4): Romanus II, the son of Constantine Porphyrogenitus
+      ...at('Romanus', 'Q41847', 'c52-p155', 'c53-p69#2', 'c53-p70#3', 'c53-p70#4'),
+      // Romanus → Q41646 (5): Romanus I Lecapenus
+      ...at('Romanus', 'Q41646', 'c53-n43', 'c53-p69#1', 'c53-p70#1', 'c53-p70#2', 'c55-p15'),
+      // Romanus → untagged (4): the Ordo Romanus, the governor of Bosra, and the father named in a letter the note leaves open
+      ...at('Romanus', null, 'c49-n121', 'c51-p72#1', 'c51-p72#2', 'c57-n103'),
+      // John → Q317632 (1): John Philoponus, the last disciple of Ammonius
+      ...at('John', 'Q317632', 'c51-p148'),
+      // St. John → Q44015 (1): the apostle of Ephesus
+      ...at('St. John', 'Q44015', 'c54-p22'),
+      // Manuel → untagged (2): Manuel, the general of Heraclius at Yermuk
+      ...at('Manuel', null, 'c51-p90', 'c51-n91'),
+      // Simeon → untagged (2): Simeon the Byzantine officer who became Titus of the Paulicians
+      ...at('Simeon', null, 'c54-p14#1', 'c54-p14#2'),
+      // Anastasius → untagged (1): the patriarch of the Iconoclasts
+      ...at('Anastasius', null, 'c49-n31'),
+      // Anastasius → Q41620 (2): Anastasius II, whose name was Artemius
+      ...at('Anastasius', 'Q41620', 'c52-p15#1', 'c52-p15#2'),
+      // Paul → Q160424 (2): Paul the Deacon, who wrote of the Lombards
+      ...at('Paul', 'Q160424', 'c53-n117', 'c55-n06'),
+      // Alexander → Q1165462 (2): Natalis Alexander, the historian of the church
+      ...at('Alexander', 'Q1165462', 'c49-n109', 'c49-n110'),
+      // Alexander → untagged (1): "this Mahometan Alexander", and Colonel Dow
+      ...at('Alexander', null, 'c51-p193'),
+      // Heraclius → untagged (1): the younger son, Heracleonas (no name of the volume brings him, or it, into the lake)
+      ...at('Heraclius', null, 'c51-n113'),
+      // Phocas → untagged (1): John Phocas, the pilgrim
+      ...at('Phocas', null, 'c51-n105'),
+      // Justinian → Q42021 (2): "the second Justinian", the tyrant
+      ...at('Justinian', 'Q42021', 'c52-p08', 'c52-p15'),
+      // Theodosius → Q160353 (1): the laws of Theodosius the younger
+      ...at('Theodosius', 'Q160353', 'c49-p178'),
+      // Theodosius → untagged (1): Theodosius III, the officer of the revenue (no name of the volume brings him, or it, into the lake)
+      ...at('Theodosius', null, 'c52-p15'),
+      // Theodosius → untagged (2): the deacon Theodosius of Syracuse
+      ...at('Theodosius', null, 'c52-p110', 'c52-n113'),
+      // Isaac → untagged (2): the son of Abdalrahman, and the brother of Alexius
+      ...at('Isaac', null, 'c51-p247', 'c53-p47'),
+      // Ali → untagged (4): Ali Bey the Spaniard, Ali Bochari, Cherefeddin Ali, Ali the grandfather of the first Abbasside, and the father of Hamza the Druse
+      ...at('Ali', null, 'c50-n113', 'c51-n264', 'c52-p51', 'c57-n103'),
+      // Omar → Q298403 (6): Omar the son of Abdalaziz, the caliph of 717
+      ...at('Omar', 'Q298403', 'c51-n284', 'c52-p15', 'c52-n21#1', 'c52-n21#2', 'c52-n22', 'c52-p51'),
+      // Abdallah → Q423600 (2): Abdallah the son of Abbas, the cousin of the prophet
+      ...at('Abdallah', 'Q423600', 'c50-p47', 'c50-n218'),
+      // Abdallah → Q34408 (9): the father of Mahomet
+      ...at('Abdallah', 'Q34408', 'c50-n63', 'c50-p75#1', 'c50-p75#2', 'c50-p75#3', 'c50-p83', 'c50-p143', 'c50-p172', 'c50-p178', 'c50-p196'),
+      // Abdallah → Q1111126 (2): Abdallah, the third commander at Muta
+      ...at('Abdallah', 'Q1111126', 'c50-p183#1', 'c50-p183#2'),
+      // Abdallah → Q1112978 (3): Abdallah the son of Jaafar
+      ...at('Abdallah', 'Q1112978', 'c51-p78#1', 'c51-p78#2', 'c51-p78#3'),
+      // Abdallah → Q307665 (2): Abdallah the son of Zobeir
+      ...at('Abdallah', 'Q307665', 'c51-p198', 'c51-n202'),
+      // Abdallah → Q4666107 (2): Abdallah, the uncle of the first Abbasside caliphs
+      ...at('Abdallah', 'Q4666107', 'c52-p51#2', 'c52-p51#3'),
+      // Abdallah → untagged (3): Hosein’s infant child, the son of Musa, and the son of Abbas’s line
+      ...at('Abdallah', null, 'c50-n244', 'c51-p246', 'c52-p51#1'),
+      // Yezid → Q314791 (2): Yezid II, the enemy of images
+      ...at('Yezid', 'Q314791', 'c49-n19', 'c49-n20'),
+      // Yezid → untagged (1): Yezid III, the son of Walid (no name of the volume brings him, or it, into the lake)
+      ...at('Yezid', null, 'c51-n59'),
+      // Yezid → untagged (1): Yezid the son of Abu Sophian, the general (no name of the volume brings him, or it, into the lake)
+      ...at('Yezid', null, 'c51-p107'),
+      // Hassan → Q1767524 (6): Hassan the governor of Egypt, who destroyed Carthage
+      ...at('Hassan', 'Q1767524', 'c51-p199#1', 'c51-p199#2', 'c51-p199#3', 'c51-p205', 'c51-p206', 'c51-p211'),
+      // Soliman → untagged (1): Soliman the Magnificent (no name of the volume brings him, or it, into the lake)
+      ...at('Soliman', null, 'c50-n28'),
+      // Soliman → Q284233 (6): the caliph Soliman, the brother of Walid
+      ...at('Soliman', 'Q284233', 'c51-p246', 'c52-p15#1', 'c52-p15#2', 'c52-n20#1', 'c52-n20#2', 'c52-n20#3'),
+      // Soliman → Q345544 (9): Kilidge Arslan, whom the Latins and Gibbon call Soliman
+      ...at('Soliman', 'Q345544', 'c58-p53', 'c58-n64', 'c58-p112#1', 'c58-p112#2', 'c58-n113#1', 'c58-p118#1', 'c58-p118#2', 'c58-p118#3', 'c58-p118#4'),
+      // Mohammed → untagged (6): the son of Abubeker, Mirchond’s name, the father of the first Abbassides, the son of Ali, and a Seljukian sultan
+      ...at('Mohammed', null, 'c51-n59', 'c51-n268', 'c52-p51#1', 'c52-p51#2', 'c52-p134', 'c58-n148'),
+      // Abdalrahman → Q190418 (2): Abdalrahman III, the builder of Zehra
+      ...at('Abdalrahman', 'Q190418', 'c52-p60', 'c52-p70'),
+      // Abbas → Q171349 (1): Shah Abbas of Persia
+      ...at('Abbas', 'Q171349', 'c50-n64'),
+      // Abbas → untagged (4): Aboul Abbas the first caliph of the line, the son of Motassem’s predecessor, and the Latin for an abbot
+      ...at('Abbas', null, 'c51-n273', 'c52-n53', 'c52-p122#2', 'c58-n31'),
+      // Hashem → Q128332 (3): the caliph Hashem of the Ommiades
+      ...at('Hashem', 'Q128332', 'c51-p247', 'c52-p41', 'c52-p57'),
+      // Said → untagged (2): the father of Abdallah, and Abu Said the Carmathian
+      ...at('Said', null, 'c51-p178', 'c52-p134'),
+      // Jaafar → untagged (1): Jaafar the sixth imam (no name of the volume brings him, or it, into the lake)
+      ...at('Jaafar', null, 'c50-n250'),
+      // Jaafar → untagged (1): Jaafar, the brother of Togrul (no name of the volume brings him, or it, into the lake)
+      ...at('Jaafar', null, 'c57-p27'),
+      // Aaron → Q131002 (1): Harun al Rashid, "or Aaron"
+      ...at('Aaron', 'Q131002', 'c52-p100'),
+      // Martin → Q172390 (2): Pope Martin I, carried to exile by Constans
+      ...at('Martin', 'Q172390', 'c49-p44#1', 'c49-p44#2'),
+      // Julian → untagged (4): the Julian years and calendar, the poet of the Anthology, and the antecessor
+      ...at('Julian', null, 'c51-n223', 'c57-p64', 'c53-n40', 'c53-n119'),
+      // Sergius → untagged (2): Sergius Tychicus the Paulician, and the duke of Naples
+      ...at('Sergius', null, 'c54-p14', 'c56-n26'),
+      // Cyrus → Q2528423 (2): Cyrus, patriarch of Alexandria
+      ...at('Cyrus', 'Q2528423', 'c51-n141#1', 'c51-n141#2'),
+      // Cyrus → untagged (1): the hero of Ramsay’s romance
+      ...at('Cyrus', null, 'c50-n86'),
+      // Philip → Q130650 (1): Philip of Macedon, the father of Alexander
+      ...at('Philip', 'Q130650', 'c49-p123'),
+      // Philip → Q58907 (1): Philip I of France
+      ...at('Philip', 'Q58907', 'c58-p15#2'),
+      // Titus → untagged (1): Titus, the disciple of St. Paul
+      ...at('Titus', null, 'c54-p03'),
+      // David → Q345544 (1): David, surnamed Kilidje Arslan
+      ...at('David', 'Q345544', 'c58-n57'),
+      // David → untagged (1): Johann David Michaelis
+      ...at('David', null, 'c51-n176'),
+      // Caesar → Q1048 (7): Julius Cæsar; elsewhere the title
+      ...at('Caesar', 'Q1048', 'c49-p155', 'c51-p107', 'c51-p149', 'c51-n248', 'c56-p87', 'c56-n91', 'c56-n114'),
+      // Augustus → untagged (8): the title
+      ...at('Augustus', null, 'c49-p116', 'c49-p153', 'c49-p156', 'c49-p178', 'c53-p47#1', 'c53-p47#2', 'c53-p47#3', 'c56-n40'),
+      // Mary → Q263779 (5): Mary the Egyptian concubine of Mahomet
+      ...at('Mary', 'Q263779', 'c50-p201#1', 'c50-p201#2', 'c50-p201#3', 'c50-n202', 'c50-p210'),
+      // Adam → Q109244 (1): Adam of Bremen
+      ...at('Adam', 'Q109244', 'c55-n67#2'),
+      // Ismael → untagged (3): Ismael Abulfeda, and the son of Seljuk
+      ...at('Ismael', null, 'c50-n138', 'c57-p21#1', 'c57-p21#2'),
+      // Severus → Q2637658 (2): Severus of Ashmunein, the Jacobite historian of the patriarchs
+      ...at('Severus', 'Q2637658', 'c51-n142', 'c51-n145'),
+      // Pocock → Q1291915 (7): Richard Pococke, the traveller, whose Description of the East it is
+      ...at('Pocock', 'Q1291915', 'c51-n84', 'c51-n88', 'c51-n108', 'c51-n134', 'c51-n137', 'c51-n144', 'c58-n129'),
+      // Shaw → untagged (1): Shah Abbas, and Malek Shah
+      ...at('Shaw', null, 'c58-p146'),
+      // Rome → Q1747689 (21): ancient Rome, its empire, its arts and its history
+      ...at('Rome', 'Q1747689', 'c49-n57', 'c49-p148', 'c49-p178#1', 'c49-p208', 'c50-p25', 'c50-p54', 'c51-p51', 'c51-p119', 'c51-p149', 'c51-n195', 'c51-p218', 'c51-p272#1', 'c51-p272#2', 'c52-p94#1', 'c52-p94#2', 'c52-p94#3', 'c53-p09', 'c53-p14#1', 'c53-p128', 'c55-p86', 'c56-n71'),
+      // Rome → Q12544 (8): the empire of Constantinople, whose subjects, provinces or Caesar these are
+      ...at('Rome', 'Q12544', 'c49-p18', 'c50-p150', 'c51-n59', 'c51-p90', 'c52-p01', 'c52-p26', 'c57-p39', 'c57-p50'),
+      // Rome → untagged (3): the Roman world at large, the "New Rome" that is Constantinople, and the Rome paired with Babylon
+      ...at('Rome', null, 'c50-p01', 'c52-p02', 'c58-p155'),
+      // Greece → Q11772 (13): ancient Greece, its arts, letters and commonwealths
+      ...at('Greece', 'Q11772', 'c49-p62', 'c50-p47', 'c50-n60', 'c51-p119', 'c52-p78#1', 'c52-p78#2', 'c52-p94', 'c53-p09', 'c53-n11', 'c53-p25#1', 'c53-n27', 'c53-p128', 'c53-p139#1'),
+      // Egypt → Q11768 (6): the Egypt of its own kings
+      ...at('Egypt', 'Q11768', 'c50-n43', 'c50-p54', 'c51-n171', 'c56-n93', 'c58-n50', 'c58-n176'),
+      // Egypt → Q202311 (33): the Roman province, till the Arabs took it, and the story of their conquest
+      ...at('Egypt', 'Q202311', 'c49-p18', 'c49-n112', 'c50-p03', 'c50-p172', 'c51-p15', 'c51-n67', 'c51-p73', 'c51-p78', 'c51-p124#1', 'c51-p124#2', 'c51-p129#1', 'c51-p129#2', 'c51-p129#3', 'c51-p129#4', 'c51-n130', 'c51-p131', 'c51-n132', 'c51-p138#1', 'c51-p138#2', 'c51-p138#3', 'c51-n140', 'c51-n141', 'c51-n142', 'c51-p143#2', 'c51-p143#3', 'c51-p143#4', 'c51-n145', 'c51-n174', 'c53-p114', 'c53-p124', 'c53-n40', 'c55-p01', 'c52-n93'),
+      // Spain → Q186513 (4): the Roman province, of Cæsar, of Augustus and of Mela
+      ...at('Spain', 'Q186513', 'c56-n91', 'c51-n194', 'c51-n224#1', 'c51-n224#2'),
+      // Spain → untagged (2): the Spain of the kings after Ferdinand and Isabella
+      ...at('Spain', null, 'c54-n47', 'c51-n234'),
+      // France → Q146246 (14): the Franks’ kingdom of Charles Martel, Pepin and Charlemagne
+      ...at('France', 'Q146246', 'c49-p68#1', 'c49-p68#2', 'c49-p75', 'c49-p102', 'c49-p111', 'c49-p136#1', 'c49-p136#2', 'c49-p138#1', 'c52-p36', 'c52-n37#1', 'c52-p41', 'c52-p42', 'c52-p45', 'c52-p57'),
+      // France → untagged (1): "Oriental France", the Franconia of the later circle
+      ...at('France', null, 'c49-p138#2'),
+      // France → Q153080 (2): "Oriental France", the kingdom of the East Franks
+      ...at('France', 'Q153080', 'c55-n12', 'c55-p39#1'),
+      // Germany → Q62646 (3): the Germany of the barbarian peoples and of Tacitus
+      ...at('Germany', 'Q62646', 'c53-p14', 'c58-p77', 'c58-p30'),
+      // Germany → untagged (7): the Germany of the missionaries and of Charlemagne’s wars, before the Empire
+      ...at('Germany', null, 'c49-p75', 'c49-p148#1', 'c49-p148#2', 'c49-p148#3', 'c49-p148#4', 'c51-p246', 'c52-p45'),
+      // Germany → Q153080 (3): the kingdom of the East Franks, before the Empire of 962
+      ...at('Germany', 'Q153080', 'c49-p153#1', 'c49-p155', 'c55-p39'),
+      // Russia → Q1108445 (16): the Russia of the princes of Kiow, in the ninth to eleventh centuries
+      ...at('Russia', 'Q1108445', 'c53-p34', 'c53-p70', 'c53-n79', 'c55-p54#1', 'c55-p54#2', 'c55-n55#3', 'c55-n60', 'c55-p83', 'c55-p86', 'c55-p91', 'c55-n93', 'c55-p97#1', 'c55-p97#2', 'c55-p62#2', 'c55-n63#1', 'c55-n63#2'),
+      // Saxony → Q164092 (4): the duchy
+      ...at('Saxony', 'Q164092', 'c49-p138', 'c49-p155', 'c55-p97', 'c56-p37'),
+      // Bulgaria → Q203817 (12): the kingdom of the Bulgarians on the Danube, till Basil II
+      ...at('Bulgaria', 'Q203817', 'c53-p14', 'c53-p19', 'c54-p27', 'c55-p03#2', 'c55-p15#1', 'c55-p15#2', 'c55-p15#3', 'c55-p15#4', 'c55-p39', 'c55-p83', 'c55-p86', 'c55-p97'),
+      // Macedonia → untagged (4): the province of the Greek empire, not the ancient kingdom, which the lake’s entry is
+      ...at('Macedonia', null, 'c53-p14', 'c53-p84', 'c54-p27', 'c57-p46'),
+      // Athens → untagged (5): the city of the Greek empire, not the commonwealth, which the lake’s entry is
+      ...at('Athens', null, 'c49-n113', 'c53-p25', 'c53-p124', 'c56-p135#1', 'c56-p135#2'),
+      // Tripoli → Q168954 (8): Tripoli in Phœnicia
+      ...at('Tripoli', 'Q168954', 'c51-p78#1', 'c51-p78#2', 'c51-p111', 'c51-n152', 'c52-p155', 'c58-p151', 'c58-n168', 'c58-p174#1'),
+      // Tripoli → Q272033 (4): the crusaders’ county
+      ...at('Tripoli', 'Q272033', 'c58-p174#2', 'c58-p174#3', 'c58-p195', 'c58-n196'),
+      // Vienna → Q26849 (1): Vienne on the Rhone, whose judges sat upon Servetus
+      ...at('Vienna', 'Q26849', 'c54-n47'),
+      // Burgundy → Q3271735 (3): the kingdom of Burgundy or Arles
+      ...at('Burgundy', 'Q3271735', 'c49-p156', 'c55-p46', 'c58-p62'),
+      // Burgundy → untagged (1): the duchy (no name of the volume brings him, or it, into the lake)
+      ...at('Burgundy', null, 'c58-n17'),
+      // Arles → Q3271735 (3): the kingdom
+      ...at('Arles', 'Q3271735', 'c49-p153', 'c49-p156', 'c58-p62'),
+      // Scylla → Q483783 (1): Sulla, the rival of Marius, as Gibbon spells him
+      ...at('Scylla', 'Q483783', 'c50-p172'),
+      // Ambrose → untagged (1): the cathedral of Milan
+      ...at('Ambrose', null, 'c49-p201'),
+      // Vossius → Q3112766 (1): Isaac Vossius
+      ...at('Vossius', 'Q3112766', 'c51-n194'),
+      // Vossius → untagged (1): the note does not say which Vossius
+      ...at('Vossius', null, 'c53-n16'),
+      // Tiberius → Q31491 (2): Tiberius the Second, six hundred years after Augustus
+      ...at('Tiberius', 'Q31491', 'c53-p114', 'c53-n120'),
+      // Maurice → untagged (1): the abbey
+      ...at('Maurice', null, 'c49-p68'),
+      // Isidore → untagged (2): the author of the false decretals, who borrowed the name
+      ...at('Isidore', null, 'c49-p91', 'c49-n92'),
+      // Theodore → untagged (1): Theodore Studites (no name of the volume brings him, or it, into the lake)
+      ...at('Theodore', null, 'c49-n105'),
+      // Theodore → Q2363350 (1): the saint of the soldiers
+      ...at('Theodore', 'Q2363350', 'c56-p135'),
+      // Andronicus → untagged (1): the elder Andronicus (no name of the volume brings him, or it, into the lake)
+      ...at('Andronicus', null, 'c53-n52'),
+      // Andronicus → untagged (1): Andronicus Ducas, whom the sentence does not name further
+      ...at('Andronicus', null, 'c57-p50'),
+      // Dionysius → untagged (1): Dionysius of Telmar (no name of the volume brings him, or it, into the lake)
+      ...at('Dionysius', null, 'c51-n120'),
+      // Dionysius → untagged (1): the tyrant of Syracuse (no name of the volume brings him, or it, into the lake)
+      ...at('Dionysius', null, 'c56-n123'),
+      // Hugo → Q159575 (1): Hugh Capet
+      ...at('Hugo', 'Q159575', 'c53-p70#2'),
+      // Heliopolis → Q191687 (4): the city of Egypt
+      ...at('Heliopolis', 'Q191687', 'c50-n43', 'c51-p129', 'c51-n132', 'c52-n28'),
+      // Assyria → Q41137 (1): the old empire
+      ...at('Assyria', 'Q41137', 'c51-n43'),
+      // Assyria → untagged (2): a country loosely named
+      ...at('Assyria', null, 'c52-n158', 'c57-p108'),
+      // Scutari → Q131638 (2): the city of Albania
+      ...at('Scutari', 'Q131638', 'c58-n85#1', 'c58-n85#2'),
+      // Fischer → untagged (1): the editor of Plato (no name of the volume brings him, or it, into the lake)
+      ...at('Fischer', null, 'c50-n198'),
+      // Cato → untagged (1): the legions of Cato: neither Cato is marked
+      ...at('Cato', null, 'c53-p09'),
+      // Edris → untagged (1): the son, Idris II, born after his father’s death; the father alone has a name here
+      ...at('Edris', null, 'c52-n143#1'),
+      // Jacob → Q654608 (1): Jacobus a Vitriaco
+      ...at('Jacob', 'Q654608', 'c58-n181'),
+      // Bernard → untagged (6): other men of the name
+      ...at('Bernard', null, 'c51-n172', 'c51-n268', 'c57-n49', 'c57-n97', 'c58-n67', 'c58-n134'),
+      // Bertha → Q747591 (2): the great Bertha, the mother of Hugo
+      ...at('Bertha', 'Q747591', 'c53-p70#2', 'c53-p70#3'),
+      // Phirouz → Q1362174 (1): the son of Yezdegerd
+      ...at('Phirouz', 'Q1362174', 'c51-n59'),
+      // Phirouz → untagged (3): the armourer who betrayed Antioch
+      ...at('Phirouz', null, 'c58-p126#1', 'c58-p126#2', 'c58-n132'),
+      // George Palaeologus → Q2618491 (2): George Palæologus
+      ...at('George Palaeologus', 'Q2618491', 'c56-p82', 'c56-p97'),
+      // Palaeologus → Q3856737 (2): Michael Palæologus, the lieutenant of Manuel
+      ...at('Palaeologus', 'Q3856737', 'c56-p139', 'c56-p147'),
+      // Walpole → untagged (1): Horace Walpole, of the Walpole of the Royal and Noble Authors (no name of the volume brings him, or it, into the lake)
+      ...at('Walpole', null, 'c55-n48'),
+      // Zab → untagged (1): the Zab of Africa
+      ...at('Zab', null, 'c51-p188'),
+      // Sylvanus → untagged (1): the disciple of St. Paul
+      ...at('Sylvanus', null, 'c54-p03#1'),
+      // Simon → untagged (1): another Simon
+      ...at('Simon', null, 'c56-n103'),
+      // Simon → Q439491 (1): the Metaphrast
+      ...at('Simon', 'Q439491', 'c53-n10'),
+      // Caesarea → untagged (1): the metropolis of Cappadocia (no name of the volume brings him, or it, into the lake)
+      ...at('Caesarea', null, 'c57-p40'),
+      // Daniel → untagged (1): Daniel Hoeschel
+      ...at('Daniel', null, 'c53-n08'),
+      // Apollonius → Q297040 (1): Apollonius of Tyana
+      ...at('Apollonius', 'Q297040', 'c49-n10'),
+      // Darius → Q102865 (1): the last Darius
+      ...at('Darius', 'Q102865', 'c51-n47'),
+      // Eudocia → untagged (2): the maiden of Damascus
+      ...at('Eudocia', null, 'c51-p77#1', 'c51-p77#2'),
+      // Anne → Q2042216 (4): Anne, the daughter of Romanus the Second and wife of Wolodomir
+      ...at('Anne', 'Q2042216', 'c53-p70#1', 'c53-p70#2', 'c53-p70#3', 'c53-n78'),
+      // Benjamin → Q318820 (3): Benjamin of Tudela
+      ...at('Benjamin', 'Q318820', 'c52-n61', 'c53-n18', 'c53-n35'),
+      // Benjamin → untagged (1): the tribe
+      ...at('Benjamin', null, 'c58-n176'),
+      // Ibrahim → untagged (1): the son of Mahomet (no name of the volume brings him, or it, into the lake)
+      ...at('Ibrahim', null, 'c50-p210'),
+      // Ibrahim → untagged (1): the son of Tarik’s house
+      ...at('Ibrahim', null, 'c51-p247'),
+      // Ibrahim → untagged (1): the founder of the Aglabites (no name of the volume brings him, or it, into the lake)
+      ...at('Ibrahim', null, 'c52-p140'),
+      // Cyprus → Q213638 (3): the Latin kingdom
+      ...at('Cyprus', 'Q213638', 'c58-p189', 'c58-n190', 'c58-n204'),
+      // Menander → untagged (1): Menander the Protector (no name of the volume brings him, or it, into the lake)
+      ...at('Menander', null, 'c50-n34'),
+      // Mahadi → Q8917042 (2): the twelfth imam
+      ...at('Mahadi', 'Q8917042', 'c50-p246', 'c50-n248'),
+      // Hamza → untagged (2): the preacher of the Druses
+      ...at('Hamza', null, 'c57-n103#1', 'c57-n103#2'),
+      // Nicephor → Q116639 (1): the patriarch and historian
+      ...at('Nicephor', 'Q116639', 'c51-n141'),
+      // Lombardy → Q914498 (5): the theme of the Greeks in the south of Italy
+      ...at('Lombardy', 'Q914498', 'c53-p14', 'c56-p06#1', 'c56-p06#2', 'c56-p27#1', 'c56-p27#2'),
+      // Lombardy → Q854415 (2): the kingdom of the Lombards
+      ...at('Lombardy', 'Q854415', 'c49-p68', 'c49-p79'),
+      // Leon → untagged (5): the emperor Leo in the titles of references, and Leon de Laborde
+      ...at('Leon', null, 'c49-n13', 'c49-n28', 'c50-n29', 'c53-n103', 'c56-n10'),
+      // Guibert → untagged (1): the archbishop of Ravenna, the antipope (no name of the volume brings him, or it, into the lake)
+      ...at('Guibert', null, 'c58-p06'),
+      // Martin → untagged (15): M. Saint-Martin, the editor of Le Beau
+      ...at('Martin', null, 'c50-n35', 'c50-n80', 'c50-n146', 'c50-n193', 'c50-n216', 'c50-n234', 'c51-n58', 'c51-n64#1', 'c51-n64#2', 'c51-n120', 'c51-n152#1', 'c51-n152#2', 'c51-n164', 'c52-n12', 'c52-n29'),
+      // Bouillon → untagged (1): a reference
+      ...at('Bouillon', null, 'c58-n66#1'),
+      // Luxemburgh → untagged (1): the duchy of the age of Charles the Fourth (no name of the volume brings him, or it, into the lake)
+      ...at('Luxemburgh', null, 'c49-p204'),
+      // St. George → untagged (1): the arm of St. George, the strait
+      ...at('St. George', null, 'c57-p83'),
+      // Lewis IX → Q346 (1): St. Louis
+      ...at('Lewis IX', 'Q346', 'c51-n145'),
+      // St. Angelo → Q486382 (1): the castle of St. Angelo
+      ...at('St. Angelo', 'Q486382', 'c49-p178#2'),
+      // George → Q982702 (5): the admiral of Sicily
+      ...at('George', 'Q982702', 'c56-p128', 'c56-p135#1', 'c56-p135#2', 'c56-p135#3', 'c56-p135#4'),
+      // Henry → untagged (2): Henry the Seventh and Henry II, by a cut of their names
+      ...at('Henry', null, 'c49-p201', 'c56-n26'),
+      // Dagobert → Q598142 (1): "Daimbert or Dagobert", the patriarch
+      ...at('Dagobert', 'Q598142', 'c58-n172'),
+      // Vatican → untagged (3): manuscripts of the Vatican library
+      ...at('Vatican', null, 'c56-n05', 'c56-n57#1', 'c56-n57#2'),
+      // Constantinus → Q41608 (1): Constantine VII, de Thematibus
+      ...at('Constantinus', 'Q41608', 'c53-n04'),
+      // Charegites → Q189570 (2): the fanatics who killed Ali, not the tribe of Medina
+      ...at('Charegites', 'Q189570', 'c50-p220', 'c50-p225'),
+      // Honain → untagged (1): Honain the physician, of one place
+      ...at('Honain', null, 'c52-n81'),
+      // Charles II → untagged (1): Charles II of Anjou, king of Naples, of one place
+      ...at('Charles II', null, 'c56-n170'),
+      // Razis → Q8192126 (1): the historian of Cordova
+      ...at('Razis', 'Q8192126', 'c51-n221'),
+      // Amid → untagged (1): Ebn Amid, a name of Elmacin
+      ...at('Amid', null, 'c51-n18'),
+      // Clarke → untagged (1): Samuel Clarke the divine, of one place
+      ...at('Clarke', null, 'c54-n49'),
+      // Fatima → untagged (1): Hosein’s sister, whom the text calls Fatima
+      ...at('Fatima', null, 'c50-p241'),
+      // Gratianus → untagged (1): a magister militum of the ninth century
+      ...at('Gratianus', null, 'c52-n116'),
+      // Hamadan → Q837187 (2): the tribe and dynasty of Hamadan
+      ...at('Hamadan', 'Q837187', 'c52-p140', 'c52-p155'),
+      // Hassan → untagged (1): Hassan Sabek, founder of the Assassins, of one place
+      ...at('Hassan', null, 'c57-n71'),
+      // Isaac → untagged (1): Isaac Vossius
+      ...at('Isaac', null, 'c51-n194'),
+      // Michael → untagged (2): Michael Psellus, of one note
+      ...at('Michael', null, 'c53-n133#1', 'c53-n133#2'),
+      // Pantheon → untagged (1): the chronicle of Godfrey of Viterbo
+      ...at('Pantheon', null, 'c49-n183'),
+      // Silvester → untagged (1): Silvester II, of one place
+      ...at('Silvester', null, 'c55-n99'),
+      // Theophania → untagged (1): Theophano the widow of Romanus II, of one place
+      ...at('Theophania', null, 'c52-p155'),
+      // paper → untagged (2): articles in a journal
+      ...at('paper', null, 'c52-n12#1', 'c52-n12#2'),
+      // Western empire → Q12548 (1): the Empire of the Othos
+      ...at('Western empire', 'Q12548', 'c49-p167'),
+      // Judea → Q1003997 (1): the country
+      ...at('Judea', 'Q1003997', 'c58-n163'),
+      // Life of Charlemagne → untagged (2): the book of G. P. R. James, not Einhard’s
+      ...at('Life of Charlemagne', null, 'c49-n73', 'c49-n151'),
+      // Leo → Q332790 (1): John Leo, the African
+      ...at('Leo', 'Q332790', 'c56-n73'),
+      // Nicephorus → untagged (1): Nicephorus Gregoras
+      ...at('Nicephorus', null, 'c55-n08'),
+      // Nicephor → Q383003 (1): Nicephorus Bryennius the historian
+      ...at('Nicephor', 'Q383003', 'c57-n49'),
+      // Charles → untagged (2): Charles the Simple, and Charles Annibal Fabrot
+      ...at('Charles', null, 'c49-n142', 'c53-n06'),
+      // Macedonian → Q41592 (2): Basil the Macedonian
+      ...at('Macedonian', 'Q41592', 'c52-n108', 'c54-p22'),
+      // Gregory → untagged (1): Gregory Abulpharagius, whose name is tagged by itself
+      ...at('Gregory', null, 'c50-n10'),
+      // Hadrianus → Q103292 (2): Pope Adrian I
+      ...at('Hadrianus', 'Q103292', 'c49-n42', 'c49-n61'),
+      // Hadrian → untagged (3): Hadrian Valesius, the geographer of Gaul
+      ...at('Hadrian', null, 'c49-n185', 'c52-n39', 'c58-n17'),
+      // Lewis → untagged (2): Lewis of Bavaria, and Lewis the Germanic
+      ...at('Lewis', null, 'c49-p201', 'c52-n50'),
+      // Stephen → Q177903 (5): St. Stephen, king of Hungary
+      ...at('Stephen', 'Q177903', 'c55-n38', 'c55-n99', 'c55-n102', 'c57-p100', 'c57-n106'),
+      // Stephen → untagged (1): Stephen Katona, the historian of Hungary
+      ...at('Stephen', null, 'c55-n22'),
+      // Roderic → Q562428 (3): Roderic Ximenes, archbishop of Toledo, the historian
+      ...at('Roderic', 'Q562428', 'c51-n217', 'c51-n232', 'c52-n47'),
+      // Abderame → Q220228 (7): the general slain at Tours
+      ...at('Abderame', 'Q220228', 'c52-n37', 'c52-p41#1', 'c52-p41#2', 'c52-p42#1', 'c52-p42#2', 'c52-p45#1', 'c52-p45#2'),
+      // Alexander → untagged (1): Alexander Severus
+      ...at('Alexander', null, 'c49-n05'),
+      // Gulf → Q34675 (4): the Persian Gulf
+      ...at('Gulf', 'Q34675', 'c50-p181', 'c51-p01', 'c51-p28', 'c51-p46'),
+      // Godfrey → untagged (1): Godfrey of Viterbo
+      ...at('Godfrey', null, 'c49-n183'),
+      // Rasis → Q8192126 (2): the historian of Cordova
+      ...at('Rasis', 'Q8192126', 'c51-n254#1', 'c51-n254#2'),
+      // Ibrahim → Q3827910 (3): Ibrahim the Imam, the brother of Saffah
+      ...at('Ibrahim', 'Q3827910', 'c52-p51#1', 'c52-p51#2', 'c52-p51#3'),
+      // Ibrahim → untagged (1): an article of d’Herbelot, which the note does not settle
+      ...at('Ibrahim', null, 'c52-n56'),
+      // Babylon → Q2421968 (5): the Babylon of Egypt
+      ...at('Babylon', 'Q2421968', 'c51-p131#1', 'c51-p131#2', 'c51-n145', 'c51-p183', 'c51-n184'),
+      // Michaelis → untagged (1): the genitive of Michael (Casiri)
+      ...at('Michaelis', null, 'c51-n256'),
+      // Chosroes → untagged (3): the hall of Ctesiphon and the dynasty of the name, not one king
+      ...at('Chosroes', null, 'c51-n43', 'c51-n59', 'c52-n12'),
+      // Russia → Q186096 (1): "the dukes of Muscovy or Russia", the last age before Gibbon’s
+      ...at('Russia', 'Q186096', 'c53-p59'),
+      // Russia → untagged (2): the Russia of a frontier of 1326, and the country of a language
+      ...at('Russia', null, 'c55-n67', 'c55-p62#1'),
+      // Rome → Q220 (3): "Rome, Italy", a list of two names and not one
+      ...at('Rome', 'Q220', 'c49-p91#1', 'c53-p70', 'c56-p18#1'),
+      // Italy → Q145694 (3): "Rome, Italy", a list of two names and not one
+      ...at('Italy', 'Q145694', 'c49-p91', 'c53-p70#5', 'c56-p18#2'),
+      // Candia → Q34374 (1): the whole island, under "the corrupt and modern appellation of Candia"
+      ...at('Candia', 'Q34374', 'c52-p106'),
+      // Bartholemy → Q450666 (2): Peter Bartholemy
+      ...at('Bartholemy', 'Q450666', 'c58-p141#2', 'c58-p141#3'),
+      // Ceremoniis → Q2336046 (1): the book of ceremonies, "de Ceremoniis"
+      ...at('Ceremoniis', 'Q2336046', 'c53-n43'),
+      // Ceremonial → Q2336046 (1): the book of ceremonies
+      ...at('Ceremonial', 'Q2336046', 'c53-n98'),
+      // Pacensis → Q19060329 (1): Isidore of Badajoz
+      ...at('Pacensis', 'Q19060329', 'c51-n217'),
+      // Roderic Ximines → Q562428 (1): the archbishop of Toledo
+      ...at('Roderic Ximines', 'Q562428', 'c51-n234'),
+      // Constantinum → Q8413 (1): the title of Mosheim, "de Rebus Christianis ante Constantinum"
+      ...at('Constantinum', 'Q8413', 'c54-n13'),
+      // Constantinum → Q41608 (1): the Porphyrogenitus, "ad Constantinum de Ceremoniis"
+      ...at('Constantinum', 'Q41608', 'c53-n43'),
+      // Nice → Q739037 (24): the city of Bithynia, Nicæa
+      ...at('Nice', 'Q739037', 'c49-p102#1', 'c49-p102#2', 'c52-n17', 'c53-p14', 'c54-p22', 'c57-p73', 'c57-p80', 'c57-p83', 'c57-p108', 'c58-p53', 'c58-n57', 'c58-n58', 'c58-n91', 'c58-p95', 'c58-p104#1', 'c58-p104#2', 'c58-p112#1', 'c58-p112#2', 'c58-p112#3', 'c58-p112#4', 'c58-n115', 'c58-p126#1', 'c58-p126#2', 'c58-p146'),
+      // council of Nice → Q133331 (1): the first council of Nicæa, of 325
+      ...at('council of Nice', 'Q133331', 'c54-p01'),
+      // Nicene Council → Q187201 (2): the second, of 787
+      ...at('Nicene Council', 'Q187201', 'c49-n13', 'c49-n45'),
+      // Nicene council → Q187201 (1): the second, of 787
+      ...at('Nicene council', 'Q187201', 'c49-p102'),
+      // Council of Nice → Q187201 (1): the second, of 787
+      ...at('Council of Nice', 'Q187201', 'c49-n104'),
+      // Nicene synod → Q187201 (1): the second, against which the Carolines were written
+      ...at('Nicene synod', 'Q187201', 'c49-n108'),
+      // Job → Q4577 (5): the book of the Bible; the man himself is left untagged
+      ...at('Job', 'Q4577', 'c50-n43', 'c50-p108', 'c50-n112#1', 'c50-n112#2', 'c50-n112#3'),
+      // Greaves → Q381336 (3): John Greaves, the translator of Abulfeda
+      ...at('Greaves', 'Q381336', 'c50-n04', 'c50-n146', 'c51-n62'),
+      // Innocent → Q170386 (2): Innocent the Second, the rival of Anacletus
+      ...at('Innocent', 'Q170386', 'c56-p121#1', 'c56-p121#2'),
+      // Pandects → Q838526 (3): the Digest
+      ...at('Pandects', 'Q838526', 'c49-p193', 'c53-p114', 'c53-n119'),
+      // Code → Q735763 (2): Justinian's
+      ...at('Code', 'Q735763', 'c53-p114', 'c53-n119'),
+      // Virgin → Q345 (10): the Virgin Mary
+      ...at('Virgin', 'Q345', 'c49-n16', 'c49-p23#1', 'c49-p23#2', 'c49-n26', 'c49-n29', 'c49-p49', 'c49-p68', 'c54-p01', 'c54-p44', 'c58-p141'),
+      // Baron → Q317900 (4): the Annals of Baronius
+      ...at('Baron', 'Q317900', 'c51-n109', 'c52-n108', 'c58-n10#1', 'c58-n10#2'),
+      // Hammer → Q89546 (1): M. von Hammer, the orientalist
+      ...at('Hammer', 'Q89546', 'c50-n138'),
+      // Hippodrome → Q387548 (1): of Constantinople
+      ...at('Hippodrome', 'Q387548', 'c53-n67'),
+      // Scylla → Q193115 (1): the rock of the strait, with Charybdis
+      ...at('Scylla', 'Q193115', 'c56-p67'),
+      // Reformation → Q12562 (2): the Protestant Reformation
+      ...at('Reformation', 'Q12562', 'c54-n43', 'c54-p44'),
+      // Diogenes → Q41834 (1): Romanus Diogenes
+      ...at('Diogenes', 'Q41834', 'c57-p46#2'),
+      // Great Britain → Q23666 (1): the island
+      ...at('Great Britain', 'Q23666', 'c49-p148'),
+      // Holland → Q170072 (1): "the free governments of Holland and England": the Dutch Republic
+      ...at('Holland', 'Q170072', 'c54-p44'),
+      // Job → untagged (5): the man of Uz, for whom no item was found; not the book
+      ...at('Job', null, 'c50-p42', 'c50-p143', 'c50-n144', 'c52-p02', 'c52-n07'),
+      // Names volumes I to IV link and this one had left (16 December 2026): the cast never offers a name after D’, and
+      // what stood once here had no entry until volume IV brought it. Each place was read.
+      'D’Herbelot': 'Q809421', 'D’Anville': 'Q733907', 'Petit de la Croix': 'Q561423', Merovingian: 'Q59488',
+      Hallam: 'Q1234977', Ireland: 'Q22890', Belon: 'Q445560', Abulghazi: 'Q336146', America: 'Q828',
+      'Esprit des Loix': 'Q514727', Dara: 'Q585145', 'Alexander Severus': 'Q1769', Addison: 'Q206384',
+      'James of Sarug': 'Q947711', 'Theophylact Simocatta': 'Q313504', Alsace: 'Q1142', Carpathian: 'Q1288',
+      Tibur: 'Q159605', Maffei: 'Q1587432', Gravina: 'Q727363', Simplicius: 'Q351518', Numa: 'Q200031',
+      Scaliger: 'Q315163', Nineveh: 'Q5680', Heyne: 'Q63182', Visdelou: 'Q1029392', Sumatra: 'Q3492',
+      Aeschines: 'Q317089', Hyrcania: 'Q48726', Bactriana: 'Q132646', Ernesti: 'Q72076', Aelian: 'Q313782',
+      Nubia: 'Q135028', 'Noctes Atticae': 'Q660519', Goguet: 'Q18714346', Cyrene: 'Q44112', Buchanan: 'Q715169',
+      Tarragona: 'Q1501940', Anquetil: 'Q330089', Kleuker: 'Q1693599', 'Cherefeddin Ali': 'Q4520456',
+      Boileau: 'Q188857', Lyons: 'Q456', Modain: 'Q192541', Milton: 'Q79759', Bentley: 'Q712899',
+      Circassia: 'Q1408764', Guichardt: 'Q76140', Corippus: 'Q266239', Variar: 'Q19740281', Arbuthnot: 'Q435816',
+      Verona: 'Q2028', Malchus: 'Q721022', Tzetzes: 'Q530515', Theopompus: 'Q4318', Middleton: 'Q979071',
+      Montfaucon: 'Q705306', Whiston: 'Q452091', Halley: 'Q47434', Locke: 'Q9353', Metamorph: 'Q184742',
+      'Malte-Brun': 'Q980235', Lazica: 'Q136884', Adrianople: 'Q43387', Camillus: 'Q294862', Sybaris: 'Q220583',
+      Bollandists: 'Q670974', Tiraboschi: 'Q978614', Thibet: 'Q17252', Schlegel: 'Q57281', Mirkhond: 'Q1377629',
+      'Mount Caucasus': 'Q5477', Gyllius: 'Q2292575',
+      ...at('London', 'Q84', 'c50-n127', 'c53-p17'),
+      ...at('Joseph', 'Q134461', 'c51-n103'),
+      ...at('Athens', 'Q844930', 'c53-p124'),
+      ...at('Scriptures', 'Q1845', 'c50-n74', 'c54-p03', 'c54-p44', 'c55-p20'),
+      ...at('Hammer', 'Q89546', 'c50-n79', 'c51-n08', 'c57-n37#2', 'c57-n38'),
+      ...at('Constantine', 'Q41660', 'c57-n53'),
+      ...at('Sylvanus', 'Q323972', 'c54-p14#2', 'c54-p14#3'),
+      ...at('Mauritania', 'Q309272', 'c51-p212', 'c51-p238', 'c52-p57'),
+      ...at('Valesius', 'Q2825298', 'c49-n139', 'c49-n185'), ...at('Valesii', 'Q2825298', 'c52-n39'), ...at('Valesius', 'Q1216298', 'c53-n08'),
+      ...at('Vales', 'Q2825298', 'c58-n17', 'c58-n65'),
+      ...at('Benjamin', 'Q1270733', 'c51-p138', 'c51-n142'),
+      ...at('Libya', 'Q2370577', 'c49-n112', 'c56-n93'),
+      ...at('Illyricum', 'Q753824', 'c49-n113'),
+      ...at('Abyssinia', 'Q139377', 'c50-p17', 'c50-p75'),
+      ...at('Aethiopia', 'Q139377', 'c50-p137', 'c50-p143'),
+      ...at('Phot', 'Q243187', 'c51-n17', 'c55-n92'),
+      ...at('Sicard', 'Q2978156', 'c51-n137'),
+      ...at('Christopher', 'Q2191351', 'c53-p70'),
+      ...at('Ulysses', 'Q47231', 'c56-p47'),
+      ...at('Diaconus', 'Q160424', 'c49-n42'),
+      ...at('Beaufort', 'Q2413971', 'c49-n57'),
+      ...at('Flaminian', 'Q374149', 'c49-p79'),
+      ...at('France', 'Q153080', 'c49-p138#2'),
+      ...at('Menander', 'Q336070', 'c50-n34'),
+      ...at('Marcus', 'Q1430', 'c50-n34'),
+      ...at('Clemens', 'Q188883', 'c50-n60'),
+      ...at('Marcellin', 'Q172198', 'c50-n203'),
+      ...at('Nazianzen', 'Q44011', 'c50-n207'),
+      ...at('Statius', 'Q243203', 'c50-n208'),
+      ...at('Artaxerxes', 'Q371319', 'c51-p15'),
+      ...at('Sapor', 'Q234860', 'c51-p119'),
+      ...at('Nushirvan', 'Q207381', 'c51-p119'),
+      ...at('Mela', 'Q297515', 'c51-n194#2'),
+      ...at('Festus', 'Q302723', 'c51-n210'),
+      ...at('Salisbury', 'Q160642', 'c52-n68'),
+      ...at('Sarus', 'Q910975', 'c52-p155'),
+      ...at('Anthology', 'Q8934183', 'c53-n12'),
+      ...at('Antony', 'Q51673', 'c53-n72'),
+      ...at('Novels', 'Q1058995', 'c53-n118'),
+      ...at('Petronius', 'Q47180', 'c53-n136'),
+      ...at('Melitene', 'Q165995', 'c54-p27'),
+      ...at('Holland', 'Q170072', 'c54-n49'),
+      ...at('Horat', 'Q6197', 'c56-n85'),
+      ...at('Donatus', 'Q20203291', 'c56-n109'),
+      ...at('Scipio', 'Q2253', 'c56-p128'),
+      ...at('Wilson', 'Q2560881', 'c57-p10'),
+      ...at('Caesarea', 'Q10439273', 'c57-p40'),
+      ...at('Sion', 'Q332444', 'c58-p155'),
+      ...at('Theophilus', 'Q1320139', 'c53-n119'),
+      ...at('Julian', 'Q3189705', 'c53-n119'),
+      ...at('Messiah', null, 'c50-p168', 'c58-n51'), // the one the Jews still waited for, not Jesus
+    },
   }),
   gibbon(6, {
     gutenberg: 736, first: 59, count: 13, written: 1787, published: 1788, appeared: '1788',

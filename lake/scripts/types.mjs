@@ -142,6 +142,8 @@ export const TYPE_OVERRIDES = {
   Q110739416: 'topic',
   // Justinian's Institutes and Digest are law books, not events: filed as his Code (Q735763) is.
   Q1055599: 'topic', Q838526: 'topic',
+  // The Peace and Truce of God was a movement of the medieval Church against private war, not a war.
+  Q924432: 'topic',
   // Wikidata makes it a school of thought, as it does the Frankfurt School; it was a group of philosophers and
   // scientists ("former group of philosophers and scientists", its Wikidata description), so an organisation.
   Q208238: 'organisation',

@@ -1518,7 +1518,7 @@ test('page: with reduced motion the text jumps to the sentence without gliding',
     // 600 frames have passed with no move): a click can take a second to arrive on a busy machine, so a fixed count of
     // frames could end before the jump.
     await page.evaluate(() => {
-      window.__ys = []; window.__ysDone = false;
+      window.__ys = [Math.round(scrollY)]; window.__ysDone = false;
       let same = 0;
       const tick = () => {
         const ys = window.__ys, y = Math.round(scrollY);
@@ -1528,7 +1528,9 @@ test('page: with reduced motion the text jumps to the sentence without gliding',
       };
       requestAnimationFrame(tick);
     });
-    await page.click('#nar-play');
+    // Pressed where it stands: the button is part-way below this window's edge, and a Playwright click would first scroll
+    // the page to it (19 px), a move that is not the page's own.
+    await page.evaluate(() => document.querySelector('#nar-play').click());
     await page.waitForFunction(() => window.__ysDone, null, { timeout: 60000 });
     await page.click('#nar-play');
     const ys = [...new Set(await page.evaluate(() => window.__ys))];
@@ -2731,6 +2733,8 @@ test('the pause button and Still pictures stop the motion, and the setting is re
     assert.equal(await page.getAttribute('#stills-toggle', 'aria-pressed'), 'true', 'remembered');
     assert.equal(await page.evaluate(() => document.querySelector('.bk-band').classList.contains('running')), false);
     await page.click('#stills-toggle');
+    // After the reload the band may stand just below the window, where it rightly keeps still.
+    await page.evaluate(() => document.querySelector('.bk-band').scrollIntoView({ block: 'center' }));
     await page.waitForFunction(() => document.querySelector('.bk-band').classList.contains('running'), null, { timeout: 5000 });
     assert.equal(await page.evaluate(() => localStorage.getItem('prp.bibliotheca.stills')), 'false');
     assert.deepEqual(o.errors, []);

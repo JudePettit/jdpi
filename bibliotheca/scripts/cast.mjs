@@ -77,7 +77,9 @@
 //      An override's "placed": true brings in an entity no name of the run reaches, since the book calls it by a name
 //      that is another's (Gibbon III's younger Theodosius, whom the text calls Theodosius, as it calls the Great): its
 //      "name" is the fullest the book gives it, its "qid" the item, and the shelf's decisions give it the places where
-//      it is meant; its record is made from those places and the name's own (placedNames), and needs minMentions of them.
+//      it is meant; its record is made from those places and the name's own (placedNames), and needs minMentions of them,
+//      or one when "event": true says it is a battle, a siege, a council, a schism or the like (16 December 2026): a
+//      phrase that names one ("battle of Nineveh") is not a capitalised name the run could find, however often it stands.
 //      A shelf decision that gives a name to an entity the cast feeds (an 'auto' record's, or an override's) is the
 //      cast's to keep: the run leaves it out of its own dictionary, so the name is still found and its record, and the
 //      entity the decision names, stay in the lake.
@@ -271,7 +273,8 @@ export function extractNames(book, index, { year = null, minMentions = MIN_MENTI
 
 /** The names the overrides bring in themselves ("placed", the header, 4): for each, a row of extractNames' form from the
     places the shelf's decisions for one place give its entity and those where its own name stands in the text. One
-    whose name the run finds (`names`) needs none and is refused, as is one with fewer places than minMentions. */
+    whose name the run finds (`names`) needs none and is refused, as is one with fewer places than minMentions (an
+    "event", one place: the header, 4). */
 export function placedNames(book, overrides = [], decisions = {}, { minMentions = MIN_MENTIONS, names = [] } = {}) {
   const { places } = placeDecisions(decisions), out = [];
   const held = new Set(names.flatMap(n => [n.name, ...n.spellings]).map(nameKey));
@@ -285,7 +288,8 @@ export function placedNames(book, overrides = [], decisions = {}, { minMentions 
       for (let i = t.indexOf(k); i >= 0; i = t.indexOf(k, i + 1)) if (startsWord(t, i) && endsWord(t, i + k.length) && !spans.some(([a, b]) => a < i + k.length && i < b)) spans.push([i, i + k.length]);
       for (const [a, b] of spans.sort((x, y) => x[0] - y[0])) occ.push({ ch: c.n, p, s: a, e: b });
     }
-    if (occ.length < minMentions) throw new Error(`${at}: ${occ.length} places, fewer than ${minMentions}`);
+    const least = o.event ? 1 : minMentions;
+    if (occ.length < least) throw new Error(`${at}: ${occ.length} places, fewer than ${least}`);
     const seen = new Set(), contexts = [];
     for (const x of occ) { if (seen.has(x.p.id) || contexts.length >= 3) continue; seen.add(x.p.id); contexts.push(`${x.p.id}: ${context(x.p.text, x.s, x.e)}`); }
     out.push({ name: o.name, spellings: [], mentions: occ.length, initial: 0, notesOnly: occ.every(x => x.p.kind === 'note'), first: { ch: occ[0].ch, p: occ[0].p.id }, contexts });
@@ -637,7 +641,8 @@ export function overrideFor(overrides, name, qid) {
     if (o.decision && !DECISIONS.has(o.decision)) throw new Error(`override ${JSON.stringify(o)}: a decision is auto, review or skip`);
     if (!o.name && !o.qid) throw new Error(`override ${JSON.stringify(o)}: it needs a name or a qid`);
     if (o.qid && !/^Q[1-9]\d*$/.test(o.qid)) throw new Error(`override ${JSON.stringify(o)}: ${o.qid} is not a Wikidata ID`);
-    for (const k of ['local', 'shelf', 'placed']) if (k in o && typeof o[k] !== 'boolean') throw new Error(`override ${JSON.stringify(o)}: "${k}" is true or false`);
+    for (const k of ['local', 'shelf', 'placed', 'event']) if (k in o && typeof o[k] !== 'boolean') throw new Error(`override ${JSON.stringify(o)}: "${k}" is true or false`);
+    if (o.event && !o.placed) throw new Error(`override ${JSON.stringify(o)}: "event" is a "placed" override's`);
     if ((o.local || o.shelf === false) && !o.name) throw new Error(`override ${JSON.stringify(o)}: "local" and "shelf" are a name's`);
   }
   const rev = [...(overrides || [])].reverse();

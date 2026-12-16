@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T06:22:53.545Z",
+ "generated": "2026-12-16T12:59:34.224Z",
  "books": [
   {
    "slug": "the-prince",
@@ -16,7 +16,7 @@
    "chapters": 27,
    "paragraphs": 254,
    "terms": 603,
-   "generated": "2026-12-11T12:27:32.688Z"
+   "generated": "2026-12-16T12:59:16.858Z"
   },
   {
    "slug": "peloponnesian-war",
@@ -33,7 +33,7 @@
    "chapters": 26,
    "paragraphs": 998,
    "terms": 5207,
-   "generated": "2026-12-11T12:27:30.472Z"
+   "generated": "2026-12-16T12:59:12.175Z"
   },
   {
    "slug": "origin-of-species",
@@ -66,8 +66,8 @@
    "words": 162323,
    "chapters": 22,
    "paragraphs": 950,
-   "terms": 1689,
-   "generated": "2026-12-15T17:12:59.250Z",
+   "terms": 1695,
+   "generated": "2026-12-16T12:59:27.485Z",
    "set": {
     "slug": "wealth-of-nations",
     "title": "The Wealth of Nations",
@@ -89,8 +89,8 @@
    "words": 217807,
    "chapters": 14,
    "paragraphs": 1194,
-   "terms": 2698,
-   "generated": "2026-12-10T22:50:18.108Z",
+   "terms": 2700,
+   "generated": "2026-12-16T12:59:33.570Z",
    "set": {
     "slug": "wealth-of-nations",
     "title": "The Wealth of Nations",
@@ -112,8 +112,8 @@
    "words": 261444,
    "chapters": 16,
    "paragraphs": 2415,
-   "terms": 7822,
-   "generated": "2026-12-12T09:52:28.577Z",
+   "terms": 10430,
+   "generated": "2026-12-16T12:58:29.408Z",
    "set": {
     "slug": "decline-and-fall",
     "title": "The History of the Decline and Fall of the Roman Empire",
@@ -135,8 +135,8 @@
    "words": 288405,
    "chapters": 11,
    "paragraphs": 2082,
-   "terms": 10403,
-   "generated": "2026-12-15T17:23:35.686Z",
+   "terms": 11170,
+   "generated": "2026-12-16T12:58:36.414Z",
    "set": {
     "slug": "decline-and-fall",
     "title": "The History of the Decline and Fall of the Roman Empire",
@@ -158,8 +158,8 @@
    "words": 242252,
    "chapters": 12,
    "paragraphs": 1718,
-   "terms": 10171,
-   "generated": "2026-12-15T21:35:17.373Z",
+   "terms": 10688,
+   "generated": "2026-12-16T12:58:42.368Z",
    "set": {
     "slug": "decline-and-fall",
     "title": "The History of the Decline and Fall of the Roman Empire",
@@ -181,8 +181,8 @@
    "words": 276026,
    "chapters": 10,
    "paragraphs": 1642,
-   "terms": 10999,
-   "generated": "2026-12-16T03:33:42.171Z",
+   "terms": 11856,
+   "generated": "2026-12-16T12:58:48.356Z",
    "set": {
     "slug": "decline-and-fall",
     "title": "The History of the Decline and Fall of the Roman Empire",
@@ -204,8 +204,8 @@
    "words": 260464,
    "chapters": 10,
    "paragraphs": 1698,
-   "terms": 11898,
-   "generated": "2026-12-16T04:42:21.379Z",
+   "terms": 12125,
+   "generated": "2026-12-16T12:58:55.066Z",
    "set": {
     "slug": "decline-and-fall",
     "title": "The History of the Decline and Fall of the Roman Empire",
@@ -227,8 +227,8 @@
    "words": 233699,
    "chapters": 13,
    "paragraphs": 1520,
-   "terms": 10224,
-   "generated": "2026-12-16T06:22:53.177Z",
+   "terms": 10429,
+   "generated": "2026-12-16T12:59:01.578Z",
    "set": {
     "slug": "decline-and-fall",
     "title": "The History of the Decline and Fall of the Roman Empire",
@@ -250,8 +250,8 @@
    "words": 291958,
    "chapters": 130,
    "paragraphs": 3210,
-   "terms": 2201,
-   "generated": "2026-12-10T22:13:33.989Z"
+   "terms": 2202,
+   "generated": "2026-12-16T12:59:07.039Z"
   },
   {
    "slug": "communist-manifesto",
@@ -267,8 +267,8 @@
    "words": 13630,
    "chapters": 5,
    "paragraphs": 243,
-   "terms": 229,
-   "generated": "2026-12-06T06:51:51.598Z"
+   "terms": 230,
+   "generated": "2026-12-16T12:59:21.893Z"
   },
   {
    "slug": "capital-and-interest",

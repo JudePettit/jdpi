@@ -411,7 +411,10 @@ test('built: every cast file follows its contract, written by castJson, under 2 
       assert.ok(['auto', 'review'].includes(r.decision), at);
       assert.ok(KINDS.includes(r.type) || /^override/.test(r.why), `${at}: a ${r.type}`);
       assert.ok(r.confidence >= 0 && r.confidence <= 1, at);
-      assert.ok(r.mentions >= settings(cast).minMentions, at);
+      // A "placed" event (a battle, a council) may stand on one place, and is one to the lake: a conflict, an event, a schism (an idea), or a captivity (a period).
+      const event = (cast.overrides || []).some(o => o.event && o.qid === r.qid);
+      assert.ok(r.mentions >= (event ? 1 : settings(cast).minMentions), at);
+      if (event) assert.ok(['conflict', 'event', 'topic', 'idea', 'period'].includes(r.lake?.type), `${at}: an "event" override's item is ${r.lake?.type}`);
       assert.ok(ids.has(r.first.p) && r.first.p.startsWith(`c${String(r.first.ch).padStart(2, '0')}-`), `${at}: first named at ${r.first.p}`);
       assert.ok(r.local.every(s => [r.name, ...r.aliases].includes(s)), `${at}: its book-only names are its names`);
       // Auto means over the threshold and unheld, or a human's override; review means neither.
@@ -786,6 +789,17 @@ test('placedNames: an override’s "placed" entity has a record from the places 
   assert.throws(() => placedNames(book, overrides, decisions, { names: [{ name: 'Younger Theodosius', spellings: [] }] }), /the run finds that name/);
   assert.throws(() => placedNames(book, [{ name: 'younger Theodosius', placed: true }], decisions), /needs a name and a qid/);
   assert.throws(() => overrideFor([{ name: 'x', qid: 'Q9', placed: 1 }], 'x'), /"placed" is true or false/);
+});
+
+// "event" (16 December 2026): a battle or a council is mostly named once, and its phrase is no capitalised name.
+test('placedNames: a "placed" event stands on one place, and only a "placed" override is an event', () => {
+  const book = { title: 'A Test', chapters: [{ n: 1, paragraphs: [para('c01-p01', 'In the battle of Nineveh he fought with the lance.')] }] };
+  const o = { name: 'battle of Nineveh', qid: 'Q7', placed: true, note: 'why' };
+  assert.throws(() => placedNames(book, [o], {}), /1 places, fewer than 2/);
+  const [row] = placedNames(book, [{ ...o, event: true }], {});
+  assert.deepEqual([row.name, row.mentions, row.first], ['battle of Nineveh', 1, { ch: 1, p: 'c01-p01' }]);
+  assert.throws(() => placedNames(book, [{ ...o, name: 'battle of Dara', event: true }], {}), /0 places, fewer than 1/);
+  assert.throws(() => overrideFor([{ name: 'x', qid: 'Q9', event: true }], 'x'), /"event" is a "placed" override's/);
 });
 
 // ---- A cast counts before the lake build (11 December 2026): an 'auto' record whose entity the lake lacks makes the

@@ -1,8 +1,8 @@
-On War: the cast — 823 names the lake does not know, seen at least once (Wikidata: 0 requests, 5962 answers from the cache)
-  resolved 401 into 345 records: 331 auto (fed to the lake), 14 review (fed once a human flips them); 334 unresolved; 88 skipped by the overrides
-  threshold 0.75; 441 overrides; era 1792–1815, names bound to 1832 (1832 for a name only a note uses)
+On War: the cast — 828 names the lake does not know, seen at least once (Wikidata: 1 requests, 0 answers from the cache)
+  resolved 406 into 350 records: 336 auto (fed to the lake), 14 review (fed once a human flips them); 334 unresolved; 88 skipped by the overrides
+  threshold 0.75; 446 overrides; era 1792–1815, names bound to 1832 (1832 for a name only a note uses)
 
-Auto: fed to the lake: 331
+Auto: fed to the lake: 336
   conf  qid        type         dates       name (mentions) + other forms                  label — description
   0.80  Q517       person       1769–1821   Buonaparte (169)                                Napoleon — French military leader, French Emperor 1804–1814 and again in 1815 (1769–1821)
   0.92  Q649       place                    Moscow (55)                                     Moscow — capital and most populous city of Russia
@@ -103,6 +103,7 @@ Auto: fed to the lake: 331
   0.62  Q935       person       1642–1727   Newton (3)                                      Isaac Newton — English mathematician and physicist (1642–1727)
   0.60  Q156373    person       1767–1847   Oudinot (3)                                     Nicolas Oudinot — Marshal of France (1767-1847)
   0.52  Q978018    place                    Schmotseifen (3)                                Pławna Górna — village of Poland
+  0.83  Q815175    battle       1796–1796   siege of Mantua (3)                             Siege of Mantua — 1797 siege during the War of the First Coalition
   0.74  Q46519     place                    South Germany (3)                               Southern Germany — geographic region in Germany
   0.75  Q1237299   place                    South of France (3)                             Southern France — region of France
   0.66  Q11812551  place                    Swabia (3)                                      Swabia — cultural, historic and linguistic region of Germany
@@ -178,6 +179,7 @@ Auto: fed to the lake: 331
   0.58  Q548466    place                    Aube (1)                                        Aube — river in France
   0.71  Q167600    place                    Auxerre (1)                                     Auxerre — prefecture and commune in Bourgogne-Franche-Comté, France
   0.41  Q1277480   person       1763–1839   Bassano (1)                                     Hugues-Bernard Maret, duc de Bassano — French statesman and journalist (1763-1839)
+  0.54  Q1612417   battle       1690–       battles at Fleurus (1)                          Battle of Fleurus — battle in the Nine Years' War between France and the Grand Alliance (1690)
   0.48  Q563424    person       1725–1819   Beaulieu (1)                                    Johann Peter Beaulieu — Walloon military officer (1725–1819)
   0.48  Q698430    person       1756–1845   Bellegarde (1)                                  Heinrich Joseph Johann von Bellegarde — Austrian marshal (1756-1845)
   0.51  Q78563     person       1804–1881   Benedek (1)                                     Ludwig von Benedek — Austrian marshall (1804-1881)
@@ -187,6 +189,7 @@ Auto: fed to the lake: 331
   0.58  Q525632    place                    Burg (1)                                        Burg — municipality in Saxony-Anhalt, Germany
   0.52  Q321192    person       1694–1767   Butturlin (1)                                   Alexander Buturlin — Russian general and courtier (1694-1767)
   0.71  Q181285    place                    Cambray (1)                                     Cambrai — commune in Nord, France
+  0.47  Q138417119 battle       1757–       capture of Schwednitz (1)                       Siege of Schweidnitz — 1757 siege
   0.52  Q310767    person       1753–1823   Carnot (1)                                      Lazare Carnot — French political, engineering and mathematical figure (1753–1823)
   0.60  Q1048      person       100 BC–44 BC Cesar (1)                                       Julius Caesar — Roman general and dictator
   0.42  Q642517    battle       1814–       Champ-Aubert (1)                                Battle of Champaubert — 1814 battle during the War of the Sixth Coalition
@@ -305,6 +308,8 @@ Auto: fed to the lake: 331
   0.46  Q70874     person       1684–1757   Schwerin (1)                                    Kurt Christoph Graf von Schwerin — German general
   0.77  Q233702    war          1744–1745   Second Silesian War (1)                         Second Silesian War — part of the War of the Austrian Succession
   0.40  Q2087497   person       1780–1873   Ségur (1)                                       Philippe Paul, comte de Ségur — French general and historian (1780-1873)
+  0.75  Q7510328   battle       1757–1757   siege of Prague (1)                             Siege of Prague — 1757 Siege of Prague during the Third Silesian War
+  0.50  Q815230    battle       1762–1762   siege of Schwednitz (1)                         Siege of Schweidnitz — 1762 siege
   0.48  Q992929    place                    Silberberg (1)                                  Srebrna Góra — village of Lower Silesian Voivodeship, Poland
   0.41  Q699849    war          1740–1763   Silesian War (1)                                Silesian Wars — three conflicts between the Kingdom of Prussia and the Austrian Habsburg Monarchy 
   0.74  Q207989    place                    Southern Italy (1)                              Southern Italy — macroregion of Italy

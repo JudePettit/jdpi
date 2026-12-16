@@ -1,8 +1,8 @@
-Manifesto of the Communist Party: the cast — 147 names the lake does not know, seen at least once (Wikidata: 0 requests, 1231 answers from the cache)
-  resolved 44 into 39 records: 37 auto (fed to the lake), 2 review (fed once a human flips them); 61 unresolved; 42 skipped by the overrides
-  threshold 0.75; 78 overrides; era 1847–1888, names bound to 1888 (1848 for a name only a note uses)
+Manifesto of the Communist Party: the cast — 148 names the lake does not know, seen at least once (Wikidata: 1 requests, 0 answers from the cache)
+  resolved 45 into 40 records: 38 auto (fed to the lake), 2 review (fed once a human flips them); 61 unresolved; 42 skipped by the overrides
+  threshold 0.75; 79 overrides; era 1847–1888, names bound to 1888 (1848 for a name only a note uses)
 
-Auto: fed to the lake: 37
+Auto: fed to the lake: 38
   conf  qid        type         dates       name (mentions) + other forms                  label — description
   0.83  Q46        place                    European (9) + Europe, Continent                Europe — terrestrial continent located in north-western Eurasia
   0.84  Q84        place        47–         London (6)                                      London — capital and largest city of England and the United Kingdom
@@ -33,6 +33,7 @@ Auto: fed to the lake: 37
   0.67  Q45662     person       1773–1859   Metternich (1)                                  Klemens von Metternich — Austrian diplomat, foreign minister and Chancellor (1773–1859)
   0.51  Q5702747   person       1818–1860   Miss Helen Macfarlane (1)                       Helen Macfarlane — Scottish Chartist Journalist and Marxist (1818–1860)
   0.57  Q313458    person       1818–1881   Morgan (1)                                      Lewis H. Morgan — American anthropologist (1818–1881)
+  0.56  Q671542    war          1848–1848   Parisian insurrection of June, 1848 (1)         June Days Uprising — June 1848 revolt in France
   0.65  Q19551496  person       1838–1911   Samuel Moore (1)                                Samuel Moore — translator
   0.71  Q5428      place                    Siberia (1)                                     Siberia — geographical region of Russia comprising North Asia
   0.56  Q124073    person       1773–1842   Sismondi (1)                                    Jean Charles Léonard de Sismondi — Swiss economist and historian (1773-1842)

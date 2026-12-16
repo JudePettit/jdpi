@@ -293,7 +293,9 @@ test('pictures: only the small picture, only near the page, each with its link t
     assert.deepEqual([...new Set(o.iiif)].sort(), figs.filter(f => f.src).map(f => f.data).sort(), 'only the pictures near the page were asked for');
     // A far one on request.
     const far = figs.find(f => !f.src);
-    await page.locator(`#img-${far.n}-0 [data-show], .bk-page[data-image="${far.n}"] [data-show]`).first().click();
+    // Pressed where it stands: a Playwright click scrolls to it first, the picture then comes near and loads by itself,
+    // and the button is gone before the press.
+    await page.evaluate(n => document.querySelector(`#img-${n}-0 [data-show], .bk-page[data-image="${n}"] [data-show]`).click(), far.n);
     await page.waitForFunction(n => document.querySelector(`.bk-page[data-image="${n}"] .bk-pic img[src]`), far.n, { timeout: 5000 });
     assert.ok(o.iiif.includes(far.data));
     assert.ok(o.iiif.every(u => /\/full\/600,\/0\/default\.jpg$/.test(u) && !u.includes('/full/max/')), 'never the full picture');

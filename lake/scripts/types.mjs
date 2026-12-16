@@ -146,6 +146,14 @@ export const TYPE_OVERRIDES = {
   Q924432: 'topic',
   // The Catalan Company is a company of soldiers and the Mamluks were soldiers; their classes read as events.
   Q1501196: 'organisation', Q947784: 'topic',
+  // Gibbon's second pass (16 December 2026): Livonia, the Rialto, Mount Sipylus, the Hercynian Forest, Dacia Aureliana, the
+  // Armenian Highlands, Elne, Cyrenaica, Magna Graecia; the Aracoeli, Ripaille, the Porta del Popolo; the diet of Roncaglia, the
+  // persecution at Lyons, the synods of Antioch, Vézelay; the Lombard League; the diocese of Dacia.
+  Q183464: 'place', Q1190585: 'place', Q532698: 'place', Q699675: 'place', Q1223485: 'place', Q211263: 'place', Q23073: 'place', Q165198: 'place', Q184313: 'place',
+  Q318660: 'site', Q964638: 'site', Q1760057: 'site',
+  Q479844: 'event', Q3295967: 'event', Q127686492: 'event', Q65120859: 'event',
+  Q623476: 'organisation',
+  Q2348363: 'polity',
   // Wikidata makes it a school of thought, as it does the Frankfurt School; it was a group of philosophers and
   // scientists ("former group of philosophers and scientists", its Wikidata description), so an organisation.
   Q208238: 'organisation',

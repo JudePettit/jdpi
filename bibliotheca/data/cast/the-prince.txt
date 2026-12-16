@@ -1,8 +1,8 @@
-The Prince: the cast — 133 names the lake does not know, seen at least twice (Wikidata: 0 requests, 1222 answers from the cache)
-  resolved 110 into 96 records: 76 auto (fed to the lake), 20 review (fed once a human flips them); 18 unresolved; 5 skipped by the overrides
-  threshold 0.75; 59 overrides; era 1494–1527, names bound to 1532 (1532 for a name only a note uses)
+The Prince: the cast — 135 names the lake does not know, seen at least twice (Wikidata: 1 requests, 1 answers from the cache)
+  resolved 112 into 98 records: 78 auto (fed to the lake), 20 review (fed once a human flips them); 18 unresolved; 5 skipped by the overrides
+  threshold 0.75; 61 overrides; era 1494–1527, names bound to 1532 (1532 for a name only a note uses)
 
-Auto: fed to the lake: 76
+Auto: fed to the lake: 78
   conf  qid        type         dates       name (mentions) + other forms                  label — description
   0.49  Q855303    organisation             Orsini (16)                                     House of Orsini — Italian noble family
   0.94  Q187998    person       1475–1507   Cesare Borgia (15) + Cesare, Duke Valentino, V  Cesare Borgia — Duke of Romagna and former Catholic cardinal
@@ -80,6 +80,8 @@ Auto: fed to the lake: 76
   0.68  Q2759      place                    Urbino (2)                                      Urbino — town in the Marche region of Italy
   0.53  Q2714004   person       1458–1502   Vitellozzo (2)                                  Vitellozzo Vitelli — Italian politician
   0.84  Q129772    person       430 BC–354 BC Xenophon (2)                                    Xenophon — Greek philosopher, historian, and soldier (c.430–355/354 BC)
+  0.79  Q1137980   battle       1512–       battle of Ravenna (1)                           Battle of Ravenna — 1512 battle
+  0.74  Q18358464  battle       311 BC–309 BC siege of Syracuse (1)                           Siege of Syracuse — 311-309 BCE military investment of Syracuse by the Carthaginians
 
 Review: not fed until a human flips them (overrides): 20
   conf  qid        type         dates       name (mentions) + other forms                  label — description
@@ -133,20 +135,20 @@ Book-only names: 21, names the lake does not get as aliases, since they would ta
   "Julius": 'Q80516', // Julius II
   "Francesco": 'Q310536', // Francesco I Sforza
   "Cyrus": 'Q8423', // Cyrus the Great (in the shelf)
-  "Maximinus": 'Q1777', // Maximinus Thrax
+  "Maximinus": 'Q1777', // Maximinus Thrax (in the shelf)
   "Antiochus": 'Q3365', // Antiochus III the Great (in the shelf)
   "Ferdinand": 'Q12860', // Ferdinand II of Aragon
-  "Scipio": 'Q2253', // Scipio Africanus
-  "Antoninus": 'Q1446', // Caracalla
+  "Scipio": 'Q2253', // Scipio Africanus (in the shelf)
+  "Antoninus": 'Q1446', // Caracalla (in the shelf)
+  "Caesar": 'Q1048', // Julius Caesar (in the shelf)
   "Pandolfo": 'Q432036', // Pandolfo Petrucci
-  "Julian": 'Q1440', // Didius Julianus
+  "Julian": 'Q1440', // Didius Julianus (in the shelf)
   "Ascanio": 'Q561411', // Ascanio Sforza
   "Braccio": 'Q896536', // Braccio da Montone (in the shelf)
   "San Giorgio": 'Q966188', // Raffaele Riario (in the shelf)
   "Vitellozzo": 'Q2714004', // Vitellozzo Vitelli
-  None proposed for 2, whose bare form the book uses for others too (the overrides' "shelf": false):
+  None proposed for 1, whose bare form the book uses for others too (the overrides' "shelf": false):
     "Charles" (Q134452 Charles VIII of France): Charles VIII of France, as a rule; but the bare name is also Charles VII (“Charles the Seventh” and “the ordinance of Charles”, chapter XIII) and Charles the Bold (a note to chapter XXIII), so no shelf decision gives it to him
-    "Caesar" (Q1048 Julius Caesar): Julius Caesar (chapters XIV and XVI); the "title of Caesar" of chapter XIX is the title his name became, so no shelf decision gives the bare name to him
 
 Skipped by the overrides: 5
   "Rouen" (5) → Q30974 Rouen: the Cardinal of Rouen, Georges d’Amboise, every time (chapters III and VII), not the city: a book-only sense for a shelf decision

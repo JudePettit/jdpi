@@ -1,8 +1,8 @@
-The History of the Peloponnesian War: the cast — 773 names the lake does not know, seen at least twice
-  resolved 371 into 358 records: 332 auto (fed to the lake), 26 review (fed once a human flips them); 302 unresolved; 100 skipped by the overrides
-  threshold 0.75; 472 overrides; era 431 BC–411 BC, names bound to 400 BC (400 BC for a name only a note uses)
+The History of the Peloponnesian War: the cast — 776 names the lake does not know, seen at least twice (Wikidata: 1 requests, 0 answers from the cache)
+  resolved 374 into 361 records: 335 auto (fed to the lake), 26 review (fed once a human flips them); 302 unresolved; 100 skipped by the overrides
+  threshold 0.75; 475 overrides; era 431 BC–411 BC, names bound to 400 BC (400 BC for a name only a note uses)
 
-Auto: fed to the lake: 332
+Auto: fed to the lake: 335
   conf  qid        type         dates       name (mentions) + other forms                  label — description
   0.93  Q187982    person       450 BC–404 BC Alcibiades (112)                                Alcibiades — Athenian statesman
   0.95  Q311742    person       500 BC–422 BC Brasidas (105)                                  Brasidas — 5th century BC Spartan general
@@ -336,6 +336,9 @@ Auto: fed to the lake: 332
   0.69  Q15961462  place                    Tripodiscus (2)                                 Tripodiscus — ancient town of the Megarid, Greece
   0.66  Q111217589 place                    Trogilus (2)                                    Trogilus — ancient coastal settlement near Syracuse in Sicily
   0.39  Q206730    place                    Tyrrhenia (2)                                   Etruria — region of Central Italy
+  0.54  Q951932    battle       433 BC–     battle at Corcyra (1)                           Battle of Sybota — 433 BCE battle during the Peloponnesian War
+  0.53  Q975376    battle       457 BC–     battle at Oenophyta (1)                         Battle of Oenophyta — 456 BCE battle
+  0.56  Q1424844   battle       424 BC–     defeat at Delium (1)                            Battle of Delium — 424 BCE battle
 
 Review: not fed until a human flips them (overrides): 26
   conf  qid        type         dates       name (mentions) + other forms                  label — description

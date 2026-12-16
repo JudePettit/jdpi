@@ -1,33 +1,33 @@
-The History of the Decline and Fall of the Roman Empire, Volume V: the cast — 1878 names the lake does not know, seen at least twice (Wikidata: 0 requests, 14905 answers from the cache)
-  resolved 1191 into 1049 records: 1046 auto (fed to the lake), 3 review (fed once a human flips them); 388 unresolved; 299 skipped by the overrides
-  threshold 0.75; 1938 overrides; era 570–1099, names bound to 1788 (1788 for a name only a note uses)
+The History of the Decline and Fall of the Roman Empire, Volume V: the cast — 1937 names the lake does not know, seen at least twice (Wikidata: 0 requests, 15059 answers from the cache)
+  resolved 1255 into 1113 records: 1109 auto (fed to the lake), 4 review (fed once a human flips them); 385 unresolved; 297 skipped by the overrides
+  threshold 0.75; 2002 overrides; era 570–1099, names bound to 1788 (1788 for a name only a note uses)
 
-Auto: fed to the lake: 1046
+Auto: fed to the lake: 1109
   conf  qid        type         dates       name (mentions) + other forms                  label — description
   0.71  Q9458      person       571–632     Mahomet (295) + Mohammed                        Muhammad — Arabian political leader and the founder of Islam (c. 570–632)
-  0.88  Q16869     place        330–1922    Constantinople (169)                            Constantinople — capital of the Eastern Roman, Latin and Ottoman Empires, currently Istanbul, Turk
-  0.86  Q5806      place                    Mecca (130)                                     Mecca — Saudi Arabian city and capital of the Makkah province
+  0.88  Q16869     place        330–1922    Constantinople (159)                            Constantinople — capital of the Eastern Roman, Latin and Ottoman Empires, currently Istanbul, Turk
   0.94  Q311462    person       1273–1331   Abulfeda (128) + Abulfed                        Abulfeda — geographer and leader (1273–1331)
   0.97  Q428       work         631–        Koran (124) + Alcoran                           Qur’an — foundational Islamic religious text
-  0.73  Q13415123  place                    Syria (107)                                     Syria — area located east of the Mediterranean sea
+  0.86  Q5806      place                    Mecca (124)                                     Mecca — Saudi Arabian city and capital of the Makkah province
   0.92  Q46        place                    Europe (105)                                    Europe — terrestrial continent located in north-western Eurasia
+  0.73  Q13415123  place                    Syria (103)                                     Syria — area located east of the Mediterranean sea
   0.63  Q471529    person       1672–1750   Muratori (93)                                   Ludovico Antonio Muratori — Italian priest, writer, librarian, historian and diplomat
   0.91  Q302       person       7 BC–30     Christ (88) + Son of God, Messiah               Jesus Christ — central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)
-  0.94  Q35484     place        900 BC–     Medina (87) + Yathreb                           Medina — city in Medina Province, Saudi Arabia
   0.54  Q12837     place                    Spain (87)                                      Iberian Peninsula — peninsula located in the extreme southwest of Europe
+  0.94  Q35484     place        900 BC–     Medina (86) + Yathreb                           Medina — city in Medina Province, Saudi Arabia
   0.83  Q8413      person       272–337     Constantine (80)                                Constantine the Great — Roman emperor from 306 to 337 and first to convert to Christianity (272–33
-  0.91  Q1218      place        4000 BC–    Jerusalem (80)                                  Jerusalem — city in the Middle East, holy to the three Abrahamic religions
   0.93  Q203792    person       1016–1085   Robert (80) + Guiscard, Robert Guiscard, Wisca  Robert Guiscard — Duke of Apulia and Calabria
   0.70  Q39619     person       599–661     Ali (78)                                        Alī ibn Abī Ṭālib — 4th Rashidun Caliph (r. 656–661) and first Shia Imam
   0.74  Q31945     place                    Arabia (77)                                     Arabian Peninsula — peninsula in Western Asia
+  0.91  Q1218      place        4000 BC–    Jerusalem (75)                                  Jerusalem — city in the Middle East, holy to the three Abrahamic religions
   0.96  Q3766      place        2000 BC–    Damascus (69)                                   Damascus — capital and largest city of Syria
-  0.86  Q8467      person       583–644     Omar (69)                                       Umar ibn Al-Khattāb — second Rashidun Caliph from 634 to 644
+  0.86  Q8467      person       583–644     Omar (68)                                       Umar ibn Al-Khattāb — second Rashidun Caliph from 634 to 644
   0.71  Q4951156   place                    Sicily (68)                                     Sicily — Italian island in the Mediterranean Sea
   0.79  Q48        place                    Asia (66)                                       Asia — part of terrestrial continent, mainly in the northeastern quadrant
-  0.92  Q15        place                    Africa (61)                                     Africa — continent
-  0.88  Q200441    place        300 BC–1268 Antioch (61)                                    Antioch — ancient Greek city in southern Turkey
+  0.88  Q200441    place        300 BC–1268 Antioch (60)                                    Antioch — ancient Greek city in southern Turkey
   0.66  Q41618     person       866–912     Leo (59)                                        Leo VI the Wise — Byzantine Emperor
   0.71  Q380295    person       1226–1286   Abulpharagius (57) + Abulpharag                 Bar Hebraeus — Primate of Syriac Orthodox Church of Antioch (1226–1286)
+  0.92  Q15        place                    Africa (57)                                     Africa — continent
   0.84  Q311845    person       1050–1115   Peter (57) + Peter the Hermit                   Peter the Hermit — 11th century French Christian priest and key figure during the First Crusade
   0.70  Q442240    person       1610–1688   Ducange (56)                                    Charles du Fresne, sieur du Cange — French philologist (1610–1688)
   0.57  Q13522418  person       1670–1740   Gagnier (56)                                    John Gagnier — French orientalist (c.1670–1740)
@@ -60,10 +60,10 @@ Auto: fed to the lake: 1046
   0.56  Q423552    person       650–656     Abdallah (31)                                   Abd Allah ibn Sa'ad — Arab governor of Egypt from 646 to 656
   0.78  Q317900    person       1538–1607   Baronius (31)                                   Caesar Baronius — Italian cardinal and ecclesiastical historian (1538–1607)
   0.86  Q220806    person       1054–1111   Bohemond (30)                                   Bohemond I of Antioch — Prince of Taranto and Prince of Antioch
-  0.91  Q41852     person       575–641     Heraclius (30)                                  Heraclius — Byzantine emperor from 610 to 641
   0.88  Q68112     person       1716–1774   Reiske (30)                                     Johann Jacob Reiske — German scholar (1716-1774)
   0.66  Q193901    person       1095–1154   Roger (30)                                      Roger II of Sicily — King of Sicily from 1130 to 1154
   0.71  Q124040687 null         1697–       Bibliotheque Orientale (29)                     Bibliothèque orientale — work by Barthélemy d'Herbelot
+  0.91  Q41852     person       575–641     Heraclius (29)                                  Heraclius — Byzantine emperor from 610 to 641
   0.92  Q3392      place                    Nile (29)                                       Nile — major river in northeastern Africa
   0.89  Q87        polity       331 BC–     Alexandria (28)                                 Alexandria — port city on the Mediterranean coast of Egypt
   0.92  Q1286      place                    Alps (28)                                       Alps — major mountain range system in central Europe
@@ -82,7 +82,6 @@ Auto: fed to the lake: 1046
   0.92  Q584       place                    Rhine (25)                                      Rhine — river in Western Europe to the North Sea
   0.83  Q1083      place                    Salerno (25)                                    Salerno — Italian city and commune of Campania
   0.75  Q618986    person       1100–1100   Malaterra (24) + Jeffrey Malaterra, Galfrid Ma  Goffredo Malaterra — 11th-century monk and historian
-  0.77  Q739037    place                    Nicaea (24)                                     Nicaea — ancient city of Bithynia in modern-day Turkey
   0.79  Q57420     person       1733–1815   Niebuhr (24)                                    Carsten Niebuhr — German mathematician, botanist, cartographer and explorer in Danish service (173
   0.65  Q299612    person       1041–1105   Raymond (24) + Count Raymond, Raymond of Tholo  Raymond IV, Count of Toulouse — Count of Toulouse (1094-1105) and Count of Tripoli (1102-1105)
   0.91  Q35591     place                    Tigris (24)                                     Tigris — river flowing from Turkey through Iraq and Syria
@@ -97,6 +96,7 @@ Auto: fed to the lake: 1046
   0.86  Q3301      person       688–741     Charles (20) + Charles Martel                   Charles Martel — Frankish military and political leader (c. 688–741)
   0.77  Q5818      place                    Cordova (20) + Corduba                          Córdoba — municipality in the province of Córdoba, Spain
   0.67  Q186234    place                    Cufa (20)                                       Kufa — city in Iraq
+  0.77  Q739037    place                    Nicaea (20)                                     Nicaea — ancient city of Bithynia in modern-day Turkey
   0.85  Q51720     person       1072–1112   Tancred (20)                                    Tancred, Prince of Galilee — Italo-Norman leader of the First Crusade (1075-1112)
   0.99  Q41183     place        5000 BC–    Aleppo (19)                                     Aleppo — city in Aleppo Governorate, Syria
   0.95  Q200193    person       1029–1072   Alp Arslan (19)                                 Alp Arslan — second sultan of the Seljuk Empire (1063–1072)
@@ -121,7 +121,6 @@ Auto: fed to the lake: 1046
   0.74  Q230497    person       670–720     Tarik (18)                                      Tariq ibn Ziyad — 8th-century Muslim general
   0.92  Q9181      person                   Abraham (17)                                    Abraham — foundational legendary figure among adherents of the eponymous Abrahamic religions
   0.74  Q747731    person       581–639     Abu Obeidah (17)                                Abu Ubaidah ibn al-Jarrah — companion of Muhammad and military leader (583–639)
-  0.83  Q80563     place                    Amalphi (17) + Amalfi                           Amalfi — Italian comune
   0.65  Q125984    person       –879        Anastasius (17)                                 Anastasius Bibliothecarius — antipope and chief archivist of the Catholic church
   0.77  Q13437     place                    Beneventum (17) + Benevento                     Benevento — Italian comune
   0.80  Q40855     place                    Borysthenes (17) + Dnieper                      Dnieper — river in Eastern Europe
@@ -135,9 +134,10 @@ Auto: fed to the lake: 1046
   0.82  Q13364     place                    Ravenna (17)                                    Ravenna — city in northern Italy
   0.89  Q641       polity       421–        Venice (17) + Venetia                           Venice — capital city of Veneto, Italy
   0.86  Q8409      person       356 BC–323 BC Alexander (16)                                  Alexander the Great — king of Macedonia and conqueror of Achaemenid Persia (356–323 BC)
+  0.83  Q80563     place                    Amalphi (16) + Amalfi                           Amalfi — Italian comune
+  0.89  Q211263    place                    Armenian Highlands (16)                         Armenian Highlands — highland area in western Asia south of the Caucasus
   0.88  Q166       place                    Black Sea (16) + Euxine, Euxine Sea             Black Sea — sea between Europe and Asia
   0.66  Q212732    person       570–628     Chosroes (16)                                   Khosrow II — The 24th Sassanid emperor (590–628)
-  0.60  Q83285     place                    Durazzo (16) + Dyrrachium                       Durrës — city in Albania
   0.93  Q131301    place        2000 BC–    Emesa (16) + Hems                               Homs — city in western Syria
   0.63  Q1378989   person       877–940     Eutychius (16)                                  Eutychius of Alexandria — Melkite Patriarch of Alexander (877-940) (r. 933-940)
   0.72  Q3093558   person       1726–1806   Gaillard (16)                                   Gabriel-Henri Gaillard — French historian
@@ -150,18 +150,19 @@ Auto: fed to the lake: 1046
   0.79  Q5836      place                    Toledo (16)                                     Toledo — municipality in central Spain
   0.82  Q293599    person       568–653     Abbas (15)                                      Abbas ibn Abd al-Muttalib — Paternal uncle of Muhammad (c.565–c.653)
   0.64  Q2867198   work         1300–       Assise of Jerusalem (15) + Assises de Jerusale  Assizes of Jerusalem — collection of medieval laws
-  0.90  Q5684      polity       1894 BC–1   Babylon (15)                                    Babylon — capital city of Babylonia and an archaeological site in modern-day Iraq
   0.82  Q3519      place                    Bari (15)                                       Bari — Italian city, capital of the Apulia region
   0.85  Q35958     place                    Bosphorus (15) + Thracian Bosphorus             Bosporus Strait — narrow strait in northwestern Turkey
   0.57  Q3022657   person       1721–1783   Cardonne (15)                                   Denis Dominique Cardonne — French orientalist
   0.51  Q2352322   place                    Chorasan (15)                                   Khorasan — historical region in Asia consisting of western/northern Afghanistan, northeastern Iran
   0.55  Q553241    person       –497        Hashem (15)                                     Hashim ibn 'Abd Manaf — great-grandfather of Muhammad (c. 464–497)
-  0.97  Q5715      place        3100 BC–    Memphis (15)                                    Memphis — ancient capital of Egypt
   0.86  Q8493      place                    Oxus (15)                                       Amu Darya — major river in Central Asia
   0.59  Q5941597   person       1648–1724   Prideaux (15)                                   Humphrey Prideaux — British clergyman; dean of Norwich
+  0.90  Q5684      polity       1894 BC–1   Babylon (14)                                    Babylon — capital city of Babylonia and an archaeological site in modern-day Iraq
   0.86  Q6343      polity       801 BC–146 BC Carthage (14)                                   Carthage — historical city in Tunisia
   0.76  Q470689    person       1143–1185   Cinnamus (14)                                   John Kinnamos — Byzantine historian
+  0.59  Q83285     place                    Durazzo (14) + Dyrrachium                       Durrës — city in Albania
   0.67  Q182914    person       625–669     Hassan (14)                                     Hasan ibn Ali — 5th Rashidun Caliph (r. 661) and second Shia Imam
+  0.97  Q5715      place        3100 BC–    Memphis (14)                                    Memphis — ancient capital of Egypt
   0.58  Q16650110  person       1707–1749   Otter (14)                                      Johan Otter — Swedish orientalist
   0.81  Q78967     place                    Peloponnesus (14)                               Peloponnese — large peninsula and geographic region in southern Greece
   0.58  Q3525561   person       1694–1751   Shaw (14)                                       Thomas Shaw — British cleric and traveller; (1694-1751)
@@ -238,6 +239,7 @@ Auto: fed to the lake: 1046
   0.94  Q34408     person       545–570     Abd Allah ibn Abd al-Muttalib (9)               Abd Allah ibn Abd al-Muttalib — father of Muhammad (c. 546–566)
   0.86  Q19279     place                    Aversa (9)                                      Aversa — Italian comune
   0.63  Q51717     person       1058–1118   Baldwin (9) + Count Baldwin                     Baldwin I of Jerusalem — King of Jerusalem from 1100 to 1118
+  0.70  Q608155    person       1659–1738   Beausobre (9)                                   Isaac de Beausobre — French churchman
   0.66  Q188411    person       1090–1153   Bernard (9)                                     Bernard of Clairvaux — Burgundian saint, abbot and theologian (1090–1153)
   0.70  Q273874    polity       934–1062    Bowides (9)                                     Buyid dynasty — Iranian dynasty ruling of central and western Iran (934–1062)
   0.89  Q171241    person       90 BC–20 BC Diodorus Siculus (9) + Diodor                   Diodorus Siculus — 1st-century BC Greek historian
@@ -255,7 +257,6 @@ Auto: fed to the lake: 1046
   0.91  Q845909    polity       800 BC–400 BC Scythia (9)                                     Scythia — multinational region of Central Eurasia in the classical era
   0.71  Q1058572   person       942–972     Swatoslaus (9)                                  Sviatoslav I of Kiev — Prince of Kiev
   0.86  Q134287    place                    Tarsus (9)                                      Tarsus — district and town in Mersin, Turkey
-  0.72  Q182640    place        501–        Tayef (9)                                       Ta'if — city in Saudi Arabia
   0.78  Q230001    person       815–867     Theodora (9)                                    Theodora — 9th-century Byzantine empress, wife of Theophilos
   0.62  Q956547    person       1620–1692   Thevenot (9)                                    Melchisédech Thévenot — French scientist (1620–1692)
   0.63  Q7880      place                    Tholouse (9) + Thoulouse                        Toulouse — French commune and city in Haute-Garonne, Occitania
@@ -264,7 +265,6 @@ Auto: fed to the lake: 1046
   0.69  Q423772    person       622–683     Akbah (8)                                       Uqba ibn Nafi — Arab Muslim general (died 683)
   0.66  Q285255    person       747–823     Al Wakidi (8) + Wakidi                          Al-Waqidi — Muslim historian and biographer of Muhammad (c.747-823)
   0.83  Q174270    place                    Amorium (8)                                     Amorium — ancient city, today in Turkey
-  0.69  Q608155    person       1659–1738   Beausobre (8)                                   Isaac de Beausobre — French churchman
   0.62  Q319242    place        13 BC–1265  Caesarea (8)                                    Caesarea Maritima — ancient Levantine city
   0.55  Q2336046   work                     Ceremoniale (8)                                 De Ceremoniis — essay by Konstantinos VII
   0.93  Q620864    place        –1375       Cilicia (8)                                     Cilicia — ancient region of Asia Minor
@@ -290,8 +290,6 @@ Auto: fed to the lake: 1046
   0.69  Q2144747   null                     Sabians (8) + Sabianism                         Sabians — mysterious religious group mentioned in the Quran
   0.81  Q8717      place                    Seville (8)                                     Seville — municipality of Andalusia, Spain
   0.86  Q17151     place        315 BC–     Thessalonica (8)                                Thessaloniki — city in Macedonia, Greece
-  0.85  Q183324    place                    Transoxiana (8)                                 Transoxiana — Ancient name used for the portion of Central Asia
-  0.63  Q168954    place                    Tripoli of Syria (8)                            Tripoli — city in northern Lebanon
   0.94  Q82070     polity       2750 BC–    Tyre (8)                                        Tyre — city in the South Governorate of Lebanon, also an ancient Phoenician city and the legendary
   0.69  Q345524    person       1080–1140   William of Malmsbury (8)                        William of Malmesbury — English monk and chronicler (c.1095 – c.1143)
   0.91  Q220228    person       650–732     Abd al-Rahman al-Ghafiqi (7)                    Abd al-Rahman al-Ghafiqi — Muslim general
@@ -308,6 +306,7 @@ Auto: fed to the lake: 1046
   0.94  Q180123    person       605–633     Fatima (7)                                      Fatima — daughter of Muhammad (c. 605–632)
   0.64  Q3319050   person       1560–1620   Ferishta (7)                                    Mohammed Qacim Ferichta — Persian court historian (1570–1620)
   0.66  Q720       person       1162–1227   Gengiscan (7) + Genghizcan, Zingis              Genghis Khan — founder and first khan of the Mongol Empire (1162–1227)
+  0.63  Q84755     person       1723–1801   George Pray (7)                                 György Pray — Hungarian Abbot and historian (1723-1801)
   0.88  Q122248    person                   Hercules (7)                                    Heracles — divine hero in Greek mythology, son of Zeus and Alcmene
   0.56  Q641882    person       1636–1703   Hyde (7)                                        Thomas Hyde — British orientalist (1636-1703)
   0.83  Q7348      place                    Indus (7)                                       Indus River — river in Asia
@@ -324,7 +323,9 @@ Auto: fed to the lake: 1046
   0.63  Q562428    person       1170–1247   Roderic of Toledo (7) + Roderic Ximenes         Rodrigo Jiménez de Rada — Castilian historian and bishop (1170-1247)
   0.61  Q192264    person       863–927     Simeon (7)                                      Simeon I of Bulgaria — Bulgarian Tsar who ruled from 893 to 927
   0.50  Q483654    null         601–        Sonnites (7) + Sonnite                          Sunni Islam — Largest branch of Islam
+  0.70  Q182640    place        501–        Tayef (7)                                       Ta'if — city in Saudi Arabia
   0.51  Q1236376   person       700–743     Theodemir (7)                                   Theudimer — 8th century Spanish Visigothic ruler
+  0.63  Q168954    place                    Tripoli of Syria (7)                            Tripoli — city in northern Lebanon
   0.87  Q3572      place                    Tunis (7)                                       Tunis — capital of Tunisia
   0.87  Q626       place                    Volga (7)                                       Volga — river in Russia; the longest river in Europe
   0.80  Q12303     place                    Xeres (7)                                       Jerez de la Frontera — municipality and city in the Province of Cádiz, Spain
@@ -372,8 +373,8 @@ Auto: fed to the lake: 1046
   0.69  Q11812551  place                    Swabia (6)                                      Swabia — cultural, historic and linguistic region of Germany
   0.68  Q2413284   person       1743–1803   Swinburne (6)                                   Henry Swinburne — British travel writer (1743–1803)
   0.60  Q168962    person       1544–1595   Tasso (6)                                       Torquato Tasso — Italian poet (1544–1595)
-  0.60  Q46696     person       347–395     Theodosius (6)                                  Theodosius I — Roman emperor from 379 to 395
   0.91  Q1425      person       53–117      Trajan (6)                                      Trajan — 13th Roman Emperor (98–117)
+  0.84  Q183324    place                    Transoxiana (6)                                 Transoxiana — Ancient name used for the portion of Central Asia
   0.72  Q45301     place                    Trebizond (6)                                   Trabzon — city in Turkey
   0.92  Q298403    person       681–720     Umar II (6)                                     Umar II — Umayyad caliph from 717 to 720
   0.52  Q5361      person       1150–1210   Villehardouin (6)                               Geoffrey of Villehardouin — knight and historian
@@ -390,9 +391,7 @@ Auto: fed to the lake: 1046
   0.90  Q3415      place        387 BC–     Ancona (5)                                      Ancona — Italian city in the Marches region
   0.49  Q123559    null         711–1492    Andalusia (5)                                   al-Andalus — Muslim-ruled territories of the Iberian Peninsula (711–1492), encompassing various Is
   0.58  Q122803    place                    Arzeroum (5) + Theodosiopolis                   Erzurum — city in Turkey
-  0.88  Q60956     place        950 BC–1270 Ascalon (5)                                     Ashkelon — city in Israel
   0.66  Q312504    person       –756        Astolphus (5)                                   Aistulf — King of the Lombards
-  0.80  Q2421968   place                    Babylon Fortress (5)                            Babylon Fortress — Fortification located in Coptic Cairo, Egypt
   0.90  Q4577      work         500 BC–     Book of Job (5)                                 Book of Job — book of the Bible
   0.67  Q836844    battle       636–636     Cadesia (5)                                     Battle of al-Qadisiyyah — 636 AD battle between the Sasanian Empire and the Rashidun Caliphate
   0.67  Q34925     null                     Capitol (5)                                     Capitoline Hill — one of the seven hills of Rome, Italy
@@ -403,6 +402,7 @@ Auto: fed to the lake: 1046
   0.86  Q2967359   person       900–872     Chrysocheir (5)                                 Chrysocheir — Leader of the Paulician state
   0.61  Q82339     person       466–511     Clovis (5)                                      Clovis I — first king of the Franks (c. 466-511)
   0.78  Q365       place                    Cologne (5)                                     Cologne — most populous city in North Rhine-Westphalia, Germany
+  0.69  Q49964     null         1095–       council of Clermont (5)                         Council of Clermont — mixed synod of ecclesiastics and laymen of the Catholic Church in 1095
   0.85  Q192541    place        120 BC–637  Ctesiphon (5) + Madayn                          Ctesiphon — capital of the Iranian empire in the Parthian and Sasanian eras in present Iraq
   0.76  Q598142    person       1050–1105   Daimbert (5)                                    Dagobert of Pisa — Roman Catholic archbishop
   0.73  Q528042    place                    Dalmatia (5)                                    Dalmatia — historical and cultural Croatian region
@@ -444,7 +444,6 @@ Auto: fed to the lake: 1046
   0.68  Q488278    battle       625–        Ohud (5)                                        Battle of Uhud — early Islamic battle
   0.66  Q188871    place                    Orontes (5)                                     Orontes River — river in Western Asia
   0.79  Q52174     place                    Otranto (5)                                     Otranto — Italian comune
-  0.87  Q435942    person       1109–1158   Otto of Freising (5)                            Otto of Freising — Austrian medieval chronicler (1112 ca. – 1158)
   0.85  Q34675     place                    Persian Gulf (5)                                Persian Gulf — extension of the Indian Ocean
   0.77  Q459       place                    Philippopolis (5)                               Plovdiv — city in Plovdiv municipality, Plovdiv oblast, Bulgaria
   0.87  Q545024    person       1586–1652   Pietro della Valle (5)                          Pietro Della Valle — Italian explorer and composer (1586-1652)
@@ -459,9 +458,9 @@ Auto: fed to the lake: 1046
   0.67  Q486181    organisation 819–999     Samanides (5)                                   Samanid dynasty — Iranian dynasty ruling Khorasan and Transoxiana (819–999)
   0.46  Q1898561   person       1260–1338   Sanut (5)                                       Marino Sanuto the Elder — Greek nobleman; Duke of the Archipelago
   0.67  Q312330    person       1040–1110   Scylitzes (5)                                   John Skylitzes — Greek historian (early 1040s – after 1101)
-  0.91  Q187201    organisation 787–787     Second Council of Nicaea (5)                    Second Council of Nicaea — ecumenical council of the Eastern Orthodox Church and the Catholic Chur
   0.68  Q3708255   polity       1000–1308   Seljukides (5)                                  Seljuk dynasty — Oghuz Turk Sunni Muslim dynasty that gradually became a Persianate society
   0.71  Q16879570  person                   Sesostris (5)                                   Sesostris — king of ancient Egypt, per Herodotus
+  0.71  Q815105    battle       641–641     siege of Alexandria (5)                         Siege of Alexandria — 641 siege
   0.83  Q20571     place                    Spoleto (5)                                     Spoleto — comune in Umbria, Italy
   0.75  Q48438     person       275–303     St. George (5)                                  Saint George — Christian saint and martyr (died 303)
   0.91  Q177903    person       969–1038    Stephen I of Hungary (5)                        Stephen I of Hungary — 11th-century king of Hungary and saint
@@ -473,6 +472,7 @@ Auto: fed to the lake: 1046
   0.65  Q145030    person       1605–1689   Tavernier (5)                                   Jean-Baptiste Tavernier — French writer
   0.59  Q743587    place                    Tephrice (5)                                    Divriği — district in Sivas, Turkey
   0.70  Q11225429  polity       2000 BC–    Thebes (5)                                      Thebes — ancient Greek city-state
+  0.59  Q46696     person       347–395     Theodosius (5)                                  Theodosius I — Roman emperor from 379 to 395
   0.72  Q47652     null                     Venus (5)                                       Venus — Roman goddess of love, sexuality, procreation and pleasure
   0.88  Q1741      polity       100 BC–     Vienna (5)                                      Vienna — capital of and state in Austria
   0.59  Q654608    person       1160–1240   Vitriaco (5) + James de Vitry                   Jacques de Vitry — French theologian, historian, priest and philosopher (died 1240)
@@ -483,13 +483,13 @@ Auto: fed to the lake: 1046
   0.63  Q391216    person       208 BC–     Agatharcides (4)                                Agatharchides — Ptolemaic Greek servant and secretary, remembered as a historian and geographer
   0.66  Q207600    polity       800–909     Aglabites (4)                                   Aghlabids — dynasty
   0.55  Q506632    person       912–954     Alberic (4)                                     Alberic II of Spoleto — ruler of Rome from 932 to 954 (911-954)
-  0.56  Q41830     person       1118–1185   Andronicus (4)                                  Andronikos I Komnenos — Byzantine emperor (1118–1185)
   0.87  Q2042216   person       963–1011    Anna Porphyrogenita (4)                         Anna Porphyrogenita — Byzantine princess
   0.61  Q1226261   work         1588–       Annals of Baronius (4)                          Annales Ecclesiastici — history of the first 12 centuries of the Christian Church by Caesar Baroni
   0.51  Q804774    person       1050–1130   Archbishop Baldric (4) + Baldric                Baldric of Dol — Breton bishop and writer
   0.85  Q928438    person       1000–1068   Argyrus (4)                                     Argyrus — Byzantine general
   0.81  Q210207    person       845–907     Arpad (4)                                       Árpád — Grand Prince of the Hungarians
   0.67  Q199442    polity       1035–1707   Arragon (4)                                     Kingdom of Aragon — medieval and early modern state in the Iberian Peninsula (1035-1707)
+  0.79  Q2421968   place                    Babylon Fortress (4)                            Babylon Fortress — Fortification located in Coptic Cairo, Egypt
   0.67  Q1091050   person       1675–1743   Banduri (4)                                     Anselmo Banduri — Ragusan archaeologist and numismatologist (1675-1743)
   0.73  Q28227     place                    Barbary (4)                                     Maghreb — part of North Africa
   0.44  Q810134    null         888–        Basilics (4)                                    Basilika — collection of laws completed c. 892 CE in Byzantine Constantinople
@@ -497,6 +497,7 @@ Auto: fed to the lake: 1046
   0.77  Q3711      place                    Belgrade (4)                                    Belgrade — capital and largest city of Serbia
   0.86  Q318820    person       1130–1174   Benjamin of Tudela (4)                          Benjamin of Tudela — Jewish explorer and writer
   0.62  Q11762604  person       1651–1725   Beretti (4)                                     Lorenzo Verzuso Beretti Landi
+  0.55  Q108306726 person       1150–1250   Bernard Thesaurarius (4)                        Bernard le Trésorier
   0.88  Q373189    polity       322 BC–74 BC Bithynia (4)                                    Bithynia — ancient region of Asia Minor
   0.80  Q1035338   person       1658–1722   Boulainvilliers (4)                             Henri de Boulainvilliers — French historian, writer and noble
   0.64  Q81997     place                    Boulogne (4)                                    Boulogne-sur-Mer — French commune in Pas-de-Calais, Hauts-de-France
@@ -514,7 +515,6 @@ Auto: fed to the lake: 1046
   0.58  Q295157    person       714–        Childeric (4)                                   Childeric III — King of Francia
   0.68  Q302990    person       1350–1401   Codinus (4)                                     George Kodinos — Byzantine historian and writer (floruit 1453)
   0.79  Q83066     person       1070–1116   Coloman (4)                                     Coloman — king of Hungary (1095-1116)
-  0.83  Q3834      place                    Constance (4)                                   Constance — city in Germany
   0.71  Q170335    person       1154–1198   Constantia (4)                                  Costanza I of Sicily — Queen of Sicily
   0.63  Q41635     person       718–775     Constantine Copronymus (4) + Copronymus         Konstantinos V — emperor of Byzantium
   0.80  Q30594     person       1000–1055   Constantine Monomachus (4)                      Konstantinos IX Monomachos — Byzantine emperor (1000-1055)
@@ -523,7 +523,6 @@ Auto: fed to the lake: 1046
   0.44  Q185072    place                    Curland (4)                                     Courland — historical and cultural region of Latvia
   0.90  Q1353      place        500 BC–     Delhi (4)                                       Delhi — megacity and union territory of India
   0.81  Q117253    person       384 BC–322 BC Demosthenes (4)                                 Demosthenes — classical Athenian statesman and orator (384–322 BC)
-  0.65  Q1250866   place                    Dorylaeum (4)                                   Dorylaeum — ancient city of Phrygia in modern-day Turkey
   0.52  Q3261837   person       1657–1719   Dupin (4)                                       Louis Ellies Dupin — French historian and theologian
   0.85  Q749487    person       900–890     Erchempert (4)                                  Erchempert — monk, historian, and Latin poet, form Langobardia Minor
   0.55  Q453465    person       1115–1195   Eustathius (4)                                  Eustathius of Thessalonica — 12th-century Byzantine scholar and bishop
@@ -533,9 +532,9 @@ Auto: fed to the lake: 1046
   0.57  Q2300090   battle       630–        Honain (4)                                      Battle of Hunayn — conflict between the early Muslims and Bedouins (630 AD)
   0.86  Q6197      person       65 BC–8 BC  Horace (4)                                      Horace — Roman lyric poet (65–8 BC)
   0.55  Q982697    person       1010–1057   Humphrey (4)                                    Humphrey of Hauteville — Norman count
-  0.56  Q37135     person       1155–1204   Isaac (4)                                       Isaac II Angelos — Byzantine emperor (1155-1204)
   0.59  Q2083483   person       638–645     Jabalah (4)                                     Jabalah ibn al-Aiham — Ruler of the Ghassanid state
   0.71  Q4649      null                     Jupiter (4)                                     Jupiter — chief deity of Roman state religion
+  0.87  Q213638    polity       1192–1489   Kingdom of Cyprus (4)                           Kingdom of Cyprus — crusader kingdom on Cyprus (1192–1489)
   0.61  Q214115    person       1407–1457   Laurentius Valla (4) + Valla                    Lorenzo Valla — Italian Renaissance humanist (c. 1407–1457)
   0.59  Q2959595   person       1701–1778   Le Beau (4)                                     Charles Le Beau — French historian
   0.84  Q362589    person       950–992     Leo Diacon (4) + Leo the Deacon                 Leo the Deacon — Byzantine historian
@@ -558,6 +557,7 @@ Auto: fed to the lake: 1046
   0.75  Q12225     place                    Murcia (4)                                      Murcia — municipality and capital of the Region of Murcia, Spain
   0.74  Q193198    person       890–969     Olga (4)                                        Olga of Kiev — princess of Kiev, Orthodox saint (c. 890–925)
   0.64  Q12560     polity       1302–1922   Othman Empire (4) + Sublime Porte               Ottoman Empire — empire with the monarchs from the Ottoman dynasty (1299–1922)
+  0.86  Q435942    person       1109–1158   Otto of Freising (4)                            Otto of Freising — Austrian medieval chronicler (1112 ca. – 1158)
   0.86  Q170062    place        20–107      Pannonia (4)                                    Pannonia — province of the Roman Empire (20 - 107 AD)
   0.80  Q35367     place                    Propontis (4)                                   Sea of Marmara — inland sea, entirely within the borders of Turkey
   0.84  Q131976    organisation 305 BC–30 BC Ptolemies (4)                                   Ptolemaic dynasty — Macedonian Greek royal family which ruled the Ptolemaic Empire in Egypt
@@ -566,10 +566,12 @@ Auto: fed to the lake: 1046
   0.87  Q468687    person       1060–1111   Roger Borsa (4)                                 Roger Borsa — Italo-Norman noble (1085-1111)
   0.78  Q41847     person       938–963     Romanus the Second (4)                          Romanos II — 10th century Byzantine Emperor
   0.72  Q326339    place        675 BC–     Scutari (4)                                     Üsküdar — district of İstanbul, northwestern Turkey
+  0.89  Q187201    organisation 787–787     Second Council of Nicaea (4)                    Second Council of Nicaea — ecumenical council of the Eastern Orthodox Church and the Catholic Chur
   0.82  Q163490    place                    Sidon (4)                                       Sidon — capital city of South Governorate, Lebanon
   0.83  Q37085     person       990 BC–931 BC Solomon (4)                                     Solomon — king of Israel and son of David
   0.58  Q45581     null                     St. Michael (4)                                 Michael — archangel in Jewish, Christian, and Islamic teachings
   0.72  Q1534037   person       976–1028    Suidas (4)                                      Suidas — real or fictive Greek lexicographer
+  0.43  Q1999788   null         1095–1095   synod of Placentia (4)                          Council of Piacenza — Roman Catholic synod in March 1095
   0.79  Q26731     person       980–1041    Tancred of Hauteville (4)                       Tancred of Hauteville — Norman petty lord
   0.51  Q1647787   person       595–656     Telha (4)                                       Talha ibn Ubaydullah — Arab Muslim military commander (c.594-656)
   0.57  Q3322658   person       –936        Theobald (4)                                    Theobald I of Spoleto — Italian duke
@@ -586,7 +588,6 @@ Auto: fed to the lake: 1046
   0.85  Q1112978   person       622–700     Abd Allah ibn Ja'far (3)                        Abd Allah ibn Ja'far — Companion of Muhammad
   0.63  Q323363    person       600–570     Abrahah (3)                                     Abraha — Aksumite General
   0.65  Q335210    person       718–755     Abu Moslem (3)                                  Abu Muslim al Khorasani — Abbasid general
-  0.79  Q126084    place        1500 BC–    Acre (3)                                        Acre — city in Israel
   0.87  Q60220     work         100 BC–     Aeneid (3)                                      Aeneid — epic poem by Virgil
   0.60  Q4273      person       1100–1200   Agiles (3)                                      Raymond of Aguilers — chronicler of the First Crusade
   0.74  Q8192126   person       887–955     Ahmad al-Razi (3)                               Ahmad ibn Muhammad al-Razi — Andalusian Muslim historian (888–955)
@@ -596,12 +597,14 @@ Auto: fed to the lake: 1046
   0.73  Q10400     place                    Almeria (3)                                     Almería — municipality and capital of the province of Almeria, Spain
   0.59  Q257935    person       550–575     Amina (3)                                       Aminah — Mother of Muhammad
   0.80  Q172198    person       330–395     Ammianus (3)                                    Ammianus Marcellinus — 4th-century Roman historian and author of the Res Gestae
+  0.55  Q41830     person       1118–1185   Andronicus (3)                                  Andronikos I Komnenos — Byzantine emperor (1118–1185)
   0.86  Q174546    person                   Antichrist (3)                                  Antichrist — in Christian theology, an imposter, anti-messiah, and enemy of Christ mentioned in th
   0.58  Q3291176   organisation             Antonines (3)                                   Antonines — part of the Nerva–Antonine dynasty
   0.81  Q53216     place                    Aquileia (3)                                    Aquileia — Italian comune based on the ancient Roman city in Italy, at the head of the Adriatic at
   0.77  Q544230    place                    Arabia Felix (3)                                Arabia Felix — former Latin name for South Arabia and Yemen
   0.44  Q34575     place                    Archipelago (3)                                 Aegean Sea — part of the Mediterranean Sea, between the Greek mainland, the Turkish mainland, Cret
   0.86  Q31845     person       89–175      Arrian (3)                                      Arrian — philosopher, historian, priest
+  0.85  Q60956     place        950 BC–1270 Ascalon (3)                                     Ashkelon — city in Israel
   0.75  Q44024     person       296–373     Athanasius (3)                                  Athanasius of Alexandria — Pope of Alexandria from 328 to 373 (296–373)
   0.80  Q1152      place        –2015       Auvergne (3)                                    Auvergne — cultural and historical region of France
   0.49  Q95831     person       1721–1740   Baratier (3)                                    Jean-Philippe Baratier — German scholar (1721-1740)
@@ -619,12 +622,14 @@ Auto: fed to the lake: 1046
   0.72  Q43706     person       349–407     Chrysostom (3)                                  John Chrysostom — Church father, Archbishop of Constantinople and Christian saint (c. 347–407)
   0.47  Q61100     battle       1053–       Civitella (3)                                   Battle of Civitate — 1053 middle ages battle
   0.78  Q180871    place                    Compiegne (3)                                   Compiègne — French commune in Oise
+  0.81  Q3834      place                    Constance (3)                                   Constance — city in Germany
   0.68  Q121378    place                    Corfu (3)                                       Corfu — Greek island in the Ionian Sea
   0.52  Q2614067   person       1748–1828   Coxe (3)                                        William Coxe — English historian and clergyman (1747-1828)
   0.52  Q178289    person       901–998     Crescentius (3)                                 Crescentius the Younger — Italian noble
   0.70  Q3294742   person                   Danielis (3)                                    Danielis — Byzantine noble
   0.66  Q1389662   person       1675–1726   Delisle (3)                                     Guillaume de L'Isle — cartographer, geographer, bookseller (1675–1726)
   0.66  Q838526    null         530–        Digest (3)                                      Digest — Roman law digest
+  0.63  Q1250866   place                    Dorylaeum (3)                                   Dorylaeum — ancient city of Phrygia in modern-day Turkey
   0.54  Q426192    person       1010–1051   Drogo (3)                                       Drogo of Hauteville — Italian count
   0.64  Q431575    polity       788–974     Edrisites (3)                                   Idrisid dynasty — Arab Muslim dynasty that ruled parts of present-day Morocco and parts of western
   0.74  Q213027    person                   Enoch (3)                                       Enoch — biblical figure, son of Jared
@@ -643,7 +648,7 @@ Auto: fed to the lake: 1046
   0.90  Q3033      place        953–        Gottingen (3)                                   Göttingen — large city in Lower Saxony, Germany
   0.64  Q97263     person       1562–1625   Gretser (3)                                     Jacob Gretser — German Jesuit writer
   0.77  Q173545    place                    Hamah (3)                                       Hama — city in Hama Governorate, Syria
-  0.71  Q770033    person       568–625     Hamza (3)                                       Hamza ibn ‘Abd al-Muttalib — Muhammad's companion and uncle (c.  568–625)
+  0.61  Q770033    person       568–625     Hamza (3)                                       Hamza ibn ‘Abd al-Muttalib — Muhammad's companion and uncle (c.  568–625)
   0.60  Q3777163   person       600–644     Harmozan (3)                                    Hormuzan — Sasanian general
   0.55  Q302511    polity       558 BC–     Heraclea (3)                                    Heraclea Pontica — ancient city of Bithynia in modern-day Turkey
   0.74  Q128332    person       691–743     Hisham ibn Abd al-Malik (3)                     Hisham ibn Abd al-Malik — tenth Umayyad caliph
@@ -652,16 +657,17 @@ Auto: fed to the lake: 1046
   0.85  Q159575    person       940–996     Hugh Capet (3)                                  Hugh Capet of France — King of the Franks
   0.66  Q37160     person       1711–1776   Hume (3)                                        David Hume — Scottish philosopher, economist, and historian (1711-1776)
   0.84  Q3827910   person       701–749     Ibrahim al-Imam (3)                             Ibrahim al-Imam — 8th-century leader of the Abbasid family
+  0.57  Q135172832 war          1061–1091   invasion of Sicily (3)                          Norman conquest of Sicily — 1061–1091 conquest
   0.48  Q45261     person       840–879     Jacob (3)                                       Ya'qub ibn al-Layth al-Saffar — Safarid Dynasty Amir from 861 to 879
   0.80  Q381336    person       1602–1652   John Greaves (3)                                John Greaves — English mathematician, astronomer and antiquarian
   0.60  Q2977486   person       1475–1534   Khondemir (3)                                   Muhammad Khwandamir — 16th-century Persian historian
-  0.85  Q213638    polity       1192–1489   Kingdom of Cyprus (3)                           Kingdom of Cyprus — crusader kingdom on Cyprus (1192–1489)
   0.72  Q178405    polity                   Larissa (3)                                     Larissa — city and capital of Thessaly region, Greece
   0.42  Q6171754   person       1603–1678   Launoy (3)                                      Jean de Launoy — French historian
   0.82  Q807       place                    Lausanne (3)                                    Lausanne — capital city of the canton of Vaud, Switzerland
   0.44  Q1625599   person       1000–1100   Leo Grammaticus (3)                             Leon Grammatikos — Byzantine chronicler
   0.62  Q681601    person       790–900     Leo the philosopher of Thessalonica (3)         Leo the Mathematician — Byzantine philosopher, mathematician and logician
   0.74  Q597       place                    Lisbon (3)                                      Lisbon — municipality and capital city of Portugal
+  0.62  Q3687154   war          827–902     loss of Sicily (3)                              Muslim conquest of Sicily — 9th-century conquest
   0.49  Q77189     person       1075–1137   Lothaire (3)                                    Lothair III — Holy Roman Emperor from 1133 to 1137
   0.64  Q293482    person       744–785     Mahadi (3)                                      Al-Mahdi — 3rd Abbasid caliph (r. 775–785)
   0.58  Q578280    person       1115–1160   Majo (3)                                        Maio of Bari — Admiral of Sicily (1115-1160)
@@ -693,6 +699,7 @@ Auto: fed to the lake: 1046
   0.83  Q328156    person       900–870     Petrus Siculus (3)                              Petrus Siculus — Byzantine writer (-870)
   0.48  Q2964980   person       1726–1807   Pfeffel (3)                                     Christian-Frédéric Pfeffel — French diplomat (1726-1807)
   0.64  Q58907     person       1052–1108   Philip the First (3)                            Philip I of France — king of the Franks from 1060 to 1108
+  0.51  Q3072917   person                   Phirouz, or Azzerrad (3)                        Firouz — Armenian convert to Islam
   0.74  Q243811    person                   Pope Joan (3)                                   Pope Joan — legendary female pope
   0.84  Q101081    place        –1790       Provence (3)                                    Provence — region and historical province of southeastern France
   0.42  Q636188    place                    Rei (3)                                         Ray — city in Tehran Province, Iran
@@ -720,11 +727,11 @@ Auto: fed to the lake: 1046
   0.44  Q80053     place                    Tauris (3)                                      Tabriz — city in East Azerbaijan Province, Iran
   0.83  Q41300     organisation 1118–1312   Templars (3)                                    Knights Templar — medieval Christian military order, 1118–1312
   0.50  Q943337    person       1619–1695   Thomassin (3)                                   Louis Thomassin — French bishop and theologian
-  0.73  Q288       place                    Tours (3)                                       Tours — city and commune in Indre-et-Loire, Centre-Val de Loire, France
   0.52  Q3138      place        16 BC–      Treves (3)                                      Trier — city in Rhineland-Palatinate, Germany
   0.73  Q1273      place                    Tuscany (3)                                     Tuscany — region of Italy
   0.69  Q333481    person       1581–1656   Usher (3)                                       James Ussher — Archbishop of Armagh (1581-1656)
   0.87  Q1419      person       9–79        Vespasian (3)                                   Vespasian — ninth Roman Emperor and founder of the Flavian dynasty (69–79)
+  0.60  Q40037480  battle       1098–       victory of Antioch (3)                          Battle of Antioch — 1098 battle, part of the First Crusade
   0.77  Q538574    work         850–        Vita Caroli Magni (3)                           Vita Karoli Magni — biography of Charlemagne written by Einhard
   0.80  Q466093    person       1757–1820   Volney (3)                                      Constantin-François Chassebœuf — French philosopher, historian, orientalist, and politician (1757-
   0.80  Q353911    person       1100–1096   Walter the Penniless (3)                        Walter Sans Avoir — Lord of Boissy-sans-Avoir in the Île-de-France
@@ -732,7 +739,7 @@ Auto: fed to the lake: 1046
   0.64  Q144396    person       592–641     Zeineb (3)                                      Zaynab bint Jahsh — cousin and seventh wife of Muhammad (c. 590–641)
   0.84  Q1111126   person       –629        'Abd Allah ibn Rawahah (2)                      'Abd Allah ibn Rawahah — companion of the Islamic prophet, Muhammad
   0.83  Q51676     person       1396 BC–1274 BC Aaron (2)                                       Aaron — male human biblical and quranic figure, brother of Moses
-  0.85  Q423600    person       619–688     Abd Allah ibn Abbas (2)                         Abd Allah ibn Abbas — 7th-century Islamic scholar
+  0.80  Q423600    person       619–688     Abd Allah ibn Abbas (2)                         Abd Allah ibn Abbas — 7th-century Islamic scholar
   0.85  Q307665    person       624–692     Abd Allah ibn al-Zubayr (2)                     Abd Allah ibn al-Zubayr — historical Arab ruler (624-692)
   0.85  Q190418    person       891–961     Abd-ar-Rahman III (2)                           Abd-ar-Rahman III — final Emir of Córdoba (r. 912–929); founder and 1st Caliph of Córdoba (r. 929–
   0.62  Q380479    person       497–579     Abdol Motalleb (2)                              Abd al-Muttalib — Chief Leader of the Quraysh and grandfather of Muhammad (c.497–578)
@@ -740,6 +747,7 @@ Auto: fed to the lake: 1046
   0.75  Q320168    person       1 BC–50     Abgarus (2)                                     Abgar V — 1st century AD King of Osroene
   0.49  Q334813    person       –674        Abu Ayub (2)                                    Abu Ayyub al-Ansari — Companion and the standard-bearer of Muhammad
   0.56  Q1223508   place                    Achrida (2)                                     Ohrid — town and seat of Ohrid Municipality, North Macedonia
+  0.76  Q126084    place        1500 BC–    Acre (2)                                        Acre — city in Israel
   0.62  Q109244    person       1040–1085   Adam Bremensis (2)                              Adam of Bremen — 11th-century German historian and chronicler
   0.50  Q662424    person       800–850     Agnellus (2)                                    Andreas Agnellus — Italian historian
   0.62  Q223805    null                     Ahriman (2)                                     Angra Mainyu — personification of the "destructive spirit" in Zoroastrianism
@@ -753,6 +761,7 @@ Auto: fed to the lake: 1046
   0.81  Q43689     person       339–397     Ambrose (2)                                     Ambrose — Roman theologian and Bishop of Milan (c. 340–397)
   0.53  Q314025    person       1091–1138   Anacletus (2)                                   Anacletus II — antipope 1130 to 1138
   0.61  Q41620     person       700–719     Anastasius the Second (2)                       Anastasios II — Byzantine Emperor
+  0.62  Q191484    polity       632–668     ancient Bulgaria (2)                            Old Great Bulgaria — 632–668 nomadic empire in Eastern Europe
   0.47  Q3640      place                    Ancyra (2)                                      Ankara — capital of Turkey
   0.73  Q107426    place        1482–1790   Anjou (2)                                       Anjou — province in the lower Loire Valley in France
   0.55  Q243276    place                    Anti-Libanus (2)                                Anti-Lebanon mountains — mountain range in Lebanon
@@ -772,7 +781,10 @@ Auto: fed to the lake: 1046
   0.70  Q2619069   person       1733–1793   Baron de Tott (2)                               François Baron de Tott — French aristocrat and military officer (1733–1793)
   0.82  Q41833     person       958–1025    Basil the Second (2)                            Basil II — Byzantine Emperor from the Macedonian dynasty
   0.57  Q195670    person       1100–1079   Basilacius (2)                                  Nikephoros Basilakes — late 11th-century Byzantine Empire usurper
+  0.62  Q1639459   battle       629–        battle of Muta (2)                              Battle of Mu'tah — September 629 battle
+  0.62  Q504172    battle       711–        battle of Xeres (2)                             Battle of Guadalete — 711 battle between the Visigothic Kingdom and the Umayyad Caliphate; decisiv
   0.68  Q298664    person       1542–1621   Bellarmine (2)                                  Robert Bellarmine — Catholic cardinal, saint, and Doctor of the Church
+  0.86  Q172445    person       810–858     Benedict III (2)                                Benedict III — pope (810-858)
   0.81  Q747591    person       860–925     Bertha of Lotharingia (2)                       Bertha of Lotharingia — 10th-century Margravine of Tuscany
   0.58  Q3820      place                    Berytus (2)                                     Beirut — capital and largest city of Lebanon
   0.58  Q5776      polity                   Bethlem (2)                                     Bethlehem — city in the West Bank, Palestine
@@ -793,7 +805,6 @@ Auto: fed to the lake: 1046
   0.51  Q170516    null                     Calvary (2)                                     Calvary — site outside Jerusalem where Jesus was crucified according to the Gospels
   0.77  Q73489     place                    Camerino (2)                                    Camerino — town in Italy
   0.54  Q3651807   place                    Campania (2)                                    Campania Felix — region in what is now Italy
-  0.70  Q160544    place        824–        Candia (2)                                      Heraklion — city in the island of Crete, Greece
   0.84  Q568611    place        –1250       Cannae (2)                                      Cannae — frazione of Italy
   0.56  Q170521    polity                   Cashgar (2)                                     Kashgar — city in Kashgar Prefecture, Xinjiang, China
   0.53  Q193506    person       95 BC–46 BC Cato (2)                                        Cato the Younger — Roman statesman, general and writer (95–46 BC)
@@ -806,6 +817,7 @@ Auto: fed to the lake: 1046
   0.63  Q207381    person       501–579     Chosroes Nushirvan (2)                          Khosrow I — Shahanshah of the Sasanian Empire from 531 to 579
   0.72  Q3515347   place                    Chrysopolis (2)                                 Chrysopolis — ancient city on the Bosphorus opposite Istanbul
   0.65  Q962778    person       1769–1822   Clarke (2)                                      Edward Daniel Clarke — English naturalist, mineralogist and traveller (1769-1822)
+  0.70  Q336684    person       1025–1100   Clement the Third (2)                           Clement III — antipope 1080 to 1100
   0.63  Q735763    null         529–        Code of Justinian (2)                           Code of Justinian — part of the 6th century codification of Roman law
   0.59  Q79857     place        700 BC–     Cogni (2)                                       Konya — metropolitan municipality in Central Anatolia, Turkey
   0.52  Q7915173   person       1784–1846   Colonel Vans Kennedy (2)                        Vans Kennedy — Scottish major-general of the British Army
@@ -826,6 +838,7 @@ Auto: fed to the lake: 1046
   0.60  Q44387     person       550 BC–486 BC Darius (2)                                      Darius I — The fourth and greatest Achaemenid emperor (522–486 BC)
   0.72  Q23883     place                    Dead Sea (2)                                    Dead Sea — lake with no outflow (sea) in Western Asia
   0.60  Q159933    person       1674–1723   Demetrius Cantemir (2)                          Dimitrie Cantemir — Prince of Moldavia
+  0.79  Q59734     person       336 BC–283 BC Demetrius Poliorcetes (2)                       Demetrius I of Macedon — king of Macedon
   0.69  Q297520    person       710–786     Desiderius (2)                                  Desiderius — King of the Lombards from 756 to 774
   0.80  Q905162    person                   Dido (2)                                        Dido — legendary founder and first queen of Carthage
   0.54  Q185223    person       150–229     Dion (2)                                        Cassius Dio — Greco-Roman statesman and historian (c. 155–c. 235)
@@ -862,6 +875,7 @@ Auto: fed to the lake: 1046
   0.78  Q14309     place                    Guadalquivir (2)                                Guadalquivir — river in Spain
   0.68  Q157324    person       1787–1874   Guizot (2)                                      François Guizot — French historian, orator and statesman (1787–1874)
   0.61  Q837187    polity       890–1004    Hamadanites (2)                                 Hamdanid dynasty — Shia Islamic state in northern Mesopotamia and Syria from 890 to 1004
+  0.60  Q615555    person       985–1041    Hamza, the son of Ali (2)                       Hamza ibn Ali ibn Ahmad — Founding leader of the Druze
   0.48  Q70329     person       1780–1864   Hase (2)                                        Carl Benedict Hase — French Hellenist
   0.63  Q65409     person       1681–1741   Heineccius (2)                                  Johann Gottlieb Heineccius — German jurist (1681–1741)
   0.46  Q1093767   person       576–635     Henda (2)                                       Hind bint Utbah — Wife of Abu Sufyan
@@ -878,14 +892,18 @@ Auto: fed to the lake: 1046
   0.62  Q192319    null         1650 BC–1550 BC Hycsos (2)                                      Hyksos — Rulers of Egypt's 15th Dynasty
   0.57  Q947245    person       1030–1109   Ingulphus (2)                                   Ingulf — Benedictine abbot of Crowland
   0.31  Q1055599   null         533–        Institutes (2)                                  Institutes of Justinian — sixth century codification of Roman law
+  0.60  Q129124    war          719–759     invasion of France (2)                          Umayyad invasion of Gaul — conquest of Septimania and Aquitaine
   0.83  Q182123    person       130–202     Irenaeus (2)                                    Irenaeus — 2nd-century Greek bishop and Doctor of the Church
+  0.52  Q37135     person       1155–1204   Isaac (2)                                       Isaac II Angelos — Byzantine emperor (1155-1204)
   0.81  Q436002    person       1559–1614   Isaac Casaubon (2)                              Isaac Casaubon — Classical scholar and philologist (1559–1614)
   0.55  Q19060329  person       700–800     Isidore Pacensis (2)                            Isidore of Beja — bishop of Beja
   0.61  Q188943    person       978–1054    Jaroslaus (2)                                   Yaroslav the Wise — Grand Prince of Kiev from 1019 to 1054
   0.56  Q707909    person       1215–1266   John d’Ibelin (2) + John D’Ibelin               John of Ibelin — count
+  0.55  Q551722    person       1697–1770   John Lami (2)                                   Giovanni Lami — Italian jurist, historian, and antiquarian (1697-1770)
   0.59  Q3768443   person       940–1018    John Sagorninus (2)                             John the Deacon — Venetian deacon, chronicler and religious writer
   0.77  Q40662     person       6 BC–30     John the Baptist (2)                            John the Baptist — 1st-century Jewish itinerant preacher (Bible)
   0.82  Q530515    person       1110–1180   John Tzetzes (2)                                John Tzetzes — Byzantine poet and writer (c.1110–1180)
+  0.80  Q181959    person       910–936     John XI (2)                                     John XI — pope
   0.59  Q183266    person       1709–1784   Johnson (2)                                     Samuel Johnson — English writer and lexicographer (1709–1784)
   0.70  Q47680     work                     Joshua (2)                                      Joshua — sixth book of the Bible
   0.66  Q48685     polity       930 BC–586 BC Judah (2)                                       Kingdom of Judah — Israelite Kingdom, whose capital was Jerusalem and Hebron, c. 930–586 BCE
@@ -935,6 +953,7 @@ Auto: fed to the lake: 1046
   0.77  Q185126    person       134 BC–63 BC Mithridates (2)                                 Mithridates VI of Pontus — ruler of the Kingdom of Pontus from 120 to 63 BC
   0.62  Q201465    person       895–932     Moctader (2)                                    Al-Muqtadir — The eighteenth Abbasid Caliph
   0.73  Q279       place                    Modena (2)                                      Modena — Italian city and municipality
+  0.59  Q6892574   person       671–744     Mohammed, the son of Ali, the son of Abdallah   Muhammad ibn Ali al-Abbasi — Father of the two first 'Abbâsid caliphs (c.680–743)
   0.61  Q293458    person       825–870     Mohtadi (2)                                     Al-Muhtadi — 14th Abbasid Caliph (r. 869–870)
   0.68  Q10957559  polity       1346–1859   Moldavia (2)                                    Principality of Moldavia — principality in Southeast Europe between 1346–1859
   0.61  Q284012    person       838–862     Montasser (2)                                   Al-Muntasir — 11th Abbasid caliph from 861 to 862
@@ -944,7 +963,6 @@ Auto: fed to the lake: 1046
   0.42  Q850602    null                     Mount Hera (2)                                  Hira — cave
   0.69  Q377485    place                    Mount Sinai (2)                                 Mount Sinai — mountain in the Sinai Peninsula of Egypt
   0.73  Q8917042   person       869–        Muhammad al-Mahdi (2)                           Muhammad al-Mahdi — twelfth and last Imam in Shia Twelver of Islam
-  0.47  Q1639459   battle       629–        Muta (2)                                        Battle of Mu'tah — September 629 battle
   0.82  Q443902    person       800 BC–733 BC Nabonassar (2)                                  Nabonassar — king of Babylon
   0.51  Q200262    polity       1162–1841   Navarre (2)                                     Kingdom of Navarre — Basque medieval kingdom that occupied lands on either side of the western Pyr
   0.62  Q123062    person       1732–1804   Necker (2)                                      Jacques Necker — Genevan minister resident in France, French statesman, and finance minister of Lo
@@ -986,9 +1004,11 @@ Auto: fed to the lake: 1046
   0.64  Q70855     person       1781–1873   Raumer (2)                                      Friedrich von Raumer — German historian (1781-1873)
   0.52  Q727782    person       1713–1796   Raynal (2)                                      Guillaume Thomas François Raynal — French writer (1713-1796)
   0.57  Q41876     place                    Rheims (2)                                      Reims — city in Marne, France
+  0.56  Q349351    person       1170–1244   Richard de St. Germano (2)                      Richard of San Germano — Italian historian
   0.61  Q333306    person       1065–1111   Robert of Flanders (2)                          Robert II — Count of Flanders (1065-1111)
   0.52  Q220       place        753 BC–     Roma (2)                                        Rome — capital and largest city of Italy
   0.56  Q1095179   person       1115–1181   Romuald of Salerno (2)                          Romuald Guarna — Italian archbishop
+  0.73  Q366793    person       305–375     Rufus Avienus (2)                               Avienius — Latin writer and one of the most prolific producer of didactic poetry in late antiquity
   0.45  Q937670    person       601–636     Rustam (2)                                      Rostam Farrokhzād — Sasanian military officer (died 636)
   0.63  Q3372144   person       1629–1700   Rycaut (2)                                      Paul Rycaut — British diplomat
   0.84  Q7170      person       86 BC–35 BC Sallust (2)                                     Sallust — Roman historian and politician (86 BC - c. 35 BC)
@@ -1005,6 +1025,7 @@ Auto: fed to the lake: 1046
   0.71  Q6397066   place                    Shiraz (2)                                      Shiraz — city in Fars Province, Iran
   0.75  Q5428      place                    Siberia (2)                                     Siberia — geographical region of Russia comprising North Asia
   0.53  Q7951237   place                    Sichem (2)                                      Shechem — ancient Canaanite and Israelite city in central Samaria in the West Bank
+  0.70  Q639827    battle       634–634     siege of Damascus (2)                           Siege of Damascus — 634 battle during the Muslim conquest of Syria
   0.62  Q735876    battle       657–657     Siffin (2)                                      Battle of Siffin — battle of the First Fitna in 657 AD
   0.50  Q1345478   person       1638–1712   Simon (2)                                       Richard Simon — Biblical critic (1638–1712)
   0.60  Q439491    person       900–987     Simon the Metaphrast (2)                        Symeon the Metaphrast — 10th century Byzantine historian and hagiographer
@@ -1012,6 +1033,7 @@ Auto: fed to the lake: 1046
   0.69  Q486244    place                    Sogdiana (2)                                    Sogdia — ancient Iranian civilisation located between the Amu Darya and the Syr Darya rivers, in w
   0.78  Q520487    person       300–        Solinus (2)                                     Gaius Julius Solinus — 3rd or 4th century Roman geographer and grammarian
   0.68  Q18280896  place                    Sozopetra (2)                                   Sozopetra
+  0.57  Q3496527   person       995–1060    St. Dominic Loricatus (2)                       Dominic Loricatus — Italian Roman Catholic saint
   0.47  Q346       person       1214–1270   St. Louis (2)                                   Louis IX of France — King of France from 1226 to 1270 (1214–1270)
   0.43  Q2363350   person       281–319     St. Theodore (2)                                Theodore Stratelates — Eastern Orthodox saint
   0.48  Q211789    person       –757        Stephen the Third (2)                           Stephen II — pope
@@ -1030,6 +1052,8 @@ Auto: fed to the lake: 1046
   0.73  Q1407      person       42 BC–37    Tiberius (2)                                    Tiberius — second Roman Emperor from 14 to 37 AD
   0.85  Q31491     person       520–582     Tiberius II Constantine (2)                     Tiberius II Constantine — Byzantine Emperor (520-582)
   0.63  Q8462      person       1336–1405   Timour Bec (2)                                  Timur — the founder of the Timurid Empire (1370–1405)
+  0.67  Q1244742   place        40–258      Tingitana (2)                                   Mauretania Tingitana — Roman province
+  0.71  Q288       place                    Tours (2)                                       Tours — city and commune in Indre-et-Loire, Centre-Val de Loire, France
   0.78  Q13495     place                    Trani (2)                                       Trani — comune in Apulia, Italy
   0.71  Q924432    war                      Truce of God (2)                                Peace and Truce of God — peace movement in Medieval Europe
   0.81  Q754314    place        –1191       Tusculum (2)                                    Tusculum — ancient Latin and Roman city and archeological site in the Alban Hills of Latium, Italy
@@ -1048,19 +1072,60 @@ Auto: fed to the lake: 1046
   0.84  Q129772    person       430 BC–354 BC Xenophon (2)                                    Xenophon — Greek philosopher, historian, and soldier (c.430–355/354 BC)
   0.62  Q314791    person       687–724     Yezid the Second (2)                            Yazid II — Umayyad caliph
   0.61  Q205718    polity       972–1148    Zeirides (2)                                    Zirid Dynasty — Sanhaja Berber dynasty 972-1148
-  0.60  Q26493     battle       1040–       Zendecan (2)                                    Battle of Dandanaqan — 1040 battle of the Seljuk-Ghaznavid Wars
   0.62  Q123034    person       1484–1531   Zuinglius (2)                                   Huldrych Zwingli — Protestant Reformation leader in Switzerland, Swiss Reformed Church founder (14
+  0.76  Q179670    battle       331 BC–     battle of Arbela (1)                            Battle of Gaugamela — decisive battle of Alexander the Great's invasion of the Persian Achaemenid 
+  0.53  Q17515491  battle       910–        battle of Augsburgh (1)                         Battle of Lechfeld — 910 battle during the Hungarian invasions of Europe
+  0.82  Q83224     battle       1066–       battle of Hastings (1)                          Battle of Hastings — battle which occurred on 14 October 1066
+  0.37  Q519139    null         754–        Byzantine synod (1)                             Council of Hieria — synod
+  0.57  Q202558    organisation 1309–1377   captivity of Avignon (1)                        Avignon Papacy — period during which the Pope lived in Avignon, France (1309–1376)
+  0.39  Q175447    null         597 BC–538 BC captivity of Babylon (1)                        Babylonian captivity — period in Jewish history during which a number of people from the ancient
+  0.56  Q3778593   war          811–819     civil wars of the sons of Harun (1)             Fourth Fitna — conflict (811–813) between the brothers al-Amin and al-Ma'mun over the succession t
+  0.55  Q74011     war          1100–1200   conquest of Apulia and Sicily (1)               Norman conquest of southern Italy — historical event in the European Middle Ages
+  0.36  Q2991800   null         967–971     conquest of Bulgaria (1)                        Sviatoslav's invasion of Bulgaria — conflict between the Kievan Rus' and the First Bulgarian Empir
+  0.34  Q637220    null         794–        Council of Frankfort (1)                        Council of Frankfurt — synod (794)
+  0.36  Q1262455   null         306–        council of Illiberis (1)                        Synod of Elvira — Christian ecclesiastical synod held at Elvira in the Roman province of Hispania 
+  0.57  Q51657     war          1209–1229   crusade, and persecution against the Albigeois  Albigensian Crusade — 1209 military campaigns against Catharism in southern France
+  0.54  Q85760625  war          969–969     departed for the conquest of Egypt (1)          Fatimid conquest of Egypt — 10th-century conquest
+  0.57  Q479844    null                     diet of Roncaglia (1)                           Diet of Roncaglia — diet
+  0.53  Q85859789  battle       1063–       field of Ceramio (1)                            Battle of Cerami — 1063 main battle in the Norman conquest of Sicily
+  0.56  Q703523    battle       982–        field of Crotona (1)                            Battle of Stilo — 982 battle
+  0.58  Q567601    work         1356–       golden bull, which fixes the Germanic constitu  Golden Bull of 1356 — decree of the Holy Roman Empire
+  0.56  Q979633    war          846–        invasion of Rome (1)                            Sack of Rome — 846 raid of Rome
+  0.56  Q623476    polity       1167–1250   league of Lombardy (1)                          Lombard League — medieval anti-Hohenstaufen military coalition
+  0.55  Q815213    battle       877–878     loss of Syracuse (1)                            Siege of Syracuse — 9th-century siege in Sicily
+  0.54  Q4118093   battle       637–637     sack of Ctesiphon (1)                           Siege of Ctesiphon — 637 Arabian Rashidun army captures of the Sassanian capital
+  0.52  Q105123499 battle       902–902     sack of Tauromenium (1)                         Siege of Taormina — 902 battle during the Muslim conquest of Sicily
+  0.59  Q2154485   battle       1185–       sack of Thessalonica (1)                        Sack of Thessalonica — 1185 invasion of the Byzantine city by the Normans
+  0.50  Q12041939  battle       1161–1162   siege and surrender of Milan (1)                Siege of Milan — 1161–1162 siege
+  0.56  Q1669285   battle       838–838     siege of Amorium (1)                            Sack of Amorium — historical event
+  0.39  Q43085092  battle       960–961     siege of Candia (1)                             Siege of Chandax — Successful Byzantine siege of Muslim Crete
+  0.50  Q16683521  battle       898–        siege of Kiow (1)                               Siege of Kyiv — 898 hypothetical siege
+  0.62  Q136288506 battle       1071–1072   siege of Palermo (1)                            Siege of Palermo — 1071–1072 siege
+  0.66  Q13842749  battle       805–        siege of Patras (1)                             Siege of Patras — 805 or 807 military campaign involving Slavic tribes and the Byzantine empire
+  0.61  Q648993    battle       305 BC–304 BC siege of Rhodes (1)                             Siege of Rhodes — siege of 305/4 BCE
+  0.58  Q104871836 battle       871–872     siege of Salerno (1)                            Siege of Salerno — 871–872 failed siege of Salerno by Aghlabid invaders
+  0.76  Q3431465   battle       1110–1110   siege of Sidon (1)                              Siege of Sidon — 1110 battle of the Norwegian Crusade
+  0.56  Q844886    battle       70–70       siege of Titus (1)                              Siege of Jerusalem — siege of Jerusalem in 70 AD by the Roman army
+  0.61  Q1723525   battle       1102–1109   siege of Tripoli (1)                            Siege of Tripoli — 1102–1109 siege
+  0.55  Q815221    battle       707–708     sieges of Tyana (1)                             Siege of Tyana — 707–708/708–709 siege
+  0.57  Q170531    organisation 451–451     synod of Chalcedon (1)                          Council of Chalcedon — council of Christian bishops in Chalcedon, 451
+  0.36  Q693411    null         1183–       treaty of Constance (1)                         Peace of Constance — peace treaty
+  0.58  Q51654     war          1147–1149   unfortunate crusade (1)                         Second Crusade — second major crusade launched from Europe as Catholic ('Latin') Holy War against 
+  0.57  Q26493     battle       1040–       victory of Zendecan (1)                         Battle of Dandanaqan — 1040 battle of the Seljuk-Ghaznavid Wars
+  0.32  Q12211202  null         600–        war of Dahes and Gabrah (1)                     Dahis and al-Ghabra — 6th-century conflict
 
-Review: not fed until a human flips them (overrides): 3
+Review: not fed until a human flips them (overrides): 4
   conf  qid        type         dates       name (mentions) + other forms                  label — description
   0.90  Q220       place        753 BC–     Rome (115) + Italy                              Rome — capital and largest city of Italy
         the name is its label; 753 BC–, in the era 570–1099; 344 sitelinks; 112 mentions; next: Q17167 Roman Republic; held: "Rome" tags Q12544 in the book now; also as Italy (3)
-  0.74  Q848638    place        401–        Turkestan (5)                                   Turkistan — city in Turkistan Region, Kazakhstan
-        override (review): the run’s pick is the city of Turkistan; the book means the country beyond the Jaxartes; the name is one of its aliases; 401–, in the era 570–1099; 70 sitelinks; 5 mentions; next: Q1315785 Turkestan; held: Q1315785 Turkestan is close behind
   0.63  Q2740693   place                    Bahrein (4)                                     Bahrain Island — largest island within the archipelago of Bahrain
         override (review): the run’s pick is the modern island; the book means the old province of the Arabian mainland; the name is one word of its name; undated; 29 sitelinks; 4 mentions; no other candidate; held: a one-word name for an item known to 29 sites
+  0.67  Q199688    polity       1121–1269   Almohades (3)                                   Almohad Caliphate — 1121–1269 Berber empire in North Africa and Iberia
+        the name is one of its aliases; 1121–1269, before the era; 47 sitelinks; 3 mentions; next: Q10406562 Almohads; held: Q10406562 Almohads is close behind
+  0.74  Q1009362   place                    Muta (2)                                        Muta — settlement in Slovenia
+        the name is its label; undated; 20 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 20 sites
 
-Book-only names: 467, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+Book-only names: 465, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
   "Mahomet": 'Q9458', // Muhammad (in the shelf)
   "Mohammed": 'Q9458', // Muhammad (in the shelf)
   "Syria": 'Q13415123', // Syria (in the shelf)
@@ -1093,8 +1158,8 @@ Book-only names: 467, names the lake does not get as aliases, since they would t
   "Gregory II": 'Q103321', // Gregory II (in the shelf)
   "Gregory the Second": 'Q103321', // Gregory II (in the shelf)
   "Abdallah": 'Q423552', // Abd Allah ibn Sa'ad (in the shelf)
-  "Heraclius": 'Q41852', // Heraclius (in the shelf)
   "Roger": 'Q193901', // Roger II of Sicily (in the shelf)
+  "Heraclius": 'Q41852', // Heraclius (in the shelf)
   "Abubeker": 'Q334923', // Abu Bakr (in the shelf)
   "Otho": 'Q43915', // Otto I the Great (in the shelf)
   "Otho the First": 'Q43915', // Otto I the Great (in the shelf)
@@ -1191,6 +1256,7 @@ Book-only names: 467, names the lake does not get as aliases, since they would t
   "Sacy": 'Q507774', // Antoine Isaac Silvestre de Sacy (in the shelf)
   "Baldwin": 'Q51717', // Baldwin I of Jerusalem (in the shelf)
   "Count Baldwin": 'Q51717', // Baldwin I of Jerusalem (in the shelf)
+  "Beausobre": 'Q608155', // Isaac de Beausobre (in the shelf)
   "Bernard": 'Q188411', // Bernard of Clairvaux (in the shelf)
   "Diodor": 'Q171241', // Diodorus Siculus (in the shelf)
   "Epirus": 'Q565751', // Epirus (in the shelf)
@@ -1202,13 +1268,11 @@ Book-only names: 467, names the lake does not get as aliases, since they would t
   "Procop": 'Q186153', // Procopius (in the shelf)
   "Roderic": 'Q243573', // Roderic (in the shelf)
   "Schmidt": 'Q1927962', // Michael Ignaz Schmidt (in the shelf)
-  "Tayef": 'Q182640', // Ta'if (in the shelf)
   "Theodora": 'Q230001', // Theodora (in the shelf)
   "Thevenot": 'Q956547', // Melchisédech Thévenot (in the shelf)
   "Tholouse": 'Q7880', // Toulouse (in the shelf)
   "Yezid": 'Q217442', // Yazid I (in the shelf)
   "Akbah": 'Q423772', // Uqba ibn Nafi (in the shelf)
-  "Beausobre": 'Q608155', // Isaac de Beausobre (in the shelf)
   "Caesarea": 'Q319242', // Caesarea Maritima (in the shelf)
   "Clermont": 'Q42168', // Clermont-Ferrand (in the shelf)
   "Manasses": 'Q561934', // Konstantinos Manasses (in the shelf)
@@ -1237,6 +1301,7 @@ Book-only names: 467, names the lake does not get as aliases, since they would t
   "Nestor": 'Q320935', // Nestor the Chronicler (in the shelf)
   "Placentia": 'Q13329', // Piacenza (in the shelf)
   "Simeon": 'Q192264', // Simeon I of Bulgaria (in the shelf)
+  "Tayef": 'Q182640', // Ta'if (in the shelf)
   "Theodemir": 'Q1236376', // Theudimer (in the shelf)
   "Yermuk": 'Q194226', // Battle of Yarmouk (in the shelf)
   "Beder": 'Q486124', // Battle of Badr (in the shelf)
@@ -1260,7 +1325,6 @@ Book-only names: 467, names the lake does not get as aliases, since they would t
   "Salmas": 'Q605328', // Claudius Salmasius (in the shelf)
   "Swinburne": 'Q2413284', // Henry Swinburne (in the shelf)
   "Tasso": 'Q168962', // Torquato Tasso (in the shelf)
-  "Theodosius": 'Q46696', // Theodosius I (in the shelf)
   "Walid": 'Q284003', // Al-Walid I (in the shelf)
   "Wesseling": 'Q1443967', // Petrus Wesseling (in the shelf)
   "William the Second": 'Q367387', // William II of Sicily (in the shelf)
@@ -1295,13 +1359,13 @@ Book-only names: 467, names the lake does not get as aliases, since they would t
   "Tavernier": 'Q145030', // Jean-Baptiste Tavernier (in the shelf)
   "Tephrice": 'Q743587', // Divriği (in the shelf)
   "Thebes": 'Q11225429', // Thebes (in the shelf)
+  "Theodosius": 'Q46696', // Theodosius I (in the shelf)
   "Vienna": 'Q1741', // Vienna (in the shelf)
   "Vitriaco": 'Q654608', // Jacques de Vitry (in the shelf)
   "James de Vitry": 'Q654608', // Jacques de Vitry (in the shelf)
   "Abu Taher": 'Q325220', // Abu Tahir al-Jannabi (in the shelf)
   "Adhemar": 'Q49967', // Adhemar of Le Puy (in the shelf)
   "Alberic": 'Q506632', // Alberic II of Spoleto (in the shelf)
-  "Andronicus": 'Q41830', // Andronikos I Komnenos (in the shelf)
   "Archbishop Baldric": 'Q804774', // Baldric of Dol (in the shelf)
   "Baldric": 'Q804774', // Baldric of Dol (in the shelf)
   "Arragon": 'Q199442', // Kingdom of Aragon (in the shelf)
@@ -1312,15 +1376,12 @@ Book-only names: 467, names the lake does not get as aliases, since they would t
   "Castille": 'Q217196', // Crown of Castile (in the shelf)
   "Charegites": 'Q581780', // Banu Khazraj (in the shelf)
   "Childeric": 'Q295157', // Childeric III (in the shelf)
-  "Constance": 'Q3834', // Constance (in the shelf)
   "Curland": 'Q185072', // Courland (in the shelf)
-  "Dorylaeum": 'Q1250866', // Dorylaeum (in the shelf)
   "Dupin": 'Q3261837', // Louis Ellies Dupin (in the shelf)
   "Eustathius": 'Q453465', // Eustathius of Thessalonica (in the shelf)
   "Forster": 'Q60082641', // Charles Forster (in the shelf)
   "Honain": 'Q2300090', // Battle of Hunayn (in the shelf)
   "Humphrey": 'Q982697', // Humphrey of Hauteville (in the shelf)
-  "Isaac": 'Q37135', // Isaac II Angelos (in the shelf)
   "Jabalah": 'Q2083483', // Jabalah ibn al-Aiham (in the shelf)
   "Valla": 'Q214115', // Lorenzo Valla (in the shelf)
   "Le Beau": 'Q2959595', // Charles Le Beau (in the shelf)
@@ -1334,10 +1395,10 @@ Book-only names: 467, names the lake does not get as aliases, since they would t
   "Theobald": 'Q3322658', // Theobald I of Spoleto (in the shelf)
   "Titus": 'Q1421', // Titus (in the shelf)
   "William Jones": 'Q273969', // William Jones (in the shelf)
-  "Acre": 'Q126084', // Acre (in the shelf)
   "Agiles": 'Q4273', // Raymond of Aguilers (in the shelf)
   "Algezire": 'Q484552', // Algeciras (in the shelf)
   "Amina": 'Q257935', // Aminah (in the shelf)
+  "Andronicus": 'Q41830', // Andronikos I Komnenos (in the shelf)
   "Archipelago": 'Q34575', // Aegean Sea (in the shelf)
   "Baratier": 'Q95831', // Jean-Philippe Baratier (in the shelf)
   "Beidawi": 'Q287573', // Al-Baydawi (in the shelf)
@@ -1349,11 +1410,13 @@ Book-only names: 467, names the lake does not get as aliases, since they would t
   "Cava": 'Q20410033', // Florinda (in the shelf)
   "Chrysostom": 'Q43706', // John Chrysostom (in the shelf)
   "Civitella": 'Q61100', // Battle of Civitate (in the shelf)
+  "Constance": 'Q3834', // Constance (in the shelf)
   "Corfu": 'Q121378', // Corfu (in the shelf)
   "Coxe": 'Q2614067', // William Coxe (in the shelf)
   "Crescentius": 'Q178289', // Crescentius the Younger (in the shelf)
   "Danielis": 'Q3294742', // Danielis (in the shelf)
   "Delisle": 'Q1389662', // Guillaume de L'Isle (in the shelf)
+  "Dorylaeum": 'Q1250866', // Dorylaeum (in the shelf)
   "Drogo": 'Q426192', // Drogo of Hauteville (in the shelf)
   "Enoch": 'Q213027', // Enoch (in the shelf)
   "Evagrius": 'Q365678', // Evagrius Scholasticus (in the shelf)
@@ -1400,6 +1463,7 @@ Book-only names: 467, names the lake does not get as aliases, since they would t
   "Aaron": 'Q51676', // Aaron (in the shelf)
   "Abdol Motalleb": 'Q380479', // Abd al-Muttalib (in the shelf)
   "Abu Ayub": 'Q334813', // Abu Ayyub al-Ansari (in the shelf)
+  "Acre": 'Q126084', // Acre (in the shelf)
   "Agnellus": 'Q662424', // Andreas Agnellus (in the shelf)
   "Alankavah": 'Q2504245', // Alan Gua (in the shelf)
   "Alexander the Third": 'Q160116', // Alexander III (in the shelf)
@@ -1461,6 +1525,7 @@ Book-only names: 467, names the lake does not get as aliases, since they would t
   "Holy Sepulchre": 'Q187702', // Church of the Holy Sepulchre (in the shelf)
   "Ingulphus": 'Q947245', // Ingulf (in the shelf)
   "Institutes": 'Q1055599', // Institutes of Justinian (in the shelf)
+  "Isaac": 'Q37135', // Isaac II Angelos (in the shelf)
   "Jaroslaus": 'Q188943', // Yaroslav the Wise (in the shelf)
   "John Sagorninus": 'Q3768443', // John the Deacon (in the shelf)
   "Joshua": 'Q47680', // Joshua (in the shelf)
@@ -1487,7 +1552,6 @@ Book-only names: 467, names the lake does not get as aliases, since they would t
   "Motaz": 'Q281989', // Al-Mu'tazz (in the shelf)
   "Mount Garganus": 'Q763332', // Gargano (in the shelf)
   "Mount Hera": 'Q850602', // Hira (in the shelf)
-  "Muta": 'Q1639459', // Battle of Mu'tah (in the shelf)
   "Navarre": 'Q200262', // Kingdom of Navarre (in the shelf)
   "Necker": 'Q123062', // Jacques Necker (in the shelf)
   "Neo-Caesarea": 'Q513980', // Niksar (in the shelf)
@@ -1521,7 +1585,6 @@ Book-only names: 467, names the lake does not get as aliases, since they would t
   "Wetstein": 'Q124713', // Johann Jakob Wettstein (in the shelf)
   "Witikind": 'Q320348', // Widukind (in the shelf)
   "Zeirides": 'Q205718', // Zirid Dynasty (in the shelf)
-  "Zendecan": 'Q26493', // Battle of Dandanaqan (in the shelf)
   None proposed for 6, whose bare form the book uses for others too (the overrides' "shelf": false):
     "Nicephor" (Q41625 Nikephoros II Phokas): Nicephorus Phocas; the other men of the name by places (the run’s pick, checked: c49-n24); the name stays the book’s (local), since other books use it for another man or place, or Wikidata does not give the item this name; a shelf decision gives it back here; it stands alone nowhere in that sense, so no decision of the shelf is asked of it
     "Martin" (Q133704 Martin of Tours): as volume III has it, checked against the sentences (c49-p44; the run picked Q27001, Martin); the name stays the book’s (local), since other books use it for another man or place, or Wikidata does not give the item this name; a shelf decision gives it back here; it stands alone nowhere in that sense, so no decision of the shelf is asked of it
@@ -1530,15 +1593,15 @@ Book-only names: 467, names the lake does not get as aliases, since they would t
     "John the Baptist" (Q40662 John the Baptist): John the Baptist, 1st-century Jewish itinerant preacher (Bible): the sentences fit (the run’s pick, checked: c52-p134); the name stays the book’s (local), since other books use it for another man or place, or Wikidata does not give the item this name; a shelf decision gives it back here; it stands alone nowhere in that sense, so no decision of the shelf is asked of it
     "Johnson" (Q183266 Samuel Johnson): Samuel Johnson, English writer and lexicographer (1709–1784): the sentences fit (the run picked Q636113, Cornelis Janssens van Ceulen); the name stays the book’s (local), since other books use it for another man or place, or Wikidata does not give the item this name; a shelf decision gives it back here; it stands alone nowhere in that sense, so no decision of the shelf is asked of it
 
-Skipped by the overrides: 299
+Skipped by the overrides: 297
   "Greek" (198) → Q9129 Greek: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
   "Roman" (198) → Q9592 Catholic Church: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
-  "Arabs" (165) → Q143487 Arab world: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
-  "St" (158) → Q656 Saint Petersburg: an abbreviation or a word of a reference in the notes, not a name the note settles
+  "Arabs" (164) → Q143487 Arab world: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
+  "St" (156) → Q656 Saint Petersburg: an abbreviation or a word of a reference in the notes, not a name the note settles
   "Arabian" (142) → Q23406 Red Sea: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
   "Christians" (133) → Q2415 Kristiansand Municipality: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
-  "Christian" (115) → Q23540 Protestantism: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
-  "Latin" (115) → Q19814 Romance langages: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
+  "Latin" (116) → Q19814 Romance langages: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
+  "Christian" (115) → Q76349 Christian Gottfried Daniel Nees von Esenbeck: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
   "Byzantine" (98) → Q12544 Byzantine Empire: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
   "Moslems" (93) → Q1423103 Islam in Russia: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
   "Bibliot" (85) → Q460907 National Central Library of Florence: an abbreviation or a word of a reference in the notes, not a name the note settles
@@ -1547,10 +1610,11 @@ Skipped by the overrides: 299
   "Franks" (71) → Q167654 Frans Hals: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
   "Persian" (65) → Q9168 Persian: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
   "Arabic" (62) → Q1828555 Arabic script: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
+  "Norman" (56) → Q74011 Norman conquest of southern Italy: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
   "Saracen" (48) → Q1250763 Muslim Sicily: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
   "Script" (45) → Q1828555 Arabic script: an abbreviation or a word of a reference in the notes, not a name the note settles
   "Orient" (42) → Q575726 Orient: an abbreviation or a word of a reference in the notes, not a name the note settles
-  "Italian" (36) → Q145694 Italian Peninsula: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
+  "Italian" (37) → Q145694 Italian Peninsula: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
   "Vit" (36) → Q102217 Vitebsk: an abbreviation or a word of a reference in the notes, not a name the note settles
   "Eccles" (35) → Q1166395 Eccles: an abbreviation or a word of a reference in the notes, not a name the note settles
   "German" (35) → Q21200 Germanic languages: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
@@ -1595,10 +1659,8 @@ Skipped by the overrides: 299
   "Croisades" (9) → Q478301 Hussite Wars: an abbreviation or a word of a reference in the notes, not a name the note settles
   "Fennic" (9) → Q33328 Finnic: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
   "Indian" (9) → Q1239 Indian Ocean: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
-  "Protestants" (9) → Q23540 Protestantism: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
   "Sicul" (9) → Q5068791 Șicula: an abbreviation or a word of a reference in the notes, not a name the note settles
   "Bulgarian" (8) → Q219 Bulgaria: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
-  "London" (8) → Q84 London: an abbreviation or a word of a reference in the notes, not a name the note settles
   "Mem" (8) → Q776965 Klaipėda: an abbreviation or a word of a reference in the notes, not a name the note settles
   "Nubian" (8) → Q1517194 Nubian: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
   "Romani" (8) → Q12544 Byzantine Empire: skipped as in the earlier volumes: an adjective, a language or a people’s name, or a word of a reference
@@ -1615,7 +1677,6 @@ Skipped by the overrides: 299
   "Ibrahim" (7) → Q9181 Abraham: three men
   "Orientale" (7) → Q831370 Orientale Province: an abbreviation or a word of a reference in the notes, not a name the note settles
   "Oxon" (7) → Q34433 University of Oxford: an abbreviation or a word of a reference in the notes, not a name the note settles
-  "Protestant" (7) → Q23540 Protestantism: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
   "Romanorum" (7) → Q181765 Holy Roman Emperor: an abbreviation or a word of a reference in the notes, not a name the note settles
   "Critique" (6) → Q220002 Critique of Pure Reason: skipped as in the earlier volumes: an adjective, a language or a people’s name, or a word of a reference
   "Danish" (6) → Q756617 Kingdom of Denmark: skipped as in the earlier volumes: an adjective, a language or a people’s name, or a word of a reference
@@ -1631,7 +1692,6 @@ Skipped by the overrides: 299
   "Abrege" (5) → Q123857163 Abrégé de la Chronique d’Enguerran de Monstrelet: an abbreviation or a word of a reference in the notes, not a name the note settles
   "Alexandrian" (5) → Q435 Library of Alexandria: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
   "Arabie" (5) → Q851 Saudi Arabia: an abbreviation or a word of a reference in the notes, not a name the note settles
-  "Bavaria" (5) → Q256961 Electorate of Bavaria: skipped as in the earlier volumes: an adjective, a language or a people’s name, or a word of a reference
   "Bohemian" (5) → Q478301 Hussite Wars: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
   "Graecis" (5) → Q131476263 Graecismus: an abbreviation or a word of a reference in the notes, not a name the note settles
   "Hierosol" (5) → Q1218 Jerusalem: an abbreviation or a word of a reference in the notes, not a name the note settles
@@ -1673,7 +1733,6 @@ Skipped by the overrides: 299
   "Assyrian" (3) → Q41137 Assyrian Empire: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
   "Asturian" (3) → Q1778061 Asturianos: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
   "Athenian" (3) → Q395367 Ancient Agora of Athens: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
-  "Basilian" (3) → Q53224 Basiliano: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
   "Carolus" (3) → Q1043 Carl Linnaeus: an abbreviation or a word of a reference in the notes, not a name the note settles
   "Christiana" (3) → Q112483190 Christiana: an abbreviation or a word of a reference in the notes, not a name the note settles
   "Christianos" (3) → Q1079903 Christian Gottfried Stentzel: an abbreviation or a word of a reference in the notes, not a name the note settles
@@ -1698,6 +1757,7 @@ Skipped by the overrides: 299
   "Magog" (3) → Q1964706 Magog: half of the name Gog and Magog
   "Marcionites" (3) → Q201346 Marcion of Sinope: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
   "Neapolitan" (3) → Q213973 Johann Heinrich Wilhelm Tischbein: an adjective, a language or a people’s name: peoples are counted and left, as in the earlier volumes’ casts
+  "Notitia Galliarum" (3) → Q16666801 Notitia Galliarum: the title of Hadrian Valesius’s book after his name; he is tagged, the book has no entry
   "Petri" (3) → Q5599 Peter Paul Rubens: an abbreviation or a word of a reference in the notes, not a name the note settles
   "Rosenmuller" (3) → Q214097 Johann Christian Rosenmüller: father and son, whom the note does not part
   "Salem" (3) → Q54140 Salem: a name of Bagdad and a man of the Arabs
@@ -1734,6 +1794,7 @@ Skipped by the overrides: 299
   "Busiris" (2) → Q740468 Busiris: a name of four places
   "Caesarius" (2) → Q1158209 Caesarius: the son of the duke of Naples, whom no item fits
   "Canary" (2) → Q124377 Canary Wharf: the islands and the birds
+  "Candia" (2) → Q160544 Heraklion: the island of Crete (c52-p106) and, in “the siege of Candia”, the siege of 960–961: both by the shelf’s decisions
   "Carol" (2) → Q1043 Carl Linnaeus: an abbreviation or a word of a reference in the notes, not a name the note settles
   "Cassius" (2) → Q207370 Gaius Cassius Longinus: a part of Dion Cassius
   "Chorograph" (2) → Q24068413 Chorographia sacra Brabantiae: an abbreviation or a word of a reference in the notes, not a name the note settles
@@ -1831,7 +1892,7 @@ Skipped by the overrides: 299
   "Yes" (2) → Q302 Jesus Christ: an abbreviation or a word of a reference in the notes, not a name the note settles
   "Zab" (2) → Q103892 Zabrze: two places, given each by its place
 
-Unresolved: 388
+Unresolved: 385
   "Hist" (275): no candidate is a person, place, polity, battle, war, organisation or work
         c49-n05: …renaeus, Epiphanius, and Augustin, (Basnage, [Hist]. des Eglises Reformees, tom. ii. p. 1313.) T…
   "Saracens" (187): no candidate fits: Q20264132 Saracens and Crusaders (first dated 1846, after 1788)
@@ -1842,8 +1903,6 @@ Unresolved: 388
         c50-p25: … Persians, the sultans of Egypt,[22] and the [Turks];[23] the holy cities of Mecca and Medina hav…
   "Jews" (57): no candidate fits: Q104635702 Jews (undated and little known (0 sitelinks): a namesake); Q78691551 People (first dated 1919, after 1788)
         c49-p03: …on may be ascribed to their descent from the [Jews], and their enmity to the Greeks. The Mosaic …
-  "Norman" (56): no candidate fits: Q40347 Norman (first dated 1889, after 1788); Q18677875 Normandy (first dated 2016, after 1788); Q127959 Norman Lockyer (first dated 1836, after 1788)
-        c53-p14: …: the relics of Italy were swept away by the [Norman] adventures; and almost all the Asiatic branc…
   "Latins" (54): no candidate is a person, place, polity, battle, war, organisation or work
         c49-p03: …s adopted by the credulity of the Greeks and [Latins]. The use, and even the worship, of images wa…
   "Annal" (52): no candidate fits: Q275655 Annalen der Physik (first dated 1790, after 1788)
@@ -2158,8 +2217,6 @@ Unresolved: 388
         c49-p49: …, the emperor sent a fleet and army into the [Adriatic Gulf]. After suffering from the winds and waves mu…
   "Aethiopian" (3): no candidate fits: Q1482804 South Atlantic Ocean (undated and little known (8 sitelinks): a namesake)
         c50-p75: …an’s share was reduced to five camels and an [Aethiopian] maid-servant. At home and abroad, in peace a…
-  "Almohades" (3): Wikidata has no item of that name
-        c50-p246: …inity with the holy seed: the sceptre of the [Almohades], in Spain and Africa; of the Fatimites, in E…
   "Angelo" (3): no candidate fits: Q108436819 Angelo (undated and little known (0 sitelinks): a namesake); Q108450042 Angelo (undated and little known (0 sitelinks): a namesake); Q108450723 Angelo (undated and little known (0 sitelinks): a namesake)
         c49-p178: …on into the mole of Hadrian or Castle of St. [Angelo], which commands the principal bridge and ent…
   "Appulus" (3): Wikidata has no item of that name
@@ -2440,8 +2497,6 @@ Unresolved: 388
         c49-n183: … century, (Fabricius Bibliot. Latin. Med. et [Infimi Aevi], tom. iii. p. 69, edit. Mansi;) but his evid…
   "Isle of Corfu" (2): Wikidata has no item of that name
         c56-p82: …ith fifteen galleys to seize or threaten the [Isle of Corfu], to survey the opposite coast, and to secure…
-  "Isle of Cyprus" (2): Wikidata has no item of that name
-        c52-p101: …tion by sea and land, from the Euxine to the [Isle of Cyprus], compelled the emperor Nicephorus to retract…
   "Isle of Sicily" (2): no candidate fits: Q49643886 Isle of Sicily (undated and little known (1 sitelinks): a namesake)
         c56-p121: …ain the titles of duke and of count; and the [Isle of Sicily], with a third perhaps of the continent of It…
   "Istoria Civile" (2): Wikidata has no item of that name
@@ -2496,8 +2551,6 @@ Unresolved: 388
         c51-n40: …ph. tom. i. p. 362–365. Dictionnaire d’Hist. [Naturelle] par Bomare Miller’s Gardener’s Dictionary.) …
   "Nonius" (2): no candidate fits: Q116459834 Nonius (undated and little known (0 sitelinks): a namesake)
         c51-n232: … the sixth century, are briefly described by [Nonius] (Hispania, c. 59, p. 181–136). He borrows fr…
-  "Notitia Galliarum" (2): Wikidata has no item of that name
-        c52-n39: … a palace of more dignity, (Hadrian. Valesii [Notitia Galliarum], p. 152,) and that laughing philosopher, the…
   "Nub" (2): no candidate fits: Q1407270 Nubécourt (first dated 1973, after 1788); Q11170397 Nubar Terziyan (first dated 1909, after 1788); Q61111083 Nublu (first dated 1996, after 1788)
         c51-n40: … Arabians imported their camphire (Geograph. [Nub]. p. 34, 35. D’Herbelot, p. 232.)
   "Nubiensis" (2): Wikidata has no item of that name
@@ -2606,5 +2659,7 @@ Unresolved: 388
         c55-n10: …istopher de Jordan, de Originibus Sclavicis, [Vindobonae], 1745, in four parts, or two volumes in foli…
   "Voyages de Tavernier" (2): Wikidata has no item of that name
         c51-n108: … and the ditch half full of stagnant water, ([Voyages de Tavernier], tom. i. p. 149 Pocock, vol. ii. part i. p. …
+  "Zendecan" (2): Wikidata has no item of that name
+        c57-p21: …s of Turkish race; and this memorable day of [Zendecan][14] founded in Persia the dynasty of the she…
   "Zuheir" (2): no candidate fits: Q228562 Zuheir Mohsen (first dated 1936, after 1788); Q56249727 Zuheir al-Hiti (first dated 1957, after 1788); Q117800535 Q117800535 (undated and little known (1 sitelinks): a namesake)
         c51-p193: …en. The third general or governor of Africa, [Zuheir], avenged and encountered the fate of his pre…

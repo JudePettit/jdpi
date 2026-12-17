@@ -1,0 +1,1366 @@
+{
+ "format": "vm-daily-synopsis-input/1",
+ "day": "2026-12-17",
+ "id": "2026-12-17-b1394eb596c5",
+ "generated": "2026-12-17T15:12:13.633Z",
+ "window": {
+  "from": "2026-12-16T12:50:55.791Z",
+  "to": "2026-12-17T12:50:55.791Z"
+ },
+ "storeGenerated": "2026-12-17T12:50:55.791Z",
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 14,
+   "sides": {
+    "far_left": 1,
+    "left": 1,
+    "centre": 8,
+    "right": 2,
+    "far_right": 2
+   },
+   "written5": true,
+   "lead": "s1-3",
+   "items": [
+    {
+     "id": "s1-1",
+     "side": "far_left",
+     "outlet": "Truthout",
+     "outletId": "truthout",
+     "caution": false,
+     "access": "free",
+     "headline": "Democrats Announce New Epstein Files “Roadmap,” Alleging White House Cover-Up",
+     "url": "https://truthout.org/articles/democrats-announce-new-epstein-files-roadmap-alleging-white-house-cover-up/",
+     "published": "2026-12-16T16:31:09.000Z",
+     "summary": "Democrats say they will “aggressively push the investigation forward towards truth, transparency, and justice.”"
+    },
+    {
+     "id": "s1-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "GOP and Democrats lash out after Trump vetoes Epstein bill: ‘We don’t need to protect pedophiles’",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-epstein-files-veto-republicans-democrats-b3104416.html",
+     "published": "2026-12-17T10:45:45.000Z",
+     "summary": "President Donald Trump’s move to block release of further files sees him accused of ‘protecting pedophiles’ and committing ‘one of the gravest and greatest abuses of presidential power we have seen’"
+    },
+    {
+     "id": "s1-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump vetoes Epstein files bill at the last minute",
+     "url": "https://thehill.com/homenews/administration/6285690-trump-vetoes-epstein-files-act/",
+     "published": "2026-12-17T04:42:32.000Z",
+     "summary": "President Trump vetoed the Epstein Files Transparency Act II on Wednesday, setting up a clash with Congress over the fate of the legislation. The bill passed the House with overwhelming bipartisan support, 419-4, and passed the Senate with"
+    },
+    {
+     "id": "s1-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump vetoes Epstein files bill minutes before deadline",
+     "url": "https://www.france24.com/en/americas/20261217-trump-vetoes-epstein-files-bill-minutes-before-deadline",
+     "published": "2026-12-17T05:45:15.000Z",
+     "summary": "The Epstein Files Transparency Act II was set to automatically pass into law early Thursday before US President Donald Trump vetoed the bill that was overwhelmingly approved by Congress. The bill calls for the release of more files on the l"
+    },
+    {
+     "id": "s1-5",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump vetoes bill forcing release of more Epstein files",
+     "url": "https://www.euronews.com/2026/12/17/trump-vetoes-bill-forcing-release-of-more-epstein-files",
+     "published": "2026-12-17T07:27:09.000Z",
+     "summary": "Lawmakers from the president's own party are lining up to overturn his decision, which would be his first such defeat since he returned to the White House."
+    },
+    {
+     "id": "s1-6",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Trump vetoes bill calling for release of more Epstein files",
+     "url": "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto",
+     "published": "2026-12-17T11:54:37.000Z",
+     "summary": "President Trump late Wednesday vetoed the bill that called for the Justice Department to release more Justice Department files involving the late sex offender Jeffrey Epstein. Why it matters: The bill, which Trump called \"unconstitutional,\""
+    },
+    {
+     "id": "s1-7",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
+     "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+     "published": "2026-12-17T07:29:23.000Z",
+     "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records. The House is expected to vote on an override Thursday morning."
+    },
+    {
+     "id": "s1-8",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Why Trump said he vetoed the Epstein files bill",
+     "url": "https://www.axios.com/2026/12/17/trump-epstein-veto-statement",
+     "published": "2026-12-17T11:32:08.000Z",
+     "summary": "President Trump said Thursday he vetoed a bill calling for more Epstein files releases because it was \"old, yesterday's news\" and he did not want the country to fall into an \"Epstein Trap.\" Why it matters: The extraordinary 1,553-word state"
+    },
+    {
+     "id": "s1-9",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "US President Donald Trump vetoes Epstein files bill",
+     "url": "https://www.dw.com/en/us-president-donald-trump-vetoes-epstein-files-bill/a-80246739?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-17T07:06:00.000Z",
+     "summary": "Trump reportedly called the transparency bill unconstitutional and said it \"would harm victims and innocent witnesses.\""
+    },
+    {
+     "id": "s1-10",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+     "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
+     "published": "2026-12-17T12:13:04.000Z",
+     "summary": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday."
+    },
+    {
+     "id": "s1-11",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
+     "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o",
+     "published": "2026-12-17T07:52:54.000Z",
+     "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes."
+    },
+    {
+     "id": "s1-12",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Watch live: Massie speaks as clock ticks for Trump move on second Epstein files bill",
+     "url": "https://thehill.com/homenews/house/6285601-watch-live-thomas-massie-epstein-files-transparency-act-2-press-conference/",
+     "published": "2026-12-16T20:32:15.000Z",
+     "summary": "Rep. Thomas Massie (R-Ky.) will speak with reporters Wednesday as the deadline for President Trump to take action on the Epstein Files Transparency Act II inches closer. Trump has until the end of the day to veto or sign the bill. Without a"
+    },
+    {
+     "id": "s1-13",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump vetos Jeffrey Epstein bill; House to hold override vote Thursday",
+     "url": "https://www.upi.com/Top_News/US/2026/12/17/Trump-vetos-Jeffrey-Epstein-bill/3151797485893/",
+     "published": "2026-12-17T06:58:46.000Z",
+     "summary": "President Donald Trump has vetoed a bill aimed at forcing his administration to release more files related to the investigation of Jeffrey Epstein"
+    },
+    {
+     "id": "s1-14",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "What's in the new Epstein bill and why is Trump trying to block it?",
+     "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro",
+     "published": "2026-12-17T10:59:20.000Z",
+     "summary": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender."
+    },
+    {
+     "id": "s1-15",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump vetoes Epstein files bill, calls legislation 'unconstitutional'",
+     "url": "https://www.foxnews.com/politics/trump-vetoes-epstein-files-bill-calls-legislation-unconstitutional",
+     "published": "2026-12-17T05:25:34.000Z",
+     "summary": "President Donald Trump vetoed legislation seeking the release of additional unredacted Jeffrey Epstein records, calling the bill unconstitutional in a message to Congress."
+    },
+    {
+     "id": "s1-16",
+     "side": "right",
+     "outlet": "New York Post",
+     "outletId": "nypost",
+     "caution": true,
+     "access": "free",
+     "headline": "House sets Thursday morning vote to override Trump veto of second Epstein files bill",
+     "url": "https://nypost.com/2026/12/17/us-news/house-sets-thursday-morning-vote-to-override-trump-veto-of-second-epstein-files-bill/",
+     "published": "2026-12-17T11:55:35.000Z",
+     "summary": "The House is set to vote later Thursday morning on overriding President Trump’s veto of bipartisan legislation that would force the Justice Department to release more files on the case of the late convicted pedophile Jeffrey Epstein. Rep. T"
+    },
+    {
+     "id": "s1-17",
+     "side": "right",
+     "outlet": "New York Post",
+     "outletId": "nypost",
+     "caution": true,
+     "access": "free",
+     "headline": "Read Trump’s full message vetoing bill to release more Epstein files",
+     "url": "https://nypost.com/2026/12/17/us-news/read-trumps-full-message-vetoing-bill-to-release-more-epstein-files/",
+     "published": "2026-12-17T12:15:43.000Z",
+     "summary": "President Trump vetoed the Epstein Files Transparency Act II late Wednesday, just minutes before it was set to become law. Read his full statement here."
+    },
+    {
+     "id": "s1-18",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "\"They Have The Epstein Yips\": Trump Vetoes Epstein Files Act II Minutes Before Midnight",
+     "url": "https://www.zerohedge.com/political/they-have-epstein-yips-trump-vetoes-epstein-files-act-ii-minutes-midnight",
+     "published": "2026-12-17T05:32:13.000Z",
+     "summary": "\"They Have The Epstein Yips\": Trump Vetoes Epstein Files Act II Minutes Before Midnight President Trump vetoed the Epstein Files Transparency Act II late Wednesday, minutes before it would have become law without his signature, rejecting a"
+    },
+    {
+     "id": "s1-19",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "JUST IN: Trump Vetoes Epstein Files Transparency Act II – Nancy Mace Vows Veto Override, Says “We Are Not the Party of Rapists” (VIDEO)",
+     "url": "https://www.thegatewaypundit.com/2026/12/just-trump-vetoes-epstein-files-transparency-act-ii/",
+     "published": "2026-12-17T05:30:18.000Z",
+     "summary": "President Trump vetoed the Epstein Files Transparency Act II shortly before midnight on Wednesday. Some lawmakers are already vowing to override Trump's veto. The post JUST IN: Trump Vetoes Epstein Files Transparency Act II – Nancy Mace Vow"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 14,
+   "sides": {
+    "far_left": 0,
+    "left": 2,
+    "centre": 6,
+    "right": 0,
+    "far_right": 6
+   },
+   "written5": true,
+   "lead": "s2-4",
+   "items": [
+    {
+     "id": "s2-1",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "Supreme Court Agrees to Hear Sore Loser Trump Out on E. Jean Carroll",
+     "url": "https://newrepublic.com/post/219100/supreme-court-donald-trump-e-jean-carroll",
+     "published": "2026-12-16T14:52:20.000Z",
+     "summary": "The Supreme Court agreed Wednesday to hear President Donald Trump’s bid to avoid paying the $83.3 million he owes to writer E. Jean Carroll for defamatory remarks he made after she accused him of rape. A jury awarded Carroll $83.3 million i"
+    },
+    {
+     "id": "s2-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump’s bid to toss $83M defamation verdict for E Jean Carroll will be heard by Supreme Court",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-e-jean-carroll-verdict-supreme-court-b3103926.html",
+     "published": "2026-12-16T14:55:28.000Z",
+     "summary": "The president wants ‘immunity’ from having to pay former Elle columnist after jury found he defamed her by denying sexual assault"
+    },
+    {
+     "id": "s2-3",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "The Supreme Court Is Ready to Meddle With the E. Jean Carroll Ruling",
+     "url": "https://newrepublic.com/article/219139/supreme-court-carroll-presidential-impunity",
+     "published": "2026-12-16T21:56:21.000Z",
+     "summary": "Christmas isn’t for another week, but the Supreme Court is already giving out gifts to President Donald Trump. The justices announced on Wednesday that they would hear his latest appeal in the defamation suit brought by E. Jean Carroll, who"
+    },
+    {
+     "id": "s2-4",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
+     "url": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
+     "published": "2026-12-16T16:39:34.000Z",
+     "summary": "President Trump was found liable for defaming the writer E. Jean Carroll when he denied her allegation that he raped her in a New York City department story."
+    },
+    {
+     "id": "s2-5",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Supreme Court agrees to hear DOJ appeal of E. Jean Carroll verdict",
+     "url": "https://thehill.com/regulation/court-battles/6284376-e-jean-carroll-case-supreme-court-doj-appeal-sexual-assault/",
+     "published": "2026-12-16T15:02:12.000Z",
+     "summary": "The Supreme Court on Wednesday agreed to hear a Department of Justice (DOJ) appeal over the $83.3 million verdict writer E. Jean Carroll won in defamation damages after President Trump denied her sexual assault claims. Previously, the Supre"
+    },
+    {
+     "id": "s2-6",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Supreme Court to hear Trump appeal of E. Jean Carroll judgment",
+     "url": "https://www.upi.com/Top_News/US/2026/12/16/supreme-court-hear-appeal-jean-carroll-case/3531797438811/",
+     "published": "2026-12-16T16:49:24.000Z",
+     "summary": "The Supreme Court will hear a case that could overturn an $83 million judgment against President Donald Trump for defamation of E. Jean Carroll."
+    },
+    {
+     "id": "s2-7",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+     "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
+     "published": "2026-12-16T16:54:50.000Z",
+     "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her."
+    },
+    {
+     "id": "s2-8",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "US Supreme Court to hear Trump appeal in E. Jean Carroll case",
+     "url": "https://www.dw.com/en/us-supreme-court-to-hear-trump-appeal-in-e-jean-carroll-case/a-80245201?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-16T19:34:00.000Z",
+     "summary": "The US president was ordered to pay $83 million in damages for defaming the writer by denying her claim that he had sexually assaulted her."
+    },
+    {
+     "id": "s2-9",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "SCOTUS takes up Trump's bid to overturn E. Jean Carroll defamation judgment",
+     "url": "https://www.axios.com/2026/12/16/supreme-court-trump-e-jean-carroll-appeal",
+     "published": "2026-12-16T16:57:20.000Z",
+     "summary": "The Supreme Court will hear the Justice Department's appeal in President Trump's bid to overturn the $83.3 million defamation judgment he was ordered to pay to writer E. Jean Carroll. Why it matters: The decision could let Trump avoid payin"
+    },
+    {
+     "id": "s2-10",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Supreme Court Agrees to Hear Trump's Request to Appeal E. Jean Carroll Lawsuit Verdict",
+     "url": "https://www.breitbart.com/politics/2026/12/16/supreme-court-agrees-hear-trump-s-request-appeal-e-jean-carroll-lawsuit-verdict/",
+     "published": "2026-12-16T15:47:28.000Z",
+     "summary": "The Supreme Court has agreed to hear President Trump's request to appeal the verdict of writer E. Jean Carroll's second lawsuit . The post Supreme Court Agrees to Hear Trump’s Request to Appeal E. Jean Carroll Lawsuit Verdict appeared first"
+    },
+    {
+     "id": "s2-11",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Supreme Court to hear Trump appeal of $83M Carroll verdict",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNHpHSDVHMHBfWXl2WUVfTVI3d1E1ZWJBZ0ZBeG8yNnNNSGpVYmJvMXRqUW1taDVGVkxSR3FBbXJSTUpGUEdmRTBBZHNQbjRObXdOVXoyd2hSTEFQcy1tZFo5RTJxdFo5YzdZeUxRbjJ4aG11cVJTMXJRdG0teElPTUJEZUw0QnRkZDhiYTZGUUZtdw?oc=5",
+     "published": "2026-12-17T02:24:38.000Z",
+     "summary": "Supreme Court to hear Trump appeal of $83M Carroll verdict One America News Network"
+    },
+    {
+     "id": "s2-12",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "Supreme Court Agrees to Take Up Trump’s Bid to Toss E Jean Carroll’s $83 Million Verdict",
+     "url": "https://www.thegatewaypundit.com/2026/12/supreme-court-agrees-take-up-trumps-bid-toss/",
+     "published": "2026-12-16T18:40:17.000Z",
+     "summary": "The US Supreme Court agreed to take up President Trump's bid to toss E. The post Supreme Court Agrees to Take Up Trump’s Bid to Toss E Jean Carroll’s $83 Million Verdict appeared first on The Gateway Pundit."
+    },
+    {
+     "id": "s2-13",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Supreme Court Throws Trump A Lifeline That Could Erase $83 Million E. Jean Carroll Verdict",
+     "url": "https://www.zerohedge.com/political/supreme-court-throws-trump-lifeline-could-erase-83-million-e-jean-carroll-verdict",
+     "published": "2026-12-16T15:05:00.000Z",
+     "summary": "Supreme Court Throws Trump A Lifeline That Could Erase $83 Million E. Jean Carroll Verdict The Supreme Court on Wednesday agreed to hear the Justice Department's bid to put the federal government in President Trump's place as the defendant"
+    },
+    {
+     "id": "s2-14",
+     "side": "far_right",
+     "outlet": "The National Pulse",
+     "outletId": "nationalpulse",
+     "caution": true,
+     "access": "free",
+     "headline": "Supreme Court Reopens Trump’s Fight Against $83 Million E. Jean Carroll Judgment",
+     "url": "https://thenationalpulse.com/2026/12/16/supreme-court-reopens-trumps-fight-against-83-million-e-jean-carroll-judgment/",
+     "published": "2026-12-16T17:40:41.000Z",
+     "summary": "President Donald J. Trump has secured another opportunity to challenge the $83.3 million judgment awarded to E. Jean Carroll, with the Supreme Court agreeing to hear the Justice Department's attempt to have the federal government replace hi"
+    },
+    {
+     "id": "s2-15",
+     "side": "far_right",
+     "outlet": "The Federalist",
+     "outletId": "federalist",
+     "caution": true,
+     "access": "free",
+     "headline": "SCOTUS To Hear Cases On Trump’s E. Jean Carroll Dispute, Gun Magazine Restrictions",
+     "url": "https://thefederalist.com/2026/12/16/scotus-to-hear-cases-on-trumps-e-jean-carroll-dispute-gun-magazine-restrictions/",
+     "published": "2026-12-16T17:31:21.000Z",
+     "summary": "In United States v. Carroll, the Supreme Court will tackle Trump's efforts to toss an $83 million defamation verdict in Carroll's favor."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 10,
+   "sides": {
+    "far_left": 2,
+    "left": 2,
+    "centre": 2,
+    "right": 3,
+    "far_right": 1
+   },
+   "written5": true,
+   "lead": "s3-9",
+   "items": [
+    {
+     "id": "s3-1",
+     "side": "far_left",
+     "outlet": "Novara Media",
+     "outletId": "novara",
+     "caution": true,
+     "access": "free",
+     "headline": "Immigration Agent Who Shot Alex Pretti Charged With Murder",
+     "url": "https://novaramedia.com/2026/12/16/immigration-agent-who-shot-alex-pretti-charged-with-murder/",
+     "published": "2026-12-16T17:05:55.000Z",
+     "summary": "A US border patrol agent has been charged with murder for shooting intensive care nurse Alex Pretti during the Trump administration’s brutal immigration crackdown in Minneapolis. Customs and Border Protection agent Jesus Ochoa, 44, was char"
+    },
+    {
+     "id": "s3-2",
+     "side": "far_left",
+     "outlet": "Morning Star",
+     "outletId": "morningstar",
+     "caution": false,
+     "access": "metered",
+     "headline": "US immigration officer charged with murder for shooting Alex Pretti in Minneapolis",
+     "url": "https://morningstaronline.co.uk/article/us-immigration-officer-charged-murder-shooting-alex-pretti-minneapolis",
+     "published": "2026-12-16T13:46:45.000Z",
+     "summary": "A US Border Patrol agent was charged with murder for shooting Alex Pretti during protests over the Trump administration’s brutal immigration crackdown in Minneapolis. A Minnesota prosecutor charged Jesus Ochoa on Tuesday with second-degree"
+    },
+    {
+     "id": "s3-3",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Minnesota waits to see if the immigration officer charged in Alex Pretti's death turns himself in",
+     "url": "https://www.independent.co.uk/news/world/americas/minnesota-donald-trump-greg-abbott-minneapolis-texas-b3104053.html",
+     "published": "2026-12-16T17:13:28.000Z",
+     "summary": "Minnesota authorities are waiting to see if a U.S. Border Patrol agent turns himself in to face murder charges in the shooting of Alex Pretti"
+    },
+    {
+     "id": "s3-4",
+     "side": "left",
+     "outlet": "Vox",
+     "outletId": "vox",
+     "caution": false,
+     "access": "paid",
+     "headline": "Why Alex Pretti may never get the justice he deserves",
+     "url": "https://www.vox.com/today-explained-newsletter/514477/alex-pretti-agent-prosecution",
+     "published": "2026-12-16T21:55:00.000Z",
+     "summary": "This story appeared in Today, Explained, a daily newsletter that helps you understand the most compelling news and stories of the day. Subscribe here. Nearly 11 months after two federal agents shot and killed a nurse on a Minneapolis street"
+    },
+    {
+     "id": "s3-5",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "How the Alex Pretti murder case pits states rights against Trump’s government — and pardon power",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/alex-pretti-murder-federal-court-jesus-ochoa-b3104027.html",
+     "published": "2026-12-16T17:06:44.000Z",
+     "summary": "Minnesota prosecutors are prepared for a legal fight if Trump’s DOJ tries to move the case against Jesus Ochoa into federal court"
+    },
+    {
+     "id": "s3-6",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Frey: Murder charges in Alex Pretti shooting ‘not enough’",
+     "url": "https://thehill.com/homenews/state-watch/6284093-alex-pretti-shooting-minnesota-charges-ice-shooting-jacob-frey/",
+     "published": "2026-12-16T14:24:04.000Z",
+     "summary": "Minneapolis Mayor Jacob Frey (D) bashed the federal government for failing to pursue charges against the Immigration and Customs Enforcement (ICE) officer who fatally shot Alex Pretti, calling the state charges “not enough.” “Ultimately, it"
+    },
+    {
+     "id": "s3-7",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+     "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no",
+     "published": "2026-12-16T19:26:16.000Z",
+     "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen."
+    },
+    {
+     "id": "s3-8",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Immigration officer who fatally shot Alex Pretti acted ‘outside the scope of his duties’: Attorney",
+     "url": "https://thehill.com/homenews/state-watch/6284473-minnesota-renee-good-alex-pretti-shootings-dhs-force-attorney/",
+     "published": "2026-12-16T15:34:24.000Z",
+     "summary": "A civil rights attorney said the immigration officer who fatally shot Alex Pretti, who was killed in January during a confrontation in Minneapolis, likely acted outside his enforcement duties and can be subject to state prosecution. Antonio"
+    },
+    {
+     "id": "s3-9",
+     "side": "right",
+     "outlet": "New York Post",
+     "outletId": "nypost",
+     "caution": true,
+     "access": "free",
+     "headline": "Border patrol agent charged in Alex Pretti murder | The Low Down",
+     "url": "https://nypost.com/video/border-patrol-agent-charged-in-alex-pretti-murder-the-low-down/",
+     "published": "2026-12-16T16:39:30.000Z",
+     "summary": "Following second-degree murder charges against the federal officer who allegedly killed Alex Pretti, TMZ and the New York Post break down the political and legal fallout."
+    },
+    {
+     "id": "s3-10",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Editor Daily Rundown: ICE Agent Charged With Murder In Alex Pretti Shooting",
+     "url": "https://dailycaller.com/2026/12/16/ice-agent-minnesota-alex-pretti-shooting-murder-charge",
+     "published": "2026-12-16T14:59:44.000Z",
+     "summary": "Bail set at $1 million"
+    },
+    {
+     "id": "s3-11",
+     "side": "right",
+     "outlet": "Reason",
+     "outletId": "reason",
+     "caution": false,
+     "access": "free",
+     "headline": "Murder Charges Against the Agent Who Killed Alex Pretti Refute the Government's Lies About the Shooting",
+     "url": "https://reason.com/2026/12/16/murder-charges-against-the-agent-who-killed-alex-pretti-refute-the-governments-lies-about-the-shooting/",
+     "published": "2026-12-16T19:50:27.000Z",
+     "summary": "The details of the criminal complaint against Jesus Ochoa confirm that Pretti posed no threat that would justify the use of deadly force."
+    },
+    {
+     "id": "s3-12",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "Lame-Duck Minneapolis Prosecutor Whose Murder Case Against a State Trooper Collapsed Now Charges Border Patrol Agent in Pretti Killing",
+     "url": "https://www.thegatewaypundit.com/2026/12/lame-duck-minneapolis-prosecutor-whose-murder-case-against/",
+     "published": "2026-12-16T19:20:20.000Z",
+     "summary": "A Minnesota prosecutor on Tuesday charged Border Patrol agent Jesus Ochoa, 44, of McAllen, Texas, with two counts of second-degree murder in the January 24 shooting of Alex Pretti in Minneapolis. The post Lame-Duck Minneapolis Prosecutor Wh"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 9,
+   "sides": {
+    "far_left": 0,
+    "left": 2,
+    "centre": 5,
+    "right": 1,
+    "far_right": 1
+   },
+   "written5": true,
+   "lead": "s4-11",
+   "items": [
+    {
+     "id": "s4-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says",
+     "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
+     "published": "2026-12-16T21:15:50.000Z",
+     "summary": "The Israeli military said it had inadvertently fired an artillery shell at a U.N. facility. Israel’s new prime minister, Gadi Eisenkot, expressed regret and ordered an investigation."
+    },
+    {
+     "id": "s4-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Outcry as four UN peacekeepers killed in direct hit by Israeli artillery fire in Syria",
+     "url": "https://www.independent.co.uk/news/world/middle-east/israel-nepalese-un-peacekeepers-southern-syria-b3104249.html",
+     "published": "2026-12-17T05:05:15.000Z",
+     "summary": "Ten other UN personnel were wounded after an Israeli shell hit a peacekeeping mission in southern Syria"
+    },
+    {
+     "id": "s4-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Israeli artillery shell kills 4 U.N. peacekeepers in Syria",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/16/artillery-shell-kills-four-un-peacekeepers-in-syria/1731797450763/",
+     "published": "2026-12-16T20:11:07.000Z",
+     "summary": "The Israeli military said in a statement that it \"inadvertently struck a U.N. facility\" in Syria Wednesday, with four peacekeepers reported dead."
+    },
+    {
+     "id": "s4-4",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+     "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
+     "published": "2026-12-16T16:46:13.000Z",
+     "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility."
+    },
+    {
+     "id": "s4-5",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "UN peacekeepers from Nepal killed in Israeli strike in Syria",
+     "url": "https://www.dw.com/en/un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-16T16:30:00.000Z",
+     "summary": "Israel's military confirmed that an artillery shell hit a United Nations facility in southern Syria, expressing regret over the \"unintended hit.\""
+    },
+    {
+     "id": "s4-6",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Several UN peacekeepers from Nepal killed in Israeli strike in Syria",
+     "url": "https://www.dw.com/en/several-un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-16T16:30:00.000Z",
+     "summary": "Israel's military confirmed that an artillery shell hit a UN facility in southern Syria, expressing regret over the \"unintended hit\" that it says killed four people. Syria has called the strike a \"blatant attack.\""
+    },
+    {
+     "id": "s4-7",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Israeli strike kills 4 Nepalese peacekeepers at UN facility in Syria",
+     "url": "https://www.france24.com/en/video/20261217-israeli-strike-kills-4-nepalese-peacekeepers-at-un-facility-in-syria",
+     "published": "2026-12-17T10:52:52.000Z",
+     "summary": "Israeli forces killed four UN peacekeepers from Nepal on Wednesday in what it called an accidental strike inside Syria, posing an early challenge for Prime Minister Gadi Eisenkot as he tries to rehabilitate his country's global standing. Th"
+    },
+    {
+     "id": "s4-8",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Israeli strike on UN site in Syria kills three Nepalese peacekeepers and injures a dozen others",
+     "url": "https://www.euronews.com/2026/12/16/israeli-strike-on-un-site-in-syria-kills-two-nepalese-peacekeepers-and-injures-a-dozen-oth",
+     "published": "2026-12-16T18:54:54.000Z",
+     "summary": "The attack comes amid a wider dispute over Israel's military presence in a UN-monitored buffer zone, established under a 1974 agreement with Syria."
+    },
+    {
+     "id": "s4-9",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Israeli says military 'inadvertently' hit UN post in Syria, killing two peacekeepers",
+     "url": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
+     "published": "2026-12-16T16:24:39.000Z",
+     "summary": "Two UN peacekeepers from Nepal died on Wednesday after an Israeli military strike struck a UN post in southern Syria. Israel expressed regret over the incident, which it said happened \"inadvertently\" while Syria denounced it as a \"blatant a"
+    },
+    {
+     "id": "s4-10",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Israeli Military Kills Four UN Peacekeepers In Southern Syria",
+     "url": "https://dailycaller.com/2026/12/16/israeli-military-kills-four-peacekeepers-syria-united-nation-nepal",
+     "published": "2026-12-16T19:04:20.000Z",
+     "summary": "‘Grave violation’"
+    },
+    {
+     "id": "s4-11",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Israeli Artillery Fire Kills Four UN Peacekeepers, Wounds 10, In Southern Syria",
+     "url": "https://www.zerohedge.com/geopolitical/israeli-artillery-fire-kills-four-un-peacekeepers-wounds-10-southern-syria",
+     "published": "2026-12-17T01:50:00.000Z",
+     "summary": "Israeli Artillery Fire Kills Four UN Peacekeepers, Wounds 10, In Southern Syria Israel's IDF military has confirmed it was behind an attack on southern Syria which killed several United Nations peacekeepers. The casualty toll is significant"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 9,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 5,
+    "right": 1,
+    "far_right": 2
+   },
+   "written5": true,
+   "lead": "s5-2",
+   "items": [
+    {
+     "id": "s5-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Police foil $200M Nvidia chip heist after dramatic California freeway chase involving stolen big rig",
+     "url": "https://www.independent.co.uk/news/world/americas/crime/nvidia-chips-stolen-california-arrests-b3103915.html",
+     "published": "2026-12-16T15:45:10.000Z",
+     "summary": "Authorities near Los Angeles say they’ve found an estimated $200 million in stolen Nvidia computing chips after chasing down a stolen tractor-trailer"
+    },
+    {
+     "id": "s5-2",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Stolen Nvidia chips worth $200 million recovered in southern California",
+     "url": "https://www.upi.com/Top_News/US/2026/12/16/California-stolen-Nvidia-chips-recovered/6681797427179/",
+     "published": "2026-12-16T15:08:59.000Z",
+     "summary": "Several police departments were involved in a Nvidia chip recovery operation from two trucks in the Inland Empire commercial zone east of Los Angeles."
+    },
+    {
+     "id": "s5-3",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "$200 million of Nvidia chips found in stolen trucks in California",
+     "url": "https://www.dw.com/en/200-million-of-nvidia-chips-found-in-stolen-trucks-in-california/a-80246488?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-17T04:07:00.000Z",
+     "summary": "Two men have been arrested in connection with the haul uncovered near Los Angeles earlier in December. It's not the first time an Nvidia chip shipment has gone missing in California."
+    },
+    {
+     "id": "s5-4",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+     "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+     "published": "2026-12-16T23:11:24.000Z",
+     "summary": "Nvidia is already facing questions from Congress about the distribution and sales of its AI chips in the wake of the Jensen Huang scandal."
+    },
+    {
+     "id": "s5-5",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "California authorities recover $200M in stolen Nvidia chips",
+     "url": "https://thehill.com/policy/technology/6285971-california-recovers-stolen-nvidia-chips/",
+     "published": "2026-12-16T21:07:15.000Z",
+     "summary": "California authorities have recovered hundreds of millions of dollars’ worth of Nvidia chips that had been stolen, local police said. In a Tuesday post on the social platform X, Fontana, Calif., police said that Ontario, Calif., police last"
+    },
+    {
+     "id": "s5-6",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "California police chase uncovers $200 million of stolen Nvidia chips",
+     "url": "https://www.euronews.com/video/2026/12/17/california-police-chase-uncovers-200-million-of-stolen-nvidia-chips",
+     "published": "2026-12-17T11:10:53.000Z",
+     "summary": "Police in Southern California have recovered stolen Nvidia computing chips worth an estimated $200 million after stopping a stolen tractor-trailer."
+    },
+    {
+     "id": "s5-7",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Two Illegal Aliens Charged After Police Recover $200 Million In Stolen Nvidia Chips",
+     "url": "https://dailycaller.com/2026/12/16/illegal-aliens-charged-felony-stolen-nvidia-chips-recovered-police-california",
+     "published": "2026-12-16T19:19:10.000Z",
+     "summary": "The FBI and local authorities are investigating the case"
+    },
+    {
+     "id": "s5-8",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "$200 Million in Stolen NVIDIA Chips Recovered from 'Sophisticated Criminal Syndicate'",
+     "url": "https://www.breitbart.com/tech/2026/12/16/34377317200-million-in-stolen-nvidia-chips-recovered-from-sophisticated-criminal-syndicate/",
+     "published": "2026-12-16T15:28:43.000Z",
+     "summary": "A multi-department effort by Southern California police has recovered NVIDIA chips valued at more than $200 million and arrested two men in connection with the cargo theft earlier this month. The post $200 Million in Stolen NVIDIA Chips Rec"
+    },
+    {
+     "id": "s5-9",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Calif.: Authorities recover over $200M in stolen Nvidia chips, arrest 2 illegal alien suspects from India",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOejdkeHZGR2dZOC1ySHFPS2hnMmhSSm9NWWlvcjhENzVTQUJiRml2Z1FJRVNFamxOcnR1c2hwajNWUUF3dXhTRUo2VEViUHE4VmtWVnpmSDZhcWhwNnlFZlY4QVBCbFF2aTlNNV85Y1hiYzRfa0NuOEdoUWxRay14aVlXNFpneFhmb0ZJaTBkZ3FGZ0VCQnZGSnFGN29zclpLMUdlcWI0UDh1eXFpR1lUaFd2djZPVzVZZVVoUUo5V3BoTlVTNF81eXU3MUk?oc=5",
+     "published": "2026-12-17T07:06:54.000Z",
+     "summary": "Calif.: Authorities recover over $200M in stolen Nvidia chips, arrest 2 illegal alien suspects from India One America News Network"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rank": 6,
+   "outlets": 7,
+   "sides": {
+    "far_left": 1,
+    "left": 1,
+    "centre": 2,
+    "right": 1,
+    "far_right": 2
+   },
+   "written5": true,
+   "lead": "s6-3",
+   "items": [
+    {
+     "id": "s6-1",
+     "side": "far_left",
+     "outlet": "Novara Media",
+     "outletId": "novara",
+     "caution": true,
+     "access": "free",
+     "headline": "Tommy Robinson Gets 12-Month Suspended Sentence for Harassing Journalists",
+     "url": "https://novaramedia.com/2026/12/16/tommy-robinson-gets-12-month-suspended-sentence-for-harassing-journalists/",
+     "published": "2026-12-16T15:07:02.000Z",
+     "summary": "Far-right activist Stephen Yaxley-Lennon – who goes by the alias Tommy Robinson – has been given a sentence of 12 months, suspended for two years, for harassing two Daily Mail journalists. Yaxley-Lennon was sentenced at Southwark crown cour"
+    },
+    {
+     "id": "s6-2",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists",
+     "url": "https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html",
+     "published": "2026-12-16T13:32:31.000Z",
+     "summary": "The anti-immigrant agitator, whose real name is Stephen Yaxley-Lennon, was convicted in October of harassing two journalists and causing fear of violence."
+    },
+    {
+     "id": "s6-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Tommy Robinson avoids prison for harassing journalists",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/16/tommy-robinson-suspended-prison-sentence-harassment/5631797441529/",
+     "published": "2026-12-16T17:28:30.000Z",
+     "summary": "Far-right activist Tommy Robinson will not go to prison for harassing two journalists after receiving a suspended 12-month prison sentence."
+    },
+    {
+     "id": "s6-4",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "UK far-right activist Tommy Robinson given suspended jail term for harassing journalists",
+     "url": "https://www.euronews.com/2026/12/16/uk-far-right-activist-tommy-robinson-given-suspended-jail-term-for-harassing-journalists",
+     "published": "2026-12-16T13:31:27.000Z",
+     "summary": "The anti-immigration activist hired private investigators to track down the reporters' home addresses after a newspaper report of him on holiday."
+    },
+    {
+     "id": "s6-5",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Tommy Robinson spared jail yet again despite string of previous convictions after using 'bully-boy tactics' against Daily Mail journalists who exposed his UK riots shame",
+     "url": "https://www.dailymail.com/news/article-16373337/Tommy-Robinson-spared-jail-harassing-Daily-Mail-journalists.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-16T15:34:02.000Z",
+     "summary": "The former English Defence League leader was convicted in October after using 'bully-boy, intimidatory tactics' to threaten the journalists."
+    },
+    {
+     "id": "s6-6",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "Tommy Robinson Walks Free, Spared Prison",
+     "url": "https://www.thegatewaypundit.com/2026/12/holdtommy-robinson-walks-free-spared-prison/",
+     "published": "2026-12-16T17:40:01.000Z",
+     "summary": "British patriot and free-speech campaigner Tommy Robinson walked out of Southwark Crown Court a free man on Wednesday, spared prison after a judge handed him a 12-month sentence suspended for two years. The post Tommy Robinson Walks Free, S"
+    },
+    {
+     "id": "s6-7",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "Tommy Robinson Breaks His Silence in the Car to Court: The Daily Mail Exposed His Family, and He Became the One Facing Prison",
+     "url": "https://www.thegatewaypundit.com/2026/12/tommy-robinson-breaks-his-silence-car-court-daily/",
+     "published": "2026-12-16T23:00:04.000Z",
+     "summary": "Early Wednesday morning, Tommy Robinson sat in the back of a car in a suit, on his way to court, and recorded a raw, nine-minute video explaining exactly why he was there. The post Tommy Robinson Breaks His Silence in the Car to Court: The"
+    },
+    {
+     "id": "s6-8",
+     "side": "far_right",
+     "outlet": "TheBlaze",
+     "outletId": "blaze",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Twist in Tommy Robinson case delivers British left a major DEFEAT",
+     "url": "https://www.theblaze.com/news/court-delivers-british-left-a-major-defeat-in-tommy-robinson-case",
+     "published": "2026-12-16T16:50:00.000Z",
+     "summary": "British liberals who have endeavored for years to take Tommy Robinson off the board were disappointed again after his sentencing hearing Wednesday. For supposedly doxxing freelance reporter Andrew Young and Daily Mail editor Jacob Dirnhuber"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rank": 7,
+   "outlets": 6,
+   "sides": {
+    "far_left": 1,
+    "left": 2,
+    "centre": 2,
+    "right": 1,
+    "far_right": 0
+   },
+   "written5": true,
+   "lead": "s7-4",
+   "items": [
+    {
+     "id": "s7-1",
+     "side": "far_left",
+     "outlet": "Morning Star",
+     "outletId": "morningstar",
+     "caution": false,
+     "access": "metered",
+     "headline": "Russia and Ukraine exchange hundreds of prisoners of war",
+     "url": "https://morningstaronline.co.uk/article/russia-ukraine-exchange-hundreds-prisoners-war",
+     "published": "2026-12-16T13:44:28.000Z",
+     "summary": "RUSSIA and Ukraine exchanged 502 prisoners from each side today in a deal overseen by envoys from the United States. The exchange brought the total released in two days to just over 2,000 — the biggest such swap of the nearly five-year-old"
+    },
+    {
+     "id": "s7-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump thanks both Putin and Zelensky for record Russia-Ukraine prisoner swap",
+     "url": "https://www.independent.co.uk/news/world/europe/trump-putin-zelensky-prisoner-swap-ukraine-b3104314.html",
+     "published": "2026-12-17T08:22:47.000Z",
+     "summary": "More than 18,000 Russians and Ukrainians have been returned from captivity since Moscow launched its invasion in February 2022"
+    },
+    {
+     "id": "s7-3",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
+     "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
+     "published": "2026-12-16T15:38:52.000Z",
+     "summary": "The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia."
+    },
+    {
+     "id": "s7-4",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump thanks Putin, Zelensky, envoys for largest prisoner swap of Ukraine war",
+     "url": "https://thehill.com/policy/international/6286587-trump-largest-russia-ukraine-prisoner-swap/",
+     "published": "2026-12-17T01:57:39.000Z",
+     "summary": "President Trump on Wednesday thanked Russian President Vladimir Putin and Ukrainian President Volodymyr Zelensky, as well as special envoys Steve Witkoff and Jared Kushner, for the largest prisoner swap of the Russia-Ukraine war. “Today was"
+    },
+    {
+     "id": "s7-5",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+     "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
+     "published": "2026-12-16T14:22:58.000Z",
+     "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war."
+    },
+    {
+     "id": "s7-6",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Russia and Ukraine conduct their biggest prisoner swap as Witkoff and Kushner look on",
+     "url": "https://www.washingtonexaminer.com/news/world/4835972/russia-ukraine-prisoner-swap-witkoff-kushner/",
+     "published": "2026-12-16T16:11:17.000Z",
+     "summary": "Russia and Ukraine exchanged 502 prisoners from each side Wednesday in a deal overseen by U.S. envoys, officials said, bringing the total released in two days to just over 2,000 — the biggest such swap of the nearly 5-year-old war. Moscow a"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rank": 8,
+   "outlets": 6,
+   "sides": {
+    "far_left": 0,
+    "left": 2,
+    "centre": 3,
+    "right": 1,
+    "far_right": 0
+   },
+   "written5": true,
+   "lead": "s8-6",
+   "items": [
+    {
+     "id": "s8-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+     "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+     "published": "2026-12-17T09:59:35.000Z",
+     "summary": "Ms. Duterte, a scion of a powerful political family, is likely to be ousted after the Philippine Senate convicted her of amassing unexplained wealth."
+    },
+    {
+     "id": "s8-2",
+     "side": "left",
+     "outlet": "HuffPost",
+     "outletId": "huffpost",
+     "caution": false,
+     "access": "free",
+     "headline": "Philippine Senators Find Sara Duterte Guilty Of Having Unexplained Wealth After Impeachment Trial",
+     "url": "https://www.huffpost.com/entry/philippines-sara-duterte-impeachment-trial_n_6b23abf8e4b0be1abaf1176e",
+     "published": "2026-12-17T09:36:04.000Z",
+     "summary": "The verdict is a major setback for the daughter of former President Rodrigo Duterte who has declared that she would seek the presidency in 2028."
+    },
+    {
+     "id": "s8-3",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Philippine VP Sara Duterte impeached by Senate, ousted from office",
+     "url": "https://www.dw.com/en/philippine-vp-sara-duterte-impeached-by-senate-ousted-from-office/a-80247305?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-17T09:14:00.000Z",
+     "summary": "Vice President Sara Duterte faced impeachment over alleged accumulation of unexplained wealth. The move makes Duterte ineligible to be the next president of the Philippines."
+    },
+    {
+     "id": "s8-4",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+     "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o",
+     "published": "2026-12-17T11:20:14.000Z",
+     "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth."
+    },
+    {
+     "id": "s8-5",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Philippine Senate votes to oust VP Duterte, barring her presidential bid",
+     "url": "https://www.france24.com/en/asia-pacific/20261217-senate-votes-to-oust-philippine-vp-duterte-from-office",
+     "published": "2026-12-17T09:25:34.000Z",
+     "summary": "The Philippine Senate, acting as an impeachment court, found Vice President Sara Duterte guilty on Thursday of amassing unexplained wealth. The court ruled to expel the daughter of maverick former president Rodrigo Duterte from office and b"
+    },
+    {
+     "id": "s8-6",
+     "side": "right",
+     "outlet": "New York Post",
+     "outletId": "nypost",
+     "caution": true,
+     "access": "free",
+     "headline": "Philippine VP Sara Duterte removed from office over unexplained wealth",
+     "url": "https://nypost.com/2026/12/17/world-news/philippine-vp-sara-duterte-guilty-of-having-unexplained-wealth-after-impeachment-trial/",
+     "published": "2026-12-17T10:02:28.000Z",
+     "summary": "Philippine senators voted to convict Vice President Sara Duterte of unexplained wealth, triggering her removal and permanent ban from office."
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rank": 9,
+   "outlets": 6,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 2,
+    "right": 0,
+    "far_right": 3
+   },
+   "written5": true,
+   "lead": "s9-4",
+   "items": [
+    {
+     "id": "s9-1",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "Nvidia CEO Jensen Huang Admits to Even More Foreign Hookups",
+     "url": "https://newrepublic.com/post/219103/nvidia-ceo-jensen-huang-even-more-affairs",
+     "published": "2026-12-16T15:32:34.000Z",
+     "summary": "Nvidia CEO Jensen Huang reportedly admitted to having even more affairs with foreign nationals, raising serious concerns about whether his conduct left him vulnerable to blackmail or influence by foreign intelligence services. Speaking in a"
+    },
+    {
+     "id": "s9-2",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Nvidia CEO Jensen Huang admits to relations with more foreign women",
+     "url": "https://www.upi.com/Top_News/US/2026/12/16/jensen-huang-foreign-national-affairs/4381797430753/",
+     "published": "2026-12-16T14:30:03.000Z",
+     "summary": "Nvidia CEO Jensen Huang admitted to having sex with other foreign nationals in a closed-door Congressional committee meeting last week."
+    },
+    {
+     "id": "s9-3",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+     "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+     "published": "2026-12-16T12:55:28.000Z",
+     "summary": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said."
+    },
+    {
+     "id": "s9-4",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Nvidia Boss Jensen Huang Admits to More Affairs with 'Foreign' Women",
+     "url": "https://www.breitbart.com/tech/2026/12/16/nvidia-boss-jensen-huang-admits-to-more-affairs-with-foreign-women/",
+     "published": "2026-12-16T18:00:26.000Z",
+     "summary": "Nvidia CEO Jensen Huang told a closed-door House Intelligence Committee hearing last week that he had affairs with more foreign nationals than he had previously acknowledged, including at least one woman in Taiwan, according to people brief"
+    },
+    {
+     "id": "s9-5",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Report: Nvidia’s Huang admits to affairs with additional foreign nationals",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZVpCaUpUcl9TNWxsSndjN2JPQlFCaHE3dUZtSVQ1S3V2Vk1FUFo3WnFqX1FXTHlyMU9LbWExbzlSQXZhOGxrd3FoeU9VdkdPdTNHUkN6a0VyblhBejc0aDRRai1QU3hWdEVTNU9KdGFiLVdjeDFCS0FEWWVLWUt2a0o0LV83RGFzTDhzY1Rhc2dTb0ZBUUNqaHVlYVMwUDZ0?oc=5",
+     "published": "2026-12-16T20:46:31.000Z",
+     "summary": "Report: Nvidia’s Huang admits to affairs with additional foreign nationals One America News Network"
+    },
+    {
+     "id": "s9-6",
+     "side": "far_right",
+     "outlet": "American Greatness",
+     "outletId": "amgreatness",
+     "caution": true,
+     "access": "free",
+     "headline": "Letitia James Launches Investigation of Nvidia Over Jensen Huang Affairs",
+     "url": "https://amgreatness.com/2026/12/17/letitia-james-launches-investigation-of-nvidia-over-jensen-huang-affairs/",
+     "published": "2026-12-17T10:22:53.000Z",
+     "summary": "James's office sent Nvidia a subpoena in November seeking information about Huang's contacts with the Trump administration. Source"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rank": 10,
+   "outlets": 5,
+   "sides": {
+    "far_left": 2,
+    "left": 0,
+    "centre": 1,
+    "right": 1,
+    "far_right": 1
+   },
+   "written5": true,
+   "lead": "s10-1",
+   "items": [
+    {
+     "id": "s10-1",
+     "side": "far_left",
+     "outlet": "The Real News Network",
+     "outletId": "therealnews",
+     "caution": false,
+     "access": "free",
+     "headline": "Pentagon to send troops to Guantánamo Bay for training exercises as threats against Cuba intensify",
+     "url": "https://therealnews.com/pentagon-guantanamo-bay-cuba",
+     "published": "2026-12-16T21:52:07.000Z",
+     "summary": "The welcome sign at Naval Station Guantanamo Bay on June 25, 2023 at Guantanamo Bay, Cuba. Photo by Elise Swain/Getty Images \" data-large-file=\"https://i0.wp.com/therealnews.com/wp-content/uploads/2026/12/GettyImages-2162696542-scaled.jpg?f"
+    },
+    {
+     "id": "s10-2",
+     "side": "far_left",
+     "outlet": "Truthout",
+     "outletId": "truthout",
+     "caution": false,
+     "access": "free",
+     "headline": "Pentagon to Send Troops to Guantánamo Bay as Threats Against Cuba Intensify",
+     "url": "https://truthout.org/articles/pentagon-to-send-troops-to-guantanamo-bay-as-threats-against-cuba-intensify/",
+     "published": "2026-12-16T22:13:03.000Z",
+     "summary": "“Something’s going to happen with Cuba over the next two years,” Trump said this week."
+    },
+    {
+     "id": "s10-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "U.S. military to send troops to Guantanamo Bay for training exercise",
+     "url": "https://www.upi.com/Top_News/US/2026/12/16/latam-us-pentagon-troops-guantanamo-bay-cuba/4581797436655/",
+     "published": "2026-12-16T16:12:00.000Z",
+     "summary": "The Pentagon is planning a training exercise at the U.S. military base at Guantanamo Bay in the coming weeks involving potentially hundreds of troops."
+    },
+    {
+     "id": "s10-4",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "US to send hundreds more troops to Guantanamo Bay for military exercises",
+     "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4835803/us-troops-guantanamo-bay-military-exercise/",
+     "published": "2026-12-16T16:04:41.000Z",
+     "summary": "The Pentagon will transfer hundreds of troops to Guantanamo Bay’s military base for training exercises over the next few weeks. The move, first reported by NBC News on Tuesday, comes amid the United States intensifying political and economi"
+    },
+    {
+     "id": "s10-5",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "US Military May Bolster Troop Presence At Guantanamo Bay For \"Training Exercise\" In Near-Term",
+     "url": "https://www.zerohedge.com/geopolitical/us-military-may-bolster-troop-presence-guantanamo-bay-training-exercise-near-term",
+     "published": "2026-12-17T02:25:00.000Z",
+     "summary": "US Military May Bolster Troop Presence At Guantanamo Bay For \"Training Exercise\" In Near-Term Days after The New York Times reported that the Trump administration had escalated its regime-change campaign against Cuba's communist leadership,"
+    }
+   ]
+  }
+ ]
+}

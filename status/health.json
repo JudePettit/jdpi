@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T19:33:08.422Z",
+  "generated": "2026-12-17T15:57:00.560Z",
   "ok": false,
   "problems": 3,
   "failing": [
@@ -19,5 +19,5 @@
       "detail": "last scheduled run failure on 2026-12-05 04:42 UTC: https://github.com/JudePettit/jdpi/actions/runs/47480083049"
     }
   ],
-  "run": "https://github.com/JudePettit/jdpi/actions/runs/49885699168"
+  "run": "https://github.com/JudePettit/jdpi/actions/runs/50094802705"
 }

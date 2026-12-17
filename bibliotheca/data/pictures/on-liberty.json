@@ -1,6 +1,6 @@
 {
  "slug": "on-liberty",
- "built": "2026-12-16",
+ "built": "2026-12-17",
  "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
  "pictures": [
   {
@@ -40,6 +40,224 @@
      1.14
     ],
     "seconds": 22
+   }
+  },
+  {
+   "id": "carlyle-watts",
+   "place": {
+    "chapters": [
+     0,
+     0
+    ]
+   },
+   "file": "File:George Frederic Watts (1817-1904) - Thomas Carlyle - NPG 1002 - National Portrait Gallery.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:George_Frederic_Watts_(1817-1904)_-_Thomas_Carlyle_-_NPG_1002_-_National_Portrait_Gallery.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/George_Frederic_Watts_%281817-1904%29_-_Thomas_Carlyle_-_NPG_1002_-_National_Portrait_Gallery.jpg/500px-George_Frederic_Watts_%281817-1904%29_-_Thomas_Carlyle_-_NPG_1002_-_National_Portrait_Gallery.jpg",
+   "width": 500,
+   "height": 616,
+   "title": "Portrait of Thomas Carlyle (1795-1881)",
+   "author": "George Frederic Watts",
+   "date": "1868",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "George Frederic Watts",
+     "year": 1904,
+     "source": "https://www.wikidata.org/wiki/Q183245"
+    }
+   ],
+   "bytes": 55545,
+   "read": "2026-12-17",
+   "alt": "Portrait of Thomas Carlyle, painted by George Frederic Watts in 1868",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "death-of-socrates-david",
+   "place": {
+    "chapters": [
+     2,
+     2
+    ]
+   },
+   "file": "File:The Death of Socrates MET DP-13139-001.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Death_of_Socrates_MET_DP-13139-001.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/The_Death_of_Socrates_MET_DP-13139-001.jpg/500px-The_Death_of_Socrates_MET_DP-13139-001.jpg",
+   "width": 500,
+   "height": 333,
+   "title": "The Death of Socrates",
+   "author": "Jacques-Louis David",
+   "date": "1787",
+   "licence": "CC0",
+   "licenceUrl": null,
+   "basis": "cc",
+   "bytes": 36973,
+   "read": "2026-12-17",
+   "alt": "The Death of Socrates, painted by Jacques-Louis David in 1787",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "humboldt-oldermann",
+   "place": {
+    "chapters": [
+     3,
+     3
+    ]
+   },
+   "file": "File:W.v.Humboldt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:W.v.Humboldt.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/W.v.Humboldt.jpg/500px-W.v.Humboldt.jpg",
+   "width": 500,
+   "height": 635,
+   "title": "Wilhelm von Humboldt, German government functionary, diplomat, philosopher, 1767–1835",
+   "author": "Lithographie von Friedrich Oldermann nach einem Gemälde von Franz Krüger ( https://www.sammlungen.hu-berlin.de/dokumente/6012/ )",
+   "date": "Probably before 1835",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Friedrich Oldermann",
+     "year": 1874,
+     "source": "https://www.wikidata.org/wiki/Q55893026"
+    },
+    {
+     "name": "Franz Krüger",
+     "year": 1857,
+     "source": "https://www.wikidata.org/wiki/Q568298"
+    }
+   ],
+   "bytes": 119745,
+   "read": "2026-12-17",
+   "alt": "Portrait of Wilhelm von Humboldt, a lithograph by Friedrich Oldermann after a painting by Franz Krüger",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "mormon-caravan-marie",
+   "place": {
+    "chapters": [
+     4,
+     4
+    ]
+   },
+   "file": "File:Adrien-Emmanuel-Marie-A-caravan-of-Mormon-neophytes-en-route-1874.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adrien-Emmanuel-Marie-A-caravan-of-Mormon-neophytes-en-route-1874.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Adrien-Emmanuel-Marie-A-caravan-of-Mormon-neophytes-en-route-1874.jpg/500px-Adrien-Emmanuel-Marie-A-caravan-of-Mormon-neophytes-en-route-1874.jpg",
+   "width": 500,
+   "height": 359,
+   "title": "An engraving published in Le monde (1874) based on an 1868 drawing by Adrien-Emmanuel Marie. Depicts a traveling company of Latter-day Saints in 1868.",
+   "author": "Adrien Marie",
+   "date": "published 1874",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Adrien Marie",
+     "year": 1891,
+     "source": "https://www.wikidata.org/wiki/Q18507698"
+    }
+   ],
+   "bytes": 81016,
+   "read": "2026-12-17",
+   "alt": "A travelling company of Latter-day Saints in 1868, an engraving published in 1874 from a drawing by Adrien Marie",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "bentham-pickersgill",
+   "place": {
+    "chapters": [
+     5,
+     5
+    ]
+   },
+   "file": "File:Jeremy Bentham by Henry William Pickersgill detail.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg/500px-Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg",
+   "width": 500,
+   "height": 679,
+   "title": "Jeremy Bentham",
+   "author": "Henry William Pickersgill",
+   "date": null,
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Henry William Pickersgill",
+     "year": 1875,
+     "source": "https://www.wikidata.org/wiki/Q3133160"
+    }
+   ],
+   "bytes": 43227,
+   "read": "2026-12-17",
+   "alt": "Portrait of Jeremy Bentham, painted by Henry William Pickersgill",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
    }
   }
  ]

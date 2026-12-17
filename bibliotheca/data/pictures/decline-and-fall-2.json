@@ -1,6 +1,6 @@
 {
  "slug": "decline-and-fall-2",
- "built": "2026-12-06",
+ "built": "2026-12-17",
  "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
  "pictures": [
   {
@@ -40,6 +40,82 @@
      1.14
     ],
     "seconds": 22
+   }
+  },
+  {
+   "id": "constantine-capitoline",
+   "place": {
+    "chapters": [
+     17,
+     17
+    ]
+   },
+   "file": "File:Statua di Costantino ai musei capitolini.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Statua_di_Costantino_ai_musei_capitolini.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Statua_di_Costantino_ai_musei_capitolini.jpg/500px-Statua_di_Costantino_ai_musei_capitolini.jpg",
+   "width": 500,
+   "height": 716,
+   "title": "Statua di Costantino ai musei capitolini",
+   "author": "Merulana",
+   "date": "2022-12-04 16:28:03",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "basis": "photographer",
+   "threeD": true,
+   "bytes": 84119,
+   "read": "2026-12-17",
+   "alt": "The statue of Constantine in the Capitoline Museums, photographed by Merulana in 2022",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "julian-solidus",
+   "place": {
+    "chapters": [
+     23,
+     23
+    ]
+   },
+   "file": "File:Gold Solidus of Julian the Apostate, Sirmium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gold_Solidus_of_Julian_the_Apostate,_Sirmium.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Gold_Solidus_of_Julian_the_Apostate%2C_Sirmium.jpg/500px-Gold_Solidus_of_Julian_the_Apostate%2C_Sirmium.jpg",
+   "width": 500,
+   "height": 505,
+   "title": "Gold Solidus of Julian the Apostate, Sirmium",
+   "author": "ANS",
+   "date": "between 361 and 363",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "basis": "photographer",
+   "threeD": true,
+   "bytes": 110571,
+   "read": "2026-12-17",
+   "alt": "A gold solidus of Julian the Apostate, Sirmium",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     50,
+     1.04
+    ],
+    "to": [
+     50,
+     44,
+     1.14
+    ],
+    "seconds": 24
    }
   }
  ]

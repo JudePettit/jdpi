@@ -1,0 +1,348 @@
+{
+ "slug": "reflections-on-the-revolution-in-france",
+ "built": "2026-12-17",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "burke-reynolds",
+   "place": "front",
+   "file": "File:Sir Joshua Reynolds - Edmund Burke, 1729 - 1797. Statesman, orator and author - PG 2362 - National Galleries of Scotland.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sir_Joshua_Reynolds_-_Edmund_Burke,_1729_-_1797._Statesman,_orator_and_author_-_PG_2362_-_National_Galleries_of_Scotland.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Sir_Joshua_Reynolds_-_Edmund_Burke%2C_1729_-_1797._Statesman%2C_orator_and_author_-_PG_2362_-_National_Galleries_of_Scotland.jpg/500px-Sir_Joshua_Reynolds_-_Edmund_Burke%2C_1729_-_1797._Statesman%2C_orator_and_author_-_PG_2362_-_National_Galleries_of_Scotland.jpg",
+   "width": 500,
+   "height": 610,
+   "title": "Edmund Burke, 1729 - 1797. Statesman, orator and author",
+   "author": "Joshua Reynolds",
+   "date": "1774",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Joshua Reynolds",
+     "year": 1792,
+     "source": "https://www.wikidata.org/wiki/Q194402"
+    }
+   ],
+   "bytes": 59198,
+   "read": "2026-12-17",
+   "alt": "Portrait of Edmund Burke, painted by Joshua Reynolds in 1774",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     20,
+     1.14
+    ],
+    "seconds": 22
+   }
+  },
+  {
+   "id": "price-burke-gillray",
+   "place": {
+    "chapters": [
+     2,
+     2
+    ]
+   },
+   "file": "File:Smelling out a rat.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Smelling_out_a_rat.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Smelling_out_a_rat.jpg/500px-Smelling_out_a_rat.jpg",
+   "width": 500,
+   "height": 356,
+   "title": "Smelling out a rat; or the atheistical-revolutionist disturbed in his midnight \"calculations\"",
+   "author": "James Gillray",
+   "date": "3 December 1790",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "James Gillray",
+     "year": 1815,
+     "source": "https://www.wikidata.org/wiki/Q520806"
+    }
+   ],
+   "bytes": 90170,
+   "read": "2026-12-17",
+   "alt": "James Gillray's print Smelling out a Rat, December 1790: Richard Price at his desk turns to see a huge Edmund Burke coming out of the mist with a crown",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     68,
+     50,
+     1.04
+    ],
+    "to": [
+     32,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "james-ii-kneller",
+   "place": {
+    "chapters": [
+     3,
+     3
+    ]
+   },
+   "file": "File:King James II by Sir Godfrey Kneller, Bt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:King_James_II_by_Sir_Godfrey_Kneller,_Bt.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/King_James_II_by_Sir_Godfrey_Kneller%2C_Bt.jpg/500px-King_James_II_by_Sir_Godfrey_Kneller%2C_Bt.jpg",
+   "width": 500,
+   "height": 826,
+   "title": "King James II",
+   "author": "Godfrey Kneller",
+   "date": "1684",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Godfrey Kneller",
+     "year": 1723,
+     "source": "https://www.wikidata.org/wiki/Q65317"
+    }
+   ],
+   "bytes": 107380,
+   "read": "2026-12-17",
+   "alt": "Portrait of King James II, painted by Godfrey Kneller in 1684",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     12,
+     1.04
+    ],
+    "to": [
+     50,
+     46,
+     1.14
+    ],
+    "seconds": 24
+   }
+  },
+  {
+   "id": "estates-general-couder",
+   "place": {
+    "chapters": [
+     6,
+     6
+    ]
+   },
+   "file": "File:Couder Stati generali.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Couder_Stati_generali.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Couder_Stati_generali.jpg/500px-Couder_Stati_generali.jpg",
+   "width": 500,
+   "height": 277,
+   "title": "Opening session of the General Assembly, 5 May 1789",
+   "author": "Auguste Couder",
+   "date": "1839",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Auguste Couder",
+     "year": 1873,
+     "source": "https://www.wikidata.org/wiki/Q2067613"
+    }
+   ],
+   "bytes": 65325,
+   "read": "2026-12-17",
+   "alt": "The opening session of the Estates General at Versailles, 5 May 1789, painted by Auguste Couder in 1839",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "mounier-favre",
+   "place": {
+    "chapters": [
+     8,
+     8
+    ]
+   },
+   "file": "File:Jean-Joseph Mounier.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jean-Joseph_Mounier.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Jean-Joseph_Mounier.jpg/500px-Jean-Joseph_Mounier.jpg",
+   "width": 500,
+   "height": 587,
+   "title": "Jean-Joseph Mounier",
+   "author": "Jean-François Favre (1751-1807)",
+   "date": "1789",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Jean-François Favre",
+     "year": 1807,
+     "source": "https://www.wikidata.org/wiki/Q51852646"
+    }
+   ],
+   "bytes": 55726,
+   "read": "2026-12-17",
+   "alt": "Miniature portrait of Jean-Joseph Mounier, painted by Jean-François Favre in 1789",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "siddons-gainsborough",
+   "place": {
+    "chapters": [
+     9,
+     9
+    ]
+   },
+   "file": "File:Thomas Gainsborough 015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Gainsborough_015.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Thomas_Gainsborough_015.jpg/500px-Thomas_Gainsborough_015.jpg",
+   "width": 500,
+   "height": 629,
+   "title": "Mrs Siddons",
+   "author": "Thomas Gainsborough",
+   "date": "1785",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Thomas Gainsborough",
+     "year": 1788,
+     "source": "https://www.wikidata.org/wiki/Q192720"
+    }
+   ],
+   "bytes": 91277,
+   "read": "2026-12-17",
+   "alt": "Portrait of the actress Sarah Siddons, painted by Thomas Gainsborough in 1785",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "calonne-vigee-le-brun",
+   "place": {
+    "chapters": [
+     11,
+     11
+    ]
+   },
+   "file": "File:Vigée-Lebrun, Elisabeth-Louise - Charles-Alexandre de Calonne (1734-1802) - Google Art Project.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vig%C3%A9e-Lebrun,_Elisabeth-Louise_-_Charles-Alexandre_de_Calonne_(1734-1802)_-_Google_Art_Project.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Vig%C3%A9e-Lebrun%2C_Elisabeth-Louise_-_Charles-Alexandre_de_Calonne_%281734-1802%29_-_Google_Art_Project.jpg/500px-Vig%C3%A9e-Lebrun%2C_Elisabeth-Louise_-_Charles-Alexandre_de_Calonne_%281734-1802%29_-_Google_Art_Project.jpg",
+   "width": 500,
+   "height": 598,
+   "title": "Portrait of Charles-Alexandre de Calonne (1734-1802)",
+   "author": "Élisabeth Louise Vigée Le Brun",
+   "date": "1784",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Élisabeth Louise Vigée Le Brun",
+     "year": 1842,
+     "source": "https://www.wikidata.org/wiki/Q213163"
+    }
+   ],
+   "bytes": 70536,
+   "read": "2026-12-17",
+   "alt": "Portrait of Charles-Alexandre de Calonne, painted by Élisabeth Louise Vigée Le Brun in 1784",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "assignat-1792",
+   "place": {
+    "chapters": [
+     12,
+     12
+    ]
+   },
+   "file": "File:Assignat de cinquante livres 1792.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Assignat_de_cinquante_livres_1792.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Assignat_de_cinquante_livres_1792.jpg/500px-Assignat_de_cinquante_livres_1792.jpg",
+   "width": 500,
+   "height": 300,
+   "title": "Assignat de cinquante livres 1792",
+   "author": "Unknown author",
+   "unknownAuthor": true,
+   "date": "1792-12-14",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "bytes": 66693,
+   "read": "2026-12-17",
+   "alt": "An assignat, the paper money of the Revolution: a note for fifty livres issued by the French Republic in December 1792",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     50,
+     1.04
+    ],
+    "to": [
+     50,
+     44,
+     1.14
+    ],
+    "seconds": 24
+   }
+  }
+ ]
+}

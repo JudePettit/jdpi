@@ -1,6 +1,6 @@
 {
  "slug": "decline-and-fall-6",
- "built": "2026-12-06",
+ "built": "2026-12-17",
  "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
  "pictures": [
   {
@@ -40,6 +40,213 @@
      1.14
     ],
     "seconds": 22
+   }
+  },
+  {
+   "id": "crusaders-constantinople-delacroix",
+   "place": {
+    "chapters": [
+     60,
+     60
+    ]
+   },
+   "file": "File:Prise de Constantinople par les croisés (12 avril 1204) - Eugène Delacroix - Musée du Louvre Peintures INV 3821 ; LP 4674 - après restauration 2026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Prise_de_Constantinople_par_les_crois%C3%A9s_(12_avril_1204)_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3821_;_LP_4674_-_apr%C3%A8s_restauration_2026.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Prise_de_Constantinople_par_les_crois%C3%A9s_%2812_avril_1204%29_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3821_%3B_LP_4674_-_apr%C3%A8s_restauration_2026.jpg/500px-Prise_de_Constantinople_par_les_crois%C3%A9s_%2812_avril_1204%29_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3821_%3B_LP_4674_-_apr%C3%A8s_restauration_2026.jpg",
+   "width": 500,
+   "height": 405,
+   "title": "Entry of the Crusaders in Constantinople",
+   "author": "Eugène Delacroix",
+   "date": "1840",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Eugène Delacroix",
+     "year": 1863,
+     "source": "https://www.wikidata.org/wiki/Q33477"
+    }
+   ],
+   "bytes": 79972,
+   "read": "2026-12-17",
+   "alt": "The taking of Constantinople by the crusaders, 12 April 1204, painted by Eugène Delacroix in 1840",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "petrarch-altichiero",
+   "place": {
+    "chapters": [
+     66,
+     66
+    ]
+   },
+   "file": "File:Altichiero, ritratto di Francesco Petrarca.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Altichiero,_ritratto_di_Francesco_Petrarca.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Altichiero%2C_ritratto_di_Francesco_Petrarca.jpg/500px-Altichiero%2C_ritratto_di_Francesco_Petrarca.jpg",
+   "width": 500,
+   "height": 589,
+   "title": "Altichiero, ritratto di Francesco Petrarca",
+   "author": "Altichiero",
+   "date": "between circa 1370 and circa 1380",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Altichiero",
+     "year": 1390,
+     "source": "https://www.wikidata.org/wiki/Q379567"
+    }
+   ],
+   "bytes": 92574,
+   "read": "2026-12-17",
+   "alt": "Portrait of Francesco Petrarca by Altichiero, about 1370 to 1380",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "mehmed-ii-bellini",
+   "place": {
+    "chapters": [
+     68,
+     68
+    ]
+   },
+   "file": "File:Bellini, Gentile - Sultan Mehmet II.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bellini,_Gentile_-_Sultan_Mehmet_II.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Bellini%2C_Gentile_-_Sultan_Mehmet_II.jpg/500px-Bellini%2C_Gentile_-_Sultan_Mehmet_II.jpg",
+   "width": 500,
+   "height": 675,
+   "title": "The Sultan Mehmet II",
+   "author": "Gentile Bellini",
+   "date": "1480",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Gentile Bellini",
+     "year": 1507,
+     "source": "https://www.wikidata.org/wiki/Q290407"
+    }
+   ],
+   "bytes": 126938,
+   "read": "2026-12-17",
+   "alt": "The Sultan Mehmet II, painted by Gentile Bellini in 1480",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "cola-di-rienzo-masini",
+   "place": {
+    "chapters": [
+     70,
+     70
+    ]
+   },
+   "file": "File:Roma-coladirienzo01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roma-coladirienzo01.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Roma-coladirienzo01.jpg/500px-Roma-coladirienzo01.jpg",
+   "width": 500,
+   "height": 667,
+   "title": "Girolamo Masini (1840–1885), Monument to Cola di Rienzo (1887), on the Capitoline hill, in Rome , Italy.",
+   "author": "iessi",
+   "date": "2006-09-19",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "basis": "photographer",
+   "threeD": true,
+   "bytes": 108330,
+   "read": "2026-12-17",
+   "alt": "Monument to Cola di Rienzo by Girolamo Masini on the Capitoline hill, Rome, photographed by iessi in 2006",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     15,
+     1.04
+    ],
+    "to": [
+     50,
+     45,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "colosseum-2020",
+   "place": {
+    "chapters": [
+     71,
+     71
+    ]
+   },
+   "file": "File:Colosseo 2020.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/500px-Colosseo_2020.jpg",
+   "width": 500,
+   "height": 350,
+   "title": "Colosseo 2020",
+   "author": "FeaturedPics",
+   "date": "2020-10-28 18:05:47",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "basis": "cc",
+   "bytes": 56545,
+   "read": "2026-12-17",
+   "alt": "The Colosseum in Rome in 2020",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
    }
   }
  ]

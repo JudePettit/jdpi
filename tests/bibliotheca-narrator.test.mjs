@@ -577,11 +577,11 @@ describe('Screens only: pictures and screens in turn', () => {
     // joined the shelf on 5 December 2026). Since step 6 (BI-10, 6 December 2026) a book with stills counts as having
     // pictures: in Screens only its chapter's own still, or else its front picture, takes the picture's turn
     // (lib/stills.js, stillScene). The books in NO_PICTURES_YET have neither yet: they read with the app's screens alone. STILLS_ONLY is stale once a book gets Kino scenes.
-    const NO_PICTURES_YET = { 'reflections-on-the-revolution-in-france': 'joined the shelf on 16 December 2026 before its pictures were chosen',
-      'the-federalist': 'the same', 'reflections-on-violence': 'the same' };
+    const NO_PICTURES_YET = {};
     for (const slug of Object.keys(NO_PICTURES_YET)) assert.ok(!P.books[slug] && !existsSync(join(ROOT, `bibliotheca/data/pictures/${slug}.json`)), `${slug} now has pictures: take it out of NO_PICTURES_YET`);
     const STILLS_ONLY = { 'diocletian-edict': 'Kino scenes for translated books are not made in step 4', 'suwar-al-kawakib-columbia-ms-or-442': 'Kino scenes for translated books are not made in step 4', 'xunzi-four-chapters': 'Kino scenes for translated books are not made in step 4', 'salt-and-iron-1': 'Kino scenes for translated books are not made in step 4',
-      'on-liberty': 'no Kino film has its scenes yet', 'economic-consequences-of-the-peace': 'no Kino film has its scenes yet', 'what-is-property': 'no Kino film has its scenes yet' };
+      'on-liberty': 'no Kino film has its scenes yet', 'economic-consequences-of-the-peace': 'no Kino film has its scenes yet', 'what-is-property': 'no Kino film has its scenes yet',
+      'reflections-on-the-revolution-in-france': 'no Kino film has its scenes yet', 'the-federalist': 'no Kino film has its scenes yet', 'reflections-on-violence': 'no Kino film has its scenes yet' };
     for (const slug of Object.keys(STILLS_ONLY)) {
       assert.ok(!P.books[slug], `${slug} now has Kino scenes: take it out of STILLS_ONLY`);
       const stills = read(`bibliotheca/data/pictures/${slug}.json`), b = BOOKS.find(x => x.slug === slug);

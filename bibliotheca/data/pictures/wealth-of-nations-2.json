@@ -1,6 +1,6 @@
 {
  "slug": "wealth-of-nations-2",
- "built": "2026-12-06",
+ "built": "2026-12-17",
  "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
  "pictures": [
   {
@@ -40,6 +40,94 @@
      1.14
     ],
     "seconds": 22
+   }
+  },
+  {
+   "id": "landing-of-columbus-vanderlyn",
+   "place": {
+    "chapters": [
+     407,
+     407
+    ]
+   },
+   "file": "File:Landing of Columbus (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Landing_of_Columbus_(2).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Landing_of_Columbus_%282%29.jpg/500px-Landing_of_Columbus_%282%29.jpg",
+   "width": 500,
+   "height": 329,
+   "title": "Landing of Columbus",
+   "author": "John Vanderlyn",
+   "date": "1847",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "John Vanderlyn",
+     "year": 1852,
+     "source": "https://www.wikidata.org/wiki/Q1661665"
+    }
+   ],
+   "bytes": 55740,
+   "read": "2026-12-17",
+   "alt": "The Landing of Columbus, painted by John Vanderlyn in 1847",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "colbert-champaigne",
+   "place": {
+    "chapters": [
+     409,
+     409
+    ]
+   },
+   "file": "File:Colbert1666.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Colbert1666.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Colbert1666.jpg/500px-Colbert1666.jpg",
+   "width": 500,
+   "height": 639,
+   "title": "Portrait of Jean-Baptiste Colbert (1619–1683)",
+   "author": "Philippe de Champaigne",
+   "date": "1655",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Philippe de Champaigne",
+     "year": 1674,
+     "source": "https://www.wikidata.org/wiki/Q314814"
+    }
+   ],
+   "bytes": 54835,
+   "read": "2026-12-17",
+   "alt": "Portrait of Jean-Baptiste Colbert, painted by Philippe de Champaigne in 1655",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
    }
   }
  ]

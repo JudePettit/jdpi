@@ -8,7 +8,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { gzipSync } from 'node:zlib';
 import { fileURLToPath } from 'node:url';
-import { refusals, uploadSrc, LIMITS as BUILDER_LIMITS } from '../bibliotheca/scripts/build-pictures.mjs';
+import { refusals, pageTitle, uploadSrc, LIMITS as BUILDER_LIMITS } from '../bibliotheca/scripts/build-pictures.mjs';
 import { LIMITS, STILL_KEY, frontStill, chapterStills, moves, motionVars, lowData, creditParts, stillHtml, sourcesParts, sourcePages, authorText, partsHtml, stillScene } from '../bibliotheca/neo/lib/stills.js';
 import { UNKNOWN_AUTHOR, COMMONS, PD_ART, SHOW_PICTURE, PAUSE_PICTURE, fullPicture, stillRead } from '../bibliotheca/lib/marks.js';
 import { expandBook } from '../bibliotheca/lib/terms.js'; // a book file's terms in the full form
@@ -28,12 +28,8 @@ const ISO_DAY = /^\d{4}-\d{2}-\d{2}$/;
 const LICENCE = /^(Public domain|CC0( 1\.0)?|CC BY \d\.\d|CC BY-SA \d\.\d)$/;
 const STARS = 'suwar-al-kawakib-columbia-ms-or-442';
 
-// Books with no front picture yet, each with its reason; stale once the book has one. None in the first build.
-const NO_FRONT_PICTURE_YET = {
-  'reflections-on-the-revolution-in-france': 'on the shelf since 16 December 2026; its pictures are not chosen yet',
-  'the-federalist': 'on the shelf since 16 December 2026; its pictures are not chosen yet',
-  'reflections-on-violence': 'on the shelf since 16 December 2026; its pictures are not chosen yet',
-};
+// Books with no front picture yet, each with its reason; stale once the book has one. None since 17 December 2026.
+const NO_FRONT_PICTURE_YET = {};
 
 test('the index lists every picture file, and every file is a book of the shelf', () => {
   assert.deepEqual(INDEX.books, FILES.map(f => f.replace(/\.json$/, '')), 'index.json names exactly the files there');
@@ -115,6 +111,18 @@ test('the builder refuses what the design bars', () => {
   assert.equal(why({ ...w, unknownAuthor: true, died: undefined }, { ...pd, artist: 'Unknown author', date: 'Yuan dynasty (1271-1368)' }), '', 'an unknown author of a flat work before 1900');
   assert.match(why(w, { ...pd, thumburl: 'https://upload.wikimedia.org/wikipedia/commons/a/ab/X.jpg', thumbwidth: 332, width: 332 }), /no 500 px thumbnail/, 'no standard thumbnail');
   assert.match(why(w, { ...pd, thumburl: 'https://example.org/thumb/500px-X.jpg' }), /no 500 px thumbnail/, 'a thumbnail off Wikimedia');
+  // the page's own English title, where it gives another language's first; no markup of the page's data is left in
+  assert.equal(pageTitle('French: Lycurgue Lycurgus title QS:P1476,fr:"Lycurgue " label QS:Lfr,"Lycurgue " label QS:Len,"Lycurgus"'), 'Lycurgus');
+  assert.equal(pageTitle('King James II title QS:P1476,en:"King James II " label QS:Len,"King James II "'), 'King James II');
+  assert.equal(pageTitle('1919( World War I era QS:P2348,Q361 )'), '1919');
+  assert.equal(pageTitle('French: Le maréchal Le maréchal'), 'Le maréchal');
+  assert.equal(pageTitle('German: Ein Bild'), 'German: Ein Bild');
+  // one page of a scanned book: its own thumbnail, and never another page's or the file's first
+  const scan = n => ({ ...pd, thumburl: `https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/X.djvu/page${n}-500px-X.djvu.jpg` });
+  assert.equal(why({ ...w, file: 'File:X.djvu', leaf: 5 }, scan(5)), '', 'a page of a scanned book');
+  assert.match(why({ ...w, file: 'File:X.djvu', leaf: 5 }, scan(1)), /no 500 px thumbnail/, 'another page');
+  assert.match(why({ ...w, file: 'File:X.djvu' }, scan(1)), /no 500 px thumbnail/, 'a scanned book with no page named');
+  assert.match(why({ ...w, leaf: 0 }, scan(0)), /not a page number/);
   assert.match(why({ ...w, place: { chapters: [1, 9] } }, pd), /not "front" or a range of the book's chapters/, 'a place outside the book');
   assert.match(why({ ...w, alt: '' }, pd), /no alt text/);
   assert.equal(uploadSrc(thumb.thumburl), 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/X.jpg/500px-X.jpg', 'on upload.wikimedia.org, without the tracking query');
@@ -159,7 +167,9 @@ test('images are standard thumbnails', () => {
     } else {
       const u = new URL(p.src);
       assert.equal(u.hostname, 'upload.wikimedia.org', `${at}: on upload.wikimedia.org`);
-      assert.match(u.pathname, /^\/wikipedia\/commons\/thumb\/[0-9a-f]\/[0-9a-f]{2}\/[^/]+\/500px-[^/]+$/, `${at}: a 500 px standard thumbnail`);
+      assert.match(u.pathname, /^\/wikipedia\/commons\/thumb\/[0-9a-f]\/[0-9a-f]{2}\/[^/]+\/(page\d+-)?500px-[^/]+$/, `${at}: a 500 px standard thumbnail`);
+      // a page of a scanned book (leaf) is that page's own thumbnail, and only such a picture is
+      assert.equal(/\/page(\d+)-500px-/.exec(u.pathname)?.[1], p.leaf === undefined ? undefined : String(p.leaf), `${at}: the page of the scan it names`);
       assert.equal(u.search, '', `${at}: no query`);
     }
     assert.equal(p.width, 500, `${at}: 500 px wide`);
@@ -202,7 +212,7 @@ test('every book has a front picture', () => {
     if (NO_FRONT_PICTURE_YET[b.slug]) continue;
     assert.ok(frontStill(PICS[b.slug]), `${b.slug} has a front picture`);
   }
-  assert.equal(SHELF.books.length - Object.keys(NO_FRONT_PICTURE_YET).length, 25, 'the 22 books of the first build and three of 16 December 2026');
+  assert.equal(SHELF.books.length - Object.keys(NO_FRONT_PICTURE_YET).length, 28, 'the 22 books of the first build and the six of 16 December 2026');
 });
 
 test('a book\'s picture file is small', () => {

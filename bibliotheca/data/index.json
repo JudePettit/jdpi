@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T18:39:35.884Z",
+ "generated": "2026-12-17T21:21:27.493Z",
  "books": [
   {
    "slug": "the-prince",
@@ -33,7 +33,7 @@
    "chapters": 26,
    "paragraphs": 998,
    "terms": 5207,
-   "generated": "2026-12-16T12:59:12.175Z"
+   "generated": "2026-12-17T21:21:26.990Z"
   },
   {
    "slug": "origin-of-species",
@@ -370,7 +370,7 @@
    "chapters": 6,
    "paragraphs": 157,
    "terms": 512,
-   "generated": "2026-12-16T18:38:33.323Z",
+   "generated": "2026-12-17T21:21:22.269Z",
    "positions": [
     {
      "value": "Centre",

@@ -1,6 +1,6 @@
 {
  "slug": "what-is-property",
- "built": "2026-12-16",
+ "built": "2026-12-17",
  "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
  "pictures": [
   {
@@ -40,6 +40,256 @@
      1.14
     ],
     "seconds": 22
+   }
+  },
+  {
+   "id": "sainte-beuve-bertall",
+   "place": {
+    "chapters": [
+     0,
+     0
+    ]
+   },
+   "file": "File:Sainte-Beuve.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sainte-Beuve.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Sainte-Beuve.jpg/500px-Sainte-Beuve.jpg",
+   "width": 500,
+   "height": 624,
+   "title": "Sainte-Beuve",
+   "author": "Bertall",
+   "date": "circa 1860",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-old",
+   "died": [
+    {
+     "name": "Bertall",
+     "year": 1882,
+     "source": "https://www.wikidata.org/wiki/Q528753"
+    }
+   ],
+   "bytes": 71248,
+   "read": "2026-12-17",
+   "alt": "Photograph of the writer Charles Augustin Sainte-Beuve by Bertall, about 1860",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "augustine-champaigne",
+   "place": {
+    "chapters": [
+     1,
+     1
+    ]
+   },
+   "file": "File:Saint Augustine by Philippe de Champaigne.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Saint_Augustine_by_Philippe_de_Champaigne.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Saint_Augustine_by_Philippe_de_Champaigne.jpg/500px-Saint_Augustine_by_Philippe_de_Champaigne.jpg",
+   "width": 500,
+   "height": 638,
+   "title": "Saint Augustine Alternative title: Saint Augustin",
+   "author": "Philippe de Champaigne",
+   "date": "between circa 1645 and circa 1650",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Philippe de Champaigne",
+     "year": 1674,
+     "source": "https://www.wikidata.org/wiki/Q314814"
+    }
+   ],
+   "bytes": 111851,
+   "read": "2026-12-17",
+   "alt": "Saint Augustine, painted by Philippe de Champaigne about 1645 to 1650",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "cousin-le-gray",
+   "place": {
+    "chapters": [
+     2,
+     2
+    ]
+   },
+   "file": "File:Victor Cousin by Gustave Le Gray, late 1850s.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Victor_Cousin_by_Gustave_Le_Gray,_late_1850s.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Victor_Cousin_by_Gustave_Le_Gray%2C_late_1850s.jpg/500px-Victor_Cousin_by_Gustave_Le_Gray%2C_late_1850s.jpg",
+   "width": 500,
+   "height": 658,
+   "title": "Portrait of Victor Cousin",
+   "author": "Gustave Le Gray",
+   "date": "mid to late 1850s",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-old",
+   "died": [
+    {
+     "name": "Gustave Le Gray",
+     "year": 1884,
+     "source": "https://www.wikidata.org/wiki/Q982549"
+    }
+   ],
+   "bytes": 62604,
+   "read": "2026-12-17",
+   "alt": "Photograph of the philosopher Victor Cousin by Gustave Le Gray, in the later 1850s",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "rachel-dubufe",
+   "place": {
+    "chapters": [
+     3,
+     3
+    ]
+   },
+   "file": "File:Rachel par Edouard Dubufe.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rachel_par_Edouard_Dubufe.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Rachel_par_Edouard_Dubufe.jpg/500px-Rachel_par_Edouard_Dubufe.jpg",
+   "width": 500,
+   "height": 599,
+   "title": "Rachel par Edouard Dubufe",
+   "author": "Edouard Louis Dubufe",
+   "date": "1850",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Edouard Louis Dubufe",
+     "year": 1883,
+     "source": "https://www.wikidata.org/wiki/Q274298"
+    }
+   ],
+   "bytes": 63637,
+   "read": "2026-12-17",
+   "alt": "Portrait of the actress Rachel, painted by Edouard Louis Dubufe in 1850",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "fourier-gigoux",
+   "place": {
+    "chapters": [
+     4,
+     4
+    ]
+   },
+   "file": "File:Françoise Foliot - Jean Gigoux - Portrait de Charles Fourrier (cropped) (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7oise_Foliot_-_Jean_Gigoux_-_Portrait_de_Charles_Fourrier_(cropped)_(1).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Fran%C3%A7oise_Foliot_-_Jean_Gigoux_-_Portrait_de_Charles_Fourrier_%28cropped%29_%281%29.jpg/500px-Fran%C3%A7oise_Foliot_-_Jean_Gigoux_-_Portrait_de_Charles_Fourrier_%28cropped%29_%281%29.jpg",
+   "width": 500,
+   "height": 665,
+   "title": "Portrait of Charles Fourier",
+   "author": "Jean Gigoux",
+   "date": "1835",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "basis": "cc",
+   "bytes": 97466,
+   "read": "2026-12-17",
+   "alt": "Portrait of Charles Fourier, painted by Jean Gigoux in 1835",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "lamennais-lancome",
+   "place": {
+    "chapters": [
+     6,
+     6
+    ]
+   },
+   "file": "File:Lancôme - Portrait de Félicité Robert de Lamennais (1782-1854), écrivain et philosophe - P848 - Musée Carnavalet (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lanc%C3%B4me_-_Portrait_de_F%C3%A9licit%C3%A9_Robert_de_Lamennais_(1782-1854),_%C3%A9crivain_et_philosophe_-_P848_-_Mus%C3%A9e_Carnavalet_(cropped).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Lanc%C3%B4me_-_Portrait_de_F%C3%A9licit%C3%A9_Robert_de_Lamennais_%281782-1854%29%2C_%C3%A9crivain_et_philosophe_-_P848_-_Mus%C3%A9e_Carnavalet_%28cropped%29.jpg/500px-Lanc%C3%B4me_-_Portrait_de_F%C3%A9licit%C3%A9_Robert_de_Lamennais_%281782-1854%29%2C_%C3%A9crivain_et_philosophe_-_P848_-_Mus%C3%A9e_Carnavalet_%28cropped%29.jpg",
+   "width": 500,
+   "height": 627,
+   "title": "French: Portrait de Félicité Robert de Lamennais (1782-1854), écrivain et philosophe",
+   "author": "L. D. Lancôme",
+   "date": "1827",
+   "licence": "CC0",
+   "licenceUrl": null,
+   "basis": "cc",
+   "bytes": 68898,
+   "read": "2026-12-17",
+   "alt": "Portrait of Félicité Robert de Lamennais, painted by L. D. Lancôme in 1827",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
    }
   }
  ]

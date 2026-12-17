@@ -1,6 +1,6 @@
 {
  "slug": "decline-and-fall-4",
- "built": "2026-12-06",
+ "built": "2026-12-17",
  "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
  "pictures": [
   {
@@ -40,6 +40,124 @@
      1.14
     ],
     "seconds": 22
+   }
+  },
+  {
+   "id": "theodoric-mausoleum",
+   "place": {
+    "chapters": [
+     39,
+     39
+    ]
+   },
+   "file": "File:Mausoleum of Theodoric (Ravenna) - Exterior.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mausoleum_of_Theodoric_(Ravenna)_-_Exterior.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Mausoleum_of_Theodoric_%28Ravenna%29_-_Exterior.jpg/500px-Mausoleum_of_Theodoric_%28Ravenna%29_-_Exterior.jpg",
+   "width": 500,
+   "height": 534,
+   "title": "Mausoleum of Theodoric (Ravenna) - Exterior",
+   "author": "ThePhotografer",
+   "date": "2022-05-15",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "basis": "cc",
+   "bytes": 79368,
+   "read": "2026-12-17",
+   "alt": "The Mausoleum of Theodoric in Ravenna, photographed by ThePhotografer in 2022",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     50,
+     1.04
+    ],
+    "to": [
+     50,
+     44,
+     1.14
+    ],
+    "seconds": 24
+   }
+  },
+  {
+   "id": "hagia-sophia-vagen",
+   "place": {
+    "chapters": [
+     40,
+     40
+    ]
+   },
+   "file": "File:Hagia Sophia Mars 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Hagia_Sophia_Mars_2013.jpg/500px-Hagia_Sophia_Mars_2013.jpg",
+   "width": 500,
+   "height": 334,
+   "title": "Hagia Sophia Mars 2013",
+   "author": "Arild Vågen",
+   "date": "2013-03-01 11:25:10",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "basis": "cc",
+   "bytes": 53907,
+   "read": "2026-12-17",
+   "alt": "Hagia Sophia, photographed by Arild Vågen in March 2013",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "belisarius-david",
+   "place": {
+    "chapters": [
+     41,
+     41
+    ]
+   },
+   "file": "File:David - Belisarius.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_-_Belisarius.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/David_-_Belisarius.jpg/500px-David_-_Belisarius.jpg",
+   "width": 500,
+   "height": 465,
+   "title": "Belisarius Begging for Alms",
+   "author": "Jacques-Louis David",
+   "date": "1781",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Jacques-Louis David",
+     "year": 1825,
+     "source": "https://www.wikidata.org/wiki/Q83155"
+    }
+   ],
+   "bytes": 77132,
+   "read": "2026-12-17",
+   "alt": "Belisarius Begging for Alms, painted by Jacques-Louis David in 1781",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
    }
   }
  ]

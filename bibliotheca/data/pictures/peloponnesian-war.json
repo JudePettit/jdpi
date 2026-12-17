@@ -1,6 +1,6 @@
 {
  "slug": "peloponnesian-war",
- "built": "2026-12-06",
+ "built": "2026-12-17",
  "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
  "pictures": [
   {
@@ -40,6 +40,469 @@
      1.12
     ],
     "seconds": 26
+   }
+  },
+  {
+   "id": "trojan-horse-tiepolo",
+   "place": {
+    "chapters": [
+     1,
+     1
+    ]
+   },
+   "file": "File:Giovanni Domenico Tiepolo - The Procession of the Trojan Horse in Troy - WGA22382.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Giovanni_Domenico_Tiepolo_-_The_Procession_of_the_Trojan_Horse_in_Troy_-_WGA22382.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Giovanni_Domenico_Tiepolo_-_The_Procession_of_the_Trojan_Horse_in_Troy_-_WGA22382.jpg/500px-Giovanni_Domenico_Tiepolo_-_The_Procession_of_the_Trojan_Horse_in_Troy_-_WGA22382.jpg",
+   "width": 500,
+   "height": 291,
+   "title": "The Procession of the Trojan Horse in Troy",
+   "author": "Giovanni Domenico Tiepolo",
+   "date": "circa 1760",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Giovanni Domenico Tiepolo",
+     "year": 1804,
+     "source": "https://www.wikidata.org/wiki/Q435316"
+    }
+   ],
+   "bytes": 44515,
+   "read": "2026-12-17",
+   "alt": "The Procession of the Trojan Horse in Troy, painted by Giovanni Domenico Tiepolo about 1760",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "serpent-column",
+   "place": {
+    "chapters": [
+     5,
+     5
+    ]
+   },
+   "file": "File:Snake column Hippodrome Constantinople 2007.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Snake_column_Hippodrome_Constantinople_2007.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Snake_column_Hippodrome_Constantinople_2007.jpg/500px-Snake_column_Hippodrome_Constantinople_2007.jpg",
+   "width": 500,
+   "height": 1006,
+   "title": "Snake column Hippodrome Constantinople 2007",
+   "author": "Gryffindor This panoramic image was created with Autostitch (stitched images may differ from reality) .",
+   "date": "2007-07",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "photographer",
+   "threeD": true,
+   "bytes": 140412,
+   "read": "2026-12-17",
+   "alt": "The Serpent Column in the old Hippodrome of Constantinople, which came from Delphi, photographed by Gryffindor in 2007",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     15,
+     1.04
+    ],
+    "to": [
+     50,
+     45,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "pericles-pio-clementino",
+   "place": {
+    "chapters": [
+     6,
+     6
+    ]
+   },
+   "file": "File:Pericles Pio-Clementino Inv269 n2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pericles_Pio-Clementino_Inv269_n2.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Pericles_Pio-Clementino_Inv269_n2.jpg/500px-Pericles_Pio-Clementino_Inv269_n2.jpg",
+   "width": 500,
+   "height": 758,
+   "title": "Pericles Pio-Clementino Inv269 n2",
+   "author": "Copy of Kresilas",
+   "date": null,
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "photographer",
+   "threeD": true,
+   "bytes": 89082,
+   "read": "2026-12-17",
+   "alt": "Bust of Pericles inscribed with his name, a Roman marble copy after a Greek original of about 430 BC, in the Pio-Clementino Museum",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "plague-sweerts",
+   "place": {
+    "chapters": [
+     7,
+     7
+    ]
+   },
+   "file": "File:Plague in an Ancient City LACMA AC1997.10.1 (1 of 2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Plague_in_an_Ancient_City_LACMA_AC1997.10.1_(1_of_2).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Plague_in_an_Ancient_City_LACMA_AC1997.10.1_%281_of_2%29.jpg/500px-Plague_in_an_Ancient_City_LACMA_AC1997.10.1_%281_of_2%29.jpg",
+   "width": 500,
+   "height": 347,
+   "title": "Plague in an Ancient City (image 1 of 2)",
+   "author": "Michiel Sweerts",
+   "date": "between circa 1652 and circa 1654",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Michiel Sweerts",
+     "year": 1664,
+     "source": "https://www.wikidata.org/wiki/Q1342328"
+    }
+   ],
+   "bytes": 47017,
+   "read": "2026-12-17",
+   "alt": "Plague in an Ancient City, painted by Michiel Sweerts about 1652 to 1654, which the file page says is believed to refer to the plague of Athens",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "delos-ruins",
+   "place": {
+    "chapters": [
+     11,
+     11
+    ]
+   },
+   "file": "File:Ruines de Délos.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ruines_de_D%C3%A9los.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Ruines_de_D%C3%A9los.jpg/500px-Ruines_de_D%C3%A9los.jpg",
+   "width": 500,
+   "height": 375,
+   "title": "Ruinas en la isla de Delos.",
+   "author": "Romain Delanoë",
+   "date": "2006-09-01 12:34:54",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "basis": "cc",
+   "bytes": 60365,
+   "read": "2026-12-17",
+   "alt": "Ruins on the island of Delos, photographed by Romain Delanoë in 2006",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     50,
+     1.04
+    ],
+    "to": [
+     50,
+     44,
+     1.14
+    ],
+    "seconds": 24
+   }
+  },
+  {
+   "id": "pylos-sphacteria",
+   "place": {
+    "chapters": [
+     12,
+     12
+    ]
+   },
+   "file": "File:Pylos-sfaktiria.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Pylos-sfaktiria.JPG",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Pylos-sfaktiria.JPG/500px-Pylos-sfaktiria.JPG",
+   "width": 500,
+   "height": 335,
+   "title": "View of Pylos from the East; inner port, bay of Navarino and Sfaktiria",
+   "author": "Flyax",
+   "date": "2009-07-09",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "basis": "cc",
+   "bytes": 52818,
+   "read": "2026-12-17",
+   "alt": "View of Pylos from the east: the inner port, the bay of Navarino and Sphacteria, photographed by Flyax in 2009",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "megara-alkathous",
+   "place": {
+    "chapters": [
+     13,
+     13
+    ]
+   },
+   "file": "File:Megara2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Megara2.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Megara2.jpg/500px-Megara2.jpg",
+   "width": 500,
+   "height": 223,
+   "title": "Alkathous Hill in Megara, Greece.",
+   "author": "O.Mustafin",
+   "date": "2017-07-02 13:52:39",
+   "licence": "CC0",
+   "licenceUrl": null,
+   "basis": "cc",
+   "bytes": 46334,
+   "read": "2026-12-17",
+   "alt": "Alkathous Hill in Megara, Greece, photographed by O. Mustafin in 2017",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "amphipolis-lion",
+   "place": {
+    "chapters": [
+     14,
+     14
+    ]
+   },
+   "file": "File:Amphipolis Lion.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Amphipolis_Lion.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Amphipolis_Lion.jpg/500px-Amphipolis_Lion.jpg",
+   "width": 500,
+   "height": 667,
+   "title": "Lion of Amphipolis",
+   "author": "Kkonstan",
+   "date": "2002-07-17",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "basis": "photographer",
+   "threeD": true,
+   "bytes": 116753,
+   "read": "2026-12-17",
+   "alt": "The Lion of Amphipolis, photographed by Kkonstan in 2002",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     15,
+     1.04
+    ],
+    "to": [
+     50,
+     45,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "milos-coast",
+   "place": {
+    "chapters": [
+     17,
+     17
+    ]
+   },
+   "file": "File:Milos-4.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Milos-4.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Milos-4.jpg/500px-Milos-4.jpg",
+   "width": 500,
+   "height": 375,
+   "title": "Milos Island, Greece",
+   "author": "Oliwan",
+   "date": "2008-07-23",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "basis": "cc",
+   "bytes": 75790,
+   "read": "2026-12-17",
+   "alt": "A view on the island of Milos, Greece, photographed by Oliwan in 2008",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     68,
+     50,
+     1.04
+    ],
+    "to": [
+     32,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "tyrannicides-naples",
+   "place": {
+    "chapters": [
+     19,
+     19
+    ]
+   },
+   "file": "File:National Archaeological Museum of Naples - Tyrannicide group - Harmodius and Aristogeiton.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:National_Archaeological_Museum_of_Naples_-_Tyrannicide_group_-_Harmodius_and_Aristogeiton.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/National_Archaeological_Museum_of_Naples_-_Tyrannicide_group_-_Harmodius_and_Aristogeiton.jpg/500px-National_Archaeological_Museum_of_Naples_-_Tyrannicide_group_-_Harmodius_and_Aristogeiton.jpg",
+   "width": 500,
+   "height": 667,
+   "title": "National Archaeological Museum of Naples - Tyrannicide group - Harmodius and Aristogeiton",
+   "author": "Elliott Brown",
+   "date": "2012-07-01 10:04:21",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "basis": "photographer",
+   "threeD": true,
+   "bytes": 60556,
+   "read": "2026-12-17",
+   "alt": "Statue of Harmodius and Aristogeiton, a Roman copy of a Greek bronze, in the National Archaeological Museum of Naples",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     15,
+     1.04
+    ],
+    "to": [
+     50,
+     45,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "syracuse-theatre",
+   "place": {
+    "chapters": [
+     20,
+     20
+    ]
+   },
+   "file": "File:Syracusa01(js).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Syracusa01(js).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Syracusa01%28js%29.jpg/500px-Syracusa01%28js%29.jpg",
+   "width": 500,
+   "height": 319,
+   "title": "The Greek theatre in Syracuse , Sicily, Italy.",
+   "author": "Jerzy Strzelecki",
+   "date": "2002",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "basis": "cc",
+   "bytes": 67322,
+   "read": "2026-12-17",
+   "alt": "The Greek theatre in Syracuse, Sicily, photographed by Jerzy Strzelecki in 2002",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "tissaphernes-coin",
+   "place": {
+    "chapters": [
+     25,
+     25
+    ]
+   },
+   "file": "File:Tissaphernes portrait.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tissaphernes_portrait.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Tissaphernes_portrait.jpg/500px-Tissaphernes_portrait.jpg",
+   "width": 500,
+   "height": 509,
+   "title": "Tissaphernes portrait",
+   "author": "CNG Coins",
+   "date": "2019-01-24",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "basis": "photographer",
+   "threeD": true,
+   "bytes": 75914,
+   "read": "2026-12-17",
+   "alt": "Tissaphernes portrait: a head on a coin, photographed by CNG Coins",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     50,
+     1.04
+    ],
+    "to": [
+     50,
+     44,
+     1.14
+    ],
+    "seconds": 24
    }
   }
  ]

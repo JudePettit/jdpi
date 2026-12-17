@@ -1065,6 +1065,7 @@ test('page: full screen is the whole page: the text and the pane side by side wi
     await page.goto(`${BASE}/bibliotheca/neo/#book=the-prince&ch=3&p=c03-p06&t=Q70972&pane=ency`, { waitUntil: 'domcontentloaded' });
     await page.waitForSelector('#pane:not([hidden])');
     await page.evaluate(() => document.fonts.ready);
+    await page.waitForSelector('#text p.current'); // marked a frame or more after the pane shows
     const before = await page.evaluate(() => document.querySelector('#text p.current').id);
     await page.keyboard.press('f');
     await page.waitForFunction(() => document.fullscreenElement === document.documentElement && document.documentElement.hasAttribute('data-prp-fs'));

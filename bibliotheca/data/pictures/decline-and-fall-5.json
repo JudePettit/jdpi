@@ -1,6 +1,6 @@
 {
  "slug": "decline-and-fall-5",
- "built": "2026-12-06",
+ "built": "2026-12-17",
  "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
  "pictures": [
   {
@@ -40,6 +40,44 @@
      1.14
     ],
     "seconds": 22
+   }
+  },
+  {
+   "id": "peter-hermit-amiens",
+   "place": {
+    "chapters": [
+     58,
+     58
+    ]
+   },
+   "file": "File:0 Saint Pierre l'Ermite - Amiens.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:0_Saint_Pierre_l%27Ermite_-_Amiens.JPG",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/0_Saint_Pierre_l%27Ermite_-_Amiens.JPG/500px-0_Saint_Pierre_l%27Ermite_-_Amiens.JPG",
+   "width": 500,
+   "height": 760,
+   "title": "Statue of Saint Peter the Hermit (Saint Peter of Amiens) . Work made by Gédéon de Forceville erected behind the Cathedral of Our Lady of Amiens and unveiled in…",
+   "author": "Jean-Pol GRANDMONT",
+   "date": "2012-07-23 15:18",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "basis": "photographer",
+   "threeD": true,
+   "bytes": 68039,
+   "read": "2026-12-17",
+   "alt": "Statue of Peter the Hermit by Gédéon de Forceville, unveiled in 1854 behind the cathedral of Amiens, photographed by Jean-Pol Grandmont in 2012",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     15,
+     1.04
+    ],
+    "to": [
+     50,
+     45,
+     1.12
+    ],
+    "seconds": 26
    }
   }
  ]

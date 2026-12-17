@@ -1,0 +1,841 @@
+{
+ "slug": "the-federalist",
+ "built": "2026-12-17",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "federalist-title-page-1788",
+   "place": "front",
+   "file": "File:The Federalist (1st ed, 1788, vol I, title page).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Federalist_(1st_ed,_1788,_vol_I,_title_page).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/The_Federalist_%281st_ed%2C_1788%2C_vol_I%2C_title_page%29.jpg/500px-The_Federalist_%281st_ed%2C_1788%2C_vol_I%2C_title_page%29.jpg",
+   "width": 500,
+   "height": 810,
+   "title": "The Federalist (1st ed, 1788, vol I, title page)",
+   "author": "Publius (pseudonym) [ Alexander Hamilton , John Jay , James Madison ].",
+   "date": "1788",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Alexander Hamilton",
+     "year": 1804,
+     "source": "https://www.wikidata.org/wiki/Q178903"
+    },
+    {
+     "name": "John Jay",
+     "year": 1829,
+     "source": "https://www.wikidata.org/wiki/Q310847"
+    },
+    {
+     "name": "James Madison",
+     "year": 1836,
+     "source": "https://www.wikidata.org/wiki/Q11813"
+    }
+   ],
+   "bytes": 141720,
+   "read": "2026-12-17",
+   "alt": "Title page of The Federalist, the first volume of the first edition, 1788",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     15,
+     1.04
+    ],
+    "to": [
+     50,
+     45,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "hamilton-trumbull",
+   "place": {
+    "chapters": [
+     1,
+     1
+    ]
+   },
+   "file": "File:Google Arts Project - Alexander Hamilton (1792 portrait) by John Trumbull.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Google_Arts_Project_-_Alexander_Hamilton_(1792_portrait)_by_John_Trumbull.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Google_Arts_Project_-_Alexander_Hamilton_%281792_portrait%29_by_John_Trumbull.jpg/500px-Google_Arts_Project_-_Alexander_Hamilton_%281792_portrait%29_by_John_Trumbull.jpg",
+   "width": 500,
+   "height": 759,
+   "title": "Portrait of Alexander Hamilton",
+   "author": "John Trumbull",
+   "date": "1792",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "John Trumbull",
+     "year": 1843,
+     "source": "https://www.wikidata.org/wiki/Q369263"
+    }
+   ],
+   "bytes": 51773,
+   "read": "2026-12-17",
+   "alt": "Full-length portrait of Alexander Hamilton, painted by John Trumbull in 1792",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     12,
+     1.04
+    ],
+    "to": [
+     50,
+     46,
+     1.14
+    ],
+    "seconds": 24
+   }
+  },
+  {
+   "id": "jay-stuart",
+   "place": {
+    "chapters": [
+     2,
+     2
+    ]
+   },
+   "file": "File:John Jay (Gilbert Stuart portrait).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:John_Jay_(Gilbert_Stuart_portrait).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/John_Jay_%28Gilbert_Stuart_portrait%29.jpg/500px-John_Jay_%28Gilbert_Stuart_portrait%29.jpg",
+   "width": 500,
+   "height": 647,
+   "title": "Portrait of John Jay",
+   "author": "Gilbert Stuart",
+   "date": "1794",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Gilbert Stuart",
+     "year": 1828,
+     "source": "https://www.wikidata.org/wiki/Q41402"
+    }
+   ],
+   "bytes": 78602,
+   "read": "2026-12-17",
+   "alt": "Portrait of John Jay, painted by Gilbert Stuart in 1794",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "doge-of-genoa-halle",
+   "place": {
+    "chapters": [
+     3,
+     3
+    ]
+   },
+   "file": "File:Louis14-Versailles1685.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Louis14-Versailles1685.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Louis14-Versailles1685.jpg/500px-Louis14-Versailles1685.jpg",
+   "width": 500,
+   "height": 276,
+   "title": "Reparations made to Louis XIV by the Doge of Genoa on 15 May 1685",
+   "author": "Claude-Guy Hallé",
+   "date": "1715",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Claude-Guy Hallé",
+     "year": 1736,
+     "source": "https://www.wikidata.org/wiki/Q1118436"
+    }
+   ],
+   "bytes": 41168,
+   "read": "2026-12-17",
+   "alt": "The Doge of Genoa makes amends to Louis XIV at Versailles, 15 May 1685, painted by Claude-Guy Hallé in 1715",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "queen-anne-dahl",
+   "place": {
+    "chapters": [
+     5,
+     5
+    ]
+   },
+   "file": "File:Dahl, Michael - Queen Anne - NPG 6187.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dahl,_Michael_-_Queen_Anne_-_NPG_6187.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Dahl%2C_Michael_-_Queen_Anne_-_NPG_6187.jpg/500px-Dahl%2C_Michael_-_Queen_Anne_-_NPG_6187.jpg",
+   "width": 500,
+   "height": 826,
+   "title": "Queen Anne",
+   "author": "Michael Dahl",
+   "date": "1705",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Michael Dahl",
+     "year": 1743,
+     "source": "https://www.wikidata.org/wiki/Q572743"
+    }
+   ],
+   "bytes": 93747,
+   "read": "2026-12-17",
+   "alt": "Portrait of Queen Anne, painted by Michael Dahl in 1705",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     12,
+     1.04
+    ],
+    "to": [
+     50,
+     46,
+     1.14
+    ],
+    "seconds": 24
+   }
+  },
+  {
+   "id": "shays-map-stiles",
+   "place": {
+    "chapters": [
+     6,
+     6
+    ]
+   },
+   "file": "File:ShaysRebellionMapByEzraStiles.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ShaysRebellionMapByEzraStiles.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/ShaysRebellionMapByEzraStiles.jpg/500px-ShaysRebellionMapByEzraStiles.jpg",
+   "width": 500,
+   "height": 414,
+   "title": "Hand-drawn map showing some of the force movements in Shays' Rebellion . Made by Yale College President Ezra Stiles from news reports of the rebellion's events.",
+   "author": "Ezra Stiles (1727 – 1795)",
+   "date": "1787",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Ezra Stiles",
+     "year": 1795,
+     "source": "https://www.wikidata.org/wiki/Q547352"
+    }
+   ],
+   "bytes": 72849,
+   "read": "2026-12-17",
+   "alt": "A map drawn by hand by Ezra Stiles in 1787 of movements of the forces in Shays's Rebellion",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "madison-vanderlyn",
+   "place": {
+    "chapters": [
+     10,
+     10
+    ]
+   },
+   "file": "File:James Madison.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:James_Madison.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/James_Madison.jpg/500px-James_Madison.jpg",
+   "width": 500,
+   "height": 609,
+   "title": "James Madison",
+   "author": "John Vanderlyn",
+   "date": "1816",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "John Vanderlyn",
+     "year": 1852,
+     "source": "https://www.wikidata.org/wiki/Q1661665"
+    }
+   ],
+   "bytes": 34925,
+   "read": "2026-12-17",
+   "alt": "Portrait of James Madison, painted by John Vanderlyn in 1816",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "philip-of-macedon",
+   "place": {
+    "chapters": [
+     18,
+     18
+    ]
+   },
+   "file": "File:Phillip II, king of Macedonia, Roman copy of Greek original, Ny Carlsberg Glyptotek, Copenhagen (36420294055).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Phillip_II,_king_of_Macedonia,_Roman_copy_of_Greek_original,_Ny_Carlsberg_Glyptotek,_Copenhagen_(36420294055).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Phillip_II%2C_king_of_Macedonia%2C_Roman_copy_of_Greek_original%2C_Ny_Carlsberg_Glyptotek%2C_Copenhagen_%2836420294055%29.jpg/500px-Phillip_II%2C_king_of_Macedonia%2C_Roman_copy_of_Greek_original%2C_Ny_Carlsberg_Glyptotek%2C_Copenhagen_%2836420294055%29.jpg",
+   "width": 500,
+   "height": 661,
+   "title": "Phillip II, king of Macedonia, Roman copy of Greek original, Ny Carlsberg Glyptotek, Copenhagen",
+   "author": "Richard Mortel from Riyadh, Saudi Arabia",
+   "date": "Taken on 30 June 2017, 00:00",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "basis": "photographer",
+   "threeD": true,
+   "bytes": 56149,
+   "read": "2026-12-17",
+   "alt": "Marble head of Philip II of Macedon, a Roman copy of a Greek original, in Copenhagen",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     20,
+     1.14
+    ],
+    "seconds": 22
+   }
+  },
+  {
+   "id": "union-of-utrecht-odevaere",
+   "place": {
+    "chapters": [
+     20,
+     20
+    ]
+   },
+   "file": "File:De Unie van Utrecht Rijksmuseum SK-A-4896.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:De_Unie_van_Utrecht_Rijksmuseum_SK-A-4896.jpeg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/De_Unie_van_Utrecht_Rijksmuseum_SK-A-4896.jpeg/500px-De_Unie_van_Utrecht_Rijksmuseum_SK-A-4896.jpeg",
+   "width": 500,
+   "height": 368,
+   "title": "De Unie van Utrecht",
+   "author": "Joseph Denis Odevaere",
+   "date": "between 1815 and 1830",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Joseph Denis Odevaere",
+     "year": 1830,
+     "source": "https://www.wikidata.org/wiki/Q1706333"
+    }
+   ],
+   "bytes": 76765,
+   "read": "2026-12-17",
+   "alt": "Deputies of the Dutch provinces offer William of Orange the treaty of the Union of Utrecht in 1579, painted by Joseph Denis Odevaere",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "william-iii-kneller",
+   "place": {
+    "chapters": [
+     26,
+     26
+    ]
+   },
+   "file": "File:G. Kneller - Willem III (1650-1702), prins van Oranje, koning van Engeland - C252 - Cultural Heritage Agency of the Netherlands Art Collection.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:G._Kneller_-_Willem_III_(1650-1702),_prins_van_Oranje,_koning_van_Engeland_-_C252_-_Cultural_Heritage_Agency_of_the_Netherlands_Art_Collection.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/G._Kneller_-_Willem_III_%281650-1702%29%2C_prins_van_Oranje%2C_koning_van_Engeland_-_C252_-_Cultural_Heritage_Agency_of_the_Netherlands_Art_Collection.jpg/500px-G._Kneller_-_Willem_III_%281650-1702%29%2C_prins_van_Oranje%2C_koning_van_Engeland_-_C252_-_Cultural_Heritage_Agency_of_the_Netherlands_Art_Collection.jpg",
+   "width": 500,
+   "height": 830,
+   "title": "Portrait of William III of Orange (1650-1702)",
+   "author": "Godfrey Kneller",
+   "date": "between 1690 and 1699",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Godfrey Kneller",
+     "year": 1723,
+     "source": "https://www.wikidata.org/wiki/Q65317"
+    }
+   ],
+   "bytes": 138050,
+   "read": "2026-12-17",
+   "alt": "Portrait of William III, Prince of Orange and King of England, painted by Godfrey Kneller in the 1690s",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     12,
+     1.04
+    ],
+    "to": [
+     50,
+     46,
+     1.14
+    ],
+    "seconds": 24
+   }
+  },
+  {
+   "id": "signing-constitution-christy",
+   "place": {
+    "chapters": [
+     37,
+     37
+    ]
+   },
+   "file": "File:Scene at the Signing of the Constitution of the United States.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Scene_at_the_Signing_of_the_Constitution_of_the_United_States.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Scene_at_the_Signing_of_the_Constitution_of_the_United_States.jpg/500px-Scene_at_the_Signing_of_the_Constitution_of_the_United_States.jpg",
+   "width": 500,
+   "height": 322,
+   "title": "Scene at the Signing of the Constitution of the United States",
+   "author": "Howard Chandler Christy",
+   "date": "1940",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Howard Chandler Christy",
+     "year": 1952,
+     "source": "https://www.wikidata.org/wiki/Q3141534"
+    }
+   ],
+   "bytes": 64239,
+   "read": "2026-12-17",
+   "alt": "The signing of the Constitution of the United States, painted by Howard Chandler Christy in 1940",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "lycurgus-blondel",
+   "place": {
+    "chapters": [
+     38,
+     38
+    ]
+   },
+   "file": "File:Lycurgus of Sparta, Merry Joseph Blondel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lycurgus_of_Sparta,_Merry_Joseph_Blondel.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Lycurgus_of_Sparta%2C_Merry_Joseph_Blondel.jpg/500px-Lycurgus_of_Sparta%2C_Merry_Joseph_Blondel.jpg",
+   "width": 500,
+   "height": 522,
+   "title": "Lycurgus",
+   "author": "Merry-Joseph Blondel",
+   "date": "1828",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Merry-Joseph Blondel",
+     "year": 1853,
+     "source": "https://www.wikidata.org/wiki/Q245624"
+    }
+   ],
+   "bytes": 69734,
+   "read": "2026-12-17",
+   "alt": "Lycurgus of Sparta, painted by Merry-Joseph Blondel in 1828",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "charles-vii-fouquet",
+   "place": {
+    "chapters": [
+     41,
+     41
+    ]
+   },
+   "file": "File:Jean fouquet, carlo VII re di francia, 1445 o 1450 ca. 01.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Jean_fouquet,_carlo_VII_re_di_francia,_1445_o_1450_ca._01.JPG",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Jean_fouquet%2C_carlo_VII_re_di_francia%2C_1445_o_1450_ca._01.JPG/500px-Jean_fouquet%2C_carlo_VII_re_di_francia%2C_1445_o_1450_ca._01.JPG",
+   "width": 500,
+   "height": 578,
+   "title": "Jean fouquet, carlo VII re di francia, 1445 o 1450 ca. 01",
+   "author": "Sailko",
+   "date": "2013-11-15 10:44:32",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "basis": "cc",
+   "bytes": 78965,
+   "read": "2026-12-17",
+   "alt": "Jean Fouquet's portrait of King Charles VII of France, painted about 1445 to 1450",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "montesquieu-title-page-1772",
+   "place": {
+    "chapters": [
+     47,
+     47
+    ]
+   },
+   "file": "File:Montesquieu - Esprit des Lois - Tome 1.djvu",
+   "leaf": 9,
+   "page": "https://commons.wikimedia.org/wiki/File:Montesquieu_-_Esprit_des_Lois_-_Tome_1.djvu",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Montesquieu_-_Esprit_des_Lois_-_Tome_1.djvu/page9-500px-Montesquieu_-_Esprit_des_Lois_-_Tome_1.djvu.jpg",
+   "width": 500,
+   "height": 900,
+   "title": "L’Esprit des Lois",
+   "author": "Montesquieu",
+   "date": null,
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Montesquieu",
+     "year": 1755,
+     "source": "https://www.wikidata.org/wiki/Q15975"
+    }
+   ],
+   "bytes": 78371,
+   "read": "2026-12-17",
+   "alt": "Title page of the first volume of Montesquieu's works, London, 1772: the volume with the first books of The Spirit of the Laws",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     15,
+     1.04
+    ],
+    "to": [
+     50,
+     45,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "jefferson-peale",
+   "place": {
+    "chapters": [
+     48,
+     48
+    ]
+   },
+   "file": "File:Official Presidential portrait of Thomas Jefferson (by Rembrandt Peale, 1800)(cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_portrait_of_Thomas_Jefferson_(by_Rembrandt_Peale,_1800)(cropped).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Official_Presidential_portrait_of_Thomas_Jefferson_%28by_Rembrandt_Peale%2C_1800%29%28cropped%29.jpg/500px-Official_Presidential_portrait_of_Thomas_Jefferson_%28by_Rembrandt_Peale%2C_1800%29%28cropped%29.jpg",
+   "width": 500,
+   "height": 615,
+   "title": "Rembrandt Peale - Thomas Jefferson",
+   "author": "Rembrandt Peale",
+   "date": "1800",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Rembrandt Peale",
+     "year": 1860,
+     "source": "https://www.wikidata.org/wiki/Q375926"
+    }
+   ],
+   "bytes": 65716,
+   "read": "2026-12-17",
+   "alt": "Portrait of Thomas Jefferson, painted by Rembrandt Peale in 1800",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     20,
+     1.14
+    ],
+    "seconds": 22
+   }
+  },
+  {
+   "id": "fox-hickel",
+   "place": {
+    "chapters": [
+     71,
+     71
+    ]
+   },
+   "file": "File:Charles James Fox by Karl Anton Hickel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Charles_James_Fox_by_Karl_Anton_Hickel.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Charles_James_Fox_by_Karl_Anton_Hickel.jpg/500px-Charles_James_Fox_by_Karl_Anton_Hickel.jpg",
+   "width": 500,
+   "height": 599,
+   "title": "Charles James Fox",
+   "author": "Anton Hickel",
+   "date": "1794",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Anton Hickel",
+     "year": 1798,
+     "source": "https://www.wikidata.org/wiki/Q590275"
+    }
+   ],
+   "bytes": 57477,
+   "read": "2026-12-17",
+   "alt": "Portrait of Charles James Fox, painted by Anton Hickel in 1794",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "maximilian-durer",
+   "place": {
+    "chapters": [
+     80,
+     80
+    ]
+   },
+   "file": "File:Albrecht Dürer - Portrait of Maximilian I - Google Art Project.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Portrait_of_Maximilian_I_-_Google_Art_Project.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Albrecht_D%C3%BCrer_-_Portrait_of_Maximilian_I_-_Google_Art_Project.jpg/500px-Albrecht_D%C3%BCrer_-_Portrait_of_Maximilian_I_-_Google_Art_Project.jpg",
+   "width": 500,
+   "height": 612,
+   "title": "Emperor Maximilian I",
+   "author": "Albrecht Dürer",
+   "date": "1519",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Albrecht Dürer",
+     "year": 1528,
+     "source": "https://www.wikidata.org/wiki/Q5580"
+    }
+   ],
+   "bytes": 84519,
+   "read": "2026-12-17",
+   "alt": "Portrait of the Emperor Maximilian I, painted by Albrecht Dürer in 1519",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "blackstone-crawford",
+   "place": {
+    "chapters": [
+     84,
+     84
+    ]
+   },
+   "file": "File:William Blackstone by Thomas Hamilton Crawford after Joshua Reynolds.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:William_Blackstone_by_Thomas_Hamilton_Crawford_after_Joshua_Reynolds.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/William_Blackstone_by_Thomas_Hamilton_Crawford_after_Joshua_Reynolds.jpg/500px-William_Blackstone_by_Thomas_Hamilton_Crawford_after_Joshua_Reynolds.jpg",
+   "width": 500,
+   "height": 651,
+   "title": "Portrait of English jurist Sir William Blackstone (1723-1780)",
+   "author": "Thomas Hamilton Crawford / After Joshua Reynolds",
+   "date": "1930",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Thomas Hamilton Crawford",
+     "year": 1948,
+     "source": "https://www.wikidata.org/wiki/Q47088534"
+    },
+    {
+     "name": "Joshua Reynolds",
+     "year": 1792,
+     "source": "https://www.wikidata.org/wiki/Q194402"
+    }
+   ],
+   "bytes": 77697,
+   "read": "2026-12-17",
+   "alt": "Portrait of the judge William Blackstone, a print by Thomas Hamilton Crawford after Joshua Reynolds",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "hume-ramsay",
+   "place": {
+    "chapters": [
+     85,
+     85
+    ]
+   },
+   "file": "File:David Hume Ramsay.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Hume_Ramsay.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/David_Hume_Ramsay.jpg/500px-David_Hume_Ramsay.jpg",
+   "width": 500,
+   "height": 605,
+   "title": "David Hume",
+   "author": "Allan Ramsay",
+   "date": "1766",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Allan Ramsay",
+     "year": 1784,
+     "source": "https://www.wikidata.org/wiki/Q560792"
+    }
+   ],
+   "bytes": 69845,
+   "read": "2026-12-17",
+   "alt": "Portrait of David Hume, painted by Allan Ramsay in 1766",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  }
+ ]
+}

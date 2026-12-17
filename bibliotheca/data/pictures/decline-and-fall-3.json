@@ -1,6 +1,6 @@
 {
  "slug": "decline-and-fall-3",
- "built": "2026-12-06",
+ "built": "2026-12-17",
  "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
  "pictures": [
   {
@@ -40,6 +40,138 @@
      1.14
     ],
     "seconds": 22
+   }
+  },
+  {
+   "id": "ambrose-theodosius-van-dyck",
+   "place": {
+    "chapters": [
+     27,
+     27
+    ]
+   },
+   "file": "File:Anthonis van Dyck 005.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anthonis_van_Dyck_005.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Anthonis_van_Dyck_005.jpg/500px-Anthonis_van_Dyck_005.jpg",
+   "width": 500,
+   "height": 663,
+   "title": "St Ambrose barring Theodosius from Milan Cathedral",
+   "author": "Anthony van Dyck",
+   "date": "between 1619 and 1620",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Anthony van Dyck",
+     "year": 1641,
+     "source": "https://www.wikidata.org/wiki/Q150679"
+    }
+   ],
+   "bytes": 107118,
+   "read": "2026-12-17",
+   "alt": "St Ambrose barring Theodosius from Milan Cathedral, painted by Anthony van Dyck about 1619 to 1620",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     15,
+     1.04
+    ],
+    "to": [
+     50,
+     45,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "leo-attila-raphael",
+   "place": {
+    "chapters": [
+     35,
+     35
+    ]
+   },
+   "file": "File:0 Chambre de Raphaël - Rencontre de Léon le Grand et d'Attila.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:0_Chambre_de_Rapha%C3%ABl_-_Rencontre_de_L%C3%A9on_le_Grand_et_d%27Attila.JPG",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/0_Chambre_de_Rapha%C3%ABl_-_Rencontre_de_L%C3%A9on_le_Grand_et_d%27Attila.JPG/500px-0_Chambre_de_Rapha%C3%ABl_-_Rencontre_de_L%C3%A9on_le_Grand_et_d%27Attila.JPG",
+   "width": 500,
+   "height": 271,
+   "title": "The Meeting of Leo the Great and Attila .",
+   "author": "Raphael",
+   "date": "between 1513 and 1514",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Raphael",
+     "year": 1520,
+     "source": "https://www.wikidata.org/wiki/Q5597"
+    }
+   ],
+   "bytes": 82981,
+   "read": "2026-12-17",
+   "alt": "The Meeting of Leo the Great and Attila, the fresco designed by Raphael for the Vatican Palace in 1513 to 1514",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "genseric-bryullov",
+   "place": {
+    "chapters": [
+     36,
+     36
+    ]
+   },
+   "file": "File:Genseric sacking rome 456.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Genseric_sacking_rome_456.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Genseric_sacking_rome_456.jpg/500px-Genseric_sacking_rome_456.jpg",
+   "width": 500,
+   "height": 372,
+   "title": "Genserich's Invasion of Rome",
+   "author": "Karl Bryullov",
+   "date": "1836",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Karl Bryullov",
+     "year": 1852,
+     "source": "https://www.wikidata.org/wiki/Q4768"
+    }
+   ],
+   "bytes": 66267,
+   "read": "2026-12-17",
+   "alt": "Genserich’s Invasion of Rome, painted by Karl Bryullov in 1836",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
    }
   }
  ]

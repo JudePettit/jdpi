@@ -1,6 +1,6 @@
 {
  "slug": "communist-manifesto",
- "built": "2026-12-06",
+ "built": "2026-12-17",
  "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
  "pictures": [
   {
@@ -45,6 +45,94 @@
      1.12
     ],
     "seconds": 26
+   }
+  },
+  {
+   "id": "metternich-lawrence",
+   "place": {
+    "chapters": [
+     0,
+     0
+    ]
+   },
+   "file": "File:Klemens von Metternich by Lawrence.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Klemens_von_Metternich_by_Lawrence.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Klemens_von_Metternich_by_Lawrence.jpg/500px-Klemens_von_Metternich_by_Lawrence.jpg",
+   "width": 500,
+   "height": 637,
+   "title": "Clemens Lothar Wenzel, Prince Metternich (1773-1859)",
+   "author": "Thomas Lawrence",
+   "date": "1815",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Thomas Lawrence",
+     "year": 1830,
+     "source": "https://www.wikidata.org/wiki/Q312096"
+    }
+   ],
+   "bytes": 67002,
+   "read": "2026-12-17",
+   "alt": "Prince Metternich, painted by Thomas Lawrence in 1815",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "robert-owen-brooke",
+   "place": {
+    "chapters": [
+     3,
+     3
+    ]
+   },
+   "file": "File:Robert Owen by William Henry Brooke.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Robert_Owen_by_William_Henry_Brooke.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Robert_Owen_by_William_Henry_Brooke.jpg/500px-Robert_Owen_by_William_Henry_Brooke.jpg",
+   "width": 500,
+   "height": 632,
+   "title": "Robert Owen",
+   "author": "William Henry Brooke",
+   "date": "1834",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "William Henry Brooke",
+     "year": 1860,
+     "source": "https://www.wikidata.org/wiki/Q4703224"
+    }
+   ],
+   "bytes": 30239,
+   "read": "2026-12-17",
+   "alt": "Robert Owen, painted by William Henry Brooke in 1834",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
    }
   }
  ]

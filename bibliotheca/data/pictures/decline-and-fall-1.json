@@ -1,6 +1,6 @@
 {
  "slug": "decline-and-fall-1",
- "built": "2026-12-06",
+ "built": "2026-12-17",
  "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
  "pictures": [
   {
@@ -40,6 +40,359 @@
      1.14
     ],
     "seconds": 22
+   }
+  },
+  {
+   "id": "hadrian-capitoline",
+   "place": {
+    "chapters": [
+     1,
+     1
+    ]
+   },
+   "file": "File:Bust Hadrian Musei Capitolini MC817.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bust_Hadrian_Musei_Capitolini_MC817.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Bust_Hadrian_Musei_Capitolini_MC817.jpg/500px-Bust_Hadrian_Musei_Capitolini_MC817.jpg",
+   "width": 500,
+   "height": 625,
+   "title": "Hadrian (reign 117–138)",
+   "author": "Marie-Lan Nguyen",
+   "date": "2006",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "photographer",
+   "threeD": true,
+   "bytes": 79684,
+   "read": "2026-12-17",
+   "alt": "Bust of the emperor Hadrian in the Capitoline Museums, photographed by Marie-Lan Nguyen in 2006",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "augustus-prima-porta",
+   "place": {
+    "chapters": [
+     3,
+     3
+    ]
+   },
+   "file": "File:Augustus of Prima Porta (inv. 2290).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Augustus_of_Prima_Porta_(inv._2290).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Augustus_of_Prima_Porta_%28inv._2290%29.jpg/500px-Augustus_of_Prima_Porta_%28inv._2290%29.jpg",
+   "width": 500,
+   "height": 800,
+   "title": "Augustus of Prima Porta (inv. 2290)",
+   "author": "Joel Bellviure",
+   "date": "17-3-2023",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "basis": "photographer",
+   "threeD": true,
+   "bytes": 142278,
+   "read": "2026-12-17",
+   "alt": "The Augustus of Prima Porta, front view, photographed by Joel Bellviure in 2023",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     15,
+     1.04
+    ],
+    "to": [
+     50,
+     45,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "commodus-vienna",
+   "place": {
+    "chapters": [
+     4,
+     4
+    ]
+   },
+   "file": "File:Kunsthistorisches Museum Vienna June 2006 024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kunsthistorisches_Museum_Vienna_June_2006_024.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Kunsthistorisches_Museum_Vienna_June_2006_024.jpg/500px-Kunsthistorisches_Museum_Vienna_June_2006_024.jpg",
+   "width": 500,
+   "height": 667,
+   "title": "Ancient Roman bust of Emperor Commodus , in the Collection of Greek and Roman Antiquities in the Kunsthistorisches Museum , Vienna.",
+   "author": "Gryffindor",
+   "date": "2006-06",
+   "licence": "CC BY 2.5",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.5",
+   "basis": "photographer",
+   "threeD": true,
+   "bytes": 53846,
+   "read": "2026-12-17",
+   "alt": "Ancient Roman bust of the emperor Commodus in the Kunsthistorisches Museum, Vienna, photographed by Gryffindor in 2006",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "elagabalus-capitoline",
+   "place": {
+    "chapters": [
+     6,
+     6
+    ]
+   },
+   "file": "File:Bust of Elagabalus - Palazzo Nuovo - Musei Capitolini - Rome 2016 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bust_of_Elagabalus_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016_(2).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Bust_of_Elagabalus_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016_%282%29.jpg/500px-Bust_of_Elagabalus_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016_%282%29.jpg",
+   "width": 500,
+   "height": 769,
+   "title": "Bust of Elagabalus - Palazzo Nuovo - Musei Capitolini - Rome 2016 (2)",
+   "author": "José Luiz",
+   "date": "2016-09-24 13:51:53",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "basis": "photographer",
+   "threeD": true,
+   "bytes": 68432,
+   "read": "2026-12-17",
+   "alt": "Bust of Elagabalus in the Palazzo Nuovo of the Capitoline Museums, Rome, photographed by José Luiz in 2016",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "philip-arab-vatican",
+   "place": {
+    "chapters": [
+     7,
+     7
+    ]
+   },
+   "file": "File:Philippus Arabicus.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Philippus_Arabicus.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Philippus_Arabicus.jpg/500px-Philippus_Arabicus.jpg",
+   "width": 500,
+   "height": 489,
+   "title": "Bust of the Roman emperor Philippus Arabs (244 - 249). Found in 1778 (Castel Porziano) and exhibited in the Vatican Museums (INV. 2216)",
+   "author": "Rabax63",
+   "date": "2018-11-21 12:08:14",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "basis": "photographer",
+   "threeD": true,
+   "bytes": 77343,
+   "read": "2026-12-17",
+   "alt": "Bust of the emperor Philip the Arab, found in 1778 at Castel Porziano, in the Vatican Museums, photographed by Rabax63 in 2018",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "shapur-valerian-relief",
+   "place": {
+    "chapters": [
+     10,
+     10
+    ]
+   },
+   "file": "File:Naghsh-e rostam, Irán, 2016-09-24, DD 12.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Naghsh-e_rostam,_Ir%C3%A1n,_2016-09-24,_DD_12.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Naghsh-e_rostam%2C_Ir%C3%A1n%2C_2016-09-24%2C_DD_12.jpg/500px-Naghsh-e_rostam%2C_Ir%C3%A1n%2C_2016-09-24%2C_DD_12.jpg",
+   "width": 500,
+   "height": 286,
+   "title": "Relief of triumph of Shapur I over Valerian at Naqsh-e Rostam (ca. 241–272 AD), located 3 km north of Persepolis . It is the most impressive of eight Sasanian…",
+   "author": "Diego Delso",
+   "date": "2016-09-24 12:04:48",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "basis": "photographer",
+   "threeD": true,
+   "bytes": 69525,
+   "read": "2026-12-17",
+   "alt": "The rock relief of the triumph of Shapur I over Valerian at Naqsh-e Rostam, photographed by Diego Delso in 2016",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "zenobia-schmalz",
+   "place": {
+    "chapters": [
+     11,
+     11
+    ]
+   },
+   "file": "File:Herbert G Schmalz - Zenobia's last look on Palmyra - Google Art Project.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Herbert_G_Schmalz_-_Zenobia%27s_last_look_on_Palmyra_-_Google_Art_Project.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Herbert_G_Schmalz_-_Zenobia%27s_last_look_on_Palmyra_-_Google_Art_Project.jpg/500px-Herbert_G_Schmalz_-_Zenobia%27s_last_look_on_Palmyra_-_Google_Art_Project.jpg",
+   "width": 500,
+   "height": 603,
+   "title": "Zenobia's last look on Palmyra",
+   "author": "Herbert Gustave Schmalz",
+   "date": "1888",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Herbert Gustave Schmalz",
+     "year": 1935,
+     "source": "https://www.wikidata.org/wiki/Q2380607"
+    }
+   ],
+   "bytes": 100398,
+   "read": "2026-12-17",
+   "alt": "Zenobia’s last look on Palmyra, painted by Herbert Gustave Schmalz in 1888",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     12,
+     1.04
+    ],
+    "to": [
+     50,
+     46,
+     1.14
+    ],
+    "seconds": 24
+   }
+  },
+  {
+   "id": "diocletian-palace-golden-gate",
+   "place": {
+    "chapters": [
+     13,
+     13
+    ]
+   },
+   "file": "File:J32 370 Diokletianspalast, »Goldenes Tor«.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:J32_370_Diokletianspalast,_%C2%BBGoldenes_Tor%C2%AB.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/J32_370_Diokletianspalast%2C_%C2%BBGoldenes_Tor%C2%AB.jpg/500px-J32_370_Diokletianspalast%2C_%C2%BBGoldenes_Tor%C2%AB.jpg",
+   "width": 500,
+   "height": 333,
+   "title": "J32 370 Diokletianspalast, »Goldenes Tor«",
+   "author": "Falk2",
+   "date": "2018-05-31 09:19",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "basis": "cc",
+   "bytes": 73887,
+   "read": "2026-12-17",
+   "alt": "The Golden Gate of Diocletian’s Palace, photographed by Falk2 in 2018",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "milvian-bridge-giulio-romano",
+   "place": {
+    "chapters": [
+     14,
+     14
+    ]
+   },
+   "file": "File:Battle at Pont Milvius.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Battle_at_Pont_Milvius.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Battle_at_Pont_Milvius.jpg/500px-Battle_at_Pont_Milvius.jpg",
+   "width": 500,
+   "height": 325,
+   "title": "Battle at Pont Milvius.",
+   "author": "Giulio Romano",
+   "date": "1520-24.",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Giulio Romano",
+     "year": 1546,
+     "source": "https://www.wikidata.org/wiki/Q215305"
+    }
+   ],
+   "bytes": 71533,
+   "read": "2026-12-17",
+   "alt": "The Battle at the Milvian Bridge, painted by Giulio Romano in 1520 to 1524",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
    }
   }
  ]

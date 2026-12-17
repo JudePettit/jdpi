@@ -23,6 +23,8 @@
 //     pd-art or pd-old;
 //   - has a thumbnail that is not 500 px wide on Wikimedia's servers (written as upload.wikimedia.org), or an image of
 //     more than 150,000 bytes;
+//   - (leaf) is one page of a scanned book (a DjVu or PDF file) and is not that page's own 500 px thumbnail, or asks for
+//     two pages of one file;
 //   - has a place that is not "front" or a range of the book's chapters, a second front, two pictures for one chapter,
 //     no alt text, or a motion outside the limits (scale 1 to 1.2, x and y 0 to 100, 16 to 30 seconds; a fade of 2 or 3
 //     pictures of one place).
@@ -50,7 +52,11 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 const chunks = (a, n) => Array.from({ length: Math.ceil(a.length / n) }, (_, i) => a.slice(i * n, i * n + n));
 const strip = s => String(s ?? '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/\s+/g, ' ').trim();
 // Commons templates leave QuickStatements residue ("title QS:P1476,…", "date QS:P571,…") in the metadata.
-const noQS = s => String(s ?? '').replace(/\s*\b(title|label|date)\s+QS:.*$/i, '').trim();
+const noQS = s => String(s ?? '').replace(/\s*\([^()]*\bQS:[^()]*\)/g, '').replace(/\s*\b(title|label|date)\s+QS:.*$/i, '').trim();
+// A title given in another language first ("French: Lycurgue Lycurgus") is the page's own English title when it has one;
+// with none, the language's name goes, and a title the page repeats once in full ("French: A title A title") is given once.
+const once = s => { const m = /^[A-Z][a-z]+: (.+)$/.exec(s); if (!m) return s; const h = m[1].split(' '), n = h.length / 2; return Number.isInteger(n) && h.slice(0, n).join(' ') === h.slice(n).join(' ') ? h.slice(0, n).join(' ') : s; };
+export const pageTitle = s => (/^[A-Z][a-z]+: /.test(s ?? '') && /\blabel QS:Len,"\s*([^"]+?)\s*"/.exec(s)?.[1]) || once(noQS(s));
 const fold = s => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const cut = (s, n) => (s.length <= n ? s : `${s.slice(0, s.lastIndexOf(' ', n - 1) > n / 2 ? s.lastIndexOf(' ', n - 1) : n - 1)}…`);
 
@@ -104,15 +110,17 @@ function fromPage(p, asked) {
     artist: strip(m.Artist?.value) || null, credit: strip(m.Credit?.value) || null,
     licence: strip(m.LicenseShortName?.value) || null, licenceCode: m.License?.value || null, licenceUrl: m.LicenseUrl?.value || null,
     date: noQS(strip(m.DateTimeOriginal?.value)) || null,
-    object: noQS(strip(m.ObjectName?.value)) || null, description: strip(m.ImageDescription?.value) || null,
+    object: pageTitle(strip(m.ObjectName?.value)) || null, description: strip(m.ImageDescription?.value).replace(/\bw:(?=[A-Z])/g, '') || null,
     pdSelf: cats.includes('PD-self'), title: p.title, asked,
   };
 }
-/** Commons' answers for the titles, as { title: record }; redirects are recorded (a renamed file is refused). */
-async function readCommons(titles) {
+/** Commons' answers for the titles, as { title: record }; redirects are recorded (a renamed file is refused). leafOf:
+    the page wanted of a scanned book, by title ({ title: page number in the file }); such a file is asked for alone. */
+async function readCommons(titles, leafOf = {}) {
   const out = {};
-  for (const batch of chunks(titles, 40)) {
-    const j = await commons({ action: 'query', titles: batch.join('|'), redirects: '1', prop: 'imageinfo|categories', clshow: '!hidden', cllimit: 'max', iiprop: 'url|size|mime|extmetadata', iiurlwidth: String(THUMB) });
+  for (const batch of [...chunks(titles.filter(t => !leafOf[t]), 40), ...titles.filter(t => leafOf[t]).map(t => [t])]) {
+    const leaf = leafOf[batch[0]];
+    const j = await commons({ action: 'query', titles: batch.join('|'), redirects: '1', prop: 'imageinfo|categories', clshow: '!hidden', cllimit: 'max', iiprop: 'url|size|mime|extmetadata', iiurlwidth: String(THUMB), ...(leaf ? { iiurlparam: `page${leaf}-${THUMB}px` } : {}) });
     const norm = Object.fromEntries((j.query?.normalized || []).map(n => [n.to, n.from]));
     const redir = Object.fromEntries((j.query?.redirects || []).map(r => [r.to, norm[r.from] || r.from]));
     // Hidden categories are where PD-self lives; ask for them too.
@@ -121,7 +129,7 @@ async function readCommons(titles) {
     for (const p of j.query?.pages || []) {
       const asked = redir[p.title] || norm[p.title] || p.title;
       p.categories = [...(p.categories || []), ...(hiddenOf[p.title] || [])];
-      out[asked] = { ...fromPage(p, asked), ...(redir[p.title] ? { renamedTo: p.title } : {}) };
+      out[asked] = { ...fromPage(p, asked), ...(leaf ? { leaf } : {}), ...(redir[p.title] ? { renamedTo: p.title } : {}) };
     }
   }
   return out;
@@ -166,6 +174,7 @@ export function refusals(w, rec, { chapters, book }) {
     return out;
   }
   if (!w.file) return [...out, 'no file named'];
+  if (w.leaf !== undefined && (!Number.isInteger(w.leaf) || w.leaf < 1)) out.push(`leaf ${w.leaf} is not a page number`);
   if (!rec || rec.missing) return [...out, `Commons has no ${w.file}`];
   if (rec.renamedTo) return [...out, `${w.file} now redirects to ${rec.renamedTo} (renamed): name the new file`];
   // Licence.
@@ -210,7 +219,7 @@ export function refusals(w, rec, { chapters, book }) {
   // Thumbnail.
   let u = null;
   try { u = new URL(rec.thumburl); } catch { /* none */ }
-  if (!u || !/^(upload|thumb)\.wikimedia\.org$/.test(u.hostname) || !u.pathname.includes('/thumb/') || !u.pathname.includes(`/${THUMB}px-`) || rec.thumbwidth !== THUMB) {
+  if (!u || !/^(upload|thumb)\.wikimedia\.org$/.test(u.hostname) || !u.pathname.includes('/thumb/') || !u.pathname.includes(w.leaf ? `/page${w.leaf}-${THUMB}px-` : `/${THUMB}px-`) || rec.thumbwidth !== THUMB) {
     out.push(`no ${THUMB} px thumbnail on Wikimedia's servers (the original is ${rec.width} px wide; Commons gave ${rec.thumbwidth} px at ${rec.thumburl})`);
   }
   return out;
@@ -232,11 +241,16 @@ async function main() {
 
   // 1. Commons: every file named.
   const titles = [...new Set(slugs.flatMap(s => wanted.books[s].pictures.filter(p => p.file).map(p => p.file)))];
-  const want = titles.filter(t => stale(cache.files[t]));
+  const leafOf = {};
+  for (const s of slugs) for (const p of wanted.books[s].pictures.filter(p => p.file)) {
+    if (p.file in leafOf && leafOf[p.file] !== p.leaf) problems.push(`${s} · ${p.id}: two pages of ${p.file} are asked for; one page of a file at most`);
+    leafOf[p.file] = p.leaf;
+  }
+  const want = titles.filter(t => stale(cache.files[t]) || cache.files[t].leaf !== leafOf[t]);
   const fresh = {};
   if (want.length) {
     if (OFFLINE) throw new Error(`--offline, but the cache lacks ${want.join(', ')}`);
-    Object.assign(fresh, await readCommons(want));
+    Object.assign(fresh, await readCommons(want, leafOf));
     for (const t of want) if (!fresh[t]) fresh[t] = { missing: true };
   }
   const recOf = t => (CHECK ? fresh[t] : (fresh[t] ? (cache.files[t] = { ...fresh[t], at: today }) : cache.files[t]));
@@ -274,7 +288,7 @@ async function main() {
       } else if (!errs.length) {
         const title = cut((w.titleFrom === 'description' ? rec.description : rec.object) || rec.object || w.file.replace(/^File:/, '').replace(/\.\w+$/, ''), 160);
         pic = {
-          id: w.id, place: w.place, file: w.file, page: rec.page, src: uploadSrc(rec.thumburl), width: rec.thumbwidth, height: rec.thumbheight,
+          id: w.id, place: w.place, file: w.file, ...(w.leaf ? { leaf: w.leaf } : {}), page: rec.page, src: uploadSrc(rec.thumburl), width: rec.thumbwidth, height: rec.thumbheight,
           title, author: UNKNOWN.test(rec.artist || '') || !rec.artist ? 'Unknown author' : rec.artist, ...(w.unknownAuthor ? { unknownAuthor: true } : {}),
           date: rec.date ? cut(rec.date, 60) : null, licence: rec.licence, licenceUrl: rec.licenceCode === 'pd' || rec.licenceCode === 'cc0' ? null : rec.licenceUrl,
           basis: w.basis, ...(w.threeD ? { threeD: true } : {}), ...(w.died ? { died: w.died } : {}),

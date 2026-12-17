@@ -1,6 +1,6 @@
 {
  "slug": "on-war",
- "built": "2026-12-06",
+ "built": "2026-12-17",
  "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
  "pictures": [
   {
@@ -40,6 +40,666 @@
      1.14
     ],
     "seconds": 22
+   }
+  },
+  {
+   "id": "scharnhorst-bury",
+   "place": {
+    "chapters": [
+     4,
+     4
+    ]
+   },
+   "file": "File:Johann Friedrich Bury - Bildnis des Generals von Scharnhorst.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Johann_Friedrich_Bury_-_Bildnis_des_Generals_von_Scharnhorst.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Johann_Friedrich_Bury_-_Bildnis_des_Generals_von_Scharnhorst.jpg/500px-Johann_Friedrich_Bury_-_Bildnis_des_Generals_von_Scharnhorst.jpg",
+   "width": 500,
+   "height": 640,
+   "title": "General Gerhard von Scharnhorst",
+   "author": "Friedrich Bury",
+   "date": "circa 1810-1813",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Friedrich Bury",
+     "year": 1823,
+     "source": "https://www.wikidata.org/wiki/Q681672"
+    }
+   ],
+   "bytes": 37740,
+   "read": "2026-12-17",
+   "alt": "General Gerhard von Scharnhorst, painted by Friedrich Bury about 1810 to 1813",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "archduke-charles-decker",
+   "place": {
+    "chapters": [
+     205,
+     205
+    ]
+   },
+   "file": "File:Georg Decker Archduke Charles - Duke of Teschen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Georg_Decker_Archduke_Charles_-_Duke_of_Teschen.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Georg_Decker_Archduke_Charles_-_Duke_of_Teschen.jpg/500px-Georg_Decker_Archduke_Charles_-_Duke_of_Teschen.jpg",
+   "width": 500,
+   "height": 625,
+   "title": "Charles, Duke of Teschen, Archduke of Austria",
+   "author": "Georg Decker",
+   "date": "after 1847",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Georg Decker",
+     "year": 1894,
+     "source": "https://www.wikidata.org/wiki/Q876420"
+    }
+   ],
+   "bytes": 77518,
+   "read": "2026-12-17",
+   "alt": "Archduke Charles of Austria, Duke of Teschen, painted by Georg Decker",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "kunersdorf-kotzebue",
+   "place": {
+    "chapters": [
+     318,
+     318
+    ]
+   },
+   "file": "File:Alexander von Kotzebue - Battle of Kunersdorf on 1 August 1759.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexander_von_Kotzebue_-_Battle_of_Kunersdorf_on_1_August_1759.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Alexander_von_Kotzebue_-_Battle_of_Kunersdorf_on_1_August_1759.jpg/500px-Alexander_von_Kotzebue_-_Battle_of_Kunersdorf_on_1_August_1759.jpg",
+   "width": 500,
+   "height": 314,
+   "title": "Battle of Kunersdorf on 1 August 1759",
+   "author": "Alexander von Kotzebue",
+   "date": "1848",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Alexander von Kotzebue",
+     "year": 1889,
+     "source": "https://www.wikidata.org/wiki/Q664680"
+    }
+   ],
+   "bytes": 58523,
+   "read": "2026-12-17",
+   "alt": "The Battle of Kunersdorf on 1 August 1759, painted by Alexander von Kotzebue in 1848",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "ulm-thevenin",
+   "place": {
+    "chapters": [
+     411,
+     411
+    ]
+   },
+   "file": "File:Charles Thévenin - Reddition de la ville d'Ulm.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Charles_Th%C3%A9venin_-_Reddition_de_la_ville_d%27Ulm.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Charles_Th%C3%A9venin_-_Reddition_de_la_ville_d%27Ulm.jpg/500px-Charles_Th%C3%A9venin_-_Reddition_de_la_ville_d%27Ulm.jpg",
+   "width": 500,
+   "height": 329,
+   "title": "Charles Thévenin - Reddition de la ville d'Ulm",
+   "author": "Charles Thévenin",
+   "date": "between 1806 and 1815",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Charles Thévenin",
+     "year": 1838,
+     "source": "https://www.wikidata.org/wiki/Q979783"
+    }
+   ],
+   "bytes": 59608,
+   "read": "2026-12-17",
+   "alt": "The surrender of Ulm, painted by Charles Thévenin",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "grossgoerschen-rochling",
+   "place": {
+    "chapters": [
+     412,
+     412
+    ]
+   },
+   "file": "File:Grossgoerschen1813.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Grossgoerschen1813.JPG",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Grossgoerschen1813.JPG/500px-Grossgoerschen1813.JPG",
+   "width": 500,
+   "height": 362,
+   "title": "Preußisches Füsilier-Bataillon des „1. Garderegiment zu Fuß“ in der Schlacht bei Großgörschen am 2.5.1813",
+   "author": "Carl Röchling",
+   "date": "before 1920",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Carl Röchling",
+     "year": 1920,
+     "source": "https://www.wikidata.org/wiki/Q473400"
+    }
+   ],
+   "bytes": 74686,
+   "read": "2026-12-17",
+   "alt": "A Prussian fusilier battalion of the 1st Foot Guards at the battle of Großgörschen, 2 May 1813, painted by Carl Röchling",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "macdonald-gros",
+   "place": {
+    "chapters": [
+     507,
+     507
+    ]
+   },
+   "file": "File:MacDonald par Antoine Jean Gros.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:MacDonald_par_Antoine_Jean_Gros.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/MacDonald_par_Antoine_Jean_Gros.jpg/500px-MacDonald_par_Antoine_Jean_Gros.jpg",
+   "width": 500,
+   "height": 597,
+   "title": "Etienne-Jacques-Joseph MacDonald, duc de Tarente, maréchal de France (1765-1840)",
+   "author": "Antoine-Jean Gros",
+   "date": "1817",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Antoine-Jean Gros",
+     "year": 1835,
+     "source": "https://www.wikidata.org/wiki/Q216999"
+    }
+   ],
+   "bytes": 81372,
+   "read": "2026-12-17",
+   "alt": "Étienne-Jacques-Joseph Macdonald, Duke of Taranto, Marshal of France, painted by Antoine-Jean Gros in 1817",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "hohenfriedberg-rochling",
+   "place": {
+    "chapters": [
+     608,
+     608
+    ]
+   },
+   "file": "File:Hohenfriedeberg - Attack of Prussian Infantry - 1745.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hohenfriedeberg_-_Attack_of_Prussian_Infantry_-_1745.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Hohenfriedeberg_-_Attack_of_Prussian_Infantry_-_1745.jpg/500px-Hohenfriedeberg_-_Attack_of_Prussian_Infantry_-_1745.jpg",
+   "width": 500,
+   "height": 350,
+   "title": "Hohenfriedeberg - Attack of Prussian Infantry - 1745",
+   "author": "Carl Röchling",
+   "date": "by 1913",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Carl Röchling",
+     "year": 1920,
+     "source": "https://www.wikidata.org/wiki/Q473400"
+    }
+   ],
+   "bytes": 67429,
+   "read": "2026-12-17",
+   "alt": "The attack of the Prussian infantry at Hohenfriedeberg, 4 June 1745, painted by Carl Röchling",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     68,
+     50,
+     1.04
+    ],
+    "to": [
+     32,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "katzbach-kaempffer",
+   "place": {
+    "chapters": [
+     609,
+     609
+    ]
+   },
+   "file": "File:KaempfferKatzbachschlacht.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:KaempfferKatzbachschlacht.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/KaempfferKatzbachschlacht.jpg/500px-KaempfferKatzbachschlacht.jpg",
+   "width": 500,
+   "height": 350,
+   "title": "Schlacht an der Katzbach 1813, Gemälde von Eduard Kaempffer",
+   "author": "Eduard Kaempffer (1859–1926)",
+   "date": "before 1927",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Eduard Kaempffer",
+     "year": 1926,
+     "source": "https://www.wikidata.org/wiki/Q1288940"
+    }
+   ],
+   "bytes": 75543,
+   "read": "2026-12-17",
+   "alt": "The battle on the Katzbach, 1813, painted by Eduard Kaempffer",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "borodino-jones",
+   "place": {
+    "chapters": [
+     625,
+     625
+    ]
+   },
+   "file": "File:George Jones (1786-1869) - Battle of Borodino - N00391 - National Gallery.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:George_Jones_(1786-1869)_-_Battle_of_Borodino_-_N00391_-_National_Gallery.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/George_Jones_%281786-1869%29_-_Battle_of_Borodino_-_N00391_-_National_Gallery.jpg/500px-George_Jones_%281786-1869%29_-_Battle_of_Borodino_-_N00391_-_National_Gallery.jpg",
+   "width": 500,
+   "height": 288,
+   "title": "Battle of Borodino",
+   "author": "George Jones",
+   "date": "1829",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "George Jones",
+     "year": 1869,
+     "source": "https://commons.wikimedia.org/wiki/File:George_Jones_(1786-1869)_-_Battle_of_Borodino_-_N00391_-_National_Gallery.jpg"
+    }
+   ],
+   "bytes": 36157,
+   "read": "2026-12-17",
+   "alt": "The Battle of Borodino, painted by George Jones in 1829",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "frederick-ii-graff",
+   "place": {
+    "chapters": [
+     630,
+     630
+    ]
+   },
+   "file": "File:Friedrich der Große (1781 or 1786) - Google Art Project.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Friedrich_der_Gro%C3%9Fe_(1781_or_1786)_-_Google_Art_Project.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Friedrich_der_Gro%C3%9Fe_%281781_or_1786%29_-_Google_Art_Project.jpg/500px-Friedrich_der_Gro%C3%9Fe_%281781_or_1786%29_-_Google_Art_Project.jpg",
+   "width": 500,
+   "height": 607,
+   "title": "King Frederick II of Prussia (1712-1786)",
+   "author": "Anton Graff",
+   "date": "between 1781 and 1786",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Anton Graff",
+     "year": 1813,
+     "source": "https://www.wikidata.org/wiki/Q310213"
+    }
+   ],
+   "bytes": 79723,
+   "read": "2026-12-17",
+   "alt": "King Frederick II of Prussia, painted by Anton Graff between 1781 and 1786",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "austerlitz-gerard",
+   "place": {
+    "chapters": [
+     707,
+     707
+    ]
+   },
+   "file": "File:La bataille d'Austerlitz. 2 decembre 1805 (François Gérard).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:La_bataille_d%27Austerlitz._2_decembre_1805_(Fran%C3%A7ois_G%C3%A9rard).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/La_bataille_d%27Austerlitz._2_decembre_1805_%28Fran%C3%A7ois_G%C3%A9rard%29.jpg/500px-La_bataille_d%27Austerlitz._2_decembre_1805_%28Fran%C3%A7ois_G%C3%A9rard%29.jpg",
+   "width": 500,
+   "height": 248,
+   "title": "The Battle of Austerlitz, 2nd December 1805",
+   "author": "François Gérard",
+   "date": "1810",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "François Gérard",
+     "year": 1837,
+     "source": "https://www.wikidata.org/wiki/Q163543"
+    }
+   ],
+   "bytes": 47323,
+   "read": "2026-12-17",
+   "alt": "The Battle of Austerlitz, 2 December 1805, painted by François Gérard in 1810",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "louis-xiv-rigaud",
+   "place": {
+    "chapters": [
+     803,
+     803
+    ]
+   },
+   "file": "File:Louis XIV of France.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Louis_XIV_of_France.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Louis_XIV_of_France.jpg/500px-Louis_XIV_of_France.jpg",
+   "width": 500,
+   "height": 710,
+   "title": "Portrait of Louis XIV",
+   "author": "Hyacinthe Rigaud",
+   "date": "1701",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Hyacinthe Rigaud",
+     "year": 1743,
+     "source": "https://www.wikidata.org/wiki/Q49898"
+    }
+   ],
+   "bytes": 141249,
+   "read": "2026-12-17",
+   "alt": "Portrait of Louis XIV in his coronation robes, painted by Hyacinthe Rigaud in 1701",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     12,
+     1.04
+    ],
+    "to": [
+     50,
+     46,
+     1.14
+    ],
+    "seconds": 24
+   }
+  },
+  {
+   "id": "alexander-i-gerard",
+   "place": {
+    "chapters": [
+     804,
+     804
+    ]
+   },
+   "file": "File:Alexander I by François Gérard.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexander_I_by_Fran%C3%A7ois_G%C3%A9rard.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Alexander_I_by_Fran%C3%A7ois_G%C3%A9rard.jpg/500px-Alexander_I_by_Fran%C3%A7ois_G%C3%A9rard.jpg",
+   "width": 500,
+   "height": 772,
+   "title": "Alexander I",
+   "author": "François Gérard",
+   "date": "1817",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "François Gérard",
+     "year": 1837,
+     "source": "https://www.wikidata.org/wiki/Q163543"
+    }
+   ],
+   "bytes": 80716,
+   "read": "2026-12-17",
+   "alt": "Emperor Alexander I of Russia, painted by François Gérard in 1817",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     12,
+     1.04
+    ],
+    "to": [
+     50,
+     46,
+     1.14
+    ],
+    "seconds": 24
+   }
+  },
+  {
+   "id": "carnot-boilly",
+   "place": {
+    "chapters": [
+     806,
+     806
+    ]
+   },
+   "file": "File:Lazare-Carnot-par-Boilly.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lazare-Carnot-par-Boilly.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Lazare-Carnot-par-Boilly.jpg/500px-Lazare-Carnot-par-Boilly.jpg",
+   "width": 500,
+   "height": 673,
+   "title": "Portrait de Lazare Carnot (1753-1823)",
+   "author": "Louis-Léopold Boilly",
+   "date": "1813",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Louis-Léopold Boilly",
+     "year": 1845,
+     "source": "https://www.wikidata.org/wiki/Q715909"
+    }
+   ],
+   "bytes": 141562,
+   "read": "2026-12-17",
+   "alt": "Portrait of Lazare Carnot, painted by Louis-Léopold Boilly in 1813",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "napoleon-david",
+   "place": {
+    "chapters": [
+     809,
+     809
+    ]
+   },
+   "file": "File:Jacques-Louis David - The Emperor Napoleon in His Study at the Tuileries - Google Art Project.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg/500px-Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg",
+   "width": 500,
+   "height": 834,
+   "title": "The Emperor Napoleon in His Study at the Tuileries",
+   "author": "Jacques-Louis David",
+   "date": "1812",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Jacques-Louis David",
+     "year": 1825,
+     "source": "https://www.wikidata.org/wiki/Q83155"
+    }
+   ],
+   "bytes": 99656,
+   "read": "2026-12-17",
+   "alt": "The Emperor Napoleon in His Study at the Tuileries, painted by Jacques-Louis David in 1812",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     12,
+     1.04
+    ],
+    "to": [
+     50,
+     46,
+     1.14
+    ],
+    "seconds": 24
    }
   }
  ]

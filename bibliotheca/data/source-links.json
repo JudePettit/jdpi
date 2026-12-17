@@ -1,6 +1,6 @@
 {
  "judged": "2026-11-22",
- "about": "Judged by an AI model (Claude) for ledger MI-14, from Wikidata statements read on the day judged and the chapters of the books on the shelf, then read again by a second AI review the same day and corrected where it found the evidence wanting; no person checked it. The rule and its wording are in bibliotheca/lib/sources.js. The links whose own day is 16 December 2026 were judged once, in the same way, from the same kinds of evidence, and were not read again by a second review.",
+ "about": "Judged by an AI model (Claude) for ledger MI-14, from Wikidata statements read on the day judged and the chapters of the books on the shelf, then read again by a second AI review the same day and corrected where it found the evidence wanting; no person checked it. The rule and its wording are in bibliotheca/lib/sources.js. The links whose own day is 16 or 17 December 2026 were judged once, in the same way, from the same kinds of evidence, and were not read again by a second review.",
  "links": [
   {
    "work": "the-prince",
@@ -2884,6 +2884,506 @@
    "note": "The editor says in his preface that he is connected with the Austrian school himself, so his account is not wholly from outside it; it is tagged as an account of another writer’s work.",
    "judged": "2026-11-22",
    "entry": false
+  },
+  {
+   "work": "on-liberty",
+   "wq": "Q1055881",
+   "part": null,
+   "subject": {
+    "q": "Q50020",
+    "label": "John Stuart Mill",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "Wikidata names Mill as the author of On Liberty, and the first chapter states in his own voice the one principle the essay is written to defend.",
+   "source": [
+    {
+     "wd": "Q1055881",
+     "p": "P50",
+     "v": "Q50020"
+    },
+    {
+     "book": "on-liberty",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own book, in his own voice throughout.",
+   "note": "The introduction by W. L. Courtney, which the shelf holds in one chapter with the dedication, is judged apart.",
+   "judged": "2026-12-17",
+   "entry": true
+  },
+  {
+   "work": "on-liberty",
+   "wq": "Q1055881",
+   "part": null,
+   "subject": {
+    "q": "Q2979",
+    "label": "liberty",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The first chapter gives the subject of the essay as civil or social liberty, the limits of the power society may rightly use over the individual, and the author states his own principle for it: that such power may be used only to prevent harm to others.",
+   "source": [
+    {
+     "book": "on-liberty",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "Liberty is the title and the whole subject of the book.",
+   "note": "The introduction by W. L. Courtney, which the shelf holds in one chapter with the dedication, is judged apart.",
+   "judged": "2026-12-17",
+   "entry": true
+  },
+  {
+   "work": "on-liberty",
+   "wq": "Q1055881",
+   "part": null,
+   "subject": {
+    "q": "Q6216",
+    "label": "liberalism",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "Wikidata gives liberalism as one of the movements Mill belongs to, and from the first chapter on he argues in his own voice for freedom of thought, of speech and of ways of living against both the state and public opinion.",
+   "source": [
+    {
+     "wd": "Q50020",
+     "p": "P135",
+     "v": "Q6216"
+    },
+    {
+     "book": "on-liberty",
+     "ch": 1
+    },
+    {
+     "book": "on-liberty",
+     "ch": 2
+    },
+    {
+     "book": "on-liberty",
+     "ch": 3
+    }
+   ],
+   "confidence": "medium",
+   "why": "The book is an argument for the liberty of the individual, the doctrine this movement is built on.",
+   "note": "The book does not call its own doctrine liberalism. The introduction by W. L. Courtney, which the shelf holds in one chapter with the dedication, is judged apart.",
+   "judged": "2026-12-17",
+   "entry": true
+  },
+  {
+   "work": "on-liberty",
+   "wq": "Q1055881",
+   "part": {
+    "ch": 0,
+    "heading": "Dedication and introduction",
+    "by": "W. L. Courtney",
+    "byq": "Q8014491"
+   },
+   "subject": {
+    "q": "Q50020",
+    "label": "John Stuart Mill",
+    "kind": "person"
+   },
+   "tag": "secondary",
+   "basis": "FROMOTHERS",
+   "flags": [],
+   "evidence": "The introduction is signed by W. L. Courtney and dated July 1901; it tells Mill’s life and his friendship with Mrs. Taylor from Mill’s own Autobiography, letters and other people’s reports. Nothing in it says that its writer knew him.",
+   "source": [
+    {
+     "book": "on-liberty",
+     "ch": 0
+    }
+   ],
+   "confidence": "medium",
+   "why": "The introduction is a short life of Mill and a study of how the book came to be written.",
+   "note": "The shelf holds the introduction in one chapter with Mill’s own dedication to his wife; only the introduction is judged here.",
+   "judged": "2026-12-17",
+   "entry": true
+  },
+  {
+   "work": "economic-consequences-of-the-peace",
+   "wq": "Q2299605",
+   "part": null,
+   "subject": {
+    "q": "Q9317",
+    "label": "John Maynard Keynes",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "Wikidata names Keynes as the author; in the preface, which he signs, he tells of his own post at the peace conference and why he resigned it.",
+   "source": [
+    {
+     "wd": "Q2299605",
+     "p": "P50",
+     "v": "Q9317"
+    },
+    {
+     "book": "economic-consequences-of-the-peace",
+     "ch": 0
+    }
+   ],
+   "confidence": "high",
+   "why": "His own book, giving his own objections to the peace.",
+   "judged": "2026-12-17",
+   "entry": true
+  },
+  {
+   "work": "economic-consequences-of-the-peace",
+   "wq": "Q2299605",
+   "part": null,
+   "subject": {
+    "q": "Q199820",
+    "label": "Paris Peace Conference",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "PART",
+   "flags": [],
+   "evidence": "In the preface the author says that he was the British Treasury’s official representative at the conference up to 7 June 1919 and sat on the Supreme Economic Council; in chapter III he describes the Council of Four at work.",
+   "source": [
+    {
+     "book": "economic-consequences-of-the-peace",
+     "ch": 0
+    },
+    {
+     "book": "economic-consequences-of-the-peace",
+     "ch": 3
+    }
+   ],
+   "dates": {
+    "born": [
+     1883,
+     "Q9317",
+     "P569"
+    ],
+    "died": [
+     1946,
+     "Q9317",
+     "P570"
+    ],
+    "start": [
+     1919,
+     "Q199820",
+     "P580"
+    ],
+    "end": [
+     1920,
+     "Q199820",
+     "P582"
+    ]
+   },
+   "confidence": "high",
+   "why": "Chapter III is an account of the conference, and the rest of the book is a criticism of what it decided.",
+   "judged": "2026-12-17",
+   "entry": true
+  },
+  {
+   "work": "economic-consequences-of-the-peace",
+   "wq": "Q2299605",
+   "part": null,
+   "subject": {
+    "q": "Q8736",
+    "label": "Treaty of Versailles",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "PART",
+   "flags": [],
+   "evidence": "In the preface the author says that he represented the British Treasury while the terms were being settled and resigned when he saw no more hope of a real change in the draft; chapters IV and V go through the treaty’s economic and financial terms.",
+   "source": [
+    {
+     "book": "economic-consequences-of-the-peace",
+     "ch": 0
+    },
+    {
+     "book": "economic-consequences-of-the-peace",
+     "ch": 4
+    },
+    {
+     "book": "economic-consequences-of-the-peace",
+     "ch": 5
+    }
+   ],
+   "dates": {
+    "born": [
+     1883,
+     "Q9317",
+     "P569"
+    ],
+    "died": [
+     1946,
+     "Q9317",
+     "P570"
+    ],
+    "start": [
+     1919,
+     "Q8736",
+     "P585"
+    ],
+    "end": [
+     1919,
+     "Q8736",
+     "P585"
+    ]
+   },
+   "confidence": "medium",
+   "why": "The book is a criticism of this treaty, and chapter IV is named after it.",
+   "note": "By his own account he left on 7 June 1919, before the treaty was signed on 28 June 1919, the date on Wikidata.",
+   "judged": "2026-12-17",
+   "entry": true
+  },
+  {
+   "work": "economic-consequences-of-the-peace",
+   "wq": "Q2299605",
+   "part": null,
+   "subject": {
+    "q": "Q34296",
+    "label": "Woodrow Wilson",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "WIT",
+   "flags": [],
+   "evidence": "In chapter III the author describes Wilson as he appeared at close quarters in Paris, and gives as his own last and most vivid impression a scene with Wilson and the British Prime Minister in the middle of a crowd of advisers.",
+   "source": [
+    {
+     "book": "economic-consequences-of-the-peace",
+     "ch": 0
+    },
+    {
+     "book": "economic-consequences-of-the-peace",
+     "ch": 3
+    }
+   ],
+   "dates": {
+    "born": [
+     1883,
+     "Q9317",
+     "P569"
+    ],
+    "died": [
+     1946,
+     "Q9317",
+     "P570"
+    ],
+    "start": [
+     1856,
+     "Q34296",
+     "P569"
+    ],
+    "end": [
+     1924,
+     "Q34296",
+     "P570"
+    ]
+   },
+   "confidence": "medium",
+   "why": "Much of chapter III is a portrait of Wilson and an explanation of why he gave way.",
+   "note": "The author says in the same chapter that questions of motive are ones on which an onlooker may be wrong.",
+   "judged": "2026-12-17",
+   "entry": true
+  },
+  {
+   "work": "economic-consequences-of-the-peace",
+   "wq": "Q2299605",
+   "part": null,
+   "subject": {
+    "q": "Q171730",
+    "label": "Georges Clemenceau",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "WIT",
+   "flags": [],
+   "evidence": "Chapter III describes Clemenceau’s dress, his seat, his gloves and his way of speaking at the meetings of the Council of Four, and the author gives his own impression of a scene in that room; the preface says that he was at the conference as the British Treasury’s representative.",
+   "source": [
+    {
+     "book": "economic-consequences-of-the-peace",
+     "ch": 0
+    },
+    {
+     "book": "economic-consequences-of-the-peace",
+     "ch": 3
+    }
+   ],
+   "dates": {
+    "born": [
+     1883,
+     "Q9317",
+     "P569"
+    ],
+    "died": [
+     1946,
+     "Q9317",
+     "P570"
+    ],
+    "start": [
+     1841,
+     "Q171730",
+     "P569"
+    ],
+    "end": [
+     1929,
+     "Q171730",
+     "P570"
+    ]
+   },
+   "confidence": "medium",
+   "why": "The first part of chapter III is a portrait of Clemenceau and of his aims for the peace.",
+   "note": "The author says in the same chapter that questions of motive are ones on which an onlooker may be wrong.",
+   "judged": "2026-12-17",
+   "entry": true
+  },
+  {
+   "work": "what-is-property",
+   "wq": "Q2713465",
+   "part": null,
+   "subject": {
+    "q": "Q5749",
+    "label": "Pierre-Joseph Proudhon",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "Wikidata names Proudhon as the author of What Is Property?, and the first chapter opens in his own voice with the question of the title and his answer to it.",
+   "source": [
+    {
+     "wd": "Q2713465",
+     "p": "P50",
+     "v": "Q5749"
+    },
+    {
+     "book": "what-is-property",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own book, in his own voice throughout.",
+   "note": "The life of Proudhon by J. A. Langlois, printed before the preface, is judged apart.",
+   "judged": "2026-12-17",
+   "entry": true
+  },
+  {
+   "work": "what-is-property",
+   "wq": "Q2713465",
+   "part": null,
+   "subject": {
+    "q": "Q6199",
+    "label": "anarchism",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "In chapter V the author calls himself an anarchist, says that he means it seriously, and explains anarchy as society without a master; Wikidata gives anarchism as his political ideology.",
+   "source": [
+    {
+     "wd": "Q5749",
+     "p": "P1142",
+     "v": "Q6199"
+    },
+    {
+     "book": "what-is-property",
+     "ch": 5
+    }
+   ],
+   "confidence": "high",
+   "why": "The book’s argument against property ends in an argument against the government of one person by another.",
+   "note": "The life of Proudhon by J. A. Langlois, printed before the preface, is judged apart.",
+   "judged": "2026-12-17",
+   "entry": true
+  },
+  {
+   "work": "what-is-property",
+   "wq": "Q2713465",
+   "part": null,
+   "subject": {
+    "q": "Q6186",
+    "label": "communism",
+    "kind": "idea"
+   },
+   "tag": null,
+   "basis": null,
+   "flags": [
+    {
+     "id": "POLEMIC"
+    }
+   ],
+   "evidence": "In chapter V the author sets communism beside property and rejects both: he says that communism is unequal too, that it wrongs the freedom of the conscience, and that a third form of society must take the place of the two.",
+   "source": [
+    {
+     "book": "what-is-property",
+     "ch": 5
+    }
+   ],
+   "confidence": "medium",
+   "why": "A part of chapter V is given to what communism and property are and why each fails.",
+   "note": "The life of Proudhon by J. A. Langlois, printed before the preface, is judged apart.",
+   "judged": "2026-12-17",
+   "entry": true
+  },
+  {
+   "work": "what-is-property",
+   "wq": "Q2713465",
+   "part": {
+    "ch": 0,
+    "heading": "Life and preface",
+    "by": "J. A. Langlois",
+    "byq": "Q2844675"
+   },
+   "subject": {
+    "q": "Q5749",
+    "label": "Pierre-Joseph Proudhon",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "WIT",
+   "flags": [],
+   "evidence": "The life is signed by J. A. Langlois, who tells of a question he put to Proudhon in August 1848 and the answer he had, and says that he was the friend at the bedside when Proudhon died.",
+   "source": [
+    {
+     "book": "what-is-property",
+     "ch": 0
+    }
+   ],
+   "dates": {
+    "born": [
+     1819,
+     "Q2844675",
+     "P569"
+    ],
+    "died": [
+     1902,
+     "Q2844675",
+     "P570"
+    ],
+    "start": [
+     1809,
+     "Q5749",
+     "P569"
+    ],
+    "end": [
+     1865,
+     "Q5749",
+     "P570"
+    ]
+   },
+   "confidence": "high",
+   "why": "It is a life of Proudhon by a friend.",
+   "note": "Its early pages draw on Sainte-Beuve’s account and on Proudhon’s letters. The translator warns the reader in a note not to take its reading of Proudhon’s views as settled. The same chapter of the shelf also holds Proudhon’s own preface.",
+   "judged": "2026-12-17",
+   "entry": true
   }
  ],
  "setAside": [

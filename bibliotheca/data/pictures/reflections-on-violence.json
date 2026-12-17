@@ -1,0 +1,443 @@
+{
+ "slug": "reflections-on-violence",
+ "built": "2026-12-17",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "reflexions-cover-1910",
+   "place": "front",
+   "file": "File:Sorel - Réflexions sur la violence.djvu",
+   "leaf": 5,
+   "page": "https://commons.wikimedia.org/wiki/File:Sorel_-_R%C3%A9flexions_sur_la_violence.djvu",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Sorel_-_R%C3%A9flexions_sur_la_violence.djvu/page5-500px-Sorel_-_R%C3%A9flexions_sur_la_violence.djvu.jpg",
+   "width": 500,
+   "height": 833,
+   "title": "Réflexions sur la violence de Georges Sorel, seconde édition, Marcel Rivière, Paris, 1910",
+   "author": "Georges Sorel",
+   "date": null,
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Georges Sorel",
+     "year": 1922,
+     "source": "https://www.wikidata.org/wiki/Q313666"
+    }
+   ],
+   "bytes": 67260,
+   "read": "2026-12-17",
+   "alt": "Cover of Réflexions sur la violence by Georges Sorel, the second edition, Paris, 1910",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     15,
+     1.04
+    ],
+    "to": [
+     50,
+     45,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "renan-adam-salomon",
+   "place": {
+    "chapters": [
+     1,
+     1
+    ]
+   },
+   "file": "File:Ernest Renan 1876-84.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ernest_Renan_1876-84.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ernest_Renan_1876-84.jpg/500px-Ernest_Renan_1876-84.jpg",
+   "width": 500,
+   "height": 625,
+   "title": "Portrait of Ernest Renan (1823-1892)",
+   "author": "Antoine Samuel Adam-Salomon",
+   "date": "1876/84",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-old",
+   "died": [
+    {
+     "name": "Antoine Samuel Adam-Salomon",
+     "year": 1881,
+     "source": "https://www.wikidata.org/wiki/Q2857548"
+    }
+   ],
+   "bytes": 74743,
+   "read": "2026-12-17",
+   "alt": "Photograph of Ernest Renan by Antoine Samuel Adam-Salomon, between 1876 and 1884",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "marx-mayall",
+   "place": {
+    "chapters": [
+     2,
+     2
+    ]
+   },
+   "file": "File:Karl Marx 001 restored.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Karl_Marx_001_restored.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Karl_Marx_001_restored.jpg/500px-Karl_Marx_001_restored.jpg",
+   "width": 500,
+   "height": 717,
+   "title": "Portrait of Karl Marx (1818–1883)",
+   "author": "John Jabez Edwin Mayall",
+   "date": "before 24th August 1875",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-old",
+   "died": [
+    {
+     "name": "John Jabez Edwin Mayall",
+     "year": 1901,
+     "source": "https://www.wikidata.org/wiki/Q1700595"
+    }
+   ],
+   "bytes": 102575,
+   "read": "2026-12-17",
+   "alt": "Photograph of Karl Marx by John Jabez Edwin Mayall, taken before August 1875",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "jaures-nadar",
+   "place": {
+    "chapters": [
+     101,
+     101
+    ]
+   },
+   "file": "File:Jean Jaurès, 1904, par Nadar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jean_Jaur%C3%A8s,_1904,_par_Nadar.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Jean_Jaur%C3%A8s%2C_1904%2C_par_Nadar.jpg/500px-Jean_Jaur%C3%A8s%2C_1904%2C_par_Nadar.jpg",
+   "width": 500,
+   "height": 691,
+   "title": "Jean Jaurès, 1904, par Nadar",
+   "author": "Nadar",
+   "date": "circa 1904",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-old",
+   "died": [
+    {
+     "name": "Nadar",
+     "year": 1910,
+     "source": "https://www.wikidata.org/wiki/Q40116"
+    }
+   ],
+   "bytes": 73698,
+   "read": "2026-12-17",
+   "alt": "Photograph of Jean Jaurès by Nadar, about 1904",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "tocqueville-chasseriau",
+   "place": {
+    "chapters": [
+     102,
+     102
+    ]
+   },
+   "file": "File:Alexis de Tocqueville (Théodore Chassériau - Versailles).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexis_de_Tocqueville_(Th%C3%A9odore_Chass%C3%A9riau_-_Versailles).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Alexis_de_Tocqueville_%28Th%C3%A9odore_Chass%C3%A9riau_-_Versailles%29.jpg/500px-Alexis_de_Tocqueville_%28Th%C3%A9odore_Chass%C3%A9riau_-_Versailles%29.jpg",
+   "width": 500,
+   "height": 675,
+   "title": "Alexis de Tocqueville",
+   "author": "Théodore Chassériau",
+   "date": "1850",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Théodore Chassériau",
+     "year": 1856,
+     "source": "https://www.wikidata.org/wiki/Q342467"
+    }
+   ],
+   "bytes": 76184,
+   "read": "2026-12-17",
+   "alt": "Portrait of Alexis de Tocqueville, painted by Théodore Chassériau in 1850",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "dreyfus-gerschel",
+   "place": {
+    "chapters": [
+     103,
+     103
+    ]
+   },
+   "file": "File:Alfred Dreyfus (1859-1935).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alfred_Dreyfus_(1859-1935).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Alfred_Dreyfus_%281859-1935%29.jpg/500px-Alfred_Dreyfus_%281859-1935%29.jpg",
+   "width": 500,
+   "height": 657,
+   "title": "Alfred Dreyfus (1859-1935)",
+   "author": "Aron Gerschel",
+   "date": "circa 1894",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-old",
+   "died": [
+    {
+     "name": "Aron Gerschel",
+     "year": 1907,
+     "source": "https://www.wikidata.org/wiki/Q38142058"
+    }
+   ],
+   "bytes": 87381,
+   "read": "2026-12-17",
+   "alt": "Hand-coloured photograph of Alfred Dreyfus in uniform by Aron Gerschel, about 1894",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "bergson-manuel",
+   "place": {
+    "chapters": [
+     104,
+     104
+    ]
+   },
+   "file": "File:Henri Bergson 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Henri_Bergson_02.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Henri_Bergson_02.jpg/500px-Henri_Bergson_02.jpg",
+   "width": 500,
+   "height": 637,
+   "title": "French philosopher Henri Bergson (1859-1941)",
+   "author": "Henri Manuel",
+   "date": "Unrecorded",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-old",
+   "died": [
+    {
+     "name": "Henri Manuel",
+     "year": 1947,
+     "source": "https://www.wikidata.org/wiki/Q3131559"
+    }
+   ],
+   "bytes": 56153,
+   "read": "2026-12-17",
+   "alt": "Photograph of Henri Bergson by Henri Manuel",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "millerand-baschet",
+   "place": {
+    "chapters": [
+     105,
+     105
+    ]
+   },
+   "file": "File:Alexandre Millerand par Marcel Baschet.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexandre_Millerand_par_Marcel_Baschet.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Alexandre_Millerand_par_Marcel_Baschet.jpg/500px-Alexandre_Millerand_par_Marcel_Baschet.jpg",
+   "width": 500,
+   "height": 670,
+   "title": "French: Alexandre Millerand (1853-1943). Alexandre Millerand",
+   "author": "Marcel Baschet",
+   "date": "1921",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Marcel Baschet",
+     "year": 1941,
+     "source": "https://www.wikidata.org/wiki/Q3288650"
+    }
+   ],
+   "bytes": 79641,
+   "read": "2026-12-17",
+   "alt": "Portrait of Alexandre Millerand, painted by Marcel Baschet in 1921",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "waldeck-rousseau-nadar",
+   "place": {
+    "chapters": [
+     106,
+     106
+    ]
+   },
+   "file": "File:Pierre Waldeck-Rousseau by Nadar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pierre_Waldeck-Rousseau_by_Nadar.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Pierre_Waldeck-Rousseau_by_Nadar.jpg/500px-Pierre_Waldeck-Rousseau_by_Nadar.jpg",
+   "width": 500,
+   "height": 604,
+   "title": "Pierre Waldeck-Rousseau",
+   "author": "Nadar",
+   "date": "1904-08-13",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-old",
+   "died": [
+    {
+     "name": "Nadar",
+     "year": 1910,
+     "source": "https://www.wikidata.org/wiki/Q40116"
+    }
+   ],
+   "bytes": 63696,
+   "read": "2026-12-17",
+   "alt": "Photograph of Pierre Waldeck-Rousseau by Nadar",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "nietzsche-hartmann",
+   "place": {
+    "chapters": [
+     107,
+     107
+    ]
+   },
+   "file": "File:Nietzsche187a.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nietzsche187a.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Nietzsche187a.jpg/500px-Nietzsche187a.jpg",
+   "width": 500,
+   "height": 678,
+   "title": "Friedrich Nietzsche, circa 1875.",
+   "author": "Friedrich Hermann Hartmann",
+   "date": "circa 1875",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-old",
+   "died": [
+    {
+     "name": "Friedrich Hermann Hartmann",
+     "year": 1902,
+     "source": "https://www.wikidata.org/wiki/Q48038094"
+    }
+   ],
+   "bytes": 96440,
+   "read": "2026-12-17",
+   "alt": "Photograph of Friedrich Nietzsche by Friedrich Hermann Hartmann, about 1875",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     20,
+     1.14
+    ],
+    "seconds": 22
+   }
+  }
+ ]
+}

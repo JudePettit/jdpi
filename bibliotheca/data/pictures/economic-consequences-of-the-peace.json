@@ -1,6 +1,6 @@
 {
  "slug": "economic-consequences-of-the-peace",
- "built": "2026-12-16",
+ "built": "2026-12-17",
  "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
  "pictures": [
   {
@@ -40,6 +40,131 @@
      1.12
     ],
     "seconds": 26
+   }
+  },
+  {
+   "id": "clemenceau-beaux",
+   "place": {
+    "chapters": [
+     1,
+     1
+    ]
+   },
+   "file": "File:Cecilia Beaux - Georges Clemenceau - 1923.6.5 - Smithsonian American Art Museum.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cecilia_Beaux_-_Georges_Clemenceau_-_1923.6.5_-_Smithsonian_American_Art_Museum.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Cecilia_Beaux_-_Georges_Clemenceau_-_1923.6.5_-_Smithsonian_American_Art_Museum.jpg/500px-Cecilia_Beaux_-_Georges_Clemenceau_-_1923.6.5_-_Smithsonian_American_Art_Museum.jpg",
+   "width": 500,
+   "height": 644,
+   "title": "Georges Clemenceau",
+   "author": "Cecilia Beaux",
+   "date": "1920",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Cecilia Beaux",
+     "year": 1942,
+     "source": "https://www.wikidata.org/wiki/Q466677"
+    }
+   ],
+   "bytes": 75996,
+   "read": "2026-12-17",
+   "alt": "Portrait of Georges Clemenceau, painted by Cecilia Beaux in 1920",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "malthus-linnell",
+   "place": {
+    "chapters": [
+     2,
+     2
+    ]
+   },
+   "file": "File:Thomas Robert Malthus Wellcome L0069037 -crop.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Robert_Malthus_Wellcome_L0069037_-crop.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Thomas_Robert_Malthus_Wellcome_L0069037_-crop.jpg/500px-Thomas_Robert_Malthus_Wellcome_L0069037_-crop.jpg",
+   "width": 500,
+   "height": 611,
+   "title": "Thomas Robert Malthus",
+   "author": "John Linnell",
+   "date": "1834",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "basis": "cc",
+   "bytes": 56992,
+   "read": "2026-12-17",
+   "alt": "Portrait of Thomas Robert Malthus by John Linnell, 1834",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "peace-conference-orpen",
+   "place": {
+    "chapters": [
+     3,
+     3
+    ]
+   },
+   "file": "File:A Peace Conference at the Quai d'orsay Art.IWMART2855.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Peace_Conference_at_the_Quai_d%27orsay_Art.IWMART2855.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/A_Peace_Conference_at_the_Quai_d%27orsay_Art.IWMART2855.jpg/500px-A_Peace_Conference_at_the_Quai_d%27orsay_Art.IWMART2855.jpg",
+   "width": 500,
+   "height": 627,
+   "title": "A Peace Conference at the Quai d'Orsay",
+   "author": "William Orpen",
+   "date": "1919",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "William Orpen",
+     "year": 1931,
+     "source": "https://www.wikidata.org/wiki/Q922483"
+    }
+   ],
+   "bytes": 85377,
+   "read": "2026-12-17",
+   "alt": "A Peace Conference at the Quai d'Orsay, painted by William Orpen in 1919: the delegates round a table",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     12,
+     1.04
+    ],
+    "to": [
+     50,
+     46,
+     1.14
+    ],
+    "seconds": 24
    }
   },
   {
@@ -84,6 +209,138 @@
      1.14
     ],
     "seconds": 26
+   }
+  },
+  {
+   "id": "lloyd-george-orpen",
+   "place": {
+    "chapters": [
+     5,
+     5
+    ]
+   },
+   "file": "File:William Orpen (1878–1931) - David Lloyd George, 1st Earl Lloyd-George - NPG 3244 - National Portrait Gallery.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:William_Orpen_(1878%E2%80%931931)_-_David_Lloyd_George,_1st_Earl_Lloyd-George_-_NPG_3244_-_National_Portrait_Gallery.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/William_Orpen_%281878%E2%80%931931%29_-_David_Lloyd_George%2C_1st_Earl_Lloyd-George_-_NPG_3244_-_National_Portrait_Gallery.jpg/500px-William_Orpen_%281878%E2%80%931931%29_-_David_Lloyd_George%2C_1st_Earl_Lloyd-George_-_NPG_3244_-_National_Portrait_Gallery.jpg",
+   "width": 500,
+   "height": 471,
+   "title": "David Lloyd George, 1st Earl Lloyd-George",
+   "author": "William Orpen",
+   "date": "1927",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "William Orpen",
+     "year": 1931,
+     "source": "https://www.wikidata.org/wiki/Q922483"
+    }
+   ],
+   "bytes": 64420,
+   "read": "2026-12-17",
+   "alt": "Portrait of David Lloyd George, painted by William Orpen in 1927",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     50,
+     1.04
+    ],
+    "to": [
+     50,
+     44,
+     1.14
+    ],
+    "seconds": 24
+   }
+  },
+  {
+   "id": "lenin-brodsky",
+   "place": {
+    "chapters": [
+     6,
+     6
+    ]
+   },
+   "file": "File:Brodski lenin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Brodski_lenin.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Brodski_lenin.jpg/500px-Brodski_lenin.jpg",
+   "width": 500,
+   "height": 332,
+   "title": "Vladimir Lenin in Smolny",
+   "author": "Isaak Brodsky",
+   "date": "1930",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Isaak Brodsky",
+     "year": 1939,
+     "source": "https://www.wikidata.org/wiki/Q443199"
+    }
+   ],
+   "bytes": 37284,
+   "read": "2026-12-17",
+   "alt": "Lenin writing at the Smolny in 1917, painted by Isaak Brodsky in 1930",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     68,
+     50,
+     1.04
+    ],
+    "to": [
+     32,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "hoover-tarbell",
+   "place": {
+    "chapters": [
+     7,
+     7
+    ]
+   },
+   "file": "File:Edmund Charles Tarbell - Herbert Hoover - NPG.65.30 - National Portrait Gallery.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Edmund_Charles_Tarbell_-_Herbert_Hoover_-_NPG.65.30_-_National_Portrait_Gallery.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Edmund_Charles_Tarbell_-_Herbert_Hoover_-_NPG.65.30_-_National_Portrait_Gallery.jpg/500px-Edmund_Charles_Tarbell_-_Herbert_Hoover_-_NPG.65.30_-_National_Portrait_Gallery.jpg",
+   "width": 500,
+   "height": 638,
+   "title": "Herbert Hoover",
+   "author": "Edmund Charles Tarbell",
+   "date": "1921",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Edmund Charles Tarbell",
+     "year": 1938,
+     "source": "https://www.wikidata.org/wiki/Q2460318"
+    }
+   ],
+   "bytes": 47473,
+   "read": "2026-12-17",
+   "alt": "Portrait of Herbert Hoover, painted by Edmund Charles Tarbell in 1921",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
    }
   }
  ]

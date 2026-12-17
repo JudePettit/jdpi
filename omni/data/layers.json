@@ -1,6 +1,6 @@
 {
   "format": "vm-layers/1",
-  "generated": "2026-12-17T07:25:33Z",
+  "generated": "2026-12-17T11:47:01Z",
   "layers": [
     {
       "id": "borders",
@@ -3105,13 +3105,13 @@
       "method": "VM’s own text. The dated events of VM’s Realtime and Historical Calendars (q/calendar.html), 1980 to 2029: elections, referendums, summits, treaties, outbreaks of armed conflict, ceasefires, court rulings, protests and the like, each from its own source (Wikidata, Wikipedia’s lists and its Current events portal, the UCDP/PRIO Armed Conflict Dataset), each with its source’s class. VM leaves out the 912 events that are, or may be, Archigos’s (a new leader or a seizure of power from the Political Retrospective: Archigos’s terms do not plainly allow commercial use), and the 126 only in the Political Atlas. Each event is drawn at its country’s point, by its ISO3 (VM’s crosswalk of the calendars’ names to Natural Earth’s countries of today); an event of the European Union, of several countries, or of a state that is not one of today’s is listed, not drawn. A date known only to its month is kept to the month. An event still to come, or whose date is not yet confirmed, is drawn hollow. The map shows the frame’s year, one decade’s file loaded at a time (omni/scripts/build-calendar-layer.mjs).",
       "open": true,
       "pinnable": true,
-      "built": "2026-12-16T16:06:34Z",
+      "built": "2026-12-17T11:47:01Z",
       "files": [
         {
           "file": "omni/data/layers/calendar/index.json",
           "bytes": 1117,
-          "gzip": 490,
-          "sha256": "1c5ed1a3b61863c280ccae91e01e7b4031a3e76801e15697db95df6a169e2171"
+          "gzip": 497,
+          "sha256": "c873ee0daededf52a97a0a27471ee8510de7fceb71e4eae78c156da1d1976e68"
         },
         {
           "file": "omni/data/layers/calendar/1980s.json",
@@ -3128,20 +3128,20 @@
         {
           "file": "omni/data/layers/calendar/2000s.json",
           "bytes": 424861,
-          "gzip": 44443,
-          "sha256": "6a5df984dc9812c8253ac9df864c52ab555629325565af701291e52c0ec405da"
+          "gzip": 44436,
+          "sha256": "7d5c42282d8c93e4557fb309e5366b486ed5fd0c69c793d9fe51a9a9dbd19b81"
         },
         {
           "file": "omni/data/layers/calendar/2010s.json",
           "bytes": 608737,
-          "gzip": 66716,
-          "sha256": "842cede8d38a6806828c5e5cc5d662a99e997b23b3c6985057342ed64cb76121"
+          "gzip": 66722,
+          "sha256": "d5870222ca817f4f5505fc3f68de3ee6900d13ac1fc4a383447e98d86c7bfecc"
         },
         {
           "file": "omni/data/layers/calendar/2020s.json",
-          "bytes": 731251,
-          "gzip": 86000,
-          "sha256": "802a1c10846c5246ecdb6803b56524535936425991614f35dd40b37eabfd8f50"
+          "bytes": 731795,
+          "gzip": 86014,
+          "sha256": "32c1c2c5200e7d5dec0d5a500d77d332f93c58bd0e44f09afe3db968470f9708"
         }
       ]
     },

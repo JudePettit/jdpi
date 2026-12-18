@@ -1,0 +1,1651 @@
+{
+ "format": "vm-daily-synopsis-day/1",
+ "day": "2026-12-18",
+ "input": "2026-12-18-39399834877b",
+ "generated": "2026-12-18T15:07:05.727Z",
+ "updated": "2026-12-18T15:07:05.727Z",
+ "window": {
+  "from": "2026-12-17T12:30:37.063Z",
+  "to": "2026-12-18T12:30:37.063Z"
+ },
+ "storeGenerated": "2026-12-18T12:30:37.063Z",
+ "authorship": "rules",
+ "model": null,
+ "label": {
+  "text": "This digest was assembled by rules, with no AI model: Vitruvian Manager’s code picked the stories and grouped the outlets’ own headlines beneath them, and no person checked it. The linked reports are the sources.",
+  "five": "The 5 Sided Analysis under each story lays out the outlets’ own headlines by side, far left to far right, by rules alone.",
+  "notProof": "A side with no headline here was not found among Vitruvian Manager’s outlets, which is not proof that the side did not report it.",
+  "meta": "Assembled by rules, with no AI model; no person checked it"
+ },
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "written": {
+  "status": "missing",
+  "note": "The written digest is not available for this day.",
+  "attempts": []
+ },
+ "lead": null,
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 25,
+   "lead": "s1-3",
+   "headlines": [
+    {
+     "id": "s1-1",
+     "side": "far_left",
+     "outlet": "Truthout",
+     "outletId": "truthout",
+     "caution": false,
+     "access": "free",
+     "headline": "AG Blanche Will Challenge Epstein Files Bill Following Veto Override Vote",
+     "url": "https://truthout.org/articles/house-votes-to-override-trump-veto-of-epstein-bill-measure-moves-to-the-senate/",
+     "published": "2026-12-17T17:02:14.000Z"
+    },
+    {
+     "id": "s1-2",
+     "side": "far_left",
+     "outlet": "World Socialist Web Site",
+     "outletId": "wsws",
+     "caution": false,
+     "access": "free",
+     "headline": "Congress overrides Trump’s Epstein veto as his administration’s crisis deepens",
+     "url": "https://www.wsws.org/en/articles/2026/12/18/elwk-d18.html",
+     "published": "2026-12-18T06:48:01.000Z"
+    },
+    {
+     "id": "s1-3",
+     "side": "left",
+     "outlet": "Mother Jones",
+     "outletId": "motherjones",
+     "caution": false,
+     "access": "free",
+     "headline": "Congress Overrides Trump’s Veto of Epstein Files Bill",
+     "url": "https://www.motherjones.com/politics/2026/12/congress-overrides-trumps-veto-of-epstein-files-bill/",
+     "published": "2026-12-17T19:01:05.000Z"
+    },
+    {
+     "id": "s1-4",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "House Easily Overrides Trump’s Veto of Epstein Files Bill",
+     "url": "https://newrepublic.com/post/219155/house-overrides-donald-trump-veto-epstein-files-bill",
+     "published": "2026-12-17T15:53:04.000Z"
+    },
+    {
+     "id": "s1-5",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Congress sticks it to Trump and quickly overrides his veto of Epstein files bill",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-congress-overrides-veto-epstein-bill-senate-vote-b3104842.html",
+     "published": "2026-12-17T20:59:02.000Z"
+    },
+    {
+     "id": "s1-6",
+     "side": "left",
+     "outlet": "Mother Jones",
+     "outletId": "motherjones",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump Announces Last-Minute Veto of Epstein Files Bill",
+     "url": "https://www.motherjones.com/politics/2026/12/trump-announces-last-minute-veto-of-epstein-files-bill/",
+     "published": "2026-12-17T14:59:02.000Z"
+    },
+    {
+     "id": "s1-7",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump vows to veto congressional override of his Epstein bill veto. There’s just one problem",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-epstein-bill-veto-civics-b3104615.html",
+     "published": "2026-12-17T15:25:37.000Z"
+    },
+    {
+     "id": "s1-8",
+     "side": "left",
+     "outlet": "The Atlantic",
+     "outletId": "atlantic",
+     "caution": false,
+     "access": "metered",
+     "headline": "Trump’s Epstein Veto Is a Tantrum",
+     "url": "https://www.theatlantic.com/newsletters/2026/12/trump-epstein-veto/689810/",
+     "published": "2026-12-17T16:38:00.000Z"
+    },
+    {
+     "id": "s1-9",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "House overrides Trump’s veto on Epstein files bill",
+     "url": "https://thehill.com/homenews/house/6287646-house-overrides-trump-veto-epstein-files-bill/",
+     "published": "2026-12-17T15:48:15.000Z"
+    },
+    {
+     "id": "s1-10",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "How Congress can override Trump's Epstein files veto",
+     "url": "https://www.axios.com/2026/12/17/trump-epstein-files-veto-how-congress-override",
+     "published": "2026-12-17T12:56:17.000Z"
+    },
+    {
+     "id": "s1-11",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "US Congress overrides Trump's veto of Epstein files bill",
+     "url": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-17T19:15:00.000Z"
+    },
+    {
+     "id": "s1-12",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+     "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+     "published": "2026-12-17T21:51:52.000Z"
+    },
+    {
+     "id": "s1-13",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump claims will veto Epstein bill 'again and again'",
+     "url": "https://www.france24.com/en/video/20261217-trump-claims-will-veto-epstein-bill-again-and-again",
+     "published": "2026-12-17T15:54:53.000Z"
+    },
+    {
+     "id": "s1-14",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Congress overrides Trump's Epstein veto",
+     "url": "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress",
+     "published": "2026-12-17T19:20:35.000Z"
+    },
+    {
+     "id": "s1-15",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+     "url": "https://www.euronews.com/video/2026/12/18/trump-says-he-has-nothing-to-hide-after-congress-overrides-epstein-files-veto",
+     "published": "2026-12-18T05:01:08.000Z"
+    },
+    {
+     "id": "s1-16",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "U.S. 2026 in review: ICE, Epstein files, Nvidia, 'blue wave' and more",
+     "url": "https://www.upi.com/Top_News/US/2026/12/18/2026-review-trump-ice-epstein-midterms-maduro/4081797269782/",
+     "published": "2026-12-18T09:00:06.000Z"
+    },
+    {
+     "id": "s1-17",
+     "side": "right",
+     "outlet": "Reason",
+     "outletId": "reason",
+     "caution": false,
+     "access": "free",
+     "headline": "Congress Overrides Trump's Veto on New Epstein Files Release",
+     "url": "https://reason.com/2026/12/17/congress-overrides-trumps-veto-on-new-epstein-files-release/",
+     "published": "2026-12-17T21:38:31.000Z"
+    },
+    {
+     "id": "s1-18",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "House votes to override Trump veto of Epstein files bill, sends measure to Senate",
+     "url": "https://www.foxnews.com/politics/house-votes-override-trump-veto-epstein-files-bill-sends-measure-senate",
+     "published": "2026-12-17T15:43:59.000Z"
+    },
+    {
+     "id": "s1-19",
+     "side": "right",
+     "outlet": "Reason",
+     "outletId": "reason",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump Threatens Congress Over Epstein Files: 'I Will Veto Again'",
+     "url": "https://reason.com/podcast/2026/12/17/trump-threatens-congress-over-epstein-files-i-will-veto-again/",
+     "published": "2026-12-17T22:00:36.000Z"
+    },
+    {
+     "id": "s1-20",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Both Chambers Quickly Override Trump’s Veto Of Epstein Bill",
+     "url": "https://dailycaller.com/2026/12/17/senate-overrides-trump-veto-epstein-files-transparency-act",
+     "published": "2026-12-17T19:02:11.000Z"
+    },
+    {
+     "id": "s1-21",
+     "side": "right",
+     "outlet": "The American Conservative",
+     "outletId": "amconmag",
+     "caution": false,
+     "access": "free",
+     "headline": "House and Senate Override Epstein Files Veto by Historic Margins",
+     "url": "https://www.theamericanconservative.com/house-and-senate-override-epstein-files-veto-by-historic-margins/",
+     "published": "2026-12-17T20:17:00.000Z"
+    },
+    {
+     "id": "s1-22",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Trump put himself between rock and hard place on Epstein files",
+     "url": "https://www.washingtonexaminer.com/opinion/beltway-confidential/4838333/trump-epstein-files-veto/",
+     "published": "2026-12-17T19:37:20.000Z"
+    },
+    {
+     "id": "s1-23",
+     "side": "far_right",
+     "outlet": "The National Pulse",
+     "outletId": "nationalpulse",
+     "caution": true,
+     "access": "free",
+     "headline": "Congress Poised to Override Trump’s Epstein Files Bill Veto",
+     "url": "https://thenationalpulse.com/2026/12/17/congress-poised-to-override-trumps-epstein-files-bill-veto/",
+     "published": "2026-12-17T14:06:57.000Z"
+    },
+    {
+     "id": "s1-24",
+     "side": "far_right",
+     "outlet": "TheBlaze",
+     "outletId": "blaze",
+     "caution": true,
+     "access": "unknown",
+     "headline": "House overrides Trump's last-minute veto of Epstein files bill",
+     "url": "https://www.theblaze.com/news/no-excuse-for-it-congress-poised-to-override-trumps-last-minute-veto-of-epstein-files-bill",
+     "published": "2026-12-17T14:20:00.000Z"
+    },
+    {
+     "id": "s1-25",
+     "side": "far_right",
+     "outlet": "The National Pulse",
+     "outletId": "nationalpulse",
+     "caution": true,
+     "access": "free",
+     "headline": "BREAKING: Congress Overrides Trump’s Veto of Epstein Bill",
+     "url": "https://thenationalpulse.com/2026/12/17/breaking-congress-overrides-trumps-veto-of-epstein-bill/",
+     "published": "2026-12-17T19:31:51.000Z"
+    },
+    {
+     "id": "s1-26",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "House votes to override Trump’s veto of Epstein files bill, sends to Senate",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVC1nUVFkYmdOOWFUbldJeklhZEx4djI5bzlpQ2FUaDZxR19VUzM3VDRVWFFOLXhCRUVlUElQSnp1VWRlaFVCeE5qVTFBUk11dzNQSWVzMk11Si1uZmd0MWlaS3daRmp3UWF2UFpsT3htTE1VOVA0N2dFRE1SdDRZSFBFb09fUzRjYkVsekRmWkJTMmt6TVV4anB5ekJOalBtWTNQS0FEYw?oc=5",
+     "published": "2026-12-17T17:55:03.000Z"
+    },
+    {
+     "id": "s1-27",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump Responds After House and Senate Override Epstein Files Veto – Says Bill is “Totally Unconstitutional” (VIDEO)",
+     "url": "https://www.thegatewaypundit.com/2026/12/trump-responds-after-house-senate-veto-override-says/",
+     "published": "2026-12-18T01:20:17.000Z"
+    },
+    {
+     "id": "s1-28",
+     "side": "far_right",
+     "outlet": "American Greatness",
+     "outletId": "amgreatness",
+     "caution": true,
+     "access": "free",
+     "headline": "House Votes to Override Trump’s Veto of Epstein Files Transparency Act II",
+     "url": "https://amgreatness.com/2026/12/17/house-votes-to-override-trumps-veto-of-epstein-files-transparency-act-ii/",
+     "published": "2026-12-17T18:32:30.000Z"
+    },
+    {
+     "id": "s1-29",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Senate Joins House in 'Epstein Transparency' Veto Override",
+     "url": "https://www.breitbart.com/politics/2026/12/17/senate-joins-house-in-epstein-transparency-veto-override/",
+     "published": "2026-12-17T22:12:57.000Z"
+    },
+    {
+     "id": "s1-30",
+     "side": "far_right",
+     "outlet": "WND",
+     "outletId": "wnd",
+     "caution": true,
+     "access": "free",
+     "headline": "'Political stunt': House takes vote on overriding Trump veto of latest Epstein bill",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOXl3U0tZelE5UU9fYTRzX2tDVDdQWkdsZVZKSmhLT0s4R012Z3QyM2pkVHBhdUdwbUpSa3htTXRvUmNBRjFVb093eFBDRHR1c1JpVEpSSXJXU2M3c3pfVVk4Nno0cjI3eF9QOTFDVHhIVDJldVBCSEhVcEdlR1ZYbERuZjZMLVBLSWtn?oc=5",
+     "published": "2026-12-17T17:27:30.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 2,
+      "headlines": [
+       "s1-1",
+       "s1-2"
+      ]
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 4,
+      "headlines": [
+       "s1-3",
+       "s1-4",
+       "s1-5",
+       "s1-6",
+       "s1-7",
+       "s1-8"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 7,
+      "headlines": [
+       "s1-9",
+       "s1-10",
+       "s1-11",
+       "s1-12",
+       "s1-13",
+       "s1-14",
+       "s1-15",
+       "s1-16"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 5,
+      "headlines": [
+       "s1-17",
+       "s1-18",
+       "s1-19",
+       "s1-20",
+       "s1-21",
+       "s1-22"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 7,
+      "headlines": [
+       "s1-23",
+       "s1-24",
+       "s1-25",
+       "s1-26",
+       "s1-27",
+       "s1-28",
+       "s1-29",
+       "s1-30"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 12,
+   "lead": "s2-6",
+   "headlines": [
+    {
+     "id": "s2-1",
+     "side": "far_left",
+     "outlet": "Novara Media",
+     "outletId": "novara",
+     "caution": true,
+     "access": "free",
+     "headline": "House of Lords Scrapped in This Parliament Says Burnham",
+     "url": "https://novaramedia.com/2026/12/17/house-of-lords-scrapped-in-this-parliament-says-burnham/",
+     "published": "2026-12-17T20:07:33.000Z"
+    },
+    {
+     "id": "s2-2",
+     "side": "far_left",
+     "outlet": "Morning Star",
+     "outletId": "morningstar",
+     "caution": false,
+     "access": "metered",
+     "headline": "Burnham pledges to axe House of Lords as part of 10-year plan for Britain",
+     "url": "https://morningstaronline.co.uk/article/burnham-pledges-lords-axe-10-year-plan-launched",
+     "published": "2026-12-17T15:20:36.000Z"
+    },
+    {
+     "id": "s2-3",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
+     "url": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html",
+     "published": "2026-12-17T20:57:09.000Z"
+    },
+    {
+     "id": "s2-4",
+     "side": "left",
+     "outlet": "HuffPost",
+     "outletId": "huffpost",
+     "caution": false,
+     "access": "free",
+     "headline": "Andy Burnham Says UK Will Abolish Parliament's Unelected House Of Lords Before 2030",
+     "url": "https://www.huffpost.com/entry/britain-burnhams-plan-abolish-parliament_n_6b23d993e4b0f4f0202de418",
+     "published": "2026-12-17T12:48:23.000Z"
+    },
+    {
+     "id": "s2-5",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
+     "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+     "published": "2026-12-17T12:43:48.000Z"
+    },
+    {
+     "id": "s2-6",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "UK PM Andy Burnham vows to abolish the House of Lords",
+     "url": "https://www.dw.com/en/uk-pm-andy-burnham-vows-to-abolish-the-house-of-lords/a-80247438?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-17T13:09:00.000Z"
+    },
+    {
+     "id": "s2-7",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "UK PM Andy Burnham plans to abolish House of Lords for elected Senate",
+     "url": "https://www.euronews.com/video/2026/12/17/uk-pm-andy-burnham-plans-to-abolish-house-of-lords-for-elected-senate",
+     "published": "2026-12-17T14:47:53.000Z"
+    },
+    {
+     "id": "s2-8",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Andy Burnham unveils plan to replace House of Lords with elected chamber",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/17/PM-proposes-converting-upper-house-into-elected-chamber/9281797514691/",
+     "published": "2026-12-17T15:14:26.000Z"
+    },
+    {
+     "id": "s2-9",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "UK PM Burnham says half-size senate to replace House of Lords",
+     "url": "https://www.dw.com/en/uk-pm-burnham-says-half-size-senate-to-replace-house-of-lords/a-80261159?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-18T10:53:00.000Z"
+    },
+    {
+     "id": "s2-10",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "UK's Burnham wants to scrap 700-year old House of Lords. Here's what that means",
+     "url": "https://www.france24.com/en/europe/20261217-uk-pm-burnham-presents-plan-to-scrap-700-year-old-house-of-lords",
+     "published": "2026-12-17T20:51:33.000Z"
+    },
+    {
+     "id": "s2-11",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Can British Prime Minister Andy Burnham bring growth if he can't spell it?",
+     "url": "https://www.france24.com/en/tv-shows/press-review/20261218-can-british-prime-minister-andy-burnham-bring-growth-if-he-can-t-spell-it",
+     "published": "2026-12-18T10:57:54.000Z"
+    },
+    {
+     "id": "s2-12",
+     "side": "right",
+     "outlet": "Reason",
+     "outletId": "reason",
+     "caution": false,
+     "access": "free",
+     "headline": "British Prime Minister Andy Burnham Wants To Abolish the House of Lords",
+     "url": "https://reason.com/2026/12/17/british-prime-minister-andy-burnham-wants-to-abolish-the-house-of-lords/",
+     "published": "2026-12-17T18:24:15.000Z"
+    },
+    {
+     "id": "s2-13",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "House of Lords? PM Andy Burnham wants to burn ’em",
+     "url": "https://www.washingtonexaminer.com/premium/4838518/pm-andy-burnham-abolish-house-of-lords/",
+     "published": "2026-12-18T11:05:00.000Z"
+    },
+    {
+     "id": "s2-14",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Why Burnham's plan to abolish Lords and clash with Palace means we are now very much in 'constitutional crisis' territory: ROBERT HARDMAN",
+     "url": "https://www.dailymail.com/opinion/uk/article-16378537/We-constitutional-crisis-territory-ROBERT-HARDMAN.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-18T10:44:29.000Z"
+    },
+    {
+     "id": "s2-15",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "What is the House of Lords and how is the Prime Minister proposing to change it?",
+     "url": "https://www.dailymail.com/news/article-16378545/What-House-Lords-Prime-Minister-proposing-change-it.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-18T10:25:07.000Z"
+    },
+    {
+     "id": "s2-16",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Burnham puts himself on a collision course with the King as he vows to push ahead with abolishing House of Lords by 2030 - despite Palace raising concerns in stunning intervention",
+     "url": "https://www.dailymail.com/news/article-16376747/Burnhams-bid-stuff-Parliament-cronies-PMs-plan-abolish-Lords-sparks-fears-Tory-clearout-upper-House-favour-allies.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-17T20:32:56.000Z"
+    },
+    {
+     "id": "s2-17",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "'He can't even spell growth': Badenoch mocks PM's embarrassing typo in 'fantasy' 10-year plan to abolish Lords, send migrants to middle class areas and undo Brexit",
+     "url": "https://www.dailymail.com/news/article-16376229/Burnham-vows-trim-rail-fares-teenagers-free-bus-passes-10-year-plan-long-distance-trains-funding-comes-cutting-waste.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-17T12:42:32.000Z"
+    },
+    {
+     "id": "s2-18",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Britain's Prime Minister Has Never Won a General Election, But That Isn't Stopping Him Trying to Abolish The 700-Year-Old House of Lords",
+     "url": "https://www.breitbart.com/europe/2026/12/17/no-mandate-isnt-stopping-burnham-from-abolishing-half-of-parliament/",
+     "published": "2026-12-17T18:38:28.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 2,
+      "headlines": [
+       "s2-1",
+       "s2-2"
+      ]
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 2,
+      "headlines": [
+       "s2-3",
+       "s2-4",
+       "s2-5"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 4,
+      "headlines": [
+       "s2-6",
+       "s2-7",
+       "s2-8",
+       "s2-9",
+       "s2-10",
+       "s2-11"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 3,
+      "headlines": [
+       "s2-12",
+       "s2-13",
+       "s2-14",
+       "s2-15",
+       "s2-16",
+       "s2-17"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s2-18"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 6,
+   "lead": "s3-2",
+   "headlines": [
+    {
+     "id": "s3-1",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "Howard Lutnick Blames Everyone but Himself for Nvidia Chips",
+     "url": "https://newrepublic.com/post/219172/howard-lutnick-blame-everyone-else-nvidia-chips",
+     "published": "2026-12-17T16:56:54.000Z"
+    },
+    {
+     "id": "s3-2",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+     "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+     "published": "2026-12-17T21:20:29.000Z"
+    },
+    {
+     "id": "s3-3",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "US Commerce chief Howard Lutnick denies criticism over Nvidia scandal",
+     "url": "https://www.dw.com/en/us-commerce-chief-howard-lutnick-denies-criticism-over-nvidia-scandal/a-80260301?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-17T23:36:00.000Z"
+    },
+    {
+     "id": "s3-4",
+     "side": "centre",
+     "outlet": "The Christian Science Monitor",
+     "outletId": "csmonitor",
+     "caution": false,
+     "access": "paid",
+     "headline": "Senators promise Nvidia probe will continue after Lutnick shifts blame",
+     "url": "https://www.csmonitor.com/USA/Politics/2026/1217/lutnick-commerce-nvidia-chips-china-hearing?icid=rss",
+     "published": "2026-12-17T22:12:13.000Z"
+    },
+    {
+     "id": "s3-5",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "REPLAY: US Commerce secretary faces Senate grilling amid Nvidia scandal",
+     "url": "https://www.france24.com/en/video/20261217-replay-us-commerce-secretary-faces-senate-grilling-amid-nvidia-scandal",
+     "published": "2026-12-17T15:48:53.000Z"
+    },
+    {
+     "id": "s3-6",
+     "side": "right",
+     "outlet": "National Review",
+     "outletId": "nationalreview",
+     "caution": false,
+     "access": "unknown",
+     "headline": "The Week: The Nvidia Scandal Comes for Howard Lutnick",
+     "url": "https://www.nationalreview.com/article/the-week-the-nvidia-scandal-comes-for-howard-lutnick",
+     "published": "2026-12-18T11:00:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s3-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 4,
+      "headlines": [
+       "s3-2",
+       "s3-3",
+       "s3-4",
+       "s3-5"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s3-6"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 6,
+   "lead": "s4-1",
+   "headlines": [
+    {
+     "id": "s4-1",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Congress passes bill banning Chinese vehicles through at least 2042",
+     "url": "https://www.upi.com/Top_News/US/2026/12/17/congress-ban-chinese-eletric-vehicles/5211797529229/",
+     "published": "2026-12-17T17:51:08.000Z"
+    },
+    {
+     "id": "s4-2",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+     "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+     "published": "2026-12-17T19:58:18.000Z"
+    },
+    {
+     "id": "s4-3",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "US Congress backs 15-year ban on Chinese cars after last-minute change benefits Mercedes-Benz",
+     "url": "https://www.euronews.com/2026/12/18/us-congress-backs-15-year-ban-on-chinese-cars-after-last-minute-change-benefits-mercedes-b",
+     "published": "2026-12-18T09:58:30.000Z"
+    },
+    {
+     "id": "s4-4",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "US Congress votes overwhelmingly to ban Chinese cars",
+     "url": "https://www.dw.com/en/us-congress-votes-overwhelmingly-to-ban-chinese-cars/a-80260621?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-18T08:31:00.000Z"
+    },
+    {
+     "id": "s4-5",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Lawmakers pass 15-year ban on Chinese cars",
+     "url": "https://thehill.com/homenews/senate/6288384-congress-bans-chinese-cars/",
+     "published": "2026-12-17T18:47:52.000Z"
+    },
+    {
+     "id": "s4-6",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Congress Passes Chinese Car Ban Until 2042, Sends Bill To Trump's Desk",
+     "url": "https://www.zerohedge.com/political/congress-passes-chinese-car-ban-until-2042-sends-bill-trumps-desk",
+     "published": "2026-12-18T01:50:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 5,
+      "headlines": [
+       "s4-1",
+       "s4-2",
+       "s4-3",
+       "s4-4",
+       "s4-5"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s4-6"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 5,
+   "lead": "s5-1",
+   "headlines": [
+    {
+     "id": "s5-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Judge releases 15-year-old girl arrested after Jacky Liang’s fatal subway beating",
+     "url": "https://www.independent.co.uk/news/world/americas/crime/jacky-liang-suspect-released-subway-killing-nyc-b3104909.html",
+     "published": "2026-12-17T22:09:12.000Z"
+    },
+    {
+     "id": "s5-2",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "New York: 15-year-old girl bailed in Jacky Liang murder case",
+     "url": "https://www.dw.com/en/new-york-15-year-old-girl-bailed-in-jacky-liang-murder-case/a-80260367?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-18T01:52:00.000Z"
+    },
+    {
+     "id": "s5-3",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+     "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o",
+     "published": "2026-12-18T01:30:09.000Z"
+    },
+    {
+     "id": "s5-4",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Judge Releases 15-Year-Old Girl Charged In Connection With Jacky Liang Subway Beating Death To Mother’s Custody",
+     "url": "https://dailycaller.com/2026/12/17/judge-releases-15-years-old-girl-jacky-liang-subway-beating-case",
+     "published": "2026-12-18T01:32:02.000Z"
+    },
+    {
+     "id": "s5-5",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "15-year-old girl charged in connection with ‘Jacky’ Liang subway killing released from custody",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdDFWV0NiSGpyV0l6NEE1R0d0a3czSktJRWF1UkcySzBzd1BHaWx2SFFpZDFJQ1Ytd0xwTElLZUlER1FNUXlrVUJGMHUtY1dQUTZTY08zNWtFa3dfV3BvME1PN3JPMGFvd3lJQy1ndy1ZRUxKamRqbU93Q2ZwS2ZVcnJaLXlhQnRQeWxmeDlic0J4SFVKWDdPdDg2ekNVRDdvcmtwbzRTRGxQMFVwMGt5cTBxOHVLRzVfQjEtT20wd20?oc=5",
+     "published": "2026-12-18T02:29:46.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s5-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s5-2",
+       "s5-3"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s5-4"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s5-5"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s6",
+   "rank": 6,
+   "outlets": 5,
+   "lead": "s6-4",
+   "headlines": [
+    {
+     "id": "s6-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "New York City moves to regulate Amazon deliveries as company threatens new fees",
+     "url": "https://www.independent.co.uk/news/world/americas/amazon-new-york-city-jeff-bezos-zohran-mamdani-fedex-b3104861.html",
+     "published": "2026-12-17T19:40:49.000Z"
+    },
+    {
+     "id": "s6-2",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "New York City Council votes to regulate Amazon delivery operations",
+     "url": "https://www.upi.com/Top_News/US/2026/12/17/new-york-amazon-delivery/4021797559160/",
+     "published": "2026-12-18T02:29:07.000Z"
+    },
+    {
+     "id": "s6-3",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "NYC Council passes delivery bill that targets Amazon’s package network",
+     "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+     "published": "2026-12-17T21:33:21.000Z"
+    },
+    {
+     "id": "s6-4",
+     "side": "far_right",
+     "outlet": "American Greatness",
+     "outletId": "amgreatness",
+     "caution": true,
+     "access": "free",
+     "headline": "NYC Council Passes Mamdani-Backed Delivery Bill as Amazon Vows to Move Operations Out of City",
+     "url": "https://amgreatness.com/2026/12/18/nyc-council-passes-mamdani-backed-delivery-bill-as-amazon-vows-to-move-operations-out-of-city/",
+     "published": "2026-12-18T08:56:30.000Z"
+    },
+    {
+     "id": "s6-5",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "Amazon Warns That Mamdani-Backed Delivery Bill Would Cost Thousands of Jobs, Force Company to Leave the City",
+     "url": "https://www.thegatewaypundit.com/2026/12/amazon-warns-that-mamdani-backed-delivery-bill-would/",
+     "published": "2026-12-17T17:45:49.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s6-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s6-2",
+       "s6-3"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 2,
+      "headlines": [
+       "s6-4",
+       "s6-5"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s7",
+   "rank": 7,
+   "outlets": 5,
+   "lead": "s7-1",
+   "headlines": [
+    {
+     "id": "s7-1",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Australia inquiry finds no intelligence failure before Bondi attack",
+     "url": "https://www.france24.com/en/australia/20261218-australia-inquiry-finds-no-intelligence-failure-before-bondi-attack",
+     "published": "2026-12-18T04:16:03.000Z"
+    },
+    {
+     "id": "s7-2",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Bondi inquiry finds no intelligence failure before deadly attack on Jewish event",
+     "url": "https://news.sky.com/story/bondi-beach-shooting-inquiry-finds-no-intelligence-failure-before-attack-on-jewish-hanukkah-event-13625223",
+     "published": "2026-12-18T08:56:00.000Z"
+    },
+    {
+     "id": "s7-3",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting",
+     "url": "https://www.euronews.com/2026/12/18/australian-inquiry-on-antisemitism-finds-no-intelligence-failures-before-bondi-hanukkah-sh",
+     "published": "2026-12-18T10:04:08.000Z"
+    },
+    {
+     "id": "s7-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Jewish Australians still at risk after Bondi attacks, inquiry finds",
+     "url": "https://www.france24.com/en/video/20261218-jewish-australians-still-at-risk-after-bondi-attacks-inquiry-finds",
+     "published": "2026-12-18T11:08:17.000Z"
+    },
+    {
+     "id": "s7-5",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Bondi attack may not have been preventable, Australia inquiry says",
+     "url": "https://www.dw.com/en/bondi-attack-may-not-have-been-preventable-australia-inquiry-says/a-80260413?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-18T04:09:00.000Z"
+    },
+    {
+     "id": "s7-6",
+     "side": "right",
+     "outlet": "The Telegraph",
+     "outletId": "telegraph",
+     "caution": true,
+     "access": "paid",
+     "headline": "Intelligence failings not to blame for Bondi terror, inquiry finds",
+     "url": "https://www.telegraph.co.uk/world-news/2026/12/18/bondi-beach-terror-antisemitism-royal-commission-report/",
+     "published": "2026-12-18T03:48:10.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 4,
+      "headlines": [
+       "s7-1",
+       "s7-2",
+       "s7-3",
+       "s7-4",
+       "s7-5"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s7-6"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s8",
+   "rank": 8,
+   "outlets": 5,
+   "lead": "s8-3",
+   "headlines": [
+    {
+     "id": "s8-1",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Tammy Bruce exits deputy UN post",
+     "url": "https://thehill.com/homenews/administration/6287793-tammy-bruce-departs-trump-administration-united-nations-post/",
+     "published": "2026-12-17T15:58:06.000Z"
+    },
+    {
+     "id": "s8-2",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Trump fires Tammy Bruce from her UN post",
+     "url": "https://www.axios.com/2026/12/17/trump-fires-tammy-bruce-un",
+     "published": "2026-12-17T17:53:07.000Z"
+    },
+    {
+     "id": "s8-3",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Tammy Bruce Reportedly Fired from Deputy U.N. Ambassador Role",
+     "url": "https://www.breitbart.com/politics/2026/12/17/tammy-bruce-reportedly-fired-from-deputy-un-ambassador-role/",
+     "published": "2026-12-17T15:55:28.000Z"
+    },
+    {
+     "id": "s8-4",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "U.S. Deputy Ambassador to UN Tammy Bruce ousted from position",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY3IzZjNTbUQtVnVuaFUtT3N2cktJYkgyTjN6NVQtMFRfaWk4LTVSejY3M3FDSExfMWo2OWVQZXhrdzcyaXF4U1RvSHpKNTJVV3ZIdExuVUVhaEVBZlZaT0NFeUNqT29pRS1ZaXVVMzBPNzRvQ0dJczZFbTYyZ1pra0NGZlI3VWlUR3kxb04yNnQ2YTE1NkE?oc=5",
+     "published": "2026-12-17T21:44:55.000Z"
+    },
+    {
+     "id": "s8-5",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "BREAKING: President Trump FIRES Deputy UN Ambassador Tammy Bruce After Explosive Report Alleging “Unhinged” Behavior and Clashes With Mike Waltz",
+     "url": "https://www.thegatewaypundit.com/2026/12/breaking-president-trump-fires-deputy-un-ambassador-tammy/",
+     "published": "2026-12-17T19:35:32.000Z"
+    },
+    {
+     "id": "s8-6",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Tag: U.S. Deputy Ambassador to the United Nations",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43c3lPNVhwOTFJUDM4d0pTcHhxQWdCVlU1amV5d19HQm14V2g3c2VhN1N4ZTI1M2d5dlhwdVU0RkVpY0k2SlVjRTBFUHZ2clVGZkZDY3RMTGdTX3BCazE4VXo4ZDlTTjJKbXFoaTZFbmpTWGIwTEMyOQ?oc=5",
+     "published": "2026-12-18T09:34:57.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s8-1",
+       "s8-2"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 3,
+      "headlines": [
+       "s8-3",
+       "s8-4",
+       "s8-5",
+       "s8-6"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s9",
+   "rank": 9,
+   "outlets": 5,
+   "lead": "s9-1",
+   "headlines": [
+    {
+     "id": "s9-1",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "TikTok fined a record $2B by European Union for addictive design",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/17/belgium-tiktok-fined-2-billion-european-union/7211797522712/",
+     "published": "2026-12-17T16:32:19.000Z"
+    },
+    {
+     "id": "s9-2",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "EU hits TikTok with record fine over addictive design",
+     "url": "https://www.dw.com/en/eu-hits-tiktok-with-record-fine-over-addictive-design/a-80254730?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-17T13:38:00.000Z"
+    },
+    {
+     "id": "s9-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "EU fines TikTok $2B over ‘addictive design’",
+     "url": "https://thehill.com/policy/technology/6288573-eu-fines-tiktok-billions-addictive/",
+     "published": "2026-12-17T19:21:47.000Z"
+    },
+    {
+     "id": "s9-4",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Europe Tonight: Kyiv clears crucial EU accession hurdle as Brussels hits TikTok with record €1.91bn fine",
+     "url": "https://www.euronews.com/2026/12/17/europe-tonight-kyiv-clears-crucial-eu-accession-hurdle-as-brussels-hits-tiktok-with-record",
+     "published": "2026-12-17T17:01:31.000Z"
+    },
+    {
+     "id": "s9-5",
+     "side": "far_right",
+     "outlet": "American Greatness",
+     "outletId": "amgreatness",
+     "caution": true,
+     "access": "free",
+     "headline": "European Regulators Fine TikTok $2 Billion Over Platform’s ‘Addictive’ Design",
+     "url": "https://amgreatness.com/2026/12/18/european-regulators-fine-tiktok-2-billion-over-platforms-addictive-design/",
+     "published": "2026-12-18T12:03:22.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 4,
+      "headlines": [
+       "s9-1",
+       "s9-2",
+       "s9-3",
+       "s9-4"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s9-5"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s10",
+   "rank": 10,
+   "outlets": 4,
+   "lead": "s10-2",
+   "headlines": [
+    {
+     "id": "s10-1",
+     "side": "far_left",
+     "outlet": "Truthout",
+     "outletId": "truthout",
+     "caution": false,
+     "access": "free",
+     "headline": "Documents Show Alex Pretti Was Shot a Total of 10 Times",
+     "url": "https://truthout.org/video/documents-show-alex-pretti-was-shot-a-total-of-10-times/",
+     "published": "2026-12-17T19:36:48.000Z"
+    },
+    {
+     "id": "s10-2",
+     "side": "left",
+     "outlet": "Democracy Now!",
+     "outletId": "democracynow",
+     "caution": false,
+     "access": "free",
+     "headline": "Alex Pretti Was Shot in the Heart & Back: Minnesota Prosecutor Details Killing by Border Agent",
+     "url": "http://www.democracynow.org/2026/12/17/alex_pretti_killer_charged",
+     "published": "2026-12-17T13:16:23.000Z"
+    },
+    {
+     "id": "s10-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "What happens if ICE officer in fatal Alex Pretti shooting doesn’t turn himself in?",
+     "url": "https://thehill.com/homenews/state-watch/6288177-texas-extradition-icu-nurse/",
+     "published": "2026-12-17T17:24:25.000Z"
+    },
+    {
+     "id": "s10-4",
+     "side": "right",
+     "outlet": "Reason",
+     "outletId": "reason",
+     "caution": false,
+     "access": "free",
+     "headline": "The Fed Who Killed Alex Pretti Faces State Murder Charges. Will the Supreme Court Weigh In?",
+     "url": "https://reason.com/2026/12/17/the-fed-who-killed-alex-pretti-faces-state-murder-charges-will-the-supreme-court-weigh-in/",
+     "published": "2026-12-17T15:27:15.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 1,
+      "headlines": [
+       "s10-1"
+      ]
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s10-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s10-3"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s10-4"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  }
+ ]
+}

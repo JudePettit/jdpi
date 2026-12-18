@@ -1,0 +1,46 @@
+{
+ "slug": "ten-days-that-shook-the-world",
+ "built": "2026-12-18",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "council-of-the-republic",
+   "place": "front",
+   "file": "File:Ten Days that Shook the World - Council of the Russian Republic.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ten_Days_that_Shook_the_World_-_Council_of_the_Russian_Republic.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Ten_Days_that_Shook_the_World_-_Council_of_the_Russian_Republic.jpg/500px-Ten_Days_that_Shook_the_World_-_Council_of_the_Russian_Republic.jpg",
+   "width": 500,
+   "height": 292,
+   "title": "Ten Days that Shook the World - Council of the Russian Republic",
+   "author": "John Reed",
+   "date": "1919",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "John Reed",
+     "year": 1920,
+     "source": "https://www.wikidata.org/wiki/Q310800"
+    }
+   ],
+   "bytes": 50678,
+   "read": "2026-12-18",
+   "alt": "The Council of the Russian Republic in session in the Marinsky Palace, Martov speaking and Avksentiev in the chair, a photograph the book prints (1919)",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     40,
+     50,
+     1.04
+    ],
+    "to": [
+     60,
+     50,
+     1.14
+    ],
+    "seconds": 22
+   }
+  }
+ ]
+}

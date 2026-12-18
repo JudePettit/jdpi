@@ -1,0 +1,922 @@
+Ten Days That Shook the World: the cast — 610 names the lake does not know, seen at least twice (Wikidata: 0 requests, 3770 answers from the cache)
+  resolved 198 into 173 records: 173 auto (fed to the lake), 0 review (fed once a human flips them); 311 unresolved; 101 skipped by the overrides
+  threshold 0.75; 260 overrides; era 1917–1917, names bound to 1919 (1919 for a name only a note uses)
+
+Auto: fed to the lake: 173
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.75  Q83372     organisation 1903–       Bolsheviki (275)                                Bolsheviks — faction of the Marxist Russian Social Democratic Labour Party; a major faction in the
+  0.71  Q656       place        1703–       Petrograd (249) + PETROGRAD                     Saint Petersburg — federal city and former capital of Russia
+  0.71  Q48211     person       1881–1970   Kerensky (203) + KERENSKY                       Alexander Kerensky — Russian politician, prime minister in 1917 (1881–1970)
+  0.39  Q211201    null                     Soviets (186)                                   soviet — political organizations and governmental bodies, primarily associated with the Russian Re
+  0.89  Q47805     polity                   Cossacks (125)                                  Cossacks — military estate of East Slavic people
+  0.59  Q946380    null         1917–1937   Tsay-ee-kah (115) + Tsay-ee-Kah, Central Execu  All-Russian Central Executive Committee — legislature of the Russian SFSR (1917-1937)
+  0.76  Q2236850   organisation             Military Revolutionary Committee (106) + MILIT  Petrograd Military Revolutionary Committee
+  0.70  Q728971    null                     Smolny (99) + Smolny Institute                  Smolny Institute — school building
+  0.72  Q1394      person       1870–1924   Lenin (94) + LENIN, ULIANOV, Ulianov-Lenin, UL  Vladimir Lenin — Russian revolutionary, politician, political theorist, and founder of the Soviet 
+  0.80  Q1418376   organisation 1917–1919   Red Guards (93) + Red Guard                     Red Guards — Russian volunteer paramilitary units
+  0.53  Q239543    null         1917–1917   Provisional Government (92)                     Russian Provisional Government — government before Soviet Takeover, July 1917-October 1917
+  0.82  Q217009    organisation 1902–1940   Socialist Revolutionaries (87) + Socialist Rev  Socialist Revolutionary Party — political party of the Russian Empire, the Russian Republic and So
+  0.72  Q1468062   organisation –1918       Constituent Assembly (85)                       Russian Constituent Assembly — legislature of the Russian Republic
+  0.77  Q33391     person       1879–1940   Trotzky (78) + TROTZKY                          Leon Trotsky — Russian Marxist revolutionary (1879–1940)
+  0.72  Q4426244   organisation 1917–1946   Council of People (76) + COUNCIL OF PEOPLE      Council of People's Commissars — Soviet government institution formed shortly after the October Re
+  0.60  Q191515    organisation 1903–1924   Mensheviki (63)                                 Mensheviks — faction of the Russian Social Democratic Labour Party
+  0.94  Q1098107   organisation –1937       Congress of Soviets (62) + All-Russian Congres  All-Russian Congress of Soviets — legislature of the Russian Soviet Federative Socialist Republic 
+  0.75  Q2249009   null         1917–1924   Petrograd Soviet (58) + Petrograd Soviet of Wo  Petrograd Soviet — Representing Body of the Russian Empire
+  0.79  Q649       place                    Moscow (57)                                     Moscow — capital and most populous city of Russia
+  0.81  Q276193    person       1870–1918   Kornilov (55) + General Kornilov                Lavr Kornilov — Imperial Russian Army general (1870–1918)
+  0.95  Q182147    place        1754–       Winter Palace (48) + WINTER PALACE              Winter Palace — former imperial palace in Saint Petersburg, Russia
+  0.85  Q919883    organisation 1917–1923   Left Socialist Revolutionaries (44)             Left Socialist-Revolutionaries — former political party in Russia 1917–1921
+  0.87  Q1621200   place                    Tsarskoye Selo (37) + Tsarskoye                 Tsarskoye Selo — palace and World Heritage Site in Pushkin, Russia
+  0.74  Q165854    person       1883–1936   Kameniev (33)                                   Lev Kamenev — Russian revolutionary and Soviet politician (1883–1936)
+  0.81  Q4110956   organisation             Vikzhel (28)                                    Vikzhel — Russian revolutionary industrial union
+  0.79  Q944910    person       1861–1918   Kaledin (27) + KALEDIN                          Alexey Kaledin — Russian general (1861-1918)
+  0.82  Q7436      place                    Gatchina (26)                                   Gatchina — city in Gatchinsky District of Leningrad Oblast, Russia
+  0.45  Q382500    null         1711–       Nevsky (26)                                     Nevsky Prospect — thoroughfare in Saint Petersburg, Russia
+  0.57  Q548471    person       1873–1952   Tchernov (26)                                   Viktor Chernov — Russian politician (1873–1952)
+  0.63  Q133274    null         1420–       Kremlin (23)                                    Kremlin — fortified complex in Moscow, Russia
+  0.78  Q2363488   person       1878–1943   Avksentiev (22)                                 Nikolai Avksentiev — Member of the Duma (1878–1943)
+  0.77  Q1356009   person       1876–1917   Dukhonin (22) + General Dukhonin                Nikolay Dukhonin — Russian general (1876–1917)
+  0.80  Q38646     place        1703–       Peter-Paul (20) + Peter-Paul Fortress, Peter P  Peter and Paul Fortress — original citadel of St. Petersburg, Russia
+  0.69  Q277112    person       1885–1938   Skobeliev (20)                                  Matvei Skobelev — Russian politician (1885-1938)
+  0.71  Q2468389   person       1886–1956   Terestchenko (20)                               Mikhail Tereshchenko — politician (1886–1956)
+  0.63  Q588449    person       1871–1947   Dan (18)                                        Fyodor Dan — Russian revolutionary (1871-1947)
+  0.66  Q532445    person       1883–1938   Antonov (17) + ANTONOV                          Vladimir Antonov-Ovseenko — Prominent Soviet Bolshevik leader/diplomat (1883-1938)
+  0.69  Q1689848   organisation 1860–1917   State Bank (17) + STATE BANK                    State Bank of the Russian Empire — Bank
+  0.54  Q4147135   person       1882–1940   Gotz (16)                                       Abram Gots — Russian revolutionary
+  0.79  Q1346112   person       1885–1938   Krylenko (16) + KRYLENKO                        Nikolai Krylenko — Russian revolutionary, politician and chess organiser (1885-1938)
+  0.75  Q154835    place        1267–       Moghilev (15)                                   Mahilyow — city in Belarus, capital of Mahilyow region, on Dniapro River
+  0.70  Q215505    person       1873–1923   Martov (14)                                     Yuly Martov — Russian politician (1873–1923)
+  0.67  Q207459    person       1883–1936   Zinoviev (14)                                   Grigory Zinoviev — Russian revolutionary (1883-1936)
+  0.78  Q921269    person       1889–1938   Dybenko (13)                                    Pavel Dybenko — Soviet admiral (1889-1938)
+  0.92  Q155863    place        1703–       Cronstadt (12)                                  Kronstadt — port city in Kronshtadtsky District, Russia
+  0.41  Q2117923   null                     Pulkovo (12)                                    Pulkovo Heights — Hill chain near Saint Petersburg, Russia
+  0.83  Q46        place                    Europe (11)                                     Europe — terrestrial continent located in north-western Eurasia
+  0.88  Q12706     person       1868–1936   Gorky (11) + Maxim Gorky                        Maxim Gorky — Russian and Soviet writer (1868–1936)
+  0.77  Q597991    person       1870–1938   Riazanov (11)                                   David Riazanov — Russian-Soviet political revolutionary, Marxist theoretician, and archivist
+  0.88  Q4174009   organisation 1917–       Yedinstvo (11) + YEDINSTVO                      Yedinstvo — faction within the Russian Social Democratic Labor Party
+  0.56  Q4214882   person       1891–1938   Karelin (10)                                    Vladimir Karelin — Russian revolutionary (1891–1938)
+  0.65  Q35448     person       1869–1947   Krasnov (10) + KRASNOV, General Krasnov         Pyotr Krasnov — White movement Cossack (1869－1947)
+  0.72  Q18809     person       1875–1933   Lunatcharsky (10) + LUNATCHARSKY                Anatoly Lunacharsky — Russian Soviet revolutionary, politician and writer (1875–1933)
+  0.78  Q380286    person       1859–1943   Miliukov (10) + MILIUKOV                        Pavel Milyukov — Russian politician and historian (1859-1943)
+  0.57  Q4317434   person       1863–1938   Neratov (10)                                    Anatoly Neratov — Russian diplomat (1863-1938)
+  0.94  Q139319    polity       1917–1917   Russian Republic (10)                           Russian Republic — Sep 1917 – Oct 1917 short-lived republic in Eurasia
+  0.71  Q2677      person       1859–1941   Wilhelm (10)                                    Wilhelm II — as King of Prussia last German Emperor from 1888 to 1918 (1859–1941)
+  0.61  Q4139617   person       1887–1937   Avilov (9)                                      Nikolai Glebov-Avilov — Soviet politician (1887–1937)
+  0.86  Q140147    place        1017–       Brest-Litovsk (9)                               Brest — city of Belarus, capital of Byerastsye Region
+  0.74  Q645       place                    Neva (9)                                        Neva — river in Russia connecting Lake Ladoga and the Baltic Sea
+  0.60  Q1390544   person       1878–1924   Nogin (9)                                       Viktor Nogin — Prominent Bolshevik, Mayor of Moscow (1878-1924)
+  0.68  Q7064514   null         1917–1918   Novaya Zhizn (9)                                Novaya Zhizn — menshevik-run newspaper
+  0.78  Q182905    person       1856–1918   Plekhanov (9)                                   Georgi Plekhanov — Russian philosopher (1856–1918)
+  0.66  Q294339    person       1881–1938   Rykov (9) + RYKOV                               Alexei Rykov — Premier of Russia and the Soviet Union (1881-1938)
+  0.69  Q132387    person       1881–1959   Tseretelli (9)                                  Irakli Tsereteli — Georgian politician (1881-1959)
+  0.43  Q1184562   null         1917–1919   Dielo Naroda (8)                                Dyelo Naroda — newspaper
+  0.49  Q753932    null         1917–       Izviestia (8)                                   Izvestia — Soviet and Russian socially political and business daily newspaper
+  0.58  Q4307741   person       1880–1918   Muraviov (8) + MURAVIOV, Lieutenant-Colonel Mu  Mikhail Artemyevich Muravyov — Russian general (1880-1918)
+  0.48  Q42976     null         1917–1917   November Revolution (8) + Revolution of Novemb  October Revolution — second of two 1917 revolutions in Russia
+  0.93  Q183644    organisation 1912–1991   Pravda (8)                                      Pravda — Soviet and Russian newspaper
+  0.56  Q56372641  null         1917–1917   Democratic Conference (7)                       All-Russian Democratic Conference
+  0.55  Q4222678   person       1864–1930   Kishkin (7)                                     Nikolai Kishkin — politician (1864–1930)
+  0.83  Q155587    place                    Krasnoye Selo (7) + KRASNOYE SELO               Krasnoye Selo — town in Saint Petersburg, Russia
+  0.44  Q101534    null         1917–1917   March Revolution (7) + Revolution of March      February Revolution — first of two revolutions in Russia in 1917
+  0.86  Q90        place        300 BC–     Paris (7)                                       Paris — capital and most populous city in France
+  0.67  Q1509240   person       1883–1918   Polkovnikov (7) + Colonel Polkovnikov           Georgy Petrovich Polkovnikov — Russian military (1883–1918)
+  0.71  Q540951    null                     Stavka (7)                                      Stavka — high military command of the Russian Empire and the Soviet Union
+  0.58  Q805787    null         1702–       Baltic Fleet (6)                                Russian Baltic Fleet — regional command of the Russian (and formerly Soviet) Navy
+  0.68  Q940855    null         1905–1917   Black Hundreds (6) + Black Hundred              Black Hundreds — early 20th century Russian monarchist movement
+  0.91  Q310800    person       1887–1920   John Reed (6) + JOHN REED                       John Reed — American journalist, poet, and communist activist
+  0.48  Q3856328   person       1880–1937   Lieber (6)                                      Mikhail Liber — Leader of the Bund and the Mensheviks (1880–1937)
+  0.88  Q266745    person       1884–1941   Maria Spiridonova (6) + Spiridonova             Maria Spiridonova — Russian terrorist and politician (1884-1941)
+  0.65  Q504578    person       1884–1937   Miliutin (6)                                    Vladimir Milyutin — Soviet politician (1884-1937)
+  0.85  Q915460    organisation 1915–       Northern Front (6)                              Northern Front — military unit
+  0.91  Q2214      place        903–        Pskov (6)                                       Pskov — city and administrative center of Pskov Oblast in northwestern Russia
+  0.93  Q1773      polity       1201–       Riga (6)                                        Riga — capital and largest city of Latvia
+  0.86  Q647460    organisation 1897–1921   Bund (5)                                        General Jewish Labour Bund in Lithuania, Poland and Russia — political party in tsarist Russia and
+  0.73  Q381859    person       1879–1925   Savinkov (5)                                    Boris Savinkov — Russian writer (1879-1925)
+  0.72  Q924379    person       1885–1937   Shliapnikov (5)                                 Alexander Shliapnikov — Russian politician and syndicalist (1885-1937)
+  0.80  Q5428      place                    Siberia (5)                                     Siberia — geographical region of Russia comprising North Asia
+  0.72  Q2422261   person       1872–1933   Skripnik (5)                                    Mykola Skrypnyk — Ukrainian revolutionary and political leader (1872–1933)
+  0.79  Q1570527   organisation 1906–1917   Trudoviki (5) + Labour Group                    Trudoviks — political party
+  0.70  Q4109115   person       1886–1938   Verkhovsky (5)                                  Aleksandr Verkhovsky — Russian military personnel (1886-1938)
+  0.63  Q1888703   person       1862–1942   Burtzev (4)                                     Vladimir Burtsev — Russian revolutionary activist (1862-1942)
+  0.57  Q4811867   person       1892–1938   GORBUNOV (4)                                    Nikolai Gorbunov — Soviet politician
+  0.82  Q174731    place                    Gulf of Riga (4)                                Gulf of Riga — bay of the Baltic Sea between Latvia and Estonia
+  0.75  Q404571    place        1801–       Kazan Cathedral (4)                             Kazan Cathedral — cathedral of the Russian Orthodox Church on the Nevsky Prospekt in St. Petersbur
+  0.87  Q42308     place        1654–       Kharkov (4)                                     Kharkiv — capital city of Kharkiv Oblast in eastern Ukraine
+  0.61  Q1821991   person       1868–1939   Khintchuk (4)                                   Lev Khinchuk — Soviet politician and diplomat (1868-1939)
+  0.59  Q1899      place        482–        Kiev (4)                                        Kyiv — capital and largest city of Ukraine
+  0.55  Q2633276   person       1875–1949   Konovalov (4)                                   Alexander Konovalov — Russian textile manufacturer and liberal politician (1875–1949)
+  0.54  Q3663078   person       1882–1932   Larin (4)                                       Yuri Larin — Russian economist, politician and journalist (1882-1932)
+  0.62  Q947865    person       1878–1952   Lozovsky (4)                                    Solomon Lozovsky — Soviet revolutionary (1878-1952)
+  0.93  Q2280      place        1067–       Minsk (4)                                       Minsk — capital and largest city of Belarus
+  0.60  Q4380358   person       1871–1955   Prokopovitch (4)                                Sergei Prokopovich — Russian economist and journalist (1871–1955)
+  0.64  Q2621070   organisation 1801–       Putilov (4)                                     Kirov Plant — Russian armaments factory
+  0.56  Q41116     null         1500–       Red Square (4)                                  Red Square — the main square in Moscow, Russia
+  0.71  Q608740    person       1859–1924   Rodzianko (4)                                   Mikhail Rodzianko — Russian politician (1859-1924)
+  0.64  Q1078222   organisation 1721–1917   Russian Army (4)                                Imperial Russian Army — land armed force of the Russian Empire
+  0.63  Q475380    person       1878–1942   Rutenburg (4)                                   Pinhas Rutenberg — Israeli engineer (1879-1942)
+  0.58  Q298384    person       1885–1919   Sverdlov (4) + SVERDLOV                         Yakov Sverdlov — Soviet politician
+  0.70  Q739358    person       1891–1918   Volodarsky (4)                                  V. Volodarsky — Russian revolutionary (1891-1918)
+  0.67  Q2127059   person       1880–1963   Abramovitch (3)                                 Raphael Abramovitch — politician (1880–1963)
+  0.62  Q4055364   person       1884–1930   Avanessov (3)                                   Varlam Avanesov — Russian revolutionary (1884–1930)
+  0.62  Q1282960   person       1873–1955   BONCH-BRUEVITCH (3) + Bonch-Bruevitch           Vladimir Bonch-Bruyevich — Russian revolutionary (1873-1955)
+  0.57  Q151403    person       1795–1881   Carlyle (3)                                     Thomas Carlyle — Scottish essayist, historian and philosopher (1795–1881)
+  0.71  Q18869     place                    Caucasus (3)                                    Caucasus — region spanning Europe and Asia
+  0.77  Q152283    organisation 1914–1918   Central Powers (3)                              Central Powers — military coalition in World War I
+  0.63  Q200880    place                    Courtine (3)                                    La Courtine — commune in Creuse, France
+  0.55  Q1757      place        1550–       Helsingfors (3)                                 Helsinki — capital and most populous city of Finland
+  0.70  Q49617     null         1871–       Internationale (3)                              The Internationale — left-wing anthem
+  0.67  Q4211650   person       1885–1938   Kamkov (3)                                      Boris Kamkov — Russian revolutionary (1885-1938)
+  0.88  Q900       polity       1005–       Kazan (3)                                       Kazan — city in the Republic of Tatarstan, Russia
+  0.65  Q183464    place                    Livonia (3)                                     Livonia — historic region along the eastern shores of the Baltic Sea
+  0.80  Q84        place        47–         London (3)                                      London — capital and largest city of England and the United Kingdom
+  0.63  Q1229016   place        1839–       Marinsky Palace (3)                             Mariinsky Palace — Palace in Russia
+  0.43  Q1194336   null                     Mars Field (3)                                  Field of Mars — square in Saint Petersburg, Russia
+  0.69  Q241969    person       1874–1934   Menzhinsky (3)                                  Vyacheslav Menzhinsky — Soviet politician (1874-1934)
+  0.76  Q1874      place        1500–       Odessa (3)                                      Odesa — city in southwestern Ukraine, administrative center of Odesa Oblast and Odesa Raion
+  0.59  Q1132624   null                     Palace Square (3)                               Palace Square — central city square of St Petersburg, Russia
+  0.59  Q4342907   person       1875–1929   Paltchinsky (3)                                 Peter Palchinsky — Russian economist (1875-1929)
+  0.81  Q178310    place        1711–       Peterhof (3)                                    Peterhof — city in Russia
+  0.62  Q545353    person       1870–1920   Purishkevitch (3) + PURISHKEVITCH               Vladimir Purishkevich — Russian politician (1870-1920)
+  0.77  Q7178      organisation 1863–       Red Cross (3)                                   International Red Cross and Red Crescent Movement — international humanitarian movement
+  0.56  Q17151     place        315 BC–     Salonika (3)                                    Thessaloniki — city in Macedonia, Greece
+  0.90  Q7525      place        1783–       Sevastopol (3)                                  Sevastopol — port city in Crimea, disputed between Ukraine and Russia
+  0.87  Q1754      place        1187–       Stockholm (3)                                   Stockholm — capital and largest city of Sweden
+  0.60  Q4454894   person       1875–1937   Teodorovitch (3)                                Ivan Teodorovich — Soviet Russian politician (1875–1937)
+  0.64  Q7243      person       1828–1910   Tolstoy (3)                                     Leo Tolstoy — Russian author (1828–1910)
+  0.63  Q366790    person       1873–1918   Uritzky (3)                                     Moisei Uritsky — Soviet politician (1873-1918)
+  0.81  Q1969808   person       1874–1917   Vera Slutskaya (3)                              Vera Slutskaya — Russian revolutionary and Bolshevik member of the Duma (1874–1917)
+  0.51  Q4111461   person       1863–1926   Vinaver (3)                                     Maxime Vinaver — Russian lawyer and politician (1863-1926)
+  0.90  Q959       place        1860–       Vladivostok (3)                                 Vladivostok — Russian city and the administrative center of Primorsky Krai
+  0.52  Q3890740   person       1883–1962   Williams (3)                                    Albert Rhys Williams — American journalist, author of memoirs about the October Revolution of 1917
+  0.83  Q179558    person       1872–1952   Alexandra Kollontai (2)                         A. Kollontaĭ — Soviet revolutionary, ambassador, diplomat, feminist
+  0.82  Q155144    place        1871–1918   Alsace-Lorraine (2)                             Alsace–Lorraine — 1871–1918 territory of the German Empire
+  0.69  Q174994    place                    Bessarabia (2)                                  Bessarabia — historical region in present-day Moldova and Ukraine
+  0.81  Q166       place                    Black Sea (2)                                   Black Sea — sea between Europe and Asia
+  0.46  Q19613850  person       1884–1960   Bogdanov (2)                                    Boris Bogdanov — Menshevik revolutionary (1884–1960)
+  0.70  Q186709    person       1888–1938   Bukharin (2)                                    Nikolai Bukharin — Russian revolutionary and politician (1888–1938)
+  0.59  Q1993147   person       1871–1956   Countess Panina (2)                             Sofia Panina — Russian countess and politician (1871–1956)
+  0.64  Q981179    person       1864–1921   Dutov (2)                                       Alexander Dutov — Russian general (1864-1921)
+  0.61  Q354108    person       1857–1918   General Alexeyev (2)                            Mikhail Alekseyev — Russian general of infantry (1857–1918)
+  0.59  Q1969058   person       1864–1937   General Gurko (2)                               Vasily Gurko — Russian general (1864–1937)
+  0.52  Q964826    person       1889–1937   Karakhan (2)                                    Lev Karakhan — Soviet diplomat (1889-1937)
+  0.41  Q1543727   null         1915–       Lettish Riflemen (2)                            Latvian Riflemen — Latvian soldiers or/and their units in World War I, Latvian War of Independence
+  0.77  Q267629    person       1885–1936   Louise Bryant (2)                               Louise Bryant — American activist and journalist (1885–1936)
+  0.76  Q15322     place        1777–       Luga (2)                                        Luga — town in Russia
+  0.56  Q4279684   person       1869–1940   Maliantovitch (2)                               Paweł Malyantovich — Soviet lawyer (1869-1940)
+  0.27  Q207028    null         1783–       Marinsky (2)                                    Mariinsky Theatre — opera company in Saint Petersburg, Russia
+  0.60  Q41180     null         1792–       Marseillaise (2)                                La Marseillaise — national anthem of France
+  0.62  Q2598596   null         1868–1917   Novoye Vremya (2)                               Novoye Vremya — Russian newspaper (1868–1917)
+  0.64  Q138503    null         1881–1917   Okhrana (2)                                     Okhrana — secret police force of the Russian Empire
+  0.73  Q157688    place        1710–       Oranienbaum (2)                                 Lomonosov — town in Petrodvortsovy District, Saint Petersburg, Russia
+  0.60  Q1976634   null         1796–1918   Pavlovsky Regiment (2)                          Pavlovsky Regiment — regiment in the Russian Empire
+  0.58  Q1968519   null         1914–1918   Savage Division (2)                             Caucasian Native Cavalry Division — Imperial Russian military unit
+  0.53  Q1788871   organisation –1917       Senate (2)                                      Governing Senate — Russian Senate during the Empire
+  0.66  Q2376845   person       1878–1976   Shulgin (2)                                     Vasily Shulgin — Russian lawyer (1878–1976)
+  0.84  Q676093    place        1783–       Tauride Palace (2)                              Tauride Palace — palace
+  0.50  Q2442624   person       1850–1926   Tchaikovsky (2)                                 N. V. Chaĭkovskīĭ — Russian revolutionary (1850–1926)
+  0.80  Q27496     place                    Western Europe (2)                              Western Europe — western part of the European continent
+  0.78  Q8008621   person       1877–1936   William English Walling (2)                     William English Walling — American labor leader (1877–1936)
+  0.63  Q4187642   person       1863–1934   Zarudny (2)                                     Alexander Zarudny — Russian lawyer and politician (1863-1934)
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 11, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Lenin": 'Q1394', // Vladimir Lenin (in the shelf)
+  "LENIN": 'Q1394', // Vladimir Lenin (in the shelf)
+  "Peter-Paul": 'Q38646', // Peter and Paul Fortress (in the shelf)
+  "Dan": 'Q588449', // Fyodor Dan (in the shelf)
+  "Gotz": 'Q4147135', // Abram Gots (in the shelf)
+  "Wilhelm": 'Q2677', // Wilhelm II (in the shelf)
+  "Lieber": 'Q3856328', // Mikhail Liber (in the shelf)
+  "Abramovitch": 'Q2127059', // Raphael Abramovitch (in the shelf)
+  "Carlyle": 'Q151403', // Thomas Carlyle (in the shelf)
+  "Tolstoy": 'Q7243', // Leo Tolstoy (in the shelf)
+  "Williams": 'Q3890740', // Albert Rhys Williams (in the shelf)
+
+Skipped by the overrides: 101
+  "Commissars" (122) → Q4426244 Council of People's Commissars: commissars, officials, many of them; the Council of People's Commissars is its own name
+  "Russian" (110) → Q34266 Russian Empire: an adjective
+  "Bolshevik" (98) → Q83372 Bolsheviks: an adjective ("the Bolshevik fire"); the party is the Bolsheviki
+  "German" (44) → Q2677 Wilhelm II: an adjective
+  "Cossack" (35) → Q212439 Cossack Hetmanate: an adjective ("Cossack regiments")
+  "October" (34) → Q116476883 October: the month
+  "French" (28) → Q30971 French Polynesia: an adjective
+  "Tsar" (28) → Q914 Volgograd: a title
+  "Socialists" (24) → Q104212343 Socialists: the socialists, a word
+  "Mayor" (20) → Q6813432 military staff: a title
+  "Central Committee" (17) → Q190644 Central Committee of German Catholics: a party's central committee, many parties
+  "American" (16) → Q828 Americas: an adjective
+  "Menshevik" (14) → Q191515 Mensheviks: an adjective; the party is the Mensheviki
+  "Oh" (14) → Q1397 Ohio: an exclamation
+  "Constituent" (12) → Q43263 federal subject of Russia: "the Constituent", short for the Assembly, and an adjective: left plain
+  "British" (10) → Q6373 British Museum: an adjective
+  "Committee of Public Safety" (10) → Q724922 Committee of Public Safety: the Moscow committee of 1917, not the French one
+  "America" (9) → Q828 Americas: the United States, not the Americas
+  "August" (9) → Q84 London: the month
+  "Baklanov" (9) → Q4075980 Gleb Baklanov: not Gleb Baklanov (born 1910); no item read for the speaker
+  "Battalion" (9) → Q6382533 battalion: a word of units' names
+  "Minister" (9) → Q2602778 Ministry of the Ecological Transition: a title
+  "General Staff" (8) → Q6813432 military staff: the Russian General Staff, which the item (military staff in general) is not
+  "Ah" (7) → Q6172 Ähtäri: an exclamation
+  "Dumas" (7) → Q38337 Alexandre Dumas: the city and ward dumas, councils
+  "George" (7) → Q48438 Saint George: of the Cross of St. George
+  "I’m" (6) → Q729850 Ivan Murray Johnston: a contraction
+  "St" (6) → Q656 Saint Petersburg: "St." of St. Isaac's, St. George and the like, not the city
+  "English" (5) → Q34640 English Channel: an adjective
+  "European" (5) → Q46 Europe: an adjective
+  "Government of the People" (5) → Q936190 government of the People's Republic of China: not China's
+  "Monarchist" (5) → Q25422097 Monarchist Cause: an adjective
+  "American Socialist" (4) → Q105089938 William Thurston Brown: not William Thurston Brown
+  "Americans" (4) → Q141817 German Americans: the people
+  "Arshin" (4) → Q4071039 Arshyntseve: a measure, the arshin
+  "Baltic" (4) → Q545 Baltic Sea: the Baltic station, and an adjective
+  "Emperor" (4) → Q2677 Wilhelm II: a title
+  "Isaac" (4) → Q935 Isaac Newton: of St. Isaac's Square and Cathedral
+  "Jews" (4) → Q78691551 People: the people
+  "Knights of St" (4) → Q187549 Knights Hospitaller: the Knights of St. George, holders of the cross
+  "Mikhailovsky" (4) → Q2000542 Saint Michael's Castle: the Mikhailovsky riding-school or theatre, not the castle
+  "Municipality" (4) → Q8686 Shanghai: the city government, not Shanghai
+  "Pavlovsk" (4) → Q177888 Pavlovsk: the Pavlovsk school, a military school, not the town
+  "Premier" (4) → Q1365987 Prémierfait: a title
+  "Provisional Workers" (4) → Q4127087 Provisional Workers-Peasants Government of Ukraine: of the Provisional Workers' and Peasants' Government of Russia, not of Ukraine
+  "Tsars" (4) → Q147909 Kingdom of Bulgaria: a title
+  "Twelfth Army" (4) → Q12757344 Twelfth Army: the Russian Twelfth Army; the item read does not say whose army it is
+  "Vladimir Nicolaievitch" (4) → Q438448 Vladimir Kokovtsov: a Red Guard, not Kokovtsov
+  "Alexander Hall" (3) → Q522801 Alexander Hall: a hall of the City Duma, not a footballer
+  "Basin" (3) → Q988558 Basin: the Don basin
+  "Count Tolstoy" (3) → Q7243 Leo Tolstoy: a man arrested on the Troitsky Bridge, not the writer (died 1910)
+  "Dien" (3) → Q581797 Dienville: the newspaper Dien
+  "Fifth Army" (3) → Q238636 Fifth Army: the Russian Fifth Army, not the British one
+  "Fontanka" (3) → Q3849531 Fontanka: an address on the Fontanka, not the village
+  "Funeral March" (3) → Q104764097 Funeral March: the revolutionary funeral march, not the painting
+  "God" (3) → Q302 Jesus Christ: a word of a phrase
+  "Iberian Gate" (3) → Q200705 Iberian Gate and Chapel: the Moscow gate; the item read is described as Kaliningrad's
+  "Imperial Palace" (3) → Q80290 Forbidden City: not the Forbidden City
+  "Ivan Pavlovitch" (3) → Q2026947 Ivan Pokhitonov: a guard, not the painter
+  "Nikitin" (3) → Q17333360 Sergei Nikolaevič Nikitin: Alexei Nikitin, Minister of the Interior; no item read is his
+  "Petrovsky" (3) → Q24559648 Petrovsky: an Anarchist delegate, not the settlement
+  "Prince" (3) → Q1978 Prince Edward Island: a title
+  "Professor" (3) → Q283111 Professor Moriarty: a title
+  "Red Army" (3) → Q251395 Red Army: Reed's Red Army of November 1917, before the Red Army of 1918 (the item)
+  "SOLDIERS AND PEASANTS" (3) → Q119176770 Soldiers and Peasants, Cassel: words of a slogan
+  "Tsarist" (3) → Q34266 Russian Empire: an adjective
+  "Ustinov" (3) → Q5426 Izhevsk: a speaker, not the city
+  "Vladimir" (3) → Q2684 Vladimir: the Vladimir yunker school
+  "Zalkind" (3) → Q8065509 Zalkind Hourwitz: Ivan Zalkind; no item read is his
+  "Admiralty" (2) → Q359266 Admiralty Island: the Admiralty building in Petrograd, not the island
+  "Austrian" (2) → Q131964 Austrian Empire: an adjective
+  "Ballet" (2) → Q21505600 Jules Ballet: a word
+  "British Ambassador" (2) → Q110625897 ambassador of the United Kingdom of Great Britain and Ireland: a title (Sir George Buchanan)
+  "Caucasian" (2) → Q177076 Caucasian Albania: an adjective
+  "Georgian" (2) → Q235644 Georgiana Cavendish, Duchess of Devonshire: an adjective
+  "Krestny Khod" (2) → Q2354033 Religious Procession in Kursk Province: a procession of the Cross, not the painting
+  "Kuban" (2) → Q82308 Kuban: the Kuban Cossack country, not the river
+  "Liteiny" (2) → Q4146800 Liteiny Theatre: the Liteiny Prospekt, not the theatre
+  "Malkin" (2) → Q2911375 Borys Malkin: a reporter, not the anthropologist
+  "Marat" (2) → Q538998 Carlo Maratta: a name Trotsky gives an opponent
+  "Marine" (2) → Q158607 marine art: a word of a title
+  "Messrs" (2) → Q911673 Longman: a title
+  "Ministry of Agriculture" (2) → Q6866602 Ministry of Agriculture, Fisheries and Food: the Russian ministry, not the British
+  "Mir" (2) → Q922668 Mir: Russian for peace
+  "Narod" (2) → Q1967876 National Library of the Czech Republic: a newspaper
+  "National Defence" (2) → Q24089899 National Defence League: a commission's name
+  "Northern" (2) → Q502215 Northern Region: of the Northern front
+  "Obukhov" (2) → Q4330084 Obukhovychi: the Obukhov works
+  "Orlov" (2) → Q168088 Orlov: an official, not the town
+  "Ostrov" (2) → Q12136761 Ostrov: the town in the province of Pskov, not the Romanian commune
+  "Peters" (2) → Q656 Saint Petersburg: not the city
+  "Poles" (2) → Q1027274 Polesí: the people
+  "Post Office" (2) → Q7757862 Dak Ghar: the Petrograd post office, not the play
+  "Prince Tumanov" (2) → Q13650140 Tumanovo, Altai Krai: no item read is his
+  "Revolutionaries" (2) → Q3024068 Syrian opposition: a word of a party's name in a table
+  "Salazkin" (2) → Q21153219 Salazkin Arkady Sergeevich: no item read is the minister's
+  "Scores" (2) → Q426453 Scoresby Sound: a word
+  "Supreme Committee" (2) → Q3396942 Supreme Macedonian-Adrianople Committee: a committee of the army, not the Macedonian one
+  "Thursday" (2) → Q556632 Thursday Island: the day
+  "Trupp" (2) → Q1550449 Alpini: a speaker
+  "Viborg" (2) → Q14657 Vyborg: the Viborg quarter of Petrograd, not the town
+
+Unresolved: 311
+  "November" (107): no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)
+        c00-p07: …nd the Russian army were not disorganised on [November] 7th, 1917, but many months before, as the lo…
+  "App" (40): no candidate fits: Q312 Apple Inc. (first dated 1976, after 1919); Q42332 PDF (first dated 1991, after 1919)
+        c01-p12: Here is a list of their services.(See [App]. I, Sect. 3)
+  "Commissar" (32): no candidate fits: Q138570613 Commissar (undated and little known (0 sitelinks): a namesake); Q3119417 Guido Brunetti (undated and little known (5 sitelinks): a namesake); Q868550 Alternative Energies and Atomic Energy Commission (first dated 1945, after 1919)
+        c03-p194: …ry Revolutionary Committee, which had sent a [Commissar] to seize the office of Izviestia and censor …
+  "See App" (31): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p03: … “moderate” Socialist groups, the oborontsi ([See App]. I, Sect. 1) Mensheviki and Socialist Revolu…
+  "Land Committees" (27): Wikidata has no item of that name
+        c01-p06: …their men like human beings; in the rear the [Land Committees] elected by the peasants were being jailed fo…
+  "Soviet Government" (27): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p16: …ussian Information Bureau, which opposes the [Soviet Government], has this to say in his book, “The Birth of …
+  "September" (26): no candidate fits: Q230066 Petra Marklund (first dated 1984, after 1919); Q150812 1939 Invasion of Poland (first dated 1939, after 1919)
+        c00-p41: …the minority, becoming again the majority in [September], 1917.
+  "Army Committees" (24): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p20: …uel and raw materials diverted; to break the [Army Committees] at the front, capital punishment was restore…
+  "Germans" (24): no candidate fits: Q2429732 Germansweek (undated and little known (11 sitelinks): a namesake); Q779169 Germans Abroad (undated and little known (3 sitelinks): a namesake); Q265891 Germansen River (undated and little known (5 sitelinks): a namesake)
+        c01-p33: …sed, the factories are closing down, and the [Germans] are advancing. Starvation and defeat may bri…
+  "Council of the Republic" (22): no candidate fits: Q12295819 Council of the Republic (Brazil) (undated and little known (3 sitelinks): a namesake)
+        c02-p32: …imson hall of the Marinsky palace, where the [Council of the Republic] sat, to hear Terestchenko’s declaration of t…
+  "Executive Committee" (22): no candidate fits: Q3544493 Executive Committee Range (undated and little known (17 sitelinks): a namesake); Q5419803 Executive Committee (undated and little known (2 sitelinks): a namesake)
+        c05-p149: “Those members of our [Executive Committee], Avksentiev and the rest, whom we thought we…
+  "Soviets of Workers" (21): Wikidata has no item of that name
+        c00-p28: …town, city, district and province there were [Soviets of Workers]’, Soldiers’ and Peasants’ Deputies, prepared…
+  "Cadet" (20): no candidate fits: Q54552 cadet corps (undated and little known (15 sitelinks): a namesake)
+        c01-p32: …anozov, known as the “Russian Rockefeller”—a [Cadet] by political faith.
+  "December" (20): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p27: …y would have been in Petrograd and Moscow in [December], and Russia would again be ridden by a Tsar……
+  "Ministers" (20): no candidate fits: Q3564646 Ministry of Defence (first dated 1992, after 1919); Q11781499 Ministry of the Interior of the Czech Republic (first dated 1969, after 1919); Q11781505 Ministry of Education, Youth and Sports (first dated 1969, after 1919)
+        c02-p01: …ldiers’ Committees. Generals were dismissed, [Ministers] suspended from their functions, and the Cabi…
+  "Trade Unions" (20): no candidate fits: Q17027246 trade unions in the Netherlands (undated and little known (5 sitelinks): a namesake); Q139772424 Trade Unions and Politics (undated and little known (0 sitelinks): a namesake); Q139773553 Trade Unions and the Coming of Democracy in Africa (undated and little known (0 sitelinks): a namesake)
+        c00-p28: …easants. The Factory-Shop Committees and the [Trade Unions] were there to put into operation workers’ co…
+  "July" (19): no candidate fits: Q16183076 July (first dated 1980, after 1919)
+        c01-p24: …elf-determination of peoples”; and again, in [July], it was the spontaneous rising of the unorga…
+  "Mensheviki Internationalists" (19): Wikidata has no item of that name
+        c00-p43: b. [Mensheviki Internationalists]. The radical wing of the Mensheviki, interna…
+  "Factory-Shop Committees" (18): Wikidata has no item of that name
+        c00-p20: …and internal troubles provoked; to crush the [Factory-Shop Committees], plants were shut down, and fuel and raw mat…
+  "Rabotchi Put" (16): Wikidata has no item of that name
+        c01-p11: An article in [Rabotchi Put] (Workers’ Way) about the middle of October, …
+  "Ministries" (15): no candidate fits: Q702460 Ministries Trial (undated and little known (19 sitelinks): a namesake); Q4294273 Constituent Department of the State Council (undated and little known (9 sitelinks): a namesake)
+        c01-p63: …ing home from work in the huge, barrack-like [Ministries] or Government institutions, calculating perh…
+  "Russians" (15): no candidate fits: Q19216930 Russians (first dated 1923, after 1919)
+        c01-p41: …rned speculator—maradior (bandit, ghoul) the [Russians] call it. The three sons had bribed their way…
+  "City Duma" (13): no candidate fits: Q4145417 City Duma of Izhevsk (undated and little known (2 sitelinks): a namesake)
+        c00-p61: …died a natural death in September, 1917. The [City Duma] referred to in this book was the reorganised…
+  "Municipal Duma" (13): Wikidata has no item of that name
+        c04-p06: The [Municipal Duma] informs the citizens that in the extraordina…
+  "Council of the Russian Republic" (12): Wikidata has no item of that name
+        c01-p59: …ratic Conference, the Moscow Conference, the [Council of the Russian Republic]. There were always three or four conventions…
+  "Populist Socialists" (12): Wikidata has no item of that name
+        c00-p40: 3. [Populist Socialists], or Trudoviki (Labour Group). Numerically a …
+  "Salvation of Country" (12): Wikidata has no item of that name
+        c04-p174: …organisation, to be called the Committee for [Salvation of Country] and Revolution. And as we looked on, the Com…
+  "Executive Committee of the Peasants" (11): Wikidata has no item of that name
+        c02-p99: … delegates as possible. At the same time the [Executive Committee of the Peasants]’ Soviets issued an emergency call for a Peas…
+  "Cooperatives" (10): no candidate fits: Q25048042 Cooperatives Europe (first dated 2005, after 1919)
+        c00-p63: 6. [Cooperatives]. These were the workers’ and peasants’ Consu…
+  "Municipalities" (10): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p29: …up, Peasants’ Union, Cooperatives, Zemstvos, [Municipalities], Post and Telegraph Unions, Vikzhel, Council…
+  "Social Revolution" (10): no candidate fits: Q30601436 Socialist Revolutionary Party (undated and little known (2 sitelinks): a namesake); Q139723188 Social Revolutions in the Modern World (undated and little known (0 sitelinks): a namesake)
+        c00-p15: …n Russia, in the midst of a foreign war, the [Social Revolution] on top of the Political Revolution, culminat…
+  "Soldat" (10): no candidate fits: Q59567153 Soldat (first dated 1971, after 1919)
+        c02-p35: …ace…. I reproduce an editorial in Rabotchi i [Soldat] (Worker and Soldier), organ of the Bolshevik…
+  "Supreme Commander" (10): no candidate fits: Q471889 Supreme Commander for the Allied Powers (first dated 1945, after 1919)
+        c05-p04: … their posts, as I myself retain the post of [Supreme Commander], until the Provisional Government of the Rep…
+  "Central Committees" (9): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p34: …ganisations—political groups, Committees and [Central Committees], Soviets, Dumas and Unions—will prove extrem…
+  "Congress of Peasants" (9): no candidate fits: Q137693846 Congress of Peasants, Workers, Merchants, Students and Soldiers (undated and little known (2 sitelinks): a namesake)
+        c07-p30: … of the peasants. I propose that we call the [Congress of Peasants], and do it immediately….” The Left Socialist…
+  "Death Battalions" (9): Wikidata has no item of that name
+        c00-p77: … as the Death Battalion, but there were many [Death Battalions] composed of men. These were formed in the su…
+  "Ministry of Foreign Affairs" (9): no candidate fits: Q6867005 Ministry of Foreign Affairs (first dated 1993, after 1919)
+        c00-p86: …eaties and other documents discovered in the [Ministry of Foreign Affairs] when the Bolsheviki took it over.
+  "Socialist Ministers" (9): Wikidata has no item of that name
+        c00-p25: …“moderate” Socialists. So it resulted in the [Socialist Ministers] being obliged to give way, little by little,…
+  "State Commission" (9): no candidate fits: Q10875082 State Commission Office of Public Sectors Reform (undated and little known (2 sitelinks): a namesake); Q98496837 State Commission of Appenzell Innerrhoden (undated and little known (2 sitelinks): a namesake); Q25537285 State Commission on Prisoners of War, Hostages and Missing Persons (first dated 2012, after 1919)
+        c108-p59: …what fundamental propositions will rest this [State Commission]? How is its sphere of competence determined?
+  "Soviets of Peasants" (8): Wikidata has no item of that name
+        c00-p58: …’ Sections continued to meet separately. The [Soviets of Peasants]’ Deputies did not join the other two until a…
+  "All Power" (7): no candidate fits: Q41781609 All Power to the Workers (first dated 1971, after 1919); Q131871448 All Power To The Councils! (undated and little known (0 sitelinks): a namesake); Q85338513 All power belongs to the working people (first dated 1983, after 1919)
+        c01-p26: …sed again the slogan so dear to the masses, “[All Power] to the Soviets!”—and they were not merely se…
+  "Central Army Committee" (7): Wikidata has no item of that name
+        c00-p64: …of which was elected the Army Committee. The [Central Army Committee] cooperated with the General Staff. The admin…
+  "Dark Forces" (7): no candidate fits: Q719708 Dark Forces (dated 1980, after 1919)
+        c01-p42: … this external rottenness moved the old-time [Dark Forces], unchanged since the fall of Nicholas the Se…
+  "Khanjunov" (7): Wikidata has no item of that name
+        c06-p86: …tral turret a soldier was speaking. This was [Khanjunov], who had been president of last summer’s all…
+  "Kornilovtsi" (7): Wikidata has no item of that name
+        c02-p72: …the army…. Supported by the bourgeoisie, the [Kornilovtsi] are openly getting ready to break up the mee…
+  "Railway Workers" (7): no candidate fits: Q65730880 Railway Workers' Palace of Culture and Sport (undated and little known (2 sitelinks): a namesake); Q70010893 Railway Workers' Palace of Culture (first dated 1927, after 1919)
+        c01-p19: …tin: acted as a vulgar policeman against the [Railway Workers].
+  "Schreider" (7): no candidate fits: Q6656247 Yuliy Schreider (first dated 1927, after 1919)
+        c04-p129: …ramovitch; and at the head white-bearded old [Schreider], Mayor of Petrograd, and Prokopovitch, Minis…
+  "Tsentroflot" (7): Wikidata has no item of that name
+        c00-p71: [Tsentroflot]. “Centre-Fleet”—the Central Fleet Committee.
+  "All-Russian Congress of Soviets of Workers" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p197: The [All-Russian Congress of Soviets of Workers]’ and Soldiers’ Deputies. Delegates from the …
+  "Army Committee" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p64: …committee, over all of which was elected the [Army Committee]. The Central Army Committee cooperated with …
+  "Government of Kerensky" (6): Wikidata has no item of that name
+        c05-p164: …n with hope of peace and freedom. Peace? The [Government of Kerensky] forced him again to go forward into Galicia …
+  "Government of the Russian Republic" (6): Wikidata has no item of that name
+        c06-p106: In the name of the [Government of the Russian Republic], chosen by the All-Russian Congress of Sovie…
+  "Novaya Rus" (6): Wikidata has no item of that name
+        c02-p57: …kevitch’s Narodny Tribun (People’s Tribune), [Novaya Rus] (New Russia), and Zhivoye Slovo (Living Word…
+  "Revolutionary Committee" (6): no candidate fits: Q2236850 Petrograd Military Revolutionary Committee (undated and little known (14 sitelinks): a namesake); Q30599854 Revolutionary Committee (undated and little known (2 sitelinks): a namesake); Q1202612 Revolutionary Committee of the Chinese Kuomintang (first dated 1948, after 1919)
+        c03-v54: Military [Revolutionary Committee] attached to the Petrograd Soviet of W. & S. …
+  "Revolutionary Tribunals" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p50: …“The right wing groups are frightened by the [Revolutionary Tribunals]; they demand, in a sort of panic, that we di…
+  "Right Socialist Revolutionaries" (6): Wikidata has no item of that name
+        c00-p47: …terward always called by the radical groups “[Right Socialist Revolutionaries],” adopted the political attitude of the Mens…
+  "Soldatski Golos" (6): Wikidata has no item of that name
+        c06-p23: …-ee-kah—which, however, changing its name to [Soldatski Golos], appeared in an edition of a hundred thousan…
+  "State Committee" (6): no candidate fits: Q1538543 State Committee for Cinematography (first dated 1922, after 1919); Q87759809 State Committee on Tourism of the Republic of Tatarstan (undated and little known (0 sitelinks): a namesake)
+        c108-p63: The [State Committee] on People’s Education: A whole series of inv…
+  "Sunday" (6): no candidate fits: Q2366171 Sunday (first dated 1987, after 1919); Q131457038 Sunday (undated and little known (3 sitelinks): a namesake)
+        c02-p66: …nouncing “this Government of civil war.” One [Sunday] we went, on a top-heavy steam tram that lumb…
+  "White Guards" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p43: …wenty-five hundred Cossacks and two thousand [White Guards].
+  "Avrora" (5): no candidate fits: Q18396282 Avrora (undated and little known (8 sitelinks): a namesake); Q3920613 Avrora (undated and little known (8 sitelinks): a namesake); Q21488618 Avrora (undated and little known (3 sitelinks): a namesake)
+        c03-p156: …the soldiers. On the sailors’ hat bands were [Avrora] and Zaria Svobody,—the names of the leading …
+  "Brotherhood Grave" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p07: … revolutionary martyrs rotted in their stark [Brotherhood Grave] on Mars Field, that must be achieved Constit…
+  "Commissars of the Military Revolutionary Committee" (5): Wikidata has no item of that name
+        c03-p95: List of regiments where there are [Commissars of the Military Revolutionary Committee]….
+  "Extraordinary Conference" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p29: …ker declared that this gathering was merely “[Extraordinary Conference]”… But the “Extraordinary Conference” soon sh…
+  "Government of Soviets" (5): Wikidata has no item of that name
+        c11-p41: …r 7th—that is to say, the establishment of a [Government of Soviets], the decrees on peace, land, workers’ contro…
+  "I’ll" (5): no candidate fits: Q66362758 I'll (first dated 1994, after 1919)
+        c02-p23: …o me that I am defending the Revolution then [I’ll] go out and fight without capital punishment …
+  "June" (5): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c01-p28: …olutionary, against more than 70 per cent in [June]….
+  "Kornilovitz" (5): Wikidata has no item of that name
+        c04-p24: …ades. I went up to the counter-revolutionist [Kornilovitz] who sat in the president’s chair. ‘No more C…
+  "Land Fund" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-p43: …nfiscation is pooled in the general People’s [Land Fund]. Its distribution among the workers is carri…
+  "Military Revolutionary Committees" (5): Wikidata has no item of that name
+        c05-p10: To the Army, appeal to set up [Military Revolutionary Committees]. To the railway workers, to maintain order, …
+  "Minister-President" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p48: …inst Kaledin be dropped, and reproaching the [Minister-President] for yielding to the Soviets. Kerensky agreed…
+  "Morskaya" (5): no candidate fits: Q36215438 Morskaya (undated and little known (1 sitelinks): a namesake); Q14950595 Morskaya Matuga (undated and little known (6 sitelinks): a namesake); Q37912635 Morskaya Chapura (undated and little known (5 sitelinks): a namesake)
+        c03-p110: … companies of yunkers passed swinging up the [Morskaya], tramping stiffly in their long coats and si…
+  "Municipal Self-Government" (5): Wikidata has no item of that name
+        c00-p61: …reorganised Municipal Council, often called “[Municipal Self-Government].” It was elected by direct and secret ballot…
+  "Novotcherkask" (5): Wikidata has no item of that name
+        c02-p47: …unded by three immense Cossack armies lay at [Novotcherkask], plotting and menacing. So great was his pow…
+  "PODVOISKY" (5): Wikidata has no item of that name
+        c03-p118: There passed [Podvoisky], the thin, bearded civillian whose brain con…
+  "Prosim" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p54: …e presidium. Among the customary cries are: “[Prosim]! Please! Go on!” “Pravilno!” or “Eto vierno!…
+  "Rabotchi" (5): Wikidata has no item of that name
+        c02-p35: …ress for peace…. I reproduce an editorial in [Rabotchi] i Soldat (Worker and Soldier), organ of the …
+  "Red Arch" (5): no candidate fits: Q49067025 Red Arch Mountain (undated and little known (3 sitelinks): a namesake)
+        c03-p130: …tteries of yunker artillery came through the [Red Arch] at a jingling trot, and drew up before the P…
+  "Revolutionary Tribunal" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p42: …he conspiracy, who shall be tried before the [Revolutionary Tribunal]….
+  "Social Insurance" (5): no candidate fits: Q31892077 social insurance in Sweden (undated and little known (1 sitelinks): a namesake); Q99976267 Sociálna poisťovňa (first dated 1994, after 1919)
+        c11-p18: …caffolding of the Socialist order. Decree on [Social Insurance], on Workers’ Control, Regulations for Volost…
+  "Telegraph Agency" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p199: … capture the Telephone Exchange, another the [Telegraph Agency], another the State Bank. The Red Guard is ou…
+  "Trusishka" (5): Wikidata has no item of that name
+        c07-p86: …ssian acquaintance of mine, whom I will call [Trusishka], calmly got in and sat down, nor could any a…
+  "Union of Unions" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p69: …e united under one central organisation, the [Union of Unions]. In 1905 the Union of Unions acted with the …
+  "Anarchist" (4): no candidate fits: Q105105171 Anarchisten und Sozialrevolutionäre (dated 1931, after 1919); Q96576538 Horst-Stowasser-Institut (first dated 1971, after 1919)
+        c04-p86: …, comrades!” and went on smoking. Petrovsky, [Anarchist] delegate from the Obukhov factory, made a se…
+  "City Dumas" (4): Wikidata has no item of that name
+        c00-p62: …ernment in the rural districts. But like the [City Dumas], they could not compete with the Soviets.
+  "City Government" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p23: …ed Guards entered the printing office of the [City Government], confiscated thousands of copies of the Appe…
+  "Colpinno" (4): Wikidata has no item of that name
+        c09-p05: …ye Selo and the station Alexandrovskaya. The [Colpinno] detachment was on our left, the Krasnoye Sel…
+  "Communications" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p08: …ignation of Liverovsky, Minister of Ways and [Communications]….
+  "Control of Industry" (4): Wikidata has no item of that name
+        c01-p07: …stituent Assembly: Peace, Land, and Workers’ [Control of Industry]. The Constituent Assembly had been postponed…
+  "Essaires" (4): Wikidata has no item of that name
+        c00-p47: 5. Socialist Revolutionary party. Called [Essaires] from the initials of their name. Originally …
+  "Factory-Shop Committee" (4): Wikidata has no item of that name
+        c02-p125: …that there was no fuel or raw materials. The [Factory-Shop Committee], he declared, had discovered huge hidden sup…
+  "Foreign Affairs" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p42: …viki. The Ministries of Labour, Interior and [Foreign Affairs] must be given to the Bolsheviki. The command…
+  "Government of Treason" (4): Wikidata has no item of that name
+        c02-p09: …tating that they would not participate in a “[Government of Treason] to the People.” (See App. II, Sect. 4)
+  "House Committees" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p69: …iolability of private dwellings. Through the [House Committees] it calls upon the population of the town of …
+  "Kornilovists" (4): Wikidata has no item of that name
+        c04-p154: … search with remarks like, “Ah, Provocators! [Kornilovists]! Counter-revolutionists! Murderers of the Pe…
+  "Kornilovs" (4): no candidate fits: Q4233408 Kornilov family (undated and little known (1 sitelinks): a namesake); Q4233397 Kornilovskaya (undated and little known (9 sitelinks): a namesake); Q4233403 Kornilovskaya (undated and little known (6 sitelinks): a namesake)
+        c02-p03: …pulse of self-defence. There must be no more [Kornilovs]. A new Government must be created, responsib…
+  "Minister of Foreign Affairs" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p16: … Nicholas Lenine as Premier and Leon Trotsky—[Minister of Foreign Affairs]. The inevitability of their coming into powe…
+  "Nicolai Hall" (4): Wikidata has no item of that name
+        c05-p45: In the high, amphitheatrical [Nicolai Hall] that afternoon I saw the Duma sitting in per…
+  "Population of Petrograd" (4): Wikidata has no item of that name
+        c03-p91: To the [Population of Petrograd]. Citizens!
+  "Russian Social" (4): Wikidata has no item of that name
+        c00-p41: 4. [Russian Social] Democratic Labour Party. Originally Marxian …
+  "Sadovaya" (4): no candidate fits: Q21343160 Sadovaya (undated and little known (6 sitelinks): a namesake); Q6532587 Sadovaja (undated and little known (6 sitelinks): a namesake); Q4404634 Sadovaya (undated and little known (4 sitelinks): a namesake)
+        c02-p134: …dangerous to walk down side streets…. On the [Sadovaya] one afternoon I saw a crowd of several hundr…
+  "Shingariov" (4): Wikidata has no item of that name
+        c05-p51: [Shingariov], Cadet, then demanded that all Municipal fun…
+  "Skobeliev Square" (4): Wikidata has no item of that name
+        c09-p23: …ittee. The Soviet artillery was stationed in [Skobeliev Square], bombarding the City Duma building, the Pref…
+  "Socialist Government" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p04: …ogdanov and Skobeliev, in demanding a purely [Socialist Government]. Tseretelli, Dan and Lieber, at the head of …
+  "Soviet of Workers" (4): Wikidata has no item of that name
+        c00-p56: … of working-class economic organisations—the [Soviet of Workers]’, of Soldiers’, or of Peasants’ Deputies. I …
+  "Soviets of Cossacks" (4): Wikidata has no item of that name
+        c05-p14: Organise [Soviets of Cossacks]’ Deputies! Join with the Soviets of Workers’…
+  "Tekhintsi" (4): Wikidata has no item of that name
+        c00-p76: [Tekhintsi]. The so-called “Savage Division” in the army…
+  "Telegraph Workers" (4): Wikidata has no item of that name
+        c01-p29: … of some of the Unions—notably, the Post and [Telegraph Workers] and the Railway Workers—opposed the Bolshevi…
+  "Tverskaya" (4): no candidate fits: Q4453222 Tverskaya Gryada (undated and little known (4 sitelinks): a namesake)
+        c09-p23: …the Hotel Metropole. The cobblestones of the [Tverskaya] and Nikitskaya had been torn up for trenches…
+  "Union of Railway Workers" (4): Wikidata has no item of that name
+        c05-p53: …d violent applause it was announced that the [Union of Railway Workers] had joined the Committee for Salvation. A fe…
+  "Wednesday" (4): no candidate fits: Q538634 Wednesday 13 (first dated 1976, after 1919); Q28762714 Wednesday (undated and little known (0 sitelinks): a namesake); Q124352929 Wednesday (dated 2020, after 1919)
+        c04-p01: [Wednesday], November 7th, I rose very late. The noon ca…
+  "All Soviets of Workers" (3): Wikidata has no item of that name
+        c09-p18: TO [ALL SOVIETS OF WORKERS]’ AND SOLDIERS’ DEPUTIES
+  "Allied Conference" (3): Wikidata has no item of that name
+        c02-p15: …on when the long-awaited announcement of the [Allied Conference] in Paris brought up the burning question of …
+  "Appendix" (3): no candidate fits: Q620858 Appendix Vergiliana (undated and little known (18 sitelinks): a namesake)
+        c08-p61: …dies for “wine pogroms.” For translation see [Appendix] 5.
+  "Avksentievs" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p55: …e Menshevik and Social Revolutionary leaders—[Avksentievs], Dans, Liebers,—the former Socialist Ministe…
+  "Central Committee of the Bolshevik" (3): Wikidata has no item of that name
+        c02-p116: …iet had not ordered a demonstration, but the [Central Committee of the Bolshevik] party was considering the question of insurr…
+  "City Engineer" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p28: …pondents, French and British officers…. “The [City Engineer] pointed to them triumphantly. “The Embassies…
+  "Commissar of the Military Revolutionary Committee" (3): Wikidata has no item of that name
+        c04-p168: …r, sweat standing out on his forehead. “I am [Commissar of the Military Revolutionary Committee]. Do you trust me? Well, I tell you that thes…
+  "Commissars of Smolny" (3): Wikidata has no item of that name
+        c06-p18: …nifestoes to the four corners of heaven; the [Commissars of Smolny] raced the Commissars of the City Duma on spe…
+  "Cooperative Societies" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p07: …, Sect. 2) admitting more delegates from the [Cooperative Societies] and other conservative bodies. Even this pac…
+  "Dark People" (3): Wikidata has no item of that name
+        c02-p95: …. “See how rough and ignorant they look! The [Dark People]….” It was true; the depths of Russia had bee…
+  "District Soviets" (3): no candidate fits: Q4426475 Sovetskii District (first dated 1937, after 1919)
+        c12-p91: …asses!” Following were other banners; of the [District Soviets]—of Putilov Factory, which read, “We bow to t…
+  "Federated Republic of Europe" (3): Wikidata has no item of that name
+        c03-p72: …ght of self-determination of peoples,’ and a [Federated Republic of Europe].…
+  "Fleet Committees" (3): Wikidata has no item of that name
+        c00-p67: …de Unions, Factory-Shop Committees, Army and [Fleet Committees]—besides every branch of the military and nav…
+  "Golos Soldata" (3): Wikidata has no item of that name
+        c02-p62: … pains to prevent the meeting. Izviestia and [Golos Soldata] (Voice of the Soldier), newspapers founded b…
+  "I’ve" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p64: …zky?” The other soldier scratched his head. “[I’ve] heard the name somewhere,” he said at length…
+  "Imperial Duma" (3): Wikidata has no item of that name
+        c00-p40: …ensky was the leader of the Trudoviki in the [Imperial Duma] when the Revolution of March, 1917, broke ou…
+  "Italian" (3): no candidate fits: Q38 Italy (first dated 1946, after 1919); Q214195 Italian National Institute of Statistics (first dated 1926, after 1919)
+        c03-p101: …affair. All the diplomats present except the [Italian] ambassador, who everybody said was prostrate…
+  "January" (3): no candidate fits: Q223786 January Jones (first dated 1978, after 1919); Q117454349 January (undated and little known (0 sitelinks): a namesake)
+        c00-p32: New York, [January] 1st 1919.
+  "Kaledins" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p28: …at under the pretext of a Krestni Khod, your [Kaledins] do not instigate you against workmen, agains…
+  "Karaulov" (3): no candidate fits: Q15255535 Karaulovka (undated and little known (4 sitelinks): a namesake); Q23656051 Yulianna Karaulova (first dated 1988, after 1919); Q19813342 Q19813342 (undated and little known (3 sitelinks): a namesake)
+        c02-p50: …ers, like Kaledin, Kornilov, Generals Dutov, [Karaulov] and Bardizhe, and it was backed by the power…
+  "Land Decree" (3): Wikidata has no item of that name
+        c05-p144: … Left Socialist Revolutionaries spoke on the [Land Decree]. While agreeing in principle, his faction co…
+  "Left Socialist Revolutionary" (3): Wikidata has no item of that name
+        c00-p47: …he fall of 1917 and forming a new party, the [Left Socialist Revolutionary] party. The Essaires, who were afterward alwa…
+  "Levashovo" (3): no candidate fits: Q2993085 Levashovo (undated and little known (11 sitelinks): a namesake); Q19848122 Levashovo (undated and little known (8 sitelinks): a namesake); Q4256283 Levashovo (undated and little known (5 sitelinks): a namesake)
+        c04-p171: … Finland Station and put them on a train for [Levashovo], where they have a camp. (See App. IV, Sect.…
+  "Lieber-Dans" (3): Wikidata has no item of that name
+        c02-p107: …d a bad complexion, was more definite. “The ‘[Lieber-Dans]’ and the other compromisers are sabotaging t…
+  "MANDELBAUM" (3): no candidate fits: Q21036279 Mandelbaum Verlag (first dated 1996, after 1919); Q92006175 Mandelbaum Alexandre Aryéh (undated and little known (0 sitelinks): a namesake)
+        c104-p45: …s and Artistic Collections, “G. YATMANOV, B. [MANDELBAUM].”
+  "Marat-Uritzky" (3): Wikidata has no item of that name
+        c111-p94: …,’ says Robespierre-Trotzky to his assistant [Marat-Uritzky], ‘run over to the British Ambassador’s, tell…
+  "Maximalists" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p44: …” can not be translated by “Maximalist.” The [Maximalists] are a separate group. (See paragraph 5b). Am…
+  "Mayor Schreider" (3): Wikidata has no item of that name
+        c09-p54: …ause it would cause confusion and civil war. [Mayor Schreider] announced that because of the Bolshevik insu…
+  "Mazlov" (3): Wikidata has no item of that name
+        c05-p139: … of our comrades, the Ministers Salazkin and [Mazlov]!” he flung harshly in the faces of the crowd…
+  "Military Affairs" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p95: …he midst of which the People’s Commissar for [Military Affairs] clambered up the side of the car, helped by …
+  "Military Hotel" (3): no candidate fits: Q142330419 military hotel (undated and little known (0 sitelinks): a namesake)
+        c04-p16: The [Military Hotel] at the corner of St. Isaac’s Square was pick…
+  "Ministry of Labour" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p24: Shliapnikov tried to take possession of the [Ministry of Labour]. It was bitterly cold, and there was no one …
+  "Ministry of Supplies" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p26: In the Ministry of Agriculture, the [Ministry of Supplies], the Ministry of Finance, similar incidents …
+  "Monarchists" (3): Wikidata has no item of that name
+        c00-p37: 1. [Monarchists], of various shades, Octobrists, etc. These o…
+  "Municipal Duma of Petrograd" (3): Wikidata has no item of that name
+        c05-p27: … by the Council of the Russian Republic, the [Municipal Duma of Petrograd], the Tsay-ee-kah (First Congress), the Execu…
+  "Municipal Dumas" (3): Wikidata has no item of that name
+        c11-p45: …y old Tsay-ee-kah, 100 members chosen by the [Municipal Dumas]—Kornilovtsi all; 100 delegates from the Peas…
+  "Naval Affairs" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p175: Military and [Naval Affairs]—a committee composed of V. A.
+  "New Government" (3): no candidate fits: Q109996800 New Government House at Calcutta (undated and little known (0 sitelinks): a namesake); Q7007831 New Government Degree College, Rajshahi (first dated 1966, after 1919)
+        c09-p50: …ll-night session of the Conference to Form a [New Government], but happy. “Already the Socialist Revolutio…
+  "Obshtchee Dielo" (3): Wikidata has no item of that name
+        c02-p54: …the great Russian patriot.” Burtzev’s paper, [Obshtchee Dielo] (Common Cause), called for a dictatorship of…
+  "Paris Conference" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p17: …ion, responded coldly, “As far as I know the [Paris Conference] will not discuss the aims of the war at all,…
+  "Peace Conference" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-p50: Peace is to be concluded at the [Peace Conference] by delegates elected by the national represe…
+  "Petrograd City Duma" (3): Wikidata has no item of that name
+        c11-p42: …0 delegates from the Socialist groups in the [Petrograd City Duma]. In the Ministry itself, at least one-half t…
+  "Russkaya Volia" (3): Wikidata has no item of that name
+        c04-p10: …-sized sheets in the conquered office of the [Russkaya Volia], had huge headlines: “ALL POWER—TO THE SOVIE…
+  "Semionovsky" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p12: …Detachments of Cronstadt sailors, and of the [Semionovsky] and Ismailovsky regiments, gave up their arm…
+  "Siberian" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p129: …usands had died in the prisons, in exile, in [Siberian] mines. It had not come as they expected it w…
+  "Social Democrats Internationalists" (3): Wikidata has no item of that name
+        c00-p45: d. United [Social Democrats Internationalists]. Also called the Novaya Zhizn (New Life) gro…
+  "Supply Committees" (3): Wikidata has no item of that name
+        c06-p114: …cipal ware houses, were interfering with the [Supply Committees] and the distribution of food—he presumed to …
+  "Tchudnovsky" (3): Wikidata has no item of that name
+        c02-p128: …ing eyes, met with a roar of welcome. It was [Tchudnovsky], reported killed in the July fighting, and n…
+  "Ukrainean" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p91: …rselves Socialists!” A representative of the [Ukrainean] delegates demanded, and received, a place. T…
+  "Vasili Ostrov" (3): Wikidata has no item of that name
+        c06-p93: …much he talked of peace? Then a workman from [Vasili Ostrov], but him they greeted with, “And are you goi…
+  "Volia Naroda" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p62: …rty press, Dielo Naroda (People’s Cause) and [Volia Naroda] (People’s Will).
+  "Volost" (3): no candidate fits: Q4016279 Volost (undated and little known (4 sitelinks): a namesake); Q18771104 Volost (undated and little known (3 sitelinks): a namesake); Q4123981 Volost (undated and little known (3 sitelinks): a namesake)
+        c12-p14: …ater was issued detailed Regulations for the [Volost] (Township) Land Committees, followed by Leni…
+  "Admiral Verderevsky" (2): Wikidata has no item of that name
+        c02-p53: …discipline in the Army and the Navy. In vain [Admiral Verderevsky], the venerable Minister of Marine, and Gener…
+  "AGAINST INSURRECTION" (2): Wikidata has no item of that name
+        c102-p91: 10. APPEALS [AGAINST INSURRECTION]
+  "Alexander Hall of the Duma" (2): Wikidata has no item of that name
+        c07-p159: … Duma, the murder of Prince Tumanov…. In the [Alexander Hall of the Duma] building the Committee for Salvation was in …
+  "All-Russian Congress of Railway Workers" (2): Wikidata has no item of that name
+        c11-p96: …its procedure toward the peasants, called an [All-Russian Congress of Railway Workers] for December 1st; the Vikzhel immediately ca…
+  "All-Russian Soviets" (2): Wikidata has no item of that name
+        c02-p09: The Bolsheviki responded by summoning the [All-Russian Soviets] to meet at Petrograd on November 2, and take…
+  "All-Russian Soviets Workers" (2): Wikidata has no item of that name
+        c102-v07: 100 delegates     [All-Russian Soviets Workers]’ and Soldiers’ Deputies 100 delegates     Al…
+  "All-Russian Unions" (2): Wikidata has no item of that name
+        c11-p42: …0 from the Trade Unions (25 from the various [All-Russian Unions], in proportion to their importance, 10 from …
+  "Allied Ambassadors" (2): Wikidata has no item of that name
+        c11-p151: …ovember 20th Trotzky addressed a note to the [Allied Ambassadors]: (See App. XI, Sect. 18)
+  "Allied Embassies" (2): Wikidata has no item of that name
+        c08-p07: Whatever the official attitude of the [Allied Embassies], individual French and British officers were…
+  "Allied Governments" (2): Wikidata has no item of that name
+        c11-p142: …Germans, and were promptly recognised by the [Allied Governments], which loaned them huge sums of money, joini…
+  "AND SOLDIERS" (2): Wikidata has no item of that name
+        c09-p18: TO ALL SOVIETS OF WORKERS’ [AND SOLDIERS]’ DEPUTIES
+  "Appeal of the Bolshevik Councillors" (2): Wikidata has no item of that name
+        c08-p68: …is dignified way, was protesting against the [Appeal of the Bolshevik Councillors].
+  "Avseenko" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p98: …sar, then revolutionist and exile, a certain [Avseenko], called Antonov, mathematician and chess-pla…
+  "Birth of the Russian" (2): Wikidata has no item of that name
+        c00-p16: …overnment, has this to say in his book, “The [Birth of the Russian] Democracy”: The Bolsheviks organised their o…
+  "Black Band" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p15: Show the [Black Band] that you are not traitors to the People, and…
+  "Bolshevik Central Committee" (2): Wikidata has no item of that name
+        c02-p95: …n illegally elected. Karakhan, member of the [Bolshevik Central Committee], simply grinned. “Never mind,” he said, “Whe…
+  "Bolshevik Commissar" (2): Wikidata has no item of that name
+        c05-p53: …sed to work their instruments as long as the [Bolshevik Commissar] was in the office. The Postmen would not del…
+  "Bolshevik Government" (2): Wikidata has no item of that name
+        c08-p97: “In a week the [Bolshevik Government] will go to pieces; if the Socialist Revoluti…
+  "Bolshevist" (2): no candidate fits: Q112240388 Bolshevistic party festivity 1930 (undated and little known (0 sitelinks): a namesake)
+        c102-p03: …r and Minister of War, realising the growing [Bolshevist] danger, he called for them….”
+  "British Fleet" (2): no candidate fits: Q105765949 British fleet (undated and little known (0 sitelinks): a namesake); Q20443617 British Fleet at Port Melbourne (first dated 1925, after 1919)
+        c102-p87: 9. THE [BRITISH FLEET] (etc.)
+  "Central Army" (2): no candidate fits: Q5060357 Central Army (first dated 1920, after 1919)
+        c01-p29: …ral Executive Committees of the Soviets, the [Central Army] and Fleet Committees,[2] and the Central Com…
+  "Central City Duma" (2): Wikidata has no item of that name
+        c105-p22: “The [Central City Duma], elected on the most democratic principles, …
+  "Central Committee of the Socialist Revolutionary" (2): Wikidata has no item of that name
+        c08-p29: …e counter-revolution was being put down. The [Central Committee of the Socialist Revolutionary] party had voted lack of confidence in its of…
+  "Central Committees of the Menshevik" (2): Wikidata has no item of that name
+        c06-p29: …roup delegates from the Congress of Soviets, [Central Committees of the Menshevik], Socialist Revolutionary, Populist Socialist…
+  "Chairman of the Committee" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p125: …“Comrades, this is an American comrade. I am [Chairman of the Committee], and I welcome you to the Regiment….” A sudd…
+  "Chairman of the Regimental Committee" (2): Wikidata has no item of that name
+        c09-p135: …or of the room opened, and there entered the [Chairman of the Regimental Committee], with another soldier. They joined the group…
+  "Christian Democrats" (2): no candidate fits: Q213654 Christian Democrats (first dated 1964, after 1919); Q1138982 Christian Democrats (first dated 1958, after 1919); Q1789199 Christian Democrats (first dated 1970, after 1919)
+        c111-v247: …                                     245,006 [Christian Democrats]                                 3,707 Bolshe…
+  "Christmas" (2): no candidate fits: Q31063 Christmas Island (first dated 1958, after 1919)
+        c11-p144: …e strike of school-teachers, just before the [Christmas] holidays. The Duma had been re-elected, and …
+  "Coalition Government" (2): no candidate fits: Q15265087 coalition governments in Germany (undated and little known (4 sitelinks): a namesake); Q124464359 Coalition Government of Xinjiang Province (first dated 1946, after 1919); Q16151044 Coalition governments in Turkey (undated and little known (2 sitelinks): a namesake)
+        c02-p07: …en this packed assembly at first voted for a [Coalition Government] without the Cadets. Only Kerensky’s open thr…
+  "Commissar of Education" (2): Wikidata has no item of that name
+        c10-p14: On November 15th, Lunatcharsky, [Commissar of Education], broke into tears at the session of the Coun…
+  "Commissar of Labour" (2): Wikidata has no item of that name
+        c07-p39: …heir resignations in his face…. Shliapnikov, [Commissar of Labour], had commanded all the employees of his Mini…
+  "Commissar of the Interior" (2): Wikidata has no item of that name
+        c107-p21: People’s [Commissar of the Interior]
+  "Commissar of the Provisional Government" (2): Wikidata has no item of that name
+        c06-p19: …ee arrested the local garrison staff and the [Commissar of the Provisional Government]; from far Krasnoyarsk, in Siberia, came news…
+  "Company Committees" (2): Wikidata has no item of that name
+        c105-p10: …Rear Army, Corps, Divisional, Regimental and [Company Committees], and All Soviets of Workers’, Soldiers’ and …
+  "Constitution of Power" (2): Wikidata has no item of that name
+        c05-p166: …hush. Kameniev was reading the decree of the [Constitution of Power]:
+  "Consul" (2): no candidate fits: Q372690 consulate general (undated and little known (10 sitelinks): a namesake)
+        c04-p51: …he American army. Will you please go to your [Consul] and make arrangements? I will give you my ad…
+  "Cossack Government" (2): Wikidata has no item of that name
+        c06-p03: …ent and to seize the power in Petrograd… the [Cossack Government] declares that it considers these acts crimin…
+  "Cossacks of the Don" (2): Wikidata has no item of that name
+        c06-p62: Citizens, soldiers, valorous [Cossacks of the Don], of the Kuban, of the Transbaikal, of the Am…
+  "Council of Cossacks" (2): Wikidata has no item of that name
+        c06-p63: …faithful to their duty, with the help of the [Council of Cossacks], which has united under its command all the …
+  "Credentials Committee" (2): no candidate fits: Q10891462 Credentials Committee of the Standing Committee of the National People's Congress (first dated 1983, after 1919)
+        c02-p95: …cross the hall outside was the office of the [Credentials Committee] for the Congress of Soviets. I stood there w…
+  "Cross of St" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p79: Knights of St. George. The [Cross of St]. George was awarded for distinguished action…
+  "Death Battalion" (2): Wikidata has no item of that name
+        c00-p77: …men’s Battalion is known to the world as the [Death Battalion], but there were many Death Battalions compos…
+  "Defence of Petrograd" (2): Wikidata has no item of that name
+        c07-p66: Chief of the [Defence of Petrograd] and the Petrograd District,
+  "District Soviets of Peasants" (2): Wikidata has no item of that name
+        c105-p51: …f it gradually, as will be determined by the [District Soviets of Peasants]’ Deputies.
+  "Down-town" (2): no candidate fits: Q131445336 Down Town (dated 1985, after 1919)
+        c04-p118: “[Down-town]—all over—everywhere!” answered a little work…
+  "Ekaterina Palace" (2): Wikidata has no item of that name
+        c07-p147: We went on through the arch of the huge [Ekaterina Palace], into the Palace enclosure itself, asking fo…
+  "Embassies" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p28: … Engineer pointed to them triumphantly. “The [Embassies] recognise the Duma as the only power now,” h…
+  "Executive Committee of the All-Russian Peasants" (2): Wikidata has no item of that name
+        c00-p58: …nised like the workers and soldiers, with an [Executive Committee of the All-Russian Peasants]’ Soviets in the capital.
+  "Executive Committee of the All-Russian Soviets of Peasants" (2): Wikidata has no item of that name
+        c05-p139: “The [Executive Committee of the All-Russian Soviets of Peasants]’ Deputies protests against the arrest of our…
+  "Factory-Shop" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c103-p12: …trol inside the industrial plant will be the [Factory-Shop] and similar Committees; and in the labour ma…
+  "Fillipovsky" (2): Wikidata has no item of that name
+        c04-p87: …tz sat there, Dan, Lieber, Bogdanov, Broido, [Fillipovsky],—white-faced, hollow-eyed and indignant. Bel…
+  "Finance Council" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c110-p28: 7. The representatives of the [Finance Council] for the certification of the authorisations …
+  "Garrison Conference" (2): Wikidata has no item of that name
+        c109-p06: …he positions with tremendous enthusiasm. The [Garrison Conference] elected a Control Commission of five soldier…
+  "General Zankievitch" (2): Wikidata has no item of that name
+        c102-p63: …e. It was decided to isolate the rebels, and [General Zankievitch] ordered all soldiers loyal to the Provisiona…
+  "God Save the Tsar" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-n120: [17] “[God Save the Tsar].”
+  "Government of the Soviets" (2): Wikidata has no item of that name
+        c03-p72: …onse there is in Europe. If we create here a [Government of the Soviets], that will be a powerful factor for immediat…
+  "Grand Duchesses" (2): Wikidata has no item of that name
+        c02-p94: …y and ecclesiastical uniforms, a setting for [Grand Duchesses]….
+  "Group of Public Men" (2): Wikidata has no item of that name
+        c00-p39: …ns with the Kornilov counter-revolution, the [Group of Public Men] was formed in Moscow. Delegates from the Gro…
+  "Guard Regiment" (2): no candidate fits: Q896921 Guard Regiment Hugo Eberlein (first dated 1956, after 1919)
+        c108-p111: …he President of the Committee of the Finland [Guard Regiment], concerning the amount of wine in their prem…
+  "Holy Orthodox Church" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p13: …he shock of guns crashing in the face of the [Holy Orthodox Church], and pounding to dust the sanctuary of the R…
+  "Injinierny Zamok" (2): Wikidata has no item of that name
+        c06-p146: …of a huge building on the Nevsky, and in the [Injinierny Zamok] (School of Engineers); the Duma was illumina…
+  "Kerensky Government" (2): Wikidata has no item of that name
+        c02-p73: The [Kerensky Government] is against the people. He will destroy the c…
+  "Kerenskys" (2): Wikidata has no item of that name
+        c04-p156: …e asked. “How do I know that you are not all [Kerenskys]? (There were five of us, two women.)
+  "Kharash" (2): no candidate fits: Q5823167 Kharashtom (undated and little known (13 sitelinks): a namesake); Q18405250 Kharashibir (undated and little known (8 sitelinks): a namesake); Q12210322 Kharash ibn Umayya (undated and little known (3 sitelinks): a namesake)
+        c04-p96: [Kharash], wearing the epaulets of a captain, passiona…
+  "Kherlov" (2): Wikidata has no item of that name
+        c09-p131: …o-night. The Colonel is a Menshevik. Captain [Kherlov] there is a Cadet. I myself am a Socialist Re…
+  "Kornilovitz-Kerensky" (2): Wikidata has no item of that name
+        c04-p192: The [Kornilovitz-Kerensky], Kaledin and others, are endeavouring to lea…
+  "Leninites" (2): Wikidata has no item of that name
+        c11-p58: Avanessov, for the [Leninites], hastily proposed that the question of the P…
+  "Lettish" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p29: …mbers of the Provisional Government. Peters, [Lettish] member of the Military Revolutionary Committ…
+  "Lianozov" (2): no candidate fits: Q19910518 Lianozovo (undated and little known (3 sitelinks): a namesake)
+        c00-p39: …economic organisation. Typical of the Group: [Lianozov], Konovalov.
+  "Madame Kollontai" (2): Wikidata has no item of that name
+        c01-p25: …undreds were imprisoned, among them Trotzky, [Madame Kollontai] and Kameniev; Lenin and Zinoviev went into h…
+  "Melnichansky" (2): Wikidata has no item of that name
+        c10-p49: …hapka, whose face was familiar; I recognised [Melnichansky], whom I had known as the watch-maker George …
+  "Menshevik Dien" (2): Wikidata has no item of that name
+        c02-p103: …eviki to deny the rumours. Potressov, in the [Menshevik Dien] (Day), published a sensational story, accomp…
+  "Military Revolutionary Court" (2): Wikidata has no item of that name
+        c108-p105: …lprits against this order will be tried by a [Military Revolutionary Court].
+  "Miliukov Ministry" (2): Wikidata has no item of that name
+        c01-p24: …he course of the Revolution. They hurled the [Miliukov Ministry] down; it was their Soviet which proclaimed t…
+  "Minister of Commerce" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p04: …ers, and the rest declared a general strike. [Minister of Commerce] and Industry Konovalov appointed his assista…
+  "Minister of Supplies" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p40: …According to the official report of the last [Minister of Supplies] in the Provisional Government, coffee was bo…
+  "Minister of War" (2): no candidate fits: Q11249274 Ministry of War (undated and little known (3 sitelinks): a namesake)
+        c02-p53: … Minister of Marine, and General Verkhovsky, [Minister of War], insisted that only a new, voluntary, democr…
+  "Minister-President Kerensky" (2): Wikidata has no item of that name
+        c03-p136: …who has sold himself to the bourgeoisie, the [Minister-President Kerensky]….’
+  "Minister-President of the Provisional Government" (2): Wikidata has no item of that name
+        c06-p07: I, [Minister-President of the Provisional Government], and Supreme Commander of all the armed forc…
+  "Ministers of the Provisional Government" (2): Wikidata has no item of that name
+        c06-p124: …Tsar, and now the Bolsheviki had shut up the [Ministers of the Provisional Government].
+  "Ministries of Labour" (2): Wikidata has no item of that name
+        c06-p22: …ixteen Ministries were on strike, led by the [Ministries of Labour] and of Supplies—the only two created by the …
+  "Ministry of Finance" (2): no candidate fits: Q16831368 Ministry of Finance (first dated 1946, after 1919); Q65554946 Ministry of Finance (first dated 1960, after 1919)
+        c11-p26: …f Agriculture, the Ministry of Supplies, the [Ministry of Finance], similar incidents occurred. And the employe…
+  "Monday" (2): no candidate fits: Q93969529 Monday (first dated 2002, after 1919)
+        c03-p101: [Monday] morning, the 5th, I dropped in at the Marins…
+  "Moscow Soviet of Workers" (2): Wikidata has no item of that name
+        c101-p14: … was compiled by the Economic section of the [Moscow Soviet of Workers]’ Deputies, and accepted as correct by the Mi…
+  "Moskovsky Gate" (2): Wikidata has no item of that name
+        c07-p83: …poured through the shabby streets toward the [Moskovsky Gate], men, women and children, with rifles, picks…
+  "Municipal Self-Governments" (2): Wikidata has no item of that name
+        c108-p34: 1. The independent [Municipal Self-Governments] have the right to sequestrate all unoccupied…
+  "Nationalist Organisations" (2): Wikidata has no item of that name
+        c102-v07: …s      Provincial Zemstvos 59 delegates      [Nationalist Organisations]—Poles, Ukraineans, etc.
+  "Nazariev" (2): Wikidata has no item of that name
+        c08-p77: …sheviki and Socialist Revolutionaries,” said [Nazariev], “is a crime which you, Bolsheviki, will not…
+  "New Life" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p45: …rnationalists. Also called the Novaya Zhizn ([New Life]) group, from the name of the very influentia…
+  "Nikitskaya" (2): no candidate fits: Q19829851 Nikitskaya (undated and little known (4 sitelinks): a namesake); Q4319888 Nikitskaya Sloboda (undated and little known (5 sitelinks): a namesake)
+        c09-p23: …opole. The cobblestones of the Tverskaya and [Nikitskaya] had been torn up for trenches and barricades…
+  "Oleg" (2): no candidate fits: Q105337886 Oleg D. Tsai (undated and little known (0 sitelinks): a namesake); Q105546711 Oleg G. Grebenyuk (undated and little known (0 sitelinks): a namesake); Q112819239 Oleg L. Fedin (undated and little known (0 sitelinks): a namesake)
+        c04-p67: …down the street, named after the first Tsars—[Oleg], Rurik, Svietoslav—and daubed with huge red …
+  "Order of Business" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p52: …to their numbers. The presidium arranges the [Order of Business], and its members can be called upon by the P…
+  "Peace Treaty" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-p48: …, all nations should bind themselves, by the [Peace Treaty], not to practise an economic blockade after …
+  "Peasant Congress" (2): Wikidata has no item of that name
+        c12-p26: …the Executive Committee tried to prevent the [Peasant Congress] summoned by Smolny. And like the old Tsay-ee…
+  "Petrograd District" (2): Wikidata has no item of that name
+        c07-p66: Chief of the Defence of Petrograd and the [Petrograd District],
+  "Petrograd Soviet of W" (2): Wikidata has no item of that name
+        c03-v54: …tary Revolutionary Committee attached to the [Petrograd Soviet of W]. & S. D. Commandant’s office 16th November, …
+  "Pianikh" (2): Wikidata has no item of that name
+        c05-p138: … aisle and climbed upon the platform. It was [Pianikh], member of the Executive Committee of the Pe…
+  "Pillory" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p48: TO THE [PILLORY]!
+  "Police Bridge" (2): Wikidata has no item of that name
+        c04-p66: …e stumbled over lumber-piles barricading the [Police Bridge], and before the Stroganov Palace made out so…
+  "Polish Social Democracy" (2): Wikidata has no item of that name
+        c05-p111: …racy, support; Populist Socialists, support; [Polish Social Democracy], support; Polish Socialists support—but woul…
+  "Pood" (2): no candidate fits: Q100670665 Poodepedi Sarat Chandra (undated and little known (0 sitelinks): a namesake)
+        c101-v16: …      .50           400 Soap                ([Pood])      4.50          40.           780 Gasoli…
+  "Pravilno" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p54: …stomary cries are: “Prosim! Please! Go on!” “[Pravilno]!” or “Eto vierno! That’s true! Right!” “Do v…
+  "Preobrazhensky" (2): no candidate fits: Q16674562 Preobrazhensky Regiment March (undated and little known (5 sitelinks): a namesake); Q23896341 Preobrazhensky Selsovet (undated and little known (2 sitelinks): a namesake); Q4377334 Preobrazhensky Selsoviet (undated and little known (2 sitelinks): a namesake)
+        c09-p35: D. [Preobrazhensky]
+  "President of the Council of People" (2): Wikidata has no item of that name
+        c06-p109: … the Government of the Russian Republic, The [President of the Council of People]’s Commissars,
+  "Proletarian Revolution" (2): no candidate fits: Q7249589 Proletarian Revolutionary Organisation, Nepal (first dated 1974, after 1919)
+        c04-p67: …tchi i Soldat, announcing the victory of the [Proletarian Revolution], the liberation of the Bolsheviki still in p…
+  "Provincial Zemstvos" (2): Wikidata has no item of that name
+        c102-v07: …Lawyers, Journalists, etc. 50 delegates      [Provincial Zemstvos] 59 delegates      Nationalist Organisations—…
+  "Putilov Factory" (2): Wikidata has no item of that name
+        c12-p91: …re other banners; of the District Soviets—of [Putilov Factory], which read, “We bow to this flag in order t…
+  "Rabotchaya Gazeta" (2): Wikidata has no item of that name
+        c06-p33: …g the Golos Soldata and newsboys selling the [Rabotchaya Gazeta] are arrested in the streets….
+  "Railwaymen" (2): no candidate fits: Q28654091 Railwaymen (first dated 1930, after 1919)
+        c08-p116: …mptuously rejected. Even the branches of the [Railwaymen]’s Union had voted against such a proposition…
+  "Red Guard of Petrograd" (2): Wikidata has no item of that name
+        c05-p159: The [Red Guard of Petrograd], the revolutionary garrison and the sailors …
+  "Red Petrograd" (2): no candidate fits: Q139685269 Red Petrograd (undated and little known (0 sitelinks): a namesake)
+        c00-p03: Naturally most of it deals with “[Red Petrograd],” the capital and heart of the insurrection.…
+  "Revolution the Cossacks" (2): Wikidata has no item of that name
+        c02-p46: At the beginning of the [Revolution the Cossacks] refused to shoot down the people. When Korni…
+  "Revolutionary Army" (2): no candidate fits: Q3202328 Revolutionary Army (undated and little known (4 sitelinks): a namesake); Q18601902 Revolutionary Army (first dated 1959, after 1919); Q25378965 Revolutionary Army of the Liberation of Northern Niger (first dated 1993, after 1919)
+        c09-p20: Long live the [Revolutionary Army]! MURAVIOV.
+  "Riabtsev" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p56: …Committee demanded arms for the workers, and [Riabtsev] parleyed with them until this morning, when …
+  "Right Wing" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p46: …ernov, and even Maxim Gorky, belonged to the [Right Wing]….
+  "Robespierre-Trotzky" (2): Wikidata has no item of that name
+        c111-p94: “‘Listen,’ says [Robespierre-Trotzky] to his assistant Marat-Uritzky, ‘run over to…
+  "Russian Daily News" (2): Wikidata has no item of that name
+        c00-p85: …escribed, of files of the English paper, the [Russian Daily News], and of the two French papers, Journal de Ru…
+  "Sack" (2): no candidate fits: Q22374634 Sack (undated and little known (1 sitelinks): a namesake); Q32274056 Sack (undated and little known (1 sitelinks): a namesake); Q57934978 David A. Sack (undated and little known (0 sitelinks): a namesake)
+        c00-p16: Mr. A. J. [Sack], director in this country of the Russian Inf…
+  "Saturday" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p01: [Saturday], November 10th….
+  "Second Tsarskoye Selo Rifles" (2): Wikidata has no item of that name
+        c08-p02: … At seven in the morning he sent word to the [Second Tsarskoye Selo Rifles] to lay down their arms. The soldiers replied…
+  "Seichass" (2): Wikidata has no item of that name
+        c12-p03: …while the harassed waiters ran about crying “[Seichass]! Seichass! In a minute! Right away!”
+  "Shatov" (2): no candidate fits: Q4520922 Shatovka, Nizhny Novgorod Oblast (undated and little known (5 sitelinks): a namesake); Q19651035 Shatovo (undated and little known (3 sitelinks): a namesake)
+        c03-p125: …e gates and the near-by street-corners. Bill [Shatov][12] came bounding up the steps. “Well,” he c…
+  "Shatsky" (2): no candidate fits: Q7490670 Shatsky Rise (undated and little known (9 sitelinks): a namesake); Q109356826 Ivan Nikolaevich Shatsky (first dated 1942, after 1919)
+        c00-p38: …tatives in this book are: Miliukov, Vinaver, [Shatsky].
+  "Shtoi" (2): Wikidata has no item of that name
+        c04-p119: …Sometimes armed men loomed up ahead, crying “[Shtoi]!” and raising their guns, but our chauffeur …
+  "Social Democrat Internationalists" (2): Wikidata has no item of that name
+        c05-p71: …, a few Mensheviki Internationalists and the [Social Democrat Internationalists], and even they undecided whether to stand by…
+  "Soviet Commissars" (2): Wikidata has no item of that name
+        c03-p93: …Black Hundred agitators and take them to the [Soviet Commissars] at the nearest barracks. At the first attemp…
+  "Special Supply Committee" (2): Wikidata has no item of that name
+        c06-p114: … Committees…. Another, representative of the [Special Supply Committee], reported that the food situation was very g…
+  "Spiro" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p09: …vy, the sailor Korbir; Posts and Telegraphs, [Spiro]; Theatres, Muraviov; State Printing Office, …
+  "Supreme Commander I" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p61: By the order of the [Supreme Commander I] am appointed commandant of the troops concen…
+  "Suvorovsky Prospect" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p119: …d it, and went bumping at top speed down the [Suvorovsky Prospect], swaying from side to side…. One man tore th…
+  "Teesche" (2): Wikidata has no item of that name
+        c00-p54: …“Doloi! Down with him!” “Posor! Shame!” and “[Teesche]! Silence! Not so noisy!”
+  "Terrorists" (2): no candidate fits: Q113019233 Terrorists (undated and little known (0 sitelinks): a namesake); Q139778536 Terrorists and Social Democrats (undated and little known (0 sitelinks): a namesake)
+        c00-p47: … the party of the Fighting Organisations—the [Terrorists]. After the March Revolution, it was joined b…
+  "Treasury" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c110-p06: …d in its cellar, and the crown jewels in the [Treasury]. These places were not even entered.
+  "Tsarism" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p73: …s the first revolution threw off the yoke of [Tsarism]. If the first revolution had the right to su…
+  "Tuesday" (2): no candidate fits: Q239818 Tuesday Weld (first dated 1943, after 1919); Q2469007 Tuesday Knight (first dated 1969, after 1919); Q7851422 Tuesday (dated 1991, after 1919)
+        c03-p90: [Tuesday] morning, November 6th, the city was thrown i…
+  "Twelfth Armies" (2): Wikidata has no item of that name
+        c05-p156: …,” he said. Representatives of the Tenth and [Twelfth Armies], just arrived in hot haste, reported, “We su…
+  "Ukrainean Rada" (2): Wikidata has no item of that name
+        c11-p142: … disarming and expelling Russian troops. The [Ukrainean Rada] had taken command of all southern Russia, an…
+  "Union of Railwaymen" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p08: The [Union of Railwaymen] was demanding the resignation of Liverovsky,…
+  "Unlike" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p51: …six-day battle which had rent Moscow in two. [Unlike] in Petrograd, in Moscow the City Duma had ta…
+  "Uprava" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p133: …ny. Comrade Zalking, who was a member of the [Uprava] (Central Bureau) of the Ward Duma, remembere…
+  "Usspensky Cathedral" (2): Wikidata has no item of that name
+        c10-p12: …e church of Vasili Blazheiny a smoking ruin; [Usspensky Cathedral] crumbling down; the Spasskaya Gate of the Kr…
+  "Vasili Blazheiny" (2): Wikidata has no item of that name
+        c10-p12: … the Kuznetsky Most in flames; the church of [Vasili Blazheiny] a smoking ruin; Usspensky Cathedral crumblin…
+  "Volost Land Committees" (2): Wikidata has no item of that name
+        c11-p18: …urance, on Workers’ Control, Regulations for [Volost Land Committees], Abolition of Ranks and Titles, Abolition of…
+  "Ward Dumas" (2): Wikidata has no item of that name
+        c04-p06: …fety, composed of members of the Central and [Ward Dumas], and representatives of the following revolu…
+  "YATMANOV" (2): Wikidata has no item of that name
+        c104-p45: …ion of Museums and Artistic Collections, “G. [YATMANOV], B. MANDELBAUM.”
+  "Zagorodny Prospekt" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p70: …t down the Liteiny we rattled, and along the [Zagorodny Prospekt]. Next to me sat a youth with the shoulder-st…
+  "Zhivoye Slovo" (2): Wikidata has no item of that name
+        c02-p57: …ple’s Tribune), Novaya Rus (New Russia), and [Zhivoye Slovo] (Living Word), openly advocated the extermin…
+  "Znamensky Square" (2): Wikidata has no item of that name
+        c04-p128: …ways shoot from the windows!” We turned into [Znamensky Square], dark and almost deserted, careened around T…

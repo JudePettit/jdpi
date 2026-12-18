@@ -1,0 +1,90 @@
+The Servile State: the cast — 49 names the lake does not know, seen at least twice (Wikidata: 0 requests, 431 answers from the cache)
+  resolved 8 into 7 records: 7 auto (fed to the lake), 0 review (fed once a human flips them); 26 unresolved; 15 skipped by the overrides
+  threshold 0.75; 24 overrides; era 1535–1912, names bound to 1912 (1912 for a name only a note uses)
+
+Auto: fed to the lake: 7
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.92  Q46        place                    Europe (27) + European                          Europe — terrestrial continent located in north-western Eurasia
+  0.82  Q18125     polity       1301–       Manchester (5)                                  Manchester — city in Greater Manchester, England
+  0.61  Q641707    null                     Christendom (4)                                 Christendom — Christian-majority countries and the countries in which Christianity dominates or pr
+  0.79  Q38370     person       1491–1547   Henry VIII (4)                                  Henry VIII of England — King of England from 1509 to 1547 (1491–1547)
+  0.77  Q1009290   place                    Pudsey (3)                                      Pudsey — town in the City of Leeds, West Yorkshire, England
+  0.62  Q3336898   polity       1911–       Insurance Act (2)                               National Insurance Act 1911 — UK 1911 social insurance parliament act
+  0.83  Q11010     organisation 1801–       Parliament (2)                                  Parliament of the United Kingdom — supreme legislative body of the United Kingdom
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 1, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "European": 'Q46', // Europe (in the shelf)
+
+Skipped by the overrides: 15
+  "English" (19) → Q34640 English Channel: an adjective
+  "Christian" (13) → Q160422 Theo van Doesburg: an adjective
+  "Jones" (8) → Q49372 Jones: "Mr Jones", Belloc's figure of a citizen, no one person
+  "Englishmen" (7) → Q106683343 Englishmen in the Alps: the people, not a painting
+  "King" (5) → Q29 Spain: a title
+  "Roman" (5) → Q202458 Roman: an adjective
+  "Socialists" (4) → Q104212343 Socialists: the men, not a painting
+  "Latin" (3) → Q19814 Romance langages: the language word ("the Latin a Latin slave")
+  "Villae" (3) → Q1642428 Villaescusa la Sombría: the Latin plural of villa, the estates of the late Empire
+  "Celtic" (2) → Q19593 Celtic F.C.: an adjective
+  "French" (2) → Q30971 French Polynesia: an adjective
+  "Greek" (2) → Q9129 Greek: an adjective
+  "Nay" (2) → Q987 New Delhi: the word "nay"
+  "North" (2) → Q1454 North Carolina: a direction ("the barbarian of the North", "North Germany")
+  "South" (2) → Q258 South Africa: a direction
+
+Unresolved: 26
+  "Servile State" (64): Wikidata has no item of that name
+        c00-p07: …cribed in the next section, the title of THE [SERVILE STATE].
+  "Capitalist State" (30): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p19: The two marks, then, defining the [Capitalist State] are: (1) That the citizens thereof are polit…
+  "Collectivism" (20): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p19: (a) [Collectivism], or the placing of the means of production i…
+  "Capitalists" (19): no candidate fits: Q139689052 Capitalists in Spite of Themselves (dated 2000, after 1912); Q54641330 Capitalists, Workers, and Fiscal Policy (dated 2009, after 1912)
+        c07-p25: …s proposition: the State is no harder to the [Capitalists] taken over than was Mr Yerkes to the Undergr…
+  "Collectivist" (18): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p16: … political officers of the community we call [Collectivist], or more generally Socialist.[1]
+  "Courts" (13): no candidate fits: Q5178700 Courts Act 1971 (undated and little known (1 sitelinks): a namesake); Q3363230 Courtship Rite (dated 1982, after 1912)
+        c03-p21: …er’s status grows more and more dim, and the [Courts] and the practice of society treat him more a…
+  "Practical Man" (12): no candidate fits: Q54036637 Practical Manual for Laparoscopic and Hysteroscopic Gynecological Surgery (undated and little known (0 sitelinks): a namesake); Q125625865 Practical manual for digitizing collections for digital dissemination by Portable Museum (dated 2022, after 1912); Q18344032 Practical Management of Pain (dated 1986, after 1912)
+        c08-p03: …the line of least resistance; secondly, the “[Practical Man]” who as a “practical” reformer depends on hi…
+  "Collectivist State" (11): Wikidata has no item of that name
+        c00-p22: …e State; (2) an attempt to achieve the ideal [Collectivist State].
+  "Industrial System" (8): no candidate fits: Q30257086 Industrial Systems Institute (first dated 1998, after 1912)
+        c03-p37: The [Industrial System] was a growth proceeding from Capitalism, not…
+  "Servile Institution" (8): Wikidata has no item of that name
+        c01-p33: …er be grasped that the essential mark of the [Servile Institution] does not depend upon the ownership of the sl…
+  "Distributive State" (6): Wikidata has no item of that name
+        c00-p20: (b) Property, or the re-establishment of a [Distributive State] in which the mass of citizens should several…
+  "Dark Ages" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p07: …st four centuries into the simplicity of the [Dark Ages], the Villa, the unit of agricultural product…
+  "Minimum Wage" (4): no candidate fits: Q6974345 National Minimum Wage Act 1998 (undated and little known (2 sitelinks): a namesake)
+        c09-p47: Of the next two groups, the fixing of a [Minimum Wage] and the Compulsion to Labour (which, as I ha…
+  "Servile Status" (4): Wikidata has no item of that name
+        c09-p82: …tariat in a novel, but to them satisfactory, [Servile Status].
+  "Collectivists" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p07: …in the sense that they deal more than do the [Collectivists] (called also Socialists) with things which e…
+  "Europeans" (3): no candidate fits: Q1276239 Europeans United for Democracy (first dated 2005, after 1912); Q110723730 Europeans Throughout The World (first dated 1984, after 1912)
+        c01-p56: …duction and of the arrangement of society we [Europeans] sprang. The Immemorial past of Europe is a S…
+  "Trusts" (3): no candidate fits: Q17060977 Trusts (Capital and Income) Act 2013 (undated and little known (1 sitelinks): a namesake); Q7848230 Trusts of Land and Appointment of Trustees Act 1996 (undated and little known (1 sitelinks): a namesake); Q100164582 Trusts (Scotland) Act 1961 (undated and little known (0 sitelinks): a namesake)
+        c05-p34: Take any one of the numerous [Trusts] which now control English industry, and have…
+  "Collectivist Reform" (2): Wikidata has no item of that name
+        c06-p16: …ceed to show that at its first inception all [Collectivist Reform] is necessarily deflected and evolves, in the…
+  "D’s" (2): no candidate fits: Q13135289 Dirkje Postma (first dated 1951, after 1912); Q113154014 Diane Shoaleh Saadi (undated and little known (0 sitelinks): a namesake); Q113280866 Daniel Scheirich (undated and little known (0 sitelinks): a namesake)
+        c09-p24: …three men of exactly equal status, obviously [D’s] action would be against B. But they are not …
+  "German" (2): no candidate fits: Q16957 East Germany (first dated 1949, after 1912); Q183 Germany (first dated 1949, after 1912); Q189266 Eastern Front (first dated 1941, after 1912)
+        c02-p07: … a Greek slave, the Latin a Latin slave, the [German] a German slave, the Celt a Celtic slave. The…
+  "Industrialism" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p34: …ose was already a Capitalist England, modern [Industrialism], wherever you see it at work to-day, having …
+  "Labour Colony" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p80: … reforms which have just been reviewed. The “[Labour Colony]” (a prison so called because euphemism is ne…
+  "Lastly" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p36: [Lastly], let it be remembered that the servile condi…
+  "Poor Law" (2): no candidate fits: Q3131141 Poor Law Amendment Act 1834 (undated and little known (10 sitelinks): a namesake); Q29379213 Poor Law Amendment Act 1867 (undated and little known (2 sitelinks): a namesake); Q7228778 Poor Law (Scotland) Act 1845 (undated and little known (2 sitelinks): a namesake)
+        c05-p28: …er grip upon the English people. Elizabeth’s [Poor Law] at the beginning of the business, the Poor L…
+  "Unfortunately" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p23: …process was in full swing before Henry died. [Unfortunately] for England, he left as his heir a sickly ch…
+  "Western Christendom" (2): Wikidata has no item of that name
+        c03-p13: …ductive unit began to be apparent throughout [Western Christendom].

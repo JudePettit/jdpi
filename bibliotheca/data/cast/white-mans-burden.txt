@@ -1,0 +1,21 @@
+The White Man’s Burden: the cast — 4 names the lake does not know, seen at least twice (Wikidata: 0 requests, 33 answers from the cache)
+  resolved 0 into 0 records: 0 auto (fed to the lake), 0 review (fed once a human flips them); 2 unresolved; 2 skipped by the overrides
+  threshold 0.75; 3 overrides; era 1899–1899, names bound to 1899 (1899 for a name only a note uses)
+
+Auto: fed to the lake: 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 0, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+
+Skipped by the overrides: 2
+  "By" (3) → Q838748 By: the word "by" opening a line
+  "Go" (2) → Q25287 Gothenburg: the word "go" opening a line
+
+Unresolved: 2
+  "Take" (7): no candidate fits: Q43 Turkey (first dated 1923, after 1899); Q26372 Takeshi Kitano (first dated 1947, after 1899); Q94933 Take-Two Interactive (first dated 1993, after 1899)
+        c01-v01: [Take] up the White Man’s burden— Send forth the be…
+  "White Man" (7): Wikidata has no item of that name
+        c01-v01: Take up the [White Man]’s burden— Send forth the best ye breed— Go b…

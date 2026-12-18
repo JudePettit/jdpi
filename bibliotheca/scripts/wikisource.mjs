@@ -20,6 +20,10 @@
 // of two lines ("PART II." over its title) one line, and a paragraph number centred over its paragraph the first word
 // of it ("3." over "Germany undertakes …": "3. Germany undertakes …"), where the entry asks for it
 // (wikisource.headings 'line').
+// A poem (step 8e, 18 December 2026: Kipling's "The White Man's Burden", typed from The Five Nations) brought a fifth:
+// with wikisource.verse true, a line the page ends with <br /> stays a line, a stanza (the lines between two blank lines)
+// a block of them, and a line the page indents with {{gap}} is indented four spaces, so the builder keeps the stanza as
+// verse (build-book.mjs: a block with a line indented four spaces past the margin keeps its lines).
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
 const UA = { 'User-Agent': 'PRP-Bibliotheca/1.0 (https://jdpi.pages.dev; bibliotheca/scripts/wikisource.mjs)' };
@@ -54,7 +58,7 @@ async function pagesOf(w, file, refresh) {
 
 /** A template's text: what it shows, its size, place and case aside. */
 const LAST = new Set(['c', 'center', 'larger', 'smaller', 'sc', 'sm', 'uc', 'fine block', 'smaller block', 'dent', 'hi', 'left margin', 'hanging indent', 'ditto bar']);
-const BREAK = new Set(['nop', 'dhr', 'separator', 'rule', 'plainlist/s', 'plainlist/e', 'div col', 'div col end', 'center block/e', 'block center/s']);
+const BREAK = new Set(['nop', 'dhr', 'separator', 'rule', 'plainlist/s', 'plainlist/e', 'div col', 'div col end', 'center block/e', 'block center/s', 'block center/e']);
 const GONE = new Set(['ts', 'nopt', 'brace table parameters']); // the dress of a table
 const HALVES = { '1/2': '½' };
 const HEAD = '\u0005', HEAD_END = '\u0006'; // round a centred block
@@ -139,6 +143,11 @@ function putBy(text, kept) {
   return text.replace(/^(?:[*:][^\n]*(?:\n|$))+/gm, m => hold(m.trimEnd().split('\n').map(l => `    ${l.replace(/^[*:]\s*/, '')}`)));
 }
 const paragraphs = s => s.split(/\n\s*\n/).map(x => x.replace(/\s+/g, ' ').trim()).filter(Boolean);
+const VERSE_LINE = '\u000e', VERSE_GAP = '\u000f';
+/** A stanza held as one paragraph (fromPages, opts.verse) set out as its lines, a {{gap}} line indented four spaces. */
+const stanza = p => (p.includes(VERSE_LINE) || p.includes(VERSE_GAP)
+  ? p.split(VERSE_LINE).map(l => l.trim()).filter(Boolean).map(l => l.replace(/^\u000f\s*/, '    ').replaceAll(VERSE_GAP, ' ')).join('\n')
+  : p);
 
 /** The plain text of the pages: `chapter` is a regexp for a paragraph that opens a chapter, where the notes are set down
     and their numbers begin again. */
@@ -161,6 +170,8 @@ export function fromPages(pages, chapter, starts = new Set(), opts = {}) {
   const out = [], kept = [];
   let own = [];
   const setDown = () => { own.forEach((i, k) => paragraphs(plain(notes[i].body)).forEach((x, j) => out.push(j ? x : `[${k + 1}] ${x}`))); own = []; };
+  // (a poem's line breaks and {{gap}}s held as signs no space can swallow, which plain() would make spaces; set out below)
+  if (opts.verse) text = text.replace(/\{\{gap\}\}/g, VERSE_GAP).replace(/<br\s*\/?>[ \t]*(?=\n)/g, VERSE_LINE);
   let body = putBy(plain(text, opts), kept);
   if (opts.headings === 'line') {
     body = body.replace(/\u0005([^\u0006]*)\u0006/g, (m, inner) => inner.replace(/\s+/g, ' ').trim())
@@ -172,7 +183,8 @@ export function fromPages(pages, chapter, starts = new Set(), opts = {}) {
     const held = p.match(/^\u0003(\d+)\u0004$/);
     if (held) { out.push(kept[+held[1]]); continue; }
     if (chapter.test(p)) setDown();
-    out.push(p.replace(/\s*\u0001(\d+)\u0002/g, (m, i) => { own.push(+i); return `[${own.length}]`; }));
+    const said = p.replace(/\s*\u0001(\d+)\u0002/g, (m, i) => { own.push(+i); return `[${own.length}]`; });
+    out.push(opts.verse ? stanza(said) : said);
   }
   setDown();
   return `${out.join('\n\n')}\n`;
@@ -180,7 +192,7 @@ export function fromPages(pages, chapter, starts = new Set(), opts = {}) {
 
 export async function sourceOf(entry, file, { refresh = false } = {}) {
   const pages = await pagesOf(entry.wikisource, file.replace(/\.txt$/, '.json'), refresh);
-  const text = fromPages(pages, entry.layout.opens, new Set(entry.wikisource.pages.split(',').map(s => parseInt(s, 10))), { headings: entry.wikisource.headings });
+  const text = fromPages(pages, entry.layout.opens, new Set(entry.wikisource.pages.split(',').map(s => parseInt(s, 10))), { headings: entry.wikisource.headings, verse: entry.wikisource.verse });
   writeFileSync(file, text);
   return text;
 }

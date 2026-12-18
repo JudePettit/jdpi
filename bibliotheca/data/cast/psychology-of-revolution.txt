@@ -1,0 +1,317 @@
+The Psychology of Revolution: the cast — 232 names the lake does not know, seen at least twice (Wikidata: 0 requests, 2203 answers from the cache)
+  resolved 145 into 133 records: 133 auto (fed to the lake), 0 review (fed once a human flips them); 48 unresolved; 39 skipped by the overrides
+  threshold 0.75; 142 overrides; era 1789–1912, names bound to 1912 (1912 for a name only a note uses)
+
+Auto: fed to the lake: 133
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.91  Q179885    organisation 1789–1794   Jacobin (93) + Jacobins, Jacobin Club           Jacobins — political club during the French Revolution
+  0.79  Q44197     person       1758–1794   Robespierre (56)                                Maximilien Robespierre — French revolutionary, lawyer and politician (1758–1794)
+  0.91  Q90        place        300 BC–     Paris (53)                                      Paris — capital and most populous city in France
+  0.92  Q46        place                    Europe (35) + European                          Europe — terrestrial continent located in north-western Eurasia
+  0.96  Q207776    organisation 1792–1793   Girondists (35) + Gironde, Girondist            Girondists — political faction
+  0.90  Q7732      person       1754–1793   Louis XVI (29)                                  Louis XVI of France — King of France and Navarre from 1774 to 1791, then King of the French from 1
+  0.75  Q297726    person       1828–1893   Taine (24)                                      Hippolyte Taine — French literary critic and historian (1828-1893)
+  0.94  Q184623    person       1759–1794   Danton (22)                                     Georges Danton — French revolutionary (1759–1794)
+  0.80  Q876424    organisation 1789–       Constituent Assembly (20) + National Assembly   National Constituent Assembly — former political body formed from the National Assembly on 9 July 
+  0.93  Q820122    organisation 1793–1795   Montagnards (20) + Mountain                     The Mountain — political group during the French Revolution
+  0.96  Q23540     organisation 1517–       Protestants (19) + Protestant                   Protestantism — branch of Christianity that emerged following the Protestant Reformation of the 16
+  0.63  Q727601    person       1756–1794   Carrier (17)                                    Jean-Baptiste Carrier — French revolutionary (1756-1799)
+  0.77  Q1450796   person       1849–1928   Aulard (15)                                     François Victor Alphonse Aulard — first professional French historian of the French Revolution and
+  0.86  Q909656    polity                   Third Estate (14)                               Third Estate — one of the three main social strata of medieval and early modern Europe
+  0.91  Q7742      person       1638–1715   Louis XIV (12)                                  Louis XIV of France — King of France and Navarre from 1643 to 1715 (1638-1715)
+  0.96  Q1865480   place        1370–1789   Bastille (11)                                   Bastille — former fortress in Paris, France
+  0.71  Q216958    person       1759–1820   Fouche (11)                                     Joseph Fouché — French statesman (1759-1820)
+  0.83  Q780457    organisation 1791–1792   Legislative Assembly (11)                       Legislative Assembly — former legislature of France
+  0.72  Q248122    null         1793–1795   Revolutionary Tribunal (11) + Revolutionary Tr  Revolutionary Tribunal — Tribunal during the French revolution
+  0.91  Q234364    place        1564–1883   Tuileries (11)                                  Tuileries Palace — royal and imperial palace in Paris which stood on the right bank of the River S
+  0.67  Q12798     null         1790–       Vendee (11) + La Vendee                         Vendée — French department
+  0.64  Q37577     person       1509–1564   Calvin (10)                                     John Calvin — French Protestant reformer (1509–1564)
+  0.88  Q453302    person       1746–1795   Fouquier-Tinville (10)                          Antoine Quentin Fouquier-Tinville — French lawyer during the French Revolution and Reign of Terror
+  0.69  Q310791    person       1798–1874   Michelet (10)                                   Jules Michelet — French historian; popularized the historical concept of the Renaissance
+  0.73  Q504135    person       1756–1819   Billaud-Varenne (9) + Billaud-Varennes          Jacques-Nicolas Billaud-Varenne — French revolutionary leader (1756-1819)
+  0.93  Q249313    person       1760–1794   Camille Desmoulins (9)                          Camille Desmoulins — French journalist, politician and revolutionary (1760-1794)
+  0.65  Q122290    person       1743–1793   Marat (9)                                       Jean-Paul Marat — politician and journalist during the French Revolution (1743-1793)
+  0.55  Q920544    null         1792–       Plain (9)                                       The Plain — political party in France
+  0.56  Q27764     person       1767–1794   Saint-Just (9)                                  Louis Antoine de Saint-Just — Philosopher, military and political leader (1767-1794)
+  0.92  Q724922    organisation 1793–1795   Committee of Public Safety (8)                  Committee of Public Safety — organization
+  0.63  Q7771      person       1773–1850   Louis-Philippe (8)                              Louis-Philippe I — King of the French from 1830 to 1848 (1773-1850)
+  0.61  Q333843    person       1755–1829   Barras (7)                                      Paul François Jean Nicolas, vicomte de Barras — French politician (1755-1829)
+  0.42  Q163891    null         1572–1572   Bartholomew (7)                                 St. Bartholomew's Day massacre — massacre of the Huguenots (French Calvinist Protestants) by the F
+  0.80  Q7758      person       1757–1836   Charles X (7)                                   Charles X of France — King of France and Navarre from 1824 to 1830 (1757–1836)
+  0.90  Q7750      person       1755–1824   Louis XVIII (7)                                 Louis XVIII of France — King of France and Navarre from 1814 to 1815 and from 1815 to 1824 (1755-1
+  0.59  Q464513    person       1767–1820   Tallien (7)                                     Jean-Lambert Tallien — French politician (1767–1820)
+  0.40  Q620965    null         1799–1799   Brumaire (6)                                    coup of 18 Brumaire — 1799 coup in Revolutionary France that brought Napoleon to power
+  0.74  Q270668    person       1755–1794   Couthon (6)                                     Georges Couthon — French politician and lawyer (1755–1794)
+  0.60  Q209901    person       1757–1794   Hebert (6)                                      Jacques Hébert — French journalist and politician
+  0.60  Q310767    person       1753–1823   Carnot (5)                                      Lazare Carnot — French political, engineering and mathematical figure (1753–1823)
+  0.83  Q131552    person       1519–1589   Catherine de Medicis (5) + Catherine            Catherine de' Medici — queen-consort and regent of France (1519–1589)
+  0.51  Q769657    polity       1799–       Council of State (5)                            Conseil d'État — French administrative justice institution and legal counsel to the government
+  0.78  Q7738      person       1710–1774   Louis XV (5)                                    Louis XV of France — King of France and Navarre 1715 to 1774 (1710–1774)
+  0.56  Q163159    person       1842–1905   Rambaud (5)                                     Alfred Nicolas Rambaud — French historian and politician (1842-1905)
+  0.61  Q6527      person       1712–1778   Rousseau (5)                                    Jean-Jacques Rousseau — Genevan philosopher, writer, and composer (1712-1778)
+  0.87  Q1142      place        –2015       Alsace (4)                                      Alsace — territorial community and former administrative region of France
+  0.72  Q131329    place                    Arras (4)                                       Arras — commune in Pas-de-Calais, France
+  0.74  Q708891    person       1755–1841   Barrere (4)                                     Bertrand Barère — French politician, freemason and journalist
+  0.59  Q294100    person       1627–1704   Bossuet (4)                                     Jacques Bénigne Bossuet — French bishop and theologian (1627-1704)
+  0.86  Q302       person       7 BC–30     Christ (4)                                      Jesus Christ — central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)
+  0.86  Q1474268   organisation 1790–1794   Hebertists (4)                                  Hébertists — political faction during the French Revolution
+  0.53  Q34497     place                    Helena (4)                                      Saint Helena — island in the South Atlantic Ocean
+  0.83  Q640968    place        1357–       Hotel de Ville (4)                              Hôtel de Ville, Paris — town hall of Paris, France
+  0.60  Q727834    organisation 1800–1814   Legislative Corps (4)                           legislative body of the Consulate and the First Empire — lower house of the Parliament under Consu
+  0.65  Q9554      person       1483–1546   Luther (4)                                      Martin Luther — German priest and theologian (1483–1546)
+  0.61  Q1237299   place                    Midi (4)                                        Southern France — region of France
+  0.76  Q218747    person       1749–1791   Mirabeau (4)                                    Honoré Gabriel Riqueti, comte de Mirabeau — French writer, orator and statesman (1749-1791)
+  0.34  Q1410997   null         1789–1901   Moniteur (4)                                    Le Moniteur universel — French newspaper
+  0.73  Q1059047   organisation 1789–       National Guard (4)                              National Guard of France (1789-1872) — 1789–1872 military reserve and police branch of France's mi
+  0.56  Q947901    person       1756–1794   Petion (4)                                      Jérôme Pétion de Villeneuve — French politician (1756-1794)
+  0.84  Q584       place                    Rhine (4)                                       Rhine — river in Western Europe to the North Sea
+  0.59  Q5738      person       1797–1877   Thiers (4)                                      Adolphe Thiers — President of France from 1871 to 1873 (1797-1877)
+  0.70  Q44160     place                    Toulon (4)                                      Toulon — commune of France
+  0.69  Q747460    person       1753–1793   Vergniaud (4)                                   Pierre Vergniaud — French politician (1753-1793)
+  0.69  Q327       polity                   Brittany (3)                                    Brittany — cultural area located in northwestern France
+  0.88  Q1409      person       12–41       Caligula (3)                                    Caligula — third Roman emperor (37–41)
+  0.88  Q179788    polity       1598–       Edict of Nantes (3)                             Edict of Nantes — Edict granting rights for Huguenots
+  0.52  Q53448     person       1551–1589   Henri III (3)                                   Henry III of France — King of France from 1574 to 1589 (1551-1589)
+  0.70  Q367042    person       1768–1797   Hoche (3)                                       Lazare Hoche — French general (1768–1797)
+  0.50  Q186652    person       1757–1834   La Fayette (3)                                  Gilbert du Motier, Marquis de Lafayette — French general and politician (1757–1834)
+  0.81  Q1137      place        –2016       Lorraine (3)                                    Lorraine — cultural region in France
+  0.57  Q586479    person       1871–1956   Madelin (3)                                     Louis Madelin — French historian (1871-1956)
+  0.56  Q9458      person       571–632     Mohammed (3)                                    Muhammad — Arabian political leader and the founder of Islam (c. 570–632)
+  0.75  Q12191     place                    Nantes (3)                                      Nantes — city in Loire-Atlantique, Pays de la Loire, France
+  0.68  Q123062    person       1732–1804   Necker (3)                                      Jacques Necker — Genevan minister resident in France, French statesman, and finance minister of Lo
+  0.70  Q551735    person       1803–1875   Quinet (3)                                      Edgar Quinet — French writer (1803-1875)
+  0.79  Q203952    person       1753–1801   Rivarol (3)                                     Antoine de Rivarol — French writer (1753-1801)
+  0.49  Q156681    battle       1870–1870   Sedan (3)                                       Battle of Sedan — 1870 battle during the Franco-Prussian War
+  0.54  Q1278915   person       1842–1906   Sorel (3)                                       Albert Sorel — French historian (1842–1906)
+  0.83  Q483783    person       138 BC–78 BC Sulla (3)                                       Sulla — Roman dictator and general
+  0.77  Q2161      person       56–120      Tacitus (3)                                     Tacitus — Roman historian and senator (c. 56 – c. 120)
+  0.78  Q221303    person       1727–1781   Turgot (3)                                      Anne Robert Jacques Turgot — French economist and statesman (1727–1781)
+  0.56  Q4411      battle       1792–       Valmy (3)                                       Battle of Valmy — 1792 battle during the War of the First Coalition
+  0.77  Q621       place        1624–       Versailles (3)                                  Versailles — French city and commune in Yvelines, in Île-de-France
+  0.75  Q1286      place                    Alps (2)                                        Alps — major mountain range system in central Europe
+  0.70  Q41604     place                    Amiens (2)                                      Amiens — commune in Somme, France
+  0.63  Q31945     place                    Arabia (2)                                      Arabian Peninsula — peninsula in Western Asia
+  0.65  Q78        place                    Basle (2)                                       Basel — city on the Rhine in Switzerland
+  0.39  Q1872061   person       1490–1529   Berquin (2)                                     Louis de Berquin — French lawyer, civil servant and linguist (died 1529)
+  0.75  Q160927    place                    Blois (2)                                       Blois — French commune and city in Loir-et-Cher, Centre-Val de Loire
+  0.46  Q58773     person       1735–1806   Brunswick (2)                                   Charles William Ferdinand, Duke of Brunswick-Wolfenbüttel — Prince of Brunswick-Wolfenbüttel and D
+  0.75  Q181285    place                    Cambrai (2)                                     Cambrai — commune in Nord, France
+  0.74  Q217925    place                    Champ-de-Mars (2)                               Champ de Mars — large public green space in Paris, France
+  0.87  Q34651     organisation 33–         Christian Church (2)                            Christian Church — ecclesiological term
+  0.50  Q568626    person       1876–1916   Cochin (2)                                      Augustin Cochin (historian) — French historian (1876-1916)
+  0.74  Q278020    person       1749–1796   Collot d’Herbois (2)                            Jean-Marie Collot d'Herbois — French actor and writer (1749-1796)
+  0.57  Q536078    person       1844–1920   Colonel Zorbas (2)                              Nikolaos Zorbas — Hellanic Army officer (1844-1920)
+  0.48  Q201477    person       1743–1794   Condorcet (2)                                   Jean-Antoine-Nicolas de Caritat de Condorcet — French philosopher, mathematician, and political sc
+  0.65  Q730383    person       1855–1933   Cruppi (2)                                      Jean Cruppi — French politician (1855-1933)
+  0.49  Q5619074   person       1847–1917   Debidour (2)                                    Antoine Debidour — French historian (1847–1917)
+  0.83  Q286293    person       1825–1913   Emile Ollivier (2)                              Émile Ollivier — French statesman (1825-1913)
+  0.61  Q354202    person       1859–1909   Ferrer (2)                                      Francisco Ferrer — Spanish freethinker, anarchist and educator (1859–1909)
+  0.66  Q234       place                    Flanders (2)                                    Flanders — ethnic territory of the Flemish people
+  0.67  Q2044      polity                   Florence (2)                                    Florence — Italian city and commune, located in Tuscany
+  0.61  Q129857    person       1494–1547   Francis I (2)                                   Francis I of France — King of France from 1515 to 1547 (1494-1547)
+  0.47  Q248033    null         1797–       Fructidor (2)                                   Coup of 18 Fructidor — coup d'état
+  0.56  Q15973780  person       1844–1917   General Bonnal (2)                              Henri Bonnal — French general (1844-1917)
+  0.85  Q83029     person       1502–1585   Gregory XIII (2)                                Gregory XIII — pope of the Catholic Church from 1572 to 1585 (1502–1585)
+  0.70  Q157324    person       1787–1874   Guizot (2)                                      François Guizot — French historian, orator and statesman (1787–1874)
+  0.74  Q190302    person       1715–1771   Helvetius (2)                                   Claude Adrien Helvétius — French philosopher; (1715-1771)
+  0.47  Q936976    person       1553–1610   Henri IV (2)                                    Henry IV of France — King of Navarre from 1572 to 1610 and King of France from 1589 to 1610 (1553-
+  0.66  Q88851     person       1820–1883   Henry V (2)                                     Prince Henri, Count of Chambord — French Royal (1820–1883)
+  0.73  Q253747    person       1759–1794   Herault de Sechelles (2)                        Marie-Jean Hérault de Séchelles — French judge and politician (1759-1794)
+  0.64  Q102911    place                    Holland (2)                                     Holland — region and former province in the western Netherlands
+  0.81  Q7126013   war          1358–1358   Jacquerie (2)                                   Jacquerie — French peasant uprising, 1358
+  0.56  Q250003    person       1762–1833   Jourdan (2)                                     Jean-Baptiste Jourdan — Marshal of France (1762-1833)
+  0.67  Q981891    person       1842–1922   Lavisse (2)                                     Ernest Lavisse — French historian (1842-1922)
+  0.82  Q355112    person       1811–1882   Louis Blanc (2)                                 Louis Blanc — French politician and historian (1811-1882)
+  0.63  Q7721      person       1808–1873   Louis-Napoleon (2)                              Napoleon III — President of the Second French Republic, Emperor of the Second French Empire and la
+  0.54  Q1075988   place        1190–       Louvre (2)                                      Louvre Palace — former royal palace, now hosting the Louvre Museum in Paris, France
+  0.45  Q551456    person       1721–1794   Malesherbes (2)                                 Guillaume-Chrétien de Lamoignon de Malesherbes — French statesman (1721-1794)
+  0.84  Q47365     person       1755–1793   Marie-Antoinette (2)                            Marie Antoinette — last Queen of France prior to the French Revolution (1755–1793)
+  0.54  Q177975    person       157 BC–86 BC Marius (2)                                      Gaius Marius — Roman general, statesman and military reformer (157-86 BC)
+  0.72  Q1921926   person       1762–1833   Merlin de Thionville (2)                        Antoine Christophe Merlin — member of several legislative bodies during the era of the French Revo
+  0.62  Q206832    person       1746–1818   Monge (2)                                       Gaspard Monge — French mathematician, inventor of descriptive geometry and father of differential 
+  0.67  Q649       place                    Moscow (2)                                      Moscow — capital and most populous city of Russia
+  0.85  Q1413      person       37–68       Nero (2)                                        Nero — fifth and last Roman Emperor of Julio-Claudian dynasty (54–68)
+  0.73  Q529       person       1822–1895   Pasteur (2)                                     Louis Pasteur — French chemist and microbiologist (1822–1895)
+  0.78  Q41523     person       40–120      Plutarch (2)                                    Plutarch — Greek philosopher and historian (c. AD 46 – after AD 119)
+  0.55  Q26702     person       1585–1642   Richelieu (2)                                   Armand-Jean du Plessis, duc de Richelieu — French clergyman, cardinal, noble and statesman (1585-1
+  0.55  Q236554    person       1754–1793   Roland (2)                                      Manon Roland — French revolutionary
+  0.48  Q184407    place        1101–       Saint-Denis (2)                                 Basilica of Saint-Denis — basilica located in Seine-Saint-Denis, in France
+  0.76  Q140694    person       1805–1859   Tocqueville (2)                                 Alexis de Tocqueville — French political thinker and historian, minister of Foreign Affairs (1805-
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 33, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Robespierre": 'Q44197', // Maximilien Robespierre (in the shelf)
+  "European": 'Q46', // Europe (in the shelf)
+  "Taine": 'Q297726', // Hippolyte Taine (in the shelf)
+  "Mountain": 'Q820122', // The Mountain (in the shelf)
+  "Calvin": 'Q37577', // John Calvin (in the shelf)
+  "Michelet": 'Q310791', // Jules Michelet (in the shelf)
+  "Marat": 'Q122290', // Jean-Paul Marat (in the shelf)
+  "Louis-Philippe": 'Q7771', // Louis-Philippe I (in the shelf)
+  "Bartholomew": 'Q163891', // St. Bartholomew's Day massacre (in the shelf)
+  "Hebert": 'Q209901', // Jacques Hébert (in the shelf)
+  "Carnot": 'Q310767', // Lazare Carnot (in the shelf)
+  "Catherine": 'Q131552', // Catherine de' Medici (in the shelf)
+  "Rambaud": 'Q163159', // Alfred Nicolas Rambaud (in the shelf)
+  "Rousseau": 'Q6527', // Jean-Jacques Rousseau (in the shelf)
+  "Helena": 'Q34497', // Saint Helena (in the shelf)
+  "Luther": 'Q9554', // Martin Luther (in the shelf)
+  "Moniteur": 'Q1410997', // Le Moniteur universel (in the shelf)
+  "Thiers": 'Q5738', // Adolphe Thiers (in the shelf)
+  "Madelin": 'Q586479', // Louis Madelin (in the shelf)
+  "Mohammed": 'Q9458', // Muhammad (in the shelf)
+  "Necker": 'Q123062', // Jacques Necker (in the shelf)
+  "Sorel": 'Q1278915', // Albert Sorel (in the shelf)
+  "Valmy": 'Q4411', // Battle of Valmy (in the shelf)
+  "Ferrer": 'Q354202', // Francisco Ferrer (in the shelf)
+  "Francis I": 'Q129857', // Francis I of France (in the shelf)
+  "Jourdan": 'Q250003', // Jean-Baptiste Jourdan (in the shelf)
+  "Marius": 'Q177975', // Gaius Marius (in the shelf)
+  "Monge": 'Q206832', // Gaspard Monge (in the shelf)
+  "Pasteur": 'Q529', // Louis Pasteur (in the shelf)
+  "Richelieu": 'Q26702', // Armand-Jean du Plessis, duc de Richelieu (in the shelf)
+  "Roland": 'Q236554', // Manon Roland (in the shelf)
+  "Tocqueville": 'Q140694', // Alexis de Tocqueville (in the shelf)
+  None proposed for 1, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "Brunswick" (Q58773 Charles William Ferdinand, Duke of Brunswick-Wolfenbüttel): "the manifesto issued by the Duke of Brunswick" (1792): the duke, Charles William Ferdinand; kept to the book: On War holds the name as its own; the book names him only as "the Duke of Brunswick", which the lake has, so no shelf decision
+
+Skipped by the overrides: 39
+  "French" (36) → Q30971 French Polynesia: an adjective
+  "God" (19) → Q302 Jesus Christ: God, not Jesus
+  "St" (13) → Q656 Saint Petersburg: "St." of St. Bartholomew and St. Helena
+  "Louis" (11) → Q529 Louis Pasteur: Louis XVI, or "Louis Napoleon": a given name, left plain
+  "Thermidor" (11) → Q1137188 Saint-Août: a month of the Republican calendar ("the 9th of Thermidor in the year II"), left plain
+  "English" (8) → Q34640 English Channel: an adjective
+  "Latin" (8) → Q19814 Romance langages: an adjective ("the Latin mind", "the Latin republics of America")
+  "America" (7) → Q828 Americas: the United States in some places ("England and America"), the Americas in others ("the Latin republics of America")
+  "Austrians" (7) → Q303649 culture of Austria: the people
+  "Pope" (7) → Q33923 Saint Peter: a title
+  "August" (6) → Q84 London: a month
+  "Catholic" (6) → Q9592 Catholic Church: an adjective
+  "Chinese" (6) → Q865 Taiwan: an adjective
+  "Greek" (5) → Q9129 Greek: an adjective
+  "October" (5) → Q116476883 October: a month
+  "Russian" (5) → Q34266 Russian Empire: an adjective
+  "American" (4) → Q828 Americas: an adjective
+  "Mme" (4) → Q7186 Marie Curie: a title
+  "Parisian" (4) → Q7137461 Parisian: an adjective
+  "Prairial" (4) → Q1435869 Saint-Léonard-des-Parcs: a month of the Republican calendar: "the law of Prairial" (the Law of 22 Prairial) and the risings "in Germinal and Prairial" both stand on it, left plain
+  "Chamber of Deputies" (3) → Q517449 Chamber of Deputies: the French chamber of several régimes (Jaurès's of the Third Republic among them), not Luxembourg's; no item read for it
+  "Champagne" (3) → Q195110 Champagne: the province, of 1792 and of the riots of 1911; no item read for it
+  "Chinaman" (3) → Q104604796 Chinaman: a word, not a painting
+  "Christian" (3) → Q23540 Protestantism: an adjective
+  "Christians" (3) → Q2415 Kristiansand Municipality: the people
+  "Imperial" (3) → Q189022 Imperial College London: an adjective
+  "Roman" (3) → Q202458 Roman: an adjective
+  "Williams" (3) → Q49166 Williams College: "H. Williams", a writer the book quotes, not identified on any page read
+  "Austrian" (2) → Q47365 Marie Antoinette: an adjective ("the Austrian", Marie Antoinette)
+  "Bayonnaise" (2) → Q812578 Bayonnaise Rocks: a ship ("the decks of the Decade and the Bayonnaise")
+  "Caesar" (2) → Q1048 Julius Caesar: "a new Caesar", a type, as well as Julius Caesar: left plain
+  "Consuls" (2) → Q107138978 Consuls de l'année 1603 - Charles Galleri - Musée des Beaux-Arts de Narbonne: the office, not a painting
+  "Guiana" (2) → Q650667 Guyanas: French Guiana, the colony of the deportations, whose Wikidata item dates from 1946
+  "Orange" (2) → Q580973 Orange: the town of Orange in the Vaucluse and its commission; no item read for it
+  "Otranto" (2) → Q52174 Otranto: "the future Duke of Otranto": Fouché's title, not the Italian town
+  "Romans" (2) → Q48203 Epistle to the Romans: the people, not the Epistle
+  "Senate" (2) → Q66096 United States Senate: the Consulate's Senate and the Third Republic's: left plain
+  "Temple" (2) → Q427075 Temple: the Temple in Paris where Louis XVI was held; no item read for it
+  "Union" (2) → Q1810731 Union: "the Miners' Union"
+
+Unresolved: 48
+  "September" (15): no candidate fits: Q230066 Petra Marklund (first dated 1984, after 1912); Q150812 1939 Invasion of Poland (first dated 1939, after 1912)
+        c1104-p68: …efinements of cruelty. During the killing of [September] the prisoners were slowly chopped to bits by…
+  "Frenchmen" (9): no candidate fits: Q122551250 Frenchmens Estates (undated and little known (0 sitelinks): a namesake)
+        c1204-p28: “The [Frenchmen] had caught some unhappy peasants in Moscow, …
+  "Syndicalism" (9): no candidate fits: Q139772376 Syndicalism in France (undated and little known (0 sitelinks): a namesake)
+        c3001-p13: …the extension of Socialism, and above all of [Syndicalism], the modern forms of democratic ideas.
+  "Catholics" (6): no candidate fits: Q1736306 Catholics (dated 1972, after 1912)
+        c1102-p36: … did not differ on any but accessory points. [Catholics] and Protestants adored exactly the same God,…
+  "Unhappily" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c2102-p30: [Unhappily], the nobility and the clergy were too strong…
+  "April" (5): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1912); Q2858967 April (first dated 1996, after 1912)
+        c2204-p31: …he Committee of Public Safety, instituted in [April], 1793, and composed of nine members. Directe…
+  "Frenchman" (5): no candidate fits: Q21890950 Frenchman (undated and little known (1 sitelinks): a namesake); Q3087497 Frenchman Bay (undated and little known (5 sitelinks): a namesake); Q77503469 Frenchman (undated and little known (0 sitelinks): a namesake)
+        c1104-p13: “While the [Frenchman],” writes M. A. Sorel, “despised his governme…
+  "Japanese" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c1201-p31: …ht have added that the intense hatred of the [Japanese] for the Russians, who had so humiliated them…
+  "June" (5): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c1104-p50: The “Day” of [June] the 20th: “The king dismissed the Girondist …
+  "Consul" (4): no candidate fits: Q372690 consulate general (undated and little known (10 sitelinks): a namesake)
+        c2302-p11: …ssessed a consultative voice only. The first [Consul], Bonaparte, was therefore sole master of Fra…
+  "Dantonists" (4): Wikidata has no item of that name
+        c1201-p20: …heir enemies, men persecuted the Girondists, [Dantonists], Hebertists, Robespierrists, &c.
+  "Jacobinism" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c1101-p26: …reason. Buddhism, Islamism, the Reformation, [Jacobinism], Socialism, &c., seem very different forms o…
+  "July" (4): no candidate fits: Q16183076 July (first dated 1980, after 1912)
+        c2201-p29: …annon from the Invalides, and on the 14th of [July] the armed bands marched upon the Bastille. T…
+  "Revolutionary Assemblies" (4): Wikidata has no item of that name
+        c1205-p01: …. Psychological Characteristics of the great [Revolutionary Assemblies].
+  "Revolutionary Tribunals" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c2205-p14: 2. The [Revolutionary Tribunals].
+  "Bonapartists" (3): no candidate fits: Q35184828 Bonapartists (undated and little known (3 sitelinks): a namesake)
+        c2303-p15: …nly have the royalists, revolutionaries, and [Bonapartists] always been mortally opposed to one another,…
+  "December" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c2205-p33: In the course of Carrier’s trial (Moniteur, [December] 30, 1794) it was proved that he “had given o…
+  "First Consul" (3): no candidate fits: Q55025874 First Consul of Milan (undated and little known (0 sitelinks): a namesake)
+        c2302-p18: …ntended solely to fortify his own power, the [First Consul] had no illusion that it would serve to resto…
+  "Germans" (3): no candidate fits: Q2429732 Germansweek (undated and little known (11 sitelinks): a namesake); Q779169 Germans Abroad (undated and little known (3 sitelinks): a namesake); Q265891 Germansen River (undated and little known (5 sitelinks): a namesake)
+        c1201-p30: …ve been without the hatred which we bore the [Germans]?”
+  "Moloch" (3): no candidate fits: Q1150472 Moloch (undated and little known (3 sitelinks): a namesake)
+        c1102-p61: … many theologians and orators in the time of [Moloch], to prove the utility of human sacrifices, a…
+  "National Guards" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c2201-p49: …ties were instituted, protected by the local [National Guards]. Those of neighbouring towns commenced to ma…
+  "Ordinances" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c1104-p40: …want. It overthrew Charles X. because of his [Ordinances] without having any idea of the contents of t…
+  "Regarding" (3): no candidate fits: Q22100530 That Time I Got Reincarnated as a Slime (first dated 2014, after 1912); Q142686133 Regarding Muslims: From Slavery to Postapartheid. By Gabeba Baderoon. Johannesburg: Wits University Press, 2014. (dated 2016, after 1912)
+        c2102-p13: [Regarding] the division of the classes as one of its so…
+  "Russians" (3): no candidate fits: Q19216930 Russians (first dated 1923, after 1912)
+        c1201-p31: …t the intense hatred of the Japanese for the [Russians], who had so humiliated them, might be classe…
+  "Spanish" (3): no candidate fits: Q10859 Spanish Civil War (first dated 1936, after 1912); Q478249 Spanish River (undated and little known (10 sitelinks): a namesake); Q41705771 Spanish Biographical Dictionary (dated 2011, after 1912)
+        c1101-p34: …vement may overthrow a government—and in the [Spanish] republics the Government is hardly ever dest…
+  "Supreme Being" (3): no candidate fits: Q127790188 Ainz Ooal Gown (undated and little known (0 sitelinks): a namesake)
+        c1202-p13: …ty, assured his hearers in a speech that the [Supreme Being] had “decreed the Republic since the beginnin…
+  "Syndicalist" (3): no candidate fits: Q3121556 Syndicalist Party (first dated 1932, after 1912); Q86219633 Antonio Díaz García (first dated 1925, after 1912); Q7662306 Syndicalist Popular Party (first dated 1945, after 1912)
+        c3003-p14: …pment of the working-class engendered by the [Syndicalist] or Trades Union movement.
+  "Asiatics" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c3003-p08: …the increasing economic struggle between the [Asiatics], whose needs are small, and who can therefor…
+  "Assemblies of the Revolution" (2): Wikidata has no item of that name
+        c2204-p21: According to a characteristic common to the [Assemblies of the Revolution], that of yielding to threats and always doin…
+  "Constitutions" (2): no candidate fits: Q3875285 Constitutions (undated and little known (4 sitelinks): a namesake); Q139703271 Constitutions in a Nonconstitutional World: Arab Basic Laws and the Prospects for Accountable Government (undated and little known (0 sitelinks): a namesake)
+        c2201-p44: …e assemblies was to make, unmake, and remake [Constitutions]. The theorists attributed to them then, as t…
+  "Decade" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c2301-p32: “Between the decks of the [Decade] and the Bayonnaise,” says Taine, “the misera…
+  "Draconian" (2): no candidate fits: Q55932801 Draconian (first dated 1988, after 1912)
+        c2204-p47: …e guillotine into the provinces, despite its [Draconian] laws, the Convention had to struggle perpetu…
+  "Europeans" (2): no candidate fits: Q1276239 Europeans United for Democracy (first dated 2005, after 1912); Q110723730 Europeans Throughout The World (first dated 1984, after 1912)
+        c3003-p08: …actured articles at very low prices, and the [Europeans], whose needs are many. For twenty-five years…
+  "German" (2): no candidate fits: Q16957 East Germany (first dated 1949, after 1912); Q183 Germany (first dated 1949, after 1912); Q189266 Eastern Front (first dated 1941, after 1912)
+        c1102-p13: …t that the clergy had no need of wealth, the [German] lords found many merits in a faith which ena…
+  "Heirs" (2): no candidate fits: Q22080828 Heirs Holdings (first dated 2010, after 1912)
+        c2303-p21: …t causes, they have no virtue in themselves. [Heirs] to the great revolutionary illusion, they do…
+  "Historians of the Revolution" (2): Wikidata has no item of that name
+        c2101-p01: 1. The [Historians of the Revolution].
+  "Mohammedans" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c1103-p38: …religious passions are so intense, and whose [Mohammedans], although in the minority, legitimately clai…
+  "November" (2): no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)
+        c2201-p46: …eatened, the Assembly decreed, on the 2nd of [November], 1789, the confiscation of the goods of the …
+  "Parisians" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c2201-p37: …ittle Bastilles, and in order to imitate the [Parisians] who had destroyed theirs the peasants began …
+  "Prussians" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c2206-p12: Although 300 French and 200 [Prussians] only were killed in this battle, it had very…
+  "Religious Revolutions" (2): Wikidata has no item of that name
+        c1102-p01: 1. The importance of the study of [Religious Revolutions] in respect of the comprehension of the great…
+  "Revolutionary Movements" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c1204-p33: 4. The Role of the Leader in [Revolutionary Movements].
+  "Revue" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c2101-n47: …iew of one of my books which appeared in the [Revue] philosophique and was inspired by the editor…
+  "Robespierrists" (2): Wikidata has no item of that name
+        c1201-p20: …uted the Girondists, Dantonists, Hebertists, [Robespierrists], &c.
+  "Socialist" (2): no candidate fits: Q881 Vietnam (first dated 1976, after 1912); Q16957 East Germany (first dated 1949, after 1912); Q83286 Socialist Federal Republic of Yugoslavia (first dated 1946, after 1912)
+        c1204-p41: …le, was the popular rising provoked by a few [Socialist] leaders amidst the Parisian populace on the …
+  "Swiss Guards" (2): Wikidata has no item of that name
+        c2202-p04: …ut up in the Tuileries, defended only by his [Swiss Guards], the timid sovereign was drifting among cont…
+  "Time of Revolution" (2): Wikidata has no item of that name
+        c1201-p13: 2. Elements of Character Predominant in [Time of Revolution].
+  "Vendeeans" (2): Wikidata has no item of that name
+        c2206-p27: … in their minds. For this reason Bretons and [Vendeeans], whose religious and monarchical sentiments …

@@ -91,8 +91,8 @@ test('the name: no page, script or document a reader or a program sees still cal
 // The papers carried under an open licence (content order step 8c, 18 December 2026): on the Papers shelf. The
 // articles (step 8d, the same day): on the Articles shelf. The works of the United States Government of step 8d are on Books.
 const PAPERS = ['in-defence-of-new-wars', 'regimes-of-the-world', 'global-polycrisis'];
-const ARTICLES = ['person-sitting-in-darkness'];
-const ON_BOOKS = 37;
+const ARTICLES = ['person-sitting-in-darkness', 'white-mans-burden'];
+const ON_BOOKS = 40;
 const shelfOfSlug = slug => (PAPERS.includes(slug) ? 'papers' : ARTICLES.includes(slug) ? 'articles' : 'books');
 test('shelf-on-every-row: every index row and book file stands on a shelf of the table, the row\'s the book\'s; all on Books today but the papers and the articles', () => {
   assert.equal(INDEX.books.length, ON_BOOKS + PAPERS.length + ARTICLES.length);
@@ -190,6 +190,9 @@ test('marks-context-same-words (c): the popover\'s lines from a made-up row, the
     ['influence-of-sea-power-upon-history', 'applies-none'],
     ['treaty-of-versailles', 'applies-none'],
     ['fourteen-points-address', 'applies-none'],
+    ['ten-days-that-shook-the-world', 'applies-none'],
+    ['servile-state', 'applies-none'],
+    ['psychology-of-revolution', 'applies-none'],
     ['long-telegram', 'applies-none'],
     ['four-freedoms', 'applies-none'],
     ['truman-doctrine', 'applies-none'],
@@ -197,6 +200,7 @@ test('marks-context-same-words (c): the popover\'s lines from a made-up row, the
     ['nsc-68', 'applies-none'],
     ['eisenhower-farewell', 'applies-none'],
     ['person-sitting-in-darkness', 'applies-none'],
+    ['white-mans-burden', 'applies-none'],
     ['in-defence-of-new-wars', 'applies-none'],
     ['regimes-of-the-world', 'applies-none'],
     ['global-polycrisis', 'applies-none'],
@@ -291,8 +295,8 @@ async function done(o) {
 }
 
 // Three shelves since 18 December 2026 (Books, Articles and Papers, content order steps 8c and 8d): the shelf control is
-// shown, and the Articles shelf holds its one text, Twain's article.
-test('page: three shelves today, Books, Articles and Papers, behind the shelf control, the page named for the shelf of the text open; choosing Articles opens its one text, and a made-up "antiquity" row offers a fourth shelf', PAGE, async () => {
+// shown, and the Articles shelf holds its two texts, Twain's article first and Kipling's poem.
+test('page: three shelves today, Books, Articles and Papers, behind the shelf control, the page named for the shelf of the text open; choosing Articles opens its first text, and a made-up "antiquity" row offers a fourth shelf', PAGE, async () => {
   const browser = await launch({ args: ['--mute-audio'] });
   const cap = s => s[0].toUpperCase() + s.slice(1);
   try {
@@ -312,7 +316,7 @@ test('page: three shelves today, Books, Articles and Papers, behind the shelf co
     assert.match(pap.meta, /^3 papers on the shelf/);
     assert.match(pap.meta, /open licence \(CC BY\)/);
     assert.match(pap.title, /· Augmented Papers · Bibliotheca · VM$/);
-    // the Articles shelf: its one text
+    // the Articles shelf: its two texts, Twain's first
     await o.page.selectOption('#shelf-kind', 'articles');
     await o.page.waitForFunction(() => document.querySelector('h1').textContent === 'Augmented Articles' && document.querySelector('#book-title').textContent === 'To the Person Sitting in Darkness');
     const art = await o.page.evaluate(() => ({ hash: location.hash, label: document.querySelector('#shelf-label').textContent, options: [...document.querySelectorAll('#shelf option')].map(x => x.value),
@@ -320,7 +324,7 @@ test('page: three shelves today, Books, Articles and Papers, behind the shelf co
     assert.match(art.hash, /book=person-sitting-in-darkness/);
     assert.deepEqual([art.label, art.options, art.line], ['Article', ARTICLES, M.shelfById('articles').line]);
     assert.match(art.title, /· Augmented Articles · Bibliotheca · VM$/);
-    assert.match(art.meta, /^1 article on the shelf/);
+    assert.match(art.meta, /^2 articles on the shelf/);
     assert.ok(!/Rights/.test(art.meta), 'the rights clause is Books\' own finding: the article\'s rights are on its own page');
     // and back by the address: a text on Books gives the page Books' name again
     await o.page.evaluate(() => { location.hash = '#book=on-war'; });

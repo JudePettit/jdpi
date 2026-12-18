@@ -1,0 +1,46 @@
+{
+ "slug": "white-mans-burden",
+ "built": "2026-12-18",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "mcclures-february-1899",
+   "place": "front",
+   "file": "File:Original publication of The White Man’s Burden.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Original_publication_of_The_White_Man%E2%80%99s_Burden.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Original_publication_of_The_White_Man%E2%80%99s_Burden.jpg/500px-Original_publication_of_The_White_Man%E2%80%99s_Burden.jpg",
+   "width": 500,
+   "height": 353,
+   "title": "Original publication of The White Man’s Burden",
+   "author": "Rudyard Kipling",
+   "date": "1899-02",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Rudyard Kipling",
+     "year": 1936,
+     "source": "https://www.wikidata.org/wiki/Q34743"
+    }
+   ],
+   "bytes": 51299,
+   "read": "2026-12-18",
+   "alt": "The poem as McClure’s Magazine first printed it, February 1899 (vol. XII, no. 4): its seven stanzas over two pages",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     25,
+     40,
+     1.08
+    ],
+    "to": [
+     70,
+     30,
+     1.14
+    ],
+    "seconds": 26
+   }
+  }
+ ]
+}

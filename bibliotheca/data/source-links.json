@@ -3766,6 +3766,232 @@
    "entry": true
   },
   {
+   "work": "ten-days-that-shook-the-world",
+   "wq": "Q30925",
+   "part": null,
+   "subject": {
+    "q": "Q310800",
+    "label": "John Reed",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The book is Reed’s own account, in his own voice, of what he saw in Petrograd and Moscow in the autumn of 1917, which his preface calls a history of what he himself saw.",
+   "source": [
+    {
+     "book": "ten-days-that-shook-the-world",
+     "ch": 0
+    }
+   ],
+   "confidence": "high",
+   "why": "His own book, the record of his own days in the revolution.",
+   "judged": "2026-12-18",
+   "entry": true
+  },
+  {
+   "work": "ten-days-that-shook-the-world",
+   "wq": "Q30925",
+   "part": null,
+   "subject": {
+    "q": "Q42976",
+    "label": "October Revolution",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "WIT",
+   "flags": [],
+   "evidence": "The author tells the taking of the Winter Palace and the Second Congress of Soviets at Smolny as he saw them, being there himself (chapters 4 and 5); Wikidata dates the revolution to 1917, within his life.",
+   "source": [
+    {
+     "book": "ten-days-that-shook-the-world",
+     "ch": 4
+    },
+    {
+     "book": "ten-days-that-shook-the-world",
+     "ch": 5
+    },
+    {
+     "wd": "Q310800",
+     "p": "P569"
+    },
+    {
+     "wd": "Q310800",
+     "p": "P570"
+    },
+    {
+     "wd": "Q42976",
+     "p": "P580"
+    },
+    {
+     "wd": "Q42976",
+     "p": "P582"
+    }
+   ],
+   "dates": {
+    "born": [
+     1887,
+     "Q310800",
+     "P569"
+    ],
+    "died": [
+     1920,
+     "Q310800",
+     "P570"
+    ],
+    "start": [
+     1917,
+     "Q42976",
+     "P580"
+    ],
+    "end": [
+     1917,
+     "Q42976",
+     "P582"
+    ],
+    "written": [
+     1919,
+     "shelf"
+    ]
+   },
+   "confidence": "high",
+   "why": "The book is the story of the Bolsheviks’ taking of power in November 1917.",
+   "judged": "2026-12-18",
+   "entry": true
+  },
+  {
+   "work": "servile-state",
+   "wq": "Q7763395",
+   "part": null,
+   "subject": {
+    "q": "Q333106",
+    "label": "Hilaire Belloc",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The book is Belloc’s own argument, in his own voice: his Introduction says it is written to maintain and prove the thesis it states.",
+   "source": [
+    {
+     "book": "servile-state",
+     "ch": 0
+    }
+   ],
+   "confidence": "high",
+   "why": "His own book, setting out his thesis that industrial society tends towards the Servile State.",
+   "judged": "2026-12-18",
+   "entry": false
+  },
+  {
+   "work": "servile-state",
+   "wq": "Q7763395",
+   "part": null,
+   "subject": {
+    "q": "Q6206",
+    "label": "capitalism",
+    "kind": "idea"
+   },
+   "tag": "secondary",
+   "basis": "OUTSIDE",
+   "flags": [],
+   "evidence": "Section One defines the Capitalist State, Sections Four and Five give a history of how England became Capitalist and argue that the Capitalist State grows unstable as it grows perfect; the author writes as its analyst and critic, not its exponent.",
+   "source": [
+    {
+     "book": "servile-state",
+     "ch": 1
+    },
+    {
+     "book": "servile-state",
+     "ch": 4
+    },
+    {
+     "book": "servile-state",
+     "ch": 5
+    }
+   ],
+   "confidence": "medium",
+   "why": "The book is an analysis of the Capitalist State and of what it is turning into.",
+   "judged": "2026-12-18",
+   "entry": true
+  },
+  {
+   "work": "psychology-of-revolution",
+   "wq": "Q20417066",
+   "part": null,
+   "subject": {
+    "q": "Q294572",
+    "label": "Gustave Le Bon",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The book is Le Bon’s own study, in his own voice: its introduction sets out his purpose of revising the history of the Revolution by the psychology he had applied to crowds, and its conclusions are his own judgments.",
+   "source": [
+    {
+     "book": "psychology-of-revolution",
+     "ch": 0
+    },
+    {
+     "book": "psychology-of-revolution",
+     "ch": 4000
+    }
+   ],
+   "confidence": "high",
+   "why": "His own book, the statement of his own theory of revolutions.",
+   "judged": "2026-12-18",
+   "entry": true
+  },
+  {
+   "work": "psychology-of-revolution",
+   "wq": "Q20417066",
+   "part": null,
+   "subject": {
+    "q": "Q6534",
+    "label": "French Revolution",
+    "kind": "happening"
+   },
+   "tag": "secondary",
+   "basis": "BORNAFTER",
+   "flags": [],
+   "evidence": "Wikidata gives the author’s birth as 1841, after 1799, the end that Wikidata gives for the revolution.",
+   "source": [
+    {
+     "wd": "Q294572",
+     "p": "P569"
+    },
+    {
+     "wd": "Q6534",
+     "p": "P582"
+    },
+    {
+     "book": "psychology-of-revolution",
+     "ch": 2101
+    },
+    {
+     "book": "psychology-of-revolution",
+     "ch": 2201
+    }
+   ],
+   "dates": {
+    "born": [
+     1841,
+     "Q294572",
+     "P569"
+    ],
+    "end": [
+     1799,
+     "Q6534",
+     "P582"
+    ]
+   },
+   "confidence": "high",
+   "why": "The second part of the book is a history of the French Revolution, from its origins and the Constituent Assembly to the Directory and the Consulate, written from the historians he cites.",
+   "judged": "2026-12-18",
+   "entry": true
+  },
+  {
    "work": "long-telegram",
    "wq": "Q4162638",
    "part": null,
@@ -4166,6 +4392,30 @@
    "why": "His own satire on the wars and the missionary indemnities of 1900.",
    "judged": "2026-12-18",
    "entry": true
+  },
+  {
+   "work": "white-mans-burden",
+   "wq": "Q908734",
+   "part": null,
+   "subject": {
+    "q": "Q34743",
+    "label": "Rudyard Kipling",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The poem is Kipling’s own, printed under his name in The Five Nations of 1903, as McClure’s Magazine had printed it in February 1899.",
+   "source": [
+    {
+     "book": "white-mans-burden",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own poem, his call to take up the burden of empire.",
+   "judged": "2026-12-18",
+   "entry": false
   },
   {
    "work": "in-defence-of-new-wars",

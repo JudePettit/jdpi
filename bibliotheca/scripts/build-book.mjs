@@ -159,8 +159,12 @@ export const bookText = (entry, raw) => (entry.scan || entry.wikisource || entry
      end       the first line after the book (a glossary, an index, "THE END"); nothing from it on is kept
      part      { heading, label: 'Book', title: 'line' | 'block' | 'none', count }: the books a work is divided into;
                heading is a regexp for the line that opens one, its first group the numeral, its second (with 'line')
-               the title; 'block' takes the title from the rest of the heading's lines
-     chapter   { heading, title: 'line' | 'block' | 'next', within, continued, first, count, case }: heading as above;
+               the title; 'block' takes the title from the rest of the heading's lines, 'next' from the next block
+     whole     { heading, label: 'Part', title: 'next' }: a division above the parts (step 8e, 18 December 2026: Le Bon's
+               Psychology of Revolution, three Parts of Books of chapters): a part inside it is numbered whole × 10 + its
+               own number ("Part II, Book III" is 23, so its Chapter I is 2301) and its heading names both; a whole
+               with no parts of its own (Le Bon's Part III) is its chapters' part, numbered whole × 10 (30, Chapter I 3001)
+     chapter  { heading, title: 'line' | 'block' | 'next', within, continued, first, count, case }: heading as above;
                'next' takes the title from the next block (Thucydides, and Gibbon's long titles after the short ones), and with
                titleMore, a regexp, the block after it too when its first line matches (The Federalist's "(Other
                Defects of the Present Confederation)" under "The Same Subject Continued");
@@ -229,7 +233,19 @@ export const bookText = (entry, raw) => (entry.scan || entry.wikisource || entry
 const pad = n => String(n).padStart(2, '0');
 const PREFIX = { para: 'p', note: 'n', verse: 'v' };
 const indentOf = l => l.match(/^ */)[0].length;
-const numeral = (s, numbering = 'roman') => (numbering === 'arabic' ? +s : roman(String(s).toUpperCase()));
+// numbering 'words': a heading that numbers in words ("Section One", Belloc's Servile State), One to Twenty; the chapter's
+// heading gives the number in Roman numerals, as the book's own contents list does ("Section I"), and as the reader's
+// contents line counts numbered pieces (bibliotheca/neo/app.js, contentsLine).
+const ROMANS = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX'];
+const WORDS =['one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen',
+  'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty'];
+const numeral = (s, numbering = 'roman') => {
+  if (numbering === 'arabic') return +s;
+  if (numbering !== 'words') return roman(String(s).toUpperCase());
+  const n = WORDS.indexOf(String(s).toLowerCase()) + 1;
+  if (!n) throw new Error(`"${s}" is not a number in words from one to twenty`);
+  return n;
+};
 const ROMAN = /^(?=[MDCLXVI])M*(C[MD]|D?C{0,3})(X[CL]|L?X{0,3})(I[XV]|V?I{0,3})$/;
 
 // caseCounts (how often each word stands capitalised and in lower case in mid-sentence) lives in text.mjs, since the
@@ -402,7 +418,7 @@ export function splitWork(text, layout, stats = { notes: 0, unmarked: [] }) {
   if (layout.notesFrom && endOf < 0) throw new Error('the layout\'s `notesFrom` line was not found: the source file has changed shape');
   const bl = blocks(endOf < 0 ? lines : lines.slice(0, endOf));
   const bookNotes = endOf < 0 ? null : listedNotes(blocks(lines.slice(endOf + 1)));
-  const C = layout.chapter, P = layout.part, margin = layout.indent || 0;
+  const C = layout.chapter, P = layout.part, W = layout.whole, margin = layout.indent || 0;
   const counts = caseCounts(bl.map(joined));
   const titleOf = (s, mode) => {
     // A note's mark on a title goes with it (its note opens the chapter): Clausewitz's "(*)", Gibbon's trailing "101".
@@ -411,7 +427,7 @@ export function splitWork(text, layout, stats = { notes: 0, unmarked: [] }) {
     return (inCapitals(t) || mode === 'text') ? titleCase(t, counts, layout) : t.replace(/\s*—\s*/g, '—').replace(/\.$/, '');
   };
   const chapters = [];
-  let part = null, ch = null, numbered = false;
+  let division = null, part = null, ch = null, numbered = false;
   const endNotes = []; // notes 'end': what their lists give, set in place after the last block
   let listing = false;
   let opener = ''; // the block being read: a heading with a note's mark ("INTRODUCTION TO THE FIRST PUBLICATION[1]")
@@ -429,12 +445,22 @@ export function splitWork(text, layout, stats = { notes: 0, unmarked: [] }) {
     if ((layout.drop || []).some(re => re.test(whole))) continue;
     opener = whole;
     if (layout.notes === 'end' && /^FOOTNOTES?:$/.test(whole)) { listing = true; continue; }
+    // A division above the parts (layout `whole`, held as `division`: Le Bon's three Parts, each of Books), which the parts
+    // below it are numbered within.
+    const wm = W && line.match(W.heading);
+    if (wm) {
+      const title = W.title === 'next' ? titleOf(joined(bl[++k] || { lines: [''] })) : '';
+      division = { n: numeral(wm[1], W.numbering), heading: `${W.label} ${wm[1].toUpperCase()}`, ...(title ? { title } : {}) };
+      part = null; ch = null;
+      continue;
+    }
     // A part (a book of the work).
     const pm = P && line.match(P.heading);
     if (pm) {
       const n = numeral(pm[1], P.numbering);
-      const title = P.title === 'line' ? titleOf(pm[2] || '') : P.title === 'block' ? titleOf(b.lines.slice(1).join(' ')) : '';
-      part = { n, heading: `${P.label} ${pm[1].toUpperCase()}`, ...(title ? { title } : {}) };
+      const title = P.title === 'line' ? titleOf(pm[2] || '') : P.title === 'block' ? titleOf(b.lines.slice(1).join(' ')) : P.title === 'next' ? titleOf(joined(bl[++k] || { lines: [''] })) : '';
+      part = division ? { n: division.n * 10 + n, heading: `${division.heading}, ${P.label} ${pm[1].toUpperCase()}`, ...(title ? { title } : {}) }
+        : { n, heading: `${P.label} ${pm[1].toUpperCase()}`, ...(title ? { title } : {}) };
       ch = null;
       continue;
     }
@@ -447,6 +473,8 @@ export function splitWork(text, layout, stats = { notes: 0, unmarked: [] }) {
         if (!ch || ch.num !== num) throw new Error(`"${whole.slice(0, 70)}" (line ${b.at + 1}) continues chapter ${num}, but chapter ${ch?.num ?? 'none'} is open`);
         continue;
       }
+      // (a `whole` division with no parts of its own: its chapters are numbered within it, as part whole.n × 10)
+      if (C.within && !part && division) part = { n: division.n * 10, heading: division.heading, ...(division.title ? { title: division.title } : {}) };
       if (C.within && !part) throw new Error(`chapter ${cm[1]} (line ${b.at + 1}) comes before any ${P?.label || 'part'}`);
       let title;
       if (C.titles) title = C.titles[num];
@@ -458,7 +486,7 @@ export function splitWork(text, layout, stats = { notes: 0, unmarked: [] }) {
       else if (C.title === 'line') title = titleOf([cm[2] || '', ...b.lines.slice(1)].join(' '), C.case);
       else title = titleOf(b.lines.slice(1).join(' '), C.case);
       const n = C.within ? part.n * 100 + num : (C.base || 0) + num;
-      const label = `${C.label || 'Chapter'} ${cm[1].toUpperCase()}`;
+      const label = `${C.label || 'Chapter'} ${C.numbering === 'words' ? ROMANS[num - 1] : cm[1].toUpperCase()}`;
       listing = false;
       open({ n, num, heading: part ? `${part.heading}, ${label}` : label, title, ...(part ? { part: { ...part } } : {}) });
       if (C.keep) ch.ps.push({ kind: 'para', text: normalise(whole) });

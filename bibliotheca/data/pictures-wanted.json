@@ -774,9 +774,36 @@
           "died": [{ "name": "John Singer Sargent", "year": 1925, "source": "https://www.wikidata.org/wiki/Q155626" }],
           "motion": { "kind": "pan", "from": [50, 30, 1.04], "to": [50, 22, 1.14], "seconds": 22 } }
       ]
+    },
+    "ten-days-that-shook-the-world": {
+      "pictures": [
+        { "id": "council-of-the-republic", "place": "front", "file": "File:Ten Days that Shook the World - Council of the Russian Republic.jpg", "basis": "pd-art",
+          "alt": "The Council of the Russian Republic in session in the Marinsky Palace, Martov speaking and Avksentiev in the chair, a photograph the book prints (1919)",
+          "died": [{ "name": "John Reed", "year": 1920, "source": "https://www.wikidata.org/wiki/Q310800" }],
+          "motion": { "kind": "pan", "from": [40, 50, 1.04], "to": [60, 50, 1.14], "seconds": 22 } }
+      ]
+    },
+    "white-mans-burden": {
+      "pictures": [
+        { "id": "mcclures-february-1899", "place": "front", "file": "File:Original publication of The White Man’s Burden.jpg", "basis": "pd-art",
+          "alt": "The poem as McClure’s Magazine first printed it, February 1899 (vol. XII, no. 4): its seven stanzas over two pages",
+          "died": [{ "name": "Rudyard Kipling", "year": 1936, "source": "https://www.wikidata.org/wiki/Q34743" }],
+          "motion": { "kind": "pan", "from": [25, 40, 1.08], "to": [70, 30, 1.14], "seconds": 26 } }
+      ]
+    },
+    "servile-state": {
+      "pictures": [
+        { "id": "servile-state-title-1912", "place": "front", "file": "File:The servile state (IA servilestate00belliala).pdf", "leaf": 3, "basis": "pd-art",
+          "alt": "Title page of The Servile State by Hilaire Belloc, with its motto, T. N. Foulis, London and Edinburgh, 1912",
+          "died": [{ "name": "Belloc, Hilaire", "year": 1953, "source": "https://www.wikidata.org/wiki/Q333106" }],
+          "motion": { "kind": "pan", "from": [50, 15, 1.04], "to": [50, 40, 1.12], "seconds": 24 } }
+      ]
     }
   },
   "refused": [
+    { "book": "servile-state", "for": "the front (the first edition's cover)", "file": "File:Servilestate.jpg", "read": "2026-12-18", "why": "no 500 px thumbnail: the original is 463 px wide (the 1912 title page is taken from a scan of the book instead)" },
+    { "book": "psychology-of-revolution", "for": "the front (the French original's title page)", "file": "File:Le Bon - La Révolution française et La Psychologie des Révolutions.djvu", "read": "2026-12-18", "why": "a later reprint by les Amis de Gustave Le Bon, of a year the file page does not give, with a portrait signed J. Bracquemond on its third page: not the edition of 1912 or of Miall's translation, and no artist with a year of death" },
+    { "book": "ten-days-that-shook-the-world", "for": "the front (the book's cover)", "file": "File:Ten Days That Shook The World Cover.jpg", "read": "2026-12-18", "why": "no 500 px thumbnail: the original is 300 px wide, and the file page names no author" },
     { "book": "person-sitting-in-darkness", "for": "the front (the flag the article proposes for the Philippine Province)", "file": "File:Mark Twain's proposed flag for the American-controlled Philippines (1901).svg", "read": "2026-12-18", "why": "a drawing made by a Commons contributor on 13 October 2024 from the article's words (CC0), and its variants: not a picture of the work as printed, nor of its day; Commons has no file of the North American Review's printing" },
     { "book": "eisenhower-farewell", "for": "the front (the reading copy)", "file": "File:Eisenhower Farewell Address reading copy.djvu", "read": "2026-12-18", "why": "its author is Eisenhower, who died in 1969: after 1955" },
     { "book": "eisenhower-farewell", "for": "the front (Eisenhower giving the address)", "file": "File:Farewell address by President Dwight D. Eisenhower, 01-17-1961 (5285428635).jpg", "read": "2026-12-18", "why": "the author given is the U.S. National Archives, and the original is 500 px wide: no artist with a year of death, no 500 px thumbnail" },

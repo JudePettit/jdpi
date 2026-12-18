@@ -141,7 +141,9 @@ describe('narrate: the units', () => {
   test('read at 1.5×, no minute of any chapter starts more than 20 units (Azure\'s free tier allows the site 20 requests a minute)', () => {
     // Proudhon's Chapter II ends in a page of one-line paragraphs (c02-p162 to p184), each a unit of its own: 23 in a
     // minute at 1.5×. Past 20 the online voice answers busy and the device voice reads on. Known, and held to 23 here.
-    const KNOWN_OVER = { 'what-is-property 2': 23 };
+    // Reed's Chapter IX prints soldiers' names and four lines of verse, each a one-line paragraph (c09-p30 to p45): 22 in
+    // a minute. Held the same way.
+    const KNOWN_OVER = { 'what-is-property 2': 23, 'ten-days-that-shook-the-world 9': 22 };
     for (const b of BOOKS) for (const c of b.chapters) {
       let worst = 0;
       const starts = [];
@@ -586,12 +588,16 @@ describe('Screens only: pictures and screens in turn', () => {
       'nsc-68': 'a work of the United States Government with no picture yet',
       'eisenhower-farewell': 'a work of the United States Government with no picture yet',
       // (the Articles shelf's first text, 18 December 2026: no picture, bibliotheca-pictures.test.mjs, NO_FRONT_PICTURE_YET)
-      'person-sitting-in-darkness': 'an article with no picture yet' };
+      'person-sitting-in-darkness': 'an article with no picture yet',
+      // (Le Bon's Psychology of Revolution, 18 December 2026: no picture, bibliotheca-pictures.test.mjs, NO_FRONT_PICTURE_YET)
+      'psychology-of-revolution': 'a book with no picture yet' };
     for (const slug of Object.keys(NO_PICTURES_YET)) assert.ok(!P.books[slug] && !existsSync(join(ROOT, `bibliotheca/data/pictures/${slug}.json`)), `${slug} now has pictures: take it out of NO_PICTURES_YET`);
     const STILLS_ONLY = { 'diocletian-edict': 'Kino scenes for translated books are not made in step 4', 'suwar-al-kawakib-columbia-ms-or-442': 'Kino scenes for translated books are not made in step 4', 'xunzi-four-chapters': 'Kino scenes for translated books are not made in step 4', 'salt-and-iron-1': 'Kino scenes for translated books are not made in step 4',
       'on-liberty': 'no Kino film has its scenes yet', 'economic-consequences-of-the-peace': 'no Kino film has its scenes yet', 'what-is-property': 'no Kino film has its scenes yet',
       'reflections-on-the-revolution-in-france': 'no Kino film has its scenes yet', 'the-federalist': 'no Kino film has its scenes yet', 'reflections-on-violence': 'no Kino film has its scenes yet',
-      'influence-of-sea-power-upon-history': 'no Kino film has its scenes yet', 'treaty-of-versailles': 'no Kino film has its scenes yet', 'fourteen-points-address': 'no Kino film has its scenes yet' };
+      'influence-of-sea-power-upon-history': 'no Kino film has its scenes yet', 'treaty-of-versailles': 'no Kino film has its scenes yet', 'fourteen-points-address': 'no Kino film has its scenes yet',
+      'ten-days-that-shook-the-world': 'no Kino film has its scenes yet', 'white-mans-burden': 'no Kino film has its scenes yet',
+      'servile-state': 'no Kino film has its scenes yet' };
     for (const slug of Object.keys(STILLS_ONLY)) {
       assert.ok(!P.books[slug], `${slug} now has Kino scenes: take it out of STILLS_ONLY`);
       const stills = read(`bibliotheca/data/pictures/${slug}.json`), b = BOOKS.find(x => x.slug === slug);

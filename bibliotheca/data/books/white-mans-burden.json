@@ -1,0 +1,31 @@
+{
+ "slug": "white-mans-burden",
+ "title": "The White Man’s Burden",
+ "shelf": "articles",
+ "author": {"name":"Rudyard Kipling","qid":"Q34743","born":1865,"died":1936},
+ "translator": null,
+ "work": {"qid":"Q908734","written":1899,"published":1899},
+ "era": [1899,1899],
+ "edition": {"source":"Wikisource","id":"The Five Nations.djvu","url":"https://en.wikisource.org/wiki/The_Five_Nations%2FThe_White_Man's_Burden","published":1903,"licence":"English Wikisource, The Five Nations/The White Man’s Burden, typed from a scan of The Five Nations (New York: Doubleday, Page & Co., 1903), pp. 79–81, each page marked there as validated (Page revisions 8351345, 8351308 and 8351309). The poem is in the public domain; Wikisource and its contributors, whose own additions are under CC BY-SA 4.0, are credited for the typing. The headers, page numbers and links of their pages have been removed."},
+ "rights": {"us":"pd","uk":"pd","basis":"Rudyard Kipling died on 18 January 1936 (Wikidata Q34743, date of death, read 18 December 2026; Wikisource, Author:Rudyard Kipling, gives 1865–1936), so the term in Ireland and the UK (life plus 70 years: Copyright and Related Rights Act 2000, s.24; CDPA s.12) ended on 31 December 2006. The poem was first published in February 1899 and the text here is that of The Five Nations (1903), and every work published before 1931 is in the public domain in the United States. The edition carries no one else’s words.","checked":"2026-12-18","eu":"pd","euBasis":{"rule":"life plus 70 years, from 1 January of the year after the death (Directive 2006/116/EC, articles 1 and 8; Ireland, Copyright and Related Rights Act 2000, s.24)","deaths":[{"name":"Rudyard Kipling","role":"author","died":1936,"source":"Wikidata Q34743, date of death (P570) 1936, read 18 December 2026 (18 January 1936); Wikisource, Author:Rudyard Kipling, gives 1865–1936, read the same day"}],"checked":"2026-12-18"}},
+ "positionNone": "applies-none",
+ "generated": "2026-12-18T17:46:18.179Z",
+ "entities": [],
+ "chapters": [
+  {
+   "n": 1,
+   "heading": "The White Man’s Burden",
+   "title": "The White Man’s Burden",
+   "words": 298,
+   "paragraphs": [
+    {"id":"c01-v01","kind":"verse","text":"Take up the White Man’s burden—\nSend forth the best ye breed—\nGo bind your sons to exile\nTo serve your captives’ need;\nTo wait in heavy harness,\nOn fluttered folk and wild—\nYour new-caught, sullen peoples,\nHalf-devil and half-child."},
+    {"id":"c01-v02","kind":"verse","text":"Take up the White Man’s burden—\nIn patience to abide,\nTo veil the threat of terror\nAnd check the show of pride;\nBy open speech and simple,\nAn hundred times made plain,\nTo seek another’s profit,\nAnd work another’s gain."},
+    {"id":"c01-v03","kind":"verse","text":"Take up the White Man’s burden—\nThe savage wars of peace—\nFill full the mouth of Famine\nAnd bid the sickness cease;\nAnd when your goal is nearest\nThe end for others sought,\nWatch Sloth and heathen Folly\nBring all your hope to nought."},
+    {"id":"c01-v04","kind":"verse","text":"Take up the White Man’s burden—\nNo tawdry rule of kings,\nBut toil of serf and sweeper—\nThe tale of common things.\nThe ports ye shall not enter,\nThe roads ye shall not tread,\nGo make them with your living,\nAnd mark them with your dead."},
+    {"id":"c01-v05","kind":"verse","text":"Take up the White Man’s burden—\nAnd reap his old reward:\nThe blame of those ye better,\nThe hate of those ye guard—\nThe cry of hosts ye humour\n(Ah, slowly!) toward the light:—\n“Why brought ye us from bondage,\nOur loved Egyptian night?”"},
+    {"id":"c01-v06","kind":"verse","text":"Take up the White Man’s burden—\nYe dare not stoop to less—\nNor call too loud on Freedom\nTo cloak your weariness;\nBy all ye cry or whisper,\nBy all ye leave or do,\nThe silent, sullen peoples\nShall weigh your Gods and you."},
+    {"id":"c01-v07","kind":"verse","text":"Take up the White Man’s burden—\nHave done with childish days—\nThe lightly proffered laurel,\nThe easy, ungrudged praise.\nComes now, to search your manhood\nThrough all the thankless years,\nCold, edged with dear-bought wisdom,\nThe judgment of your peers!"}
+   ]
+  }
+ ]
+}

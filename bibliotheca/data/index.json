@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T13:01:33.784Z",
+ "generated": "2026-12-18T17:46:28.943Z",
  "books": [
   {
    "slug": "the-prince",
@@ -535,6 +535,60 @@
    "positionNone": "applies-none"
   },
   {
+   "slug": "ten-days-that-shook-the-world",
+   "title": "Ten Days That Shook the World",
+   "shelf": "books",
+   "author": "John Reed",
+   "translator": null,
+   "year": 1919,
+   "era": [
+    1917,
+    1917
+   ],
+   "words": 120855,
+   "chapters": 25,
+   "paragraphs": 2810,
+   "terms": 4858,
+   "generated": "2026-12-18T17:46:13.580Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "servile-state",
+   "title": "The Servile State",
+   "shelf": "books",
+   "author": "Hilaire Belloc",
+   "translator": null,
+   "year": 1912,
+   "era": [
+    1535,
+    1912
+   ],
+   "words": 37639,
+   "chapters": 11,
+   "paragraphs": 523,
+   "terms": 463,
+   "generated": "2026-12-18T17:46:22.847Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "psychology-of-revolution",
+   "title": "The Psychology of Revolution",
+   "shelf": "books",
+   "author": "Gustave Le Bon",
+   "translator": "Bernard Miall",
+   "year": 1912,
+   "era": [
+    1789,
+    1912
+   ],
+   "words": 76329,
+   "chapters": 28,
+   "paragraphs": 1404,
+   "terms": 1865,
+   "generated": "2026-12-18T17:46:27.826Z",
+   "positionNone": "applies-none"
+  },
+  {
    "slug": "long-telegram",
    "title": "Telegram from Moscow, 22 February 1946 (The Long Telegram)",
    "shelf": "books",
@@ -658,6 +712,24 @@
    "paragraphs": 64,
    "terms": 152,
    "generated": "2026-12-18T12:08:25.567Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "white-mans-burden",
+   "title": "The White Man’s Burden",
+   "shelf": "articles",
+   "author": "Rudyard Kipling",
+   "translator": null,
+   "year": 1899,
+   "era": [
+    1899,
+    1899
+   ],
+   "words": 298,
+   "chapters": 1,
+   "paragraphs": 7,
+   "terms": 0,
+   "generated": "2026-12-18T17:46:18.179Z",
    "positionNone": "applies-none"
   },
   {

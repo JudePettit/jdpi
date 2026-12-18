@@ -664,6 +664,16 @@ const STATED = {
   'influence-of-sea-power-upon-history': { n: range(0, 14), notes: 245, verse: 1, words: [198200, 199200] },
   'treaty-of-versailles': { n: range(0, 15), notes: 0, verse: 48, words: [77700, 78300] },
   'fourteen-points-address': { n: [1], notes: 0, verse: 0, words: [2450, 2550] },
+  // Step 8e (18 December 2026). Reed's preface and notes and explanations (0), twelve chapters and the appendix to each
+  // (101 to 112), his notes where the file sets them, the passes, signatures and tables of the appendices as verse.
+  'ten-days-that-shook-the-world': { n: [...range(0, 12), ...range(101, 112)], notes: 17, verse: 23, words: [120300, 121400] },
+  // Belloc's Introduction (0, with the motto and the dedication), Sections One to Nine and the Conclusion (10); his
+  // eleven notes.
+  'servile-state': { n: range(0, 10), notes: 11, verse: 0, words: [37400, 37900] },
+  // Le Bon's introduction (0), Part I's two Books (1101 to 1104, 1201 to 1205), Part II's three (2101 to 2104, 2201 to
+  // 2207, 2301 to 2303), Part III (3001 to 3003) and the conclusions (4000); his fourteen notes, the table of the last
+  // but one as verse.
+  'psychology-of-revolution': { n: [0, ...range(1101, 1104), ...range(1201, 1205), ...range(2101, 2104), ...range(2201, 2207), ...range(2301, 2303), ...range(3001, 3003), 4000], notes: 14, verse: 1, words: [76000, 76700] },
   // The works of the United States Government (18 December 2026). Kennan's opening (0) and the five parts it lists.
   'long-telegram': { n: range(0, 5), notes: 0, verse: 0, words: [5250, 5400] },
   // Roosevelt's annual message of 6 January 1941, one chapter.
@@ -679,6 +689,8 @@ const STATED = {
   'eisenhower-farewell': { n: [1], notes: 0, verse: 0, words: [1790, 1860] },
   // the Articles shelf's first text: one chapter, its list of the Blessings of Civilization a table (kind verse)
   'person-sitting-in-darkness': { n: [1], notes: 0, verse: 1, words: [6350, 6450] },
+  // Step 8e (18 December 2026): Kipling's poem, its seven stanzas as verse.
+  'white-mans-burden': { n: [1], notes: 0, verse: 7, words: [290, 310] },
   // The Papers shelf (18 December 2026): the abstract (0), the sections in order and the references last.
   'in-defence-of-new-wars': { n: range(0, 8), notes: 3, verse: 0, words: [9450, 9650] },
   'regimes-of-the-world': { n: range(0, 10), notes: 17, verse: 4, words: [10300, 10550] },
@@ -855,8 +867,10 @@ test('form: a book file stores each entity once and a term as its place and key;
   const files = readdirSync(BOOKS).filter(f => f.endsWith('.json'));
   // 28, and since 17 December 2026 Mahan's Influence of Sea Power upon History, the Treaty of Versailles and Wilson's
   // Fourteen Points address; since 18 December 2026 the papers (the Papers shelf), Kaldor's In Defence of New Wars,
-  // and the works of the United States Government (Kennan's Long Telegram, Roosevelt's Four Freedoms, Truman's message, Marshall's Harvard address, NSC 68, Eisenhower's farewell address).
-  assert.equal(files.length, 41);
+  // and the works of the United States Government (Kennan's Long Telegram, Roosevelt's Four Freedoms, Truman's message, Marshall's Harvard address, NSC 68, Eisenhower's farewell address);
+  // and step 8e's four of 18 December 2026 (Reed's Ten Days, Kipling's White Man's Burden, Belloc's Servile State, Le Bon's
+  // Psychology of Revolution).
+  assert.equal(files.length, 45);
   for (const f of files) {
     const text = readFileSync(join(BOOKS, f), 'utf8'), raw = JSON.parse(text);
     assert.ok(isCompact(raw), `${f}: the stored form`);

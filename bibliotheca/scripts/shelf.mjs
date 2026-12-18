@@ -8164,6 +8164,10 @@ export const SHELF = [
     // Tagging decisions (see the Prince's for the form).
     decisions: {
       ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // "Japan" is given back to the entity it had (the Tokugawa shogunate, Q205662): the lake build of 18 December 2026
+      // (step 8e) gave the Empire of Japan more mentions, which would have moved this book's Japan to it. Sorel's Japan of
+      // 1905–1908 (c107-p72) is the Empire in fact: a change for a later pass to make, not this step's.
+      Japan: 'Q205662',
       // The Revolution is France's of 1789; that of 1848 by its place, and the proletarian one to come left untagged.
       'the Revolution': 'Q6534', 'c101-n72: the Revolution': 'Q622774',
       ...at('the Revolution', null, 'c104-p80', 'c107-p77', 'c107-p123', 'c107-p124#1', 'c107-p124#2'),
@@ -8313,6 +8317,10 @@ export const SHELF = [
       'New York': 'Q60', 'New World': 'Q828', Marlborough: 'Q153803', Choiseul: 'Q289149', Blenheim: 'Q154635',
       Mississippi: 'Q1497', Malabar: 'Q473181', 'House of Commons': 'Q5914852', Ottoman: 'Q12560',
       Franklin: 'Q34969', Richelieu: 'Q26702', Alexander: 'Q8409',
+      // "Japan" is given back to the entity it had (the Tokugawa shogunate, Q205662): the lake build of 18 December 2026
+      // (step 8e) gave the Empire of Japan more mentions, which would have moved this book's Japan to it. Mahan's Japan of the
+      // seventeenth-century trade (c02-p16) is the shogunate's.
+      Japan: 'Q205662',
       // “Pl. Va.” is the plate’s number (V a), not Virginia’s abbreviation.
       'Va.': null,
       // “The wars of the French Republic and the First Empire” (c01-p02, c01-p11, c14-p02): the First Republic of 1792, not
@@ -8744,6 +8752,374 @@ export const SHELF = [
       // The Reichstag's resolutions "of the ninth of July last" (the cast leaves the whole name unresolved): the words
       // before "Reichstag", which is tagged, are no name of their own (18 December 2026).
       ...at('Resolutions of the German', null, 'c01-p03'),
+    },
+  },
+
+  /* ---------- Step 8e, first batch (18 December 2026) ----------
+     Books held only for one fact each (a death year, a translator, a printing), read now on the pages each entry names. */
+  {
+    // John Reed's account of the Bolshevik revolution in Petrograd and Moscow, whole: his preface, his notes and
+    // explanations, the twelve chapters with his footnotes, and his appendix of documents to each chapter (they are his
+    // book: he gathered and, as he says of the word "Soviet", translated them; the book names no other translator).
+    slug: 'ten-days-that-shook-the-world',
+    title: 'Ten Days That Shook the World',
+    author: { name: 'John Reed', qid: 'Q310800', born: 1887, died: 1920 },
+    translator: null,
+    // The work: the preface is signed "New York, January 1st 1919", the book published by Boni and Liveright that year.
+    // Its era is the autumn of 1917 it tells, from "the end of September, 1917" (chapter I) to the Peasants' Congress of
+    // November and December (chapter XII and its appendix); the documents it prints are of those months.
+    work: { qid: 'Q30925', written: 1919, published: 1919 },
+    era: [1917, 1917],
+    // The edition: Project Gutenberg eBook #3076, whose file names no printing; the page numbers its notes give the
+    // book's pictures, its footnotes and its text are those of the first printing (New York: Boni and Liveright, 1919),
+    // as compared with the Internet Archive's scan of that printing (tendaysthatshook00reed_1, its OCR read 18 December
+    // 2026) at three places: footnote [1] ("Part of the famous “Sisson Documents.”"), footnote [7] (whose
+    // "revolutionary" the file misspells "revoloutionary": the one slip put back, `fix`) and the Konovalov
+    // scribbled pages of chapter IV, whose facsimile the file places at page 104, as the scan does.
+    gutenberg: 3076,
+    published: 1919,
+    edition: 'the first edition (New York: Boni and Liveright, 1919)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'John Reed died in Moscow on 17 October 1920 (English Wikipedia, John Reed (journalist), and Wikidata Q310800, date of death; '
+        + 'Wikisource, Author:John Reed, gives 1887–1920; all read 18 December 2026), so the term in Ireland and the UK (life plus 70 years: '
+        + 'Copyright and Related Rights Act 2000, s.24; CDPA s.12) ended on 31 December 1990. The book was published in New York in 1919, and '
+        + 'every work published before 1931 is in the public domain in the United States. The documents of its appendix are the Russian '
+        + 'parties’, Soviets’ and governments’ of 1917, in English as the book gives them; the book names no translator but Reed ("I have '
+        + 'translated it “Council”"), and the documents’ own makers are bodies and men of 1917 whose words, published then, are out of any '
+        + 'term today. The Project Gutenberg licence allows the text to be used freely once its header, footer and licence are removed '
+        + '(gutenberg.org/policy/license.html).',
+      checked: '2026-12-18',
+    },
+    // No position: the site's course does not name Reed or the book (fe/learning, read 18 December 2026), and no source read
+    // for this entry places the book on the line from left to right (the suggestions file's "Far left" is a suggestion with
+    // no source and is not used).
+    positionNone: 'applies-none',
+    // Reed's preface and his "Notes and Explanations" share chapter 0 under their own headings; then twelve chapters, each
+    // "Chapter I" with its title on the next line; then the twelve appendices, one to each chapter, each a chapter of its
+    // own after the last (n = 101–112), their numbered sections ("1.") kept as the book sets them. The file's redactor's
+    // note and the contents go (`start`), so does the half-title before chapter I, and so do the file's seventeen notes
+    // where a picture stood ("[Graphic, page 33: …]", the redactor's words, not Reed's): Reed's own caption or
+    // translation after each stays. The footnotes are numbered through the book and stand after the paragraph that cites
+    // them ('bracket'). The tables of wages and prices keep their columns, and the passes and certificates their lines.
+    layout: {
+      start: /^Preface$/,
+      fix: [['revoloutionary internationalist', 'revolutionary internationalist'],
+        // Chapter XI's heading carries the file's reference to the appendix, which goes before the chapter's first
+        // paragraph as a line of its own, so the title is the contents list's.
+        ['The Conquest of Power (See App. XI, Sect. 1)\n', 'The Conquest of Power\n\n(See App. XI, Sect. 1)\n'],
+        // The two tables of prices in the appendix to chapter I, whose rows the file runs together (a row's first word
+        // ending the line before): set out again a row to a line, every word and figure as the file has it.
+        ["_August_ 1914     _August_ 1917     _% Increase_ Black\nbread     _(Fund)_     .02 1/2     .12     330 White\nbread     _(Fund)_     .05     .20     300 Beef     _(Fund)_     .22\n     1.10     400 Veal     _(Fund)_     .26      2.15     727\nPork     _(Fund)_     .23     2.     770\nHerring     _(Fund)_     .06     .52     767\nCheese     _(Fund)_     .40     3.50     754\nButter     _(Fund)_     .48     3.20     557\nEggs     (Doz.)     .30     1.60     443\nMilk     _(Krushka)_     .07     .40     471","                                August 1914   August 1917   % Increase\nBlack bread         (Fund)      .02 1/2       .12           330\nWhite bread         (Fund)      .05           .20           300\nBeef                (Fund)      .22           1.10          400\nVeal                (Fund)      .26           2.15          727\nPork                (Fund)      .23           2.            770\nHerring             (Fund)      .06           .52           767\nCheese              (Fund)      .40           3.50          754\nButter              (Fund)      .48           3.20          557\nEggs                (Doz.)      .30           1.60          443\nMilk                (Krushka)   .07           .40           471"],
+        ["_August_ 1914     _August_ 1917     % _Increase_ Calico     _(Arshin)_\n.11     1.40     1173 Cotton cloth     _(Arshin)_     .15     2.     1233\nDress Goods     _(Arshin)_     2.     40.     1900 Castor\nCloth     _(Arshin)_     6.     80.     1233 Men’s\nShoes     (Pair)     12.     144.     1097 Sole\nLeather          20.     400.     1900\nRubbers     (Pair)     2.50     15.     500 Men’s\nClothing     (Suit)     40.     400.–455.     900–1109\nTea     _(Fund)_     4.50     18.     300\nMatches     (Carton)     .10     .50     400\nSoap     _(Pood)_     4.50     40.     780\nGasoline     _(Vedro)_     1.70     11.     547\nCandles     _(Pood)_     8.50     100.     1076\nCaramel     _(Fund)_     .30     4.50     1400 Fire\nWood     (Load)     10.     120.     1100\nCharcoal          .80     13.     1525 Sundry Metal\nWare          1.     20.     1900\n","                                August 1914   August 1917   % Increase\nCalico              (Arshin)    .11           1.40          1173\nCotton cloth        (Arshin)    .15           2.            1233\nDress Goods         (Arshin)    2.            40.           1900\nCastor Cloth        (Arshin)    6.            80.           1233\nMen’s Shoes         (Pair)      12.           144.          1097\nSole Leather                    20.           400.          1900\nRubbers             (Pair)      2.50          15.           500\nMen’s Clothing      (Suit)      40.           400.–455.     900–1109\nTea                 (Fund)      4.50          18.           300\nMatches             (Carton)    .10           .50           400\nSoap                (Pood)      4.50          40.           780\nGasoline            (Vedro)     1.70          11.           547\nCandles             (Pood)      8.50          100.          1076\nCaramel             (Fund)      .30           4.50          1400\nFire Wood           (Load)      10.           120.          1100\nCharcoal                        .80           13.           1525\nSundry Metal Ware               1.            20.           1900"]],
+      drop: [/^Ten Days That Shook The World$/, /^\[Graphic, page \d+/],
+      front: {
+        title: 'Preface and notes and explanations',
+        pieces: [{ heading: /^Preface$/, title: 'Preface' }, { heading: /^Notes and Explanations$/, title: 'Notes and explanations' }],
+      },
+      chapter: { heading: /^Chapter ([IVX]+)$/, title: 'block', count: 12 },
+      sections: ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'].map((r, i) => ({
+        heading: new RegExp(`^APPENDIX TO CHAPTER ${r}$`), n: 101 + i, title: `Appendix to chapter ${r}`, after: true })),
+      notes: 'bracket', tables: true,
+    },
+    // Tagging decisions (see the Prince's for the form). The book is of October to December 1917, in the war: Germany is
+    // the German Empire, Austria Austria-Hungary, England the United Kingdom (the Economic Consequences of the Peace and the
+    // Fourteen Points give them so), Rumania and Serbia the
+    // kingdoms of the day, Persia Qajar Iran, Finland the Grand Duchy (which declared its independence on 6 December
+    // 1917, after the book's days) and Ukraine the Ukrainian People's Republic of 20 November 1917;
+    // Russia stays the country, as in the Economic Consequences of the Peace. Read in
+    // Wikidata 18 December 2026.
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      Germany: 'Q43287', Austria: 'Q28513', France: 'Q70802', England: 'Q174193', Rumania: 'Q203493', Serbia: 'Q241748',
+      Persia: 'Q63158027', Finland: 'Q62633', Ukraine: 'Q243610',
+      // Bosnia and Herzegovina was Austria-Hungary's (Q609233, which the lake has no entry for): left plain, as is the phrase
+      // "Serbia and Montenegro", whose item is the union of 1992.
+      'Bosnia and Herzegovina': null, 'Serbia and Montenegro': null,
+      // The lake's matches that are not the book's: "Congress" is the Congress of Soviets, mostly, and sometimes the
+      // Peasants' (the Indian National Congress, which the lake gives the bare word, is not); "Republic" a word (a Slovak
+      // party of 2021); "Social Democrats", "Liberals", "Progressive Party" and "Labor Party" Russian and American parties,
+      // not the Danish, British, Icelandic and British ones; "Rus" a word of the paper Novaya Rus; "Tenth" a number;
+      // "CAN" a word of a table; "Rumanian" an adjective, not the language; "paper" is the newspaper, not the material.
+      ...untag('Congress', 'Republic', 'Social Democrats', 'Social Democracy', 'Social Democrat', 'Democrats', 'Democrat', 'Liberals',
+        'Progressive Party', 'Labor Party', 'Rus', 'Tenth', 'CAN', 'Rumanian', 'paper', 'Paper'),
+      // The book's own names for the cast's entities, which the lake does not get (the cast report's book-only names):
+      // Lenin, which Wikidata has as a given name; the Kaiser's "Wilhelm"; surnames Wikidata has as given names or other
+      // men's ("Dan", "Gotz", "Lieber", "Abramovitch", "Williams", "Carlyle"); "Peter-Paul", the fortress.
+      Lenin: 'Q1394', LENIN: 'Q1394', 'Peter-Paul': 'Q38646', Dan: 'Q588449', Gotz: 'Q4147135', Wilhelm: 'Q2677', Lieber: 'Q3856328',
+      Abramovitch: 'Q2127059', Carlyle: 'Q151403', Williams: 'Q3890740',
+      // "Tolstoy" is kept to the book as well (Keynes's Economic Consequences holds the surname as its own): Leo Tolstoy.
+      Tolstoy: 'Q7243',
+      // "Alexander Feodorvitch" (c04-p35, and with the surname in c10-p04) is Kerensky by his name and patronymic; "Ward"
+      // is the city's district ("Ward Soviets", "Ward Dumas"), and "a Federated Republic of Europe" Trotsky's proposal, no
+      // state: both left plain.
+      'Alexander Feodorvitch Kerensky': 'Q48211', 'Alexander Feodorvitch': 'Q48211', Ward: null, 'Federated Republic': null,
+      // "the Powers of the Entente" (c11-p164) are the Allies of the war; "Entente" in c00-p85 and c103-p48 is the French
+      // newspaper of Petrograd. Left plain, with no entry to take them: the Moscow "Military Revolutionary Commitee" (so
+      // spelt, c10-p48, c10-p59), not Petrograd's; the Petrograd "Military District", its "Staff Headquarters", the "Central
+      // Duma" of the city, its "Council of Trade Unions", the parties' "Military Section"s, the Soviets' "Central Executive
+      // Committees" (plural: the workers' and the peasants'), the Kremlin's "Spasskaya Gate", and the "All Workers" of the
+      // proclamations' headings.
+      Entente: 'Q215669', ...at('Entente', null, 'c00-p85', 'c103-p48'),
+      ...untag('Military Revolutionary Commitee', 'Military District', 'Staff Headquarters', 'Central Duma', 'Council of Trade Unions',
+        'Military Section', 'Central Executive Committees', 'Spasskaya Gate', 'All Workers'),
+      // The ideas the book names that the Master Index has entries for (read in the lake 18 December 2026), each a term
+      // wherever it stands: the proletariat and the bourgeoisie, the classes; civil war; self-determination of peoples;
+      // private property (of the land); freedom of the press; the general strike; the secret treaties the Soviet published.
+      proletariat: 'Q132603', bourgeoisie: 'Q52090', 'civil war': 'Q8465', 'Civil war': 'Q8465', 'self-determination': 'Q156595',
+      'private property': 'Q555911', 'freedom of the press': 'Q22688', 'Freedom of the press': 'Q22688', 'general strike': 'Q49775',
+      'secret treaties': 'Q1498487',
+      // "the armies of the Western Front" (c12-p43) are Russia's front against Germany, not the front in France (the lake's).
+      ...at('Western Front', null, 'c12-p43'),
+      // "Tolstoy's “Death of Ivan the Terrible”" is A. K. Tolstoy's play; the cast's Tolstoy is Leo, whom the book names twice.
+      ...at('Tolstoy', null, 'c01-p52'),
+    },
+  },
+
+  {
+    // Hilaire Belloc's essay on the tendency of capitalist industrial society towards the re-establishment of slavery,
+    // whole: its introduction, nine sections, the appendix on "buying-out" and the conclusion, with his notes.
+    slug: 'servile-state',
+    title: 'The Servile State',
+    author: { name: 'Hilaire Belloc', qid: 'Q333106', born: 1870, died: 1953 },
+    translator: null,
+    // The work: published in London by T. N. Foulis in 1912 (Wikisource's list of Belloc's works and the title page of
+    // the scan below). Its era is the one its argument runs through, from "the Servile institution in Pagan antiquity"
+    // to "the Insurance Act" of 1911 (its synopsis and Section Nine); the classical and medieval centuries are its
+    // premise, the years it studies the English ones from the confiscation of the monastic land to its own day: the era
+    // runs from the year it gives for the end of the monasteries' economic power ("All this economic power lay until 1535
+    // in the hands of the …", Section Four) to the year of publication.
+    work: { qid: 'Q7763395', written: 1912, published: 1912 },
+    era: [1535, 1912],
+    // The edition: Project Gutenberg eBook #64882, whose title page reads "T.N. Foulis London & Edinburgh 1912", the first
+    // edition. Compared with the Internet Archive's scan of that printing (servilestate00belluoft, "London ; Edinburgh :
+    // T.N. Foulis", 1912, its OCR read 18 December 2026) at three places: the epigraph ("there is no third course"), the
+    // first note ("Save in this special sense of “Collectivist,” the word “Socialist” …", a footnote on its page there,
+    // which the file sets with the others at the end) and the last words of the Conclusion ("Videat Deus").
+    gutenberg: 64882,
+    published: 1912,
+    edition: 'the first edition (London and Edinburgh: T. N. Foulis, 1912)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Hilaire Belloc died on 16 July 1953 (Wikidata Q333106, date of death, read 18 December 2026; Wikisource, Author:Hilaire Belloc, '
+        + 'gives 1870–1953 and lists The Servile State, 1912), so the term in Ireland and the UK (life plus 70 years: Copyright and Related '
+        + 'Rights Act 2000, s.24; CDPA s.12) ended on 31 December 2023. The book was published in 1912, and every work published before 1931 is '
+        + 'in the public domain in the United States. The edition carries no one else’s words. The Project Gutenberg licence allows the text to '
+        + 'be used freely once its header, footer and licence are removed (gutenberg.org/policy/license.html).',
+      checked: '2026-12-18',
+    },
+    // No position: the site's course does not name Belloc or the book (fe/learning, read 18 December 2026), and no source read
+    // for this entry places it on the line from left to right (the suggestions file calls it "a third position", with no
+    // source, and that is not used).
+    positionNone: 'applies-none',
+    // The epigraph and the dedication open chapter 0, the Introduction ("The Subject of This Book"); the title page's
+    // imprint, the synopsis (the book's analytical contents) and the rules of asterisks go (`drop`, `skip`). Then nine
+    // sections, "Section One" with its title on the next line (numbered in words, as the printing heads them; the headings
+    // here give the numbers as the book's own synopsis does, "Section I": build-book.mjs, numbering 'words'), the appendix
+    // on "buying-out" standing inside Section Eight under its own heading (it follows that section and comes before
+    // Section Nine; the book numbers it with neither), and the Conclusion, whose heading the file runs into its first
+    // sentence (`fix`). The notes, which the printing sets at the foot of the page and the file at the end under
+    // "Endnotes", are set after the paragraph that cites each, numbered through each chapter ('end-list').
+    layout: {
+      start: /^"\.\.\. If we do not restore the Institution of Property/,
+      // The file marks some italics with slashes ("/Servile State/") as it marks others with underscores; the slashes go, as
+      // the underscores do (the builder's typography), and the Conclusion's heading, which the file runs into its first
+      // sentence, stands alone.
+      fix: [['Conclusion It is possible to portray', 'Conclusion\n\nIt is possible to portray'],
+        ['/by the establishment', 'by the establishment'],
+        ['who do/.', 'who do.'],
+        ['/The Servile\nState/', 'The Servile\nState'],
+        ['/Capitalism/', 'Capitalism'],
+        ['/The Servile State/', 'The Servile State'],
+        ['/Servile State/', 'Servile State', 3],
+        ['/Villae/', 'Villae'],
+        ['/Distributive State/', 'Distributive State', 2],
+        ['/Capitalist/', 'Capitalist'],
+        ['/Collectivist State/', 'Collectivist State'],
+        ['/Servile/ State', 'Servile State']],
+      drop: [/^T\.N\. Foulis London & Edinburgh 1912$/, /^\* \* \*$/],
+      skip: [{ from: /^Synopsis of the Servile State$/, to: /^Introduction$/ }],
+      front: { title: 'Introduction', pieces: [{ heading: /^Introduction$/, title: 'Introduction: the subject of this book' }] },
+      chapter: { heading: /^Section (One|Two|Three|Four|Five|Six|Seven|Eight|Nine)$/, numbering: 'words', label: 'Section', title: 'block', count: 9 },
+      sections: [{ heading: /^Conclusion$/, n: 10, title: 'Conclusion', after: true }],
+      notes: 'end-list', notesFrom: /^Endnotes$/,
+    },
+    // Tagging decisions (see the Prince's for the form).
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // The states of 1912: England is the country across the centuries the book covers (its sixteenth century and its
+      // "England to-day"), so the country, not the Kingdom of 1707; Great Britain is the United Kingdom, "including that
+      // small, alien, and exceptional corner of Ireland" (Introduction), save where the Insurance Act's reach is drawn
+      // round the island, "Great Britain (not in Ireland)" (c09-p12); France is the Third Republic, "North Germany" the
+      // German Empire's, Prussia the Kingdom; Ireland the island, part of the United Kingdom in 1912.
+      England: 'Q21', 'Great Britain': 'Q174193', ...at('Great Britain', 'Q23666', 'c09-p12'), Ireland: 'Q22890',
+      France: 'Q70802', Germany: 'Q43287', Prussia: 'Q27306',
+      // "European" is kept to the book (the Communist Manifesto holds the adjective as its own: the casts' local names,
+      // name-clashes, 18 December 2026) and given back to Europe here.
+      European: 'Q46',
+      // "The Church" of the Middle Ages and the Reformation, "the Growth of the Church" in the Roman world, the Church that
+      // held "rather more than a quarter" of England's land: the Catholic Church (the cast's Christian Church keeps "the
+      // experiment called the Christian Church", c02-p26). Parliament in Section Four is England's, of the dissolution
+      // of the monasteries and the seventeenth century; elsewhere the United Kingdom's of 1912.
+      Church: 'Q9592', ...at('Parliament', 'Q1130737', 'c04-p21', 'c04-p23#1', 'c04-p23#2', 'c04-p23#3', 'c04-p24'),
+      // "the laws of Paganism", "the last generations of Paganism", "our original Paganism": the idea's entry. "Pagan" is
+      // the adjective ("the old Pagan slavery"), not Bagan in Burma; "paper" is the bond's bit of paper; Belloc's
+      // "Conservatives or Traditionalists" (Section Seven) are a temper, not the party.
+      Paganism: 'Q29536', Pagan: null, paper: null, Conservatives: null,
+      // "Western Europe" (c03-p05) is the place; "Western" elsewhere is an adjective ("the Northern and Western societies
+      // of the Celtic tribes", "any other Western European country"), and in "Western Christendom", for which Wikidata
+      // has no item (the cast's unresolved names), Christendom is the term.
+      'Western Europe': 'Q27496', Western: null,
+      // "Charles I himself" and "under Charles I" (Section Four): England's king; "Watt’s introduction of the condenser"
+      // after "Newcomen’s" engine of 1705 (c04-p35); "the neighbourhood of Oxford" (c08-p61), the city, not the
+      // university; "locomotives in the Argentine" (a note to Section Eight), the republic.
+      'Charles I': 'Q81506', Watt: 'Q9041', Newcomen: 'Q193042', Oxford: 'Q34217', Argentine: 'Q414',
+      // The book's ideas that have Master Index entries, which the tagger passes over as common words: the institution
+      // of slavery it defines in Section One, the proletariat ("a class composed of such men we call a proletariat"), the
+      // means of production, private property.
+      slavery: 'Q8463', Slavery: 'Q8463', proletariat: 'Q132603', Proletariat: 'Q132603',
+      'means of production': 'Q260747', 'Means of Production': 'Q260747', 'private property': 'Q555911',
+    },
+  },
+
+  {
+    // Gustave Le Bon's study of the French Revolution and of revolutions in general, in Bernard Miall's translation, whole:
+    // the introduction, three parts (the first two in books) and the conclusions, with Le Bon's notes.
+    slug: 'psychology-of-revolution',
+    title: 'The Psychology of Revolution',
+    author: { name: 'Gustave Le Bon', qid: 'Q294572', born: 1841, died: 1931 },
+    translator: { name: 'Bernard Miall', died: 1953 },
+    // The work: La Révolution française et la psychologie des révolutions (Paris, 1912: Wikisource's Author:Gustave Le Bon
+    // lists it so, with the English as its translation), in English in 1913. Its era is the French Revolution's and what
+    // followed it, from the meeting of the States-General to the book's own day: the table of its last note sets the
+    // population of the Great Powers in "1789." against "1906.", and its last part follows "the progress of democratic
+    // beliefs since the Revolution" to the syndicalism of its own years.
+    work: { qid: 'Q20417066', written: 1912, published: 1912 },
+    era: [1789, 1912],
+    // The edition: Project Gutenberg eBook #448, whose file names neither the translator nor the printing (its catalogue
+    // page says only "Translation of the author's La révolution française et la psychologie des révolutions"). The Internet
+    // Archive's scan of the London printing (cu31924024309753, Cornell University Library) has on its title page "Translated
+    // by Bernard Miall", "T. Fisher Unwin, London: Adelphi Terrace" and "English Translation first published 1913"; the file's
+    // text was compared with that scan's OCR (read 18 December 2026) at four places, the Introduction's first sentence ("The
+    // present age is not merely an epoch of discovery"), the first note ("The doctrine of predestination is still taught in
+    // Protestant catechisms"), the note on the population of the Great Powers and the Conclusions' last words ("the Barbarians
+    // achieved the second"), and is that translation.
+    gutenberg: 448,
+    published: 1913,
+    edition: 'Bernard Miall’s translation (London: T. Fisher Unwin, 1913)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Gustave Le Bon died on 13 December 1931 (Wikidata Q294572, date of death, read 18 December 2026; Wikisource, Author:Gustave Le '
+        + 'Bon, gives 1841–1931), and the translator Bernard Miall in 1953 (Wikisource, Author:Bernard Miall, gives 1876–1953, and Wikidata '
+        + 'Q16943961, "translator (1876–1953)", date of death 1953, both read 18 December 2026), so the last term in Ireland and the UK (life '
+        + 'plus 70 years: Copyright and Related Rights Act 2000, s.24; CDPA s.12) ended on 31 December 2023. The translation was first '
+        + 'published in 1913 (its title page: London, T. Fisher Unwin; New York, G. P. Putnam’s Sons, the same year), and every work published '
+        + 'before 1931 is in the public domain in the United States. The Project Gutenberg licence allows the text to be used freely once its '
+        + 'header, footer and licence are removed (gutenberg.org/policy/license.html).',
+      checked: '2026-12-18',
+    },
+    // No position: the site's course does not name Le Bon or the book (fe/learning, read 18 December 2026), and no source read
+    // for this entry places it on the line from left to right (the suggestions file's "Right" is a suggestion with no source
+    // and is not used).
+    positionNone: 'applies-none',
+    // The Introduction ("The Revision of History") is chapter 0; then three Parts, the first of two Books and the second of
+    // three, each Book of chapters "CHAPTER I" with the title in the next block, and the third Part of chapters alone
+    // (`whole`: Part I, Book II, Chapter III is n = 1203; Part III's Chapter II 3002); then the Conclusions (n = 4000). Each
+    // chapter keeps its numbered sections' headings ("1. Classification of Revolutions.") as paragraphs. The file's scanning
+    // note and contents go (`start`) and so does the index (`end`). The fourteen notes are numbered through the book and stand
+    // after the paragraph that cites them ('bracket'); the table of the last but one keeps its lines. The file's quotation
+    // marks, typed `` and '', are set as the builder sets every other text's (`fix`).
+    // The words the file breaks at a line's end on their own hyphen ("to-" / "day", "ex-" / "military") are joined, the
+    // hyphen kept, as the printing has them.
+    layout: {
+      start: /^INTRODUCTION$/,
+      fix: [['``', '“', 269], ["''", '”', 258],
+        ['sabre-\ncuts', 'sabre-cuts'], ['self-\nlove', 'self-love'], ['short-\nsightedness', 'short-sightedness'], ['to-\nday', 'to-day', 4],
+        ['ready-\nmade', 'ready-made'], ['sans-\nculottes', 'sans-culottes'], ['sub-\nlieutenant', 'sub-lieutenant'], ['re-\nread', 're-read'],
+        ['forty-\neight', 'forty-eight'], ['battle-\nfield', 'battle-field'], ['Billaud-\nVarenne', 'Billaud-Varenne'],
+        ['re-\nestablishing', 're-establishing'], ['twenty-\nfive', 'twenty-five'], ['re-\nestablished', 're-established'],
+        ['sub-\nprefect', 'sub-prefect'], ['long-\nlived', 'long-lived'], ['working-\nman', 'working-man'], ['working-\nclasses', 'working-classes'],
+        ['To-\nmorrow', 'To-morrow'], ['ex-\nmilitary', 'ex-military']],
+      drop: [/^THE REVISION OF HISTORY$/],
+      sections: [{ heading: /^INTRODUCTION$/, n: 0, title: 'Introduction: the revision of history' },
+        { heading: /^CONCLUSIONS$/, n: 4000, title: 'Conclusions', after: true }],
+      whole: { heading: /^PART ([IVX]+)$/, label: 'Part', title: 'next' },
+      part: { heading: /^BOOK ([IVX]+)$/, label: 'Book', title: 'next', count: 6 },
+      chapter: { heading: /^CHAPTER ([IVX]+)$/, title: 'next', within: true, count: 26 },
+      end: /^INDEX$/,
+      notes: 'bracket', keep: [/^Russia\s+\.\.\./],
+    },
+    // Tagging decisions (see the Prince's for the form). France stays plain, as LATER_STATES leaves it: the book's France
+    // is the kingdom of the Valois and of Louis XVI, the Republic of the Convention, Napoleon's Empire and the Republic of
+    // its own day, often in one paragraph, and no one state is the term.
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // The book's own names for the cast's entities, which the lake does not get (the cast report's book-only names):
+      // surnames Wikidata gives other men or none ("Robespierre", "Taine", "Calvin", "Thiers", "Sorel", "Roland" is Mme.
+      // Roland), "Catherine" for Catherine de' Medici, "Bartholomew" for the massacre, "Helena" for St. Helena, "Valmy"
+      // for the battle; and Bonaparte, Lyons and Darwin, whom the lake has as Napoleon, Lyon and Charles Darwin.
+      Robespierre: 'Q44197', Taine: 'Q297726', Calvin: 'Q37577', Michelet: 'Q310791', Marat: 'Q122290', 'Louis-Philippe': 'Q7771',
+      Bartholomew: 'Q163891', Hebert: 'Q209901', Catherine: 'Q131552', Rambaud: 'Q163159', Rousseau: 'Q6527', Helena: 'Q34497',
+      Luther: 'Q9554', Thiers: 'Q5738', Madelin: 'Q586479', Mohammed: 'Q9458', Sorel: 'Q1278915', Valmy: 'Q4411', Ferrer: 'Q354202',
+      Jourdan: 'Q250003', Marius: 'Q177975', Monge: 'Q206832', Pasteur: 'Q529', Roland: 'Q236554',
+      Bonaparte: 'Q517', Lyons: 'Q456', Darwin: 'Q1035',
+      // Names this book keeps to itself, since other books on the shelf hold them as their own too (the casts' local names,
+      // name-clashes, 18 December 2026): each is given back to its entity here.
+      European: 'Q46', Mountain: 'Q820122', Carnot: 'Q310767', Moniteur: 'Q1410997', Necker: 'Q123062',
+      'Francis I': 'Q129857', Richelieu: 'Q26702', Tocqueville: 'Q140694',
+      // The states, as the book's places have them. England is the kingdom of the Conquest, of the Reformation and of the
+      // two revolutions where the book looks back (Kingdom of England), Great Britain of 1789 and of the wars of 1793–1798, and the
+      // United Kingdom of 1830 and of the book's own day. Prussia is the kingdom of 1792; Russia the Empire of 1792, 1812
+      // and 1912, but Peter the Great's Russia the Tsardom; Japan the Empire of Tsushima and of "the last century"; Poland
+      // the Commonwealth of the sixteenth century and of the partition, and no state in "the last century" and the rising of
+      // 1830, where the book's Poland had none; Belgium the land France took in 1793–1795, a state only "to-day" (1912).
+      England: 'Q174193', ...at('England', 'Q179876', 'c1102-p12', 'c1104-p12#1', 'c2101-p22', 'c2102-p19', 'c2103-p10'),
+      ...at('England', 'Q161885', 'c1104-p12#2', 'c2206-p13', 'c2206-p14', 'c2301-p45'),
+      Prussia: 'Q27306', Russia: 'Q34266', ...at('Russia', 'Q186096', 'c1103-p28'), Japan: 'Q188712',
+      ...at('Poland', null, 'c1103-p02', 'c2303-p43'), Belgium: null, ...at('Belgium', 'Q31', 'c2303-p38'),
+      // Rome is ancient Rome, but the city of the Pope (c1102-p09); "Rome and Geneva" (c1202-p21) and "the Church of Rome"
+      // (c3002-p06) are the two Churches, and the Rome that bowed before Muhammad's armies (c00-p37) the Empire of the East.
+      Rome: 'Q1747689', ...at('Rome', 'Q220', 'c1102-p09'), ...at('Rome', null, 'c00-p37', 'c1202-p21', 'c3002-p06'), Geneva: null,
+      // "the Emperor Alexander I." whose wife Elizabeth wrote of 1812 is Alexander I of Russia; the book's "Islamism" is the
+      // faith (Buddhism, Islamism, the Reformation …), not the political movement the lake has for the word.
+      'Alexander I': 'Q15193', Islamism: 'Q432',
+      // The "Russian Revolution" that "proved that a government which defends itself energetically may finally triumph"
+      // (c1103) is the revolution of 1905, which the Tsar's government survived: the book was written in 1912.
+      'Russian Revolution': 'Q184928',
+      // Algeria, to which the insurgents of 1848 were deported (c2303-p45), is French Algeria, as Sorel's is; the Philippines of 1898
+      // (c1104-p16, c1104-p18), Spain's and then the United States', are no state the lake has for its time (its
+      // Philippines is the republic of 1946), so they are left plain, as Mahan's are.
+      Algeria: 'Q218272', Philippines: null,
+      // The lake's matches that are not the book's: "Republic" is the French Republic of 1792, 1848 or 1870 (the lake has a
+      // Slovak party of 2021 for the word); "States" is the States General; "Congress" the syndicalists' congress, not the
+      // Indian National Congress; "Liberals" and "Conservatives" French parties, not the British; "Swiss" the king's Swiss
+      // Guards; "Luxembourg" the palace; "Charlotte" Charlotte Corday, "Togo" Admiral Tōgō, "Hamilton" General Ian Hamilton,
+      // and "Brutus" one of the Romans of the tribune, none the lake's; "Humboldt" either brother; "paper" the paper money;
+      // "nucleus" a figure of speech; "Liberte" the battleship Liberté; "Messiah" the saviour a people calls for (c1201) and the one Robespierre was told he was, not Jesus.
+      ...untag('Republic', 'States', 'Congress', 'Liberals', 'Conservatives', 'Swiss', 'Luxembourg', 'Charlotte', 'Togo', 'Hamilton',
+        'Brutus', 'Humboldt', 'paper', 'nucleus', 'Liberte', 'Messiah'),
+      // "President of the Republic" is the office, of 1848 (c2303-p46) and of 1871 (c2303-p52), two republics; the lake has
+      // no entry for either office.
+      ...untag('President of the Republic'),
+      // The bodies and events the book names that the Master Index has entries for (read in the lake 18 December 2026), by
+      // the whole phrase: the States General, the National Convention (not the "Convention" a town formed "in imitation of
+      // that of Paris", c2206-p25), the Directory, the Consulate, the Declaration of the Rights of Man (the lake's "Rights of
+      // Man" is Paine's book), the Second Empire, the Commune of 1871, the Inquisition, the Sicilian Vespers, the battle of
+      // Tsushima.
+      'States General': 'Q207304', Convention: 'Q219825', ...at('Convention', null, 'c2206-p25'), Directory: 'Q219817',
+      DIRECTORY: 'Q219817', Consulate: 'Q877619', 'Declaration of the Rights of Man': 'Q169759', 'Second Empire': 'Q71092',
+      'Commune of 1871': 'Q133132', Inquisition: 'Q43173', 'Sicilian Vespers': 'Q207327', 'battle of Tsushima': 'Q208127',
+      // The ideas the book names that the Master Index has entries for (read in the lake 18 December 2026), each a term
+      // wherever it stands: the ancien régime, the Huguenots and Jansenists (Jansenism), universal suffrage, equality,
+      // despotism, tyranny, anarchy, the bourgeoisie, predestination, fanaticism, civil war, the divine right of kings
+      // (not the "Divine right" the book's rationalist claims for his own views, c1202-p22, nor that of "a petty oligarchy", c3001-p28), emigration, the plebiscite.
+      'ancien regime': 'Q234081', 'Ancien Regime': 'Q234081', 'ANCIEN REGIME': 'Q234081', Huguenots: 'Q101935', Jansenists: 'Q1287',
+      'universal suffrage': 'Q319891', 'Universal suffrage': 'Q319891', 'Universal Suffrage': 'Q319891',
+      equality: 'Q773009', Equality: 'Q773009', despotism: 'Q179352', Despotism: 'Q179352', tyranny: 'Q22082330',
+      anarchy: 'Q31895', Anarchy: 'Q31895', ANARCHY: 'Q31895', bourgeoisie: 'Q52090', Bourgeoisie: 'Q52090',
+      predestination: 'Q193203', fanaticism: 'Q489750', 'civil war': 'Q8465', 'Civil war': 'Q8465',
+      'Divine right of kings': 'Q839452', 'Divine right': 'Q839452', 'divine right': 'Q839452', ...at('Divine right', null, 'c1202-p22', 'c3001-p28#2'),
+      emigration: 'Q187668', plebiscite: 'Q43109',
     },
   },
 
@@ -9225,6 +9601,68 @@ export const SHELF = [
       'Province of Chili': 'Q2604022', Treaty: 'Q847137', Venice: 'Q4948',
     },
   },
+  {
+    // Kipling's poem, whole: seven stanzas, the Articles shelf's second text (step 8e, 18 December 2026), beside Twain's
+    // article of 1901, which answers it. It appeared in McClure's Magazine of February 1899 (vol. 12, no. 4) and in The
+    // Times of 4 February 1899; the text here is the one Kipling collected in The Five Nations (New York: Doubleday,
+    // Page & Co., 1903), as English Wikisource types it from a scan of that book, its three pages validated there.
+    slug: 'white-mans-burden',
+    title: 'The White Man’s Burden',
+    shelf: 'articles',
+    author: { name: 'Rudyard Kipling', qid: 'Q34743', born: 1865, died: 1936 },
+    translator: null,
+    work: { qid: 'Q908734', written: 1899, published: 1899 },
+    // The poem names no year or event; its years are those of its first printing, February 1899, the month the United
+    // States Senate ratified the treaty that ceded the Philippines (the McClure's printing's subtitle, "The United States
+    // and the Philippine Islands", which The Five Nations does not carry).
+    era: [1899, 1899],
+    wikisource: {
+      work: 'The Five Nations/The White Man\'s Burden',
+      index: 'The Five Nations.djvu',
+      pages: '99-101',
+      read: '2026-12-18',
+      verse: true,
+      licence: 'English Wikisource, The Five Nations/The White Man’s Burden, typed from a scan of The Five Nations (New York: Doubleday, Page & '
+        + 'Co., 1903), pp. 79–81, each page marked there as validated (Page revisions 8351345, 8351308 and 8351309). The poem is in the public '
+        + 'domain; Wikisource and its contributors, whose own additions are under CC BY-SA 4.0, are credited for the typing. The headers, page '
+        + 'numbers and links of their pages have been removed.',
+    },
+    published: 1903,
+    edition: 'The Five Nations (New York: Doubleday, Page & Co., 1903), pp. 79–81, as typed by English Wikisource',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Rudyard Kipling died on 18 January 1936 (Wikidata Q34743, date of death, read 18 December 2026; Wikisource, Author:Rudyard '
+        + 'Kipling, gives 1865–1936), so the term in Ireland and the UK (life plus 70 years: Copyright and Related Rights Act 2000, s.24; '
+        + 'CDPA s.12) ended on 31 December 2006. The poem was first published in February 1899 and the text here is that of The Five Nations '
+        + '(1903), and every work published before 1931 is in the public domain in the United States. The edition carries no one else’s words.',
+      checked: '2026-12-18',
+    },
+    // No position: the site's course does not name Kipling or the poem (fe/learning, read 18 December 2026), and no source read
+    // for this entry places it on the line from left to right (the suggestions file's "Right" is a suggestion with no source
+    // and is not used).
+    positionNone: 'applies-none',
+    // The poem under its title, one chapter; each stanza a block of verse, its lines as the book sets them. Compared with
+    // the scan of McClure's Magazine of February 1899 (Internet Archive, sim_new-mcclures-magazine_mcclures-magazine_1899-02_12_4,
+    // its OCR read 18 December 2026, which has the poem's last three stanzas only, its first page wanting), at the three
+    // places it has: the 1903 text is Kipling's revision, and differs from the 1899 printing in words as well as stops —
+    // stanza five "And reap his old reward:" (1899 "reward—"), stanza six "To cloak your weariness; / By all ye cry or
+    // whisper, … The silent, sullen peoples / Shall weigh your Gods and you" (1899 "cloke", "will or whisper", "silent
+    // sullen", "your God"), stanza seven "The lightly proffered laurel, / The easy, ungrudged praise." (1899
+    // "lightly-proffered", "easy ungrudged praise:") and "The judgment of your peers!" (1899 "peers."). The text kept is
+    // the 1903 book's, word for word as Wikisource types it.
+    layout: {
+      opens: /^THE WHITE MAN'S BURDEN$/,
+      sections: [{ heading: /^THE WHITE MAN'S BURDEN$/, n: 1, title: 'The White Man’s Burden' }],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+    },
+    // Tagging decisions (see the Prince's for the form).
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // "the White Man’s burden": the man of the refrain, not the Isle of Man. The poem names no person, place or state;
+      // its Famine, Sloth, Folly and Freedom are personified ideas, left plain.
+      ...untag('Man'),
+    },
+  },
 
   /* ---------- Augmented Papers (content order step 8c, 18 December 2026) ----------
      Recent papers carried under the open licence their publishers state, not books out of copyright: each is on the
@@ -9546,6 +9984,15 @@ const DEATH_SOURCES = {
   'Woodrow Wilson': `${wdLater('Q34296', 1924, '17 December 2026')}; Wikisource, Author:Thomas Woodrow Wilson, gives the same year, read the same day`,
   // Step 8d (18 December 2026): the Articles shelf's first text.
   'Mark Twain': `${wdLater('Q7245', 1910, '18 December 2026')} (21 April 1910); Wikisource, Author:Samuel Langhorne Clemens, lists the article (1901), read the same day`,
+  // Step 8e, first batch (18 December 2026).
+  'John Reed': `${wdLater('Q310800', 1920, '18 December 2026')} (17 October 1920); English Wikipedia, John Reed (journalist), gives `
+    + '17 October 1920, and Wikisource, Author:John Reed, 1887–1920, both read the same day',
+  'Rudyard Kipling': `${wdLater('Q34743', 1936, '18 December 2026')} (18 January 1936); Wikisource, Author:Rudyard Kipling, gives 1865–1936, read the same day`,
+  'Hilaire Belloc': `${wdLater('Q333106', 1953, '18 December 2026')} (16 July 1953); Wikisource, Author:Hilaire Belloc, gives 1870–1953 and lists The Servile State (1912), read the same day`,
+  'Gustave Le Bon': `${wdLater('Q294572', 1931, '18 December 2026')} (13 December 1931); Wikisource, Author:Gustave Le Bon, gives 1841–1931, read the same day`,
+  'Bernard Miall': `${wdLater('Q16943961', 1953, '18 December 2026')} (the item: "translator (1876–1953)"); Wikisource, Author:Bernard Miall, gives `
+    + '1876–1953, read the same day. They are no independent record of each other (the page shows the item\'s dates), and no other was read; the '
+    + 'title page of the 1913 printing (Internet Archive, cu31924024309753) names him as the translator',
 };
 // What is missing for an "unconfirmed" book, beyond the bare fact that a death year was not found.
 const EU_MISSING = {

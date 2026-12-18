@@ -1,0 +1,28 @@
+{
+ "slug": "white-mans-burden",
+ "title": "The White Man’s Burden",
+ "author": "Rudyard Kipling",
+ "year": 1899,
+ "era": [1899,1899],
+ "bound": {"text":1899,"notes":1899},
+ "generated": "2026-12-18T17:07:13.505Z",
+ "threshold": 0.75,
+ "minMentions": 2,
+ "rules": "Names the lake does not know, seen at least minMentions times (twice unless the head says otherwise), resolved against Wikidata. A record at or over the threshold is auto and fed to the lake (lake/scripts/adapters.mjs, bibliotheca); under it, review, fed only once a human flips it. Overrides, kept by every run: { \"name\": \"<as in the text>\", \"qid\": \"Q…\" } (the name means that item: auto, or the decision given with it), { \"name\", \"decision\": \"auto\" | \"review\" | \"skip\" } (skip: a false positive, never fed), { \"qid\", \"decision\": \"skip\" } (that item under any name), each with a \"note\" saying why; \"local\": true with a name keeps the name out of the lake though its entity is fed (a title, or a name other books give other men), and \"shelf\": false proposes no shelf decision for it, and \"placed\": true brings in an entity whose only name in the book is another's, at the places the shelf gives it. A record's local names (one-word given names the entity lacks on Wikidata, and the overrides' local names) are kept out of the lake; the report proposes shelf decisions that give them back to it in this book.",
+ "counts": {"names":4,"resolved":0,"entities":0,"auto":0,"review":0,"unresolved":2,"skipped":2},
+ "overrides": [
+  {"name":"White","decision":"skip","note":"\"the White Man’s burden\", not the town in South Dakota"},
+  {"name":"By","decision":"skip","note":"the word \"by\" opening a line"},
+  {"name":"Go","decision":"skip","note":"the word \"go\" opening a line"}
+ ],
+ "records": [
+ ],
+ "skipped": [
+  {"name":"By","aliases":[],"qid":"Q838748","label":"By","mentions":3,"note":"the word \"by\" opening a line"},
+  {"name":"Go","aliases":[],"qid":"Q25287","label":"Gothenburg","mentions":2,"note":"the word \"go\" opening a line"}
+ ],
+ "unresolved": [
+  {"name":"Take","mentions":7,"first":{"ch":1,"p":"c01-v01"},"contexts":["c01-v01: [Take] up the White Man’s burden— Send forth the be…","c01-v02: [Take] up the White Man’s burden— In patience to ab…","c01-v03: [Take] up the White Man’s burden— The savage wars o…"],"why":"no candidate fits: Q43 Turkey (first dated 1923, after 1899); Q26372 Takeshi Kitano (first dated 1947, after 1899); Q94933 Take-Two Interactive (first dated 1993, after 1899)"},
+  {"name":"White Man","mentions":7,"first":{"ch":1,"p":"c01-v01"},"contexts":["c01-v01: Take up the [White Man]’s burden— Send forth the best ye breed— Go b…","c01-v02: Take up the [White Man]’s burden— In patience to abide, To veil the …","c01-v03: Take up the [White Man]’s burden— The savage wars of peace— Fill ful…"],"why":"Wikidata has no item of that name"}
+ ]
+}

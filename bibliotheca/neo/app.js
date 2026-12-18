@@ -306,10 +306,13 @@ function euSentence(r, subject = 'the text') {
 /* The book's chapters as it numbers them ("Chapter XII", "Book II, Chapter III"), and what else it has: the one other
    piece by its title ("26 chapters and the dedication", "15 chapters and the prefaces"), or how many there are (Smith's
    introductions and appendix, the five pieces before On War's Book I). A book divided into sections counts sections
-   (the Communist Manifesto's four), and one of numbered papers ("No. XLIX", the Federalist) its papers. A lone piece
-   with a title too long to name here (the note before Burke's letter) is counted. */
+   (the Communist Manifesto's four), one of numbered papers ("No. XLIX", the Federalist) its papers, and one of parts
+   ("Part XIII", the Treaty of Versailles) its parts. A lone piece with a title too long to name here (the note before
+   Burke's letter) is counted. A text in one piece, numbered or not (Wilson's address of 8 January 1918), is one piece. */
 function contentsLine(chapters) {
-  const unit = chapters.some(c => /\bSection [IVXLCDM]+$/.test(c.heading || '')) ? 'Section' : chapters.every(c => /^No\. [IVXLCDM]+$/.test(c.heading || '')) ? 'No.' : 'Chapter';
+  if (chapters.length === 1) return '<b>1</b> piece';
+  const unit = chapters.some(c => /\bSection [IVXLCDM]+$/.test(c.heading || '')) ? 'Section' : chapters.every(c => /^No\. [IVXLCDM]+$/.test(c.heading || '')) ? 'No.'
+    : chapters.some(c => /^Part [IVXLCDM]+$/.test(c.heading || '')) ? 'Part' : 'Chapter';
   const isNumbered = c => unit === 'No.' || new RegExp(`\\b${unit} [IVXLCDM]+$`).test(c.heading || '');
   const numbered = chapters.filter(isNumbered).length, other = chapters.length - numbered;
   const lone = other === 1 ? chapters.find(c => !isNumbered(c)).title || 'front matter' : '', name = unit === 'No.' ? 'paper' : unit.toLowerCase();
@@ -548,7 +551,7 @@ function renderSources() {
   const ownPictures = ai && !!b.pictures; // the Fixed Stars: its "Pictures." paragraph takes the stills too
   const stillsP = stills && !ownPictures ? `<p id="src-stills"><b>${esc(PICTURES_HEAD)}</b> ${stills}</p>` : '';
   const head = ai ? translatedSources(b, checked, ownPictures ? stills : '') + stillsP
-    : `<p><b>Text.</b> ${esc(b.title)} by ${esc(a.name || '')}${coauthors(b)}${t ? `, translated by ${esc(t.name)}` : ''}${e.published ? ` (${esc(e.published)})` : ''}: ${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noreferrer">${esc(e.source || 'source')}${e.id ? ` ${esc(e.id)}` : ''}</a>` : esc(e.source || '')}. ${esc(e.licence || '')}</p>
+    : `<p><b>Text.</b> ${esc(b.title)} ${a.role === 'parties' ? `between ${esc(a.name.replace(/^The /, 'the '))}` : `by ${esc(a.name || '')}`}${coauthors(b)}${t ? `, translated by ${esc(t.name)}` : ''}${e.published ? ` (${esc(e.published)})` : ''}: ${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noreferrer">${esc(e.source || 'source')}${e.id ? ` ${esc(e.id)}` : ''}</a>` : esc(e.source || '')}. ${esc(e.licence || '')}</p>
     <p><b>Rights.</b> ${pd(r.us) ? 'Public domain in the United States' : `United States: ${esc(r.us)}`}; ${pd(r.uk) ? (unknownDeaths(r) ? `treated as public domain in Ireland and the United Kingdom, the death date of ${esc(unknownDeaths(r))} not having been found after a reasonable search` : 'public domain in the United Kingdom') : `United Kingdom: ${esc(r.uk)}`}. ${esc(r.basis || '')}${checked ? ` Checked ${esc(checked)}.` : ''}${euSentence(r)}</p>${stillsP}`;
   $('#sources').innerHTML = `
     ${head}

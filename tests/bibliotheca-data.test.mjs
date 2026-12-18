@@ -11,7 +11,7 @@ import { readFileSync, statSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { stripBoilerplate, normalise, roman, sentenceCase, splitChapters } from '../bibliotheca/scripts/text.mjs';
 import { buildAliasIndex, tagText, tagBook, newStats, report, firstYear, fold, loadLake, TYPE_RANK, typeRank, choose, placeDecisions, placeSpans } from '../bibliotheca/scripts/tag-terms.mjs';
-import { SHELF, shelfEntry, checkRights, checkEuRights, indexEntry, bookJson, BOOKS, INDEX, ROOT, MAX_BYTES, CACHE } from '../bibliotheca/scripts/shelf.mjs';
+import { SHELF, shelfEntry, checkRights, checkEuRights, officialTerms, indexEntry, bookJson, BOOKS, INDEX, ROOT, MAX_BYTES, CACHE } from '../bibliotheca/scripts/shelf.mjs';
 import { expandBook, compactBook, isCompact } from '../bibliotheca/lib/terms.js';
 import { servedTranslated } from '../bibliotheca/scripts/translated.mjs';
 import { bookRecord, splitWork, splitBook, titleCase, caseCounts, sourceFile, bookText } from '../bibliotheca/scripts/build-book.mjs';
@@ -383,11 +383,14 @@ test('shelf: every book is public domain in the US and the UK by its dates, and 
     const source = [Number.isInteger(e.gutenberg), Boolean(e.scan), Boolean(e.wikisource)].filter(Boolean).length === 1
       && (!e.wikisource || (/\.djvu$/.test(e.wikisource.index) && /^\d+(-\d+)?(,\d+(-\d+)?)*$/.test(e.wikisource.pages) && /public domain.*CC BY-SA 4\.0/.test(e.wikisource.licence)))
       && (!e.scan || (/^[\w.-]+$/.test(e.scan.id) && reading && /^\d+-\d+(,\d+-\d+)*$/.test(e.scan.pages) && /public domain/.test(e.scan.licence)));
-    assert.ok(e.title && e.author?.qid && source && chapter instanceof RegExp && Number.isInteger(e.work?.published) && e.era?.length === 2, `${e.slug} is complete`);
+    // An official act (author.role "parties": the Treaty of Versailles, 17 December 2026) names its makers, the States,
+    // not a person: it has no Wikidata person, and its terms are the act's own (rights.official, officialTerms), a reason each.
+    const parties = e.author?.role === 'parties';
+    assert.ok(e.title && (parties ? e.author.name && e.author.qid === null && officialTerms(e).length >= 2 : e.author?.qid) && source && chapter instanceof RegExp && Number.isInteger(e.work?.published) && e.era?.length === 2, `${e.slug} is complete`);
     // A reason for every person whose words the edition carries, and one for the publication; the finding in words
     // names each one's death and the edition's year, and the dates bear it out.
-    const people = [e.author, e.translator, ...(e.editors || [])].filter(Boolean);
-    assert.equal(checkRights(e).length, people.length + 1, `${e.slug}: a reason per term`);
+    const people = [parties ? null : e.author, e.translator, ...(e.editors || [])].filter(Boolean);
+    assert.equal(checkRights(e).length, people.length + (parties ? e.rights.official.length : 0) + 1, `${e.slug}: a reason per term`);
     // (a translator whose death date a reasonable search did not find: the basis names her and says so, and the record
     // of the search is there: rights.unknown)
     for (const who of people) {
@@ -437,7 +440,9 @@ test('shelf: every book has an EU finding, "pd" only when every death is 70 year
     assert.deepEqual(book.rights.euBasis, b, at('and its basis'));
     assert.match(b.rule || '', /life plus 70 years[\s\S]*Directive 2006\/116\/EC[\s\S]*Copyright and Related Rights Act 2000, s\.24/, at('the rule named'));
     assert.match(b.checked || '', /^\d{4}-\d{2}-\d{2}$/, at('the day of the finding'));
-    for (const who of [e.author, e.translator, ...(e.editors || [])].filter(Boolean)) {
+    // The makers of an official act are not a person: its terms are the act's own, carried in the basis (official).
+    if (e.author?.role === 'parties') assert.deepEqual(b.official, officialTerms(e), at('the official act’s terms'));
+    for (const who of [e.author?.role === 'parties' ? null : e.author, e.translator, ...(e.editors || [])].filter(Boolean)) {
       if (who.died === null) {
         assert.ok((b.missing || []).some(m => m.includes(who.name)), at(`${who.name}'s missing death year is named`));
         continue;
@@ -537,6 +542,12 @@ const STATED = {
   'reflections-on-the-revolution-in-france': { n: range(0, 13), notes: 57, verse: 7, words: [97400, 98400] },
   'the-federalist': { n: range(1, 85), notes: 66, verse: 0, words: [190000, 192000] },
   'reflections-on-violence': { n: [0, 1, 2, ...range(101, 107), 800], notes: 378, unmarked: 1, verse: 0, words: [96700, 97800] },
+  // The three of 17 December 2026. Mahan's preface and introductory (0) and fourteen chapters, his notes at the end of
+  // the file (notes 'end'), the captions of his plans in the text; the treaty's Powers and plenipotentiaries (0) and its
+  // fifteen parts, its tables and lists in columns, no notes; Wilson's address of 8 January 1918, one chapter.
+  'influence-of-sea-power-upon-history': { n: range(0, 14), notes: 245, verse: 1, words: [198200, 199200] },
+  'treaty-of-versailles': { n: range(0, 15), notes: 0, verse: 48, words: [77700, 78300] },
+  'fourteen-points-address': { n: [1], notes: 0, verse: 0, words: [2450, 2550] },
 };
 
 test('built: the-prince.json follows the data contract', () => {
@@ -683,7 +694,9 @@ test('form: a book file stores each entity once and a term as its place and key;
   // stays at 2 MiB.
   assert.equal(MAX_BYTES, 2 * 1024 * 1024);
   const files = readdirSync(BOOKS).filter(f => f.endsWith('.json'));
-  assert.equal(files.length, 28);
+  // 28, and since 17 December 2026 Mahan's Influence of Sea Power upon History, the Treaty of Versailles and Wilson's
+  // Fourteen Points address.
+  assert.equal(files.length, 31);
   for (const f of files) {
     const text = readFileSync(join(BOOKS, f), 'utf8'), raw = JSON.parse(text);
     assert.ok(isCompact(raw), `${f}: the stored form`);
@@ -797,6 +810,9 @@ test('built: every term has valid offsets, a whole word, a known string of its e
   for (const [e, book] of shelfBooks) {
     const { book: forString } = placeDecisions(e.decisions), placed = placedSpans(e, book);
     const decided = new Map(Object.entries(forString).filter(([k]) => !/^Q\d+$/.test(k)).map(([k, v]) => [fold(k.replace(/^the\s+/i, '')), v]));
+    // A decided string in lower case is a common noun, which the tagger matches in any case (tag-terms.mjs
+    // buildAliasIndex: "Hybrids" opening a heading is Darwin's "hybrids", decided for hybrid; the books' ideas, ideas.mjs).
+    const decidedAnyCase = new Map([...decided].filter(([k]) => !/^\p{Lu}/u.test(k)).map(([k, v]) => [k.toLowerCase(), v]));
     const excluded = new Set(Object.entries(e.decisions || {}).filter(([k, v]) => /^Q\d+$/.test(k) && v === null).map(([k]) => k));
     for (const c of book.chapters) for (const p of c.paragraphs) {
       let last = 0;
@@ -818,6 +834,7 @@ test('built: every term has valid offsets, a whole word, a known string of its e
         // shelf decides goes where it says, and one it leaves untagged is never a term.
         if (placed.has(here)) assert.equal(placed.get(here), t.qid, `${at}: "${matched}" follows the shelf's decision for its place`);
         else if (decided.has(key)) assert.equal(decided.get(key), t.qid, `${at}: "${matched}" follows the shelf's decision`);
+        else if (decidedAnyCase.has(key.toLowerCase())) assert.equal(decidedAnyCase.get(key.toLowerCase()), t.qid, `${at}: "${matched}" follows the shelf's decision, in any case`);
         else {
           const known = [ent.label, ...ent.aliases].map(s => fold(s.replace(/^the\s+/i, '')));
           assert.ok(known.some(k => k === key || (k === k.toLowerCase() && k === key.toLowerCase())), `${at}: "${matched}" is a name of ${t.qid} ${ent.label}`);
@@ -886,7 +903,18 @@ test('built: every term is of its text’s time: first dated by the time the tex
   // - Rhode Island, North Carolina, Vermont, Kentucky and Maine in the Federalist of 1787 and 1788: places and States of
   //   the book's own day, which Wikidata dates by their admission to the Union, 1789 to 1820 (the overrides marked "late"
   //   in bibliotheca/data/cast/the-federalist.json); so too Corsica, the island, in Sorel's of 1908 (dated 1970, its region's).
-  const ALLOWED = new Set(['Q209842', 'Q1387', 'Q1454', 'Q16551', 'Q1603', 'Q724', 'Q14112']);
+  // - Saint Lucia, Dunkirk, Sint Eustatius, Puerto Rico, Piedmont, Madeira and Pondicherry in Mahan's of 1890: islands, ports and a
+  //   region of the book's own wars, which Wikidata dates by later statuses, 1898 to 2010 (the overrides marked "late" in
+  //   bibliotheca/data/cast/influence-of-sea-power-upon-history.json); and there too Brimstone Hill, the fortress of St.
+  //   Kitts besieged in 1782, whose item is the national park of 1987 round it (18 December 2026).
+  // - The Territory of the Saar Basin, the Free City of Danzig and Hankow in the Treaty of Versailles of 1919: the first
+  //   two are what the treaty itself sets up, which Wikidata dates from 1920, when they came to be; Hankow the town,
+  //   which it dates from 1921 (the overrides marked "late" in bibliotheca/data/cast/treaty-of-versailles.json, and the
+  //   shelf's decisions 'Saar Basin' and Hankow, 18 December 2026).
+  // - The Permanent Court of International Justice in the Treaty of Versailles: Article 14 provides for it and Part XIII
+  //   sends disputes to it by that name; it first sat in 1922, the year Wikidata dates it from (18 December 2026).
+  const ALLOWED = new Set(['Q209842', 'Q1387', 'Q1454', 'Q16551', 'Q1603', 'Q724', 'Q14112', 'Q760', 'Q45797', 'Q26180', 'Q1183', 'Q1216', 'Q26253', 'Q639421',
+    'Q200521', 'Q170361', 'Q216173', 'Q1208250', 'Q838946']);
   const lake = loadLake(), late = [];
   for (const row of shelfIndex.books) {
     const book = readBookFile(join(BOOKS, `${row.slug}.json`));

@@ -30,7 +30,7 @@ import { schoolSelfTags } from './thinkers.mjs';
 import { applySourceLinks, readSourceLinks } from './source-links.mjs';
 import { beliefTags, branchTags, spans, living, floruitClaim, FLORUIT_NOTE } from './beliefs.mjs';
 import { indexNote } from './index-notes.mjs';
-import { applySeeAlso } from './relations.mjs';
+import { applySeeAlso, applyBroader } from './relations.mjs';
 
 const here = fileURLToPath(new URL('.', import.meta.url));
 const jdpiDir = resolve(here, '../..');
@@ -517,6 +517,11 @@ if (namesBack.length) console.log(`${namesBack.length} short names kept as label
 const seeAlso = applySeeAlso(records);
 console.log(`See also: ${seeAlso.on.length} entries (${seeAlso.on.join(', ') || 'none'})`);
 for (const s of seeAlso.skipped) console.log(`See also skipped: ${s}`);
+// "Broader idea" and "Narrower ideas" between two ideas, from the hand-kept, sourced table beside it (relations.mjs
+// BROADER; the IDEAS build of 17 December 2026), in the same final pass and on the same terms: it keeps and drops nothing.
+const broader = applyBroader(records);
+console.log(`Broader idea: ${broader.on.length} entries`);
+for (const s of broader.skipped) console.log(`Broader idea skipped: ${s}`);
 // A school's entry carries its own School value, also when it is in the lake only as a thinker's related entry
 // (thinkers.mjs schoolSelfTags), in a full build and in --only alike.
 const ownSchools = schoolSelfTags(records);

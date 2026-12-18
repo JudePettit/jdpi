@@ -706,6 +706,74 @@
           "died": [{ "name": "Friedrich Hermann Hartmann", "year": 1902, "source": "https://www.wikidata.org/wiki/Q48038094" }],
           "motion": { "kind": "pan", "from": [50, 30, 1.04], "to": [50, 20, 1.14], "seconds": 22 } }
       ]
+    },
+    "influence-of-sea-power-upon-history": {
+      "pictures": [
+        { "id": "mahan-purdy", "place": "front", "file": "File:Alfred-Thayer-Mahan.jpg", "basis": "pd-old", "titleFrom": "description",
+          "alt": "Alfred Thayer Mahan in uniform, photographed by J. E. Purdy of Boston",
+          "died": [{ "name": "J. E. Purdy", "year": 1933, "source": "https://www.wikidata.org/wiki/Q18673008" }],
+          "motion": { "kind": "pan", "from": [50, 30, 1.04], "to": [50, 20, 1.14], "seconds": 22 } },
+        { "id": "colbert-champaigne", "place": { "chapters": [1, 1] }, "file": "File:Colbert1666.jpg", "basis": "pd-art",
+          "alt": "Jean-Baptiste Colbert, painted by Philippe de Champaigne",
+          "died": [{ "name": "Philippe de Champaigne", "year": 1674, "source": "https://www.wikidata.org/wiki/Q314814" }],
+          "motion": { "kind": "pan", "from": [50, 25, 1.04], "to": [50, 40, 1.12], "seconds": 24 } },
+        { "id": "four-days-storck", "place": { "chapters": [2, 2] }, "file": "File:Abraham Storck - The Four Days’ Battle - 84.31 - Minneapolis Institute of Arts.jpg", "basis": "pd-art",
+          "alt": "The Four Days’ Battle of June 1666, painted by Abraham Storck",
+          "died": [{ "name": "Abraham Storck", "year": 1708, "source": "https://www.wikidata.org/wiki/Q330635" }],
+          "motion": { "kind": "pan", "from": [25, 50, 1.06], "to": [75, 50, 1.1], "seconds": 26 } },
+        { "id": "solebay-van-de-velde", "place": { "chapters": [3, 3] }, "file": "File:Burning of the Royal James at the Battle of Solebay.jpg", "basis": "pd-art",
+          "alt": "The burning of the Royal James at the battle of Solebay, 1672, by Willem van de Velde the Younger",
+          "died": [{ "name": "Willem van de Velde (II)", "year": 1707, "source": "https://www.wikidata.org/wiki/Q432266" }],
+          "motion": { "kind": "pan", "from": [30, 50, 1.04], "to": [70, 50, 1.1], "seconds": 26 } },
+        { "id": "la-hogue-van-de-velde", "place": { "chapters": [4, 4] }, "file": "File:Willem van de Velde the Younger - The Sea Battle at la Hogue, c. 1701 - Google Art Project.jpg", "basis": "pd-art",
+          "alt": "The sea battle at La Hogue, 1692, painted by Willem van de Velde the Younger about 1701",
+          "died": [{ "name": "Willem van de Velde the Younger", "year": 1707, "source": "https://www.wikidata.org/wiki/Q432266" }],
+          "motion": { "kind": "pan", "from": [70, 50, 1.04], "to": [30, 50, 1.1], "seconds": 26 } },
+        { "id": "malaga-sailmaker", "place": { "chapters": [5, 5] }, "file": "File:Battle of Malaga, 1704.jpg", "basis": "pd-art",
+          "alt": "The battle of Malaga, 13 August 1704, painted by Isaac Sailmaker",
+          "died": [{ "name": "Isaac Sailmaker", "year": 1721, "source": "https://www.wikidata.org/wiki/Q426730" }],
+          "motion": { "kind": "pan", "from": [30, 50, 1.04], "to": [70, 50, 1.1], "seconds": 26 } },
+        { "id": "toulon-1744-toms", "place": { "chapters": [7, 7] }, "file": "File:Toulon, 1744 RCIN 729009.jpg", "basis": "pd-art",
+          "alt": "The English, French and Spanish fleets at the opening of the battle off Toulon in February 1744, engraved by William Henry Toms",
+          "died": [{ "name": "William Henry Toms", "year": 1765, "source": "https://www.wikidata.org/wiki/Q8012191" }],
+          "motion": { "kind": "pan", "from": [35, 50, 1.04], "to": [65, 50, 1.12], "seconds": 26 } },
+        { "id": "quiberon-serres", "place": { "chapters": [8, 8] }, "file": "File:The Battle of Quiberon Bay.jpg", "basis": "pd-art",
+          "alt": "The battle of Quiberon Bay, 20 November 1759, painted by Dominic Serres",
+          "died": [{ "name": "Dominic Serres", "year": 1793, "source": "https://www.wikidata.org/wiki/Q3035468" }],
+          "motion": { "kind": "pan", "from": [30, 50, 1.04], "to": [70, 50, 1.1], "seconds": 26 } },
+        { "id": "ushant-gudin", "place": { "chapters": [9, 9] }, "file": "File:Combat d'Ouessant juillet 1778 par Theodore Gudin.jpg", "basis": "pd-art",
+          "alt": "The battle of Ushant, 23 July 1778, painted by Théodore Gudin in 1839",
+          "died": [{ "name": "Théodore Gudin", "year": 1880, "source": "https://www.wikidata.org/wiki/Q555885" }],
+          "motion": { "kind": "pan", "from": [30, 50, 1.04], "to": [70, 50, 1.1], "seconds": 26 } },
+        { "id": "chesapeake-gudin", "place": { "chapters": [10, 10] }, "file": "File:Combat naval devant la Chesapeake, 3 septembre 1781.jpg", "basis": "pd-art",
+          "alt": "The naval battle off the Chesapeake, September 1781, painted by Théodore Gudin",
+          "died": [{ "name": "Théodore Gudin", "year": 1880, "source": "https://www.wikidata.org/wiki/Q555885" }],
+          "motion": { "kind": "pan", "from": [20, 50, 1.04], "to": [80, 50, 1.1], "seconds": 28 } },
+        { "id": "cuddalore-jugelet", "place": { "chapters": [12, 12] }, "file": "File:Combat naval en rade de Gondelour, 20 juin 1783.jpg", "basis": "pd-art",
+          "alt": "The naval battle off Cuddalore (Gondelour), 20 June 1783, painted by Auguste Jugelet in 1836",
+          "died": [{ "name": "Auguste Jugelet", "year": 1874, "source": "https://www.wikidata.org/wiki/Q2871248" }],
+          "motion": { "kind": "pan", "from": [30, 50, 1.04], "to": [70, 50, 1.1], "seconds": 26 } },
+        { "id": "saints-whitcombe", "place": { "chapters": [13, 13] }, "file": "File:La bataille des Saintes le 12 avril 1782 vue par le peintre Thomas Whitcombe.jpg", "basis": "pd-art",
+          "alt": "The battle of the Saints, 12 April 1782, painted by Thomas Whitcombe",
+          "died": [{ "name": "Thomas Whitcombe", "year": 1824, "source": "https://www.wikidata.org/wiki/Q2676635" }],
+          "motion": { "kind": "pan", "from": [25, 50, 1.04], "to": [75, 50, 1.1], "seconds": 26 } }
+      ]
+    },
+    "treaty-of-versailles": {
+      "pictures": [
+        { "id": "versailles-orpen", "place": "front", "file": "File:William Orpen - The Signing of Peace in the Hall of Mirrors.jpg", "basis": "pd-art",
+          "alt": "The signing of the treaty in the Hall of Mirrors at Versailles on 28 June 1919, painted by William Orpen: Dr Johannes Bell signs for Germany before the seated plenipotentiaries",
+          "died": [{ "name": "William Orpen", "year": 1931, "source": "https://www.wikidata.org/wiki/Q922483" }],
+          "motion": { "kind": "pan", "from": [50, 75, 1.06], "to": [50, 82, 1.18], "seconds": 24 } }
+      ]
+    },
+    "fourteen-points-address": {
+      "pictures": [
+        { "id": "wilson-sargent", "place": "front", "file": "File:Portrait of Woodrow Wilson P1893.jpg", "basis": "pd-art",
+          "alt": "Woodrow Wilson seated in an armchair, painted by John Singer Sargent in 1917",
+          "died": [{ "name": "John Singer Sargent", "year": 1925, "source": "https://www.wikidata.org/wiki/Q155626" }],
+          "motion": { "kind": "pan", "from": [50, 30, 1.04], "to": [50, 22, 1.14], "seconds": 22 } }
+      ]
     }
   },
   "refused": [
@@ -746,6 +814,8 @@
     { "book": "wealth-of-nations-1", "for": "chapter 104 (Servius Tullius)", "file": "File:Servius Tullius by Frans Huys.jpg", "read": "2026-12-17", "why": "the 500 px image is 180,256 bytes, over 150,000" },
     { "book": "wealth-of-nations-1", "for": "chapter 111 (the mines of Potosi)", "file": "File:Cerro ricco.jpg", "read": "2026-12-17", "why": "a photograph marked public domain without the photographer's own release" },
     { "book": "wealth-of-nations-2", "for": "chapter 409 (Quesnay)", "file": "File:Quesnay Portrait.jpg", "read": "2026-12-17", "why": "the artist is given as an unidentified painter, which the rule for unknown authors does not read" },
-    { "book": "communist-manifesto", "for": "the preface (Engels)", "file": "File:Friedrich Engels portrait (cropped).jpg", "read": "2026-12-17", "why": "the author line also names the unnamed hand that cropped it and gives William Hall's death only as about 1898" }
+    { "book": "communist-manifesto", "for": "the preface (Engels)", "file": "File:Friedrich Engels portrait (cropped).jpg", "read": "2026-12-17", "why": "the author line also names the unnamed hand that cropped it and gives William Hall's death only as about 1898" },
+    { "book": "influence-of-sea-power-upon-history", "for": "chapter 11 (the great siege of Gibraltar)", "file": "File:The Siege of Gibraltar, 1782 by George Carter.jpg", "read": "2026-12-17", "why": "Wikidata has no item for the painter George Carter (1737-1794) to read his death year from, and the file page records third-party copyright claims" },
+    { "book": "influence-of-sea-power-upon-history", "for": "chapter 10 (the fleet action off Grenada, 1779)", "file": "File:Combat naval de la Grenade.png", "read": "2026-12-17", "why": "the 500 px image is 197,967 bytes, over 150,000" }
   ]
 }

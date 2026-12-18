@@ -1,0 +1,530 @@
+{
+ "slug": "influence-of-sea-power-upon-history",
+ "built": "2026-12-17",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "mahan-purdy",
+   "place": "front",
+   "file": "File:Alfred-Thayer-Mahan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alfred-Thayer-Mahan.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Alfred-Thayer-Mahan.jpg/500px-Alfred-Thayer-Mahan.jpg",
+   "width": 500,
+   "height": 721,
+   "title": "Alfred Thayer Mahan (27 September 1840–1 December 1914); Admiral in the United States Navy Description from Library of Congress website: TITLE: [Alfred Thayer…",
+   "author": "J. E. Purdy, Boston, Massachusetts",
+   "date": "circa 1904",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-old",
+   "died": [
+    {
+     "name": "J. E. Purdy",
+     "year": 1933,
+     "source": "https://www.wikidata.org/wiki/Q18673008"
+    }
+   ],
+   "bytes": 68451,
+   "read": "2026-12-17",
+   "alt": "Alfred Thayer Mahan in uniform, photographed by J. E. Purdy of Boston",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     20,
+     1.14
+    ],
+    "seconds": 22
+   }
+  },
+  {
+   "id": "colbert-champaigne",
+   "place": {
+    "chapters": [
+     1,
+     1
+    ]
+   },
+   "file": "File:Colbert1666.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Colbert1666.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Colbert1666.jpg/500px-Colbert1666.jpg",
+   "width": 500,
+   "height": 639,
+   "title": "Portrait of Jean-Baptiste Colbert (1619–1683)",
+   "author": "Philippe de Champaigne",
+   "date": "1655",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Philippe de Champaigne",
+     "year": 1674,
+     "source": "https://www.wikidata.org/wiki/Q314814"
+    }
+   ],
+   "bytes": 54835,
+   "read": "2026-12-17",
+   "alt": "Jean-Baptiste Colbert, painted by Philippe de Champaigne",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     40,
+     1.12
+    ],
+    "seconds": 24
+   }
+  },
+  {
+   "id": "four-days-storck",
+   "place": {
+    "chapters": [
+     2,
+     2
+    ]
+   },
+   "file": "File:Abraham Storck - The Four Days’ Battle - 84.31 - Minneapolis Institute of Arts.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abraham_Storck_-_The_Four_Days%E2%80%99_Battle_-_84.31_-_Minneapolis_Institute_of_Arts.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Abraham_Storck_-_The_Four_Days%E2%80%99_Battle_-_84.31_-_Minneapolis_Institute_of_Arts.jpg/500px-Abraham_Storck_-_The_Four_Days%E2%80%99_Battle_-_84.31_-_Minneapolis_Institute_of_Arts.jpg",
+   "width": 500,
+   "height": 375,
+   "title": "The Four Days’ Battle",
+   "author": "Abraham Storck",
+   "date": "1666",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Abraham Storck",
+     "year": 1708,
+     "source": "https://www.wikidata.org/wiki/Q330635"
+    }
+   ],
+   "bytes": 60973,
+   "read": "2026-12-17",
+   "alt": "The Four Days’ Battle of June 1666, painted by Abraham Storck",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     25,
+     50,
+     1.06
+    ],
+    "to": [
+     75,
+     50,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "solebay-van-de-velde",
+   "place": {
+    "chapters": [
+     3,
+     3
+    ]
+   },
+   "file": "File:Burning of the Royal James at the Battle of Solebay.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Burning_of_the_Royal_James_at_the_Battle_of_Solebay.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Burning_of_the_Royal_James_at_the_Battle_of_Solebay.jpg/500px-Burning_of_the_Royal_James_at_the_Battle_of_Solebay.jpg",
+   "width": 500,
+   "height": 416,
+   "title": "Burning of the Royal James at the Battle of Solebay",
+   "author": "Willem van de Velde (II)",
+   "date": "circa 1675",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Willem van de Velde (II)",
+     "year": 1707,
+     "source": "https://www.wikidata.org/wiki/Q432266"
+    }
+   ],
+   "bytes": 50005,
+   "read": "2026-12-17",
+   "alt": "The burning of the Royal James at the battle of Solebay, 1672, by Willem van de Velde the Younger",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     30,
+     50,
+     1.04
+    ],
+    "to": [
+     70,
+     50,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "la-hogue-van-de-velde",
+   "place": {
+    "chapters": [
+     4,
+     4
+    ]
+   },
+   "file": "File:Willem van de Velde the Younger - The Sea Battle at la Hogue, c. 1701 - Google Art Project.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Willem_van_de_Velde_the_Younger_-_The_Sea_Battle_at_la_Hogue,_c._1701_-_Google_Art_Project.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Willem_van_de_Velde_the_Younger_-_The_Sea_Battle_at_la_Hogue%2C_c._1701_-_Google_Art_Project.jpg/500px-Willem_van_de_Velde_the_Younger_-_The_Sea_Battle_at_la_Hogue%2C_c._1701_-_Google_Art_Project.jpg",
+   "width": 500,
+   "height": 324,
+   "title": "The Sea Battle at la Hogue",
+   "author": "Willem van de Velde the Younger",
+   "date": "1701",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Willem van de Velde the Younger",
+     "year": 1707,
+     "source": "https://www.wikidata.org/wiki/Q432266"
+    }
+   ],
+   "bytes": 45806,
+   "read": "2026-12-17",
+   "alt": "The sea battle at La Hogue, 1692, painted by Willem van de Velde the Younger about 1701",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     70,
+     50,
+     1.04
+    ],
+    "to": [
+     30,
+     50,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "malaga-sailmaker",
+   "place": {
+    "chapters": [
+     5,
+     5
+    ]
+   },
+   "file": "File:Battle of Malaga, 1704.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Malaga,_1704.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Battle_of_Malaga%2C_1704.jpg/500px-Battle_of_Malaga%2C_1704.jpg",
+   "width": 500,
+   "height": 380,
+   "title": "The Battle of Malaga, 13 August 1704",
+   "author": "Isaac Sailmaker",
+   "date": "circa 1704",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Isaac Sailmaker",
+     "year": 1721,
+     "source": "https://www.wikidata.org/wiki/Q426730"
+    }
+   ],
+   "bytes": 69469,
+   "read": "2026-12-17",
+   "alt": "The battle of Malaga, 13 August 1704, painted by Isaac Sailmaker",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     30,
+     50,
+     1.04
+    ],
+    "to": [
+     70,
+     50,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "toulon-1744-toms",
+   "place": {
+    "chapters": [
+     7,
+     7
+    ]
+   },
+   "file": "File:Toulon, 1744 RCIN 729009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Toulon,_1744_RCIN_729009.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Toulon%2C_1744_RCIN_729009.jpg/500px-Toulon%2C_1744_RCIN_729009.jpg",
+   "width": 500,
+   "height": 334,
+   "title": "The Situation of the ENGLISH, FRENCH and SPANISH FLEETS, when they begun the Engagement in the MEDITERRANEAN, on the Eleventh of Feb.y 174¾. Cape Sicie bearing…",
+   "author": "William Henry Toms",
+   "date": "1745",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "William Henry Toms",
+     "year": 1765,
+     "source": "https://www.wikidata.org/wiki/Q8012191"
+    }
+   ],
+   "bytes": 66202,
+   "read": "2026-12-17",
+   "alt": "The English, French and Spanish fleets at the opening of the battle off Toulon in February 1744, engraved by William Henry Toms",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     35,
+     50,
+     1.04
+    ],
+    "to": [
+     65,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "quiberon-serres",
+   "place": {
+    "chapters": [
+     8,
+     8
+    ]
+   },
+   "file": "File:The Battle of Quiberon Bay.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Battle_of_Quiberon_Bay.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Battle_of_Quiberon_Bay.jpg/500px-The_Battle_of_Quiberon_Bay.jpg",
+   "width": 500,
+   "height": 290,
+   "title": "The Battle of Quiberon Bay, 20 November 1759",
+   "author": "Dominic Serres",
+   "date": "1779",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Dominic Serres",
+     "year": 1793,
+     "source": "https://www.wikidata.org/wiki/Q3035468"
+    }
+   ],
+   "bytes": 34863,
+   "read": "2026-12-17",
+   "alt": "The battle of Quiberon Bay, 20 November 1759, painted by Dominic Serres",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     30,
+     50,
+     1.04
+    ],
+    "to": [
+     70,
+     50,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "ushant-gudin",
+   "place": {
+    "chapters": [
+     9,
+     9
+    ]
+   },
+   "file": "File:Combat d'Ouessant juillet 1778 par Theodore Gudin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Combat_d%27Ouessant_juillet_1778_par_Theodore_Gudin.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Combat_d%27Ouessant_juillet_1778_par_Theodore_Gudin.jpg/500px-Combat_d%27Ouessant_juillet_1778_par_Theodore_Gudin.jpg",
+   "width": 500,
+   "height": 354,
+   "title": "French: Combat d'Ouessant, 23 juillet 1778 Battle of Ushant (1778)",
+   "author": "Théodore Gudin",
+   "date": "1839",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Théodore Gudin",
+     "year": 1880,
+     "source": "https://www.wikidata.org/wiki/Q555885"
+    }
+   ],
+   "bytes": 41984,
+   "read": "2026-12-17",
+   "alt": "The battle of Ushant, 23 July 1778, painted by Théodore Gudin in 1839",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     30,
+     50,
+     1.04
+    ],
+    "to": [
+     70,
+     50,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "chesapeake-gudin",
+   "place": {
+    "chapters": [
+     10,
+     10
+    ]
+   },
+   "file": "File:Combat naval devant la Chesapeake, 3 septembre 1781.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Combat_naval_devant_la_Chesapeake,_3_septembre_1781.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Combat_naval_devant_la_Chesapeake%2C_3_septembre_1781.jpg/500px-Combat_naval_devant_la_Chesapeake%2C_3_septembre_1781.jpg",
+   "width": 500,
+   "height": 215,
+   "title": "Combat naval devant la Chesapeake, 3 septembre 1781",
+   "author": "Théodore Gudin",
+   "date": "between 1801 and 1900",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Théodore Gudin",
+     "year": 1880,
+     "source": "https://www.wikidata.org/wiki/Q555885"
+    }
+   ],
+   "bytes": 20410,
+   "read": "2026-12-17",
+   "alt": "The naval battle off the Chesapeake, September 1781, painted by Théodore Gudin",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     20,
+     50,
+     1.04
+    ],
+    "to": [
+     80,
+     50,
+     1.1
+    ],
+    "seconds": 28
+   }
+  },
+  {
+   "id": "cuddalore-jugelet",
+   "place": {
+    "chapters": [
+     12,
+     12
+    ]
+   },
+   "file": "File:Combat naval en rade de Gondelour, 20 juin 1783.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Combat_naval_en_rade_de_Gondelour,_20_juin_1783.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Combat_naval_en_rade_de_Gondelour%2C_20_juin_1783.jpg/500px-Combat_naval_en_rade_de_Gondelour%2C_20_juin_1783.jpg",
+   "width": 500,
+   "height": 309,
+   "title": "Naval battle of Gondelour, june 20, 1783",
+   "author": "Auguste Jugelet",
+   "date": "1836",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Auguste Jugelet",
+     "year": 1874,
+     "source": "https://www.wikidata.org/wiki/Q2871248"
+    }
+   ],
+   "bytes": 40512,
+   "read": "2026-12-17",
+   "alt": "The naval battle off Cuddalore (Gondelour), 20 June 1783, painted by Auguste Jugelet in 1836",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     30,
+     50,
+     1.04
+    ],
+    "to": [
+     70,
+     50,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "saints-whitcombe",
+   "place": {
+    "chapters": [
+     13,
+     13
+    ]
+   },
+   "file": "File:La bataille des Saintes le 12 avril 1782 vue par le peintre Thomas Whitcombe.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:La_bataille_des_Saintes_le_12_avril_1782_vue_par_le_peintre_Thomas_Whitcombe.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/La_bataille_des_Saintes_le_12_avril_1782_vue_par_le_peintre_Thomas_Whitcombe.jpg/500px-La_bataille_des_Saintes_le_12_avril_1782_vue_par_le_peintre_Thomas_Whitcombe.jpg",
+   "width": 500,
+   "height": 267,
+   "title": "La bataille des Saintes le 12 avril 1782 vue par le peintre Thomas Whitcombe",
+   "author": "Thomas Whitcombe",
+   "date": "1782",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Thomas Whitcombe",
+     "year": 1824,
+     "source": "https://www.wikidata.org/wiki/Q2676635"
+    }
+   ],
+   "bytes": 27654,
+   "read": "2026-12-17",
+   "alt": "The battle of the Saints, 12 April 1782, painted by Thomas Whitcombe",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     25,
+     50,
+     1.04
+    ],
+    "to": [
+     75,
+     50,
+     1.1
+    ],
+    "seconds": 26
+   }
+  }
+ ]
+}

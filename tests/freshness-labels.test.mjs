@@ -215,7 +215,9 @@ describe('every entry\'s line today, worked out from the committed files', () =>
     assert.ok(!light.includes('kardashev/data/energy.json') && all.includes('kardashev/data/energy.json'));
     assert.ok(!light.includes('kino/scripts/cache.json') && all.includes('kino/scripts/cache.json'), 'Kino\'s 47 KB cache, read for one date, only where its line is shown in full');
     const lightBytes = light.filter(p => !/^https?:/.test(p)).reduce((n, p) => n + Buffer.byteLength(read(p).replace(/\r\n/g, '\n')), 0);
-    assert.ok(lightBytes < 60e3, `the files every page reads for the sidebar: ${lightBytes} bytes`);
+    // 64 KB since 18 December 2026 (was 60): Bibliotheca's index of books is among them and grows by about 420 bytes a
+    // book (31 books, 12.9 KB). Past this, give the sidebar a file of its own with the one date it reads.
+    assert.ok(lightBytes < 64e3, `the files every page reads for the sidebar: ${lightBytes} bytes`);
     assert.ok(!light.some(p => /^https?:/.test(p)) && all.includes('https://political-atlas.pages.dev/data/manifest.json'), 'another site\'s file only where its line is shown in full');
     assert.deepEqual(Object.keys(pick({ generated: 'x', latest: 'y', big: 'z', n: 1, long: 'a'.repeat(41) }, ['generated', 'latest', 'n', 'long'])), ['generated', 'latest']);
     const kardashev = freshnessLine(byId('kardashev'), reads, { now });

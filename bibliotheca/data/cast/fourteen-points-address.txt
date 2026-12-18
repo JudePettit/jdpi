@@ -1,0 +1,50 @@
+Address to Congress, 8 January 1918 (The Fourteen Points): the cast — 25 names the lake does not know, seen at least once (Wikidata: 0 requests, 220 answers from the cache)
+  resolved 11 into 10 records: 10 auto (fed to the lake), 0 review (fed once a human flips them); 8 unresolved; 6 skipped by the overrides
+  threshold 0.75; 15 overrides; era 1914–1918, names bound to 1918 (1918 for a name only a note uses)
+
+Auto: fed to the lake: 10
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.76  Q152283    organisation 1914–1918   Central Empires (7) + Central Powers            Central Powers — military coalition in World War I
+  0.56  Q23522     place                    Balkan (3)                                      Balkans — geopolitical and cultural region of Southeast Europe
+  0.50  Q526594    null                     territorial integrity (3)                       territorial integrity — principle under international law that prohibits states from the use of fo
+  0.77  Q140147    place        1017–       Brest-Litovsk (2)                               Brest — city of Belarus, capital of Byerastsye Region
+  0.37  Q1498487   null                     secret covenants (2)                            secret treaty — treaties between sovereign states hidden from public knowledge
+  0.78  Q155144    place        1871–1918   Alsace-Lorraine (1)                             Alsace–Lorraine — 1871–1918 territory of the German Empire
+  0.81  Q28513     polity       1867–1918   Austria-Hungary (1)                             Austria–Hungary — 1867–1918 empire in Central Europe
+  0.65  Q6514      place                    Dardanelles (1)                                 Dardanelles — strait in northwestern Turkey
+  0.75  Q134982    person       1863–1945   Lloyd George (1)                                David Lloyd George — Prime Minister of the United Kingdom from 1916 to 1922
+  0.44  Q160208    null         –1918       Reichstag (1)                                   Reichstag — parliament of Germany from 1871 to 1918
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 3, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Central Empires": 'Q152283', // Central Powers (in the shelf)
+  "Balkan": 'Q23522', // Balkans (in the shelf)
+  "Lloyd George": 'Q134982', // David Lloyd George (in the shelf)
+
+Skipped by the overrides: 6
+  "Russian" (7) → Q34266 Russian Empire: an adjective
+  "Turkish" (3) → Q12560 Ottoman Empire: an adjective
+  "Polish" (2) → Q172107 Polish–Lithuanian Commonwealth: an adjective
+  "Allies" (1) → Q215669 Allies of the First World War: “Germany and her Allies” (c01-p04): Germany's allies, not the Allies of the war
+  "French" (1) → Q30971 French Polynesia: an adjective
+  "Teutonic" (1) → Q48189 Teutonic Order: an adjective: “the Teutonic and Turkish statesmen”
+
+Unresolved: 8
+  "Absolute" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p09: II. [Absolute] freedom of navigation upon the seas, outside…
+  "Adequate" (1): no candidate fits: Q98177924 Adequate N. Mhlanga (undated and little known (0 sitelinks): a namesake); Q4682340 Adequate 7 (dated 2001, after 1918)
+        c01-p11: IV. [Adequate] guarantees given and taken that national arm…
+  "GENTLEMEN OF THE CONGRESS" (1): Wikidata has no item of that name
+        c01-p01: [GENTLEMEN OF THE CONGRESS]:
+  "German" (1): no candidate fits: Q16957 East Germany (first dated 1949, after 1918); Q183 Germany (first dated 1949, after 1918); Q189266 Eastern Front (first dated 1941, after 1918)
+        c01-p23: … program does remove. We have no jealousy of [German] greatness, and there is nothing in this prog…
+  "Imperialists" (1): no candidate fits: Q1721681 Imperial Army (undated and little known (13 sitelinks): a namesake)
+        c01-p22: … and peoples associated together against the [Imperialists]. We cannot be separated in interest or divid…
+  "July" (1): no candidate fits: Q16183076 July (first dated 1980, after 1918)
+        c01-p03: …ions of the German Reichstag of the ninth of [July] last, the spirit and intention of the libera…
+  "Neither" (1): no candidate fits: Q3874319 Neither (dated 1975, after 1918)
+        c01-p24: [Neither] do we presume to suggest to her any alterati…
+  "Resolutions of the German Reichstag" (1): Wikidata has no item of that name
+        c01-p03: …se who speak the spirit and intention of the [Resolutions of the German Reichstag] of the ninth of July last, the spirit and in…

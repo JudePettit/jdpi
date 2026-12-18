@@ -212,7 +212,7 @@ test('every book has a front picture', () => {
     if (NO_FRONT_PICTURE_YET[b.slug]) continue;
     assert.ok(frontStill(PICS[b.slug]), `${b.slug} has a front picture`);
   }
-  assert.equal(SHELF.books.length - Object.keys(NO_FRONT_PICTURE_YET).length, 28, 'the 22 books of the first build and the six of 16 December 2026');
+  assert.equal(SHELF.books.length - Object.keys(NO_FRONT_PICTURE_YET).length, 31, 'the 22 books of the first build, the six of 16 December 2026 and the three of 18 December');
 });
 
 test('a book\'s picture file is small', () => {

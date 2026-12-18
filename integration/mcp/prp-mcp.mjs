@@ -556,7 +556,12 @@ export function createPRP({ read, limits = {}, origin = BASE_URL } = {}) {
     return {
       qid: e.q, label: e.label, type: e.type, description: e.desc || null, aliases: e.aliases || [], wikipedia: e.wiki ? wikiUrl(e.wiki) : null, image: e.img || null,
       summary: e.summary || null, summary_licence: e.summary ? 'Wikipedia, CC BY-SA 4.0: credit Wikipedia and keep the licence if you reuse it.' : undefined,
-      facts: e.facts || {}, related: Object.fromEntries(Object.entries(e.rel || {}).map(([k, v]) => [k, v.map(([q, label]) => ({ qid: q, label }))])), tags: e.tags || [], tag_notes: e.tn || {},
+      // A relation kept by hand ("See also", "Broader idea", "Narrower ideas": lake/scripts/relations.mjs) carries the
+      // source it rests on, as the Master Index page shows it beside the link.
+      facts: e.facts || {}, related: Object.fromEntries(Object.entries(e.rel || {}).map(([k, v]) => [k, v.map(([q, label]) => {
+        const s = (e.relSrc?.[k] || []).find(([x]) => x === q);
+        return s ? { qid: q, label, source: { title: s[1], url: s[2], read: s[3] } } : { qid: q, label };
+      })])), tags: e.tags || [], tag_notes: e.tn || {},
       mentions: mentions.slice(0, maxM).map(m => ({ submodule: m.m, submodule_name: names[m.m] || m.m, context: m.c || null, date: m.d || null, url: m.u })),
       total_mentions: e.total ?? mentions.length, ...(mentions.length > maxM ? { more_mentions: mentions.length - maxM } : {}),
       encyclopaedia: `${site}encyclopedia/index.html#${e.q}`,

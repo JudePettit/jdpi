@@ -1,8 +1,8 @@
-The Prince: the cast — 135 names the lake does not know, seen at least twice (Wikidata: 1 requests, 1 answers from the cache)
-  resolved 112 into 98 records: 78 auto (fed to the lake), 20 review (fed once a human flips them); 18 unresolved; 5 skipped by the overrides
-  threshold 0.75; 61 overrides; era 1494–1527, names bound to 1532 (1532 for a name only a note uses)
+The Prince: the cast — 143 names the lake does not know, seen at least twice
+  resolved 120 into 106 records: 86 auto (fed to the lake), 20 review (fed once a human flips them); 18 unresolved; 5 skipped by the overrides
+  threshold 0.75; 69 overrides; era 1494–1527, names bound to 1532 (1532 for a name only a note uses)
 
-Auto: fed to the lake: 78
+Auto: fed to the lake: 86
   conf  qid        type         dates       name (mentions) + other forms                  label — description
   0.49  Q855303    organisation             Orsini (16)                                     House of Orsini — Italian noble family
   0.94  Q187998    person       1475–1507   Cesare Borgia (15) + Cesare, Duke Valentino, V  Cesare Borgia — Duke of Romagna and former Catholic cardinal
@@ -36,11 +36,13 @@ Auto: fed to the lake: 78
   0.82  Q13139     place                    Fermo (4)                                       Fermo — Italian comune
   0.88  Q13367     place        187 BC–     Forli (4)                                       Forlì — Italian comune
   0.81  Q432036    person       1452–1512   Pandolfo (4) + Pandolfo Petrucci                Pandolfo Petrucci — Italian politician (1452-1512)
+  0.85  Q7270      polity                   republic (4)                                    republic — form of government where the head of state is elected
   0.59  Q124925    place                    Sinigalia (4)                                   Senigallia — Italian comune
   0.88  Q1320718   person                   Theseus (4)                                     Theseus — legendary king of Athens, son of Aegeus and Aethra; famous for slaying the Minotaur
   0.80  Q58477     place                    Capua (3)                                       Capua — Italian comune
   0.77  Q1449      place                    Genoa (3)                                       Genoa — Italian city
   0.76  Q93121691  person       –1502       Giovanni Fogliani (3)                           Giovanni Fogliani
+  0.44  Q170161    null         1100–       guilds (3)                                      guild — association of persons in feudal Europe who oversee the practice of their craft/trade in a
   0.71  Q1440      person       133–193     Julian (3)                                      Didius Julianus — emperor of ancient Rome (193 CE)
   0.67  Q1641665   person       1475–1502   Oliverotto (3)                                  Oliverotto Euffreducci — Italian politician (1475-1503)
   0.75  Q2186      person       771 BC–717 BC Romulus (3)                                     Romulus — legendary founder and first king of Rome
@@ -58,6 +60,7 @@ Auto: fed to the lake: 78
   0.84  Q649202    polity       1443–1631   Duchy of Urbino (2)                             Duchy of Urbino — former Italian state (1213–1625)
   0.68  Q236853    person       1452–1508   Duke Lodovico (2)                               Ludovico Sforza — duke of Milan
   0.78  Q52981     place                    Faenza (2)                                      Faenza — town and comune in Italy
+  0.68  Q9476      null                     free will (2)                                   free will — ability of agents to be the ultimate source or originator of their choices, free from 
   0.72  Q93582438  person       1400–1382   Giorgio Scali (2)                               Giorgio Scali
   0.59  Q323446    person       1321–1394   Giovanni Acuto (2)                              John Hawkwood — English condottiero
   0.46  Q194996    person       1443–1508   Giovanni Bentivogli (2)                         Giovanni II Bentivoglio — Italian noble (1443-1508)
@@ -67,6 +70,7 @@ Auto: fed to the lake: 78
   0.77  Q58514     person       1462–1515   Louis XII (2)                                   Louis XII of France — King of France from 1498 to 1515
   0.84  Q1752      person       164–218     Macrinus (2)                                    Macrinus — Roman emperor from 217 to 218
   0.82  Q312689    person       300 BC–192 BC Nabis (2)                                       Nabis — Last king of Sparta from 207 to 192 BC
+  0.79  Q134737    polity                   nobility (2)                                    nobility — official privileged social class
   0.57  Q3894583   person       1461–1499   Pagolo Vitelli (2)                              Paolo Vitelli — Italian condottiero
   0.74  Q3437      place                    Perugia (2)                                     Perugia — Italian comune
   0.82  Q366117    person       253 BC–183 BC Philopoemen (2)                                 Philopoemen — ancient Greek general
@@ -80,8 +84,12 @@ Auto: fed to the lake: 78
   0.68  Q2759      place                    Urbino (2)                                      Urbino — town in the Marche region of Italy
   0.53  Q2714004   person       1458–1502   Vitellozzo (2)                                  Vitellozzo Vitelli — Italian politician
   0.84  Q129772    person       430 BC–354 BC Xenophon (2)                                    Xenophon — Greek philosopher, historian, and soldier (c.430–355/354 BC)
+  0.63  Q31895     null                     anarchy (1)                                     anarchy — society without a publicly enforced government or violently enforced political authority
   0.79  Q1137980   battle       1512–       battle of Ravenna (1)                           Battle of Ravenna — 1512 battle
+  0.63  Q160598    null                     heresy (1)                                      heresy — belief or theory that is strongly at variance with established beliefs or customs
+  0.41  Q22692     null                     liberty of speaking (1)                         freedom of speech — right to seek, receive, and impart information and ideas, subject to special d
   0.74  Q18358464  battle       311 BC–309 BC siege of Syracuse (1)                           Siege of Syracuse — 311-309 BCE military investment of Syracuse by the Carthaginians
+  0.62  Q180095    null                     tyrant (1)                                      tyrant — absolute ruler unrestrained by law or constitution
 
 Review: not fed until a human flips them (overrides): 20
   conf  qid        type         dates       name (mentions) + other forms                  label — description
@@ -126,7 +134,7 @@ Review: not fed until a human flips them (overrides): 20
   0.49  Q7124447   person       –1563       Pagolo (2)                                      Pagolo Arsago — Italian goldsmith
         the name is one word of its name; 1493–1563, in the era 1494–1527; 1 sitelinks; 2 mentions; next: Q105611584 Pagolo di Matteo Petriboni; held: a one-word name for an item known to 1 sites
 
-Book-only names: 21, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+Book-only names: 23, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
   "Cesare": 'Q187998', // Cesare Borgia
   "Valentino": 'Q187998', // Cesare Borgia
   "Naples": 'Q173065', // Kingdom of Naples (in the shelf)
@@ -142,13 +150,15 @@ Book-only names: 21, names the lake does not get as aliases, since they would ta
   "Antoninus": 'Q1446', // Caracalla (in the shelf)
   "Caesar": 'Q1048', // Julius Caesar (in the shelf)
   "Pandolfo": 'Q432036', // Pandolfo Petrucci
+  "guilds": 'Q170161', // guild (in the shelf)
   "Julian": 'Q1440', // Didius Julianus (in the shelf)
   "Ascanio": 'Q561411', // Ascanio Sforza
   "Braccio": 'Q896536', // Braccio da Montone (in the shelf)
   "San Giorgio": 'Q966188', // Raffaele Riario (in the shelf)
   "Vitellozzo": 'Q2714004', // Vitellozzo Vitelli
-  None proposed for 1, whose bare form the book uses for others too (the overrides' "shelf": false):
+  None proposed for 2, whose bare form the book uses for others too (the overrides' "shelf": false):
     "Charles" (Q134452 Charles VIII of France): Charles VIII of France, as a rule; but the bare name is also Charles VII (“Charles the Seventh” and “the ordinance of Charles”, chapter XIII) and Charles the Bold (a note to chapter XXIII), so no shelf decision gives it to him
+    "liberty of speaking" (Q22692 freedom of speech): the idea, by the book’s words “liberty of speaking” (ideas.mjs), 17 December 2026
 
 Skipped by the overrides: 5
   "Rouen" (5) → Q30974 Rouen: the Cardinal of Rouen, Georges d’Amboise, every time (chapters III and VII), not the city: a book-only sense for a shelf decision

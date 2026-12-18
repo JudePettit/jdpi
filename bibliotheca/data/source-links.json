@@ -3384,6 +3384,386 @@
    "note": "Its early pages draw on Sainte-Beuve’s account and on Proudhon’s letters. The translator warns the reader in a note not to take its reading of Proudhon’s views as settled. The same chapter of the shelf also holds Proudhon’s own preface.",
    "judged": "2026-12-17",
    "entry": true
+  },
+  {
+   "work": "influence-of-sea-power-upon-history",
+   "wq": "Q1139846",
+   "part": null,
+   "subject": {
+    "q": "Q152218",
+    "label": "Nine Years’ War",
+    "kind": "happening"
+   },
+   "tag": "secondary",
+   "basis": "BORNAFTER",
+   "flags": [],
+   "evidence": "Wikidata gives the author’s birth as 1840, long after 1697, the end that Wikidata gives for the war.",
+   "source": [
+    {
+     "wd": "Q142988",
+     "p": "P569"
+    },
+    {
+     "wd": "Q152218",
+     "p": "P582"
+    },
+    {
+     "book": "influence-of-sea-power-upon-history",
+     "ch": 4
+    }
+   ],
+   "dates": {
+    "born": [
+     1840,
+     "Q142988",
+     "P569"
+    ],
+    "end": [
+     1697,
+     "Q152218",
+     "P582"
+    ]
+   },
+   "confidence": "high",
+   "why": "Chapter IV is the history of the War of the League of Augsburg, 1688 to 1697, and its sea battles of Beachy Head and La Hougue.",
+   "judged": "2026-12-17",
+   "entry": true
+  },
+  {
+   "work": "influence-of-sea-power-upon-history",
+   "wq": "Q1139846",
+   "part": null,
+   "subject": {
+    "q": "Q150701",
+    "label": "War of the Spanish Succession",
+    "kind": "happening"
+   },
+   "tag": "secondary",
+   "basis": "BORNAFTER",
+   "flags": [],
+   "evidence": "Wikidata gives the author’s birth as 1840, long after 1714, the end that Wikidata gives for the war.",
+   "source": [
+    {
+     "wd": "Q142988",
+     "p": "P569"
+    },
+    {
+     "wd": "Q150701",
+     "p": "P582"
+    },
+    {
+     "book": "influence-of-sea-power-upon-history",
+     "ch": 5
+    }
+   ],
+   "dates": {
+    "born": [
+     1840,
+     "Q142988",
+     "P569"
+    ],
+    "end": [
+     1714,
+     "Q150701",
+     "P582"
+    ]
+   },
+   "confidence": "high",
+   "why": "Chapter V is the history of the War of the Spanish Succession, 1702 to 1713, and its sea battle of Malaga.",
+   "judged": "2026-12-17",
+   "entry": true
+  },
+  {
+   "work": "influence-of-sea-power-upon-history",
+   "wq": "Q1139846",
+   "part": null,
+   "subject": {
+    "q": "Q32929",
+    "label": "War of the Austrian Succession",
+    "kind": "happening"
+   },
+   "tag": "secondary",
+   "basis": "BORNAFTER",
+   "flags": [],
+   "evidence": "Wikidata gives the author’s birth as 1840, long after 1748, the end that Wikidata gives for the war.",
+   "source": [
+    {
+     "wd": "Q142988",
+     "p": "P569"
+    },
+    {
+     "wd": "Q32929",
+     "p": "P582"
+    },
+    {
+     "book": "influence-of-sea-power-upon-history",
+     "ch": 7
+    }
+   ],
+   "dates": {
+    "born": [
+     1840,
+     "Q142988",
+     "P569"
+    ],
+    "end": [
+     1748,
+     "Q32929",
+     "P582"
+    ]
+   },
+   "confidence": "high",
+   "why": "Chapter VII is the history of the War of the Austrian Succession at sea, from 1740 to the peace of Aix-la-Chapelle.",
+   "judged": "2026-12-17",
+   "entry": true
+  },
+  {
+   "work": "influence-of-sea-power-upon-history",
+   "wq": "Q1139846",
+   "part": null,
+   "subject": {
+    "q": "Q33143",
+    "label": "Seven Years’ War",
+    "kind": "happening"
+   },
+   "tag": "secondary",
+   "basis": "BORNAFTER",
+   "flags": [],
+   "evidence": "Wikidata gives the author’s birth as 1840, long after 1763, the end that Wikidata gives for the war.",
+   "source": [
+    {
+     "wd": "Q142988",
+     "p": "P569"
+    },
+    {
+     "wd": "Q33143",
+     "p": "P582"
+    },
+    {
+     "book": "influence-of-sea-power-upon-history",
+     "ch": 8
+    }
+   ],
+   "dates": {
+    "born": [
+     1840,
+     "Q142988",
+     "P569"
+    ],
+    "end": [
+     1763,
+     "Q33143",
+     "P582"
+    ]
+   },
+   "confidence": "high",
+   "why": "Chapter VIII is the history of the Seven Years’ War, 1756 to 1763, on the seas and in North America, Europe and the Indies.",
+   "judged": "2026-12-17",
+   "entry": true
+  },
+  {
+   "work": "influence-of-sea-power-upon-history",
+   "wq": "Q1139846",
+   "part": null,
+   "subject": {
+    "q": "Q40949",
+    "label": "American Revolutionary War",
+    "kind": "happening"
+   },
+   "tag": "secondary",
+   "basis": "BORNAFTER",
+   "flags": [],
+   "evidence": "Wikidata gives the author’s birth as 1840, long after 1783, the end that Wikidata gives for the war.",
+   "source": [
+    {
+     "wd": "Q142988",
+     "p": "P569"
+    },
+    {
+     "wd": "Q40949",
+     "p": "P582"
+    },
+    {
+     "book": "influence-of-sea-power-upon-history",
+     "ch": 9
+    },
+    {
+     "book": "influence-of-sea-power-upon-history",
+     "ch": 10
+    },
+    {
+     "book": "influence-of-sea-power-upon-history",
+     "ch": 11
+    },
+    {
+     "book": "influence-of-sea-power-upon-history",
+     "ch": 12
+    },
+    {
+     "book": "influence-of-sea-power-upon-history",
+     "ch": 13
+    },
+    {
+     "book": "influence-of-sea-power-upon-history",
+     "ch": 14
+    }
+   ],
+   "dates": {
+    "born": [
+     1840,
+     "Q142988",
+     "P569"
+    ],
+    "end": [
+     1783,
+     "Q40949",
+     "P582"
+    ]
+   },
+   "confidence": "high",
+   "why": "Chapters IX to XIV are the history of the maritime war that followed the American Revolution, from 1778 to the peace of 1783.",
+   "judged": "2026-12-17",
+   "entry": true
+  },
+  {
+   "work": "treaty-of-versailles",
+   "wq": "Q8736",
+   "part": null,
+   "subject": {
+    "q": "Q38130",
+    "label": "League of Nations",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "Part I of the treaty is the Covenant of the League of Nations, the articles by which the parties found the League and set out its members, its organs and its duties.",
+   "source": [
+    {
+     "book": "treaty-of-versailles",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "The League’s Covenant is Part I of the treaty, in its own words.",
+   "note": "The treaty has no author: its makers are the Allied and Associated Powers and Germany, whose plenipotentiaries the preamble names.",
+   "judged": "2026-12-17",
+   "entry": true
+  },
+  {
+   "work": "treaty-of-versailles",
+   "wq": "Q8736",
+   "part": null,
+   "subject": {
+    "q": "Q54129",
+    "label": "International Labour Organization",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "Part XIII of the treaty, on labour, sets up a permanent organisation of a General Conference of the members’ representatives and an International Labour Office, and lays down its rules.",
+   "source": [
+    {
+     "book": "treaty-of-versailles",
+     "ch": 13
+    }
+   ],
+   "confidence": "high",
+   "why": "The organisation’s founding constitution is Part XIII of the treaty.",
+   "note": "The treaty has no author: its makers are the Allied and Associated Powers and Germany, whose plenipotentiaries the preamble names.",
+   "judged": "2026-12-17",
+   "entry": false
+  },
+  {
+   "work": "fourteen-points-address",
+   "wq": "Q157648",
+   "part": null,
+   "subject": {
+    "q": "Q34296",
+    "label": "Woodrow Wilson",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The address is the President’s own, spoken by him to the two Houses of Congress on 8 January 1918.",
+   "source": [
+    {
+     "book": "fourteen-points-address",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own address, setting out his programme for the peace.",
+   "judged": "2026-12-17",
+   "entry": true
+  },
+  {
+   "work": "fourteen-points-address",
+   "wq": "Q157648",
+   "part": null,
+   "subject": {
+    "q": "Q361",
+    "label": "World War I",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "PART",
+   "flags": [],
+   "evidence": "The author speaks as the head of a nation at war, telling Congress why the United States entered the war and on what terms it will make peace; Wikidata dates the war from 1914 to 1918, within his life.",
+   "source": [
+    {
+     "book": "fourteen-points-address",
+     "ch": 1
+    },
+    {
+     "wd": "Q34296",
+     "p": "P569"
+    },
+    {
+     "wd": "Q34296",
+     "p": "P570"
+    },
+    {
+     "wd": "Q361",
+     "p": "P580"
+    },
+    {
+     "wd": "Q361",
+     "p": "P582"
+    }
+   ],
+   "dates": {
+    "born": [
+     1856,
+     "Q34296",
+     "P569"
+    ],
+    "died": [
+     1924,
+     "Q34296",
+     "P570"
+    ],
+    "start": [
+     1914,
+     "Q361",
+     "P580"
+    ],
+    "end": [
+     1918,
+     "Q361",
+     "P582"
+    ],
+    "written": [
+     1918,
+     "shelf"
+    ]
+   },
+   "confidence": "high",
+   "why": "The address is about the aims of the war and the peace that should end it.",
+   "judged": "2026-12-17",
+   "entry": true
   }
  ],
  "setAside": [

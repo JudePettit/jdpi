@@ -1,46 +1,90 @@
-Manifesto of the Communist Party: the cast — 148 names the lake does not know, seen at least once (Wikidata: 1 requests, 0 answers from the cache)
-  resolved 45 into 40 records: 38 auto (fed to the lake), 2 review (fed once a human flips them); 61 unresolved; 42 skipped by the overrides
-  threshold 0.75; 79 overrides; era 1847–1888, names bound to 1888 (1848 for a name only a note uses)
+Manifesto of the Communist Party: the cast — 189 names the lake does not know, seen at least once
+  resolved 89 into 84 records: 82 auto (fed to the lake), 2 review (fed once a human flips them); 60 unresolved; 40 skipped by the overrides
+  threshold 0.75; 121 overrides; era 1847–1888, names bound to 1888 (1848 for a name only a note uses)
 
-Auto: fed to the lake: 38
+Auto: fed to the lake: 82
   conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.78  Q52090     null                     bourgeoisie (91)                                bourgeoisie — Social class originating among medieval European townspeople, later denoting the pro
+  0.78  Q132603    null                     proletariat (65)                                proletariat — Social class rooted in ancient Rome, defined in Marxism as wage workers who lack the
+  0.79  Q10931     null                     revolution (17)                                 revolution — fundamental change in power or organizational structures that takes place in a relati
+  0.75  Q476300    null                     competition (11)                                competition — rivalry where multiple parties strive for a goal which cannot be shared
   0.83  Q46        place                    European (9) + Europe, Continent                Europe — terrestrial continent located in north-western Eurasia
+  0.86  Q123432    polity                   aristocracy (8)                                 aristocracy — form of government in which power is in the hands of a small, privileged, ruling cla
+  0.73  Q380351    null                     emancipation (8)                                emancipation — effort to procure economic and social rights, political rights or equality
+  0.73  Q260747    null                     means of production (8)                         means of production — reference to physical, non-human inputs used in production to produce wealth
+  0.72  Q241588    null                     middle class (7)                                middle class — class of people in the middle of a societal hierarchy
+  0.84  Q555911    organisation             private property (7)                            private property — legal designation of the ownership of property by non-governmental legal entiti
+  0.72  Q6821213   null                     wage (7)                                        wage — distribution of a security paid by an employer to an employee
   0.84  Q84        place        47–         London (6)                                      London — capital and largest city of England and the United Kingdom
+  0.74  Q8432      null                     civilization (5)                                civilization — organized cultural society that encounters many communities, on a scale of a nation
+  0.67  Q207449    null                     division of labor (5)                           division of labour — separation of tasks in any system (particularly the society) so that particip
+  0.65  Q12964976  null                     individuality (5)                               individuality — characteristic that contributes to the differentiation or distinction of someone o
+  0.69  Q170161    null         1100–       guild (4)                                       guild — association of persons in feudal Europe who oversee the practice of their craft/trade in a
+  0.81  Q134737    polity                   nobility (3)                                    nobility — official privileged social class
+  0.46  Q178790    null                     Trades’ Unions (3)                              labor union — organization of workers with common goals
+  0.47  Q131156    null                     Utopian (3)                                     utopia — community or society possessing highly desirable or perfect qualities
+  0.66  Q179807    null                     asceticism (2)                                  asceticism — lifestyle of frugality and abstinence of various forms, often for spiritual goals
   0.42  Q193974    null                     Chartists (2)                                   Chartism — British political movement
   0.73  Q365       place                    Cologne (2)                                     Cologne — most populous city in North Rhine-Westphalia, Germany
+  0.62  Q1117368   null                     common ownership (2)                            common ownership — economic arrangement
   0.68  Q339624    work         1845–       Condition of the Working Class (2) + Working C  The Condition of the Working Class in England in 1844 — non-fiction work by Friedrich Engels
+  0.37  Q175490    null                     cost of production (2)                          production costs
+  0.67  Q37739     null                     feudalism (2)                                   feudalism — combination of legal and military customs and form of government in medieval Europe
   0.50  Q3962164   work         1846–       Misère (2) + Philosophie                        The System of Economic Contradictions, or The Philosophy of Poverty — essay by Pierre-Joseph Proud
   0.65  Q60        polity       1624–       New York (2)                                    New York City — most populous city in the United States
   0.79  Q90        place        300 BC–     Paris (2)                                       Paris — capital and most populous city in France
+  0.60  Q75617     null                     petty bourgeoisie (2)                           petite bourgeoisie — social class
+  0.65  Q949973    null                     wage labor (2)                                  wage labor — relationship where a worker sells labour to an employer
   0.57  Q189714    person       1760–1797   Baboeuf (1)                                     François-Noël Babeuf — French political agitator and journalist (1760-1797)
+  0.62  Q484830    null                     barter (1)                                      barter — immediate and direct reciprocal exchange of goods or services without use of money
   0.70  Q239       place                    Brussels (1)                                    Brussels — municipality in the Brussels-Capital Region and capital of Belgium
   0.77  Q289478    person       1788–1856   Cabet (1)                                       Étienne Cabet — French philosopher (1788–1856)
   0.85  Q99        polity       1850–       California (1)                                  California — state of the United States of America
   0.44  Q4092      place                    Cape (1)                                        Cape of Good Hope — headland of Cape Peninsula, South Africa
+  0.62  Q191778    null                     celibacy (1)                                    celibacy — state of voluntarily being unmarried, sexually abstinent, or both
   0.54  Q3047072   work         1871–       Civil War (1)                                   The Civil War in France — 1871 political pamphlet by Karl Marx
+  0.61  Q275038    null                     Confiscation (1)                                confiscation — legal form of seizure by a public authority
   0.73  Q16869     place        330–1922    Constantinople (1)                              Constantinople — capital of the Eastern Roman, Latin and Ottoman Empires, currently Istanbul, Turk
   0.82  Q1748      place        1167–       Copenhagen (1)                                  Copenhagen — capital and largest city of Denmark
   0.54  Q31487     place                    Cracow (1)                                      Kraków — capital city of Lesser Poland Voivodeship in southern Poland
+  0.62  Q179352    null                     despotism (1)                                   despotism — form of government
+  0.59  Q773009    null                     equality (1)                                    equality — principle of equal treatment of individuals in terms of rights and obligations, taking 
+  0.59  Q1935127   null                     exchange value (1)                              exchange value — attribute of a commodity
+  0.63  Q168247    null                     famine (1)                                      famine — widespread scarcity of food followed by regional malnutrition, starvation, epidemic, and 
+  0.58  Q277569    null                     freedom of conscience (1)                       freedom of thought — freedom of an individual to hold or consider a fact, viewpoint, or thought, i
+  0.63  Q22688     null                     freedom of the press (1)                        freedom of the press — freedom of communication and expression through mediums including various e
   0.60  Q13222423  organisation             French Legitimists (1)                          Legitimists — political mouvement in France
+  0.72  Q899409    organisation             Gens (1)                                        gens — a type of clan division that existed in ancient Rome, signified by a persons nomen
   0.78  Q1396742   person       1817–1897   George Julian Harney (1)                        George Julian Harney — British activist (1817-1897)
   0.57  Q215808    person       1808–1871   Germany of Weitling (1)                         Wilhelm Weitling — German-American socialist (1808–1871)
   0.66  Q157324    person       1787–1874   Guizot (1)                                      François Guizot — French historian, orator and statesman (1787–1874)
   0.62  Q77015     person       1792–1866   Haxthausen (1)                                  August von Haxthausen — German agriculturalist, economist, lawyer, and folk song collector (1792–1
+  0.39  Q134161    null                     joint-stock companies (1)                       joint-stock company — business entity which is owned by shareholders
+  0.44  Q3748888   null                     labor-power (1)                                 labour power — key concept used by Karl Marx in his critique of capitalist political economy
   0.63  Q75784     person       1825–1864   Lassalle (1)                                    Ferdinand Lassalle — German jurist and socialist (1825–1864)
   0.63  Q1382222   person       1807–1874   Ledru-Rollin (1)                                Alexandre Auguste Ledru-Rollin — French politician (1807-1874)
   0.79  Q355112    person       1811–1882   Louis Blanc (1)                                 Louis Blanc — French politician and historian (1811-1882)
   0.48  Q78126     person       1790–1872   Maurer (1)                                      Georg Ludwig von Maurer — German historian and politician (1790-1872)
   0.67  Q45662     person       1773–1859   Metternich (1)                                  Klemens von Metternich — Austrian diplomat, foreign minister and Chancellor (1773–1859)
   0.51  Q5702747   person       1818–1860   Miss Helen Macfarlane (1)                       Helen Macfarlane — Scottish Chartist Journalist and Marxist (1818–1860)
+  0.63  Q43637     null                     monopoly (1)                                    monopoly — market structure with a single firm dominating the market
   0.57  Q313458    person       1818–1881   Morgan (1)                                      Lewis H. Morgan — American anthropologist (1818–1881)
   0.56  Q671542    war          1848–1848   Parisian insurrection of June, 1848 (1)         June Days Uprising — June 1848 revolt in France
+  0.59  Q836994    null                     pauperism (1)                                   pauperism — the state of being reliant on charity or public social assistance, often associated wi
+  0.40  Q171899    null                     religious liberty (1)                           freedom of religion — human right to practice, or not, a religion without conflict from governing 
+  0.59  Q188759    null                     representative government (1)                   representative democracy — democracy where citizens elect a small set of people to represent them 
+  0.40  Q200303    null                     right of inheritance (1)                        inheritance — practice of passing on property, position, or office upon the death, resignation, or
+  0.37  Q11917765  null                     rights of property (1)                          right to property — the human right to own property
   0.65  Q19551496  person       1838–1911   Samuel Moore (1)                                Samuel Moore — translator
+  0.62  Q103350    null                     serfdom (1)                                     serfdom — status of many peasants under feudalism
   0.71  Q5428      place                    Siberia (1)                                     Siberia — geographical region of Russia comprising North Asia
   0.56  Q124073    person       1773–1842   Sismondi (1)                                    Jean Charles Léonard de Sismondi — Swiss economist and historian (1773-1842)
   0.75  Q23051     place        1158–       Swansea (1)                                     Swansea — city in Wales
+  0.62  Q52389     null                     tariff (1)                                      tariff — tax on the import and export of goods
   0.72  Q909656    polity                   Third Estate (1)                                Third Estate — one of the three main social strata of medieval and early modern Europe
   0.59  Q21812825  person       1809–1899   Truelove (1)                                    Edward Truelove — English radical publisher and freethinker
   0.58  Q234980    person       1849–1919   Vera Zasulitch (1)                              Vera Zasulich — Russian revolutionary, editor (1849-1919)
+  0.39  Q191159    null                     working classes (1)                             working class — social class composed of members of the society employed in lower tier jobs
   0.67  Q8058095   organisation             Young England (1)                               Young England — former political group
 
 Review: not fed until a human flips them (overrides): 2
@@ -50,22 +94,33 @@ Review: not fed until a human flips them (overrides): 2
   0.37  Q1197765   work         1884–       Ursprung (1)                                    The origin of the family, private property and the state — book by Friedrich Engels
         override: Engels’s “Der Ursprung der Familie, des Privateigenthums und des Staats,” 2nd edit., Stuttgart, 1886 (his note to Section I); it stays under review, not fed, since the cast bounds a name only a note uses by the work’s year, 1848, and the book is of 1884 (but dated 1884, after 1848); only the start of its name matches; dated 1884, after 1848; 31 sitelinks; 1 mention; no other candidate; noted: only the start of its name matches; a one-word name for an item known to 31 sites
 
-Book-only names: 12, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+Book-only names: 23, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
   "European": 'Q46', // Europe (in the shelf)
   "Continent": 'Q46', // Europe (in the shelf)
+  "cost of production": 'Q175490', // production costs (in the shelf)
   "New York": 'Q60', // New York City (in the shelf)
   "Cape": 'Q4092', // Cape of Good Hope (in the shelf)
   "Maurer": 'Q78126', // Georg Ludwig von Maurer (in the shelf)
   "Morgan": 'Q313458', // Lewis H. Morgan (in the shelf)
-  None proposed for 6, whose bare form the book uses for others too (the overrides' "shelf": false):
+  None proposed for 16, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "Trades’ Unions" (Q178790 labor union): the idea, by the book’s words “trades’ unions” (ideas.mjs), 17 December 2026
+    "Utopian" (Q131156 utopia): the idea, by the book’s words “utopias”, “utopian”, “utopia” (ideas.mjs), 17 December 2026
     "Condition of the Working Class" (Q339624 The Condition of the Working Class in England in 1844): Engels’s “Condition of the Working Class in England” (the preface), The Condition of the Working Class in England in 1844; the words are never fed: the shelf tags the whole title, and this record brings the work into the lake
     "Working Class" (Q339624 The Condition of the Working Class in England in 1844): the same work in Engels’s note to the preface, “The condition of the Working Class in England in 1844”, which the shelf tags whole
     "Misère" (Q3962164 The System of Economic Contradictions, or The Philosophy of Poverty): the last word of “Proudhon’s Philosophie de la Misère” (Section III), his Système des contradictions économiques, ou Philosophie de la misère (1846), not Marx’s reply, The Poverty of Philosophy; the bare word is never tagged or fed: the shelf tags the whole title, and this record brings the work into the lake
     "Philosophie" (Q3962164 The System of Economic Contradictions, or The Philosophy of Poverty): the first word of the same title, “Philosophie de la Misère” (see Misère)
     "Civil War" (Q3047072 The Civil War in France): the first words of “The Civil War in France” (the preface’s citation of the Address of the General Council, London, Truelove, 1871): Marx’s pamphlet, not the American Civil War; the bare words are never fed: the lake tags the whole title by the item’s own label
+    "Confiscation" (Q275038 confiscation): the idea, by the book’s words “confiscation” (ideas.mjs), 17 December 2026
+    "Gens" (Q899409 gens): the idea, by the book’s words “gens” (ideas.mjs), 17 December 2026
     "Germany of Weitling" (Q215808 Wilhelm Weitling): “in France of Cabet, and in Germany of Weitling” (the preface): the name finder joins the run through “of”, and the record brings Wilhelm Weitling (1808–1871) into the lake; the phrase is never fed, and the shelf tags “Weitling” alone
+    "joint-stock companies" (Q134161 joint-stock company): the idea, by the book’s words “joint-stock companies” (ideas.mjs), 17 December 2026
+    "labor-power" (Q3748888 labour power): the idea, by the book’s words “labor-power” (ideas.mjs), 17 December 2026
+    "religious liberty" (Q171899 freedom of religion): the idea, by the book’s words “religious liberty” (ideas.mjs), 17 December 2026
+    "right of inheritance" (Q200303 inheritance): the idea, by the book’s words “right of inheritance” (ideas.mjs), 17 December 2026
+    "rights of property" (Q11917765 right to property): the idea, by the book’s words “rights of property” (ideas.mjs), 17 December 2026
+    "working classes" (Q191159 working class): the idea, by the book’s words “working classes”, “working class” (ideas.mjs), 17 December 2026
 
-Skipped by the overrides: 42
+Skipped by the overrides: 40
   "French" (21) → Q30971 French Polynesia: the adjective and the language, 21 times (“the French revolution of February 24”, “A French translation”, “French radicals”): no one entity, and not French Polynesia
   "America" (8) → Q828 Americas: the continent three times (“The discovery of America”, “the colonization of America”) and the United States four (“brought out in America”, “the Agrarian Reformers in America”): the text gives the one name to both, so it is tagged with neither
   "English" (6) → Q34640 English Channel: the language and the adjective (“The first English translation”, “the English reform agitation”), not the English Channel
@@ -80,7 +135,6 @@ Skipped by the overrides: 42
   "British" (1) → Q6373 British Museum: an adjective, “The wealthier British aristocracy” (Engels’s note to Section III), not the British Museum
   "Claflin" (1) → Q2666670 Claflin: a word of the same title, “Woodhull and Claflin’s Weekly”, not a town in Kansas
   "Clerical" (1) → Q177826 clergy: an adjective, “Clerical Socialism with Feudal Socialism” (Section III)
-  "Confiscation" (1) → Q24049360 Ecclesiastical confiscations of Mendizábal: the first word of a measure, “4. Confiscation of the property of all emigrants and rebels” (Section II)
   "Congress" (1) → Q11268 United States Congress: “a Congress of the League, held in London in November, 1847” (the preface): a meeting of the Communist League, which the shelf tags as “League”; not the United States Congress
   "Conservation" (1) → Q473972 protected area: a sentence’s first word, “Conservation of the old modes of production” (Section I)
   "Continental" (1) → Q48 Asia: an adjective in a quotation, “Continental Socialism has lost its terrors for us” (the preface)
@@ -89,7 +143,6 @@ Skipped by the overrides: 42
   "Familie" (1) → Q25295 language family: a word of Engels’s title “Der Ursprung der Familie, des Privateigenthums und des Staats” (see Ursprung), not language families
   "Flemish" (1) → Q1950513 Royal Flemish Theatre: the language, “English, French, German, Italian, Flemish and Danish languages” (the opening)
   "Freeman" (1) → Q18911874 Freeman Marius O'Donoghue: a sentence’s first word, “Freeman and slave, patrician and plebeian” (Section I)
-  "Gens" (1) → Q899409 gens: the Roman clan as a kind, “the true nature of the Gens and its relation to the Tribe” (Engels’s note to Section I): an idea, which the cast does not feed
   "Icaria" (1) → Q209576 Icaria: Cabet’s imagined commonwealth, “Icaria was the name given by Cabet to his Utopia”, and “Little Icaria” (Section III and Engels’s note), not the Greek island
   "Justice" (1) → Q105985 judiciary: one of the “eternal truths, such as Freedom, Justice, etc.” (Section II): an idea, not the judiciary
   "Mother Church" (1) → Q14549937 Mother Church of Erice: “monastic life and Mother Church” (Section III): the Church as a figure, not a church in Sicily
@@ -109,15 +162,13 @@ Skipped by the overrides: 42
   "West" (1) → Q134411 West Azerbaijan Province: “the East on the West” (Section I): a quarter of the world, not Cape Town
   "Woodhull" (1) → Q3626269 Woodhull: a word of the title “Woodhull and Claflin’s Weekly” (the preface): a newspaper, which the cast does not feed
 
-Unresolved: 61
+Unresolved: 60
   "German" (25): no candidate fits: Q16957 East Germany (first dated 1949, after 1888); Q183 Germany (first dated 1949, after 1888); Q189266 Eastern Front (first dated 1941, after 1888)
         c00-p02: … workingmen’s association, first exclusively [German], later on international, and, under the poli…
   "Hence" (4): no candidate fits: Q138569371 Hence (undated and little known (0 sitelinks): a namesake); Q5713089 Henceforward... (undated and little known (1 sitelinks): a namesake); Q114403004 Hence J M Verhagen (undated and little known (0 sitelinks): a namesake)
         c01-p35: …ily acquired knack, that is required of him. [Hence], the cost of production of a workman is rest…
   "February" (3): no candidate is a person, place, polity, battle, war, organisation or work
         c00-p02: … a few weeks before the French revolution of [February] 24. A French translation was brought out in …
-  "Utopian" (3): no candidate is a person, place, polity, battle, war, organisation or work
-        c00-p07: …n the one hand, the adherents of the various [Utopian] systems: Owenites in England, Fourierists in…
   "Critical-Utopian" (2): Wikidata has no item of that name
         c03-p51: 3. [CRITICAL-UTOPIAN] SOCIALISM AND COMMUNISM.
   "English Trades" (2): Wikidata has no item of that name

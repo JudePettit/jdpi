@@ -1,15 +1,25 @@
-On the Origin of Species: the cast — 885 names the lake does not know, seen at least once (Wikidata: 0 requests, 7607 answers from the cache)
-  resolved 346 into 323 records: 305 auto (fed to the lake), 18 review (fed once a human flips them); 419 unresolved; 120 skipped by the overrides
-  threshold 0.75; 633 overrides; era 1831–1872, names bound to 1872 (1859 for a name only a note uses)
+On the Origin of Species: the cast — 914 names the lake does not know, seen at least once (Wikidata: 0 requests, 1 answers from the cache)
+  resolved 377 into 354 records: 336 auto (fed to the lake), 18 review (fed once a human flips them); 417 unresolved; 120 skipped by the overrides
+  threshold 0.75; 664 overrides; era 1831–1872, names bound to 1872 (1859 for a name only a note uses)
 
-Auto: fed to the lake: 305
+Auto: fed to the lake: 336
   conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.74  Q178694    null                     inheritance (63)                                heredity — passing of traits to offspring from its parents or ancestor
+  0.78  Q18237     null                     instinct (63)                                   instinct — inherent inclination of a living organism
+  0.78  Q123509    null                     extinction (56)                                 extinction — termination of a taxon by the death of its last member
+  0.79  Q11395     null                     domestication (45)                              domestication — modification by humans of wild forms of animals or plants for coexistence with the
+  0.77  Q42621     null                     hybrid (44)                                     hybrid — offspring of cross-species reproduction
   0.56  Q62242     person       1772–1850   Gärtner (35)                                    Karl Friedrich von Gaertner — German botanist (1772-1850)
   0.90  Q1386779   person       1827–1900   Mivart (34) + George Mivart                     St. George Jackson Mivart — English biologist and critic of natural selection (1827–1900)
   0.66  Q157501    person       1817–1911   Hooker (32)                                     Joseph Dalton Hooker — British botanist, lichenologist, and surgeon (1817–1911)
+  0.78  Q483921    null                     adaptation (24)                                 adaptation — evolutionary biological process that fits organisms to their environment, adaptive tr
   0.70  Q5333      person       1797–1875   Lyell (23)                                      Charles Lyell — British geologist (1797–1875)
   0.57  Q30188     place                    Madeira (21)                                    Madeira Island — island of Portugal
+  0.53  Q727055    null                     reversion (21)                                  atavism — evolutionary throwback, such as traits reappearing that had disappeared generations befo
+  0.73  Q3510630   null                     struggle for existence (21)                     struggle for existence — concept
+  0.80  Q1069      null                     geology (19)                                    geology — study of the composition, structure, physical properties, and history of Earth's compone
   0.85  Q38095     place                    Galapagos Archipelago (17) + Galapagos Islands  Galapagos Islands — Archipelago in the Pacific Ocean, part of Ecuador since 1832
+  0.78  Q43478     null                     Natural Selection (17)                          natural selection — differential survival and reproduction of individuals in nature due to differe
   0.87  Q1248394   person       1815–1854   Forbes (15) + Edward Forbes                     Edward Forbes — Manx naturalist (1815–1854)
   0.75  Q64281     person       1733–1806   Kölreuter (15)                                  Joseph Gottlieb Kölreuter — German botanist and zoologist (1733-1806)
   0.84  Q62086     person       1822–1897   Fritz Müller (14)                               Fritz Müller — German-Brazilian biologist (1822–1897)
@@ -19,22 +29,28 @@ Auto: fed to the lake: 305
   0.61  Q183189    person       1821–1890   Croll (11)                                      James Croll — British scientist (1821-1890)
   0.59  Q98        null                     Pacific (11) + Pacific Ocean                    Pacific Ocean — ocean between Asia, Australia and the Americas
   0.75  Q118957    person       1809–1872   Pictet (10) + Professor Pictet                  François-Jules Pictet de la Rive — Swiss scientist, entomologist and paleontologist (1809-1872)
+  0.51  Q485680    null                     polymorphic (10)                                polymorphism — in biology, occurrence of two or more clearly different morphs or forms in the popu
   0.74  Q347283    person       1822–1878   Wollaston (10)                                  Thomas Vernon Wollaston — English entomologist (1822-1878)
   0.88  Q547714    person       1799–1883   Barrande (9)                                    Joachim Barrande — geologist, paleontologist and engineer (1799–1883)
   0.77  Q370308    person       1825–1892   Bates (8)                                       Henry Walter Bates — English naturalist and explorer (1825–1892)
   0.71  Q64395     person       1800–1862   Bronn (8)                                       Heinrich Georg Bronn — German scientist (1800-1862)
+  0.76  Q1063      null                     evolution (8)                                   evolution — change in heritable characteristics of biological populations over successive generati
   0.54  Q5456      place                    Cordillera (7)                                  Andes — mountain range running along the western side of South America
   0.58  Q223013    person       1808–1865   Falconer (7)                                    Hugh Falconer — Scottish scientist (1808–1865)
   0.58  Q954928    person       1778–1847   Herbert (7)                                     William Herbert — British botanist, botanical illustrator, poet, and clergyman (1778–1847)
   0.75  Q312503    person       1834–1913   Lubbock (7) + John Lubbock                      John Lubbock, 1st Baron Avebury — English banker, Liberal politician, philanthropist, scientist an
   0.58  Q1375075   person       1805–1879   Smith (7)                                       Frederick Smith (entomologist) — British entomologist (1805–1879)
   0.79  Q528545    person       1810–1888   Waterhouse (7)                                  George Robert Waterhouse — English scientist (1810–1888)
+  0.67  Q419763    null                     acclimatisation (6)                             acclimatization — biological adjustment to new climates
+  0.71  Q8432      null                     civilisation (6)                                civilization — organized cultural society that encounters many communities, on a scale of a nation
+  0.72  Q131683    null                     embryology (6)                                  embryology — branch of biology studying prenatal biology
   0.79  Q5879      person       1749–1832   Goethe (6)                                      Johann Wolfgang von Goethe — German writer, artist, natural scientist and politician (1749–1832)
   0.62  Q57514     person       1830–1914   Günther (6)                                     Albert Günther — Anglo-German zoologist (1830–1914)
   0.66  Q2870947   person       1821–1882   Malm (6)                                        August Wilhelm Malm — Swedish zoologist, entomologist and malacologist (1821-1882)
   0.77  Q82601     place                    Tierra del Fuego (6) + Fuegia                   Tierra del Fuego — archipelago off the south of South America
   0.71  Q358754    person       1810–1873   Blyth (5)                                       Edward Blyth — English zoologist and pharmacist (1810–1873)
   0.79  Q171969    person       1769–1832   Cuvier (5)                                      Georges Cuvier — French naturalist, zoologist and paleontologist (1769–1832)
+  0.70  Q207449    null                     division of labour (5)                          division of labour — separation of tasks in any system (particularly the society) so that particip
   0.92  Q144535    person       1820–1903   Herbert Spencer (5)                             Herbert Spencer — English philosopher and political theorist (1820–1903)
   0.77  Q5451      place                    Himalaya (5) + Himalayas                        Himalayas — mountain range in Asia
   0.57  Q1359140   person       1841–1922   Hudson (5)                                      William Henry Hudson — British-Argentinian ornithologist (1841-1922)
@@ -45,11 +61,13 @@ Auto: fed to the lake: 305
   0.55  Q605320    person       1807–1886   Busk (4)                                        George Busk — surgeon, zoologist and palaeontologist (1807-1886)
   0.72  Q31878253  place                    Cape Verde Islands (4) + Cape de Verde Archipe  Cape Verde Islands — Island group in Cape Verde
   0.51  Q20987271  person       1818–1864   Crüger (4)                                      Hermann Crüger — botanist (1818-1864)
+  0.45  Q602963    null                     glacial epoch (4)                               glacial period — interval of time within an ice age that is marked by colder temperatures and glac
   0.73  Q313787    person       1804–1881   Gould (4)                                       John Gould — English ornithologist (1804–1881)
   0.84  Q521190    person       1805–1861   Isidore Geoffroy Saint-Hilaire (4) + Isidore G  Isidore Geoffroy Saint-Hilaire — French zoologist (1805-1861)
   0.57  Q361900    person       1792–1871   Murchison (4)                                   Roderick Murchison, 1st Baronet — British geologist (1792-1871)
   0.82  Q2245197   person       1815–1899   Naudin (4)                                      Charles Victor Naudin — French naturalist and botanist (1815-1899)
   0.82  Q174807    place                    Old World (4)                                   Old World — collectively Africa, Asia and Europe
+  0.69  Q183236    null                     parthenogenesis (4)                             parthenogenesis — natural form of asexual reproduction in which growth and development of embryos 
   0.63  Q670054    person       1831–1899   Professor Flower (4)                            William Henry Flower — English comparative anatomist, surgeon and museum curator (1831–1899)
   0.54  Q64331     person       1750–1816   Sprengel (4)                                    Christian Konrad Sprengel — German botanist (1750-1816)
   0.65  Q2896047   person       1808–1869   Walsh (4)                                       Benjamin Dann Walsh — American entomologist (1808–1869)
@@ -59,9 +77,11 @@ Auto: fed to the lake: 305
   0.50  Q3499315   person       1725–1795   Bakewell (3)                                    Robert Bakewell — British agriculturalist (1725–1795)
   0.69  Q315366    person       1813–1895   Dana (3) + Professor Dana                       James Dwight Dana — American mineralogist, scientist and zoologist (1813-1895)
   0.66  Q1702168   person       1820–1899   Dawson (3)                                      John William Dawson — Canadian geologist, principal of McGill University (1820–1899)
+  0.62  Q13167784  null                     dimorphism (3)                                  dimorphism — umbrella term in biology
   0.60  Q313348    person       1823–1915   Fabre (3)                                       Jean-Henri Fabre — French entomologist and author (1823-1915)
   0.89  Q9648      place        1833–       Falkland Islands (3) + Falklands                Falkland Islands — archipelago in the South Atlantic Ocean, and a British Overseas Territory, disp
   0.66  Q192428    person       1772–1844   Geoffroy Saint-Hilaire (3)                      Étienne Geoffroy Saint-Hilaire — French naturalist who established the principle of "unity of comp
+  0.46  Q52106     null                     Geographical Distribution (3)                   biogeography — study of the distribution of species and ecosystems in geographic space and through
   0.82  Q3757      place                    Java (3)                                        Java — island of Indonesia
   0.48  Q377094    person       1797–1853   Jussieu (3)                                     Adrien-Henri de Jussieu — French botanist (1797-1853)
   0.75  Q1408929   place                    Kattywar (3)                                    Kathiawar — peninsula in Gujarat, India
@@ -70,10 +90,12 @@ Auto: fed to the lake: 305
   0.55  Q1275943   person       1817–1878   Lewes (3)                                       George Henry Lewes — British philosopher (1817-1878)
   0.72  Q1912473   person       1817–1866   Max Wichura (3)                                 Max Ernst Wichura — German botanist (1817-1866)
   0.70  Q123876    person       1817–1891   Nägeli (3)                                      Carl Nägeli — Swiss botanist (1817–1891)
+  0.66  Q7205      null                     palæontology (3)                                paleontology — scientific study of the past of life on Earth through fossils
   0.58  Q155914    person       1741–1811   Pallas (3)                                      Peter Simon Pallas — German zoologist and botanist (1741–1811)
   0.69  Q25374203  person       1777–1840   Pierre Huber (3)                                Pierre Huber — Swiss entomologist (1777-1840)
   0.79  Q27320     place                    Porto Santo (3)                                 Porto Santo — municipality in the Autonomous Region of Madeira, Portugal
   0.77  Q23276     polity                   Surrey (3)                                      Surrey — county of England
+  0.66  Q721322    null                     Survival of the Fittest (3)                     survival of the fittest — phrase to describe the mechanism of natural selection
   0.63  Q122701    person       1825–1907   Thompson (3)                                    William Thomson, 1st Baron Kelvin — British physicist and engineer (1824–1907)
   0.91  Q1370      polity       1788–       Virginia (3)                                    Virginia — state of the United States of America
   0.51  Q3180413   person       1757–1817   Wells (3)                                       William Charles Wells — Scottish-American physician and printer
@@ -94,6 +116,8 @@ Auto: fed to the lake: 305
   0.49  Q8005870   person       1798–1878   Clarke (2)                                      William Branwhite Clarke — British geologist and clergyman (1798–1878)
   0.43  Q67413     person       1772–1840   Dalton (2)                                      Eduard Joseph d'Alton — German engraver and naturalist (1772-1840)
   0.75  Q23156     polity                   Devonshire (2)                                  Devon — ceremonial county of England
+  0.42  Q828341    null                     doctrine of Malthus (2)                         Malthusianism — social theory regarding the natural relationship between population growth and foo
+  0.67  Q168247    null                     famine (2)                                      famine — widespread scarcity of food followed by regional malnutrition, starvation, epidemic, and 
   0.74  Q205022    place                    Fernando Po (2)                                 Bioko — northern island of Equatorial Guinea, Central Africa
   0.60  Q22018662  person       1813–1888   Freke (2)                                       Henry Freke — Irish physician (1813–1888)
   0.79  Q41430     place                    Gulf of Guinea (2)                              Gulf of Guinea — gulf on the west coast of Africa
@@ -107,7 +131,9 @@ Auto: fed to the lake: 305
   0.52  Q937429    person       1798–1875   Logan (2)                                       William Edmond Logan — British-Canadian geologist (1798–1875)
   0.64  Q938919    person       1802–1874   Lowe (2)                                        Richard Thomas Lowe — British botanist, ichthyologist, malacologist and cleric (1802-1874)
   0.71  Q13526     person       1766–1834   Malthus (2)                                     Thomas Robert Malthus — British political economist (1766–1834)
+  0.65  Q192627    null                     mimicry (2)                                     mimicry — evolved resemblance between an organism and another object or organism
   0.62  Q1497      place                    Mississippi (2)                                 Mississippi River — primary river of the largest drainage basin in the United States
+  0.66  Q183252    null                     morphology (2)                                  morphology — study of external forms and structures of organisms
   0.66  Q63158027  polity       1789–1925   Persia (2)                                      Qajar Iran — country in Western Asia (1789–1925)
   0.63  Q35827     place                    Plata (2)                                       Río de la Plata — estuary formed by the confluence of the Uruguay River and the Paraná River on th
   0.62  Q298933    person       1840–1897   Professor Cope (2)                              Edward Drinker Cope — American paleontologist, geologist, and biologist (1840–1897)
@@ -127,12 +153,14 @@ Auto: fed to the lake: 305
   0.58  Q3593416   place                    Tasmania (2)                                    Tasmania — island of Australia (for the state of Australia consisting of this island and nearby is
   0.64  Q3568435   person       1816–1912   Tegetmeier (2)                                  William Bernhardt Tegetmeier — British naturalist (1816–1912)
   0.51  Q1556688   person       1817–1875   Thuret (2)                                      Gustave Thuret — French diplomat and botanist (1817-1875)
+  0.63  Q1460770   null                     transmutation of species (2)                    Transmutation of species — 19th-century evolutionary ideas for the altering of one species into an
   0.50  Q4102225   person       1829–1907   Wagner (2)                                      Nikolai Wagner — Russian zoologist (1829-1907)
   0.60  Q8597      person       1542–1605   Akber Khan (1)                                  Akbar — the third and greatest Mughal emperor from 1556 to 1605
   0.49  Q122968    person       1835–1910   Alexander (1)                                   Alexander Agassiz — Swiss-American zoologist and engineer (1835-1910)
   0.77  Q123807    person       1806–1893   Alphonse de Candolle (1)                        Alphonse Pyramus de Candolle — Swiss botanist (1806-1893)
   0.51  Q16389282  work         1837–       Amaryllidaceæ (1)                               Amaryllidaceae; Preceded by an Attempt to Arrange the Monocotyledonous Orders — book by William He
   0.67  Q3783      place                    Amazon (1)                                      Amazon River — river in South America
+  0.62  Q995745    null                     artificial selection (1)                        artificial selection — process by which humans use animal and plant breeding to selectively develo
   0.45  Q46197     polity                   Ascension (1)                                   Ascension Island — equatorial island in the Atlantic Ocean, a British overseas territory belonging
   0.59  Q130135    place                    Atlas (1)                                       Atlas Mountains — North African mountain range
   0.63  Q549729    person       1808–1895   Babington (1)                                   Charles Cardale Babington — English botanist and archaeologist (1808-1895)
@@ -161,6 +189,7 @@ Auto: fed to the lake: 305
   0.59  Q946721    place                    Cape Comorin (1)                                Cape Comorin — cape in Tamil Nadu, India
   0.53  Q118350    place                    Caroline (1)                                    Caroline Islands — archipelago of tiny islands in the western Pacific Ocean, divided between the F
   0.47  Q1235238   person       1813–1885   Carpenter (1)                                   William Benjamin Carpenter — English biologist (1813–1885)
+  0.38  Q826716    null                     catastrophes (1)                                catastrophism — scientific theory following which the Earth has largely been shaped by sudden, sho
   0.61  Q952421    person       1802–1871   Cautley (1)                                     Proby Thomas Cautley — British palaeontologist (1802-1871)
   0.43  Q115459    place                    Chatham (1)                                     Chatham Islands — remote group of inhabited islands in New Zealand
   0.57  Q7173297   person       1801–1872   Clausen (1)                                     Peter Clausen — Danish natural history collector (1801–1872)
@@ -198,6 +227,7 @@ Auto: fed to the lake: 305
   0.60  Q92528     person       1792–1883   Heusinger (1)                                   Karl Friedrich Heusinger — German pathologist (1792–1883)
   0.74  Q105603    person       1839–1904   Hilgendorf (1)                                  Franz Martin Hilgendorf — German zoologist and paleontologist (1839–1904)
   0.55  Q215935    person       1824–1877   Hofmeister (1)                                  Wilhelm Hofmeister — German botanist (1824-1877)
+  0.61  Q224180    null                     homology (1)                                    homology — existence of shared ancestry between a pair of structures, or genes, in different taxa
   0.47  Q505981    person       1728–1793   Hunter (1)                                      John Hunter — Scottish surgeon (1728-1793)
   0.85  Q1204      polity       1818–       Illinois (1)                                    Illinois — state of the United States of America
   0.84  Q1546      polity       1846–       Iowa (1)                                        Iowa — state of the United States of America
@@ -275,6 +305,7 @@ Auto: fed to the lake: 305
   0.49  Q60725     person       1804–1884   Schlegel (1)                                    Hermann Schlegel — German ornithologist and herpetologist (1804-1884)
   0.44  Q7528054   person       1767–1846   Sebright (1)                                    Sir John Sebright, 7th Baronet — English politician and agricultural innovator
   0.48  Q64899     person       1825–1871   Seemann (1)                                     Berthold Carl Seemann — German botanist (1825–1871)
+  0.61  Q206913    null                     Sexual Selection (1)                            sexual selection — mode of natural selection
   0.76  Q3960459   polity       1642–1975   Sikkim (1)                                      Kingdom of Sikkim — former kingdom, corresponding to the current Indian state
   0.64  Q2620894   person       1839–1904   Smitt (1)                                       Fredrik Adam Smitt — Swedish zoologist (1839-1904)
   0.50  Q572949    place                    Solenhofen (1)                                  Solnhofen — municipality of Germany
@@ -349,12 +380,14 @@ Review: not fed until a human flips them (overrides): 18
   0.54  Q21521750  person       1804–1870   Morren (1)                                      Auguste Morren — botanist (1804-1870)
         override (review): "Morren found in several species of Oxalis": Charles or Édouard Morren, not settled; the name is one of its aliases; 1804–1870, in the era 1831–1872; 1 sitelinks; 1 mention; next: Q68940 Morrens; held: Q68940 Morrens is close behind; a one-word name for an item known to 1 sites
 
-Book-only names: 108, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+Book-only names: 118, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
   "Hooker": 'Q157501', // Joseph Dalton Hooker (in the shelf)
   "Lyell": 'Q5333', // Charles Lyell
   "Madeira": 'Q30188', // Madeira Island (in the shelf)
+  "reversion": 'Q727055', // atavism (in the shelf)
   "Forbes": 'Q1248394', // Edward Forbes (in the shelf)
   "Watson": 'Q1616636', // Hewett Watson (in the shelf)
+  "polymorphic": 'Q485680', // polymorphism (in the shelf)
   "Cordillera": 'Q5456', // Andes (in the shelf)
   "Falconer": 'Q223013', // Hugh Falconer (in the shelf)
   "Herbert": 'Q954928', // William Herbert (in the shelf)
@@ -366,6 +399,7 @@ Book-only names: 108, names the lake does not get as aliases, since they would t
   "Matthews": 'Q3345956', // Patrick Matthew (in the shelf)
   "Busk": 'Q605320', // George Busk (in the shelf)
   "Crüger": 'Q20987271', // Hermann Crüger (in the shelf)
+  "glacial epoch": 'Q602963', // glacial period (in the shelf)
   "Knight": 'Q940986', // Thomas Andrew Knight (in the shelf)
   "Bakewell": 'Q3499315', // Robert Bakewell (in the shelf)
   "Dana": 'Q315366', // James Dwight Dana (in the shelf)
@@ -453,12 +487,19 @@ Book-only names: 108, names the lake does not get as aliases, since they would t
   "Verneuil": 'Q274483', // Édouard de Verneuil (in the shelf)
   "Whitaker": 'Q1341310', // William Whitaker (in the shelf)
   "Zoological Gardens": 'Q270263', // London Zoo (in the shelf)
-  None proposed for 5, whose bare form the book uses for others too (the overrides' "shelf": false):
+  None proposed for 12, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "Natural Selection" (Q43478 natural selection): the idea, by the book’s words “natural selection” (ideas.mjs), 17 December 2026
     "Isidore Geoffroy St" (Q521190 Isidore Geoffroy Saint-Hilaire): Isidore Geoffroy Saint-Hilaire: "Isidore Geoffroy St. Hilaire’s great work"; the shelf decision tags "Geoffroy St. Hilaire"; the name stays the book’s (local) and no decision gives it back (shelf: false): shelf decisions tag the whole phrases
+    "Geographical Distribution" (Q52106 biogeography): the idea, by the book’s words “geographical distribution” (ideas.mjs), 17 December 2026
+    "Survival of the Fittest" (Q721322 survival of the fittest): the idea, by the book’s words “survival of the fittest” (ideas.mjs), 17 December 2026
     "Bory St" (Q1345319 Jean-Baptiste Bory de Saint-Vincent): Jean-Baptiste Bory de Saint-Vincent (1778–1846): "Bory St. Vincent, Burdach, Poiret and Fries"; the shelf decision tags "Bory St. Vincent"; the name stays the book’s (local) and no decision gives it back (shelf: false): shelf decisions tag the whole phrases
+    "doctrine of Malthus" (Q828341 Malthusianism): the idea, by the book’s words “doctrine of malthus” (ideas.mjs), 17 December 2026
+    "transmutation of species" (Q1460770 Transmutation of species): the idea, by the book’s words “transmutation of species”, “mutability of species” (ideas.mjs), 17 December 2026
     "Alexander" (Q122968 Alexander Agassiz): Alexander Agassiz (1835–1910): "Alexander Agassiz has seen an Echinus" (c07-p46) and "Mr. Agassiz" in c07-p47–49; not Alexander the Great the run picked; shelf decisions tag "Alexander Agassiz" and "Mr. Agassiz"; the name stays the book’s (local) and no decision gives it back (shelf: false): shelf decisions tag the whole phrases
+    "catastrophes" (Q826716 catastrophism): the idea, by the book’s words “catastrophes” (ideas.mjs), 17 December 2026
     "Jones" (Q131915214 John Matthew Jones): John Matthew Jones (1828–1888): "Mr. J.M. Jones’s admirable account of Bermuda"; the lake tags "J.M. Jones", his Wikidata alias, whole; the name stays the book’s (local) and no decision gives it back (shelf: false): shelf decisions tag the whole phrases
     "Mons" (Q445843 Jean-Baptiste Van Mons): Jean-Baptiste Van Mons (1765–1842): "Van Mons, in his treatise on pears and apples"; the shelf decision tags "Van Mons"; the name stays the book’s (local) and no decision gives it back (shelf: false): shelf decisions tag the whole phrases
+    "Sexual Selection" (Q206913 sexual selection): the idea, by the book’s words “sexual selection” (ideas.mjs), 17 December 2026
 
 Skipped by the overrides: 120
   "European" (32) → Q46 Europe: an adjective or a people’s name, left as the earlier books leave them
@@ -582,9 +623,7 @@ Skipped by the overrides: 120
   "Voilà" (1) → Q608864 Voila: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
   "Zoolog" (1) → Q220198 Zoological Society of London: not a name of an entity: a common word, a heading word, a fragment of a title or an abbreviation
 
-Unresolved: 419
-  "Natural Selection" (17): no candidate is a person, place, polity, battle, war, organisation or work
-        c00-p33: …uctory remarks to this volume, the theory of [Natural Selection] is promulgated by Mr. Wallace with admirable…
+Unresolved: 417
   "Creator" (9): no candidate is a person, place, polity, battle, war, organisation or work
         c06-p30: … say, that in these cases it has pleased the [Creator] to cause a being of one type to take the pla…
   "Melipona" (9): no candidate is a person, place, polity, battle, war, organisation or work
@@ -647,8 +686,6 @@ Unresolved: 419
         c10-p56: …e at these periods; and the existence of the [Eozoon] in the Laurentian formation of Canada is gen…
   "Galeopithecus" (3): no candidate is a person, place, polity, battle, war, organisation or work
         c06-p22: Now look at the [Galeopithecus] or so-called flying lemur, which was formerl…
-  "Geographical Distribution" (3): no candidate fits: Q21071497 geographical distribution of Ukrainian speakers (undated and little known (3 sitelinks): a namesake); Q5535084 geographical distribution of Macedonian speakers (undated and little known (3 sitelinks): a namesake); Q59436289 Batavophone (undated and little known (2 sitelinks): a namesake)
-        c02-p26: …g widely will be discussed in our chapter on [Geographical Distribution].
   "German" (3): no candidate fits: Q16957 East Germany (first dated 1949, after 1872); Q183 Germany (first dated 1949, after 1872); Q189266 Eastern Front (first dated 1941, after 1872)
         c02-p15: … oak, how closely it has been studied; yet a [German] author makes more than a dozen species out o…
   "Hipparion" (3): no candidate is a person, place, polity, battle, war, organisation or work
@@ -675,8 +712,6 @@ Unresolved: 419
         c00-p22: …y adding that when such cases as that of the [Red Grouse] are “enumerated by the zoologist as evidence…
   "Sitaris" (3): no candidate is a person, place, polity, battle, war, organisation or work
         c14-p69: … from some ancient form. The curious case of [Sitaris]—a beetle which passes through certain unusua…
-  "Survival of the Fittest" (3): no candidate fits: Q18618555 Survival of the Fittest (first dated 1941, after 1872)
-        c03-p03: …on often used by Mr. Herbert Spencer, of the [Survival of the Fittest], is more accurate, and is sometimes equally …
   "Unity of Type" (3): Wikidata has no item of that name
         c06-p01: …t in all cases absolutely perfect—The law of [Unity of Type] and of the Conditions of Existence embraced …
   "Welsh" (3): no candidate is a person, place, polity, battle, war, organisation or work
@@ -1327,8 +1362,6 @@ Unresolved: 419
         c14-p78: …n monstrous individuals. Thus in most of the [Scrophulariaceæ] the fifth stamen is utterly aborted; yet we …
   "Sexual Characters Variable" (1): Wikidata has no item of that name
         c05-p42: Secondary [Sexual Characters Variable].—I think it will be admitted by naturalists,…
-  "Sexual Selection" (1): no candidate is a person, place, polity, battle, war, organisation or work
-        c04-p01: …ance—its power at all ages and on both sexes—[Sexual Selection]—On the generality of intercrosses between in…
   "Silene" (1): no candidate is a person, place, polity, battle, war, organisation or work
         c09-p21: …st readily be crossed; and another genus, as [Silene], in which the most persevering efforts have …
   "Silla of Caraccas" (1): Wikidata has no item of that name
@@ -1421,3 +1454,7 @@ Unresolved: 419
         c11-p29: …ent from all other mammals, but the tertiary [Zeuglodon] and Squalodon, which have been placed by som…
   "Zoologisch-Anthropologische Untersuchungen" (1): Wikidata has no item of that name
         c00-p34: …ut the year 1859 (see Prof. Rudolph Wagner, “[Zoologisch-Anthropologische Untersuchungen]”, 1861, s. 51) his conviction, chiefly groun…
+  "Diffculties of the Theory" (1): no name: words of a heading, a title or a passage printed with capitals, left standing where the idea natural selection (“Natural Selection”) is tagged within it (bibliotheca/scripts/ideas.mjs, 17 December 2026)
+        c06-p47: Special [Diffculties of the Theory] of Natural Selection.
+  "Probable Effects of the Action" (1): no name: words of a heading, a title or a passage printed with capitals, left standing where the idea natural selection (“Natural Selection”) is tagged within it (bibliotheca/scripts/ideas.mjs, 17 December 2026)
+        c04-p64: The [Probable Effects of the Action] of Natural Selection through Divergence of C…

@@ -1,33 +1,46 @@
-On War: the cast — 828 names the lake does not know, seen at least once (Wikidata: 1 requests, 0 answers from the cache)
-  resolved 406 into 350 records: 336 auto (fed to the lake), 14 review (fed once a human flips them); 334 unresolved; 88 skipped by the overrides
-  threshold 0.75; 446 overrides; era 1792–1815, names bound to 1832 (1832 for a name only a note uses)
+On War: the cast — 864 names the lake does not know, seen at least once (Wikidata: 1 requests, 2 answers from the cache)
+  resolved 439 into 383 records: 369 auto (fed to the lake), 14 review (fed once a human flips them); 337 unresolved; 88 skipped by the overrides
+  threshold 0.75; 479 overrides; era 1792–1815, names bound to 1832 (1832 for a name only a note uses)
 
-Auto: fed to the lake: 336
+Auto: fed to the lake: 369
   conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.76  Q2001676   null                     offensive (284)                                 offensive — type of military operation
+  0.52  Q1985622   null                     defensive form (229)                            defense — protection from attack in military operations
   0.80  Q517       person       1769–1821   Buonaparte (169)                                Napoleon — French military leader, French Emperor 1804–1814 and again in 1815 (1769–1821)
+  0.73  Q207645    null                     tactics (121)                                   military tactics — science and art of organizing a military force and techniques
+  0.77  Q188055    null                     siege (62)                                      siege — military blockade of a city or fortress
+  0.67  Q11639276  null                     pursuit (57)                                    pursuit — following a retreating adversary
   0.92  Q649       place                    Moscow (55)                                     Moscow — capital and most populous city of Russia
+  0.70  Q2088231   null                     reserve (46)                                    military reserve — units, personnel, and resources not initially committed to battle and available
   0.62  Q93365     person       1705–1766   Daun (36) + Field Marshal Daun, Field-Marshal   Leopold Joseph von Daun — Austrian marshal
   0.81  Q153522    person       1742–1819   Blücher (35)                                    Gebhard Leberecht von Blücher — Prussian field marshal (1742–1819)
   0.78  Q76430     person       1780–1831   Clausewitz (28) + General Carl Von Clausewitz,  Carl von Clausewitz — German-Prussian general and military theorist (1780–1831)
   0.79  Q42585     polity       1198–1918   Bohemia (20)                                    Kingdom of Bohemia — monarchy in Central Europe, predecessor of modern Czechia
+  0.71  Q6151747   null                     line of communication (20)                      line of communication — route that connects an operating military unit with its supply base
   0.72  Q163755    person       1771–1820   Schwartzenberg (19) + Prince Schwartzenberg, S  Karl Philipp, Prince of Schwarzenberg — Austrian field marshal (1771–1820)
   0.94  Q1731      place        1206–       Dresden (18)                                    Dresden — capital city of the Free State of Saxony in Germany
   0.84  Q1678      place                    Saale (17) + Saal                               Saale — river in Germany
+  0.51  Q1427134   null                     turning movement (16)                           flanking maneuver — military tactic
+  0.76  Q153936    null                     militia (15)                                    militia — generally refers to an army or other fighting force that is composed of non-professional
   0.67  Q1799      place        1214–       Breslau (14)                                    Wrocław — city in the Lower Silesian Voivodeship, southwestern Poland, and historical capital of S
   0.93  Q2337      place        863–        Smolensk (12)                                   Smolensk — city and administrative center of Smolensk Oblast in central Russia
   0.74  Q303216    person       1611–1675   Turenne (11)                                    Henri de la Tour d'Auvergne, Vicomte de Turenne — French nobleman, general, Marshal of France
   0.60  Q65432     person       1759–1830   York (10) + General York                        Ludwig Yorck von Wartenburg — Prussian field marshal (1759-1830)
   0.74  Q954610    place                    Drissa (9)                                      Vyerkhnyadzvinsk — city in Belarus
   0.79  Q1644      place                    Elbe (9)                                        Elbe — major river in Central Europe
+  0.71  Q1210930   null                     mountain warfare (9)                            mountain warfare — warfare in the mountains or similar terrain
   0.83  Q5622      place                    Niemen (9)                                      Neman — river in eastern Europe
   0.86  Q6477      place                    Pirna (9)                                       Pirna — town in the Free State of Saxony, Germany
   0.88  Q48314     battle       1815–       Waterloo (9) + Belle-Alliance, Belle Alliance   Battle of Waterloo — 1815 battle during the War of the Seventh Coalition
   0.74  Q432580    person       1768–1843   Wittgenstein (9) + Count Wittgenstein, General  Peter, 1st Prince of Sayn-Wittgenstein-Ludwigsburg — Russian army officer in the Napoleonic wars (
   0.80  Q134114    battle       1805–       Austerlitz (8)                                  Battle of Austerlitz — 1805 battle during the War of the Third Coalition
+  0.73  Q273976    null                     blockade (8)                                    blockade — effort to cut off supplies from a particular area by force
   0.50  Q695925    battle       1758–       Hochkirch (8)                                   Battle of Hochkirch — 1758 battle of the Third Silesian War
   0.58  Q440276    person       1717–1790   Laudon (8) + General Laudon                     Ernst Gideon von Laudon — Austrian general (1717–1790)
   0.91  Q81137     polity       1017–       Olmütz (8)                                      Olomouc — city in Czechia
   0.61  Q170340    person       1755–1813   Scharnhorst (8) + General Scharnhorst           Gerhard von Scharnhorst — Prussian general, reformer and freedom fighter (1755-1813)
+  0.71  Q1365383   null                     standing army (8)                               standing army — permanent, often professional, army
+  0.61  Q831550    war                      wearing out (8)                                 attrition warfare — military strategy of wearing down the enemy by continual losses in personnel a
   0.75  Q84201     person       1771–1847   Archduke (7) + Archduke Charles                 Archduke Charles, Duke of Teschen — Archduke of Austria (1771-1847)
   0.53  Q58773     person       1735–1806   Brunswick (7)                                   Charles William Ferdinand, Duke of Brunswick-Wolfenbüttel — Prince of Brunswick-Wolfenbüttel and D
   0.58  Q310837    person       1621–1686   Condé (7)                                       Louis, Grand Condé — Prince of the Condé branch of the House of Bourbon, French general and famous
@@ -41,11 +54,13 @@ Auto: fed to the lake: 336
   0.69  Q150907    place                    Franconia (6)                                   Franconia — region in the south of Germany
   0.64  Q313435    battle       1757–       Leuthen (6)                                     Battle of Leuthen — 1757 battle of the Seven Years' War
   0.87  Q298784    person       1765–1840   Macdonald (6)                                   Étienne Jacques Joseph Alexandre Macdonald — Marshal of France (1765-1840)
+  0.64  Q7270      polity                   republics (6)                                   republic — form of government where the head of state is elected
   0.82  Q917319    place                    Torres Vedras (6)                               Torres Vedras — municipality in Lisboa District, Portugal
   0.62  Q216       place        1201–       Wilna (6)                                       Vilnius — capital and largest city of Lithuania
   0.59  Q67913     person       1770–1848   Ziethen (6) + General Ziethen                   Hans Ernst Karl, Graf von Zieten — Field Marshal of Prussia (1770-1848)
   0.50  Q170265    battle       1813–1813   Bautzen (5)                                     Battle of Bautzen — 1813 battle during the War of the Sixth Coalition
   0.64  Q239260    person       1765–1812   Bragathion (5) + Bagration                      Pyotr Bagration — General of the Imperial Russian Army (1765–1812)
+  0.70  Q8432      null                     civilisation (5)                                civilization — organized cultural society that encounters many communities, on a scale of a nation
   0.57  Q329534    battle       1813–       Gorschen (5) + Gross-gorschen, Grosz Gorchen,   Battle of Lützen — 1813 battle during the War of the Sixth Coalition
   0.54  Q696782    person       1746–1818   Hohenlohe (5) + Prince Hohenlohe                Frederick Louis, Prince of Hohenlohe-Ingelfingen — German general (1746–1818)
   0.55  Q127299    battle       1757–       Kollin (5) + Battle of Kollen                   Battle of Kolín — 1757 battle of the Third Silesian War
@@ -56,13 +71,17 @@ Auto: fed to the lake: 336
   0.70  Q112009    person       1729–1806   Melas (5) + Mela                                Michael von Melas — Austrian general
   0.52  Q467777    battle       1809–1809   Wagram (5)                                      Battle of Wagram — 1809 battle during the War of the Fifth Coalition
   0.66  Q102217    place        974–        Witepsk (5) + Witebsk                           Vitebsk — city in Belarus
+  0.63  Q4348173   null                     absolute war (4)                                absolute war — concept described by Carl von Clausewitz
   0.85  Q860109    organisation 1792–1801   Army of Italy (4)                               Army of Italy — field army of the French Revolutionary Army
   0.59  Q157632    person       1761–1818   Barclay (4) + General Barclay                   Michael Andreas Barclay de Tolly — Baltic German general (1761-1818)
   0.68  Q207927    place                    Beresina (4)                                    Berezina — river in Belarus
   0.48  Q763551    battle       1814–       Brienne (4)                                     Battle of Brienne — 1814 battle during the War of the Sixth Coalition
+  0.59  Q11400177  null                     culminating point of victory (4)                culminating point of victory
   0.61  Q219817    null         1795–1799   Directory (4) + French Directory                French Directory — five-member executive committee of Revolutionary France (1795-1799)
+  0.68  Q37739     null                     feudal system (4)                               feudalism — combination of legal and military customs and form of government in medieval Europe
   0.50  Q241108    battle       1807–       Friedland (4)                                   Battle of Friedland — 1807 battle during the War of the Fourth Coalition
   0.62  Q72748     person       1789–1868   General Brandt (4)                              Heinrich von Brandt — German general
+  0.79  Q495430    organisation             general staff (4)                               general staff — group of the highest ranking military staff of a state, or the body in charge of m
   0.75  Q6938      place                    Hof (4)                                         Hof — town in Bavaria, Germany
   0.62  Q688448    battle       1745–       Hohenfriedberg (4)                              Battle of Hohenfriedberg — 1745 battle
   0.61  Q1085401   battle       1813–       Katzbach (4) + Katsbach                         Battle of Katzbach — 1813 battle during the War of the Sixth Coalition
@@ -102,6 +121,7 @@ Auto: fed to the lake: 336
   0.56  Q333806    person       1763–1813   Moreau (3)                                      Jean Victor Marie Moreau — French General (1763–1813)
   0.62  Q935       person       1642–1727   Newton (3)                                      Isaac Newton — English mathematician and physicist (1642–1727)
   0.60  Q156373    person       1767–1847   Oudinot (3)                                     Nicolas Oudinot — Marshal of France (1767-1847)
+  0.68  Q17946     null                     public opinion (3)                              public opinion — aggregate of individual attitudes or beliefs held by the adult population
   0.52  Q978018    place                    Schmotseifen (3)                                Pławna Górna — village of Poland
   0.83  Q815175    battle       1796–1796   siege of Mantua (3)                             Siege of Mantua — 1797 siege during the War of the First Coalition
   0.74  Q46519     place                    South Germany (3)                               Southern Germany — geographic region in Germany
@@ -114,9 +134,12 @@ Auto: fed to the lake: 336
   0.61  Q1333965   polity       1796–1925   Volhynia (3)                                    Volhynian Governorate — governorate of the Russian Empire
   0.63  Q81518     person       1811–1888   Bazaine (2)                                     François Achille Bazaine — French general (1811-1888)
   0.70  Q52927     person       1763–1844   Bernadotte (2)                                  Charles XIV John of Sweden — King of Sweden and Norway between 1818–1844. Prince of Ponte Corvo 18
+  0.61  Q2251325   null                     bill of exchange (2)                            bill of exchange — written order signed by one party instructing another to pay a set sum of money
   0.48  Q47135     place                    Chalons (2)                                     Châlons-en-Champagne — commune in Marne, France
   0.60  Q3103683   person       1783–1848   Chambray (2)                                    Georges de Chambray — French soldier and officer (1783-1848)
   0.79  Q81046     place                    Charleroi (2)                                   Charleroi — city in Wallonia, Belgium
+  0.80  Q42138     organisation             citizenship (2)                                 citizenship — enjoyment by a citizen of civil and political rights of a polity, as well as incurri
+  0.66  Q170156    null                     confederation (2)                               confederation — union of sovereign states linked by treaties, whose common government does not dir
   0.62  Q158778    person       1770–1823   Davoust (2)                                     Louis-Nicolas Davout — Marshal of France (1770–1823)
   0.77  Q212959    place                    Denain (2)                                      Denain — commune in Nord, France
   0.44  Q647827    battle       1813–       Dennewitz (2)                                   Battle of Dennewitz — 1813 battle during the War of the Sixth Coalition
@@ -124,6 +147,7 @@ Auto: fed to the lake: 336
   0.60  Q215480    person       1721–1792   Duke Ferdinand (2)                              Duke Ferdinand of Brunswick-Wolfenbüttel — German general (1721–1792)
   0.76  Q152727    person       1620–1688   Elector (2) + Great Elector                     Frederick William of Brandenburg — Elector of Brandenburg and Duke of Prussia
   0.65  Q1729      polity       742–        Erfurth (2)                                     Erfurt — capital city of the German federal state of Thuringia
+  0.67  Q168247    null                     famine (2)                                      famine — widespread scarcity of food followed by regional malnutrition, starvation, epidemic, and 
   0.78  Q183104    place        1218–       Feldkirch (2)                                   Feldkirch — urban municipality in the Feldkirch District, Vorarlberg, Austria
   0.41  Q587269    person       1648–1711   Feuquieres (2)                                  Antoine de Pas de Feuquières — French writer and military general (1648-1711)
   0.41  Q72350     person       1718–1766   Fink (2)                                        Friedrich August von Finck — German general (1718–1766)
@@ -150,6 +174,7 @@ Auto: fed to the lake: 336
   0.46  Q153803    person       1650–1722   Marlborough (2)                                 John Churchill, 1st Duke of Marlborough — English soldier and statesman (1650-1722)
   0.54  Q242609    person       1758–1817   Massena (2)                                     André Masséna — French military commander during the Revolutionary and Napoleonic Wars (1758-1817)
   0.85  Q1720      place        12 BC–      Mayence (2)                                     Mainz — capital of the federal state Rhineland-Palatinate, Germany
+  0.62  Q15680550  null                     military theory (2)                             military theory — analysis of normative behavior and trends in military affairs and military histo
   0.59  Q78802     person       1736–1818   Minister Thugut (2)                             Johann Amadeus Francis de Paula, Baron of Thugut — Austrian noble
   0.58  Q663435    battle       1741–       Mollwitz (2)                                    Battle of Mollwitz — 1741 battle
   0.55  Q151173    person       1767–1815   Murat (2)                                       Joachim Murat — Grand Duke of Berg and Cleves, The king of Naples (1767-1815)
@@ -159,9 +184,11 @@ Auto: fed to the lake: 336
   0.40  Q337960    battle       1809–       Ratisbon (2) + Ratisbonne                       Battle of Ratisbon — 1809 battle of the War of the Fifth Coalition
   0.60  Q251103    person       1771–1814   Regmer (2)                                      Jean Reynier — French general (1771-1814)
   0.85  Q22670     person       1759–1805   Schiller (2)                                    Friedrich Schiller — German playwright, poet, philosopher and historian (1759–1805)
+  0.43  Q192386    null                     Science of War (2)                              military science — theory, method, and practice of producing military capability
   0.72  Q1471      place                    Seine (2)                                       Seine — river in France
   0.66  Q580447    polity       1180–1918   Styria (2)                                      Duchy of Styria — former state of the Holy Roman Empire and one-time crown land of Austria-Hungary
   0.76  Q747929    place                    Tagliamento (2)                                 Tagliamento — river in Italy
+  0.68  Q34178     null                     theology (2)                                    theology — study of the nature of deities and religious beliefs
   0.43  Q688802    battle       1760–       Torgau (2)                                      Battle of Torgau — battle of "Seven Years War"
   0.56  Q2621718   person       1752–1819   Tormasoff (2) + Tormassow                       Alexander Tormasov — Russian general
   0.76  Q7943      place                    Upper Lusatia (2)                               Upper Lusatia — historical region in Germany and Poland
@@ -173,6 +200,7 @@ Auto: fed to the lake: 336
   0.74  Q13696     place                    Adige (1)                                       Adige — river in northern Italy
   0.58  Q1967803   place                    Aller (1)                                       Aller — river in Germany, tributary of the Weser
   0.56  Q608030    person       1735–1810   Alvinzi (1)                                     József Alvinczi — soldier in the Habsburg Army and Field Marshal of the Austrian Empire
+  0.63  Q31895     null                     anarchy (1)                                     anarchy — society without a publicly enforced government or violently enforced political authority
   0.41  Q776552    battle       1814–1814   Arcis (1)                                       Battle of Arcis-sur-Aube — 1814 battle during the War of the Sixth Coalition
   0.80  Q185790    person                   Arjuna (1)                                      Arjuna — central character of Indian epic Mahabharata
   0.57  Q541626    battle       1809–1809   Aspern (1)                                      Battle of Aspern-Essling — 1809 battle during the War of the Fifth Coalition
@@ -196,6 +224,7 @@ Auto: fed to the lake: 336
   0.71  Q52934     person       1682–1718   Charles the Twelfth (1)                         Carl XII of Sweden — The fifth and last emperor of Sweden (1697–1718)
   0.47  Q289149    person       1719–1785   Choiseul (1)                                    Étienne François, duc de Choiseul — French general, diplomat and statesman (1719–1785)
   0.63  Q3104      place                    Coblenz (1)                                     Koblenz — German city on the banks of the Rhine and of the Moselle
+  0.62  Q580750    null                     conscription (1)                                conscription — compulsory enlistment into national or military service
   0.64  Q7835      place                    Crimea (1)                                      Crimea — Eastern European peninsula, in the Black Sea and Sea of Azov, disputed between Ukraine (d
   0.58  Q170398    person       1781–1864   Crown Prince of Wartemberg (1)                  Wilhelm I of Württemberg — king of Württemberg
   0.54  Q688504    battle       1742–       Czaslau (1)                                     Battle of Chotusitz — 1742 battle
@@ -206,6 +235,7 @@ Auto: fed to the lake: 336
   0.51  Q15987     place                    Duttlingen (1)                                  Tuttlingen — city in Baden-Württemberg, Germany
   0.37  Q8197      place                    Dwina (1)                                       Daugava — river in Latvia, Belarus and Russia
   0.64  Q10965     place                    Ebro (1)                                        Ebro — river in Spain
+  0.37  Q1140228   null                     effect of a fog (1)                             fog of war — uncertainty experienced in military operations
   0.42  Q44729     place                    Elster (1)                                      White Elster — river in the Czech Republic and Germany, tributary of the Saale
   0.45  Q130834    person       1768–1835   Emperor Francis (1)                             Francis II, Holy Roman Emperor — also known as Francis I, Emperor of Austria (1768-1835)
   0.72  Q290418    place                    Etoges (1)                                      Étoges — commune in Marne, France
@@ -230,11 +260,13 @@ Auto: fed to the lake: 336
   0.61  Q749       place                    Groningen (1)                                   Groningen — capital city of the province of Groningen, the Netherlands
   0.43  Q339052    battle       1813–       Gross Beeren (1)                                Battle of Großbeeren — 1813 battle during the War of the Sixth Coalition
   0.64  Q333821    person       1766–1847   Grouchy (1)                                     Emmanuel de Grouchy, Marquis de Grouchy — French general and marshal (1766-1847)
+  0.61  Q170161    null         1100–       guild (1)                                       guild — association of persons in feudal Europe who oversee the practice of their craft/trade in a
   0.66  Q20135     polity       1806–1918   Hesse (1)                                       Grand Duchy of Hesse — member state of the German Confederation & the German Empire (1806–1918)
   0.64  Q367042    person       1768–1797   Hoche (1)                                       Lazare Hoche — French general (1768–1797)
   0.42  Q705813    battle       1800–       Hohenlinden (1)                                 Battle of Hohenlinden — 1800 battle during the War of the Second Coalition
   0.70  Q184366    person       1825–1895   Huxley (1)                                      Thomas Henry Huxley — British biologist and comparative anatomist (1825–1895)
   0.53  Q686601    person       1616–1690   Imperial General Bournonville (1)               Alexander von Bournonville — Flemish noble and general (1616-1690)
+  0.56  Q3884056   null                     Interior Lines (1)                              interior lines — strategy of warfare
   0.71  Q4394526   place                    International Law (1)                           international law — regulations governing international relations
   0.50  Q151087    person       1784–1860   Jerome (1)                                      Jérôme Bonaparte — Napoleon I's brother (1784–1860)
   0.64  Q115652    person       1779–1869   Jomini (1)                                      Antoine-Henri Jomini — French-Swiss officer who served as a general with the French and Russian ar
@@ -244,6 +276,7 @@ Auto: fed to the lake: 336
   0.82  Q42891     person       3228 BC–3102 BC Krishna (1)                                     Krishna — Hindu deity
   0.62  Q7052      place                    Landau (1)                                      Landau in der Pfalz — town in Rhineland-Palatinate, Germany
   0.21  Q1346429   null         1797–       Leoben (1)                                      Treaty of Leoben — 1797 treaty during the War of the First Coalition
+  0.58  Q1821974   null                     levée en masse (1)                              Levée en masse — mass conscript armies, especially that of Revolutionary France
   0.52  Q57554     person       1742–1799   Lichtenberg (1)                                 Georg Christoph Lichtenberg — German scientist and satirist (1742-1799)
   0.69  Q648       place                    Lille (1)                                       Lille — city and commune in Nord, Hauts-de-France, Northern France
   0.42  Q900945    battle       1796–       Lodi (1)                                        Battle of Lodi — 1796 battle of the Napoleonic Wars
@@ -372,10 +405,12 @@ Review: not fed until a human flips them (overrides): 14
   0.64  Q153545    person       1583–1634   Wallenstein (1)                                 Albrecht von Wallenstein — Bohemian military leader and statesman who fought on the Catholic side 
         override (review): Schiller’s Wallenstein, the trilogy (Q525580): "Much like Schiller’s Wallenstein, he asked"; not the general the run picked. Not fed: the trilogy’s Wikidata label is the bare name, which would become the lake’s for the general in every book, and a local name may not be its entity’s alias; the name is one word of its name; 1583–1634, before the era; 53 sitelinks; 1 mention; no other candidate
 
-Book-only names: 143, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+Book-only names: 150, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "defensive form": 'Q1985622', // defense (in the shelf)
   "Daun": 'Q93365', // Leopold Joseph von Daun (in the shelf)
   "Schwartzenburg": 'Q163755', // Karl Philipp, Prince of Schwarzenberg (in the shelf)
   "Schwarzenberg": 'Q163755', // Karl Philipp, Prince of Schwarzenberg (in the shelf)
+  "turning movement": 'Q1427134', // flanking maneuver (in the shelf)
   "York": 'Q65432', // Ludwig Yorck von Wartenburg (in the shelf)
   "Belle-Alliance": 'Q48314', // Battle of Waterloo (in the shelf)
   "Belle Alliance": 'Q48314', // Battle of Waterloo (in the shelf)
@@ -383,6 +418,7 @@ Book-only names: 143, names the lake does not get as aliases, since they would t
   "Hochkirch": 'Q695925', // Battle of Hochkirch (in the shelf)
   "Laudon": 'Q440276', // Ernst Gideon von Laudon (in the shelf)
   "Scharnhorst": 'Q170340', // Gerhard von Scharnhorst (in the shelf)
+  "wearing out": 'Q831550', // attrition warfare (in the shelf)
   "Archduke": 'Q84201', // Archduke Charles, Duke of Teschen (in the shelf)
   "Brunswick": 'Q58773', // Charles William Ferdinand, Duke of Brunswick-Wolfenbüttel (in the shelf)
   "Condé": 'Q310837', // Louis, Grand Condé (in the shelf)
@@ -396,6 +432,7 @@ Book-only names: 143, names the lake does not get as aliases, since they would t
   "Crown Prince": 'Q57180', // Frederick William IV of Prussia (in the shelf)
   "Eugene": 'Q152428', // Eugene of Savoy (in the shelf)
   "Leuthen": 'Q313435', // Battle of Leuthen (in the shelf)
+  "republics": 'Q7270', // republic (in the shelf)
   "Wilna": 'Q216', // Vilnius (in the shelf)
   "Ziethen": 'Q67913', // Hans Ernst Karl, Graf von Zieten (in the shelf)
   "Bautzen": 'Q170265', // Battle of Bautzen (in the shelf)
@@ -514,8 +551,11 @@ Book-only names: 143, names the lake does not get as aliases, since they would t
   "Wavre": 'Q920107', // Battle of Wavre (in the shelf)
   "Wladimir": 'Q2684', // Vladimir (in the shelf)
   "Wrede": 'Q64759', // Carl Philipp von Wrede (in the shelf)
-  None proposed for 2, whose bare form the book uses for others too (the overrides' "shelf": false):
+  None proposed for 5, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "Science of War" (Q192386 military science): the idea, by the book’s words “science of war” (ideas.mjs), 17 December 2026
+    "effect of a fog" (Q1140228 fog of war): the idea, by the book’s words “fog” (ideas.mjs), 17 December 2026
     "Farnese" (Q312903 Alexander Farnese, Duke of Parma): Alexander Farnese, Duke of Parma: "Alexander Farnese" (c809), whose first name the shelf gives Alexander the Great; the shelf decision "Alexander Farnese" tags the whole name; the name stays the book’s (local) and no decision gives it back (shelf: false): a shelf decision tags the whole phrase
+    "Interior Lines" (Q3884056 interior lines): the idea, by the book’s words “interior lines” (ideas.mjs), 17 December 2026
     "Prince Eugene" (Q706514 Duke Eugen of Württemberg): Duke Eugen of Württemberg (1788–1857), the Russian corps commander of 1813: "under Prince Eugene of Wurtemberg" (c313-p14), its one use; the shelf decision tags the whole phrase; the name stays the book’s (local) and no decision gives it back (shelf: false): a shelf decision tags the whole phrase
 
 Skipped by the overrides: 88
@@ -608,7 +648,7 @@ Skipped by the overrides: 88
   "Woerth" (1) → Q22762 Wœrth: after the book’s bound (1832): Maude’s notes of 1908 on 1866, 1870 or 1904, not an entity the cast may feed
   "Zeck" (1) → Q376233 Săcueni: the run’s pick is not what the book means, and no item fits the sentence
 
-Unresolved: 334
+Unresolved: 337
   "Russians" (49): no candidate fits: Q19216930 Russians (first dated 1923, after 1832)
         c308-p10: …ttle of Narva, we cannot well quote, for the [Russians] were at that time hardly to be regarded as E…
   "Prussians" (15): no candidate is a person, place, polity, battle, war, organisation or work
@@ -701,8 +741,6 @@ Unresolved: 334
         c616-p38: …ithout the Alps, and a level country such as [North Germany] more difficult to conquer than a mountainous…
   "Ortsinn" (2): Wikidata has no item of that name
         c103-p59: …which is known by the—too restricted—term of [Ortsinn] sense of locality. It is the power of quickl…
-  "Science of War" (2): no candidate is a person, place, polity, battle, war, organisation or work
-        c202-p02: Formerly by the term “Art of War,” or “[Science of War],” nothing was understood but the totality of…
   "Socialist" (2): no candidate fits: Q881 Vietnam (first dated 1976, after 1832); Q16957 East Germany (first dated 1949, after 1832); Q83286 Socialist Federal Republic of Yugoslavia (first dated 1946, after 1832)
         c00-p12: …rmany is an illustration of my position. The [Socialist] leaders of that country are far behind the r…
   "Sudetics" (2): Wikidata has no item of that name
@@ -991,8 +1029,6 @@ Unresolved: 334
         c04-p10: In 1830, he was appointed [Inspector of Artillery] at Breslau, but soon after nominated Chief o…
   "Instrument of Policy" (1): Wikidata has no item of that name
         c806-p12: B. War as an [Instrument of Policy]
-  "Interior Lines" (1): no candidate is a person, place, polity, battle, war, organisation or work
-        c630-p76: …h of the Base, in Bulow, and the Position on [Interior Lines], in Jomini, if applied to the defence of a t…
   "IS A GAME BOTH OBJECTIVELY AND SUBJECTIVELY" (1): Wikidata has no item of that name
         c101-p83: 21. WAR [IS A GAME BOTH OBJECTIVELY AND SUBJECTIVELY].
   "IS A MERE CONTINUATION OF POLICY BY OTHER MEANS" (1): Wikidata has no item of that name
@@ -1277,3 +1313,13 @@ Unresolved: 334
         c04-p03: …seemed still to hesitate, the Author added, “[Your Excellency] will not surely place me in the embarrassmen…
   "Zischbowitz" (1): Wikidata has no item of that name
         c718-p04: …side of that convoy, from falling upon it at [Zischbowitz] sooner and more boldly than he did? The fear…
+  "DIFFICULTY OF A" (1): no name: words of a heading, a title or a passage printed with capitals, left standing where the idea military theory (“THEORY FOR THE CONDUCT OF WAR”) is tagged within it (bibliotheca/scripts/ideas.mjs, 17 December 2026)
+        c202-p42: 16. PRINCIPAL [DIFFICULTY OF A] THEORY FOR THE CONDUCT OF WAR.
+  "ENDS AND MEANS IN" (1): no name: words of a heading, a title or a passage printed with capitals, left standing where the idea military tactics (“TACTICS”) is tagged within it (bibliotheca/scripts/ideas.mjs, 17 December 2026)
+        c202-p74: …EFORE CONSIDERS THE NATURE OF ENDS AND MEANS—[ENDS AND MEANS IN] TACTICS.
+  "Strategic Doctrine of the French" (1): no name: words of a heading, a title or a passage printed with capitals, left standing where the idea general staff (“General Staff”) is tagged within it (bibliotheca/scripts/ideas.mjs, 17 December 2026)
+        c407-n32: … rescued him. This is the essence of the new [Strategic Doctrine of the French] General Staff. See the works of Bonnal, Foch…
+  "TRIED TO FIND ITS WAY IN THE SAME DIRECTION" (1): no name: words of a heading, a title or a passage printed with capitals, left standing where the idea military tactics (“TACTICS”) is tagged within it (bibliotheca/scripts/ideas.mjs, 17 December 2026)
+        c202-p05: 3. THEN TACTICS [TRIED TO FIND ITS WAY IN THE SAME DIRECTION].
+  "WAR FIRST APPEARS IN THE ART" (1): no name: words of a heading, a title or a passage printed with capitals, left standing where the idea siege (“SIEGES”) is tagged within it (bibliotheca/scripts/ideas.mjs, 17 December 2026)
+        c202-p03: 2. TRUE [WAR FIRST APPEARS IN THE ART] OF SIEGES.

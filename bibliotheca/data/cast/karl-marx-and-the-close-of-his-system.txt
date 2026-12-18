@@ -1,34 +1,66 @@
-Karl Marx and the Close of His System: the cast — 52 names the lake does not know, seen at least twice (Wikidata: 0 requests, 466 answers from the cache)
-  resolved 18 into 15 records: 15 auto (fed to the lake), 0 review (fed once a human flips them); 21 unresolved; 13 skipped by the overrides
-  threshold 0.75; 25 overrides; era 1867–1896, names bound to 1896 (1896 for a name only a note uses)
+Karl Marx and the Close of His System: the cast — 78 names the lake does not know, seen at least twice (Wikidata: 0 requests, 896 answers from the cache)
+  resolved 44 into 41 records: 41 auto (fed to the lake), 0 review (fed once a human flips them); 21 unresolved; 13 skipped by the overrides
+  threshold 0.75; 51 overrides; era 1867–1896, names bound to 1896 (1896 for a name only a note uses)
 
-Auto: fed to the lake: 15
+Auto: fed to the lake: 41
   conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.74  Q26911     null                     profit (139)                                    economic profit — concept in economics
+  0.76  Q332425    null                     surplus value (103)                             surplus value — central concept in Karl Marx's theory of value and critique of political economy
+  0.73  Q6821213   null                     wages (55)                                      wage — distribution of a security paid by an employer to an employee
+  0.73  Q2112141   null                     rate of profit (53)                             Rate of profit — relative profitability of an investment project, a capitalist enterprise or a who
+  0.70  Q1497716   null                     prices of production (51)                       prices of production — Price levels at which goods and services must be sold
   0.87  Q58031     person       1863–1941   Sombart (45) + Werner Sombart                   Werner Sombart — German economist, sociologist, historian (1863-1941)
+  0.77  Q476300    null                     competition (43)                                competition — rivalry where multiple parties strive for a goal which cannot be shared
+  0.71  Q1497178   null                     value in use (39)                               use value — utility of consuming a good
+  0.77  Q260747    null                     means of production (33)                        means of production — reference to physical, non-human inputs used in production to produce wealth
+  0.74  Q1935127   null                     exchange value (28)                             exchange value — attribute of a commodity
+  0.73  Q1329506   null                     constant capital (20)                           constant capital — capital invested in means of production
+  0.78  Q166656    null                     supply and demand (19)                          supply and demand — economic model of price determination in microeconomics
+  0.63  Q230683    null                     organic composition (17)                        organic composition of capital — concept created by Karl Marx
+  0.70  Q1759266   null                     variable capital (13)                           variable capital — Capital advanced as wages
   0.73  Q1126986   person       1863–1932   Schmidt (10) + Conrad Schmidt                   Conrad Schmidt — German journalist (1863–1932)
+  0.67  Q2575868   null                     theory of value (6)                             theory of value — economics
   0.39  Q4212911   work                     Geschichte (5)                                  Capital and Interest — book by Eugen von Böhm-Bawerk
   0.82  Q64265     person       1821–1898   Karl Knies (4) + Knies                          Karl Knies — German economist and university lecturer (1821-1898)
   0.60  Q63695     person       1805–1875   Rodbertus (4)                                   Johann Karl Rodbertus — economist from Germany (1805-1875)
+  0.39  Q175490    null                     cost of production (3)                          production costs
   0.85  Q58784     work         1867–       Das Kapital (3)                                 Capital: A Critique of Political Economy — foundational theoretical text of Karl Marx
   0.52  Q2256907   person       1857–1943   Loria (3)                                       Achille Loria — Italian economist (1857–1943)
   0.48  Q95287     person       1863–1908   Adler (2)                                       Georg Adler — German economist (1863–1908)
   0.51  Q1984850   person       1640–1698   Barbon (2)                                      Nicholas Barbon — English economist, physician and financial speculator
   0.83  Q64        polity       1244–       Berlin (2)                                      Berlin — federated state, capital and largest city of Germany
   0.88  Q1735      place        1234–       Innsbruck (2)                                   Innsbruck — capital of the state of Tyrol, Austria
+  0.43  Q134161    null                     joint stock companies (2)                       joint-stock company — business entity which is owned by shareholders
+  0.64  Q3748888   null                     labour power (2)                                labour power — key concept used by Karl Marx in his critique of capitalist political economy
+  0.41  Q584987    null                     labour theory of value (2)                      labor theory of value — in economics, the theory that the economic value of a good or service is d
   0.52  Q2108217   null         1843–       Macmillan (2)                                   Macmillan Publishers — international publishing company
+  0.67  Q43637     null                     monopoly (2)                                    monopoly — market structure with a single firm dominating the market
   0.63  Q8018517   person       1853–1915   Smart (2)                                       William Smart — British economist
   0.68  Q1022      polity                   Stuttgart (2)                                   Stuttgart — city on the Neckar river and capital of the federal state Baden-Württemberg, Germany
   0.87  Q3806      place        1078–       Tübingen (2)                                    Tübingen — town in central Baden-Württemberg, Germany
+  0.63  Q152074    null                     bankruptcy (1)                                  bankruptcy — legal process through which people or other entities who cannot repay debts to credit
+  0.53  Q5421303   null                     exploitation theory (1)                         exploitation theory
+  0.58  Q1113011   null                     fixed capital (1)                               fixed capital — concept in accounting and economics
+  0.37  Q264259    null                     ground rents (1)                                economic rent — any payment to an owner or factor of production in excess of the costs needed to b
+  0.59  Q180107    null                     market price (1)                                market price — economic price for which a good or service is offered in the marketplace
+  0.58  Q11105360  null                     medium of exchange (1)                          medium of exchange — intermediary used in trade to avoid the inconveniences of a pure barter syste
+  0.64  Q35277     null                     metaphysics (1)                                 metaphysics — branch of philosophy dealing with the nature, structure, components and fundamental 
 
 Review: not fed until a human flips them (overrides): 0
   conf  qid        type         dates       name (mentions) + other forms                  label — description
 
-Book-only names: 4, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+Book-only names: 10, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "rate of profit": 'Q2112141', // Rate of profit (in the shelf)
+  "organic composition": 'Q230683', // organic composition of capital (in the shelf)
   "Schmidt": 'Q1126986', // Conrad Schmidt (in the shelf)
+  "cost of production": 'Q175490', // production costs (in the shelf)
   "Adler": 'Q95287', // Georg Adler (in the shelf)
   "Smart": 'Q8018517', // William Smart (in the shelf)
-  None proposed for 1, whose bare form the book uses for others too (the overrides' "shelf": false):
+  None proposed for 4, whose bare form the book uses for others too (the overrides' "shelf": false):
     "Geschichte" (Q4212911 Capital and Interest): the author’s Geschichte und Kritik der Kapitalzinstheorieen (Innsbruck, 1884), the first volume of Capital and Interest, five times; the bare word is never tagged or fed: the shelf tags the whole title as the text cites it (“Geschichte und Kritik der Kapitalzinstheorieen”, “Geschichte und Kritik”, and in English “History and Criticism of Theories of Capital and Interest”), and this record brings the work into the lake
+    "joint stock companies" (Q134161 joint-stock company): the idea, by the book’s words “joint stock companies”, “joint stock company” (ideas.mjs), 17 December 2026
+    "labour theory of value" (Q584987 labor theory of value): the idea, by the book’s words “labour theory of value”, “theory of labour value” (ideas.mjs), 17 December 2026
+    "ground rents" (Q264259 economic rent): the idea, by the book’s words “ground rents” (ideas.mjs), 17 December 2026
 
 Skipped by the overrides: 13
   "English" (6) → Q34640 English Channel: the language five times (“English translation”, “an English dress”, “in plain English”) and Bonar’s “our own English socialists” once: an adjective, which the tagger gives to a country only by a shelf decision, and none fits the language

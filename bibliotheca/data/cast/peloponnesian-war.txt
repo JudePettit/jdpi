@@ -1,8 +1,8 @@
-The History of the Peloponnesian War: the cast — 776 names the lake does not know, seen at least twice (Wikidata: 1 requests, 0 answers from the cache)
-  resolved 374 into 361 records: 335 auto (fed to the lake), 26 review (fed once a human flips them); 302 unresolved; 100 skipped by the overrides
-  threshold 0.75; 475 overrides; era 431 BC–411 BC, names bound to 400 BC (400 BC for a name only a note uses)
+The History of the Peloponnesian War: the cast — 800 names the lake does not know, seen at least twice
+  resolved 398 into 385 records: 359 auto (fed to the lake), 26 review (fed once a human flips them); 302 unresolved; 100 skipped by the overrides
+  threshold 0.75; 499 overrides; era 431 BC–411 BC, names bound to 400 BC (400 BC for a name only a note uses)
 
-Auto: fed to the lake: 335
+Auto: fed to the lake: 359
   conf  qid        type         dates       name (mentions) + other forms                  label — description
   0.93  Q187982    person       450 BC–404 BC Alcibiades (112)                                Alcibiades — Athenian statesman
   0.95  Q311742    person       500 BC–422 BC Brasidas (105)                                  Brasidas — 5th century BC Spartan general
@@ -34,6 +34,9 @@ Auto: fed to the lake: 335
   0.85  Q298220    person       500 BC–422 BC Cleon (32)                                      Cleon — Athenian statesman and general (died 422 BC)
   0.69  Q2537089   place                    Nisaea (30)                                     Nisaea — port in ancient Megara, Greece
   0.65  Q1903      place        729 BC–     Catana (29)                                     Catania — city in Sicily, Italy
+  0.77  Q273976    null                     blockade (27)                                   blockade — effort to cut off supplies from a particular area by force
+  0.76  Q748289    null                     tribute (27)                                    tribute — wealth that one party gives to another as a sign of respect or of submission or allegian
+  0.79  Q10931     null                     revolution (26)                                 revolution — fundamental change in power or organizational structures that takes place in a relati
   0.66  Q313731    person       450 BC–420 BC Archidamus (25)                                 Archidamus II — Eurypontid king of Sparta from 469/8 to 427/6 BC
   0.94  Q13666     polity       800 BC–     Messina (25) + Zancle                           Messina — Italian comune in Sicily
   0.99  Q80398     person       494 BC–429 BC Pericles (25)                                   Pericles — Athenian statesman, orator and general (c. 495 – 429 BC)
@@ -50,6 +53,7 @@ Auto: fed to the lake: 335
   0.67  Q8471      place        800 BC–     Rhegium (22)                                    Reggio Calabria — commune of Italy
   0.94  Q1263300   person       499 BC–424 BC Sitalces (22)                                   Sitalces — 5th century BC king of Thracian Odrysia
   0.87  Q416070    place                    Acarnania (20)                                  Acarnania — historical region in West Greece
+  0.80  Q7755      null                     constitution (20)                               constitution — set of fundamental principles or established precedents according to which a state 
   0.90  Q367407    person       500 BC–408 BC Hermocrates (20)                                Hermocrates — 5th-century BC Syracusan politician and strategos
   0.78  Q37340     null                     Apollo (19) + Delian Apollo, Pythian Apollo     Apollo — god in Greek and later Roman mythology
   0.85  Q83431346  person       450 BC–412 BC Chalcideus (19)                                 Chalcideus — 5th c. BCE Spartan admiral
@@ -62,10 +66,12 @@ Auto: fed to the lake: 335
   0.52  Q1553409   person       450 BC–500 BC Pisander (17)                                   Peisandros — 5th-century BC Athenian magistrate and politician
   0.84  Q963571    polity                   Scione (17)                                     Scione — ancient Greek city
   0.95  Q179552    person       524 BC–459 BC Themistocles (17)                               Themistocles — Athenian politician and general (c. 524–459 BC)
+  0.77  Q180095    null                     tyrant (17)                                     tyrant — absolute ruler unrestrained by law or constitution
   0.63  Q83285     place                    Epidamnus (16)                                  Durrës — city in Albania
   0.83  Q12882434  place                    Panactum (16)                                   Panactum — ancient Athenian fortress of Parnitha mountain, Greece
   0.91  Q11337385  person       –411 BC     Pedaritus (16)                                  Pedaritus — 5th c. BCE Spartan admiral, son of Leon
   0.77  Q572507    person       500 BC–411 BC Phrynichus (16)                                 Phrynichus — Athenian politician and general (died 411 BC)
+  0.76  Q207946    null                     arbitration (15)                                arbitration — technique for the resolution of disputes
   0.84  Q1268859   polity                   Eion (15)                                       Eion — ancient city on the Strymon river, Greece
   0.85  Q21546504  person       –514 BC     Harmodius (15)                                  Harmodius — Athenian tyrant-slayer
   0.90  Q3271807   person       499 BC–401 BC Alcidas (14)                                    Alcidas — 5th-century BC Spartan admiral
@@ -74,7 +80,9 @@ Auto: fed to the lake: 335
   0.84  Q106299847 person       420 BC–     Paches (14)                                     Paches
   0.84  Q207239    place                    Cythera (13)                                    Kythira — Greek island in the Ionian Sea
   0.81  Q6536845   place                    Elis (13)                                       Ancient Elis — region of Ancient Greece
+  0.69  Q1393724   null                     faction (13)                                    political faction — group of individuals within a larger entity, united by a particular common pol
   0.88  Q1352188   person       450 BC–400 BC Hagnon (13)                                     Hagnon — 5th-century BC Athenian general and statesman
+  0.76  Q217123    null                     oracle (13)                                     oracle — in classical antiquity, person or agency considered to provide wise and insightful counse
   0.84  Q204127    place                    Strymon (13)                                    Struma — river in Bulgaria and Greece
   0.73  Q166919    place                    Thessaly (13)                                   Thessaly — geographic region of Greece
   0.70  Q336446    polity                   Abydos (12)                                     Abydos — ancient city of Mysia in modern-day Turkey
@@ -123,12 +131,14 @@ Auto: fed to the lake: 335
   0.80  Q3561270   polity                   Siphae (8)                                      Siphae — fortified coastal town of Boeotia
   0.86  Q354403    person       440 BC–389 BC Thrasybulus (8)                                 Thrasybulus — Athenian general and politician (c. 440 – 388 BC)
   0.89  Q2244996   person       450 BC–406 BC Thrasyllus (8)                                  Thrasyllus — Athenian general and statesman (died 406 BC)
+  0.72  Q22082330  null                     tyranny (8)                                     tyranny — behavior of an absolute ruler who is unrestrained by law, or one who has usurped a legit
   0.73  Q661559    polity                   Ambracia (7)                                    Ambracia — ancient city in Greece
   0.67  Q12898802  place                    Arcadia (7)                                     Arcadia — historical region of ancient Greece
   0.47  Q178488    place                    Cephallenia (7)                                 Cephalonia — Greek island in the Ionian Sea
   0.80  Q200133    place                    Chalcis (7)                                     Chalkída — Greek city in Central Greece region
   0.47  Q3774282   place                    Chersonese (7)                                  Thracian Chersonese — ancient name of the Gallipoli peninsula
   0.78  Q5376153   person                   Endius (7)                                      Endius — late 5th-century BC Spartan ephor
+  0.73  Q168247    null                     famine (7)                                      famine — widespread scarcity of food followed by regional malnutrition, starvation, epidemic, and 
   0.74  Q38012     null                     Hera (7)                                        Hera — Greek goddess, wife and sister of Zeus
   0.80  Q376693    work                     Hermae (7)                                      herma — type of sculpture with a head and often a torso above a plain lower section, often with ma
   0.81  Q602538    place                    Ithome (7)                                      Ithome — mountain in Messenia, Peloponnese, Greece
@@ -157,6 +167,7 @@ Auto: fed to the lake: 335
   0.61  Q279048    polity                   Iasus (6)                                       Iasos — ancient city of Caria in modern-day Turkey
   0.81  Q1229422   polity                   Lampsacus (6)                                   Lampsacus — ancient city of Troas in modern-day Turkey
   0.68  Q1412043   polity                   Phlius (6)                                      Phlius — ancient city in Corinthia, Greece
+  0.70  Q45393     null                     piracy (6)                                      sea piracy — act of robbery or criminality at sea
   0.81  Q963666    person       500 BC–460 BC Pissuthnes (6)                                  Pisutnes — Achaemenid satrap of Lydia from c. 440 to 415 BCE
   0.70  Q11949702  person       450 BC–400 BC Sicanus (6)                                     Sicanus — ancient Syracusan officer, son of Execestes
   0.73  Q25408797  polity                   Stratus (6)                                     Stratos — ancient polis of Aetolia
@@ -173,6 +184,7 @@ Auto: fed to the lake: 335
   0.72  Q41680     null                     Dionysus (5)                                    Dionysus — ancient Greek god of winemaking and wine
   0.77  Q1234913   polity                   Elaeus (5)                                      Elaeus — ancient city of Thrace in modern-day Turkey
   0.75  Q11919461  person                   Epitadas (5)                                    Epitadas
+  0.68  Q773009    null                     equality (5)                                    equality — principle of equal treatment of individuals in terms of rights and obligations, taking 
   0.42  Q994564    place                    Hermione (5)                                    Ermioni — small town in Argolis, Peloponnese, Greece
   0.73  Q11926887  person                   Ischagoras (5)                                  Ischagoras — 5th c. BCE Spartan officer
   0.83  Q192483    place                    Lemnos (5)                                      Lemnos — island of Greece
@@ -187,6 +199,7 @@ Auto: fed to the lake: 335
   0.56  Q705260    person       450 BC–405 BC Seuthes (5)                                     Seuthes I — 5th-century BC king of the Odrysians in Thrace
   0.72  Q4894643   polity                   Spartolus (5)                                   Spartolos — ancient Greek city
   0.44  Q429430    polity                   Syme (5)                                        Symi — Greek island in Dodecanese
+  0.67  Q207645    null                     tactics (5)                                     military tactics — science and art of organizing a military force and techniques
   0.68  Q17586     polity                   Teos (5)                                        Teos — maritime city of Ionia
   0.80  Q602564    polity                   Thurii (5)                                      Thurii — city of Magna Graecia, situated on the Tarentine gulf
   0.77  Q3036391   polity                   Thyrea (5)                                      Thyrea — ancient city in Cynuria, Greece
@@ -199,8 +212,10 @@ Auto: fed to the lake: 335
   0.77  Q571082    polity                   Antandrus (4)                                   Antandrus — ancient city of Troas in modern-day Turkey
   0.79  Q42434557  polity       800 BC–     Antissa (4)                                     Antissa — ancient city on Lesbos, Greece
   0.86  Q294942    person       540 BC–468 BC Aristides (4)                                   Aristides — Athenian general and statesman (530–468 BC)
+  0.83  Q123432    polity                   aristocracy (4)                                 aristocracy — form of government in which power is in the hands of a small, privileged, ruling cla
   0.47  Q347628    person       600 BC–450 BC Artabazus (4)                                   Artabazos I of Phrygia — 5th-century BC Persian general and satrap
   0.73  Q130321    place                    Athos (4)                                       Mount Athos — mountain in northeastern Greece
+  0.83  Q42138     organisation             citizenship (4)                                 citizenship — enjoyment by a citizen of civil and political rights of a polity, as well as incurri
   0.74  Q593295    polity                   Coronea (4)                                     Koroneia — ancient city in Boeotia, Greece
   0.69  Q433466    person       700 BC–700 BC Cylon (4)                                       Cylon of Athens — 7th century BC Athenian noble and coup leader
   0.86  Q212087    person                   Eurystheus (4)                                  Eurystheus — king of Mycenae in Greek mythology
@@ -249,6 +264,7 @@ Auto: fed to the lake: 335
   0.72  Q11939252  place                    Oeneon (3)                                      Oeneon — town of ancient Locris, Greece
   0.73  Q7103538   polity                   Orneae (3)                                      Orneae — ancient city of the Argolid
   0.77  Q133123    place                    Patrae (3)                                      Patras — city in Greece
+  0.48  Q8454      null                     penalty of death (3)                            capital punishment — legal process whereby a person is put to death by the state as a punishment f
   0.56  Q985596    place                    Pharsalus (3)                                   Farsala — town in Thessaly, Greece
   0.77  Q2637650   place                    Phocis (3)                                      Phocis — historical region of Greece
   0.82  Q4957784   polity       –430 BC     Prasiae (3)                                     Prasiae — ruined Spartan port town in Laconia in ancient Greece that was sacked by Athens
@@ -273,6 +289,7 @@ Auto: fed to the lake: 335
   0.26  Q630974    null                     Ceramicus (2)                                   Kerameikos — ancient graveyard and neighborhood in Athens
   0.76  Q11912302  person       427 BC–427 BC Charoeades (2)                                  Charoeades — Athenian general killed in Sicily427 BCE
   0.38  Q1147780   place                    Cithaeron (2)                                   Kithairon — mountain range between West Attica and Boeotia, Greece
+  0.80  Q8465      war                      civil war (2)                                   civil war — war between organized groups within the same sovereign state or republic
   0.81  Q475679    person       500 BC–     Cleandridas (2)                                 Cleandridas — 5th century BCE Spartan general
   0.81  Q363832    person       401 BC–390 BC Conon (2)                                       Conon — ancient Athenian general and admiral
   0.71  Q11915699  polity                   Coronta (2)                                     Coronta — ancient city of Acarnania
@@ -313,6 +330,7 @@ Auto: fed to the lake: 335
   0.70  Q60790130  place                    Oenophyta (2)                                   Oenophyta — ancient city of Boeotia
   0.48  Q7101662   polity                   Orestheum (2)                                   Oresthasium — ancient city in Arkadia
   0.70  Q12872620  person                   Oroedus (2)                                     Oroedus — king of king of the Parauaeans
+  0.43  Q186240    null                     ostracized (2)                                  ostracism — procedure under the Athenian democracy in which a citizen could be expelled from Athen
   0.76  Q249561    place                    Paeonia (2)                                     Paeonia — ancient region and kingdom in the Balkans
   0.35  Q16341464  null                     Panathenaea (2)                                 Panathenaeae — ancient Greek festival
   0.51  Q865111    person                   Pandion (2)                                     Pandion I — legendary king of Athens
@@ -323,6 +341,7 @@ Auto: fed to the lake: 335
   0.52  Q1232814   place                    Phthiotis (2)                                   Phthia — in Greek mythology city or district in ancient Thessaly
   0.40  Q947374    null                     Polemarchs (2)                                  polemarch — military rank
   0.72  Q294840    person       574 BC–522 BC Polycrates (2)                                  Polycrates — 6th century BC tyrant of Samos
+  0.77  Q555911    organisation             private property (2)                            private property — legal designation of the ownership of property by non-governmental legal entiti
   0.70  Q60792267  polity                   Proschium (2)                                   Proschium — ancient city of Aetolia
   0.48  Q3475000   place                    Scandea (2)                                     Scandeia — ancient Greek city
   0.71  Q15079762  person                   Scironides (2)                                  Scironides — ancient Athenian strategos
@@ -333,12 +352,17 @@ Auto: fed to the lake: 335
   0.82  Q1138506   person                   Tereus (2)                                      Tereus — Thracian king in Greek mythology
   0.69  Q11951694  person                   Teutiaplus (2)                                  Teutiaplus — 5th c. BCE Elean military leader
   0.70  Q17631597  polity                   Thyssus (2)                                     Thyssus — town of Chalcidice in ancient Macedon
+  0.66  Q160128    null                     treason (2)                                     treason — crime that covers some of the more extreme acts against one's sovereign or nation
   0.69  Q15961462  place                    Tripodiscus (2)                                 Tripodiscus — ancient town of the Megarid, Greece
   0.66  Q111217589 place                    Trogilus (2)                                    Trogilus — ancient coastal settlement near Syracuse in Sicily
   0.39  Q206730    place                    Tyrrhenia (2)                                   Etruria — region of Central Italy
   0.54  Q951932    battle       433 BC–     battle at Corcyra (1)                           Battle of Sybota — 433 BCE battle during the Peloponnesian War
   0.53  Q975376    battle       457 BC–     battle at Oenophyta (1)                         Battle of Oenophyta — 456 BCE battle
   0.56  Q1424844   battle       424 BC–     defeat at Delium (1)                            Battle of Delium — 424 BCE battle
+  0.62  Q179352    null                     despotism (1)                                   despotism — form of government
+  0.62  Q1043197   null                     divination (1)                                  divination — attempt to gain insight about future events using spells
+  0.60  Q544394    null                     sedition (1)                                    sedition — conduct that incites rebellion
+  0.40  Q184840    null                     smugglers (1)                                   smuggling — illegal transportation of goods or people
 
 Review: not fed until a human flips them (overrides): 26
   conf  qid        type         dates       name (mentions) + other forms                  label — description
@@ -395,7 +419,7 @@ Review: not fed until a human flips them (overrides): 26
   0.53  Q1324137   place                    Therme (2)                                      Thermes-Magnoac — commune in Hautes-Pyrénées, France
         override (review): Therme on the Thermaic Gulf: no item found; only the start of its name matches; undated; 34 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 34 sites
 
-Book-only names: 41, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+Book-only names: 44, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
   "Pylos": 'Q5035174', // Cape Zonchio (in the shelf)
   "Perdiccas": 'Q318426', // Perdiccas II of Macedon (in the shelf)
   "Agis": 'Q202826', // Agis II (in the shelf)
@@ -426,6 +450,7 @@ Book-only names: 41, names the lake does not get as aliases, since they would ta
   "Taenarus": 'Q849911', // Cape Matapan (in the shelf)
   "Demiurgi": 'Q19262713', // demiurge (in the shelf)
   "King Artaxerxes": 'Q189689', // Artaxerxes I (in the shelf)
+  "penalty of death": 'Q8454', // capital punishment (in the shelf)
   "Rhodope": 'Q6489', // Rhodope Mountains (in the shelf)
   "Ceramicus": 'Q630974', // Kerameikos (in the shelf)
   "Cithaeron": 'Q1147780', // Kithairon (in the shelf)
@@ -433,10 +458,13 @@ Book-only names: 41, names the lake does not get as aliases, since they would ta
   "Icarus": 'Q209576', // Icaria (in the shelf)
   "Nymphodorus": 'Q7071204', // Nymphodorus of Abdera (in the shelf)
   "Orestheum": 'Q7101662', // Oresthasium (in the shelf)
+  "ostracized": 'Q186240', // ostracism (in the shelf)
   "Panathenaea": 'Q16341464', // Panathenaeae (in the shelf)
   "Polemarchs": 'Q947374', // polemarch (in the shelf)
   "Scandea": 'Q3475000', // Scandeia (in the shelf)
   "Tyrrhenia": 'Q206730', // Etruria (in the shelf)
+  None proposed for 1, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "smugglers" (Q184840 smuggling): the idea, by the book’s words “smugglers” (ideas.mjs), 17 December 2026
 
 Skipped by the overrides: 100
   "Athenian" (310) → Q395367 Ancient Agora of Athens: an adjective or a people’s name: peoples are counted and left, as in The Prince’s and On War’s casts

@@ -193,6 +193,62 @@ export const TYPE_OVERRIDES = {
   // it an event by its date (a topic until then). A school of thought: an idea (read from Wikidata 5 December 2026; the
   // second readers of the Master Index entries block).
   Q178540: 'idea',
+  // The ideas the books name (bibliotheca/scripts/ideas.mjs, 17 December 2026): each is an idea, whatever its classes
+  // read as (a word for a doctrine, a practice or a theory: "natural selection" was an election by its label, the
+  // general strike and the siege events, usury and tithes topics); a body of law, an institution or a body of men they
+  // name (the Salic law, the Navigation Acts, the guilds, the militia, the general staff) is a topic.
+  Q333: 'idea', Q543: 'idea', Q566: 'idea', Q1063: 'idea', Q1069: 'idea', Q1368: 'idea', Q7205: 'idea',
+  Q7270: 'idea', Q7755: 'idea', Q8078: 'idea', Q8161: 'idea', Q8432: 'idea', Q8454: 'idea', Q8463: 'idea',
+  Q8465: 'idea', Q9134: 'idea', Q9476: 'idea', Q10931: 'idea', Q11395: 'idea', Q17946: 'idea', Q18237: 'idea',
+  Q22688: 'idea', Q22692: 'idea', Q26911: 'idea', Q27636: 'idea', Q31895: 'idea', Q34178: 'idea', Q34362: 'idea',
+  Q35277: 'idea', Q35865: 'idea', Q37090: 'idea', Q39689: 'idea', Q42138: 'idea', Q42621: 'idea', Q43109: 'idea',
+  Q43478: 'idea', Q43637: 'idea', Q44777: 'idea', Q45393: 'idea', Q47433: 'topic', Q49775: 'idea', Q49776: 'idea',
+  Q49822: 'idea', Q52090: 'idea', Q52106: 'idea', Q66086: 'idea', Q75617: 'idea', Q81741: 'idea', Q86757: 'idea',
+  Q93190: 'idea', Q103350: 'idea', Q123432: 'idea', Q123509: 'idea', Q124490: 'idea', Q131156: 'idea',
+  Q131683: 'idea', Q132603: 'idea', Q132781: 'idea', Q133182: 'idea', Q134737: 'idea', Q152074: 'idea',
+  Q156223: 'idea', Q156595: 'idea', Q157188: 'idea', Q159579: 'idea', Q160128: 'idea', Q160598: 'idea',
+  Q166656: 'idea', Q168247: 'idea', Q170156: 'idea', Q170585: 'idea', Q170924: 'idea', Q171899: 'idea',
+  Q175490: 'idea', Q178074: 'idea', Q178694: 'idea', Q179179: 'idea', Q179742: 'idea', Q180095: 'idea',
+  Q180107: 'idea', Q180832: 'idea', Q181543: 'idea', Q183236: 'idea', Q183252: 'idea', Q184186: 'idea',
+  Q184664: 'idea', Q184840: 'idea', Q187668: 'idea', Q188055: 'idea', Q188759: 'idea', Q189445: 'idea',
+  Q191159: 'idea', Q191296: 'idea', Q191778: 'idea', Q192386: 'idea', Q192627: 'idea', Q192796: 'idea',
+  Q200303: 'idea', Q205302: 'idea', Q205884: 'idea', Q206735: 'idea', Q206913: 'idea', Q207449: 'idea',
+  Q207645: 'idea', Q207946: 'idea', Q208171: 'idea', Q214500: 'idea', Q217123: 'idea', Q220596: 'idea',
+  Q224180: 'idea', Q230683: 'idea', Q241588: 'idea', Q250843: 'idea', Q260747: 'idea', Q264259: 'idea',
+  Q269323: 'idea', Q273976: 'idea', Q275038: 'idea', Q277569: 'idea', Q282825: 'idea', Q313326: 'idea',
+  Q319622: 'idea', Q319891: 'idea', Q328293: 'idea', Q332425: 'idea', Q341744: 'idea', Q380351: 'idea',
+  Q395317: 'topic', Q419763: 'idea', Q420062: 'idea', Q442593: 'idea', Q466707: 'idea', Q476300: 'idea',
+  Q478641: 'idea', Q480498: 'idea', Q483921: 'idea', Q484830: 'idea', Q544394: 'idea', Q555911: 'idea',
+  Q576645: 'idea', Q580750: 'idea', Q580995: 'idea', Q584987: 'idea', Q602963: 'idea', Q616175: 'idea',
+  Q623282: 'idea', Q629589: 'idea', Q721322: 'idea', Q721368: 'idea', Q736562: 'idea', Q748289: 'idea',
+  Q760113: 'idea', Q773009: 'idea', Q788874: 'idea', Q820602: 'idea', Q837076: 'idea', Q840665: 'idea',
+  Q841440: 'idea', Q842271: 'idea', Q851824: 'idea', Q862685: 'idea', Q863946: 'idea', Q866338: 'idea',
+  Q899409: 'idea', Q915342: 'idea', Q922903: 'idea', Q945895: 'idea', Q949973: 'idea', Q995745: 'idea',
+  Q1043197: 'idea', Q1056721: 'idea', Q1113011: 'idea', Q1117368: 'idea', Q1130390: 'idea', Q1155875: 'idea',
+  Q1210930: 'idea', Q1297822: 'idea', Q1329506: 'idea', Q1393724: 'idea', Q1427134: 'idea', Q1454489: 'idea',
+  Q1460770: 'idea', Q1497178: 'idea', Q1497716: 'idea', Q1643989: 'idea', Q1644573: 'idea', Q1671781: 'idea',
+  Q1759266: 'idea', Q1759670: 'idea', Q1935127: 'idea', Q1966981: 'idea', Q1985622: 'idea', Q2001676: 'idea',
+  Q2086472: 'idea', Q2088231: 'idea', Q2112141: 'idea', Q2145286: 'idea', Q2251325: 'idea', Q2251551: 'idea',
+  Q2472954: 'idea', Q2575868: 'idea', Q2997437: 'idea', Q3024789: 'idea', Q3059233: 'idea', Q3510630: 'idea',
+  Q3561101: 'idea', Q3748888: 'idea', Q3884056: 'idea', Q4227971: 'idea', Q4348173: 'idea', Q4445093: 'idea',
+  Q4669923: 'idea', Q4895359: 'idea', Q5421303: 'idea', Q6151747: 'idea', Q6498684: 'idea', Q6821213: 'idea',
+  Q7132455: 'idea', Q7247853: 'idea', Q7524588: 'idea', Q8272977: 'idea', Q10953913: 'idea', Q11071039: 'idea',
+  Q11105360: 'idea', Q11400177: 'idea', Q11639276: 'idea', Q11917765: 'idea', Q12827256: 'idea', Q12964976: 'idea',
+  Q13368786: 'idea', Q13573188: 'idea', Q15121024: 'idea', Q15680550: 'idea', Q16847489: 'idea', Q20773771: 'idea',
+  Q20859012: 'idea', Q22082330: 'idea', Q46999986: 'idea',
+  // Added on the second reading (17 December 2026): subsidy, tariff, protectorate, catastrophism, harm principle,
+  // disarmament, fog of war, levée en masse, monopoly price, phlogiston theory.
+  Q52389: 'idea', Q164142: 'idea', Q193219: 'idea', Q331662: 'idea', Q826716: 'idea', Q831403: 'idea',
+  Q1140228: 'idea', Q1821974: 'idea', Q12352799: 'idea', Q120999319: 'idea',
+  Q170161: 'topic', Q152507: 'topic',
+  // The ideas of Mahan's Influence of Sea Power upon History, the Treaty of Versailles and the Fourteen Points (17 December
+  // 2026; each item's label and description read in Wikidata that day): maritime power ("sea power"), the blockade,
+  // commerce raiding, neutrality, naval strategy, the secret treaty, the right of visit, universal monarchy, war
+  // reparations, the referendum (plebiscite), arbitration, the protectorate, the League of Nations mandate, the tariff,
+  // most favoured nation, the colony and territorial integrity. Ideas the books discuss, not places or events.
+  // (the blockade, the referendum, arbitration, the protectorate and the tariff are typed with the books' ideas above)
+  Q11308878: 'idea', Q986676: 'idea', Q9049677: 'idea', Q11559269: 'idea', Q1498487: 'idea', Q604627: 'idea',
+  Q5670212: 'idea', Q194181: 'idea', Q426759: 'idea', Q827518: 'idea', Q133156: 'idea', Q526594: 'idea',
 };
 // Classes that are no war, whatever a war word in the label says (18 November 2026: "protests against the 2026 Iran
 // war", "international sanctions during the Russo-Ukrainian war" and the "Twelve-Day War ceasefire" were conflicts): a

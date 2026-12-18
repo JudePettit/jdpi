@@ -1,8 +1,8 @@
-The History of the Decline and Fall of the Roman Empire, Volume II: the cast — 1562 names the lake does not know, seen at least twice (Wikidata: 0 requests, 12714 answers from the cache)
-  resolved 968 into 874 records: 794 auto (fed to the lake), 80 review (fed once a human flips them); 352 unresolved; 242 skipped by the overrides
-  threshold 0.75; 1234 overrides; era 306–378, names bound to 1781 (1781 for a name only a note uses)
+The History of the Decline and Fall of the Roman Empire, Volume II: the cast — 1637 names the lake does not know, seen at least twice
+  resolved 1047 into 953 records: 873 auto (fed to the lake), 80 review (fed once a human flips them); 349 unresolved; 241 skipped by the overrides
+  threshold 0.75; 1312 overrides; era 306–378, names bound to 1781 (1781 for a name only a note uses)
 
-Auto: fed to the lake: 794
+Auto: fed to the lake: 873
   conf  qid        type         dates       name (mentions) + other forms                  label — description
   0.96  Q33941     person       331–363     Julian (666)                                    Julian — last Pagan Roman emperor, reigned 361 to 363
   0.85  Q8413      person       272–337     Constantine (417) + Constantinus                Constantine the Great — Roman emperor from 306 to 337 and first to convert to Christianity (272–33
@@ -18,11 +18,13 @@ Auto: fed to the lake: 794
   0.90  Q38060     polity                   Gaul (112)                                      Gaul — historical region of Western Europe inhabited by Celtic tribes
   0.97  Q172471    person       328–378     Valens (108)                                    Valens — Roman emperor from 364 to 378
   0.68  Q46720     person       321–375     Valentinian (104)                               Valentinian I — Roman emperor from 364 to 375
+  0.76  Q851824    null                     persecution (103)                               persecution — systematic mistreatment of an individual or group by another individual or group
   0.94  Q44011     person       329–389     Gregory (91) + Gregory Nazianzen, Greg, Nazian  Gregory of Nazianzus — Christian saint and theologian (c. 329 – 390)
   0.74  Q234860    person       309–379     Sapor (82) + Shahpour                           Shapur II — Sasanian emperor
   0.91  Q302       person       7 BC–30     Christ (81) + Son of God, Messiah               Jesus Christ — central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)
   0.68  Q46696     person       347–395     Theodosius (76)                                 Theodosius I — Roman emperor from 379 to 395
   0.66  Q202311    place        30 BC–642   Egypt (74)                                      Roman Egypt — Roman province in Egypt (30 BCE–641 CE)
+  0.78  Q170924    null                     interest (72)                                   interest — fee paid by a debtor to a creditor for borrowed capital
   0.92  Q1653      place                    Danube (70)                                     Danube — second-longest river in Europe
   0.67  Q161841    person       1737–1794   Gibbon (68)                                     Edward Gibbon — English historian and politician (1737–1794)
   0.97  Q34074     person       331–364     Jovian (67) + Jovien, Jovianus                  Jovian — Roman emperor from 363 to 364
@@ -34,6 +36,7 @@ Auto: fed to the lake: 794
   0.89  Q44248     person       345–420     Jerom (60) + Hieronym, Jerome                   Jerome — 4th and 5th-century Catholic and Eastern Orthodox saint and Doctor of the Church
   0.58  Q910926    person       1587–1652   Godefroy (58) + Gothofred                       Iacobus Gothofredus — Genevan legal historian, jurist and politician (1587-1652)
   0.84  Q35591     place                    Tigris (57)                                     Tigris — river flowing from Turkey through Iraq and Syria
+  0.78  Q133182    null                     superstition (54)                               superstition — belief in irrational supernatural causality
   0.92  Q190240    person       200–258     Cyprian (51)                                    Cyprian — Bishop of Carthage and Christian writer (c.210-258)
   0.96  Q209102    person       240–317     Lactantius (46) + Lactant                       Lactantius — Roman Christian author (c. 250 - c. 325)
   0.64  Q352506    person       325–354     Gallus (44) + Cæsar Gallus                      Constantius Gallus — Junior Roman emperor from 351 to 354
@@ -44,8 +47,11 @@ Auto: fed to the lake: 794
   0.80  Q46        place                    Europe (39)                                     Europe — terrestrial continent located in north-western Eurasia
   0.90  Q41741     polity                   Thrace (38)                                     Thrace — geographical and historical region in Southeast Europe
   0.73  Q3168735   person       1696–1772   Bleterie (37) + La Bleterie                     Jean-Philippe-René de La Bléterie — French historian and translator
+  0.91  Q8465      war                      civil war (37)                                  civil war — war between organized groups within the same sovereign state or republic
+  0.76  Q748289    null                     tribute (37)                                    tribute — wealth that one party gives to another as a sign of respect or of submission or allegian
   0.92  Q1218      place        4000 BC–    Jerusalem (36)                                  Jerusalem — city in the Middle East, holy to the three Abrahamic religions
   1.00  Q490       polity       600 BC–     Milan (36)                                      Milan — Italian commune and capital city of Lombardy
+  0.74  Q46999986  null                     martyrdom (35)                                  martyrdom — death inflicted due to a person's faith
   0.71  Q1216298   person       1603–1676   Valesius (35) + Vales, Valois                   Henri Valois — French historian and philologist (1603–1676)
   0.86  Q2161      person       56–120      Tacitus (34) + Tac                              Tacitus — Roman historian and senator (c. 56 – c. 120)
   0.89  Q8409      person       356 BC–323 BC Alexander (33)                                  Alexander the Great — king of Macedonia and conqueror of Achaemenid Persia (356–323 BC)
@@ -56,6 +62,7 @@ Auto: fed to the lake: 794
   0.51  Q62646     place                    Germany (30)                                    Germania — Roman term for a historical region in north-central Europe
   0.87  Q189108    person       359–383     Gratian (30)                                    Gratian — Roman emperor from 367 to 383
   0.93  Q317029    person       393–457     Theodoret (30)                                  Theodoret — 5th century Byzantine theologian and bishop
+  0.79  Q35856     null                     baptism (29)                                    baptism — Christian rite of admission and adoption, almost invariably with the use of water
   0.89  Q184549    person       263–325     Licinius (29)                                   Licinius — Roman emperor from 308 to 324
   0.94  Q365183    person       317–388     Themistius (29)                                 Themistius — Roman statesman, rhetorician and philosopher (317–c.388)
   0.90  Q1425      person       53–117      Trajan (29)                                     Trajan — 13th Roman Emperor (98–117)
@@ -71,9 +78,11 @@ Auto: fed to the lake: 794
   0.94  Q845909    polity       800 BC–400 BC Scythia (26)                                    Scythia — multinational region of Central Eurasia in the classical era
   0.78  Q317900    person       1538–1607   Baronius (25) + Cardinal Baronius, Baron        Caesar Baronius — Italian cardinal and ecclesiastical historian (1538–1607)
   0.85  Q1553052   place                    Nisibis (25)                                    Nusaybin — district and town in Mardin, Turkey
+  0.78  Q132781    null                     torture (25)                                    torture — intentional infliction of physical or mental suffering upon a person or an animal
   0.68  Q41866     person       482–565     Justinian (24)                                  Justinian I — Eastern Roman Emperor who ruled from 527 to 565 (482-565)
   0.91  Q1938873   work         363–        Misopogon (24)                                  Misopogon — book by emperor Julianus
   0.54  Q723167    person       350–400     Sallust (24)                                    Salutius — 4th-century Roman official and Neoplatonist author
+  0.76  Q22082330  null                     tyranny (24)                                    tyranny — behavior of an absolute ruler who is unrestrained by law, or one who has usurped a legit
   0.77  Q217265    place                    Cappadocia (23)                                 Cappadocia — historical region of Anatolia in Turkey
   0.70  Q442240    person       1610–1688   Ducange (23)                                    Charles du Fresne, sieur du Cange — French philologist (1610–1688)
   0.89  Q1413      person       37–68       Nero (23)                                       Nero — fifth and last Roman Emperor of Julio-Claudian dynasty (54–68)
@@ -82,8 +91,10 @@ Auto: fed to the lake: 794
   0.87  Q35958     place                    Bosphorus (22) + Thracian Bosphorus             Bosporus Strait — narrow strait in northwestern Turkey
   0.92  Q311646    person       303–326     Crispus (22)                                    Crispus — Roman caesar from 317 to 326
   0.94  Q159712    person       400–378     Fritigern (22)                                  Fritigern — Gothic King
+  0.78  Q160598    null                     heresy (22)                                     heresy — belief or theory that is strongly at variance with established beliefs or customs
   0.65  Q189095    person       270–313     Maximin (22)                                    Maximinus Daza — Roman emperor from 310 to 313
   0.80  Q11767     polity                   Mesopotamia (22)                                Mesopotamia — historical region within the Tigris–Euphrates river system
+  0.75  Q37090     null                     Trinity (22)                                    Holy Trinity — Christian conception of God as consisting of three persons (hypostases) — the Fathe
   0.90  Q311456    person       385–418     Orosius (21)                                    Orosius — Roman historian and theologian (c.375/385 – c.420 AD)
   0.72  Q4300      null         438–        Theodosian Code (21) + Codex Theodos            Codex Theodosianus — Compilation of laws of Roman Empire (438)
   0.75  Q83387     place                    Amida (20) + Diarbekir                          Diyarbakır — city in Southeastern Anatolia, Turkey
@@ -91,6 +102,7 @@ Auto: fed to the lake: 794
   0.94  Q192541    place        120 BC–637  Ctesiphon (19)                                  Ctesiphon — capital of the Iranian empire in the Parthian and Sasanian eras in present Iraq
   0.89  Q166       place                    Euxine (19) + Black Sea                         Black Sea — sea between Europe and Asia
   0.78  Q4649      null                     Jupiter (19)                                    Jupiter — chief deity of Roman state religion
+  0.79  Q81741     null                     magic (19)                                      magic — rituals or actions employed to manipulate natural or supernatural beings and forces
   0.51  Q186513    place                    Spain (19)                                      Hispania — Roman province (218 BC - 472 AD)
   0.91  Q10133     person       70–126      Sueton (19) + Suetonius                         Suetonius — late 1st/early 2nd-century Roman historian
   0.87  Q1427      person       76–138      Hadrian (18)                                    Hadrian — 14th Roman Emperor (117–138)
@@ -110,19 +122,24 @@ Auto: fed to the lake: 794
   0.94  Q336704    person       360–420     Sulpicius Severus (17) + Sulp                   Sulpicius Severus — Christian writer and historian and native of Aquitania (c. 363 – c. 425)
   0.95  Q373189    polity       322 BC–74 BC Bithynia (16)                                   Bithynia — ancient region of Asia Minor
   0.83  Q43706     person       349–407     Chrysostom (16)                                 John Chrysostom — Church father, Archbishop of Constantinople and Christian saint (c. 347–407)
+  0.77  Q179352    null                     despotism (16)                                  despotism — form of government
+  0.78  Q168247    null                     famine (16)                                     famine — widespread scarcity of food followed by regional malnutrition, starvation, epidemic, and 
   0.90  Q185117    person       100–165     Justin (16) + Justin Martyr                     Justin Martyr — 2nd century CE Christian apologist and martyr
   0.72  Q6969728   person       1684–1768   Lardner (16)                                    Nathaniel Lardner — English theologian (1684–1768)
+  0.77  Q180832    null                     logos (16)                                      logos — term in Western philosophy, psychology, rhetoric, and religion
   0.60  Q16509164  person       300–298     Marcellus (16)                                  Marcellus of Tangier — saint martyred 298 AD
   0.97  Q182070    person       278–312     Maxentius (16)                                  Maxentius — Roman emperor (r. 306–312)
   0.47  Q55629507  null         337–361     Persian war (16)                                Perso-Roman wars of 337–361 — part of the Roman–Sasanian wars
   0.61  Q70223     person       1629–1710   Spanheim (16)                                   Ezekiel, Freiherr von Spanheim — Swiss diplomat
   0.75  Q355720    person       345–402     Symmachus (16) + Symm                           Quintus Aurelius Symmachus — consul of the Roman Empire 391, orator (340-402)
   0.75  Q1225958   person       1653–1723   Basnage (15)                                    Jacques Basnage — Protestant divine, preacher, linguist, writer and man of affairs
+  0.77  Q489750    null                     fanaticism (15)                                 fanaticism — belief or behavior involving uncritical zeal or an obsessive enthusiasm
   0.53  Q1708317   person       1721–1800   Guignes (15)                                    Joseph de Guignes — French academic
   0.79  Q44015     person       11–99       John (15)                                       John the Apostle — apostle of Jesus; son of Zebedee and Salome, brother of James; traditionally id
   0.93  Q248793    person       310–372     Maximus of Ephesus (15)                         Maximus of Ephesus — Neoplatonist philosopher
   0.90  Q170472    person       185–254     Origen (15)                                     Origen — Christian scholar, ascetic, and theologian (c. 185 – c. 253)
   0.90  Q537126    person       –376        Theodosius the elder (15)                       Flavius Theodosius — Roman military officer in Brittania
+  0.79  Q34178     null                     theology (15)                                   theology — study of the nature of deities and religious beliefs
   0.61  Q3138      place        16 BC–      Treves (15) + Trèves                            Trier — city in Rhineland-Palatinate, Germany
   0.89  Q1286      place                    Alps (14)                                       Alps — major mountain range system in central Europe
   0.65  Q298654    person       313–386     Cyril (14)                                      Cyril of Jerusalem — Christian theologian, bishop, and saint (c. 313 – 386)
@@ -133,6 +150,7 @@ Auto: fed to the lake: 794
   0.90  Q45936     person       64 BC–23    Strabo (14)                                     Strabo — Greek geographer, philosopher and historian (64/63 BC–c.24 AD)
   0.95  Q275606    person       320–390     Aurelius Victor (13)                            Aurelius Victor — 4th century Roman historian and politician
   0.72  Q608155    person       1659–1738   Beausobre (13)                                  Isaac de Beausobre — French churchman
+  0.51  Q721368    null                     capitation (13)                                 poll tax — tax which is the same for every liable individual
   0.85  Q1346458   person       320–361     George (13) + George of Cappadocia              George of Cappadocia — Arian bishop of Alexandria
   0.88  Q44344     person       315–367     Hilary (13) + Hilar, Hilary of Poitiers         Hilary of Poitiers — Bishop of Poitiers (c. 310 – c. 367)
   0.93  Q170062    place        20–107      Pannonia (13)                                   Pannonia — province of the Roman Empire (20 - 107 AD)
@@ -147,16 +165,19 @@ Auto: fed to the lake: 794
   0.72  Q44258     person       329–379     Basil (12)                                      Basil of Caesarea — 4th-century Christian bishop, theologian, and saint (329–379)
   0.95  Q205947    person       370–404     Claudian (12)                                   Claudian — 5th century Roman Latin poet
   0.85  Q354415    person       320–337     Dalmatius (12)                                  Dalmatius — Roman Caesar from 335 to 337
+  0.72  Q773009    null                     equality (12)                                   equality — principle of equal treatment of individuals in terms of rights and obligations, taking 
   0.89  Q102105    person       310–366     Liberius (12)                                   Liberius — Head of the Catholic Church from 352 to 366
   0.80  Q1225891   person       350–        Lupicinus (12)                                  Lupicinus — Roman general, consul 367
   0.84  Q261992    person       400–397     Optatus (12) + Optatus Milevitanus, Optat       Optatus — 4th century Christian theologian and priest
   0.61  Q365835    person       345–411     Rufinus (12) + Rufin                            Tyrannius Rufinus — monk, historian, and theologian
   0.88  Q1830      person       201–251     Decius (11)                                     Decius — Roman Emperor (201-251)
+  0.75  Q1043197   null                     divination (11)                                 divination — attempt to gain insight about future events using spells
   0.83  Q231063    person       289–326     Fausta (11)                                     Fausta — Roman empress and second wife of Constantine I
   0.90  Q531014    person       400–375     Firmus (11)                                     Firmus — 4th-century Roman usurper
   0.69  Q1366196   war          376–382     Gothic war (11)                                 Gothic War of 376–382 — part of the Gothic Wars against the Eastern Roman Empire
   0.93  Q319252    person       315–337     Hannibalianus (11)                              Hannibalianus — nephew of Constantine the Great
   0.71  Q28987     person       291–376     Hermanric (11)                                  Ermanaric — Greuthungian Gothic King
+  0.75  Q840665    null                     idolatry (11)                                   idolatry — idol worship
   0.94  Q134461    person       37–100      Josephus (11)                                   Josephus — Roman–Jewish historian and military leader (c. 37–c. 100)
   0.98  Q84        place        47–         London (11)                                     London — capital and largest city of England and the United Kingdom
   0.90  Q3392      place                    Nile (11)                                       Nile — major river in northeastern Africa
@@ -164,6 +185,7 @@ Auto: fed to the lake: 794
   0.94  Q13369     place        268 BC–     Rimini (11)                                     Rimini — Italian comune
   0.64  Q4067160   place                    Sardica (11)                                    Serdica — ancient city of Bulgaria
   0.63  Q172520    person       250–330     Tiridates (11)                                  Tiridates III of Armenia — King of Armenia and Saint
+  0.75  Q160128    null                     treason (11)                                    treason — crime that covers some of the more extreme acts against one's sovereign or nation
   0.96  Q82070     polity       2750 BC–    Tyre (11)                                       Tyre — city in the South Governorate of Lebanon, also an ancient Phoenician city and the legendary
   0.56  Q636694    person       1668–1723   Bingham (10)                                    Joseph Bingham — British academic
   0.60  Q436002    person       1559–1614   Casaubon (10) + Casaub                          Isaac Casaubon — Classical scholar and philologist (1559–1614)
@@ -211,6 +233,7 @@ Auto: fed to the lake: 794
   0.61  Q175454    organisation             Flavian family (8)                              Constantinian dynasty — ancient Roman imperial dynasty
   0.80  Q1001940   person       350–        Florentius (8)                                  Florentius — Roman praetorian prefect and consul
   0.54  Q6242092   person       1698–1770   Jortin (8)                                      John Jortin — English historian and priest (1698-1770)
+  0.75  Q9163      null                     polytheism (8)                                  polytheism — worship of or belief in multiple deities
   0.90  Q1136681   place        305 BC–165  Seleucia (8)                                    Seleucia — capital of the Seleucid Empire
   0.57  Q187489    person       400–355     Sylvanus (8)                                    Silvanus — 4th-century Roman general and usurper
   0.55  Q943337    person       1619–1695   Thomassin (8)                                   Louis Thomassin — French bishop and theologian
@@ -240,9 +263,11 @@ Auto: fed to the lake: 794
   0.50  Q456       place                    Lyons (7)                                       Lyon — city of France
   0.71  Q112       war                      Mars (7)                                        Mars — Roman god of war, guardian of agriculture
   0.74  Q4918      place                    Mediterranean (7)                               Mediterranean Sea — sea between Europe, Africa and Asia
+  0.75  Q9134      null                     mythology (7)                                   mythology — collection of sacred stories or a set of beliefs belonging to a specific religious or 
   0.88  Q668369    person       350–        Nevitta (7)                                     Nevitta — 4th-century Roman magister militum
   0.89  Q357771    person       200–275     Paul of Samosata (7)                            Paul of Samosata — Patriarch of Antioch
   0.85  Q32579     polity                   Phrygia (7)                                     Phrygia — ancient kingdom in Asia Minor
+  0.68  Q866338    null                     providence (7)                                  divine providence — God's intervention in the Universe
   0.83  Q666127    person       400–380     Sextus Rufus (7) + Rufus                        Festus — 4th-century Roman historian
   0.71  Q776614    place                    Singara (7)                                     Singara — fortified post at the northern extremity of Mesopotamia
   0.86  Q357027    person       370–413     Synesius (7)                                    Synesius of Cyrene — Greek bishop of Ptolemais
@@ -266,7 +291,9 @@ Auto: fed to the lake: 794
   0.72  Q62674     person       1638–1707   Cellarius (6)                                   Christoph Cellarius — German classical scholar
   0.90  Q337381    polity       680 BC–     Chalcedon (6)                                   Chalcedon — ancient city of Bithynia in modern-day Turkey
   0.51  Q6787093   person       1695–1771   Chardon (6)                                     Mathias Chardon — French cleric and historian
+  0.68  Q395317    null                     Circumcellions (6)                              Circumcellions — bands of Berbers considered as heretical Christian extremists
   0.49  Q18358552  place        230–        Coche (6)                                       Veh-Ardashir — Sasanian city
+  0.70  Q275038    null                     confiscation (6)                                confiscation — legal form of seizure by a public authority
   0.64  Q1291145   null         335–        council of Tyre (6)                             First Synod of Tyre — synod in 335 CE by Emperor Constantine I to evaluate charges against Athanas
   0.65  Q328736    person       190–264     Dionysius (6) + Dionysius of Alexandria         Pope Dionysius of Alexandria — Head of the Church in Alexandria from 248 to 264
   0.48  Q2664936   person       400–358     Diran (6)                                       Tiran of Armenia — king of Armenia
@@ -280,11 +307,13 @@ Auto: fed to the lake: 794
   0.57  Q1150      null                     Mercury (6)                                     Mercury — Roman god of trade, merchants, thieves and travel
   0.50  Q705306    person       1655–1741   Montfaucon (6)                                  Bernard de Montfaucon — French monk and scholar (1655–1741)
   0.70  Q2891791   person       400–400     Pacatus (6)                                     Latinius Pacatus Drepanius — 4th-century Latin panegyrist
+  0.73  Q29536     null                     paganism (6)                                    paganism — polytheistic religious groups
   0.57  Q2829204   place                    Perisabor (6)                                   Anbar — former town in Al Anbar, Iraq
   0.83  Q17131     person       12 BC–      Pilate (6) + Pontius Pilate                     Pontius Pilatus — fifth Prefect of the Roman province of Judaea, from AD 26–36
   0.77  Q621672    place                    Pontus (6)                                      Pontus — region in the eastern Black Sea Region of Turkey
   0.63  Q1084333   person       350–        Sallust the præfect of Gaul (6)                 Flavius Sallustius — Roman politician, consul 363
   0.85  Q746220    person       400–400     Saphrax (6)                                     Saphrax — Greuthungian noble
+  0.75  Q8463      null                     slavery (6)                                     slavery — system under which people are treated as property to be bought and sold, and are forced 
   0.83  Q83971     place                    Tartary (6)                                     Tartary — European geographical term describing the region of Central and Northern Asia, sometimes
   0.73  Q1542110   person       350–        Taurus (6)                                      Taurus — 4th century Roman senator
   0.64  Q561590    person       350–373     Vadomair (6)                                    Vadomarius — Alemannic king and Roman general
@@ -304,6 +333,7 @@ Auto: fed to the lake: 794
   0.54  Q892536    person       300–290     Boniface (5)                                    Boniface of Tarsus — Roman saint
   0.56  Q12899120  work         361–        Cæsares (5) + Cæsars of Julian                  Cesars — book by Julianus Apostata
   0.88  Q192365    person       487–583     Cassiodorus (5)                                 Cassiodorus — 6th-century Roman senator and scholar
+  0.71  Q191778    null                     celibacy (5)                                    celibacy — state of voluntarily being unmarried, sexually abstinent, or both
   0.86  Q638445    polity       500 BC–     Cherson (5) + Chersonesus                       Chersonesus — ancient city in today's Sevastopol, Crimea
   0.66  Q2206497   person       250–287     Chosroes (5)                                    Khosrov II of Armenia — Armenian king from 252 to 258
   0.67  Q1277136   null         343–        council of Sardica (5)                          Council of Sardica — synod
@@ -332,8 +362,11 @@ Auto: fed to the lake: 794
   0.50  Q264903    person       300–302     Narses (5)                                      Narseh — seventh Sasanian emperor (r. 293–302)
   0.79  Q1424      person       30–98       Nerva (5)                                       Nerva — 12th Roman Emperor (96–98)
   0.73  Q57420     person       1733–1815   Niebuhr (5)                                     Carsten Niebuhr — German mathematician, botanist, cartographer and explorer in Danish service (173
+  0.70  Q217123    null                     oracle (5)                                      oracle — in classical antiquity, person or agency considered to provide wise and insightful counse
   0.80  Q8493      place                    Oxus (5)                                        Amu Darya — major river in Central Asia
   0.77  Q33923     person       1 BC–65     Peter (5)                                       Saint Peter — apostle of Jesus Christ
+  0.72  Q1644573   null                     pilgrimage (5)                                  pilgrimage — journey or search of moral or spiritual significance
+  0.71  Q17946     null                     public opinion (5)                              public opinion — aggregate of individual attitudes or beliefs held by the adult population
   0.53  Q549032    person       1657–1709   Ruinart (5)                                     Thierry Ruinart — French historian (1657-1709)
   0.43  Q170047    place                    Samara (5) + Sumere                             Samarra — city in Iraq
   0.57  Q76892     person       1779–1861   Savigny (5)                                     Friedrich Carl von Savigny — German jurist (1779-1861)
@@ -374,10 +407,12 @@ Auto: fed to the lake: 794
   0.74  Q2967757   place        58 BC–688   Cyprus (4)                                      Cyprus — Roman province on Cyprus
   0.81  Q117253    person       384 BC–322 BC Demosthenes (4)                                 Demosthenes — classical Athenian statesman and orator (384–322 BC)
   0.85  Q171241    person       90 BC–20 BC Diodor (4) + Diodorus Siculus                   Diodorus Siculus — 1st-century BC Greek historian
+  0.46  Q207674    null                     Docetes (4)                                     Docetism — Christian heresy
   0.85  Q696193    place        –1800       Ecbatana (4)                                    Ecbatana — ancient city that was the capital of the Median empire
   0.74  Q1644      place                    Elbe (4)                                        Elbe — major river in Central Europe
   0.69  Q1242982   person       350–1000    Equitius (4)                                    Equitius — Roman consul 374
   0.80  Q452225    person       335–394     Eunomius (4)                                    Eunomius of Cyzicus — Arian bishop
+  0.70  Q49822     null                     excommunication (4)                             excommunication — censure used to deprive, suspend, or limit participation in a faith community
   0.53  Q929742    person       1640–1723   Fleury (4)                                      Claude Fleury — French historian
   0.67  Q320870    person       1688–1749   Freret (4)                                      Nicolas Fréret — French historian (1688-1749)
   0.88  Q104475    person       218–268     Gallienus (4)                                   Gallienus — Roman emperor (218-268)
@@ -434,6 +469,7 @@ Auto: fed to the lake: 794
   0.65  Q83223     null                     Æsculapius (3)                                  Asclepius — Greek god of medicine
   0.73  Q452762    organisation             Amali (3)                                       Amali dynasty — dynasty
   0.67  Q828       place                    America (3)                                     Americas — North America and South America taken together as a single continent or landmass
+  0.69  Q31895     null                     anarchy (3)                                     anarchy — society without a publicly enforced government or violently enforced political authority
   0.86  Q174546    person                   Antichrist (3)                                  Antichrist — in Christian theology, an imposter, anti-messiah, and enemy of Christ mentioned in th
   0.80  Q260437    polity       323 BC–226  Atropatene (3)                                  Atropatene — ancient Iranian kingdom (c. 323 BC – 226 AD)
   0.75  Q262016    person                   Atys (3)                                        Attis — Phrygian and Greek mythological figure
@@ -453,6 +489,7 @@ Auto: fed to the lake: 794
   0.82  Q130994    place        1226–       Colmar (3)                                      Colmar — commune in Haut-Rhin, France
   0.55  Q238023    person       –330        Constantia (3)                                  Flavia Julia Constantia — 4th-century Roman empress and wife of Licinius
   0.88  Q131195    person       250–306     Constantius Chlorus (3)                         Constantius Chlorus — Roman emperor (250-306)
+  0.42  Q988243    null                     consubstantiality (3)                           Homoousion — Christian theological term and concept
   0.66  Q29237     null                     Corduene (3)                                    Corduene — historical province of Greater Armenia
   0.66  Q1251      null                     Cottian Alps (3)                                Cottian Alps — mountain range in the South-Western part of the Alps
   0.39  Q1988085   null         341–        council of Antioch (3)                          Synod of Antioch — synod held in 341
@@ -471,6 +508,7 @@ Auto: fed to the lake: 794
   0.83  Q155980    work         200 BC–     Ecclesiasticus (3)                              Sirach — Jewish wisdom text from the early 2nd century BCE, part of the Catholic and Eastern Ortho
   0.71  Q208475    polity       1300 BC–533 BC Edom (3)                                        Edom — ancient kingdom in Transjordan located between Moab to the northeast, the Arabah to the 
   0.86  Q131301    place        2000 BC–    Emesa (3)                                       Homs — city in western Syria
+  0.38  Q2325038   null                     established religion (3)                        state church — organizational body within a Christian denomination which is given official status 
   0.86  Q321639    person       300–341     Eusebius of Nicomedia (3)                       Eusebius of Nicomedia — Arian bishop who baptized Constantine
   0.62  Q181489    person       283–371     Eusebius of Vercellæ (3)                        Eusebius of Vercelli — Catholic bishop and saint
   0.70  Q291738    person       –350        Eutropia (3)                                    Eutropia — daughter of Constantius Chlorus
@@ -491,6 +529,7 @@ Auto: fed to the lake: 794
   0.62  Q210853    person       101–        Justin the epitomator (3)                       Justin — Roman historian, 2nd century
   0.85  Q193800    person       55–200      Juvenal (3)                                     Juvenal — early 2nd century Roman poet
   0.48  Q7210      person       256 BC–195 BC Kaoti (3)                                       Emperor Gaozu of Han — founding emperor of the Han dynasty (256–195 BC)
+  0.66  Q837443    null                     law of Moses (3)                                law of Moses — the Torah or the first five books of the Hebrew Bible
   0.72  Q191504    place        700 BC–637  Leptis (3)                                      Leptis Magna — ancient city in modern Libya
   0.78  Q1148125   place                    Lesser Armenia (3)                              Lesser Armenia — historical Anatolian region
   0.70  Q174247    place                    Maçon (3)                                       Mâcon — commune in Saône-et-Loire, France
@@ -503,13 +542,17 @@ Auto: fed to the lake: 794
   0.49  Q7527919   person       1602–1685   Marsham (3)                                     Sir John Marsham, 1st Baronet — English politician (1602-1685)
   0.60  Q982667    person       400–400     Mellobaudes (3)                                 Mallobaudes — ancient Frankish leader
   0.52  Q508117    person       64 BC–8     Messalla (3)                                    Marcus Valerius Messalla Corvinus — 1st-century BC Roman politician and general
+  0.70  Q35277     null                     metaphysics (3)                                 metaphysics — branch of philosophy dealing with the nature, structure, components and fundamental 
   0.81  Q319423    person       200–260     Minucius Felix (3)                              Marcus Minucius Felix — Latin-language writer
+  0.69  Q43637     null                     monopoly (3)                                    monopoly — market structure with a single firm dominating the market
   0.58  Q1946359   person       300–354     Montius (3)                                     Montius Magnus — politician
   0.48  Q1479401   person       1552–1630   Morel (3)                                       Fédéric Morel — French printer and professor
   0.58  Q130135    place                    Mount Atlas (3)                                 Atlas Mountains — North African mountain range
   0.54  Q471529    person       1672–1750   Muratori (3)                                    Ludovico Antonio Muratori — Italian priest, writer, librarian, historian and diplomat
   0.65  Q3874102   person       –365        Nebridius (3)                                   Nebridius — Roman officer
+  0.81  Q134737    polity                   nobility (3)                                    nobility — official privileged social class
   0.51  Q1246926   work                     Notitia of Constantinople (3)                   Notitia Urbis Constantinopolitanae
+  0.42  Q1276913   null         251–750     Novatians (3)                                   Novatianism — Christian denomination, 251 - 8th century CE
   0.64  Q188468    null         776 BC–500  Olympic games (3)                               ancient Olympic Games — athletic competitions in ancient Greece
   0.63  Q15837802  person                   Ossian (3)                                      Ossian — supposed author of a body of Scottish folk poetry
   0.87  Q1416      person       32–69       Otho (3)                                        Otho — seventh Roman Emperor (69)
@@ -524,6 +567,8 @@ Auto: fed to the lake: 794
   0.83  Q131976    organisation 305 BC–30 BC Ptolemies (3)                                   Ptolemaic dynasty — Macedonian Greek royal family which ruled the Ptolemaic Empire in Egypt
   0.70  Q28136010  person                   Purpurius (3)                                   Purpurius
   0.79  Q247320    person       1676–1718   Reland (3)                                      Adriaan Reland — Dutch scholar (1676-1718)
+  0.65  Q171899    null                     religious freedom (3)                           freedom of religion — human right to practice, or not, a religion without conflict from governing 
+  0.66  Q2086472   null                     religious toleration (3)                        religious toleration — religious tolerance
   0.42  Q156789    place                    Rhætia (3)                                      Raetia — Roman province
   0.57  Q83891     polity       224–651     Sassanides (3)                                  Sasanian Empire — last pre-Islamic Iranian empire (224–651 AD)
   0.67  Q214554    null                     Serapis (3)                                     Serapis — Graeco-Egyptian god
@@ -562,6 +607,7 @@ Auto: fed to the lake: 794
   0.85  Q170512    person       125–170     Apuleius (2)                                    Apuleius — 2nd-century Numidian Latin-language writer, rhetorician and philosopher
   0.60  Q132754    place                    Arbela (2)                                      Erbil — capital of Kurdistan Region in Iraq
   0.66  Q435816    person       1667–1735   Arbuthnot (2)                                   John Arbuthnot — Scottish physician, satirist and polymath in London (1667-1735)
+  0.79  Q123432    polity                   aristocracy (2)                                 aristocracy — form of government in which power is in the hands of a small, privileged, ruling cla
   0.80  Q342416    person       255–327     Arnobius (2)                                    Arnobius — Christian apologist
   0.67  Q706215    place                    Artaxata (2)                                    Artaxata — Large commercial city and the capital of ancient Armenia during the reign of king Artax
   0.83  Q60956     place        950 BC–1270 Ascalon (2)                                     Ashkelon — city in Israel
@@ -584,6 +630,7 @@ Auto: fed to the lake: 794
   0.83  Q27613     person                   Cadmus (2)                                      Cadmus — mythological founder of Thebes, son of Agenor
   0.45  Q256212    person       330–368     Cæsarius (2)                                    Caesarius of Nazianzus — Christianós ágios
   0.51  Q170516    null                     Calvary (2)                                     Calvary — site outside Jerusalem where Jesus was crucified according to the Gospels
+  0.68  Q8454      null                     capital punishment (2)                          capital punishment — legal process whereby a person is put to death by the state as a punishment f
   0.63  Q182647    polity       –1924       Carizme (2)                                     Khwarazm — region in Uzbekistan and the capital of the Khwarazmian Empire was Urgench
   0.69  Q18869     place                    Caucasus (2)                                    Caucasus — region spanning Europe and Asia
   0.68  Q46913     place                    Chansi (2)                                      Shanxi — province of North China with its capital at Taiyuan
@@ -616,8 +663,10 @@ Auto: fed to the lake: 794
   0.62  Q565751    place                    Epirus (2)                                      Epirus — historical region of present-day Greece and Albania
   0.59  Q426008    work         444–        Epitom (2)                                      Epitome de Caesaribus — 4th century Latin historical work
   0.62  Q960296    person       1542–1613   Estius (2)                                      Willem Hessels van Est — Dutch theologian
+  0.59  Q1194032   null                     Eunomians (2)                                   Anomoeanism — 4th-century Christian sect
   0.53  Q511971    person       270–337     Eustathius (2)                                  Eustathius of Antioch — Patriarch of Antioch
   0.81  Q285772    person       390–500     Faustus of Byzantium (2)                        Faustus of Byzantium — 5th century Armenian historian
+  0.45  Q37739     null                     feudal government (2)                           feudalism — combination of legal and military customs and form of government in medieval Europe
   0.61  Q179591    battle       216 BC–     fields of Cannæ (2)                             Battle of Cannae — major battle of the Second Punic War (216 BCE)
   0.81  Q211295    place        100–        Forum of Trajan (2)                             Trajan's Forum — Trajan's Forum was the last of the Imperial fora to be constructed in ancient Rom
   0.62  Q26847     place                    Galatia (2)                                     Galatia — area in the highlands of central Asia Minor
@@ -658,6 +707,7 @@ Auto: fed to the lake: 794
   0.83  Q7742      person       1638–1715   Lewis XIV (2)                                   Louis XIV of France — King of France and Navarre from 1643 to 1715 (1638-1715)
   0.53  Q20980257  person       1573–1648   Lindenbrogius (2)                               Friedrich Lindenbrog — Roman jurist, erudite and philologist (1573-1648)
   0.69  Q9353      person       1632–1704   Locke (2)                                       John Locke — English philosopher and physician (1632-1704)
+  0.69  Q8078      null                     logic (2)                                       logic — study of correct reasoning
   0.51  Q1227719   place                    Lower Mæsia (2)                                 Moesia Inferior — Roman province
   0.83  Q510737    person       240–312     Lucian of Antioch (2)                           Lucian of Antioch — Christian martyr, presbyter and theologian (died 312)
   0.75  Q188650    place        27 BC–409   Lusitania (2)                                   Lusitania — Roman province in Hispania (27 BC - c.410 AD)
@@ -668,6 +718,7 @@ Auto: fed to the lake: 794
   0.63  Q34503     person       1432–1481   Mahomet the Second (2)                          Mehmed II — seventh Sultan of the Ottoman Empire (1444–1446, 1451–1481)
   0.66  Q2501012   person       1669–1748   Mailla (2)                                      Joseph-Anne-Marie de Moyriac de Mailla — French Jesuit (1669-1748) who served as a missionary to C
   0.69  Q13526     person       1766–1834   Malthus (2)                                     Thomas Robert Malthus — British political economist (1766–1834)
+  0.63  Q1454489   null                     manumission (2)                                 manumission — act of slave owner freeing an enslaved person; or the enslaved person buying his/her
   0.75  Q178004    person       392–457     Marcian (2)                                     Marcian — Eastern Roman (Byzantine) emperor (390-457)
   0.59  Q933963    war          166–180     Marcomannic war (2)                             Marcomannic Wars — war between the Roman Empire and Germanic peoples (166-180)
   0.85  Q51673     person       83 BC–30 BC Mark Antony (2)                                 Mark Antony — Roman politician and general (83 BC – 30 BC)
@@ -695,6 +746,7 @@ Auto: fed to the lake: 794
   0.81  Q298698    person       292–348     Pachomius (2)                                   Pachomius the Great — Egyptian saint
   0.47  Q4775521   person       1624–1699   Pagi (2)                                        Antoine Pagi — French historian (1624-1699)
   0.74  Q622032    place                    Paphlagonia (2)                                 Paphlagonia — historical region of Asia Minor
+  0.40  Q3269621   null                     Patripassians (2)                               Patripassianism — Christian theological position that God the Father became incarnate in Jesus and
   0.57  Q963801    person       300–362     Paul Catena (2)                                 Paulus Catena — Ancient Roman notary
   0.74  Q1266354   person       –350        Paul of Constantinople (2)                      Paul I of Constantinople — Bishop of Constantinople
   0.75  Q313798    person       227–342     Paul the hermit (2)                             Paul of Thebes — Christian hermit
@@ -719,6 +771,7 @@ Auto: fed to the lake: 794
   0.83  Q297515    person       15–100      Pomponius Mela (2)                              Pomponius Mela — Roman geographer of the first century
   0.62  Q780234    person       305–395     Priscus (2)                                     Priscus of Epirus — Roman philosopher
   0.53  Q15808415  person       400–391     Priulf (2)                                      Eriulf — Gotic leader
+  0.77  Q555911    organisation             private property (2)                            private property — legal designation of the ownership of property by non-governmental legal entiti
   0.58  Q385213    person       276–368     Proæresio (2)                                   Prohaeresius — ancient Greek rhetorician from Caesareia of Cappadocia
   0.80  Q12431     place                    Pyrenees (2)                                    Pyrenees — range of mountains in southwest Europe
   0.82  Q2978      place        1245–       Ratisbon (2)                                    Regensburg — city in Bavaria, Germany
@@ -726,6 +779,7 @@ Auto: fed to the lake: 794
   0.60  Q1684999   person       1695–1778   Reitz (2)                                       Johan Frederik Reitz — German historian (1695–1778)
   0.76  Q602       place                    Rhone (2)                                       Rhône — river in Switzerland and France
   0.53  Q1113461   person       1721–1793   Robertson (2)                                   William Robertson — British historian, minister of religion, and principal of the University of Ed
+  0.78  Q162314    place                    Roman law (2)                                   Roman law — legal system of ancient Rome and later the Roman and Byzantine Empire
   0.73  Q2186      person       771 BC–717 BC Romulus (2)                                     Romulus — legendary founder and first king of Rome
   0.60  Q316083    person       1220–1293   Rubruquis (2)                                   William of Rubruck — Flemish Franciscan missionary and explorer
   0.61  Q1026347   place                    Samosata (2)                                    Samosata — ancient city of Commagene, in modern-day Turkey
@@ -757,6 +811,7 @@ Auto: fed to the lake: 794
   0.57  Q738752    person       300–300     Theonas (2)                                     Pope Theonas of Alexandria — Patriarch of Alexandria from 282 to 300
   0.56  Q134350    place                    Tibiscus (2)                                    Tisza — river in Europe
   0.47  Q371884    work         360 BC–     Timæus (2)                                      Timaeus — dialogue by Plato
+  0.66  Q184664    null                     tithe (2)                                       tithe — tax of about 10% paid, in kind or in cash, to a civil or religious institution, known sinc
   0.56  Q2180370   person       1633–1696   Tollius (2)                                     Jacobus Tollius — Dutch classicist
   0.71  Q288       place                    Tours (2)                                       Tours — city and commune in Indre-et-Loire, Centre-Val de Loire, France
   0.69  Q93195     place                    Ulster (2)                                      Ulster — province in Ireland
@@ -774,21 +829,40 @@ Auto: fed to the lake: 794
   0.48  Q159626    polity       1083–1952   Wirtemberg (2)                                  Württemberg — historical German territory in different forms from 1092 until 1945
   0.58  Q1362318   person       1100–       Xiphilin (2)                                    John Xiphilinus — 11th century Byzantine monk and historian
   0.24  Q1756200   null                     Zeuxippus (2)                                   Baths of Zeuxippus — ancient bath/gymnasium complex in Constantinople
+  0.61  Q580995    null                     apotheosis (1)                                  apotheosis — glorification of a subject to divine level
   0.55  Q767605    battle       378–        battle of Argentaria (1)                        Battle of Argentovaria — 378 battle
   0.78  Q316877    battle       1476–1477   battle of Nancy (1)                             Battle of Nancy — 1477 final and decisive battle of the Burgundian Wars
   0.55  Q2154977   battle       377–        battle of Salices (1)                           Battle of the Willows — battle
+  0.74  Q188462    place                    Canon Law (1)                                   canon law — ordinances and regulations made by Church leadership for the government of a Christian
+  0.61  Q1056721   null                     chivalry (1)                                    chivalry — traditional ideology and code of conduct of knights
   0.55  Q1784785   battle       353–        combat of Mount Seleucus (1)                    Battle of Mons Seleucus — 353 battle won by Constantius II
   0.58  Q1264941   null         363–364     council of Laodicea (1)                         Council of Laodicea — synod held between 363 and 365
   0.34  Q127686492 null                     councils of Antioch under Aurelian (1)          Synods of Antioch — councils convened between 264 and 269
+  0.52  Q839452    null                     divine right (1)                                divine right of kings — political and religious doctrine of the legitimacy of monarchs
+  0.64  Q93190     null                     divorce (1)                                     divorce — termination of a marital union
+  0.38  Q208171    null                     Ebionite (1)                                    Ebionites — Jewish Christian movement that existed during the early centuries of the Christian Era
+  0.60  Q66086     null                     Eucharist (1)                                   communion — Christian rite observed by consuming bread and wine
   0.56  Q2530931   battle       314–        fields of Cibalis (1)                           Battle of Cibalae — between Constantine I and Licinius
   0.55  Q2479447   battle       366–        former battle near Thyatira (1)                 Battle of Thyatira — battle over the Roman imperial succession
   0.79  Q719992    organisation 1215–1215   fourth council of the Lateran (1)               Fourth Council of the Lateran — synod
+  0.39  Q623282    null                     future state (1)                                afterlife — term in philosophy, religion, mythology, and fiction
   0.38  Q675181    null         582 BC–     games of the Isthmus (1)                        Isthmian Games — ancient panhellenic festival to Isthmian Poseidon in Greece
   0.56  Q334502    war          132–136     Hadrian’s war (1)                               Bar Kokhba revolt — Jewish rebellion against Roman rule (132–136 CE)
+  0.59  Q13573188  null                     holy war (1)                                    holy war — war claimed to be 'holy' by ecclesiastical or secular authorities; closely related to r
+  0.35  Q11863577  null                     Homoiousians (1)                                homoiousianism — 4th century CE Christian theological theory on the nature of Jesus the Son of God
+  0.61  Q616175    null                     incarnation (1)                                 incarnation — belief that Jesus was made flesh by being conceived in the womb of a woman
   0.67  Q827612    war          111 BC–105 BC Jugurthine war (1)                              Jugurthine War — 2nd-century BCE war between Kingdom of Numidia and the Roman Republic
+  0.60  Q1643989   null                     legal tender (1)                                legal tender — medium of payment allowed by law or recognized by a legal system to be valid for me
   0.60  Q527006    null         573 BC–     Nemean games (1)                                Nemean Games — One of the four Panhellenic Games, in honor of Nemean Zeus
+  0.39  Q168414    null                     Nestorian (1)                                   Nestorianism — Christological doctrine arguing that human and divine persons of Jesus Christ are s
+  0.62  Q186240    null                     ostracism (1)                                   ostracism — procedure under the Athenian democracy in which a citizen could be expelled from Athen
   0.34  Q3295967   null                     persecution of Lyons (1)                        Persecution in Lyon — persecution of Christians in Lugdunum, Gaul (c.177)
+  0.60  Q45393     null                     piracy (1)                                      sea piracy — act of robbery or criminality at sea
   0.57  Q179670    battle       331 BC–     plains of Arbela (1)                            Battle of Gaugamela — decisive battle of Alexander the Great's invasion of the Persian Achaemenid 
+  0.63  Q170585    null                     polygamy (1)                                    polygamy — marriage to more than one spouse
+  0.62  Q193203    null                     predestination (1)                              predestination — theological doctrine
+  0.57  Q4895359   null                     right of conquest (1)                           right of conquest — historically accepted ownership right to property or territory acquired by for
+  0.60  Q1293300   null                     Sabellianism (1)                                Sabellianism — nontrinitarian doctrine attributed to Sabellius of Rome that there is only one pers
   0.54  Q698045    battle       1631–1631   sack of Magdeburgh (1)                          Sack of Magdeburg — destruction of the Protestant city of Magdeburg on 20 May 1631 by the Imperial
   0.39  Q203204    null                     schism of the Donatists (1)                     Donatism — Christian sect
   0.49  Q740092    work                     Sibylline verses (1)                            Sibylline oracles — collection of oracular utterances in Greek hexameter, containing Hellenistic/R
@@ -797,7 +871,12 @@ Auto: fed to the lake: 794
   0.49  Q16683515  battle       340 BC–339 BC siege of Byzantium by the Macedonians (1)       Siege of Byzantium — 340 BCE siege
   0.59  Q3625505   battle       337–        siege of Nisibis (1)                            Siege of Nisibis — 337 siege
   0.39  Q1241619   battle       363–363     siege of Perisabor (1)                          Siege of Pirisabora — siege
+  0.61  Q205302    null                     Simony (1)                                      simony — act of selling church offices and roles
+  0.34  Q7132455   null                     supremacy of Rome (1)                           papal supremacy — doctrine of the Roman Catholic Church that the pope, by reason of his office as 
   0.50  Q113556862 null         335–        synod of Jerusalem (1)                          Synod of Jerusalem — synod held in 335
+  0.58  Q207645    null                     tactics (1)                                     military tactics — science and art of organizing a military force and techniques
+  0.62  Q157188    null                     usury (1)                                       usury — loans with unfairly high interest rate
+  0.39  Q181543    null                     worship of images (1)                           iconoclasm — avoidance or destruction of religious, political or cultural icons
 
 Review: not fed until a human flips them (overrides): 80
   conf  qid        type         dates       name (mentions) + other forms                  label — description
@@ -962,7 +1041,7 @@ Review: not fed until a human flips them (overrides): 80
   0.68  Q2420185   place        1756–       Walpole (2)                                     Walpole — town in New Hampshire, United States
         override (review): no item Wikidata returned for this name is the book’s man, place or work (the run’s pick is a namesake); left untagged; the name is its label; 1756–, before the era; 30 sitelinks; 2 mentions; next: Q990137 Walpole; held: Q990137 Walpole is close behind; a one-word name for an item known to 30 sites
 
-Book-only names: 222, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+Book-only names: 239, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
   "Constantinus": 'Q8413', // Constantine the Great (in the shelf)
   "Amm": 'Q172198', // Ammianus Marcellinus (in the shelf)
   "Marcellin": 'Q172198', // Ammianus Marcellinus (in the shelf)
@@ -1012,6 +1091,7 @@ Book-only names: 222, names the lake does not get as aliases, since they would t
   "Fabricius": 'Q61894', // Johann Albert Fabricius (in the shelf)
   "Le Beau": 'Q2959595', // Charles Le Beau (in the shelf)
   "Beausobre": 'Q608155', // Isaac de Beausobre (in the shelf)
+  "capitation": 'Q721368', // poll tax (in the shelf)
   "George": 'Q1346458', // George of Cappadocia (in the shelf)
   "Hilary": 'Q44344', // Hilary of Poitiers (in the shelf)
   "Hilar": 'Q44344', // Hilary of Poitiers (in the shelf)
@@ -1117,9 +1197,11 @@ Book-only names: 222, names the lake does not get as aliases, since they would t
   "Chalcis": 'Q979091', // Qinnasrin (in the shelf)
   "Clovis": 'Q82339', // Clovis I (in the shelf)
   "Constantia": 'Q238023', // Flavia Julia Constantia (in the shelf)
+  "consubstantiality": 'Q988243', // Homoousion (in the shelf)
   "Cybele": 'Q188236', // Cybele (in the shelf)
   "Darius": 'Q102865', // Darius III (in the shelf)
   "Drusus": 'Q156778', // Nero Claudius Drusus (in the shelf)
+  "established religion": 'Q2325038', // state church (in the shelf)
   "Festus": 'Q302723', // Sextus Pompeius Festus (in the shelf)
   "Heineccius": 'Q65409', // Johann Gottlieb Heineccius (in the shelf)
   "Hormouz": 'Q313599', // Hormizd II (in the shelf)
@@ -1185,8 +1267,23 @@ Book-only names: 222, names the lake does not get as aliases, since they would t
   "Walch": 'Q71319', // Christian Wilhelm Franz Walch (in the shelf)
   "Whitaker": 'Q3182731', // John Whitaker (in the shelf)
   "Zeuxippus": 'Q1756200', // Baths of Zeuxippus (in the shelf)
+  None proposed for 14, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "Trinity" (Q37090 Holy Trinity): the idea, by the book’s words “doctrine of the trinity”, “trinity” (ideas.mjs), 17 December 2026
+    "Docetes" (Q207674 Docetism): the idea, by the book’s words “docetes” (ideas.mjs), 17 December 2026
+    "Novatians" (Q1276913 Novatianism): the idea, by the book’s words “novatians”, “novatian” (ideas.mjs), 17 December 2026
+    "feudal government" (Q37739 feudalism): the idea, by the book’s words “feudal government”, “feudal tenures” (ideas.mjs), 17 December 2026
+    "Patripassians" (Q3269621 Patripassianism): the idea, by the book’s words “patripassians” (ideas.mjs), 17 December 2026
+    "Canon Law" (Q188462 canon law): the idea, by the book’s words “canon law” (ideas.mjs), 17 December 2026
+    "divine right" (Q839452 divine right of kings): the idea, by the book’s words “divine right” (ideas.mjs), 17 December 2026
+    "Ebionite" (Q208171 Ebionites): the idea, by the book’s words “ebionites”, “ebionite” (ideas.mjs), 17 December 2026
+    "future state" (Q623282 afterlife): the idea, by the book’s words “future state” (ideas.mjs), 17 December 2026
+    "Homoiousians" (Q11863577 homoiousianism): the idea, by the book’s words “homoiousians”, “homoiousion” (ideas.mjs), 17 December 2026
+    "Nestorian" (Q168414 Nestorianism): the idea, by the book’s words “nestorian” (ideas.mjs), 17 December 2026
+    "Simony" (Q205302 simony): the idea, by the book’s words “simony” (ideas.mjs), 17 December 2026
+    "supremacy of Rome" (Q7132455 papal supremacy): the idea, by the book’s words “supremacy of rome” (ideas.mjs), 17 December 2026
+    "worship of images" (Q181543 iconoclasm): the idea, by the book’s words “worship of images” (ideas.mjs), 17 December 2026
 
-Skipped by the overrides: 242
+Skipped by the overrides: 241
   "Roman" (366) → Q9592 Catholic Church: an adjective, a language or a people’s name: peoples are counted and left, as in the first volume’s cast
   "Christians" (306) → Q2415 Kristiansand Municipality: an adjective, a language or a people’s name: peoples are counted and left, as in the first volume’s cast
   "Orat" (205) → Q367360 Orazio Gentileschi: an abbreviation or a word of a reference in the notes (a book’s title, “Hist.”, “Epist.”), not a name the note settles
@@ -1332,7 +1429,6 @@ Skipped by the overrides: 242
   "Mart" (3) → Q27001 Martin: an abbreviation or a word of a reference in the notes (a book’s title, “Hist.”, “Epist.”), not a name the note settles
   "Mongols" (3) → Q15903794 Mongols of Eight Banners: an adjective, a language or a people’s name: peoples are counted and left, as in the first volume’s cast
   "Mss" (3) → Q87167 manuscript: an abbreviation or a word of a reference in the notes (a book’s title, “Hist.”, “Epist.”), not a name the note settles
-  "Novatians" (3) → Q222890 Novatian: an adjective, a language or a people’s name: peoples are counted and left, as in the first volume’s cast
   "Op" (3) → Q131479 Dominican Order: an abbreviation or a word of a reference in the notes (a book’s title, “Hist.”, “Epist.”), not a name the note settles
   "Palatine" (3) → Q200642 Palatine Hill: an adjective, a language or a people’s name: peoples are counted and left, as in the first volume’s cast
   "Persecut" (3) → Q1265674 Diocletianic Persecution: an abbreviation or a word of a reference in the notes (a book’s title, “Hist.”, “Epist.”), not a name the note settles
@@ -1430,7 +1526,7 @@ Skipped by the overrides: 242
   "Venedi" (2) → Q668584 Venediger Group: an adjective, a language or a people’s name: peoples are counted and left, as in the first volume’s cast
   "Venti" (2) → Q191759 Ventimiglia: an abbreviation or a word of a reference in the notes (a book’s title, “Hist.”, “Epist.”), not a name the note settles
 
-Unresolved: 352
+Unresolved: 349
   "Hist" (212): no candidate is a person, place, polity, battle, war, organisation or work
         c16-n09: …the actions of Barchochebas, l. vii. c. 12. ([Hist]. of Jews iii. 115, &c.)—M.
   "Jews" (70): no candidate fits: Q104635702 Jews (undated and little known (0 sitelinks): a namesake); Q78691551 People (first dated 1919, after 1781)
@@ -1535,8 +1631,6 @@ Unresolved: 352
         c17-n61: …the injuries which it has sustained from the [Turks]. Mahomet the Second broke the under jaw of o…
   "Alexandrians" (6): no candidate is a person, place, polity, battle, war, organisation or work
         c21-p121: …ns both of the clergy and of the people. The [Alexandrians] were impatient to rise in arms for the defen…
-  "Circumcellions" (6): no candidate is a person, place, polity, battle, war, organisation or work
-        c21-p197: … the savage fanatics, who, under the name of [Circumcellions], formed the strength and scandal of the Dona…
   "Cudworth" (6): no candidate fits: Q954528 Cudworth (undated and little known (12 sitelinks): a namesake); Q5192546 Cudworth (undated and little known (8 sitelinks): a namesake); Q1381553 Cudworth (undated and little known (7 sitelinks): a namesake)
         c21-n18: … to the knowledge of the Platonic system are [Cudworth], Basnage, Le Clerc, and Brucker. As the lear…
   "Egyptians" (6): no candidate fits: Q140286746 Egyptians (undated and little known (0 sitelinks): a namesake); Q19923925 Egyptians Raising Water from the Nile (first dated 1890, after 1781); Q406382 Egyptians Party (first dated 2011, after 1781)
@@ -1617,8 +1711,6 @@ Unresolved: 352
         c16-n204: …ionable in the time of the Antonines, (see a [Dissertation of M]. de Boze, in the Mémoires de l’Académie des …
   "Docetæ" (4): no candidate is a person, place, polity, battle, war, organisation or work
         c21-n36: … ii. p. 523, * Note: The greater part of the [Docetæ] rejected the true divinity of Jesus Christ, …
-  "Docetes" (4): no candidate is a person, place, polity, battle, war, organisation or work
-        c21-p27: …cs, who were distinguished by the epithet of [Docetes], deviated into the contrary extreme; and bet…
   "Easter" (4): no candidate fits: Q77 Uruguay (first dated 1825, after 1781); Q130840 Eastern Cape (first dated 1994, after 1781); Q189266 Eastern Front (first dated 1941, after 1781)
         c16-p161: …rning the precise time of the celebration of [Easter], armed the bishops of Asia and Italy against…
   "Fid" (4): no candidate fits: Q11256 Fidel Castro (first dated 1926, after 1781); Q387006 Fidesz (first dated 1988, after 1781)
@@ -2045,8 +2137,6 @@ Unresolved: 352
         c17-n97: [76] [Pancirolus ad Notitiam] utriusque Imperii, p. 39. But his explanatio…
   "Papists" (2): no candidate is a person, place, polity, battle, war, organisation or work
         c20-n35: …5] In the beginning of the last century, the [Papists] of England were only a thirtieth, and the Pr…
-  "Patripassians" (2): Wikidata has no item of that name
-        c21-n26: …Note: Tertullian is here arguing against the [Patripassians]; those who asserted that the Father was born…
   "Peuples" (2): no candidate fits: Q134960186 Q134960186 (dated 2020, after 1781)
         c18-n63: … and history of Chersone, see Peyssonel, des [Peuples] barbares qui ont habite les Bords du Danube,…
   "Phœnician" (2): no candidate is a person, place, polity, battle, war, organisation or work

@@ -1,0 +1,46 @@
+{
+ "slug": "fourteen-points-address",
+ "built": "2026-12-17",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "wilson-sargent",
+   "place": "front",
+   "file": "File:Portrait of Woodrow Wilson P1893.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Woodrow_Wilson_P1893.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Portrait_of_Woodrow_Wilson_P1893.jpg/500px-Portrait_of_Woodrow_Wilson_P1893.jpg",
+   "width": 500,
+   "height": 707,
+   "title": "Portrait of Woodrow Wilson (1856-1924), American President",
+   "author": "John Singer Sargent",
+   "date": "1917",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "John Singer Sargent",
+     "year": 1925,
+     "source": "https://www.wikidata.org/wiki/Q155626"
+    }
+   ],
+   "bytes": 53670,
+   "read": "2026-12-17",
+   "alt": "Woodrow Wilson seated in an armchair, painted by John Singer Sargent in 1917",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     22,
+     1.14
+    ],
+    "seconds": 22
+   }
+  }
+ ]
+}

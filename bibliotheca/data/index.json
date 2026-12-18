@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T21:21:27.493Z",
+ "generated": "2026-12-18T02:54:51.566Z",
  "books": [
   {
    "slug": "the-prince",
@@ -15,8 +15,8 @@
    "words": 32453,
    "chapters": 27,
    "paragraphs": 254,
-   "terms": 603,
-   "generated": "2026-12-16T12:59:16.858Z"
+   "terms": 626,
+   "generated": "2026-12-18T02:54:38.908Z"
   },
   {
    "slug": "peloponnesian-war",
@@ -32,8 +32,8 @@
    "words": 204119,
    "chapters": 26,
    "paragraphs": 998,
-   "terms": 5207,
-   "generated": "2026-12-17T21:21:26.990Z"
+   "terms": 5463,
+   "generated": "2026-12-18T02:54:23.841Z"
   },
   {
    "slug": "origin-of-species",
@@ -49,8 +49,8 @@
    "words": 196098,
    "chapters": 16,
    "paragraphs": 972,
-   "terms": 1313,
-   "generated": "2026-12-16T18:39:25.032Z"
+   "terms": 2582,
+   "generated": "2026-12-18T02:54:20.659Z"
   },
   {
    "slug": "wealth-of-nations-1",
@@ -66,8 +66,8 @@
    "words": 162323,
    "chapters": 22,
    "paragraphs": 950,
-   "terms": 1695,
-   "generated": "2026-12-16T18:39:28.373Z",
+   "terms": 2786,
+   "generated": "2026-12-18T02:54:44.772Z",
    "set": {
     "slug": "wealth-of-nations",
     "title": "The Wealth of Nations",
@@ -89,8 +89,8 @@
    "words": 217807,
    "chapters": 14,
    "paragraphs": 1194,
-   "terms": 2700,
-   "generated": "2026-12-16T18:39:31.712Z",
+   "terms": 4165,
+   "generated": "2026-12-18T02:54:47.951Z",
    "set": {
     "slug": "wealth-of-nations",
     "title": "The Wealth of Nations",
@@ -112,8 +112,8 @@
    "words": 261444,
    "chapters": 16,
    "paragraphs": 2415,
-   "terms": 10430,
-   "generated": "2026-12-16T18:39:00.812Z",
+   "terms": 10989,
+   "generated": "2026-12-18T02:53:35.496Z",
    "set": {
     "slug": "decline-and-fall",
     "title": "The History of the Decline and Fall of the Roman Empire",
@@ -135,8 +135,8 @@
    "words": 288405,
    "chapters": 11,
    "paragraphs": 2082,
-   "terms": 11170,
-   "generated": "2026-12-16T18:39:05.281Z",
+   "terms": 12039,
+   "generated": "2026-12-18T02:53:39.263Z",
    "set": {
     "slug": "decline-and-fall",
     "title": "The History of the Decline and Fall of the Roman Empire",
@@ -158,8 +158,8 @@
    "words": 242252,
    "chapters": 12,
    "paragraphs": 1718,
-   "terms": 10688,
-   "generated": "2026-12-16T18:39:09.240Z",
+   "terms": 11266,
+   "generated": "2026-12-18T02:53:43.049Z",
    "set": {
     "slug": "decline-and-fall",
     "title": "The History of the Decline and Fall of the Roman Empire",
@@ -181,8 +181,8 @@
    "words": 276026,
    "chapters": 10,
    "paragraphs": 1642,
-   "terms": 11856,
-   "generated": "2026-12-16T18:39:13.223Z",
+   "terms": 12644,
+   "generated": "2026-12-18T02:53:46.713Z",
    "set": {
     "slug": "decline-and-fall",
     "title": "The History of the Decline and Fall of the Roman Empire",
@@ -204,8 +204,8 @@
    "words": 260464,
    "chapters": 10,
    "paragraphs": 1698,
-   "terms": 12125,
-   "generated": "2026-12-16T18:39:17.972Z",
+   "terms": 12866,
+   "generated": "2026-12-18T02:53:50.382Z",
    "set": {
     "slug": "decline-and-fall",
     "title": "The History of the Decline and Fall of the Roman Empire",
@@ -227,8 +227,8 @@
    "words": 233699,
    "chapters": 13,
    "paragraphs": 1520,
-   "terms": 10429,
-   "generated": "2026-12-16T18:39:21.710Z",
+   "terms": 10898,
+   "generated": "2026-12-18T02:53:53.969Z",
    "set": {
     "slug": "decline-and-fall",
     "title": "The History of the Decline and Fall of the Roman Empire",
@@ -250,8 +250,8 @@
    "words": 291958,
    "chapters": 130,
    "paragraphs": 3210,
-   "terms": 2202,
-   "generated": "2026-12-16T18:39:35.414Z"
+   "terms": 3190,
+   "generated": "2026-12-18T02:54:14.771Z"
   },
   {
    "slug": "communist-manifesto",
@@ -267,8 +267,8 @@
    "words": 13630,
    "chapters": 5,
    "paragraphs": 243,
-   "terms": 230,
-   "generated": "2026-12-16T12:59:21.893Z"
+   "terms": 639,
+   "generated": "2026-12-18T02:53:31.945Z"
   },
   {
    "slug": "capital-and-interest",
@@ -284,8 +284,8 @@
    "words": 168907,
    "chapters": 31,
    "paragraphs": 1736,
-   "terms": 1791,
-   "generated": "2026-12-06T10:21:31.129Z"
+   "terms": 4646,
+   "generated": "2026-12-18T02:53:29.103Z"
   },
   {
    "slug": "positive-theory-of-capital",
@@ -301,8 +301,8 @@
    "words": 168361,
    "chapters": 53,
    "paragraphs": 1146,
-   "terms": 630,
-   "generated": "2026-12-06T08:11:58.569Z"
+   "terms": 2522,
+   "generated": "2026-12-18T02:54:27.087Z"
   },
   {
    "slug": "origin-of-money",
@@ -318,8 +318,8 @@
    "words": 6990,
    "chapters": 9,
    "paragraphs": 67,
-   "terms": 17,
-   "generated": "2026-12-06T06:51:49.786Z"
+   "terms": 91,
+   "generated": "2026-12-18T02:54:17.450Z"
   },
   {
    "slug": "karl-marx-and-the-close-of-his-system",
@@ -335,8 +335,8 @@
    "words": 41883,
    "chapters": 6,
    "paragraphs": 325,
-   "terms": 529,
-   "generated": "2026-12-06T04:47:33.380Z"
+   "terms": 1174,
+   "generated": "2026-12-18T02:54:05.578Z"
   },
   {
    "slug": "natural-value",
@@ -352,8 +352,8 @@
    "words": 103935,
    "chapters": 68,
    "paragraphs": 670,
-   "terms": 341,
-   "generated": "2026-12-06T06:51:48.014Z"
+   "terms": 1550,
+   "generated": "2026-12-18T02:54:08.508Z"
   },
   {
    "slug": "on-liberty",
@@ -369,8 +369,8 @@
    "words": 51924,
    "chapters": 6,
    "paragraphs": 157,
-   "terms": 512,
-   "generated": "2026-12-17T21:21:22.269Z",
+   "terms": 701,
+   "generated": "2026-12-18T02:54:11.391Z",
    "positions": [
     {
      "value": "Centre",
@@ -393,8 +393,8 @@
    "words": 69849,
    "chapters": 8,
    "paragraphs": 688,
-   "terms": 2766,
-   "generated": "2026-12-16T18:38:41.711Z"
+   "terms": 2971,
+   "generated": "2026-12-18T02:53:56.890Z"
   },
   {
    "slug": "what-is-property",
@@ -410,8 +410,8 @@
    "words": 152600,
    "chapters": 7,
    "paragraphs": 1822,
-   "terms": 2097,
-   "generated": "2026-12-16T18:38:46.163Z",
+   "terms": 3402,
+   "generated": "2026-12-18T02:54:51.086Z",
    "positions": [
     {
      "value": "Far left",
@@ -434,8 +434,8 @@
    "words": 97889,
    "chapters": 14,
    "paragraphs": 477,
-   "terms": 1107,
-   "generated": "2026-12-16T18:38:49.610Z",
+   "terms": 1679,
+   "generated": "2026-12-18T02:54:30.047Z",
    "positions": [
     {
      "value": "Right",
@@ -458,8 +458,8 @@
    "words": 190960,
    "chapters": 85,
    "paragraphs": 1444,
-   "terms": 1891,
-   "generated": "2026-12-16T18:38:53.486Z",
+   "terms": 2876,
+   "generated": "2026-12-18T02:54:36.186Z",
    "positionNone": "applies-none"
   },
   {
@@ -476,8 +476,62 @@
    "words": 97225,
    "chapters": 11,
    "paragraphs": 1040,
-   "terms": 2061,
-   "generated": "2026-12-16T18:38:56.845Z",
+   "terms": 3197,
+   "generated": "2026-12-18T02:54:33.011Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "influence-of-sea-power-upon-history",
+   "title": "The Influence of Sea Power upon History, 1660–1783",
+   "shelf": "books",
+   "author": "Alfred Thayer Mahan",
+   "translator": null,
+   "year": 1890,
+   "era": [
+    1660,
+    1783
+   ],
+   "words": 198717,
+   "chapters": 15,
+   "paragraphs": 1114,
+   "terms": 7988,
+   "generated": "2026-12-18T02:54:02.811Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "treaty-of-versailles",
+   "title": "The Treaty of Peace with Germany (Treaty of Versailles, 1919)",
+   "shelf": "books",
+   "author": "The Allied and Associated Powers and Germany",
+   "translator": null,
+   "year": 1919,
+   "era": [
+    1914,
+    1919
+   ],
+   "words": 77987,
+   "chapters": 16,
+   "paragraphs": 2385,
+   "terms": 2641,
+   "generated": "2026-12-18T02:54:41.741Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "fourteen-points-address",
+   "title": "Address to Congress, 8 January 1918 (The Fourteen Points)",
+   "shelf": "books",
+   "author": "Woodrow Wilson",
+   "translator": null,
+   "year": 1918,
+   "era": [
+    1914,
+    1918
+   ],
+   "words": 2488,
+   "chapters": 1,
+   "paragraphs": 25,
+   "terms": 55,
+   "generated": "2026-12-18T02:53:59.532Z",
    "positionNone": "applies-none"
   },
   {

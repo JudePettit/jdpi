@@ -80,6 +80,11 @@
 //      it is meant; its record is made from those places and the name's own (placedNames), and needs minMentions of them,
 //      or one when "event": true says it is a battle, a siege, a council, a schism or the like (16 December 2026): a
 //      phrase that names one ("battle of Nineveh") is not a capitalised name the run could find, however often it stands.
+//      The books' ideas come in the same way (ideas.mjs, 17 December 2026): an idea is "placed" under the book's own
+//      word for it ("division of labour", "usury"), with "event": true where the book names it fewer than minMentions
+//      times, since an idea one book names once is still that book's to link; the decisions ideas.mjs gives the shelf
+//      say where the word means the idea. A name the run itself finds (a capitalised "Natural Selection" in a heading)
+//      cannot be "placed": it is a plain override, which sends that name to the idea.
 //      A shelf decision that gives a name to an entity the cast feeds (an 'auto' record's, or an override's) is the
 //      cast's to keep: the run leaves it out of its own dictionary, so the name is still found and its record, and the
 //      entity the decision names, stay in the lake.
@@ -368,14 +373,14 @@ export function trimEntity(e) {
   };
 }
 
-/** A Wikidata client that keeps every answer: search(query), entities(ids), classes(ids). At most one request a second
+/** A Wikidata client that keeps every answer: search(query), entities(ids), classes(ids), broader(ids). At most one request a second
     (Wikimedia's API etiquette for a script), maxlag=5, and a failed request tried again with a growing pause; an answer
     is cached only when it came back whole. `offline` answers from the cache alone (null for what it lacks). */
 export function wikidata({ dir = WD_CACHE, refresh = false, offline = false, log = () => {} } = {}) {
   mkdirSync(dir, { recursive: true });
-  const files = { search: join(dir, 'search.json'), entities: join(dir, 'entities.json'), classes: join(dir, 'classes.json') };
+  const files = { search: join(dir, 'search.json'), entities: join(dir, 'entities.json'), classes: join(dir, 'classes.json'), broader: join(dir, 'broader.json') };
   const read = f => { try { return JSON.parse(readFileSync(f, 'utf8')); } catch { return {}; } };
-  const cache = refresh ? { search: {}, entities: {}, classes: {} } : { search: read(files.search), entities: read(files.entities), classes: read(files.classes) };
+  const cache = refresh ? { search: {}, entities: {}, classes: {}, broader: {} } : { search: read(files.search), entities: read(files.entities), classes: read(files.classes), broader: read(files.broader) };
   const stats = { requests: 0, cached: 0 };
   let last = 0;
   async function get(params) {
@@ -432,6 +437,23 @@ export function wikidata({ dir = WD_CACHE, refresh = false, offline = false, log
         save('classes');
       }
       return new Map(ids.filter(q => q in cache.classes).map(q => [q, cache.classes[q]]));
+    },
+    /** What an item is a kind of (P279, subclass of) or a part of (P361), by id, with the revision read, which the rows of
+        lake/scripts/relations.mjs BROADER name: { label, description, revision, read, kindOf: [QID], partOf: [QID] }. */
+    async broader(ids) {
+      const need = [...new Set(ids)].filter(q => !(q in cache.broader));
+      stats.cached += ids.length - need.length;
+      if (!offline) for (let i = 0; i < need.length; i += 50) {
+        const batch = need.slice(i, i + 50);
+        const j = await get({ action: 'wbgetentities', ids: batch.join('|'), props: 'info|labels|descriptions|claims', languages: 'en' });
+        for (const q of batch) {
+          const e = j.entities?.[q];
+          const of = p => (e?.claims?.[p] || []).filter(c => c.rank !== 'deprecated').map(c => c.mainsnak?.datavalue?.value?.id).filter(Boolean);
+          cache.broader[q] = e && !('missing' in e) ? { label: e.labels?.en?.value || null, description: e.descriptions?.en?.value || '', revision: e.lastrevid, read: new Date().toISOString().slice(0, 10), kindOf: of('P279'), partOf: of('P361') } : null;
+        }
+        save('broader');
+      }
+      return new Map(ids.filter(q => q in cache.broader).map(q => [q, cache.broader[q]]));
     },
   };
 }

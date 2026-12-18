@@ -1490,7 +1490,7 @@ export const CANON = [
   { q: 'Q831550', label: "attrition warfare", type: 'idea', tier: 2, list: 'schools', refs: ["MEM"],
     aliases: [],
     tags: [],
-    untagged: "no reference read today names it (SS, MMS: as for Blitzkrieg). With no reference but the review’s memory, the canon adapter makes no mention of it, so it has no entry until a module names it" },
+    untagged: "no reference read today names it (SS, MMS: as for Blitzkrieg), so the canon adapter makes no mention of it. It has an entry since 17 December 2026, when Bibliotheca fed it as an idea On War names (its \u201cwearing out\u201d and \u201cexhaustion\u201d of the enemy, bibliotheca/scripts/ideas.mjs); no reference and none of its Wikidata classes gives it a tag of a kind" },
   { q: 'Q1194366', label: "Deep operations", type: 'idea', tier: 2, list: 'schools', refs: ["MEM"],
     aliases: ["Deep operation","Deep battle","Soviet deep battle"],
     tags: [],

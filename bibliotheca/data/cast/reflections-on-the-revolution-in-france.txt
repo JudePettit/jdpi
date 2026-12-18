@@ -1,45 +1,79 @@
-Reflections on the Revolution in France: the cast — 454 names the lake does not know, seen at least once (Wikidata: 0 requests, 3948 answers from the cache)
-  resolved 235 into 218 records: 211 auto (fed to the lake), 7 review (fed once a human flips them); 152 unresolved; 67 skipped by the overrides
-  threshold 0.75; 298 overrides; era 1789–1790, names bound to 1790 (1790 for a name only a note uses)
+Reflections on the Revolution in France: the cast — 510 names the lake does not know, seen at least once
+  resolved 290 into 273 records: 266 auto (fed to the lake), 7 review (fed once a human flips them); 153 unresolved; 67 skipped by the overrides
+  threshold 0.75; 353 overrides; era 1789–1790, names bound to 1790 (1790 for a name only a note uses)
 
-Auto: fed to the lake: 211
+Auto: fed to the lake: 266
   conf  qid        type         dates       name (mentions) + other forms                  label — description
   0.82  Q876424    organisation 1789–       National Assembly (63)                          National Constituent Assembly — former political body formed from the National Assembly on 9 July 
   0.92  Q90        place        300 BC–     Paris (57)                                      Paris — capital and most populous city in France
+  0.80  Q7755      null                     constitution (51)                               constitution — set of fundamental principles or established precedents according to which a state 
+  0.78  Q170924    null                     interest (50)                                   interest — fee paid by a debtor to a creditor for borrowed capital
+  0.82  Q2145286   organisation             representation (46)                             political representation — political actors acting on behalf of citizens in public-policy-making p
+  0.76  Q275038    null                     confiscation (37)                               confiscation — legal form of seizure by a public authority
+  0.90  Q134737    polity                   nobility (36)                                   nobility — official privileged social class
+  0.92  Q7270      polity                   republic (29)                                   republic — form of government where the head of state is elected
+  0.77  Q179352    null                     despotism (28)                                  despotism — form of government
+  0.76  Q22082330  null                     tyranny (27)                                    tyranny — behavior of an absolute ruler who is unrestrained by law, or one who has usurped a legit
   0.77  Q123062    person       1732–1804   Necker (23) + Monsieur Necker                   Jacques Necker — Genevan minister resident in France, French statesman, and finance minister of Lo
+  0.78  Q200303    null                     inheritance (21)                                inheritance — practice of passing on property, position, or office upon the death, resignation, or
+  0.74  Q773009    null                     equality (20)                                   equality — principle of equal treatment of individuals in terms of rights and obligations, taking 
   0.92  Q46        place                    Europe (17)                                     Europe — terrestrial continent located in north-western Eurasia
   0.89  Q7318691   organisation 1788–       Revolution Society (17)                         Revolution Society — political party
+  0.78  Q133182    null                     superstition (16)                               superstition — belief in irrational supernatural causality
   0.61  Q5914852   null         1707–1800   House of Commons (15) + British House of Commo  House of Commons of Great Britain — British Parliament lower house from 1707 to 1801
+  0.77  Q179742    null                     prejudice (14)                                  prejudice — prejudgment, or forming an opinion before becoming aware of the relevant facts of a ca
   0.70  Q7084306   null                     Old Jewry (13)                                  Old Jewry — street in the City of London
   0.89  Q23540     organisation 1517–       Protestant (12) + Protestants                   Protestantism — branch of Christianity that emerged following the Protestant Reformation of the 16
+  0.77  Q35277     null                     metaphysics (11)                                metaphysics — branch of philosophy dealing with the nature, structure, components and fundamental 
+  0.74  Q851824    null                     persecution (11)                                persecution — systematic mistreatment of an individual or group by another individual or group
+  0.57  Q313326    null                     prescription (11)                               usucaption — acquisition by squatting or keeping so long that ownership is presumed to be legal
   0.64  Q437832    person       1734–1802   Calonne (10)                                    Charles Alexandre de Calonne — French statesman and art collector (1734-1802); his collection was 
   0.51  Q219447    null         1689–       Declaration of Right (9)                        Bill of Rights 1689 — act of the English Parliament guaranteeing certain rights
   0.75  Q129987    person       1650–1702   King William (9)                                William III of England — King of England, Scotland, and Ireland from 1689 to 1702 (1650–1702)
   0.48  Q784210    null                     British Constitution (8)                        constitution of the United Kingdom — principles, institutions and law of political governance in t
   0.67  Q126188    person       1633–1701   King James (8) + King James the Second          James II of England — King of England, Scotland, and Ireland from 1685 to 1688 (1633–1701)
+  0.71  Q47433     null                     paper currency (8)                              banknote — form of physical currency made of paper or polymer
+  0.74  Q31895     null                     anarchy (7)                                     anarchy — society without a publicly enforced government or violently enforced political authority
+  0.58  Q37739     null                     feudal (7)                                      feudalism — combination of legal and military customs and form of government in medieval Europe
   0.72  Q936976    person       1553–1610   Henry the Fourth (7) + Henry of Navarre         Henry IV of France — King of Navarre from 1572 to 1610 and King of France from 1589 to 1610 (1553-
   0.51  Q110314449 null         1707–1800   House of Lords (7) + House of Peers             House of Lords of Great Britain — historic British upper house of Parliament between 1707 and 1800
+  0.73  Q160128    null                     treason (7)                                     treason — crime that covers some of the more extreme acts against one's sovereign or nation
+  0.85  Q123432    polity                   aristocracy (6)                                 aristocracy — form of government in which power is in the hands of a small, privileged, ruling cla
+  0.73  Q152074    null                     bankruptcy (6)                                  bankruptcy — legal process through which people or other entities who cannot repay debts to credit
   0.66  Q79972     person       1566–1625   James the First (6) + King James the First      James VI and I — King of Scotland from 1567 to 1625, King of England and Ireland from 1603 to 1625
   0.95  Q84        place        47–         London (6)                                      London — capital and largest city of England and the United Kingdom
   0.69  Q1865480   place        1370–1789   Bastile (5)                                     Bastille — former fortress in Paris, France
+  0.85  Q8465      war                      civil war (5)                                   civil war — war between organized groups within the same sovereign state or republic
+  0.71  Q156223    null                     pension (5)                                     pension — retirement fund
   0.55  Q5932277   person       1598–1660   Peters (5) + Reverend Hugh Peters               Hugh Peters — English preacher, political advisor and soldier
+  0.65  Q2086472   null                     toleration (5)                                  religious toleration — religious tolerance
+  0.71  Q180095    null                     tyrant (5)                                      tyrant — absolute ruler unrestrained by law or constitution
   0.79  Q621       place        1624–       Versailles (5)                                  Versailles — French city and commune in Yvelines, in Île-de-France
   0.58  Q1685301   person       1736–1793   Bailly (4)                                      Jean Sylvain Bailly — French astronomer, mathematician, freemason, and political leader (1736-1793
+  0.59  Q2325038   null                     established church (4)                          state church — organizational body within a Christian denomination which is given official status 
+  0.70  Q489750    null                     fanaticism (4)                                  fanaticism — belief or behavior involving uncritical zeal or an obsessive enthusiasm
   0.67  Q7325      null                     Jews (4) + Jew                                  Jewish people — ethnoreligious group and nation from the Levant
   0.46  Q666715    person       1727–1794   La Tour (4)                                     Jean-Frédéric de la Tour du Pin-Gouvernet — French noble and statesman (1727-1794)
   0.83  Q7732      person       1754–1793   Louis the Sixteenth (4)                         Louis XVI of France — King of France and Navarre from 1774 to 1791, then King of the French from 1
   0.57  Q130812    person       1662–1694   Mary (4) + Queen Mary                           Mary II of England — Queen of England, Scotland, and Ireland from 1689 to 1694 (1662-1694)
   0.55  Q1340801   person       1758–1806   Mounier (4)                                     Jean Joseph Mounier — French politician and judge (1758-1806)
   0.56  Q57224     person       1630–1714   Princess Sophia (4) + Electress Sophia          Sophia of Hanover — Princess of the Palatinate, Electress of Hanover, heir presumptive and ancesto
+  0.65  Q866338    null                     providence (4)                                  divine providence — God's intervention in the Universe
   0.77  Q7207      person       1533–1603   Queen Elizabeth (4) + Elizabeth                 Elizabeth I of England — Queen of England and Ireland from 1558 to 1603 (1533–1603)
+  0.73  Q8463      null                     slavery (4)                                     slavery — system under which people are treated as property to be bought and sold, and are forced 
   0.57  Q909656    polity                   Tiers État (4)                                  Third Estate — one of the three main social strata of medieval and early modern Europe
+  0.69  Q157188    null                     usury (4)                                       usury — loans with unfairly high interest rate
   0.88  Q1479      place        500 BC–     Bordeaux (3)                                    Bordeaux — city and commune in Gironde, New Aquitaine, France
+  0.43  Q721368    null                     capitation (3)                                  poll tax — tax which is the same for every liable individual
   0.74  Q712264    person       1524–1574   Cardinal of Lorraine (3)                        Charles, Cardinal of Lorraine — French Catholic cardinal of the House of Guise (1524-1574)
+  0.71  Q8432      null                     civilization (3)                                civilization — organized cultural society that encounters many communities, on a scale of a nation
   0.60  Q4132699   null                     Gallican Church (3)                             Gallican Church — French Roman Catholic Church from 1682 to 1790
   0.82  Q179885    organisation 1789–1794   Jacobins (3)                                    Jacobins — political club during the French Revolution
   0.83  Q7742      person       1638–1715   Louis the Fourteenth (3)                        Louis XIV of France — King of France and Navarre from 1643 to 1715 (1638-1715)
   0.65  Q12519     work         1215–       Magna Charta (3)                                Magna Carta — charter of rights agreed between King John of England and the nobility in 1215
   0.34  Q1192494   null         1684–1721   Mississippi (3)                                 Mississippi Company — monopoly in French colonies in North America and the West Indies
+  0.69  Q43637     null                     monopoly (3)                                    monopoly — market structure with a single firm dominating the market
+  0.64  Q20859012  null                     natural rights (3)                              natural rights — rights not contingent upon the laws and therefore universal and inalienable
   0.62  Q1822183   null         1188–       Newgate (3)                                     Newgate Prison — former prison in London
   0.65  Q584063    null         1628–       Petition of Right (3)                           Petition of Right — English constitutional document, 1628
   0.45  Q189508    null         1688–1689   Revolution of 1688 (3)                          Glorious Revolution — British revolution of 1688
@@ -55,6 +89,7 @@ Auto: fed to the lake: 211
   0.60  Q9592      organisation 1–          Catholic (2)                                    Catholic Church — largest Christian Church, made up of 24 autonomous Churches in communion with th
   0.53  Q193506    person       95 BC–46 BC Cato (2)                                        Cato the Younger — Roman statesman, general and writer (95–46 BC)
   0.58  Q81506     person       1600–1649   Charles the First (2) + King Charles            Charles I of England — King of England, Scotland, and Ireland from 1625 to 1649 (1600–1649)
+  0.64  Q1056721   null                     chivalry (2)                                    chivalry — traditional ideology and code of conduct of knights
   0.64  Q1541      person       106 BC–43 BC Cic (2)                                         Cicero — Roman statesman, lawyer, orator, and philosopher (106–43 BC)
   0.66  Q30216     null                     Common Law (2)                                  common law — legal tradition originating in medieval England, characterized by the importance of j
   0.46  Q7552090   organisation             Constitutional Society (2)                      Society for Constitutional Information — political party in United Kingdom
@@ -66,24 +101,30 @@ Auto: fed to the lake: 211
   0.52  Q1336538   organisation             Guises (2)                                      House of Guise — noble family
   0.74  Q190302    person       1715–1771   Helvetius (2) + Helvétius                       Claude Adrien Helvétius — French philosopher; (1715-1771)
   0.44  Q133957    null         1776–1785   Illuminatenordens (2)                           Illuminati — Enlightenment-era secret society founded on 1st May 1776
+  0.66  Q480498    null                     impeachment (2)                                 impeachment — process for charging a public official with legal offenses by the legislature(s)
   0.57  Q20746232  null                     London Tavern (2)                               London Tavern — notable pub and meeting place in London in the 18th and 19th centuries
   0.42  Q2855776   person       1651–1716   Lord Somers (2)                                 John Somers, 1st Baron Somers — British Baron
   0.64  Q1399      person       1469–1527   Machiavelian (2)                                Niccolò Machiavelli — Florentine statesman, diplomat, and political theorist (1469–1527)
   0.43  Q947784    null         801–        Mamelukes (2)                                   Mamluk — slave soldiers, mercenaries, or warriors of the Islamic world (9th-19th centuries)
+  0.62  Q3024789   null                     national debt (2)                               government debt — total financial liabilities of a government sector, accumulated through borrowin
   0.40  Q1255534   null                     Nayres (2)                                      Nair — a caste group in India
   0.38  Q855303    organisation             Orsini (2)                                      House of Orsini — Italian noble family
   0.82  Q329948    place        1628–       Palais Royal (2)                                Palais-Royal — palace and an associated garden located in the 1st arrondissement of Paris
   0.74  Q1242473   organisation             Parliament of Paris (2)                         Parliament of Paris — French institution from the Old Regime
+  0.77  Q555911    organisation             private property (2)                            private property — legal designation of the ownership of property by non-governmental legal entiti
   0.61  Q846848    null         1660–1714   Restoration (2)                                 Stuart Restoration — restoration of the monarchy in the British Isles
   0.49  Q1747689   polity       753 BC–476  Romans (2)                                      Ancient Rome — country that began growing on the Italian Peninsula from the 8th century BC
+  0.64  Q544394    null                     sedition (2)                                    sedition — conduct that incites rebellion
   0.76  Q207304    organisation 1302–1789   States-General (2)                              Estates General — unelected tricameral parliament in the Kingdom of France from 1302 to 1789
   0.44  Q379953    person       1559–1641   Sully (2)                                       Maximilien de Béthune, Duke of Sully — French duke (1560-1641)
   0.71  Q2161      person       56–120      Tac (2) + Tacitus                               Tacitus — Roman historian and senator (c. 56 – c. 120)
+  0.67  Q132781    null                     torture (2)                                     torture — intentional infliction of physical or mental suffering upon a person or an animal
   0.55  Q63978457  organisation             Vitelli (2)                                     Vitelli — prominent family of Umbria, rulers of Città di Castello
   0.78  Q294344    person       1748–1836   Abbé Sièyes (1)                                 Emmanuel Joseph Sieyès — French priest and statesman (1748-1836)
   0.71  Q172549    person                   Æolus (1)                                       Aeolus — god of winds, son of Hippotes in Greek mythology
   0.41  Q16990     null         3000 BC–    Ætnam (1)                                       Mount Etna — active stratovolcano on the east coast of Sicily, Italy
   0.63  Q154732    person       15–59       Agrippina (1)                                   Agrippina the Younger — Roman empress and member of the Julio-Claudian dynasty (AD 15–59)
+  0.64  Q39689     null                     alchemy (1)                                     alchemy — ensemble of protoscientific, philosophic and esoteric speculations and experiences, whic
   0.55  Q691882    war          1534–1535   Anabaptists of Munster (1)                      Münster rebellion — Anabaptist rebellion
   0.75  Q317331    person       271 BC–213 BC Aratus of Sicyon (1)                            Aratus of Sicyon — Greek statesman, general and Achaean League strategos (271-213 BC)
   0.61  Q202487    null                     Areopagus (1)                                   Areopagus — rock outcropping in Athens, associated with ancient legislative and judicial bodies
@@ -92,7 +133,9 @@ Auto: fed to the lake: 211
   0.62  Q97        null                     Atlantic (1)                                    Atlantic Ocean — ocean between Europe, Africa and the Americas
   0.68  Q8240859   polity                   Balnibarbi (1)                                  Balnibarbi — fictional island in Gulliver's Travels by Jonathan Swift
   0.49  Q551481    person       1761–1793   Barnave (1)                                     Antoine Barnave — French politician (1761-1793)
+  0.62  Q484830    null                     barter (1)                                      barter — immediate and direct reciprocal exchange of goods or services without use of money
   0.77  Q70        place        1191–       Berne (1)                                       Bern — city in Switzerland, capital of the canton of Bern and de facto capital of Switzerland
+  0.59  Q191296    null                     bill of rights (1)                              bill of rights — proclamation of fundamental rights to citizens of a polity
   0.64  Q42585     polity       1198–1918   Bohemia (1)                                     Kingdom of Bohemia — monarchy in Central Europe, predecessor of modern Czechia
   0.59  Q294100    person       1627–1704   Bossuet (1)                                     Jacques Bénigne Bossuet — French bishop and theologian (1627-1704)
   0.55  Q37577     person       1509–1564   Calvin (1)                                      John Calvin — French Protestant reformer (1509–1564)
@@ -129,12 +172,16 @@ Auto: fed to the lake: 211
   0.65  Q3131912   person       1590–1649   Earl of Holland (1)                             Henry Rich, 1st Earl of Holland — English courtier, peer and soldier (1590-1649)
   0.77  Q155980    work         200 BC–     Ecclesiasticus (1)                              Sirach — Jewish wisdom text from the early 2nd century BCE, part of the Catholic and Eastern Ortho
   0.73  Q332435    person       1552–1634   Edward Coke (1)                                 Edward Coke — English lawyer and judge; (c.1552-1634)
+  0.40  Q187668    null                     emigrations (1)                                 emigration — act of leaving one's country or region with the intent to settle permanently or tempo
   0.81  Q83375     person       490 BC–430 BC Empedocles (1)                                  Empedocles — 5th century BC Greek philosopher
   0.42  Q447       work         1751–       Encyclopædia (1)                                Encyclopédie — general encyclopedia published in Paris, France between 1751 and 1772
+  0.54  Q11071039  null                     entail (1)                                      Fee tail — form of trust in English common law
   0.56  Q1137741   place                    Euripus (1)                                     Euripus Strait — strait in Greece, separating Euboea from the mainland
+  0.62  Q159579    null                     excise (1)                                      excise — goods tax levied at the moment of manufacture rather than sale
   0.77  Q310002    person       1651–1715   Fénelon (1)                                     François Fénelon — French archbishop, theologian and writer (1651–1715)
   0.49  Q1908027   null         1649–1661   Fifth Monarchy (1)                              Fifth Monarchists — English radical puritan group, 1649–1660
   0.39  Q210115    null                     Freethinkers (1)                                freethought — school of thought
+  0.39  Q623282    null                     Future State (1)                                afterlife — term in philosophy, religion, mythology, and fiction
   0.64  Q222390    person       1717–1779   Garrick (1)                                     David Garrick — British actor, playwright, theatre manager and producer (1717–1779)
   0.62  Q273854    null                     Gauls (1)                                       Gauls — Celtic inhabitants of a large part of Europe called Gaul, before the Roman domination
   0.71  Q1449      place                    Genoa (1)                                       Genoa — Italian city
@@ -146,9 +193,11 @@ Auto: fed to the lake: 211
   0.45  Q42908     polity       1358–1862   Hanse (1)                                       Hanseatic League — 1200s–1669 trade confederation in Northern Europe
   0.59  Q38370     person       1491–1547   Harry the Eighth (1)                            Henry VIII of England — King of England from 1509 to 1547 (1491–1547)
   0.63  Q101384    person       1068–1135   Henry the First (1)                             Henry I of England — King of England from 1100 to 1135 (1068–1135)
+  0.40  Q160598    null                     heresies (1)                                    heresy — belief or theory that is strongly at variance with established beliefs or customs
   0.75  Q102911    place                    Holland (1)                                     Holland — region and former province in the western Netherlands
   0.44  Q157217    organisation 1700–       House of Brunswick (1)                          House of Hanover — European royal dynasty of German origin
   0.59  Q37160     person       1711–1776   Hume (1)                                        David Hume — Scottish philosopher, economist, and historian (1711-1776)
+  0.56  Q16847489  null                     infallibility (1)                               infallibility — inability to be wrong; exact correctness for sure
   0.80  Q36380     organisation 1540–       Jesuits (1)                                     Society of Jesus — Catholic order of priests and brothers founded by Ignatius of Loyola and his co
   0.67  Q1248337   person       1615–1669   JOHN DENHAM (1)                                 John Denham — English poet and courtier (1615-1669)
   0.70  Q129308    person       1166–1216   King John (1)                                   John, King of England — King of England from 1199 to 1216
@@ -170,11 +219,14 @@ Auto: fed to the lake: 211
   0.57  Q177975    person       157 BC–86 BC Mariuses (1)                                    Gaius Marius — Roman general, statesman and military reformer (157-86 BC)
   0.79  Q186652    person       1757–1834   Marquis de La Fayette (1)                       Gilbert du Motier, Marquis de Lafayette — French general and politician (1757–1834)
   0.50  Q23482     place        600 BC–     Marseilles (1)                                  Marseille — French city and commune
+  0.59  Q46999986  null                     martyrdom (1)                                   martyrdom — death inflicted due to a person's faith
   0.59  Q163891    null         1572–1572   massacre of St. Bartholomew (1)                 St. Bartholomew's Day massacre — massacre of the Huguenots (French Calvinist Protestants) by the F
+  0.39  Q241588    null                     middle classes (1)                              middle class — class of people in the middle of a societal hierarchy
   0.69  Q218747    person       1749–1791   Mirabeau (1)                                    Honoré Gabriel Riqueti, comte de Mirabeau — French writer, orator and statesman (1749-1791)
   0.58  Q1526268   person       1626–1657   Monaldeschi (1)                                 Giovanni Rinaldo Monaldeschi — Italian courtier of Queen Kristina of Sweden, who had him executed 
   0.40  Q1932165   person       1745–1792   Montmorin (1)                                   Armand Marc, Count of Montmorin — French diplomat
   0.51  Q1726      place        1158–       München (1)                                     Munich — capital and most populous city of Bavaria, Germany
+  0.65  Q9134      null                     mythology (1)                                   mythology — collection of sacred stories or a set of beliefs belonging to a specific religious or 
   0.76  Q40898     place                    Nancy (1)                                       Nancy — city and commune in Meurthe-et-Moselle, Grand Est, France
   0.70  Q12191     place                    Nantes (1)                                      Nantes — city in Loire-Atlantique, Pays de la Loire, France
   0.81  Q1413      person       37–68       Nero (1)                                        Nero — fifth and last Roman Emperor of Julio-Claudian dynasty (54–68)
@@ -187,10 +239,12 @@ Auto: fed to the lake: 211
   0.35  Q680161    place                    Pisgah (1)                                      Mount Nebo — mountain in Jordan
   0.49  Q208663    person       1708–1778   Pitt (1)                                        William Pitt, 1st Earl of Chatham — Prime Minister of Great Britain from 1766 to 1768 (1708–1778)
   0.55  Q158252    person       1596–1662   Princess Elizabeth (1)                          Elizabeth Stuart, Queen of Bohemia — Electress consort of the Palatine and Queen of Bohemia (1596-
+  0.63  Q566       null                     purgatory (1)                                   purgatory — intermediate state after death for purification, according to the belief of some Chris
   0.64  Q119702    person       1665–1714   Queen Anne (1)                                  Anne of Great Britain — Queen of Great Britain and Ireland from 1702 to 1714 (1665–1714)
   0.33  Q1460618   null                     Quinze-Vingt (1)                                Quinze-Vingts National Eye Hospital — hospital in France
   0.55  Q322697    person       1743–1793   Rabaut de St. Étienne (1)                       Jean-Paul Rabaut Saint-Étienne — French pastor & politician (1743-1793)
   0.63  Q155596    person       1674–1723   Regent (1)                                      Philippe II, Duke of Orléans — member of the royal family of France, Regent of the Kingdom from 17
+  0.37  Q11917765  null                     rights of property (1)                          right to property — the human right to own property
   0.80  Q302       person       7 BC–30     Saviour (1)                                     Jesus Christ — central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)
   0.47  Q735697    person       1584–1654   Selden (1)                                      John Selden — English jurist and scholar of England's ancient laws and constitution, and of Jewish
   0.52  Q1587523   place                    Serbonian (1)                                   Serbonian Bog — lake
@@ -207,6 +261,7 @@ Auto: fed to the lake: 211
   0.58  Q192868    person       1688–1747   Thamas Kouli Khân (1)                           Nader Shah — Shah of Iran (r. 1736–47) and founder of the Afsharid dynasty
   0.60  Q1381974   person       1653–1733   Tindal (1)                                      Matthew Tindal — philosopher
   0.63  Q335820    person       1670–1722   Toland (1)                                      John Toland — Irish philosopher (1670-1722)
+  0.35  Q576645    null         1653–       tontines (1)                                    tontine — form of investment in which shares devolve to remaining participants upon a participant'
   0.81  Q499956    organisation 1678–1834   Tories (1)                                      Tories — British political party (1678–1834), precursor of the modern Conservative Party
   0.64  Q154728    place                    Toul (1)                                        Toul — commune in Meurthe-et-Moselle, France
   0.72  Q221303    person       1727–1781   Turgot (1)                                      Anne Robert Jacques Turgot — French economist and statesman (1727–1781)
@@ -233,13 +288,15 @@ Review: not fed until a human flips them (overrides): 7
   0.49  Q302       person       7 BC–30     Yes (1)                                         Jesus Christ — central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)
         only the start of its name matches; 7 BC–30, before the era; 348 sitelinks; 1 mention; next: Q35581 Hokkaidō; held: only the start of its name matches
 
-Book-only names: 62, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+Book-only names: 72, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
   "Necker": 'Q123062', // Jacques Necker (in the shelf)
   "House of Commons": 'Q5914852', // House of Commons of Great Britain (in the shelf)
   "British House of Commons": 'Q5914852', // House of Commons of Great Britain (in the shelf)
+  "prescription": 'Q313326', // usucaption (in the shelf)
   "Declaration of Right": 'Q219447', // Bill of Rights 1689 (in the shelf)
   "British Constitution": 'Q784210', // constitution of the United Kingdom (in the shelf)
   "King James": 'Q126188', // James II of England (in the shelf)
+  "feudal": 'Q37739', // feudalism (in the shelf)
   "House of Lords": 'Q110314449', // House of Lords of Great Britain (in the shelf)
   "House of Peers": 'Q110314449', // House of Lords of Great Britain (in the shelf)
   "Peters": 'Q5932277', // Hugh Peters (in the shelf)
@@ -249,6 +306,7 @@ Book-only names: 62, names the lake does not get as aliases, since they would ta
   "Queen Mary": 'Q130812', // Mary II of England (in the shelf)
   "Princess Sophia": 'Q57224', // Sophia of Hanover (in the shelf)
   "Elizabeth": 'Q7207', // Elizabeth I of England (in the shelf)
+  "capitation": 'Q721368', // poll tax (in the shelf)
   "Mississippi": 'Q1192494', // Mississippi Company (in the shelf)
   "Rousseau": 'Q6527', // Jean-Jacques Rousseau (in the shelf)
   "Blackstone": 'Q332449', // William Blackstone (in the shelf)
@@ -296,6 +354,14 @@ Book-only names: 62, names the lake does not get as aliases, since they would ta
   "Turk": 'Q12560', // Ottoman Empire (in the shelf)
   "Whitehall": 'Q391620', // Palace of Whitehall (in the shelf)
   "Winchester": 'Q3300687', // Diocese of Winchester (in the shelf)
+  None proposed for 7, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "emigrations" (Q187668 emigration): the idea, by the book’s words “emigrations” (ideas.mjs), 17 December 2026
+    "entail" (Q11071039 Fee tail): the idea, by the book’s words “entail” (ideas.mjs), 17 December 2026
+    "Future State" (Q623282 afterlife): the idea, by the book’s words “future state” (ideas.mjs), 17 December 2026
+    "heresies" (Q160598 heresy): the idea, by the book’s words “heresies” (ideas.mjs), 17 December 2026
+    "middle classes" (Q241588 middle class): the idea, by the book’s words “middle classes” (ideas.mjs), 17 December 2026
+    "rights of property" (Q11917765 right to property): the idea, by the book’s words “rights of property” (ideas.mjs), 17 December 2026
+    "tontines" (Q576645 tontine): the idea, by the book’s words “tontines” (ideas.mjs), 17 December 2026
 
 Skipped by the overrides: 67
   "Parliament" (17) → Q1242473 Parliament of Paris: the English and the British Parliament together, and no one body (“the majority in Parliament” of 1689, “eager politicians out of Parliament”)
@@ -366,7 +432,7 @@ Skipped by the overrides: 67
   "Travels" (1) → Q181488 Gulliver's Travels: a piece of Gulliver’s Travels
   "War Department" (1) → Q1143596 United States Department of War: the French ministry
 
-Unresolved: 152
+Unresolved: 153
   "French" (26): no candidate fits: Q142 France (first dated 1958, after 1790); Q30971 French Polynesia (first dated 1842, after 1790); Q691791 French River (undated and little known (14 sitelinks): a namesake)
         c02-p35: …iples of our own domestic laws, that you, my [French] friend, should begin to know, and that we sh…
   "Englishmen" (4): no candidate fits: Q5378708 Englishmen for My Money (undated and little known (2 sitelinks): a namesake); Q22411917 Englishmen Lake (undated and little known (1 sitelinks): a namesake); Q110020710 Englishmen Promenading (undated and little known (0 sitelinks): a namesake)
@@ -671,3 +737,5 @@ Unresolved: 152
         c10-p116: … erudition, ancient and modern, Oriental and [Western],—particularly in their own profession. They …
   "Yielding" (1): no candidate fits: Q1522159 Yelden (undated and little known (10 sitelinks): a namesake); Q34973649 Yielding Mill Creek (undated and little known (1 sitelinks): a namesake); Q112648174 Yielding (first dated 1982, after 1790)
         c08-p18: [Yielding] to reasons at least as forcible as those whi…
+  "Particular Superintending" (1): no name: words of a heading, a title or a passage printed with capitals, left standing where the idea divine providence (“Providence”) is tagged within it (bibliotheca/scripts/ideas.mjs, 17 December 2026)
+        c11-p99: …vétius, on the Immortality of the Soul, on a [Particular Superintending] Providence, and on a Future State of Rewards…

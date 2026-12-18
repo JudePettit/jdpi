@@ -16,6 +16,7 @@ import { wordCount } from '../../kino/lib/text.js';
 import { servedTranslated } from './translated.mjs';
 import { SHELF_IDS } from '../lib/marks.js';
 import { expandBook, compactBook, isCompact } from '../lib/terms.js';
+import { ideaDecisions } from './ideas.mjs';
 
 export const ROOT = fileURLToPath(new URL('../../', import.meta.url));
 export const DATA = join(ROOT, 'bibliotheca', 'data');
@@ -8064,6 +8065,525 @@ export const SHELF = [
       Morny: 'Q965335', Roosevelt: 'Q33866', Zola: 'Q504',
     },
   },
+  /* Mahan's The Influence of Sea Power upon History, 1660–1783 (Boston: Little, Brown, 1890), in its twelfth edition:
+     Project Gutenberg eBook #13529. The words are Mahan's alone; his preface is dated December 1889. */
+  {
+    slug: 'influence-of-sea-power-upon-history',
+    title: 'The Influence of Sea Power upon History, 1660–1783',
+    author: { name: 'Alfred Thayer Mahan', qid: 'Q142988', born: 1840, died: 1914 },
+    translator: null,
+    // The work: the preface signed in December 1889, the book published in 1890 (its copyright notice; Wikisource gives
+    // the same year). Its era is the one its title and its preface give it, "from 1660 … to 1783, the end of the American
+    // Revolution".
+    work: { qid: 'Q1139846', written: 1889, published: 1890 },
+    era: [1660, 1783],
+    gutenberg: 13529,
+    published: 1890,
+    edition: 'the twelfth edition (Boston: Little, Brown and Company)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Alfred Thayer Mahan died on 1 December 1914 (Wikidata Q142988; Wikisource gives the same year), so the term in Ireland and the '
+        + 'UK (life plus 70 years: Copyright and Related Rights Act 2000, s.24; CDPA s.12) ended on 31 December 1984. The book was first '
+        + 'published in 1890; the text is that of the twelfth edition, whose title page has no year and whose notices give Mahan’s '
+        + 'copyright of 1890 and its renewal by Ellen Lyle Mahan in 1918, the last year of the first term of 28 years; every work '
+        + 'published before 1931 is in the public domain in the United States. The edition carries no one else’s words. The Project '
+        + 'Gutenberg licence allows the text to be used freely once its header, footer and licence are removed '
+        + '(gutenberg.org/policy/license.html).',
+      checked: '2026-12-17',
+    },
+    // No position: the site's course does not teach Mahan, the Master Index gives him a field (geopolitics, strategic
+    // studies) and no place on the line from left to right, and no source read for this entry places this naval history
+    // on it.
+    positionNone: 'applies-none',
+    // The preface and the introductory chapter, which the book numbers with neither, share chapter 0; then fourteen
+    // chapters, each with its long title in the block after its number. The title page, the contents, the lists of maps
+    // and plans, the half-title and the index of pages go (`start`, `skip`, `drop`, `end`). The 245 notes are numbered
+    // through the book and listed under "FOOTNOTES:" at each chapter's end (`notes`: 'end'). Its indented blocks are
+    // quotations, set as prose, but for Macaulay's eight lines. The plates are not shown, and each keeps its place in the
+    // text as its caption in brackets, with "Plate" for the file's "Pl." and, where the plate has its number alone, the
+    // name the book's own list of plans gives it (I, II, III and VIII).
+    layout: {
+      start: /^PREFACE\.$/,
+      fix: [
+        // Chapter II's title loses the dash the contents list gives it.
+        ['1665-1667. SEA\n', '1665-1667.--SEA\n'],
+        ['[Illustration: MEDITERRANEAN SEA]', '[Map: Mediterranean Sea]'],
+        ['[Illustration: ENGLISH CHANNEL AND NORTH SEA.]', '[Map: English Channel and North Sea]'],
+        ['[Illustration: PENINSULA OF INDIA AND CEYLON.]', '[Map: Peninsula of India and Ceylon]'],
+        ['[Illustration: NORTH ATLANTIC OCEAN.]', '[Map: North Atlantic Ocean]'],
+        ['[Illustration: Pl. I.]', '[Plate I. Four Days’ Battle, 1666]'],
+        ['[Illustration: Pl. II.]', '[Plate II. Four Days’ Battle, 1666]'],
+        ['[Illustration: Pl. III.]', '[Plate III. Battle of Solebay, 1672]'],
+        ['[Illustration: Pl. IV. TEXEL. Aug. 21, 1673.]', '[Plate IV. Texel. Aug. 21, 1673]'],
+        ['[Illustration: Pl. V. STROMBOLI JAN. 8, 1676. Pl. Va. POCOCK AND\n   D\'ACHÉ 1758.]', '[Plate V. Stromboli Jan. 8, 1676. Plate Va. Pocock and D’Aché 1758]'],
+        ['[Illustration: Pl. VI. LA HOUGUE MAY 29, 1692. Pl. VIa. BEACHY\n   HEAD JULY 10, 1690.]', '[Plate VI. La Hougue May 29, 1692. Plate VIa. Beachy Head July 10, 1690]'],
+        ['[Illustration: Pl. VII. MATTHEWS. FEB., 1744., Pl. VIIa. BYNG.\n   MAY, 1756.]', '[Plate VII. Matthews. Feb., 1744. Plate VIIa. Byng. May, 1756]'],
+        ['[Illustration: Pl. VIII.]', '[Plate VIII. Hawke and Conflans, 1759]'],
+        ['[Illustration: Pl. IX. KEPPEL OFF USHANT JULY 27, 1778.]', '[Plate IX. Keppel off Ushant July 27, 1778]'],
+        ['[Illustration: Pl. X. D\'ESTAING AND BYRON JULY 6, 1779]', '[Plate X. D’Estaing and Byron July 6, 1779]'],
+        ['[Illustration: Pl. XI. RODNEY & GUICHEN APRIL 17, 1780.]', '[Plate XI. Rodney & Guichen April 17, 1780]'],
+        ['[Illustration: Pl. XII. ARBUTHNOT & DESTOUCHES. MARCH 16, 1781.]', '[Plate XII. Arbuthnot & Destouches. March 16, 1781]'],
+        ['[Illustration: Pl. XIII. PORTO PRAYA. APRIL 16, 1781.]', '[Plate XIII. Porto Praya. April 16, 1781]'],
+        ['[Illustration: Pl. XIV. SUFFREN & HUGHES. FEB. 17. 1782.]', '[Plate XIV. Suffren & Hughes. Feb. 17, 1782]'],
+        ['[Illustration: Pl. XV. SUFFREN & HUGHES. APRIL 12, 1782.]', '[Plate XV. Suffren & Hughes. April 12, 1782]'],
+        ['[Illustration: Pl. XVI. SUFFREN & HUGHES. JULY 6, 1782.]', '[Plate XVI. Suffren & Hughes. July 6, 1782]'],
+        ['[Illustration: Pl. XVII. SUFFREN AND HUGHES SEPT. 3, 1782.]', '[Plate XVII. Suffren and Hughes Sept. 3, 1782]'],
+        ['[Illustration: Pl. XVIII. HOOD & DE GRASSE. JAN. 25 & 26, 1782.]', '[Plate XVIII. Hood & De Grasse. Jan. 25 & 26, 1782]'],
+        ['[Illustration: Pl. XIX. HOOD & DE GRASSE. JAN. 25, 1782.]', '[Plate XIX. Hood & De Grasse. Jan. 25, 1782]'],
+        ['[Illustration: Pl. XX. RODNEY & DE GRASSE. APRIL 9, 1782.]', '[Plate XX. Rodney & De Grasse. April 9, 1782]'],
+        ['[Illustration: Pl. XXI. RODNEY & DE GRASSE. APRIL 12, 1782.]', '[Plate XXI. Rodney & De Grasse. April 12, 1782]'],
+      ],
+      skip: [{ from: /^CONTENTS\.$/, to: /^INFLUENCE$/ }],
+      drop: [/^INFLUENCE$/, /^OF$/, /^SEA POWER UPON HISTORY\.$/, /^\*(\s+\*)+$/],
+      front: {
+        title: 'Preface and introductory',
+        pieces: [{ heading: /^PREFACE\.$/, title: 'Preface' }, { heading: /^INTRODUCTORY\.$/, title: 'Introductory' }],
+      },
+      chapter: { heading: /^CHAPTER ([IVX]+)\.$/, title: 'next', count: 14 },
+      end: /^INDEX\.$/,
+      notes: 'end', verse: false, keep: [/^\s+"Then on both sides the leaders$/],
+      proper: ['Anglo-Dutch', 'Four', 'Days', 'League', 'Succession', 'Head', 'Great', 'Aix-la-Chapelle', 'D’Aché', 'Regency'],
+    },
+    // Tagging decisions (see the Prince's for the form).
+    decisions: {
+      // Names this book keeps to itself, since other books on the shelf hold them as their own too (the casts’ local names,
+      // 18 December 2026): each is given back to its entity here.
+      'New York': 'Q60', 'New World': 'Q828', Marlborough: 'Q153803', Choiseul: 'Q289149', Blenheim: 'Q154635',
+      Mississippi: 'Q1497', Malabar: 'Q473181', 'House of Commons': 'Q5914852', Ottoman: 'Q12560',
+      Franklin: 'Q34969', Richelieu: 'Q26702', Alexander: 'Q8409',
+      // “Pl. Va.” is the plate’s number (V a), not Virginia’s abbreviation.
+      'Va.': null,
+      // “The wars of the French Republic and the First Empire” (c01-p02, c01-p11, c14-p02): the First Republic of 1792, not
+      // the France of today, whose alias the name is.
+      'French Republic': 'Q58296',
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // The later states this book means in an older sense, as the other books here send them: France the kingdom, India
+      // the subcontinent, Austria the Habsburg monarchy, Italy the peninsula, the Netherlands the Low Countries (the
+      // Spanish and Austrian provinces), Germany the Empire's lands, Ireland the island, Egypt the Ottoman province,
+      // Turkey the Ottoman Empire, Peru the viceroyalty, and the islands as islands or colonies. Malta, Dominica, Panama,
+      // Australia, Guinea, Senegal and Greece stay plain: the lake has only their present-day states. So do Norway (the
+      // state of 1905, not the coast "from Cape Finisterre … to Norway" of 1650), the Philippines (the republic of 1946)
+      // and the Bahamas (the state of 1973), the Spanish and British colonies of the book's wars (18 December 2026).
+      France: 'Q70972', India: 'Q60140', Austria: 'Q153136', Italy: 'Q145694', Netherlands: 'Q476033', Germany: 'Q12548',
+      Ireland: 'Q22890', Egypt: 'Q491507', Turkey: 'Q12560', Peru: 'Q211435', Norway: null, Philippines: null, Bahamas: null, Cyprus: 'Q644636',
+      Mauritius: 'Q2656389', 'Cape Verde': 'Q31878253', Jamaica: 'Q2526023', Cuba: 'Q2039931', Grenada: 'Q3116419',
+      // The longer names these would otherwise cut (Santiago de Cuba and French India, which stand once, are left whole and plain).
+      'House of Austria': 'Q65968', 'Santiago de Cuba': null, 'French India': null,
+      // The cast's book-only names (bibliotheca/data/cast/influence-of-sea-power-upon-history.json, 17 December 2026): a
+      // surname, a title or a short name the book gives a man or a place, which Wikidata does not give the item.
+      Holland: 'Q170072', Rodney: 'Q332426', Hughes: 'Q3048560', America: 'Q828', Howe: 'Q332616', Lucia: 'Q760', Colbert: 'Q188971',
+      Walpole: 'Q104190', Monk: 'Q335106', Keppel: 'Q332972', Hyder: 'Q1569078', Rooke: 'Q128983', Rupert: 'Q76930', Bussy: 'Q2959500',
+      Byron: 'Q507665', Hasdrubal: 'Q311702', Clive: 'Q162296', Cromwell: 'Q44279', Protector: 'Q44279', Graves: 'Q334087', Matthews: 'Q278125',
+      'King James': 'Q126188', Fayette: 'Q186652', Clinton: 'Q450734', Boscawen: 'Q695276', Hoste: 'Q2425021', Johnstone: 'Q3101673',
+      Collingwood: 'Q335267', Herbert: 'Q336660', Lally: 'Q1374634', Barrington: 'Q941326', Burgoyne: 'Q436775', Witt: 'Q318362', Arnold: 'Q887226',
+      Frederick: 'Q33550', Jervis: 'Q335254', Arbuthnot: 'Q3294852', Pretender: 'Q211681', Macaulay: 'Q315989',
+      Russell: 'Q333596', Benbow: 'Q592237', Camden: 'Q1539513', Nero: 'Q441191', Helena: 'Q34497', Jena: 'Q154426', Montcalm: 'Q453589',
+      Vernon: 'Q713145', Watson: 'Q5083387', Braddock: 'Q113412', Pellew: 'Q335338', Keith: 'Q337525', Mary: 'Q130812', Saxe: 'Q76723',
+      Africanus: 'Q2253', Blake: 'Q320959', Bonaparte: 'Q517', Burke: 'Q165792', Jefferson: 'Q11812', Jenkins: 'Q1536332', Malo: 'Q163108',
+      Valetta: 'Q23800', Wolfe: 'Q379812',
+      // Names after D’, which the cast never offers (its overrides marked "placed" feed the three admirals).
+      'D’Estaing': 'Q694048', 'D’Aché': 'Q2850964', 'D’Orvilliers': 'Q933791',
+      // Battles, sieges and wars by their whole phrase, to the event and not to the place in it.
+      'battle of the Nile': 'Q243979', 'battle of the Boyne': 'Q644960', 'battle of Malaga': 'Q694502', 'battle of the Texel': 'Q2064362',
+      'battle of Trafalgar': 'Q171416', 'battle of Stromboli': 'Q1814863', 'battle of Ushant': 'Q1343040',
+      'battle of Navarino': 'Q238440', 'battle of Bantry Bay': 'Q2096337', 'battle of Beachy Head': 'Q1248605', 'battle of La Hougue': 'Q2265686',
+      'battle of Plassey': 'Q203233', 'battle of Porto Praya': 'Q2732287', 'battle of Trincomalee': 'Q2601158', 'battle of Toulon': 'Q677929',
+      'siege of Londonderry': 'Q3776135', 'siege of Gibraltar': 'Q815145',
+      'War of the League of Augsburg': 'Q152218', 'war of the American Revolution': 'Q40949', 'War of the American Revolution': 'Q40949',
+      'American War of Secession': 'Q8676',
+      // Namesakes the dictionary gives the wrong item: Washington is the general (the city only where it is burned in 1814),
+      // Congress the Continental Congress, Arnold the traitor of 1780 (Thomas Arnold only where the book quotes his History
+      // of Rome), Dubois the abbé and cardinal, Georgia the colony, the Ohio its river, Wilmington the town in North Carolina
+      // that Cornwallis fell back on, Porto the Porto Novo of the Coromandel coast, Ceylon the island, the Quadruple Alliance
+      // that of 1718, Hindustan the peninsula; "paper" is a State paper or a paper blockade.
+      Washington: 'Q23', ...at('Washington', 'Q61', 'c01-p23', 'c02-p113'),
+      Congress: 'Q26718', Arnold: 'Q298237', ...at('Arnold', 'Q887226', 'c00-p03'), Dubois: 'Q542800', Georgia: 'Q785035',
+      Ohio: 'Q4915', Wilmington: 'Q659400', 'Porto Novo': 'Q2542786', Ceylon: 'Q4526612', 'Quadruple Alliance': 'Q3536825',
+      Hindustan: 'Q60140', ...untag('paper'),
+      // Ideas the Master Index has, where the sentence means them: international law (the declarations of 1778 to 1780,
+      // Suffren's conduct); the liberty of putting into Spanish harbours (c06-p20) is a permission, not the idea.
+      'international law': 'Q4394526', 'International law': 'Q4394526', ...at('liberty', null, 'c06-p20'),
+      // "States" is the common noun (the maritime States, the Italian States, the Southern States), never the United States;
+      // and three ships named after places, each set in quotation marks: the ironclad ‘Solferino’, the ‘Yarmouth’, ‘L’Orient’.
+      ...untag('States'), ...at('Solferino', null, 'c02-p58'), ...at('Yarmouth', null, 'c08-p52'), ...at('L’Orient', null, 'c12-p47'),
+      // The Armed Neutrality of 1780 (the cast's local name for the league, and the “armed neutrality” of c08-p58 that
+      // the same paragraph dates twenty years after 1760); the western hemisphere in lower case, as the cast has it in capitals.
+      'Armed Neutrality': 'Q5146014', 'armed neutrality': 'Q5146014', 'western hemisphere': 'Q181982',
+      // The reading of 17 December 2026 (vm-workflows/reader-5dec/step8-b2.txt). A ship's name is no link: it stands in
+      // quotation marks (“Hannibal,” “Ville de Paris”), and every capitalised link inside quotation marks was read.
+      ...untag('Ville de Paris'), ...at('Alabama', null, 'c02-p113'), ...at('United States', null, 'c03-n58'), ...at('Brooklyn', null, 'c09-p56'),
+      ...at('Cornwall', null, 'c10-p23', 'c10-p27', 'c10-p28'), ...at('Hannibal', null, 'c12-p05', 'c12-p09#1', 'c12-p09#2', 'c12-p11', 'c12-p17', 'c12-p19'),
+      ...at('Canada', null, 'c13-p12'), ...at('Barfleur', null, 'c13-p15', 'c13-p52'), ...at('Marlborough', null, 'c13-p46#1', 'c13-p46#2'),
+      ...at('Namur', null, 'c13-p54'),
+      // "West India" (the islands, their trade, their fleets) is the West Indies, not India; "East India" where it means
+      // the region (an East India company, an East India ship) the East Indies, and the Company by its whole name: the
+      // Dutch one founded in 1602 (c02-p16) and the French one revived under Fleuri, whose ships served La Bourdonnais and
+      // went to the Coromandel coast (c06-p17, c07-p23, c08-p50); England's stays the English Company. The Dutch West India
+      // Company is left whole and plain: Wikidata's item for it (Q617066, read 17 December 2026) dates its founding to 2015.
+      'West India': 'Q669037', 'West India Company': null, 'East India': 'Q213137',
+      ...at('East India Company', 'Q159766', 'c02-p16'), ...at('East India Company', 'Q213663', 'c06-p17', 'c07-p23', 'c08-p50'),
+      // "Monarchy" where it means a state (the Spanish monarchy, that extensive monarchy, the old monarchy of France) is
+      // no link; it stays where it means the form of government (Montesquieu's spirit of monarchy, an absolute monarchy).
+      // The "New Universal Monarchy" that Louis XIV was feared to seek is the idea of universal monarchy.
+      ...at('monarchy', null, 'c01-p64', 'c01-p93', 'c03-p64', 'c05-p07#1', 'c05-p07#2', 'c05-p09', 'c05-p11', 'c05-p26', 'c06-p25', 'c08-p97', 'c14-p58'),
+      'Universal Monarchy': 'Q5670212',
+      // The States-General of 1789 are France's; the others are the Dutch Republic's. The Province of Holland is the
+      // county that was a province of the Republic until 1795. De Witt's link takes the "De".
+      ...at('States-General', 'Q207304', 'c09-p16'), 'Province of Holland': 'Q762943', 'De Witt': 'Q318362',
+      // The states by the items of the years the sentence is of. Great Britain the kingdom of 1707 to 1800; but the
+      // United Kingdom where Mahan writes of his own day or after 1801 (Britain now, Jomini's principle, the Queen's
+      // title of Empress, the peace after Napoleon, a war of commerce-destroying today, the manoeuvres of 1888), and the
+      // island where the sentence is of the years before the union of 1707 (William and Mary) or of both ages at once, or
+      // stands in a book's title (James's Naval History). Russia the empire proclaimed in 1721, but the tsardom before it
+      // (the Great Northern War, Alberoni's diplomacy of 1718). Prussia the kingdom of 1701. Naples the kingdom, but the
+      // city where ships anchor before it or threaten to bombard it (c06-p07, c06-p28, c07-p15).
+      'Great Britain': 'Q161885', ...at('Great Britain', 'Q174193', 'c01-p26', 'c01-n65#1', 'c01-n65#2', 'c06-p17', 'c14-p02', 'c14-p65#1', 'c14-n66'),
+      ...at('Great Britain', 'Q23666', 'c04-p09', 'c14-p65#2', 'c14-n56'),
+      Russia: 'Q34266', ...at('Russia', 'Q186096', 'c02-p26', 'c05-p52#1', 'c05-p52#2', 'c05-p52#3', 'c06-p07', 'c06-p14#1', 'c06-p14#2'),
+      Prussia: 'Q27306', Naples: 'Q173065', ...at('Naples', 'Q2634', 'c06-p07', 'c06-p28#2', 'c07-p15#1', 'c07-p15#3'),
+      // The book's ideas (17 December 2026), each by the Wikidata item whose label and description were read that day:
+      // sea power, the book's subject, is "maritime power" (Q11308878, "military power over the oceans", which Wikidata
+      // also calls "sea power"); where "a sea power" or "a great sea power" is a state that holds it (England, Holland,
+      // the South) it is left untagged. The control of the sea is the command of the sea (Q1761621, its alias "sea
+      // control"); "commerce-destroying" and "guerre de course" are commerce raiding (Q986676); the blockade (Q273976),
+      // neutrality (Q9049677), naval strategy (Q11559269), the secret treaty of 1701 (Q1498487) and the right of search
+      // that Spain claimed over English ships (Q604627, "right of visit": a state's warships stopping and inspecting
+      // foreign merchant ships). Privateering's item has no description, contraband's is of goods outlawed (not
+      // contraband of war), and "colony" is mostly the American colonies: those stay untagged.
+      'sea power': 'Q11308878', 'Sea Power': 'Q11308878',
+      ...at('sea power', null, 'c01-p09', 'c01-p22', 'c01-p32', 'c01-p33#2', 'c02-p113#1', 'c02-p113#2', 'c03-p04', 'c03-p61#2', 'c03-p65#2',
+        'c05-p29', 'c05-p50', 'c08-p14', 'c09-p35', 'c09-p39'),
+      'control of the sea': 'Q1761621', 'commerce-destroying': 'Q986676', 'guerre de course': 'Q986676',
+      blockade: 'Q273976', blockades: 'Q273976', neutrality: 'Q9049677', 'naval strategy': 'Q11559269',
+      'secret treaty': 'Q1498487', 'right of search': 'Q604627', ...at('maritime power', null, 'c01-p64'),
+      // The second sample of 60 links (17 December 2026): "the German Empire" of 1672 and 1681 (c03-p48, c04-p01) is the Holy
+      // Roman Empire, not the empire of 1871; the "Straits of Calais" (c02-p94) are the strait, not the town.
+      'German Empire': 'Q12548', ...at('Calais', null, 'c02-p94'),
+      // The book's own names for the people and places its cast was given on 17 December 2026 (local: Wikidata does not give
+      // the entity these names, so this book alone gives them; each item's label, description and dates are in the cast's note).
+      'Comte d’Estrées': 'Q1685583', 'La Galissonière': 'Q1638357', 'Lamotte-Picquet': 'Q2446788', Missiessy: 'Q3580044',
+      Evertzen: 'Q956175', 'Count de Rochambeau': 'Q508363', 'Straits of Malacca': 'Q48359', 'Cadiz Bay': 'Q662059',
+      'Southern Confederacy': 'Q81931', Zama: 'Q200056', Trebia: 'Q271873', 'Admiral Cordova': 'Q3068000', 'Admiral Digby': 'Q7343544',
+      'Admiral Hosier': 'Q5481325', 'Admiral Kempenfeldt': 'Q4219274', Calder: 'Q714425', 'Colonel Laurens': 'Q3181906',
+      Destouches: 'Q2960245', 'Commodore Destouches': 'Q2960245', Hotham: 'Q3568715', 'Commodore Hotham': 'Q3568715',
+      'General Gates': 'Q365124', 'Major General Greene': 'Q366113', 'Huguenot Schomberg': 'Q61718', 'Marshal Schomberg': 'Q61718',
+      Langara: 'Q2790369', 'Marshal de Conflans': 'Q222743', Willaumez: 'Q3164355',
+      // Two names the lake already gives their entities, which the cast does not feed again (its overrides say why).
+      Strasburg: 'Q6602', Reggio: 'Q8471',
+      // Saint Lucia under its whole name, not "Lucia" alone inside it; and words round a name that are no name of their
+      // own (a title, an office, a book's title, a pass of the Mississippi's delta), which the test of names left
+      // untagged would otherwise ask the cast to account for (18 December 2026).
+      ...at('Santa Lucia', 'Q760', 'c13-p28'), ...at('Dutch Provinces', null, 'c02-p04'), ...at('English Admiral', null, 'c07-p21'),
+      ...at('Letters of Lord', null, 'c14-n39'), ...at('Life of Lord', null, 'c07-n26'), ...at('Lord', null, 'c13-p75'),
+      ...at('Mistresses', null, 'c02-p13'), ...at('North-German', null, 'c05-p10'), ...at('Pensionary', null, 'c03-p44'),
+      ...at('Private Letter', null, 'c12-n110'), ...at('South Pass', null, 'c01-p19'), ...at('Dutch West India Company', null, 'c02-p18'),
+      // Four places the cast feeds that the era rule held back (their items are dated after 1890 by a later status: the
+      // national park round the fortress, Puerto Rico as a territory, Sint Eustatius as a municipality): the places are meant.
+      'Brimstone Hill': 'Q200521', 'Porto Rico': 'Q1183', 'St. Eustatius': 'Q26180',
+    },
+  },
+
+  {
+    // The treaty that ended the war with Germany (order of 17 December 2026), whole: the fifteen parts with their annexes
+    // and tables, Part I being the Covenant of the League of Nations. It has no author: `author` names its makers as
+    // its title does, with the role "parties", and no Wikidata item.
+    slug: 'treaty-of-versailles',
+    title: 'The Treaty of Peace with Germany (Treaty of Versailles, 1919)',
+    author: { name: 'The Allied and Associated Powers and Germany', qid: null, born: null, died: null, role: 'parties' },
+    translator: null,
+    work: { qid: 'Q8736', written: 1919, published: 1919 },
+    era: [1914, 1919],
+    wikisource: {
+      work: 'Treaty of Versailles',
+      index: 'Treaty of Peace - Versailles (1919) Ottawa.djvu',
+      pages: '5-171',
+      read: '2026-12-17',
+      headings: 'line',
+      licence: 'English Wikisource, Treaty of Versailles, typed from a scan of the English text printed for the Parliament of Canada (Ottawa: '
+        + 'J. de Labroquerie Taché, 1919; Sessional Paper No. 41), each page marked there as proofread or validated. The treaty is in the '
+        + 'public domain; Wikisource and its contributors, whose own additions are under CC BY-SA 4.0, are credited for the typing. The headers, '
+        + 'page numbers and links of their pages have been removed. The text was read word by word against two other printings, Harper’s '
+        + 'Pictorial Library of the World War, volume XII (Project Gutenberg #44213), and the Avalon Project’s: where both agree against it, a '
+        + 'slip of the typing or of the Ottawa print itself has been put right (as “1886” for 1865 in Article 40); where they differ, the print stands.',
+    },
+    published: 1919,
+    edition: 'the English text as printed for the Parliament of Canada, Ottawa, 1919',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // No person's life measures the term: it runs from the act (officialTerms). Each rule read on the page it names.
+      official: [
+        // The Crown copyright of a work published before the 1988 Act: its Schedule 1, paragraph 41 (read 17 December 2026),
+        // applies to the existing works to which section 163 applies, and keeps a published literary work's copyright
+        // until it would have expired under the 1956 Act; the Copyright Act 1956, s.39(3)(b) (legislation.gov.uk/ukpga/
+        // Eliz2/4-5/74/section/39/enacted, read the same day), ended it fifty years from the end of the calendar year of
+        // first publication. The longest term the 1988 Act gives a work of unknown authorship (s.12(3), read by the
+        // builder the same day) ended in 1989.
+        { where: 'United Kingdom', ended: 1969, read: '2026-12-17', url: 'https://www.legislation.gov.uk/ukpga/1988/48/schedule/1/paragraph/41',
+          rule: 'a work of the Crown published in 1919: under the Copyright, Designs and Patents Act 1988, Schedule 1, paragraph 41(2)(a), the Crown '
+            + 'copyright in a published literary work lasted until it would have expired under the Copyright Act 1956, section 39, fifty years from '
+            + 'the end of the year of first publication, so to the end of 1969 (were it a work of unknown authorship instead, its longest term, 70 years '
+            + 'from the end of the year in which it was made available, s.12(3) of the 1988 Act, ended in 1989)' },
+        { where: 'Ireland', ended: 1989, read: '2026-12-17', url: 'https://www.irishstatutebook.ie/eli/2000/act/28/section/24/enacted/en/html',
+          rule: 'an anonymous work: 70 years after it was first lawfully made available to the public (Copyright and Related Rights Act 2000, s.24(2)); as a '
+            + 'work of a Government its term was shorter, 50 years from the end of the year in which it was made (s.191)' },
+      ],
+      basis: 'A treaty is an official act and names no author: no life measures its term. It was signed on 28 June 1919, and this English text was '
+        + 'published in 1919. In the United Kingdom, as a work of the Crown published before the Copyright, Designs and Patents Act 1988, its copyright '
+        + 'lasted, by that Act’s Schedule 1, paragraph 41(2)(a), only until it would have expired under the Copyright Act 1956, section 39: fifty years '
+        + 'from the end of the year of first publication, so to the end of 1969 (and the longest term the 1988 Act gives a work of unknown authorship, '
+        + '70 years from the end of the year in which it was made available, s.12(3), would have ended in 1989). In Ireland its term (70 years after it '
+        + 'was made available: Copyright and Related Rights Act 2000, s.24(2)) ended in 1989; as a work of a Government (s.191) it ended sooner; and every '
+        + 'work published before 1931 is in the public domain in the United States (17 U.S.C. § 304).',
+      checked: '2026-12-17',
+    },
+    // No position: a treaty is an act of its parties, not a work of argument by an author; the site's course does not name
+    // it (fe/learning), and no source read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // The fifteen parts are its chapters; the title, the Powers and their plenipotentiaries before Part I are chapter 0. The
+    // headings of sections, chapters, annexes and articles stand in the text as paragraphs, the lists and tables keep their
+    // lines, and the clause of signature with the signatures closes Part XV as in the print.
+    // The typed text was read whole against two others, word by word: the treaty in Harper's Pictorial Library of the World
+    // War, volume XII (Project Gutenberg #44213), and the Avalon Project's (avalon.law.yale.edu/imt/partiii.asp and its
+    // fellows). Its articles run from 1 to 440 with none missing. Where both of the others agree against it, it has been
+    // corrected (the first list below: slips of the typing and a few of the Ottawa print itself, "1886" and "1896" for the
+    // treaties of 1865 and 1866 in Article 40, "17, 1898" for 1868 in Article 354); where they differ between themselves, or
+    // only in spelling ("authorized", "authorised"), the print stands. The second list holds slips the print's own pages put
+    // right (a name its preamble or its signatures spell) and three of its numbering: the first of two "Article 125" is
+    // 123. The signatures stood in two columns, the right-hand one of the first page (Bolivia, Brazil) set after the
+    // left-hand one of the second.
+    layout: {
+      fix: [
+        ['Any full self-governing', 'Any fully self-governing'], ['be constitued to', 'be constituted to'], ['a report of the', 'a report by the'],
+        ['its convenants under', 'its covenants under'], ['upon conditions', 'upon such conditions'], ['Eucador', 'Ecuador'], ['the riyer Bartsch', 'the river Bartsch'],
+        ['Kosel, Schreihersdorf', 'Kosel, Schreibersdorf'], ['of Unruhstad and', 'of Unruhstadt and'], ['Schwerin, Binbaum', 'Schwerin, Birnbaum'],
+        ['boundary separting', 'boundary separating'], ['river Bheda about', 'river Rheda about'], ['at the head of the', 'at the bend of the'],
+        ['or chanriel which', 'or channel which'], ['25, 1886, August', '25, 1865, August'], ['18, 1896, February', '18, 1866, February'],
+        ['of Mettlaeh, with', 'of Mettlach, with'], ['of Koschberg, east', 'of Roschberg, east'], ['cession by Grermany to', 'cession by Germany to'],
+        ['MINING PROPERTIES', 'MINING PROPERTY'], ['purposes shall also be', 'purposes shall always be'], ['and Bailways) of', 'and Railways) of'],
+        ['with Gerinany, France\'s', 'with Germany, France\'s'], ['may create prior', 'may create a prior'], ['any obligation of', 'any obligations of'],
+        ['Thone persons who', 'Those persons who'], ['Lorrainers for the purpose of the', 'Lorrainers for the purposes of the'], ['immovable pioperty', 'immovable property'],
+        ['Lorraine im 1913', 'Lorraine in 1913'], ['VIII (Separation', 'VIII (Reparation'], ['from the coining into', 'from the coming into'],
+        ['and coining from', 'and coming from'], ['August 3, 1911, by', 'August 3, 1914, by'], ['May 10, I871, of', 'May 10, 1871, of'],
+        ['in acordance with', 'in accordance with'], ['November 11, 191S', 'November 11, 1918'], ['the Kuthenians to', 'the Ruthenians to'],
+        ['Powers and other', 'Powers and the other'], ['every discription', 'every description'], ['Prussia with the', 'Prussia which the'],
+        ['Kreis of Ealkenberg', 'Kreis of Falkenberg'], ['passing east of Ziilz', 'passing east of Zülz'], ['the statement of', 'the settlement of'],
+        ['the Separation Commission', 'the Reparation Commission'], ['of the Kogat and', 'of the Nogat and'], ['Kelpin, Pulvermiihl', 'Kelpin, Pulvermühl'],
+        ['Sygum, Fdngsberg', 'Sygum, Ringsberg'], ['and Osternau and', 'and Ostenau and'], ['Fohr and Antrum and', 'Fohr and Amrum and'],
+        ['Landräthe, Amlsvorsteher', 'Landräthe, Amtsvorsteher'], ['necessary force, shall', 'necessary forces, shall'], ['commune (Gemende', 'commune (Gemeinde'],
+        ['west of Euttebiill', 'west of Ruttebüll'], ['right to option must', 'right to opt must'], ['financial and other', 'financial or other'],
+        ['September 23, 1912', 'September 28, 1912'], ['February 26, 1S85, the', 'February 26, 1885, the'], ['which ate situated', 'which are situated'],
+        ['Eor this purpose', 'For this purpose'], ['these intruments', 'these instruments'], ['of judical organization', 'of judicial organization'],
+        ['the Egyption Government', 'the Egyptian Government'], ['Egyption goods entering', 'Egyptian goods entering'], ['with referrence', 'with reference'],
+        ['of Kiachow, railways', 'of Kiaochow, railways'], ['said school will', 'said schools will'], ['the Germany Navy', 'the German Navy'],
+        ['Emit Georg von Strauss', 'Emil Georg von Strauss'], ['to be fitted to', 'to be fit to'], ['to Commissioners', 'to Commissions'],
+        ['The finding of the', 'The findings of the'], ['the payments above', 'the payments mentioned above'], ['but not take any', 'but not to take any'],
+        ['and for the payment', 'and for payment'], ['2) Prom time to', '2) From time to'], ['Powers or neutral', 'Powers or of neutral'],
+        ['shall determined', 'shall determine'], ['following years', 'following five years'], ['in such forms as', 'in such form as'],
+        ['present arrangements', 'present arrangement'], ['such liability under', 'such liabilities under'], ['the current agreed', 'the current or agreed'],
+        ['January 10, 1919', 'January 16, 1919'], ['operating in and of', 'operating in any of'], ['Treasury Ponds deposited', 'Treasury Bonds deposited'],
+        ['Article 292 Part', 'Article 292 of Part'], ['of Haniburg, Bremen', 'of Hamburg, Bremen'], ['as concern them', 'as concerns them'],
+        ['outbreak of the war', 'outbreak of war'], ['to take other proceedings', 'to take such other proceedings'], ['regard the decision of', 'regard the decisions of'],
+        ['Treaty will be considered', 'Treaty will not be considered'], ['Tribunal provided for by Section VI or', 'Tribunal provided for in Section VI or'],
+        ['by the Arbitrator', 'by an Arbitrator'], ['the restitutions', 'the restitution'], ['of liquidation effected', 'of liquidations effected'],
+        ['be paid by the State', 'be paid by that State'], ['and imports upon', 'and imposts upon'], ['position obtained', 'position obtaining'],
+        ['adequate compensations', 'adequate compensation'], ['paragraph (a), the', 'paragraph (d), the'], ['orders, directors', 'orders, directions'],
+        ['Ador, if be is willing', 'Ador, if he is willing'], ['State had the rights', 'State had rights'], ['may be had at any', 'may be made at any'],
+        ['the Allied or Associated national', 'the Allied and Associated national'], ['and concession granted', 'and concessions granted'],
+        ['from the date of demand', 'from the date of the demand'], ['with the law or', 'with the laws or'], ['Other Insurance', 'Other Insurances'],
+        ['re-insurance existing', 're-insurances existing'], ['liquidation of business or', 'liquidation of businesses or'],
+        ['manufactured, or literary', 'manufactured, or of literary'], ['consider is necessary', 'consider it necessary'], ['company or other', 'company or any other'],
+        ['in, or exercise', 'in, or to exercise'], ['or transmit duty', 'or transit duty'], ['the Older (Odra', 'the Oder (Odra'],
+        ['same shall reply to', 'same shall apply to'], ['the date of which', 'the date on which'], ['during the fire years', 'during the five years'],
+        ['of the coining into', 'of the coming into'], ['and improvements', 'and improvement'], ['17, 1898, together', '17, 1868, together'],
+        ['the abovementioned Conventions', 'the abovementioned Convention'], ['Article 238 above', 'Article 338 above'], ['most favourabie', 'most favourable'],
+        ['the normal condition of', 'the normal conditions of'], ['which objection', 'which such objection'], ['the Government concerned', 'the Governments concerned'],
+        ['the recommendation contained', 'the recommendations contained'], ['request it apply', 'request it to apply'], ['the conventions are', 'the convention is'],
+        ['Gex districts are', 'Gex district are'], ['Article which has been', 'Article which had been'], ['Workmens’', 'Workmen’s'],
+        ['Sections in and IV', 'Sections III and IV'], ['CLAUSES RELATING TO THE MOSELLE', 'CLAUSES RELATING TO THE RHINE AND THE MOSELLE'],
+        ['line off Flensburg Ejord', 'line of Flensburg Fjord'], ['of any kind in and in any condition', 'of any kind and in any condition'],
+        ['Noldau, Sterinersdorf', 'Noldau, Steinersdorf'], ['for those of higher calibre, of which is', 'for those the calibre of which is'],
+        ["1924      }   8½   ——\nand each of the following five years   }", "1924          8½   ——\nand each of the following five years"], ['Germany undertakes to deliver to Italy', '4. Germany undertakes to deliver to Italy'],
+        ['The above expression "dyestuffs', '5. The above expression "dyestuffs'], ['by Hr. Gustav Ador', 'by Mr. Gustave Ador'],
+        ['fro mthe', 'from the'], ['Masssey', 'Massey'], ['Portugese', 'Portuguese'], ['King; of the Belgians', 'King of the Belgians'],
+        ['Minister for Foreign Affaire,', 'Minister for Foreign Affairs,'], ['Sionzi', 'Saionzi'], ['Ismael Monties', 'Ismael Montes'], ['Rodrigo Ocgavio', 'Rodrigo Octavio'],
+        ['Joseph Cook. G.C.M.G.', 'Joseph Cook, G.C.M.G.'], ["Article 125.\n\nThe provisions of Article 260 ", "Article 123.\n\nThe provisions of Article 260 "],
+        ['Each batallion', 'Each battalion'], ['\nbatallion comprises 2', '\nbattalion comprises 2'], ['Article. 147.', 'Article 147.'], ['Article. 178.', 'Article 178.'], ["\n\ni.\n\n", "\n\n1. "], ["SECTION I.\n\nBelgium.", 'SECTION I. Belgium.'],
+        ['SECTION 1. German', 'SECTION I. German'],
+        // Part XI's heading alone is typed in title case: set in capitals as the others are, the builder gives it their
+        // sentence case ("Aerial navigation", with `lower` below); the heading's words are unchanged.
+        ['PART XI. Aerial Navigation.', 'PART XI. AERIAL NAVIGATION.'],
+        ["\n\n[41]\n\n", "\n\n"],
+        ["Lloyd George.\n    (L. S.) Ismael Montes.\n    (L. S.) Calogeras.\n    (L. S.)\n    (L. S.) Rodrigo Octavio.\n    (L. S.)\n    (L. S.)\n\n", "Lloyd George.\n"],
+        ["(L. S.) Emile Vandervelde.\n", "(L. S.) Emile Vandervelde.\n    (L. S.) Ismael Montes.\n    (L. S.) Calogeras.\n    (L. S.)\n    (L. S.) Rodrigo Octavio.\n    (L. S.)\n    (L. S.)\n"],
+      ],
+      opens: /^PART [IVX]+\b/,
+      front: { title: 'The Powers and their plenipotentiaries', pieces: [] },
+      chapter: { heading: /^PART ([IVX]+)\.? (.+)$/, title: 'line', label: 'Part', count: 15 },
+      tables: 'gaps',
+      lower: ['clauses', 'navigation'], // Part XI is "Aerial navigation", in the sentence case of the others
+      proper: ['League', 'Nations', 'Germany', 'German', 'Europe'],
+    },
+    // Tagging decisions (see the Prince's for the form).
+    decisions: {
+      // Names this book keeps to itself, since other books on the shelf hold them as their own too (the casts’ local names,
+      // 18 December 2026): each is given back to its entity here.
+      'New York': 'Q60', Klotz: 'Q179586', Schleswig: 'Q26167', 'Lloyd George': 'Q134982', Luxemburg: 'Q32',
+      ...untag(...LIBERTY_IDIOMS, 'paper', 'States', 'Republic'),
+      // The states of 1919 by the items of their day, where the lake's exact names would give the present-day state (as
+      // the Economic Consequences of the Peace sends them): Japan the Empire, Great Britain the United Kingdom of 1801 to
+      // 1922, India the British Raj, Turkey the Ottoman Empire, France the Third Republic, Poland the Second Republic,
+      // Hungary the kingdom, Bulgaria, Greece, Serbia and Roumania their kingdoms, Egypt the Sultanate under the protectorate,
+      // Morocco the French protectorate, Persia Qajar Iran, South Africa the Union; Washington and Rome the capitals.
+      Japan: 'Q188712', 'Great Britain': 'Q174193', India: 'Q129286', Turkey: 'Q12560', Poland: 'Q207272', France: 'Q70802', 'French Republic': 'Q70802',
+      Hungary: 'Q171150', Bulgaria: 'Q147909', Greece: 'Q209065', Serbia: 'Q241748', Egypt: 'Q370173', Morocco: 'Q907234', Roumania: 'Q203493',
+      Persia: 'Q63158027', 'South Africa': 'Q193619', Washington: 'Q61', Rome: 'Q220',
+      // Austria the First Republic of 1919, as the treaty sees the state it binds Germany to respect (Section VI of Part
+      // III, the lists of Germany's former allies), but Austria-Hungary where an article speaks of the frontier of 1914
+      // or the old boundary (c02-p15, c03-p329, c03-p334), and no link where an article reaches back to the treaties and
+      // grants Germany made with "Austria" since 1 August 1914, the monarchy then and the republic after (c10-p127,
+      // c10-p129); the Upper Austria of the frontier of 1914 is the crown land, left whole. China the Republic of 1912,
+      // but the Qing empire of the treaty of 6 March 1898 (c04-p107) and of the instruments carried away in 1900–1901
+      // (c04-p36). Russia is the country, as the Economic Consequences of the Peace gives it, but
+      // the Russian Empire where an article speaks of 1914 or of its old frontier, and Germany of August 1914 the Empire.
+      Austria: 'Q518101', ...at('Austria', 'Q28513', 'c02-p15#1', 'c03-p329', 'c03-p334'), ...at('Austria', null, 'c10-p127', 'c10-p129'),
+      ...untag('Upper Austria'), China: 'Q13426199', ...at('China', 'Q8733', 'c04-p36#2', 'c04-p107'),
+      ...at('Russia', 'Q34266', 'c00-p10', 'c02-p59', 'c02-p60', 'c02-p62', 'c03-p322', 'c03-p334', 'c03-p435', 'c10-p132#2', 'c10-p134#2'),
+      ...at('Germany', 'Q43287', 'c00-p10'),
+      // Salvador is the given name of Salvador Chamorro, Nicaragua's plenipotentiary, not El Salvador.
+      ...at('Salvador', null, 'c00-p57', 'c15-v50'),
+      // The treaty's ideas (17 December 2026), each by the Wikidata item whose label and description were read that day:
+      // reparation is war reparations (Q194181, "compensation payments made after a war by the vanquished to the
+      // victors"), but not the Covenant's reparation for a breach of an international obligation (c01-p56) nor the
+      // Reparation Commission broken over a line (c08-p123); the plebiscite is the referendum (Q43109, whose alias it
+      // is); arbitration (Q207946), but not the names of two courts (c04-p74, c10-p189); the protectorate (Q164142) only
+      // where it is no named one (c10-p154); the League of Nations mandate (Q426759) in Article 22, not the Danube
+      // Commission's mandate of 1856; the customs tariff (Q52389, "tax on the import and export of goods"), not the
+      // railway and port tariffs; most favoured nation (Q827518); colonies in general (Q133156), not the Secretary of
+      // State for the Colonies; and the neutrality of Luxembourg (Q9049677).
+      reparation: 'Q194181', reparations: 'Q194181', ...at('reparation', null, 'c01-p56'), ...at('Reparation', null, 'c08-p123'),
+      plebiscite: 'Q43109', arbitration: 'Q207946', ...at('Arbitration', null, 'c04-p74', 'c10-p189'),
+      ...at('Protectorate', 'Q164142', 'c10-p154'), ...at('Protectorate', null, 'c04-p65', 'c04-p82', 'c08-p192'),
+      ...at('mandate', 'Q426759', 'c01-p94', 'c01-p98'), ...at('mandates', 'Q426759', 'c01-p100'),
+      ...at('tariff', 'Q52389', 'c04-p29', 'c10-p73'), ...at('tariffs', 'Q52389', 'c10-p71#1', 'c10-p71#2'),
+      'most favoured nation': 'Q827518', colonies: 'Q133156', Colony: 'Q133156', ...at('Colonies', null, 'c00-v15'),
+      ...at('neutrality', 'Q9049677', 'c03-p31'),
+      // East Prussia is the province (the Master Index's Q103801), not the whole of Prussia its last word would take; West
+      // Prussia has no entry, so it is left untagged rather than given to Prussia (the second sample, 17 December 2026).
+      'East Prussia': 'Q103801', 'West Prussia': null,
+      // The plenipotentiaries' names as the preamble and the signatures give them, which Wikidata does not give them (the
+      // cast's local names, 17 December 2026: each item's label, description and dates read, the office in the cast's note).
+      Bustamente: 'Q436585', 'Highness Prince Charoon': 'Q6581535', 'Venisélos': 'Q205545', 'Eleftherios Veniselos': 'Q205545',
+      Crespi: 'Q2286799', Sonnino: 'Q320922', Makino: 'Q920993', 'Baron Makino': 'Q920993', Chinda: 'Q723859', 'Viscount Chinda': 'Q723859',
+      Milner: 'Q356361', 'Right Honourable Viscount Milner': 'Q356361', Barnes: 'Q746232', 'Right Honourable George Nicoll Barnes': 'Q746232',
+      Doherty: 'Q2959485', 'Honourable Charles Joseph Doherty': 'Q2959485', 'Honourable Arthur Lewis Sifton': 'Q363738',
+      Hughes: 'Q152666', 'Right Honourable William Morris Hughes': 'Q152666', Massey: 'Q923806',
+      'Right Honourable William Ferguson Massey': 'Q923806', Montagu: 'Q332572', 'Right Honourable Edwin Samuel Montague': 'Q332572',
+      Coanda: 'Q515187', Bonilla: 'Q433531', 'Lieutenant-General the Right Honourable Jan Christian Smuts': 'Q214321',
+      Heuvel: 'Q142627', 'Den Heuvel': 'Q142627', 'Honourable Charles Dunbar Burgess King': 'Q730622', 'Affonso Costa': 'Q383401',
+      'Affonso Augusto da Costa': 'Q383401',
+      // The territory of the Saar Basin that Section IV sets up (Q170361, founded 1920) and Hankow, the city (Q1208250): fed by
+      // the cast, held back by the era rule as their items are dated after 1919.
+      'Saar Basin': 'Q170361', Hankow: 'Q1208250',
+      // Two names the lake already gives their entities, which the cast does not feed again (its overrides say why).
+      Strasburg: 'Q6602', Smuts: 'Q214321',
+      // The Maharaja of Bikaner under his whole style, as the other plenipotentiaries are; Prussian Moresnet, the Prussian
+      // part, which is not Neutral Moresnet ("Moresnet" alone there was a wrong link); and words that are no name of
+      // their own: a style, a museum and a king left unnamed, a general act and a convention the lake has no entry for
+      // (18 December 2026).
+      'Right Honourable': null, ...at('Major-General His Highness Maharaja Sir Ganga Singh Bahadur', 'Q5521008', 'c00-v25'),
+      ...at('Prussian Moresnet', null, 'c03-p07'), ...at('Museum', null, 'c08-p197', 'c08-p198'), ...at('General Act', null, 'c04-p21#1', 'c04-p21#2'),
+      ...at('His Majesty the King', null, 'c08-p191'), ...at('Protection of Industrial Property', null, 'c10-p380'),
+      // The treaty's own bodies and sides: the Allied and Associated Powers (the Principal ones among them), the League and
+      // its Covenant, the Armistice of 11 November 1918, the Free City of Danzig that Part III sets up.
+      'Allied and Associated Powers': 'Q215669', 'Principal Allied and Associated Powers': 'Q215669', League: 'Q38130',
+      Covenant: 'Q1769635', Armistice: 'Q253224', 'Free City of Danzig': 'Q216173', 'German Government': 'Q41304',
+      // Book-only names the cast proposes (bibliotheca/data/cast/treaty-of-versailles.json).
+      Siam: 'Q869', Holland: 'Q55', Bell: 'Q458248', Constanza: 'Q79808',
+      // The ships Article 185 and the naval clauses list by name, not the places they are named after; the former Kingdom of
+      // Poland, Congress Poland; Hanover, the city of a wireless station, which the lake has only as the old kingdom.
+      ...at('Helgoland', null, 'c05-v129'), ...at('Posen', null, 'c05-v129'), ...at('Stettin', null, 'c05-v131'), ...at('Danzig', null, 'c05-v131'),
+      ...at('Berlin', null, 'c05-v138'), ...at('Dania', null, 'c05-v140'), ...at('Schleswig', null, 'c05-v140'),
+      'Kingdom of Poland': 'Q221457', ...untag('Hanover', 'liberty'), 'European Commission': 'Q1377293', // of the Danube
+      // The Pas de Calais of the coal mines is the department; the Memel of Article 28 is the river (the Niemen).
+      'Pas de Calais': 'Q12689', ...at('Memel', 'Q5622', 'c02-p62'),
+      // The treaty's longer names for states, rivers and bodies the lake knows by others; the governments by their states.
+      'Czecho-Slovak State': 'Q33946', 'Serb-Croat-Slovene State': 'Q15102440', 'Grand Duchy of Luxemburg': 'Q32',
+      'Sherifian Empire': 'Q907234', 'Central Rhine Commission': 'Q190650', 'Nogat River': 'Q980095', 'Russstrom-Memel-Niemen': 'Q5622',
+      'French Government': 'Q70802', 'Polish Government': 'Q207272', 'Belgian Government': 'Q31', 'Danish Government': 'Q35',
+      'Egyptian Government': 'Q370173', 'Turkish Government': 'Q12560', 'Siamese Government': 'Q869',
+      // Names the cast feeds as the book's own (local in bibliotheca/data/cast/treaty-of-versailles.json).
+      'Opium Convention': 'Q751398', 'Abdul Hadi Aouni': 'Q2874705', 'Rustem Haidar': 'Q22948760', 'Rustem Haïdar': 'Q22948760',
+      'Council of the Administration of the Ottoman Public Debt': 'Q358779',
+      // The Roumanian plenipotentiary by his whole name, initials and all (the cast's "Ion I" would cut it at the first).
+      'Ion I. C. Bratiano': 'Q462175',
+      // The Final Protocol of Peking, 7 September 1901 (the Boxer Protocol), at its two places in the section on China.
+      ...at('final Protocol', 'Q672556', 'c04-p26'), ...at('Final Protocol', 'Q672556', 'c04-p34'),
+      // Ideas the Master Index has: international law, and the German customs union.
+      // ("International Law" with capitals stands only in a professor's chair and a society's name, in the preamble.)
+      'international law': 'Q4394526', ...untag('International Law'), Zollverein: 'Q155707',
+    },
+  },
+
+  {
+    // President Wilson's address to Congress on the terms of peace, whole: the Fourteen Points are its middle part.
+    slug: 'fourteen-points-address',
+    title: 'Address to Congress, 8 January 1918 (The Fourteen Points)',
+    author: { name: 'Woodrow Wilson', qid: 'Q34296', born: 1856, died: 1924 },
+    translator: null,
+    work: { qid: 'Q157648', written: 1918, published: 1918 },
+    era: [1914, 1918],
+    gutenberg: 17427,
+    published: 1918,
+    edition: 'President Wilson’s Addresses (New York: Henry Holt and Company)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Woodrow Wilson died on 3 February 1924 (Wikidata Q34296; Wikisource gives the same year), so the term in Ireland and the UK (life '
+        + 'plus 70 years: Copyright and Related Rights Act 2000, s.24; CDPA s.12) ended on 31 December 1994. The text is that of '
+        + 'President Wilson’s Addresses, published in 1918 (copyright by Henry Holt and Company, 1918); its editor’s introduction and notes are '
+        + 'not carried, only the title under which the book prints the address, “The Conditions of Peace” (its editor, George McLean '
+        + 'Harper, died in 1947: Project Gutenberg’s page for the book, read 17 December 2026); and every work published before 1931 is in the public domain in the United States. The Project Gutenberg '
+        + 'licence allows the text to be used freely once its header, footer and licence are removed (gutenberg.org/policy/license.html).',
+      checked: '2026-12-17',
+    },
+    // No position: the site's course does not name Wilson or the address (fe/learning), and no source read for this entry
+    // places the address on the line from left to right.
+    positionNone: 'applies-none',
+    // One address of that book, under the title the book gives it; its line in brackets, "[Address delivered at a joint
+    // session of the two Houses of Congress, January 8, 1918.]", is the editor's and goes. Read against the text of
+    // Harper's "In Our First Year of War" (Project Gutenberg #24668: the same but for seven words and for the five words "in
+    // the months to come", which it leaves out) and Wikisource's. The file writes the print's "coöperation" "cooeperation"
+    // (Gutenberg's own page of the book has the right form).
+    layout: {
+      start: /^THE CONDITIONS OF PEACE$/,
+      fix: [['cooeperation', 'coöperation', 17]],
+      sections: [{ heading: /^THE CONDITIONS OF PEACE$/, n: 1, title: 'The Conditions of Peace' }],
+      chapter: { heading: /^CHAPTER ([IVX]+)\.$/, title: 'next', count: 0 },
+      drop: [/^\[Address delivered at a joint session/],
+      end: /^FORCE TO THE UTMOST$/,
+    },
+    // Tagging decisions (see the Prince's for the form). The address is of 8 January 1918, in the war: Germany is the German
+    // Empire, Austria (with Germany, the Central Empires) Austria-Hungary, and the other states the polities of that day, as the
+    // Economic Consequences of the Peace gives them; Russia stays the country, as there.
+    decisions: {
+      ...untag(...LIBERTY_IDIOMS),
+      Germany: 'Q43287', Austria: 'Q28513', France: 'Q70802', 'Great Britain': 'Q174193', Turkey: 'Q12560', Serbia: 'Q241748',
+      Montenegro: 'Q386496', Rumania: 'Q203493', 'Central Empires': 'Q152283', Balkan: 'Q23522',
+      // "Mr. Lloyd George", the British Prime Minister, a name Wikidata does not give him (the Economic Consequences of
+      // the Peace keeps it local too).
+      'Lloyd George': 'Q134982',
+      // The second point's idea, the freedom of the seas, by the Master Index's entry for it.
+      'freedom of navigation upon the seas': 'Q3566048', 'international law': 'Q4394526',
+      // "the wrong done to France by Prussia in 1871": the Kingdom of Prussia (Q27306, 1701-1918). The first point's
+      // secret covenants and understandings are secret treaties (Q1498487, "treaties between sovereign states hidden from
+      // public knowledge", its alias "secret agreement"); the territorial integrity of the Balkan states, of Turkey's
+      // peoples and of every state (Q526594, the principle of international law). Read in Wikidata 17 December 2026.
+      Prussia: 'Q27306', 'territorial integrity': 'Q526594',
+      ...at('secret covenants', 'Q1498487', 'c01-p06'), ...at('secret understandings', 'Q1498487', 'c01-p06'),
+      // The Reichstag's resolutions "of the ninth of July last" (the cast leaves the whole name unresolved): the words
+      // before "Reichstag", which is tagged, are no name of their own (18 December 2026).
+      ...at('Resolutions of the German', null, 'c01-p03'),
+    },
+  },
 ];
 
 /* The EU term (S0 of the scholar design, 16 November 2026). Copyright in the European Union lasts for the life of the
@@ -8132,6 +8652,9 @@ const DEATH_SOURCES = {
   'John Jay': wdLater('Q310847', 1829, '16 December 2026'),
   'Georges Sorel': wdLater('Q313666', 1922, '16 December 2026'),
   'T. E. Hulme': wdLater('Q2624836', 1917, '16 December 2026'),
+  // The books of 17 December 2026.
+  'Alfred Thayer Mahan': `${wdLater('Q142988', 1914, '17 December 2026')}; Wikisource, Author:Alfred Thayer Mahan, gives the same year, read the same day`,
+  'Woodrow Wilson': `${wdLater('Q34296', 1924, '17 December 2026')}; Wikisource, Author:Thomas Woodrow Wilson, gives the same year, read the same day`,
 };
 // What is missing for an "unconfirmed" book, beyond the bare fact that a death year was not found.
 const EU_MISSING = {
@@ -8142,20 +8665,42 @@ const EU_MISSING = {
     + 'rights.unknown.',
 };
 // A translator of kind "ai" (a book Claude translated, translated.mjs) is never a person: no death year, no term.
+// The makers of an official act (author.role "parties": the Treaty of Versailles) are States, not a person: the term is the
+// act's own, stated in rights.official and checked by officialTerms below.
+const isParties = entry => entry.author?.role === 'parties';
 const people = entry => [
-  entry.author && { ...entry.author, role: 'author' },
+  entry.author && !isParties(entry) && { ...entry.author, role: 'author' },
   entry.translator && entry.translator.kind !== 'ai' && { ...entry.translator, role: 'translator' },
   ...(entry.editors || []).map(e => ({ ...e, role: e.role || 'editor' })),
 ].filter(Boolean);
+/** The terms of an official act, which has no author whose life a term could run from: rights.official lists them, each
+    { where, rule, url, read, ended } (the statute's rule in words, its page, the day it was read, the year whose
+    31 December ended the term). The United Kingdom and Ireland must both be there and every term over; throws otherwise. */
+export function officialTerms(entry, year = new Date().getUTCFullYear()) {
+  const terms = entry.rights?.official || [];
+  for (const t of terms) if (!t.where || !t.rule || !/^https:\/\//.test(t.url || '') || !/^\d{4}-\d{2}-\d{2}$/.test(t.read || '') || !Number.isInteger(t.ended)) throw new Error(`${entry.slug}: a term of rights.official needs where, rule, url, read and ended`);
+  for (const w of ['United Kingdom', 'Ireland']) if (!terms.some(t => t.where === w)) throw new Error(`${entry.slug}: made by its parties, so rights.official must give the term in ${w}`);
+  const open = terms.find(t => t.ended >= year);
+  if (open) throw new Error(`${entry.slug}: the term in ${open.where} runs to 31 December ${open.ended}`);
+  return terms.map(t => ({ ...t }));
+}
 /** The EU finding for a shelf entry, as of `year`: { eu, euBasis }. */
 export function euFinding(entry, year = Number(EU_CHECKED.slice(0, 4))) {
   const all = people(entry);
   const deaths = all.filter(p => Number.isFinite(p.died)).map(p => ({ name: p.name, role: p.role, died: p.died, source: DEATH_SOURCES[p.name] || '' }));
   const missing = all.filter(p => !Number.isFinite(p.died)).map(p => EU_MISSING[p.name] || `${p.name} (${p.role}): death year not found.`);
+  const official = isParties(entry) ? officialTerms(entry, year) : null;
   const clear = !missing.length && deaths.every(d => d.died + 70 < year && d.source);
-  return { eu: clear ? 'pd' : 'unconfirmed', euBasis: { rule: EU_RULE, deaths, ...(missing.length ? { missing } : {}), checked: entry.rights.checked > EU_CHECKED ? entry.rights.checked : EU_CHECKED } };
+  return { eu: clear ? 'pd' : 'unconfirmed', euBasis: { rule: EU_RULE, deaths, ...(official ? { official } : {}), ...(missing.length ? { missing } : {}), checked: entry.rights.checked > EU_CHECKED ? entry.rights.checked : EU_CHECKED } };
 }
 for (const e of SHELF) Object.assign(e.rights, euFinding(e));
+// The ideas the books name (ideas.mjs, 17 December 2026) are shelf decisions too, kept in a file of their own, idea by
+// idea; a book's decisions are its own here and its ideas' there, and the two may not disagree on a string.
+for (const e of SHELF) {
+  const own = e.decisions || {}, ideas = ideaDecisions(e.slug);
+  for (const [k, v] of Object.entries(ideas)) if (k in own && own[k] !== v) throw new Error(`${e.slug}: "${k}" is ${own[k]} in shelf.mjs and ${v} in ideas.mjs`);
+  if (Object.keys(ideas).length) e.decisions = { ...own, ...ideas };
+}
 
 export const shelfEntry = slug => {
   const e = SHELF.find(b => b.slug === slug);
@@ -8179,7 +8724,8 @@ export function checkRights(entry, year = new Date().getUTCFullYear()) {
   const reasons = [];
   // A year BC is negative (Thucydides died in 395 BC: -395); the rule is the same, and says so in the right era.
   const y = n => (n < 0 ? `${-n} BC` : String(n));
-  for (const who of [entry.author, entry.translator, ...(entry.editors || [])].filter(Boolean)) {
+  if (isParties(entry)) for (const t of officialTerms(entry, year)) reasons.push(`${t.where}: an official act's term ended 31 December ${t.ended}`);
+  for (const who of [isParties(entry) ? null : entry.author, entry.translator, ...(entry.editors || [])].filter(Boolean)) {
     const unknown = who.died === null && (r.unknown || []).find(u => u.name === who.name);
     if (unknown) {
       if (!unknown.searched || !/^\d{4}-\d{2}-\d{2}$/.test(unknown.checked || '') || !unknown.decision) throw new Error(`${entry.slug}: the search for ${who.name}'s death date needs what was searched, the day and the decision`);

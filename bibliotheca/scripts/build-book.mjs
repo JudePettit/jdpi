@@ -199,7 +199,8 @@ export const bookText = (entry, raw) => (entry.scan || entry.wikisource ? String
                block with a run of spaces in a fixed-width face, as a table); 'rows': any block with such a gap in
                half its lines or more is a table, however short, even of one row (a text made from a scan, whose
                paragraphs never have a run of spaces: scan-text.mjs sets only a table's cells apart so; Carey's last
-               distribution in Capital and Interest is a table of one row)
+               distribution in Capital and Interest is a table of one row); 'gaps': any block with such a gap in any line (the
+               Treaty of Versailles: a text wikisource.mjs made, whose tables have rows folded over several lines)
      lower, proper  words a title set in sentence case has in lower case, or with a capital, whatever the text's
                usage says (a verb the past-tense text never has: Gibbon's "The Germans Overrun Gaul")
      drop      [regexp]: blocks that are not the book's text and are left out (the Gutenberg's links to pictures of
@@ -402,6 +403,7 @@ export function splitWork(text, layout, stats = { notes: 0, unmarked: [] }) {
   const textParas = c => c.ps.filter(p => p.kind !== 'note' && !p.head);
   const isTable = b => {
     const inner = b.lines.filter(l => /\S {3,}\S/.test(l.trim())).length;
+    if (layout.tables === 'gaps') return inner > 0;
     return layout.tables === 'rows' ? inner > 0 && inner * 2 >= b.lines.length : !!layout.tables && b.lines.length >= 3 && inner * 2 >= b.lines.length;
   };
 

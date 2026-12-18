@@ -1,44 +1,86 @@
-The Positive Theory of Capital: the cast — 385 names the lake does not know, seen at least once (Wikidata: 0 requests, 2639 answers from the cache)
-  resolved 63 into 58 records: 58 auto (fed to the lake), 0 review (fed once a human flips them); 250 unresolved; 72 skipped by the overrides
-  threshold 0.75; 141 overrides; era 1871–1889, names bound to 1889 (1889 for a name only a note uses)
+The Positive Theory of Capital: the cast — 430 names the lake does not know, seen at least once (Wikidata: 0 requests, 862 answers from the cache)
+  resolved 111 into 106 records: 106 auto (fed to the lake), 0 review (fed once a human flips them); 247 unresolved; 72 skipped by the overrides
+  threshold 0.75; 189 overrides; era 1871–1889, names bound to 1889 (1889 for a name only a note uses)
 
-Auto: fed to the lake: 58
+Auto: fed to the lake: 106
   conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.78  Q170924    null                     interest (455)                                  interest — fee paid by a debtor to a creditor for borrowed capital
+  0.76  Q466707    null                     utility (346)                                   utility — concept in economics & game theory: a relative measure of happiness or satisfaction
+  0.76  Q6821213   null                     wage (128)                                      wage — distribution of a security paid by an employer to an employee
+  0.74  Q26911     null                     profit (94)                                     economic profit — concept in economics
+  0.77  Q319622    null                     saving (76)                                     saving — liquidity preference
+  0.77  Q476300    null                     competition (63)                                competition — rivalry where multiple parties strive for a goal which cannot be shared
+  0.74  Q180107    null                     market price (58)                               market price — economic price for which a good or service is offered in the marketplace
+  0.51  Q1671781   null                     productive goods (38)                           capital good — durable good (one that does not quickly wear out) that is used in the production of
+  0.52  Q420062    null                     formation of capital (32)                       capital accumulation — gathering or amassing of objects of value; the increase in wealth through c
+  0.76  Q179179    null                     interest rate (32)                              interest rate — percentage of a sum of money charged for its use
+  0.78  Q166656    null                     supply and demand (24)                          supply and demand — economic model of price determination in microeconomics
+  0.48  Q736562    null                     roundabout way (22)                             Roundaboutness — method of goods production
   0.74  Q90213     person       1838–1927   Kleinwächter (13)                               Friedrich von Kleinwächter — Austrian economist (1838-1927)
+  0.51  Q264259    null                     land rent (13)                                  economic rent — any payment to an owner or factor of production in excess of the costs needed to b
   0.57  Q91166     person       1795–1868   Hermann (12)                                    Friedrich von Hermann — German economist and statistician (1795-1868)
   0.59  Q86922     person       1839–1908   Schönberg (12)                                  Gustav von Schönberg — German economist (1839-1908)
   0.86  Q221303    person       1727–1781   Turgot (12)                                     Anne Robert Jacques Turgot — French economist and statesman (1727–1781)
   0.61  Q58845     person       1835–1917   Wagner (12) + Adolf Wagner                      Adolph Wagner — German economist (1835-1917)
+  0.75  Q484830    null                     barter (10)                                     barter — immediate and direct reciprocal exchange of goods or services without use of money
+  0.74  Q207449    null                     division of labour (10)                         division of labour — separation of tasks in any system (particularly the society) so that particip
+  0.47  Q2575868   null                     value theory (10)                               theory of value — economics
+  0.46  Q7247853   null                     productive labourers (9)                        productive and unproductive labour — concepts used in classical political economy
   0.56  Q12049516  person       1855–1914   Meyer (8)                                       Robert Meyer — Austrian economist, statistic and servant (1855–1914)
+  0.68  Q205884    null                     circulating capital (7)                         Circulating capital — items that exist only to create services or goods
   0.48  Q333300    person       1759–1839   Lauderdale (7)                                  James Maitland, 8th Earl of Lauderdale — British diplomat (1759-1839)
+  0.48  Q842271    null                     marginal utilities (7)                          marginal utility — change in satisfaction resulting from an increase or decrease in consumption of
   0.68  Q3771311   person       1849–1912   Ricca-Salerno (6)                               Giuseppe Ricca Salerno — Italian economist (1849-1912)
   0.83  Q1286      place                    Alps (5) + Alpine                               Alps — major mountain range system in central Europe
   0.55  Q707884    person       1831–1896   Cossa (5)                                       Luigi Cossa — Italian economist (1831–1896)
+  0.48  Q260747    null                     instruments of production (5)                   means of production — reference to physical, non-human inputs used in production to produce wealth
+  0.69  Q3748888   null                     labour power (5)                                labour power — key concept used by Karl Marx in his critique of capitalist political economy
   0.69  Q1388348   person       1789–1864   M’Culloch (5)                                   John Ramsay McCulloch — Scottish economist, author and editor
   0.85  Q490       polity       600 BC–     Milan (5) + Mailand                             Milan — Italian commune and capital city of Lombardy
+  0.53  Q1497178   null                     use-value (5)                                   use value — utility of consuming a good
   0.56  Q957065    person       1793–1879   Carey (4)                                       Henry Charles Carey — American economist and publisher (1793–1879)
+  0.66  Q1113011   null                     fixed capital (4)                               fixed capital — concept in accounting and economics
   0.58  Q114707    person       1857–1934   Mataja (4)                                      Viktor Mataja — Austrian economist, statistic, university educator and servant (1857–1934)
+  0.69  Q6498684   null                     ownership (4)                                   ownership — legal concept; relationship between a legal person and property conferring exclusive c
   0.83  Q12431     place                    Pyrenees (4)                                    Pyrenees — range of mountains in southwest Europe
+  0.52  Q4669923   null                     Abstinence theory (3)                           Abstinence theory of interest
   0.71  Q4186      place                    Harz (3)                                        Harz — low mountain range in northern Germany
   0.61  Q1606691   person       1821–1902   M’Leod (3)                                      Henry Dunning Macleod — British economist (1821-1902)
   0.51  Q104321    person       1835–1910   Neumann (3)                                     Friedrich Julius Neumann — German economist (1835-1910)
+  0.79  Q555911    organisation             private property (3)                            private property — legal designation of the ownership of property by non-governmental legal entiti
   0.49  Q40566172  person       1826–1887   Spitzer (3)                                     Simon Spitzer — (1826-1887)
   0.64  Q1264462   person       1832–1907   Umpfenbach (3)                                  Karl Friedrich Umpfenbach — German economist (1832-1907)
+  0.67  Q157188    null                     usury (3)                                       usury — loans with unfairly high interest rate
   0.73  Q23854140  person       1844–1925   Albert Maria Weiss (2) + Weiss                  Albert Maria Weiss — (1844-1925)
+  0.65  Q8432      null                     civilisation (2)                                civilization — organized cultural society that encounters many communities, on a scale of a nation
   0.49  Q71853     person       1840–1919   Cohn (2)                                        Gustav Cohn — German economist (1840–1919)
+  0.42  Q192068    null                     eclectic (2)                                    eclecticism — conceptual approach
   0.50  Q11605462  work         1874–       Élements d’Économie Politique (2) + Élements d  Elements of Pure Economics — book by Léon Walras
+  0.57  Q5421303   null                     exploitation theory (2)                         exploitation theory
+  0.67  Q168247    null                     famine (2)                                      famine — widespread scarcity of food followed by regional malnutrition, starvation, epidemic, and 
+  0.62  Q282825    null                     iron law of wages (2)                           Iron law of wages — proposed law of Economics
+  0.41  Q584987    null                     labour value theory (2)                         labor theory of value — in economics, the theory that the economic value of a good or service is d
   0.62  Q12376824  person       1835–1892   Mithoff (2)                                     Theodor Mithoff — German economist (1835-1892)
+  0.67  Q43637     null                     monopoly (2)                                    monopoly — market structure with a single firm dominating the market
   0.63  Q1245823   person       1845–1924   Ofner (2)                                       Julius Ofner — Austrian jurist and politician (1845-1924)
+  0.59  Q175490    null                     production costs (2)                            production costs
+  0.62  Q2112141   null                     rate of profit (2)                              Rate of profit — relative profitability of an investment project, a capitalist enterprise or a who
+  0.60  Q11917765  null                     right of property (2)                           right to property — the human right to own property
   0.55  Q159386    organisation             Rothschilds (2)                                 Rothschild family — family descending from Mayer Amschel Rothschild
   0.68  Q62833     person       1838–1917   Schmoller (2)                                   Gustav von Schmoller — German economist (1838–1917)
   0.46  Q3651576   person       1860–1931   Supino (2)                                      Camillo Supino — Italian economist (1860–1931)
+  0.40  Q1935127   null                     value in exchange (2)                           exchange value — attribute of a commodity
   0.65  Q2999      place                    Würzburg (2)                                    Würzburg — city in the region of Franconia, Northern Bavaria, Germany
   0.61  Q828       place                    America (1)                                     Americas — North America and South America taken together as a single continent or landmass
   0.47  Q428255    person       1841–1906   Anton (1)                                       Anton Menger — Austrian jurist and social theorist (1841–1906)
+  0.63  Q179807    null                     asceticism (1)                                  asceticism — lifestyle of frugality and abstinence of various forms, often for spiritual goals
+  0.63  Q152074    null                     bankruptcy (1)                                  bankruptcy — legal process through which people or other entities who cannot repay debts to credit
   0.46  Q3339958   person       1754–1833   Canard (1)                                      Nicolas-François Canard — French mathematician, philosopher and economist
   0.53  Q442240    person       1610–1688   Cange (1)                                       Charles du Fresne, sieur du Cange — French philologist (1610–1688)
+  0.51  Q188462    place                    canonists (1)                                   canon law — ordinances and regulations made by Church leadership for the government of a Christian
   0.60  Q109449    person       1864–1943   Diehl (1)                                       Karl Diehl — German economist (1864–1943)
   0.60  Q3741978   person       1857–1935   Dietzel (1)                                     Heinrich Dietzel — German economist and jurist (1857–1935)
+  0.60  Q863946    null                     Diminishing Returns (1)                         diminishing returns — additional factor of production resulting in smaller increase in output
   0.64  Q123709    place                    Dundee (1)                                      Dundee — city in Scotland, UK
   0.51  Q61664     person       1821–1897   Engel (1)                                       Ernst Engel — German statistician and economist (1821-1896)
   0.83  Q3126      place        1002–       Erlangen (1)                                    Erlangen — city in Bavaria, Germany
@@ -55,29 +97,47 @@ Auto: fed to the lake: 58
   0.73  Q211870    place                    Paisley (1)                                     Paisley — town in Renfrewshire, Scotland, UK
   0.56  Q1247054   person       1835–1908   Professor Edward Caird (1)                      Edward Caird — British philosopher (1835–1908)
   0.51  Q8019024   person       1859–1930   Professor M’Cormick (1)                         William Symington McCormick — Scholar and educational administrator
+  0.62  Q17946     null                     public opinion (1)                              public opinion — aggregate of individual attitudes or beliefs held by the adult population
   0.57  Q2066504   null         1886–       Quarterly Journal of Economics (1)              Quarterly Journal of Economics — academic journal
   0.46  Q1381624   person       1796–1872   Rae (1)                                         John Rae — Canadian economist (1796–1872)
   0.45  Q216111    person       1792–1870   Rau (1)                                         Karl Heinrich Rau — German economist (1792-1870)
   0.44  Q628118    place                    Rüdesheim (1)                                   Rüdesheim am Rhein — town in Rheingau-Taunus-Kreis in Hesse, Germany
   0.73  Q605328    person       1588–1653   Salmasius (1)                                   Claudius Salmasius — French classical scholar, writer and professor in Leiden (1588-1653)
   0.39  Q49464503  person       1802–1839   Schön (1)                                       Johann Schön — (1802-1839)
+  0.65  Q8463      null                     slavery (1)                                     slavery — system under which people are treated as property to be bought and sold, and are forced 
   0.67  Q35802     person       1632–1677   Spinoza (1)                                     Benedictus de Spinoza — Dutch philosopher (1632–1677)
+  0.36  Q1966981   null                     Subjective Value (1)                            Subjective theory of value — Economic theory proposed by Austrian scholar Carl Menger
+  0.38  Q332425    null                     surplus values (1)                              surplus value — central concept in Karl Marx's theory of value and critique of political economy
+  0.40  Q178790    null                     Trade Unions (1)                                labor union — organization of workers with common goals
+  0.57  Q949973    null                     wage labour (1)                                 wage labor — relationship where a worker sells labour to an employer
 
 Review: not fed until a human flips them (overrides): 0
   conf  qid        type         dates       name (mentions) + other forms                  label — description
 
-Book-only names: 28, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+Book-only names: 49, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "productive goods": 'Q1671781', // capital good (in the shelf)
+  "formation of capital": 'Q420062', // capital accumulation (in the shelf)
+  "roundabout way": 'Q736562', // Roundaboutness (in the shelf)
+  "land rent": 'Q264259', // economic rent (in the shelf)
   "Hermann": 'Q91166', // Friedrich von Hermann (in the shelf)
   "Schönberg": 'Q86922', // Gustav von Schönberg (in the shelf)
   "Wagner": 'Q58845', // Adolph Wagner (in the shelf)
+  "value theory": 'Q2575868', // theory of value (in the shelf)
+  "productive labourers": 'Q7247853', // productive and unproductive labour (in the shelf)
   "Meyer": 'Q12049516', // Robert Meyer (in the shelf)
+  "circulating capital": 'Q205884', // Circulating capital (in the shelf)
   "Lauderdale": 'Q333300', // James Maitland, 8th Earl of Lauderdale (in the shelf)
+  "marginal utilities": 'Q842271', // marginal utility (in the shelf)
   "Cossa": 'Q707884', // Luigi Cossa (in the shelf)
+  "instruments of production": 'Q260747', // means of production (in the shelf)
+  "use-value": 'Q1497178', // use value (in the shelf)
   "Carey": 'Q957065', // Henry Charles Carey (in the shelf)
   "Neumann": 'Q104321', // Friedrich Julius Neumann (in the shelf)
   "Spitzer": 'Q40566172', // Simon Spitzer (in the shelf)
   "Weiss": 'Q23854140', // Albert Maria Weiss (in the shelf)
   "Cohn": 'Q71853', // Gustav Cohn (in the shelf)
+  "eclectic": 'Q192068', // eclecticism (in the shelf)
+  "rate of profit": 'Q2112141', // Rate of profit (in the shelf)
   "Supino": 'Q3651576', // Camillo Supino (in the shelf)
   "America": 'Q828', // Americas (in the shelf)
   "Canard": 'Q3339958', // Nicolas-François Canard (in the shelf)
@@ -91,11 +151,20 @@ Book-only names: 28, names the lake does not get as aliases, since they would ta
   "Rae": 'Q1381624', // John Rae (in the shelf)
   "Rau": 'Q216111', // Karl Heinrich Rau (in the shelf)
   "Schön": 'Q49464503', // Johann Schön (in the shelf)
-  None proposed for 4, whose bare form the book uses for others too (the overrides' "shelf": false):
+  None proposed for 13, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "Abstinence theory" (Q4669923 Abstinence theory of interest): the idea, by the book’s words “abstinence theory” (ideas.mjs), 17 December 2026
+    "iron law of wages" (Q282825 Iron law of wages): the idea, by the book’s words “iron law of wages”, “iron law” (ideas.mjs), 17 December 2026
+    "labour value theory" (Q584987 labor theory of value): the idea, by the book’s words “labour value theory”, “labour theory” (ideas.mjs), 17 December 2026
+    "value in exchange" (Q1935127 exchange value): the idea, by the book’s words “value in exchange”, “exchange values”, “exchange value” (ideas.mjs), 17 December 2026
     "Anton" (Q428255 Anton Menger): Anton Menger (1841–1906), the Austrian jurist, “Anton Menger, Das Recht auf den vollen Arbeitsertrag, Stuttgart, 1888” (Book VI, note 6); the reader tags “Menger” there as Carl Menger, so a shelf decision gives the whole “Anton Menger” to him; the given name alone is never tagged; not Vivaldi
     "Cange" (Q442240 Charles du Fresne, sieur du Cange): Charles du Fresne, sieur du Cange (1610–1688), “Glossarium of Dufresne du Cange, quoted by Umpfenbach” (Book I, note 4); a shelf decision tags the whole “Dufresne du Cange”, and the bare word is never tagged; not Cangey
+    "canonists" (Q188462 canon law): the idea, by the book’s words “canonists” (ideas.mjs), 17 December 2026
+    "Diminishing Returns" (Q863946 diminishing returns): the idea, by the book’s words “diminishing returns” (ideas.mjs), 17 December 2026
     "Professor Edward Caird" (Q1247054 Edward Caird): Edward Caird (1835–1908), the philosopher, “Professor Edward Caird, of Glasgow”, whom the translator thanks (Translator’s preface); the lake tags “Edward Caird” by his own label, so the title is not fed
     "Professor M’Cormick" (Q8019024 William Symington McCormick): William Symington McCormick (1859–1930), “Professor M’Cormick, of Dundee”, whom the translator thanks with Caird (Translator’s preface); Wikidata: scholar and educational administrator, his English Wikipedia page the academic who held a chair at Dundee; a shelf decision gives the book’s “M’Cormick” to him
+    "Subjective Value" (Q1966981 Subjective theory of value): the idea, by the book’s words “subjective value” (ideas.mjs), 17 December 2026
+    "surplus values" (Q332425 surplus value): the idea, by the book’s words “surplus values”, “surplus value” (ideas.mjs), 17 December 2026
+    "Trade Unions" (Q178790 labor union): the idea, by the book’s words “trade unions” (ideas.mjs), 17 December 2026
 
 Skipped by the overrides: 72
   "Grundlegung" (19) → Q42190617 Grundlegung einer deutschen Sprachkunst: the first word of three books’ titles, Wagner’s Grundlegung der politischen Ökonomie, Cohn’s Grundlegung der Nationalökonomie and Sax’s Grundlegung der theoretischen Staatswirthschaft, cited by the bare word; a title is tagged only whole
@@ -171,7 +240,7 @@ Skipped by the overrides: 72
   "Weisheit" (1) → Q202135 Book of Wisdom: German, wisdom
   "Zusammenhang" (1) → Q578170 contiguous United States: German, connection, in Schmoller’s title
 
-Unresolved: 250
+Unresolved: 247
   "Jahrbücher" (22): no candidate fits: Q13554324 Jahrbücher der Gewächskunde (undated and little known (3 sitelinks): a namesake)
         c01-p11: …o the Theory of Capital appeared in Conrad’s [Jahrbücher] (vol. xvii. part ii.) I very much regret tha…
   "Handbuch" (14): no candidate fits: Q14823899 Handbuch der Systematischen Botanik (dated 1935, after 1889); Q74631752 Handbuch Quantitative Methoden (dated 1996, after 1889)
@@ -414,8 +483,6 @@ Unresolved: 250
         c501-n02: …. 178, 313). A little before these G. Gross ([Die Zeit] in der Volkswirthschaft, in the Zeitschrift …
   "Difficulty of Attainment" (1): Wikidata has no item of that name
         c306-n02: … of the value of goods, and would substitute [Difficulty of Attainment] in its place (ibid. p. 425, and particularly…
-  "Diminishing Returns" (1): no candidate fits: Q20266631 Diminishing Returns (first dated 1973, after 1889)
-        c704-n30: …rest. On the contrary, the well-known law of [Diminishing Returns], according to which (in the absence of techn…
   "Durable Goods" (1): no candidate is a person, place, polity, battle, war, organisation or work
         c00-p23: …on: this is the case of income obtained from [Durable Goods], usually called Hire or Lease, and, in one c…
   "Eating" (1): no candidate is a person, place, polity, battle, war, organisation or work
@@ -604,8 +671,6 @@ Unresolved: 250
         c105-n37: …rem Zusammenhang mit den Grundprincipien der [Steuerlehre], Tübinger Zeitschrift, 1863, p. 24); Knies, …
   "Stundung" (1): no candidate is a person, place, polity, battle, war, organisation or work
         c502-n03: …ees in the case of poor students in Germany ([Stundung]) is found to be a relief not much inferior t…
-  "Subjective Value" (1): no candidate is a person, place, polity, battle, war, organisation or work
-        c301-p09: …f interpreting, on the one hand, the laws of [Subjective Value], and, on the other, the laws of Objective Ex…
   "Subsistence Fund S" (1): Wikidata has no item of that name
         c800-p01: …and that in a finished state. If we call the [Subsistence Fund S], and the year’s Want Y, then, in this case, …
   "Sunday" (1): no candidate fits: Q2366171 Sunday (first dated 1987, after 1889); Q131457038 Sunday (undated and little known (3 sitelinks): a namesake); Q15935273 Sunday (undated and little known (1 sitelinks): a namesake)
@@ -624,8 +689,6 @@ Unresolved: 250
         c01-p11: …press when Carl Menger’s Contribution to the [Theory of Capital] appeared in Conrad’s Jahrbücher (vol. xvii. …
   "Theory of Value" (1): no candidate is a person, place, polity, battle, war, organisation or work
         c00-p35: …to the compass of my own Introduction to the [Theory of Value], and all I can hope to do here is, perhaps, …
-  "Trade Unions" (1): no candidate fits: Q17027246 trade unions in the Netherlands (undated and little known (5 sitelinks): a namesake); Q139772424 Trade Unions and Politics (undated and little known (0 sitelinks): a namesake); Q139773553 Trade Unions and the Coming of Democracy in Africa (undated and little known (0 sitelinks): a namesake)
-        c00-p27: …forces which work steadily on the other. The [Trade Unions] give the labourers a certain power of waitin…
   "Uncounted" (1): no candidate is a person, place, polity, battle, war, organisation or work
         c202-p04: … its enormous importance for the human race. [Uncounted] and countless again are the molecular, elect…
   "Unsuspicious" (1): Wikidata has no item of that name

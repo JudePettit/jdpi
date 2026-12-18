@@ -1,14 +1,56 @@
-The Wealth of Nations, Volume II: the cast — 478 names the lake does not know, seen at least once (Wikidata: 0 requests, 4058 answers from the cache)
-  resolved 250 into 245 records: 245 auto (fed to the lake), 0 review (fed once a human flips them); 147 unresolved; 81 skipped by the overrides
-  threshold 0.75; 339 overrides; era 1763–1776, names bound to 1776 (1776 for a name only a note uses)
+The Wealth of Nations, Volume II: the cast — 552 names the lake does not know, seen at least once (Wikidata: 1 requests, 3 answers from the cache)
+  resolved 325 into 320 records: 320 auto (fed to the lake), 0 review (fed once a human flips them); 146 unresolved; 81 skipped by the overrides
+  threshold 0.75; 414 overrides; era 1763–1776, names bound to 1776 (1776 for a name only a note uses)
 
-Auto: fed to the lake: 245
+Auto: fed to the lake: 320
   conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.78  Q170924    null                     interest (290)                                  interest — fee paid by a debtor to a creditor for borrowed capital
+  0.78  Q43637     null                     monopoly (159)                                  monopoly — market structure with a single firm dominating the market
+  0.49  Q442593    null                     bounty (141)                                    export subsidy — export concept
+  0.54  Q193219    null                     tonnage bounty (79)                             subsidy — financial support to an economic sector
+  0.73  Q6821213   null                     wages (76)                                      wage — distribution of a security paid by an employer to an employee
+  0.77  Q476300    null                     competition (67)                                competition — rivalry where multiple parties strive for a goal which cannot be shared
+  0.77  Q159579    null                     excise (61)                                     excise — goods tax levied at the moment of manufacture rather than sale
+  0.76  Q8161      null                     taxation (43)                                   tax — mandatory financial charge or other type of levy imposed on a taxpayer (an individual or leg
+  0.75  Q1365383   null                     standing army (41)                              standing army — permanent, often professional, army
+  0.76  Q153936    null                     militia (39)                                    militia — generally refers to an army or other fighting force that is composed of non-professional
+  0.92  Q7270      polity                   republic (34)                                   republic — form of government where the head of state is elected
+  0.78  Q184840    null                     smuggling (32)                                  smuggling — illegal transportation of goods or people
+  0.52  Q478641    null                     seignorage (30)                                 seigniorage — profit from minting money
+  0.77  Q192796    null                     balance of trade (29)                           balance of trade — difference between the monetary value of exports and imports
+  0.80  Q7755      null                     constitution (27)                               constitution — set of fundamental principles or established precedents according to which a state 
+  0.55  Q26911     null                     profits of stock (26)                           economic profit — concept in economics
+  0.73  Q2112141   null                     rate of profit (20)                             Rate of profit — relative profitability of an investment project, a capitalist enterprise or a who
+  0.64  Q318785    polity                   act of navigation (19)                          Navigation Acts — legislative act of England on the docking of foreign shipping
+  0.74  Q773009    null                     equality (19)                                   equality — principle of equal treatment of individuals in terms of rights and obligations, taking 
+  0.73  Q3024789   null                     public debt (19)                                government debt — total financial liabilities of a government sector, accumulated through borrowin
+  0.69  Q7524588   null                     sinking fund (18)                               sinking fund — fund established by an economic entity by setting aside revenue over a period of ti
+  0.77  Q134161    null                     joint-stock company (17)                        joint-stock company — business entity which is owned by shareholders
+  0.75  Q10953913  null                     luxury (15)                                     luxury — behavior, expenses or equipment that far exceed the average standard of living of a socie
+  0.77  Q168247    null                     famine (14)                                     famine — widespread scarcity of food followed by regional malnutrition, starvation, epidemic, and 
+  0.65  Q2325038   null                     established church (13)                         state church — organizational body within a Christian denomination which is given official status 
+  0.76  Q152074    null                     bankruptcy (12)                                 bankruptcy — legal process through which people or other entities who cannot repay debts to credit
+  0.61  Q37739     null                     feudal (12)                                     feudalism — combination of legal and military customs and form of government in medieval Europe
   0.87  Q7322      person       1450–1506   Columbus (11)                                   Christopher Columbus — Italian navigator, explorer, and colonist (1451–1506)
+  0.49  Q1935127   null                     exchangeable value (11)                         exchange value — attribute of a commodity
+  0.51  Q179179    null                     rate of interest (11)                           interest rate — percentage of a sum of money charged for its use
+  0.48  Q2251551   null                     effectual demand (10)                           effective demand — demand in a constrained marketplace
+  0.69  Q264259    null                     ground-rent (10)                                economic rent — any payment to an owner or factor of production in excess of the costs needed to b
+  0.71  Q180107    null                     market price (10)                               market price — economic price for which a good or service is offered in the marketplace
+  0.87  Q134737    polity                   nobility (9)                                    nobility — official privileged social class
   0.84  Q36456     person       247 BC–183 BC Annibal (8)                                     Hannibal — Carthaginian general (247–183/181 BC)
+  0.46  Q2251325   null                     bills of exchange (8)                           bill of exchange — written order signed by one party instructing another to pay a set sum of money
+  0.46  Q11105360  null                     instrument of commerce (8)                      medium of exchange — intermediary used in trade to avoid the inconveniences of a pure barter syste
   0.43  Q1210696   null         1711–1853   South Sea (8) + South-sea                       South Sea Company — British joint-stock company founded in 1711
+  0.75  Q133182    null                     superstition (8)                                superstition — belief in irrational supernatural causality
+  0.86  Q123432    polity                   aristocracy (7)                                 aristocracy — form of government in which power is in the hands of a small, privileged, ruling cla
+  0.70  Q47433     null                     paper money (7)                                 banknote — form of physical currency made of paper or polymer
+  0.76  Q8463      null                     slavery (7)                                     slavery — system under which people are treated as property to be bought and sold, and are forced 
   0.60  Q119702    person       1665–1714   Anne (6)                                        Anne of Great Britain — Queen of Great Britain and Ireland from 1702 to 1714 (1665–1714)
+  0.71  Q207449    null                     division of labour (6)                          division of labour — separation of tasks in any system (particularly the society) so that particip
   0.68  Q4120832   place        1255–1945   Koningsberg (6)                                 Königsberg — historic capital of East Prussia, since 1945 Russian territory
+  0.74  Q34178     null                     theology (6)                                    theology — study of the nature of deities and religious beliefs
+  0.67  Q20773771  null                     apprenticeship (5)                              apprenticeship — learning through work that leads to a credential that is recognized by a relevant
   0.80  Q1136198   place                    Cape Finisterre (5)                             Cape Finisterre — Cabo Fisterra in Coruña, northwest of the Iberian Peninsula
   0.52  Q5619170   person       1679–1749   Decker (5)                                      Sir Matthew Decker, 1st Baronet — British businessman and politician (1679-1749)
   0.87  Q1352      polity       1639–       Madras (5)                                      Chennai — city and state capital of Tamil Nadu, India
@@ -20,24 +62,35 @@ Auto: fed to the lake: 245
   0.57  Q188971    person       1619–1683   Colbert (4)                                     Jean-Baptiste Colbert — French statesman (1619–1683)
   0.38  Q76039     null         1670–2025   Hudson (4)                                      Hudson's Bay Company — Canadian retail business group, former fur trading business
   0.57  Q130812    person       1662–1694   Mary (4)                                        Mary II of England — Queen of England, Scotland, and Ireland from 1689 to 1694 (1662-1694)
+  0.81  Q555911    organisation             private property (4)                            private property — legal designation of the ownership of property by non-governmental legal entiti
+  0.42  Q576645    null         1653–       tontines (4)                                    tontine — form of investment in which shares devolve to remaining participants upon a participant'
   0.52  Q1017      place                    Aix-la-Chapelle (3)                             Aachen — city in North Rhine-Westphalia, Germany
   0.67  Q97        null                     Atlantic (3)                                    Atlantic Ocean — ocean between Europe, Africa and the Americas
   0.67  Q2429397   polity       814 BC–146 BC Carthage (3)                                    Ancient Carthage — Phoenician city-state and empire
+  0.71  Q8432      null                     civilization (3)                                civilization — organized cultural society that encounters many communities, on a scale of a nation
   0.66  Q44279     person       1599–1658   Cromwell (3) + Protector                        Oliver Cromwell — English military and political leader (1599–1658)
   0.78  Q52947     person       1496–1560   Gustavus Vasa (3)                               Gustav I of Sweden — King of Sweden from 1523 to 1560
+  0.69  Q200303    null                     inheritance (3)                                 inheritance — practice of passing on property, position, or office upon the death, resignation, or
   0.48  Q30188     place                    Madeira (3)                                     Madeira Island — island of Portugal
   0.62  Q2079909   place        1691–1783   Massachusetts Bay (3)                           Province of Massachusetts Bay — former colony in North America, part of Great Britain
+  0.70  Q35277     null                     metaphysics (3)                                 metaphysics — branch of philosophy dealing with the nature, structure, components and fundamental 
   0.72  Q52636     place                    Minorca (3)                                     Menorca — island in Spain
+  0.63  Q12352799  null                     monopoly price (3)                              monopoly price — aspect of monopolistic markets
+  0.68  Q269323    null                     natural philosophy (3)                          natural philosophy — ancient philosophical study of nature and physical universe that was dominant
   0.56  Q98931415  null         1713–1867   Nova Scotia (3)                                 Nova Scotia — British former colony
   0.32  Q917078    null         1606–1624   Plymouth (3)                                    Plymouth Company — division of the Virginia Company
   0.83  Q131169    person       200 BC–120 BC Polybius (3)                                    Polybius — Ancient Greek historian and politician of the 2nd century BC
   0.63  Q13575     person       1694–1774   Quesnai (3) + Qttesnai                          François Quesnay — French economist (1694–1774)
   0.81  Q81720     place                    Silesia (3)                                     Silesia — region of Central Europe now located mostly in Poland, with small parts in the Czech Rep
+  0.45  Q52389     null                     tariff of 1667 (3)                              tariff — tax on the import and export of goods
+  0.68  Q184664    null                     tithe (3)                                       tithe — tax of about 10% paid, in kind or in cash, to a civil or religious institution, known sinc
+  0.67  Q22082330  null                     tyranny (3)                                     tyranny — behavior of an absolute ruler who is unrestrained by law, or one who has usurped a legit
   0.68  Q803       place                    Utrecht (3)                                     Utrecht — municipality in the Netherlands and capital city of the province of Utrecht
   0.91  Q72        place        200–        Zurich (3)                                      Zurich — most populous city in Switzerland and capital of the canton of Zurich
   0.65  Q316390    place                    Antigua (2)                                     Antigua — island in Antigua and Barbuda
   0.56  Q5363289   place                    Bahama (2) + Lucyan                             Lucayan Archipelago — archipelago in the Northwestern West Indies
   0.60  Q741900    person       1719–1789   Barretti (2)                                    Giuseppe Marc'Antonio Baretti — Italian-born English literary critic and author
+  0.66  Q484830    null                     barter (2)                                      barter — immediate and direct reciprocal exchange of goods or services without use of money
   0.77  Q214248    place        1617–       Benguela (2)                                    Benguela — city in Angola
   0.88  Q23154     polity       1155–       Bristol (2)                                     Bristol — city in South West England, United Kingdom
   0.65  Q242839    null                     Campus Martius (2)                              Campus Martius — public proving ground in ancient Rome and the district of ancient, medieval, and 
@@ -46,6 +99,7 @@ Auto: fed to the lake: 245
   0.47  Q204989    polity                   Christopher (2)                                 Saint Kitts — island in Saint Kitts and Nevis
   0.54  Q796583    polity       1395–1914   Congo (2)                                       Kingdom of Kongo — former African kingdom located in west central Africa
   0.44  Q951500    null         1636–1776   Connecticut (2)                                 Connecticut Colony — former colony in North America, part of Great Britain
+  0.66  Q179352    null                     despotism (2)                                   despotism — form of government
   0.83  Q26204     person       60 BC–7 BC  Dionysius of Halicarnassus (2)                  Dionysius of Halicarnassus — 1st-century BC Greek historian and teacher
   0.78  Q159766    organisation 1602–1799   Dutch East India (2)                            Dutch East India Company — 1602–1799 Dutch trading company
   0.27  Q4532868   null                     Eastland (2)                                    Eastland Company — English crown-chartered company, founded in 1579
@@ -58,6 +112,7 @@ Auto: fed to the lake: 245
   0.85  Q206221    place        1271–1790   Languedoc (2)                                   Languedoc — historical province of France
   0.84  Q6761      place        1577–       Leghorn (2)                                     Livorno — city in Tuscany, Central Italy
   0.89  Q24826     place        1207–       Liverpool (2)                                   Liverpool — city in Merseyside, England, United Kingdom
+  0.69  Q8078      null                     logic (2)                                       logic — study of correct reasoning
   0.54  Q23482     place        600 BC–     Marseilles (2)                                  Marseille — French commune
   0.48  Q153529    polity       1395–1797   Milanese (2)                                    Duchy of Milan — former duchy in Italy (1395–1447; 1450–1796)
   0.68  Q172593    place                    Montauban (2)                                   Montauban — commune in Tarn-et-Garonne, France
@@ -66,12 +121,19 @@ Auto: fed to the lake: 245
   0.47  Q165040    polity       1545–1859   Parma (2)                                       Duchy of Parma and Piacenza — former Italian state (1545–1802; 1814–1859)
   0.52  Q244766    person       1694–1754   Pelham (2)                                      Henry Pelham — Prime Minister of Great Britain; (1695-1754)
   0.36  Q2745556   null         1534–1821   Pernambucco (2)                                 Pernambuco Captaincy — captaincy of Brazil
+  0.65  Q851824    null                     persecution (2)                                 persecution — systematic mistreatment of an individual or group by another individual or group
+  0.44  Q45393     null                     pirates (2)                                     sea piracy — act of robbery or criminality at sea
   0.88  Q2900      place        1534–       Quito (2)                                       Quito — capital of Ecuador
   0.44  Q2335224   null         1663–1776   Rhode Island (2)                                Colony of Rhode Island and Plantations — former colony in North America, part of Great Britain
+  0.42  Q250843    null                     right of primogeniture (2)                      primogeniture — type of inheritance or succession in which the first-born qualifying child inherit
+  0.78  Q162314    place                    Roman law (2)                                   Roman law — legal system of ancient Rome and later the Roman and Byzantine Empire
   0.79  Q133337    person       638 BC–558 BC Solon (2)                                       Solon — Athenian legislator
   0.66  Q2513167   place        1712–1776   South Carolina (2)                              Province of South Carolina — former British province in North America
+  0.64  Q2472954   null                     stamp duty (2)                                  stamp duty — tax levied on property purchases or documents
+  0.59  Q760113    null                     sumptuary laws (2)                              sumptuary law — law intended to control consumption, particulary such a law regulating apparel and
   0.48  Q7646305   null         1667–1954   Surinam (2)                                     Surinam — Dutch plantation colony in the Guianas
   0.61  Q214069    place        1315–1798   Underwald (2)                                   Unterwalden — geographic region and former canton of Switzerland
+  0.67  Q131156    null                     Utopia (2)                                      utopia — community or society possessing highly desirable or perfect qualities
   0.64  Q7328      person       1469–1524   Vasco de Gamo (2)                               Vasco da Gama — Portuguese explorer (c. 1460s – 1524)
   0.76  Q677935    place                    Veii (2)                                        Veii — Etruscan city
   0.61  Q189144    person       1552–1618   Waiter Raleigh (2)                              Walter Raleigh — English statesman, soldier and writer (1552–1618)
@@ -84,12 +146,14 @@ Auto: fed to the lake: 245
   0.82  Q43423     person       620 BC–564 BC Aesop (1)                                       Aesop — ancient Greek storyteller (619 BC–563 BC)
   0.81  Q128176    person                   Agamemnon (1)                                   Agamemnon — son of Atreus in Greek mythology
   0.73  Q6625      place                    Agen (1)                                        Agen — commune in Lot-et-Garonne, France
+  0.55  Q341744    null                     agrarian law (1)                                agrarian law — ancient Roman land laws
   0.77  Q13678     polity       580 BC–     Agrigentum (1)                                  Agrigento — Italian comune in Sicily
   0.60  Q47465     place                    Aix (1)                                         Aix-en-Provence — French commune in Bouches-du-Rhône, Provence-Alpes-Côte d'Azur
   0.74  Q8409      person       356 BC–323 BC Alexander (1)                                   Alexander the Great — king of Macedonia and conqueror of Achaemenid Persia (356–323 BC)
   0.48  Q207668    person       1475–1538   Almagro (1)                                     Diego de Almagro — Spanish conquistador
   0.84  Q1142      place        –2015       Alsace (1)                                      Alsace — territorial community and former administrative region of France
   0.56  Q185101    person       275 BC–228 BC Amilcar (1)                                     Hamilcar Barca — Carthaginian general (c. 275 – 228 BC)
+  0.63  Q31895     null                     anarchy (1)                                     anarchy — society without a publicly enforced government or violently enforced political authority
   0.61  Q435816    person       1667–1735   Arbuthnot (1)                                   John Arbuthnot — Scottish physician, satirist and polymath in London (1667-1735)
   0.57  Q204920    polity       1137–1715   Arragon (1)                                     Crown of Aragon — composite monarchy which existed between 1137–1715
   0.36  Q730037    null                     Assiento Contract (1)                           Asiento — Spanish license for monopoly
@@ -124,7 +188,10 @@ Auto: fed to the lake: 245
   0.71  Q52934     person       1682–1718   Charles XII (1)                                 Carl XII of Sweden — The fifth and last emperor of Sweden (1697–1718)
   0.57  Q1379099   person       1682–1761   Charlevoix (1)                                  Pierre François Xavier de Charlevoix — French Jesuit priest and historian
   0.51  Q208663    person       1708–1778   Chatham (1)                                     William Pitt, 1st Earl of Chatham — Prime Minister of Great Britain from 1766 to 1768 (1708–1778)
+  0.61  Q1056721   null                     chivalry (1)                                    chivalry — traditional ideology and code of conduct of knights
   0.49  Q289149    person       1719–1785   Choiseul (1)                                    Étienne François, duc de Choiseul — French general, diplomat and statesman (1719–1785)
+  0.76  Q42138     organisation             citizenship (1)                                 citizenship — enjoyment by a citizen of civil and political rights of a polity, as well as incurri
+  0.76  Q8465      war                      civil war (1)                                   civil war — war between organized groups within the same sovereign state or republic
   0.68  Q209802    place                    Condom (1)                                      Condom — commune in Gers, France
   0.68  Q8413      person       272–337     Constantine (1)                                 Constantine the Great — Roman emperor from 306 to 337 and first to convert to Christianity (272–33
   0.57  Q7326      person       1485–1547   Cortes (1)                                      Hernán Cortés — Spanish conquistador
@@ -137,6 +204,7 @@ Auto: fed to the lake: 245
   0.77  Q185223    person       150–229     Dion Cassius (1)                                Cassius Dio — Greco-Roman statesman and historian (c. 155–c. 235)
   0.63  Q560071    person       1697–1763   Dupleix (1)                                     Joseph François Dupleix — Governor of French India
   0.54  Q1747160   work         1759–       Economical Table (1)                            Tableau économique — 18th century physiocratic economic model
+  0.62  Q49822     null                     excommunication (1)                             excommunication — censure used to deprive, suspend, or limit participation in a faith community
   0.51  Q12860     person       1452–1516   Ferdinand (1)                                   Ferdinand II of Aragon — King of Aragon, Sicily, Naples, and Valencia (1452-1516)
   0.77  Q555528    polity       1513–1818   Florida (1)                                     Spanish Florida — former Spanish possession in North America (1513–1763, 1783–1821)
   0.52  Q676555    person       1182–1226   Francis (1)                                     Francis of Assisi — Italian Catholic saint, friar, deacon and preacher and founder of the Francisc
@@ -144,8 +212,10 @@ Auto: fed to the lake: 245
   0.60  Q720       person       1162–1227   Gengis Khan (1)                                 Genghis Khan — founder and first khan of the Mongol Empire (1162–1227)
   0.57  Q605901    organisation 1731–1813   Gottenburg East India (1)                       Swedish East India Company — company
   0.39  Q706596    polity       1621–1748   Guastalla (1)                                   Duchy of Guastalla — former state in Italy
+  0.63  Q160598    null                     heresy (1)                                      heresy — belief or theory that is strongly at variance with established beliefs or customs
   0.68  Q111224    place        1474–       Holstein (1)                                    Holstein — region of Schleswig-Holstein, Germany
   0.81  Q1569078   person       1717–1782   Hyder Ali (1)                                   Hyder Ali — Military commander, de facto ruler of the Kingdom of Mysore (1720-1782)
+  0.62  Q480498    null                     impeachment (1)                                 impeachment — process for charging a public official with legal offenses by the legislature(s)
   0.44  Q272162    place        1533–       James (1)                                       St James's Palace — royal palace in London, England
   0.64  Q79972     person       1566–1625   James VI (1)                                    James VI and I — King of Scotland from 1567 to 1625, King of England and Ireland from 1603 to 1625
   0.37  Q15706498  place                    Jersey (1)                                      Jersey (island) — largest island of the Channel Islands; part of the Bailiwick of Jersey
@@ -156,6 +226,7 @@ Auto: fed to the lake: 245
   0.60  Q173270    place        1519–       La Vera Cruz (1)                                Veracruz — town in Veracruz Municipality, State of Veracruz, Mexico
   0.44  Q4253718   person       1690–1752   Lange (1)                                       Lorenz Lange — Swedish writer, diplomat and explorer
   0.59  Q131175    null         400–        Latin Vulgate (1)                               Vulgate — 4th-century Latin translation of the Bible mainly by Jerome
+  0.60  Q1643989   null                     legal tender (1)                                legal tender — medium of payment allowed by law or recognized by a legal system to be valid for me
   0.79  Q7742      person       1638–1715   Lewis XIV (1)                                   Louis XIV of France — King of France and Navarre from 1643 to 1715 (1638-1715)
   0.34  Q696189    organisation             Ligue (1)                                       Catholic League — Catholic faction in French Wars of Religion
   0.64  Q1479630   polity       1550–1883   Loango (1)                                      Kingdom of Loango — pre-colonial African state, during approximately the 16th to 19th centuries
@@ -203,10 +274,12 @@ Auto: fed to the lake: 245
   0.65  Q44741     person       1478–1541   Pizarro (1)                                     Francisco Pizarro — Spanish conquistador who conquered the Inca Empire
   0.56  Q315149    person       1182–1252   Plano Carpino (1)                               Giovanni da Pian del Carpine — Roman Catholic archbishop and traveller (1182–1252)
   0.40  Q47555     null                     Political Economy (1)                           political economics — study of production, buying, and selling, and their relations with law, cust
+  0.60  Q721368    null                     poll tax (1)                                    poll tax — tax which is the same for every liable individual
   0.58  Q2960049   person       1675–1741   Porée (1)                                       Charles Porée — French poet
   0.21  Q936234    null                     Portico (1)                                     Stoa Poikile — ancient stoa in Athens
   0.50  Q797147    place                    Porto Bello (1)                                 Portobelo — port city and corregimiento in Portobelo District, Colón Province, Panama
   0.54  Q129022    person       1685–1770   President Heynaut (1)                           Charles-Jean-François Hénault — French writer and historian (1685-1770)
+  0.56  Q7247853   null                     productive and unproductive labour (1)          productive and unproductive labour — concepts used in classical political economy
   0.78  Q101081    place        –1790       Provence (1)                                    Provence — region and historical province of southeastern France
   0.64  Q6286      war          264 BC–241 BC Punic (1)                                       First Punic War — First War between Rome and Carthage
   0.80  Q193769    person       35–96       Quintilian (1)                                  Quintilian — 1st century Hispanic-born Roman educator and rhetorician
@@ -237,10 +310,12 @@ Auto: fed to the lake: 245
   0.64  Q154728    place                    Toul (1)                                        Toul — commune in Meurthe-et-Moselle, France
   0.41  Q271873    battle       218 BC–     Trebi (1)                                       Battle of the Trebia — first major battle of the Second Punic War
   0.54  Q942376    person       1488–1535   Troll (1)                                       Gustav Trolle — Swedish noble (1488-1535)
+  0.62  Q180095    null                     tyrant (1)                                      tyrant — absolute ruler unrestrained by law or constitution
   0.36  Q3161452   person       1642–1718   Tyrol (1)                                       James Tyrrell — English barrister and writer (1642-1718)
   0.74  Q83164     organisation 1600–1874   United Company of Merchants (1)                 East India Company — British trading company (1600–1874)
   0.40  Q25286     place                    Upsal (1)                                       Uppsala — city in Uppsala County, Sweden
   0.36  Q4639752   person       1670–1732   Ustaritz (1)                                    Gerónimo Uztáriz — Spanish economist (1670-1732)
+  0.62  Q157188    null                     usury (1)                                       usury — loans with unfairly high interest rate
   0.57  Q19080     person       1475–1519   Vasco Nugnes de Balboa (1)                      Vasco Núñez de Balboa — Spanish explorer, governor, and conquistador
   0.62  Q154748    place                    Verdun (1)                                      Verdun — commune in Meuse, France
   0.53  Q950157    person       100 BC–15 BC Vidius Pollio (1)                               Vedius Pollio — Roman equestrian during the reign of Augustus
@@ -253,7 +328,19 @@ Auto: fed to the lake: 245
 Review: not fed until a human flips them (overrides): 0
   conf  qid        type         dates       name (mentions) + other forms                  label — description
 
-Book-only names: 86, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+Book-only names: 104, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "bounty": 'Q442593', // export subsidy (in the shelf)
+  "seignorage": 'Q478641', // seigniorage (in the shelf)
+  "profits of stock": 'Q26911', // economic profit (in the shelf)
+  "rate of profit": 'Q2112141', // Rate of profit (in the shelf)
+  "act of navigation": 'Q318785', // Navigation Acts (in the shelf)
+  "feudal": 'Q37739', // feudalism (in the shelf)
+  "exchangeable value": 'Q1935127', // exchange value (in the shelf)
+  "rate of interest": 'Q179179', // interest rate (in the shelf)
+  "effectual demand": 'Q2251551', // effective demand (in the shelf)
+  "ground-rent": 'Q264259', // economic rent (in the shelf)
+  "bills of exchange": 'Q2251325', // bill of exchange (in the shelf)
+  "instrument of commerce": 'Q11105360', // medium of exchange (in the shelf)
   "South Sea": 'Q1210696', // South Sea Company (in the shelf)
   "South-sea": 'Q1210696', // South Sea Company (in the shelf)
   "Anne": 'Q119702', // Anne of Great Britain (in the shelf)
@@ -261,6 +348,7 @@ Book-only names: 86, names the lake does not get as aliases, since they would ta
   "Asdrubal": 'Q311702', // Hasdrubal Barca (in the shelf)
   "Colbert": 'Q188971', // Jean-Baptiste Colbert (in the shelf)
   "Mary": 'Q130812', // Mary II of England (in the shelf)
+  "tontines": 'Q576645', // tontine (in the shelf)
   "Cromwell": 'Q44279', // Oliver Cromwell (in the shelf)
   "Protector": 'Q44279', // Oliver Cromwell (in the shelf)
   "Madeira": 'Q30188', // Madeira Island (in the shelf)
@@ -275,6 +363,8 @@ Book-only names: 86, names the lake does not get as aliases, since they would ta
   "Mun": 'Q505697', // Thomas Mun (in the shelf)
   "Parma": 'Q165040', // Duchy of Parma and Piacenza (in the shelf)
   "Pelham": 'Q244766', // Henry Pelham (in the shelf)
+  "pirates": 'Q45393', // sea piracy (in the shelf)
+  "right of primogeniture": 'Q250843', // primogeniture (in the shelf)
   "Surinam": 'Q7646305', // Surinam (in the shelf)
   "Westminster": 'Q5123526', // City and Liberty of Westminster (in the shelf)
   "Abbeville": 'Q28520', // Abbeville (in the shelf)
@@ -328,10 +418,13 @@ Book-only names: 86, names the lake does not get as aliases, since they would ta
   "Ustaritz": 'Q4639752', // Gerónimo Uztáriz (in the shelf)
   "Whitehall": 'Q391620', // Palace of Whitehall (in the shelf)
   "Zama": 'Q200056', // Battle of Zama (in the shelf)
-  None proposed for 12, whose bare form the book uses for others too (the overrides' "shelf": false):
+  None proposed for 15, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "tonnage bounty" (Q193219 subsidy): the idea, by the book’s words “bounty”, “bounties”, where Smith means a bounty on tonnage, production or importation (ideas.mjs), 17 December 2026
     "Decker" (Q5619170 Sir Matthew Decker, 1st Baronet): Sir Matthew Decker, 1st Baronet (1679–1749): "Sir Matthew Decker" every time; the shelf decision "Matthew Decker" tags the name whole, since the lake gives "Matthew" to the Gospel; not the painter the first run picked; the name stays the book’s (local) and no decision gives it back (shelf: false): the shelf decision named tags the whole phrase, or the bare word stands where it means something else
     "Hudson" (Q76039 Hudson's Bay Company): the Hudson’s Bay Company: "The Hudson’s Bay company are, as to their legal rights"; the shelf decision "Hudson’s Bay company" tags the phrase, and "trading to Hudson’s Bay" (the bay) is left; not the river the first run picked; the name stays the book’s (local) and no decision gives it back (shelf: false): the shelf decision named tags the whole phrase, or the bare word stands where it means something else
+    "tariff of 1667" (Q52389 tariff): the idea, by the book’s words “tariff” (ideas.mjs), 17 December 2026
     "Christopher" (Q204989 Saint Kitts): Saint Kitts: "the half of St. Christopher’s in that of the French"; the shelf decision "St. Christopher" tags the island; not Columbus; the name stays the book’s (local) and no decision gives it back (shelf: false): the shelf decision named tags the whole phrase, or the bare word stands where it means something else
+    "Utopia" (Q131156 utopia): the idea, by the book’s words “utopia” (ideas.mjs), 17 December 2026
     "Francis" (Q676555 Francis of Assisi): Francis of Assisi: "the two great mendicant orders of St Dominic and St. Francis"; the shelf decision "St. Francis" tags the saint; not Goya the first run picked; the name stays the book’s (local) and no decision gives it back (shelf: false): the shelf decision named tags the whole phrase, or the bare word stands where it means something else
     "James" (Q272162 St James's Palace): St James’s Palace: "the palaces of Whitehall and St. James’s"; the shelf decision "St. James" tags the palace; not the apostle; the name stays the book’s (local) and no decision gives it back (shelf: false): the shelf decision named tags the whole phrase, or the bare word stands where it means something else
     "John" (Q169992 John II of France): John II of France: "When king John of France, {See Du Cange Glossary, voce Moneta}, in order to pay his debts, adulterated his coin"; the shelf decision "king John of France" tags the phrase; the name stays the book’s (local) and no decision gives it back (shelf: false): the shelf decision named tags the whole phrase, or the bare word stands where it means something else
@@ -425,7 +518,7 @@ Skipped by the overrides: 81
   "Spaniard" (1) → Q7573107 Spaniard's Bay: an adjective or a people’s name, not a name of an entity the cast feeds
   "Swedish" (1) → Q34 Sweden: an adjective or a people’s name, not a name of an entity the cast feeds
 
-Unresolved: 147
+Unresolved: 146
   "French" (86): no candidate fits: Q142 France (first dated 1958, after 1776); Q30971 French Polynesia (first dated 1842, after 1776); Q691791 French River (undated and little known (14 sitelinks): a namesake)
         c401-p24: …en found a still more insignificant one. The [French], in the beginning of the last war, did not d…
   "Spaniards" (16): no candidate fits: Q19170352 Ispantsy (first dated 1830, after 1776); Q66107741 Spaniards (first dated 1879, after 1776)
@@ -510,8 +603,6 @@ Unresolved: 147
         c407-p06: …ominion of the Mamelukes, the enemies of the [Turks], of whom the Venetians were the enemies; and…
   "Unreasonableness" (2): no candidate is a person, place, polity, battle, war, organisation or work
         c403-p01: Part I—Of the [Unreasonableness] of those Restraints, even upon the Principle…
-  "Utopia" (2): no candidate fits: Q21042749 Utopia (undated and little known (1 sitelinks): a namesake); Q745835 Utopia (dated 2003, after 1776)
-        c402-p43: … is as absurd as to expect that an Oceana or [Utopia] should ever be established in it. Not only t…
   "Aeolians" (1): no candidate is a person, place, polity, battle, war, organisation or work
         c407-p03: …ncivilized nations; those of the Ionians and [Aeolians], the two other great tribes of the Greeks, t…
   "Assurance" (1): no candidate fits: Q2082331 Cacofonix (undated and little known (16 sitelinks): a namesake); Q135922813 Assurance en Direct (undated and little known (0 sitelinks): a namesake); Q115580271 Assurances du Crédit Mutuel (first dated 1989, after 1776)

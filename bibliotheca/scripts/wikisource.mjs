@@ -14,6 +14,12 @@
 // "[n]" in the text, numbered through the chapter, and "[n] …" at the chapter's end (layout.notes 'end'), one that runs
 // on over a page joined to its beginning. No word is changed but two slips of the press the transcribers mark and put
 // right (their {{SIC|whch|which}}). A template it does not know stops it.
+// The Treaty of Versailles (1919) brought four more shapes: a wikitable becomes lines of columns set apart by three
+// spaces (layout.tables 'rows'), or, when its rows are items "(a)", "(b)" …, a paragraph an item; a list ("*", ":" or
+// the lines of {{columns}}) a block of lines indented four spaces, which the builder keeps as lines; a centred heading
+// of two lines ("PART II." over its title) one line, and a paragraph number centred over its paragraph the first word
+// of it ("3." over "Germany undertakes …": "3. Germany undertakes …"), where the entry asks for it
+// (wikisource.headings 'line').
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
 const UA = { 'User-Agent': 'PRP-Bibliotheca/1.0 (https://jdpi.pages.dev; bibliotheca/scripts/wikisource.mjs)' };
@@ -47,30 +53,96 @@ async function pagesOf(w, file, refresh) {
 }
 
 /** A template's text: what it shows, its size, place and case aside. */
-const LAST = new Set(['c', 'center', 'larger', 'smaller', 'sc', 'fine block', 'dent', 'right']);
-const BREAK = new Set(['nop', 'dhr', 'separator', 'rule']);
-function template(inner) {
+const LAST = new Set(['c', 'center', 'larger', 'smaller', 'sc', 'sm', 'uc', 'fine block', 'smaller block', 'dent', 'hi', 'left margin', 'hanging indent', 'ditto bar']);
+const BREAK = new Set(['nop', 'dhr', 'separator', 'rule', 'plainlist/s', 'plainlist/e', 'div col', 'div col end', 'center block/e', 'block center/s']);
+const GONE = new Set(['ts', 'nopt', 'brace table parameters']); // the dress of a table
+const HALVES = { '1/2': '½' };
+const HEAD = '\u0005', HEAD_END = '\u0006'; // round a centred block
+function template(inner, { headings = null } = {}) {
   const [name, ...args] = inner.split('|'), key = name.trim().toLowerCase();
+  if (headings === 'line' && (key === 'c' || key === 'center')) return `\n\n${HEAD}${args.at(-1)}${HEAD_END}\n\n`;
   if (LAST.has(key)) return args.at(-1);
+  if (GONE.has(key)) return '';
+  if (key === 'right') return args[0]; // its second argument is a distance from the margin
+  if (key === 'gap') return ' ';
+  if (key === 'plainlist') return `\n${inner.slice(inner.indexOf('|') + 1)}\n`;
+  // a fraction: {{sfrac|1|1|2}} is 1½, {{sfrac|1|2}} and {{sfrac|2}} ½
+  if (key === 'sfrac') {
+    const [whole, over, under] = args.length === 3 ? args : args.length === 2 ? ['', ...args] : ['', '1', args[0]];
+    const set = HALVES[`${over}/${under}`];
+    if (!set) throw new Error(`Wikisource: the fraction {{${inner}}} is not one this reader knows`);
+    return whole + set;
+  }
+  if (key === 'brace') return args[0] === 'l' ? '{' : '}';
+  if (key === 'dotted toc page listing' || key === 'dtpl') return args.map(a => a.trim()).filter(Boolean).join(' ') || '…'; // a row's leaders alone: no figure
+  // a list set in columns, its first column's lines and then its second's
+  if (key === 'columns') return `\n\n${args.filter(a => /^\s*col\d=/.test(a)).flatMap(a => a.replace(/^\s*col\d=/, '').split('\n')).map(l => l.trim()).filter(Boolean).map(l => `*${l.replace(/^[:*]\s*/, '')}`).join('\n')}\n\n`;
   if (BREAK.has(key)) return '\n\n';
   if (key === 'hws') return args[1]; // a word broken over two pages: whole on the first,
   if (key === 'hwe') return ''; // and not again on the second
-  if (key === 'sic') return args[1];
+  if (key === 'sic') return args[1] ?? ''; // (a bare {{sic}} only marks the word before it)
   throw new Error(`Wikisource: the template {{${inner.slice(0, 60)}}} is not one this reader knows`);
 }
-export function plain(wikitext) {
-  let s = wikitext.replace(/\[\[(?:[^\]|]*\|)?([^\]|]*)\]\]/g, '$1').replace(/&nbsp;/g, ' ').replace(/<\/?p>/g, '\n\n').replace(/<br\s*\/?>/g, ' ');
-  for (let t; s !== t;) { t = s; s = s.replace(/\{\{([^{}]*)\}\}/g, (m, inner) => template(inner)); }
+export function plain(wikitext, opts = {}) {
+  let s = wikitext.replace(/\[\[(?:[^\]|]*\|)?([^\]|]*)\]\]/g, '$1').replace(/&nbsp;/g, ' ').replace(/&prime;/g, '′').replace(/<\/?p>/g, '\n\n').replace(/<br\s*\/?>/g, ' ')
+    .replace(/<section [^>]*>/g, '').replace(/<\/?poem>/g, '\n\n');
+  // (braces that stand as signs, from {{brace}}, are put back after the last template is read)
+  for (let t; s !== t;) { t = s; s = s.replace(/\{\{([^{}]*)\}\}/g, (m, inner) => template(inner, opts).replace(/^\{$/, '\u0007').replace(/^\}$/, '\u0008')); }
   s = s.replace(/'{2,5}/g, '');
   const odd = s.match(/<[^>]*>|\{\{|\}\}|\[\[|\]\]|&[a-z]+;/);
   if (odd) throw new Error(`Wikisource: "${odd[0]}" is left in the text`);
   return s;
 }
+
+/** A wikitable's rows as lines of text: each column as wide as its widest cell, three spaces between two, a long cell
+    folded at `fold` characters and one that spans rows or columns set where it begins. Rows that are items of a list,
+    "(a)" and its words, become paragraphs. */
+const FOLD = 26;
+const fold = (s, n) => s.split(' ').reduce((out, w) => { const l = out.at(-1); if (l !== undefined && l.length + w.length < n) out[out.length - 1] = l ? `${l} ${w}` : w; else out.push(w); return out; }, ['']).filter((l, i, a) => l || a.length === 1);
+export function tableText(source) {
+  const rows = [[]];
+  for (const l of source.split('\n').slice(1, -1)) {
+    if (/^\|-/.test(l)) { if (rows.at(-1).length) rows.push([]); continue; }
+    const m = l.match(/^\s*([|!])(.*)$/);
+    if (!m) { if (l.trim() && rows.at(-1).length) rows.at(-1).at(-1).text += ` ${l.trim()}`; else if (l.trim()) throw new Error(`Wikisource: "${l.slice(0, 60)}" stands in a table outside its cells`); continue; }
+    for (const cell of m[2].split('||')) {
+      const at = cell.lastIndexOf('|'), attrs = at < 0 ? '' : cell.slice(0, at);
+      rows.at(-1).push({ text: cell.slice(at + 1).replace(/\s+/g, ' ').trim(), across: +(attrs.match(/colspan="?(\d+)/)?.[1] ?? 1), down: +(attrs.match(/rowspan="?(\d+)/)?.[1] ?? 1) });
+    }
+  }
+  if (!rows.at(-1).length) rows.pop();
+  const said = rows.map(r => r.filter(c => c.text));
+  if (said.every(r => /^\(\w+\)$/.test(r[0]?.text ?? ''))) return { items: said.map(r => r.map(c => c.text).join(' ')) };
+  // The grid: which column each cell begins in, the ones above it that span down allowed for.
+  const taken = new Set(), cells = [];
+  rows.forEach((r, i) => { let c = 0; for (const x of r) { while (taken.has(`${i},${c}`)) c++; for (let d = 0; d < x.down; d++) for (let a = 0; a < x.across; a++) taken.add(`${i + d},${c + a}`); cells.push({ ...x, row: i, col: c }); c += x.across; } });
+  const wide = Math.max(...cells.map(c => c.text.length)) > FOLD && Math.max(...rows.map(r => r.length)) > 3;
+  for (const c of cells) c.lines = wide ? fold(c.text, FOLD * c.across) : [c.text];
+  const high = rows.map((r, i) => Math.max(1, ...cells.filter(c => c.row === i && c.down === 1).map(c => c.lines.length)));
+  for (const c of cells) { const room = high.slice(c.row, c.row + c.down).reduce((a, b) => a + b, 0); if (c.lines.length > room) high[c.row + c.down - 1] += c.lines.length - room; }
+  const count = Math.max(...cells.map(c => c.col + c.across)), width = Array.from({ length: count }, (_, k) => Math.max(0, ...cells.filter(c => c.col === k && c.across === 1).map(c => Math.max(...c.lines.map(l => l.length)))));
+  for (const c of cells.filter(x => x.across > 1)) { const room = width.slice(c.col, c.col + c.across).reduce((a, b) => a + b + 3, -3), need = Math.max(...c.lines.map(l => l.length)); if (need > room) width[c.col + c.across - 1] += need - room; }
+  const top = high.map((_, i) => high.slice(0, i).reduce((a, b) => a + b, 0)), lines = Array.from({ length: high.reduce((a, b) => a + b, 0) }, () => '');
+  const from = width.map((_, k) => width.slice(0, k).reduce((a, b) => a + (b ? b + 3 : 0), 0));
+  for (const c of cells.toSorted((a, b) => a.col - b.col)) c.lines.forEach((l, k) => { if (l) lines[top[c.row] + k] = lines[top[c.row] + k].padEnd(from[c.col]) + l; });
+  return { lines: lines.filter(l => l.trim()) };
+}
+
+/** The tables and the lists of a text put by in `kept`, a token standing in the text for each, a paragraph of its own. */
+function putBy(text, kept) {
+  const hold = lines => `\n\n\u0003${kept.push(lines.join('\n')) - 1}\u0004\n\n`;
+  for (let t; text !== t;) {
+    t = text;
+    text = text.replace(/^\{\|(?:(?!^\{\||^\|\})[\s\S])*^\|\}/gm, m => { const r = tableText(m); return r.items ? `\n\n${r.items.join('\n\n')}\n\n` : hold(r.lines); });
+    // (a list inside a cell of another table: its items go back into the cell's text as paragraphs, which end the row)
+  }
+  return text.replace(/^(?:[*:][^\n]*(?:\n|$))+/gm, m => hold(m.trimEnd().split('\n').map(l => `    ${l.replace(/^[*:]\s*/, '')}`)));
+}
 const paragraphs = s => s.split(/\n\s*\n/).map(x => x.replace(/\s+/g, ' ').trim()).filter(Boolean);
 
 /** The plain text of the pages: `chapter` is a regexp for a paragraph that opens a chapter, where the notes are set down
     and their numbers begin again. */
-export function fromPages(pages, chapter, starts = new Set()) {
+export function fromPages(pages, chapter, starts = new Set(), opts = {}) {
   // The pages of a run go on into one text; a page's head and foot are in <noinclude>.
   let text = pages.map(p => (starts.has(p.n) ? '\n\n' : '\n') + p.text.replace(/<noinclude>[\s\S]*?<\/noinclude>/g, '').trimEnd()).join('');
   const notes = [], named = new Map();
@@ -86,10 +158,19 @@ export function fromPages(pages, chapter, starts = new Set()) {
     notes.push(note);
     return `\u0001${notes.length - 1}\u0002`;
   });
-  const out = [];
+  const out = [], kept = [];
   let own = [];
   const setDown = () => { own.forEach((i, k) => paragraphs(plain(notes[i].body)).forEach((x, j) => out.push(j ? x : `[${k + 1}] ${x}`))); own = []; };
-  for (const p of paragraphs(plain(text))) {
+  let body = putBy(plain(text, opts), kept);
+  if (opts.headings === 'line') {
+    body = body.replace(/\u0005([^\u0006]*)\u0006/g, (m, inner) => inner.replace(/\s+/g, ' ').trim())
+      .replace(/^\s*(\d{1,2})\.?[ \t]*\n\s*\n\s*(?=\S)/gm, '\n\n$1. ');
+  }
+  body = body.replace(/\u0007/g, '{').replace(/\u0008/g, '}');
+  for (const x of kept.keys()) kept[x] = kept[x].replace(/\u0007/g, '{').replace(/\u0008/g, '}');
+  for (const p of paragraphs(body)) {
+    const held = p.match(/^\u0003(\d+)\u0004$/);
+    if (held) { out.push(kept[+held[1]]); continue; }
     if (chapter.test(p)) setDown();
     out.push(p.replace(/\s*\u0001(\d+)\u0002/g, (m, i) => { own.push(+i); return `[${own.length}]`; }));
   }
@@ -99,7 +180,7 @@ export function fromPages(pages, chapter, starts = new Set()) {
 
 export async function sourceOf(entry, file, { refresh = false } = {}) {
   const pages = await pagesOf(entry.wikisource, file.replace(/\.txt$/, '.json'), refresh);
-  const text = fromPages(pages, entry.layout.opens, new Set(entry.wikisource.pages.split(',').map(s => parseInt(s, 10))));
+  const text = fromPages(pages, entry.layout.opens, new Set(entry.wikisource.pages.split(',').map(s => parseInt(s, 10))), { headings: entry.wikisource.headings });
   writeFileSync(file, text);
   return text;
 }

@@ -1,18 +1,28 @@
-Reflections on Violence: the cast — 844 names the lake does not know, seen at least once (Wikidata: 0 requests, 6948 answers from the cache)
-  resolved 548 into 509 records: 386 auto (fed to the lake), 123 review (fed once a human flips them); 252 unresolved; 44 skipped by the overrides
-  threshold 0.75; 483 overrides; era 1905–1908, names bound to 1908 (1908 for a name only a note uses)
+Reflections on Violence: the cast — 910 names the lake does not know, seen at least once
+  resolved 617 into 578 records: 456 auto (fed to the lake), 122 review (fed once a human flips them); 249 unresolved; 44 skipped by the overrides
+  threshold 0.75; 552 overrides; era 1905–1908, names bound to 1908 (1908 for a name only a note uses)
 
-Auto: fed to the lake: 386
+Auto: fed to the lake: 456
   conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.78  Q49776     null                     strike (178)                                    strike — work stoppage caused by the mass refusal of employees to work
+  0.76  Q49775     null                     general strike (140)                            general strike — strike action in which a substantial proportion of the total labour force in a ci
+  0.79  Q124490    null                     violence (137)                                  violence — destructive action characterized by lack of empathy and involving communication, manipu
+  0.78  Q132603    null                     proletariat (108)                               proletariat — Social class rooted in ancient Rome, defined in Marxism as wage workers who lack the
   0.68  Q9061      person       1818–1883   Marx (92)                                       Karl Marx — German-born philosopher (1818–1883)
+  0.77  Q241588    null                     middle class (85)                               middle class — class of people in the middle of a societal hierarchy
   0.82  Q12688     person       1859–1914   Jaurès (78)                                     Jean Jaurès — French / Occitan socialist leader (1859-1914)
   0.65  Q157155    person       1823–1892   Renan (70)                                      Ernest Renan — French philosopher and writer (1823–1892)
+  0.79  Q10931     null                     revolution (70)                                 revolution — fundamental change in power or organizational structures that takes place in a relati
   0.76  Q9592      organisation 1–          Church (52) + Roman Church                      Catholic Church — largest Christian Church, made up of 24 autonomous Churches in communion with th
   0.77  Q5749      person       1809–1865   Proudhon (35)                                   Pierre-Joseph Proudhon — French politician, philosopher, anarchist and socialist (1809-1865)
+  0.79  Q12827256  null                     myth (24)                                       myth — type of traditional narrative
+  0.56  Q131156    null                     Utopias (24)                                    utopia — community or society possessing highly desirable or perfect qualities
   0.94  Q171826    person       1859–1935   Dreyfus (22)                                    Alfred Dreyfus — French artillery officer (1859–1935)
+  0.76  Q945895    null                     decadence (21)                                  decadence — perceived decay in standards, morals, dignity, religious faith, or skill at governing
   0.77  Q358452    person       1846–1904   Waldeck-Rousseau (21)                           Pierre Waldeck-Rousseau — Prime Minister of France (1846-1904)
   0.83  Q42156     person       1859–1941   Bergson (20)                                    Henri Bergson — French philosopher (1859–1941)
   0.85  Q140694    person       1805–1859   Tocqueville (20)                                Alexis de Tocqueville — French political thinker and historian, minister of Foreign Affairs (1805-
+  0.77  Q8432      null                     civilisation (19)                               civilization — organized cultural society that encounters many communities, on a scale of a nation
   0.81  Q274540    person       1859–1943   Millerand (19)                                  Alexandre Millerand — French lawyer and statesman (1859–1943)
   0.68  Q234081    null         1500–1789   Old Régime (18) + Ancien Régime                 Ancien Régime — 1400s–1789 sociopolitical system of the Kingdom of France
   0.67  Q77057     person       1842–1906   Hartmann (17)                                   Eduard von Hartmann — German philosopher (1842–1906)
@@ -21,21 +31,30 @@ Auto: fed to the lake: 386
   0.67  Q34787     person       1820–1895   Engels (16)                                     Friedrich Engels — German philosopher, sociologist and economist (1820–1895)
   0.82  Q9358      person       1844–1900   Nietzsche (16)                                  Friedrich Nietzsche — German philosopher (1844-1900)
   0.94  Q171730    person       1841–1929   Clemenceau (15) + Clémenceau                    Georges Clemenceau — Prime Minister of France, 1906–1909 and 1917–1920 (1841–1929)
+  0.78  Q484954    null                     pessimism (15)                                  pessimism — mental attitude wherein an undesired outcome is anticipated
   0.86  Q76586     person       1854–1938   Kautsky (14) + Karl Kautsky                     Karl Kautsky — Czech-Austrian Marxist theorist (1854–1938)
   0.56  Q468473    person       1819–1912   Molinari (14)                                   Gustave de Molinari — Belgian political economist and classical liberal theorist (1819–1912)
   0.81  Q1290      person       1623–1662   Pascal (13)                                     Blaise Pascal — French mathematician, physicist, inventor, writer, and Christian philosopher (1623
   0.71  Q297726    person       1828–1893   Taine (13)                                      Hippolyte Taine — French literary critic and historian (1828-1893)
   0.62  Q30        polity       1776–       America (12)                                    United States — country located primarily in North America
+  0.75  Q207946    null                     arbitration (12)                                arbitration — technique for the resolution of disputes
   0.77  Q274297    person       1844–1917   Drumont (12)                                    Édouard Drumont — French journalist and writer (1844–1917)
+  0.68  Q49780     null                     syndicalism (12)                                trade unionism — part of the workers movement to protect and gain rights through collective organi
+  0.75  Q476300    null                     competition (11)                                competition — rivalry where multiple parties strive for a goal which cannot be shared
   0.88  Q172161    person       1856–1921   Joseph Reinach (10) + Reinach                   Joseph Reinach — French politician (1856-1921)
   0.76  Q35230     null                     Satan (10)                                      Satan — entity in the Abrahamic religions that tells others to do sinful actions
   0.63  Q313666    person       1847–1922   Sorel (10)                                      Georges Sorel — French philosopher and sociologist
+  0.87  Q123432    polity                   aristocracy (9)                                 aristocracy — form of government in which power is in the hands of a small, privileged, ruling cla
   0.89  Q46        place                    Europe (9)                                      Europe — terrestrial continent located in north-western Eurasia
   0.60  Q1137404   null         1904–       L’Humanité (9) + Humanité                       L'Humanité — French daily newspaper
+  0.71  Q46999986  null                     martyrdom (9)                                   martyrdom — death inflicted due to a person's faith
+  0.70  Q20773771  null                     apprenticeship (8)                              apprenticeship — learning through work that leads to a credential that is recognized by a relevant
   0.86  Q302       person       7 BC–30     Christ (8)                                      Jesus Christ — central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)
+  0.76  Q7755      null                     constitution (8)                                constitution — set of fundamental principles or established precedents according to which a state 
   0.38  Q2565164   null         1789–1944   Débats (8)                                      Journal des débats — French daily (1789-1944)
   0.84  Q249982    person       1843–1928   Guyot (8) + Yves Guyot                          Yves Guyot — French politician and economist (1843-1928)
   0.87  Q90        place        300 BC–     Paris (8)                                       Paris — capital and most populous city in France
+  0.73  Q191159    null                     working class (8)                               working class — social class composed of members of the society employed in lower tier jobs
   0.57  Q970329    person       1841–1916   Allard (7)                                      Paul Allard — archaeologist, historian & jurist (1841–1916)
   0.85  Q273607    person       1841–1932   Buisson (7) + Ferdinand Buisson                 Ferdinand Buisson — French academic and politician (1841-1932)
   0.60  Q275020    person       1835–1921   Combes (7)                                      Émile Combes — French statesman (1835-1921)
@@ -44,14 +63,19 @@ Auto: fed to the lake: 386
   0.59  Q831299    null         1876–1944   Petit Parisien (7)                              Le Petit Parisien — periodical published in Paris
   0.80  Q2277      polity       27 BC–476   Roman Empire (7)                                Roman Empire — period of Ancient Rome following the Republic
   0.69  Q6527      person       1712–1778   Rousseau (7) + Jean Jacques Rousseau            Jean-Jacques Rousseau — Genevan philosopher, writer, and composer (1712-1778)
+  0.68  Q6821213   null                     wages (7)                                       wage — distribution of a security paid by an employer to an employee
   0.85  Q729578    person       1849–1906   Brunetière (6)                                  Ferdinand Brunetière — French writer (1849–1906)
   0.53  Q61764346  person       1865–1923   Bureau (6)                                      Paul Bureau — French lawyer and sociologist
   0.73  Q133132    place        1871–1871   Commune (6)                                     Paris Commune — revolutionary city council of Paris in 1871
   0.70  Q11772     polity       1200 BC–600 Greeks (6)                                      Ancient Greece — Greek civilization from 1200 BC to 600 AD
   0.87  Q43173     organisation 1184–       Inquisition (6)                                 Inquisition — religious procedure in the ancient régime to persecute those not aligned with Cathol
   0.71  Q7325      null                     Jews (6)                                        Jewish people — ethnoreligious group and nation from the Levant
+  0.72  Q17946     null                     public opinion (6)                              public opinion — aggregate of individual attitudes or beliefs held by the adult population
+  0.70  Q2353993   null                     revolutionary syndicalism (6)                   revolutionary syndicalism — type of syndicalism based on direct-action and worker autonomy
   0.76  Q44197     person       1758–1794   Robespierre (6)                                 Maximilien Robespierre — French revolutionary, lawyer and politician (1758–1794)
   0.76  Q215987    organisation 1859–       Senate (6)                                      Senate — upper house of the French Parliament
+  0.74  Q34178     null                     theology (6)                                    theology — study of the nature of deities and religious beliefs
+  0.72  Q160128    null                     treason (6)                                     treason — crime that covers some of the more extreme acts against one's sovereign or nation
   0.29  Q2599521   null         1897–1914   Aurore (5)                                      L'Aurore — French newspaper (1897-1914)
   0.78  Q1125638   organisation 1895–       Confédération du Travail (5) + Confédération G  General Confederation of Labour (France) — French trade federation
   0.67  Q448       person       1713–1784   Diderot (5)                                     Denis Diderot — French Enlightenment philosopher writer and encyclopædist (1713–1784)
@@ -61,14 +85,22 @@ Auto: fed to the lake: 386
   0.55  Q3178724   work                     L’Ancien Régime (5)                             The Old Regime and the Revolution — essay by Alexis de Tocqueville
   0.64  Q1429947   organisation 1898–       League of the Rights of Man (5)                 Human Rights League — association under the French law of 1901
   0.56  Q317436    person       1846–1891   Parnell (5)                                     Charles Stewart Parnell — Irish politician (1846-1891)
+  0.70  Q851824    null                     persecution (5)                                 persecution — systematic mistreatment of an individual or group by another individual or group
   0.39  Q3211559   null         1876–1938   Petite République (5)                           La Petite République — former French newspaper
+  0.86  Q7270      polity                   republic (5)                                    republic — form of government where the head of state is elected
+  0.72  Q133182    null                     superstition (5)                                superstition — belief in irrational supernatural causality
   0.81  Q909656    polity                   Third Estate (5)                                Third Estate — one of the three main social strata of medieval and early modern Europe
   0.57  Q274464    person       1840–1915   Vaillant (5)                                    Édouard Vaillant — politician (1840-1915)
   0.64  Q155329    person       1849–1915   Witte (5)                                       Sergei Witte — Russian statesman and first Prime Minister of the Russian Empire (1849-1915)
   0.65  Q1282961   null                     Acts of the Martyrs (4)                         Acts of the Martyrs — accounts of the suffering and death of Christian martyrs collected and used 
+  0.71  Q31895     null                     anarchy (4)                                     anarchy — society without a publicly enforced government or violently enforced political authority
+  0.70  Q152074    null                     bankruptcy (4)                                  bankruptcy — legal process through which people or other entities who cannot repay debts to credit
   0.86  Q192348    person       1866–1952   Benedetto Croce (4) + Croce                     Benedetto Croce — Italian philosopher (1866-1952)
   0.58  Q17049335  null                     Bourse du Travail (4) + Bourses du Travail      Bourse du Travail — French form of the labour council
+  0.84  Q8465      war                      civil war (4)                                   civil war — war between organized groups within the same sovereign state or republic
   0.79  Q249313    person       1760–1794   Desmoulins (4) + Camille Desmoulins             Camille Desmoulins — French journalist, politician and revolutionary (1760-1794)
+  0.69  Q380351    null                     emancipation (4)                                emancipation — effort to procure economic and social rights, political rights or equality
+  0.68  Q37739     null                     feudal system (4)                               feudalism — combination of legal and military customs and form of government in medieval Europe
   0.82  Q462597    person       1830–1889   Fustel de Coulanges (4)                         Numa Denis Fustel de Coulanges — French historian (1830–1889)
   0.62  Q14869771  person       1847–1930   Georges Renard (4) + Renard                     Georges Renard — French poet, political activist and historian (1847-1930)
   0.50  Q3059912   person       1859–1931   Guérard (4)                                     Eugène Guérard
@@ -77,17 +109,23 @@ Auto: fed to the lake: 386
   0.65  Q317152    person       1842–1911   Lafargue (4)                                    Paul Lafargue — writer, journalist, literary critic and revolutionary; also known for being Karl M
   0.69  Q20827909  person       1860–1934   Martin Saint-Léon (4) + Martin Saint Léon       Étienne Martin Saint-Léon — French librarian (1860-1934)
   0.54  Q4473337   null         1899–1914   Mouvement Socialiste (4) + Mouvément Socialist  Le Mouvement socialiste — French magazine
+  0.83  Q134737    polity                   nobility (4)                                    nobility — official privileged social class
   0.40  Q124787855 person       1845–1929   Rocquigny (4)                                   Henri Marie Robert Comte de Rocquigny — French official (19th century)
+  0.63  Q4445093   null                     suffrage (4)                                    suffrage — right to take part in public elections
   0.74  Q1195523   person       1822–1888   Sumner Maine (4) + Maine                        Henry James Sumner Maine — British jurist and historian (1822–1888)
   0.55  Q286556    person       1866–1938   Vandervelde (4) + Vandevelde                    Émile Vandervelde — Belgian politician (1866-1938)
   0.57  Q431074    person       1863–1925   Viviani (4)                                     René Viviani — Prime Minister of France (1862-1925)
+  0.69  Q179807    null                     asceticism (3)                                  asceticism — lifestyle of frugality and abstinence of various forms, often for spiritual goals
   0.58  Q294572    person       1841–1931   Bon (3)                                         Gustave Le Bon — French psychologist (1841-1931)
   0.73  Q1063760   person       1863–1926   Bonnier (3) + Charles Bonnier                   Charles Bonnier — French linguist (1863-1926)
   0.51  Q2956366   person       1848–1928   Bourdeau (3)                                    Jean Bourdeau — French philosopher
   0.49  Q1428015   null         1801–1905   Concordat (3)                                   Concordat of 1801 — peace treaty
   0.65  Q169759    null         1790–       Declaration of the Rights of Man (3)            Declaration of the Rights of Man and of the Citizen — foundational document of the French Revoluti
   0.79  Q3022877   person       1832–1905   Denis Poulot (3)                                Denis Poulot — French politician
+  0.68  Q179352    null                     despotism (3)                                   despotism — form of government
+  0.70  Q93190     null                     divorce (3)                                     divorce — termination of a marital union
   0.50  Q129402    person       1589–1669   Escobar (3)                                     Antonio Escobar y Mendoza — Jesuit theologian
+  0.62  Q86757     null                     expropriation (3)                               expropriation — seizure of private property without full compensation under government authority
   0.70  Q181707    person       1772–1837   Fourier (3)                                     Charles Fourier — French utopian socialist and philosopher (1772–1837)
   0.70  Q295090    person       1838–1882   Gambetta (3)                                    Léon Gambetta — French politician (1838-1882)
   0.56  Q666579    person       1838–1913   General André (3)                               Louis André — French politician (1838-1913)
@@ -99,12 +137,15 @@ Auto: fed to the lake: 386
   0.83  Q974458    person       1864–1926   Lucien Herr (3)                                 Lucien Herr — French intellectual and librarian (1864–1926)
   0.71  Q187336    person       1805–1872   Mazzini (3)                                     Giuseppe Mazzini — Italian nationalist activist, politician, journalist and philosopher
   0.66  Q2831425   person       1871–1918   Métin (3)                                       Albert Métin — French politician (1871–1918)
+  0.69  Q43637     null                     monopoly (3)                                    monopoly — market structure with a single firm dominating the market
   0.60  Q3330804   null                     Musée Social (3)                                Musée social — museum in France
+  0.71  Q9134      null                     mythology (3)                                   mythology — collection of sacred stories or a set of beliefs belonging to a specific religious or 
   0.88  Q7721      person       1808–1873   Napoleon III (3)                                Napoleon III — President of the Second French Republic, Emperor of the Second French Empire and la
   0.40  Q766534    null         1892–       Panama affair (3) + Panama scandal              Panama scandals — 1892 French corruption affair
   0.68  Q669733    person       1865–1941   Rappoport (3)                                   Charles Rappoport — French writer (1865-1941)
   0.81  Q332442    person       1859–1947   Sidney Webb (3)                                 Sidney Webb — English socialist economist (1859–1947)
   0.87  Q174929    person       150–220     Tertullian (3)                                  Tertullian — Roman Christian theologian and writer (c. 155 – c. 220)
+  0.67  Q22082330  null                     tyranny (3)                                     tyranny — behavior of an absolute ruler who is unrestrained by law, or one who has usurped a legit
   0.56  Q16053     person       1848–1910   Vogüé (3) + Vicomte de Vogüé                    Melchior de Vogüé — French diplomat, orientalist, travel writer, archaeologist, philanthropist and
   0.86  Q129772    person       430 BC–354 BC Xenophon (3)                                    Xenophon — Greek philosopher, historian, and soldier (c.430–355/354 BC)
   0.42  Q11924317  null                     Acilii (2)                                      Acilii Glabriones — branch of the gens Acilia
@@ -128,6 +169,7 @@ Auto: fed to the lake: 386
   0.81  Q184623    person       1759–1794   Danton (2)                                      Georges Danton — French revolutionary (1759–1794)
   0.89  Q16554     polity       1858–       Denver (2)                                      Denver — consolidated city-county and capital of the U.S. state of Colorado
   0.49  Q1489558   person       1854–1940   Deville (2)                                     Gabriel Deville — French politician and diplomat (1854-1940)
+  0.65  Q207449    null                     division of labour (2)                          division of labour — separation of tasks in any system (particularly the society) so that particip
   0.77  Q274358    person       1870–1954   Edouard Le Roy (2) + Roy                        Édouard Le Roy — French mathematician and philosopher (1870-1954)
   0.64  Q20882     person       1832–1923   Eiffel (2)                                      Gustave Eiffel — French chemical engineer and architect (1832–1923)
   0.79  Q1383791   person       1867–1901   Fernand Pelloutier (2)                          Fernand Pelloutier — French anarchist (1867-1901)
@@ -140,6 +182,7 @@ Auto: fed to the lake: 386
   0.63  Q929238    person       1874–1922   Griffuelhes (2)                                 Victor Griffuelhes — French activist (1874-1922)
   0.68  Q379699    person       1845–1922   Guesde (2)                                      Jules Guesde — French socialist journalist and politician (1845–1922)
   0.75  Q3132097   person       1865–1920   Henri Turot (2) + Turot                         Henri Turot — French journalist (1865–1920)
+  0.66  Q840665    null                     idolatry (2)                                    idolatry — idol worship
   0.57  Q51926334  null         1888–       L’Eclair (2)                                    L'Éclair — French newspaper from Paris
   0.83  Q92562     person       1867–1942   Léon Daudet (2)                                 Léon Daudet — French journalist and writer (1867-1942)
   0.51  Q3210026   null         1892–1924   Libre Parole (2)                                La Libre Parole — newspaper in France
@@ -153,8 +196,13 @@ Auto: fed to the lake: 386
   0.82  Q820122    organisation 1793–1795   Mountain (2)                                    The Mountain — political group during the French Revolution
   0.53  Q151173    person       1767–1815   Murat (2)                                       Joachim Murat — Grand Duke of Berg and Cleves, The king of Naples (1767-1815)
   0.85  Q1413      person       37–68       Nero (2)                                        Nero — fifth and last Roman Emperor of Julio-Claudian dynasty (54–68)
+  0.67  Q485446    null                     optimism (2)                                    optimism — positive mental attitude
+  0.66  Q184186    null                     original sin (2)                                original sin — Christian belief in the state of sin in which humanity has existed since the fall o
+  0.67  Q29536     null                     paganism (2)                                    paganism — polytheistic religious groups
+  0.63  Q230568    null                     parliamentarism (2)                             parliamentarism — political system in which an assembly of representatives of the people decides o
   0.88  Q10288     place        500 BC–     Parthenon (2)                                   Parthenon — former temple of Athena on the Athenian Acropolis, Greece
   0.76  Q3371692   person       1843–1916   Paul Leroy Beaulieu (2) + Paul Leroy-Beaulieu   Paul Leroy-Beaulieu — French economist (1843-1916)
+  0.43  Q156223    null                     pensions (2)                                    pension — retirement fund
   0.78  Q7756941   work         1869–       Philosophy of the Unconscious (2)               The Philosophy of the Unconscious — book by Karl Robert Eduard von Hartmann
   0.38  Q2462868   place                    Priscilla (2)                                   Catacomb of Priscilla — cemetery in Rome, Italy; an archaeological site on the Via Salaria in Rome
   0.63  Q131018    person       1494–1553   Rabelais (2)                                    François Rabelais — 16th-century French writer and humanist (1494–1553)
@@ -164,6 +212,8 @@ Auto: fed to the lake: 386
   0.46  Q82934     person       1760–1825   Saint Simon (2)                                 Claude Henri de Rouvroy, comte de Saint-Simon — French early socialist theorist (1760-1825)
   0.55  Q144535    person       1820–1903   Spencer (2)                                     Herbert Spencer — English philosopher and political theorist (1820–1903)
   0.62  Q8329566   person       1865–1911   Tarbouriech (2)                                 Ernest Tarbouriech — French politician
+  0.63  Q178790    null                     trade union (2)                                 labor union — organization of workers with common goals
+  0.65  Q319891    null                     universal suffrage (2)                          universal suffrage — political concept, the right to vote for all adult citizens
   0.53  Q178709    person       1668–1744   Vico (2)                                        Giambattista Vico — Italian philosopher, rhetorician, historian and jurist
   0.65  Q272912    person       1814–1879   Viollet-le-Duc (2)                              Eugène Viollet-le-Duc — French architect (1814-1879)
   0.57  Q918361    person       1857–1940   Abbé Loisy (1)                                  Alfred Loisy — French theologian (1857-1940)
@@ -183,6 +233,8 @@ Auto: fed to the lake: 386
   0.65  Q678227    battle       1794–       battle of Fleurus (1)                           Battle of Fleurus — 1794 battle during the War of the First Coalition
   0.63  Q455776    person       1850–1898   Bellamy (1)                                     Edward Bellamy — American author and socialist (1850–1898)
   0.75  Q174019    place                    Beziers (1)                                     Béziers — city in Hérault, Occitanie, France
+  0.59  Q191296    null                     Bill of Rights (1)                              bill of rights — proclamation of fundamental rights to citizens of a polity
+  0.34  Q2251325   null                     bills of exchange (1)                           bill of exchange — written order signed by one party instructing another to pay a set sum of money
   0.48  Q332449    person       1723–1780   Blackstone (1)                                  William Blackstone — English jurist, judge, and politician (1723–1780)
   0.37  Q881698    null                     Blanquists (1)                                  Blanquism — socialist current
   0.82  Q1479      place        500 BC–     Bordeaux (1)                                    Bordeaux — city and commune in Gironde, New Aquitaine, France
@@ -223,9 +275,11 @@ Auto: fed to the lake: 386
   0.73  Q238731    person       1852–1924   d’Estournelles de Constant (1)                  Paul-Henri-Benjamin d'Estournelles de Constant — French politician (1852-1924)
   0.59  Q3301022   person       1841–1896   d’Hulst (1)                                     Maurice d'Hulst — French priest (1841-1896)
   0.46  Q551648    person       1838–1902   Dalou (1)                                       Jules Dalou — French sculptor (1838–1902)
+  0.61  Q8454      null                     death penalty (1)                               capital punishment — legal process whereby a person is put to death by the state as a punishment f
   0.63  Q1094964   person       1846–1914   Déroulède (1)                                   Paul Déroulède — French author and politician (1846-1914)
   0.48  Q522308    person       1863–1936   Destrée (1)                                     Jules Destrée — Belgian lawyer and politician (1863–1936)
   0.82  Q6674      person                   Devil (1)                                       devil — mythical personification of evil
+  0.52  Q839452    null                     divine right (1)                                divine right of kings — political and religious doctrine of the legitimacy of monarchs
   0.59  Q3048214   person       1877–1954   Dolléans (1)                                    Édouard Dolléans — French historian (1877–1954)
   0.62  Q210372    person                   Don Juan (1)                                    Don Juan — legendary, fictional libertine
   0.48  Q3361      null         1790–       Doubs (1)                                       Doubs — French department with 3 arrondissements
@@ -236,7 +290,11 @@ Auto: fed to the lake: 386
   0.40  Q2739604   organisation 1707–1800   English Parliament (1)                          Parliament of Great Britain — United English and Scottish parliament 1707–1800
   0.67  Q3054635   person       1875–1940   Enrico Leone (1)                                Enrico Leone — Italian journalist
   0.78  Q408673    work         62–         Ephesians (1)                                   Epistle to the Ephesians — New Testament epistle attributed to Paul
+  0.59  Q773009    null                     equality (1)                                    equality — principle of equal treatment of individuals in terms of rights and obligations, taking 
   0.74  Q3057004   person       1826–1898   Ernest Hamel (1)                                Ernest Hamel — French politician, lawyer, writer and poet
+  0.51  Q2325038   null                     Established Church (1)                          state church — organizational body within a Christian denomination which is given official status 
+  0.60  Q66086     null                     Eucharist (1)                                   communion — Christian rite observed by consuming bread and wine
+  0.62  Q489750    null                     fanaticism (1)                                  fanaticism — belief or behavior involving uncritical zeal or an obsessive enthusiasm
   0.80  Q296076    person       1841–1899   Félix Faure (1)                                 Félix Faure — 7th President of the French Republic (1841–1899)
   0.49  Q940942    person       1856–1929   Ferri (1)                                       Enrico Ferri — criminologist (1856-1929)
   0.58  Q170284    null                     Finns (1)                                       Finns — Baltic Finnic ethnic group indigenous to Finland
@@ -251,11 +309,13 @@ Auto: fed to the lake: 386
   0.62  Q273854    null                     Gauls (1)                                       Gauls — Celtic inhabitants of a large part of Europe called Gaul, before the Roman domination
   0.56  Q3099751   null         1798–1991   Gazette de Lausanne (1)                         Gazette de Lausanne — Swiss newspaper
   0.62  Q230302    work         1887–       Généalogie (1)                                  On the Genealogy of Morality — essay by Friedrich Nietzsche
+  0.72  Q495430    organisation             general staff (1)                               general staff — group of the highest ranking military staff of a state, or the body in charge of m
   0.59  Q61648     person       1805–1871   Gervinus (1)                                    Georg Gottfried Gervinus — German historian and politician (national liberalism), (1805-1871)
   0.67  Q5879      person       1749–1832   Goethe (1)                                      Johann Wolfgang von Goethe — German writer, artist, natural scientist and politician (1749–1832)
   0.58  Q248900    person       1857–1905   Grand Duke Sergius (1)                          Grand Duke Sergei Alexandrovich of Russia — Russian grand duke (1857–1905); seventh child and fift
   0.75  Q504721    organisation 1804–1815   Grande Armée (1)                                Grande Armée — Field Army of the French Imperial Army during the Napoleonic Wars
   0.53  Q2451197   organisation 1882–1902   Guesdistes (1)                                  French Workers' Party — Socialist party during the French Third Republic
+  0.61  Q170161    null         1100–       guild (1)                                       guild — association of persons in feudal Europe who oversee the practice of their craft/trade in a
   0.43  Q2825190   person       1833–1914   Hébrard (1)                                     Adrien Hébrard — French journalist and politician (1834–1914)
   0.83  Q44403     person       1797–1856   Heinrich Heine (1)                              Heinrich Heine — German poet, writer and literary critic (1797–1856)
   0.43  Q936976    person       1553–1610   Henri IV (1)                                    Henry IV of France — King of Navarre from 1572 to 1610 and King of France from 1589 to 1610 (1553-
@@ -285,11 +345,13 @@ Auto: fed to the lake: 386
   0.80  Q583065    person       1854–1907   Léo Taxil (1)                                   Léo Taxil — French writer (1854–1907)
   0.70  Q102276265 work         1905–       Les Morticoles (1)                              Les morticoles — book
   0.53  Q34628     person       1729–1781   Lessing (1)                                     Gotthold Ephraim Lessing — German writer, philosopher, publicist, and art critic (1729-1781)
+  0.39  Q277569    null                     liberty of opinion (1)                          freedom of thought — freedom of an individual to hold or consider a fact, viewpoint, or thought, i
   0.70  Q45656     place                    Limoges (1)                                     Limoges — commune in Haute-Vienne, France
   0.62  Q318535    place                    Longwy (1)                                      Longwy — French commune in Meurthe-et-Moselle, Grand Est
   0.51  Q3262554   person       1867–1940   Louis Dreyfus (1)                               Louis Louis-Dreyfus — French politician (1867–1940)
   0.77  Q7742      person       1638–1715   Louis XIV (1)                                   Louis XIV of France — King of France and Navarre from 1643 to 1715 (1638-1715)
   0.51  Q3060240   person       1852–1922   Lur-Saluces (1)                                 Eugène de Lur-Saluces — French journalist (1852-1922)
+  0.60  Q10953913  null                     luxury (1)                                      luxury — behavior, expenses or equipment that far exceed the average standard of living of a socie
   0.58  Q158838    person       1808–1893   MacMahon (1)                                    Patrice de MacMahon — third President of the French Republic (1808–1893)
   0.45  Q9458      person       571–632     Mahomet (1)                                     Muhammad — Arabian political leader and the founder of Islam (c. 570–632)
   0.66  Q81126     place                    Manchuria (1)                                   Manchuria — geographic region in Northeast Asia
@@ -304,6 +366,7 @@ Auto: fed to the lake: 386
   0.58  Q459914    person       1838–1925   Méline (1)                                      Jules Méline — French politician (1838-1925)
   0.56  Q1373343   work                     Memorabilia (1)                                 Memorabilia — 371 BCE collection of Socratic dialogues
   0.71  Q59488     organisation             Merovingians (1)                                Merovingian dynasty — Frankish aristocratic family that ruled from the 5th century to 751
+  0.64  Q35277     null                     metaphysics (1)                                 metaphysics — branch of philosophy dealing with the nature, structure, components and fundamental 
   0.76  Q1209859   work         1764–       Minna von Barnhelm (1)                          Minna von Barnhelm — play written by Gotthold Ephraim Lessing
   0.83  Q687       person       1622–1673   Molière (1)                                     Molière — French playwright and actor (1622–1673)
   0.53  Q561583    person       1846–1929   Monis (1)                                       Ernest Monis — French politician (1846-1929)
@@ -312,6 +375,7 @@ Auto: fed to the lake: 386
   0.40  Q2475967   person       1841–1914   Mun (1)                                         Adrien Albert Marie de Mun — French politician (1841–1914)
   0.69  Q12191     place                    Nantes (1)                                      Nantes — city in Loire-Atlantique, Pays de la Loire, France
   0.61  Q219825    null         1792–1795   National Convention (1)                         National Convention — single-chamber assembly in France from 21 September 1792 to 26 October 1795
+  0.58  Q20859012  null                     natural rights (1)                              natural rights — rights not contingent upon the laws and therefore universal and inalienable
   0.65  Q332       null                     Neptune (1)                                     Neptune — eighth and farthest planet from the Sun in the Solar System, mainly composed of ice and 
   0.61  Q60        polity       1624–       New York (1)                                    New York City — most populous city in the United States
   0.50  Q1002432   place        1814–       New-Harmony (1)                                 New Harmony — human settlement in Posey County, Indiana, United States of America
@@ -334,6 +398,7 @@ Auto: fed to the lake: 386
   0.46  Q273626    null         1794–       Polytechnique (1)                               École polytechnique — French engineering grande école (selective higher education institution)
   0.72  Q1027800   polity       1806–       Pottsville (1)                                  Pottsville — city in central Schuylkill County, Pennsylvania, United States
   0.78  Q1167658   work         1847–       Poverty of Philosophy (1)                       The Poverty of Philosophy — essay by Karl Marx
+  0.62  Q193203    null                     predestination (1)                              predestination — theological doctrine
   0.55  Q710052    person       1870–1940   Professor Bougie (1)                            Célestin Bouglé — French philosopher (1870-1940)
   0.48  Q83160     null                     Prometheus (1)                                  Prometheus — Titan, culture hero, and trickster figure in Greek mythology who defied the gods; son
   0.60  Q1279437   work         1657–       Provinciales (1)                                Lettres provinciales — book by Blaise Pascal
@@ -344,6 +409,7 @@ Auto: fed to the lake: 386
   0.49  Q463441    person       1839–1916   Ribot (1)                                       Théodule-Armand Ribot — French psychologist (1839-1916)
   0.79  Q179374    person       1771–1858   Robert Owen (1)                                 Robert Owen — Welsh textile manufacturer and social reformer (1771–1858)
   0.76  Q5463      place                    Rocky Mountains (1)                             Rocky Mountains — major mountain range in western North America
+  0.74  Q162314    place                    Roman law (1)                                   Roman law — legal system of ancient Rome and later the Roman and Byzantine Empire
   0.54  Q33866     person       1858–1919   Roosevelt (1)                                   Theodore Roosevelt — 26th President of the United States from 1901 to 1909 (1858–1919)
   0.45  Q1918252   null                     Rosinante (1)                                   Rocinante — horse of Don Quixote
   0.41  Q159386    organisation             Rothschilds (1)                                 Rothschild family — family descending from Mayer Amschel Rothschild
@@ -356,16 +422,20 @@ Auto: fed to the lake: 386
   0.79  Q22670     person       1759–1805   Schiller (1)                                    Friedrich Schiller — German playwright, poet, philosopher and historian (1759–1805)
   0.63  Q71092     polity       1852–1870   Second Empire (1)                               Second French Empire — government of France under Napoleon III, from 1852 to 1870
   0.60  Q3057186   person       1866–1955   Seillière (1)                                   Ernest Seillière — French writer (1866-1955)
+  0.62  Q103350    null                     serfdom (1)                                     serfdom — status of many peasants under feudalism
   0.74  Q218578    work         1849–       Seven Lamps of Architecture (1)                 The Seven Lamps of Architecture — Essay on architecture by John Ruskin
   0.75  Q81720     place                    Silesia (1)                                     Silesia — region of Central Europe now located mostly in Poland, with small parts in the Czech Rep
   0.56  Q124073    person       1773–1842   Sismondi (1)                                    Jean Charles Léonard de Sismondi — Swiss economist and historian (1773-1842)
   0.78  Q1528836   organisation 1833–       society of Saint Vincent de Paul (1)            Society of Saint Vincent de Paul — international charity organization of lay Catholics
+  0.60  Q1130390   null                     state of nature (1)                             state of nature — hypothetical conditions of human life before society
   0.60  Q48235     null         300 BC–     Stoics (1)                                      stoicism — school of Hellenistic philosophy who held that the practice of virtue suffices to attai
   0.46  Q8486557   work                     Struggles of the Classes (1)                    The Class Struggles in France, 1848 to 1850 — essay by Karl Marx
   0.60  Q123399    person       1871–1944   Sudekum (1)                                     Albert Südekum — German politician (1871-1944)
   0.76  Q3492      place                    Sumatra (1)                                     Sumatra — island in western Indonesia, westernmost of the Sunda Islands
+  0.61  Q332425    null                     surplus value (1)                               surplus value — central concept in Karl Marx's theory of value and critique of political economy
   0.80  Q432139    organisation 1789–1967   Tammany Hall (1)                                Tammany Hall — New York political organization
   0.54  Q315372    person       1843–1904   Tarde (1)                                       Gabriel Tarde — French sociologist (1843–1904)
+  0.62  Q52389     null                     tariff (1)                                      tariff — tax on the import and export of goods
   0.41  Q639137    null         1861–1942   Temps (1)                                       Le Temps — French newspaper (1861-1942)
   0.58  Q84204     person       1873–1957   Théodore Koerner (1)                            Theodor Körner — Soldier, mayor of Vienna, federal president of Austria (1873-1957)
   0.70  Q194450    place                    Thermopylae (1)                                 Thermopylae — ancient fortified passage in central Greece
@@ -391,7 +461,7 @@ Auto: fed to the lake: 386
   0.60  Q8676      war          1861–1865   War of Secession (1)                            American Civil War — 1861–1865 civil war in the United States between the North and the South over
   0.67  Q504       person       1840–1902   Zola (1)                                        Émile Zola — French novelist, journalist, playwright, and poet (1840–1902)
 
-Review: not fed until a human flips them (overrides): 123
+Review: not fed until a human flips them (overrides): 122
   conf  qid        type         dates       name (mentions) + other forms                  label — description
   0.78  Q19075784  work         1891–       November (9) + Besides                          Besides the Autumn poets sing — poem by Emily Dickinson
         the name is one of its aliases; 1891, before the era; 1 sitelinks; 8 mentions; no other candidate; held: a one-word name for an item known to 1 sites; also as Besides (1)
@@ -527,8 +597,6 @@ Review: not fed until a human flips them (overrides): 123
         only the start of its name matches; undated; 120 sitelinks; 1 mention; next: Q467361 Esaias van de Velde; held: only the start of its name matches
   0.38  Q6813432   organisation             Etat-Major (1)                                  military staff — group of military officers that are responsible for the needs of a unit
         only the start of its name matches; undated; 52 sitelinks; 1 mention; next: Q495430 general staff; held: only the start of its name matches; Q495430 general staff is close behind
-  0.70  Q26713336  work         1638–       Eucharist (1)                                   Eucharist — painting by Nicolas Poussin
-        the name is its label; 1638, before the era; 1 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 1 sites
   0.58  Q1408      polity       1787–       Gard (1)                                        New Jersey — state of the United States of America
         only the start of its name matches; 1787–, in the era 1905–1908; 232 sitelinks; 1 mention; next: Q492374 Gardelegen; held: only the start of its name matches
   0.53  Q1206189   organisation 1844–       German Catholic (1)                             German Catholics — German catholic dissidence movement
@@ -640,7 +708,7 @@ Review: not fed until a human flips them (overrides): 123
   0.47  Q1105983   place        1880–       Veri (1)                                        Vérin — commune in Loire, France
         only the start of its name matches; 1880–, in the era 1905–1908; 37 sitelinks; 1 mention; next: Q1438968 Vérines; held: only the start of its name matches; a one-word name for an item known to 37 sites
 
-Book-only names: 126, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+Book-only names: 133, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
   "Marx": 'Q9061', // Karl Marx (in the shelf)
   "Jaurès": 'Q12688', // Jean Jaurès (in the shelf)
   "Renan": 'Q157155', // Ernest Renan (in the shelf)
@@ -701,6 +769,7 @@ Book-only names: 126, names the lake does not get as aliases, since they would t
   "Monceaules Mines": 'Q457728', // Montceau-les-Mines (in the shelf)
   "Mountain": 'Q820122', // The Mountain (in the shelf)
   "Murat": 'Q151173', // Joachim Murat (in the shelf)
+  "pensions": 'Q156223', // pension (in the shelf)
   "Priscilla": 'Q2462868', // Catacomb of Priscilla (in the shelf)
   "Romans": 'Q1747689', // Ancient Rome (in the shelf)
   "Saint Simon": 'Q82934', // Claude Henri de Rouvroy, comte de Saint-Simon (in the shelf)
@@ -767,6 +836,13 @@ Book-only names: 126, names the lake does not get as aliases, since they would t
   "Vendéens": 'Q8628', // War in the Vendée (in the shelf)
   "Vilredo Pareto": 'Q11031', // Vilfredo Pareto (in the shelf)
   "Zola": 'Q504', // Émile Zola (in the shelf)
+  None proposed for 6, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "Utopias" (Q131156 utopia): the idea, by the book’s words “utopias”, “utopian”, “utopia” (ideas.mjs), 17 December 2026
+    "Bill of Rights" (Q191296 bill of rights): the idea, by the book’s words “bill of rights” (ideas.mjs), 17 December 2026
+    "bills of exchange" (Q2251325 bill of exchange): the idea, by the book’s words “bills of exchange” (ideas.mjs), 17 December 2026
+    "divine right" (Q839452 divine right of kings): the idea, by the book’s words “divine right” (ideas.mjs), 17 December 2026
+    "Established Church" (Q2325038 state church): the idea, by the book’s words “established church” (ideas.mjs), 17 December 2026
+    "liberty of opinion" (Q277569 freedom of thought): the idea, by the book’s words “liberty of opinion” (ideas.mjs), 17 December 2026
 
 Skipped by the overrides: 44
   "French" (45) → Q30971 French Polynesia: an adjective
@@ -814,9 +890,7 @@ Skipped by the overrides: 44
   "Son of God" (1) → Q302 Jesus Christ: Christ, by a title
   "Vazeilles" (1) → Q244763 Vazeilles-près-Saugues: a deputy
 
-Unresolved: 252
-  "Utopias" (24): no candidate fits: Q121535182 Utopías (undated and little known (2 sitelinks): a namesake); Q105516044 Utopiastadt (undated and little known (3 sitelinks): a namesake); Q126094023 Utopías del 68. De París y Praga a China y México (undated and little known (0 sitelinks): a namesake)
-        c01-p46: …ourse of things; and inversely the makers of [Utopias] have always claimed that the actual state of…
+Unresolved: 249
   "Marxian" (19): no candidate fits: Q109331196 Marxiáns (undated and little known (1 sitelinks): a namesake); Q112516025 Marxiano Melotti (first dated 1970, after 1908)
         c101-p10: …to group together forces which, according to [Marxian] conceptions, should normally be antagonistic…
   "Parliamentary Socialists" (18): Wikidata has no item of that name
@@ -957,8 +1031,6 @@ Unresolved: 252
         c104-p110: …en been accused, while French Socialists and [Belgian Sociologists], on the contrary, … !
   "Bibliothèque" (1): no candidate fits: Q193563 Bibliothèque nationale de France (first dated 1994, after 1908); Q2901478 National Library of the Kingdom of Morocco (first dated 1924, after 1908)
         c107-n66: …lectures given by several professors) in the [Bibliothèque] des sciences sociales, p. 328.
-  "Bill of Rights" (1): no candidate is a person, place, polity, battle, war, organisation or work
-        c01-p89: …ly inspired by the admiration excited by the [Bill of Rights] placed at the head of each American constitu…
   "Bismarckian" (1): no candidate is a person, place, polity, battle, war, organisation or work
         c106-p172: …hich was taken very seriously as long as the [Bismarckian] persecutions maintained a warlike spirit in …
   "Brothers" (1): no candidate fits: Q4975653 Brothers (dated 1973, after 1908)
@@ -1025,8 +1097,6 @@ Unresolved: 252
         c105-p40: … the moment by a frenzied desire for renown. [Enfeebled] classes habitually put their trust in people…
   "English Trade Unionism" (1): Wikidata has no item of that name
         c107-p112: …hey served to protect routine. If we examine [English Trade Unionism] closely, we find that it also is strongly im…
-  "Established Church" (1): no candidate fits: Q139685194 Established Church, Sectarian People (undated and little known (0 sitelinks): a namesake)
-        c106-p155: … Protestant peoples, the more vigorously the [Established Church] is assailed by dissident sects the greater t…
   "Failing" (1): no candidate fits: Q139810092 Failing Forward (undated and little known (0 sitelinks): a namesake)
         c106-p112: …ry VIII., to directly influence the Church. “[Failing] that method,” said Taine, “he adopts another…
   "Fifth Estate" (1): no candidate fits: Q16992134 Fifth Estate Theatre Company (undated and little known (1 sitelinks): a namesake)

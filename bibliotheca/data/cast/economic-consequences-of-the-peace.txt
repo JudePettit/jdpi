@@ -1,13 +1,14 @@
-The Economic Consequences of the Peace: the cast — 592 names the lake does not know, seen at least once (Wikidata: 0 requests, 4242 answers from the cache)
-  resolved 192 into 188 records: 185 auto (fed to the lake), 3 review (fed once a human flips them); 282 unresolved; 118 skipped by the overrides
-  threshold 0.75; 304 overrides; era 1870–1920, names bound to 1920 (1919 for a name only a note uses)
+The Economic Consequences of the Peace: the cast — 645 names the lake does not know, seen at least once (Wikidata: 0 requests, 3 answers from the cache)
+  resolved 246 into 242 records: 239 auto (fed to the lake), 3 review (fed once a human flips them); 281 unresolved; 118 skipped by the overrides
+  threshold 0.75; 358 overrides; era 1870–1920, names bound to 1920 (1919 for a name only a note uses)
 
-Auto: fed to the lake: 185
+Auto: fed to the lake: 239
   conf  qid        type         dates       name (mentions) + other forms                  label — description
   0.48  Q687013    war                      Reparation (127)                                World War I reparations — war reparations
   0.85  Q46        place                    Europe (121)                                    Europe — terrestrial continent located in north-western Eurasia
   0.70  Q34296     person       1856–1924   President (83)                                  Woodrow Wilson — 28th President of the United States (1913–1921)
   0.86  Q2144947   organisation 1919–1930   Reparation Commission (54)                      Inter-Allied Reparations Commission — body established by the Treaty of Versailles
+  0.78  Q170924    null                     interest (50)                                   interest — fee paid by a debtor to a creditor for borrowed capital
   0.88  Q134982    person       1863–1945   Prime Minister (41) + Lloyd George              David Lloyd George — Prime Minister of the United Kingdom from 1916 to 1922
   0.61  Q253224    null         1918–       Armistice (38)                                  Armistice of Compiègne — armistice during First World War between Allies and Germany
   0.91  Q90        place        300 BC–     Paris (32)                                      Paris — capital and most populous city in France
@@ -17,16 +18,23 @@ Auto: fed to the lake: 185
   0.95  Q171730    person       1841–1929   Clemenceau (19)                                 Georges Clemenceau — Prime Minister of France, 1906–1909 and 1917–1920 (1841–1929)
   0.72  Q38130     organisation 1919–1946   League (18)                                     League of Nations — 20th-century international organisation, predecessor to the United Nations
   0.62  Q199820    null         1919–1920   Conference (17)                                 Paris Peace Conference — meeting of the Allied Powers after World War I
+  0.76  Q8161      null                     taxation (15)                                   tax — mandatory financial charge or other type of levy imposed on a taxpayer (an individual or leg
   0.91  Q584       place                    Rhine (14)                                      Rhine — river in Western Europe to the North Sea
   0.93  Q1137      place        –2016       Lorraine (12)                                   Lorraine — cultural region in France
   0.93  Q560183    organisation 1876–1945   Reichsbank (12)                                 Reichsbank — bank
   0.84  Q27509     place                    Central Europe (11)                             Central Europe — region of Europe
   0.67  Q35236     person       1874–1964   Hoover (11)                                     Herbert Hoover — president of the United States from 1929 to 1933 (1874–1964)
   0.60  Q179586    person       1868–1930   Klotz (11)                                      Louis-Lucien Klotz — French journalist and politician (1868-1930)
+  0.86  Q555911    organisation             private property (10)                           private property — legal designation of the ownership of property by non-governmental legal entiti
   0.59  Q55        polity       1795–       Holland (9)                                     Netherlands — one of the four autonomous countries of the Kingdom of the Netherlands; with territo
   0.59  Q32        polity       1815–       Luxemburg (8)                                   Luxembourg — country in Western Europe
+  0.71  Q43109     null                     plebiscite (8)                                  referendum — direct and universal vote in which an entire electorate is invited to vote on a parti
+  0.76  Q8432      null                     civilization (7)                                civilization — organized cultural society that encounters many communities, on a scale of a nation
+  0.67  Q86757     null                     expropriation (7)                               expropriation — seizure of private property without full compensation under government authority
+  0.75  Q35865     null                     inflation (7)                                   inflation — rise in price level in an economy over time
   0.87  Q1653      place                    Danube (6)                                      Danube — second-longest river in Europe
   0.76  Q1644      place                    Elbe (6)                                        Elbe — major river in Central Europe
+  0.69  Q1935127   null                     exchange value (6)                              exchange value — attribute of a commodity
   0.84  Q84        place        47–         London (6)                                      London — capital and largest city of England and the United Kingdom
   0.84  Q174807    place                    Old World (6)                                   Old World — collectively Africa, Asia and Europe
   0.67  Q2906848   null         1914–1919   Blockade of Germany (5)                         Blockade of Germany — 1914 WWI naval blockade
@@ -35,26 +43,40 @@ Auto: fed to the lake: 185
   0.75  Q2677      person       1859–1941   Kaiser (5) + German Emperor                     Wilhelm II — as King of Prussia last German Emperor from 1888 to 1918 (1859–1941)
   0.66  Q1394      person       1870–1924   Lenin (5)                                       Vladimir Lenin — Russian revolutionary, politician, political theorist, and founder of the Soviet 
   0.78  Q552       place                    Oder (5)                                        Oder — river in Central Europe flowing from the Czech Republic and along the Poland–Germany border
+  0.42  Q3561101   null                     profiteers (5)                                  profiteering — act of making a profit by methods considered unethical
+  0.67  Q3024789   null                     public debt (5)                                 government debt — total financial liabilities of a government sector, accumulated through borrowin
+  0.71  Q17946     null                     public opinion (5)                              public opinion — aggregate of individual attitudes or beliefs held by the adult population
   0.50  Q26167     polity       1058–1866   Schleswig (5)                                   Duchy of Schleswig — a Danisch duchy, existing until 1864/1866 now divided between Germany and Den
   0.77  Q3042701   polity       1918–       1918 United Kingdom general election (4)        1918 United Kingdom general election — general election held in the United Kingdom
+  0.70  Q152074    null                     bankruptcy (4)                                  bankruptcy — legal process through which people or other entities who cannot repay debts to credit
+  0.69  Q273976    null                     blockade (4)                                    blockade — effort to cut off supplies from a particular area by force
   0.84  Q27468     place                    Eastern Europe (4)                              Eastern Europe — eastern part of Europe
+  0.66  Q773009    null                     equality (4)                                    equality — principle of equal treatment of individuals in terms of rights and obligations, taking 
+  0.47  Q191159    null                     laboring classes (4)                            working class — social class composed of members of the society employed in lower tier jobs
   0.56  Q2788498   person       1872–1931   Loucheur (4)                                    Louis Loucheur — French politician (1872–1931)
   0.68  Q828       place                    New World (4)                                   Americas — North America and South America taken together as a single continent or landmass
   0.78  Q5622      place                    Niemen (4)                                      Neman — river in eastern Europe
+  0.69  Q6498684   null                     ownership (4)                                   ownership — legal concept; relationship between a legal person and property conferring exclusive c
   0.64  Q151993    place                    Ruhr (4)                                        Ruhr Region — urban area in North Rhine-Westphalia, Germany
   0.79  Q81720     place                    Silesia (4)                                     Silesia — region of Central Europe now located mostly in Poland, with small parts in the Czech Rep
+  0.68  Q484830    null                     barter (3)                                      barter — immediate and direct reciprocal exchange of goods or services without use of money
   0.60  Q8442      person       1815–1898   Bismarck (3)                                    Otto von Bismarck — German statesman and Chancellor (1815-1898)
   0.63  Q3888431   null                     Carthaginian Peace (3)                          Carthaginian peace — brutal peace imposed after war
   0.68  Q1792      place        997–        Danzig (3)                                      Gdańsk — city and capital of the Pomeranian Voivodeship on the Baltic coast of northern Poland
   0.84  Q215669    organisation 1914–1918   Entente (3)                                     Allies of the First World War — opposing side to the Central Powers in World War I
   0.56  Q152666    person       1862–1952   Hughes (3)                                      Billy Hughes — Australian politician (1862–1952), 7th Prime Minister of Australia from 1915 to 192
   0.57  Q297793    person       1860–1952   Orlando (3)                                     Vittorio Emanuele Orlando — Italian diplomat (1860–1952)
+  0.70  Q10931     null                     revolution (3)                                  revolution — fundamental change in power or organizational structures that takes place in a relati
   0.82  Q21195     place                    Scandinavia (3)                                 Scandinavia — region in Northern Europe
   0.72  Q7509160   person       1857–1932   Sidney Low (3)                                  Sidney James Mark Low — British journalist and historian (1857-1932)
+  0.60  Q7524588   null                     sinking fund (3)                                sinking fund — fund established by an economic entity by setting aside revenue over a period of ti
   0.62  Q156607    organisation 1914–1918   Spartacism (3) + Spartacus                      Spartacus League — Marxist revolutionary movement in Germany during World War I
+  0.68  Q52389     null                     tariff (3)                                      tariff — tax on the import and export of goods
   0.69  Q50008     null         1785–       Times (3)                                       The Times — British daily national newspaper based in London
+  0.67  Q22082330  null                     tyranny (3)                                     tyranny — behavior of an absolute ruler who is unrestrained by law, or one who has usurped a legit
   0.77  Q621       place        1624–       Versailles (3)                                  Versailles — French city and commune in Yvelines, in Île-de-France
   0.82  Q27496     place                    Western Europe (3)                              Western Europe — western part of the European continent
+  0.65  Q192796    null                     balance of trade (2)                            balance of trade — difference between the monetary value of exports and imports
   0.50  Q746232    person       1859–1940   Barnes (2)                                      George Barnes — Scottish politician (1859-1940)
   0.66  Q688332    person       1846–1923   Bilinski (2)                                    Leon Biliński — Polish and Austrian politician (1846–1923)
   0.64  Q39193     polity                   Bohemia (2)                                     Bohemia — historical region in the Czech Republic
@@ -64,10 +86,15 @@ Auto: fed to the lake: 185
   0.74  Q239       place                    Brussels (2)                                    Brussels — municipality in the Brussels-Capital Region and capital of Belgium
   0.65  Q6454      place                    Calais (2)                                      Calais — commune in Pas-de-Calais, France
   0.75  Q350       polity       1–          Cambridge (2)                                   Cambridge — city in Cambridgeshire, England
+  0.59  Q1671781   null                     capital goods (2)                               capital good — durable good (one that does not quickly wear out) that is used in the production of
   0.74  Q152283    organisation 1914–1918   Central Powers (2)                              Central Powers — military coalition in World War I
+  0.80  Q8465      war                      civil war (2)                                   civil war — war between organized groups within the same sovereign state or republic
+  0.66  Q476300    null                     competition (2)                                 competition — rivalry where multiple parties strive for a goal which cannot be shared
+  0.64  Q275038    null                     confiscation (2)                                confiscation — legal form of seizure by a public authority
   0.57  Q3810352   person       1880–1941   Dr. Stamp (2)                                   Josiah Stamp, 1st Baron Stamp — British industrialist, economist, civil servant, statistician, wri
   0.49  Q3261768   person       1859–1946   Dubois (2)                                      Louis Dubois — French politician (1859-1946)
   0.74  Q4198      place                    Erzgebirge (2)                                  Ore Mountains — mountain range in central Europe
+  0.67  Q168247    null                     famine (2)                                      famine — widespread scarcity of food followed by regional malnutrition, starvation, epidemic, and 
   0.61  Q3566048   null                     Freedom of the Seas (2)                         freedom of the seas — principle in the law of the sea
   0.62  Q214321    person       1870–1950   General Smuts (2)                               Jan Christiaan Smuts — South African statesman and military leader (1870–1950)
   0.36  Q877351    null                     George Washington (2)                           SS George Washington — ship
@@ -79,19 +106,24 @@ Auto: fed to the lake: 185
   0.68  Q386496    polity       1910–1918   Montenegro (2)                                  Kingdom of Montenegro — 1910–1918 kingdom in Southeastern Europe
   0.52  Q12661     null         1790–       Nord (2)                                        Nord — French department in Hauts-de-France
   0.43  Q12689     null         1790–       Pas de Calais (2)                               Pas-de-Calais — French department
+  0.42  Q179179    null                     rate of interest (2)                            interest rate — percentage of a sum of money charged for its use
   0.62  Q1692699   null         1834–       Royal Statistical Society (2)                   Royal Statistical Society — British learned society
+  0.66  Q156595    null                     self-determination (2)                          self-determination — principle in international law; the right of peoples to freely choose their s
   0.75  Q5428      place                    Siberia (2)                                     Siberia — geographical region of Russia comprising North Asia
+  0.66  Q184840    null                     smuggling (2)                                   smuggling — illegal transportation of goods or people
   0.63  Q39865     place                    Spa (2)                                         Spa — city in Wallonia, Belgium
   0.70  Q7645030   organisation             Supreme Economic Council (2)                    Supreme Economic Council — council established at the Paris Peace Conference in February 1919
   0.65  Q192924    null         1919–       Treaty of Saint-Germain-en-Laye (2)             Treaty of Saint-Germain-en-Laye — treaty signed on 10 September 1919
   0.82  Q1741      polity       100 BC–     Vienna (2)                                      Vienna — capital of and state in Austria
   0.58  Q61        place        1790–       Washington (2)                                  Washington, D.C. — capital city of the United States of America
   0.78  Q35525     place        1800–       White House (2)                                 White House — official residence and office of the President of the United States
+  0.37  Q420062    null                     accumulation of capital (1)                     capital accumulation — gathering or amassing of objects of value; the increase in wealth through c
   0.52  Q108375649 null                     Act of Algeciras (1)                            Act of Algeciras — act resulting through the Algeciras Conference that led to France controlling M
   0.73  Q13924     place                    Adriatic (1)                                    Adriatic Sea — body of water between the Italian Peninsula and the Balkan Peninsula
   0.65  Q15        place                    Africa (1)                                      Africa — continent
   0.55  Q466663    organisation 1919–1923   American Relief Commission (1)                  American Relief Administration — US military effort to prevent starvation in Europe
   0.67  Q41604     place                    Amiens (1)                                      Amiens — commune in Somme, France
+  0.63  Q31895     null                     anarchy (1)                                     anarchy — society without a publicly enforced government or violently enforced political authority
   0.64  Q12892     place                    Antwerp (1)                                     Antwerp — city and municipality in the Flemish Region of Belgium; capital and largest city of Antw
   0.48  Q627083    null         1889–       Arbeiter Zeitung (1)                            Arbeiter-Zeitung — daily newspaper of the Social Democrat Party and published in Austria (1889-199
   0.52  Q19008     person       1848–1930   Balfour (1)                                     Arthur Balfour — British Prime Minister, Conservative politician, and statesman (1848-1930)
@@ -99,14 +131,17 @@ Auto: fed to the lake: 185
   0.55  Q506620    person       1864–1931   Ballod (1)                                      Kārlis Balodis — Economist and Member of the Parliament of Latvia (1864-1931)
   0.80  Q5092      place        1729–       Baltimore (1)                                   Baltimore — city in Maryland, United States
   0.82  Q183231    organisation 1694–       Bank of England (1)                             Bank of England — central bank of the United Kingdom
+  0.63  Q52090     null                     bourgeoisie (1)                                 bourgeoisie — Social class originating among medieval European townspeople, later denoting the pro
   0.62  Q1799      place        1214–       Breslan (1)                                     Wrocław — city in the Lower Silesian Voivodeship, southwestern Poland, and historical capital of S
   0.73  Q23154     polity       1155–       Bristol (1)                                     Bristol — city in South West England, United Kingdom
   0.76  Q222595    organisation 1707–       British Army (1)                                British Army — United Kingdom military land warfare branch of the British Armed Forces
   0.76  Q38272     place                    British Isles (1)                               British Isles — group of islands in northwest Europe
   0.63  Q213622    person       1869–1928   Brockdorff-Rantzau (1)                          Ulrich von Brockdorff-Rantzau — German diplomat (1869-1928)
   0.38  Q269267    null         1919–       Bulgarian Treaty (1)                            Treaty of Neuilly-sur-Seine — 1919 peace treaty between Bulgarian and the Allies after World War I
+  0.54  Q820602    null                     capital levy (1)                                capital levy — type of tax
   0.65  Q18869     place                    Caucasus (1)                                    Caucasus — region spanning Europe and Asia
   0.78  Q1064547   person       1847–1932   Charles Gide (1)                                Charles Gide — French economist and historian (1847–1932)
+  0.57  Q205884    null                     circulating capital (1)                         Circulating capital — items that exist only to create services or goods
   0.63  Q3104      place                    Coblenz (1)                                     Koblenz — German city on the banks of the Rhine and of the Moselle
   0.69  Q365       place                    Cologne (1)                                     Cologne — most populous city in North Rhine-Westphalia, Germany
   0.75  Q704368    person       1858–1938   Colonel House (1)                               Edward Mandell House — American diplomat with important role in WW I peace negotiations (1858-1938
@@ -114,14 +149,20 @@ Auto: fed to the lake: 185
   0.29  Q5172538   null                     Council of Foreign Bondholders (1)              Corporation of Foreign Bondholders — UK business
   0.61  Q218819    null                     customs union (1)                               customs union — type of trade bloc with a free trade area and common external tariff
   0.68  Q29552     organisation 1828–       Democratic (1)                                  Democratic Party — American political party
+  0.60  Q863946    null                     diminishing returns (1)                         diminishing returns — additional factor of production resulting in smaller increase in output
+  0.61  Q331662    null                     disarmament (1)                                 disarmament — arms or troop cuts to ease tensions, cut costs, modernize or address personnel short
   0.53  Q944201    person                   Don Quixote (1)                                 Alonso Quijano — protagonist of Don Quixote
   0.72  Q193826    place                    Douai (1)                                       Douai — commune in Nord, France
   0.78  Q1731      place        1206–       Dresden (1)                                     Dresden — capital city of the Free State of Saxony in Germany
   0.74  Q7731298   work         1904–       Dynasts (1)                                     The Dynasts — 1904 play by Thomas Hardy
   0.62  Q103801    null         1773–1945   East Prussia (1)                                East Prussia — province of Prussia
+  0.62  Q187668    null                     emigration (1)                                  emigration — act of leaving one's country or region with the intent to settle permanently or tempo
   0.78  Q959198    person       1875–1937   Eric Geddes (1)                                 Eric Geddes — British politician (1875-1937)
   0.62  Q361       war          1914–1918   European War (1)                                World War I — 1914–1918 global conflict
+  0.62  Q159579    null                     excise (1)                                      excise — goods tax levied at the moment of manufacture rather than sale
+  0.64  Q37739     null                     feudalism (1)                                   feudalism — combination of legal and military customs and form of government in medieval Europe
   0.72  Q1647      place                    Fiume (1)                                       Rijeka — city and settlement in Primorje-Gorski Kotar County, Croatia
+  0.58  Q1113011   null                     fixed capital (1)                               fixed capital — concept in accounting and economics
   0.67  Q192615    person       1851–1929   Foch (1)                                        Ferdinand Foch — French marchal and military theorist (1851–1929)
   0.80  Q46083     war          1870–1871   Franco-German war (1)                           Franco-Prussian War — 1870–1871 military conflict of the Second French Empire versus Prussia and i
   0.58  Q33785776  organisation –1942       French Senate (1)                               french senate — upper chamber of France
@@ -135,11 +176,13 @@ Auto: fed to the lake: 185
   0.68  Q15979     place                    Kehl (1)                                        Kehl — town in southwest Germany
   0.45  Q924289    null         1441–       King’s College (1)                              King's College — college of the University of Cambridge
   0.55  Q1795887   null         1798–1945   Kölnische Zeitung (1)                           Kölnische Zeitung — German newspaper, 1798-1945
+  0.60  Q1643989   null                     legal tender (1)                                legal tender — medium of payment allowed by law or recognized by a legal system to be valid for me
   0.67  Q622441    organisation 1859–1988   Liberal Party (1)                               Liberal Party — major political party in the United Kingdom from 1859 to 1988
   0.69  Q648       place                    Lille (1)                                       Lille — city and commune in Nord, Hauts-de-France, Northern France
   0.72  Q2353353   place                    Lower Silesia (1)                               Lower Silesia — western part of historical region of Silesia
   0.76  Q1733      polity                   Magdeburg (1)                                   Magdeburg — capital city of the German state of Saxony-Anhalt
   0.63  Q4918      place                    Mediterranean (1)                               Mediterranean Sea — sea between Europe, Africa and Asia
+  0.40  Q43637     null                     monopolies (1)                                  monopoly — market structure with a single firm dominating the market
   0.75  Q1667      place                    Moselle (1)                                     Moselle — river in Western Europe
   0.46  Q731635    null         1756–       Mount Vernon (1)                                Mount Vernon — plantation estate of George Washington, in Fairfax County, Virginia, United States
   0.57  Q685918    organisation 1850–       National Bank (1)                               National Bank of Belgium — central bank
@@ -152,10 +195,14 @@ Auto: fed to the lake: 185
   0.81  Q47231     person                   Odysseus (1)                                    Odysseus — legendary Greek king of Ithaca
   0.50  Q70054479  place                    Olympus (1)                                     Olympus — mountain home of the gods in Greek mythology
   0.82  Q12996     place        1265–       Ostend (1)                                      Ostend — coastal city in West Flanders, Belgium
+  0.60  Q47433     null                     paper money (1)                                 banknote — form of physical currency made of paper or polymer
+  0.62  Q156223    null                     pension (1)                                     pension — retirement fund
   0.64  Q162062    work                     Pentateuch (1)                                  Pentateuch — first five books of the Bible
   0.82  Q80398     person       494 BC–429 BC Pericles (1)                                    Pericles — Athenian statesman, orator and general (c. 495 – 429 BC)
   0.64  Q1545354   place                    Port of London (1)                              Port of London — port along the banks of the River Thames
   0.57  Q739275    person       1866–1927   Professor Starling (1)                          Ernest Starling — British physiologist (1866–1927)
+  0.63  Q132603    null                     proletariat (1)                                 proletariat — Social class rooted in ancient Rome, defined in Marxism as wage workers who lack the
+  0.40  Q164142    null                     protectorates (1)                               protectorate — territory that is protected diplomatically or militarily by a stronger state
   0.57  Q1779710   null         –1941       Queen’s Hall (1)                                Queen's Hall — former concert hall in Langham Place, London (1893-1941)
   0.44  Q160208    null         –1918       Reichstag (1)                                   Reichstag — parliament of Germany from 1871 to 1918
   0.67  Q41876     place                    Reims (1)                                       Reims — city in Marne, France
@@ -170,19 +217,26 @@ Auto: fed to the lake: 185
   0.44  Q377485    place                    Sinai (1)                                       Mount Sinai — mountain in the Sinai Peninsula of Egypt
   0.77  Q472       place                    Sofia (1)                                       Sofia — capital city of Bulgaria
   0.67  Q182744    place                    St. Quentin (1)                                 Saint-Quentin — commune in Aisne, France
+  0.37  Q2472954   null                     stamp duties (1)                                stamp duty — tax levied on property purchases or documents
+  0.60  Q1365383   null                     standing army (1)                               standing army — permanent, often professional, army
   0.38  Q393       place                    Stettin (1)                                     Szczecin — capital city of the West Pomeranian Voivodeship, Poland
   0.50  Q6602      polity       12 BC–      Strassburg (1)                                  Strasbourg — capital and largest city of Grand Est, located in the historical region of Alsace
   0.65  Q899       null                     Suez Canal (1)                                  Suez Canal — artificial sea-level waterway in Egypt
   0.49  Q346648    person       1876–1945   Tardieu (1)                                     André Tardieu — Prime Minister of France (1876–1945)
   0.41  Q639137    null         1861–1942   Temps (1)                                       Le Temps — French newspaper (1861-1942)
   0.74  Q7709876   organisation 1857–1974   Thames Conservancy (1)                          Thames Conservancy — body responsible for the management of the River Thames in England from 1857 
+  0.64  Q34178     null                     theology (1)                                    theology — study of the nature of deities and religious beliefs
+  0.62  Q184664    null                     tithe (1)                                       tithe — tax of about 10% paid, in kind or in cash, to a civil or religious institution, known sinc
   0.61  Q7243      person       1828–1910   Tolstoy (1)                                     Leo Tolstoy — Russian author (1828–1910)
   0.38  Q740724    null         1814–       Treaty of Paris of 1814 (1)                     Treaty of Paris — 1814 treaty
   0.37  Q233688    null         1815–       Treaty of Paris of 1815 (1)                     Treaty of Paris — 1815 treaty to close the napoleonoc wars
   0.46  Q3138      place        16 BC–      Trèves (1)                                      Trier — city in Rhineland-Palatinate, Germany
   0.84  Q3012      place        1181–       Ulm (1)                                         Ulm — large city in Baden-Württemberg, Germany
   0.83  Q66096     organisation 1789–       United States Senate (1)                        United States Senate — upper house of the United States Congress
+  0.63  Q131156    null                     Utopia (1)                                      utopia — community or society possessing highly desirable or perfect qualities
+  0.59  Q178074    null                     veto (1)                                        veto power — power to unilaterally stop an official action
   0.57  Q675003    null         1721–       Vossische Zeitung (1)                           Vossische Zeitung — newspaper published in Berlin, Germany (1751–1934)
+  0.58  Q6821213   null                     wages (1)                                       wage — distribution of a security paid by an employer to an employee
   0.81  Q161531    work         1863–       War and Peace (1)                               War and Peace — 1869 novel by Leo Tolstoy
   0.66  Q270       place                    Warsaw (1)                                      Warsaw — capital and largest city of Poland
   0.59  Q189960    place                    Westminster (1)                                 Westminster — area of the City of Westminster in the London Region in England
@@ -199,7 +253,7 @@ Review: not fed until a human flips them (overrides): 3
   0.66  Q83372     organisation 1903–       Bolshevism (4)                                  Bolsheviks — faction of the Marxist Russian Social Democratic Labour Party; a major faction in the
         only the start of its name matches; 1903–, in the era 1870–1920; 92 sitelinks; 4 mentions; next: Q115139224 Bolshevism and Armenia; held: only the start of its name matches
 
-Book-only names: 71, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+Book-only names: 80, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
   "Reparation": 'Q687013', // World War I reparations (in the shelf)
   "President": 'Q34296', // Woodrow Wilson (in the shelf)
   "Prime Minister": 'Q134982', // David Lloyd George (in the shelf)
@@ -212,7 +266,9 @@ Book-only names: 71, names the lake does not get as aliases, since they would ta
   "Luxemburg": 'Q32', // Luxembourg (in the shelf)
   "Congress": 'Q11268', // United States Congress (in the shelf)
   "Lenin": 'Q1394', // Vladimir Lenin (in the shelf)
+  "profiteers": 'Q3561101', // profiteering (in the shelf)
   "Schleswig": 'Q26167', // Duchy of Schleswig (in the shelf)
+  "laboring classes": 'Q191159', // working class (in the shelf)
   "Loucheur": 'Q2788498', // Louis Loucheur (in the shelf)
   "New World": 'Q828', // Americas (in the shelf)
   "Bismarck": 'Q8442', // Otto von Bismarck (in the shelf)
@@ -227,6 +283,7 @@ Book-only names: 71, names the lake does not get as aliases, since they would ta
   "Dubois": 'Q3261768', // Louis Dubois (in the shelf)
   "George Washington": 'Q877351', // SS George Washington (in the shelf)
   "Pas de Calais": 'Q12689', // Pas-de-Calais (in the shelf)
+  "rate of interest": 'Q179179', // interest rate (in the shelf)
   "Washington": 'Q61', // Washington, D.C. (in the shelf)
   "Arbeiter Zeitung": 'Q627083', // Arbeiter-Zeitung (in the shelf)
   "Balfour": 'Q19008', // Arthur Balfour (in the shelf)
@@ -256,22 +313,28 @@ Book-only names: 71, names the lake does not get as aliases, since they would ta
   "Tardieu": 'Q346648', // André Tardieu (in the shelf)
   "Temps": 'Q639137', // Le Temps (in the shelf)
   "Tolstoy": 'Q7243', // Leo Tolstoy (in the shelf)
-  None proposed for 15, whose bare form the book uses for others too (the overrides' "shelf": false):
+  None proposed for 21, whose bare form the book uses for others too (the overrides' "shelf": false):
     "Lloyd George" (Q134982 David Lloyd George): David Lloyd George, the Prime Minister of the Conference
     "British Treasury" (Q578269 HM Treasury): to which the author was attached during the war (the preface)
     "Kaiser" (Q2677 Wilhelm II): the Emperor whose abdication and whose trial are in question (Chapters IV and V): Wilhelm II
     "Spartacus" (Q156607 Spartacus League): “Therefore Paris does not love Spartacus” (Chapter VII): the Spartacus League, the German revolutionaries of 1918–19, not the gladiator
     "Cambridge" (Q350 Cambridge): where Sir Eric Geddes spoke (Chapter V)
     "General Smuts" (Q214321 Jan Christiaan Smuts): “President Wilson and General Smuts” (Chapter VII), whose statement on signing the Treaty it quotes: Jan Smuts (1870–1950)
+    "accumulation of capital" (Q420062 capital accumulation): the idea, by the book’s words “accumulation of capital” (ideas.mjs), 17 December 2026
     "American Relief Commission" (Q466663 American Relief Administration): “The American Relief Commission, and they only, saw the European position” (Chapter VII): Hoover’s American Relief Administration
+    "circulating capital" (Q205884 Circulating capital): the idea, by the book’s words “circulating capital” (ideas.mjs), 17 December 2026
     "Dynasts" (Q7731298 The Dynasts): Hardy’s The Dynasts, whose Spirits of the Years and of the Pities speak in Chapter I
     "East Prussia" (Q103801 East Prussia): whose frontier the Niemen now is (Chapter IV)
     "King’s College" (Q924289 King's College): “King’s College, Cambridge, November, 1919”, under the preface: Keynes’s college
+    "monopolies" (Q43637 monopoly): the idea, by the book’s words “monopolies” (ideas.mjs), 17 December 2026
     "National Bank" (Q685918 National Bank of Belgium): “cash deposit in the National Bank of Belgium” (a note to Chapter V)
     "Nitti" (Q367132 Francesco Saverio Nitti): “Signor Nitti, the Prime Minister” of Italy (Chapter VI): Francesco Saverio Nitti (1868–1953)
     "Olympus" (Q70054479 Olympus): “he could write Notes from Sinai or Olympus” (Chapter III): the mountain home of the gods
+    "protectorates" (Q164142 protectorate): the idea, by the book’s words “protectorates” (ideas.mjs), 17 December 2026
+    "stamp duties" (Q2472954 stamp duty): the idea, by the book’s words “stamp duties” (ideas.mjs), 17 December 2026
     "Treaty of Paris of 1814" (Q740724 Treaty of Paris): “the first Treaty of Paris in 1814”, which left a part of the Saar to France (Chapter IV)
     "Treaty of Paris of 1815" (Q233688 Treaty of Paris): “the second Treaty of Paris in 1815” (Chapter IV)
+    "Utopia" (Q131156 utopia): the idea, by the book’s words “utopian”, “utopia” (ideas.mjs), 17 December 2026
 
 Skipped by the overrides: 118
   "German" (183) → Q2677 Wilhelm II: an adjective or a people’s name: the shelf gives “European” to Europe and leaves the rest, as the other volumes do
@@ -393,7 +456,7 @@ Skipped by the overrides: 118
   "Westphalian" (1) → Q153943 Kingdom of Westphalia: an adjective or a people’s name; the lake’s entry is the country, the language or a painting
   "York" (1) → Q42462 York: a piece of “New York” with a note’s mark between
 
-Unresolved: 282
+Unresolved: 281
   "Germans" (23): no candidate fits: Q2429732 Germansweek (undated and little known (11 sitelinks): a namesake); Q779169 Germans Abroad (undated and little known (3 sitelinks): a namesake); Q265891 Germansen River (undated and little known (5 sitelinks): a namesake)
         c03-p02: …urse of the Peace Conference proper with the [Germans] themselves. These tactics were justified by …
   "Associated Powers" (15): Wikidata has no item of that name
@@ -948,8 +1011,6 @@ Unresolved: 282
         c07-p57: …ngdom has been about three times that of the [United Sates], or in proportion to capacity between seven …
   "Upper Silesian" (1): no candidate fits: Q2010924 Upper Silesian Industrial Region (undated and little known (15 sitelinks): a namesake)
         c04-n83: …,000 tons from Upper Silesia (out of a total [Upper Silesian] output of 43,500,000 tons), and the balance …
-  "Utopia" (1): no candidate fits: Q21042749 Utopia (undated and little known (1 sitelinks): a namesake); Q745835 Utopia (dated 2003, after 1920)
-        c02-p02: … In this economic Eldorado, in this economic [Utopia], as the earlier economists would have deemed…
   "Utopian" (1): no candidate is a person, place, polity, battle, war, organisation or work
         c05-p90: …icable. There is nothing in them quixotic or [Utopian]. And they would have opened up for Europe so…
   "Weltwirtschaftszeitung" (1): Wikidata has no item of that name

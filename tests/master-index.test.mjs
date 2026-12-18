@@ -1488,6 +1488,30 @@ test('page: laissez-faire’s See also links economic liberalism and names its s
   assert.deepEqual(errors, []);
 });
 
+// A Broader idea (lake/scripts/relations.mjs BROADER): usury's Facts row links interest and names Wikidata's statement,
+// linked to the revision read; interest's Narrower ideas link usury back with the same source.
+test('page: usury’s Broader idea links interest and names its source; interest’s Narrower ideas link usury', BASE ? pageTest : { skip: 'set JDPI_URL to test the page' }, async t => {
+  const browser = await launch({ args: ['--mute-audio'] });
+  t.after(() => browser.close());
+  const page = await browser.newPage({ viewport: { width: 1300, height: 900 } });
+  const errors = [];
+  page.on('pageerror', e => errors.push(e.message));
+  const row = async (q, key) => {
+    await page.goto(`${BASE}/encyclopedia/index.html#${q}`, { waitUntil: 'domcontentloaded', timeout: 30000 });
+    await page.waitForSelector('#entity .ehead h2', { timeout: 30000 });
+    return page.$$eval('#entity .facts dt', (dts, key) => { const dt = dts.find(d => d.textContent === key); const dd = dt?.nextElementSibling;
+      return dd ? { text: dd.textContent, links: [...dd.querySelectorAll('a')].map(a => [a.textContent, a.getAttribute('href')]) } : null; }, key);
+  };
+  const src = 'https://www.wikidata.org/w/index.php?title=Q157188&oldid=2567796555';
+  const up = await row('Q157188', 'Broader idea');
+  assert.ok(up, 'usury has a Broader idea row');
+  assert.deepEqual(up.links, [['interest', '#Q170924'], ['“usury (Q157188)”', src]]);
+  assert.equal(up.text, 'interest (Wikidata, “usury (Q157188)”, read 17 December 2026)');
+  const down = await row('Q170924', 'Narrower ideas');
+  assert.ok(down?.links.some(([l, h]) => l === 'usury' && h === '#Q157188') && down.links.some(([, h]) => h === src), 'interest lists usury with its source');
+  assert.deepEqual(errors, []);
+});
+
 // Month by Month's adapter (17 November 2026): every link it gives the Master Index opens the Marks tab at that mark.
 test('page: each Month by Month mention opens its mark at the top of the Marks tab, on a wide screen and a phone', BASE ? pageTest : { skip: 'set JDPI_URL to test the page' }, async () => {
   const mentions = ADAPTERS.monthly({ jdpiDir: ROOT });
@@ -1589,7 +1613,8 @@ test('canon adapter: one mention per item, by the Master Index, linked to its li
   // the rest of Tier 2 brought 24 items no reference read names (the review's own memory, or a page that no longer names
   // them): no mention, so no entry until a module names one (CANON_NO_ENTRY).
   assert.deepEqual(memOnly.map(i => i.label), ['Communist Party of the Soviet Union', 'Chinese Communist Party', 'Nazi Party', 'National Fascist Party', 'Winston Churchill', 'Mikhail Gorbachev', 'Pan-Arabism', 'dictatorship', 'balance of threat', 'human security', 'ordoliberalism', 'airpower', 'Blitzkrieg', 'maneuver warfare', "people's war", 'total war', 'Revolution in Military Affairs', 'hybrid warfare', 'attrition warfare', 'Deep operations', 'massive retaliation', 'flexible response', 'Edward Said', 'John H. Herz', 'Graham T. Allison', 'Francis Fukuyama', 'Thomas Schelling', 'Võ Nguyên Giáp', 'Che Guevara', 'David Galula']);
-  assert.deepEqual(memOnly.filter(i => !i.held).map(i => i.q).sort(), [...Object.keys(CANON_NO_ENTRY), 'Q727480'].sort(), 'those with no entry, and ordoliberalism, a related entry');
+  // Attrition warfare (Q831550) is an entry since 17 December 2026, an idea On War names (bibliotheca/scripts/ideas.mjs).
+  assert.deepEqual(memOnly.filter(i => !i.held).map(i => i.q).sort(), [...Object.keys(CANON_NO_ENTRY), 'Q727480', 'Q831550'].sort(), 'those with no entry, ordoliberalism, a related entry, and attrition warfare, an entry by Bibliotheca');
   assert.deepEqual(CANON_BY_QID.get('Q133207').refs, ['VA5P', 'MEM'], 'the Muslim Brotherhood: VA5P names it');
   assert.equal(mentions.length, CANON.length - memOnly.length);
   assert.equal(new Set(mentions.map(m => m.key.qid)).size, mentions.length, 'one mention per item');
@@ -1919,7 +1944,7 @@ const CANON_UNTAGGED_4DEC = {
   Q179671: 'nation state', Q207982: 'Political legitimacy', Q47217: 'civil disobedience',
   Q552284: 'distributive justice', Q2914650: 'identity politics', Q7269: 'monarchy', Q44405: 'theocracy',
   Q79751: 'oligarchy', Q1324222: 'Eurasianism', Q2469844: 'geoeconomics', Q593682: 'sphere of influence',
-  Q219087: 'military strategy', Q80895: 'guerrilla warfare', Q161549: 'European Coal and Steel Community',
+  Q219087: 'military strategy', Q80895: 'guerrilla warfare', Q831550: 'attrition warfare', Q161549: 'European Coal and Steel Community',
   Q194284: 'General Agreement on Tariffs and Trade', Q8889: 'European Parliament',
   Q4173083: 'Eurasian Economic Union', Q191703: 'Organisation of African Unity', Q295875: 'ANZUS',
   Q7268405: 'Quadrilateral Security Dialogue', Q108556886: 'AUKUS', Q702073: 'Concert of Europe',
@@ -2011,7 +2036,7 @@ const CANON_NO_ENTRY = {
   Q193476: 'Pan-Arabism', Q317: 'dictatorship', Q4849975: 'balance of threat', Q302285: 'human security',
   Q4698988: 'airpower', Q56506: 'Blitzkrieg', Q1283371: 'maneuver warfare',
   Q2289477: "people's war", Q154605: 'total war', Q690689: 'Revolution in Military Affairs',
-  Q5953349: 'hybrid warfare', Q831550: 'attrition warfare', Q1194366: 'Deep operations',
+  Q5953349: 'hybrid warfare', Q1194366: 'Deep operations',
   Q1907788: 'massive retaliation', Q605189: 'flexible response', Q201538: 'Edward Said', Q87882: 'John H. Herz',
   Q2663882: 'Graham T. Allison', Q186123: 'Francis Fukuyama', Q206460: 'Thomas Schelling', Q179910: 'Võ Nguyên Giáp',
   Q5809: 'Che Guevara', Q3017939: 'David Galula',
@@ -2482,11 +2507,98 @@ test('committed lake: each See also row is on both its entries, naming the other
     assert.deepEqual(r.rel['See also'], [[other, recs.get(other).label]], `${q} See also ${other}`);
     assert.deepEqual(r.relSrc?.['See also'], [[other, source.title, source.url, source.read]], `${q}: the source beside it`);
   }
-  // No other record carries a See also.
-  assert.deepEqual([...recs.values()].filter(r => r.rel?.['See also'] || r.relSrc).map(r => r.q).sort(), [...new Set(SEE_ALSO.flatMap(r => [r.q, r.target]))].sort());
+  // No other record carries a See also (a relSrc beside a Broader idea is BROADER's, tested below).
+  assert.deepEqual([...recs.values()].filter(r => r.rel?.['See also'] || r.relSrc?.['See also']).map(r => r.q).sort(), [...new Set(SEE_ALSO.flatMap(r => [r.q, r.target]))].sort());
   // Laissez-faire is held as the Ideology of other entries (not by the See also); economic liberalism by Smith's phrase.
   assert.ok([...recs.values()].some(r => (r.rel?.Ideology || []).some(([x]) => x === 'Q171990')), 'laissez-faire is some entry’s Ideology');
   assert.match(recs.get('Q729119').mentions.find(m => m.m === 'neo-classic' && m.u.includes('book=wealth-of-nations-2'))?.c || '', /, 2 times, as system of natural liberty$/);
+});
+
+// "Broader idea" kept by hand beside See also (lake/scripts/relations.mjs BROADER; the IDEAS build of 17 December 2026):
+// each row an idea and the idea it is a kind or a part of, with the source that says so, read on a day; shown on both
+// entries ("Broader idea", "Narrower ideas") with that source, in a full build and in --only alike.
+test('relations: every Broader idea row names its source, at a revision, read on a day, and quotes the statement it rests on', async () => {
+  const { BROADER, SEE_ALSO } = await import('../lake/scripts/relations.mjs');
+  assert.ok(BROADER.length >= 20, `${BROADER.length} rows`);
+  for (const r of BROADER) {
+    const at = `${r.q} under ${r.broader}`;
+    assert.ok(QID.test(r.q) && QID.test(r.broader) && r.q !== r.broader, at);
+    const s = r.source;
+    assert.ok(s && s.title && Number.isInteger(s.revision) && s.revision > 0, `${at}: a title and a revision`);
+    const u = new URL(s.url);
+    if (u.hostname === 'www.wikidata.org') {
+      // Wikidata's own statement, read on the item's page at the revision read: the narrower idea's item.
+      assert.equal(u.searchParams.get('title'), r.q, `${at}: the item read is the narrower idea's`);
+      assert.match(r.why, new RegExp(`(subclass of \\(P279\\)|part of \\(P361\\)): [^;]*\\(${r.broader}\\)`), `${at}: the statement quoted`);
+    }
+    assert.ok(u.searchParams.get('oldid') === String(s.revision), `${at}: the URL holds the revision read (${s.url})`);
+    assert.match(s.read, /^\d{4}-\d{2}-\d{2}$/, `${at}: the day read`);
+    assert.ok(String(r.why || '').length >= 40 && r.why.includes(s.title), `${at}: why, naming the source`);
+  }
+  const pairs = BROADER.map(r => [r.q, r.broader].sort().join(' '));
+  assert.equal(new Set(pairs).size, pairs.length, 'one row per pair, and never both ways');
+  // No idea is its own broader idea by a chain of rows.
+  const up = new Map(); for (const r of BROADER) (up.get(r.q) || up.set(r.q, []).get(r.q)).push(r.broader);
+  const climb = (q, seen = new Set()) => { for (const b of up.get(q) || []) { assert.ok(!seen.has(b), `a loop through ${b}`); climb(b, new Set([...seen, b])); } };
+  for (const q of up.keys()) climb(q, new Set([q]));
+  // A pair See also relates is not also a Broader idea.
+  const see = new Set(SEE_ALSO.map(r => [r.q, r.target].sort().join(' ')));
+  assert.deepEqual(pairs.filter(p => see.has(p)), []);
+  // Pinned: usury under interest; use value under utility, and not under the labour theory of value; and statements read
+  // and left out (the law of Moses is not a part of the New Testament; rent is not a kind of profit, sexual selection not
+  // a kind of natural selection, aristocracy not a kind of oligarchy, the Circumcellions not a kind of Donatism).
+  const row = (q, b) => BROADER.find(r => r.q === q && r.broader === b);
+  assert.ok(row('Q157188', 'Q170924') && row('Q1497178', 'Q466707') && !row('Q1497178', 'Q584987') && !row('Q1935127', 'Q584987'));
+  assert.equal(row('Q157188', 'Q170924').source.url, 'https://www.wikidata.org/w/index.php?title=Q157188&oldid=2567796555');
+  assert.ok(!row('Q837443', 'Q18813'));
+  for (const [q, b] of [['Q264259', 'Q26911'], ['Q206913', 'Q43478'], ['Q123432', 'Q79751'], ['Q395317', 'Q203204']]) assert.ok(!row(q, b), `${q} under ${b} was read and left out`);
+});
+
+test('relations: the Broader pass puts the row on both entries, the broader idea showing Narrower ideas, made again each build; a row whose entry is missing is skipped', async () => {
+  const { applyBroader, applySeeAlso } = await import('../lake/scripts/relations.mjs');
+  const src = (q, n) => ({ title: `idea ${q} (${q})`, url: `https://www.wikidata.org/w/index.php?title=${q}&oldid=${n}`, revision: n, read: '2026-12-17' });
+  const rows = [{ q: 'Q1', broader: 'Q2', source: src('Q1', 11), why: 'x' }, { q: 'Q3', broader: 'Q2', source: src('Q3', 33), why: 'y' }, { q: 'Q4', broader: 'Q9', source: src('Q4', 44), why: 'z' }];
+  const records = new Map([['Q1', { q: 'Q1', label: 'one', rel: { Ideology: [['Q5', 'five']] } }], ['Q2', { q: 'Q2', label: 'two', rel: {} }], ['Q3', { q: 'Q3', label: 'three' }],
+    ['Q4', { q: 'Q4', label: 'four', rel: { 'Broader idea': [['Q8', 'stale']] }, relSrc: { 'Broader idea': [['Q8', 'Old', 'u', '2026-01-01']] } }]]);
+  const r = applyBroader(records, rows);
+  assert.deepEqual(r.on.sort(), ['Q1', 'Q2', 'Q3']);
+  assert.deepEqual(r.skipped, ['Q4 under Q9: the lake holds no entry for Q9']);
+  assert.deepEqual(records.get('Q1').rel, { Ideology: [['Q5', 'five']], 'Broader idea': [['Q2', 'two']] }, 'beside the relations Wikidata gives');
+  assert.deepEqual(records.get('Q1').relSrc, { 'Broader idea': [['Q2', 'idea Q1 (Q1)', 'https://www.wikidata.org/w/index.php?title=Q1&oldid=11', '2026-12-17']] });
+  assert.deepEqual(records.get('Q2').rel, { 'Narrower ideas': [['Q1', 'one'], ['Q3', 'three']] });
+  assert.deepEqual(records.get('Q2').relSrc['Narrower ideas'].map(x => x[1]), ['idea Q1 (Q1)', 'idea Q3 (Q3)'], 'each narrower idea with its own row’s source');
+  assert.deepEqual([records.get('Q4').rel, records.get('Q4').relSrc], [{}, undefined], 'a Broader idea the table no longer holds goes');
+  const once = JSON.stringify([...records]);
+  applyBroader(records, rows);
+  assert.equal(JSON.stringify([...records]), once, 'made again, not added twice');
+  // See also's pass leaves the Broader rows alone, and the other way round.
+  applySeeAlso(records, []);
+  assert.equal(JSON.stringify([...records]), once, 'the See also pass keeps them');
+  const build = text('lake/scripts/build.mjs');
+  assert.ok(build.indexOf('const broader = applyBroader(records);') > build.indexOf('const seeAlso = applySeeAlso(records);'), 'a final pass, after See also');
+  const REL = Object.values(constant('lake/scripts/build.mjs', 'REL'));
+  assert.ok(!REL.includes('Broader idea') && !REL.includes('Narrower ideas'), 'no Wikidata relation is named so');
+});
+
+test('committed lake: each Broader idea row is on both its entries with its source; both are ideas or topics; no other record carries one', async () => {
+  const { BROADER, broaderPairs } = await import('../lake/scripts/relations.mjs');
+  const recs = lakeRecords(), rows = new Set(read('lake/data/index.json').rows.map(r => r[0]));
+  for (const r of BROADER) for (const q of [r.q, r.broader]) {
+    assert.ok(recs.has(q) && rows.has(q), `${q} is in the lake and its index`);
+    assert.ok(['idea', 'topic'].includes(recs.get(q).type), `${q} ${recs.get(q).label} is an idea or a topic (${recs.get(q).type})`);
+  }
+  const want = new Map();
+  for (const { q, other, key, source } of broaderPairs()) {
+    const r = recs.get(q);
+    assert.ok((r.rel[key] || []).some(x => x[0] === other && x[1] === recs.get(other).label), `${q} ${key} ${other}`);
+    assert.ok((r.relSrc?.[key] || []).some(x => JSON.stringify(x) === JSON.stringify([other, source.title, source.url, source.read])), `${q}: the source beside ${other}`);
+    want.set(q + ' ' + key, (want.get(q + ' ' + key) || 0) + 1);
+  }
+  for (const r of recs.values()) for (const key of ['Broader idea', 'Narrower ideas']) {
+    const n = (r.rel?.[key] || []).length;
+    assert.equal(n, want.get(r.q + ' ' + key) || 0, `${r.q} ${key}`);
+    assert.equal((r.relSrc?.[key] || []).length, n, `${r.q} ${key}: a source for each`);
+  }
 });
 
 // C. The small points: Wikidata's multilingual aliases by rule, not by hand; Montesquieu's label pinned.

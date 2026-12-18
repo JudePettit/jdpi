@@ -1,55 +1,87 @@
-On Liberty: the cast — 207 names the lake does not know, seen at least once (Wikidata: 0 requests, 1864 answers from the cache)
-  resolved 95 into 93 records: 93 auto (fed to the lake), 0 review (fed once a human flips them); 66 unresolved; 46 skipped by the overrides
-  threshold 0.75; 178 overrides; era 1851–1901, names bound to 1901 (1859 for a name only a note uses)
+On Liberty: the cast — 252 names the lake does not know, seen at least once (Wikidata: 1 requests, 1 answers from the cache)
+  resolved 141 into 139 records: 139 auto (fed to the lake), 0 review (fed once a human flips them); 65 unresolved; 46 skipped by the overrides
+  threshold 0.75; 224 overrides; era 1851–1901, names bound to 1901 (1859 for a name only a note uses)
 
-Auto: fed to the lake: 93
+Auto: fed to the lake: 139
   conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.71  Q12964976  null                     individuality (26)                              individuality — characteristic that contributes to the differentiation or distinction of someone o
+  0.76  Q851824    null                     persecution (18)                                persecution — systematic mistreatment of an individual or group by another individual or group
+  0.75  Q22082330  null                     tyranny (13)                                    tyranny — behavior of an absolute ruler who is unrestrained by law, or one who has usurped a legit
+  0.76  Q17946     null                     public opinion (12)                             public opinion — aggregate of individual attitudes or beliefs held by the adult population
+  0.75  Q179352    null                     despotism (11)                                  despotism — form of government
+  0.69  Q16847489  null                     infallibility (11)                              infallibility — inability to be wrong; exact correctness for sure
   0.81  Q46        place                    Europe (10) + Continent                         Europe — terrestrial continent located in north-western Eurasia
+  0.73  Q8432      null                     civilisation (9)                                civilization — organized cultural society that encounters many communities, on a scale of a nation
   0.92  Q1055881   work         1859–       On Liberty (9)                                  On Liberty — non-fiction work by John Stuart Mill
   0.64  Q151403    person       1795–1881   Carlyle (8)                                     Thomas Carlyle — Scottish essayist, historian and philosopher (1795–1881)
   0.87  Q21        polity       927–        England (8)                                     England — country in north-west Europe, part of the United Kingdom
+  0.73  Q46388     null                     prohibition (8)                                 prohibition — outlawing of the consumption, sale, production, etc. of alcohol
   0.61  Q240782    person       1807–1858   Taylor (8)                                      Harriet Taylor Mill — British philosopher (1807–1858)
   0.90  Q302       person       7 BC–30     Christ (7)                                      Jesus Christ — central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)
+  0.67  Q2086472   null                     toleration (7)                                  religious toleration — religious tolerance
   0.60  Q5946782   work         1848–       Political Economy (6)                           Principles of Political Economy — non-fiction work by John Stuart Mill
   0.66  Q19053628  work         1874–       Autobiography (5)                               Autobiography — book by John Stuart Mill
+  0.74  Q8078      null                     logic (5)                                       logic — study of correct reasoning
+  0.73  Q7755      null                     constitution (4)                                constitution — set of fundamental principles or established precedents according to which a state 
   0.82  Q1430      person       121–180     Marcus Aurelius (4)                             Marcus Aurelius — 16th Roman Emperor from 161 to 180 and Stoic philosopher
+  0.67  Q171899    null                     religious freedom (4)                           freedom of religion — human right to practice, or not, a religion without conflict from governing 
   0.60  Q6527      person       1712–1778   Rousseau (4)                                    Jean-Jacques Rousseau — Genevan philosopher, writer, and composer (1712-1778)
   0.47  Q17056522  organisation 1853–       Alliance (3)                                    United Kingdom Alliance — former British temperance organisation
+  0.81  Q123432    polity                   aristocracy (3)                                 aristocracy — form of government in which power is in the hands of a small, privileged, ruling cla
   0.74  Q6397      place                    Avignon (3)                                     Avignon — city and commune in Vaucluse, France
+  0.65  Q773009    null                     equality (3)                                    equality — principle of equal treatment of individuals in terms of rights and obligations, taking 
   0.54  Q1364848   person       1794–1871   Grote (3)                                       George Grote — English historian and political radical (1794–1871)
   0.54  Q866804    null         1729–1861   India House (3)                                 East India House — headquarters of East India company
+  0.64  Q277569    null                     liberty of conscience (3)                       freedom of thought — freedom of an individual to hold or consider a fact, viewpoint, or thought, i
+  0.70  Q35277     null                     metaphysics (3)                                 metaphysics — branch of philosophy dealing with the nature, structure, components and fundamental 
+  0.68  Q241588    null                     middle class (3)                                middle class — class of people in the middle of a societal hierarchy
   0.69  Q18389     place                    New England (3)                                 New England — region of the northeasternmost United States
   0.88  Q18813     work         100–        New Testament (3)                               New Testament — second division of the Christian biblical canon
   0.65  Q200263    null                     Parsees (3)                                     Parsi — predominately Zoroastrian ethnic group
   0.66  Q137073    null                     Puritans (3) + Puritanism                       Puritans — subclass of English Reformed Protestants
   0.85  Q3407659   work         1869–       Subjection of Women (3)                         The Subjection of Women — 1869 English essay by J. S. Mill, based on ideas he developed with his w
+  0.69  Q133182    null                     superstition (3)                                superstition — belief in irrational supernatural causality
+  0.67  Q8161      null                     taxation (3)                                    tax — mandatory financial charge or other type of levy imposed on a taxpayer (an individual or leg
+  0.67  Q543       null                     censorship (2)                                  censorship — practice of suppressing speech or other public communication which is illegal or agai
   0.61  Q12718     person       1798–1857   Comte (2)                                       Auguste Comte — French philosopher, mathematician and sociologist (1798–1857)
+  0.67  Q22688     null                     freedom of the press (2)                        freedom of the press — freedom of communication and expression through mediums including various e
   0.78  Q189937    person       1514–1572   John Knox (2)                                   John Knox — Scottish clergyman, writer and historian (1514–1572)
   0.57  Q183266    person       1709–1784   Johnson (2)                                     Samuel Johnson — English writer and lexicographer (1709–1784)
+  0.43  Q134161    null                     joint-stock companies (2)                       joint-stock company — business entity which is owned by shareholders
+  0.43  Q191159    null                     labouring classes (2)                           working class — social class composed of members of the society employed in lower tier jobs
   0.78  Q84        place        47–         London (2) + LONDON                             London — capital and largest city of England and the United Kingdom
   0.58  Q6736591   null         1851–1856   Maine Law (2)                                   Maine law — 1851 anti-liquor law
   0.62  Q234570    person       1802–1876   Miss Harriet Martineau (2)                      Harriet Martineau — English writer and sociologist (1802–1876)
   0.83  Q11010     organisation 1801–       Parliament (2)                                  Parliament of the United Kingdom — supreme legislative body of the United Kingdom
   0.85  Q80398     person       494 BC–429 BC Pericles (2)                                    Pericles — Athenian statesman, orator and general (c. 495 – 429 BC)
   0.57  Q7228779   null                     Poor Law Board (2)                              Poor Law Board — government body that replaced the Poor Law Commission
+  0.81  Q7270      polity                   republic (2)                                    republic — form of government where the head of state is elected
+  0.68  Q10931     null                     revolution (2)                                  revolution — fundamental change in power or organizational structures that takes place in a relati
   0.49  Q6219504   person       1802–1879   Roebuck (2)                                     John Arthur Roebuck — British politician
+  0.69  Q8463      null                     slavery (2)                                     slavery — system under which people are treated as property to be bought and sold, and are forced 
   0.76  Q7735255   work         1837–       The French Revolution: A History (2)            The French Revolution: A History — book by Thomas Carlyle
+  0.63  Q922903    null                     tyranny of the majority (2)                     tyranny of the majority — political concept
+  0.66  Q180095    null                     tyrant (2)                                      tyrant — absolute ruler unrestrained by law or constitution
+  0.63  Q178074    null                     veto (2)                                        veto power — power to unilaterally stop an official action
   0.80  Q8597      person       1542–1605   Akbar (1)                                       Akbar — the third and greatest Mughal emperor from 1556 to 1605
   0.25  Q161696    null         1100–1321   Albigeois (1)                                   Catharism — Christian dualist movement that thrived in some areas of Southern Europe
   0.61  Q828       place                    America (1)                                     Americas — North America and South America taken together as a single continent or landmass
   0.64  Q273668    work         395 BC–     Apologia (1)                                    Apology — work by Plato
   0.78  Q456806    person       1100–1155   Arnold of Brescia (1)                           Arnold of Brescia — Canon regular and revolutionary
+  0.63  Q179807    null                     asceticism (1)                                  asceticism — lifestyle of frugality and abstinence of various forms, often for spiritual goals
   0.47  Q519645    person       1793–1867   Austin (1)                                      Sarah Austin — English editor/translator from German
   0.53  Q384882    person       1818–1903   Bain (1)                                        Alexander Bain — Scottish philosopher and educationalist (1818–1903)
   0.49  Q889888    polity                   Bodmin Assizes (1)                              Bodmin — town in Cornwall, England
   0.48  Q170516    null                     Calvary (1)                                     Calvary — site outside Jerusalem where Jesus was crucified according to the Gospels
   0.57  Q122553    person       1630–1685   Charles II (1)                                  Charles II of England — King of England, Scotland, and Ireland (1630–1685)
+  0.76  Q8465      war                      civil war (1)                                   civil war — war between organized groups within the same sovereign state or republic
   0.54  Q82409     person       1772–1834   Coleridge (1)                                   Samuel Taylor Coleridge — English poet, literary critic and philosopher (1772–1834)
   0.79  Q330362    polity       1649–1653   Commonwealth of England (1)                     Commonwealth of England — historic republic on the British Isles (1649–1660)
   0.68  Q8413      person       272–337     Constantine (1)                                 Constantine the Great — Roman emperor from 306 to 337 and first to convert to Christianity (272–33
   0.61  Q23148     polity                   Cornwall (1)                                    Cornwall — historic county of England and Celtic nation
   0.75  Q21812825  person       1809–1899   Edward Truelove (1)                             Edward Truelove — English radical publisher and freethinker
   0.64  Q582268    person                   Egeria (1)                                      Egeria — legendary wife of Roman king Numa and minor goddess
+  0.41  Q37739     null                     feudality (1)                                   feudalism — combination of legal and military customs and form of government in medieval Europe
   0.63  Q234       place                    Flanders (1)                                    Flanders — ethnic territory of the Flemish people
   0.60  Q1755603   person       1786–1864   Fox (1)                                         William Johnson Fox — British politician, Unitarian minister (1786-1864)
   0.77  Q448586    person       1250–1307   Fra Dolcino (1)                                 Fra Dolcino — Italian preacher (1250-1307)
@@ -61,25 +93,36 @@ Auto: fed to the lake: 93
   0.63  Q23666     place                    Great Britain (1)                               Great Britain — island in the North Atlantic Ocean off the northwest coast of continental Europe
   0.66  Q157324    person       1787–1874   Guizot (1)                                      François Guizot — French historian, orator and statesman (1787–1874)
   0.61  Q462484    null                     Helots (1)                                      helots — Greek population ruled by Sparta
+  0.63  Q160598    null                     heresy (1)                                      heresy — belief or theory that is strongly at variance with established beliefs or customs
   0.62  Q11005     null         1801–       House of Commons (1)                            House of Commons — lower house in the Parliament of the United Kingdom
   0.59  Q131372    null                     Hussites (1)                                    Hussites — Czech pre-Protestant Christian movement
   0.83  Q8275      work         800 BC–     Iliad (1)                                       Iliad — epic poem attributed to Homer
   0.78  Q769779    polity       1858–1947   India Office (1)                                India Office — British government department in London (established 1858)
   0.75  Q60140     place                    Indian subcontinent (1)                         Indian subcontinent — physiographical region in South Asia
   0.62  Q36380     organisation 1540–       Jesuit (1)                                      Society of Jesus — Catholic order of priests and brothers founded by Ignatius of Loyola and his co
+  0.59  Q13368786  null                     jury trial (1)                                  jury trial — type of legal trial
   0.80  Q428       work         631–        Koran (1)                                       Qur’an — foundational Islamic religious text
+  0.41  Q22692     null                     liberty of speaking (1)                         freedom of speech — right to seek, receive, and impart information and ideas, subject to special d
   0.55  Q731652    null                     Lollards (1)                                    Lollardy — pre-Protestant Christian religious reform movement in England initially led by John Wyc
   0.41  Q332789    person       1826–1893   Lord Stanley (1)                                Edward Stanley, 15th Earl of Derby — British politician (1826–1893)
+  0.59  Q46999986  null                     martyrdom (1)                                   martyrdom — death inflicted due to a person's faith
   0.56  Q310791    person       1798–1874   Michelet (1)                                    Jules Michelet — French historian; popularized the historical concept of the Renaissance
   0.55  Q2381797   null         1769–1865   Morning Chronicle (1)                           The Morning Chronicle — newspaper founded in 1769 in London, England
   0.55  Q6152913   person       1801–1866   Mrs. Carlyle (1)                                Jane Welsh Carlyle — Scottish writer (1801–1866)
   0.52  Q5664138   person       1792–1878   Mrs. Grote (1)                                  Harriet Grote — British writer, known also for her salon (1792–1878)
+  0.62  Q269323    null                     natural philosophy (1)                          natural philosophy — ancient philosophical study of nature and physical universe that was dominant
   0.33  Q34221     null                     Niagara (1)                                     Niagara Falls — three waterfalls that straddle the international border between Canada and the Uni
   0.82  Q35160     work         800 BC–     Odyssey (1)                                     Odyssey — epic poem attributed to Homer
   0.59  Q1194829   null                     Old Bailey (1)                                  Old Bailey — court in London and one of a number of buildings housing the Crown Court
   0.77  Q19786     work                     Old Testament (1)                               Old Testament — first division of the Christian biblical canon
+  0.63  Q29536     null                     Paganism (1)                                    paganism — polytheistic religious groups
+  0.59  Q836994    null                     pauperism (1)                                   pauperism — the state of being reliant on charity or public social assistance, often associated wi
   0.60  Q956       place                    Pekin (1)                                       Beijing — capital city of China
   0.46  Q3490518   work                     Philosophie Positive of M (1)                   The Course in Positive Philosophy — book by Auguste Comte
+  0.45  Q120999319 null                     phlogiston (1)                                  phlogiston theory — superseded scientific theory about combustion
+  0.63  Q170585    null                     polygamy (1)                                    polygamy — marriage to more than one spouse
+  0.36  Q831403    null                     prevent harm to others (1)                      harm principle — moral philosophy principle
+  0.73  Q555911    organisation             private property (1)                            private property — legal designation of the ownership of property by non-governmental legal entiti
   0.63  Q82674     person       1516–1558   Queen Mary (1)                                  Mary I — Queen of England and Ireland from 1553 to 1558 (1516-1558)
   0.65  Q9200      person       5–66        Saint Paul (1)                                  Paul the Apostle — Early Christian apostle and missionary (c. AD 5 – c. 64/65)
   0.72  Q464168    person       1757–1831   Samuel Bentham (1)                              Samuel Bentham — British mechanical engineer and naval architect
@@ -90,8 +133,11 @@ Auto: fed to the lake: 93
   0.76  Q27449     place                    Southern Europe (1)                             Southern Europe — southern region of the European continent
   0.44  Q5690      polity       900 BC–192 BC Spartans (1)                                    Sparta — city and city-state in ancient Greece
   0.44  Q6259067   person       1806–1844   Sterling (1)                                    John Sterling — British author
+  0.59  Q760113    null                     sumptuary law (1)                               sumptuary law — law intended to control consumption, particulary such a law regulating apparel and
   0.51  Q4659938   work         1843–       System of Logic (1)                             A System of Logic, Ratiocinative and Inductive — book by John Stuart Mill
   0.57  Q173869    person       1809–1892   Tennyson (1)                                    Alfred Tennyson — British Poet Laureate (1809–1892)
+  0.64  Q34178     null                     theology (1)                                    theology — study of the nature of deities and religious beliefs
+  0.40  Q178790    null                     trades unions (1)                               labor union — organization of workers with common goals
   0.41  Q3509336   work                     Traité de Politique Positive (1)                System of Positive Polity
   0.44  Q101978    organisation 1485–1603   Tudors (1)                                      House of Tudor — Welsh royal house
   0.64  Q5399415   work         1844–       Unsettled Questions (1)                         Essays on Some Unsettled Questions of Political Economy — Treatise by John Stuart Mill (1844)
@@ -101,7 +147,7 @@ Auto: fed to the lake: 93
 Review: not fed until a human flips them (overrides): 0
   conf  qid        type         dates       name (mentions) + other forms                  label — description
 
-Book-only names: 37, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+Book-only names: 45, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
   "Carlyle": 'Q151403', // Thomas Carlyle (in the shelf)
   "Political Economy": 'Q5946782', // Principles of Political Economy (in the shelf)
   "Rousseau": 'Q6527', // Jean-Jacques Rousseau (in the shelf)
@@ -110,6 +156,7 @@ Book-only names: 37, names the lake does not get as aliases, since they would ta
   "India House": 'Q866804', // East India House (in the shelf)
   "Subjection of Women": 'Q3407659', // The Subjection of Women (in the shelf)
   "Comte": 'Q12718', // Auguste Comte (in the shelf)
+  "labouring classes": 'Q191159', // working class (in the shelf)
   "Miss Harriet Martineau": 'Q234570', // Harriet Martineau (in the shelf)
   "Roebuck": 'Q6219504', // John Arthur Roebuck (in the shelf)
   "Albigeois": 'Q161696', // Catharism (in the shelf)
@@ -127,18 +174,25 @@ Book-only names: 37, names the lake does not get as aliases, since they would ta
   "System of Logic": 'Q4659938', // A System of Logic, Ratiocinative and Inductive (in the shelf)
   "Tennyson": 'Q173869', // Alfred Tennyson (in the shelf)
   "Traité de Politique Positive": 'Q3509336', // System of Positive Polity (in the shelf)
-  None proposed for 12, whose bare form the book uses for others too (the overrides' "shelf": false):
+  None proposed for 19, whose bare form the book uses for others too (the overrides' "shelf": false):
     "Continent" (Q46 Europe): “the political thinkers of the Continent” (Chapter I), “the rest of the Continent”: continental Europe, as in the Communist Manifesto
     "Taylor" (Q240782 Harriet Taylor Mill): Harriet Taylor Mill (1807–1858), “Mrs. Taylor” (the introduction), not a city in Michigan; “Mr. Taylor’s house” is her first husband’s, so the shelf gives her only “Mrs. Taylor”
     "Johnson" (Q183266 Samuel Johnson): “Dr. Johnson” (Chapter II, twice): Samuel Johnson (1709–1784), who held that persecution is an ordeal through which truth ought to pass
+    "joint-stock companies" (Q134161 joint-stock company): the idea, by the book’s words “joint-stock companies”, “joint stock companies” (ideas.mjs), 17 December 2026
     "Austin" (Q519645 Sarah Austin): “Mrs. Austin”, among those who remarked on the attachment of Mill and Mrs. Taylor (the introduction): Sarah Austin (1793–1867), the translator, whom Wikidata also calls Mrs. J. Austin; the bare surname stays the book’s (local)
     "Bain" (Q384882 Alexander Bain): “Dr. Bain” (the introduction): Alexander Bain (1818–1903), the philosopher and Mill’s biographer
     "Bodmin Assizes" (Q889888 Bodmin): where Thomas Pooley was tried on 31 July 1857 (the note to Chapter II): the town
+    "feudality" (Q37739 feudalism): the idea, by the book’s words “feudality” (ideas.mjs), 17 December 2026
     "Fox" (Q1755603 William Johnson Fox): “W. J. Fox”, at the dinner of 1831 (the introduction): William Johnson Fox (1786–1864)
     "Garnett" (Q718512 Richard Garnett): “Dr. Garnett … in his Life of Carlyle” (the introduction): Richard Garnett (1835–1906)
+    "liberty of speaking" (Q22692 freedom of speech): the idea, by the book’s words “liberty of speaking” (ideas.mjs), 17 December 2026
+    "Paganism" (Q29536 paganism): the idea, by the book’s words “paganism” (ideas.mjs), 17 December 2026
     "Philosophie Positive of M" (Q3490518 The Course in Positive Philosophy): Comte’s Cours de philosophie positive, “the Philosophie Positive of M. Auguste Comte” (the introduction)
+    "phlogiston" (Q120999319 phlogiston theory): the idea, by the book’s words “phlogiston” (ideas.mjs), 17 December 2026
+    "prevent harm to others" (Q831403 harm principle): the idea, by the book’s words “harm to others” (ideas.mjs), 17 December 2026
     "Simonians" (Q632032 Saint-Simonianism): the “St. Simonians”, from whose speculations Mill learnt that the modes of distribution depend on human will (the introduction)
     "Smith" (Q176472 William Henry Smith): “Mr. W. H. Smith”, who defeated Mill at the general election of 1868 (the introduction): the politician and bookseller (1825–1891)
+    "trades unions" (Q178790 labor union): the idea, by the book’s words “trades unions” (ideas.mjs), 17 December 2026
     "Unsettled Questions" (Q5399415 Essays on Some Unsettled Questions of Political Economy): “His Essays on Unsettled Questions in Political Economy”, written 1830–31, published 1844 (the introduction)
 
 Skipped by the overrides: 46
@@ -189,7 +243,7 @@ Skipped by the overrides: 46
   "Western India" (1) → Q1151567 West India: a piece of a longer name the shelf or the cast has whole
   "Westminster" (1) → Q11010 Parliament of the United Kingdom: no one person, place or work the sentence names, or none found in Wikidata
 
-Unresolved: 66
+Unresolved: 65
   "Europeans" (3): no candidate fits: Q1276239 Europeans United for Democracy (first dated 2005, after 1901); Q110723730 Europeans Throughout The World (first dated 1984, after 1901)
         c02-p34: …hteen centuries, is still nearly confined to [Europeans] and the descendants of Europeans. Even with …
   "July" (3): no candidate fits: Q16183076 July (first dated 1980, after 1901)
@@ -282,8 +336,6 @@ Unresolved: 66
         c02-n24: …delivered to his constituents on the 12th of [November], 1857, is reported to have said: “Toleration…
   "Nowhere" (1): no candidate is a person, place, polity, battle, war, organisation or work
         c03-p16: …escence by the multitude of their adherents? [Nowhere] (except in some monastic institutions) is di…
-  "Paganism" (1): no candidate fits: Q25448016 Paganism in modern Russia (undated and little known (1 sitelinks): a namesake); Q97700391 Paganism: a very short introduction (dated 2011, after 1901)
-        c02-p42: …ion; it is, in great part, a protest against [Paganism]. Its ideal is negative rather than positive;…
   "Papist" (1): no candidate fits: Q3894886 Papisto Boy (first dated 1951, after 1901)
         c01-p07: …; another can tolerate everybody, short of a [Papist] or a Unitarian; another, every one who belie…
   "Parliamentary Reform" (1): no candidate is a person, place, polity, battle, war, organisation or work

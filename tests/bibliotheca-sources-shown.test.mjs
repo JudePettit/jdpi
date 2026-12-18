@@ -301,7 +301,10 @@ test('page: a work’s own entry lists the subjects it is a primary or a seconda
     assert.equal(await card.locator('a[href="#Q1035"]').count(), 1, 'Charles Darwin, linked to his entry');
     const t2 = await card.textContent();
     assert.match(t2, new RegExp(WORDING.on.primary)); assert.match(t2, /natural selection/); assert.match(t2, new RegExp(WORDING.waiting));
-    assert.equal(await card.locator('a.srcsubj', { hasText: 'natural selection' }).count(), 0, 'a subject with no entry is named, not linked');
+    // natural selection has had its entry since the books' ideas were linked (18 December 2026); the Beagle's voyage has none
+    assert.equal(await card.locator('a.srcsubj[href="#Q43478"]', { hasText: 'natural selection' }).count(), 1, 'natural selection, linked to its entry');
+    assert.match(t2, /Second voyage of HMS Beagle/);
+    assert.equal(await card.locator('a.srcsubj', { hasText: 'Beagle' }).count(), 0, 'a subject with no entry is named, not linked');
     assert.doesNotMatch(t2, ID);
     assert.ok(await sideways(page) <= 0, `${width} ${theme}`);
     assert.deepEqual(errors, []);

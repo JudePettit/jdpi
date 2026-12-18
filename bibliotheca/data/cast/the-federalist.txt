@@ -1,81 +1,124 @@
-The Federalist: the cast — 649 names the lake does not know, seen at least once (Wikidata: 0 requests, 3910 answers from the cache)
-  resolved 246 into 223 records: 193 auto (fed to the lake), 30 review (fed once a human flips them); 364 unresolved; 39 skipped by the overrides
-  threshold 0.75; 271 overrides; era 1787–1788, names bound to 1788 (1788 for a name only a note uses)
+The Federalist: the cast — 718 names the lake does not know, seen at least once
+  resolved 308 into 285 records: 255 auto (fed to the lake), 30 review (fed once a human flips them); 372 unresolved; 38 skipped by the overrides
+  threshold 0.75; 332 overrides; era 1787–1788, names bound to 1788 (1788 for a name only a note uses)
 
-Auto: fed to the lake: 193
+Auto: fed to the lake: 255
   conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.80  Q7755      null                     constitution (124)                              constitution — set of fundamental principles or established precedents according to which a state 
   0.62  Q30        polity       1776–       America (108)                                   United States — country located primarily in North America
+  0.76  Q153936    null                     militia (60)                                    militia — generally refers to an army or other fighting force that is composed of non-professional
+  0.76  Q8161      null                     taxation (57)                                   tax — mandatory financial charge or other type of levy imposed on a taxpayer (an individual or leg
+  0.92  Q7270      polity                   republic (54)                                   republic — form of government where the head of state is elected
   0.83  Q178903    person       1757–1804   HAMILTON (51)                                   Alexander Hamilton — American Founding Father and statesman (1755/1757–1804)
+  0.82  Q2145286   organisation             representation (51)                             political representation — political actors acting on behalf of citizens in public-policy-making p
   0.90  Q1384      polity       1788–       New York (48) + State of New York               New York — state of the United States of America
   0.67  Q131139213 null                     New York Packet (47)                            The New York Packet
+  0.74  Q170156    null                     confederacy (44)                                confederation — union of sovereign states linked by treaties, whose common government does not dir
   0.92  Q46        place                    Europe (42)                                     Europe — terrestrial continent located in north-western Eurasia
+  0.70  Q1393724   null                     faction (41)                                    political faction — group of individuals within a larger entity, united by a particular common pol
   0.96  Q1400      polity       1787–       Pennsylvania (34)                               Pennsylvania — state of the United States of America
   1.00  Q771       polity       1788–       Massachusetts (28)                              Massachusetts — state of the United States of America
   0.67  Q161885    polity       1707–1801   Britain (27)                                    Kingdom of Great Britain — constitutional monarchy in Western Europe (1707–1800)
+  0.51  Q191296    null                     bills of rights (26)                            bill of rights — proclamation of fundamental rights to citizens of a polity
   0.68  Q7741820   null         1783–       Independent Journal (26)                        The Independent Journal — New York City journal and newspaper in the late 18th century
   1.00  Q779       polity       1788–       Connecticut (23) + State of Connecticut         Connecticut — state of the United States of America
+  0.76  Q22082330  null                     tyranny (22)                                    tyranny — behavior of an absolute ruler who is unrestrained by law, or one who has usurped a legit
+  0.74  Q773009    null                     equality (20)                                   equality — principle of equal treatment of individuals in terms of rights and obligations, taking 
+  0.77  Q480498    null                     impeachment (17)                                impeachment — process for charging a public official with legal offenses by the legislature(s)
   0.87  Q5690      polity       900 BC–192 BC Sparta (17) + Lacedaemonians, Lacedaemonian     Sparta — city and city-state in ancient Greece
+  0.78  Q31895     null                     anarchy (16)                                    anarchy — society without a publicly enforced government or violently enforced political authority
   1.00  Q1370      polity       1788–       Virginia (16)                                   Virginia — state of the United States of America
   0.73  Q11813     person       1751–1836   MADISON (15)                                    James Madison — President of the United States from 1809 to 1817 (1751–1836)
   0.64  Q1387      polity       1790–       Rhode Island (15) + State of Rhode Island       Rhode Island — state of the United States of America
+  0.77  Q160128    null                     treason (15)                                    treason — crime that covers some of the more extreme acts against one's sovereign or nation
+  0.77  Q179352    null                     despotism (14)                                  despotism — form of government
   0.67  Q244796    null         280 BC–146 BC Achaeans (13) + Achaean league                  Achaean League — Hellenistic-era confederation of Greek city states
   0.97  Q1393      polity       1787–       Delaware (13) + State of Delaware               Delaware — state of the United States of America
   0.68  Q1195929   organisation 1781–1789   existing Congress (13) + present Congress       Congress of the Confederation — governing body of the United States of America that existed from M
   0.98  Q1408      polity       1787–       New Jersey (12)                                 New Jersey — state of the United States of America
+  0.69  Q4445093   null                     suffrage (12)                                   suffrage — right to take part in public elections
   0.83  Q1428      polity       1788–       Georgia (11)                                    Georgia — state of the United States of America
   0.57  Q5914852   null         1707–1800   House of Commons (11) + British House of Commo  House of Commons of Great Britain — British Parliament lower house from 1707 to 1801
   0.91  Q1391      polity       1788–       Maryland (11)                                   Maryland — state of the United States of America
   0.98  Q759       polity       1788–       New Hampshire (11)                              New Hampshire — state of the United States of America
+  0.88  Q123432    polity                   aristocracy (10)                                aristocracy — form of government in which power is in the hands of a small, privileged, ruling cla
   0.95  Q1456      polity       1788–       South Carolina (10) + State of South Carolina   South Carolina — state of the United States of America
   0.63  Q182875    null         800 BC–200 BC Amphictyons (9) + Amphictyonic council, Amphic  amphictyonic league — pre-polis type of ancient Greek confederacy
+  0.74  Q17946     null                     public opinion (9)                              public opinion — aggregate of individual attitudes or beliefs held by the adult population
+  0.87  Q134737    polity                   nobility (8)                                    nobility — official privileged social class
   0.65  Q1454      polity       1789–       North Carolina (8) + State of North Carolina    North Carolina — state of the United States of America
   0.48  Q784210    null                     British Constitution (7)                        constitution of the United Kingdom — principles, institutions and law of political governance in t
   0.72  Q2429397   polity       814 BC–146 BC Carthage (7)                                    Ancient Carthage — Phoenician city-state and empire
+  0.70  Q47433     null                     paper money (7)                                 banknote — form of physical currency made of paper or polymer
+  0.50  Q178074    null                     qualified negative (7)                          veto power — power to unilaterally stop an official action
   0.81  Q170072    polity       1581–1795   United Netherlands (7) + Holland                Dutch Republic — predecessor state of the Netherlands (1581–1795)
   0.62  Q97        null                     Atlantic (6)                                    Atlantic Ocean — ocean between Europe, Africa and the Americas
   0.83  Q1497      place                    Mississippi (6)                                 Mississippi River — primary river of the largest drainage basin in the United States
+  0.70  Q544394    null                     sedition (6)                                    sedition — conduct that incites rebellion
   0.81  Q49042     place                    Southern States (6)                             Southern United States — cultural region in the southeastern and south-central United States
+  0.69  Q1365383   null                     standing army (6)                               standing army — permanent, often professional, army
   0.67  Q13417577  organisation 1464–1796   States-General (6) + States-General of the Net  States General of the Netherlands — assembly of delegates of the provincial States of the Province
   0.67  Q844930    polity       508 BC–     Athenians (5)                                   Classical Athens — city-state in ancient Greece
   0.57  Q332449    person       1723–1780   Blackstone (5)                                  William Blackstone — English jurist, judge, and politician (1723–1780)
+  0.85  Q42138     organisation             citizenship (5)                                 citizenship — enjoyment by a citizen of civil and political rights of a polity, as well as incurri
   0.66  Q49297     null                     Indians (5)                                     Indigenous peoples of the United States in North America — indigenous peoples of the United States
   0.75  Q310847    person       1745–1829   JAY (5)                                         John Jay — Founding Father, U.S. Chief Justice from 1789 to 1795
   0.72  Q211326    person       800 BC–730 BC Lycurgus (5)                                    Lycurgus of Sparta — legislator of Sparta
   0.59  Q130650    person       385 BC–336 BC Philip (5)                                      Philip II of Macedon — King of Macedon from 359 to 336 BC
+  0.67  Q3024789   null                     public debt (5)                                 government debt — total financial liabilities of a government sector, accumulated through borrowin
   0.64  Q11704729  null                     Tribunes (5) + Roman Tribuneship                tribune of the plebs — ancient Roman title
   0.86  Q24861     polity       1686–       Albany (4)                                      Albany — capital city of the U.S. state of New York and seat of Albany County
   0.55  Q192769    null         1775–1783   American Revolution (4)                         American Revolution — revolution establishing the United States of America
   0.85  Q28271     polity       1649–       Annapolis (4)                                   Annapolis — capital city of the U.S. state of Maryland and seat of Anne Arundel County
   0.59  Q219447    null         1689–       Bill of Rights (4) + English Bill of Rights     Bill of Rights 1689 — act of the English Parliament guaranteeing certain rights
   0.65  Q122553    person       1630–1685   Charles II (4)                                  Charles II of England — King of England, Scotland, and Ireland (1630–1685)
+  0.84  Q8465      war                      civil war (4)                                   civil war — war between organized groups within the same sovereign state or republic
   0.67  Q11772     polity       1200 BC–600 Greeks (4)                                      Ancient Greece — Greek civilization from 1200 BC to 600 AD
+  0.66  Q13368786  null                     jury trial (4)                                  jury trial — type of legal trial
   0.45  Q405475    null         1787–1787   late convention (4)                             Constitutional Convention — event taking place from May 25 to September 17, 1787 in Philadelphia, 
   0.70  Q487572    polity       1772–       Montgomery (4) + Montgomery County              Montgomery County — county in New York, United States
+  0.68  Q841440    null                     naturalization (4)                              naturalization — process by which a non-national in a country acquires nationality
   0.82  Q174807    place                    Old World (4)                                   Old World — collectively Africa, Asia and Europe
   0.47  Q189508    null         1688–1689   revolution in 1688 (4)                          Glorious Revolution — British revolution of 1688
+  0.45  Q11917765  null                     rights of property (4)                          right to property — the human right to own property
   0.52  Q1747689   polity       753 BC–476  Romans (4)                                      Ancient Rome — country that began growing on the Italian Peninsula from the 8th century BC
   0.83  Q133337    person       638 BC–558 BC Solon (4)                                       Solon — Athenian legislator
+  0.66  Q180095    null                     tyrants (4)                                     tyrant — absolute ruler unrestrained by law or constitution
   0.59  Q202555    person       1709–1785   Abbe Mably (3) + l’Abbé de Mably                Gabriel Bonnot de Mably — French philosopher, historian, and writer (1709–1785)
   0.63  Q2996243   null         1786–1786   Annapolis Convention (3)                        Annapolis Convention — 1786 political convention among US states on inter-state trade
   0.53  Q310811    person       260 BC–219 BC Cleomenes (3)                                   Cleomenes III — king of Sparta
   0.49  Q2986212   work         1760–       Commentaries (3)                                Commentaries on the Laws of England — Influential 18th-century treatise on the common law of Engla
+  0.43  Q328293    null                     ex-post-facto laws (3)                          ex post facto law — law that retroactively changes the legal consequences or status of actions tha
+  0.69  Q160598    null                     heresy (3)                                      heresy — belief or theory that is strongly at variance with established beliefs or customs
   0.47  Q110314449 null         1707–1800   House of Lords (3)                              House of Lords of Great Britain — historic British upper house of Parliament between 1707 and 1800
+  0.42  Q3059233   null                     independence of the judges (3)                  judicial independence — notion that judges should not be beholden to political pressures
   0.81  Q1345      polity       1682–       Philadelphia (3)                                Philadelphia — largest city in the U.S. state of Pennsylvania and seat of Philadelphia County
   0.80  Q41523     person       40–120      Plutarch (3)                                    Plutarch — Greek philosopher and historian (c. AD 46 – after AD 119)
+  0.66  Q721368    null                     poll tax (3)                                    poll tax — tax which is the same for every liable individual
   0.61  Q129987    person       1650–1702   Prince of Orange (3) + William III              William III of England — King of England, Scotland, and Ireland from 1689 to 1702 (1650–1702)
+  0.63  Q866338    null                     Providence (3)                                  divine providence — God's intervention in the Universe
+  0.69  Q133182    null                     superstition (3)                                superstition — belief in irrational supernatural causality
+  0.45  Q189445    null                     two branches of the legislature (3)             bicameral legislature — legislature with two chambers
   0.70  Q4948      polity       697–1797    Venice (3)                                      Republic of Venice — former state (697–1797) controlling, at various times, parts of northeastern 
   0.59  Q16551     polity       1791–       Vermont (3)                                     Vermont — state of the United States of America
   0.78  Q669037    place                    West Indies (3) + West India Islands            West Indies — island region in the Caribbean
+  0.41  Q27636     null                     will of the majority (3)                        majority rule — decision rule that selects alternatives which have a majority
   0.75  Q8409      person       356 BC–323 BC Alexander (2)                                   Alexander the Great — king of Macedonia and conqueror of Achaemenid Persia (356–323 BC)
   0.63  Q317331    person       271 BC–213 BC Aratus (2)                                      Aratus of Sicyon — Greek statesman, general and Achaean League strategos (271-213 BC)
   0.65  Q493620    null                     Articles of Confederation (2) + ARTICLES OF CO  Articles of Confederation — first constitution of the United States (1781–1789)
+  0.67  Q152074    null                     bankruptcy (2)                                  bankruptcy — legal process through which people or other entities who cannot repay debts to credit
+  0.61  Q862685    null                     bill of attainder (2)                           bill of attainder — non-judicial declaration of guilt and penalties
   0.39  Q251668    null         1763–1791   Canada (2)                                      Province of Quebec — British colony of Quebec from 1763 to 1791
   0.67  Q133372    person       1403–1461   Charles VII (2)                                 Charles VII of France — monarch of the House of Valois who ruled as King of France (1403-1461)
   0.56  Q138747619 null                     Council of Censors (2)                          Council of Censors — periodic constitutional review body in Pennsylvania (1776–1790)
   0.68  Q18389     place                    Eastern States (2)                              New England — region of the northeasternmost United States
   0.77  Q32500     person       1500–1558   Emperor Charles V (2)                           Charles V, Holy Roman Emperor — Holy Roman Emperor from 1519 to 1556 (1500–1558)
   0.41  Q109432    null                     Ephori (2)                                      Ephor — Leaders of ancient Sparta
+  0.66  Q159579    null                     excise (2)                                      excise — goods tax levied at the moment of manufacture rather than sale
+  0.64  Q37739     null                     feudal system (2)                               feudalism — combination of legal and military customs and form of government in medieval Europe
+  0.67  Q22688     null                     freedom of the press (2)                        freedom of the press — freedom of communication and expression through mediums including various e
   0.69  Q154959    person       1583–1645   Grotius (2)                                     Hugo Grotius — Dutch jurist and scholar (1583-1645)
+  0.65  Q220596    null                     habeas corpus (2)                               habeas corpus — court action challenging unlawful detention
   0.63  Q1603      polity       1792–       Kentucky (2)                                    Kentucky — state of the United States of America
   0.81  Q7742      person       1638–1715   Louis XIV (2)                                   Louis XIV of France — King of France and Navarre from 1643 to 1715 (1638-1715)
   0.75  Q143559    person       401 BC–395 BC Lysander (2)                                    Lysander — Spartan military and political leader (died 395 BC)
@@ -87,6 +130,8 @@ Auto: fed to the lake: 193
   0.84  Q177302    person       490 BC–430 BC Phidias (2)                                     Phidias — Greek sculptor, painter and architect (c.480–430 BC)
   0.83  Q237248    person       238 BC–179 BC Philip V of Macedon (2)                         Philip V of Macedon — king of Macedon
   0.54  Q21095133  null                     Phocians (2)                                    Phocians — ancient Greek people of Phocis
+  0.64  Q45393     null                     piracy (2)                                      sea piracy — act of robbery or criminality at sea
+  0.66  Q184840    null                     smuggling (2)                                   smuggling — illegal transportation of goods or people
   0.63  Q5760      place        2000 BC–    Thebans (2)                                     Thebes — modern city in Boeotia, Greece
   0.61  Q200859    person       710 BC–642 BC Tullius Hostilius (2)                           Tullus Hostilius — King of Rome from 672 to 640 BC
   0.61  Q216165    null         1579–       Union of the Netherlands (2) + union of Utrech  Union of Utrecht — treaty signed in Utrecht, unifying the northern provinces of the Netherlands, u
@@ -104,9 +149,12 @@ Auto: fed to the lake: 193
   0.39  Q193379    null                     Archons (1)                                     archon — title of various ruling offices in the ancient world
   0.65  Q48        place                    Asia (1)                                        Asia — part of terrestrial continent, mainly in the northeastern quadrant
   0.72  Q228564    person       470 BC–400 BC Aspasia (1)                                     Aspasia — 5th-century BC partner of Athenian statesman Pericles
+  0.62  Q192796    null                     balance of trade (1)                            balance of trade — difference between the monetary value of exports and imports
+  0.40  Q484830    null                     bartering (1)                                   barter — immediate and direct reciprocal exchange of goods or services without use of money
   0.79  Q461599    battle       371 BC–     battle of Leuctra (1)                           Battle of Leuctra — battle between Thebes and Sparta, 371 BCE
   0.43  Q47261     polity       907–1805    Bavaria (1)                                     Duchy of Bavaria — Duchy of the Holy Roman Empire (907–1805)
   0.77  Q70        place        1191–       Berne (1)                                       Bern — city in Switzerland, capital of the canton of Bern and de facto capital of Switzerland
+  0.39  Q193219    null                     bounties on their own (1)                       subsidy — financial support to an economic sector
   0.71  Q58389     organisation 1272–       BOURBON (1)                                     House of Bourbon — European royal house of French origin
   0.76  Q2739604   organisation 1707–1800   British Parliament (1)                          Parliament of Great Britain — United English and Scottish parliament 1707–1800
   0.48  Q223440    person       540 BC–509 BC Brutus (1)                                      Lucius Junius Brutus — semi-legendary 6th-century BC founder of Roman Republic
@@ -115,8 +163,10 @@ Auto: fed to the lake: 193
   0.58  Q81506     person       1600–1649   Charles I (1)                                   Charles I of England — King of England, Scotland, and Ireland from 1625 to 1649 (1600–1649)
   0.37  Q1114852   null                     COMITIA CENTURIATA (1)                          Century Assembly — Roman assembly that elected all magistrates holding imperium
   0.50  Q1412050   null                     COMITIA TRIBUTA (1)                             Tribal Assembly — assembly of the Roman Republic
+  0.61  Q275038    null                     confiscation (1)                                confiscation — legal form of seizure by a public authority
   0.37  Q252612    null         1774–1774   Congress of 1774 (1)                            First Continental Congress — 1774 meeting of delegates from twelve British colonies of what would 
   0.76  Q196171    polity       1779–       Constitution of Massachusetts (1)               Constitution of Massachusetts — state constitution
+  0.64  Q1297822   null                     copyright (1)                                   copyright — legal concept in common law regulating rights related to original creative work
   0.71  Q34374     place                    Crete (1)                                       Crete — island of Greece
   0.53  Q44279     person       1599–1658   Cromwell (1)                                    Oliver Cromwell — English military and political leader (1599–1658)
   0.37  Q305016    null                     Decemvirs (1)                                   decemviri — commission in the Roman Republic
@@ -127,8 +177,10 @@ Auto: fed to the lake: 193
   0.27  Q3712541   null         1339–1797   Doge (1)                                        Doge of Genoa — ruler of the Republic of Genoa
   0.59  Q53742     place        1100–       Donawerth (1)                                   Donauwörth — city in Bavaria, Germany
   0.71  Q332487    person       1694–1773   Earl of Chesterfield (1)                        Philip Stanhope, 4th Earl of Chesterfield — 18th-century British statesman and man of letters; (16
+  0.34  Q442593    null                     encouragement of bounties (1)                   export subsidy — export concept
   0.49  Q447       work         1751–       Encyclopedia (1)                                Encyclopédie — general encyclopedia published in Paris, France between 1751 and 1772
   0.35  Q5399391   work                     Essays (1)                                      Essays, Moral, Political, and Literary — book by David Hume
+  0.63  Q168247    null                     famine (1)                                      famine — widespread scarcity of food followed by regional malnutrition, starvation, epidemic, and 
   0.52  Q5440222   null                     Federal Farmer (1)                              Federal Farmer — Pseudonym of an Anti-Federalist opposed to the ratification of the Constitution.
   0.65  Q438131    person       1749–1806   Fox (1)                                         Charles James Fox — British Whig statesman (1749–1806)
   0.48  Q43482     null                     Franks (1)                                      Franks — historical Germanic ethnic group
@@ -147,6 +199,8 @@ Auto: fed to the lake: 193
   0.73  Q68467     place                    Lake Champlain (1)                              Lake Champlain — lake in New York, Vermont and Quebec
   0.75  Q5492      place                    Lake Erie (1)                                   Lake Erie — one of the Great Lakes in North America
   0.48  Q13212246  organisation             League of Cambray (1)                           League of Cambrai — military alliance 1508
+  0.60  Q1643989   null                     legal tender (1)                                legal tender — medium of payment allowed by law or recognized by a legal system to be valid for me
+  0.34  Q8272977   null                     legislative balances (1)                        checks and balances — Mechanisms which distribute power throughout a political system – preventing
   0.66  Q87208371  work                     Life of Pericles (1)                            Life of Pericles — biography by Plutarch
   0.46  Q3836325   polity                   Locrians (1)                                    Epizephyrian Locris — ancient city of south Italy
   0.39  Q116870    person       1740–1806   Lolme (1)                                       Jean-Louis de Lolme — Genevan and English political theorist and writer on constitutional matters
@@ -161,13 +215,17 @@ Auto: fed to the lake: 193
   0.52  Q150726    person       1459–1519   Maximilian (1)                                  Maximilian I — Holy Roman Emperor (1459-1519)
   0.51  Q184864    place                    MEGARENSIANS (1)                                Megara — city in western Attica, Greece
   0.67  Q1022117   polity       371 BC–     Messene (1)                                     Messene — ancient Greek city in Peloponnese
+  0.62  Q241588    null                     middle class (1)                                middle class — class of people in the middle of a societal hierarchy
   0.75  Q126916    war                      Minerva (1)                                     Minerva — Roman goddess of wisdom and sponsor of arts, trade, and defense
   0.80  Q23168     person                   Minos (1)                                       Minos — Greek mythology character, son of Zeus and Europa, king of Crete
+  0.58  Q20859012  null                     natural rights (1)                              natural rights — rights not contingent upon the laws and therefore universal and inalienable
   0.44  Q123062    person       1732–1804   Neckar (1)                                      Jacques Necker — Genevan minister resident in France, French statesman, and finance minister of Lo
   0.62  Q200031    person       753 BC–671 BC Numa (1)                                        Numa Pompilius — legendary second king of Rome, succeeding Romulus
+  0.62  Q186240    null                     ostracism (1)                                   ostracism — procedure under the Athenian democracy in which a citizen could be expelled from Athen
   0.60  Q12560     polity       1302–1922   Ottoman (1)                                     Ottoman Empire — empire with the monarchs from the Ottoman dynasty (1299–1922)
   0.80  Q33745     war          431 BC–404 BC PELOPONNESIAN war (1)                           Peloponnesian War — war fought between Athens and Sparta (431–404 BCE)
   0.67  Q78967     place                    Peloponnesus (1)                                Peloponnese — large peninsula and geographic region in southern Greece
+  0.40  Q156223    null                     pensions (1)                                    pension — retirement fund
   0.59  Q584063    null         1628–       PETITION OF RIGHT (1)                           Petition of Right — English constitutional document, 1628
   0.44  Q2964980   person       1726–1807   Pfeffel (1)                                     Christian-Frédéric Pfeffel — French diplomat (1726-1807)
   0.78  Q366117    person       253 BC–183 BC Philopoemen (1)                                 Philopoemen — ancient Greek general
@@ -177,6 +235,8 @@ Auto: fed to the lake: 193
   0.72  Q80516     person       1443–1513   Pope Julius II (1)                              Julius II — pope of the Catholic Church from 1503 to 1513 (1443–1513)
   0.78  Q35045     place        1545–       Potosi (1)                                      Potosí — city ​​in Bolivia
   0.64  Q119702    person       1665–1714   Queen Anne (1)                                  Anne of Great Britain — Queen of Great Britain and Ireland from 1702 to 1714 (1665–1714)
+  0.64  Q43109     null                     referendum (1)                                  referendum — direct and universal vote in which an entire electorate is invited to vote on a parti
+  0.59  Q188759    null                     representative government (1)                   representative democracy — democracy where citizens elect a small set of people to represent them 
   0.69  Q2186      person       771 BC–717 BC Romulus (1)                                     Romulus — legendary founder and first king of Rome
   0.40  Q7793697   person       1712–1771   Rutherford (1)                                  Thomas Rutherforth — British archdeacon
   0.51  Q134750    place                    Saint Lawrence (1)                              St. Lawrence River — major river in eastern Canada and the United States, flowing into the Gulf of
@@ -186,11 +246,13 @@ Auto: fed to the lake: 193
   0.55  Q1650523   organisation 1235–1707   Scotch Parliament (1)                           Parliament of Scotland — historical legislature of the Kingdom of Scotland until 1707
   0.80  Q6271      war          218 BC–201 BC second Punic War (1)                            Second Punic War — second war between the Roman Republic and Carthage, fought between 218 and 20
   0.47  Q1162700   person       1747–1825   Shays (1)                                       Daniel Shays — American soldier, revolutionary, leader of Shays' Rebellion
+  0.60  Q1130390   null                     state of nature (1)                             state of nature — hypothetical conditions of human life before society
   0.36  Q11812551  place                    Suabia (1)                                      Swabia — cultural, historic and linguistic region of Germany
   0.73  Q83971     place                    Tartary (1)                                     Tartary — European geographical term describing the region of Central and Northern Asia, sometimes
   0.81  Q1320718   person                   Theseus (1)                                     Theseus — legendary king of Athens, son of Aegeus and Aethra; famous for slaying the Minotaur
   0.54  Q1312086   person       1553–1617   Thuanus (1)                                     Jacques Auguste de Thou — French historian (1553-1617)
   0.57  Q2472006   null         1725–       treaty of Hanover (1)                           Treaty of Hanover — 1725 alliance between Britain, Hanover, France, and Prussia
+  0.61  Q319891    null                     universal suffrage (1)                          universal suffrage — political concept, the right to vote for all adult citizens
   0.59  Q209579    person       1666–1732   Victor Amadeus of Savoy (1)                     Victor Amadeus II of Savoy — Duke of Savoy and King of Sardinia (1666–1732)
   0.55  Q1122337   war          480 BC–479 BC war with Xerxes (1)                             Second Persian invasion of Greece — 480–479 BC phase of the Greco-Persian Wars
   0.49  Q206512    person       1473–1530   Wolsey (1)                                      Thomas Wolsey — English political figure, archbishop of York and cardinal-priest of Santa Cecilia 
@@ -261,10 +323,11 @@ Review: not fed until a human flips them (overrides): 30
   0.49  Q302       person       7 BC–30     Yes (1)                                         Jesus Christ — central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)
         only the start of its name matches; 7 BC–30, before the era; 348 sitelinks; 1 mention; next: Q35581 Hokkaidō; held: only the start of its name matches
 
-Book-only names: 69, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+Book-only names: 82, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
   "America": 'Q30', // United States (in the shelf)
   "New York": 'Q1384', // New York (in the shelf)
   "Britain": 'Q161885', // Kingdom of Great Britain (in the shelf)
+  "bills of rights": 'Q191296', // bill of rights (in the shelf)
   "Lacedaemonians": 'Q5690', // Sparta (in the shelf)
   "Lacedaemonian": 'Q5690', // Sparta (in the shelf)
   "MADISON": 'Q11813', // James Madison (in the shelf)
@@ -273,6 +336,7 @@ Book-only names: 69, names the lake does not get as aliases, since they would ta
   "British House of Commons": 'Q5914852', // House of Commons of Great Britain (in the shelf)
   "Amphictyons": 'Q182875', // amphictyonic league (in the shelf)
   "British Constitution": 'Q784210', // constitution of the United Kingdom (in the shelf)
+  "qualified negative": 'Q178074', // veto power (in the shelf)
   "Holland": 'Q170072', // Dutch Republic (in the shelf)
   "Mississippi": 'Q1497', // Mississippi River (in the shelf)
   "Athenians": 'Q844930', // Classical Athens (in the shelf)
@@ -284,12 +348,17 @@ Book-only names: 69, names the lake does not get as aliases, since they would ta
   "Greeks": 'Q11772', // Ancient Greece (in the shelf)
   "Montgomery": 'Q487572', // Montgomery County (in the shelf)
   "Montgomery County": 'Q487572', // Montgomery County (in the shelf)
+  "rights of property": 'Q11917765', // right to property (in the shelf)
   "Romans": 'Q1747689', // Ancient Rome (in the shelf)
   "Abbe Mably": 'Q202555', // Gabriel Bonnot de Mably (in the shelf)
   "Commentaries": 'Q2986212', // Commentaries on the Laws of England (in the shelf)
+  "ex-post-facto laws": 'Q328293', // ex post facto law (in the shelf)
   "House of Lords": 'Q110314449', // House of Lords of Great Britain (in the shelf)
+  "independence of the judges": 'Q3059233', // judicial independence (in the shelf)
+  "two branches of the legislature": 'Q189445', // bicameral legislature (in the shelf)
   "Venice": 'Q4948', // Republic of Venice (in the shelf)
   "West India Islands": 'Q669037', // West Indies (in the shelf)
+  "will of the majority": 'Q27636', // majority rule (in the shelf)
   "Alexander": 'Q8409', // Alexander the Great (in the shelf)
   "Canada": 'Q251668', // Province of Quebec (in the shelf)
   "Marlborough": 'Q19176', // Sarah Churchill, Duchess of Marlborough (in the shelf)
@@ -331,8 +400,15 @@ Book-only names: 69, names the lake does not get as aliases, since they would ta
   "Thuanus": 'Q1312086', // Jacques Auguste de Thou (in the shelf)
   "Wolsey": 'Q206512', // Thomas Wolsey (in the shelf)
   "Wyoming": 'Q604264', // Wyoming Valley (in the shelf)
+  None proposed for 6, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "Providence" (Q866338 divine providence): the idea, by the book’s words “providence” (ideas.mjs), 17 December 2026
+    "bartering" (Q484830 barter): the idea, by the book’s words “bartering” (ideas.mjs), 17 December 2026
+    "bounties on their own" (Q193219 subsidy): the idea, by the book’s words “bounties” on fish (ideas.mjs), 17 December 2026
+    "encouragement of bounties" (Q442593 export subsidy): the idea, by the book’s words “bounties” upon articles for exportation (ideas.mjs), 17 December 2026
+    "legislative balances" (Q8272977 checks and balances): the idea, by the book’s words “legislative balances” (ideas.mjs), 17 December 2026
+    "pensions" (Q156223 pension): the idea, by the book’s words “pensions” (ideas.mjs), 17 December 2026
 
-Skipped by the overrides: 39
+Skipped by the overrides: 38
   "Congress" (113) → Q1195929 Congress of the Confederation: three bodies by turns: the Congress of 1774, the one sitting under the Confederation and the one the plan proposes; each is linked where a phrase names it
   "PUBLIUS" (85) → Q178903 Alexander Hamilton: the three authors’ common signature, no one man’s name
   "Supreme Court" (40) → Q6781295 Supreme Court of Maryland: the court the plan proposes, set up in 1789, and the States’ own supreme courts
@@ -351,7 +427,6 @@ Skipped by the overrides: 39
   "Jersey" (3) → Q1408 New Jersey: a piece of New Jersey
   "Macedonian" (3) → Q83958 Macedonia: an adjective
   "Peloponnesian" (3) → Q33745 Peloponnesian War: an adjective
-  "Providence" (3) → Q18383 Providence: God’s care (“Providence has in a particular manner blessed us”)
   "Carolina" (2) → Q1456 South Carolina: a piece of North and of South Carolina
   "Catholic" (2) → Q9592 Catholic Church: an adjective
   "German" (2) → Q21200 Germanic languages: an adjective
@@ -373,7 +448,7 @@ Skipped by the overrides: 39
   "TAMONY" (1) → Q10856337 Tamon'yama Castle: the signature of an opponent of the plan
   "Utrecht" (1) → Q803 Utrecht: a piece of “The union of Utrecht”
 
-Unresolved: 364
+Unresolved: 372
   "People of the State of New York" (86): no candidate is a person, place, polity, battle, war, organisation or work
         c01-p03: To the [People of the State of New York]:
   "House of Representatives" (60): no candidate fits: Q233262 House of Representatives (first dated 1815, after 1788); Q1112381 House of Representatives (first dated 1960, after 1788); Q914226 House of Representatives of Thailand (first dated 1932, after 1788)
@@ -1102,3 +1177,19 @@ Unresolved: 364
         c81-p19: … to be amenable to the suit of an individual [WITHOUT ITS CONSENT]. This is the general sense, and the general …
   "WITHOUT THE CONSENT OF CONGRESS" (1): Wikidata has no item of that name
         c32-p07: …itory clause only says, that they shall not, [WITHOUT THE CONSENT OF CONGRESS], lay such duties; and if we are to understan…
+  "EXCEPT IN CASES" (2): no name: words of a heading, a title or a passage printed with capitals, left standing where the idea impeachment (“IMPEACHMENT”) is tagged within it (bibliotheca/scripts/ideas.mjs, 17 December 2026)
+        c69-p10: …dons for offenses against the United States, [EXCEPT IN CASES] OF IMPEACHMENT; to recommend to the consider…
+  "ACCORDING TO THE DISCIPLINE PRESCRIBED BY CONGRESS" (1): no name: words of a heading, a title or a passage printed with capitals, left standing where the idea militia (“MILITIA”) is tagged within it (bibliotheca/scripts/ideas.mjs, 17 December 2026)
+        c29-p06: …S, AND THE AUTHORITY OF TRAINING THE MILITIA [ACCORDING TO THE DISCIPLINE PRESCRIBED BY CONGRESS].”
+  "AND THE AUTHORITY OF TRAINING" (1): no name: words of a heading, a title or a passage printed with capitals, left standing where the idea militia (“MILITIA”) is tagged within it (bibliotheca/scripts/ideas.mjs, 17 December 2026)
+        c29-p06: …ESPECTIVELY THE APPOINTMENT OF THE OFFICERS, [AND THE AUTHORITY OF TRAINING] THE MILITIA ACCORDING TO THE DISCIPLINE PRES…
+  "BECAUSE IT WAS THERE TEMPERED BY THE GENERAL AUTHORITY AND LAWS" (1): no name: words of a heading, a title or a passage printed with capitals, left standing where the idea confederation (“CONFEDERACY”) is tagged within it (bibliotheca/scripts/ideas.mjs, 17 December 2026)
+        c18-p19: …ders in the members of the Achaean republic, [BECAUSE IT WAS THERE TEMPERED BY THE GENERAL AUTHORITY AND LAWS] OF THE CONFEDERACY.
+  "EXCEPT THOSE" (1): no name: words of a heading, a title or a passage printed with capitals, left standing where the idea impeachment (“IMPEACHMENT”) is tagged within it (bibliotheca/scripts/ideas.mjs, 17 December 2026)
+        c69-p10: …spect to pardons, would extend to all cases, [EXCEPT THOSE] OF IMPEACHMENT. The governor of New York may…
+  "IMPOSTS AND" (1): no name: words of a heading, a title or a passage printed with capitals, left standing where the idea excise (“EXCISES”) is tagged within it (bibliotheca/scripts/ideas.mjs, 17 December 2026)
+        c32-p06: … Congress “TO LAY AND COLLECT TAXES, DUTIES, [IMPOSTS AND] EXCISES”; and the second clause of the tenth…
+  "INSUFFICIENCY OF THE PRESENT" (1): no name: words of a heading, a title or a passage printed with capitals, left standing where the idea confederation (“CONFEDERATION”) is tagged within it (bibliotheca/scripts/ideas.mjs, 17 December 2026)
+        c01-p12: THE [INSUFFICIENCY OF THE PRESENT] CONFEDERATION TO PRESERVE THAT UNION THE NEC…
+  "TO PRESERVE THAT UNION THE NECESSITY OF A GOVERNMENT AT LEAST EQUALLY ENERGETIC WITH THE ONE PROPOSED" (1): no name: words of a heading, a title or a passage printed with capitals, left standing where the idea confederation (“CONFEDERATION”) is tagged within it (bibliotheca/scripts/ideas.mjs, 17 December 2026)
+        c01-p12: …E INSUFFICIENCY OF THE PRESENT CONFEDERATION [TO PRESERVE THAT UNION THE NECESSITY OF A GOVERNMENT AT LEAST EQUALLY ENERGETIC WITH THE ONE PROPOSED], TO THE ATTAINMENT OF T

@@ -255,6 +255,19 @@ export function textCcBySa({ indexUrl = null, indexRevision = null, contentsUrl 
   if (changes.length) out.push({ text: ` Changes: ${changes.join(' ')}` });
   return out;
 }
+/** The credit a work under an open licence carries wherever its rights are shown (content order step 8c, 18 December
+    2026; shelf.mjs, the licence route): the attribution the licence asks for, from the record's rights.attribution and
+    rights.licence, as segments [{ text, href? }] a page links, as textCcBySa's are: "{authors}, “{title}”, {citation},
+    {DOI address}. {copyright}. Licensed under {CC BY n.n} ({address}). Changes: {what VM changed}". */
+export function licensedCredit(rights = {}) {
+  const a = rights.attribution || {}, l = rights.licence || {};
+  return [
+    { text: `${listAnd(a.authors || [])}, “${a.title}”, ${a.citation}, ` }, { text: a.doi, href: a.doi },
+    { text: `. ${a.copyright}. Licensed under ` }, { text: l.name, href: l.url }, { text: ` (${l.url}). Changes: ${a.changes}` },
+  ];
+}
+/** The front's chip for such a work: the licence's name ("CC BY 4.0"). */
+export const LICENCE_CHIP = 'Licence';
 /** The original text's own rights, the 'pd' findings for the US and the UK only: never "null". names: the
     languages' short names (shortNames), "The Classical Chinese text and its edition", not the full name the language
     record gives ("Classical Chinese, traditional characters, unpunctuated as printed"). */

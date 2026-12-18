@@ -1613,8 +1613,9 @@ test('canon adapter: one mention per item, by the Master Index, linked to its li
   // the rest of Tier 2 brought 24 items no reference read names (the review's own memory, or a page that no longer names
   // them): no mention, so no entry until a module names one (CANON_NO_ENTRY).
   assert.deepEqual(memOnly.map(i => i.label), ['Communist Party of the Soviet Union', 'Chinese Communist Party', 'Nazi Party', 'National Fascist Party', 'Winston Churchill', 'Mikhail Gorbachev', 'Pan-Arabism', 'dictatorship', 'balance of threat', 'human security', 'ordoliberalism', 'airpower', 'Blitzkrieg', 'maneuver warfare', "people's war", 'total war', 'Revolution in Military Affairs', 'hybrid warfare', 'attrition warfare', 'Deep operations', 'massive retaliation', 'flexible response', 'Edward Said', 'John H. Herz', 'Graham T. Allison', 'Francis Fukuyama', 'Thomas Schelling', 'Võ Nguyên Giáp', 'Che Guevara', 'David Galula']);
-  // Attrition warfare (Q831550) is an entry since 17 December 2026, an idea On War names (bibliotheca/scripts/ideas.mjs).
-  assert.deepEqual(memOnly.filter(i => !i.held).map(i => i.q).sort(), [...Object.keys(CANON_NO_ENTRY), 'Q727480', 'Q831550'].sort(), 'those with no entry, ordoliberalism, a related entry, and attrition warfare, an entry by Bibliotheca');
+  // Attrition warfare (Q831550) is an entry since 17 December 2026, an idea On War names (bibliotheca/scripts/ideas.mjs);
+  // Graham T. Allison (Q2663882) and Francis Fukuyama (Q186123) since 18 December 2026, scholars the polycrisis paper cites.
+  assert.deepEqual(memOnly.filter(i => !i.held).map(i => i.q).sort(), [...Object.keys(CANON_NO_ENTRY), 'Q727480', 'Q831550', 'Q2663882', 'Q186123'].sort(), 'those with no entry, ordoliberalism, a related entry, and attrition warfare, Allison and Fukuyama, entries by Bibliotheca');
   assert.deepEqual(CANON_BY_QID.get('Q133207').refs, ['VA5P', 'MEM'], 'the Muslim Brotherhood: VA5P names it');
   assert.equal(mentions.length, CANON.length - memOnly.length);
   assert.equal(new Set(mentions.map(m => m.key.qid)).size, mentions.length, 'one mention per item');
@@ -1945,6 +1946,7 @@ const CANON_UNTAGGED_4DEC = {
   Q552284: 'distributive justice', Q2914650: 'identity politics', Q7269: 'monarchy', Q44405: 'theocracy',
   Q79751: 'oligarchy', Q1324222: 'Eurasianism', Q2469844: 'geoeconomics', Q593682: 'sphere of influence',
   Q219087: 'military strategy', Q80895: 'guerrilla warfare', Q831550: 'attrition warfare', Q161549: 'European Coal and Steel Community',
+  Q2663882: 'Graham T. Allison', Q186123: 'Francis Fukuyama',
   Q194284: 'General Agreement on Tariffs and Trade', Q8889: 'European Parliament',
   Q4173083: 'Eurasian Economic Union', Q191703: 'Organisation of African Unity', Q295875: 'ANZUS',
   Q7268405: 'Quadrilateral Security Dialogue', Q108556886: 'AUKUS', Q702073: 'Concert of Europe',
@@ -2038,7 +2040,7 @@ const CANON_NO_ENTRY = {
   Q2289477: "people's war", Q154605: 'total war', Q690689: 'Revolution in Military Affairs',
   Q5953349: 'hybrid warfare', Q1194366: 'Deep operations',
   Q1907788: 'massive retaliation', Q605189: 'flexible response', Q201538: 'Edward Said', Q87882: 'John H. Herz',
-  Q2663882: 'Graham T. Allison', Q186123: 'Francis Fukuyama', Q206460: 'Thomas Schelling', Q179910: 'Võ Nguyên Giáp',
+  Q206460: 'Thomas Schelling', Q179910: 'Võ Nguyên Giáp',
   Q5809: 'Che Guevara', Q3017939: 'David Galula',
 };
 test('canon: an item with no entry is one whose only reference is the review’s memory, and says so', () => {

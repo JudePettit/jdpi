@@ -447,6 +447,72 @@ const BURKE_SECTIONS = [
   ['XII', 'Having concluded my few remarks on the constitution of the supreme\npower'],
   ['XIII', 'But am I so unreasonable as to see nothing at all that deserves\ncommendation'],
 ];
+/* The licence route (content order step 8c, 18 December 2026): a work VM carries because its publisher offers it under a
+   named open licence, not because its term has run out. Only Creative Commons Attribution (CC BY, any version) is
+   taken: no NonCommercial, NoDerivatives or ShareAlike term, and never "free to read" (the owner's decision of
+   17 November 2026 that NC and ND works are catalogue entries only; the brief of step 8c for CC BY alone). The entry
+   records the licence as read: its name and version, its address, the publisher's statement in its own words, the page
+   it was read on and the day (rights.licence); and the attribution the licence asks for (rights.attribution): the
+   authors, the title, the journal, the year, the DOI's address, the copyright notice, the licence's address and what VM
+   changed. The reader shows that attribution wherever it shows a book's rights (bibliotheca/lib/marks.js,
+   licensedCredit). checkRights takes such an entry by this route alone: an entry with a licence and a public-domain
+   finding, or with neither, is refused (licenceReasons). */
+export const LICENSED_CHANGES = 'The text is the published version, its words unaltered and its typography set as the reader sets every text '
+  + '(curled quotation marks, dashes); Vitruvian Manager adds links to the names and ideas in it, breaks it into the reader’s '
+  + 'paragraphs, sets each note after the paragraph that cites it, and leaves out the keywords, the figures (their captions are kept) and any '
+  + 'quotation the paper credits to another, saying so where each stood.';
+const ccBy = v => `https://creativecommons.org/licenses/by/${v}/`;
+/** A paper's shelf entry from its own facts: on the Papers shelf, its co-authors named with it ("co-author", as Engels
+    is with the Manifesto), its rights the licence route's (above), every word of the basis made from the record. */
+function licensedPaper({ slug, title, author, coauthors = [], work, era, published, paper, licence, copyright, positions, positionNone, changesAlso, decisions = {} }) {
+  const version = licence.name.match(/^CC BY (\d\.\d)$/)?.[1] ?? null;
+  const day = new Date(`${licence.read}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  return {
+    slug, title, shelf: 'papers',
+    author: { ...author },
+    translator: null,
+    ...(coauthors.length ? { editors: coauthors.map(a => ({ ...a, role: 'co-author' })) } : {}),
+    work, era, published, paper,
+    rights: {
+      licence: { name: licence.name, version, url: licence.url, statement: licence.statement, page: licence.page, read: licence.read, ...(licence.also ? { also: licence.also } : {}) },
+      attribution: {
+        authors: [author, ...coauthors].map(a => a.name), title, journal: paper.journal,
+        citation: `${paper.journal} ${paper.volume}${paper.issue != null ? `(${paper.issue})` : ''}${paper.article != null ? `, article ${paper.article}` : ''}, ${paper.pages ? `pp. ${paper.pages}, ` : ''}${published}`,
+        year: published, doi: `https://doi.org/${paper.doi}`, copyright, licence: licence.url, changes: LICENSED_CHANGES + (changesAlso ? ` ${changesAlso}` : ''),
+      },
+      basis: `Used under the Creative Commons Attribution licence, ${licence.name} (${licence.url}), which the publisher’s page for the article `
+        + `states (${licence.page}, read ${day}): “${licence.statement}”${licence.also ? ` ${licence.also}` : ''} The licence lets anyone share and adapt `
+        + 'the work, commercially too, provided the authors are credited, a link to the licence is given and any change is said. '
+        + 'Figures, tables and long quotations the paper credits to others are not the authors’ to license and are not carried.',
+      checked: licence.read,
+    },
+    ...(positions ? { positions } : {}), ...(positionNone ? { positionNone } : {}),
+    decisions,
+  };
+}
+const NOT_CC_BY = /non-?commercial|no-?deriv|share-?alike|\bBY-(?:NC|ND|SA)\b|\/by-(?:nc|nd|sa)\b/i;
+/** The licence route's reasons, or a throw: the licence is CC BY of a version, at its own address, its statement as read
+    names the Creative Commons Attribution licence and no other term, with the page and the day; the attribution has
+    every field the licence asks for, and agrees with the entry; and the entry states no public-domain finding. */
+export function licenceReasons(entry) {
+  const r = entry.rights || {}, l = r.licence, a = r.attribution, p = entry.paper || {};
+  const fail = why => { throw new Error(`${entry.slug}: ${why}`); };
+  if (!l || typeof l !== 'object') fail('no licence (rights.licence)');
+  if (['us', 'uk', 'eu'].some(k => k in r)) fail('a work under a licence states no public-domain finding (rights.us, uk or eu): it passes by one route, not both');
+  const v = String(l.name || '').match(/^CC BY (\d\.\d)$/)?.[1];
+  if (!v || l.version !== v) fail(`the licence "${l.name}" is not CC BY of a version (only CC BY qualifies; its version must be given)`);
+  if (l.url !== ccBy(v)) fail(`the licence's address must be ${ccBy(v)}`);
+  if (!/Creative Commons Attribution|\bCC[- ]BY\b/.test(l.statement || '') || NOT_CC_BY.test(`${l.statement} ${l.also || ''}`)) fail('the statement as read must name the Creative Commons Attribution licence, with no NonCommercial, NoDerivatives or ShareAlike term');
+  if (!/^https:\/\//.test(l.page || '') || !/^\d{4}-\d{2}-\d{2}$/.test(l.read || '')) fail('the licence needs the page it was read on and the day');
+  if (!p.doi || !/^https:\/\//.test(p.page || '') || !p.form || !/^\d{4}-\d{2}-\d{2}$/.test(p.read || '')) fail('a paper needs its DOI, its page, the form its text is taken from and the day it was read (paper)');
+  if (!a || typeof a !== 'object') fail('no attribution (rights.attribution)');
+  for (const k of ['authors', 'title', 'journal', 'citation', 'year', 'doi', 'copyright', 'licence', 'changes']) if (a[k] == null || a[k] === '' || (Array.isArray(a[k]) && !a[k].length)) fail(`the attribution has no ${k}`);
+  const names = [entry.author?.name, ...(entry.editors || []).filter(e => /^co-author/.test(e.role || '')).map(e => e.name)];
+  if (JSON.stringify(a.authors) !== JSON.stringify(names)) fail(`the attribution’s authors (${a.authors.join(', ')}) are not the entry’s (${names.join(', ')})`);
+  if (a.title !== entry.title || a.year !== entry.published || a.doi !== `https://doi.org/${p.doi}` || a.licence !== l.url) fail('the attribution’s title, year, DOI and licence must be the entry’s');
+  if (!r.basis || !r.checked) fail('the rights finding needs a basis in words and the date it was checked');
+  return [`${l.name} (${l.url}), stated on ${l.page}, read ${l.read}`, `credited to ${a.authors.join(', ')}, ${a.citation}, ${a.doi}`];
+}
 export const SHELF = [
   {
     slug: 'the-prince',
@@ -8584,6 +8650,254 @@ export const SHELF = [
       ...at('Resolutions of the German', null, 'c01-p03'),
     },
   },
+
+  /* ---------- Augmented Papers (content order step 8c, 18 December 2026) ----------
+     Recent papers carried under the open licence their publishers state, not books out of copyright: each is on the
+     Papers shelf (marks.js SHELVES, the owner's three modules of 17 November 2026), its text the published version from
+     the publisher's own HTML or, where it offers no other form, its PDF (paper.mjs), and its right the licence
+     (rights.licence and rights.attribution: checkRights's second route, licensedPaper below). The authors are living
+     scholars: each is named as the paper's byline names them, linked to a Wikidata item only where the item is plainly the
+     same person (read 18 December 2026), and nothing else about them is recorded (no dates).
+     Five were chosen (VM-BIBLIOTHECA-CONTENT-SUGGESTIONS.md, E1, items 1 to 5); three are here. Left out, 18 December 2026:
+       Marlies Glasius, "What authoritarianism is … and is not: a practice perspective" (International Affairs 94(3), 2018,
+       DOI 10.1093/ia/iiy060): the publisher's page refused this client (academic.oup.com, HTTP 403, as did its PDF); the
+       one open copy of the published version, the University of Amsterdam's (UvA-DARE, pure.uva.nl/ws/files/25513840/
+       Glasius_2018.pdf, read 18 December 2026), carries on its first page "Creative Commons Attribution NonCommercial
+       License (http://creativecommons.org/licenses/by-nc/4.0/)", which does not qualify (CC BY only), and has only its
+       pages 515 to 523 of 533. Crossref's record gives CC BY 4.0, but that is metadata, not the page.
+       Therése Pettersson and Magnus Öberg, "Organized violence, 1989–2019" (Journal of Peace Research 57(4), 2020, DOI
+       10.1177/0022343320934986): the publisher's pages refused this client (academic.oup.com and journals.sagepub.com,
+       HTTP 403); Europe PMC has no copy; Uppsala University's DiVA record is of the submitted version and answered with a
+       bot check, which was not got round. No copy of the published version with its licence statement could be read. */
+  licensedPaper({
+    slug: 'in-defence-of-new-wars',
+    title: 'In Defence of New Wars',
+    // Mary Kaldor, of the London School of Economics (the byline's footnote): Wikidata Q6779977, "British economist",
+    // whose English Wikipedia article is hers (read 18 December 2026).
+    author: { name: 'Mary Kaldor', qid: 'Q6779977' },
+    // The work: Wikidata Q21265033 ("In Defence of New Wars", scientific article, published 2013), read 18 December 2026.
+    work: { qid: 'Q21265033', written: 2013, published: 2013 },
+    // The span it studies, by its own words: "the conflicts of the 1990s" (Are new wars 'New'?), which "New Wars are the
+    // wars of the era of globalisation" (The logic of new wars) carries on to the paper's own day, the wars in Iraq,
+    // Afghanistan, Somalia and Pakistan and the displacement figures of 2010.
+    era: [1990, 2013],
+    published: 2013,
+    paper: {
+      doi: '10.5334/sta.at', page: 'https://stabilityjournal.org/articles/10.5334/sta.at', form: 'ubiquity-html', read: '2026-12-18',
+      journal: 'Stability: International Journal of Security and Development', volume: 2, issue: 1, article: 4, pages: '1–16', pdfPages: 16,
+      // The epigraph of the Introduction, the World Bank's words, set off as a block quotation, and its credit line.
+      leaveOut: [{ find: /^Global systems of the 20th century were designed/, credit: 'World Bank 2011', also: /^\(World Bank 2011\)$/,
+        line: 'The quotation that opens this section in the published paper is not reproduced: it is credited to World Bank 2011. It is on the publisher’s page, https://stabilityjournal.org/articles/10.5334/sta.at.' }],
+    },
+    licence: {
+      name: 'CC BY 4.0', url: 'https://creativecommons.org/licenses/by/4.0/', page: 'https://stabilityjournal.org/articles/10.5334/sta.at', read: '2026-12-18',
+      statement: '© 2013 The Author(s). This is an Open Access article distributed under the terms of the Creative Commons Attribution 4.0 license (unless stated otherwise) which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited.',
+      // The PDF as published (stabilityjournal.org/articles/24/files/submission/proof/24-1-211-2-10-20130520.pdf, its 16
+      // pages, read the same day) states the licence of 2013, which is CC BY too.
+      also: 'The PDF as published in 2013 states on its first page: “Copyright: © 2013 The Author(s). This is an open-access article distributed under the terms of the Creative Commons Attribution 3.0 Unported License (CC-BY 3.0), which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.”',
+    },
+    copyright: '© 2013 The Author(s)',
+    // No position: a review of a scholarly debate on the character of contemporary war, which places no party or programme on
+    // the line from left to right; the site's course does not name it or its author (fe/learning, searched 18 December 2026).
+    positionNone: 'applies-none',
+    // The name pass (18 December 2026): the scholars the paper cites by surname, each tied to his or her item by the
+    // reference list (bibliotheca/data/cast/in-defence-of-new-wars.json, overrides, with the reference read); a surname
+    // is not the person's name on Wikidata, so it is the paper's own and given back here.
+    decisions: {
+      // "the best policy response is containment": the common word, not the United States' Cold War policy (Q29071).
+      containment: null,
+      Kaldor: 'Q6779977', Berdal: 'Q16195897', 'Correlates of War Project': 'Q5172839', Kalyvas: 'Q41558870',
+      Mueller: 'Q6249691', 'Human Security Report': 'Q5937540', Strachan: 'Q1750295', 'Van Creveld': 'Q729094',
+      Eppler: 'Q71360', Gleditsch: 'Q7037389', Holsti: 'Q11228680', Howard: 'Q431106', Malesovic: 'Q7524414',
+      Munkler: 'Q108088', Roberts: 'Q4679686',
+      // Organisations and men by their whole names, which the cast places (its "placed" overrides): the lake's Stockholm,
+      // Iraq and "Centre" are parts of them; and the lake's Smith is another man (the references' Smith, R 2005).
+      'Stockholm International Peace Research Institute': 'Q1140407', SIPRI: 'Q1140407',
+      'Uppsala Conflict Data Programme': 'Q7899166', UCDP: 'Q7899166',
+      'Internal Displacement Monitoring Centre': 'Q30324772', 'Iraq Body Count': 'Q1778569',
+      Smith: 'Q7380361', 'Milton Leitenberg': 'Q88186154', 'c08-p30: Leitenberg': 'Q88186154',
+      // (a place each for SIPRI and the UCDP, whose whole names stand once: the cast's placed record needs two places)
+      'c08-p43: SIPRI': 'Q1140407', 'c04-p05: UCDP': 'Q7899166',
+      // Wars by their whole phrase: "the Bosnia war", "the Iraq war", "as in Korea or the Gulf War" and "The first Gulf
+      // war between Iraq and Iran".
+      'Bosnia war': 'Q181533', 'Iraq war': 'Q545449', 'c03-p03: Korea': 'Q8663', 'c03-p07: first Gulf war': 'Q82664',
+      // The references' places of publication are the towns, not the universities (whose presses keep the universities);
+      // "Zed" (Books), "Naval" (War College Review), the "Centre" of a longer name and the word "paper" are no entities.
+      Cambridge: 'Q350', 'Cambridge University': 'Q35794', Oxford: 'Q34217', 'Oxford University': 'Q34433',
+      Zed: null, Naval: null, Centre: null, paper: null,
+    },
+  }),
+  licensedPaper({
+    slug: 'regimes-of-the-world',
+    title: 'Regimes of the World (RoW): Opening New Avenues for the Comparative Study of Political Regimes',
+    // The byline: Anna Lührmann (the corresponding author), Marcus Tannenberg and Staffan I. Lindberg, of the V-Dem
+    // Institute, University of Gothenburg. Wikidata Q85933 (Anna Lührmann, German political scientist, whose English
+    // Wikipedia article names her V-Dem work) and Q20022437 (Staffan I. Lindberg, Swedish political scientist, director of
+    // the V-Dem Institute) are plainly theirs; Marcus Tannenberg's item (Q131163943) says too little to be sure of, so he
+    // is named and not linked (read 18 December 2026).
+    author: { name: 'Anna Lührmann', qid: 'Q85933' },
+    coauthors: [{ name: 'Marcus Tannenberg' }, { name: 'Staffan I. Lindberg', qid: 'Q20022437' }],
+    // The work: Wikidata Q130106205 (the article, published 2018), read 18 December 2026.
+    work: { qid: 'Q130106205', written: 2018, published: 2018 },
+    // The span it studies, by its own words: a typology "with vast coverage (almost all countries from 1900 to 2016)".
+    era: [1900, 2016],
+    published: 2018,
+    paper: {
+      doi: '10.17645/pag.v6i1.1214', page: 'https://www.cogitatiopress.com/politicsandgovernance/article/view/1214', form: 'pdf', read: '2026-12-18',
+      // The article page offers the paper as a PDF only (its "PDF" link; Crossref's record gives the same, a PDF).
+      file: 'https://www.cogitatiopress.com/politicsandgovernance/article/download/1214/714',
+      journal: 'Politics and Governance', volume: 6, issue: 1, pages: '60–77', pdfPages: 18,
+      pdf: {
+        drop: [/^Politics and Governance, 2018, Volume 6, Issue 1, Pages 60–77 \d+$/],
+        start: 'Abstract',
+        skip: [
+          // the keywords, the issue the article is part of, and the licence line (the rights record carries it)
+          { from: 'Keywords', to: 'tion 4.0 International License (CC BY).' },
+          // the authors' short biographies: nothing about the authors beyond the byline is carried (the shelf's rule)
+          { from: 'About the Authors', to: 'Press, 2009).', line: 'The authors’ biographies, which the published paper prints here under “About the Authors”, are not reproduced: Vitruvian Manager records nothing about a living author beyond the byline. They are in the PDF on the publisher’s page, https://www.cogitatiopress.com/politicsandgovernance/article/view/1214.' },
+        ],
+        headings: {
+          Abstract: 0, '1. Introduction': 2, '2. Prior Approaches to Drawing the Line between Regime Types': 2,
+          '2.1. In-Kind/Qualitative Approaches': 3, '2.2. Degree/Quantitative Approaches': 3, '3. The RoW Typology': 2,
+          '3.1. Operationalization with V-Dem Data': 3, '3.2. Accounting for Ambiguity: Lower and Upper Bounds of Regime Categories': 3,
+          '4. Opening New Perspectives in Regime Studies': 2, '5. Comparing RoW to Dichotomous Measures of Democracy': 2,
+          '6. Conclusions': 2, Acknowledgements: 2, 'Conflict of Interests': 2, References: [2, 3], Appendix: 2,
+          '1. Threshold between Closed and Electoral Autocracies in Detail': 3, '2. RoW by Country for 2016.': 3,
+        },
+        figures: [
+          { page: 5, first: 'MulƟparty elecƟons', caption: 'Figure 1.' },
+          { page: 7, first: '1900', caption: 'Figure 2.' },
+          { page: 8, first: '1900 1910 1920 1930', caption: 'Figure 3.' },
+          { page: 8, first: 'RoW Regime Type', caption: 'Figure 4.' },
+          { page: 10, first: '1970', caption: 'Figure 5.', lines: 2 },
+          { page: 11, first: 'Polity Score', caption: 'Figure 6.', lines: 3 },
+        ],
+        tables: [
+          { page: 4, caption: 'Table 1.', last: 'or the legislature and the legislature satisfied satisfied' },
+          { page: 9, caption: 'Table 2.', last: '(93.3%) (0.9%) (4.6%)', after: 3 },
+          { page: 17, caption: null, first: 'Liberal Democracy Electoral Democracy Electoral Autocracy Closed Autocracy', last: 'Jamaica Mauritania' },
+          { page: 18, caption: null, first: 'Liberal Democracy Electoral Democracy Electoral Autocracy Closed Autocracy', last: 'Sierra Leone −', after: 2 },
+        ],
+        hanging: ['References'],
+        // the Appendix, which the PDF prints after the reference list, stands before it (the references last)
+        move: { from: 'Appendix', before: 'References' },
+      },
+    },
+    licence: {
+      name: 'CC BY 4.0', url: 'https://creativecommons.org/licenses/by/4.0/', page: 'https://www.cogitatiopress.com/politicsandgovernance/article/view/1214', read: '2026-12-18',
+      statement: '© Anna Lührmann, Marcus Tannenberg, Staffan I. Lindberg. This is an open access article distributed under the terms of the Creative Commons Attribution 4.0 license (http://creativecommons.org/licenses/by/4.0), which permits any use, distribution, and reproduction of the work without further permission provided the original author(s) and source are credited.',
+      also: 'The PDF as published states on its first page: “© 2018 by the authors; licensee Cogitatio (Lisbon, Portugal). This article is licensed under a Creative Commons Attribution 4.0 International License (CC BY).”',
+    },
+    copyright: '© 2018 by the authors; licensee Cogitatio (Lisbon, Portugal)',
+    // No position: a measure of regime types for comparative research, which places no party or programme on the line
+    // from left to right; the site's course does not name it or its authors (fe/learning, searched 18 December 2026).
+    changesAlso: 'In this paper it also leaves out the authors’ biographies (“About the Authors”), saying so where they stood, and sets the Appendix before the References.',
+    positionNone: 'applies-none',
+    // The name pass (18 December 2026): the scholars the paper cites by surname, each tied to his or her item by the
+    // reference list (bibliotheca/data/cast/regimes-of-the-world.json, overrides, with the reference read); a surname is
+    // not the person's name on Wikidata, so it is the paper's own and given back here.
+    decisions: {
+      Lührmann: 'Q85933', Lindberg: 'Q20022437', Dahl: 'Q83907', Przeworski: 'Q350659', Diamond: 'Q3218045',
+      Levitsky: 'Q7614979', Huntington: 'Q19074', Boix: 'Q16178904', Geddes: 'Q62129808', Coppedge: 'Q67229123',
+      Skaaning: 'Q60659136', Welzel: 'Q15728993', Merkel: 'Q2590579', Sartori: 'Q358529', Gurr: 'Q7693664',
+      Gleditsch: 'Q17064389', Bollen: 'Q15039952', Svolik: 'Q111603179', Vanhanen: 'Q978240', Hadenius: 'Q108286316',
+      Limongi: 'Q10281408', Vreeland: 'Q6144705',
+      // The Federalist's authors (Hamilton, Madison, & Jay, 1787/2009): the lake's Hamilton and Madison are others.
+      Hamilton: 'Q178903', Madison: 'Q11813', Jay: 'Q310847',
+      // V-Dem, the project and data of the V-Dem Institute; Polity, the data series; Human Rights Watch (the cast places
+      // them: the lake's "Human Rights" is part of the last).
+      'V-Dem': 'Q96413535', 'V-Dem Institute': 'Q96413535', Polity: 'Q290494', 'Human Rights Watch': 'Q187052',
+      // The reference list's places of publication: New York is the city (the cast's NY, New York State, stands after
+      // it); Washington, DC is the capital (the lake's Washington is a university, its DC a party); New Haven, CT is in
+      // Connecticut (the lake's CT is a medical scan); Oxford and Cambridge are the towns, and Princeton too, which the
+      // lake has not.
+      'New York': 'Q60', Washington: 'Q61', DC: 'Q61', CT: 'Q779', Oxford: 'Q34217', Cambridge: 'Q350', Princeton: null,
+      // Not names here: "Working Paper" (a paper), the "Dean" of a college, the University of California San Diego (the
+      // lake's University of California is another), the journal "Geopolitics, History, and International Relations",
+      // "African" (the lake's is a king), the Luxemburg the cast took for the city (it is the country).
+      Paper: null, paper: null, Dean: null, 'University of California': null, Geopolitics: null, African: null,
+      Luxemburg: 'Q32',
+      // The states as they stood in 2016, the year the paper classifies: Macedonia is the republic (the lake's is the ancient
+      // kingdom), China the People's Republic (the lake's China is the cultural region).
+      Macedonia: 'Q221', China: 'Q148',
+      // Fernando Limongi Neto by his whole surname ("Cheibub, Przeworski, Limongi Neto, & Alvarez, 1996"); the V-Dem "Data
+      // Set" and its "Liberal Component Index", which stand alone once V-Dem is a term, are no entities.
+      'Limongi Neto': 'Q10281408', 'Data Set': null, 'Liberal Component Index': null,
+    },
+  }),
+  licensedPaper({
+    slug: 'global-polycrisis',
+    title: 'Global polycrisis: the causal mechanisms of crisis entanglement',
+    // The byline: Michael Lawrence (the corresponding author), Thomas Homer-Dixon, Scott Janzwood, Johan Rockström, Ortwin
+    // Renn and Jonathan F. Donges. Wikidata Q1106359 (Thomas Homer-Dixon, Canadian political scientist), Q6075610 (Johan
+    // Rockström, Swedish environmental scientist) and Q2032293 (Ortwin Renn, German sociologist) are plainly theirs, each
+    // known for this work (systemic risk, planetary boundaries, the Cascade Institute); no item was found that is plainly
+    // Michael Lawrence's, Scott Janzwood's or Jonathan F. Donges's, so they are named and not linked (read 18 December 2026).
+    author: { name: 'Michael Lawrence', qid: null },
+    coauthors: [
+      { name: 'Thomas Homer-Dixon', qid: 'Q1106359' }, { name: 'Scott Janzwood' }, { name: 'Johan Rockström', qid: 'Q6075610' },
+      { name: 'Ortwin Renn', qid: 'Q2032293' }, { name: 'Jonathan F. Donges' },
+    ],
+    // The work: Wikidata Q128279449 (the article, published January 2024), read 18 December 2026.
+    work: { qid: 'Q128279449', written: 2024, published: 2024 },
+    // The span it studies, by its own words: the present polycrisis and the two before it "in the last half century",
+    // "the oil shocks of the 1970s" and the financial crisis of 2008–09 (Are we in a global polycrisis?), to the paper's
+    // own day, the World Economic Forum's meeting at Davos "in January 2023" (What is a (global) polycrisis?).
+    era: [1970, 2023],
+    published: 2024,
+    paper: {
+      doi: '10.1017/sus.2024.1', page: 'https://www.cambridge.org/core/journals/global-sustainability/article/global-polycrisis-the-causal-mechanisms-of-crisis-entanglement/06F0F8F3B993A221971151E3CB054B5E',
+      form: 'cambridge-html', read: '2026-12-18',
+      // Cambridge Core's article page gives the whole text as HTML (its JATS); its PDF (16 pages, read the same day) was
+      // read only for the check that the text is whole, and not kept.
+      journal: 'Global Sustainability', volume: 7, article: 'e6', pages: '1–16', pdfPages: 16,
+    },
+    licence: {
+      name: 'CC BY 4.0', url: 'https://creativecommons.org/licenses/by/4.0/', read: '2026-12-18',
+      page: 'https://www.cambridge.org/core/journals/global-sustainability/article/global-polycrisis-the-causal-mechanisms-of-crisis-entanglement/06F0F8F3B993A221971151E3CB054B5E',
+      statement: 'This is an Open Access article, distributed under the terms of the Creative Commons Attribution licence (http://creativecommons.org/licenses/by/4.0/), which permits unrestricted re-use, distribution and reproduction, provided the original article is properly cited.',
+      // The PDF's first page says the same; the erratum (doi 10.1017/sus.2024.48, read the same day) corrects only the
+      // spelling of Johan Rockström's name, which the page and the PDF now give rightly.
+      also: 'The PDF as published states the same on its first page, and its copyright: “© The Author(s), 2024. Published by Cambridge University Press.” The one correction the publisher issued (doi:10.1017/sus.2024.48) mends the spelling of Johan Rockström’s name in the byline, and the page carries it.',
+    },
+    copyright: '© The Author(s), 2024. Published by Cambridge University Press',
+    // No position: a theoretical framework for global crises and their causal links, which places no party or programme on
+    // the line from left to right; the site's course does not name it or its authors (fe/learning, searched 18 December 2026).
+    positionNone: 'applies-none',
+    // The name pass (18 December 2026): the scholars and officials the paper cites by surname, each tied to his or her
+    // item by the reference list (bibliotheca/data/cast/global-polycrisis.json, overrides, with the reference read); a
+    // surname is not the person's name on Wikidata, so it is the paper's own and given back here. "America" is the United
+    // States of the references' titles ("Can America and China escape Thucydides's trap?").
+    decisions: {
+      'Homer-Dixon': 'Q1106359', Renn: 'Q2032293', Lenton: 'Q3528661', Smil: 'Q528111', Rodrik: 'Q559838',
+      Scheffer: 'Q15616424', Folke: 'Q5735344', Holling: 'Q5006830', Schellnhuber: 'Q74301', Carpenter: 'Q7610304',
+      Levin: 'Q3819820', Goldin: 'Q5981666', Tooze: 'Q351075', Morin: 'Q317880', Meadows: 'Q271226',
+      Allison: 'Q2663882', Buzan: 'Q2634998', Koselleck: 'Q61271', Gilpin: 'Q557507', Jervis: 'Q3435538',
+      Nye: 'Q210362', Ikenberry: 'Q3809362', Drezner: 'Q5217004', Monbiot: 'Q390147', Malpass: 'Q5237086',
+      Pierson: 'Q743605', Arthur: 'Q911761', Helbing: 'Q104013', Havlin: 'Q1632961', Dahl: 'Q83907', Blom: 'Q72001',
+      Lakatos: 'Q296249', Musgrave: 'Q2636792', Strogatz: 'Q1384920', Perrow: 'Q363706', Roubini: 'Q313923',
+      Georgieva: 'Q265277', Guterres: 'Q311440', Juncker: 'Q57661', Summers: 'Q317953', Wolf: 'Q2993421',
+      America: 'Q30',
+      // The lake's matches that are other things here: the references' Walker (two men, B. and W. E.), Smith (K. F.),
+      // Cornell (S. E.) and Qin (D.) are co-authors with no item; the "Paper" of a working paper; the "Centre" for European
+      // Policy Studies; "Oxford" Open Climate Change, a journal; the RPR report's file name; "Sustainability In The
+      // Digital Age", a programme; "An African perspective"; "activation", the word; and the "little ice age" of the
+      // seventeenth century, which is not an ice age (the lake has no Little Ice Age).
+      Walker: null, Smith: null, Cornell: null, Qin: null, Paper: null, Centre: null, Oxford: null, RPR: null,
+      'Digital Age': null, African: null, activation: null, 'ice age': null, 'Ice Age': null,
+      // the office of "United Nations Secretary-General António Guterres" (the man is linked), not a name
+      'Secretary-General': null,
+      // Places of the references: Washington, DC (the lake's Washington is a university, its DC a party) and Geneva, the
+      // city (the lake's is the old republic).
+      Washington: 'Q61', DC: 'Q61', Geneva: 'Q71',
+      // China the state, one of "assertive authoritarian regimes (including China and Russia)" (the lake's China is the
+      // cultural region).
+      China: 'Q148',
+      // The war by its whole phrase ("Russia's war on Ukraine", "Russia's war in Ukraine"), and the pandemic as the text
+      // spells it.
+      'Russia’s war on Ukraine': 'Q110999040', 'Russia’s war in Ukraine': 'Q110999040', 'Covid-19 pandemic': 'Q81068910',
+    },
+  }),
 ];
 
 /* The EU term (S0 of the scholar design, 16 November 2026). Copyright in the European Union lasts for the life of the
@@ -8693,7 +9007,8 @@ export function euFinding(entry, year = Number(EU_CHECKED.slice(0, 4))) {
   const clear = !missing.length && deaths.every(d => d.died + 70 < year && d.source);
   return { eu: clear ? 'pd' : 'unconfirmed', euBasis: { rule: EU_RULE, deaths, ...(official ? { official } : {}), ...(missing.length ? { missing } : {}), checked: entry.rights.checked > EU_CHECKED ? entry.rights.checked : EU_CHECKED } };
 }
-for (const e of SHELF) Object.assign(e.rights, euFinding(e));
+// (a work under an open licence has no term to reckon: its right is the licence, licenceReasons)
+for (const e of SHELF) if (!e.rights.licence) Object.assign(e.rights, euFinding(e));
 // The ideas the books name (ideas.mjs, 17 December 2026) are shelf decisions too, kept in a file of their own, idea by
 // idea; a book's decisions are its own here and its ideas' there, and the two may not disagree on a string.
 for (const e of SHELF) {
@@ -8719,6 +9034,8 @@ export const shelfEntry = slug => {
     a rule of law, and the record says so. */
 export function checkRights(entry, year = new Date().getUTCFullYear()) {
   const r = entry.rights || {};
+  // The second route (18 December 2026): a work under an open licence (licenceReasons). An entry passes by one route only.
+  if (r.licence != null) return licenceReasons(entry);
   if (r.us !== 'pd' || r.uk !== 'pd') throw new Error(`${entry.slug}: rights are ${r.us || '?'} (US) / ${r.uk || '?'} (UK), not pd/pd; the book is not written`);
   if (!r.basis || !r.checked) throw new Error(`${entry.slug}: the rights finding needs a basis in words and the date it was checked`);
   const reasons = [];

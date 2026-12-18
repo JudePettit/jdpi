@@ -1,0 +1,119 @@
+In Defence of New Wars: the cast — 70 names the lake does not know, seen at least twice (Wikidata: 4 requests, 522 answers from the cache)
+  resolved 31 into 30 records: 30 auto (fed to the lake), 0 review (fed once a human flips them); 17 unresolved; 22 skipped by the overrides
+  threshold 0.75; 46 overrides; era 1990–2013, names bound to 2013 (2013 for a name only a note uses)
+
+Auto: fed to the lake: 30
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.81  Q76430     person       1780–1831   Clausewitz (22)                                 Carl von Clausewitz — German-Prussian general and military theorist (1780–1831)
+  0.65  Q6779977   person       1946–       Kaldor (8)                                      Mary Kaldor — British economist
+  0.85  Q84        place        47–         London (8)                                      London — capital and largest city of England and the United Kingdom
+  0.67  Q16195897  person       1965–       Berdal (7)                                      Mats Berdal — Norwegian academic
+  0.78  Q5172839   organisation 1963–       Correlates of War Project (5) + Correlates of   Correlates of War — academic study
+  0.69  Q41558870  person       1964–       Kalyvas (5)                                     Stathis N. Kalyvas — Greek university teacher
+  0.67  Q6249691   person       1937–       Mueller (5)                                     John Mueller — American political scientist
+  0.61  Q7225420   null         1984–       Polity Press (5)                                Polity — publisher based in the United Kingdom
+  0.50  Q5937540   null                     Human Security Report (3)                       Human Security Report Project — peace and conflict studies research group
+  0.54  Q1750295   person       1949–       Strachan (3)                                    Hew Strachan — British historian
+  0.85  Q132551    organisation 1950–       UNHCR (3)                                       Office of the United Nations High Commissioner for Refugees — United Nations agency mandated to pr
+  0.76  Q729094    person       1946–       Van Creveld (3)                                 Martin van Creveld — Israeli military historian and theorist
+  0.52  Q71360     person       1926–2019   Eppler (2)                                      Erhard Eppler — German politician (1926-2019)
+  0.71  Q46        place                    Europe (2)                                      Europe — terrestrial continent located in north-western Eurasia
+  0.63  Q7037389   person       1942–       Gleditsch (2)                                   Nils Petter Gleditsch — Norwegian academic within peace research
+  0.64  Q11228680  person       1935–       Holsti (2)                                      Kalevi J. Holsti — Finnish-Canadian political scientist
+  0.51  Q431106    person       1922–2019   Howard (2)                                      Michael Howard — English military historian (1922–2019)
+  0.78  Q30324772  organisation 1998–       Internal Displacement Monitoring Centre (2)     Internal Displacement Monitoring Centre — international non-governmental organization
+  0.51  Q1778569   null                     Iraq Body Count (2)                             Iraq Body Count project
+  0.76  Q363722    person       1934–2012   John Keegan (2)                                 John Keegan — British military historian, lecturer, writer and journalist (1934–2012)
+  0.48  Q7524414   person       1969–       Malesovic (2)                                   Sinisa Malesevic — Irish academic
+  0.62  Q88186154  person                   Milton Leitenberg (2)                           Milton Leitenberg — American academic
+  0.64  Q108088    person       1951–       Munkler (2)                                     Herfried Münkler — German political scientist
+  0.82  Q1247077   organisation 1946–       Norwegian Refugee Council (2)                   Norwegian Refugee Council — non-governmental humanitarian organization
+  0.48  Q4679686   person       1940–       Roberts (2)                                     Adam Roberts — Senior Research Fellow in International Relations, Oxford University
+  0.49  Q7380361   person       1943–       Smith (2)                                       Rupert Smith — British Army general
+  0.85  Q1754      place        1187–       Stockholm (2)                                   Stockholm — capital and largest city of Sweden
+  0.84  Q1140407   organisation 1966–       Stockholm International Peace Research Institu  Stockholm International Peace Research Institute — Swedish research institute
+  0.57  Q7654779   null         1997–       Swedish National Defence College (2)            Swedish Defence University — university college in Stockholm, Sweden
+  0.38  Q7899166   null                     Uppsala Conflict Data Programme (2)             Uppsala Conflict Data Program — data collection program of Uppsala University
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 18, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Kaldor": 'Q6779977', // Mary Kaldor (in the shelf)
+  "Berdal": 'Q16195897', // Mats Berdal (in the shelf)
+  "Correlates of War Project": 'Q5172839', // Correlates of War (in the shelf)
+  "Kalyvas": 'Q41558870', // Stathis N. Kalyvas (in the shelf)
+  "Mueller": 'Q6249691', // John Mueller (in the shelf)
+  "Human Security Report": 'Q5937540', // Human Security Report Project (in the shelf)
+  "Strachan": 'Q1750295', // Hew Strachan (in the shelf)
+  "Van Creveld": 'Q729094', // Martin van Creveld (in the shelf)
+  "Eppler": 'Q71360', // Erhard Eppler (in the shelf)
+  "Gleditsch": 'Q7037389', // Nils Petter Gleditsch (in the shelf)
+  "Holsti": 'Q11228680', // Kalevi J. Holsti (in the shelf)
+  "Howard": 'Q431106', // Michael Howard (in the shelf)
+  "Iraq Body Count": 'Q1778569', // Iraq Body Count project (in the shelf)
+  "Malesovic": 'Q7524414', // Sinisa Malesevic (in the shelf)
+  "Munkler": 'Q108088', // Herfried Münkler (in the shelf)
+  "Roberts": 'Q4679686', // Adam Roberts (in the shelf)
+  "Smith": 'Q7380361', // Rupert Smith (in the shelf)
+  "Uppsala Conflict Data Programme": 'Q7899166', // Uppsala Conflict Data Program (in the shelf)
+
+Skipped by the overrides: 22
+  "Press" (8) → Q1780 Bratislava: the word of a publisher's name
+  "Angstrom" (4) → Q187258 Anders Jonas Ångström: Jan Ångström, editor of The Nature of Modern War (2003); the pick, the physicist, is wrong and Wikidata's Jan Ångström has no description to tie him
+  "American" (3) → Q32396 American Airlines: an adjective
+  "Before" (3) → Q20183486 Before: a sentence's first word
+  "Chojnacki" (3) → Q16563795 Julian Eugeniusz Kulski: Sven Chojnacki; Wikidata's item of that name has no description to tie it to him
+  "Henderson" (3) → Q49267 Henderson: Errol A. Henderson of Henderson and Singer (2002); the pick is a city in Nevada
+  "Hoffman" (3) → Q16019416 Richard Lawrence Hoffman: Frank Hoffman (Potomac Institute, 2007); no item tied to him
+  "Singer" (3) → Q64091 Rolf Singer: (J.) David Singer of Henderson and Singer (2002); not resolved to an item here
+  "Snow" (3) → Q7548155 Snow: Donald Snow, Uncivil Wars (1996); no item tied to him
+  "Conflict Management" (2) → Q126367087 Conflict Management Between Employees From Different Departments: Contribution of Organizational Identification and Controversy: part of the name of the Center for Development and Conflict Management (Maryland)
+  "Diaspora" (2) → Q1412733 Jewish diaspora: a common noun here (Diaspora support)
+  "Duffield" (2) → Q1373555 Duffield: Mark Duffield; Wikidata's item of that name has no description to tie it to him
+  "Evans" (2) → Q1157045 Évans: Michael Evans (Naval War College Review, 2003); no item tied to him
+  "German" (2) → Q16957 East Germany: an adjective (the German word politik); Wikidata's German is the language, whose label would tag every book
+  "IDP" (2) → Q3754962 International Dunhuang Project: internally displaced persons, an abbreviation, not the Dunhuang Project
+  "Keen" (2) → Q323201 Keenen Ivory Wayans: David Keen, Useful Enemies (2012); no item tied to him
+  "Mellow" (2) → Q113144918 Mellow: the references' Mellow, P A 2010 (Patrick A. Mello); no item tied to him
+  "Newman" (2) → Q2836799 Newman: Edward Newman (Security Dialogue, 2004); no item tied to him
+  "Oberg" (2) → Q503555 Obergriesbach: Magnus Öberg of Melunder (Melander), Oberg and Hall 2009; no item tied to him
+  "Old Wars" (2) → Q18434507 Old Warsaw in winter – Brzozowa Street: the paper's term, no item
+  "S N" (2) → Q17460795 S N Balakrishnan: initials in a reference
+  "Trinitarian" (2) → Q28494199 The Road to Pontoise: Clausewitz's trinitarian conception of war, an adjective
+
+Unresolved: 17
+  "February" (8): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p06: …p://www.correlatesofwar.org [Last accessed 5 [February] 2013].
+  "Clausewitzean" (4): Wikidata has no item of that name
+        c06-p09: …his has to do with the fundamental tenets of [Clausewitzean] thought – his notion of ideal war. This is d…
+  "Moreover" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p01: …l, and even war and peace are breaking down. [Moreover] the break down of these binary distinctions …
+  "Secondly" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p08: [Secondly], new forms of communications (information te…
+  "New Wars" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p05: …oid this trap and focus on my own version of [New Wars] (Kaldor 1999). Before discussing the critiqu…
+  "Thirdly" (3): Wikidata has no item of that name
+        c03-p09: [Thirdly], even though it may be the case that, as glo…
+  "Body Count" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p20: …from violence (as of a 2011 estimate by Iraq [Body Count], which relies on media reports and official …
+  "Coalition Casualty Count" (2): Wikidata has no item of that name
+        c05-p21: …stan, of which some 2136 were American (Iraq [Coalition Casualty Count]). But, since many combatants in new wars are…
+  "Conflict Survey" (2): Wikidata has no item of that name
+        c05-p07: • The biennial Peace and [Conflict Survey] produced by the Center for Development and C…
+  "Critics Revisited" (2): Wikidata has no item of that name
+        c08-p01: …The Nature of Modern War: Clausewitz and his [Critics Revisited]. Stockholm: Department of War Studies, Swedi…
+  "Department of War Studies" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p01: …sewitz and his Critics Revisited. Stockholm: [Department of War Studies], Swedish National Defence College.
+  "Dialogue" (2): no candidate fits: Q140168091 Dialogue (dated 2026, after 2013)
+        c08-p35: …l wars: Beyond the new wars debate. Security [Dialogue] 42: 279–295. DOI: http://dx.doi.org/10.1177/…
+  "European Journal of International Relations" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p32: … The debate about the transformation of war. [European Journal of International Relations], 16: 297. DOI: http://dx.doi.org/10.1177/135…
+  "Hables Gray" (2): Wikidata has no item of that name
+        c01-p02: …l as ‘new wars’ (Duffield 2001; Eppler 2002; [Hables Gray] 1997; Hoffman 2007; Holsti 1996; Kaldor 2012…
+  "Melunder" (2): Wikidata has no item of that name
+        c05-p18: … contrary it confirms the new wars argument ([Melunder], Oberg and Hall 2009)
+  "Nevertheless" (2): no candidate fits: Q130281508 Tesseracts Twenty-One (dated 2018, after 2013)
+        c05-p10: [Nevertheless], the findings from the three databases do ha…
+  "Schuurman" (2): no candidate fits: Q36598858 Johanna F.M. Schuurman (undated and little known (0 sitelinks): a namesake)
+        c06-p01: …usewitzean (Strachan and Herberg-Rothe 2007; [Schuurman] 2010). The reasons that are normally put for…

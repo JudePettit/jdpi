@@ -11,7 +11,8 @@ import { readFileSync, statSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { stripBoilerplate, normalise, roman, sentenceCase, splitChapters } from '../bibliotheca/scripts/text.mjs';
 import { buildAliasIndex, tagText, tagBook, newStats, report, firstYear, fold, loadLake, TYPE_RANK, typeRank, choose, placeDecisions, placeSpans } from '../bibliotheca/scripts/tag-terms.mjs';
-import { SHELF, shelfEntry, checkRights, checkEuRights, officialTerms, indexEntry, bookJson, BOOKS, INDEX, ROOT, MAX_BYTES, CACHE } from '../bibliotheca/scripts/shelf.mjs';
+import { SHELF, shelfEntry, checkRights, checkEuRights, officialTerms, indexEntry, bookJson, licenceReasons, LICENSED_CHANGES, BOOKS, INDEX, ROOT, MAX_BYTES, CACHE } from '../bibliotheca/scripts/shelf.mjs';
+import { chaptersOf, paperFile } from '../bibliotheca/scripts/paper.mjs';
 import { expandBook, compactBook, isCompact } from '../bibliotheca/lib/terms.js';
 import { servedTranslated } from '../bibliotheca/scripts/translated.mjs';
 import { bookRecord, splitWork, splitBook, titleCase, caseCounts, sourceFile, bookText } from '../bibliotheca/scripts/build-book.mjs';
@@ -372,7 +373,8 @@ test('titleCase: sentence case by the text’s own usage, regnal numbers, an ite
 
 test('shelf: every book is public domain in the US and the UK by its dates, and a wrong finding is refused', () => {
   assert.ok(SHELF.length >= 1);
-  for (const e of SHELF) {
+  // (a paper under an open licence passes by the other route: the test after this one)
+  for (const e of SHELF.filter(e => !e.rights.licence)) {
     assert.match(e.slug, /^[a-z0-9-]+$/);
     const chapter = e.layout?.chapter instanceof RegExp ? e.layout.chapter : e.layout?.chapter?.heading;
     // Its source: a Project Gutenberg file, or (for a book Gutenberg lacks) an Internet Archive scan with the
@@ -426,6 +428,50 @@ test('shelf: every book is public domain in the US and the UK by its dates, and 
   assert.equal(record.edition.url, 'https://www.gutenberg.org/ebooks/1232');
 });
 
+// ---- The licence route (content order step 8c, 18 December 2026): a paper VM carries under the open licence its
+// publisher states (shelf.mjs, licenceReasons). Its entry has the licence as read (CC BY of a version, its address, the
+// statement in the publisher's words, the page and the day) and the attribution the licence asks for (authors, title,
+// journal, year, DOI, copyright, licence, VM's changes), and passes by that route alone: not by both, not by neither.
+test('shelf: a paper under an open licence has every field of its licence and attribution, and passes by one route only', () => {
+  const papers = SHELF.filter(e => e.rights.licence);
+  assert.ok(papers.length >= 1, 'the Papers shelf has a paper');
+  for (const e of papers) {
+    const r = e.rights, l = r.licence, a = r.attribution, at = what => `${e.slug}: ${what}`;
+    assert.equal(e.shelf, 'papers', at('on the Papers shelf'));
+    for (const k of ['name', 'version', 'url', 'statement', 'page', 'read']) assert.ok(l[k], at(`licence.${k}`));
+    assert.match(l.name, /^CC BY \d\.\d$/, at('CC BY of a version'));
+    assert.equal(l.url, `https://creativecommons.org/licenses/by/${l.version}/`, at('the licence’s address'));
+    assert.match(l.statement, /Creative Commons Attribution/, at('the statement as read'));
+    assert.doesNotMatch(l.statement, /NonCommercial|NoDerivatives|ShareAlike|BY-NC|BY-ND|BY-SA/i, at('no NC, ND or SA term'));
+    for (const k of ['authors', 'title', 'journal', 'citation', 'year', 'doi', 'copyright', 'licence', 'changes']) assert.ok(a[k] != null && a[k] !== '' && !(Array.isArray(a[k]) && !a[k].length), at(`attribution.${k}`));
+    assert.deepEqual(a.authors, [e.author.name, ...(e.editors || []).filter(x => /^co-author/.test(x.role)).map(x => x.name)], at('the authors, as the byline gives them'));
+    assert.equal(a.doi, `https://doi.org/${e.paper.doi}`, at('the DOI’s address'));
+    assert.ok(a.changes.startsWith(LICENSED_CHANGES), at('VM’s changes said'));
+    assert.ok(!('us' in r) && !('uk' in r) && !('eu' in r), at('no public-domain finding'));
+    assert.ok(!e.author.born && !e.author.died, at('nothing about the author beyond the byline'));
+    assert.equal(checkRights(e).length, 2, at('the licence route'));
+    assert.ok(r.basis.includes(l.url) && r.basis.includes(l.statement), at('the basis names the licence and quotes the statement'));
+  }
+  const paper = papers[0], prince = shelfEntry('the-prince');
+  // By both routes: a licence and a public-domain finding.
+  assert.throws(() => checkRights({ ...paper, rights: { ...paper.rights, us: 'pd', uk: 'pd' } }), /one route, not both/);
+  assert.throws(() => checkRights({ ...prince, rights: { ...prince.rights, licence: paper.rights.licence, attribution: paper.rights.attribution } }), /one route, not both/);
+  // By neither: no licence and no public-domain finding.
+  const { licence, attribution, ...bare } = paper.rights;
+  assert.throws(() => checkRights({ ...paper, rights: bare }), /not pd\/pd; the book is not written/);
+  // A licence that is not CC BY, or one with a term CC BY lacks, or an attribution short of a field, is refused.
+  const withLicence = l => ({ ...paper, rights: { ...paper.rights, licence: { ...paper.rights.licence, ...l } } });
+  assert.throws(() => licenceReasons(withLicence({ name: 'CC BY-NC 4.0' })), /not CC BY/);
+  assert.throws(() => licenceReasons(withLicence({ url: 'https://creativecommons.org/licenses/by-nc/4.0/' })), /address/);
+  assert.throws(() => licenceReasons(withLicence({ statement: 'Distributed under the Creative Commons Attribution-NonCommercial 4.0 licence.' })), /NonCommercial/);
+  assert.throws(() => licenceReasons(withLicence({ read: undefined })), /the day/);
+  for (const k of ['authors', 'title', 'journal', 'citation', 'year', 'doi', 'copyright', 'licence', 'changes']) {
+    const { [k]: _, ...short } = paper.rights.attribution;
+    assert.throws(() => licenceReasons({ ...paper, rights: { ...paper.rights, attribution: short } }), new RegExp(`no ${k}`), k);
+  }
+  assert.throws(() => licenceReasons({ ...paper, rights: { ...paper.rights, attribution: { ...paper.rights.attribution, authors: ['Someone Else'] } } }), /are not the entry’s/);
+});
+
 // ---- The EU term (S0, 16 November 2026): every book carries rights.eu with its basis. "pd" only when everyone whose
 // words the hosted text carries died more than 70 years before 1 January of this year (Directive 2006/116/EC; Ireland's
 // Act of 2000 the same), each death with the source it was read from; otherwise "unconfirmed", with what is missing.
@@ -433,7 +479,8 @@ test('shelf: every book is public domain in the US and the UK by its dates, and 
 test('shelf: every book has an EU finding, "pd" only when every death is 70 years past and sourced, else "unconfirmed" with what is missing', () => {
   const UNCONFIRMED = { 'karl-marx-and-the-close-of-his-system': 'Alice M. Macdonald', 'natural-value': 'Christian A. Malloch' };
   const year = new Date().getUTCFullYear();
-  for (const [e, book] of shelfBooks) {
+  // (a paper under an open licence has no term to reckon: its right is the licence)
+  for (const [e, book] of shelfBooks.filter(([e]) => !e.rights.licence)) {
     const r = e.rights, b = r.euBasis || {}, at = what => `${e.slug}: ${what}`;
     assert.ok(['pd', 'unconfirmed'].includes(r.eu), at(`rights.eu is "pd" or "unconfirmed" (it is ${r.eu})`));
     assert.equal(book.rights.eu, r.eu, at('the book file carries the shelf’s EU finding'));
@@ -548,6 +595,10 @@ const STATED = {
   'influence-of-sea-power-upon-history': { n: range(0, 14), notes: 245, verse: 1, words: [198200, 199200] },
   'treaty-of-versailles': { n: range(0, 15), notes: 0, verse: 48, words: [77700, 78300] },
   'fourteen-points-address': { n: [1], notes: 0, verse: 0, words: [2450, 2550] },
+  // The Papers shelf (18 December 2026): the abstract (0), the sections in order and the references last.
+  'in-defence-of-new-wars': { n: range(0, 8), notes: 3, verse: 0, words: [9450, 9650] },
+  'regimes-of-the-world': { n: range(0, 10), notes: 17, verse: 4, words: [10300, 10550] },
+  'global-polycrisis': { n: range(0, 11), notes: 13, verse: 0, words: [13350, 13600] },
 };
 
 test('built: the-prince.json follows the data contract', () => {
@@ -590,9 +641,14 @@ test('built: every book on the shelf follows the data contract, with the chapter
     const head = bookRecord(e, []);
     for (const k of ['slug', 'title', 'author', 'translator', 'editors', 'set', 'work', 'era', 'rights']) assert.deepEqual(book[k], head[k], at(k));
     assert.deepEqual({ ...book.edition }, head.edition, at('edition'));
-    assert.deepEqual([book.rights.us, book.rights.uk], ['pd', 'pd'], at('pd/pd'));
+    if (e.paper) assert.ok(book.rights.licence && !('us' in book.rights), at('the licence route'));
+    else assert.deepEqual([book.rights.us, book.rights.uk], ['pd', 'pd'], at('pd/pd'));
     assert.ok(checkRights(e).length > 1, at('the dates bear the finding out'));
-    if (e.scan) {
+    if (e.paper) {
+      // A paper: its journal and DOI, the publisher's page, and the form the text was taken from (paper.mjs).
+      assert.deepEqual([book.edition.id, book.edition.url], [`doi:${e.paper.doi}`, e.paper.page], at('edition'));
+      assert.match(book.edition.licence, /^The published version, taken from the publisher’s (HTML of the article|PDF, the one form it offers) .*its PDF has \d+ pages\), under CC BY \d\.\d\.$/, at('licence'));
+    } else if (e.scan) {
       assert.deepEqual([book.edition.source, book.edition.id, book.edition.url], ['Internet Archive', e.scan.id, `https://archive.org/details/${e.scan.id}`], at('edition'));
       if (e.scan.econlib) assert.match(book.edition.licence, /OCR checked word by word against Econlib’s transcription.*public domain/, at('licence'));
       else assert.match(book.edition.licence, new RegExp(`OCR checked word by word against the OCR of a second (?:copy|scan).*archive\\.org/details/${e.scan.witness}.*No transcription is used.*public domain`), at('licence'));
@@ -648,7 +704,9 @@ test('built: every book on the shelf follows the data contract, with the chapter
         if (p.kind === 'para') assert.ok(!p.text.includes('\n'), at(`${p.id} is one paragraph`));
         // No Gutenberg boilerplate, no note label left in the text, and the typography set.
         assert.doesNotMatch(p.text, /gutenberg|\*\*\* ?(START|END)|™|\(return\)/i, at(`${p.id}: no boilerplate`));
-        assert.doesNotMatch(p.text, /_|"|(^|\s)'/, at(`${p.id}: typography set`));
+        // (a paper's "_" is its own, an address's or a variable's name, v2x_polyarchy: not a mark of italics, which a
+        // Gutenberg text sets with it; paper.mjs keeps it and sets the typography outside addresses)
+        assert.doesNotMatch(e.paper ? p.text.replace(/https?:\/\/\S+|www\.\S+/g, '') : p.text, e.paper ? /"|(^|\s)'/ : /_|"|(^|\s)'/, at(`${p.id}: typography set`));
       }
     }
     assert.equal(notes, s.notes, at('notes'));
@@ -695,8 +753,8 @@ test('form: a book file stores each entity once and a term as its place and key;
   assert.equal(MAX_BYTES, 2 * 1024 * 1024);
   const files = readdirSync(BOOKS).filter(f => f.endsWith('.json'));
   // 28, and since 17 December 2026 Mahan's Influence of Sea Power upon History, the Treaty of Versailles and Wilson's
-  // Fourteen Points address.
-  assert.equal(files.length, 31);
+  // Fourteen Points address; since 18 December 2026 the papers (the Papers shelf), Kaldor's In Defence of New Wars.
+  assert.equal(files.length, 34);
   for (const f of files) {
     const text = readFileSync(join(BOOKS, f), 'utf8'), raw = JSON.parse(text);
     assert.ok(isCompact(raw), `${f}: the stored form`);
@@ -869,7 +927,9 @@ test('built: every term has valid offsets, a whole word, a known string of its e
   assert.ok(qids('decline-and-fall-1').has('Q70972') && !qids('decline-and-fall-1').has('Q142'));
   assert.ok(qids('wealth-of-nations-1').has('Q12548'), 'Smith’s Germany');
   assert.ok(qids('peloponnesian-war').has('Q5690'), 'Lacedaemon');
-  for (const [e] of shelfBooks) for (const q of ['Q38', 'Q41', 'Q79', 'Q142', 'Q183', 'Q668']) assert.ok(!qids(e.slug).has(q), `${e.slug}: no present-day state ${q}`);
+  // (a paper on the Papers shelf studies its own day: RoW's table of 2016 names Italy, Greece, Egypt, France, Germany
+  // and India, and the polycrisis paper's references Florence, Italy, all present-day states rightly)
+  for (const [e] of shelfBooks.filter(([e]) => e.shelf !== 'papers')) for (const q of ['Q38', 'Q41', 'Q79', 'Q142', 'Q183', 'Q668']) assert.ok(!qids(e.slug).has(q), `${e.slug}: no present-day state ${q}`);
   // Review D2 (21 November 2026): Gibbon's Abyssinia is mostly the Aksumite kingdom of the 4th to 6th centuries
   // (Frumentius, Justinian's Negus, Abrahah), not the Ethiopian Empire of 1270 to 1975, now a polity whose click opens
   // the Omni-Map on those years; the shelf leaves the word untagged in Decline and Fall. Darwin's and Smith's Abyssinia
@@ -998,7 +1058,8 @@ test('built: the next full lake build keeps every alias as the books were tagged
 const cached = SHELF.filter(e => existsSync(sourceFile(e)));
 test('built: every book whose source is cached is what the current scripts make of it (terms aside)', cached.length ? {} : { skip: 'no Gutenberg file in bibliotheca/scripts/cache' }, () => {
   for (const e of cached) {
-    const fresh = splitBook(bookText(e, readFileSync(sourceFile(e), 'utf8')), e.layout, { notes: 0, unmarked: [] });
+    // (a paper's chapters come from its page or PDF by paper.mjs, with no layout)
+    const fresh = e.paper ? chaptersOf(e, sourceFile(e)) : splitBook(bookText(e, readFileSync(sourceFile(e), 'utf8')), e.layout, { notes: 0, unmarked: [] });
     const built = shelfBooks.find(([x]) => x.slug === e.slug)[1].chapters;
     const shape = cs => cs.map(c => ({ ...c, paragraphs: c.paragraphs.map(({ terms, ...p }) => p) }));
     // Compared as text first (fast); the structures only when they differ, for the message.

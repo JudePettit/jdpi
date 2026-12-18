@@ -28,8 +28,10 @@ const ISO_DAY = /^\d{4}-\d{2}-\d{2}$/;
 const LICENCE = /^(Public domain|CC0( 1\.0)?|CC BY \d\.\d|CC BY-SA \d\.\d)$/;
 const STARS = 'suwar-al-kawakib-columbia-ms-or-442';
 
-// Books with no front picture yet, each with its reason; stale once the book has one. None since 17 December 2026.
-const NO_FRONT_PICTURE_YET = {};
+// Books with no front picture yet, each with its reason; stale once the book has one. None from 17 December 2026 until
+// the papers of 18 December.
+const PAPER_REASON = 'a paper (the Papers shelf, 18 December 2026): no Commons file read ties a picture to what it studies, and its authors are living scholars of whom nothing is gathered beyond the byline, so no portrait';
+const NO_FRONT_PICTURE_YET = { 'in-defence-of-new-wars': PAPER_REASON, 'regimes-of-the-world': PAPER_REASON, 'global-polycrisis': PAPER_REASON };
 
 test('the index lists every picture file, and every file is a book of the shelf', () => {
   assert.deepEqual(INDEX.books, FILES.map(f => f.replace(/\.json$/, '')), 'index.json names exactly the files there');

@@ -1143,13 +1143,15 @@ test('page: every book\'s byline links its author only to an entry the Master In
       await page.goto(`${BASE}/bibliotheca/neo/#book=${row.slug}`, { waitUntil: 'domcontentloaded' });
       await page.waitForFunction(([t, name]) => document.querySelector('#book-title')?.textContent === t && document.querySelector('#byline')?.textContent.startsWith(name), [b.title, b.author.name], { timeout: 20000 });
       // An entry is looked up before the name is linked: wait for the link where there is an entry.
-      if (q && has(q)) await page.waitForSelector(`#byline a[data-qid="${q}"]`, { timeout: 10000 });
+      // A paper's co-authors (the Papers shelf, 18 December 2026) are linked by the same rule, each after its own look-up.
+      const co = row.shelf === 'papers' ? (b.editors || []).filter(e => /^co-author/.test(e.role || '') && e.qid && has(e.qid)).map(e => e.qid) : [];
+      for (const w of [...(q && has(q) ? [q] : []), ...co]) await page.waitForSelector(`#byline a[data-qid="${w}"]`, { timeout: 10000 });
       const links = await page.locator('#byline a').evaluateAll(as => as.map(a => [a.dataset.qid, a.getAttribute('href')]));
       for (const [qid, href] of links) {
         assert.ok(qid && has(qid), `${row.slug}: the byline links ${qid}, which has no entry`);
         assert.ok(href.endsWith(`encyclopedia/index.html#${qid}`), `${row.slug}: ${href}`);
       }
-      assert.deepEqual(links.map(l => l[0]), q && has(q) ? [q] : [], `${row.slug}: the author is linked exactly when there is an entry`);
+      assert.deepEqual(links.map(l => l[0]), [...(q && has(q) ? [q] : []), ...co], `${row.slug}: the author is linked exactly when there is an entry`);
       // A book Claude translated: the byline in the marks' own words (bibliotheca/lib/marks.js, aiByline), with the day
       // the English was made (order step 4).
       if (row.translatorKind === 'ai') {

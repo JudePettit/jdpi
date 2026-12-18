@@ -1,0 +1,273 @@
+Regimes of the World (RoW): Opening New Avenues for the Comparative Study of Political Regimes: the cast — 137 names the lake does not know, seen at least twice (Wikidata: 0 requests, 1253 answers from the cache)
+  resolved 103 into 101 records: 33 auto (fed to the lake), 68 review (fed once a human flips them); 30 unresolved; 4 skipped by the overrides
+  threshold 0.75; 34 overrides; era 1900–2016, names bound to 2018 (2018 for a name only a note uses)
+
+Auto: fed to the lake: 33
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.70  Q96413535  organisation             V-Dem (52) + V-Dem Institute                    Varieties of Democracy (V-Dem) Institute — Swedish research institute
+  0.59  Q20022437  person       1969–       Lindberg (27)                                   Staffan I. Lindberg — Swedish political scientist
+  0.40  Q290494    null                     Polity (27)                                     Polity data series — data series in political science research
+  0.59  Q62129808  person       1944–       Geddes (25)                                     Barbara Geddes — American political scientist
+  0.69  Q67229123  person       1957–       Coppedge (24)                                   Michael Coppedge — American political scientist
+  0.62  Q16178904  person       1962–       Boix (22)                                       Carles Boix — Catalan and American academic
+  0.66  Q83907     person       1915–2014   Dahl (19)                                       Robert A. Dahl — American political scientist (1915–2014)
+  0.96  Q242424    organisation 1941–       Freedom House (15)                              Freedom House — American think tank (est. 1941)
+  0.63  Q3218045   person       1951–       Diamond (10)                                    Larry J. Diamond — American political scientist and sociologist
+  0.93  Q25287     place        1621–       Gothenburg (10)                                 Gothenburg — second-largest city in Sweden and capital of the Västra Götaland County
+  0.67  Q60659136  person       1978–       Skaaning (8)                                    Svend-Erik Skaaning — Danish professor of political science
+  0.73  Q350659    person       1940–       Przeworski (7)                                  Adam Przeworski — Polish-American professor of political science
+  0.56  Q7614979   person       1968–       Levitsky (6)                                    Steven Levitsky — American political scientist
+  0.89  Q5092      place        1729–       Baltimore (5)                                   Baltimore — city in Maryland, United States
+  0.86  Q1645059   work         1878–       Johns Hopkins University Press (5)              Johns Hopkins University Press — American scholarly publisher
+  0.70  Q85933     person       1983–       Lührmann (5)                                    Anna Lührmann — German politician
+  0.90  Q187052    organisation 1978–       Human Rights Watch (4)                          Human Rights Watch — international human rights advocacy and research non-governmental organizatio
+  0.48  Q10281408  person                   Limongi (4)                                     Fernando Limongi — Brazilian political scientist
+  0.88  Q371522    organisation 1954–       University of Gothenburg (4)                    University of Gothenburg — university in Gothenburg, Sweden
+  0.53  Q15728993  person       1964–       Welzel (4)                                      Christian Welzel — German political scientist
+  0.48  Q2590579   person       1952–       Merkel (3)                                      Wolfgang Merkel — German political scientist
+  0.45  Q15039952  person       1951–       Bollen (2)                                      Kenneth A. Bollen — American sociologist
+  0.77  Q192517    polity       1858–       Boulder (2)                                     Boulder — city in and county seat of Boulder County, Colorado, United States
+  0.63  Q17064389  person       1971–       Gleditsch (2)                                   Kristian Skrede Gleditsch — political scientist
+  0.50  Q7693664   person       1936–2017   Gurr (2)                                        Ted Robert Gurr — American political scientist (1936–2017)
+  0.60  Q108286316 person       1945–2021   Hadenius (2)                                    Axel Hadenius — Swedish political scientist
+  0.55  Q19074     person       1927–2008   Huntington (2)                                  Samuel P. Huntington — American political scientist (1927–2008)
+  0.57  Q6709412   null         1984–       Lynne Rienner Publishers (2)                    Lynne Rienner Publishers — American independent publishing firm
+  0.73  Q4856185   organisation 1962–       Riksbankens Jubileumsfond (2)                   Bank of Sweden Tercentenary Foundation — an independent foundation with the goal of promoting and 
+  0.56  Q358529    person       1924–2017   Sartori (2)                                     Giovanni Sartori — Italian journalist and political scientist (1924-2017)
+  0.58  Q111603179 person       1977–       Svolik (2)                                      Milan Svolik — American political scientist
+  0.51  Q978240    person       1929–2015   Vanhanen (2)                                    Tatu Vanhanen — Finnish political scientist (1929-2015)
+  0.60  Q6144705   person       1971–       Vreeland (2)                                    James Vreeland — American political scientist
+
+Review: not fed until a human flips them (overrides): 68
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.64  Q34660     person       1965–       RoW (77)                                        J. K. Rowling — English author (born 1965)
+        only the start of its name matches; 1965–2055, in the era 1900–2016; 184 sitelinks; 77 mentions; next: Q23760 Rowan Atkinson; held: only the start of its name matches; Q23760 Rowan Atkinson is close behind
+  0.85  Q77881408  work         1944–       Figure (23)                                     Figure — painting by Emilio Amero
+        the name is its label; 1944, in the era; 0 sitelinks; 23 mentions; no other candidate; held: a one-word name for an item known to 0 sites
+  0.73  Q156480    person       1903–1982   Teorell (13)                                    Hugo Theorell — biochemist (1903-1982)
+        only the start of its name matches; 1903–1982, in the era 1900–2016; 55 sitelinks; 13 mentions; no other candidate; held: only the start of its name matches
+  0.70  Q112422261 person       1964–       Schedler (12)                                   Andreas Schedler — 1964-
+        the name is one word of its name; 1964–2054, in the era 1900–2016; 1 sitelinks; 12 mentions; no other candidate; held: a one-word name for an item known to 1 sites
+  0.68  Q112604867 work         1967–       Varieties (12)                                  Varieties of Groups — Mathematical text about varieties of groups in group theory and generalizati
+        the name is one word of its name; 1967, in the era; 0 sitelinks; 12 mentions; no other candidate; held: a one-word name for an item known to 0 sites
+  0.66  Q1780      place        907–        Press (9)                                       Bratislava — capital city of Slovakia
+        only the start of its name matches; 907–, in the era 1900–2016; 226 sitelinks; 9 mentions; next: Q1645059 Johns Hopkins University Press; held: only the start of its name matches
+  0.70  Q5552554   person       1836–1901   Alvarez (7)                                     Luis Álvarez Catalá — Spanish painter (1836-1901)
+        the name is one of its aliases; 1836–1901, in the era 1900–2016; 12 sitelinks; 7 mentions; next: Q1733523 Mario Roberto Álvarez; held: Q1733523 Mario Roberto Álvarez is close behind; a one-word name for an item known to 12 sites
+  0.69  Q781137    person       1642–1708   Collier (7)                                     Evert Collier — painter from the Northern Netherlands (1642-1708)
+        the name is one of its aliases; 1642–1708, before the era; 15 sitelinks; 7 mentions; next: Q24900882 Jacob Collier; held: Q24900882 Jacob Collier is close behind; a one-word name for an item known to 15 sites
+  0.49  Q56929816  work         2007–       Bayesian (6)                                    Bayesian Methods for Ecology — scientific book
+        the name is one word of its name; 2007, in the era; 0 sitelinks; 6 mentions; next: Q59150581 Bayesian Theory; held: Q59150581 Bayesian Theory is close behind; a one-word name for an item known to 0 sites
+  0.57  Q43387     place        125–        EDI (6)                                         Edirne — central district and city in Edirne Province, Turkey
+        only the start of its name matches; 125–, in the era 1900–2016; 283 sitelinks; 6 mentions; next: Q23436 Edinburgh; held: only the start of its name matches; Q23436 Edinburgh is close behind
+  0.44  Q1000467   polity                   HoS (6)                                         Hostinné — town in the Czech Republic
+        only the start of its name matches; undated; 32 sitelinks; 6 mentions; next: Q1630623 Hostivice; held: only the start of its name matches; Q1630623 Hostivice is close behind; a one-word name for an item known to 32 sites
+  0.63  Q169566    person       1890–1937   Howard (6) + Ward                               H. P. Lovecraft — American writer and editor (1890–1937)
+        the name is one word of its name; 1890–1937, in the era 1900–2016; 118 sitelinks; 4 mentions; next: Q184785 Anne Rice; held: Q184785 Anne Rice is close behind; also as Ward (2)
+  0.64  Q125511417 work         2016–       However (6)                                     However Far The Stream Flows: The Making of the Man Who Rebuilds Faces — book written by Kofi Boah
+        the name is one word of its name; 2016, in the era; 0 sitelinks; 6 mentions; no other candidate; held: a one-word name for an item known to 0 sites
+  0.77  Q52996     polity       1841–       Marshall (6)                                    Marshall — small city and county seat of Harrison County, Texas, United States
+        the name is its label; 1841–, in the era 1900–2016; 55 sitelinks; 6 mentions; next: Q709 Marshall Islands; held: Q709 Marshall Islands is close behind
+  0.65  Q4680951   organisation 1891–       Adcock (5)                                      Adcock Ingram — pharmaceutical company
+        the name is one word of its name; 1891–, in the era 1900–2016; 1 sitelinks; 5 mentions; no other candidate; held: a one-word name for an item known to 1 sites
+  0.62  Q242424    organisation 1941–       House (5)                                       Freedom House — American think tank (est. 1941)
+        the name is one word of its name; 1941–, in the era 1900–2016; 50 sitelinks; 5 mentions; next: Q3139666 Homer Doliver House; held: Q3139666 Homer Doliver House is close behind
+  0.56  Q98831763  work         1980–       Working Paper (5)                               ASCL working papers — book series of the African Studies Centre in Leiden
+        only the start of its name matches; 1980, in the era; 0 sitelinks; 5 mentions; no other candidate; held: only the start of its name matches
+  0.66  Q26997761  person       1919–1999   Altman (4)                                      Phyllis Altman — Anti-apartheid activist (1919-1999)
+        the name is one of its aliases; 1919–1999, in the era 1900–2016; 5 sitelinks; 4 mentions; next: Q7381092 Russ Altman; held: Q7381092 Russ Altman is close behind; a one-word name for an item known to 5 sites
+  0.60  Q193670    person       1925–1961   Frantz (4)                                      Frantz Fanon — French West Indian psychiatrist and philosopher (1925–1961)
+        the name is one word of its name; 1925–1961, in the era 1900–2016; 76 sitelinks; 4 mentions; next: Q167654 Frans Hals; held: Q167654 Frans Hals is close behind
+  0.62  Q124845790 organisation 1945–       Furthermore (4)                                 FURTHERMORE grants in publishing — nonprofit organization in Hudson, United States
+        the name is one word of its name; 1945–, in the era 1900–2016; 0 sitelinks; 4 mentions; no other candidate; held: a one-word name for an item known to 0 sites
+  0.70  Q1001      person       1869–1948   Gandhi (4)                                      Mahatma Gandhi — Indian independence activist (1869–1948)
+        the name is one word of its name; 1869–1948, in the era 1900–2016; 288 sitelinks; 4 mentions; next: Q3303251 Gims
+  0.59  Q172       place        1750–       HoG (4)                                         Toronto — capital and largest city of the province of Ontario, Canada
+        only the start of its name matches; 1750–, in the era 1900–2016; 225 sitelinks; 4 mentions; next: Q3809449 Simeulue Island; held: only the start of its name matches; "Six" is a common word of the book
+  0.59  Q83259     organisation 1794–       Institute (4)                                   École Normale Supérieure — French "grande école" (ENS Paris)
+        the name is one word of its name; 1794–, in the era 1900–2016; 72 sitelinks; 4 mentions; next: Q131566 Institute of Electrical and Electronics Engineers; held: Q131566 Institute of Electrical and Electronics Engineers is close behind
+  0.63  Q11240350  organisation 1960–       Marquardt (4)                                   R-4D — family of hypergolic rocket engines used in spacecraft since the Apollo program
+        the name is one word of its name; 1960–, in the era 1900–2016; 8 sitelinks; 4 mentions; next: Q15732462 Marquardt Petersen; held: a one-word name for an item known to 8 sites
+  0.61  Q21502580  person       1814–1885   Rössler (4)                                     Adolph Rössler — German entomologist
+        the name is one of its aliases; 1814–1885, before the era; 2 sitelinks; 4 mentions; next: Q19001596 Wilhelm Rössler; held: Q19001596 Wilhelm Rössler is close behind; a one-word name for an item known to 2 sites
+  0.68  Q187052    organisation 1978–       Watch (4)                                       Human Rights Watch — international human rights advocacy and research non-governmental organizatio
+        the name is one word of its name; 1978–, in the era 1900–2016; 82 sitelinks; 4 mentions; next: Q7973042 Watch
+  0.70  Q214062    person       1734–1797   Wright (4)                                      Joseph Wright of Derby — 18th-century British painter (1734–1797)
+        the name is one of its aliases; 1734–1797, before the era; 44 sitelinks; 4 mentions; next: Q381698 John Michael Wright; held: Q381698 John Michael Wright is close behind
+  0.55  Q23436     polity       601–        Ed (3)                                          Edinburgh — capital city of Scotland, United Kingdom
+        only the start of its name matches; 601–, in the era 1900–2016; 192 sitelinks; 3 mentions; next: Q2096 Edmonton; held: only the start of its name matches; Q2096 Edmonton is close behind
+  0.57  Q12897     person       1940–2022   Eds (3)                                         Pelé — Brazilian footballer (1940–2022)
+        only the start of its name matches; 1940–2022, in the era 1900–2016; 185 sitelinks; 3 mentions; next: Q8556 Edsger W. Dijkstra; held: only the start of its name matches
+  0.63  Q2038616   person       1834–1905   Erdmann (3)                                     Otto Erdmann — German painter (1834-1905)
+        the name is one of its aliases; 1834–1905, in the era 1900–2016; 6 sitelinks; 3 mentions; next: Q1731266 Karl Gottfried Erdmann; held: Q1731266 Karl Gottfried Erdmann is close behind; a one-word name for an item known to 6 sites
+  0.74  Q5555788   person       1875–1933   Hicken (3)                                      Cristóbal María Hicken — Argentinian botanist (1875–1933)
+        the name is one of its aliases; 1875–1933, in the era 1900–2016; 5 sitelinks; 3 mentions; next: Q60689799 Hickengrund / Wetterbachtal; held: a one-word name for an item known to 5 sites
+  0.77  Q1384      polity       1788–       NY (3)                                          New York — state of the United States of America
+        the name is one of its aliases; 1788–, in the era 1900–2016; 249 sitelinks; 3 mentions; next: Q60 New York City; held: "New York" tags Q60 in the book now
+  0.53  Q668       polity       1947–       Rep (3)                                         India — country in South Asia
+        only the start of its name matches; 1947–, in the era 1900–2016; 404 sitelinks; 3 mentions; next: Q222 Albania; held: only the start of its name matches; Q222 Albania is close behind
+  0.64  Q514499    place                    Wang (3)                                        Wang — municipality in the district of Freising in Bavaria in Germany
+        the name is its label; undated; 34 sitelinks; 3 mentions; next: Q675478 Wang; held: Q675478 Wang is close behind; a one-word name for an item known to 34 sites
+  0.48  Q105816376 person       1929–       Abdulai (2)                                     Abdulai Yakubu — Ghanaian politician
+        the name is one word of its name; 1929–2019, in the era 1900–2016; 2 sitelinks; 2 mentions; next: Q105197461 Abdulai Muhammad Seidu; held: Q105197461 Abdulai Muhammad Seidu is close behind; a one-word name for an item known to 2 sites
+  0.60  Q9181      person                   Abrahams (2)                                    Abraham — foundational legendary figure among adherents of the eponymous Abrahamic religions
+        only the start of its name matches; of legend; 200 sitelinks; 2 mentions; next: Q937743 Hans Abrahamsen; held: only the start of its name matches
+  0.84  Q567884    work         2009–       Another (2)                                     Another — novel by Yukito Ayatsuji
+        the name is its label; 2009, in the era; 30 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 30 sites
+  0.73  Q59678894  organisation 1999–       BFAs (2)                                        Вelarusian Federation of Air Sports — non-profit organization
+        the name is one of its aliases; 1999–, in the era 1900–2016; 2 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 2 sites
+  0.58  Q974       polity       1960–       Congo (2)                                       Democratic Republic of the Congo — country in Central Africa
+        the name is one word of its name; 1960–, in the era 1900–2016; 335 sitelinks; 2 mentions; next: Q971 Republic of the Congo; held: Q971 Republic of the Congo is close behind
+  0.66  Q1348594   place                    Coulon (2)                                      Coulon — commune in Deux-Sèvres, France
+        the name is its label; undated; 37 sitelinks; 2 mentions; next: Q1074446 Coulonges-Cohan; held: a one-word name for an item known to 37 sites
+  0.73  Q980347    place        1897–       Crawford (2)                                    Crawford — town in McLennan County, Texas, United States
+        the name is its label; 1897–, in the era 1900–2016; 35 sitelinks; 2 mentions; next: Q1013510 Crawford; held: a one-word name for an item known to 35 sites
+  0.58  Q786186    person       1848–1938   Donno (2)                                       Masuda Takashi — Japanese noble
+        the name is one word of its name; 1848–1938, in the era 1900–2016; 11 sitelinks; 2 mentions; next: Q3714016 Donnus; held: a one-word name for an item known to 11 sites
+  0.74  Q56696133  work         1969–       Goals (2)                                       Goals — sculpture by Buky Schwartz
+        the name is its label; 1969, in the era; 0 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 0 sites
+  0.57  Q66953     person       1668–1719   Goertz (2)                                      Georg Heinrich von Görtz — German politician (1668-1719)
+        only the start of its name matches; 1668–1719, before the era; 17 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 17 sites
+  0.50  Q25280     polity       1719–       Harris (2)                                      Harrisburg — capital city of the U.S. state of Pennsylvania and seat of Dauphin County
+        only the start of its name matches; 1719–, in the era 1900–2016; 134 sitelinks; 2 mentions; next: Q81328 Harrison Ford; held: only the start of its name matches; Q81328 Harrison Ford is close behind
+  0.76  Q56071657  person       1980–       Haven (2)                                       Haven — American pornographic actress
+        the name is its label; 1980–2070, in the era 1900–2016; 1 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 1 sites
+  0.60  Q129591    person       1968–       Jackman (2)                                     Hugh Jackman — Australian actor, film producer, and singer (born 1968)
+        the name is one word of its name; 1968–2058, in the era 1900–2016; 106 sitelinks; 2 mentions; next: Q3045962 Jackman
+  0.60  Q9061      person       1818–1883   Karl (2)                                        Karl Marx — German-born philosopher (1818–1883)
+        the name is one word of its name; 1818–1883, before the era; 314 sitelinks; 2 mentions; next: Q1040 Karlsruhe
+  0.55  Q443820    person       1968–       Kelley (2)                                      Kelley Armstrong — Canadian writer (1968-)
+        the name is one word of its name; 1968–2058, in the era 1900–2016; 16 sitelinks; 2 mentions; next: Q60672163 Colby Jansen; held: a one-word name for an item known to 16 sites
+  0.55  Q11152419  person       1947–       Knutsen (2)                                     Øystein Dolmen — Norwegian singer
+        only the start of its name matches; 1947–2037, in the era 1900–2016; 4 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 4 sites
+  0.62  Q27478903  place        1716–       Leininger (2)                                   Leininger Oberhof — building in Grünstadt (Germany)
+        the name is one word of its name; 1716–, in the era 1900–2016; 3 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 3 sites
+  0.60  Q38082     person       1832–1898   Lewis (2)                                       Lewis Carroll — British author and scholar (1832–1898)
+        the name is one word of its name; 1832–1898, before the era; 157 sitelinks; 2 mentions; next: Q115081 Lewis County
+  0.79  Q538252    person       1869–1956   Miller (2)                                      Gerrit Smith Miller Jr. — U.S. zoologist and botanist (1869–1956)
+        the name is one of its aliases; 1869–1956, in the era 1900–2016; 24 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 24 sites
+  0.66  Q119438128 work         1996–       Munck (2)                                       Munck — painting by D. Krit (attributed to), The Council House, Nottingham
+        the name is its label; 1996, in the era; 0 sitelinks; 2 mentions; next: Q138339495 Munck Studios Denmark; held: a one-word name for an item known to 0 sites
+  0.55  Q844787    organisation 1929–       Organization (2)                                Organization of Ukrainian Nationalists — Ukrainian ultranationalist political organization
+        the name is one word of its name; 1929–, in the era 1900–2016; 44 sitelinks; 2 mentions; next: Q163740 nonprofit organization; held: Q163740 nonprofit organization is close behind
+  0.66  Q513472    person       1968–       Owuor (2)                                       Yvonne Adhiambo Owuor — Kenyan writer
+        the name is one word of its name; 1968–2058, in the era 1900–2016; 15 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 15 sites
+  0.62  Q3376100   organisation 1963–1978   Perspectives (2)                                Perspectives tunisiennes — Tunisian left-wing and far-left movement
+        the name is one word of its name; 1963–1978, in the era 1900–2016; 3 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 3 sites
+  0.67  Q115683605 work         1988–       Political Studies (2)                           Political Studies and Research Institute
+        the name’s words are in its name; 1988, in the era; 1 sitelinks; 2 mentions; no other candidate
+  0.51  Q514140    polity       2007–       Rosato (2)                                      Rosatom — Russian state corporation (a non-profit entity type) established in 2007
+        only the start of its name matches; 2007–, in the era 1900–2016; 39 sitelinks; 2 mentions; next: Q21388190 Vilma Gabriela Rosato; held: only the start of its name matches; a one-word name for an item known to 39 sites
+  0.52  Q66998     place                    Rutten (2)                                      Rüttenen — municipality in the canton of Solothurn in Switzerland
+        only the start of its name matches; undated; 25 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 25 sites
+  0.75  Q83434     place                    Southall (2)                                    Southall — suburban district in London Borough of Ealing, UK
+        the name is its label; undated; 23 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 23 sites
+  0.66  Q16425367  place                    Spring (2)                                      Șpring — commune in Alba County, Romania
+        the name is its label; undated; 27 sitelinks; 2 mentions; next: Q176916 Springer Science+Business Media; held: a one-word name for an item known to 27 sites
+  0.63  Q6057291   person       1942–2016   Tosun (2)                                       Tosun Terzioğlu — Turkish mathematician (1942–2016)
+        the name is one word of its name; 1942–2016, in the era 1900–2016; 5 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 5 sites
+  0.54  Q7849613   person       1965–       Tshering (2)                                    Tshering Tobgay — 7th Prime Minister of Bhutan
+        the name is one word of its name; 1965–2055, in the era 1900–2016; 41 sitelinks; 2 mentions; next: Q575917 Danny Denzongpa; held: Q575917 Danny Denzongpa is close behind
+  0.70  Q3451014   place        1786–       Turner (2)                                      Turner — town in Androscoggin County, Maine, United States
+        the name is its label; 1786–, in the era 1900–2016; 29 sitelinks; 2 mentions; next: Q7855903 Turner Broadcasting System; held: Q7855903 Turner Broadcasting System is close behind; a one-word name for an item known to 29 sites
+  0.54  Q2358032   person       1449–1509   Van Ham (2)                                     Alaert du Hamel — N. Netherlands architect, sculptor, printmaker and draughtsman (1449–1509)
+        only the start of its name matches; 1449–1509, before the era; 5 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches
+  0.44  Q9679      polity                   Wig (2)                                         Isle of Wight — island, county and unitary authority area of England, United Kingdom
+        only the start of its name matches; undated; 101 sitelinks; 2 mentions; next: Q208143 Wigan; held: only the start of its name matches; Q208143 Wigan is close behind
+  0.68  Q211029    person       1929–2021   Wilson (2)                                      Edward O. Wilson — American biologist, naturalist, and writer (1929–2021)
+        the name is one of its aliases; 1929–2021, in the era 1900–2016; 71 sitelinks; 2 mentions; next: Q595348 Wilson; held: Q595348 Wilson is close behind
+
+Book-only names: 25, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "V-Dem": 'Q96413535', // Varieties of Democracy (V-Dem) Institute (in the shelf)
+  "V-Dem Institute": 'Q96413535', // Varieties of Democracy (V-Dem) Institute (in the shelf)
+  "Lindberg": 'Q20022437', // Staffan I. Lindberg (in the shelf)
+  "Polity": 'Q290494', // Polity data series (in the shelf)
+  "Geddes": 'Q62129808', // Barbara Geddes (in the shelf)
+  "Coppedge": 'Q67229123', // Michael Coppedge (in the shelf)
+  "Boix": 'Q16178904', // Carles Boix (in the shelf)
+  "Dahl": 'Q83907', // Robert A. Dahl (in the shelf)
+  "Diamond": 'Q3218045', // Larry J. Diamond (in the shelf)
+  "Skaaning": 'Q60659136', // Svend-Erik Skaaning (in the shelf)
+  "Przeworski": 'Q350659', // Adam Przeworski (in the shelf)
+  "Levitsky": 'Q7614979', // Steven Levitsky (in the shelf)
+  "Lührmann": 'Q85933', // Anna Lührmann (in the shelf)
+  "Limongi": 'Q10281408', // Fernando Limongi (in the shelf)
+  "Welzel": 'Q15728993', // Christian Welzel (in the shelf)
+  "Merkel": 'Q2590579', // Wolfgang Merkel (in the shelf)
+  "Bollen": 'Q15039952', // Kenneth A. Bollen (in the shelf)
+  "Gleditsch": 'Q17064389', // Kristian Skrede Gleditsch (in the shelf)
+  "Gurr": 'Q7693664', // Ted Robert Gurr (in the shelf)
+  "Hadenius": 'Q108286316', // Axel Hadenius (in the shelf)
+  "Huntington": 'Q19074', // Samuel P. Huntington (in the shelf)
+  "Sartori": 'Q358529', // Giovanni Sartori (in the shelf)
+  "Svolik": 'Q111603179', // Milan Svolik (in the shelf)
+  "Vanhanen": 'Q978240', // Tatu Vanhanen (in the shelf)
+  "Vreeland": 'Q6144705', // James Vreeland (in the shelf)
+
+Skipped by the overrides: 4
+  "Bernhard" (3) → Q188411 Bernard of Clairvaux: M. Bernhard of the references (Bernhard, Hicken, Reenock & Lindberg 2015; Coppedge et al.): no item read is plainly his; the pick is another
+  "Botero" (2) → Q272877 Fernando Botero: J. C. Botero of the references (Botero & Ponce 2011, Measuring the rule of law): no item read is plainly his; the pick is another
+  "CO" (2) → Q1261 Colorado: Colorado’s abbreviation in "Boulder, CO", a place of publication; the pick is another
+  "Ponce" (2) → Q864024 Ponce: A. Ponce of the references (Botero & Ponce 2011): no item read is plainly his; the pick is another
+
+Unresolved: 30
+  "Cheibub" (32): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p01: …nock, & Lindberg, 2015; Przeworski, Alvarez, [Cheibub], & Limongi, 2000; Svolik, 2008).
+  "Wahman" (18): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p01: …ddes, Wright, & Frantz, 2014; Kailitz, 2013; [Wahman], Teorell, & Hadenius, 2013), including the e…
+  "Gerring" (9): no candidate fits: Q3104313 Gerringong (undated and little known (12 sitelinks): a namesake); Q21952425 Gerring Bay (undated and little known (1 sitelinks): a namesake); Q22637973 Gerring Lake (undated and little known (1 sitelinks): a namesake)
+        c03-p06: …on, Madison, & Jay, 1787/2009; cf. Coppedge, [Gerring], Lindberg, Skaaning, & Teorell, 2017d, p. 21…
+  "Pemstein" (7): Wikidata has no item of that name
+        c03-p10: …dge et al., 2017a, 2017b, 2017c; Marquardt & [Pemstein], 2017; Pemstein et al., 2017). Figure 1 port…
+  "Journal" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p12: …M. M. (1996). What makes democracies endure? [Journal] of Democracy, 7(1), 39–55.
+  "Similarly" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p10: …s—that are commonly found in the literature. [Similarly], the Polity project (Marshall, Gurr, & Jagge…
+  "Mechkova" (4): Wikidata has no item of that name
+        c03-p01: …cumbents fear retribution at the ballot box ([Mechkova], Lührmann, & Lindberg, 2017a), and to this e…
+  "Table" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p01: …, electoral democracy and liberal democracy ([Table] 1). First, we separate along the democratic …
+  "American Political Science Review" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p03: …d for qualitative and quantitative research. [American Political Science Review], 95(3), 529–546.
+  "Bogaards" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p09: … which is inevitably, an arbitrary decision ([Bogaards], 2012). Even for the most commonly used larg…
+  "Electoral Autocracy" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-v05: Closed Autocracy              [Electoral Autocracy]                                  Electoral D…
+  "Annual Review of Political Science" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p13: …ragmatic approach to choices about concepts. [Annual Review of Political Science], 2(1), 537–565.
+  "Appendix" (2): no candidate fits: Q620858 Appendix Vergiliana (undated and little known (18 sitelinks): a namesake)
+        c03-p18: …rty elections indicator (v2elmulpar_osp; see [Appendix] 1).
+  "Brownlee" (2): no candidate fits: Q1999380 Brownlee (undated and little known (7 sitelinks): a namesake)
+        c03-p07: …ive) also fall into this category (following [Brownlee], 2009; Donno, 2013; Rössler & Howard, 2009, …
+  "Closed Autocracy" (2): Wikidata has no item of that name
+        c09-v04: …          Electoral Autocracy                [Closed Autocracy] Albania                      Bhutan         …
+  "Jaggers" (2): no candidate fits: Q21952445 Jaggers Bay (undated and little known (1 sitelinks): a namesake); Q122546528 Jaggers Terrace (undated and little known (0 sitelinks): a namesake); Q122598309 Jaggersville (undated and little known (0 sitelinks): a namesake)
+        c02-p10: …larly, the Polity project (Marshall, Gurr, & [Jaggers], 2014) provides various detailed assessments…
+  "Journal of Contemporary African Studies" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p39: …ain democracy: The electoral crisis of 2008. [Journal of Contemporary African Studies], 27(3), 257–461.
+  "Kagwanja" (2): Wikidata has no item of that name
+        c05-p23: …utten & Owuor, 2009). Politically-motivated ([Kagwanja] & Southall, 2009)—and allegedly state-sponso…
+  "Kailitz" (2): Wikidata has no item of that name
+        c02-p01: …tic regimes (Geddes, Wright, & Frantz, 2014; [Kailitz], 2013; Wahman, Teorell, & Hadenius, 2013), i…
+  "Limongi Neto" (2): Wikidata has no item of that name
+        c02-n05: …pping group of authors (Cheibub, Przeworski, [Limongi Neto], & Alvarez, 1996; Przeworski et al., 2000).
+  "Lust-Okar" (2): Wikidata has no item of that name
+        c03-p08: …ntability is evaded (Diamond, 2002; Gandhi & [Lust-Okar], 2009; Levitsky & Way, 2010; Schedler, 2002,…
+  "McMann" (2): no candidate fits: Q22483568 McMann Point (undated and little known (1 sitelinks): a namesake); Q49305571 McMann Lake (undated and little known (1 sitelinks): a namesake); Q49305572 McMannaman Lake (undated and little known (1 sitelinks): a namesake)
+        c01-p01: …es on democracy aid effectiveness (Lührmann, [McMann], & Van Ham, 2017), inquiries of democratic d…
+  "Pastor" (2): no candidate fits: Q104408661 Pastor (undated and little known (0 sitelinks): a namesake)
+        c03-p01: …ty elections. However, many would agree with [Pastor] (1999, p. 123) that “the essence of democrat…
+  "Reenock" (2): Wikidata has no item of that name
+        c01-p01: … and regime survival (e.g. Bernhard, Hicken, [Reenock], & Lindberg, 2015; Przeworski, Alvarez, Chei…
+  "Retrieved" (2): no candidate fits: Q4659205 A Retrieved Reformation (undated and little known (5 sitelinks): a namesake); Q133512050 Retrieved from the Future (undated and little known (0 sitelinks): a namesake)
+        c10-p32: …version 1.2. Perspective on Politics, 12(2). [Retrieved] from http://sites.psu.edu/dictators/wp-conte…
+  "Staton" (2): no candidate fits: Q3497561 Statonia (undated and little known (5 sitelinks): a namesake); Q22384089 Staton Island (undated and little known (1 sitelinks): a namesake)
+        c09-p08: …aning, S.-E., Teorell, J., Altman, D., . . . [Staton], J. (2017a). V-Dem codebook v7.1. Gothenburg…
+  "V-Dem Data" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p09: 3.1. Operationalization with [V-Dem Data]
+  "V-Dem Data Set" (2): Wikidata has no item of that name
+        c03-n20: … earlier version of this article (and in the [V-Dem Data Set] v7), we did not include these additional qua…
+  "Valeriya Mechkova" (2): Wikidata has no item of that name
+        c03-n25: …released in Spring 2018). We are grateful to [Valeriya Mechkova] for suggesting this approach to using the Ba…
+  "Vengroff" (2): Wikidata has no item of that name
+        c05-p16: …e country as “semidemocratic” (Coulon, 1988; [Vengroff], 1993, p. 23). RoW reflects this ambiguity, …

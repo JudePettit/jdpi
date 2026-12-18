@@ -1,6 +1,6 @@
 {
  "judged": "2026-11-22",
- "about": "Judged by an AI model (Claude) for ledger MI-14, from Wikidata statements read on the day judged and the chapters of the books on the shelf, then read again by a second AI review the same day and corrected where it found the evidence wanting; no person checked it. The rule and its wording are in bibliotheca/lib/sources.js. The links whose own day is 16 or 17 December 2026 were judged once, in the same way, from the same kinds of evidence, and were not read again by a second review.",
+ "about": "Judged by an AI model (Claude) for ledger MI-14, from Wikidata statements read on the day judged and the chapters of the books on the shelf, then read again by a second AI review the same day and corrected where it found the evidence wanting; no person checked it. The rule and its wording are in bibliotheca/lib/sources.js. The links whose own day is 16, 17 or 18 December 2026 were judged once, in the same way, from the same kinds of evidence, and were not read again by a second review.",
  "links": [
   {
    "work": "the-prince",
@@ -3764,6 +3764,150 @@
    "why": "The address is about the aims of the war and the peace that should end it.",
    "judged": "2026-12-17",
    "entry": true
+  },
+  {
+   "work": "in-defence-of-new-wars",
+   "wq": "Q21265033",
+   "part": null,
+   "subject": {
+    "q": "Q6779977",
+    "label": "Mary Kaldor",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The paper is Kaldor’s own: in the Introduction she sets out to answer the critics of the argument of her book New and Old Wars, in her own voice.",
+   "source": [
+    {
+     "book": "in-defence-of-new-wars",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "Her own paper, defending her own thesis.",
+   "judged": "2026-12-18",
+   "entry": false
+  },
+  {
+   "work": "regimes-of-the-world",
+   "wq": "Q130106205",
+   "part": null,
+   "subject": {
+    "q": "Q85933",
+    "label": "Anna Lührmann",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The paper is Lührmann’s own, with Tannenberg and Lindberg: its Introduction proposes, in the authors’ own voice, the Regimes of the World typology built on V-Dem data.",
+   "source": [
+    {
+     "book": "regimes-of-the-world",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "Her own paper (the first author), setting out the authors’ own typology.",
+   "judged": "2026-12-18",
+   "entry": false
+  },
+  {
+   "work": "regimes-of-the-world",
+   "wq": "Q130106205",
+   "part": null,
+   "subject": {
+    "q": "Q20022437",
+    "label": "Staffan I. Lindberg",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The paper is Lindberg’s own, with Lührmann and Tannenberg: its Introduction proposes, in the authors’ own voice, the Regimes of the World typology built on V-Dem data.",
+   "source": [
+    {
+     "book": "regimes-of-the-world",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own paper (the third author), setting out the authors’ own typology.",
+   "judged": "2026-12-18",
+   "entry": false
+  },
+  {
+   "work": "global-polycrisis",
+   "wq": "Q128279449",
+   "part": null,
+   "subject": {
+    "q": "Q1106359",
+    "label": "Thomas Homer-Dixon",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The paper is Homer-Dixon’s own, with Lawrence, Janzwood, Rockström, Renn and Donges: its Introduction sets out, in the authors’ own voice, the framework of the global polycrisis it proposes.",
+   "source": [
+    {
+     "book": "global-polycrisis",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own paper (the second author), setting out the authors’ own framework.",
+   "judged": "2026-12-18",
+   "entry": false
+  },
+  {
+   "work": "global-polycrisis",
+   "wq": "Q128279449",
+   "part": null,
+   "subject": {
+    "q": "Q6075610",
+    "label": "Johan Rockström",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The paper is Rockström’s own, with Lawrence, Homer-Dixon, Janzwood, Renn and Donges: its Introduction sets out, in the authors’ own voice, the framework of the global polycrisis it proposes.",
+   "source": [
+    {
+     "book": "global-polycrisis",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own paper (the fourth author), setting out the authors’ own framework.",
+   "judged": "2026-12-18",
+   "entry": false
+  },
+  {
+   "work": "global-polycrisis",
+   "wq": "Q128279449",
+   "part": null,
+   "subject": {
+    "q": "Q2032293",
+    "label": "Ortwin Renn",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The paper is Renn’s own, with Lawrence, Homer-Dixon, Janzwood, Rockström and Donges: its Introduction sets out, in the authors’ own voice, the framework of the global polycrisis it proposes.",
+   "source": [
+    {
+     "book": "global-polycrisis",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own paper (the fifth author), setting out the authors’ own framework.",
+   "judged": "2026-12-18",
+   "entry": false
   }
  ],
  "setAside": [

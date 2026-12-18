@@ -1,8 +1,11 @@
 // Builds one book of the Bibliotheca shelf (shelf.mjs) from its Project Gutenberg plain-text file, or for a book the
 // shelf has from a scan (an entry with `scan`: no Gutenberg edition exists) from the text scan-text.mjs made of the
 // scan's OCR, checked against the other readings the entry names (cache/<scan id>.txt), or for one Wikisource has (an
-// entry with `wikisource`) from the text wikisource.mjs makes of its pages (cache/ws-<slug>.txt):
-//   1. checks the rights finding (both US and UK must be "pd", and the dates must bear it out), else stops;
+// entry with `wikisource`) from the text wikisource.mjs makes of its pages (cache/ws-<slug>.txt), or for a paper under an
+// open licence (an entry with `paper`, the Papers shelf, 18 December 2026) from its publisher's page or PDF, whose
+// chapters paper.mjs gives directly (cache/pa-<slug>.html or .pdf; no layout):
+//   1. checks the rights finding (both US and UK must be "pd", and the dates must bear it out; or, for a paper, the
+//      open licence as read, with its attribution: shelf.mjs checkRights, licenceReasons), else stops;
 //   2. downloads the UTF-8 text (kept in scripts/cache/, which is not committed) unless --source gives a local file;
 //   3. cuts the Gutenberg header, footer and licence, splits chapters and paragraphs, sets the typography (text.mjs,
 //      and splitWork below for the books text.mjs's one level of chapters does not fit);
@@ -33,7 +36,10 @@
 //     era: [from, to],                          the years the book is about, for the screens that take a period
 //     edition: { source, id, url, published, licence },
 //     rights: { us, uk, basis, checked, unknown? },  unknown: [{ name, searched, checked, decision }], a person whose
-//                                               death date a reasonable search did not find (shelf.mjs, checkRights)
+//                                               death date a reasonable search did not find (shelf.mjs, checkRights);
+//                                               a paper's instead: { licence: { name, version, url, statement, page, read,
+//                                               also? }, attribution: { authors, title, journal, citation, year, doi,
+//                                               copyright, licence, changes }, basis, checked } (no us, uk or eu)
 //     generated,
 //     chapters: [ { n, heading, title, part?, words, paragraphs: [ { id, kind, note?, text, terms: [ { s, e, qid, label } ],
 //       by?, model?, made?, from?, reviewedBy?, reviewer? } ] } ]
@@ -46,7 +52,8 @@
 //   by (the marks design (a)): absent for the book's own text; "ai" for a paragraph or note an AI model wrote for VM,
 //   with model ("Claude"), made (ISO date), from (optional), reviewedBy ("none" or "person") and reviewer ({ name,
 //   date }, only with "person"), which the reader marks "Written by AI"; "rules" for one a script filled in from data
-//   (no mark). No paragraph of today's shelf has one.
+//   (no mark): the papers' lines where a figure or a quotation credited to another is not reproduced (paper.mjs), and no
+//   other paragraph of today's shelf.
 //   where n is the chapter's number, unique in the book and rising in reading order: the book's own chapter number when
 //   it numbers its chapters once through (The Prince, Thucydides, Darwin, Gibbon across his six volumes), what comes
 //   before chapter 1 being chapter 0 (several pieces there share it, each under a heading paragraph of its own); and
@@ -96,6 +103,7 @@ import { SHELF_IDS, contextProblems, positionProblems } from '../lib/marks.js';
 import { stripBoilerplate, splitChapters, normalise, roman, caseCounts } from './text.mjs';
 import { bookLake, shelfEntities, buildAliasIndex, tagBook, report, unappliedPlaces } from './tag-terms.mjs';
 import { sourceOf as wikisourceText, wikisourceUrl } from './wikisource.mjs';
+import { fetchPaper, chaptersOf, paperFile } from './paper.mjs';
 import { wordCount } from '../../kino/lib/text.js';
 
 const UA = { 'User-Agent': 'PRP-Bibliotheca/1.0 (https://jdpi.pages.dev; bibliotheca/scripts/build-book.mjs)', Accept: 'text/plain' };
@@ -103,7 +111,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 /** The Gutenberg plain-text file (UTF-8) for a shelf entry, from the cache, a local file or gutenberg.org. The file
     is checked for its START marker before it is cached, so a maintenance page or an error body is never kept. */
-export const sourceFile = entry => join(CACHE, entry.scan ? `${entry.scan.id}.txt` : entry.wikisource ? `ws-${entry.slug}.txt` : `pg${entry.gutenberg}.txt`);
+export const sourceFile = entry => entry.paper ? paperFile(CACHE, entry) : join(CACHE, entry.scan ? `${entry.scan.id}.txt` : entry.wikisource ? `ws-${entry.slug}.txt` : `pg${entry.gutenberg}.txt`);
 export async function sourceText(entry, { refresh = false, source = null } = {}) {
   if (source) return readFileSync(resolve(source), 'utf8');
   mkdirSync(CACHE, { recursive: true });
@@ -621,7 +629,12 @@ export function bookRecord(entry, chapters) {
   const id = `pg${entry.gutenberg}`;
   const edition = entry.edition || (entry.translator ? `${entry.translator.name}'s translation` : null);
   // A book from a scan names the scan, and the reading its OCR was checked against, in the shelf's own words.
-  const source = entry.scan
+  // A paper (the Papers shelf, 18 December 2026: paper.mjs) names the publisher's page its text is taken from, and how.
+  const p = entry.paper;
+  const source = p
+    ? { source: `${p.journal} ${p.volume}${p.issue != null ? `(${p.issue})` : ''}${p.article != null ? `, article ${p.article}` : ''} (${entry.published})`, id: `doi:${p.doi}`, url: p.page, published: entry.published,
+      licence: `The published version, taken from the publisher’s ${p.form === 'pdf' ? 'PDF, the one form it offers' : 'HTML of the article'} (${p.form === 'pdf' ? p.file : p.page}, read ${p.read}; its PDF has ${p.pdfPages} pages), under ${entry.rights.licence.name}.` }
+    : entry.scan
     ? { source: 'Internet Archive', id: entry.scan.id, url: `https://archive.org/details/${entry.scan.id}`, published: entry.published, licence: entry.scan.licence }
     : entry.wikisource ? { source: 'Wikisource', id: entry.wikisource.index, url: wikisourceUrl(entry.wikisource), published: entry.published, licence: entry.wikisource.licence }
     : {
@@ -749,10 +762,18 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   if (!slug) { console.error('usage: node bibliotheca/scripts/build-book.mjs <slug> [--refresh] [--source <file>] [--no-tag]'); process.exit(2); }
   const entry = shelfEntry(slug);
   const reasons = checkRights(entry);
-  console.log(`${entry.title}: rights pd/pd (${reasons.join('; ')})`);
-  const raw = await sourceText(entry, { refresh: args.includes('--refresh'), source: args.includes('--source') ? args[args.indexOf('--source') + 1] : null });
+  console.log(`${entry.title}: rights ${entry.rights.licence ? entry.rights.licence.name : 'pd/pd'} (${reasons.join('; ')})`);
   const notes = { notes: 0, unmarked: [] };
-  const chapters = splitBook(bookText(entry, raw), entry.layout, notes);
+  let chapters;
+  if (entry.paper) {
+    // A paper: its publisher's page or PDF, kept in the cache (paper.mjs).
+    chapters = chaptersOf(entry, await fetchPaper(CACHE, entry, { refresh: args.includes('--refresh') }));
+    notes.notes = chapters.flatMap(c => c.paragraphs).filter(q => q.kind === 'note').length;
+    console.log(`the published PDF has ${entry.paper.pdfPages} pages; the sections: ${chapters.map(c => c.title).join(' | ')}`);
+  } else {
+    const raw = await sourceText(entry, { refresh: args.includes('--refresh'), source: args.includes('--source') ? args[args.indexOf('--source') + 1] : null });
+    chapters = splitBook(bookText(entry, raw), entry.layout, notes);
+  }
   const book = bookRecord(entry, chapters);
   const words = chapters.reduce((n, c) => n + c.words, 0), paragraphs = chapters.reduce((n, c) => n + c.paragraphs.length, 0);
   console.log(`${chapters.length} chapters, ${paragraphs.toLocaleString('en-GB')} paragraphs, ${words.toLocaleString('en-GB')} words`);

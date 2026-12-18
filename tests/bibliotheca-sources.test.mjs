@@ -391,7 +391,9 @@ test('every chapter named as a source or a part is in that book, under that head
 
 test('an author’s own book is on its author, as the shelf or Wikidata names him', () => {
   for (const l of FILE.links.filter(l => l.basis === 'OWN' && l.subject.kind === 'person')) {
-    const authors = [book(volumes(l.work)[0]).author.qid, ...l.source.filter(s => s.p === 'P50').map(s => s.v)];
+    // (a paper's co-authors are its authors too: the shelf names them among its editors, role "co-author")
+    const b = book(volumes(l.work)[0]);
+    const authors = [b.author.qid, ...(b.editors || []).filter(e => e.role === 'co-author').map(e => e.qid), ...l.source.filter(s => s.p === 'P50').map(s => s.v)];
     assert.ok(authors.includes(l.subject.q), `${l.work}: ${l.subject.label} is not its author`);
   }
 });

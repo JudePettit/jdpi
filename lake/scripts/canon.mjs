@@ -1927,7 +1927,7 @@ export const CANON = [
   { q: 'Q2663882', label: "Graham T. Allison", type: 'person', tier: 2, list: 'individuals', refs: ["MEM"],
     aliases: ["Graham Tillett Allison, Jr.","Graham Allison"],
     tags: [],
-    untagged: "RIR names him only in a citation, and no other reference read today names him (NCR, read 4 Dec 2026, does not name him). No tag; MEM-only, so no canon mention. With no reference but the review’s memory, the canon adapter makes no mention of it, so it has no entry until a module names it" },
+    untagged: "RIR names him only in a citation, and no other reference read today names him (NCR, read 4 Dec 2026, does not name him). No tag; MEM-only, so no canon mention. With no reference but the review’s memory, the canon adapter makes no mention of it. It has an entry since 18 December 2026, when Bibliotheca fed him as a scholar the polycrisis paper cites (Allison 2017, Destined for war; bibliotheca/data/cast/global-polycrisis.json); no reference gives him a tag of a kind" },
   { q: 'Q19074', label: "Samuel P. Huntington", type: 'person', tier: 2, list: 'individuals', refs: ["IRT"],
     aliases: ["Samuel Phillips Huntington"],
     tags: [],
@@ -1935,7 +1935,7 @@ export const CANON = [
   { q: 'Q186123', label: "Francis Fukuyama", type: 'person', tier: 2, list: 'individuals', refs: ["MEM"],
     aliases: ["Francis Yoshihiro Fukuyama","Yoshihiro Francis Fukuyama"],
     tags: [],
-    untagged: "No reference read today names him (IRT, RIR, ES, GEO, OPS, SS, SET; NCR, read 4 Dec 2026, does not name him). No tag; MEM-only, so no canon mention. With no reference but the review’s memory, the canon adapter makes no mention of it, so it has no entry until a module names it" },
+    untagged: "No reference read today names him (IRT, RIR, ES, GEO, OPS, SS, SET; NCR, read 4 Dec 2026, does not name him). No tag; MEM-only, so no canon mention. With no reference but the review’s memory, the canon adapter makes no mention of it. It has an entry since 18 December 2026, when Bibliotheca fed him as a scholar the polycrisis paper cites (Birdsall & Fukuyama 2011; bibliotheca/data/cast/global-polycrisis.json); no reference gives him a tag of a kind" },
   { q: 'Q168041', label: "Zbigniew Brzezinski", type: 'person', tier: 2, list: 'individuals', refs: ["GEO","IRT"],
     aliases: ["Zbigniew Kazimierz Brzezinski"],
     tags: [

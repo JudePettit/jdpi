@@ -85,7 +85,7 @@ import { isTranslated, translatedChapterHtml, partFills, partPath, introHtml, or
 import { TRANSLATED_BY_AI, SHELF_SUFFIX, SPOKEN_LABEL, META_AUTHORSHIP, ORIGINAL_BADGE, TRANSLATION_HEAD, PICTURES_HEAD, ORIGINAL_KEY_HEAD, AI_BYLINE_TAIL, SOURCE_TRANSLATION_TAIL, WORDS_PROSE, unitWord,
   LABEL_MORE, INTRO_HEAD, UNTAGGED, META_RIGHTS_AI, aiLabel, textCcBySa, rightsOriginal, EU_ORIGINAL_SUBJECT, PICTURES_RIGHTS, shortNames,
   shelfOf, shelfById, shelvesHeld, SHELF_LABEL, RENAMED, CONTEXT_NAME, contextLines, positionsView, positionChip, POSITION_HEADS,
-  STILL_PICTURES, STILL_PICTURES_TITLE, PAUSE_PICTURE, PLAY_PICTURE, stillTurn } from '../lib/marks.js';
+  STILL_PICTURES, STILL_PICTURES_TITLE, PAUSE_PICTURE, PLAY_PICTURE, stillTurn, licensedCredit, LICENCE_CHIP } from '../lib/marks.js';
 
 const $ = s => document.querySelector(s);
 const $$ = (s, root = document) => [...root.querySelectorAll(s)];
@@ -264,7 +264,9 @@ function renderMeta() {
   // The rights clause is Books' own finding (every book of it is checked public domain in the US and the UK: the data
   // test); a shelf to come says its own when its design gives it.
   const k = rows.filter(b => b.translatorKind === 'ai').length;
-  const rights = s.id !== 'books' ? '' : k > 0 ? `<span>Rights <b>public domain in the US and the UK</b> (${n - k} ${s.many}; ${esc(META_RIGHTS_AI(k))})</span>` : '<span>Rights <b>public domain in the US and the UK</b></span>';
+  // The Papers shelf (18 December 2026): each paper is under the open licence its publisher states, credited on its
+  // own page (renderSources, marks.js licensedCredit).
+  const rights = s.id === 'papers' ? '<span>Rights <b>open licence (CC BY)</b>, credited on each paper</span>' : s.id !== 'books' ? '' : k > 0 ? `<span>Rights <b>public domain in the US and the UK</b> (${n - k} ${s.many}; ${esc(META_RIGHTS_AI(k))})</span>` : '<span>Rights <b>public domain in the US and the UK</b></span>';
   $('#meta').innerHTML = [`<span><b>${n}</b> ${n === 1 ? s.one : s.many} on the shelf</span>`, `<span><b>${fmt(words)}</b> words</span>`,
     rights, '<span>Terms <b>the Master Index</b></span>', day ? `<span>Built <b>${esc(day)}</b></span>` : ''].join('');
 }
@@ -309,8 +311,10 @@ function euSentence(r, subject = 'the text') {
    (the Communist Manifesto's four), one of numbered papers ("No. XLIX", the Federalist) its papers, and one of parts
    ("Part XIII", the Treaty of Versailles) its parts. A lone piece with a title too long to name here (the note before
    Burke's letter) is counted. A text in one piece, numbered or not (Wilson's address of 8 January 1918), is one piece. */
-function contentsLine(chapters) {
+function contentsLine(chapters, shelf = 'books') {
   if (chapters.length === 1) return '<b>1</b> piece';
+  // A paper (the Papers shelf, 18 December 2026) is its abstract, its sections and its references: all counted as sections.
+  if (shelf === 'papers') return `<b>${chapters.length}</b> sections`;
   const unit = chapters.some(c => /\bSection [IVXLCDM]+$/.test(c.heading || '')) ? 'Section' : chapters.every(c => /^No\. [IVXLCDM]+$/.test(c.heading || '')) ? 'No.'
     : chapters.some(c => /^Part [IVXLCDM]+$/.test(c.heading || '')) ? 'Part' : 'Chapter';
   const isNumbered = c => unit === 'No.' || new RegExp(`\\b${unit} [IVXLCDM]+$`).test(c.heading || '');
@@ -322,7 +326,9 @@ function contentsLine(chapters) {
 }
 // A second author stands with the edition's others, his part named "co-author" (shelf.mjs: Engels, of the Manifesto).
 // What follows the author's name: " and Friedrich Engels"; of two, ", James Madison and John Jay".
-const coauthors = b => (b.editors || []).filter(e => /^co-author/.test(e.role || '')).map((e, i, all) => `${i === all.length - 1 ? ' and ' : ', '}${esc(e.name)}`).join('');
+// A paper's co-author with a Wikidata item (shelf.mjs) is marked, and linked once the Master Index is found to have the
+// entry, as the author is (renderBookFront): a byline links only to an entry the Master Index has.
+const coauthors = b => (b.editors || []).filter(e => /^co-author/.test(e.role || '')).map((e, i, all) => `${i === all.length - 1 ? ' and ' : ', '}${shelfOf(b) === 'papers' && e.qid ? `<span data-co="${esc(e.qid)}">${esc(e.name)}</span>` : esc(e.name)}`).join('');
 function renderBookFront() {
   const b = S.book, a = b.author || {}, t = b.translator;
   document.title = `${b.title} · ${shelfById(S.kind).name} · Bibliotheca · ${SHORT}`;
@@ -335,6 +341,11 @@ function renderBookFront() {
     if (!e || S.book !== b || !el) return;
     el.outerHTML = `<a class="term" id="byline-author" data-qid="${esc(a.qid)}" data-jdpi-ency="${esc(a.qid)}" href="${esc(termHref(a.qid))}" title="${esc(a.name)} · Master Index">${esc(a.name)}</a>`;
   });
+  if (shelfOf(b) === 'papers') for (const c of (b.editors || []).filter(e => /^co-author/.test(e.role || '') && e.qid)) entity(c.qid).then(e => {
+    const el = document.querySelector(`#byline [data-co="${c.qid}"]`);
+    if (!e || S.book !== b || !el) return;
+    el.outerHTML = `<a class="term" data-qid="${esc(c.qid)}" data-jdpi-ency="${esc(c.qid)}" href="${esc(termHref(c.qid))}" title="${esc(c.name)} · Master Index">${esc(c.name)}</a>`;
+  });
   const life = Number.isFinite(a.born) && Number.isFinite(a.died) ? ` (${esc(fmtEra([a.born, a.died]))})` : '';
   const co = coauthors(b);
   const ai = isTranslated(b);
@@ -345,13 +356,14 @@ function renderBookFront() {
   const all = S.chapters.flatMap(c => c.paragraphs), terms = termCount(all);
   const words = S.chapters.reduce((x, c) => x + (c.words || 0), 0);
   const nc = S.chapters.length;
-  $('#book-meta').innerHTML = [ai ? `<span><b>${nc}</b> ${unitWord(b, nc)}</span>` : `<span>${contentsLine(S.chapters)}</span>`,
+  $('#book-meta').innerHTML = [ai ? `<span><b>${nc}</b> ${unitWord(b, nc)}</span>` : `<span>${contentsLine(S.chapters, shelfOf(b))}</span>`,
     `<span><b>${fmt(words)}</b> ${ai && b.manuscript ? esc(WORDS_PROSE) : 'words'}</span>`, ai && !terms.n ? '' : `<span><b>${fmt(terms.n)}</b> terms · <b>${terms.distinct}</b> entries</span>`,
     b.work?.written != null ? `<span>Written <b>${esc(year(b.work.written))}</b>${b.work.published != null ? `, published <b>${esc(year(b.work.published))}</b>` : ''}</span>` : '',
     ai ? (pd(b.rights?.us) && pd(b.rights?.uk) ? `<span>${esc(ORIGINAL_BADGE)} <b>US · UK${euPd(b.rights) ? ' · EU' : ''}</b></span>` : '')
     : pd(b.rights?.us) && pd(b.rights?.uk) ? (unknownDeaths(b.rights)
       ? `<span>Public domain <b>US</b> · <b>UK</b> on a reasonable search${euPd(b.rights) ? ' · <b>EU</b>' : euUnconfirmed(b.rights) ? ' · <b>EU rights unconfirmed</b>' : ''}</span>`
-      : `<span>Public domain <b>US · UK${euPd(b.rights) ? ' · EU' : ''}</b>${euUnconfirmed(b.rights) ? ' · <b>EU rights unconfirmed</b>' : ''}</span>`) : ''].join('');
+      : `<span>Public domain <b>US · UK${euPd(b.rights) ? ' · EU' : ''}</b>${euUnconfirmed(b.rights) ? ' · <b>EU rights unconfirmed</b>' : ''}</span>`)
+    : b.rights?.licence ? `<span>${esc(LICENCE_CHIP)} <b>${esc(b.rights.licence.name)}</b></span>` : ''].join('');
   renderLabel(ai ? b : null);
   renderMarks(b);
 }
@@ -550,12 +562,15 @@ function renderSources() {
   const stills = partsHtml(sourcesParts(S.stills, label));
   const ownPictures = ai && !!b.pictures; // the Fixed Stars: its "Pictures." paragraph takes the stills too
   const stillsP = stills && !ownPictures ? `<p id="src-stills"><b>${esc(PICTURES_HEAD)}</b> ${stills}</p>` : '';
+  const credit = () => licensedCredit(r).map(x => (x.href ? `<a href="${esc(x.href)}" target="_blank" rel="noreferrer">${esc(x.text)}</a>` : esc(x.text))).join('');
   const head = ai ? translatedSources(b, checked, ownPictures ? stills : '') + stillsP
+    : r.licence ? `<p><b>Text.</b> ${esc(b.title)} by ${esc(a.name || '')}${coauthors(b).replace(/<[^>]+>/g, '')}: the published version, taken from ${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noreferrer">${esc(e.source || 'the publisher’s page')}</a>` : esc(e.source || '')}. ${esc(e.licence || '')}</p>
+    <p id="src-rights"><b>Rights.</b> ${credit()} ${esc(r.basis || '')}${checked ? ` Checked ${esc(checked)}.` : ''}</p>${stillsP}`
     : `<p><b>Text.</b> ${esc(b.title)} ${a.role === 'parties' ? `between ${esc(a.name.replace(/^The /, 'the '))}` : `by ${esc(a.name || '')}`}${coauthors(b)}${t ? `, translated by ${esc(t.name)}` : ''}${e.published ? ` (${esc(e.published)})` : ''}: ${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noreferrer">${esc(e.source || 'source')}${e.id ? ` ${esc(e.id)}` : ''}</a>` : esc(e.source || '')}. ${esc(e.licence || '')}</p>
     <p><b>Rights.</b> ${pd(r.us) ? 'Public domain in the United States' : `United States: ${esc(r.us)}`}; ${pd(r.uk) ? (unknownDeaths(r) ? `treated as public domain in Ireland and the United Kingdom, the death date of ${esc(unknownDeaths(r))} not having been found after a reasonable search` : 'public domain in the United Kingdom') : `United Kingdom: ${esc(r.uk)}`}. ${esc(r.basis || '')}${checked ? ` Checked ${esc(checked)}.` : ''}${euSentence(r)}</p>${stillsP}`;
   $('#sources').innerHTML = `
     ${head}
-    <p><b>Terms.</b> ${ai && !terms.n ? esc(UNTAGGED) : `Every highlighted term is an entry of the Master Index, matched at build time to its Wikidata labels and aliases (bibliotheca/scripts/tag-terms.mjs, with this book's own decisions): ${fmt(terms.n)} in this book, ${terms.distinct} entries. AR Mode's "On screen" tab lists those in the text on screen.`}</p>
+    <p><b>Terms.</b> ${ai && !terms.n ? esc(UNTAGGED) : `Every highlighted term is an entry of the Master Index, matched at build time to its Wikidata labels and aliases (bibliotheca/scripts/tag-terms.mjs, with this ${esc(shelfById(shelfOf(b)).one)}'s own decisions): ${fmt(terms.n)} in this ${esc(shelfById(shelfOf(b)).one)}, ${terms.distinct} entries. AR Mode's "On screen" tab lists those in the text on screen.`}</p>
     <p><b>In ${PRODUCT}.</b> AR Mode (the pane beside the text) offers the screens that take a year or a period in their address: the Invention Timeline a period from 3000 BC, the Kardashev Tracker its century steps, the Political Retrospective, Retrospective Battlefield and War Focus from 1926, the Historical Calendar from 1980. National Analysis has no year in its address, so it shows a country as it is today: the term’s, when the term is one of today’s countries or a place in one, or else those the book names most; with none, it is not offered.</p>
     <p><b>AR Reader.</b> The book read aloud, the sentence being read marked and kept in view, with the Master Index entry of the nearest term beside it; Hold keeps the pane still, and Screens only lets the pane fill the page with the words under it as subtitles, the screens for the book's era (the Invention Timeline, the Kardashev Tracker and, from 1926, the screens of those years) taking their turn with the entries.</p>
     <p><b>Reader.</b> The book read aloud, the sentence being read marked and kept in view, with no pane: the text alone. AR Mode’s pane, if it is open, stays as it is.</p>

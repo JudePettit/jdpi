@@ -509,3 +509,6 @@ a.term.lit { background: var(--prp-primary-soft); box-shadow: inset 0 0 0 1.5px 
   .bk-context, .bk-pop { display: none !important; }
   .bk-context-print:not([hidden]) { display: block; margin: 4px 0 0; font: var(--prp-fs-sm)/1.5 var(--prp-font-ui); color: var(--prp-text-2); }
 }
+/* A paper (the Papers shelf, 18 December 2026) prints whole web addresses in its references, its figure lines and its
+   rights line: one longer than the column breaks inside itself, so a phone's page never runs sideways. */
+.nc-text p:not(.table), .nc-text li, #sources p { overflow-wrap: break-word; }

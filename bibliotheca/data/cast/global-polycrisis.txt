@@ -1,0 +1,259 @@
+Global polycrisis: the causal mechanisms of crisis entanglement: the cast — 169 names the lake does not know, seen at least twice (Wikidata: 0 requests, 1587 answers from the cache)
+  resolved 58 into 56 records: 56 auto (fed to the lake), 0 review (fed once a human flips them); 35 unresolved; 76 skipped by the overrides
+  threshold 0.75; 131 overrides; era 1970–2023, names bound to 2024 (2024 for a name only a note uses)
+
+Auto: fed to the lake: 56
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.94  Q170418    organisation 1971–       WEF (27) + Economic Forum, World Economic Foru  World Economic Forum — Swiss nonprofit foundation
+  0.74  Q1106359   person       1956–       Homer-Dixon (13)                                Thomas Homer-Dixon — Canadian political scientist
+  0.58  Q15616424  person       1958–       Scheffer (11)                                   Marten Scheffer — Dutch ecologist, mathematical biologist (born 1958)
+  0.88  Q6075610   person       1965–       Rockström (10)                                  Johan Rockström — Swedish environmental scientist (born 1965)
+  0.56  Q3528661   person       1973–       Lenton (8)                                      Tim Lenton — Professor of Climate Change and Earth System Science at the University of Exeter
+  0.56  Q5735344   person       1955–       Folke (7)                                       Carl Folke — Swedish ecologist and economist
+  0.54  Q5006830   person       1930–2019   Holling (5)                                     Crawford S. Holling — Canadian ecologist (1930-2019)
+  0.76  Q559838    person       1957–       Rodrik (5)                                      Dani Rodrik — Turkish economist and publicist (born 1957)
+  0.57  Q528111    person       1943–       Smil (5)                                        Vaclav Smil — science author and distinguished professor University of Manitoba
+  0.51  Q7610304   person       1952–       Carpenter (4)                                   Stephen R. Carpenter — American limnologist, ecologist, and environmentalist
+  0.55  Q557507    person       1930–2018   Gilpin (4)                                      Robert Gilpin — American political scientist (1930–2018)
+  0.69  Q57587699  organisation 2018–       ISC (4)                                         International Science Council — global non-governmental organization representing natural and soci
+  0.50  Q2032293   person       1951–       Renn (4)                                        Ortwin Renn — German sociologist
+  0.70  Q74301     person       1950–       Schellnhuber (4)                                Hans Joachim Schellnhuber — German physicist
+  0.65  Q8003119   person       1947–2023   Steffen (4)                                     Will Steffen — Climate scientist (1947–2023)
+  0.70  Q351075    person       1967–       Tooze (4)                                       Adam Tooze — British author, history teacher and historian
+  0.70  Q68097     place                    Davos (3)                                       Davos — municipality in the canton of Grisons, Switzerland
+  0.73  Q46        place                    Europe (3)                                      Europe — terrestrial continent located in north-western Eurasia
+  0.61  Q5510645   null                     Future Earth (3)                                Future Earth — research program
+  0.50  Q5981666   person       1955–       Goldin (3)                                      Ian Goldin — director of the Oxford Martin School
+  0.69  Q724095    person       1941–       Hansen (3)                                      James E. Hansen — American climatologist (1941-)
+  0.68  Q57661     person       1954–       Juncker (3)                                     Jean-Claude Juncker — Prime Minister of Luxembourg (1995-2013) and President of the European Commi
+  0.45  Q251061    null         1992–       PIK (3)                                         Potsdam Institute for Climate Impact Research — German research institute on climate impacts, Eart
+  0.52  Q2663882   person       1940–       Allison (2)                                     Graham T. Allison — American political scientist (1940-)
+  0.52  Q30        polity       1776–       America (2)                                     United States — country located primarily in North America
+  0.50  Q911761    person       1946–       Arthur (2)                                      W. Brian Arthur — American economist
+  0.49  Q72001     person       1970–       Blom (2)                                        Philipp Blom — German historian, novelist, journalist and translator
+  0.51  Q2634998   person       1946–       Buzan (2)                                       Barry Buzan — British political scientist
+  0.74  Q142256245 organisation 2020–       Cascade Institute (2)                           Cascade Institute — nonprofit organization in Colwood, Canada
+  0.55  Q83907     person       1915–2014   Dahl (2)                                        Robert A. Dahl — American political scientist (1915–2014)
+  0.64  Q5217004   person       1968–       Drezner (2)                                     Daniel Drezner — American political scientist
+  0.68  Q186123    person       1952–       Fukuyama (2)                                    Francis Fukuyama — American political scientist, political economist, and author
+  0.61  Q265277    person       1953–       Georgieva (2)                                   Kristalina Georgieva — Bulgarian economist and CEO
+  0.70  Q311440    person       1949–       Guterres (2)                                    António Guterres — Secretary-General of the United Nations since 2017
+  0.54  Q1632961   person       1942–       Havlin (2)                                      Shlomo Havlin — Israeli physicist
+  0.49  Q104013    person       1965–       Helbing (2)                                     Dirk Helbing — German sociologist and physicist
+  0.65  Q3809362   person       1954–       Ikenberry (2)                                   Gilford John Ikenberry — American political scientist
+  0.51  Q3435538   person       1940–2021   Jervis (2)                                      Robert Jervis — American political scientist (1940–2021)
+  0.65  Q61271     person       1923–2006   Koselleck (2)                                   Reinhart Koselleck — German historian (1923–2006)
+  0.70  Q296249    person       1922–1974   Lakatos (2)                                     Imre Lakatos — Hungarian philosopher of mathematics and science (1922-1974)
+  0.50  Q3819820   person       1941–       Levin (2)                                       Simon A. Levin — American ecologist (born 1941)
+  0.67  Q5237086   person       1956–       Malpass (2)                                     David Malpass — American economist
+  0.53  Q271226    person       1941–2001   Meadows (2)                                     Donella Meadows — American environmental scientist, teacher, and writer (1941–2001)
+  0.81  Q73820     work         1932–       MIT Press (2)                                   The MIT Press — American university press
+  0.67  Q390147    person       1963–       Monbiot (2)                                     George Monbiot — English writer and political activist
+  0.57  Q317880    person       1921–2026   Morin (2)                                       Edgar Morin — French philosopher and sociologist (1921–2026)
+  0.49  Q2636792   person       1940–2026   Musgrave (2)                                    Alan Musgrave — New Zealand philosopher (1940–2026)
+  0.53  Q210362    person       1937–2025   Nye (2)                                         Joseph Nye — American political scientist
+  0.64  Q363706    person       1925–2019   Perrow (2)                                      Charles Perrow — American sociologist (1925–2019)
+  0.49  Q743605    person       1959–       Pierson (2)                                     Paul Pierson — American political scientist
+  0.69  Q313923    person       1958–       Roubini (2)                                     Nouriel Roubini — American economist
+  0.67  Q1384920   person       1959–       Strogatz (2)                                    Steven H. Strogatz — American mathematician
+  0.53  Q317953    person       1954–       Summers (2)                                     Lawrence Summers — American economist and government official (born 1954)
+  0.77  Q921536    work         1925–       Viking (2)                                      Viking Press — American book publisher
+  0.60  Q160381    place                    West (2)                                        Western world — countries with an originally European shared culture
+  0.52  Q2993421   person       1946–       Wolf (2)                                        Martin Wolf — British journalist
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 42, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Homer-Dixon": 'Q1106359', // Thomas Homer-Dixon (in the shelf)
+  "Scheffer": 'Q15616424', // Marten Scheffer (in the shelf)
+  "Lenton": 'Q3528661', // Tim Lenton (in the shelf)
+  "Folke": 'Q5735344', // Carl Folke (in the shelf)
+  "Holling": 'Q5006830', // Crawford S. Holling (in the shelf)
+  "Rodrik": 'Q559838', // Dani Rodrik (in the shelf)
+  "Smil": 'Q528111', // Vaclav Smil (in the shelf)
+  "Carpenter": 'Q7610304', // Stephen R. Carpenter (in the shelf)
+  "Gilpin": 'Q557507', // Robert Gilpin (in the shelf)
+  "Renn": 'Q2032293', // Ortwin Renn (in the shelf)
+  "Schellnhuber": 'Q74301', // Hans Joachim Schellnhuber (in the shelf)
+  "Tooze": 'Q351075', // Adam Tooze (in the shelf)
+  "Goldin": 'Q5981666', // Ian Goldin (in the shelf)
+  "Juncker": 'Q57661', // Jean-Claude Juncker (in the shelf)
+  "Allison": 'Q2663882', // Graham T. Allison (in the shelf)
+  "America": 'Q30', // United States (in the shelf)
+  "Arthur": 'Q911761', // W. Brian Arthur (in the shelf)
+  "Blom": 'Q72001', // Philipp Blom (in the shelf)
+  "Buzan": 'Q2634998', // Barry Buzan (in the shelf)
+  "Dahl": 'Q83907', // Robert A. Dahl (in the shelf)
+  "Drezner": 'Q5217004', // Daniel Drezner (in the shelf)
+  "Georgieva": 'Q265277', // Kristalina Georgieva (in the shelf)
+  "Guterres": 'Q311440', // António Guterres (in the shelf)
+  "Havlin": 'Q1632961', // Shlomo Havlin (in the shelf)
+  "Helbing": 'Q104013', // Dirk Helbing (in the shelf)
+  "Ikenberry": 'Q3809362', // Gilford John Ikenberry (in the shelf)
+  "Jervis": 'Q3435538', // Robert Jervis (in the shelf)
+  "Koselleck": 'Q61271', // Reinhart Koselleck (in the shelf)
+  "Lakatos": 'Q296249', // Imre Lakatos (in the shelf)
+  "Levin": 'Q3819820', // Simon A. Levin (in the shelf)
+  "Malpass": 'Q5237086', // David Malpass (in the shelf)
+  "Meadows": 'Q271226', // Donella Meadows (in the shelf)
+  "Monbiot": 'Q390147', // George Monbiot (in the shelf)
+  "Morin": 'Q317880', // Edgar Morin (in the shelf)
+  "Musgrave": 'Q2636792', // Alan Musgrave (in the shelf)
+  "Nye": 'Q210362', // Joseph Nye (in the shelf)
+  "Perrow": 'Q363706', // Charles Perrow (in the shelf)
+  "Pierson": 'Q743605', // Paul Pierson (in the shelf)
+  "Roubini": 'Q313923', // Nouriel Roubini (in the shelf)
+  "Strogatz": 'Q1384920', // Steven H. Strogatz (in the shelf)
+  "Summers": 'Q317953', // Lawrence Summers (in the shelf)
+  "Wolf": 'Q2993421', // Martin Wolf (in the shelf)
+
+Skipped by the overrides: 76
+  "Figure" (57) → Q77881408 Figure: the paper's own Figures 1 to 9; the pick is a painting
+  "Box" (9) → Q509514 Boxholm Municipality: the paper's own Boxes 1 and 2; the pick is a Swedish municipality
+  "Donges" (6) → Q693048 Donges: Jonathan F. Donges, the sixth author: no item was found that is plainly his; the pick is a commune in France
+  "Rocha" (6) → Q1017387 Rocha: Juan C. Rocha of the references (Rocha et al. 2018): no item read is plainly his; the pick is a city in Uruguay
+  "Barrett" (5) → Q6557970 Lisa Feldman Barrett: S. Barrett and A. M. Barrett of the references, two people: a co-author in the references with no item that is plainly theirs; the pick is another
+  "January" (5) → Q223786 January Jones: the month
+  "Lawrence" (5) → Q493840 Lawrence: Michael Lawrence, the first author: no item was found that is plainly his; the pick is a city in Kansas
+  "Biggs" (4) → Q2902454 Biggs: R. (Oonsie) Biggs and D. Biggs of the references: a co-author in the references with no item that is plainly theirs; the pick is another
+  "Figures" (4) → Q3744875 Figures: the paper's own Figures; the pick is a book
+  "Hall" (4) → Q103691 Halland County: C. A. S. Hall and J. Hall of the references, two people: a co-author in the references with no item that is plainly theirs; the pick is another
+  "Winkelmann" (4) → Q57280 Johann Joachim Winckelmann: R. Winkelmann of the references: a co-author in the references with no item that is plainly theirs; the pick is another
+  "Xu" (4) → Q1849843 Xavier University: C. Xu of the references: a co-author in the references with no item that is plainly theirs; the pick is another
+  "Abrams" (3) → Q2698829 LeRoy Abrams: J. F. Abrams of the references: a co-author in the references with no item that is plainly theirs; the pick is another
+  "Anthropocene" (3) → Q131439586 Anthropocene: the Anthropocene, the idea (Q26841, not in the Master Index); the pick is a sculpture
+  "Bennett" (3) → Q448369 Edward Turner Bennett: A. Bennett and J. S. Bennett of the references, two people: a co-author in the references with no item that is plainly theirs; the pick is another
+  "Carlson" (3) → Q19724671 Radisson Hotel Group: C. J. Carlson and L. Carlson of the references, two people: a co-author in the references with no item that is plainly theirs; the pick is another
+  "Dannenberg" (3) → Q495745 Dannenberg (Elbe): Astrid Dannenberg of the references (Barrett & Dannenberg 2014): a co-author in the references with no item that is plainly theirs; the pick is another
+  "Ed" (3) → Q23436 Edinburgh: the abbreviation "Ed." of the references; the pick is a city
+  "Foresight" (3) → Q83636802 Foresight: a word of a report's title; the pick is a short story
+  "Gao" (3) → Q188904 Gao: J. Gao of the references: a co-author in the references with no item that is plainly theirs; the pick is another
+  "Institute" (3) → Q83259 École Normale Supérieure: the last word of an institute's name; the pick is a school in Paris
+  "Kemp" (3) → Q342 Quimper: L. Kemp of the references (Kemp et al. 2022): no item read is plainly his; the pick is a French town
+  "Meanwhile" (3) → Q16386946 Meanwhile: the word "Meanwhile"; the pick is a novel
+  "October" (3) → Q124307785 October: the month
+  "Schweizer" (3) → Q39 Switzerland: P.-J. Schweizer of the references: a co-author in the references with no item that is plainly theirs; the pick is another
+  "Adelphi" (2) → Q355301 Adelphi Edizioni: adelphi, the Berlin research institute of the references (with PIK, 2020); the pick is an Italian publisher
+  "Affairs" (2) → Q21727764 Affairs of Charity: the last word of Foreign Affairs and the like; the pick is a painting
+  "Ahmed" (2) → Q155402 Ahmed Sékou Touré: M. Ahmed of the references (Summers & Ahmed 2022): a co-author in the references with no item that is plainly theirs; the pick is another
+  "American" (2) → Q32396 American Airlines: the adjective ("American leadership"); the pick is an airline
+  "April" (2) → Q35389 April Flowers: the month
+  "Araf" (2) → Q2626229 Urukh: Y. Araf of the references: a co-author in the references with no item that is plainly theirs; the pick is another
+  "Baum" (2) → Q733784 Baume-les-Dames: S. D. Baum of the references: a co-author in the references with no item that is plainly theirs; the pick is another
+  "Beddoe" (2) → Q4879027 Beddoe Rees: R. Beddoe of the references: a co-author in the references with no item that is plainly theirs; the pick is another
+  "Birdsall" (2) → Q3708973 Birdsall: N. Birdsall of the references (with Fukuyama 2011): no item was read for her here; the pick is a place
+  "Bodin" (2) → Q190944 Jean Bodin: Ö. Bodin of the references: a co-author in the references with no item that is plainly theirs; the pick is another
+  "Brown" (2) → Q49114 Brown University: J. H. Brown of the references and Little, Brown and Company: two things; the pick is a university
+  "Chen" (2) → Q30340 Zhengzhou: Chen of the references: a co-author in the references with no item that is plainly theirs; the pick is another
+  "Cline" (2) → Q579939 Antonov An-32: E. H. Cline of the references (1177 B.C.): no item was read for him here; the pick is an aircraft
+  "Company" (2) → Q783794 company: the last word of Little, Brown and Company; the pick is the idea of a company
+  "Davies" (2) → Q708502 Arthur Bowen Davies: M. Davies of the references (Davies & Hobson 2022): a co-author in the references with no item that is plainly theirs; the pick is another
+  "Drawing" (2) → Q93184 drawing: the word "Drawing" ("Drawing on current examples"); the pick is the art of drawing
+  "Ebi" (2) → Q1279891 Ebi: K. L. Ebi of the references: a co-author in the references with no item that is plainly theirs; the pick is another
+  "Ebola" (2) → Q934455 Ebola River: Ebola, the disease and its outbreaks of 2014 and 2018 (events with no Master Index entry); the pick is a river
+  "Eds" (2) → Q12897 Pelé: the abbreviation "Eds." of the references; the pick is a footballer
+  "Fetzer" (2) → Q5446006 Fetzer Institute: I. Fetzer of the references: a co-author in the references with no item that is plainly theirs; the pick is another
+  "Gaupp" (2) → Q72683 Ernst Gaupp: F. Gaupp of the references: a co-author in the references with no item that is plainly theirs; the pick is another
+  "GCRI" (2) → Q125172204 Grantmakers Council of Rhode Island: the Global Catastrophic Risk Institute of the references; the pick is another body
+  "George" (2) → Q48438 Saint George: a given name in the references; the pick is a saint
+  "Gunderson" (2) → Q7738224 The Greenbrier Companies: L. H. Gunderson of the references (with Holling, Panarchy, 2002): no item read is plainly his; the pick is a company
+  "Hobson" (2) → Q964248 Hobson: C. Hobson of the references (Davies & Hobson 2022): a co-author in the references with no item that is plainly theirs; the pick is another
+  "Hoyer" (2) → Q14904 Hoyerswerda: D. Hoyer of the references: a co-author in the references with no item that is plainly theirs; the pick is another
+  "Ide" (2) → Q97613685 Ide: T. Ide of the references: a co-author in the references with no item that is plainly theirs; the pick is another
+  "Innocenti" (2) → Q128076 Innocent III: UNICEF Innocenti, the office of the references; the pick is a pope
+  "Kaufman" (2) → Q975843 Kaufman: G. G. Kaufman of the references (Kaufman & Scott 2003): a co-author in the references with no item that is plainly theirs; the pick is another
+  "Kern" (2) → Q108047 Kern County: Anne Brigitte Kern, Morin's co-author: no item was found that is plainly hers; the pick is a county
+  "Keys" (2) → Q1400 Pennsylvania: P. W. Keys of the references: a co-author in the references with no item that is plainly theirs; the pick is another
+  "Klose" (2) → Q80471 Miroslav Klose: a co-author in the references; the pick is a footballer
+  "Kluth" (2) → Q110419596 Gerhard Kluth: A. Kluth of the references (2023): a co-author in the references with no item that is plainly theirs; the pick is another
+  "Kohler" (2) → Q1675911 Kohler: T. A. Kohler of the references: a co-author in the references with no item that is plainly theirs; the pick is another
+  "Lade" (2) → Q1089391 Ladern-sur-Lauquet: S. J. Lade of the references: a co-author in the references with no item that is plainly theirs; the pick is another
+  "Li" (2) → Q347 Liechtenstein: Li, a co-author in the references (several); the pick is Liechtenstein
+  "Marburg" (2) → Q3869 Marburg: the Marburg virus ("mpox and Marburg"), not the town; the lake has no entry for it
+  "Otto" (2) → Q60153 Otto Graf Lambsdorff: I. M. Otto of the references: a co-author in the references with no item that is plainly theirs; the pick is another
+  "Peterson" (2) → Q1917877 Peterson: G. D. Peterson of the references: a co-author in the references with no item that is plainly theirs; the pick is another
+  "Pikovsky" (2) → Q117421628 Michael Pikovsky: A. Pikovsky of the references (Pikovsky, Rosenblum … ): no item read is plainly his; the pick is another man
+  "Post" (2) → Q979752 Post: The Washington Post of the references, by the last word of its name; the pick is a town in Texas
+  "Science Council" (2) → Q57587699 International Science Council: a part of "International Science Council", which is linked whole
+  "Scott" (2) → Q49221 Scottsdale: K. E. Scott of the references (Kaufman & Scott 2003): a co-author in the references with no item that is plainly theirs; the pick is another
+  "Serhan" (2) → Q18915991 Serhan Yılmaz: Y. Serhan of the references: a co-author in the references with no item that is plainly theirs; the pick is another
+  "Sial" (2) → Q16163393 SIAL: F. Sial of the references (2023): a co-author in the references with no item that is plainly theirs; the pick is another
+  "Swilling" (2) → Q119693368 Swilling Down, Billingsgate, London: M. Swilling of the references: a co-author in the references with no item that is plainly theirs; the pick is another
+  "Times" (2) → Q213048 Times New Roman: the Business Times and the Financial Times of the references, by the last word; the pick is a typeface
+  "Univ" (2) → Q34433 University of Oxford: the abbreviation "Univ." (Cambridge Univ. Press); the pick is the University of Oxford
+  "Why" (2) → Q1050798 why the lucky stiff: the word "Why" of a title; the pick is a programmer
+  "Wright" (2) → Q214062 Joseph Wright of Derby: Diana Wright, Meadows's editor (Meadows & Wright 2008): no item was found that is plainly hers; the pick is a painter
+  "Zeitlin" (2) → Q47129570 A. Zeitlin: J. Zeitlin of the references (Zeitlin et al. 2019): no item read is plainly his; the pick is a botanist
+
+Unresolved: 35
+  "Retrieved" (32): no candidate fits: Q4659205 A Retrieved Reformation (undated and little known (5 sitelinks): a namesake); Q133512050 Retrieved from the Future (undated and little known (0 sitelinks): a namesake)
+        c11-p01: …tsdam Institute for Climate Impact Research. [Retrieved] from Adelphi Research and Potsdam Institute …
+  "Proceedings of the National Academy of Sciences" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p09: … worldviews, institutions, and technologies. [Proceedings of the National Academy of Sciences], 106(8), 2483–2489. https://doi.org/10.1073/…
+  "Jacob Buurma" (4): Wikidata has no item of that name
+        c02-p16: …t of polycrisis so salient. Figure design by [Jacob Buurma], Vibrant Content.
+  "Janzwood" (4): Wikidata has no item of that name
+        c02-p36: …er practically or intrinsically irreducible ([Janzwood], 2022; Walker et al., 2003).
+  "Vibrant Content" (4): Wikidata has no item of that name
+        c02-p16: …s so salient. Figure design by Jacob Buurma, [Vibrant Content].
+  "Barnosky" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p37: …gical systems (Armstrong McKay et al., 2022; [Barnosky] et al., 2012; Rockström et al., 2021; Steffe…
+  "Buldyrev" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p08: …y become tightly connected to other systems ([Buldyrev] et al., 2010; Gao et al., 2015); unexpected …
+  "Climate Impact Research" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p01: Adelphi, & Potsdam Institute for [Climate Impact Research] [PIK]. (2020). 10 Insights on climate impact…
+  "February" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p01: …hs following Russia’s invasion of Ukraine in [February] 2022, Columbia University’s Adam Tooze and r…
+  "Global Office of Research" (3): Wikidata has no item of that name
+        c11-p99: …Nations Children’s Fund [UNICEF] Innocenti – [Global Office of Research] and Foresight. (2023). Prospects for childre…
+  "Mariathasan" (3): Wikidata has no item of that name
+        c02-p26: … complexity creates systemic risks (Goldin & [Mariathasan], 2016; Nyström et al., 2019). Box 2 presents…
+  "Nyström" (3): no candidate fits: Q2561648 Nyströmøya (undated and little known (5 sitelinks): a namesake); Q24501978 Nyströmsholmen (undated and little known (2 sitelinks): a namesake)
+        c02-p26: … systemic risks (Goldin & Mariathasan, 2016; [Nyström] et al., 2019). Box 2 presents the key featur…
+  "Potsdam Institute" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p01: Adelphi, & [Potsdam Institute] for Climate Impact Research [PIK]. (2020). 1…
+  "Schleussner" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p10: …lict (Adelphi & PIK, 2020; Ide et al., 2020; [Schleussner] et al., 2016).
+  "Adelphi Research" (2): Wikidata has no item of that name
+        c11-p01: …mpacts and peace: A summary of what we know. [Adelphi Research] and Potsdam Institute for Climate Impact Res…
+  "Armstrong McKay" (2): Wikidata has no item of that name
+        c04-p37: …e and other physical and ecological systems ([Armstrong McKay] et al., 2022; Barnosky et al., 2012; Rockstr…
+  "Bascompte" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p06: Barnosky, A. D., Hadly, E. A., [Bascompte], J., Berlow, E. L., Brown, J. H., Fortelius,…
+  "Catastrophic Risk Institute" (2): Wikidata has no item of that name
+        c11-p33: Global [Catastrophic Risk Institute] [GCRI]. (2023). About. Global Catastrophic R…
+  "Centeno" (2): no candidate fits: Q18455413 Centeno (undated and little known (4 sitelinks): a namesake); Q2588988 Centeno (undated and little known (3 sitelinks): a namesake); Q12888770 Centeno (undated and little known (1 sitelinks): a namesake)
+        c03-p09: …nomic inequality, and ideological extremism ([Centeno] et al., 2015; Helbing, 2013; Rodrik, 2011). …
+  "Cotton-Barratt" (2): Wikidata has no item of that name
+        c02-p40: …sk’, an event that kills 10–25% of humanity ([Cotton-Barratt] et al., 2016; Kemp et al., 2022) or brings a…
+  "Dakos" (2): no candidate fits: Q22555061 Dakoso (undated and little known (1 sitelinks): a namesake)
+        c11-p10: Biggs, D., Biggs, R. (Oonsie), [Dakos], V., Scholes, R. J., & Schoon, M. (2011). Ar…
+  "Development Programme" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p100: …risis and long-term thinking. United Nations [Development Programme]. Retrieved from United Nations Development P…
+  "Garschagen" (2): no candidate fits: Q1867170 Q1867170 (undated and little known (1 sitelinks): a namesake)
+        c04-p64: …ture Earth, 2020; Future Earth et al., 2021; [Garschagen] et al., 2020).
+  "Global Priorities Project" (2): Wikidata has no item of that name
+        c11-p18: …tie, A. (2016) Global Challenges Foundation, [Global Priorities Project]. Retrieved from Global Priorities Project: h…
+  "Global Risk Report" (2): Wikidata has no item of that name
+        c03-p17: … instance, the World Economic Forum’s annual [Global Risk Report] identifies apparent links among risks but do…
+  "International Relations" (2): no candidate fits: Q19366771 International Relations (undated and little known (2 sitelinks): a namesake)
+        c02-p03: …uation today (Kluth, 2023). And at least one [International Relations] scholar has muddied the waters by misreprese…
+  "Journal of Risk Research" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p77: …day: The challenge of global systemic risks. [Journal of Risk Research], 22(4), 401–415. https://doi.org/10.1080/136…
+  "June" (2): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c11-p63: Low, I. (2021, [June] 11). Making sense of risk in an interconnect…
+  "Lähde" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p04: …cedented in crucial ways (Homer-Dixon, 2023; [Lähde], 2023). First, the world is far more interco…
+  "Lustgarten" (2): no candidate fits: Q42192488 Lustgarten (undated and little known (0 sitelinks): a namesake)
+        c04-p58: …r flows of migrants toward richer countries ([Lustgarten], 2020; Xu et al., 2020), an influx that is l…
+  "Norton" (2): no candidate fits: Q1938175 Norton (undated and little known (12 sitelinks): a namesake); Q1617610 Norton (undated and little known (11 sitelinks): a namesake); Q2320369 Norton (undated and little known (11 sitelinks): a namesake)
+        c11-p12: …t Publishing Corporation, a division of W.W. [Norton] & Company.
+  "November" (2): no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)
+        c11-p43: Homer-Dixon, T., & Rockström, J. (2022, [November] 13). What happens when a cascade of crises c…
+  "Proceedings" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p08: …catastrophic risk. In Garrick, B. John (Ed.) [Proceedings] of the first international colloquium on cat…
+  "Repr" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p32: …. (2002). War and change in world politics ([[Repr].], transferred to digital print). Cambridge …
+  "Zenodo" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p25: …2021). Global Risks Perceptions Report 2021. [Zenodo]. https://doi.org/10.5281/ZENODO.5764288

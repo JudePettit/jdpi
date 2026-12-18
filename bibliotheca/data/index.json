@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T02:54:51.566Z",
+ "generated": "2026-12-18T06:15:35.499Z",
  "books": [
   {
    "slug": "the-prince",
@@ -532,6 +532,60 @@
    "paragraphs": 25,
    "terms": 55,
    "generated": "2026-12-18T02:53:59.532Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "in-defence-of-new-wars",
+   "title": "In Defence of New Wars",
+   "shelf": "papers",
+   "author": "Mary Kaldor",
+   "translator": null,
+   "year": 2013,
+   "era": [
+    1990,
+    2013
+   ],
+   "words": 9550,
+   "chapters": 9,
+   "paragraphs": 137,
+   "terms": 228,
+   "generated": "2026-12-18T06:15:29.348Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "regimes-of-the-world",
+   "title": "Regimes of the World (RoW): Opening New Avenues for the Comparative Study of Political Regimes",
+   "shelf": "papers",
+   "author": "Anna Lührmann, Marcus Tannenberg and Staffan I. Lindberg",
+   "translator": null,
+   "year": 2018,
+   "era": [
+    1900,
+    2016
+   ],
+   "words": 10415,
+   "chapters": 11,
+   "paragraphs": 171,
+   "terms": 780,
+   "generated": "2026-12-18T06:15:32.212Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "global-polycrisis",
+   "title": "Global polycrisis: the causal mechanisms of crisis entanglement",
+   "shelf": "papers",
+   "author": "Michael Lawrence, Thomas Homer-Dixon, Scott Janzwood, Johan Rockström, Ortwin Renn and Jonathan F. Donges",
+   "translator": null,
+   "year": 2024,
+   "era": [
+    1970,
+    2023
+   ],
+   "words": 13463,
+   "chapters": 12,
+   "paragraphs": 257,
+   "terms": 306,
+   "generated": "2026-12-18T06:15:35.006Z",
    "positionNone": "applies-none"
   },
   {

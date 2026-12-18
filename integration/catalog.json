@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T02:58:34.137Z",
+  "generated": "2026-12-18T03:18:57.386Z",
   "name": "Vitruvian Manager data catalogue",
   "publisher": "JDP-Iq",
   "description": "Every public dataset in Vitruvian Manager (VM, by JDP-Iq), with its fields, size, licence and sources. Read-only; no keys. Files are static JSON on this site; the MCP server (/mcp) and the JSON API (/api/v1/) query them with row and size caps.",
@@ -1432,7 +1432,7 @@
           "description": "The same item at the other outlets that carried it, each { source, url, title, access }"
         }
       ],
-      "rows": 558,
+      "rows": 555,
       "licence": "Titles, links and short summaries © their publishers, quoted for reference; classification and metadata © JDP-Iq.",
       "sources": [
         "RSS and Atom feeds of the journals, working-paper series, central banks, think tanks and economics desks listed in econ-briefing-sources"
@@ -1440,7 +1440,7 @@
       "updated": "2026-12-17",
       "refresh": "6-hourly",
       "page": "econ/briefing/index.html",
-      "bytes": 319923
+      "bytes": 318175
     },
     {
       "id": "econ-briefing-sources",
@@ -1576,7 +1576,7 @@
       "updated": "2026-12-17",
       "refresh": "6-hourly",
       "page": "econ/briefing/index.html",
-      "bytes": 319923
+      "bytes": 318175
     },
     {
       "id": "science-briefing-stories",
@@ -1669,7 +1669,7 @@
           "description": "The same item at the other outlets that carried it, each { source, url, title, access }"
         }
       ],
-      "rows": 1290,
+      "rows": 1337,
       "licence": "Titles, links and short summaries © their publishers, quoted for reference; classification and metadata © JDP-Iq.",
       "sources": [
         "RSS and Atom feeds of the journals and science desks listed in science-briefing-sources (Springer Nature, AAAS, Cell Press, PNAS, APS, Wiley, IOP, AAS, PLOS, NASA, ESA and others)"
@@ -1677,7 +1677,7 @@
       "updated": "2026-12-17",
       "refresh": "6-hourly",
       "page": "science/briefing/index.html",
-      "bytes": 768507
+      "bytes": 785739
     },
     {
       "id": "science-briefing-sources",
@@ -1803,7 +1803,7 @@
       "updated": "2026-12-17",
       "refresh": "6-hourly",
       "page": "science/briefing/index.html",
-      "bytes": 768507
+      "bytes": 785739
     },
     {
       "id": "digital-briefing-stories",
@@ -1901,7 +1901,7 @@
           "description": "The same item at the other outlets that carried it, each { source, url, title, access }"
         }
       ],
-      "rows": 1210,
+      "rows": 1215,
       "licence": "Titles, links and short summaries © their publishers, quoted for reference; classification and metadata © JDP-Iq.",
       "sources": [
         "RSS and Atom feeds of the journals, preprint servers, labs and technology desks listed in digital-briefing-sources"
@@ -1909,7 +1909,7 @@
       "updated": "2026-12-17",
       "refresh": "6-hourly",
       "page": "digital/briefing/index.html",
-      "bytes": 722274
+      "bytes": 725698
     },
     {
       "id": "digital-briefing-sources",
@@ -2055,7 +2055,7 @@
       "updated": "2026-12-17",
       "refresh": "6-hourly",
       "page": "digital/briefing/index.html",
-      "bytes": 722274
+      "bytes": 725698
     },
     {
       "id": "political-calendar",

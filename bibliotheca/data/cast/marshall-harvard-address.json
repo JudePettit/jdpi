@@ -1,0 +1,51 @@
+{
+ "slug": "marshall-harvard-address",
+ "title": "Remarks at Harvard University, 5 June 1947 (The Marshall Plan)",
+ "author": "George C. Marshall",
+ "year": 1947,
+ "era": [1937,1951],
+ "bound": {"text":1951,"notes":1947},
+ "generated": "2026-12-18T11:01:15.279Z",
+ "threshold": 0.75,
+ "minMentions": 1,
+ "rules": "Names the lake does not know, seen at least minMentions times (twice unless the head says otherwise), resolved against Wikidata. A record at or over the threshold is auto and fed to the lake (lake/scripts/adapters.mjs, bibliotheca); under it, review, fed only once a human flips it. Overrides, kept by every run: { \"name\": \"<as in the text>\", \"qid\": \"Q…\" } (the name means that item: auto, or the decision given with it), { \"name\", \"decision\": \"auto\" | \"review\" | \"skip\" } (skip: a false positive, never fed), { \"qid\", \"decision\": \"skip\" } (that item under any name), each with a \"note\" saying why; \"local\": true with a name keeps the name out of the lake though its entity is fed (a title, or a name other books give other men), and \"shelf\": false proposes no shelf decision for it, and \"placed\": true brings in an entity whose only name in the book is another's, at the places the shelf gives it. A record's local names (one-word given names the entity lacks on Wikidata, and the overrides' local names) are kept out of the lake; the report proposes shelf decisions that give them back to it in this book.",
+ "counts": {"names":18,"resolved":2,"entities":2,"auto":2,"review":0,"unresolved":8,"skipped":8},
+ "overrides": [
+  {"name":"Europe","qid":"Q46","note":"the continent"},
+  {"name":"European","decision":"skip","note":"an adjective (European economy)"},
+  {"name":"America","decision":"skip","note":"the United States (“principally from America”): the shelf gives it the name"},
+  {"name":"Furthermore","decision":"skip","note":"a word opening a sentence"},
+  {"name":"Machinery","decision":"skip","note":"a word opening a sentence"},
+  {"name":"German","decision":"skip","note":"an adjective (the German war machine)"},
+  {"name":"Marshall","decision":"skip","note":"George C. Marshall, the speaker, whom the lake has (Q151414): the shelf gives his whole name, not the Texan town"},
+  {"name":"Meanwhile","decision":"skip","note":"a word opening a sentence"},
+  {"name":"Raw","decision":"skip","note":"“Raw materials”: a word opening a sentence"},
+  {"name":"Thus","decision":"skip","note":"a word opening a sentence"},
+  {"name":"George C. Marshall","qid":"Q151414","note":"the speaker, the Secretary of State, under the name the release gives him; the lake has it from the English Wikipedia title (George C. Marshall), so it is not the book’s alone","placed":true},
+  {"name":"Honorable George C","decision":"skip","note":"of “the Honorable George C. Marshall”, whom the shelf names whole"}
+ ],
+ "records": [
+  {"name":"Europe","aliases":[],"local":[],"qid":"Q46","label":"Europe","type":"place","dates":{},"description":"terrestrial continent located in north-western Eurasia","mentions":8,"first":{"ch":1,"p":"c01-p04"},"contexts":["c01-p04: …g the requirements for the rehabilitation of [Europe] the physical loss of life, the visible destr…","c01-p06: The truth of the matter is that [Europe]’s requirements for the next three or four ye…","c01-p07: …conomic future of their own countries and of [Europe] as a whole. The manufacturer and the farmer …"],"confidence":0.88,"decision":"auto","why":"override: the continent; the name is its label; undated; 408 sitelinks; 8 mentions; no other candidate","lake":{"type":"topic","aliases":["European continent","The Old Continent","European Continent","European Peninsula","Old Continent"],"rel":[]}},
+  {"name":"George C. Marshall","aliases":[],"local":[],"qid":"Q151414","label":"George Marshall","type":"person","dates":{"born":"1880-12-31","died":"1959-10-16"},"description":"American army officer and statesman (1880–1959)","mentions":1,"first":{"ch":1,"p":"c01-p02"},"contexts":["c01-p02: Remarks by the Honorable [George C. Marshall], Secretary of State, at Harvard University o…"],"confidence":0.58,"decision":"auto","why":"override: the speaker, the Secretary of State, under the name the release gives him; the lake has it from the English Wikipedia title (George C. Marshall), so it is not the book’s alone; only the start of its name matches; 1880–1959, in the era 1937–1951; 105 sitelinks; 1 mention; next: Q28810130 George C. Marshall; noted: only the start of its name matches","lake":{"type":"person","aliases":["George Catlett Marshall, Jr.","George C. Marshall"],"rel":["Q30","Q361","Q362","Q214456","Q152989","Q1926157"]}}
+ ],
+ "skipped": [
+  {"name":"European","aliases":[],"qid":"Q46","label":"Europe","mentions":5,"note":"an adjective (European economy)"},
+  {"name":"Furthermore","aliases":[],"qid":"Q124845790","label":"FURTHERMORE grants in publishing","mentions":2,"note":"a word opening a sentence"},
+  {"name":"Machinery","aliases":[],"qid":"Q20190815","label":"Machinery","mentions":2,"note":"a word opening a sentence"},
+  {"name":"German","aliases":[],"qid":"Q16957","label":"East Germany","mentions":1,"note":"an adjective (the German war machine)"},
+  {"name":"Marshall","aliases":[],"qid":"Q52996","label":"Marshall","mentions":1,"note":"George C. Marshall, the speaker, whom the lake has (Q151414): the shelf gives his whole name, not the Texan town"},
+  {"name":"Meanwhile","aliases":[],"qid":"Q16386946","label":"Meanwhile","mentions":1,"note":"a word opening a sentence"},
+  {"name":"Raw","aliases":[],"qid":"Q654383","label":"raw image format","mentions":1,"note":"“Raw materials”: a word opening a sentence"},
+  {"name":"Thus","aliases":[],"qid":"Q912292","label":"Thusy","mentions":1,"note":"a word opening a sentence"}
+ ],
+ "unresolved": [
+  {"name":"June","mentions":2,"first":{"ch":1,"p":"c01-p01"},"contexts":["c01-p01: [June] 4, 1947","c01-p02: …Secretary of State, at Harvard University on [June] 5, 1947."],"why":"no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)"},
+  {"name":"Aside","mentions":1,"first":{"ch":1,"p":"c01-p08"},"contexts":["c01-p08: [Aside] from the demoralizing effect on the world at…"],"why":"no candidate fits: Q48767718 Aside (first dated 1996, after 1951); Q77561077 Aside (first dated 1991, after 1951); Q133812065 American Society for Inclusion, Diversity, and Equity in Healthcare (ASIDE) (first dated 2024, after 1951)"},
+  {"name":"Europeans","mentions":1,"first":{"ch":1,"p":"c01-p09"},"contexts":["c01-p09: …et economically. This is the business of the [Europeans]. The initiative, I think, must come from Eur…"],"why":"no candidate fits: Q1276239 Europeans United for Democracy (first dated 2005, after 1951); Q110723730 Europeans Throughout The World (first dated 1984, after 1951)"},
+  {"name":"Honorable George C","mentions":1,"first":{"ch":1,"p":"c01-p02"},"contexts":["c01-p02: Remarks by the [Honorable George C]. Marshall, Secretary of State, at Harvard Un…"],"why":"Wikidata has no item of that name"},
+  {"name":"Long-standing","mentions":1,"first":{"ch":1,"p":"c01-p04"},"contexts":["c01-p04: …rise was geared into the German war machine. [Long-standing] commercial ties, private institutions, banks…"],"why":"no candidate is a person, place, polity, battle, war, organisation or work"},
+  {"name":"Remarks","mentions":1,"first":{"ch":1,"p":"c01-p02"},"contexts":["c01-p02: [Remarks] by the Honorable George C. Marshall, Secreta…"],"why":"no candidate fits: Q93755428 Remarks on the Terminology Adopted (undated and little known (0 sitelinks): a namesake)"},
+  {"name":"Secretary of State","mentions":1,"first":{"ch":1,"p":"c01-p02"},"contexts":["c01-p02: Remarks by the Honorable George C. Marshall, [Secretary of State], at Harvard University on June 5, 1947."],"why":"no candidate fits: Q19889041 The Secretary of State (first dated 2005, after 1951)"},
+  {"name":"Under","mentions":1,"first":{"ch":1,"p":"c01-p04"},"contexts":["c01-p04: …llen into disrepair or is entirely obsolete. [Under] the arbitrary and destructive Nazi rule, vir…"],"why":"no candidate is a person, place, polity, battle, war, organisation or work"}
+ ]
+}

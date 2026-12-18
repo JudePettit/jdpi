@@ -1,0 +1,56 @@
+Farewell Address, 17 January 1961: the cast — 27 names the lake does not know, seen at least once (Wikidata: 0 requests, 284 answers from the cache)
+  resolved 2 into 2 records: 2 auto (fed to the lake), 0 review (fed once a human flips them); 14 unresolved; 11 skipped by the overrides
+  threshold 0.75; 15 overrides; era 1911–1961, names bound to 1961 (1961 for a name only a note uses)
+
+Auto: fed to the lake: 2
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.66  Q66096     organisation 1789–       Senate (1)                                      United States Senate — upper house of the United States Congress
+  0.63  Q9219      organisation 1802–       West Point (1)                                  United States Military Academy — federal service academy in West Point, New York, United States
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 0, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+
+Skipped by the overrides: 11
+  "Federal" (3) → Q183 Germany: an adjective (the Federal government)
+  "American" (2) → Q32396 American Airlines: an adjective
+  "President" (2) → Q34296 Woodrow Wilson: the President, an office; Woodrow Wilson is not meant
+  "Added" (1) → Q1615404 Addedomarus: a word opening a sentence
+  "Americans" (1) → Q141817 German Americans: the American people
+  "Disarmament" (1) → Q134341424 Disarmament: a word opening a sentence
+  "God" (1) → Q302 Jesus Christ: of “under God”
+  "I-my" (1) → Q836 Myanmar: of “You and I-my fellow citizens”, the transcript’s hyphen for a dash
+  "Presidency" (1) → Q1772596 Madras Presidency: the office
+  "Such" (1) → Q42622 Suzhou: a word opening a sentence
+  "United State" (1) → Q30 United States: a misreading
+
+Unresolved: 14
+  "Administration" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p07: …his final relationship, the Congress and the [Administration] have, on most vital issues, cooperated well,…
+  "Akin" (1): no candidate fits: Q4701042 Akin (undated and little known (8 sitelinks): a namesake); Q4702106 Akın (undated and little known (9 sitelinks): a namesake); Q1143664 Akina Nakamori (first dated 1965, after 1961)
+        c01-p20: [Akin] to, and largely responsible for the sweeping…
+  "Crises" (1): no candidate fits: Q136716046 Crises Control (undated and little known (0 sitelinks): a namesake)
+        c01-p11: [Crises] there will continue to be. In meeting them, …
+  "Godspeed" (1): no candidate fits: Q5576911 Godspeed (undated and little known (1 sitelinks): a namesake); Q12964319 Godspeed (dated 1990, after 1961); Q131308038 Godspeed (dated 1990, after 1961)
+        c01-p04: … President, and all who will labor with him, [Godspeed]. I pray that the coming years will be blesse…
+  "Happily" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p30: [Happily], I can say that war has been avoided. Steady…
+  "Like" (1): no candidate fits: Q3052030 Like (undated and little known (11 sitelinks): a namesake)
+        c01-p04: [Like] every other citizen, I wish the new Presiden…
+  "Partly" (1): no candidate fits: Q47185145 partly free country (undated and little known (0 sitelinks): a namesake); Q55738584 partly-stopped single end-blown flute (undated and little known (0 sitelinks): a namesake)
+        c01-p22: …ced a revolution in the conduct of research. [Partly] because of the huge costs involved, a govern…
+  "President-I" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p31: So-in this my last good night to you as your [President-I] thank you for the many opportunities you hav…
+  "So-in" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p31: [So-in] this my last good night to you as your Presi…
+  "Steady" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p30: …appily, I can say that war has been avoided. [Steady] progress toward our ultimate goal has been m…
+  "Throughout" (1): no candidate fits: Q118824048 Throughout Life (dated 2005, after 1961)
+        c01-p09: [Throughout] America’s adventure in free government, our …
+  "Understandably" (1): Wikidata has no item of that name
+        c01-p08: …ial and most productive nation in the world. [Understandably] proud of this pre-eminence, we yet realize t…
+  "Unhappily" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p10: …uthless in purpose, and insidious in method. [Unhappily] the danger it poses promises to be of indefi…
+  "Until" (1): no candidate fits: Q7897672 Until the Celebration (dated 1977, after 1961)
+        c01-p16: [Until] the latest of our world conflicts, the Unite…

@@ -1,0 +1,148 @@
+Telegram from Moscow, 22 February 1946 (The Long Telegram): the cast — 85 names the lake does not know, seen at least once (Wikidata: 0 requests, 659 answers from the cache)
+  resolved 14 into 14 records: 14 auto (fed to the lake), 0 review (fed once a human flips them); 45 unresolved; 26 skipped by the overrides
+  threshold 0.75; 41 overrides; era 1927–1946, names bound to 1946 (1946 for a name only a note uses)
+
+Auto: fed to the lake: 14
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.76  Q649       place                    Moscow (10)                                     Moscow — capital and most populous city of Russia
+  0.81  Q160381    place                    Western World (3)                               Western world — countries with an originally European shared culture
+  0.44  Q789915    null         1789–       Dept (2)                                        United States Department of State — executive department of the U.S. federal government
+  0.54  Q107258515 polity       1925–1979   Iran (2)                                        Pahlavi Iran — former sovereign state (1925–1979)
+  0.80  Q43056     organisation 1940–1945   Axis (1)                                        Axis Powers — major alliance of World War II
+  0.83  Q83372     organisation 1903–       Bolsheviks (1)                                  Bolsheviks — faction of the Marxist Russian Social Democratic Labour Party; a major faction in the
+  0.75  Q769680    place                    Bornholm (1)                                    Bornholm — Danish island
+  0.70  Q46        place                    Europe (1)                                      Europe — terrestrial continent located in north-western Eurasia
+  0.53  Q36124     place                    Gibraltar Strait (1)                            Strait of Gibraltar — strait that connects the Atlantic Ocean to the Mediterranean Sea
+  0.48  Q133274    null         1420–       Kremlin (1)                                     Kremlin — fortified complex in Moscow, Russia
+  0.76  Q34675     place                    Persian Gulf (1)                                Persian Gulf — extension of the Indian Ocean
+  0.76  Q60995     organisation 1448–       Russian Orthodox Church (1)                     Russian Orthodox Church — autocephalous Eastern Orthodox church
+  0.72  Q21195     place                    Scandinavia (1)                                 Scandinavia — region in Northern Europe
+  0.76  Q27496     place                    Western Europe (1)                              Western Europe — western part of the European continent
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 3, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Dept": 'Q789915', // United States Department of State (in the shelf)
+  "Iran": 'Q107258515', // Pahlavi Iran (in the shelf)
+  "Gibraltar Strait": 'Q36124', // Strait of Gibraltar (in the shelf)
+
+Skipped by the overrides: 26
+  "Soviet" (45) → Q15180 Soviet Union: an adjective (Soviet power, Soviet policy); the Soviet Union is the lake's under USSR, Soviets and Soviet Union, and the shelf gives it Soviet Government
+  "Russian" (17) → Q34266 Russian Empire: an adjective (Russian rulers, Russian nationalism)
+  "Russians" (8) → Q19216930 Russians: the Russian people, not an essay of Yesenin's
+  "Communist" (4) → Q17427 Chinese Communist Party: an adjective (Communist control, Communist penetration)
+  "Government" (4) → Q7188 government: a government named by its state (this Government, the Soviet Government, the American Government), not the idea
+  "American" (1) → Q26013 War of 1812: an adjective
+  "Americans" (1) → Q141817 German Americans: the American people
+  "Anglo-American" (1) → Q26013 War of 1812: an adjective (Anglo-American differences), not the War of 1812
+  "Anglo-Saxon" (1) → Q212746 Anglo-Saxon Chronicle: an adjective (Anglo-Saxon powers)
+  "Anti-British" (1) → Q4818801 Atulya Ghosh: an adjective (anti-British talk)
+  "Armenian" (1) → Q132856 Armenian Soviet Socialist Republic: an adjective (Armenian movements)
+  "British" (1) → Q6373 British Museum: an adjective
+  "Bulgarian" (1) → Q219 Bulgaria: an adjective (the present Bulgarian Government)
+  "Catholic" (1) → Q9592 Catholic Church: “the Catholic [apparent omission]”: the word after it is lost in the telegram as received
+  "Democratic-progressive" (1) → Q210363 Democratic Party of Vietnam: an adjective (democratic-progressive elements)
+  "Feb" (1) → Q2291067 Brazilian Expeditionary Force: the month, in a date
+  "Middle Eastern" (1) → Q1765465 Middle Eastern theater of World War I: an adjective (Middle Eastern countries), not a theatre of the First World War
+  "Northern" (1) → Q26 Northern Ireland: “Northern Iran”: Iran is tagged; not Northern Ireland
+  "Originally" (1) → Q118206691 Church of Saint Sebastian, Chiclana: a word opening a sentence
+  "Particular" (1) → Q2638480 church congregation: a word opening a sentence
+  "Press" (1) → Q1780 Bratislava: the press, not Bratislava
+  "Russian-American" (1) → Q753193 Russian-American Company: an adjective (Russian-American relations)
+  "Strait" (1) → Q35958 Bosporus Strait: “Gibraltar Strait”: the shelf gives the whole name to the Strait of Gibraltar
+  "Tsarist" (1) → Q34266 Russian Empire: an adjective (Tsarist police intrigue)
+  "Turcoman" (1) → Q555994 Aq Qoyunlu: an adjective (Turcoman movements)
+  "West" (1) → Q160381 Western world: “economically advanced West” (c02-p07): the shelf gives it to the Western world at that place
+
+Unresolved: 45
+  "Communist Parties" (3): no candidate fits: Q115326462 Communist party of a Republic of the Soviet Union (undated and little known (0 sitelinks): a namesake)
+        c04-p03: 1. Inner central core of [Communist Parties] in other countries. While many of persons wh…
+  "Western Powers" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p12: …ill be made to weaken power and influence of [Western Powers] of colonial backward, or dependent peoples. …
+  "Everything" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p11: (a) [Everything] must be done to advance relative strength of…
+  "Accepts" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p01: …e, i.e. on Plane for Which Soviet Government [Accepts] no Responsibility
+  "All Soviet" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p06: (4) [All Soviet] propaganda beyond Soviet security sphere is …
+  "Bolshevist" (1): no candidate fits: Q112240388 Bolshevistic party festivity 1930 (undated and little known (0 sitelinks): a namesake)
+        c02-p08: …le by peaceful means. After establishment of [Bolshevist] regime, Marxist dogma, rendered even more tr…
+  "Communist-Soviet" (1): Wikidata has no item of that name
+        c03-p09: …re will be created a vacuum which will favor [Communist-Soviet] penetration. Soviet pressure for participati…
+  "Continentals" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p15: …Americans, anti-American talk among British. [Continentals], including Germans, will be taught to abhor …
+  "Conversely" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p11: … of USSR as factor in international society. [Conversely], no opportunity must be missed to reduce str…
+  "Department" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p03: Soviet policy, as [Department] implies in its query under reference, is con…
+  "Falseness" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p05: [Falseness] of these premises, every one of which pre-da…
+  "Features of Post War Soviet Outlook" (1): Wikidata has no item of that name
+        c01-p01: Part 1: Basic [Features of Post War Soviet Outlook], as Put Forward by Official Propaganda Machi…
+  "February" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p02: Moscow, [February] 22, 1946—9 p.m.
+  "Gauged" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p04: (2) [Gauged] against Western World as a whole, Soviets ar…
+  "Germans" (1): no candidate fits: Q2429732 Germansweek (undated and little known (11 sitelinks): a namesake); Q779169 Germans Abroad (undated and little known (3 sitelinks): a namesake); Q265891 Germansen River (undated and little known (5 sitelinks): a namesake)
+        c04-p15: … talk among British. Continentals, including [Germans], will be taught to abhor both Anglo-Saxon po…
+  "Hitlerite" (1): Wikidata has no item of that name
+        c05-p03: (1) Soviet power, unlike that of [Hitlerite] Germany, is neither schematic nor adventuris…
+  "Impervious" (1): no candidate fits: Q133528245 Impervious (undated and little known (0 sitelinks): a namesake)
+        c05-p03: …d plans. It does not take unnecessary risks. [Impervious] to logic of reason, and it is highly sensiti…
+  "Inability" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p09: …intrigue at which Russians are past masters. [Inability] of foreign governments to place their case s…
+  "Instead" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p05: …ferences by joining in crusade against USSR. [Instead] of imperialist war turning into civil wars a…
+  "Labor Government" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p13: …l), or where they compete too strongly, like [Labor Government] in England, for moral domination among eleme…
+  "Marxist" (1): no candidate fits: Q499632 Marxist–Leninist Party of Germany (first dated 1982, after 1946); Q2344321 Communist Party of Canada (Marxist–Leninist) (first dated 1970, after 1946); Q550026 Marxist–Leninist Party of Quebec (first dated 1970, after 1946)
+        c02-p08: …s. After establishment of Bolshevist regime, [Marxist] dogma, rendered even more truculent and into…
+  "May Be Said" (1): Wikidata has no item of that name
+        c04-p01: Part 4: Following [May Be Said] as to What We May Expect by Way of Implement…
+  "Mistakes" (1): no candidate fits: Q6880050 Mistakes Were Made (dated 2007, after 1946)
+        c04-p12: …les. On this level, no holds will be barred. [Mistakes] and weaknesses of western colonial administr…
+  "North Persian" (1): Wikidata has no item of that name
+        c04-p09: … present Bulgarian and Yugoslav Governments, [North Persian] regime, Chinese Comunists, etc. Not only pro…
+  "Official Level" (1): Wikidata has no item of that name
+        c03-p01: …ion of Soviet Outlook in Practical Policy on [Official Level]
+  "Official Propaganda Machine" (1): Wikidata has no item of that name
+        c01-p01: …f Post War Soviet Outlook, as Put Forward by [Official Propaganda Machine], Are as Follows:
+  "Otherwise I" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p11: …international economic exchanges in general. [Otherwise I] think it possible Soviet foreign trade may b…
+  "Pan-Slav" (1): no candidate fits: Q16632223 Pan-Slavic Committee (undated and little known (5 sitelinks): a namesake); Q139721771 Pan-Slavism and Slavophilia in Contemporary Central and Eastern Europe (undated and little known (0 sitelinks): a namesake)
+        c04-p08: 6. [Pan-Slav] movement and other movements (Azerbaijan, Ar…
+  "Persian Government" (1): Wikidata has no item of that name
+        c03-p07: … is extended to new areas. Thus a “friendly” [Persian Government] might be asked to grant Russia a port on Per…
+  "Practical Policy" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p01: Part 3: Projection of Soviet Outlook in [Practical Policy] on Official Level
+  "Put Forward" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p01: …asic Features of Post War Soviet Outlook, as [Put Forward] by Official Propaganda Machine, Are as Follo…
+  "Received February" (1): Wikidata has no item of that name
+        c00-p03: [[Received February] 22—3:52 p.m.]
+  "Relentless" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p14: (d) [Relentless] battle must be waged against socialist and s…
+  "Resentment" (1): no candidate fits: Q119396457 Resentment (first dated 1980, after 1946)
+        c04-p12: …ll be mobilized to weaken colonial policies. [Resentment] among dependent peoples will be stimulated. …
+  "Smart" (1): no candidate fits: Q7543955 Smart Communications (first dated 1991, after 1946)
+        c01-p05: …ars of intervention against socialist world. [Smart] capitalists, vainly seeking escape from inne…
+  "Sometimes" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p13: …it is important for Communists to dominate. ([Sometimes], two of these elements are present in a sing…
+  "Soviet Outlook" (1): Wikidata has no item of that name
+        c03-p01: Part 3: Projection of [Soviet Outlook] in Practical Policy on Official Level
+  "Soviet-dominated" (1): Wikidata has no item of that name
+        c03-p11: … by pursuit of autarchy for Soviet Union and [Soviet-dominated] adjacent areas taken together. That, however…
+  "Subterranean Plane" (1): Wikidata has no item of that name
+        c04-p01: …n of Basic Soviet Policies on Unofficial, or [Subterranean Plane], i.e. on Plane for Which Soviet Government A…
+  "Success of Soviet" (1): Wikidata has no item of that name
+        c05-p05: (3) [Success of Soviet] system, as form of internal power, is not ye…
+  "Then Communist" (1): Wikidata has no item of that name
+        c04-p13: …these elements are present in a single case. [Then Communist] opposition becomes particularly shrill and s…
+  "Way of Implementation of Basic Soviet Policies" (1): Wikidata has no item of that name
+        c04-p01: …wing May Be Said as to What We May Expect by [Way of Implementation of Basic Soviet Policies] on Unofficial, or Subterranean Plane, i.e. o…
+  "What We May Expect" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p01: Part 4: Following May Be Said as to [What We May Expect] by Way of Implementation of Basic Soviet Pol…
+  "Wherever" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p07: (b) [Wherever] it is considered timely and promising, effor…
+  "Yugoslav Governments" (1): Wikidata has no item of that name
+        c04-p09: …ee or another, such as present Bulgarian and [Yugoslav Governments], North Persian regime, Chinese Comunists, et…

@@ -31,7 +31,18 @@ const STARS = 'suwar-al-kawakib-columbia-ms-or-442';
 // Books with no front picture yet, each with its reason; stale once the book has one. None from 17 December 2026 until
 // the papers of 18 December.
 const PAPER_REASON = 'a paper (the Papers shelf, 18 December 2026): no Commons file read ties a picture to what it studies, and its authors are living scholars of whom nothing is gathered beyond the byline, so no portrait';
-const NO_FRONT_PICTURE_YET = { 'in-defence-of-new-wars': PAPER_REASON, 'regimes-of-the-world': PAPER_REASON, 'global-polycrisis': PAPER_REASON };
+// The works of the United States Government (content order step 8d, 18 December 2026) whose Commons files, as read, the
+// picture rule refuses: build-pictures.mjs takes no artist who died in 1956 or later, and has no basis for a work of
+// the United States Government.
+const NO_FRONT_PICTURE_YET = { 'in-defence-of-new-wars': PAPER_REASON, 'regimes-of-the-world': PAPER_REASON, 'global-polycrisis': PAPER_REASON,
+  'long-telegram': 'the one Commons file found that is tied to the telegram (File:The Long Telegram.pdf, the Truman Library’s copy, read 18 December 2026) gives George F. Kennan as its author, who died in 2005',
+  'four-freedoms': 'the Commons files tied to the message (pictures-wanted.json, refused) have no 500 px thumbnail, no author or no sure date',
+  'truman-doctrine': 'the Commons files tied to the message (pictures-wanted.json, refused) give an institution as author, and Truman died in 1972',
+  'marshall-harvard-address': 'the one Commons photograph of the day (pictures-wanted.json, refused) has an unknown author',
+  'nsc-68': 'Commons has no file of the report (searched 18 December 2026)',
+  'eisenhower-farewell': 'the Commons files tied to the address (pictures-wanted.json, refused) are Eisenhower’s own (he died in 1969) or the National Archives’ at 500 px',
+  // The Articles shelf's first text (step 8d, 18 December 2026).
+  'person-sitting-in-darkness': 'Commons has no file of the article as printed in the North American Review (searched 18 December 2026); the files tied to it are drawings of the flag it proposes, made in 2024 from its words (pictures-wanted.json, refused)' };
 
 test('the index lists every picture file, and every file is a book of the shelf', () => {
   assert.deepEqual(INDEX.books, FILES.map(f => f.replace(/\.json$/, '')), 'index.json names exactly the files there');

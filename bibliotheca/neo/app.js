@@ -300,6 +300,9 @@ function euSentence(r, subject = 'the text') {
   };
   const deaths = (b.deaths || []).map(d => `${esc(d.name)}, ${esc(year(d.died))} (${source(d.source)})`).join('; ');
   const read = b.checked ? ` Death years as read on ${esc(day(b.checked))}: ${deaths}.` : '';
+  // A work of the United States Government (shelf.mjs, the fourth route, 18 December 2026): no life measures its term,
+  // so the sentence names the reading the finding rests on, which the basis before it sets out.
+  if (euPd(r) && b.usGovernment) return ` In the European Union (Ireland among its members) ${esc(subject)} is treated as in the public domain by the comparison of terms (${esc(b.usGovernment.cite)}), on the reading set out above: no one’s life measures its term.`;
   if (euPd(r)) return ` In the European Union (Ireland among its members) ${esc(subject)} is in the public domain: everyone whose words it carries died more than 70 years ago. The EU term: ${esc(b.rule || 'life plus 70 years')}.${read}`;
   const decided = (r.unknown || [])[0]?.checked;
   return ` EU rights unconfirmed: the death year of ${esc(euMissing(r))} was not found, so the EU term (life plus 70 years) cannot be confirmed, and ${PRODUCT} quotes nothing from this book.${read}`
@@ -310,17 +313,18 @@ function euSentence(r, subject = 'the text') {
    introductions and appendix, the five pieces before On War's Book I). A book divided into sections counts sections
    (the Communist Manifesto's four), one of numbered papers ("No. XLIX", the Federalist) its papers, and one of parts
    ("Part XIII", the Treaty of Versailles) its parts. A lone piece with a title too long to name here (the note before
-   Burke's letter) is counted. A text in one piece, numbered or not (Wilson's address of 8 January 1918), is one piece. */
+   Burke's letter), or one that holds a name or a number (the Long Telegram's "Answer to Dept's 284" before its Part 1 to
+   Part 5, numbered in figures), is counted. A text in one piece, numbered or not (Wilson's address of 8 January 1918), is one piece. */
 function contentsLine(chapters, shelf = 'books') {
   if (chapters.length === 1) return '<b>1</b> piece';
   // A paper (the Papers shelf, 18 December 2026) is its abstract, its sections and its references: all counted as sections.
   if (shelf === 'papers') return `<b>${chapters.length}</b> sections`;
   const unit = chapters.some(c => /\bSection [IVXLCDM]+$/.test(c.heading || '')) ? 'Section' : chapters.every(c => /^No\. [IVXLCDM]+$/.test(c.heading || '')) ? 'No.'
-    : chapters.some(c => /^Part [IVXLCDM]+$/.test(c.heading || '')) ? 'Part' : 'Chapter';
-  const isNumbered = c => unit === 'No.' || new RegExp(`\\b${unit} [IVXLCDM]+$`).test(c.heading || '');
+    : chapters.some(c => /^Part (?:[IVXLCDM]+|\d+)$/.test(c.heading || '')) ? 'Part' : 'Chapter';
+  const isNumbered = c => unit === 'No.' || new RegExp(`\\b${unit} (?:[IVXLCDM]+|\\d+)$`).test(c.heading || '');
   const numbered = chapters.filter(isNumbered).length, other = chapters.length - numbered;
   const lone = other === 1 ? chapters.find(c => !isNumbered(c)).title || 'front matter' : '', name = unit === 'No.' ? 'paper' : unit.toLowerCase();
-  const rest = other === 1 ? (lone.length > 40 ? ' and 1 other piece' : ` and the ${lone.toLowerCase()}`)
+  const rest = other === 1 ? (lone.length > 40 || /[A-Z0-9]/.test(lone.slice(1)) ? ' and 1 other piece' : ` and the ${lone.toLowerCase()}`)
     : other > 1 ? ` and ${other} other pieces` : '';
   return `<b>${numbered}</b> ${name}${numbered === 1 ? '' : 's'}${esc(rest)}`;
 }
@@ -360,7 +364,9 @@ function renderBookFront() {
     `<span><b>${fmt(words)}</b> ${ai && b.manuscript ? esc(WORDS_PROSE) : 'words'}</span>`, ai && !terms.n ? '' : `<span><b>${fmt(terms.n)}</b> terms · <b>${terms.distinct}</b> entries</span>`,
     b.work?.written != null ? `<span>Written <b>${esc(year(b.work.written))}</b>${b.work.published != null ? `, published <b>${esc(year(b.work.published))}</b>` : ''}</span>` : '',
     ai ? (pd(b.rights?.us) && pd(b.rights?.uk) ? `<span>${esc(ORIGINAL_BADGE)} <b>US · UK${euPd(b.rights) ? ' · EU' : ''}</b></span>` : '')
-    : pd(b.rights?.us) && pd(b.rights?.uk) ? (unknownDeaths(b.rights)
+    : pd(b.rights?.us) && pd(b.rights?.uk) ? (b.rights.usGovernment
+      ? `<span>Public domain <b>US</b> · <b>UK · EU</b> by the comparison of terms</span>`
+      : unknownDeaths(b.rights)
       ? `<span>Public domain <b>US</b> · <b>UK</b> on a reasonable search${euPd(b.rights) ? ' · <b>EU</b>' : euUnconfirmed(b.rights) ? ' · <b>EU rights unconfirmed</b>' : ''}</span>`
       : `<span>Public domain <b>US · UK${euPd(b.rights) ? ' · EU' : ''}</b>${euUnconfirmed(b.rights) ? ' · <b>EU rights unconfirmed</b>' : ''}</span>`)
     : b.rights?.licence ? `<span>${esc(LICENCE_CHIP)} <b>${esc(b.rights.licence.name)}</b></span>` : ''].join('');
@@ -566,8 +572,8 @@ function renderSources() {
   const head = ai ? translatedSources(b, checked, ownPictures ? stills : '') + stillsP
     : r.licence ? `<p><b>Text.</b> ${esc(b.title)} by ${esc(a.name || '')}${coauthors(b).replace(/<[^>]+>/g, '')}: the published version, taken from ${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noreferrer">${esc(e.source || 'the publisher’s page')}</a>` : esc(e.source || '')}. ${esc(e.licence || '')}</p>
     <p id="src-rights"><b>Rights.</b> ${credit()} ${esc(r.basis || '')}${checked ? ` Checked ${esc(checked)}.` : ''}</p>${stillsP}`
-    : `<p><b>Text.</b> ${esc(b.title)} ${a.role === 'parties' ? `between ${esc(a.name.replace(/^The /, 'the '))}` : `by ${esc(a.name || '')}`}${coauthors(b)}${t ? `, translated by ${esc(t.name)}` : ''}${e.published ? ` (${esc(e.published)})` : ''}: ${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noreferrer">${esc(e.source || 'source')}${e.id ? ` ${esc(e.id)}` : ''}</a>` : esc(e.source || '')}. ${esc(e.licence || '')}</p>
-    <p><b>Rights.</b> ${pd(r.us) ? 'Public domain in the United States' : `United States: ${esc(r.us)}`}; ${pd(r.uk) ? (unknownDeaths(r) ? `treated as public domain in Ireland and the United Kingdom, the death date of ${esc(unknownDeaths(r))} not having been found after a reasonable search` : 'public domain in the United Kingdom') : `United Kingdom: ${esc(r.uk)}`}. ${esc(r.basis || '')}${checked ? ` Checked ${esc(checked)}.` : ''}${euSentence(r)}</p>${stillsP}`;
+    : `<p><b>Text.</b> ${esc(b.title)} ${a.role === 'parties' ? `between ${esc(a.name.replace(/^The /, 'the '))}` : a.role === 'body' ? `by ${esc(a.name.replace(/^The /, 'the '))}` : `by ${esc(a.name || '')}`}${coauthors(b)}${t ? `, translated by ${esc(t.name)}` : ''}${e.published ? ` (${esc(e.published)})` : ''}: ${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noreferrer">${esc(e.source || 'source')}${e.id ? ` ${esc(e.id)}` : ''}</a>` : esc(e.source || '')}. ${esc(e.licence || '')}</p>
+    <p><b>Rights.</b> ${pd(r.us) ? 'Public domain in the United States' : `United States: ${esc(r.us)}`}; ${pd(r.uk) ? (r.usGovernment ? 'treated as public domain in Ireland and the United Kingdom by the comparison of terms, a reading set out here' : unknownDeaths(r) ? `treated as public domain in Ireland and the United Kingdom, the death date of ${esc(unknownDeaths(r))} not having been found after a reasonable search` : 'public domain in the United Kingdom') : `United Kingdom: ${esc(r.uk)}`}. ${esc(r.basis || '')}${checked ? ` Checked ${esc(checked)}.` : ''}${euSentence(r)}</p>${stillsP}`;
   $('#sources').innerHTML = `
     ${head}
     <p><b>Terms.</b> ${ai && !terms.n ? esc(UNTAGGED) : `Every highlighted term is an entry of the Master Index, matched at build time to its Wikidata labels and aliases (bibliotheca/scripts/tag-terms.mjs, with this ${esc(shelfById(shelfOf(b)).one)}'s own decisions): ${fmt(terms.n)} in this ${esc(shelfById(shelfOf(b)).one)}, ${terms.distinct} entries. AR Mode's "On screen" tab lists those in the text on screen.`}</p>

@@ -1,0 +1,63 @@
+{
+ "slug": "eisenhower-farewell",
+ "title": "Farewell Address, 17 January 1961",
+ "author": "Dwight D. Eisenhower",
+ "year": 1961,
+ "era": [1911,1961],
+ "bound": {"text":1961,"notes":1961},
+ "generated": "2026-12-18T11:01:23.518Z",
+ "threshold": 0.75,
+ "minMentions": 1,
+ "rules": "Names the lake does not know, seen at least minMentions times (twice unless the head says otherwise), resolved against Wikidata. A record at or over the threshold is auto and fed to the lake (lake/scripts/adapters.mjs, bibliotheca); under it, review, fed only once a human flips it. Overrides, kept by every run: { \"name\": \"<as in the text>\", \"qid\": \"Q…\" } (the name means that item: auto, or the decision given with it), { \"name\", \"decision\": \"auto\" | \"review\" | \"skip\" } (skip: a false positive, never fed), { \"qid\", \"decision\": \"skip\" } (that item under any name), each with a \"note\" saying why; \"local\": true with a name keeps the name out of the lake though its entity is fed (a title, or a name other books give other men), and \"shelf\": false proposes no shelf decision for it, and \"placed\": true brings in an entity whose only name in the book is another's, at the places the shelf gives it. A record's local names (one-word given names the entity lacks on Wikidata, and the overrides' local names) are kept out of the lake; the report proposes shelf decisions that give them back to it in this book.",
+ "counts": {"names":27,"resolved":2,"entities":2,"auto":2,"review":0,"unresolved":14,"skipped":11},
+ "overrides": [
+  {"name":"America","decision":"skip","note":"the United States, which the shelf names by its decision; not the Americas"},
+  {"name":"Federal","decision":"skip","note":"an adjective (the Federal government)"},
+  {"name":"President","decision":"skip","note":"the President, an office; Woodrow Wilson is not meant"},
+  {"name":"Added","decision":"skip","note":"a word opening a sentence"},
+  {"name":"Americans","decision":"skip","note":"the American people"},
+  {"name":"Disarmament","decision":"skip","note":"a word opening a sentence"},
+  {"name":"God","decision":"skip","note":"of “under God”"},
+  {"name":"I-my","decision":"skip","note":"of “You and I-my fellow citizens”, the transcript’s hyphen for a dash"},
+  {"name":"Korea","decision":"skip","note":"“the fighting men of World War II or Korea”: the Korean War, which the shelf gives the name"},
+  {"name":"Presidency","decision":"skip","note":"the office"},
+  {"name":"Senate","qid":"Q66096","note":"the United States Senate, a member of which appointed him to West Point"},
+  {"name":"Such","decision":"skip","note":"a word opening a sentence"},
+  {"name":"United State","decision":"skip","note":"a misreading"},
+  {"name":"West Point","qid":"Q9219","note":"“appointed me to West Point”: the United States Military Academy, not the place"},
+  {"name":"American","decision":"skip","note":"an adjective"}
+ ],
+ "records": [
+  {"name":"Senate","aliases":[],"local":[],"qid":"Q66096","label":"United States Senate","type":"organisation","dates":{"founded":"1789"},"description":"upper house of the United States Congress","mentions":1,"first":{"ch":1,"p":"c01-p06"},"contexts":["c01-p06: …enuous basis when, long ago, a member of the [Senate] appointed me to West Point, have since range…"],"confidence":0.66,"decision":"auto","why":"override: the United States Senate, a member of which appointed him to West Point; the name is one of its aliases; 1789–, in the era 1911–1961; 102 sitelinks; 1 mention; next: Q215987 Senate; noted: Q215987 Senate is close behind","lake":{"type":"organisation","aliases":["Senate of the United States","US Senate","U.S. Senate","Senate","senate.gov","United States Congress Senate"],"rel":["Q30"]}},
+  {"name":"West Point","aliases":[],"local":[],"qid":"Q9219","label":"United States Military Academy","type":"organisation","dates":{"founded":"1802-03-16"},"description":"federal service academy in West Point, New York, United States","mentions":1,"first":{"ch":1,"p":"c01-p06"},"contexts":["c01-p06: … ago, a member of the Senate appointed me to [West Point], have since ranged to the intimate during th…"],"confidence":0.63,"decision":"auto","why":"override: “appointed me to West Point”: the United States Military Academy, not the place; the name is one of its aliases; 1802–, in the era 1911–1961; 62 sitelinks; 1 mention; next: Q967311 West Point; noted: Q967311 West Point is close behind","lake":{"type":"topic","aliases":["USMA","West Point","US Military Academy","Army","The Academy","The Point"],"rel":["Q30"]}}
+ ],
+ "skipped": [
+  {"name":"Federal","aliases":[],"qid":"Q183","label":"Germany","mentions":3,"note":"an adjective (the Federal government)"},
+  {"name":"American","aliases":[],"qid":"Q32396","label":"American Airlines","mentions":2,"note":"an adjective"},
+  {"name":"President","aliases":[],"qid":"Q34296","label":"Woodrow Wilson","mentions":2,"note":"the President, an office; Woodrow Wilson is not meant"},
+  {"name":"Added","aliases":[],"qid":"Q1615404","label":"Addedomarus","mentions":1,"note":"a word opening a sentence"},
+  {"name":"Americans","aliases":[],"qid":"Q141817","label":"German Americans","mentions":1,"note":"the American people"},
+  {"name":"Disarmament","aliases":[],"qid":"Q134341424","label":"Disarmament","mentions":1,"note":"a word opening a sentence"},
+  {"name":"God","aliases":[],"qid":"Q302","label":"Jesus Christ","mentions":1,"note":"of “under God”"},
+  {"name":"I-my","aliases":[],"qid":"Q836","label":"Myanmar","mentions":1,"note":"of “You and I-my fellow citizens”, the transcript’s hyphen for a dash"},
+  {"name":"Presidency","aliases":[],"qid":"Q1772596","label":"Madras Presidency","mentions":1,"note":"the office"},
+  {"name":"Such","aliases":[],"qid":"Q42622","label":"Suzhou","mentions":1,"note":"a word opening a sentence"},
+  {"name":"United State","aliases":[],"qid":"Q30","label":"United States","mentions":1,"note":"a misreading"}
+ ],
+ "unresolved": [
+  {"name":"Administration","mentions":1,"first":{"ch":1,"p":"c01-p07"},"contexts":["c01-p07: …his final relationship, the Congress and the [Administration] have, on most vital issues, cooperated well,…"],"why":"no candidate is a person, place, polity, battle, war, organisation or work"},
+  {"name":"Akin","mentions":1,"first":{"ch":1,"p":"c01-p20"},"contexts":["c01-p20: [Akin] to, and largely responsible for the sweeping…"],"why":"no candidate fits: Q4701042 Akin (undated and little known (8 sitelinks): a namesake); Q4702106 Akın (undated and little known (9 sitelinks): a namesake); Q1143664 Akina Nakamori (first dated 1965, after 1961)"},
+  {"name":"Crises","mentions":1,"first":{"ch":1,"p":"c01-p11"},"contexts":["c01-p11: [Crises] there will continue to be. In meeting them, …"],"why":"no candidate fits: Q136716046 Crises Control (undated and little known (0 sitelinks): a namesake)"},
+  {"name":"Godspeed","mentions":1,"first":{"ch":1,"p":"c01-p04"},"contexts":["c01-p04: … President, and all who will labor with him, [Godspeed]. I pray that the coming years will be blesse…"],"why":"no candidate fits: Q5576911 Godspeed (undated and little known (1 sitelinks): a namesake); Q12964319 Godspeed (dated 1990, after 1961); Q131308038 Godspeed (dated 1990, after 1961)"},
+  {"name":"Happily","mentions":1,"first":{"ch":1,"p":"c01-p30"},"contexts":["c01-p30: [Happily], I can say that war has been avoided. Steady…"],"why":"no candidate is a person, place, polity, battle, war, organisation or work"},
+  {"name":"Like","mentions":1,"first":{"ch":1,"p":"c01-p04"},"contexts":["c01-p04: [Like] every other citizen, I wish the new Presiden…"],"why":"no candidate fits: Q3052030 Like (undated and little known (11 sitelinks): a namesake)"},
+  {"name":"Partly","mentions":1,"first":{"ch":1,"p":"c01-p22"},"contexts":["c01-p22: …ced a revolution in the conduct of research. [Partly] because of the huge costs involved, a govern…"],"why":"no candidate fits: Q47185145 partly free country (undated and little known (0 sitelinks): a namesake); Q55738584 partly-stopped single end-blown flute (undated and little known (0 sitelinks): a namesake)"},
+  {"name":"President-I","mentions":1,"first":{"ch":1,"p":"c01-p31"},"contexts":["c01-p31: So-in this my last good night to you as your [President-I] thank you for the many opportunities you hav…"],"why":"no candidate is a person, place, polity, battle, war, organisation or work"},
+  {"name":"So-in","mentions":1,"first":{"ch":1,"p":"c01-p31"},"contexts":["c01-p31: [So-in] this my last good night to you as your Presi…"],"why":"no candidate is a person, place, polity, battle, war, organisation or work"},
+  {"name":"Steady","mentions":1,"first":{"ch":1,"p":"c01-p30"},"contexts":["c01-p30: …appily, I can say that war has been avoided. [Steady] progress toward our ultimate goal has been m…"],"why":"no candidate is a person, place, polity, battle, war, organisation or work"},
+  {"name":"Throughout","mentions":1,"first":{"ch":1,"p":"c01-p09"},"contexts":["c01-p09: [Throughout] America’s adventure in free government, our …"],"why":"no candidate fits: Q118824048 Throughout Life (dated 2005, after 1961)"},
+  {"name":"Understandably","mentions":1,"first":{"ch":1,"p":"c01-p08"},"contexts":["c01-p08: …ial and most productive nation in the world. [Understandably] proud of this pre-eminence, we yet realize t…"],"why":"Wikidata has no item of that name"},
+  {"name":"Unhappily","mentions":1,"first":{"ch":1,"p":"c01-p10"},"contexts":["c01-p10: …uthless in purpose, and insidious in method. [Unhappily] the danger it poses promises to be of indefi…"],"why":"no candidate is a person, place, polity, battle, war, organisation or work"},
+  {"name":"Until","mentions":1,"first":{"ch":1,"p":"c01-p16"},"contexts":["c01-p16: [Until] the latest of our world conflicts, the Unite…"],"why":"no candidate fits: Q7897672 Until the Celebration (dated 1977, after 1961)"}
+ ]
+}

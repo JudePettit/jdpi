@@ -1,0 +1,280 @@
+To the Person Sitting in Darkness: the cast — 162 names the lake does not know, seen at least once (Wikidata: 0 requests, 1369 answers from the cache)
+  resolved 41 into 39 records: 39 auto (fed to the lake), 0 review (fed once a human flips them); 81 unresolved; 40 skipped by the overrides
+  threshold 0.75; 74 overrides; era 1898–1901, names bound to 1901 (1901 for a name only a note uses)
+
+Auto: fed to the lake: 39
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.64  Q315999    person       1836–1914   Chamberlain (12)                                Joseph Chamberlain — British politician (1836-1914)
+  0.67  Q8018218   person       1851–1909   Ament (7) + Reverend Ament                      William Scott Ament — Christian missionary to China
+  0.61  Q2677      person       1859–1941   Kaiser (5) + Emperor                            Wilhelm II — as King of Prussia last German Emperor from 1888 to 1918 (1859–1941)
+  0.86  Q1461      place        1571–       Manila (5)                                      Manila — capital city of the Philippines
+  0.59  Q188939    person       1869–1964   Aguinaldo (4)                                   Emilio Aguinaldo — President of the Philippines from 1899 to 1902
+  0.56  Q467093    person       1837–1917   Dewey (4)                                       George Dewey — United States Navy admiral (1837–1917)
+  0.81  Q46        place                    Europe (3)                                      Europe — terrestrial continent located in north-western Eurasia
+  0.78  Q1335146   organisation 1890–1901   Boxers (2)                                      Yìhéquán — Chinese secret society, 1880s to 1901
+  0.54  Q216129    person       1850–1916   Kitchener (2)                                   Horatio Kitchener, 1st Earl Kitchener — Irish officer and colonial administrator in the British Ar
+  0.65  Q60        polity       1624–       New York (2)                                    New York City — most populous city in the United States
+  0.76  Q43407     place                    Shantung (2)                                    Shandong — province in East China
+  0.49  Q463587    null         1812–       American Board of Foreign Missions (1)          American Board of Commissioners for Foreign Missions — missionary society
+  0.65  Q5043      null         33–         CHRISTIANITY (1)                                Christianity — Abrahamic monotheistic religion
+  0.53  Q2387608   organisation 1900–1916   Civil Commission (1)                            Taft Commission — legislature of the Insular Government of the Philippine Islands
+  0.85  Q779       polity       1788–       Connecticut (1)                                 Connecticut — state of the United States of America
+  0.73  Q466039    place                    Continental Europe (1)                          continental Europe — continent of Europe, excluding European islands
+  0.54  Q7324972   person       1843–1922   Croker (1)                                      Richard Croker — American political leader (1843–1922)
+  0.46  Q40787     person       1868–1918   Czar (1)                                        Nicholas II of Russia — 14th and last Emperor of Russia (1894–1917)
+  0.81  Q1781710   place        1849–       Decorah (1)                                     Decorah — city in and the county seat of Winneshiek County, Iowa, United States
+  0.44  Q773009    null                     EQUALITY (1)                                    equality — principle of equal treatment of individuals in terms of rights and obligations, taking 
+  0.60  Q70802     polity       1870–1940   French Government (1)                           French Third Republic — nation of France from 1870 to 1940
+  0.41  Q710526    person       1845–1912   General MacArthur (1)                           Arthur MacArthur Jr. — United States Army officer; Medal of Honor recipient; Governor-General of t
+  0.52  Q91        person       1809–1865   Lincoln (1)                                     Abraham Lincoln — president of the United States from 1861 to 1865 (born 1809–1865)
+  0.74  Q84        place        47–         London (1)                                      London — capital and largest city of England and the United Kingdom
+  0.56  Q1388058   battle       1899–       Magersfontein (1)                               Battle of Magersfontein — 1899 battle of the Second Boer War
+  0.66  Q81126     place                    Manchuria (1)                                   Manchuria — geographic region in Northeast Asia
+  0.85  Q7245      person       1835–1910   Mark Twain (1)                                  Mark Twain — American author and humorist (1835–1910)
+  0.80  Q771       polity       1788–       Massachusetts (1)                               Massachusetts — state of the United States of America
+  0.58  Q35041     person       1843–1901   McKinley (1)                                    William McKinley — president of the United States from 1897 to 1901 (1843–1901)
+  0.46  Q336745    person       1845–1932   Methuen (1)                                     Paul Methuen, 3rd Baron Methuen — British Army officer (1845-1932)
+  0.85  Q1408      polity       1787–       New Jersey (1)                                  New Jersey — state of the United States of America
+  0.56  Q983247    null         1841–1924   New York Tribune (1)                            New-York Tribune — (1841-1922) newspaper published in New York City
+  0.78  Q232790    person       371 BC–310 BC Phryne (1)                                      Phryne — 4th-century BC Greek courtesan
+  0.54  Q623329    place                    Port Arthur (1)                                 Lüshunkou District — district of Liaoning Province, China
+  0.36  Q2604022   null         1644–1928   Province of Chili (1)                           Zhili — directly-controlled area of the Qing Empire, renaming Ming Beizhili after Nanjing was no l
+  0.82  Q1490      place        1868–       Tokio (1)                                       Tokyo — capital and largest city of Japan
+  0.78  Q550374    polity       1852–1902   Transvaal (1)                                   South African Republic — independent Boer-ruled country in Southern Africa between 1856–1902
+  0.45  Q847137    null         1898–       Treaty (1)                                      Treaty of Paris (1898) — December 1898 peace treaty of the Spanish-American War
+  0.63  Q4948      polity       697–1797    Venice (1)                                      Republic of Venice — former state (697–1797) controlling, at various times, parts of northeastern 
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 24, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Chamberlain": 'Q315999', // Joseph Chamberlain (in the shelf)
+  "Ament": 'Q8018218', // William Scott Ament (in the shelf)
+  "Reverend Ament": 'Q8018218', // William Scott Ament (in the shelf)
+  "Kaiser": 'Q2677', // Wilhelm II (in the shelf)
+  "Emperor": 'Q2677', // Wilhelm II (in the shelf)
+  "Aguinaldo": 'Q188939', // Emilio Aguinaldo (in the shelf)
+  "Dewey": 'Q467093', // George Dewey (in the shelf)
+  "Kitchener": 'Q216129', // Horatio Kitchener, 1st Earl Kitchener (in the shelf)
+  "New York": 'Q60', // New York City (in the shelf)
+  "American Board of Foreign Missions": 'Q463587', // American Board of Commissioners for Foreign Missions (in the shelf)
+  "CHRISTIANITY": 'Q5043', // Christianity (in the shelf)
+  "Civil Commission": 'Q2387608', // Taft Commission (in the shelf)
+  "Croker": 'Q7324972', // Richard Croker (in the shelf)
+  "Czar": 'Q40787', // Nicholas II of Russia (in the shelf)
+  "EQUALITY": 'Q773009', // equality (in the shelf)
+  "French Government": 'Q70802', // French Third Republic (in the shelf)
+  "General MacArthur": 'Q710526', // Arthur MacArthur Jr. (in the shelf)
+  "Lincoln": 'Q91', // Abraham Lincoln (in the shelf)
+  "Magersfontein": 'Q1388058', // Battle of Magersfontein (in the shelf)
+  "McKinley": 'Q35041', // William McKinley (in the shelf)
+  "Methuen": 'Q336745', // Paul Methuen, 3rd Baron Methuen (in the shelf)
+  "Province of Chili": 'Q2604022', // Zhili (in the shelf)
+  "Treaty": 'Q847137', // Treaty of Paris (1898) (in the shelf)
+  "Venice": 'Q4948', // Republic of Venice (in the shelf)
+
+Skipped by the overrides: 40
+  "American" (7) → Q828 Americas: an adjective
+  "Chinese" (7) → Q8733 Qing dynasty: the Chinese, a people; China is the Qing state by the shelf
+  "Filipino" (6) → Q928 Philippines: an adjective, or the people
+  "Americans" (5) → Q141817 German Americans: the American people
+  "Archipelago" (5) → Q38095 Galapagos Islands: "the Archipelago": the Philippine Islands, which Wikidata gives no item of the time (Q928 is the state of 1946; the islands were contested between the First Philippine Republic, Q1361989, and the United States in 1899–1901); left unlinked, as "the Philippines" is
+  "Christian" (4) → Q160422 Theo van Doesburg: an adjective
+  "French" (4) → Q30971 French Polynesia: the French, a people (and an adjective)
+  "Christendom" (3) → Q1375200 Christendom or Europa: Christendom, the Christian world (Wikidata Q641707), which the Master Index has no entry for: listed as an idea with no entry
+  "European" (3) → Q46 Europe: an adjective
+  "Boers" (2) → Q22798 Bœrsch: the Boers, a people
+  "Christians" (2) → Q2415 Kristiansand Municipality: the people of a faith
+  "Pawnee" (2) → Q2296341 Pawnee: the Pawnees, a people
+  "Pawnees" (2) → Q79337504 Pawnees on the Trail Of an Enemy: the Pawnees, a people
+  "Philippine" (2) → Q928 Philippines: an adjective
+  "Sun" (2) → Q17 Japan: The Sun of New York (Q1983260): a one-word name of a common word, which Wikidata gives the paper; not fed, so that no other book has the Sun tagged as the paper
+  "Americas" (1) → Q828 Americas: "two Americas": the United States, a figure
+  "British" (1) → Q6373 British Museum: an adjective
+  "Catholic" (1) → Q9592 Catholic Church: a Catholic, a person of the faith
+  "Daisy" (1) → Q158173 Princess Margaret of Connaught: "is a Daisy": slang of the day for a fine thing
+  "General" (1) → Q2042 Charles de Gaulle: a title
+  "German" (1) → Q2677 Wilhelm II: an adjective
+  "God" (1) → Q302 Jesus Christ: God, not Jesus Christ
+  "Iowa" (1) → Q1546 Iowa: a part of "Decorah, Iowa", which links the town
+  "Lloyd" (1) → Q4264539 Curtis Gates Lloyd: "Lloyd’s Weekly, London": the paper (Lloyd’s Weekly Newspaper, Q6662233), named by two words the cast reads apart
+  "New World" (1) → Q828 Americas: "this beautiful metropolis of the New World", a figure for New York
+  "Oriental" (1) → Q77 Uruguay: an adjective
+  "Ornaments" (1) → Q30992870 Ornaments with wheel plaques: a common word
+  "Peace" (1) → Q1207 North Dakota: a common word
+  "Politics" (1) → Q330963 politics of the United States: a common word
+  "Providence" (1) → Q18383 Providence: Providence, the divine care, not the city
+  "Rev" (1) → Q1770 Tallinn: the title Reverend
+  "Sitting" (1) → Q1626044 Sittingbourne: a word of "Person Sitting in Darkness"
+  "Slave" (1) → Q3057915 slavery in Africa: a word of "the Slave’s Broken Chains"
+  "South African" (1) → Q215112 Second Boer War: "the South African matter" (c01-p38): the Second Boer War, named by no name of its own; an adjective
+  "Spaniard" (1) → Q17491347 Spaniard: a Spaniard, a person
+  "Spaniards" (1) → Q19170352 Ispantsy: the Spaniards, a people
+  "State" (1) → Q17 Japan: a common word ("up-State", "every State")
+  "Theology" (1) → Q31194791 Theology: a common word
+  "Vice" (1) → Q219646 Vicente Blasco Ibáñez: a common word
+  "Western" (1) → Q3206 Western Australia: a word of "Western Powers"
+
+Unresolved: 81
+  "Person Sitting" (9): Wikidata has no item of that name
+        c01-p30: …d not, and will not now or ever, deceive the [Person Sitting] in Darkness. He knows that it was an overcha…
+  "Spanish" (5): no candidate fits: Q10859 Spanish Civil War (first dated 1936, after 1901); Q478249 Spanish River (undated and little known (10 sitelinks): a namesake); Q41705771 Spanish Biographical Dictionary (dated 2011, after 1901)
+        c01-p34: … from Manila as soon as he had destroyed the [Spanish] fleet—after putting up a sign on shore guara…
+  "Actual Thing" (4): Wikidata has no item of that name
+        c01-p24: …me Consumption, while inside the bale is the [Actual Thing] that the Customer Sitting in Darkness buys w…
+  "Blessings" (4): no candidate fits: Q126946160 Blessings (dated 2024, after 1901)
+        c01-p21: …ow alarm. They have become suspicious of the [Blessings] of Civilization. More—they have begun to exa…
+  "Catholics" (4): no candidate fits: Q1736306 Catholics (dated 1972, after 1901)
+        c01-p07: …when compared with the amount secured by the [Catholics], who demand, in addition to money, head for …
+  "Master of the Game" (4): no candidate fits: Q1317735 Master of the Game (dated 1982, after 1901); Q139810870 Master of the Game (undated and little known (0 sitelinks): a namesake); Q62596890 Master of the Games (undated and little known (1 sitelinks): a namesake)
+        c01-p33: And by and by comes America, and our [Master of the Game] plays it badly—plays it as Mr. Chamberlain w…
+  "Progress" (4): no candidate fits: Q64698396 Progress (undated and little known (0 sitelinks): a namesake); Q741046 Progress Software (first dated 1981, after 1901)
+        c01-p26: …live and unsmitten. Is this Civilization and [Progress]? Is it something better than we already poss…
+  "Christmas Eve" (3): no candidate fits: Q1996021 Christmas Eve (undated and little known (16 sitelinks): a namesake); Q10424846 Štědrý den (undated and little known (2 sitelinks): a namesake); Q109661446 Christmas Eve (undated and little known (0 sitelinks): a namesake)
+        c01-p01: … with him and pass on.”—New York Tribune, on [Christmas Eve].
+  "Master" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p33: …it was one which was quite unlooked for in a [Master] who was playing it so well in Cuba. In Cuba,…
+  "Blessings-of-Civilization Trust" (2): Wikidata has no item of that name
+        c01-p21: The [Blessings-of-Civilization Trust], wisely and cautiously administered, is a Da…
+  "Export" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p24: … upon that point. This brand is strictly for [Export]—apparently. Apparently. Privately and confid…
+  "Filipinos" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p34: …eign property and life against damage by the [Filipinos], and warning the Powers that interference wi…
+  "Germans" (2): no candidate fits: Q2429732 Germansweek (undated and little known (11 sitelinks): a namesake); Q779169 Germans Abroad (undated and little known (3 sitelinks): a namesake); Q265891 Germansen River (undated and little known (5 sitelinks): a namesake)
+        c01-p09: …ans is not as good as the mailed fist of the [Germans]. If you deal with the Chinese with a soft ha…
+  "ADMINISTRATION WEARY OF PROTRACTED HOSTILITIES" (1): Wikidata has no item of that name
+        c01-p45: “[ADMINISTRATION WEARY OF PROTRACTED HOSTILITIES]!”
+  "American Board" (1): no candidate fits: Q4743203 American Board of Family Medicine (undated and little known (2 sitelinks): a namesake); Q4743204 American Board of Internal Medicine (undated and little known (2 sitelinks): a namesake); Q4743220 American Board of Professional Psychology (undated and little known (2 sitelinks): a namesake)
+        c01-p14: …ent. Subscriptions for it can be sent to the [American Board]; designs for it can be sent to me. Designs m…
+  "American Game" (1): no candidate fits: Q4743877 American Gamelan Institute (first dated 1981, after 1901)
+        c01-p40: …s natural, too; for we were only playing the [American Game] in public—in private it was the European. It…
+  "Boxer" (1): no candidate fits: Q140376035 Boxer (first dated 1935, after 1901)
+        c01-p13: “When a white [Boxer] kills a Pawnee and destroys his property, th…
+  "Broken Chains" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p58: …Sword of the Liberator; Lincoln, the Slave’s [Broken Chains]; the Master, the Chains Repaired.
+  "Catholic Christians" (1): Wikidata has no item of that name
+        c01-p10: …an the Germans, and it is a fact that to-day [Catholic Christians], carrying French flags and armed with modern…
+  "Chains Repaired" (1): Wikidata has no item of that name
+        c01-p58: …, the Slave’s Broken Chains; the Master, the [Chains Repaired].
+  "Chinamen" (1): no candidate fits: Q141886277 Chinamen (undated and little known (0 sitelinks): a namesake); Q21966327 Chinamens Hill (undated and little known (1 sitelinks): a namesake); Q21969371 Chinamens Hill (undated and little known (1 sitelinks): a namesake)
+        c01-p31: …tation; but can we afford it? There are rich [Chinamen], perhaps they could afford it; but this tax …
+  "Christmas" (1): no candidate fits: Q31063 Christmas Island (first dated 1958, after 1901)
+        c01-p01: “[Christmas] will dawn in the United States over a people…
+  "Civilization-tools" (1): Wikidata has no item of that name
+        c01-p19: …er first? Would it not be prudent to get our [Civilization-tools] together, and see how much stock is left on …
+  "Civilized Power" (1): Wikidata has no item of that name
+        c01-p32: … he is saying to himself: “It is yet another [Civilized Power], with its banner of the Prince of Peace in o…
+  "Congressional" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p60: …ortunity before very long to slip out of our [Congressional] contract with Cuba and give her something be…
+  "Cuban" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p40: …e—just as we had helped the Cubans fight for [Cuban] independence—and we allowed them to go on th…
+  "Cubans" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p40: …their worthy cause—just as we had helped the [Cubans] fight for Cuban independence—and we allowed …
+  "Customer Sitting" (1): Wikidata has no item of that name
+        c01-p24: …inside the bale is the Actual Thing that the [Customer Sitting] in Darkness buys with his blood and tears an…
+  "Disseminators of Progress" (1): Wikidata has no item of that name
+        c01-p30: … been expensive to Germany, and to the other [Disseminators of Progress] and the Blessings of Civilization.
+  "During" (1): no candidate fits: Q1272045 Düring (undated and little known (1 sitelinks): a namesake); Q21390705 Hein Johannes During (first dated 1947, after 1901); Q28796959 During the Pose (first dated 1914, after 1901)
+        c01-p52: “[During] the last ten months our losses have been 268…
+  "East Side" (1): no candidate fits: Q3046538 East Side (undated and little known (5 sitelinks): a namesake); Q107000210 East Side (undated and little known (2 sitelinks): a namesake)
+        c01-p03: …me of Politics in some of the most notorious [East Side] districts. They could not be described, even…
+  "Emblem" (1): no candidate fits: Q528741 Emblem (undated and little known (4 sitelinks): a namesake); Q20816085 Emblem (first dated 1989, after 1901); Q50935731 Emblem (first dated 1997, after 1901)
+        c01-p58: …age, in the people’s sight, each bearing the [Emblem] of his service: Washington, the Sword of the…
+  "European Catholics" (1): Wikidata has no item of that name
+        c01-p07: … 680 Catholics were killed, and for this the [European Catholics] here demand 750,000 strings of cash and 680 …
+  "Everywhere" (1): no candidate fits: Q131517199 Everywhere (dated 1999, after 1901)
+        c01-p06: …ting indemnities for damages done by Boxers. [Everywhere] he went he compelled the Chinese to pay. He …
+  "Explanation" (1): no candidate fits: Q5421244 Explanation (undated and little known (1 sitelinks): a namesake)
+        c01-p39: …on Sitting in Darkness, and he will take the [Explanation] down before his mental vision has had time t…
+  "Extending the Blessings" (1): Wikidata has no item of that name
+        c01-p20: [Extending the Blessings] of Civilization to our Brother who Sits in D…
+  "Gentlemen" (1): no candidate fits: Q10503906 Gentlemen (dated 1980, after 1901)
+        c01-p21: …, they furnish this desirable exhibit to the [Gentlemen] who Sit in Darkness:
+  "Glass Beads" (1): no candidate fits: Q113164934 Glass Beads (dated 2015, after 1901)
+        c01-p19: …how much stock is left on hand in the way of [Glass Beads] and Theology, and Maxim Guns and Hymn Books,…
+  "Great Family of Nations" (1): Wikidata has no item of that name
+        c01-p50: …further than to get ourselves admired by the [Great Family of Nations], in which august company our Master of the G…
+  "Home Consumption" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p24: …rns of our Civilization which we reserve for [Home Consumption], while inside the bale is the Actual Thing t…
+  "HONORABLE DEALING" (1): Wikidata has no item of that name
+        c01-v22: …         EQUALITY, CHRISTIANITY,             [HONORABLE DEALING], PROTECTION TO THE WEAK,   MERCY, TEMPERANCE…
+  "Hun-face" (1): Wikidata has no item of that name
+        c01-p31: … make the German face there, as has been our [Hun-face] here, a terror for a thousand years; march t…
+  "Hymn Books" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p19: …Glass Beads and Theology, and Maxim Guns and [Hymn Books], and Trade-Gin and Torches of Progress and E…
+  "Imagine" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p04: “[Imagine], if you can, a section of the city territory…
+  "Japanese" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p17: …It has a strange and impudent sound, but the [Japanese] are but partially civilized as yet. When the…
+  "KITCHENER’S PLAN ADOPTED" (1): Wikidata has no item of that name
+        c01-p48: “[KITCHENER’S PLAN ADOPTED]!”
+  "LAW AND ORDER" (1): no candidate fits: Q105427380 Gobzems' List (first dated 2021, after 1901); Q77848638 Law and Order (undated and little known (0 sitelinks): a namesake)
+        c01-v22: LOVE,                     [LAW AND ORDER], JUSTICE,                  LIBERTY, GENTLENE…
+  "Macallum" (1): no candidate fits: Q22616522 Macallum Lake (undated and little known (1 sitelinks): a namesake)
+        c01-p12: …pirit. The oldest Americans are the Pawnees. [Macallum]’s History says:
+  "Maxim Guns" (1): Wikidata has no item of that name
+        c01-p19: … in the way of Glass Beads and Theology, and [Maxim Guns] and Hymn Books, and Trade-Gin and Torches of…
+  "Mottoes" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p14: … and are entitled to notice in the monument. [Mottoes] may be suggested, if any shall be discovered…
+  "Mumble" (1): no candidate fits: Q1952591 The Mumbles (undated and little known (14 sitelinks): a namesake); Q316179 Moses Malone (first dated 1955, after 1901); Q136750234 Mumble (dated 2002, after 1901)
+        c01-p49: [*”Rebels!” [Mumble] that funny word—don’t let the Person catch i…
+  "NEVER LEFT ONE ALIVE" (1): Wikidata has no item of that name
+        c01-p55: “WE [NEVER LEFT ONE ALIVE]. IF ONE WAS WOUNDED, WE WOULD RUN OUR BAYONE…
+  "New York Tribune of Christmas Eve" (1): Wikidata has no item of that name
+        c01-p17: The following is from the [New York Tribune of Christmas Eve]. It comes from that journal’s Tokio correspo…
+  "November" (1): no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)
+        c01-p44: …following display heads of the dispatches of [November] 18, 1900, it will be well to practice on the…
+  "Object" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p14: …een Reduplications of the Indemnity, and the [Object] for which they were exacted; as Ornaments, t…
+  "ONE WAS WOUNDED" (1): Wikidata has no item of that name
+        c01-p55: “WE NEVER LEFT ONE ALIVE. IF [ONE WAS WOUNDED], WE WOULD RUN OUR BAYONETS THROUGH HIM.”
+  "Persons Sitting" (1): Wikidata has no item of that name
+        c01-p31: …t could not fail to have an evil effect upon [Persons Sitting] in Darkness in China. They would muse upon t…
+  "Philippine Province" (1): Wikidata has no item of that name
+        c01-p61: And as for a flag for the [Philippine Province], it is easily managed. We can have a special…
+  "Premium" (1): no candidate fits: Q239738 Meistriliiga (first dated 1992, after 1901)
+        c01-p04: …y and theft go unpunished—in short where the [Premium] of the most awful forms of Vice is the Profi…
+  "Public Opinion" (1): no candidate fits: Q1768450 Public Opinion (dated 1922, after 1901)
+        c01-p54: … the Philippines to his mother, published in [Public Opinion], of Decorah, Iowa, describing the finish of …
+  "Rebels" (1): no candidate fits: Q3931248 Rebels (dated 2011, after 1901); Q55230165 Rebels (undated and little known (0 sitelinks): a namesake)
+        c01-p49: [*”[Rebels]!” Mumble that funny word—don’t let the Perso…
+  "Scheme" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p19: …ut the property and start a new Civilization [Scheme] on the proceeds?
+  "Seize" (1): no candidate fits: Q117434807 Seize (first dated 2000, after 1901); Q38277327 SEIZE THE DAY (dated 2017, after 1901); Q7447044 Seize the Night (dated 1998, after 1901)
+        c01-p31: … send warships, and send soldiers, and say: ‘[Seize] twelve miles of territory, worth twenty mill…
+  "Shadow" (1): no candidate fits: Q7460439 Shadow (first dated 2001, after 1901); Q138333365 Shadow (first dated 1994, after 1901)
+        c01-p57: …lapped the face of a guest; we have bought a [Shadow] from an enemy that hadn’t it to sell; we hav…
+  "SHOW NO MERCY" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p47: “WILL [SHOW NO MERCY]!”
+  "Sometimes" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p15: …s some imperfectly informed people think me. [Sometimes] an ordained minister sets out to be blasphem…
+  "Spanish Government" (1): no candidate fits: Q2879479 Spanish government employee (undated and little known (1 sitelinks): a namesake)
+        c01-p40: …give them their freedom and displace the bad [Spanish Government]—fooled them, used them until we needed them …
+  "State Legislatures" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p57: …tendom, including our Congress and our fifty [State Legislatures], are members not only of the church, but als…
+  "Subscriptions" (1): no candidate fits: Q106303425 Subscriptions to Loan Act 1847 (undated and little known (0 sitelinks): a namesake); Q56174426 Subscriptions to the Imperial Institute Jubilee Fund (undated and little known (0 sitelinks): a namesake)
+        c01-p14: …owded them. I am arranging for the monument. [Subscriptions] for it can be sent to the American Board; de…
+  "Sword of the Liberator" (1): Wikidata has no item of that name
+        c01-p58: …g the Emblem of his service: Washington, the [Sword of the Liberator]; Lincoln, the Slave’s Broken Chains; the Mas…
+  "TEMPERANCE" (1): no candidate fits: Q116026602 Temperance (undated and little known (0 sitelinks): a namesake); Q22474305 Temperance River (undated and little known (1 sitelinks): a namesake)
+        c01-v22: …LE DEALING, PROTECTION TO THE WEAK,   MERCY, [TEMPERANCE],               EDUCATION,
+  "Thirteen Reduplications of the Indemnity" (1): Wikidata has no item of that name
+        c01-p14: …me. Designs must allegorically set forth the [Thirteen Reduplications of the Indemnity], and the Object for which they were exacted;…
+  "THIRTEEN TIMES" (1): Wikidata has no item of that name
+        c01-p06: …stroyed. He also assessed fines amounting to [THIRTEEN TIMES] the amount of the indemnity. This money will…
+  "TO THE WEAK" (1): Wikidata has no item of that name
+        c01-v22: …Y,             HONORABLE DEALING, PROTECTION [TO THE WEAK],   MERCY, TEMPERANCE,               EDUCATIO…
+  "Torches of Progress" (1): Wikidata has no item of that name
+        c01-p19: …Maxim Guns and Hymn Books, and Trade-Gin and [Torches of Progress] and Enlightenment (patent adjustable ones, g…
+  "Trade-Gin" (1): Wikidata has no item of that name
+        c01-p19: …Theology, and Maxim Guns and Hymn Books, and [Trade-Gin] and Torches of Progress and Enlightenment (p…
+  "WAR AHEAD FOR FILIPINO REBELS" (1): Wikidata has no item of that name
+        c01-p46: “REAL [WAR AHEAD FOR FILIPINO REBELS]!”*
+  "WE WOULD RUN OUR BAYONETS THROUGH HIM" (1): Wikidata has no item of that name
+        c01-p55: …WE NEVER LEFT ONE ALIVE. IF ONE WAS WOUNDED, [WE WOULD RUN OUR BAYONETS THROUGH HIM].”
+  "Weekly" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p29: The long spoon is the bayonet. See Lloyd’s [Weekly], London, of those days. The same number—and …
+  "Wenchiu" (1): Wikidata has no item of that name
+        c01-p07: … taels for each murder of a Catholic. In the [Wenchiu] country, 680 Catholics were killed, and for …
+  "Western Powers" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p18: …ussion. It is now felt as essential that the [Western Powers] take cognizance of the sentiment here, that …

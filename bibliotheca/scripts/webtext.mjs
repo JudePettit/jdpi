@@ -1,0 +1,175 @@
+// The text of a Bibliotheca work that stands whole on one web page, with no Gutenberg file and no scan Wikisource types
+// page by page (step 8d, 18 December 2026: the works of the United States Government and Twain's article). The shelf
+// entry's `web` names the page:
+//   web: { site, url, read, document?, revision?, title? }
+//     site      'frus'        a document of Foreign Relations of the United States at the State Department's Office of
+//                             the Historian (history.state.gov/historicaldocuments/<volume>/<document>);
+//               'nara'        a National Archives "Milestone Documents" page and its transcript (archives.gov);
+//               'wikisource'  a page of English Wikisource with no scan behind it, read at one revision (title, revision)
+//     url       the page as a reader opens it; read, the day it was read; document, the FRUS document's id ("d475")
+// build-book.mjs calls sourceOf, which keeps the page as it came (cache/web-<slug>.html, or .json for Wikisource's
+// wikitext; never committed) and writes the plain text it makes of it to cache/web-<slug>.txt, in the shape the
+// shelf's layouts read: a paragraph a line, a blank line between two; a table's rows as lines, its cells set apart by
+// three spaces (layout.tables 'rows'); a footnote of the document itself a mark "[n]" in the text, numbered through the
+// document, and "[n] …" after the block that cites it (layout.notes 'bracket').
+// What is the document and what is not, site by site:
+//   frus   the document's own words and nothing of the editors': the series' heading for the document, its source note,
+//          its numbered footnotes (the editors'; a footnote of the source text has a sign, *, †, ‡ …, and is kept, less
+//          the editors' "[Footnote in the source text.]" and any words of theirs that follow it inside those brackets
+//          ("[Footnote in the source text. For the text of the address … see …]"); a list in such a note, "1. …", runs
+//          on in it), the page numbers of the printed volume and the editors'
+//          corrections, which the series sets in italic between square brackets ("Feb 3 [13]"), are left out. Other
+//          insertions in square brackets are left to the entry: a received telegram's own ("[apparent omission]") stay,
+//          and the entry's layout `fix` takes out any it finds to be the editors'. Small capitals set in lower case are
+//          the source's capitals ("top secret"); italics become _…_, which the builder drops (text.mjs, normalise).
+//   nara   the transcript the page gives under its heading "Transcript", paragraph by paragraph, and nothing of the page's
+//          own introduction;
+//   wikisource  the page's text without its header, its licence and quality templates and its categories; a line
+//          indented with ":" (a quotation) a paragraph like the others; a table ({| … |}) its rows as lines, as a FRUS
+//          table's are (layout.tables 'rows'); templates as wikisource.mjs reads them.
+// A page whose shape is not the one expected stops the build.
+import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { plain } from './wikisource.mjs';
+
+const UA = { 'User-Agent': 'PRP-Bibliotheca/1.0 (https://jdpi.pages.dev; bibliotheca/scripts/webtext.mjs)' };
+const API = 'https://en.wikisource.org/w/api.php';
+const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', mdash: '—', ndash: '–', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“', hellip: '…', ntilde: 'ñ', eacute: 'é' };
+export const decode = s => s.replace(/&#(\d+);/g, (m, n) => String.fromCodePoint(+n)).replace(/&#x([0-9a-f]+);/gi, (m, n) => String.fromCodePoint(parseInt(n, 16)))
+  .replace(/&([a-z]+);/gi, (m, k) => ENTITIES[k] ?? m);
+const strip = s => decode(s.replace(/<[^>]+>/g, '')).replace(/\s+/g, ' ').trim();
+const paragraphs = s => s.split(/\n\s*\n/).map(x => x.replace(/\s+/g, ' ').trim()).filter(Boolean);
+
+/** A table of the page as lines: each column as wide as its widest cell, three spaces between two. A note's mark in a
+    cell (held as \u0004id\u0005 until it is numbered) is measured as the "[n]" it becomes. */
+function tableLines(html) {
+  const rows = [...html.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/g)].map(r => [...r[1].matchAll(/<t[dh][^>]*>([\s\S]*?)<\/t[dh]>/g)].map(c => strip(c[1])));
+  const size = c => c.replace(/\u0004[^\u0005]+\u0005/g, '[n]').length;
+  const width = rows.reduce((w, r) => r.map((c, i) => Math.max(w[i] || 0, size(c))), []);
+  return rows.filter(r => r.some(Boolean)).map(r => r.map((c, i) => (i < r.length - 1 ? c + ' '.repeat(width[i] - size(c)) : c)).join('   ').trimEnd());
+}
+
+/** The plain text of a FRUS document page (see the header): `id` is the document's ("d475"). Returns { text, left }:
+    left lists what was left out of the editors' (their corrections), for the build's report. */
+export function frusText(html, id) {
+  const a = html.indexOf(`<section class="tei-div tei-div3" id="${id}">`);
+  if (a < 0) throw new Error(`FRUS: the page has no document ${id}`);
+  const b = html.indexOf('<nav class="hsg-frus__pager"', a);
+  let s = html.slice(a, b < 0 ? undefined : b);
+  // The source's own footnotes (a sign, not a number), by their ids; then every list of notes goes.
+  const own = new Map();
+  const left = [];
+  for (const m of s.matchAll(/<li id="([^"]+)" value="([^"]+)">\s*<span class="p-footnote">([\s\S]*?)<\/span>\s*<a class="footnote-backlink"/g)) {
+    if (/^\d+$/.test(m[2])) continue;
+    const body = strip(m[3].replace(/<span class="tei-hi tei-hi1 document_italic">([\s\S]*?)<\/span>/g, '_$1_')
+      .replace(/<dt>([\s\S]*?)<\/dt>\s*<dd>/g, ' $1 '));
+    const mark = body.match(/\s*\[Footnote in the source\s+text\.(\s[^\]]*)?\]$/);
+    if (!mark) throw new Error(`FRUS: the note ${m[1]} (${m[2]}) is not marked as the source text's`);
+    if (mark[1] && !own.has(m[1])) left.push(`[${mark[1].trim()}]`);
+    own.set(m[1], body.slice(0, mark.index));
+  }
+  s = s.replace(/<hr class="footnotes-divider">\s*<ol class="footnotes">[\s\S]*?<\/ol>/g, '');
+  s = s.replace(/<a href="pg\d+"[^>]*>\[Page [^\]]+\]<\/a>/g, ' ')
+    .replace(/<p class="tei-note[^"]*inline">[\s\S]*?<\/p>/g, '')
+    .replace(/<h1 class="tei-head[^"]*">[\s\S]*?<\/h1>/g, '')
+    .replace(/<sup class="footnote-ref"><a id="[^"]*" href="#([^"]+)">([^<]*)<\/a><\/sup>/g, (m, ref, sign) => {
+      if (/^\d+$/.test(sign)) return '';
+      if (!own.has(ref)) throw new Error(`FRUS: the mark ${sign} (${ref}) has no note of the source text`);
+      return `\u0001${ref}\u0002`;
+    })
+    .replace(/\[<span class="tei-hi tei-hi1 document_italic">([^<]*)<\/span>\]/g, (m, x) => { left.push(`[${x}]`); return ''; })
+    .replace(/<span class="tei-hi tei-hi1 document_small-caps">([^<]*)<\/span>/g, (m, x) => (x === x.toLowerCase() ? x.toUpperCase() : x))
+    .replace(/<span class="tei-hi tei-hi1 document_italic">([\s\S]*?)<\/span>/g, '_$1_');
+  const kept = [];
+  s = s.replace(/<table[^>]*>[\s\S]*?<\/table>/g, t => `\n\n\u0003${kept.push(tableLines(t.replace(/\u0001([^\u0002]+)\u0002/g, '\u0004$1\u0005'))) - 1}\u0003\n\n`);
+  s = s.replace(/<dt>([\s\S]*?)<\/dt>\s*<dd>/g, (m, label) => `\n\n${strip(label)} `)
+    .replace(/<span class="tei-dateline/g, '\n\n<span class="tei-dateline')
+    .replace(/<br[^>]*>/g, '\n\n')
+    .replace(/<\/?(p|div|section|dd|dl|ul|ol|li)\b[^>]*>/g, '\n\n');
+  s = decode(s.replace(/<[^>]+>/g, ''));
+  // The notes: a mark [n], numbered through the document, and the note after the block that cites it.
+  const out = [];
+  let k = 0;
+  for (const p of paragraphs(s)) {
+    const held = p.match(/^\u0003(\d+)\u0003$/);
+    const notes = [];
+    const mark = (m, ref) => { notes.push(`[${++k}] ${own.get(ref)}`); return `[${k}]`; };
+    if (held) out.push(kept[+held[1]].map(l => l.replace(/\s*\u0004([^\u0005]+)\u0005/g, (m, ref) => mark(m, ref))).join('\n'));
+    else out.push(p.replace(/\s*\u0001([^\u0002]+)\u0002/g, mark));
+    out.push(...notes);
+  }
+  if (k !== own.size) throw new Error(`FRUS: ${own.size} notes of the source text, ${k} marks found`);
+  return { text: `${out.join('\n\n')}\n`, left };
+}
+
+/** The transcript of a National Archives Milestone Documents page: the paragraphs under its "Transcript" heading. */
+export function naraText(html) {
+  const a = html.indexOf('<a id="transcript" name="transcript"></a>Transcript</h2>');
+  if (a < 0) throw new Error('National Archives: the page has no transcript under its heading "Transcript"');
+  const body = html.slice(a, html.indexOf('</div>', a));
+  const ps = [...body.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/g)].map(m => strip(m[1].replace(/<\/?(em|i)>/g, '_').replace(/<br[^>]*>/g, ' '))).filter(x => x && x !== ' ');
+  if (!ps.length) throw new Error('National Archives: the transcript has no paragraphs');
+  return { text: `${ps.join('\n\n')}\n`, left: [] };
+}
+
+/** A Wikisource page's text (see the header) from its wikitext. */
+export function wikisourcePageText(wikitext) {
+  let s = String(wikitext);
+  // the templates round the text, each a balanced {{…}} (the header runs over lines)
+  const drop = name => {
+    for (let i; (i = s.search(new RegExp(`\\{\\{\\s*${name}\\b`, 'i'))) >= 0;) {
+      let depth = 0, j = i;
+      for (; j < s.length; j++) { if (s.startsWith('{{', j)) { depth++; j++; } else if (s.startsWith('}}', j)) { depth--; j++; if (!depth) break; } }
+      s = s.slice(0, i) + s.slice(j + 1);
+    }
+  };
+  for (const t of ['header', 'TextQuality', 'no scan', 'PD/US', 'PD-old', 'PD-US', 'DEFAULTSORT']) drop(t);
+  // a table: its rows ("|-") of cells ("|…"), held aside until the paragraphs are made
+  const kept = [];
+  s = s.replace(/^:*\{\|[^\n]*\n([\s\S]*?)\n\|\}[^\n]*$/gm, (m, body) => {
+    const rows = [];
+    for (const l of body.split('\n')) { if (/^\|-/.test(l)) rows.push([]); else if (/^\|/.test(l)) (rows.at(-1) || rows[rows.push([]) - 1]).push(decode(plain(l.slice(1))).trim()); }
+    const width = rows.reduce((w, r) => r.map((c, i) => Math.max(w[i] || 0, c.length)), []);
+    kept.push(rows.filter(r => r.length).map(r => r.map((c, i) => (i < r.length - 1 ? c.padEnd(width[i]) : c)).join('   ').trimEnd()).join('\n'));
+    return `\n\n\u0003${kept.length - 1}\u0003\n\n`;
+  });
+  s = s.replace(/\[\[(?:Category|[a-z]{2}):[^\]]*\]\]/g, '').replace(/<\/?dl>/g, '\n\n').replace(/^:+\s*/gm, '\n\n');
+  // (the page writes some characters as HTML entities, "&quot;": they are read before the templates are)
+  const text = paragraphs(decode(plain(decode(s)))).map(p => p.replace(/^\u0003(\d+)\u0003$/, (m, k) => kept[+k])).join('\n\n');
+  if (!text) throw new Error('Wikisource: the page has no text');
+  return { text: `${text}\n`, left: [] };
+}
+
+/** The page as it came, from the cache or the site. */
+async function fetched(web, file, refresh) {
+  if (!refresh && existsSync(file)) return readFileSync(file, 'utf8');
+  if (web.site === 'wikisource') {
+    const body = new URLSearchParams({ action: 'query', prop: 'revisions', revids: String(web.revision), rvprop: 'ids|content', rvslots: 'main', format: 'json', formatversion: '2' });
+    const r = await fetch(API, { method: 'POST', headers: UA, body, signal: AbortSignal.timeout(60000) });
+    if (!r.ok) throw new Error(`Wikisource: HTTP ${r.status}`);
+    const page = (await r.json()).query?.pages?.[0];
+    if (page?.title !== web.title || page.revisions?.[0]?.revid !== web.revision) throw new Error(`Wikisource: revision ${web.revision} is not of "${web.title}"`);
+    const text = page.revisions[0].slots.main.content;
+    writeFileSync(file, JSON.stringify({ title: page.title, revision: web.revision, text }));
+    return readFileSync(file, 'utf8');
+  }
+  const r = await fetch(web.url, { headers: UA, signal: AbortSignal.timeout(60000) });
+  if (!r.ok) throw new Error(`${web.url}: HTTP ${r.status}`);
+  const html = await r.text();
+  writeFileSync(file, html);
+  return html;
+}
+
+export function textOf(web, raw) {
+  if (web.site === 'frus') return frusText(raw, web.document);
+  if (web.site === 'nara') return naraText(raw);
+  if (web.site === 'wikisource') return wikisourcePageText(JSON.parse(raw).text);
+  throw new Error(`web.site "${web.site}" is not one this reader knows (frus, nara, wikisource)`);
+}
+
+export async function sourceOf(entry, file, { refresh = false } = {}) {
+  const raw = await fetched(entry.web, file.replace(/\.txt$/, entry.web.site === 'wikisource' ? '.json' : '.html'), refresh);
+  const { text, left } = textOf(entry.web, raw);
+  if (left.length) console.log(`left out, the editors' corrections in italic between brackets: ${left.join(' ')}`);
+  writeFileSync(file, text);
+  return text;
+}

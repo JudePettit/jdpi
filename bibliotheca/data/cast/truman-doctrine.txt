@@ -1,0 +1,69 @@
+Message to Congress, 12 March 1947 (The Truman Doctrine): the cast — 36 names the lake does not know, seen at least once (Wikidata: 0 requests, 361 answers from the cache)
+  resolved 3 into 3 records: 3 auto (fed to the lake), 0 review (fed once a human flips them); 18 unresolved; 15 skipped by the overrides
+  threshold 0.75; 18 overrides; era 1940–1948, names bound to 1948 (1947 for a name only a note uses)
+
+Auto: fed to the lake: 3
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.81  Q7204      place                    Middle East (2)                                 Middle East — geopolitical region encompassing Egypt and most of Western Asia, including Iran
+  0.77  Q46        place                    Europe (1)                                      Europe — terrestrial continent located in north-western Eurasia
+  0.68  Q477089    organisation 1843–       Greek Parliament (1)                            Hellenic Parliament — legislative body of the Greek Republic
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 0, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+
+Skipped by the overrides: 15
+  "Greek" (8) → Q9129 Greek: an adjective (the Greek Government, the Greek people), not the language
+  "American" (3) → Q32396 American Airlines: an adjective
+  "Since" (2) → Q587626 Sincé: a word opening a sentence
+  "Americans" (1) → Q141817 German Americans: the American people
+  "British" (1) → Q6373 British Museum: an adjective (the British Government)
+  "Confusion" (1) → Q2550138 Confusion: a word opening a sentence
+  "Council" (1) → Q594712 Council on Foreign Relations: a word of a longer name
+  "Discouragement" (1) → Q60323743 Discouragement: a word opening a sentence
+  "East" (1) → Q77 Uruguay: “to the West as well as to the East”, and of “Middle East”, which is tagged whole: not Uruguay
+  "Executive" (1) → Q35525 White House: “the Executive and Legislative branches of the Government”: not the White House
+  "March" (1) → Q2569076 March: the month, in a date
+  "Meanwhile" (1) → Q16386946 Meanwhile: a word opening a sentence
+  "President" (1) → Q34296 Woodrow Wilson: “Mr. President”, the presiding officer of the joint session: an office, not Wilson
+  "Turkish" (1) → Q12560 Ottoman Empire: an adjective (the Turkish Government)
+  "West" (1) → Q134411 West Azerbaijan Province: “to the West as well as to the East”: the points of the compass, not West Azerbaijan
+
+Unresolved: 18
+  "Greek Government" (8): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p04: The United States has received from the [Greek Government] an urgent appeal for financial and economic …
+  "Nevertheless" (2): no candidate fits: Q130281508 Tesseracts Twenty-One (dated 2018, after 1948)
+        c01-p19: …ed. The Government of Greece is not perfect. [Nevertheless] it represents eighty-five per cent of the me…
+  "American Ambassador" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p04: …c Mission now in Greece and reports from the [American Ambassador] in Greece corroborate the statement of the G…
+  "American Economic Mission" (1): Wikidata has no item of that name
+        c01-p04: …mic assistance. Preliminary reports from the [American Economic Mission] now in Greece and reports from the American …
+  "British Government" (1): no candidate fits: Q60347735 British government and administration : studies presented to S. B. Chrimes (undated and little known (0 sitelinks): a namesake)
+        c01-p16: The [British Government], which has been helping Greece, can give no …
+  "Collapse" (1): no candidate fits: Q56017878 Collapse (dated 2018, after 1948)
+        c01-p41: …t victory for which they sacrificed so much. [Collapse] of free institutions and loss of independenc…
+  "Commission" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p11: …articularly along the northern boundaries. A [Commission] appointed by the United Nations security Cou…
+  "Communists" (1): no candidate fits: Q4229942 Communists of Russia (first dated 2012, after 1948); Q19833223 Communists of Catalonia (first dated 2014, after 1948); Q4229941 Communists of Petersburg and the Leningrad Oblast (first dated 2003, after 1948)
+        c01-p11: …vities of several thousand armed men, led by [Communists], who defy the government’s authority at a nu…
+  "Finally" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p46: [Finally], I ask that the Congress provide authority w…
+  "Germans" (1): no candidate fits: Q2429732 Germansweek (undated and little known (11 sitelinks): a namesake); Q779169 Germans Abroad (undated and little known (3 sitelinks): a namesake); Q265891 Germansen River (undated and little known (5 sitelinks): a namesake)
+        c01-p07: …ntered Greece they found that the retreating [Germans] had destroyed virtually all the railways, ro…
+  "Inflation" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p07: …y, and draft animals had almost disappeared. [Inflation] had wiped out practically all savings.
+  "June" (1): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c01-p44: …amount of $400,000,000 for the period ending [June] 30, 1948. In requesting these funds, I have …
+  "Lack" (1): no candidate fits: Q5244227 Lackford (undated and little known (13 sitelinks): a namesake); Q5891952 Hans Walter Lack (first dated 1949, after 1948)
+        c01-p06: Greece is not a rich country. [Lack] of sufficient natural resources has always f…
+  "Legislative" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p47: … Congress. On this subject the Executive and [Legislative] branches of the Government must work togethe…
+  "Livestock" (1): no candidate fits: Q6658737 Livestock (undated and little known (1 sitelinks): a namesake)
+        c01-p07: …ve per cent of the children were tubercular. [Livestock], poultry, and draft animals had almost disap…
+  "Moreover" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p40: [Moreover], the disappearance of Greece as an independe…
+  "Preliminary" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p04: …ppeal for financial and economic assistance. [Preliminary] reports from the American Economic Mission n…
+  "Speaker" (1): no candidate fits: Q203966 Paul Ryan (first dated 1970, after 1948); Q2291295 Speaker for the Dead (dated 1986, after 1948)
+        c01-p01: Mr. President, Mr. [Speaker], Members of the Congress of the United State…

@@ -1,0 +1,83 @@
+Annual Message to Congress, 6 January 1941 (The Four Freedoms): the cast — 48 names the lake does not know, seen at least once (Wikidata: 0 requests, 442 answers from the cache)
+  resolved 15 into 15 records: 15 auto (fed to the lake), 0 review (fed once a human flips them); 16 unresolved; 17 skipped by the overrides
+  threshold 0.75; 38 overrides; era 1789–1941, names bound to 1941 (1941 for a name only a note uses)
+
+Auto: fed to the lake: 15
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.69  Q48        place                    Asia (2)                                        Asia — part of terrestrial continent, mainly in the northeastern quadrant
+  0.57  Q172771    null         1546–       British Navy (2)                                Royal Navy — maritime service branch of the British Armed Forces
+  0.81  Q46        place                    Europe (2)                                      Europe — terrestrial continent located in north-western Eurasia
+  0.78  Q669037    place                    West Indies (2)                                 West Indies — island region in the Caribbean
+  0.77  Q15        place                    Africa (1)                                      Africa — continent
+  0.76  Q828       place                    Americas (1)                                    Americas — North America and South America taken together as a single continent or landmass
+  0.62  Q97        null                     Atlantic (1)                                    Atlantic Ocean — ocean between Europe, Africa and the Americas
+  0.75  Q45256     place                    Australasia (1)                                 Australasia — subregion of Oceania
+  0.70  Q12585     place                    Latin America (1)                               Latin America — region of the Americas where Romance languages are primarily spoken
+  0.46  Q658054    null         1682–1804   Louisiana (1)                                   Louisiana — district of New France
+  0.51  Q84192     person       1832–1867   Maximilian (1)                                  Maximilian I of Mexico — emperor of Mexico (1832-1867)
+  0.63  Q4918      place                    Mediterranean (1)                               Mediterranean Sea — sea between Europe, Africa and Asia
+  0.32  Q154255    null         1938–       Munich (1)                                      Munich agreement — 1938 cession of German-speaking Czechoslovakia to the German Reich
+  0.47  Q98        null                     Pacific (1)                                     Pacific Ocean — ocean between Asia, Australia and the Americas
+  0.55  Q8736      null         1920–       Peace of Versailles (1)                         Treaty of Versailles — most important of the peace treaties of the First World War which ended the
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 4, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "British Navy": 'Q172771', // Royal Navy (in the shelf)
+  "Maximilian": 'Q84192', // Maximilian I of Mexico (in the shelf)
+  "Munich": 'Q154255', // Munich agreement (in the shelf)
+  "Peace of Versailles": 'Q8736', // Treaty of Versailles (in the shelf)
+
+Skipped by the overrides: 17
+  "American" (11) → Q828 Americas: an adjective; “America” is the United States, which the lake has
+  "Americans" (4) → Q141817 German Americans: the American people, not German Americans
+  "God" (3) → Q302 Jesus Christ: “under the guidance of God”, “to worship God in his own way”: not a person of history
+  "Government" (3) → Q7188 government: the Government of the United States (“our Government under the Constitution”), not the idea
+  "Let" (2) → Q211 Latvia: a word opening a sentence
+  "President" (2) → Q34296 Woodrow Wilson: “Mr. President” (the presiding officer of the joint session) and “your President”: an office, not Wilson
+  "Since" (2) → Q587626 Sincé: a word opening a sentence
+  "American Republics" (1) → Q113493338 American Republics Corporation: the republics of the Americas, not a company
+  "Army" (1) → Q9219 United States Military Academy: the Army of the United States (“our Army and Navy”), not West Point
+  "British" (1) → Q6373 British Museum: an adjective (the British fleet)
+  "Chinese" (1) → Q865 Taiwan: “an ancient Chinese wall”: an adjective
+  "Equality" (1) → Q2543809 Equality: “Equality of opportunity for youth and for others”: a word opening a line, not a town
+  "European" (1) → Q46 Europe: an adjective
+  "French" (1) → Q30971 French Polynesia: an adjective (the French foothold)
+  "Jobs" (1) → Q1690972 Jobst Harrich: “Jobs for those who can work”
+  "Navy" (1) → Q559549 United States Naval Academy: the Navy of the United States, not Annapolis
+  "None" (1) → Q9512 None: a word opening a sentence
+
+Unresolved: 16
+  "Members of the Seventy-seventh" (2): Wikidata has no item of that name
+        c01-p01: Mr. President, Mr. Speaker, [Members of the Seventy-seventh] Congress:
+  "Annual Message" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p28: That is why this [Annual Message] to the Congress is unique in our history.
+  "Armed" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p15: [Armed] defense of democratic existence is now being…
+  "Budget Message I" (1): Wikidata has no item of that name
+        c01-p73: …ns the payment of more money in taxes. In my [Budget Message I] shall recommend that a greater portion of th…
+  "Certainly" (1): no candidate fits: Q116631089 Certainly the End of Something or Other, One Would Sort of Have to Think (undated and little known (0 sitelinks): a namesake)
+        c01-p63: [Certainly] this is no time for any of us to stop thinki…
+  "Europe-particularly" (1): Wikidata has no item of that name
+        c01-p24: …n much from the lessons of the past years in [Europe-particularly] the lesson of Norway, whose essential seapor…
+  "Except" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p09: [Except] in the Maximilian interlude in Mexico, no fo…
+  "Executive Branch of the Government" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p29: That is why every member of the [Executive Branch of the Government] and every member of the Congress faces great…
+  "Fortunately" (1): no candidate fits: Q17635420 Fortunately, the Milk (dated 2013, after 1941)
+        c01-p03: …istory have related to our domestic affairs. [Fortunately], only one of these—the four-year War Between…
+  "Just" (1): no candidate fits: Q113441240 Justin Griffiths (undated and little known (0 sitelinks): a namesake)
+        c01-p31: [Just] as our national policy in internal affairs h…
+  "Nearly" (1): no candidate fits: Q119420371 Nearly (first dated 1991, after 1941); Q6984443 Nearly Neptune (dated 1969, after 1941)
+        c01-p50: …, fitting their orders into our own program. [Nearly] all their materiel would, if the time ever c…
+  "Obviously" (1): no candidate fits: Q119426691 Obviously (first dated 1992, after 1941)
+        c01-p23: …te and direct invasion from across the seas. [Obviously], as long as the British Navy retains its pow…
+  "Speaker" (1): no candidate fits: Q203966 Paul Ryan (first dated 1970, after 1941); Q2291295 Speaker for the Dead (dated 1986, after 1941)
+        c01-p01: Mr. President, Mr. [Speaker], Members of the Seventy-seventh Congress:
+  "Taking" (1): no candidate fits: Q54802807 Taking Wing (first dated 2005, after 1941)
+        c01-p51: [Taking] counsel of expert military and naval authori…
+  "Western Hemisphere-many" (1): Wikidata has no item of that name
+        c01-p15: …lation and the resources of the whole of the [Western Hemisphere-many] times over.
+  "Whatever" (1): no candidate fits: Q784197 Whatever (dated 1994, after 1941); Q15111496 Whatever (dated 2010, after 1941)
+        c01-p58: …ncy-almost as serious as war itself—demands. [Whatever] stands in the way of speed and efficiency in…

@@ -3,7 +3,9 @@
 // scan's OCR, checked against the other readings the entry names (cache/<scan id>.txt), or for one Wikisource has (an
 // entry with `wikisource`) from the text wikisource.mjs makes of its pages (cache/ws-<slug>.txt), or for a paper under an
 // open licence (an entry with `paper`, the Papers shelf, 18 December 2026) from its publisher's page or PDF, whose
-// chapters paper.mjs gives directly (cache/pa-<slug>.html or .pdf; no layout):
+// chapters paper.mjs gives directly (cache/pa-<slug>.html or .pdf; no layout), or for a work that stands whole on one web
+// page (an entry with `web`: a document of Foreign Relations of the United States, a National Archives transcript, a
+// Wikisource page with no scan; step 8d, 18 December 2026) from the text webtext.mjs makes of the page (cache/web-<slug>.txt):
 //   1. checks the rights finding (both US and UK must be "pd", and the dates must bear it out; or, for a paper, the
 //      open licence as read, with its attribution: shelf.mjs checkRights, licenceReasons), else stops;
 //   2. downloads the UTF-8 text (kept in scripts/cache/, which is not committed) unless --source gives a local file;
@@ -104,6 +106,7 @@ import { stripBoilerplate, splitChapters, normalise, roman, caseCounts } from '.
 import { bookLake, shelfEntities, buildAliasIndex, tagBook, report, unappliedPlaces } from './tag-terms.mjs';
 import { sourceOf as wikisourceText, wikisourceUrl } from './wikisource.mjs';
 import { fetchPaper, chaptersOf, paperFile } from './paper.mjs';
+import { sourceOf as webText } from './webtext.mjs';
 import { wordCount } from '../../kino/lib/text.js';
 
 const UA = { 'User-Agent': 'PRP-Bibliotheca/1.0 (https://jdpi.pages.dev; bibliotheca/scripts/build-book.mjs)', Accept: 'text/plain' };
@@ -111,7 +114,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 /** The Gutenberg plain-text file (UTF-8) for a shelf entry, from the cache, a local file or gutenberg.org. The file
     is checked for its START marker before it is cached, so a maintenance page or an error body is never kept. */
-export const sourceFile = entry => entry.paper ? paperFile(CACHE, entry) : join(CACHE, entry.scan ? `${entry.scan.id}.txt` : entry.wikisource ? `ws-${entry.slug}.txt` : `pg${entry.gutenberg}.txt`);
+export const sourceFile = entry => entry.paper ? paperFile(CACHE, entry) : join(CACHE, entry.scan ? `${entry.scan.id}.txt` : entry.wikisource ? `ws-${entry.slug}.txt` : entry.web ? `web-${entry.slug}.txt` : `pg${entry.gutenberg}.txt`);
 export async function sourceText(entry, { refresh = false, source = null } = {}) {
   if (source) return readFileSync(resolve(source), 'utf8');
   mkdirSync(CACHE, { recursive: true });
@@ -121,6 +124,7 @@ export async function sourceText(entry, { refresh = false, source = null } = {})
     return readFileSync(cached, 'utf8');
   }
   if (entry.wikisource) return wikisourceText(entry, cached, { refresh }); // made afresh from the pages it keeps
+  if (entry.web) return webText(entry, cached, { refresh }); // made afresh from the page it keeps
   if (!refresh && existsSync(cached)) return readFileSync(cached, 'utf8');
   const url = `https://www.gutenberg.org/cache/epub/${entry.gutenberg}/pg${entry.gutenberg}.txt`;
   for (let attempt = 1; ; attempt++) {
@@ -140,7 +144,7 @@ export async function sourceText(entry, { refresh = false, source = null } = {})
 }
 /** The book's text from its source file: a Gutenberg file without its header, footer and licence (text.mjs), a text
     made from a scan or from Wikisource's pages as it is (it has no boilerplate), line endings "\n". */
-export const bookText = (entry, raw) => (entry.scan || entry.wikisource ? String(raw).replace(/^﻿/, '').replace(/\r\n?/g, '\n') : stripBoilerplate(raw));
+export const bookText = (entry, raw) => (entry.scan || entry.wikisource || entry.web ? String(raw).replace(/^﻿/, '').replace(/\r\n?/g, '\n') : stripBoilerplate(raw));
 
 /* ---------- the layouts text.mjs's splitChapters does not cover ----------
    splitChapters reads a book of one level of chapters set flush left, the Prince's shape. The other books of the shelf
@@ -168,11 +172,16 @@ export const bookText = (entry, raw) => (entry.scan || entry.wikisource ? String
                base: added to the chapters' numbers (100: chapter I is n = 101), when more than one section comes
                before them (Sorel's two introductions are 1 and 2);
                label: what the book calls its divisions, 'Chapter' unless it says otherwise (the Communist Manifesto's
-               four are sections: "Section I")
-     sections  [{ heading, n, title, part, after }]: pieces kept as chapters of their own (an introduction, a preface, a
+               four are sections: "Section I");
+               titles: { number: title }, the chapters' titles in the work's own words from elsewhere in it (the Long
+               Telegram's list of its five parts), where its heading line is a sentence of the text, not a title; with
+               keep: true that heading line stays, the chapter's first paragraph
+     sections  [{ heading, n, title, part, after, keep }]: pieces kept as chapters of their own (an introduction, a preface, a
                memoir) before the first chapter; with part: true one that follows a part's chapters (Smith's appendix to
                Book IV, n = 499: book × 100 + 99), its heading naming the part; with after: true one that follows the
-               last chapter and belongs to no part (Böhm-Bawerk's Conclusion, n = 800, after Book VII)
+               last chapter and belongs to no part (Böhm-Bawerk's Conclusion, n = 800, after Book VII); with keep: true
+               the line that opens it is the text's own, not a heading, and stays its first paragraph (an address's
+               salutation, where the address is the one chapter)
      front     { title, pieces: [{ heading, title }] }: the pieces before chapter 1 of a book numbered once through, which
                share chapter 0 (`title`), each opening with its title as a paragraph of its own; text before the first
                of them (an epigraph) opens chapter 0 too
@@ -440,7 +449,8 @@ export function splitWork(text, layout, stats = { notes: 0, unmarked: [] }) {
       }
       if (C.within && !part) throw new Error(`chapter ${cm[1]} (line ${b.at + 1}) comes before any ${P?.label || 'part'}`);
       let title;
-      if (C.title === 'next') {
+      if (C.titles) title = C.titles[num];
+      else if (C.title === 'next') {
         let t = joined(bl[++k] || { lines: [''] });
         if (C.titleMore?.test(bl[k + 1]?.lines[0] ?? '')) t += ` ${joined(bl[++k])}`;
         title = titleOf(t, C.case);
@@ -451,6 +461,7 @@ export function splitWork(text, layout, stats = { notes: 0, unmarked: [] }) {
       const label = `${C.label || 'Chapter'} ${cm[1].toUpperCase()}`;
       listing = false;
       open({ n, num, heading: part ? `${part.heading}, ${label}` : label, title, ...(part ? { part: { ...part } } : {}) });
+      if (C.keep) ch.ps.push({ kind: 'para', text: normalise(whole) });
       numbered = true;
       continue;
     }
@@ -461,6 +472,7 @@ export function splitWork(text, layout, stats = { notes: 0, unmarked: [] }) {
       listing = false;
       if (s.part) open({ n: s.n, heading: `${part.heading}, ${s.title}`, title: s.title, part: { ...part } });
       else { open({ n: s.n, heading: s.title, title: s.title }); if (s.after) part = null; }
+      if (s.keep) ch.ps.push({ kind: 'para', text: normalise(whole) });
       continue;
     }
     const f = !numbered && layout.front && layout.front.pieces.find(x => x.heading.test(line));
@@ -637,6 +649,7 @@ export function bookRecord(entry, chapters) {
     : entry.scan
     ? { source: 'Internet Archive', id: entry.scan.id, url: `https://archive.org/details/${entry.scan.id}`, published: entry.published, licence: entry.scan.licence }
     : entry.wikisource ? { source: 'Wikisource', id: entry.wikisource.index, url: wikisourceUrl(entry.wikisource), published: entry.published, licence: entry.wikisource.licence }
+    : entry.web ? { source: entry.web.source, id: entry.web.id, url: entry.web.url, published: entry.web.printed ?? entry.published, licence: entry.web.licence }
     : {
       source: 'Project Gutenberg', id, url: `https://www.gutenberg.org/ebooks/${entry.gutenberg}`, published: entry.published,
       licence: `Project Gutenberg eBook #${entry.gutenberg} (${edition ? `${edition}, ` : ''}${entry.published}). `

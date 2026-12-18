@@ -11,7 +11,7 @@ import { readFileSync, statSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { stripBoilerplate, normalise, roman, sentenceCase, splitChapters } from '../bibliotheca/scripts/text.mjs';
 import { buildAliasIndex, tagText, tagBook, newStats, report, firstYear, fold, loadLake, TYPE_RANK, typeRank, choose, placeDecisions, placeSpans } from '../bibliotheca/scripts/tag-terms.mjs';
-import { SHELF, shelfEntry, checkRights, checkEuRights, officialTerms, indexEntry, bookJson, licenceReasons, LICENSED_CHANGES, BOOKS, INDEX, ROOT, MAX_BYTES, CACHE } from '../bibliotheca/scripts/shelf.mjs';
+import { SHELF, shelfEntry, checkRights, checkEuRights, officialTerms, indexEntry, bookJson, licenceReasons, LICENSED_CHANGES, BOOKS, INDEX, ROOT, MAX_BYTES, CACHE, usGovernmentReasons, usGovernmentBasis, US_GOVERNMENT_LAW, EU_GOV_RULE } from '../bibliotheca/scripts/shelf.mjs';
 import { chaptersOf, paperFile } from '../bibliotheca/scripts/paper.mjs';
 import { expandBook, compactBook, isCompact } from '../bibliotheca/lib/terms.js';
 import { servedTranslated } from '../bibliotheca/scripts/translated.mjs';
@@ -373,16 +373,18 @@ test('titleCase: sentence case by the text’s own usage, regnal numbers, an ite
 
 test('shelf: every book is public domain in the US and the UK by its dates, and a wrong finding is refused', () => {
   assert.ok(SHELF.length >= 1);
-  // (a paper under an open licence passes by the other route: the test after this one)
-  for (const e of SHELF.filter(e => !e.rights.licence)) {
+  // (a paper under an open licence, and a work of the United States Government, pass by other routes: the tests after this one)
+  for (const e of SHELF.filter(e => !e.rights.licence && !e.rights.usGovernment)) {
     assert.match(e.slug, /^[a-z0-9-]+$/);
     const chapter = e.layout?.chapter instanceof RegExp ? e.layout.chapter : e.layout?.chapter?.heading;
     // Its source: a Project Gutenberg file, or (for a book Gutenberg lacks) an Internet Archive scan with the
     // transcription its OCR is checked against, the scan's pages and the licence in words (scan-text.mjs); or, where
     // no transcription is free to reuse, a scan read on its own against a second scan (`witness`, no `econlib`); or the
-    // proofread pages of a scan at English Wikisource (`wikisource`: wikisource.mjs).
+    // proofread pages of a scan at English Wikisource (`wikisource`: wikisource.mjs); or a short work standing whole on
+    // one English Wikisource page with no scan, at one revision (`web`, site "wikisource": webtext.mjs; step 8d).
     const reading = e.scan && (e.scan.econlib ? /^https:\/\/www\.econlib\.org\//.test(e.scan.econlib) && Number.isInteger(e.scan.files) : /^[\w.-]+$/.test(e.scan.witness || ''));
-    const source = [Number.isInteger(e.gutenberg), Boolean(e.scan), Boolean(e.wikisource)].filter(Boolean).length === 1
+    const source = [Number.isInteger(e.gutenberg), Boolean(e.scan), Boolean(e.wikisource), Boolean(e.web)].filter(Boolean).length === 1
+      && (!e.web || (e.web.site === 'wikisource' && Number.isInteger(e.web.revision) && /public domain.*CC BY-SA 4\.0/.test(e.web.licence)))
       && (!e.wikisource || (/\.djvu$/.test(e.wikisource.index) && /^\d+(-\d+)?(,\d+(-\d+)?)*$/.test(e.wikisource.pages) && /public domain.*CC BY-SA 4\.0/.test(e.wikisource.licence)))
       && (!e.scan || (/^[\w.-]+$/.test(e.scan.id) && reading && /^\d+-\d+(,\d+-\d+)*$/.test(e.scan.pages) && /public domain/.test(e.scan.licence)));
     // An official act (author.role "parties": the Treaty of Versailles, 17 December 2026) names its makers, the States,
@@ -472,6 +474,68 @@ test('shelf: a paper under an open licence has every field of its licence and at
   assert.throws(() => licenceReasons({ ...paper, rights: { ...paper.rights, attribution: { ...paper.rights.attribution, authors: ['Someone Else'] } } }), /are not the entry’s/);
 });
 
+// ---- The fourth route (content order step 8d, 18 December 2026): a work of the United States Government (shelf.mjs,
+// usGovernmentReasons). Its entry names who made it, in what office and as part of what duties, from a page of the
+// Office of the Historian, the National Archives or a presidential library that says so, with that page's words and
+// the day; its text is the government's own, with no later editor's words. The basis quotes 17 U.S.C. §§ 101 and 105,
+// the comparison of terms (Directive 2006/116/EC, article 7(1); CDPA 1988, s.12(6)) and says plainly that the term
+// abroad being nil is a reading the owner has accepted, not a court's decision. It passes by that route alone.
+test('shelf: a work of the United States Government has the record of its making and the law quoted, and passes by one route only', () => {
+  const works = SHELF.filter(e => e.rights.usGovernment);
+  assert.ok(works.length >= 1, 'the works of 18 December 2026');
+  const L = US_GOVERNMENT_LAW;
+  assert.deepEqual(L.us.map(x => x.cite), ['17 U.S.C. § 105(a)', '17 U.S.C. § 101']);
+  assert.match(L.us[0].words, /^Copyright protection under this title is not available for any work of the United States Government/);
+  assert.match(L.us[1].words, /prepared by an officer or employee of the United States Government as part of that person’s official duties/);
+  assert.match(L.eu.words, /the term of protection granted by the Member States shall expire on the date of expiry of the protection granted in the country of origin of the work/);
+  assert.match(L.uk.words, /the duration of copyright is that to which the work is entitled in the country of origin/);
+  for (const e of works) {
+    const r = e.rights, g = r.usGovernment, at = what => `${e.slug}: ${what}`;
+    // Its text from one page of the government's own (webtext.mjs); its maker a person with a Wikidata item, or a body
+    // of the government (author.role "body": NSC-68's State–Defense Policy Review Group) with none.
+    const body = e.author?.role === 'body';
+    assert.ok(e.title && e.web?.url && /^\d{4}-\d{2}-\d{2}$/.test(e.web.read || '') && (body ? e.author.name && e.author.qid === null : /^Q\d+$/.test(e.author?.qid || ''))
+      && e.layout?.chapter && Number.isInteger(e.work?.published) && e.era?.length === 2, at('is complete'));
+    assert.deepEqual([r.us, r.uk, r.eu], ['pd', 'pd', 'pd'], at('pd in the US, the UK and the EU'));
+    assert.equal(e.translator, null, at('no translator'));
+    assert.ok(!(e.editors || []).length, at('no editor'));
+    for (const k of ['made', 'office', 'duties', 'page', 'words', 'read']) assert.ok(g[k], at(`usGovernment.${k}`));
+    assert.equal(r.basis, usGovernmentBasis(e), at('the basis is made from the record'));
+    assert.ok(r.basis.includes(g.page) && r.basis.includes(g.words), at('the basis names the page and quotes it'));
+    for (const [x, words] of [[L.us[0], 'Copyright protection under this title is not available for any work of the United States Government'],
+      [L.us[1], 'prepared by an officer or employee of the United States Government as part of that person’s official duties'],
+      [L.eu, 'on the date of expiry of the protection granted in the country of origin of the work'],
+      [L.uk, 'the duration of copyright is that to which the work is entitled in the country of origin']]) {
+      assert.ok(x.words.includes(words) && r.basis.includes(words), at(`the basis quotes ${x.cite}`));
+    }
+    assert.match(r.basis, /the United States denies it copyright at home/, at('the US denies it copyright'));
+    assert.match(r.basis, /is a reading of those rules, not a decision of a court/, at('the term abroad is a reading'));
+    assert.match(r.basis, /owner has accepted works of the United States Government on that reading/, at('the owner has accepted it'));
+    assert.match(r.basis, /Copyright and Related Rights Act 2000[\s\S]*rests on the Directive/, at('Ireland: the Act read, the record rests on the Directive'));
+    assert.match(r.basis, /carries no later editor’s words/, at('the government’s text alone'));
+    assert.equal(checkRights(e).length, 3, at('the reasons of the fourth route'));
+    assert.deepEqual(r.euBasis, { rule: EU_GOV_RULE, deaths: [], usGovernment: { ...L.eu }, checked: r.checked }, at('the EU finding is the comparison of terms'));
+  }
+  const gov = works[0], prince = shelfEntry('the-prince'), paper = SHELF.find(e => e.rights.licence), treaty = shelfEntry('treaty-of-versailles');
+  // By two routes: with a licence, with an official act's terms, or with a search for a death.
+  assert.throws(() => checkRights({ ...gov, rights: { ...gov.rights, licence: paper.rights.licence, attribution: paper.rights.attribution } }), /one route, not both/);
+  assert.throws(() => usGovernmentReasons({ ...gov, rights: { ...gov.rights, official: treaty.rights.official } }), /passes by one route/);
+  assert.throws(() => usGovernmentReasons({ ...gov, author: treaty.author }), /passes by one route/);
+  assert.throws(() => usGovernmentReasons({ ...gov, rights: { ...gov.rights, unknown: [{ name: 'X' }] } }), /passes by one route/);
+  assert.throws(() => checkRights({ ...prince, rights: { ...prince.rights, usGovernment: gov.rights.usGovernment } }), /no translator’s or editor’s words/);
+  // By neither: without the record of its making the entry falls to the lives route, which a living author's dates refuse.
+  const { usGovernment, ...bare } = gov.rights;
+  assert.throws(() => checkRights({ ...gov, author: { ...gov.author, died: 2005 }, rights: bare }, 2026), /died in 2005, so the UK term runs to 31 December 2075/);
+  // A record short of a field, from a page that is not the government's, or a basis not made from it, is refused.
+  const withG = g => ({ ...gov, rights: { ...gov.rights, usGovernment: { ...gov.rights.usGovernment, ...g } } });
+  for (const k of ['made', 'office', 'duties', 'words']) assert.throws(() => usGovernmentReasons(withG({ [k]: '' })), new RegExp(`no ${k}`), k);
+  assert.throws(() => usGovernmentReasons(withG({ page: 'https://en.wikisource.org/wiki/The_Long_Telegram' })), /Office of the Historian/);
+  assert.throws(() => usGovernmentReasons(withG({ read: undefined })), /the day it was read/);
+  assert.throws(() => usGovernmentReasons({ ...gov, rights: { ...gov.rights, basis: gov.rights.basis + ' A court has decided it.' } }), /usGovernmentBasis/);
+  assert.throws(() => checkRights({ ...gov, rights: { ...gov.rights, uk: 'unknown' } }), /not pd\/pd; the book is not written/);
+  assert.throws(() => checkRights({ ...gov, rights: { ...gov.rights, euBasis: { ...gov.rights.euBasis, deaths: [{ name: 'X', died: 1990 }] } } }), /comparison of terms/);
+});
+
 // ---- The EU term (S0, 16 November 2026): every book carries rights.eu with its basis. "pd" only when everyone whose
 // words the hosted text carries died more than 70 years before 1 January of this year (Directive 2006/116/EC; Ireland's
 // Act of 2000 the same), each death with the source it was read from; otherwise "unconfirmed", with what is missing.
@@ -479,8 +543,13 @@ test('shelf: a paper under an open licence has every field of its licence and at
 test('shelf: every book has an EU finding, "pd" only when every death is 70 years past and sourced, else "unconfirmed" with what is missing', () => {
   const UNCONFIRMED = { 'karl-marx-and-the-close-of-his-system': 'Alice M. Macdonald', 'natural-value': 'Christian A. Malloch' };
   const year = new Date().getUTCFullYear();
-  // (a paper under an open licence has no term to reckon: its right is the licence)
-  for (const [e, book] of shelfBooks.filter(([e]) => !e.rights.licence)) {
+  // (a paper under an open licence has no term to reckon: its right is the licence; a work of the United States
+  // Government's EU finding is the comparison of terms, checked in the test of the fourth route)
+  for (const [e, book] of shelfBooks.filter(([e]) => e.rights.usGovernment)) {
+    assert.equal(book.rights.eu, 'pd', `${e.slug}: the book file carries the shelf’s EU finding`);
+    assert.deepEqual(book.rights.euBasis, e.rights.euBasis, `${e.slug}: and its basis`);
+  }
+  for (const [e, book] of shelfBooks.filter(([e]) => !e.rights.licence && !e.rights.usGovernment)) {
     const r = e.rights, b = r.euBasis || {}, at = what => `${e.slug}: ${what}`;
     assert.ok(['pd', 'unconfirmed'].includes(r.eu), at(`rights.eu is "pd" or "unconfirmed" (it is ${r.eu})`));
     assert.equal(book.rights.eu, r.eu, at('the book file carries the shelf’s EU finding'));
@@ -595,6 +664,21 @@ const STATED = {
   'influence-of-sea-power-upon-history': { n: range(0, 14), notes: 245, verse: 1, words: [198200, 199200] },
   'treaty-of-versailles': { n: range(0, 15), notes: 0, verse: 48, words: [77700, 78300] },
   'fourteen-points-address': { n: [1], notes: 0, verse: 0, words: [2450, 2550] },
+  // The works of the United States Government (18 December 2026). Kennan's opening (0) and the five parts it lists.
+  'long-telegram': { n: range(0, 5), notes: 0, verse: 0, words: [5250, 5400] },
+  // Roosevelt's annual message of 6 January 1941, one chapter.
+  'four-freedoms': { n: [1], notes: 0, verse: 0, words: [3250, 3350] },
+  // Truman's message of 12 March 1947, one chapter.
+  'truman-doctrine': { n: [1], notes: 0, verse: 0, words: [2150, 2250] },
+  // Marshall's remarks at Harvard of 5 June 1947, as the Department of State released them: one chapter.
+  'marshall-harvard-address': { n: [1], notes: 0, verse: 0, words: [1150, 1230] },
+  // NSC 68's report: its Terms of Reference (0), sections I to IX (1 to 9), Conclusions and Recommendations (10); the
+  // source's own eight footnotes, its four tables of figures.
+  'nsc-68': { n: range(0, 10), notes: 8, verse: 4, words: [25000, 25400] },
+  // Eisenhower's farewell address of 17 January 1961, one chapter.
+  'eisenhower-farewell': { n: [1], notes: 0, verse: 0, words: [1790, 1860] },
+  // the Articles shelf's first text: one chapter, its list of the Blessings of Civilization a table (kind verse)
+  'person-sitting-in-darkness': { n: [1], notes: 0, verse: 1, words: [6350, 6450] },
   // The Papers shelf (18 December 2026): the abstract (0), the sections in order and the references last.
   'in-defence-of-new-wars': { n: range(0, 8), notes: 3, verse: 0, words: [9450, 9650] },
   'regimes-of-the-world': { n: range(0, 10), notes: 17, verse: 4, words: [10300, 10550] },
@@ -652,6 +736,23 @@ test('built: every book on the shelf follows the data contract, with the chapter
       assert.deepEqual([book.edition.source, book.edition.id, book.edition.url], ['Internet Archive', e.scan.id, `https://archive.org/details/${e.scan.id}`], at('edition'));
       if (e.scan.econlib) assert.match(book.edition.licence, /OCR checked word by word against Econlib’s transcription.*public domain/, at('licence'));
       else assert.match(book.edition.licence, new RegExp(`OCR checked word by word against the OCR of a second (?:copy|scan).*archive\\.org/details/${e.scan.witness}.*No transcription is used.*public domain`), at('licence'));
+    } else if (e.web?.site === 'wikisource') {
+      // A short work standing whole on one English Wikisource page with no scan, at one revision (webtext.mjs; step 8d,
+      // 18 December 2026: Twain's article), under the lives route: the page's text in the public domain, Wikisource credited.
+      assert.ok(!e.rights.usGovernment && !e.rights.licence, at('the lives route'));
+      assert.ok(e.web.title && Number.isInteger(e.web.revision), at('the page and its revision'));
+      assert.deepEqual([book.edition.source, book.edition.id, book.edition.url], [e.web.source, e.web.id, e.web.url], at('edition'));
+      assert.deepEqual([e.web.source, e.web.url], ['Wikisource', `https://en.wikisource.org/w/index.php?oldid=${e.web.revision}`], at('edition url'));
+      assert.equal(book.edition.published, e.web.printed ?? e.published, at('the year of the printing'));
+      assert.match(book.edition.licence, /public domain.*CC BY-SA 4\.0/, at('licence'));
+    } else if (e.web) {
+      // A work of the United States Government read on one page of the government's own (webtext.mjs): the Office of
+      // the Historian's Foreign Relations of the United States, or the National Archives' transcript.
+      assert.ok(e.rights.usGovernment, at('a web text is a government’s own'));
+      assert.deepEqual([book.edition.source, book.edition.id, book.edition.url], [e.web.source, e.web.id, e.web.url], at('edition'));
+      assert.match(book.edition.url, /^https:\/\/(history\.state\.gov\/historicaldocuments\/frus\d{4}\w*\/d\d+|www\.archives\.gov\/milestone-documents\/[\w-]+)$/, at('edition url'));
+      assert.equal(book.edition.published, e.web.printed ?? e.published, at('the year of the printing'));
+      assert.match(book.edition.licence, /A work of the United States Government\.$/, at('licence'));
     } else if (e.wikisource) {
       assert.deepEqual([book.edition.source, book.edition.id], ['Wikisource', e.wikisource.index], at('edition'));
       assert.match(book.edition.url, /^https:\/\/en\.wikisource\.org\/wiki\//, at('edition url'));
@@ -753,8 +854,9 @@ test('form: a book file stores each entity once and a term as its place and key;
   assert.equal(MAX_BYTES, 2 * 1024 * 1024);
   const files = readdirSync(BOOKS).filter(f => f.endsWith('.json'));
   // 28, and since 17 December 2026 Mahan's Influence of Sea Power upon History, the Treaty of Versailles and Wilson's
-  // Fourteen Points address; since 18 December 2026 the papers (the Papers shelf), Kaldor's In Defence of New Wars.
-  assert.equal(files.length, 34);
+  // Fourteen Points address; since 18 December 2026 the papers (the Papers shelf), Kaldor's In Defence of New Wars,
+  // and the works of the United States Government (Kennan's Long Telegram, Roosevelt's Four Freedoms, Truman's message, Marshall's Harvard address, NSC 68, Eisenhower's farewell address).
+  assert.equal(files.length, 41);
   for (const f of files) {
     const text = readFileSync(join(BOOKS, f), 'utf8'), raw = JSON.parse(text);
     assert.ok(isCompact(raw), `${f}: the stored form`);
@@ -1604,4 +1706,12 @@ test('built: Smith’s "system of natural liberty" is economic liberalism, one t
     }
   }
   assert.equal(alone, 8);
+});
+
+// The shelf's stamp (18 December 2026): the sidebar of every page reads this small file for the shelf's date, in place of
+// the index of works, which grows with every work. writeIndex writes the two together, so they never disagree.
+test('built: stamp.json carries the index’s time and its count of works, and nothing else', () => {
+  const index = JSON.parse(readFileSync(INDEX, 'utf8')), stamp = JSON.parse(readFileSync(join(ROOT, 'bibliotheca', 'data', 'stamp.json'), 'utf8'));
+  assert.deepEqual(stamp, { generated: index.generated, books: index.books.length });
+  assert.ok(statSync(join(ROOT, 'bibliotheca', 'data', 'stamp.json')).size < 200, 'the stamp stays small');
 });

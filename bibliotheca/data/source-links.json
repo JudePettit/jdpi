@@ -3766,6 +3766,408 @@
    "entry": true
   },
   {
+   "work": "long-telegram",
+   "wq": "Q4162638",
+   "part": null,
+   "subject": {
+    "q": "Q156058",
+    "label": "George F. Kennan",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The telegram is Kennan’s own, sent from Moscow on 22 February 1946 as the Chargé in the Soviet Union in answer to the Department of State’s telegram 284, and signed with his name.",
+   "source": [
+    {
+     "book": "long-telegram",
+     "ch": 0
+    }
+   ],
+   "confidence": "high",
+   "why": "His own telegram, setting out his own reading of the Soviet outlook and what the United States should do.",
+   "judged": "2026-12-18",
+   "entry": true
+  },
+  {
+   "work": "long-telegram",
+   "wq": "Q4162638",
+   "part": null,
+   "subject": {
+    "q": "Q15180",
+    "label": "Soviet Union",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "WIT",
+   "flags": [],
+   "evidence": "The author writes from Moscow as the Chargé there, setting out what he has seen of the Soviet Government’s outlook and policy (Parts 1 to 4); Wikidata dates the Soviet Union from 1922 to 1991, within his life.",
+   "source": [
+    {
+     "book": "long-telegram",
+     "ch": 0
+    },
+    {
+     "book": "long-telegram",
+     "ch": 3
+    },
+    {
+     "wd": "Q156058",
+     "p": "P569"
+    },
+    {
+     "wd": "Q156058",
+     "p": "P570"
+    },
+    {
+     "wd": "Q15180",
+     "p": "P571"
+    },
+    {
+     "wd": "Q15180",
+     "p": "P576"
+    }
+   ],
+   "dates": {
+    "born": [
+     1904,
+     "Q156058",
+     "P569"
+    ],
+    "died": [
+     2005,
+     "Q156058",
+     "P570"
+    ],
+    "start": [
+     1922,
+     "Q15180",
+     "P571"
+    ],
+    "end": [
+     1991,
+     "Q15180",
+     "P576"
+    ],
+    "written": [
+     1946,
+     "shelf"
+    ]
+   },
+   "confidence": "high",
+   "why": "The telegram is about the Soviet Union’s outlook and policy, seen from its capital.",
+   "judged": "2026-12-18",
+   "entry": true
+  },
+  {
+   "work": "long-telegram",
+   "wq": "Q4162638",
+   "part": null,
+   "subject": {
+    "q": "Q6186",
+    "label": "communism",
+    "kind": "idea"
+   },
+   "tag": "secondary",
+   "basis": "OUTSIDE",
+   "flags": [],
+   "evidence": "Part 2 analyses Marxist dogma as the Soviet rulers use it, and Part 4 the Communist Parties abroad, by a diplomat who writes against them and states no belief in the idea.",
+   "source": [
+    {
+     "book": "long-telegram",
+     "ch": 2
+    },
+    {
+     "book": "long-telegram",
+     "ch": 4
+    }
+   ],
+   "confidence": "medium",
+   "why": "Two of its five parts are an analysis of communism as the Soviet Government and the parties abroad hold it.",
+   "judged": "2026-12-18",
+   "entry": true
+  },
+  {
+   "work": "four-freedoms",
+   "wq": "Q646350",
+   "part": null,
+   "subject": {
+    "q": "Q8007",
+    "label": "Franklin Delano Roosevelt",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The message is the President’s own, given by him to the Congress on 6 January 1941 as his constitutional duty to give it information of the state of the Union.",
+   "source": [
+    {
+     "book": "four-freedoms",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own annual message, setting out his policy and the four freedoms.",
+   "judged": "2026-12-18",
+   "entry": true
+  },
+  {
+   "work": "four-freedoms",
+   "wq": "Q646350",
+   "part": null,
+   "subject": {
+    "q": "Q362",
+    "label": "World War II",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "PART",
+   "flags": [],
+   "evidence": "The author, as President, asks the Congress for the arms and the money to supply the nations fighting the aggressors in the war then under way; Wikidata dates the war from 1939 to 1945, within his life.",
+   "source": [
+    {
+     "book": "four-freedoms",
+     "ch": 1
+    },
+    {
+     "wd": "Q8007",
+     "p": "P569"
+    },
+    {
+     "wd": "Q8007",
+     "p": "P570"
+    },
+    {
+     "wd": "Q362",
+     "p": "P580"
+    },
+    {
+     "wd": "Q362",
+     "p": "P582"
+    }
+   ],
+   "dates": {
+    "born": [
+     1882,
+     "Q8007",
+     "P569"
+    ],
+    "died": [
+     1945,
+     "Q8007",
+     "P570"
+    ],
+    "start": [
+     1939,
+     "Q362",
+     "P580"
+    ],
+    "end": [
+     1945,
+     "Q362",
+     "P582"
+    ],
+    "written": [
+     1941,
+     "shelf"
+    ]
+   },
+   "confidence": "medium",
+   "why": "The message is about the war and what the United States should do while it lasts.",
+   "judged": "2026-12-18",
+   "entry": true
+  },
+  {
+   "work": "truman-doctrine",
+   "wq": null,
+   "part": null,
+   "subject": {
+    "q": "Q11613",
+    "label": "Harry S. Truman",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The message is the President’s own, given by him before a joint session of the Congress on 12 March 1947.",
+   "source": [
+    {
+     "book": "truman-doctrine",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own message, setting out the policy he asks the Congress to adopt.",
+   "judged": "2026-12-18",
+   "entry": true
+  },
+  {
+   "work": "truman-doctrine",
+   "wq": null,
+   "part": null,
+   "subject": {
+    "q": "Q188972",
+    "label": "Greek Civil War",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "PART",
+   "flags": [],
+   "evidence": "The author, as President, asks the Congress for aid to the Greek Government against the armed men led by Communists who defy its authority; Wikidata dates the war from 1946 to 1949, within his life.",
+   "source": [
+    {
+     "book": "truman-doctrine",
+     "ch": 1
+    },
+    {
+     "wd": "Q11613",
+     "p": "P569"
+    },
+    {
+     "wd": "Q11613",
+     "p": "P570"
+    },
+    {
+     "wd": "Q188972",
+     "p": "P580"
+    },
+    {
+     "wd": "Q188972",
+     "p": "P582"
+    }
+   ],
+   "dates": {
+    "born": [
+     1884,
+     "Q11613",
+     "P569"
+    ],
+    "died": [
+     1972,
+     "Q11613",
+     "P570"
+    ],
+    "start": [
+     1946,
+     "Q188972",
+     "P580"
+    ],
+    "end": [
+     1949,
+     "Q188972",
+     "P582"
+    ],
+    "written": [
+     1947,
+     "shelf"
+    ]
+   },
+   "confidence": "medium",
+   "why": "The message is about the threat to the Greek state and the aid the United States should give it.",
+   "judged": "2026-12-18",
+   "entry": true
+  },
+  {
+   "work": "marshall-harvard-address",
+   "wq": null,
+   "part": null,
+   "subject": {
+    "q": "Q151414",
+    "label": "George Marshall",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The remarks are the Secretary of State’s own, given by him at Harvard University on 5 June 1947 and released by the Department of State.",
+   "source": [
+    {
+     "book": "marshall-harvard-address",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own address, setting out the offer of help to Europe that took his name.",
+   "judged": "2026-12-18",
+   "entry": true
+  },
+  {
+   "work": "nsc-68",
+   "wq": "Q3367946",
+   "part": null,
+   "subject": {
+    "q": "Q29071",
+    "label": "containment",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "Section VI sets out the policy of containment as the United States’ own and what it requires, and the report’s conclusions develop it, written by officers of the government that held the policy.",
+   "source": [
+    {
+     "book": "nsc-68",
+     "ch": 6
+    },
+    {
+     "book": "nsc-68",
+     "ch": 10
+    }
+   ],
+   "confidence": "medium",
+   "why": "A statement of the policy of containment by the government that held it, and of the means it called for in 1950.",
+   "judged": "2026-12-18",
+   "entry": true
+  },
+  {
+   "work": "eisenhower-farewell",
+   "wq": "Q5349907",
+   "part": null,
+   "subject": {
+    "q": "Q9916",
+    "label": "Dwight D. Eisenhower",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The address is the President’s own, broadcast by him from the White House three days before he left office.",
+   "source": [
+    {
+     "book": "eisenhower-farewell",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own farewell to the nation as President.",
+   "judged": "2026-12-18",
+   "entry": true
+  },
+  {
+   "work": "person-sitting-in-darkness",
+   "wq": "Q17025851",
+   "part": null,
+   "subject": {
+    "q": "Q7245",
+    "label": "Mark Twain",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The article is Twain’s own, printed under his name in the North American Review of February 1901 and signed by him.",
+   "source": [
+    {
+     "book": "person-sitting-in-darkness",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own satire on the wars and the missionary indemnities of 1900.",
+   "judged": "2026-12-18",
+   "entry": true
+  },
+  {
    "work": "in-defence-of-new-wars",
    "wq": "Q21265033",
    "part": null,

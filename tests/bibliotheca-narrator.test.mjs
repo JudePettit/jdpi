@@ -578,7 +578,15 @@ describe('Screens only: pictures and screens in turn', () => {
     // pictures: in Screens only its chapter's own still, or else its front picture, takes the picture's turn
     // (lib/stills.js, stillScene). The books in NO_PICTURES_YET have neither yet: they read with the app's screens alone. STILLS_ONLY is stale once a book gets Kino scenes.
     // (the papers of 18 December 2026 have neither: no Commons file read ties a picture to what they study)
-    const NO_PICTURES_YET = { 'in-defence-of-new-wars': 'a paper with no picture yet', 'regimes-of-the-world': 'a paper with no picture yet', 'global-polycrisis': 'a paper with no picture yet' };
+    const NO_PICTURES_YET = { 'in-defence-of-new-wars': 'a paper with no picture yet', 'regimes-of-the-world': 'a paper with no picture yet', 'global-polycrisis': 'a paper with no picture yet',
+      // (the works of the United States Government of 18 December 2026 that have no picture: bibliotheca-pictures.test.mjs, NO_FRONT_PICTURE_YET)
+      'long-telegram': 'a work of the United States Government with no picture yet', 'four-freedoms': 'a work of the United States Government with no picture yet',
+      'truman-doctrine': 'a work of the United States Government with no picture yet',
+      'marshall-harvard-address': 'a work of the United States Government with no picture yet',
+      'nsc-68': 'a work of the United States Government with no picture yet',
+      'eisenhower-farewell': 'a work of the United States Government with no picture yet',
+      // (the Articles shelf's first text, 18 December 2026: no picture, bibliotheca-pictures.test.mjs, NO_FRONT_PICTURE_YET)
+      'person-sitting-in-darkness': 'an article with no picture yet' };
     for (const slug of Object.keys(NO_PICTURES_YET)) assert.ok(!P.books[slug] && !existsSync(join(ROOT, `bibliotheca/data/pictures/${slug}.json`)), `${slug} now has pictures: take it out of NO_PICTURES_YET`);
     const STILLS_ONLY = { 'diocletian-edict': 'Kino scenes for translated books are not made in step 4', 'suwar-al-kawakib-columbia-ms-or-442': 'Kino scenes for translated books are not made in step 4', 'xunzi-four-chapters': 'Kino scenes for translated books are not made in step 4', 'salt-and-iron-1': 'Kino scenes for translated books are not made in step 4',
       'on-liberty': 'no Kino film has its scenes yet', 'economic-consequences-of-the-peace': 'no Kino film has its scenes yet', 'what-is-property': 'no Kino film has its scenes yet',

@@ -498,7 +498,7 @@ export function licenceReasons(entry) {
   const r = entry.rights || {}, l = r.licence, a = r.attribution, p = entry.paper || {};
   const fail = why => { throw new Error(`${entry.slug}: ${why}`); };
   if (!l || typeof l !== 'object') fail('no licence (rights.licence)');
-  if (['us', 'uk', 'eu'].some(k => k in r)) fail('a work under a licence states no public-domain finding (rights.us, uk or eu): it passes by one route, not both');
+  if (['us', 'uk', 'eu', 'usGovernment'].some(k => k in r)) fail('a work under a licence states no public-domain finding (rights.us, uk, eu or usGovernment): it passes by one route, not both');
   const v = String(l.name || '').match(/^CC BY (\d\.\d)$/)?.[1];
   if (!v || l.version !== v) fail(`the licence "${l.name}" is not CC BY of a version (only CC BY qualifies; its version must be given)`);
   if (l.url !== ccBy(v)) fail(`the licence's address must be ${ccBy(v)}`);
@@ -512,6 +512,99 @@ export function licenceReasons(entry) {
   if (a.title !== entry.title || a.year !== entry.published || a.doi !== `https://doi.org/${p.doi}` || a.licence !== l.url) fail('the attribution’s title, year, DOI and licence must be the entry’s');
   if (!r.basis || !r.checked) fail('the rights finding needs a basis in words and the date it was checked');
   return [`${l.name} (${l.url}), stated on ${l.page}, read ${l.read}`, `credited to ${a.authors.join(', ')}, ${a.citation}, ${a.doi}`];
+}
+/* The fourth route (content order step 8d, 18 December 2026): a work of the United States Government, which an officer or
+   employee of that Government prepared as part of official duties (a President's message to Congress, an ambassador's
+   telegram, a Secretary of State's address as his Department released it, a report of the National Security Council).
+   The United States gives such a work no copyright at home (17 U.S.C. § 105, with § 101's definition). Abroad, the
+   comparison of terms gives a work from outside the Union, by an author who is not a Union national, no longer a term
+   than its country of origin gives it (Directive 2006/116/EC, article 7(1)); the UK's Act has the same rule (CDPA 1988,
+   s.12(6)). That a work with no term at home therefore has none in Ireland, the EU and the UK is a reading of those
+   rules, not a court's decision read for this record; the owner accepted US government works on that reading (his answer of 17
+   November 2026; built in step 8d, 18 December 2026). Each rule below was read on the page named, on the day given, and is quoted in its own words.
+   The entry records who made the work and in what office, from a page that says so (rights.usGovernment: made, office,
+   page, words, read), and its basis is made from the record (usGovernmentBasis). No life measures the term: checkRights
+   takes the entry by this route alone, and refuses it with a licence, an official act's terms or a search for a death
+   (usGovernmentReasons). Only the government's own text is carried: no later editor's words. */
+const GOV_READ = '2026-12-18';
+export const US_GOVERNMENT_LAW = {
+  us: [
+    { cite: '17 U.S.C. § 105(a)', url: 'https://www.law.cornell.edu/uscode/text/17/105', read: GOV_READ,
+      words: 'Copyright protection under this title is not available for any work of the United States Government, but the United States Government '
+        + 'is not precluded from receiving and holding copyrights transferred to it by assignment, bequest, or otherwise.' },
+    { cite: '17 U.S.C. § 101', url: 'https://www.law.cornell.edu/uscode/text/17/101', read: GOV_READ,
+      words: 'A “work of the United States Government” is a work prepared by an officer or employee of the United States Government as part of that '
+        + 'person’s official duties.' },
+  ],
+  // EUR-Lex (eur-lex.europa.eu/eli/dir/2006/116/oj) answered this client with a bot check (HTTP 202, x-amzn-waf-action:
+  // challenge), which was not got round: the article was read in the Directive as adopted, which legislation.gov.uk keeps.
+  eu: { cite: 'Directive 2006/116/EC, article 7(1)', url: 'https://www.legislation.gov.uk/eudr/2006/116/article/7/adopted', read: GOV_READ,
+    words: 'Where the country of origin of a work, within the meaning of the Berne Convention, is a third country, and the author of the work is '
+      + 'not a Community national, the term of protection granted by the Member States shall expire on the date of expiry of the protection '
+      + 'granted in the country of origin of the work, but may not exceed the term laid down in Article 1.',
+    eurLex: 'https://eur-lex.europa.eu/eli/dir/2006/116/oj',
+    note: 'EUR-Lex answered with a bot check, which was not got round; the article was read in the text as adopted, on legislation.gov.uk.' },
+  // Ireland: the Copyright and Related Rights Act 2000 as enacted (irishstatutebook.ie, its whole text searched for
+  // "country of origin", "Berne", "not a national" and its sections 24 to 36 read) has no section found that gives effect
+  // to article 7(1). The Regulations of 1995 did (regulation 10(1)); the Act revoked them, and its First Schedule, Part I,
+  // paragraph 9(1), keeps them for the duration of copyright in works in which copyright subsisted when its Part II began.
+  ireland: { cite: 'European Communities (Term of Protection of Copyright) Regulations, 1995 (S.I. No. 158 of 1995), regulation 10(1)',
+    url: 'https://www.irishstatutebook.ie/eli/1995/si/158/made/en/print', read: GOV_READ,
+    words: 'where the country of origin (within the meaning of Article 5 (4) of the Berne Convention) of a literary, dramatic, musical or artistic '
+      + 'work is a third country and the author of the work is not a national of a Member State of the European Union, the term of protection of '
+      + 'that work shall expire on whichever of the following is the earlier, namely— (a) the date of expiry of the term of protection of that '
+      + 'work under the law of the country of origin of the work, (b) the date of expiry of the term of protection specified in Regulation 3 of '
+      + 'these Regulations.',
+    act: 'https://www.irishstatutebook.ie/eli/2000/act/28/enacted/en/print',
+    note: 'No section of the Copyright and Related Rights Act 2000 as enacted was found that gives effect to article 7(1); the Act revoked the '
+      + 'Regulations of 1995, whose regulation 10(1) did, and keeps them (First Schedule, Part I, paragraph 9(1)) for the duration of copyright in '
+      + 'works in which copyright subsisted when its Part II came into force. This record rests on the Directive.' },
+  uk: { cite: 'Copyright, Designs and Patents Act 1988, s.12(6)', url: 'https://www.legislation.gov.uk/ukpga/1988/48/section/12', read: GOV_READ,
+    words: 'Where the country of origin of the work is not the United Kingdom and the author of the work is not a national of the United Kingdom, '
+      + 'the duration of copyright is that to which the work is entitled in the country of origin, provided that does not exceed the period which '
+      + 'would apply under subsections (2) to (5).' },
+  accepted: 'the owner’s answer of 17 November 2026 that works of the United States Government may be whole texts here; built in content step 8d, 18 December 2026',
+};
+export const EU_GOV_RULE = 'the comparison of terms: a work whose country of origin is outside the Union, by an author who is not a Union national, '
+  + 'has no longer a term than its country of origin gives it (Directive 2006/116/EC, article 7(1)); the United States gives a work of its Government '
+  + 'none (17 U.S.C. § 105)';
+const PRODUCT_NAME = 'Vitruvian Manager';
+const longDay = d => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+/** The basis in words of a work of the United States Government, made from its record and the law above. */
+export function usGovernmentBasis(entry) {
+  const g = entry.rights.usGovernment, L = US_GOVERNMENT_LAW, [s105, s101] = L.us;
+  return `${g.made} prepared this text as ${g.office}, as part of ${g.duties}: ${g.page} says so (“${g.words}”, read ${longDay(g.read)}). `
+    + `It is therefore a work of the United States Government, which ${s101.cite} defines as “${s101.words.replace(/^A “work of the United States Government” is /, '').replace(/\.$/, '')}”, `
+    + `and the United States denies it copyright at home: “Copyright protection under this title is not available for any work of the United States `
+    + `Government” (${s105.cite}). Abroad the comparison of terms applies. In the European Union, Directive 2006/116/EC, article 7(1), ends the term `
+    + `of a work whose country of origin is not a member state, by an author who is not a Union national, “on the date of expiry of the protection `
+    + `granted in the country of origin of the work”. Ireland’s Regulations of 1995 said the same (S.I. No. 158 of 1995, regulation 10(1)); no section `
+    + `of the Copyright and Related Rights Act 2000, which revoked them, was found that does, so for Ireland this record rests on the Directive. In `
+    + `the United Kingdom “the duration of copyright is that to which the work is entitled in the country of origin” (${L.uk.cite}). `
+    + `Whether a work that has no copyright at home therefore has no term in Ireland, the EU and the UK is a reading of those rules, not a decision of `
+    + `a court read for this record; ${PRODUCT_NAME}’s owner has accepted works of the United States Government on that reading. The text is the `
+    + `government’s own, of ${entry.published}, and carries no later editor’s words.`;
+}
+/** The fourth route's reasons, or a throw (see above): the record of who made the work, in what office and on what page,
+    the law as read, the basis made from them, and no other route's marks. */
+export function usGovernmentReasons(entry) {
+  const r = entry.rights || {}, g = r.usGovernment;
+  const fail = why => { throw new Error(`${entry.slug}: ${why}`); };
+  if (!g || typeof g !== 'object') fail('no record of the work’s making (rights.usGovernment)');
+  if (r.licence != null || r.official || r.unknown || entry.author?.role === 'parties') fail('a work of the United States Government passes by one route, not by a licence, an official act’s terms or a search for a death as well');
+  if (entry.translator || (entry.editors || []).length) fail('a work of the United States Government carries no translator’s or editor’s words');
+  if (r.us !== 'pd' || r.uk !== 'pd') fail(`rights are ${r.us || '?'} (US) / ${r.uk || '?'} (UK), not pd/pd; the book is not written`);
+  for (const k of ['made', 'office', 'duties', 'words']) if (!g[k]) fail(`the record of its making has no ${k}`);
+  if (!/^https:\/\/(history\.state\.gov|www\.archives\.gov|[\w-]+\.presidentiallibraries\.us|www\.trumanlibrary\.gov|www\.eisenhowerlibrary\.gov|www\.fdrlibrary\.org)\//.test(g.page || '')) fail('the page that says who made it must be the Office of the Historian’s, the National Archives’ or a presidential library’s');
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(g.read || '')) fail('the record of its making needs the day it was read');
+  if (!Number.isInteger(entry.published)) fail('no year of the text');
+  if (r.basis !== usGovernmentBasis(entry) || !r.checked) fail('the basis must be the one made from the record (usGovernmentBasis), with the day it was checked');
+  const L = US_GOVERNMENT_LAW;
+  return [
+    `${g.made}, ${g.office}, as part of ${g.duties} (${g.page}, read ${g.read})`,
+    `a work of the United States Government: no copyright in the United States (${L.us.map(x => x.cite).join(', ')}, read ${L.us[0].read})`,
+    `the comparison of terms, a reading the owner has accepted: ${L.eu.cite}; ${L.uk.cite}; for Ireland the Directive (${L.ireland.cite}, revoked)`,
+  ];
 }
 export const SHELF = [
   {
@@ -1482,6 +1575,7 @@ export const SHELF = [
     // fifth century, not the Republic of Geneva the lake has under the word (founded 1534, its entry).
     decisions: {
       ...at('Hems', 'Q131301', 'c23-n126'), // held here: volume V's cast feeds the name since 16 December 2026
+      ...at('Corea', null, 'c26-p35'), // held as shipped: NSC-68's cast feeds Korea (Q18097), whose Wikidata aliases bring "Corea", since 18 December 2026
       Rome: 'Q1747689', Germany: null, ...untag('Severus', 'Cyrus', 'David', 'Moses', 'Bentivoglio'),
       ...untag('Lucian', 'Lucianus', 'Boethius', 'Syrianus', 'St. Peter, St. Paul, and St. John Lateran'), ...untag('Chi', 'Geneva'),
       // The second readers of 5 December 2026: the lake's Normans (Q83418) are "a population arising in the medieval Duchy
@@ -2053,6 +2147,7 @@ export const SHELF = [
     // canon list, 25 November 2026: the lake's Geneva is the Republic of 1534 to 1815, its entry). "Plutarch in
     // Pyrrho" is his Life of Pyrrhus, not Pyrrho the sceptic.
     decisions: {
+      ...at('Corea', null, 'c30-p77'), // held as shipped: NSC-68's cast feeds Korea (Q18097), whose Wikidata aliases bring "Corea", since 18 December 2026
       // Cynicism, which What Is Property?’s cast reaches through Diogenes (16 December 2026), given back here.
       Cynic: 'Q485459', Cynics: 'Q485459',
       ...at('Walter Scott', null, 'c34-p77'), // held as it stood: the lake has the novelist since the books of 16 December 2026
@@ -4804,6 +4899,7 @@ export const SHELF = [
     // lake's entry (English Wikipedia, Normans, revision 1385903792), so both are left untagged.
     // "G." is Guizot's and "M." Milman's signature.
     decisions: {
+      ...at('Corea', null, 'c64-p35'), // held as shipped: NSC-68's cast feeds Korea (Q18097), whose Wikidata aliases bring "Corea", since 18 December 2026
       'Abu Ayub': 'Q334813', Abulpharag: 'Q380295', Abydus: 'Q336446', Achaia: 'Q332005', Acre: 'Q126084',
       Addison: 'Q206384', Agamemnon: 'Q128176', Agathias: 'Q233136', Aidin: 'Q717112', Aimoin: 'Q1283657',
       Aix: 'Q1017', Aladin: 'Q61964', Albans: 'Q17645367', Aldus: 'Q213220', Alexias: 'Q177359',
@@ -8651,6 +8747,485 @@ export const SHELF = [
     },
   },
 
+  /* ---------- Works of the United States Government (content order step 8d, 18 December 2026) ----------
+     Six documents of the early Cold War and the war before it, each a work an officer of the United States Government
+     made as part of his duties (the fourth route of the rights rule: US_GOVERNMENT_LAW, usGovernmentReasons above), in
+     the government's own text: the Department of State's file copy as Foreign Relations of the United States prints it
+     (the Office of the Historian's page), or the National Archives' transcript of the document it holds. A speech is the
+     act of whoever delivered it. Nothing of a later editor is carried: FRUS's headings, source notes, numbered footnotes
+     and its editors' corrections in italic brackets are left out (webtext.mjs, frusText), and each entry says what else. */
+  {
+    // Kennan's telegram 511 from Moscow, whole: the five parts its opening lists, and that opening.
+    slug: 'long-telegram',
+    title: 'Telegram from Moscow, 22 February 1946 (The Long Telegram)',
+    author: { name: 'George F. Kennan', qid: 'Q156058', born: 1904, died: 2005 },
+    translator: null,
+    work: { qid: 'Q4162638', written: 1946, published: 1946 },
+    // The years it speaks of in its own words: from Stalin's words "in 1927 to a delegation of American workers" to the
+    // post-war outlook of its day, February 1946.
+    era: [1927, 1946],
+    web: {
+      site: 'frus', document: 'd475', url: 'https://history.state.gov/historicaldocuments/frus1946v06/d475', read: '2026-12-18',
+      source: 'Foreign Relations of the United States', id: '1946, Eastern Europe, The Soviet Union, Volume VI, document 475',
+      // The volume's year of printing, from its page (history.state.gov/historicaldocuments/frus1946v06, read 18 December
+      // 2026: "Publisher: United States Government Printing Office, Washington", "Publication year: 1969").
+      printed: 1969,
+      licence: 'The telegram as the Department of State received it, from the Office of the Historian’s text of Foreign Relations of the United '
+        + 'States. The series’ heading and file number for it, its editors’ two footnotes and their four corrections in italic brackets (“13” for '
+        + 'the date of the Department’s telegram 284, two missing words and the title of Part 5) are left out; the bracketed words of the telegram '
+        + 'as received (“[apparent omission]”, “[by?]”, “[ugliness?]”) stand. A work of the United States Government.',
+    },
+    published: 1946,
+    edition: 'Foreign Relations of the United States, 1946, Volume VI (Washington: United States Government Printing Office, 1969): the Department of State’s copy of the telegram as received',
+    rights: {
+      us: 'pd', uk: 'pd',
+      usGovernment: {
+        made: 'George F. Kennan', office: 'the United States’ Chargé in the Soviet Union', duties: 'his duties, answering the Department of State’s telegram 284',
+        page: 'https://history.state.gov/historicaldocuments/frus1946v06/d475', words: 'The Chargé in the Soviet Union (Kennan) to the Secretary of State', read: '2026-12-18',
+      },
+      checked: '2026-12-18',
+    },
+    // No position: the site's course does not name Kennan or the telegram (fe/learning), and no source read for this
+    // entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // The opening (the telegram's heading lines, its answer to the Department and its list of five parts) is chapter 0,
+    // under the words it opens with; each part is a chapter whose heading line stays as its first paragraph and whose
+    // title is the telegram's own for it in that list. Read word by word against English Wikisource's The Long Telegram,
+    // typed from the Truman Library's copy of the telegram (Index:The Long Telegram.pdf): every part and paragraph is
+    // there; it differs in some 88 small places, the copy received at Moscow's other end ("(One)" for "(1)", "sec" for
+    // "see", "[ugliness?] of picture" for "ugliness of the picture").
+    layout: {
+      front: { title: 'Answer to Dept’s 284', pieces: [] },
+      chapter: {
+        heading: /^_?Part_? (\d):/, numbering: 'arabic', label: 'Part', count: 5, keep: true,
+        titles: { 1: 'Basic features of post-war Soviet outlook', 2: 'Background of this outlook', 3: 'Its projection in practical policy on official level', 4: 'Its projection on unofficial level', 5: 'Practical deductions from standpoint of US policy' },
+      },
+    },
+    // Tagging decisions (see the Prince's for the form; read 18 December 2026). The states are those of February 1946:
+    // Russia is the Soviet Union wherever the telegram means the state of its day, the Russian Empire where Marxism
+    // "blazed for first time in Russia" (c02-p08) and the "Tsardom" its strains once taxed (c05-p05), and no one state
+    // where Russia's whole history is meant ("as Russia came into contact with economically advanced West", c02-p07).
+    // Germany is Nazi Germany where the war's enemy is meant ("elimination of Germany and Japan", "Hitlerite Germany") and
+    // allied-occupied Germany in the present (c03-p10, c03-p11); Japan the Empire; England, in Stalin's words of 1927
+    // and in "Labor Government in England", the United Kingdom; Iran the Pahlavi state of 1946 (the cast's placed
+    // record); Azerbaijan, among the "racial groups within Soviet Union" (c04-p08), the Azerbaijan SSR.
+    decisions: {
+      ...untag(...LIBERTY_IDIOMS),
+      Russia: 'Q15180', ...at('Russia', 'Q34266', 'c02-p08'), ...at('Russia', null, 'c02-p07'), ...at('Tsardom', 'Q34266', 'c05-p05'),
+      'Soviet Government': 'Q15180', Germany: 'Q7318', ...at('Germany', 'Q2415901', 'c03-p10', 'c03-p11'), Japan: 'Q188712', England: 'Q145',
+      Iran: 'Q107258515', ...at('Azerbaijan', 'Q131337', 'c04-p08'),
+      // "North Persian regime" (c04-p09): the words are no name of their own (not Northern Ireland).
+      ...at('North', null, 'c04-p09'),
+      // People and bodies the lake has under longer names: Stalin, Lenin, the telegram's signature, the United Nations
+      // Organization, the Department of State whose telegram 284 it answers, the Communist Party of the Soviet Union
+      // (c05-p05), the Chinese Communists (so spelt in the telegram), the Western world, the Strait of Gibraltar.
+      Stalin: 'Q855', Lenin: 'Q1394', Kennan: 'Q156058', UNO: 'Q1065', Dept: 'Q789915', ...at('Department', 'Q789915', 'c03-p03'),
+      ...at('Communist Party', 'Q79854', 'c05-p05'), 'Chinese Comunists': 'Q17427', ...at('West', 'Q160381', 'c02-p07'),
+      'Gibraltar Strait': 'Q36124',
+      // "this inner core" of the Communist Parties abroad (c04-p03), not the Earth's.
+      'inner core': null,
+    },
+  },
+  {
+    // Franklin D. Roosevelt's annual message to the Congress of 6 January 1941, whole: one address, one chapter.
+    slug: 'four-freedoms',
+    title: 'Annual Message to Congress, 6 January 1941 (The Four Freedoms)',
+    author: { name: 'Franklin D. Roosevelt', qid: 'Q8007', born: 1882, died: 1945 },
+    translator: null,
+    work: { qid: 'Q646350', written: 1941, published: 1941 },
+    // The years it speaks of in its own words: from "the permanent formation of our Government under the Constitution,
+    // in 1789" to the day of the message.
+    era: [1789, 1941],
+    web: {
+      site: 'nara', url: 'https://www.archives.gov/milestone-documents/president-franklin-roosevelts-annual-message-to-congress', read: '2026-12-18',
+      source: 'National Archives', id: 'Milestone Documents: President Franklin Roosevelt’s Annual Message (Four Freedoms) to Congress (1941)',
+      licence: 'The message as the National Archives transcribes it on its Milestone Documents page from the copy in the records of the '
+        + 'United States Senate (SEN 77A-H1, Record Group 46); the page’s own introduction is left out. A work of the United States Government.',
+    },
+    published: 1941,
+    edition: 'The National Archives’ transcript of the message in the records of the United States Senate (SEN 77A-H1, Record Group 46)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // The page's citation and its first words on the speech (read 18 December 2026).
+      usGovernment: {
+        made: 'Franklin D. Roosevelt', office: 'President of the United States', duties: 'his annual message to the Congress on the state of the Union',
+        page: 'https://www.archives.gov/milestone-documents/president-franklin-roosevelts-annual-message-to-congress',
+        words: 'This speech, delivered by President Franklin Roosevelt on January 6, 1941', read: '2026-12-18',
+      },
+      checked: '2026-12-18',
+    },
+    // No position: the site's course names Roosevelt only for the New Deal and places neither him nor the message on the
+    // line from left to right (fe/learning/politics.md), and no source read for this entry does.
+    positionNone: 'applies-none',
+    // The message is one chapter under the National Archives' name for it; its salutation, the transcript's first line,
+    // stays its first paragraph. Read word by word against English Wikisource's text (Franklin Delano Roosevelt's Eighth
+    // State of the Union Address): the same words, but for three dashes.
+    layout: {
+      sections: [{ heading: /^Mr\. President, Mr\. Speaker, Members of the Seventy-seventh Congress:$/, n: 1, title: 'Annual Message to Congress', keep: true }],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+    },
+    // Tagging decisions (see the Prince's for the form; read 18 December 2026). The Congress is the United States', the
+    // Union the United States and the Constitution theirs; the wars and the peace by their whole names ("the Napoleonic
+    // struggles", "the Peace of 1919" in the paragraph that calls it the Peace of Versailles); "this Hemisphere" the
+    // Western. In the Napoleonic struggles (c01-p07) France is the First French Empire and Great Britain the United
+    // Kingdom of that day; the "forty-eight States" (c01-p03) are no one state.
+    decisions: {
+      ...untag(...LIBERTY_IDIOMS),
+      Congress: 'Q11268', Union: 'Q30', ...at('America', 'Q30', 'c01-p16', 'c01-p62'), Constitution: 'Q11698', 'freedom of speech': 'Q22692', 'freedom of religion': 'Q171899', 'War of 1812': 'Q26013', 'Napoleonic struggles': 'Q78994',
+      'Peace of 1919': 'Q8736', 'Peace of Versailles': 'Q8736', Hemisphere: 'Q181982',
+      Munich: 'Q154255', Maximilian: 'Q84192', Mediterranean: 'Q4918', 'British Navy': 'Q172771',
+      ...at('France', 'Q71084', 'c01-p07'), ...at('Great Britain', 'Q174193', 'c01-p07'), ...at('States', null, 'c01-p03#2'),
+    },
+  },
+  {
+    // Harry S. Truman's message to a joint session of the Congress of 12 March 1947, whole: one address, one chapter.
+    slug: 'truman-doctrine',
+    title: 'Message to Congress, 12 March 1947 (The Truman Doctrine)',
+    author: { name: 'Harry S. Truman', qid: 'Q11613', born: 1884, died: 1972 },
+    translator: null,
+    // Wikidata's Truman Doctrine (Q171375) is the policy, not the message: the work has no item of its own.
+    work: { qid: null, written: 1947, published: 1947 },
+    // The years it speaks of in its own words: from Greece's invasion "Since 1940" to the aid it asks for "until June 30,
+    // 1948".
+    era: [1940, 1948],
+    web: {
+      site: 'nara', url: 'https://www.archives.gov/milestone-documents/truman-doctrine', read: '2026-12-18',
+      source: 'National Archives', id: 'Milestone Documents: Truman Doctrine (1947)',
+      licence: 'The message as the National Archives transcribes it on its Milestone Documents page from the copy in the records of the '
+        + 'United States House of Representatives (Document 171, 80th Congress, 1st Session, Record Group 233); the page’s own introduction is '
+        + 'left out. A work of the United States Government.',
+    },
+    published: 1947,
+    edition: 'The National Archives’ transcript of the message in the records of the United States House of Representatives (Document 171, 80th Congress, 1st Session, Record Group 233)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // The page's citation and its first words on the message (read 18 December 2026).
+      usGovernment: {
+        made: 'Harry S. Truman', office: 'President of the United States', duties: 'his message to the Congress asking assistance for Greece and Turkey',
+        page: 'https://www.archives.gov/milestone-documents/truman-doctrine',
+        words: 'On March 12, 1947, President Harry S. Truman presented this address before a joint session of Congress', read: '2026-12-18',
+      },
+      checked: '2026-12-18',
+    },
+    // No position: the site's course does not name Truman or the message (fe/learning), and no source read for this entry
+    // places it on the line from left to right.
+    positionNone: 'applies-none',
+    // The message is one chapter under the National Archives' name for it; its salutation, the transcript's first line,
+    // stays its first paragraph. Read word by word against English Wikisource's Truman Doctrine: the same words, but for
+    // figures and spellings ("85 percent" for "eighty-five per cent") and one word ("this" for "that").
+    layout: {
+      sections: [{ heading: /^Mr\. President, Mr\. Speaker, Members of the Congress of the United States:$/, n: 1, title: 'Message to Congress', keep: true }],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+    },
+    // Tagging decisions (see the Prince's for the form; read 18 December 2026). The states are those of March 1947: Greece
+    // the Kingdom, Bulgaria the People's Republic (from 1946), Yugoslavia the Federal People's Republic, Poland the
+    // People's Republic as Wikidata dates it (from 1947), Rumania the Kingdom (to December 1947); in "the war with Germany
+    // and Japan" Nazi Germany and the Empire. The Congress is the United States'; the Yalta agreement the Yalta
+    // Conference's, by its whole name.
+    decisions: {
+      ...untag(...LIBERTY_IDIOMS),
+      Greece: 'Q209065', Congress: 'Q11268', Bulgaria: 'Q121932', Yugoslavia: 'Q1290149', Poland: 'Q211274', Rumania: 'Q203493',
+      Germany: 'Q7318', Japan: 'Q188712', 'Yalta agreement': 'Q161227',
+      // The idea, by the words the message uses for the system: "totalitarian regimes".
+      'totalitarian regimes': 'Q128135',
+    },
+  },
+  {
+    // George C. Marshall's remarks at Harvard University of 5 June 1947, whole, as the Department of State's press release
+    // of 4 June gave them: one address, one chapter.
+    slug: 'marshall-harvard-address',
+    title: 'Remarks at Harvard University, 5 June 1947 (The Marshall Plan)',
+    author: { name: 'George C. Marshall', qid: 'Q151414', born: 1880, died: 1959 },
+    translator: null,
+    // Wikidata has no item for the address as a work (its Marshall Plan, Q151482, is the programme).
+    work: { qid: null, written: 1947, published: 1947 },
+    // The years it speaks of in its own words, counted from June 1947: "For the past ten years conditions have been highly
+    // abnormal" (from 1937) to "Europe's requirements for the next three or four years" (to 1951).
+    era: [1937, 1951],
+    web: {
+      site: 'frus', document: 'd140', url: 'https://history.state.gov/historicaldocuments/frus1947v03/d140', read: '2026-12-18',
+      source: 'Foreign Relations of the United States', id: '1947, The British Commonwealth; Europe, Volume III, document 140',
+      // The volume's year of printing, from its page (history.state.gov/historicaldocuments/frus1947v03, read 18 December
+      // 2026: "Publisher: United States Government Printing Office, Washington", "Publication year: 1972").
+      printed: 1972,
+      licence: 'The Department of State’s press release of the remarks, from the Office of the Historian’s text of Foreign Relations of the '
+        + 'United States. The series’ heading and file number for it are left out, and two stray characters of that text (“I” and “5”), '
+        + 'which the National Archives’ transcript of the speech does not have, are taken out. A work of the United States Government.',
+    },
+    published: 1947,
+    edition: 'Foreign Relations of the United States, 1947, Volume III (Washington: United States Government Printing Office, 1972): the Department of State’s press release of 4 June 1947',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // The release's own line, under the volume's heading "Press Release Issued by the Department of State, June 4, 1947"
+      // (read 18 December 2026).
+      usGovernment: {
+        made: 'George C. Marshall', office: 'Secretary of State', duties: 'his remarks at Harvard University, which the Department of State gave out as a press release',
+        page: 'https://history.state.gov/historicaldocuments/frus1947v03/d140',
+        words: 'Remarks by the Honorable George C. Marshall, Secretary of State, at Harvard University on June 5, 1947', read: '2026-12-18',
+      },
+      checked: '2026-12-18',
+    },
+    // No position: the site's course does not name Marshall or the address (fe/learning), and no source read for this
+    // entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // The release is one chapter: its date and its line naming the remarks stay its first paragraphs. Read word by word
+    // against the National Archives' transcript of the speech (Milestone Documents: Marshall Plan (1948)): the same words
+    // but for figures, a few words the transcript lacks ("preparation for war and the more feverish", "and of later support
+    // of such a program") and the two stray characters of the Historian's text, "against I any country" and
+    // "desperation and 5 chaos", which the fixes take out. The Marshall Foundation's text, a private body's, is not used.
+    layout: {
+      sections: [{ heading: /^June 4, 1947$/, n: 1, title: 'Remarks at Harvard University', keep: true }],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+      fix: [['directed not against I any country', 'directed not against any country', 1], ['desperation and 5 chaos', 'desperation and chaos', 1]],
+    },
+    // Tagging decisions (see the Prince's for the form; read 18 December 2026). In June 1947 the Germany and Austria a peace
+    // settlement is still to be made with are the occupied countries; "Nazi rule" is Nazi Germany's; America the United
+    // States; the speaker by the name the release gives him (the cast’s placed record; the lake has the name too).
+    decisions: {
+      ...untag(...LIBERTY_IDIOMS),
+      Germany: 'Q2415901', Austria: 'Q596239', 'Nazi rule': 'Q7318', America: 'Q30', 'George C. Marshall': 'Q151414',
+      // “the Honorable”, the style the release’s heading gives him, is no name.
+      ...untag('Honorable'),
+      // The idea, by the release's own words.
+      'division of labor': 'Q207449',
+    },
+  },
+  {
+    // NSC 68, the report of the Secretaries of State and Defense to the President of 7 April 1950, which the National
+    // Security Council's Executive Secretary sent round as NSC 68 on 14 April: the report whole, its Terms of Reference,
+    // its nine sections of Analysis and its Conclusions and Recommendations.
+    slug: 'nsc-68',
+    title: 'NSC 68: United States Objectives and Programs for National Security',
+    // Its makers, a body of the government with no Wikidata item: the Office of the Historian's note to the record of its
+    // meeting of 27 February 1950 (FRUS 1950, vol. I, document 64, note 1) says the group was "organized to draft the
+    // study requested by President Truman in his directive of January 31"; its Milestones page (NSC-68, 1950) says the
+    // report was completed by the Department of State's Policy Planning Staff on 7 April 1950 and "was not declassified
+    // until 1975" (both read 18 December 2026).
+    author: { name: 'The State–Defense Policy Review Group', qid: null, born: null, died: null, role: 'body' },
+    translator: null,
+    work: { qid: 'Q3367946', written: 1950, published: 1950 },
+    // The years it speaks of in its own words: "Within the past thirty-five years the world has experienced two global
+    // wars" (from 1915) to "not be able to oppose even by 1960 the Soviet armed forces" (1960).
+    era: [1915, 1960],
+    web: {
+      site: 'frus', document: 'd85', url: 'https://history.state.gov/historicaldocuments/frus1950v01/d85', read: '2026-12-18',
+      source: 'Foreign Relations of the United States', id: '1950, National Security Affairs; Foreign Economic Policy, Volume I, document 85',
+      // The volume's year of printing, from its page (history.state.gov/historicaldocuments/frus1950v01, read 18 December
+      // 2026: "Publisher: United States Government Printing Office, Washington", "Publication year: 1977").
+      printed: 1977,
+      licence: 'The report as the Office of the Historian gives it in Foreign Relations of the United States. Left out: the series’ headings, '
+        + 'source note, numbered footnotes and corrections in square brackets; the Executive Secretary’s covering note and the President’s letter '
+        + 'printed before the report, which are not the report’s makers’ words; and the report’s table of contents, whose page numbers are those '
+        + 'of the typescript. A work of the United States Government.',
+    },
+    published: 1950,
+    edition: 'Foreign Relations of the United States, 1950, Volume I (Washington: United States Government Printing Office, 1977): the report as enclosed in NSC 68 of 14 April 1950',
+    rights: {
+      us: 'pd', uk: 'pd',
+      usGovernment: {
+        made: 'The State–Defense Policy Review Group', office: 'a working group of officers of the Department of State and the Department of Defense',
+        duties: 'the study President Truman asked of the Secretaries of State and Defense in his directive of 31 January 1950',
+        page: 'https://history.state.gov/historicaldocuments/frus1950v01/d64',
+        words: 'The State–Defense Policy Review Group, organized to draft the study requested by President Truman in his directive of January 31 (p. 141), first met on February 8',
+        read: '2026-12-18',
+      },
+      checked: '2026-12-18',
+    },
+    // No position: the site's course does not name NSC 68 (fe/learning), and no source read for this entry places it on
+    // the line from left to right.
+    positionNone: 'applies-none',
+    // The report from its date line: its Terms of Reference a chapter 0, its sections I to IX chapters 1 to 9 under the
+    // report's own numbers (its heading "Analysis" over them goes, as the chapters carry them), its Conclusions and
+    // Recommendations chapter 10. The source's own footnotes (*, †, ‡, §, ║) are notes; its tables of figures rows. The
+    // Historian's correction "[prevent]" after the source's "present" (in section VIII) is an editor's, and goes: the
+    // source's word stays. The bracketed "[Washington,]" before the report's date is the editors', and goes too.
+    layout: {
+      start: /^\[Enclosure 2\]$/,
+      skip: [{ from: /^Contents$/, to: /^Terms of Reference$/ }],
+      fix: [['[Washington,] April 7, 1950.', 'April 7, 1950.', 1]],
+      drop: [/^\[Enclosure 2\]$/, /^Terms of Reference$/, /^Analysis$/],
+      sections: [
+        { heading: /^TOP SECRET$/, n: 0, title: 'Terms of Reference', keep: true },
+        { heading: /^Conclusions and Recommendations$/, n: 10, title: 'Conclusions and Recommendations', after: true },
+      ],
+      // The sections' headings, in capitals in the source, set in sentence case here, as the builder sets others; given
+      // in full, as its rule would make "U.S." "U.s." and read the full stop after it as a sentence's end.
+      chapter: {
+        heading: /^([IVX]+)\. (.+)$/, count: 9, label: 'Section',
+        titles: {
+          1: 'Background of the present crisis', 2: 'Fundamental purpose of the United States', 3: 'Fundamental design of the Kremlin',
+          4: 'The underlying conflict in the realm of ideas and values between the U.S. purpose and the Kremlin design',
+          5: 'Soviet intentions and capabilities', 6: 'U.S. intentions and capabilities—actual and potential', 7: 'Present risks',
+          8: 'Atomic armaments', 9: 'Possible courses of action',
+        },
+      },
+      notes: 'bracket',
+      tables: 'rows',
+    },
+    // Tagging decisions (see the Prince's for the form; read 18 December 2026). The states are those of April 1950:
+    // Austria the occupied country, Greece the Kingdom, Iran the Imperial State, Yugoslavia the Federal People's Republic;
+    // "Russia" the Soviet state ("the government in power in Russia"); in "the defeat of Germany and Japan" Nazi Germany
+    // and the Empire, "Western Germany" West Germany. Elsewhere "Germany" (the peace treaty still to be made, "the
+    // situation in Germany") is the divided, occupied country, which the lake has no item of in 1950 (its allied-occupied
+    // Germany, Q2415901, ends in 1949; Q183 is the present-day state), so it is left untagged; so are France, whose Fourth
+    // Republic the lake has no entry for (Q142 is the present-day state), and India, the Republic of January 1950, which
+    // Wikidata gives only as the present-day state (Q668), which the Books shelf keeps out. "This Republic" is the United States; "the
+    // Congress" the United States' but for "a Party Congress", the Soviet party's, which has no one item. The Charter,
+    // the Bolshevik party, the United Nations' atomic energy commission and the North American continent by their whole
+    // names; "nucleus" and "paper" common words.
+    decisions: {
+      ...untag(...LIBERTY_IDIOMS),
+      Austria: 'Q596239', Greece: 'Q209065', Iran: 'Q107258515', Yugoslavia: 'Q1290149', Russia: 'Q15180', Republic: 'Q30',
+      Germany: null, France: null, India: null,
+      ...at('Germany', 'Q7318', 'c01-p02'), ...at('Japan', 'Q188712', 'c01-p02'), 'Western Germany': 'Q713750',
+      Congress: 'Q11268', ...at('Congress', null, 'c04-p07'), 'Soviet Government': 'Q15180',
+      'United Nations’ Charter': 'Q171328', 'U.N. Charter': 'Q171328', 'Bolshevik party': 'Q79854',
+      'United Nations Atomic Energy Commission': 'Q677422', 'North American continent': 'Q49',
+      nucleus: null, paper: null,
+      // "Western" alone an adjective (the Western Powers, Western orientation): the Western world is tagged as "the West".
+      Western: null,
+      // The report's own names for bodies, places and people the lake has under longer ones (the cast's book-only names):
+      // the United States' services, commission, bank and Constitution; Alaska the Territory of 1950; the Iberian and the
+      // Scandinavian peninsulas; the Soviet Zone of Germany by its whole name; Acheson, Lilienthal and Vyshinski.
+      Alaska: 'Q1811372', 'Atomic Energy Commission': 'Q939090', Constitution: 'Q11698', 'Point IV': 'Q1073779', 'Point IV Program': 'Q1073779',
+      'Scandinavian Peninsulas': 'Q73169', Acheson: 'Q214758', 'Air Force': 'Q11223', Army: 'Q9212', 'Export-Import Bank': 'Q1384697',
+      Iberian: 'Q12837', ITO: 'Q922554', Lilienthal: 'Q5233191', Navy: 'Q11220', 'Reciprocal Trade Agreements': 'Q7302459',
+      'Soviet Zone of Germany': 'Q55300', Vyshinski: 'Q155860', 'Communist Party': 'Q79854', 'International Bank': 'Q191384',
+      // "the Communist Party and the secret police" are the Soviet Union's (c05-p09); "the International Bank" beside the
+      // Monetary Fund is the International Bank for Reconstruction and Development (c06-p52). The title "Economic Survey
+      // of Europe, 1948" (the United Nations' Economic Commission for Europe's; no item) and "Invasions" opening a list
+      // item are no names.
+      ...untag('Economic Survey of Europe', 'Invasions'),
+      // The report's initials without their last full stop, as a term ends on a letter (tag-terms.mjs, longest): the
+      // lake's own "U.S.S.R.", "U.S." and "U.N." end off a word.
+      'U.S.S.R': 'Q15180', 'U.S': 'Q30', 'U.N': 'Q1065',
+      // “a market for free trade in ideas” (Section IV): a figure of speech, not the trade policy Q200435.
+      'free trade': null,
+    },
+  },
+  {
+    // Dwight D. Eisenhower's farewell address, broadcast on 17 January 1961, whole: one address, one chapter.
+    slug: 'eisenhower-farewell',
+    title: 'Farewell Address, 17 January 1961',
+    author: { name: 'Dwight D. Eisenhower', qid: 'Q9916', born: 1890, died: 1969 },
+    translator: null,
+    work: { qid: 'Q5349907', written: 1961, published: 1961 },
+    // The years it speaks of in its own words: "after half a century in the service of our country" (from 1911) to the
+    // day "Three days from now" when he lays down the office (1961).
+    era: [1911, 1961],
+    web: {
+      site: 'nara', url: 'https://www.archives.gov/milestone-documents/president-dwight-d-eisenhowers-farewell-address', read: '2026-12-18',
+      source: 'National Archives', id: 'Milestone Documents: President Dwight D. Eisenhower’s Farewell Address (1961)',
+      licence: 'The address as the National Archives transcribes it on its Milestone Documents page from the copy in the Eisenhower Library '
+        + '(Final TV Talk 1/17/61 (1), Box 38, Speech Series, Papers of Dwight D. Eisenhower as President, 1953–61); the page’s own introduction '
+        + 'is left out. A work of the United States Government.',
+    },
+    published: 1961,
+    edition: 'The National Archives’ transcript of the address from the Eisenhower Library (Final TV Talk 1/17/61 (1), Box 38, Speech Series, Papers of Dwight D. Eisenhower as President, 1953–61)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // The page's own words on the address (read 18 December 2026).
+      usGovernment: {
+        made: 'Dwight D. Eisenhower', office: 'President of the United States', duties: 'his farewell address to the American people, broadcast from the White House',
+        page: 'https://www.archives.gov/milestone-documents/president-dwight-d-eisenhowers-farewell-address',
+        words: 'on January 17, 1961, President Dwight Eisenhower delivered his political farewell to the American people on national television from the Oval Office of the White House',
+        read: '2026-12-18',
+      },
+      checked: '2026-12-18',
+    },
+    // No position: the site's course does not name Eisenhower or the address (fe/learning), and no source read for this
+    // entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // The address is one chapter; its salutation, the transcript's first line, stays its first paragraph. The rows of
+    // asterisks the transcript sets between its parts go, as the shelf drops such rows in other books.
+    layout: {
+      sections: [{ heading: /^My fellow Americans:$/, n: 1, title: 'Farewell Address', keep: true }],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+      drop: [/^\*+$/],
+    },
+    // Tagging decisions (see the Prince's for the form; read 18 December 2026): the Congress is the United States', and
+    // America the United States; "Korea" in "the fighting men of World War II or Korea" is the Korean War.
+    decisions: {
+      ...untag(...LIBERTY_IDIOMS),
+      Congress: 'Q11268', America: 'Q30', Korea: 'Q8663',
+    },
+  },
+  {
+    // Mark Twain's article in the North American Review of February 1901, whole: one article, one chapter, on the
+    // Articles shelf (Augmented Articles, marks.js), its first text. English Wikisource has it on one page with no scan,
+    // naming the printing; webtext.mjs reads the page at one revision.
+    slug: 'person-sitting-in-darkness',
+    title: 'To the Person Sitting in Darkness',
+    shelf: 'articles',
+    author: { name: 'Mark Twain', qid: 'Q7245', born: 1835, died: 1910 },
+    translator: null,
+    work: { qid: 'Q17025851', written: 1901, published: 1901 },
+    // The years it speaks of in its own words: from the day "Dewey destroyed the Spanish fleet" at Manila (the Battle of
+    // Manila Bay, 1 May 1898: Wikidata Q528550, read 18 December 2026) to "the new century" it asks the country not to
+    // commit to the game (1901), by way of "the dispatches of November 18, 1900".
+    era: [1898, 1901],
+    web: {
+      site: 'wikisource', title: 'To the Person Sitting in Darkness', revision: 16278252,
+      url: 'https://en.wikisource.org/w/index.php?oldid=16278252', read: '2026-12-18',
+      source: 'Wikisource', id: 'To the Person Sitting in Darkness',
+      licence: 'English Wikisource, To the Person Sitting in Darkness (revision 16278252), a text with no scan that names its printing, the '
+        + 'North American Review of February 1901, and was read here against that printing. The article is in the public domain; Wikisource '
+        + 'and its contributors, whose own additions are under CC BY-SA 4.0, are credited for the typing. The page’s header, its notes and its '
+        + 'links have been removed.',
+    },
+    published: 1901,
+    edition: 'The North American Review, vol. 172, no. 531 (February 1901), pp. 161–176, as typed by English Wikisource',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Mark Twain (Samuel Langhorne Clemens) died on 21 April 1910 (Wikidata Q7245, date of death, read 18 December 2026), so the '
+        + 'term in Ireland and the UK (life plus 70 years: Copyright and Related Rights Act 2000, s.24; CDPA s.12) ended on 31 December '
+        + '1980. The article was published in the North American Review in February 1901, and every work published before 1931 is in the '
+        + 'public domain in the United States. The newspaper passages it quotes, as it prints them, were published in 1900 or before, and '
+        + 'their writers are not named; a work of unknown authorship is protected for 70 years from its publication (Directive 2006/116/EC, '
+        + 'article 1(3); CDPA s.12(3)), so no term of theirs runs today either.',
+      checked: '2026-12-18',
+    },
+    // No position: the site's course does not name Twain or the article (fe/learning), and no source read for this entry
+    // places it on the line from left to right.
+    positionNone: 'applies-none',
+    // The article is one chapter under its title; it opens with the passages it quotes from the New York Tribune and The
+    // Sun, which stay its first paragraphs, and ends with its signature. The list of the Blessings of Civilization, a
+    // table of two columns on the page, is kept as its six rows (layout.tables). Read word by word against the printing the page names (the
+    // OCR of the North American Review, vol. 172, at the Internet Archive, northamericanrev1721webs, pp. 161–176) and
+    // against the Anti-Imperialist League's pamphlet reprint (Project Gutenberg #62636): the page's words are the
+    // Review's but for two, each a slip of the typing put back to the Review's (its "judgment"; its footnote's
+    // "word—don't"). The pamphlet's own differences ("rivers", "Spaniards", "column-contains" and three others) are not
+    // the Review's and are not taken.
+    layout: {
+      fix: [['in my judgement,', 'in my judgment,'], ['funny word--Don\'t let', 'funny word--don\'t let']],
+      sections: [{ heading: /^"Christmas will dawn in the United States over a people full of hope/, n: 1, title: 'To the Person Sitting in Darkness', keep: true }],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+      tables: true,
+    },
+    // Tagging decisions (see the Prince's for the form; read 18 December 2026). The article is of the winter of 1900–1901:
+    // the states are those of that day, England (as the article calls Britain) the United Kingdom of Great Britain and
+    // Ireland, Germany the German Empire, Russia the Russian Empire, France the Third Republic, Japan the Empire of Japan
+    // and China the Qing state; America, the Congress and "the Great Republic" (c01-p31) the United States'. Washington is
+    // George Washington ("their Washington—Aguinaldo"), General MacArthur Arthur MacArthur Jr. (not his son), and
+    // Civilization the idea Twain mocks. "South Africa" is the region of the war, which the Master Index has no entry for
+    // (it has the modern state only); the Philippines ("the Archipelago") have no item of the time in Wikidata (Q928 is
+    // the state of 1946; in 1899–1901 the First Philippine Republic and the United States contested the islands), so
+    // neither name is linked; "the Trinity of our national gods" and the "Torches of Progress and Enlightenment" are
+    // figures.
+    decisions: {
+      ...untag(...LIBERTY_IDIOMS),
+      England: 'Q174193', Germany: 'Q43287', Russia: 'Q34266', France: 'Q70802', Japan: 'Q188712', China: 'Q8733', America: 'Q30',
+      Congress: 'Q11268', Republic: 'Q30', Washington: 'Q23', Civilization: 'Q8432', 'South Africa': null, African: null, Trinity: null,
+      Enlightenment: null, Philippines: null,
+      // The article's own names for people and things the lake has under longer ones (the cast's book-only names).
+      Chamberlain: 'Q315999', Ament: 'Q8018218', 'Reverend Ament': 'Q8018218', Kaiser: 'Q2677', Emperor: 'Q2677',
+      Aguinaldo: 'Q188939', Dewey: 'Q467093', Kitchener: 'Q216129', 'New York': 'Q60', 'American Board of Foreign Missions': 'Q463587',
+      CHRISTIANITY: 'Q5043', EQUALITY: 'Q773009', 'Civil Commission': 'Q2387608', Croker: 'Q7324972', Czar: 'Q40787', 'French Government': 'Q70802',
+      'General MacArthur': 'Q710526', Lincoln: 'Q91', Magersfontein: 'Q1388058', McKinley: 'Q35041', Methuen: 'Q336745',
+      'Province of Chili': 'Q2604022', Treaty: 'Q847137', Venice: 'Q4948',
+    },
+  },
+
   /* ---------- Augmented Papers (content order step 8c, 18 December 2026) ----------
      Recent papers carried under the open licence their publishers state, not books out of copyright: each is on the
      Papers shelf (marks.js SHELVES, the owner's three modules of 17 November 2026), its text the published version from
@@ -8969,6 +9544,8 @@ const DEATH_SOURCES = {
   // The books of 17 December 2026.
   'Alfred Thayer Mahan': `${wdLater('Q142988', 1914, '17 December 2026')}; Wikisource, Author:Alfred Thayer Mahan, gives the same year, read the same day`,
   'Woodrow Wilson': `${wdLater('Q34296', 1924, '17 December 2026')}; Wikisource, Author:Thomas Woodrow Wilson, gives the same year, read the same day`,
+  // Step 8d (18 December 2026): the Articles shelf's first text.
+  'Mark Twain': `${wdLater('Q7245', 1910, '18 December 2026')} (21 April 1910); Wikisource, Author:Samuel Langhorne Clemens, lists the article (1901), read the same day`,
 };
 // What is missing for an "unconfirmed" book, beyond the bare fact that a death year was not found.
 const EU_MISSING = {
@@ -9000,6 +9577,8 @@ export function officialTerms(entry, year = new Date().getUTCFullYear()) {
 }
 /** The EU finding for a shelf entry, as of `year`: { eu, euBasis }. */
 export function euFinding(entry, year = Number(EU_CHECKED.slice(0, 4))) {
+  // a work of the United States Government: no life measures it; the comparison of terms, on the reading the owner accepted
+  if (entry.rights.usGovernment) return { eu: 'pd', euBasis: { rule: EU_GOV_RULE, deaths: [], usGovernment: { ...US_GOVERNMENT_LAW.eu }, checked: entry.rights.checked } };
   const all = people(entry);
   const deaths = all.filter(p => Number.isFinite(p.died)).map(p => ({ name: p.name, role: p.role, died: p.died, source: DEATH_SOURCES[p.name] || '' }));
   const missing = all.filter(p => !Number.isFinite(p.died)).map(p => EU_MISSING[p.name] || `${p.name} (${p.role}): death year not found.`);
@@ -9008,6 +9587,7 @@ export function euFinding(entry, year = Number(EU_CHECKED.slice(0, 4))) {
   return { eu: clear ? 'pd' : 'unconfirmed', euBasis: { rule: EU_RULE, deaths, ...(official ? { official } : {}), ...(missing.length ? { missing } : {}), checked: entry.rights.checked > EU_CHECKED ? entry.rights.checked : EU_CHECKED } };
 }
 // (a work under an open licence has no term to reckon: its right is the licence, licenceReasons)
+for (const e of SHELF) if (e.rights.usGovernment) e.rights.basis = usGovernmentBasis(e);
 for (const e of SHELF) if (!e.rights.licence) Object.assign(e.rights, euFinding(e));
 // The ideas the books name (ideas.mjs, 17 December 2026) are shelf decisions too, kept in a file of their own, idea by
 // idea; a book's decisions are its own here and its ideas' there, and the two may not disagree on a string.
@@ -9036,6 +9616,8 @@ export function checkRights(entry, year = new Date().getUTCFullYear()) {
   const r = entry.rights || {};
   // The second route (18 December 2026): a work under an open licence (licenceReasons). An entry passes by one route only.
   if (r.licence != null) return licenceReasons(entry);
+  // The fourth route (18 December 2026): a work of the United States Government (usGovernmentReasons).
+  if (r.usGovernment != null) { const reasons = usGovernmentReasons(entry); checkEuRights(entry, year); return reasons; }
   if (r.us !== 'pd' || r.uk !== 'pd') throw new Error(`${entry.slug}: rights are ${r.us || '?'} (US) / ${r.uk || '?'} (UK), not pd/pd; the book is not written`);
   if (!r.basis || !r.checked) throw new Error(`${entry.slug}: the rights finding needs a basis in words and the date it was checked`);
   const reasons = [];
@@ -9068,6 +9650,10 @@ export function checkRights(entry, year = new Date().getUTCFullYear()) {
     rights unconfirmed" and is not quoted (quotes.mjs). */
 export function checkEuRights(entry, year = new Date().getUTCFullYear()) {
   const r = entry.rights || {}, b = r.euBasis || {};
+  if (r.usGovernment) {
+    if (r.eu !== 'pd' || b.rule !== EU_GOV_RULE || b.deaths?.length !== 0 || b.usGovernment?.cite !== US_GOVERNMENT_LAW.eu.cite || !/^\d{4}-\d{2}-\d{2}$/.test(b.checked || '')) throw new Error(`${entry.slug}: a work of the United States Government has the EU finding of the comparison of terms (EU_GOV_RULE), no deaths, and the day`);
+    return;
+  }
   if (!['pd', 'unconfirmed'].includes(r.eu)) throw new Error(`${entry.slug}: rights.eu must be "pd" or "unconfirmed" (it is ${r.eu})`);
   if (!b.rule || !/^\d{4}-\d{2}-\d{2}$/.test(b.checked || '') || !Array.isArray(b.deaths)) throw new Error(`${entry.slug}: the EU finding needs its rule, its deaths and the day it was checked (rights.euBasis)`);
   const y = n => (n < 0 ? `${-n} BC` : String(n));
@@ -9233,10 +9819,15 @@ export function shelfFor(entry) {
 }
 
 /** The index: the SHELF's built books in shelf order, then the served translated books (translated.mjs) whose files
-    exist, in that file's order. A held book is never listed. */
+    exist, in that file's order. A held book is never listed. Beside it goes a stamp (bibliotheca/data/stamp.json: the
+    index's time and its count of works), which is what the sidebar of every page reads for this shelf's date: the index
+    itself grows with every work (17 KB at 41 works, 18 December 2026) and is read only by the pages that list them. */
+export const STAMP = join(DATA, 'stamp.json');
 export function writeIndex() {
   const books = [...SHELF, ...servedTranslated()].filter(b => existsSync(bookPath(b.slug))).map(b => indexEntry(readBook(b.slug)));
   mkdirSync(DATA, { recursive: true });
-  writeFileSync(INDEX, JSON.stringify({ generated: new Date().toISOString(), books }, null, 1) + '\n');
+  const generated = new Date().toISOString();
+  writeFileSync(INDEX, JSON.stringify({ generated, books }, null, 1) + '\n');
+  writeFileSync(STAMP, JSON.stringify({ generated, books: books.length }) + '\n');
   return books;
 }

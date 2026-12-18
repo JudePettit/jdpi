@@ -2,7 +2,7 @@
 // Articles, Papers, Antiquity), and the marks of the design of 4 December 2026 that step 5 builds: "Written by AI" (a),
 // the context mark "!" (c) and the positions (d). The pure parts in Node: the shelves' one table (marks.js SHELVES) and
 // who reads it; the shelf on every index row and book file, written by the builders; the shelf control offered only
-// for shelves that hold a text (a made-up "articles" row offers the second); the marks' lines from made-up rows, since
+// for shelves that hold a text (Books, Articles and Papers since 18 December 2026; a made-up "antiquity" row offers a fourth); the marks' lines from made-up rows, since
 // no text of today's shelf has a context record, a position or a paragraph written by AI; the home line; the
 // public-domain wording; the rights line's short language name; the manuscript key's doubt entry; the chapter landing.
 // The page tests (a browser, with JDPI_URL) open the reader with made-up rows routed in place of the shelf's own.
@@ -88,20 +88,24 @@ test('the name: no page, script or document a reader or a program sees still cal
 });
 
 /* ---------- the shelf on every row and book ---------- */
-// The papers carried under an open licence (content order step 8c, 18 December 2026): on the Papers shelf.
+// The papers carried under an open licence (content order step 8c, 18 December 2026): on the Papers shelf. The
+// articles (step 8d, the same day): on the Articles shelf. The works of the United States Government of step 8d are on Books.
 const PAPERS = ['in-defence-of-new-wars', 'regimes-of-the-world', 'global-polycrisis'];
-test('shelf-on-every-row: every index row and book file stands on a shelf of the table, the row\'s the book\'s; all on Books today but the papers', () => {
-  assert.equal(INDEX.books.length, 31 + PAPERS.length);
-  assert.equal(BOOK_FILES.length, 31 + PAPERS.length);
+const ARTICLES = ['person-sitting-in-darkness'];
+const ON_BOOKS = 37;
+const shelfOfSlug = slug => (PAPERS.includes(slug) ? 'papers' : ARTICLES.includes(slug) ? 'articles' : 'books');
+test('shelf-on-every-row: every index row and book file stands on a shelf of the table, the row\'s the book\'s; all on Books today but the papers and the articles', () => {
+  assert.equal(INDEX.books.length, ON_BOOKS + PAPERS.length + ARTICLES.length);
+  assert.equal(BOOK_FILES.length, ON_BOOKS + PAPERS.length + ARTICLES.length);
   for (const r of INDEX.books) {
     assert.ok(M.SHELF_IDS.includes(r.shelf), `${r.slug}: shelf ${r.shelf}`);
     assert.deepEqual(Object.keys(r).slice(0, 3), ['slug', 'title', 'shelf'], `${r.slug}: the shelf after the title`);
     // the three ancient translations (the Edict, the Xunzi, the Salt and Iron) stay on Books until the Antiquity design
-    assert.equal(r.shelf, PAPERS.includes(r.slug) ? 'papers' : 'books', `${r.slug}: on Books, or a paper on Papers`);
+    assert.equal(r.shelf, shelfOfSlug(r.slug), `${r.slug}: on Books, a paper on Papers, an article on Articles`);
   }
   for (const f of BOOK_FILES) {
     const b = expandBook(JSON.parse(file(`bibliotheca/data/books/${f}`)));
-    assert.equal(b.shelf, PAPERS.includes(b.slug) ? 'papers' : 'books', `${f}: on Books, or a paper on Papers`);
+    assert.equal(b.shelf, shelfOfSlug(b.slug), `${f}: on Books, a paper on Papers, an article on Articles`);
     assert.equal(INDEX.books.find(r => r.slug === b.slug).shelf, b.shelf, `${f}: its row's shelf`);
   }
   // the builders' rule: an entry's own shelf, else Books; a shelf the table does not list is refused
@@ -124,9 +128,10 @@ test('shelf-on-every-row: every index row and book file stands on a shelf of the
   assert.ok(!('context' in indexEntry({ ...fixture, context: undefined, positions: undefined })), 'none on a row whose book has none');
 });
 
-test('shelf-control: offered only for shelves that hold a text; a made-up "articles" row offers the second', () => {
-  assert.deepEqual(M.shelvesHeld(INDEX.books).map(s => s.id), ['books', 'papers'], 'two shelves since the papers of 18 December 2026: the control offers both');
-  assert.deepEqual(M.shelvesHeld([...INDEX.books, ARTICLE_ROW]).map(s => s.name), ['Augmented Books', 'Augmented Articles', 'Augmented Papers']);
+test('shelf-control: offered only for shelves that hold a text; the articles of 18 December 2026 offer the third', () => {
+  assert.deepEqual(M.shelvesHeld(INDEX.books).map(s => s.id), ['books', 'articles', 'papers'], 'three shelves since the papers and the article of 18 December 2026: the control offers all three');
+  assert.deepEqual(M.shelvesHeld(INDEX.books.filter(r => r.shelf !== 'articles')).map(s => s.id), ['books', 'papers'], 'without the article, two');
+  assert.deepEqual(M.shelvesHeld([...INDEX.books.filter(r => r.shelf !== 'articles'), ARTICLE_ROW]).map(s => s.name), ['Augmented Books', 'Augmented Articles', 'Augmented Papers']);
   assert.deepEqual(M.shelvesHeld([ARTICLE_ROW, { slug: 'x', shelf: 'antiquity' }]).map(s => s.id), ['articles', 'antiquity'], 'in the table\'s order');
   assert.equal(M.shelfOf({}), 'books', 'a row with no shelf is on Books');
   assert.equal(M.shelfOf({ shelf: 'pamphlets' }), 'books', 'and so is one the table does not list');
@@ -185,6 +190,13 @@ test('marks-context-same-words (c): the popover\'s lines from a made-up row, the
     ['influence-of-sea-power-upon-history', 'applies-none'],
     ['treaty-of-versailles', 'applies-none'],
     ['fourteen-points-address', 'applies-none'],
+    ['long-telegram', 'applies-none'],
+    ['four-freedoms', 'applies-none'],
+    ['truman-doctrine', 'applies-none'],
+    ['marshall-harvard-address', 'applies-none'],
+    ['nsc-68', 'applies-none'],
+    ['eisenhower-farewell', 'applies-none'],
+    ['person-sitting-in-darkness', 'applies-none'],
     ['in-defence-of-new-wars', 'applies-none'],
     ['regimes-of-the-world', 'applies-none'],
     ['global-polycrisis', 'applies-none'],
@@ -278,18 +290,20 @@ async function done(o) {
   await o.ctx.close();
 }
 
-// Two shelves since 18 December 2026 (Books and Papers, content order step 8c): the shelf control is shown.
-test('page: two shelves today, Books and Papers, behind the shelf control, the page named for the shelf of the text open; a made-up "articles" row offers a third shelf, and choosing it opens its text', PAGE, async () => {
+// Three shelves since 18 December 2026 (Books, Articles and Papers, content order steps 8c and 8d): the shelf control is
+// shown, and the Articles shelf holds its one text, Twain's article.
+test('page: three shelves today, Books, Articles and Papers, behind the shelf control, the page named for the shelf of the text open; choosing Articles opens its one text, and a made-up "antiquity" row offers a fourth shelf', PAGE, async () => {
   const browser = await launch({ args: ['--mute-audio'] });
+  const cap = s => s[0].toUpperCase() + s.slice(1);
   try {
     let o = await open(browser, '#book=the-prince');
     const one = await o.page.evaluate(() => ({ pick: document.querySelector('#shelf-pick').hidden, h1: document.querySelector('h1').textContent, label: document.querySelector('#shelf-label').textContent,
       eyebrow: document.querySelector('.prp-eyebrow').textContent.replace(/\s+/g, ' ').trim(), n: document.querySelectorAll('#shelf option').length, title: document.title, meta: document.querySelector('#meta').textContent,
       shelves: [...document.querySelectorAll('#shelf-kind option')].map(x => x.textContent) }));
-    assert.deepEqual([one.pick, one.h1, one.label, one.eyebrow, one.n], [false, 'Augmented Books', 'Book', 'Bibliotheca · Augmented Books', 31]);
-    assert.deepEqual(one.shelves, ['Augmented Books', 'Augmented Papers']);
+    assert.deepEqual([one.pick, one.h1, one.label, one.eyebrow, one.n], [false, 'Augmented Books', 'Book', 'Bibliotheca · Augmented Books', ON_BOOKS]);
+    assert.deepEqual(one.shelves, ['Augmented Books', 'Augmented Articles', 'Augmented Papers']);
     assert.match(one.title, /^The Prince\b.* · Augmented Books · Bibliotheca · VM$/); // the page opens past the front matter, at the Dedication
-    assert.match(one.meta, /^31 books on the shelf/);
+    assert.match(one.meta, new RegExp(`^${ON_BOOKS} books on the shelf`));
     await o.page.selectOption('#shelf-kind', 'papers');
     await o.page.waitForFunction(() => document.querySelector('h1').textContent === 'Augmented Papers');
     const pap = await o.page.evaluate(() => ({ label: document.querySelector('#shelf-label').textContent, options: [...document.querySelectorAll('#shelf option')].map(x => x.value).sort(),
@@ -298,25 +312,36 @@ test('page: two shelves today, Books and Papers, behind the shelf control, the p
     assert.match(pap.meta, /^3 papers on the shelf/);
     assert.match(pap.meta, /open licence \(CC BY\)/);
     assert.match(pap.title, /· Augmented Papers · Bibliotheca · VM$/);
-    await done(o);
-
-    const article = { ...book('the-prince'), slug: ARTICLE_ROW.slug, title: ARTICLE_ROW.title, shelf: 'articles' };
-    o = await open(browser, '#book=the-prince', { rows: [...INDEX.books, ARTICLE_ROW], books: { [ARTICLE_ROW.slug]: article } });
-    const two = await o.page.evaluate(() => ({ pick: document.querySelector('#shelf-pick').hidden, shelves: [...document.querySelectorAll('#shelf-kind option')].map(x => x.textContent),
-      value: document.querySelector('#shelf-kind').value, n: document.querySelectorAll('#shelf option').length, name: document.querySelector('#shelf-kind').labels[0].textContent }));
-    assert.deepEqual(two, { pick: false, shelves: ['Augmented Books', 'Augmented Articles', 'Augmented Papers'], value: 'books', n: 31, name: 'Shelf' });
+    // the Articles shelf: its one text
     await o.page.selectOption('#shelf-kind', 'articles');
-    await o.page.waitForFunction(() => document.querySelector('#book-title').textContent === 'A Made-up Article');
-    const art = await o.page.evaluate(() => ({ hash: location.hash, h1: document.querySelector('h1').textContent, label: document.querySelector('#shelf-label').textContent,
-      options: [...document.querySelectorAll('#shelf option')].map(x => x.value), title: document.title, meta: document.querySelector('#meta').textContent, line: document.querySelector('#shelf-line').textContent }));
-    assert.match(art.hash, /book=a-made-up-article/);
-    assert.deepEqual([art.h1, art.label, art.options, art.line], ['Augmented Articles', 'Article', ['a-made-up-article'], M.shelfById('articles').line]);
+    await o.page.waitForFunction(() => document.querySelector('h1').textContent === 'Augmented Articles' && document.querySelector('#book-title').textContent === 'To the Person Sitting in Darkness');
+    const art = await o.page.evaluate(() => ({ hash: location.hash, label: document.querySelector('#shelf-label').textContent, options: [...document.querySelectorAll('#shelf option')].map(x => x.value),
+      title: document.title, meta: document.querySelector('#meta').textContent, line: document.querySelector('#shelf-line').textContent }));
+    assert.match(art.hash, /book=person-sitting-in-darkness/);
+    assert.deepEqual([art.label, art.options, art.line], ['Article', ARTICLES, M.shelfById('articles').line]);
     assert.match(art.title, /· Augmented Articles · Bibliotheca · VM$/);
     assert.match(art.meta, /^1 article on the shelf/);
-    assert.ok(!/Rights/.test(art.meta), 'the rights clause is Books\' own finding');
+    assert.ok(!/Rights/.test(art.meta), 'the rights clause is Books\' own finding: the article\'s rights are on its own page');
     // and back by the address: a text on Books gives the page Books' name again
     await o.page.evaluate(() => { location.hash = '#book=on-war'; });
     await o.page.waitForFunction(() => document.querySelector('h1').textContent === 'Augmented Books' && document.querySelector('#shelf-kind').value === 'books');
+    await done(o);
+
+    // a made-up row on the Antiquity shelf (the Prince under another slug, title and shelf; no such text exists)
+    const row = { ...PRINCE_ROW, slug: 'a-made-up-ancient-text', title: 'A Made-up Ancient Text', shelf: 'antiquity' };
+    const ancient = { ...book('the-prince'), slug: row.slug, title: row.title, shelf: 'antiquity' };
+    o = await open(browser, '#book=the-prince', { rows: [...INDEX.books, row], books: { [row.slug]: ancient } });
+    const two = await o.page.evaluate(() => ({ pick: document.querySelector('#shelf-pick').hidden, shelves: [...document.querySelectorAll('#shelf-kind option')].map(x => x.textContent),
+      value: document.querySelector('#shelf-kind').value, n: document.querySelectorAll('#shelf option').length, name: document.querySelector('#shelf-kind').labels[0].textContent }));
+    assert.deepEqual(two, { pick: false, shelves: ['Augmented Books', 'Augmented Articles', 'Augmented Papers', 'Augmented Antiquity'], value: 'books', n: ON_BOOKS, name: 'Shelf' });
+    await o.page.selectOption('#shelf-kind', 'antiquity');
+    await o.page.waitForFunction(() => document.querySelector('#book-title').textContent === 'A Made-up Ancient Text');
+    const anc = await o.page.evaluate(() => ({ hash: location.hash, h1: document.querySelector('h1').textContent, label: document.querySelector('#shelf-label').textContent,
+      options: [...document.querySelectorAll('#shelf option')].map(x => x.value), title: document.title, meta: document.querySelector('#meta').textContent }));
+    assert.match(anc.hash, /book=a-made-up-ancient-text/);
+    assert.deepEqual([anc.h1, anc.label, anc.options], ['Augmented Antiquity', cap(M.shelfById('antiquity').one), ['a-made-up-ancient-text']]);
+    assert.match(anc.title, /· Augmented Antiquity · Bibliotheca · VM$/);
+    assert.match(anc.meta, new RegExp(`^1 ${M.shelfById('antiquity').one} on the shelf`));
     await done(o);
   } finally { await browser.close(); }
 });

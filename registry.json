@@ -1373,7 +1373,7 @@
             "workflow": "lake-refresh.yml",
             "parts": [
               {
-                "read": "bibliotheca/data/index.json",
+                "read": "bibliotheca/data/stamp.json",
                 "store": "bibliotheca/data/index.json"
               }
             ]

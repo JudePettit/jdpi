@@ -278,12 +278,14 @@ function addTo(trie, key, entry) {
   ends.push(entry);
 }
 /** The longest dictionary string starting at t[i] that ends at a word boundary, and no later than `limit` (a place
-    decision's span, which no other match may cross): { e, ends } or null. */
+    decision's span, which no other match may cross): { e, ends } or null. A string of the lake's that ends off a word
+    (Wikidata's "U.S.S.R.", "U.S.") ends no match, for a term ends on a letter or a digit: the shelf gives such a name
+    without its full stop (NSC-68's "U.S.S.R", step 8d); a string the shelf decides may (its untag('G.', 'Gen.')). */
 function longest(trie, t, i, limit = Infinity) {
   let node = trie, j = i, best = null;
   for (;;) {
     const ends = node.get(END);
-    if (ends && j > i && endsWord(t, j)) best = { e: j, ends };
+    if (ends && j > i && endsWord(t, j) && (isWord(t[j - 1]) || ends.some(x => x.decided))) best = { e: j, ends };
     if (j >= t.length || j >= limit) break;
     const next = node.get(t[j]);
     if (!next) break;

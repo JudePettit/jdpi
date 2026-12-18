@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T06:15:35.499Z",
+ "generated": "2026-12-18T12:08:26.428Z",
  "books": [
   {
    "slug": "the-prince",
@@ -159,7 +159,7 @@
    "chapters": 12,
    "paragraphs": 1718,
    "terms": 11266,
-   "generated": "2026-12-18T02:53:43.049Z",
+   "generated": "2026-12-18T10:07:45.978Z",
    "set": {
     "slug": "decline-and-fall",
     "title": "The History of the Decline and Fall of the Roman Empire",
@@ -228,7 +228,7 @@
    "chapters": 13,
    "paragraphs": 1520,
    "terms": 10898,
-   "generated": "2026-12-18T02:53:53.969Z",
+   "generated": "2026-12-18T10:07:49.819Z",
    "set": {
     "slug": "decline-and-fall",
     "title": "The History of the Decline and Fall of the Roman Empire",
@@ -532,6 +532,132 @@
    "paragraphs": 25,
    "terms": 55,
    "generated": "2026-12-18T02:53:59.532Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "long-telegram",
+   "title": "Telegram from Moscow, 22 February 1946 (The Long Telegram)",
+   "shelf": "books",
+   "author": "George F. Kennan",
+   "translator": null,
+   "year": 1946,
+   "era": [
+    1927,
+    1946
+   ],
+   "words": 5315,
+   "chapters": 6,
+   "paragraphs": 75,
+   "terms": 135,
+   "generated": "2026-12-18T12:07:59.888Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "four-freedoms",
+   "title": "Annual Message to Congress, 6 January 1941 (The Four Freedoms)",
+   "shelf": "books",
+   "author": "Franklin D. Roosevelt",
+   "translator": null,
+   "year": 1941,
+   "era": [
+    1789,
+    1941
+   ],
+   "words": 3296,
+   "chapters": 1,
+   "paragraphs": 83,
+   "terms": 66,
+   "generated": "2026-12-18T12:08:04.087Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "truman-doctrine",
+   "title": "Message to Congress, 12 March 1947 (The Truman Doctrine)",
+   "shelf": "books",
+   "author": "Harry S. Truman",
+   "translator": null,
+   "year": 1947,
+   "era": [
+    1940,
+    1948
+   ],
+   "words": 2204,
+   "chapters": 1,
+   "paragraphs": 55,
+   "terms": 108,
+   "generated": "2026-12-18T12:08:08.686Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "marshall-harvard-address",
+   "title": "Remarks at Harvard University, 5 June 1947 (The Marshall Plan)",
+   "shelf": "books",
+   "author": "George C. Marshall",
+   "translator": null,
+   "year": 1947,
+   "era": [
+    1937,
+    1951
+   ],
+   "words": 1188,
+   "chapters": 1,
+   "paragraphs": 10,
+   "terms": 24,
+   "generated": "2026-12-18T12:08:12.902Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "nsc-68",
+   "title": "NSC 68: United States Objectives and Programs for National Security",
+   "shelf": "books",
+   "author": "The State–Defense Policy Review Group",
+   "translator": null,
+   "year": 1950,
+   "era": [
+    1915,
+    1960
+   ],
+   "words": 25204,
+   "chapters": 11,
+   "paragraphs": 350,
+   "terms": 698,
+   "generated": "2026-12-18T12:08:17.117Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "eisenhower-farewell",
+   "title": "Farewell Address, 17 January 1961",
+   "shelf": "books",
+   "author": "Dwight D. Eisenhower",
+   "translator": null,
+   "year": 1961,
+   "era": [
+    1911,
+    1961
+   ],
+   "words": 1825,
+   "chapters": 1,
+   "paragraphs": 34,
+   "terms": 18,
+   "generated": "2026-12-18T12:08:21.187Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "person-sitting-in-darkness",
+   "title": "To the Person Sitting in Darkness",
+   "shelf": "articles",
+   "author": "Mark Twain",
+   "translator": null,
+   "year": 1901,
+   "era": [
+    1898,
+    1901
+   ],
+   "words": 6401,
+   "chapters": 1,
+   "paragraphs": 64,
+   "terms": 152,
+   "generated": "2026-12-18T12:08:25.567Z",
    "positionNone": "applies-none"
   },
   {

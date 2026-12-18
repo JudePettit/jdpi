@@ -1,0 +1,286 @@
+NSC 68: United States Objectives and Programs for National Security: the cast — 176 names the lake does not know, seen at least once (Wikidata: 0 requests, 1557 answers from the cache)
+  resolved 55 into 52 records: 52 auto (fed to the lake), 0 review (fed once a human flips them); 76 unresolved; 45 skipped by the overrides
+  threshold 0.75; 102 overrides; era 1915–1960, names bound to 1960 (1950 for a name only a note uses)
+
+Auto: fed to the lake: 52
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.63  Q133274    null         1420–       Kremlin (116)                                   Kremlin — fortified complex in Moscow, Russia
+  0.87  Q27496     place                    Western Europe (27)                             Western Europe — western part of the European continent
+  0.76  Q48        place                    Asia (7)                                        Asia — part of terrestrial continent, mainly in the northeastern quadrant
+  0.84  Q851756    organisation 1947–       NSC (7) + National Security Council             United States National Security Council — U.S. federal executive national security and intelligenc
+  0.75  Q5401      null                     Eurasia (6)                                     Eurasia — continental landmass comprising Europe and Asia
+  0.66  Q160381    place                    West (5)                                        Western world — countries with an originally European shared culture
+  0.77  Q46        place                    Europe (4)                                      Europe — terrestrial continent located in north-western Eurasia
+  0.69  Q42225     place                    Far East (4)                                    Far East — geographical region located at the easternmost point of the Asian continent
+  0.85  Q7204      place                    Middle East (4)                                 Middle East — geopolitical region encompassing Egypt and most of Western Asia, including Iran
+  0.71  Q649       place                    Moscow (4)                                      Moscow — capital and most populous city of Russia
+  0.70  Q181982    null                     Western Hemisphere (4)                          Western Hemisphere — the half of Earth which lies west of the prime meridian and east of the antim
+  0.82  Q38272     place                    British Isles (3)                               British Isles — group of islands in northwest Europe
+  0.63  Q4576      null         1948–1951   European Recovery Program (3) + Economic Coope  Marshall Plan — American initiative for foreign aid to Western Europe following World War II
+  0.68  Q15        place                    Africa (2)                                      Africa — continent
+  0.52  Q1811372   place        1912–1959   Alaska (2)                                      Territory of Alaska — territory of the US between 1912–1959
+  0.50  Q97        null                     Atlantic (2)                                    Atlantic Ocean — ocean between Europe, Africa and the Americas
+  0.55  Q939090    null         1946–1975   Atomic Energy Commission (2)                    United States Atomic Energy Commission — former agency of the United States federal government
+  0.55  Q11698     work         1787–       Constitution (2)                                United States Constitution — supreme law of the United States of America since March 4th, 1789
+  0.80  Q27468     place                    Eastern Europe (2)                              Eastern Europe — eastern part of Europe
+  0.84  Q609474    organisation 1949–       Joint Chiefs of Staff (2)                       Joint Chiefs of Staff — body of senior uniformed leaders in the U.S. Department of Defense who adv
+  0.50  Q98        null                     Pacific (2)                                     Pacific Ocean — ocean between Asia, Australia and the Americas
+  0.34  Q1073779   null                     Point IV (2) + Point IV Program                 Point Four Program — Post World War II US technical assistance program to developing nations
+  0.56  Q73169     place                    Scandinavian Peninsulas (2)                     Scandinavian Peninsula — peninsula in Northern Europe
+  0.66  Q11708     place                    South-East Asia (2)                             Southeast Asia — south-eastern region of Asia
+  0.58  Q855       person       1878–1953   Stalin (2)                                      Joseph Stalin — politician and leader of the Union of Soviet Socialist Republics from 1924 to 1953
+  0.54  Q214758    person       1893–1971   Acheson (1)                                     Dean Acheson — American statesman and lawyer (1893-1971)
+  0.39  Q11223     null         1947–       Air Force (1)                                   United States Air Force — air service branch of the United States Armed Forces
+  0.52  Q9212      organisation 1775–       Army (1)                                        United States Army — land service branch of the United States Armed Forces
+  0.74  Q484678    place        1866–       Berkeley (1)                                    Berkeley — city in Alameda County, California, United States
+  0.58  Q862765    null                     Bill of Rights (1)                              United States Bill of Rights — first ten amendments to the United States Constitution
+  0.54  Q145       polity       1921–       Britain (1)                                     United Kingdom — island country in north-west Europe
+  0.64  Q37230     null         1947–       Central Intelligence Agency (1)                 Central Intelligence Agency — national foreign intelligence agency of the United States
+  0.70  Q7785      organisation 1931–       Commonwealth (1)                                Commonwealth of Nations — political association of mostly former British Empire territories
+  0.40  Q79854     null         1898–1991   Communist Party (1)                             Communist Party of the Soviet Union — Marxist–Leninist founding and ruling party of the Soviet Uni
+  0.45  Q127912    null         1776–       Declaration of Independence (1)                 United States Declaration of Independence — 1776 assertion of colonial America's independence from
+  0.70  Q1384697   polity       1934–       Export-Import Bank (1)                          Export-Import Bank of the United States — American public bank
+  0.66  Q858036    work         1788–       Federalist (1)                                  Federalist Papers — series of 85 essays arguing in favor of the ratification of the US Constitutio
+  0.46  Q12837     place                    Iberian (1)                                     Iberian Peninsula — peninsula located in the extreme southwest of Europe
+  0.67  Q191384    organisation 1944–       International Bank (1)                          International Bank for Reconstruction and Development — international financial institutions, sell
+  0.50  Q107258515 polity       1925–1979   Iran (1)                                        Pahlavi Iran — former sovereign state (1925–1979)
+  0.32  Q922554    organisation             ITO (1)                                         International Trade Organization — proposed international institution
+  0.64  Q18097     place                    Korea (1)                                       Korea — region in East Asia
+  0.70  Q12585     place                    Latin America (1)                               Latin America — region of the Americas where Romance languages are primarily spoken
+  0.45  Q5233191   person       1899–1981   Lilienthal (1)                                  David E. Lilienthal — Chairman, Tennessee Valley Authority and Atomic Energy Commission.
+  0.56  Q2779095   null                     Mutual Defense Assistance Act (1)               Mutual Defense Assistance Act — United States law, part of the Marshall Plan
+  0.32  Q11220     null         1775–       Navy (1)                                        United States Navy — maritime branch of the United States military
+  0.46  Q7302459   null                     Reciprocal Trade Agreements (1)                 Reciprocal Tariff Act — 1934 United States tariff law
+  0.73  Q37470     organisation 1945–       Security Council (1)                            United Nations Security Council — one of the six principal organs of the UN, charged with the main
+  0.71  Q55300     place        1945–1949   Soviet Zone of Germany (1)                      Soviet occupation zone of Germany — zone of Soviet occupation in postwar Germany
+  0.72  Q9161      person       1892–1980   Tito (1)                                        Josip Broz Tito — Yugoslav revolutionary and statesman (1892−1980)
+  0.57  Q677422    null         1946–       United Nations Atomic Energy Commission (1)     United Nations Atomic Energy Commission — commission established to deal with the problems raised 
+  0.58  Q155860    person       1883–1954   Vyshinski (1)                                   Andrey Vyshinsky — Soviet politician, jurist and diplomat (1883-1954)
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 21, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Alaska": 'Q1811372', // Territory of Alaska (in the shelf)
+  "Atomic Energy Commission": 'Q939090', // United States Atomic Energy Commission (in the shelf)
+  "Constitution": 'Q11698', // United States Constitution (in the shelf)
+  "Point IV": 'Q1073779', // Point Four Program (in the shelf)
+  "Point IV Program": 'Q1073779', // Point Four Program (in the shelf)
+  "Scandinavian Peninsulas": 'Q73169', // Scandinavian Peninsula (in the shelf)
+  "Acheson": 'Q214758', // Dean Acheson (in the shelf)
+  "Air Force": 'Q11223', // United States Air Force (in the shelf)
+  "Army": 'Q9212', // United States Army (in the shelf)
+  "Communist Party": 'Q79854', // Communist Party of the Soviet Union (in the shelf)
+  "Export-Import Bank": 'Q1384697', // Export-Import Bank of the United States (in the shelf)
+  "Iberian": 'Q12837', // Iberian Peninsula (in the shelf)
+  "International Bank": 'Q191384', // International Bank for Reconstruction and Development (in the shelf)
+  "Iran": 'Q107258515', // Pahlavi Iran (in the shelf)
+  "ITO": 'Q922554', // International Trade Organization (in the shelf)
+  "Lilienthal": 'Q5233191', // David E. Lilienthal (in the shelf)
+  "Navy": 'Q11220', // United States Navy (in the shelf)
+  "Reciprocal Trade Agreements": 'Q7302459', // Reciprocal Tariff Act (in the shelf)
+  "Soviet Zone of Germany": 'Q55300', // Soviet occupation zone of Germany (in the shelf)
+  "Vyshinski": 'Q155860', // Andrey Vyshinsky (in the shelf)
+  None proposed for 1, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "Economic Cooperation Act" (Q4576 Marshall Plan): “the Economic Cooperation Act of 1948”, the Act of the Marshall Plan; no shelf decision, as the whole phrase is Wikidata’s own name for the item and tags the place
+
+Skipped by the overrides: 45
+  "Soviet" (145) → Q15180 Soviet Union: an adjective (Soviet forces, the Soviet system); the Soviet Union is tagged by its name
+  "American" (12) → Q11698 United States Constitution: an adjective
+  "Russian" (11) → Q797 Alaska: an adjective (the Russian peoples, the Russian revolution)
+  "President" (7) → Q34296 Woodrow Wilson: “the President”: President Truman by his office; Woodrow Wilson is not meant
+  "Americans" (6) → Q141817 German Americans: the American people
+  "British" (5) → Q7785 Commonwealth of Nations: an adjective (the British Empire, the British position)
+  "Western European" (5) → Q189946 Western European Union: an adjective (the Western European nations); the Western European Union was founded in 1954
+  "East" (2) → Q16957 East Germany: of “Near and Middle East”, “Far East”, “East and West”: not East Germany or Uruguay
+  "European NAT" (2) → Q1467826 Rugby Europe International Championships: of “European NAT countries”, the North Atlantic Treaty’s members in Europe; not the rugby championship
+  "God" (2) → Q302 Jesus Christ: of a quotation (“in God we trust” is not meant; not Jesus Christ)
+  "South" (2) → Q258 South Africa: of “South and South-East Asia”: not South Africa
+  "Western Pacific" (2) → Q1239275 Western Pacific Railroad: the western Pacific as a region of bases, not the railroad
+  "Austro-Hungarian" (1) → Q28513 Austria–Hungary: an adjective in a list of empires (“the Ottoman, the Austro-Hungarian, German, Italian and Japanese”), left as its companions are
+  "Bolshevik" (1) → Q83372 Bolsheviks: of “the Bolshevik party”, which the shelf gives the party whole
+  "Canadian" (1) → Q461761 Canadian Broadcasting Corporation: an adjective
+  "Cement" (1) → Q2389036 Cement: a row of a table
+  "Chinese" (1) → Q865 Taiwan: an adjective (the Chinese revolution)
+  "Chs" (1) → Q252357 Charles-François Daubigny: an abbreviation of a reference
+  "Coal" (1) → Q955589 Coalville: a row of a table
+  "Czechoslovak" (1) → Q33946 Czechoslovakia: an adjective (Czechoslovak institutions)
+  "Divine Providence" (1) → Q11745657 Divine Providence Church in Warsaw: of a quotation from the Declaration of Independence
+  "Eighth" (1) → Q209312 Eighth Russo-Turkish War: an ordinal
+  "Electric" (1) → Q274591 Électricité de France: a row of a table
+  "Establishments" (1) → Q288752 Establishments of Saint Louis: a row of a table
+  "European" (1) → Q46 Europe: an adjective
+  "First Course" (1) → Q115728330 First course in theory of numbers: the report’s own heading
+  "Fortunes" (1) → Q612523 Moll Flanders: of a quotation
+  "French" (1) → Q142 France: an adjective
+  "German" (1) → Q16957 East Germany: an adjective in a list of empires, left as its companions are
+  "Honor" (1) → Q9711 Honoré de Balzac: of a quotation
+  "Inter-American" (1) → Q1153087 Inter-American Development Bank: of “the Inter-American system”
+  "Italian" (1) → Q38 Italy: an adjective
+  "March" (1) → Q2569076 March: the month, in a date
+  "NAT" (1) → Q7320 Nazi Party: of “NAT countries”, the North Atlantic Treaty’s
+  "National Defense" (1) → Q19921301 National Defense: of a table’s heading
+  "None" (1) → Q9512 None: a word opening a sentence
+  "Normandy" (1) → Q15878 Normandy: “Normandy” type amphibious operations: a kind of operation, not the region
+  "Ottoman" (1) → Q12560 Ottoman Empire: an adjective in a list of empires, left as its companions are
+  "Russians" (1) → Q19216930 Russians: a people
+  "Secretary of Defense" (1) → Q1607728 Dudley Bradley: an office
+  "Seventh" (1) → Q104319 Seventh-day Adventist Church: an ordinal
+  "Sixth" (1) → Q2133 O'Higgins Region: an ordinal
+  "Tranquility" (1) → Q2615915 inner peace: of a quotation from the Preamble
+  "Union" (1) → Q836 Myanmar: of “Soviet Union”
+  "United State" (1) → Q30 United States: a misreading of “United States”
+
+Unresolved: 76
+  "Agencies" (3): no candidate fits: Q11484275 government office (undated and little known (1 sitelinks): a namesake)
+        c10-p47: …h the participation of other Departments and [Agencies] as appropriate, to coordinate and insure the…
+  "Departments" (3): no candidate fits: Q112572558 Departments of the Roman Curia (undated and little known (0 sitelinks): a namesake)
+        c10-p47: …esident, and with the participation of other [Departments] and Agencies as appropriate, to coordinate a…
+  "Finally" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p11: [Finally], there is a category of capabilities, strict…
+  "Secretary of State" (3): no candidate fits: Q19889041 The Secretary of State (first dated 2005, after 1960)
+        c00-p04: “That the President direct the [Secretary of State] and the Secretary of Defense to undertake a …
+  "Western Powers" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p30: …s against the lines of communications of the [Western Powers] in the Atlantic and the Pacific;
+  "Commission" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p38: …ich it is stated that “… the majority of the [Commission] has been unable to secure … their acceptance…
+  "Congressional" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p82: …this program would be (a) consultations with [Congressional] leaders designed to make the program the obj…
+  "Failing" (2): no candidate fits: Q139810092 Failing Forward (undated and little known (0 sitelinks): a namesake)
+        c10-p41: …odation by the Kremlin to the new situation. [Failing] that, the unwillingness of the Kremlin to ac…
+  "January" (2): no candidate fits: Q223786 January Jones (first dated 1978, after 1960); Q117454349 January (undated and little known (0 sitelinks): a namesake)
+        c00-p03: … in response to the President’s directive of [January] 31 which reads:
+  "November" (2): no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)
+        c04-p19: The objectives outlined in NSC 20/4 ([November] 23, 1948) and quoted in Chapter X, are fully…
+  "Sometimes" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p19: …dissent among us can become a vulnerability. [Sometimes] the dissent has its principal roots abroad i…
+  "Soviet Empire" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p35: …e terms from unfavorable positions—against a [Soviet Empire] compromising all or most of Eurasia. (See Se…
+  "Soviet-directed" (2): Wikidata has no item of that name
+        c09-p56: …o defeat, if necessary, aggressive Soviet or [Soviet-directed] actions of a limited or total character. The…
+  "Alternatively" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p31: …ts in Alaska, Canada, and the United States. [Alternatively], this capability, coupled with other actions…
+  "American Government" (1): no candidate fits: Q4743917 American Government (dated 2012, after 1960)
+        c06-p16: … be possible for the American people and the [American Government] to arrive at a consensus. Out of this common…
+  "Approve" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p46: a. [Approve] the foregoing Conclusions.
+  "April" (1): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1960); Q2858967 April (first dated 1996, after 1960)
+        c00-p02: [April] 7, 1950.
+  "Asiatics" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p10: …eceptive audience in Asia, especially as the [Asiatics] have been impressed by what has been plausib…
+  "Blessings" (1): no candidate fits: Q126946160 Blessings (dated 2024, after 1960)
+        c02-p01: … promote the general Welfare, and secure the [Blessings] of Liberty to ourselves and our Posterity.” …
+  "Chapters V" (1): Wikidata has no item of that name
+        c09-p83: …ies of the Soviet and non-Soviet worlds (cf. [Chapters V] and VI). The Soviet Union is currently devot…
+  "Combining" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p11: … and opportunistic conduct of Soviet policy. [Combining], this quality with the elements of secrecy, …
+  "Communist Parties" (1): no candidate fits: Q115326462 Communist party of a Republic of the Soviet Union (undated and little known (0 sitelinks): a namesake)
+        c04-p07: …ngle exception, demands total power over all [Communist Parties] and all states under Soviet domination. Thus…
+  "Communists" (1): no candidate fits: Q4229942 Communists of Russia (first dated 2012, after 1960); Q19833223 Communists of Catalonia (first dated 2014, after 1960); Q4229941 Communists of Petersburg and the Leningrad Oblast (first dated 2003, after 1960)
+        c07-p06: … free world was frantically denounced by the [Communists] in the early days of the last war, and of co…
+  "Comparative Statistics" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p39: [Comparative Statistics] on Economic Capabilities of East and West
+  "Continuation of Current Policies" (1): Wikidata has no item of that name
+        c09-p28: A. The First Course—[Continuation of Current Policies], with Current and Currently Projected Progra…
+  "Control of Atomic Energy" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p22: C. International [Control of Atomic Energy].
+  "Currently Projected Programs" (1): Wikidata has no item of that name
+        c09-p28: …uation of Current Policies, with Current and [Currently Projected Programs] for Carrying out These Policies.
+  "Depending" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p19: … from, and commitments to, Europe and Japan. [Depending] on its evaluation of its own strengths and w…
+  "Diversionary" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p36: d. [Diversionary] attacks in other areas.
+  "East-West" (1): no candidate fits: Q5868998 history of telegraphy in Australia (undated and little known (3 sitelinks): a namesake); Q5327595 EastWest Bank (first dated 1994, after 1960); Q50672623 East West (first dated 1970, after 1960)
+        c06-p55: (5) restriction of [East-West] trade in items of military importance to the…
+  "Economic Capabilities of East" (1): Wikidata has no item of that name
+        c06-p39: Comparative Statistics on [Economic Capabilities of East] and West
+  "Economic Report" (1): no candidate fits: Q140619582 Economic Reporters Forum (first dated 1992, after 1960)
+        c06-p47: … year, as was pointed out in the President’s [Economic Report] (January 1950). Progress in this direction w…
+  "Electric Power" (1): no candidate fits: Q1326624 electricity supply company (undated and little known (10 sitelinks): a namesake)
+        c06-v40: …                   88                    338 [Electric Power] (billion KWH)                               …
+  "Eurasian" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p02: …re now directed toward the domination of the [Eurasian] land mass. The United States, as the princip…
+  "European NAP" (1): Wikidata has no item of that name
+        c06-v32: …       13.6                 6.5         79.9 [European NAP] countries   20.4                 4.8        …
+  "European NAT Countries" (1): Wikidata has no item of that name
+        c06-v40: …                               U.S. 1948–9   [European NAT Countries] 1948–9   Total   USSR (1950 Plan)   Satellit…
+  "European Orbit Combined" (1): Wikidata has no item of that name
+        c05-v22: …              U.S.   U.S.S.R.   U.S.S.R. and [European Orbit Combined] Ingot Steel (million Met. tons)          80.…
+  "Executive Branch" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p39: The [Executive Branch] is now undertaking a study of the problem of…
+  "Fifth" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p61: [Fifth], meanwhile, Western Europe, with American (a…
+  "Fortunately" (1): no candidate fits: Q17635420 Fortunately, the Milk (dated 2013, after 1960)
+        c09-p32: [Fortunately], the United States military establishment ha…
+  "Free World" (1): no candidate fits: Q563112 Free World Military Assistance Forces (undated and little known (6 sitelinks): a namesake); Q60606545 Free World (undated and little known (0 sitelinks): a namesake)
+        c09-p55: …ical, Economic, and Military Strength in the [Free World].
+  "French Empires" (1): Wikidata has no item of that name
+        c01-p02: …and Japan and the decline of the British and [French Empires] have interacted with the development of the …
+  "Ghandian" (1): Wikidata has no item of that name
+        c04-p06: …enough to yield outwardly to the system—even [Ghandian] non-violence is not acceptable—for the spiri…
+  "Income" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-v40: …           21                    86 National [Income] per capita (current dollars)               1…
+  "Introduction" (1): no candidate fits: Q97197908 Introduction (dated 2014, after 1960)
+        c09-p01: [Introduction]. Four possible courses of action by the Unit…
+  "Invasions of the Iberian" (1): Wikidata has no item of that name
+        c05-p34: b. [Invasions of the Iberian] and Scandinavian Peninsulas;
+  "Japanese" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p01: …n, the Austro-Hungarian, German, Italian and [Japanese]—and the drastic decline of two major imperia…
+  "Law of the Soviet State" (1): Wikidata has no item of that name
+        c05-p02: …nd consciousness of people” (Vyshinski, “The [Law of the Soviet State]”, p. 74). Similar evidence in the satellite …
+  "Lessening" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p16: “f. [Lessening] of U.S. prestige and influence through vacil…
+  "Logically" (1): no candidate fits: Q134756492 Logically Facts (undated and little known (1 sitelinks): a namesake)
+        c04-p12: …material environment in which they flourish. [Logically] and in fact, therefore, the Kremlin’s challe…
+  "Maximize" (1): no candidate fits: Q141257222 Maximize Your Lawyer Potential: Professionalism and Business Etiquette for Law Students and Lawyers (dated 2008, after 1960)
+        c10-p32: “c. [Maximize] our economic potential, including the streng…
+  "Military Strength" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p55: …a Rapid Build-up of Political, Economic, and [Military Strength] in the Free World.
+  "Motor Vehicles" (1): no candidate fits: Q100161413 Motor Vehicles (Safety Equipment for Children) Act 1991 (undated and little known (0 sitelinks): a namesake); Q100161416 Motor Vehicles (Wearing of Rear Seat Belts by Children) Act 1988 (undated and little known (0 sitelinks): a namesake)
+        c06-v40: …                  2.1                   12.6 [Motor Vehicles] (thousands)                                 …
+  "National Production" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-v40: …                                 31[5] Gross [National Production] (billion dollars)                250        …
+  "Partly" (1): no candidate fits: Q47185145 partly free country (undated and little known (0 sitelinks): a namesake); Q55738584 partly-stopped single end-blown flute (undated and little known (0 sitelinks): a namesake)
+        c06-p10: …itary strength ours has declined relatively. [Partly] as a byproduct of this, but also for other r…
+  "Party Congress" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p07: … policy” of the Soviet Union, described at a [Party Congress] as “a more advantageous form of fighting cap…
+  "Percentage of Gross Available Resources Allocated" (1): Wikidata has no item of that name
+        c06-p30: [Percentage of Gross Available Resources Allocated] to Investment, National Defense, and Consump…
+  "Petroleum" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-v40: …              15                    97 Crude [Petroleum] (million tons)                             2…
+  "Pig Iron" (1): no candidate fits: Q49061145 Pig Iron Mountain (undated and little known (1 sitelinks): a namesake); Q7193219 Pig Iron Theatre Company (undated and little known (1 sitelinks): a namesake)
+        c06-v40: …                    5                     40 [Pig Iron] (million tons)                              …
+  "Posterity" (1): no candidate fits: Q124811595 Posterity (undated and little known (1 sitelinks): a namesake); Q137431482 Posterity (undated and little known (0 sitelinks): a namesake); Q77578999 Posterity (first dated 2003, after 1960)
+        c02-p01: …he Blessings of Liberty to ourselves and our [Posterity].” In essence, the fundamental purpose is to …
+  "Preamble" (1): no candidate fits: Q130051739 Preamble (undated and little known (1 sitelinks): a namesake); Q122934402 Preamble (first dated 1987, after 1960)
+        c02-p01: …ose of the United States is laid down in the [Preamble] to the Constitution: “… to form a more perfe…
+  "Rapid Build-up of Political" (1): Wikidata has no item of that name
+        c09-p55: D. The Remaining Course of Action—a [Rapid Build-up of Political], Economic, and Military Strength in the Free…
+  "RECOMMENDATIONS" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p44: [RECOMMENDATIONS]
+  "Reduction of Federal" (1): Wikidata has no item of that name
+        c09-p80: (10) [Reduction of Federal] expenditures for purposes other than defense…
+  "Remaining Course of Action" (1): Wikidata has no item of that name
+        c09-p55: D. The [Remaining Course of Action]—a Rapid Build-up of Political, Economic, and…
+  "Second Course" (1): no candidate fits: Q134481840 Second Course (undated and little known (0 sitelinks): a namesake)
+        c09-p43: B. The [Second Course]—Isolation.
+  "Soviet Orbit" (1): Wikidata has no item of that name
+        c06-v32: …       25.4                 13.8        60.8 [Soviet Orbit]             22.0[1]              4.0[2]     …
+  "Superficially" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p45: … a deliberate decision to isolate ourselves. [Superficially], this has some attractiveness as a course of…
+  "These Policies" (1): Wikidata has no item of that name
+        c09-p28: …urrently Projected Programs for Carrying out [These Policies].
+  "Third Course" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p50: C. The [Third Course]—War.
+  "Third Report" (1): no candidate fits: Q106979509 Third report on the joint IFI action plan for growth in central and south eastern Europe (dated 2014, after 1960)
+        c08-p38: …eivable. This conclusion is supported by the [Third Report] of the United Nations Atomic Energy Commissi…
+  "Titoist" (1): Wikidata has no item of that name
+        c06-p60: …Fourth, despite (and in part because of) the [Titoist] defection, the Soviet Union has accelerated …
+  "TOP SECRET" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p01: [TOP SECRET]
+  "Translated" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p12: …eology which is the fuel of Soviet dynamism. [Translated] into terms relevant to the lives of other pe…
+  "Use of Atomic Weapons" (1): Wikidata has no item of that name
+        c08-p12: B. Stockpiling and [Use of Atomic Weapons].
+  "World Wars I" (1): no candidate fits: Q111594188 World Wars I and II memorial (undated and little known (1 sitelinks): a namesake); Q66475513 World Wars I and II memorial (undated and little known (1 sitelinks): a namesake); Q66475592 World Wars I and II memorial (undated and little known (1 sitelinks): a namesake)
+        c09-p65: …r victory can be built. For example, in both [World Wars I] and II the ultimate victors had the strength…

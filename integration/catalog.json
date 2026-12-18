@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T11:28:55.187Z",
+  "generated": "2026-12-18T12:54:05.630Z",
   "name": "Vitruvian Manager data catalogue",
   "publisher": "JDP-Iq",
   "description": "Every public dataset in Vitruvian Manager (VM, by JDP-Iq), with its fields, size, licence and sources. Read-only; no keys. Files are static JSON on this site; the MCP server (/mcp) and the JSON API (/api/v1/) query them with row and size caps.",
@@ -1135,16 +1135,16 @@
           "description": "Soft-news class when the story is not hard news: s sport, e entertainment, l lifestyle; absent for news"
         }
       ],
-      "rows": 5744,
+      "rows": 5973,
       "licence": "Headlines, standfirsts and links © their publishers, quoted for reference; selection and metadata © JDP-Iq.",
       "sources": [
         "RSS and Atom feeds of the publishers listed in intelligence-briefing-sources",
         "Political positions: AllSides Media Bias Ratings, otherwise Media Bias/Fact Check, adjusted to five steps"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "refresh": "twice daily",
       "page": "q/briefing.html",
-      "bytes": 2509666
+      "bytes": 2613799
     },
     {
       "id": "intelligence-briefing-sources",
@@ -1209,10 +1209,10 @@
         "Media Bias/Fact Check",
         "The publishers' own feeds"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "refresh": "twice daily",
       "page": "q/briefing.html",
-      "bytes": 2509666
+      "bytes": 2613799
     },
     {
       "id": "daily-synopsis-stories",
@@ -2243,7 +2243,7 @@
           "description": "English Wikipedia article"
         }
       ],
-      "rows": 22922,
+      "rows": 23013,
       "licence": "Wikidata facts, labels and descriptions CC0; tags and links © JDP-Iq. (Wikipedia summaries, CC BY-SA 4.0, are only in the full entity records.)",
       "sources": [
         "Wikidata (CC0)",
@@ -2256,7 +2256,7 @@
         "lake/data/index.json",
         "lake/data/e/*.json"
       ],
-      "bytes": 6619354
+      "bytes": 6646182
     },
     {
       "id": "retrospective-wars",
@@ -3907,7 +3907,7 @@
           "description": "True when the subject has a Master Index entry today (read from the lake, not from the file)"
         }
       ],
-      "rows": 102,
+      "rows": 113,
       "licence": "Judgements, evidence sentences and wording © JDP-Iq; the Wikidata statements they cite are CC0.",
       "notes": [
         "Each judgement was made for Vitruvian Manager by an AI model (Claude), reading the evidence named beside it (the book’s own words, by chapter, or a statement on Wikidata, read on the day it was judged), and checked by Vitruvian Manager’s rules; no person checked it.",
@@ -3926,7 +3926,7 @@
         "bibliotheca/data/index.json",
         "lake/data/index.json"
       ],
-      "bytes": 133202
+      "bytes": 145924
     }
   ]
 }

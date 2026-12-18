@@ -1,7 +1,7 @@
 {
  "format": "vm-calendar-index/1",
  "layer": "calendar-events",
- "built": "2026-12-17T11:47:01Z",
+ "built": "2026-12-18T11:28:26Z",
  "files": [
   {
    "from": 1980,
@@ -27,8 +27,8 @@
    "file": "2000s.json",
    "rows": 861,
    "bytes": 424861,
-   "gzip": 44436,
-   "sha256": "7d5c42282d8c93e4557fb309e5366b486ed5fd0c69c793d9fe51a9a9dbd19b81"
+   "gzip": 44441,
+   "sha256": "0e28cd01fd7906f3ce7ab3734e9c31ba687709590b01dd450f6414e5956b5d80"
   },
   {
    "from": 2010,
@@ -36,17 +36,17 @@
    "file": "2010s.json",
    "rows": 1248,
    "bytes": 608737,
-   "gzip": 66722,
-   "sha256": "d5870222ca817f4f5505fc3f68de3ee6900d13ac1fc4a383447e98d86c7bfecc"
+   "gzip": 66714,
+   "sha256": "b1bae94686ad64605373b67e93449d963493775fd12d7e9ad37a9b526a2d0559"
   },
   {
    "from": 2020,
    "to": 2029,
    "file": "2020s.json",
-   "rows": 1467,
-   "bytes": 731795,
-   "gzip": 86014,
-   "sha256": "32c1c2c5200e7d5dec0d5a500d77d332f93c58bd0e44f09afe3db968470f9708"
+   "rows": 1468,
+   "bytes": 732193,
+   "gzip": 86104,
+   "sha256": "cffe72e30f9b3c4de2e92eae331854b75ba1905ef7078557d8dcb47f4b267c16"
   }
  ]
 }

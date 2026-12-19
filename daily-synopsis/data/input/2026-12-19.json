@@ -1,0 +1,1222 @@
+{
+ "format": "vm-daily-synopsis-input/1",
+ "day": "2026-12-19",
+ "id": "2026-12-19-bdaf88fadf80",
+ "generated": "2026-12-19T14:20:11.641Z",
+ "window": {
+  "from": "2026-12-18T11:52:53.334Z",
+  "to": "2026-12-19T11:52:53.334Z"
+ },
+ "storeGenerated": "2026-12-19T11:52:53.334Z",
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 17,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 7,
+    "right": 4,
+    "far_right": 5
+   },
+   "written5": true,
+   "lead": "s1-1",
+   "items": [
+    {
+     "id": "s1-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "The Latest: Luigi Mangione will be sentenced in killing of UnitedHealthcare CEO Brian Thompson",
+     "url": "https://www.independent.co.uk/news/world/americas/luigi-mangione-brian-thompson-manhattan-new-york-pennsylvania-b3105311.html",
+     "published": "2026-12-18T14:29:13.000Z",
+     "summary": "Luigi Mangione is due to be sentenced in Manhattan for the killing of UnitedHealthcare CEO Brian Thompson"
+    },
+    {
+     "id": "s1-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Luigi Mangione says he’s not a hero for killing healthcare CEO as judge delivers prison sentence",
+     "url": "https://www.independent.co.uk/news/world/americas/crime/luigi-mangione-sentencing-updates-b3105243.html",
+     "published": "2026-12-18T21:35:58.000Z",
+     "summary": "Judge Margaret M. Garnett handed down a 425-month sentence after Mangione admitted his actions were weak and condemned the celebration of ideological violence"
+    },
+    {
+     "id": "s1-3",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Mother of Luigi Mangione’s victim refuses to call ‘creep’ killer by name as she reveals final message to son",
+     "url": "https://www.independent.co.uk/news/world/americas/crime/luigi-mangione-unitedhealthcare-brian-thompson-mom-b3105235.html",
+     "published": "2026-12-18T14:44:40.000Z",
+     "summary": "Brian Thompson’s mom Pat has spoken for the first time ahead of Mangione’s sentencing at a federal court in New York"
+    },
+    {
+     "id": "s1-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
+     "url": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing",
+     "published": "2026-12-18T21:37:37.000Z",
+     "summary": "A US court on Friday sentenced Luigi Mangione to 35 years of prison over the 2024 killing of UnitedHealthcare CEO Brian Thompson."
+    },
+    {
+     "id": "s1-5",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+     "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
+     "published": "2026-12-18T23:54:54.000Z",
+     "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing."
+    },
+    {
+     "id": "s1-6",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Luigi Mangione gets 35 years in prison over healthcare CEO killing",
+     "url": "https://www.dw.com/en/luigi-mangione-gets-35-years-in-prison-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-18T21:30:00.000Z",
+     "summary": "Luigi Mangione had admitted to stalking and killing UnitedHealthcare executive Brian Thompson in 2024. The killing underscored widespread frustration with the US healthcare system."
+    },
+    {
+     "id": "s1-7",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Luigi Mangione sentenced to 35 years for health care CEO's killing",
+     "url": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-for-health-care-ceo-s-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-18T21:30:00.000Z",
+     "summary": "Luigi Mangione had admitted to stalking and killing UnitedHealthcare executive Brian Thompson in 2024. The killing underscored widespread frustration with the US health care system."
+    },
+    {
+     "id": "s1-8",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Mangione sentenced to more than 35 years in UnitedHealthcare CEO's killing",
+     "url": "https://www.axios.com/2026/12/18/luigi-mangione-sentenced-ceo-killing",
+     "published": "2026-12-18T21:49:54.000Z",
+     "summary": "Luigi Mangione was sentenced to around 35 years in prison Friday after pleading guilty to stalking charges in the 2024 killing of UnitedHealthcare CEO Brian Thompson, multiple outlets reported. The big picture: U.S. District Judge Margaret"
+    },
+    {
+     "id": "s1-9",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive",
+     "url": "https://www.euronews.com/2026/12/19/luigi-mangione-sentenced-to-35-years-in-prison-over-killing-of-us-healthcare-executive",
+     "published": "2026-12-19T06:45:39.000Z",
+     "summary": "On 4 December 2024, surveillance footage captured a masked gunman approaching UnitedHealthcare CEO Brian Thompson from behind in Midtown Manhattan and firing multiple times before fleeing the scene. Police arrested Mangione five days later"
+    },
+    {
+     "id": "s1-10",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Luigi Mangione sentenced to 35 years for stalking Brian Thompson",
+     "url": "https://www.upi.com/Top_News/US/2026/12/18/luigi-mangione-sentencing/4461797611420/",
+     "published": "2026-12-18T21:30:22.000Z",
+     "summary": "Luigi Mangione, who is accused of the shooting death of Brian Thompson, CEO of UnitedHealthcare, was sentenced to 35 years in prison Friday."
+    },
+    {
+     "id": "s1-11",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+     "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o",
+     "published": "2026-12-19T00:16:22.000Z",
+     "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024."
+    },
+    {
+     "id": "s1-12",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Luigi Mangione speaks in court ahead of sentencing on federal charges",
+     "url": "https://thehill.com/homenews/state-watch/6290308-luigi-mangione-to-receive-federal-sentence-in-unitedhealthcare-ceo-death/",
+     "published": "2026-12-18T14:54:26.000Z",
+     "summary": "Luigi Mangione told a judge Friday that he has no one to blame but himself in the killing of UnitedHealthcare CEO Brian Thompson."
+    },
+    {
+     "id": "s1-13",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Luigi Mangione sentenced to 35 years for UnitedHealthcare CEO killing",
+     "url": "https://www.washingtonexaminer.com/news/4839435/luigi-mangione-sentenced-35-years-unitedhealthcare-ceo-killing/",
+     "published": "2026-12-18T21:32:17.000Z",
+     "summary": "Luigi Mangione was sentenced Friday to 35 years in prison, with five years of supervised release, for the 2024 killing of UnitedHealthcare CEO Brian Thompson, marking a major development in a case that captured national attention and left t"
+    },
+    {
+     "id": "s1-14",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Luigi Mangione Sentenced To 35 Years In Murder Of UnitedHealthCare CEO",
+     "url": "https://dailycaller.com/2026/12/18/luigi-mangione-unitedhealthcare-ceo-brian-thompson-guilty-35-years",
+     "published": "2026-12-18T22:09:59.000Z",
+     "summary": ""
+    },
+    {
+     "id": "s1-15",
+     "side": "right",
+     "outlet": "New York Post",
+     "outletId": "nypost",
+     "caution": true,
+     "access": "free",
+     "headline": "Luigi Mangione sentenced to more than 35 years in prison for execution of UnitedHealthcare CEO Brian Thompson",
+     "url": "https://nypost.com/2026/12/18/us-news/luigi-mangione-sentenced-for-nyc-execution-of-unitedhealthcare-ceo-brian-thompson/",
+     "published": "2026-12-18T21:24:35.000Z",
+     "summary": "Ivy Leaguer-turned-coldblooded killer Luigi Mangione was sentenced Friday after fatally shooting the head of the world’s largest health-insurance company in a chilling political assassination."
+    },
+    {
+     "id": "s1-16",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Luigi Mangione is SPARED life in prison: CEO killer sentenced to 35 years behind bars as judge says it was 'deep moral evil'… but not terrorism",
+     "url": "https://www.dailymail.com/news/article-16380563/luigi-mangione-sentence-killing-unitedhealthcare-ceo-brian-thompson.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-18T21:45:11.000Z",
+     "summary": "Luigi Mangione, 28, pleaded guilty to federal stalking charges and admitted to gunning down UnitedHealthcare CEO Brian Thompson on a New York City street."
+    },
+    {
+     "id": "s1-17",
+     "side": "right",
+     "outlet": "New York Post",
+     "outletId": "nypost",
+     "caution": true,
+     "access": "free",
+     "headline": "Mom of Luigi Mangione victim Brian Thompson speaks out ahead sentencing, reveals her heartbreaking last text to son",
+     "url": "https://nypost.com/2026/12/18/us-news/brian-thompsons-mom-speaks-out-ahead-of-luigi-mangione-sentencing-reveals-sons-heartbreaking-last-text/",
+     "published": "2026-12-18T12:08:21.000Z",
+     "summary": "Ahead of Luigi Mangione's sentencing, Brian Thompson's mother Pat revealed the last text she sent her son 50 minutes before his murder."
+    },
+    {
+     "id": "s1-18",
+     "side": "right",
+     "outlet": "New York Post",
+     "outletId": "nypost",
+     "caution": true,
+     "access": "free",
+     "headline": "Luigi Mangione in ‘sorry’ state as he tearfully begs to dodge life sentence",
+     "url": "https://nypost.com/2026/12/18/us-news/luigi-mangione-in-sorry-state-as-he-tearfully-begs-to-dodge-life-sentence/",
+     "published": "2026-12-18T21:14:12.000Z",
+     "summary": "Luigi Mangione was in a “sorry’’ state in Manhattan federal court Friday as he begged to escape a life sentence."
+    },
+    {
+     "id": "s1-19",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Luigi Mangione Gets 35 Years, 5 Months for UnitedHealthcare CEO Killing",
+     "url": "https://www.breitbart.com/crime/2026/12/18/luigi-mangione-gets-35-years-5-months-for-unitedhealthcare-ceo-killing/",
+     "published": "2026-12-18T23:14:14.000Z",
+     "summary": "Luigi Mangione will serve 35 years and five months in federal prison for stalking and killing UnitedHealthcare chief executive Brian Thompson, a Manhattan federal judge ruled Friday. The post Luigi Mangione Gets 35 Years, 5 Months for Unite"
+    },
+    {
+     "id": "s1-20",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Luigi Mangione sentenced to 35 years for murder of UnitedHealthcare CEO Brian Thompson",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNlRvQXZFMGZFYjYtVDRDc3Z3ZjMtN3U1dHBrR3ZoendGZWZaeXBIMXlFSFlxQmNnamJZNGpmX18ta09YY0RiS3B3Zi1wUTEtcE4zRjNwalQzem1sczY5LS1COGhZUk5mTENGRUUtQVBWa090bDhxWkE4WHBBWUNoNEFKMEFHVlQteVNPd05uSVFiVnJRWTltN0FyeDhXb0xYVEo5ZVI4aW9lTHJ5dEVkWVo4SDNhVjcwRFE?oc=5",
+     "published": "2026-12-19T03:34:15.000Z",
+     "summary": "Luigi Mangione sentenced to 35 years for murder of UnitedHealthcare CEO Brian Thompson One America News Network"
+    },
+    {
+     "id": "s1-21",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "BREAKING: Biden-Appointed Judge Sentences Luigi Mangione to 35 Years and Five Months in Prison in Killing of UnitedHealthcare CEO",
+     "url": "https://www.thegatewaypundit.com/2026/12/breaking-biden-appointed-judge-sentences-luigi-mangione-35/",
+     "published": "2026-12-18T21:40:09.000Z",
+     "summary": "A federal judge on Friday sentenced Luigi Mangione, 28, to more than 35 years in prison in the killing of United Healthcare CEO Brian Thompson. The post BREAKING: Biden-Appointed Judge Sentences Luigi Mangione to 35 Years and Five Months in"
+    },
+    {
+     "id": "s1-22",
+     "side": "far_right",
+     "outlet": "American Greatness",
+     "outletId": "amgreatness",
+     "caution": true,
+     "access": "free",
+     "headline": "Mangione Sentenced to About 35 Years in Murder of UnitedHealthcare CEO",
+     "url": "https://amgreatness.com/2026/12/19/mangione-sentenced-to-about-35-years-in-murder-of-unitedhealthcare-ceo/",
+     "published": "2026-12-19T09:17:31.000Z",
+     "summary": "\"The defendant intended for his crime to send a message and impact the actions of others.\" Source"
+    },
+    {
+     "id": "s1-23",
+     "side": "far_right",
+     "outlet": "WND",
+     "outletId": "wnd",
+     "caution": true,
+     "access": "free",
+     "headline": "Biden-appointed judge gives Luigi Mangione 35 years behind bars for killing insurance executive",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcjRYdVRjdVlESnpTM2NtWkVsOC1IMHdDYnp5bjF4YVZZREVYcjJoVTQ5X3dfaG9UbVJsd3o4elNuRVhaQk5qTWdsZHNFNnF4NmNrWjNDQ3Q0Yy1iOWtDR3BKbUVRdGJPQWZFVlVRaldycS02Ykdmd19VX1l0M2NwWVJxdld1TmM?oc=5",
+     "published": "2026-12-18T23:23:08.000Z",
+     "summary": "Biden-appointed judge gives Luigi Mangione 35 years behind bars for killing insurance executive WorldNetDaily"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 15,
+   "sides": {
+    "far_left": 2,
+    "left": 3,
+    "centre": 5,
+    "right": 3,
+    "far_right": 2
+   },
+   "written5": true,
+   "lead": "s2-8",
+   "items": [
+    {
+     "id": "s2-1",
+     "side": "far_left",
+     "outlet": "Left Voice",
+     "outletId": "leftvoice",
+     "caution": true,
+     "access": "free",
+     "headline": "Major Defeat for Trump as Congress Overturns Veto of Epstein Bill",
+     "url": "https://www.leftvoice.org/major-defeat-for-trump-as-congress-overturns-his-veto-of-epstein-files-bill/",
+     "published": "2026-12-18T17:25:24.000Z",
+     "summary": "With overwhelming support from both Republicans and Democrats, both houses rejected the president's attempt to block the release of new documents related to Jeffrey Epstein. The defeat exposes divisions within his own party and deepens doub"
+    },
+    {
+     "id": "s2-2",
+     "side": "far_left",
+     "outlet": "Truthout",
+     "outletId": "truthout",
+     "caution": false,
+     "access": "free",
+     "headline": "Epstein Survivors Sue DOJ, Dem Lawmaker Demands AG Blanche Release More Files",
+     "url": "https://truthout.org/articles/epstein-survivors-sue-doj-dem-lawmaker-demands-ag-blanche-release-more-files/",
+     "published": "2026-12-18T20:04:13.000Z",
+     "summary": "The DOJ's past negligence “exposed these survivors to danger, harassment, and retraumatization,” Epstein survivors said."
+    },
+    {
+     "id": "s2-3",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump oddly claims Republicans called to apologize for overriding his Epstein files veto",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-epstein-files-veto-republicans-b3105553.html",
+     "published": "2026-12-18T22:20:44.000Z",
+     "summary": "The president insists he’s ‘more popular now’ than ever with the GOP despite nearly unanimous rebuke from Congress"
+    },
+    {
+     "id": "s2-4",
+     "side": "left",
+     "outlet": "Democracy Now!",
+     "outletId": "democracynow",
+     "caution": false,
+     "access": "free",
+     "headline": "Epstein Files: In Major Rebuke, Congress Overturns Trump Veto, Forcing Release of Millions of Pages",
+     "url": "http://www.democracynow.org/2026/12/18/epstein_files_transparency_act",
+     "published": "2026-12-18T13:14:56.000Z",
+     "summary": "The House of Representatives and the Senate voted swiftly on Thursday to overturn President Donald Trump’s veto of a new Epstein Files Transparency Act, which he blocked late Wednesday with less than an hour to go before it would have gone"
+    },
+    {
+     "id": "s2-5",
+     "side": "left",
+     "outlet": "Slate",
+     "outletId": "slate",
+     "caution": false,
+     "access": "metered",
+     "headline": "Off-the-Record: It’s Beginning To Look A Lot Like the Epstein Files",
+     "url": "https://slate.com/podcasts/what-next/2026/12/what-nexts-holiday-gift-guide?via=rss",
+     "published": "2026-12-18T18:00:00.000Z",
+     "summary": "Yeah, but did you see this new bucket?"
+    },
+    {
+     "id": "s2-6",
+     "side": "left",
+     "outlet": "Slate",
+     "outletId": "slate",
+     "caution": false,
+     "access": "metered",
+     "headline": "What Could Possibly Be Hiding in the Epstein Files That Is Scaring Trump So Much? I Have Some Ideas.",
+     "url": "https://slate.com/news-and-politics/2026/12/donald-trump-epstein-files-veto-override-congress.html?via=rss",
+     "published": "2026-12-18T17:33:13.000Z",
+     "summary": "It’s disturbing to ponder what else we could possibly learn about Donald Trump at this point."
+    },
+    {
+     "id": "s2-7",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "The fine print in the new Epstein files law that ties Trump’s hands",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-epstein-files-laken-riley-act-thomas-massie-b3105420.html",
+     "published": "2026-12-18T17:35:03.000Z",
+     "summary": "Thomas Massie’s bill was modeled after Trump’s favorite piece of legislation"
+    },
+    {
+     "id": "s2-8",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "What will happen to Epstein files after Congress overrides Trump veto?",
+     "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-18T19:17:00.000Z",
+     "summary": "In a historic vote, the US Congress has overturned the president's veto of the Epstein Files Transparency Act II, which has now gone into effect. What's next?"
+    },
+    {
+     "id": "s2-9",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Epstein files: Trump says he has ‘nothing to hide’ as Congress overrides veto",
+     "url": "https://www.france24.com/en/epstein-files-trump-says-he-has-nothing-to-hide-as-congress-overrides-veto",
+     "published": "2026-12-18T15:42:49.000Z",
+     "summary": "US President Donald Trump says he has \"nothing to hide\" after Congress stunningly overturned his veto on a bill to force the release of files on late sex offender Jeffrey Epstein."
+    },
+    {
+     "id": "s2-10",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Congress overrides Trump's veto of the Epstein bill - what happens now?",
+     "url": "https://www.france24.com/en/americas/20261218-congress-overrides-trump-s-veto-of-the-epstein-bill-what-happens-now",
+     "published": "2026-12-18T15:00:51.000Z",
+     "summary": "US lawmakers on Thursday overrode President Donald Trump’s veto of a bill seeking the release of more records relating to disgraced financier Jeffrey Epstein in an overwhelming rebuke of the White House. The administration is now considerin"
+    },
+    {
+     "id": "s2-11",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Tulsi Gabbard backs override of Trump’s Epstein veto",
+     "url": "https://thehill.com/homenews/administration/6290102-tulsi-gabbard-backs-override-of-trumps-epstein-veto/",
+     "published": "2026-12-18T14:48:59.000Z",
+     "summary": "Former Director of National Intelligence Tulsi Gabbard on Thursday backed Congress’s decision to override President Trump’s veto of a second bill aimed at enforcing the release of records related to convicted sex offender Jeffrey Epstein. I"
+    },
+    {
+     "id": "s2-12",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "US Congress overrides Trump's Epstein veto in humiliating rebuke",
+     "url": "https://www.france24.com/en/video/20261218-us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke",
+     "published": "2026-12-18T15:48:57.000Z",
+     "summary": "US lawmakers voted overwhelmingly Thursday to override Donald Trump's veto of a bill to force the release of more files on Jeffrey Epstein, with Republicans joining Democrats to hand a stunning rebuke to the weakened president. Trump, whose"
+    },
+    {
+     "id": "s2-13",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump says lawmakers called him to apologize for overriding veto on Epstein bill",
+     "url": "https://thehill.com/homenews/administration/6291975-lawmakers-apologize-trump-epstein-bill/",
+     "published": "2026-12-18T22:12:04.000Z",
+     "summary": "President Trump told reporters Friday that Republican lawmakers called him to apologize for the votes to override his veto on the Epstein Files Transparency Act II this week. “They called me, and they apologized,” Trump said during a meetin"
+    },
+    {
+     "id": "s2-14",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Decoding Trump’s Epstein veto: Executive privilege or self-protection?",
+     "url": "https://thehill.com/opinion/white-house/6289375-trump-vetoes-epstein-transparency-act/",
+     "published": "2026-12-18T16:30:00.000Z",
+     "summary": "Is Trump’s veto of Epstein Transparency Act II a tacit admission of guilt?"
+    },
+    {
+     "id": "s2-15",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
+     "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo",
+     "published": "2026-12-19T03:33:24.000Z",
+     "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case."
+    },
+    {
+     "id": "s2-16",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Oklahoma attorney general sues Blanche over Epstein files’ release",
+     "url": "https://thehill.com/homenews/state-watch/6292203-oklahoma-sues-blanche-epstein-files/",
+     "published": "2026-12-18T23:23:13.000Z",
+     "summary": "Oklahoma Attorney General Gentner Drummond (R) has filed a lawsuit against Attorney General Todd Blanche, demanding the release of information about crimes against the state’s residents related to Jeffrey Epstein. The suit comes a day after"
+    },
+    {
+     "id": "s2-17",
+     "side": "centre",
+     "outlet": "The Christian Science Monitor",
+     "outletId": "csmonitor",
+     "caution": false,
+     "access": "paid",
+     "headline": "With Epstein files act in place, door opens for greater flow of information",
+     "url": "https://www.csmonitor.com/USA/Politics/2026/1218/epstein-files-trump-veto-congress?icid=rss",
+     "published": "2026-12-18T21:04:03.000Z",
+     "summary": "Congress rejected President Donald Trump’s veto of a bill that likely will result in the public release of more files about convicted sex offender Jeffrey Epstein."
+    },
+    {
+     "id": "s2-18",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "DeSantis flamed after weighing in on Trump’s Epstein files veto",
+     "url": "https://www.foxnews.com/politics/desantis-flamed-weighing-trumps-epstein-files-veto",
+     "published": "2026-12-18T15:58:56.000Z",
+     "summary": "Ron DeSantis backs Congress' veto override of the Epstein Files Transparency Act II, saying Florida released the Epstein records from Palm Beach years ago."
+    },
+    {
+     "id": "s2-19",
+     "side": "right",
+     "outlet": "National Review",
+     "outletId": "nationalreview",
+     "caution": false,
+     "access": "unknown",
+     "headline": "The Crushing Banality of the Epstein Veto Override",
+     "url": "https://www.nationalreview.com/article/the-crushing-banality-of-the-epstein-veto-override",
+     "published": "2026-12-18T16:17:20.000Z",
+     "summary": "Even if Congress could provide the public with accountability, they’re not getting it from this bill."
+    },
+    {
+     "id": "s2-20",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump's young assistant Natalie Harp's desperate attempt to save him minutes before humiliating release of Epstein files with text flurry",
+     "url": "https://www.dailymail.com/news/article-16379925/trump-natalie-harp-epstein-files-veto.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-18T21:32:01.000Z",
+     "summary": "It was the most significant rebuke Trump has taken from his own party since Republicans lost their congressional majority in November."
+    },
+    {
+     "id": "s2-21",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Tulsi Gabbard Goes Scorched Earth On Trump Over Epstein Bill Veto Firestorm",
+     "url": "https://www.zerohedge.com/political/tulsi-gabbard-goes-scorched-earth-trump-over-epstein-bill-veto-firestorm",
+     "published": "2026-12-18T17:20:00.000Z",
+     "summary": "Tulsi Gabbard Goes Scorched Earth On Trump Over Epstein Bill Veto Firestorm Former Director of National Intelligence Tulsi Gabbard broke ranks with President Donald Trump Thursday, applauding Congress for overriding her former boss's veto o"
+    },
+    {
+     "id": "s2-22",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "Democrat Rep. Summer Lee Calls Trump a ‘Pedophile’ After Epstein Bill Veto — Warns ‘Justice is Coming’",
+     "url": "https://www.thegatewaypundit.com/2026/12/democrat-rep-summer-lee-calls-trump-pedophile-after/",
+     "published": "2026-12-19T01:40:14.000Z",
+     "summary": "Democratic Rep. The post Democrat Rep. Summer Lee Calls Trump a ‘Pedophile’ After Epstein Bill Veto — Warns ‘Justice is Coming’ appeared first on The Gateway Pundit."
+    },
+    {
+     "id": "s2-23",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Every Epstein File That Mentions Trump, By Christmas Eve: Dems Put New Law To The Test",
+     "url": "https://www.zerohedge.com/political/every-epstein-file-mentions-trump-christmas-eve-dems-put-new-law-test",
+     "published": "2026-12-18T15:40:00.000Z",
+     "summary": "Every Epstein File That Mentions Trump, By Christmas Eve: Dems Put New Law To The Test House Oversight Democrats moved within hours of Congress overriding President Trump's veto of the Epstein Files Transparency Act II, demanding that Attor"
+    },
+    {
+     "id": "s2-24",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "Watch Live: AG Todd Blanche Reveals the REAL Reason Behind Trump’s Epstein Bill Veto — Plus the Explosive Line in Trump’s Veto Message Naming the Clintons & Reid Hoffman That Nobody Is Talking About and More!",
+     "url": "https://www.thegatewaypundit.com/2026/12/watch-live-ag-todd-blanche-reveals-real-reason/",
+     "published": "2026-12-18T21:29:23.000Z",
+     "summary": "CLICK HERE TO WATCH RIGHT NOW! The post Watch Live: AG Todd Blanche Reveals the REAL Reason Behind Trump’s Epstein Bill Veto — Plus the Explosive Line in Trump’s Veto Message Naming the Clintons & Reid Hoffman That Nobody Is Talking About a"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 8,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 7,
+    "right": 0,
+    "far_right": 1
+   },
+   "written5": false,
+   "lead": "s3-1",
+   "items": [
+    {
+     "id": "s3-1",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "U.S. soldier convicted of wire fraud over bets on Maduro capture",
+     "url": "https://www.upi.com/Top_News/US/2026/12/18/soldier-convicted-wire-fraud-polymarket/9791797637993/",
+     "published": "2026-12-19T00:02:52.000Z",
+     "summary": "A jury convicted a U.S. special forces soldier of wire fraud over bets he placed on the capture of former Venezuelan President Nicolas Maduro."
+    },
+    {
+     "id": "s3-2",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "US soldier convicted of fraud for Polymarket bets on Maduro's capture",
+     "url": "https://www.dw.com/en/us-soldier-convicted-of-fraud-for-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-19T01:54:00.000Z",
+     "summary": "A US soldier was accused of using his knowledge of plans to capture Venezuelan President Nicolas Maduro to make over $400,000 on Polymarket."
+    },
+    {
+     "id": "s3-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "US soldier who bet $400K on Maduro’s capture found guilty of wire fraud",
+     "url": "https://thehill.com/regulation/court-battles/6292398-soldier-guilty-maduro-bet/",
+     "published": "2026-12-19T01:30:32.000Z",
+     "summary": "The U.S. soldier who allegedly made $400,000 off a Polymarket trade regarding the capture of Venezuelan President Nicolás Maduro was found guilty of wire fraud on Friday. A federal jury in Manhattan delivered the guilty verdict against U.S."
+    },
+    {
+     "id": "s3-4",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "US soldier who bet over $400k on Maduro's capture found guilty of wire fraud",
+     "url": "https://news.sky.com/story/us-soldier-who-helped-capture-nicolas-maduro-guilty-of-wire-fraud-after-betting-over-400k-on-his-removal-13625528",
+     "published": "2026-12-19T01:51:00.000Z",
+     "summary": "A US soldier who was on the team that captured Nicolas Maduro has been found guilty of wire fraud after betting on the Venezuelan leader's removal on Polymarket."
+    },
+    {
+     "id": "s3-5",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+     "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+     "published": "2026-12-19T04:28:46.000Z",
+     "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing."
+    },
+    {
+     "id": "s3-6",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+     "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o",
+     "published": "2026-12-19T00:12:39.000Z",
+     "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture."
+    },
+    {
+     "id": "s3-7",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "US soldier who helped capture Maduro convicted for betting on ex-Venezuelan leader’s ouster",
+     "url": "https://www.france24.com/en/americas/20261219-us-soldier-who-helped-capture-maduro-convicted-for-betting-on-ex-venezuelan-leader-s-ouster",
+     "published": "2026-12-19T09:56:18.000Z",
+     "summary": "An American soldier who helped capture Venezuela’s ex-leader Nicolas Maduro and made online bets on his ouster, has been convicted of wire fraud. The US Special Forces soldier placed more than $30,000 in 13 bets on Polymarket just days befo"
+    },
+    {
+     "id": "s3-8",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "JUST IN: US Special Forces Soldier Who Used Classified Information to Profit $400,000 on Maduro Capture with Polymarket Bets Found Guilty of Wire Fraud",
+     "url": "https://www.thegatewaypundit.com/2026/12/just-us-army-soldier-who-bet-maduro-capture/",
+     "published": "2026-12-18T23:20:07.000Z",
+     "summary": "The US Army soldier who was arrested and charged in April for using classified information to profit more than $400,00 on the capture of Maduro by betting on Polymarket, a prediction marketplace, was found guilty of wire fraud on Friday and"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 6,
+   "sides": {
+    "far_left": 1,
+    "left": 1,
+    "centre": 2,
+    "right": 1,
+    "far_right": 1
+   },
+   "written5": true,
+   "lead": "s4-6",
+   "items": [
+    {
+     "id": "s4-1",
+     "side": "far_left",
+     "outlet": "Truthout",
+     "outletId": "truthout",
+     "caution": false,
+     "access": "free",
+     "headline": "Senate Sends Farm Bill With Delay to SNAP Funding Changes to Trump’s Desk",
+     "url": "https://truthout.org/articles/senate-sends-farm-bill-with-delay-to-snap-funding-changes-to-trumps-desk/",
+     "published": "2026-12-18T19:00:00.000Z",
+     "summary": "The bill also allows year-round sales of 15 percent ethanol fuel, which causes more air pollution than regular gasoline."
+    },
+    {
+     "id": "s4-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "US Senate passes farm bill and sends it to Trump’s desk",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/farm-bill-passes-senate-trump-e15-beef-labels-b3105412.html",
+     "published": "2026-12-18T16:58:29.000Z",
+     "summary": "The 88-9 vote ends years of partisan divide among lawmakers"
+    },
+    {
+     "id": "s4-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Senate passes first farm bill since 2018; pauses SNAP cuts",
+     "url": "https://www.upi.com/Top_News/US/2026/12/18/bs-us-senate-passes-farm-bill/6541797534788/",
+     "published": "2026-12-18T18:23:29.000Z",
+     "summary": "The U.S. Senate passed a five-year, $1.4 trillion farm bill that will reauthorize existing farm programs and delay cuts to SNAP until 2030."
+    },
+    {
+     "id": "s4-4",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Senate passes $1.4 trillion farm bill delaying SNAP cuts until 2030",
+     "url": "https://thehill.com/homenews/senate/6288468-senate-passes-trillion-dollar-farm-bill/",
+     "published": "2026-12-18T15:48:14.000Z",
+     "summary": "The Senate voted overwhelmingly on Friday to pass a five-year, $1.4 trillion reauthorization of farm programs that also would delay the implementation of cuts to the Supplemental Nutrition Assistance Program (SNAP) for two years. The Senate"
+    },
+    {
+     "id": "s4-5",
+     "side": "right",
+     "outlet": "Reason",
+     "outletId": "reason",
+     "caution": false,
+     "access": "free",
+     "headline": "Congress Votes To Ban Chinese Cars for 15 Years, or Longer",
+     "url": "https://reason.com/2026/12/18/congress-votes-to-ban-chinese-cars-for-15-years-or-longer/",
+     "published": "2026-12-18T20:30:12.000Z",
+     "summary": "Supporters say the ban protects national security, but it mostly just protects American automakers from competition."
+    },
+    {
+     "id": "s4-6",
+     "side": "far_right",
+     "outlet": "The National Pulse",
+     "outletId": "nationalpulse",
+     "caution": true,
+     "access": "free",
+     "headline": "U.S. Senate Passes Bill to Ban Chinese-Linked Cars",
+     "url": "https://thenationalpulse.com/2026/12/18/u-s-senate-passes-bill-to-ban-chinese-linked-cars/",
+     "published": "2026-12-18T19:00:54.000Z",
+     "summary": "The U.S. Senate has passed a bill that would ban Chinese-linked cars and connected car technology from America through at least 2042. It cleared only after Republican Sen. Bernie Moreno loosened ownership rules that Sen. Rand Paul said targ"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 5,
+   "sides": {
+    "far_left": 1,
+    "left": 1,
+    "centre": 1,
+    "right": 1,
+    "far_right": 1
+   },
+   "written5": true,
+   "lead": "s5-4",
+   "items": [
+    {
+     "id": "s5-1",
+     "side": "far_left",
+     "outlet": "Novara Media",
+     "outletId": "novara",
+     "caution": true,
+     "access": "free",
+     "headline": "Establishment Rounds on Burnham Over Lords Abolition",
+     "url": "https://novaramedia.com/2026/12/18/establishment-rounds-on-burnham-over-lords-abolition/",
+     "published": "2026-12-18T20:08:35.000Z",
+     "summary": "The fallout from Burnham’s announced abolition of The Lords continues. Plus: Gadi Eisenkot is following in the bloody footsteps of his predecessor, we interview a director of Amnesty International about the state of human rights in 2026 and"
+    },
+    {
+     "id": "s5-2",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
+     "url": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
+     "published": "2026-12-18T16:34:16.000Z",
+     "summary": "The British prime minister’s plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors."
+    },
+    {
+     "id": "s5-3",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "UK PM wants to replace the unelected chamber with an elected Senate",
+     "url": "https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate",
+     "published": "2026-12-18T23:00:36.000Z",
+     "summary": "Britain cannot be a museum state. Prime minister Andy Burnham defends his plan to scrap one the country's oldest institutions, the House of Lords in a ten year plan. The King has intervened, with Buckingham Palace issuing a rare statement o"
+    },
+    {
+     "id": "s5-4",
+     "side": "right",
+     "outlet": "The American Conservative",
+     "outletId": "amconmag",
+     "caution": false,
+     "access": "free",
+     "headline": "Burnham’s Plans to Abolish the House of Lords Meet Furious Opposition",
+     "url": "https://www.theamericanconservative.com/burnhams-plans-to-abolish-the-house-of-lords-meet-furious-opposition/",
+     "published": "2026-12-19T05:01:00.000Z",
+     "summary": "The gambit may be intended to justify an early general election. The post Burnham’s Plans to Abolish the House of Lords Meet Furious Opposition appeared first on The American Conservative."
+    },
+    {
+     "id": "s5-5",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "British PM Moves To Abolish 700-Year-Old House Of Lords As Top Peer Warns Of US-Style Gridlock",
+     "url": "https://www.zerohedge.com/geopolitical/british-pm-moves-abolish-700-year-old-house-lords-top-peer-warns-us-style-gridlock",
+     "published": "2026-12-19T09:40:00.000Z",
+     "summary": "British PM Moves To Abolish 700-Year-Old House Of Lords As Top Peer Warns Of US-Style Gridlock Authored by Rachel Roberts via The Epoch Times, British Prime Minister Andy Burnham on Thursday announced plans to sweep away centuries of parlia"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rank": 6,
+   "outlets": 5,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 3,
+    "right": 0,
+    "far_right": 1
+   },
+   "written5": true,
+   "lead": "s6-2",
+   "items": [
+    {
+     "id": "s6-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "German States Vote to Explore a Ban on the Far-Right AfD Party",
+     "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html",
+     "published": "2026-12-18T18:49:14.000Z",
+     "summary": "It was not clear whether the move would lead to a ban against the Alternative for Germany party, which has jolted German politics with its electoral success."
+    },
+    {
+     "id": "s6-2",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "German states back motion which could lead to ban of far-right AfD party",
+     "url": "https://news.sky.com/story/german-states-back-motion-which-could-lead-to-ban-of-far-right-afd-party-13625362",
+     "published": "2026-12-18T15:46:00.000Z",
+     "summary": "Germany’s upper house of parliament has backed a non-binding motion which could lead to a ban on the far-right Alternative for Germany (AfD) party."
+    },
+    {
+     "id": "s6-3",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "German states back commission to assess possible ban on far-right AfD",
+     "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o",
+     "published": "2026-12-18T15:51:58.000Z",
+     "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution."
+    },
+    {
+     "id": "s6-4",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Germany news: Coalition divided over approach to AfD ban",
+     "url": "https://www.dw.com/en/germany-news-coalition-divided-over-approach-to-afd-ban/live-80260581?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-18T13:05:00.000Z",
+     "summary": "Germany's governing coalition showed signs of division over a possible ban on the far-right AfD. The party itself accused its political opponents of trying to sideline it. Follow DW for the latest."
+    },
+    {
+     "id": "s6-5",
+     "side": "far_right",
+     "outlet": "The National Pulse",
+     "outletId": "nationalpulse",
+     "caution": true,
+     "access": "free",
+     "headline": "Germany’s Upper House Votes to Launch Legal Review Aimed at Banning the AfD",
+     "url": "https://thenationalpulse.com/2026/12/18/germany-upper-house-votes-legal-review-banning-afd-first-state-government/",
+     "published": "2026-12-18T13:46:17.000Z",
+     "summary": "Germany’s Bundesrat, the upper house representing its 16 states, has voted to launch a legal review aimed at banning the populist Alternative for Germany (AfD), ten days after the party formed its first state government. This story is part"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rank": 7,
+   "outlets": 4,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 1,
+    "right": 1,
+    "far_right": 1
+   },
+   "written5": true,
+   "lead": "s7-4",
+   "items": [
+    {
+     "id": "s7-1",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "Hegseth Give Bonkers Speech on “Bibles, Babies, Borders, and Bullets”",
+     "url": "https://newrepublic.com/post/219248/pete-hegseth-bonkers-speech-turning-point-usa",
+     "published": "2026-12-18T19:36:17.000Z",
+     "summary": "Defense Secretary Pete Hegseth has a stupid new slogan. Speaking at the second day of Turning Point USA’s annual Americafest, Hegseth recited what he believed were the “founding pillars” in defending the republic. “I’ve landed on the four B"
+    },
+    {
+     "id": "s7-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Hegseth pushes ‘Bibles, babies, borders and bullets’ in Turning Point USA speech",
+     "url": "https://thehill.com/policy/defense/6292235-pentagon-sec-religious-rhetoric-speech/",
+     "published": "2026-12-18T23:24:10.000Z",
+     "summary": "Defense Secretary Pete Hegseth used an appearance at Turning Point USA’s annual conference Friday to preach his vision for the country, summed up as “Bibles, babies, borders and bullets.” In a nearly 25-minute speech that did not mention th"
+    },
+    {
+     "id": "s7-3",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Hegseth lays out his four B’s guiding principles: Bibles, babies, borders, bullets",
+     "url": "https://www.washingtonexaminer.com/policy/defense/4839723/hegseth-lays-out-his-four-bs-guiding-principles-bibles-babies-borders-bullets-vision-of-christian-nation/",
+     "published": "2026-12-18T20:15:28.000Z",
+     "summary": "Secretary of War Pete Hegseth laid out his four B’s guiding principles for the United States at TPUSA’s Amfest conference — Bibles, babies, borders, bullets. In his appearance at the conservative conference in Phoenix, the secretary of war"
+    },
+    {
+     "id": "s7-4",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Hegseth outlines guiding principles for America: Bibles, babies, borders and bullets",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQckJnZGRPZDZyR2o2ck1qbFo1eHFhWkJKVVg3cnN4TkV1ZzVLTGFxMTFJclVCcWlqMUdiQWJnVkJTRzd3aGJKRm5hRUpvOHRWd1Q1ZFNWSjNYRU1MTmlYNjNtZnI5MEVKUmtvQnRjRGFaV3dWcDNoT01Vb01RRlozaW8tUlA0cVo1cEJzeVl3ZXZHSWVIU1d1MXBvZ3A0N2F0Z0J1RndBRS04RFFB?oc=5",
+     "published": "2026-12-19T03:34:15.000Z",
+     "summary": "Hegseth outlines guiding principles for America: Bibles, babies, borders and bullets One America News Network"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rank": 8,
+   "outlets": 4,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 0,
+    "right": 1,
+    "far_right": 3
+   },
+   "written5": false,
+   "lead": "s8-2",
+   "items": [
+    {
+     "id": "s8-1",
+     "side": "right",
+     "outlet": "New York Post",
+     "outletId": "nypost",
+     "caution": true,
+     "access": "free",
+     "headline": "Arkansas Supreme Court chief justice challenges suspension amid bar exam scandal",
+     "url": "https://nypost.com/2026/12/19/us-news/arkansas-supreme-court-chief-justice-karen-baker-appeals-suspension-after-bar-exam-scandal/",
+     "published": "2026-12-19T09:36:47.000Z",
+     "summary": "The chief justice of the Arkansas Supreme Court has challenged her suspension from the bench following a grade-tampering scandal that elevated bar exam scores of dozens of aspiring attorneys."
+    },
+    {
+     "id": "s8-2",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Arkansas Supreme Court Chief Justice Karen Baker Suspended After Son's Bar Exam Grades Were ‘Elevated to Passing' in Score Manipulation Scheme",
+     "url": "https://www.breitbart.com/politics/2026/12/18/video-arkansas-supreme-court-suspends-chief-justice-karen-baker-citing-bar-exam-scandal/",
+     "published": "2026-12-18T20:13:59.000Z",
+     "summary": "The Arkansas Supreme Court has suspended Chief Justice Karen Baker amid a bar exam scandal, and Gov. Sarah Huckabee Sanders (R) is calling for her to resign. The post Arkansas Supreme Court Chief Justice Karen Baker Suspended After Son’s Ba"
+    },
+    {
+     "id": "s8-3",
+     "side": "far_right",
+     "outlet": "TheBlaze",
+     "outletId": "blaze",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Arkansas chief justice suspended over bar exam fiasco that allegedly helped her son pass",
+     "url": "https://www.theblaze.com/news/arkansas-chief-justice-suspended-over-bar-exam-fiasco-that-allegedly-helped-her-son-pass",
+     "published": "2026-12-18T21:05:00.000Z",
+     "summary": "The chief justice of the Arkansas Supreme Court has been suspended from the bench as the fallout over a bar exam scandal continues. On Thursday, the state high court suspended Chief Justice Karen Baker \"effective immediately\" after her alle"
+    },
+    {
+     "id": "s8-4",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Arkansas' Chief Justice Suspended After Son Allegedly Passed The Bar On A Doctored Score",
+     "url": "https://www.zerohedge.com/political/arkansas-chief-justice-suspended-after-son-allegedly-passed-bar-doctored-score",
+     "published": "2026-12-18T14:30:00.000Z",
+     "summary": "Arkansas' Chief Justice Suspended After Son Allegedly Passed The Bar On A Doctored Score Authored by Craig Shoup via The Epoch Times, The chief justice of the Arkansas Supreme Court was suspended Thursday following a bar exam test score sca"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rank": 9,
+   "outlets": 3,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 1,
+    "right": 0,
+    "far_right": 1
+   },
+   "written5": true,
+   "lead": "s9-3",
+   "items": [
+    {
+     "id": "s9-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Richard Allen’s Delphi murder convictions and 130-year sentence overturned",
+     "url": "https://www.independent.co.uk/news/world/americas/crime/richard-allen-convictions-overturned-delphi-murders-b3105372.html",
+     "published": "2026-12-18T17:01:29.000Z",
+     "summary": "The Indiana Court of Appeals ruled in a 2-1 vote that he did not receive a fair trial"
+    },
+    {
+     "id": "s9-2",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Appeals court overturns Richard Allen's conviction in teen murders",
+     "url": "https://www.upi.com/Top_News/US/2026/12/18/richard-allen-indiana-appeals-court-overturned/6081797642737/",
+     "published": "2026-12-19T01:19:02.000Z",
+     "summary": "An Indiana appeals court overturned the murder convictions of Richard Allen, who was sentenced to 130 years in for the killing of two teenage girls."
+    },
+    {
+     "id": "s9-3",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Indiana appeals court overturns Richard Allen’s convictions in Delphi murders, orders new trial",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSE53ZmRMWEphd3VwZGZhMVBwZTEtR2N5TnFicjRJWGpMTzQ2Vk5aS1FSZ0dPS21oeTUwdmt3NUI3X0ZMMzl2MDFsQ0YzV0tKUzh3SzJYRWlpM0tBdjN3X1duaU1SSmRweklUR0xtQjlPbnFwd3plbUh3eUlnV1RoNFhhdDNaQTg4bUpWWk9LU2EwRmcxYnpIeUd4bFg3SmY5MVB4MlFBNkZIMVc3RGVfMG1nUUxHMnBqRS1sVHUxLWJkZw?oc=5",
+     "published": "2026-12-19T03:50:18.000Z",
+     "summary": "Indiana appeals court overturns Richard Allen’s convictions in Delphi murders, orders new trial One America News Network"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rank": 10,
+   "outlets": 3,
+   "sides": {
+    "far_left": 1,
+    "left": 1,
+    "centre": 0,
+    "right": 0,
+    "far_right": 1
+   },
+   "written5": true,
+   "lead": "s10-2",
+   "items": [
+    {
+     "id": "s10-1",
+     "side": "far_left",
+     "outlet": "Truthout",
+     "outletId": "truthout",
+     "caution": false,
+     "access": "free",
+     "headline": "Report: Trump Admin Conducting “High-Level” Planning for Cuba Military Operation",
+     "url": "https://truthout.org/articles/report-trump-admin-conducting-high-level-planning-for-cuba-military-operation/",
+     "published": "2026-12-18T18:32:54.000Z",
+     "summary": "Covert special operations forces are a major feature of plans being drawn up, new reporting finds."
+    },
+    {
+     "id": "s10-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "US begins high-level military planning for possible operation in Cuba, report claims",
+     "url": "https://www.independent.co.uk/news/world/americas/cuba-us-military-trump-operation-planning-b3105491.html",
+     "published": "2026-12-18T21:54:15.000Z",
+     "summary": "Trump administration officials have been threatening for months to intervene in Cuba"
+    },
+    {
+     "id": "s10-3",
+     "side": "far_right",
+     "outlet": "The National Pulse",
+     "outletId": "nationalpulse",
+     "caution": true,
+     "access": "free",
+     "headline": "U.S. Plans Military Operation in Cuba: Report",
+     "url": "https://thenationalpulse.com/2026/12/18/hegseth-chief-of-staff-pentagon-planning-possible-cuba-operation-cnn/",
+     "published": "2026-12-18T17:00:49.000Z",
+     "summary": "The Pentagon is carrying out high-level planning for a possible military operation in Cuba, CNN has reported, citing three current US officials and one former official. Ricky Buria, chief of staff to Defense Secretary Pete Hegseth, chaired"
+    }
+   ]
+  }
+ ]
+}

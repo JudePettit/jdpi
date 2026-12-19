@@ -1,0 +1,1583 @@
+{
+ "format": "vm-daily-synopsis-day/1",
+ "day": "2026-12-19",
+ "input": "2026-12-19-bdaf88fadf80",
+ "generated": "2026-12-19T14:20:11.641Z",
+ "updated": "2026-12-19T14:20:11.641Z",
+ "window": {
+  "from": "2026-12-18T11:52:53.334Z",
+  "to": "2026-12-19T11:52:53.334Z"
+ },
+ "storeGenerated": "2026-12-19T11:52:53.334Z",
+ "authorship": "rules",
+ "model": null,
+ "label": {
+  "text": "This digest was assembled by rules, with no AI model: Vitruvian Manager’s code picked the stories and grouped the outlets’ own headlines beneath them, and no person checked it. The linked reports are the sources.",
+  "five": "The 5 Sided Analysis under each story lays out the outlets’ own headlines by side, far left to far right, by rules alone.",
+  "notProof": "A side with no headline here was not found among Vitruvian Manager’s outlets, which is not proof that the side did not report it.",
+  "meta": "Assembled by rules, with no AI model; no person checked it"
+ },
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "written": {
+  "status": "missing",
+  "note": "The written digest is not available for this day.",
+  "attempts": []
+ },
+ "lead": null,
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 17,
+   "lead": "s1-1",
+   "headlines": [
+    {
+     "id": "s1-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "The Latest: Luigi Mangione will be sentenced in killing of UnitedHealthcare CEO Brian Thompson",
+     "url": "https://www.independent.co.uk/news/world/americas/luigi-mangione-brian-thompson-manhattan-new-york-pennsylvania-b3105311.html",
+     "published": "2026-12-18T14:29:13.000Z"
+    },
+    {
+     "id": "s1-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Luigi Mangione says he’s not a hero for killing healthcare CEO as judge delivers prison sentence",
+     "url": "https://www.independent.co.uk/news/world/americas/crime/luigi-mangione-sentencing-updates-b3105243.html",
+     "published": "2026-12-18T21:35:58.000Z"
+    },
+    {
+     "id": "s1-3",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Mother of Luigi Mangione’s victim refuses to call ‘creep’ killer by name as she reveals final message to son",
+     "url": "https://www.independent.co.uk/news/world/americas/crime/luigi-mangione-unitedhealthcare-brian-thompson-mom-b3105235.html",
+     "published": "2026-12-18T14:44:40.000Z"
+    },
+    {
+     "id": "s1-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
+     "url": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing",
+     "published": "2026-12-18T21:37:37.000Z"
+    },
+    {
+     "id": "s1-5",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+     "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
+     "published": "2026-12-18T23:54:54.000Z"
+    },
+    {
+     "id": "s1-6",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Luigi Mangione gets 35 years in prison over healthcare CEO killing",
+     "url": "https://www.dw.com/en/luigi-mangione-gets-35-years-in-prison-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-18T21:30:00.000Z"
+    },
+    {
+     "id": "s1-7",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Luigi Mangione sentenced to 35 years for health care CEO's killing",
+     "url": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-for-health-care-ceo-s-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-18T21:30:00.000Z"
+    },
+    {
+     "id": "s1-8",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Mangione sentenced to more than 35 years in UnitedHealthcare CEO's killing",
+     "url": "https://www.axios.com/2026/12/18/luigi-mangione-sentenced-ceo-killing",
+     "published": "2026-12-18T21:49:54.000Z"
+    },
+    {
+     "id": "s1-9",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive",
+     "url": "https://www.euronews.com/2026/12/19/luigi-mangione-sentenced-to-35-years-in-prison-over-killing-of-us-healthcare-executive",
+     "published": "2026-12-19T06:45:39.000Z"
+    },
+    {
+     "id": "s1-10",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Luigi Mangione sentenced to 35 years for stalking Brian Thompson",
+     "url": "https://www.upi.com/Top_News/US/2026/12/18/luigi-mangione-sentencing/4461797611420/",
+     "published": "2026-12-18T21:30:22.000Z"
+    },
+    {
+     "id": "s1-11",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+     "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o",
+     "published": "2026-12-19T00:16:22.000Z"
+    },
+    {
+     "id": "s1-12",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Luigi Mangione speaks in court ahead of sentencing on federal charges",
+     "url": "https://thehill.com/homenews/state-watch/6290308-luigi-mangione-to-receive-federal-sentence-in-unitedhealthcare-ceo-death/",
+     "published": "2026-12-18T14:54:26.000Z"
+    },
+    {
+     "id": "s1-13",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Luigi Mangione sentenced to 35 years for UnitedHealthcare CEO killing",
+     "url": "https://www.washingtonexaminer.com/news/4839435/luigi-mangione-sentenced-35-years-unitedhealthcare-ceo-killing/",
+     "published": "2026-12-18T21:32:17.000Z"
+    },
+    {
+     "id": "s1-14",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Luigi Mangione Sentenced To 35 Years In Murder Of UnitedHealthCare CEO",
+     "url": "https://dailycaller.com/2026/12/18/luigi-mangione-unitedhealthcare-ceo-brian-thompson-guilty-35-years",
+     "published": "2026-12-18T22:09:59.000Z"
+    },
+    {
+     "id": "s1-15",
+     "side": "right",
+     "outlet": "New York Post",
+     "outletId": "nypost",
+     "caution": true,
+     "access": "free",
+     "headline": "Luigi Mangione sentenced to more than 35 years in prison for execution of UnitedHealthcare CEO Brian Thompson",
+     "url": "https://nypost.com/2026/12/18/us-news/luigi-mangione-sentenced-for-nyc-execution-of-unitedhealthcare-ceo-brian-thompson/",
+     "published": "2026-12-18T21:24:35.000Z"
+    },
+    {
+     "id": "s1-16",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Luigi Mangione is SPARED life in prison: CEO killer sentenced to 35 years behind bars as judge says it was 'deep moral evil'… but not terrorism",
+     "url": "https://www.dailymail.com/news/article-16380563/luigi-mangione-sentence-killing-unitedhealthcare-ceo-brian-thompson.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-18T21:45:11.000Z"
+    },
+    {
+     "id": "s1-17",
+     "side": "right",
+     "outlet": "New York Post",
+     "outletId": "nypost",
+     "caution": true,
+     "access": "free",
+     "headline": "Mom of Luigi Mangione victim Brian Thompson speaks out ahead sentencing, reveals her heartbreaking last text to son",
+     "url": "https://nypost.com/2026/12/18/us-news/brian-thompsons-mom-speaks-out-ahead-of-luigi-mangione-sentencing-reveals-sons-heartbreaking-last-text/",
+     "published": "2026-12-18T12:08:21.000Z"
+    },
+    {
+     "id": "s1-18",
+     "side": "right",
+     "outlet": "New York Post",
+     "outletId": "nypost",
+     "caution": true,
+     "access": "free",
+     "headline": "Luigi Mangione in ‘sorry’ state as he tearfully begs to dodge life sentence",
+     "url": "https://nypost.com/2026/12/18/us-news/luigi-mangione-in-sorry-state-as-he-tearfully-begs-to-dodge-life-sentence/",
+     "published": "2026-12-18T21:14:12.000Z"
+    },
+    {
+     "id": "s1-19",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Luigi Mangione Gets 35 Years, 5 Months for UnitedHealthcare CEO Killing",
+     "url": "https://www.breitbart.com/crime/2026/12/18/luigi-mangione-gets-35-years-5-months-for-unitedhealthcare-ceo-killing/",
+     "published": "2026-12-18T23:14:14.000Z"
+    },
+    {
+     "id": "s1-20",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Luigi Mangione sentenced to 35 years for murder of UnitedHealthcare CEO Brian Thompson",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNlRvQXZFMGZFYjYtVDRDc3Z3ZjMtN3U1dHBrR3ZoendGZWZaeXBIMXlFSFlxQmNnamJZNGpmX18ta09YY0RiS3B3Zi1wUTEtcE4zRjNwalQzem1sczY5LS1COGhZUk5mTENGRUUtQVBWa090bDhxWkE4WHBBWUNoNEFKMEFHVlQteVNPd05uSVFiVnJRWTltN0FyeDhXb0xYVEo5ZVI4aW9lTHJ5dEVkWVo4SDNhVjcwRFE?oc=5",
+     "published": "2026-12-19T03:34:15.000Z"
+    },
+    {
+     "id": "s1-21",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "BREAKING: Biden-Appointed Judge Sentences Luigi Mangione to 35 Years and Five Months in Prison in Killing of UnitedHealthcare CEO",
+     "url": "https://www.thegatewaypundit.com/2026/12/breaking-biden-appointed-judge-sentences-luigi-mangione-35/",
+     "published": "2026-12-18T21:40:09.000Z"
+    },
+    {
+     "id": "s1-22",
+     "side": "far_right",
+     "outlet": "American Greatness",
+     "outletId": "amgreatness",
+     "caution": true,
+     "access": "free",
+     "headline": "Mangione Sentenced to About 35 Years in Murder of UnitedHealthcare CEO",
+     "url": "https://amgreatness.com/2026/12/19/mangione-sentenced-to-about-35-years-in-murder-of-unitedhealthcare-ceo/",
+     "published": "2026-12-19T09:17:31.000Z"
+    },
+    {
+     "id": "s1-23",
+     "side": "far_right",
+     "outlet": "WND",
+     "outletId": "wnd",
+     "caution": true,
+     "access": "free",
+     "headline": "Biden-appointed judge gives Luigi Mangione 35 years behind bars for killing insurance executive",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcjRYdVRjdVlESnpTM2NtWkVsOC1IMHdDYnp5bjF4YVZZREVYcjJoVTQ5X3dfaG9UbVJsd3o4elNuRVhaQk5qTWdsZHNFNnF4NmNrWjNDQ3Q0Yy1iOWtDR3BKbUVRdGJPQWZFVlVRaldycS02Ykdmd19VX1l0M2NwWVJxdld1TmM?oc=5",
+     "published": "2026-12-18T23:23:08.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s1-1",
+       "s1-2",
+       "s1-3"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 7,
+      "headlines": [
+       "s1-4",
+       "s1-5",
+       "s1-6",
+       "s1-7",
+       "s1-8",
+       "s1-9",
+       "s1-10",
+       "s1-11",
+       "s1-12"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 4,
+      "headlines": [
+       "s1-13",
+       "s1-14",
+       "s1-15",
+       "s1-16",
+       "s1-17",
+       "s1-18"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 5,
+      "headlines": [
+       "s1-19",
+       "s1-20",
+       "s1-21",
+       "s1-22",
+       "s1-23"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 15,
+   "lead": "s2-8",
+   "headlines": [
+    {
+     "id": "s2-1",
+     "side": "far_left",
+     "outlet": "Left Voice",
+     "outletId": "leftvoice",
+     "caution": true,
+     "access": "free",
+     "headline": "Major Defeat for Trump as Congress Overturns Veto of Epstein Bill",
+     "url": "https://www.leftvoice.org/major-defeat-for-trump-as-congress-overturns-his-veto-of-epstein-files-bill/",
+     "published": "2026-12-18T17:25:24.000Z"
+    },
+    {
+     "id": "s2-2",
+     "side": "far_left",
+     "outlet": "Truthout",
+     "outletId": "truthout",
+     "caution": false,
+     "access": "free",
+     "headline": "Epstein Survivors Sue DOJ, Dem Lawmaker Demands AG Blanche Release More Files",
+     "url": "https://truthout.org/articles/epstein-survivors-sue-doj-dem-lawmaker-demands-ag-blanche-release-more-files/",
+     "published": "2026-12-18T20:04:13.000Z"
+    },
+    {
+     "id": "s2-3",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump oddly claims Republicans called to apologize for overriding his Epstein files veto",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-epstein-files-veto-republicans-b3105553.html",
+     "published": "2026-12-18T22:20:44.000Z"
+    },
+    {
+     "id": "s2-4",
+     "side": "left",
+     "outlet": "Democracy Now!",
+     "outletId": "democracynow",
+     "caution": false,
+     "access": "free",
+     "headline": "Epstein Files: In Major Rebuke, Congress Overturns Trump Veto, Forcing Release of Millions of Pages",
+     "url": "http://www.democracynow.org/2026/12/18/epstein_files_transparency_act",
+     "published": "2026-12-18T13:14:56.000Z"
+    },
+    {
+     "id": "s2-5",
+     "side": "left",
+     "outlet": "Slate",
+     "outletId": "slate",
+     "caution": false,
+     "access": "metered",
+     "headline": "Off-the-Record: It’s Beginning To Look A Lot Like the Epstein Files",
+     "url": "https://slate.com/podcasts/what-next/2026/12/what-nexts-holiday-gift-guide?via=rss",
+     "published": "2026-12-18T18:00:00.000Z"
+    },
+    {
+     "id": "s2-6",
+     "side": "left",
+     "outlet": "Slate",
+     "outletId": "slate",
+     "caution": false,
+     "access": "metered",
+     "headline": "What Could Possibly Be Hiding in the Epstein Files That Is Scaring Trump So Much? I Have Some Ideas.",
+     "url": "https://slate.com/news-and-politics/2026/12/donald-trump-epstein-files-veto-override-congress.html?via=rss",
+     "published": "2026-12-18T17:33:13.000Z"
+    },
+    {
+     "id": "s2-7",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "The fine print in the new Epstein files law that ties Trump’s hands",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-epstein-files-laken-riley-act-thomas-massie-b3105420.html",
+     "published": "2026-12-18T17:35:03.000Z"
+    },
+    {
+     "id": "s2-8",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "What will happen to Epstein files after Congress overrides Trump veto?",
+     "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-18T19:17:00.000Z"
+    },
+    {
+     "id": "s2-9",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Epstein files: Trump says he has ‘nothing to hide’ as Congress overrides veto",
+     "url": "https://www.france24.com/en/epstein-files-trump-says-he-has-nothing-to-hide-as-congress-overrides-veto",
+     "published": "2026-12-18T15:42:49.000Z"
+    },
+    {
+     "id": "s2-10",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Congress overrides Trump's veto of the Epstein bill - what happens now?",
+     "url": "https://www.france24.com/en/americas/20261218-congress-overrides-trump-s-veto-of-the-epstein-bill-what-happens-now",
+     "published": "2026-12-18T15:00:51.000Z"
+    },
+    {
+     "id": "s2-11",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Tulsi Gabbard backs override of Trump’s Epstein veto",
+     "url": "https://thehill.com/homenews/administration/6290102-tulsi-gabbard-backs-override-of-trumps-epstein-veto/",
+     "published": "2026-12-18T14:48:59.000Z"
+    },
+    {
+     "id": "s2-12",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "US Congress overrides Trump's Epstein veto in humiliating rebuke",
+     "url": "https://www.france24.com/en/video/20261218-us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke",
+     "published": "2026-12-18T15:48:57.000Z"
+    },
+    {
+     "id": "s2-13",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump says lawmakers called him to apologize for overriding veto on Epstein bill",
+     "url": "https://thehill.com/homenews/administration/6291975-lawmakers-apologize-trump-epstein-bill/",
+     "published": "2026-12-18T22:12:04.000Z"
+    },
+    {
+     "id": "s2-14",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Decoding Trump’s Epstein veto: Executive privilege or self-protection?",
+     "url": "https://thehill.com/opinion/white-house/6289375-trump-vetoes-epstein-transparency-act/",
+     "published": "2026-12-18T16:30:00.000Z"
+    },
+    {
+     "id": "s2-15",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
+     "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo",
+     "published": "2026-12-19T03:33:24.000Z"
+    },
+    {
+     "id": "s2-16",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Oklahoma attorney general sues Blanche over Epstein files’ release",
+     "url": "https://thehill.com/homenews/state-watch/6292203-oklahoma-sues-blanche-epstein-files/",
+     "published": "2026-12-18T23:23:13.000Z"
+    },
+    {
+     "id": "s2-17",
+     "side": "centre",
+     "outlet": "The Christian Science Monitor",
+     "outletId": "csmonitor",
+     "caution": false,
+     "access": "paid",
+     "headline": "With Epstein files act in place, door opens for greater flow of information",
+     "url": "https://www.csmonitor.com/USA/Politics/2026/1218/epstein-files-trump-veto-congress?icid=rss",
+     "published": "2026-12-18T21:04:03.000Z"
+    },
+    {
+     "id": "s2-18",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "DeSantis flamed after weighing in on Trump’s Epstein files veto",
+     "url": "https://www.foxnews.com/politics/desantis-flamed-weighing-trumps-epstein-files-veto",
+     "published": "2026-12-18T15:58:56.000Z"
+    },
+    {
+     "id": "s2-19",
+     "side": "right",
+     "outlet": "National Review",
+     "outletId": "nationalreview",
+     "caution": false,
+     "access": "unknown",
+     "headline": "The Crushing Banality of the Epstein Veto Override",
+     "url": "https://www.nationalreview.com/article/the-crushing-banality-of-the-epstein-veto-override",
+     "published": "2026-12-18T16:17:20.000Z"
+    },
+    {
+     "id": "s2-20",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump's young assistant Natalie Harp's desperate attempt to save him minutes before humiliating release of Epstein files with text flurry",
+     "url": "https://www.dailymail.com/news/article-16379925/trump-natalie-harp-epstein-files-veto.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-18T21:32:01.000Z"
+    },
+    {
+     "id": "s2-21",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Tulsi Gabbard Goes Scorched Earth On Trump Over Epstein Bill Veto Firestorm",
+     "url": "https://www.zerohedge.com/political/tulsi-gabbard-goes-scorched-earth-trump-over-epstein-bill-veto-firestorm",
+     "published": "2026-12-18T17:20:00.000Z"
+    },
+    {
+     "id": "s2-22",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "Democrat Rep. Summer Lee Calls Trump a ‘Pedophile’ After Epstein Bill Veto — Warns ‘Justice is Coming’",
+     "url": "https://www.thegatewaypundit.com/2026/12/democrat-rep-summer-lee-calls-trump-pedophile-after/",
+     "published": "2026-12-19T01:40:14.000Z"
+    },
+    {
+     "id": "s2-23",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Every Epstein File That Mentions Trump, By Christmas Eve: Dems Put New Law To The Test",
+     "url": "https://www.zerohedge.com/political/every-epstein-file-mentions-trump-christmas-eve-dems-put-new-law-test",
+     "published": "2026-12-18T15:40:00.000Z"
+    },
+    {
+     "id": "s2-24",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "Watch Live: AG Todd Blanche Reveals the REAL Reason Behind Trump’s Epstein Bill Veto — Plus the Explosive Line in Trump’s Veto Message Naming the Clintons & Reid Hoffman That Nobody Is Talking About and More!",
+     "url": "https://www.thegatewaypundit.com/2026/12/watch-live-ag-todd-blanche-reveals-real-reason/",
+     "published": "2026-12-18T21:29:23.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 2,
+      "headlines": [
+       "s2-1",
+       "s2-2"
+      ]
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 3,
+      "headlines": [
+       "s2-3",
+       "s2-4",
+       "s2-5",
+       "s2-6",
+       "s2-7"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 5,
+      "headlines": [
+       "s2-8",
+       "s2-9",
+       "s2-10",
+       "s2-11",
+       "s2-12",
+       "s2-13",
+       "s2-14",
+       "s2-15",
+       "s2-16",
+       "s2-17"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 3,
+      "headlines": [
+       "s2-18",
+       "s2-19",
+       "s2-20"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 2,
+      "headlines": [
+       "s2-21",
+       "s2-22",
+       "s2-23",
+       "s2-24"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 8,
+   "lead": "s3-1",
+   "headlines": [
+    {
+     "id": "s3-1",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "U.S. soldier convicted of wire fraud over bets on Maduro capture",
+     "url": "https://www.upi.com/Top_News/US/2026/12/18/soldier-convicted-wire-fraud-polymarket/9791797637993/",
+     "published": "2026-12-19T00:02:52.000Z"
+    },
+    {
+     "id": "s3-2",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "US soldier convicted of fraud for Polymarket bets on Maduro's capture",
+     "url": "https://www.dw.com/en/us-soldier-convicted-of-fraud-for-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-19T01:54:00.000Z"
+    },
+    {
+     "id": "s3-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "US soldier who bet $400K on Maduro’s capture found guilty of wire fraud",
+     "url": "https://thehill.com/regulation/court-battles/6292398-soldier-guilty-maduro-bet/",
+     "published": "2026-12-19T01:30:32.000Z"
+    },
+    {
+     "id": "s3-4",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "US soldier who bet over $400k on Maduro's capture found guilty of wire fraud",
+     "url": "https://news.sky.com/story/us-soldier-who-helped-capture-nicolas-maduro-guilty-of-wire-fraud-after-betting-over-400k-on-his-removal-13625528",
+     "published": "2026-12-19T01:51:00.000Z"
+    },
+    {
+     "id": "s3-5",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+     "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+     "published": "2026-12-19T04:28:46.000Z"
+    },
+    {
+     "id": "s3-6",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+     "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o",
+     "published": "2026-12-19T00:12:39.000Z"
+    },
+    {
+     "id": "s3-7",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "US soldier who helped capture Maduro convicted for betting on ex-Venezuelan leader’s ouster",
+     "url": "https://www.france24.com/en/americas/20261219-us-soldier-who-helped-capture-maduro-convicted-for-betting-on-ex-venezuelan-leader-s-ouster",
+     "published": "2026-12-19T09:56:18.000Z"
+    },
+    {
+     "id": "s3-8",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "JUST IN: US Special Forces Soldier Who Used Classified Information to Profit $400,000 on Maduro Capture with Polymarket Bets Found Guilty of Wire Fraud",
+     "url": "https://www.thegatewaypundit.com/2026/12/just-us-army-soldier-who-bet-maduro-capture/",
+     "published": "2026-12-18T23:20:07.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 7,
+      "headlines": [
+       "s3-1",
+       "s3-2",
+       "s3-3",
+       "s3-4",
+       "s3-5",
+       "s3-6",
+       "s3-7"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s3-8"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 6,
+   "lead": "s4-6",
+   "headlines": [
+    {
+     "id": "s4-1",
+     "side": "far_left",
+     "outlet": "Truthout",
+     "outletId": "truthout",
+     "caution": false,
+     "access": "free",
+     "headline": "Senate Sends Farm Bill With Delay to SNAP Funding Changes to Trump’s Desk",
+     "url": "https://truthout.org/articles/senate-sends-farm-bill-with-delay-to-snap-funding-changes-to-trumps-desk/",
+     "published": "2026-12-18T19:00:00.000Z"
+    },
+    {
+     "id": "s4-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "US Senate passes farm bill and sends it to Trump’s desk",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/farm-bill-passes-senate-trump-e15-beef-labels-b3105412.html",
+     "published": "2026-12-18T16:58:29.000Z"
+    },
+    {
+     "id": "s4-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Senate passes first farm bill since 2018; pauses SNAP cuts",
+     "url": "https://www.upi.com/Top_News/US/2026/12/18/bs-us-senate-passes-farm-bill/6541797534788/",
+     "published": "2026-12-18T18:23:29.000Z"
+    },
+    {
+     "id": "s4-4",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Senate passes $1.4 trillion farm bill delaying SNAP cuts until 2030",
+     "url": "https://thehill.com/homenews/senate/6288468-senate-passes-trillion-dollar-farm-bill/",
+     "published": "2026-12-18T15:48:14.000Z"
+    },
+    {
+     "id": "s4-5",
+     "side": "right",
+     "outlet": "Reason",
+     "outletId": "reason",
+     "caution": false,
+     "access": "free",
+     "headline": "Congress Votes To Ban Chinese Cars for 15 Years, or Longer",
+     "url": "https://reason.com/2026/12/18/congress-votes-to-ban-chinese-cars-for-15-years-or-longer/",
+     "published": "2026-12-18T20:30:12.000Z"
+    },
+    {
+     "id": "s4-6",
+     "side": "far_right",
+     "outlet": "The National Pulse",
+     "outletId": "nationalpulse",
+     "caution": true,
+     "access": "free",
+     "headline": "U.S. Senate Passes Bill to Ban Chinese-Linked Cars",
+     "url": "https://thenationalpulse.com/2026/12/18/u-s-senate-passes-bill-to-ban-chinese-linked-cars/",
+     "published": "2026-12-18T19:00:54.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 1,
+      "headlines": [
+       "s4-1"
+      ]
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s4-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s4-3",
+       "s4-4"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s4-5"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s4-6"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 5,
+   "lead": "s5-4",
+   "headlines": [
+    {
+     "id": "s5-1",
+     "side": "far_left",
+     "outlet": "Novara Media",
+     "outletId": "novara",
+     "caution": true,
+     "access": "free",
+     "headline": "Establishment Rounds on Burnham Over Lords Abolition",
+     "url": "https://novaramedia.com/2026/12/18/establishment-rounds-on-burnham-over-lords-abolition/",
+     "published": "2026-12-18T20:08:35.000Z"
+    },
+    {
+     "id": "s5-2",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
+     "url": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
+     "published": "2026-12-18T16:34:16.000Z"
+    },
+    {
+     "id": "s5-3",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "UK PM wants to replace the unelected chamber with an elected Senate",
+     "url": "https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate",
+     "published": "2026-12-18T23:00:36.000Z"
+    },
+    {
+     "id": "s5-4",
+     "side": "right",
+     "outlet": "The American Conservative",
+     "outletId": "amconmag",
+     "caution": false,
+     "access": "free",
+     "headline": "Burnham’s Plans to Abolish the House of Lords Meet Furious Opposition",
+     "url": "https://www.theamericanconservative.com/burnhams-plans-to-abolish-the-house-of-lords-meet-furious-opposition/",
+     "published": "2026-12-19T05:01:00.000Z"
+    },
+    {
+     "id": "s5-5",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "British PM Moves To Abolish 700-Year-Old House Of Lords As Top Peer Warns Of US-Style Gridlock",
+     "url": "https://www.zerohedge.com/geopolitical/british-pm-moves-abolish-700-year-old-house-lords-top-peer-warns-us-style-gridlock",
+     "published": "2026-12-19T09:40:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 1,
+      "headlines": [
+       "s5-1"
+      ]
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s5-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s5-3"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s5-4"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s5-5"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s6",
+   "rank": 6,
+   "outlets": 5,
+   "lead": "s6-2",
+   "headlines": [
+    {
+     "id": "s6-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "German States Vote to Explore a Ban on the Far-Right AfD Party",
+     "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html",
+     "published": "2026-12-18T18:49:14.000Z"
+    },
+    {
+     "id": "s6-2",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "German states back motion which could lead to ban of far-right AfD party",
+     "url": "https://news.sky.com/story/german-states-back-motion-which-could-lead-to-ban-of-far-right-afd-party-13625362",
+     "published": "2026-12-18T15:46:00.000Z"
+    },
+    {
+     "id": "s6-3",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "German states back commission to assess possible ban on far-right AfD",
+     "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o",
+     "published": "2026-12-18T15:51:58.000Z"
+    },
+    {
+     "id": "s6-4",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Germany news: Coalition divided over approach to AfD ban",
+     "url": "https://www.dw.com/en/germany-news-coalition-divided-over-approach-to-afd-ban/live-80260581?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-18T13:05:00.000Z"
+    },
+    {
+     "id": "s6-5",
+     "side": "far_right",
+     "outlet": "The National Pulse",
+     "outletId": "nationalpulse",
+     "caution": true,
+     "access": "free",
+     "headline": "Germany’s Upper House Votes to Launch Legal Review Aimed at Banning the AfD",
+     "url": "https://thenationalpulse.com/2026/12/18/germany-upper-house-votes-legal-review-banning-afd-first-state-government/",
+     "published": "2026-12-18T13:46:17.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s6-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 3,
+      "headlines": [
+       "s6-2",
+       "s6-3",
+       "s6-4"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s6-5"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s7",
+   "rank": 7,
+   "outlets": 4,
+   "lead": "s7-4",
+   "headlines": [
+    {
+     "id": "s7-1",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "Hegseth Give Bonkers Speech on “Bibles, Babies, Borders, and Bullets”",
+     "url": "https://newrepublic.com/post/219248/pete-hegseth-bonkers-speech-turning-point-usa",
+     "published": "2026-12-18T19:36:17.000Z"
+    },
+    {
+     "id": "s7-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Hegseth pushes ‘Bibles, babies, borders and bullets’ in Turning Point USA speech",
+     "url": "https://thehill.com/policy/defense/6292235-pentagon-sec-religious-rhetoric-speech/",
+     "published": "2026-12-18T23:24:10.000Z"
+    },
+    {
+     "id": "s7-3",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Hegseth lays out his four B’s guiding principles: Bibles, babies, borders, bullets",
+     "url": "https://www.washingtonexaminer.com/policy/defense/4839723/hegseth-lays-out-his-four-bs-guiding-principles-bibles-babies-borders-bullets-vision-of-christian-nation/",
+     "published": "2026-12-18T20:15:28.000Z"
+    },
+    {
+     "id": "s7-4",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Hegseth outlines guiding principles for America: Bibles, babies, borders and bullets",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQckJnZGRPZDZyR2o2ck1qbFo1eHFhWkJKVVg3cnN4TkV1ZzVLTGFxMTFJclVCcWlqMUdiQWJnVkJTRzd3aGJKRm5hRUpvOHRWd1Q1ZFNWSjNYRU1MTmlYNjNtZnI5MEVKUmtvQnRjRGFaV3dWcDNoT01Vb01RRlozaW8tUlA0cVo1cEJzeVl3ZXZHSWVIU1d1MXBvZ3A0N2F0Z0J1RndBRS04RFFB?oc=5",
+     "published": "2026-12-19T03:34:15.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s7-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s7-2"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s7-3"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s7-4"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s8",
+   "rank": 8,
+   "outlets": 4,
+   "lead": "s8-2",
+   "headlines": [
+    {
+     "id": "s8-1",
+     "side": "right",
+     "outlet": "New York Post",
+     "outletId": "nypost",
+     "caution": true,
+     "access": "free",
+     "headline": "Arkansas Supreme Court chief justice challenges suspension amid bar exam scandal",
+     "url": "https://nypost.com/2026/12/19/us-news/arkansas-supreme-court-chief-justice-karen-baker-appeals-suspension-after-bar-exam-scandal/",
+     "published": "2026-12-19T09:36:47.000Z"
+    },
+    {
+     "id": "s8-2",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Arkansas Supreme Court Chief Justice Karen Baker Suspended After Son's Bar Exam Grades Were ‘Elevated to Passing' in Score Manipulation Scheme",
+     "url": "https://www.breitbart.com/politics/2026/12/18/video-arkansas-supreme-court-suspends-chief-justice-karen-baker-citing-bar-exam-scandal/",
+     "published": "2026-12-18T20:13:59.000Z"
+    },
+    {
+     "id": "s8-3",
+     "side": "far_right",
+     "outlet": "TheBlaze",
+     "outletId": "blaze",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Arkansas chief justice suspended over bar exam fiasco that allegedly helped her son pass",
+     "url": "https://www.theblaze.com/news/arkansas-chief-justice-suspended-over-bar-exam-fiasco-that-allegedly-helped-her-son-pass",
+     "published": "2026-12-18T21:05:00.000Z"
+    },
+    {
+     "id": "s8-4",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Arkansas' Chief Justice Suspended After Son Allegedly Passed The Bar On A Doctored Score",
+     "url": "https://www.zerohedge.com/political/arkansas-chief-justice-suspended-after-son-allegedly-passed-bar-doctored-score",
+     "published": "2026-12-18T14:30:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s8-1"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 3,
+      "headlines": [
+       "s8-2",
+       "s8-3",
+       "s8-4"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s9",
+   "rank": 9,
+   "outlets": 3,
+   "lead": "s9-3",
+   "headlines": [
+    {
+     "id": "s9-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Richard Allen’s Delphi murder convictions and 130-year sentence overturned",
+     "url": "https://www.independent.co.uk/news/world/americas/crime/richard-allen-convictions-overturned-delphi-murders-b3105372.html",
+     "published": "2026-12-18T17:01:29.000Z"
+    },
+    {
+     "id": "s9-2",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Appeals court overturns Richard Allen's conviction in teen murders",
+     "url": "https://www.upi.com/Top_News/US/2026/12/18/richard-allen-indiana-appeals-court-overturned/6081797642737/",
+     "published": "2026-12-19T01:19:02.000Z"
+    },
+    {
+     "id": "s9-3",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Indiana appeals court overturns Richard Allen’s convictions in Delphi murders, orders new trial",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSE53ZmRMWEphd3VwZGZhMVBwZTEtR2N5TnFicjRJWGpMTzQ2Vk5aS1FSZ0dPS21oeTUwdmt3NUI3X0ZMMzl2MDFsQ0YzV0tKUzh3SzJYRWlpM0tBdjN3X1duaU1SSmRweklUR0xtQjlPbnFwd3plbUh3eUlnV1RoNFhhdDNaQTg4bUpWWk9LU2EwRmcxYnpIeUd4bFg3SmY5MVB4MlFBNkZIMVc3RGVfMG1nUUxHMnBqRS1sVHUxLWJkZw?oc=5",
+     "published": "2026-12-19T03:50:18.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s9-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s9-2"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s9-3"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s10",
+   "rank": 10,
+   "outlets": 3,
+   "lead": "s10-2",
+   "headlines": [
+    {
+     "id": "s10-1",
+     "side": "far_left",
+     "outlet": "Truthout",
+     "outletId": "truthout",
+     "caution": false,
+     "access": "free",
+     "headline": "Report: Trump Admin Conducting “High-Level” Planning for Cuba Military Operation",
+     "url": "https://truthout.org/articles/report-trump-admin-conducting-high-level-planning-for-cuba-military-operation/",
+     "published": "2026-12-18T18:32:54.000Z"
+    },
+    {
+     "id": "s10-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "US begins high-level military planning for possible operation in Cuba, report claims",
+     "url": "https://www.independent.co.uk/news/world/americas/cuba-us-military-trump-operation-planning-b3105491.html",
+     "published": "2026-12-18T21:54:15.000Z"
+    },
+    {
+     "id": "s10-3",
+     "side": "far_right",
+     "outlet": "The National Pulse",
+     "outletId": "nationalpulse",
+     "caution": true,
+     "access": "free",
+     "headline": "U.S. Plans Military Operation in Cuba: Report",
+     "url": "https://thenationalpulse.com/2026/12/18/hegseth-chief-of-staff-pentagon-planning-possible-cuba-operation-cnn/",
+     "published": "2026-12-18T17:00:49.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 1,
+      "headlines": [
+       "s10-1"
+      ]
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s10-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s10-3"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  }
+ ]
+}

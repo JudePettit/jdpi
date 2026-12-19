@@ -3069,6 +3069,27 @@
    "asked": "File:The Federalist (1st ed, 1788, vol I, title page).jpg",
    "at": "2026-12-17T19:35:04.218Z"
   },
+  "File:The Passing of the Great Race book cover.jpg": {
+   "page": "https://commons.wikimedia.org/wiki/File:The_Passing_of_the_Great_Race_book_cover.jpg",
+   "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/The_Passing_of_the_Great_Race_book_cover.jpg/500px-The_Passing_of_the_Great_Race_book_cover.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "thumbwidth": 500,
+   "thumbheight": 800,
+   "width": 608,
+   "height": 973,
+   "mime": "image/jpeg",
+   "artist": "Grant, Madison",
+   "credit": "eBay",
+   "licence": "Public domain",
+   "licenceCode": "pd",
+   "licenceUrl": null,
+   "date": "1916",
+   "object": "The Passing of the Great Race book cover",
+   "description": "Book cover of the 1st edition of « The Passing of the Great Race »",
+   "pdSelf": false,
+   "title": "File:The Passing of the Great Race book cover.jpg",
+   "asked": "File:The Passing of the Great Race book cover.jpg",
+   "at": "2026-12-18T19:55:31.791Z"
+  },
   "File:The servile state (IA servilestate00belliala).pdf": {
    "page": "https://commons.wikimedia.org/wiki/File:The_servile_state_(IA_servilestate00belliala).pdf",
    "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/The_servile_state_%28IA_servilestate00belliala%29.pdf/page3-500px-The_servile_state_%28IA_servilestate00belliala%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4343,6 +4364,12 @@
    "bytes": 67765,
    "type": "image/jpeg",
    "at": "2026-12-06T01:47:06.879Z"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/The_Passing_of_the_Great_Race_book_cover.jpg/500px-The_Passing_of_the_Great_Race_book_cover.jpg": {
+   "status": 200,
+   "bytes": 122796,
+   "type": "image/jpeg",
+   "at": "2026-12-18T19:55:39.917Z"
   },
   "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Grossgoerschen1813.JPG/500px-Grossgoerschen1813.JPG": {
    "status": 200,

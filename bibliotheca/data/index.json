@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T17:46:28.943Z",
+ "generated": "2026-12-19T15:11:11.588Z",
  "books": [
   {
    "slug": "the-prince",
@@ -586,6 +586,70 @@
    "paragraphs": 1404,
    "terms": 1865,
    "generated": "2026-12-18T17:46:27.826Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "passing-of-the-great-race",
+   "title": "The Passing of the Great Race",
+   "shelf": "books",
+   "author": "Madison Grant",
+   "translator": null,
+   "year": 1916,
+   "era": [
+    -7000,
+    1921
+   ],
+   "words": 69181,
+   "chapters": 23,
+   "paragraphs": 759,
+   "terms": 1617,
+   "generated": "2026-12-19T15:11:07.223Z",
+   "context": {
+    "kind": "sensitive",
+    "decided": "BI-32",
+    "lawChecked": null,
+    "describedAs": {
+     "text": "scientific racism",
+     "source": {
+      "name": "English Wikipedia, The Passing of the Great Race",
+      "url": "https://en.wikipedia.org/wiki/The_Passing_of_the_Great_Race",
+      "read": "2026-12-18",
+      "locator": "the lead (a racist and pseudoscientific book) and Reception and influence (Gould on American scientific racism)"
+     }
+    }
+   },
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "rising-tide-of-color",
+   "title": "The Rising Tide of Color Against White World-Supremacy",
+   "shelf": "books",
+   "author": "Lothrop Stoddard",
+   "translator": null,
+   "year": 1920,
+   "era": [
+    -500,
+    1920
+   ],
+   "words": 78107,
+   "chapters": 13,
+   "paragraphs": 841,
+   "terms": 1923,
+   "generated": "2026-12-19T15:11:11.018Z",
+   "context": {
+    "kind": "sensitive",
+    "decided": "BI-32",
+    "lawChecked": null,
+    "describedAs": {
+     "text": "racialist geopolitics",
+     "source": {
+      "name": "English Wikipedia, The Rising Tide of Color Against White World-Supremacy",
+      "url": "https://en.wikipedia.org/wiki/The_Rising_Tide_of_Color_Against_White_World-Supremacy",
+      "read": "2026-12-18",
+      "locator": "the lead (a book about racialism and geopolitics) and the infobox (subject: racial theory)"
+     }
+    }
+   },
    "positionNone": "applies-none"
   },
   {

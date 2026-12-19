@@ -1,0 +1,701 @@
+The Rising Tide of Color Against White World-Supremacy: the cast — 418 names the lake does not know, seen at least twice (Wikidata: 0 requests, 3466 answers from the cache)
+  resolved 224 into 211 records: 97 auto (fed to the lake), 114 review (fed once a human flips them); 165 unresolved; 29 skipped by the overrides
+  threshold 0.75; 63 overrides; era 500 BC–1920, names bound to 1920 (1920 for a name only a note uses)
+
+Auto: fed to the lake: 97
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.92  Q46        place                    Europe (202)                                    Europe — terrestrial continent located in north-western Eurasia
+  0.79  Q48        place                    Asia (155)                                      Asia — part of terrestrial continent, mainly in the northeastern quadrant
+  0.84  Q15        place                    Africa (80)                                     Africa — continent
+  0.76  Q42225     place                    Far East (47)                                   Far East — geographical region located at the easternmost point of the Asian continent
+  0.85  Q12585     place                    Latin America (45)                              Latin America — region of the Americas where Romance languages are primarily spoken
+  0.94  Q361       war          1914–1918   Great War (37)                                  World War I — 1914–1918 global conflict
+  0.80  Q18        place                    South America (23) + South American             South America — continent located mainly in the southwestern quadrant of the Earth
+  0.89  Q84        place        47–         London (16)                                     London — capital and largest city of England and the United Kingdom
+  0.95  Q99        polity       1850–       California (13)                                 California — state of the United States of America
+  0.85  Q5428      place                    Siberia (13)                                    Siberia — geographical region of Russia comprising North Asia
+  0.81  Q23522     place                    Balkans (10) + Balkan, Balkan States            Balkans — geopolitical and cultural region of Southeast Europe
+  0.92  Q1337762   person       1865–1937   Madison Grant (10) + MADISON GRANT              Madison Grant — American lawyer, eugenicist, and conservationist (1865–1937)
+  0.76  Q49        place                    North America (10) + North American             North America — continent in the Americas
+  0.83  Q6583      place                    Sahara Desert (9) + Sahara                      Sahara — desert on the African continent
+  0.89  Q243141    person       1838–1922   Count Okuma (8)                                 Ōkuma Shigenobu — Japanese politician (1838-1922)
+  0.85  Q6818990   person       1831–1911   Meredith Townsend (8)                           Meredith Townsend — British newspaper editor
+  0.79  Q51614     place                    Anatolia (7) + Asia Minor                       Anatolia — peninsula in Western Asia
+  0.87  Q541195    organisation 1902–1923   Anglo-Japanese Alliance (7) + Anglo-Japanese    Anglo-Japanese Alliance — 20 year alliance between imperial Japan and Great Britain in the early 2
+  0.86  Q45256     place                    Australasia (7)                                 Australasia — subregion of Oceania
+  0.83  Q5451      place                    Himalayan (7) + Himalayas                       Himalayas — mountain range in Asia
+  0.66  Q45813     null                     Huns (7)                                        Huns — extinct nomadic people in Eurasia (14th BC–16th centuries)
+  0.83  Q27381     place                    North Africa (7)                                North Africa — northernmost region of the African continent
+  0.85  Q828       place                    Americas (6)                                    Americas — North America and South America taken together as a single continent or landmass
+  0.93  Q36724     person       395–453     Attila (6)                                      Attila — 5th-century ruler of the Hunnic Empire
+  0.58  Q83372     organisation 1903–       Bolshevik (6)                                   Bolsheviks — faction of the Marxist Russian Social Democratic Labour Party; a major faction in the
+  0.89  Q188161    polity       1800–1945   Dutch Indies (6)                                Dutch East Indies — Dutch colony in Southeast Asia and Oceania (1800–1949)
+  0.83  Q11772     polity       1200 BC–600 Hellas (6)                                      Ancient Greece — Greek civilization from 1200 BC to 600 AD
+  0.81  Q4895794   person       1877–1930   Putnam Weale (6)                                Bertram Lenox Simpson — British writer (1877–1930)
+  0.78  Q34266     polity       1721–1917   Russian (6)                                     Russian Empire — former empire in Eurasia and North America (1721–1917)
+  0.91  Q1490      place        1868–       Tokio (6)                                       Tokyo — capital and largest city of Japan
+  0.74  Q27611     place                    Central America (5)                             Central America — subregion of the Americas
+  0.75  Q81126     place                    Manchuria (5)                                   Manchuria — geographic region in Northeast Asia
+  0.66  Q1649306   polity       1907–1964   Nyassaland (5)                                  Nyasaland — a British colony in Africa that was established in 1907 when the former British Centra
+  0.83  Q3426746   person       1870–1958   Rene Pinon (5)                                  René Pinon — French journalist (1870–1958)
+  0.81  Q16748905  person       1871–1951   Alleyne Ireland (4)                             Alleyne Ireland — British traveller and author (1871-1951)
+  0.89  Q100       polity       1630–       Boston (4)                                      Boston — capital city of the U.S. state of Massachusetts and seat of Suffolk County
+  0.83  Q38272     place                    British Isles (4)                               British Isles — group of islands in northwest Europe
+  0.84  Q85        place        969–        Cairo (4)                                       Cairo — capital city of Egypt
+  0.82  Q644659    person       1871–1915   Chilembwe (4) + John Chilembwe                  John Chilembwe — independence leader in Malawi
+  0.80  Q16869     place        330–1922    Constantinople (4)                              Constantinople — capital of the Eastern Roman, Latin and Ottoman Empires, currently Istanbul, Turk
+  0.85  Q444906    person       1866–1951   Edward Alsworth Ross (4)                        Edward Alsworth Ross — American sociologist (1866–1951)
+  0.73  Q11767     polity                   Mesopotamia (4)                                 Mesopotamia — historical region within the Tigris–Euphrates river system
+  0.85  Q3392      place                    Nile (4)                                        Nile — major river in northeastern Africa
+  0.63  Q98        null                     Pacific Ocean (4)                               Pacific Ocean — ocean between Asia, Australia and the Americas
+  0.83  Q90        place        300 BC–     Paris (4)                                       Paris — capital and most populous city in France
+  0.75  Q159950    war          1904–1905   Russo-Japanese (4)                              Russo-Japanese War — conflict between the Russian and Japanese empires from 1904 to 1905
+  0.76  Q43407     place                    Shantung (4)                                    Shandong — province in East China
+  0.79  Q13924     place                    Adriatic (3)                                    Adriatic Sea — body of water between the Italian Peninsula and the Balkan Peninsula
+  0.70  Q42585     polity       1198–1918   Bohemia (3)                                     Kingdom of Bohemia — monarchy in Central Europe, predecessor of modern Czechia
+  0.75  Q8605      person       1783–1830   Bolivar (3)                                     Simón Bolívar — Venezuelan statesman and military officer (1783–1830)
+  0.91  Q1973      place        1871–       British Columbia (3)                            British Columbia — province of Canada
+  0.79  Q1288      place                    Carpathians (3)                                 Carpathians — mountain range in Central and Eastern Europe
+  0.72  Q7322      person       1450–1506   Columbus (3)                                    Christopher Columbus — Italian navigator, explorer, and colonist (1451–1506)
+  0.70  Q5582862   place        1534–       Cuzco (3)                                       Cusco — historic city of Peru, capital of the Department of Cusco
+  0.73  Q1644      place                    Elbe (3)                                        Elbe — major river in Central Europe
+  0.75  Q38060     polity                   Gaul (3)                                        Gaul — historical region of Western Europe inhabited by Celtic tribes
+  0.87  Q552983    person       1859–1939   Havelock Ellis (3)                              Havelock Ellis — British physician, writer, and social reformer (1859-1939)
+  0.82  Q35581     place                    Hokkaido (3)                                    Hokkaidō — island of Japan
+  0.83  Q7204      place                    Middle East (3)                                 Middle East — geopolitical region encompassing Egypt and most of Western Asia, including Iran
+  0.83  Q584       place                    Rhine (3)                                       Rhine — river in Western Europe to the North Sea
+  0.82  Q21195     place                    Scandinavia (3)                                 Scandinavia — region in Northern Europe
+  0.89  Q1439      polity       1845–       Texas (3)                                       Texas — state of the United States of America
+  0.77  Q27293     place                    Western Asia (3)                                West Asia — western region of Asia
+  0.76  Q53705014  person       1872–1952   Adachi Kinnosuke (2)                            Adachi Kinnosuke — American-Japanese writer
+  0.80  Q557360    person       1832–1913   Arminius Vambery (2)                            Ármin Vámbéry — Hungarian orientalist, academic (1832–1913)
+  0.69  Q97        null                     Atlantic Ocean (2)                              Atlantic Ocean — ocean between Europe, Africa and the Americas
+  0.83  Q64        polity       1244–       Berlin (2)                                      Berlin — federated state, capital and largest city of Germany
+  0.81  Q166       place                    Black Sea (2)                                   Black Sea — sea between Europe and Asia
+  0.66  Q327       polity                   Brittany (2)                                    Brittany — cultural area located in northwestern France
+  0.73  Q12544     polity       395–1453    Byzantine (2)                                   Byzantine Empire — Roman Empire during Late Antiquity and the Middle Ages
+  0.78  Q4078      place                    Cape Horn (2)                                   Cape Horn — headland of the Tierra del Fuego archipelago located in Chile
+  0.85  Q302       person       7 BC–30     Christ (2)                                      Jesus Christ — central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)
+  0.73  Q16003739  person       1881–1964   Clarence Poe (2)                                Clarence Hamilton Poe — American editor and farmer (1881-1964)
+  0.67  Q7835      place                    Crimea (2)                                      Crimea — Eastern European peninsula, in the Black Sea and Sea of Azov, disputed between Ukraine (d
+  0.78  Q76894     person       1855–1930   Eduard Meyer (2)                                Eduard Meyer — German ancient historian, Egyptologist and ancient orientalist (1855–1930)
+  0.76  Q124296    person       1875–1959   Ernst Jaeckh (2)                                Ernst Jäckh — Journalist and Orientalist (1875–1959)
+  0.82  Q72141     person       1850–1922   Friedrich Delitzsch (2)                         Friedrich Delitzsch — German Assyriologist (1850–1922)
+  0.83  Q956253    person       1853–1944   Gabriel Hanotaux (2)                            Gabriel Hanotaux — French statesman and historian (1853-1944)
+  0.80  Q1190574   polity       1868–       Japanese Government (2)                         Government of Japan — Constitutional monarchy which governs Japan
+  0.80  Q3757      place                    Java (2)                                        Java — island of Indonesia
+  0.76  Q113805584 person       1867–1947   Jean Rodes (2)                                  Jean Rodes — journalist
+  0.85  Q313638    person       1850–1904   Lafcadio Hearn (2)                              Lafcadio Hearn — Greek-Irish writer, translator, and teacher who introduced the culture and litera
+  0.82  Q1871107   person       1883–1950   Lothrop Stoddard (2) + LOTHROP STODDARD         Lothrop Stoddard — American white-supremacist historian, political scientist, journalist (1883–195
+  0.83  Q1191104   person       1875–1936   Marmaduke Pickthall (2)                         Marmaduke Pickthall — British Islamic scholar, an English translator of the Qur'an into English (1
+  0.74  Q4918      place                    Mediterranean Sea (2)                           Mediterranean Sea — sea between Europe, Africa and Asia
+  0.57  Q9458      person       571–632     Mohammed (2)                                    Muhammad — Arabian political leader and the founder of Islam (c. 570–632)
+  0.78  Q174807    place                    Old World (2)                                   Old World — collectively Africa, Asia and Europe
+  0.51  Q956       place                    Peking (2)                                      Beijing — capital city of China
+  0.84  Q8686      place        751–        Shanghai (2)                                    Shanghai — provincial-level municipality in China
+  0.79  Q81720     place                    Silesia (2)                                     Silesia — region of Central Europe now located mostly in Poland, with small parts in the Czech Rep
+  0.87  Q134514    place        1859–       Suez (2)                                        Suez — seaport city in Suez Governorate, Egypt
+  0.58  Q3616      place        1794–       Teheran (2)                                     Tehran — capital city of Iran
+  0.78  Q18811272  person       1863–1936   Theodore Morison (2)                            Theodore Morison — British educationalist and writer
+  0.88  Q1370      polity       1788–       Virginia (2)                                    Virginia — state of the United States of America
+  0.63  Q158060    person       1868–1963   W. E. Burghardt Dubois (2)                      W. E. B. Du Bois — American sociologist and activist (1868–1963)
+  0.86  Q127751    war          1455–1487   Wars of the Roses (2)                           Wars of the Roses — dynastic civil war in England from 1455 to 1487
+  0.82  Q1899252   person       1875–1947   Yone Noguchi (2)                                Yone Noguchi — Japanese writer of poetry, fiction, essays, and literary criticism (1875-1947)
+
+Review: not fed until a human flips them (overrides): 114
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.73  Q159950    war          1904–1905   Japanese (157)                                  Russo-Japanese War — conflict between the Russian and Japanese empires from 1904 to 1905
+        the name is one word of its name; 1904–1905, in the era 500 BC–1920; 93 sitelinks; 157 mentions; next: Q1190574 Government of Japan; held: the book's longer names give "Japanese" to Q541195 Anglo-Japanese Alliance (Anglo-Japanese Alliance) and Q1190574 Government of Japan (Japanese Government)
+  0.71  Q865       polity       1912–       Chinese (98)                                    Taiwan — country in East Asia
+        the name is one word of its name; 1912–, in the era 500 BC–1920; 317 sitelinks; 98 mentions; next: Q8733 Qing dynasty; held: Q8733 Qing dynasty is close behind
+  0.61  Q46        place                    European (86)                                   Europe — terrestrial continent located in north-western Eurasia
+        the name is one word of its name; undated; 408 sitelinks; 86 mentions; next: Q1286 Alps; held: Q1286 Alps is close behind
+  0.63  Q1415      polity       1816–       Indian (65)                                     Indiana — state of the United States of America
+        only the start of its name matches; 1816–, in the era 500 BC–1920; 228 sitelinks; 65 mentions; next: Q6346 Indianapolis; held: only the start of its name matches; Q6346 Indianapolis is close behind
+  0.73  Q100       polity       1630–       America (51)                                    Boston — capital city of the U.S. state of Massachusetts and seat of Suffolk County
+        the name is one word of its name; 1630–, in the era 500 BC–1920; 218 sitelinks; 51 mentions; next: Q18 South America; held: the book's longer names give "America" to Q12585 Latin America (Latin America) and Q18 South America (South America) and Q49 North America (North America) and Q27611 Central America (Central America)
+  0.71  Q1973      place        1871–       British (44)                                    British Columbia — province of Canada
+        the name is one word of its name; 1871–, in the era 500 BC–1920; 177 sitelinks; 44 mentions; next: Q6373 British Museum; held: Q6373 British Museum is close behind; the book's longer names give "British" to Q38272 British Isles (British Isles) and Q1973 British Columbia (British Columbia)
+  0.69  Q40949     war          1775–1783   American (39)                                   American Revolutionary War — 1775–1783 war between Great Britain and the Thirteen Colonies, which 
+        the name is one word of its name; 1775–1783, in the era 500 BC–1920; 115 sitelinks; 39 mentions; next: Q18 South America; held: Q18 South America is close behind; the book's longer names give "American" to Q18 South America (South American) and Q49 North America (North American)
+  0.60  Q34640     place                    English (37)                                    English Channel — arm of the Atlantic Ocean that separates southern England from northern France
+        the name is one word of its name; undated; 130 sitelinks; 37 mentions; next: Q2017605 English; held: Q2017605 English is close behind
+  0.73  Q1414959   organisation 1891–1923   German (31) + Pan-German                        Pan-German Association — Association in Austria 1891–1923
+        the name is one word of its name; 1891–1923, in the era 500 BC–1920; 3 sitelinks; 29 mentions; no other candidate; held: a one-word name for an item known to 3 sites; also as Pan-German (2)
+  0.73  Q30971     place        1842–       French (30)                                     French Polynesia — French overseas country in the southern Pacific Ocean
+        the name is one word of its name; 1842–, in the era 500 BC–1920; 174 sitelinks; 30 mentions; next: Q418151 Second Opium War
+  0.78  Q23666     place                    Britain (15)                                    Great Britain — island in the North Atlantic Ocean off the northwest coast of continental Europe
+        the name is one of its aliases; undated; 173 sitelinks; 15 mentions; next: Q174193 United Kingdom of Great Britain and Ireland; held: "Great Britain" tags Q174193 in the book now
+  0.62  Q34266     polity       1721–1917   Ross (15)                                       Russian Empire — former empire in Eurasia and North America (1721–1917)
+        only the start of its name matches; 1721–1917, in the era 500 BC–1920; 156 sitelinks; 15 mentions; next: Q1002974 Ross; held: only the start of its name matches; Q1002974 Ross is close behind
+  0.69  Q160422    person       1883–1931   Christian (14)                                  Theo van Doesburg — Dutch architect, painter, draughtsman and writer (1883–1931)
+        the name is one word of its name; 1883–1931, in the era 500 BC–1920; 60 sitelinks; 14 mentions; next: Q76349 Christian Gottfried Daniel Nees von Esenbeck
+  0.58  Q33296     polity       1526–1857   Hindu (14) + Hindus                             Mughal Empire — great Turkic descent empire ruling India (1526–1857)
+        only the start of its name matches; 1526–1857, in the era 500 BC–1920; 125 sitelinks; 9 mentions; next: Q129286 British Raj; held: only the start of its name matches; Q129286 British Raj is close behind; also as Hindus (5)
+  0.71  Q607680    war          1915–1917   Senussi (12)                                    Senussi campaign — military campaign of World War I
+        the name is one word of its name; 1915–1917, in the era 500 BC–1920; 16 sitelinks; 12 mentions; next: Q99521355 Senussi Letaiwish; held: a one-word name for an item known to 16 sites
+  0.77  Q1916402   organisation 1844–       Pearson (11)                                    Pearson plc — British publishing company
+        the name is one of its aliases; 1844–, in the era 500 BC–1920; 33 sitelinks; 11 mentions; next: Q2534070 Pearson; held: Q2534070 Pearson is close behind; a one-word name for an item known to 33 sites
+  0.62  Q1423103   place                    Moslems (10)                                    Islam in Russia — overview of Islam in Russia
+        only the start of its name matches; undated; 38 sitelinks; 10 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 38 sites
+  0.79  Q202458    place        1234–       Roman (10)                                      Roman — city in Neamț County, Romania
+        the name is its label; 1234–, in the era 500 BC–1920; 51 sitelinks; 10 mentions; next: Q9592 Catholic Church; held: Q9592 Catholic Church is close behind
+  0.72  Q19128351  work         1788–       Americans (9)                                   Americans — opera by Ivan Krylov
+        the name is its label; 1788, in the era; 3 sitelinks; 9 mentions; next: Q141817 German Americans; held: Q141817 German Americans is close behind; a one-word name for an item known to 3 sites
+  0.76  Q9129      organisation             Greek (9)                                       Greek — Indo-European language
+        the name is its label; undated; 266 sitelinks; 9 mentions; next: Q41 Greece; held: Q41 Greece is close behind
+  0.71  Q96        polity       1821–       Mexican (9)                                     Mexico — country in North America
+        the name is one word of its name; 1821–, in the era 500 BC–1920; 402 sitelinks; 9 mentions; next: Q6683 Mexican-American War
+  0.82  Q116476883 person       1787–1861   October (9)                                     October — enslaved boy on Unity Valley Pen, Jamaica, manumitted and removed to Philadelphia in 179
+        the name is its label; 1787–1861, in the era 500 BC–1920; 0 sitelinks; 9 mentions; no other candidate; held: a one-word name for an item known to 0 sites
+  0.81  Q104604796 work         1903–       Chinaman (8)                                    Chinaman — painting by Konrad Krzyżanowski
+        the name is its label; 1903, in the era; 0 sitelinks; 8 mentions; no other candidate; held: a one-word name for an item known to 0 sites
+  0.70  Q19170352  work         1830–       Spaniards (8)                                   Ispantsy — play by Mikhail Lermontov
+        the name is one of its aliases; 1857, in the era; 2 sitelinks; 8 mentions; next: Q66107741 Spaniards; held: a one-word name for an item known to 2 sites
+  0.71  Q545       place                    Baltic (7)                                      Baltic Sea — inland sea of the Atlantic Ocean basin
+        the name is one of its aliases; undated; 206 sitelinks; 7 mentions; next: Q33136 Baltic; held: Q33136 Baltic is close behind
+  0.69  Q15903794  organisation 1620–       Mongols (7)                                     Mongols of Eight Banners — In 1620s, Mongol tribes were conquered by the Jurchens and organized in
+        the name is one word of its name; 1620–, in the era 500 BC–1920; 4 sitelinks; 7 mentions; no other candidate; held: a one-word name for an item known to 4 sites
+  0.72  Q1389250   place                    Reilly (7)                                      Reilly — commune in Oise, France
+        the name is its label; undated; 35 sitelinks; 7 mentions; next: Q3809574 John Riley; held: a one-word name for an item known to 35 sites
+  0.62  Q194708    place        1292–       Slavs (7)                                       Slavsk — town in Russia
+        only the start of its name matches; 1292–, in the era 500 BC–1920; 45 sitelinks; 7 mentions; next: Q2619343 Slavsko; held: only the start of its name matches
+  0.62  Q110802    place                    Tatars (7) + Tatar                              Strait of Tartary — strait dividing Sakhalin from mainland Asia
+        the name is one word of its name; undated; 62 sitelinks; 2 mentions; no other candidate; also as Tatar (2)
+  0.77  Q956048    place        1883–       Townsend (7)                                    Townsend — city in Montana, USA
+        the name is its label; 1883–, in the era 500 BC–1920; 42 sitelinks; 7 mentions; next: Q755689 Townsend; held: Q755689 Townsend is close behind
+  0.63  Q173959    organisation 970–        Egyptian (6)                                    Al-Azhar University — public university in Cairo, Egypt
+        the name is one word of its name; 970–, in the era 500 BC–1920; 88 sitelinks; 6 mentions; next: Q180568 Egyptian Empire; held: Q180568 Egyptian Empire is close behind
+  0.78  Q44214     place        1879–       Formosa (6)                                     Formosa — city in Argentina
+        the name is its label; 1879–, in the era 500 BC–1920; 60 sitelinks; 6 mentions; next: Q1003392 Formosa; held: Q1003392 Formosa is close behind
+  0.76  Q78691551  work         1919–       Jews (6)                                        People — painting by Josef Eberz
+        the name is one of its aliases; 1919, in the era; 0 sitelinks; 6 mentions; no other candidate; held: a one-word name for an item known to 0 sites; "People" is a common word of the book
+  0.57  Q869       polity       1768–       Siam (6)                                        Thailand — country in Southeast Asia
+        only the start of its name matches; 1768–, in the era 500 BC–1920; 356 sitelinks; 6 mentions; next: Q1081620 Siam; held: only the start of its name matches; Q1081620 Siam is close behind
+  0.80  Q20531759  work         1851–       Turks (6)                                       Turks — painting by Miner Kilbourne Kellogg
+        the name is its label; 1851, in the era; 0 sitelinks; 6 mentions; no other candidate; held: a one-word name for an item known to 0 sites
+  0.69  Q38272     place                    Atlantic (5)                                    British Isles — group of islands in northwest Europe
+        the name is one word of its name; undated; 124 sitelinks; 5 mentions; no other candidate
+  0.67  Q1375200   work         1799–       Christendom (5)                                 Christendom or Europa — essay by Novalis
+        the name is one word of its name; 1826, in the era; 3 sitelinks; 5 mentions; no other candidate; held: a one-word name for an item known to 3 sites
+  0.63  Q106683343 work         1882–       Englishmen (5)                                  Englishmen in the Alps — painting by Jaroslav Věšín
+        the name is one word of its name; 1882, in the era; 0 sitelinks; 5 mentions; no other candidate; held: a one-word name for an item known to 0 sites
+  0.71  Q12546     war          1095–1291   Holy War (5)                                    Crusades — mass military expeditions and wars initiated by the Catholic Church in the High Middle 
+        only the start of its name matches; 1095–1291, in the era 500 BC–1920; 169 sitelinks; 5 mentions; no other candidate; held: only the start of its name matches
+  0.64  Q711       polity       1911–       Mongol (5)                                      Mongolia — country in East Asia
+        the name is one word of its name; 1911–, in the era 500 BC–1920; 323 sitelinks; 5 mentions; next: Q12557 Mongol Empire; held: Q12557 Mongol Empire is close behind
+  0.66  Q45        polity       1139–       Portuguese (5)                                  Portugal — country in Southwestern Europe
+        the name is one word of its name; 1139–, in the era 500 BC–1920; 372 sitelinks; 5 mentions; next: Q200464 Portuguese Empire
+  0.71  Q30        polity       1776–       Yankees (5)                                     United States — country located primarily in North America
+        only the start of its name matches; 1776–, in the era 500 BC–1920; 427 sitelinks; 5 mentions; no other candidate; held: only the start of its name matches; "States" is a common word of the book; "US" is a common word of the book
+  0.58  Q851       polity       1727–       Arabia (4) + Arabistan                          Saudi Arabia — country in West Asia
+        the name is one word of its name; 1727–, in the era 500 BC–1920; 351 sitelinks; 2 mentions; next: Q31945 Arabian Peninsula; held: Q31945 Arabian Peninsula is close behind; also as Arabistan (2)
+  0.53  Q143487    place                    Arabs (4)                                       Arab world — geocultural region in Asia and Africa
+        only the start of its name matches; undated; 107 sitelinks; 4 mentions; next: Q24020907 Arabs; held: only the start of its name matches
+  0.68  Q2415      place        1641–       Christians (4)                                  Kristiansand Municipality — municipality of Agder county in Southern Norway
+        only the start of its name matches; 1641–, in the era 500 BC–1920; 89 sitelinks; 4 mentions; no other candidate; held: only the start of its name matches
+  0.76  Q1225611   place        1883–       Dillon (4)                                      Dillon — town in Summit County, Colorado, United States
+        the name is its label; 1883–, in the era 500 BC–1920; 36 sitelinks; 4 mentions; next: Q955026 Dillon; held: Q955026 Dillon is close behind; a one-word name for an item known to 36 sites
+  0.75  Q1817457   place        1894–       Garvin (4)                                      Garvin — town in McCurtain County, Oklahoma, United States of America
+        the name is its label; 1894–, in the era 500 BC–1920; 32 sitelinks; 4 mentions; next: Q1658763 Garvín; held: Q1658763 Garvín is close behind; a one-word name for an item known to 32 sites
+  0.53  Q103691    polity       1658–       Hall (4)                                        Halland County — county (län) in Sweden
+        only the start of its name matches; 1658–, in the era 500 BC–1920; 81 sitelinks; 4 mentions; next: Q1916402 Pearson plc; held: only the start of its name matches; Q1916402 Pearson plc is close behind
+  0.71  Q156418    polity       1795–1895   Hawaii (4)                                      Kingdom of Hawaiʻi — historical kingdom in the Hawaiian Islands (1778–1893)
+        the name is one of its aliases; 1795–1895, in the era 500 BC–1920; 55 sitelinks; 4 mentions; next: Q68740 Hawaii; held: Q68740 Hawaii is close behind
+  0.63  Q16390     person       1899–1957   Humphrey (4)                                    Humphrey Bogart — American actor (1899–1957)
+        the name is one word of its name; 1899–1957, in the era 500 BC–1920; 119 sitelinks; 4 mentions; next: Q969017 Humphrey; held: Q969017 Humphrey is close behind
+  0.67  Q40030     polity       1889–       Rio Grande (4)                                  Rio Grande do Sul — state in the South Region of Brazil
+        the name’s words are in its name; 1889–, in the era 500 BC–1920; 122 sitelinks; 4 mentions; next: Q43255 Rio Grande do Norte; held: Q43255 Rio Grande do Norte is close behind
+  0.73  Q848638    place        401–        Turkestan (4)                                   Turkistan — city in Turkistan Region, Kazakhstan
+        the name is one of its aliases; 401–, in the era 500 BC–1920; 70 sitelinks; 4 mentions; next: Q1315785 Turkestan; held: Q1315785 Turkestan is close behind
+  0.62  Q131964    polity       1804–1867   Austrian (3)                                    Austrian Empire — Central European multinational empire from 1804 to 1867
+        the name is one word of its name; 1804–1867, in the era 500 BC–1920; 105 sitelinks; 3 mentions; next: Q41358 Styria
+  0.59  Q8575586   polity       661–750     Caliphate (3)                                   Umayyad Caliphate — second Islamic caliphate (661–750 CE)
+        the name is one word of its name; 661–750, in the era 500 BC–1920; 91 sitelinks; 3 mentions; next: Q171740 Caliphate of Córdoba; held: Q171740 Caliphate of Córdoba is close behind
+  0.73  Q2325674   place        1918–       Caspian (3)                                     Caspian — city in Iron County in the U.S. state of Michigan
+        the name is its label; 1918–, in the era 500 BC–1920; 33 sitelinks; 3 mentions; next: Q5484 Caspian Sea; held: Q5484 Caspian Sea is close behind; a one-word name for an item known to 33 sites
+  0.62  Q188161    polity       1800–1945   Dutch (3)                                       Dutch East Indies — Dutch colony in Southeast Asia and Oceania (1800–1949)
+        the name is one word of its name; 1800–1945, in the era 500 BC–1920; 83 sitelinks; 3 mentions; next: Q115148 Dutchess County
+  0.63  Q195378    war          1814–1816   Gurkhas (3)                                     Anglo-Nepalese War — 1814-1816 war between Nepal and the UK
+        only the start of its name matches; 1814–1816, in the era 500 BC–1920; 34 sitelinks; 3 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 34 sites
+  0.65  Q1512341   place                    Irwin (3)                                       Irwin — city in Bonneville County, Idaho, United States
+        the name is its label; undated; 38 sitelinks; 3 mentions; next: Q315380 Irwin Shaw; held: Q315380 Irwin Shaw is close behind; a one-word name for an item known to 38 sites
+  0.83  Q5196792   person       –1275       Khalifa (3)                                     Khalifa — Mansa of Mali
+        the name is its label; 1205–1275, in the era 500 BC–1920; 11 sitelinks; 3 mentions; no other candidate; held: a one-word name for an item known to 11 sites
+  0.69  Q19814     organisation             Latin (3)                                       Romance langages — group of Indo-European languages, direct descendants of Vulgar Latin
+        the name is one of its aliases; undated; 161 sitelinks; 3 mentions; next: Q12585 Latin America
+  0.60  Q119791634 work         1878–       Mussulman (3)                                   Mussulman Tombs in the Plain of Old Delhi — painting by Marianne North (1830–1890), Marianne North
+        the name is one word of its name; 1878, in the era; 0 sitelinks; 3 mentions; no other candidate; held: a one-word name for an item known to 0 sites
+  0.59  Q460090    person       1911–2010   Neame (3)                                       Ronald Neame — English film cinematographer, producer, screenwriter and director (1911–2010)
+        the name is one word of its name; 1911–2010, in the era 500 BC–1920; 28 sitelinks; 3 mentions; next: Q206942 Lough Neagh; held: a one-word name for an item known to 28 sites
+  0.61  Q17        polity       660 BC–     Nippon (3)                                      Japan — island country in East Asia
+        the name is one word of its name; 660 BC–, in the era 500 BC–1920; 419 sitelinks; 3 mentions; next: Q13989 Honshu; held: Q13989 Honshu is close behind; "Japan" tags Q188712 in the book now
+  0.73  Q1916168   place        1879–       Orient (3)                                      Orient — human settlement in Adair County, Iowa, United States of America
+        the name is its label; 1879–, in the era 500 BC–1920; 36 sitelinks; 3 mentions; next: Q77 Uruguay; held: Q77 Uruguay is close behind; a one-word name for an item known to 36 sites
+  0.64  Q2203      place        1541–       Peruvian (3)                                    Arica — city of Chile
+        the name is one word of its name; 1541–, in the era 500 BC–1920; 102 sitelinks; 3 mentions; next: Q606652 Peruvian Primera División
+  0.43  Q16037736  person       1868–1921   Prescott F (3)                                  Prescott F. Hall — American academic
+        only the start of its name matches; 1868–1921, in the era 500 BC–1920; 4 sitelinks; 3 mentions; next: Q15999425 Prescott F. Cogswell; held: only the start of its name matches; Q15999425 Prescott F. Cogswell is close behind
+  0.65  Q215112    war          1899–1902   South African (3)                               Second Boer War — war between two Boer Republics (South African Republic and Orange Free State) an
+        the name’s words are in its name; 1899–1902, in the era 500 BC–1920; 67 sitelinks; 3 mentions; next: Q951305 University of Cape Town; held: Q951305 University of Cape Town is close behind
+  0.73  Q2430576   place        1774–       Stoddard (3)                                    Stoddard — town in New Hampshire, United States
+        the name is its label; 1774–, in the era 500 BC–1920; 22 sitelinks; 3 mentions; next: Q497646 Stoddard County; held: a one-word name for an item known to 22 sites
+  0.55  Q12560     polity       1302–1922   Turk (3)                                        Ottoman Empire — empire with the monarchs from the Ottoman dynasty (1299–1922)
+        only the start of its name matches; 1302–1922, in the era 500 BC–1920; 213 sitelinks; 3 mentions; next: Q38511 Turku; held: only the start of its name matches; Q38511 Turku is close behind
+  0.74  Q471451    person       1876–1940   Ameen Rihani (2)                                Ameen Fares Rihani — author, novelist
+        the name’s words are in its name; 1876–1940, in the era 500 BC–1920; 24 sitelinks; 2 mentions; no other candidate
+  0.63  Q418151    war          1856–1860   Anglo-French (2)                                Second Opium War — 1856–1860 war between British–French forces and China
+        the name is one word of its name; 1856–1860, in the era 500 BC–1920; 67 sitelinks; 2 mentions; next: Q3651696 Anglo-French War of 1778–1783
+  0.50  Q23406     place                    Arabian (2)                                     Red Sea — seawater inlet of the Indian Ocean
+        the name is one word of its name; undated; 192 sitelinks; 2 mentions; next: Q34675 Persian Gulf; held: Q34675 Persian Gulf is close behind
+  0.49  Q48        place                    Asien (2)                                       Asia — part of terrestrial continent, mainly in the northeastern quadrant
+        only the start of its name matches; undated; 365 sitelinks; 2 mentions; next: Q2360416 Real de Asientos; held: only the start of its name matches
+  0.67  Q1998957   place        1891–       Barra (2)                                       Conceição da Barra — municipality of Espírito Santo state, Brazil
+        the name is one of its aliases; 1891–, in the era 500 BC–1920; 32 sitelinks; 2 mentions; next: Q223212 Barra; held: Q223212 Barra is close behind; a one-word name for an item known to 32 sites
+  0.56  Q742770    organisation 1895–       Bulgars (2)                                     Bulgarian Tourist Union — Bulgarian independent, voluntary, non-partisan, non-governmental marketi
+        only the start of its name matches; 1895–, in the era 500 BC–1920; 5 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 5 sites
+  0.68  Q624798    organisation 1919–       Canadian (2)                                    Canadian National Railway — Canadian Class I freight railway company
+        the name is one word of its name; 1919–, in the era 500 BC–1920; 30 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 30 sites
+  0.66  Q635111    place                    Central Asian (2)                               history of Central Asia — aspect of history
+        the name’s words are in its name; undated; 26 sitelinks; 2 mentions; no other candidate
+  0.74  Q427708    polity       1881–       Chamberlain (2)                                 Chamberlain — seat of Brule County, South Dakota, United States
+        the name is its label; 1881–, in the era 500 BC–1920; 39 sitelinks; 2 mentions; next: Q264323 chamberlain; held: a one-word name for an item known to 39 sites
+  0.55  Q184566    person       1915–2015   Charles H (2)                                   Charles Hard Townes — 20th-century American physicist
+        only the start of its name matches; 1915–2015, in the era 500 BC–1920; 84 sitelinks; 2 mentions; next: Q1064899 Charles Horton Peck; held: only the start of its name matches
+  0.48  Q5093586   person       1792–1866   Chester H (2)                                   Chester Harding — American painter (1792-1866)
+        only the start of its name matches; 1792–1866, in the era 500 BC–1920; 7 sitelinks; 2 mentions; next: Q109329131 Chester Harding Jr.; held: only the start of its name matches
+  0.65  Q3503      place                    Congo (2)                                       Congo River — river in central Africa
+        the name is one word of its name; undated; 169 sitelinks; 2 mentions; no other candidate
+  0.65  Q11758     person       1859–1917   Doctor E (2)                                    L. L. Zamenhof — Polish-Jewish physician and inventor of Esperanto (1859-1917)
+        only the start of its name matches; 1859–1917, in the era 500 BC–1920; 141 sitelinks; 2 mentions; next: Q19883543 Doctor Emma Veronika Sanders; held: only the start of its name matches
+  0.80  Q12544     polity       395–1453    Eastern Empire (2)                              Byzantine Empire — Roman Empire during Late Antiquity and the Middle Ages
+        the name’s words are in its name; 395–1453, in the era 500 BC–1920; 192 sitelinks; 2 mentions; no other candidate; held: "Roman Empire" tags Q2277 in the book now
+  0.74  Q96076755  person       1863–1932   Eliot Norton (2)                                Eliot Norton — American lawyer (1863–1932)
+        the name is its label; 1863–1932, in the era 500 BC–1920; 0 sitelinks; 2 mentions; no other candidate
+  0.62  Q624852    work                     Essays (2)                                      Essays — work by Michel de Montaigne
+        the name is its label; undated; 31 sitelinks; 2 mentions; next: Q3944819 Essays; held: Q3944819 Essays is close behind; a one-word name for an item known to 31 sites
+  0.74  Q12612     place                    Far West (2)                                    Western United States — region comprising the westernmost states of the United States
+        the name is one of its aliases; undated; 57 sitelinks; 2 mentions; no other candidate; held: "West" is a common word of the book
+  0.70  Q180212    place        800 BC–     Forum (2)                                       Roman Forum — Ancient Roman center of the city, a landmark of Rome, Italy
+        the name is one word of its name; 800 BC–, in the era 500 BC–1920; 72 sitelinks; 2 mentions; no other candidate
+  0.52  Q1570884   place                    Hale (2)                                        Halesworth — town and civil parish in Suffolk, England, UK
+        only the start of its name matches; undated; 23 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 23 sites
+  0.64  Q102911    place                    Holland (2)                                     Holland — region and former province in the western Netherlands
+        the name is its label; undated; 97 sitelinks; 2 mentions; next: Q1001742 Holland; held: Q1001742 Holland is close behind
+  0.56  Q43467     place                    Indo-China (2)                                  Mainland Southeast Asia — region in Southeast Asia
+        only the start of its name matches; undated; 110 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches
+  0.74  Q231312    place                    Inland Sea (2)                                  Seto Inland Sea — Interisland Sea in the Pacific Ocean
+        the name is one of its aliases; undated; 70 sitelinks; 2 mentions; no other candidate
+  0.71  Q511463    person       1562–1628   John Bull (2)                                   John Bull — English composer, musician and organ builder
+        the name is its label; 1562–1628, in the era 500 BC–1920; 26 sitelinks; 2 mentions; next: Q742971 John Bull
+  0.59  Q489170    place                    Kiaochow (2)                                    Jiaozhou Bay — sea
+        the name is one word of its name; undated; 21 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 21 sites
+  0.65  Q3369894   organisation 1920–       League (2)                                      League of Women Voters — non-profit, non-partisan advocacy group
+        the name is one word of its name; 1920–, in the era 500 BC–1920; 12 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 12 sites
+  0.60  Q483332    place        1916–       Lord Bryce (2)                                  Bryce Canyon City — town in Garfield County, Utah, United States
+        only the start of its name matches; 1916–, in the era 500 BC–1920; 25 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches
+  0.44  Q714056    place        1322–       Magyars (2)                                     Deleni — village in Mureș County, Romania
+        only the start of its name matches; 1322–, in the era 500 BC–1920; 11 sitelinks; 2 mentions; next: Q1075454 Magyarszék; held: only the start of its name matches; Q1075454 Magyarszék is close behind; a one-word name for an item known to 11 sites
+  0.61  Q15906489  organisation 1635–       Manchus (2)                                     Manchus of Eight Banners — referring to the original Eight Banners after the creation of Mongols a
+        the name is one word of its name; 1635–, in the era 500 BC–1920; 2 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 2 sites
+  0.67  Q6974184   organisation 1848–       National Life (2)                               National Life Group — American Life Insurance and annunities Company
+        the name’s words are in its name; 1848–, in the era 500 BC–1920; 1 sitelinks; 2 mentions; no other candidate
+  0.78  Q7127486   place        1869–       Palgrave (2)                                    Palgrave — community in Caledon, Ontario, Canada
+        the name is its label; 1869–, in the era 500 BC–1920; 4 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 4 sites
+  0.57  Q706042    organisation 1701–1919   Prussian (2)                                    Prussian Army — army of the Kingdom of Prussia that lasted from 1701 to 1919
+        the name is one word of its name; 1701–1919, in the era 500 BC–1920; 30 sitelinks; 2 mentions; next: Q683873 Prussian state railways; held: a one-word name for an item known to 30 sites
+  0.66  Q3426331   person       1914–1987   Rene Gerard (2)                                 René Gérard — French association football player (1914-1987)
+        the name is its label; 1914–1987, in the era 500 BC–1920; 6 sitelinks; 2 mentions; next: Q99659299 René Gérard; held: Q99659299 René Gérard is close behind
+  0.58  Q20264132  work         1846–       Saracens (2)                                    Saracens and Crusaders — painting by Style of Théodore Chassériau
+        the name is one word of its name; 1846, in the era; 0 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 0 sites
+  0.54  Q3355      person       1897–1937   Senor (2)                                       Amelia Earhart — American aviation pioneer and author (1897–1937)
+        only the start of its name matches; 1897–1937, in the era 500 BC–1920; 128 sitelinks; 2 mentions; next: Q676171 Las Vegas; held: only the start of its name matches
+  0.75  Q49042     place                    Southern States (2)                             Southern United States — cultural region in the southeastern and south-central United States
+        the name is one of its aliases; undated; 80 sitelinks; 2 mentions; no other candidate; held: "South" is a common word of the book
+  0.63  Q607499    place                    Southwest (2)                                   Southwest — region of Cameroon
+        the name is its label; undated; 47 sitelinks; 2 mentions; next: Q27293 West Asia; held: Q27293 West Asia is close behind
+  0.64  Q17491347  work         1878–       Spaniard (2)                                    Spaniard — painting by Antoine Vollon
+        the name is its label; 1878, in the era; 1 sitelinks; 2 mentions; next: Q7573107 Spaniard's Bay; held: a one-word name for an item known to 1 sites
+  0.51  Q24226870  person       1867–1944   Stuart-Stephens (2)                             Stuart Stephenson — (1867-1944) headmaster
+        only the start of its name matches; 1867–1944, in the era 500 BC–1920; 0 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 0 sites
+  0.69  Q31944     war          1881–1899   Sudanese (2)                                    Mahdist War — British colonial war
+        the name is one word of its name; 1881–1899, in the era 500 BC–1920; 42 sitelinks; 2 mentions; no other candidate
+  0.43  Q60493439  work         1632–       Tartars (2)                                     Tartars Hunting in a Mountain Landscape — painting by unknown artist (2015.504)
+        the name is one word of its name; 1632, in the era; 0 sitelinks; 2 mentions; next: Q78848212 Tartars Playing Polo; held: Q78848212 Tartars Playing Polo is close behind; a one-word name for an item known to 0 sites
+  0.57  Q87109     person       1888–1949   Threlfall (2)                                   William Threlfall — German mathematician (1888–1949)
+        the name is one word of its name; 1888–1949, in the era 500 BC–1920; 9 sitelinks; 2 mentions; next: Q27881456 Threlfall Baines; held: a one-word name for an item known to 9 sites
+  0.55  Q683635    war          1147–       Wendish (2)                                     Wendish Crusade — Saxons and Danes vs Slavs (Wends)
+        the name is one word of its name; 1147–1147, in the era 500 BC–1920; 26 sitelinks; 2 mentions; next: Q145212 Krabat; held: Q145212 Krabat is close behind; a one-word name for an item known to 26 sites
+  0.74  Q152989    war          1914–1918   Western Front (2)                               Western Front — theatre of WWI in France and Belgium
+        the name is its label; 1914–1918, in the era 500 BC–1920; 55 sitelinks; 2 mentions; next: Q87138 Greco-Turkish War
+  0.41  Q6837      place                    Witte (2)                                       Lutherstadt Wittenberg — town in Germany
+        only the start of its name matches; undated; 89 sitelinks; 2 mentions; next: Q3764 Witten; held: only the start of its name matches; Q3764 Witten is close behind
+  0.50  Q473190    place                    Zambezi (2)                                     Zambezi Region — Administrative Region in Namibia
+        the name is one word of its name; undated; 50 sitelinks; 2 mentions; next: Q622803 Zambezia Province
+
+Book-only names: 2, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Balkan": 'Q23522', // Balkans (in the shelf)
+  "Mohammed": 'Q9458', // Muhammad (in the shelf)
+
+Skipped by the overrides: 29
+  "Asiatic" (107) → Q51614 Anatolia: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Nordic" (82) → Q106085 North Germanic: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Nordics" (36) → Q52062 Nordic countries: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Oriental" (30) → Q77 Uruguay: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Arab" (18) → Q1828555 Arabic script: an adjective, a people, a fragment or a namesake: not the pick (read 18 December 2026)
+  "Alpines" (11) → Q452375 ALPS: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Mongolian" (11) → Q12557 Mongol Empire: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Far Eastern" (9) → Q61292 Far Eastern Republic: an adjective, a people, a fragment or a namesake: not the pick (read 18 December 2026)
+  "Alpine" (8) → Q1286 Alps: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Anglo-Saxon" (8) → Q212746 Anglo-Saxon Chronicle: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Australian" (8) → Q3258 Australian Capital Territory: an adjective, a people, a fragment or a namesake: not the pick (read 18 December 2026)
+  "Latin American" (8) → Q727781 music of Latin America: an adjective, a people, a fragment or a namesake: not the pick (read 18 December 2026)
+  "Natal" (7) → Q131620 Natal: an adjective, a people, a fragment or a namesake: not the pick (read 18 December 2026)
+  "Tripoli" (7) → Q3579 Tripoli: an adjective, a people, a fragment or a namesake: not the pick (read 18 December 2026)
+  "Turkish" (6) → Q12560 Ottoman Empire: an adjective, a people, a fragment or a namesake: not the pick (read 18 December 2026)
+  "Occidental" (5) → Q1346110 Occidental College: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Orientals" (5) → Q20890838 Orientals: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Slavic" (5) → Q23526 Slavic: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Teutonic" (4) → Q48189 Teutonic Order: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "La Lutte" (3) → Q17492049 La Lutte bretonne: an adjective, a people, a fragment or a namesake: not the pick (read 18 December 2026)
+  "New World" (3) → Q828 Americas: the Americas: the name is other books' own (local), so the shelf gives it here (a decision), not the cast
+  "Pacifique" (3) → Q15970339 Pacifique de Valigny: an adjective, a people, a fragment or a namesake: not the pick (read 18 December 2026)
+  "Persian" (3) → Q9168 Persian: an adjective, a people, a fragment or a namesake: not the pick (read 18 December 2026)
+  "Amerindians" (2) → Q470148 Amerind languages: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Caucasian" (2) → Q9168 Persian: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Oh" (2) → Q1397 Ohio: an adjective, a people, a fragment or a namesake: not the pick (read 18 December 2026)
+  "San Domingo" (2) → Q34820 Santo Domingo: an adjective, a people, a fragment or a namesake: not the pick (read 18 December 2026)
+  "War of Independence" (2) → Q40949 American Revolutionary War: an adjective, a people, a fragment or a namesake: not the pick (read 18 December 2026)
+  "White Man" (2) → Q104393446 Ahsit: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+
+Unresolved: 165
+  "Asiatics" (44): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p47: …for centuries to check the advancing tide of [Asiatics], but Arab expansions under the impulse of th…
+  "Literary Digest" (23): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-n22: [4] Quoted from The [Literary Digest], October 24, 1914, p. 784.
+  "Moslem" (21): no candidate fits: Q100738314 Moslem Cheraghifard (undated and little known (0 sitelinks): a namesake); Q104108919 Moslem Shahverdi (undated and little known (0 sitelinks): a namesake); Q125217822 Moslem Rashidi (undated and little known (0 sitelinks): a namesake)
+        c03-p08: … reformers was the political weakness of the [Moslem] world and its increasing subjection to the C…
+  "Europeans" (18): no candidate fits: Q1276239 Europeans United for Democracy (first dated 2005, after 1920); Q110723730 Europeans Throughout The World (first dated 1984, after 1920)
+        c02-p11: …animous opinion of both natives and resident [Europeans] was that the war signified a body-blow to wh…
+  "Garcia-Calderon" (18): Wikidata has no item of that name
+        c05-p04: …e most extraordinary ethnic combinations. As [Garcia-Calderon] well puts it: “Grotesque generations with ev…
+  "Indians" (17): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p07: …of the colored race-stocks are the reds—the “[Indians]” of the western hemisphere. Mustering a tota…
+  "Mohammedan" (17): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p47: …but Arab expansions under the impulse of the [Mohammedan] religion finally tore away all the eastern a…
+  "Professor Ross" (17): no candidate fits: Q119844436 Professor Ross (undated and little known (0 sitelinks): a namesake); Q19660456 Ross Sinclair (first dated 1966, after 1920); Q109577961 Ross Cuneo (undated and little known (0 sitelinks): a namesake)
+        c05-p16: …class, despite considerable Indian crossing, [Professor Ross] noted the strong Nordic strain, for he met C…
+  "Furthermore" (16): no candidate fits: Q136769590 Furthermore (undated and little known (0 sitelinks): a namesake); Q124845790 FURTHERMORE grants in publishing (first dated 1945, after 1920)
+        c01-p05: …,000,000 square miles for the colored races. [Furthermore] it must be remembered that fully one-third o…
+  "Armageddon" (14): no candidate fits: Q142315855 Armageddon (undated and little known (0 sitelinks): a namesake)
+        c01-p28: …s cycle opened whose end no man can foresee. [Armageddon] engendered Versailles; earth’s worst war clo…
+  "Pan-Islamism" (12): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p29: …cipation. This unitary movement is known as “[Pan-Islamism].” Most Western observers seem to think that …
+  "Germans" (11): no candidate fits: Q2429732 Germansweek (undated and little known (11 sitelinks): a namesake); Q779169 Germans Abroad (undated and little known (3 sitelinks): a namesake); Q265891 Germansen River (undated and little known (5 sitelinks): a namesake)
+        c02-p52: …during the war was any real hostility to the [Germans] apparent in Japan. Germany was of course exp…
+  "Spanish" (11): no candidate fits: Q10859 Spanish Civil War (first dated 1936, after 1920); Q478249 Spanish River (undated and little known (10 sitelinks): a namesake); Q41705771 Spanish Biographical Dictionary (dated 2011, after 1920)
+        c05-p01: …atin” but Amerindian or negroid, with a thin [Spanish] or Portuguese veneer. In other words, though…
+  "European War" (10): no candidate fits: Q139709646 European Warfare in a Global Context, 1660-1815 (undated and little known (0 sitelinks): a namesake); Q139734721 European Warfare, 1660-1815 (undated and little known (0 sitelinks): a namesake)
+        c01-p16: … British-educated Afghan, shortly before the [European War]. Inveighing against our “racial prejudice, t…
+  "September" (10): no candidate fits: Q230066 Petra Marklund (first dated 1984, after 1920); Q150812 1939 Invasion of Poland (first dated 1939, after 1920)
+        c02-n05: …atter with the Asiatic?” Westminster Review, [September], 1910.
+  "April" (9): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1920); Q2858967 April (first dated 1996, after 1920)
+        c02-n22: …e Endanger the Peace of Asia?” World’s Work, [April], 1909.
+  "Aryan" (9): no candidate fits: Q4802633 Aryan (undated and little known (3 sitelinks): a namesake); Q717920 Aryan Nations (first dated 1970, after 1920); Q21122374 Aryan Khan (first dated 1997, after 1920)
+        c00-p35: …o speech, since all the Slavic languages are [Aryan]. Throughout these Slavic lands, great access…
+  "Eurasia" (9): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p21: …ence points to the origin of the Primates in [Eurasia] and we have every reason to believe that thi…
+  "July" (9): no candidate fits: Q16183076 July (first dated 1980, after 1920)
+        c01-n15: … Quoted from The American Review of Reviews, [July], 1913, p. 107.
+  "Mediterraneans" (9): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p27: …edge into Europe between the Nordics and the [Mediterraneans], with a tip that reaches the Atlantic Ocean.…
+  "Mongoloid" (9): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p35: …these Slavic lands, great accessions of pure [Mongoloid] blood have been introduced within relatively…
+  "November" (9): no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)
+        c02-n08: …ue Dagblad. Quoted from The Literary Digest, [November] 7, 1896, p. 24.
+  "June" (8): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c00-p04: Those lines were penned in [June], 1914. Before their publication the Great Wa…
+  "Pan-Islamic" (8): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p30: …itution is still venerated in Islam. But the [Pan-Islamic] leaders have long been working on a much bro…
+  "Annals of the American Academy" (7): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-n114: …. Rowell, “Chinese and Japanese Immigrants,” [Annals of the American Academy], vol. XXXIV, p. 4, September, 1909.
+  "Chilean" (7): no candidate fits: Q606832 Chilean Primera División (first dated 1933, after 1920)
+        c05-p14: …ough oligarchy is best illustrated by Chile. [Chilean] history differs widely from that of the rest…
+  "Dark Continent" (7): no candidate fits: Q119309513 Dark Continent (first dated 1958, after 1920); Q85755715 Dark Continent: Europe's Twentieth Century (dated 1998, after 1920); Q107709476 Dark Continents (dated 2013, after 1920)
+        c03-p67: …pathetic thrill through every portion of the [Dark Continent] and would stir both Mohammedan and pagan neg…
+  "December" (7): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-n19: …t in a Thousand Years,” Contemporary Review, [December], 1911.
+  "Ibid" (7): no candidate fits: Q5984045 Ibid (first dated 1928, after 1920)
+        c03-n39: [44] [Ibid].
+  "Meanwhile" (7): no candidate fits: Q103844506 Meanwhile (undated and little known (0 sitelinks): a namesake); Q16386946 Meanwhile (dated 1927, after 1920)
+        c02-p50: [Meanwhile] the press campaign against England continued…
+  "Nordicized" (7): Wikidata has no item of that name
+        c00-p37: … and Mongoloid in the east, very imperfectly [Nordicized] in the centre, and thoroughly Nordicized cul…
+  "Professor Pearson" (7): no candidate fits: Q42532167 Professor Pearson (undated and little known (0 sitelinks): a namesake)
+        c05-p47: …t coast of South America. Long ago, wise old [Professor Pearson] saw how the wind was blowing. Noting how whi…
+  "American Review of Reviews" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-n15: …Nagai in The Japan Magazine. Quoted from The [American Review of Reviews], July, 1913, p. 107.
+  "European Powers" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p21: …serious Turkish newspaper, characterized the [European Powers]: “They would not look at the evils in their …
+  "February" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-v14: NEW YORK CITY, [February] 28, 1920.
+  "Indianista" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p47: …into bear-gardens and witches’ sabbaths. An “[Indianista]” movement is to-day on foot throughout mongr…
+  "Islamic" (6): no candidate fits: Q794 Iran (first dated 1979, after 1920); Q843 Pakistan (first dated 1947, after 1920); Q1025 Mauritania (first dated 1960, after 1920)
+        c03-p11: …ut those Westerners best acquainted with the [Islamic] world assert that nothing could be farther f…
+  "Unfortunately" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p11: [Unfortunately], that which had at first been merely a means…
+  "Yellow Peril" (6): no candidate fits: Q16924726 Yellow Peril (dated 1991, after 1920); Q2254184 Vault (first dated 1978, after 1920)
+        c03-p65: …chance disciplined anew by the pressure of a [Yellow Peril]. In Western Asia it is possible that the spi…
+  "Arabized" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p47: …asts of the Mediterranean Sea, while from an [Arabized] Spain they threatened western Europe. With t…
+  "January" (5): no candidate fits: Q223786 January Jones (first dated 1978, after 1920); Q117454349 January (undated and little known (0 sitelinks): a namesake)
+        c02-n36: [23] The Literary Digest, [January] 18, 1908, p. 81.
+  "Ah-San" (4): Wikidata has no item of that name
+        c11-p104: …, discomfort, and microbes. Reilly can outdo [Ah-San], but Ah-San can underlive Reilly. Ah-San can…
+  "Anglo-Saxons" (4): no candidate fits: Q133540293 Anglo-Saxons, Onward! A Romance of the Future (undated and little known (0 sitelinks): a namesake); Q60024856 Anglo-Saxons in a Frankish World 690-900. By James. T.Palmer. Turnhout: Brepols. 2009. x + 324 pp. €70. ISBN 978 2 503 51911 1 (dated 2012, after 1920)
+        c02-p71: …e brought under our sway. The tyranny of the [Anglo-Saxons] at the Peace Conference is such that it has …
+  "Berbers" (4): no candidate fits: Q818784 Berbersbach (undated and little known (2 sitelinks): a namesake); Q32481021 Berbersbach (undated and little known (1 sitelinks): a namesake)
+        c04-p11: …nt case. The majority of its inhabitants are [Berbers], an ancient stock generally considered white…
+  "Californian" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p113: Consider this [Californian] appraisement of the Chinese coolie: “The Chi…
+  "Christianized" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p51: When the Frankish Empire turned the tide and [Christianized] these Wendish and Polish lands, civilization…
+  "Creoles" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p06: … colonial-born kinsmen as their equals, and “[Creoles]”[57] could not aspire to the higher distinct…
+  "Fortnightly Review" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-n41: …ey, “East and West: A New line of Cleavage,” [Fortnightly Review], May, 1915.
+  "Greeks" (4): no candidate fits: Q141446915 Greeks (undated and little known (1 sitelinks): a namesake)
+        c00-p80: …nesian War was a purely civil strife between [Greeks] and resulted in the racial collapse of Hella…
+  "Hyndman" (4): no candidate fits: Q8536234 Hyndman Peak (undated and little known (8 sitelinks): a namesake); Q87828780 Timothy H Hyndman (undated and little known (0 sitelinks): a namesake)
+        c11-p04: … justify the prophets of cataclysmic war. As [Hyndman] says: “With all the facts before us, and wit…
+  "Italian" (4): no candidate fits: Q38 Italy (first dated 1946, after 1920); Q214195 Italian National Institute of Statistics (first dated 1926, after 1920)
+        c03-p32: …us European authorities, British, French, or [Italian] as the case may be, there exists an occult g…
+  "John Chinaman" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p30: …ow kindred as well. As regards the Japanese, [John Chinaman] has proved it to the hilt. Wherever the two …
+  "Magazine" (4): no candidate fits: Q173496 Marvel Comics (first dated 1939, after 1920)
+        c01-n15: [2] Ryutaro Nagai in The Japan [Magazine]. Quoted from The American Review of Reviews,…
+  "Mexicans" (4): no candidate fits: Q79287828 Mexicans and Texas Soldiers; Battle (San Jacinto) during Texas Revolution (undated and little known (0 sitelinks): a namesake); Q51490615 Mexicanos Contra la Corrupción y la Impunidad (first dated 2015, after 1920); Q58397957 Mexicans & Americans Thinking Together (MATT) (first dated 2006, after 1920)
+        c05-p68: …o in 1847 has never been forgotten, and many [Mexicans] cherish hopes of revenge and even aspire to …
+  "Monroe Doctrine" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p13: …not impossibly Siam—the formulation of a new [Monroe Doctrine] for the Far East, guaranteeing the integrity…
+  "Pan-Germanism" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p31: …rmer producing such monstrous aberrations as [Pan-Germanism] and Pan-Slavism, the latter evolving almost …
+  "Wherever" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p09: …rld is to-day under white political control. [Wherever] the white man goes he attempts to impose the…
+  "Afro-American" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p21: …ors, Hindu pundits, Turkish journalists, and [Afro-American] editors, one and all voiced drastic criticis…
+  "Amerindian" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p01: …nd the tropic of Capricorn. Here dwells the “[Amerindian]” race. At the time of Columbus the whole wes…
+  "Australasian" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p01: …h black blood. As for the pure blacks of the [Australasian] archipelagoes, they are so few in numbers (a…
+  "Australians" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p123: …nstantaneous solidarity which binds together [Australians] and Afrikanders, Californians and Canadians,…
+  "Black Seas" (3): Wikidata has no item of that name
+        c00-p42: North of the Caspian and [Black Seas] the boundaries of Europe receded steadily be…
+  "Bolshevist" (3): no candidate fits: Q112240388 Bolshevistic party festivity 1930 (undated and little known (0 sitelinks): a namesake)
+        c02-p54: Russia’s collapse into [Bolshevist] anarchy, however, presently opened up new vi…
+  "British Government" (3): no candidate fits: Q60347735 British government and administration : studies presented to S. B. Chrimes (undated and little known (0 sitelinks): a namesake)
+        c03-p48: …uarter of a million Anglo-Indian troops. The [British Government] has officially admitted that during 1915 the…
+  "Chino-Japanese" (3): Wikidata has no item of that name
+        c02-p11: … may have been the world’s misreading of the [Chino-Japanese] conflict, the same cannot be said of the Rus…
+  "Conflict of Color" (3): Wikidata has no item of that name
+        c02-n38: [24] B. L. Putnam Weale, “The [Conflict of Color],” pp. 145–6 (New York, 1910).
+  "Conquistadores" (3): no candidate fits: Q125888681 Conquistadores españoles en Estados Unidos (undated and little known (0 sitelinks): a namesake); Q126098597 Conquistadores. Una historia diferente (undated and little known (0 sitelinks): a namesake)
+        c05-p03: …n males or brigaded them in slave-gangs, the [Conquistadores] took the Indian women to themselves. The hum…
+  "Ethiopian Church" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p16: …-white “Christian” propaganda—the so-called “[Ethiopian Church],” of which I shall presently speak.
+  "Indian Moslems" (3): Wikidata has no item of that name
+        c03-p36: …nal, remarked: “England, with her 60,000,000 [Indian Moslems], dreads this conversion. With a Mohammedan J…
+  "Italians" (3): no candidate fits: Q19887567 Italians (undated and little known (0 sitelinks): a namesake)
+        c03-p48: … into a flame of insurrection that drove the [Italians] headlong to the coast, Persia was prevented …
+  "Korean" (3): no candidate fits: Q8663 Korean War (first dated 1950, after 1920); Q498825 Korean Broadcasting System (first dated 1973, after 1920)
+        c02-p58: …t are also strong and well located. From the [Korean] peninsula (now an integral part of Japan) sh…
+  "Koreans" (3): no candidate fits: Q11423965 United Democratic Front of Korea in Japan (first dated 1951, after 1920)
+        c02-p02: …other yellow folk were disposed—Japanese and [Koreans] to the east; Siamese, Annamites, and Cambodi…
+  "L2" (3): no candidate fits: Q217374 Ligue 2 (first dated 1933, after 1920)
+        c08-p42: …very clearly when it wrote: “From a man with [L2],000 a year the tax-gatherer takes L600. The …
+  "Liddell Kelly" (3): Wikidata has no item of that name
+        c02-p04: …f world affairs. As an Australian writer, J. [Liddell Kelly], remarks: “We have erred grievously by prema…
+  "Living Age" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-n66: [116] Quoted from The [Living Age], June 21, 1919, pp. 722–4.
+  "Mohammedans" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p09: …imate knowledge of its sciences and ways.... [Mohammedans] are keenly alive to the ever-shifting uncert…
+  "Moslem East" (3): Wikidata has no item of that name
+        c03-p08: … began its unparalleled aggressions upon the [Moslem East]. The result in Islam was a fusing of religio…
+  "North American Review" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-n27: …d, “Commercial Aspects of the Yellow Peril,” [North American Review], September, 1900.
+  "Pan-Islam" (3): no candidate fits: Q139690640 Pan-Islam in British Indian Politics (dated 1999, after 1920)
+        c01-p16: …. You are heaping up material for a Jehad, a [Pan-Islam], a Pan-Asia Holy War, a gigantic day of reck…
+  "Pan-Slavism" (3): no candidate fits: Q139721771 Pan-Slavism and Slavophilia in Contemporary Central and Eastern Europe (undated and little known (0 sitelinks): a namesake)
+        c07-p31: …h monstrous aberrations as Pan-Germanism and [Pan-Slavism], the latter evolving almost equally vicious …
+  "Persians" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p41: …esopotamian lands, as Kassites, Mitanni, and [Persians], into Greece and Anatolia as Achaeans, Doria…
+  "Preussische Jahrbuecher" (3): Wikidata has no item of that name
+        c09-n40: …eutung Asiens im Kampf fuer unsere Zukunft,” [Preussische Jahrbuecher], December, 1914. See also his article “Europ…
+  "Rowell" (3): no candidate fits: Q21502586 David M. Rowell (undated and little known (1 sitelinks): a namesake); Q12970160 Rowell Santiago (undated and little known (1 sitelinks): a namesake); Q16731726 Rowell Lyngdoh (first dated 1935, after 1920)
+        c11-n114: [167] Chester H. [Rowell], “Chinese and Japanese Immigrants,” Annals o…
+  "Scie-Ton-Fa" (3): Wikidata has no item of that name
+        c02-n33: [21] Quoted by [Scie-Ton-Fa], “La Chine et le Japon,” Revue Politique Int…
+  "Times Current History" (3): Wikidata has no item of that name
+        c08-n11: [101] New York [Times Current History], December, 1919, p. 438.
+  "Wends" (3): no candidate fits: Q1640014 Wendsee (undated and little known (8 sitelinks): a namesake); Q1432672 Wendschotter und Vorsfelder Drömling (first dated 1988, after 1920)
+        c00-p48: …ther the occupation of Teutonic lands by the [Wends] and Slavs in eastern Europe was an infiltrat…
+  "Whelpley" (3): no candidate fits: Q7992404 Whelpley Hill (undated and little known (3 sitelinks): a namesake); Q22603658 Whelpley Point (undated and little known (1 sitelinks): a namesake); Q112665149 Whelpley Cove (undated and little known (0 sitelinks): a namesake)
+        c02-p40: …was indicated by an English publicist, J. D. [Whelpley], who wrote, shortly after the outbreak of th…
+  "Yahya Siddyk" (3): Wikidata has no item of that name
+        c03-p18: …k published at Cairo in 1907 by an Egyptian, [Yahya Siddyk], significantly entitled “The Awakening of th…
+  "Yankee" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p73: …aid the Mexicans. We will aid Mexico against [Yankee] rapacity. This great and beautiful country i…
+  "Zawias" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p31: …ce. The Senussi Order is divided into local “[Zawias]” or lodges, all absolutely dependent upon th…
+  "Achaeans" (2): no candidate fits: Q59107435 ACHAEANS AND HITTITES. By G. L. Huxley. Oxford, 1960. pp. 54. 5s (dated 1961, after 1920)
+        c00-p41: …i, and Persians, into Greece and Anatolia as [Achaeans], Dorians, and Phrygians, westward as the Ary…
+  "Annals of the American Academy of Political" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-n52: [150] Eliot Norton, in [Annals of the American Academy of Political] and Social Science, vol. XXIV, p. 163, July,…
+  "Arabism" (2): no candidate fits: Q18162214 Arabism Egypt Party (first dated 2014, after 1920)
+        c04-p12: …t Africa, then, which is the real nucleus of [Arabism]. Here Arabism and Islam rule unchecked, and …
+  "Aryanization" (2): no candidate fits: Q47038324 "Arisierung" in Leipzig. Annäherung an ein lange verdrängtes Kapitel der Stadtgeschichte der Jahre 1933 bis 1945 (dated 2007, after 1920)
+        c05-p13: …her (1) an efficient white oligarchy; or (2) [Aryanization] through wholesale European immigration.
+  "Aryanized" (2): Wikidata has no item of that name
+        c00-p34: … of the Inland Sea, who have been completely [Aryanized] in speech, and have been again and again sat…
+  "Awakening of Asia" (2): Wikidata has no item of that name
+        c11-n05: [137] H. M. Hyndman, “The [Awakening of Asia],” pp. 267–8. (New York, 1919).
+  "Bernard Temple" (2): no candidate fits: Q112448824 Bernard T. Adeney (first dated 1948, after 1920)
+        c03-p14: …ging its new solidarity is well portrayed by [Bernard Temple]. “It all comes to this, then,” he writes. “W…
+  "Burghardt Dubois" (2): Wikidata has no item of that name
+        c01-p23: The Afro-American author, W. E. [Burghardt Dubois], wrote of the colored world: “These nations …
+  "Carthaginians" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p75: …nown even in the days of the Phoenicians and [Carthaginians]. With the recession of the Turkish flood, mo…
+  "Caspian Seas" (2): Wikidata has no item of that name
+        c00-p38: …cupied the Grasslands north of the Black and [Caspian Seas] eastward to the Himalayas. Traces of Nordic …
+  "Cassandras" (2): no candidate fits: Q16585439 Q16585439 (dated 1993, after 1920)
+        c06-p12: …ith Townsend. But the white world gave these [Cassandras] the reception always accorded prophets of ev…
+  "Changing America" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-n66: [153] Edward Alsworth Ross, “[Changing America],” pp. 45–46 (New York, 1912).
+  "Changing Chinese" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-n09: [139] Edward Alsworth Ross, “The [Changing Chinese],” pp. 46–47 (New York, 1911).
+  "Chinamen" (2): no candidate fits: Q141886277 Chinamen (undated and little known (0 sitelinks): a namesake); Q21966327 Chinamens Hill (undated and little known (1 sitelinks): a namesake); Q21969371 Chinamens Hill (undated and little known (1 sitelinks): a namesake)
+        c05-p63: … the later decades of the nineteenth century [Chinamen] frequented Latin America’s Pacific coast, ec…
+  "Commercial Aspects of the Yellow Peril" (2): Wikidata has no item of that name
+        c02-n27: [18] Quoted by Alleyne Ireland, “[Commercial Aspects of the Yellow Peril],” North American Review, September, 1900.
+  "Contemporary Review" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-n13: [1] E. J. Dillon, “The Asiatic Problem,” [Contemporary Review], February, 1908.
+  "Critchfield" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p44: Yet how can it be otherwise? Consider [Critchfield]’s incisive account of a caudillo’s accession…
+  "Cuban" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p47: …es its guarantor, as she is guarantor of the [Cuban] republic.”[78] And of Bolivia, Professor Ros…
+  "Dark Ages" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p56: … civilization so painfully wrought since the [Dark Ages].
+  "Deutschland" (2): no candidate fits: Q183 Germany (first dated 1949, after 1920)
+        c09-n41: [128] Friedrich Delitzsch, “[Deutschland] und Asien” (pamphlet) (Berlin, 1914).
+  "El Senussi" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p31: … upon the Grand Lodge, headed by The Master, [El Senussi]. The Grand Mastership still remains in the f…
+  "Englishman" (2): no candidate fits: Q5378706 Englishman River (undated and little known (7 sitelinks): a namesake); Q5378707 Englishman River (undated and little known (3 sitelinks): a namesake); Q28736310 Englishman (undated and little known (0 sitelinks): a namesake)
+        c03-p59: …chy. As for Indian independence, the average [Englishman] cannot abide the thought, holding it fatal b…
+  "Eurasiatic" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p20: This [Eurasiatic] continent has been, perhaps, since the origi…
+  "Europeanized" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p30: …al view. The Khalifa or “Caliph” (to use the [Europeanized] form), the Prophet’s representative on earth…
+  "Farjanel" (2): Wikidata has no item of that name
+        c03-n37: [42] F. [Farjanel], “Le Japon et l’Islam,” Revue du Monde Musul…
+  "French Indo-China" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p39: …fflicted with considerable native unrest. In [French Indo-China], for example, revolutionary movements during…
+  "General Smuts" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p52: …l protest against the Versailles settlement, [General Smuts] stated: “I have signed the peace treaty, not…
+  "Grasslands" (2): no candidate fits: Q122543444 Grasslands (undated and little known (0 sitelinks): a namesake); Q5597563 Grasslands Wildlife Management Area (undated and little known (2 sitelinks): a namesake); Q117074832 Thompson-Nicola L (undated and little known (0 sitelinks): a namesake)
+        c00-p33: …retreat of the Nordic race westward from the [Grasslands] of western Asia and eastern Europe to the bo…
+  "Gutierrez de Lara" (2): Wikidata has no item of that name
+        c05-p71: … a secret agreement, and one Mexican writer, [Gutierrez de Lara], asserts that in 1912 Francisco Madero, then…
+  "Habl-ul-Matin" (2): Wikidata has no item of that name
+        c03-p30: … pilgrimage to Mecca, the propaganda of the “[Habl-ul-Matin]” or “Tie of True Believers,” and the great r…
+  "Herr Witte" (2): Wikidata has no item of that name
+        c09-p42: …ial in the Far East, which appeared in 1915. [Herr Witte] chides his countrymen for their talk about t…
+  "Indian Moslem" (2): Wikidata has no item of that name
+        c03-p40: …Islam from end to end. Here is how a leading [Indian Moslem] interpreted the Balkan conflict:
+  "Indo-Chinese" (2): no candidate fits: Q97690709 Sino-Tibetan-Indo-European (undated and little known (1 sitelinks): a namesake)
+        c02-p02: …000 Japanese, 16,000,000 Koreans, 26,000,000 [Indo-Chinese], and perhaps 10,000,000 people of non-Chines…
+  "Japanese-Mexican" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p71: …rred before the European War. During the war [Japanese-Mexican] relations remained amicable. So far as offic…
+  "Latinity" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p26: … Iberian democracies,” he says, “an inferior [Latinity], a Latinity of the decadence, prevails; verb…
+  "Latins" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p68: …ing equitable army to be composed solely of “[Latins],” negroes, and Japanese. The racial results …
+  "London Saturday Review" (2): Wikidata has no item of that name
+        c08-p42: …ially the increase of the upper classes. The [London Saturday Review] recently explained this very clearly when it…
+  "Madero" (2): no candidate fits: Q6162251 Madero Municipality (undated and little known (16 sitelinks): a namesake); Q32289381 Maderö (undated and little known (1 sitelinks): a namesake)
+        c05-p71: …ll confidence in our authority. Not only did [Madero] enlist the ardent support of the South Ameri…
+  "Mohammedan Revival" (2): Wikidata has no item of that name
+        c03-p05: … great dynamic of this brown reaction is the [Mohammedan Revival]. But before analyzing that movement it would…
+  "Mokaddem" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p32: …es.” Their spiritual and secular heads, the “[Mokaddem]” or priest and the “Wekil” or civil governor…
+  "Mongoloids" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p26: …aired, black-eyed, round-skulled Mongols and [Mongoloids] massed in central and eastern Asia north of …
+  "Moreover" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p55: [Moreover], material and even vital losses do not tell …
+  "Nemesis" (2): no candidate fits: Q2071504 Nemesis (dated 1989, after 1920); Q111731073 Nemesis (undated and little known (0 sitelinks): a namesake); Q12040642 Nemesis (first dated 2002, after 1920)
+        c01-p21: …ization and hailed the war as a well-merited [Nemesis] on white arrogance and greed. This is how th…
+  "Nineteenth Century" (2): no candidate fits: Q80587764 Nineteenth century New Zealand artists: a guide and handbook (dated 1980, after 1920)
+        c03-n47: …“An Approach Between Moslems and Buddhists,” [Nineteenth Century], April, 1912.
+  "Nordic Europe" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p67: …e Asia has conquered to the very confines of [Nordic Europe]. The Nordicized Alpines of eastern Europe an…
+  "Nordic Goths" (2): Wikidata has no item of that name
+        c00-p49: …coast of the Black Sea were long held by the [Nordic Goths], who, just before our era, had migrated over…
+  "Nordicized Alpines" (2): Wikidata has no item of that name
+        c00-p36: East of this belt of imperfectly [Nordicized Alpines] we reach the Asiatic Alpines, as yet entirel…
+  "Oriental Labor" (2): Wikidata has no item of that name
+        c11-n102: [163] L. E. Neame, “[Oriental Labor] in South Africa,” Annals of the American Aca…
+  "Ottoman Turks" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p02: …. Some of these types, like the Persians and [Ottoman Turks], are largely white; others, like the souther…
+  "Pan-American" (2): no candidate fits: Q1199476 Panam Sports (first dated 1948, after 1920); Q626634 University of Texas–Pan American (first dated 1927, after 1920)
+        c05-p61: …States alone, or, what is more probable, in “[Pan-American]” co-operation with the lusty young white nat…
+  "Pan-Asian" (2): no candidate fits: Q7129621 Pan Asian Repertory Theatre (undated and little known (1 sitelinks): a namesake); Q55840931 Pan Asian Repertory Theater (undated and little known (0 sitelinks): a namesake); Q139687364 Pan-Asianism and Japan's War 1931-1945 (undated and little known (0 sitelinks): a namesake)
+        c09-p39: …fghanistan, China. Professor Molden urges a “[Pan-Asian] railroad” from Constantinople to Peking. Thi…
+  "Passing of the Great Race" (2): Wikidata has no item of that name
+        c05-n23: [63] Madison Grant, “The [Passing of the Great Race],” p. 78. (2d edition, New York, 1918.)
+  "Peace Conference" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p71: …sway. The tyranny of the Anglo-Saxons at the [Peace Conference] is such that it has angered both gods and me…
+  "Periclean" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p01: …is the saddest page of history. In the brief [Periclean] epoch preceding the catastrophe Hellas had s…
+  "Peruvians" (2): no candidate fits: Q23783750 Peruvians for Change (first dated 2014, after 1920)
+        c05-p32: …aracter.... Among the rougher foreigners and [Peruvians] the pet name for these people is ‘monkeys.’ …
+  "Phrygians" (2): no candidate fits: Q113157517 Phrygians (undated and little known (2 sitelinks): a namesake)
+        c00-p41: …reece and Anatolia as Achaeans, Dorians, and [Phrygians], westward as the Aryan-speaking invaders of …
+  "Plan of San Diego" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p68: …e Mexican hotheads to concoct the notorious “[Plan of San Diego].” The conspirators plotted to rouse the Mexi…
+  "Professor Molden" (2): Wikidata has no item of that name
+        c09-p39: …lden.[127] Germany’s aid to Turkey, contends [Professor Molden], is merely symptomatic of her policy to rais…
+  "Racial Prospect" (2): Wikidata has no item of that name
+        c08-n29: …K. Humphrey, “Mankind: Racial Values and the [Racial Prospect],” p. 132 (New York, 1917).
+  "Revue Politique Internationale" (2): Wikidata has no item of that name
+        c02-n33: …oted by Scie-Ton-Fa, “La Chine et le Japon,” [Revue Politique Internationale], September, 1915.
+  "Russians" (2): no candidate fits: Q19216930 Russians (first dated 1923, after 1920)
+        c09-p20: …did men who, for them, represented, not only [Russians], but those Europeans whom they so detest! Th…
+  "Scotch" (2): no candidate fits: Q1086381 Christophe Arleston (first dated 1963, after 1920); Q22549643 Scotch River (undated and little known (1 sitelinks): a namesake)
+        c05-p15: …sh accessions of Nordic blood. Many English, [Scotch], and Irish gentleman-adventurers, taking par…
+  "Senegalese" (2): no candidate fits: Q1084958 Senegalese Football Federation (first dated 1960, after 1920); Q1351653 Senegalese Democratic Party (first dated 1974, after 1920); Q2054438 Socialist Party of Senegal (first dated 1959, after 1920)
+        c09-p30: …havoc wrought in the Teutonic ranks by black [Senegalese] and yellow Gurkhas, together with Allied utt…
+  "Senussi Order" (2): Wikidata has no item of that name
+        c03-p31: … has attained its peculiar pre-eminence. The [Senussi Order] is divided into local “Zawias” or lodges, al…
+  "Social Science" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-n52: …als of the American Academy of Political and [Social Science], vol. XXIV, p. 163, July, 1904. Of course, s…
+  "South of Panama" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-n17: [60] Edward Alsworth Ross, “[South of Panama],” pp. 97–98 (New York, 1914).
+  "Survival of the Fittest" (2): no candidate fits: Q18618555 Survival of the Fittest (first dated 1941, after 1920)
+        c02-p13: …ssion on weaker races by the doctrine of the [Survival of the Fittest]; on the ground that it is best for future hu…
+  "Teutonic Powers" (2): Wikidata has no item of that name
+        c03-p54: …he European War and Turkey’s adhesion to the [Teutonic Powers] caused fresh outbreaks in Egypt, but these w…
+  "Turco-Teutonic" (2): Wikidata has no item of that name
+        c09-p37: …a Greater Germany the blessing of a fruitful [Turco-Teutonic] collaboration in peace after a victorious Tu…
+  "Vanderlip" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p47: …y collapse into hopeless chaos. Mr. Frank A. [Vanderlip] did not overstate the danger when he wrote: …
+  "Wekil" (2): no candidate fits: Q1085913 Vekilski (undated and little known (9 sitelinks): a namesake); Q6468406 Kurdish Republic of Lachin (first dated 1992, after 1920); Q65031105 Wekil Mustafayev (first dated 1938, after 1920)
+        c03-p32: …lar heads, the “Mokaddem” or priest and the “[Wekil]” or civil governor, have discretionary autho…
+  "Westminster Review" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-n05: …elly, “What is the Matter with the Asiatic?” [Westminster Review], September, 1910.
+  "White Australia" (2): no candidate fits: Q124625061 White Australia (undated and little known (1 sitelinks): a namesake); Q119758858 White Australian Landscape (undated and little known (0 sitelinks): a namesake)
+        c11-p124: Everywhere the slogan is the same. “The ‘[White Australia]’ idea,” cries an antipodean writer, “is not …
+  "White World" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p37: …must be accepted as, an integral part of the [White World].
+  "Zukunft" (2): no candidate fits: Q51064146 Die Gas- und Wasserstoffwirtschaft (undated and little known (1 sitelinks): a namesake); Q135457916 Zukunftsfähigkeit durch Business Model Stress Testing (dated 2025, after 1920)
+        c09-n40: …, “Die Bedeutung Asiens im Kampf fuer unsere [Zukunft],” Preussische Jahrbuecher, December, 1914. S…

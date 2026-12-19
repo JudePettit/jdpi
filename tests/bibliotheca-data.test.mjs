@@ -674,6 +674,12 @@ const STATED = {
   // 2207, 2301 to 2303), Part III (3001 to 3003) and the conclusions (4000); his fourteen notes, the table of the last
   // but one as verse.
   'psychology-of-revolution': { n: [0, ...range(1101, 1104), ...range(1201, 1205), ...range(2101, 2104), ...range(2201, 2207), ...range(2301, 2303), ...range(3001, 3003), 4000], notes: 14, verse: 1, words: [76000, 76700] },
+  // Step 8e, second batch (18 December 2026). Grant's prefaces and introductions (0), Part I's seven chapters (101 to
+  // 107), Part II's fourteen (201 to 214), the Appendix (300); his three footnotes, the two tables and the outline as verse.
+  'passing-of-the-great-race': { n: [0, ...range(101, 107), ...range(201, 214), 300], notes: 3, verse: 3, words: [68800, 69600] },
+  // Stoddard's preface and Grant's introduction (0), twelve chapters in three Parts (1 to 12); his 191 notes from the
+  // end of the file, set where they are cited; the place and date under the preface and Kipling's two stanzas as verse.
+  'rising-tide-of-color': { n: range(0, 12), notes: 191, verse: 3, words: [77700, 78500] },
   // The works of the United States Government (18 December 2026). Kennan's opening (0) and the five parts it lists.
   'long-telegram': { n: range(0, 5), notes: 0, verse: 0, words: [5250, 5400] },
   // Roosevelt's annual message of 6 January 1941, one chapter.
@@ -869,8 +875,8 @@ test('form: a book file stores each entity once and a term as its place and key;
   // Fourteen Points address; since 18 December 2026 the papers (the Papers shelf), Kaldor's In Defence of New Wars,
   // and the works of the United States Government (Kennan's Long Telegram, Roosevelt's Four Freedoms, Truman's message, Marshall's Harvard address, NSC 68, Eisenhower's farewell address);
   // and step 8e's four of 18 December 2026 (Reed's Ten Days, Kipling's White Man's Burden, Belloc's Servile State, Le Bon's
-  // Psychology of Revolution).
-  assert.equal(files.length, 45);
+  // Psychology of Revolution), and its second batch's two (Grant's Passing of the Great Race, Stoddard's Rising Tide of Color).
+  assert.equal(files.length, 47);
   for (const f of files) {
     const text = readFileSync(join(BOOKS, f), 'utf8'), raw = JSON.parse(text);
     assert.ok(isCompact(raw), `${f}: the stored form`);

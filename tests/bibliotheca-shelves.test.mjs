@@ -3,7 +3,8 @@
 // the context mark "!" (c) and the positions (d). The pure parts in Node: the shelves' one table (marks.js SHELVES) and
 // who reads it; the shelf on every index row and book file, written by the builders; the shelf control offered only
 // for shelves that hold a text (Books, Articles and Papers since 18 December 2026; a made-up "antiquity" row offers a fourth); the marks' lines from made-up rows, since
-// no text of today's shelf has a context record, a position or a paragraph written by AI; the home line; the
+// no text of today's shelf has a paragraph written by AI (and only the two race-theory books of 18 December 2026 a
+// context record); the home line; the
 // public-domain wording; the rights line's short language name; the manuscript key's doubt entry; the chapter landing.
 // The page tests (a browser, with JDPI_URL) open the reader with made-up rows routed in place of the shelf's own.
 import { test } from 'node:test';
@@ -92,7 +93,8 @@ test('the name: no page, script or document a reader or a program sees still cal
 // articles (step 8d, the same day): on the Articles shelf. The works of the United States Government of step 8d are on Books.
 const PAPERS = ['in-defence-of-new-wars', 'regimes-of-the-world', 'global-polycrisis'];
 const ARTICLES = ['person-sitting-in-darkness', 'white-mans-burden'];
-const ON_BOOKS = 40;
+// Forty, and since step 8e's second batch (18 December 2026) Grant's and Stoddard's books, on Books.
+const ON_BOOKS = 42;
 const shelfOfSlug = slug => (PAPERS.includes(slug) ? 'papers' : ARTICLES.includes(slug) ? 'articles' : 'books');
 test('shelf-on-every-row: every index row and book file stands on a shelf of the table, the row\'s the book\'s; all on Books today but the papers and the articles', () => {
   assert.equal(INDEX.books.length, ON_BOOKS + PAPERS.length + ARTICLES.length);
@@ -166,7 +168,7 @@ test('marks-home-line (a): the registry\'s Bibliotheca notes are marks.HOME_LINE
 });
 
 /* ---------- (c) the context mark ---------- */
-test('marks-context-same-words (c): the popover\'s lines from a made-up row, the same at either end; its record checked; no row of today carries one', () => {
+test('marks-context-same-words (c): the popover\'s lines from a made-up row, the same at either end; its record checked; only the race-theory books carry one', () => {
   const left = { ...PRINCE_ROW, context: { kind: 'sensitive', decided: 'BI-32', lawChecked: null } };
   assert.deepEqual(M.contextLines(left), [M.CONTEXT_SENTENCE, 'Niccolò Machiavelli, 1532.']);
   const lines = M.contextLines(MARKED_ROW, { positionLine: 'Far left · VM’s own placement' });
@@ -178,7 +180,17 @@ test('marks-context-same-words (c): the popover\'s lines from a made-up row, the
   assert.ok(M.contextProblems({ ...CONTEXT, kind: 'warning' }).length);
   assert.ok(M.contextProblems({ ...CONTEXT, describedAs: { ...CONTEXT.describedAs, text: '"quoted"' } }).length, 'a class is never in quotation marks');
   assert.throws(() => marksOf({ slug: 'x', context: { kind: 'sensitive' } }), /decided/, 'the builder refuses a context record without its ledger id');
-  for (const r of INDEX.books) assert.ok(!('context' in r) && !('authorPosition' in r), `${r.slug}: no context today`);
+  // Step 8e, second batch (18 December 2026): the two race-theory books carry the context mark (BI-32), each with the
+  // class a named source gives it; no other row carries one, and none an author's position.
+  const CONTEXTED = { 'passing-of-the-great-race': 'scientific racism', 'rising-tide-of-color': 'racialist geopolitics' };
+  for (const r of INDEX.books) {
+    assert.ok(!('authorPosition' in r), `${r.slug}: no author's position today`);
+    if (!(r.slug in CONTEXTED)) { assert.ok(!('context' in r), `${r.slug}: no context today`); continue; }
+    assert.deepEqual(M.contextProblems(r.context), [], `${r.slug}: its context record is whole`);
+    assert.equal(r.context.kind, 'sensitive'); assert.equal(r.context.decided, 'BI-32'); assert.equal(r.context.lawChecked, null);
+    assert.equal(r.context.describedAs.text, CONTEXTED[r.slug], `${r.slug}: the class its source gives`);
+  }
+  assert.deepEqual(INDEX.books.filter(r => 'context' in r).map(r => r.slug), Object.keys(CONTEXTED), 'the two books, and no other');
   // The books that state a position, or the reason they have none: those added since 16 December 2026.
   const stated = INDEX.books.filter(r => 'positions' in r || 'positionNone' in r).map(r => [r.slug, r.positions?.map(p => `${p.value} · ${p.by}`).join('; ') ?? r.positionNone]);
   assert.deepEqual(stated, [
@@ -193,6 +205,8 @@ test('marks-context-same-words (c): the popover\'s lines from a made-up row, the
     ['ten-days-that-shook-the-world', 'applies-none'],
     ['servile-state', 'applies-none'],
     ['psychology-of-revolution', 'applies-none'],
+    ['passing-of-the-great-race', 'applies-none'],
+    ['rising-tide-of-color', 'applies-none'],
     ['long-telegram', 'applies-none'],
     ['four-freedoms', 'applies-none'],
     ['truman-doctrine', 'applies-none'],

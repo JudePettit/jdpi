@@ -798,6 +798,38 @@
           "died": [{ "name": "Belloc, Hilaire", "year": 1953, "source": "https://www.wikidata.org/wiki/Q333106" }],
           "motion": { "kind": "pan", "from": [50, 15, 1.04], "to": [50, 40, 1.12], "seconds": 24 } }
       ]
+    },
+    "passing-of-the-great-race": {
+      "pictures": [
+        {
+          "id": "great-race-cover-1916",
+          "place": "front",
+          "file": "File:The Passing of the Great Race book cover.jpg",
+          "basis": "pd-art",
+          "alt": "The cover of the first edition of The Passing of the Great Race by Madison Grant (Charles Scribner’s Sons, 1916)",
+          "died": [
+            {
+              "name": "Grant, Madison",
+              "year": 1937,
+              "source": "https://www.wikidata.org/wiki/Q1337762"
+            }
+          ],
+          "motion": {
+            "kind": "pan",
+            "from": [
+              50,
+              30,
+              1.04
+            ],
+            "to": [
+              50,
+              60,
+              1.12
+            ],
+            "seconds": 22
+          }
+        }
+      ]
     }
   },
   "refused": [
@@ -853,6 +885,10 @@
     { "book": "wealth-of-nations-2", "for": "chapter 409 (Quesnay)", "file": "File:Quesnay Portrait.jpg", "read": "2026-12-17", "why": "the artist is given as an unidentified painter, which the rule for unknown authors does not read" },
     { "book": "communist-manifesto", "for": "the preface (Engels)", "file": "File:Friedrich Engels portrait (cropped).jpg", "read": "2026-12-17", "why": "the author line also names the unnamed hand that cropped it and gives William Hall's death only as about 1898" },
     { "book": "influence-of-sea-power-upon-history", "for": "chapter 11 (the great siege of Gibraltar)", "file": "File:The Siege of Gibraltar, 1782 by George Carter.jpg", "read": "2026-12-17", "why": "Wikidata has no item for the painter George Carter (1737-1794) to read his death year from, and the file page records third-party copyright claims" },
-    { "book": "influence-of-sea-power-upon-history", "for": "chapter 10 (the fleet action off Grenada, 1779)", "file": "File:Combat naval de la Grenade.png", "read": "2026-12-17", "why": "the 500 px image is 197,967 bytes, over 150,000" }
+    { "book": "influence-of-sea-power-upon-history", "for": "chapter 10 (the fleet action off Grenada, 1779)", "file": "File:Combat naval de la Grenade.png", "read": "2026-12-17", "why": "the 500 px image is 197,967 bytes, over 150,000" },
+    {"book": "passing-of-the-great-race", "for": "the front", "file": "File:Title Page of the The Passing of the Great Race.jpg", "read": "2026-12-18", "why": "the file page gives no author (\"not stated\") and dates the title page 1916, after 1900"},
+    {"book": "passing-of-the-great-race", "for": "the appendix (the maps)", "file": "File:Passing of the Great Race - Map 1.jpg", "read": "2026-12-18", "why": "the file page gives no author and no date (so too Maps 2 to 4, which the English Wikipedia article shows with it)"},
+    {"book": "rising-tide-of-color", "for": "the front", "file": "File:Dust jacket, first edition of The Rising Tide of Color Against White World-Supremacy.jpg", "read": "2026-12-18", "why": "the author is \"Uncredited, likely employee(s) of Charles Scribner's Sons\", unnamed, and the work is of 1920, after 1900"},
+    {"book": "rising-tide-of-color", "for": "the front", "file": "File:Stoddard race map 1920.jpg", "read": "2026-12-18", "why": "the book's own map of its racial categories (\"Distribution of the primary races\"): BI-32 links those categories to nothing, and the builder did not make the map the book's face; the owner may choose otherwise"}
   ]
 }

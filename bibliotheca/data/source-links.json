@@ -3992,6 +3992,64 @@
    "entry": true
   },
   {
+   "work": "passing-of-the-great-race",
+   "wq": "Q7756256",
+   "part": null,
+   "subject": {
+    "q": "Q1337762",
+    "label": "Madison Grant",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The book is Grant’s own racial history of Europe, in his own voice: his introduction sets out his purpose, and his introduction to the fourth revised edition answers its critics.",
+   "source": [
+    {
+     "book": "passing-of-the-great-race",
+     "ch": 0
+    },
+    {
+     "book": "passing-of-the-great-race",
+     "ch": 101
+    }
+   ],
+   "confidence": "high",
+   "why": "His own book, the statement of his own racial theory.",
+   "note": "Henry Fairfield Osborn’s two prefaces stand in the same chapter as Grant’s introductions, so they are not tagged apart; only Grant’s text is tagged.",
+   "judged": "2026-12-18",
+   "entry": true
+  },
+  {
+   "work": "rising-tide-of-color",
+   "wq": "Q7760921",
+   "part": null,
+   "subject": {
+    "q": "Q1871107",
+    "label": "Lothrop Stoddard",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The book is Stoddard’s own survey of the world’s races after the Great War, in his own voice: his preface sets out his approach from world politics, and the last chapter gives his own conclusions.",
+   "source": [
+    {
+     "book": "rising-tide-of-color",
+     "ch": 0
+    },
+    {
+     "book": "rising-tide-of-color",
+     "ch": 12
+    }
+   ],
+   "confidence": "high",
+   "why": "His own book, the statement of his own view of world politics by race.",
+   "note": "Madison Grant’s introduction stands in the same chapter as Stoddard’s preface, so it is not tagged apart; only Stoddard’s text is tagged.",
+   "judged": "2026-12-18",
+   "entry": true
+  },
+  {
    "work": "long-telegram",
    "wq": "Q4162638",
    "part": null,

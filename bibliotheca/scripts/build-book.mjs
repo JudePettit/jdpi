@@ -26,7 +26,8 @@
 //                                               "books" (shelf.mjs shelfFor), written by this builder and by
 //                                               build-translated.mjs, and copied to the index row
 //     context?: { kind, decided, describedAs?, lawChecked }, the context mark "!" (the marks design (c); marks.js
-//                                               contextProblems gives its shape); on no book of today's shelf
+//                                               contextProblems gives its shape); on the two race-theory books of
+//                                               18 December 2026 alone
 //     positions?: [ { value, sourceValue?, when, year, by: "source" | "vm-course", source } ], positionNone?, the
 //                                               work's positions (the marks design (d); marks.js positionProblems):
 //                                               the books added since 16 December 2026 have one or the other

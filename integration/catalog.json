@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T10:53:23.339Z",
+  "generated": "2026-12-19T15:17:12.015Z",
   "name": "Vitruvian Manager data catalogue",
   "publisher": "JDP-Iq",
   "description": "Every public dataset in Vitruvian Manager (VM, by JDP-Iq), with its fields, size, licence and sources. Read-only; no keys. Files are static JSON on this site; the MCP server (/mcp) and the JSON API (/api/v1/) query them with row and size caps.",
@@ -1136,16 +1136,16 @@
           "description": "Soft-news class when the story is not hard news: s sport, e entertainment, l lifestyle; absent for news"
         }
       ],
-      "rows": 5940,
+      "rows": 5985,
       "licence": "Headlines, standfirsts and links © their publishers, quoted for reference; selection and metadata © JDP-Iq.",
       "sources": [
         "RSS and Atom feeds of the publishers listed in intelligence-briefing-sources",
         "Political positions: AllSides Media Bias Ratings, otherwise Media Bias/Fact Check, adjusted to five steps"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "refresh": "twice daily",
       "page": "q/briefing.html",
-      "bytes": 2596082
+      "bytes": 2616481
     },
     {
       "id": "intelligence-briefing-sources",
@@ -1210,10 +1210,10 @@
         "Media Bias/Fact Check",
         "The publishers' own feeds"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "refresh": "twice daily",
       "page": "q/briefing.html",
-      "bytes": 2596082
+      "bytes": 2616481
     },
     {
       "id": "daily-synopsis-stories",
@@ -1301,17 +1301,18 @@
           "description": "The story's written 5 Sided Analysis: published, refused, missing or not-eligible"
         }
       ],
-      "rows": 225,
+      "rows": 235,
       "licence": "Headlines and links © their publishers, quoted for reference; selection and counts © JDP-Iq.",
       "sources": [
         "The Political Briefing's publishers' RSS and Atom feeds (intelligence-briefing-stories)",
         "Political positions: AllSides Media Bias Ratings, otherwise Media Bias/Fact Check, adjusted to five steps"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "refresh": "daily",
       "page": "daily-synopsis/index.html",
       "derivedFrom": [
         "daily-synopsis/data/index.json",
+        "daily-synopsis/data/days/2026-12-19.json",
         "daily-synopsis/data/days/2026-12-18.json",
         "daily-synopsis/data/days/2026-12-17.json",
         "daily-synopsis/data/days/2026-12-16.json",
@@ -1336,7 +1337,7 @@
         "daily-synopsis/data/days/2026-11-22.json",
         "daily-synopsis/data/days/2026-11-21.json"
       ],
-      "bytes": 93432
+      "bytes": 98142
     },
     {
       "id": "econ-briefing-stories",
@@ -1434,7 +1435,7 @@
           "description": "The same item at the other outlets that carried it, each { source, url, title, access }"
         }
       ],
-      "rows": 552,
+      "rows": 550,
       "licence": "Titles, links and short summaries © their publishers, quoted for reference; classification and metadata © JDP-Iq.",
       "sources": [
         "RSS and Atom feeds of the journals, working-paper series, central banks, think tanks and economics desks listed in econ-briefing-sources"
@@ -1442,7 +1443,7 @@
       "updated": "2026-12-19",
       "refresh": "6-hourly",
       "page": "econ/briefing/index.html",
-      "bytes": 312844
+      "bytes": 311878
     },
     {
       "id": "econ-briefing-sources",
@@ -1578,7 +1579,7 @@
       "updated": "2026-12-19",
       "refresh": "6-hourly",
       "page": "econ/briefing/index.html",
-      "bytes": 312844
+      "bytes": 311878
     },
     {
       "id": "science-briefing-stories",
@@ -1671,7 +1672,7 @@
           "description": "The same item at the other outlets that carried it, each { source, url, title, access }"
         }
       ],
-      "rows": 1353,
+      "rows": 1361,
       "licence": "Titles, links and short summaries © their publishers, quoted for reference; classification and metadata © JDP-Iq.",
       "sources": [
         "RSS and Atom feeds of the journals and science desks listed in science-briefing-sources (Springer Nature, AAAS, Cell Press, PNAS, APS, Wiley, IOP, AAS, PLOS, NASA, ESA and others)"
@@ -1679,7 +1680,7 @@
       "updated": "2026-12-19",
       "refresh": "6-hourly",
       "page": "science/briefing/index.html",
-      "bytes": 789884
+      "bytes": 795034
     },
     {
       "id": "science-briefing-sources",
@@ -1805,7 +1806,7 @@
       "updated": "2026-12-19",
       "refresh": "6-hourly",
       "page": "science/briefing/index.html",
-      "bytes": 789884
+      "bytes": 795034
     },
     {
       "id": "digital-briefing-stories",
@@ -1903,7 +1904,7 @@
           "description": "The same item at the other outlets that carried it, each { source, url, title, access }"
         }
       ],
-      "rows": 1207,
+      "rows": 1206,
       "licence": "Titles, links and short summaries © their publishers, quoted for reference; classification and metadata © JDP-Iq.",
       "sources": [
         "RSS and Atom feeds of the journals, preprint servers, labs and technology desks listed in digital-briefing-sources"
@@ -1911,7 +1912,7 @@
       "updated": "2026-12-19",
       "refresh": "6-hourly",
       "page": "digital/briefing/index.html",
-      "bytes": 718710
+      "bytes": 718430
     },
     {
       "id": "digital-briefing-sources",
@@ -2057,7 +2058,7 @@
       "updated": "2026-12-19",
       "refresh": "6-hourly",
       "page": "digital/briefing/index.html",
-      "bytes": 718710
+      "bytes": 718430
     },
     {
       "id": "political-calendar",
@@ -2246,20 +2247,20 @@
           "description": "English Wikipedia article"
         }
       ],
-      "rows": 23274,
+      "rows": 23343,
       "licence": "Wikidata facts, labels and descriptions CC0; tags and links © JDP-Iq. (Wikipedia summaries, CC BY-SA 4.0, are only in the full entity records.)",
       "sources": [
         "Wikidata (CC0)",
         "Every Vitruvian Manager submodule that mentions the entity"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "refresh": "monthly",
       "page": "encyclopedia/index.html",
       "derivedFrom": [
         "lake/data/index.json",
         "lake/data/e/*.json"
       ],
-      "bytes": 6720014
+      "bytes": 6739223
     },
     {
       "id": "retrospective-wars",
@@ -3910,7 +3911,7 @@
           "description": "True when the subject has a Master Index entry today (read from the lake, not from the file)"
         }
       ],
-      "rows": 120,
+      "rows": 122,
       "licence": "Judgements, evidence sentences and wording © JDP-Iq; the Wikidata statements they cite are CC0.",
       "notes": [
         "Each judgement was made for Vitruvian Manager by an AI model (Claude), reading the evidence named beside it (the book’s own words, by chapter, or a statement on Wikidata, read on the day it was judged), and checked by Vitruvian Manager’s rules; no person checked it.",
@@ -3929,7 +3930,7 @@
         "bibliotheca/data/index.json",
         "lake/data/index.json"
       ],
-      "bytes": 154149
+      "bytes": 156784
     }
   ]
 }

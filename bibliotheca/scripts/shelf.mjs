@@ -8184,6 +8184,10 @@ export const SHELF = [
       ...at('Republic', 'Q70802', 'c101-n25', 'c101-p37', 'c103-p64', 'c106-p80', 'c106-p105', 'c107-p16'), 'c106-p79: Republic': 'Q17167',
       // Parties: the French ones of 1908, not their later or foreign namesakes.
       ...untag('Republic', 'Conservatives', 'Republicans', 'Republican Party', 'Liberals', 'Congress', 'paper', 'nucleus', 'barometer', 'Geneva'),
+      // Antimilitarism (Q506674) came into the lake on 19 December 2026 as an ideology of the Revolutionary Socialist
+      // Workers' Party (Wikidata's item as read then), after this book was tagged; the one mention, in the chapter's
+      // summary at its head, stays plain as it shipped (its cast lists it).
+      ...untag('Antimilitarism'),
       'Unified Socialist Party': 'Q1332068', England: 'Q21', Bruno: 'Q36330', Ruskin: 'Q179126', 'Giordano Bruno': 'Q36330', Shakespeare: 'Q692', 'wars of Liberty': 'Q207318', 'd’Estournelles de Constant': 'Q238731',
       'c103-p36: King’s': null, 'c01-p37: Jerusalem': null, 'c102-p43: natural law': null, 'c105-n61: Saxony': 'Q153015', 'c107-n40: Saxe-Weimar': 'Q155570',
       // the volume of Jaurès's history, not the party of 2023 that bears the name
@@ -9123,6 +9127,269 @@ export const SHELF = [
     },
   },
 
+  /* ---------- Step 8e, second batch (18 December 2026): the race theory of the 1910s and 1920s ----------
+     The owner asked on 17 November 2026 for works from far left to far right where they are free (ledger BI-29, BI-32),
+     and said of the two race-theory books "Yes, whole texts"; each carries the context mark (BI-32, q6: a small "!" that
+     gives a generic note on hover), kind "sensitive", with the class a named source gives it. Their racial categories
+     (Nordic, Alpine, Mediterranean, the "yellow" and "brown" races and the like) are the authors' constructs, not peoples,
+     states or items of any kind: they are left plain everywhere, and so are the ideas the books promote, which are linked
+     to no Master Index entry that could read as an endorsement. Mussolini's My Autobiography (1928), held with these
+     two, is not on the shelf: English Wikipedia's My Autobiography (Mussolini book), the lead and Background, and its
+     Luigi Barzini Jr., read 18 December 2026, say that Barzini (died 30 March 1984) ghostwrote it with Richard Washburn
+     Child, so the words of a joint author who died in 1984 may be in it and its term in Ireland and the UK runs to 2054. */
+  {
+    // Madison Grant's racial history of Europe, in its fourth revised edition: Osborn's two prefaces, Grant's two
+    // introductions, the two Parts and the Appendix on the maps.
+    slug: 'passing-of-the-great-race',
+    title: 'The Passing of the Great Race',
+    author: { name: 'Madison Grant', qid: 'Q1337762', born: 1865, died: 1937 },
+    translator: null,
+    // Henry Fairfield Osborn wrote the preface (13 July 1916) and the preface to the second edition (December 1917) that
+    // the edition carries.
+    editors: [{ name: 'Henry Fairfield Osborn', died: 1935, role: 'author of the two prefaces' }],
+    // The work: first published in New York by Charles Scribner's Sons in October 1916 (the edition's own record of its
+    // printings: "Published October, 1916"). Its era is the span of the racial history it tells, from the Neolithic,
+    // "which began about 7000 B. C." (Part II, Chapter I), to the book's own day (the census of 1911 and the war of its
+    // Introduction to the fourth edition); its Paleolithic chapters reach further back, which no screen of the site measures.
+    work: { qid: 'Q7756256', written: 1916, published: 1916 },
+    era: [-7000, 1921],
+    // The edition: Project Gutenberg eBook #68185, made by Distributed Proofreaders from the Internet Archive's images,
+    // whose title page reads "Fourth revised edition with a documentary supplement ... New York, Charles Scribner's Sons,
+    // 1923", its verso "Copyright, 1916, 1918, 1921 ... Fourth edition, revised, Published August, 1921, Reprinted ...
+    // February, September, 1923": the fourth revised edition of 1921, in its printing of 1923. It is the only edition of
+    // the book in a proofread text (the first edition of 1916 is in scans whose OCR alone gives its words); Grant's
+    // Introduction to it says the text "stands substantially unchanged" from the first, and it carries both of Osborn's
+    // prefaces and that Introduction besides. Left out: the Documentary Supplement (pp. 275–415 of the printing, some
+    // 48,000 words), whose notes quote at length the works of many other writers and the letters of correspondents, some
+    // unnamed ("a British officer in Howrah, Bengal, India, in October, 1919"), whose deaths were not each read, as the
+    // rights rule asks of every person whose words an edition carries; and the bibliography and the index.
+    gutenberg: 68185,
+    published: 1921,
+    edition: 'the fourth revised edition (New York: Charles Scribner’s Sons, 1921), its printing of 1923, without the Documentary Supplement',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Madison Grant died on 30 May 1937 (English Wikipedia, Madison Grant, the lead and the infobox; Project Gutenberg’s page for '
+        + 'eBook #68185 gives 1865–1937; both read 18 December 2026), and Henry Fairfield Osborn, whose two prefaces the edition carries, on '
+        + '6 November 1935 (English Wikipedia, Henry Fairfield Osborn, the infobox; Wikisource, Author:Henry Fairfield Osborn, gives '
+        + '1857–1935; both read 18 December 2026), so the last term in Ireland and the UK (life plus 70 years: Copyright and Related Rights Act '
+        + '2000, s.24; CDPA s.12) ended on 31 December 2007. The one note of an editor the text carries (Part II, Chapter II: “The Middle '
+        + 'Paleolithic Period is suggested here for the first time.—EDITOR’S NOTE.”) names no one, and an anonymous work’s term (70 years from '
+        + 'its publication, 1921: Directive 2006/116/EC, article 1(3); CDPA s.12(3)) ended long ago. The edition was published in 1921, and '
+        + 'every work published before 1931 is in the public domain in the United States. The Documentary Supplement, which quotes other '
+        + 'writers and correspondents at length, is left out. The Project Gutenberg licence allows the text to be used freely once its '
+        + 'header, footer and licence are removed (gutenberg.org/policy/license.html).',
+      checked: '2026-12-18',
+    },
+    // The context mark (BI-32): a race theory the owner asked to be carried whole, as a source for study.
+    context: {
+      kind: 'sensitive', decided: 'BI-32', lawChecked: null,
+      describedAs: { text: 'scientific racism', source: { name: 'English Wikipedia, The Passing of the Great Race', url: 'https://en.wikipedia.org/wiki/The_Passing_of_the_Great_Race', read: '2026-12-18', locator: 'the lead (a racist and pseudoscientific book) and Reception and influence (Gould on American scientific racism)' } },
+    },
+    // No position: the site's course does not name Grant or the book (fe/learning, read 18 December 2026), and no source read
+    // for this entry places it on the line from left to right (English Wikipedia's The Passing of the Great Race gives it no
+    // place; its Madison Grant reports one historian's view of Grant as a conservative and calls it an outlier; the
+    // suggestions file's "Right or Far right" is a suggestion with no source and is not used).
+    positionNone: 'applies-none',
+    // Chapter 0 holds Osborn's Preface and his Preface to the second edition, Grant's Introduction and his Introduction to
+    // the fourth revised edition, each under its own heading; the dedication, the contents and the list of charts and maps
+    // go (`start`, `skip`), so does the half-title before Part I (`drop`). Then two Parts, "PART I" in italics with its
+    // title under it, of chapters numbered within each ("I" with its title under it: Part II, Chapter III is n = 203); the
+    // headings inside a chapter ("THE NORDIC HABITAT") stay paragraphs. The Appendix, on the four coloured maps, follows
+    // the last chapter (n = 300); the maps themselves, which the file has as captions ("[Illustration: …]"), are not in the
+    // text. The book ends before the Documentary Supplement (`end`). The two tables, the classification of the races and
+    // the chronological table, keep their lines and columns; no other block is verse. The three footnotes ("Footnote 1:"
+    // and the note indented under it) are set as notes after the paragraph that cites them (`fix` gives them the "[n]"
+    // the builder reads; the second cites the chronological table's heading).
+    layout: {
+      start: /^ +PREFACE$/,
+      fix: [['Footnote 1:\n\n  The Middle Paleolithic', '[1] The Middle Paleolithic'],
+        ['Footnote 2:\n\n  After Henry Fairfield Osborn', '[2] After Henry Fairfield Osborn'],
+        ['Footnote 3:\n\n  Procopius tells', '[3] Procopius tells']],
+      skip: [{ from: /^ +CONTENTS$/, to: /^ +INTRODUCTION$/ }, { from: /^\[Illustration:$/, to: /^ +THE PRESENT DISTRIBUTION OF EUROPEAN RACES$/ }],
+      drop: [/^THE PASSING OF THE GREAT RACE$/, /^\[Illustration/],
+      front: {
+        title: 'Prefaces and introductions',
+        pieces: [
+          { heading: /^ +PREFACE$/, title: 'Preface' },
+          { heading: /^ +PREFACE TO SECOND EDITION$/, title: 'Preface to second edition' },
+          { heading: /^ +INTRODUCTION$/, title: 'Introduction' },
+          { heading: /^ +INTRODUCTION TO THE FOURTH REVISED EDITION$/, title: 'Introduction to the fourth revised edition' },
+        ],
+      },
+      part: { heading: /^ +_PART (I|II)_$/, label: 'Part', title: 'block', count: 2 },
+      chapter: { heading: /^ +([IVX]+)$/, title: 'block', within: true, count: 21 },
+      sections: [{ heading: /^ +APPENDIX$/, n: 300, title: 'Appendix', after: true }],
+      end: /^ +DOCUMENTARY SUPPLEMENT$/,
+      notes: 'bracket', verse: false, tables: true,
+      // "THE NEOLITHIC AND BRONZE AGES": the age's name, as the contents list sets it (the text writes "bronze" of the metal)
+      proper: ['Bronze'],
+    },
+    // Tagging decisions (see the Prince's for the form). The book's racial categories (Nordic, Alpine, Mediterranean, Aryan,
+    // Teutonic, Iberian, Baltic, Celtic, Slavic and their synonyms in its classification table) are left plain: the cast
+    // skips them (its overrides), and "Latin" ("the Latin race", the Latin tongue) and "Neo-Latin" stay plain with them.
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      ...untag('Latin', 'Neo-Latin'),
+      // Words that stand alone once the cast's own names are terms ("the Cantabrian Alps", "the Dalmatian Alps"), which the
+      // cast's first step, reading the book against the lake less the cast, does not see: adjectives and a period left plain.
+      ...untag('Cantabrian', 'Dalmatian', 'Miocene', 'Mohammedan', 'Neolithic Period', 'Scottish'),
+      // The states and lands, as the book's places have them. England is the country across the ages the book covers (the
+      // Saxon England of the Conquest and the England of its own day), not the kingdom of 927–1707; Russia and Poland are
+      // the plains of the Stone Age and the lands of 1916 in one breath (Poland no state in 1916), and stay plain; the
+      // book's "Rome" is ancient Rome; "old Saxony" is the Saxons' old land, the duchy; Georgia is the American state
+      // ("The whites in Georgia, in the Bahamas", "Georgia, Alabama or Mississippi"); Algeria the French Algeria of 1916.
+      England: 'Q21', Rome: 'Q1747689', Saxony: 'Q164092', Georgia: 'Q1428', Algeria: 'Q218272',
+      ...untag('Russia', 'Poland'),
+      // "New York" is the city where the book says so ("the city of New York", "New York and other Northern cities", "New
+      // York is becoming a cloaca gentium"), and plain where it is the colony or the state of the eighteenth century.
+      'New York': null, ...at('New York', 'Q60', 'c00-p12', 'c101-p07', 'c103-p15', 'c107-p41'),
+      // The lake's matches that are not the book's: "States" is the Southern, Gulf, Western or Balkan States, not the Union;
+      // "Republic" the Roman (the lake has a party of 2021); "African" an adjective (the lake has it as a name of Alfonso
+      // XIII); "Rumanian" the speech; "Scot" and "Swiss" a man and a people; "Brutus" a Roman of the Republic, not the
+      // lake's; "Humboldt" either brother; "Congress" the United States'; "Independence" is in "Declaration of
+      // Independence" (below); "conservatism" is caution ("fixed with extreme conservatism"); "Manx" the language;
+      // "Hindustan" India of the Aryan invasions and of 1916 alike, not the British Raj; "Tunis" the coast of the Bronze
+      // Age, not the protectorate; "Benin" the Bight; the Philippines of 1916 no state the lake has for its time;
+      // "Moscovy" Grant's word for Russia proper; "Hanover" and "Burgundy" lands, not the kingdoms the lake has.
+      ...untag('States', 'Republic', 'African', 'Rumanian', 'Scot', 'Swiss', 'Brutus', 'Humboldt', 'Congress', 'Independence', 'conservatism',
+        'Manx', 'Hindustan', 'Tunis', 'Benin', 'Philippines', 'Moscovy', 'Hanover', 'Burgundy'),
+      // The lake's Bahamas and Liguria are the state of 1973 and the region of 1970, after the book.
+      ...untag('Bahamas', 'Liguria'),
+      // The events the book names that the Master Index has entries for, by the whole phrase: the Declaration of
+      // Independence, the Great War and "the present world war" (1914–1918), the Conquest of England (c00-p28), the
+      // victory over Attila at Châlons in 451 (c213-p24).
+      'Declaration of Independence': 'Q127912', 'Great War': 'Q361', 'world war': 'Q361', ...at('Conquest', 'Q200485', 'c00-p28'),
+      ...at('Châlons', 'Q1231684', 'c213-p24'),
+      // The ideas the book names that the Master Index has entries for (read in the lake 18 December 2026), neutral
+      // entries for the ideas themselves: heredity, aristocracy, slavery, equality, feudalism. Eugenics, caste and the
+      // "Melting Pot" have no entry; the book's racial theory itself is linked to none.
+      heredity: 'Q178694', aristocracy: 'Q123432', slavery: 'Q8463', equality: 'Q773009', feudalism: 'Q37739',
+      // Alexander is Alexander the Great throughout ("The troops of Philip and Alexander", "Alexander’s time"): the bare name is other
+      // books' own for other men (their casts' local names), so it is given here, not fed by the cast.
+      Alexander: 'Q8409',
+      // The cast's book-only names (given names Wikidata does not give the men), given back here: Cæsar is Julius Caesar
+      // ("Cæsar’s Gaul", "Cæsar’s conquest"), Darius is Darius I ("the Old Persian of Darius"), Marius is Gaius Marius ("destroyed by
+      // Marius in southern Gaul").
+      Cæsar: 'Q1048', Darius: 'Q44387', Marius: 'Q177975',
+    },
+  },
+  {
+    // Lothrop Stoddard's survey of the white and the "coloured" worlds after the Great War, with Madison Grant's
+    // Introduction: the Preface, the Introduction, three Parts of twelve chapters.
+    slug: 'rising-tide-of-color',
+    title: 'The Rising Tide of Color Against White World-Supremacy',
+    author: { name: 'Lothrop Stoddard', qid: 'Q1871107', born: 1883, died: 1950 },
+    translator: null,
+    // Madison Grant wrote the Introduction (dated New York, 1 March 1920).
+    editors: [{ name: 'Madison Grant', died: 1937, role: 'author of the introduction' }],
+    // The work: "Published April, 1920" (the edition's own record of its printings). Its era is the span of the history it
+    // tells, from the Persian Wars of the fifth century BC that Grant's Introduction names to the book's own day (its
+    // Preface is dated 28 February 1920).
+    work: { qid: 'Q7760921', written: 1920, published: 1920 },
+    era: [-500, 1920],
+    // The edition: Project Gutenberg eBook #37408, made by Distributed Proofreaders from the Internet Archive's images
+    // (Canadian Libraries), whose title page reads "New York, Charles Scribner's Sons, 1921", its verso "Copyright, 1920 ...
+    // Published April, 1920. Reprinted June, July, September, October, 1920; February, 1921": the first edition, in its
+    // printing of February 1921. Left out: the contents, the list of maps and the index; the three maps, which the file has
+    // as captions only.
+    gutenberg: 37408,
+    published: 1920,
+    edition: 'the first edition (New York: Charles Scribner’s Sons, 1920), its printing of February 1921',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Lothrop Stoddard died on 1 May 1950 (English Wikipedia, Lothrop Stoddard, the lead and the infobox; Wikisource, Author:Lothrop '
+        + 'Stoddard, gives 1883–1950; both read 18 December 2026), and Madison Grant, whose Introduction the edition carries, on 30 May 1937 '
+        + '(English Wikipedia, Madison Grant, the lead and the infobox; Project Gutenberg’s page for eBook #68185 gives 1865–1937; both read 18 '
+        + 'December 2026), so the last term in Ireland and the UK (life plus 70 years: Copyright and Related Rights Act 2000, s.24; CDPA s.12) '
+        + 'ended on 31 December 2020. The book was published in 1920, and every work published before 1931 is in the public domain in the '
+        + 'United States. The Project Gutenberg licence allows the text to be used freely once its header, footer and licence are removed '
+        + '(gutenberg.org/policy/license.html).',
+      checked: '2026-12-18',
+    },
+    // The context mark (BI-32): a race theory the owner asked to be carried whole, as a source for study.
+    context: {
+      kind: 'sensitive', decided: 'BI-32', lawChecked: null,
+      describedAs: { text: 'racialist geopolitics', source: { name: 'English Wikipedia, The Rising Tide of Color Against White World-Supremacy', url: 'https://en.wikipedia.org/wiki/The_Rising_Tide_of_Color_Against_White_World-Supremacy', read: '2026-12-18', locator: 'the lead (a book about racialism and geopolitics) and the infobox (subject: racial theory)' } },
+    },
+    // No position: the site's course does not name Stoddard or the book (fe/learning, read 18 December 2026), and no source
+    // read for this entry places either on the line from left to right.
+    positionNone: 'applies-none',
+    // Chapter 0 holds Stoddard's Preface and Grant's Introduction, each under its own heading; the contents and the list of
+    // maps go (`skip`), and so does the index (`skip`, up to the notes). Then three Parts, "PART I" in italics with its
+    // title on the next line, of chapters numbered once through the book ("CHAPTER I" with its title on the next line:
+    // Chapter VI is n = 6). The 191 notes are numbered through the book and listed under "FOOTNOTES:" at its end
+    // (`notes`: 'end'); each is set after the paragraph that cites it. The three maps, which the file has as captions
+    // ("[Illustration: …]"), are not in the text (`drop`). The one poem (Kipling’s lines at the close) keeps its lines; the rows of stars that part the Introduction go (`drop`).
+    layout: {
+      start: /^PREFACE$/,
+      skip: [{ from: /^CONTENTS$/, to: /^INTRODUCTION$/ }, { from: /^INDEX$/, to: /^FOOTNOTES:$/ }],
+      drop: [/^\[Illustration/, /^\*(\s+\*)+$/],
+      front: {
+        title: 'Preface and introduction',
+        pieces: [
+          { heading: /^PREFACE$/, title: 'Preface' },
+          { heading: /^INTRODUCTION$/, title: 'Introduction' },
+        ],
+      },
+      part: { heading: /^_PART (I|II|III)_$/, label: 'Part', title: 'next', count: 3 },
+      chapter: { heading: /^CHAPTER ([IVX]+)$/, title: 'next', count: 12 },
+      keep: [/^ +"Our Fathers in a wondrous age,$/, /^ +Then, fretful, murmur not they gave$/],
+      notes: 'end',
+    },
+    // Tagging decisions (see the Prince's for the form). The book's racial categories (the white, yellow, brown, black and
+    // red races or "men", Nordic, Alpine, Mediterranean and the like) are left plain: the cast skips them (its overrides).
+    // So are "white supremacy", the book's own cause, and "eugenics", its programme (BI-32: the ideas the book promotes
+    // are linked to no entry).
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      ...untag('white supremacy', 'eugenics', 'Eugenics'),
+      // "Mediterranean" is the lake's name of the sea, and the book's name of a racial category ("the Mediterranean race",
+      // "the little brunet Mediterranean"): left plain, and the sea given back where the word means it.
+      Mediterranean: null,
+      ...at('Mediterranean', 'Q4918', 'c02-p74', 'c03-p06', 'c03-p51', 'c03-p62', 'c04-p02', 'c04-p11', 'c04-p27'),
+      // The states of 1920, as the book has them: England the country (not the kingdom of 927–1707), Great Britain the
+      // United Kingdom of the day, the book's "Rome" ancient Rome, Algeria the French Algeria of 1920, Serbia the kingdom
+      // of the war ("other millions died in Turkey and Serbia"), the "South African Union" the Union of South Africa;
+      // China and Persia the Republic of China and Qajar Persia of the book's day ("Persia is virtually a protectorate of
+      // the British Empire"), but in Grant's Introduction, where they are the lands the Mongols laid waste (c00-p71).
+      // Russia and Poland run from the Mongol invasions to 1920 in one breath and stay plain, as do the colonies and lands
+      // the lake has only as today's states (the Philippines, Mongolia, Chad, Somaliland, Uganda, Nigeria, the Sudan,
+      // "Malaysia" for the Malay lands).
+      England: 'Q21', 'Great Britain': 'Q174193', Rome: 'Q1747689', Algeria: 'Q218272', Serbia: 'Q241748', 'South African Union': 'Q193619',
+      China: 'Q13426199', ...at('China', null, 'c00-p71#1', 'c00-p71#2'), Persia: 'Q63158027', ...at('Persia', null, 'c00-p71'),
+      ...untag('Russia', 'Poland', 'Philippines', 'Mongolia', 'Chad', 'Somaliland', 'Uganda', 'Nigeria', 'Sudan', 'Malaysia'),
+      // The lake's matches that are not the book's: "African" an adjective (the lake has it as a name of Alfonso XIII);
+      // "States" the Balkan States; "Madison" is Madison Grant (whose whole name the cast feeds); "Columbia" British
+      // Columbia; "Oxford" the bishop's see; "Han" the "Sons of Han"; "Congress" the Pan-African and the Trades-Union
+      // congresses; "Jerusalem" the city; "Dubois" W. E. B. Du Bois (whose whole name the cast feeds), not the lake's
+      // Eugène Dubois; "conservatism" a man's habit of mind; "Francia" Doctor Francia of Paraguay; "Humboldt" either
+      // brother; "Moscovy" Russia proper; "nucleus", "paper" and "Colossus" words of the book's own.
+      ...untag('African', 'States', 'Madison', 'Columbia', 'Oxford', 'Han', 'Congress', 'Jerusalem', 'Dubois', 'conservatism', 'Francia',
+        'Humboldt', 'Moscovy', 'nucleus', 'paper', 'Colossus'),
+      // Words that stand alone once the cast's own names are terms ("The London Saturday Review", "the Tokio Yorodzu",
+      // "Professor E. A. Ross", "the pre-Nordic Neolithic Mediterranean element"), which the cast's first step, reading the
+      // book against the lake less the cast, does not see: two newspapers, a title and a period left plain.
+      ...untag('Saturday Review', 'Yorodzu', 'Professor', 'Neolithic'),
+      // The lake's Singapore is the state of 1965, after the book.
+      ...untag('Singapore'),
+      // The battles, wars and treaties the book names that the Master Index has entries for (read in the lake 18 December
+      // 2026), by the whole phrase or by place: the fall of Constantinople "in 1453", Tours "in 732" (c00-p67), Vienna "in
+      // 1683" (c00-p72), the Hundred Years' War, the Boxer rising of 1900 (c02-p15 and note 12's "Boxer Movement"), the
+      // Balkan War of 1912 that followed the raid on Tripoli (c03-p40), the Versailles Conference, and "Versailles", the
+      // peace settlement and its treaty, wherever the book names it alone.
+      'fall of Constantinople': 'Q160077', ...at('Tours', 'Q173077', 'c00-p67'), ...at('Vienna', 'Q200855', 'c00-p72'),
+      'Hundred Years’ War': 'Q12551', ...at('Boxer', 'Q150229', 'c02-p15'), 'Boxer Movement': 'Q150229', 'Balkan War': 'Q177918',
+      'Versailles Conference': 'Q199820', Versailles: 'Q8736',
+      // Names other books keep to themselves (their casts' local names), given here and not fed by the cast: Alexander is
+      // Alexander the Great ("Alexander’s conquest of western Asia"), New York the city (the notes' places of publication,
+      // "NEW YORK, March 1, 1920"), the New World the Americas.
+      Alexander: 'Q8409', 'New York': 'Q60', 'New World': 'Q828',
+      // The cast's book-only names, given back here: "Balkan" the Balkans ("the Balkan States"), Mohammed the Prophet
+      // (not in the note naming the writer Shah Mohammed Naimatullah).
+      Balkan: 'Q23522', Mohammed: 'Q9458', ...at('Mohammed', null, 'c03-n44'),
+    },
+  },
+
   /* ---------- Works of the United States Government (content order step 8d, 18 December 2026) ----------
      Six documents of the early Cold War and the war before it, each a work an officer of the United States Government
      made as part of his duties (the fourth route of the rights rule: US_GOVERNMENT_LAW, usGovernmentReasons above), in
@@ -9993,6 +10260,13 @@ const DEATH_SOURCES = {
   'Bernard Miall': `${wdLater('Q16943961', 1953, '18 December 2026')} (the item: "translator (1876–1953)"); Wikisource, Author:Bernard Miall, gives `
     + '1876–1953, read the same day. They are no independent record of each other (the page shows the item\'s dates), and no other was read; the '
     + 'title page of the 1913 printing (Internet Archive, cu31924024309753) names him as the translator',
+  // Step 8e, second batch (18 December 2026).
+  'Madison Grant': `${wdLater('Q1337762', 1937, '18 December 2026')} (30 May 1937); English Wikipedia, Madison Grant, the lead and the infobox, gives `
+    + 'died 30 May 1937, and Project Gutenberg, eBook #68185 and #37408, gives 1865–1937; all read 18 December 2026',
+  'Henry Fairfield Osborn': 'English Wikipedia, Henry Fairfield Osborn, the infobox: died 6 November 1935; Wikisource, Author:Henry Fairfield '
+    + 'Osborn, gives 1857–1935; both read 18 December 2026',
+  'Lothrop Stoddard': 'English Wikipedia, Lothrop Stoddard, the lead and the infobox: died 1 May 1950; Wikisource, Author:Lothrop Stoddard, '
+    + 'gives 1883–1950 and lists The Rising Tide of Color Against White World-Supremacy (1920); both read 18 December 2026',
 };
 // What is missing for an "unconfirmed" book, beyond the bare fact that a death year was not found.
 const EU_MISSING = {

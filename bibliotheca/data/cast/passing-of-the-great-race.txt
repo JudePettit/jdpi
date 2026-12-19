@@ -1,0 +1,866 @@
+The Passing of the Great Race: the cast — 514 names the lake does not know, seen at least twice (Wikidata: 0 requests, 4022 answers from the cache)
+  resolved 246 into 234 records: 112 auto (fed to the lake), 122 review (fed once a human flips them); 224 unresolved; 44 skipped by the overrides
+  threshold 0.75; 107 overrides; era 7000 BC–1921, names bound to 1921 (1916 for a name only a note uses)
+
+Auto: fed to the lake: 112
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.92  Q46        place                    Europe (221)                                    Europe — terrestrial continent located in north-western Eurasia
+  0.79  Q48        place                    Asia (71)                                       Asia — part of terrestrial continent, mainly in the northeastern quadrant
+  0.74  Q23666     place                    Britain (39)                                    Great Britain — island in the North Atlantic Ocean off the northwest coast of continental Europe
+  0.81  Q38060     polity                   Gaul (33)                                       Gaul — historical region of Western Europe inhabited by Celtic tribes
+  0.75  Q51614     place                    Asia Minor (31) + ASIA MINOR                    Anatolia — peninsula in Western Asia
+  0.84  Q15        place                    Africa (29)                                     Africa — continent
+  0.81  Q21195     place                    Scandinavia (28) + SCANDINAVIA                  Scandinavia — region in Northern Europe
+  0.92  Q1653      place                    Danube (22)                                     Danube — second-longest river in Europe
+  0.87  Q1286      place                    Alps (21)                                       Alps — major mountain range system in central Europe
+  0.91  Q38272     place                    British Isles (21)                              British Isles — group of islands in northwest Europe
+  0.87  Q23522     place                    Balkans (18) + BALKANS, Balkan Peninsula        Balkans — geopolitical and cultural region of Southeast Europe
+  0.62  Q1048      person       100 BC–44 BC Cæsar (17)                                      Julius Caesar — Roman general and dictator
+  0.78  Q18869     place                    Caucasus (12)                                   Caucasus — region spanning Europe and Asia
+  0.77  Q34374     place                    Crete (12)                                      Crete — island of Greece
+  0.90  Q584       place                    Rhine (12)                                      Rhine — river in Western Europe to the North Sea
+  0.94  Q42211     polity       –600        Vandals (12) + Vandal                           Vandals — East Germanic tribe
+  0.75  Q327       polity                   Brittany (11)                                   Brittany — cultural area located in northwestern France
+  0.82  Q8676      war          1861–1865   Civil War (10)                                  American Civil War — 1861–1865 civil war in the United States between the North and the South over
+  0.85  Q1288      place                    Carpathians (9)                                 Carpathians — mountain range in Central and Eastern Europe
+  0.72  Q102911    place                    Holland (9)                                     Holland — region and former province in the western Netherlands
+  0.79  Q153809    place        1140–       Tyrol (9)                                       Tyrol — region across the Alps
+  0.84  Q15878     place        –1790       Normandy (8)                                    Normandy — geographical and cultural region which extends over a part of France and the British Ch
+  0.83  Q6343      polity       801 BC–146 BC Carthage (6)                                    Carthage — historical city in Tunisia
+  0.83  Q11772     polity       1200 BC–600 Hellas (6)                                      Ancient Greece — Greek civilization from 1200 BC to 600 AD
+  0.85  Q12431     place                    Pyrenees (6)                                    Pyrenees — range of mountains in southwest Europe
+  0.74  Q4951156   place                    Sicily (6)                                      Sicily — Italian island in the Mediterranean Sea
+  0.84  Q1285      place                    Apennines (5)                                   Apennines — mountain range stretching 1200 km from the north to the south of Italy, traversing the
+  0.84  Q14686     place                    Gulf of Finland (5)                             Gulf of Finland — arm of the Baltic Sea
+  0.78  Q161750    place                    Pamirs (5)                                      Pamir Mountains — mountain range in Central Asia
+  0.86  Q6583      place                    Sahara (5)                                      Sahara — desert on the African continent
+  0.85  Q4461035   polity       2334 BC–2154 BC Accad (4)                                       Akkadian Empire — ancient empire in the Mesopotamia (2334–2154 BC)
+  0.89  Q99        polity       1850–       California (4)                                  California — state of the United States of America
+  0.85  Q5484      place                    Caspian Sea (4)                                 Caspian Sea — largest landlocked salt lake, located between Europe and Asia
+  0.64  Q44387     person       550 BC–486 BC Darius (4)                                      Darius I — The fourth and greatest Achaemenid emperor (522–486 BC)
+  0.69  Q234       place                    Flanders (4)                                    Flanders — ethnic territory of the Flemish people
+  0.82  Q180086    place                    Galicia (4)                                     Galicia — historical and geographic region in western Ukraine and southern Poland
+  0.88  Q312069    person       1857–1935   Henry Fairfield Osborn (4) + HENRY FAIRFIELD O  Henry Fairfield Osborn — American geologist (1857–1935)
+  0.89  Q243312    organisation 1531 BC–1155 BC Kassites (4)                                    Kassites — people of the ancient Near East
+  0.69  Q83958     polity       808 BC–167 BC Macedonian (4)                                  Macedonia — ancient Hellenic kingdom
+  0.73  Q11767     polity                   Mesopotamia (4) + MESOPOTAMIA                   Mesopotamia — historical region within the Tigris–Euphrates river system
+  0.90  Q178665    polity       1650 BC–1260 BC Mitanni (4)                                     Mitanni — state in northern Syria and south-east Anatolia from ca. 1500 BC–1300 BC
+  0.67  Q181264    polity       1600 BC–1100 BC Mycenæan (4)                                    Mycenaean Greece — late Bronze Age Greek civilization
+  0.74  Q1693      place                    North Sea (4)                                   North Sea — marginal sea of the Atlantic Ocean
+  0.85  Q23540     organisation 1517–       Protestant (4) + Protestants                    Protestantism — branch of Christianity that emerged following the Protestant Reformation of the 16
+  0.71  Q169132    place                    Punjab (4)                                      Punjab — geographic region divided between Pakistan and India
+  0.71  Q19814     organisation             Romance (4)                                     Romance langages — group of Indo-European languages, direct descendants of Vulgar Latin
+  0.74  Q1192701   place        1920–       Thrace (4)                                      Thrace — geographic region of Greece
+  0.79  Q13924     place                    Adriatic (3)                                    Adriatic Sea — body of water between the Italian Peninsula and the Balkan Peninsula
+  0.75  Q41137     polity       2025 BC–609 BC Assyria (3)                                     Assyrian Empire — major Mesopotamian East Semitic kingdom
+  0.85  Q5684      polity       1894 BC–1   Babylon (3)                                     Babylon — capital city of Babylonia and an archaeological site in modern-day Iraq
+  0.66  Q132646    place                    Bactria (3)                                     Bactria — historical region in Central Asia
+  0.83  Q166       place                    Black Sea (3)                                   Black Sea — sea between Europe and Asia
+  0.70  Q42585     polity       1198–1918   Bohemia (3)                                     Kingdom of Bohemia — monarchy in Central Europe, predecessor of modern Czechia
+  0.81  Q5477      place                    Caucasus Mountains (3)                          Caucasus Mountains — mountain system spanning Eastern Europe and Western Asia
+  0.67  Q23148     polity                   Cornwall (3)                                    Cornwall — historic county of England and Celtic nation
+  0.69  Q7835      place                    Crimea (3)                                      Crimea — Eastern European peninsula, in the Black Sea and Sea of Azov, disputed between Ukraine (d
+  0.79  Q206730    place                    Etruria (3)                                     Etruria — region of Central Italy
+  0.64  Q26847     place                    Galatia (3)                                     Galatia — area in the highlands of central Asia Minor
+  0.65  Q188836    polity       300 BC–500  Hiung-nu (3) + Hiung-Nu                         Xiongnu — ancient steppe empire north of China
+  0.61  Q45813     null                     Huns (3)                                        Huns — extinct nomadic people in Eurasia (14th BC–16th centuries)
+  0.82  Q12837     place                    Iberian Peninsula (3)                           Iberian Peninsula — peninsula located in the extreme southwest of Europe
+  0.80  Q84        place        47–         London (3)                                      London — capital and largest city of England and the United Kingdom
+  0.80  Q476033    place                    Low Countries (3)                               Low Countries — historical coastal landscape in north western Europe
+  0.59  Q177975    person       157 BC–86 BC Marius (3)                                      Gaius Marius — Roman general, statesman and military reformer (157-86 BC)
+  0.63  Q41642     polity       2500 BC–64 BC Phœnicia (3)                                    Phoenicia — ancient Semitic maritime civilization
+  0.73  Q1462      place                    Sardinia (3)                                    Sardinia — island and autonomous region of Italy
+  0.81  Q73169     place                    Scandinavian Peninsula (3)                      Scandinavian Peninsula — peninsula in Northern Europe
+  0.77  Q5428      place                    Siberia (3)                                     Siberia — geographical region of Russia comprising North Asia
+  0.71  Q18        place                    South America (3)                               South America — continent located mainly in the southwestern quadrant of the Earth
+  0.82  Q82070     polity       2750 BC–    Tyre (3)                                        Tyre — city in the South Governorate of Lebanon, also an ancient Phoenician city and the legendary
+  0.75  Q132990    polity                   Alemanni (2)                                    Alamanni — Germanic people
+  0.84  Q1142      place        –2015       Alsace (2)                                      Alsace — territorial community and former administrative region of France
+  0.63  Q31945     place                    Arabia (2)                                      Arabian Peninsula — peninsula in Western Asia
+  0.65  Q122443    place                    Attica (2)                                      Attica — historical region of Greece, including the city of Athens
+  0.87  Q36724     person       395–453     Attila (2)                                      Attila — 5th-century ruler of the Hunnic Empire
+  0.78  Q1152      place        –2015       Auvergne (2)                                    Auvergne — cultural and historical region of France
+  0.74  Q314911    person       500 BC–     Brennus (2)                                     Brennus — 4th-century BC Gaulish chieftain of the Senones
+  0.85  Q302       person       7 BC–30     Christ (2)                                      Jesus Christ — central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)
+  0.85  Q199728    place        203 BC–42 BC Cisalpine Gaul (2)                              Cisalpine Gaul — Roman province
+  0.63  Q173527    polity       7000 BC–    Cnossos (2)                                     Knossos — ancient Minoan through Roman administrative center and city
+  0.78  Q75459     polity                   Delphi (2)                                      Delphi — ancient town in Fokida, Greece
+  0.76  Q40855     place                    Dnieper River (2)                               Dnieper — river in Eastern Europe
+  0.79  Q25325     organisation             Frisian (2)                                     Frisian — group of Germanic languages
+  0.77  Q52040     organisation             High German (2)                                 High German — West Germanic language family
+  0.81  Q5451      place                    Himalayas (2)                                   Himalayas — mountain range in Asia
+  0.79  Q5472      place                    Hindu Kush (2)                                  Hindu Kush — mountain range in Afghanistan and Pakistan
+  0.65  Q22647     polity       3000 BC–500 Hissarlik (2)                                   Troy — ancient Homeric-era city in northwest Asia Minor; it is known as the setting for the Greek 
+  0.66  Q35976     organisation             Illyrian (2)                                    Illyrian — language or group of languages
+  0.88  Q1603      polity       1792–       Kentucky (2)                                    Kentucky — state of the United States of America
+  0.75  Q199551    place                    Lake Urmia (2)                                  Urmia Lake — salt lake in Iran
+  0.85  Q206221    place        1271–1790   Languedoc (2)                                   Languedoc — historical province of France
+  0.67  Q81483     place                    Levant (2)                                      Levant — geographic and cultural region consisting of the eastern Mediterranean between Anatolia a
+  0.87  Q1137      place        –2016       Lorraine (2)                                    Lorraine — cultural region in France
+  0.76  Q27381     place                    North Africa (2)                                North Africa — northernmost region of the African continent
+  0.70  Q202207    place                    Po Valley (2)                                   Po Valley — plain in Northern Italy
+  0.80  Q125414    person       106 BC–48 BC Pompey (2)                                      Pompey — Roman general and statesman (106–48 BC)
+  0.82  Q101081    place        –1790       Provence (2)                                    Provence — region and historical province of southeastern France
+  0.83  Q879466    place        52 BC–      Roman Gaul (2)                                  Roman Gaul — Gaul as a province of the Roman Empire
+  0.64  Q163490    place                    Sidon (2)                                       Sidon — capital city of South Governorate, Lebanon
+  0.79  Q81720     place                    Silesia (2)                                     Silesia — region of Central Europe now located mostly in Poland, with small parts in the Czech Rep
+  0.68  Q486244    place                    Sogdiana (2)                                    Sogdia — ancient Iranian civilisation located between the Amu Darya and the Syr Darya rivers, in w
+  0.67  Q41358     polity                   Styria (2)                                      Styria — federal state in the south of Austria
+  0.83  Q1509      polity       1796–       Tennessee (2)                                   Tennessee — state of the United States of America
+  0.77  Q17252     place                    Thibet (2)                                      Tibet — plateau region in west China
+  0.72  Q39473     place                    Transylvania (2)                                Transylvania — historical and geographical region in the central and western part of Romania
+  0.68  Q35600     place                    Urals (2)                                       Ural Mountains — mountain range in Eurasia
+  0.87  Q39950     work         1500 BC–    Vedas (2)                                       Vedas — ancient sacred scriptures revealed in Sanskrit to Richi sages and on which Brahmanism, Hin
+  0.70  Q626       place                    Volga (2)                                       Volga — river in Russia; the longest river in Europe
+  0.78  Q669037    place                    West Indies (2)                                 West Indies — island region in the Caribbean
+  0.79  Q44133     place                    White Sea (2)                                   White Sea — marginal sea of the Arctic Ocean
+  0.75  Q159626    polity       1083–1952   Würtemberg (2)                                  Württemberg — historical German territory in different forms from 1092 until 1945
+  0.56  Q83426     work                     Zendavesta (2)                                  Avesta — Zoroastrian compendium of sacred literature
+
+Review: not fed until a human flips them (overrides): 122
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.61  Q46        place                    European (60)                                   Europe — terrestrial continent located in north-western Eurasia
+        the name is one word of its name; undated; 408 sitelinks; 60 mentions; next: Q19860 Indo-European; held: Q19860 Indo-European is close behind
+  0.82  Q202458    place        1234–       Roman (42)                                      Roman — city in Neamț County, Romania
+        the name is its label; 1234–, in the era 7000 BC–1921; 51 sitelinks; 42 mentions; next: Q9592 Catholic Church; held: Q9592 Catholic Church is close behind
+  0.61  Q18        place                    America (35)                                    South America — continent located mainly in the southwestern quadrant of the Earth
+        the name is one word of its name; undated; 345 sitelinks; 35 mentions; next: Q828 Americas; held: Q828 Americas is close behind
+  0.69  Q8676      war          1861–1865   American (35)                                   American Civil War — 1861–1865 civil war in the United States between the North and the South over
+        the name is one word of its name; 1865–1865, in the era 7000 BC–1921; 170 sitelinks; 35 mentions; next: Q29468 Republican Party; held: Q29468 Republican Party is close behind
+  0.60  Q34640     place                    English (35)                                    English Channel — arm of the Atlantic Ocean that separates southern England from northern France
+        the name is one word of its name; undated; 130 sitelinks; 35 mentions; next: Q2017605 English; held: Q2017605 English is close behind; "Channel" is a common word of the book
+  0.75  Q48189     organisation 1190–       Teutons (30) + Teuton                           Teutonic Order — medieval military order founded c. 1190
+        only the start of its name matches; 1190–, in the era 7000 BC–1921; 82 sitelinks; 27 mentions; no other candidate; held: only the start of its name matches; also as Teuton (3)
+  0.74  Q56433     organisation             Goidels (26) + Gaelic, Goidel                   Goidelic — Celtic language family
+        the name is one of its aliases; undated; 72 sitelinks; 2 mentions; no other candidate; also as Gaelic (2), Goidel (2)
+  0.67  Q212746    work         892–        Saxon (24) + Anglo-Saxon                        Anglo-Saxon Chronicle — set of related medieval English chronicles
+        the name is one word of its name; 892, in the era; 60 sitelinks; 18 mentions; next: Q69572 Saxon; held: Q69572 Saxon is close behind; also as Anglo-Saxon (6)
+  0.80  Q9129      organisation             Greek (23)                                      Greek — Indo-European language
+        the name is its label; undated; 266 sitelinks; 23 mentions; next: Q41 Greece; held: Q41 Greece is close behind
+  0.75  Q19128351  work         1788–       Americans (22)                                  Americans — opera by Ivan Krylov
+        the name is its label; 1788, in the era; 3 sitelinks; 22 mentions; next: Q141817 German Americans; held: Q141817 German Americans is close behind; a one-word name for an item known to 3 sites
+  0.70  Q2677      person       1859–1941   German (22) + Emperor                           Wilhelm II — as King of Prussia last German Emperor from 1888 to 1918 (1859–1941)
+        the name is one word of its name; 1859–1941, in the era 7000 BC–1921; 130 sitelinks; 20 mentions; next: Q1693 North Sea; held: Q1693 North Sea is close behind; also as Emperor (2)
+  0.74  Q23540     organisation 1517–       Christian (21)                                  Protestantism — branch of Christianity that emerged following the Protestant Reformation of the 16
+        the name is one word of its name; 1517–, in the era 7000 BC–1921; 183 sitelinks; 21 mentions; next: Q160422 Theo van Doesburg
+  0.67  Q167654    person       1591–1666   Franks (17)                                     Frans Hals — Dutch painter (1580–1666)
+        the name is one word of its name; 1591–1666, in the era 7000 BC–1921; 68 sitelinks; 17 mentions; next: Q976386 Sebastiaen Vrancx; held: Q976386 Sebastiaen Vrancx is close behind
+  0.68  Q21722613  work         1671–       Indians (16) + American Indians                 American Indians Attacking a Monk — painting by
+        the name is one word of its name; 1671, in the era; 0 sitelinks; 13 mentions; no other candidate; held: a one-word name for an item known to 0 sites; also as American Indians (3)
+  0.59  Q52062     polity                   Norse (15)                                      Nordic countries — geographical and cultural region in Northern Europe and the North Atlantic
+        the name is one word of its name; undated; 95 sitelinks; 15 mentions; next: Q106085 North Germanic; held: Q106085 North Germanic is close behind
+  0.65  Q194708    place        1292–       Slavs (14)                                      Slavsk — town in Russia
+        only the start of its name matches; 1292–, in the era 7000 BC–1921; 45 sitelinks; 14 mentions; next: Q2619343 Slavsko; held: only the start of its name matches
+  0.62  Q1415      polity       1816–       Indian (12)                                     Indiana — state of the United States of America
+        only the start of its name matches; 1816–, in the era 7000 BC–1921; 228 sitelinks; 12 mentions; next: Q6346 Indianapolis; held: only the start of its name matches; Q6346 Indianapolis is close behind
+  0.63  Q156877    organisation             Brythons (10)                                   Brythonic — subfamily of Celtic languages, including Welsh, Cornish, Breton and Cumbric
+        only the start of its name matches; undated; 61 sitelinks; 10 mentions; no other candidate; held: only the start of its name matches
+  0.65  Q146246    polity       481–843     Frankish (10)                                   Francia — Frankish Kingdom from 481 to 843
+        the name is one word of its name; 481–843, in the era 7000 BC–1921; 82 sitelinks; 10 mentions; next: Q31929 Carolingian Empire; held: Q31929 Carolingian Empire is close behind
+  0.74  Q41        polity       1821–       Hellenes (10) + Hellenic                        Greece — country in Southeast Europe
+        only the start of its name matches; 1821–, in the era 7000 BC–1921; 377 sitelinks; 8 mentions; no other candidate; held: only the start of its name matches; also as Hellenic (2)
+  0.57  Q33296     polity       1526–1857   Hindu (10) + Hindus                             Mughal Empire — great Turkic descent empire ruling India (1526–1857)
+        only the start of its name matches; 1526–1857, in the era 7000 BC–1921; 125 sitelinks; 7 mentions; next: Q129286 British Raj; held: only the start of its name matches; Q129286 British Raj is close behind; also as Hindus (3)
+  0.71  Q15903794  organisation 1620–       Mongols (10)                                    Mongols of Eight Banners — In 1620s, Mongol tribes were conquered by the Jurchens and organized in
+        the name is one word of its name; 1620–, in the era 7000 BC–1921; 4 sitelinks; 10 mentions; no other candidate; held: a one-word name for an item known to 4 sites
+  0.68  Q653884    place                    Spanish (10) + Castilian                        Hispanic America — countries in the Americas with predominantly Spanish-speaking populations
+        the name is one word of its name; undated; 45 sitelinks; 7 mentions; no other candidate; also as Castilian (3)
+  0.78  Q756617    polity       965–        Danish (9)                                      Kingdom of Denmark — transcontinental sovereign state and constitutional monarchy
+        the name is one word of its name; 965–, in the era 7000 BC–1921; 56 sitelinks; 9 mentions; no other candidate; held: "Denmark" tags Q35 in the book now
+  0.67  Q865       polity       1912–       Chinese (8)                                     Taiwan — country in East Asia
+        the name is one word of its name; 1912–, in the era 7000 BC–1921; 317 sitelinks; 8 mentions; next: Q8733 Qing dynasty; held: Q8733 Qing dynasty is close behind
+  0.74  Q5064390   place                    Danes (8)                                       Daneș — commune in Mureș County, Romania
+        the name is its label; undated; 22 sitelinks; 8 mentions; next: Q862382 Danestal; held: a one-word name for an item known to 22 sites
+  0.80  Q170081    place                    Neanderthal (8)                                 Neandertal — valley in North Rhine-Westphalia, Germany
+        the name is one of its aliases; undated; 36 sitelinks; 8 mentions; no other candidate; held: a one-word name for an item known to 36 sites
+  0.76  Q848638    place        401–        Turkestan (8)                                   Turkistan — city in Turkistan Region, Kazakhstan
+        the name is one of its aliases; 401–, in the era 7000 BC–1921; 70 sitelinks; 8 mentions; next: Q1315785 Turkestan; held: Q1315785 Turkestan is close behind
+  0.69  Q1375200   work         1799–       Christendom (7)                                 Christendom or Europa — essay by Novalis
+        the name is one word of its name; 1826, in the era; 3 sitelinks; 7 mentions; no other candidate; held: a one-word name for an item known to 3 sites
+  0.57  Q37495     place                    Ionian (7)                                      Ionian Sea — elongated bay of the Mediterranean Sea, south of the Adriatic Sea, bounded by Souther
+        the name is one word of its name; undated; 123 sitelinks; 7 mentions; next: Q170295 Ionian Islands; held: Q170295 Ionian Islands is close behind
+  0.68  Q908495    place                    Lombard (7)                                     Lombard — commune in Doubs, France
+        the name is its label; undated; 36 sitelinks; 7 mentions; next: Q1221886 Lombard; held: Q1221886 Lombard is close behind; a one-word name for an item known to 36 sites
+  0.81  Q20531759  work         1851–       Turks (7)                                       Turks — painting by Miner Kilbourne Kellogg
+        the name is its label; 1851, in the era; 0 sitelinks; 7 mentions; no other candidate; held: a one-word name for an item known to 0 sites
+  0.68  Q115148    polity       1683–       Dutch (6)                                       Dutchess County — county in New York, United States
+        only the start of its name matches; 1683–, in the era 7000 BC–1921; 55 sitelinks; 6 mentions; no other candidate; held: only the start of its name matches
+  0.63  Q173959    organisation 970–        Egyptian (6)                                    Al-Azhar University — public university in Cairo, Egypt
+        the name is one word of its name; 970–, in the era 7000 BC–1921; 88 sitelinks; 6 mentions; next: Q180568 Egyptian Empire; held: Q180568 Egyptian Empire is close behind
+  0.58  Q19923925  work         1890–       Egyptians (6)                                   Egyptians Raising Water from the Nile — painting by John Singer Sargent
+        the name is one word of its name; 1890, in the era; 5 sitelinks; 6 mentions; next: Q27882942 Egyptians 3,000 years ago; held: a one-word name for an item known to 5 sites
+  0.49  Q714056    place        1322–       Magyars (6)                                     Deleni — village in Mureș County, Romania
+        only the start of its name matches; 1322–, in the era 7000 BC–1921; 11 sitelinks; 6 mentions; next: Q1075454 Magyarszék; held: only the start of its name matches; Q1075454 Magyarszék is close behind; a one-word name for an item known to 11 sites
+  0.55  Q355213    person       1629–1667   Medes (6)                                       Gabriel Metsu — Dutch painter (1629-1667)
+        only the start of its name matches; 1629–1667, in the era 7000 BC–1921; 37 sitelinks; 6 mentions; next: Q100837 Medesano; held: only the start of its name matches; Q100837 Medesano is close behind; a one-word name for an item known to 37 sites
+  0.62  Q18937     war          1914–1918   Mesopotamian (6)                                Mesopotamian campaign — 1914 World War I military campaign
+        the name is one word of its name; 1914–1918, in the era 7000 BC–1921; 34 sitelinks; 6 mentions; next: Q3859459 Mesopotamian mythology; held: Q3859459 Mesopotamian mythology is close behind; a one-word name for an item known to 34 sites
+  0.68  Q77        polity       1825–       Oriental (6)                                    Uruguay — sovereign state in South America
+        the name is one word of its name; 1825–, in the era 7000 BC–1921; 325 sitelinks; 6 mentions; next: Q1239 Indian Ocean
+  0.70  Q41642     polity       2500 BC–64 BC Phœnicians (6)                                  Phoenicia — ancient Semitic maritime civilization
+        only the start of its name matches; 2500 BC–64 BC, in the era 7000 BC–1921; 106 sitelinks; 6 mentions; no other candidate; held: only the start of its name matches
+  0.64  Q28037662  work         1653–       Sarmatians (6)                                  Sarmatians at the Tomb of Ovid — painting by Johann Heinrich Schönfeld
+        the name is one word of its name; 1653, in the era; 0 sitelinks; 6 mentions; no other candidate; held: a one-word name for an item known to 0 sites
+  0.71  Q889       polity       1709–       Afghan (5)                                      Afghanistan — country in Central and South Asia
+        only the start of its name matches; 1709–, in the era 7000 BC–1921; 364 sitelinks; 5 mentions; no other candidate; held: only the start of its name matches
+  0.58  Q651497    place                    Ainus (5)                                       Aïn Oussera — human settlement
+        only the start of its name matches; undated; 33 sitelinks; 5 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 33 sites
+  0.61  Q4055407   polity       1864–       Avars (5)                                       Avarsky Okrug — okrug in Caucasus, Russian Empire
+        only the start of its name matches; 1864–, in the era 7000 BC–1921; 5 sitelinks; 5 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 5 sites
+  0.57  Q1015949   place                    Finns (5)                                       Finnsnes — settlement in Senja Municipality, Norway
+        only the start of its name matches; undated; 26 sitelinks; 5 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 26 sites
+  0.71  Q33527     organisation             Iranian (5)                                     Iranian — branch of the Indo-Iranian languages in the Indo-European language family
+        the name is its label; undated; 105 sitelinks; 5 mentions; next: Q9168 Persian; held: Q9168 Persian is close behind
+  0.54  Q42820     place                    Ligurian (5)                                    Ligurian Sea — arm of the Mediterranean Sea
+        the name is one word of its name; undated; 113 sitelinks; 5 mentions; next: Q659312 Ligurian Republic; held: Q659312 Ligurian Republic is close behind
+  0.47  Q821304    person       1863–1941   Alans (4)                                       Alanson Bigelow Houghton — American politician (1863–1941)
+        only the start of its name matches; 1863–1941, in the era 7000 BC–1921; 6 sitelinks; 4 mentions; next: Q921198 Alanson M. Kimball; held: only the start of its name matches; Q921198 Alanson M. Kimball is close behind; a one-word name for an item known to 6 sites
+  0.64  Q1973      place        1871–       British (4)                                     British Columbia — province of Canada
+        the name is one word of its name; 1871–, in the era 7000 BC–1921; 177 sitelinks; 4 mentions; next: Q6373 British Museum; held: Q6373 British Museum is close behind
+  0.60  Q742770    organisation 1895–       Bulgars (4)                                     Bulgarian Tourist Union — Bulgarian independent, voluntary, non-partisan, non-governmental marketi
+        only the start of its name matches; 1895–, in the era 7000 BC–1921; 5 sitelinks; 4 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 5 sites
+  0.57  Q2712206   place                    Flemings (4)                                    Flemingsburg — human settlement in Fleming County, Kentucky, United States of America
+        only the start of its name matches; undated; 38 sitelinks; 4 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 38 sites
+  0.68  Q81788     place        642–        Gizeh (4)                                       Giza — city in Egypt
+        only the start of its name matches; 642–, in the era 7000 BC–1921; 115 sitelinks; 4 mentions; no other candidate; held: only the start of its name matches
+  0.61  Q25287     place        1621–       Goth (4)                                        Gothenburg — second-largest city in Sweden and capital of the Västra Götaland County
+        only the start of its name matches; 1621–, in the era 7000 BC–1921; 161 sitelinks; 4 mentions; next: Q6986 Gotha; held: only the start of its name matches
+  0.63  Q711       polity       1911–       Mongol (4)                                      Mongolia — country in East Asia
+        the name is one word of its name; 1911–, in the era 7000 BC–1921; 323 sitelinks; 4 mentions; next: Q12557 Mongol Empire; held: Q12557 Mongol Empire is close behind
+  0.57  Q628733    place                    Moors (4)                                       Moorslede — municipality in West Flanders, Belgium
+        only the start of its name matches; undated; 32 sitelinks; 4 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 32 sites
+  0.66  Q9301187   place                    Pacific (4)                                     Pacific Rim — lands around the rim of the Pacific Ocean
+        the name is one of its aliases; undated; 61 sitelinks; 4 mentions; next: Q630226 University of the Pacific
+  0.70  Q36        polity       1000–       Pl (4)                                          Poland — country in Central Europe
+        only the start of its name matches; 1000–, in the era 7000 BC–1921; 391 sitelinks; 4 mentions; no other candidate; held: only the start of its name matches
+  0.81  Q787485    place        1833–       Plattsburg (4)                                  Plattsburg — city in Clinton County, Missouri, United States
+        the name is its label; 1833–, in the era 7000 BC–1921; 36 sitelinks; 4 mentions; next: Q998669 Plattsburgh; held: a one-word name for an item known to 36 sites
+  0.56  Q1027274   polity                   Poles (4)                                       Polesí — village in Czechia
+        only the start of its name matches; undated; 25 sitelinks; 4 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 25 sites
+  0.63  Q29468     organisation 1854–       Republican (4)                                  Republican Party — American political party
+        the name is one word of its name; 1854–, in the era 7000 BC–1921; 145 sitelinks; 4 mentions; next: Q7270 republic; held: Q7270 republic is close behind
+  0.61  Q3591895   polity       1003–1861   Savoyard (4)                                    Savoyard state — collective term for States ruled by the Duke of Savoy from 1000 to 1848
+        the name is one word of its name; 1003–1861, in the era 7000 BC–1921; 15 sitelinks; 4 mentions; next: Q21729764 Savoyard with a Marmot; held: a one-word name for an item known to 15 sites
+  0.78  Q49042     place                    Southern States (4)                             Southern United States — cultural region in the southeastern and south-central United States
+        the name is one of its aliases; undated; 80 sitelinks; 4 mentions; no other candidate; held: "South" is a common word of the book
+  0.67  Q17491347  work         1878–       Spaniard (4)                                    Spaniard — painting by Antoine Vollon
+        the name is its label; 1878, in the era; 1 sitelinks; 4 mentions; next: Q7573107 Spaniard's Bay; held: a one-word name for an item known to 1 sites
+  0.64  Q153310    place                    Würm (4)                                        Wurm — tributary of the Rur in Germany and the Netherlands
+        the name is its label; undated; 22 sitelinks; 4 mentions; next: Q258243 Würm; held: Q258243 Würm is close behind; a one-word name for an item known to 22 sites
+  0.52  Q81734     place        1913–       Ægean (3)                                       Macedonia — geographic and administrative region of Greece
+        only the start of its name matches; 1913–, in the era 7000 BC–1921; 85 sitelinks; 3 mentions; next: Q34575 Aegean Sea; held: only the start of its name matches; Q34575 Aegean Sea is close behind
+  0.69  Q1552899   place        293–626     Aquitaine (3)                                   Novempopulania — administrative region
+        the name is one word of its name; 293–626, in the era 7000 BC–1921; 21 sitelinks; 3 mentions; no other candidate; held: a one-word name for an item known to 21 sites
+  0.51  Q47588     place                    Basque (3)                                      Basque Country — cultural and historic land of the Basque people
+        the name is one word of its name; undated; 104 sitelinks; 3 mentions; next: Q43093 Basque Nationalist Party; held: Q43093 Basque Nationalist Party is close behind
+  0.79  Q3011634   person       300–400     Dacian (3)                                      Dacianus — 3rd-century Roman prefect who persecuted Christians, including Caprasius of Agen and Sa
+        the name is one of its aliases; 300–400, in the era 7000 BC–1921; 9 sitelinks; 3 mentions; no other candidate; held: a one-word name for an item known to 9 sites
+  0.68  Q35        polity       800–        Dane (3)                                        Denmark — country in Northern Europe
+        only the start of its name matches; 800–, in the era 7000 BC–1921; 369 sitelinks; 3 mentions; no other candidate; held: only the start of its name matches
+  0.59  Q33311     organisation             Dravidians (3)                                  Dravidian — language family mostly of southern India
+        only the start of its name matches; undated; 109 sitelinks; 3 mentions; no other candidate; held: only the start of its name matches
+  0.60  Q106683343 work         1882–       Englishmen (3)                                  Englishmen in the Alps — painting by Jaroslav Věšín
+        the name is one word of its name; 1882, in the era; 0 sitelinks; 3 mentions; no other candidate; held: a one-word name for an item known to 0 sites
+  0.67  Q95024929  work         1918–       French Canadians (3)                            French Canadians Enter Péronne, 1918 — painting by Louis Weirter
+        the name’s words are in its name; 1918, in the era; 0 sitelinks; 3 mentions; no other candidate
+  0.50  Q105429374 work         1892–       Gaulish (3)                                     Gaulish apple pickers — painting by Émile Bernard
+        the name is one word of its name; 1892, in the era; 1 sitelinks; 3 mentions; next: Q26869783 Gaulish Soldier and His Daughter Captive in Rome; held: a one-word name for an item known to 1 sites
+  0.54  Q19860     organisation             Germanic (3)                                    Indo-European — language family native to western and southern Eurasia— Europe, Iran and India
+        the name is one word of its name; undated; 216 sitelinks; 3 mentions; next: Q21200 Germanic languages; held: Q21200 Germanic languages is close behind
+  0.65  Q16389271  person       1852–1921   Irishman (3)                                    Frederick William Pennefather — Irish-born civil servant in colonial Australia and New Zealand
+        the name is one of its aliases; 1852–1921, in the era 7000 BC–1921; 2 sitelinks; 3 mentions; next: Q119153869 Irishman; held: a one-word name for an item known to 2 sites
+  0.59  Q28        polity       1000–       Magyar (3)                                      Hungary — country in Central Europe
+        only the start of its name matches; 1000–, in the era 7000 BC–1921; 358 sitelinks; 3 mentions; next: Q168082 Hungarian State Railways; held: only the start of its name matches
+  0.64  Q45        polity       1139–       Portuguese (3)                                  Portugal — country in Southwestern Europe
+        the name is one word of its name; 1139–, in the era 7000 BC–1921; 372 sitelinks; 3 mentions; next: Q200464 Portuguese Empire
+  0.65  Q19170352  work         1830–       Spaniards (3)                                   Ispantsy — play by Mikhail Lermontov
+        the name is one of its aliases; 1857, in the era; 2 sitelinks; 3 mentions; next: Q66107741 Spaniards; held: a one-word name for an item known to 2 sites
+  0.65  Q858       polity       1920–       Syrian (3)                                      Syria — country in West Asia
+        the name is one word of its name; 1920–, in the era 7000 BC–1921; 338 sitelinks; 3 mentions; next: Q200441 Antioch
+  0.54  Q35958     place                    Thracian (3)                                    Bosporus Strait — narrow strait in northwestern Turkey
+        the name is one word of its name; undated; 132 sitelinks; 3 mentions; next: Q192860 Gallipoli
+  0.73  Q206084    organisation             Trojan (3)                                      North American T-28 Trojan — 1949 military trainer aircraft family by North American Aviation
+        the name is one of its aliases; undated; 21 sitelinks; 3 mentions; no other candidate; held: a one-word name for an item known to 21 sites
+  0.55  Q12560     polity       1302–1922   Turk (3)                                        Ottoman Empire — empire with the monarchs from the Ottoman dynasty (1299–1922)
+        only the start of its name matches; 1302–1922, in the era 7000 BC–1921; 213 sitelinks; 3 mentions; next: Q38511 Turku; held: only the start of its name matches; Q38511 Turku is close behind
+  0.60  Q19925433  work         1915–       Tyrolese (3)                                    Tyrolese Interior — painting by John Singer Sargent
+        the name is one word of its name; 1915, in the era; 6 sitelinks; 3 mentions; next: Q20540172 Tyrolese Fighting the French in the Mountains; held: a one-word name for an item known to 6 sites
+  0.62  Q179883    place                    Æolian (2)                                      Aeolian Islands — archipelago north of Sicily, Italy
+        the name is one word of its name; undated; 75 sitelinks; 2 mentions; no other candidate
+  0.56  Q132856    polity       1920–1991   Armenian (2)                                    Armenian Soviet Socialist Republic — union republic of the Soviet Union
+        the name is one word of its name; 1920–1991, in the era 7000 BC–1921; 89 sitelinks; 2 mentions; next: Q683724 Armenian Apostolic Church; held: Q683724 Armenian Apostolic Church is close behind
+  0.65  Q41137     polity       2025 BC–609 BC Assyrian (2)                                    Assyrian Empire — major Mesopotamian East Semitic kingdom
+        the name is one word of its name; 2025 BC–609 BC, in the era 7000 BC–1921; 117 sitelinks; 2 mentions; next: Q1267122 Assyrian siege of Jerusalem
+  0.45  Q395367    place                    Athenian (2)                                    Ancient Agora of Athens — major archaeological site of Athens
+        the name is one word of its name; undated; 35 sitelinks; 2 mentions; next: Q2661131 James Stuart; held: Q2661131 James Stuart is close behind; a one-word name for an item known to 35 sites
+  0.60  Q303649    place                    Austrians (2)                                   culture of Austria — pattern of human activity and symbolism associated with Austria and its peopl
+        the name is one word of its name; undated; 28 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 28 sites
+  0.53  Q1172592   place                    Avar (2)                                        Avaray — commune in Loir-et-Cher, France
+        only the start of its name matches; undated; 39 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 39 sites
+  0.71  Q47690     polity       1900 BC–539 BC Babylonian (2)                                  Babylonia — historical country
+        the name is one word of its name; 1900 BC–539 BC, in the era 7000 BC–1921; 100 sitelinks; 2 mentions; no other candidate
+  0.58  Q29933863  work         1912–       Bulgarians (2)                                  Bulgarians overrun the Turkish positions — painting by Jaroslav Věšín
+        the name is one word of its name; 1912, in the era; 0 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 0 sites
+  0.49  Q13590051  polity       411–534     Burgund (2)                                     Kingdom of the Burgundians — kingdom established by the Germanic Burgundians in the Rhineland and 
+        only the start of its name matches; 411–534, in the era 7000 BC–1921; 27 sitelinks; 2 mentions; next: Q1016093 Burgundy wine region; held: only the start of its name matches; a one-word name for an item known to 27 sites
+  0.55  Q157109    polity       1384–1482   Burgundian (2)                                  Burgundian Netherlands — portion of the Low Countries ruled by the Dukes of Burgundy in the period
+        the name is one word of its name; 1384–1482, in the era 7000 BC–1921; 41 sitelinks; 2 mentions; next: Q315342 Burgundian Wars; held: Q315342 Burgundian Wars is close behind
+  0.70  Q204920    polity       1137–1715   Catalan (2)                                     Crown of Aragon — composite monarchy which existed between 1137–1715
+        the name is one word of its name; 1137–1715, in the era 7000 BC–1921; 67 sitelinks; 2 mentions; no other candidate
+  0.60  Q9592      organisation 1–          Catholic (2)                                    Catholic Church — largest Christian Church, made up of 24 autonomous Churches in communion with th
+        the name is one word of its name; 1–, in the era 7000 BC–1921; 207 sitelinks; 2 mentions; next: Q1841 Catholicism; held: Q1841 Catholicism is close behind
+  0.63  Q19593     organisation 1887–       Celt (2)                                        Celtic F.C. — association football club in Glasgow, Scotland
+        only the start of its name matches; 1887–, in the era 7000 BC–1921; 81 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches
+  0.55  Q199728    place        203 BC–42 BC Cisalpine (2)                                   Cisalpine Gaul — Roman province
+        the name is one word of its name; 203 BC–42 BC, in the era 7000 BC–1921; 55 sitelinks; 2 mentions; next: Q516074 Gallo-Italic; held: Q516074 Gallo-Italic is close behind
+  0.43  Q96185075  work         1504–       Cretans (2)                                     Cretans Bringing Gifts of Metal and Jewelry, Tomb of Rekhmire — Facsimile, Rekhmire (TT 100) by Ni
+        the name is one word of its name; 1504, in the era; 0 sitelinks; 2 mentions; next: Q96185077 Cretans Bringing Gifts, Tomb of Rekhmire; held: Q96185077 Cretans Bringing Gifts, Tomb of Rekhmire is close behind; a one-word name for an item known to 0 sites
+  0.59  Q1241026   place                    Danubian (2)                                    Danubian Plain — Plains in Bulgaria
+        the name is one word of its name; undated; 22 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 22 sites
+  0.63  Q17161     polity                   Etruscan (2)                                    Etruscans — ancient civilization on the Appenine Peninsula
+        the name is one word of its name; undated; 100 sitelinks; 2 mentions; no other candidate
+  0.52  Q689055    place                    German-speaking (2)                             German-speaking Switzerland — area of ​​Switzerland with a predominantly German or Swiss German sp
+        the name is one word of its name; undated; 28 sitelinks; 2 mentions; next: Q16577451 German-Speaking Evangelical Church; held: a one-word name for an item known to 28 sites
+  0.64  Q701688    place                    Günz (2)                                        Günz — river in Germany
+        the name is its label; undated; 21 sitelinks; 2 mentions; next: Q489685 Günzburg; held: a one-word name for an item known to 21 sites
+  0.68  Q168082    organisation 1868–       Hungarian (2)                                   Hungarian State Railways — national railway operator in Hungary
+        the name is one word of its name; 1868–, in the era 7000 BC–1921; 31 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 31 sites
+  0.64  Q181854    place        1649–       Lapps (2)                                       Lappeenranta — city in the region of South Karelia in Finland
+        only the start of its name matches; 1649–, in the era 7000 BC–1921; 83 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches
+  0.59  Q49683     polity       1236–1795   Lithuanian (2)                                  Grand Duchy of Lithuania — Eastern European monarchical state that existed from 1236 to 1795
+        the name is one word of its name; 1236–1795, in the era 7000 BC–1921; 80 sitelinks; 2 mentions; next: Q4362 Social Democratic Party of Lithuania
+  0.68  Q1084645   place                    Mas d’Azil (2)                                  Le Mas-d'Azil — commune in Ariège, France
+        the name’s words are in its name; undated; 40 sitelinks; 2 mentions; no other candidate
+  0.78  Q1187804   polity       1681–       Media (2)                                       Media — county seat of Delaware County, Pennsylvania, United States
+        the name is its label; 1681–, in the era 7000 BC–1921; 37 sitelinks; 2 mentions; next: Q374465 Mediaș; held: a one-word name for an item known to 37 sites
+  0.57  Q78994     war          1803–1815   Napoleonic (2)                                  Napoleonic Wars — 1803–1815 wars involving the French Empire
+        the name is one word of its name; 1803–1815, in the era 7000 BC–1921; 102 sitelinks; 2 mentions; next: Q71084 First French Empire; held: Q71084 First French Empire is close behind
+  0.70  Q1916168   place        1879–       Orient (2)                                      Orient — human settlement in Adair County, Iowa, United States of America
+        the name is its label; 1879–, in the era 7000 BC–1921; 36 sitelinks; 2 mentions; next: Q77 Uruguay; held: Q77 Uruguay is close behind; a one-word name for an item known to 36 sites
+  0.66  Q762154    work         1000–       Pictish (2)                                     Pictish Chronicle — kings of the Picts
+        the name is one word of its name; 1000, in the era; 13 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 13 sites
+  0.64  Q101081    place        –1790       Provençals (2)                                  Provence — region and historical province of southeastern France
+        only the start of its name matches; –1790, in the era 7000 BC–1921; 92 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches
+  0.61  Q488157    place        1860–2017   Riss (2)                                        Rissa Municipality — former municipality in Sør-Trøndelag, Norway
+        only the start of its name matches; 1860–2017, in the era 7000 BC–1921; 34 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 34 sites
+  0.54  Q68305     place                    Robenhausen (2)                                 Wetzikon — Swiss municipality and city
+        only the start of its name matches; undated; 54 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches
+  0.66  Q1207      polity       1889–       Rough (2)                                       North Dakota — state of the United States of America
+        only the start of its name matches; 1889–, in the era 7000 BC–1921; 212 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches
+  0.55  Q1393801   polity       1434–1772   Ruthenian (2)                                   Ruthenian Voivodeship — historical region of the Kingdom of Poland
+        the name is one word of its name; 1434–1772, in the era 7000 BC–1921; 23 sitelinks; 2 mentions; next: Q657390 Ruthenian Greek Catholic Church; held: a one-word name for an item known to 23 sites
+  0.67  Q426025    polity       1416–1860   Savoy (2)                                       Duchy of Savoy — state in Western Europe that existed from 1416 to 1848
+        the name is one of its aliases; 1416–1860, in the era 7000 BC–1921; 47 sitelinks; 2 mentions; next: Q14118 Savoy; held: Q14118 Savoy is close behind
+  0.47  Q270222    organisation 1855–       Spartan (2)                                     Michigan State University — public research university in East Lansing, Michigan, United States
+        only the start of its name matches; 1855–, in the era 7000 BC–1921; 50 sitelinks; 2 mentions; next: Q773325 Spartanburg; held: only the start of its name matches; Q773325 Spartanburg is close behind
+  0.74  Q119156418 work         1905–       Swedes (2)                                      Swedes — painting by David Murray (1849–1933), Royal Academy of Arts
+        the name is its label; 1905, in the era; 0 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 0 sites
+  0.64  Q34        polity       900–        Swedish (2)                                     Sweden — country in Northern Europe
+        the name is one word of its name; 900–, in the era 7000 BC–1921; 369 sitelinks; 2 mentions; next: Q105112 Swedish Social Democratic Party
+  0.72  Q101583    place        3200 BC–    Thebes (2)                                      Thebes — ancient Egyptian city
+        the name is its label; 3200 BC–, in the era 7000 BC–1921; 82 sitelinks; 2 mentions; next: Q5760 Thebes; held: Q5760 Thebes is close behind
+  0.48  Q324470    polity       1375–1468   Turcomans (2)                                   Qara Qoyunlu — Persianate Muslim Turkoman monarchy (1374–1468)
+        only the start of its name matches; 1375–1468, in the era 7000 BC–1921; 60 sitelinks; 2 mentions; next: Q555994 Aq Qoyunlu; held: only the start of its name matches; Q555994 Aq Qoyunlu is close behind
+  0.64  Q126936    polity       476–718     Visigothic (2)                                  Visigothic Kingdom — Period of Germanic rule on the Iberian Peninsula (418–720) as a successor sta
+        the name is one word of its name; 476–718, in the era 7000 BC–1921; 68 sitelinks; 2 mentions; next: Q2940142 Kingdom of Toledo
+
+Book-only names: 3, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Cæsar": 'Q1048', // Julius Caesar (in the shelf)
+  "Darius": 'Q44387', // Darius I (in the shelf)
+  "Marius": 'Q177975', // Gaius Marius (in the shelf)
+
+Skipped by the overrides: 44
+  "Nordic" (305) → Q106085 North Germanic: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Mediterranean" (140) → Q4918 Mediterranean Sea: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Nordics" (110) → Q52062 Nordic countries: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Alpine" (92) → Q1286 Alps: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Aryan" (81) → Q19860 Indo-European: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Alpines" (80) → Q452375 ALPS: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Teutonic" (59) → Q48189 Teutonic Order: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Celtic" (40) → Q19593 Celtic F.C.: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Baltic" (30) → Q545 Baltic Sea: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Romans" (29) → Q48203 Epistle to the Romans: a people, an adjective or a namesake: not the pick (read 18 December 2026)
+  "Scandinavian" (20) → Q106085 North Germanic: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "French" (17) → Q30971 French Polynesia: a people, an adjective or a namesake: not the pick (read 18 December 2026)
+  "Slavic" (17) → Q23526 Slavic: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Asiatic" (16) → Q51614 Anatolia: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Negro" (16) → Q132959 sub-Saharan Africa: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Celts" (14) → Q19593 Celtic F.C.: a people, an adjective or a namesake: not the pick (read 18 December 2026)
+  "Goidelic" (14) → Q56433 Goidelic: a people, an adjective or a namesake: not the pick (read 18 December 2026)
+  "Iberian" (11) → Q34030 Kartvelian: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Norman" (11) → Q40347 Norman: a people, an adjective or a namesake: not the pick (read 18 December 2026)
+  "Hallstatt" (9) → Q131633 Hallstatt: a people, an adjective or a namesake: not the pick (read 18 December 2026)
+  "Atlantic" (8) → Q38272 British Isles: a people, an adjective or a namesake: not the pick (read 18 December 2026)
+  "Persian" (8) → Q9168 Persian: a people, an adjective or a namesake: not the pick (read 18 December 2026)
+  "Russian" (8) → Q34266 Russian Empire: an adjective (read 18 December 2026)
+  "Brythonic" (7) → Q156877 Brythonic: a people, an adjective or a namesake: not the pick (read 18 December 2026)
+  "Mongolian" (6) → Q12557 Mongol Empire: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Albanian" (5) → Q8748 Albanian: a people, an adjective or a namesake: not the pick (read 18 December 2026)
+  "Caucasian" (5) → Q9168 Persian: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Indo-European" (5) → Q19860 Indo-European: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Indo-Germanic" (5) → Q19860 Indo-European: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Semitic" (5) → Q34049 Semitic: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Dinaric" (4) → Q189915 Dinaric Alps: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Po" (4) → Q643 Po: the river: once fed, the book was not tagged with it by this name; left to the lake's own names (read 18 December 2026)
+  "Finnic" (3) → Q33328 Finnic: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Galatians" (3) → Q128620 Epistle to the Galatians: a people, an adjective or a namesake: not the pick (read 18 December 2026)
+  "German Emperor" (3) → Q2677 Wilhelm II: a people, an adjective or a namesake: not the pick (read 18 December 2026)
+  "Kelts" (3) → Q102317 Kielce: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Sarmatian" (3) → Q545 Baltic Sea: a racial category of the book's (BI-32: such categories are linked to no people, state or item)
+  "Spartans" (3) → Q270222 Michigan State University: a people, an adjective or a namesake: not the pick (read 18 December 2026)
+  "Turkish" (3) → Q12560 Ottoman Empire: a people, an adjective or a namesake: not the pick (read 18 December 2026)
+  "Anatolia" (2) → Q51614 Anatolia: a people, an adjective or a namesake: not the pick (read 18 December 2026)
+  "Arabic" (2) → Q1828555 Arabic script: a people, an adjective or a namesake: not the pick (read 18 December 2026)
+  "Cimbri" (2) → Q1693 North Sea: a people, an adjective or a namesake: not the pick (read 18 December 2026)
+  "In Asia" (2) → Q51614 Anatolia: a people, an adjective or a namesake: not the pick (read 18 December 2026)
+  "None" (2) → Q9512 None: a people, an adjective or a namesake: not the pick (read 18 December 2026)
+
+Unresolved: 224
+  "Neolithic" (55): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p27: In the [Neolithic] and Bronze periods domesticated animals and …
+  "Paleolithic" (33): no candidate fits: Q458858 Lake Inkwil / Neolithic and Bronze Age lakeside settlement (undated and little known (11 sitelinks): a namesake); Q43178088 Paleolithic Archaeological Site of Gándaras de Budiño (first dated 1997, after 1921)
+        c00-p26: …, no matter how abundant the game and in the [Paleolithic] period man probably existed only in speciall…
+  "Irish" (23): no candidate fits: Q27 Ireland (first dated 1937, after 1921); Q129821 Oireachtas (first dated 1937, after 1921)
+        c101-p21: …ry the New England manufacturer imported the [Irish] and French Canadians and the resultant fall …
+  "Gauls" (22): no candidate fits: Q15056276 Gaulsbach (undated and little known (4 sitelinks): a namesake); Q1290014 Gaulskopf (undated and little known (3 sitelinks): a namesake); Q1450058 Gaulskopf (undated and little known (2 sitelinks): a namesake)
+        c105-p28: …sents the Iberians before the arrival of the [Gauls] than did the Spaniard of five hundred years …
+  "Persians" (19): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-p19: …l the Berbers and Egyptians, as well as many [Persians] and Hindus.
+  "Greeks" (17): no candidate fits: Q141446915 Greeks (undated and little known (1 sitelinks): a namesake)
+        c105-p23: Many of the modern [Greeks] are also Alpines; in fact, are little more t…
+  "Mediterraneans" (17): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-p20: …al Celts left their speech on the tongues of [Mediterraneans] in Wales and of Alpines in Brittany must not…
+  "Cymric" (16): no candidate is a person, place, polity, battle, war, organisation or work
+        c206-p19: …ed and absorbed them over large areas. These [Cymric] invasions occurred about 300–100 B. C. and w…
+  "Anaryan" (15): Wikidata has no item of that name
+        c204-p17: …anian. The Ligurian language, also seemingly [Anaryan], if ever closely deciphered may throw some l…
+  "Belgæ" (14): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-v13: …               │  Canadians,       │  Cymry, [Belgæ],   │ │                        │  Australians…
+  "Cro-Magnons" (14): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p11: …ted by a new and far higher race, the famous [Cro-Magnons].
+  "Goths" (14): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-p25: …st Teutonic tribe and closely related to the [Goths]. Both Alans and Goths very early in the Chri…
+  "Sacæ" (14): no candidate fits: Q123566422 Sacae (undated and little known (0 sitelinks): a namesake)
+        c203-v13: …Homo sapiens nordicus,  │All Norse, Swedes, │[Sacæ], Massagetæ,  │ │  Homo sapiens europeus,│  D…
+  "Saxons" (14): no candidate is a person, place, polity, battle, war, organisation or work
+        c106-p01: …ase of eastern England when conquered by the [Saxons] or adoption of the language of the victors b…
+  "Upper Paleolithic" (13): no candidate fits: Q29522478 Upper Paleolithic open field station Stumpen (undated and little known (0 sitelinks): a namesake)
+        c201-p08: …ul achievements of the hunter-artists of the [Upper Paleolithic].
+  "Achæans" (12): no candidate fits: Q59107435 ACHAEANS AND HITTITES. By G. L. Huxley. Oxford, 1960. pp. 54. 5s (dated 1961, after 1921)
+        c203-v13: …Teutonic, Germanic,   │  Germans, many    │  [Achæans],        │ │  Dolicho-lepto,        │  French…
+  "Bronze Age" (12): no candidate fits: Q102079278 Bronze Age Pervert (first dated 1980, after 1921); Q24661543 Bronze Age Bowl Barrow (undated and little known (1 sitelinks): a namesake); Q140474188 Bronze Age worlds: a social prehistory of Britain and Ireland (dated 2024, after 1921)
+        c203-p08: …he entire Upper Neolithic and the succeeding [Bronze Age]. Pile villages end in Switzerland with the f…
+  "Cro-Magnon" (11): no candidate fits: Q121091249 Cro-Magnon Films (undated and little known (0 sitelinks): a namesake)
+        c102-p08: …read over Europe 40,000 years ago, or of the [Cro-Magnon] type, the predominant race 16,000 years ago.…
+  "Cymry" (11): no candidate fits: Q56183686 Cymry nodedig: Llythyrau (undated and little known (0 sitelinks): a namesake); Q77002085 Cymry enwog y ddeunawfed ganrif (undated and little known (0 sitelinks): a namesake); Q18535536 Cymry Man U (dated 2011, after 1921)
+        c203-v13: …                      │  Canadians,       │  [Cymry], Belgæ,   │ │                        │  Aust…
+  "Germans" (11): no candidate fits: Q2429732 Germansweek (undated and little known (11 sitelinks): a namesake); Q779169 Germans Abroad (undated and little known (3 sitelinks): a namesake); Q265891 Germansen River (undated and little known (5 sitelinks): a namesake)
+        c105-p28: …this subject to point out that, as a whole, “[Germans],” “French,” and “English,” as certain popula…
+  "Celtic-speaking" (10): Wikidata has no item of that name
+        c203-p38: …rdic Cymry, who constituted the last wave of [Celtic-speaking] invaders into western Europe, while the earl…
+  "Cimmerians" (10): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-v13: …Baltic, Indo-Germanic,│  many Finlanders, │  [Cimmerians],     │ │  Indo-European,        │  many Russ…
+  "Furfooz-Grenelle" (9): Wikidata has no item of that name
+        c202-p39: …of contrasted races. The descendants of this [Furfooz-Grenelle] race and of the succeeding waves of invaders…
+  "Magdalenian" (9): no candidate fits: Q26991421 Magdalenian Girl (undated and little known (3 sitelinks): a namesake)
+        c202-p03: … subdivisions of the Aurignacian, Solutrean, [Magdalenian] and Azilian. During the entire Upper Paleoli…
+  "Phrygians" (9): no candidate fits: Q113157517 Phrygians (undated and little known (2 sitelinks): a namesake)
+        c203-v13: …Scandinavian,         │  Poles, North     │  [Phrygians],      │ │  Teutonic, Germanic,   │  Germans,…
+  "Rumanians" (9): Wikidata has no item of that name
+        c105-p23: …Greek medium the Russians, the Serbians, the [Rumanians] and the Bulgarians received their Christiani…
+  "Armenians" (8): no candidate fits: Q536018 sport in Armenia (undated and little known (16 sitelinks): a namesake)
+        c105-p08: …es of Schleswig to escape Germanization. The [Armenians], too, have resisted stoutly the pressure of …
+  "Aurignacian" (8): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p03: …olithic and includes the subdivisions of the [Aurignacian], Solutrean, Magdalenian and Azilian. During …
+  "Azilian" (8): no candidate fits: Q20860368 Azilian (first dated 1989, after 1921)
+        c202-p03: … the Aurignacian, Solutrean, Magdalenian and [Azilian]. During the entire Upper Paleolithic, except…
+  "Italians" (8): no candidate fits: Q19887567 Italians (undated and little known (0 sitelinks): a namesake)
+        c105-p28: … Franks or Anglo-Saxons, than are the living [Italians] or Greeks to be regarded as the offspring of…
+  "Lombards" (8): no candidate fits: Q2599318 Lombardsijde (undated and little known (8 sitelinks): a namesake)
+        c203-v13: …               │  Africanders.     │  Goths, [Lombards],│ │                        │                …
+  "Neanderthals" (8): no candidate fits: Q28419538 Neanderthals (dated 1987, after 1921); Q6984283 Neanderthals, Bandits and Farmers (dated 1998, after 1921)
+        c202-p10: …pe to the end of the Middle Paleolithic. The [Neanderthals] flourished throughout the entire duration of…
+  "Sanskrit" (8): no candidate fits: Q100406417 Sanskriti Sharma (undated and little known (0 sitelinks): a namesake); Q109426983 Sanskriti Goyal (first dated 2002, after 1921)
+        c206-p17: …our first dim vision of the Sacæ introducing [Sanskrit] into India, the Cimmerians pouring through t…
+  "Dorian" (7): no candidate fits: Q1244995 Dorian Harewood (first dated 1950, after 1921); Q465417 Dorian Gray (first dated 1928, after 1921); Q124741346 Dorian (undated and little known (0 sitelinks): a namesake)
+        c201-p08: … preceded by similar dark ages caused by the [Dorian] invasions, that had overthrown the Homeric-M…
+  "La Tène" (7): no candidate fits: Q176775 La Tène (undated and little known (13 sitelinks): a namesake); Q70262 La Tène (first dated 2009, after 1921); Q12893034 La Tenería (undated and little known (1 sitelinks): a namesake)
+        c203-p38: The spread of this [La Tène] culture is associated with the Nordic Cymry,…
+  "Oscans" (7): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-v13: …                      │  most Irish,      │  [Oscans], Gauls,  │ │                        │  Nativ…
+  "Scotch" (7): no candidate fits: Q1086381 Christophe Arleston (first dated 1963, after 1921); Q22549643 Scotch River (undated and little known (1 sitelinks): a namesake)
+        c00-p12: …ative Americans, descendants of the English, [Scotch] and north of Ireland men who founded the Sta…
+  "Umbrians" (7): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-v13: …                      │  English, Scotch, │  [Umbrians],       │ │                        │  most Ir…
+  "Visigoths" (7): no candidate is a person, place, polity, battle, war, organisation or work
+        c205-p24: … characters of the Nordic Vandals, Suevi and [Visigoths]. A certain amount of Nordic blood still pers…
+  "Wends" (7): no candidate fits: Q1640014 Wendsee (undated and little known (8 sitelinks): a namesake); Q1432672 Wendschotter und Vorsfelder Drömling (first dated 1988, after 1921)
+        c106-p10: …atum which represents the descendants of the [Wends], who first appear about the commencement of …
+  "Armenoid" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-v13: …ermans,   │  Furfooz-Grenelle│ │  Lappanoid, [Armenoid].  │  North Italians,  │  race, Swiss Lake│ │…
+  "Azilian Period" (6): Wikidata has no item of that name
+        c201-p08: …earlier, some twelve thousand years ago, the [Azilian Period] of poverty and retrogression succeeded the w…
+  "Basques" (6): no candidate fits: Q3593263 Île aux Basques (undated and little known (6 sitelinks): a namesake); Q3323342 Basques Memorial (first dated 1928, after 1921)
+        c203-v13: …es, Medes,│ │  Celto-Slav or Kelts of│  some [Basques],    │  Khosars,        │ │  the French, Sarm…
+  "Berbers" (6): no candidate fits: Q818784 Berbersbach (undated and little known (2 sitelinks): a namesake); Q32481021 Berbersbach (undated and little known (1 sitelinks): a namesake)
+        c105-p19: …l Europe and we must regard as Celts all the [Berbers] and Egyptians, as well as many Persians and …
+  "Burgundians" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c106-p03: … in Gaul the Teutonic tongues of the Franks, [Burgundians] and Northmen could not displace the language…
+  "Caspian-Aral Sea" (6): Wikidata has no item of that name
+        c206-p11: …ern Russia between the White Sea and the old [Caspian-Aral Sea].
+  "Europeans" (6): no candidate fits: Q1276239 Europeans United for Democracy (first dated 2005, after 1921); Q110723730 Europeans Throughout The World (first dated 1984, after 1921)
+        c102-p03: …ome have left their blood behind them in the [Europeans] of to-day.
+  "Gothic" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c205-p23: …man. Latin mixed with some small elements of [Gothic] construction and Arabic vocabulary forms to-…
+  "Italian" (6): no candidate fits: Q38 Italy (first dated 1946, after 1921); Q214195 Italian National Institute of Statistics (first dated 1926, after 1921)
+        c102-p11: …reciably longer; and that a long skull south [Italian], breeding freely, would have precisely the s…
+  "Massagetæ" (6): no candidate fits: Q11940641 Massagetae Country (undated and little known (1 sitelinks): a namesake)
+        c203-v13: …apiens nordicus,  │All Norse, Swedes, │Sacæ, [Massagetæ],  │ │  Homo sapiens europeus,│  Danes, Letts…
+  "Middle Paleolithic" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p03: …he Pre-Chellean, Chellean and Acheulean; the [Middle Paleolithic] covers the whole of the last glaciation and …
+  "Pre-Aryan" (6): Wikidata has no item of that name
+        c208-p48: …ill spoken in North Africa. No trace of this [Pre-Aryan] syntax is found in English.
+  "Suevi" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c205-p24: …s physical characters of the Nordic Vandals, [Suevi] and Visigoths. A certain amount of Nordic bl…
+  "Finlanders" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-p08: …tened by a lower culture are afforded by the [Finlanders], who are trying to escape the dire fate of t…
+  "Maglemose" (5): no candidate fits: Q108070909 Maglemosen (first dated 1986, after 1921)
+        c202-p41: …ong the shores of the Baltic. It is known as [Maglemose] from its type locality in Denmark. It is bel…
+  "Mongoloid" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c204-p25: …more especially in the east and south, where [Mongoloid] tribes such as the Mordvins, Bashkirs and Ka…
+  "Mongoloids" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-p60: …he Negroes and Negroids, and the Mongols and [Mongoloids].
+  "Negroids" (5): Wikidata has no item of that name
+        c102-p60: … can be roughly divided into the Negroes and [Negroids], and the Mongols and Mongoloids.
+  "Nordicized" (5): Wikidata has no item of that name
+        c103-p22: …diately surrounding, have been so thoroughly [Nordicized] and so saturated with the culture of the adj…
+  "Pre-Chellean" (5): Wikidata has no item of that name
+        c202-p03: …erglacial stage with the subdivisions of the [Pre-Chellean], Chellean and Acheulean; the Middle Paleolit…
+  "Pre-Nordic" (5): Wikidata has no item of that name
+        c105-p19: …quite unconscious that he is the residuum of [Pre-Nordic] races of immense antiquity. If the Celts are…
+  "Proto-Aryan" (5): Wikidata has no item of that name
+        c105-p12: …g the Nordic origin and dissemination of the [Proto-Aryan] language, then in Asia and elsewhere existin…
+  "Round Barrows" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-v13: …                      │  many Poles, most │  [Round Barrows].  │ │                        │  Russians, Se…
+  "Teutonic Nordics" (5): Wikidata has no item of that name
+        c206-p17: …s in Germany which lay south and west of the [Teutonic Nordics]. These Teutons at this early date were confi…
+  "Walloons" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-v13: …        │ │Homo sapiens alpinus    │Bretons, [Walloons], │Sumerians,        │ │  (Eurasiatic),      …
+  "Welsh" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c205-p44: …ily represented among the living English and [Welsh]. This type called the Beaker Maker or Borreb…
+  "Acheulean" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p03: …bdivisions of the Pre-Chellean, Chellean and [Acheulean]; the Middle Paleolithic covers the whole of …
+  "Amerinds" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-p30: … index is of little value in classifying the [Amerinds]. No satisfactory explanation of the variabil…
+  "Aryan-speaking" (4): Wikidata has no item of that name
+        c209-p10: In India the blood of these [Aryan-speaking] invaders has been absorbed by the dark Hindu…
+  "Bronze Period" (4): Wikidata has no item of that name
+        c203-p05: … use long after metallurgy developed. In the [Bronze Period] metal armor and weapons were for ages of the…
+  "Celtic-speaking Nordics" (4): Wikidata has no item of that name
+        c204-p15: …. Beginning with the first appearance of the [Celtic-speaking Nordics] in western Europe, the Alpine race has been …
+  "Chellean" (4): no candidate fits: Q116887551 Chellean (undated and little known (0 sitelinks): a namesake)
+        c202-p03: …e with the subdivisions of the Pre-Chellean, [Chellean] and Acheulean; the Middle Paleolithic covers…
+  "Dorians" (4): no candidate fits: Q25757154 Dorian Finney-Smith (first dated 1993, after 1921); Q27119798 Dorian Godon (first dated 1996, after 1921)
+        c203-v13: …Dolicho-lepto,        │  French, Dutch,   │  [Dorians],        │ │  Reihengraber, Finnic. │  Flemin…
+  "Esquimaux" (4): no candidate fits: Q2841841 Groswater Bay (undated and little known (2 sitelinks): a namesake); Q77982930 Esquimaux Idiom (first dated 1946, after 1921)
+        c202-p20: …o-day only among the very highly specialized [Esquimaux] and one or two other unimportant groups.
+  "Esthonians" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c212-p04: … are spoken to-day by the Finlanders and the [Esthonians].
+  "Eurasiatic" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c201-p10: …edly Asia. Europe is only a peninsula of the [Eurasiatic] continent and although the extent of its lan…
+  "Jew" (4): no candidate fits: Q229018 Jewel (first dated 1974, after 1921)
+        c102-p11: …mmission gravely declared that a round skull [Jew] on his way across the Atlantic might and did…
+  "Lombardy" (4): no candidate fits: Q1210 Lombardy (first dated 1948, after 1921); Q25617977 Lombardy (undated and little known (5 sitelinks): a namesake); Q6669398 Lombardy (undated and little known (2 sitelinks): a namesake)
+        c102-p36: …artly of Nordic extraction, such as those of [Lombardy], upon admixture with darker races lose their…
+  "Lower Paleolithic" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p03: …naturally into three great subdivisions. The [Lower Paleolithic] includes the whole of the last interglacial …
+  "Melting Pot" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p36: … importance of race and to the folly of the “[Melting Pot]” theory, even at the expense of bitter contr…
+  "Neanderthaloids" (4): Wikidata has no item of that name
+        c202-p10: The [Neanderthaloids] occupied the European stage exclusively, wit…
+  "Negroid" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-p61: … chief home of this race, though remnants of [Negroid] aborigines are found throughout south Asia f…
+  "Nordic Achæans" (4): Wikidata has no item of that name
+        c205-p29: …ing a Non-Aryan tongue were conquered by the [Nordic Achæans], who entered from the northeast according to…
+  "Nordic Sacæ" (4): Wikidata has no item of that name
+        c208-v13: …            │ │   │           │             │[Nordic Sacæ] │ │   │           │             │  introduce…
+  "Nordic Teutons" (4): Wikidata has no item of that name
+        c207-p03: …lapsed utterly under the impact of hordes of [Nordic Teutons] at a much earlier date. In the fourth and fi…
+  "Northmen" (4): no candidate fits: Q140935224 Northmen (undated and little known (0 sitelinks): a namesake); Q22974956 Northmen (first dated 2011, after 1921)
+        c106-p03: …tonic tongues of the Franks, Burgundians and [Northmen] could not displace the language of Rome.
+  "Pelasgian" (4): no candidate fits: Q4789708 Pelasgian Argos (undated and little known (4 sitelinks): a namesake)
+        c205-p34: … Peloponnesus and the survivors of the early [Pelasgian] population remained in Messenia serving as h…
+  "Pelasgians" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-v13: …(Eurafrican), Iberian,│  Spaniards, some  │  [Pelasgians],     │ │  Ligurian,             │  Basques, …
+  "Piltdown Man" (4): no candidate fits: Q59177297 Piltdown Man: The Secret Life of Charles Dawson and the World's Greatest Archaeological Hoax. By Miles Russell. 250mm. Pp 288, 105 b&w ills. Stroud: Tempus, 2003. ISBN 0752425722. £14.99 (pbk) (dated 2005, after 1921)
+        c202-p06: …ed to the same individual, who was named the [Piltdown Man]. Owing to the extraordinary thickness of the…
+  "Plebs" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c205-p19: …cracy in Rome with some Alpine elements. The [Plebs], on the other hand, was largely Mediterranea…
+  "Proto-Mediterranean" (4): Wikidata has no item of that name
+        c203-v42: …                    │ │                      [Proto-Mediterranean] race                       │ │              …
+  "Proto-Nordic" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-p22: …um of Nordic type—which may be considered as [Proto-Nordic]. The objection which is made to the identifi…
+  "Reihengraber" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-v13: … │  French, Dutch,   │  Dorians,        │ │  [Reihengraber], Finnic. │  Flemings,        │  Thracians,  …
+  "Robenhausian" (4): Wikidata has no item of that name
+        c203-p07: …eriod typical of the Neolithic, known as the [Robenhausian] or Age of the Swiss Lake Dwellers, which rea…
+  "Russians" (4): no candidate fits: Q19216930 Russians (first dated 1923, after 1921)
+        c105-p23: …nean world and through this Greek medium the [Russians], the Serbians, the Rumanians and the Bulgari…
+  "Slavic-speaking" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-p22: …l type and language. It is true that in most [Slavic-speaking] countries the predominant race is clearly Al…
+  "Solutrean" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p03: …ncludes the subdivisions of the Aurignacian, [Solutrean], Magdalenian and Azilian. During the entire …
+  "Albanians" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c205-p15: … been replaced by the South Slavs and by the [Albanians], the latter a mixture of the ancient Illyria…
+  "Alpine Slavs" (3): Wikidata has no item of that name
+        c203-p18: …y A. D., were the centre of radiation of the [Alpine Slavs], it is very possible that during the Neolith…
+  "Anglian" (3): no candidate fits: Q1813957 Anglian Combination (first dated 1964, after 1921); Q94532267 Anglian Settlement at 46–54 Fishergate (dated 1996, after 1921)
+        c103-p11: …ally Nordic, for the most part pure Saxon or [Anglian], and the whole mountain population show some…
+  "Anglo-Saxons" (3): no candidate fits: Q133540293 Anglo-Saxons, Onward! A Romance of the Future (undated and little known (0 sitelinks): a namesake); Q60024856 Anglo-Saxons in a Frankish World 690-900. By James. T.Palmer. Turnhout: Brepols. 2009. x + 324 pp. €70. ISBN 978 2 503 51911 1 (dated 2012, after 1921)
+        c105-p20: …g more than that Celtic speech antedates the [Anglo-Saxons] in England and the Romans in France. We must…
+  "Arvernian" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-v13: …,│  Savoyards, Swiss,│  Sarmatians,     │ │  [Arvernian], Auvergnat, │  Tyrolese, most   │  Wends, So…
+  "Atlanto-Mediterranean" (3): Wikidata has no item of that name
+        c203-v13: … │  Basques,         │  Etruscans,      │ │  [Atlanto-Mediterranean].│  Provençals, South│  Ligurians,      │ │  …
+  "Australoids" (3): Wikidata has no item of that name
+        c102-p61: … the very distinct black Melanesians and the [Australoids] lie farther to the east and south.
+  "Auvergnat" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-v13: …ds, Swiss,│  Sarmatians,     │ │  Arvernian, [Auvergnat], │  Tyrolese, most   │  Wends, Sorbs.   │ │ …
+  "Brünn Předmost" (3): Wikidata has no item of that name
+        c203-v13: …   │                   │                  │ │[Brünn Předmost].         │                   │              …
+  "Campignian" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-p03: …period more or less transitory, known as the [Campignian], now appears to bridge over this gap. This i…
+  "Celticized" (3): Wikidata has no item of that name
+        c206-p18: …lpines of central Europe had been thoroughly [Celticized]. These tribes pushed eastward into southern …
+  "Celto-Slav" (3): Wikidata has no item of that name
+        c203-v13: … │  Central French,  │  Hittites, Medes,│ │  [Celto-Slav] or Kelts of│  some Basques,    │  Khosars,  …
+  "Dolicho-lepto" (3): Wikidata has no item of that name
+        c203-v13: … │  Germans, many    │  Achæans,        │ │  [Dolicho-lepto],        │  French, Dutch,   │  Dorians,     …
+  "Emperors" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c204-p21: …in the tenth century, the Saxons under their [Emperors], especially Henry the Fowler, turned their a…
+  "Eurafrican" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-v13: …│  Portuguese,      │  Babylonians,    │ │  ([Eurafrican]), Iberian,│  Spaniards, some  │  Pelasgians,…
+  "EUROPEAN RACES" (3): Wikidata has no item of that name
+        c203-v13: …──────────────────┬──────────────────┐ │     [EUROPEAN RACES]     │  MODERN PEOPLES   │ ANCIENT PEOPLES  │…
+  "Euskarian" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c204-p17: The Anaryan Basque or [Euskarian] language may be a derivative of the original…
+  "Frenchmen" (3): no candidate fits: Q122551250 Frenchmens Estates (undated and little known (0 sitelinks): a namesake)
+        c107-p13: …chaic Norman of the time of Louis XIV. These [Frenchmen] were granted freedom of language and religio…
+  "Heidelberg Man" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p08: … of the Piltdown type and for that matter of [Heidelberg Man] may, however, raise either or both of them t…
+  "Iberians" (3): no candidate fits: Q7162990 Peninsular Spanish (undated and little known (13 sitelinks): a namesake)
+        c105-p28: …paniard probably more closely represents the [Iberians] before the arrival of the Gauls than did the…
+  "Lappanoid" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-v13: … │  South Germans,   │  Furfooz-Grenelle│ │  [Lappanoid], Armenoid.  │  North Italians,  │  race, Swi…
+  "Latinized" (3): Wikidata has no item of that name
+        c208-p21: …ized thoroughly by the Gauls, just as it was [Latinized] as completely at a later date by the Romans.
+  "Low German" (3): no candidate fits: Q118243572 Low German languages (undated and little known (8 sitelinks): a namesake)
+        c208-p03: The countries speaking [Low German] dialects are almost purely Nordic but the po…
+  "Nordic Gauls" (3): Wikidata has no item of that name
+        c203-p38: …aders into western Europe, while the earlier [Nordic Gauls] and Goidels had arrived in Gaul and Britain …
+  "Nordic Persians" (3): Wikidata has no item of that name
+        c209-p09: …tion of empire followed the incursion of the [Nordic Persians] into the land of the round skulled Medes and…
+  "Nordic Umbrians" (3): Wikidata has no item of that name
+        c205-p26: …north of the Apennines. About 1100 B. C. the [Nordic Umbrians] and Oscans swept over the Alps from the nort…
+  "Nordic Vandals" (3): Wikidata has no item of that name
+        c205-p24: …tion the vigorous physical characters of the [Nordic Vandals], Suevi and Visigoths. A certain amount of No…
+  "Old Stone Age" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p02: The Paleolithic Period or [Old Stone Age] lasted from the somewhat indefinite terminat…
+  "Ossetes" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-p25: …ecreasing minority of blond traits among the [Ossetes], a tribe whose Aryan speech is related to th…
+  "Paleolithic Period" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p02: The [Paleolithic Period] or Old Stone Age lasted from the somewhat in…
+  "Proto-Alpines" (3): Wikidata has no item of that name
+        c203-v13: …Furfooz-Grenelle.       │                   │[Proto-Alpines].    │ │                        │            …
+  "Romanized" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c213-p10: …edit the survival of a frontier community of [Romanized] natives situated not only in the path of the…
+  "Scandinavian Nordics" (3): Wikidata has no item of that name
+        c205-p21: …of the Mediterraneans into the domain of the [Scandinavian Nordics]. These huge stone structures were chiefly se…
+  "Scandinavians" (3): no candidate fits: Q116814597 Scandinavians in Chicago (undated and little known (1 sitelinks): a namesake)
+        c105-p16: … English, Flemings, Dutch, North Germans and [Scandinavians], are descendants of the Nordic race while th…
+  "Scythians" (3): no candidate fits: Q135906279 Scythians in Donbass (undated and little known (1 sitelinks): a namesake)
+        c203-v13: …Homo sapiens europeus,│  Danes, Letts,    │  [Scythians],      │ │  Baltic, Indo-Germanic,│  many Fin…
+  "Slavic-speaking Alpines" (3): Wikidata has no item of that name
+        c204-p24: The centre of radiation of all these [Slavic-speaking Alpines] was located in the Carpathians, especially t…
+  "Tatar" (3): no candidate fits: Q4829583 Tatar (undated and little known (9 sitelinks): a namesake); Q6068836 Tatar (undated and little known (7 sitelinks): a namesake); Q6567012 Tatar (undated and little known (6 sitelinks): a namesake)
+        c204-p14: …urope are remnants of the later invasions of [Tatar] hordes which, beginning with Attila in the f…
+  "Terramara" (3): no candidate fits: Q55385727 Terramara's archaeological park and museum of Montale (undated and little known (3 sitelinks): a namesake); Q124760485 Q124760485 (undated and little known (1 sitelinks): a namesake); Q18420566 Q18420566 (undated and little known (1 sitelinks): a namesake)
+        c203-p10: …is period. The earliest human remains in the [Terramara] deposits are long skulled, but round skulls …
+  "Ugrian" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c213-p03: The Anaryan languages in eastern Russia are [Ugrian], a form of speech which extends far into Asi…
+  "Umbrian" (3): no candidate fits: Q508200 Umbria-Marche Apennines (undated and little known (6 sitelinks): a namesake)
+        c203-p34: … Celtic and related dialects in the West, of [Umbrian] in Italy and of Thracian in the Balkans. The…
+  "Varangians" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-v13: …                      │                   │  [Varangians].     │ │                        │           …
+  "Venethi" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c204-p20: …n the fourth century these Wends were called [Venethi], Antes and Sclaveni, and were described as s…
+  "Wu-suns" (3): Wikidata has no item of that name
+        c208-v13: …rdic      │ │   │           │             │  [Wu-Suns] in│ │   │           │             │  Chinese…
+  "Zendic" (3): Wikidata has no item of that name
+        c214-p05: …d Persians, the Avesta, which was written in [Zendic], also an Iranian language, does not go back …
+  "Afghans" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-v13: …               │ │                        │  [Afghans].         │                  │ │             …
+  "Alpine Wends" (2): Wikidata has no item of that name
+        c106-p11: … and other districts in eastern Germany, are [Alpine Wends] or true Nordics. The truth is that the domin…
+  "Americans of Colonial" (2): Wikidata has no item of that name
+        c104-p14: …ting in order to preserve the race of native [Americans of Colonial] descent.
+  "Anaryan Basque" (2): Wikidata has no item of that name
+        c204-p17: The [Anaryan Basque] or Euskarian language may be a derivative of…
+  "Armenoids" (2): Wikidata has no item of that name
+        c102-p21: … Minor to the Hindu Kush and the Pamirs. The [Armenoids] constitute an Alpine subdivision and may pos…
+  "Aryan-speaking Nordics" (2): Wikidata has no item of that name
+        c206-p17: The earliest recorded appearance of [Aryan-speaking Nordics] is our first dim vision of the Sacæ introduc…
+  "Aryanization" (2): no candidate fits: Q47038324 "Arisierung" in Leipzig. Annäherung an ein lange verdrängtes Kapitel der Stadtgeschichte der Jahre 1933 bis 1945 (dated 2007, after 1921)
+        c210-p06: …olia. The expansions of the Persians and the [Aryanization] of their empire and the conquests of the Nor…
+  "Asiatics" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c205-p39: …nian blood was impaired by intermixture with [Asiatics], they, too, vanished and even the royal Mace…
+  "Australians" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c107-p09: …of the Pacific. The bitter opposition of the [Australians] and Californians to the admission of Chinese…
+  "Azilian-Tardenoisian" (2): Wikidata has no item of that name
+        c202-p42: …the appearance of the Mediterranean race the [Azilian-Tardenoisian] draws to its close and with it the entire Pa…
+  "Babylonians" (2): no candidate fits: Q59225006 Babylonians. H. W. F. Saggs. 2000. The University of California Press, Berkeley. 192 pp., $24.95 (paper), ISBN 0-520-20222-8 (dated 2001, after 1921)
+        c203-v13: …mediterraneus         │  Portuguese,      │  [Babylonians],    │ │  (Eurafrican), Iberian,│  Spaniards,…
+  "Beaker Maker" (2): Wikidata has no item of that name
+        c204-p10: … marked intellectual capacity, known as the “[Beaker Maker]” type. They are probably descended from the …
+  "Beaker Makers" (2): Wikidata has no item of that name
+        c204-p10: …tered England on the east and northeast. The [Beaker Makers] appear at the very end of the Neolithic and,…
+  "Brünn-Předmost" (2): Wikidata has no item of that name
+        c202-p29: …s shared Europe with a new race known as the [Brünn-Předmost], found in central Europe. This race is chara…
+  "Cantabrian Alps" (2): Wikidata has no item of that name
+        c204-p16: …spent force but they still persist along the [Cantabrian Alps] as well as among the French Basques on the n…
+  "Celtic-speaking Nordic" (2): Wikidata has no item of that name
+        c206-p27: …es poured down from the Baltic coasts, their [Celtic-speaking Nordic] predecessors were already much mixed with th…
+  "Chinese Turkestan" (2): no candidate fits: Q34800 Xinjiang (first dated 1955, after 1921); Q121841103 Chinese Turkestan (undated and little known (5 sitelinks): a namesake)
+        c214-p19: … into contact about 200 B. C. in what is now [Chinese Turkestan]. Other Nordic tribes are recorded in this re…
+  "Cymric Belgæ" (2): Wikidata has no item of that name
+        c208-v13: …        │First Goidels in  │              │  [Cymric Belgæ] │ │10.│600–400    │  Ireland, 600.   │      …
+  "Dark Ages" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c201-p08: …the overthrow of ancient civilization in the [Dark Ages] as the greatest catastrophe of mankind, but …
+  "Early Nordic" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c208-v13: …  │           │  France.    │               │[Early Nordic] invasions. │ │ 4.│1800–1600  │  Later, same│…
+  "Eastern Empire" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c206-p25: …anube, ravaged the European provinces of the [Eastern Empire], conquered Italy and founded there a great b…
+  "Eneolithic" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-v42: …                   3000–2000 B. C.      │ │  [ENEOLITHIC]                                             …
+  "Eoanthropus" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p06: …he simian character of the jaw, a new genus, [Eoanthropus], the “dawn man,” was created and assigned to…
+  "Firbolgs" (2): Wikidata has no item of that name
+        c202-p15: … of their blood in living populations, these [Firbolgs] are derived from some very ancient and primi…
+  "First Aryan" (2): Wikidata has no item of that name
+        c208-v13: …          │  the Cymry.   │ │   │           │[First Aryan]       │              │  Pressure of  │ │ 9.│…
+  "French Basques" (2): Wikidata has no item of that name
+        c204-p16: …ong the Cantabrian Alps as well as among the [French Basques] on the northern side of the Pyrenees.
+  "Frisians" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c106-p14: …ited by a very pure Nordic type known as the [Frisians]. They are the handsomest and in many respect…
+  "Germanized" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c204-p21: …wo centuries they reconquered and thoroughly [Germanized] all this section of Europe.
+  "Ghalcha" (2): no candidate fits: Q60334315 Ghalchagi (undated and little known (2 sitelinks): a namesake)
+        c214-p05: … From Zendic, also called Medic, are derived [Ghalcha], Balochi, Kurdish and other dialects.
+  "Greece the Mediterranean Pelasgians" (2): Wikidata has no item of that name
+        c205-p29: In [Greece the Mediterranean Pelasgians] speaking a Non-Aryan tongue were conquered b…
+  "Hamitic" (2): no candidate fits: Q518848 Hamitic (undated and little known (9 sitelinks): a namesake); Q5645417 Hamitic League of the World (undated and little known (3 sitelinks): a namesake)
+        c204-p17: …rd and toward the littoral of Africa and the [Hamitic] speech of the Mediterranean Berbers. Basque …
+  "Homeric-Mycenæan" (2): Wikidata has no item of that name
+        c201-p08: …he Dorian invasions, that had overthrown the [Homeric-Mycenæan] culture, which in its turn had flourished af…
+  "Hungarians" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c204-p23: …y the Avars about 600 A. D. and later by the [Hungarians] about 900 A. D. These Avars and Magyars came…
+  "Illyrians" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c205-p15: …banians, the latter a mixture of the ancient [Illyrians] and the Slavs.
+  "In Europe" (2): no candidate fits: Q140796044 In Europe (undated and little known (0 sitelinks): a namesake)
+        c203-v13: …lpinus    │Medium.    │Dark brown.│Black or │[In Europe] all│ │  (Eurasiatic),         │  Stocky.  │ …
+  "Japanese" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c101-p18: …l control in California, Chinese coolies and [Japanese] laborers would now form the controlling elem…
+  "Kirghizes" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-v13: …        │           │           │         │  [Kirghizes], │ │                        │           │   …
+  "La Tène Period" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-p35: …h later date and occur in what is called the [La Tène Period], usually assigned to the fifth and fourth ce…
+  "Lettish" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c208-p78: … The most primitive Aryan languages, namely, [Lettish], Lithuanian and the recently extinct Old Pru…
+  "Libyans" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c210-p01: …ide of Europe. When Egypt was invaded by the [Libyans] from the west in 1230 B. C. they were accomp…
+  "Livonians" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c212-p10: …ssia, the Esthonians, with kindred tribes of [Livonians] and Tchouds, and the Finns are the only peop…
+  "Mindel-Riss" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c201-p14: … early as the second interglacial stage, the [Mindel-Riss], of some 300,000 years ago. A single jaw fou…
+  "Mongolized" (2): Wikidata has no item of that name
+        c214-p18: …m dim traces of their blood among the living [Mongolized] nomads of Turkestan, the Kirghizes. Ancient …
+  "Mousterian" (2): no candidate fits: Q105199289 Moustérian (undated and little known (0 sitelinks): a namesake)
+        c202-p10: …e Würm glaciation. This period, known as the [Mousterian], began about 50,000 years ago and lasted som…
+  "Negrito" (2): no candidate fits: Q12894757 Negrito (undated and little known (1 sitelinks): a namesake); Q27194517 Negritos (undated and little known (2 sitelinks): a namesake); Q5936154 Jorge Trasante (first dated 1953, after 1921)
+        c205-p02: …vidence of profound mixture with the ancient [Negrito] substratum of southern Asia.
+  "Neolithic Mediterraneans" (2): Wikidata has no item of that name
+        c203-p17: …population must have been very small and the [Neolithic Mediterraneans] were the first effectively to open up the co…
+  "New Stone Age" (2): no candidate fits: Q119693508 New Stone Age (undated and little known (0 sitelinks): a namesake)
+        c202-p02: … some 150,000 years ago, to the Neolithic or [New Stone Age], which began about 7000 B. C.
+  "Nile Valley" (2): no candidate fits: Q729443 Nile valley (undated and little known (5 sitelinks): a namesake); Q7036986 Nile Valley Unity Party (undated and little known (1 sitelinks): a namesake); Q135994328 Egypto-Sudanic Arabic (undated and little known (0 sitelinks): a namesake)
+        c102-p09: …laheen, in the unchanging environment of the [Nile Valley], is absolutely identical in measurements, pr…
+  "Nordic Cymry" (2): Wikidata has no item of that name
+        c203-p38: … this La Tène culture is associated with the [Nordic Cymry], who constituted the last wave of Celtic-spe…
+  "Nordic Galatians" (2): Wikidata has no item of that name
+        c208-v13: …│300–200    │  coinage in │Expansion of   │  [Nordic Galatians] enter│ │   │           │  the        │  Rome…
+  "Norsemen" (2): no candidate fits: Q97693721 Norsemen in the Viking Age (dated 2006, after 1921)
+        c106-p03: In England and Scotland later conquerors, [Norsemen], Danes and Normans, failed to change radical…
+  "North Seas" (2): no candidate fits: Q100490931 North Seas Energy Cooperation (first dated 2016, after 1921)
+        c206-p05: …lustered around the shores of the Baltic and [North Seas] from which it has spread west and south and …
+  "Old Persian" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c214-p04: … the Aryan tongue which later developed into [Old Persian]. By 550 B. C. these Persians had become suff…
+  "Old Persian of Darius" (2): Wikidata has no item of that name
+        c214-p05: … remodelled after the Christian era, but the [Old Persian of Darius] was closely related to the Zendic of Bactria…
+  "Old Prussian" (2): no candidate fits: Q112242991 Old Prussian (Toporov, 1975-1990) (dated 1975, after 1921)
+        c208-p78: …Lettish, Lithuanian and the recently extinct [Old Prussian], are found in this neighborhood and here we …
+  "Old Sanskrit" (2): Wikidata has no item of that name
+        c205-p02: … northern India speak languages derived from [Old Sanskrit] and are distantly related to the Mediterrane…
+  "Ostrogoths" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c206-p25: …o the Roman Empire. There they split up; the [Ostrogoths] after a period of subjection to the Huns on …
+  "Passing of the Great Race" (2): Wikidata has no item of that name
+        c00-p36: “The [Passing of the Great Race],” in its original form, was designed by the …
+  "Patricians" (2): no candidate fits: Q107392170 Patricians and Patricides (first dated 1944, after 1921)
+        c209-p14: …s between the factions of Sylla, who led the [Patricians], and Marius who represented the Plebs. Blood…
+  "Pithecanthropus" (2): no candidate fits: Q141991130 Pithecanthropus Rejectus (undated and little known (0 sitelinks): a namesake)
+        c201-p12: …he earliest known form of erect primate, the [Pithecanthropus]. This ape-like man is practically the “missi…
+  "Pliocene" (2): no candidate fits: Q133860858 Pliocene Ridge (undated and little known (1 sitelinks): a namesake)
+        c102-p28: …and species, if not genera, of men since the [Pliocene] and new discoveries of their remains may be …
+  "Polish Jews" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c107-p15: … their masters just as to-day the German and [Polish Jews] are assuming American names. They came for t…
+  "Pre-Neolithic" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p41: …Europe, a new culture phase, also distinctly [Pre-Neolithic], was developing along the shores of the Balt…
+  "Preface" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p01: [Preface]
+  "Prof" (2): no candidate fits: Q17489794 Prof (first dated 1984, after 1921)
+        c00-p30: … subject, “The Men of the Old Stone Age,” by [Prof]. Henry Fairfield Osborn and the writer desir…
+  "Quebec Frenchmen" (2): Wikidata has no item of that name
+        c107-p13: …in antagonism to the English population. The [Quebec Frenchmen] will succeed in seriously impeding the progr…
+  "Races of Europe" (2): Wikidata has no item of that name
+        c00-p31: …obligation to Prof. William Z. Ripley’s “The [Races of Europe],” which contains a large array of anthropolo…
+  "Riss-Würm" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p05: …ial stage of temperate climate, known as the [Riss-Würm], that we find a definite and ascending serie…
+  "Round Barrow" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c204-p08: …h nation, we shall find many traces of these [Round Barrow] men as well as other interesting and ancient…
+  "Serbians" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-p07: …caused, as in the cases of the Irish and the [Serbians], by delusions of former greatness now become…
+  "Serbs" (2): no candidate fits: Q149887 Sorbian Institute (first dated 1992, after 1921)
+        c203-v13: …ws.  │ │                        │  Russians, [Serbs], │  Bronze culture. │ │                     …
+  "Slovaks" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-v13: …kulls.         │ │                        │  [Slovaks], Magyars,│  Robenhausen.    │ │             …
+  "South Slavs" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c205-p15: …arts of Rumania, it has been replaced by the [South Slavs] and by the Albanians, the latter a mixture o…
+  "Spanish Main" (2): no candidate fits: Q4385654 Spanish Main (undated and little known (9 sitelinks): a namesake)
+        c103-p23: …Southern States and around the coasts of the [Spanish Main]. In France it is well known that members of …
+  "Tchouds" (2): Wikidata has no item of that name
+        c203-v13: …ermanic,│           │  Red.     │  Green. │  [Tchouds],   │ │  Indo-European,        │           │ …
+  "Terramara Period" (2): Wikidata has no item of that name
+        c203-p10: The [Terramara Period] of northern Italy was a later phase of cultu…
+  "Teutonic-speaking" (2): Wikidata has no item of that name
+        c208-p26: The last invasion of [Teutonic-speaking] barbarians was that of the Danish Northmen, …
+  "Teutonized" (2): Wikidata has no item of that name
+        c106-p10: …migrated southward. These Wends in turn were [Teutonized] by a return wave of military conquest from t…
+  "Teutonized Alpines" (2): Wikidata has no item of that name
+        c106-p13: …n-speaking population is largely composed of [Teutonized Alpines].
+  "Viking" (2): no candidate fits: Q921536 Viking Press (first dated 1925, after 1921)
+        c208-p70: …est fighting men. Norway, however, after the [Viking] outburst has never exhibited military power …
+  "Vlachs" (2): no candidate fits: Q121625825 Vlachs in Prague (undated and little known (1 sitelinks): a namesake); Q99022356 Vlachs in Dobovjani (undated and little known (0 sitelinks): a namesake)
+        c213-p13: …, on the whole, points to the descent of the [Vlachs] from the early inhabitants of Thrace, who ad…
+  "Vox" (2): no candidate fits: Q15630787 Vox (first dated 2013, after 1921); Q380869 Alastair Reynolds (first dated 1966, after 1921); Q104349709 Vox (dated 2018, after 1921)
+        c101-p14: …rity is dissipated, and its efficiency lost. [Vox] populi, so far from being Vox Dei, thus beco…
+  "Western Empire" (2): Wikidata has no item of that name
+        c207-p03: …a and much of the eastern Mediterranean. The [Western Empire], however, collapsed utterly under the impact…

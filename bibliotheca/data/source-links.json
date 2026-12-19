@@ -1,6 +1,6 @@
 {
  "judged": "2026-11-22",
- "about": "Judged by an AI model (Claude) for ledger MI-14, from Wikidata statements read on the day judged and the chapters of the books on the shelf, then read again by a second AI review the same day and corrected where it found the evidence wanting; no person checked it. The rule and its wording are in bibliotheca/lib/sources.js. The links whose own day is 16, 17 or 18 December 2026 were judged once, in the same way, from the same kinds of evidence, and were not read again by a second review.",
+ "about": "Judged by an AI model (Claude) for ledger MI-14, from Wikidata statements read on the day judged and the chapters of the books on the shelf, then read again by a second AI review the same day and corrected where it found the evidence wanting; no person checked it. The rule and its wording are in bibliotheca/lib/sources.js. The links whose own day is 16, 17, 18 or 19 December 2026 were judged once, in the same way, from the same kinds of evidence, and were not read again by a second review.",
  "links": [
   {
    "work": "the-prince",
@@ -4617,6 +4617,62 @@
    "confidence": "high",
    "why": "His own paper (the fifth author), setting out the authors’ own framework.",
    "judged": "2026-12-18",
+   "entry": false
+  },
+  {
+   "work": "illiberal-turn-or-swerve",
+   "wq": null,
+   "part": null,
+   "subject": {
+    "q": "Q605479",
+    "label": "illiberal democracy",
+    "kind": "idea"
+   },
+   "tag": "secondary",
+   "basis": "OUTSIDE",
+   "flags": [],
+   "evidence": "Sections 2 and 3 analyse how the Hungarian government built what the authors, in quotation marks, call an illiberal democracy, and why the other Visegrad countries swerved rather than turned; they write as scholars of it, not its exponents.",
+   "source": [
+    {
+     "book": "illiberal-turn-or-swerve",
+     "ch": 2
+    },
+    {
+     "book": "illiberal-turn-or-swerve",
+     "ch": 3
+    }
+   ],
+   "confidence": "medium",
+   "why": "The paper is a study of the illiberal turn in the Visegrad Four, Hungary’s illiberal democracy above all.",
+   "judged": "2026-12-19",
+   "entry": false
+  },
+  {
+   "work": "global-nationalism-covid-19",
+   "wq": "Q95624604",
+   "part": null,
+   "subject": {
+    "q": "Q6235",
+    "label": "nationalism",
+    "kind": "idea"
+   },
+   "tag": "secondary",
+   "basis": "OUTSIDE",
+   "flags": [],
+   "evidence": "The opening section defines nationalism as a malleable and narrow ideology, and the next section weighs how the pandemic bears on it in five ways: its recent trajectory, its link with authoritarianism, bias, deglobalization and fear. The author writes as a scholar of nationalism, not as one of its exponents.",
+   "source": [
+    {
+     "book": "global-nationalism-covid-19",
+     "ch": 1
+    },
+    {
+     "book": "global-nationalism-covid-19",
+     "ch": 2
+    }
+   ],
+   "confidence": "medium",
+   "why": "The paper is a study of what the COVID-19 pandemic does to nationalism around the world, exclusionary nationalism above all.",
+   "judged": "2026-12-19",
    "entry": false
   }
  ],

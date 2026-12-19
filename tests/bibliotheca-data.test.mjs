@@ -701,6 +701,11 @@ const STATED = {
   'in-defence-of-new-wars': { n: range(0, 8), notes: 3, verse: 0, words: [9450, 9650] },
   'regimes-of-the-world': { n: range(0, 10), notes: 17, verse: 4, words: [10300, 10550] },
   'global-polycrisis': { n: range(0, 11), notes: 13, verse: 0, words: [13350, 13600] },
+  // Step 8e (19 December 2026), the papers known only through OpenAlex: the abstract (0), the sections, the acknowledgements, the conflict of interests and the references last.
+  'illiberal-turn-or-swerve': { n: range(0, 9), notes: 15, verse: 0, words: [7950, 8200] },
+  // Bieber (Cambridge Core's HTML): the abstract (0), the opening section the paper prints with no heading (1), two
+  // sections, the financial support, the disclosure and the references last; five endnotes.
+  'global-nationalism-covid-19': { n: range(0, 6), notes: 5, verse: 0, words: [7850, 8100] },
 };
 
 test('built: the-prince.json follows the data contract', () => {
@@ -875,8 +880,9 @@ test('form: a book file stores each entity once and a term as its place and key;
   // Fourteen Points address; since 18 December 2026 the papers (the Papers shelf), Kaldor's In Defence of New Wars,
   // and the works of the United States Government (Kennan's Long Telegram, Roosevelt's Four Freedoms, Truman's message, Marshall's Harvard address, NSC 68, Eisenhower's farewell address);
   // and step 8e's four of 18 December 2026 (Reed's Ten Days, Kipling's White Man's Burden, Belloc's Servile State, Le Bon's
-  // Psychology of Revolution), and its second batch's two (Grant's Passing of the Great Race, Stoddard's Rising Tide of Color).
-  assert.equal(files.length, 47);
+  // Psychology of Revolution), and its second batch's two (Grant's Passing of the Great Race, Stoddard's Rising Tide of Color);
+  // and the papers of 19 December 2026 (step 8e, the papers known only through OpenAlex): Bustikova and Guasti; Bieber.
+  assert.equal(files.length, 49);
   for (const f of files) {
     const text = readFileSync(join(BOOKS, f), 'utf8'), raw = JSON.parse(text);
     assert.ok(isCompact(raw), `${f}: the stored form`);

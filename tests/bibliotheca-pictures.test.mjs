@@ -34,7 +34,7 @@ const PAPER_REASON = 'a paper (the Papers shelf, 18 December 2026): no Commons f
 // The works of the United States Government (content order step 8d, 18 December 2026) whose Commons files, as read, the
 // picture rule refuses: build-pictures.mjs takes no artist who died in 1956 or later, and has no basis for a work of
 // the United States Government.
-const NO_FRONT_PICTURE_YET = { 'in-defence-of-new-wars': PAPER_REASON, 'regimes-of-the-world': PAPER_REASON, 'global-polycrisis': PAPER_REASON,
+const NO_FRONT_PICTURE_YET = { 'in-defence-of-new-wars': PAPER_REASON, 'regimes-of-the-world': PAPER_REASON, 'global-polycrisis': PAPER_REASON, 'illiberal-turn-or-swerve': PAPER_REASON, 'global-nationalism-covid-19': PAPER_REASON,
   'long-telegram': 'the one Commons file found that is tied to the telegram (File:The Long Telegram.pdf, the Truman Library’s copy, read 18 December 2026) gives George F. Kennan as its author, who died in 2005',
   'four-freedoms': 'the Commons files tied to the message (pictures-wanted.json, refused) have no 500 px thumbnail, no author or no sure date',
   'truman-doctrine': 'the Commons files tied to the message (pictures-wanted.json, refused) give an institution as author, and Truman died in 1972',

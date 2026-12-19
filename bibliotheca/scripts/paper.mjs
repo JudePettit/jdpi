@@ -13,6 +13,9 @@
 //               else, which is not the authors' to license: find is a regexp tested on the block's text, also one for
 //               a block after it that only gives the credit; the block goes, and a line in its place says so
 //               ("The quotation that opens this section is not reproduced: it is credited to World Bank 2011.")
+//     opening   the title VM gives the paper's opening section where the paper prints it with no heading of its own
+//               (its text stands straight after the abstract): a chapter of its own, numbered 1, so the abstract
+//               keeps only the abstract (19 December 2026, Bieber's paper, whose first section has no heading)
 // The paper's own figures are not shown: each keeps its caption, the paper's words, and a line after it says that the
 // figure is on the publisher's page, with the address (no publisher's image is hot-linked or copied). A line VM writes
 // in the text so is a paragraph `by: "rules"` (build-book.mjs's data contract: no mark).
@@ -156,7 +159,8 @@ function ubiquity(html) {
                of its own); a heading may run over two lines; a heading printed more than once has its levels in order
                ([2, 3])
      figures   [{ page, first, caption, lines? }]: a figure's labels, from the line `first` to the caption, go; its
-               caption (`lines` lines, 1 unless said) is kept
+               caption (`lines` lines, 1 unless said) is kept; `first` null: a figure whose labels the text layer does
+               not hold (a picture), its caption alone (19 December 2026, Bustikova and Guasti's Figure 1)
      tables    [{ page, caption, first?, last, after? }]: a table, from its caption (null: a table with
                no caption of its own, from its line `first`) to its last row `last`, its rows taken from the table
                mode; `after` lines below it (its note) a paragraph after it
@@ -164,6 +168,15 @@ function ubiquity(html) {
      hanging   the headings whose lists hang (a reference list: an entry starts at the edge, its other lines set in)
      move      { from, before }: the chapter `from` and all after it set before the chapter `before` (the reference
                list last)
+     items     regexps for the lines of a numbered list whose items each stand on one line ("1) Executive
+               aggrandizement;"): each such line is a paragraph of its own, and the line after the list starts another
+               (19 December 2026)
+     notMarks  strings in which a number after a letter is the text's own, not a note's mark ("Kukiz’15", a party's
+               name, which stands where note 15 is the next to look for: 19 December 2026)
+     addresses true: a line whose last word is an address (http…, www.…) that the line's end splits runs on into the
+               next line with no space, its hyphens kept (an address breaks with no hyphen of the typesetter's), when
+               the next line goes on with a small letter, a digit, a mark of an address or a word with a "/" in it
+               (19 December 2026; Regimes of the World, built before, does not set it)
    A footnote is the lines at a page's foot from the next note's number on; its mark in the text, the number set close
    after a word or a stop, becomes "[n]". A figure, a table or a caption that the page sets in the middle of a paragraph
    stands after the paragraph. */
@@ -196,7 +209,8 @@ function pdfForm(file, entry) {
     // figures: the labels go, the caption stays
     let from = 0;
     for (const f of (P.figures || []).filter(f => f.page === pno)) {
-      const i = lines.indexOf(f.first, from), j = lines.findIndex((l, k) => k > i && l.startsWith(f.caption));
+      const j0 = f.first == null ? lines.findIndex((l, k) => k >= from && typeof l === 'string' && l.startsWith(f.caption)) : -1;
+      const i = f.first == null ? j0 : lines.indexOf(f.first, from), j = f.first == null ? j0 : lines.findIndex((l, k) => k > i && typeof l === 'string' && l.startsWith(f.caption));
       if (i < 0 || j < 0) throw new Error(`page ${pno}: figure "${f.caption}" from "${f.first}" not found`);
       const n = f.lines || 1;
       lines.splice(i, j + n - i, { t: 'caption', text: lines.slice(j, j + n).join(' ') });
@@ -240,6 +254,8 @@ function pdfForm(file, entry) {
   for (const x of items) if (x.t === 'line') for (const w of x.text.replace(/\p{L}+-$/u, '').match(/[\p{L}]+(?:-[\p{L}]+)*/gu) || []) words.set(w.toLowerCase(), (words.get(w.toLowerCase()) || 0) + 1);
   const keep = new Set((P.hyphens || []).map(w => w.toLowerCase()));
   const join = (a, b) => {
+    // an address split by the line's end (its last word an address, the next line not a new sentence's capital)
+    if (P.addresses && /(?:^|\s)(?:https?:\/\/|www\.)\S*$/.test(a) && (/^[\p{Ll}\d\-/._?=&%#~]/u.test(b) || /^[^\s/]*\/\S/.test(b))) return a + b;
     const m = a.match(/(\p{L}+)-$/u);
     if (m) {
       const w2 = b.match(/^\p{L}+/u)?.[0] || '';
@@ -271,20 +287,24 @@ function pdfForm(file, entry) {
       blocks.push({ t: level === 2 ? 'h2' : 'h3', text: head });
       continue;
     }
-    const k = key(x.text);
-    if (para && (hang ? atEdge.has(k) && !indented.has(k) : ends(last) && indented.has(k) && !atEdge.has(k))) close();
+    const k = key(x.text), item = l => (P.items || []).some(re => re.test(l));
+    if (para && (item(x.text) || item(last))) close();
+    else if (para && (hang ? atEdge.has(k) && !indented.has(k) : ends(last) && indented.has(k) && !atEdge.has(k))) close();
     para = para ? join(para, x.text) : x.text;
     last = x.text;
   }
   close();
   // the notes' marks, in the order of the notes
   let n = 1;
+  const KEEP = '\u0004', kept = P.notMarks || [];
   for (const b of blocks.filter(b => b.t === 'p' || b.t === 'abstract' || b.t === 'h3')) {
+    kept.forEach((s, k) => { b.text = b.text.split(s).join(`${KEEP}${k}${KEEP}`); });
     b.text = b.text.replace(/([\p{L})\].,;:”’])(\d{1,2})(?=[\s,;:)]|$)/gu, (m, c, d, at, s) => {
       if (+d !== n || (/[.,;:]/.test(c) && /\d/.test(s[at - 1] || ''))) return m;
       n++;
       return `${c}\u0001${d}\u0002`;
     });
+    b.text = b.text.replace(new RegExp(`${KEEP}(\\d+)${KEEP}`, 'g'), (m, k) => kept[+k]);
   }
   // the chapter `from` and after it set before `before`
   if (P.move) {
@@ -305,7 +325,8 @@ function pdfForm(file, entry) {
 function cambridge(html) {
   const blocks = [];
   const drop = [/<span class="show-for-sr">[\s\S]*?<\/span>/g, /<a class='ref-link'[\s\S]*?<\/a>/g, /<a class="ref-link"[\s\S]*?<\/a>/g];
-  const noteMark = /<a class="xref fn" href="#fn(\d+)">[\s\S]*?<\/a>/g;
+  // footnotes are fnN; a paper with endnotes has enN (19 December 2026, Bieber's paper)
+  const noteMark = /<a class="xref fn" href="#(?:fn|en)(\d+)">[\s\S]*?<\/a>/g;
   const text = h => inlineText(h, { noteMark, drop });
   const at = (re, what) => { const i = html.search(re); if (i < 0) throw new Error(`cambridge-html: ${what} was not found`); return i; };
   const ab = elements(html.slice(at(/<div class="abstract"/, 'the abstract')), ['div'])[0];
@@ -314,6 +335,8 @@ function cambridge(html) {
     if (head && text(head[1])) blocks.push({ t: 'abstract-head', text: text(head[1]) });
     for (const p of elements(s.inner, ['p'])) blocks.push({ t: 'abstract', text: text(p.inner) });
   }
+  // an abstract of one part only: its paragraphs straight in div.abstract (19 December 2026, Bieber's paper)
+  if (!elements(ab.inner, ['div']).length) for (const p of elements(ab.inner, ['p'])) blocks.push({ t: 'abstract', text: text(p.inner) });
   const walk = inner => {
     for (const el of elements(inner, ['div', 'h2', 'h3', 'p', 'ul', 'ol'])) {
       const cls = (el.attrs.match(/class="([^"]*)"/) || [])[1] || '';
@@ -344,6 +367,14 @@ function cambridge(html) {
         continue;
       }
       if (/^(caption|figure-thumb)$/.test(cls)) continue;
+      // a quotation set apart (an epigraph): its paragraphs, then its attribution (span.attrib) a line of its own, as
+      // the page sets it (19 December 2026, Bieber's paper)
+      if (cls === 'disp-quote') {
+        for (const q of elements(el.inner, ['p'])) blocks.push({ t: 'quote', text: text(q.inner) });
+        const by = el.inner.match(/<span class="attrib">([\s\S]*)<\/span>\s*$/);
+        if (by) blocks.push({ t: 'quote', text: text(by[1]) });
+        continue;
+      }
       throw new Error(`cambridge-html: a div of class "${cls}" in the text`);
     }
   };
@@ -354,7 +385,7 @@ function cambridge(html) {
     for (const el of elements(s.inner, ['h2', 'p'])) blocks.push({ t: el.tag === 'h2' ? 'back' : 'p', text: text(el.inner) });
   }
   const notes = html.slice(at(/<div id="footnotes-list"/, 'the notes'), at(/<div id="references-list"/, 'the references'));
-  for (const m of notes.matchAll(/<div class="circle-list__item" data-type="fulltextNote" id="fn(\d+)">/g)) {
+  for (const m of notes.matchAll(/<div class="circle-list__item" data-type="fulltextNote" id="(?:fn|en)(\d+)">/g)) {
     const item = elements(notes.slice(m.index), ['div'])[0];
     const p = elements(item.inner, ['p'])[0];
     blocks.push({ t: 'note', num: +m[1], text: text(p.inner.replace(/^\s*<span class="label">[\s\S]*?<\/span>/, '')) });
@@ -401,6 +432,10 @@ export function paperChapters(entry, blocks) {
       continue;
     }
     if (b.t === 'note') { if (notes.has(b.num)) throw new Error(`two notes are numbered ${b.num}`); notes.set(b.num, b.text); continue; }
+    // an empty paragraph of the page (Cambridge Core sets one before an epigraph) is no paragraph
+    if (b.t === 'p' && !b.text.trim()) continue;
+    // the opening section the paper prints with no heading: a chapter of its own, under the entry's title for it
+    if (p.opening && ch?.n === 0) { last = 1; open(1, p.opening, p.opening); }
     if (!ch) throw new Error(`"${b.text.slice(0, 60)}" stands before the first section`);
     if (skipCredit && skipCredit.test(b.text)) { skipCredit = null; continue; }
     skipCredit = null;

@@ -91,7 +91,7 @@ test('the name: no page, script or document a reader or a program sees still cal
 /* ---------- the shelf on every row and book ---------- */
 // The papers carried under an open licence (content order step 8c, 18 December 2026): on the Papers shelf. The
 // articles (step 8d, the same day): on the Articles shelf. The works of the United States Government of step 8d are on Books.
-const PAPERS = ['in-defence-of-new-wars', 'regimes-of-the-world', 'global-polycrisis'];
+const PAPERS = ['in-defence-of-new-wars', 'regimes-of-the-world', 'global-polycrisis', 'illiberal-turn-or-swerve', 'global-nationalism-covid-19'];
 const ARTICLES = ['person-sitting-in-darkness', 'white-mans-burden'];
 // Forty, and since step 8e's second batch (18 December 2026) Grant's and Stoddard's books, on Books.
 const ON_BOOKS = 42;
@@ -218,6 +218,8 @@ test('marks-context-same-words (c): the popover\'s lines from a made-up row, the
     ['in-defence-of-new-wars', 'applies-none'],
     ['regimes-of-the-world', 'applies-none'],
     ['global-polycrisis', 'applies-none'],
+    ['illiberal-turn-or-swerve', 'applies-none'],
+    ['global-nationalism-covid-19', 'applies-none'],
   ]);
 });
 
@@ -327,7 +329,7 @@ test('page: three shelves today, Books, Articles and Papers, behind the shelf co
     const pap = await o.page.evaluate(() => ({ label: document.querySelector('#shelf-label').textContent, options: [...document.querySelectorAll('#shelf option')].map(x => x.value).sort(),
       meta: document.querySelector('#meta').textContent, title: document.title }));
     assert.deepEqual([pap.label, pap.options], ['Paper', [...PAPERS].sort()]);
-    assert.match(pap.meta, /^3 papers on the shelf/);
+    assert.match(pap.meta, new RegExp(`^${PAPERS.length} papers on the shelf`));
     assert.match(pap.meta, /open licence \(CC BY\)/);
     assert.match(pap.title, /· Augmented Papers · Bibliotheca · VM$/);
     // the Articles shelf: its two texts, Twain's first

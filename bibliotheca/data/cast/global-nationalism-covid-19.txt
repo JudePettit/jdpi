@@ -1,0 +1,174 @@
+Global Nationalism in Times of the COVID-19 Pandemic: the cast — 115 names the lake does not know, seen at least twice (Wikidata: 0 requests, 1052 answers from the cache)
+  resolved 48 into 48 records: 48 auto (fed to the lake), 0 review (fed once a human flips them); 16 unresolved; 51 skipped by the overrides
+  threshold 0.75; 115 overrides; era 2001–2020, names bound to 2020 (2020 for a name only a note uses)
+
+Auto: fed to the lake: 48
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.84  Q30        polity       1776–       USA (12)                                        United States — country located primarily in North America
+  0.56  Q1429596   person       1973–       Bieber (7)                                      Florian Bieber — Austrian political scientist
+  0.64  Q84263196  null                     COVID-19 (5)                                    COVID-19 — contagious disease caused by SARS-CoV-2
+  0.66  Q22686     person       1946–       Trump (5)                                       Donald Trump — President of the United States (2017–2021; since 2025)
+  0.47  Q48790     null         2007–       FRA (3)                                         European Union Agency for Fundamental Rights — agency of the European Union
+  0.62  Q2472167   null         1992–       High Commissioner on National Minorities (3)    High Commissioner on National Minorities — OSCE Commissioner
+  0.69  Q2340462   person       1965–       Krastev (3)                                     Ivan Krastev — Bulgarian political scientist
+  0.80  Q84        place        47–         London (3)                                      London — capital and largest city of England and the United Kingdom
+  0.45  Q20857240  null         2014–2016   migration crisis (3)                            European migrant crisis — 2010s migrant crisis in the European Union
+  0.56  Q9684      null         1851–       New York Times (3)                              The New York Times — American daily newspaper (founded 1851)
+  0.51  Q5559654   person       1963–       Rachman (3)                                     Gideon Rachman — British journalist
+  0.48  Q500735    person       1966–       Speit (3)                                       Andreas Speit — German journalist and author
+  0.77  Q6721203   organisation 2013–       AfD (2)                                         Alternative for Germany — political party in Germany
+  0.85  Q131692    organisation 1956–       Austrian Freedom Party (2)                      Austrian Freedom Party — Austrian political party
+  0.45  Q50365765  person       1958–       Bartholomew (2)                                 Robert Bartholomew — sociologist and mass psychogenic illness expert
+  0.39  Q96125582  person                   Bonikowski (2)                                  Bart Bonikowski — American sociologist
+  0.60  Q5563799   person       1967–       Capoccia (2)                                    Giovanni Capoccia — Italian political scientist
+  0.67  Q48340     null         1980–       CNN (2)                                         CNN — American news channel
+  0.62  Q4946933   person       1969–       Daragahi (2)                                    Borzou Daragahi — American journalist
+  0.53  Q100324360 person                   Dzankic (2)                                     Jelena Džankić — Political scientist
+  0.48  Q18098124  person       1965–       Eberhardt (2)                                   Jennifer Eberhardt — American psychologist
+  0.49  Q165642    null         1940–       Eternal Jew (2)                                 The Eternal Jew — 1940 film directed by Fritz Hippler
+  0.79  Q570031    person       1884–1962   George Sylvester Viereck (2)                    George Sylvester Viereck — German-American writer, poet, propagandist (1884-1962)
+  0.62  Q2484404   person       1976–       Harari (2)                                      Yuval Noah Harari — Israeli historian and author of popular science bestsellers
+  0.49  Q4144804   person       1939–       Horowitz (2)                                    Donald L. Horowitz — James B. Duke Professor of Law and Political Science, Duke University
+  0.46  Q107294825 person       1962–       Jeung (2)                                       Russell Jeung — Asian American sociologist
+  0.45  Q104865410 person       1970–       Kelemen (2)                                     R. Daniel Kelemen
+  0.45  Q1515600   person       1949–       Koch (2)                                        Gertrud Koch — German professor
+  0.79  Q30152437  person       1971–       Laura Spinney (2)                               Laura Spinney — British science writer (1971-)
+  0.63  Q85776185  organisation 2017–       Lega (2)                                        Lega per Salvini Premier — Italian political party
+  0.52  Q7524414   person       1969–       Malešević (2)                                   Sinisa Malesevic — Irish academic
+  0.49  Q50591750  person       1984–       Nagle (2)                                       Angela Nagle — Irish writer and academic
+  0.88  Q1058      person       1950–       Narendra Modi (2)                               Narendra Modi — Prime Minister of India since 2014
+  0.86  Q318471    person       1964–       Nigel Farage (2)                                Nigel Farage — British politician (born 1964)
+  0.79  Q2992941   organisation 1991–       ODIHR (2)                                       Office for Democratic Institutions and Human Rights — principal institution of the Organization fo
+  0.82  Q656812    organisation 1993–       OHCHR (2)                                       Office of the High Commissioner for Human Rights — UN department that promotes human rights under 
+  0.63  Q6048963   person       1970–       Ozkirimli (2)                                   Umut Özkırımlı — Turkish political scientist (born 1970)
+  0.84  Q1635722   organisation 2004–       Pew Research Center (2)                         Pew Research Center — think tank based in Washington, D.C., US
+  0.43  Q112843159 person       1953–       Rantanen (2)                                    Terhi Rantanen — professor of global media and communications at the London School of Economics an
+  0.54  Q747312    person       1969–       Snyder (2)                                      Timothy Snyder — American historian (born 1969)
+  0.60  Q178275    null         1918–1920   Spanish flu (2)                                 1918–1920 flu pandemic — 1918–1920 global influenza pandemic caused by the H1N1 influenza A virus
+  0.80  Q3499215   person       1952–       Steven Erlanger (2)                             Steven Erlanger — American journalist
+  0.60  Q1721347   person       1965–       Strittmatter (2)                                Kai Strittmatter — German journalist and author
+  0.67  Q956164    person       1954–       Sunstein (2)                                    Cass Sunstein — American legal scholar, writer, blogger (b. 1954)
+  0.45  Q7519902   person       1953–       Tisdall (2)                                     Simon Tisdall — English journalist
+  0.49  Q4685407   person       1968–       Vermeule (2)                                    Adrian Vermeule — American legal scholar
+  0.58  Q217197    null         2010–       Eurozone crisis (1)                             European sovereign-debt crisis — multi-year debt crisis in multiple EU countries since late 2009
+  0.61  Q153992    null         1933–       Reichstag fire (1)                              Reichstag fire — arson attack on the Reichstag building in Berlin on 27 February 1933
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 28, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Bieber": 'Q1429596', // Florian Bieber (in the shelf)
+  "Trump": 'Q22686', // Donald Trump (in the shelf)
+  "High Commissioner on National Minorities": 'Q2472167', // High Commissioner on National Minorities (in the shelf)
+  "Krastev": 'Q2340462', // Ivan Krastev (in the shelf)
+  "migration crisis": 'Q20857240', // European migrant crisis (in the shelf)
+  "New York Times": 'Q9684', // The New York Times (in the shelf)
+  "Rachman": 'Q5559654', // Gideon Rachman (in the shelf)
+  "Speit": 'Q500735', // Andreas Speit (in the shelf)
+  "Bartholomew": 'Q50365765', // Robert Bartholomew (in the shelf)
+  "Bonikowski": 'Q96125582', // Bart Bonikowski (in the shelf)
+  "Capoccia": 'Q5563799', // Giovanni Capoccia (in the shelf)
+  "Daragahi": 'Q4946933', // Borzou Daragahi (in the shelf)
+  "Dzankic": 'Q100324360', // Jelena Džankić (in the shelf)
+  "Eberhardt": 'Q18098124', // Jennifer Eberhardt (in the shelf)
+  "Harari": 'Q2484404', // Yuval Noah Harari (in the shelf)
+  "Horowitz": 'Q4144804', // Donald L. Horowitz (in the shelf)
+  "Jeung": 'Q107294825', // Russell Jeung (in the shelf)
+  "Kelemen": 'Q104865410', // R. Daniel Kelemen (in the shelf)
+  "Koch": 'Q1515600', // Gertrud Koch (in the shelf)
+  "Malešević": 'Q7524414', // Sinisa Malesevic (in the shelf)
+  "Nagle": 'Q50591750', // Angela Nagle (in the shelf)
+  "Ozkirimli": 'Q6048963', // Umut Özkırımlı (in the shelf)
+  "Rantanen": 'Q112843159', // Terhi Rantanen (in the shelf)
+  "Snyder": 'Q747312', // Timothy Snyder (in the shelf)
+  "Strittmatter": 'Q1721347', // Kai Strittmatter (in the shelf)
+  "Sunstein": 'Q956164', // Cass Sunstein (in the shelf)
+  "Tisdall": 'Q7519902', // Simon Tisdall (in the shelf)
+  "Vermeule": 'Q4685407', // Adrian Vermeule (in the shelf)
+
+Skipped by the overrides: 51
+  "March" (30) → Q2569076 March: a word of the text (a month, a word that opens a sentence, a heading’s word), not a name
+  "April" (8) → Q35389 April Flowers: a word of the text (a month, a word that opens a sentence, a heading’s word), not a name
+  "Chinese" (8) → Q865 Taiwan: an adjective or a people’s name: peoples are counted and left, as in the other books’ casts
+  "European" (5) → Q42262 European Space Agency: an adjective or a people’s name: peoples are counted and left, as in the other books’ casts
+  "High Commissioner" (4) → Q656812 Office of the High Commissioner for Human Rights: part of two offices, each its own record (the OSCE’s and the UN’s)
+  "Rogers" (4) → Q79497 Rogers: two people (Katie Rogers of Rogers, Jakes and Swanson 2020; Colin Rogers of Cuerden and Rogers 2017)
+  "Andreas" (3) → Q43399 Andrew the Apostle: given names of two writers of the references (Andreas Speit, Andreas Zick): not the apostle
+  "Considering" (3) → Q139893378 Considering Comparison: a word of the text (a month, a word that opens a sentence, a heading’s word), not a name
+  "Florian" (3) → Q132997 Florianópolis: the author’s given name, in the references’ “Bieber, Florian”
+  "President Trump" (3) → Q22686 Donald Trump: Donald Trump with his title: the shelf’s decision Trump links the name inside the phrase
+  "Rees" (3) → Q243474 Rees: J. H. Rees and Y. P. M. Rees of the references: no item read is plainly theirs (19 December 2026)
+  "Spanish" (3) → Q10859 Spanish Civil War: an adjective or a people’s name: peoples are counted and left, as in the other books’ casts
+  "White" (3) → Q184 Belarus: three people (Johnathan White, c02-p21; Edward White, Kazmin, White and Palma 2020)
+  "York" (3) → Q42462 York: New York, a place of publication and a newspaper’s name; the newspaper is its own record
+  "Allen" (2) → Q174784 Allen: John Allen et al. of the references: no item read is plainly theirs (19 December 2026)
+  "Although" (2) → Q3684076 Although of Course You End Up Becoming Yourself: a word of the text (a month, a word that opens a sentence, a heading’s word), not a name
+  "Austrian" (2) → Q131964 Austrian Empire: an adjective or a people’s name: peoples are counted and left, as in the other books’ casts
+  "Bernhard" (2) → Q188411 Bernard of Clairvaux: Meg Bernhard, LA Times of the references: no item read is plainly theirs (19 December 2026)
+  "Cas" (2) → Q530471 Chinese Academy of Sciences: the given names of Cas Mudde and Cas R. Sunstein
+  "Chazan" (2) → Q16340347 Leib Hazan: Guy Chazan, Financial Times of the references: no item read is plainly theirs (19 December 2026)
+  "Colborne" (2) → Q19666833 Colborne Meredith: Michael Colborne, Al Jazeera of the references: no item read is plainly theirs (19 December 2026)
+  "Corona" (2) → Q5172115 Corona: a word of the text (a month, a word that opens a sentence, a heading’s word), not a name
+  "Edwards" (2) → Q761949 William Henry Edwards: Griffin Sims Edwards of the references: no item read is plainly theirs (19 December 2026)
+  "Escobar" (2) → Q3085231 José Escobar Saliente: Natalie Escobar, NPR of the references: no item read is plainly theirs (19 December 2026)
+  "Faber" (2) → Q266972 Sandra Faber: the publisher Faber & Faber, in the references
+  "Friedman" (2) → Q104547379 Friedman Fischer: Régine Mihal Friedman of the references: no item read is plainly theirs (19 December 2026)
+  "Giles" (2) → Q149727 Saint Giles: Chris Giles, Financial Times of the references: no item read is plainly theirs (19 December 2026)
+  "Hall" (2) → Q103691 Halland County: Ben Hall, Financial Times of the references: no item read is plainly theirs (19 December 2026)
+  "Hopkins" (2) → Q193727 Johns Hopkins University: Valerie Hopkins, Financial Times of the references: no item read is plainly theirs (19 December 2026)
+  "Inotai" (2) → Q62129336 András Inotai: Edit Inotai, EU Observer of the references: no item read is plainly theirs (19 December 2026)
+  "Jakes" (2) → Q3160646 Jakes Abeberry: Lara Jakes, New York Times of the references: no item read is plainly theirs (19 December 2026)
+  "Jansen" (2) → Q636113 Cornelis Janssens van Ceulen: Frank Jansen, Der Tagesspiegel of the references: no item read is plainly theirs (19 December 2026)
+  "January" (2) → Q223786 January Jones: a word of the text (a month, a word that opens a sentence, a heading’s word), not a name
+  "Jenne" (2) → Q242720 Jenne: Erin K. Jenne of the references: no item read is plainly theirs (19 December 2026)
+  "Jews" (2) → Q78691551 People: an adjective or a people’s name: peoples are counted and left, as in the other books’ casts
+  "Kazmin" (2) → Q4208497 Kazminskoye: Amy Kazmin, Financial Times of the references: no item read is plainly theirs (19 December 2026)
+  "Kelman" (2) → Q720806 James Kelman: Ilan Kelman (an item with no description but “researcher”) of the references: no item read is plainly theirs (19 December 2026)
+  "King" (2) → Q29 Spain: Laura King, LA Times of the references: no item read is plainly theirs (19 December 2026)
+  "Kirschbaum" (2) → Q95423 Carl Ludwig Kirschbaum: Erik Kirschbaum, LA Times of the references: no item read is plainly theirs (19 December 2026)
+  "Laura" (2) → Q433029 Laura Põldvere: given names of three people (Laura Spinney, Laura Huhtasaari, Laura King)
+  "Muslims" (2) → Q1674069 Islam in the United Kingdom: an adjective or a people’s name: peoples are counted and left, as in the other books’ casts
+  "Office" (2) → Q656812 Office of the High Commissioner for Human Rights: the first word of the two offices’ whole names, which the shelf links whole
+  "Palma" (2) → Q8826 Palma de Mallorca: Stefania Palma, Financial Times of the references: no item read is plainly theirs (19 December 2026)
+  "Robb" (2) → Q47875 Robbie Williams: Amanda Robb, Rolling Stone of the references: no item read is plainly theirs (19 December 2026)
+  "Robertson" (2) → Q2096823 Robertson: Derek Robertson, Politico of the references: no item read is plainly theirs (19 December 2026)
+  "Second" (2) → Q362 World War II: a word of the text (a month, a word that opens a sentence, a heading’s word), not a name
+  "Sharpe" (2) → Q432586 Richard Bowdler Sharpe: Matthew Sharpe, The Conversation of the references: no item read is plainly theirs (19 December 2026)
+  "Slettebak" (2) → Q12001457 Slettebakken Church: Rune T. Slettebak of the references: no item read is plainly theirs (19 December 2026)
+  "Stojanovic" (2) → Q12957129 Feđa Stojanović: Milica Stojanovic, Balkan Insight of the references: no item read is plainly theirs (19 December 2026)
+  "Waddy" (2) → Q613471 Watkin Tudor Jones: Nicholas L. Waddy, American Greatness of the references: no item read is plainly theirs (19 December 2026)
+  "Youde" (2) → Q11156938 Deng Yu: Jeremy Youde (an item with no description but “researcher”) of the references: no item read is plainly theirs (19 December 2026)
+
+Unresolved: 16
+  "Accessed April" (45): Wikidata has no item of that name
+        c06-p01: …20/world-order-after-coroanvirus-pandemic/. ([Accessed April] 9, 2020.)
+  "February" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p21: … historical example is the Reichstag fire in [February] 1933. Occurring during the early weeks of Na…
+  "Reichsbürger" (3): Wikidata has no item of that name
+        c02-p45: …acy in the USA (Robb 2017) and the so-called [Reichsbürger] in Germany (i.e., self-identified citizens o…
+  "Castellanos-Jankiewicz" (2): Wikidata has no item of that name
+        c02-p27: …eir countries of origin without due process ([Castellanos-Jankiewicz] 2020). In India, officials of the ruling Bha…
+  "Crime Reporting" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p45: … Institutions and Human Rights). 2019. “Hate [Crime Reporting] 2018.” Hate Crime Reporting. https://hatecri…
+  "Cuerden" (2): no candidate fits: Q2229246 Cuerden (undated and little known (12 sitelinks): a namesake); Q5192600 Cuerden Hall (undated and little known (3 sitelinks): a namesake); Q132717182 Cuerden Valley Park (undated and little known (1 sitelinks): a namesake)
+        c02-p13: …ween 2015 and 2016 (Edwards and Rushin 2018; [Cuerden] and Rogers 2017; Rees et al. 2019).
+  "Emergencies" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p21: …s are a central theme of authoritarian rule. [Emergencies] have given autocratic leaders the opportunit…
+  "Ethnopolitics" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p04: …alism on the Rise? Assessing Global Trends.” [Ethnopolitics] 17 (5): 519–540.
+  "Finally" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p18: [Finally], there has been an increase of authoritarian…
+  "Ker-Lindsay" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p04: …the 1999 Greek-Turkish earthquake diplomacy ([Ker-Lindsay] 2000). Other cases, such as droughts, can ex…
+  "National Minorities" (2): no candidate fits: Q123505947 National minorities in Sweden (undated and little known (2 sitelinks): a namesake); Q6974355 National Minorities Development and Finance Corporation (undated and little known (2 sitelinks): a namesake); Q6974356 National Minorities Party (undated and little known (1 sitelinks): a namesake)
+        c02-n32: …ment measures, the OSCE High Commissioner on [National Minorities] has issued set of guidelines to ensure socia…
+  "Piccoli" (2): no candidate fits: Q18481859 Piccoli (undated and little known (5 sitelinks): a namesake); Q18445131 Piccoli (undated and little known (4 sitelinks): a namesake)
+        c02-p39: …veling from so called hot spots (Dzankic and [Piccoli] 2020). As the pandemic has spread globally, …
+  "Rushin" (2): no candidate fits: Q116996287 Rushin D Brahmbhatt (undated and little known (0 sitelinks): a namesake)
+        c02-p13: … occurred between 2015 and 2016 (Edwards and [Rushin] 2018; Cuerden and Rogers 2017; Rees et al. 2…
+  "Swanson" (2): no candidate fits: Q7653730 Swanson (undated and little known (2 sitelinks): a namesake); Q19002510 John R. Swanson (undated and little known (1 sitelinks): a namesake); Q4915244 Swanson (undated and little known (0 sitelinks): a namesake)
+        c02-p25: …nded the use of the term (Rogers, Jakes, and [Swanson] 2020).
+  "Whereas" (2): no candidate fits: Q60744302 Whereas (undated and little known (1 sitelinks): a namesake)
+        c02-p38: …in, not just in their countries but at home. [Whereas] many citizens might support such measures as…
+  "York Times" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p19: …avirus Inflicts Its Own Kind of Terror.” New [York Times], April 6, 2020. https://www.nytimes.com/2020…

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T15:52:31.842Z",
+  "generated": "2026-12-19T20:59:11.395Z",
   "name": "Vitruvian Manager data catalogue",
   "publisher": "JDP-Iq",
   "description": "Every public dataset in Vitruvian Manager (VM, by JDP-Iq), with its fields, size, licence and sources. Read-only; no keys. Files are static JSON on this site; the MCP server (/mcp) and the JSON API (/api/v1/) query them with row and size caps.",
@@ -1435,7 +1435,7 @@
           "description": "The same item at the other outlets that carried it, each { source, url, title, access }"
         }
       ],
-      "rows": 550,
+      "rows": 551,
       "licence": "Titles, links and short summaries © their publishers, quoted for reference; classification and metadata © JDP-Iq.",
       "sources": [
         "RSS and Atom feeds of the journals, working-paper series, central banks, think tanks and economics desks listed in econ-briefing-sources"
@@ -1443,7 +1443,7 @@
       "updated": "2026-12-19",
       "refresh": "6-hourly",
       "page": "econ/briefing/index.html",
-      "bytes": 311878
+      "bytes": 312536
     },
     {
       "id": "econ-briefing-sources",
@@ -1579,7 +1579,7 @@
       "updated": "2026-12-19",
       "refresh": "6-hourly",
       "page": "econ/briefing/index.html",
-      "bytes": 311878
+      "bytes": 312536
     },
     {
       "id": "science-briefing-stories",
@@ -1672,7 +1672,7 @@
           "description": "The same item at the other outlets that carried it, each { source, url, title, access }"
         }
       ],
-      "rows": 1361,
+      "rows": 1365,
       "licence": "Titles, links and short summaries © their publishers, quoted for reference; classification and metadata © JDP-Iq.",
       "sources": [
         "RSS and Atom feeds of the journals and science desks listed in science-briefing-sources (Springer Nature, AAAS, Cell Press, PNAS, APS, Wiley, IOP, AAS, PLOS, NASA, ESA and others)"
@@ -1680,7 +1680,7 @@
       "updated": "2026-12-19",
       "refresh": "6-hourly",
       "page": "science/briefing/index.html",
-      "bytes": 795034
+      "bytes": 797192
     },
     {
       "id": "science-briefing-sources",
@@ -1806,7 +1806,7 @@
       "updated": "2026-12-19",
       "refresh": "6-hourly",
       "page": "science/briefing/index.html",
-      "bytes": 795034
+      "bytes": 797192
     },
     {
       "id": "digital-briefing-stories",
@@ -1912,7 +1912,7 @@
       "updated": "2026-12-19",
       "refresh": "6-hourly",
       "page": "digital/briefing/index.html",
-      "bytes": 718430
+      "bytes": 718190
     },
     {
       "id": "digital-briefing-sources",
@@ -2058,7 +2058,7 @@
       "updated": "2026-12-19",
       "refresh": "6-hourly",
       "page": "digital/briefing/index.html",
-      "bytes": 718430
+      "bytes": 718190
     },
     {
       "id": "political-calendar",
@@ -2247,7 +2247,7 @@
           "description": "English Wikipedia article"
         }
       ],
-      "rows": 23343,
+      "rows": 23456,
       "licence": "Wikidata facts, labels and descriptions CC0; tags and links © JDP-Iq. (Wikipedia summaries, CC BY-SA 4.0, are only in the full entity records.)",
       "sources": [
         "Wikidata (CC0)",
@@ -2260,7 +2260,7 @@
         "lake/data/index.json",
         "lake/data/e/*.json"
       ],
-      "bytes": 6739223
+      "bytes": 6770860
     },
     {
       "id": "retrospective-wars",
@@ -3911,7 +3911,7 @@
           "description": "True when the subject has a Master Index entry today (read from the lake, not from the file)"
         }
       ],
-      "rows": 122,
+      "rows": 124,
       "licence": "Judgements, evidence sentences and wording © JDP-Iq; the Wikidata statements they cite are CC0.",
       "notes": [
         "Each judgement was made for Vitruvian Manager by an AI model (Claude), reading the evidence named beside it (the book’s own words, by chapter, or a statement on Wikidata, read on the day it was judged), and checked by Vitruvian Manager’s rules; no person checked it.",
@@ -3930,7 +3930,7 @@
         "bibliotheca/data/index.json",
         "lake/data/index.json"
       ],
-      "bytes": 156784
+      "bytes": 159493
     }
   ]
 }

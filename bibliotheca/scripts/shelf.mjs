@@ -10178,6 +10178,222 @@ export const SHELF = [
       'Russia’s war on Ukraine': 'Q110999040', 'Russia’s war in Ukraine': 'Q110999040', 'Covid-19 pandemic': 'Q81068910',
     },
   }),
+
+  /* ---------- Augmented Papers, step 8e (19 December 2026): the papers known only through OpenAlex, first batch ----------
+     Items 6 to 11 of VM-BIBLIOTHECA-CONTENT-SUGGESTIONS.md, E1, which OpenAlex gave as CC BY: that is metadata, so each
+     licence was read on the publisher's page or, where the publisher refused this client, on an open copy of the
+     published version that carries the statement itself. Three are here. Left out, 19 December 2026:
+       Shawn Davies, Therése Pettersson and Magnus Öberg, "Organized violence 1989–2022, and the return of conflict
+       between states" (Journal of Peace Research 60(4), 2023, DOI 10.1177/00223433231185169): the DOI leads to
+       academic.oup.com, which refused this client (HTTP 403), as journals.sagepub.com did; Europe PMC has no copy; the
+       one repository copy, Uppsala University's DiVA (diva2:1794582), is the submitted version, not the published one,
+       and its address did not answer through the KB resolver. No copy of the published version with its licence
+       statement could be read.
+       Jonathan Grix and Donna Lee, "Soft Power, Sports Mega-Events and Emerging States: The Lure of the Politics of
+       Attraction" (Global Society 27(4), 2013, DOI 10.1080/13600826.2013.827632): www.tandfonline.com refused this client
+       (HTTP 403, the article page and its PDF), and so did the University of Birmingham's research portal (HTTP 403);
+       Europe PMC has no copy; the University of Bradford's copy (hdl.handle.net/10454/7195) is the accepted manuscript
+       ("Version: Accepted manuscript", read 19 December 2026), Kent's and Manchester Metropolitan's the submitted
+       version, none of them the published version with its statement.
+       Christian Bueger, "What is maritime security?" (Marine Policy 53, 2015, DOI 10.1016/j.marpol.2014.12.005):
+       www.sciencedirect.com refused this client ("Client Request Error", HTTP 400), and Cardiff University's ORCA, whose
+       copy is the publisher's PDF, answered with a verification page (HTTP 403), which was not got round; Elsevier's own
+       full-text interface (api.elsevier.com) gives without a key only the record (it states CC BY 4.0, which is
+       metadata), and no key is entered; Europe PMC has no copy, nor Bueger's own site (bueger.info, its publications
+       page read 19 December 2026). */
+  licensedPaper({
+    slug: 'illiberal-turn-or-swerve',
+    title: 'The Illiberal Turn or Swerve in Central Europe?',
+    // The byline: Lenka Bustikova (the corresponding author; the byline and the page spell her name so, with no marks) of
+    // Arizona State University and Petra Guasti of Goethe University Frankfurt. Wikidata has Q112342736 ("Lenka
+    // Bustikova", born 1973) and Q95142141 ("Petra Guasti", born 1978), each with no description, no English Wikipedia
+    // article and nothing the shelf's client reads that ties it to the byline, so neither is linked (read 19 December 2026).
+    author: { name: 'Lenka Bustikova', qid: null },
+    coauthors: [{ name: 'Petra Guasti' }],
+    // The work: no Wikidata item for the article was found (wbsearchentities for its title, 19 December 2026).
+    work: { qid: null, written: 2017, published: 2017 },
+    // The span it studies, by its own words: "the immediate post-1989 period" (Introduction), "the polities of the V4
+    // countries after 1989" (Illiberal Swerving and the EU), to "As of 2017" (Conclusion) and the elections of October and
+    // November 2017.
+    era: [1989, 2017],
+    published: 2017,
+    paper: {
+      doi: '10.17645/pag.v5i4.1156', page: 'https://www.cogitatiopress.com/politicsandgovernance/article/view/1156', form: 'pdf', read: '2026-12-19',
+      // The article page offers the paper as a PDF only (its "PDF (free download)" link).
+      file: 'https://www.cogitatiopress.com/politicsandgovernance/article/download/1156/697',
+      journal: 'Politics and Governance', volume: 5, issue: 4, pages: '166–176', pdfPages: 11,
+      pdf: {
+        drop: [/^Politics and Governance, 2017, Volume 5, Issue 4, Pages 166–176 \d+$/],
+        start: 'Abstract',
+        skip: [
+          // the keywords, the issue the article is part of, and the licence line (the rights record carries it)
+          { from: 'Keywords', to: 'tion 4.0 International License (CC BY).' },
+          // the authors' short biographies: nothing about the authors beyond the byline is carried (the shelf's rule)
+          { from: 'About the Authors', to: 'Post-Communist Studies and European Political Science.', line: 'The authors’ biographies, which the published paper prints here under “About the Authors”, are not reproduced: Vitruvian Manager records nothing about a living author beyond the byline. They are in the PDF on the publisher’s page, https://www.cogitatiopress.com/politicsandgovernance/article/view/1156.' },
+        ],
+        headings: {
+          Abstract: 0, '1. Introduction': 2, '2. Illiberal Swerves and Turns': 2, '3. Illiberal Swerving and the EU': 2,
+          '4. Illiberal Swerving and Refugee Crisis': 2, '5. Illiberal Swerving and the Global Economic Crisis': 2, '6. Conclusion': 2,
+          Acknowledgments: 2, 'Conflict of Interests': 2, References: 2,
+        },
+        figures: [
+          // Figure 1 is a picture: the text layer has its caption alone
+          { page: 6, first: null, caption: 'Figure 1.', lines: 4 },
+          { page: 7, first: '0.0%', caption: 'Figure 2.', lines: 2 },
+        ],
+        // the three conditions, a numbered list, each on a line
+        items: [/^\d\) /],
+        // words the text prints with a hyphen that a line's end splits: the radical-right parties, the populist anti-refugee
+        // storm, and Communist and Post-Communist Studies (and Basta and Bustikova's "post-communist Czechoslovakia")
+        hyphens: ['radical-right', 'anti-refugee', 'Post-Communist'],
+        hanging: ['References'],
+        // "Kukiz’15", the Polish movement, stands where note 15 is the next mark
+        notMarks: ['Kukiz’15'],
+        addresses: true,
+      },
+    },
+    licence: {
+      name: 'CC BY 4.0', url: 'https://creativecommons.org/licenses/by/4.0/', page: 'https://www.cogitatiopress.com/politicsandgovernance/article/view/1156', read: '2026-12-19',
+      statement: '© Lenka Bustikova, Petra Guasti. This is an open access article distributed under the terms of the Creative Commons Attribution 4.0 license (http://creativecommons.org/licenses/by/4.0), which permits any use, distribution, and reproduction of the work without further permission provided the original author(s) and source are credited.',
+      also: 'The PDF as published states on its first page: “© 2017 by the authors; licensee Cogitatio (Lisbon, Portugal). This article is licensed under a Creative Commons Attribution 4.0 International License (CC BY).”',
+    },
+    copyright: '© 2017 by the authors; licensee Cogitatio (Lisbon, Portugal)',
+    changesAlso: 'In this paper it also leaves out the authors’ biographies (“About the Authors”), saying so where they stood.',
+    // No position: a comparative study of democratic decline in four states of Central Europe, which describes parties of
+    // every kind and places no party or programme of its own on the line from left to right; the site's course does not
+    // name it or its authors (fe/learning, searched 19 December 2026).
+    positionNone: 'applies-none',
+    // Tagging decisions (see the Prince's for the form), from the cast of 19 December 2026
+    // (bibliotheca/data/cast/illiberal-turn-or-swerve.json, whose overrides give each reason).
+    decisions: {
+      // The book-only names the cast feeds: the leaders and parties by the paper's short names, the scholars of the
+      // references by surname, and the courts, bodies and events as the paper names them.
+      V4: 'Q244323', EU: 'Q458', Orbán: 'Q57641', Babiš: 'Q10819807', Fico: 'Q57606', Kaczyński: 'Q55917',
+      Okamura: 'Q2223090', Zeman: 'Q29032', Kiska: 'Q12762303', Szydło: 'Q4877021',
+      SMER: 'Q821929', 'Self-Defence': 'Q1128266', 'National-Radical Camp': 'Q1969244', 'Our Slovakia': 'Q2532168',
+      'Constitutional Tribunal': 'Q1636999', 'Constitutional Court': 'Q923292',
+      // Four parties by their initials or Slovak name, each where it stands once (the cast places each party by its
+      // name and by these): the lake's LPR is the Luhansk People's Republic.
+      'c02-p05: LPR': 'Q687574', 'c02-p05: SRP': 'Q1128266', 'c02-p13: ONR': 'Q1969244',
+      'c02-p10: Ľudová strana Naše Slovensko': 'Q2532168',
+      // Okamura's two parties and Kotleba, each named once, are below the cast's two mentions and are left; the party
+      // names are left whole, so the lake's "direct democracy", the idea, does not tag them.
+      'Dawn of Direct Democracy': null, 'Freedom and Direct Democracy': null,
+      'World Governance Indicators': 'Q4163513', 'Bertelsmann Foundation': 'Q317555', OLAF: 'Q1138377',
+      'United Nations High Commissioner for Refugees': 'Q132551', 'Day of Independence': 'Q1342323',
+      'refugee crisis': 'Q20857240', 'Euro crisis': 'Q217197',
+      Vachudova: 'Q133830248', 'Deegan-Krause': 'Q111649877', 'Grzymala-Busse': 'Q29834029', Mudde: 'Q2116277',
+      Rupnik: 'Q3159941', Bermeo: 'Q20011411', Greskovits: 'Q112471654', Chambers: 'Q115005708', Czesnik: 'Q68125622',
+      Dearden: 'Q108542711', Ginsburg: 'Q16199435', Gyárfášová: 'Q112367838', Huq: 'Q79969382', Innes: 'Q113145588',
+      Jasiewicz: 'Q14629232', Kitschelt: 'Q5734806', Kopecky: 'Q63798888', Kopstein: 'Q55614998', Kriesi: 'Q41554439',
+      Markowski: 'Q9302587', Schimmelfennig: 'Q108591', Sikk: 'Q135244180', Stockemer: 'Q42345737', Thelen: 'Q30069795',
+      Toka: 'Q112475445',
+      // The Constitutional Court of c02-p02 is Slovakia's (Mečiar's gambit "failed due to political opposition and the
+      // Constitutional Court (2000)"), which the cast cannot place under a name it gives Hungary's court: left untagged.
+      'c02-p02: Constitutional Court': null,
+      // Václav Klaus Jr. (c02-p05), "the nationalist Eurosceptic" who "ran on the ballot of his father’s former party": the
+      // son, not the lake's Václav Klaus, and named once, so left untagged. ODS is that party, the Civic Democratic Party
+      // (the lake's ODS is a war's operation); the "mainstream Social Democrats" of the 2017 Czech elections are the
+      // Czech Social Democratic Party.
+      'c02-p05: Václav Klaus': null, ODS: 'Q828099', 'Social Democrats': 'Q341148',
+      // The reference list's places of publication, as in Regimes of the World: Oxford and Cambridge are the towns,
+      // Princeton is left; "Glasgow, UK" is the United Kingdom of today. The Oxford of "The Oxford handbook" is a title.
+      Oxford: 'Q34217', Cambridge: 'Q350', Princeton: null, UK: 'Q145',
+      'c09-p08: Oxford #1': null, 'c09-p27: Oxford #1': null,
+      // Not names here: "Paper presented at …", "Swiss Political Science Review" and the "UCLA Law Review" (journals),
+      // the "Manifesto of the White Heterosexual Man" (a title).
+      Paper: null, paper: null, Swiss: null, UCLA: null, Man: null,
+      // Titles standing alone (the Polish President of c01-p08, PM Fico): no names.
+      President: null, PM: null,
+      // Iyanatul Islam, the co-author of the references' Verick and Islam (2010), is not the religion.
+      ...at('Islam', null, 'c05-p02', 'c09-p55'),
+      // The wars, by their whole phrase (c04-p01, "refugees from the Yugoslav wars"): the lake writes Wars.
+      'Yugoslav wars': 'Q242352',
+    },
+  }),
+  licensedPaper({
+    slug: 'global-nationalism-covid-19',
+    title: 'Global Nationalism in Times of the COVID-19 Pandemic',
+    // The byline: Florian Bieber alone. Wikidata Q1429596 (Florian Bieber, "Austrian political scientist", born 1973,
+    // with an English Wikipedia article of that name) is plainly his: the paper cites his own Debating Nationalism (2020)
+    // and thanks the University of Graz (read 19 December 2026). Nothing beyond the byline is recorded.
+    author: { name: 'Florian Bieber', qid: 'Q1429596' },
+    // The work: Wikidata Q95624604 (the article, "published on 27 April 2020", its first publication online), read 19
+    // December 2026; the issue that carries it is of January 2022.
+    work: { qid: 'Q95624604', written: 2020, published: 2020 },
+    // The span it studies, by its own words: nationalism's recent trajectory, since the far right "has entered the
+    // political mainstream after 2001" (Recent Trajectory of Nationalism, after Mudde), to the pandemic's first weeks, the
+    // reports of "March 19–April 1, 2020" (Disease, Nationalism, and Bias).
+    era: [2001, 2020],
+    published: 2020,
+    paper: {
+      doi: '10.1017/nps.2020.35', page: 'https://www.cambridge.org/core/journals/nationalities-papers/article/global-nationalism-in-times-of-the-covid19-pandemic/3A7F44AFDD6AC117AE05160F95738ED4',
+      form: 'cambridge-html', read: '2026-12-19',
+      // Cambridge Core's article page gives the whole text as HTML (its JATS): the abstract, the opening section, the two
+      // sections with their subsections, the financial support and disclosure, five notes and the references. The issue
+      // is Volume 50, Issue 1 (the Special Issue on Pandemic Nationalism), January 2022, pp. 13–25: thirteen pages.
+      journal: 'Nationalities Papers', volume: 50, issue: 1, pages: '13–25', pdfPages: 13,
+      // The paper prints its opening section, after its epigraph, with no heading; the reader's table of contents needs a
+      // title for it, and VM's is the plain one (the page's own contents list begins with the next section).
+      opening: 'Introduction',
+    },
+    licence: {
+      name: 'CC BY 4.0', url: 'https://creativecommons.org/licenses/by/4.0/', read: '2026-12-19',
+      page: 'https://www.cambridge.org/core/journals/nationalities-papers/article/global-nationalism-in-times-of-the-covid19-pandemic/3A7F44AFDD6AC117AE05160F95738ED4',
+      statement: 'This is an Open Access article, distributed under the terms of the Creative Commons Attribution licence (http://creativecommons.org/licenses/by/4.0/), which permits unrestricted re-use, distribution, and reproduction in any medium, provided the original work is properly cited.',
+      also: 'The article page gives its copyright beside the licence: “Copyright © The Author(s), 2020. Published by Cambridge University Press.” Europe PMC and PubMed Central carry the same text under the same licence (PMC7242772).',
+    },
+    copyright: '© The Author(s), 2020. Published by Cambridge University Press',
+    // The epigraph, "We are all nationalists now.", is Nigel Farage's (the references' Farage 2020): five words, kept as
+    // the paper prints them, with its credit, as a short quotation in a work under review; the leave-out rule is for a
+    // figure, a table or a long quotation credited to someone else (decision of 19 December 2026).
+    // No position: a survey of how the pandemic bears on nationalism around the world, which places no party or programme
+    // of its own on the line from left to right; the site's course does not name it or its author (fe/learning, searched
+    // 19 December 2026).
+    positionNone: 'applies-none',
+    decisions: {
+      // The book's own names that Wikidata does not give its item (the cast's local overrides, given back here), and the
+      // paper's EU throughout (the European Union, which the lake has; as on Bustikova and Guasti's paper).
+      EU: 'Q458', Trump: 'Q22686', Bieber: 'Q1429596', 'New York Times': 'Q9684', 'High Commissioner on National Minorities': 'Q2472167',
+      // Other forms of the cast's names: the HCNM of the citations, the FRA's and the two offices' whole names (which
+      // keep "Human Rights", "UN" and "European Union" inside them from being tagged alone), the film's German title.
+      HCNM: 'Q2472167', 'Fundamental Rights Agency': 'Q48790', 'Office for Democratic Institutions and Human Rights': 'Q2992941',
+      'Office of the United Nations High Commissioner for Human Rights': 'Q656812', 'Der Ewige Jude': 'Q165642', 'Ewige Jude': 'Q165642',
+      'Alternative for Germany': 'Q6721203', // the party by its whole name (c02-p19, c02-p27): the lake wrote Germany
+      // At one place each: the initials, the British spelling and the surname of names the cast places by their whole form.
+      'c02-p12: Pew Research Centre': 'Q1635722', 'c02-p27: FPÖ': 'Q131692', 'c06-p22: Farage': 'Q318471', 'c06-p19: Erlanger': 'Q3499215',
+      'c06-p60: Spinney': 'Q30152437',
+      // Scholars and writers cited by surname (the cast's local overrides), and the full names the text gives two of them.
+      Krastev: 'Q2340462', 'Ivan Krastev': 'Q2340462', Rachman: 'Q5559654', 'Gideon Rachman': 'Q5559654', Harari: 'Q2484404',
+      Snyder: 'Q747312', Sunstein: 'Q956164', Vermeule: 'Q4685407', 'Malešević': 'Q7524414', Horowitz: 'Q4144804', Eberhardt: 'Q18098124',
+      Nagle: 'Q50591750', Capoccia: 'Q5563799', Kelemen: 'Q104865410', Bonikowski: 'Q96125582', Ozkirimli: 'Q6048963', Dzankic: 'Q100324360',
+      Rantanen: 'Q112843159', Speit: 'Q500735', Tisdall: 'Q7519902', Strittmatter: 'Q1721347', Daragahi: 'Q4946933', Bartholomew: 'Q50365765',
+      Jeung: 'Q107294825', Koch: 'Q1515600',
+      // The lake's own entries under the paper's forms: Cas Mudde (Mudde 2019, 2020) and Stephen M. Walt (c03-p01).
+      Mudde: 'Q2116277', Walt: 'Q535356', 'Stephen M. Walt': 'Q535356',
+      // Regions, parties, a revolution and two crises by their whole phrase (the lake keeps them for other books).
+      'North America': 'Q49', 'Latin America': 'Q12585', 'Central Europe': 'Q27509', // the lake wrote North alone as Northern Ireland
+      Republicans: 'Q29468', Democrats: 'Q29552', // the US parties’ supporters (c02-p12): the lake picked a French party
+      'Fratelli d’Italia': 'Q1757843', // Brothers of Italy (c02-p19)
+      'Russian revolution': 'Q8729', // “the end of World War I, the Russian revolution, and the breakup of major empires” (c02-p02)
+      // The two crises by the paper's phrases (the cast's overrides): the European sovereign-debt
+      // crisis, “the Eurozone crisis between 2010–2012” (c02-p36), and the European migrant crisis, “the so-called
+      // migration crisis” of 2015–2016 (c02-p10, c02-p13, c02-p38).
+      'Eurozone crisis': 'Q217197', 'migration crisis': 'Q20857240',
+      'German Federal Republic': 'Q183', // “the current German Federal Republic” (c02-p45): the lake wrote Republic alone
+      // Ideas the Master Index has, in the paper's words (the lake keeps these forms for other books).
+      'far right': 'Q204481', 'nation-state': 'Q179671', citizenship: 'Q42138', naturalization: 'Q841440',
+      // Not these: other people of the same surname (Steven P. Wallace, Rita Chin, Lili Bayer, a Johnson of the Financial
+      // Times; the given names Rita, Maria, Matthew), the newspapers and publishers of the references, and the European
+      // New Right (Sharpe 2017; the lake's New Right is an Israeli party).
+      Wallace: null, Chin: null, Bayer: null, 'c06-p35: Johnson': null, Rita: null, Maria: null, Matthew: null,
+      'Washington Post': null, 'LA Times': null, Bloomsbury: null, 'European New Right': null,
+      // Places of publication, as on the other papers: Oxford and Cambridge the cities, Princeton left; the presses and a
+      // journal named for a university left whole.
+      Oxford: 'Q34217', Cambridge: 'Q350', Princeton: null, 'Oxford University Press': null, 'Cambridge University Press': null,
+      'Princeton University Press': null, 'University of California Press': null, 'Cambridge Review of International Affairs': null,
+    },
+  }),
 ];
 
 /* The EU term (S0 of the scholar design, 16 November 2026). Copyright in the European Union lasts for the life of the

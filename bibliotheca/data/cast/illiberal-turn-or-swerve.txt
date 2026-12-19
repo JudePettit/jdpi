@@ -1,0 +1,236 @@
+The Illiberal Turn or Swerve in Central Europe?: the cast — 149 names the lake does not know, seen at least twice (Wikidata: 0 requests, 1303 answers from the cache)
+  resolved 71 into 68 records: 68 auto (fed to the lake), 0 review (fed once a human flips them); 29 unresolved; 49 skipped by the overrides
+  threshold 0.75; 114 overrides; era 1989–2017, names bound to 2017 (2017 for a name only a note uses)
+
+Auto: fed to the lake: 68
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.84  Q244323    organisation 1991–       V4 (56) + Visegrad Four                         Visegrád Group — cultural and political alliance in Central Europe
+  0.62  Q458       polity       1993–       EU (53)                                         European Union — political and economic union of 27 European states
+  0.69  Q57641     person       1963–       Orbán (15)                                      Viktor Orbán — Prime Minister of Hungary (1998–2002; 2010–2026) (born 1963)
+  0.70  Q10819807  person       1954–       Babiš (12)                                      Andrej Babiš — Czech politician and businessman, Prime Minister of the Czech Republic
+  0.76  Q900636    place        2010–       CEE (10)                                        Central and Eastern Europe — geographic and cultural region of Europe
+  0.93  Q387006    organisation 1988–       FIDESZ (10)                                     Fidesz — Hungarian political party
+  0.67  Q133830248 person       1969–       Vachudova (6)                                   Milada Anna Vachudová — American political scientist
+  0.59  Q1636999   null         1986–       Constitutional Tribunal (5)                     Constitutional Tribunal of the Republic of Poland — constitutional court
+  0.60  Q55917     person       1949–       Kaczyński (5)                                   Jarosław Kaczyński — 13th Prime Minister of the Republic of Poland
+  0.43  Q4163513   null                     WGI (5) + World Governance Indicators           Worldwide Governance Indicators — six key dimensions of governance researched by the World Bank
+  0.54  Q111649877 person                   Deegan-Krause (4)                               Kevin Deegan-Krause — American political science researcher
+  0.62  Q57606     person       1964–       Fico (4)                                        Robert Fico — Prime Minister of Slovakia since 2023
+  0.64  Q29834029  person       1970–       Grzymala-Busse (4)                              Anna Grzymala-Busse — American political scientist
+  0.86  Q633442    organisation 2003–       Jobbik (4)                                      Jobbik — Hungarian political party
+  0.61  Q2116277   person       1967–       Mudde (4)                                       Cas Mudde — Dutch political scientist
+  0.53  Q3159941   person       1950–       Rupnik (4)                                      Jacques Rupnik — French historian of modern age, historian of eastern europe, political scientist,
+  0.63  Q29032     person       1944–       Zeman (4)                                       Miloš Zeman — Czech politician, president of the Czech Republic from 2013 to 2023
+  0.47  Q20011411  person       1951–       Bermeo (3)                                      Nancy Bermeo — American political scientist, and professor
+  0.60  Q317555    organisation 1977–       Bertelsmann Foundation (3)                      Bertelsmann Stiftung — German non-profit foundation, headquartered in Gütersloh
+  0.74  Q27509     place                    Central Europe (3)                              Central Europe — region of Europe
+  0.40  Q923292    null         1989–       Constitutional Court (3)                        Constitutional Court of Hungary — constitutional court
+  0.74  Q27468     place                    Eastern Europe (3)                              Eastern Europe — eastern part of Europe
+  0.48  Q112471654 person       1953–       Greskovits (3)                                  Béla Greskovits — Hungarian economist and political scientist
+  0.77  Q1384      polity       1788–       NY (3)                                          New York — state of the United States of America
+  0.55  Q2223090   person       1972–       Okamura (3)                                     Tomio Okamura — Czech far-right politician
+  0.59  Q20857240  null         2014–2016   refugee crisis (3)                              European migrant crisis — 2010s migrant crisis in the European Union
+  0.58  Q821929    organisation 1999–       SMER (3)                                        Direction – Social Democracy — Slovak political party
+  0.76  Q1461181   organisation 1989–       All-Polish Youth (2) + Młodzież Wszechpolska    All-Polish Youth — Polish nationalistic youth wing
+  0.70  Q239       place                    Brussels (2)                                    Brussels — municipality in the Brussels-Capital Region and capital of Belgium
+  0.86  Q757391    organisation 1991–       Central European University (2)                 Central European University — University in Vienna and Budapest
+  0.43  Q115005708 person       2000–       Chambers (2)                                    Simone Chambers — American political scientist
+  0.61  Q68125622  person       1975–       Czesnik (2)                                     Mikołaj Cześnik — Polish political scientist
+  0.37  Q108542711 person                   Dearden (2)                                     Lizzie Dearden — journalist with The Independent
+  0.57  Q4916      null         1999–       Euro (2)                                        euro — currency of most countries in the European Union
+  0.64  Q1518827   null         1952–       European Court of Justice (2)                   European Court of Justice — supreme court in the European Union, one of two constituent courts of 
+  0.47  Q16199435  person       1968–       Ginsburg (2)                                    Tom Ginsburg — American constitutional scholar (1968-)
+  0.60  Q112367838 person       1957–       Gyárfášová (2)                                  Oľga Gyárfášová — Slovak sociologist and university teacher
+  0.46  Q79969382  person       1974–       Huq (2)                                         Aziz Z. Huq — American legal scholar
+  0.35  Q113145588 person                   Innes (2)                                       Abby Innes — associate professor in political economy at the London School of Economics and Politi
+  0.45  Q14629232  person       1949–       Jasiewicz (2)                                   Krzysztof Jasiewicz — Polish/American sociologist (born 1949), Professor in Lexington
+  0.63  Q5734806   person       1955–       Kitschelt (2)                                   Herbert Kitschelt — American political scientist
+  0.43  Q63798888  person       1967–       Kopecky (2)                                     Petr Kopecký — Professor of Comparative Studies Political Parties and Party Systems at Leiden Univ
+  0.63  Q55614998  person       1961–       Kopstein (2)                                    Jeffrey Kopstein — American historian
+  0.46  Q41554439  person       1949–       Kriesi (2)                                      Hanspeter Kriesi — Swiss political scientist
+  0.82  Q20740347  organisation 2015–       Kukiz’15 (2)                                    Kukiz'15 — Populist political movement in Poland founded in 2015 by the rock star Paweł Kukiz
+  0.74  Q12585     place                    Latin America (2)                               Latin America — region of the Americas where Romance languages are primarily spoken
+  0.83  Q687574    organisation 2001–       League of Polish Families (2)                   League of Polish Families — political party
+  0.78  Q84        place        47–         London (2)                                      London — capital and largest city of England and the United Kingdom
+  0.47  Q9302587   person       1957–       Markowski (2)                                   Radosław Markowski — Polish sociologist
+  0.87  Q49330     organisation 1971–       Medecins sans Frontieres (2)                    Médecins Sans Frontières — international humanitarian medical non-governmental organisation
+  0.57  Q1969244   organisation 1993–       National-Radical Camp (2)                       National Radical Camp — Polish far-right movement (1993-)
+  0.59  Q1699392   null                     Opposition Agreement (2)                        Opposition Agreement — political agreement between two major parties in the Czech Republic
+  0.74  Q2532168   organisation 2009–       Our Slovakia (2)                                Kotlebists – People's Party Our Slovakia — far-right Slovak political party
+  0.77  Q1508259   work         1851–       Routledge (2)                                   Routledge — British multinational academic publisher founded in 1836
+  0.63  Q108591    person       1963–       Schimmelfennig (2)                              Frank Schimmelfennig — German political scientist
+  0.67  Q1128266   organisation 1992–2012   Self-Defence (2)                                Self-Defence of the Republic of Poland — political party
+  0.43  Q135244180 person       1975–       Sikk (2)                                        Allan Sikk — Estonian political scientist (born 1975)
+  0.35  Q42345737  person                   Stockemer (2)                                   Daniel Stockemer — Canadian political scientist
+  0.64  Q30069795  person       1956–       Thelen (2)                                      Kathleen Thelen — American political scientist
+  0.43  Q112475445 person       1962–       Toka (2)                                        Gábor Tóka — Hungarian sociologist, political scientist
+  0.60  Q132551    organisation 1950–       United Nations High Commissioner for Refugees   Office of the United Nations High Commissioner for Refugees — United Nations agency mandated to pr
+  0.70  Q270       place                    Warsaw (2)                                      Warsaw — capital and largest city of Poland
+  0.81  Q670897    organisation 1885–       Arizona State University (1)                    Arizona State University — public university in Tempe, Arizona, US
+  0.37  Q1342323   null         1937–       Day of Independence (1)                         National Independence Day — public holiday in Poland commemorating the anniversary of restoration 
+  0.39  Q217197    null         2010–       Euro crisis (1)                                 European sovereign-debt crisis — multi-year debt crisis in multiple EU countries since late 2009
+  0.60  Q748216    null         1973–       Eurobarometer (1)                               Eurobarometer — survey methodology
+  0.22  Q1138377   null         1999–       OLAF (1)                                        European Anti-Fraud Office — European Union agency investigating cases of fraud and corruption inv
+  0.58  Q1478920   null         1991–       Radio Maryja (1)                                Radio Maryja — religious and political socially conservative Polish radio station
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 46, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "V4": 'Q244323', // Visegrád Group (in the shelf)
+  "EU": 'Q458', // European Union (in the shelf)
+  "Orbán": 'Q57641', // Viktor Orbán (in the shelf)
+  "Babiš": 'Q10819807', // Andrej Babiš (in the shelf)
+  "Vachudova": 'Q133830248', // Milada Anna Vachudová (in the shelf)
+  "Constitutional Tribunal": 'Q1636999', // Constitutional Tribunal of the Republic of Poland (in the shelf)
+  "Kaczyński": 'Q55917', // Jarosław Kaczyński (in the shelf)
+  "World Governance Indicators": 'Q4163513', // Worldwide Governance Indicators (in the shelf)
+  "Deegan-Krause": 'Q111649877', // Kevin Deegan-Krause (in the shelf)
+  "Fico": 'Q57606', // Robert Fico (in the shelf)
+  "Grzymala-Busse": 'Q29834029', // Anna Grzymala-Busse (in the shelf)
+  "Mudde": 'Q2116277', // Cas Mudde (in the shelf)
+  "Rupnik": 'Q3159941', // Jacques Rupnik (in the shelf)
+  "Zeman": 'Q29032', // Miloš Zeman (in the shelf)
+  "Bermeo": 'Q20011411', // Nancy Bermeo (in the shelf)
+  "Bertelsmann Foundation": 'Q317555', // Bertelsmann Stiftung (in the shelf)
+  "Constitutional Court": 'Q923292', // Constitutional Court of Hungary (in the shelf)
+  "Greskovits": 'Q112471654', // Béla Greskovits (in the shelf)
+  "Okamura": 'Q2223090', // Tomio Okamura (in the shelf)
+  "refugee crisis": 'Q20857240', // European migrant crisis (in the shelf)
+  "SMER": 'Q821929', // Direction – Social Democracy (in the shelf)
+  "Chambers": 'Q115005708', // Simone Chambers (in the shelf)
+  "Czesnik": 'Q68125622', // Mikołaj Cześnik (in the shelf)
+  "Dearden": 'Q108542711', // Lizzie Dearden (in the shelf)
+  "Ginsburg": 'Q16199435', // Tom Ginsburg (in the shelf)
+  "Gyárfášová": 'Q112367838', // Oľga Gyárfášová (in the shelf)
+  "Huq": 'Q79969382', // Aziz Z. Huq (in the shelf)
+  "Innes": 'Q113145588', // Abby Innes (in the shelf)
+  "Jasiewicz": 'Q14629232', // Krzysztof Jasiewicz (in the shelf)
+  "Kitschelt": 'Q5734806', // Herbert Kitschelt (in the shelf)
+  "Kopecky": 'Q63798888', // Petr Kopecký (in the shelf)
+  "Kopstein": 'Q55614998', // Jeffrey Kopstein (in the shelf)
+  "Kriesi": 'Q41554439', // Hanspeter Kriesi (in the shelf)
+  "Markowski": 'Q9302587', // Radosław Markowski (in the shelf)
+  "National-Radical Camp": 'Q1969244', // National Radical Camp (in the shelf)
+  "Our Slovakia": 'Q2532168', // Kotlebists – People's Party Our Slovakia (in the shelf)
+  "Schimmelfennig": 'Q108591', // Frank Schimmelfennig (in the shelf)
+  "Self-Defence": 'Q1128266', // Self-Defence of the Republic of Poland (in the shelf)
+  "Sikk": 'Q135244180', // Allan Sikk (in the shelf)
+  "Stockemer": 'Q42345737', // Daniel Stockemer (in the shelf)
+  "Thelen": 'Q30069795', // Kathleen Thelen (in the shelf)
+  "Toka": 'Q112475445', // Gábor Tóka (in the shelf)
+  "United Nations High Commissioner for Refugees": 'Q132551', // Office of the United Nations High Commissioner for Refugees (in the shelf)
+  "Day of Independence": 'Q1342323', // National Independence Day (in the shelf)
+  "Euro crisis": 'Q217197', // European sovereign-debt crisis (in the shelf)
+  "OLAF": 'Q1138377', // European Anti-Fraud Office (in the shelf)
+
+Skipped by the overrides: 49
+  "Hungarian" (11) → Q168082 Hungarian State Railways: an adjective or a people’s name: peoples are counted and left, as in the other books’ casts
+  "Slovak" (9) → Q214 Slovakia: an adjective or a people’s name: peoples are counted and left, as in the other books’ casts
+  "Czech" (8) → Q213 Czech Republic: an adjective or a people’s name: peoples are counted and left, as in the other books’ casts
+  "Figure" (8) → Q77881408 Figure: a word of the text (a month, a heading, a caption, an editor’s mark), not a name
+  "October" (8) → Q124307785 October: a word of the text (a month, a heading, a caption, an editor’s mark), not a name
+  "European" (7) → Q458 European Union: an adjective or a people’s name: peoples are counted and left, as in the other books’ casts
+  "Polish" (7) → Q172107 Polish–Lithuanian Commonwealth: an adjective or a people’s name: peoples are counted and left, as in the other books’ casts
+  "Eds" (6) → Q12897 Pelé: a word of the text (a month, a heading, a caption, an editor’s mark), not a name
+  "Hanley" (6) → Q7660717 Sylvanus Charles Thorp Hanley: S. Hanley of the references: no item read is plainly theirs; the pick is another (19 December 2026)
+  "Bernhard" (5) → Q188411 Bernard of Clairvaux: M. Bernhard (Bernhard & Karakoç 2011; Bernhard 2015) of the references: no item read is plainly theirs; the pick is another (19 December 2026)
+  "Haughton" (4) → Q2071824 Haughton: T. Haughton of the references: no item read is plainly theirs; the pick is another (19 December 2026)
+  "Siroky" (4) → Q27463458 Široký: D. Siroky of the references: no item read is plainly theirs; the pick is another (19 December 2026)
+  "Stanley" (4) → Q181900 Stan Lee: B. Stanley of the references: no item read is plainly theirs; the pick is another (19 December 2026)
+  "Zalan" (4) → Q248898 Zălan: E. Zalan, EUobserver of the references: no item read is plainly theirs; the pick is another (19 December 2026)
+  "Lewis" (3) → Q38082 Lewis Carroll: P. G. Lewis of the references: no item read is plainly theirs; the pick is another (19 December 2026)
+  "Muslims" (3) → Q1674069 Islam in the United Kingdom: an adjective or a people’s name: peoples are counted and left, as in the other books’ casts
+  "NGOs" (3) → Q101014400 Ngosa Sunzu: a common noun (non-governmental organisations)
+  "Political Studies" (3) → Q115683605 Political Studies and Research Institute: part of the journal title Comparative Political Studies
+  "August" (2) → Q84 London: a word of the text (a month, a heading, a caption, an editor’s mark), not a name
+  "Bahna" (2) → Q4074806 Bahna: M. Bahna of the references: no item read is plainly theirs; the pick is another (19 December 2026)
+  "Basta" (2) → Q3986754 Basta: K. Basta of the references: no item read is plainly theirs; the pick is another (19 December 2026)
+  "Catholic" (2) → Q9592 Catholic Church: an adjective or a people’s name: peoples are counted and left, as in the other books’ casts
+  "Cuffe" (2) → Q66655 Kaufdorf: J. Cuffe of the references: no item read is plainly theirs; the pick is another (19 December 2026)
+  "Dunai" (2) → Q1653 Danube: M. Dunai, Reuters of the references: no item read is plainly theirs; the pick is another (19 December 2026)
+  "Dyke" (2) → Q150679 Anthony van Dyck: J. Dyke of The Guardian (the references’ Dyke, 2017): no item read is plainly his; the pick is a painter
+  "Ed" (2) → Q23436 Edinburgh: a word of the text (a month, a heading, a caption, an editor’s mark), not a name
+  "Epstein" (2) → Q2904131 Jeffrey Epstein: R. A. Epstein of the references: no item read is plainly theirs; the pick is another (19 December 2026)
+  "Eurosceptic" (2) → Q16351296 Action Party: an adjective or a people’s name: peoples are counted and left, as in the other books’ casts
+  "Frontieres" (2) → Q49330 Médecins Sans Frontières: the last word of Medecins sans Frontieres, which the cast places whole
+  "Hawkins" (2) → Q982662 Hawkins: K. Hawkins of the references: no item read is plainly theirs; the pick is another (19 December 2026)
+  "He" (2) → Q41 Greece: a word of the text (a month, a heading, a caption, an editor’s mark), not a name
+  "High Commissioner" (2) → Q132551 Office of the United Nations High Commissioner for Refugees: part of “United Nations High Commissioner for Refugees”, which the cast places whole
+  "January" (2) → Q223786 January Jones: a word of the text (a month, a heading, a caption, an editor’s mark), not a name
+  "Jenne" (2) → Q242720 Jenne: E. K. Jenne of the references: no item read is plainly theirs; the pick is another (19 December 2026)
+  "Jews" (2) → Q78691551 People: an adjective or a people’s name: peoples are counted and left, as in the other books’ casts
+  "July" (2) → Q16183076 July: a word of the text (a month, a heading, a caption, an editor’s mark), not a name
+  "Levitz" (2) → Q351188 Paul Levitz: P. Levitz of the references: no item read is plainly theirs; the pick is another (19 December 2026)
+  "Malová" (2) → Q20860754 Málová: D. Malová of the references: no item read is plainly theirs; the pick is another (19 December 2026)
+  "Medecins" (2) → Q49330 Médecins Sans Frontières: the first word of Medecins sans Frontieres, which the cast places whole
+  "Nalepa" (2) → Q15145575 Alfred Nalepa: M. Nalepa of the references: no item read is plainly theirs; the pick is another (19 December 2026)
+  "Nolan" (2) → Q335039 Nolan Bushnell: D. Nolan, The Telegraph of the references: no item read is plainly theirs; the pick is another (19 December 2026)
+  "Pappas" (2) → Q230563 Irene Papas: T. S. Pappas of the references: no item read is plainly theirs; the pick is another (19 December 2026)
+  "Paradoxically" (2) → Q18945319 Paradoxically, Yours: a word of the text (a month, a heading, a caption, an editor’s mark), not a name
+  "Pauwels" (2) → Q318547 Ferdinand Pauwels: T. Pauwels of the references: no item read is plainly theirs; the pick is another (19 December 2026)
+  "Read" (2) → Q161491 Reading: M. Read of the references: no item read is plainly theirs; the pick is another (19 December 2026)
+  "Roma" (2) → Q218 Romania: an adjective or a people’s name: peoples are counted and left, as in the other books’ casts
+  "Shelef" (2) → Q7493584 Sheleph: N. Shelef of the references: no item read is plainly theirs; the pick is another (19 December 2026)
+  "Source" (2) → Q106512627 Source: a word of the text (a month, a heading, a caption, an editor’s mark), not a name
+  "Tucker" (2) → Q2051179 Tucker: J. Tucker of the references: no item read is plainly theirs; the pick is another (19 December 2026)
+
+Unresolved: 29
+  "Bustikova" (11): Wikidata has no item of that name
+        c01-p05: …unctuated episode(s) of a liberal expansion ([Bustikova], 2014). Moreover, the current revolt against…
+  "Retrieved" (9): no candidate fits: Q4659205 A Retrieved Reformation (undated and little known (5 sitelinks): a namesake); Q133512050 Retrieved from the Future (undated and little known (0 sitelinks): a namesake)
+        c09-p12: …n against refugees intensifies. Independent. [Retrieved] from http://www.independent.co.uk/news/world…
+  "Guasti" (8): no candidate fits: Q18504816 Guasti (undated and little known (4 sitelinks): a namesake); Q3778447 Guasticce (undated and little known (8 sitelinks): a namesake)
+        c02-p07: … intent on undermining national sovereignty ([Guasti], 2016). In Hungary, Orbán pioneered attacks …
+  "Journal" (7): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p02: …ermeo, N. (2016). On democratic backsliding. [Journal] of Democracy, 27(1), 5–19.
+  "Hungarians" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p07: …at xenophobic mobilization, and the votes of [Hungarians] living abroad, will help the party to win th…
+  "Euroscepticism" (5): Wikidata has no item of that name
+        c04-p11: …2017), but it also transformed the nature of [Euroscepticism]. Initially, Euroscepticism was fueled by fea…
+  "Hagopian" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p03: …untries (Figure 1). We recode the data using [Hagopian]’s (2005) three dimensions of strength, effec…
+  "Pop-Eleches" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-n03: …2017); cf. Grzymala-Busse (2017); Levitz and [Pop-Eleches] (2010); Pop-Eleches and Tucker (2017).
+  "European Politics" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p18: …cal competition in East Central Europe. East [European Politics] and Societies, 17(1), 64–73.
+  "Mansfeldova" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-n02: …esnik (2016); Stanley (2008); cf. Kitschelt, [Mansfeldova], Markowski and Toka (1999).
+  "November" (3): no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)
+        c01-p07: …t 30%) and radical right (10.6%) forces, the [November] 2017 Slovak regional elections saw the victo…
+  "President Zeman" (3): Wikidata has no item of that name
+        c02-p16: …cal platform. However, Babiš is aligned with [President Zeman] who strategically polarizes the electorate u…
+  "Societies" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p18: …t Central Europe. East European Politics and [Societies], 17(1), 64–73.
+  "Aron Suba" (2): Wikidata has no item of that name
+        c02-n12: …res (2016); Dearden (2017). Discussions with [Aron Suba].
+  "East Central Europe" (2): no candidate fits: Q16389571 East-Central Europe (undated and little known (10 sitelinks): a namesake)
+        c09-p16: …he hollowing and backsliding of democracy in [East Central Europe]. Global Policy, 6(S1), 28–37.
+  "EU28" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p08: …ll, trust in Poland and Hungary is above the [EU28] average, while the trust in the Czech Republ…
+  "Finally" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p03: …een previous dips in the governance metrics. [Finally], it also shows that illiberal swerving is te…
+  "Jancirova" (2): Wikidata has no item of that name
+        c04-p13: … the core of deepening European integration ([Jancirova], 2017). At the same time, the Slovak governm…
+  "Journal of European Public Policy" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p15: …s in postcommunist Europe after enlargement. [Journal of European Public Policy], 15(6), 795–805.
+  "June" (2): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c09-p40: Nolan, D. (2016, [June] 19). Hungarian prime minister Viktor Orbán i…
+  "Karakoç" (2): no candidate fits: Q1889407 Karakoç (undated and little known (10 sitelinks): a namesake); Q10777151 Karakoç (undated and little known (7 sitelinks): a namesake); Q16388110 Karakoç (undated and little known (5 sitelinks): a namesake)
+        c01-n02: [1] On disruptions see Bernhard and [Karakoç] (2011); Hanley and Sikk (2016); Deegan-Kraus…
+  "Moreover" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p05: …s) of a liberal expansion (Bustikova, 2014). [Moreover], the current revolt against liberalism is no…
+  "Prime Minister" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p16: … dividing line between Babiš, the designated [Prime Minister] as of the October 2017 election, and the lea…
+  "S1" (2): no candidate fits: Q2579762 S1 (Berlin) (undated and little known (10 sitelinks): a namesake)
+        c09-p16: …acy in East Central Europe. Global Policy, 6([S1]), 28–37.
+  "Schlipphak" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p02: …han impugning the EU for the illiberal turn ([Schlipphak] & Treib, 2017), or for its inability to thwa…
+  "Sedelmeier" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p05: Epstein and [Sedelmeier] (2008) contend that the EU accession improve…
+  "Slosiarik" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-n06: …tility in Slovakia see Gyárfášová, Bahna and [Slosiarik] (2017).
+  "Treib" (2): no candidate fits: Q1537570 Treib (undated and little known (4 sitelinks): a namesake); Q134387084 Treib-Seelisberg-Bahn AG (undated and little known (0 sitelinks): a namesake); Q141787018 Q141787018 (undated and little known (0 sitelinks): a namesake)
+        c03-p02: … the EU for the illiberal turn (Schlipphak & [Treib], 2017), or for its inability to thwart it (J…
+  "Verick" (2): no candidate fits: Q21717946 Q21717946 (undated and little known (1 sitelinks): a namesake)
+        c05-p02: …ontraction and moderate labor market impact ([Verick] & Islam, 2010, p. 29). The economic crisis w…

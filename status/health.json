@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-18T15:53:44.090Z",
+  "generated": "2026-12-19T15:06:01.009Z",
   "ok": false,
   "problems": 4,
   "failing": [
     {
       "name": "OSINT sanctions index",
       "what": "osint/data/sanctions-index.json",
-      "detail": "3 days old, limit 2 days (sanctions-refresh.yml)"
+      "detail": "4 days old, limit 2 days (sanctions-refresh.yml)"
     },
     {
       "name": "War Focus refresh",
@@ -24,5 +24,5 @@
       "detail": "last scheduled run failure on 2026-12-05 04:42 UTC: https://github.com/JudePettit/jdpi/actions/runs/47480083049"
     }
   ],
-  "run": "https://github.com/JudePettit/jdpi/actions/runs/50331587346"
+  "run": "https://github.com/JudePettit/jdpi/actions/runs/50502665275"
 }

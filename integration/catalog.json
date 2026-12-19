@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T20:59:11.395Z",
+  "generated": "2026-12-19T21:33:59.785Z",
   "name": "Vitruvian Manager data catalogue",
   "publisher": "JDP-Iq",
   "description": "Every public dataset in Vitruvian Manager (VM, by JDP-Iq), with its fields, size, licence and sources. Read-only; no keys. Files are static JSON on this site; the MCP server (/mcp) and the JSON API (/api/v1/) query them with row and size caps.",
@@ -1136,7 +1136,7 @@
           "description": "Soft-news class when the story is not hard news: s sport, e entertainment, l lifestyle; absent for news"
         }
       ],
-      "rows": 5985,
+      "rows": 5953,
       "licence": "Headlines, standfirsts and links © their publishers, quoted for reference; selection and metadata © JDP-Iq.",
       "sources": [
         "RSS and Atom feeds of the publishers listed in intelligence-briefing-sources",
@@ -1145,7 +1145,7 @@
       "updated": "2026-12-19",
       "refresh": "twice daily",
       "page": "q/briefing.html",
-      "bytes": 2616481
+      "bytes": 2601644
     },
     {
       "id": "intelligence-briefing-sources",
@@ -1213,7 +1213,7 @@
       "updated": "2026-12-19",
       "refresh": "twice daily",
       "page": "q/briefing.html",
-      "bytes": 2616481
+      "bytes": 2601644
     },
     {
       "id": "daily-synopsis-stories",

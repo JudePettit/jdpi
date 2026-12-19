@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T18:28:56.382Z",
+  "generated": "2026-12-19T10:53:23.339Z",
   "name": "Vitruvian Manager data catalogue",
   "publisher": "JDP-Iq",
   "description": "Every public dataset in Vitruvian Manager (VM, by JDP-Iq), with its fields, size, licence and sources. Read-only; no keys. Files are static JSON on this site; the MCP server (/mcp) and the JSON API (/api/v1/) query them with row and size caps.",
@@ -56,7 +56,7 @@
       "sources": [
         "The outlets' own RSS feeds, or Google News restricted to the outlet's site"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "refresh": "static",
       "page": "q/headlines.html?view=current",
       "derivedFrom": [
@@ -69,7 +69,7 @@
       "title": "Geopolitical Volatility: latest scores",
       "module": "rt",
       "submodule": "volatility",
-      "description": "The Geopolitical Volatility Index (0–100) for every country on the latest day (2026-12-17), with its five components: conflict & security (35%), political/diplomatic escalation (20%), civil unrest (20%), economic disruption (10%) and cross-border spread (15%). It measures news coverage of events, not events on the ground.",
+      "description": "The Geopolitical Volatility Index (0–100) for every country on the latest day (2026-12-18), with its five components: conflict & security (35%), political/diplomatic escalation (20%), civil unrest (20%), economic disruption (10%) and cross-border spread (15%). It measures news coverage of events, not events on the ground.",
       "url": "integration/data/volatility-latest.json",
       "format": "json",
       "records": "records",
@@ -155,20 +155,20 @@
       "sources": [
         "GDELT 2.0 event exports, all 96 quarter-hour files a day (the GDELT Project)"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "refresh": "daily",
       "page": "q/volatility.html",
       "derivedFrom": [
         "volatility/data/index.json"
       ],
-      "bytes": 63299
+      "bytes": 63413
     },
     {
       "id": "volatility-daily",
       "title": "Geopolitical Volatility: daily scores",
       "module": "rt",
       "submodule": "volatility",
-      "description": "Daily Geopolitical Volatility Index scores and components for every country over the last 83 days, for trends and comparisons.",
+      "description": "Daily Geopolitical Volatility Index scores and components for every country over the last 84 days, for trends and comparisons.",
       "urls": [
         "integration/data/volatility-daily/0.json",
         "integration/data/volatility-daily/1.json",
@@ -186,7 +186,8 @@
         "integration/data/volatility-daily/13.json",
         "integration/data/volatility-daily/14.json",
         "integration/data/volatility-daily/15.json",
-        "integration/data/volatility-daily/16.json"
+        "integration/data/volatility-daily/16.json",
+        "integration/data/volatility-daily/17.json"
       ],
       "format": "json",
       "records": "records",
@@ -252,18 +253,18 @@
           "description": "Coverage level: high, medium or low"
         }
       ],
-      "rows": 17543,
+      "rows": 17756,
       "licence": "Index © JDP-Iq (method gvi-1.2-q96); GDELT data free to use with attribution to the GDELT Project.",
       "sources": [
         "GDELT 2.0 event exports (the GDELT Project)"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "refresh": "daily",
       "page": "q/volatility.html",
       "derivedFrom": [
         "volatility/data/index.json"
       ],
-      "bytes": 3222875
+      "bytes": 3262242
     },
     {
       "id": "volatility-global",
@@ -296,18 +297,18 @@
           "description": "Quarter-hour GDELT files processed (96 is a full day)"
         }
       ],
-      "rows": 83,
+      "rows": 84,
       "licence": "Index © JDP-Iq; GDELT data free to use with attribution to the GDELT Project.",
       "sources": [
         "GDELT 2.0 event exports (the GDELT Project)"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "refresh": "daily",
       "page": "q/volatility.html",
       "derivedFrom": [
         "volatility/data/index.json"
       ],
-      "bytes": 5683
+      "bytes": 5749
     },
     {
       "id": "realtime-wars",
@@ -1001,7 +1002,7 @@
       "title": "Realtime Calendar: recent and upcoming events",
       "module": "rt",
       "submodule": "calendar",
-      "description": "The Realtime Calendar's window: political events from six months ago to eighteen months ahead (2026-06-18 to 2028-06-18 at the last build): elections, referendums, summits, new leaders, coups, ceasefires, protests, court rulings and more.",
+      "description": "The Realtime Calendar's window: political events from six months ago to eighteen months ahead (2026-06-19 to 2028-06-19 at the last build): elections, referendums, summits, new leaders, coups, ceasefires, protests, court rulings and more.",
       "url": "integration/data/upcoming-political-events.json",
       "format": "json",
       "records": "records",
@@ -1072,7 +1073,7 @@
           "description": "month, when the date is known only to the month; absent when the day is known"
         }
       ],
-      "rows": 285,
+      "rows": 284,
       "licence": "Summaries from Wikipedia, CC BY-SA 4.0 (credit Wikipedia); facts from Wikidata (CC0) and UCDP/PRIO (CC BY 4.0); compilation © JDP-Iq. Leaders to 2015 after Archigos 4.1 (Goemans, Gleditsch and Chiozza), whose page states no licence: kept with its citation until VM’s owner decides.",
       "sources": [
         "Wikipedia national electoral calendars and lists of summits",
@@ -1082,7 +1083,7 @@
         "Wikidata (CC0)",
         "Wikipedia Current events portal (CC BY-SA), from January 2026"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "refresh": "daily",
       "page": "q/calendar.html?period=contemporary",
       "derivedFrom": [
@@ -1092,7 +1093,7 @@
         "calendar/data/2010s.json",
         "calendar/data/2020s.json"
       ],
-      "bytes": 155358
+      "bytes": 155008
     },
     {
       "id": "intelligence-briefing-stories",
@@ -1135,7 +1136,7 @@
           "description": "Soft-news class when the story is not hard news: s sport, e entertainment, l lifestyle; absent for news"
         }
       ],
-      "rows": 5973,
+      "rows": 5940,
       "licence": "Headlines, standfirsts and links © their publishers, quoted for reference; selection and metadata © JDP-Iq.",
       "sources": [
         "RSS and Atom feeds of the publishers listed in intelligence-briefing-sources",
@@ -1144,7 +1145,7 @@
       "updated": "2026-12-18",
       "refresh": "twice daily",
       "page": "q/briefing.html",
-      "bytes": 2613799
+      "bytes": 2596082
     },
     {
       "id": "intelligence-briefing-sources",
@@ -1212,7 +1213,7 @@
       "updated": "2026-12-18",
       "refresh": "twice daily",
       "page": "q/briefing.html",
-      "bytes": 2613799
+      "bytes": 2596082
     },
     {
       "id": "daily-synopsis-stories",
@@ -1433,15 +1434,15 @@
           "description": "The same item at the other outlets that carried it, each { source, url, title, access }"
         }
       ],
-      "rows": 553,
+      "rows": 552,
       "licence": "Titles, links and short summaries © their publishers, quoted for reference; classification and metadata © JDP-Iq.",
       "sources": [
         "RSS and Atom feeds of the journals, working-paper series, central banks, think tanks and economics desks listed in econ-briefing-sources"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "refresh": "6-hourly",
       "page": "econ/briefing/index.html",
-      "bytes": 315456
+      "bytes": 312844
     },
     {
       "id": "econ-briefing-sources",
@@ -1574,10 +1575,10 @@
       "sources": [
         "RSS and Atom feeds of the journals, working-paper series, central banks, think tanks and economics desks listed in econ-briefing-sources"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "refresh": "6-hourly",
       "page": "econ/briefing/index.html",
-      "bytes": 315456
+      "bytes": 312844
     },
     {
       "id": "science-briefing-stories",
@@ -1670,15 +1671,15 @@
           "description": "The same item at the other outlets that carried it, each { source, url, title, access }"
         }
       ],
-      "rows": 1289,
+      "rows": 1353,
       "licence": "Titles, links and short summaries © their publishers, quoted for reference; classification and metadata © JDP-Iq.",
       "sources": [
         "RSS and Atom feeds of the journals and science desks listed in science-briefing-sources (Springer Nature, AAAS, Cell Press, PNAS, APS, Wiley, IOP, AAS, PLOS, NASA, ESA and others)"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "refresh": "6-hourly",
       "page": "science/briefing/index.html",
-      "bytes": 760201
+      "bytes": 789884
     },
     {
       "id": "science-briefing-sources",
@@ -1801,10 +1802,10 @@
       "sources": [
         "RSS and Atom feeds of the journals and science desks listed in science-briefing-sources (Springer Nature, AAAS, Cell Press, PNAS, APS, Wiley, IOP, AAS, PLOS, NASA, ESA and others)"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "refresh": "6-hourly",
       "page": "science/briefing/index.html",
-      "bytes": 760201
+      "bytes": 789884
     },
     {
       "id": "digital-briefing-stories",
@@ -1902,15 +1903,15 @@
           "description": "The same item at the other outlets that carried it, each { source, url, title, access }"
         }
       ],
-      "rows": 1211,
+      "rows": 1207,
       "licence": "Titles, links and short summaries © their publishers, quoted for reference; classification and metadata © JDP-Iq.",
       "sources": [
         "RSS and Atom feeds of the journals, preprint servers, labs and technology desks listed in digital-briefing-sources"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "refresh": "6-hourly",
       "page": "digital/briefing/index.html",
-      "bytes": 722466
+      "bytes": 718710
     },
     {
       "id": "digital-briefing-sources",
@@ -2053,10 +2054,10 @@
       "sources": [
         "RSS and Atom feeds of the journals, preprint servers, labs and technology desks listed in digital-briefing-sources"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "refresh": "6-hourly",
       "page": "digital/briefing/index.html",
-      "bytes": 722466
+      "bytes": 718710
     },
     {
       "id": "political-calendar",
@@ -2150,10 +2151,10 @@
         "Wikidata (CC0)",
         "Wikipedia Current events portal (CC BY-SA), from January 2026"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "refresh": "daily",
       "page": "q/calendar.html?period=history",
-      "bytes": 2916445
+      "bytes": 2916449
     },
     {
       "id": "encyclopaedia-entities",
@@ -3654,7 +3655,7 @@
       "sources": [
         "registry.json"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "refresh": "on change",
       "page": "index.html",
       "derivedFrom": [

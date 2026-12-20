@@ -93,8 +93,10 @@ test('the name: no page, script or document a reader or a program sees still cal
 // articles (step 8d, the same day): on the Articles shelf. The works of the United States Government of step 8d are on Books.
 const PAPERS = ['in-defence-of-new-wars', 'regimes-of-the-world', 'global-polycrisis', 'illiberal-turn-or-swerve', 'global-nationalism-covid-19', 'renewable-energy-and-geopolitics', 'theory-of-migration', 'contact-hypothesis-re-evaluated', 'national-energy-transitions', 'technology-sovereignty'];
 const ARTICLES = ['person-sitting-in-darkness', 'white-mans-burden'];
-// Forty, and since step 8e's second batch (18 December 2026) Grant's and Stoddard's books, on Books.
-const ON_BOOKS = 42;
+// Forty, and since step 8e's second batch (18 December 2026) Grant's and Stoddard's books, on Books; since the D1 articles'
+// first batch (20 December 2026) Washington's address, Paine's Common Sense and Rights of Man, Lincoln's two addresses and
+// Engels's Socialism, Utopian and Scientific and Hamilton's Report on Manufactures as well.
+const ON_BOOKS = 48;
 const shelfOfSlug = slug => (PAPERS.includes(slug) ? 'papers' : ARTICLES.includes(slug) ? 'articles' : 'books');
 test('shelf-on-every-row: every index row and book file stands on a shelf of the table, the row\'s the book\'s; all on Books today but the papers and the articles', () => {
   assert.equal(INDEX.books.length, ON_BOOKS + PAPERS.length + ARTICLES.length);
@@ -215,6 +217,12 @@ test('marks-context-same-words (c): the popover\'s lines from a made-up row, the
     ['eisenhower-farewell', 'applies-none'],
     ['person-sitting-in-darkness', 'applies-none'],
     ['white-mans-burden', 'applies-none'],
+    ['washington-farewell-address', 'applies-none'],
+    ['common-sense', 'applies-none'],
+    ['rights-of-man', 'applies-none'],
+    ['gettysburg-and-second-inaugural', 'applies-none'],
+    ['socialism-utopian-and-scientific', 'applies-none'],
+    ['report-on-manufactures', 'applies-none'],
     ['in-defence-of-new-wars', 'applies-none'],
     ['regimes-of-the-world', 'applies-none'],
     ['global-polycrisis', 'applies-none'],

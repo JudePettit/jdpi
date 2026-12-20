@@ -1,0 +1,307 @@
+Common Sense: the cast — 183 names the lake does not know, seen at least once (Wikidata: 0 requests, 1653 answers from the cache)
+  resolved 71 into 66 records: 66 auto (fed to the lake), 0 review (fed once a human flips them); 86 unresolved; 26 skipped by the overrides
+  threshold 0.75; 83 overrides; era 1775–1776, names bound to 1776 (1776 for a name only a note uses)
+
+Auto: fed to the lake: 66
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.67  Q161885    polity       1707–1801   Britain (48) + Great-Britain                    Kingdom of Great Britain — constitutional monarchy in Western Europe (1707–1800)
+  0.67  Q179997    place        1732–1776   America (46)                                    Thirteen Colonies — group of 13 North American colonies of Great Britain from the founding of Geor
+  0.73  Q7755      null                     constitution (21)                               constitution — set of fundamental principles or established precedents according to which a state 
+  0.92  Q46        place                    Europe (18)                                     Europe — terrestrial continent located in north-western Eurasia
+  0.81  Q26718     organisation 1774–1789   Congress (16) + Continental Congress            Continental Congress — convention of delegates that became the governing body of the United States
+  0.72  Q22082330  null                     tyranny (7)                                     tyranny — behavior of an absolute ruler who is unrestrained by law, or one who has usurped a legit
+  0.62  Q160337    person       1421–1471   Henry (6) + Henry the Sixth                     Henry VI of England — King of England from 1422 to 1461 and from 1470 to 1471, disputed King of Fr
+  0.88  Q176125    person       1252 BC–1152 BC Gideon (5)                                      Gideon — Judge in the Biblical Book of Judges
+  0.85  Q15        place                    Africa (4)                                      Africa — continent
+  0.61  Q8465      war                      civil wars (4)                                  civil war — war between organized groups within the same sovereign state or republic
+  0.72  Q160341    person       1442–1483   Edward (4)                                      Edward IV of England — King of England from 1461 to 1470 and 1471 to 1483
+  0.74  Q2145286   organisation             representation (4)                              political representation — political actors acting on behalf of citizens in public-policy-making p
+  0.72  Q7270      polity                   republic (4)                                    republic — form of government where the head of state is elected
+  0.89  Q37594     person       1028–1087   William the Conqueror (4)                       William the Conqueror — King of England from 1066 to 1087, Duke of Normandy from 1035 to 1087 (102
+  0.82  Q302       person       7 BC–30     Christ (3) + Saviour                            Jesus Christ — central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)
+  0.51  Q170072    polity       1581–1795   Holland (3)                                     Dutch Republic — predecessor state of the Netherlands (1581–1795)
+  0.58  Q735619    person       1620–1647   Massanello (3) + Thomas Anello                  Masaniello — Italian (Neapolitan) fisherman and rebel of the 17th century
+  0.46  Q2475732   null         1681–1787   Pennsylvania (3)                                Province of Pennsylvania — former colony in North America, part of Great Britain
+  0.86  Q70899     person       –3074 BC    Adam (2)                                        Adam — first man according to the Abrahamic creation and religions such as Judaism, Christianity a
+  0.69  Q48        place                    Asia (2)                                        Asia — part of terrestrial continent, mainly in the northeastern quadrant
+  0.49  Q443578    person       1648–1690   Barclay (2)                                     Robert Barclay — Scottish Quaker apologist
+  0.85  Q100       polity       1630–       Boston (2)                                      Boston — capital city of the U.S. state of Massachusetts and seat of Suffolk County
+  0.54  Q81506     person       1600–1649   Charles (2)                                     Charles I of England — King of England, Scotland, and Ireland from 1625 to 1649 (1600–1649)
+  0.48  Q3761900   person       1738–1818   Dragonetti (2)                                  Giacinto Dragonetti — Italian jurist (1738-1818)
+  0.48  Q773009    null                     equality (2)                                    equality — principle of equal treatment of individuals in terms of rights and obligations, taking 
+  0.66  Q840665    null                     idolatry (2)                                    idolatry — idol worship
+  0.53  Q184186    null                     original sin (2)                                original sin — Christian belief in the state of sin in which humanity has existed since the fall o
+  0.79  Q1345      polity       1682–       Philadelphia (2)                                Philadelphia — largest city in the U.S. state of Pennsylvania and seat of Philadelphia County
+  0.67  Q133182    null                     superstition (2)                                superstition — belief in irrational supernatural causality
+  0.51  Q494192    polity       1682–       Bucks (1)                                       Bucks County — county in Pennsylvania, United States
+  0.65  Q334029    battle       1775–       Bunker-hill (1)                                 Battle of Bunker Hill — 1775 battle of the American Revoluntionary War
+  0.55  Q6290441   person       1666–1746   Burchett (1)                                    Josiah Burchett — English politician and naval historian
+  0.43  Q6130488   person       1714–1775   Burgh (1)                                       James Burgh — British politician (1714-1775)
+  0.57  Q122553    person       1630–1685   Charles II (1)                                  Charles II of England — King of England, Scotland, and Ireland (1630–1685)
+  0.51  Q27840     polity       1682–       Chester (1)                                     Chester County — county in Pennsylvania, United States
+  0.40  Q951500    null         1636–1776   Connecticut (1)                                 Connecticut Colony — former colony in North America, part of Great Britain
+  0.45  Q5083678   person       1735–1789   Cornwall (1)                                    Charles Wolfran Cornwall — British politician
+  0.69  Q41370     person       1040 BC–969 BC David (1)                                       David — king of Israel and Judah
+  0.43  Q143762    place                    Delaware (1)                                    Delaware River — major river on the East coast of the United States of America
+  0.82  Q6674      person                   Devil (1)                                       devil — mythical personification of evil
+  0.34  Q6231825   person       1703–1773   Entic (1)                                       John Entick — British writer
+  0.43  Q706018    polity       1692–1814   Hanover (1)                                     Electorate of Hanover — former principality of the Holy Roman Empire
+  0.59  Q675493    person       1457–1509   Henry the Seventh (1)                           Henry VII of England — King of England from 1485 to 1509
+  0.56  Q3181683   person       1726–1810   John Dalrymple (1)                              Sir John Dalrymple, 4th Baronet — British judge, scientist and writer (1726–1810)
+  0.85  Q84        place        47–         London (1)                                      London — capital and largest city of England and the United Kingdom
+  0.59  Q12519     work         1215–       Magna Charta (1)                                Magna Carta — charter of rights agreed between King John of England and the nobility in 1215
+  0.49  Q9458      person       571–632     Mahomet (1)                                     Muhammad — Arabian political leader and the founder of Islam (c. 570–632)
+  0.63  Q4918      place                    Mediterranean (1)                               Mediterranean Sea — sea between Europe, Africa and Asia
+  0.59  Q11934533  null                     Midianites (1)                                  Midianites — Biblical tribe
+  0.52  Q79759     person       1608–1674   Milton (1)                                      John Milton — English poet and civil servant (1608–1674)
+  0.71  Q2634      place                    Naples (1)                                      Naples — capital city of Campania, Italy
+  0.58  Q20859012  null                     natural rights (1)                              natural rights — rights not contingent upon the laws and therefore universal and inalienable
+  0.72  Q18389     place                    New-England (1)                                 New England — region of the northeasternmost United States
+  0.41  Q769668    null         1664–1783   New-York (1)                                    Province of New York — former colony in North America, part of Great Britain
+  0.82  Q81422     person       2948 BC–1998 BC Noah (1)                                        Noah — biblical prophet, son of Lamech, major figure in the Book of Genesis
+  0.50  Q312593    person       1732–1792   North (1)                                       Frederick North, 2nd Earl of Guilford — British statesman and Prime Minister of Great Britain from
+  0.82  Q44279     person       1599–1658   Oliver Cromwell (1)                             Oliver Cromwell — English military and political leader (1599–1658)
+  0.49  Q244766    person       1694–1754   Pelham (1)                                      Henry Pelham — Prime Minister of Great Britain; (1695-1754)
+  0.76  Q4579      work                     Proverbs (1)                                    Proverbs — book of the Bible
+  0.50  Q378043    person       1730–1782   Rockingham (1)                                  Charles Watson-Wentworth, 2nd Marquess of Rockingham — British Prime Minister (1730-1782)
+  0.45  Q1747689   polity       753 BC–476  Romans (1)                                      Ancient Rome — country that began growing on the Italian Peninsula from the 8th century BC
+  0.44  Q435583    polity       1291–1798   Swisserland (1)                                 Old Swiss Confederacy — confederation of cantons (1291-1798)
+  0.62  Q160128    null                     treason (1)                                     treason — crime that covers some of the more extreme acts against one's sovereign or nation
+  0.62  Q180095    null                     tyrant (1)                                      tyrant — absolute ruler unrestrained by law or constitution
+  0.75  Q669037    place                    West Indies (1)                                 West Indies — island region in the Caribbean
+  0.73  Q14949393  person       1724–1790   William Meredith (1)                            William Meredith — British politician (1724-90)
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 28, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Britain": 'Q161885', // Kingdom of Great Britain (in the shelf)
+  "Great-Britain": 'Q161885', // Kingdom of Great Britain (in the shelf)
+  "America": 'Q179997', // Thirteen Colonies (in the shelf)
+  "Henry": 'Q160337', // Henry VI of England (in the shelf)
+  "Edward": 'Q160341', // Edward IV of England (in the shelf)
+  "Holland": 'Q170072', // Dutch Republic (in the shelf)
+  "Massanello": 'Q735619', // Masaniello (in the shelf)
+  "Thomas Anello": 'Q735619', // Masaniello (in the shelf)
+  "Barclay": 'Q443578', // Robert Barclay (in the shelf)
+  "Charles": 'Q81506', // Charles I of England (in the shelf)
+  "Dragonetti": 'Q3761900', // Giacinto Dragonetti (in the shelf)
+  "Bucks": 'Q494192', // Bucks County (in the shelf)
+  "Bunker-hill": 'Q334029', // Battle of Bunker Hill (in the shelf)
+  "Burchett": 'Q6290441', // Josiah Burchett (in the shelf)
+  "Burgh": 'Q6130488', // James Burgh (in the shelf)
+  "Chester": 'Q27840', // Chester County (in the shelf)
+  "Cornwall": 'Q5083678', // Charles Wolfran Cornwall (in the shelf)
+  "Entic": 'Q6231825', // John Entick (in the shelf)
+  "Hanover": 'Q706018', // Electorate of Hanover (in the shelf)
+  "Henry the Seventh": 'Q675493', // Henry VII of England (in the shelf)
+  "Mahomet": 'Q9458', // Muhammad (in the shelf)
+  "Milton": 'Q79759', // John Milton (in the shelf)
+  "New-England": 'Q18389', // New England (in the shelf)
+  "North": 'Q312593', // Frederick North, 2nd Earl of Guilford (in the shelf)
+  "Pelham": 'Q244766', // Henry Pelham (in the shelf)
+  "Rockingham": 'Q378043', // Charles Watson-Wentworth, 2nd Marquess of Rockingham (in the shelf)
+  "Romans": 'Q1747689', // Ancient Rome (in the shelf)
+  "Swisserland": 'Q435583', // Old Swiss Confederacy (in the shelf)
+
+Skipped by the overrides: 26
+  "God" (15) → Q302 Jesus Christ: God (Q190) has no Master Index entry; no book here tags him (20 December 2026)
+  "Lord" (14) → Q302 Jesus Christ: “the Lord of Hosts”, God, who has no Master Index entry (20 December 2026)
+  "English" (10) → Q34640 English Channel: an adjective (20 December 2026)
+  "British" (9) → Q6373 British Museum: an adjective (20 December 2026)
+  "European" (6) → Q46 Europe: an adjective (20 December 2026)
+  "Tis" (4) → Q134350 Tisza: “’Tis”, a contraction (20 December 2026)
+  "American" (3) → Q179997 Thirteen Colonies: an adjective (20 December 2026)
+  "Alas" (2) → Q270482 Alassio: a sentence’s first word (20 December 2026)
+  "Cæsar" (2) → Q1405 Augustus: “Render unto Cæsar”, the scripture’s words (c02-p05) (20 December 2026)
+  "Americans" (1) → Q141817 German Americans: the people of the colonies, not German Americans (20 December 2026)
+  "Britons" (1) → Q185103 Roman Britain: “the wretched Britons under the oppression of the Conqueror” (c03-p51): no item of the time (20 December 2026)
+  "Dutch" (1) → Q170072 Dutch Republic: “the Dutch, who make large profits” (c04-p12): the people (20 December 2026)
+  "Ere" (1) → Q1953 Yerevan: a sentence’s first word (20 December 2026)
+  "Hemp" (1) → Q970412 Hempstead: the plant, a word (20 December 2026)
+  "Hither" (1) → Q79734 Middle-earth: a word (20 December 2026)
+  "Host" (1) → Q1000467 Hostinné: “they are reckoning without their Host” (c05-p18), a word (20 December 2026)
+  "Indies" (1) → Q213137 East Indies: “The East and West Indies” (c04-p16): the shared word of two names (20 December 2026)
+  "James" (1) → Q43999 Saint James the Elder: “St. James’s”, the court (c06-p07), not the apostle (20 December 2026)
+  "Male" (1) → Q9347 Malé: “Male and female” (c02-p02), not Malé (20 December 2026)
+  "Mosaic" (1) → Q133067 mosaic: “the Mosaic account of the creation” (c02-p06): an adjective, of Moses (20 December 2026)
+  "Portuguese" (1) → Q45 Portugal: an adjective (20 December 2026)
+  "Rubicon" (1) → Q172572 Rubicon: “The Rubicon is passed” (c05-p19): a saying, not the river (20 December 2026)
+  "Saul" (1) → Q9200 Paul the Apostle: “Saul was by lot” (c02-p14): the king of Israel; the cast’s search found no item for him, only Paul the Apostle (20 December 2026)
+  "Spaniel" (1) → Q29 Spain: “spaniel”, a word (20 December 2026)
+  "St" (1) → Q656 Saint Petersburg: “St. James’s”, the court (20 December 2026)
+  "State-House" (1) → Q1056152 Royal Palace of Amsterdam: “Some convenient tree will afford them a State-House” (c01-p05): a figure, no building (20 December 2026)
+
+Unresolved: 86
+  "Almighty" (9): no candidate fits: Q127362 Chief Keef (first dated 1995, after 1776); Q2453974 Don Republic (first dated 1918, after 1776); Q96476080 Almighty (first dated 1995, after 1776)
+        c02-p05: … authority of scripture; for the will of the [Almighty], as declared by Gideon and the prophet Samue…
+  "Secondly" (8): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p12: [Secondly].—The remains of aristocratical tyranny in th…
+  "Speech" (6): no candidate fits: Q7575368 Speech (first dated 1968, after 1776)
+        c05-p01: …he same day on which it came out, the King’s [Speech] made its appearance in this city. Had the sp…
+  "Heathens" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p04: …s was first introduced into the world by the [Heathens], from whom the children of Israel copied the…
+  "Englishmen" (3): no candidate fits: Q5378708 Englishmen for My Money (undated and little known (2 sitelinks): a namesake); Q22411917 Englishmen Lake (undated and little known (1 sitelinks): a namesake); Q110020710 Englishmen Promenading (undated and little known (0 sitelinks): a namesake)
+        c01-p24: The prejudice of [Englishmen], in favour of their own government by king, …
+  "Thirdly" (3): Wikidata has no item of that name
+        c01-p13: [Thirdly].—The new republican materials, in the person…
+  "April" (2): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1776); Q2858967 April (first dated 1996, after 1776)
+        c03-p05: …s, proposals, &c. prior to the nineteenth of [April], i.e. to the commencement of hostilities, ar…
+  "Continental Charter" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p47: … being met, let their business be to frame a [Continental Charter], or Charter of the United Colonies; (answeri…
+  "Indians" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p51: …and hellish power, which hath stirred up the [Indians] and Negroes to destroy us, the cruelty hath …
+  "Spaniards" (2): no candidate fits: Q19170352 Ispantsy (first dated 1830, after 1776); Q66107741 Spaniards (first dated 1879, after 1776)
+        c03-n52: …market place, against the oppressions of the [Spaniards], to whom the place was then subject, prompte…
+  "Admirals" (1): no candidate fits: Q2824655 Admirals Beach (first dated 1805, after 1776)
+        c06-p07: …to the commanders in chief at Boston, to the [Admirals] and Captains who are piratically ravaging ou…
+  "Amen" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p47: …Whose peace and happiness, may God preserve, [Amen].
+  "Ancient Testimony" (1): Wikidata has no item of that name
+        c06-p01: … in publishing the late piece, entitled “The [Ancient Testimony] and Principles of the People called Quakers …
+  "Assembly" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p47: … of choosing members of Congress, members of [Assembly], with their date of sitting, and drawing the…
+  "Associators" (1): no candidate fits: Q16821958 Associators (undated and little known (1 sitelinks): a namesake)
+        c04-p26: …e of this, I mention the following; when the [Associators] petition was before the House of Assembly of…
+  "Behold" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p09: …rupt and clamorous manner to Samuel, saying, [Behold] thou art old, and thy sons walk not in thy w…
+  "Bigot" (1): no candidate fits: Q3159496 Jacques Marie François Bigot (first dated 1818, after 1776); Q22103795 Louis Bigot (first dated 1927, after 1776)
+        c06-p06: … not coldness of soul, religion; nor put the [Bigot] in the place of the Christian.
+  "Brutality" (1): no candidate fits: Q64539455 Brutality (first dated 1888, after 1776)
+        c05-p02: …can we, even if we would, be deceived by it. [Brutality] and tyranny appear on the face of it. It lea…
+  "Captain Death" (1): Wikidata has no item of that name
+        c04-p13: …t should be sailors. The Terrible privateer, [Captain Death], stood the hottest engagement of any ship la…
+  "Charter of the United Colonies" (1): Wikidata has no item of that name
+        c03-p47: …siness be to frame a Continental Charter, or [Charter of the United Colonies]; (answering to what is called the Magna Char…
+  "Commotions" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p01: …to the King and Government, and touching the [Commotions] now prevailing in these and other parts of A…
+  "Conqueror" (1): no candidate fits: Q1145799 V-1570 (undated and little known (9 sitelinks): a namesake); Q5162405 Conqueror (undated and little known (1 sitelinks): a namesake); Q5162401 Conqueror (dated 2007, after 1776)
+        c03-p51: …wretched Britons under the oppression of the [Conqueror]. Ye that oppose independance now, ye know no…
+  "Continental Belt" (1): Wikidata has no item of that name
+        c05-p17: …hich gives encouragement to dissensions. The [Continental Belt] is too loosely buckled. And if something is …
+  "Continental Conference" (1): Wikidata has no item of that name
+        c03-p45: …, between the Congress and the people, let a [Continental Conference] be held, in the following manner, and for th…
+  "Conventions" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p46: …wer. The members of Congress, Assemblies, or [Conventions], by having had experience in national concer…
+  "Crowns" (1): no candidate fits: Q139960080 Crowns (undated and little known (0 sitelinks): a namesake)
+        c05-p19: …w with nations; cannon are the barristers of [Crowns]; and the sword, not of justice, but of war, …
+  "Defenders" (1): no candidate fits: Q609250 Defenders (undated and little known (17 sitelinks): a namesake)
+        c00-p04: …l rights of all Mankind, and extirpating the [Defenders] thereof from the Face of the Earth, is the C…
+  "Dishonorable" (1): no candidate fits: Q140583079 Dishonorable Passions: Sodomy Laws in America 1861-2003 (undated and little known (0 sitelinks): a namesake)
+        c02-p14: …sin and hereditary succession are parellels. [Dishonorable] rank! Inglorious connexion! Yet the most sub…
+  "Doctrine of Independance" (1): Wikidata has no item of that name
+        c00-p06: …been necessary) of any Attempt to refute the [Doctrine of Independance]: As no Answer hath yet appeared, it is now p…
+  "Endangered" (1): no candidate fits: Q5375951 Endangered Wildlife Trust (first dated 1973, after 1776)
+        c03-p22: …than to stay and starve, or turn out to beg. [Endangered] by the fire of their friends if they continu…
+  "Europeans" (1): no candidate fits: Q1276239 Europeans United for Democracy (first dated 2005, after 1776); Q110723730 Europeans Throughout The World (first dated 1984, after 1776)
+        c03-p13: …hmen. And by a just parity of reasoning, all [Europeans] meeting in America, or any other quarter of …
+  "Expedience" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p27: …ch if continued would grow into oppressions. [Expedience] and right are different things. When the cal…
+  "Face of the Earth" (1): no candidate fits: Q96881427 Face of the Earth #3 (first dated 1988, after 1776)
+        c00-p04: …d extirpating the Defenders thereof from the [Face of the Earth], is the Concern of every Man to whom Nature …
+  "February" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p08: Philadelphia, [February] 14, 1776
+  "Fourthly" (1): Wikidata has no item of that name
+        c04-p34: [Fourthly].—Were a manifesto to be published, and despa…
+  "FREE AND INDEPENDANT STATES OF AMERICA" (1): Wikidata has no item of that name
+        c05-p24: …upporter of the rights of mankind and of the [FREE AND INDEPENDANT STATES OF AMERICA].
+  "French" (1): no candidate fits: Q142 France (first dated 1958, after 1776); Q30971 French Polynesia (first dated 1842, after 1776); Q691791 French River (undated and little known (14 sitelinks): a namesake)
+        c02-p13: …iam the Conqueror is a very honorable one. A [French] bastard landing with an armed banditti, and …
+  "Frenchman" (1): no candidate fits: Q21890950 Frenchman (undated and little known (1 sitelinks): a namesake); Q3087497 Frenchman Bay (undated and little known (5 sitelinks): a namesake); Q77503469 Frenchman (undated and little known (0 sitelinks): a namesake)
+        c03-p14: …e present line (William the Conqueror) was a [Frenchman], and half the Peers of England are descendan…
+  "Highwaymen" (1): no candidate fits: Q133528554 Highwaymen (undated and little known (0 sitelinks): a namesake)
+        c06-p06: … us. We view our enemies in the character of [Highwaymen] and Housebreakers, and having no defence for…
+  "Hosts" (1): no candidate fits: Q15035535 Hosts (dated 2001, after 1776); Q132198849 Hosts (dated 2006, after 1776)
+        c02-p06: …e any being under that title but the Lord of [Hosts]. And when a man seriously reflects on the id…
+  "House of Assembly" (1): no candidate fits: Q1297237 House of Assembly of Dominica (undated and little known (17 sitelinks): a namesake); Q1138357 House of Assembly of Saint Vincent and the Grenadines (undated and little known (15 sitelinks): a namesake); Q1281107 House of Assembly of Kiribati (first dated 1979, after 1776)
+        c03-p46: …. two for each colony. Two members from each [House of Assembly], or Provincial Convention; and five represen…
+  "House of Assembly of Pennsylvania" (1): Wikidata has no item of that name
+        c04-p26: …when the Associators petition was before the [House of Assembly of Pennsylvania]; twenty-eight members only were present, all…
+  "Housebreakers" (1): Wikidata has no item of that name
+        c06-p06: …r enemies in the character of Highwaymen and [Housebreakers], and having no defence for ourselves in the …
+  "Houses of Assembly" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p27: …oper, as to appoint persons from the several [Houses of Assembly] for that purpose; and the wisdom with which …
+  "I’ll" (1): no candidate fits: Q66362758 I'll (first dated 1994, after 1776)
+        c03-p50: But where says some is the King of America? [I’ll] tell you Friend, he reigns above, and doth n…
+  "Immediate" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p27: [Immediate] necessity makes many things convenient, whic…
+  "Independant Constitution" (1): Wikidata has no item of that name
+        c06-p05: …his ground, as men labouring to establish an [Independant Constitution] of our own, do we exceed all others in our h…
+  "Indian" (1): no candidate fits: Q1415 Indiana (first dated 1816, after 1776); Q6346 Indianapolis (first dated 1821, after 1776); Q1091034 Indian Motorcycle (first dated 1901, after 1776)
+        c05-p02: … the woods for prey, the naked and untutored [Indian], is less a Savage than the King of Britain.
+  "Inglorious" (1): no candidate fits: Q48724978 Inglorious Empire (dated 2017, after 1776)
+        c02-p14: …succession are parellels. Dishonorable rank! [Inglorious] connexion! Yet the most subtile sophist cann…
+  "Jealousies" (1): Wikidata has no item of that name
+        c04-p18: … this Continent will not be worth living in. [Jealousies] will be always arising; insurrections will b…
+  "Jerseys" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p10: …rent country, i.e. that Pennsylvania and the [Jerseys], and so on for the rest, are sister colonies…
+  "Jewish" (1): no candidate fits: Q666186 Jewish Telegraphic Agency (first dated 1917, after 1776)
+        c02-p03: …vanishes away when we come to the history of [Jewish] royalty.
+  "Kings of Europe" (1): Wikidata has no item of that name
+        c03-p26: …uted more than that very measure to make the [Kings of Europe] absolute: Witness Denmark and Sweden. Wheref…
+  "Lords of the Treasury" (1): Wikidata has no item of that name
+        c04-p28: … by their mistakes. Mr. Cornwall (one of the [Lords of the Treasury]) treated the petition of the New- York Assem…
+  "Lovers of Mankind" (1): Wikidata has no item of that name
+        c00-p04: …sal, and through which the principles of all [Lovers of Mankind] are affected, and in the Event of which, the…
+  "Lucifer" (1): no candidate fits: Q22953800 Lucifer (first dated 1890, after 1776)
+        c03-p44: …so equally formed as this, would have joined [Lucifer] in his revolt.
+  "Negroes" (1): no candidate fits: Q140302145 Negrões (undated and little known (0 sitelinks): a namesake); Q112340483 Combat de nègres pendant la nuit (first dated 1882, after 1776); Q28128816 Negroes and Two Carts (undated and little known (0 sitelinks): a namesake)
+        c03-p51: …power, which hath stirred up the Indians and [Negroes] to destroy us, the cruelty hath a double gui…
+  "Party Censure" (1): Wikidata has no item of that name
+        c00-p04: …er of feeling; of which Class, regardless of [Party Censure], is the
+  "Performance" (1): no candidate fits: Q139673279 Performance (undated and little known (0 sitelinks): a namesake)
+        c00-p06: …ne will, the Time needful for getting such a [Performance] ready for the Public being considerably past…
+  "Political Representation" (1): no candidate fits: Q2145286 political representation (undated and little known (18 sitelinks): a namesake)
+        c06-p03: …er he nor you can have any claim or title to [Political Representation].
+  "Popery" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p09: …tries. For monarchy in every instance is the [Popery] of government.
+  "Popish" (1): no candidate fits: Q21606622 Popiški (undated and little known (6 sitelinks): a namesake); Q6527020 Popiški (undated and little known (6 sitelinks): a namesake); Q110892608 Popisho (dated 2021, after 1776)
+        c02-p09: …withholding the scripture from the public in [Popish] countries. For monarchy in every instance is…
+  "Principles of the People" (1): Wikidata has no item of that name
+        c06-p01: …e piece, entitled “The Ancient Testimony and [Principles of the People] called Quakers renewed, with Respect to the …
+  "Printers" (1): no candidate fits: Q105832497 Printers and Publishers Act 1811 (undated and little known (0 sitelinks): a namesake); Q106187087 Printers, etc., of Newspapers (Ireland) Act 1834 (undated and little known (0 sitelinks): a namesake)
+        c05-p17: …ntinent, and there are not wanting among us, [Printers], who will be busy in spreading specious fals…
+  "Proud Imitator" (1): Wikidata has no item of that name
+        c06-p14: … by the hands of man; and should the present [Proud Imitator] of him, come to the same untimely end, the w…
+  "Provincial Convention" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p46: … Two members from each House of Assembly, or [Provincial Convention]; and five representatives of the people at l…
+  "Quietude" (1): no candidate fits: Q108699514 Quietude (first dated 1901, after 1776); Q20488308 Quietude (first dated 1935, after 1776); Q59570994 Quiétude (first dated 1944, after 1776)
+        c06-p02: …dy, dabbling in matters, which the professed [Quietude] of your Principles instruct you not to meddl…
+  "Regulations" (1): no candidate fits: Q18839836 Regulations of the People's Republic of China on Administrative Penalties for Public Security (undated and little known (1 sitelinks): a namesake); Q99414108 Regulations of Silangjana Village (undated and little known (1 sitelinks): a namesake)
+        c01-p05: …their first laws will have the title only of [Regulations], and be enforced by no other penalty than pu…
+  "Representatives of the Religious Society of the People" (1): Wikidata has no item of that name
+        c06-p01: To the [Representatives of the Religious Society of the People] called Quakers, or to so many of them as wer…
+  "Resolution" (1): no candidate fits: Q108660662 Resolution (dated 2013, after 1776)
+        c04-p18: …roducing. Our knowledge is hourly improving. [Resolution] is our inherent character, and courage hath …
+  "Royal Brute of Britain" (1): Wikidata has no item of that name
+        c03-p50: … and doth not make havoc of mankind like the [Royal Brute of Britain]. Yet that we may not appear to be defective …
+  "Royal Wretch" (1): Wikidata has no item of that name
+        c06-p07: …h repentance to your king; Ye would tell the [Royal Wretch] his sins, and warn him of eternal ruin. Ye w…
+  "Saltpetre" (1): no candidate fits: Q152004 War of the Pacific (first dated 1879, after 1776); Q35272906 Saltpetre Hollow (undated and little known (1 sitelinks): a namesake)
+        c04-p18: …n the world. Cannon we can cast at pleasure. [Saltpetre] and gunpowder we are every day producing. Ou…
+  "Secretary" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p08: …s sea-stores, as calculated by Mr. Burchett, [Secretary] to the navy.
+  "Ship-building" (1): no candidate fits: Q119858823 Ship Building (undated and little known (0 sitelinks): a namesake); Q18563889 Ship-building (An Old Oak Dead), for Rogers’s ‘Poems’ (undated and little known (0 sitelinks): a namesake); Q105391040 Ship Building on the Bank of the River Danube (first dated 1916, after 1776)
+        c04-p13: …go in New-England, and why not the same now? [Ship-building] is America’s greatest pride, and in which, s…
+  "Sincerely" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p19: …hout anger or resentment I bid you farewell. [Sincerely] wishing, that as men and christians, ye may …
+  "Sloops" (1): no candidate fits: Q21620099 Sloops (first dated 1890, after 1776); Q22640281 Sloops Head (undated and little known (1 sitelinks): a namesake); Q111982776 Sloops Tickle (undated and little known (0 sitelinks): a namesake)
+        c04-v11: …                   3,710     215,180  85     [Sloops], bombs         and fireships, one         wi…
+  "Subject of Great-Britain" (1): Wikidata has no item of that name
+        c04-p31: …a peace: but while America calls herself the [Subject of Great-Britain], no power, however well disposed she may be,…
+  "Suspicion" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p24: …at once delivered of his fears on that head. [Suspicion] is the companion of mean souls, and the bane…
+  "Terrible" (1): no candidate fits: Q5352240 El Terrible (first dated 1976, after 1776)
+        c04-p13: … that one fourth part should be sailors. The [Terrible] privateer, Captain Death, stood the hottest …
+  "THAT I SHOULD NOT REIGN OVER THEM" (1): Wikidata has no item of that name
+        c02-p09: …ot rejected thee, but they have rejected me, [THAT I SHOULD NOT REIGN OVER THEM]. According to all the works which they have …
+  "Theirs" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p02: …, to support the Parliament in what he calls [Theirs], and as the good people of this country are …
+  "Twice" (1): no candidate fits: Q4001035 Twice (dated 2003, after 1776)
+        c02-p19: …ieges, were fought between Henry and Edward. [Twice] was Henry prisoner to Edward, who in his tur…
+  "Volumes" (1): no candidate fits: Q119429314 Volumes (first dated 1992, after 1776); Q127587459 Volumes (first dated 1973, after 1776)
+        c03-p02: [Volumes] have been written on the subject of the stru…
+  "Whoever" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p34: …our prosperity, a proper power to govern us? [Whoever] says No to this question is an independant, …
+  "York Assembly" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p28: …e Treasury) treated the petition of the New- [York Assembly] with contempt, because that House, he said, …

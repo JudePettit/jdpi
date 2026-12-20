@@ -1,0 +1,46 @@
+{
+ "slug": "report-on-manufactures",
+ "built": "2026-12-20",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "hamilton-ames-1802",
+   "place": "front",
+   "file": "File:Alexander Hamilton portrait by Ezra Ames-cropped.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexander_Hamilton_portrait_by_Ezra_Ames-cropped.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Alexander_Hamilton_portrait_by_Ezra_Ames-cropped.jpg/500px-Alexander_Hamilton_portrait_by_Ezra_Ames-cropped.jpg",
+   "width": 500,
+   "height": 472,
+   "title": "Portrait of Alexander Hamilton",
+   "author": "Ezra Ames",
+   "date": "24 January 2012",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Ezra Ames",
+     "year": 1836,
+     "source": "https://www.wikidata.org/wiki/Q5423324"
+    }
+   ],
+   "bytes": 35726,
+   "read": "2026-12-20",
+   "alt": "Hamilton about ten years after the report, as Ezra Ames painted him in 1802: head and shoulders turned to the right, his hair powdered white, a dark coat with gold braid at the collar and a white ruffled shirt",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     35,
+     1.02
+    ],
+    "to": [
+     50,
+     45,
+     1.1
+    ],
+    "seconds": 24
+   }
+  }
+ ]
+}

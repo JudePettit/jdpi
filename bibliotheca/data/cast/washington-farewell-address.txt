@@ -1,0 +1,84 @@
+Farewell Address, 17 September 1796: the cast — 44 names the lake does not know, seen at least once (Wikidata: 0 requests, 445 answers from the cache)
+  resolved 14 into 14 records: 14 auto (fed to the lake), 0 review (fed once a human flips them); 22 unresolved; 8 skipped by the overrides
+  threshold 0.75; 25 overrides; era 1751–1796, names bound to 1796 (1796 for a name only a note uses)
+
+Auto: fed to the lake: 14
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.72  Q17946     null                     public opinion (6)                              public opinion — aggregate of individual attitudes or beliefs held by the adult population
+  0.64  Q1393724   null                     faction (5)                                     political faction — group of individuals within a larger entity, united by a particular common pol
+  0.68  Q179352    null                     despotism (3)                                   despotism — form of government
+  0.39  Q1357541   place                    North (3)                                       Northern United States — region in the United States
+  0.81  Q46        place                    Europe (2)                                      Europe — terrestrial continent located in north-western Eurasia
+  0.65  Q8161      null                     taxes (2)                                       tax — mandatory financial charge or other type of levy imposed on a taxpayer (an individual or leg
+  0.39  Q2095499   null         1795–       treaty with Spain (2)                           Pinckney's Treaty — 1795 treaty that established intentions of friendship between the United State
+  0.85  Q23        person       1732–1799   GEORGE WASHINGTON (1)                           George Washington — Founding Father and first U.S. president (1732–1799)
+  0.73  Q1497      place                    Mississippi (1)                                 Mississippi River — primary river of the largest drainage basin in the United States
+  0.59  Q9049677   null                     neutrality (1)                                  neutrality — tendency not to side in a conflict
+  0.33  Q1981888   null         1793–       proclamation of the 22d of April, 1793 (1)      Proclamation of Neutrality — 1793 American declaration of neutrality
+  0.42  Q866338    null                     Providence (1)                                  divine providence — God's intervention in the Universe
+  0.70  Q66096     organisation 1789–       Senate (1)                                      United States Senate — upper house of the United States Congress
+  0.36  Q1568837   null         1794–       that with Great Britain (1)                     Jay's Treaty — 1795 treaty between the United States and Great Britain
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 3, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "North": 'Q1357541', // Northern United States (in the shelf)
+  "Mississippi": 'Q1497', // Mississippi River (in the shelf)
+  "Providence": 'Q866338', // divine providence (in the shelf)
+
+Skipped by the overrides: 8
+  "Here" (3) → Q23129 Herefordshire: a sentence’s first word (20 December 2026)
+  "West" (3) → Q134411 West Azerbaijan Province: “the West” of 1796 (c01-p13), the country beyond the mountains; no item of the time (Q134411 is a province of Iran) (20 December 2026)
+  "East" (2) → Q845168 East: “The East, in a like intercourse with the West” (c01-p13): the Atlantic States as Washington divides the Union; no item of the time (20 December 2026)
+  "Alas" (1) → Q270482 Alassio: a sentence’s first word (20 December 2026)
+  "American" (1) → Q23 George Washington: “The name of American” (c01-p11): an adjective (20 December 2026)
+  "European" (1) → Q46 Europe: an adjective (20 December 2026)
+  "Friends" (1) → Q170208 Quakers: “Friends and Fellow-Citizens” (c01-p02): the salutation, not the Quakers (20 December 2026)
+  "Northern" (1) → Q502215 Northern Region: “Northern and Southern, Atlantic and Western” (c01-p16): adjectives (20 December 2026)
+
+Unresolved: 22
+  "Hence" (4): no candidate fits: Q138569371 Hence (undated and little known (0 sitelinks): a namesake); Q5713089 Henceforward... (undated and little known (1 sitelinks): a namesake); Q114403004 Hence J M Verhagen (undated and little known (0 sitelinks): a namesake)
+        c01-p14: … and intrigues would stimulate and imbitter. [Hence], likewise, they will avoid the necessity of …
+  "Why" (3): no candidate fits: Q1050798 why the lucky stiff (first dated 1953, after 1796)
+        c01-p38: [Why] forego the advantages of so peculiar a situa…
+  "Atlantic" (2): no candidate fits: Q4628 Faroe Islands (first dated 1948, after 1796)
+        c01-p13: …nce, and the future maritime strength of the [Atlantic] side of the Union, directed by an indissolub…
+  "Western" (2): no candidate fits: Q3206 Western Australia (first dated 1901, after 1796); Q1144262 University of Western Ontario (first dated 1878, after 1796)
+        c01-p16: …inations—Northern and Southern, Atlantic and [Western]—whence designing men may endeavor to excite …
+  "Administration I" (1): no candidate fits: Q4683426 Administration in Bihar (undated and little known (2 sitelinks): a namesake)
+        c01-p49: Though in reviewing the incidents of my [Administration I] am unconscious of intentional error, I am ne…
+  "Almighty" (1): no candidate fits: Q127362 Chief Keef (first dated 1995, after 1796); Q2453974 Don Republic (first dated 1918, after 1796); Q96476080 Almighty (first dated 1995, after 1796)
+        c01-p49: …hatever they may be, I fervently beseech the [Almighty] to avert or mitigate the evils to which they…
+  "Antipathy" (1): no candidate fits: Q104211822 Antipathy (first dated 1885, after 1796)
+        c01-p31: …ad it astray from its duty and its interest. [Antipathy] in one nation against another disposes each …
+  "April" (1): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1796); Q2858967 April (first dated 1996, after 1796)
+        c01-p44: … war in Europe my proclamation of the 22d of [April], 1793, is the index to my plan. Sanctioned b…
+  "Cultivate" (1): no candidate fits: Q60776055 Cultivate (undated and little known (1 sitelinks): a namesake)
+        c01-p30: …e good faith and justice toward all nations. [Cultivate] peace and harmony with all. Religion and mor…
+  "Executive" (1): no candidate fits: Q35525 White House (first dated 1800, after 1796)
+        c01-p16: …ad. They have seen in the negotiation by the [Executive] and in the unanimous ratification by the Sen…
+  "Executive Government" (1): no candidate fits: Q124985846 Executive government in the United States (undated and little known (1 sitelinks): a namesake)
+        c01-p03: … new election of a citizen to administer the [Executive Government] of the United States being not far distant, …
+  "Heaven" (1): no candidate fits: Q5694612 Heaven (dated 2004, after 1796)
+        c01-p07: …s a strong incitement to unceasing vows that [Heaven] may continue to you the choicest tokens of i…
+  "Houses" (1): no candidate fits: Q100354902 Houses (undated and little known (0 sitelinks): a namesake); Q100367055 Houses (undated and little known (0 sitelinks): a namesake); Q100367895 Houses (undated and little known (0 sitelinks): a namesake)
+        c01-p44: … and by that of your representatives in both [Houses] of Congress, the spirit of that measure has …
+  "Interwoven" (1): no candidate fits: Q136893340 Interwoven (first dated 2019, after 1796); Q136895556 Interwoven (dated 2019, after 1796)
+        c01-p09: [Interwoven] as is the love of liberty with every ligamen…
+  "Profoundly" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p07: …ty of the plans by which they were effected. [Profoundly] penetrated with this idea, I shall carry it …
+  "Promote" (1): no candidate fits: Q115247581 Promoter Musa (first dated 1999, after 1796); Q123604019 Promoter Maswanku (first dated 1986, after 1796)
+        c01-p28: …empts to shake the foundation of the fabric? [Promote], then, as an object of primary importance, i…
+  "Relying" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p50: [Relying] on its kindness in this as in other things, …
+  "Sanctioned" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p44: …22d of April, 1793, is the index to my plan. [Sanctioned] by your approving voice and by that of your …
+  "September" (1): no candidate fits: Q230066 Petra Marklund (first dated 1984, after 1796); Q150812 1939 Invasion of Poland (first dated 1939, after 1796)
+        c01-p01: UNITED STATES, [September] 17, 1796.
+  "Southern" (1): no candidate fits: Q27 Ireland (first dated 1937, after 1796); Q954 Zimbabwe (first dated 1980, after 1796); Q958 South Sudan (first dated 2011, after 1796)
+        c01-p16: …by geographical discriminations—Northern and [Southern], Atlantic and Western—whence designing men m…
+  "Taking" (1): no candidate fits: Q54802807 Taking Wing (first dated 2005, after 1796)
+        c01-p40: [Taking] care always to keep ourselves by suitable es…
+  "Turning" (1): no candidate fits: Q27941549 Turning Point USA (first dated 2012, after 1796)
+        c01-p13: …ts agriculture grow and its commerce expand. [Turning] partly into its own channels the seamen of t…

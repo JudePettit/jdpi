@@ -1,0 +1,51 @@
+{
+ "slug": "rights-of-man",
+ "built": "2026-12-20",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "paine-portrait-sharp-romney-1793",
+   "place": "front",
+   "file": "File:Thomas Paine - Romney pinxt. ; W. Sharp sculpt. LCCN93504024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Paine_-_Romney_pinxt._;_W._Sharp_sculpt._LCCN93504024.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Thomas_Paine_-_Romney_pinxt._%3B_W._Sharp_sculpt._LCCN93504024.jpg/500px-Thomas_Paine_-_Romney_pinxt._%3B_W._Sharp_sculpt._LCCN93504024.jpg",
+   "width": 500,
+   "height": 624,
+   "title": "Thomas Paine - Romney pinxt. ; W. Sharp sculpt. LCCN93504024",
+   "author": "Sharp, William, 1749-1824, engraver; Romney, George, 1734-1802, artist",
+   "date": "1793",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Sharp, William",
+     "year": 1824,
+     "source": "https://www.wikidata.org/wiki/Q3568948"
+    },
+    {
+     "name": "Romney, George",
+     "year": 1802,
+     "source": "https://www.wikidata.org/wiki/Q371280"
+    }
+   ],
+   "bytes": 94065,
+   "read": "2026-12-20",
+   "alt": "Thomas Paine, half-length, in William Sharp’s engraving of 1793 after George Romney’s portrait, with a quill and papers on the table beside him, one of them lettered “Rights of Man”",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     55,
+     30,
+     1.08
+    ],
+    "to": [
+     30,
+     62,
+     1.2
+    ],
+    "seconds": 24
+   }
+  }
+ ]
+}

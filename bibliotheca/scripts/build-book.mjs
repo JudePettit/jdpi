@@ -680,7 +680,7 @@ export function bookRecord(entry, chapters) {
         : `The published version, taken from the publisher’s ${p.form === 'pdf' ? 'PDF, the one form it offers' : 'HTML of the article'} (${p.form === 'pdf' ? p.file : p.page}, read ${p.read}; ${p.fromPdf ? `its tables (pictures on the page) and its reference list (restyled on the page) from its PDF, ${p.fromPdf.file}; ` : ''}its PDF has ${p.pdfPages} pages), under ${entry.rights.licence.name}.` }
     : entry.scan
     ? { source: 'Internet Archive', id: entry.scan.id, url: `https://archive.org/details/${entry.scan.id}`, published: entry.published, licence: entry.scan.licence }
-    : entry.wikisource ? { source: 'Wikisource', id: entry.wikisource.index, url: wikisourceUrl(entry.wikisource), published: entry.published, licence: entry.wikisource.licence }
+    : entry.wikisource ? { source: 'Wikisource', id: entry.wikisource.index ?? entry.wikisource.parts.map(p => p.index).join('; '), url: wikisourceUrl(entry.wikisource), published: entry.published, licence: entry.wikisource.licence }
     : entry.web ? { source: entry.web.source, id: entry.web.id, url: entry.web.url, published: entry.web.printed ?? entry.published, licence: entry.web.licence }
     : {
       source: 'Project Gutenberg', id, url: `https://www.gutenberg.org/ebooks/${entry.gutenberg}`, published: entry.published,

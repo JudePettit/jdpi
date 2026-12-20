@@ -1,0 +1,838 @@
+Rights of Man, Parts the First and Second: the cast — 535 names the lake does not know, seen at least once (Wikidata: 0 requests, 4350 answers from the cache)
+  resolved 153 into 137 records: 137 auto (fed to the lake), 0 review (fed once a human flips them); 272 unresolved; 110 skipped by the overrides
+  threshold 0.75; 211 overrides; era 1789–1792, names bound to 1792 (1791 for a name only a note uses)
+
+Auto: fed to the lake: 137
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.70  Q165792    person       1729–1797   Burke (224)                                     Edmund Burke — Anglo-Irish statesman, political theorist and conservative philosopher (1729–1797)
+  0.76  Q8161      null                     taxes (165)                                     tax — mandatory financial charge or other type of levy imposed on a taxpayer (an individual or leg
+  0.65  Q7755      null                     constitution (119)                              constitution — set of fundamental principles or established precedents according to which a state 
+  0.62  Q30        polity       1776–       America (93)                                    United States — country located primarily in North America
+  0.82  Q876424    organisation 1789–       National Assembly (72)                          National Constituent Assembly — former political body formed from the National Assembly on 9 July 
+  0.92  Q46        place                    Europe (61)                                     Europe — terrestrial continent located in north-western Eurasia
+  0.90  Q123432    polity                   aristocracy (51)                                aristocracy — form of government in which power is in the hands of a small, privileged, ruling cla
+  0.77  Q179352    null                     despotism (50)                                  despotism — form of government
+  0.82  Q2145286   organisation             representation (42)                             political representation — political actors acting on behalf of citizens in public-policy-making p
+  0.92  Q90        place        300 BC–     Paris (39)                                      Paris — capital and most populous city in France
+  0.67  Q128902    person       1759–1806   Pitt (30)                                       William Pitt the Younger — British statesman (1759–1806)
+  0.98  Q1865480   place        1370–1789   Bastille (28)                                   Bastille — former fortress in Paris, France
+  0.67  Q186652    person       1757–1834   Fayette (23)                                    Gilbert du Motier, Marquis de Lafayette — French general and politician (1757–1834)
+  0.51  Q971176    null         1791–1793   French Constitution (22)                        French Constitution of 1791 — constitution
+  1.00  Q84        place        47–         London (20)                                     London — capital and largest city of England and the United Kingdom
+  0.86  Q621       place        1624–       Versailles (20)                                 Versailles — French city and commune in Yvelines, in Île-de-France
+  0.87  Q207304    organisation 1302–1789   States-General (16) + Etats Generaux, States G  Estates General — unelected tricameral parliament in the Kingdom of France from 1302 to 1789
+  0.79  Q7270      polity                   republic (14)                                   republic — form of government where the head of state is elected
+  0.75  Q22082330  null                     tyranny (14)                                    tyranny — behavior of an absolute ruler who is unrestrained by law, or one who has usurped a legit
+  0.67  Q7758      person       1757–1836   Count D’Artois (13)                             Charles X of France — King of France and Navarre from 1824 to 1830 (1757–1836)
+  0.58  Q123062    person       1732–1804   Neckar (13)                                     Jacques Necker — Genevan minister resident in France, French statesman, and finance minister of Lo
+  0.94  Q37594     person       1028–1087   William the Conqueror (13) + William of Norman  William the Conqueror — King of England from 1066 to 1087, Duke of Normandy from 1035 to 1087 (102
+  0.56  Q706018    polity       1692–1814   Hanover (12)                                    Electorate of Hanover — former principality of the Holy Roman Empire
+  0.58  Q170072    polity       1581–1795   Holland (12)                                    Dutch Republic — predecessor state of the Netherlands (1581–1795)
+  0.88  Q1130737   organisation 1215–1707   English Parliament (11)                         Parliament of England — legislature of the Kingdom of England (1215-1707)
+  0.82  Q311820    person       –1381       Tyler (11) + Wat Tyler, Walter                  Wat Tyler — 14th-century English rebel
+  0.50  Q726681    person       1719–1787   Count Vergennes (8)                             Charles Gravier, comte de Vergennes — French diplomat (1719-1787)
+  0.74  Q129987    person       1650–1702   William (8) + King William                      William III of England — King of England, Scotland, and Ireland from 1689 to 1702 (1650–1702)
+  0.62  Q437832    person       1734–1802   Calonne (7)                                     Charles Alexandre de Calonne — French statesman and art collector (1734-1802); his collection was 
+  0.63  Q126188    person       1633–1701   James (7) + James II                            James II of England — King of England, Scotland, and Ireland from 1685 to 1688 (1633–1701)
+  0.86  Q1345      polity       1682–       Philadelphia (7)                                Philadelphia — largest city in the U.S. state of Pennsylvania and seat of Philadelphia County
+  0.90  Q979108    work         1791–       RIGHTS OF MAN (7) + Rights Of Man               Rights of Man — set of essays by Thomas Paine
+  0.94  Q2256      polity       601–        Birmingham (6)                                  Birmingham — large city in the West Midlands region of England; classed as the 'second city' of th
+  0.68  Q320810    person       1742–1825   Chalmers (6) + George Chalmers                  George Chalmers — British antiquarian; (1742-1825)
+  0.69  Q23        person       1732–1799   General Washington (6)                          George Washington — Founding Father and first U.S. president (1732–1799)
+  0.90  Q1400      polity       1787–       Pennsylvania (6) + State of Pennsylvania        Pennsylvania — state of the United States of America
+  0.71  Q250843    null                     primogeniture (6)                               primogeniture — type of inheritance or succession in which the first-born qualifying child inherit
+  0.87  Q62378     place        1066–       Tower (6) + Tower of London                     Tower of London — castle in central London, United Kingdom
+  0.91  Q70899     person       –3074 BC    Adam (5)                                        Adam — first man according to the Abrahamic creation and religions such as Judaism, Christianity a
+  0.68  Q34969     person       1706–1790   Franklin (5)                                    Benjamin Franklin — American polymath and statesman (1706–1790)
+  0.84  Q7732      person       1754–1793   Louis XVI (5) + Louis Xvi                       Louis XVI of France — King of France and Navarre from 1774 to 1791, then King of the French from 1
+  0.62  Q1425428   place        200–        Newcastle (5)                                   Newcastle upon Tyne — city in Tyne and Wear, England, UK
+  0.84  Q134737    polity                   nobility (5)                                    nobility — official privileged social class
+  0.83  Q7318691   organisation 1788–       Revolution Society (5)                          Revolution Society — political party
+  0.72  Q133182    null                     superstition (5)                                superstition — belief in irrational supernatural causality
+  0.58  Q1685301   person       1736–1793   Bailly (4)                                      Jean Sylvain Bailly — French astronomer, mathematician, freemason, and political leader (1736-1793
+  0.86  Q15682     place        1100 BC–    Cadiz (4)                                       Cádiz — municipality and capital city of the province of Cádiz, Spain
+  0.65  Q122553    person       1630–1685   Charles the Second (4)                          Charles II of England — King of England, Scotland, and Ireland (1630–1685)
+  0.81  Q2411844   person       1715–1789   Foulon (4)                                      Joseph Foullon de Doué — 18th-century French politician
+  0.68  Q130805    person       1660–1727   George the First (4)                            George I of Great Britain — King of Great Britain and Ireland from 1714 to 1727
+  0.81  Q337499    person       1754–1835   John Sinclair (4)                               Sir John Sinclair, 1st Baronet — Scottish politician, writer on finance and agriculture (1754–1835
+  0.75  Q597       place                    Lisbon (4)                                      Lisbon — municipality and capital city of Portugal
+  0.75  Q22690     place                    Metz (4)                                        Metz — city in Grand Est, France
+  0.78  Q1242473   organisation             Parliament of Paris (4)                         Parliament of Paris — French institution from the Old Regime
+  0.63  Q81000     person       1367–1400   Richard (4) + Richard Ii                        Richard II of England — King of England from 1377 to 1399
+  0.48  Q1065334   person       1735–1806   Richmond (4)                                    Charles Lennox, 3rd Duke of Richmond — British politician and army officer (1735-1806)
+  0.83  Q18        place                    South America (4) + South-America               South America — continent located mainly in the southwestern quadrant of the Earth
+  0.65  Q179840    organisation 1371–       Stuarts (4) + Stuart                            House of Stuart — British royal house of Scottish origin
+  0.84  Q294344    person       1748–1836   Abbe Sieyes (3)                                 Emmanuel Joseph Sieyès — French priest and statesman (1748-1836)
+  0.79  Q40949     war          1775–1783   American War (3)                                American Revolutionary War — 1775–1783 war between Great Britain and the Thirteen Colonies, which 
+  0.82  Q70        place        1191–       Berne (3)                                       Bern — city in Switzerland, capital of the canton of Bern and de facto capital of Switzerland
+  0.82  Q8465      war                      civil war (3)                                   civil war — war between organized groups within the same sovereign state or republic
+  0.82  Q640968    place        1357–       Hotel de Ville (3)                              Hôtel de Ville, Paris — town hall of Paris, France
+  0.79  Q18125     polity       1301–       Manchester (3)                                  Manchester — city in Greater Manchester, England
+  0.56  Q130812    person       1662–1694   Mary (3)                                        Mary II of England — Queen of England, Scotland, and Ireland from 1689 to 1694 (1662-1694)
+  0.90  Q771       polity       1788–       Massachusetts (3)                               Massachusetts — state of the United States of America
+  0.80  Q15878     place        –1790       Normandy (3)                                    Normandy — geographical and cultural region which extends over a part of France and the British Ch
+  0.55  Q909656    polity                   Tiers Etat (3)                                  Third Estate — one of the three main social strata of medieval and early modern Europe
+  0.76  Q727782    person       1713–1796   Abbe Raynal (2) + Raynal                        Guillaume Thomas François Raynal — French writer (1713-1796)
+  0.81  Q15        place                    Africa (2)                                      Africa — continent
+  0.81  Q28271     polity       1649–       Annapolis (2)                                   Annapolis — capital city of the U.S. state of Maryland and seat of Anne Arundel County
+  0.69  Q48        place                    Asia (2)                                        Asia — part of terrestrial continent, mainly in the northeastern quadrant
+  0.61  Q81506     person       1600–1649   Charles I (2)                                   Charles I of England — King of England, Scotland, and Ireland from 1625 to 1649 (1600–1649)
+  0.48  Q773009    null                     equality (2)                                    equality — principle of equal treatment of individuals in terms of rights and obligations, taking 
+  0.66  Q159579    null                     excise (2)                                      excise — goods tax levied at the moment of manufacture rather than sale
+  0.69  Q366113    person       1742–1786   General Greene (2) + Greene                     Nathanael Greene — American general in the American Revolutionary War (1742-1786)
+  0.83  Q71724     place        1666–       L’orient (2)                                    Lorient — commune in Morbihan, France
+  0.43  Q725675    person       1751–1830   Lally Tollendal (2)                             Gérard de Lally-Tollendal — French politician (1751-1830)
+  0.81  Q7742      person       1638–1715   Louis XIV (2)                                   Louis XIV of France — King of France and Navarre from 1643 to 1715 (1638-1715)
+  0.82  Q1391      polity       1788–       Maryland (2)                                    Maryland — state of the United States of America
+  0.62  Q3024789   null                     National Debt (2)                               government debt — total financial liabilities of a government sector, accumulated through borrowin
+  0.74  Q1384      polity       1788–       New York (2) + New-York                         New York — state of the United States of America
+  0.49  Q721368    null                     poll tax (2)                                    poll tax — tax which is the same for every liable individual
+  0.58  Q2958020   person       1751–1825   Prince de Lambesc (2)                           Charles Eugene of Lorraine, Prince of Lambesc — French prince and general (1751-1825)
+  0.60  Q13575     person       1694–1774   Quesnay (2)                                     François Quesnay — French economist (1694–1774)
+  0.66  Q6527      person       1712–1778   Rousseau (2)                                    Jean-Jacques Rousseau — Genevan philosopher, writer, and composer (1712-1778)
+  0.80  Q42448     place        701–        Sheffield (2)                                   Sheffield — city in South Yorkshire, England, United Kingdom
+  0.86  Q37085     person       990 BC–931 BC Solomon (2)                                     Solomon — king of Israel and son of David
+  0.62  Q2427466   person       1500–1549   Sternhold (2)                                   Thomas Sternhold — British writer
+  0.76  Q221303    person       1727–1781   Turgot (2)                                      Anne Robert Jacques Turgot — French economist and statesman (1727–1781)
+  0.57  Q11699     organisation 1789–       Vice-President (2)                              Vice President of the United States — second-highest constitutional office in the United States
+  0.80  Q51676     person       1396 BC–1274 BC Aaron (1)                                       Aaron — male human biblical and quranic figure, brother of Moses
+  0.77  Q22889     polity       43–         Bath (1)                                        Bath — city in Somerset, England, United Kingdom
+  0.80  Q70326     person       1732–1799   Beaumarchais (1)                                Pierre-Augustin de Beaumarchais — French playwright, diplomat and polymath (1732–1799)
+  0.81  Q100       polity       1630–       Boston (1)                                      Boston — capital city of the U.S. state of Massachusetts and seat of Suffolk County
+  0.76  Q2739604   organisation 1707–1800   British Parliament (1)                          Parliament of Great Britain — United English and Scottish parliament 1707–1800
+  0.63  Q327       polity                   Brittany (1)                                    Brittany — cultural area located in northwestern France
+  0.78  Q302       person       7 BC–30     Christ (1)                                      Jesus Christ — central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)
+  0.85  Q779       polity       1788–       Connecticut (1)                                 Connecticut — state of the United States of America
+  0.70  Q164723    person       1738–1805   Cornwallis (1)                                  Charles Cornwallis, 1st Marquess Cornwallis — British general, colonial official, diplomat (1738–1
+  0.84  Q1393      polity       1787–       Delaware (1)                                    Delaware — state of the United States of America
+  0.52  Q839452    null                     Divine Right (1)                                divine right of kings — political and religious doctrine of the legitimacy of monarchs
+  0.74  Q289149    person       1719–1785   Duke de Choiseul (1)                            Étienne François, duc de Choiseul — French general, diplomat and statesman (1719–1785)
+  0.47  Q213137    place                    East-Indies (1)                                 East Indies — region encompassing Southeast and South Asia
+  0.52  Q7207      person       1533–1603   Elizabeth (1)                                   Elizabeth I of England — Queen of England and Ireland from 1558 to 1603 (1533–1603)
+  0.63  Q936976    person       1553–1610   Henry the Fourth (1)                            Henry IV of France — King of Navarre from 1572 to 1610 and King of France from 1589 to 1610 (1553-
+  0.69  Q38370     person       1491–1547   Henry VIII (1)                                  Henry VIII of England — King of England from 1509 to 1547 (1491–1547)
+  0.68  Q351287    person       1736–1812   Horne Tooke (1)                                 John Horne Tooke — British politician (1736-1812)
+  0.44  Q157217    organisation 1700–       House of Brunswick (1)                          House of Hanover — European royal dynasty of German origin
+  0.70  Q129308    person       1166–1216   King John (1)                                   John, King of England — King of England from 1199 to 1216
+  0.62  Q333120    person       1751–1793   Lord George Gordon (1)                          Lord George Gordon — British politician (1752-1793)
+  0.64  Q312593    person       1732–1792   Lord North (1)                                  Frederick North, 2nd Earl of Guilford — British statesman and Prime Minister of Great Britain from
+  0.69  Q737533    person       1601–1643   Louis XIII (1)                                  Louis XIII of France — King of France and Navarre from 1610 to 1643 (1601–1643)
+  0.69  Q7738      person       1710–1774   Louis XV (1)                                    Louis XV of France — King of France and Navarre 1715 to 1774 (1710–1774)
+  0.59  Q12519     work         1215–       Magna Charta (1)                                Magna Carta — charter of rights agreed between King John of England and the nobility in 1215
+  0.58  Q20859012  null                     Natural Rights (1)                              natural rights — rights not contingent upon the laws and therefore universal and inalienable
+  0.72  Q12591     person       642 BC–561 BC Nebuchadnezzar (1)                              Nebuchadnezzar II — King of Babylon
+  0.72  Q18389     place                    New-England (1)                                 New England — region of the northeasternmost United States
+  0.62  Q759       polity       1788–       New-Hampshire (1)                               New Hampshire — state of the United States of America
+  0.69  Q1408      polity       1787–       New-jersey (1)                                  New Jersey — state of the United States of America
+  0.77  Q49        place                    North America (1)                               North America — continent in the Americas
+  0.83  Q2946      place        1661–       Palace of Versailles (1)                        Palace of Versailles — palace in Versailles, France and location of the Museum of the History of F
+  0.60  Q170208    organisation 1652–       Quaker (1)                                      Quakers — Christian denominational family (1652–)
+  0.56  Q1387      polity       1790–       Rhode-Island (1)                                Rhode Island — state of the United States of America
+  0.81  Q122634    person       1370–       Robin Hood (1)                                  Robin Hood — heroic outlaw in English folklore, a highly skilled archer and swordsman
+  0.72  Q214648    person       1118 BC–1078 BC Samson (1)                                      Samson — judge of ancient Israel, known for wielding supernatural strength (Judges)
+  0.78  Q947190    person       1737–1789   Silas Deane (1)                                 Silas Deane — American politician (1737-1789)
+  0.60  Q1130390   null                     state of nature (1)                             state of nature — hypothetical conditions of human life before society
+  0.72  Q19686     place                    Thames (1)                                      River Thames — river in southern England
+  0.84  Q126462    person       1737–1809   THOMAS PAINE (1)                                Thomas Paine — American Founding Father, philosopher, and political activist (1737–1809)
+  0.78  Q10088     person       1751–1799   Tippoo Saib (1)                                 Tipu Sultan — Ruler of the Kingdom of Mysore from 1782 to 1799
+  0.56  Q2086472   null                     toleration (1)                                  religious toleration — religious tolerance
+  0.71  Q5489      place                    Troyes (1)                                      Troyes — commune in Aube, France
+  0.49  Q12560     polity       1302–1922   Turk (1)                                        Ottoman Empire — empire with the monarchs from the Ottoman dynasty (1299–1922)
+  0.81  Q42211     polity       –600        Vandals (1)                                     Vandals — East Germanic tribe
+  0.83  Q1370      polity       1788–       Virginia (1)                                    Virginia — state of the United States of America
+  0.75  Q669037    place                    West Indies (1)                                 West Indies — island region in the Caribbean
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 31, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Burke": 'Q165792', // Edmund Burke (in the shelf)
+  "America": 'Q30', // United States (in the shelf)
+  "Pitt": 'Q128902', // William Pitt the Younger (in the shelf)
+  "Fayette": 'Q186652', // Gilbert du Motier, Marquis de Lafayette (in the shelf)
+  "Count D’Artois": 'Q7758', // Charles X of France (in the shelf)
+  "Neckar": 'Q123062', // Jacques Necker (in the shelf)
+  "Hanover": 'Q706018', // Electorate of Hanover (in the shelf)
+  "Holland": 'Q170072', // Dutch Republic (in the shelf)
+  "Tyler": 'Q311820', // Wat Tyler (in the shelf)
+  "Walter": 'Q311820', // Wat Tyler (in the shelf)
+  "Count Vergennes": 'Q726681', // Charles Gravier, comte de Vergennes (in the shelf)
+  "James": 'Q126188', // James II of England (in the shelf)
+  "Chalmers": 'Q320810', // George Chalmers (in the shelf)
+  "General Washington": 'Q23', // George Washington (in the shelf)
+  "Franklin": 'Q34969', // Benjamin Franklin (in the shelf)
+  "Newcastle": 'Q1425428', // Newcastle upon Tyne (in the shelf)
+  "Bailly": 'Q1685301', // Jean Sylvain Bailly (in the shelf)
+  "Charles the Second": 'Q122553', // Charles II of England (in the shelf)
+  "George the First": 'Q130805', // George I of Great Britain (in the shelf)
+  "Richard": 'Q81000', // Richard II of England (in the shelf)
+  "Richmond": 'Q1065334', // Charles Lennox, 3rd Duke of Richmond (in the shelf)
+  "Mary": 'Q130812', // Mary II of England (in the shelf)
+  "Raynal": 'Q727782', // Guillaume Thomas François Raynal (in the shelf)
+  "Rousseau": 'Q6527', // Jean-Jacques Rousseau (in the shelf)
+  "Elizabeth": 'Q7207', // Elizabeth I of England (in the shelf)
+  "New-England": 'Q18389', // New England (in the shelf)
+  "New-Hampshire": 'Q759', // New Hampshire (in the shelf)
+  "New-jersey": 'Q1408', // New Jersey (in the shelf)
+  "Rhode-Island": 'Q1387', // Rhode Island (in the shelf)
+  "Turk": 'Q12560', // Ottoman Empire (in the shelf)
+  None proposed for 1, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "Natural Rights" (Q20859012 natural rights): the idea, by the book’s words “natural rights” (ideas.mjs); kept the book’s as Natural Value keeps it, since the lake does not keep the capitalised name for the item from Wikidata (after the lake build, 20 December 2026)
+
+Skipped by the overrides: 110
+  "English" (49) → Q83164 East India Company: an adjective or a people, not the item the cast proposed (20 December 2026)
+  "Garde" (13) → Q318769 Francesco Guardi: a word or part of a phrase (“Garde du Corps”), not the item the cast proposed (20 December 2026)
+  "American" (12) → Q23 George Washington: an adjective or a people, not the item the cast proposed (20 December 2026)
+  "European" (11) → Q46 Europe: an adjective or a people, not the item the cast proposed (20 December 2026)
+  "God" (10) → Q302 Jesus Christ: a title or a word (20 December 2026)
+  "German" (9) → Q141817 German Americans: an adjective or a people, not the item the cast proposed (20 December 2026)
+  "L500" (6) → Q182012 Lockheed C-5 Galaxy: a sum in pounds (“L500”), not an aircraft (20 December 2026)
+  "Marquis" (5) → Q123867 Marquis de Sade: a title or a word (20 December 2026)
+  "October" (5) → Q116476883 October: a word or part of a phrase (“Garde du Corps”), not the item the cast proposed (20 December 2026)
+  "Queen" (5) → Q7207 Elizabeth I of England: a title or a word (20 December 2026)
+  "Americans" (4) → Q141817 German Americans: a word, an adjective or an order (“the Noblesse”, “the East-India ships”, “St. Peter”, “the county of York”, “the houses of York”), not the item the cast proposed (20 December 2026)
+  "Dutch" (4) → Q170072 Dutch Republic: an adjective or a people, not the item the cast proposed (20 December 2026)
+  "Nobles" (4) → Q134737 nobility: a title or a word (20 December 2026)
+  "Pope" (4) → Q33923 Saint Peter: a title or a word (20 December 2026)
+  "Alas" (3) → Q270482 Alassio: a word or part of a phrase (“Garde du Corps”), not the item the cast proposed (20 December 2026)
+  "Brunswick" (3) → Q2773 Brunswick: “Brunswick soldiers”, “Princes of Brunswick”: the duchy and the house, not the city (20 December 2026)
+  "Count" (3) → Q183544 County Meath: a title or a word (20 December 2026)
+  "Durham" (3) → Q2003309 Durham: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "L10" (3) → Q641911 Saab 17: a sum in pounds (“L500”), not an aircraft (20 December 2026)
+  "Smithfield" (3) → Q165482 Smithfield: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "St" (3) → Q656 Saint Petersburg: a word or part of a phrase (“Garde du Corps”), not the item the cast proposed (20 December 2026)
+  "Winchester" (3) → Q492355 Winchester: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "Abbe" (2) → Q294344 Emmanuel Joseph Sieyès: a title or a word (20 December 2026)
+  "Cardinal" (2) → Q450181 Joseph Fesch: a title or a word (20 December 2026)
+  "Charles" (2) → Q81506 Charles I of England: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "Continent" (2) → Q46 Europe: a word, an adjective or an order (“the Noblesse”, “the East-India ships”, “St. Peter”, “the county of York”, “the houses of York”), not the item the cast proposed (20 December 2026)
+  "His Majesty" (2) → Q62378 Tower of London: a title or a word (20 December 2026)
+  "Hopkins" (2) → Q965823 Hopkins: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "Johnson" (2) → Q636113 Cornelis Janssens van Ceulen: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "L’Intrigue" (2) → Q123529528 Q123529528: a word or part of a phrase (“Garde du Corps”), not the item the cast proposed (20 December 2026)
+  "L50" (2) → Q182012 Lockheed C-5 Galaxy: a sum in pounds (“L500”), not an aircraft (20 December 2026)
+  "Le Roi" (2) → Q3164003 Jean-Baptiste De Roy: a title or a word (20 December 2026)
+  "Noblesse" (2) → Q134737 nobility: a word, an adjective or an order (“the Noblesse”, “the East-India ships”, “St. Peter”, “the county of York”, “the houses of York”), not the item the cast proposed (20 December 2026)
+  "Peter" (2) → Q33923 Saint Peter: a word, an adjective or an order (“the Noblesse”, “the East-India ships”, “St. Peter”, “the county of York”, “the houses of York”), not the item the cast proposed (20 December 2026)
+  "Westminster" (2) → Q755018 Westminster: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "York" (2) → Q42462 York: a word, an adjective or an order (“the Noblesse”, “the East-India ships”, “St. Peter”, “the county of York”, “the houses of York”), not the item the cast proposed (20 December 2026)
+  "America L" (1) → Q121933752 America Lewis: a word or part of a phrase (“Garde du Corps”), not the item the cast proposed (20 December 2026)
+  "Auckland" (1) → Q726917 Auckland Region: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "Aux" (1) → Q167600 Auxerre: a word or part of a phrase (“Garde du Corps”), not the item the cast proposed (20 December 2026)
+  "Bed" (1) → Q208257 Bedford: a word or part of a phrase (“Garde du Corps”), not the item the cast proposed (20 December 2026)
+  "Britain" (1) → Q23666 Great Britain: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "British" (1) → Q6373 British Museum: an adjective or a people, not the item the cast proposed (20 December 2026)
+  "Bunyan" (1) → Q1921307 Bünyan: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "Carts" (1) → Q64540132 Carts on a Winding Mountain Road: a word or part of a phrase (“Garde du Corps”), not the item the cast proposed (20 December 2026)
+  "Catherine" (1) → Q179718 Catherine of Alexandria: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "Chelsea College" (1) → Q19660412 Chelsea College, the Rotonda, Ranelagh House and the Thames: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "Cherokee" (1) → Q2019238 Cherokee: an adjective or a people, not the item the cast proposed (20 December 2026)
+  "Cornwall" (1) → Q23148 Cornwall: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "Dagon" (1) → Q10742877 Mount of Temptation: a word or part of a phrase (“Garde du Corps”), not the item the cast proposed (20 December 2026)
+  "Deptford" (1) → Q2308650 Deptford: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "Duchy" (1) → Q4948 Republic of Venice: a title or a word (20 December 2026)
+  "East-India" (1) → Q83164 East India Company: a word, an adjective or an order (“the Noblesse”, “the East-India ships”, “St. Peter”, “the county of York”, “the houses of York”), not the item the cast proposed (20 December 2026)
+  "Edwards" (1) → Q5342741 Edward Edwards: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "English Nation" (1) → Q5378337 English National Party: an adjective or a people, not the item the cast proposed (20 December 2026)
+  "Falmouth" (1) → Q1523514 Falmouth: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "Fortunatus" (1) → Q44934 Venantius Fortunatus: a word or part of a phrase (“Garde du Corps”), not the item the cast proposed (20 December 2026)
+  "Frederic" (1) → Q2138 Fredericton: a word or part of a phrase (“Garde du Corps”), not the item the cast proposed (20 December 2026)
+  "George" (1) → Q48438 Saint George: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "Gotham" (1) → Q60 New York City: a word or part of a phrase (“Garde du Corps”), not the item the cast proposed (20 December 2026)
+  "Hanoverian" (1) → Q1203216 German Chancery: an adjective or a people, not the item the cast proposed (20 December 2026)
+  "Harlequin" (1) → Q17298 Harlequin: a title or a word (20 December 2026)
+  "Hunger" (1) → Q1637841 Hungerford: a word or part of a phrase (“Garde du Corps”), not the item the cast proposed (20 December 2026)
+  "John" (1) → Q44015 John the Apostle: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "L15" (1) → Q740536 Hongdu JL-10: a sum in pounds (“L500”), not an aircraft (20 December 2026)
+  "L19" (1) → Q541116 Cessna O-1 Bird Dog: a sum in pounds (“L500”), not an aircraft (20 December 2026)
+  "Lamoignon" (1) → Q551456 Guillaume-Chrétien de Lamoignon de Malesherbes: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "Lancaster" (1) → Q320514 Lancaster: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "Lawrens" (1) → Q17590 Lawrence of Rome: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "Leopold" (1) → Q1628743 Leopold I.: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "Llandaff" (1) → Q747856 Llandaff Cathedral: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "Louis" (1) → Q7742 Louis XIV of France: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "Madame" (1) → Q213163 Élisabeth Louise Vigée Le Brun: a title or a word (20 December 2026)
+  "Miscellany" (1) → Q62053066 Miscellany: a word or part of a phrase (“Garde du Corps”), not the item the cast proposed (20 December 2026)
+  "Mosaic" (1) → Q133067 mosaic: an adjective, of Moses (20 December 2026)
+  "Nay" (1) → Q640864 Nay: a word or part of a phrase (“Garde du Corps”), not the item the cast proposed (20 December 2026)
+  "New World" (1) → Q127834 New World: a word or part of a phrase (“Garde du Corps”), not the item the cast proposed (20 December 2026)
+  "Noailles" (1) → Q1139101 Noailles: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "Norfolk" (1) → Q49231 Norfolk: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "Obedient" (1) → Q5722968 Henry Hickman: a title or a word (20 December 2026)
+  "Pagan" (1) → Q29317 Bagan: a word or part of a phrase (“Garde du Corps”), not the item the cast proposed (20 December 2026)
+  "Pole" (1) → Q36 Poland: an adjective or a people, not the item the cast proposed (20 December 2026)
+  "Presbyterian" (1) → Q653009 Presbyterian Church in Ireland: an adjective or a people, not the item the cast proposed (20 December 2026)
+  "Presbyterians" (1) → Q653009 Presbyterian Church in Ireland: a word, an adjective or an order (“the Noblesse”, “the East-India ships”, “St. Peter”, “the county of York”, “the houses of York”), not the item the cast proposed (20 December 2026)
+  "Providence" (1) → Q18383 Providence: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "Public Order" (1) → Q294199 public order: a word or part of a phrase (“Garde du Corps”), not the item the cast proposed (20 December 2026)
+  "Public Utility" (1) → Q1951366 public utility: a word or part of a phrase (“Garde du Corps”), not the item the cast proposed (20 December 2026)
+  "Republics" (1) → Q66627873 Republics of the World: a word or part of a phrase (“Garde du Corps”), not the item the cast proposed (20 December 2026)
+  "Rev" (1) → Q1770 Tallinn: a word or part of a phrase (“Garde du Corps”), not the item the cast proposed (20 December 2026)
+  "Runnymede" (1) → Q9324032 Runnymede: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "Russ" (1) → Q34266 Russian Empire: an adjective or a people, not the item the cast proposed (20 December 2026)
+  "Russian" (1) → Q34266 Russian Empire: a word, an adjective or an order (“the Noblesse”, “the East-India ships”, “St. Peter”, “the county of York”, “the houses of York”), not the item the cast proposed (20 December 2026)
+  "Rutland" (1) → Q23107 Rutland: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "Second Part" (1) → Q1232349 Henry IV, Part 2: a word or part of a phrase (“Garde du Corps”), not the item the cast proposed (20 December 2026)
+  "Sens" (1) → Q1172208 Sens-Beaujeu: a word or part of a phrase (“Garde du Corps”), not the item the cast proposed (20 December 2026)
+  "Sept" (1) → Q1442 Septimius Severus: a word or part of a phrase (“Garde du Corps”), not the item the cast proposed (20 December 2026)
+  "Servant" (1) → Q1094725 Servant: a title or a word (20 December 2026)
+  "Spaniard" (1) → Q7573107 Spaniard's Bay: an adjective or a people, not the item the cast proposed (20 December 2026)
+  "Stadtholder" (1) → Q12039262 Stadtholder palais: a title or a word (20 December 2026)
+  "Stamps" (1) → Q79701 Stamps: a word or part of a phrase (“Garde du Corps”), not the item the cast proposed (20 December 2026)
+  "Stephen" (1) → Q161775 Saint Stephen: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "Swift" (1) → Q2765 Gelsenkirchen: a word or part of a phrase (“Garde du Corps”), not the item the cast proposed (20 December 2026)
+  "Temple Bar" (1) → Q920229 Temple Bar: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "Thetford" (1) → Q2348131 Thetford: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "Turkish" (1) → Q12560 Ottoman Empire: a word, an adjective or an order (“the Noblesse”, “the East-India ships”, “St. Peter”, “the county of York”, “the houses of York”), not the item the cast proposed (20 December 2026)
+  "Vienne" (1) → Q26849 Vienne: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "Walpole" (1) → Q2420185 Walpole: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "Walworth" (1) → Q1231883 Walworth: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "Washington" (1) → Q61 Washington, D.C.: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "William Knowle" (1) → Q18531448 William Knowler: a namesake the cast proposed (another place or person of the name), or a name of two men here; left untagged (20 December 2026)
+  "Zell" (1) → Q31614 Zell im Fichtelgebirge: a word or part of a phrase (“Garde du Corps”), not the item the cast proposed (20 December 2026)
+
+Unresolved: 272
+  "French" (36): no candidate fits: Q142 France (first dated 1958, after 1792); Q30971 French Polynesia (first dated 1842, after 1792); Q691791 French River (undated and little known (14 sitelinks): a namesake)
+        c03-p03: …on in France. His opinion then was, that the [French] had neither spirit to undertake it nor forti…
+  "L1" (11): no candidate fits: Q13394 Ligue 1 (first dated 1932, after 1792)
+        c14-p43: …shed. In 1778 the amount of the land-tax was [L1],950,000, which is half-a-million less than i…
+  "Broglio" (10): no candidate fits: Q3977917 Broglio (undated and little known (7 sitelinks): a namesake); Q102286491 Broglio (undated and little known (0 sitelinks): a namesake); Q138771587 Broglio Masucci family (undated and little known (0 sitelinks): a namesake)
+        c03-p48: …itary authority they had none. The guards of [Broglio] surrounded the hall where the Assembly sat, …
+  "Maker" (9): no candidate fits: Q261506 Makerere University (first dated 1922, after 1792); Q117453594 Maker (first dated 1993, after 1792); Q55230438 Maker (dated 2004, after 1792)
+        c03-p82: … the time when man came from the hand of his [Maker]. What was he then? Man. Man was his high and…
+  "Fox" (8): no candidate fits: Q60238941 Fox Corporation (first dated 2019, after 1792); Q434841 20th Century Studios (first dated 1935, after 1792)
+        c05-p48: Mr. [Fox] had stated in the House of Commons, that the…
+  "Cour Pleniere" (7): Wikidata has no item of that name
+        c03-p222: …d in establishing a body under the name of a [Cour Pleniere], or Full Court, in which were invested all t…
+  "English Government" (7): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p61: …on spikes at Paris; yet this was done by the [English Government]. It may perhaps be said that it signifies no…
+  "House of Commons" (7): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p135: Mr. Burke, as a member of the [House of Commons], is a part of the English Government; and th…
+  "Assembly of the Notables" (6): Wikidata has no item of that name
+        c03-p209: …he several provinces, under the style of an “[Assembly of the Notables],” or men of note, who met in 1787, and who w…
+  "Doctor" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p142: While the [Doctor] resided in France as Minister from America, …
+  "German Elector" (5): no candidate fits: Q12041773 German Electoral Coalition (undated and little known (2 sitelinks): a namesake)
+        c05-p34: …d to have sent for a Dutch Stadtholder, or a [German Elector], than there was in America to have done a si…
+  "July" (5): no candidate fits: Q16183076 July (first dated 1980, after 1792)
+        c03-p27: …ke) to the National Assembly, on the 11th of [July], 1789, three days before the taking of the B…
+  "L2" (5): no candidate fits: Q217374 Ligue 2 (first dated 1933, after 1792)
+        c14-n44: …ory of the Revenue. The land-tax in 1646 was [L2],473,499.
+  "Lords" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p37: …nterested men, such as Placemen, Pensioners, [Lords] of the bed-chamber, Lords of the kitchen, Lo…
+  "Donation" (4): no candidate fits: Q113376409 Donation (dated 2017, after 1792)
+        c14-p175: Fifthly, [Donation] of twenty shillings each for fifty thousand …
+  "History of the Revenue" (4): Wikidata has no item of that name
+        c14-n44: [30] See Sir John Sinclair’s [History of the Revenue]. The land-tax in 1646 was L2,473,499.
+  "Lettres de Cachet" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p212: …ttended with great expense), and to suppress [Lettres de Cachet]; but those matters were not then much attend…
+  "Norman" (4): no candidate fits: Q40347 Norman (first dated 1889, after 1792); Q18677875 Normandy (first dated 2016, after 1792); Q127959 Norman Lockyer (first dated 1836, after 1792)
+        c03-p142: …d want another. Secondly, that himself was a [Norman]. Thirdly, that he was of a more ancient fami…
+  "Revolutions of America" (4): Wikidata has no item of that name
+        c05-p09: …ment are changing fast in all countries. The [Revolutions of America] and France have thrown a beam of light over …
+  "Scotch" (4): no candidate fits: Q1086381 Christophe Arleston (first dated 1963, after 1792); Q22549643 Scotch River (undated and little known (1 sitelinks): a namesake)
+        c03-p40: …abated revenge which pursued the unfortunate [Scotch] in the affair of 1745.
+  "Almighty" (3): no candidate fits: Q127362 Chief Keef (first dated 1995, after 1792); Q2453974 Don Republic (first dated 1918, after 1792); Q96476080 Almighty (first dated 1995, after 1792)
+        c03-p169: …blasphemously sets itself up to tolerate the [Almighty] to receive it.
+  "Berthier" (3): no candidate fits: Q3091194 Berthier rifle (undated and little known (18 sitelinks): a namesake); Q2899316 Berthier-sur-Mer (first dated 1855, after 1792); Q139046 Berthierville (first dated 1852, after 1792)
+        c03-p60: …erwards Foulon, one of the new ministry, and [Berthier], his son-in-law, who had accepted the office…
+  "Colonel Lawrens" (3): Wikidata has no item of that name
+        c14-n28: …ctance, I did. Soon after this I accompanied [Colonel Lawrens], son of Mr. Lawrens, who was then in the Tow…
+  "Creator" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p89: …nnection with all his duties, whether to his [Creator] or to the creation, of which he is a part; a…
+  "Englishman" (3): no candidate fits: Q5378706 Englishman River (undated and little known (7 sitelinks): a namesake); Q5378707 Englishman River (undated and little known (3 sitelinks): a namesake); Q28736310 Englishman (undated and little known (0 sitelinks): a namesake)
+        c03-p126: … from them as if he were a foreign enemy. An [Englishman] is not free of his own country; every one of…
+  "Fourthly" (3): Wikidata has no item of that name
+        c03-p142: …ent, his line having never been bastardised. [Fourthly], that there was already a precedent in Engla…
+  "French Nation" (3): no candidate fits: Q13646 Société nationale des chemins de fer français (first dated 1938, after 1792); Q280413 National Center for Scientific Research (first dated 1939, after 1792)
+        c02-p04: … but experience and an acquaintance with the [French Nation] have most effectually shown to the Americans…
+  "Frenchman" (3): no candidate fits: Q21890950 Frenchman (undated and little known (1 sitelinks): a namesake); Q3087497 Frenchman Bay (undated and little known (5 sitelinks): a namesake); Q77503469 Frenchman (undated and little known (0 sitelinks): a namesake)
+        c05-p81: …alls a chasm, it might excite the grief of a [Frenchman] (considering himself as a national man), and…
+  "Irish" (3): no candidate fits: Q27 Ireland (first dated 1937, after 1791); Q129821 Oireachtas (first dated 1937, after 1791)
+        c10-n15: …alf are Dutch, the rest English, Scotch, and [Irish]. In New-jersey, a mixture of English and Dut…
+  "Mayor of Paris" (3): no candidate fits: Q105662105 Mayor of Parisi (undated and little known (0 sitelinks): a namesake)
+        c03-p55: …nce this morning, it was discovered that the [Mayor of Paris], M. Defflesselles, who appeared to be in the…
+  "President of the National Assembly" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p49: The Archbishop of Vienne was at this time [President of the National Assembly]—a person too old to undergo the scene that a…
+  "Prime Minister" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p215: … the dismission of Calonne. He was also made [Prime Minister], an office that did not always exist in Fran…
+  "Ah" (2): no candidate fits: Q6172 Ähtäri (first dated 1867, after 1792); Q113164033 Ahmimed Ouraou (dated 1951, after 1792); Q67650902 Ahmet Bingül (first dated 1989, after 1792)
+        c03-p129: … will whisper his answer: Loaves and Fishes. [Ah]! this government of loaves and fishes has mo…
+  "Allowing" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p123: [Allowing] five children (under fourteen years) to ever…
+  "Barons" (2): no candidate fits: Q2111715 Barons (undated and little known (10 sitelinks): a namesake); Q873922 House of Plettenberg (undated and little known (7 sitelinks): a namesake); Q5611081 Group 1 Automotive (first dated 1995, after 1791)
+        c14-n78: …han those which had been made to John by the [Barons], and notwithstanding the sycophancy of histo…
+  "Borden-Town" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-n28: …en the war ended I went from Philadelphia to [Borden-Town], on the east bank of the Delaware, where I h…
+  "Coalition Parliament" (2): Wikidata has no item of that name
+        c05-p44: … united with it to revenge themselves on the [Coalition Parliament]. The case was not, which they liked best, bu…
+  "Congress of America" (2): no candidate fits: Q17001442 Congress of American Women (first dated 1946, after 1792)
+        c03-p28: …cdote respecting his farewell address to the [Congress of America] in 1783, and which occurred fresh to my mind…
+  "Declaration of Duties" (2): Wikidata has no item of that name
+        c04-p05: …were published it should be accompanied by a [Declaration of Duties]. The observation discovered a mind that refl…
+  "Declaration of Rights" (2): no candidate fits: Q124650724 2024 Maryland Question 1 (first dated 2024, after 1792)
+        c04-p01: …s comprehend in general terms the whole of a [Declaration of Rights], all the succeeding articles either originat…
+  "Dutch Stadtholder" (2): Wikidata has no item of that name
+        c05-p34: … real occasion in England to have sent for a [Dutch Stadtholder], or a German Elector, than there was in Amer…
+  "English House of Peers" (2): Wikidata has no item of that name
+        c03-p154: …ch I have heard M. de la Fayette describe an [English House of Peers]. Let us then examine the grounds upon which …
+  "English Minister" (2): Wikidata has no item of that name
+        c03-p207: …d hold of to bring forward a Revolution. The [English Minister], Mr. Pitt, has frequently alluded to the sta…
+  "English Parliaments" (2): Wikidata has no item of that name
+        c03-p186: …ide of the question. In the addresses of the [English Parliaments] to their kings we see neither the intrepid s…
+  "European Congress" (2): no candidate fits: Q2517783 European Congress of Ethnic Religions (first dated 1998, after 1792); Q12073150 European Congress of Ukrainians (undated and little known (1 sitelinks): a namesake)
+        c06-p24: …urope. The plan consisted in constituting an [European Congress], or as the French authors style it, a Pacifi…
+  "Feb" (2): no candidate fits: Q2291067 Brazilian Expeditionary Force (first dated 1943, after 1792); Q40137254 Febo Cincotti (undated and little known (0 sitelinks): a namesake)
+        c07-p09: London, [Feb]. 9, 1792
+  "Fifthly" (2): Wikidata has no item of that name
+        c03-p159: [Fifthly]. Because it is continuing the uncivilised pr…
+  "French Constitutions" (2): Wikidata has no item of that name
+        c03-p191: …d going into a comparison of the English and [French Constitutions]. He apologises (in page 241) for not doing i…
+  "French National Assembly" (2): no candidate fits: Q193582 National Assembly (first dated 1958, after 1792); Q2867086 National Assembly (first dated 1871, after 1792)
+        c13-p89: …n a member of the English Parliament, or the [French National Assembly].
+  "Great Seal" (2): no candidate fits: Q1140884 Seal of California (first dated 1849, after 1792); Q1666141 Great Seal of Arkansas (first dated 1864, after 1792); Q141804161 Seal of North Carolina (undated and little known (1 sitelinks): a namesake)
+        c05-p55: …ious debate afforded, was that of making the [Great Seal] into a King, the affixing of which to an act…
+  "Hessian" (2): no candidate fits: Q23565 Hessischer Rundfunk (first dated 1948, after 1792)
+        c05-p12: …her the people choose a Cherokee chief, or a [Hessian] hussar for a King, it is not a matter that I…
+  "House of Peers" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p04: …Kings; and he has mowed down and thinned the [House of Peers], with a scythe as formidable as Death and Ti…
+  "Houses of Parliament" (2): no candidate fits: Q468623 Houses of Parliament series (undated and little known (14 sitelinks): a namesake); Q109866792 Houses of Parliament (first dated 1952, after 1792); Q25452449 Houses of Parliament, stormy sky (first dated 1904, after 1792)
+        c03-p184: …ngland, because as is before mentioned, both [Houses of Parliament] originated from what is called the crown by …
+  "Intolerance" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p167: …n hath abolished or renounced Toleration and [Intolerance] also, and hath established Universal Right O…
+  "Jews" (2): no candidate fits: Q104635702 Jews (undated and little known (0 sitelinks): a namesake); Q78691551 People (first dated 1919, after 1792)
+        c03-p160: …ture it is known, and by the instance of the [Jews] it is proved, that the human species has a t…
+  "L12" (2): no candidate fits: Q1867613 Lockheed 12 (undated and little known (14 sitelinks): a namesake); Q1738041 Liberty L-12 (undated and little known (13 sitelinks): a namesake)
+        c14-n144: … to a family, each family pays on an average [L12] 7s. 6d. per annum. To this sum are to be add…
+  "L17" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p84: …he amount may be taken, in round numbers, at [L17],000,000. (The expense of collection and the …
+  "L21" (2): no candidate fits: Q16651549 L214 (first dated 2008, after 1792); Q24769416 Ribosomal protein L21-like (undated and little known (0 sitelinks): a namesake); Q68624320 L-21 Super Cub (undated and little known (0 sitelinks): a namesake)
+        c14-v202: …2nd   “       0    6              14  10     [L21]   15s         2nd 1000 at   0    9          …
+  "L250" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p151: The expense of this will be annually [L250],000.[36]
+  "L3" (2): no candidate fits: Q1781428 L3 Technologies (first dated 1997, after 1792)
+        c14-v146: … forty thousand aged persons 1,120,000 ————— [L3],640,000
+  "L7" (2): no candidate fits: Q111302637 L7nnon (first dated 1994, after 1792)
+        c14-v202: …nt For the 1st L500 at   0s   3d per pound   [L7]   5s         2nd   “       0    6           …
+  "Majesty" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p11: …either individually or collectively; and his [Majesty]’s heirs each in their time and order, will c…
+  "Newgate" (2): no candidate fits: Q968975 Newgate (undated and little known (12 sitelinks): a namesake); Q110029425 Newgate (undated and little known (0 sitelinks): a namesake)
+        c03-p41: …hed it were built up again. “We have rebuilt [Newgate],” says he, “and tenanted the mansion; and we…
+  "Parliament House" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p218: …from his carriage to ascend the steps of the [Parliament House], the crowd (which was numerously collected) …
+  "Regent" (2): no candidate fits: Q2554440 Regent (first dated 1910, after 1792)
+        c05-p55: …complished, it was indifferent who should be [Regent], as he must be Regent at his own cost. Among…
+  "Rights of Men" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p265: …orce being necessary to give security to the [Rights of Men] and of Citizens, that force is instituted fo…
+  "Secretary" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p05: …d. I became much acquainted with the private [Secretary] of that Minister, a man of an enlarged benev…
+  "September" (2): no candidate fits: Q230066 Petra Marklund (first dated 1984, after 1792); Q150812 1939 Invasion of Poland (first dated 1939, after 1792)
+        c13-p13: Congress, at its two first meetings, in [September] 1774, and May 1775, was nothing more than a …
+  "Sixthly" (2): Wikidata has no item of that name
+        c03-p160: [Sixthly]. Because aristocracy has a tendency to deter…
+  "Thatched-House Tavern" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c15-p05: … Declaration of the Gentlemen who met at the [Thatched-House Tavern], August 20, 1791. Among many other particula…
+  "Thoulouse" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p05: …ce, in the spring of 1787, the Archbishop of [Thoulouse] was then Minister, and at that time highly e…
+  "Treasury" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p107: …ate. The key of St. Peter and the key of the [Treasury] became quartered on one another, and the won…
+  "Tuesday" (2): no candidate fits: Q239818 Tuesday Weld (first dated 1943, after 1792); Q2469007 Tuesday Knight (first dated 1969, after 1792); Q7851422 Tuesday (dated 1991, after 1792)
+        c15-p02: …peech at the opening of the present session, [Tuesday], January 31, are so much alike as to induce …
+  "Universal Right Of Conscience" (2): Wikidata has no item of that name
+        c03-p167: …n and Intolerance also, and hath established [Universal Right Of Conscience].
+  "Act of Parliament" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p10: …es, for Ever.” He quotes a clause of another [Act of Parliament] made in the same reign, the terms of which h…
+  "Administration of the Finances" (1): Wikidata has no item of that name
+        c05-n64: [13] See “[Administration of the Finances] of France,” vol. iii, by M. Neckar.
+  "Age of Reason" (1): Wikidata has no item of that name
+        c14-p280: …nt age will hereafter merit to be called the [Age of Reason], and the present generation will appear to t…
+  "Aiming" (1): no candidate fits: Q97278610 Aiming (first dated 2011, after 1792); Q97610545 Kim Ha-ram (first dated 2000, after 1792); Q100736919 Aiming Yan (undated and little known (0 sitelinks): a namesake)
+        c14-p250: …es, and provoked means to increase taxation. [Aiming] at something, he knew not what, he ransacked…
+  "Algerine" (1): no candidate fits: Q17299266 Algerine (undated and little known (1 sitelinks): a namesake); Q233505 Second Barbary War (first dated 1815, after 1792); Q4724127 Algerine Island (undated and little known (4 sitelinks): a namesake)
+        c14-p287: …arters of the world, Europe and America. The [Algerine] piracy may then be commanded to cease, for i…
+  "American Federal Government" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p53: In the [American Federal Government], more power is delegated to the President of…
+  "American Independence" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p201: …elves principles; such as the declaration of [American Independence], and the treaty of alliance between France a…
+  "American of America" (1): Wikidata has no item of that name
+        c14-p32: …r that a Frenchman is free of France, and an [American of America]. His rights are circumscribed to the town, a…
+  "American States" (1): no candidate fits: Q123759 Organization of American States (first dated 1948, after 1792); Q16974884 American States Water (first dated 1929, after 1792); Q106829813 American States Public Service (first dated 1928, after 1792)
+        c10-p06: …ar, and to a longer period in several of the [American States], there were no established forms of governme…
+  "An Act" (1): no candidate fits: Q719883 Statute of Westminster 1931 (first dated 1931, after 1792); Q868884 Constitution Act, 1867 (first dated 1867, after 1792); Q4824826 Civil Partnership Act 2004 (undated and little known (3 sitelinks): a namesake)
+        c03-p170: …bill brought into any Parliament, entitled, “[An Act] to tolerate or grant liberty to the Almighty…
+  "And Universal Right Of Citizenship" (1): Wikidata has no item of that name
+        c03-p177: …e established Universal Right Of Conscience, [And Universal Right Of Citizenship].[7]
+  "Andre" (1): no candidate fits: Q5603 Andy Warhol (first dated 1928, after 1791); Q141147 Andrew Schally (first dated 1926, after 1791)
+        c14-n28: … into my views, but the affair of Arnold and [Andre] happening just after, he changed his mind, u…
+  "Any Body Of Men" (1): Wikidata has no item of that name
+        c06-p22: … all sovereignty; nor can any Individual, or [Any Body Of Men], be entitled to any authority which is not e…
+  "April" (1): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1792); Q2858967 April (first dated 1996, after 1792)
+        c03-p231: …States-General were to meet at Versailles in [April] 1789, but did not assemble till May. They si…
+  "Arbitrary Power" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p39: …otism, or as it is usually called in England [Arbitrary Power]. A German Elector is in his electorate a des…
+  "Arnold" (1): no candidate fits: Q2685 Arnold Schwarzenegger (first dated 1947, after 1791); Q154770 Arnold Schoenberg (first dated 1874, after 1791); Q123071 Arnold Böcklin (first dated 1827, after 1791)
+        c14-n28: …tered fully into my views, but the affair of [Arnold] and Andre happening just after, he changed h…
+  "Athenians" (1): no candidate fits: Q97016174 Athenians being Delivered to the Minotaur in the Cretan Labyrinth (first dated 1855, after 1792)
+        c12-p29: …ral description. I mean the democracy of the [Athenians]. We see more to admire, and less to condemn,…
+  "Augean" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p30: …ome too deeply rooted to be removed, and the [Augean] stables of parasites and plunderers too abom…
+  "Authority of the People" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p246: …itution founded on the Rights of Man and the [Authority of the People], the only authority on which Government has …
+  "Bed of Justice" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p238: …measures) held, according to the old form, a [Bed of Justice], in which he accorded to the deliberation an…
+  "British Constitution" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p09: …n this occasion implies a suspicion that the [British Constitution] needed something to keep its defects in coun…
+  "British Government" (1): no candidate fits: Q60347735 British government and administration : studies presented to S. B. Chrimes (undated and little known (0 sitelinks): a namesake)
+        c05-n74: …y gold and silver. By the politics which the [British Government] have carried on with the Inland Powers of Ge…
+  "British House of Commons" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p41: …nce, and yet Mr. Burke takes his seat in the [British House of Commons]! From his violence and his grief, his silenc…
+  "Captain Death" (1): Wikidata has no item of that name
+        c14-p26: …and entered on board the Terrible Privateer, [Captain Death]. From this adventure I was happily prevented…
+  "Captain Mendez" (1): Wikidata has no item of that name
+        c14-p26: …afterwards in the King of Prussia Privateer, [Captain Mendez], and went with her to sea. Yet, from such a …
+  "Capulets" (1): no candidate fits: Q2937718 Capulets (undated and little known (2 sitelinks): a namesake)
+        c03-p187: …e’s labours, “to the family vault of all the [Capulets].” Mankind will then scarcely believe that a …
+  "Carlton-House" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p81: …of Versailles, or the Court of St. James, or [Carlton-House], or the Court in expectation, signifies not;…
+  "Chiefs" (1): no candidate fits: Q5097109 Chiefs (dated 1981, after 1792)
+        c14-p107: … which office business is now performed, the [Chiefs], in several offices, such as the post-office…
+  "Christendom" (1): no candidate fits: Q133528649 Christendom (undated and little known (0 sitelinks): a namesake); Q5109164 Christendom Astray from the Bible (undated and little known (1 sitelinks): a namesake); Q1375200 Christendom or Europa (first dated 1799, after 1792)
+        c03-p147: …, and when a man in armour riding throughout [Christendom] in quest of adventures was more stared at th…
+  "Comedy of Errors" (1): no candidate fits: Q132203589 Comedy of Errors (undated and little known (0 sitelinks): a namesake); Q119417240 Comedy of Errors (first dated 1990, after 1792)
+        c03-p130: …hemselves accountable to themselves, and the [Comedy of Errors] concludes with the pantomime of Hush. Neithe…
+  "Constitutional Information" (1): Wikidata has no item of that name
+        c03-p04: …f the Revolution Society and the Society for [Constitutional Information].
+  "Convent" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p18: …w nothing of the world beyond the walls of a [Convent], is as consistent as government by Kings.
+  "Converting" (1): no candidate fits: Q139705251 Converting WordsMaya in the Age of the Cross (undated and little known (0 sitelinks): a namesake)
+        c14-p143: …hundred and fifty-four pounds ten shillings. [Converting], therefore, his (or her) individual tax in a…
+  "Corinthian" (1): no candidate fits: Q5170681 Corinthian (undated and little known (3 sitelinks): a namesake); Q11302755 Corinthian (undated and little known (1 sitelinks): a namesake)
+        c14-p52: … in his first essay, called aristocracy “the [Corinthian] capital of polished society.” Towards comple…
+  "Corn Trade" (1): Wikidata has no item of that name
+        c14-n215: [38] See the Reports on the [Corn Trade].
+  "Count de Broglio" (1): Wikidata has no item of that name
+        c03-p47: …ho had concerted the project, among whom was [Count de Broglio], and to his share was given the command of t…
+  "Court Calendar" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c13-n44: …k, in France, was not exactly similar to the [Court Calendar] in England; but it sufficiently showed how a…
+  "Court of St" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p81: …hether it be the Court of Versailles, or the [Court of St]. James, or Carlton-House, or the Court in ex…
+  "Court of Versailles" (1): Wikidata has no item of that name
+        c05-p81: …friend to none—a courtier. Whether it be the [Court of Versailles], or the Court of St. James, or Carlton-House…
+  "Damien" (1): no candidate fits: Q192971 Damien Duff (first dated 1979, after 1792); Q294326 Damien Hirst (first dated 1965, after 1792); Q1853619 Damien Howson (first dated 1992, after 1792)
+        c03-p62: …rous. Who does not remember the execution of [Damien], torn to pieces by horses? The effect of tho…
+  "Declaration of the Gentlemen" (1): Wikidata has no item of that name
+        c15-p05: …evolution, is to be found in the Address and [Declaration of the Gentlemen] who met at the Thatched-House Tavern, August…
+  "Defflesselles" (1): Wikidata has no item of that name
+        c03-p55: …t was discovered that the Mayor of Paris, M. [Defflesselles], who appeared to be in the interest of the c…
+  "Digressing" (1): Wikidata has no item of that name
+        c14-p246: [Digressing] for a moment at this point, to which I shall…
+  "Doubting Castle" (1): no candidate fits: Q98969198 Doubting Castle (undated and little known (0 sitelinks): a namesake)
+        c03-p45: …as become as figuratively united as Bunyan’s [Doubting Castle] and Giant Despair.
+  "Duchy of Mecklenburgh" (1): Wikidata has no item of that name
+        c05-p39: …fate of despotism in his electorate; and the [Duchy of Mecklenburgh], where the present Queen’s family governs, i…
+  "Dukes of Normandy" (1): Wikidata has no item of that name
+        c03-p142: …hat he was of a more ancient family than the [Dukes of Normandy], and of a more honorable descent, his line h…
+  "Dutch-Anglo" (1): Wikidata has no item of that name
+        c14-p253: … of the national debt, that offspring of the [Dutch-Anglo] revolution, and its handmaid the Hanover suc…
+  "Dutchman" (1): no candidate fits: Q946566 Dutchman (undated and little known (3 sitelinks): a namesake); Q140123059 Dutchman (undated and little known (0 sitelinks): a namesake); Q131471796 Dutchman (dated 1987, after 1792)
+        c03-p142: …r to make a bargain with than a hard dealing [Dutchman]. But to return to the matters of the constit…
+  "Earl of Shelburne" (1): no candidate fits: Q5081622 Charles Petty-Fitzmaurice, 9th Marquess of Lansdowne (first dated 1941, after 1792)
+        c05-p15: …lled the English House of Peers, by the then [Earl of Shelburne], and I think it was at the time he was Minis…
+  "Eden" (1): no candidate fits: Q214204 Eden Hazard (first dated 1991, after 1791)
+        c05-n74: … of either to disprove. While Dr. Price, Mr. [Eden], (now Auckland), Mr. Chalmers, and others, w…
+  "Eighthly" (1): Wikidata has no item of that name
+        c14-p178: [Eighthly], Employment, at all times, for the casual po…
+  "English Barons" (1): Wikidata has no item of that name
+        c03-p234: …tism; but it opposed it as its rival (as the [English Barons] opposed King John) and it now opposed the na…
+  "English Cabinet" (1): Wikidata has no item of that name
+        c14-n28: …e dispatches I saw into the stupidity of the [English Cabinet] far more than I otherwise could have done, a…
+  "English Constitution" (1): no candidate fits: Q142151917 John Rayner (undated and little known (1 sitelinks): a namesake); Q110527463 English Constitution Party (first dated 2021, after 1792)
+        c03-p115: Can, then, Mr. Burke produce the [English Constitution]? If he cannot, we may fairly conclude that t…
+  "English House of Commons" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p185: …y liberty of speech, as is the case with the [English House of Commons]. The constitutional dignity of the National …
+  "English Mint" (1): Wikidata has no item of that name
+        c05-p61: …ation. Mr. Chalmers, from the returns of the [English Mint] at the Tower of London, states the quantity …
+  "Estimate of the Comparative Strength" (1): Wikidata has no item of that name
+        c05-n62: [12] See “[Estimate of the Comparative Strength] of Great Britain,” by G. Chalmers.
+  "February" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p298: It is now towards the middle of [February]. Were I to take a turn into the country, the…
+  "Female Servantsthe" (1): Wikidata has no item of that name
+        c15-p03: … speech, the tax on Carts and Wagons—that on [Female Servantsthe] lowering the tax on Candles and the taking o…
+  "Flattery" (1): no candidate fits: Q125562681 Flattery (undated and little known (0 sitelinks): a namesake)
+        c11-p01: …ecord it; but with respect to the rest, even [Flattery] has consigned them to the tomb of time, with…
+  "Foreign Department" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-n28: …unknown to me, appointed me Secretary in the [Foreign Department]. This was agreeable to me, because it gave m…
+  "Foreign House of Kings" (1): Wikidata has no item of that name
+        c05-p13: …habit of talking about kings, it is always a [Foreign House of Kings]; hating Foreigners yet governed by them.—It …
+  "Fortified" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p24: … I seek no recompense—I fear no consequence. [Fortified] with that proud integrity, that disdains to …
+  "Founder of the Christian" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p107: …al and temporal, and in contradiction to the [Founder of the Christian] religion, twisted itself afterwards into an …
+  "French Court" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p202: …o gave the cause of America a fashion at the [French Court]. Count Vergennes was the personal and social…
+  "French Custom-House" (1): Wikidata has no item of that name
+        c05-n74: …-chaises, in a secret manner, and having the [French Custom-House] to pass, and the sea to cross, could bring e…
+  "French Gazette" (1): Wikidata has no item of that name
+        c03-p28: …o Count Vergennes to have it inserted in the [French Gazette], but never could obtain his consent. The fac…
+  "French Government" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p76: …rance to confound the French nation with the [French Government]. The French nation, in effect, endeavoured t…
+  "French Mint" (1): Wikidata has no item of that name
+        c05-p65: …nue, without referring to the records of the [French Mint] for proofs. The revenue of France, prior to …
+  "French Parliaments" (1): Wikidata has no item of that name
+        c03-p207: …, without understanding the subject. Had the [French Parliaments] been as ready to register edicts for new tax…
+  "French Revenue" (1): Wikidata has no item of that name
+        c05-p65: …m, may at once be seen from the state of the [French Revenue], without referring to the records of the Fre…
+  "Full Court" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p222: …a body under the name of a Cour Pleniere, or [Full Court], in which were invested all the powers that …
+  "Gerald" (1): no candidate fits: Q9582 Gerald Ford (first dated 1913, after 1791); Q230636 Geraldine Chaplin (first dated 1944, after 1791); Q15488818 Gerald Reaven (first dated 1928, after 1791)
+        c14-n28: …ade by the Ministers of France and Spain, M. [Gerald] and Don Juan Mirralles.] I had by this time …
+  "German Electors" (1): Wikidata has no item of that name
+        c05-p39: … and it might easily have been foreseen that [German Electors] would make German Kings, or in Mr. Burke’s w…
+  "German Kings" (1): Wikidata has no item of that name
+        c05-p39: …een foreseen that German Electors would make [German Kings], or in Mr. Burke’s words, would assume gover…
+  "Germans" (1): no candidate fits: Q2429732 Germansweek (undated and little known (11 sitelinks): a namesake); Q779169 Germans Abroad (undated and little known (3 sitelinks): a namesake); Q265891 Germansen River (undated and little known (5 sitelinks): a namesake)
+        c10-n15: …ylvania about one third are English, another [Germans], and the remainder Scotch and Irish, with so…
+  "Giant Despair" (1): Wikidata has no item of that name
+        c03-p45: …ively united as Bunyan’s Doubting Castle and [Giant Despair].
+  "Gods" (1): no candidate fits: Q2034581 Godshill (undated and little known (16 sitelinks): a namesake); Q2973935 Godshill (undated and little known (11 sitelinks): a namesake); Q54803035 Gods of Night (first dated 2008, after 1792)
+        c14-p294: …ay, with as much propriety, talk of national [Gods]. It is either political craft or the remains…
+  "Gothic" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p35: … show, by contrast, the injuries which those [Gothic] institutions are to property and commerce. A…
+  "Goths" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p277: …n the East-Indies, is fit only to be told of [Goths] and Vandals, who, destitute of principle, ro…
+  "Governments of Europe" (1): Wikidata has no item of that name
+        c04-p07: … a Regeneration of man. What are the present [Governments of Europe] but a scene of iniquity and oppression? What…
+  "Governor of the Bastille" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p60: …he populace, and instantly put to death; the [Governor of the Bastille], and the Mayor of Paris, who was detected in…
+  "Grand Monarch" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p194: … own dignity, in contemplating that of their [Grand Monarch]; and the whole reign of Louis XV., remarkabl…
+  "Hanoverians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p45: Before the coming of the [Hanoverians], the taxes were divided in nearly equal prop…
+  "Hawkesbury" (1): no candidate fits: Q9286800 Hawkesbury (undated and little known (8 sitelinks): a namesake); Q2573770 Hawkesbury (first dated 1859, after 1792); Q1591703 Hawkesbury River (undated and little known (18 sitelinks): a namesake)
+        c15-p13: …(the board of trade and plantation, of which [Hawkesbury] is president) to publish what he calls my Li…
+  "Henries" (1): no candidate fits: Q49811136 Henries Hollow (undated and little known (1 sitelinks): a namesake); Q46039611 Heinrich Sussmann (first dated 1904, after 1792)
+        c13-p37: The history of the Edwards and the [Henries], and up to the commencement of the Stuarts, …
+  "Hereditary Succession" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p08: …s Mr. Burke laboured at the Regency Bill and [Hereditary Succession] two years ago, and much as he dived for prec…
+  "Hospital of the Invalids" (1): Wikidata has no item of that name
+        c03-p56: …ty a large magazine of arms deposited at the [Hospital of the Invalids], which the citizens summoned to surrender; a…
+  "Houses of the English Parliament" (1): Wikidata has no item of that name
+        c14-p37: As one of the [Houses of the English Parliament] is, in a great measure, made up of elections…
+  "Hush" (1): no candidate fits: Q2282627 Hush (undated and little known (15 sitelinks): a namesake)
+        c03-p130: …dy of Errors concludes with the pantomime of [Hush]. Neither the Ministerial party nor the Oppos…
+  "Immortal Being" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p169: … the mortal who renders the worship, and the [Immortal Being] who is worshipped. Toleration, therefore, pl…
+  "Indemnity" (1): no candidate fits: Q105802426 Indemnity for Certain Orders of Council Act 1805 (undated and little known (0 sitelinks): a namesake); Q105843666 Indemnity (Order in Council West Indies Importation) Act 1812 (undated and little known (0 sitelinks): a namesake); Q106155900 Indemnity for Seizing Arms, etc. (Ireland) Act 1822 (undated and little known (0 sitelinks): a namesake)
+        c03-p270: …rtained, and on condition of a previous just [Indemnity].
+  "Indian" (1): no candidate fits: Q1415 Indiana (first dated 1816, after 1792); Q6346 Indianapolis (first dated 1821, after 1792); Q1091034 Indian Motorcycle (first dated 1901, after 1792)
+        c14-p03: … wretchedness, far below the condition of an [Indian]. I speak not of one country, but of all. It …
+  "Injure" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p257: …ists in the power of doing whatever does not [Injure] another. The exercise of the Natural Rights …
+  "Inland Powers" (1): Wikidata has no item of that name
+        c05-n74: … British Government have carried on with the [Inland Powers] of Germany and the Continent, it has made an…
+  "Intrigue of the Cabinet" (1): Wikidata has no item of that name
+        c03-n229: …mpose. The author of L’Intrigue du Cabinet, ([Intrigue of the Cabinet]), who wrote before any revolution was though…
+  "January" (1): no candidate fits: Q223786 January Jones (first dated 1978, after 1792); Q117454349 January (undated and little known (0 sitelinks): a namesake)
+        c15-p02: …the opening of the present session, Tuesday, [January] 31, are so much alike as to induce a belief,…
+  "Jew" (1): no candidate fits: Q229018 Jewel (first dated 1974, after 1792)
+        c03-p170: … to the Almighty to receive the worship of a [Jew] or Turk,” or “to prohibit the Almighty from …
+  "Juan Mirralles" (1): Wikidata has no item of that name
+        c14-n28: …sters of France and Spain, M. Gerald and Don [Juan Mirralles].] I had by this time so completely gained th…
+  "Keeper of the Seals" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p222: …as principally the work of M. Lamoignon, the [Keeper of the Seals], who afterwards shot himself. This new arran…
+  "L’Assemblee Nationale" (1): no candidate fits: Q193582 National Assembly (first dated 1958, after 1792); Q3202466 The Danish Constituent Assembly (first dated 1861, after 1792); Q131144554 Q131144554 (undated and little known (0 sitelinks): a namesake)
+        c03-p233: …cted it into the style it now bears, that of [L’Assemblee Nationale], or National Assembly.
+  "L0" (1): no candidate fits: Q134215 Lockheed L-049 Constellation (undated and little known (9 sitelinks): a namesake)
+        c14-v200: … 50 per annum      at 3d per pound pays      [L0]   12   6    100  “    “           “         …
+  "L1000" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-v211: …m         subtracted       Net produce       [L1000]              L21               L979        2…
+  "L117" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-v186: …ee shillings per week                        [L117],000 Additional pay to the remaining soldiers…
+  "L14" (1): no candidate fits: Q1808230 Lockheed L-14 Super Electra (undated and little known (16 sitelinks): a namesake)
+        c14-n144: … the whole average amount of taxes and rates [L14] 17s. 6d. For six persons L17 17s. For seven …
+  "L184" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-v202: … 4th 1000 at   1s   6d per pound  L75   0s   [L184]    5s         5th   “       2    0          …
+  "L20" (1): no candidate fits: Q17978655 Regente 420L (undated and little known (0 sitelinks): a namesake)
+        c14-p158: …ike manner. This would not exceed the sum of [L20],000.
+  "L23" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p213: …as a matter of family interest. An estate of [L23],000 a year, divided into five estates of fou…
+  "L253" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-v186: …                                             [L253],500
+  "L2l" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p201: …sequently an estate of L1,000 per annum pays [L2l], 15s., and so on.
+  "L2O" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-n144: …. For six persons L17 17s. For seven persons [L2O] 16s. 6d. The average of taxes in America, un…
+  "L30" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p142: …was not accepted, an acknowledgment of about [L30],000 might be made to him for his generosity!…
+  "L400" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-v72: …               beginning in the year 1066    [L400],000 Annual taxes at 100 years from the conqu…
+  "L497" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-v104: …                                             [L497],500
+  "L5" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-n237: …amily per annum 700,000 104,000 families, at [L5] per family per annum 520,000 And instead of …
+  "L507" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-v187: … the same increase of pay 253,500 ———— Total [L507],000
+  "L6" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-v142: Seventy thousand persons, at [L6] per annum      L  420,000 Seventy thousand p…
+  "L600" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p75: …pplied to the nation to discharge upwards of [L600],000 private debts, which otherwise it could …
+  "L75" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-v202: …nt)         4th 1000 at   1s   6d per pound  [L75]   0s   L184    5s         5th   “       2   …
+  "L771" (1): Wikidata has no item of that name
+        c14-p192: … commutation tax by the returns of 1788, was [L771],657.
+  "L8" (1): no candidate fits: Q6665628 Sirius (undated and little known (8 sitelinks): a namesake)
+        c14-n237: …mily per annum L500,000 100,000 families, at [L8] per family per annum 800,000 100,000 familie…
+  "L9" (1): no candidate fits: Q543887 Model 9 Orion (undated and little known (12 sitelinks): a namesake)
+        c14-p244: … the interest, exclusive of the tontine, was [L9],150,138. How much the capital has been reduc…
+  "L950" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-v202: …unt)        22nd 1000 at  19s   0d per pound [L950]   0s  L9630    5s        23rd   “      20   …
+  "L9630" (1): Wikidata has no item of that name
+        c14-v202: … 22nd 1000 at  19s   0d per pound L950   0s  [L9630]    5s        23rd   “      20    0          …
+  "L979" (1): Wikidata has no item of that name
+        c14-v211: …e       L1000              L21               [L979]        2000               59               1…
+  "Landlord" (1): no candidate fits: Q63488306 Landlord (undated and little known (0 sitelinks): a namesake); Q78163347 Landlord (undated and little known (0 sitelinks): a namesake)
+        c15-p06: … the reduction of taxes in disgust, that the [Landlord] was under the necessity of informing the Gen…
+  "London Gazette" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-n178: …will be lost. There frequently appear in the [London Gazette], extracts from certain acts to prevent machi…
+  "Lord Hawkesbury" (1): no candidate fits: Q1591703 Hawkesbury River (undated and little known (18 sitelinks): a namesake); Q5056078 Cecil Foljambe, 1st Earl of Liverpool (first dated 1846, after 1792); Q9286800 Hawkesbury (undated and little known (8 sitelinks): a namesake)
+        c05-p61: …of Trade and Plantation in England, of which [Lord Hawkesbury] is president, published nearly about the sam…
+  "Lords Spiritual" (1): no candidate fits: Q20647649 Lords Spiritual (Women) Act 2015 (undated and little known (3 sitelinks): a namesake); Q133887567 Lords Spiritual (Women) Act 2015 (Extension) Act 2025 (undated and little known (1 sitelinks): a namesake)
+        c03-p10: …o, to William and Mary, in these words: “The [Lords Spiritual] and Temporal, and Commons, do, in the name o…
+  "Man the Free" (1): Wikidata has no item of that name
+        c03-p257: …which are necessary to secure to every other [Man the Free] exercise of the same Rights; and these limit…
+  "Maritime Powers" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-n74: …e Continent, it has made an enemy of all the [Maritime Powers], and is therefore obliged to keep up a large…
+  "Mayor of London" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-n78: …ers, each being on horseback, Walworth, then [Mayor of London], and one of the creatures of the Court, watc…
+  "Members of the Community" (1): Wikidata has no item of that name
+        c03-p266: …nt, it ought to be divided equally among the [Members of the Community], according to their abilities.
+  "Michaelmas" (1): no candidate fits: Q6835650 Michaelmas (dated 1977, after 1792); Q119147089 Michaelmas (first dated 1895, after 1792); Q119187583 Michaelmas (first dated 1920, after 1792)
+        c14-p82: The amount of taxes for the year ending at [Michaelmas] 1788, was as follows:
+  "Miscellaneous" (1): no candidate fits: Q86630688 Other (undated and little known (0 sitelinks): a namesake); Q24055187 Miscellaneous (first dated 1999, after 1792)
+        c14-v83: …ps                                 1,278,214 [Miscellaneous] taxes and incidents      1,803,755          …
+  "Miscellaneous Chapter" (1): Wikidata has no item of that name
+        c05-p01: …some observations to be thrown together in a [Miscellaneous Chapter]; by which variety might not be censured for …
+  "Monsieur D’Artois" (1): Wikidata has no item of that name
+        c03-p218: …hrew out trite expressions, saying: “This is [Monsieur D’Artois], who wants more of our money to spend.” The …
+  "Most Precious" (1): no candidate fits: Q19773272 Most Precious Blood Church (undated and little known (0 sitelinks): a namesake); Q131274645 Most Precious Blood Church (first dated 1980, after 1792); Q15256502 Most Precious Blood Roman Catholic Church, Rectory and Parochial School (first dated 1908, after 1792)
+        c03-p264: …on of thoughts and opinions being one of the [Most Precious] Rights of Man, every Citizen may speak, writ…
+  "My Assembly" (1): Wikidata has no item of that name
+        c03-p184: …sing himself to the National Assembly, say, “[My Assembly],” similar to the phrase used in England of m…
+  "National Association" (1): no candidate fits: Q233929 NASCAR (first dated 1948, after 1792); Q502044 NAACP (first dated 1909, after 1792); Q1472929 Nasdaq, Inc. (first dated 1971, after 1792)
+        c13-p89: … in which it should be considered, that of a [National Association], it ought to be so constructed as not to be …
+  "National Men" (1): no candidate fits: Q6974304 National Mental Health Development Unit (undated and little known (1 sitelinks): a namesake)
+        c03-p232: …admitting men in any other character than as [National Men].
+  "No-ability" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p236: …hat are called Nobles or Nobility, or rather [No-ability], in all countries.
+  "Noble of Nature" (1): Wikidata has no item of that name
+        c03-p160: …ficial Noble shrinks into a dwarf before the [Noble of Nature]; and in the few instances of those (for ther…
+  "Nominal Powers" (1): Wikidata has no item of that name
+        c05-p55: …more value to the Nation than what the three [Nominal Powers], as they now stand, are worth.
+  "November" (1): no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)
+        c03-p05: …r. Price had preached a sermon on the 4th of [November], 1789, being the anniversary of what is call…
+  "O John Bull" (1): Wikidata has no item of that name
+        c13-p49: …nt. They are in the place of a constitution. [O John Bull], what honours thou hast lost by not being a …
+  "O Parliament" (1): Wikidata has no item of that name
+        c03-p23: …in the oriental style of antiquity had said: [O Parliament], live for ever!
+  "Office of Trade" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p61: …ar in France, and Mr. George Chalmers at the [Office of Trade] and Plantation in England, of which Lord Haw…
+  "On the Wealth of Nations" (1): Wikidata has no item of that name
+        c03-p127: … possessed talents similar to the author of “[On the Wealth of Nations].” he would have comprehended all the parts w…
+  "Ordnance" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-v90: …  L  300,000 Army                    212,000 [Ordnance]                 40,000 Civil List           …
+  "Othello" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p39: …ody to the end, and finish with exclaiming: “[Othello]’s occupation’s gone!”
+  "Pacific Republic" (1): Wikidata has no item of that name
+        c06-p24: …ngress, or as the French authors style it, a [Pacific Republic]; by appointing delegates from the several Na…
+  "Pardoning" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p12: [Pardoning] the pun, it must be criminal justice indeed …
+  "Passey" (1): no candidate fits: Q495974 Passaic County (first dated 1837, after 1791); Q22498471 Passey Lake (undated and little known (1 sitelinks): a namesake)
+        c03-n178: …ng in other places. There is now erecting in [Passey], three miles from Paris, a large cotton manu…
+  "Pharo-table" (1): Wikidata has no item of that name
+        c11-p07: …on, it is not so to a government. War is the [Pharo-table] of governments, and nations the dupes of the…
+  "Philistines" (1): no candidate fits: Q141667806 Philistines (first dated 1904, after 1792)
+        c14-p52: …ll go the temple of Dagon, the Lords and the [Philistines].
+  "Piccadilly" (1): no candidate fits: Q7190554 Piccadilly (undated and little known (4 sitelinks): a namesake); Q111271901 Piccadilly (undated and little known (0 sitelinks): a namesake); Q48817452 Piccadilly (first dated 2017, after 1792)
+        c15-p13: A ministerial bookseller in [Piccadilly] who has been employed, as common report says…
+  "Pitt the Parliamentary" (1): Wikidata has no item of that name
+        c05-p51: … Mr. Fox took the hereditary ground, and Mr. [Pitt the Parliamentary] ground; but the fact is, they both took here…
+  "Place of Louis Xv" (1): Wikidata has no item of that name
+        c03-p52: … a body of German cavalry, approached by the [Place of Louis Xv]., which connects itself with some of the str…
+  "Point-no-Point" (1): no candidate fits: Q7208096 Point No Point (undated and little known (2 sitelinks): a namesake); Q22415467 Point No Point (Glacier Point) (undated and little known (1 sitelinks): a namesake); Q140506629 Point No Point (undated and little known (0 sitelinks): a namesake)
+        c03-p37: I know a place in America called [Point-no-Point], because as you proceed along the shore, gay…
+  "Preface" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p23: … oppose; and with this reflection I close my [Preface].
+  "Preparation" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p263: …s in the affairs of Europe that requires it. [Preparation] now is wisdom. If taxation be once let loose…
+  "Preservation of the Natural" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p255: …The end of all Political associations is the [Preservation of the Natural] and Imprescriptible Rights of Man; and these…
+  "President of the Parliament of Bordeaux" (1): Wikidata has no item of that name
+        c03-p195: …ngs of the French philosophers. Montesquieu, [President of the Parliament of Bordeaux], went as far as a writer under a despotic go…
+  "Prince-Town" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-n28: … a small place. Congress was at this time at [Prince-Town], fifteen miles distant, and General Washingt…
+  "Princes of Brunswick" (1): Wikidata has no item of that name
+        c05-p16: …cted by German principles of government, and [Princes of Brunswick]!
+  "Prop" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p252: …the superstructure of the government is bad. [Prop] it as you please, it continually sinks into …
+  "Public Business" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p36: …nment for conducting the Res-Publica, or the [Public Business] of a nation, after it becomes too extensive …
+  "Public Contributions" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p267: …a free voice in determining the necessity of [Public Contributions], the appropriation of them, and their amount…
+  "Quixot" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p39: …nterprise is gone!” and all this because the [Quixot] age of chivalry nonsense is gone, what opini…
+  "Quixots" (1): Wikidata has no item of that name
+        c03-p39: …mills, and his sorrows are that there are no [Quixots] to attack them. But if the age of aristocrac…
+  "Reckoning" (1): no candidate fits: Q6102723 Reckoning (dated 2008, after 1791)
+        c14-n144: [35] [Reckoning] the taxes by families, five to a family, eac…
+  "Reform of Parliament" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p46: …duced himself to public notice by a proposed [Reform of Parliament], which in its operation would have amounted …
+  "Regency Bill" (1): Wikidata has no item of that name
+        c05-p08: …he origin. Hard as Mr. Burke laboured at the [Regency Bill] and Hereditary Succession two years ago, and…
+  "Representative Of The Nation" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p233: …de for that purpose by the Abbe Sieyes) “The [Representative Of The Nation]; and that the two Orders could be considered…
+  "Resistance of Oppression" (1): Wikidata has no item of that name
+        c03-p255: … rights are Liberty, Property, Security, and [Resistance of Oppression].
+  "Restoration" (1): no candidate fits: Q1370468 architectural reconstruction (undated and little known (17 sitelinks): a namesake); Q1044536 Spain under the Restoration (first dated 1874, after 1792); Q5633203 HMS Loyalist (undated and little known (1 sitelinks): a namesake)
+        c14-p205: …nt of the excise laws, at what is called the [Restoration], or the coming of Charles the Second. The ar…
+  "Retaining" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p41: …rchy and aristocracy, from their incapacity. [Retaining], then, democracy as the ground, and rejectin…
+  "Revolution de Paris" (1): Wikidata has no item of that name
+        c03-n79: …n to Versailles may be seen in No. 13 of the [Revolution de Paris] containing the events from the 3rd to the 10…
+  "Rochefoucault" (1): Wikidata has no item of that name
+        c03-p225: The then Duke de la [Rochefoucault], Luxembourg, De Noailles, and many others, r…
+  "Rocky Hill" (1): no candidate fits: Q2572498 Rocky Hill (first dated 1843, after 1791); Q7355801 Rocky Hill (undated and little known (4 sitelinks): a namesake); Q7355806 Rocky Hill (first dated 1946, after 1791)
+        c14-n28: …ral Washington had taken his headquarters at [Rocky Hill], within the neighbourhood of Congress, for t…
+  "Rocky-Hill" (1): no candidate fits: Q2572498 Rocky Hill (first dated 1843, after 1791); Q7355801 Rocky Hill (undated and little known (4 sitelinks): a namesake); Q7355806 Rocky Hill (first dated 1946, after 1791)
+        c14-n28: …e wrote me the letter which I here subjoin: “[Rocky-Hill], Sept. 10, 1783. “I have learned since I hav…
+  "Royal Authority" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p55: …ct was to be royal authority. If, therefore, [Royal Authority] is a Great Seal, it consequently is in itsel…
+  "Sarum" (1): no candidate fits: Q2225208 Sarum (dated 1987, after 1792)
+        c03-p123: …ndredth part of that number. The old town of [Sarum], which contains not three houses, sends two …
+  "Security of Rights" (1): Wikidata has no item of that name
+        c03-p269: …munity in which a Separation of Powers and a [Security of Rights] is not Provided for, wants a Constitution.
+  "Session of Parliament" (1): Wikidata has no item of that name
+        c05-p80: …state of the French finances, in the present [Session of Parliament]. The subject begins to be too well understoo…
+  "Seventhly" (1): Wikidata has no item of that name
+        c14-p177: [Seventhly], Allowance of twenty thousand pounds for the…
+  "State-General" (1): no candidate fits: Q7603230 General Administration of Sport of China (undated and little known (6 sitelinks): a namesake)
+        c03-p227: … scheme renewed the subject of convening the [State-General]; and this gave rise to a new series of polit…
+  "Submission" (1): no candidate fits: Q18643289 Soumission (dated 2015, after 1792); Q100354030 Submission (undated and little known (0 sitelinks): a namesake); Q5065755 Cevin Fisher (first dated 1963, after 1792)
+        c03-p186: …elves, our heirs and posterities, for ever.” [Submission] is wholly a vassalage term, repugnant to the…
+  "Supreme Being" (1): no candidate fits: Q127790188 Ainz Ooal Gown (undated and little known (0 sitelinks): a namesake)
+        c03-p253: …ecognize and declare, in the presence of the [Supreme Being], and with the hope of his blessing and favou…
+  "Swedes" (1): no candidate fits: Q140668453 Swedes in Spain (undated and little known (1 sitelinks): a namesake); Q119156418 Swedes (first dated 1905, after 1791); Q40144307 Swedes and Indians (dated 1922, after 1791)
+        c10-n15: …nd the remainder Scotch and Irish, with some [Swedes]. The States to the southward have a greater …
+  "Terrible Privateer" (1): Wikidata has no item of that name
+        c14-p26: … of my own fortune, and entered on board the [Terrible Privateer], Captain Death. From this adventure I was ha…
+  "Their Sovereign Lord the King" (1): Wikidata has no item of that name
+        c05-p36: … English, that of obliging them to call him “[Their Sovereign Lord the King].”
+  "Those Men Despise It" (1): Wikidata has no item of that name
+        c03-p160: …s by a miracle, has survived in aristocracy, [Those Men Despise It].—But it is time to proceed to a new subject.
+  "Transitions" (1): no candidate fits: Q3226602 Transitions (undated and little known (2 sitelinks): a namesake); Q3284247 Transitions (dated 2010, after 1792)
+        c05-p45: [Transitions] of this kind exhibit a Nation under the gove…
+  "Ultima Ratio Regum" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p01: …be extinguished. Without consuming, like the [Ultima Ratio Regum], it winds its progress from nation to nation…
+  "When the National Assembly" (1): Wikidata has no item of that name
+        c05-p54: … Nation, and cannot possess inherent rights.—[When the National Assembly] of France resolves a matter, the resolve is …
+  "Will of the Community" (1): Wikidata has no item of that name
+        c03-p259: Six: the Law is an expression of the [Will of the Community]. All Citizens have a right to concur, either…

@@ -1,0 +1,37 @@
+The Gettysburg Address (the Bliss Copy) and the Second Inaugural Address: the cast — 14 names the lake does not know, seen at least once (Wikidata: 0 requests, 130 answers from the cache)
+  resolved 1 into 1 records: 1 auto (fed to the lake), 0 review (fed once a human flips them); 7 unresolved; 6 skipped by the overrides
+  threshold 0.75; 7 overrides; era 1861–1865, names bound to 1865 (1863 for a name only a note uses)
+
+Auto: fed to the lake: 1
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.55  Q30        polity       1776–       Union (4)                                       United States — country located primarily in North America
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 1, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Union": 'Q30', // United States (in the shelf)
+
+Skipped by the overrides: 6
+  "God" (7) → Q302 Jesus Christ: God (eight times, and “the Lord”, “the Almighty”), not Jesus Christ; the lake has no entry for God (20 December 2026)
+  "Lord" (1) → Q302 Jesus Christ: “the judgments of the Lord” (c02-p05), God, not Jesus Christ (20 December 2026)
+  "North" (1) → Q1454 North Carolina: “both North and South” (c02-p05): the two sides, not North Carolina (20 December 2026)
+  "South" (1) → Q1456 South Carolina: “both North and South” (c02-p05): the two sides, not South Carolina (20 December 2026)
+  "Then" (1) → Q335022 David Teniers the Younger: a word (20 December 2026)
+  "Yet" (1) → Q215727 Iturup: a word (20 December 2026)
+
+Unresolved: 7
+  "Almighty" (1): no candidate fits: Q127362 Chief Keef (first dated 1995, after 1865); Q2453974 Don Republic (first dated 1918, after 1865); Q96476080 Almighty (first dated 1995, after 1865)
+        c02-p05: The [Almighty] has his own purposes. “Woe unto the world be…
+  "American" (1): no candidate fits: Q32396 American Airlines (first dated 1926, after 1865)
+        c02-p05: …he offense cometh.” If we shall suppose that [American] slavery is one of those offenses which, in t…
+  "Fellow-countrymen" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p01: [Fellow-countrymen]: At this second appearing to take the oath o…
+  "Fondly" (1): no candidate fits: Q1303491 Fondly Fahrenheit (dated 1954, after 1865)
+        c02-p05: …evers in a living God always ascribe to him? [Fondly] do we hope—fervently do we pray—that this mi…
+  "November" (1): no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)
+        c01-p05: [November] 19, 1863.
+  "One-eighth" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p03: [One-eighth] of the whole population were colored slaves,…
+  "Southern" (1): no candidate fits: Q27 Ireland (first dated 1937, after 1865); Q954 Zimbabwe (first dated 1980, after 1865); Q958 South Sudan (first dated 2011, after 1865)
+        c02-p03: …nerally over the Union, but localized in the [Southern] part of it. These slaves constituted a pecul…

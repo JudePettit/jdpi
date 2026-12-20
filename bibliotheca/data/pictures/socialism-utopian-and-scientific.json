@@ -1,0 +1,46 @@
+{
+ "slug": "socialism-utopian-and-scientific",
+ "built": "2026-12-20",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "engels-debenham-1891",
+   "place": "front",
+   "file": "File:Friedrich Engels (1891).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Friedrich_Engels_(1891).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Friedrich_Engels_%281891%29.jpg/500px-Friedrich_Engels_%281891%29.jpg",
+   "width": 500,
+   "height": 586,
+   "title": "Friedrich Engels (1891)",
+   "author": "William Elliott Debenham (1839-1924)",
+   "date": "1891",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "William Elliott Debenham",
+     "year": 1924,
+     "source": "https://www.wikidata.org/wiki/Q100207591"
+    }
+   ],
+   "bytes": 72105,
+   "read": "2026-12-20",
+   "alt": "Engels in 1891, the year before his introduction to this translation: a photograph by William Elliott Debenham, head and shoulders in profile to the right, with a full white beard, a dark coat and a tie",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     40,
+     1.12
+    ],
+    "seconds": 24
+   }
+  }
+ ]
+}

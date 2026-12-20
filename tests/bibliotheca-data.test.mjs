@@ -385,7 +385,10 @@ test('shelf: every book is public domain in the US and the UK by its dates, and 
     const reading = e.scan && (e.scan.econlib ? /^https:\/\/www\.econlib\.org\//.test(e.scan.econlib) && Number.isInteger(e.scan.files) : /^[\w.-]+$/.test(e.scan.witness || ''));
     const source = [Number.isInteger(e.gutenberg), Boolean(e.scan), Boolean(e.wikisource), Boolean(e.web)].filter(Boolean).length === 1
       && (!e.web || (e.web.site === 'wikisource' && Number.isInteger(e.web.revision) && /public domain.*CC BY-SA 4\.0/.test(e.web.licence)))
-      && (!e.wikisource || (/\.djvu$/.test(e.wikisource.index) && /^\d+(-\d+)?(,\d+(-\d+)?)*$/.test(e.wikisource.pages) && /public domain.*CC BY-SA 4\.0/.test(e.wikisource.licence)))
+      // (or, since 20 December 2026, `parts`: two sources, each a scan's pages or a run of page images "….jpg" by "{n}")
+      && (!e.wikisource || ((e.wikisource.parts ? !e.wikisource.index && !e.wikisource.pages && e.wikisource.parts.length > 1
+        && e.wikisource.parts.every(p => (/\.djvu$/.test(p.index) || /\{n\}\.jpg$/.test(p.index)) && /^\d+(-\d+)?$/.test(p.pages) && (p.section === undefined || /^[\w-]+$/.test(p.section)))
+        : /\.djvu$/.test(e.wikisource.index) && /^\d+(-\d+)?(,\d+(-\d+)?)*$/.test(e.wikisource.pages)) && /public domain.*CC BY-SA 4\.0/.test(e.wikisource.licence)))
       && (!e.scan || (/^[\w.-]+$/.test(e.scan.id) && reading && /^\d+-\d+(,\d+-\d+)*$/.test(e.scan.pages) && /public domain/.test(e.scan.licence)));
     // An official act (author.role "parties": the Treaty of Versailles, 17 December 2026) names its makers, the States,
     // not a person: it has no Wikidata person, and its terms are the act's own (rights.official, officialTerms), a reason each.
@@ -699,6 +702,14 @@ const STATED = {
   'person-sitting-in-darkness': { n: [1], notes: 0, verse: 1, words: [6350, 6450] },
   // Step 8e (18 December 2026): Kipling's poem, its seven stanzas as verse.
   'white-mans-burden': { n: [1], notes: 0, verse: 7, words: [290, 310] },
+  // Step 8e, the D1 articles (20 December 2026): Washington's address, one chapter; Paine's pamphlet, its Introduction (0),
+  // its four sections, the Appendix and the address to the Quakers, three notes and the two tables of the navy's cost.
+  'washington-farewell-address': { n: [1], notes: 0, verse: 0, words: [6000, 6150] },
+  'common-sense': { n: range(0, 6), notes: 3, verse: 2, words: [21400, 21700] },
+  'rights-of-man': { n: range(1, 15), notes: 40, verse: 20, words: [89900, 90300] },
+  'gettysburg-and-second-inaugural': { n: [1, 2], notes: 0, verse: 0, words: [950, 980] },
+  'socialism-utopian-and-scientific': { n: [0, 1, 2, 3], notes: 11, verse: 0, words: [24500, 24800] },
+  'report-on-manufactures': { n: [1], notes: 0, verse: 0, words: [32500, 32800] },
   // The Papers shelf (18 December 2026): the abstract (0), the sections in order and the references last.
   'in-defence-of-new-wars': { n: range(0, 8), notes: 3, verse: 0, words: [9450, 9650] },
   'regimes-of-the-world': { n: range(0, 10), notes: 17, verse: 4, words: [10300, 10550] },
@@ -795,7 +806,7 @@ test('built: every book on the shelf follows the data contract, with the chapter
       assert.equal(book.edition.published, e.web.printed ?? e.published, at('the year of the printing'));
       assert.match(book.edition.licence, /A work of the United States Government\.$/, at('licence'));
     } else if (e.wikisource) {
-      assert.deepEqual([book.edition.source, book.edition.id], ['Wikisource', e.wikisource.index], at('edition'));
+      assert.deepEqual([book.edition.source, book.edition.id], ['Wikisource', e.wikisource.index ?? e.wikisource.parts.map(p => p.index).join('; ')], at('edition'));
       assert.match(book.edition.url, /^https:\/\/en\.wikisource\.org\/wiki\//, at('edition url'));
       assert.match(book.edition.licence, /public domain.*CC BY-SA 4\.0/, at('licence'));
     } else {
@@ -901,8 +912,10 @@ test('form: a book file stores each entity once and a term as its place and key;
   // Psychology of Revolution), and its second batch's two (Grant's Passing of the Great Race, Stoddard's Rising Tide of Color);
   // and the papers of 19 December 2026 (step 8e, the papers known only through OpenAlex): Bustikova and Guasti; Bieber;
   // and the second batch's: Vakulchuk, Overland and Scholten; de Haas; Paluck, Green and Green.
-  // and the third batch's of 20 December 2026: Cherp, Vinichenko, Jewell, Brutschin and Sovacool; Edler, Blind, Kroll and Schubert.
-  assert.equal(files.length, 54);
+  // and the third batch's of 20 December 2026: Cherp, Vinichenko, Jewell, Brutschin and Sovacool; Edler, Blind, Kroll and Schubert;
+  // and the D1 articles' first batch (20 December 2026): Washington's Farewell Address, Paine's Common Sense and Rights of Man,
+  // Lincoln's two addresses, Engels's Socialism, Utopian and Scientific, Hamilton's Report on Manufactures.
+  assert.equal(files.length, 60);
   for (const f of files) {
     const text = readFileSync(join(BOOKS, f), 'utf8'), raw = JSON.parse(text);
     assert.ok(isCompact(raw), `${f}: the stored form`);

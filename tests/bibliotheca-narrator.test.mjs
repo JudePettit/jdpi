@@ -599,6 +599,11 @@ describe('Screens only: pictures and screens in turn', () => {
       'reflections-on-the-revolution-in-france': 'no Kino film has its scenes yet', 'the-federalist': 'no Kino film has its scenes yet', 'reflections-on-violence': 'no Kino film has its scenes yet',
       'influence-of-sea-power-upon-history': 'no Kino film has its scenes yet', 'treaty-of-versailles': 'no Kino film has its scenes yet', 'fourteen-points-address': 'no Kino film has its scenes yet',
       'ten-days-that-shook-the-world': 'no Kino film has its scenes yet', 'white-mans-burden': 'no Kino film has its scenes yet',
+      'washington-farewell-address': 'no Kino film has its scenes yet', 'common-sense': 'no Kino film has its scenes yet',
+      'rights-of-man': 'no Kino film has its scenes yet',
+      'gettysburg-and-second-inaugural': 'no Kino film has its scenes yet',
+      'socialism-utopian-and-scientific': 'no Kino film has its scenes yet',
+      'report-on-manufactures': 'no Kino film has its scenes yet',
       'servile-state': 'no Kino film has its scenes yet', 'passing-of-the-great-race': 'no Kino film has its scenes yet' };
     for (const slug of Object.keys(STILLS_ONLY)) {
       assert.ok(!P.books[slug], `${slug} now has Kino scenes: take it out of STILLS_ONLY`);

@@ -9933,6 +9933,479 @@ export const SHELF = [
     },
   },
 
+  /* ---------- Step 8e, the D1 articles, first batch (20 December 2026) ----------
+     Short public-domain works of VM-BIBLIOTHECA-CONTENT-SUGGESTIONS.md, section D1, each read on the page its entry
+     names, every death year read on 20 December 2026 on the author's (and translator's) English Wikisource page. The
+     addresses, the pamphlets, the report and Engels's book stand on Books, as the other addresses do (the Fourteen
+     Points, Eisenhower's); Mill's essay, a magazine article, on Articles, as Twain's is. */
+  {
+    // George Washington's farewell address to the people of the United States, whole: one address, one chapter.
+    slug: 'washington-farewell-address',
+    title: 'Farewell Address, 17 September 1796',
+    author: { name: 'George Washington', qid: 'Q23', born: 1732, died: 1799 },
+    translator: null,
+    // The work: Wikidata Q5545908 ("George Washington's Farewell Address", letter written by George Washington), read
+    // 20 December 2026; dated 17 September 1796 and printed in the newspapers that month.
+    work: { qid: 'Q5545908', written: 1796, published: 1796 },
+    // The years it speaks of in its own words: "after forty-five years of my life dedicated to its service" (from 1751)
+    // to the day it is dated, 17 September 1796.
+    era: [1751, 1796],
+    // The edition: James D. Richardson's A Compilation of the Messages and Papers of the Presidents, volume I (Washington:
+    // Government Printing Office, 1896; the Gutenberg file's title page says 1897), printed by authority of Congress:
+    // Project Gutenberg eBook #11314 ("Volume 1, part 1: George Washington", "Editor: James D. Richardson"), whose last
+    // piece is the address. Gutenberg has the address in no file of its own (its catalogue searched 20 December 2026 for
+    // "Farewell Address" and "Washington's Farewell"); English Wikisource's page of it names no printing.
+    gutenberg: 11314,
+    published: 1897,
+    edition: 'James D. Richardson, A Compilation of the Messages and Papers of the Presidents, volume I (1897)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'George Washington died on 14 December 1799 (Wikisource, Author:George Washington, gives 1732–1799, read 20 December 2026; '
+        + 'Wikidata Q23 gives the day), so the term in Ireland and the UK (life plus 70 years: Copyright and Related Rights Act 2000, s.24; '
+        + 'CDPA s.12) ended on 31 December 1869. The address is dated 17 September 1796 and was printed in the newspapers that month; the '
+        + 'text is that of Richardson’s Messages and Papers of the Presidents, volume I (1897), which carries no word of its editor’s in '
+        + 'the address (James D. Richardson died in 1914: Wikisource, Author:James Daniel Richardson, 1843–1914, read the same day), and '
+        + 'every work published before 1931 is in the public domain in the United States. The Project Gutenberg licence allows the text '
+        + 'to be used freely once its header, footer and licence are removed (gutenberg.org/policy/license.html).',
+      checked: '2026-12-20',
+    },
+    // No position: the site's course does not name Washington or the address (fe/learning, searched 20 December 2026),
+    // and no source read for this entry places it on the line from left to right (it was written before the words left
+    // and right had that sense, as the Federalist's entry says of the papers).
+    positionNone: 'applies-none',
+    // The address is one chapter under the heading the edition gives it ("FAREWELL ADDRESS."); the place and date that
+    // open it and the salutation stay its first paragraphs, the signature its last. Everything before it in the volume
+    // (Richardson's prefatory note, Washington's other messages and papers) goes (`start`).
+    layout: {
+      start: /^FAREWELL ADDRESS\.$/,
+      sections: [{ heading: /^FAREWELL ADDRESS\.$/, n: 1, title: 'Farewell Address' }],
+      chapter: { heading: /^CHAPTER ([IVX]+)\.$/, title: 'next', count: 0 },
+    },
+    // Tagging decisions (see the Prince's for the form; read 20 December 2026). The "General Government" (c01-p16) is the
+    // federal government of the Union, not the lake's occupied Poland of 1939, and the "Atlantic States" the seaboard
+    // States: both are left untagged. The Constitution is the Constitution of the United States (as the Federalist's and
+    // the Four Freedoms' entries send it), and so is the "Constitution of Government" whose adoption c01-p17 recalls; the
+    // Congress the United States Congress; the dateline's "UNITED STATES" the United States; the South the southern
+    // States (the North is the cast's). The events by the phrases that name them (c01-p16, c01-p44): the two treaties of
+    // 1795, Jay's with Great Britain and Pinckney's with Spain, "the still subsisting war in Europe" (the French
+    // Revolutionary Wars) and "my proclamation of the 22d of April, 1793" (the Proclamation of Neutrality).
+    decisions: {
+      ...untag(...LIBERTY_IDIOMS),
+      'General Government': null, 'Atlantic States': null,
+      Constitution: 'Q11698', 'Constitution of Government': 'Q11698', Congress: 'Q11268', 'UNITED STATES': 'Q30', South: 'Q49042',
+      North: 'Q1357541',
+      // "the Mississippi" (c01-p16), the river, and "Providence" (c01-p30), the idea: names the lake does not keep for
+      // the two items from Wikidata (its first six aliases), which the Federalist, the Origin of Species and the
+      // Influence of Sea Power keep to themselves, so they stay this book's too and are given back here (the builder's
+      // decision after the lake build of 20 December 2026: both casts must say the same of a shared name).
+      Mississippi: 'Q1497', Providence: 'Q866338',
+      ...at('treaty with Spain', 'Q2095499', 'c01-p16'), ...at('that with Spain', 'Q2095499', 'c01-p16'),
+      ...at('that with Great Britain', 'Q1568837', 'c01-p16'), ...at('war in Europe', 'Q207318', 'c01-p44'),
+      ...at('proclamation of the 22d of April, 1793', 'Q1981888', 'c01-p44'),
+    },
+  },
+  {
+    // Thomas Paine's pamphlet of January 1776, whole, in the enlarged edition of February 1776: the Introduction, its
+    // four sections, the Appendix and the address to the Quakers.
+    slug: 'common-sense',
+    title: 'Common Sense',
+    author: { name: 'Thomas Paine', qid: 'Q126462', born: 1737, died: 1809 },
+    translator: null,
+    // The work: Wikidata Q843940 ("Common Sense", pamphlet by Thomas Paine), read 20 December 2026, published 1776: a first edition
+    // came before this one (the Appendix's first words: "Since the publication of the first edition of this pamphlet").
+    work: { qid: 'Q843940', written: 1776, published: 1776 },
+    // The years it speaks of in its own words: from the 19th of April 1775 ("No man was a warmer wisher for
+    // reconciliation than myself, before the fatal nineteenth of April 1775") to its own day, February 1776; its account
+    // of the British navy goes back to "the year 1757", and its history of the English crown further, as an argument.
+    era: [1775, 1776],
+    // The edition: "A new edition, with several additions in the body of the work. To which is added an appendix; together
+    // with an address to the people called Quakers" (Philadelphia: printed and sold by W. & T. Bradford, February 14,
+    // 1776), as its title page in Project Gutenberg eBook #147 says ("Author: Thomas Paine").
+    gutenberg: 147,
+    published: 1776,
+    edition: 'the new edition, with an appendix and an address to the Quakers (Philadelphia: W. & T. Bradford, 1776)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Thomas Paine died on 8 June 1809 (Wikisource, Author:Thomas Paine, gives 1737–1809, read 20 December 2026; Wikidata Q126462 '
+        + 'gives the day), so the term in Ireland and the UK (life plus 70 years: Copyright and Related Rights Act 2000, s.24; CDPA s.12) '
+        + 'ended on 31 December 1879. The pamphlet was first published at Philadelphia early in 1776 and this enlarged edition on 14 February '
+        + '1776 (its title page and its postscript), and every work published before 1931 is in the public domain in the United States. The words are Paine’s: the tributes to '
+        + 'the pamphlet that the Gutenberg file adds after its last word (“On Common Sense”) are not part of the book here, nor are the '
+        + 'words “[pounds sterling]” its transcriber added to the tables. The Project Gutenberg licence allows the text to be used freely '
+        + 'once its header, footer and licence are removed (gutenberg.org/policy/license.html).',
+      checked: '2026-12-20',
+    },
+    // No position: the site's course does not name Paine or the pamphlet (fe/learning, searched 20 December 2026), and no
+    // source read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // The pamphlet's pieces, none numbered, each a chapter under its own heading (sections; no numbered chapters follow):
+    // the Introduction with its postscript (0), the four sections the title page lists (1 to 4), the Appendix (5) and the
+    // address to the Quakers (6), whose heading of six lines, a sentence naming the testimony it answers, stays its first
+    // paragraph. The title page and its epigraph go (`start`), and so do the file's tributes after "FINIS" (`end`). The
+    // three notes, each "¹" in the file, become "[1]" (the first and only note of its chapter, `fix`; notes 'bracket').
+    // The two tables of the navy's cost keep their lines (tables); the transcriber's "[pounds sterling]" goes and the
+    // file's two tabs become the spaces of the columns.
+    layout: {
+      start: /^INTRODUCTION\.$/,
+      end: /^F {2}I {2}N {2}I {2}S\.$/,
+      fix: [
+        ['Massanello ¹', 'Massanello[1]'], ['¹ Thomas Anello', '[1] Thomas Anello'], ['honesty. ¹', 'honesty.[1]'],
+        ['¹ Those who', '[1] Those who'], ['Barclay ¹', 'Barclay[1]'], ['¹"Thou hast', '[1] "Thou hast'],
+        ['£\n                                                [pounds\n                                                sterling]\n', '£\n'],
+        ['Guns. \t\t   Cost of one.', 'Guns.                  Cost of one.'], ['Cost in £ [pounds sterling]', 'Cost in £'],
+      ],
+      sections: [
+        { heading: /^INTRODUCTION\.$/, n: 0, title: 'Introduction' },
+        { heading: /^OF THE ORIGIN AND DESIGN OF GOVERNMENT IN GENERAL,$/, n: 1, title: 'Of the origin and design of government in general, with concise remarks on the English constitution' },
+        { heading: /^OF MONARCHY AND HEREDITARY SUCCESSION\.$/, n: 2, title: 'Of monarchy and hereditary succession' },
+        { heading: /^THOUGHTS ON THE PRESENT STATE OF AMERICAN AFFAIRS\.$/, n: 3, title: 'Thoughts on the present state of American affairs' },
+        { heading: /^OF THE PRESENT ABILITY OF AMERICA,$/, n: 4, title: 'Of the present ability of America, with some miscellaneous reflexions' },
+        { heading: /^APPENDIX\.$/, n: 5, title: 'Appendix' },
+        { heading: /^To the Representatives of the Religious Society of the People called$/, n: 6, title: 'To the Representatives of the Religious Society of the People called Quakers', keep: true },
+      ],
+      chapter: { heading: /^CHAPTER ([IVX]+)\.$/, title: 'next', count: 0 },
+      notes: 'bracket', tables: true,
+    },
+    // Tagging decisions (see the Prince's for the form).
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // The states of 1776, as the Federalist's shelf gives them; Egypt is the scripture's (Israel, the scripture's people, has no entry and stays untagged); Canada is the
+      // Province of Quebec, whose limits the Quebec Act extended ("the unjust extention of the limits of Canada", c05-p12).
+      England: 'Q179876', France: 'Q70972', Germany: 'Q12548', Turkey: 'Q12560', Russia: 'Q34266', Canada: 'Q251668',
+      Egypt: 'Q11768', Holland: 'Q170072', Hanover: 'Q706018', 'Great Britain': 'Q161885', Denmark: 'Q756617', paper: null,
+      // The Wars of the Roses (c02-p19, c02-p20); the Glorious Revolution in "(including the Revolution)"; the scripture's
+      // people and figures the tagger passes over as common words; the Act whose repeal Rockingham's ministry made.
+      ...at('York', 'Q105285', 'c02-p19'), ...at('Lancaster', 'Q105278', 'c02-p19'), ...at('Revolution', 'Q189508', 'c02-p18'),
+      Jews: 'Q7325', Samuel: 'Q6577515', Satan: 'Q35230', 'Stamp Act': 'Q1335777', Conqueror: 'Q37594',
+      // Names the cast feeds that Wikidata does not give the item (the cast's book-only names).
+      Britain: 'Q161885', 'Great-Britain': 'Q161885', America: 'Q179997', Henry: 'Q160337', Edward: 'Q160341',
+      Massanello: 'Q735619', 'Thomas Anello': 'Q735619', Barclay: 'Q443578', Charles: 'Q81506', Dragonetti: 'Q3761900',
+      Bucks: 'Q494192', 'Bunker-hill': 'Q334029', Burchett: 'Q6290441', Burgh: 'Q6130488', Chester: 'Q27840',
+      Connecticut: 'Q951500', Cornwall: 'Q5083678', Entic: 'Q6231825', 'Henry the Seventh': 'Q675493', 'Magna Charta': 'Q12519',
+      Mahomet: 'Q9458', Milton: 'Q79759', 'New-England': 'Q18389', North: 'Q312593', Pelham: 'Q244766', Rockingham: 'Q378043',
+      Romans: 'Q1747689', Swisserland: 'Q435583',
+      // "the Royal Brute of Britain" (c03-p50): Paine's epithet for the king, which no name of the lake gives; the words
+      // are left untagged, Britain beside them is tagged (the builder's decision, 20 December 2026: the cast's run reads
+      // the whole phrase, the built book's lake reads "Royal Brute" beside a tagged Britain).
+      ...untag('Royal Brute'),
+    },
+  },
+  {
+    // Paine's answer to Burke, Part the First (1791) and Part the Second (1792), as ONE work (the builder's decision,
+    // 20 December 2026): Paine called the second "the former part of the RIGHTS OF MAN"'s sequel (its Preface opens on
+    // "the chapter entitled the 'Conclusion' in the former part of the RIGHTS OF MAN"), Wikidata holds one item for both
+    // (Q979108), and the two together are well inside the size a book file may have; Burke's Reflections, which the
+    // First Part answers, is on the shelf as one book too.
+    slug: 'rights-of-man',
+    title: 'Rights of Man, Parts the First and Second',
+    author: { name: 'Thomas Paine', qid: 'Q126462', born: 1737, died: 1809 },
+    translator: null,
+    // Conway's words are left out (his introduction; the French translator's preface he prints): only the bracketed gloss
+    // "[quiz]" in Part II, Chapter V, may be his, and he is named for it.
+    editors: [{ name: 'Moncure Daniel Conway', died: 1907, role: 'editor of the collected Writings (the gloss “[quiz]” in Part II, Chapter V, may be his)' }],
+    // The work: Wikidata Q979108 ("Rights of Man", Thomas Paine; published 1791), read 20 December 2026. Part the Second's
+    // dedication and preface are dated "London, Feb. 9, 1792".
+    work: { qid: 'Q979108', written: 1791, published: 1791 },
+    // The years it speaks of as its own time: from the National Assembly of 1789 ("on the 11th of July, 1789") to Pitt's
+    // speech "at the opening of the present session, Tuesday, January 31" 1792 (the Appendix).
+    era: [1789, 1792],
+    // The edition: Project Gutenberg eBook #3742, "The Writings of Thomas Paine — Volume 2 (1779-1792): The Rights of
+    // Man", collected and edited by Moncure Daniel Conway; the collection, Wikidata Q28939099, published 1894.
+    gutenberg: 3742,
+    published: 1894,
+    edition: 'Moncure Daniel Conway (ed.), The Writings of Thomas Paine, volume II (1894)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Thomas Paine died on 8 June 1809 (Wikisource, Author:Thomas Paine, gives 1737–1809; Wikidata Q126462 gives the day; both '
+        + 'read 20 December 2026), so the term in Ireland and the UK (life plus 70 years) ended on 31 December 1879. The edition’s editor, '
+        + 'Moncure Daniel Conway, died in 1907 (Wikidata Q3320479, read 20 December 2026): his introduction is left out, and the term of '
+        + 'any word of his ended on 31 December 1977. The two parts were published in 1791 and 1792 and the edition in 1894, and every work '
+        + 'published before 1931 is in the public domain in the United States. The Project Gutenberg licence allows the text to be used '
+        + 'freely once its header, footer and licence are removed (gutenberg.org/policy/license.html).',
+      checked: '2026-12-20',
+    },
+    // No position: the site's course does not name Paine or the book (fe/learning, searched 20 December 2026), and no source
+    // read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // Part the First: its dedication to Washington (1), Paine's preface to the English edition (2), the answer to Burke
+    // (3), the Observations on the Declaration of Rights (4), the Miscellaneous Chapter (5) and the Conclusion (6). Part
+    // the Second: its dedication to Lafayette (7), its Preface (8), Introduction (9), Chapters I to V (10 to 14) and the
+    // Appendix (15). Left out: the title pages and Conway's introduction (`start`); Paine's preface to the French edition,
+    // which the edition prints "(Translated from the French)" by a hand it does not name, and its one note, the first
+    // (`skip`, `drop`); the French translator's preface to Part the Second, not Paine's (`skip`). The notes, Paine's,
+    // stand together at the end ("THE AUTHOR'S NOTES FOR PART ONE AND PART TWO", "[Footnote n: …]"), their marks "*[n]"
+    // in the text: each becomes "[n]" and is set after the paragraph that cites it (notes 'end'), numbered as the edition
+    // numbers them, from 2. Part the Second's tables of the poor-rates and the taxes keep their lines (tables).
+    layout: {
+      start: /^\s+DEDICATION$/,
+      skip: [
+        { from: /^PAINE'S PREFACE TO THE FRENCH EDITION$/, to: /^RIGHTS OF MAN\. PART THE FIRST BEING AN ANSWER/ },
+        { from: /^\s+END OF PART I\.$/, to: /^\s+M\. DE LA FAYETTE$/ },
+      ],
+      end: /^\s+-END OF PART II\.-$/,
+      // (note 35 ends on its table, whose closing bracket the file lacks: it is put back after the table's last row)
+      fix: [['*[', '[', 41], ["THE AUTHOR'S NOTES FOR PART ONE AND PART TWO", 'FOOTNOTES:'],
+        ['    For a family of seven persons    20   16   6   1   15   0\n', '    For a family of seven persons    20   16   6   1   15   0\n]\n']],
+      drop: [/^RIGHTS OF MAN PART II\.$/, /^INTERSPERSED WITH MISCELLANEOUS OBSERVATIONS$/, /^\[Footnote 1: The main and uniform maxim/],
+      sections: [
+        { heading: /^\s+DEDICATION$/, n: 1, title: 'Part the First: Dedication to George Washington' },
+        { heading: /^PAINE'S PREFACE TO THE ENGLISH EDITION$/, n: 2, title: 'Part the First: Preface to the English edition' },
+        { heading: /^RIGHTS OF MAN\. PART THE FIRST BEING AN ANSWER/, n: 3, title: 'Part the First: being an answer to Mr. Burke’s attack on the French Revolution' },
+        { heading: /^OBSERVATIONS ON THE DECLARATION OF RIGHTS$/, n: 4, title: 'Part the First: Observations on the Declaration of Rights' },
+        { heading: /^\s+MISCELLANEOUS CHAPTER$/, n: 5, title: 'Part the First: Miscellaneous chapter' },
+        { heading: /^\s+CONCLUSION$/, n: 6, title: 'Part the First: Conclusion' },
+        { heading: /^\s+M\. DE LA FAYETTE$/, n: 7, title: 'Part the Second: Dedication to M. de la Fayette' },
+        { heading: /^PREFACE$/, n: 8, title: 'Part the Second: Preface' },
+        { heading: /^INTRODUCTION\.$/, n: 9, title: 'Part the Second: Introduction' },
+        { heading: /^CHAPTER I\. OF SOCIETY AND CIVILISATION$/, n: 10, title: 'Part the Second, Chapter I: Of society and civilisation' },
+        { heading: /^CHAPTER II\. OF THE ORIGIN OF THE PRESENT OLD GOVERNMENTS$/, n: 11, title: 'Part the Second, Chapter II: Of the origin of the present old governments' },
+        { heading: /^CHAPTER III\. OF THE OLD AND NEW SYSTEMS OF GOVERNMENT$/, n: 12, title: 'Part the Second, Chapter III: Of the old and new systems of government' },
+        { heading: /^CHAPTER IV\. OF CONSTITUTIONS$/, n: 13, title: 'Part the Second, Chapter IV: Of constitutions' },
+        { heading: /^CHAPTER V\. WAYS AND MEANS OF IMPROVING THE CONDITION OF EUROPE$/, n: 14, title: 'Part the Second, Chapter V: Ways and means of improving the condition of Europe, interspersed with miscellaneous observations' },
+        { heading: /^APPENDIX$/, n: 15, title: 'Part the Second: Appendix' },
+      ],
+      chapter: { heading: /^CHAPTER-NEVER ([IVX]+)\.$/, title: 'next', count: 0 },
+      notes: 'end', tables: true,
+    },
+    // Tagging decisions (see the Prince's for the form).
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // The states of 1791–92, as the Federalist's shelf gives them; Canada is the Province of Quebec, which "the Canada
+      // Constitution bill" (c13-p46) divided.
+      France: 'Q70972', Germany: 'Q12548', Turkey: 'Q12560', Russia: 'Q34266', Holland: 'Q170072', Hanover: 'Q706018',
+      'Great Britain': 'Q161885', Ireland: 'Q215530', Scotland: 'Q22', Wales: 'Q25', Spain: 'Q29', Portugal: 'Q45',
+      Poland: 'Q172107', Canada: 'Q251668', paper: null,
+      // "Luxembourg" is a duke among the nobles (c03-p225); "his journey to Rome" (c03-p18) is to the Pope's, not the
+      // Republic's.
+      ...at('Luxembourg', null, 'c03-p225'), ...at('Rome', null, 'c03-p18'),
+      // The events and acts the book names by their whole phrase. "A Declaration of Rights" in general (c04-p01, and the
+      // second in c04-p05) is left untagged; the rest of Paine's chapter means the Assembly's of 1789.
+      'Revolution of 1688': 'Q189508', 'Bill of Rights': 'Q219447', 'edict of Nantes': 'Q179788',
+      // Paine's "representative system" and "representative government": representative democracy, as the lake has it;
+      // "the poor laws, those instruments of civil torture" (c14-p179): the English Poor Laws.
+      'representative system': 'Q188759', 'representative government': 'Q188759', 'poor laws': 'Q681925',
+      ...at('Declaration of Rights', 'Q169759', 'c04-p05#1', 'c04-p06', 'c04-p07', 'c04-p08'),
+      // Names the cast feeds that Wikidata does not give the item (the cast's book-only names).
+      Burke: 'Q165792', America: 'Q30', Pitt: 'Q128902', Fayette: 'Q186652', 'Count D’Artois': 'Q7758', Neckar: 'Q123062',
+      Tyler: 'Q311820', Walter: 'Q311820', 'Count Vergennes': 'Q726681', William: 'Q129987', James: 'Q126188',
+      'James II': 'Q126188', Chalmers: 'Q320810', 'General Washington': 'Q23', Franklin: 'Q34969', Newcastle: 'Q1425428',
+      Bailly: 'Q1685301', 'Charles the Second': 'Q122553', 'George the First': 'Q130805', Richard: 'Q81000',
+      Richmond: 'Q1065334', Mary: 'Q130812', 'Lally Tollendal': 'Q725675', Rousseau: 'Q6527', Elizabeth: 'Q7207',
+      'Magna Charta': 'Q12519', 'New-England': 'Q18389', 'New-Hampshire': 'Q759', 'New-jersey': 'Q1408',
+      'Rhode-Island': 'Q1387', Turk: 'Q12560',
+      // "Raynal" (c03-p199): the Abbé, a name the lake does not keep for him from Wikidata (its first six aliases),
+      // which Gibbon's fifth volume and Reflections on Violence keep to themselves, so it stays this book's too (the
+      // builder's decision after the lake build of 20 December 2026: both casts must say the same of a shared name). "Natural Rights" stays the book's likewise, as
+      // in Natural Value; the idea's own name, "natural rights", tags it in any case.
+      Raynal: 'Q727782',
+      // Read after the lake build of 20 December 2026 (the builder's decisions): the heading line "Rights Of Man And Of
+      // Citizens" (c03-p250, under "Declaration" and "Of The") is the Assembly's Declaration, not this book; the
+      // "Rev. William Knowle" of note 27 (c14-n27) is a schoolmaster, not William III, and the cast skips him as a
+      // namesake; the offices "Mayor" (of Paris, of London), the two "Gazette"s (the French, the London) and Burke's
+      // phrase "A British Constitution" (c06-p09) have no entry of the lake and are left untagged, Paris and London
+      // beside them tagged.
+      ...at('Rights Of Man And Of Citizens', 'Q169759', 'c03-p250'), ...at('William', null, 'c14-n27'),
+      ...at('A British Constitution', null, 'c06-p09'), ...untag('Mayor', 'Gazette'),
+    },
+  },
+  {
+    // Lincoln's two addresses as ONE work of two chapters (the course's record asks for one work that holds both, its
+    // title saying so and naming the copy used): the Gettysburg Address in the Bliss copy, the only copy Lincoln signed
+    // (Wikisource's note on the page), and the Second Inaugural Address as Life and Works prints it under "Delivered at
+    // Washington, D. C. March 4, 1865". Wikidata has an item for each (Q214524, Q4668993: read 20 December 2026) and none
+    // for the two together, so the work's qid is null; the work's years are those of the first.
+    slug: 'gettysburg-and-second-inaugural',
+    title: 'The Gettysburg Address (the Bliss Copy) and the Second Inaugural Address',
+    author: { name: 'Abraham Lincoln', qid: 'Q91', born: 1809, died: 1865 },
+    translator: null,
+    // Miller's words (his heading line over the Second Inaugural, "Delivered at Washington, D. C. March 4, 1865", and
+    // the volume's running heads) are left out; he is named as the editor of the text kept.
+    editors: [{ name: 'Marion Mills Miller', died: 1949, role: 'editor of Life and Works of Abraham Lincoln (1907), from which the Second Inaugural is taken' }],
+    // The Bliss copy's own date line is "November 19, 1863", the day of the address; Lincoln wrote the copy out in 1864
+    // (Wikisource, Gettysburg Address, its list of versions: "(1864), Bliss copy").
+    work: { qid: null, written: 1863, published: 1863 },
+    // The years the two speak of as their own: from "the occasion corresponding to this four years ago", the first
+    // inaugural (1861), to the second (4 March 1865).
+    era: [1861, 1865],
+    wikisource: {
+      work: 'Gettysburg Address (Bliss copy)',
+      parts: [
+        { index: 'Blisscopy-{n}.jpg', pages: '1-3' },
+        { index: 'Life and Works of Abraham Lincoln, v6.djvu', pages: '245-247', section: 'inaugural' },
+      ],
+      read: '2026-12-20',
+      licence: 'English Wikisource, Gettysburg Address (Bliss copy), typed from the three leaves of Lincoln’s manuscript (Page:Blisscopy-1.jpg '
+        + 'to -3.jpg, revisions 7661771, 7661773 and 7661775), and Abraham Lincoln’s Second Inaugural Address, typed from Life and Works of '
+        + 'Abraham Lincoln, volume VI (New York: Current Literature, 1907; its index page at Wikisource, revision 2316398), pp. 223–225 (Page revisions 7831932, 15000655 '
+        + 'and 15000659); each page marked there as validated. The addresses are in the public domain; Wikisource and its contributors, '
+        + 'whose own additions are under CC BY-SA 4.0, are credited for the typing. The headers, page numbers and links of their pages have '
+        + 'been removed.',
+    },
+    published: 1907,
+    edition: 'the Bliss copy of the Gettysburg Address (Lincoln’s manuscript, 1864) and Marion Mills Miller (ed.), Life and Works of Abraham Lincoln, volume VI (1907), pp. 223–225, as typed by English Wikisource',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Abraham Lincoln died on 15 April 1865 (Wikisource, Author:Abraham Lincoln, gives 1809–1865; Wikidata Q91 gives the day; both '
+        + 'read 20 December 2026), so the term in Ireland and the UK (life plus 70 years) ended on 31 December 1935. The editor of Life and '
+        + 'Works, Marion Mills Miller, died in 1949 (Wikisource, Author:Marion Mills Miller, gives 1864–1949; Wikidata Q52155790 gives 1949; '
+        + 'both read 20 December 2026): his heading is left out, and the term of any word of his ended on 31 December 2019. The addresses '
+        + 'were given in 1863 and 1865 and the volume published in 1907, and every work published before 1931 is in the public domain in the '
+        + 'United States.',
+      checked: '2026-12-20',
+    },
+    // No position: the site's course does not name Lincoln or the addresses (fe/learning, searched 20 December 2026), and no
+    // source read for this entry places them on the line from left to right.
+    positionNone: 'applies-none',
+    // Two chapters: the Gettysburg Address under Lincoln's own heading on the Bliss copy's first leaf, its signature and
+    // date line kept as the leaf sets them; the Second Inaugural under the volume's heading (Miller's line under it left out).
+    layout: {
+      opens: /^(Address delivered at the dedication of the cemetery at Gettysburg\.|Second Inaugural Address\.)$/,
+      sections: [
+        { heading: /^Address delivered at the dedication of the cemetery at Gettysburg\.$/, n: 1, title: 'The Gettysburg Address (the Bliss copy), 19 November 1863' },
+        { heading: /^Second Inaugural Address\.$/, n: 2, title: 'The Second Inaugural Address, 4 March 1865' },
+      ],
+      // The word broken over the first two leaves ("dedi-", "cate") meets the dash that follows it: no space between.
+      fix: [['we can not dedicate —we can not', 'we can not dedicate—we can not']],
+      drop: [/^Delivered at Washington, D\. C\. March 4, 1865\.$/],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+    },
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // "a great civil war" (c01-p02) and "an impending civil war" (c02-p02): the American Civil War. "The Union"
+      // (c02-p02, c02-p03) is the United States, a name the cast feeds that Wikidata does not give the item.
+      'civil war': 'Q8676', Union: 'Q30',
+    },
+  },
+  {
+    // Three chapters of Engels's "larger whole" against Dühring, which he arranged as a pamphlet at Paul Lafargue's request
+    // (the introduction: "which he translated and published in 1880"), in Edward Aveling's English translation of 1892 with
+    // Engels's introduction to it, dated "April 20th, 1892".
+    slug: 'socialism-utopian-and-scientific',
+    title: 'Socialism, Utopian and Scientific',
+    author: { name: 'Frederick Engels', qid: 'Q34787', born: 1820, died: 1895 },
+    translator: { name: 'Edward Aveling', died: 1898 },
+    // The work: Wikidata Q509858 ("Socialism: Utopian and Scientific", Friedrich Engels; published 1880), read 20 December
+    // 2026, as the introduction gives the year of Lafargue's French text.
+    work: { qid: 'Q509858', written: 1880, published: 1880 },
+    // The years it speaks of as its own time: from the French pamphlet (1880) to the introduction to the English edition
+    // (April 1892).
+    era: [1880, 1892],
+    // The edition: Project Gutenberg eBook #39257, "Socialism, Utopian and Scientific", translated by Edward Aveling, in
+    // Charles H. Kerr & Company's Chicago reprint, whose publisher's note is dated "June, 1908" ("we are now reprinting it").
+    gutenberg: 39257,
+    published: 1908,
+    edition: 'Edward Aveling’s translation, with Engels’s introduction of 1892 (Chicago: Charles H. Kerr & Company, 1908)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Frederick Engels died on 5 August 1895 (Wikidata Q34787, date of death, read 20 December 2026) and his translator, Edward '
+        + 'Aveling, on 2 August 1898 (Wikisource, Author:Edward Bibbins Aveling, gives 1849–1898; Wikidata Q2735441 gives the day; both read '
+        + '20 December 2026), so the last term in Ireland and the UK (life plus 70 years) ended on 31 December 1968. The publisher’s note of '
+        + '1908 is left out. The translation was published in 1892 and this printing in 1908, and every work published before 1931 is in the '
+        + 'public domain in the United States. The Project Gutenberg licence allows the text to be used freely once its header, footer and '
+        + 'licence are removed (gutenberg.org/policy/license.html).',
+      checked: '2026-12-20',
+    },
+    // No position: the site's course names Engels only as Marx's co-author of the Communist Manifesto (fe/learning/
+    // economics.md) and does not name this book (fe/learning, searched 20 December 2026); no source read for this entry
+    // places it on the line from left to right.
+    positionNone: 'applies-none',
+    // Engels's introduction of 1892 (chapter 0, its three notes lettered A to C in the file, numbered here 1 to 3 as
+    // its marks are) and the three chapters, I to III, under the title the file sets over chapter I. Left out: the
+    // cover, the title page and the publisher's note (`start`), and the transcriber's list of corrections at the end.
+    layout: {
+      start: /^INTRODUCTION$/,
+      end: /^ +\* +\* +\* +\* +\*$/,
+      fix: [['[A]', '[1]', 2], ['[B]', '[2]', 2], ['[C]', '[3]', 2]],
+      sections: [{ heading: /^INTRODUCTION$/, n: 0, title: 'Introduction to the English Edition (1892)' }],
+      drop: [/^SOCIALISM$/, /^UTOPIAN AND SCIENTIFIC$/],
+      // (the three chapters carry no titles in the file: each is titled by its own numeral, as it stands)
+      chapter: { heading: /^(I{1,3})$/, numbering: 'roman', count: 3, titles: { 1: 'I', 2: 'II', 3: 'III' } },
+      notes: 'end',
+    },
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // The country of Engels's own day (the precedent of the other books of the 1880s onward); Great Britain in Marx's
+      // sentence on Duns Scotus (c00-p09) is the island. Owen is Robert Owen; the Republicans (French, and the red
+      // Republicans of 1850) are no party of the lake's; the second and third Republics are France's.
+      // “the Great Liberal Party” (c00-p39) is Britain’s, not Belgium’s.
+      England: 'Q21', 'Great Britain': 'Q23666', Owen: 'Q179374', Republicans: null, nucleus: null, 'Liberal Party': 'Q622441',
+      ...at('Republic', 'Q58326', 'c00-p46#1'), ...at('Republic', 'Q70802', 'c00-p46#2'),
+      'industrial revolution': 'Q2269',
+      // The names the book gives that Wikidata does not give the item (cast's book-only list, 20 December 2026).
+      Fourier: 'Q181707', Marx: 'Q9061', 'Saint Simon': 'Q82934', Bacon: 'Q37388', Duehring: 'Q76583', 'Herrn Eugen Duehring': 'Q76583',
+      Kant: 'Q9312', Locke: 'Q9353', Calvin: 'Q37577', Chartists: 'Q193974', Bismarck: 'Q8442', Darwin: 'Q1035', Laplace: 'Q44481',
+      'Louis Philippe': 'Q7771', Luther: 'Q9554', Newton: 'Q935', Rousseau: 'Q6527', Arkwright: 'Q294153', Baboeuf: 'Q189714',
+      Bolingbroke: 'Q332470', Carlyle: 'Q151403', Cartwright: 'Q455166', Collins: 'Q573040', Cromwell: 'Q44279', Descartes: 'Q9191',
+      Diderot: 'Q448', Disraeli: 'Q82006', Empire: 'Q71092', Forster: 'Q654942', 'Great Rebellion': 'Q80330', Hartley: 'Q379902',
+      Holland: 'Q170072', Linnaeus: 'Q1043', 'Louis Bonaparte': 'Q7721', Mantell: 'Q348455', Metternich: 'Q45662', Moody: 'Q453218',
+      Morelly: 'Q289139', Priestley: 'Q159636', Proudhon: 'Q5749', Shaftesbury: 'Q335112', Spinoza: 'Q35802', Waterloo: 'Q48314',
+      Watt: 'Q9041', Weitling: 'Q215808',
+      // "privatdocent at Berlin University" (c00-p01): the University of Berlin has no entry of the lake, so the word is
+      // left untagged there and Berlin beside it stays tagged (the builder's decision after the lake build of 20 December
+      // 2026).
+      ...at('University', null, 'c00-p01'),
+    },
+  },
+  {
+    // Hamilton's report to the House of Representatives as Secretary of the Treasury, dated in its heading "December 5,
+    // 1791", in the Senate's reprint of 1913 (63d Congress, 1st Session, Senate Document No. 172, "Presented by Mr.
+    // Smoot, August 30, 1913.—Ordered to be printed"), as English Wikisource types it from a scan of that print.
+    slug: 'report-on-manufactures',
+    title: 'Report on Manufactures',
+    // Born 1757 as the Federalist's entry has it (Wikidata Q178903 gives 1755 beside it); died 1804.
+    author: { name: 'Alexander Hamilton', qid: 'Q178903', born: 1757, died: 1804 },
+    translator: null,
+    // The work: Wikidata Q1777472 ("Report on Manufactures"), read 20 December 2026; it gives no date, and the year is the
+    // one the report's own heading gives.
+    work: { qid: 'Q1777472', written: 1791, published: 1791 },
+    // The years it speaks of as its own: from the House's order of 15 January 1790, which it answers, to the report of
+    // 5 December 1791.
+    era: [1790, 1791],
+    wikisource: {
+      work: 'Report on Manufactures',
+      index: 'Report on Manufactures (Hamilton).djvu',
+      pages: '3-62',
+      read: '2026-12-20',
+      licence: 'English Wikisource, Report on Manufactures (revision 11984663), typed from a scan of the Senate’s print of 1913 (63d Congress, '
+        + '1st Session, Senate Document No. 172; its index page at Wikisource, revision 11291195, marked as validated), pp. 3–62. The report '
+        + 'is in the public domain; Wikisource and its contributors, whose own additions are under CC BY-SA 4.0, are credited for the '
+        + 'typing. The headers, page numbers and links of their pages have been removed, and the print’s title page (p. 1) is left out.',
+    },
+    published: 1913,
+    edition: 'Senate Document No. 172, 63d Congress, 1st Session (Washington, 1913), pp. 3–62, as typed by English Wikisource',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Alexander Hamilton died on 12 July 1804 (Wikidata Q178903, date of death, read 16 December 2026 for the Federalist’s entry), so '
+        + 'any term in Ireland and the UK (life plus 70 years) ended long ago. The report was published in 1791 and this print, a document '
+        + 'of the United States Senate, in 1913, and every work published before 1931 is in the public domain in the United States, as is '
+        + 'every work of the United States Government. The edition adds only its title page and running heads, which are left out.',
+      checked: '2026-12-20',
+    },
+    // No position: the site's course does not name Hamilton or the report (fe/learning, searched 20 December 2026), and
+    // no source read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // The report under its own heading, one chapter.
+    layout: {
+      opens: /^REPORT ON MANUFACTURES, COMMUNICATED TO THE HOUSE OF REPRESENTATIVES, DECEMBER 5, 1791\.$/,
+      sections: [{ heading: /^REPORT ON MANUFACTURES, COMMUNICATED TO THE HOUSE OF REPRESENTATIVES, DECEMBER 5, 1791\.$/, n: 1, title: 'Report on Manufactures, 5 December 1791' }],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+    },
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // “the Revolution” (c01-p154, c01-p195, c01-p196, c01-p293) is the American one, before and since which the report
+      // compares the country’s coin, debt and prices.
+      Revolution: 'Q192769',
+      // The names the report gives that Wikidata does not give the item (cast's book-only list, 20 December 2026).
+      Union: 'Q30', Constitution: 'Q11698', 'West India': 'Q669037', 'House of Representatives': 'Q11701', Ipswich: 'Q376786',
+      Parliament: 'Q2739604', Holland: 'Q170072',
+      // "Congress" (c01-p01, c01-p250): the United States Congress, a name the lake does not keep for the item from
+      // Wikidata (its first six aliases), which the Economic Consequences of the Peace keeps to itself, so it stays this
+      // book's too and is given back here (the builder's decision after the lake build of 20 December 2026: both casts
+      // must say the same of a shared name).
+      Congress: 'Q11268',
+    },
+  },
+
   /* ---------- Augmented Papers (content order step 8c, 18 December 2026) ----------
      Recent papers carried under the open licence their publishers state, not books out of copyright: each is on the
      Papers shelf (marks.js SHELVES, the owner's three modules of 17 November 2026), its text the published version from
@@ -11132,6 +11605,13 @@ const DEATH_SOURCES = {
     + 'Osborn, gives 1857–1935; both read 18 December 2026',
   'Lothrop Stoddard': 'English Wikipedia, Lothrop Stoddard, the lead and the infobox: died 1 May 1950; Wikisource, Author:Lothrop Stoddard, '
     + 'gives 1883–1950 and lists The Rising Tide of Color Against White World-Supremacy (1920); both read 18 December 2026',
+  // Step 8e, the D1 articles (20 December 2026).
+  'George Washington': 'Wikisource, Author:George Washington, gives 1732–1799; Wikidata Q23, date of death (P570) 14 December 1799; both read 20 December 2026',
+  'Thomas Paine': 'Wikisource, Author:Thomas Paine, gives 1737–1809; Wikidata Q126462, date of death (P570) 8 June 1809; both read 20 December 2026',
+  'Moncure Daniel Conway': 'Wikidata Q3320479, date of death (P570) 5 November 1907, read 20 December 2026',
+  'Abraham Lincoln': 'Wikisource, Author:Abraham Lincoln, gives 1809–1865; Wikidata Q91, date of death (P570) 15 April 1865; both read 20 December 2026',
+  'Marion Mills Miller': 'Wikisource, Author:Marion Mills Miller, gives 1864–1949; Wikidata Q52155790, date of death (P570) 1949; both read 20 December 2026',
+  'Edward Aveling': 'Wikisource, Author:Edward Bibbins Aveling, gives 1849–1898; Wikidata Q2735441, date of death (P570) 2 August 1898; both read 20 December 2026',
 };
 // What is missing for an "unconfirmed" book, beyond the bare fact that a death year was not found.
 const EU_MISSING = {

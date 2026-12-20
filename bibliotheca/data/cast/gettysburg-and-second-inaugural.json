@@ -1,0 +1,42 @@
+{
+ "slug": "gettysburg-and-second-inaugural",
+ "title": "The Gettysburg Address (the Bliss Copy) and the Second Inaugural Address",
+ "author": "Abraham Lincoln",
+ "year": 1863,
+ "era": [1861,1865],
+ "bound": {"text":1865,"notes":1863},
+ "generated": "2026-12-20T07:10:44.428Z",
+ "threshold": 0.75,
+ "minMentions": 1,
+ "rules": "Names the lake does not know, seen at least minMentions times (twice unless the head says otherwise), resolved against Wikidata. A record at or over the threshold is auto and fed to the lake (lake/scripts/adapters.mjs, bibliotheca); under it, review, fed only once a human flips it. Overrides, kept by every run: { \"name\": \"<as in the text>\", \"qid\": \"Q…\" } (the name means that item: auto, or the decision given with it), { \"name\", \"decision\": \"auto\" | \"review\" | \"skip\" } (skip: a false positive, never fed), { \"qid\", \"decision\": \"skip\" } (that item under any name), each with a \"note\" saying why; \"local\": true with a name keeps the name out of the lake though its entity is fed (a title, or a name other books give other men), and \"shelf\": false proposes no shelf decision for it, and \"placed\": true brings in an entity whose only name in the book is another's, at the places the shelf gives it. A record's local names (one-word given names the entity lacks on Wikidata, and the overrides' local names) are kept out of the lake; the report proposes shelf decisions that give them back to it in this book.",
+ "counts": {"names":14,"resolved":1,"entities":1,"auto":1,"review":0,"unresolved":7,"skipped":6},
+ "overrides": [
+  {"name":"Union","qid":"Q30","local":true,"note":"“saving the Union”, “dissolve the Union” (c02-p02): the United States (20 December 2026)"},
+  {"name":"God","decision":"skip","note":"God (eight times, and “the Lord”, “the Almighty”), not Jesus Christ; the lake has no entry for God (20 December 2026)"},
+  {"name":"North","decision":"skip","note":"“both North and South” (c02-p05): the two sides, not North Carolina (20 December 2026)"},
+  {"name":"South","decision":"skip","note":"“both North and South” (c02-p05): the two sides, not South Carolina (20 December 2026)"},
+  {"name":"Lord","decision":"skip","note":"“the judgments of the Lord” (c02-p05), God, not Jesus Christ (20 December 2026)"},
+  {"name":"Then","decision":"skip","note":"a word (20 December 2026)"},
+  {"name":"Yet","decision":"skip","note":"a word (20 December 2026)"}
+ ],
+ "records": [
+  {"name":"Union","aliases":[],"local":["Union"],"qid":"Q30","label":"United States","type":"polity","dates":{"founded":"1776-07-04"},"description":"country located primarily in North America","mentions":4,"first":{"ch":2,"p":"c02-p02"},"contexts":["c02-p02: …this place, devoted altogether to saving the [Union] without war, insurgent agents were in the ci…","c02-p03: …d slaves, not distributed generally over the [Union], but localized in the Southern part of it. T…"],"confidence":0.55,"decision":"auto","why":"override: “saving the Union”, “dissolve the Union” (c02-p02): the United States (20 December 2026); only the start of its name matches; 1776–, in the era 1861–1865; 427 sitelinks; 4 mentions; next: Q1810731 Union; noted: only the start of its name matches; Q1810731 Union is close behind; \"US\" is a common word of the book","lake":{"type":"place","aliases":["the States","the United States of America","US of America","the US","the U.S.","the US of A"],"rel":["Q30"]}}
+ ],
+ "skipped": [
+  {"name":"God","aliases":[],"qid":"Q302","label":"Jesus Christ","mentions":7,"note":"God (eight times, and “the Lord”, “the Almighty”), not Jesus Christ; the lake has no entry for God (20 December 2026)"},
+  {"name":"Lord","aliases":[],"qid":"Q302","label":"Jesus Christ","mentions":1,"note":"“the judgments of the Lord” (c02-p05), God, not Jesus Christ (20 December 2026)"},
+  {"name":"North","aliases":[],"qid":"Q1454","label":"North Carolina","mentions":1,"note":"“both North and South” (c02-p05): the two sides, not North Carolina (20 December 2026)"},
+  {"name":"South","aliases":[],"qid":"Q1456","label":"South Carolina","mentions":1,"note":"“both North and South” (c02-p05): the two sides, not South Carolina (20 December 2026)"},
+  {"name":"Then","aliases":[],"qid":"Q335022","label":"David Teniers the Younger","mentions":1,"note":"a word (20 December 2026)"},
+  {"name":"Yet","aliases":[],"qid":"Q215727","label":"Iturup","mentions":1,"note":"a word (20 December 2026)"}
+ ],
+ "unresolved": [
+  {"name":"Almighty","mentions":1,"first":{"ch":2,"p":"c02-p05"},"contexts":["c02-p05: The [Almighty] has his own purposes. “Woe unto the world be…"],"why":"no candidate fits: Q127362 Chief Keef (first dated 1995, after 1865); Q2453974 Don Republic (first dated 1918, after 1865); Q96476080 Almighty (first dated 1995, after 1865)"},
+  {"name":"American","mentions":1,"first":{"ch":2,"p":"c02-p05"},"contexts":["c02-p05: …he offense cometh.” If we shall suppose that [American] slavery is one of those offenses which, in t…"],"why":"no candidate fits: Q32396 American Airlines (first dated 1926, after 1865)"},
+  {"name":"Fellow-countrymen","mentions":1,"first":{"ch":2,"p":"c02-p01"},"contexts":["c02-p01: [Fellow-countrymen]: At this second appearing to take the oath o…"],"why":"no candidate is a person, place, polity, battle, war, organisation or work"},
+  {"name":"Fondly","mentions":1,"first":{"ch":2,"p":"c02-p05"},"contexts":["c02-p05: …evers in a living God always ascribe to him? [Fondly] do we hope—fervently do we pray—that this mi…"],"why":"no candidate fits: Q1303491 Fondly Fahrenheit (dated 1954, after 1865)"},
+  {"name":"November","mentions":1,"first":{"ch":1,"p":"c01-p05"},"contexts":["c01-p05: [November] 19, 1863."],"why":"no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)"},
+  {"name":"One-eighth","mentions":1,"first":{"ch":2,"p":"c02-p03"},"contexts":["c02-p03: [One-eighth] of the whole population were colored slaves,…"],"why":"no candidate is a person, place, polity, battle, war, organisation or work"},
+  {"name":"Southern","mentions":1,"first":{"ch":2,"p":"c02-p03"},"contexts":["c02-p03: …nerally over the Union, but localized in the [Southern] part of it. These slaves constituted a pecul…"],"why":"no candidate fits: Q27 Ireland (first dated 1937, after 1865); Q954 Zimbabwe (first dated 1980, after 1865); Q958 South Sudan (first dated 2011, after 1865)"}
+ ]
+}

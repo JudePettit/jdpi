@@ -24,6 +24,12 @@
 // with wikisource.verse true, a line the page ends with <br /> stays a line, a stanza (the lines between two blank lines)
 // a block of them, and a line the page indents with {{gap}} is indented four spaces, so the builder keeps the stanza as
 // verse (build-book.mjs: a block with a line indented four spaces past the margin keeps its lines).
+// A work of two pieces typed from two sources (step 8e, 20 December 2026: Lincoln's Gettysburg Address, from the Bliss
+// copy's three leaves, and his Second Inaugural Address, from Life and Works) brought a sixth: instead of index and
+// pages the entry gives `parts`, [{ index, pages, section? }] in the book's order, each the first page of a run. An
+// index with "{n}" in it names pages that are images of their own ("Blisscopy-{n}.jpg": Page:Blisscopy-1.jpg …), and
+// a part's `section` keeps of a page only what stands between <section begin=…/> and <section end=…/> of that name
+// (where the page has it; a page without it is the section's whole). {{SigR|name|…}}, a signature, is its name.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
 const UA = { 'User-Agent': 'PRP-Bibliotheca/1.0 (https://jdpi.pages.dev; bibliotheca/scripts/wikisource.mjs)' };
@@ -36,28 +42,39 @@ export const pageNumbers = list => String(list).split(',').flatMap(s => {
 });
 
 /** The wikitext of the book's pages, in order: [{ n, rev, text }], from the file they are kept in or the API. */
+const pageTitle = (index, n) => (index.includes('{n}') ? `Page:${index.replace('{n}', n)}` : `Page:${index}/${n}`);
+export const partsOf = w => w.parts || [{ index: w.index, pages: w.pages }];
 async function pagesOf(w, file, refresh) {
   if (!refresh && existsSync(file)) return JSON.parse(readFileSync(file, 'utf8'));
-  const want = pageNumbers(w.pages), got = new Map();
+  const want = partsOf(w).flatMap((part, k) => pageNumbers(part.pages).map(n => ({ k, n, title: pageTitle(part.index, n) }))), got = new Map();
   for (let i = 0; i < want.length; i += 45) {
     const body = new URLSearchParams({
       action: 'query', prop: 'revisions', rvprop: 'ids|content', rvslots: 'main', format: 'json', formatversion: '2',
-      titles: want.slice(i, i + 45).map(n => `Page:${w.index}/${n}`).join('|'),
+      titles: want.slice(i, i + 45).map(p => p.title).join('|'),
     });
     const r = await fetch(API, { method: 'POST', headers: UA, body, signal: AbortSignal.timeout(60000) });
     if (!r.ok) throw new Error(`Wikisource: HTTP ${r.status}`);
-    for (const p of (await r.json()).query.pages) if (p.revisions) got.set(+p.title.split('/').pop(), { rev: p.revisions[0].revid, text: p.revisions[0].slots.main.content });
+    for (const p of (await r.json()).query.pages) if (p.revisions) got.set(p.title, { rev: p.revisions[0].revid, text: p.revisions[0].slots.main.content });
     await sleep(1000);
   }
-  const missing = want.filter(n => !got.has(n));
-  if (missing.length) throw new Error(`Wikisource has no page ${missing.join(', ')} of ${w.index}`);
-  const pages = want.map(n => ({ n, ...got.get(n) }));
+  const missing = want.filter(p => !got.has(p.title));
+  if (missing.length) throw new Error(`Wikisource has no ${missing.map(p => p.title).join(', ')}`);
+  // (a one-source entry's pages keep the shape they were kept in before parts: { n, rev, text })
+  const pages = want.map(p => ({ ...(w.parts ? { part: p.k } : {}), n: p.n, ...got.get(p.title) }));
   writeFileSync(file, JSON.stringify(pages));
   return pages;
 }
+/** A page's text cut to a section: what stands between its begin and end marks, where the page has them. */
+function sectionOf(text, name) {
+  const mark = kind => new RegExp(`<section ${kind}="?${name}"?\\s*/>`);
+  const b = text.search(mark('begin')), e = text.search(mark('end'));
+  if (b < 0 && e < 0) return text;
+  const from = b < 0 ? 0 : b + text.match(mark('begin'))[0].length;
+  return text.slice(from, e < 0 ? text.length : e);
+}
 
 /** A template's text: what it shows, its size, place and case aside. */
-const LAST = new Set(['c', 'center', 'larger', 'smaller', 'sc', 'sm', 'uc', 'fine block', 'smaller block', 'dent', 'hi', 'left margin', 'hanging indent', 'ditto bar']);
+const LAST = new Set(['c', 'center', 'larger', 'x-larger', 'smaller', 'sc', 'sm', 'uc', 'fine block', 'smaller block', 'dent', 'hi', 'left margin', 'hanging indent', 'ditto bar']);
 const BREAK = new Set(['nop', 'dhr', 'separator', 'rule', 'plainlist/s', 'plainlist/e', 'div col', 'div col end', 'center block/e', 'block center/s', 'block center/e']);
 const GONE = new Set(['ts', 'nopt', 'brace table parameters']); // the dress of a table
 const HALVES = { '1/2': '½' };
@@ -67,7 +84,7 @@ function template(inner, { headings = null } = {}) {
   if (headings === 'line' && (key === 'c' || key === 'center')) return `\n\n${HEAD}${args.at(-1)}${HEAD_END}\n\n`;
   if (LAST.has(key)) return args.at(-1);
   if (GONE.has(key)) return '';
-  if (key === 'right') return args[0]; // its second argument is a distance from the margin
+  if (key === 'right') return args.find(a => !/^\s*[a-z]+\s*=/.test(a)) ?? ''; // its named arguments (offset=…) are distances from the margin
   if (key === 'gap') return ' ';
   if (key === 'plainlist') return `\n${inner.slice(inner.indexOf('|') + 1)}\n`;
   // a fraction: {{sfrac|1|1|2}} is 1½, {{sfrac|1|2}} and {{sfrac|2}} ½
@@ -82,9 +99,10 @@ function template(inner, { headings = null } = {}) {
   // a list set in columns, its first column's lines and then its second's
   if (key === 'columns') return `\n\n${args.filter(a => /^\s*col\d=/.test(a)).flatMap(a => a.replace(/^\s*col\d=/, '').split('\n')).map(l => l.trim()).filter(Boolean).map(l => `*${l.replace(/^[:*]\s*/, '')}`).join('\n')}\n\n`;
   if (BREAK.has(key)) return '\n\n';
-  if (key === 'hws') return args[1]; // a word broken over two pages: whole on the first,
-  if (key === 'hwe') return ''; // and not again on the second
+  if (key === 'hws' || key === 'hyphenated word start') return args[1]; // a word broken over two pages: whole on the first,
+  if (key === 'hwe' || key === 'hyphenated word end') return ''; // and not again on the second
   if (key === 'sic') return args[1] ?? ''; // (a bare {{sic}} only marks the word before it)
+  if (key === 'sigr') return `\n\n${args[0]}\n\n`; // a signature: the name signed, a line of its own (its image is the page's dress)
   throw new Error(`Wikisource: the template {{${inner.slice(0, 60)}}} is not one this reader knows`);
 }
 export function plain(wikitext, opts = {}) {
@@ -191,8 +209,19 @@ export function fromPages(pages, chapter, starts = new Set(), opts = {}) {
 }
 
 export async function sourceOf(entry, file, { refresh = false } = {}) {
-  const pages = await pagesOf(entry.wikisource, file.replace(/\.txt$/, '.json'), refresh);
-  const text = fromPages(pages, entry.layout.opens, new Set(entry.wikisource.pages.split(',').map(s => parseInt(s, 10))), { headings: entry.wikisource.headings, verse: entry.wikisource.verse });
+  const w = entry.wikisource;
+  let pages = await pagesOf(w, file.replace(/\.txt$/, '.json'), refresh), starts;
+  if (w.parts) {
+    // each part's pages numbered on from the last part's, so that each part's first page begins a run
+    let at = 0;
+    starts = new Set();
+    pages = pages.map((p, i) => {
+      if (i === 0 || p.part !== pages[i - 1].part) starts.add(at + 1);
+      const section = w.parts[p.part].section;
+      return { ...p, n: ++at, text: section ? sectionOf(p.text, section) : p.text };
+    });
+  } else starts = new Set(w.pages.split(',').map(s => parseInt(s, 10)));
+  const text = fromPages(pages, entry.layout.opens, starts, { headings: w.headings, verse: w.verse });
   writeFileSync(file, text);
   return text;
 }

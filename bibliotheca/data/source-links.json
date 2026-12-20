@@ -4808,6 +4808,430 @@
    "entry": false
   },
   {
+   "work": "report-on-manufactures",
+   "wq": "Q1777472",
+   "part": null,
+   "subject": {
+    "q": "Q178903",
+    "label": "Alexander Hamilton",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The report is Hamilton’s own, made as Secretary of the Treasury to the House of Representatives on 5 December 1791 and signed by him at its end.",
+   "source": [
+    {
+     "book": "report-on-manufactures",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own plan for encouraging the manufactures of the United States.",
+   "judged": "2026-12-20",
+   "entry": true
+  },
+  {
+   "work": "socialism-utopian-and-scientific",
+   "wq": "Q509858",
+   "part": null,
+   "subject": {
+    "q": "Q34787",
+    "label": "Friedrich Engels",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The three chapters are Engels’s own, taken from his larger work against Dühring, and he signs the introduction to this English translation as F. Engels, dated 20 April 1892.",
+   "source": [
+    {
+     "book": "socialism-utopian-and-scientific",
+     "ch": 0
+    },
+    {
+     "book": "socialism-utopian-and-scientific",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own account of how socialism passed from the utopians to a science.",
+   "judged": "2026-12-20",
+   "entry": true
+  },
+  {
+   "work": "gettysburg-and-second-inaugural",
+   "wq": null,
+   "part": null,
+   "subject": {
+    "q": "Q8676",
+    "label": "American Civil War",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "PART",
+   "flags": [],
+   "evidence": "The President speaks during the war: of the civil war at the cemetery of one of its battlefields in 1863, and of the war he hopes will soon pass away in March 1865; Wikidata dates the war from 1861 to 1865, within his life.",
+   "source": [
+    {
+     "book": "gettysburg-and-second-inaugural",
+     "ch": 1
+    },
+    {
+     "book": "gettysburg-and-second-inaugural",
+     "ch": 2
+    },
+    {
+     "wd": "Q91",
+     "p": "P569"
+    },
+    {
+     "wd": "Q91",
+     "p": "P570"
+    },
+    {
+     "wd": "Q8676",
+     "p": "P580"
+    },
+    {
+     "wd": "Q8676",
+     "p": "P582"
+    }
+   ],
+   "dates": {
+    "born": [
+     1809,
+     "Q91",
+     "P569"
+    ],
+    "died": [
+     1865,
+     "Q91",
+     "P570"
+    ],
+    "start": [
+     1861,
+     "Q8676",
+     "P580"
+    ],
+    "end": [
+     1865,
+     "Q8676",
+     "P582"
+    ],
+    "written": [
+     1863,
+     "shelf"
+    ]
+   },
+   "confidence": "high",
+   "why": "Both addresses were given by the Union’s president during the war.",
+   "judged": "2026-12-20",
+   "entry": true
+  },
+  {
+   "work": "gettysburg-and-second-inaugural",
+   "wq": null,
+   "part": null,
+   "subject": {
+    "q": "Q91",
+    "label": "Abraham Lincoln",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "Both addresses are Lincoln’s own: the Bliss copy is in his hand and signed with his name, and the second is the address he gave at his second inauguration.",
+   "source": [
+    {
+     "book": "gettysburg-and-second-inaugural",
+     "ch": 1
+    },
+    {
+     "book": "gettysburg-and-second-inaugural",
+     "ch": 2
+    }
+   ],
+   "confidence": "high",
+   "why": "His own two addresses of the war.",
+   "judged": "2026-12-20",
+   "entry": true
+  },
+  {
+   "work": "rights-of-man",
+   "wq": "Q979108",
+   "part": null,
+   "subject": {
+    "q": "Q6534",
+    "label": "French Revolution",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "PART",
+   "flags": [],
+   "evidence": "The author writes in 1791 and 1792, in the Revolution’s first years, defends the National Assembly and its Declaration of Rights against Burke, and tells of the taking of the Bastille and the march to Versailles in 1789 as their contemporary; Wikidata dates the revolution from 1789 to 1799, within his life.",
+   "source": [
+    {
+     "book": "rights-of-man",
+     "ch": 3
+    },
+    {
+     "wd": "Q126462",
+     "p": "P569"
+    },
+    {
+     "wd": "Q126462",
+     "p": "P570"
+    },
+    {
+     "wd": "Q6534",
+     "p": "P580"
+    },
+    {
+     "wd": "Q6534",
+     "p": "P582"
+    }
+   ],
+   "dates": {
+    "born": [
+     1737,
+     "Q126462",
+     "P569"
+    ],
+    "died": [
+     1809,
+     "Q126462",
+     "P570"
+    ],
+    "start": [
+     1789,
+     "Q6534",
+     "P580"
+    ],
+    "end": [
+     1799,
+     "Q6534",
+     "P582"
+    ],
+    "written": [
+     1791,
+     "shelf"
+    ]
+   },
+   "confidence": "high",
+   "why": "The book is a defence of the Revolution, written while it was under way.",
+   "judged": "2026-12-20",
+   "entry": true
+  },
+  {
+   "work": "rights-of-man",
+   "wq": "Q979108",
+   "part": null,
+   "subject": {
+    "q": "Q126462",
+    "label": "Thomas Paine",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "Both parts are Paine’s own, signed by him: the First Part dedicated to George Washington in 1791, the Second to Lafayette from London on 9 February 1792.",
+   "source": [
+    {
+     "book": "rights-of-man",
+     "ch": 1
+    },
+    {
+     "book": "rights-of-man",
+     "ch": 7
+    }
+   ],
+   "confidence": "high",
+   "why": "His own answer to Burke and his plan of government.",
+   "judged": "2026-12-20",
+   "entry": true
+  },
+  {
+   "work": "common-sense",
+   "wq": "Q843940",
+   "part": null,
+   "subject": {
+    "q": "Q192769",
+    "label": "American Revolution",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "PART",
+   "flags": [],
+   "evidence": "The author writes in Philadelphia in the first year of the fighting, speaks of the nineteenth of April 1775 as the day he gave up hope of reconciliation, and urges the colonies to declare their independence and to form their own government; Wikidata dates the revolution from 1775 to 1783, within his life.",
+   "source": [
+    {
+     "book": "common-sense",
+     "ch": 3
+    },
+    {
+     "wd": "Q126462",
+     "p": "P569"
+    },
+    {
+     "wd": "Q126462",
+     "p": "P570"
+    },
+    {
+     "wd": "Q192769",
+     "p": "P580"
+    },
+    {
+     "wd": "Q192769",
+     "p": "P582"
+    }
+   ],
+   "dates": {
+    "born": [
+     1737,
+     "Q126462",
+     "P569"
+    ],
+    "died": [
+     1809,
+     "Q126462",
+     "P570"
+    ],
+    "start": [
+     1775,
+     "Q192769",
+     "P580"
+    ],
+    "end": [
+     1783,
+     "Q192769",
+     "P582"
+    ],
+    "written": [
+     1776,
+     "shelf"
+    ]
+   },
+   "confidence": "medium",
+   "why": "The pamphlet argues for the break with Britain that the revolution made.",
+   "judged": "2026-12-20",
+   "entry": true
+  },
+  {
+   "work": "common-sense",
+   "wq": "Q843940",
+   "part": null,
+   "subject": {
+    "q": "Q126462",
+    "label": "Thomas Paine",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The pamphlet is Paine’s own, published at Philadelphia in 1776, its author unnamed on its title page and his reasons for that given in its postscript.",
+   "source": [
+    {
+     "book": "common-sense",
+     "ch": 0
+    }
+   ],
+   "confidence": "high",
+   "why": "His own pamphlet, the case for the colonies’ independence.",
+   "judged": "2026-12-20",
+   "entry": true
+  },
+  {
+   "work": "washington-farewell-address",
+   "wq": "Q5545908",
+   "part": null,
+   "subject": {
+    "q": "Q2824580",
+    "label": "Presidency of George Washington",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "PART",
+   "flags": [],
+   "evidence": "The author, as President, reviews his own administration in the address, its policy towards the war in Europe and his proclamation of April 1793 among it; Wikidata dates the presidency from 1789 to 1797, within his life.",
+   "source": [
+    {
+     "book": "washington-farewell-address",
+     "ch": 1
+    },
+    {
+     "wd": "Q23",
+     "p": "P569"
+    },
+    {
+     "wd": "Q23",
+     "p": "P570"
+    },
+    {
+     "wd": "Q2824580",
+     "p": "P580"
+    },
+    {
+     "wd": "Q2824580",
+     "p": "P582"
+    }
+   ],
+   "dates": {
+    "born": [
+     1732,
+     "Q23",
+     "P569"
+    ],
+    "died": [
+     1799,
+     "Q23",
+     "P570"
+    ],
+    "start": [
+     1789,
+     "Q2824580",
+     "P580"
+    ],
+    "end": [
+     1797,
+     "Q2824580",
+     "P582"
+    ],
+    "written": [
+     1796,
+     "shelf"
+    ]
+   },
+   "confidence": "high",
+   "why": "The address closes his presidency and accounts for its conduct.",
+   "judged": "2026-12-20",
+   "entry": false
+  },
+  {
+   "work": "washington-farewell-address",
+   "wq": "Q5545908",
+   "part": null,
+   "subject": {
+    "q": "Q23",
+    "label": "George Washington",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The address is Washington’s own, dated by him on 17 September 1796 and signed with his name, telling the people that he will not stand for a third term.",
+   "source": [
+    {
+     "book": "washington-farewell-address",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own farewell to the people as President, with his counsel for the Union.",
+   "judged": "2026-12-20",
+   "entry": true
+  },
+  {
    "work": "technology-sovereignty",
    "wq": null,
    "part": null,

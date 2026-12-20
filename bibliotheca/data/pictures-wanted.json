@@ -830,6 +830,54 @@
           }
         }
       ]
+    },
+    "washington-farewell-address": {
+      "pictures": [
+        { "id": "farewell-broadside-1796", "place": "front", "file": "File:Washington's Farewell Address.jpg", "basis": "pd-art",
+          "alt": "The address printed as a broadside in 1796, “The Address of Gen. Washington to the People of America on his declining the Presidency of the United States”, an engraved portrait of Washington between the words of its title and the first columns of its text below",
+          "died": [{ "name": "George Washington", "year": 1799, "source": "https://www.wikidata.org/wiki/Q23" }],
+          "motion": { "kind": "pan", "from": [50, 30, 1.04], "to": [50, 55, 1.14], "seconds": 24 } }
+      ]
+    },
+    "common-sense": {
+      "pictures": [
+        { "id": "common-sense-title-page-1776", "place": "front", "file": "File:Commonsense.jpg", "basis": "pd-art",
+          "alt": "The title page of Common Sense as Robert Bell printed it at Philadelphia in 1776, “Common Sense; addressed to the Inhabitants of America”, with its four subjects and the lines from Thomson, and names written by hand in ink and pencil beside the title and the subjects",
+          "died": [{ "name": "Thomas Paine", "year": 1809, "source": "https://www.wikidata.org/wiki/Q126462" }],
+          "motion": { "kind": "pan", "from": [50, 25, 1.05], "to": [50, 60, 1.12], "seconds": 24 } }
+      ]
+    },
+    "rights-of-man": {
+      "pictures": [
+        { "id": "paine-portrait-sharp-romney-1793", "place": "front", "file": "File:Thomas Paine - Romney pinxt. ; W. Sharp sculpt. LCCN93504024.jpg", "basis": "pd-art",
+          "alt": "Thomas Paine, half-length, in William Sharp’s engraving of 1793 after George Romney’s portrait, with a quill and papers on the table beside him, one of them lettered “Rights of Man”",
+          "died": [{ "name": "Sharp, William", "year": 1824, "source": "https://www.wikidata.org/wiki/Q3568948" }, { "name": "Romney, George", "year": 1802, "source": "https://www.wikidata.org/wiki/Q371280" }],
+          "motion": { "kind": "pan", "from": [55, 30, 1.08], "to": [30, 62, 1.2], "seconds": 24 } }
+      ]
+    },
+    "gettysburg-and-second-inaugural": {
+      "pictures": [
+        { "id": "second-inaugural-gardner-1865", "place": "front", "file": "File:Abraham Lincoln giving his second Inaugural Address (4 March 1865).jpg", "basis": "pd-art",
+          "alt": "Alexander Gardner’s photograph of the second inauguration on 4 March 1865: a dense crowd before the east front of the Capitol and on its steps, a flag on a staff at the right, and the platform from which Lincoln gave his address",
+          "died": [{ "name": "Alexander Gardner", "year": 1882, "source": "https://www.wikidata.org/wiki/Q661176" }],
+          "motion": { "kind": "pan", "from": [50, 40, 1], "to": [50, 58, 1.2], "seconds": 24 } }
+      ]
+    },
+    "socialism-utopian-and-scientific": {
+      "pictures": [
+        { "id": "engels-debenham-1891", "place": "front", "file": "File:Friedrich Engels (1891).jpg", "basis": "pd-art",
+          "alt": "Engels in 1891, the year before his introduction to this translation: a photograph by William Elliott Debenham, head and shoulders in profile to the right, with a full white beard, a dark coat and a tie",
+          "died": [{ "name": "William Elliott Debenham", "year": 1924, "source": "https://www.wikidata.org/wiki/Q100207591" }],
+          "motion": { "kind": "pan", "from": [50, 30, 1.04], "to": [50, 40, 1.12], "seconds": 24 } }
+      ]
+    },
+    "report-on-manufactures": {
+      "pictures": [
+        { "id": "hamilton-ames-1802", "place": "front", "file": "File:Alexander Hamilton portrait by Ezra Ames-cropped.jpg", "basis": "pd-art",
+          "alt": "Hamilton about ten years after the report, as Ezra Ames painted him in 1802: head and shoulders turned to the right, his hair powdered white, a dark coat with gold braid at the collar and a white ruffled shirt",
+          "died": [{ "name": "Ezra Ames", "year": 1836, "source": "https://www.wikidata.org/wiki/Q5423324" }],
+          "motion": { "kind": "pan", "from": [50, 35, 1.02], "to": [50, 45, 1.1], "seconds": 24 } }
+      ]
     }
   },
   "refused": [

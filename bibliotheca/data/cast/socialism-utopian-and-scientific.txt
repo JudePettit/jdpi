@@ -1,0 +1,405 @@
+Socialism, Utopian and Scientific: the cast — 253 names the lake does not know, seen at least once (Wikidata: 0 requests, 2255 answers from the cache)
+  resolved 80 into 79 records: 79 auto (fed to the lake), 0 review (fed once a human flips them); 106 unresolved; 67 skipped by the overrides
+  threshold 0.75; 128 overrides; era 1880–1892, names bound to 1892 (1880 for a name only a note uses)
+
+Auto: fed to the lake: 79
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.78  Q181707    person       1772–1837   Fourier (12)                                    Charles Fourier — French utopian socialist and philosopher (1772–1837)
+  0.70  Q9061      person       1818–1883   Marx (12)                                       Karl Marx — German-born philosopher (1818–1883)
+  0.56  Q82934     person       1760–1825   Saint Simon (12)                                Claude Henri de Rouvroy, comte de Saint-Simon — French early socialist theorist (1760-1825)
+  0.72  Q37388     person       1561–1626   Bacon (7)                                       Francis Bacon — English philosopher and statesman (1561–1626)
+  0.77  Q37621     person       1588–1679   Hobbes (7)                                      Thomas Hobbes — English philosopher (1588–1679)
+  0.80  Q46        place                    Europe (6)                                      Europe — terrestrial continent located in north-western Eurasia
+  0.85  Q90        place        300 BC–     Paris (6)                                       Paris — capital and most populous city in France
+  0.65  Q76583     person       1833–1921   Duehring (5) + Herrn Eugen Duehring             Eugen Dühring — German antisemitic philosopher and economist (1833-1921)
+  0.81  Q743108    place                    New Lanark (5)                                  New Lanark — village in South Lanarkshire, Scotland, UK
+  0.62  Q9312      person       1724–1804   Kant (4)                                        Immanuel Kant — German philosopher (1724-1804)
+  0.70  Q9353      person       1632–1704   Locke (4)                                       John Locke — English philosopher and physician (1632-1704)
+  0.57  Q37577     person       1509–1564   Calvin (3)                                      John Calvin — French Protestant reformer (1509–1564)
+  0.44  Q193974    null                     Chartists (3)                                   Chartism — British political movement
+  0.85  Q11010     organisation 1801–       Parliament (3)                                  Parliament of the United Kingdom — supreme legislative body of the United Kingdom
+  0.88  Q188307    organisation 1865–       Salvation Army (3)                              The Salvation Army — Evangelical Christian church and charitable organisation
+  0.58  Q8442      person       1815–1898   Bismarck (2)                                    Otto von Bismarck — German statesman and Chancellor (1815-1898)
+  0.83  Q101849    organisation 1519–       Calvinism (2)                                   Reformed Christianity — branch of Protestantism
+  0.58  Q1035      person       1809–1882   Darwin (2)                                      Charles Darwin — English naturalist and biologist (1809–1882)
+  0.70  Q44481     person       1749–1827   Laplace (2)                                     Pierre-Simon Laplace — French mathematician and astronomer (1749–1827)
+  0.66  Q7771      person       1773–1850   Louis Philippe (2)                              Louis-Philippe I — King of the French from 1830 to 1848 (1773-1850)
+  0.61  Q9554      person       1483–1546   Luther (2)                                      Martin Luther — German priest and theologian (1483–1546)
+  0.56  Q935       person       1642–1727   Newton (2)                                      Isaac Newton — English mathematician and physicist (1642–1727)
+  0.82  Q23540     organisation 1517–       Protestant (2)                                  Protestantism — branch of Christianity that emerged following the Protestant Reformation of the 16
+  0.66  Q1619120   polity       1832–       Reform Act (2)                                  Representation of the People Act 1832 — UK law reforming the electoral system of England and Wales
+  0.58  Q6527      person       1712–1778   Rousseau (2)                                    Jean-Jacques Rousseau — Genevan philosopher, writer, and composer (1712-1778)
+  0.79  Q165580    organisation 1523–       Anabaptists (1)                                 Anabaptism — Christian denominational family
+  0.58  Q574598    organisation 1838–       Anti-Corn Law (1)                               Anti-Corn Law League — former political movement in Great Britain
+  0.48  Q294153    person       1732–1792   Arkwright (1)                                   Richard Arkwright — textile entrepreneur; developer of the spinning frame (known as the water fram
+  0.57  Q189714    person       1760–1797   Baboeuf (1)                                     François-Noël Babeuf — French political agitator and journalist (1760-1797)
+  0.79  Q64        polity       1244–       Berlin (1)                                      Berlin — federated state, capital and largest city of Germany
+  0.49  Q332470    person       1678–1751   Bolingbroke (1)                                 Henry St John, 1st Viscount Bolingbroke — English politician and Viscount (1678-1751)
+  0.66  Q22905     polity                   Bradford (1)                                    Bradford — city and largest settlement in the City of Bradford district, Yorkshire, England
+  0.76  Q312389    person       1784–1856   Buckland (1)                                    William Buckland — English clergyman, geologist and palaeontologist (1784-1856)
+  0.53  Q151403    person       1795–1881   Carlyle (1)                                     Thomas Carlyle — Scottish essayist, historian and philosopher (1795–1881)
+  0.47  Q455166    person       1743–1823   Cartwright (1)                                  Edmund Cartwright — British inventor
+  0.46  Q573040    person       1676–1729   Collins (1)                                     Anthony Collins — English philosopher (1676-1729)
+  0.73  Q16869     place        330–1922    Constantinople (1)                              Constantinople — capital of the Eastern Roman, Latin and Ottoman Empires, currently Istanbul, Turk
+  0.56  Q190126    work         1762–       Contrat Social (1)                              The Social Contract — essay by Jean-Jacques Rousseau
+  0.51  Q44279     person       1599–1658   Cromwell (1)                                    Oliver Cromwell — English military and political leader (1599–1658)
+  0.56  Q9191      person       1596–1650   Descartes (1)                                   René Descartes — French philosopher, mathematician, and scientist (1596–1650)
+  0.59  Q448       person       1713–1784   Diderot (1)                                     Denis Diderot — French Enlightenment philosopher writer and encyclopædist (1713–1784)
+  0.59  Q82006     person       1804–1881   Disraeli (1)                                    Benjamin Disraeli — British statesman (1804–1881)
+  0.50  Q71092     polity       1852–1870   Empire (1)                                      Second French Empire — government of France under Napoleon III, from 1852 to 1870
+  0.72  Q447       work         1751–       Encyclopedie (1)                                Encyclopédie — general encyclopedia published in Paris, France between 1751 and 1772
+  0.46  Q654942    person       1818–1886   Forster (1)                                     William Edward Forster — British politician (1818-1886)
+  0.80  Q1794      place        100–        Frankfurt (1)                                   Frankfurt — most populated city of Hesse, Germany
+  0.70  Q37134     person       1770–1840   Frederick William III (1)                       Frederick William III of Prussia — King of Prussia from 1797 to 1840
+  0.43  Q80330     war          1642–1651   Great Rebellion (1)                             English Civil War — series of armed conflicts and political machinations between Parliamentarians 
+  0.48  Q379902    person       1705–1757   Hartley (1)                                     David Hartley — British philosopher
+  0.59  Q675493    person       1457–1509   Henry VII (1)                                   Henry VII of England — King of England from 1485 to 1509
+  0.69  Q38370     person       1491–1547   Henry VIII (1)                                  Henry VIII of England — King of England from 1509 to 1547 (1491–1547)
+  0.43  Q170072    polity       1581–1795   Holland (1)                                     Dutch Republic — predecessor state of the Netherlands (1581–1795)
+  0.80  Q199955    war          1815–1815   Hundred Days (1)                                Hundred Days — 1815 conflict during the Napoleonic Wars and the hundred-day rule of Napoleon Bonap
+  0.54  Q1336786   work         1760–       Le Neveu de Rameau (1)                          Rameau's Nephew — novel by Denis Diderot
+  0.77  Q2079      place                    Leipzig (1)                                     Leipzig — largest city in Saxony, Germany
+  0.69  Q648       place                    Lille (1)                                       Lille — city and commune in Nord, Hauts-de-France, Northern France
+  0.61  Q1043      person       1707–1778   Linnaeus (1)                                    Carl Linnaeus — Swedish botanist, physician, and zoologist (1707–1778); developed the foundations 
+  0.75  Q2086683   person       1818–1906   Lord John Manners (1)                           John Manners, 7th Duke of Rutland — British statesman (1818–1906)
+  0.58  Q7721      person       1808–1873   Louis Bonaparte (1)                             Napoleon III — President of the Second French Republic, Emperor of the Second French Empire and la
+  0.56  Q75809     organisation 1517–       Lutheran (1)                                    Lutheranism — form of Protestantism commonly associated with the teachings of Martin Luther
+  0.73  Q18125     polity       1301–       Manchester (1)                                  Manchester — city in Greater Manchester, England
+  0.70  Q348455    person       1790–1852   Mantell (1)                                     Gideon Mantell — British scientist and obstetrician (1790–1852)
+  0.65  Q45662     person       1773–1859   Metternich (1)                                  Klemens von Metternich — Austrian diplomat, foreign minister and Chancellor (1773–1859)
+  0.49  Q453218    person       1837–1899   Moody (1)                                       Dwight Lyman Moody — American evangelist (1837–1899)
+  0.74  Q289139    person       1717–1778   Morelly (1)                                     Étienne-Gabriel Morelly — French philosopher (1717–1778)
+  0.81  Q317152    person       1842–1911   Paul Lafargue (1)                               Paul Lafargue — writer, journalist, literary critic and revolutionary; also known for being Karl M
+  0.65  Q159636    person       1733–1804   Priestley (1)                                   Joseph Priestley — English chemist, theologian, educator, and political theorist (1733–1804)
+  0.62  Q5749      person       1809–1865   Proudhon (1)                                    Pierre-Joseph Proudhon — French politician, philosopher, anarchist and socialist (1809-1865)
+  0.75  Q9439      person       1819–1901   Queen Victoria (1)                              Victoria — Queen of the United Kingdom from 1837 to 1901 (1819–1901)
+  0.76  Q9592      organisation 1–          Roman Church (1)                                Catholic Church — largest Christian Church, made up of 24 autonomous Churches in communion with th
+  0.41  Q335112    person       1671–1713   Shaftesbury (1)                                 Anthony Ashley-Cooper, 3rd Earl of Shaftesbury — English politician and Earl (1671-1713)
+  0.66  Q18        place                    South America (1)                               South America — continent located mainly in the southwestern quadrant of the Earth
+  0.67  Q35802     person       1632–1677   Spinoza (1)                                     Benedictus de Spinoza — Dutch philosopher (1632–1677)
+  0.59  Q179840    organisation 1371–       Stuarts (1)                                     House of Stuart — British royal house of Scottish origin
+  0.80  Q127751    war          1455–1487   Wars of the Roses (1)                           Wars of the Roses — dynastic civil war in England from 1455 to 1487
+  0.63  Q48314     battle       1815–       Waterloo (1)                                    Battle of Waterloo — 1815 battle during the War of the Seventh Coalition
+  0.62  Q9041      person       1736–1819   Watt (1)                                        James Watt — British engineer (1736–1819)
+  0.62  Q215808    person       1808–1871   Weitling (1)                                    Wilhelm Weitling — German-American socialist (1808–1871)
+  0.76  Q27496     place                    Western Europe (1)                              Western Europe — western part of the European continent
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 32, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Marx": 'Q9061', // Karl Marx (in the shelf)
+  "Saint Simon": 'Q82934', // Claude Henri de Rouvroy, comte de Saint-Simon (in the shelf)
+  "Bacon": 'Q37388', // Francis Bacon (in the shelf)
+  "Duehring": 'Q76583', // Eugen Dühring (in the shelf)
+  "Herrn Eugen Duehring": 'Q76583', // Eugen Dühring (in the shelf)
+  "Locke": 'Q9353', // John Locke (in the shelf)
+  "Calvin": 'Q37577', // John Calvin (in the shelf)
+  "Bismarck": 'Q8442', // Otto von Bismarck (in the shelf)
+  "Darwin": 'Q1035', // Charles Darwin (in the shelf)
+  "Laplace": 'Q44481', // Pierre-Simon Laplace (in the shelf)
+  "Luther": 'Q9554', // Martin Luther (in the shelf)
+  "Newton": 'Q935', // Isaac Newton (in the shelf)
+  "Rousseau": 'Q6527', // Jean-Jacques Rousseau (in the shelf)
+  "Arkwright": 'Q294153', // Richard Arkwright (in the shelf)
+  "Bolingbroke": 'Q332470', // Henry St John, 1st Viscount Bolingbroke (in the shelf)
+  "Carlyle": 'Q151403', // Thomas Carlyle (in the shelf)
+  "Cartwright": 'Q455166', // Edmund Cartwright (in the shelf)
+  "Collins": 'Q573040', // Anthony Collins (in the shelf)
+  "Cromwell": 'Q44279', // Oliver Cromwell (in the shelf)
+  "Disraeli": 'Q82006', // Benjamin Disraeli (in the shelf)
+  "Empire": 'Q71092', // Second French Empire (in the shelf)
+  "Forster": 'Q654942', // William Edward Forster (in the shelf)
+  "Great Rebellion": 'Q80330', // English Civil War (in the shelf)
+  "Hartley": 'Q379902', // David Hartley (in the shelf)
+  "Holland": 'Q170072', // Dutch Republic (in the shelf)
+  "Linnaeus": 'Q1043', // Carl Linnaeus (in the shelf)
+  "Louis Bonaparte": 'Q7721', // Napoleon III (in the shelf)
+  "Moody": 'Q453218', // Dwight Lyman Moody (in the shelf)
+  "Priestley": 'Q159636', // Joseph Priestley (in the shelf)
+  "Shaftesbury": 'Q335112', // Anthony Ashley-Cooper, 3rd Earl of Shaftesbury (in the shelf)
+  "Watt": 'Q9041', // James Watt (in the shelf)
+  "Weitling": 'Q215808', // Wilhelm Weitling (in the shelf)
+
+Skipped by the overrides: 67
+  "English" (32) → Q80330 English Civil War: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "French" (27) → Q30971 French Polynesia: an adjective (20 December 2026)
+  "German" (19) → Q21200 Germanic languages: an adjective (20 December 2026)
+  "British" (17) → Q1973 British Columbia: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "America" (6) → Q18 South America: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "European" (5) → Q46 Europe: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "God" (4) → Q302 Jesus Christ: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Anyhow" (3) → Q124092265 Anyhow Stories: Moral and Otherwise: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Continent" (3) → Q46 Europe: a word, an adjective or a title, not the item the cast proposed (20 December 2026)
+  "Englishmen" (3) → Q106683343 Englishmen in the Alps: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Hegelian" (3) → Q142294151 Hegelianism and Personality: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Robert" (3) → Q155764 Robert Brown: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Baconian" (2) → Q37388 Francis Bacon: a word, an adjective or a title, not the item the cast proposed (20 December 2026)
+  "Charter" (2) → Q1067870 Charterhouse School: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Christian" (2) → Q23540 Protestantism: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Co" (2) → Q1261 Colorado: “Kerr & Co.” (20 December 2026)
+  "Engels" (2) → Q198748 Engels: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Greek" (2) → Q9129 Greek: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "American" (1) → Q11268 United States Congress: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Arabs" (1) → Q143487 Arab world: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Baptism" (1) → Q27976428 Baptism: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Belgian State" (1) → Q4382980 Belgian State: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Brother Jonathan" (1) → Q5902704 Horatio Hastings Weld: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Cabinet" (1) → Q134302744 Cabinet Minister Jørgen Herman Vogt: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Cabinet Minister" (1) → Q134302744 Cabinet Minister Jørgen Herman Vogt: a word, an adjective or a title, not the item the cast proposed (20 December 2026)
+  "Catholic" (1) → Q9592 Catholic Church: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Charles I" (1) → Q3044 Charlemagne: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Condemnation" (1) → Q3947496 Condemnation of St Lawrence by the Emperor Valerian: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Congress" (1) → Q11268 United States Congress: a word, an adjective or a title, not the item the cast proposed (20 December 2026)
+  "Coward" (1) → Q2404914 Coward: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Curiously" (1) → Q135409601 Curiously Wrought Red Sandstone Arches, Fort Agra, India: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Danish" (1) → Q756617 Kingdom of Denmark: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Die Heilige Familie" (1) → Q111640314 Q111640314: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Ding" (1) → Q225909 Dingolfing: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Dutch" (1) → Q170072 Dutch Republic: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Essay" (1) → Q35760 essay: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Formerly" (1) → Q3797799 Rockox Triptych: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Franz" (1) → Q905 Franz Kafka: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Fridays" (1) → Q1314431 Fritheswith: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Germanic" (1) → Q21200 Germanic languages: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Im Anfang" (1) → Q19598463 Q19598463: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Je" (1) → Q1218 Jerusalem: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Kerr" (1) → Q472232 Robert Kerr: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Lancashire" (1) → Q18125 Manchester: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Latin" (1) → Q19814 Romance langages: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Londres" (1) → Q84 London: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Lyons" (1) → Q2549934 Lyons: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Mably" (1) → Q599440 Mably: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Mecanique" (1) → Q25100963 Mécanique analytique: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Napoleonic" (1) → Q78994 Napoleonic Wars: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Nous" (1) → Q1017104 Nousiainen: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Polish" (1) → Q172107 Polish–Lithuanian Commonwealth: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Professor" (1) → Q283111 Professor Moriarty: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Prometheus" (1) → Q2112787 Prometheus: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Prussian" (1) → Q706042 Prussian Army: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Roman" (1) → Q202458 Roman: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Russian" (1) → Q34266 Russian Empire: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Severance" (1) → Q2286520 Severance: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Sickingen" (1) → Q22950 Landstuhl: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Socialists" (1) → Q104212343 Socialists: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "South Germany" (1) → Q46519 Southern Germany: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Spartan" (1) → Q270222 Michigan State University: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Stock Exchange" (1) → Q1371109 Palácio da Bolsa: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Trust" (1) → Q188307 The Salvation Army: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Volk" (1) → Q21611871 Richard Volk: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Vulcan" (1) → Q837964 Vulcan: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+  "Zuerich" (1) → Q72 Zurich: a word, an adjective, a people, part of a phrase or title, or a namesake the cast proposed; left untagged (20 December 2026)
+
+Unresolved: 106
+  "Germans" (5): no candidate fits: Q2429732 Germansweek (undated and little known (11 sitelinks): a namesake); Q779169 Germans Abroad (undated and little known (3 sitelinks): a namesake); Q265891 Germansen River (undated and little known (5 sitelinks): a namesake)
+        c00-p03: … long-winded, business. As is well known, we [Germans] are of a terribly ponderous Gruendlichkeit, …
+  "Whilst" (5): no candidate fits: Q130219477 Whilst the Night Rejoices Profound and Still (dated 2012, after 1892)
+        c01-p23: [Whilst] in France the hurricane of the Revolution sw…
+  "Reign of Terror" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p10: …trat Social had found its realization in the [Reign of Terror], from which the bourgeoisie, who had lost co…
+  "State-ownership" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-n29: …elf. But of late, since Bismarck went in for [State-ownership] of industrial establishments, a kind of spur…
+  "Communist" (3): no candidate fits: Q148 People's Republic of China (first dated 1949, after 1892); Q16957 East Germany (first dated 1949, after 1892); Q17427 Chinese Communist Party (first dated 1921, after 1892)
+        c01-p30: …sed the relief of the distress in Ireland by [Communist] colonies, and drew up complete estimates of …
+  "Utopians" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p06: … the new teaching. Then came the three great [Utopians]; Saint Simon, to whom the middle-class movem…
+  "April" (2): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1892); Q2858967 April (first dated 1996, after 1892)
+        c00-p45: …irst the defeat of the Chartists on the 10th [April], 1848, then the crushing of the Paris workin…
+  "Chartist" (2): no candidate fits: Q76545633 Chartist outbreak in Llanidloes (undated and little known (0 sitelinks): a namesake)
+        c00-p49: …ppeared on the stage. The reaction after the [Chartist] movement and the Continental revolutions, as…
+  "Directorate" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p10: … taken refuge first in the corruption of the [Directorate], and, finally, under the wing of the Napoleo…
+  "February" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p45: Then came the Continental revolutions of [February] and March, 1848, in which the working people…
+  "Greeks" (2): no candidate fits: Q141446915 Greeks (undated and little known (1 sitelinks): a namesake)
+        c00-p29: …al system, opposed as much to the schismatic [Greeks] as to the Mohammedian countries. It surround…
+  "L6" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p26: …ed upon a single plan, and with a capital of [L6],000,000.
+  "Modern Industry" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p12: …in England, was still unknown in France. But [Modern Industry] develops, on the one hand, the conflicts whi…
+  "Repeal of the Corn Laws" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p43: …d and powerful place in Parliament. Then the [Repeal of the Corn Laws], which settled, once for all, the supremacy …
+  "Ruler" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p22: …absolutely no room for either a Creator or a [Ruler]; and to talk of a Supreme Being shut out fro…
+  "Socialisme" (2): no candidate fits: Q1631419 Socialisme ou Barbarie (first dated 1949, after 1892); Q3487406 Socialisme International (undated and little known (2 sitelinks): a namesake); Q104419390 Socialisme et Entreprise (first dated 1973, after 1892)
+        c00-p05: …ted and published in 1880, under the title: “[Socialisme] utopique et Socialisme scientifique.” From t…
+  "Supreme Being" (2): no candidate fits: Q127790188 Ainz Ooal Gown (undated and little known (0 sitelinks): a namesake)
+        c00-p22: …ining or of disproving the existence of some [Supreme Being] beyond the known universe. Now, this might h…
+  "Trade Unions" (2): no candidate fits: Q17027246 trade unions in the Netherlands (undated and little known (5 sitelinks): a namesake); Q139772424 Trade Unions and Politics (undated and little known (0 sitelinks): a namesake); Q139773553 Trade Unions and the Coming of Democracy in Africa (undated and little known (0 sitelinks): a namesake)
+        c00-p53: …such as the exclusion, from ever so many old [Trade Unions], of all applicants who have not gone through…
+  "Utopian" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p06: … in the sixteenth and seventeenth centuries, [Utopian] pictures of ideal social conditions; in the …
+  "Accordingly" (1): no candidate fits: Q126120997 Accordingly (first dated 2012, after 1892)
+        c00-p39: …or its anti-bourgeois political connections. [Accordingly], in opposition to the materialism and deism …
+  "Advantages" (1): no candidate fits: Q77177432 Advantages of the older man (undated and little known (0 sitelinks): a namesake)
+        c03-p18: …e same time gave it an unheard-of virulence. [Advantages] in natural or artificial conditions of produ…
+  "Appendix" (1): no candidate fits: Q620858 Appendix Vergiliana (undated and little known (18 sitelinks): a namesake)
+        c03-n16: [5] See [Appendix].
+  "Banished" (1): no candidate fits: Q139487989 Banished (undated and little known (0 sitelinks): a namesake); Q139894496 Banished (undated and little known (0 sitelinks): a namesake)
+        c01-p31: …equences, and what he had foreseen happened. [Banished] from official society, with a conspiracy of …
+  "Berlin University" (1): no candidate fits: Q1204337 Q1204337 (first dated 2008, after 1892); Q18286375 Q18286375 (first dated 2000, after 1892)
+        c00-p01: …About 1875, Dr. E. Duehring, privatdocent at [Berlin University], suddenly and rather clamorously announced h…
+  "Bimetallism" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p03: …ject, from the concepts of time and space to [Bimetallism]; from the eternity of matter and motion to t…
+  "Bismarckian" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-n29: …do declares all State-ownership, even of the [Bismarckian] sort, to be socialistic. Certainly, if the t…
+  "Boehme" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-n12: …on of some kind; at the same time the mystic [Boehme] puts into the German word something of the m…
+  "Brights" (1): no candidate fits: Q181586 Bingu wa Mutharika (first dated 1934, after 1892); Q4967781 Brightsand River (undated and little known (5 sitelinks): a namesake); Q126724339 Brights (first dated 2010, after 1892)
+        c00-p47: …he men who had carried the day, the Cobdens, [Brights], Forsters, etc., should remain excluded from…
+  "Cartesianism" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p40: …ialistic school of philosophers, a branch of [Cartesianism]. In France, too, it remained at first an exc…
+  "Chauvinism" (1): no candidate fits: Q139734045 Chauvinism, Polish Style (undated and little known (0 sitelinks): a namesake); Q67189634 Chauvinismo e extrema direita: crítica aos herdeiros do sigma (dated 2015, after 1880)
+        c00-n48: …in business matters, the conceit of national [Chauvinism] is but a sorry adviser. Up to quite recently…
+  "Cobdens" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p47: …e, that the men who had carried the day, the [Cobdens], Brights, Forsters, etc., should remain excl…
+  "Code Civil" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p40: …st vestiges of feudalism, and created in the [Code Civil] a masterly adaptation of the old Roman law—t…
+  "Communists" (1): no candidate fits: Q4229942 Communists of Russia (first dated 2012, after 1880); Q19833223 Communists of Catalonia (first dated 2014, after 1880); Q4229941 Communists of Petersburg and the Leningrad Oblast (first dated 2003, after 1880)
+        c01-n27: …orial addressed to all the “red Republicans, [Communists] and Socialists of Europe,” and sent to the p…
+  "Condition of the Working-Class" (1): Wikidata has no item of that name
+        c03-n21: [6] “The [Condition of the Working-Class] in England” (Sonnenschein & Co.), p. 84.
+  "Continentals" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p07: …ble portion of the British public. But if we [Continentals] had taken the slightest notice of the prejud…
+  "Contrat Social of Rousseau" (1): Wikidata has no item of that name
+        c01-p04: … man; and that the government of reason, the [Contrat Social of Rousseau], came into being, and only could come into b…
+  "Critical History of Political Economy" (1): Wikidata has no item of that name
+        c00-p03: …cal Economy and Socialism”; and, finally, a “[Critical History of Political Economy]”—three big volumes in octavo, heavy extrinsi…
+  "Darwinian" (1): no candidate fits: Q5226064 Darwinian Pool Room (dated 1950, after 1892)
+        c03-p18: …falls is remorselessly cast aside. It is the [Darwinian] struggle of the individual for existence tra…
+  "December" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p45: …e victory of Louis Bonaparte over Paris, 2nd [December], 1851. For a time, at least, the bugbear of …
+  "Declaration" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p40: …d Terrorists, and furnished the text for the [Declaration] of the Rights of Man. The great French Revol…
+  "Discours" (1): no candidate fits: Q15054354 Discourse (first dated 2013, after 1892); Q331009 Discourse on colonialism (dated 1950, after 1892)
+        c02-p01: …erot’s “Le Neveu de Rameau,” and Rousseau’s “[Discours] sur l’origine et les fondements de l’inegali…
+  "Divine Principle" (1): no candidate fits: Q12609286 Divine Principle (undated and little known (10 sitelinks): a namesake)
+        c01-n03: …as if now had come the reconciliation of the [Divine Principle] with the world.” [Hegel: “Philosophy of Hist…
+  "Dodwall" (1): Wikidata has no item of that name
+        c00-p17: …prejudices of Baconian materialism; Collins, [Dodwall], Coward, Hartley, Priestley similarly shatte…
+  "Duns" (1): Wikidata has no item of that name
+        c00-p09: …reat Britain. Already the British schoolman, [Duns] Scotus, asked, ‘whether it was impossible fo…
+  "East End of London" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p53: …f their torpor the unskilled laborers of the [East End of London], and we all know what a splendid impulse the…
+  "Eisenachers" (1): Wikidata has no item of that name
+        c00-p02: …o sections of the Socialist party in Germany—[Eisenachers] and Lassallians—had just effected their fusi…
+  "English Chartists" (1): Wikidata has no item of that name
+        c02-p15: …national working-class movement, that of the [English Chartists], reached its height. The class struggle betw…
+  "English Royalists" (1): Wikidata has no item of that name
+        c00-p40: …evolution broke out, the doctrine hatched by [English Royalists] gave a theoretical flag to French Republican…
+  "English Socialists" (1): Wikidata has no item of that name
+        c01-p32: … of them. Until very recently all French and [English Socialists] did homage to it. The earlier German Communi…
+  "Englishman" (1): no candidate fits: Q5378706 Englishman River (undated and little known (7 sitelinks): a namesake); Q5378707 Englishman River (undated and little known (3 sitelinks): a namesake); Q28736310 Englishman (undated and little known (0 sitelinks): a namesake)
+        c00-n48: …anufacturer considered it derogatory from an [Englishman] to speak any language but his own, and felt …
+  "Forsters" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p47: …o had carried the day, the Cobdens, Brights, [Forsters], etc., should remain excluded from a share i…
+  "Fortunately" (1): no candidate fits: Q17635420 Fortunately, the Milk (dated 2013, after 1892)
+        c00-p37: …eriod, “the first bourgeois of the kingdom.” [Fortunately] for England, the old feudal barons had kille…
+  "France the Revolution" (1): Wikidata has no item of that name
+        c00-p40: …servation of the feudal forms of the law. In [France the Revolution] constituted a complete breach with the tradi…
+  "French Chamber of Deputies" (1): Wikidata has no item of that name
+        c00-p05: …Lafargue, now representative of Lille in the [French Chamber of Deputies], I arranged three chapters of this book as a…
+  "French Republicans" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p40: …English Royalists gave a theoretical flag to [French Republicans] and Terrorists, and furnished the text for t…
+  "Frenchman" (1): no candidate fits: Q21890950 Frenchman (undated and little known (1 sitelinks): a namesake); Q3087497 Frenchman Bay (undated and little known (5 sitelinks): a namesake); Q77503469 Frenchman (undated and little known (0 sitelinks): a namesake)
+        c00-p40: …res et vous prononcez Constantinople, said a [Frenchman]—that same English law is the only one which …
+  "Frenchmen" (1): no candidate fits: Q122551250 Frenchmens Estates (undated and little known (0 sitelinks): a namesake)
+        c00-p19: …pite of all battles on land and sea won over [Frenchmen] by Germans and Englishmen, a pre-eminently F…
+  "German Industrial Congress" (1): Wikidata has no item of that name
+        c03-n40: …e crisis of 1873–78, was given at the second [German Industrial Congress] (Berlin, February 21, 1878) as L22,750,000.
+  "Giffen" (1): no candidate fits: Q21513985 Malcolm Hutchison Giffen (first dated 1902, after 1880)
+        c03-n40: … under capitalist pressure. According to Mr. [Giffen], the total wealth of Great Britain and Irela…
+  "Glorious Revolution" (1): no candidate fits: Q5571539 Glorious Revolution in Scotland (undated and little known (2 sitelinks): a namesake)
+        c00-p36: …y event entitled by Liberal historians, “the [Glorious Revolution].”
+  "God-fearing English" (1): Wikidata has no item of that name
+        c00-p42: …came the creed of the French Revolution, the [God-fearing English] bourgeois held all the faster to his religio…
+  "Greeks of the Alexandrian" (1): Wikidata has no item of that name
+        c02-p03: …ces were, therefore, first worked out by the [Greeks of the Alexandrian] period, and later on, in the Middle Ages, by…
+  "Gruendlichkeit" (1): Wikidata has no item of that name
+        c00-p03: …nown, we Germans are of a terribly ponderous [Gruendlichkeit], radical profundity or profound radicality, …
+  "Human Understanding" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p16: …ation. It was Locke who, in his Essay on the [Human Understanding], supplied this proof.
+  "Induction" (1): no candidate fits: Q91332353 Induction (dated 2007, after 1892)
+        c00-p11: …enses to a rational method of investigation. [Induction], analysis, comparison, observation, experime…
+  "Italian" (1): no candidate fits: Q38 Italy (first dated 1946, after 1892); Q214195 Italian National Institute of Statistics (first dated 1926, after 1892)
+        c00-p05: …t out the pamphlet in the original language. [Italian], Russian, Danish, Dutch, and Roumanian trans…
+  "Jacob Boehme" (1): Wikidata has no item of that name
+        c00-p11: …rit, a tension—or a ‘qual,’ to use a term of [Jacob Boehme]’s[1]—of matter.
+  "January" (1): no candidate fits: Q223786 January Jones (first dated 1978, after 1892); Q117454349 January (undated and little known (0 sitelinks): a namesake)
+        c01-p11: …groundwork of his theory dated from 1799; on [January] 1, 1800, Robert Owen undertook the direction…
+  "June" (1): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c00-p45: …g of the Paris working-men’s insurrection in [June] of the same year, then the disasters of 1849…
+  "Katheder-Socialist" (1): Wikidata has no item of that name
+        c00-p49: …mself, consoled our German economists of the [Katheder-Socialist] school for the incurable communistic and rev…
+  "Katheder-Socialists" (1): Wikidata has no item of that name
+        c00-p53: …has sorrowfully had to report to his brother [Katheder-Socialists]. It moves, like all things in England, with …
+  "L2" (1): no candidate fits: Q217374 Ligue 2 (first dated 1933, after 1880)
+        c03-n40: …eland amounted, in round numbers, in 1814 to [L2],200,000,000. 1865 to L6,100,000,000. 1875 to…
+  "L22" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-n40: …rial Congress (Berlin, February 21, 1878) as [L22],750,000.
+  "L300" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p28: …pital they had laid out, in addition to over [L300],000 clear profit. And that which held for Ne…
+  "L8" (1): no candidate fits: Q6665628 Sirius (undated and little known (8 sitelinks): a namesake)
+        c03-n40: …200,000,000. 1865 to L6,100,000,000. 1875 to [L8],500,000,000. As an instance of the squanderi…
+  "Lassallians" (1): Wikidata has no item of that name
+        c00-p02: …e Socialist party in Germany—Eisenachers and [Lassallians]—had just effected their fusion, and thus obt…
+  "Levellers" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p05: …uenzer; in the great English revolution, the [Levellers]; in the great French revolution, Baboeuf.
+  "Mohammedian" (1): Wikidata has no item of that name
+        c00-p29: …d as much to the schismatic Greeks as to the [Mohammedian] countries. It surrounded feudal institutions…
+  "Nature of the French" (1): Wikidata has no item of that name
+        c02-p17: …aterialistic conception as the conception of [Nature of the French] materialists was with dialectics and modern …
+  "Neo-Kantian" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p24: But then come the [Neo-Kantian] agnostics and say: We may correctly perceive…
+  "Nominalism" (1): no candidate fits: Q125849414 Nominalismo, idealismo y realismo (undated and little known (0 sitelinks): a namesake)
+        c00-p10: … materialism. Moreover, he was a nominalist. [Nominalism], the first form of materialism, is chiefly f…
+  "North-east Germany" (1): Wikidata has no item of that name
+        c00-p33: …ute monarchy. No sooner were the peasants of [North-east Germany] converted to Lutheranism than they were from…
+  "Old English" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p21: …r articles of daily use, but are undoubtedly [Old English], and that their British originators two hund…
+  "Owenite Socialists" (1): Wikidata has no item of that name
+        c00-p20: …n called, the working people, especially the [Owenite Socialists].
+  "Philistines" (1): no candidate fits: Q141667806 Philistines (first dated 1904, after 1892)
+        c01-p14: …heir phantastic covering, and to which these [Philistines] are blind.
+  "Professor Brentano" (1): Wikidata has no item of that name
+        c00-p53: …the English working-class is moving, as even [Professor Brentano] has sorrowfully had to report to his brother…
+  "Roumanian" (1): Wikidata has no item of that name
+        c00-p05: …nguage. Italian, Russian, Danish, Dutch, and [Roumanian] translations, based upon the German text, ha…
+  "Royal Maritime Company" (1): Wikidata has no item of that name
+        c03-n29: …consciously or unconsciously. Otherwise, the [Royal Maritime Company], the Royal porcelain manufacture, and even t…
+  "Sankey" (1): no candidate fits: Q125437504 Sankey (undated and little known (0 sitelinks): a namesake); Q125621578 Sankey (undated and little known (0 sitelinks): a namesake); Q114335863 Sankey V Williams (undated and little known (0 sitelinks): a namesake)
+        c00-p45: … imported from America revivalism, Moody and [Sankey], and the like; and, finally, he accepted the…
+  "School Boards" (1): no candidate fits: Q7432327 School boards in England and Wales (undated and little known (1 sitelinks): a namesake); Q100163805 School Boards (Scotland) Act 1988 (undated and little known (0 sitelinks): a namesake); Q117807175 School Boards Act 1885 (undated and little known (0 sitelinks): a namesake)
+        c00-p50: …ligion. Hence the parsons’ majorities on the [School Boards], hence the increasing self-taxation of the b…
+  "Socialists of Europe" (1): Wikidata has no item of that name
+        c01-n27: … to all the “red Republicans, Communists and [Socialists of Europe],” and sent to the provisional government of …
+  "Sonnenschein" (1): no candidate fits: Q33057214 Sonnenschein (dated 1928, after 1880)
+        c03-n21: … Condition of the Working-Class in England” ([Sonnenschein] & Co.), p. 84.
+  "Spanish" (1): no candidate fits: Q10859 Spanish Civil War (first dated 1936, after 1892); Q478249 Spanish River (undated and little known (10 sitelinks): a namesake); Q41705771 Spanish Biographical Dictionary (dated 2011, after 1892)
+        c00-p05: …fique.” From this French text a Polish and a [Spanish] edition were prepared. In 1883, our German f…
+  "State-property" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p28: …ction.[7] This necessity for conversion into [State-property] is felt first in the great institutions for …
+  "Statutes" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p50: …e better part of the People’s Charter in the [Statutes] of the United Kingdom. Now, if ever, the peo…
+  "Sundays" (1): no candidate fits: Q3357257 Sundays River (undated and little known (15 sitelinks): a namesake); Q124329480 Sundays (dated 2023, after 1892)
+        c00-p51: …out long Protestant sermons in their pews on [Sundays]. They had come to grief with materialism. “D…
+  "System of Philosophy" (1): Wikidata has no item of that name
+        c00-p03: …national mark. Nothing less than a complete “[System of Philosophy],” mental, moral, natural, and historical; a …
+  "System of Political Economy" (1): Wikidata has no item of that name
+        c00-p03: … moral, natural, and historical; a complete “[System of Political Economy] and Socialism”; and, finally, a “Critical Hi…
+  "Terrorists" (1): no candidate fits: Q113019233 Terrorists (undated and little known (0 sitelinks): a namesake); Q139778536 Terrorists and Social Democrats (undated and little known (0 sitelinks): a namesake)
+        c00-p40: …a theoretical flag to French Republicans and [Terrorists], and furnished the text for the Declaration …
+  "Theism" (1): no candidate fits: Q123771769 Theism and Humanism (undated and little known (2 sitelinks): a namesake); Q11897366 Theism, Atheism and Big Bang Cosmology (dated 1993, after 1892)
+        c00-p17: …. At all events, for practical materialists, [Theism] is but an easy-going way of getting rid of r…
+  "Thenceforward" (1): Wikidata has no item of that name
+        c03-p03: …of all the rest of the capitalist blessings. [Thenceforward] the capitalist mode of production could deve…
+  "Thomas Muenzer" (1): Wikidata has no item of that name
+        c01-p05: …n and the peasants’ war, the Anabaptists and [Thomas Muenzer]; in the great English revolution, the Levell…
+  "Umwaelzung" (1): Wikidata has no item of that name
+        c00-p04: … later on as a book: “Herrn Eugen Duehring’s [Umwaelzung] der Wissenschaft” (Mr. E. Duehring’s “Revolu…
+  "Unfortunately" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p51: … last means to save society from utter ruin. [Unfortunately] for themselves, they did not find this out u…
+  "Vorwaerts" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p04: …shed in a series of articles in the Leipzig “[Vorwaerts],” the chief organ of the Socialist party, an…
+  "Wissenschaft" (1): no candidate fits: Q112258095 Wissenschaft (undated and little known (0 sitelinks): a namesake); Q680090 Leibniz Association (first dated 1990, after 1892); Q475602 WZB Berlin Social Science Center (first dated 1969, after 1892)
+        c00-p04: …book: “Herrn Eugen Duehring’s Umwaelzung der [Wissenschaft]” (Mr. E. Duehring’s “Revolution in Science”)…

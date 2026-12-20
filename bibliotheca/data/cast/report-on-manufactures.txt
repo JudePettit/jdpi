@@ -1,0 +1,193 @@
+Report on Manufactures: the cast — 105 names the lake does not know, seen at least once (Wikidata: 0 requests, 706 answers from the cache)
+  resolved 28 into 25 records: 25 auto (fed to the lake), 0 review (fed once a human flips them); 69 unresolved; 8 skipped by the overrides
+  threshold 0.75; 20 overrides; era 1790–1791, names bound to 1791 (1791 for a name only a note uses)
+
+Auto: fed to the lake: 25
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.92  Q46        place                    Europe (22)                                     Europe — terrestrial continent located in north-western Eurasia
+  0.62  Q30        polity       1776–       Union (15)                                      United States — country located primarily in North America
+  0.86  Q1370      polity       1788–       Virginia (4)                                    Virginia — state of the United States of America
+  0.86  Q779       polity       1788–       Connecticut (3) + State of Connecticut          Connecticut — state of the United States of America
+  0.84  Q11268     organisation 1789–       Congress (2)                                    United States Congress — bicameral legislature of the United States
+  0.55  Q11698     work         1787–       Constitution (2)                                United States Constitution — supreme law of the United States of America since March 4th, 1789
+  0.89  Q84        place        47–         London (2)                                      London — capital and largest city of England and the United Kingdom
+  0.83  Q771       polity       1788–       Massachusetts (2) + State of Massachusetts      Massachusetts — state of the United States of America
+  0.78  Q18383     polity       1636–       Providence (2)                                  Providence — capital city of the U.S. state of Rhode Island and seat of Providence County
+  0.75  Q669037    place                    West India (2) + West Indies                    West Indies — island region in the Caribbean
+  0.80  Q178903    person       1757–1804   Alexander Hamilton (1)                          Alexander Hamilton — American Founding Father and statesman (1755/1757–1804)
+  0.73  Q54138     place        1626–       Beverly (1)                                     Beverly — city in Massachusetts, USA
+  0.81  Q100       polity       1630–       Boston (1)                                      Boston — capital city of the U.S. state of Massachusetts and seat of Suffolk County
+  0.84  Q44401     place        1664–       Cayenne (1)                                     Cayenne — commune and capital city of French Guiana
+  0.75  Q1185346   place        1745–1815   Demarara (1)                                    Demerara — historic region of the Guianas
+  0.65  Q33486     polity                   Hartford (1)                                    Hartford — capital city of the U.S. state of Connecticut, located in Hartford County and the Capit
+  0.76  Q25277     place                    Hispaniola (1)                                  Hispaniola — island in the Caribbean
+  0.54  Q11701     null         1789–       House of Representatives (1)                    United States House of Representatives — lower house of the United States Congress
+  0.65  Q376786    place        1633–       Ipswich (1)                                     Ipswich — town in Essex County, Massachusetts, United States
+  0.73  Q18125     polity       1301–       Manchester (1)                                  Manchester — city in Greater Manchester, England
+  0.75  Q174807    place                    Old World (1)                                   Old World — collectively Africa, Asia and Europe
+  0.64  Q2739604   organisation 1707–1800   Parliament (1)                                  Parliament of Great Britain — United English and Scottish parliament 1707–1800
+  0.76  Q43421     place        1607–       Richmond (1)                                    Richmond — independent city in and capital of the U.S. state of Virginia
+  0.82  Q1387      polity       1790–       State of Rhode Island (1)                       Rhode Island — state of the United States of America
+  0.44  Q7646305   null         1667–1954   Surinam (1)                                     Surinam — Dutch plantation colony in the Guianas
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 7, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Union": 'Q30', // United States (in the shelf)
+  "Congress": 'Q11268', // United States Congress (in the shelf)
+  "Constitution": 'Q11698', // United States Constitution (in the shelf)
+  "West India": 'Q669037', // West Indies (in the shelf)
+  "House of Representatives": 'Q11701', // United States House of Representatives (in the shelf)
+  "Ipswich": 'Q376786', // Ipswich (in the shelf)
+  "Parliament": 'Q2739604', // Parliament of Great Britain (in the shelf)
+
+Skipped by the overrides: 8
+  "Kingdom" (3) → Q29 Spain: a word, an adjective, part of a phrase or title, or a namesake the cast proposed (the Pennsylvania Society for the Promotion of Manufactures and Useful Arts is not the Abolition Society); left untagged (20 December 2026)
+  "European" (2) → Q46 Europe: a word, an adjective, part of a phrase or title, or a namesake the cast proposed (the Pennsylvania Society for the Promotion of Manufactures and Useful Arts is not the Abolition Society); left untagged (20 December 2026)
+  "Middle" (2) → Q19186 Middlesex: a word, an adjective, part of a phrase or title, or a namesake the cast proposed (the Pennsylvania Society for the Promotion of Manufactures and Useful Arts is not the Abolition Society); left untagged (20 December 2026)
+  "Bar" (1) → Q244 Barbados: a word, an adjective, part of a phrase or title, or a namesake the cast proposed (the Pennsylvania Society for the Promotion of Manufactures and Useful Arts is not the Abolition Society); left untagged (20 December 2026)
+  "Colonies" (1) → Q130654 Dutch Empire: a word, an adjective, part of a phrase or title, or a namesake the cast proposed (the Pennsylvania Society for the Promotion of Manufactures and Useful Arts is not the Abolition Society); left untagged (20 December 2026)
+  "Pennsylvania Society" (1) → Q3374773 Pennsylvania Abolition Society: a word, an adjective, part of a phrase or title, or a namesake the cast proposed (the Pennsylvania Society for the Promotion of Manufactures and Useful Arts is not the Abolition Society); left untagged (20 December 2026)
+  "Secretary" (1) → Q178903 Alexander Hamilton: a word, an adjective, part of a phrase or title, or a namesake the cast proposed (the Pennsylvania Society for the Promotion of Manufactures and Useful Arts is not the Abolition Society); left untagged (20 December 2026)
+  "South" (1) → Q1456 South Carolina: a word, an adjective, part of a phrase or title, or a namesake the cast proposed (the Pennsylvania Society for the Promotion of Manufactures and Useful Arts is not the Abolition Society); left untagged (20 December 2026)
+
+Unresolved: 69
+  "National Government" (2): no candidate fits: Q2308761 National Government of the Republic of China (first dated 1925, after 1791); Q136767052 National Government (undated and little known (0 sitelinks): a namesake); Q7784906 National Government of 1935-1937 (first dated 1935, after 1791)
+        c01-p265: … that the competency of the authority of the [National Government] to the good which might be done is not witho…
+  "National Legislature" (2): no candidate fits: Q4902948 National Legislature (undated and little known (12 sitelinks): a namesake); Q715869 Legislative Yuan (first dated 1928, after 1791); Q5018721 National Legislature of South Sudan (first dated 2011, after 1791)
+        c01-p246: … no good foundation for such a question. The [National Legislature] has express authority “to lay and collect ta…
+  "Secondly" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p357: [Secondly]. As to increasing the impediments to an adva…
+  "Secretary of the Treasury" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p02: The [Secretary of the Treasury], in obedience to the order of the House of R…
+  "Specimens" (2): no candidate fits: Q133528709 Specimens (undated and little known (0 sitelinks): a namesake); Q55641803 Specimens (first dated 1989, after 1791); Q17020692 Specimens of Bushman Folklore (dated 1911, after 1791)
+        c01-p277: [Specimens] of a spirit similar to that which governed t…
+  "Whence" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p100: …o the most useful and profitable employment. [Whence] it is inferred that manufactures without the…
+  "Additional Employment of Classes of the Community Not Originally Engaged" (1): Wikidata has no item of that name
+        c01-p60: 3. As to the [Additional Employment of Classes of the Community Not Originally Engaged] in the Particular Business.
+  "AND HEMP" (1): Wikidata has no item of that name
+        c01-p351: FLAX [AND HEMP].
+  "Arbitrary" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p284: [Arbitrary] taxes, under which denomination are comprise…
+  "Be Placed" (1): Wikidata has no item of that name
+        c01-p56: …hich, Though Partly Anticipated, Requires to [Be Placed] in One or Two Additional Lights.
+  "Bricks" (1): no candidate fits: Q19889048 Bricks (first dated 2006, after 1791)
+        c01-p168: 5. [Bricks] and coarse tiles, and potters’ wares.
+  "Cables" (1): no candidate fits: Q24771666 CDK5 and ABL1 enzyme substrate 1/2 (undated and little known (0 sitelinks): a namesake)
+        c01-p167: 4. Of flax and hemp.—[Cables], sailcloth, cordage, twine, and pack thread.
+  "Cocoa" (1): no candidate fits: Q986168 Cocoa (first dated 1860, after 1791); Q117453128 CocoA (first dated 1988, after 1791)
+        c01-p422: [Cocoa], the raw material, now pays a duty of 1 cent…
+  "Contributing" (1): no candidate fits: Q110932587 Contributing to the Development of the Metadynamics Methodology for Studying Chemical Reactions (first dated 2019, after 1791); Q137999239 Contributing Factors for Improving Mathematics Teaching for Students with Intellectual Disabilities (first dated 2021, after 1791)
+        c01-p269: …ed, in many cases one of the most essential. [Contributing] to prevent frauds upon consumers at home and…
+  "Coppersmiths" (1): Wikidata has no item of that name
+        c01-p312: [Coppersmiths] and brass founders, particularly the former,…
+  "Discriminate Men" (1): Wikidata has no item of that name
+        c01-p68: … Diversity of Talents and Dispositions which [Discriminate Men] from Each Other.
+  "Diversity of Talents" (1): Wikidata has no item of that name
+        c01-p68: …. As to the Furnishing Greater Scope for the [Diversity of Talents] and Dispositions which Discriminate Men from…
+  "Drillings" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p361: …ty to 7½ per cent on the following articles: [Drillings], osnaburgs, ticklenburgs, dowlas, canvas, br…
+  "Duties Equivalent" (1): Wikidata has no item of that name
+        c01-p227: 2. Prohibitions of Rival Articles or [Duties Equivalent] to Prohibitions.
+  "Duties Which" (1): Wikidata has no item of that name
+        c01-p259: 7. Drawbacks of the [Duties Which] are Imposed on the Materials of Manufactures…
+  "Each Other" (1): no candidate fits: Q20441600 Each others eyes (first dated 1987, after 1791)
+        c01-p68: …and Dispositions which Discriminate Men from [Each Other].
+  "Encouragement of New Inventions" (1): Wikidata has no item of that name
+        c01-p264: 8. The [Encouragement of New Inventions] and Discoveries at Home and of the Introduct…
+  "Exemption of the Materials of Manufacture From Duty" (1): Wikidata has no item of that name
+        c01-p255: 6. The [Exemption of the Materials of Manufacture From Duty].
+  "Experiment" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p344: [Experiment] could, perhaps, alone decide with certainty …
+  "Exportation of the Materials of Manufacturers" (1): Wikidata has no item of that name
+        c01-p230: 3. Prohibitions of the [Exportation of the Materials of Manufacturers].
+  "Extension of the Use of Machinery" (1): Wikidata has no item of that name
+        c01-p56: 2. As to an [Extension of the Use of Machinery], a Point Which, Though Partly Anticipated, R…
+  "Facilitating of Pecuniary Remittances" (1): Wikidata has no item of that name
+        c01-p270: 10. The [Facilitating of Pecuniary Remittances] from Place to Place.
+  "Facilitating of the Transportation of Commodities" (1): Wikidata has no item of that name
+        c01-p272: 11. The [Facilitating of the Transportation of Commodities].
+  "Firearms" (1): no candidate fits: Q2144663 gun laws and policy (undated and little known (16 sitelinks): a namesake); Q5451691 Firearms (Amendment) Act 1988 (undated and little known (1 sitelinks): a namesake)
+        c01-p302: [Firearms] and other military weapons may, it is concei…
+  "Foreign Countries" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p64: 4. As to the Promoting Emigration from [Foreign Countries].
+  "FOSSIL COAL" (1): Wikidata has no item of that name
+        c01-p318: [FOSSIL COAL].
+  "Furnishing Greater Scope" (1): Wikidata has no item of that name
+        c01-p68: 5. As to the [Furnishing Greater Scope] for the Diversity of Talents and Disposition…
+  "Government of the Union" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p254: …United States, supplied and supported by the [Government of the Union], vast benefits might reasonably be expected.…
+  "Independently" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p81: [Independently], likewise, of the artificial impediments whi…
+  "Inspection of Manufactured Commodities" (1): Wikidata has no item of that name
+        c01-p268: 9. Judicious Regulations for the [Inspection of Manufactured Commodities].
+  "Introduction Into" (1): no candidate fits: Q59155182 Introduction into the History of Romanian Language and Literature (dated 1888, after 1791)
+        c01-p264: …nventions and Discoveries at Home and of the [Introduction Into] the United States of Such as May Have Been M…
+  "January" (1): no candidate fits: Q223786 January Jones (first dated 1978, after 1791); Q117454349 January (undated and little known (0 sitelinks): a namesake)
+        c01-p02: … House of Representatives of the 15th day of [January], 1790, has applied his attention, at as earl…
+  "Jealousies" (1): Wikidata has no item of that name
+        c01-p274: … collision of some supposed local interests. [Jealousies] in matters of this kind are as apt to exist …
+  "Lampblack" (1): no candidate fits: Q34687689 Lampblack Run (undated and little known (1 sitelinks): a namesake)
+        c01-p179: 16. [Lampblack], and other painters’ colors.
+  "Materials of Manufactures" (1): Wikidata has no item of that name
+        c01-p259: …backs of the Duties Which are Imposed on the [Materials of Manufactures].
+  "May Have Been Made" (1): Wikidata has no item of that name
+        c01-p264: …troduction Into the United States of Such as [May Have Been Made] in Other Countries, Particularly Those Which…
+  "More Ample" (1): Wikidata has no item of that name
+        c01-p71: 6. As to the Affording a [More Ample] and Various Field for Enterprise.
+  "More Certain" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p74: … Some Instances, a New and Securing in All a [More Certain] and Steady Demand for the Surplus Produce of…
+  "Other Countries" (1): no candidate fits: Q140581458 Other Countries (undated and little known (0 sitelinks): a namesake); Q125449943 Other Countries (first dated 1986, after 1791)
+        c01-p264: …ited States of Such as May Have Been Made in [Other Countries], Particularly Those Which Relate to Machiner…
+  "Particular Business" (1): Wikidata has no item of that name
+        c01-p60: … the Community Not Originally Engaged in the [Particular Business].
+  "Particularly Those Which Relate" (1): Wikidata has no item of that name
+        c01-p264: …ch as May Have Been Made in Other Countries, [Particularly Those Which Relate] to Machinery.
+  "Point Which" (1): Wikidata has no item of that name
+        c01-p56: …s to an Extension of the Use of Machinery, a [Point Which], Though Partly Anticipated, Requires to Be P…
+  "Promoting Emigration" (1): Wikidata has no item of that name
+        c01-p64: 4. As to the [Promoting Emigration] from Foreign Countries.
+  "Promotion of Manufactures" (1): Wikidata has no item of that name
+        c01-p446: …instance of the Pennsylvania Society for the [Promotion of Manufactures] and Useful Arts; but the funds of that assoc…
+  "Refined" (1): no candidate fits: Q636193 cheongju (undated and little known (11 sitelinks): a namesake); Q106158069 Refined Sugar Bounties Act 1824 (undated and little known (0 sitelinks): a namesake); Q116523824 Refined Republic (first dated 2021, after 1791)
+        c01-p172: 9. [Refined] sugars.
+  "REFINED SUGARS AND CHOCOLATE" (1): Wikidata has no item of that name
+        c01-p419: [REFINED SUGARS AND CHOCOLATE].
+  "Representations" (1): no candidate fits: Q139687286 Representations of India, 1740–1840 (undated and little known (0 sitelinks): a namesake); Q139687299 Representations of Indian Muslims in British Colonial Discourse (undated and little known (0 sitelinks): a namesake)
+        c01-p329: [Representations], however, have been made, importing the expe…
+  "Rival Articles" (1): Wikidata has no item of that name
+        c01-p227: 2. Prohibitions of [Rival Articles] or Duties Equivalent to Prohibitions.
+  "September" (1): no candidate fits: Q230066 Petra Marklund (first dated 1984, after 1791); Q150812 1939 Invasion of Poland (first dated 1939, after 1791)
+        c01-p298: …s in the course of a year ending the 30th of [September], 1790. A duty of 2 cents per pound would, it…
+  "Snuff" (1): no candidate fits: Q2999009 Snuff (dated 2011, after 1791); Q1649136 Snuff (dated 2008, after 1791)
+        c01-p177: 14. [Snuff], chewing and smoking tobacco.
+  "Some Instances" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p74: 7. As to the Creating, in [Some Instances], a New and Securing in All a More Certain an…
+  "Steady Demand" (1): Wikidata has no item of that name
+        c01-p74: …a New and Securing in All a More Certain and [Steady Demand] for the Surplus Produce of the Soil.
+  "Stockings" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p398: … toward the manufacture of what is produced. [Stockings], handkerchiefs, ribbons, and buttons are mad…
+  "Surplus Produce of the Soil" (1): Wikidata has no item of that name
+        c01-p74: …All a More Certain and Steady Demand for the [Surplus Produce of the Soil].
+  "Tanned" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p164: 1. Of skins.—[Tanned] and tawed leather, dressed skins, shoes, boo…
+  "Thirdly" (1): Wikidata has no item of that name
+        c01-p363: [Thirdly]. As to direct bounties or premiums upon the …
+  "Those Foreign Articles Which Are the Rivals of the Domestic Ones Intended To Be Encouraged" (1): Wikidata has no item of that name
+        c01-p225: 1. Protecting Duties or Duties on [Those Foreign Articles Which Are the Rivals of the Domestic Ones Intended To Be Encouraged].
+  "Though Partly Anticipated" (1): Wikidata has no item of that name
+        c01-p56: …sion of the Use of Machinery, a Point Which, [Though Partly Anticipated], Requires to Be Placed in One or Two Additio…
+  "Two Additional Lights" (1): Wikidata has no item of that name
+        c01-p56: …Anticipated, Requires to Be Placed in One or [Two Additional Lights].
+  "Useful Arts" (1): Wikidata has no item of that name
+        c01-p446: …ociety for the Promotion of Manufactures and [Useful Arts]; but the funds of that association have been…
+  "Various Field" (1): Wikidata has no item of that name
+        c01-p71: 6. As to the Affording a More Ample and [Various Field] for Enterprise.
+  "West India Islands" (1): no candidate fits: Q106237858 West India Islands Relief Act 1840 (undated and little known (0 sitelinks): a namesake)
+        c01-p194: …idea, it ought not to escape remark that the [West India Islands], the soils of which are the most fertile and…
+  "Whoever" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p111: …lastly, the attraction of foreign emigrants. [Whoever] inspects with a careful eye the composition …
+  "Writing" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p170: 7. [Writing] and printing paper, sheathing and wrapping p…

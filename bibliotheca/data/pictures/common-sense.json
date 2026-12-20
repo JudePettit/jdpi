@@ -1,0 +1,46 @@
+{
+ "slug": "common-sense",
+ "built": "2026-12-20",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "common-sense-title-page-1776",
+   "place": "front",
+   "file": "File:Commonsense.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Commonsense.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Commonsense.jpg/500px-Commonsense.jpg",
+   "width": 500,
+   "height": 784,
+   "title": "Commonsense",
+   "author": "Scanned by uploader, originally by Thomas Paine.",
+   "date": "Original work was during the year 1776.",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Thomas Paine",
+     "year": 1809,
+     "source": "https://www.wikidata.org/wiki/Q126462"
+    }
+   ],
+   "bytes": 83696,
+   "read": "2026-12-20",
+   "alt": "The title page of Common Sense as Robert Bell printed it at Philadelphia in 1776, “Common Sense; addressed to the Inhabitants of America”, with its four subjects and the lines from Thomson, and names written by hand in ink and pencil beside the title and the subjects",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.05
+    ],
+    "to": [
+     50,
+     60,
+     1.12
+    ],
+    "seconds": 24
+   }
+  }
+ ]
+}

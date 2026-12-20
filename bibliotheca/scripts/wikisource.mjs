@@ -30,6 +30,13 @@
 // index with "{n}" in it names pages that are images of their own ("Blisscopy-{n}.jpg": Page:Blisscopy-1.jpg …), and
 // a part's `section` keeps of a page only what stands between <section begin=…/> and <section end=…/> of that name
 // (where the page has it; a page without it is the section's whole). {{SigR|name|…}}, a signature, is its name.
+// A letter typed from its one sheet (the D1 articles' second batch, 20 December 2026: the Balfour Declaration) brought
+// three more: {{block right|…}} (the address and date set to the right) and {{blockquote|…}} (the declaration itself,
+// set in from the margin) are paragraphs of their own, their named arguments (width=…) dress; {{cursive|…}} is its text.
+// Marx's Free Trade (the same day) two: {{sp|…}}, letters spaced out, is its text, and {{...}}, the spaced ellipsis, ". . .".
+// The Junius Pamphlet (the same day): {{x-larger block|…}} and {{larger block|…}} are their text, and {{smaller block/s}} and
+// {{smaller block/e}}, a quotation set small over a page's turn, mark paragraphs; {{'}} is an apostrophe; and {{center block|…}},
+// three lines of the Marseillaise set in the middle of the page, is a paragraph of its own, like a blockquote.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
 const UA = { 'User-Agent': 'PRP-Bibliotheca/1.0 (https://jdpi.pages.dev; bibliotheca/scripts/wikisource.mjs)' };
@@ -74,8 +81,8 @@ function sectionOf(text, name) {
 }
 
 /** A template's text: what it shows, its size, place and case aside. */
-const LAST = new Set(['c', 'center', 'larger', 'x-larger', 'smaller', 'sc', 'sm', 'uc', 'fine block', 'smaller block', 'dent', 'hi', 'left margin', 'hanging indent', 'ditto bar']);
-const BREAK = new Set(['nop', 'dhr', 'separator', 'rule', 'plainlist/s', 'plainlist/e', 'div col', 'div col end', 'center block/e', 'block center/s', 'block center/e']);
+const LAST = new Set(['c', 'center', 'larger', 'x-larger', 'smaller', 'sc', 'sm', 'uc', 'fine block', 'smaller block', 'dent', 'hi', 'left margin', 'hanging indent', 'ditto bar', 'cursive', 'x-larger block', 'larger block']);
+const BREAK = new Set(['nop', 'dhr', 'separator', 'rule', 'plainlist/s', 'plainlist/e', 'div col', 'div col end', 'center block/e', 'block center/s', 'block center/e', 'smaller block/s', 'smaller block/e']);
 const GONE = new Set(['ts', 'nopt', 'brace table parameters']); // the dress of a table
 const HALVES = { '1/2': '½' };
 const HEAD = '\u0005', HEAD_END = '\u0006'; // round a centred block
@@ -103,6 +110,10 @@ function template(inner, { headings = null } = {}) {
   if (key === 'hwe' || key === 'hyphenated word end') return ''; // and not again on the second
   if (key === 'sic') return args[1] ?? ''; // (a bare {{sic}} only marks the word before it)
   if (key === 'sigr') return `\n\n${args[0]}\n\n`; // a signature: the name signed, a line of its own (its image is the page's dress)
+  if (key === 'sp') return args.join(''); // letters spaced out, and the unspaced rest (Marx's Free Trade: {{sp|Prefac|e.}})
+  if (key === "'") return "'"; // an apostrophe set apart from the italics that follow it (the Junius Pamphlet: {{'}}''Die Sedanfeier …'')
+  if (key === '...') return '. . .'; // the spaced ellipsis the template shows (the same, a quotation cut short)
+  if (key === 'block right' || key === 'blockquote' || key === 'center block') return `\n\n${args.filter(a => !/^\s*[a-z]+\s*=/.test(a)).join('|')}\n\n`;
   throw new Error(`Wikisource: the template {{${inner.slice(0, 60)}}} is not one this reader knows`);
 }
 export function plain(wikitext, opts = {}) {

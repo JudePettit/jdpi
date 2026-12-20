@@ -388,7 +388,9 @@ test('shelf: every book is public domain in the US and the UK by its dates, and 
       // (or, since 20 December 2026, `parts`: two sources, each a scan's pages or a run of page images "….jpg" by "{n}")
       && (!e.wikisource || ((e.wikisource.parts ? !e.wikisource.index && !e.wikisource.pages && e.wikisource.parts.length > 1
         && e.wikisource.parts.every(p => (/\.djvu$/.test(p.index) || /\{n\}\.jpg$/.test(p.index)) && /^\d+(-\d+)?$/.test(p.pages) && (p.section === undefined || /^[\w-]+$/.test(p.section)))
-        : /\.djvu$/.test(e.wikisource.index) && /^\d+(-\d+)?(,\d+(-\d+)?)*$/.test(e.wikisource.pages)) && /public domain.*CC BY-SA 4\.0/.test(e.wikisource.licence)))
+        // (or, since 20 December 2026, one image of one page, the Balfour Declaration's sheet: "….jpg", page 1; and a scan kept
+        // as a PDF, the Junius Pamphlet's of 1918, read page by page as a djvu is)
+        : (/\.(djvu|pdf)$/.test(e.wikisource.index) || (/\.jpg$/.test(e.wikisource.index) && e.wikisource.pages === '1')) && /^\d+(-\d+)?(,\d+(-\d+)?)*$/.test(e.wikisource.pages)) && /public domain.*CC BY-SA 4\.0/.test(e.wikisource.licence)))
       && (!e.scan || (/^[\w.-]+$/.test(e.scan.id) && reading && /^\d+-\d+(,\d+-\d+)*$/.test(e.scan.pages) && /public domain/.test(e.scan.licence)));
     // An official act (author.role "parties": the Treaty of Versailles, 17 December 2026) names its makers, the States,
     // not a person: it has no Wikidata person, and its terms are the act's own (rights.official, officialTerms), a reason each.
@@ -710,6 +712,17 @@ const STATED = {
   'gettysburg-and-second-inaugural': { n: [1, 2], notes: 0, verse: 0, words: [950, 980] },
   'socialism-utopian-and-scientific': { n: [0, 1, 2, 3], notes: 11, verse: 0, words: [24500, 24800] },
   'report-on-manufactures': { n: [1], notes: 0, verse: 0, words: [32500, 32800] },
+  // Step 8e, the D1 articles' second batch (20 December 2026): Mackinder's paper (1) and the printed discussion (2), the
+  // paper's three notes and the title's.
+  'geographical-pivot-of-history': { n: [1, 2], notes: 4, verse: 0, words: [10950, 11200] },
+  // The Balfour Declaration: the letter, one chapter.
+  'balfour-declaration': { n: [1], notes: 0, verse: 0, words: [125, 135] },
+  // Marx's Free Trade: Engels's preface (0, its three notes) and the speech (1).
+  'free-trade': { n: [0, 1], notes: 3, verse: 0, words: [11850, 12150] },
+  // Zola's letter to President Faure: one chapter.
+  'j-accuse': { n: [1], notes: 0, verse: 0, words: [4700, 4850] },
+  // Luxemburg's Junius Pamphlet (20 December 2026): the eight chapters of the anonymous New York translation of 1918.
+  'junius-pamphlet': { n: [1, 2, 3, 4, 5, 6, 7, 8], notes: 0, verse: 0, words: [39000, 39900] },
   // The Papers shelf (18 December 2026): the abstract (0), the sections in order and the references last.
   'in-defence-of-new-wars': { n: range(0, 8), notes: 3, verse: 0, words: [9450, 9650] },
   'regimes-of-the-world': { n: range(0, 10), notes: 17, verse: 4, words: [10300, 10550] },
@@ -915,7 +928,8 @@ test('form: a book file stores each entity once and a term as its place and key;
   // and the third batch's of 20 December 2026: Cherp, Vinichenko, Jewell, Brutschin and Sovacool; Edler, Blind, Kroll and Schubert;
   // and the D1 articles' first batch (20 December 2026): Washington's Farewell Address, Paine's Common Sense and Rights of Man,
   // Lincoln's two addresses, Engels's Socialism, Utopian and Scientific, Hamilton's Report on Manufactures.
-  assert.equal(files.length, 60);
+  // and the D1 articles' second batch (20 December 2026): Mackinder, the Balfour Declaration, Marx's Free Trade, Zola's letter, Luxemburg's Junius Pamphlet.
+  assert.equal(files.length, 65);
   for (const f of files) {
     const text = readFileSync(join(BOOKS, f), 'utf8'), raw = JSON.parse(text);
     assert.ok(isCompact(raw), `${f}: the stored form`);
@@ -1134,8 +1148,11 @@ test('built: every term is of its text’s time: first dated by the time the tex
   //   shelf's decisions 'Saar Basin' and Hankow, 18 December 2026).
   // - The Permanent Court of International Justice in the Treaty of Versailles: Article 14 provides for it and Part XIII
   //   sends disputes to it by that name; it first sat in 1922, the year Wikidata dates it from (18 December 2026).
+  // - The Exposition Universelle of 1900 in Zola's letter of 1898: "the solemn triumph of our Universal Exposition, which
+  //   is to crown our great century", the exposition Faure was to preside at; Wikidata dates it from 1900, when it opened
+  //   (the shelf's decision 'Universal Exposition', 20 December 2026).
   const ALLOWED = new Set(['Q209842', 'Q1387', 'Q1454', 'Q16551', 'Q1603', 'Q724', 'Q14112', 'Q760', 'Q45797', 'Q26180', 'Q1183', 'Q1216', 'Q26253', 'Q639421',
-    'Q200521', 'Q170361', 'Q216173', 'Q1208250', 'Q838946']);
+    'Q200521', 'Q170361', 'Q216173', 'Q1208250', 'Q838946', 'Q753646']);
   const lake = loadLake(), late = [];
   for (const row of shelfIndex.books) {
     const book = readBookFile(join(BOOKS, `${row.slug}.json`));

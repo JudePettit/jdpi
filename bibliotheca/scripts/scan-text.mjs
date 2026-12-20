@@ -390,6 +390,8 @@ export function sourceOf(pages, problems = []) {
                 OCR reads them, a word with its mark) that carry its notes' marks, in order
      restart    a regexp for the headings, as the OCR reads them, that open a chapter (where the notes are numbered from 1
                 again), when the OCR misreads the layout's own (Menger's "IT.—" for "II.—"); the layout's headings otherwise
+     file, witnessFile  the name an item's files share (before _hocr.html, _djvu.txt) where it is not the item's own: a
+                scan a reader uploaded under its file's title (Mackinder's article, 20 December 2026)
      witnessFrom, witnessTo: words that open and close the work in the witness, when the witness is a whole volume (a
                 journal's) and the work a part of it
      witnessDrop [regexp]: the witness's lines that are its printing's, not the text (its running heads and page numbers),
@@ -893,8 +895,11 @@ export function shelfWords(slug) {
 async function scanAlone(entry, { log = [] } = {}) {
   const s = entry.scan;
   mkdirSync(CACHE, { recursive: true });
-  const hocr = await fetchTo(`https://archive.org/download/${s.id}/${s.id}_hocr.html`, join(CACHE, `${s.id}_hocr.html`));
-  const src = s.witness ? await fetchTo(`https://archive.org/download/${s.witness}/${s.witness}_djvu.txt`, join(CACHE, `${s.witness}_djvu.txt`)) : null;
+  // (an item whose files are not named after it, `file` and `witnessFile`: the name its files share before _hocr.html
+  // and _djvu.txt; the cache keeps them under the item's own name)
+  const iaFile = (id, name, ext) => `https://archive.org/download/${id}/${encodeURIComponent(name ?? id)}${ext}`;
+  const hocr = await fetchTo(iaFile(s.id, s.file, '_hocr.html'), join(CACHE, `${s.id}_hocr.html`));
+  const src = s.witness ? await fetchTo(iaFile(s.witness, s.witnessFile, '_djvu.txt'), join(CACHE, `${s.witness}_djvu.txt`)) : null;
   const vocab = shelfWords(entry.slug);
   const known = w => { const k = letters(w); return k.length > 0 && !/\d/.test(k) && vocab.has(k); };
   // the headings that open a chapter, where the notes are numbered from 1 again

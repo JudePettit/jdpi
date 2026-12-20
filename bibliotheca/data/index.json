@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T08:45:58.494Z",
+ "generated": "2026-12-20T15:00:14.053Z",
  "books": [
   {
    "slug": "the-prince",
@@ -902,6 +902,96 @@
    "paragraphs": 449,
    "terms": 270,
    "generated": "2026-12-20T08:06:19.633Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "geographical-pivot-of-history",
+   "title": "The Geographical Pivot of History",
+   "shelf": "articles",
+   "author": "H. J. Mackinder",
+   "translator": null,
+   "year": 1904,
+   "era": [
+    1500,
+    1904
+   ],
+   "words": 11076,
+   "chapters": 2,
+   "paragraphs": 41,
+   "terms": 517,
+   "generated": "2026-12-20T14:59:36.530Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "balfour-declaration",
+   "title": "The Balfour Declaration (2 November 1917)",
+   "shelf": "books",
+   "author": "Arthur James Balfour",
+   "translator": null,
+   "year": 1917,
+   "era": [
+    1917,
+    1917
+   ],
+   "words": 129,
+   "chapters": 1,
+   "paragraphs": 6,
+   "terms": 9,
+   "generated": "2026-12-20T14:59:44.003Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "free-trade",
+   "title": "Free Trade: A Speech Delivered before the Democratic Club, Brussels (1848)",
+   "shelf": "books",
+   "author": "Karl Marx",
+   "translator": "Florence Kelley Wischnewetzky",
+   "year": 1848,
+   "era": [
+    1846,
+    1888
+   ],
+   "words": 11990,
+   "chapters": 2,
+   "paragraphs": 121,
+   "terms": 359,
+   "generated": "2026-12-20T14:59:54.486Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "j-accuse",
+   "title": "I Accuse…! Letter to M. Félix Faure, President of the Republic (1898)",
+   "shelf": "articles",
+   "author": "Émile Zola",
+   "translator": null,
+   "year": 1898,
+   "era": [
+    1894,
+    1898
+   ],
+   "words": 4788,
+   "chapters": 1,
+   "paragraphs": 43,
+   "terms": 124,
+   "generated": "2026-12-20T15:00:03.300Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "junius-pamphlet",
+   "title": "The Crisis in the German Social-Democracy (The “Junius” Pamphlet)",
+   "shelf": "books",
+   "author": "Rosa Luxemburg",
+   "translator": null,
+   "year": 1916,
+   "era": [
+    1914,
+    1915
+   ],
+   "words": 39443,
+   "chapters": 8,
+   "paragraphs": 317,
+   "terms": 1599,
+   "generated": "2026-12-20T15:00:12.900Z",
    "positionNone": "applies-none"
   },
   {

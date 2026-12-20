@@ -1,6 +1,7 @@
 {
  "note": "The books that have a picture file in this folder; written by bibliotheca/scripts/build-pictures.mjs.",
  "books": [
+  "balfour-declaration",
   "capital-and-interest",
   "common-sense",
   "communist-manifesto",
@@ -13,8 +14,12 @@
   "diocletian-edict",
   "economic-consequences-of-the-peace",
   "fourteen-points-address",
+  "free-trade",
+  "geographical-pivot-of-history",
   "gettysburg-and-second-inaugural",
   "influence-of-sea-power-upon-history",
+  "j-accuse",
+  "junius-pamphlet",
   "karl-marx-and-the-close-of-his-system",
   "natural-value",
   "on-liberty",

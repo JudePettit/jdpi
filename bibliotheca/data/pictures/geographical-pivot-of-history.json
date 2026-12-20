@@ -1,0 +1,46 @@
+{
+ "slug": "geographical-pivot-of-history",
+ "built": "2026-12-20",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "natural-seats-of-power-1904",
+   "place": "front",
+   "file": "File:Heartland.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Heartland.png",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Heartland.png/500px-Heartland.png",
+   "width": 500,
+   "height": 299,
+   "title": "Heartland",
+   "author": "Halford J. Mackinder",
+   "date": "18 March 2006 (original upload date)",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Halford J. Mackinder",
+     "year": 1947,
+     "source": "https://www.wikidata.org/wiki/Q299938"
+    }
+   ],
+   "bytes": 49786,
+   "read": "2026-12-20",
+   "alt": "The paper's own map of the natural seats of power (Fig. 5, Geographical Journal, April 1904, p. 435): the world on an oval projection, the shaded pivot area across northern Asia and eastern Europe, ringed by the inner or marginal crescent and, beyond the seas, the outer or insular crescent",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     40,
+     40,
+     1.04
+    ],
+    "to": [
+     55,
+     45,
+     1.14
+    ],
+    "seconds": 26
+   }
+  }
+ ]
+}

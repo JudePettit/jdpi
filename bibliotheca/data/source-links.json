@@ -5262,6 +5262,126 @@
    "why": "The paper defines technology sovereignty and its place in innovation policy.",
    "judged": "2026-12-20",
    "entry": false
+  },
+  {
+   "work": "geographical-pivot-of-history",
+   "wq": "Q15298164",
+   "part": null,
+   "subject": {
+    "q": "Q299938",
+    "label": "Halford Mackinder",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The paper is Mackinder’s own, read by him at the Royal Geographical Society on 25 January 1904 and printed under his name in the Geographical Journal of April 1904.",
+   "source": [
+    {
+     "book": "geographical-pivot-of-history",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own paper on the pivot region of the world’s politics.",
+   "judged": "2026-12-20",
+   "entry": true
+  },
+  {
+   "work": "balfour-declaration",
+   "wq": "Q187152",
+   "part": null,
+   "subject": {
+    "q": "Q19008",
+    "label": "Arthur Balfour",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The letter is Balfour’s own, written from the Foreign Office on 2 November 1917 and signed by him with his full name.",
+   "source": [
+    {
+     "book": "balfour-declaration",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own letter as Foreign Secretary, conveying the declaration.",
+   "judged": "2026-12-20",
+   "entry": true
+  },
+  {
+   "work": "free-trade",
+   "wq": null,
+   "part": null,
+   "subject": {
+    "q": "Q9061",
+    "label": "Karl Marx",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The speech in chapter 1 is Marx’s own, given before the Democratic Club at Brussels on 9 January 1848; its heading and the title page of the 1888 translation name him as its author.",
+   "source": [
+    {
+     "book": "free-trade",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own speech on free trade and the repeal of the Corn Laws.",
+   "judged": "2026-12-20",
+   "entry": true
+  },
+  {
+   "work": "j-accuse",
+   "wq": "Q741304",
+   "part": null,
+   "subject": {
+    "q": "Q504",
+    "label": "Émile Zola",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The letter in chapter 1 is Zola’s own, written in the first person to the President of the Republic and signed by him at its end.",
+   "source": [
+    {
+     "book": "j-accuse",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own open letter on the Dreyfus affair.",
+   "judged": "2026-12-20",
+   "entry": true
+  },
+  {
+   "work": "junius-pamphlet",
+   "wq": "Q42188309",
+   "part": null,
+   "subject": {
+    "q": "Q7231",
+    "label": "Rosa Luxemburg",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The pamphlet is Luxemburg’s own, written in prison in 1915 and signed Junius; its eight chapters argue her case against the war and the party’s vote for the war credits.",
+   "source": [
+    {
+     "book": "junius-pamphlet",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "Her own pamphlet against the First World War and the Social Democracy’s part in it.",
+   "judged": "2026-12-20",
+   "entry": true
   }
  ],
  "setAside": [

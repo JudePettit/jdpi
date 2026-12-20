@@ -1,0 +1,99 @@
+I Accuse…! Letter to M. Félix Faure, President of the Republic (1898): the cast — 66 names the lake does not know, seen at least once (Wikidata: 0 requests, 509 answers from the cache)
+  resolved 31 into 25 records: 25 auto (fed to the lake), 0 review (fed once a human flips them); 22 unresolved; 13 skipped by the overrides
+  threshold 0.75; 48 overrides; era 1894–1898, names bound to 1898 (1898 for a name only a note uses)
+
+Auto: fed to the lake: 25
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.94  Q171826    person       1859–1935   Dreyfus (23)                                    Alfred Dreyfus — French artillery officer (1859–1935)
+  0.64  Q379463    person       1847–1923   Esterhazy (13) + Major Esterhazy                Ferdinand Walsin Esterhazy — French army officer (1847-1923)
+  0.81  Q532404    person       1853–1916   Paty de Clam (12)                               Armand du Paty de Clam — French army officer and graphologist, and a key figure in the Dreyfus aff
+  0.66  Q1684617   person       1828–1907   General Billot (10) + Billot                    Jean-Baptiste Billot — French general and politician (1828-1907)
+  0.66  Q1063595   person       1838–1917   General Gonse (10) + Gonse                      Charles-Arthur Gonse — French military officer (1838-1917)
+  0.76  Q717539    person       1854–1914   Lieutenant-Colonel Picquart (9) + Colonel Picq  Georges Picquart — French general (1854-1914)
+  0.65  Q1887774   person       1839–1919   General de Boisdeffre (8) + Generals de Boisde  Raoul Le Mouton de Boisdeffre — French general (1839–1919)
+  0.62  Q766801    person       1833–1921   General Mercier (4)                             Auguste Mercier — French general (1833-1921)
+  0.68  Q166297    person       1833–1899   Scheurer-Kestner (4)                            Auguste Scheurer-Kestner — French politician (1833-1899)
+  0.81  Q90        place        300 BC–     Paris (3)                                       Paris — capital and most populous city in France
+  0.57  Q3174542   person       1846–1897   Colonel Sandherr (2)                            Jean Sandherr — French military officer (1846-1897)
+  0.85  Q220385    place        1852–       Devil’s Island (2)                              Devil's Island — island and former penal colony in French Guiana
+  0.56  Q3102080   person       1842–1900   General de Pellieux (2)                         Georges-Gabriel de Pellieux — French general (1842-1900)
+  0.62  Q173457    null         1894–1906   Dreyfus affair (1)                              Dreyfus affair — 1894–1906 political scandal in France
+  0.81  Q504       person       1840–1902   EMILE ZOLA (1)                                  Émile Zola — French novelist, journalist, playwright, and poet (1840–1902)
+  0.77  Q46        place                    Europe (1)                                      Europe — terrestrial continent located in north-western Eurasia
+  0.82  Q296076    person       1841–1899   FELIX FAURE (1)                                 Félix Faure — 7th President of the French Republic (1841–1899)
+  0.56  Q3205139   null         1884–1938   L’Echo de Paris (1)                             L'Écho de Paris — daily newspaper in Paris from 1884 to 1944
+  0.53  Q1873332   person       1869–1945   Madame Dreyfus (1)                              Lucie Dreyfus — wife of Alfred Dreyfus (1869-1945)
+  0.76  Q3298714   person       1857–1930   Mathieu Dreyfus (1)                             Mathieu Dreyfus — Alsatian Jewish industrialist and the older brother of Alfred Dreyfus (1857–1930
+  0.38  Q3294785   person       1858–1896   Morès (1)                                       Marquis de Morès — French ranchman in the Dakota Territory, railroad pioneer in Vietnam, and polit
+  0.60  Q2981      place        1163–       Notre Dame (1)                                  Notre-Dame de Paris — cathedral in Paris
+  0.54  Q191954    null                     PRESIDENT OF THE REPUBLIC (1)                   President of the French Republic — head of state of France
+  0.51  Q243799    null         1894–       Russian alliance (1)                            Franco-Russian Alliance — military alliance
+  0.38  Q753646    null         1900–       Universal Exposition (1)                        Exposition Universelle (1900) — World's Fair held in Paris, France
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 2, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "PRESIDENT OF THE REPUBLIC": 'Q191954', // President of the French Republic (in the shelf)
+  "Russian alliance": 'Q243799', // Franco-Russian Alliance (in the shelf)
+
+Skipped by the overrides: 13
+  "Monsieur" (7) → Q314548 Gerard van Honthorst: a form of address (20 December 2026)
+  "Président" (7) → Q34296 Woodrow Wilson: Monsieur le Président, the form of address (20 December 2026)
+  "Ah" (5) → Q6172 Ähtäri: an interjection (20 December 2026)
+  "Lieutenant-Colonel" (4) → Q966125 Charles Hamilton Smith: a rank (20 December 2026)
+  "French" (2) → Q30971 French Polynesia: an adjective (20 December 2026)
+  "Island" (2) → Q1183 Puerto Rico: Devil’s Island, placed under its whole name (20 December 2026)
+  "Colonel" (1) → Q717539 Georges Picquart: a rank (20 December 2026)
+  "Couard" (1) → Q655714 La Couarde: a handwriting expert: no item read (20 December 2026)
+  "Gen" (1) → Q71 Geneva: an abbreviated rank (20 December 2026)
+  "Gobert" (1) → Q550401 Govert Flinck: a handwriting expert: no item read (20 December 2026)
+  "Jesuits" (1) → Q36380 Society of Jesus: this band of Jesuits: a figure for the officers, not the Society of Jesus (20 December 2026)
+  "Russian" (1) → Q34266 Russian Empire: an adjective (the Russian alliance is placed) (20 December 2026)
+  "TO M" (1) → Q11531582 Tō Matsunaga: part of the heading (20 December 2026)
+
+Unresolved: 22
+  "Jews" (2): no candidate fits: Q104635702 Jews (undated and little known (0 sitelinks): a namesake); Q78691551 People (first dated 1919, after 1898)
+        c01-p14: …oundings, of that hunting down of the “dirty [Jews]” which disgraces our epoch.
+  "Major Ravary" (2): Wikidata has no item of that name
+        c01-p21: …o we have seen General de Pellieux, and then [Major Ravary], carrying on a rascally investigation whence…
+  "Accept" (1): no candidate fits: Q16824659 Acceptance (dated 2014, after 1898)
+        c01-p42: [Accept], Monsieur le Président, the assurance of my …
+  "Articles" (1): no candidate fits: Q54800846 Articles of the Federation (first dated 2005, after 1898)
+        c01-p38: …m not unaware that I lay myself liable under [Articles] 30 and 31 of the press law of July 29, 1881,…
+  "Belhomme" (1): no candidate fits: Q134634380 Q134634380 (first dated 1990, after 1898)
+        c01-p35: I accuse the three experts in handwriting, [Belhomme], Varinard, and Couard, of having made lying …
+  "Consequently" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p25: …ck innocent, unless all the staff is guilty. [Consequently] the war offices, by all imaginable means, by…
+  "Decidedly" (1): no candidate fits: Q112572959 Decidedly Jazz Danceworks (first dated 1984, after 1898)
+        c01-p27: … crime will awaken the universal conscience. [Decidedly], military tribunals have a singular idea of …
+  "Flights" (1): no candidate fits: Q9171173 Flights (dated 2007, after 1898); Q104889225 Flights (first dated 1995, after 1898)
+        c01-p09: …o since then has died of general paralysis. “[Flights]” have taken place; papers have disappeared, …
+  "German" (1): no candidate fits: Q16957 East Germany (first dated 1949, after 1898); Q183 Germany (first dated 1949, after 1898); Q189266 Eastern Front (first dated 1941, after 1898)
+        c01-p11: …e frontier to the enemy in order to lead the [German] emperor to Notre Dame, they would not have t…
+  "Hierarchically" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p23: …a council of war to formally contradict him? [Hierarchically] that is impossible. General Billot conveyed …
+  "Holy Ark" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p33: … de corps which makes of the war offices the [Holy Ark], unassailable.
+  "Incredible" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p09: …th occultism, holding converse with spirits. [Incredible] are the experiences to which he submitted th…
+  "Jew" (1): no candidate fits: Q229018 Jewel (first dated 1974, after 1898)
+        c01-p25: …man sacrifice of an unfortunate, of a “dirty [Jew].” Ah! what a mixture of madness and folly, o…
+  "July" (1): no candidate fits: Q16183076 July (first dated 1980, after 1898)
+        c01-p38: …under Articles 30 and 31 of the press law of [July] 29, 1881, which punishes defamation. And it …
+  "L’Eclair" (1): no candidate fits: Q79154714 L'Eclair (first dated 1948, after 1898); Q27974429 L'Eclair [Flash of Lightning] (first dated 1946, after 1898); Q59565974 L'Éclaircie, Saguenay (first dated 1983, after 1898)
+        c01-p36: …ng carried on in the press, particularly in “[L’Eclair]” and in “L’Echo de Paris,” an abominable cam…
+  "Major Forzinetti" (1): Wikidata has no item of that name
+        c01-p08: …completely lined with mirrors; it is he whom [Major Forzinetti] represents to us armed with a dark lantern, …
+  "Meantime" (1): no candidate fits: Q116205573 Meantime (dated 2022, after 1898); Q6804100 Meantime (dated 2012, after 1898); Q6804103 Meantime Brewery (first dated 2000, after 1898)
+        c01-p10: …er that, if she speaks, her husband is lost. [Meantime] the unfortunate was tearing his flesh, screa…
+  "Presently" (1): no candidate fits: Q104016210 Presently Considered Yet Apparently 60 x 90 INCHES (first dated 1988, after 1898)
+        c01-p19: …e one with face uncovered, the other masked. [Presently] we shall meet them both in the presence of c…
+  "September" (1): no candidate fits: Q230066 Petra Marklund (first dated 1984, after 1898); Q150812 1939 Invasion of Poland (first dated 1939, after 1898)
+        c01-p16: …department. The inquiries lasted from May to [September], 1896, and here it must be squarely affirmed…
+  "Starting" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p09: …irst breath of suspicion falls upon Dreyfus. [Starting] from that moment, it is he who invented Drey…
+  "Thenceforth" (1): Wikidata has no item of that name
+        c01-p19: …ment on Devil’s Island. That would never do. [Thenceforth] there was to be a duel between Lieutenant-Co…
+  "Varinard" (1): Wikidata has no item of that name
+        c01-p35: … the three experts in handwriting, Belhomme, [Varinard], and Couard, of having made lying and fraudu…

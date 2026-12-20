@@ -1,0 +1,36 @@
+The Balfour Declaration (2 November 1917): the cast — 13 names the lake does not know, seen at least once (Wikidata: 0 requests, 109 answers from the cache)
+  resolved 6 into 6 records: 6 auto (fed to the lake), 0 review (fed once a human flips them); 6 unresolved; 1 skipped by the overrides
+  threshold 0.75; 13 overrides; era 1917–1917, names bound to 1917 (1917 for a name only a note uses)
+
+Auto: fed to the lake: 6
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.50  Q269412    person       1865–1936   His Majesty (2)                                 George V — King of the United Kingdom from 1910 to 1936
+  0.38  Q42388     null                     Zionist (2)                                     Zionism — movement to create and develop a Jewish state in the Levant
+  0.79  Q19008     person       1848–1930   Arthur James Balfour (1)                        Arthur Balfour — British Prime Minister, Conservative politician, and statesman (1848-1930)
+  0.44  Q316669    person       1868–1937   Lord Rothschild (1)                             Walter Rothschild, 2nd Baron Rothschild — British banker and zoologist (1868–1937)
+  0.35  Q15220693  null                     national home for the Jewish people (1)         homeland for the Jewish people — idea rooted in Jewish history, religion and culture
+  0.54  Q2047532   organisation 1899–       Zionist Federation (1)                          Zionist Federation of Great Britain and Ireland — umbrella organization for the Zionist movement i
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 2, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "His Majesty": 'Q269412', // George V (in the shelf)
+  "Lord Rothschild": 'Q316669', // Walter Rothschild, 2nd Baron Rothschild (in the shelf)
+
+Skipped by the overrides: 1
+  "Jewish" (1) → Q666186 Jewish Telegraphic Agency: an adjective (“Jewish Zionist aspirations”) (20 December 2026)
+
+Unresolved: 6
+  "Cabinet" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p03: … has been submitted to, and approved by, the [Cabinet].
+  "Dear Lord Rothschild" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p02: [Dear Lord Rothschild],
+  "Foreign Office November" (1): Wikidata has no item of that name
+        c01-p01: [Foreign Office November] 2nd, 1917
+  "Jewish Zionist" (1): Wikidata has no item of that name
+        c01-p03: …, the following declaration of sympathy with [Jewish Zionist] aspirations which has been submitted to, and…
+  "Jews" (1): no candidate fits: Q104635702 Jews (undated and little known (0 sitelinks): a namesake); Q78691551 People (first dated 1919, after 1917)
+        c01-p04: …r the rights and political status enjoyed by [Jews] in any other country.”
+  "Yours" (1): no candidate fits: Q117454229 Yours (undated and little known (0 sitelinks): a namesake)
+        c01-p06: [Yours], Arthur James Balfour

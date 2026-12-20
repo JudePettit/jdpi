@@ -1,0 +1,47 @@
+{
+ "slug": "junius-pamphlet",
+ "built": "2026-12-20",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "junius-title-1918",
+   "place": "front",
+   "file": "File:Rosa Luxemburg - The Crisis in the German Social-Democracy (The \"Junius\" Pamplhet) - 1918.pdf",
+   "leaf": 1,
+   "page": "https://commons.wikimedia.org/wiki/File:Rosa_Luxemburg_-_The_Crisis_in_the_German_Social-Democracy_(The_%22Junius%22_Pamplhet)_-_1918.pdf",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Rosa_Luxemburg_-_The_Crisis_in_the_German_Social-Democracy_%28The_%22Junius%22_Pamplhet%29_-_1918.pdf/page1-500px-Rosa_Luxemburg_-_The_Crisis_in_the_German_Social-Democracy_%28The_%22Junius%22_Pamplhet%29_-_1918.pdf.jpg",
+   "width": 500,
+   "height": 762,
+   "title": "1918 translation of the the \"Junius\" Pamphlet published in 1918 by The Socialist Publication Society. This version credits Karl Libeknecht and Franz Mehring as…",
+   "author": "Rosa Luxemburg",
+   "date": null,
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Rosa Luxemburg",
+     "year": 1919,
+     "source": "https://www.wikidata.org/wiki/Q7231"
+    }
+   ],
+   "bytes": 52975,
+   "read": "2026-12-20",
+   "alt": "Title page of The Crisis in the German Social-Democracy (The Junius Pamphlet), by Karl Liebknecht, Rosa Luxemburg and Franz Mehring, as the print names them: New York, The Socialist Publication Society, 1918, price 35 cents",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     15,
+     1.04
+    ],
+    "to": [
+     50,
+     45,
+     1.12
+    ],
+    "seconds": 26
+   }
+  }
+ ]
+}

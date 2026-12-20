@@ -1,0 +1,377 @@
+The Geographical Pivot of History: the cast — 264 names the lake does not know, seen at least once (Wikidata: 0 requests, 2319 answers from the cache)
+  resolved 131 into 127 records: 126 auto (fed to the lake), 1 review (fed once a human flips them); 76 unresolved; 57 skipped by the overrides
+  threshold 0.75; 143 overrides; era 1500–1904, names bound to 1904 (1904 for a name only a note uses)
+
+Auto: fed to the lake: 126
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.85  Q46        place                    Europe (34)                                     Europe — terrestrial continent located in north-western Eurasia
+  0.80  Q299938    person       1861–1947   Mackinder (28) + MACKINDER                      Halford Mackinder — British geographer, academic and politician (1861-1947)
+  0.80  Q48        place                    Asia (16)                                       Asia — part of terrestrial continent, mainly in the northeastern quadrant
+  0.56  Q5401      null                     Euro-Asia (12)                                  Eurasia — continental landmass comprising Europe and Asia
+  0.75  Q4918      place                    Mediterranean (10)                              Mediterranean Sea — sea between Europe, Africa and Asia
+  0.60  Q333573    person       1873–1955   Amery (8)                                       Leo Amery — British politician and journalist (1873-1955)
+  0.57  Q5484      place                    Caspian (8)                                     Caspian Sea — largest landlocked salt lake, located between Europe and Asia
+  0.61  Q174193    polity       1801–1927   Britain (6)                                     United Kingdom of Great Britain and Ireland — historical sovereign state (1801–1922)
+  0.75  Q18        place                    South America (6)                               South America — continent located mainly in the southwestern quadrant of the Earth
+  0.86  Q6583      place                    Sahara (5)                                      Sahara — desert on the African continent
+  0.73  Q51614     place                    Asia Minor (4)                                  Anatolia — peninsula in Western Asia
+  0.55  Q97        null                     Atlantic (4)                                    Atlantic Ocean — ocean between Europe, Africa and the Americas
+  0.79  Q1288      place                    Carpathians (4) + Carpathian                    Carpathians — mountain range in Central and Eastern Europe
+  0.61  Q641707    null                     Christendom (4)                                 Christendom — Christian-majority countries and the countries in which Christianity dominates or pr
+  0.55  Q3556340   person       1862–1927   Hogarth (4)                                     David George Hogarth — British archaeologist (1862-1927)
+  0.59  Q12557     polity       1206–1368   Mongol (4)                                      Mongol Empire — 13th- and 14th-century empire originating in Mongolia
+  0.54  Q98        null                     Pacific (4)                                     Pacific Ocean — ocean between Asia, Australia and the Americas
+  0.79  Q507802    person       1830–1916   President (4) + Clements Markham                Clements Markham — British geographer (1830-1916)
+  0.52  Q1747689   polity       753 BC–476  Romans (4)                                      Ancient Rome — country that began growing on the Italian Peninsula from the 8th century BC
+  0.60  Q7576313   person       1853–1937   Spencer Wilkinson (4)                           Spenser Wilkinson — British academic and military historian (1853-1937)
+  0.53  Q35600     place                    Ural (4)                                        Ural Mountains — mountain range in Eurasia
+  0.75  Q15        place                    Africa (3)                                      Africa — continent
+  0.65  Q31945     place                    Arabia (3)                                      Arabian Peninsula — peninsula in Western Asia
+  0.66  Q545       place                    Baltic (3)                                      Baltic Sea — inland sea of the Atlantic Ocean basin
+  0.50  Q4092      place                    Cape (3)                                        Cape of Good Hope — headland of Cape Peninsula, South Africa
+  0.83  Q1653      place                    Danube (3)                                      Danube — second-longest river in Europe
+  0.52  Q1239      place                    Indian (3)                                      Indian Ocean — ocean bounded by Africa, Asia, Australia, and Antarctica
+  0.76  Q213137    place                    Indies (3)                                      East Indies — region encompassing Southeast and South Asia
+  0.72  Q81126     place                    Manchuria (3)                                   Manchuria — geographic region in Northeast Asia
+  0.81  Q174807    place                    Old World (3)                                   Old World — collectively Africa, Asia and Europe
+  0.52  Q34675     place                    Persian (3)                                     Persian Gulf — extension of the Indian Ocean
+  0.82  Q21195     place                    Scandinavia (3)                                 Scandinavia — region in Northern Europe
+  0.81  Q7790747   person       1843–1929   Thomas Holdich (3)                              Thomas Holdich — English geographer, writer and soldier; surveyed the Indian frontier, and Chilean
+  0.76  Q828       place                    America (2) + Americas                          Americas — North America and South America taken together as a single continent or landmass
+  0.69  Q47690     polity       1900 BC–539 BC Babylonian (2)                                  Babylonia — ancient Amorite-Akkadian state in Mesopotamia
+  0.71  Q12544     polity       395–1453    Byzantine (2)                                   Byzantine Empire — Roman Empire during Late Antiquity and the Middle Ages
+  0.74  Q27509     place                    Central Europe (2)                              Central Europe — region of Europe
+  0.46  Q139808    battle       451–        Chalons (2)                                     Battle of the Maureaco Fields — battle between Romans and Huns in 451
+  0.80  Q34589     place                    Euphrates (2)                                   Euphrates — river in Asia
+  0.67  Q649       place                    Moscow (2)                                      Moscow — capital and most populous city of Russia
+  0.81  Q3392      place                    Nile (2)                                        Nile — major river in northeastern Africa
+  0.69  Q49        place                    North America (2)                               North America — continent in the Americas
+  0.67  Q973       place                    Obi (2)                                         Ob — second-longest river in Russia
+  0.76  Q35032     organisation 1054–       Orthodox Church (2)                             Eastern Orthodox Church — second-largest Christian church
+  0.75  Q5428      place                    Siberia (2)                                     Siberia — geographical region of Russia comprising North Asia
+  0.80  Q17252     place                    Tibet (2)                                       Tibet — plateau region in west China
+  0.82  Q1741      polity       100 BC–     Vienna (2)                                      Vienna — capital of and state in Austria
+  0.80  Q27496     place                    Western Europe (2)                              Western Europe — western part of the European continent
+  0.69  Q78707     place                    Yenesei (2) + Yenisei                           Yenisei — river in Asia; the 5th-longest in the world
+  0.58  Q223805    null                     Ahriman (1)                                     Angra Mainyu — personification of the "destructive spirit" in Zoroastrianism
+  0.70  Q8409      person       356 BC–323 BC Alexander (1)                                   Alexander the Great — king of Macedonia and conqueror of Achaemenid Persia (356–323 BC)
+  0.71  Q6862      place                    Amur (1)                                        Amur River — major river in eastern Russia and northeastern China, with tributaries also in Mongol
+  0.75  Q53216     place                    Aquileia (1)                                    Aquileia — Italian comune based on the ancient Roman city in Italy, at the head of the Adriatic at
+  0.82  Q36724     person       395–453     Attila (1)                                      Attila — 5th-century ruler of the Hunnic Empire
+  0.75  Q45256     place                    Australasia (1)                                 Australasia — subregion of Oceania
+  0.50  Q1530      place        762–        Bagdad (1)                                      Baghdad — capital city of Iraq
+  0.79  Q64        polity       1244–       Berlin (1)                                      Berlin — federated state, capital and largest city of Germany
+  0.72  Q35958     place                    Bosphorus (1)                                   Bosporus Strait — narrow strait in northwestern Turkey
+  0.76  Q38272     place                    British Isles (1)                               British Isles — group of islands in northwest Europe
+  0.58  Q142988    person       1840–1914   Captain Mahan (1)                               Alfred Thayer Maan — United States Navy admiral and historian (1840–1914)
+  0.62  Q298       polity       1810–       Chili (1)                                       Chile — country in South America
+  0.73  Q16869     place        330–1922    Constantinople (1)                              Constantinople — capital of the Eastern Roman, Latin and Ottoman Empires, currently Istanbul, Turk
+  0.75  Q47805     polity                   Cossacks (1)                                    Cossacks — military estate of East Slavic people
+  0.82  Q3766      place        2000 BC–    Damascus (1)                                    Damascus — capital and largest city of Syria
+  0.75  Q6514      place                    Dardanelles (1)                                 Dardanelles — strait in northwestern Turkey
+  0.76  Q40855     place                    Dnieper (1)                                     Dnieper — river in Eastern Europe
+  0.75  Q131210    place                    Dniester (1)                                    Dniester — river in Eastern Europe
+  0.57  Q191238    place                    Donetz (1)                                      Donets — river in Ukraine and Russia, tributary of the Don River
+  0.51  Q191862    place                    Eastern Plain of Europe (1)                     East European Plain — landscape
+  0.48  Q1292269   person       1823–1892   Freeman (1)                                     Edward Augustus Freeman — English historian (1823–1892)
+  0.69  Q5089      place                    Ganges (1)                                      Ganges — major river in India
+  0.60  Q720       person       1162–1227   Ghenghiz Khan (1)                               Genghis Khan — founder and first khan of the Mongol Empire (1162–1227)
+  0.67  Q28587     place                    Hamadan (1)                                     Hamadan — city in Hamadan Province, Iran
+  0.71  Q8510      place                    Helmund (1)                                     Helmand River — river in Afghanistan and Iran
+  0.61  Q237945    null                     Heptarchy (1)                                   Heptarchy — Anglo-Saxon kingdoms of south, east, and central Great Britain during late antiquity a
+  0.83  Q26825     person       484 BC–425 BC Herodotus (1)                                   Herodotus — Greek historian and geographer (c. 484–c. 425 BC)
+  0.75  Q5472      place                    Hindu Kush (1)                                  Hindu Kush — mountain range in Afghanistan and Pakistan
+  0.73  Q12551     war          1337–1453   Hundred Years (1)                               Hundred Years' War — series of conflicts and wars between England and France between 1337 and 1453
+  0.52  Q178084    polity       1256–1335   Ilkhan (1)                                      Ilkhanate — breakaway khanate of the Mongol Empire ruler of Iran (1256–1335)
+  0.69  Q207376    place                    Iron Gates (1)                                  Iron Gate — gorge on the river Danube in Romania
+  0.71  Q483159    place                    Jaxartes (1)                                    Syr Darya — river in Kyrgyzstan, Uzbekistan, Tajikistan, Kazakhstan
+  0.63  Q171714    place                    Kerman (1)                                      Kerman — city in Kerman Province, Iran
+  0.82  Q1899      place        482–        Kief (1)                                        Kyiv — capital and largest city of Ukraine
+  0.52  Q79965     polity       1243–1502   Kipchak (1)                                     Golden Horde — medieval state in Eurasia
+  0.60  Q46841     place                    Lena (1)                                        Lena River — river in Eastern Siberia, Russia
+  0.42  Q432       null         631–        Mahometanism (1)                                Islam — monotheistic Abrahamic religion founded by Muhammad
+  0.44  Q208643    place                    Malay (1)                                       Malay Archipelago — archipelago between mainland Southeast Asia and Australia
+  0.83  Q6101      person       1254–1324   Marco Polo (1)                                  Marco Polo — Venetian explorer and merchant who travelled through Asia (1254–1324)
+  0.66  Q11767     polity                   Mesopotamia (1)                                 Mesopotamia — historical region within the Tigris–Euphrates river system
+  0.77  Q490       polity       600 BC–     Milan (1)                                       Milan — Italian commune and capital city of Lombardy
+  0.58  Q1497      place                    Mississippi (1)                                 Mississippi River — primary river of the largest drainage basin in the United States
+  0.31  Q181026    null         1823–       Monroe (1)                                      Monroe Doctrine — US foreign policy regarding Latin American countries in 1823
+  0.61  Q43266     place                    Moravia (1)                                     Moravia — historical land in the Czech Republic
+  0.68  Q72292     person       1861–1930   Nansen (1)                                      Fridtjof Nansen — Norwegian polar explorer (1861–1930)
+  0.73  Q27381     place                    Northern Africa (1)                             North Africa — northernmost region of the African continent
+  0.70  Q1874      place        1500–       Odessa (1)                                      Odesa — city in southwestern Ukraine, administrative center of Odesa Oblast and Odesa Raion
+  0.72  Q8493      place                    Oxus (1)                                        Amu Darya — major river in Central Asia
+  0.82  Q617       polity       1183 BC–    Padua (1)                                       Padua — commune and capital city of the Province of Padua, Veneto, Italy
+  0.71  Q12774933  polity                   Papacy (1)                                      papacy — form of government in the Catholic Church
+  0.82  Q152499    war          1808–1814   Peninsular War (1)                              Peninsular War — 1807–1814 conflict during the Napoleonic Wars
+  0.85  Q8479      person       1672–1725   Peter the Great (1)                             Peter the Great — Tsar/Emperor of Russia from 1682 to 1725
+  0.57  Q43954     person       390–461     Pope Leo (1)                                    Leo I — Pope from 440 to 461 (390–461)
+  0.63  Q169132    place                    Punjab (1)                                      Punjab — geographic region divided between Pakistan and India
+  0.47  Q15126623  person       1867–1941   Ripley (1)                                      William Zebina Ripley — American academic (1867–1941)
+  0.81  Q691152    organisation 1830–       Royal Geographical Society (1)                  Royal Geographical Society — British learned society
+  0.54  Q102527    person       1868–1912   Scott (1)                                       Robert Falcon Scott — Royal Navy officer and explorer (1868–1912)
+  0.73  Q35883     place                    Sea of Aral (1)                                 Aral Sea — Formerly a salt lake in Central Asia
+  0.75  Q81720     place                    Silesia (1)                                     Silesia — region of Central Europe now located mostly in Poland, with small parts in the Czech Rep
+  0.76  Q27394     place                    Southern Africa (1)                             Southern Africa — southernmost region of Africa
+  0.68  Q4385654   place                    Spanish Main (1)                                Spanish Main — historical region
+  0.82  Q154759    person       1865–1952   Sven Hedin (1)                                  Sven Hedin — Swedish geographer, topographer, explorer, photographer, travel writer and illustrato
+  0.58  Q8462      person       1336–1405   Tamerlane (1)                                   Timur — the founder of the Timurid Empire (1370–1405)
+  0.56  Q237901    place                    Tarim (1)                                       Tarim River — river in the People's Republic of China
+  0.73  Q917319    place                    Torres Vedras (1)                               Torres Vedras — municipality in Lisboa District, Portugal
+  0.37  Q58767     null                     Trans-Siberian (1)                              Trans-Siberian railway — railway line between Moscow, the Russian Far East and the Sea of Japan
+  0.40  Q39473     place                    Transylvanian (1)                               Transylvania — historical and geographical region in the central and western part of Romania
+  0.72  Q101978    organisation 1485–1603   Tudor (1)                                       House of Tudor — Welsh royal house
+  0.81  Q7328      person       1469–1524   Vasco da Gama (1)                               Vasco da Gama — Portuguese explorer (c. 1460s – 1524)
+  0.75  Q641       polity       421–        Venice (1)                                      Venice — capital city of Veneto, Italy
+  0.84  Q959       place        1860–       Vladivostok (1)                                 Vladivostok — Russian city and the administrative center of Primorsky Krai
+  0.66  Q626       place                    Volga (1)                                       Volga — river in Russia; the longest river in Europe
+  0.65  Q131691    person       1769–1852   Wellington (1)                                  Arthur Wellesley, 1st Duke of Wellington — British Field Marshal, Prime Minister of the United Kin
+  0.73  Q1191358   place                    Western Siberia (1)                             Western Siberia — geographic region
+  0.49  Q1024673   place                    Wirballen (1)                                   Virbalis — city in Lithuania
+  0.61  Q5413      place                    Yangtse (1)                                     Yangtze River — longest river in Asia and third-longest in the world
+  0.38  Q297047    null         1532–1585   Yermak the Cossack (1)                          Yermak Timofeyevich — Russian cossack explorer and pirate
+
+Review: not fed until a human flips them (overrides): 1
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.83  Q134514    place        1859–       Suez (1)                                        Suez — seaport city in Suez Governorate, Egypt
+        the name is its label; 1859–, in the era 1500–1904; 91 sitelinks; 1 mention; next: Q110021925 Suez; held: "Suez" tags Q899 in the book now
+
+Book-only names: 25, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Euro-Asia": 'Q5401', // Eurasia (in the shelf)
+  "Britain": 'Q174193', // United Kingdom of Great Britain and Ireland (in the shelf)
+  "Carpathian": 'Q1288', // Carpathians (in the shelf)
+  "Hogarth": 'Q3556340', // David George Hogarth (in the shelf)
+  "President": 'Q507802', // Clements Markham (in the shelf)
+  "Romans": 'Q1747689', // Ancient Rome (in the shelf)
+  "Ural": 'Q35600', // Ural Mountains (in the shelf)
+  "Cape": 'Q4092', // Cape of Good Hope (in the shelf)
+  "Indian": 'Q1239', // Indian Ocean (in the shelf)
+  "Persian": 'Q34675', // Persian Gulf (in the shelf)
+  "America": 'Q828', // Americas (in the shelf)
+  "Chalons": 'Q139808', // Battle of the Maureaco Fields (in the shelf)
+  "Yenesei": 'Q78707', // Yenisei (in the shelf)
+  "Alexander": 'Q8409', // Alexander the Great (in the shelf)
+  "Eastern Plain of Europe": 'Q191862', // East European Plain (in the shelf)
+  "Freeman": 'Q1292269', // Edward Augustus Freeman (in the shelf)
+  "Ghenghiz Khan": 'Q720', // Genghis Khan (in the shelf)
+  "Ilkhan": 'Q178084', // Ilkhanate (in the shelf)
+  "Mahometanism": 'Q432', // Islam (in the shelf)
+  "Malay": 'Q208643', // Malay Archipelago (in the shelf)
+  "Mississippi": 'Q1497', // Mississippi River (in the shelf)
+  "Monroe": 'Q181026', // Monroe Doctrine (in the shelf)
+  "Pope Leo": 'Q43954', // Leo I (in the shelf)
+  "Scott": 'Q102527', // Robert Falcon Scott (in the shelf)
+  "Yermak the Cossack": 'Q297047', // Yermak Timofeyevich (in the shelf)
+
+Skipped by the overrides: 57
+  "Russian" (11) → Q34266 Russian Empire: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "European" (10) → Q46 Europe: an adjective: “European history”, “European civilization” (20 December 2026)
+  "Roman" (10) → Q202458 Roman: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Greek" (8) → Q9129 Greek: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Asiatic" (7) → Q51614 Anatolia: an adjective: “Asiatic invasion”, “the Asiatic hammer” (20 December 2026)
+  "British" (5) → Q6373 British Museum: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Columbian" (5) → Q432637 George Washington University: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Saracen" (4) → Q104863741 Saracen: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Egyptian" (3) → Q173959 Al-Azhar University: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Huns" (3) → Q22869 Hunspach: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Saracens" (3) → Q20264132 Saracens and Crusaders: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Turanian" (3) → Q575516 Turan Depression: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Turkish" (3) → Q12560 Ottoman Empire: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Turks" (3) → Q20531759 Turks: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Avars" (2) → Q4055407 Avarsky Okrug: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Central Asian" (2) → Q635111 history of Central Asia: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Far Eastern" (2) → Q4154231 Far Eastern Shipping Company: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Franks" (2) → Q167654 Frans Hals: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "French" (2) → Q30971 French Polynesia: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Mangi" (2) → Q26530 Jeongjo of Joseon: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Mongols" (2) → Q15903794 Mongols of Eight Banners: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Slav" (2) → Q4686 Slavonski Brod: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Teuton" (2) → Q48189 Teutonic Order: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Alaska" (1) → Q156684 Alaska Range: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Alpine" (1) → Q1286 Alps: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "American" (1) → Q16641 American Samoa: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Arab" (1) → Q1828555 Arabic script: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Asa" (1) → Q16641 American Samoa: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "August" (1) → Q84 London: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Austrian" (1) → Q131964 Austrian Empire: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Boer" (1) → Q215112 Second Boer War: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Bulgarian" (1) → Q219 Bulgaria: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Celtic" (1) → Q19593 Celtic F.C.: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Celts" (1) → Q19593 Celtic F.C.: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Chinese" (1) → Q8733 Qing dynasty: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Christian" (1) → Q160422 Theo van Doesburg: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Cossack" (1) → Q212439 Cossack Hetmanate: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Danish" (1) → Q756617 Kingdom of Denmark: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Danubian" (1) → Q1241026 Danubian Plain: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "English" (1) → Q34640 English Channel: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Hellenic" (1) → Q41 Greece: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Iam" (1) → Q310916 Iamblichus: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Kegan Paul" (1) → Q5079707 Charles Kegan Paul: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Khazar" (1) → Q5484 Caspian Sea: “the Khazar sea”: the Khazars’ name, left untagged with the people (20 December 2026)
+  "Lombardy" (1) → Q490 Milan: “Lombardy” (c01-p07): the region; its item is the region of 1948, after the paper, and no item of the time is fed (20 December 2026)
+  "Magyar" (1) → Q28 Hungary: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Magyars" (1) → Q714056 Deleni: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Middle Eastern" (1) → Q51615 history of the Middle East: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Near Eastern" (1) → Q48214 Near East: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Norman" (1) → Q40347 Norman: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Oriental" (1) → Q77 Uruguay: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Scythian" (1) → Q749834 Scythian: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Semitic" (1) → Q34049 Semitic: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Slavonic" (1) → Q1727398 Slavonice: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Society" (1) → Q36380 Society of Jesus: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Syrian" (1) → Q200441 Antioch: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+  "Tartar" (1) → Q8733 Qing dynasty: a people or an adjective: left untagged, as the shelf leaves peoples (or, for Alaska, “her rulers have parted with Alaska”: Russian America, which the lake has no item of the time for; August, Iam, Society, Asa: no names; Kegan Paul: the publisher of a note’s citation) (20 December 2026)
+
+Unresolved: 76
+  "Goths" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p05: … of France was forced upon competing Franks, [Goths], and Romans by the Huns at Chalons, and in t…
+  "Pusstas" (3): no candidate fits: Q77030031 Pußtasiedlung (undated and little known (0 sitelinks): a namesake)
+        c01-p06: …A detached area of steppes, known locally as [Pusstas], now largely cultivated, occupied the plain …
+  "Euro-Asiatic" (2): Wikidata has no item of that name
+        c01-p18: …access, and wrapping her influence round the [Euro-Asiatic] land-power which had hitherto threatened her…
+  "Germans" (2): no candidate fits: Q2429732 Germansweek (undated and little known (11 sitelinks): a namesake); Q779169 Germans Abroad (undated and little known (3 sitelinks): a namesake); Q265891 Germansen River (undated and little known (5 sitelinks): a namesake)
+        c01-p08: …f the great peoples around—the Russians, the [Germans], the French, the Italians, and the Byzantine…
+  "Græco-Slav" (2): Wikidata has no item of that name
+        c02-p06: …rce Mr. Amery’s objection to Mr. Mackinder’s [Græco-Slav]. I am afraid I cannot accept that division o…
+  "Greeks" (2): no candidate fits: Q141446915 Greeks (undated and little known (1 sitelinks): a namesake)
+        c01-p17: …Thalassic stage of civilization, that of the [Greeks] and Romans. The Saracens and the Vikings hel…
+  "Khazars" (2): no candidate fits: Q4414898 Khazarsky selsoviet (undated and little known (2 sitelinks): a namesake)
+        c01-p07: …c peoples— Huns, Avars, Bulgarians, Magyars, [Khazars], Patzinaks, Cumans, Mongols, Kalmuks. Under …
+  "Mongolians" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p04: … India. But we must remember that before the [Mongolians] spread, there were other Central Asian tribe…
+  "Nearer East" (2): Wikidata has no item of that name
+        c01-p15: …Seas, or, as it is more often described, the [Nearer East], is in large measure deprived of moisture by…
+  "Prof" (2): no candidate fits: Q17489794 Prof (first dated 1984, after 1904)
+        c01-p05: The late [Prof]. Freeman held that the only history which co…
+  "According" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p15: …d in a vast crescent, accessible to shipmen. [According] to physical conformation, these regions are …
+  "Aryans" (1): no candidate fits: Q139705206 Aryans and British India (undated and little known (0 sitelinks): a namesake); Q119059170 Aryansh Sharma (first dated 2004, after 1904); Q130802068 Aryansh Singla (undated and little known (0 sitelinks): a namesake)
+        c02-p04: …themselves first occupied—the Scyths and the [Aryans]—and that they did find their way into India.…
+  "Asiatics" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p07: … of Chalons, making common cause against the [Asiatics], who were unconsciously: welding together mo…
+  "Atlas" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p06: …l maps, such as that contained in the Oxford [Atlas], will reveal the fact that not merely is the…
+  "Attila the Huns" (1): Wikidata has no item of that name
+        c01-p07: …, Patzinaks, Cumans, Mongols, Kalmuks. Under [Attila the Huns] established themselves in the midst of the P…
+  "Beyond" (1): no candidate fits: Q18205509 Beyond Meat (first dated 2009, after 1904); Q140053325 Beyond (dated 1960, after 1904)
+        c01-p06: …cross between the Baltic and the Black seas. [Beyond] this, in Peninsular Europe, the woods spread…
+  "Brachy-Cephalic" (1): Wikidata has no item of that name
+        c01-p10: …r, which the anthropologists characterize as [Brachy-Cephalic], driven westward from Brachy-Cephalic Asia t…
+  "Brachy-Cephalic Asia" (1): Wikidata has no item of that name
+        c01-p10: …ize as Brachy-Cephalic, driven westward from [Brachy-Cephalic Asia] through Central Europe into France, is appar…
+  "British Imperial" (1): no candidate fits: Q139684322 British Imperialism in the Nineteenth Century (undated and little known (0 sitelinks): a namesake)
+        c01-p28: … be the strategical function of India in the [British Imperial] system? Is not’ this the idea underlying Mr.…
+  "Bulgarians" (1): no candidate fits: Q29933863 Bulgarians overrun the Turkish positions (first dated 1912, after 1904)
+        c01-p07: …on of Turanian nomadic peoples— Huns, Avars, [Bulgarians], Magyars, Khazars, Patzinaks, Cumans, Mongol…
+  "Byzantine Greek" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-n21: …ill think it substantially correct. Even the [Byzantine Greek] would have been other than he was had Rome c…
+  "Byzantine Greeks" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p08: …e Germans, the French, the Italians, and the [Byzantine Greeks]. That they stimulated healthy and powerful r…
+  "Cabinet" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p03: …of it was not occupied by the members of the [Cabinet], for I gathered that in Mr. Mackinder’s pape…
+  "Carthaginians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p05: …y, you find the Romans, in order to beat the [Carthaginians], became a sea-power as well as a land-power;…
+  "Christianized" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p20: …nize the Greek. The Teuton was civilized and [Christianized] by the Roman, the Slav in the main by the Gr…
+  "Cumans" (1): no candidate fits: Q799853 Commanster (undated and little known (4 sitelinks): a namesake); Q139685087 Cumans and Tatars (undated and little known (0 sitelinks): a namesake)
+        c01-p07: …rs, Bulgarians, Magyars, Khazars, Patzinaks, [Cumans], Mongols, Kalmuks. Under Attila the Huns est…
+  "Director of the London School of Economics" (1): Wikidata has no item of that name
+        c01-p01: …er in Geography in the University of Oxford; [Director of the London School of Economics] and Political Science.[1]
+  "Dneiper" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p10: …ltic element in the river-names Don, Donetz, [Dneiper], Dneister, and Danube may possibly betoken t…
+  "Dneister" (1): Wikidata has no item of that name
+        c01-p10: …ent in the river-names Don, Donetz, Dneiper, [Dneister], and Danube may possibly betoken the passage…
+  "Dolico-Cephalic" (1): Wikidata has no item of that name
+        c01-p10: … between the northern, western, and southern [Dolico-Cephalic] populations, and may very probably have been…
+  "Dominantly" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p15: …re suitable for the operations of the nomad. [Dominantly], however, it is marginal, for sea-gulfs and …
+  "Elizabethan Englishmen" (1): Wikidata has no item of that name
+        c02-p05: …s when they ruled the Mediterranean, and the [Elizabethan Englishmen] when they harried the Spanish Main. Coming t…
+  "Euro-Asian" (1): no candidate fits: Q16647674 Euro-Asian Federation of Evangelical Christians-Baptists Unions (undated and little known (1 sitelinks): a namesake); Q4288088 Euro-Asian council for standardization, metrology and certification (first dated 1992, after 1904); Q139945978 Euro-Asian Geophysical Society (first dated 1992, after 1904)
+        c02-p03: …and state rising on the opposite side of the [Euro-Asian] continent, and I see no reason at ail to sup…
+  "Europes" (1): no candidate fits: Q458 European Union (first dated 1993, after 1904); Q35572 Union of European Football Associations (first dated 1954, after 1904); Q192247 European Investment Bank (first dated 1958, after 1904)
+        c01-p18: … hitherto threatened her very existence. New [Europes] were created in the vacant lands discovered …
+  "Five Seas" (1): no candidate fits: Q5456124 Five Seasons of Angel (dated 2004, after 1904); Q141673749 Five Seasons of Charlie Francis (dated 2025, after 1904)
+        c01-p15: …. The third, coinciding with the land of the [Five Seas], or, as it is more often described, the Near…
+  "German" (1): no candidate fits: Q16957 East Germany (first dated 1949, after 1904); Q183 Germany (first dated 1949, after 1904); Q189266 Eastern Front (first dated 1941, after 1904)
+        c01-p24: …the continental railway freight. English and [German] coals are said to compete on such terms midw…
+  "Graeco-Slav" (1): Wikidata has no item of that name
+        c01-p20: …er times embarked upon the ocean; it was the [Graeco-Slav] who rode over the steppes, conquering the Tu…
+  "Hence" (1): no candidate fits: Q138569371 Hence (undated and little known (0 sitelinks): a namesake); Q5713089 Henceforward... (undated and little known (1 sitelinks): a namesake); Q114403004 Hence J M Verhagen (undated and little known (0 sitelinks): a namesake)
+        c01-p30: …ble and more nearly constant than the human. [Hence] we should expect to find our formula apply e…
+  "Herodotian" (1): Wikidata has no item of that name
+        c01-p10: …tic series. The Scythians of the Homeric and [Herodotian] accounts, drinking the milk of mares, obviou…
+  "Hunnish" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p10: It is likely that even the [Hunnish] invasion was by no means the first of the As…
+  "Inner Europe" (1): Wikidata has no item of that name
+        c01-p15: …into Hungary. Vienna stood in the gateway of [Inner Europe], withstanding the nomadic raids, both those …
+  "Italians" (1): no candidate fits: Q19887567 Italians (undated and little known (0 sitelinks): a namesake)
+        c01-p08: …d—the Russians, the Germans, the French, the [Italians], and the Byzantine Greeks. That they stimula…
+  "January" (1): no candidate fits: Q223786 January Jones (first dated 1978, after 1904); Q117454349 January (undated and little known (0 sitelinks): a namesake)
+        c01-n03: [1] Read at the Royal Geographical Society, [January] 25, 1904.
+  "Japanese" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p31: … the Chinese, for instance, organized by the [Japanese], to overthrow the Russian Empire and conquer…
+  "July" (1): no candidate fits: Q16183076 July (first dated 1980, after 1904)
+        c01-p06: …ear the Baltic and White seas is deferred to [July] and August. In the south the later summer is…
+  "June" (1): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c01-p06: …wed by rains whose maximum occurs in May and [June] beside the Black sea, but near the Baltic an…
+  "Kalmuks" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p07: …agyars, Khazars, Patzinaks, Cumans, Mongols, [Kalmuks]. Under Attila the Huns established themselve…
+  "Latinize the Greek" (1): Wikidata has no item of that name
+        c01-p20: …ing consequences than the failure of Rome to [Latinize the Greek]. The Teuton was civilized and Christianized …
+  "Little Gobi of Manchuria" (1): Wikidata has no item of that name
+        c01-p12: …000 miles from the Pusstas of Hungary to the [Little Gobi of Manchuria], and, except in their westernmost extremity,…
+  "Lower Asia" (1): Wikidata has no item of that name
+        c01-p16: …phrates and Nile and of the smaller oases of [Lower Asia]. They created a great empire by availing the…
+  "Mongol Khans of Kipchak" (1): Wikidata has no item of that name
+        c01-p07: …he northern forest was held tributary to the [Mongol Khans of Kipchak], or “the Steppe,” and Russian development wa…
+  "Norse Varangians" (1): Wikidata has no item of that name
+        c01-p08: … the Dnieper to Kief, just as beforehand the [Norse Varangians] had descended the same river on their way to…
+  "North Germany" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p05: … struggle against France in comradeship with [North Germany]. What I may describe as the literary concept…
+  "Ormerzd" (1): Wikidata has no item of that name
+        c02-p10: …e very dawn of history, the struggle between [Ormerzd] and Ahriman, and he has shown us how that st…
+  "Ottoman Turks" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p03: …ed margin. For instance, the movement of the [Ottoman Turks], and before that the Turkish movements upon …
+  "Parthians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p05: …he difficulty the Roman legions had with the [Parthians]; and I think we can find a very much more re…
+  "Patzinaks" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p07: …— Huns, Avars, Bulgarians, Magyars, Khazars, [Patzinaks], Cumans, Mongols, Kalmuks. Under Attila the …
+  "Peninsular Europe" (1): Wikidata has no item of that name
+        c01-p06: …e Baltic and the Black seas. Beyond this, in [Peninsular Europe], the woods spread on through the plains of G…
+  "Political Science" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p01: …rector of the London School of Economics and [Political Science].[1]
+  "Potamic" (1): no candidate fits: Q1011094 Burg Bodman (undated and little known (2 sitelinks): a namesake)
+        c01-p17: …igation of oceanic rivers that was based the [Potamic] stage of civilization, that of China on the …
+  "Races of Europe" (1): Wikidata has no item of that name
+        c01-n11: [2] See ‘The [Races of Europe],’ by Prof. W. Z. Ripley (Kegan Paul, 1900).
+  "Red" (1): no candidate fits: Q148 People's Republic of China (first dated 1949, after 1904)
+        c01-p14: …he five seas— Caspian, Black, Mediterranean, [Red], and Persian. They established themselves at…
+  "Romano-Teuton" (1): Wikidata has no item of that name
+        c01-p20: …the Slav in the main by the Greek. It is the [Romano-Teuton] who in later times embarked upon the ocean; …
+  "Russians" (1): no candidate fits: Q19216930 Russians (first dated 1923, after 1904)
+        c01-p08: …tory of each of the great peoples around—the [Russians], the Germans, the French, the Italians, and …
+  "Saxons" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p07: …tly ensuing from these raids. The Angles and [Saxons], it is quite possible, were then driven to c…
+  "Scandinavians" (1): no candidate fits: Q116814597 Scandinavians in Chicago (undated and little known (1 sitelinks): a namesake)
+        c01-p09: …teworthy that the formative influence of the [Scandinavians] was second only in significance to that of t…
+  "Scythians of the Homeric" (1): Wikidata has no item of that name
+        c01-p10: …o means the first of the Asiatic series. The [Scythians of the Homeric] and Herodotian accounts, drinking the milk o…
+  "Scyths" (1): Wikidata has no item of that name
+        c02-p04: …the Mongolians themselves first occupied—the [Scyths] and the Aryans—and that they did find their …
+  "Seljuk Turks" (1): Wikidata has no item of that name
+        c01-p14: …ee or four centuries before the Mongols, the [Seljuk Turks], emerging from Central Asia, overran by this…
+  "Teutonic Goths" (1): Wikidata has no item of that name
+        c01-p08: …ir way to Constantinople. Still earlier, the [Teutonic Goths] appear for a moment upon the Dniester, havin…
+  "Thalassic" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p17: …hat was based what has been described as the [Thalassic] stage of civilization, that of the Greeks an…
+  "Trans-Saharan Africa" (1): Wikidata has no item of that name
+        c01-p18: …rica and Australia, and in some measure even [Trans-Saharan Africa], now become to Euro-Asia. Britain, Canada, t…
+  "Varangians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p10: …rom the northern forests, like the Goths and [Varangians] of a later time. The great wedge of populati…
+  "Western Powers" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p06: …group of smaller territories tenanted by the [Western Powers]. From a physical point of view, there is, of…
+  "Western Turkestan" (1): no candidate fits: Q21652010 West Turkestan (undated and little known (6 sitelinks): a namesake)
+        c01-p12: …and Yenisei. In Europe, Western Siberia, and [Western Turkestan] the steppe lands lie low, in some places bel…
+  "Wisely" (1): no candidate fits: Q24841763 Wisely (undated and little known (4 sitelinks): a namesake); Q6166021 Wisely Series (undated and little known (3 sitelinks): a namesake); Q76430037 Hunter Baughan Wisely (undated and little known (0 sitelinks): a namesake)
+        c01-p26: … great geographical limits of her existence. [Wisely] recognizing the fundamental limits of her po…

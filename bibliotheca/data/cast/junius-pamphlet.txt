@@ -1,0 +1,870 @@
+The Crisis in the German Social-Democracy (The “Junius” Pamphlet): the cast — 514 names the lake does not know, seen at least once (Wikidata: 0 requests, 3907 answers from the cache)
+  resolved 269 into 254 records: 144 auto (fed to the lake), 110 review (fed once a human flips them); 235 unresolved; 10 skipped by the overrides
+  threshold 0.75; 116 overrides; era 1914–1915, names bound to 1916 (1916 for a name only a note uses)
+
+Auto: fed to the lake: 144
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.67  Q132603    null                     proletariat (92)                                proletariat — Social class rooted in ancient Rome, defined in Marxism as wage workers who lack the
+  0.79  Q7260      null                     imperialism (55)                                imperialism — creation of an unequal relationship between states through domination
+  0.85  Q46        place                    Europe (53)                                     Europe — terrestrial continent located in north-western Eurasia
+  0.59  Q160208    null         –1918       Reichstag (30)                                  Reichstag — parliament of Germany from 1871 to 1918
+  0.77  Q1744607   null                     class struggle (29)                             class struggle — political, economic and social struggle between classes with conflicting interest
+  0.80  Q6206      null                     capitalism (28)                                 capitalism — economic system in which individuals or firms can acquire and own the means of produc
+  0.67  Q8442      person       1815–1898   Bismarck (24)                                   Otto von Bismarck — German statesman and Chancellor (1815-1898)
+  0.77  Q177266    null                     militarism (24)                                 militarism — belief of government that it should maintain a strong military and be prepared to use
+  0.77  Q52090     null                     bourgeoisie (22)                                bourgeoisie — Social class originating among medieval European townspeople, later denoting the pro
+  0.68  Q9061      person       1818–1883   Marx (20)                                       Karl Marx — German-born philosopher (1818–1883)
+  0.85  Q23522     place                    Balkans (17) + Balkan States                    Balkans — geopolitical and cultural region of Southeast Europe
+  0.76  Q156595    null                     self-determination (13)                         self-determination — principle in international law; the right of peoples to freely choose their s
+  0.92  Q64        polity       1244–       Berlin (11)                                     Berlin — federated state, capital and largest city of Germany
+  0.95  Q66048     organisation 1870–       Deutsche Bank (11)                              Deutsche Bank — German global banking and financial services company
+  0.88  Q90        place        300 BC–     Paris (11)                                      Paris — capital and most populous city in France
+  0.76  Q48        place                    Asia (8)                                        Asia — part of terrestrial continent, mainly in the northeastern quadrant
+  0.76  Q51614     place                    Asia Minor (8)                                  Anatolia — peninsula in Western Asia
+  0.92  Q28513     polity       1867–1918   Austria-Hungary (8)                             Austria–Hungary — 1867–1918 empire in Central Europe
+  0.64  Q34787     person       1820–1895   Engels (8)                                      Friedrich Engels — German philosopher, sociologist and economist (1820–1895)
+  0.89  Q155144    place        1871–1918   Alsace-Lorraine (7)                             Alsace–Lorraine — 1871–1918 territory of the German Empire
+  0.89  Q1741      polity       100 BC–     Vienna (7)                                      Vienna — capital of and state in Austria
+  0.83  Q134817    person       1842–1918   Abdul Hamid (6) + Sultan Abdul Hamid            Abdul Hamid II — 34th Sultan of the Ottoman Empire (1876–1909)
+  0.84  Q76520     person       1840–1913   Bebel (6) + August Bebel                        August Bebel — German social democrat politician (1840–1913)
+  0.73  Q133132    place        1871–1871   Commune (6)                                     Paris Commune — revolutionary city council of Paris in 1871
+  0.81  Q65968     organisation 1001–1780   Hapsburg (6)                                    House of Habsburg — European imperial dynasty
+  0.76  Q11767     polity                   Mesopotamia (6)                                 Mesopotamia — historical region within the Tigris–Euphrates river system
+  0.82  Q656       place        1703–       Petersburg (6)                                  Saint Petersburg — federal city and former capital of Russia
+  0.73  Q15        place                    Africa (5)                                      Africa — continent
+  0.56  Q55        polity       1795–       Holland (5)                                     Netherlands — one of the four autonomous countries of the Kingdom of the Netherlands; with territo
+  0.64  Q75886     person       1871–1919   Liebknecht (5)                                  Karl Liebknecht — German socialist, editor, and co-founder of the Spartacus League (1871-1919)
+  0.80  Q13924     place                    Adriatic (4)                                    Adriatic Sea — body of water between the Italian Peninsula and the Balkan Peninsula
+  0.82  Q188736    polity                   Bosnia (4)                                      Bosnia — historical country in central Europe
+  0.81  Q16869     place        330–1922    Constantinople (4)                              Constantinople — capital of the Eastern Roman, Latin and Ottoman Empires, currently Istanbul, Turk
+  0.71  Q159656    organisation             Krupp (4)                                       Krupp — industrial dynasty from Essen, Germany
+  0.71  Q4918      place                    Mediterranean (4)                               Mediterranean Sea — sea between Europe, Africa and Asia
+  0.66  Q77845     person       1869–1956   Rohrbach (4) + Paul Rohrbach                    Paul Rohrbach — German politician (1869-1956)
+  0.89  Q170525    place        1505–       Agadir (3)                                      Agadir — city in Morocco
+  0.52  Q98152     person       1846–1907   Auer (3) + Ignatz Auer                          Ignaz Auer — German politician (1846–1907)
+  0.72  Q78        place                    Basel (3)                                       Basel — city on the Rhine in Switzerland
+  0.57  Q7721      person       1808–1873   Bonaparte (3)                                   Napoleon III — President of the Second French Republic, Emperor of the Second French Empire and la
+  0.57  Q60113     person       1849–1929   Buelow (3)                                      Bernhard von Bülow — German and Prussian politician (1849–1929)
+  0.80  Q43063     person       1863–1914   Franz Ferdinand (3) + Archduke Franz Ferdinand  Archduke Franz Ferdinand of Austria — heir presumptive to the throne of Austria-Hungary (1863–1914
+  0.67  Q75784     person       1825–1864   Lassalle (3)                                    Ferdinand Lassalle — German jurist and socialist (1825–1864)
+  0.80  Q84        place        47–         London (3)                                      London — capital and largest city of England and the United Kingdom
+  0.84  Q674911    organisation 1890–2001   Mannesmann (3)                                  Mannesmann — former German company
+  0.58  Q3640      place                    Angora (2)                                      Ankara — capital of Turkey
+  0.63  Q31945     place                    Arabia (2)                                      Arabian Peninsula — peninsula in Western Asia
+  0.69  Q3711      place                    Belgrade (2)                                    Belgrade — capital and largest city of Serbia
+  0.65  Q77113     person       1856–1921   Bethmann-Hollweg (2)                            Theobald von Bethmann Hollweg — German politician (1856–1921)
+  0.81  Q166       place                    Black Sea (2)                                   Black Sea — sea between Europe and Asia
+  0.69  Q6514      place                    Dardanelles (2)                                 Dardanelles — strait in northwestern Turkey
+  0.70  Q27231     place                    East Asia (2)                                   East Asia — eastern region of Asia
+  0.75  Q3038      place                    Helgoland (2)                                   Heligoland — municipality in Schleswig-Holstein, Germany
+  0.49  Q83969     organisation 1100–       Hohenzollern (2)                                House of Hohenzollern — German royal and imperial dynasty
+  0.76  Q2510606   organisation 1900–       International Bureau (2) + International Socia  International Socialist Bureau — permanent organization of the Second International
+  0.75  Q129649    place                    Ismid (2)                                       İzmit — central district and city of Kocaeli in Turkey
+  0.66  Q12688     person       1859–1914   Jaurès (2)                                      Jean Jaurès — French / Occitan socialist leader (1859-1914)
+  0.70  Q76586     person       1854–1938   Kautsky (2)                                     Karl Kautsky — Czech-Austrian Marxist theorist (1854–1938)
+  0.88  Q1707      polity       1242–       Kiel (2)                                        Kiel — German city, capital of Schleswig-Holstein
+  0.61  Q150652    person       1797–1888   King William (2)                                Wilhelm I — 19th-century German Emperor and King of Prussia (1797–1888)
+  0.62  Q4120832   place        1255–1945   Koenigsberg (2)                                 Königsberg — historic capital of East Prussia, since 1945 Russian territory
+  0.56  Q79857     place        700 BC–     Konia (2)                                       Konya — metropolitan municipality in Central Anatolia, Turkey
+  0.49  Q63386     person       1805–1882   Manteuffel (2)                                  Otto Theodor von Manteuffel — Prussian politician (1805-1882)
+  0.27  Q3699      null         1848–       March Revolution (2)                            Revolutions of 1848 in the German states — German part of the Revolutions of 1848
+  0.84  Q9077      person       1393 BC–1273 BC Moses (2)                                       Moses — Abrahamic prophet said to have led the Israelites out of Egypt
+  0.80  Q2090      place                    Nuremberg (2)                                   Nuremberg — city in Middle Franconia, Bavaria, Germany
+  0.74  Q1711      polity                   Potsdam (2)                                     Potsdam — capital city of the German state of Brandenburg
+  0.85  Q17151     place        315 BC–     Saloniki (2)                                    Thessaloniki — city in Macedonia, Greece
+  0.74  Q7525      place        1783–       Sebastopol (2)                                  Sevastopol — port city in Crimea, disputed between Ukraine and Russia
+  0.60  Q3579      place        601 BC–     Tripolis (2)                                    Tripoli — capital city of Libya
+  0.58  Q384       place                    Ueskub (2)                                      Skopje — capital city of North Macedonia
+  0.74  Q187843    place                    Vosges (2)                                      Vosges Mountains — medium mountain range in France
+  0.50  Q62191     person       1784–1877   Wrangel (2)                                     Friedrich Graf von Wrangel — Field Marshal of Prussia (1784-1877)
+  0.63  Q484552    place                    Algeciras (1)                                   Algeciras — municipality and city in the province of Cádiz, Spain
+  0.74  Q151985    place                    Ardennes (1)                                    Ardennes — low mountain range in Belgium, France, Luxembourg and Germany
+  0.50  Q1530      place        762–        Bagdad (1)                                      Baghdad — capital city of Iraq
+  0.77  Q9248      place                    Baku (1)                                        Baku — capital of Azerbaijan
+  0.61  Q545       place                    Baltic (1)                                      Baltic Sea — inland sea of the Atlantic Ocean basin
+  0.64  Q93371     person       1863–1942   Berchtold (1)                                   Leopold Berchtold — Austro-Hungarian politician (1863-1942)
+  0.48  Q71308     person       1849–1930   Bernhardi (1)                                   Friedrich von Bernhardi — Prussian cavalry general and military historian (1849-1930)
+  0.72  Q35958     place                    Bosphorus (1)                                   Bosporus Strait — narrow strait in northwestern Turkey
+  0.48  Q58389     organisation 1272–       Bourbons (1)                                    House of Bourbon — European royal house of French origin
+  0.61  Q40738     place        202–        Brussa (1)                                      Bursa — city in Bursa province in western Turkey
+  0.70  Q239       place                    Brussels (1)                                    Brussels — municipality in the Brussels-Capital Region and capital of Belgium
+  0.73  Q1288      place                    Carpathians (1)                                 Carpathians — mountain range in Central and Eastern Europe
+  0.65  Q18869     place                    Caucasus (1)                                    Caucasus — region spanning Europe and Asia
+  0.71  Q27509     place                    Central Europe (1)                              Central Europe — region of Europe
+  0.70  Q152283    organisation 1914–1918   Central Powers (1)                              Central Powers — military coalition in World War I
+  0.76  Q2795      place                    Chemnitz (1)                                    Chemnitz — city in Saxony, Germany
+  0.69  Q365       place                    Cologne (1)                                     Cologne — most populous city in North Rhine-Westphalia, Germany
+  0.82  Q3766      place        2000 BC–    Damascus (1)                                    Damascus — capital and largest city of Syria
+  0.77  Q1653      place                    Danube (1)                                      Danube — second-longest river in Europe
+  0.46  Q83285     place                    Durazzo (1)                                     Durrës — city in Albania
+  0.73  Q27407     place                    Eastern Africa (1)                              East Africa — easterly region of the African continent
+  0.70  Q335187    person       1862–1933   Edward Grey (1)                                 Edward Grey, 1st Viscount Grey of Fallodon — British Liberal statesman (1862-1933)
+  0.67  Q1644      place                    Elbe (1)                                        Elbe — major river in Central Europe
+  0.78  Q215669    organisation 1914–1918   Entente (1)                                     Allies of the First World War — opposing side to the Central Powers in World War I
+  0.52  Q168866    place                    Eskishehir (1)                                  Eskişehir — metropolitan municipality in Central Anatolia, Turkey
+  0.76  Q34589     place                    Euphrates (1)                                   Euphrates — river in Asia
+  0.80  Q1794      place        100–        Frankfurt (1)                                   Frankfurt — most populated city of Hesse, Germany
+  0.58  Q57760     person       1843–1916   Goltz Pascha (1)                                Colmar Freiherr von der Goltz — Field marshal and military writer (1843-1916)
+  0.63  Q67018     person       1872–1924   Helfferich (1)                                  Karl Theodor Helfferich — German politician, diplomat and banker (1872-1924)
+  0.71  Q130875    organisation 1079–1318   Hohenstaufen (1)                                House of Hohenstaufen — German dynasty
+  0.66  Q3150      place                    Jena (1)                                        Jena — city in Thuringia, Germany
+  0.38  Q88367     person       1805–1877   Johann Jacobi (1)                               Johann Jacoby — Prussian politician (1805-1877)
+  0.65  Q923619    person       1809–1880   Jules Favre (1)                                 Jules Favre — French politician and lawyer (1809-1880)
+  0.59  Q47700     place                    Kalahari (1)                                    Kalahari Desert — desert in southern Africa
+  0.77  Q2079      place                    Leipzig (1)                                     Leipzig — largest city in Saxony, Germany
+  0.43  Q90642     person       1838–1902   Lieber (1)                                      Ernst Maria Lieber — German politician (1838-1902)
+  0.74  Q3992      place        800–        Liége (1)                                       Liège — city of the province of Liège within the region of Wallonia, in Belgium, Europe
+  0.65  Q597       place                    Lisbon (1)                                      Lisbon — municipality and capital city of Portugal
+  0.75  Q134982    person       1863–1945   Lloyd George (1)                                David Lloyd George — Prime Minister of the United Kingdom from 1916 to 1922
+  0.72  Q12702     person       1864–1958   Lord Robert Cecil (1)                           Robert Cecil — lawyer, politician and diplomat in the United Kingdom (1864-1958)
+  0.76  Q355112    person       1811–1882   Louis Blanc (1)                                 Louis Blanc — French politician and historian (1811-1882)
+  0.66  Q81126     place                    Manchuria (1)                                   Manchuria — geographic region in Northeast Asia
+  0.57  Q41180     null         1792–       Marseillaise (1)                                La Marseillaise — national anthem of France
+  0.64  Q649       place                    Moscow (1)                                      Moscow — capital and most populous city of Russia
+  0.83  Q1726      place        1158–       Munich (1)                                      Munich — capital and most populous city of Bavaria, Germany
+  0.72  Q27381     place                    North Africa (1)                                North Africa — northernmost region of the African continent
+  0.76  Q34675     place                    Persian Gulf (1)                                Persian Gulf — extension of the Indian Ocean
+  0.54  Q1770      place                    Reval (1)                                       Tallinn — capital and most populous city of Estonia
+  0.68  Q584       place                    Rhine (1)                                       Rhine — river in Western Europe to the North Sea
+  0.82  Q8581      person       1138–1193   Saladin (1)                                     Saladin — Sultan of Egypt and founder of the Ayyubid dynasty (1137–1193)
+  0.77  Q21195     place                    Scandinavia (1)                                 Scandinavia — region in Northern Europe
+  0.65  Q326339    place        675 BC–     Scutari (1)                                     Üsküdar — district of İstanbul, northwestern Turkey
+  0.80  Q203308    place        1889–       Shimonoseki (1)                                 Shimonoseki — city in Yamaguchi Prefecture, Japan
+  0.71  Q5428      place                    Siberia (1)                                     Siberia — geographical region of Russia comprising North Asia
+  0.71  Q182428    place                    Silistria (1)                                   Silistra — city in Silistra municipality, Silistra oblast, Bulgaria
+  0.71  Q599416    place                    Sinope (1)                                      Sinop — central district and city in Sinop Province, Turkey
+  0.71  Q35997     place        3000 BC–    Smyrna (1)                                      İzmir — city in İzmir Province, Turkey
+  0.61  Q49768     organisation 1863–       Social Democratic (1)                           Social Democratic Party of Germany — centre-left political party in Germany
+  0.83  Q2942      place        1067–       Solingen (1)                                    Solingen — city in North Rhine-Westphalia, Germany
+  0.64  Q1022      polity                   Stuttgart (1)                                   Stuttgart — city on the Neckar river and capital of the federal state Baden-Württemberg, Germany
+  0.73  Q17252     place                    Thibet (1)                                      Tibet — plateau region in west China
+  0.50  Q5738      person       1797–1877   Thiers (1)                                      Adolphe Thiers — President of France from 1871 to 1873 (1797-1877)
+  0.76  Q35591     place                    Tigris (1)                                      Tigris — river flowing from Turkey through Iraq and Syria
+  0.57  Q622778    place                    Tonkin (1)                                      Tonkin — northern part of Vietnam, to the west of the Gulf of Tonkin
+  0.63  Q494665    person       1860–1930   Troelstra (1)                                   Pieter Jelles Troelstra — Dutch politician (1860-1930)
+  0.53  Q170322    polity                   Tsingtau (1)                                    Qingdao — prefecture-level city in Shandong, China
+  0.80  Q366845    person       1852–1918   Victor Adler (1)                                Victor Adler — foreign minister of Austria, editor (1852–1918)
+  0.71  Q27293     place                    Western Asia (1)                                West Asia — western region of Asia
+  0.59  Q46242     place        1279–       Wiener Hofburg (1)                              Hofburg Palace — palace located in Vienna, Austria
+  0.79  Q20127     person       1826–1900   Wilhelm Liebknecht (1)                          Wilhelm Liebknecht — German journalist, writer and socialist politician (1826–1900)
+  0.70  Q22741     place                    Zabern (1)                                      Saverne — commune in Bas-Rhin, France
+
+Review: not fed until a human flips them (overrides): 110
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.66  Q1693      place                    German (190) + North Sea                        North Sea — marginal sea of the Atlantic Ocean
+        the name is its label; undated; 195 sitelinks; 1 mention; next: Q1247 Caribbean Sea; also as North Sea (1)
+  0.71  Q34266     polity       1721–1917   Russian (66)                                    Russian Empire — former empire in Eurasia and North America (1721–1917)
+        the name is one word of its name; 1721–1917, in the era 1914–1915; 156 sitelinks; 66 mentions; next: Q649 Moscow; held: Q649 Moscow is close behind
+  0.63  Q46        place                    European (49)                                   Europe — terrestrial continent located in north-western Eurasia
+        the name is one word of its name; undated; 408 sitelinks; 49 mentions; next: Q21200 Germanic languages; held: Q21200 Germanic languages is close behind
+  0.64  Q84        place        47–         August (33)                                     London — capital and largest city of England and the United Kingdom
+        only the start of its name matches; 47–, in the era 1914–1915; 357 sitelinks; 33 mentions; next: Q75886 Karl Liebknecht; held: only the start of its name matches; Q75886 Karl Liebknecht is close behind
+  0.68  Q131964    polity       1804–1867   Austrian (25)                                   Austrian Empire — Central European multinational empire from 1804 to 1867
+        the name is one word of its name; 1804–1867, before the era; 105 sitelinks; 25 mentions; next: Q41358 Styria; held: Q41358 Styria is close behind; "Austria" tags Q28513 in the book now
+  0.65  Q23522     place                    Balkan (25)                                     Balkans — geopolitical and cultural region of Southeast Europe
+        the name is one word of its name; undated; 193 sitelinks; 25 mentions; next: Q170427 Balkan Mountains
+  0.60  Q34640     place                    English (25)                                    English Channel — arm of the Atlantic Ocean that separates southern England from northern France
+        the name is one word of its name; undated; 130 sitelinks; 25 mentions; next: Q2017605 English; held: Q2017605 English is close behind
+  0.70  Q46083     war          1870–1871   Prussian (21) + Franco-German                   Franco-Prussian War — 1870–1871 military conflict of the Second French Empire versus Prussia and i
+        the name is one word of its name; 1870–1871, before the era; 98 sitelinks; 20 mentions; next: Q706042 Prussian Army; also as Franco-German (1)
+  0.72  Q51614     place                    Asiatic (10) + Anatolia                         Anatolia — peninsula in Western Asia
+        the name is one word of its name; undated; 146 sitelinks; 9 mentions; no other candidate; also as Anatolia (1)
+  0.77  Q1916168   place        1879–       Orient (7)                                      Orient — human settlement in Adair County, Iowa, United States of America
+        the name is its label; 1879–, in the era 1914–1915; 36 sitelinks; 7 mentions; next: Q77 Uruguay; held: Q77 Uruguay is close behind; a one-word name for an item known to 36 sites
+  0.67  Q115148    polity       1683–       Dutch (5)                                       Dutchess County — county in New York, United States
+        only the start of its name matches; 1683–, in the era 1914–1915; 55 sitelinks; 5 mentions; no other candidate; held: only the start of its name matches
+  0.57  Q1027274   polity                   Poles (5)                                       Polesí — village in Czechia
+        only the start of its name matches; undated; 25 sitelinks; 5 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 25 sites
+  0.69  Q1073096   place                    Servian (5)                                     Servian — commune in Hérault, France
+        the name is its label; undated; 42 sitelinks; 5 mentions; next: Q281330 Servian Wall
+  0.60  Q6373      organisation 1753–       British (4)                                     British Museum — national museum in London, United Kingdom
+        the name is one word of its name; 1753–, in the era 1914–1915; 110 sitelinks; 4 mentions; next: Q129286 British Raj; held: Q129286 British Raj is close behind
+  0.77  Q1979615   place                    Kultur (4)                                      culture of Germany — pattern of human activity and symbolism associated with Germany and its peopl
+        the name is one of its aliases; undated; 39 sitelinks; 4 mentions; no other candidate; held: a one-word name for an item known to 39 sites
+  0.65  Q1315675   work         1350–       White Book (4)                                  White Book of Rhydderch — Welsh manuscript written c. 1350
+        the name’s words are in its name; 1350, before the era; 17 sitelinks; 4 mentions; next: Q1866975 White Book of Hergest
+  0.59  Q1095      place        1839–       Belgian (3)                                     Limburg — province in Flanders, Belgium
+        the name is one word of its name; 1839–, in the era 1914–1915; 95 sitelinks; 3 mentions; next: Q1126 Luxembourg Province; held: Q1126 Luxembourg Province is close behind
+  0.73  Q8442      person       1815–1898   Chancellor (3)                                  Otto von Bismarck — German statesman and Chancellor (1815-1898)
+        the name is one word of its name; 1815–1898, before the era; 221 sitelinks; 3 mentions; no other candidate
+  0.64  Q1065269   place                    Fraternité (3)                                  Saint-Père-en-Retz — commune in Loire-Atlantique, France
+        the name is one of its aliases; undated; 43 sitelinks; 3 mentions; next: Q329103 Le Cateau-Cambrésis
+  0.59  Q302       person       7 BC–30     God (3)                                         Jesus Christ — central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)
+        the name is one word of its name; 7 BC–30, before the era; 349 sitelinks; 3 mentions; next: Q345 Mary; held: Q345 Mary is close behind
+  0.58  Q106640290 war          1894–1945   Japanese (3) + Chinese-Japanese War             Sino-Japanese Wars of 1893-1945 — pair of wars fought between the Qing Dynasty and its successor t
+        the name is one word of its name; 1894–1945, in the era 1914–1915; 0 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 0 sites; also as Chinese-Japanese War (1)
+  0.48  Q26795     organisation             Junkers (3)                                     Junkers Ju 87 — German dive bomber aircraft
+        the name is one word of its name; undated; 53 sitelinks; 3 mentions; next: Q155661 Junkers Ju 88; held: Q155661 Junkers Ju 88 is close behind
+  0.72  Q7137461   organisation 1877–2013   Parisian (3)                                    Parisian — defunct American department store chain
+        the name is its label; 1877–2013, in the era 1914–1915; 3 sitelinks; 3 mentions; next: Q29932625 Parisian; held: a one-word name for an item known to 3 sites
+  0.66  Q18        place                    America (2) + South America                     South America — continent located mainly in the southwestern quadrant of the Earth
+        the name is its label; undated; 345 sitelinks; 1 mention; next: Q828 Americas; also as South America (1)
+  0.73  Q154912    person       1903–1991   Christian (2) + Crown Prince                    Olav V of Norway — king of Norway (1957–1991)
+        the name’s words are in its name; 1903–1991, in the era 1914–1915; 69 sitelinks; 1 mention; next: Q15613397 Crown Princess Gonghoebin; also as Crown Prince (1)
+  0.65  Q3503      place                    Congo (2)                                       Congo River — river in central Africa
+        the name is one word of its name; undated; 169 sitelinks; 2 mentions; no other candidate
+  0.51  Q7835      place                    Crimean (2)                                     Crimea — Eastern European peninsula, in the Black Sea and Sea of Azov, disputed between Ukraine (d
+        the name is one word of its name; undated; 195 sitelinks; 2 mentions; next: Q254106 Crimean War; held: Q254106 Crimean War is close behind
+  0.65  Q27231     place                    Eastern Asia (2)                                East Asia — eastern region of Asia
+        the name is one of its aliases; undated; 185 sitelinks; 2 mentions; next: Q42225 Far East
+  0.65  Q28513     polity       1867–1918   Hungarian (2)                                   Austria–Hungary — 1867–1918 empire in Central Europe
+        the name is one word of its name; 1867–1918, in the era 1914–1915; 149 sitelinks; 2 mentions; next: Q168082 Hungarian State Railways
+  0.68  Q1149644   organisation 1818–       Landtag (2)                                     Landtag of Liechtenstein — legislature of Liechtenstein
+        the name is one word of its name; 1818–, in the era 1914–1915; 33 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 33 sites
+  0.62  Q83958     polity       808 BC–167 BC Macedonian (2)                                  Macedonia — ancient Hellenic kingdom
+        the name is one word of its name; 808 BC–167 BC, before the era; 103 sitelinks; 2 mentions; next: Q906685 Macedonian Orthodox Church
+  0.75  Q1816613   place                    Minster (2)                                     Minster — town in  Auglaize County, Ohio, USA
+        the name is its label; undated; 28 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 28 sites
+  0.72  Q21338674  person       1854–1937   Prohaska (2)                                    Karl Prohaska — Austrian entomologist
+        the name is one of its aliases; 1854–1937, in the era 1914–1915; 1 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 1 sites
+  0.55  Q241748    polity       1882–1918   Serbian (2)                                     Kingdom of Serbia — 1882–1918 kingdom in Southeastern Europe
+        the name is one word of its name; 1882–1918, in the era 1914–1915; 63 sitelinks; 2 mentions; next: Q188814 Serbian Orthodox Church; held: Q188814 Serbian Orthodox Church is close behind
+  0.64  Q49768     organisation 1863–       Social-Democrat (2) + Social-Democratic Party   Social Democratic Party of Germany — centre-left political party in Germany
+        the name’s words are in its name; 1863–, in the era 1914–1915; 101 sitelinks; 1 mention; next: Q303745 Social Democratic Party of Switzerland; also as Social-Democratic Party (1)
+  0.71  Q215112    war          1899–1902   South African (2) + South-African               Second Boer War — war between two Boer Republics (South African Republic and Orange Free State) an
+        the name’s words are in its name; 1899–1902, before the era; 67 sitelinks; 1 mention; no other candidate; also as South-African (1)
+  0.53  Q174044    person       1220–1263   Alexander Nevski (1)                            Alexander Nevsky — political and military figure of Kievan Rus' (1246–1263)
+        only the start of its name matches; 1220–1263, before the era; 81 sitelinks; 1 mention; next: Q17540189 Annunciation Church of the Alexander Nevsky Lavra; held: only the start of its name matches
+  0.47  Q23406     place                    Arabian (1)                                     Red Sea — seawater inlet of the Indian Ocean
+        the name is one word of its name; undated; 192 sitelinks; 1 mention; next: Q34675 Persian Gulf; held: Q34675 Persian Gulf is close behind
+  0.58  Q683724    organisation 1–          Armenian (1)                                    Armenian Apostolic Church — national church of the Armenian people
+        the name is one word of its name; 1–, in the era 1914–1915; 78 sitelinks; 1 mention; next: Q654476 khachkar
+  0.58  Q181499    place                    Baron (1)                                       Baron — commune in Gironde, France
+        the name is its label; undated; 45 sitelinks; 1 mention; next: Q839995 Baron; held: Q839995 Baron is close behind
+  0.63  Q23666     place                    Britain (1)                                     Great Britain — island in the North Atlantic Ocean off the northwest coast of continental Europe
+        the name is one of its aliases; undated; 173 sitelinks; 1 mention; next: Q174193 United Kingdom of Great Britain and Ireland
+  0.74  Q223177    place                    Casper (1)                                      Casper — city in and county seat of Natrona County, Wyoming, United States
+        the name is its label; undated; 70 sitelinks; 1 mention; no other candidate
+  0.73  Q192082    place                    Charybdis (1)                                   Charybdis — figure in Greek mythology transformed in a sea monster by Zeus
+        the name is its label; undated; 56 sitelinks; 1 mention; no other candidate
+  0.57  Q865       polity       1912–       Chinese (1)                                     Taiwan — country in East Asia
+        the name is one word of its name; 1912–, in the era 1914–1915; 317 sitelinks; 1 mention; next: Q8733 Qing dynasty; held: Q8733 Qing dynasty is close behind
+  0.71  Q2559332   person                   Cinderella (1)                                  Cinderella — Disney version of the Cinderella classic character
+        the name is its label; undated; 20 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 20 sites
+  0.52  Q212439    polity       1648–1764   Cossack (1)                                     Cossack Hetmanate — 1649–1764 Cossack state in Ukraine
+        the name is one word of its name; 1648–1764, before the era; 52 sitelinks; 1 mention; next: Q47805 Cossacks; held: Q47805 Cossacks is close behind
+  0.48  Q72785     polity       1898–1913   Cretan (1)                                      Cretan State — state on Crete between 1898-1913
+        the name is one word of its name; 1898–1913, before the era; 40 sitelinks; 1 mention; next: Q699602 Cretan War of 1645-1669; held: Q699602 Cretan War of 1645-1669 is close behind
+  0.70  Q41370     person       1040 BC–969 BC David (1)                                       David — king of Israel and Judah
+        the name is its label; 1040 BC–969 BC, before the era; 134 sitelinks; 1 mention; next: Q83155 Jacques-Louis David
+  0.50  Q159493    polity                   Deutsche Politik (1)                            politics of Germany — political system of Germany
+        only the start of its name matches; undated; 48 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.57  Q1087425   place                    Egalité (1)                                     Le Château-d'Oléron — commune in Charente-Maritime, France
+        the name is one of its aliases; undated; 42 sitelinks; 1 mention; next: Q182744 Saint-Quentin; held: Q182744 Saint-Quentin is close behind
+  0.71  Q2312564   place                    Elberfeld (1)                                   Elberfeld — town in Indiana
+        the name is its label; undated; 27 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 27 sites
+  0.47  Q472675    polity       1745–       Emperor Frederick (1)                           Frederick — city in Frederick County, Maryland, United States
+        only the start of its name matches; 1745–, in the era 1914–1915; 60 sitelinks; 1 mention; next: Q737635 Childe Hassam; held: only the start of its name matches
+  0.60  Q1648      place                    Ems (1)                                         Ems — river in northwestern Europe in Germany and the Netherlands
+        the name is its label; undated; 60 sitelinks; 1 mention; next: Q490670 Bad Ems; held: Q490670 Bad Ems is close behind
+  0.44  Q186256    person       1784–1833   Fer (1)                                         Ferdinand VII of Spain — King of Spain (1784–1833) (r. 1808; 1813–1833)
+        only the start of its name matches; 1784–1833, before the era; 77 sitelinks; 1 mention; next: Q13362 Ferrara; held: only the start of its name matches; Q13362 Ferrara is close behind
+  0.64  Q2044      polity                   Florence (1)                                    Florence — Italian city and commune, located in Tuscany
+        the name is its label; undated; 214 sitelinks; 1 mention; next: Q79743 Florence; held: Q79743 Florence is close behind
+  0.38  Q6813432   organisation             Generalstab (1)                                 military staff — group of military officers that are responsible for the needs of a unit
+        only the start of its name matches; undated; 52 sitelinks; 1 mention; next: Q495430 general staff; held: only the start of its name matches; Q495430 general staff is close behind
+  0.74  Q1203658   organisation 1866–1918   German Party (1)                                German Party — political party in the Kingdom of Württemberg
+        the name is its label; 1866–1918, in the era 1914–1915; 3 sitelinks; 1 mention; no other candidate
+  0.49  Q21200     organisation             Germanic (1)                                    Germanic languages — branch of the Indo-European language family
+        the name is one word of its name; undated; 152 sitelinks; 1 mention; next: Q191039 Germanicus
+  0.58  Q3110269   work         1900–       Golgotha (1)                                    Golgotha — painting by Edvard Munch
+        the name is its label; 1900, before the era; 3 sitelinks; 1 mention; next: Q65348514 Golgotha; held: Q65348514 Golgotha is close behind; a one-word name for an item known to 3 sites
+  0.58  Q151321    person       1747–1792   Grand Duke (1)                                  Leopold II, Holy Roman Emperor — Holy Roman Emperor from 1790 to 1792
+        the name’s words are in its name; 1747–1792, before the era; 71 sitelinks; 1 mention; next: Q48547 Cosimo I de' Medici, Grand Duke of Tuscany; held: Q48547 Cosimo I de' Medici, Grand Duke of Tuscany is close behind
+  0.65  Q9129      organisation             Greek (1)                                       Greek — Indo-European language
+        the name is its label; undated; 267 sitelinks; 1 mention; next: Q41 Greece; held: Q41 Greece is close behind
+  0.80  Q2310189   place        1901–       Gwinner (1)                                     Gwinner — human settlement in Sargent County, North Dakota, United States of America
+        the name is its label; 1901–, in the era 1914–1915; 30 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 30 sites
+  0.48  Q165140    place        1722–       Herr (1)                                        Herrnhut — municipality in Görlitz District, Saxony, Germany
+        only the start of its name matches; 1722–, in the era 1914–1915; 59 sitelinks; 1 mention; next: Q1117704 Indianapolis Museum of Art; held: only the start of its name matches
+  0.48  Q1415      polity       1816–       Indian (1)                                      Indiana — state of the United States of America
+        only the start of its name matches; 1816–, in the era 1914–1915; 228 sitelinks; 1 mention; next: Q6346 Indianapolis; held: only the start of its name matches; Q6346 Indianapolis is close behind
+  0.57  Q20015886  work         1888–       Ismael (1)                                      Ismael — novel by Eduardo Acevedo Díaz
+        the name is its label; 1888, before the era; 1 sitelinks; 1 mention; next: Q5922696 Ismael Smith; held: Q5922696 Ismael Smith is close behind; a one-word name for an item known to 1 sites
+  0.48  Q119118604 work         1874–       Jacobites (1)                                   Jacobites, 1745 — painting by John Pettie (1839–1893), Royal Academy of Arts
+        only the start of its name matches; 1874, before the era; 2 sitelinks; 1 mention; no other candidate; held: only the start of its name matches; a one-word name for an item known to 2 sites
+  0.52  Q1490      place        1868–       Jed (1)                                         Tokyo — capital and largest city of Japan
+        only the start of its name matches; 1868–, in the era 1914–1915; 305 sitelinks; 1 mention; next: Q374365 Jeddah; held: only the start of its name matches
+  0.49  Q1007418   place        1798–       Koburg (1)                                      Cobourg — town in Ontario, Canada
+        only the start of its name matches; 1798–, in the era 1914–1915; 27 sitelinks; 1 mention; next: Q124685410 Koburg; held: only the start of its name matches; a one-word name for an item known to 27 sites
+  0.45  Q210796    place        1075–       Koma (1)                                        Komárno — town in Slovakia
+        only the start of its name matches; 1075–, in the era 1914–1915; 61 sitelinks; 1 mention; next: Q2386947 Shibata Zeshin; held: only the start of its name matches; Q2386947 Shibata Zeshin is close behind
+  0.50  Q21274     place                    Krieg (1)                                       Kriegsheim — commune in Bas-Rhin, France
+        only the start of its name matches; undated; 47 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.54  Q1095353   place                    Liberté (1)                                     Belfonds — commune in Orne, France
+        the name is one of its aliases; undated; 43 sitelinks; 1 mention; next: Q842706 Urt; held: Q842706 Urt is close behind
+  0.49  Q926536    work         1879–       Lion de Belfort (1)                             Lion of Belfort — sculpture by Auguste Bartholdi in Belfort, France
+        only the start of its name matches; 1879, before the era; 26 sitelinks; 1 mention; next: Q3241785 Lion of Belfort; held: only the start of its name matches
+  0.34  Q700309    place                    Luebeck (1)                                     Bay of Lübeck — bay
+        only the start of its name matches; undated; 25 sitelinks; 1 mention; next: Q96449 Friederike Krüger; held: only the start of its name matches; Q96449 Friederike Krüger is close behind; a one-word name for an item known to 25 sites
+  0.47  Q911673    organisation 1724–1968   Messrs (1)                                      Longman — British publishing company (est. 1724, London)
+        only the start of its name matches; 1724–1968, in the era 1914–1915; 23 sitelinks; 1 mention; next: Q6236227 John Greenwood; held: only the start of its name matches; a one-word name for an item known to 23 sites
+  0.66  Q982385    place        1880–       Milano (1)                                      Milano — city in Milam County, Texas, United States
+        the name is its label; 1880–, in the era 1914–1915; 31 sitelinks; 1 mention; next: Q490 Milan; held: Q490 Milan is close behind; a one-word name for an item known to 31 sites
+  0.66  Q12557     polity       1206–1368   Mongolian (1)                                   Mongol Empire — 13th- and 14th-century empire originating in Mongolia
+        the name is one word of its name; 1206–1368, before the era; 144 sitelinks; 1 mention; no other candidate
+  0.51  Q7263152   place        1865–       Navarin (1)                                     Pylos — coastal town in Messenia, Greece, on Navarino Bay
+        only the start of its name matches; 1865–, in the era 1914–1915; 62 sitelinks; 1 mention; next: Q1141736 Navarino Island; held: only the start of its name matches
+  0.57  Q182343    place                    Niagara (1)                                     Niagara River — watercourse on the boundary of Canada and the United States
+        the name is one of its aliases; undated; 67 sitelinks; 1 mention; next: Q114969 Niagara County; held: Q114969 Niagara County is close behind
+  0.73  Q27381     place                    Northern Africa (1)                             North Africa — northernmost region of the African continent
+        the name is one of its aliases; undated; 182 sitelinks; 1 mention; no other candidate
+  0.49  Q408       polity       1901–       Nov (1)                                         Australia — country in Oceania
+        only the start of its name matches; 1901–, in the era 1914–1915; 401 sitelinks; 1 mention; next: Q1952 Nova Scotia; held: only the start of its name matches; Q1952 Nova Scotia is close behind
+  0.68  Q493160    place        1661–       Our Lord (1)                                    Our Lord in the Attic Museum — museum in Amsterdam, the Netherlands
+        the name’s words are in its name; 1661–, in the era 1914–1915; 15 sitelinks; 1 mention; next: Q116007552 Our Lord of the Redemption
+  0.64  Q844857    place                    Pacific Ocean (1)                               Pacific Islands — geographic region consisting of the islands of the Pacific Ocean
+        the name’s words are in its name; undated; 42 sitelinks; 1 mention; no other candidate
+  0.66  Q968903    place        1909–       Plevna (1)                                      Plevna — town in Fallon County, Montana, United States
+        the name is its label; 1909–, in the era 1914–1915; 31 sitelinks; 1 mention; next: Q165420 Pleven; held: Q165420 Pleven is close behind; a one-word name for an item known to 31 sites
+  0.65  Q172107    polity       1569–1795   Polish (1)                                      Polish–Lithuanian Commonwealth — historical multinational monarchist state in Eastern Europe (Crow
+        the name is one word of its name; 1569–1795, before the era; 105 sitelinks; 1 mention; no other candidate
+  0.60  Q2471586   war          1757–1762   Pomeranian (1)                                  Pomeranian War — fighting between Sweden and Prussia between 1757 and 1762
+        the name is one word of its name; 1757–1762, before the era; 14 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 14 sites
+  0.62  Q368704    person       1874–1946   Potemkin (1)                                    Vladimir Potemkin — Soviet statesman, diplomat and historian (1874-1946)
+        the name is one word of its name; 1874–1946, in the era 1914–1915; 13 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 13 sites
+  0.59  Q129987    person       1650–1702   Prince William (1)                              William III of England — King of England, Scotland, and Ireland from 1689 to 1702 (1650–1702)
+        the name’s words are in its name; 1650–1702, before the era; 90 sitelinks; 1 mention; next: Q2079957 William I of the Netherlands; held: Q2079957 William I of the Netherlands is close behind; its name "King William" is the book's for Q150652 Wilhelm I
+  0.65  Q133507    person       904 BC–850 BC Prophet (1)                                     Elijah — Biblical prophet
+        the name is one word of its name; 904 BC–850 BC, before the era; 100 sitelinks; 1 mention; next: Q17335736 Two Evangelists
+  0.57  Q213782    place                    Putumayo (1)                                    Putumayo River — tributary of the Amazon in South America
+        the name is one word of its name; undated; 50 sitelinks; 1 mention; no other candidate
+  0.62  Q596373    war          280 BC–275 BC Pyrrhic (1)                                     Pyrrhic War — war
+        the name is one word of its name; 280 BC–275 BC, before the era; 36 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 36 sites
+  0.74  Q3126996   person       1861–1940   Rebel (1)                                       Hans Rebel — Austrian entomologist (1861–1940)
+        the name is one of its aliases; 1861–1940, in the era 1914–1915; 12 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 12 sites
+  0.49  Q67556     place                    Ruetli (1)                                      Rüdtligen-Alchenflüh — municipality in the canton of Bern, Switzerland
+        only the start of its name matches; undated; 27 sitelinks; 1 mention; no other candidate; held: only the start of its name matches; a one-word name for an item known to 27 sites
+  0.74  Q193115    place                    Scylla (1)                                      Scylla — nymph transformed into a sea monster by Circe in Greek mythology
+        the name is its label; undated; 58 sitelinks; 1 mention; no other candidate
+  0.58  Q1442      person       146–211     Sept (1)                                        Septimius Severus — Roman emperor from 193 to 211
+        only the start of its name matches; 146–211, before the era; 93 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.63  Q133961    place                    Shipka (1)                                      Shipka — city in Kazanlak municipality, Stara Zagora oblast, Bulgaria
+        the name is its label; undated; 29 sitelinks; 1 mention; next: Q1333807 Shipka Pass; held: a one-word name for an item known to 29 sites
+  0.57  Q83572     polity       1733–1849   Sikhs (1)                                       Sikh Empire — empire on the Indian subcontinent (1799–1849)
+        only the start of its name matches; 1733–1849, before the era; 59 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.38  Q4686      place                    Slav (1)                                        Slavonski Brod — city and settlement in Brod-Posavina County, Croatia
+        only the start of its name matches; undated; 73 sitelinks; 1 mention; next: Q193724 Slavkov u Brna; held: only the start of its name matches; Q193724 Slavkov u Brna is close behind
+  0.54  Q258       polity       1910–       South (1)                                       South Africa — country in southern Africa
+        the name is one word of its name; 1910–, in the era 1914–1915; 368 sitelinks; 1 mention; next: Q1456 South Carolina; held: Q1456 South Carolina is close behind; the book's longer names give "South" to Q215112 Second Boer War (South African) and Q18 South America (South America) and Q37660 South China Sea (South Sea) and Q146665 South Slavic (South Slavic)
+  0.73  Q37660     place                    South Sea (1)                                   South China Sea — marginal sea in the Pacific Ocean
+        the name is one of its aliases; undated; 147 sitelinks; 1 mention; no other candidate
+  0.74  Q146665    organisation             South Slavic (1)                                South Slavic — language family
+        the name is its label; undated; 71 sitelinks; 1 mention; no other candidate
+  0.57  Q11708     place                    Southeast (1)                                   Southeast Asia — south-eastern region of Asia
+        the name is one word of its name; undated; 185 sitelinks; 1 mention; next: Q635118 Southeast Missouri State University; held: "SEA" is a common word of the book
+  0.55  Q967759    organisation 1893–1918   Sozialdemokratie (1)                            Social Democracy of the Kingdom of Poland and Lithuania — political party
+        only the start of its name matches; 1893–1918, in the era 1914–1915; 15 sitelinks; 1 mention; no other candidate; held: only the start of its name matches; a one-word name for an item known to 15 sites
+  0.68  Q105084926 work         1869–       Suez Canal (1)                                  Suez Canal — painting by Ivan Aivazovsky
+        the name is its label; 1869, before the era; 0 sitelinks; 1 mention; no other candidate
+  0.50  Q200441    place        300 BC–1268 Syrian (1)                                      Antioch — ancient Greek city in southern Turkey
+        the name is one word of its name; 300 BC–1268, before the era; 81 sitelinks; 1 mention; next: Q943676 history of Syria; held: Q943676 history of Syria is close behind
+  0.48  Q468293    war          1801–1805   Tripolitan (1)                                  First Barbary War — war against Barbary pirates
+        the name is one word of its name; 1801–1805, before the era; 35 sitelinks; 1 mention; next: Q203824 Italo-Turkish War; held: Q203824 Italo-Turkish War is close behind; a one-word name for an item known to 35 sites
+  0.37  Q183963    place                    Tua (1)                                         Tuamotus — archipelago in French Polynesia
+        only the start of its name matches; undated; 75 sitelinks; 1 mention; next: Q1663974 Theological University Apeldoorn; held: only the start of its name matches; Q1663974 Theological University Apeldoorn is close behind
+  0.66  Q1501458   person       1500–       Viennese (1)                                    Meister der Wunder von Mariazell — Austrian artist, active 16th century
+        the name is one of its aliases; 1500–1590, before the era; 1 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 1 sites
+  0.72  Q21051     place                    Welt (1)                                        Welt — village in the district of Nordfriesland, Schleswig-Holstein, Germany
+        the name is its label; undated; 36 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 36 sites
+  0.63  Q51450656  work         1888–       Weltgericht (1)                                 Weltgericht — tragedy written by Karl Bleibtreu
+        the name is its label; 1888, before the era; 0 sitelinks; 1 mention; next: Q104671579 The Last Judgement; held: a one-word name for an item known to 0 sites
+  0.68  Q27978634  work         1825–       Young Turk (1)                                  Young Turk — painting by Johann Christian Mattarnovi
+        the name is its label; 1825, before the era; 0 sitelinks; 1 mention; no other candidate
+
+Book-only names: 11, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Bismarck": 'Q8442', // Otto von Bismarck (in the shelf)
+  "Marx": 'Q9061', // Karl Marx (in the shelf)
+  "Bebel": 'Q76520', // August Bebel (in the shelf)
+  "Commune": 'Q133132', // Paris Commune (in the shelf)
+  "Holland": 'Q55', // Netherlands (in the shelf)
+  "Bonaparte": 'Q7721', // Napoleon III (in the shelf)
+  "Jaurès": 'Q12688', // Jean Jaurès (in the shelf)
+  "King William": 'Q150652', // Wilhelm I (in the shelf)
+  "Lieber": 'Q90642', // Ernst Maria Lieber (in the shelf)
+  "Lloyd George": 'Q134982', // David Lloyd George (in the shelf)
+  "Thiers": 'Q5738', // Adolphe Thiers (in the shelf)
+
+Skipped by the overrides: 10
+  "French" (33) → Q30971 French Polynesia: the adjective, not French Polynesia (20 December 2026)
+  "Turkish" (25) → Q12560 Ottoman Empire: the adjective (20 December 2026)
+  "German Government" (8) → Q159493 politics of Germany: the government of the day, not the politics of Germany (20 December 2026)
+  "Albanian" (3) → Q8748 Albanian: the adjective, not the language (20 December 2026)
+  "Slavic" (2) → Q23526 Slavic: the adjective, not the languages (20 December 2026)
+  "Anatolian" (1) → Q147085 Anatolian: the adjective, not the languages (20 December 2026)
+  "Co" (1) → Q1261 Colorado: Thiers and Co., not Colorado (20 December 2026)
+  "Sedan" (1) → Q184371 Sedan: the Sedanfeier, the day kept for the battle, not the commune (20 December 2026)
+  "Tn" (1) → Q1509 Tennessee: an abbreviation, not Tennessee (20 December 2026)
+  "Venetia" (1) → Q641 Venice: hunger revolts in Venetia: the region, not the city of Venice; no item read (20 December 2026)
+
+Unresolved: 235
+  "German Social-Democracy" (22): no candidate fits: Q42190380 German Social Democracy (undated and little known (0 sitelinks): a namesake)
+        c01-p09: …er, the protector of this new method was the [German Social-Democracy]. The war of 1870 and the downfall of the Par…
+  "July" (18): no candidate fits: Q16183076 July (first dated 1980, after 1916)
+        c01-p37: …eek before the war broke out, on the 26th of [July], 1914, the German party papers wrote:
+  "Czarism" (17): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p27: …l credit in foreign countries, without which [Czarism] cannot exist, all play their important part.…
+  "Italian" (6): no candidate fits: Q38 Italy (first dated 1946, after 1916); Q214195 Italian National Institute of Statistics (first dated 1926, after 1916)
+        c01-p10: …roletariat. In its footsteps the French, the [Italian] and the Belgian Social Democracies, the labo…
+  "Jews" (6): no candidate fits: Q104635702 Jews (undated and little known (0 sitelinks): a namesake); Q78691551 People (first dated 1919, after 1916)
+        c01-p17: …ived one. The present generation is like the [Jews] who were led by Moses through the wilderness…
+  "Russian Czarism" (6): Wikidata has no item of that name
+        c03-p06: …y as an inevitable consequence. This gave to [Russian Czarism] a tremendous prestige as a factor in Europea…
+  "Turkish Government" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p01: …ariff collections in the harbor. In 1901 the [Turkish Government] turned over to the Deutsche Bank the concess…
+  "Bismarckian" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p10: …ajority of the people under the influence of [Bismarckian] strategy, as a war in the national life inte…
+  "Panther" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p24: When in the summer of 1911 the “[Panther]” made its spring to Agadir, and the noisy cl…
+  "Centrum" (4): no candidate fits: Q13458955 Centrum (undated and little known (1 sitelinks): a namesake)
+        c03-p12: …essary commentary. Lieber, the leader of the [Centrum] at that time, spoke on the 11th of March, 18…
+  "Czardom" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p27: … traditional tendencies of a conquest-loving [Czardom], ruling over a mighty nation whose populatio…
+  "Czarist" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p28: …more a factor in the imperialist aims of the [Czarist] nation. Russian capitalism, still in its ear…
+  "February" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p12: …r declared in the Reischstag on the fifth of [February], 1900, referring to previous promises that t…
+  "French Socialists" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p16: The [French Socialists] have some slight foundation for their illusi…
+  "Mohammedan" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p06: …reat Saladin, to protect and to preserve the [Mohammedan] world and the green flag of the Prophet, and…
+  "November" (4): no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)
+        c01-p26: But when in [November], 1912, the International Peace Congress met …
+  "Russians" (4): no candidate fits: Q19216930 Russians (first dated 1923, after 1916)
+        c01-p10: … more or less eagerly. The Slav nations, the [Russians] and the Social-Democrats of the Balkan looke…
+  "Serajewo" (4): Wikidata has no item of that name
+        c02-p20: …ilt was proven, even if the assassination in [Serajewo] had actually been prepared under the eyes of…
+  "Servian Government" (4): Wikidata has no item of that name
+        c02-p15: … and in its demands, is so shameless, that a [Servian Government] that should humbly retreat before this note,…
+  "Turkish State" (4): no candidate fits: Q12809198 Turkish State Theatres (undated and little known (4 sitelinks): a namesake); Q7855314 Turkish State Meteorological Service (first dated 1937, after 1916)
+        c04-p04: …man imperialism demand the protection of the [Turkish State], to the extent at least of preventing its co…
+  "Austrian Government" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p20: …ands it has made upon Servia. So long as the [Austrian Government] is not in a position to do this, it places i…
+  "December" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p12: …ical program of its new course of action. On [December] 11th, 1899, Von Buelow, at that time state s…
+  "English-Russian" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p29: … at the beginning of the present century the [English-Russian] conflict in Asia was the strongest world-con…
+  "Frankfurter Volksstimme" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p30: On July 24th the “[Frankfurter Volksstimme]” wrote:
+  "German Reichstag" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p34: …ocial-democratic deputy, David, spoke in the [German Reichstag]:
+  "Germans" (3): no candidate fits: Q2429732 Germansweek (undated and little known (11 sitelinks): a namesake); Q779169 Germans Abroad (undated and little known (3 sitelinks): a namesake); Q265891 Germansen River (undated and little known (5 sitelinks): a namesake)
+        c01-p11: …cial-Democracy has always been decisive. “We [Germans] cannot accept that,” was usually sufficient …
+  "Marxian" (3): no candidate fits: Q109331196 Marxiáns (undated and little known (1 sitelinks): a namesake); Q112516025 Marxiano Melotti (first dated 1970, after 1916)
+        c01-p10: …acknowledged to be the purest incarnation of [Marxian] Socialism. It has held and wielded a peculia…
+  "Moroccan" (3): no candidate fits: Q3116927 Moroccan Football Federation (first dated 1956, after 1916); Q23731014 Moroccanoil Inc. (first dated 2008, after 1916)
+        c04-p16: … of Mannesmann, which had made a loan to the [Moroccan] sultan and demanded mining concessions in re…
+  "Neue Zeit" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p30: Even the theoretical organ of the party, the [Neue Zeit], wrote on the 28th of August:
+  "September" (3): no candidate fits: Q230066 Petra Marklund (first dated 1984, after 1916); Q150812 1939 Invasion of Poland (first dated 1939, after 1916)
+        c01-p04: …hat was loaded upon the trains in August and [September] is rotting on the battlefields of Belgium an…
+  "Young Turkish" (3): Wikidata has no item of that name
+        c04-p07: …eal considerations still predominated in the [Young Turkish] movement, when it was still fired with ambit…
+  "Balkan War" (2): no candidate fits: Q123651903 Balkan War Memorial, Gargalianoi (undated and little known (0 sitelinks): a namesake); Q4851093 Balkan Wars Museum (first dated 1999, after 1916)
+        c04-p16: …xation of Bosnia and gave the signal for the [Balkan War], already indicated a withdrawal of Italy, fo…
+  "Czarist Government" (2): Wikidata has no item of that name
+        c04-p27: …, to China, Persia and Central Asia, and the [Czarist Government] seeks to encourage this export trade because…
+  "Deutschland" (2): no candidate fits: Q183 Germany (first dated 1949, after 1916)
+        c08-p21: “[Deutschland], Deutschland über alles,” “long live democra…
+  "Frenchmen" (2): no candidate fits: Q122551250 Frenchmens Estates (undated and little known (0 sitelinks): a namesake)
+        c01-p02: …o hurl bombs from every bridge of Berlin, or [Frenchmen] flying over Nuremberg; gone the excesses of …
+  "General Council of the International" (2): no candidate fits: Q135651992 International Young Naturalists' Tournament (first dated 2013, after 1916)
+        c07-p06: …serable frauds. In his famous address to the [General Council of the International] on the downfall of the Paris Commune, he sai…
+  "German Social-Democratic" (2): no candidate fits: Q456307 German Social Democratic Workers Party in the Czechoslovak Republic (first dated 1919, after 1916); Q5551238 German Social Democratic Party of Poland (first dated 1922, after 1916)
+        c04-p08: …ickly and so thoroughly recognized as in the [German Social-Democratic] press.” It was a real Prussian idea, this bu…
+  "German Socialists" (2): Wikidata has no item of that name
+        c07-p36: …ck the victorious but peaceable march of the [German Socialists], the latter are prepared—be assured of that—…
+  "Goetterdaemmerung" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p19: …. They will harvest what they have sown. The [Goetterdaemmerung] of the bourgeois world is at hand. Be sure o…
+  "June" (2): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c05-p41: …e revolution in 1905, the flame broke out in [June], in the Caucasus. In Baku, 40,000 workers we…
+  "Russian Tsar" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p11: …rowful rupture of a true friendship with the [Russian Tsar] into a fanfare for liberty against despotism…
+  "Schadler" (2): no candidate fits: Q15844180 Schadler (undated and little known (5 sitelinks): a namesake); Q21041451 Ulrich Schädler (first dated 1958, after 1916); Q141792623 Q141792623 (undated and little known (0 sitelinks): a namesake)
+        c03-p12: …o active opposition. Another Centrum leader, [Schadler], cried out in the Reichstag on March 23rd, 1…
+  "Sedanfeier" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p04: …last letter. “For that is,” says Auer in his [Sedanfeier], “social-democratic politics, seeing things …
+  "Spanish" (2): no candidate fits: Q10859 Spanish Civil War (first dated 1936, after 1916); Q478249 Spanish River (undated and little known (10 sitelinks): a namesake); Q41705771 Spanish Biographical Dictionary (dated 2011, after 1916)
+        c01-p25: “The German, [Spanish], English, Dutch and French delegates of labo…
+  "Vorwaerts" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p12: …the declaration of the Reichstag group. The “[Vorwaerts]” wrote on July 25th, when the Austrian ultim…
+  "Wiener Ballplatz" (2): Wikidata has no item of that name
+        c02-p20: “Thus far the war maniacs of the [Wiener Ballplatz] have failed to furnish proof that would just…
+  "Actuated" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p01: …phatically denouncing every war of conquest. [Actuated] by these motives, we vote in favor of the wa…
+  "Affright" (1): Wikidata has no item of that name
+        c07-p37: …reeding, With hireling host, a ruffian band, [Affright] and desolate the land?”
+  "Albanians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p22: …stic conflict with Italy on the backs of the [Albanians], a conflict whose final outcome will be deci…
+  "Alsatian Landtag" (1): Wikidata has no item of that name
+        c06-p02: … laudable exceptions of the Prussian and the [Alsatian Landtag]—with high sounding references to the existin…
+  "Anatalion Railway" (1): Wikidata has no item of that name
+        c04-p12: …a Minor and Syria, if by an extension of the [Anatalion Railway] it is able to ward off an English attack upo…
+  "Austrian Balkan" (1): Wikidata has no item of that name
+        c04-p35: …sh of dictatorship must hasten its downfall. [Austrian Balkan] politics and particularly its Serbian relati…
+  "Austrian Empires" (1): Wikidata has no item of that name
+        c04-p40: …rested in the dissolution of the Turkish and [Austrian Empires]. The imperialism of Italy has found in the I…
+  "Austrian Imperial Government" (1): Wikidata has no item of that name
+        c02-p39: …ce of the occurrences across the border. The [Austrian Imperial Government] has notified us of this, their attitude, and…
+  "Automatically Dutch" (1): Wikidata has no item of that name
+        c07-p23: …d direct their attacks against its colonies, [Automatically Dutch] warfare would turn to the defense of its pre…
+  "Bagdad Railroad" (1): Wikidata has no item of that name
+        c04-p14: “The [Bagdad Railroad] was destined from the start to bring Constan…
+  "Bagdad Railway" (1): Wikidata has no item of that name
+        c04-p14: … even more difficult than this alliance, the [Bagdad Railway] is a political life insurance policy for Ger…
+  "Bagdadbahn" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p12: “England,” writes Rohrbach in his [Bagdadbahn], “can be attacked and mortally wounded on la…
+  "Balkan Slavs" (1): Wikidata has no item of that name
+        c04-p29: …bittered by the ingratitude of the liberated [Balkan Slavs] who tried to escape from their position as v…
+  "Balkan Socialists" (1): Wikidata has no item of that name
+        c07-p22: …ternational Social-Democracy tendered to the [Balkan Socialists], for their determined refusal to offer moral…
+  "Bay of Cattaro" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p32: …ween the most eastern Rumanian tribe and the [Bay of Cattaro]. But the duty of the German Empire does not …
+  "Belgian Social Democracies" (1): Wikidata has no item of that name
+        c01-p10: …ts footsteps the French, the Italian and the [Belgian Social Democracies], the labor movements of Holland, Scandinavia…
+  "Belgians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p29: …ame of the small nations, in the name of the [Belgians] as well:
+  "Bergische Arbeiterstimme" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p34: The “[Bergische Arbeiterstimme]” of Solingen writes:
+  "Bielefelder Volkswacht" (1): Wikidata has no item of that name
+        c05-p16: Similarly the [Bielefelder Volkswacht] writes on August 4th:
+  "Bosnian" (1): no candidate fits: Q181533 War in Bosnia and Herzegovina (first dated 1992, after 1916)
+        c04-p42: …beginning of 1909 when Russia replied to the [Bosnian] annexation with a mobilization, when Germany…
+  "Botokude" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p01: … power that they little deserve, just as the [Botokude] whips his fetish for the outbreak of a storm…
+  "Braunschweiger Ausschuss" (1): Wikidata has no item of that name
+        c03-p02: … stationed in France when Marx wrote to the “[Braunschweiger Ausschuss]”:
+  "Braunschweiger Volksfreund" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p12: On August 5th, the [Braunschweiger Volksfreund] wrote:
+  "British Government" (1): no candidate fits: Q60347735 British government and administration : studies presented to S. B. Chrimes (undated and little known (0 sitelinks): a namesake)
+        c04-p17: …t center of world-political interests of the [British Government], the sudden appearance of German imperialism…
+  "Budget Commission of the Reichstag" (1): Wikidata has no item of that name
+        c03-p12: …e, Hollmann, declared in March, 1897, in the [Budget Commission of the Reichstag]: “We need no navy for coastal defence. Our c…
+  "Burgfrieden" (1): no candidate fits: Q51319631 Burgfrieden (undated and little known (1 sitelinks): a namesake); Q125826180 Burgfrieden (undated and little known (0 sitelinks): a namesake)
+        c06-p16: …f million votes to conceive of the touching “[Burgfrieden],” to assent to war credits, to bring upon us…
+  "Caussidiere" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p12: …bourgeois government. Willingly it permitted [Caussidiere] to tise its members as policemen to protect …
+  "Certainly Bebel" (1): Wikidata has no item of that name
+        c07-p53: …the inevitable. There was no time for fear … [Certainly Bebel] and I … never for a moment thought of the wa…
+  "Chlumezki" (1): Wikidata has no item of that name
+        c04-p41: …z Ferdinand and his right hand man Baron von [Chlumezki] at the head, fairly jumped at every excuse t…
+  "Class Struggles" (1): no candidate fits: Q132457375 Class Struggles and the Revolutionary Party (undated and little known (0 sitelinks): a namesake)
+        c06-p12: … modern capitalist state of society. In his “[Class Struggles] in France,” Karl Marx writes: In the eyes of…
+  "Compare" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p46: “[Compare] with this confession,” says Auer in his broc…
+  "Confidential Conferences" (1): Wikidata has no item of that name
+        c06-p16: …n dictated and ordered by the government in “[Confidential Conferences].” Such measures were unknown even in Germany…
+  "Cossackdom" (1): Wikidata has no item of that name
+        c08-p16: …er in a Socialist periodical were not mental [Cossackdom] in its very essence.
+  "Curdian" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p08: …ration a hopeless undertaking. The Armenian, [Curdian], Syrian, Arabian, Greek, and (up to the most…
+  "Dictatorship of the French" (1): Wikidata has no item of that name
+        c07-p09: …ication of the class struggle, that only the [Dictatorship of the French] people and their fearless radicalism, could …
+  "Die Sedanfeier" (1): Wikidata has no item of that name
+        c02-p46: … this confession,” says Auer in his brochure [Die Sedanfeier] und die Sozialdemokratie,’ “the proclamation…
+  "Dresden Volkszeitung" (1): Wikidata has no item of that name
+        c02-p19: The “[Dresden Volkszeitung]” said, on the same day:
+  "Durchhalten" (1): no candidate fits: Q17094104 Q17094104 (first dated 1972, after 1916)
+        c06-p23: … camp of the social-democrats came the cry: “[Durchhalten]”, i. e., a continuation of this human slaugh…
+  "East Indian Archipelago" (1): no candidate fits: Q5328640 East Indian Archipelago (undated and little known (8 sitelinks): a namesake)
+        c07-p23: …right of exploitation over the Malays in the [East Indian Archipelago]. But not enough: Dutch militarism, if forced…
+  "Elberfelder Freie Presse" (1): Wikidata has no item of that name
+        c02-p32: On the same day the “[Elberfelder Freie Presse]” wrote:
+  "Emancipated" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p38: [Emancipated] from Turkish rule, the Balkan now faced its …
+  "Embittered" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p29: …in the Balkans had changed at various times. [Embittered] by the ingratitude of the liberated Balkan S…
+  "Empire of the Czar" (1): Wikidata has no item of that name
+        c07-p11: …on colored people? Or perhaps Turkey, or the [Empire of the Czar]?
+  "English-Japanese" (1): Wikidata has no item of that name
+        c08-p07: …uld bring the English-Russian as well as the [English-Japanese] conflict into the foreground of internationa…
+  "Essener Arbeiterzeitung" (1): Wikidata has no item of that name
+        c05-p14: The [Essener Arbeiterzeitung] cried out on August 3rd:
+  "European States" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p09: …re certainly since increased armament of the [European States] was the constant associate of these Asiatic …
+  "Europeon Kuliur" (1): Wikidata has no item of that name
+        c05-p39: …n. It was the official banquet of German and [Europeon Kuliur] over what they believed to be the grave of t…
+  "Executive Board" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p02: …entatives of European capital, the so-called [Executive Board] in control of public debt, the main source o…
+  "First District-Attorney Schulze" (1): Wikidata has no item of that name
+        c05-p38: … would strongly influence Germany,” declared [First District-Attorney Schulze] in Koenigsberg. “When my neighbor’s home bur…
+  "Fraenkische Tagespost" (1): Wikidata has no item of that name
+        c04-p21: On the same day the [Fraenkische Tagespost] cried out:
+  "Franco-Russian" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p06: …ary competition, of having brought about the [Franco-Russian] alliance, of having united Austria with Germ…
+  "Frankfurter Zeitung" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p18: …s a Berlin correspondent so well said in the [Frankfurter Zeitung] the other day, a dig into the ribs of France…
+  "Frankfurter Zeitung of November" (1): Wikidata has no item of that name
+        c04-p17: …ous. The situation was commented upon in the [Frankfurter Zeitung of November] 8, 1911, by a London correspondent:
+  "Frcs" (1): no candidate fits: Q86179272 Frcs C Seyed Ali Hashemi (undated and little known (0 sitelinks): a namesake); Q60743043 Fleet Readiness Center Southwest (first dated 1919, after 1916); Q140352054 Fondation Recherche Cancer et Sang (first dated 1992, after 1916)
+        c04-p02: …hehir to Konia, a subsidy of about 9,000,000 [Frcs]. The tithes thus leased by the Turkish Gover…
+  "Freight" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p02: …ecure the profits demanded by the railroads. [Freight] and traveling are exceedingly undeveloped, s…
+  "French Bourgeoisie" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p36: …quest, or the chauvinistic impatience of the [French Bourgeoisie], check the victorious but peaceable march of…
+  "French Congo" (1): no candidate fits: Q3328656 music of the Republic of the Congo (undated and little known (4 sitelinks): a namesake)
+        c04-p16: …. In the end, Germany was satisfied with the [French Congo] region, and in accepting this admitted that …
+  "French Jacobites" (1): Wikidata has no item of that name
+        c07-p39: …evolutionary action after the example of the [French Jacobites].
+  "French North-African" (1): Wikidata has no item of that name
+        c04-p16: …co, could at any time set fire to the entire [French North-African] possessions, whose inhabitants were in a chr…
+  "French Provinces" (1): Wikidata has no item of that name
+        c07-p33: … of the Prussian army, which has annexed two [French Provinces] to Germany, the Commune has annexed the work…
+  "French Republicans" (1): Wikidata has no item of that name
+        c04-p20: …s. For if the Entente is victorious, not the [French Republicans], but the Russian Tsar will rule over Germany…
+  "French Sansculottes" (1): Wikidata has no item of that name
+        c07-p36: …roletarians of today are not unworthy of the [French Sansculottes], that 1893 will be worthy of 1793. And shoul…
+  "Friedmann-Prohaska" (1): Wikidata has no item of that name
+        c04-p48: …gs and prunes, paragraph 14, the “Kultur” of [Friedmann-Prohaska], the existence of Turkish rule in Asia Minor…
+  "General Bernhardi" (1): Wikidata has no item of that name
+        c06-p20: …lly, what a prominent military theoretician, [General Bernhardi], says, in his great work “Vom Heutigen Krieg…
+  "General-Anzeiger" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p03: … the colors. Even capitalist papers like the [General-Anzeiger] note the fact and express the conviction tha…
+  "German Asia Minor" (1): Wikidata has no item of that name
+        c04-p05: …have no direct connection with the Orient. A [German Asia Minor] or Mesopotamia can become a reality only if …
+  "German March Revolution" (1): Wikidata has no item of that name
+        c05-p33: …t the vassal state of Nicholas I, during the [German March Revolution] of 1848, suddenly reawakened in the ears of …
+  "German Oriental" (1): no candidate fits: Q108432069 German Orientalism in the Age of Empire (undated and little known (2 sitelinks): a namesake)
+        c04-p34: …ords, on the road over the critical point in [German Oriental] politics. To make Austria its enemy at this …
+  "German Policies" (1): Wikidata has no item of that name
+        c04-p13: And in his The War and [German Policies], which was published after the outbreak of t…
+  "German Policy" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p05: … in favor of German interests.”—(The War and [German Policy], page 36).
+  "German Republic" (1): no candidate fits: Q41304 Weimar Republic (first dated 1918, after 1916)
+        c07-p11: …ebknecht, proclaimed and fought for a united [German Republic]. For this ideal the revolutionary forces in …
+  "German Social-Democratic Reichstag" (1): Wikidata has no item of that name
+        c07-p40: …crises, and here lies the great fault of the [German Social-Democratic Reichstag] group. When it announced on the 4th of Augus…
+  "German Social-Democrats" (1): Wikidata has no item of that name
+        c05-p44: …; it is on the order of the day. And yet our [German Social-Democrats] came with “German guns,” declaring the Russi…
+  "German-English" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p17: …ct that such a demand was certain to have on [German-English] relations is obvious. The situation was comm…
+  "Gordian" (1): no candidate fits: Q1537910 Gordian Maugg (first dated 1966, after 1916); Q1537921 Gordian Troeller (first dated 1917, after 1916); Q104639028 Gordian Troeller (undated and little known (0 sitelinks): a namesake)
+        c08-p12: …ainst war, into actual practice. Here is the [Gordian] knot of the proletarian movement ad of its f…
+  "Great Revolution" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p33: …Prussian junkerdom against the Russia of the [Great Revolution] of 1905.
+  "Halle Volksblatt" (1): Wikidata has no item of that name
+        c05-p08: The [Halle Volksblatt] wrote on August 5th:
+  "Hamburger Echo" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p24: On August 11th, the [Hamburger Echo] cried:
+  "Hapsburgers" (1): Wikidata has no item of that name
+        c02-p36: …o satisfy the criminal lust for power of the [Hapsburgers] without arousing the fury of the entire peop…
+  "Hardar Pasha" (1): Wikidata has no item of that name
+        c04-p01: …nd operation of a harbor and improvements in [Hardar Pasha], and the sole control over trade and tariff …
+  "Herr Berchtold" (1): Wikidata has no item of that name
+        c02-p16: … a doubt, Herr von Bethmann-Hollweg promised [Herr Berchtold] our support. But Berlin is playing a game as…
+  "His Highness" (1): no candidate fits: Q57655 Mohammed bin Rashid Al Maktoum (first dated 1949, after 1916); Q311793 Aga Khan IV (first dated 1936, after 1916); Q556607 Mansour bin Zayed Al Nahyan (first dated 1970, after 1916)
+        c05-p35: …e Imperial Ministry, under the leadership of [His Highness], to defend the rights of the crown against t…
+  "Hollmann" (1): no candidate fits: Q64706128 Hollmann (undated and little known (1 sitelinks): a namesake); Q65927939 Hollmann (first dated 1930, after 1916); Q117270409 Hollmann D Aya (undated and little known (0 sitelinks): a namesake)
+        c03-p12: …oastal defence. Even the secretary of state, [Hollmann], declared in March, 1897, in the Budget Comm…
+  "Hottentot Elections" (1): Wikidata has no item of that name
+        c03-p17: …he Reichstag election of 1907, the so-called [Hottentot Elections], found the whole of Germany in a paroxism of…
+  "House of Commons" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p13: …n March, 1910, Lord Robert Cecil said in the [House of Commons], during a naval debate: “I challenge any man…
+  "Imperial Ministry" (1): Wikidata has no item of that name
+        c05-p35: …l, the Czar stated, “that he relied upon the [Imperial Ministry], under the leadership of His Highness, to de…
+  "Impressively" (1): Wikidata has no item of that name
+        c06-p14: [Impressively] the government of Germany proclaimed a civil…
+  "International Peace Congress" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p26: But when in November, 1912, the [International Peace Congress] met at Basel, when the long train of labor r…
+  "International the German Social-Democracy" (1): Wikidata has no item of that name
+        c01-p10: …most unquestioning admiration, In the second [International the German Social-Democracy] was the determining factor. In every congres…
+  "Jane" (1): no candidate fits: Q110738225 Jane (undated and little known (0 sitelinks): a namesake); Q111453225 Jane (undated and little known (0 sitelinks): a namesake); Q112643546 Jane (undated and little known (0 sitelinks): a namesake)
+        c08-p18: The blood-letting of the [Jane] battle laid low the French labor movement fo…
+  "June-combatants" (1): Wikidata has no item of that name
+        c01-p48: …eration is strewn with awful sacrifices. The [June-combatants], the victims of the Commune, the martyrs of …
+  "Kaizarili" (1): Wikidata has no item of that name
+        c04-p01: …d branch lines to Scutari, Brussa, Konia and [Kaizarili]. In 1899 the Deutsche Bank secured concessio…
+  "Kanzlerowitsh" (1): Wikidata has no item of that name
+        c07-p22: …lity the Servian Socialists Lapschewitsh and [Kanzlerowitsh] have not only enrolled their names in letter…
+  "Kishineff" (1): Wikidata has no item of that name
+        c01-p02: …r; gone the atmosphere of ritual murder, the [Kishineff] air that left the policeman at the corner as…
+  "Koenigsberger Volkszeitung" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p23: And the [Koenigsberger Volkszeitung] wrote on August 3rd:
+  "Krupp-Schneider Company" (1): Wikidata has no item of that name
+        c04-p16: …ps in Morocco, the Mannesmann as well as the [Krupp-Schneider Company] are a thoroughly international mixture of Ge…
+  "Labor Unions" (1): no candidate fits: Q6467234 labor unions in the United States (undated and little known (9 sitelinks): a namesake); Q104864179 Labor unions in Sudan (undated and little known (1 sitelinks): a namesake)
+        c07-p46: …l.” (Rosa Luxemburg, “Mass Strike, Party and [Labor Unions],” Hamburg, 1907.)
+  "Leipziger Volkszeitung" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p17: The “[Leipziger Volkszeitung]” wrote on July 24th:
+  "Limitations of the International" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p07: …same Neue Zeit declared in a chapter on “The [Limitations of the International]”:
+  "Magdeburger Volksstimme" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p26: The “[Magdeburger Volksstimme]” of July 25th said:
+  "Majesty" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p45: …me or on any other premature occasion to his [Majesty], until the time seemed favorable.”
+  "Malays" (1): no candidate fits: Q833 Malaysia (first dated 1963, after 1916); Q1547025 Malaysian Islamic Party (first dated 1951, after 1916)
+        c07-p23: … its rule and right of exploitation over the [Malays] in the East Indian Archipelago. But not enou…
+  "Manchurian" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p29: …over the Mediterranean prospect than for its [Manchurian] and Mongolian “mission.” The liberal bourgeo…
+  "Maori" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p50: … there is between the two. A generation ago, [Maori] negroes were still cannibals and not student…
+  "Maoris" (1): no candidate fits: Q1027 Mauritius (first dated 1968, after 1916)
+        c04-p49: …black men and barbarians, Negroes, Sikhs and [Maoris] into the war. Yet these peoples play a role …
+  "Maoris of New Zealand" (1): Wikidata has no item of that name
+        c04-p49: …t proletariat in the European states. If the [Maoris of New Zealand] were eager to risk their skulls for the Engl…
+  "Mass Strike" (1): Wikidata has no item of that name
+        c07-p46: …ften remains ineffectual.” (Rosa Luxemburg, “[Mass Strike], Party and Labor Unions,” Hamburg, 1907.)
+  "Meanwhile" (1): no candidate fits: Q103844506 Meanwhile (undated and little known (0 sitelinks): a namesake); Q16386946 Meanwhile (dated 1927, after 1916)
+        c07-p27: “[Meanwhile] the likelihood that proletarian and bourgeoi…
+  "Mediterranean States" (1): Wikidata has no item of that name
+        c04-p04: …ease in the power of Russia, England and the [Mediterranean States] would result. For German imperialism, theref…
+  "Minster of Basel" (1): Wikidata has no item of that name
+        c01-p33: …li pledge. The whole world looked toward the [Minster of Basel]; where the bells, slowly arid solemnly, rang…
+  "Monsieur Constans" (1): Wikidata has no item of that name
+        c07-p36: …e worthy of 1793. And should the soldiers of [Monsieur Constans] set foot upon German territory we will meet …
+  "Monsieur Thiers" (1): Wikidata has no item of that name
+        c07-p33: …ris has risen in arms against the attempt of [Monsieur Thiers] and his Junkers to reinstate and perpetuate …
+  "Morocco Conference" (1): Wikidata has no item of that name
+        c04-p16: …wise longing for Turkish possessions. At the [Morocco Conference] at Algeciras in 1905, Italy already sided wi…
+  "Muenchener Post" (1): Wikidata has no item of that name
+        c02-p21: The “[Muenchener Post],” on July 25th, wrote:
+  "Muenchener Post of August" (1): Wikidata has no item of that name
+        c05-p06: The [Muenchener Post of August] 1st:
+  "My Chancellor" (1): Wikidata has no item of that name
+        c02-p11: …l have seen how My Government, and above all [My Chancellor] strove, to the last, to avert the utmost. We…
+  "My Government" (1): no candidate fits: Q140585207 My Government Means to Kill Me: A Novel (undated and little known (0 sitelinks): a namesake); Q123413925 My Government Means to Kill Me (dated 2022, after 1916)
+        c02-p11: …een presented to you, you will have seen how [My Government], and above all My Chancellor strove, to the …
+  "National Liberals" (1): Wikidata has no item of that name
+        c03-p17: …red. The Centrum followed the example of the [National Liberals], the staunchest defenders of the steel and i…
+  "Neue Rheinische Zeitung" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p33: …tten chords that were sounded by Marx in the [Neue Rheinische Zeitung] against the vassal state of Nicholas I, duri…
+  "Nonchalantly" (1): Wikidata has no item of that name
+        c05-p29: …overnment accepted the proffered assistance. [Nonchalantly] it fastened the laurels of the liberator of …
+  "Norddeutsche Allgemeine Zeitung" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p18: …getically on the side of France. How can the [Norddeutsche Allgemeine Zeitung] still insist that Germany must treat with Fr…
+  "North-East Sea Canal" (1): Wikidata has no item of that name
+        c04-p44: …anther” to Agadir, the reconstruction of the [North-East Sea Canal] was still in progress, that building operati…
+  "On January" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p41: …3. In 1914 the flood rose higher and higher, [On January] 22nd, the anniversary of the beginning of th…
+  "Party of Law" (1): no candidate fits: Q457217 Party for a Rule of Law Offensive (first dated 2000, after 1916); Q4345985 Party of Law and Justice (first dated 1997, after 1916)
+        c07-p06: …, the Russian against Budapest? Did not the “[Party of Law] and Order” in France in 1850 openly threaten…
+  "Pfaelzische Post of Ludwighafen" (1): Wikidata has no item of that name
+        c05-p04: The [Pfaelzische Post of Ludwighafen] wrote on the same day:
+  "Phillipines" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p08: …tates joined the circle when it procured the [Phillipines] with “interests” in Eastern Asia. This perio…
+  "Plutonic" (1): no candidate fits: Q7205701 Plutonic Lab (first dated 1985, after 1916); Q126035896 Plutónico ser (undated and little known (0 sitelinks): a namesake)
+        c07-p17: …events, whose roots reach deep down into the [Plutonic] deeps of economic creation, whose outermost …
+  "Politik" (1): no candidate fits: Q12332024 Politikens Forlag (first dated 1946, after 1916)
+        c03-p12: …om Bismarckian continental policies to “Welt~[Politik],” from the defensive to the offensive as the…
+  "Praying" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p49: [Praying] for the blessings of heaven, King William or…
+  "Princess" (1): Wikidata has no item of that name
+        c03-p05: …rckian press-savants ranted of the dethroned [Princess] Austria who could not forget her erstwhile s…
+  "Professor Friedmann" (1): Wikidata has no item of that name
+        c04-p41: …09 Austria framed up the famous documents by [Professor Friedmann], exposing what purported to be a widespread,…
+  "Prussian Junker" (1): Wikidata has no item of that name
+        c07-p39: …f the Social-Democracy, not the support of a [Prussian Junker] military government and its Generalstab, but…
+  "Prussian Minister of Justice" (1): Wikidata has no item of that name
+        c05-p38: …European reaction. “Tua res agitur!” cried a [Prussian Minister of Justice] to the ruling classes of Germany, pointing t…
+  "Prussian Ministerial President" (1): Wikidata has no item of that name
+        c05-p35: … I to bestow the Alexander Nevski order on a [Prussian Ministerial President] in recognition of his “constant efforts … to…
+  "Prussian-German" (1): Wikidata has no item of that name
+        c08-p07: … peace is declared, to shake off the yoke of [Prussian-German] militarism that would rest upon Europe and A…
+  "Prussians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p32: …When the proletariat of Paris, surrounded by [Prussians] in 1871, took the reins of the government in…
+  "Quietly" (1): no candidate fits: Q110276140 Listening Quietly to Soughing Pines (undated and little known (1 sitelinks): a namesake); Q112199734 Quietly Passing Time in Boat and Pavilion (undated and little known (0 sitelinks): a namesake); Q3411636 The Death of Faith (dated 1997, after 1916)
+        c01-p03: …the train windows upon a war-mad population. [Quietly] they trot through the streets, with their sa…
+  "Reischstag" (1): Wikidata has no item of that name
+        c03-p12: …bill came, the same Schadler declared in the [Reischstag] on the fifth of February, 1900, referring to…
+  "Revanche" (1): no candidate fits: Q11707366 HMS Hobart (undated and little known (2 sitelinks): a namesake)
+        c03-p14: … war legends of which the ever green French “[Revanche]” is the most useful. This “monopoly” had bec…
+  "Rheims Cathedral" (1): no candidate fits: Q119351967 Rheims Cathedral (first dated 1967, after 1916)
+        c08-p19: …the ruthless destruction of Liége and of the [Rheims Cathedral]. That is a blow, not against capitalist civi…
+  "Rheinische Zeitung" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p20: The [Rheinische Zeitung] in Cologne:
+  "Romanoffs" (1): Wikidata has no item of that name
+        c04-p28: …n to the traditional foreign policies of the [Romanoffs] a modern stamp. Chief among the aims of the …
+  "Russian Blood-Czarism" (1): Wikidata has no item of that name
+        c05-p15: …Social-Democrats, since the fight is against [Russian Blood-Czarism], against the perpetrator of a million crimes…
+  "Russian Czar" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p22: …, bring destruction to our cities? Shall the [Russian Czar], whose love of peace the Social-Democrats re…
+  "Russian Despotism" (1): Wikidata has no item of that name
+        c05-p17: “Everywhere the same cry: against [Russian Despotism] and faithlessness.”
+  "Russian Panslavism" (1): Wikidata has no item of that name
+        c02-p40: …ed Austria, succumbing before the advance of [Russian Panslavism], would no longer be an ally on which we coul…
+  "Russian Ruble" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p37: …ern European bourgeoisie. No longer does the [Russian Ruble] “roll in diplomatic chambers” as Prince Will…
+  "Russian-Japanese" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p26: …mune of 1871 and Russian terrorism after the [Russian-Japanese] war have proven. In view of this the bourgeo…
+  "Samaritan" (1): no candidate fits: Q2996210 Convair C-131 Samaritan (undated and little known (10 sitelinks): a namesake)
+        c06-p02: …the mobilization at the disposal of national [Samaritan] work. Socialist women worked in soup kitchen…
+  "Sanjak of Novibazar" (1): Wikidata has no item of that name
+        c04-p36: …ation of Bosnia, now by its demands upon the [Sanjak of Novibazar] and on Saloniki, now by its encroachments up…
+  "Schleswig-Holstein Volkszeitung" (1): Wikidata has no item of that name
+        c02-p23: The “[Schleswig-Holstein Volkszeitung]” declared, on the 24th of July:
+  "Schleswig-Holstein Volkszeitung of August" (1): Wikidata has no item of that name
+        c05-p22: The [Schleswig-Holstein Volkszeitung of August] 7th writes:
+  "Sea of Karaviran" (1): Wikidata has no item of that name
+        c04-p01: …ersian Gulf, in 1907 for the drainage of the [Sea of Karaviran] and the irrigation of the Koma plain.
+  "Selfcriticism" (1): Wikidata has no item of that name
+        c01-p07: … understands to learn from its own mistakes. [Selfcriticism], cruel, unsparing criticism that goes to the…
+  "Serbians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p40: …n agitation seriously jeopardized us. If the [Serbians] had been permitted, with the aid of Russia a…
+  "Serbs" (1): no candidate fits: Q149887 Sorbian Institute (first dated 1992, after 1916)
+        c04-p41: … be a widespread, criminal conspiracy of the [Serbs] against the Habsburg monarchy, for the sole …
+  "Servian Social-Democrats" (1): Wikidata has no item of that name
+        c07-p22: …tic group is right in its position, then the [Servian Social-Democrats] who protested against the war in the parliam…
+  "Servian Socialists Lapschewitsh" (1): Wikidata has no item of that name
+        c07-p22: …nterests of their own nation. In reality the [Servian Socialists Lapschewitsh] and Kanzlerowitsh have not only enrolled the…
+  "Servyia" (1): Wikidata has no item of that name
+        c02-p35: “Austria demands a conflict with [Servyia], and uses the assassination at Serajewo as a…
+  "Servyian Government" (1): Wikidata has no item of that name
+        c02-p31: … containing demands whose fulfillment by the [Servyian Government] is manifestly impossible.”
+  "Seryia" (1): Wikidata has no item of that name
+        c02-p24: “Austria is provoking [Seryia]. Austria-Hungary wants war, and is committin…
+  "Shrapnell" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p04: …ffee substitute, cash on immediate delivery. [Shrapnell], drills, ammunition bags, marriage bureaus f…
+  "Siamese" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p30: … of German imperialism, at the same time its [Siamese] twin brother and its fate.
+  "Siemens" (1): no candidate fits: Q401691 Siemens (undated and little known (9 sitelinks): a namesake); Q1493131 Omterra SA (first dated 1976, after 1916); Q472451 Siemens Healthineers (first dated 2017, after 1916)
+        c04-p02: …l be, to all eternity, the debtor of Messrs. [Siemens], Gwinner, Helfferich, etc., as it was former…
+  "Social-Democratic Chemnitzer Volksstimme" (1): Wikidata has no item of that name
+        c04-p19: …to Munich, from the Warthe to the Rhine. The [Social-Democratic Chemnitzer Volksstimme] wrote on August 2nd:
+  "Social-Democratic Reichstag" (1): Wikidata has no item of that name
+        c02-p10: …was left to the present world war and to the [Social-Democratic Reichstag] group to uncover, for the first time, the te…
+  "Social-Democrats of the Balkan" (1): Wikidata has no item of that name
+        c01-p10: …erly. The Slav nations, the Russians and the [Social-Democrats of the Balkan] looked up to the German movement in boundles…
+  "Socialist-Republicans" (1): Wikidata has no item of that name
+        c02-p08: …nts, on principle, of every dynastic war, as [Socialist-Republicans] and members of the ‘International Workingmen…
+  "Soctal-Democracy" (1): Wikidata has no item of that name
+        c06-p16: …interests with the ruling jingoes. It took a [Soctal-Democracy] with four and one-half million votes to conc…
+  "South Seas" (1): no candidate fits: Q351668 South Seas (undated and little known (15 sitelinks): a namesake); Q718763 South Seas Mandate (first dated 1919, after 1916); Q77461868 South Seas (undated and little known (0 sitelinks): a namesake)
+        c08-p15: …uthernmost point of South America and in the [South Seas], the remnants of old communistic social grou…
+  "Southwest Africa" (1): no candidate fits: Q467711 SWAPO Party (first dated 1960, after 1916); Q30261681 Blood Transfusion Service of Namibia (first dated 1963, after 1916)
+        c03-p16: …d to express in time of peace. Southeast and [Southwest Africa], Wilhelmsland or Tsingtau would never have c…
+  "Spies" (1): no candidate fits: Q28859953 Spies (undated and little known (2 sitelinks): a namesake); Q1097806 Claudia Spies (first dated 1961, after 1916)
+        c05-p38: …German aid against the revolution in Russia. [Spies], outrages, betrayals—a demagogic agitation, …
+  "Strip" (1): no candidate fits: Q39760 Gaza Strip (first dated 1949, after 1916)
+        c03-p12: …ple will be either the hammer or the anvil.” [Strip] this of its coastal defence ornamentation, a…
+  "Translated" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p03: …utral countries this argument has been used. [Translated] into Dutch we read for instance: “When the s…
+  "Tripoli the Arabs" (1): Wikidata has no item of that name
+        c08-p16: … closed inexorably about her throat, when in [Tripoli the Arabs] were mowed down, with fire and sword, under …
+  "Turkish-German" (1): no candidate fits: Q487557 Turkish-German Cinema (undated and little known (7 sitelinks): a namesake); Q6077320 Turkish-German Health Foundation (undated and little known (2 sitelinks): a namesake); Q1201926 German-Turkish literature (undated and little known (1 sitelinks): a namesake)
+        c04-p14: … of Egypt. No one will deny that, should the [Turkish-German] alliance remain in force, and under a number…
+  "Via Dolorosa" (1): no candidate fits: Q7924377 Via Dolorosa (undated and little known (2 sitelinks): a namesake); Q30918363 Via Dolorosa (undated and little known (1 sitelinks): a namesake)
+        c01-p07: …storical experience is his only teacher, his [Via Dolorosa] to freedom is covered not only with unspeaka…
+  "Vom Heutigen Kriege" (1): Wikidata has no item of that name
+        c06-p20: … General Bernhardi, says, in his great work “[Vom Heutigen Kriege].” “Thus modern mass armies make war difficul…
+  "Von Buelow" (1): no candidate fits: Q520701 House of Bülow (undated and little known (13 sitelinks): a namesake)
+        c03-p12: …ew course of action. On December 11th, 1899, [Von Buelow], at that time state secretary of the foreign…
+  "Wahre Jacob" (1): Wikidata has no item of that name
+        c02-p03: … prepare and accompany the former. Thus the “[Wahre Jacob]” of August 28th, 1914, with its brutal pictu…
+  "Warthe" (1): no candidate fits: Q131642433 Wartherhorn-Sattel (undated and little known (0 sitelinks): a namesake)
+        c04-p19: … of absolutism from Kiel to Munich, from the [Warthe] to the Rhine. The Social-Democratic Chemnitz…
+  "Weltgeschichte" (1): no candidate fits: Q59109414 WELTGESCHICHTE DER STEINZEIT.1 By O. Menghin. Vienna : Anton Schroll and Co., 1931. pp. 648, with 7 maps and 1029 figures. 40 gold marks (dated 1931, after 1916); Q59179294 Weltgeschichte der Steinzeit. Von Oswald Menghin. 10 × 7. Pp. xvi + 648. Vienna, Anton Schroll, 1931. 36 RM (dated 1931, after 1916)
+        c01-p42: “Die [Weltgeschichte] ist das Weltgericht!”
+  "Wherein" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p11: …r great past, for the future of our nation.” [Wherein] does this differ from the social-democratic …
+  "Wiener Arbeiter-Zeitung" (1): Wikidata has no item of that name
+        c01-p10: …y.” The German Social-Democracy was, as the “[Wiener Arbeiter-Zeitung]” wrote on August 5th, 1914, the jewel of the…
+  "Wilhelmsland" (1): Wikidata has no item of that name
+        c03-p16: …me of peace. Southeast and Southwest Africa, [Wilhelmsland] or Tsingtau would never have caused any war,…
+  "Willingly" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p12: …act of the provisional bourgeois government. [Willingly] it permitted Caussidiere to tise its members…
+  "Wolf Bureau" (1): Wikidata has no item of that name
+        c02-p33: “A telegram of the semi-official [Wolf Bureau] reports the terms of the demands made on Ser…
+  "Young Turks" (1): no candidate fits: Q3694436 Remake Italy (first dated 2011, after 1916)
+        c04-p07: …ith the downfall of German influence. As the [Young Turks] assumed power, however, and showed their com…
+  "Yours" (1): no candidate fits: Q117454229 Yours (undated and little known (0 sitelinks): a namesake)
+        c01-p20: …italism—peace, happiness for all, Socialism! [Yours] is the choice. History is hastening onward t…

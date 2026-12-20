@@ -1,0 +1,159 @@
+Free Trade: A Speech Delivered before the Democratic Club, Brussels (1848): the cast — 101 names the lake does not know, seen at least once (Wikidata: 0 requests, 860 answers from the cache)
+  resolved 47 into 43 records: 43 auto (fed to the lake), 0 review (fed once a human flips them); 32 unresolved; 22 skipped by the overrides
+  threshold 0.75; 93 overrides; era 1846–1888, names bound to 1888 (1848 for a name only a note uses)
+
+Auto: fed to the lake: 43
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.59  Q179073    null                     protection (31)                                 protectionism — economic policy of regulating trade between states through government regulations
+  0.64  Q476300    null                     competition (21)                                competition — rivalry where multiple parties strive for a goal which cannot be shared
+  0.63  Q30        polity       1776–       America (20)                                    United States — country located primarily in North America
+  0.84  Q1133144   polity                   Corn Laws (11) + Repeal of the Corn Laws        Corn Laws — 19th-century trade restrictions on imported food and grain in the United Kingdom
+  0.67  Q332508    person       1792–1872   Bowring (10)                                    John Bowring — 4th Governor of Hong Kong; hymnwriter; translator (1792-1872)
+  0.68  Q9061      person       1818–1883   Marx (8)                                        Karl Marx — German-born philosopher (1818–1883)
+  0.73  Q191159    null                     working class (7)                               working class — social class composed of members of the society employed in lower tier jobs
+  0.86  Q46        place                    Europe (5)                                      Europe — terrestrial continent located in north-western Eurasia
+  0.82  Q18125     polity       1301–       Manchester (5)                                  Manchester — city in Greater Manchester, England
+  0.71  Q52090     null                     bourgeoisie (4)                                 bourgeoisie — Social class originating among medieval European townspeople, later denoting the pro
+  0.79  Q1354      place                    Dacca (4) + Decca                               Dhaka — capital and largest city of Bangladesh
+  0.65  Q207449    null                     division of labor (4)                           division of labour — separation of tasks in any system (particularly the society) so that particip
+  0.52  Q2580354   person       1809–1881   Greg (4)                                        William Rathbone Greg — English essayist (1809–1881)
+  0.58  Q132603    null                     proletariat (4)                                 proletariat — Social class rooted in ancient Rome, defined in Marxism as wage workers who lack the
+  0.71  Q160270    person       1772–1823   Ricardo (3)                                     David Ricardo — British banker, classical economist and politician (1772-1823)
+  0.51  Q1390816   polity                   Ten-Hours Bill (3) + Factory Act                Factory Acts — UK laws on employment
+  0.81  Q669037    place                    West Indies (3)                                 West Indies — island region in the Caribbean
+  0.75  Q574598    organisation 1838–       Anti-Corn Law League (2)                        Anti-Corn Law League — former political movement in Great Britain
+  0.74  Q239       place                    Brussels (2)                                    Brussels — municipality in the Brussels-Capital Region and capital of Belgium
+  0.61  Q155707    null         1834–1919   German-Customs Union (2) + Zollverein           Zollverein — coalition of German states formed to manage tariffs and economic policies within thei
+  0.67  Q4093      place                    Glasgow (2)                                     Glasgow — city in Scotland, United Kingdom
+  0.78  Q84        place        47–         London (2)                                      London — capital and largest city of England and the United Kingdom
+  0.49  Q176524    person       1811–1889   Bright (1)                                      John Bright — British Radical and Liberal statesman (1811–1889)
+  0.38  Q193974    null                     Chartists (1)                                   Chartism — British political movement
+  0.19  Q688995    null                     Cobden (1)                                      Cobden–Chevalier Treaty — 1860 free trade agreement between Great Britain and France
+  0.72  Q2805      place                    Crefeld (1)                                     Krefeld — city in North Rhine-Westphalia, Germany
+  0.65  Q213137    place                    East Indies (1)                                 East Indies — region encompassing Southeast and South Asia
+  0.82  Q34787     person       1820–1895   FREDERICK ENGELS (1)                            Friedrich Engels — German philosopher, sociologist and economist (1820–1895)
+  0.79  Q6197      person       65 BC–8 BC  Horace (1)                                      Horace — Roman lyric poet (65–8 BC)
+  0.62  Q11005     null         1801–       House of Commons (1)                            House of Commons — lower house in the Parliament of the United Kingdom
+  0.61  Q11268     organisation 1789–       Houses of Congress (1)                          United States Congress — bicameral legislature of the United States
+  0.61  Q333716    person       1770–1830   Huskisson (1)                                   William Huskisson — British statesman (1770-1830)
+  0.57  Q742971    person                   John Bull (1)                                   John Bull — national personification of the United Kingdom
+  0.39  Q2079      place                    Leipsic (1)                                     Leipzig — largest city in Saxony, Germany
+  0.39  Q456       place                    Lyons (1)                                       Lyon — city of France
+  0.77  Q49        place                    North America (1)                               North America — continent in the Americas
+  0.54  Q181875    person       1788–1850   Peel (1)                                        Robert Peel — Former Prime Minister of the United Kingdom (1788–1850)
+  0.55  Q681925    null                     Poor Laws (1)                                   English Poor Laws — Laws regarding poverty in England, 16th–19th century
+  0.56  Q13575     person       1694–1774   Quesnay (1)                                     François Quesnay — French economist (1694–1774)
+  0.69  Q375791    organisation 1870–1911   Standard Oil Company (1)                        Standard Oil — defunct American oil company (1870–1911)
+  0.62  Q508185    person       1778–1857   Ure (1)                                         Andrew Ure — Scottish doctor and chemist
+  0.38  Q949973    null                     wages-labor (1)                                 wage labor — relationship where a worker sells labour to an employer
+  0.55  Q61        place        1790–       Washington (1)                                  Washington, D.C. — capital city of the United States of America
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 15, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "America": 'Q30', // United States (in the shelf)
+  "Repeal of the Corn Laws": 'Q1133144', // Corn Laws (in the shelf)
+  "Bowring": 'Q332508', // John Bowring (in the shelf)
+  "Marx": 'Q9061', // Karl Marx (in the shelf)
+  "Decca": 'Q1354', // Dhaka (in the shelf)
+  "Greg": 'Q2580354', // William Rathbone Greg (in the shelf)
+  "Ricardo": 'Q160270', // David Ricardo (in the shelf)
+  "Ten-Hours Bill": 'Q1390816', // Factory Acts (in the shelf)
+  "Factory Act": 'Q1390816', // Factory Acts (in the shelf)
+  "German-Customs Union": 'Q155707', // Zollverein (in the shelf)
+  "Bright": 'Q176524', // John Bright (in the shelf)
+  "Cobden": 'Q688995', // Cobden–Chevalier Treaty (in the shelf)
+  "Houses of Congress": 'Q11268', // United States Congress (in the shelf)
+  "Lyons": 'Q456', // Lyon (in the shelf)
+  "Washington": 'Q61', // Washington, D.C. (in the shelf)
+
+Skipped by the overrides: 22
+  "English" (29) → Q34640 English Channel: an adjective (20 December 2026)
+  "French" (11) → Q30971 French Polynesia: an adjective (20 December 2026)
+  "German" (11) → Q141817 German Americans: an adjective (20 December 2026)
+  "American" (10) → Q11268 United States Congress: an adjective (20 December 2026)
+  "British" (7) → Q6373 British Museum: an adjective (20 December 2026)
+  "Americans" (4) → Q141817 German Americans: a people (20 December 2026)
+  "Congress" (3) → Q11268 United States Congress: the Free Trade Congress at Brussels, 1847, for which no item was read; the American Congress is placed as Houses of Congress (20 December 2026)
+  "Socialists" (3) → Q104212343 Socialists: a people of opinion: left untagged (20 December 2026)
+  "Chinese" (2) → Q8733 Qing dynasty: an adjective (a Chinese wall) (20 December 2026)
+  "European" (2) → Q46 Europe: an adjective (20 December 2026)
+  "Indian" (2) → Q1415 Indiana: an adjective (20 December 2026)
+  "Messrs" (2) → Q911673 Longman: a form of address (20 December 2026)
+  "Anyhow" (1) → Q124092265 Anyhow Stories: Moral and Otherwise: an adverb (20 December 2026)
+  "Co" (1) → Q1261 Colorado: Bright & Co. (20 December 2026)
+  "Kolb" (1) → Q110011 Kołobrzeg: Kolb’s Statistik, a book cited in a note: no Wikipedia page of the author read (20 December 2026)
+  "Liberals" (1) → Q622441 Liberal Party: Liberals and Democrats in England in 1848: no party of that name yet (the Liberal Party was formed in 1859); left untagged (20 December 2026)
+  "Nov" (1) → Q1952 Nova Scotia: a month (20 December 2026)
+  "Prussian" (1) → Q706042 Prussian Army: an adjective (20 December 2026)
+  "Russian" (1) → Q34266 Russian Empire: an adjective (20 December 2026)
+  "South American" (1) → Q18 South America: an adjective (20 December 2026)
+  "Talking" (1) → Q106833 audiobook: a verb (20 December 2026)
+  "Westphalian" (1) → Q153943 Kingdom of Westphalia: an adjective (20 December 2026)
+
+Unresolved: 32
+  "Free Traders" (11): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p18: …e trades. The monopoly that the hypocritical [Free Traders] repealed with regard to the foreign competit…
+  "English Free Traders" (4): Wikidata has no item of that name
+        c01-p03: Cheap food, high wages, for this alone the [English Free Traders] have spent millions, and their enthusiasm ha…
+  "Besides" (3): no candidate fits: Q4896279 Besides (dated 1999, after 1888); Q19075784 Besides the Autumn poets sing (dated 1891, after 1888); Q112195140 Besides as Before (first dated 1989, after 1888)
+        c01-p35: [Besides], how should the workingmen understand the su…
+  "Congress of Economists" (2): Wikidata has no item of that name
+        c01-p48: When Dr. Bowring, at the [Congress of Economists], drew from his pocket a long list to show ho…
+  "Hope" (2): no candidate fits: Q2121162 Hope (undated and little known (13 sitelinks): a namesake); Q3140356 Hope (first dated 1913, after 1888)
+        c01-p23: These prizes were carried off by Messrs. [Hope], Morse, and Greg, whose essays were distribu…
+  "Political Economy" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p44: In his celebrated work upon [Political Economy] he says: “If instead of growing our own corn…
+  "Similarly" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p23: …h iron masters, but this no longer subsists. [Similarly], the Westphalian coal mines (producing about…
+  "Annual Report of the Secretary of the Treasury" (1): Wikidata has no item of that name
+        c00-n34: [2] [Annual Report of the Secretary of the Treasury], etc., for the year 1887. Washington: 1887; …
+  "Australian" (1): no candidate fits: Q3258 Australian Capital Territory (first dated 1911, after 1888); Q781365 Australian Broadcasting Corporation (first dated 1932, after 1888)
+        c00-p10: …discovery and working of the Californian and [Australian] gold fields which increased so immensely the…
+  "Beside" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p46: …rse as compared with that of the capitalist? [Beside] which he loses actually. So long as the pric…
+  "Brussels Congress" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p08: That was the time of the [Brussels Congress], the time when Marx prepared the speech in q…
+  "Californian" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p10: …rs comprise the discovery and working of the [Californian] and Australian gold fields which increased s…
+  "Capital London" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-n33: [1] Karl Marx, [Capital London]: Swan Sonnenschein Co., 1886; p. 782.
+  "Democratic Association of Brussels" (1): Wikidata has no item of that name
+        c00-p01: …question, he was compelled to say before the [Democratic Association of Brussels], an international body of which he was one o…
+  "Democratic Club" (1): no candidate fits: Q11740214 Democratic Club (undated and little known (2 sitelinks): a namesake)
+        c01-p01: A speech delivered before the [Democratic Club], Brussels, Belgium, January 9, 1848. By Karl…
+  "Doubtless" (1): no candidate fits: Q5300198 Doubtless River (undated and little known (6 sitelinks): a namesake); Q110093273 Doubtless (undated and little known (0 sitelinks): a namesake); Q33591391 Taipā Bay (undated and little known (1 sitelinks): a namesake)
+        c01-p50: [Doubtless], if the price of all commodities falls, — an…
+  "European Continental" (1): no candidate fits: Q15730603 European Continental Province of the Moravian Church (undated and little known (2 sitelinks): a namesake)
+        c00-p20: …ower in manufactures and locomotion than any [European Continental] country. The proof has thus been furnished t…
+  "Free Competition" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p75: …the product of a social condition based upon [Free Competition]?
+  "Hence" (1): no candidate fits: Q138569371 Hence (undated and little known (0 sitelinks): a namesake); Q5713089 Henceforward... (undated and little known (1 sitelinks): a namesake); Q114403004 Hence J M Verhagen (undated and little known (0 sitelinks): a namesake)
+        c01-p85: …to develop free competition within a nation. [Hence] we see that in countries where the bourgeois…
+  "January" (1): no candidate fits: Q223786 January Jones (first dated 1978, after 1888); Q117454349 January (undated and little known (0 sitelinks): a namesake)
+        c01-p01: …fore the Democratic Club, Brussels, Belgium, [January] 9, 1848. By Karl Marx.
+  "Nevertheless" (1): no candidate fits: Q130281508 Tesseracts Twenty-One (dated 2018, after 1888)
+        c00-p25: …t part and parcel of the life of the nation. [Nevertheless], it is more and more becoming an obstacle. C…
+  "Northeastern Germany" (1): Wikidata has no item of that name
+        c00-p23: …ear. And as almost every large land-owner in [Northeastern Germany] is either a beet-root sugar manufacturer or …
+  "Pennsylvanian" (1): no candidate fits: Q654593 Pennsylvanian (first dated 1980, after 1888)
+        c00-p27: …gly, submitted to. The transformation of the [Pennsylvanian] oil supply into a monopoly by the Standard O…
+  "Report of the Secretary of the Treasury" (1): Wikidata has no item of that name
+        c00-p16: …to-day. Let us take another example from the [Report of the Secretary of the Treasury] for 1887:
+  "Scotch Free Trader" (1): Wikidata has no item of that name
+        c00-p12: …ay express fare and to go express speed.” My [Scotch Free Trader] had not a word in reply.
+  "Secretary of the Treasury" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p17: …um to the foreign importer; and well may the [Secretary of the Treasury] say: “There is much reason to believe that t…
+  "Social Revolution" (1): no candidate fits: Q30601436 Socialist Revolutionary Party (undated and little known (2 sitelinks): a namesake); Q139723188 Social Revolutions in the Modern World (undated and little known (0 sitelinks): a namesake)
+        c01-p86: …In a word, the Free Trade system hastens the [Social Revolution]. In this revolutionary sense alone, gentleme…
+  "Statistik" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-n35: …ited States—1245 millions of dollars. (Kolb, [Statistik], 7th edit. Leipsic: 1875; p. 790.)
+  "Swan Sonnenschein Co" (1): Wikidata has no item of that name
+        c00-n33: [1] Karl Marx, Capital London: [Swan Sonnenschein Co]., 1886; p. 782.
+  "Thereupon" (1): no candidate fits: Q142449851 Thereupon the sequence of transformations of the gunas comes to an end, their purpose having been fulfilled (undated and little known (0 sitelinks): a namesake)
+        c01-p52: [Thereupon] the economists will tell you, —
+  "Towards" (1): no candidate fits: Q960060 Towards Zero (dated 1944, after 1888); Q128579564 Towards Socialism or Capitalism? (undated and little known (1 sitelinks): a namesake); Q119350916 Towards (first dated 1966, after 1888)
+        c00-p01: [Towards] the end of 1847, a Free Trade Congress was h…
+  "Trade of Exports" (1): Wikidata has no item of that name
+        c00-n35: [3] General [Trade of Exports] and Imports added in 1874, in millions of do…

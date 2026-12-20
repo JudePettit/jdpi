@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-17",
+ "generated": "2026-12-20",
  "categories": [
   {
    "id": "political-events",
@@ -142,6 +142,10 @@
     {
      "slug": "communist-manifesto",
      "title": "Manifesto of the Communist Party"
+    },
+    {
+     "slug": "free-trade",
+     "title": "Free Trade: A Speech Delivered before the Democratic Club, Brussels (1848)"
     }
    ],
    "subjects": [

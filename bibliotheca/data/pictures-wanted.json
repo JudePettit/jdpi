@@ -878,9 +878,50 @@
           "died": [{ "name": "Ezra Ames", "year": 1836, "source": "https://www.wikidata.org/wiki/Q5423324" }],
           "motion": { "kind": "pan", "from": [50, 35, 1.02], "to": [50, 45, 1.1], "seconds": 24 } }
       ]
+    },
+    "geographical-pivot-of-history": {
+      "pictures": [
+        { "id": "natural-seats-of-power-1904", "place": "front", "file": "File:Heartland.png", "basis": "pd-art",
+          "alt": "The paper's own map of the natural seats of power (Fig. 5, Geographical Journal, April 1904, p. 435): the world on an oval projection, the shaded pivot area across northern Asia and eastern Europe, ringed by the inner or marginal crescent and, beyond the seas, the outer or insular crescent",
+          "died": [{ "name": "Halford J. Mackinder", "year": 1947, "source": "https://www.wikidata.org/wiki/Q299938" }],
+          "motion": { "kind": "pan", "from": [40, 40, 1.04], "to": [55, 45, 1.14], "seconds": 26 } }
+      ]
+    },
+    "balfour-declaration": {
+      "pictures": [
+        { "id": "balfour-letter-1917", "place": "front", "file": "File:Balfour declaration unmarked.jpg", "basis": "pd-art",
+          "alt": "The letter itself, typed on one sheet: “Foreign Office, November 2nd, 1917”, “Dear Lord Rothschild,”, the declaration set in between quotation marks, and Balfour’s signature at the foot",
+          "died": [{ "name": "Arthur Balfour", "year": 1930, "source": "https://www.wikidata.org/wiki/Q19008" }],
+          "motion": { "kind": "pan", "from": [50, 20, 1.04], "to": [50, 60, 1.12], "seconds": 24 } }
+      ]
+    },
+    "free-trade": {
+      "pictures": [
+        { "id": "free-trade-title-1888", "place": "front", "file": "File:Karl Marx - Free Trade - tr. Florence Kelley (1888).djvu", "leaf": 5, "basis": "pd-art", "titleFrom": "description",
+          "alt": "Title page of Free Trade, a speech delivered before the Democratic Club, Brussels, by Karl Marx, translated by Florence Kelley Wischnewetzky, with a preface by Frederick Engels: Boston, Lee and Shepard, 1888",
+          "died": [{ "name": "Karl Marx", "year": 1883, "source": "https://www.wikidata.org/wiki/Q9061" }],
+          "motion": { "kind": "pan", "from": [50, 15, 1.04], "to": [50, 45, 1.12], "seconds": 26 } }
+      ]
+    },
+    "j-accuse": {
+      "pictures": [
+        { "id": "aurore-13-january-1898", "place": "front", "file": "File:\"J'accuse...!\", page de couverture du journal l’Aurore, publiant la lettre d’Emile Zola au Président de la République, M. Félix Faure à propos de l’Affaire Dreyfus.jpg", "basis": "pd-art", "titleFrom": "description",
+          "alt": "The front page of L’Aurore of 13 January 1898: J’Accuse…!, Lettre au Président de la République, par Émile Zola, the letter set in six columns below",
+          "died": [{ "name": "Émile Zola", "year": 1902, "source": "https://www.wikidata.org/wiki/Q504" }],
+          "motion": { "kind": "pan", "from": [50, 10, 1.04], "to": [50, 55, 1.12], "seconds": 26 } }
+      ]
+    },
+    "junius-pamphlet": {
+      "pictures": [
+        { "id": "junius-title-1918", "place": "front", "file": "File:Rosa Luxemburg - The Crisis in the German Social-Democracy (The \"Junius\" Pamplhet) - 1918.pdf", "leaf": 1, "basis": "pd-art", "titleFrom": "description",
+          "alt": "Title page of The Crisis in the German Social-Democracy (The Junius Pamphlet), by Karl Liebknecht, Rosa Luxemburg and Franz Mehring, as the print names them: New York, The Socialist Publication Society, 1918, price 35 cents",
+          "died": [{ "name": "Rosa Luxemburg", "year": 1919, "source": "https://www.wikidata.org/wiki/Q7231" }],
+          "motion": { "kind": "pan", "from": [50, 15, 1.04], "to": [50, 45, 1.12], "seconds": 26 } }
+      ]
     }
   },
   "refused": [
+    { "book": "j-accuse", "for": "the front (L’Aurore’s front page)", "file": "File:J’accuse.jpg", "read": "2026-12-20", "why": "its 500 px thumbnail is 160,822 bytes, over the 150,000 the pictures allow (the same page is taken from a smaller copy instead)" },
     { "book": "servile-state", "for": "the front (the first edition's cover)", "file": "File:Servilestate.jpg", "read": "2026-12-18", "why": "no 500 px thumbnail: the original is 463 px wide (the 1912 title page is taken from a scan of the book instead)" },
     { "book": "psychology-of-revolution", "for": "the front (the French original's title page)", "file": "File:Le Bon - La Révolution française et La Psychologie des Révolutions.djvu", "read": "2026-12-18", "why": "a later reprint by les Amis de Gustave Le Bon, of a year the file page does not give, with a portrait signed J. Bracquemond on its third page: not the edition of 1912 or of Miall's translation, and no artist with a year of death" },
     { "book": "ten-days-that-shook-the-world", "for": "the front (the book's cover)", "file": "File:Ten Days That Shook The World Cover.jpg", "read": "2026-12-18", "why": "no 500 px thumbnail: the original is 300 px wide, and the file page names no author" },

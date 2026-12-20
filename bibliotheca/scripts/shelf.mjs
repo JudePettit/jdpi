@@ -1578,6 +1578,7 @@ export const SHELF = [
     decisions: {
       ...at('Hems', 'Q131301', 'c23-n126'), // held here: volume V's cast feeds the name since 16 December 2026
       ...at('Corea', null, 'c26-p35'), // held as shipped: NSC-68's cast feeds Korea (Q18097), whose Wikidata aliases bring "Corea", since 18 December 2026
+      'Arabian Gulf': 'Q23406', // held as shipped (the Red Sea): the Junius Pamphlet's cast feeds the Persian Gulf (Q34675), whose Wikidata aliases bring "Arabian Gulf", since 20 December 2026
       Rome: 'Q1747689', Germany: null, ...untag('Severus', 'Cyrus', 'David', 'Moses', 'Bentivoglio'),
       ...untag('Lucian', 'Lucianus', 'Boethius', 'Syrianus', 'St. Peter, St. Paul, and St. John Lateran'), ...untag('Chi', 'Geneva'),
       // The second readers of 5 December 2026: the lake's Normans (Q83418) are "a population arising in the medieval Duchy
@@ -3863,6 +3864,9 @@ export const SHELF = [
     // Charlemagne beheld before 911 (c49-p148) are left untagged.
     // "St. Martin" in Milman's notes is M. Saint-Martin, the editor of Le Beau. "G." is Guizot's and "M." Milman's signature.
     decisions: {
+      // Held as shipped (20 December 2026): the Junius Pamphlet's cast feeds the Persian Gulf (Q34675), whose Wikidata aliases
+      // bring "Arabian Gulf" (here the Red Sea, as before), and East Thrace (Q171323) for "European Turkey", untagged here before.
+      'Arabian Gulf': 'Q23406', ...untag('European Turkey'),
       Aaron: 'Q51676', Abbas: 'Q293599', 'Abbe de Mably': 'Q202555', 'Abbe de Vertot': 'Q1529470',
       Abdallah: 'Q423552', Abdalrahman: 'Q29000', Abdelaziz: 'Q307133', Abderame: 'Q29000',
       'Abdol Motalleb': 'Q380479', 'Abu Ayub': 'Q334813', 'Abu Sophian': 'Q335430', 'Abu Taher': 'Q325220',
@@ -8397,6 +8401,9 @@ export const SHELF = [
       // went to the Coromandel coast (c06-p17, c07-p23, c08-p50); England's stays the English Company. The Dutch West India
       // Company is left whole and plain: Wikidata's item for it (Q617066, read 17 December 2026) dates its founding to 2015.
       'West India': 'Q669037', 'West India Company': null, 'East India': 'Q213137',
+      // "Indies" held as shipped, the East Indies (20 December 2026): the lake build of that day (the D1 articles' second
+      // batch, whose Free Trade feeds the East Indies) would have left it untagged here.
+      Indies: 'Q213137',
       ...at('East India Company', 'Q159766', 'c02-p16'), ...at('East India Company', 'Q213663', 'c06-p17', 'c07-p23', 'c08-p50'),
       // "Monarchy" where it means a state (the Spanish monarchy, that extensive monarchy, the old monarchy of France) is
       // no link; it stays where it means the form of government (Montesquieu's spirit of monarchy, an absolute monarchy).
@@ -10405,6 +10412,447 @@ export const SHELF = [
       Congress: 'Q11268',
     },
   },
+  {
+    // Mackinder's paper read at the Royal Geographical Society on 25 January 1904 and printed in The Geographical Journal
+    // of April 1904, with the discussion the journal printed after it (step 8e, the D1 articles' second batch, 20 December
+    // 2026). On the Articles shelf, as Twain's article in the North American Review is: a paper in a journal.
+    // The discussion is kept (the builder's decision, 20 December 2026): every speaker in it died before 1956, each read on
+    // a page (rights below), so no word of it is under copyright in Ireland or the UK.
+    slug: 'geographical-pivot-of-history',
+    title: 'The Geographical Pivot of History',
+    shelf: 'articles',
+    author: { name: 'H. J. Mackinder', qid: 'Q299938', born: 1861, died: 1947 },
+    translator: null,
+    // The speakers of the discussion, whose words the article carries (Wikisource's author pages, read 20 December 2026;
+    // the President in January 1904 was Sir Clements Markham, the Society's president from 1893 to 1905: English
+    // Wikipedia, Clements Markham, "President, 1893–1905", read the same day).
+    editors: [
+      { name: 'Sir Clements Markham', died: 1916, role: 'the President of the Royal Geographical Society, a speaker in the discussion' },
+      { name: 'Spenser Wilkinson', died: 1937, role: 'a speaker in the discussion' },
+      { name: 'Sir Thomas Holdich', died: 1929, role: 'a speaker in the discussion' },
+      { name: 'L. S. Amery', died: 1955, role: 'a speaker in the discussion' },
+      { name: 'D. G. Hogarth', died: 1927, role: 'a speaker in the discussion' },
+    ],
+    // The work: Wikidata Q15298164 (English Wikipedia's The Geographical Pivot of History names it, read 20 December
+    // 2026); read on 25 January 1904 (the paper's own note) and printed in April 1904.
+    work: { qid: 'Q15298164', written: 1904, published: 1904 },
+    // The years it speaks of in its own words: "the last 400 years as the Columbian epoch", which "ended soon after the
+    // year 1900", to the day it was read (25 January 1904).
+    era: [1500, 1904],
+    scan: {
+      id: 'geographical-pivot-of-history-1904', file: '1904 - Geographical Pivot Of History, The - Halford J. Mackinder', pages: '0-23',
+      witness: 'The-geographical-pivot-of-history', witnessFile: 'The Geographical Journal by Geographical Journal',
+      furniture: [/^(?:\d{3} )?THE GEOGRAPHICAL PIVOT OF HISTORY(?:—DISCUSSION)?\.?(?: \d{3})?$/i, /^No\. IV\.—A\S+, 1904\.\]/],
+      // the witness's own title line and running heads, as its OCR reads them
+      witnessDrop: [/^The geographical pivot of history \(1904\)/, /^\d{3}$/],
+      // The scan's slips that the witness did not put right, each read again on the page images (pp. 421–444, read 20
+      // December 2026): the drop capital of the first word ("Ween"), the byline parted from its last line, the words
+      // the OCR misread or ran together, the compounds broken over a line ("Euro- Asia"), the speakers' names in small
+      // capitals ("PrestpEnT", "HonpicH#"), "dotting my i's and crossing my t's" (the letters set in italic), a speck
+      // the OCR read as a comma ("The, late Prof. Freeman", a dot on the page), "mediæval" as printed. The note on the
+      // title (its "*": the day the paper was read) is marked at the end of the byline, the chapter's first paragraph,
+      // since a section's heading carries no mark (the builder's decision). The five maps are pictures:
+      // their lettering, captions and engravers' lines go, and the sentence each one parts is joined again ("the
+      // Carpathians … to a point in the Ural range"); "2F2" at the foot of p. 423 is the printer's signature.
+      fix: [
+        ['THE GEOGRAPHICAL PIVOT OF HISTORY.*', 'THE GEOGRAPHICAL PIVOT OF HISTORY.'], [' [1] Read at the Royal', ' [*] Read at the Royal'],
+        ['University of\n\nOxford; Director', 'University of Oxford; Director'], ['Political Science. Ween historians', 'Political Science.[*]\n\nWhen historians'],
+        ['The, late Prof.', 'The late Prof.'], ['medieval', 'mediæval'], ['cunditioned', 'conditioned'], ['horse-riding ani camel', 'horse-riding and camel'],
+        ['But ata later', 'But at a later'], ['steppenomads', 'steppe-nomads'], ['altogether,.and', 'altogether, and'], ['Mackinder’s Greco-Slav', 'Mackinder’s Græco-Slav'],
+        ['secure. ‘I\'he increase', 'secure. The increase'],
+        ['the Carpathians\n\nFig.t\n\n“nw J. ita\n\n*\n\nTTA\n\nSOT t\n\naes\n\nMOSCOW\n\nDarbishireé StanfordLtd., The Oxford Geog! Institute. EFASTERN EUROPE BEFORE THE ISTH CENTURY,\n\n(AFTER DRUDE IN BERGHAUS’ PHYSICAL ATLAS)\n\nto a point', 'the Carpathians to a point'],
+        ['the drainage of\n\nFig.2\n\nA.D. 1190\n\nDarbishireéStanfordLtd“The Oxford Geog! Institute.\n\nPOLITICAL DIVISIONS OF EASTERN EUROPE\nAT THE TIME OF THE 38° CRUSADE,\n(AFTER THE OXFORD HISTORICAL ATLAS)\n\nthe marshes', 'the drainage of the marshes'],
+        ['part of modern\n\nFig.3.\n\nA.D. 1519\n\nTARTAR& TURKISH STATES\n2 MILES 500\n\nDarbishire &Stantord Ltd. The Oxford Geog! Institute\n\nPOLITICAL DIVISIONS OF EASTERN EUROPE\nAT THE ACCESSION OF CHARLES V.\n(AFTER THE OXFORD HISTORICAL ATLAS)\n\nhistory might', 'part of modern history might'],
+        ['six of the Darbishire & Stanford Ltd. The Oxford Geog! /nstitute.\n\nCONTINENTAL AND ARCTIC DRAINAGE\nEQUAL AREA PROJECTION\n\ngreatest rivers', 'six of the greatest rivers'],
+        ['far-reaching and yet F-BAN-OTKR:\n\n“XHOLSIA JO LOAId TYOIHUVENOID FHL\n\n“Shire £ “rte:\n\nStanfory Lic. rinstitu\n\nVIN OXFORD GEOG! |\n\nTHE NATURAL SEATS OF POWER. G8P Pivot area—wholly continental. Outer crescent— wholly oceanic. Inner crescent—partly continental, partly oceanic.\n\nlimited character.', 'far-reaching and yet limited character.'],
+        ['White\n\n2Fr2 seas is', 'White seas is'],
+        ['Euro- Asia', 'Euro-Asia', 2], ['Romano- Teuton', 'Romano-Teuton'], ['Graeco- Slav', 'Graeco-Slav'], ['Trans- Siberian', 'Trans-Siberian'],
+        ['Brachy- Cephalic', 'Brachy-Cephalic'], ['proper- They', 'proper. They'], ['greater*wonders', 'greater wonders'], ['for along time', 'for a long time'],
+        ['of the Hast', 'of the East'], ['Iikhan', 'Ilkhan'], ['to Kiof', 'to Kief'], ['hen there is', 'Then there is'], ['Abriman', 'Ahriman'],
+        ['moderr', 'modern'], ['T\'wo', 'Two'], ['replacesthe', 'replaces the'], ['crilicized', 'criticized'], ['occasion« ally', 'occasionally'],
+        ['rathcr', 'rather'], ['Earo-Asia', 'Euro-Asia'], ['Huro-Asia', 'Euro-Asia'], ['Kuropean', 'European'], ['Graco-Slav', 'Græco-Slav'],
+        ['dotting my ¢\'s and crossing my ¢’s', 'dotting my i\'s and crossing my t’s'], ['Sce ‘The', 'See ‘The'], ['Mr, Mackinder', 'Mr. Mackinder', 2],
+        ['the PrestpEnT said', 'the President said'], ['the Prestpent said', 'the President said'], ['Mr. Spencer Witxrnson:', 'Mr. Spencer Wilkinson:'],
+        ['Sir Tuomas HonpicH#:', 'Sir Thomas Holdich:'], ['Mr. Hogarr:', 'Mr. Hogarth:'], ['Mr. Macxrnper:', 'Mr. Mackinder:'], ['The Presipent:', 'The President:'],
+      ],
+      licence: 'Internet Archive scan geographical-pivot-of-history-1904, a scan of The Geographical Journal, vol. 23, no. 4 (London: the Royal '
+        + 'Geographical Society, April 1904), pp. 421–444, its OCR checked word by word against the OCR of a second scan of the same pages '
+        + '(archive.org/details/The-geographical-pivot-of-history). No transcription is used. The words are the journal’s, and the article '
+        + 'is in the public domain.',
+    },
+    published: 1904,
+    edition: 'The Geographical Journal, vol. 23, no. 4 (April 1904), pp. 421–444, with the discussion',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'H. J. (Sir Halford) Mackinder died in 1947 (Wikisource, Author:Halford John Mackinder, gives 1861–1947, read 20 December 2026), '
+        + 'so the term in Ireland and the UK (life plus 70 years: Copyright and Related Rights Act 2000, s.24; CDPA s.12) ended on '
+        + '31 December 2017. The speakers in the discussion printed after the paper died before him or soon after: Sir Clements Markham, the '
+        + 'Society’s President, in 1916 (Wikisource, Author:Clements Robert Markham, 1830–1916), Spenser Wilkinson in 1937 (Author:Henry '
+        + 'Spenser Wilkinson, 1853–1937), Sir Thomas Holdich in 1929 (Author:Thomas Hungerford Holdich, 1843–1929), L. S. Amery in 1955 '
+        + '(Author:Leopold Charles Maurice Stennett Amery, 1873–1955) and D. G. Hogarth in 1927 (Author:David George Hogarth, 1862–1927), '
+        + 'each read 20 December 2026, so the last of their terms ended on 31 December 2025. The article was published in The Geographical '
+        + 'Journal in April 1904, and every work published before 1931 is in the public domain in the United States.',
+      checked: '2026-12-20',
+    },
+    // No position: the site's course does not name Mackinder or the paper (fe/learning, searched 20 December 2026), and no
+    // source read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    layout: {
+      start: /^THE GEOGRAPHICAL PIVOT OF HISTORY\./,
+      sections: [
+        { heading: /^THE GEOGRAPHICAL PIVOT OF HISTORY\./, n: 1, title: 'The Geographical Pivot of History' },
+        { heading: /^Before the reading of the paper, the President said:/, n: 2, title: 'Discussion', keep: true },
+      ],
+      // the next article in the issue, which begins on the discussion's last page
+      end: /^BATHYMETRICAL SURVEY OF THE FRESH-WATER LOCHS$/,
+      chapter: { heading: /^CHAPTER ([IVX]+)\.$/, title: 'next', count: 0 },
+      notes: 'bracket', verse: false, tables: 'rows',
+    },
+    // Tagging decisions (see the Prince's for the form; read 20 December 2026). The paper speaks of its own day (January
+    // 1904) and of two thousand years before it. The states of 1904 are those of that day: Russia the Russian Empire,
+    // Germany the German Empire, Turkey the Ottoman Empire, Britain and Great Britain the United Kingdom of Great Britain
+    // and Ireland, Australia the Commonwealth, and, where the paper speaks of the balance of its own day (c01-p26 to
+    // c01-p28, c02-p03), Austria Austria–Hungary, France the Third Republic, Italy the Kingdom of Italy and India the
+    // British Raj. Elsewhere India is the subcontinent, Egypt and Greece the ancient lands, Rome ancient Rome; France,
+    // Austria, Italy and Germany of earlier centuries (c01-p05 to c01-p10, c02-p07) and Egypt of 1904 are left untagged,
+    // as are Mongolia (the lake's is the state of 1992), Syria, Iran (the plateau) and Finland (the paper's "pressure on
+    // Finland" is on the Grand Duchy, which the lake has: tagged there). "Sir" is the title, not the Syr Darya; "paper"
+    // the lecture; "the long War of Independence" the American Revolutionary War; Jerusalem the city, not the later
+    // kingdom; Poland (medieval at c01-p07 and c01-p13, Congress Poland at c01-p26) has no item of each time and is left;
+    // "the Suez canal" (c01-p23) is the canal; the byline's London School of Economics has no lake entry and is left.
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS, 'Sir', 'paper', 'Mongolia', 'Independence', 'Poland'), ...at('Suez', 'Q899', 'c01-p23'),
+      Russia: 'Q34266', Germany: 'Q43287', Turkey: 'Q12560', 'Great Britain': 'Q174193', Australia: 'Q408', India: 'Q60140',
+      Egypt: 'Q11768', Greece: 'Q11772', Rome: 'Q1747689', Jerusalem: 'Q1218', Finland: 'Q62633',
+      ...at('Germany', null, 'c01-p05#2', 'c01-p06', 'c01-p07'), ...at('Austria', 'Q28513', 'c01-p27'),
+      // Names kept to this book (the cast's local names), as the other books that use them keep them to themselves.
+      Alexander: 'Q8409', Carpathian: 'Q1288',
+      // What is left of four longer names once their heads are tagged (the Mongol Khans, Peninsular Europe, Trans-Saharan
+      // Africa, the Little Gobi of Manchuria): words of description, kept plain.
+      ...untag('Khans', 'Little Gobi', 'Peninsular', 'Trans-Saharan'),
+      ...at('France', 'Q70802', 'c01-p27', 'c01-p28#1', 'c01-p28#2'), ...at('Italy', 'Q172579', 'c01-p28'), ...at('Egypt', null, 'c01-p28'),
+      ...at('India', 'Q129286', 'c01-p26', 'c01-p27', 'c01-p28#1', 'c01-p28#2', 'c01-p28#3', 'c02-p03'),
+      ...at('War of Independence', 'Q40949', 'c01-p05'),
+      // Names the cast feeds that Wikidata does not give the item (the cast's book-only names).
+      'Euro-Asia': 'Q5401', Hogarth: 'Q3556340', President: 'Q507802', Romans: 'Q1747689', Ural: 'Q35600', Cape: 'Q4092', Indian: 'Q1239',
+      Persian: 'Q34675', America: 'Q828', Chalons: 'Q139808', Yenesei: 'Q78707', 'Eastern Plain of Europe': 'Q191862', Freeman: 'Q1292269',
+      'Ghenghiz Khan': 'Q720', Ilkhan: 'Q178084', Mahometanism: 'Q432', Malay: 'Q208643', Mississippi: 'Q1497', 'Pope Leo': 'Q43954',
+      Scott: 'Q102527', 'Yermak the Cossack': 'Q297047', Monroe: 'Q181026', Britain: 'Q174193',
+    },
+  },
+  {
+    // The letter of 2 November 1917 from the Foreign Secretary to Lord Rothschild that carries the declaration, whole, as
+    // the sheet Balfour signed sets it (Wikisource's typing of it). On Books, with the other words of governments (the
+    // Fourteen Points, the works of the United States Government): it is no article of a periodical.
+    slug: 'balfour-declaration',
+    title: 'The Balfour Declaration (2 November 1917)',
+    // Its author: the sheet is signed "Arthur James Balfour" and Wikisource's header names him (Author:Arthur James
+    // Balfour, 1848–1930, read 20 December 2026); he signs as Foreign Secretary, "on behalf of His Majesty's Government".
+    author: { name: 'Arthur James Balfour', qid: 'Q19008', born: 1848, died: 1930 },
+    translator: null,
+    // The work: Wikidata Q187152 (English Wikipedia's Balfour Declaration names it, read 20 December 2026).
+    work: { qid: 'Q187152', written: 1917, published: 1917 },
+    era: [1917, 1917],
+    wikisource: {
+      work: 'Balfour Declaration',
+      index: 'Balfour declaration unmarked.jpg',
+      pages: '1',
+      read: '2026-12-20',
+      licence: 'English Wikisource, Balfour Declaration (revision 13597698), typed from a photograph of the signed letter in the British Library '
+        + '(Commons, File:Balfour declaration unmarked.jpg; Page:Balfour declaration unmarked.jpg/1, revision 15036662, marked there as '
+        + 'validated). The letter is in the public domain; Wikisource and its contributors, whose own additions are under CC BY-SA 4.0, are '
+        + 'credited for the typing. The page’s layout and links have been removed.',
+    },
+    published: 1917,
+    edition: 'the letter as signed, Foreign Office, 2 November 1917 (British Library), as typed by English Wikisource; its words were printed in The Times of 9 November 1917',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // Decision (20 December 2026): the letter is reckoned by Balfour's life, as the shelf reckons the Fourteen Points by
+      // Wilson's, the term the longer of the two that could apply; its term as a work of the Crown is set out in the basis.
+      basis: 'The letter was written and signed by Arthur James Balfour as Foreign Secretary, on behalf of His Majesty’s Government: a work of '
+        + 'the Crown. Its words were published in 1917: The Times of 9 November 1917 printed the letter under “Palestine for the Jews. Official '
+        + 'Sympathy”, from its first sentence to its last, without the address, date, greeting and signature (Commons, File:Balfour Declaration '
+        + 'in the Times 9 November 1917.jpg, read 20 December 2026; English Wikipedia, Balfour Declaration, revision 1389117615: “published in '
+        + 'the press one week after it was signed, on 9 November 1917”). For a work of the Crown published before 1989 the Copyright, Designs and '
+        + 'Patents Act 1988, Schedule 1, paragraph 41(2)(a), keeps the copyright until it would have expired under the Copyright Act 1956, and that '
+        + 'Act, section 39(3)(b), ends it fifty years from the end of the calendar year of first publication (both read at legislation.gov.uk, 20 '
+        + 'December 2026): so at the end of 1967. Were it Balfour’s own, his life measures it: he died in 1930 (Wikisource, Author:Arthur James '
+        + 'Balfour, gives 1848–1930, read 20 December 2026), so the term in Ireland and the UK (life plus 70 years) ended on 31 December 2000; and '
+        + 'every work published before 1931 is in the public domain in the United States.',
+      checked: '2026-12-20',
+    },
+    // No position: the site's course does not name Balfour or the declaration (fe/learning, searched 20 December 2026), and
+    // no source read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // One chapter, the letter as the sheet sets it: the address and date, the greeting, the three paragraphs with the
+    // declaration between quotation marks, and the close with the signature.
+    layout: {
+      opens: /^Foreign Office/,
+      sections: [{ heading: /^Foreign Office/, n: 1, title: 'The Balfour Declaration', keep: true }],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+    },
+    // Tagging decisions (read 20 December 2026). "His Majesty's Government" is the King's, George V's, and the government
+    // of the day, Lloyd George's; it is left untagged, since the item English Wikipedia's Lloyd George ministry gives
+    // (Q926031) is one the lake build refuses as a disambiguation page ("Lloyd George ministries"); "Dear", the salutation
+    // before the name, stays plain. "Lord Rothschild" is
+    // Walter Rothschild, 2nd Baron Rothschild, whom Wikisource's header names. Names the cast feeds that Wikidata does not
+    // give the item.
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      ...untag('Government', 'Dear'), 'His Majesty': 'Q269412', 'Lord Rothschild': 'Q316669',
+    },
+  },
+  {
+    // Marx's speech on the question of free trade, given in French at Brussels on 9 January 1848, in the first English
+    // translation, Florence Kelley Wischnewetzky's (Boston, 1888), with Engels's preface to it, as English Wikisource
+    // types them from a scan of that edition.
+    slug: 'free-trade',
+    title: 'Free Trade: A Speech Delivered before the Democratic Club, Brussels (1848)',
+    author: { name: 'Karl Marx', qid: 'Q9061', born: 1818, died: 1883 },
+    // The title page: "Translated into English by Florence Kelley Wischnewetzky", "With Preface by Frederick Engels"
+    // (Page 5 of the scan, revision 16060108, read 20 December 2026).
+    translator: { name: 'Florence Kelley Wischnewetzky', died: 1932 },
+    editors: [{ name: 'Frederick Engels', died: 1895, role: 'author of the preface (1888)' }],
+    // No Wikidata item of the speech was read (English Wikipedia has no page of it); Wikisource's versions page, On the
+    // Question of Free Trade (revision 12682480, read 20 December 2026), dates it: "given in French in Brussels on January
+    // 9, 1848 and printed in French in pamphlet form at the end of January".
+    work: { qid: null, written: 1848, published: 1848 },
+    // The years the speech and its preface speak of as their own: from the Repeal of the Corn Laws (1846), which the
+    // speech opens on, to the preface of 1888.
+    era: [1846, 1888],
+    wikisource: {
+      work: 'On the Question of Free Trade',
+      index: 'Karl Marx - Free Trade - tr. Florence Kelley (1888).djvu',
+      pages: '7-28,29-46',
+      read: '2026-12-20',
+      licence: 'English Wikisource, typed from a scan of Free Trade: A Speech Delivered before the Democratic Club, Brussels, Belgium, Jan. 9, '
+        + '1848, translated by Florence Kelley Wischnewetzky, with a preface by Frederick Engels (Boston: Lee and Shepard, 1888; its index page '
+        + 'at Wikisource, revision 16072410), pages 7 to 46 of the scan, each marked there as proofread or validated. The work is in the public '
+        + 'domain; Wikisource and its contributors, whose own additions are under CC BY-SA 4.0, are credited for the typing. The headers, page '
+        + 'numbers and links of their pages have been removed, and one note a contributor added to Engels’s first footnote.',
+    },
+    published: 1888,
+    edition: 'Florence Kelley Wischnewetzky’s translation, with Engels’s preface (Boston: Lee and Shepard; New York: Chas. T. Dillingham, 1888)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Karl Marx died on 14 March 1883 (Wikidata Q9061), Frederick Engels, who wrote the preface, on 5 August 1895 (Wikidata Q34787), '
+        + 'and the translator, Florence Kelley Wischnewetzky, in 1932 (Wikisource, Author:Florence Molthrop Kelley, gives 1859–1932, read 20 '
+        + 'December 2026; the title page names her “Florence Kelley Wischnewetzky”), so the last term in Ireland and the UK (life plus 70 '
+        + 'years) ended on 31 December 2002. The translation was published in Boston in 1888 (its title page, “Copyright 1888 by Lee and '
+        + 'Shepard”), and every work published before 1931 is in the public domain in the United States.',
+      checked: '2026-12-20',
+    },
+    // No position: the site's course names free trade (fe/learning/economics.md, Smith's case for it) but not Marx's speech
+    // (fe/learning, searched 20 December 2026), and no source read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // Engels's preface (chapter 0, its three footnotes after it) and the speech (chapter 1), each under its own heading.
+    // Left out: the cover, the title page and the copyright line (pages 1 to 6), and the appendix, the "Extract from La
+    // Misère de la Philosophie" (pages 47 to 50), which the scan breaks off in mid-sentence at its page 46 ("pose as blasé
+    // fatalists,"): the rest of it is not in the scan, and a part cut short is not carried (decision, 20 December 2026).
+    // The note a Wikisource contributor put inside Engels's first footnote (a link to the page in Moore's translation of
+    // Capital, signed "Wikisource-ed.") is not the print's and goes.
+    layout: {
+      opens: /^(Preface\.|Free Trade\.)$/,
+      sections: [
+        { heading: /^Preface\.$/, n: 0, title: 'Preface, by Frederick Engels (1888)' },
+        { heading: /^Free Trade\.$/, n: 1, title: 'Free Trade' },
+      ],
+      // Read against the scan's pages (Commons, page images at 960 px, 20 December 2026): two words broken over a page, two
+      // slips of the typing ("y^his", the scan's "This" beside a reader's pencil mark; "tin-owing", its "throwing"), and
+      // three specks of the print the typing took for points ("the.workingman", "of-freedom", "of- which"). The print's own
+      // "necesssary" and "Decca" stand.
+      fix: [[' (See p. 830 in Capital (transl. Moore, 1906)—Wikisource-ed.)', ''], ['con- duct', 'conduct'], ['propor- tion', 'proportion'],
+        ['y^his prize-winner', 'This prize-winner'], ['tin-owing them', 'throwing them'], ['the.workingman', 'the workingman'],
+        ['idea of -freedom', 'idea of freedom'], ['labor of- which', 'labor of which']],
+      drop: [/^By Frederick Engels\.$/],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+      notes: 'end',
+    },
+    decisions: {
+      // "the Democratic Association of Brussels" (c00-p01), before which Marx spoke: no item for it was found (English
+      // Wikipedia, 20 December 2026), so the name stays plain.
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS, 'paper', 'Democratic Association'),
+      // The countries of 1848 and 1888 (the precedent of the other books of those years): England the country, Great
+      // Britain the United Kingdom (in the trade figures beside Germany and France), Russia the Russian Empire, Prussia the
+      // kingdom. Morse is Mr. Morse the prize essayist, not the painter of the telegraph; the Democrats are England’s of
+      // 1848, beside its Liberals (c01-p05), no party of the lake’s; both are left untagged.
+      England: 'Q21', 'Great Britain': 'Q174193', Russia: 'Q34266', Prussia: 'Q27306', Morse: null, Democrats: null,
+      // Germany and France are left untagged (LATER_STATES) where the book speaks of them before their states of 1888 (the
+      // smaller states of Germany, the Germany of 1847, France's two hundred years of protection, the speech's France of
+      // 1848), and are the German Empire and the Third Republic where Engels speaks of his own day and of the figures of 1874
+      // (in c00-p20 and c00-p21 the Germany of 1815 to 1874, whose change runs across the Empire's founding, is left).
+      ...at('Germany', 'Q43287', 'c00-p20#1', 'c00-p20#5', 'c00-p21#1', 'c00-p21#3', 'c00-p22', 'c00-p24#1', 'c00-p24#2', 'c00-p27', 'c00-p28',
+        'c00-n35'),
+      ...at('France', 'Q70802', 'c00-p25#1', 'c00-p25#2', 'c00-p25#3', 'c00-n35'),
+      // The Standard Oil Company (founded 1870) in Engels's preface of 1888: the era rule takes the speech's year, 1848.
+      'Standard Oil Company': 'Q375791',
+      // The names the book gives that Wikidata does not give the item (cast's book-only list, 20 December 2026): America
+      // is the United States throughout (its civil war, its Congress, its tariff); Decca is the print's other spelling of
+      // Dacca; the Cobden treaty of 1860 is the Cobden–Chevalier Treaty; the Ten-Hours Bill is one of the Factory Acts.
+      America: 'Q30', 'Repeal of the Corn Laws': 'Q1133144', Bowring: 'Q332508', Marx: 'Q9061', Decca: 'Q1354', Greg: 'Q2580354',
+      Ricardo: 'Q160270', 'Ten-Hours Bill': 'Q1390816', 'Factory Act': 'Q1390816', 'German-Customs Union': 'Q155707', Bright: 'Q176524',
+      Chartists: 'Q193974', Cobden: 'Q688995', 'Houses of Congress': 'Q11268', Leipsic: 'Q2079', Lyons: 'Q456', Washington: 'Q61',
+    },
+  },
+  {
+    // Zola's open letter to the President of the Republic, Félix Faure, printed in L'Aurore of 13 January 1898, in the
+    // English of The Trial of Emile Zola (New York: Benj. R. Tucker, 1898), which prints it whole before its report of the
+    // trial: Project Gutenberg eBook #68561. On the Articles shelf: a letter to a newspaper, like Twain's article.
+    slug: 'j-accuse',
+    title: 'I Accuse…! Letter to M. Félix Faure, President of the Republic (1898)',
+    shelf: 'articles',
+    author: { name: 'Émile Zola', qid: 'Q504', born: 1840, died: 1902 },
+    // The translation is unsigned: the book names no translator (its title page, its copyright line "Copyright by Benj. R.
+    // Tucker 1898" and its introduction, "The Offence", read in the Gutenberg file on 20 December 2026), so none is named
+    // here, and no one's life measures its term (the basis).
+    translator: null,
+    // The work: English Wikipedia, J'Accuse...! (Wikidata Q741304, "1898 open letter by Émile Zola"), read 20 December 2026;
+    // the book's introduction gives the day, L'Aurore of January 13, 1898.
+    work: { qid: 'Q741304', written: 1898, published: 1898 },
+    // The years it speaks of: from the arrest and trial of Dreyfus (the autumn of 1894) to the acquittal of Esterhazy (11
+    // January 1898) two days before the letter.
+    era: [1894, 1898],
+    gutenberg: 68561,
+    published: 1898,
+    edition: 'the unsigned English translation in The Trial of Emile Zola (New York: Benj. R. Tucker, 1898)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Émile Zola died in 1902 (Wikisource, Author:Émile Édouard Charles Antoine Zola, revision 15419108, gives 1840–1902, read 20 December '
+        + '2026), so his term in Ireland and the UK (life plus 70 years) ended on 31 December 1972. The English translation is unsigned: The Trial of '
+        + 'Emile Zola (New York: Benj. R. Tucker, 1898) names no translator; a work of unknown authorship is protected for 70 years from its '
+        + 'publication (Directive 2006/116/EC, article 1(3); CDPA s.12(3); Copyright and Related Rights Act 2000, s.24(2)), so the translation’s '
+        + 'term, from 1898, ended on 31 December 1968. It was published in 1898, and every work published before 1931 is in the public domain in the '
+        + 'United States. The Project Gutenberg licence allows the text to be used freely once its header, footer and licence are removed '
+        + '(gutenberg.org/policy/license.html).',
+      checked: '2026-12-20',
+    },
+    // No position: the site's course does not name Zola or the letter (fe/learning, searched 20 December 2026), and no
+    // source read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // The letter only, from its heading to Zola's signature: one chapter. Left out: the book's introduction ("The Offence",
+    // the publisher's account of the affair before the letter) and everything after the signature (the report of the
+    // trial, some 900 KB, which is not Zola's letter).
+    layout: {
+      start: /^I ACCUSE\.\.\.!$/,
+      end: /^ At the sitting of the French chamber of deputies/,
+      sections: [{ heading: /^I ACCUSE\.\.\.!$/, n: 1, title: 'I Accuse…!' }],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+    },
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // The France of 1898 is the Third Republic, and the Russia of its alliance the Russian Empire.
+      France: 'Q70802', Russia: 'Q34266',
+      // The names the letter gives that Wikidata does not give the item (cast's book-only list, 20 December 2026): the office
+      // Faure held, in the heading, and the alliance of 1892 whose fête the letter recalls.
+      'PRESIDENT OF THE REPUBLIC': 'Q191954', 'Russian alliance': 'Q243799',
+      // "our Universal Exposition", which Faure was preparing to preside at: the Exposition of 1900, two years after the letter
+      // (the era rule takes the letter's year, 1898).
+      'Universal Exposition': 'Q753646',
+    },
+  },
+  {
+    // Rosa Luxemburg's pamphlet against the war, written in prison in 1915 and signed "Junius", in the anonymous English of
+    // the Socialist Publication Society (New York, 1918), as English Wikisource types it from a scan of that print.
+    slug: 'junius-pamphlet',
+    title: 'The Crisis in the German Social-Democracy (The “Junius” Pamphlet)',
+    // The author: English Wikipedia, Junius Pamphlet (revision 1388537044, read 20 December 2026): "a text written by Rosa
+    // Luxemburg in 1915, while she was in prison"; "Because it was published anonymously, some early editions mistakenly
+    // attributed authorship jointly to Rosa Luxemburg, Karl Liebknecht and Franz Mehring." The title page of 1918 is one
+    // of them: it names all three (Page 1 of the scan, revision 16290610). Liebknecht and Mehring wrote none of it, so
+    // they are not entered as its writers; both died in 1919 (Wikisource, Author:Karl Paul August Friedrich Liebknecht,
+    // revision 15730763, gives 1871–1919; English Wikipedia, Franz Mehring, revision 1372501233, gives 28 January 1919;
+    // read 20 December 2026), so no term of theirs would run either.
+    author: { name: 'Rosa Luxemburg', qid: 'Q7231', born: 1871, died: 1919 },
+    // The translation is unsigned: the title page, the publisher's note (Page 3, revision 12969332: "an English translation
+    // is herewith offered to the public") and the index page (revision 12843066, its Translator field empty) name no
+    // translator; Wikisource's header gives "Anonymous" (The Crisis in the German Social-Democracy, revision 12843045).
+    translator: null,
+    // The work: Wikidata Q42188309 (English Wikipedia, Junius Pamphlet: written in 1915, "first published in 1916 in
+    // Zürich, Switzerland").
+    work: { qid: 'Q42188309', written: 1915, published: 1916 },
+    // The years it speaks of as its own: from the outbreak of the war (August 1914) to the winter of 1915 when it was
+    // written.
+    era: [1914, 1915],
+    wikisource: {
+      work: 'The Crisis in the German Social-Democracy',
+      index: 'Rosa Luxemburg - The Crisis in the German Social-Democracy (The "Junius" Pamplhet) - 1918.pdf',
+      pages: '9-130',
+      read: '2026-12-20',
+      licence: 'English Wikisource, typed from a scan of The Crisis in the German Social-Democracy (The “Junius” Pamphlet) (New York: The Socialist '
+        + 'Publication Society, 1918; its index page at Wikisource, revision 12843066), pages 9 to 130 of the scan, each marked there as proofread. '
+        + 'The work is in the public domain; Wikisource and its contributors, whose own additions are under CC BY-SA 4.0, are credited for the '
+        + 'typing. The headers, page numbers and links of their pages have been removed.',
+    },
+    published: 1918,
+    edition: 'the unsigned English translation (New York: The Socialist Publication Society, 1918)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Rosa Luxemburg died in 1919 (Wikisource, Author:Rosa Luxemburg, revision 13485613, gives 1871–1919, read 20 December 2026), so '
+        + 'her term in Ireland and the UK (life plus 70 years) ended on 31 December 1989. The English translation is unsigned: the edition of the '
+        + 'Socialist Publication Society (New York, 1918) names no translator, and Wikisource gives the translator as anonymous; a work of '
+        + 'unknown authorship is protected for 70 years from its publication (Directive 2006/116/EC, article 1(3); CDPA s.12(3); Copyright and '
+        + 'Related Rights Act 2000, s.24(2)), so the translation’s term, from 1918, ended on 31 December 1988. The title page of 1918 also names '
+        + 'Karl Liebknecht and Franz Mehring, in error, and both died in 1919. It was published in 1918, and every work published before 1931 is in '
+        + 'the public domain in the United States.',
+      checked: '2026-12-20',
+    },
+    // No position: the site's course does not name Luxemburg or the pamphlet (fe/learning, searched 20 December 2026), and
+    // no source read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // The eight chapters, I to VIII, each titled by its numeral as the print heads it. Left out: the title page, the
+    // publisher's note, the two portraits and the contents (pages 1 to 8), and the publisher's advertisement on the last
+    // page (132); the title the print sets over chapter I is dropped, as the book's title says it.
+    layout: {
+      opens: /^CHAPTER ([IVX]+)\.$/,
+      drop: [/^THE CRISIS IN THE GERMAN SOCIAL-DEMOCRACY$/],
+      // Read against the scan's page images (Wikimedia Commons, at 800 to 1000 px, 20 December 2026): specks of the print the
+      // typing took for points ("go.down", "on.the", "trial.of", "also.in", "brought. out", "We. decline"), a hyphen the print
+      // does not have ("our-coming"), and two letters misread ("Weligeschichte", the print's "Weltgeschichte"; "Jess", its
+      // "less"; "Commute", its "Commune"; "Kari", its "Karl"; "189%", its "1897"). The print's own "willess", "beep spared" and "dispensible" stand.
+      fix: [['go.down', 'go down'], ['our-coming victory', 'our coming victory'], ['Die Weligeschichte', 'Die Weltgeschichte'],
+        ['brought. out', 'brought out'], ['uniting on.the East', 'uniting on the East'], ['trial.of 1904', 'trial of 1904'],
+        ['is also.in danger', 'is also in danger'], ['We. decline', 'We decline'], ['should be Jess difficult', 'should be less difficult'],
+        ['victims of the Commute', 'victims of the Commune'], ['in March, 189%,', 'in March, 1897,'], ['Kari Marx', 'Karl Marx']],
+      chapter: { heading: /^CHAPTER ([IVX]+)\.$/, numbering: 'roman', count: 8,
+        titles: { 1: 'I', 2: 'II', 3: 'III', 4: 'IV', 5: 'V', 6: 'VI', 7: 'VII', 8: 'VIII' } },
+    },
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // The cast's book-only names (bibliotheca/data/cast/junius-pamphlet.txt), each read in its paragraph: the chancellor;
+      // Marx; Bebel; Holland, the Netherlands of the small states; the Bonaparte dynasty of 1870, Napoleon III; Jaurès; King
+      // William of 1870, Wilhelm I; Lieber, the Centrum's leader; Thiers of the contract with Bismarck.
+      Bismarck: 'Q8442', Marx: 'Q9061', Bebel: 'Q76520', Holland: 'Q55', Bonaparte: 'Q7721', 'Jaurès': 'Q12688',
+      'King William': 'Q150652', Lieber: 'Q90642', Thiers: 'Q5738',
+      // "bloody Nicholas", the Czar of 1914 (c05-p31), is Nicholas II; Nicholas I is named in full where he is meant.
+      Nicholas: 'Q40787',
+      // Names kept to this book (the cast's local names), as Reflections on Violence and the Treaty of Versailles keep them.
+      Commune: 'Q133132', 'Lloyd George': 'Q134982',
+      // "the French Republic" of 1871 and of 1915 (c03-p02, c07-p11) is the Third Republic, not the present state.
+      'French Republic': 'Q70802',
+      // Words left over from longer names, or of address, kept plain: the Arabs of Tripoli, the Reichstag's Budget
+      // Commission, Monsieur Thiers, Southeast and Southwest Africa.
+      ...untag('Arabs', 'Budget Commission', 'Monsieur', 'Southwest'),
+      // The states of 1914 and 1915, of which the book speaks (its own past, 1848 and 1870, is named by year where it
+      // means it): Germany the German Empire; France the Third Republic; Russia the Empire; Italy the Kingdom; Austria the
+      // Dual Monarchy it speaks for; Turkey the Ottoman Empire; Prussia the Kingdom; England, as the book uses it, the
+      // country (as Marx's Free Trade); Serbia the Kingdom (the book's "Servia" is the same); Persia, Qajar Iran.
+      Germany: 'Q43287', France: 'Q70802', Russia: 'Q34266', Italy: 'Q172579', Austria: 'Q28513', Turkey: 'Q12560',
+      Prussia: 'Q27306', England: 'Q21', Serbia: 'Q241748', Persia: 'Q63158027',
+      // "the Social Democracy" is the German party the book speaks to (c02-p12, c06-p16, c06-p17), not a party of that name.
+      'Social Democracy': 'Q49768',
+      // Names the dictionary gave wrongly: "African" is not Alfonso XIII; "Our Party" is the author's own; "Albion" not
+      // the asteroid; "Poland" of 1915 is not the Commonwealth; the "Liberals" are Germany's and Russia's, not Britain's
+      // party, and the "Democrat", "Republicans" and "Progressives" are none of the parties the dictionary has; "Friedmann"
+      // of "Friedmann-Prohaska" is not the physicist; "Rome" of 1849 is the city, not the ancient Republic.
+      ...untag('African', 'Our Party', 'Albion', 'Poland', 'Liberals', 'Democrat', 'Republicans', 'Progressives', 'Friedmann',
+        'Rome'),
+      // Sinope, among Russia's fields of the dead with Silistria and Sebastopol (c04-p28): the town, Sinop.
+      Sinope: 'Q599416',
+      // The Russian Revolution of a book written in 1915 is that of 1905 (c05-p38, c05-p39: the Koenigsberg trial of 1904, its
+      // defeat); Singapore of the hunger revolts is the colonial port, not the state of 1965.
+      'Russian Revolution': 'Q184928', ...untag('Singapore'),
+    },
+  },
 
   /* ---------- Augmented Papers (content order step 8c, 18 December 2026) ----------
      Recent papers carried under the open licence their publishers state, not books out of copyright: each is on the
@@ -11612,6 +12060,17 @@ const DEATH_SOURCES = {
   'Abraham Lincoln': 'Wikisource, Author:Abraham Lincoln, gives 1809–1865; Wikidata Q91, date of death (P570) 15 April 1865; both read 20 December 2026',
   'Marion Mills Miller': 'Wikisource, Author:Marion Mills Miller, gives 1864–1949; Wikidata Q52155790, date of death (P570) 1949; both read 20 December 2026',
   'Edward Aveling': 'Wikisource, Author:Edward Bibbins Aveling, gives 1849–1898; Wikidata Q2735441, date of death (P570) 2 August 1898; both read 20 December 2026',
+  // Step 8e, the D1 articles' second batch (20 December 2026).
+  'H. J. Mackinder': 'Wikisource, Author:Halford John Mackinder, gives 1861–1947, read 20 December 2026',
+  'Sir Clements Markham': 'Wikisource, Author:Clements Robert Markham, gives 1830–1916; English Wikipedia, Clements Markham, gives 30 January 1916 and his presidency of the Royal Geographical Society, 1893–1905; both read 20 December 2026',
+  'Spenser Wilkinson': 'Wikisource, Author:Henry Spenser Wilkinson, gives 1853–1937, read 20 December 2026',
+  'Sir Thomas Holdich': 'Wikisource, Author:Thomas Hungerford Holdich, gives 1843–1929, read 20 December 2026',
+  'L. S. Amery': 'Wikisource, Author:Leopold Charles Maurice Stennett Amery, gives 1873–1955; English Wikipedia, Leo Amery, gives 16 September 1955; both read 20 December 2026',
+  'D. G. Hogarth': 'Wikisource, Author:David George Hogarth, gives 1862–1927, read 20 December 2026',
+  'Arthur James Balfour': 'Wikisource, Author:Arthur James Balfour, gives 1848–1930, read 20 December 2026',
+  'Florence Kelley Wischnewetzky': 'Wikisource, Author:Florence Molthrop Kelley, gives 1859–1932, read 20 December 2026',
+  'Émile Zola': 'Wikisource, Author:Émile Édouard Charles Antoine Zola (revision 15419108), gives 1840–1902, read 20 December 2026',
+  'Rosa Luxemburg': 'Wikisource, Author:Rosa Luxemburg (revision 13485613), gives 1871–1919, read 20 December 2026',
 };
 // What is missing for an "unconfirmed" book, beyond the bare fact that a death year was not found.
 const EU_MISSING = {

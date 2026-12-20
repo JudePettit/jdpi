@@ -92,11 +92,14 @@ test('the name: no page, script or document a reader or a program sees still cal
 // The papers carried under an open licence (content order step 8c, 18 December 2026): on the Papers shelf. The
 // articles (step 8d, the same day): on the Articles shelf. The works of the United States Government of step 8d are on Books.
 const PAPERS = ['in-defence-of-new-wars', 'regimes-of-the-world', 'global-polycrisis', 'illiberal-turn-or-swerve', 'global-nationalism-covid-19', 'renewable-energy-and-geopolitics', 'theory-of-migration', 'contact-hypothesis-re-evaluated', 'national-energy-transitions', 'technology-sovereignty'];
-const ARTICLES = ['person-sitting-in-darkness', 'white-mans-burden'];
+// (Mackinder's paper of 1904 and Zola's letter of 1898 since the D1 articles' second batch, 20 December 2026.)
+const ARTICLES = ['person-sitting-in-darkness', 'white-mans-burden', 'geographical-pivot-of-history', 'j-accuse'];
 // Forty, and since step 8e's second batch (18 December 2026) Grant's and Stoddard's books, on Books; since the D1 articles'
 // first batch (20 December 2026) Washington's address, Paine's Common Sense and Rights of Man, Lincoln's two addresses and
 // Engels's Socialism, Utopian and Scientific and Hamilton's Report on Manufactures as well.
-const ON_BOOKS = 48;
+// and, since the D1 articles' second batch (20 December 2026), the Balfour Declaration, Marx's Free Trade
+// and Luxemburg's Junius Pamphlet.
+const ON_BOOKS = 51;
 const shelfOfSlug = slug => (PAPERS.includes(slug) ? 'papers' : ARTICLES.includes(slug) ? 'articles' : 'books');
 test('shelf-on-every-row: every index row and book file stands on a shelf of the table, the row\'s the book\'s; all on Books today but the papers and the articles', () => {
   assert.equal(INDEX.books.length, ON_BOOKS + PAPERS.length + ARTICLES.length);
@@ -223,6 +226,11 @@ test('marks-context-same-words (c): the popover\'s lines from a made-up row, the
     ['gettysburg-and-second-inaugural', 'applies-none'],
     ['socialism-utopian-and-scientific', 'applies-none'],
     ['report-on-manufactures', 'applies-none'],
+    ['geographical-pivot-of-history', 'applies-none'],
+    ['balfour-declaration', 'applies-none'],
+    ['free-trade', 'applies-none'],
+    ['j-accuse', 'applies-none'],
+    ['junius-pamphlet', 'applies-none'],
     ['in-defence-of-new-wars', 'applies-none'],
     ['regimes-of-the-world', 'applies-none'],
     ['global-polycrisis', 'applies-none'],
@@ -353,7 +361,7 @@ test('page: three shelves today, Books, Articles and Papers, behind the shelf co
     assert.match(art.hash, /book=person-sitting-in-darkness/);
     assert.deepEqual([art.label, art.options, art.line], ['Article', ARTICLES, M.shelfById('articles').line]);
     assert.match(art.title, /· Augmented Articles · Bibliotheca · VM$/);
-    assert.match(art.meta, /^2 articles on the shelf/);
+    assert.match(art.meta, new RegExp(`^${ARTICLES.length} articles on the shelf`));
     assert.ok(!/Rights/.test(art.meta), 'the rights clause is Books\' own finding: the article\'s rights are on its own page');
     // and back by the address: a text on Books gives the page Books' name again
     await o.page.evaluate(() => { location.hash = '#book=on-war'; });

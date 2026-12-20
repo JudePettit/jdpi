@@ -214,6 +214,8 @@ export const IDEAS = [
   { q: 'Q52090', idea: 'bourgeoisie', books: {
     'communist-manifesto': { words: ['bourgeoisie'] },
     'economic-consequences-of-the-peace': { at: { bourgeoisie: 'c06-p14' } },
+    'free-trade': { words: ['bourgeoisie'] },
+    'junius-pamphlet': { words: ['bourgeoisie'] },
     'socialism-utopian-and-scientific': { words: ['bourgeoisie'] },
     'what-is-property': { words: ['bourgeoisie'] },
   } },
@@ -253,6 +255,10 @@ export const IDEAS = [
     'decline-and-fall-6': { at: { 'punishment of death': 'c64-p10' } },
     'peloponnesian-war': { words: ['penalty of death'], at: { 'punishment of death': 'c09-p46' } },
     'reflections-on-violence': { at: { 'death penalty': 'c103-p77' } },
+  } },
+  // The Junius Pamphlet (20 December 2026): capitalism, whose world policy the book holds to blame for the war.
+  { q: 'Q6206', idea: 'capitalism', books: {
+    'junius-pamphlet': { words: ['capitalism'] },
   } },
   { q: 'Q826716', idea: 'catastrophism', books: {
     'origin-of-species': { at: { catastrophes: 'c11-p11' } },
@@ -344,11 +350,15 @@ export const IDEAS = [
   } },
   { q: 'Q1744607', idea: 'class struggle', books: {
     'communist-manifesto': { words: ['class struggles', 'class struggle'] },
+    'junius-pamphlet': { words: ['class struggles', 'class struggle'] },
   } },
   { q: 'Q4227971', idea: 'collective ownership', books: {
     'what-is-property': { words: ['collective property'] },
   } },
   { q: 'Q1761621', idea: 'command of the sea', books: {
+    // Mackinder's sea-power is the idea (the lake's item gives "sea power" as its name too), but "became a sea-power"
+    // (c02-p05, the first) is Rome the state (20 December 2026).
+    'geographical-pivot-of-history': { words: ['command of the sea', 'sea-power'], not: { 'sea-power': 'c02-p05#1' } },
     'peloponnesian-war': { words: ['command of the sea'] },
   } },
   { q: 'Q1117368', idea: 'common ownership', books: {
@@ -366,6 +376,7 @@ export const IDEAS = [
     'capital-and-interest': { words: ['competition'], not: { Competition: 'c702-n19' } },
     'communist-manifesto': { words: ['competition'] },
     'economic-consequences-of-the-peace': { words: ['competition'] },
+    'free-trade': { words: ['competition'] },
     'karl-marx-and-the-close-of-his-system': { words: ['competition'], not: { competition: 'c00-p25' } },
     'natural-value': { words: ['competition'], not: { competition: 'c105-p02 c402-p12 c411-p01 c411-p03 c603-p05' } },
     'positive-theory-of-capital': { words: ['competition'] },
@@ -486,6 +497,7 @@ export const IDEAS = [
     'capital-and-interest': { words: ['division of labour'] },
     'communist-manifesto': { words: ['division of labor'] },
     'decline-and-fall-4': { at: { 'division of labor': 'c40-p71' } },
+    'free-trade': { words: ['division of labor'] },
     'natural-value': { words: ['division of labour'] },
     'origin-of-species': { words: ['division of labour'] },
     'positive-theory-of-capital': { words: ['division of labour'] },
@@ -829,6 +841,9 @@ export const IDEAS = [
     'decline-and-fall-6': { words: ['holy war'], at: { 'holy wars': 'c61-p90' } },
     'what-is-property': { off: ['holy war'], at: { 'holy wars': 'c01-p33' } },
   } },
+  { q: 'Q15220693', idea: 'homeland for the Jewish people', books: {
+    'balfour-declaration': { words: ['national home for the Jewish people'] },
+  } },
   { q: 'Q11863577', idea: 'homoiousianism', books: {
     'decline-and-fall-2': { words: ['homoiousion'], at: { Homoiousians: 'c21-p82' } },
   } },
@@ -864,6 +879,10 @@ export const IDEAS = [
     'reflections-on-the-revolution-in-france': { words: ['impeachment'] },
     'the-federalist': { words: ['impeachments', 'impeachment', 'impeached'] },
     'wealth-of-nations-2': { at: { impeachment: 'c502-p237' } },
+  } },
+  // The Junius Pamphlet (20 December 2026): imperialism, the book’s word for the cause of the war.
+  { q: 'Q7260', idea: 'imperialism', books: {
+    'junius-pamphlet': { words: ['imperialism'] },
   } },
   { q: 'Q616175', idea: 'incarnation', books: {
     'decline-and-fall-2': { at: { incarnation: 'c21-p59' } },
@@ -1104,6 +1123,10 @@ export const IDEAS = [
     'reflections-on-violence': { words: ['middle classes', 'middle class'] },
     'the-federalist': { at: { 'middle class': 'c09-p21' } },
     'what-is-property': { words: ['middle class'] },
+  } },
+  // The Junius Pamphlet (20 December 2026): militarism, named 25 times.
+  { q: 'Q177266', idea: 'militarism', books: {
+    'junius-pamphlet': { words: ['militarism'] },
   } },
   { q: 'Q2088231', idea: 'military reserve', books: {
     'on-war': { words: ['strategic reserve', 'reserves', 'reserve'], at: { 'strategic reserves': 'c313-p11', 'tactical reserve': 'c312-p15' }, not: { reserves: 'c516-p02', reserve: 'c101-p66 c513-p16 c604-p01' } },
@@ -1510,9 +1533,16 @@ export const IDEAS = [
   { q: 'Q132603', idea: 'proletariat', books: {
     'communist-manifesto': { words: ['proletarians', 'proletariat', 'proletarian'] },
     'economic-consequences-of-the-peace': { at: { proletariat: 'c06-p14' } },
+    'free-trade': { words: ['proletarians', 'proletariat'] },
+    'junius-pamphlet': { words: ['proletarians', 'proletariat'] },
     'reflections-on-violence': { words: ['proletarians', 'proletariat', 'proletarian'] },
     'socialism-utopian-and-scientific': { words: ['proletariat'] },
     'what-is-property': { words: ['proletariat'], at: { proletarian: 'c02-p08' } },
+  } },
+  // Marx's Free Trade (20 December 2026): "protection" in Engels's preface is the policy throughout ("Free Trade or
+  // Protection", "protection to home industry"), and the lake's protectionism has it for a name.
+  { q: 'Q179073', idea: 'protectionism', books: {
+    'free-trade': { words: ['protection', 'protectionist'] },
   } },
   { q: 'Q164142', idea: 'protectorate', books: {
     'economic-consequences-of-the-peace': { at: { protectorates: 'c04-p42' } },
@@ -1670,6 +1700,7 @@ export const IDEAS = [
   } },
   { q: 'Q156595', idea: 'self-determination', books: {
     'economic-consequences-of-the-peace': { words: ['self-determination'] },
+    'junius-pamphlet': { words: ['self-determination'] },
   } },
   { q: 'Q103350', idea: 'serfdom', books: {
     'communist-manifesto': { words: ['serfs', 'serf'], at: { serfdom: 'c01-p56' } },
@@ -2045,14 +2076,20 @@ export const IDEAS = [
   { q: 'Q949973', idea: 'wage labor', books: {
     'capital-and-interest': { at: { 'wage-labour': 'c105-p16' } },
     'communist-manifesto': { words: ['wage labor', 'wage-labor'] },
+    'free-trade': { words: ['wages-labor'] },
     'positive-theory-of-capital': { at: { 'wage labour': 'c702-p12' } },
   } },
   { q: 'Q191159', idea: 'working class', books: {
     'communist-manifesto': { words: ['working class'], at: { 'working classes': 'c00-p07' } },
     'economic-consequences-of-the-peace': { words: ['laboring classes'] },
+    'free-trade': { words: ['working class'] },
     'on-liberty': { words: ['labouring classes'], not: { 'Labouring Classes': 'c00-p15' } },
     'reflections-on-violence': { words: ['working classes', 'working class'] },
     'what-is-property': { at: { 'Working Classes': 'c00-p92' } },
+  } },
+  { q: 'Q42388', idea: 'Zionism', books: {
+    // "Jewish Zionist aspirations": the movement's aims (20 December 2026).
+    'balfour-declaration': { words: ['Zionist'] },
   } },
 ];
 

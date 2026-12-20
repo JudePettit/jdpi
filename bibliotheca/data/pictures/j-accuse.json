@@ -1,0 +1,46 @@
+{
+ "slug": "j-accuse",
+ "built": "2026-12-20",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "aurore-13-january-1898",
+   "place": "front",
+   "file": "File:\"J'accuse...!\", page de couverture du journal l’Aurore, publiant la lettre d’Emile Zola au Président de la République, M. Félix Faure à propos de l’Affaire Dreyfus.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%22J%27accuse...!%22,_page_de_couverture_du_journal_l%E2%80%99Aurore,_publiant_la_lettre_d%E2%80%99Emile_Zola_au_Pr%C3%A9sident_de_la_R%C3%A9publique,_M._F%C3%A9lix_Faure_%C3%A0_propos_de_l%E2%80%99Affaire_Dreyfus.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/%22J%27accuse...%21%22%2C_page_de_couverture_du_journal_l%E2%80%99Aurore%2C_publiant_la_lettre_d%E2%80%99Emile_Zola_au_Pr%C3%A9sident_de_la_R%C3%A9publique%2C_M._F%C3%A9lix_Faure_%C3%A0_propos_de_l%E2%80%99Affaire_Dreyfus.jpg/500px-thumbnail.jpg",
+   "width": 500,
+   "height": 667,
+   "title": "\"I accuse...!\" (J'accuse...!), open letter published on 13 January 1898 in the newspaper L'Aurore by French writer Émile Zola. In the letter, Zola addressed…",
+   "author": "Émile Zola, L'Aurore",
+   "date": "1898-01-13",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Émile Zola",
+     "year": 1902,
+     "source": "https://www.wikidata.org/wiki/Q504"
+    }
+   ],
+   "bytes": 121834,
+   "read": "2026-12-20",
+   "alt": "The front page of L’Aurore of 13 January 1898: J’Accuse…!, Lettre au Président de la République, par Émile Zola, the letter set in six columns below",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     10,
+     1.04
+    ],
+    "to": [
+     50,
+     55,
+     1.12
+    ],
+    "seconds": 26
+   }
+  }
+ ]
+}

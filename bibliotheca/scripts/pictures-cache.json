@@ -1,6 +1,27 @@
 {
  "note": "Commons answers and image sizes for bibliotheca/scripts/build-pictures.mjs; safe to delete (the next run asks again).",
  "files": {
+  "File:\"J'accuse...!\", page de couverture du journal l’Aurore, publiant la lettre d’Emile Zola au Président de la République, M. Félix Faure à propos de l’Affaire Dreyfus.jpg": {
+   "page": "https://commons.wikimedia.org/wiki/File:%22J%27accuse...!%22,_page_de_couverture_du_journal_l%E2%80%99Aurore,_publiant_la_lettre_d%E2%80%99Emile_Zola_au_Pr%C3%A9sident_de_la_R%C3%A9publique,_M._F%C3%A9lix_Faure_%C3%A0_propos_de_l%E2%80%99Affaire_Dreyfus.jpg",
+   "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/%22J%27accuse...%21%22%2C_page_de_couverture_du_journal_l%E2%80%99Aurore%2C_publiant_la_lettre_d%E2%80%99Emile_Zola_au_Pr%C3%A9sident_de_la_R%C3%A9publique%2C_M._F%C3%A9lix_Faure_%C3%A0_propos_de_l%E2%80%99Affaire_Dreyfus.jpg/500px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "thumbwidth": 500,
+   "thumbheight": 667,
+   "width": 600,
+   "height": 800,
+   "mime": "image/jpeg",
+   "artist": "Émile Zola, L'Aurore",
+   "credit": "Musée d'Art et d'Histoire du Judaïsme",
+   "licence": "Public domain",
+   "licenceCode": "pd",
+   "licenceUrl": null,
+   "date": "1898-01-13",
+   "object": "\"J'accuse...!\", page de couverture du journal l’Aurore, publiant la lettre d’Emile Zola au Président de la République, M. Félix Faure à propos de l’Affaire Dreyfus",
+   "description": "\"I accuse...!\" (J'accuse...!), open letter published on 13 January 1898 in the newspaper L'Aurore by French writer Émile Zola. In the letter, Zola addressed President of France Félix Faure and accused the government of anti-Semitism and the unlawful jailing of Alfred Dreyfus, pointing out judicial errors and lack of serious evidence.",
+   "pdSelf": false,
+   "title": "File:\"J'accuse...!\", page de couverture du journal l’Aurore, publiant la lettre d’Emile Zola au Président de la République, M. Félix Faure à propos de l’Affaire Dreyfus.jpg",
+   "asked": "File:\"J'accuse...!\", page de couverture du journal l’Aurore, publiant la lettre d’Emile Zola au Président de la République, M. Félix Faure à propos de l’Affaire Dreyfus.jpg",
+   "at": "2026-12-20T10:44:39.874Z"
+  },
   "File:0 Chambre de Raphaël - Rencontre de Léon le Grand et d'Attila.JPG": {
    "page": "https://commons.wikimedia.org/wiki/File:0_Chambre_de_Rapha%C3%ABl_-_Rencontre_de_L%C3%A9on_le_Grand_et_d%27Attila.JPG",
    "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/0_Chambre_de_Rapha%C3%ABl_-_Rencontre_de_L%C3%A9on_le_Grand_et_d%27Attila.JPG/500px-0_Chambre_de_Rapha%C3%ABl_-_Rencontre_de_L%C3%A9on_le_Grand_et_d%27Attila.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -462,6 +483,27 @@
    "title": "File:Augustus of Prima Porta (inv. 2290).jpg",
    "asked": "File:Augustus of Prima Porta (inv. 2290).jpg",
    "at": "2026-12-17T20:02:16.089Z"
+  },
+  "File:Balfour declaration unmarked.jpg": {
+   "page": "https://commons.wikimedia.org/wiki/File:Balfour_declaration_unmarked.jpg",
+   "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Balfour_declaration_unmarked.jpg/500px-Balfour_declaration_unmarked.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "thumbwidth": 500,
+   "thumbheight": 658,
+   "width": 3875,
+   "height": 5100,
+   "mime": "image/jpeg",
+   "artist": "United Kingdom Government signed by Arthur Balfour",
+   "credit": "British Library. Originally published 9 November 1917",
+   "licence": "Public domain",
+   "licenceCode": "pd",
+   "licenceUrl": null,
+   "date": "1917-11-02",
+   "object": "Balfour declaration unmarked",
+   "description": "Balfour declaration",
+   "pdSelf": false,
+   "title": "File:Balfour declaration unmarked.jpg",
+   "asked": "File:Balfour declaration unmarked.jpg",
+   "at": "2026-12-20T10:14:16.675Z"
   },
   "File:Bank of England Building, London, UK - Diliff.jpg": {
    "page": "https://commons.wikimedia.org/wiki/File:Bank_of_England_Building,_London,_UK_-_Diliff.jpg",
@@ -1618,6 +1660,27 @@
    "asked": "File:HanZhaoDiLiuFuling.jpg",
    "at": "2026-12-06T01:42:09.743Z"
   },
+  "File:Heartland.png": {
+   "page": "https://commons.wikimedia.org/wiki/File:Heartland.png",
+   "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Heartland.png/500px-Heartland.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "thumbwidth": 500,
+   "thumbheight": 299,
+   "width": 752,
+   "height": 449,
+   "mime": "image/png",
+   "artist": "Halford J. Mackinder",
+   "credit": "\"The Geographical Pivot of History\", Geographical Journal 23, no. 4 (April 1904): 435.. Originally from nl.wikipedia ; description page is/was here .",
+   "licence": "Public domain",
+   "licenceCode": "pd",
+   "licenceUrl": null,
+   "date": "18 March 2006 (original upload date)",
+   "object": "Heartland",
+   "description": "A map from Halford Mackinder's The Geographical Pivot of History",
+   "pdSelf": false,
+   "title": "File:Heartland.png",
+   "asked": "File:Heartland.png",
+   "at": "2026-12-20T10:04:49.341Z"
+  },
   "File:Henri Bergson 02.jpg": {
    "page": "https://commons.wikimedia.org/wiki/File:Henri_Bergson_02.jpg",
    "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Henri_Bergson_02.jpg/500px-Henri_Bergson_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1890,6 +1953,28 @@
    "title": "File:KaempfferKatzbachschlacht.jpg",
    "asked": "File:KaempfferKatzbachschlacht.jpg",
    "at": "2026-12-17T19:55:26.435Z"
+  },
+  "File:Karl Marx - Free Trade - tr. Florence Kelley (1888).djvu": {
+   "page": "https://commons.wikimedia.org/wiki/File:Karl_Marx_-_Free_Trade_-_tr._Florence_Kelley_(1888).djvu",
+   "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Karl_Marx_-_Free_Trade_-_tr._Florence_Kelley_%281888%29.djvu/page5-500px-Karl_Marx_-_Free_Trade_-_tr._Florence_Kelley_%281888%29.djvu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "thumbwidth": 500,
+   "thumbheight": 704,
+   "width": 1066,
+   "height": 1500,
+   "mime": "image/vnd.djvu",
+   "artist": "Karl Marx",
+   "credit": "Internet Archive identifier: freetradeaspeec00engegoog Internet Archive source: Google Books",
+   "licence": "Public domain",
+   "licenceCode": "pd",
+   "licenceUrl": null,
+   "date": null,
+   "object": "Free trade. A speech delivered before the Democratic Club, Brussels, Belgium, Jan. 9, 1848. With extract from La misère de la philosophie",
+   "description": "Book digitized by Google from the library of the University of Michigan and uploaded to the Internet Archive by user tpb.",
+   "pdSelf": false,
+   "title": "File:Karl Marx - Free Trade - tr. Florence Kelley (1888).djvu",
+   "asked": "File:Karl Marx - Free Trade - tr. Florence Kelley (1888).djvu",
+   "leaf": 5,
+   "at": "2026-12-20T10:33:14.939Z"
   },
   "File:Karl Marx 001 restored.jpg": {
    "page": "https://commons.wikimedia.org/wiki/File:Karl_Marx_001_restored.jpg",
@@ -2815,6 +2900,28 @@
    "title": "File:Roma-coladirienzo01.jpg",
    "asked": "File:Roma-coladirienzo01.jpg",
    "at": "2026-12-17T20:02:16.089Z"
+  },
+  "File:Rosa Luxemburg - The Crisis in the German Social-Democracy (The \"Junius\" Pamplhet) - 1918.pdf": {
+   "page": "https://commons.wikimedia.org/wiki/File:Rosa_Luxemburg_-_The_Crisis_in_the_German_Social-Democracy_(The_%22Junius%22_Pamplhet)_-_1918.pdf",
+   "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Rosa_Luxemburg_-_The_Crisis_in_the_German_Social-Democracy_%28The_%22Junius%22_Pamplhet%29_-_1918.pdf/page1-500px-Rosa_Luxemburg_-_The_Crisis_in_the_German_Social-Democracy_%28The_%22Junius%22_Pamplhet%29_-_1918.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "thumbwidth": 500,
+   "thumbheight": 762,
+   "width": 764,
+   "height": 1164,
+   "mime": "application/pdf",
+   "artist": "Rosa Luxemburg",
+   "credit": "http://cfss.indstate.edu/debspams/l7162c7_1918.pdf",
+   "licence": "Public domain",
+   "licenceCode": "pd",
+   "licenceUrl": null,
+   "date": null,
+   "object": "The Crisis in the German Social-Democracy",
+   "description": "1918 translation of the the \"Junius\" Pamphlet published in 1918 by The Socialist Publication Society. This version credits Karl Libeknecht and Franz Mehring as well, later editions clarify that only Rosa Luxemburg was the author. Original title: Die Krise der Sozialdemokratie",
+   "pdSelf": false,
+   "title": "File:Rosa Luxemburg - The Crisis in the German Social-Democracy (The \"Junius\" Pamplhet) - 1918.pdf",
+   "asked": "File:Rosa Luxemburg - The Crisis in the German Social-Democracy (The \"Junius\" Pamplhet) - 1918.pdf",
+   "leaf": 1,
+   "at": "2026-12-20T11:08:30.387Z"
   },
   "File:Ruines de Délos.jpg": {
    "page": "https://commons.wikimedia.org/wiki/File:Ruines_de_D%C3%A9los.jpg",
@@ -4083,6 +4190,12 @@
    "type": "image/jpeg",
    "at": "2026-12-17T19:50:34.160Z"
   },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Rosa_Luxemburg_-_The_Crisis_in_the_German_Social-Democracy_%28The_%22Junius%22_Pamplhet%29_-_1918.pdf/page1-500px-Rosa_Luxemburg_-_The_Crisis_in_the_German_Social-Democracy_%28The_%22Junius%22_Pamplhet%29_-_1918.pdf.jpg": {
+   "status": 200,
+   "bytes": 52975,
+   "type": "image/jpeg",
+   "at": "2026-12-20T11:08:30.387Z"
+  },
   "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Raffaello_Sanzio_-_Ritratto_di_Papa_Giulio_II_%28National_Gallery%2C_London%29.jpg/500px-Raffaello_Sanzio_-_Ritratto_di_Papa_Giulio_II_%28National_Gallery%2C_London%29.jpg": {
    "status": 200,
    "bytes": 63275,
@@ -4190,6 +4303,12 @@
    "bytes": 50678,
    "type": "image/jpeg",
    "at": "2026-12-18T14:22:43.385Z"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Karl_Marx_-_Free_Trade_-_tr._Florence_Kelley_%281888%29.djvu/page5-500px-Karl_Marx_-_Free_Trade_-_tr._Florence_Kelley_%281888%29.djvu.jpg": {
+   "status": 200,
+   "bytes": 24034,
+   "type": "image/jpeg",
+   "at": "2026-12-20T10:33:24.547Z"
   },
   "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/ShaysRebellionMapByEzraStiles.jpg/500px-ShaysRebellionMapByEzraStiles.jpg": {
    "status": 200,
@@ -4413,6 +4532,12 @@
    "type": "image/jpeg",
    "at": "2026-12-17T19:35:04.218Z"
   },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Balfour_declaration_unmarked.jpg/500px-Balfour_declaration_unmarked.jpg": {
+   "status": 200,
+   "bytes": 82249,
+   "type": "image/jpeg",
+   "at": "2026-12-20T10:14:16.675Z"
+  },
   "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Combat_d%27Ouessant_juillet_1778_par_Theodore_Gudin.jpg/500px-Combat_d%27Ouessant_juillet_1778_par_Theodore_Gudin.jpg": {
    "status": 200,
    "bytes": 41984,
@@ -4436,6 +4561,12 @@
    "bytes": 67429,
    "type": "image/jpeg",
    "at": "2026-12-17T19:55:26.435Z"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Heartland.png/500px-Heartland.png": {
+   "status": 200,
+   "bytes": 49786,
+   "type": "image/png",
+   "at": "2026-12-20T10:04:49.341Z"
   },
   "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Henri_Bergson_02.jpg/500px-Henri_Bergson_02.jpg": {
    "status": 200,
@@ -4838,6 +4969,12 @@
    "bytes": 69469,
    "type": "image/jpeg",
    "at": "2026-12-17T21:19:04.886Z"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/%22J%27accuse...%21%22%2C_page_de_couverture_du_journal_l%E2%80%99Aurore%2C_publiant_la_lettre_d%E2%80%99Emile_Zola_au_Pr%C3%A9sident_de_la_R%C3%A9publique%2C_M._F%C3%A9lix_Faure_%C3%A0_propos_de_l%E2%80%99Affaire_Dreyfus.jpg/500px-thumbnail.jpg": {
+   "status": 200,
+   "bytes": 121834,
+   "type": "image/jpeg",
+   "at": "2026-12-20T10:44:39.874Z"
   },
   "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/G._Kneller_-_Willem_III_%281650-1702%29%2C_prins_van_Oranje%2C_koning_van_Engeland_-_C252_-_Cultural_Heritage_Agency_of_the_Netherlands_Art_Collection.jpg/500px-G._Kneller_-_Willem_III_%281650-1702%29%2C_prins_van_Oranje%2C_koning_van_Engeland_-_C252_-_Cultural_Heritage_Agency_of_the_Netherlands_Art_Collection.jpg": {
    "status": 200,

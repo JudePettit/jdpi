@@ -1,0 +1,46 @@
+{
+ "slug": "balfour-declaration",
+ "built": "2026-12-20",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "balfour-letter-1917",
+   "place": "front",
+   "file": "File:Balfour declaration unmarked.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Balfour_declaration_unmarked.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Balfour_declaration_unmarked.jpg/500px-Balfour_declaration_unmarked.jpg",
+   "width": 500,
+   "height": 658,
+   "title": "Balfour declaration unmarked",
+   "author": "United Kingdom Government signed by Arthur Balfour",
+   "date": "1917-11-02",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Arthur Balfour",
+     "year": 1930,
+     "source": "https://www.wikidata.org/wiki/Q19008"
+    }
+   ],
+   "bytes": 82249,
+   "read": "2026-12-20",
+   "alt": "The letter itself, typed on one sheet: “Foreign Office, November 2nd, 1917”, “Dear Lord Rothschild,”, the declaration set in between quotation marks, and Balfour’s signature at the foot",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     20,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.12
+    ],
+    "seconds": 24
+   }
+  }
+ ]
+}

@@ -96,12 +96,15 @@ export async function fetchPaper(cache, entry, { refresh = false } = {}) {
 const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', ndash: '–', mdash: '—', hellip: '…', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“' };
 export const decode = s => String(s).replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (m, k) => (k[0] === '#' ? String.fromCodePoint(k[1] === 'x' || k[1] === 'X' ? parseInt(k.slice(2), 16) : +k.slice(1)) : ENTITIES[k.toLowerCase()] ?? m));
 const URL_RE = /(?:https?:\/\/|www\.)[^\s<>()]*[^\s<>().,;:]|\b10\.\d{4,9}\/[^\s<>]*[^\s<>().,;:]/g;
+// (an address that holds a DOI's "(02)", http://dx.doi.org/10.1016/S0048-7333(02)00062-8, whole: addressParens, 20 December
+// 2026, Cherp et al.'s references; the papers built before keep the address up to its "(")
+const URL_PARENS_RE = /(?:https?:\/\/|www\.)(?:[^\s<>()]|\(\w+\))*[^\s<>().,;:]|\b10\.\d{4,9}\/[^\s<>]*[^\s<>().,;:]/g;
 /** Typography by text.mjs's normalise, outside the addresses and DOIs a reference gives (an address keeps its "_" and a
     DOI its hyphens). */
-export function typeset(text) {
+export function typeset(text, { addressParens = false } = {}) {
   const s = String(text).replace(/\s+/g, ' ').trim();
   let out = '', at = 0;
-  for (const m of s.matchAll(URL_RE)) {
+  for (const m of s.matchAll(addressParens ? URL_PARENS_RE : URL_RE)) {
     out += normaliseKeep(s.slice(at, m.index)) + m[0];
     at = m.index + m[0].length;
   }
@@ -239,13 +242,32 @@ function ubiquity(html) {
                another, left out)
    A footnote is the lines at a page's foot from the next note's number on; its mark in the text, the number set close
    after a word or a stop, becomes "[n]". A figure, a table or a caption that the page sets in the middle of a paragraph
-   stands after the paragraph. */
+   stands after the paragraph.
+   An Elsevier PDF with footnotes beside a numbered reference list (Cherp et al.'s, 20 December 2026, IIASA's copy) needs
+   six more, which no paper before it sets:
+     ligatures true: the text layer's ligatures ("ﬁ", "ﬀ", "ﬂ", "ﬃ", "ﬄ") set as their letters, in every mode
+     notesByMark true: each note stands after the paragraph where its mark was found, not after the first that holds
+               "[n]", which may be a citation of reference n
+     joinCaptions true: a caption's lines joined as the text's are (a word a line's end splits made whole)
+     addressParens true: an address in the references may hold a DOI's "(02)" (S0048-7333(02)00062-8), whose
+               hyphens the typography then leaves alone
+     figures   `after` (the lines below the caption, the figure's notes, a caption of their own), `table` true (a table
+               the page sets as a picture: its caption kept and a line in its place, as for a figure) and `at` (a
+               line of the text, on this page or an earlier one, that the caption stands after: a figure the page
+               sets among the references)
+     tables    `parts`: a table's caption keeps its lines for joinCaptions (no option to set)
+   and Edler et al.'s (20 December 2026, the Leibniz University Hannover's copy) one more:
+     tables    `raw` true: a table the page sets on its side, which the table mode cannot give in rows: its lines as
+               the stream order gives them, each row's cells one after another
+     marksBeforeStop true: a note's mark may stand before a full stop ("technology sovereignty8.") */
 function pdfForm(file, entry) {
   const P = entry.paper.pdf, bin = process.env.PDFTOTEXT || 'pdftotext';
   // the characters the text layer does not map, put back on each page (glyphs; none on the papers before 19 December 2026)
   const glyphs = page => (P.glyphs || []).reduce((s, g) => s.split('\r\n').join('\n').replace(typeof g.find === 'string' ? new RegExp(g.find.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'g') : g.find, g.to), page).normalize('NFC');
   const run = args => {
-    const t = execFileSync(bin, ['-enc', 'UTF-8', ...args, file, '-'], { maxBuffer: 1 << 28, stdio: ['ignore', 'pipe', 'ignore'] }).toString('utf8');
+    let t = execFileSync(bin, ['-enc', 'UTF-8', ...args, file, '-'], { maxBuffer: 1 << 28, stdio: ['ignore', 'pipe', 'ignore'] }).toString('utf8');
+    // (the typesetter's ligatures, "ﬁ", set as their letters: ligatures; 20 December 2026, Cherp et al.'s PDF)
+    if (P.ligatures) t = t.replace(/[ﬀ-ﬄ]/g, c => c.normalize('NFKC'));
     return P.glyphs ? t.split('\f').map(glyphs).join('\f') : t;
   };
   const raw = run(['-raw']).split('\f'), lay = run(['-table']).split('\f');
@@ -277,9 +299,22 @@ function pdfForm(file, entry) {
       const j0 = f.first == null ? lines.findIndex((l, k) => k >= from && typeof l === 'string' && l.startsWith(f.caption)) : -1;
       const i = f.first == null ? j0 : lines.indexOf(f.first, from), j = f.first == null ? j0 : lines.findIndex((l, k) => k > i && typeof l === 'string' && l.startsWith(f.caption));
       if (i < 0 || j < 0) throw new Error(`page ${pno}: figure "${f.caption}" from "${f.first}" not found`);
-      const n = f.lines || 1;
-      lines.splice(i, j + n - i, { t: 'caption', text: lines.slice(j, j + n).join(' ') });
-      from = i + 1;
+      const n = f.lines || 1, after = f.after || 0;
+      // (a figure's caption keeps its lines, `parts`, for joinCaptions; a table the page sets as a picture, `table`; the
+      // lines below a figure, its note, `after`, a caption of their own; a caption the page sets away from the text it
+      // belongs to, `at`, stands after that line of an earlier page: 20 December 2026, Cherp et al.'s)
+      const cap = { t: 'caption', text: lines.slice(j, j + n).join(' '), parts: lines.slice(j, j + n), ...(f.table ? { picture: true } : {}) };
+      const blk = [cap, ...(after ? [{ t: 'caption', text: lines.slice(j + n, j + n + after).join(' '), parts: lines.slice(j + n, j + n + after) }] : [])];
+      if (f.at) {
+        lines.splice(i, j + n + after - i);
+        const here = lines.indexOf(f.at), k = here < 0 ? items.findIndex(x => x.text === f.at) : -1;
+        if (here < 0 && k < 0) throw new Error(`page ${pno}: figure "${f.caption}": the line "${f.at}" it stands after was not found`);
+        if (here >= 0) lines.splice(here + 1, 0, ...blk); else items.splice(k + 1, 0, ...blk);
+        from = 0;
+        continue;
+      }
+      lines.splice(i, j + n + after - i, ...blk);
+      from = i + blk.length;
     }
     // tables: their rows from the table mode
     for (const tb of (P.tables || []).filter(t => t.page === pno)) {
@@ -288,16 +323,18 @@ function pdfForm(file, entry) {
       if (c < 0 || e < 0) throw new Error(`page ${pno}: table "${tb.caption || tb.first}" not found`);
       // (a table the page sets in one column: only its characters of each line, `cols`)
       const L = lay[pi].split(/\r?\n/).map(l => (tb.cols ? l.slice(tb.cols[0], tb.cols[1]) : l));
-      let lc = tb.caption ? L.findIndex(l => squash(l).startsWith(tb.caption)) : L.findIndex(l => squash(l) === tb.first) - 1;
+      let lc = tb.raw ? 0 : tb.caption ? L.findIndex(l => squash(l).startsWith(tb.caption)) : L.findIndex(l => squash(l) === tb.first) - 1;
       // a caption of more lines than one: its other lines are not the table's (the table mode sets blank lines between)
       const capLines = tb.lines || 1;
-      for (let k = 1; k < capLines && lc >= 0; k++) { do lc++; while (lc < L.length && !squash(L[lc])); }
-      const le = L.findIndex((l, k) => k > lc && squash(l) === (tb.modeLast || tb.last));
+      if (!tb.raw) for (let k = 1; k < capLines && lc >= 0; k++) { do lc++; while (lc < L.length && !squash(L[lc])); }
+      const le = tb.raw ? 0 : L.findIndex((l, k) => k > lc && squash(l) === (tb.modeLast || tb.last));
       if (lc < -1 || le < 0) throw new Error(`page ${pno}: table "${tb.caption || tb.first}" not found in the table mode`);
       const after = tb.after || 0, block = [];
-      if (tb.caption) block.push({ t: 'caption', text: lines.slice(c, c + capLines).join(' ') });
-      block.push({ t: 'table', text: L.slice(lc + 1, le + 1).join('\n') });
-      if (after) block.push({ t: 'caption', text: lines.slice(e + 1, e + 1 + after).join(' ') });
+      if (tb.caption) block.push({ t: 'caption', text: lines.slice(c, c + capLines).join(' '), parts: lines.slice(c, c + capLines) });
+      // (`raw` true: a table the table mode does not give in its rows, the page setting it on its side: its lines as
+      // the stream order gives them, row by row, a cell's lines one after another; Edler et al.'s Table 1, 20 December 2026)
+      block.push({ t: 'table', text: tb.raw ? lines.slice(c + (tb.caption ? capLines : 0), e + 1).join('\n') : L.slice(lc + 1, le + 1).join('\n') });
+      if (after) block.push({ t: 'caption', text: lines.slice(e + 1, e + 1 + after).join(' '), parts: lines.slice(e + 1, e + 1 + after) });
       lines.splice(c, e + 1 + after - c, ...block);
     }
     // footnotes: from the next note's number at the foot of the page
@@ -347,6 +384,8 @@ function pdfForm(file, entry) {
   for (let i = 0; i < items.length; i++) {
     const x = items[i];
     if (x.t === 'note') { blocks.push({ t: 'note', num: x.num, text: x.lines.reduce(join) }); continue; }
+    // (a caption's lines joined as the text's are, a word split at a line's end made whole: joinCaptions, 20 December 2026)
+    if (P.joinCaptions && x.parts) x.text = x.parts.reduce(join);
     if (x.t !== 'line') { if (para && (!ends(last) || (P.runOn || []).includes(items.slice(i + 1).find(y => y.t === 'line')?.text)) && !x.block) pending.push(x); else { close(); blocks.push(x); } continue; }
     const two = items[i + 1]?.t === 'line' ? `${x.text} ${items[i + 1].text}` : null;
     const head = two in H ? two : x.text in H ? x.text : null;
@@ -376,9 +415,13 @@ function pdfForm(file, entry) {
   const KEEP = '\u0004', kept = P.notMarks || [];
   for (const b of blocks.filter(b => P.notes !== false && (b.t === 'p' || b.t === 'abstract' || b.t === 'h3'))) {
     kept.forEach((s, k) => { b.text = b.text.split(s).join(`${KEEP}${k}${KEEP}`); });
-    b.text = b.text.replace(/([\p{L})\].,;:”’])(\d{1,2})(?=[\s,;:)]|$)/gu, (m, c, d, at, s) => {
+    // (a mark set before a full stop, "technology sovereignty8.": marksBeforeStop, 20 December 2026, Edler et al.'s)
+    b.text = b.text.replace(P.marksBeforeStop ? /([\p{L})\].,;:”’])(\d{1,2})(?=[\s,;:).]|$)/gu : /([\p{L})\].,;:”’])(\d{1,2})(?=[\s,;:)]|$)/gu, (m, c, d, at, s) => {
       if (+d !== n || (/[.,;:]/.test(c) && /\d/.test(s[at - 1] || ''))) return m;
       n++;
+      // (the paragraph that holds a note's mark, where a numbered reference list's "[n]" stands in the text as well:
+      // notesByMark, 20 December 2026, Cherp et al.'s)
+      if (P.notesByMark) (b.marks ||= []).push(+d);
       return `${c}\u0001${d}\u0002`;
     });
     b.text = b.text.replace(new RegExp(`${KEEP}(\\d+)${KEEP}`, 'g'), (m, k) => kept[+k]);
@@ -389,7 +432,7 @@ function pdfForm(file, entry) {
     if (a < 0 || z < 0 || z > a) throw new Error(`move: "${P.move.from}" before "${P.move.before}" cannot be done`);
     blocks.splice(z, 0, ...blocks.splice(a));
   }
-  return blocks.map(b => ({ ...b, text: b.t === 'table' ? typesetTable(b.text) : typeset(b.text).replace(/\u0001(\d+)\u0002/g, '[$1]') }));
+  return blocks.map(b => ({ ...b, text: b.t === 'table' ? typesetTable(b.text) : typeset(b.text, { addressParens: !!P.addressParens }).replace(/\u0001(\d+)\u0002/g, '[$1]') }));
 }
 
 /* Cambridge Core's article page: its JATS set as HTML. The abstract is div.abstract (a div.sec for each part, its head
@@ -631,18 +674,22 @@ export function paperChapters(entry, blocks) {
       ch.ps.push({ kind: 'para', text: b.text });
       const label = b.text.match(/^(Figure|Fig\.|Table)\s*(\d+)/i);
       // (a paper read in a repository's copy of the published PDF, paper.copy: the figure is in that PDF, 19 December 2026)
-      if (/^fig/i.test(label?.[1] || '')) ch.ps.push({ kind: 'para', text: `Figure ${label[2]} is not reproduced here: ${p.copy && p.form === 'pdf' ? `it is in the published PDF, ${p.copy.page}` : `it is on the publisher’s page, ${p.page}`}.`, ...RULES });
+      const where = p.copy && p.form === 'pdf' ? `it is in the published PDF, ${p.copy.page}` : `it is on the publisher’s page, ${p.page}`;
+      if (/^fig/i.test(label?.[1] || '')) ch.ps.push({ kind: 'para', text: `Figure ${label[2]} is not reproduced here: ${where}.`, ...RULES });
+      // (a table the page sets as a picture, whose cells the text layer does not hold: 20 December 2026, Cherp et al.'s Table 3)
+      else if (b.picture && /^table/i.test(label?.[1] || '')) ch.ps.push({ kind: 'para', text: `Table ${label[2]} is not reproduced here, being set as a picture: ${where}.`, ...RULES });
       continue;
     }
     if (b.t === 'table') { ch.ps.push({ kind: 'verse', text: b.text }); continue; }
     if (b.t === 'li') { ch.ps.push({ kind: 'para', text: `• ${b.text}` }); continue; }
-    ch.ps.push({ kind: 'para', text: b.text });
+    ch.ps.push({ kind: 'para', text: b.text, ...(b.marks ? { marks: b.marks } : {}) });
   }
   for (const x of leave) if (!x.used) throw new Error(`${entry.slug}: leaveOut ${x.find} matched nothing: the source has changed`);
   // The notes, each after the first paragraph that cites it.
   for (const [num, text] of [...notes].sort((a, b) => a[0] - b[0])) {
     const mark = `[${num}]`;
-    const host = chapters.flatMap(c => c.ps.filter(q => q.kind !== 'note' && q.text.includes(mark)).map(q => [c, q]))[0];
+    // (notesByMark: the paragraph where the PDF set the note's mark, not the first "[n]", which may cite reference n)
+    const host = chapters.flatMap(c => c.ps.filter(q => q.kind !== 'note' && (p.pdf?.notesByMark ? q.marks?.includes(num) : q.text.includes(mark))).map(q => [c, q]))[0];
     if (!host) throw new Error(`${entry.slug}: note ${num} is cited nowhere`);
     const [c, q] = host;
     let k = c.ps.indexOf(q) + 1;

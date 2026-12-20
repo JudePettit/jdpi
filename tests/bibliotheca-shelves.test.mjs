@@ -91,7 +91,7 @@ test('the name: no page, script or document a reader or a program sees still cal
 /* ---------- the shelf on every row and book ---------- */
 // The papers carried under an open licence (content order step 8c, 18 December 2026): on the Papers shelf. The
 // articles (step 8d, the same day): on the Articles shelf. The works of the United States Government of step 8d are on Books.
-const PAPERS = ['in-defence-of-new-wars', 'regimes-of-the-world', 'global-polycrisis', 'illiberal-turn-or-swerve', 'global-nationalism-covid-19', 'renewable-energy-and-geopolitics', 'theory-of-migration', 'contact-hypothesis-re-evaluated'];
+const PAPERS = ['in-defence-of-new-wars', 'regimes-of-the-world', 'global-polycrisis', 'illiberal-turn-or-swerve', 'global-nationalism-covid-19', 'renewable-energy-and-geopolitics', 'theory-of-migration', 'contact-hypothesis-re-evaluated', 'national-energy-transitions', 'technology-sovereignty'];
 const ARTICLES = ['person-sitting-in-darkness', 'white-mans-burden'];
 // Forty, and since step 8e's second batch (18 December 2026) Grant's and Stoddard's books, on Books.
 const ON_BOOKS = 42;
@@ -223,6 +223,8 @@ test('marks-context-same-words (c): the popover\'s lines from a made-up row, the
     ['renewable-energy-and-geopolitics', 'applies-none'],
     ['theory-of-migration', 'applies-none'],
     ['contact-hypothesis-re-evaluated', 'applies-none'],
+    ['national-energy-transitions', 'applies-none'],
+    ['technology-sovereignty', 'applies-none'],
   ]);
 });
 

@@ -10751,6 +10751,298 @@ export const SHELF = [
       paper: null, Paper: null, Smith: null, Cohen: null, Ford: null, Chin: null, 'National Academy of Sciences': null, 'Google Scholar': null,
     },
   }),
+
+  /* ---------- Augmented Papers, step 8e (20 December 2026): the papers known only through OpenAlex, third batch ----------
+     Items 12, 13, 14 and 17 of VM-BIBLIOTHECA-CONTENT-SUGGESTIONS.md, E1, in that order; each licence read as in the
+     batches before, on the publisher's page or, where the publisher refused this client, on an open copy of the
+     published version that carries the statement itself. Two are here. Not here, 20 December 2026:
+       Lukasz Bednarski, Samuel Roscoe, Constantin Blome and Martin C. Schleper, "Geopolitical disruptions in global
+       supply chains: a state-of-the-art literature review" (Production Planning & Control, 2023, DOI
+       10.1080/09537287.2023.2286283): left out. The DOI leads to www.tandfonline.com, which refused this client (HTTP
+       403); Figshare's record answered with a verification challenge (HTTP 202, "x-amzn-waf-action: challenge"),
+       which was not got round; Lancaster University's EPrints (eprint 211323) did not answer (the connection timed out,
+       twice); UCLouvain's DIAL (2078.1/282662) holds only the authors' manuscript, a Word file, not the published
+       version; Europe PMC has no record of the DOI. No copy of the published version with its licence statement could
+       be read.
+       Boaventura de Sousa Santos, "Para além do Pensamento Abissal: Das linhas globais a uma ecologia de saberes"
+       (Revista Crítica de Ciências Sociais 78, 2007, pp. 3–46, DOI 10.4000/rccs.753): not built here, by the step's
+       brief: it is in Portuguese and the reader shows English, so it waits for a translation step. Its licence, read on
+       OpenEdition's article page (https://journals.openedition.org/rccs/753, 20 December 2026), under "Direitos de
+       autor": "The text only may be used under licence CC BY 4.0. All other elements (illustrations, imported files)
+       may be subject to specific use terms.", linked to https://creativecommons.org/licenses/by/4.0/ (and the page's
+       DC.rights the same address). */
+  licensedPaper({
+    slug: 'national-energy-transitions',
+    title: 'Integrating techno-economic, socio-technical and political perspectives on national energy transitions: A meta-theoretical framework',
+    // The byline: Aleh Cherp (the corresponding author), Vadim Vinichenko, Jessica Jewell, Elina Brutschin and Benjamin
+    // Sovacool. Read through the shelf's Wikidata client, 20 December 2026: Q57196104 ("Aleh Cherp", "researcher", born
+    // 1968, related to Belarus and Sweden) is plainly his: a name no other item has, a researcher of the field the paper
+    // is in (decision of 20 December 2026); Q3301372 ("Benjamin K. Sovacool", "American sustainability advocate", with
+    // an English Wikipedia article) is plainly his, the scholar of energy policy whose own work
+    // the paper cites ([13], [16], [27], [140]); the renewable-energy paper links him so. Q114454112 ("Vadim Vinichenko",
+    // "researcher"), Q57196105 ("Jessica Jewell", "researcher") and Q137731479 ("Elina Brutschin", "scientist") have
+    // nothing the client reads that ties them to the byline, so they are not linked. Nothing beyond the byline is
+    // recorded.
+    author: { name: 'Aleh Cherp', qid: 'Q57196104' },
+    coauthors: [{ name: 'Vadim Vinichenko' }, { name: 'Jessica Jewell' }, { name: 'Elina Brutschin' }, { name: 'Benjamin Sovacool', qid: 'Q3301372' }],
+    // The work: no Wikidata item found (the client's search, by its title and by its first words, 20 December 2026).
+    // Received 11 January 2017, accepted 11 September 2017, "Available online 02 November 2017"; the volume, 37, is of
+    // 2018, the year the paper's own masthead and citation print ("Energy Research & Social Science 37 (2018)
+    // 175–190"), and the year taken (decision of 20 December 2026: the citation the licence's attribution gives is then
+    // the paper's own; Bieber's and Paluck's took the online year, whose issues came two years and one year later).
+    work: { qid: null, written: 2017, published: 2018 },
+    // The span it studies, by its own words: from "rural electrification in the USA (1930s)" (Table 4), the earliest
+    // transition it names as an example, to the Pew Research Center's figures of 2015 ("In 2015, 42% of Japanese and 34%
+    // of Germans considered global climate change as a very serious threat", note 23).
+    era: [1930, 2015],
+    published: 2018,
+    paper: {
+      doi: '10.1016/j.erss.2017.09.015', page: 'https://www.sciencedirect.com/science/article/pii/S2214629617302815', form: 'pdf', read: '2026-12-20',
+      // The publisher's page (www.sciencedirect.com, to which the DOI leads through linkinghub.elsevier.com) answered this
+      // client with an error page (HTTP 400, "user/error/ATN-20"), which was not got round (20 December 2026). The
+      // published PDF, as the publisher set it (its masthead, page numbers 175 to 190, licence line and CrossMark), is in
+      // the repository of the International Institute for Applied Systems Analysis (IIASA PURE, eprint 14933), whose
+      // record gives the file as the "Published Version". The University of Sussex's copy led to Figshare, which
+      // answered with a verification challenge (not got round); the other copies OpenAlex lists are manuscripts.
+      copy: { name: 'the International Institute for Applied Systems Analysis’ repository (IIASA PURE)', page: 'https://pure.iiasa.ac.at/id/eprint/14933/', read: '2026-12-20' },
+      file: 'https://pure.iiasa.ac.at/id/eprint/14933/1/1-s2.0-S2214629617302815-main.pdf',
+      journal: 'Energy Research & Social Science', volume: 37, pages: '175–190', pdfPages: 16,
+      pdf: {
+        // The running heads and feet and the page numbers; the first page's foot (the DOI, the dates, the corresponding
+        // author's address, the e-mail lines, which no rule writes out, the masthead, the licence line and CrossMark's
+        // "T"). The masthead, the title, the byline, the addresses and the keywords stand before the abstract and go with
+        // it (start). The list of abbreviations at the first page's foot is the paper's own: kept, a paragraph after the
+        // paragraph it stands beside (figures, caption "Abbreviations:").
+        drop: [/^A\. Cherp et al\. Energy Research & Social Science 37 \(2018\) 175–190$/, /^1(?:7[6-9]|8\d|90)$/,
+          /^Energy Research & Social Science 37 \(2018\) 175–190$/, /^http:\/\/dx\.doi\.org\/10\.1016\/j\.erss\.2017\.09\.015$/,
+          /^Received 11 January 2017; /, /^⁎ Corresponding author at: /, /^E-mail addresses:/, /@/, /^Available online 02 November 2017$/,
+          /^2214-6296\/ © 2017 The Authors\./, /^T$/],
+        start: 'A B S T R A C T',
+        // The text layer's ligatures ("ﬁ", "ﬀ", "ﬂ", "ﬃ") set as their letters; its "̵" (U+0335) between spaces, where
+        // the sentence has a dash ("or producers – to supply it at a different cost", section 3.1), set as the paper's
+        // spaced en dash (decision of 20 December 2026: no rendering of the page was made to see the glyph); and note
+        // 17, which the text layer runs on after note 16's last word on page 9, set on a line of its own.
+        ligatures: true,
+        glyphs: [{ find: 'producers ̵ to supply', to: 'producers – to supply' }, { find: 'politics. 17 See Ostrom', to: 'politics.\n17 See Ostrom' }],
+        // the numbered references' "[n]" stand in the text beside the footnotes' marks: each note goes after the
+        // paragraph whose mark the PDF sets (notesByMark)
+        notesByMark: true, joinCaptions: true, spacedDashes: true, addresses: true, addressParens: true,
+        // the three systems of section 3, numbered (1) to (3), each a paragraph; the words a line's end splits that the
+        // text prints nowhere else, with their hyphens ("English-language", c02-p01)
+        bullets: /^\(\d\) \p{L}/u, hyphens: ['Cross-country', 'English-language', 'socio-geographic'],
+        skip: [
+          // the two quotations the paper sets apart, each credited to another, where each stood: Schot et al.'s definition
+          // (section 3.2) and Geels et al.'s words (section 4.1)
+          { from: '… a configuration of technologies, services and infrastructures,', to: 'provision.', block: true,
+            line: 'The quotation that stands here in the published paper is not reproduced: it is credited to Schot et al. [89]. It is in the published PDF, https://pure.iiasa.ac.at/id/eprint/14933/.' },
+          { from: 'provide information […] about hindering influences such as re-', to: 'or refugees.', block: true,
+            line: 'The quotation that stands here in the published paper is not reproduced: it is credited to Geels et al. ([3], p. 6). It is in the published PDF, https://pure.iiasa.ac.at/id/eprint/14933/.' },
+        ],
+        headings: {
+          'A B S T R A C T': 0, '1. Introduction': 2, '2. Literature review': 2,
+          '2.1. Existing reviews and categorisations of approaches to transition studies': 3,
+          '2.2. Integration of multi-disciplinary knowledge, co-evolution, and Ostrom’s framework approach': 3, '2.3. Summary': 3,
+          '3. Three perspectives on national energy transitions': 2, '3.1. The techno-economic perspective': 3,
+          '3.2. The socio-technical perspective': 3, '3.3. The political perspective': 3, '3.3.1. State-centric and state-structural approaches': 3,
+          '3.3.2. Capacities, institutions, and ideas': 3, '3.3.3. International influence': 3, '3.3.4. Comprehensive policy change frameworks': 3,
+          '3.4. Summary': 3, '4. Towards a meta-theoretical framework': 2, '4.1. The three perspectives and the existing literature': 3,
+          '4.2. Fits and misfits of the three perspectives': 3, '4.3. Three perspectives as a meta-theoretical framework': 3,
+          '4.4. Illustrative application of the framework': 3, '5. Conclusions': 2, Acknowledgements: 2, References: 2,
+        },
+        // Figures 1 to 3 are pictures (their captions kept); Table 3 is a picture too, its caption and notes kept; Figure
+        // 3 stands on page 13 among the references, and its caption goes after the Conclusions' last paragraph, which
+        // cites it.
+        figures: [
+          { page: 1, first: null, caption: 'Abbreviations:', lines: 2 },
+          { page: 5, first: null, caption: 'Fig. 1. Co-evolving', lines: 10 },
+          { page: 10, first: null, caption: 'Table 3', lines: 2, after: 2, table: true },
+          { page: 12, first: null, caption: 'Fig. 2. Top level', lines: 2 },
+          { page: 13, first: null, caption: 'Fig. 3. Variables', lines: 4, after: 9, at: 'logics to particular classes of situations.' },
+        ],
+        // The tables the authors credit to no one (Table 1 names the works it compares, as the text cites them).
+        tables: [
+          { page: 4, caption: 'Table 1', lines: 2, last: 'Foxon [29] Sustainable low-carbon transitions Technologies, Institutions, Business Strategies, User Practices, Ecosystems' },
+          { page: 8, caption: 'Table 2', lines: 2, last: 'material factors', modeLast: 'capacities', after: 1 },
+          { page: 11, caption: 'Table 4', lines: 2, last: 'and Japan in the 1990s–2000s.', modeLast: 'power in Germany.', after: 1 },
+          { page: 12, caption: 'Table 5', lines: 2, last: 'international agreements' },
+        ],
+        hanging: ['References'], entries: /^\[\d+\] /,
+      },
+    },
+    licence: {
+      name: 'CC BY 4.0', url: 'https://creativecommons.org/licenses/by/4.0/', page: 'https://pure.iiasa.ac.at/id/eprint/14933/', read: '2026-12-20',
+      statement: '2214-6296/© 2017 The Authors. Published by Elsevier Ltd. This is an open access article under the CC BY license (http://creativecommons.org/licenses/BY/4.0/).',
+      also: 'The repository’s record of the file (IIASA PURE, eprint 14933, read the same day) gives it as the “Published Version”. The publisher’s own page answered this client with an error page, which was not got round.',
+    },
+    copyright: '© 2017 The Authors. Published by Elsevier Ltd',
+    changesAlso: 'In this paper it also gives Table 3, which the published PDF sets as a picture, by its caption and notes, and leaves out the two quotations the paper sets apart, each credited to another, saying so where each stood.',
+    // No position: a meta-theoretical framework for explaining national energy transitions, which places no party or
+    // programme on the line from left to right; the site's course does not name it or its authors (fe/learning,
+    // searched 20 December 2026).
+    positionNone: 'applies-none',
+    decisions: {
+      // The book's own names that Wikidata does not give its item (the cast's local overrides, given back here): the
+      // first author and the scholars the paper cites by surname, each read on Wikidata 20 December 2026 (Paterson and Tarde
+      // the lake already holds, and van Vuuren and Merton the paper prints only by their whole names).
+      Cherp: 'Q57196104', Geels: 'Q57414035', 'Grübler': 'Q57299397', Turnheim: 'Q58207652', Hall: 'Q14948374', Markard: 'Q99614641',
+      Nakicenovic: 'Q20985576', Schot: 'Q2765285', Freeman: 'Q1086693', Meadowcroft: 'Q125887537', Hughes: 'Q3525467', Lauber: 'Q18342945',
+      Perez: 'Q274166', Sovacool: 'Q3301372', Bijker: 'Q3567958', Easton: 'Q471431', Knill: 'Q1085317', Simon: 'Q181529',
+      Almond: 'Q729543', Baumgartner: 'Q29319622', Bernauer: 'Q1496399', Callon: 'Q1381779', Ikenberry: 'Q3809362', Louca: 'Q1442096',
+      Marchetti: 'Q1056844', Norgaard: 'Q16106383', Paterson: 'Q1386701', Pierson: 'Q743605', Schmidt: 'Q7937843',
+      Tarde: 'Q315372',
+      // The same men by the forms the references print, which their items do not hold.
+      'Frank W. Geels': 'Q57414035', 'Wiebe E. Bijker': 'Q3567958', 'Robert K. Merton': 'Q312843',
+      // Others of the same surnames, left: Llewelyn Hughes (“L. Hughes and Urpelainen [120]”, c03-p45; “Hughes Llewelyn”,
+      // as the reference [120] prints him; [148]), Damon M. Hall of [24], the publisher Simon & Schuster [104].
+      'L. Hughes': null, 'Hughes Llewelyn': null, 'Llewelyn Hughes': null, 'Damon M. Hall': null, 'Simon & Schuster': null,
+      // New York City, a place of publication, the book's own name for it, as in the Communist Manifesto (the cast's
+      // override; decision of 20 December 2026)
+      'New York': 'Q60',
+      // The International Energy Agency, “the IEA’s World Energy Outlooks” (c02), an item the lake has (decision of 20 December
+      // 2026)
+      IEA: 'Q826700',
+      // The paper's EU (the European Union, as on the other papers) and its UK, today's kingdom (the lake wrote the
+      // kingdom of 1801–1922); Germany's Social-Democratic Party, which the paper abbreviates SDP (c04-p34: not
+      // Finland's), and Sweden's, whose referendum of 1980 c03-n60 names (not Romania's).
+      EU: 'Q458', UK: 'Q145', SDP: 'Q49768', 'Social-Democratic Party': 'Q49768', 'Social Democratic Party': 'Q105112',
+      // Places of publication as on the other papers: Oxford the city; Cambridge left, since the references' Cambridge
+      // is now the English town, now Cambridge, Massachusetts (Harvard University Press, MIT Press); Princeton and the
+      // university presses left whole; CA is California (“Santa Barbara, CA”), not Canada.
+      Oxford: 'Q34217', Cambridge: null, Princeton: null, 'Oxford University Press': null, 'Cambridge University Press': null,
+      'Princeton University Press': null, 'Harvard University Press': null, 'Chicago University Press': null, CA: null,
+      // Wrong same-name picks: MLP, the multi-level perspective (not a Labour Party); authors of the references whose
+      // names the lake gives to others (Adrian Smith and the Smith of c02-p07, Anna Johnson [46], Matthew Lockwood,
+      // Andrew Stirling, Lena Maria Schaffer, Wei Yi-Ming); and the word “paper”.
+      MLP: null, Smith: null, 'Adrian Smith': null, Johnson: null, Matthew: null, Andrew: null, Maria: null, Wei: null,
+      paper: null, Paper: null,
+    },
+  }),
+  licensedPaper({
+    slug: 'technology-sovereignty',
+    // The title as the PDF prints it, its two sentences (the DOI's record gives the same words).
+    title: 'Technology sovereignty as an emerging frame for innovation policy. Defining rationales, ends and means',
+    // The byline: Jakob Edler (the corresponding author), Knut Blind, Henning Kroll and Torben Schubert. Read through the
+    // shelf's Wikidata client, 20 December 2026: Q58289745 ("Jakob Edler", "researcher", born 1967, with an ORCID) is
+    // plainly his, a name no other item read has and a researcher of innovation policy, whose own works the paper cites
+    // (Edler and Fagerberg, 2017; Edler et al., 2020); Q104135 ("Knut Blind", "German economist", with a German
+    // Wikipedia article) is plainly his, the economist of innovation and standards whose own works the paper cites
+    // (Blind et al., 2021) (decisions of 20 December 2026). Two items each of the names Henning Kroll (Q131696327,
+    // Q132950850) and Torben Schubert (Q131691353, Q136584538) have no description: nothing ties them to the byline, so
+    // they are not linked. Nothing beyond the byline is recorded.
+    author: { name: 'Jakob Edler', qid: 'Q58289745' },
+    coauthors: [{ name: 'Knut Blind', qid: 'Q104135' }, { name: 'Henning Kroll' }, { name: 'Torben Schubert' }],
+    // The work: no Wikidata item found (the client's search, by its title, 20 December 2026). Received 19 November
+    // 2021, revised 10 February 2023, accepted 6 March 2023, "Available online 28 March 2023", in the volume of 2023
+    // ("Research Policy 52 (2023) 104765").
+    work: { qid: null, written: 2023, published: 2023 },
+    // The span it studies, by its own words: from the fears of the "American Challenge" (Servan-Schreiber, 1967) "in the
+    // 1960s" (section 1) to the International Forum on Critical Technologies and Technology Sovereignty in Seoul,
+    // "October 5, 2022" (note 2).
+    era: [1960, 2022],
+    published: 2023,
+    paper: {
+      doi: '10.1016/j.respol.2023.104765', page: 'https://www.sciencedirect.com/science/article/pii/S0048733323000495', form: 'pdf', read: '2026-12-20',
+      // The publisher's page (www.sciencedirect.com, to which the DOI leads) answered this client with an error page
+      // (HTTP 400), which was not got round (20 December 2026). The published PDF, as the publisher set it (its
+      // masthead, page numbers 2 to 13, licence line), is in the Leibniz University Hannover's repository, whose record
+      // (DOI 10.15488/14850) gives it as "Version publishedVersion" under "License CC BY 4.0 International".
+      copy: { name: 'the Leibniz University Hannover’s repository', page: 'https://www.repo.uni-hannover.de/handle/123456789/14969', read: '2026-12-20' },
+      file: 'https://repo.uni-hannover.de/bitstreams/18f85bed-1330-4d7c-83e0-738af0ea7cc6/download',
+      journal: 'Research Policy', volume: 52, pages: '104765', pdfPages: 13,
+      pdf: {
+        // The running heads and feet and the page numbers; the first page's foot (the corresponding author's address,
+        // the e-mail lines, which no rule writes out, the masthead, the DOI and the dates). The masthead, the title, the
+        // byline, the addresses and the keywords stand before the abstract and go with it (start); the licence line
+        // stands above the title. The title's note (☆, the classification code) is the paper's own: kept, a paragraph
+        // after the abstract (figures, its caption).
+        drop: [/^J\. Edler et al\.$/, /^Research Policy 52 \(2023\) 104765$/, /^(?:[2-9]|1[0-3])$/, /^\* Corresponding author at: /,
+          /^E-mail addresses:/, /@/, /\(T\. Schubert\)\.$/, /^Contents lists available at ScienceDirect$/, /^Research Policy$/,
+          /^journal homepage: www\.elsevier\.com\/locate\/respol$/, /^https:\/\/doi\.org\/10\.1016\/j\.respol\.2023\.104765$/,
+          /^Received 19 November 2021; /],
+        start: 'A B S T R A C T',
+        glyphs: [
+          // note 1's first address, which the line's end splits after an opening bracket (the rule of addresses does not
+          // reach it): made whole
+          { find: '(https://ec.europa.eu/commission/pre\nsscorner', to: '(https://ec.europa.eu/commission/presscorner' },
+          // the address of a reference (Strengthening Europe’s Digital and Technology Sovereignty) that the line's end splits
+          // in its scheme
+          { find: 'EU2020, 2020. htt\nps://', to: 'EU2020, 2020. https://' },
+          // note 7's address, whose "(01)" the line's end sets apart
+          { find: 'CELEX:52014XC0620\n(01).', to: 'CELEX:52014XC0620(01).' },
+          // TeX's accents in the references, which the text layer sets as a mark of their own: in the stream order at a
+          // line's end before the line that holds the letter ("B¨" "ohm"), in the layout mode beside it ("Bo¨hm",
+          // "Strat´egie")
+          { find: /¨\n(\p{L})/gu, to: '$1\u0308' }, { find: /´\n(\p{L})/gu, to: '$1\u0301' }, { find: /\u0060\n(\p{L})/gu, to: '$1\u0300' },
+          { find: /(\p{L})¨/gu, to: '$1\u0308' }, { find: /´(\p{L})/gu, to: '$1\u0301' }, { find: /\u0060(\p{L})/gu, to: '$1\u0300' },
+        ],
+        softHyphens: true, joinCaptions: true, spacedDashes: true, addresses: true, addressParens: true, marksBeforeStop: true,
+        // the four premises of section 5, each a bulleted paragraph; the line on page 10 that ends the paragraph Table 1
+        // and its footnote, and Table 2's page, interrupt (section 4.2.1)
+        bullets: /^• /, runOn: ['in Europe is one example of this.'],
+        headings: {
+          'A B S T R A C T': 0, '1. Introduction': 2, '2. Conceptualisation': 2, '2.1. Basic definition and characteristics3': 3,
+          '2.2. Prevalent risks of misconception': 3, '2.3. Conceptualizing technology sovereignty as embedded agency': 3,
+          '3. Implications for innovation policy and its prevailing rationales': 2, '3.1. Technology sovereignty and innovation policy': 3,
+          '3.2. Justifying technology sovereignty based on an economic welfare objective': 3,
+          '3.3. Justifying technology sovereignty based on a systems transformation objective': 3, '4. Potential policy actions': 2,
+          '4.1. Developing strategic intelligence for technology sovereignty': 3, '4.2. Policies to secure or gain technology sovereignty': 3,
+          '4.2.1. Mobilising established innovation policies for technology sovereignty': 3,
+          '4.2.2. Additional innovation policies for technology sovereignty': 3, '5. Conclusion and outlook': 2,
+          'CRediT authorship contribution statement': 2, 'Declaration of competing interest': 2, 'Data availability': 2, References: 2,
+        },
+        figures: [
+          { page: 1, first: null, caption: '☆ Classification codes:', at: 'providing a set of policy suggestions to support technology sovereignty in line with our conceptual approach.' },
+        ],
+        // The authors' own two tables ("Source: Own compilation."): Table 1, which the page sets on its side, its rows as
+        // the stream order gives them, its source line the last; Table 2, a page of its own, from the table mode (its
+        // first three characters hold the page's number), its source line after it.
+        tables: [
+          { page: 8, caption: 'Table 1', lines: 2, raw: true, last: 'Source: Own compilation.' },
+          { page: 9, caption: 'Table 2', lines: 2, last: '• Support for diversification of sourcing', modeLast: '• Support for diversification of sourcing', after: 1, cols: [3, 400] },
+        ],
+        // the references, author and year: an entry starts with a surname and an initial, or a body and its year (the
+        // layout mode, whose accents stand apart, does not say where an entry with an accented name starts)
+        hanging: ['References'],
+        entries: /^(?:Van den )?\p{Lu}[\p{L}’'-]+(?: \p{Lu}[\p{L}’'-]+)*, (?:\p{Lu}\.|\p{Lu}\p{Ll}?\.)|^[^,.]+, (?:19|20)\d\d[a-z]?\.|^Bundesministerium |^Strengthening Europe/u,
+      },
+    },
+    licence: {
+      name: 'CC BY 4.0', url: 'https://creativecommons.org/licenses/by/4.0/', page: 'https://www.repo.uni-hannover.de/handle/123456789/14969', read: '2026-12-20',
+      statement: '0048-7333/© 2023 The Authors. Published by Elsevier B.V. This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).',
+      also: 'The repository’s record of the file (the Leibniz University Hannover, DOI 10.15488/14850, read the same day) gives it as “Version publishedVersion” under “License CC BY 4.0 International”. The publisher’s own page answered this client with an error page, which was not got round.',
+    },
+    copyright: '© 2023 The Authors. Published by Elsevier B.V.',
+    // No position: a concept of technology sovereignty for innovation policy, which places no party or programme on the
+    // line from left to right; the site's course does not name it or its authors (fe/learning, searched 20 December
+    // 2026).
+    positionNone: 'applies-none',
+    decisions: {
+      // The scholars the paper cites by surname, the items of its cast (book-only names: Wikidata gives no item a surname
+      // alone), and the authors Edler and Blind citing their own work (decisions of 20 December 2026)
+      Edler: 'Q58289745', Blind: 'Q104135', Schieferdecker: 'Q1660866', Dicken: 'Q1392937', Schot: 'Q2765285',
+      Thornton: 'Q19664823', Truffer: 'Q58043271', Giddens: 'Q220008', Ocasio: 'Q112518995', Mazzucato: 'Q15127513',
+      Edquist: 'Q15429325', Hekkert: 'Q82922264', Krasner: 'Q1353587', Archibugi: 'Q2557199', Fagerberg: 'Q6148890',
+      Hearson: 'Q113150408', Kratochwil: 'Q74360', Kuhlmann: 'Q64148042', Markard: 'Q99614641',
+      'Wanzenböck': 'Q104491751', Wilde: 'Q6109750', Acharya: 'Q15430462', Amin: 'Q4804355', Battilana: 'Q30068239',
+      Bergek: 'Q56599777', Coe: 'Q123370673', Erixon: 'Q5717580', Frenken: 'Q30071782', Geels: 'Q57414035',
+      Gereffi: 'Q29054645', Greenstein: 'Q7488082', Hamilton: 'Q1101957', Hinsley: 'Q834014', Nelson: 'Q930539',
+      Ohlberg: 'Q122875214', Ohmae: 'Q725049', Porter: 'Q272146', Romer: 'Q509262', 'Servan-Schreiber': 'Q431565',
+      Skogstad: 'Q96623292', Soete: 'Q2477331', Stiglitz: 'Q18430',
+      // Words and abbreviations the lake's names would take: the word paper; Chang (Technol. Forecast. Soc. Chang., not the
+      // dynasty); Oxf (Oxf. Rev. Econ. Policy); Yale (the Yale Journal of International Law); CUP (Cambridge University
+      // Press's archive, not the Ottoman committee); ISI (Fraunhofer ISI, not import substitution); African (the African
+      // Journal of Science, Technology, Innovation and Development); the university presses and the places of
+      // publication their universities' names would take; liberalism within embedded liberalism, an idea of its own
+      // (decisions of 20 December 2026)
+      paper: null, Paper: null, Chang: null, Oxf: null, Yale: null, CUP: null, ISI: null, African: null, Cambridge: null,
+      Princeton: null, 'Princeton University Press': null, 'Oxford University Press': null, 'University of Chicago Press': null,
+      'embedded liberalism': null,
+      // The WTO, by the abbreviation the paper uses for it throughout; the United States as “the USA”; Donald Trump, in
+      // “the Trump administration” (c02-p17), each an item the lake has (decisions of 20 December 2026). The Cold War
+      // stands only in “the post-Cold War era” (the abstract), within a word the tagger does not split: left.
+      WTO: 'Q7825', USA: 'Q30', Trump: 'Q22686',
+    },
+  }),
 ];
 
 /* The EU term (S0 of the scholar design, 16 November 2026). Copyright in the European Union lasts for the life of the

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T00:39:51.761Z",
+ "generated": "2026-12-20T04:32:23.180Z",
  "books": [
   {
    "slug": "the-prince",
@@ -938,6 +938,42 @@
    "paragraphs": 215,
    "terms": 240,
    "generated": "2026-12-20T00:39:51.168Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "national-energy-transitions",
+   "title": "Integrating techno-economic, socio-technical and political perspectives on national energy transitions: A meta-theoretical framework",
+   "shelf": "papers",
+   "author": "Aleh Cherp, Vadim Vinichenko, Jessica Jewell, Elina Brutschin and Benjamin Sovacool",
+   "translator": null,
+   "year": 2018,
+   "era": [
+    1930,
+    2015
+   ],
+   "words": 16004,
+   "chapters": 8,
+   "paragraphs": 304,
+   "terms": 369,
+   "generated": "2026-12-20T04:32:19.267Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "technology-sovereignty",
+   "title": "Technology sovereignty as an emerging frame for innovation policy. Defining rationales, ends and means",
+   "shelf": "papers",
+   "author": "Jakob Edler, Knut Blind, Henning Kroll and Torben Schubert",
+   "translator": null,
+   "year": 2023,
+   "era": [
+    1960,
+    2022
+   ],
+   "words": 14036,
+   "chapters": 10,
+   "paragraphs": 218,
+   "terms": 453,
+   "generated": "2026-12-20T04:32:22.563Z",
    "positionNone": "applies-none"
   },
   {

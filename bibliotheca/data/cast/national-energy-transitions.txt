@@ -1,0 +1,245 @@
+Integrating techno-economic, socio-technical and political perspectives on national energy transitions: A meta-theoretical framework: the cast — 167 names the lake does not know, seen at least twice (Wikidata: 0 requests, 1485 answers from the cache)
+  resolved 59 into 50 records: 50 auto (fed to the lake), 0 review (fed once a human flips them); 40 unresolved; 68 skipped by the overrides
+  threshold 0.75; 114 overrides; era 1930–2015, names bound to 2018 (2018 for a name only a note uses)
+
+Auto: fed to the lake: 50
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.54  Q57414035  person       1971–       Geels (21)                                      Frank Geels — Dutch sustainability researcher
+  0.91  Q153761    person       1933–2012   Ostrom (17) + Elinor Ostrom                     Elinor Ostrom — American political economist (1933-2012)
+  0.82  Q57299397  person       1955–       Grübler (13) + Arnulf Grubler                   Arnulf Grübler — researcher
+  0.74  Q58207652  person       1984–       Turnheim (12) + Bruno Turnheim                  Bruno Turnheim — researcher, ORCID id # 0000-0003-0395-2501
+  0.54  Q14948374  person       1950–       Hall (9)                                        Peter A. Hall — Canadian political scientist
+  0.66  Q99614641  person                   Markard (9) + Jochen Markard                    Jochen Markard — researcher
+  0.73  Q60        polity       1624–       New York (9)                                    New York City — most populous city in the United States
+  0.76  Q20985576  person       1949–       Nakicenovic (7) + Nebojsa Nakicenovic           Nebojsa Nakicenovic — energy economist
+  0.74  Q57196104  person       1968–       Cherp (6) + Aleh Cherp                          Aleh Cherp — researcher
+  0.77  Q2765285   person       1961–       Johan Schot (6) + Schot                         Johan Schot — Dutch historian
+  0.54  Q1086693   person       1921–2010   Freeman (5)                                     Christopher Freeman — British economist (1921-2010)
+  0.67  Q125887537 person       1954–       James Meadowcroft (5) + Meadowcroft             James Meadowcroft — political scientist
+  0.83  Q42424406  person       1950–       Keywan Riahi (5)                                Keywan Riahi — Austrian energy scientist
+  0.79  Q30        polity       1776–       USA (5)                                         United States — country located primarily in North America
+  0.53  Q3525467   person       1923–2014   Hughes (4)                                      Thomas P. Hughes — American historian
+  0.76  Q18342945  person       1944–       Lauber (4) + Volkmar Lauber                     Volkmar Lauber — Austrian university teacher
+  0.55  Q274166    person       1939–       Perez (4)                                       Carlota Perez — Venezuelan-British economist (born 1939)
+  0.67  Q3301372   person       1979–       Sovacool (4)                                    Benjamin K. Sovacool — American sustainability advocate
+  0.66  Q57284088  person       1970–       Vuuren (4)                                      Detlef P. van Vuuren — climate change researcher
+  0.76  Q58043271  person       1961–       Bernhard Truffer (3)                            Bernhard Truffer — researcher, ORCID id # 0000-0002-8635-0911
+  0.64  Q3567958   person       1951–       Bijker (3)                                      Wiebe Bijker — Dutch academic
+  0.65  Q5145191   person       1968–       Colin Hay (3)                                   Colin Hay — British political scientist
+  0.55  Q471431    person       1917–2014   Easton (3)                                      David Easton — Canadian academic (1917-2014)
+  0.78  Q55965822  person       1971–       Elmar Kriegler (3)                              Elmar Kriegler — researcher
+  0.62  Q1085317   person       1965–       Knill (3)                                       Christoph Knill — German political scientist
+  0.80  Q84        place        47–         London (3)                                      London — capital and largest city of England and the United Kingdom
+  0.87  Q1635722   organisation 2004–       Pew Research Center (3)                         Pew Research Center — think tank based in Washington, D.C., US
+  0.80  Q1508259   work         1851–       Routledge (3)                                   Routledge — British multinational academic publisher founded in 1836
+  0.57  Q181529    person       1916–2001   Simon (3)                                       Herbert Simon — American political scientist, economist, sociologist, and psychologist (1916–2001)
+  0.52  Q729543    person       1911–2002   Almond (2)                                      Gabriel Almond — American political scientist (1911-2002)
+  0.45  Q29319622  person       1958–       Baumgartner (2)                                 Frank Baumgartner — American political scientist
+  0.45  Q1496399   person       1963–       Bernauer (2)                                    Thomas Bernauer — Swiss political scientist and professor at the Swiss Federal Institute of Techno
+  0.77  Q192517    polity       1858–       Boulder (2)                                     Boulder — city in and county seat of Boulder County, Colorado, United States
+  0.58  Q145       polity       1921–       Britain (2)                                     United Kingdom — island country in north-west Europe
+  0.51  Q1381779   person       1945–2025   Callon (2)                                      Michel Callon — French sociologist
+  0.64  Q632988    null         1990–       European Environment Agency (2)                 European Environment Agency — agency of the European Union
+  0.74  Q54083255  person       1984–       Evelina Trutnevyte (2)                          Evelina Trutnevyte — researcher
+  0.76  Q4019442   person       1961–       Frans Berkhout (2)                              Frans Berkhout — Dutch university professor
+  0.65  Q3809362   person       1954–       Ikenberry (2)                                   Gilford John Ikenberry — American political scientist
+  0.70  Q110418362 person       1975–       Krey (2)                                        Volker Krey — physicist, mechanical engineer, climate scientist
+  0.49  Q1442096   person       1956–       Louca (2)                                       Francisco Louçã — Portuguese politician and economist
+  0.48  Q1056844   person       1927–2023   Marchetti (2)                                   Cesare Marchetti — Italian physicist (1927–2023)
+  0.54  Q312843    person       1910–2003   Merton (2)                                      Robert K. Merton — American sociologist (1910–2003)
+  0.47  Q16106383  person       1943–       Norgaard (2)                                    Richard B. Norgaard — Professor Emeritus of Ecological Economics
+  0.79  Q90        place        300 BC–     Paris (2)                                       Paris — capital and most populous city in France
+  0.49  Q743605    person       1959–       Pierson (2)                                     Paul Pierson — American political scientist
+  0.47  Q7937843   person       1949–       Schmidt (2)                                     Vivien A. Schmidt — American academic
+  0.58  Q315372    person       1843–1904   Tarde (2)                                       Gabriel Tarde — French sociologist (1843–1904)
+  0.83  Q528111    person       1943–       Vaclav Smil (2)                                 Vaclav Smil — science author and distinguished professor University of Manitoba
+  0.78  Q7989759   work         1975–2020   Westview Press (2)                              Westview Press — American book publisher (1975-2020)
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 31, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Geels": 'Q57414035', // Frank Geels (in the shelf)
+  "Grübler": 'Q57299397', // Arnulf Grübler (in the shelf)
+  "Turnheim": 'Q58207652', // Bruno Turnheim (in the shelf)
+  "Hall": 'Q14948374', // Peter A. Hall (in the shelf)
+  "Markard": 'Q99614641', // Jochen Markard (in the shelf)
+  "New York": 'Q60', // New York City (in the shelf)
+  "Nakicenovic": 'Q20985576', // Nebojsa Nakicenovic (in the shelf)
+  "Cherp": 'Q57196104', // Aleh Cherp (in the shelf)
+  "Schot": 'Q2765285', // Johan Schot (in the shelf)
+  "Freeman": 'Q1086693', // Christopher Freeman (in the shelf)
+  "Meadowcroft": 'Q125887537', // James Meadowcroft (in the shelf)
+  "Hughes": 'Q3525467', // Thomas P. Hughes (in the shelf)
+  "Lauber": 'Q18342945', // Volkmar Lauber (in the shelf)
+  "Perez": 'Q274166', // Carlota Perez (in the shelf)
+  "Sovacool": 'Q3301372', // Benjamin K. Sovacool (in the shelf)
+  "Bijker": 'Q3567958', // Wiebe Bijker (in the shelf)
+  "Easton": 'Q471431', // David Easton (in the shelf)
+  "Knill": 'Q1085317', // Christoph Knill (in the shelf)
+  "Simon": 'Q181529', // Herbert Simon (in the shelf)
+  "Almond": 'Q729543', // Gabriel Almond (in the shelf)
+  "Baumgartner": 'Q29319622', // Frank Baumgartner (in the shelf)
+  "Bernauer": 'Q1496399', // Thomas Bernauer (in the shelf)
+  "Callon": 'Q1381779', // Michel Callon (in the shelf)
+  "Ikenberry": 'Q3809362', // Gilford John Ikenberry (in the shelf)
+  "Louca": 'Q1442096', // Francisco Louçã (in the shelf)
+  "Marchetti": 'Q1056844', // Cesare Marchetti (in the shelf)
+  "Norgaard": 'Q16106383', // Richard B. Norgaard (in the shelf)
+  "Pierson": 'Q743605', // Paul Pierson (in the shelf)
+  "Schmidt": 'Q7937843', // Vivien A. Schmidt (in the shelf)
+  None proposed for 2, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "Vuuren" (Q57284088 Detlef P. van Vuuren): Detlef P. van Vuuren, climate change researcher (the references [3], [7], [80], [81]): the run finds the surname within his whole name, which the lake has; the paper never prints it alone, so no shelf decision
+    "Merton" (Q312843 Robert K. Merton): Robert K. Merton, American sociologist, editor of a work of the references [158] (Social Theory and Social Structure): the paper prints him only by his whole name, which the shelf links, so no decision for the surname
+
+Skipped by the overrides: 68
+  "Sci" (19) → Q859363 Paris Institute of Political Studies: an abbreviation of a journal’s title or a word of the references (Res. Policy, Energy Res. Soc. Sci., Eds.), not a name
+  "Res" (14) → Q35831 sleep: an abbreviation of a journal’s title or a word of the references (Res. Policy, Energy Res. Soc. Sci., Eds.), not a name
+  "IAMs" (13) → Q1466792 Iams: Integrated Assessment Models, in the list of abbreviations: not a pet food (no Master Index entry)
+  "Eds" (10) → Q12897 Pelé: an abbreviation of a journal’s title or a word of the references (Res. Policy, Energy Res. Soc. Sci., Eds.), not a name
+  "Econ" (8) → Q997885 Econ Verlag: an abbreviation of a journal’s title or a word of the references (Res. Policy, Energy Res. Soc. Sci., Eds.), not a name
+  "Frank W" (8) → Q76658 Frank-Walter Steinmeier: a part of Frank W. Geels, whom the shelf’s decision links by his whole name, not a name of its own
+  "Jacobsson" (8) → Q66435 Israel Jacobson: Staffan Jacobsson (Jacobsson and Lauber [105]; Bergek, Jacobsson et al.): no item of the name found (20 December 2026)
+  "Polit" (8) → Q392897 Polytechnic University of Turin: an abbreviation of a journal’s title or a word of the references (Res. Policy, Energy Res. Soc. Sci., Eds.), not a name
+  "Rev" (8) → Q50821956 Remco Evenepoel: an abbreviation of a journal’s title or a word of the references (Res. Policy, Energy Res. Soc. Sci., Eds.), not a name
+  "ACF" (7) → Q4491663 Anti-Corruption Foundation: the Advocacy Coalition Framework, in the list of abbreviations (no Master Index entry)
+  "Clim" (7) → Q1768108 Climate Alliance: an abbreviation of a journal’s title or a word of the references (Res. Policy, Energy Res. Soc. Sci., Eds.), not a name
+  "Nat" (7) → Q7320 Nazi Party: an abbreviation of a journal’s title or a word of the references (Res. Policy, Energy Res. Soc. Sci., Eds.), not a name
+  "Technol" (7) → Q189021 TED: an abbreviation of a journal’s title or a word of the references (Res. Policy, Energy Res. Soc. Sci., Eds.), not a name
+  "Energy Res" (6) → Q3785095 Hera: an abbreviation of a journal’s title or a word of the references (Res. Policy, Energy Res. Soc. Sci., Eds.), not a name
+  "Grubb" (6) → Q2075299 Peter Grubb: Michael Grubb (Grubb et al.): several items of the name, none read plainly his
+  "PDF" (6) → Q42332 PDF: a word of the text or of a title, not a name
+  "CCS" (5) → Q1533 Caracas: carbon capture and storage, in the list of abbreviations: not Caracas (no Master Index entry; listed in the report)
+  "TIS" (5) → Q134350 Tisza: technological innovation system, in the list of abbreviations (no Master Index entry)
+  "Trans" (5) → Q1100103 Trans: an abbreviation of a journal’s title or a word of the references (Res. Policy, Energy Res. Soc. Sci., Eds.), not a name
+  "Am" (4) → Q399 Armenia: an abbreviation of a journal’s title or a word of the references (Res. Policy, Energy Res. Soc. Sci., Eds.), not a name
+  "Detlef P" (4) → Q57284088 Detlef P. van Vuuren: a part of Detlef P. van Vuuren, whom the lake knows by his whole name, not a name of its own
+  "Forecast" (4) → Q20473913 Forecast: an abbreviation of a journal’s title or a word of the references (Res. Policy, Energy Res. Soc. Sci., Eds.), not a name
+  "German" (4) → Q16957 East Germany: an adjective or a people’s name: peoples are counted and left, as in the other books’ casts
+  "Int" (4) → Q37312 IMDb: an abbreviation of a journal’s title or a word of the references (Res. Policy, Energy Res. Soc. Sci., Eds.), not a name
+  "Benjamin K" (3) → Q816536 Benjamin King: a part of Benjamin K. Sovacool, linked by his surname, not a name of its own
+  "Burke" (3) → Q2725777 Burke: Paul J. Burke of the references: no item read is plainly theirs (20 December 2026)
+  "Charlie Wilson" (3) → Q333430 Charlie Wilson: Charlie Wilson of the references, scholar of energy (Wilson and Grübler [71]; [12]): not the American politician; no item read is plainly his
+  "Climate Change" (3) → Q29639359 climate change litigation: a word of the text or of a title, not a name
+  "Ecol" (3) → Q83259 École Normale Supérieure: an abbreviation of a journal’s title (Ecol. Econ.), not a name
+  "Florian Kern" (3) → Q47498370 Florian Kern: Florian Kern of the references [135]: Q47498370 of the name is a director
+  "IAM" (3) → Q2299942 Maroc Telecom: Integrated Assessment Model, in the list of abbreviations (no Master Index entry)
+  "Kern" (3) → Q108047 Kern County: Florian Kern of the references: no item read is plainly theirs (20 December 2026)
+  "MA" (3) → Q833 Malaysia: an abbreviation of a journal’s title or a word of the references (Res. Policy, Energy Res. Soc. Sci., Eds.), not a name
+  "Paul J" (3) → Q216809 Paul Cohen: a part of Paul J. Burke of the references, not a name of its own
+  "Pearson" (3) → Q1916402 Pearson plc: an author named Pearson [45], [145] of the references: no item read is plainly theirs (20 December 2026)
+  "Peter A" (3) → Q65539 Peter Altmaier: a part of Peter A. Hall, linked by his surname, not a name of its own
+  "Stud" (3) → Q15817805 Studies in Health Technology and Informatics: an abbreviation of a journal’s title or a word of the references (Res. Policy, Energy Res. Soc. Sci., Eds.), not a name
+  "Swedish" (3) → Q34 Sweden: an adjective or a people’s name: peoples are counted and left, as in the other books’ casts
+  "Ann" (2) → Q164294 Saint Anne: an abbreviation of a journal’s title or a word of the references (Res. Policy, Energy Res. Soc. Sci., Eds.), not a name
+  "Astrid Kander" (2) → Q93387584 Astrid Kander: Astrid Kander of the references [42]: Q93387584 of the name has no description and nothing that ties it to the economic historian (20 December 2026)
+  "Co" (2) → Q1261 Colorado: Colorado as a place of publication prints it (“Boulder, CO”; “Co: Westview Press”): Boulder is linked, the state is left
+  "Coenen" (2) → Q6076611 Isaac Koene: Lars Coenen of the references: no item read is plainly theirs (20 December 2026)
+  "Comp" (2) → Q180871 Compiègne: an abbreviation of a journal’s title or a word of the references (Res. Policy, Energy Res. Soc. Sci., Eds.), not a name
+  "Earth" (2) → Q2 Earth: “Earth sciences” and “Earth system models”, a field’s name: not the planet as a subject
+  "Ed" (2) → Q23436 Edinburgh: an abbreviation of a journal’s title or a word of the references (Res. Policy, Energy Res. Soc. Sci., Eds.), not a name
+  "Elsevier B" (2) → Q746413 Elsevier: a part of Elsevier B.V., a publisher’s name in the references, not a name of its own
+  "Eur" (2) → Q46 Europe: an abbreviation of a journal’s title or a word of the references (Res. Policy, Energy Res. Soc. Sci., Eds.), not a name
+  "Fouquet" (2) → Q135241200 Fouquet: an author named Fouquet [45] of the references: no item read is plainly theirs (20 December 2026)
+  "Gov" (2) → Q7188 government: an abbreviation of a journal’s title or a word of the references (Res. Policy, Energy Res. Soc. Sci., Eds.), not a name
+  "Hess" (2) → Q1199 Hesse: David J. Hess of the references: no item read is plainly theirs (20 December 2026)
+  "Jewell" (2) → Q593818 Jewell: Jessica Jewell, the third author: Q57196105 of the name says nothing that ties it to her beyond the name; left (20 December 2026)
+  "Jones" (2) → Q190243 John Paul Jones: Bryan D. Jones (Baumgartner and Jones [144]): not this item; no item read is plainly his
+  "Leung" (2) → Q379836 Liang Chi-chao: Guy C.K. Leung of the references: no item read is plainly theirs (20 December 2026)
+  "Manage" (2) → Q667987 Manage: an abbreviation of a journal’s title or a word of the references (Res. Policy, Energy Res. Soc. Sci., Eds.), not a name
+  "Michael Grubb" (2) → Q5773257 Michael Grubb: Michael Grubb of the references: several items of the name, none read plainly his (Q57077911 says only “researcher”)
+  "Mitchell" (2) → Q1988986 Mitchell: Catherine Mitchell of the references [124]: not this item; no item read is plainly hers
+  "Nordic" (2) → Q106085 North Germanic: a word of the text or of a title, not a name
+  "Plann" (2) → Q2553262 Planned Parenthood: an abbreviation of a journal’s title or a word of the references (Res. Policy, Energy Res. Soc. Sci., Eds.), not a name
+  "Poor" (2) → Q34969 Benjamin Franklin: a word of the text or of a title, not a name
+  "PV" (2) → Q275441 Labour Party: solar photovoltaics (“solar PV panels”), not a party
+  "Robert K" (2) → Q37193 Robert Koch: a part of Robert K. Merton, whom the shelf’s decision links by his whole name, not a name of its own
+  "Schaffer" (2) → Q390084 Schäffern: Lena Maria Schaffer of the references: no item read is plainly theirs (20 December 2026)
+  "Strom" (2) → Q324719 Strom Thurmond: a word of the text or of a title, not a name
+  "Summary" (2) → Q20783960 Summary: a word of the text or of a title, not a name
+  "Taylor" (2) → Q26876 Taylor Swift: the publisher Taylor & Francis, in the references
+  "Timothy J" (2) → Q80 Tim Berners-Lee: a part of Timothy J. Foxon of the references, not a name of its own
+  "TM" (2) → Q874 Turkmenistan: transition management, in the list of abbreviations: not Turkmenistan (no Master Index entry)
+  "Wilson" (2) → Q211029 Edward O. Wilson: Charlie Wilson of the references (Wilson and Grübler [71]; [12]): no item read is plainly his
+
+Unresolved: 40
+  "Energy Policy" (24): no candidate fits: Q535437 energy policy of the European Union (undated and little known (19 sitelinks): a namesake); Q129659 energy policy of China (undated and little known (11 sitelinks): a namesake); Q469004 energy in Switzerland (undated and little known (9 sitelinks): a namesake)
+        c02-p01: …bate on energy transitions (Research Policy, [Energy Policy], Energy Research & Social Science, and Globa…
+  "Environ" (10): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p11: … the politics of sustainability transitions, [Environ]. Innov. Soc. Trans. 1 (1) (2011) 70–75, http…
+  "STS" (10): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p01: …l with its roots in sociology of technology, [STS], and evolutionary economics; and political w…
+  "Innov" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p11: …tics of sustainability transitions, Environ. [Innov]. Soc. Trans. 1 (1) (2011) 70–75, http://dx.d…
+  "Jessica Jewell" (5): no candidate fits: Q57196105 Jessica Jewell (undated and little known (0 sitelinks): a namesake)
+        c07-p82: [82] [Jessica Jewell], Vadim Vinichenko, David McCollum, Nico Baue…
+  "SNM" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p05: …essment Model; MLP, multi-level perspective; [SNM], strategic niche management; STS, science, t…
+  "Advocacy Coalition Framework" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p05: Abbreviations: ACF, [Advocacy Coalition Framework]; CCS, carbon capture and storage; IAM, Integ…
+  "Anal" (3): no candidate fits: Q112603127 Analu Custodio (undated and little known (0 sitelinks): a namesake)
+        c07-p57: … institutions, interests and ideas, Technol. [Anal]. Strategic Manage. 22 (6) (2010) 649–652, ht…
+  "Bergek" (3): no candidate fits: Q35335946 Bergekkerdalen (undated and little known (1 sitelinks): a namesake); Q35335960 Bergekvæven (undated and little known (1 sitelinks): a namesake); Q35335973 Bergekvæven (undated and little known (1 sitelinks): a namesake)
+        c02-p05: …em (TIS) further elaborated by Jacobsson and [Bergek] [49] and Bergek et al. [50] has become influ…
+  "Energy Econ" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p75: … energy-GDP elasticity: a sectoral approach, [Energy Econ]. (2016) 199–210, http://dx.doi.org/10.1016/j…
+  "Foxon" (3): no candidate fits: Q98110083 Foxon (undated and little known (0 sitelinks): a namesake); Q22503943 Foxon's Light (undated and little known (1 sitelinks): a namesake); Q133568041 Foxon's Hole (undated and little known (0 sitelinks): a namesake)
+        c03-v10: …c, Technological and Institutional [spheres] [Foxon] [29]                                   Susta…
+  "Japanese" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-n27: …r [154,155] to indicate that in 2009, 65% of [Japanese] considered global warming as a very serious …
+  "Johannes Urpelainen" (3): Wikidata has no item of that name
+        c07-p108: [108] Michaël Aklin, [Johannes Urpelainen], Political competition, path dependence, and…
+  "Jonsson" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p05: … the 1990s. A seminal paper by Jacobsson and [Jonsson] [46] conceptualized this change as an outcom…
+  "Kuzemko" (3): no candidate fits: Q36504690 A.A. Kuzemko (undated and little known (1 sitelinks): a namesake)
+        c03-p49: …e role of learning in this process. Kern and [Kuzemko] [135] apply Hall’s theory of paradigm shifts…
+  "Moreover" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p10: …e or refute theoretical explanations [4,16]. [Moreover], since nation states have the most obvious m…
+  "S0301-4215" (3): Wikidata has no item of that name
+        c07-p46: …9) (2000) 625–640, http://dx.doi.org/10.1016/[S0301-4215](00)00041-0.
+  "Staffan Jacobsson" (3): Wikidata has no item of that name
+        c07-p46: [46] [Staffan Jacobsson], Anna Johnson, The diffusion of renewable en…
+  "Toward" (3): no candidate fits: Q7829561 Toward (undated and little known (4 sitelinks): a namesake)
+        c07-p01: [1] GEA, Global Energy Assessment, [Toward] a Sustainable Future, in: Thomas B. Johansso…
+  "Zsuzsanna Csereklyei" (3): Wikidata has no item of that name
+        c07-p75: [75] Paul J. Burke, [Zsuzsanna Csereklyei], Understanding the energy-GDP elasticity: a …
+  "Carlsson" (2): no candidate fits: Q10443140 Carlsson (undated and little known (2 sitelinks): a namesake); Q114409418 Carlsson-Skwirut C (undated and little known (0 sitelinks): a namesake)
+        c07-p48: [48] B. [Carlsson], R. Stankiewicz, On the nature, function and…
+  "Climate Policy" (2): no candidate fits: Q131845558 Q131845558 (undated and little known (0 sitelinks): a namesake)
+        c07-p127: …wable energy hits different economic logics, [Climate Policy] 16 (5) (2016) 642–657, http://dx.doi.org/10.…
+  "December" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p120: … the energy sector, Environ. Sci. Policy 54 ([December]) (2015) 52–63, http://dx.doi.org/10.1016/j.e…
+  "Energy Transitions" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p14: [14] Vaclav Smil, [Energy Transitions]: History, Requirements, Prospects, Santa Bar…
+  "Finally" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p08: …l practices of utilities and grid operators. [Finally], the construction, operation and decommissio…
+  "Global Energy Assessment" (2): Wikidata has no item of that name
+        c03-n21: …xample, the IEA’s World Energy Outlooks, the [Global Energy Assessment] [1] and the UN Secretary General’s Sustainab…
+  "Integrated Assessment Model" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p05: …ework; CCS, carbon capture and storage; IAM, [Integrated Assessment Model]; MLP, multi-level perspective; SNM, strategi…
+  "Lars Coenen" (2): no candidate fits: Q59075783 Lars Coenen (undated and little known (0 sitelinks): a namesake)
+        c07-p02: [2] [Lars Coenen], Paul Benneworth, Bernhard Truffer, Toward a…
+  "Multi-Level Perspective" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p54: …es; IAM = Integrated Assessment Model; MLP = [Multi-Level Perspective]; ACF = Advocacy Coalition Framework.
+  "Nico Bauer" (2): no candidate fits: Q57196106 Nico Bauer (undated and little known (0 sitelinks): a namesake); Q95776954 Nico Bauer (undated and little known (0 sitelinks): a namesake)
+        c07-p82: …ca Jewell, Vadim Vinichenko, David McCollum, [Nico Bauer], Keywan Riahi, Tino Aboumahboub, Oliver Fric…
+  "Nohrstedt" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-n60: [16] [Nohrstedt] [147] used ACF to explain Swedish nuclear en…
+  "Notes" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p14: [Notes]: * domains of knowledge in non-shaded cells …
+  "PewResearchCenter Global Attitudes" (2): Wikidata has no item of that name
+        c07-p154: … Less Concern in the U.S., China and Russia, [PewResearchCenter Global Attitudes] and Trends, 2009 December 2 http://www.pewgl…
+  "Research Policy" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p01: …ls hosting the debate on energy transitions ([Research Policy], Energy Policy, Energy Research & Social Sci…
+  "Sustainable Future" (2): no candidate fits: Q133812270 Sustainable Futures Collaborative (undated and little known (0 sitelinks): a namesake)
+        c07-p01: [1] GEA, Global Energy Assessment, Toward a [Sustainable Future], in: Thomas B. Johansson, N. Nakicenovic, A.…
+  "Technology Studies" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-n06: …luenced by Latour’s and Callon’s Science and [Technology Studies] ([51,52]) abbreviated as STS as well.
+  "Thesis" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p86: … in Sociological Theory, Columbia University [Thesis], New York, 1906 Thesis & .
+  "Tino Aboumahboub" (2): no candidate fits: Q114454113 Tino Aboumahboub (undated and little known (0 sitelinks): a namesake)
+        c07-p80: …riegler, Keywan Riahi, Detlef P. van Vuuren, [Tino Aboumahboub], Alex Bowen, Katherine Calvin, et al., Post-…
+  "Urpelainen" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-n43: …of public support to clean energy by Aklin & [Urpelainen] [108]. For a general overview and criticism …
+  "Vadim Vinichenko" (2): no candidate fits: Q114454112 Vadim Vinichenko (undated and little known (0 sitelinks): a namesake)
+        c07-p82: [82] Jessica Jewell, [Vadim Vinichenko], David McCollum, Nico Bauer, Keywan Riahi, T…

@@ -443,8 +443,9 @@ test('shelf: a paper under an open licence has every field of its licence and at
     for (const k of ['name', 'version', 'url', 'statement', 'page', 'read']) assert.ok(l[k], at(`licence.${k}`));
     assert.match(l.name, /^CC BY \d\.\d$/, at('CC BY of a version'));
     assert.equal(l.url, `https://creativecommons.org/licenses/by/${l.version}/`, at('the licence’s address'));
-    // (Elsevier's statement names the licence as "the CC BY license", with its address: licenceReasons takes both forms)
-    assert.match(l.statement, /Creative Commons Attribution|\bCC BY license \(http:\/\/creativecommons\.org\/licenses\/by\/\d\.\d\/\)/, at('the statement as read'));
+    // (Elsevier's statement names the licence as "the CC BY license", with its address: licenceReasons takes both forms;
+    // the address as the PDF prints it, "licenses/BY/4.0/" in Cherp et al.'s of 2017)
+    assert.match(l.statement, /Creative Commons Attribution|\bCC BY license \(http:\/\/creativecommons\.org\/licenses\/(?:by|BY)\/\d\.\d\/\)/, at('the statement as read'));
     assert.doesNotMatch(l.statement, /NonCommercial|NoDerivatives|ShareAlike|BY-NC|BY-ND|BY-SA/i, at('no NC, ND or SA term'));
     for (const k of ['authors', 'title', 'journal', 'citation', 'year', 'doi', 'copyright', 'licence', 'changes']) assert.ok(a[k] != null && a[k] !== '' && !(Array.isArray(a[k]) && !a[k].length), at(`attribution.${k}`));
     assert.deepEqual(a.authors, [e.author.name, ...(e.editors || []).filter(x => /^co-author/.test(x.role)).map(x => x.name)], at('the authors, as the byline gives them'));
@@ -713,6 +714,10 @@ const STATED = {
   'theory-of-migration': { n: range(0, 23), notes: 6, verse: 2, words: [18400, 18650] },
   // Paluck, Green and Green (Cambridge Core's HTML, the tables and the references from its PDF): the abstract (0), seven sections, the acknowledgements, the supplementary material's line and the references last; Tables 1 to 3 as set lines, its two formulas each a paragraph.
   'contact-hypothesis-re-evaluated': { n: range(0, 10), notes: 11, verse: 3, words: [11150, 11400] },
+  // Cherp, Vinichenko, Jewell, Brutschin and Sovacool (the published PDF, IIASA PURE's copy): the abstract (0), five sections, the acknowledgements and the references last; 25 footnotes; Tables 1, 2, 4 and 5 as set lines (Table 3, a picture, by its caption and notes).
+  'national-energy-transitions': { n: range(0, 7), notes: 25, verse: 4, words: [15900, 16150] },
+  // Edler, Blind, Kroll and Schubert (the published PDF, the Leibniz University Hannover's copy): the abstract and the title's note (0), five sections, the CRediT statement, the declaration, the data statement and the references last; 9 footnotes; Tables 1 and 2 (2 verse); 14,036 words
+  'technology-sovereignty': { n: range(0, 9), notes: 9, verse: 2, words: [13900, 14150] },
 };
 
 test('built: the-prince.json follows the data contract', () => {
@@ -896,7 +901,8 @@ test('form: a book file stores each entity once and a term as its place and key;
   // Psychology of Revolution), and its second batch's two (Grant's Passing of the Great Race, Stoddard's Rising Tide of Color);
   // and the papers of 19 December 2026 (step 8e, the papers known only through OpenAlex): Bustikova and Guasti; Bieber;
   // and the second batch's: Vakulchuk, Overland and Scholten; de Haas; Paluck, Green and Green.
-  assert.equal(files.length, 52);
+  // and the third batch's of 20 December 2026: Cherp, Vinichenko, Jewell, Brutschin and Sovacool; Edler, Blind, Kroll and Schubert.
+  assert.equal(files.length, 54);
   for (const f of files) {
     const text = readFileSync(join(BOOKS, f), 'utf8'), raw = JSON.parse(text);
     assert.ok(isCompact(raw), `${f}: the stored form`);

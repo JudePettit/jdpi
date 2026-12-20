@@ -1,0 +1,243 @@
+Technology sovereignty as an emerging frame for innovation policy. Defining rationales, ends and means: the cast — 154 names the lake does not know, seen at least twice (Wikidata: 0 requests, 1481 answers from the cache)
+  resolved 47 into 47 records: 47 auto (fed to the lake), 0 review (fed once a human flips them); 32 unresolved; 75 skipped by the overrides
+  threshold 0.75; 119 overrides; era 1960–2022, names bound to 2023 (2023 for a name only a note uses)
+
+Auto: fed to the lake: 47
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.83  Q46        place                    Europe (17)                                     Europe — terrestrial continent located in north-western Eurasia
+  0.60  Q58289745  person       1967–       Edler (15)                                      Jakob Edler — researcher, ORCID id # 0000-0003-0938-1244
+  0.56  Q104135    person       1965–       Blind (10)                                      Knut Blind — German economist
+  0.67  Q1660866   person       1967–       Schieferdecker (8)                              Ina Schieferdecker — German university teacher
+  0.54  Q1392937   person       1938–       Dicken (7)                                      Peter Dicken — British geographer
+  0.56  Q2765285   person       1961–       Schot (7)                                       Johan Schot — Dutch historian
+  0.52  Q19664823  person       1960–       Thornton (7)                                    Patricia H. Thornton — American organizational theorist
+  0.65  Q58043271  person       1961–       Truffer (7)                                     Bernhard Truffer — researcher, ORCID id # 0000-0002-8635-0911
+  0.70  Q220008    person       1938–       Giddens (6)                                     Anthony Giddens — British sociologist (born 1938)
+  0.49  Q112518995 person       1955–       Ocasio (6)                                      William Ocasio — scientist
+  0.71  Q15127513  person       1968–       Mazzucato (5)                                   Mariana Mazzucato — Italian-American economist, professor (University College London)
+  0.65  Q15429325  person       1947–       Edquist (4)                                     Charles Edquist — Swedish researcher in Innovation
+  0.52  Q82922264  person       1971–       Hekkert (4)                                     Marko Hekkert — researcher
+  0.54  Q1353587   person       1942–       Krasner (4)                                     Stephen D. Krasner — American political scientist and diplomat
+  0.83  Q90        place        300 BC–     Paris (4)                                       Paris — capital and most populous city in France
+  0.69  Q2557199   person       1958–       Archibugi (3)                                   Daniele Archibugi — Italian economic and political theorist
+  0.49  Q6148890   person       1951–       Fagerberg (3)                                   Jan Fagerberg — Norwegian economist
+  0.52  Q113150408 person                   Hearson (3)                                     Martin Hearson — doctoral candidate at the London School of Economics and Political Science
+  0.87  Q1040      place        1715–       Karlsruhe (3)                                   Karlsruhe — city in Baden-Württemberg, Germany
+  0.55  Q74360     person       1944–       Kratochwil (3)                                  Friedrich Kratochwil — German academic
+  0.49  Q64148042  person       1954–       Kuhlmann (3)                                    Stefan Kuhlmann — German political scientist
+  0.37  Q99614641  person                   Markard (3)                                     Jochen Markard — researcher
+  0.52  Q104491751 person                   Wanzenböck (3)                                  Iris Wanzenböck — researcher
+  0.42  Q6109750   person       1957–       Wilde (3)                                       Jaap de Wilde — Dutch International Relations professor
+  0.49  Q15430462  person       1962–       Acharya (2)                                     Amitav Acharya — American academic of Indian descent
+  0.49  Q4804355   person       1955–       Amin (2)                                        Ash Amin — British geographer and academic
+  0.50  Q30068239  person       1977–       Battilana (2)                                   Julie Battilana — Social Scientist
+  0.60  Q56599777  person       1973–       Bergek (2)                                      Anna Bergek — Swedish professor
+  0.70  Q239       place                    Brussels (2)                                    Brussels — municipality in the Brussels-Capital Region and capital of Belgium
+  0.35  Q123370673 person                   Coe (2)                                         Neil M. Coe — economic geographer
+  0.46  Q5717580   person       1973–       Erixon (2)                                      Fredrik Erixon — Swedish economist
+  0.45  Q30071782  person       1972–       Frenken (2)                                     Koen Frenken — Dutch economist and researcher
+  0.43  Q57414035  person       1971–       Geels (2)                                       Frank Geels — Dutch sustainability researcher
+  0.60  Q29054645  person       1948–       Gereffi (2)                                     Gary Gereffi — American economic sociologist, policy activist, author, and academic.
+  0.46  Q7488082   person       1950–       Greenstein (2)                                  Shane Greenstein — American economist
+  0.51  Q1101957   person       1953–       Hamilton (2)                                    Clive Hamilton — Australian public intellectual
+  0.49  Q834014    person       1918–1998   Hinsley (2)                                     Harry Hinsley — British historian and cryptanalyst (1918–1998)
+  0.78  Q84        place        47–         London (2)                                      London — capital and largest city of England and the United Kingdom
+  0.49  Q930539    person       1930–2025   Nelson (2)                                      Richard R. Nelson — American professor of economics (1930–2025)
+  0.38  Q122875214 person                   Ohlberg (2)                                     Mareike Ohlberg — German sinologist
+  0.65  Q725049    person       1943–       Ohmae (2)                                       Kenichi Ohmae — Japanese business theorist (1943-)
+  0.54  Q272146    person       1947–       Porter (2)                                      Michael Porter — American engineer and economist
+  0.54  Q509262    person       1955–       Romer (2)                                       Paul M. Romer — American economist (born 1955)
+  0.66  Q431565    person       1924–2006   Servan-Schreiber (2)                            Jean-Jacques Servan-Schreiber — French journalist and politician (1924-2006)
+  0.61  Q96623292  person       1948–       Skogstad (2)                                    Grace Skogstad — political scientist
+  0.57  Q2477331   person       1950–       Soete (2)                                       Luc Soete — Belgian economist
+  0.71  Q18430     person       1943–       Stiglitz (2)                                    Joseph Stiglitz — American economist, professor, and recipient of the Nobel Memorial Prize in Econ
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 42, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Edler": 'Q58289745', // Jakob Edler (in the shelf)
+  "Blind": 'Q104135', // Knut Blind (in the shelf)
+  "Schieferdecker": 'Q1660866', // Ina Schieferdecker (in the shelf)
+  "Dicken": 'Q1392937', // Peter Dicken (in the shelf)
+  "Schot": 'Q2765285', // Johan Schot (in the shelf)
+  "Thornton": 'Q19664823', // Patricia H. Thornton (in the shelf)
+  "Truffer": 'Q58043271', // Bernhard Truffer (in the shelf)
+  "Giddens": 'Q220008', // Anthony Giddens (in the shelf)
+  "Ocasio": 'Q112518995', // William Ocasio (in the shelf)
+  "Mazzucato": 'Q15127513', // Mariana Mazzucato (in the shelf)
+  "Edquist": 'Q15429325', // Charles Edquist (in the shelf)
+  "Hekkert": 'Q82922264', // Marko Hekkert (in the shelf)
+  "Krasner": 'Q1353587', // Stephen D. Krasner (in the shelf)
+  "Archibugi": 'Q2557199', // Daniele Archibugi (in the shelf)
+  "Fagerberg": 'Q6148890', // Jan Fagerberg (in the shelf)
+  "Hearson": 'Q113150408', // Martin Hearson (in the shelf)
+  "Kratochwil": 'Q74360', // Friedrich Kratochwil (in the shelf)
+  "Kuhlmann": 'Q64148042', // Stefan Kuhlmann (in the shelf)
+  "Markard": 'Q99614641', // Jochen Markard (in the shelf)
+  "Wanzenböck": 'Q104491751', // Iris Wanzenböck (in the shelf)
+  "Wilde": 'Q6109750', // Jaap de Wilde (in the shelf)
+  "Acharya": 'Q15430462', // Amitav Acharya (in the shelf)
+  "Amin": 'Q4804355', // Ash Amin (in the shelf)
+  "Battilana": 'Q30068239', // Julie Battilana (in the shelf)
+  "Bergek": 'Q56599777', // Anna Bergek (in the shelf)
+  "Coe": 'Q123370673', // Neil M. Coe (in the shelf)
+  "Erixon": 'Q5717580', // Fredrik Erixon (in the shelf)
+  "Frenken": 'Q30071782', // Koen Frenken (in the shelf)
+  "Geels": 'Q57414035', // Frank Geels (in the shelf)
+  "Gereffi": 'Q29054645', // Gary Gereffi (in the shelf)
+  "Greenstein": 'Q7488082', // Shane Greenstein (in the shelf)
+  "Hamilton": 'Q1101957', // Clive Hamilton (in the shelf)
+  "Hinsley": 'Q834014', // Harry Hinsley (in the shelf)
+  "Nelson": 'Q930539', // Richard R. Nelson (in the shelf)
+  "Ohlberg": 'Q122875214', // Mareike Ohlberg (in the shelf)
+  "Ohmae": 'Q725049', // Kenichi Ohmae (in the shelf)
+  "Porter": 'Q272146', // Michael Porter (in the shelf)
+  "Romer": 'Q509262', // Paul M. Romer (in the shelf)
+  "Servan-Schreiber": 'Q431565', // Jean-Jacques Servan-Schreiber (in the shelf)
+  "Skogstad": 'Q96623292', // Grace Skogstad (in the shelf)
+  "Soete": 'Q2477331', // Luc Soete (in the shelf)
+  "Stiglitz": 'Q18430', // Joseph Stiglitz (in the shelf)
+
+Skipped by the overrides: 75
+  "STI" (9) → Q483203 Sting: science, technology and innovation (“STI policies”): not the musician
+  "Binz" (8) → Q523490 Binz: Christian Binz (three items of his name, none tied to him) of the references: no item read is plainly theirs (20 December 2026)
+  "Econ" (8) → Q997885 Econ Verlag: an abbreviation of a journal’s title or a word of the references (Res. Policy, Technol. Forecast. Soc. Chang., Eds.), not a name
+  "Int" (8) → Q37312 IMDb: an abbreviation of a journal’s title or a word of the references (Res. Policy, Technol. Forecast. Soc. Chang., Eds.), not a name
+  "March" (8) → Q2569076 March: Christoph March of the references: no item read is plainly theirs (20 December 2026)
+  "Against" (7) → Q4691072 Against the Day: a word of the text or of a title, not a name
+  "Soc" (7) → Q881 Vietnam: an abbreviation of a journal’s title or a word of the references (Res. Policy, Technol. Forecast. Soc. Chang., Eds.), not a name
+  "Rev" (6) → Q50821956 Remco Evenepoel: an abbreviation of a journal’s title or a word of the references (Res. Policy, Technol. Forecast. Soc. Chang., Eds.), not a name
+  "European" (5) → Q42262 European Space Agency: an adjective (“European Commission”, “European Union”): not the space agency
+  "Frietsch" (5) → Q1745100 Klaus Frietsch: Rainer Frietsch (two items of his name, without description) of the references: no item read is plainly theirs (20 December 2026)
+  "Kroll" (5) → Q12061052 Leon Kroll: Henning Kroll, the third author (Kroll and Frietsch, 2022): the two items of his name have no description and nothing ties them to the byline (20 December 2026)
+  "Technol" (5) → Q189021 TED: an abbreviation of a journal’s title or a word of the references (Res. Policy, Technol. Forecast. Soc. Chang., Eds.), not a name
+  "Although" (4) → Q3684076 Although of Course You End Up Becoming Yourself: a word of the text or of a title, not a name
+  "Mckinney" (4) → Q51697 McKinney: Joseph McKinney of the references: no item read is plainly theirs (20 December 2026)
+  "Accordingly" (3) → Q126120997 Accordingly: a word of the text or of a title, not a name
+  "Aff" (3) → Q889 Afghanistan: an abbreviation of a journal’s title or a word of the references (Res. Policy, Technol. Forecast. Soc. Chang., Eds.), not a name
+  "Brink" (3) → Q2925592 Brinke Stevens: Tobias ten Brink of the references: no item read is plainly theirs (20 December 2026)
+  "COVID-19" (3) → Q86694873 COVID-19 pandemic in Africa: the disease’s name in “COVID-19 crisis”, “COVID-19 pandemic” and “COVID-19 vaccines”: not the pandemic in Africa; the pandemic is the lake’s by its whole name
+  "Dinges" (3) → Q481615 Benedek Abádi: Michael Dinges of the references: no item read is plainly theirs (20 December 2026)
+  "Ed" (3) → Q23436 Edinburgh: an abbreviation of a journal’s title or a word of the references (Res. Policy, Technol. Forecast. Soc. Chang., Eds.), not a name
+  "Forecast" (3) → Q20473913 Forecast: an abbreviation of a journal’s title or a word of the references (Res. Policy, Technol. Forecast. Soc. Chang., Eds.), not a name
+  "Fourth" (3) → Q49100 Yom Kippur War: a word of the text or of a title, not a name
+  "Graaff" (3) → Q1004667 Graaff-Reinet: Nana de Graaff (an item of her name without description) of the references: no item read is plainly theirs (20 December 2026)
+  "Identifying" (3) → Q137999139 Identifying Core Competencies for Students of a Vocational Education and Training (VET) Programme in Electrical and Mechanical Engineering in Hong Kong: a word of the text or of a title, not a name
+  "International R" (3) → Q684885 World Rowing: a part of “International R&D alliances” (Table 2), not a name
+  "Mariella" (3) → Q68014 Mariella Ahrens: an author named Mariella of the references: no item read is plainly theirs (20 December 2026)
+  "Nicolas" (3) → Q42869 Nicolas Cage: Françoise Nicolas of the references: no item read is plainly theirs (20 December 2026)
+  "Polit" (3) → Q392897 Polytechnic University of Turin: an abbreviation of a journal’s title or a word of the references (Res. Policy, Technol. Forecast. Soc. Chang., Eds.), not a name
+  "Prichard" (3) → Q79609 Prichard: Wilson Prichard of the references: no item read is plainly theirs (20 December 2026)
+  "Read" (3) → Q161491 Reading: Robert Read of the references: no item read is plainly theirs (20 December 2026)
+  "Sci" (3) → Q859363 Paris Institute of Political Studies: an abbreviation of a journal’s title or a word of the references (Res. Policy, Technol. Forecast. Soc. Chang., Eds.), not a name
+  "Trans" (3) → Q1100103 Trans: an abbreviation of a journal’s title or a word of the references (Res. Policy, Technol. Forecast. Soc. Chang., Eds.), not a name
+  "Werner" (3) → Q40904 Werner Heisenberg: Wouter G. Werner (an item of his name without description) of the references: no item read is plainly theirs (20 December 2026)
+  "Wu" (3) → Q42622 Suzhou: an author named Wu of the references: no item read is plainly theirs (20 December 2026)
+  "Ahn" (2) → Q19603912 Hwasa: an author named Ahn of the references: no item read is plainly theirs (20 December 2026)
+  "Am" (2) → Q399 Armenia: an abbreviation of a journal’s title or a word of the references (Res. Policy, Technol. Forecast. Soc. Chang., Eds.), not a name
+  "Arnold" (2) → Q2685 Arnold Schwarzenegger: Erik Arnold of the references: no item read is plainly theirs (20 December 2026)
+  "Bauer" (2) → Q703634 Bauer: Matthias Bauer of the references: no item read is plainly theirs (20 December 2026)
+  "Beise" (2) → Q6441301 Kubota Beisen: Marian Beise of the references: no item read is plainly theirs (20 December 2026)
+  "Böhm" (2) → Q16506 České Budějovice: an author named Böhm of the references: no item read is plainly theirs (20 December 2026)
+  "Boon" (2) → Q893055 Boone: Wouter Boon (an item of his name without description) of the references: no item read is plainly theirs (20 December 2026)
+  "Brewster" (2) → Q168468 David Brewster: Rachel Brewster of the references: no item read is plainly theirs (20 December 2026)
+  "Brezis" (2) → Q109571919 Brésis: Elise S. Brezis of the references: no item read is plainly theirs (20 December 2026)
+  "Coenen" (2) → Q6076611 Isaac Koene: Lars Coenen of the references: no item read is plainly theirs (20 December 2026)
+  "Combs" (2) → Q324389 Comps: James G. Combs of the references: no item read is plainly theirs (20 December 2026)
+  "Contzen" (2) → Q19847380 Mirijam Contzen: Jean-Pierre Contzen of the references: no item read is plainly theirs (20 December 2026)
+  "Crook" (2) → Q108418 Cook County: T. Russell Crook of the references: no item read is plainly theirs (20 December 2026)
+  "Duff" (2) → Q363154 Dub: an author named Duff of the references: no item read is plainly theirs (20 December 2026)
+  "Eds" (2) → Q12897 Pelé: an abbreviation of a journal’s title or a word of the references (Res. Policy, Technol. Forecast. Soc. Chang., Eds.), not a name
+  "FDI" (2) → Q25905940 Frente por los Derechos Igualitarios: foreign direct investment, an idea (“FDI restrictions”): not the Argentine union
+  "Geogr" (2) → Q82794 region: an abbreviation of a journal’s title or a word of the references (Res. Policy, Technol. Forecast. Soc. Chang., Eds.), not a name
+  "Grant" (2) → Q766166 Duncan Grant: an author named Grant of the references: no item read is plainly theirs (20 December 2026)
+  "Griffioen" (2) → Q275861 Annemieke Kiesel: an author named Griffioen of the references: no item read is plainly theirs (20 December 2026)
+  "Gruber" (2) → Q45112 Johann Grueber: Harald Gruber of the references: no item read is plainly theirs (20 December 2026)
+  "Huotari" (2) → Q534011 Satu Huotari: Mikko Huotari of the references: no item read is plainly theirs (20 December 2026)
+  "Ind" (2) → Q668 India: an abbreviation of a journal’s title or a word of the references (Res. Policy, Technol. Forecast. Soc. Chang., Eds.), not a name
+  "James" (2) → Q43999 Saint James the Elder: Alan James of the references: no item read is plainly theirs (20 December 2026)
+  "Janssen" (2) → Q636113 Cornelis Janssens van Ceulen: Matthijs J. Janssen of the references: no item read is plainly theirs (20 December 2026)
+  "Joshi" (2) → Q21517153 Amar Chaud Joshi: an author named Joshi of the references: no item read is plainly theirs (20 December 2026)
+  "Jowett" (2) → Q5292857 Don Jowett: an author named Jowett of the references: no item read is plainly theirs (20 December 2026)
+  "Justifying" (2) → Q97627836 Justifying Genocide: Germany and the Armenians from Bismarck to Hitler: a word of the text or of a title, not a name
+  "Levy" (2) → Q215512 Levi: David L. Levy of the references: no item read is plainly theirs (20 December 2026)
+  "Nevertheless" (2) → Q130281508 Tesseracts Twenty-One: a word of the text or of a title, not a name
+  "Open Source" (2) → Q845918 Open Source Initiative: open-source software, an idea (“Open Source software”, Blind et al., 2019, 2021): not the Open Source Initiative
+  "Persson" (2) → Q455629 Miah Persson: Olle Persson of the references: no item read is plainly theirs (20 December 2026)
+  "Porges" (2) → Q2301398 Spin: Amelia Porges of the references: no item read is plainly theirs (20 December 2026)
+  "Res" (2) → Q35831 sleep: an abbreviation of a journal’s title or a word of the references (Res. Policy, Technol. Forecast. Soc. Chang., Eds.), not a name
+  "Rodrigues" (2) → Q208668 Rodrigues: an author named Rodrigues of the references: no item read is plainly theirs (20 December 2026)
+  "Rothwell" (2) → Q947197 Rothwell: an author named Rothwell of the references: no item read is plainly theirs (20 December 2026)
+  "Schubert" (2) → Q7312 Franz Schubert: Torben Schubert, the fourth author (Janger, Schubert et al.): not the composer; the two items of his name have no description and nothing ties them to the byline (20 December 2026)
+  "Van" (2) → Q686 Vanuatu: a part of Van den Abeele, an author of the references, not a name of its own
+  "Weber" (2) → Q9387 Max Weber: K. Matthias Weber of the references: no item read is plainly theirs (20 December 2026)
+  "Weinhardt" (2) → Q1464206 Ferenc Weinhardt: Clara Weinhardt (an item of her name without description) of the references: no item read is plainly theirs (20 December 2026)
+  "Wesseling" (2) → Q14956 Wesseling: Joeri H. Wesseling of the references: no item read is plainly theirs (20 December 2026)
+  "Williams" (2) → Q49166 Williams College: Gareth Williams of the references: no item read is plainly theirs (20 December 2026)
+
+Unresolved: 32
+  "Avoiding" (5): no candidate fits: Q139722801 Avoiding Politics (undated and little known (0 sitelinks): a namesake)
+        c04-v17: … (competencies, research and infrastructure) [Avoiding] private underinvestment in knowledge and ins…
+  "Barton" (5): no candidate fits: Q2131528 Barton (undated and little known (18 sitelinks): a namesake); Q2253894 Barton (undated and little known (12 sitelinks): a namesake); Q785688 Barton (undated and little known (12 sitelinks): a namesake)
+        c02-p12: …mic competition (Porter, 1990; Porges, 1995; [Barton] et al., 2006).
+  "Environ" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p03: …in, A., 2002. Spatialities of globalisation. [Environ]. Plan. A: Econ. Space 34 (3), 385–399.
+  "Fünfschilling" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p06: …pe and direct global sociotechnical systems ([Fünfschilling] and Binz, 2017) - with the ultimate aim of a…
+  "Instead" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p03: …xisting framework of international exchange. [Instead], there is a growing trend to question, chall…
+  "Steinmueller" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p06: … and the transformation rationale (Schot and [Steinmueller], 2018). More specifically, we argue that the…
+  "Table" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p02: … summarise the main arguments in two tables. [Table] 1 below depicts the rationales, Table 2 at t…
+  "Aussilloux" (3): no candidate fits: Q139894795 AUSSILLOUX Marilou (undated and little known (0 sitelinks): a namesake)
+        c01-p01: …(BMBF, 2021; March and Schieferdecker, 2021; [Aussilloux] et al., 2020). Most often, the concept has b…
+  "Heiberg" (3): no candidate fits: Q35200270 Heiberg (undated and little known (1 sitelinks): a namesake)
+        c02-p08: …p at a global level (Binz and Truffer, 2017; [Heiberg] and Truffer, 2022). It combines the safeguar…
+  "Innov" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p10: …ructures and interaction dynamicIn. Environ. [Innov].Soc. Trans. 16, 51–64.
+  "Perdikis" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p15: … power dimension is still involved (Read and [Perdikis], 2005; Mckinney, 2009).
+  "Abeele" (2): no candidate fits: Q2480805 Abele (undated and little known (6 sitelinks): a namesake); Q2307942 Abeele Aerodrome Military Cemetery (undated and little known (3 sitelinks): a namesake)
+        c04-p30: …n the European IPCEI initiatives[7] (Van den [Abeele], 2021) or (partly) state-owned companies, su…
+  "Carlsson" (2): no candidate fits: Q10443140 Carlsson (undated and little known (2 sitelinks): a namesake); Q114409418 Carlsson-Skwirut C (undated and little known (0 sitelinks): a namesake)
+        c02-p30: …novation. The technology systems literature ([Carlsson] and Stankiewicz, 1991) has a very compatible…
+  "Compet" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p84: … 1990. The competitive advantage of nations. [Compet]. Intell. Rev. 1 (1), 14.
+  "D’Aunno" (2): Wikidata has no item of that name
+        c02-p26: …t from past collective action (Battilana and [D’Aunno], 2009). This sociological view of agency has…
+  "Economic Surveys" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p79: OECD, 2020. OECD [Economic Surveys]. Germany 2020, 2020/16. OECD Publishing, OEC…
+  "Geenens" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p06: …en highlighted in the conceptual literature ([Geenens], 2017). More precisely, technology sovereign…
+  "Innovation-oriented" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-v17: …apabilities related to critical technologies [Innovation-oriented] public procurement Exploiting the state’s ad…
+  "Janger" (2): no candidate fits: Q10773889 Jangeri (undated and little known (0 sitelinks): a namesake)
+        c02-p21: …igh-value activities in global value chains ([Janger] et al., 2017; Acharya, 2017; Wu, 2018). Cons…
+  "Journal" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p22: …cience and technology for development. ASEAN [Journal] on Science and Technology for Development 1 …
+  "Krapohl" (2): no candidate fits: Q31935603 Krapohleiland (undated and little known (1 sitelinks): a namesake); Q131908979 Krapohl-Verlag (undated and little known (0 sitelinks): a namesake)
+        c02-p23: …bility (Barton et al., 2006; Skogstad, 2015; [Krapohl] et al., 2020).
+  "Kuittinen" (2): no candidate fits: Q4245658 Kuytezha (undated and little known (8 sitelinks): a namesake)
+        c03-p19: …y policies as needed (Mazzucato, 2014, 2018; [Kuittinen] et al., 2018; European Commission, 2021). A …
+  "Likewise" (2): no candidate fits: Q104855086 Likewise (undated and little known (2 sitelinks): a namesake); Q140583179 Likewise: The High School Comic Chronicles of Ariel Schrag (undated and little known (0 sitelinks): a namesake)
+        c02-p13: …ly failed in South America and other places. [Likewise], countries that are subject to sanctions tha…
+  "Miörner" (2): Wikidata has no item of that name
+        c02-p07: …ther momentum (Fünfschilling and Binz, 2017; [Miörner] et al., 2022).
+  "Molas Gallart" (2): Wikidata has no item of that name
+        c03-p19: …etal outcomes (Schot and Steinmueller, 2018, [Molas Gallart] et al., 2020). These rather idealistic extre…
+  "Nomaler" (2): Wikidata has no item of that name
+        c02-p14: …rangements are free and fair (Persson, 2010; [Nomaler] et al., 2013; Guerrero-Bote et al., 2013; Ro…
+  "PariAvailable" (2): Wikidata has no item of that name
+        c09-p05: …020. Les politiques industrielles en France. [PariAvailable] online at. In: Évolutions et comparaisons in…
+  "Pro-active" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-v17: …o support competitiveness and transformation [Pro-active] and mobilising policies (capacity enhancing)…
+  "Regulation of International Trade" (2): Wikidata has no item of that name
+        c09-p70: Mckinney, J., 2009. The WTO and the [Regulation of International Trade]: Recent Trade Disputes Between the European …
+  "Relat" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p61: Kratochwil, F., 2006. On legitimacy. Int. [Relat]. 20 (3), 302–308.
+  "Stankiewicz" (2): no candidate fits: Q9343657 Stankievičy (undated and little known (2 sitelinks): a namesake); Q16677871 Stankiewicze (undated and little known (1 sitelinks): a namesake); Q63531996 House of Stankiewicz (Mogiła) (undated and little known (0 sitelinks): a namesake)
+        c02-p30: … technology systems literature (Carlsson and [Stankiewicz], 1991) has a very compatible focus, in parti…
+  "Von Laer" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p35: …for the United States and China by Blind and [Von Laer], 2022), reduce the implementation cost for d…

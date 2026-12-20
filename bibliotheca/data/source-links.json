@@ -1,6 +1,6 @@
 {
  "judged": "2026-11-22",
- "about": "Judged by an AI model (Claude) for ledger MI-14, from Wikidata statements read on the day judged and the chapters of the books on the shelf, then read again by a second AI review the same day and corrected where it found the evidence wanting; no person checked it. The rule and its wording are in bibliotheca/lib/sources.js. The links whose own day is 16, 17, 18 or 19 December 2026 were judged once, in the same way, from the same kinds of evidence, and were not read again by a second review.",
+ "about": "Judged by an AI model (Claude) for ledger MI-14, from Wikidata statements read on the day judged and the chapters of the books on the shelf, then read again by a second AI review the same day and corrected where it found the evidence wanting; no person checked it. The rule and its wording are in bibliotheca/lib/sources.js. The links whose own day is 16, 17, 18, 19 or 20 December 2026 were judged once, in the same way, from the same kinds of evidence, and were not read again by a second review.",
  "links": [
   {
    "work": "the-prince",
@@ -4773,6 +4773,70 @@
    "confidence": "high",
    "why": "The paper is a general theory of human migration.",
    "judged": "2026-12-19",
+   "entry": false
+  },
+  {
+   "work": "national-energy-transitions",
+   "wq": null,
+   "part": null,
+   "subject": {
+    "q": "Q795757",
+    "label": "energy transition",
+    "kind": "idea"
+   },
+   "tag": "secondary",
+   "basis": "OUTSIDE",
+   "flags": [],
+   "evidence": "The paper proposes a meta-theoretical framework for explaining national energy transitions, which treats them as the co-evolution of three systems (techno-economic, socio-technical and political), each studied from its own perspective, and illustrates it by comparing the electricity transitions of Germany and Japan. The authors write as scholars of energy transitions, not as their makers.",
+   "source": [
+    {
+     "book": "national-energy-transitions",
+     "ch": 1
+    },
+    {
+     "book": "national-energy-transitions",
+     "ch": 3
+    },
+    {
+     "book": "national-energy-transitions",
+     "ch": 4
+    }
+   ],
+   "confidence": "high",
+   "why": "The paper is a framework for explaining national energy transitions.",
+   "judged": "2026-12-20",
+   "entry": false
+  },
+  {
+   "work": "technology-sovereignty",
+   "wq": null,
+   "part": null,
+   "subject": {
+    "q": "Q17630369",
+    "label": "technological sovereignty",
+    "kind": "idea"
+   },
+   "tag": "secondary",
+   "basis": "OUTSIDE",
+   "flags": [],
+   "evidence": "The paper proposes a concept of technology sovereignty for innovation policy: a state’s agency to provide the technologies it deems critical, or to source them without one-sided dependence, as a means to the ends of competitiveness and transformation rather than an end in itself. It sets out the rationales that justify it and the policies that could secure it. The authors write as scholars of innovation policy, not as its makers.",
+   "source": [
+    {
+     "book": "technology-sovereignty",
+     "ch": 0
+    },
+    {
+     "book": "technology-sovereignty",
+     "ch": 2
+    },
+    {
+     "book": "technology-sovereignty",
+     "ch": 3
+    }
+   ],
+   "confidence": "high",
+   "why": "The paper defines technology sovereignty and its place in innovation policy.",
+   "judged": "2026-12-20",
    "entry": false
   }
  ],

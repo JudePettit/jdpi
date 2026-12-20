@@ -1,0 +1,614 @@
+{
+ "format": "vm-daily-synopsis-input/1",
+ "day": "2026-12-20",
+ "id": "2026-12-20-d6ff6ee3f21d",
+ "generated": "2026-12-20T14:39:37.660Z",
+ "window": {
+  "from": "2026-12-19T11:58:19.573Z",
+  "to": "2026-12-20T11:58:19.573Z"
+ },
+ "storeGenerated": "2026-12-20T11:58:19.573Z",
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 8,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 2,
+    "right": 2,
+    "far_right": 3
+   },
+   "written5": true,
+   "lead": "s1-4",
+   "items": [
+    {
+     "id": "s1-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Melania Trump fires back at Thomas Massie after congressman claims Epstein files hold ‘embarrassing’ info about First Lady",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/melania-trump-epstein-files-response-b3105771.html",
+     "published": "2026-12-19T19:45:26.000Z",
+     "summary": "The first lady told the Kentucky Republican to ‘have the dignity to correct the record’"
+    },
+    {
+     "id": "s1-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Melania Trump fires back at Massie over Epstein files insinuation",
+     "url": "https://thehill.com/homenews/administration/6292931-melania-trump-massie-epstein-files/",
+     "published": "2026-12-20T00:34:13.000Z",
+     "summary": "First Lady Melania Trump hit back at Rep. Thomas Massie (R-Ky.) and demanded an apology Saturday after he suggested in a podcast interview there was “embarrassing” information about her in the Department of Justice’s (DOJ) files on convicte"
+    },
+    {
+     "id": "s1-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Melania Trump demands apology from Massie over Epstein allegations",
+     "url": "https://www.upi.com/Top_News/US/2026/12/19/melania-trump-apology-thomas-massie-jeffrey-epstein/8891797728555/",
+     "published": "2026-12-20T01:12:18.000Z",
+     "summary": "First lady Melania Trump accused Rep. Thomas Massie, R-Ky., of spreading lies about her alleged connections to convicted sex offender Jeffrey Epstein."
+    },
+    {
+     "id": "s1-4",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Melania demands apology after Massie suggests 'there's something really embarrassing' to her in Epstein files",
+     "url": "https://www.foxnews.com/politics/melania-demands-apology-massie-suggests-something-really-embarrassing-epstein-files",
+     "published": "2026-12-19T19:31:13.000Z",
+     "summary": "First lady Melania Trump calls for Rep. Thomas Massie to apologize for suggesting that there is something in the Epstein files that would be \"embarrassing\" to her."
+    },
+    {
+     "id": "s1-5",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Melania Trump demands Massie apologize for saying Epstein files contain ‘embarrassing’ details about first lady",
+     "url": "https://www.washingtonexaminer.com/news/white-house/4840737/melania-trump-demand-massie-apologize-epstein-files-embarrassing/",
+     "published": "2026-12-19T20:43:30.000Z",
+     "summary": "First lady Melania Trump is demanding an apology from Rep. Thomas Massie (R-KY) after the congressman suggested that unreleased Jeffrey Epstein files could contain potentially embarrassing information about her. In a sharp statement, the fi"
+    },
+    {
+     "id": "s1-6",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "\"Quote A Single Passage\": Melania Dares Massie To Prove His Epstein Files Claim",
+     "url": "https://www.zerohedge.com/political/quote-single-passage-melania-dares-massie-prove-his-epstein-files-claim",
+     "published": "2026-12-19T22:00:00.000Z",
+     "summary": "\"Quote A Single Passage\": Melania Dares Massie To Prove His Epstein Files Claim First Lady Melania Trump accused Rep. Thomas Massie of lying on Saturday, after the outgoing Kentucky Republican told podcaster Theo Von the Epstein files likel"
+    },
+    {
+     "id": "s1-7",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "Outgoing RINO Thomas Massie Takes Cheap Shot at Melania Trump — Suggests President Is Withholding Epstein Files Because of Something “Really Embarrassing to Melania”",
+     "url": "https://www.thegatewaypundit.com/2026/12/outgoing-rino-thomas-massie-takes-cheap-shot-melania/",
+     "published": "2026-12-19T17:20:08.000Z",
+     "summary": "Apparently, taking shots at President Donald Trump is no longer enough for outgoing RINO Congressman Thomas Massie. The post Outgoing RINO Thomas Massie Takes Cheap Shot at Melania Trump — Suggests President Is Withholding Epstein Files Bec"
+    },
+    {
+     "id": "s1-8",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Melania Trump to Massie: 'Quote a Single Passage' or Apologize for 'Lies'",
+     "url": "https://www.breitbart.com/politics/2026/12/19/melania-trump-to-massie-quote-a-single-passage-or-apologize-for-lies/",
+     "published": "2026-12-19T23:07:23.000Z",
+     "summary": "First lady Melania Trump challenged Rep. Thomas Massie (R-KY) on Saturday to quote one passage from the Epstein files supporting his claim that the records hold embarrassing information about her, writing that his \"accusations and innuendo"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 4,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 2,
+    "right": 1,
+    "far_right": 0
+   },
+   "written5": true,
+   "lead": "s2-2",
+   "items": [
+    {
+     "id": "s2-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Romanian president says Russia to blame for Black Sea drone attack after three ships struck",
+     "url": "https://www.independent.co.uk/news/world/europe/russia-black-sea-drone-strikes-romania-ships-ukraine-war-b3105727.html",
+     "published": "2026-12-19T17:36:44.000Z",
+     "summary": "Romanian president Nicusor Dan said there was ‘no doubt’ that Russia was responsible for the attack"
+    },
+    {
+     "id": "s2-2",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+     "url": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea",
+     "published": "2026-12-20T10:02:02.000Z",
+     "summary": "Romanian President Nicusor Dan said Saturday that Russia was responsible for drone attacks on three commercial vessels in the Black Sea, as concerns grow that Moscow might seek escalation with Europe to undermine its support for Ukraine."
+    },
+    {
+     "id": "s2-3",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Romania says Russia is targeting ships in Black Sea drone attacks",
+     "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-19T16:48:00.000Z",
+     "summary": "Romania accuses Russia of targeting three merchant ships in Black Sea drone attacks, setting one vessel ablaze. An F-16 fighter jet also shot down a drone in Romanian airspace amid rising tensions."
+    },
+    {
+     "id": "s2-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters",
+     "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters",
+     "published": "2026-12-19T13:42:54.000Z",
+     "summary": "European Council president Antonio Costa on Saturday condemned drone attacks against three merchant ships in the Black Sea off the coast of Romania as \"reckless\" moves that \"pose a serious threat to maritime security\". Russia was “without"
+    },
+    {
+     "id": "s2-5",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Romanian fighter jet shoots down Russian drone over Black Sea",
+     "url": "https://www.dailymail.com/news/article-16382673/Romanian-shoots-Russian-drone-Black-Sea.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-19T20:59:17.000Z",
+     "summary": "Earlier today, the Romanian Defence Ministry said F-16 fighter pilots shot down the unmanned aircraft."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 4,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 2,
+    "right": 1,
+    "far_right": 0
+   },
+   "written5": true,
+   "lead": "s3-2",
+   "items": [
+    {
+     "id": "s3-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump and Marco Rubio kickstart deportations for thousands of Somali refugees: ‘Cruel and indefensible’",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-somalia-refugees-marco-rubio-deport-b3105700.html",
+     "published": "2026-12-19T15:04:35.000Z",
+     "summary": "Resettlement groups condemn State Department order that threatens 4,400 Somali refugees and their families"
+    },
+    {
+     "id": "s3-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Rubio: Somali refugees lacking permanent residency eligible for deportation",
+     "url": "https://thehill.com/homenews/administration/6292565-trump-ends-somali-protections/",
+     "published": "2026-12-19T13:05:37.000Z",
+     "summary": "Secretary of State Marco Rubio will allow federal immigration authorities to start the process of removing Somali refugees who have not become U.S. residents. The Trump administration official made the decision Friday after determining that"
+    },
+    {
+     "id": "s3-3",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "US says Somali refugees without permanent residence can be deported",
+     "url": "https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported",
+     "published": "2026-12-19T16:22:53.000Z",
+     "summary": "The US State Department said Friday that Somali refugees living in the United States who lack permanent resident status could be deported because they \"present serious adverse foreign policy consequences.\""
+    },
+    {
+     "id": "s3-4",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Rubio clears way for deportation of all Somali refugees who have not become permanent US residents",
+     "url": "https://www.washingtonexaminer.com/policy/immigration/4840706/rubio-dhs-remove-somali-refugee-not-permanent-us-resident/",
+     "published": "2026-12-19T19:04:43.000Z",
+     "summary": "Secretary of State Marco Rubio has cleared the way for the Department of Homeland Security to begin removal proceedings against thousands of Somali refugees who have not obtained U.S. citizenship. In an announcement, the State Department sp"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 4,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 3,
+    "right": 0,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s4-2",
+   "items": [
+    {
+     "id": "s4-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "US intelligence ‘claims Russia was behind deadly Serbia explosion’ as Belgrade seeks help",
+     "url": "https://www.independent.co.uk/news/world/europe/serbia-belgrade-explosion-russia-cause-b3105856.html",
+     "published": "2026-12-20T09:45:07.000Z",
+     "summary": "Serbian officials have not ruled out sabotage"
+    },
+    {
+     "id": "s4-2",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
+     "url": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports",
+     "published": "2026-12-20T05:19:35.000Z",
+     "summary": "US intelligence suspects Russian military spies were behind the December 12 explosion at the Prva Iskra plant near Belgrade, which left at least 16 people dead and over 1,800 injured, the The New York Times reported on Saturday. Serbia, a t"
+    },
+    {
+     "id": "s4-3",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Serbia seeks international help to investigate factory explosion",
+     "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo",
+     "published": "2026-12-20T02:00:53.000Z",
+     "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
+    },
+    {
+     "id": "s4-4",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "US intelligence believes Russia was behind deadly Serbia explosives factory blast: report",
+     "url": "https://www.euronews.com/2026/12/20/us-intelligence-believes-russia-was-behind-deadly-serbia-explosives-factory-blast-report",
+     "published": "2026-12-20T07:01:01.000Z",
+     "summary": "\"We believe that engaging in speculation and unscrupulous political rhetoric against the backdrop of human suffering is unacceptable,\" Russian foreign ministry spokesperson Maria Zakharova said in a briefing on Friday."
+    },
+    {
+     "id": "s4-5",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "US believes Russia was behind Serbia explosives factory blast (NYT)",
+     "url": "https://www.france24.com/en/us-believes-russia-was-behind-serbia-explosives-factory-blast-nyt",
+     "published": "2026-12-20T10:10:31.000Z",
+     "summary": "US intelligence believes Russia's military spy agency was responsible for a deadly blast at an explosives factory in Serbia, the New York Times reported on Saturday as Belgrade sought international help for an investigation."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 4,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 3,
+    "right": 0,
+    "far_right": 1
+   },
+   "written5": false,
+   "lead": "s5-1",
+   "items": [
+    {
+     "id": "s5-1",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+     "url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
+     "published": "2026-12-19T20:17:34.000Z",
+     "summary": "Thousands of anti-government protesters in Tel Aviv gathered on Saturday for their largest rally yet since new Israeli Prime Minister Gadi Eisenkot took office earlier this month, while the government warned against protest violence targeti"
+    },
+    {
+     "id": "s5-2",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Netanyahu supporters riot in Tel Aviv, leaving 43 police injured",
+     "url": "https://www.france24.com/en/middle-east/20261220-netanyahu-supporters-riot-in-tel-aviv-leaving-43-police-injured",
+     "published": "2026-12-20T09:35:40.000Z",
+     "summary": "Rioters threw rocks and fireworks at police and lit fires on a major highway in Tel Aviv on Saturday after a rally against Israel's new prime minister, Gadi Eisenkot, spiralled out of control. Outnumbered officers had to fall back and 45 pe"
+    },
+    {
+     "id": "s5-3",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+     "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o",
+     "published": "2026-12-20T00:16:54.000Z",
+     "summary": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot."
+    },
+    {
+     "id": "s5-4",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Dozens of police officers injured, 45 arrested in Tel Aviv protests",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/19/protests-police-arrested-gadi-eisenkot-netanyahu/5071797733320/",
+     "published": "2026-12-20T02:35:21.000Z",
+     "summary": "Dozens of police officers were injured and 45 people arrested after thousands took to the streets of Tel Aviv to protest the new government."
+    },
+    {
+     "id": "s5-5",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Tens of Thousands Flood Tel Aviv in Largest Protest Against Eisenkot Govt. — Netanyahu Vows to Fight ‘Everywhere’",
+     "url": "https://www.breitbart.com/politics/2026/12/19/tens-of-thousands-flood-tel-aviv-in-largest-protest-against-eisenkot-govt-netanyahu-vows-to-fight-everywhere/",
+     "published": "2026-12-20T01:16:45.000Z",
+     "summary": "Tens of thousands of Israelis packed central Tel Aviv Saturday night for the largest demonstration yet against Prime Minister Gadi Eisenkot’s government, as opposition leader Benjamin Netanyahu vowed to fight on until it falls. The post Ten"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rank": 6,
+   "outlets": 4,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 3,
+    "right": 0,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s6-1",
+   "items": [
+    {
+     "id": "s6-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Australia’s home affairs department hit by cyberattack amid wave of breaches",
+     "url": "https://www.independent.co.uk/news/world/australasia/australia-home-department-cyber-crime-hacking-b3105839.html",
+     "published": "2026-12-20T09:43:45.000Z",
+     "summary": "Home affairs department takes down online forms as a precautionary measure"
+    },
+    {
+     "id": "s6-2",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Australia's Home Affairs Department hit in latest cyberattack",
+     "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-20T07:13:00.000Z",
+     "summary": "Australia's Home Affairs department has reported a \"cyber incident\" affecting \"non-core online services.\" The country has seen a recent wave of cyberattacks that have disrupted banking and breached confidential data."
+    },
+    {
+     "id": "s6-3",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Australia's home affairs department hit by cyberattack",
+     "url": "https://www.euronews.com/2026/12/20/australias-home-affairs-department-hit-by-cyberattack",
+     "published": "2026-12-20T10:56:02.000Z",
+     "summary": "Home Affairs Minister Tony Burke issued a stark warning earlier this month about the growing potential for artificial intelligence to be exploited in cyberattacks after hackers targeted Australian supermarket chain Woolworths."
+    },
+    {
+     "id": "s6-4",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+     "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o",
+     "published": "2026-12-20T05:26:43.000Z",
+     "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rank": 7,
+   "outlets": 3,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 1,
+    "right": 1,
+    "far_right": 1
+   },
+   "written5": false,
+   "lead": "s7-1",
+   "items": [
+    {
+     "id": "s7-1",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+     "url": "https://www.france24.com/en/video/20261219-luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo",
+     "published": "2026-12-19T13:52:17.000Z",
+     "summary": "Luigi Mangione was sentenced to more than 35 years in prison Friday for stalking and killing UnitedHealthcare CEO Brian Thompson, whose shooting rattled corporate America and tapped into the public’s anger over the U.S. health insurance ind"
+    },
+    {
+     "id": "s7-2",
+     "side": "right",
+     "outlet": "New York Post",
+     "outletId": "nypost",
+     "caution": true,
+     "access": "free",
+     "headline": "FBI sat on tip identifying Luigi Mangione as Brian Thompson’s assassin, new book claims",
+     "url": "https://nypost.com/2026/12/19/us-news/fbi-sat-on-tip-fingering-luigi-mangione-as-brian-thompsons-assassin-new-book-claims/",
+     "published": "2026-12-19T20:24:20.000Z",
+     "summary": "A new James Patterson and Vicky Ward book details how the FBI ignored an SFPD tip identifying Luigi Mangione as UnitedHealthcare CEO Brian Thompson's killer."
+    },
+    {
+     "id": "s7-3",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Mangione Escapes Life Sentence As UnitedHealthcare CEO's Brother Rips 'Evil' Assassin",
+     "url": "https://www.zerohedge.com/political/mangione-escapes-life-sentence-unitedhealthcare-ceos-brother-rips-evil-assassin",
+     "published": "2026-12-19T13:01:04.000Z",
+     "summary": "Mangione Escapes Life Sentence As UnitedHealthcare CEO's Brother Rips 'Evil' Assassin Luigi Mangione was sentenced to more than 35 years in federal prison on Friday for stalking and gunning down UnitedHealthcare CEO Brian Thompson on a Midt"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rank": 8,
+   "outlets": 3,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 2,
+    "right": 0,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s8-2",
+   "items": [
+    {
+     "id": "s8-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Hundreds arrested as cost-of-living protesters and police clash in France",
+     "url": "https://www.independent.co.uk/news/world/europe/france-protests-police-cost-of-living-paris-arrests-b3105801.html",
+     "published": "2026-12-19T21:30:09.000Z",
+     "summary": "70,000 police officers were deployed across France to deal with the protests on Saturday"
+    },
+    {
+     "id": "s8-2",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "France: Hundreds arrested in cost-of-living protests before Christmas",
+     "url": "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-19T18:44:00.000Z",
+     "summary": "Some 70,000 officers were deployed across France due to fears of a repeat of the violence and looting seen during cost-of-living protests in October."
+    },
+    {
+     "id": "s8-3",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Hundreds arrested in French cost-of-living protests",
+     "url": "https://news.sky.com/story/hundreds-arrested-as-protesters-take-to-streets-of-france-for-cost-of-living-demonstrations-13625889",
+     "published": "2026-12-19T18:37:00.000Z",
+     "summary": "French police have arrested 662 people nationwide after protesters defied bans to take part in demonstrations over the cost of living."
+    }
+   ]
+  }
+ ]
+}

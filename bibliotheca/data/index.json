@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T20:50:13.397Z",
+ "generated": "2026-12-20T00:39:51.761Z",
  "books": [
   {
    "slug": "the-prince",
@@ -884,6 +884,60 @@
    "paragraphs": 131,
    "terms": 387,
    "generated": "2026-12-19T20:50:12.608Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "renewable-energy-and-geopolitics",
+   "title": "Renewable energy and geopolitics: A review",
+   "shelf": "papers",
+   "author": "Roman Vakulchuk, Indra Overland and Daniel Scholten",
+   "translator": null,
+   "year": 2020,
+   "era": [
+    1950,
+    2019
+   ],
+   "words": 14262,
+   "chapters": 8,
+   "paragraphs": 305,
+   "terms": 565,
+   "generated": "2026-12-20T00:39:44.784Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "theory-of-migration",
+   "title": "A theory of migration: the aspirations-capabilities framework",
+   "shelf": "papers",
+   "author": "Hein de Haas",
+   "translator": null,
+   "year": 2021,
+   "era": [
+    1885,
+    2020
+   ],
+   "words": 18524,
+   "chapters": 24,
+   "paragraphs": 226,
+   "terms": 348,
+   "generated": "2026-12-20T00:39:48.019Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "contact-hypothesis-re-evaluated",
+   "title": "The contact hypothesis re-evaluated",
+   "shelf": "papers",
+   "author": "Elizabeth Levy Paluck, Seth A. Green and Donald P. Green",
+   "translator": null,
+   "year": 2018,
+   "era": [
+    1940,
+    2016
+   ],
+   "words": 11270,
+   "chapters": 11,
+   "paragraphs": 215,
+   "terms": 240,
+   "generated": "2026-12-20T00:39:51.168Z",
    "positionNone": "applies-none"
   },
   {

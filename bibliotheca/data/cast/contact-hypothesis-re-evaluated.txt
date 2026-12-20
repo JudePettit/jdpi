@@ -1,0 +1,187 @@
+The contact hypothesis re-evaluated: the cast — 124 names the lake does not know, seen at least twice (Wikidata: 0 requests, 1146 answers from the cache)
+  resolved 33 into 29 records: 29 auto (fed to the lake), 0 review (fed once a human flips them); 27 unresolved; 64 skipped by the overrides
+  threshold 0.75; 94 overrides; era 1940–2016, names bound to 2018 (2018 for a name only a note uses)
+
+Auto: fed to the lake: 29
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.73  Q104861280 person       1931–       Pettigrew (41) + Thomas Pettigrew               Thomas F. Pettigrew — American professor of social psychology
+  0.62  Q125705078 person                   Tropp (34) + Linda Tropp                        Linda R. Tropp — American professor of social psychology
+  0.85  Q310741    person       1897–1967   Allport (23) + Gordon Allport                   Gordon Allport — American psychologist (1897–1967)
+  0.60  Q107131692 person                   Broockman (9)                                   David Broockman — American political scientist
+  0.65  Q112528860 person       1978–       Enos (5) + Ryan Enos                            Ryan D. Enos — American political scientist
+  0.84  Q1345      polity       1682–       Philadelphia (5)                                Philadelphia — largest city in the U.S. state of Pennsylvania and seat of Philadelphia County
+  0.48  Q7006074   person       1926–1996   Amir (3)                                        Yehuda Amir — Israeli psychologist
+  0.40  Q54861491  person                   Paluck (3)                                      Betsy Levy Paluck — Psychologist
+  0.84  Q466587    organisation 1892–       American Psychological Association (2)          American Psychological Association — scientific and professional organization headquartered in the
+  0.87  Q485172    polity       1824–       Ann Arbor (2)                                   Ann Arbor — county seat of Washtenaw County, Michigan, United States
+  0.50  Q1805905   person       1970–       Bertrand (2)                                    Marianne Bertrand — Belgian economist
+  0.56  Q3243730   organisation 1955–       Brigham Young University (2)                    Brigham Young University–Hawaii — private university in Lāʻie, Hawaii, United States
+  0.51  Q729038    person       1916–1996   Campbell (2)                                    Donald T. Campbell — American social scientist (1916–1996)
+  0.84  Q1297      place        1837–       Chicago (2)                                     Chicago — city and county seat of Cook County, and largest city in State of Illinois, United State
+  0.45  Q55419740  person       1913–1993   Cook (2)                                        Stuart W. Cook — American social psychologist
+  0.70  Q434509    person       1972–       Duflo (2)                                       Esther Duflo — French-American economist (born 1972)
+  0.50  Q7647829   person       1952–       Fiske (2)                                       Susan T. Fiske — American psychologist
+  0.61  Q6851411   person       1955–       Hewstone (2)                                    Miles Hewstone — British psychologist
+  0.78  Q6251482   person       1965–       Ioannidis (2)                                   John Ioannidis — professor and chairman at the Department of Hygiene and Epidemiology
+  0.48  Q10294993  person       1927–2022   Kelman (2)                                      Herbert Kelman — American psychologist
+  0.82  Q1166      polity       1837–       Michigan (2)                                    Michigan — state of the United States of America
+  0.61  Q152452    person       1898–1987   Myrdal (2)                                      Gunnar Myrdal — Swedish economist (1898–1987)
+  0.61  Q22096791  person       1950–       Nosek (2)                                       Brian Nosek — American social psychologist
+  0.45  Q41800150  person       1975–       Olken (2)                                       Benjamin Olken — economist (Massachusetts Institute of Technology (MIT))
+  0.50  Q1365573   person       1933–2024   Rosenthal (2)                                   Robert Rosenthal — American psychologist (1933–2024)
+  0.78  Q7381762   organisation 1907–       Russell Sage Foundation (2)                     Russell Sage Foundation — philanthropic foundation that primarily funds research relating to incom
+  0.53  Q24259798  person                   Simonsohn (2)                                   Uri Simonsohn — American behavioral scientist
+  0.47  Q6307609   person       1918–2005   Stanley (2)                                     Julian Stanley — American psychologist
+  0.45  Q643370    organisation 1855–       Young Women (2)                                 Young Women’s Christian Association — social organization that promotes womens' emancipation, lead
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 24, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Pettigrew": 'Q104861280', // Thomas F. Pettigrew (in the shelf)
+  "Thomas Pettigrew": 'Q104861280', // Thomas F. Pettigrew (in the shelf)
+  "Tropp": 'Q125705078', // Linda R. Tropp (in the shelf)
+  "Allport": 'Q310741', // Gordon Allport (in the shelf)
+  "Broockman": 'Q107131692', // David Broockman (in the shelf)
+  "Enos": 'Q112528860', // Ryan D. Enos (in the shelf)
+  "Ryan Enos": 'Q112528860', // Ryan D. Enos (in the shelf)
+  "Amir": 'Q7006074', // Yehuda Amir (in the shelf)
+  "Paluck": 'Q54861491', // Betsy Levy Paluck (in the shelf)
+  "Bertrand": 'Q1805905', // Marianne Bertrand (in the shelf)
+  "Campbell": 'Q729038', // Donald T. Campbell (in the shelf)
+  "Cook": 'Q55419740', // Stuart W. Cook (in the shelf)
+  "Duflo": 'Q434509', // Esther Duflo (in the shelf)
+  "Fiske": 'Q7647829', // Susan T. Fiske (in the shelf)
+  "Hewstone": 'Q6851411', // Miles Hewstone (in the shelf)
+  "Kelman": 'Q10294993', // Herbert Kelman (in the shelf)
+  "Myrdal": 'Q152452', // Gunnar Myrdal (in the shelf)
+  "Nosek": 'Q22096791', // Brian Nosek (in the shelf)
+  "Olken": 'Q41800150', // Benjamin Olken (in the shelf)
+  "Rosenthal": 'Q1365573', // Robert Rosenthal (in the shelf)
+  "Simonsohn": 'Q24259798', // Uri Simonsohn (in the shelf)
+  "Stanley": 'Q6307609', // Julian Stanley (in the shelf)
+  None proposed for 2, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "Brigham Young University" (Q3243730 Brigham Young University–Hawaii): Brigham Young University – Hawaii, where the 13th study took place (c04-p11, c04-p32): its two mentions are of the Hawaii campus, not the university in Provo (a shelf decision gives the whole name)
+    "Young Women" (Q643370 Young Women’s Christian Association): the Young Women’s Christian Association (Williams, 1934: c02-p02 and the references), cut at its possessive: a shelf decision gives the whole name
+
+Skipped by the overrides: 64
+  "Warren" (11) → Q499401 Warren: Warren (Scacco & Warren, 2018), cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Green" (10) → Q9669 Green Party of England and Wales: three people of the paper share it: Donald P. Green (Paluck & Green, 2009; Green & Wong, 2009), Seth A. Green (Green, 2014) and Michael Green (the acknowledgements); not the party
+  "Kalla" (9) → Q5192128 Kállay Saunders: Joshua Kalla (Broockman & Kalla, 2016), cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Doctoral" (8) → Q3577960 doctoral school: a word of the text (one that opens a sentence or an item, or a word of a reference), not a name
+  "Dessel" (7) → Q386732 Dessel: Dessel, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Markowicz" (7) → Q4282105 Markovychi: Markowicz, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Meshel" (7) → Q72720 Meshell Ndegeocello: Meshel, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Boisjoly" (6) → Q36245 Roger Boisjoly: Boisjoly, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Hall" (6) → Q103691 Halland County: Hall, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Hull" (6) → Q128147 Kingston upon Hull: Hull (1972), a study of the meta-analysis, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Katz" (6) → Q83237 Katzenthal: Katz, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Muslims" (6) → Q1674069 Islam in the United Kingdom: the members of a people or a faith, as the text names them: not the place, the work or the person the cast picked
+  "Sayler" (6) → Q49489680 J. Fitzhugh Thornton Memorial: Sayler, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Zalk" (6) → Q12105874 Zaporizhzhia aluminium combine: Zalk, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Burns" (5) → Q6178257 Burns: Burns, Corno and La Ferrara (2015), cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Evans" (5) → Q1157045 Évans: Evans, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "McGlynn" (5) → Q21520243 William Henry McGlynn: McGlynn, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Riordan" (5) → Q212727 Rick Riordan: Riordan, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Wong" (5) → Q55431 Wong Kar-wai: Wong, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Yablon" (5) → Q201678 Yablonoi Mountains: Yablon, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Camargo" (4) → Q1635185 Real Valle de Camargo: Camargo, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Sorensen" (4) → Q3568592 William Emil Sørensen: Sorensen, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Wagner" (4) → Q1511 Richard Wagner: Ulrich Wagner (Lemmer & Wagner, 2015), cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Altwasser" (3) → Q2480463 Stará Voda: Altwasser, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Arabs" (3) → Q143487 Arab world: the members of a people or a faith, as the text names them: not the place, the work or the person the cast picked
+  "Christians" (3) → Q2415 Kristiansand Municipality: the members of a people or a faith, as the text names them: not the place, the work or the person the cast picked
+  "Clunies-Ross" (3) → Q1510208 Clunies-Ross family coat of arms: Clunies-Ross, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Cooper" (3) → Q974249 Cooper: Harris Cooper (Cooper et al., 2009), cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Fourth" (3) → Q49100 Yom Kippur War: a word of the text (one that opens a sentence or an item, or a word of a reference), not a name
+  "Jews" (3) → Q78691551 People: the members of a people or a faith, as the text names them: not the place, the work or the person the cast picked
+  "Krahe" (3) → Q1801378 Lambert Krahe: Krahe, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Laar" (3) → Q671853 Laar: Laar, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Lemmer" (3) → Q144091 Lemmer: Lemmer, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Marmaros" (3) → Q334874 Sighetu Marmației: Marmaros, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Mussen" (3) → Q659404 Müssen: Mussen, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Negro" (3) → Q132959 sub-Saharan Africa: the members of a people or a faith, as the text names them: not the place, the work or the person the cast picked
+  "O’Meara" (3) → Q16861955 Eugene Henry O'Meara: O’Meara, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Ruggiero" (3) → Q577885 Ruggiero Rizzitelli: Ruggiero, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Sacerdote" (3) → Q42603 priest: Sacerdote, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Sheare" (3) → Q483583 Alan Shearer: Sheare, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Social Psychology" (3) → Q130232359 Social psychology: a part of the journals’ titles (British Journal of Social Psychology; Journal of Community & Applied Social Psychology), not a name of its own
+  "Thus" (3) → Q28078094 Thuso Mbedu: a word of the text (one that opens a sentence or an item, or a word of a reference), not a name
+  "Tucker" (3) → Q2051179 Tucker: Tucker, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Williams" (3) → Q49166 Williams College: Williams, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Abrams" (2) → Q2698829 LeRoy Abrams: Abrams, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "American" (2) → Q32396 American Airlines: a word of the text (one that opens a sentence or an item, or a word of a reference), not a name
+  "American Psychologist" (2) → Q111744914 Minna Cheves Wilkins: the journal of the references, not a person
+  "Christian" (2) → Q160422 Theo van Doesburg: a word of the text (one that opens a sentence or an item, or a word of a reference), not a name
+  "Christian Association" (2) → Q643370 Young Women’s Christian Association: a part of the Young Women’s Christian Association, not a name of its own
+  "Clair" (2) → Q191107 Clare of Assisi: Clair, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Dixon" (2) → Q113602 Dixon: Dixon (Dixon et al., 2005), cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Fuegen" (2) → Q681667 Fügen: Fuegen, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Hawaii" (2) → Q782 Hawaii: a part of Brigham Young University – Hawaii, whose whole name a shelf decision gives, not a name of its own
+  "Head" (2) → Q20816861 Head: a word of the text (one that opens a sentence or an item, or a word of a reference), not a name
+  "Hindus" (2) → Q668 India: the members of a people or a faith, as the text names them: not the place, the work or the person the cast picked
+  "Hopkins" (2) → Q193727 Johns Hopkins University: Nick Hopkins (Hopkins, Reicher and Levine, 1997), cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Lazar" (2) → Q310197 Lazar Hrebeljanović: Lazar, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Maoz" (2) → Q5816 Mao Zedong: Maoz, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "McClendon" (2) → Q116780486 McClendon Curtis: McClendon, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Morris" (2) → Q1924160 Morris: Morris, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Muslim" (2) → Q17410811 Muslim: the members of a people or a faith, as the text names them: not the place, the work or the person the cast picked
+  "Roper" (2) → Q2045340 Roper: Roper, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Stephan" (2) → Q767 Stéphane Mallarmé: Stephan, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+  "Yuker" (2) → Q212 Ukraine: Yuker, cited in the text and the references: no item read is plainly theirs (19 December 2026)
+
+Unresolved: 27
+  "Finseraas" (13): Wikidata has no item of that name
+        c02-p13: …ave been published (Broockman & Kalla, 2016; [Finseraas] & Kotsadam, 2017; Scacco & Warren, 2018).
+  "Scacco" (11): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p13: …n & Kalla, 2016; Finseraas & Kotsadam, 2017; [Scacco] & Warren, 2018).
+  "Kotsadam" (8): Wikidata has no item of that name
+        c02-p13: …lished (Broockman & Kalla, 2016; Finseraas & [Kotsadam], 2017; Scacco & Warren, 2018).
+  "Table" (8): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p03: …re the targets of the prejudice under study? [Table] 1 summarizes our universe of cases along the…
+  "Barnhardt" (7): no candidate fits: Q34639771 Barnhardt Pond (undated and little known (2 sitelinks): a namesake); Q47113762 E.A. Barnhardt (undated and little known (0 sitelinks): a namesake); Q32832058 Barnhardt Creek (undated and little known (1 sitelinks): a namesake)
+        c04-p07: …ne in a housing complex in Hyderabad, India ([Barnhardt], 2009) and two studies with Norwegian milita…
+  "Furuto" (6): no candidate fits: Q11438690 Ōotoshi Furutone River (undated and little known (5 sitelinks): a namesake); Q31623442 Furutona (undated and little known (1 sitelinks): a namesake)
+        c04-p11: …ed relations between whites and Latinxs, and [Furuto] and Furuto (1983) assessed relations between…
+  "Changing" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p12: Clunies-Ross, G. and K. O’Meara (1989), ‘[Changing] the attitudes of students towards peers with…
+  "DiTullio" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p09: …nducted outside the laboratory or classroom, [DiTullio] (1982), a special education job coordinator …
+  "Page-Gould" (5): Wikidata has no item of that name
+        c02-p14: …he class. In an American university context, [Page-Gould] et al. (2008) brought white and Latinx stude…
+  "Finally" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p13: …1976) and Germany (Krahe & Altwasser, 2006). [Finally], we note one study targeting prejudice again…
+  "Gidycz" (3): Wikidata has no item of that name
+        c04-p12: …alla, 2016) or gays and lesbians (Grutzeck & [Gidycz], 1997; Dessel, 2010).
+  "Grutzeck" (3): Wikidata has no item of that name
+        c04-p12: …oockman & Kalla, 2016) or gays and lesbians ([Grutzeck] & Gidycz, 1997; Dessel, 2010).
+  "International Journal of Intercultural Relations" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p27: …itude change toward ethnic minority groups’, [International Journal of Intercultural Relations], 7 (2): 149–165.
+  "LGBT" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p12: …prejudice, discrimination and stigma against [LGBT] individuals: either transgender people (Broo…
+  "Potocky-Tripodi" (3): Wikidata has no item of that name
+        c03-p04: … a review of sexual discrimination (Tucker & [Potocky-Tripodi], 2006) provided one study.
+  "Annual Review of Psychology" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p55: …ew and assessment of research and practice’, [Annual Review of Psychology], 60: 339–367.
+  "Estimating" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p18: [Estimating] the numerator of equation (1) is straightfor…
+  "Journal of Personality" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p53: …up contexts through cross-group friendship’, [Journal of Personality] and Social Psychology, 95(5): 1080.
+  "Kristin Davies" (2): Wikidata has no item of that name
+        c03-p06: …among others, Linda Tropp, Thomas Pettigrew, [Kristin Davies] and Ryan Enos, as well as attending conferen…
+  "Lastly" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p04: …airings (Green, 2014) provided four studies. [Lastly], a review of sexual discrimination (Tucker &…
+  "Latinxs" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p11: …and members of other groups, such as Asians, [Latinxs] and “Native Hawaiian and Other Pacific Islan…
+  "Norwegian" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p07: …India (Barnhardt, 2009) and two studies with [Norwegian] military recruits (Finseraas et al., 2016; F…
+  "Pagtolun-an" (2): Wikidata has no item of that name
+        c02-p09: … settings vary widely. In a college setting, [Pagtolun-an] and Clair (1986) had a gay man answer questi…
+  "Patchen" (2): no candidate fits: Q7144355 Patchen (undated and little known (1 sitelinks): a namesake); Q30588010 Patchen Pass (undated and little known (1 sitelinks): a namesake); Q33297239 Patchen Lake (undated and little known (1 sitelinks): a namesake)
+        c07-n02: …rdan (1978), Ford (1986), Stephan (1987) and [Patchen] (1999).
+  "Psychological Bulletin" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p03: …), ‘Contact hypothesis in ethnic relations’, [Psychological Bulletin], 71(5): 319.
+  "Scholars" (2): no candidate fits: Q107340228 Scholars (undated and little known (0 sitelinks): a namesake); Q98690484 Scholars Press (undated and little known (0 sitelinks): a namesake)
+        c01-p10: …ractical applications of intergroup contact. [Scholars] who have looked to the prejudice-reduction l…
+  "Stinebrickner" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p10: Camargo, B., R. [Stinebrickner] and T. Stinebrickner (2010), ‘Interracial fr…

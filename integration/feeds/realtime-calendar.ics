@@ -5,46 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Vitruvian Manager Realtime Calendar
 X-WR-CALDESC:Political events from six months ago to eighteen months ahead 
- (2026-06-19 to 2028-06-19)\, from Vitruvian Manager's Realtime Calendar.
+ (2026-06-20 to 2028-06-20)\, from Vitruvian Manager's Realtime Calendar.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VEVENT
-UID:06c7b9c363eea30d@jdpi.pages.dev
-DTSTAMP:20261219T105253Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:2026 Bolivian protests
-DESCRIPTION:Bolivian president Rodrigo Paz and the Bolivian Workers' Confed
- eration trade union reach an agreement aimed at easing a 50-day protest cr
- isis marked by road blockades and supply shortages. Other protest groups c
- ontinue demonstrations and demand Paz's resignation.\n\nProtest: Bolivia\n
- Reported by Reuters: https://www.reuters.com/3fec1b0a85a0/world/americas/b
- olivia-signs-deal-with-cob-labor-union-after-50-days-anti-govt-protests-20
- 26-06-19/\nSource: https://en.wikipedia.org/wiki/2026_Bolivian_protests\nT
- ext: Wikipedia (CC BY-SA 4.0)\, via Vitruvian Manager (jdpi.pages.dev).
-CATEGORIES:Protest
-URL:https://en.wikipedia.org/wiki/2026_Bolivian_protests
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:5a62a881955795e5@jdpi.pages.dev
-DTSTAMP:20261219T105253Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:The United States announces that Israel and Hezbollah agreed to a c
- easefire
-DESCRIPTION:The United States announces that Israel and Hezbollah agreed to
-  a ceasefire.\n\nCeasefire: Israel\nReported by NBC News: https://www.nbcn
- ews.com/world/iran/us-iran-talks-postponed-vance-cancels-trip-israel-strik
- es-lebanon-rcna350830\nSource: https://en.wikipedia.org/wiki/2026_Lebanon_
- war\nText: Wikipedia (CC BY-SA 4.0)\, via Vitruvian Manager (jdpi.pages.de
- v).
-CATEGORIES:Ceasefire
-URL:https://en.wikipedia.org/wiki/2026_Lebanon_war
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 BEGIN:VEVENT
 UID:1afd657ce9d02026@jdpi.pages.dev
 DTSTAMP:20261219T105253Z

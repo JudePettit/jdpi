@@ -580,7 +580,7 @@ describe('Screens only: pictures and screens in turn', () => {
     // pictures: in Screens only its chapter's own still, or else its front picture, takes the picture's turn
     // (lib/stills.js, stillScene). The books in NO_PICTURES_YET have neither yet: they read with the app's screens alone. STILLS_ONLY is stale once a book gets Kino scenes.
     // (the papers of 18 December 2026 have neither: no Commons file read ties a picture to what they study)
-    const NO_PICTURES_YET = { 'in-defence-of-new-wars': 'a paper with no picture yet', 'regimes-of-the-world': 'a paper with no picture yet', 'global-polycrisis': 'a paper with no picture yet', 'illiberal-turn-or-swerve': 'a paper with no picture yet', 'global-nationalism-covid-19': 'a paper with no picture yet',
+    const NO_PICTURES_YET = { 'in-defence-of-new-wars': 'a paper with no picture yet', 'regimes-of-the-world': 'a paper with no picture yet', 'global-polycrisis': 'a paper with no picture yet', 'illiberal-turn-or-swerve': 'a paper with no picture yet', 'global-nationalism-covid-19': 'a paper with no picture yet', 'renewable-energy-and-geopolitics': 'a paper with no picture yet', 'theory-of-migration': 'a paper with no picture yet', 'contact-hypothesis-re-evaluated': 'a paper with no picture yet',
       // (the works of the United States Government of 18 December 2026 that have no picture: bibliotheca-pictures.test.mjs, NO_FRONT_PICTURE_YET)
       'long-telegram': 'a work of the United States Government with no picture yet', 'four-freedoms': 'a work of the United States Government with no picture yet',
       'truman-doctrine': 'a work of the United States Government with no picture yet',

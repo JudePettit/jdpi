@@ -4674,6 +4674,106 @@
    "why": "The paper is a study of what the COVID-19 pandemic does to nationalism around the world, exclusionary nationalism above all.",
    "judged": "2026-12-19",
    "entry": false
+  },
+  {
+   "work": "renewable-energy-and-geopolitics",
+   "wq": "Q126398066",
+   "part": null,
+   "subject": {
+    "q": "Q159385",
+    "label": "geopolitics",
+    "kind": "idea"
+   },
+   "tag": "secondary",
+   "basis": "OUTSIDE",
+   "flags": [],
+   "evidence": "The paper defines geopolitics and traces the literature on the geopolitics of renewable energy from the 1970s, then reviews its core themes (conflict or peace, winners and losers, relations between states, critical materials, cybersecurity) and its weaknesses. The authors write as reviewers of that literature, not as exponents of a geopolitical doctrine.",
+   "source": [
+    {
+     "book": "renewable-energy-and-geopolitics",
+     "ch": 2
+    },
+    {
+     "book": "renewable-energy-and-geopolitics",
+     "ch": 3
+    },
+    {
+     "book": "renewable-energy-and-geopolitics",
+     "ch": 4
+    }
+   ],
+   "confidence": "high",
+   "why": "The paper is a review of the research on what the transition to renewable energy means for geopolitics.",
+   "judged": "2026-12-19",
+   "entry": false
+  },
+  {
+   "work": "contact-hypothesis-re-evaluated",
+   "wq": "Q129561144",
+   "part": null,
+   "subject": {
+    "q": "Q5164831",
+    "label": "contact hypothesis",
+    "kind": "idea"
+   },
+   "tag": "secondary",
+   "basis": "OUTSIDE",
+   "flags": [],
+   "evidence": "The paper gathers every study of intergroup contact that assigned contact at random and measured prejudice at least a day later, 27 in all, and re-evaluates the contact hypothesis that Allport set out in 1954 and that Pettigrew and Tropp’s meta-analysis of 2006 upheld. The authors write as researchers testing the hypothesis, not as its authors.",
+   "source": [
+    {
+     "book": "contact-hypothesis-re-evaluated",
+     "ch": 1
+    },
+    {
+     "book": "contact-hypothesis-re-evaluated",
+     "ch": 6
+    },
+    {
+     "book": "contact-hypothesis-re-evaluated",
+     "ch": 7
+    }
+   ],
+   "confidence": "high",
+   "why": "The paper is a meta-analysis that re-evaluates the contact hypothesis.",
+   "judged": "2026-12-19",
+   "entry": false
+  },
+  {
+   "work": "theory-of-migration",
+   "wq": "Q139729634",
+   "part": null,
+   "subject": {
+    "q": "Q177626",
+    "label": "human migration",
+    "kind": "idea"
+   },
+   "tag": "secondary",
+   "basis": "OUTSIDE",
+   "flags": [],
+   "evidence": "The paper reviews the theories of migration since Ravenstein and finds them unable to explain why people move or stay, then proposes the aspirations-capabilities framework, which treats migration as an intrinsic part of social change and defines it as people’s capability to choose where to live. The author writes as a scholar of migration, not as a party to it.",
+   "source": [
+    {
+     "book": "theory-of-migration",
+     "ch": 2
+    },
+    {
+     "book": "theory-of-migration",
+     "ch": 8
+    },
+    {
+     "book": "theory-of-migration",
+     "ch": 9
+    },
+    {
+     "book": "theory-of-migration",
+     "ch": 10
+    }
+   ],
+   "confidence": "high",
+   "why": "The paper is a general theory of human migration.",
+   "judged": "2026-12-19",
+   "entry": false
   }
  ],
  "setAside": [

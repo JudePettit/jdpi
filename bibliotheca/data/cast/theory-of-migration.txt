@@ -1,0 +1,183 @@
+A theory of migration: the aspirations-capabilities framework: the cast — 111 names the lake does not know, seen at least twice (Wikidata: 0 requests, 1015 answers from the cache)
+  resolved 36 into 35 records: 35 auto (fed to the lake), 0 review (fed once a human flips them); 30 unresolved; 45 skipped by the overrides
+  threshold 0.75; 109 overrides; era 1885–2020, names bound to 2021 (2021 for a name only a note uses)
+
+Auto: fed to the lake: 35
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.51  Q65071278  person       1969–       Haas (50)                                       Hein de Haas — social geographer from the Netherlands (*1969)
+  0.60  Q1252392   person       1952–       Massey (19)                                     Douglas Massey — American sociologist
+  0.67  Q132489    person       1933–       Sen (14)                                        Amartya Sen — Indian economist and philosopher (1933-)
+  0.65  Q205162    person       1909–1997   Berlin (11)                                     Isaiah Berlin — Russo-British-Latvian Jewish social and political theorist, philosopher and histor
+  0.88  Q727       place        1300–       Amsterdam (9)                                   Amsterdam — capital and most populous city of the Netherlands
+  0.53  Q6321458   person       1974–       Carling (9)                                     Jørgen Carling — Norwegian researcher
+  0.85  Q84        place        47–         London (7)                                      London — capital and largest city of England and the United Kingdom
+  0.53  Q30069166  person       1944–2026   Stark (7)                                       Oded Stark — economist
+  0.65  Q184980    person       1922–1996   Kuhn (6)                                        Thomas Kuhn — American historian, physicist and philosopher (1922 – 1996)
+  0.70  Q20675582  person       1931–2022   Mabogunje (6)                                   Akin L. Mabogunje — Nigerian author, scholar, researcher, editor, lecturer and geographer
+  0.53  Q6831489   person       1940–       Piore (6)                                       Michael J. Piore — American economist and political scientist
+  0.54  Q6834908   person       1942–       Todaro (6)                                      Michael Todaro — American economist
+  0.68  Q161718    null         1965–       United Nations Development Programme (5) + UND  United Nations Development Programme — global network for development of United Nations
+  0.64  Q560986    person       1949–       Appadurai (4)                                   Arjun Appadurai — social-cultural anthropologist (born 1949)
+  0.47  Q30069205  person       1949–       Hatton (4)                                      Timothy J. Hatton — economist (University of Essex)
+  0.52  Q6175994   person       1935–2026   Williamson (4)                                  Jeffrey G. Williamson — economic historian
+  0.54  Q4190499   person       1921–2013   Zelinsky (4)                                    Wilbur Zelinsky — American geographer (1921–2013)
+  0.83  Q15        place                    Africa (3)                                      Africa — continent
+  0.47  Q95274725  person       1944–2022   Castles (3)                                     Stephen Castles — Australian sociologist (1944-2022)
+  0.51  Q1927167   person       1972–       Clemens (3)                                     Michael Clemens — American economist
+  0.56  Q494287    person       1930–2019   Wallerstein (3)                                 Immanuel Wallerstein — American sociologist and economic historian (1930–2019)
+  0.51  Q100913229 person       1962–       Wimmer (3)                                      Andreas Wimmer — Swiss sociologist
+  0.80  Q3355598   organisation 2001–       Center for Global Development (2)               Center for Global Development — organization
+  0.63  Q17385883  person       1950–       Emirbayer (2)                                   Mustafa Emirbayer — American sociologist
+  0.63  Q1377836   null         2007–       European Research Council (2)                   European Research Council — institution for basic research funding in the European Union
+  0.45  Q2423787   person       1959–       Faist (2)                                       Thomas Faist — German sociologist
+  0.68  Q215949    person       1915–2012   Hirschman (2)                                   Albert O. Hirschman — German-American economist; member of the French Resistance
+  0.61  Q152452    person       1898–1987   Myrdal (2)                                      Gunnar Myrdal — Swedish economist (1898–1987)
+  0.89  Q585       place        1048–       Oslo (2)                                        Oslo — capital city of Norway
+  0.79  Q90        place        300 BC–     Paris (2)                                       Paris — capital and most populous city in France
+  0.49  Q4714631   person       1944–       Portes (2)                                      Alejandro Portes — American sociologist
+  0.51  Q64757     person       1834–1913   Ravenstein (2)                                  Ernst Georg Ravenstein — German-English geographer and cartographer (1834–1913)
+  0.54  Q239419    person       1947–       Sassen (2)                                      Saskia Sassen — Dutch-American sociologist
+  0.52  Q1701990   person       1946–2016   Urry (2)                                        John Urry — British sociologist (1946-2016)
+  0.62  Q50825611  person       1957–       Vertovec (2)                                    Steven Vertovec — American social scientist
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 27, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Massey": 'Q1252392', // Douglas Massey (in the shelf)
+  "Sen": 'Q132489', // Amartya Sen (in the shelf)
+  "Berlin": 'Q205162', // Isaiah Berlin (in the shelf)
+  "Carling": 'Q6321458', // Jørgen Carling (in the shelf)
+  "Stark": 'Q30069166', // Oded Stark (in the shelf)
+  "Kuhn": 'Q184980', // Thomas Kuhn (in the shelf)
+  "Mabogunje": 'Q20675582', // Akin L. Mabogunje (in the shelf)
+  "Piore": 'Q6831489', // Michael J. Piore (in the shelf)
+  "Todaro": 'Q6834908', // Michael Todaro (in the shelf)
+  "Appadurai": 'Q560986', // Arjun Appadurai (in the shelf)
+  "Hatton": 'Q30069205', // Timothy J. Hatton (in the shelf)
+  "Williamson": 'Q6175994', // Jeffrey G. Williamson (in the shelf)
+  "Zelinsky": 'Q4190499', // Wilbur Zelinsky (in the shelf)
+  "Castles": 'Q95274725', // Stephen Castles (in the shelf)
+  "Clemens": 'Q1927167', // Michael Clemens (in the shelf)
+  "Wallerstein": 'Q494287', // Immanuel Wallerstein (in the shelf)
+  "Wimmer": 'Q100913229', // Andreas Wimmer (in the shelf)
+  "Emirbayer": 'Q17385883', // Mustafa Emirbayer (in the shelf)
+  "Faist": 'Q2423787', // Thomas Faist (in the shelf)
+  "Hirschman": 'Q215949', // Albert O. Hirschman (in the shelf)
+  "Myrdal": 'Q152452', // Gunnar Myrdal (in the shelf)
+  "Portes": 'Q4714631', // Alejandro Portes (in the shelf)
+  "Ravenstein": 'Q64757', // Ernst Georg Ravenstein (in the shelf)
+  "Sassen": 'Q239419', // Saskia Sassen (in the shelf)
+  "Urry": 'Q1701990', // John Urry (in the shelf)
+  "Vertovec": 'Q50825611', // Steven Vertovec (in the shelf)
+  None proposed for 1, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "Haas" (Q65071278 Hein de Haas): Hein de Haas, the author, citing his own work (de Haas 2003 … 2021; de Haas et al. 2019, 2020): the book writes him “de Haas” or “De Haas” always, forms the shelf gives whole, so the bare surname is not proposed
+
+Skipped by the overrides: 45
+  "Schewel" (8) → Q108371914 Ekaterina Sheveleva: An author (Schewel) of the references: no item read is plainly theirs (19 December 2026)
+  "European" (6) → Q42262 European Space Agency: an adjective
+  "French" (5) → Q142 France: an adjective
+  "Taylor" (5) → Q26876 Taylor Swift: J. Edward Taylor (Martin and Taylor 1996; Stark and Taylor 1991) of the references: no item read is plainly theirs (19 December 2026)
+  "Arango" (4) → Q96813318 Paco Arango: Joaquín Arango (Arango 2000) of the references: no item read is plainly theirs (19 December 2026)
+  "Harris" (4) → Q25280 Harrisburg: John R. Harris (Harris and Todaro 1970) of the references: no item read is plainly theirs (19 December 2026)
+  "NELM" (4) → Q18987018 Ernest Nelmes: the new economics of labour migration, by its initials: an idea, which the Master Index has no entry for
+  "Boersema" (3) → Q112429781 Jan J. Boersema: An author (Boersema) of the references: no item read is plainly theirs (19 December 2026)
+  "Eds" (3) → Q12897 Pelé: a word of the text (a word that opens a sentence, an abbreviation of the references), not a name
+  "Fransen" (3) → Q21513482 Sven Goran Fransén: An author (Fransen) of the references: no item read is plainly theirs (19 December 2026)
+  "Garip" (3) → Q12766256 Garip Saliji: An author (Garip) of the references: no item read is plainly theirs (19 December 2026)
+  "Haan" (3) → Q2974 Haan: An author (Haan) of the references: no item read is plainly theirs (19 December 2026)
+  "Miller" (3) → Q538252 Gerrit Smith Miller Jr.: Mark J. Miller (Castles and Miller 2009) of the references: no item read is plainly theirs (19 December 2026)
+  "Moroccans" (3) → Q19883752 Moroccans: a people’s name: peoples are counted and left, as in the other books’ casts
+  "PDF" (3) → Q42332 PDF: VM’s own lines, which say where the left-out quotation and figures stand (the published PDF): not a name of the paper
+  "Zhang" (3) → Q55430 Zhang Yimou: An author (Zhang) of the references: no item read is plainly theirs (19 December 2026)
+  "Academic" (2) → Q180958 faculty: a word of the text (a word that opens a sentence, an abbreviation of the references), not a name
+  "American Economic Review" (2) → Q464096 American Economic Association: a part of a journal’s name in the references, not a name of its own
+  "Bakewell" (2) → Q2462719 Bakewell: Oliver Bakewell (Bakewell 2010; the Acknowledgments): Q136999381 “Oliver Bakewell” has no description, nothing ties it to him (19 December 2026)
+  "Benson" (2) → Q79672 Benson: An author (Benson) of the references: no item read is plainly theirs (19 December 2026)
+  "Bloch" (2) → Q123022 Felix Bloch: An author (Bloch) of the references: no item read is plainly theirs (19 December 2026)
+  "Britain" (2) → Q23666 Great Britain: Great Britain the island: the paper’s Britain (Ravenstein’s case, c03-p08; Guyana’s independence from Britain, c11-p04) is the state, not the island; left
+  "Center" (2) → Q60 New York City: a part of the Center for Global Development, not a name of its own
+  "Chauvin" (2) → Q232135 Saint-Jean-de-Luz: An author (Chauvin) of the references: no item read is plainly theirs (19 December 2026)
+  "Cleton" (2) → Q3564594 Clysonymus: An author (Cleton) of the references: no item read is plainly theirs (19 December 2026)
+  "Collyer" (2) → Q2666559 Collyer: An author (Collyer) of the references: no item read is plainly theirs (19 December 2026)
+  "DEMIG" (2) → Q1140805 Demigny: the DEMIG project of the International Migration Institute (de Haas 2010c, working paper series): no item of it read
+  "Ed" (2) → Q23436 Edinburgh: a word of the text (a word that opens a sentence, an abbreviation of the references), not a name
+  "Enright" (2) → Q73176 Anne Enright: An author (Enright) of the references: no item read is plainly theirs (19 December 2026)
+  "Foresight" (2) → Q83636802 Foresight: the UK Government Office for Science’s Foresight report (Foresight 2011): no item of it read
+  "Frank" (2) → Q5604 Frank Lloyd Wright: An author (Frank) of the references: no item read is plainly theirs (19 December 2026)
+  "Global Development" (2) → Q3355598 Center for Global Development: a part of the Center for Global Development, not a name of its own
+  "Hugo" (2) → Q1774840 Hugo: An author (Hugo) of the references: no item read is plainly theirs (19 December 2026)
+  "Lee" (2) → Q25390 Leeuwarden: An author (Lee) of the references: no item read is plainly theirs (19 December 2026)
+  "Martin" (2) → Q27001 Martin: Philip Martin (Martin and Taylor 1996) of the references: no item read is plainly theirs (19 December 2026)
+  "Mische" (2) → Q662549 Mischendorf: An author (Mische) of the references: no item read is plainly theirs (19 December 2026)
+  "O’Reilly" (2) → Q1065097 O’Reilly Media: An author (O’Reilly) of the references: no item read is plainly theirs (19 December 2026)
+  "Pellegrino" (2) → Q861385 Pellegrini Tiballdi: An author (Pellegrino) of the references: no item read is plainly theirs (19 December 2026)
+  "Pian" (2) → Q1007354 Le Pian-sur-Garonne: An author (Pian) of the references: no item read is plainly theirs (19 December 2026)
+  "Rhoda" (2) → Q449136 Rhoda Broughton: An author (Rhoda) of the references: no item read is plainly theirs (19 December 2026)
+  "Richmond" (2) → Q43421 Richmond: Anthony H. Richmond (Richmond 1988) of the references: no item read is plainly theirs (19 December 2026)
+  "Rodríguez" (2) → Q208668 Rodrigues: An author (Rodríguez) of the references: no item read is plainly theirs (19 December 2026)
+  "Safran" (2) → Q1886126 Safran: William Safran (Safran 1991) of the references: no item read is plainly theirs (19 December 2026)
+  "Salt" (2) → Q1106355 Salt-en-Donzy: An author (Salt) of the references: no item read is plainly theirs (19 December 2026)
+  "Third" (2) → Q7318 Nazi Germany: a word of the text (a word that opens a sentence, an abbreviation of the references), not a name
+
+Unresolved: 30
+  "Skeldon" (11): no candidate fits: Q1051779 Skeldon (undated and little known (14 sitelinks): a namesake); Q17814898 Skeldon Castle (undated and little known (0 sitelinks): a namesake)
+        c01-p01: …Haas 2010a; Massey et al. 1993; Massey 2019; [Skeldon] 2012). The field of migration studies has re…
+  "Table" (7): no candidate is a person, place, polity, battle, war, organisation or work
+        c13-p04: …g on the capabilities–aspirations framework, [Table] 1 elaborates a theoretical categorisation of…
+  "Berriane" (5): no candidate fits: Q1649062 Berriane (undated and little known (19 sitelinks): a namesake)
+        c09-p06: …d discover the world – before settling down. [Berriane] et al. (2013), for instance, observed that q…
+  "Journal of Ethnic" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c23-p04: …on structure and agency in migration theory. [Journal of Ethnic] and Migration Studies, 36(10), 1689–1708.
+  "Migration Review" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c23-p28: …nt: A theoretical perspective. International [Migration Review], 44(1), 227–264.
+  "Migration Studies" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c23-p04: …y in migration theory. Journal of Ethnic and [Migration Studies], 36(10), 1689–1708.
+  "Vezzoli" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p04: This is what [Vezzoli] (2015) observed in her comparison of migrati…
+  "Czaika" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p08: …apacity to aspire’ (Appadurai 2004; see also [Czaika] and Vothknecht 2012). In this way, increasin…
+  "International Migration Institute IMI" (4): Wikidata has no item of that name
+        c23-p20: …ion as cause and consequence of aspirations ([International Migration Institute IMI] working paper no. 57). Oxford: University of…
+  "Vothknecht" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p08: …aspire’ (Appadurai 2004; see also Czaika and [Vothknecht] 2012). In this way, increasing capabilities …
+  "Agunias" (3): Wikidata has no item of that name
+        c05-p08: … various other migration intermediaries (see [Agunias] 2009) as well organisations (such as the UNH…
+  "Development Programme" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c23-p01: …rk for development. New York: United Nations [Development Programme].
+  "Glick Schiller" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p02: …and ‘methodological nationalism’ (Wimmer and [Glick Schiller] 2002) inherent in much (policy-driven) migra…
+  "Importantly" (3): Wikidata has no item of that name
+        c03-p08: [Importantly], the notion of complexity does not imply tha…
+  "Kuhnian" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p07: …igration theories’. This is essentially is a [Kuhnian] argument on the incommensurability of scient…
+  "PhD" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c23-p24: …of out-migration on the Todgha Oasis Valley ([PhD] thesis). PhD thesis. Nijmegen: Radboud Unive…
+  "Sigona" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p03: …ces and connections to move out (de Haas and [Sigona] 2012). This insight has important consequenc…
+  "Bredeloup" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p05: …ossing the Sahara (see Berriane et al. 2013; [Bredeloup] 2008; Pian 2009). This highlights the need t…
+  "Cape Verdean" (2): no candidate fits: Q188237 music of Cape Verde (undated and little known (10 sitelinks): a namesake); Q22669625 Cape Verdean parliamentary election (undated and little known (0 sitelinks): a namesake); Q40455673 ambassador of Cape Verde (undated and little known (0 sitelinks): a namesake)
+        c23-p11: …tion and ability in international migration: [Cape Verdean] experiences of mobility and immobility. Oslo…
+  "Development Review" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c23-p44: …e Mexico–US stream 1970–2000. Population and [Development Review], 38(3), 393–433.
+  "Gemenne" (2): no candidate fits: Q3100313 Gemenne (undated and little known (1 sitelinks): a namesake)
+        c14-p03: …he (car-less) poor were trapped in the city ([Gemenne] 2010; see de Haas et al. 2020a, p. 37). In t…
+  "Kouaouci" (2): Wikidata has no item of that name
+        c23-p56: Massey, D. S., Arango, J., Hugo, G., [Kouaouci], A., Pellegrino, A., & Taylor, J. E. (1993).…
+  "Likewise" (2): no candidate fits: Q104855086 Likewise (undated and little known (2 sitelinks): a namesake); Q140583179 Likewise: The High School Comic Chronicles of Ariel Schrag (undated and little known (0 sitelinks): a namesake)
+        c04-p02: [Likewise], despite differences in nuance and level of …
+  "Lubkemann" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p01: …the case of wartime migration in Mozambique, [Lubkemann] (2008) also applied the concept of involunta…
+  "Olayo-Méndez" (2): Wikidata has no item of that name
+        c05-p08: …NHCR, IOM or humanitarian organisations (see [Olayo-Méndez] 2018)) in actively shaping migration process…
+  "Sarah Salehi" (2): Wikidata has no item of that name
+        c16-n07: [5] I thank [Sarah Salehi] for bringing my attention to this point.
+  "Similarly" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p08: …communities in origin and destination areas. [Similarly], at a macro level, Zelinsky (1971), Skeldon …
+  "Social Science Journal" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c23-p03: …ng migration: A critical view. International [Social Science Journal], 52(165), 283–296.
+  "Todgha" (2): no candidate fits: Q28160799 Todra (undated and little known (4 sitelinks): a namesake); Q31791770 Todgha (undated and little known (2 sitelinks): a namesake)
+        c10-p02: …ly during my fieldwork in the south-Moroccan [Todgha] valley (de Haas 2003, 2006), I was confronte…
+  "Van Hear" (2): Wikidata has no item of that name
+        c05-p10: …pen inequalities within origin societies. As [Van Hear] (2014) argued, migration and its outcomes ar…

@@ -5,14 +5,34 @@
 //     doi       the paper's DOI (10.5334/sta.at); page, the publisher's own page for the article, read on `read`
 //     form      what the text is taken from: 'ubiquity-html' (the article page of a Ubiquity Press journal, its JATS
 //               set as HTML), 'cambridge-html' (Cambridge Core's article page, the same) or 'pdf' (the publisher's PDF,
-//               where it offers no other form: read with poppler's pdftotext, which must be on the PATH); file, the
-//               address fetched when it is not the page (the PDF)
+//               where it offers no other form: read with poppler's pdftotext, which must be on the PATH); file, the address fetched when it is not the
+//               page (the PDF)
 //     journal, volume, issue, article, pages: the citation; pdfPages, the published PDF's page count (the check that
 //               the text is whole: build-book.mjs prints it beside the chapters)
 //     leaveOut  [{ find, credit, also? }]: a block quotation (or a figure or table) credited in the paper to someone
 //               else, which is not the authors' to license: find is a regexp tested on the block's text, also one for
 //               a block after it that only gives the credit; the block goes, and a line in its place says so
 //               ("The quotation that opens this section is not reproduced: it is credited to World Bank 2011.")
+//     copy      { name, page, read }: where the publisher's own page refused this client and the published version was
+//               read in a repository's copy that carries the licence statement itself (NUPI's copy of Vakulchuk,
+//               Overland and Scholten's PDF in Nasjonalt vitenarkiv, 19 December 2026; de Haas's in the
+//               University of Amsterdam's UvA-DARE, the same day): the copy, its page and the day; the edition's licence line and the rights
+//               basis then name the copy, not the publisher's page
+//     fromPdf   { file, tables?, references? }: what Cambridge Core's page does not give as the paper prints it, read
+//               from the publisher's PDF (`file`, fetched beside the page and kept as pa-<slug>.pdf); the rest is the
+//               page's, since the PDF's text layer runs the words of some lines together (Paluck, Green and Green's,
+//               19 December 2026):
+//                 tables { <id>: { page, caption, last, lines? } }: a table the page sets as a picture only (its
+//                   div.table-wrap-ada holds no table): its rows from pdftotext's table mode, on its page, from the line
+//                   after its caption (`caption`, the label it starts with; `lines`, its lines, 1 unless said) to its
+//                   last row `last`; the caption is the page's
+//                 references { page, drop }: the reference list as the PDF prints it, where the page sets its entries
+//                   in a style of its own ("O’Meara, K." for the printed "K. O’Meara"): pdftotext's layout mode from
+//                   the heading "References" on `page` to the PDF's end, the lines `drop` (regexps: the running heads
+//                   and feet) left out; an entry starts at the page's least indent and its other lines hang. A word a
+//                   line's end splits after a hyphen is joined as the page's own reference list spells it (with its
+//                   hyphen or without), and one it spells neither way, or both, is an error; the entries must be as
+//                   many as the page's
 //     opening   the title VM gives the paper's opening section where the paper prints it with no heading of its own
 //               (its text stands straight after the abstract): a chapter of its own, numbered 1, so the abstract
 //               keeps only the abstract (19 December 2026, Bieber's paper, whose first section has no heading)
@@ -40,6 +60,9 @@ export const paperFile = (cache, entry) => join(cache, `pa-${entry.slug}.${entry
     check's page, an error), which is never kept. Nothing is done to get round a refusal. */
 export async function fetchPaper(cache, entry, { refresh = false } = {}) {
   const file = paperFile(cache, entry), p = entry.paper;
+  // (the publisher's PDF beside its page, for what the page does not give as the paper prints it: paper.fromPdf, 19
+  // December 2026)
+  if (p.fromPdf) await fetchPaper(cache, { slug: entry.slug, paper: { doi: p.doi, form: 'pdf', file: p.fromPdf.file } }, { refresh });
   if (!refresh && existsSync(file)) return file;
   mkdirSync(cache, { recursive: true });
   const url = p.file || p.page;
@@ -47,7 +70,17 @@ export async function fetchPaper(cache, entry, { refresh = false } = {}) {
     try {
       const r = await fetch(url, { headers: UA, redirect: 'follow', signal: AbortSignal.timeout(60000) });
       if (!r.ok) throw new Error(`HTTP ${r.status} (the publisher refused: nothing is done to get round it)`);
-      const buf = Buffer.from(await r.arrayBuffer());
+      let buf = Buffer.from(await r.arrayBuffer());
+      // A repository's file service that answers with the file's address rather than the file (Nasjonalt vitenarkiv's
+      // filelink: { type: "PresignedUriResponse", id: <a temporary address> }, 19 December 2026): the address is
+      // fetched, and kept nowhere.
+      if (p.form === 'pdf' && /json/.test(r.headers.get('content-type') || '')) {
+        const j = JSON.parse(buf.toString('utf8'));
+        if (j.type !== 'PresignedUriResponse' || !/^https:\/\//.test(j.id || '')) throw new Error('the response is not the paper');
+        const f = await fetch(j.id, { headers: UA, redirect: 'follow', signal: AbortSignal.timeout(60000) });
+        if (!f.ok) throw new Error(`HTTP ${f.status} (the repository refused: nothing is done to get round it)`);
+        buf = Buffer.from(await f.arrayBuffer());
+      }
       if (p.form === 'pdf' ? buf.subarray(0, 5).toString() !== '%PDF-' : !buf.toString('utf8').includes(p.doi)) throw new Error('the response is not the paper');
       writeFileSync(file, buf);
       console.log(`downloaded ${url} (${buf.length.toLocaleString('en-GB')} bytes) to ${file}`);
@@ -177,12 +210,44 @@ function ubiquity(html) {
                next line with no space, its hyphens kept (an address breaks with no hyphen of the typesetter's), when
                the next line goes on with a small letter, a digit, a mark of an address or a word with a "/" in it
                (19 December 2026; Regimes of the World, built before, does not set it)
+   An Elsevier PDF (Vakulchuk, Overland and Scholten's, 19 December 2026, NUPI's copy) needs five more, which no paper
+   before it sets:
+     glyphs    [{ find, to }]: characters the PDF's text layer does not map, put back as the page prints them, on each
+               page's text before it is split into lines (the raw, the layout and the table modes alike), then set in
+               Unicode's composed form: TeX's accents, which the layer gives as U+FFFD (the acute, the grave) or "€" (the
+               diaeresis) before the line that holds their letter, and its degree sign; `find` a string or a regexp,
+               `to` the text, "$1" its letter
+     softHyphens true: a line that ends in a soft hyphen (U+00AD, the typesetter's) runs on into the next with no
+               hyphen, and one that ends in "-" keeps it (the word's own: "energy-related")
+     notes     false: the paper has no footnotes, so no number at a page's foot or after a word is a note's; 'tight':
+               a note's number at the page's foot is set close to its first word, a capital ("1This paper …": a
+               Springer PDF, de Haas's, 19 December 2026)
+     entries   a regexp for the line that starts an entry of a list that `hanging` names (a numbered reference list,
+               "[12] …"), in place of where the line stands on the page
+     tables    `lines` (the caption's lines, 1 unless said) and `cols` ([from, to]: the characters of each line of the
+               table mode that hold the table, where the page sets it in one column beside the text of the other);
+               `modeLast`, the table's last line as the table mode gives it, where it sets that row's cells on one
+               line and the text layer each on its own (de Haas's Table 2, 19 December 2026)
+     bullets   a regexp for the first line of a bulleted item that runs over more lines than one: it starts a paragraph,
+               and the lines after it go on in it (de Haas's, 19 December 2026: its bullet a glyph, put back as "•")
+     runOn     lines that go on with the paragraph before them, where the page they start sets them in from the edge
+               after a line that ends as a sentence may (de Haas's, after Fig. 1 at a page's foot)
+     spacedDashes true: a line that ends in a dash with a space before it (a dash that sets words apart, " – ") runs on
+               into the next with a space, not closed up as a range's dash is ("1970–2000")
+     skip     `block` true: the line VM writes stands as a paragraph of its own where the skipped lines stood, and
+               ends the paragraph before it though that paragraph's sentence goes on (a block quotation credited to
+               another, left out)
    A footnote is the lines at a page's foot from the next note's number on; its mark in the text, the number set close
    after a word or a stop, becomes "[n]". A figure, a table or a caption that the page sets in the middle of a paragraph
    stands after the paragraph. */
 function pdfForm(file, entry) {
   const P = entry.paper.pdf, bin = process.env.PDFTOTEXT || 'pdftotext';
-  const run = args => execFileSync(bin, ['-enc', 'UTF-8', ...args, file, '-'], { maxBuffer: 1 << 28, stdio: ['ignore', 'pipe', 'ignore'] }).toString('utf8');
+  // the characters the text layer does not map, put back on each page (glyphs; none on the papers before 19 December 2026)
+  const glyphs = page => (P.glyphs || []).reduce((s, g) => s.split('\r\n').join('\n').replace(typeof g.find === 'string' ? new RegExp(g.find.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'g') : g.find, g.to), page).normalize('NFC');
+  const run = args => {
+    const t = execFileSync(bin, ['-enc', 'UTF-8', ...args, file, '-'], { maxBuffer: 1 << 28, stdio: ['ignore', 'pipe', 'ignore'] }).toString('utf8');
+    return P.glyphs ? t.split('\f').map(glyphs).join('\f') : t;
+  };
   const raw = run(['-raw']).split('\f'), lay = run(['-table']).split('\f');
   const squash = s => s.replace(/\s+/g, ' ').trim();
   // Where each line starts on its page: at its column's edge (of the places where three lines or more start, each one with
@@ -221,21 +286,26 @@ function pdfForm(file, entry) {
       const c = tb.caption ? lines.findIndex(l => typeof l === 'string' && l.startsWith(tb.caption)) : lines.findIndex(l => l === tb.first);
       const e = lines.indexOf(tb.last, Math.max(c, 0));
       if (c < 0 || e < 0) throw new Error(`page ${pno}: table "${tb.caption || tb.first}" not found`);
-      const L = lay[pi].split(/\r?\n/);
-      const lc = tb.caption ? L.findIndex(l => squash(l).startsWith(tb.caption)) : L.findIndex(l => squash(l) === tb.first) - 1;
-      const le = L.findIndex((l, k) => k > lc && squash(l) === tb.last);
+      // (a table the page sets in one column: only its characters of each line, `cols`)
+      const L = lay[pi].split(/\r?\n/).map(l => (tb.cols ? l.slice(tb.cols[0], tb.cols[1]) : l));
+      let lc = tb.caption ? L.findIndex(l => squash(l).startsWith(tb.caption)) : L.findIndex(l => squash(l) === tb.first) - 1;
+      // a caption of more lines than one: its other lines are not the table's (the table mode sets blank lines between)
+      const capLines = tb.lines || 1;
+      for (let k = 1; k < capLines && lc >= 0; k++) { do lc++; while (lc < L.length && !squash(L[lc])); }
+      const le = L.findIndex((l, k) => k > lc && squash(l) === (tb.modeLast || tb.last));
       if (lc < -1 || le < 0) throw new Error(`page ${pno}: table "${tb.caption || tb.first}" not found in the table mode`);
       const after = tb.after || 0, block = [];
-      if (tb.caption) block.push({ t: 'caption', text: lines[c] });
+      if (tb.caption) block.push({ t: 'caption', text: lines.slice(c, c + capLines).join(' ') });
       block.push({ t: 'table', text: L.slice(lc + 1, le + 1).join('\n') });
       if (after) block.push({ t: 'caption', text: lines.slice(e + 1, e + 1 + after).join(' ') });
       lines.splice(c, e + 1 + after - c, ...block);
     }
     // footnotes: from the next note's number at the foot of the page
-    const k = lines.findIndex(l => typeof l === 'string' && new RegExp(`^${nextNote} \\S`).test(l));
+    // (a note's number set close to its first word, notes 'tight': "1This paper …", a capital after it)
+    const k = P.notes === false ? -1 : lines.findIndex(l => typeof l === 'string' && new RegExp(P.notes === 'tight' ? `^${nextNote}(?=\\p{Lu})` : `^${nextNote} \\S`, 'u').test(l));
     if (k >= 0) {
       for (const l of lines.splice(k)) {
-        const m = typeof l === 'string' && l.match(new RegExp(`^${nextNote} (.*)$`));
+        const m = typeof l === 'string' && l.match(new RegExp(P.notes === 'tight' ? `^${nextNote}(\\p{Lu}.*)$` : `^${nextNote} (.*)$`, 'u'));
         if (m) { items.push({ t: 'note', num: nextNote++, lines: [m[1]] }); continue; }
         if (typeof l !== 'string') throw new Error(`page ${pno}: a figure or table among the notes`);
         items.at(-1).lines.push(l);
@@ -247,7 +317,7 @@ function pdfForm(file, entry) {
   for (const s of P.skip || []) {
     const i = items.findIndex(x => x.text === s.from), j = items.findIndex((x, k) => k >= i && x.text === s.to);
     if (i < 0 || j < 0) throw new Error(`skip "${s.from}" … "${s.to}" not found`);
-    items.splice(i, j - i + 1, ...(s.line ? [{ t: 'rules', text: s.line }] : []));
+    items.splice(i, j - i + 1, ...(s.line ? [{ t: 'rules', text: s.line, ...(s.block ? { block: true } : {}) }] : []));
   }
   // the words the text prints with a hyphen, for the ends of lines
   const words = new Map(), count = w => words.get(w.toLowerCase()) || 0;
@@ -256,13 +326,17 @@ function pdfForm(file, entry) {
   const join = (a, b) => {
     // an address split by the line's end (its last word an address, the next line not a new sentence's capital)
     if (P.addresses && /(?:^|\s)(?:https?:\/\/|www\.)\S*$/.test(a) && (/^[\p{Ll}\d\-/._?=&%#~]/u.test(b) || /^[^\s/]*\/\S/.test(b))) return a + b;
+    // the typesetter's soft hyphen goes; a hyphen of the word's own stays (softHyphens)
+    if (P.softHyphens) { if (a.endsWith('­')) return a.slice(0, -1) + b; if (/\p{L}-$/u.test(a)) return a + b; }
     const m = a.match(/(\p{L}+)-$/u);
     if (m) {
       const w2 = b.match(/^\p{L}+/u)?.[0] || '';
       const hy = `${m[1]}-${w2}`;
       return keep.has(hy.toLowerCase()) || count(hy) > count(m[1] + w2) ? a + b : a.slice(0, -1) + b;
     }
-    // a line that ends in a dash, a slash or a variable's "_" runs on, and so does an address split before its "/"
+    // a line that ends in a dash, a slash or a variable's "_" runs on, and so does an address split before its "/"; a
+    // dash set apart by a space before it ("the limited – but real –") keeps its space after (spacedDashes: de Haas's)
+    if (P.spacedDashes && / [—–]$/.test(a)) return `${a} ${b}`;
     return /[—–/_]$/.test(a) || (/^\//.test(b) && /https?:\/\/\S*$/.test(a)) ? a + b : `${a} ${b}`;
   };
   const ends = l => /[.?!:”"’)\]]\d{0,2}$/.test(l); // a sentence's end, a note's mark after it too
@@ -273,7 +347,7 @@ function pdfForm(file, entry) {
   for (let i = 0; i < items.length; i++) {
     const x = items[i];
     if (x.t === 'note') { blocks.push({ t: 'note', num: x.num, text: x.lines.reduce(join) }); continue; }
-    if (x.t !== 'line') { if (para && !ends(last)) pending.push(x); else { close(); blocks.push(x); } continue; }
+    if (x.t !== 'line') { if (para && (!ends(last) || (P.runOn || []).includes(items.slice(i + 1).find(y => y.t === 'line')?.text)) && !x.block) pending.push(x); else { close(); blocks.push(x); } continue; }
     const two = items[i + 1]?.t === 'line' ? `${x.text} ${items[i + 1].text}` : null;
     const head = two in H ? two : x.text in H ? x.text : null;
     if (head) {
@@ -289,7 +363,10 @@ function pdfForm(file, entry) {
     }
     const k = key(x.text), item = l => (P.items || []).some(re => re.test(l));
     if (para && (item(x.text) || item(last))) close();
-    else if (para && (hang ? atEdge.has(k) && !indented.has(k) : ends(last) && indented.has(k) && !atEdge.has(k))) close();
+    // (a bulleted item of more lines than one starts a paragraph; a line the paper runs on from the page before stays in it)
+    else if (para && P.bullets && P.bullets.test(x.text)) close();
+    else if (para && (P.runOn || []).includes(x.text)) { /* runs on */ }
+    else if (para && (hang ? (P.entries ? P.entries.test(x.text) : atEdge.has(k) && !indented.has(k)) : ends(last) && indented.has(k) && !atEdge.has(k))) close();
     para = para ? join(para, x.text) : x.text;
     last = x.text;
   }
@@ -297,7 +374,7 @@ function pdfForm(file, entry) {
   // the notes' marks, in the order of the notes
   let n = 1;
   const KEEP = '\u0004', kept = P.notMarks || [];
-  for (const b of blocks.filter(b => b.t === 'p' || b.t === 'abstract' || b.t === 'h3')) {
+  for (const b of blocks.filter(b => P.notes !== false && (b.t === 'p' || b.t === 'abstract' || b.t === 'h3'))) {
     kept.forEach((s, k) => { b.text = b.text.split(s).join(`${KEEP}${k}${KEEP}`); });
     b.text = b.text.replace(/([\p{L})\].,;:”’])(\d{1,2})(?=[\s,;:)]|$)/gu, (m, c, d, at, s) => {
       if (+d !== n || (/[.,;:]/.test(c) && /\d/.test(s[at - 1] || ''))) return m;
@@ -322,7 +399,7 @@ function pdfForm(file, entry) {
    "fulltextNote" (id fnN; marked in the text by a.xref.fn, the page's own numerals i, ii … given as N), and the
    references the items of div#references-list. A citation's screen-reader words ("Reference Homer-Dixon and
    Rockström") and a reference's search links (Google Scholar, CrossRef …) are the page's, not the paper's: dropped. */
-function cambridge(html) {
+function cambridge(html, entry, file) {
   const blocks = [];
   const drop = [/<span class="show-for-sr">[\s\S]*?<\/span>/g, /<a class='ref-link'[\s\S]*?<\/a>/g, /<a class="ref-link"[\s\S]*?<\/a>/g];
   // footnotes are fnN; a paper with endnotes has enN (19 December 2026, Bieber's paper)
@@ -366,6 +443,23 @@ function cambridge(html) {
         void rest;
         continue;
       }
+      // a table set as a picture only: its caption from the page, its rows from the publisher's PDF (paper.fromPdf,
+      // 19 December 2026, Paluck, Green and Green's)
+      if (cls === 'table-wrap-ada') {
+        const id = (el.attrs.match(/id="([^"]*)"/) || [])[1], tb = entry.paper.fromPdf?.tables?.[id];
+        const cap = elements(el.inner, ['div']).find(d => /class="caption"/.test(d.attrs));
+        if (!cap || /<table\b/i.test(el.inner) || /table-wrap-foot/.test(el.inner) || !tb) throw new Error(`cambridge-html: the table ${id} is not a picture with a caption that paper.fromPdf reads`);
+        blocks.push({ t: 'caption', text: text(cap.inner.replace(/<\/span>\s*<p/, '</span> <p')) }, { t: 'table', text: typesetTable(pdfTable(pdfOf(file), tb)) });
+        continue;
+      }
+      // a formula set apart: the page's TeX (which its MathJax draws) on one line, a paragraph of its own (19 December
+      // 2026, Paluck, Green and Green's two)
+      if (cls === 'disp-formula') {
+        const tex = el.inner.match(/<span class="tex-math[^"]*">([\s\S]*?)<\/span>/);
+        if (!tex) throw new Error('cambridge-html: a formula with no TeX');
+        blocks.push({ t: 'p', text: texLine(decode(tex[1])) });
+        continue;
+      }
       if (/^(caption|figure-thumb)$/.test(cls)) continue;
       // a quotation set apart (an epigraph): its paragraphs, then its attribution (span.attrib) a line of its own, as
       // the page sets it (19 December 2026, Bieber's paper)
@@ -392,10 +486,95 @@ function cambridge(html) {
   }
   const refs = html.slice(at(/<div id="references-list"/, 'the references'));
   blocks.push({ t: 'h2', text: 'References' });
-  for (const m of refs.matchAll(/<div class="circle-list__item__grouped__content" id="reference-(\d+)-content">/g)) {
-    blocks.push({ t: 'ref', text: text(elements(refs.slice(m.index), ['div'])[0].inner) });
-  }
+  const pageRefs = [...refs.matchAll(/<div class="circle-list__item__grouped__content" id="reference-(\d+)-content">/g)].map(m => text(elements(refs.slice(m.index), ['div'])[0].inner));
+  // (the list as the PDF prints it, where the page restyles it: paper.fromPdf.references, 19 December 2026)
+  const R = entry?.paper.fromPdf?.references;
+  for (const r of R ? pdfReferences(pdfOf(file), R, pageRefs) : pageRefs) blocks.push({ t: 'ref', text: r });
   return blocks;
+}
+
+/** A formula's TeX on one line, in the plain notation of mathematics typed: a fraction "(a) / (b)" (a single letter
+    or number without its brackets), a root "√(…)", a subscript "_x" or "_(xy)", a power "^2", the Greek letters and
+    the minus sign as characters; the spacing commands go. A command it does not know is an error, so nothing is
+    guessed (19 December 2026, Paluck, Green and Green's two formulas). */
+const TEX = { mu: 'μ', sigma: 'σ', displaystyle: '', left: '', right: '', ',': '' };
+export function texLine(tex) {
+  const s = tex.trim().replace(/^\$\$|\$\$$/g, '');
+  let i = 0;
+  const wrap = x => (/^[\p{L}\d]+$/u.test(x) ? x : `(${x})`);
+  const atom = () => {
+    while (s[i] === ' ') i++;
+    if (s[i] === '{') { i++; return seq(true); }
+    if (s[i] === '\\') return command();
+    return s[i++];
+  };
+  const command = () => {
+    const m = s.slice(i).match(/^\\([a-zA-Z]+|,)\s*/);
+    if (!m) throw new Error(`texLine: "${s.slice(i, i + 12)}"`);
+    i += m[0].length;
+    if (m[1] === 'sqrt') return `√(${atom()})`;
+    if (!(m[1] in TEX)) throw new Error(`texLine: the command \\${m[1]} is not known`);
+    return TEX[m[1]];
+  };
+  function seq(inBrace) {
+    let out = '';
+    while (i < s.length) {
+      const c = s[i];
+      if (c === '}') { if (!inBrace) throw new Error('texLine: a "}" too many'); i++; break; }
+      if (s.startsWith('\\over', i) && !/[a-z]/i.test(s[i + 5] || '')) { i += 5; const den = seq(inBrace); return `${wrap(out.trim())} / ${wrap(den.trim())}`; }
+      if (c === '_' || c === '^') { i++; const a = atom().trim(); out += `${c}${a.length > 1 ? `(${a})` : a}`; continue; }
+      if (c === '-' || c === '+' || c === '=') { i++; out += ` ${c === '-' ? '−' : c} `; continue; }
+      if (c === ' ') { i++; continue; }
+      out += atom();
+    }
+    return out.replace(/\s+/g, ' ').replace(/\(\s+/g, '(').replace(/\s+\)/g, ')');
+  }
+  return seq(false).trim();
+}
+
+/* The publisher's PDF beside a page (paper.fromPdf): its pages from `first` (to `last`, or the end) in one of
+   pdftotext's modes, the typesetter's ligatures ("ﬁ") set as their letters. */
+const pdfOf = file => file.replace(/\.html$/, '.pdf');
+const pdfText = (pdf, mode, first, last) => execFileSync(process.env.PDFTOTEXT || 'pdftotext', ['-enc', 'UTF-8', mode, '-f', String(first), ...(last ? ['-l', String(last)] : []), pdf, '-'], { maxBuffer: 1 << 26, stdio: ['ignore', 'pipe', 'ignore'] })
+  .toString('utf8').replace(/[ﬀ-ﬄ]/g, c => c.normalize('NFKC'));
+const squashed = s => s.replace(/\s+/g, ' ').trim();
+
+/** The reference list as the PDF prints it (paper.fromPdf.references; the head of this file says how), checked
+    against the page's list (`pageRefs`), whose spelling of a word split at a line's end decides its hyphen. */
+function pdfReferences(pdf, { page, drop = [] }, pageRefs) {
+  const entries = [];
+  let begun = false;
+  for (const pg of pdfText(pdf, '-layout', page).split('\f')) {
+    let lines = pg.split(/\r?\n/).filter(l => squashed(l) && !drop.some(re => re.test(squashed(l))));
+    if (!begun) { const i = lines.findIndex(l => squashed(l) === 'References'); if (i < 0) throw new Error(`references: no heading "References" on page ${page}`); lines = lines.slice(i + 1); begun = true; }
+    if (!lines.length) continue;
+    const indent = l => l.match(/^ */)[0].length, edge = Math.min(...lines.map(indent));
+    for (const l of lines) { if (indent(l) <= edge + 2 || !entries.length) entries.push([squashed(l)]); else entries.at(-1).push(squashed(l)); }
+  }
+  const witness = pageRefs.join(' ').toLowerCase();
+  const join = (a, b) => {
+    const m = a.match(/([\p{L}-]*\p{L})-$/u);
+    if (m) {
+      const w2 = (b.match(/^[\p{L}-]*\p{L}/u) || [''])[0], hy = `${m[1]}-${w2}`.toLowerCase(), one = `${m[1]}${w2}`.toLowerCase();
+      const H = witness.includes(hy), O = witness.includes(one);
+      if (H === O) throw new Error(`references: "${m[1]}-" + "${w2}" is spelled ${H ? 'both ways' : 'neither way'} in the page's list`);
+      return H ? a + b : a.slice(0, -1) + b;
+    }
+    // an address split after its "/" or within its DOI ("https://doi.org/10." "1017/…") runs on
+    return /\/$/.test(a) || (/https?:\/\/\S*\.$/.test(a) && /^\d/.test(b)) ? a + b : `${a} ${b}`;
+  };
+  const out = entries.map(e => typeset(e.reduce(join)));
+  if (out.length !== pageRefs.length) throw new Error(`references: the PDF has ${out.length} entries, the page ${pageRefs.length}`);
+  return out;
+}
+
+/** A table's rows from a PDF's page in pdftotext's table mode (paper.fromPdf.tables): the lines after its caption's
+    (the table mode sets blank lines between) to its last row, blank lines left out. */
+function pdfTable(pdf, { page, caption, last, lines = 1 }) {
+  const squash = squashed, L = pdfText(pdf, '-table', page, page).split(/\r?\n/).filter(l => squash(l));
+  const c = L.findIndex(l => squash(l).startsWith(caption)), e = L.findIndex((l, k) => k >= c + lines && squash(l) === last);
+  if (c < 0 || e < 0) throw new Error(`page ${page}: the table "${caption}" … "${last}" was not found in the PDF's table mode`);
+  return L.slice(c + lines, e + 1).join('\n');
 }
 
 const FORMS = { 'ubiquity-html': ubiquity, 'cambridge-html': cambridge, pdf: pdfForm };
@@ -404,7 +583,7 @@ const FORMS = { 'ubiquity-html': ubiquity, 'cambridge-html': cambridge, pdf: pdf
 export function paperBlocks(entry, file) {
   const form = FORMS[entry.paper.form];
   if (!form) throw new Error(`${entry.slug}: paper.form "${entry.paper.form}" is not one of ${Object.keys(FORMS).join(', ')}`);
-  return entry.paper.form === 'pdf' ? form(file, entry) : form(readFileSync(file, 'utf8'), entry);
+  return entry.paper.form === 'pdf' ? form(file, entry) : form(readFileSync(file, 'utf8'), entry, file);
 }
 
 /* ---------- blocks to chapters ---------- */
@@ -451,7 +630,8 @@ export function paperChapters(entry, blocks) {
     if (b.t === 'caption') {
       ch.ps.push({ kind: 'para', text: b.text });
       const label = b.text.match(/^(Figure|Fig\.|Table)\s*(\d+)/i);
-      if (/^fig/i.test(label?.[1] || '')) ch.ps.push({ kind: 'para', text: `Figure ${label[2]} is not reproduced here: it is on the publisher’s page, ${p.page}.`, ...RULES });
+      // (a paper read in a repository's copy of the published PDF, paper.copy: the figure is in that PDF, 19 December 2026)
+      if (/^fig/i.test(label?.[1] || '')) ch.ps.push({ kind: 'para', text: `Figure ${label[2]} is not reproduced here: ${p.copy && p.form === 'pdf' ? `it is in the published PDF, ${p.copy.page}` : `it is on the publisher’s page, ${p.page}`}.`, ...RULES });
       continue;
     }
     if (b.t === 'table') { ch.ps.push({ kind: 'verse', text: b.text }); continue; }

@@ -1,0 +1,298 @@
+Renewable energy and geopolitics: A review: the cast — 194 names the lake does not know, seen at least twice (Wikidata: 0 requests, 1382 answers from the cache)
+  resolved 56 into 42 records: 42 auto (fed to the lake), 0 review (fed once a human flips them); 74 unresolved; 64 skipped by the overrides
+  threshold 0.75; 120 overrides; era 1950–2019, names bound to 2020 (2020 for a name only a note uses)
+
+Auto: fed to the lake: 42
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.61  Q6026842   person       1973–       Overland (29) + Overland I                      Indra Øverland — Norwegian political scientist
+  0.50  Q7518566   person       1958–       Dalby S (15) + Dalby                            Simon Dalby — Irish geographer
+  0.69  Q103843213 person       1974–       Criekemans (14) + Criekemans D                  David Criekemans — Belgian political scientist
+  0.83  Q392739    organisation 2009–       IRENA (13) + International Renewable Energy Ag  International Renewable Energy Agency — international organization
+  0.57  Q113716553 person       1969–       Westphal (13) + Westphal K                      Kirsten Westphal — German political scientist
+  0.71  Q69235     place                    Cham (12)                                       Cham — municipality in the canton of Zug in Switzerland
+  0.67  Q6809043   person       1969–       O’Sullivan (12) + O’Sullivan M                  Meghan O'Sullivan — American academic and corporate director, Professor, Harvard University Kenned
+  0.86  Q1508259   work         1851–       Routledge (10)                                  Routledge — British multinational academic publisher founded in 1836
+  0.71  Q21096327  null         2015–       Springer Nature (10)                            Springer Nature — academic publisher
+  0.71  Q1176391   person       1955–       Rothkopf (8)                                    David Rothkopf — American writer and foreign policy strategist
+  0.51  Q67207802  person                   Bazilian M (7) + Bazilian                       Morgan Bazilian — American professor
+  0.78  Q826700    organisation 1974–       IEA (7) + International Energy Agency           International Energy Agency — autonomous intergovernmental organisation
+  0.69  Q3301372   person       1979–       Sovacool (7) + Sovacool B                       Benjamin K. Sovacool — American sustainability advocate
+  0.77  Q46        place                    Europe (6)                                      Europe — terrestrial continent located in north-western Eurasia
+  0.84  Q84        place        47–         London (6)                                      London — capital and largest city of England and the United Kingdom
+  0.63  Q100997932 person       1973–       Goldthau (5) + Goldthau A                       Andreas Goldthau — German political scientist
+  0.64  Q304878    null         1950–       NSF (5) + National Science Foundation           National Science Foundation — United States government agency
+  0.58  Q5550178   person       1962–       Ó Tuathail G (5) + Ó Tuathail                   Gerard Toal — Irish geographer
+  0.79  Q30        polity       1776–       USA (5)                                         United States — country located primarily in North America
+  0.70  Q55232875  person       1983–       Van de Graaf (5)                                Thijs Van de Graaf — political scientist
+  0.76  Q1519      place                    Abu Dhabi (4)                                   Abu Dhabi — capital city of the United Arab Emirates
+  0.55  Q94917     person       1969–       Dodds (4) + Dodds K                             Klaus Dodds — British academic
+  0.86  Q36600     place        1201–       Hague (4)                                       The Hague — city and municipality in South Holland, Netherlands, seat of the Dutch government
+  0.79  Q1666648   organisation 1990–       IISD (4)                                        International Institute for Sustainable Development — non-profit organization
+  0.81  Q7204      place                    Middle East (4)                                 Middle East — geopolitical region encompassing Egypt and most of Western Asia, including Iran
+  0.83  Q90        place        300 BC–     Paris (4)                                       Paris — capital and most populous city in France
+  0.66  Q714148    person       1947–       Yergin (4) + Yergin D                           Daniel Yergin — American author and speaker (born 1947)
+  0.79  Q13116     organisation 1944–       Benelux (3)                                     Benelux — politico-economic union between Belgium, the Netherlands and Luxembourg
+  0.85  Q965731    organisation 1853–       California Academy of Sciences (3)              California Academy of Sciences — natural history museum in San Francisco
+  0.64  Q602632    null         2009–       Desertec (3)                                    Desertec — organization planning to install solar panels in the Sahara
+  0.62  Q984212    place                    MENA (3)                                        Middle East and North Africa — Middle East and North Africa region
+  0.85  Q1076074   work         2000–       Palgrave Macmillan (3)                          Palgrave Macmillan — English publishing house
+  0.54  Q938959    person       1949–       Agnew (2)                                       John A. Agnew — American British-born geographer
+  0.59  Q289256    null         2001–       EUISS (2)                                       European Union Institute for Security Studies — agency of the European Union
+  0.59  Q503010    null         1979–       Federal Emergency Management Agency (2)         Federal Emergency Management Agency — United States disaster response agency, part of Department o
+  0.60  Q1353915   person       1963–       Gawel (2)                                       Erik Gawel — German economist
+  0.51  Q6831919   person       1942–       Klare M (2)                                     Michael Klare — American writer
+  0.75  Q324555    organisation 1955–       Konrad Adenauer Stiftung (2)                    Konrad Adenauer Foundation — German political foundation
+  0.67  Q474194    person       1947–       Lovins (2)                                      Amory Lovins — American energy policy analyst
+  0.70  Q1693      place                    North Sea (2)                                   North Sea — marginal sea of the Atlantic Ocean
+  0.48  Q63301813  person       1980–       Pitron (2)                                      Guillaume Pitron — French journalist, author, researcher and documentary maker
+  0.64  Q371467    null         2004–       Scopus (2)                                      Scopus — online bibliographic database
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 29, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Overland": 'Q6026842', // Indra Øverland (in the shelf)
+  "Overland I": 'Q6026842', // Indra Øverland (in the shelf)
+  "Dalby S": 'Q7518566', // Simon Dalby (in the shelf)
+  "Dalby": 'Q7518566', // Simon Dalby (in the shelf)
+  "Criekemans": 'Q103843213', // David Criekemans (in the shelf)
+  "Criekemans D": 'Q103843213', // David Criekemans (in the shelf)
+  "Westphal": 'Q113716553', // Kirsten Westphal (in the shelf)
+  "Westphal K": 'Q113716553', // Kirsten Westphal (in the shelf)
+  "O’Sullivan": 'Q6809043', // Meghan O'Sullivan (in the shelf)
+  "O’Sullivan M": 'Q6809043', // Meghan O'Sullivan (in the shelf)
+  "Rothkopf": 'Q1176391', // David Rothkopf (in the shelf)
+  "Bazilian M": 'Q67207802', // Morgan Bazilian (in the shelf)
+  "Bazilian": 'Q67207802', // Morgan Bazilian (in the shelf)
+  "Sovacool": 'Q3301372', // Benjamin K. Sovacool (in the shelf)
+  "Sovacool B": 'Q3301372', // Benjamin K. Sovacool (in the shelf)
+  "Goldthau": 'Q100997932', // Andreas Goldthau (in the shelf)
+  "Goldthau A": 'Q100997932', // Andreas Goldthau (in the shelf)
+  "Ó Tuathail G": 'Q5550178', // Gerard Toal (in the shelf)
+  "Ó Tuathail": 'Q5550178', // Gerard Toal (in the shelf)
+  "Van de Graaf": 'Q55232875', // Thijs Van de Graaf (in the shelf)
+  "Dodds": 'Q94917', // Klaus Dodds (in the shelf)
+  "Dodds K": 'Q94917', // Klaus Dodds (in the shelf)
+  "Yergin": 'Q714148', // Daniel Yergin (in the shelf)
+  "Yergin D": 'Q714148', // Daniel Yergin (in the shelf)
+  "Agnew": 'Q938959', // John A. Agnew (in the shelf)
+  "Gawel": 'Q1353915', // Erik Gawel (in the shelf)
+  "Klare M": 'Q6831919', // Michael Klare (in the shelf)
+  "Lovins": 'Q474194', // Amory Lovins (in the shelf)
+  "Pitron": 'Q63301813', // Guillaume Pitron (in the shelf)
+
+Skipped by the overrides: 64
+  "Scholten" (23) → Q474193 Hendrik Jacobus Scholten: Daniel Scholten, the third author (Scholten [125]; Scholten and Bosman [54]): Q133265809 “Daniel Scholten” has no description, nothing ties it to him (19 December 2026); not the painter
+  "York" (18) → Q42462 York: New York, a place of publication in the references (“New York: Routledge”): not the English city
+  "Bosman" (12) → Q18983217 Monique T. M. Bosman: Rick Bosman of the references: no item read is plainly theirs (19 December 2026)
+  "Sweijs" (9) → Q4769 Anthony Sweijs: Tim Sweijs of the Hague Centre for Strategic Studies (Sweijs et al. [70]): Q124644068 “T. Sweijs” has no description, nothing ties it to him (19 December 2026)
+  "Månsson" (6) → Q2254365 Fabian Månsson: André Månsson of the references: no item read is plainly theirs (19 December 2026)
+  "Ridder" (6) → Q986100 Ridder: Marjolein de Ridder of the Hague Centre for Strategic Studies (De Ridder [69]): not the town in Kazakhstan; no item read is plainly hers
+  "Hache" (5) → Q349566 Hachette: Emmanuel Hache of the references: no item read is plainly theirs (19 December 2026)
+  "Freeman" (4) → Q234762 Cathy Freeman: Duncan Freeman of the references: no item read is plainly theirs (19 December 2026)
+  "Institute" (4) → Q83259 École Normale Supérieure: a word of the text (a month, a word that opens a sentence, a heading’s or a table’s word), not a name
+  "Johansson" (4) → Q2448446 Aksel Airo: Bengt Johansson of the references: no item read is plainly theirs (19 December 2026)
+  "October" (4) → Q124307785 October: a word of the text (a month, a word that opens a sentence, a heading’s or a table’s word), not a name
+  "Tynkkynen" (4) → Q2028304 Oras Tynkkynen: two people: Nina Tynkkynen (Tynkkynen et al. [73]) and Veli-Pekka Tynkkynen (Koch and Tynkkynen [146]); not the Finnish politician
+  "Bosman R" (3) → Q123712154 Bosman Riadi: Rick Bosman of the references: no item read is plainly theirs (19 December 2026)
+  "Buijs" (3) → Q53499111 Cornelis Buys: Bert Buijs of the references: no item read is plainly theirs (19 December 2026)
+  "Defensa" (3) → Q111015549 Defensa d'una forma. Poesia completa 1976-2018: a word of the text (a month, a word that opens a sentence, a heading’s or a table’s word), not a name
+  "Exner" (3) → Q5724068 Q5724068: Andreas Exner of the references: no item read is plainly theirs (19 December 2026)
+  "Gulf" (3) → Q12630 Gulf of Mexico: the Persian Gulf and the Gulf monarchies of the references’ titles: not the Gulf of Mexico
+  "Hurd" (3) → Q57858 Hurdal Municipality: Alan Hurd of the references: no item read is plainly theirs (19 December 2026)
+  "Laird" (3) → Q1320597 Laird Hamilton: Frank Laird of the references: no item read is plainly theirs (19 December 2026)
+  "Northern European" (3) → Q21200 Germanic languages: an adjective or a people’s name: peoples are counted and left, as in the other books’ casts
+  "Pascual" (3) → Q455683 Pascual Ortiz Rubio: Carlos Pascual (Pascual [123], the Center on Global Energy Policy): two items of the name read, neither plainly the author of the chapter
+  "Schuster" (3) → Q2337635 Stefan Schuster: the publisher Simon & Schuster, in the references
+  "Simon" (3) → Q33923 Saint Peter: the publisher Simon & Schuster, in the references: not the apostle
+  "Umbach" (3) → Q6272294 Jonas Umbach: Frank Umbach (the item of the name is a historian of the modern age) of the references: no item read is plainly theirs (19 December 2026)
+  "American" (2) → Q32396 American Airlines: an adjective or a people’s name: peoples are counted and left, as in the other books’ casts
+  "Amineh" (2) → Q3675519 Amineh Kakabaveh: Mehdi Parvizi Amineh of the references: no item read is plainly theirs (19 December 2026)
+  "Bridge" (2) → Q49174 Bridgeport: Gavin Bridge of the references: no item read is plainly theirs (19 December 2026)
+  "Burke" (2) → Q2725777 Burke: Matthew Burke of the references: no item read is plainly theirs (19 December 2026)
+  "Center" (2) → Q60 New York City: a word of the text (a month, a word that opens a sentence, a heading’s or a table’s word), not a name
+  "Constructing" (2) → Q96343487 Constructing Crime: Perspectives on Making News and Social Problems: a word of the text (a month, a word that opens a sentence, a heading’s or a table’s word), not a name
+  "Daedalus" (2) → Q134756 Daedalus: the journal of the American Academy of Arts and Sciences, in the references [37], [136]: not the figure of Greek myth; no item of the journal read
+  "Doyle" (2) → Q2365237 Doyle: two people: Timothy Doyle (Chaturvedi and Doyle [34]) and Michael W. Doyle (Doyle [157])
+  "Energien" (2) → Q2744773 Energienaald: a word of the text (a month, a word that opens a sentence, a heading’s or a table’s word), not a name
+  "Furthermore" (2) → Q124845790 FURTHERMORE grants in publishing: a word of the text (a month, a word that opens a sentence, a heading’s or a table’s word), not a name
+  "Geogr" (2) → Q82794 region: a word of the text (a month, a word that opens a sentence, a heading’s or a table’s word), not a name
+  "Global Commission" (2) → Q1531590 Global Commission on Drug Policy: the Global Commission on the Geopolitics of Energy Transformation (c02-p22): no item of it read; not the drug-policy commission
+  "Habib" (2) → Q643348 Habib Bourguiba: Komal Habib of the references: no item read is plainly theirs (19 December 2026)
+  "Heinonen" (2) → Q714809 Eero Heinonen: Sirkka Heinonen and others (Heinonen et al. [152], Table 4’s credit): left with the table
+  "Huebner" (2) → Q125823291 Richard Fritz Paul Huebner: Christian Huebner of the references: no item read is plainly theirs (19 December 2026)
+  "International Council" (2) → Q653054 International Council of Museums: a part of the International Council on Mining and Metals (the list of abbreviations), not a name of its own
+  "International Institute" (2) → Q1206709 International Institute for Strategic Studies: a part of the International Institute for Sustainable Development, which is linked by its initials, not a name of its own
+  "Kim J" (2) → Q56226 Kim Jong-un: an author of the references: not Kim Jong-un
+  "Koch N" (2) → Q1114523 Nándor Koch: Natalie Koch of the references [143]: no item read is plainly hers (19 December 2026)
+  "Kostyuk" (2) → Q28535267 Marta Kostyuk: an author of the references (not the tennis player) of the references: no item read is plainly theirs (19 December 2026)
+  "Ladislaw S" (2) → Q710013 Ladislas Starevich: Sarah Ladislaw of the references: no item read is plainly theirs (19 December 2026)
+  "Lanham" (2) → Q16186770 Lanham Lyne: Lanham, Maryland, a place of publication in the references
+  "O’Lear" (2) → Q13366625 Nataly O'Leary: Shannon O’Lear of the references: no item read is plainly theirs (19 December 2026)
+  "Pavel" (2) → Q185841 Pavel Cebanu: Claudiu Pavel of the references: no item read is plainly theirs (19 December 2026)
+  "Pavel C" (2) → Q185841 Pavel Cebanu: Claudiu Pavel of the references: no item read is plainly his (19 December 2026)
+  "Peters" (2) → Q656 Saint Petersburg: Susanne Peters of the references: no item read is plainly theirs (19 December 2026)
+  "Ren" (2) → Q49225 Reno: a word of the text (a month, a word that opens a sentence, a heading’s or a table’s word), not a name
+  "Reusswig" (2) → Q1587538 Hartmut Reusswig: Fritz Reusswig of the references: no item read is plainly theirs (19 December 2026)
+  "Ridder M" (2) → Q5780827 Mogens Gøye: Marjolein de Ridder, in the references [69]: no item read is plainly hers
+  "Rowman" (2) → Q7372254 Rowman & Littlefield: the publisher Rowman & Littlefield, in the references
+  "Russian" (2) → Q159 Russia: an adjective or a people’s name: peoples are counted and left, as in the other books’ casts
+  "Sage" (2) → Q444567 Kay Sage: the publisher SAGE, a place of publication’s neighbour in the references (“Los Angeles: SAGE”)
+  "Schüler D" (2) → Q310213 Anton Graff: Doris Schüler of the references: no item read is plainly theirs (19 December 2026)
+  "Seck G" (2) → Q132106743 Q132106743: Gondia Seck of the references: no item read is plainly theirs (19 December 2026)
+  "September" (2) → Q230066 Petra Marklund: a word of the text (a month, a word that opens a sentence, a heading’s or a table’s word), not a name
+  "Stephens" (2) → Q79207 Stephens: Jennie Stephens of the references: no item read is plainly theirs (19 December 2026)
+  "Stiftung" (2) → Q324555 Konrad Adenauer Foundation: a part of the Konrad Adenauer Stiftung, in the references, not a name of its own
+  "Strategic Studies" (2) → Q1206709 International Institute for Strategic Studies: a part of the Hague Centre for Strategic Studies, a publisher of the references
+  "Strunz" (2) → Q60536 Thomas Strunz: Sebastian Strunz of the references: no item read is plainly theirs (19 December 2026)
+  "Territory" (2) → Q1649 Oklahoma: a word of the text (a month, a word that opens a sentence, a heading’s or a table’s word), not a name
+
+Unresolved: 74
+  "Scholten D" (16): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p54: [54] [Scholten D], Bosman R. The geopolitics of renewables; ex…
+  "Table" (10): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p11: …ing much more attention than renewables (see [Table] 1).
+  "Smith Stegen" (9): Wikidata has no item of that name
+        c03-p10: …72], Paltsev [98], Scholten and Bosman [54], [Smith Stegen] [99], Escribano [84], Freeman [85]). This ca…
+  "Escribano" (6): no candidate fits: Q88821117 Pilar Escribano (undated and little known (0 sitelinks): a namesake)
+        c03-p05: …political economy of fossil fuels” (p. 176). [Escribano] [84] lends further support to this view by e…
+  "Accessed" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p56: …/nasa/casi.ntrs.nasa.gov/19730018091.pdf, . [[Accessed] 12 August 2018].
+  "Res Soc Sci" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p03: …nergy: debunking four emerging myths. Energy [Res Soc Sci] 2019;49:36–40. https://www.sciencedirect.com…
+  "Smith Stegen K" (5): Wikidata has no item of that name
+        c07-p90: …90] Heinrich A, Kusznir J, Lis A, Pleines H, [Smith Stegen K], Szulecki K. Towards a common EU energy poli…
+  "Jaffe" (4): no candidate fits: Q102288585 Jaffè (undated and little known (0 sitelinks): a namesake); Q104109362 Jaffer Alsolaiss (undated and little known (0 sitelinks): a namesake); Q64913003 Jaffer Ajani (undated and little known (0 sitelinks): a namesake)
+        c02-p11: …nt and Gold [47], Klare [48, 49], Barnes and [Jaffe] [50], Harris [51], Yergin [52], Krane and Me…
+  "Moreover" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p06: …88], Buijs and Sievers [78], Rothkopf [77]). [Moreover], Pitron [89] holds a radical view and claims…
+  "Proedrou" (4): Wikidata has no item of that name
+        c03-p14: …e long-distance distribution of electricity ([Proedrou] [109], Sovacool [110]). These authors theref…
+  "Renew Sustain Energy Rev" (4): Wikidata has no item of that name
+        c07-p82: …uirements under 100% solar energy scenarios. [Renew Sustain Energy Rev] 2017;77:760–82.
+  "B Atom Sci" (3): Wikidata has no item of that name
+        c07-p98: …complicated geopolitics of renewable energy. [B Atom Sci] 2016;72 (6):390–5.
+  "Bradshaw M" (3): no candidate fits: Q4955117 Bradshaw Mountains (undated and little known (7 sitelinks): a namesake); Q31511242 Bradshaw Mountain (undated and little known (1 sitelinks): a namesake); Q31554089 Bradshaw Mountain (undated and little known (1 sitelinks): a namesake)
+        c07-p45: [45] Bridge G, Bouzarovski S, [Bradshaw M], Eyre N. Geographies of energy transition: s…
+  "Capellan-Perez" (3): Wikidata has no item of that name
+        c03-p04: …rs [78], Raman [79], Laird [80], Hache [81], [Capellan-Perez] et al. [82], Umbach [83]). This camp envisag…
+  "Conceptualizing" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p42: [42] Sovacool B, Mukherjee I. [Conceptualizing] and measuring energy security: a synthesized…
+  "Droege" (3): no candidate fits: Q34730837 Droege Creek (undated and little known (1 sitelinks): a namesake)
+        c02-p20: … Westphal [62], Casertano [63], Westphal and [Droege] [64], Huebner [65], Strunz and Gawel [66]; i…
+  "Energy Transformation" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p22: … the Global Commission on the Geopolitics of [Energy Transformation] under IRENA in 2018. The Commission’s findin…
+  "GeGaLo" (3): Wikidata has no item of that name
+        c02-v14: [GeGaLo]   The Index of Geopolitical Gains and Losses…
+  "Hache E" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p81: [81] [Hache E]. La géopolitique des énergies renouvelables:…
+  "LNG" (3): no candidate fits: Q29043995 Lecture Notes in Geoinformation and Cartography (undated and little known (0 sitelinks): a namesake)
+        c02-v14: …   The International Renewable Energy Agency [LNG]      Liquefied natural gas MENA     Middle E…
+  "Ministerio" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p21: …Defence published a report on the topic (see [Ministerio] de la Defensa [74]).
+  "O’Lear S" (3): Wikidata has no item of that name
+        c07-p32: [32] Dalby S, [O’Lear S]. Towards ecological geopolitics: climate cha…
+  "Paltsev" (3): no candidate fits: Q4342884 Paltsevo (undated and little known (8 sitelinks): a namesake); Q6745350 Paltsevaya (undated and little known (5 sitelinks): a namesake); Q4342878 Paltsevo (undated and little known (4 sitelinks): a namesake)
+        c03-p10: …gett [97], Sweijs et al. [70], Månsson [72], [Paltsev] [98], Scholten and Bosman [54], Smith Stegen…
+  "Proedrou F" (3): Wikidata has no item of that name
+        c07-p109: [109] [Proedrou F]. Are smart grids the key to EU energy securi…
+  "Resour Policy" (3): Wikidata has no item of that name
+        c07-p168: …influence in the global cobalt supply chain. [Resour Policy] 2019;62:317–23.
+  "Sievers" (3): no candidate fits: Q10859728 Sievers (undated and little known (7 sitelinks): a namesake)
+        c03-p04: …ng on fossil fuels (Rothkopf [77], Buijs and [Sievers] [78], Raman [79], Laird [80], Hache [81], Ca…
+  "Anthropocene" (2): no candidate fits: Q131439586 Anthropocene (first dated 2022, after 2020)
+        c07-p26: …alby S. Ecology, security, and change in the [Anthropocene]. Brown J World Aff 2007;13(2):155–64.
+  "Appl Energy" (2): Wikidata has no item of that name
+        c07-p97: …affordable and low carbon energy transition. [Appl Energy] 2014;123:296–306.
+  "Bonnet C" (2): no candidate fits: Q32844939 Bonnet Carre Island (undated and little known (1 sitelinks): a namesake); Q32844941 Bonnet Creek (undated and little known (1 sitelinks): a namesake); Q100252377 Bonnet Carre (undated and little known (0 sitelinks): a namesake)
+        c07-p184: [184] Hache E, Seck G, Simoen M, [Bonnet C], Carcanague S. Critical raw materials and tr…
+  "Brief Issue" (2): Wikidata has no item of that name
+        c07-p133: …nstitute for Security Studies (EUISS); 2016. [Brief Issue] 24.
+  "Buchert M" (2): Wikidata has no item of that name
+        c07-p174: …74] Pavel C, Thiel C, Degreif S, Blagoeva D, [Buchert M], Schüler D, et al. Role of substitution in m…
+  "Carcanague S" (2): Wikidata has no item of that name
+        c07-p184: [184] Hache E, Seck G, Simoen M, Bonnet C, [Carcanague S]. Critical raw materials and transportation s…
+  "Casertano" (2): no candidate fits: Q136215547 Q136215547 (undated and little known (1 sitelinks): a namesake)
+        c02-p20: …included Krewitt et al. [61], Westphal [62], [Casertano] [63], Westphal and Droege [64], Huebner [65]…
+  "Clingendael International Energy Programme" (2): Wikidata has no item of that name
+        c07-p21: [21] [Clingendael International Energy Programme] (CIEP). Study on energy supply and geopoliti…
+  "Economic Co-operation" (2): Wikidata has no item of that name
+        c02-v14: …nce Foundation OECD     The Organisation for [Economic Co-operation] and          Development VUCA     Volatility…
+  "Electr J" (2): Wikidata has no item of that name
+        c07-p197: …shiva A. Cybersecurity and the smarter grid. [Electr J] 2014;27(8): 84–95.
+  "Energia" (2): no candidate fits: Q56059843 Pikachi Ohi (undated and little known (1 sitelinks): a namesake)
+        c07-p74: [74] Ministerio de la Defensa. [Energía] y geoestrategia 2016 (Energy and geostrategy…
+  "Escribano G" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p84: [84] [Escribano G]. The geopolitics of renewable and electricit…
+  "Explor Exploit" (2): Wikidata has no item of that name
+        c07-p91: …tegies to new energy vulnerabilities. Energy [Explor Exploit] 2002;20–1(6–1): 29–60.
+  "Fischhendler I" (2): Wikidata has no item of that name
+        c07-p104: [104] [Fischhendler I], Nathan D, Boymel D. Marketing renewable ene…
+  "Galerias" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p74: …sa; 2015. Available from: http://www.ieee.es/[Galerias]/fichero/cuadernos/Energia_y_Geoestragia_2016…
+  "Graaf T" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p126: [126] Van de [Graaf T]. Battling for a shrinking market: oil produc…
+  "Grandell" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p48: …m might hold back solar-panel manufacturing ([Grandell] et al. [181]). However, Bazilian [172] reaso…
+  "Gullberg" (2): no candidate fits: Q10510638 Gullberg (undated and little known (1 sitelinks): a namesake); Q112161039 Gullberg (undated and little known (1 sitelinks): a namesake)
+        c03-p42: …nificantly from cooperation with each other ([Gullberg] [163], Gullberg et al. [164]). Huebner [65] …
+  "Gullberg A" (2): Wikidata has no item of that name
+        c07-p163: [163] [Gullberg A]. The political feasibility of Norway as the …
+  "Gulley" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p45: …[88], Buijs and Sievers [78], Rothkopf [77], [Gulley] et al. [168], World Bank [169], OECD [170], …
+  "Gulley A" (2): Wikidata has no item of that name
+        c07-p168: [168] [Gulley A], McCullough E, Shedd K. China’s domestic and…
+  "Hague Centre" (2): Wikidata has no item of that name
+        c07-p69: …enewable Energy Technologies. The Hague: The [Hague Centre] for Strategic Studies; 2013.
+  "Hoggett" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p10: …[94], Escribano et al. [95], Johansson [96], [Hoggett] [97], Sweijs et al. [70], Månsson [72], Palt…
+  "HVDC" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-v14: …  The Index of Geopolitical Gains and Losses [HVDC]     High-voltage direct current ICMM     The…
+  "Jaffe A" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p102: [102] [Jaffe A], Soligo R. Energy security: the Russian conn…
+  "Johansson B" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p96: [96] [Johansson B]. Security aspects of future renewable energy…
+  "Krewitt" (2): Wikidata has no item of that name
+        c02-p20: …nergy geopolitics. In Germany, this included [Krewitt] et al. [61], Westphal [62], Casertano [63], …
+  "Kumetat" (2): Wikidata has no item of that name
+        c03-p10: …ters [91], Verrastro et al. [92], Lacher and [Kumetat] [93], Kostyuk et al. [94], Escribano et al. …
+  "Lacher" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p10: … energy (Peters [91], Verrastro et al. [92], [Lacher] and Kumetat [93], Kostyuk et al. [94], Escri…
+  "Laird F" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p80: [80] [Laird F]. Against transitions? Uncovering conflicts i…
+  "Madnick S" (2): Wikidata has no item of that name
+        c07-p195: [195] [Madnick S], Jalali M, Siegel M, Lee Y, Strong D, Wang R…
+  "Månberger" (2): Wikidata has no item of that name
+        c03-p45: … et al. [168], World Bank [169], OECD [170], [Månberger] and Johansson [171]). Exner et al. [87], Hur…
+  "Månberger A" (2): Wikidata has no item of that name
+        c07-p171: [171] [Månberger A], Johansson B. The geopolitics of metals and …
+  "Omo-Fadaka" (2): Wikidata has no item of that name
+        c02-p18: … international security was also stressed by [Omo-Fadaka] in 1980 [59] and Shea in 1988 [60].
+  "Reiche D" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p140: [140] [Reiche D]. Energy policies of Gulf Cooperation Council…
+  "Renew Energy" (2): no candidate fits: Q131892910 Q131892910 (undated and little known (0 sitelinks): a namesake)
+        c07-p164: …ergy cooperation between Germany and Norway. [Renew Energy] 2014;68:216–22.
+  "Resnick Institute" (2): no candidate fits: Q45135502 Resnick Sustainability Institute for Science, Energy and Sustainability, California Institute of Technology (undated and little known (0 sitelinks): a namesake)
+        c03-p47: …g lithium demand. However, a report from the [Resnick Institute] [179] sees problems with more materials and …
+  "Sci Cult" (2): Wikidata has no item of that name
+        c07-p79: …79] Raman S. Fossilizing renewable energies. [Sci Cult] 2013;22(2):172–80.
+  "Security Studies" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p133: …ture of energy. European Union Institute for [Security Studies] (EUISS); 2016. Brief Issue 24.
+  "Simoen M" (2): Wikidata has no item of that name
+        c07-p184: [184] Hache E, Seck G, [Simoen M], Bonnet C, Carcanague S. Critical raw materi…
+  "Stoeglehner" (2): Wikidata has no item of that name
+        c02-p09: …and territoriality to renewable energy (e.g. [Stoeglehner] et al. [44]; Bridge et al. [45]), political …
+  "Strategy Reviews" (2): Wikidata has no item of that name
+        c07-p101: …s and losses after energy transition. Energy [Strategy Reviews] 2019;26. https://www.sciencedirect.com/scien…
+  "Unimportant" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-v08: …d non-violent Critical materials             [Unimportant]                                             …
+  "Unruh G" (2): Wikidata has no item of that name
+        c07-p129: [129] [Unruh G]. Understanding carbon lock-in. Energy Policy…
+  "Vakulchuk R" (2): Wikidata has no item of that name
+        c07-p75: … M, Lemphers N, Nakagawa M, Seol M, Soylu C, [Vakulchuk R]. The geopolitics of renewable energy. Harvar…
+  "Verbruggen A" (2): Wikidata has no item of that name
+        c07-p38: …ns A, Oniszk A, Schleich J, Smith A, Vass Z, [Verbrüggen A]. How to promote renewable energy systems suc…
+  "Verrastro" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p10: …s as its main source of energy (Peters [91], [Verrastro] et al. [92], Lacher and Kumetat [93], Kostyu…
+  "VUCA" (2): no candidate fits: Q3046898 Vuča (undated and little known (12 sitelinks): a namesake); Q3563866 Vuçë (undated and little known (4 sitelinks): a namesake); Q21407589 Vuca (undated and little known (1 sitelinks): a namesake)
+        c02-v14: …onomic Co-operation and          Development [VUCA]     Volatility, uncertainty, complexity, amb…

@@ -674,7 +674,10 @@ export function bookRecord(entry, chapters) {
   const p = entry.paper;
   const source = p
     ? { source: `${p.journal} ${p.volume}${p.issue != null ? `(${p.issue})` : ''}${p.article != null ? `, article ${p.article}` : ''} (${entry.published})`, id: `doi:${p.doi}`, url: p.page, published: entry.published,
-      licence: `The published version, taken from the publisher’s ${p.form === 'pdf' ? 'PDF, the one form it offers' : 'HTML of the article'} (${p.form === 'pdf' ? p.file : p.page}, read ${p.read}; its PDF has ${p.pdfPages} pages), under ${entry.rights.licence.name}.` }
+      // (a paper read in a repository's copy, where the publisher's page refused this client: paper.copy, 19 December 2026)
+      licence: p.copy
+        ? `The published version, the publisher’s PDF as ${p.copy.name} holds it (${p.copy.page}, read ${p.copy.read}; its PDF has ${p.pdfPages} pages), under ${entry.rights.licence.name}; the publisher’s own page refused this client.`
+        : `The published version, taken from the publisher’s ${p.form === 'pdf' ? 'PDF, the one form it offers' : 'HTML of the article'} (${p.form === 'pdf' ? p.file : p.page}, read ${p.read}; ${p.fromPdf ? `its tables (pictures on the page) and its reference list (restyled on the page) from its PDF, ${p.fromPdf.file}; ` : ''}its PDF has ${p.pdfPages} pages), under ${entry.rights.licence.name}.` }
     : entry.scan
     ? { source: 'Internet Archive', id: entry.scan.id, url: `https://archive.org/details/${entry.scan.id}`, published: entry.published, licence: entry.scan.licence }
     : entry.wikisource ? { source: 'Wikisource', id: entry.wikisource.index, url: wikisourceUrl(entry.wikisource), published: entry.published, licence: entry.wikisource.licence }

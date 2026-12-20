@@ -443,7 +443,8 @@ test('shelf: a paper under an open licence has every field of its licence and at
     for (const k of ['name', 'version', 'url', 'statement', 'page', 'read']) assert.ok(l[k], at(`licence.${k}`));
     assert.match(l.name, /^CC BY \d\.\d$/, at('CC BY of a version'));
     assert.equal(l.url, `https://creativecommons.org/licenses/by/${l.version}/`, at('the licence’s address'));
-    assert.match(l.statement, /Creative Commons Attribution/, at('the statement as read'));
+    // (Elsevier's statement names the licence as "the CC BY license", with its address: licenceReasons takes both forms)
+    assert.match(l.statement, /Creative Commons Attribution|\bCC BY license \(http:\/\/creativecommons\.org\/licenses\/by\/\d\.\d\/\)/, at('the statement as read'));
     assert.doesNotMatch(l.statement, /NonCommercial|NoDerivatives|ShareAlike|BY-NC|BY-ND|BY-SA/i, at('no NC, ND or SA term'));
     for (const k of ['authors', 'title', 'journal', 'citation', 'year', 'doi', 'copyright', 'licence', 'changes']) assert.ok(a[k] != null && a[k] !== '' && !(Array.isArray(a[k]) && !a[k].length), at(`attribution.${k}`));
     assert.deepEqual(a.authors, [e.author.name, ...(e.editors || []).filter(x => /^co-author/.test(x.role)).map(x => x.name)], at('the authors, as the byline gives them'));
@@ -706,6 +707,12 @@ const STATED = {
   // Bieber (Cambridge Core's HTML): the abstract (0), the opening section the paper prints with no heading (1), two
   // sections, the financial support, the disclosure and the references last; five endnotes.
   'global-nationalism-covid-19': { n: range(0, 6), notes: 5, verse: 0, words: [7850, 8100] },
+  // Vakulchuk, Overland and Scholten (the published PDF): the abstract (0), five sections, the acknowledgements and the references last; the list of abbreviations and Tables 1 and 2 as set lines.
+  'renewable-energy-and-geopolitics': { n: range(0, 7), notes: 0, verse: 3, words: [14150, 14400] },
+  // de Haas (the published PDF, UvA-DARE's copy): the abstract (0), seventeen sections, five pieces of back matter and the references last; six footnotes; Tables 1 and 2 as set lines.
+  'theory-of-migration': { n: range(0, 23), notes: 6, verse: 2, words: [18400, 18650] },
+  // Paluck, Green and Green (Cambridge Core's HTML, the tables and the references from its PDF): the abstract (0), seven sections, the acknowledgements, the supplementary material's line and the references last; Tables 1 to 3 as set lines, its two formulas each a paragraph.
+  'contact-hypothesis-re-evaluated': { n: range(0, 10), notes: 11, verse: 3, words: [11150, 11400] },
 };
 
 test('built: the-prince.json follows the data contract', () => {
@@ -754,7 +761,13 @@ test('built: every book on the shelf follows the data contract, with the chapter
     if (e.paper) {
       // A paper: its journal and DOI, the publisher's page, and the form the text was taken from (paper.mjs).
       assert.deepEqual([book.edition.id, book.edition.url], [`doi:${e.paper.doi}`, e.paper.page], at('edition'));
-      assert.match(book.edition.licence, /^The published version, taken from the publisher’s (HTML of the article|PDF, the one form it offers) .*its PDF has \d+ pages\), under CC BY \d\.\d\.$/, at('licence'));
+      if (e.paper.copy) {
+        // read in a repository's copy of the published PDF, where the publisher's page refused this client (paper.copy):
+        // the line names the copy and does not claim the publisher's page
+        assert.ok(e.paper.copy.name && /^https:\/\//.test(e.paper.copy.page) && /^\d{4}-\d{2}-\d{2}$/.test(e.paper.copy.read), at('the copy, its page and the day'));
+        assert.match(book.edition.licence, /^The published version, the publisher’s PDF as .* holds it \(https:\/\/\S+, read \d{4}-\d{2}-\d{2}; its PDF has \d+ pages\), under CC BY \d\.\d; the publisher’s own page refused this client\.$/, at('licence'));
+        assert.ok(e.rights.basis.includes(`as ${e.paper.copy.name} holds it`) && !e.rights.basis.includes('the publisher’s page for the article states'), at('the basis names the copy'));
+      } else assert.match(book.edition.licence, /^The published version, taken from the publisher’s (HTML of the article|PDF, the one form it offers) .*its PDF has \d+ pages\), under CC BY \d\.\d\.$/, at('licence'));
     } else if (e.scan) {
       assert.deepEqual([book.edition.source, book.edition.id, book.edition.url], ['Internet Archive', e.scan.id, `https://archive.org/details/${e.scan.id}`], at('edition'));
       if (e.scan.econlib) assert.match(book.edition.licence, /OCR checked word by word against Econlib’s transcription.*public domain/, at('licence'));
@@ -881,8 +894,9 @@ test('form: a book file stores each entity once and a term as its place and key;
   // and the works of the United States Government (Kennan's Long Telegram, Roosevelt's Four Freedoms, Truman's message, Marshall's Harvard address, NSC 68, Eisenhower's farewell address);
   // and step 8e's four of 18 December 2026 (Reed's Ten Days, Kipling's White Man's Burden, Belloc's Servile State, Le Bon's
   // Psychology of Revolution), and its second batch's two (Grant's Passing of the Great Race, Stoddard's Rising Tide of Color);
-  // and the papers of 19 December 2026 (step 8e, the papers known only through OpenAlex): Bustikova and Guasti; Bieber.
-  assert.equal(files.length, 49);
+  // and the papers of 19 December 2026 (step 8e, the papers known only through OpenAlex): Bustikova and Guasti; Bieber;
+  // and the second batch's: Vakulchuk, Overland and Scholten; de Haas; Paluck, Green and Green.
+  assert.equal(files.length, 52);
   for (const f of files) {
     const text = readFileSync(join(BOOKS, f), 'utf8'), raw = JSON.parse(text);
     assert.ok(isCompact(raw), `${f}: the stored form`);

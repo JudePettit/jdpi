@@ -480,8 +480,10 @@ function licensedPaper({ slug, title, author, coauthors = [], work, era, publish
         citation: `${paper.journal} ${paper.volume}${paper.issue != null ? `(${paper.issue})` : ''}${paper.article != null ? `, article ${paper.article}` : ''}, ${paper.pages ? `pp. ${paper.pages}, ` : ''}${published}`,
         year: published, doi: `https://doi.org/${paper.doi}`, copyright, licence: licence.url, changes: LICENSED_CHANGES + (changesAlso ? ` ${changesAlso}` : ''),
       },
-      basis: `Used under the Creative Commons Attribution licence, ${licence.name} (${licence.url}), which the publisher’s page for the article `
-        + `states (${licence.page}, read ${day}): “${licence.statement}”${licence.also ? ` ${licence.also}` : ''} The licence lets anyone share and adapt `
+      // (read on the published PDF in a repository's copy where the publisher's page refused this client: paper.copy)
+      basis: `Used under the Creative Commons Attribution licence, ${licence.name} (${licence.url}), which `
+        + (paper.copy ? `the published PDF states on its first page, as ${paper.copy.name} holds it ` : 'the publisher’s page for the article states ')
+        + `(${licence.page}, read ${day}): “${licence.statement}”${licence.also ? ` ${licence.also}` : ''} The licence lets anyone share and adapt `
         + 'the work, commercially too, provided the authors are credited, a link to the licence is given and any change is said. '
         + 'Figures, tables and long quotations the paper credits to others are not the authors’ to license and are not carried.',
       checked: licence.read,
@@ -10392,6 +10394,361 @@ export const SHELF = [
       // journal named for a university left whole.
       Oxford: 'Q34217', Cambridge: 'Q350', Princeton: null, 'Oxford University Press': null, 'Cambridge University Press': null,
       'Princeton University Press': null, 'University of California Press': null, 'Cambridge Review of International Affairs': null,
+    },
+  }),
+
+  /* ---------- Augmented Papers, step 8e (19 December 2026): the papers known only through OpenAlex, second batch ----------
+     Items 11, 18, 15 and 16 of VM-BIBLIOTHECA-CONTENT-SUGGESTIONS.md, E1, in that order; each licence read as in the
+     first batch, on the publisher's page or, where the publisher refused this client, on an open copy of the published
+     version that carries the statement itself. */
+  licensedPaper({
+    slug: 'renewable-energy-and-geopolitics',
+    title: 'Renewable energy and geopolitics: A review',
+    // The byline: Roman Vakulchuk (the corresponding author) and Indra Overland, of the Norwegian Institute of
+    // International Affairs (NUPI), and Daniel Scholten, of Delft University of Technology; the byline spells Overland so.
+    // Wikidata Q6026842 ("Indra Øverland", "Norwegian political scientist", with "Indra Overland" among its names and an
+    // English Wikipedia article) is plainly his: the paper is NUPI's and cites his own work on the geopolitics of
+    // renewable energy (Overland [3], [19], Overland et al. [101]). Q136568358 ("Roman Vakulchuk") and Q133265809
+    // ("Daniel Scholten") have no description and nothing the shelf's client reads that ties them to the byline (and
+    // Q1162595, "Daniel Scholten", is a German writer), so neither is linked (read 19 December 2026).
+    author: { name: 'Roman Vakulchuk', qid: null },
+    coauthors: [{ name: 'Indra Overland', qid: 'Q6026842' }, { name: 'Daniel Scholten' }],
+    // The work: Wikidata Q126398066 ("Renewable energy and geopolitics: A review", scholarly article, published April
+    // 2020), read 19 December 2026. The volume is of April 2020; the PDF gives "Available online 7 January 2020".
+    work: { qid: 'Q126398066', written: 2019, published: 2020 },
+    // The span it studies, by its own words: "literature from the period 1950–2019" (Introduction), the energy
+    // geopolitics literature "From the late 1950s onwards" (Origin of the literature) to the Global Commission's
+    // findings "published in 2019" (Resurgence of the topic).
+    era: [1950, 2019],
+    published: 2020,
+    paper: {
+      doi: '10.1016/j.rser.2019.109547', page: 'https://www.sciencedirect.com/science/article/pii/S1364032119307555', form: 'pdf', read: '2026-12-19',
+      // The publisher's page (www.sciencedirect.com, to which the DOI leads through linkinghub.elsevier.com) sent this
+      // client to Elsevier's sign-in service (id.elsevier.com), which was not followed (19 December 2026). The published
+      // PDF, as the publisher set it (its masthead, page numbers 1 to 12 and licence line), is in NUPI's open archive,
+      // Brage NUPI, now in Nasjonalt vitenarkiv (handle 11250/2651947), whose record gives the file as the publisher's
+      // version under CC BY 4.0; the file is fetched through the archive's file service, which answers with its
+      // address (paper.mjs, fetchPaper).
+      copy: { name: 'the Norwegian Institute of International Affairs’ open archive (Brage NUPI, in Nasjonalt vitenarkiv)', page: 'https://hdl.handle.net/11250/2651947', read: '2026-12-19' },
+      file: 'https://api.nva.unit.no/publication/0198cc65b6bc-f510c920-e3b0-4a97-b3e3-6d9219cd244a/filelink/3177bfc3-ff6f-44ae-be11-e4d8a002e479',
+      journal: 'Renewable and Sustainable Energy Reviews', volume: 122, article: '109547', pdfPages: 12,
+      pdf: {
+        // The running heads and feet and the page numbers; the first page's foot (the corresponding author's line and
+        // the e-mail line, which no rule writes out, the journal's masthead, the DOI and the dates). The masthead, the
+        // licence line, the byline, the addresses and the keywords stand before the abstract and go with it (start).
+        drop: [/^Renewable and Sustainable Energy Reviews 122 \(2020\) 109547$/, /^(?:[2-9]|1[0-2])$/, /^R\. Vakulchuk et al\.$/,
+          /^\* Corresponding author\.$/, /^E-mail address:/, /^Contents lists available at ScienceDirect$/, /^Renewable and Sustainable Energy Reviews$/,
+          /^journal homepage: /, /^https:\/\/doi\.org\/10\.1016\/j\.rser\.2019\.109547$/, /^Received 8 June 2019; /],
+        start: 'A B S T R A C T',
+        // TeX's accents and degree sign, which the text layer gives as U+FFFD or "€" before the line that holds their
+        // letter: the PDF's font (TeX_CM_Roman) shows the acute (code 0x13) on every one but one, the grave (0x12) of
+        // "Libèrent" (the sixteenth on page 11, the last), and the diaeresis (0x7F) four times on page 10; the degree
+        // is TeX's maths circle (TeX_CM_Maths_Symbols, 0x0E) after "1.5" (read in the PDF's own streams, 19 December
+        // 2026). Table 2's note mark "a" and its note, set as the reader sets a note's mark.
+        glyphs: [
+          { find: '1.5 �C', to: '1.5 °C' }, { find: 'Lib�\nerent', to: 'Libèrent' },
+          { find: /�\n?([A-Za-z])/g, to: '$1́' }, { find: /€\n?([A-Za-z])/g, to: '$1̈' },
+          { find: 'Opinions vary greatlya', to: 'Opinions vary greatly[a]' }, { find: /^a See the discussion/m, to: '[a] See the discussion' },
+        ],
+        skip: [
+          // two block quotations credited to others, each where it stood
+          { from: 'Current US energy systems (fuels and electricity) are highly vulner­', to: 'resources (p. 2).', block: true,
+            line: 'The quotation that stands here in the published paper is not reproduced: it is credited to the California Academy of Sciences [58]. It is in the published PDF, https://hdl.handle.net/11250/2651947.' },
+          { from: '… facilitate new oligopolies, and a higher market concentration', to: 'Southeast Asia (and Latin America) (p. 4).', block: true,
+            line: 'The quotation that stands here in the published paper is not reproduced: it is credited to Goldthau and Westphal [151]. It is in the published PDF, https://hdl.handle.net/11250/2651947.' },
+          // three tables credited to others: Table 3's three columns to the works it compares, Table 4 to Heinonen et
+          // al., Table 5's data to the IISD and IRENA (decision of 19 December 2026: the tables the authors credit to no
+          // one, 1 and 2, and the list of abbreviations are kept)
+          { from: 'Table 3', to: '� Yemen (156)',
+            line: 'Table 3 of the published paper, “Typologies of winners and losers”, is not reproduced: its three columns are credited to Sweijs et al. [70], Smith Stegen [99] and Overland et al. [101]. It is in the published PDF, https://hdl.handle.net/11250/2651947.' },
+          { from: 'Table 4', to: 'Source: Heinonen et al. [152].',
+            line: 'Table 4 of the published paper, “Four transformative scenarios with possible fossil fuel industry backlashes”, is not reproduced: it is credited to Heinonen et al. [152]. It is in the published PDF, https://hdl.handle.net/11250/2651947.' },
+          { from: 'Table 5', to: 'Source of data: IISD [180], IRENA [76].',
+            line: 'Table 5 of the published paper, “Critical materials for clean-energy technologies”, is not reproduced: its data are credited to the IISD [180] and IRENA [76]. It is in the published PDF, https://hdl.handle.net/11250/2651947.' },
+        ],
+        headings: {
+          'A B S T R A C T': 0, '1. Introduction': 2, '2. History of the field': 2, '2.1. Defining the field': 3,
+          '2.2. Origin of the literature': 3, '2.3. Resurgence of the topic': 3, '3. Core themes': 2,
+          '3.1. More conflict or more peace?': 3, '3.2. Geopolitical winners and losers': 3, '3.3. Impact on relations between states': 3,
+          '3.4. Critical materials': 3, '3.5. Cybersecurity': 3, '4. Discussion': 2, '5. Conclusions': 2, Acknowledgements: 2, References: 2,
+        },
+        // the list of abbreviations and Table 1 stand in the left and right columns of page 2 beside the text; Table 2
+        // spans page 3
+        tables: [
+          { page: 2, caption: 'List of abbreviations', last: 'VUCA Volatility, uncertainty, complexity, ambiguity', cols: [0, 79] },
+          { page: 2, caption: 'Table 1', lines: 2, last: 'Scopus 100 38', cols: [79] },
+          { page: 3, caption: 'Table 2', lines: 2, last: 'Key market aspects Demand and supply, exports and imports Storage, intermittency, infrastructure management', after: 1 },
+        ],
+        hanging: ['References'], entries: /^\[\d+\] /,
+        softHyphens: true, notes: false, addresses: true,
+      },
+    },
+    licence: {
+      name: 'CC BY 4.0', url: 'https://creativecommons.org/licenses/by/4.0/', page: 'https://hdl.handle.net/11250/2651947', read: '2026-12-19',
+      statement: '1364-0321/© 2019 The Authors. Published by Elsevier Ltd. This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).',
+      also: 'The archive’s record of the file (Nasjonalt vitenarkiv, read the same day) gives it as the publisher’s version (“PublishedVersion”) under https://creativecommons.org/licenses/by/4.0. The publisher’s own page sent this client to a sign-in service, which was not followed.',
+    },
+    copyright: '© 2019 The Authors. Published by Elsevier Ltd',
+    changesAlso: 'In this paper it also leaves out Tables 3, 4 and 5, which the paper credits to others, saying so where each stood.',
+    // No position: a review of the literature on the geopolitics of renewable energy, which places no party or
+    // programme on the line from left to right; the site's course does not name it or its authors (fe/learning,
+    // searched 19 December 2026).
+    positionNone: 'applies-none',
+    decisions: {
+      // The book's own names that Wikidata does not give its item (the cast's local overrides, given back here): the
+      // scholars and writers the paper cites by surname and, in the references, by surname and initial.
+      Overland: 'Q6026842', 'Overland I': 'Q6026842', Dalby: 'Q7518566', 'Dalby S': 'Q7518566', Criekemans: 'Q103843213',
+      'Criekemans D': 'Q103843213', Westphal: 'Q113716553', 'Westphal K': 'Q113716553', 'O’Sullivan': 'Q6809043', 'O’Sullivan M': 'Q6809043',
+      Rothkopf: 'Q1176391', Bazilian: 'Q67207802', 'Bazilian M': 'Q67207802', Sovacool: 'Q3301372', 'Sovacool B': 'Q3301372',
+      Goldthau: 'Q100997932', 'Goldthau A': 'Q100997932', 'Ó Tuathail': 'Q5550178', 'Ó Tuathail G': 'Q5550178', 'Van de Graaf': 'Q55232875',
+      Yergin: 'Q714148', 'Yergin D': 'Q714148', Agnew: 'Q938959', Dodds: 'Q94917', 'Dodds K': 'Q94917', Gawel: 'Q1353915', 'Klare M': 'Q6831919',
+      Lovins: 'Q474194', Pitron: 'Q63301813',
+      // The paper's EU throughout (the European Union, which the lake has; as on the other papers).
+      EU: 'Q458',
+      // The cast's two placed names, by their whole phrase: the Desertec plan, and the foundation, whose name holds
+      // Konrad Adenauer's.
+      Desertec: 'Q602632', 'Konrad Adenauer Stiftung': 'Q324555',
+      // Regions and bodies by their whole phrase (the lake wrote North alone as Northern Ireland, and Sustainable
+      // Development and European Union inside the bodies' names).
+      'Middle East and North Africa': 'Q984212', 'North Africa': 'Q27381', 'International Institute for Sustainable Development': 'Q1666648',
+      'European Union Institute for Security Studies': 'Q289256',
+      // Places of publication as on the other papers: Oxford the city, Washington, DC the capital; the MIT Press's
+      // Cambridge is Cambridge, Massachusetts (c07-p36), which the lake does not have, and Princeton and the
+      // university presses are left; the Hague Centre for Strategic Studies, a publisher of the references, is left
+      // whole (no item of it read), so its Centre and Strategic Studies are not tagged.
+      Oxford: 'Q34217', 'Oxford University Press': null, Washington: 'Q61', DC: null, Cambridge: null, Princeton: null,
+      'Princeton University Press': null, 'The Hague Centre for Strategic Studies': null,
+      // Wrong same-name picks: authors of the references whose surnames the lake gives to others (Smith of Smith Stegen
+      // [99] and Smith A [38], Raman [79], Walker [111], Salman [145], Johnson [194], Koch [143], Ireland [46]); the
+      // North of “the North and the South” (c03-p11); initials of a magazine (FP, Foreign Policy), of authors (JA, TI)
+      // and a publisher (Zed Books); the databases Google Scholar and ISI Web of Science (c01-p04, Table 1); a member of
+      // the Global Commission named once (Maria van der Hoeven, c02-p22: not the hurricane); the word "paper"; and
+      // Rifkin's "Third Industrial Revolution" (c03-p39, the references), not the Industrial Revolution.
+      Smith: null, Raman: null, Walker: null, Salman: null, Johnson: null, Koch: null, Ireland: null, North: null,
+      FP: null, JA: null, TI: null, Zed: null, 'Google Scholar': null, ISI: null, Web: null, 'Maria van der Hoeven': null, paper: null,
+      'Third Industrial Revolution': null, 'third Industrial Revolution': null,
+    },
+  }),
+  licensedPaper({
+    slug: 'theory-of-migration',
+    title: 'A theory of migration: the aspirations-capabilities framework',
+    // The byline: Hein de Haas alone, of the University of Amsterdam. Wikidata Q65071278 ("Hein de Haas", "social
+    // geographer from the Netherlands (*1969)", with an English Wikipedia article of that name) is plainly his: the paper
+    // cites his own work on migration theory throughout (de Haas 2010a, 2011, 2014 …) and thanks the MADE project of the
+    // European Research Council it was written under (read 19 December 2026). Nothing beyond the byline is recorded.
+    author: { name: 'Hein de Haas', qid: 'Q65071278' },
+    // The work: Wikidata Q139729634 (the article, "published 24 February 2021"), read 19 December 2026. It was received
+    // on 11 May 2020 and accepted on 27 October 2020 (the published PDF).
+    work: { qid: 'Q139729634', written: 2020, published: 2021 },
+    // The span it studies, by its own words: the theories that have emerged "Since the late-nineteenth century" (Paradigmatic
+    // classification of migration theories), from Ravenstein's laws of migration (Ravenstein 1885), to the time of writing
+    // (its latest references, 2020).
+    era: [1885, 2020],
+    published: 2021,
+    paper: {
+      doi: '10.1186/s40878-020-00210-4', page: 'https://link.springer.com/article/10.1186/s40878-020-00210-4', form: 'pdf', read: '2026-12-19',
+      // The publisher's page (Springer Nature Link, to which the DOI and the journal's own site lead) sent this client
+      // through Springer's sign-in service (idp.springer.com) to a "Client Challenge" page that asks for JavaScript, which
+      // was not answered; its PDF went the same way, and PubMed Central's copy of the PDF (PMC7902564) asks for a
+      // proof-of-work check, not answered either (19 December 2026). PubMed Central's HTML of the article holds the text
+      // but sets the references in its own style, not the paper's. The published PDF, as the publisher set it (its 35
+      // pages, "Page 1 of 35" to "Page 35 of 35", and its licence line), is in the University of Amsterdam's repository,
+      // UvA-DARE, whose record gives it as the "Final published version" under CC BY; the repository puts a cover page
+      // of its own before it (the file's page 1, which goes with the text before the abstract).
+      file: 'https://pure.uva.nl/ws/files/68703166/s40878_020_00210_4.pdf',
+      copy: { name: 'the University of Amsterdam’s repository, UvA-DARE', page: 'https://hdl.handle.net/11245.1/c0f9d39e-f48d-4324-900d-6c0d02d265c2', read: '2026-12-19' },
+      journal: 'Comparative Migration Studies', volume: 9, article: '8', pdfPages: 35,
+      pdf: {
+        // The running heads (the journal, the volume and the page, "de Haas Comparative Migration Studies (2021) 9:8
+        // Page 2 of 35"; the first page's, with the DOI) and the dates after the back matter. The masthead, the title,
+        // the byline and the author's address (the corresponding author's line, which no rule writes out) stand before
+        // the abstract and go with it (start).
+        drop: [/^de Haas Comparative Migration Studies \(2021\) 9:8(?: Page \d+ of 35)?$/, /^https:\/\/doi\.org\/10\.1186\/s40878-020-00210-4$/,
+          /^Received: 11 May 2020 Accepted: 27 October 2020$/],
+        start: 'Abstract',
+        // The bullet of the paper's four lists, which the text layer gives as U+000F; Table 1's note marks "a", "b" and
+        // "c" and its notes, set as the reader sets a note's mark
+        glyphs: [
+          { find: '\u000F', to: '•' },
+          { find: 'Involuntary immobilitya', to: 'Involuntary immobility[a]' }, { find: 'Acquiescent immobilityb', to: 'Acquiescent immobility[b]' },
+          { find: '‘soft deportation’)c', to: '‘soft deportation’)[c]' },
+          { find: 'a(Carling 2002); b Schewel (2015, 2020); c See Boersema et al. (2014)', to: '[a] (Carling 2002); [b] Schewel (2015, 2020); [c] See Boersema et al. (2014)' },
+        ],
+        skip: [
+          // the keywords, as on the papers before; the licence line at the first page's foot, which the rights record
+          // carries; the Publisher's Note after the references, the publisher's own words
+          { from: 'Keywords: Migration, Migration theory, Social theory, Development, Social', to: 'transformation' },
+          { from: '© The Author(s). 2021 Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which', to: 'copy of this licence, visit http://creativecommons.org/licenses/by/4.0/.' },
+          { from: 'Publisher’s Note', to: 'Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.' },
+          // the one block quotation, Massey and his colleagues' (Massey et al. 1993, p. 432), in Theoretical exclusivism
+          // versus conceptual eclecticism
+          { from: 'A full understanding of contemporary migration processes will not be achieved by', to: 'that incorporates a variety of perspectives, levels and assumptions.', block: true,
+            line: 'The quotation that stands here in the published paper is not reproduced: it is credited to Massey et al. (1993, p. 432). It is in the published PDF, https://hdl.handle.net/11245.1/c0f9d39e-f48d-4324-900d-6c0d02d265c2.' },
+        ],
+        // every heading at one level, as the paper sets them; the back matter each a piece of its own
+        headings: {
+          Abstract: 0, Introduction: 2, 'Migration theory: what is the problem?': 2, 'The ‘migration is too complex’ fallacy': 2,
+          'Paradigmatic classification of migration theories': 2, 'Limitations of functionalist and historical-structural theories': 2,
+          'Towards a more meaningful understanding of migratory agency': 2, 'Theoretical exclusivism versus conceptual eclecticism': 2,
+          'Migration as an intrinsic part of broader social change': 2, 'Conceptualising structure and agency in migration processes': 2,
+          'Migration as a function of capabilities and aspirations': 2, 'The vital intrinsic dimension of migration aspirations': 2,
+          'Migration as freedom': 2, 'Redefining human mobility': 2, 'Positive and negative liberty as manifestations of structural conditions': 2,
+          'The structural formation of migration aspirations and capabilities': 2, 'Towards new migration categories': 2, Conclusion: 2,
+          Acknowledgments: 2, 'Author’s contributions': 2, Funding: 2, 'Availability of data and materials': 2, 'Competing interests': 2, References: 2,
+        },
+        // the paper's own two figures (their captions kept) and two tables (Table 1's notes after it); Table 2 stands
+        // where the PDF sets it, at the head of page 27 before the section that cites it
+        figures: [
+          { page: 14, first: null, caption: 'Fig. 1 Migration as an intrinsic part of broader social change' },
+          { page: 26, first: null, caption: 'Fig. 2 Expanded aspirations–capabilities framework for conceptualising migratory agency' },
+        ],
+        tables: [
+          { page: 23, caption: 'Table 1 Aspirations–capabilities-derived individual mobility types', last: '(e.g. refugees, ‘soft deportation’)[c]', after: 1 },
+          { page: 28, caption: 'Table 2 Theoretical migration categories based on positive and negative liberty types', last: 'transition)', modeLast: 'labour-market; mobility transition)' },
+        ],
+        // each bulleted item a paragraph; the paragraph Fig. 1 interrupts at page 13's foot goes on at page 14's head;
+        // the compounds the line's end splits (each read with its hyphen in PubMed Central's text of the article)
+        bullets: /^• /, runOn: ['between 1850 and 1914 (Hatton and Williamson 1998), also seem to confirm the transi-'],
+        hyphens: ['medium-term', 'theory-making', 'social-science', 'higher-skilled', 'income-focused', 'life-threatening', 'rural-agrarian',
+          // "historial-structural" as the paper prints it once (c09), split by the line's end
+          'historial-structural'],
+        spacedDashes: true,
+        hanging: ['References'], notes: 'tight', addresses: true,
+      },
+    },
+    licence: {
+      name: 'CC BY 4.0', url: 'https://creativecommons.org/licenses/by/4.0/', read: '2026-12-19',
+      page: 'https://hdl.handle.net/11245.1/c0f9d39e-f48d-4324-900d-6c0d02d265c2',
+      statement: 'Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made.',
+      also: 'It goes on: the images or other third party material in the article are included in its Creative Commons licence unless a credit line to the material says otherwise (the paper’s two figures and two tables carry none). UvA-DARE’s record gives the file as the final published version under CC BY, and PubMed Central’s page for the article (PMC7902564, read the same day) gives the same statement; the publisher’s own page refused this client.',
+    },
+    copyright: '© The Author(s). 2021',
+    // No position: a theory of migration, which places no party or programme on the line from left to right; the site's
+    // course does not name it or its author (fe/learning, searched 19 December 2026).
+    positionNone: 'applies-none',
+    decisions: {
+      // The book's own names that Wikidata does not give its item (the cast's local overrides, given back here): the
+      // scholars the paper cites by surname, the author's own "de Haas" (and "De Haas", as some references print it)
+      // by its whole phrase.
+      Haas: 'Q65071278', 'de Haas': 'Q65071278', 'De Haas': 'Q65071278', Massey: 'Q1252392', Sen: 'Q132489', Berlin: 'Q205162',
+      Carling: 'Q6321458', Stark: 'Q30069166', Kuhn: 'Q184980', Mabogunje: 'Q20675582', Piore: 'Q6831489', Todaro: 'Q6834908',
+      Appadurai: 'Q560986', Hatton: 'Q30069205', Williamson: 'Q6175994', Zelinsky: 'Q4190499', Castles: 'Q95274725', Clemens: 'Q1927167',
+      Wallerstein: 'Q494287', Wimmer: 'Q100913229', Emirbayer: 'Q17385883', Faist: 'Q2423787', Hirschman: 'Q215949', Myrdal: 'Q152452',
+      Portes: 'Q4714631', Ravenstein: 'Q64757', Sassen: 'Q239419', Urry: 'Q1701990', Vertovec: 'Q50825611',
+      // Places of publication as on the other papers: New York the city (not the state), Oxford the city, Washington, DC
+      // the capital, Cambridge (Cambridge University Press's) the English city; the university presses and the
+      // universities of the references are left whole, so the cities inside their names are not tagged.
+      'New York': 'Q60', Oxford: 'Q34217', 'Oxford University Press': null, Washington: 'Q61', DC: null, Cambridge: 'Q350',
+      'Cambridge University Press': null, 'Princeton University Press': null, 'University of Amsterdam': null, 'Unversiteit van Amsterdam': null,
+      Princeton: null, Rome: 'Q220', Essex: null, 'Stanford University Press': null, 'University of Chicago Press': null,
+      'University College London Press': null,
+      // England today, not the old kingdom (undocumented migrants in England, Bloch et al. 2011: c11-p05, the
+      // references); North America by its whole phrase, and the North of "South-North" migration (c05-p13) left.
+      England: 'Q21', 'North America': 'Q49', North: null,
+      // Wrong same-name picks: the word "paper"; Robin Cohen of the references (Cohen 1997, Global diasporas; 2007),
+      // not Stanley Cohen; María Villares-Varela, whom the Acknowledgments thank, not the hurricane; "African migrants"
+      // (c11-p05), not a king; "Centre" of the references' bodies.
+      paper: null, Paper: null, Cohen: null, 'María': null, African: null, Centre: null,
+      // Ideas the Master Index has, by the paper's own spelling: globalisation, urbanisation, the industrial revolution
+      // (c08-p03) and world systems theory (Wallerstein's, c04-p02).
+      globalisation: 'Q7181', urbanisation: 'Q161078', 'industrial revolution': 'Q2269', 'world systems theory': 'Q1061896',
+    },
+  }),
+  licensedPaper({
+    slug: 'contact-hypothesis-re-evaluated',
+    // The title as the publisher's page and PDF print it (VM's list of suggestions gives it as "The Contact Hypothesis
+    // Revisited"; the DOI is the same).
+    title: 'The contact hypothesis re-evaluated',
+    // The byline: Elizabeth Levy Paluck (Princeton University), Seth A. Green (Code Ocean, the corresponding author) and
+    // Donald P. Green (Columbia University). Wikidata Q54861491 ("Betsy Levy Paluck", "Psychologist", with "Elizabeth
+    // Levy Paluck" among its names and an English Wikipedia article) is plainly hers: the byline's name and her
+    // department of psychology; Q92492919 ("Elizabeth Levy Paluck", "researcher" with an ORCID) is a second item with
+    // nothing the shelf's client reads beyond the name, not linked. Q17385991 ("Donald Green", "American political
+    // scientist", with "Donald P. Green" among its names and an English Wikipedia article) is plainly his: the byline's
+    // name and Columbia's department of political science. Wikidata has no item for Seth A. Green (searched 19 December
+    // 2026). Nothing beyond the byline is recorded.
+    author: { name: 'Elizabeth Levy Paluck', qid: 'Q54861491' },
+    coauthors: [{ name: 'Seth A. Green' }, { name: 'Donald P. Green', qid: 'Q17385991' }],
+    // The work: Wikidata Q129561144 ("The contact hypothesis re-evaluated", scholarly article, published 10 July 2018),
+    // read 19 December 2026. Submitted 23 February 2018 and accepted 28 February 2018 (the PDF); published online on 10
+    // July 2018 (the page), in the issue of November 2019. The year is the first publication's, online, as on Bieber's
+    // paper (decision of 19 December 2026).
+    work: { qid: 'Q129561144', written: 2018, published: 2018 },
+    // The span it studies, by its own words: the contact literature, Pettigrew and Tropp's studies "dating from the 1940s
+    // through the year 2000", and the experiments the paper adds, "published (or available as working papers) by July
+    // 2016" (The canonical meta-analytic result …; Assembling studies for meta-analysis).
+    era: [1940, 2016],
+    published: 2018,
+    paper: {
+      doi: '10.1017/bpp.2018.25', page: 'https://www.cambridge.org/core/journals/behavioural-public-policy/article/contact-hypothesis-reevaluated/142C913E7FA9E121277B29E994124EC5',
+      form: 'cambridge-html', read: '2026-12-19',
+      // Cambridge Core's article page gives the whole text as HTML (its JATS): the abstract, the sections with their
+      // subsections, the acknowledgements, the supplementary material's line, eleven footnotes and the references; its
+      // two figures are pictures with their captions. Its three tables are pictures only, and its reference list is set
+      // in the page's own style, not the paper's ("Clunies-Ross, G. and O’Meara, K." where the paper prints
+      // "Clunies-Ross, G. and K. O’Meara"): both are read from the publisher's PDF (paper.fromPdf), whose text layer runs
+      // the words of some lines together ("moststrategyfor…"), so the rest of the text is the page's; the page's list
+      // decides only the hyphens of words the PDF's lines split. Its two formulas are the page's TeX on one line each
+      // (texLine). The issue is Volume 3, Issue 2 (November 2019), pp. 129–158: thirty pages.
+      // The first page's two notes on the byline, the corresponding author's address and the replication code's place
+      // (Code Ocean), are the masthead's, as the addresses are: left out (decision of 19 December 2026).
+      journal: 'Behavioural Public Policy', volume: 3, issue: 2, pages: '129–158', pdfPages: 30,
+      // The four quotations the paper sets apart, each credited to another (the page and the paper's citation before
+      // it): Allport's (1954, p. 281), Pettigrew and Tropp's two (2006, p. 766 and p. 762) and Amir's (1969, p. 337).
+      // The shorter quotations within the paragraphs are the paper's own way of citing, and stay.
+      leaveOut: [
+        { find: /^may be reduced by equal status contact between majority and minority groups/, credit: 'Allport (1954, p. 281)' },
+        { find: /^Indeed, the generalization of contact’s effects appears to be far broader/, credit: 'Pettigrew and Tropp (2006, p. 766)' },
+        { find: /^originally developed to address racial and ethnic prejudices/, credit: 'Pettigrew and Tropp (2006, p. 762)' },
+        { find: /^if most studies have appeared to prove that contact between ethnic groups reduces prejudice/, credit: 'Amir (1969, p. 337)' },
+      ],
+      fromPdf: {
+        file: 'https://www.cambridge.org/core/services/aop-cambridge-core/content/view/142C913E7FA9E121277B29E994124EC5/S2398063X18000258a.pdf/div-class-title-the-contact-hypothesis-re-evaluated-div.pdf',
+        // the list from the PDF's page 27 (the journal's 155) to its end, without the running heads and feet
+        references: { page: 27, drop: [/^\d+ E L I Z A B E T H L E V Y P A L U C K E T A L \.$/, /^The contact hypothesis re-evaluated \d+$/, /^https:\/\/doi\.org\/10\.1017\/bpp\.2018\.25 Published online by Cambridge University Press$/] },
+        // the PDF's pages 10, 16 and 21 (the journal's 138, 144 and 149)
+        tables: {
+          tab01: { page: 10, caption: 'Table 1.', last: 'Age (n=1) 1 0 0 0' },
+          tab02: { page: 16, caption: 'Table 2.', lines: 4, last: '2010s 8' },
+          tab03: { page: 21, caption: 'Table 3.', last: 'Intercept −0.014 0.216 −0.06 0.949 −0.458 0.430' },
+        },
+      },
+    },
+    licence: {
+      name: 'CC BY 4.0', url: 'https://creativecommons.org/licenses/by/4.0/', read: '2026-12-19',
+      page: 'https://www.cambridge.org/core/journals/behavioural-public-policy/article/contact-hypothesis-reevaluated/142C913E7FA9E121277B29E994124EC5',
+      statement: 'This is an Open Access article, distributed under the terms of the Creative Commons Attribution licence (http://creativecommons.org/licenses/by/4.0/), which permits unrestricted re-use, distribution, and reproduction in any medium, provided the original work is properly cited.',
+      also: 'The article page gives its copyright beside the licence: “Copyright © Cambridge University Press 2018”; the published PDF’s first page prints the same statement after “© Cambridge University Press”. The figures and tables are the authors’ own (their meta-analysis), with no credit to another.',
+    },
+    copyright: '© Cambridge University Press 2018',
+    // No position: a meta-analysis of experiments on intergroup contact and prejudice, which places no party or programme
+    // on the line from left to right; the site's course does not name it or its authors (fe/learning, searched 19
+    // December 2026).
+    positionNone: 'applies-none',
+    decisions: {
+      // The book's own names that Wikidata does not give its item (the cast's local overrides, given back here): the
+      // scholars the paper cites by surname, and two the text names in full.
+      Paluck: 'Q54861491', Allport: 'Q310741', Pettigrew: 'Q104861280', 'Thomas Pettigrew': 'Q104861280', Tropp: 'Q125705078',
+      Myrdal: 'Q152452', Ioannidis: 'Q6251482', Bertrand: 'Q1805905', Duflo: 'Q434509', Kelman: 'Q10294993', Fiske: 'Q7647829',
+      Rosenthal: 'Q1365573', Campbell: 'Q729038', Stanley: 'Q6307609', Cook: 'Q55419740', Hewstone: 'Q6851411', Amir: 'Q7006074',
+      Broockman: 'Q107131692', Nosek: 'Q22096791', Simonsohn: 'Q24259798', Olken: 'Q41800150', Enos: 'Q112528860', 'Ryan Enos': 'Q112528860',
+      // The first author's full name in the acknowledgements (c08-p01): Wikidata's alias has two spaces (“Elizabeth  Levy Paluck”).
+      'Elizabeth Levy Paluck': 'Q54861491',
+      // ("Green" alone is three people's, Donald P. Green's, Seth A. Green's and Michael Green's: the cast's skip.)
+      // Bodies and places by their whole names: Brigham Young University – Hawaii, the Young Women's Christian
+      // Association, New York the city (the places of publication, “New York, NY”), Pennsylvania (“PA”).
+      'Brigham Young University – Hawaii': 'Q3243730', 'Young Women’s Christian Association': 'Q643370', 'New York': 'Q60', PA: 'Q1400',
+      NY: 'Q1384', USA: 'Q30', // the state of the places of publication (“New York, NY”); the paper's USA throughout
+      // Other places of publication: Washington, DC the capital (c10-p04), the University of Washington whole
+      // (c10-p65), Thousand Oaks, CA in California (c10-p72); the North of North Holland Publishing (c10-p06).
+      Washington: 'Q61', DC: null, 'University of Washington': null, CA: 'Q99', 'North Holland': null,
+      // The UK's Equality and Human Rights Commission (c01-p10), whole, and the Human Rights of Abrams's reference.
+      'Equality and Human Rights Commission': null, 'Human Rights': null,
+      // Wrong same-name picks: the word "paper"; F. T. Smith (1943) and Smith et al. (2009), not a judge; Cohen's d (Jacob
+      // Cohen) and E. G. Cohen (Cohen & Roper, 1972), not Stanley Cohen; Ford (1986), not the president; Jason Chin,
+      // whom the acknowledgements thank, not the dynasty; the Proceedings of the National Academy of Sciences (c10-p20);
+      // Google Scholar, the search the authors made (c03-p07), not the company.
+      paper: null, Paper: null, Smith: null, Cohen: null, Ford: null, Chin: null, 'National Academy of Sciences': null, 'Google Scholar': null,
     },
   }),
 ];

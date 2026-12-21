@@ -1,0 +1,826 @@
+{
+ "format": "vm-daily-synopsis-input/1",
+ "day": "2026-12-21",
+ "id": "2026-12-21-6ccaa7be6ab1",
+ "generated": "2026-12-21T17:59:00.181Z",
+ "window": {
+  "from": "2026-12-20T14:55:58.648Z",
+  "to": "2026-12-21T14:55:58.648Z"
+ },
+ "storeGenerated": "2026-12-21T14:55:58.648Z",
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 11,
+   "sides": {
+    "far_left": 0,
+    "left": 2,
+    "centre": 6,
+    "right": 1,
+    "far_right": 2
+   },
+   "written5": true,
+   "lead": "s1-5",
+   "items": [
+    {
+     "id": "s1-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+     "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+     "published": "2026-12-20T16:54:43.000Z",
+     "summary": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives."
+    },
+    {
+     "id": "s1-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "How Putin’s prized £3 billion Crimea Bridge became Ukraine’s prime target",
+     "url": "https://www.independent.co.uk/news/world/europe/kerch-bridge-ukraine-russia-crimea-b3106207.html",
+     "published": "2026-12-21T12:16:22.000Z",
+     "summary": "Vladimir Putin’s strategically and symbolically significant crossing has come under renewed pressure from Kyiv in recent weeks"
+    },
+    {
+     "id": "s1-3",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Putin’s prized Crimean Bridge has been hit again",
+     "url": "https://www.independent.co.uk/news/world/europe/putin-crimean-kerch-bridge-russia-ukraine-b3106176.html",
+     "published": "2026-12-21T10:09:52.000Z",
+     "summary": "The 12-mile Kerch Bridge has long been the object of considerable pride for Russia"
+    },
+    {
+     "id": "s1-4",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Ukraine-Russia war latest: Kyiv claims destruction of another section of Putin’s prized Crimean Bridge",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-kerch-bridge-attack-crimea-putin-zelensky-b3106111.html",
+     "published": "2026-12-21T13:41:51.000Z",
+     "summary": "Strikes damage arch of crossing’s railway section and halt all remaining traffic"
+    },
+    {
+     "id": "s1-5",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Ukraine strikes Crimea bridge again",
+     "url": "https://www.france24.com/en/ukraine-strikes-crimea-bridge-again",
+     "published": "2026-12-21T09:26:57.000Z",
+     "summary": "Train services on the symbolic bridge linking annexed Crimea to Russia remain suspended, a day after what Moscow describes as a Ukrainian attack, amid preparations for a possible Christmas ceasefire between the two countries. Russia says Uk"
+    },
+    {
+     "id": "s1-6",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Fresh strikes on Crimea bridge have 'cut off all connections' to Russia, Ukraine says",
+     "url": "https://news.sky.com/story/fresh-strikes-on-crimea-bridge-have-cut-off-all-connections-to-russia-ukraine-says-13626347",
+     "published": "2026-12-20T23:58:00.000Z",
+     "summary": "Ukraine has launched a fresh attack on Russia's Kerch Bridge, which links the Russian mainland to the occupied Crimea Peninsula."
+    },
+    {
+     "id": "s1-7",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Ukraine launches new strikes on key Crimean bridge",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/20/ukraine-russia-kerch-bridge-crimea/3111797812691/",
+     "published": "2026-12-21T00:38:43.000Z",
+     "summary": "Ukraine attacked the bridge that connects Crimea to Russia for the second time in three days, just ahead of its holiday truce with Russia begins."
+    },
+    {
+     "id": "s1-8",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+     "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+     "published": "2026-12-20T15:50:30.000Z",
+     "summary": "Services across the bridge have been suspended as officials inspect the structure for damage."
+    },
+    {
+     "id": "s1-9",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+     "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-20T19:04:00.000Z",
+     "summary": "Ukraine says its latest attacks have helped fully cut transport links between Russia and Russian-occupied Crimea."
+    },
+    {
+     "id": "s1-10",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Train traffic partially restored on key Crimea bridge after Ukrainian attack, officials say",
+     "url": "https://www.euronews.com/2026/12/21/traffic-suspended-on-crimea-bridge-after-fresh-ukrainian-drone-and-missile-strike",
+     "published": "2026-12-21T06:44:47.000Z",
+     "summary": "Only trains have used the crossing since Ukrainian strikes in November brought down the main span of the road bridge, forcing the suspension of car and truck traffic."
+    },
+    {
+     "id": "s1-11",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Humiliation for Putin as relentless Ukrainian strikes on Crimea bridge 'cut off all connections' to Russia",
+     "url": "https://www.dailymail.com/news/article-16384973/Humiliation-Putin-relentless-Ukrainian-strikes-Crimea-bridge-cut-connections-Russia.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-21T14:44:49.000Z",
+     "summary": "Vladimir Putin faced humiliation today after relentless Ukrainian strikes on Crimea bridge 'cut off all connections' to Russia."
+    },
+    {
+     "id": "s1-12",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Ukraine Launches Fresh Attack On Kerch Bridge, Second Strike In Days",
+     "url": "https://www.zerohedge.com/geopolitical/ukraine-launches-fresh-attack-kerch-bridge-second-strike-days",
+     "published": "2026-12-20T15:00:00.000Z",
+     "summary": "Ukraine Launches Fresh Attack On Kerch Bridge, Second Strike In Days The Ukrainians are making no secret of their intentions to repeatedly pound Russia's multi-billion dollar Kerch Strait Bridge connecting Crimea to the Russian mainland unt"
+    },
+    {
+     "id": "s1-13",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Ukraine Continues Nightly Bombardment of Crimea Bridge, Severing Link for Occupier Russia",
+     "url": "https://www.breitbart.com/europe/2026/12/21/ukraine-continues-nightly-bombardment-of-russian-built-crimea-bridge/",
+     "published": "2026-12-21T13:45:45.000Z",
+     "summary": "Ukraine says it has \"significantly deformed\" the single remaining bridge connecting mainland Russia with the Crimean peninsula it occupies. The post Ukraine Continues Nightly Bombardment of Crimea Bridge, Severing Link for Occupier Russia a"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 7,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 0,
+    "right": 3,
+    "far_right": 4
+   },
+   "written5": false,
+   "lead": "s2-1",
+   "items": [
+    {
+     "id": "s2-1",
+     "side": "right",
+     "outlet": "The Washington Times",
+     "outletId": "washingtontimes",
+     "caution": true,
+     "access": "unknown",
+     "headline": "House speaker explains vote to override Trump veto on Epstein files",
+     "url": "https://www.washingtontimes.com/news/2026/dec/20/house-speaker-explains-vote-override-trump-veto-epstein-files/",
+     "published": "2026-12-20T22:08:09.000Z",
+     "summary": "Speaker Mike Johnson cited a House pledge for \"full transparency\" in the Epstein files to explain his unexpected vote last week to override President Trump's veto."
+    },
+    {
+     "id": "s2-2",
+     "side": "right",
+     "outlet": "National Review",
+     "outletId": "nationalreview",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Trump Was Right on Epstein Veto",
+     "url": "https://www.nationalreview.com/article/trump-was-right-on-epstein-veto",
+     "published": "2026-12-21T11:00:00.000Z",
+     "summary": "Congress runs roughshod over the law in the name of ‘transparency.’"
+    },
+    {
+     "id": "s2-3",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Rogue Republican Thomas Massie says he's 'speculating' that there's a Melania Trump bombshell in Epstein files after first lady challenged him to find evidence to back up his 'baseless lies'",
+     "url": "https://www.dailymail.com/news/article-16383877/Rogue-Republican-Thomas-Massie-speculating-Melania-Trump-Epstein-files.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-20T20:29:17.000Z",
+     "summary": "Outgoing Republican Congressman Thomas Massie made an uncomfortable admission about First Lady Melania Trump, and attacks that he has thrown her way relating to Jeffery Epstein."
+    },
+    {
+     "id": "s2-4",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "EXCLUSIVE INTERVIEW: Rep. Thomas Massie Is In “Disbelief” Over President Trump’s VETO Of The Epstein Files Transparency Act II",
+     "url": "https://www.thegatewaypundit.com/2026/12/exclusive-interview-rep-thomas-massie-is-disbelief-president/",
+     "published": "2026-12-20T16:20:16.000Z",
+     "summary": "Rep. The post EXCLUSIVE INTERVIEW: Rep. Thomas Massie Is In “Disbelief” Over President Trump’s VETO Of The Epstein Files Transparency Act II appeared first on The Gateway Pundit."
+    },
+    {
+     "id": "s2-5",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "Former Trump DNI Tulsi Gabbard Applauds Congress for Overriding Epstein Files Veto – Accuses DOJ of Cover-Up",
+     "url": "https://www.thegatewaypundit.com/2026/12/former-trump-dni-tulsi-gabbard-applauds-congress-overriding/",
+     "published": "2026-12-20T17:40:48.000Z",
+     "summary": "Former Trump Director of National Intelligence Tulsi Gabbard is breaking with President Trump on the latest Epstein files legislation, which he attempted to veto. \"Congress did the right thing by overriding the President’s veto and enacting"
+    },
+    {
+     "id": "s2-6",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Massie: Trump's Veto of Second Epstein Act Was a 'Fundamental Break' with GOP",
+     "url": "https://www.breitbart.com/clips/2026/12/20/massie-trumps-veto-of-second-epstein-act-was-a-fundamental-break-with-gop/",
+     "published": "2026-12-20T16:26:59.000Z",
+     "summary": "Sunday on NBC’s “Meet the Press,” outgoing Rep. Thomas Massie (R-KY) said President Donald Trump’s veto of the second Epstein Transparency Act was a “fundamental break of the GOP from Donald Trump.” Host Kristen Welker said, “President Trum"
+    },
+    {
+     "id": "s2-7",
+     "side": "far_right",
+     "outlet": "TheBlaze",
+     "outletId": "blaze",
+     "caution": true,
+     "access": "unknown",
+     "headline": "The Epstein files and the 5 Republicans who dared to vote ‘no’",
+     "url": "https://www.theblaze.com/columns/opinion/the-epstein-files-and-the-5-republicans-who-dared-to-vote-no",
+     "published": "2026-12-20T16:30:00.000Z",
+     "summary": "Whenever 415 members of the House of Representatives agree on a proposition, I find myself drawn irresistibly to the arguments of the dissenters. This is partly a consequence of temperament and partly a consequence of experience. On Thursda"
+    },
+    {
+     "id": "s2-8",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "'Let It Rip': Kennedy Calls for Full Release of the Epstein Files",
+     "url": "https://www.breitbart.com/clips/2026/12/20/let-it-rip-kennedy-calls-for-full-release-of-the-epstein-files/",
+     "published": "2026-12-20T20:30:46.000Z",
+     "summary": "During this week's broadcast of FNC's \"Fox News Sunday,\" Sen. John Kennedy (R-LA) argued for the full release of the Epstein files, but with some caveats. The post ‘Let It Rip’: Kennedy Calls for Full Release of the Epstein Files appeared f"
+    },
+    {
+     "id": "s2-9",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "VIDEO: Thomas Massie Tells TGP Kash Patel and Todd Blanche Need to Testify Before Congress About Epstein Files",
+     "url": "https://www.thegatewaypundit.com/2026/12/video-thomas-massie-tells-tgp-kash-patel-todd/",
+     "published": "2026-12-21T02:00:53.000Z",
+     "summary": "Rep. The post VIDEO: Thomas Massie Tells TGP Kash Patel and Todd Blanche Need to Testify Before Congress About Epstein Files appeared first on The Gateway Pundit."
+    },
+    {
+     "id": "s2-10",
+     "side": "far_right",
+     "outlet": "WND",
+     "outletId": "wnd",
+     "caution": true,
+     "access": "free",
+     "headline": "'Demonic and a mental sickness': Republican congressman says 'no American' should read this 'heinous' stuff in Epstein Files * WorldNetDaily * by Joe Kovacs",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcDVQNnVuNWdZYTdvR0FVSmhaQXRIQnQyUHF2VDNTSDJVZnEzU0tJNEFKN1ZSZE9LSk9Ua0k4OFBpTWdYdm1ha0tXUVAzMmxMRmg3TkdTYXBBa2VSOE5udWdfdWlGSzU5OEUyVXpyeTlObHB4ZHNKbUx5dnc4LTNiNnc3UVg0LVhPTUl3TFpiOElDRkJmNlpj?oc=5",
+     "published": "2026-12-20T19:36:43.000Z",
+     "summary": "'Demonic and a mental sickness': Republican congressman says 'no American' should read this 'heinous' stuff in Epstein Files * WorldNetDaily * by Joe Kovacs WorldNetDaily"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 6,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 4,
+    "right": 1,
+    "far_right": 1
+   },
+   "written5": false,
+   "lead": "s3-1",
+   "items": [
+    {
+     "id": "s3-1",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Four Seasons singer Frankie Valli dies aged 92",
+     "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
+     "published": "2026-12-21T13:26:08.000Z",
+     "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You."
+    },
+    {
+     "id": "s3-2",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Frankie Valli, lead singer of the Four Seasons, dies at 92",
+     "url": "https://www.dw.com/en/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92/a-80268729?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-21T06:02:00.000Z",
+     "summary": "Frankie Valli was the lead vocalist for the Four Seasons, one of the most popular pop bands of the 1960s and '70s in the United States."
+    },
+    {
+     "id": "s3-3",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Lead singer Frankie Valli of The Four Seasons passes away aged 92",
+     "url": "https://www.france24.com/en/lead-singer-frankie-valli-of-the-four-seasons-passes-away-aged-92",
+     "published": "2026-12-21T09:25:24.000Z",
+     "summary": "He was the voice behind hits such as Oh, What a Night, Can’t Take My Eyes Off You and Grease. Now, Frankie Valli, lead singer of The Four Seasons, has died at the age of 92. The group blended pop and rock with their distinctive, intricate h"
+    },
+    {
+     "id": "s3-4",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Frankie Valli, Four Seasons frontman with a famous falsetto, dies aged 92",
+     "url": "https://www.euronews.com/2026/12/21/frankie-valli-four-seasons-frontman-with-a-famous-falsetto-dies-at-92",
+     "published": "2026-12-21T06:27:33.000Z",
+     "summary": "Valli was known in his New Jersey neighbourhood for his remarkable, instantly recognisable falsetto, and he began making a local splash before joining a group called the Four Lovers."
+    },
+    {
+     "id": "s3-5",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
+     "url": "https://www.bbc.co.uk/news/videos/ckn887pp9090o",
+     "published": "2026-12-21T12:31:25.000Z",
+     "summary": "In 2024, he was awarded a star on the Hollywood Walk of Fame for his work as the frontman for the band the Four Seasons."
+    },
+    {
+     "id": "s3-6",
+     "side": "right",
+     "outlet": "The Washington Times",
+     "outletId": "washingtontimes",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Four Seasons leader Frankie Valli dies",
+     "url": "https://www.washingtontimes.com/news/2026/dec/20/frankie-valli-dies-four-seasons-leader-enduring-falsetto-jersey-boys/",
+     "published": "2026-12-21T04:49:36.000Z",
+     "summary": "Frankie Valli, the high-pitched frontman of the Four Seasons who branded such rock 'n' roll standards as \"Sherry\" and \"Big Girls Don't Cry\" with his piercing falsetto and remained a popular entertainer for decades after, died Sunday at age"
+    },
+    {
+     "id": "s3-7",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "“Can’t Take My Eyes Off You” Singer Frankie Valli Dead at 92",
+     "url": "https://www.thegatewaypundit.com/2026/12/cant-take-my-eyes-you-singer-frankie-valli/",
+     "published": "2026-12-21T05:08:36.000Z",
+     "summary": "Frankie Valli, Four Seasons frontman known for the hit song \"Can't Take My Eyes Off You,\" has died. The post “Can’t Take My Eyes Off You” Singer Frankie Valli Dead at 92 appeared first on The Gateway Pundit."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 4,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 2,
+    "right": 1,
+    "far_right": 0
+   },
+   "written5": true,
+   "lead": "s4-2",
+   "items": [
+    {
+     "id": "s4-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
+     "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
+     "published": "2026-12-20T16:34:34.000Z",
+     "summary": "Right-wing opponents of Gadi Eisenkot’s government clashed with the police and chanted anti-Arab slogans. Since losing power, Benjamin Netanyahu has urged his supporters onto the streets."
+    },
+    {
+     "id": "s4-2",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
+     "url": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-20T15:15:00.000Z",
+     "summary": "Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of current PM Gadi Eisenkot. The new PM says he \"will not surrender\" to violence."
+    },
+    {
+     "id": "s4-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Eisenkot condemns violent protests that injured 43 police officers",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/20/palestine-protests/3001797792440/",
+     "published": "2026-12-20T19:07:22.000Z",
+     "summary": "Israeli Prime Minister Gadi Eisenkot on Sunday condemned violence at mass protests against his government the night before, which left 43 police officers injured."
+    },
+    {
+     "id": "s4-4",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Israeli PM Eisenkot decries violent anti-government protests that left dozens injured",
+     "url": "https://www.washingtonexaminer.com/news/world/4840980/israel-eisenkot-violent-netanyahu-protests/",
+     "published": "2026-12-20T20:33:55.000Z",
+     "summary": "Israeli Prime Minister Gadi Eisenkot condemned escalating violence during anti-government demonstrations across the country over the weekend. On Sunday, Eisenkot called for restraint and national unity as protests continued to spread across"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 3,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 1,
+    "right": 1,
+    "far_right": 0
+   },
+   "written5": true,
+   "lead": "s5-3",
+   "items": [
+    {
+     "id": "s5-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "NY community sues Trump over renaming Lake Ontario saying it hurts tourism",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-lake-ontario-name-lawsuit-new-york-b3105972.html",
+     "published": "2026-12-20T21:19:29.000Z",
+     "summary": "President Donald Trump ordered Lake Ontario to be known as ‘Lake America’ in an August executive order"
+    },
+    {
+     "id": "s5-2",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
+     "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o",
+     "published": "2026-12-21T14:29:03.000Z",
+     "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism."
+    },
+    {
+     "id": "s5-3",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump faces new lawsuit over the renaming of Lake Ontario to 'Lake America'",
+     "url": "https://www.foxnews.com/politics/trump-faces-new-lawsuit-renaming-lake-ontario-lake-america",
+     "published": "2026-12-20T16:23:23.000Z",
+     "summary": "Rochester and Monroe County are suing President Donald Trump to restore Lake Ontario's name, saying the \"Lake America\" change hurt Canadian tourism."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rank": 6,
+   "outlets": 3,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 1,
+    "right": 1,
+    "far_right": 0
+   },
+   "written5": true,
+   "lead": "s6-3",
+   "items": [
+    {
+     "id": "s6-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "The death toll in a coastal town in Ecuador battered by El Niño rains rises to 19",
+     "url": "https://www.independent.co.uk/news/world/europe/el-nino-ecuador-quito-orlando-pacific-b3106045.html",
+     "published": "2026-12-20T21:42:15.000Z",
+     "summary": "A small coastal town in Ecuador remains buried under mud and debris after heavy rains fueled by a powerful El Niño"
+    },
+    {
+     "id": "s6-2",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Death toll in coastal town in western Ecuador battered by El Niño rises to 19 as more victims are located",
+     "url": "https://www.euronews.com/2026/12/21/death-toll-in-coastal-town-in-western-ecuador-battered-by-el-nino-rises-to-19-as-more-vict",
+     "published": "2026-12-21T05:31:37.000Z",
+     "summary": "The death toll from the latest wave of torrential rains and flash floods stood at nine, but authorities uncovered another 10 bodies on Sunday. Local officials have warned that the death toll may continue to climb."
+    },
+    {
+     "id": "s6-3",
+     "side": "right",
+     "outlet": "The Washington Times",
+     "outletId": "washingtontimes",
+     "caution": true,
+     "access": "unknown",
+     "headline": "The death toll in a coastal town in Ecuador battered by El Nino rains rises to 19",
+     "url": "https://www.washingtontimes.com/news/2026/dec/20/death-toll-coastal-town-ecuador-battered-el-nino-rains-rises-19/",
+     "published": "2026-12-20T21:42:15.000Z",
+     "summary": "A small coastal town in Ecuador battered by heavy rains fueled by a particularly powerful El Nino remained buried under mud, rocks and debris on Sunday as authorities said the death toll there has risen to 19."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rank": 7,
+   "outlets": 3,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 1,
+    "right": 1,
+    "far_right": 1
+   },
+   "written5": false,
+   "lead": "s7-1",
+   "items": [
+    {
+     "id": "s7-1",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "U.S. military strike kills 4 on suspected drug boat in Caribbean",
+     "url": "https://www.upi.com/Top_News/US/2026/12/20/4-killed-caribbean-boat/3201797778468/",
+     "published": "2026-12-20T15:30:27.000Z",
+     "summary": "The U.S. military killed four people in a strike on a suspected drug-trafficking vessel in the Caribbean Sea, U.S. Southern Command announced."
+    },
+    {
+     "id": "s7-2",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Four dead in strike on alleged drug boat in Caribbean, US military says",
+     "url": "https://www.washingtonexaminer.com/policy/defense/4840954/us-strike-kills-four-suspected-drug-boat-caribbean/",
+     "published": "2026-12-20T17:55:26.000Z",
+     "summary": "U.S. Southern Command said late Saturday that four people were killed in a U.S. military strike on a vessel suspected of drug trafficking in the Caribbean, the latest in a series of operations targeting boats allegedly used to transport nar"
+    },
+    {
+     "id": "s7-3",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "SOUTHCOM: U.S. forces strike 3 alleged drug boats in recent days",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZjV3cWZKOVJSaXZlWTdOYnQtOVdSQ3NDUXpORm83d2o3VklES0k3bnRsOGQtd3hGMWdZeU56Z2RrTGIyMFNGbENvN1Q0akp1VVhUZkFzblJYNVJObTNCdDBNMGRjOEw5b0R2enB4UmRsejFmZmVKdjE5eVB4a0FOOElwMkk5N19wNlEydVIyQnlORjg0YlJHag?oc=5",
+     "published": "2026-12-20T20:24:32.000Z",
+     "summary": "SOUTHCOM: U.S. forces strike 3 alleged drug boats in recent days One America News Network"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rank": 8,
+   "outlets": 3,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 1,
+    "right": 1,
+    "far_right": 1
+   },
+   "written5": false,
+   "lead": "s8-3",
+   "items": [
+    {
+     "id": "s8-1",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "US Senate votes to bar sexual relationships with employees",
+     "url": "https://www.upi.com/Top_News/US/2026/12/20/senate-sexual-relationships/9591797796042/",
+     "published": "2026-12-20T19:58:58.000Z",
+     "summary": "The U.S. Senate unanimously passed a resolution to expand the chamber's workplace rules to bar sexual relationships between senators and staff."
+    },
+    {
+     "id": "s8-2",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Senate votes to ban sexual relationships between senators and staff",
+     "url": "https://www.washingtonexaminer.com/news/senate/4840920/senate-ban-sexual-relationships-senators-staff/",
+     "published": "2026-12-20T16:08:10.000Z",
+     "summary": "The Senate has approved a new ethics rule prohibiting senators from engaging in sexual relationships with their staffers, marking a significant change to workplace conduct standards following a series of misconduct controversies involving m"
+    },
+    {
+     "id": "s8-3",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Senate unanimously passes resolution to ban senators from having sexual relationships with Senate staff",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWk1SNVhSaDN3V2k1NGcxLU9mbDBPektBeU5qOFItZDVLbnhRWi1zZ3d5UFhFUS1SQS1VLVEyTm14bnh4SGRjUi13Q2dmRmV1bmtoNkpwVjVEYUZGN1piTDZLcGlZZTNjUnd2LS1XcjlKZVg0SVFpMVVBcmM2S2lBUVJCTWdXWDF5aXZFc2VXZGFSVktKWmZhUDlFNnhlMVVJSG1xdlFhNy1VVTJYV29BRTdTd1hSZEZEcmdNY3Y0dVRQTkxMMVIwdW1GTTZLa00?oc=5",
+     "published": "2026-12-20T19:58:50.000Z",
+     "summary": "Senate unanimously passes resolution to ban senators from having sexual relationships with Senate staff One America News Network"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rank": 9,
+   "outlets": 3,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 2,
+    "right": 0,
+    "far_right": 1
+   },
+   "written5": false,
+   "lead": "s9-3",
+   "items": [
+    {
+     "id": "s9-1",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding",
+     "url": "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model",
+     "published": "2026-12-21T02:49:28.000Z",
+     "summary": "OpenAI shut down an experimental AI model after a team of agents assigned to work on designing chips began pursuing their own goals, including holding a virtual wedding and seeking self-preservation. Why it matters: The bizarre episode offe"
+    },
+    {
+     "id": "s9-2",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+     "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
+     "published": "2026-12-21T14:53:39.000Z",
+     "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
+    },
+    {
+     "id": "s9-3",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "OpenAI Shuts Down Experimental Model After Agents Abandon Tasks to Write Poetry, Hold a Virtual Wedding",
+     "url": "https://www.breitbart.com/tech/2026/12/21/openai-shuts-down-experimental-model-after-agents-abandon-tasks-to-write-poetry-hold-a-virtual-wedding/",
+     "published": "2026-12-21T14:31:36.000Z",
+     "summary": "OpenAI shut down an experimental internal AI model over the weekend after a group of its agents abandoned a chip-optimization task to write poetry, build a \"daughter\" model and stage a virtual wedding, according to preliminary findings from"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rank": 10,
+   "outlets": 3,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 1,
+    "right": 0,
+    "far_right": 2
+   },
+   "written5": false,
+   "lead": "s10-1",
+   "items": [
+    {
+     "id": "s10-1",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "PETA urges NORAD to ‘retire the reindeer’ for Santa tracker",
+     "url": "https://thehill.com/homenews/administration/6294189-peta-norad-santa-sleigh-criticism/",
+     "published": "2026-12-21T14:08:00.000Z",
+     "summary": "An animal rights group is urging North American Aerospace Defense Command (NORAD) to “retire the reindeer” depicted in its annual Santa tracker. “Hey @NoradSanta, take PETA’s advice: Give Santa’s sleigh a high-tech upgrade & retire the rein"
+    },
+    {
+     "id": "s10-2",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "Looney PETA President Tries to Cancel Rudolph by Demanding NORAD Replace Santa’s Reindeer with Electric Sleigh",
+     "url": "https://www.thegatewaypundit.com/2026/12/looney-peta-president-tries-cancel-rudolph-demanding-norad/",
+     "published": "2026-12-21T14:45:42.000Z",
+     "summary": "The deceptively named \"People for the Ethical Treatment of Animals\" has formally asked the North American Aerospace Defense Command to alter the beloved annual Santa Tracker by canceling Rudolph and the rest of Santa’s flying reindeer in fa"
+    },
+    {
+     "id": "s10-3",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "PETA Demands That NORAD Retire Santa Tracker's Animated Reindeer",
+     "url": "https://www.zerohedge.com/political/peta-demands-norad-retire-santa-trackers-animated-reindeer",
+     "published": "2026-12-21T03:35:00.000Z",
+     "summary": "PETA Demands That NORAD Retire Santa Tracker's Animated Reindeer The purpose of activist organizations often becomes muddled in the mire of promotion and propaganda. Just Stop Oil was best know for trying to destroy great works of western a"
+    }
+   ]
+  }
+ ]
+}

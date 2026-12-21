@@ -1,17 +1,22 @@
 {
-  "generated": "2026-12-20T15:23:01.781Z",
+  "generated": "2026-12-21T19:18:06.560Z",
   "ok": false,
-  "problems": 5,
+  "problems": 6,
   "failing": [
     {
-      "name": "OSINT sanctions index",
-      "what": "osint/data/sanctions-index.json",
-      "detail": "5 days old, limit 2 days (sanctions-refresh.yml)"
+      "name": "Realtime Calendar",
+      "what": "calendar/data/2020s.json",
+      "detail": "2 days old, limit 2 days (calendar-refresh.yml)"
+    },
+    {
+      "name": "Month by Month",
+      "what": "monthly/data/marks.json",
+      "detail": "2 days old, limit 2 days (calendar-refresh.yml)"
     },
     {
       "name": "Calendars and Integration Hub refresh",
       "what": "calendar-refresh.yml",
-      "detail": "last scheduled run failure on 2026-12-20 10:55 UTC: https://github.com/JudePettit/jdpi/actions/runs/50616011536"
+      "detail": "last scheduled run failure on 2026-12-21 13:13 UTC: https://github.com/JudePettit/jdpi/actions/runs/50808407468"
     },
     {
       "name": "War Focus refresh",
@@ -29,5 +34,5 @@
       "detail": "last scheduled run failure on 2026-12-05 04:42 UTC: https://github.com/JudePettit/jdpi/actions/runs/47480083049"
     }
   ],
-  "run": "https://github.com/JudePettit/jdpi/actions/runs/50643298162"
+  "run": "https://github.com/JudePettit/jdpi/actions/runs/50878742128"
 }

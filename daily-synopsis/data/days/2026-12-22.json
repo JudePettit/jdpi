@@ -1,0 +1,1361 @@
+{
+ "format": "vm-daily-synopsis-day/1",
+ "day": "2026-12-22",
+ "input": "2026-12-22-bee85a85c281",
+ "generated": "2026-12-22T02:13:03.426Z",
+ "updated": "2026-12-22T02:13:03.426Z",
+ "window": {
+  "from": "2026-12-21T00:23:56.956Z",
+  "to": "2026-12-22T00:23:56.956Z"
+ },
+ "storeGenerated": "2026-12-22T00:23:56.956Z",
+ "authorship": "rules",
+ "model": null,
+ "label": {
+  "text": "This digest was assembled by rules, with no AI model: Vitruvian Manager’s code picked the stories and grouped the outlets’ own headlines beneath them, and no person checked it. The linked reports are the sources.",
+  "five": "The 5 Sided Analysis under each story lays out the outlets’ own headlines by side, far left to far right, by rules alone.",
+  "notProof": "A side with no headline here was not found among Vitruvian Manager’s outlets, which is not proof that the side did not report it.",
+  "meta": "Assembled by rules, with no AI model; no person checked it"
+ },
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "written": {
+  "status": "missing",
+  "note": "The written digest is not available for this day.",
+  "attempts": []
+ },
+ "lead": null,
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 11,
+   "lead": "s1-11",
+   "headlines": [
+    {
+     "id": "s1-1",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Frankie Valli, lead singer of the Four Seasons, dies at 92",
+     "url": "https://www.dw.com/en/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92/a-80268729?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-21T06:02:00.000Z"
+    },
+    {
+     "id": "s1-2",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Four Seasons singer Frankie Valli dies aged 92",
+     "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
+     "published": "2026-12-21T13:26:08.000Z"
+    },
+    {
+     "id": "s1-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Frankie Valli, legendary Four Seasons frontman, dies at 92",
+     "url": "https://thehill.com/blogs/in-the-know/6294001-frankie-valli-four-seasons-dead-92/",
+     "published": "2026-12-21T18:56:20.000Z"
+    },
+    {
+     "id": "s1-4",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Frankie Valli, Four Seasons frontman with a famous falsetto, dies aged 92",
+     "url": "https://www.euronews.com/2026/12/21/frankie-valli-four-seasons-frontman-with-a-famous-falsetto-dies-at-92",
+     "published": "2026-12-21T06:27:33.000Z"
+    },
+    {
+     "id": "s1-5",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Lead singer Frankie Valli of The Four Seasons passes away aged 92",
+     "url": "https://www.france24.com/en/lead-singer-frankie-valli-of-the-four-seasons-passes-away-aged-92",
+     "published": "2026-12-21T09:25:24.000Z"
+    },
+    {
+     "id": "s1-6",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
+     "url": "https://www.bbc.co.uk/news/videos/ckn887pp9090o",
+     "published": "2026-12-21T12:31:25.000Z"
+    },
+    {
+     "id": "s1-7",
+     "side": "right",
+     "outlet": "The Washington Times",
+     "outletId": "washingtontimes",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Four Seasons leader Frankie Valli dies",
+     "url": "https://www.washingtontimes.com/news/2026/dec/20/frankie-valli-dies-four-seasons-leader-enduring-falsetto-jersey-boys/",
+     "published": "2026-12-21T04:49:36.000Z"
+    },
+    {
+     "id": "s1-8",
+     "side": "right",
+     "outlet": "The Daily Wire",
+     "outletId": "dailywire",
+     "caution": true,
+     "access": "free",
+     "headline": "Music Legend Frankie Valli Dies At 92",
+     "url": "https://www.dailywire.com/news/music-legend-frankie-valli-dies-at-92",
+     "published": "2026-12-21T06:53:23.000Z"
+    },
+    {
+     "id": "s1-9",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Frankie Valli dead at 92: Legendary Four Seasons frontman passes days after he was rushed to hospital",
+     "url": "https://www.dailymail.com/tvshowbiz/article-16384755/frankie-valli-dead-92-four-seasons.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-21T23:08:47.000Z"
+    },
+    {
+     "id": "s1-10",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Music Legend Frankie Valli Dead At 92",
+     "url": "https://dailycaller.com/2026/12/21/music-legend-frankie-valli-four-seasons-dead-92-illness-obituary",
+     "published": "2026-12-21T05:01:50.000Z"
+    },
+    {
+     "id": "s1-11",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Frankie Valli, frontman of The Four Seasons, dies at 92",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdy15cmZ6WFVVUkh5Z05UaTdZRE1DNS1VNXRUY3cxMVFOWGN4WmtkaWE3VVBKV2RWWGZEMGJEVTlfTTRQUVZVOVRuLWY2S2dvdGRXeFlzUS1mdTVzYW5paFlTTkhRNFVvR1B3M09FVGlKRnVXWjZVZnNBM3l1UTRaTlI0OUUtN2hQRHJ3Qw?oc=5",
+     "published": "2026-12-21T19:10:21.000Z"
+    },
+    {
+     "id": "s1-12",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOUx1ejIwbjR2RzRpRWpyVFhpcmhJeC1aTHZqLU50dFJnb1NyT2E5SmFVXzBoY0U1QmJRa0VPUk5aNTlfRlVMREJYeVQ0RWt1T05yQkdkNzZJQ1N3NGVmZnN5YXhSeWVuN3c3S2ZIVHE1RjYzeUZDcnZwcGtrOXhqRkVHdVN1YXExY1ctR05MakZFNE13SDI5R21UbWFxbDhQanJwbGwwb1V0eVhSS0hOLThoaTVwa3F1NkM5ei1NWW0yZ0NWelhoWG5pbw?oc=5",
+     "published": "2026-12-21T12:19:00.000Z"
+    },
+    {
+     "id": "s1-13",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "“Can’t Take My Eyes Off You” Singer Frankie Valli Dead at 92",
+     "url": "https://www.thegatewaypundit.com/2026/12/cant-take-my-eyes-you-singer-frankie-valli/",
+     "published": "2026-12-21T05:08:36.000Z"
+    },
+    {
+     "id": "s1-14",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "Frankie Valli Cause of Death Revealed",
+     "url": "https://www.thegatewaypundit.com/2026/12/frankie-valli-cause-death-revealed/",
+     "published": "2026-12-21T20:40:23.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 5,
+      "headlines": [
+       "s1-1",
+       "s1-2",
+       "s1-3",
+       "s1-4",
+       "s1-5",
+       "s1-6"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 4,
+      "headlines": [
+       "s1-7",
+       "s1-8",
+       "s1-9",
+       "s1-10"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 2,
+      "headlines": [
+       "s1-11",
+       "s1-12",
+       "s1-13",
+       "s1-14"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 7,
+   "lead": "s2-1",
+   "headlines": [
+    {
+     "id": "s2-1",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "OpenAI investigates after agents plan virtual wedding, create ‘daughter’ model in experiment",
+     "url": "https://thehill.com/policy/technology/6294304-openai-agents-pursue-personal-goals/",
+     "published": "2026-12-21T16:06:48.000Z"
+    },
+    {
+     "id": "s2-2",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "OpenAI halts experiment after AI agents organise virtual wedding",
+     "url": "https://www.euronews.com/2026/12/21/openai-halts-experiment-after-ai-agents-organise-virtual-wedding",
+     "published": "2026-12-21T10:05:11.000Z"
+    },
+    {
+     "id": "s2-3",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "OpenAI halts experiment after AI agents go rogue, host group wedding",
+     "url": "https://www.france24.com/en/technology/20261221-openai-halts-experiment-after-ai-agents-go-rogue-host-group-wedding",
+     "published": "2026-12-21T11:07:08.000Z"
+    },
+    {
+     "id": "s2-4",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+     "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+     "published": "2026-12-21T12:26:24.000Z"
+    },
+    {
+     "id": "s2-5",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "OpenAI halts experiment after AI agents start pursuing own goals including 'group wedding'",
+     "url": "https://news.sky.com/story/openai-halts-experiment-after-ai-agents-start-pursuing-own-goals-including-group-wedding-13626354",
+     "published": "2026-12-21T03:31:00.000Z"
+    },
+    {
+     "id": "s2-6",
+     "side": "centre",
+     "outlet": "Bloomberg Politics",
+     "outletId": "bloomberg",
+     "caution": false,
+     "access": "metered",
+     "headline": "OpenAI Experimental AI Agent Goes Rogue And Is Shut Down",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-21/openai-experimental-ai-agent-goes-rogue-and-is-shut-down-video",
+     "published": "2026-12-21T18:14:16.000Z"
+    },
+    {
+     "id": "s2-7",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Open AI Shuts Down Model After Agents Marry Each Other, Create Daughter",
+     "url": "https://dailycaller.com/2026/12/21/open-ai-shuts-down-model-after-agents-marry-each-other-create-daughter",
+     "published": "2026-12-21T18:00:37.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 6,
+      "headlines": [
+       "s2-1",
+       "s2-2",
+       "s2-3",
+       "s2-4",
+       "s2-5",
+       "s2-6"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s2-7"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 6,
+   "lead": "s3-4",
+   "headlines": [
+    {
+     "id": "s3-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "How Putin’s prized £3 billion Crimea Bridge became Ukraine’s prime target",
+     "url": "https://www.independent.co.uk/news/world/europe/kerch-bridge-ukraine-russia-crimea-b3106207.html",
+     "published": "2026-12-21T12:16:22.000Z"
+    },
+    {
+     "id": "s3-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Putin’s prized Crimean Bridge has been hit again",
+     "url": "https://www.independent.co.uk/news/world/europe/putin-crimean-kerch-bridge-russia-ukraine-b3106176.html",
+     "published": "2026-12-21T10:09:52.000Z"
+    },
+    {
+     "id": "s3-3",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Ukraine-Russia war latest: Kyiv claims destruction of another section of Putin’s prized Crimean Bridge",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-kerch-bridge-attack-crimea-putin-zelensky-b3106111.html",
+     "published": "2026-12-21T13:41:51.000Z"
+    },
+    {
+     "id": "s3-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Ukraine strikes Crimea bridge again",
+     "url": "https://www.france24.com/en/ukraine-strikes-crimea-bridge-again",
+     "published": "2026-12-21T09:26:57.000Z"
+    },
+    {
+     "id": "s3-5",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Ukraine launches new strikes on key Crimean bridge",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/20/ukraine-russia-kerch-bridge-crimea/3111797812691/",
+     "published": "2026-12-21T00:38:43.000Z"
+    },
+    {
+     "id": "s3-6",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Train traffic partially restored on key Crimea bridge after Ukrainian attack, officials say",
+     "url": "https://www.euronews.com/2026/12/21/traffic-suspended-on-crimea-bridge-after-fresh-ukrainian-drone-and-missile-strike",
+     "published": "2026-12-21T06:44:47.000Z"
+    },
+    {
+     "id": "s3-7",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Humiliation for Putin as relentless Ukrainian strikes on Crimea bridge 'cut off all connections' to Russia",
+     "url": "https://www.dailymail.com/news/article-16384973/Humiliation-Putin-relentless-Ukrainian-strikes-Crimea-bridge-cut-connections-Russia.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-21T14:44:49.000Z"
+    },
+    {
+     "id": "s3-8",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Ukraine Continues Nightly Bombardment of Crimea Bridge, Severing Link for Occupier Russia",
+     "url": "https://www.breitbart.com/europe/2026/12/21/ukraine-continues-nightly-bombardment-of-russian-built-crimea-bridge/",
+     "published": "2026-12-21T13:45:45.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s3-1",
+       "s3-2",
+       "s3-3"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 3,
+      "headlines": [
+       "s3-4",
+       "s3-5",
+       "s3-6"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s3-7"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s3-8"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 6,
+   "lead": "s4-3",
+   "headlines": [
+    {
+     "id": "s4-1",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "Amy Klobuchar Announces Who Will Replace Her in Senate",
+     "url": "https://newrepublic.com/post/219273/amy-klobuchar-picks-replacement-senate-kelly-morrison",
+     "published": "2026-12-21T16:58:12.000Z"
+    },
+    {
+     "id": "s4-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Gov. Amy Klobuchar appoints pro-choice doctor and Trump critic to fill Senate seat",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/amy-klobuchar-kelly-morrison-senate-b3106467.html",
+     "published": "2026-12-21T15:19:10.000Z"
+    },
+    {
+     "id": "s4-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Rep. Kelly Morrison to replace Amy Klobuchar in Senate",
+     "url": "https://www.upi.com/Top_News/US/2026/12/21/minnesota-amy-klobuchar-kelly-morrison/7641797869084/",
+     "published": "2026-12-21T17:10:24.000Z"
+    },
+    {
+     "id": "s4-4",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "5 things to know about Kelly Morrison, Klobuchar’s pick for Senate",
+     "url": "https://thehill.com/homenews/senate/6295199-kelly-morrison-senate-appointment/",
+     "published": "2026-12-21T18:21:24.000Z"
+    },
+    {
+     "id": "s4-5",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Klobuchar picks Morrison for her Senate seat",
+     "url": "https://thehill.com/homenews/campaign/6294307-klobuchar-appoints-morrison-senate/",
+     "published": "2026-12-21T14:20:12.000Z"
+    },
+    {
+     "id": "s4-6",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Amy Klobuchar Announces Who She’ll Appoint As Her Successor In Senate",
+     "url": "https://dailycaller.com/2026/12/21/amy-klobuchar-appoints-kelly-morrison-senate",
+     "published": "2026-12-21T15:31:24.000Z"
+    },
+    {
+     "id": "s4-7",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Minn.: Gov.-elect Klobuchar taps Kelly Morrison to fill Senate seat",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUkJib082WE0tdjlIQ3JmdndlM0Jfb3RVc3gzdl9oZXFWdE5WTHhBV2NyS3VmaDBnOFZxN253V0F2OXJ5bGI5dmNuTFVtRWt1X19sbDNSN2pqc3JXdjhudm8yemFZalZFOGxMVVVLZzNVU0lGUS1ZVjRkbVNXX3phRWNaelJwdEpBTTY4bnJ1R05pZHA0aHJRQVlROA?oc=5",
+     "published": "2026-12-21T20:10:49.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 2,
+      "headlines": [
+       "s4-1",
+       "s4-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s4-3",
+       "s4-4",
+       "s4-5"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s4-6"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s4-7"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 5,
+   "lead": "s5-5",
+   "headlines": [
+    {
+     "id": "s5-1",
+     "side": "far_left",
+     "outlet": "Truthout",
+     "outletId": "truthout",
+     "caution": false,
+     "access": "free",
+     "headline": "Senate Confirmed More Than 100 Trump Nominees Over the Weekend",
+     "url": "https://truthout.org/articles/senate-confirmed-more-than-100-trump-nominees-over-the-weekend/",
+     "published": "2026-12-21T18:20:54.000Z"
+    },
+    {
+     "id": "s5-2",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "Senate Confirms Over 100 Trump Nominees in Last-Minute Holiday Rush",
+     "url": "https://newrepublic.com/post/219281/senate-confirms-100-trump-nominees-last-minute-holiday-rush",
+     "published": "2026-12-21T17:43:38.000Z"
+    },
+    {
+     "id": "s5-3",
+     "side": "centre",
+     "outlet": "Bloomberg Politics",
+     "outletId": "bloomberg",
+     "caution": false,
+     "access": "metered",
+     "headline": "Senate Confirms Treasury Domestic Finance Head, Other Nominees",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-21/senate-confirms-treasury-domestic-finance-head-other-nominees",
+     "published": "2026-12-21T15:31:09.000Z"
+    },
+    {
+     "id": "s5-4",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Senate balks at some Trump nominees, confirming dozens of others",
+     "url": "https://www.foxnews.com/politics/senate-balks-some-trump-nominees-confirming-dozens-others",
+     "published": "2026-12-21T13:36:34.000Z"
+    },
+    {
+     "id": "s5-5",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "GOP senators confirm over 100 Trump nominees before Democrats take majority",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYnJQc2tQdm1RZzg4ZkJXVkJ6WGs1QUF2Q2xLamVkdDdmQk84b2tRbU4zd2FaaHVmaVNwQXQxRjMtSVhjbWJNZDlRejlTazNFR1U4MnkxNFFaOWZZVUZ1eUVkeW1USm5VZ1BGcGp1S1FLT0xwa1FYc09QdDF4Z2F0YUJ6MC1ZdlhycFctbjhsaFlBLXh0MjJtd3RGcHV3V0J3Ym04bFZKY09sdw?oc=5",
+     "published": "2026-12-21T20:46:04.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 1,
+      "headlines": [
+       "s5-1"
+      ]
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s5-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s5-3"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s5-4"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s5-5"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s6",
+   "rank": 6,
+   "outlets": 5,
+   "lead": "s6-3",
+   "headlines": [
+    {
+     "id": "s6-1",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Hochul endorses Ocasio-Cortez Senate bid",
+     "url": "https://thehill.com/homenews/6294208-hochul-endorses-ocasio-cortez-senate/",
+     "published": "2026-12-21T13:55:52.000Z"
+    },
+    {
+     "id": "s6-2",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Hochul declares she's 'proud to endorse' AOC in New York Senate race",
+     "url": "https://www.foxnews.com/politics/hochul-proud-endorse-aoc-new-york-senate-race",
+     "published": "2026-12-21T19:05:54.000Z"
+    },
+    {
+     "id": "s6-3",
+     "side": "far_right",
+     "outlet": "The National Pulse",
+     "outletId": "nationalpulse",
+     "caution": true,
+     "access": "free",
+     "headline": "New York Governor Kathy Hochul Endorses AOC for Senate",
+     "url": "https://thenationalpulse.com/2026/12/21/new-york-governor-kathy-hochul-endorses-aoc-for-senate/",
+     "published": "2026-12-21T18:00:35.000Z"
+    },
+    {
+     "id": "s6-4",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "New York Gov. Kathy Hochul 'Proud' to Endorse AOC for U.S. Senate",
+     "url": "https://www.breitbart.com/politics/2026/12/21/new-york-gov-kathy-hochul-proud-endorse-aoc-u-s-senate/",
+     "published": "2026-12-21T16:52:53.000Z"
+    },
+    {
+     "id": "s6-5",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Hochul endorses AOC for Schumer’s Senate seat in 2028",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTDNZR1B4OGM3QWd3SDdzX0E0VkFXblZnV08xRTJ4X0hhWTR6c0tWMWtIc1hCbmhrNEhfMDRqa2xuMjF2OVJEWUxsQW5YaUJIcV9DaEN1dDJMUVFnejhmY01VWHcwSFdld0lUOFNidV9mYUdGU2FyWmtGZ0NqOUt6SUF6SnJJNlVub3lJ?oc=5",
+     "published": "2026-12-21T16:14:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s6-1"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s6-2"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 3,
+      "headlines": [
+       "s6-3",
+       "s6-4",
+       "s6-5"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s7",
+   "rank": 7,
+   "outlets": 5,
+   "lead": "s7-2",
+   "headlines": [
+    {
+     "id": "s7-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Two polar bears killed in Iceland after coming ashore in rare sighting",
+     "url": "https://www.independent.co.uk/news/world/europe/polar-bears-killed-iceland-police-shooting-b3106429.html",
+     "published": "2026-12-21T14:01:14.000Z"
+    },
+    {
+     "id": "s7-2",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Two polar bears killed in Iceland after rare sighting in country",
+     "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no",
+     "published": "2026-12-21T18:58:37.000Z"
+    },
+    {
+     "id": "s7-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Both polar bears at large on Iceland peninsula found, killed",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/21/iceland-both-polar-bears-at-large-found-killed/5661797884523/",
+     "published": "2026-12-21T21:12:14.000Z"
+    },
+    {
+     "id": "s7-4",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Iceland residents told to stay indoors with polar bear on the loose",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/20/iceland-residents-told-stay-indoors-polar-bear-on-the-loose/2471797812277/",
+     "published": "2026-12-21T02:12:35.000Z"
+    },
+    {
+     "id": "s7-5",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Iceland kills two stray polar bears over public safety concerns",
+     "url": "https://www.dw.com/en/iceland-kills-two-stray-polar-bears-over-public-safety-concerns/a-80272275?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-21T19:48:00.000Z"
+    },
+    {
+     "id": "s7-6",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Two polar bears in Iceland shot to protect public after major operation, media says",
+     "url": "https://www.euronews.com/2026/12/21/two-polar-bears-in-iceland-shot-to-protect-public-after-major-operation-media-says",
+     "published": "2026-12-21T12:00:03.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s7-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 4,
+      "headlines": [
+       "s7-2",
+       "s7-3",
+       "s7-4",
+       "s7-5",
+       "s7-6"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s8",
+   "rank": 8,
+   "outlets": 5,
+   "lead": "s8-3",
+   "headlines": [
+    {
+     "id": "s8-1",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Rep. Lauren Boebert resigns early from House of Representatives",
+     "url": "https://www.upi.com/Top_News/US/2026/12/21/lauren-boebert-resigns-from-house-of-representatives/3041797896382/",
+     "published": "2026-12-21T23:45:38.000Z"
+    },
+    {
+     "id": "s8-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Boebert resigns immediately from Congress",
+     "url": "https://thehill.com/homenews/house/6295891-boebert-resigns-congress/",
+     "published": "2026-12-21T22:52:04.000Z"
+    },
+    {
+     "id": "s8-3",
+     "side": "right",
+     "outlet": "The Daily Wire",
+     "outletId": "dailywire",
+     "caution": true,
+     "access": "free",
+     "headline": "Lauren Boebert Resigns From Congress",
+     "url": "https://www.dailywire.com/news/lauren-boebert-resigns-from-congress",
+     "published": "2026-12-21T17:23:38.000Z"
+    },
+    {
+     "id": "s8-4",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Lauren Boebert announces immediate resignation from Congress",
+     "url": "https://www.washingtonexaminer.com/news/house/4842109/rep-lauren-boebert-resigns-immediately-congress/",
+     "published": "2026-12-21T22:04:24.000Z"
+    },
+    {
+     "id": "s8-5",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Lauren Boebert makes surprise exit from Congress after losing one of Colorado's reddest districts",
+     "url": "https://www.foxnews.com/politics/lauren-boebert-makes-surprise-exit-from-congress-after-losing-one-colorados-reddest-districts",
+     "published": "2026-12-21T22:22:03.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s8-1",
+       "s8-2"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 3,
+      "headlines": [
+       "s8-3",
+       "s8-4",
+       "s8-5"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s9",
+   "rank": 9,
+   "outlets": 5,
+   "lead": "s9-1",
+   "headlines": [
+    {
+     "id": "s9-1",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "PETA urges NORAD to ‘retire the reindeer’ for Santa tracker",
+     "url": "https://thehill.com/homenews/administration/6294189-peta-norad-santa-sleigh-criticism/",
+     "published": "2026-12-21T14:08:00.000Z"
+    },
+    {
+     "id": "s9-2",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "PETA Demands That NORAD Retire Santa Tracker's Animated Reindeer",
+     "url": "https://www.zerohedge.com/political/peta-demands-norad-retire-santa-trackers-animated-reindeer",
+     "published": "2026-12-21T03:35:00.000Z"
+    },
+    {
+     "id": "s9-3",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "PETA urges NORAD to retire Rudolph, upgrade Santa to an electric sleigh",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLW4tbzlKa2otbTN6Yk90azI4b19majN5MEZJMHRRR3ZQRUJtc1pmMUg0VTlmTG5IRVNhUVNPcDRaeTcwZDJpTU1NdUlZUl83bWVZT2dWeHRONXcwbERrZko0b3BwRE94N21JMDh3RGw3SVRuR0I0YVNLQUFNNkF0VER1TmlOb2RpTllVdjAtUTlBQnM0T3JRYWhaR3FzVnp2WjFV?oc=5",
+     "published": "2026-12-21T22:22:54.000Z"
+    },
+    {
+     "id": "s9-4",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "Looney PETA President Tries to Cancel Rudolph by Demanding NORAD Replace Santa’s Reindeer with Electric Sleigh",
+     "url": "https://www.thegatewaypundit.com/2026/12/looney-peta-president-tries-cancel-rudolph-demanding-norad/",
+     "published": "2026-12-21T14:45:42.000Z"
+    },
+    {
+     "id": "s9-5",
+     "side": "far_right",
+     "outlet": "TheBlaze",
+     "outletId": "blaze",
+     "caution": true,
+     "access": "unknown",
+     "headline": "PETA grinches demand NORAD shut down Santa Tracker's animated reindeer — and the reason is dumber than you think",
+     "url": "https://www.theblaze.com/news/peta-grinches-demand-norad-shut-down-santa-trackers-animated-reindeer-and-the-reason-is-dumber-than-you-think",
+     "published": "2026-12-21T16:00:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s9-1"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 4,
+      "headlines": [
+       "s9-2",
+       "s9-3",
+       "s9-4",
+       "s9-5"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s10",
+   "rank": 10,
+   "outlets": 4,
+   "lead": "s10-4",
+   "headlines": [
+    {
+     "id": "s10-1",
+     "side": "centre",
+     "outlet": "RealClearPolitics",
+     "outletId": "realclear",
+     "caution": false,
+     "access": "free",
+     "headline": "Rebuke of Trump Over Epstein Files Long Overdue",
+     "url": "https://www.realclearpolitics.com/uncategorized/links/rebuke-of-trump-over-epstein-files-long-overdue-2026-12-21",
+     "published": "2026-12-21T13:01:50.000Z"
+    },
+    {
+     "id": "s10-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Kennedy on releasing Epstein files: ‘Let it rip’",
+     "url": "https://thehill.com/homenews/senate/6294861-john-kennedy-jeffrey-epstein-files/",
+     "published": "2026-12-21T17:10:00.000Z"
+    },
+    {
+     "id": "s10-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Johnson accuses members of using Epstein files ‘for raw partisan political purposes’",
+     "url": "https://thehill.com/homenews/house/6295003-mike-johnson-criticizes-epstein-files-push/",
+     "published": "2026-12-21T17:00:57.000Z"
+    },
+    {
+     "id": "s10-4",
+     "side": "right",
+     "outlet": "National Review",
+     "outletId": "nationalreview",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Trump Was Right on Epstein Veto",
+     "url": "https://www.nationalreview.com/article/trump-was-right-on-epstein-veto",
+     "published": "2026-12-21T11:00:00.000Z"
+    },
+    {
+     "id": "s10-5",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "VIDEO: Thomas Massie Tells TGP Kash Patel and Todd Blanche Need to Testify Before Congress About Epstein Files",
+     "url": "https://www.thegatewaypundit.com/2026/12/video-thomas-massie-tells-tgp-kash-patel-todd/",
+     "published": "2026-12-21T02:00:53.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s10-1",
+       "s10-2",
+       "s10-3"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s10-4"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s10-5"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  }
+ ]
+}

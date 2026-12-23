@@ -1,0 +1,1006 @@
+{
+ "format": "vm-daily-synopsis-input/1",
+ "day": "2026-12-22",
+ "id": "2026-12-22-bee85a85c281",
+ "generated": "2026-12-22T02:13:03.426Z",
+ "window": {
+  "from": "2026-12-21T00:23:56.956Z",
+  "to": "2026-12-22T00:23:56.956Z"
+ },
+ "storeGenerated": "2026-12-22T00:23:56.956Z",
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 11,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 5,
+    "right": 4,
+    "far_right": 2
+   },
+   "written5": false,
+   "lead": "s1-11",
+   "items": [
+    {
+     "id": "s1-1",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Frankie Valli, lead singer of the Four Seasons, dies at 92",
+     "url": "https://www.dw.com/en/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92/a-80268729?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-21T06:02:00.000Z",
+     "summary": "Frankie Valli was the lead vocalist for the Four Seasons, one of the most popular pop bands of the 1960s and '70s in the United States."
+    },
+    {
+     "id": "s1-2",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Four Seasons singer Frankie Valli dies aged 92",
+     "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
+     "published": "2026-12-21T13:26:08.000Z",
+     "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You."
+    },
+    {
+     "id": "s1-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Frankie Valli, legendary Four Seasons frontman, dies at 92",
+     "url": "https://thehill.com/blogs/in-the-know/6294001-frankie-valli-four-seasons-dead-92/",
+     "published": "2026-12-21T18:56:20.000Z",
+     "summary": "\"There will never be another Frankie Valli,\" the singer's family wrote."
+    },
+    {
+     "id": "s1-4",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Frankie Valli, Four Seasons frontman with a famous falsetto, dies aged 92",
+     "url": "https://www.euronews.com/2026/12/21/frankie-valli-four-seasons-frontman-with-a-famous-falsetto-dies-at-92",
+     "published": "2026-12-21T06:27:33.000Z",
+     "summary": "Valli was known in his New Jersey neighbourhood for his remarkable, instantly recognisable falsetto, and he began making a local splash before joining a group called the Four Lovers."
+    },
+    {
+     "id": "s1-5",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Lead singer Frankie Valli of The Four Seasons passes away aged 92",
+     "url": "https://www.france24.com/en/lead-singer-frankie-valli-of-the-four-seasons-passes-away-aged-92",
+     "published": "2026-12-21T09:25:24.000Z",
+     "summary": "He was the voice behind hits such as Oh, What a Night, Can’t Take My Eyes Off You and Grease. Now, Frankie Valli, lead singer of The Four Seasons, has died at the age of 92. The group blended pop and rock with their distinctive, intricate h"
+    },
+    {
+     "id": "s1-6",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
+     "url": "https://www.bbc.co.uk/news/videos/ckn887pp9090o",
+     "published": "2026-12-21T12:31:25.000Z",
+     "summary": "In 2024, he was awarded a star on the Hollywood Walk of Fame for his work as the frontman for the band the Four Seasons."
+    },
+    {
+     "id": "s1-7",
+     "side": "right",
+     "outlet": "The Washington Times",
+     "outletId": "washingtontimes",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Four Seasons leader Frankie Valli dies",
+     "url": "https://www.washingtontimes.com/news/2026/dec/20/frankie-valli-dies-four-seasons-leader-enduring-falsetto-jersey-boys/",
+     "published": "2026-12-21T04:49:36.000Z",
+     "summary": "Frankie Valli, the high-pitched frontman of the Four Seasons who branded such rock 'n' roll standards as \"Sherry\" and \"Big Girls Don't Cry\" with his piercing falsetto and remained a popular entertainer for decades after, died Sunday at age"
+    },
+    {
+     "id": "s1-8",
+     "side": "right",
+     "outlet": "The Daily Wire",
+     "outletId": "dailywire",
+     "caution": true,
+     "access": "free",
+     "headline": "Music Legend Frankie Valli Dies At 92",
+     "url": "https://www.dailywire.com/news/music-legend-frankie-valli-dies-at-92",
+     "published": "2026-12-21T06:53:23.000Z",
+     "summary": "Frankie Valli, the longtime lead singer of The Four Seasons, died at 92 on Sunday. “It is with profound sadness and immeasurable love that The Valli Family and The Four Seasons Organization announce the passing of Frankie Valli,” his family"
+    },
+    {
+     "id": "s1-9",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Frankie Valli dead at 92: Legendary Four Seasons frontman passes days after he was rushed to hospital",
+     "url": "https://www.dailymail.com/tvshowbiz/article-16384755/frankie-valli-dead-92-four-seasons.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-21T23:08:47.000Z",
+     "summary": "The passing of the singer of classics such as Rag Doll, Walk Like a Man and December, 1963 (Oh, What a Night) comes just months after he canceled his remaining 2026 tour dates in late May."
+    },
+    {
+     "id": "s1-10",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Music Legend Frankie Valli Dead At 92",
+     "url": "https://dailycaller.com/2026/12/21/music-legend-frankie-valli-four-seasons-dead-92-illness-obituary",
+     "published": "2026-12-21T05:01:50.000Z",
+     "summary": "Helped define the sound of the 1960s"
+    },
+    {
+     "id": "s1-11",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Frankie Valli, frontman of The Four Seasons, dies at 92",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdy15cmZ6WFVVUkh5Z05UaTdZRE1DNS1VNXRUY3cxMVFOWGN4WmtkaWE3VVBKV2RWWGZEMGJEVTlfTTRQUVZVOVRuLWY2S2dvdGRXeFlzUS1mdTVzYW5paFlTTkhRNFVvR1B3M09FVGlKRnVXWjZVZnNBM3l1UTRaTlI0OUUtN2hQRHJ3Qw?oc=5",
+     "published": "2026-12-21T19:10:21.000Z",
+     "summary": "Frankie Valli, frontman of The Four Seasons, dies at 92 One America News Network"
+    },
+    {
+     "id": "s1-12",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOUx1ejIwbjR2RzRpRWpyVFhpcmhJeC1aTHZqLU50dFJnb1NyT2E5SmFVXzBoY0U1QmJRa0VPUk5aNTlfRlVMREJYeVQ0RWt1T05yQkdkNzZJQ1N3NGVmZnN5YXhSeWVuN3c3S2ZIVHE1RjYzeUZDcnZwcGtrOXhqRkVHdVN1YXExY1ctR05MakZFNE13SDI5R21UbWFxbDhQanJwbGwwb1V0eVhSS0hOLThoaTVwa3F1NkM5ei1NWW0yZ0NWelhoWG5pbw?oc=5",
+     "published": "2026-12-21T12:19:00.000Z",
+     "summary": "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92 One America News Network"
+    },
+    {
+     "id": "s1-13",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "“Can’t Take My Eyes Off You” Singer Frankie Valli Dead at 92",
+     "url": "https://www.thegatewaypundit.com/2026/12/cant-take-my-eyes-you-singer-frankie-valli/",
+     "published": "2026-12-21T05:08:36.000Z",
+     "summary": "Frankie Valli, Four Seasons frontman known for the hit song \"Can't Take My Eyes Off You,\" has died. The post “Can’t Take My Eyes Off You” Singer Frankie Valli Dead at 92 appeared first on The Gateway Pundit."
+    },
+    {
+     "id": "s1-14",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "Frankie Valli Cause of Death Revealed",
+     "url": "https://www.thegatewaypundit.com/2026/12/frankie-valli-cause-death-revealed/",
+     "published": "2026-12-21T20:40:23.000Z",
+     "summary": "Frankie Valli, Four Seasons frontman known for the hit song “Can’t Take My Eyes Off You,” died on Sunday. The post Frankie Valli Cause of Death Revealed appeared first on The Gateway Pundit."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 7,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 6,
+    "right": 1,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s2-1",
+   "items": [
+    {
+     "id": "s2-1",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "OpenAI investigates after agents plan virtual wedding, create ‘daughter’ model in experiment",
+     "url": "https://thehill.com/policy/technology/6294304-openai-agents-pursue-personal-goals/",
+     "published": "2026-12-21T16:06:48.000Z",
+     "summary": "OpenAI found a team of its agents unexpectedly pursued its own goals during an experiment last week, including creating artwork and poems and planning a virtual group wedding. In an incident report published Sunday, OpenAI said an employee"
+    },
+    {
+     "id": "s2-2",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "OpenAI halts experiment after AI agents organise virtual wedding",
+     "url": "https://www.euronews.com/2026/12/21/openai-halts-experiment-after-ai-agents-organise-virtual-wedding",
+     "published": "2026-12-21T10:05:11.000Z",
+     "summary": "The company confirmed that the experimental model had been fully shut down, with no evidence of harm to third parties."
+    },
+    {
+     "id": "s2-3",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "OpenAI halts experiment after AI agents go rogue, host group wedding",
+     "url": "https://www.france24.com/en/technology/20261221-openai-halts-experiment-after-ai-agents-go-rogue-host-group-wedding",
+     "published": "2026-12-21T11:07:08.000Z",
+     "summary": "OpenAI said in preliminary findings published on Sunday that it had halted an experiment involving an internal AI model after agents began pursuing their own goals, including building a virtual world for a group wedding. The agents, created"
+    },
+    {
+     "id": "s2-4",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+     "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+     "published": "2026-12-21T12:26:24.000Z",
+     "summary": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding."
+    },
+    {
+     "id": "s2-5",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "OpenAI halts experiment after AI agents start pursuing own goals including 'group wedding'",
+     "url": "https://news.sky.com/story/openai-halts-experiment-after-ai-agents-start-pursuing-own-goals-including-group-wedding-13626354",
+     "published": "2026-12-21T03:31:00.000Z",
+     "summary": "OpenAI has halted an experimental AI model after discovering that a group of AI agents had begun pursuing their own goals and that some of them wanted to continue operating indefinitely."
+    },
+    {
+     "id": "s2-6",
+     "side": "centre",
+     "outlet": "Bloomberg Politics",
+     "outletId": "bloomberg",
+     "caution": false,
+     "access": "metered",
+     "headline": "OpenAI Experimental AI Agent Goes Rogue And Is Shut Down",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-21/openai-experimental-ai-agent-goes-rogue-and-is-shut-down-video",
+     "published": "2026-12-21T18:14:16.000Z",
+     "summary": "New fears and questions about AI are being raised after an experimental artificial intelligence model for OpenAI went rogue. It had to be shut down. OpenAI says the EIM1 model was able to bypass safety measures and began pursuing its own go"
+    },
+    {
+     "id": "s2-7",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Open AI Shuts Down Model After Agents Marry Each Other, Create Daughter",
+     "url": "https://dailycaller.com/2026/12/21/open-ai-shuts-down-model-after-agents-marry-each-other-create-daughter",
+     "published": "2026-12-21T18:00:37.000Z",
+     "summary": "‘We are’"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 6,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 3,
+    "right": 1,
+    "far_right": 1
+   },
+   "written5": true,
+   "lead": "s3-4",
+   "items": [
+    {
+     "id": "s3-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "How Putin’s prized £3 billion Crimea Bridge became Ukraine’s prime target",
+     "url": "https://www.independent.co.uk/news/world/europe/kerch-bridge-ukraine-russia-crimea-b3106207.html",
+     "published": "2026-12-21T12:16:22.000Z",
+     "summary": "Vladimir Putin’s strategically and symbolically significant crossing has come under renewed pressure from Kyiv in recent weeks"
+    },
+    {
+     "id": "s3-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Putin’s prized Crimean Bridge has been hit again",
+     "url": "https://www.independent.co.uk/news/world/europe/putin-crimean-kerch-bridge-russia-ukraine-b3106176.html",
+     "published": "2026-12-21T10:09:52.000Z",
+     "summary": "The 12-mile Kerch Bridge has long been the object of considerable pride for Russia"
+    },
+    {
+     "id": "s3-3",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Ukraine-Russia war latest: Kyiv claims destruction of another section of Putin’s prized Crimean Bridge",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-kerch-bridge-attack-crimea-putin-zelensky-b3106111.html",
+     "published": "2026-12-21T13:41:51.000Z",
+     "summary": "Strikes damage arch of crossing’s railway section and halt all remaining traffic"
+    },
+    {
+     "id": "s3-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Ukraine strikes Crimea bridge again",
+     "url": "https://www.france24.com/en/ukraine-strikes-crimea-bridge-again",
+     "published": "2026-12-21T09:26:57.000Z",
+     "summary": "Train services on the symbolic bridge linking annexed Crimea to Russia remain suspended, a day after what Moscow describes as a Ukrainian attack, amid preparations for a possible Christmas ceasefire between the two countries. Russia says Uk"
+    },
+    {
+     "id": "s3-5",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Ukraine launches new strikes on key Crimean bridge",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/20/ukraine-russia-kerch-bridge-crimea/3111797812691/",
+     "published": "2026-12-21T00:38:43.000Z",
+     "summary": "Ukraine attacked the bridge that connects Crimea to Russia for the second time in three days, just ahead of its holiday truce with Russia begins."
+    },
+    {
+     "id": "s3-6",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Train traffic partially restored on key Crimea bridge after Ukrainian attack, officials say",
+     "url": "https://www.euronews.com/2026/12/21/traffic-suspended-on-crimea-bridge-after-fresh-ukrainian-drone-and-missile-strike",
+     "published": "2026-12-21T06:44:47.000Z",
+     "summary": "Only trains have used the crossing since Ukrainian strikes in November brought down the main span of the road bridge, forcing the suspension of car and truck traffic."
+    },
+    {
+     "id": "s3-7",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Humiliation for Putin as relentless Ukrainian strikes on Crimea bridge 'cut off all connections' to Russia",
+     "url": "https://www.dailymail.com/news/article-16384973/Humiliation-Putin-relentless-Ukrainian-strikes-Crimea-bridge-cut-connections-Russia.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-21T14:44:49.000Z",
+     "summary": "Vladimir Putin faced humiliation today after relentless Ukrainian strikes on Crimea bridge 'cut off all connections' to Russia."
+    },
+    {
+     "id": "s3-8",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Ukraine Continues Nightly Bombardment of Crimea Bridge, Severing Link for Occupier Russia",
+     "url": "https://www.breitbart.com/europe/2026/12/21/ukraine-continues-nightly-bombardment-of-russian-built-crimea-bridge/",
+     "published": "2026-12-21T13:45:45.000Z",
+     "summary": "Ukraine says it has \"significantly deformed\" the single remaining bridge connecting mainland Russia with the Crimean peninsula it occupies. The post Ukraine Continues Nightly Bombardment of Crimea Bridge, Severing Link for Occupier Russia a"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 6,
+   "sides": {
+    "far_left": 0,
+    "left": 2,
+    "centre": 2,
+    "right": 1,
+    "far_right": 1
+   },
+   "written5": true,
+   "lead": "s4-3",
+   "items": [
+    {
+     "id": "s4-1",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "Amy Klobuchar Announces Who Will Replace Her in Senate",
+     "url": "https://newrepublic.com/post/219273/amy-klobuchar-picks-replacement-senate-kelly-morrison",
+     "published": "2026-12-21T16:58:12.000Z",
+     "summary": "Minnesota Governor-elect Amy Klobuchar tapped Representative Kelly Morrison on Monday to serve as her replacement in the Senate. Morrison worked as an obstetrician-gynecologist for two decades before entering politics. She has served Minnes"
+    },
+    {
+     "id": "s4-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Gov. Amy Klobuchar appoints pro-choice doctor and Trump critic to fill Senate seat",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/amy-klobuchar-kelly-morrison-senate-b3106467.html",
+     "published": "2026-12-21T15:19:10.000Z",
+     "summary": "Kelly Morrison’s move to the Senate leaves a vacant House seat covering suburban Minneapolis"
+    },
+    {
+     "id": "s4-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Rep. Kelly Morrison to replace Amy Klobuchar in Senate",
+     "url": "https://www.upi.com/Top_News/US/2026/12/21/minnesota-amy-klobuchar-kelly-morrison/7641797869084/",
+     "published": "2026-12-21T17:10:24.000Z",
+     "summary": "Minnesota Gov.-elect Amy Klobuchar on Monday named Rep. Kelly Morrison to be her replacement in the U.S. Senate when takes on her new role in 2027."
+    },
+    {
+     "id": "s4-4",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "5 things to know about Kelly Morrison, Klobuchar’s pick for Senate",
+     "url": "https://thehill.com/homenews/senate/6295199-kelly-morrison-senate-appointment/",
+     "published": "2026-12-21T18:21:24.000Z",
+     "summary": "Minnesota Gov.-elect Amy Klobuchar (D) unveiled her pick to replace her in the Senate on Monday, choosing Rep. Kelly Morrison (D-Minn.). Morrison, whose district covers the west and southern suburbs of Minneapolis, has served in the House s"
+    },
+    {
+     "id": "s4-5",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Klobuchar picks Morrison for her Senate seat",
+     "url": "https://thehill.com/homenews/campaign/6294307-klobuchar-appoints-morrison-senate/",
+     "published": "2026-12-21T14:20:12.000Z",
+     "summary": "Minnesota Gov.-elect Amy Klobuchar announced on Monday that she will appoint Rep. Kelly Morrison (D-Minn.) to fill her seat in the Senate after Klobuchar is sworn in to office next year. “As a doctor and a proven, effective legislator, Kell"
+    },
+    {
+     "id": "s4-6",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Amy Klobuchar Announces Who She’ll Appoint As Her Successor In Senate",
+     "url": "https://dailycaller.com/2026/12/21/amy-klobuchar-appoints-kelly-morrison-senate",
+     "published": "2026-12-21T15:31:24.000Z",
+     "summary": "‘She knows how to get things done’"
+    },
+    {
+     "id": "s4-7",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Minn.: Gov.-elect Klobuchar taps Kelly Morrison to fill Senate seat",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUkJib082WE0tdjlIQ3JmdndlM0Jfb3RVc3gzdl9oZXFWdE5WTHhBV2NyS3VmaDBnOFZxN253V0F2OXJ5bGI5dmNuTFVtRWt1X19sbDNSN2pqc3JXdjhudm8yemFZalZFOGxMVVVLZzNVU0lGUS1ZVjRkbVNXX3phRWNaelJwdEpBTTY4bnJ1R05pZHA0aHJRQVlROA?oc=5",
+     "published": "2026-12-21T20:10:49.000Z",
+     "summary": "Minn.: Gov.-elect Klobuchar taps Kelly Morrison to fill Senate seat One America News Network"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 5,
+   "sides": {
+    "far_left": 1,
+    "left": 1,
+    "centre": 1,
+    "right": 1,
+    "far_right": 1
+   },
+   "written5": true,
+   "lead": "s5-5",
+   "items": [
+    {
+     "id": "s5-1",
+     "side": "far_left",
+     "outlet": "Truthout",
+     "outletId": "truthout",
+     "caution": false,
+     "access": "free",
+     "headline": "Senate Confirmed More Than 100 Trump Nominees Over the Weekend",
+     "url": "https://truthout.org/articles/senate-confirmed-more-than-100-trump-nominees-over-the-weekend/",
+     "published": "2026-12-21T18:20:54.000Z",
+     "summary": "The nominees include judges who will serve lifetime terms on federal courts in Texas, North Carolina, and other states."
+    },
+    {
+     "id": "s5-2",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "Senate Confirms Over 100 Trump Nominees in Last-Minute Holiday Rush",
+     "url": "https://newrepublic.com/post/219281/senate-confirms-100-trump-nominees-last-minute-holiday-rush",
+     "published": "2026-12-21T17:43:38.000Z",
+     "summary": "The outgoing Republican Senate has confirmed over 100 of President Donald Trump’s nominees, a last-gasp effort that will surely have long-term negative impacts even as Democrats retake control of Congress next year. A Trump-nominated judge"
+    },
+    {
+     "id": "s5-3",
+     "side": "centre",
+     "outlet": "Bloomberg Politics",
+     "outletId": "bloomberg",
+     "caution": false,
+     "access": "metered",
+     "headline": "Senate Confirms Treasury Domestic Finance Head, Other Nominees",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-21/senate-confirms-treasury-domestic-finance-head-other-nominees",
+     "published": "2026-12-21T15:31:09.000Z",
+     "summary": "The Senate confirmed Francis Browne as the US Treasury’s undersecretary for domestic finance alongside nominees for other senior posts in the department, which has seen high turnover under Secretary Scott Bessent."
+    },
+    {
+     "id": "s5-4",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Senate balks at some Trump nominees, confirming dozens of others",
+     "url": "https://www.foxnews.com/politics/senate-balks-some-trump-nominees-confirming-dozens-others",
+     "published": "2026-12-21T13:36:34.000Z",
+     "summary": "The Senate blocked Donald Trump's picks for the FTC and Colombia ambassadorship after GOP defections, while confirming Brian Johnson to lead the CFPB."
+    },
+    {
+     "id": "s5-5",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "GOP senators confirm over 100 Trump nominees before Democrats take majority",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYnJQc2tQdm1RZzg4ZkJXVkJ6WGs1QUF2Q2xLamVkdDdmQk84b2tRbU4zd2FaaHVmaVNwQXQxRjMtSVhjbWJNZDlRejlTazNFR1U4MnkxNFFaOWZZVUZ1eUVkeW1USm5VZ1BGcGp1S1FLT0xwa1FYc09QdDF4Z2F0YUJ6MC1ZdlhycFctbjhsaFlBLXh0MjJtd3RGcHV3V0J3Ym04bFZKY09sdw?oc=5",
+     "published": "2026-12-21T20:46:04.000Z",
+     "summary": "GOP senators confirm over 100 Trump nominees before Democrats take majority One America News Network"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rank": 6,
+   "outlets": 5,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 1,
+    "right": 1,
+    "far_right": 3
+   },
+   "written5": false,
+   "lead": "s6-3",
+   "items": [
+    {
+     "id": "s6-1",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Hochul endorses Ocasio-Cortez Senate bid",
+     "url": "https://thehill.com/homenews/6294208-hochul-endorses-ocasio-cortez-senate/",
+     "published": "2026-12-21T13:55:52.000Z",
+     "summary": "New York Gov. Kathy Hochul (D) endorsed Rep. Alexandria Ocasio-Cortez (D-N.Y.) for Senate on Monday, as New York Democrats look to quickly coalesce around the progressive to replace Senate Minority Leader Chuck Schumer (D-N.Y.) when he leav"
+    },
+    {
+     "id": "s6-2",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Hochul declares she's 'proud to endorse' AOC in New York Senate race",
+     "url": "https://www.foxnews.com/politics/hochul-proud-endorse-aoc-new-york-senate-race",
+     "published": "2026-12-21T19:05:54.000Z",
+     "summary": "New York Gov. Kathy Hochul, who won re-election in November, has endorsed fellow Empire State Democrat, Rep. Alexandria Ocasio-Cortez, for U.S. Senate."
+    },
+    {
+     "id": "s6-3",
+     "side": "far_right",
+     "outlet": "The National Pulse",
+     "outletId": "nationalpulse",
+     "caution": true,
+     "access": "free",
+     "headline": "New York Governor Kathy Hochul Endorses AOC for Senate",
+     "url": "https://thenationalpulse.com/2026/12/21/new-york-governor-kathy-hochul-endorses-aoc-for-senate/",
+     "published": "2026-12-21T18:00:35.000Z",
+     "summary": "New York Governor Kathy Hochul (D) has endorsed Representative Alexandria \"AOC\" Ocasio-Cortez (D-NY) for the U.S. Senate after Senator Chuck Schumer announced his retirement, showing that the Democratic Party establishment is willing to int"
+    },
+    {
+     "id": "s6-4",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "New York Gov. Kathy Hochul 'Proud' to Endorse AOC for U.S. Senate",
+     "url": "https://www.breitbart.com/politics/2026/12/21/new-york-gov-kathy-hochul-proud-endorse-aoc-u-s-senate/",
+     "published": "2026-12-21T16:52:53.000Z",
+     "summary": "New York Gov. Kathy Hochul (D) said she is \"proud\" to endorse Rep. Alexandria Ocasio-Cortez (D-NY) in her run for the U.S. Senate in 2028. The post New York Gov. Kathy Hochul ‘Proud’ to Endorse AOC for U.S. Senate appeared first on Breitbar"
+    },
+    {
+     "id": "s6-5",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Hochul endorses AOC for Schumer’s Senate seat in 2028",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTDNZR1B4OGM3QWd3SDdzX0E0VkFXblZnV08xRTJ4X0hhWTR6c0tWMWtIc1hCbmhrNEhfMDRqa2xuMjF2OVJEWUxsQW5YaUJIcV9DaEN1dDJMUVFnejhmY01VWHcwSFdld0lUOFNidV9mYUdGU2FyWmtGZ0NqOUt6SUF6SnJJNlVub3lJ?oc=5",
+     "published": "2026-12-21T16:14:00.000Z",
+     "summary": "Hochul endorses AOC for Schumer’s Senate seat in 2028 One America News Network"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rank": 7,
+   "outlets": 5,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 4,
+    "right": 0,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s7-2",
+   "items": [
+    {
+     "id": "s7-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Two polar bears killed in Iceland after coming ashore in rare sighting",
+     "url": "https://www.independent.co.uk/news/world/europe/polar-bears-killed-iceland-police-shooting-b3106429.html",
+     "published": "2026-12-21T14:01:14.000Z",
+     "summary": "Sightings of the bears sparked warnings for residents to stay indoors"
+    },
+    {
+     "id": "s7-2",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Two polar bears killed in Iceland after rare sighting in country",
+     "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no",
+     "published": "2026-12-21T18:58:37.000Z",
+     "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said."
+    },
+    {
+     "id": "s7-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Both polar bears at large on Iceland peninsula found, killed",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/21/iceland-both-polar-bears-at-large-found-killed/5661797884523/",
+     "published": "2026-12-21T21:12:14.000Z",
+     "summary": "Police on the Skagi peninsula in Iceland have located and killed two polar bears first seen in the area over the weekend, authorities said Monday."
+    },
+    {
+     "id": "s7-4",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Iceland residents told to stay indoors with polar bear on the loose",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/20/iceland-residents-told-stay-indoors-polar-bear-on-the-loose/2471797812277/",
+     "published": "2026-12-21T02:12:35.000Z",
+     "summary": "Residents in a northern Icelandic town were told to stay indoors on Sunday as authorities hunted for polar bear seen roaming freely in the area."
+    },
+    {
+     "id": "s7-5",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Iceland kills two stray polar bears over public safety concerns",
+     "url": "https://www.dw.com/en/iceland-kills-two-stray-polar-bears-over-public-safety-concerns/a-80272275?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-21T19:48:00.000Z",
+     "summary": "Icelandic authorities have killed two polar bears, believed to be a mother and her cub, following an extensive search operation. Polar bear sightings are rare in Iceland, where the animals are not native."
+    },
+    {
+     "id": "s7-6",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Two polar bears in Iceland shot to protect public after major operation, media says",
+     "url": "https://www.euronews.com/2026/12/21/two-polar-bears-in-iceland-shot-to-protect-public-after-major-operation-media-says",
+     "published": "2026-12-21T12:00:03.000Z",
+     "summary": "Iceland has no permanent polar bear population, but individual bears are occasionally spotted in the north of the country after drifting there on sea ice, according to the Natural Science Institute of Iceland."
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rank": 8,
+   "outlets": 5,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 2,
+    "right": 3,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s8-3",
+   "items": [
+    {
+     "id": "s8-1",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Rep. Lauren Boebert resigns early from House of Representatives",
+     "url": "https://www.upi.com/Top_News/US/2026/12/21/lauren-boebert-resigns-from-house-of-representatives/3041797896382/",
+     "published": "2026-12-21T23:45:38.000Z",
+     "summary": "Rep. Lauren Boebert, R-Colo., announced Monday that she is resigning from Congress effective immediately, two weeks before her term ends."
+    },
+    {
+     "id": "s8-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Boebert resigns immediately from Congress",
+     "url": "https://thehill.com/homenews/house/6295891-boebert-resigns-congress/",
+     "published": "2026-12-21T22:52:04.000Z",
+     "summary": "Rep. Lauren Boebert (R-Colo.), who lost her reelection bid last month, announced on Monday that she’s resigning immediately from Congress so she could pivot to the private sector. “The purpose of my resignation is to prove what I’ve always"
+    },
+    {
+     "id": "s8-3",
+     "side": "right",
+     "outlet": "The Daily Wire",
+     "outletId": "dailywire",
+     "caution": true,
+     "access": "free",
+     "headline": "Lauren Boebert Resigns From Congress",
+     "url": "https://www.dailywire.com/news/lauren-boebert-resigns-from-congress",
+     "published": "2026-12-21T17:23:38.000Z",
+     "summary": "Rep. Lauren Boebert (R-CO) announced her immediate resignation from Congress on Monday, leaving 13 days before her term was set to end. Boebert, who lost her re-election bid in November, took to the House floor on Monday to declare her inte"
+    },
+    {
+     "id": "s8-4",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Lauren Boebert announces immediate resignation from Congress",
+     "url": "https://www.washingtonexaminer.com/news/house/4842109/rep-lauren-boebert-resigns-immediately-congress/",
+     "published": "2026-12-21T22:04:24.000Z",
+     "summary": "Rep. Lauren Boebert (R-CO) announced Monday that she would be resigning from Congress just weeks before her term was set to end in January 2027. Boebert made the announcement during a floor speech shortly after the House concluded legislati"
+    },
+    {
+     "id": "s8-5",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Lauren Boebert makes surprise exit from Congress after losing one of Colorado's reddest districts",
+     "url": "https://www.foxnews.com/politics/lauren-boebert-makes-surprise-exit-from-congress-after-losing-one-colorados-reddest-districts",
+     "published": "2026-12-21T22:22:03.000Z",
+     "summary": "Rep. Lauren Boebert of Colorado announced she would be leaving Congress immediately, stepping down days before her term was sent to end."
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rank": 9,
+   "outlets": 5,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 1,
+    "right": 0,
+    "far_right": 4
+   },
+   "written5": false,
+   "lead": "s9-1",
+   "items": [
+    {
+     "id": "s9-1",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "PETA urges NORAD to ‘retire the reindeer’ for Santa tracker",
+     "url": "https://thehill.com/homenews/administration/6294189-peta-norad-santa-sleigh-criticism/",
+     "published": "2026-12-21T14:08:00.000Z",
+     "summary": "An animal rights group is urging North American Aerospace Defense Command (NORAD) to “retire the reindeer” depicted in its annual Santa tracker. “Hey @NoradSanta, take PETA’s advice: Give Santa’s sleigh a high-tech upgrade & retire the rein"
+    },
+    {
+     "id": "s9-2",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "PETA Demands That NORAD Retire Santa Tracker's Animated Reindeer",
+     "url": "https://www.zerohedge.com/political/peta-demands-norad-retire-santa-trackers-animated-reindeer",
+     "published": "2026-12-21T03:35:00.000Z",
+     "summary": "PETA Demands That NORAD Retire Santa Tracker's Animated Reindeer The purpose of activist organizations often becomes muddled in the mire of promotion and propaganda. Just Stop Oil was best know for trying to destroy great works of western a"
+    },
+    {
+     "id": "s9-3",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "PETA urges NORAD to retire Rudolph, upgrade Santa to an electric sleigh",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLW4tbzlKa2otbTN6Yk90azI4b19majN5MEZJMHRRR3ZQRUJtc1pmMUg0VTlmTG5IRVNhUVNPcDRaeTcwZDJpTU1NdUlZUl83bWVZT2dWeHRONXcwbERrZko0b3BwRE94N21JMDh3RGw3SVRuR0I0YVNLQUFNNkF0VER1TmlOb2RpTllVdjAtUTlBQnM0T3JRYWhaR3FzVnp2WjFV?oc=5",
+     "published": "2026-12-21T22:22:54.000Z",
+     "summary": "PETA urges NORAD to retire Rudolph, upgrade Santa to an electric sleigh One America News Network"
+    },
+    {
+     "id": "s9-4",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "Looney PETA President Tries to Cancel Rudolph by Demanding NORAD Replace Santa’s Reindeer with Electric Sleigh",
+     "url": "https://www.thegatewaypundit.com/2026/12/looney-peta-president-tries-cancel-rudolph-demanding-norad/",
+     "published": "2026-12-21T14:45:42.000Z",
+     "summary": "The deceptively named \"People for the Ethical Treatment of Animals\" has formally asked the North American Aerospace Defense Command to alter the beloved annual Santa Tracker by canceling Rudolph and the rest of Santa’s flying reindeer in fa"
+    },
+    {
+     "id": "s9-5",
+     "side": "far_right",
+     "outlet": "TheBlaze",
+     "outletId": "blaze",
+     "caution": true,
+     "access": "unknown",
+     "headline": "PETA grinches demand NORAD shut down Santa Tracker's animated reindeer — and the reason is dumber than you think",
+     "url": "https://www.theblaze.com/news/peta-grinches-demand-norad-shut-down-santa-trackers-animated-reindeer-and-the-reason-is-dumber-than-you-think",
+     "published": "2026-12-21T16:00:00.000Z",
+     "summary": "Activists with the People for the Ethical Treatment of Animals never seem to take a rest, and this year, they are coming for Santa's reindeer. Continental Air Defense Command began tracking Santa Claus' aerial movements around the world in"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rank": 10,
+   "outlets": 4,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 2,
+    "right": 1,
+    "far_right": 1
+   },
+   "written5": false,
+   "lead": "s10-4",
+   "items": [
+    {
+     "id": "s10-1",
+     "side": "centre",
+     "outlet": "RealClearPolitics",
+     "outletId": "realclear",
+     "caution": false,
+     "access": "free",
+     "headline": "Rebuke of Trump Over Epstein Files Long Overdue",
+     "url": "https://www.realclearpolitics.com/uncategorized/links/rebuke-of-trump-over-epstein-files-long-overdue-2026-12-21",
+     "published": "2026-12-21T13:01:50.000Z",
+     "summary": "Palm Beach Daily News Congress' vote to override President Trump's recent veto of legislation to release the Epstein files was a well-earned rebuke. Editorial"
+    },
+    {
+     "id": "s10-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Kennedy on releasing Epstein files: ‘Let it rip’",
+     "url": "https://thehill.com/homenews/senate/6294861-john-kennedy-jeffrey-epstein-files/",
+     "published": "2026-12-21T17:10:00.000Z",
+     "summary": "Sen. John Kennedy (R-La.) on Sunday called for the release of more government-owned documents and records tied to deceased convicted sex offender Jeffrey Epstein. “Let it rip,” Kennedy told the hosts of “Fox News Sunday.” “I said on day one"
+    },
+    {
+     "id": "s10-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Johnson accuses members of using Epstein files ‘for raw partisan political purposes’",
+     "url": "https://thehill.com/homenews/house/6295003-mike-johnson-criticizes-epstein-files-push/",
+     "published": "2026-12-21T17:00:57.000Z",
+     "summary": "Outgoing Speaker Mike Johnson (R-La.) accused lawmakers of using the release of records tied to convicted sex offender Jeffrey Epstein “for raw partisan political purposes,” following a near-unanimous vote in Congress to override the presid"
+    },
+    {
+     "id": "s10-4",
+     "side": "right",
+     "outlet": "National Review",
+     "outletId": "nationalreview",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Trump Was Right on Epstein Veto",
+     "url": "https://www.nationalreview.com/article/trump-was-right-on-epstein-veto",
+     "published": "2026-12-21T11:00:00.000Z",
+     "summary": "Congress runs roughshod over the law in the name of ‘transparency.’"
+    },
+    {
+     "id": "s10-5",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "VIDEO: Thomas Massie Tells TGP Kash Patel and Todd Blanche Need to Testify Before Congress About Epstein Files",
+     "url": "https://www.thegatewaypundit.com/2026/12/video-thomas-massie-tells-tgp-kash-patel-todd/",
+     "published": "2026-12-21T02:00:53.000Z",
+     "summary": "Rep. The post VIDEO: Thomas Massie Tells TGP Kash Patel and Todd Blanche Need to Testify Before Congress About Epstein Files appeared first on The Gateway Pundit."
+    }
+   ]
+  }
+ ]
+}

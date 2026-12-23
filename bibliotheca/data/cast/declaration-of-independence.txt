@@ -1,0 +1,244 @@
+The Declaration of Independence (4 July 1776): the cast — 146 names the lake does not know, seen at least once (Wikidata: 0 requests, 1203 answers from the cache)
+  resolved 57 into 56 records: 56 auto (fed to the lake), 0 review (fed once a human flips them); 56 unresolved; 33 skipped by the overrides
+  threshold 0.75; 74 overrides; era 1776–1776, names bound to 1776 (1776 for a name only a note uses)
+
+Auto: fed to the lake: 56
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.44  Q1983034   null         1775–1781   CONGRESS (2) + General Congress                 Second Continental Congress — 1775–1781 convention of the Thirteen Colonies
+  0.55  Q329870    person       1726–1794   Abra. Clark (1)                                 Abraham Clark — American politician (1726-1794)
+  0.69  Q657569    person       1742–1787   Arthur Middleton (1)                            Arthur Middleton — American politician, signer of the Declaration of Independence (1742-1787)
+  0.56  Q387664    person       1726–1791   Benj Harrison (1)                               Benjamin Harrison V — American planter and merchant (1726-1791)
+  0.81  Q656478    person       1745–1813   Benjamin Rush (1)                               Benjamin Rush — American physician, educator, and author (1746-1813)
+  0.79  Q887136    person       1735–1777   Button Gwinnett (1)                             Button Gwinnett — American politician (1735-1777)
+  0.79  Q887100    person       1728–1784   Caesar Rodney (1)                               Caesar Rodney — American politician (1728-1784)
+  0.78  Q647979    person       1736–1797   Carter Braxton (1)                              Carter Braxton — American politician (1736-1797), signer of the Declaration of Independence
+  0.80  Q466009    person       1737–1832   Charles Carroll of Carrollton (1)               Charles Carroll of Carrollton — American planter and signatory of the Declaration of Independence 
+  0.79  Q878666    person       1749–1800   Edward Rutledge (1)                             Edward Rutledge — American politician, youngest signer of the Declaration of Independence (1749-18
+  0.82  Q219797    person       1744–1814   Elbridge Gerry (1)                              Elbridge Gerry — vice president of the United States from 1813 to 1814
+  0.77  Q709825    person       1734–1797   Francis Lightfoot Lee (1)                       Francis Lightfoot Lee — American politician (1734-1797)
+  0.56  Q223235    person       1713–1803   Franṣ Lewis (1)                                 Francis Lewis — Signatory of the US Declaration of Independence, from Wales
+  0.56  Q1397375   person       1737–1791   Fraṣ Hopkinson (1)                              Francis Hopkinson — American politician, judge, and author 1737-1791
+  0.56  Q708913    person       1739–1813   Geo Clymer (1)                                  George Clymer — American politician (1739-1813)
+  0.56  Q471303    person       1733–1798   Geo Read (1)                                    George Read — American politician (1733-1798)
+  0.56  Q878512    person       1741–1804   Geo Walton (1)                                  George Walton — American politician
+  0.54  Q655575    person       1730–1779   Geo. Ross (1)                                   George Ross — Signer of the United States Declaration of Independence 1730-1779
+  0.54  Q1369216   person       1716–1781   Geo. Taylor (1)                                 George Taylor — representative of Pennsylvania who signed the Declaration of Independence (1716–17
+  0.79  Q1397321   person       1726–1806   George Wythe (1)                                George Wythe — first American law professor, a noted classics scholar, a Founding Father of the Un
+  0.69  Q365181    person       1742–1798   James Wilson (1)                                James Wilson — Justice on the US Supreme Court (1742-1798)
+  0.55  Q721599    person       1719–1806   Jas. Smith (1)                                  James Smith — signer to the United States Declaration of Independence as a representative of Penns
+  0.80  Q11806     person       1735–1826   John Adams (1)                                  John Adams — Founding Father, U.S. president from 1797 to 1801 (1735–1826)
+  0.81  Q272774    person       1737–1793   John Hancock (1)                                John Hancock — American Patriot and statesman during the American Revolution (1737–1793)
+  0.69  Q1367952   person       1711–1779   John Hart (1)                                   John Hart — American Founding Father and politician from Hopewell, New Jersey
+  0.64  Q1230175   person       1725–1777   John Morton (1)                                 John Morton — farmer, surveyor, and jurist from the Province of Pennsylvania (1725–1777)
+  0.67  Q530037    person       1741–1788   John Penn (1)                                   John Penn — signer of the United States Declaration of Independence and the Articles of Confederat
+  0.78  Q1246390   person       1723–1794   John Witherspoon (1)                            John Witherspoon — Scottish-American Presbyterian minister and Founding Father of the United State
+  0.78  Q1666382   person       1730–1779   Joseph Hewes (1)                                Joseph Hewes — signer of the United States Declaration of Independence (1730-1779)
+  0.77  Q710057    person       1729–1795   Josiah Bartlett (1)                             Josiah Bartlett — American physician and judge, signatory of the Declaration of Independence (1729
+  0.67  Q328181    person       1726–1798   Lewis Morris (1)                                Lewis Morris — American landowner and developer from Morrisania, New York (1726-1798), Signer of t
+  0.78  Q590856    person       1724–1790   Lyman Hall (1)                                  Lyman Hall — American physician (1724-1790)
+  0.76  Q1368351   person       1714–1803   Matthew Thornton (1)                            Matthew Thornton — American politician (1714–1803)
+  0.64  Q731813    person       1726–1797   Oliver Wolcott (1)                              Oliver Wolcott — American politician, Connecticut (1726-1797)
+  0.55  Q714967    person       1716–1778   Phil. Livingston (1)                            Philip Livingston — American politician, signer of the Declaration of Independence (1716-1778)
+  0.55  Q550569    person       1730–1781   Rich Stockton (1)                               Richard Stockton — American lawyer, jurist and legislator (1730–1781)
+  0.80  Q725907    person       1732–1794   Richard Henry Lee (1)                           Richard Henry Lee — Founding Father of the United States (1732–1794)
+  0.57  Q464876    person       1734–1806   Rob Morris (1)                                  Robert Morris — American financier and Founding Father of the United States (1734-1806)
+  0.56  Q743472    person       1731–1814   Robt Treat Paine (1)                            Robert Treat Paine — American lawyer and judge, signer of the US Declaration of Independence (1731
+  0.80  Q354721    person       1721–1793   Roger Sherman (1)                               Roger Sherman — early American lawyer and politician, Founding Father of the United States (1721–1
+  0.79  Q212963    person       1722–1803   Sam Adams (1)                                   Samuel Adams — American statesman, political philosopher, governor of Massachusetts and Founding F
+  0.56  Q887130    person       1731–1796   Samel Huntingdon (1)                            Samuel Huntington — American statesman; 18th Governor of Connecticut (1731-1796)
+  0.78  Q285521    person       1741–1811   Samuel Chase (1)                                Samuel Chase — American lawyer and politician, signatory of the Declaration of Independence (1741–
+  0.56  Q1399643   person       1707–1785   Step. Hopkins (1)                               Stephen Hopkins — Signer of Declaration of Independence (1707-1785)
+  0.56  Q880686    person       1734–1817   Tho McKean (1)                                  Thomas McKean — American Founding Father and politician (1734–1817)
+  0.55  Q537583    person       1749–1779   Thomas Lynch Junr (1)                           Thomas Lynch — signer of the United States Declaration of Independence from South Carolina (1749-1
+  0.55  Q1399545   person       1746–1809   Thos Heyward Junr (1)                           Thomas Heyward, Jr. — signer of the US Decleration of Independence (1746-1809)
+  0.56  Q880222    person       1738–1789   Thos Nelson Jr (1)                              Thomas Nelson — 4th Governor of Virginia 1738-1789
+  0.55  Q721842    person       1743–1787   Thoṣ Stone (1)                                  Thomas Stone — American planter and lawyer who signed the United States Declaration of Independenc
+  0.76  Q7887623   polity       1774–1776   United Colonies (1)                             United Colonies — 18th century political, military, and economic union of 13 crown colonies in Bri
+  0.72  Q567964    person       1727–1820   William Ellery (1)                              William Ellery — American politician and signer of the United States Declaration of Independence
+  0.56  Q1381060   person       1734–1821   Wm Floyd (1)                                    William Floyd — American Founding Father and politician (1734–1821)
+  0.55  Q1345669   person       1742–1790   Wm Hooper (1)                                   William Hooper — American politician (1742-1790)
+  0.56  Q766814    person       1740–1799   Wṃ Paca (1)                                     William Paca — American judge (1740–1799)
+  0.55  Q1969780   person       1730–1785   Wṃ Whipple (1)                                  William Whipple — American politician and Founding Father (1730-1785)
+  0.54  Q718341    person       1731–1811   Wm Williams (1)                                 William Williams — signer of the US declaration of independence (1731-1811)
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 28, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "CONGRESS": 'Q1983034', // Second Continental Congress (in the shelf)
+  "General Congress": 'Q1983034', // Second Continental Congress (in the shelf)
+  "Abra. Clark": 'Q329870', // Abraham Clark (in the shelf)
+  "Benj Harrison": 'Q387664', // Benjamin Harrison V (in the shelf)
+  "Franṣ Lewis": 'Q223235', // Francis Lewis (in the shelf)
+  "Fraṣ Hopkinson": 'Q1397375', // Francis Hopkinson (in the shelf)
+  "Geo Clymer": 'Q708913', // George Clymer (in the shelf)
+  "Geo Read": 'Q471303', // George Read (in the shelf)
+  "Geo Walton": 'Q878512', // George Walton (in the shelf)
+  "Geo. Ross": 'Q655575', // George Ross (in the shelf)
+  "Geo. Taylor": 'Q1369216', // George Taylor (in the shelf)
+  "Jas. Smith": 'Q721599', // James Smith (in the shelf)
+  "Phil. Livingston": 'Q714967', // Philip Livingston (in the shelf)
+  "Rich Stockton": 'Q550569', // Richard Stockton (in the shelf)
+  "Rob Morris": 'Q464876', // Robert Morris (in the shelf)
+  "Robt Treat Paine": 'Q743472', // Robert Treat Paine (in the shelf)
+  "Samel Huntingdon": 'Q887130', // Samuel Huntington (in the shelf)
+  "Step. Hopkins": 'Q1399643', // Stephen Hopkins (in the shelf)
+  "Tho McKean": 'Q880686', // Thomas McKean (in the shelf)
+  "Thomas Lynch Junr": 'Q537583', // Thomas Lynch (in the shelf)
+  "Thos Heyward Junr": 'Q1399545', // Thomas Heyward, Jr. (in the shelf)
+  "Thos Nelson Jr": 'Q880222', // Thomas Nelson (in the shelf)
+  "Thoṣ Stone": 'Q721842', // Thomas Stone (in the shelf)
+  "Wm Floyd": 'Q1381060', // William Floyd (in the shelf)
+  "Wm Hooper": 'Q1345669', // William Hooper (in the shelf)
+  "Wṃ Paca": 'Q766814', // William Paca (in the shelf)
+  "Wṃ Whipple": 'Q1969780', // William Whipple (in the shelf)
+  "Wm Williams": 'Q718341', // William Williams (in the shelf)
+
+Skipped by the overrides: 33
+  "States" (3) → Q30 United States: “these States”, “Free and Independent States”: the states, no one name; “united States of America” is the shelf’s decision (20 December 2026)
+  "War" (3) → Q270 Warsaw: a common word, not Warsaw (20 December 2026)
+  "Acts" (2) → Q40309 Acts of the Apostles: “Acts of pretended Legislation”: no name (20 December 2026)
+  "Geo" (2) → Q230 Georgia: of “Geo. Taylor” and “Geo. Ross”, which are placed whole (20 December 2026)
+  "Lives" (2) → Q842337 Parallel Lives: “our Lives, our Fortunes”: no name (20 December 2026)
+  "State" (2) → Q17 Japan: “the State remaining”, “the State of Great Britain”: no name (20 December 2026)
+  "Abra" (1) → Q9181 Abraham: of “Abra. Clark”, placed whole (20 December 2026)
+  "British Crown" (1) → Q185086 Crown Dependencies: the Crown of Great Britain; the item offered is the Crown Dependencies, a namesake; no item for the British Crown of 1776 was read (20 December 2026)
+  "But" (1) → Q536634 Bützow: a sentence’s first word (20 December 2026)
+  "Charters" (1) → Q1020266 Charters Towers: “our Charters”: no name (20 December 2026)
+  "Citizens" (1) → Q42138 citizenship: no name (20 December 2026)
+  "Civil" (1) → Q163740 nonprofit organization: “Civil power”: no name (20 December 2026)
+  "Clark" (1) → Q329870 Abraham Clark: of “Abra. Clark”, placed whole (20 December 2026)
+  "Commerce" (1) → Q979151 Commerce: “establish Commerce”: no name (20 December 2026)
+  "Course" (1) → Q309123 Courseulles-sur-Mer: “in the Course of human events”: no name (20 December 2026)
+  "Fortunes" (1) → Q612523 Moll Flanders: no name (20 December 2026)
+  "God" (1) → Q302 Jesus Christ: “Nature’s God”: the deity, left untagged as the shelf leaves it (20 December 2026)
+  "Governors" (1) → Q1190547 Governors Island: the King’s colonial governors: no name (20 December 2026)
+  "Hands" (1) → Q21265 Handschuheim: no name (20 December 2026)
+  "Hopkins" (1) → Q965823 Hopkins: of “Step. Hopkins”, placed whole (20 December 2026)
+  "Jas" (1) → Q1151425 Jas: of “Jas. Smith”, placed whole (20 December 2026)
+  "John" (1) → Q44015 John the Apostle: a given name alone: the signers named John are placed whole (20 December 2026)
+  "Judges" (1) → Q81240 Judges: “He has made Judges dependent on his Will”: no name (20 December 2026)
+  "Judiciary" (1) → Q105985 judiciary: “Judiciary powers”: an adjective, no name (20 December 2026)
+  "Legislation" (1) → Q2632182 medical law: no name (20 December 2026)
+  "Livingston" (1) → Q848287 Livingston: of “Phil. Livingston”, placed whole (20 December 2026)
+  "Name" (1) → Q2427155 Náměšť nad Oslavou: “in the Name … of the good People”: no name (20 December 2026)
+  "Officers" (1) → Q17342554 Militia Company of District VIII under the Command of Captain Roelof Bicker: no name (20 December 2026)
+  "Phil" (1) → Q928 Philippines: of “Phil. Livingston”, placed whole (20 December 2026)
+  "Prudence" (1) → Q29480606 Woman with Mirror, Serpent, Stag and Hind: a sentence’s first word, no name (20 December 2026)
+  "Ross" (1) → Q34266 Russian Empire: of “Geo. Ross”, placed whole (20 December 2026)
+  "Smith" (1) → Q966125 Charles Hamilton Smith: of “Jas. Smith”, placed whole (20 December 2026)
+  "Taylor" (1) → Q1369216 George Taylor: of “Geo. Taylor”, placed whole (20 December 2026)
+
+Unresolved: 56
+  "Assent" (4): no candidate fits: Q2291916 Assent (undated and little known (4 sitelinks): a namesake); Q125201635 ASSENT-2 and ASSENT-PLUS Study Groups (undated and little known (0 sitelinks): a namesake)
+        c01-p07: He has refused his [Assent] to Laws, the most wholesome and necessary fo…
+  "Governments" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p05: That to secure these rights, [Governments] are instituted among Men, deriving their jus…
+  "Independent States" (3): no candidate fits: Q137656346 Independent State Allied Forces (undated and little known (0 sitelinks): a namesake)
+        c01-p25: …onies are, and of Right ought to be Free and [Independent States]; that they are Absolved from all Allegiance …
+  "Happiness" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p04: …g these are Life, Liberty and the pursuit of [Happiness].
+  "Absolved" (1): Wikidata has no item of that name
+        c01-p25: …e Free and Independent States; that they are [Absolved] from all Allegiance to the British Crown, an…
+  "Administration of Justice" (1): no candidate fits: Q100160562 Administration of Justice Act 1965 (undated and little known (1 sitelinks): a namesake); Q4683440 Administration of Justice Act 1970 (undated and little known (1 sitelinks): a namesake); Q4683441 Administration of Justice Act 1977 (undated and little known (1 sitelinks): a namesake)
+        c01-p14: He has obstructed the [Administration of Justice], by refusing his Assent to Laws for establis…
+  "Allegiance" (1): no candidate fits: Q1154730 Allegiance (dated 2007, after 1776); Q30598796 HMS Allegiance (first dated 1779, after 1776)
+        c01-p25: …dent States; that they are Absolved from all [Allegiance] to the British Crown, and that all political…
+  "Alliances" (1): no candidate fits: Q21079048 Alliances (dated 2006, after 1776)
+        c01-p25: … Power to levy War, conclude Peace, contract [Alliances], establish Commerce, and to do all other Act…
+  "Annihilation" (1): no candidate fits: Q16961640 Annihilation (dated 2014, after 1776); Q3618106 Annihilation (undated and little known (4 sitelinks): a namesake); Q16608557 Annihilation (dated 2012, after 1776)
+        c01-p12: …whereby the Legislative powers, incapable of [Annihilation], have returned to the People at large for th…
+  "Appropriations of Lands" (1): Wikidata has no item of that name
+        c01-p13: …ns hither, and raising the conditions of new [Appropriations of Lands].
+  "Arbitrary" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p19: …ighbouring Province, establishing therein an [Arbitrary] government, and enlarging its Boundaries so …
+  "Armies" (1): no candidate fits: Q4838500 Babylon 5: Legions of Fire – Armies of Light and Dark (dated 1998, after 1776); Q64147295 Armies and Warfare in the Middle Ages: The English Experience (dated 1996, after 1776)
+        c01-p22: He is at this time transporting large [Armies] of foreign Mercenaries to compleat the works…
+  "Arms" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p23: …izens taken Captive on the high Seas to bear [Arms] against their Country, to become the executi…
+  "Assembled" (1): no candidate fits: Q49317454 Assembled deitie (undated and little known (0 sitelinks): a namesake); Q98152416 Assembled project in Colombia (dated 2013, after 1776)
+        c01-p25: …ited States of America, in General Congress, [Assembled], appealing to the Supreme Judge of the world…
+  "Boundaries" (1): no candidate fits: Q20859809 Boundaries (first dated 1927, after 1776)
+        c01-p19: …n an Arbitrary government, and enlarging its [Boundaries] so as to render it at once an example and fi…
+  "Brittish" (1): no candidate fits: Q141490717 Brittish Williams (first dated 1989, after 1776)
+        c01-p24: …or have We been wanting in attentions to our [Brittish] brethren. We have warned them from time to t…
+  "Captive" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p23: He has constrained our fellow Citizens taken [Captive] on the high Seas to bear Arms against their …
+  "Coasts" (1): no candidate fits: Q106357834 Coastscape (undated and little known (0 sitelinks): a namesake)
+        c01-p21: He has plundered our seas, ravaged our [Coasts], burnt our towns, and destroyed the Lives of…
+  "Country" (1): no candidate fits: Q902 Bangladesh (first dated 1971, after 1776); Q21203 Aruba (first dated 1986, after 1776); Q19855165 rural school (undated and little known (3 sitelinks): a namesake)
+        c01-p23: … on the high Seas to bear Arms against their [Country], to become the executioners of their friends…
+  "Creator" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p04: …reated equal, that they are endowed by their [Creator] with certain unalienable Rights, that among …
+  "Cruelty" (1): no candidate fits: Q100373148 Cruelty (undated and little known (0 sitelinks): a namesake)
+        c01-p22: …tyranny, already begun with circumstances of [Cruelty] & perfidy scarcely paralleled in the most ba…
+  "Enemies" (1): no candidate fits: Q3054463 Enemies (first dated 1887, after 1776)
+        c01-p24: …d hold them, as we hold the rest of mankind, [Enemies] in War, in Peace Friends.
+  "Facts" (1): no candidate fits: Q76542819 Facts (undated and little known (0 sitelinks): a namesake); Q5428803 Facts and Logic About the Middle East (undated and little known (1 sitelinks): a namesake)
+        c01-p06: …yranny over these States. To prove this, let [Facts] be submitted to a candid world.
+  "Foreigners" (1): no candidate fits: Q3242063 foreigners' school (undated and little known (2 sitelinks): a namesake); Q139705145 Foreigners and Their Food (undated and little known (0 sitelinks): a namesake); Q139735666 Foreigners, minorities and integration (undated and little known (0 sitelinks): a namesake)
+        c01-p13: …e obstructing the Laws for Naturalization of [Foreigners]; refusing to pass others to encourage their …
+  "Form of Government" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p05: …consent of the governed, — That whenever any [Form of Government] becomes destructive of these ends, it is the…
+  "Guards" (1): no candidate fits: Q1593346 Guards (undated and little known (7 sitelinks): a namesake); Q2305012 Guards unit (first dated 1941, after 1776)
+        c01-p05: …hrow off such Government, and to provide new [Guards] for their future security.
+  "Head" (1): no candidate fits: Q20816861 Head (first dated 1930, after 1776)
+        c01-p22: …ost barbarous ages, and totally unworthy the [Head] of a civilized nation.
+  "Honor" (1): no candidate fits: Q9711 Honoré de Balzac (first dated 1799, after 1776); Q187506 Honoré Daumier (first dated 1808, after 1776); Q64706685 Honor (undated and little known (0 sitelinks): a namesake)
+        c01-p26: …other our Lives, our Fortunes and our sacred [Honor].
+  "Indian Savages" (1): Wikidata has no item of that name
+        c01-p24: … inhabitants of our frontiers, the merciless [Indian Savages], whose known rule of warfare, is an undistin…
+  "July" (1): no candidate fits: Q16183076 July (first dated 1980, after 1776)
+        c01-p01: In CONGRESS, [July] 4, 1776.
+  "Life" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p04: …ain unalienable Rights, that among these are [Life], Liberty and the pursuit of Happiness.
+  "Mercenaries" (1): no candidate fits: Q3855060 Mercenaries of the time (dated 1973, after 1776)
+        c01-p22: …is time transporting large Armies of foreign [Mercenaries] to compleat the works of death, desolation a…
+  "Military" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p18: He has affected to render the [Military] independent of and superior to Civil power.
+  "Murders" (1): no candidate fits: Q459667 The Murders in the Rue Morgue (dated 1841, after 1776)
+        c01-p19: …em, by a mock Trial, from punishment for any [Murders] which they should commit on the Inhabitants …
+  "Nature" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p03: …l station to which the Laws of Nature and of [Nature]’s God entitle them, a decent respect to the …
+  "New Offices" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p16: He has erected a multitude of [New Offices], and sent hither swarms of Officers to harra…
+  "Nor" (1): no candidate fits: Q20 Norway (first dated 1905, after 1776); Q1454 North Carolina (first dated 1789, after 1776); Q1207 North Dakota (first dated 1889, after 1776)
+        c01-p24: …, is unfit to be the ruler of a free people. [Nor] have We been wanting in attentions to our Br…
+  "Oppressions We" (1): Wikidata has no item of that name
+        c01-p24: …exes and conditions. In every stage of these [Oppressions We] have Petitioned for Redress in the most humb…
+  "Peace Friends" (1): Wikidata has no item of that name
+        c01-p24: …hold the rest of mankind, Enemies in War, in [Peace Friends].
+  "Petitioned" (1): Wikidata has no item of that name
+        c01-p24: … In every stage of these Oppressions We have [Petitioned] for Redress in the most humble terms: Our re…
+  "Petitions" (1): no candidate fits: Q7178439 Petitions of Right Act 1860 (undated and little known (2 sitelinks): a namesake)
+        c01-p24: …dress in the most humble terms: Our repeated [Petitions] have been answered only by repeated injury. …
+  "Province" (1): no candidate fits: Q176 Quebec (first dated 1867, after 1776); Q1904 Ontario (first dated 1867, after 1776); Q1973 British Columbia (first dated 1871, after 1776)
+        c01-p19: …ree System of English Laws in a neighbouring [Province], establishing therein an Arbitrary governmen…
+  "Records" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p10: … distant from the depository of their public [Records], for the sole purpose of fatiguing them into…
+  "Redress" (1): no candidate fits: Q17066264 Redress (first dated 1992, after 1776)
+        c01-p24: … of these Oppressions We have Petitioned for [Redress] in the most humble terms: Our repeated Petit…
+  "Representative Houses" (1): Wikidata has no item of that name
+        c01-p11: He has dissolved [Representative Houses] repeatedly, for opposing with manly firmness…
+  "Representatives" (1): no candidate fits: Q132199489 Representatives (dated 2001, after 1776); Q112254472 Representatives of different professions (undated and little known (0 sitelinks): a namesake)
+        c01-p25: We, therefore, the [Representatives] of the united States of America, in General …
+  "Right of the People" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p05: …becomes destructive of these ends, it is the [Right of the People] to alter or to abolish it, and to institute …
+  "Safety" (1): no candidate fits: Q952992 Safety Harbor (first dated 1917, after 1776)
+        c01-p05: … them shall seem most likely to effect their [Safety] and Happiness. Prudence, indeed, will dictat…
+  "Step" (1): no candidate fits: Q39829 Stephen King (first dated 1947, after 1776); Q976031 Stephen Thomas Erlewine (first dated 1973, after 1776); Q89580 Stephan von Breuning (first dated 1894, after 1776)
+        c01-v36: …s John Adams Robt Treat Paine Elbridge Gerry [Step]. Hopkins William Ellery Roger Sherman Samel …
+  "Supreme Judge" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p25: …eneral Congress, Assembled, appealing to the [Supreme Judge] of the world for the rectitude of our intent…
+  "System of English Laws" (1): Wikidata has no item of that name
+        c01-p19: …retended offences: — For abolishing the free [System of English Laws] in a neighbouring Province, establishing the…
+  "Systems of Government" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p06: … which constrains them to alter their former [Systems of Government]. The history of the present King of Great Br…
+  "Things" (1): no candidate fits: Q121494163 Things (dated 1970, after 1776)
+        c01-p25: …blish Commerce, and to do all other Acts and [Things] which Independent States may of right do.
+  "Trade" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p19: …tants of these States: — For cutting off our [Trade] with all parts of the world: — For imposing …
+  "Trial" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p19: …s among us: — For protecting them, by a mock [Trial], from punishment for any Murders which they …
+  "Tyrant" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p24: … thus marked by every act which may define a [Tyrant], is unfit to be the ruler of a free people. …

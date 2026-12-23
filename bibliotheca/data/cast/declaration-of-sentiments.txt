@@ -1,0 +1,42 @@
+The Declaration of Sentiments (Seneca Falls, 1848): the cast — 17 names the lake does not know, seen at least once (Wikidata: 0 requests, 170 answers from the cache)
+  resolved 5 into 5 records: 5 auto (fed to the lake), 0 review (fed once a human flips them); 7 unresolved; 5 skipped by the overrides
+  threshold 0.75; 10 overrides; era 1848–1848, names bound to 1848 (1848 for a name only a note uses)
+
+Auto: fed to the lake: 5
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.46  Q205204    null                     elective franchise (3)                          women's suffrage — legal right of women to vote
+  0.75  Q34651     organisation 33–         Church (2)                                      Christian Church — ecclesiological term
+  0.48  Q332449    person       1723–1780   Blackstone (1)                                  William Blackstone — English jurist, judge, and politician (1723–1780)
+  0.43  Q2986212   work         1760–       Commentaries (1)                                Commentaries on the Laws of England — Influential 18th-century treatise on the common law of Engla
+  0.44  Q2736155   null         1848–1848   Convention (1)                                  Seneca Falls Convention — 1848 women's rights convention in New York
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 3, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "elective franchise": 'Q205204', // women's suffrage (in the shelf)
+  "Blackstone": 'Q332449', // William Blackstone (in the shelf)
+  "Commentaries": 'Q2986212', // Commentaries on the Laws of England (in the shelf)
+
+Skipped by the overrides: 5
+  "Resolved" (12) → Q7315713 Resolved White: the word that opens each resolution (20 December 2026)
+  "God" (3) → Q302 Jesus Christ: God, which the lake has no entry for; not Jesus Christ (20 December 2026)
+  "After" (1) → Q150679 Anthony van Dyck: a word at a sentence's head (20 December 2026)
+  "Apostolic" (1) → Q145093 Apostolic Palace: “Apostolic authority”: no name (20 December 2026)
+  "Prudence" (1) → Q29480606 Woman with Mirror, Serpent, Stag and Hind: the virtue, at a sentence's head; not a painting (20 December 2026)
+
+Unresolved: 7
+  "Creator" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p02: …reated equal; that they are endowed by their [Creator] with certain inalienable rights; that among …
+  "Conventions" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p20: …s Convention will be followed by a series of [Conventions] embracing every part of the country.
+  "Jehovah" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p17: He has usurped the prerogative of [Jehovah] himself, claiming it as his right to assign …
+  "National" (1): no candidate fits: Q7320 Nazi Party (first dated 1920, after 1848); Q155223 National Basketball Association (first dated 1946, after 1848); Q214867 National Gallery of Art (first dated 1937, after 1848)
+        c01-p20: …ts, circulate tracts, petition the State and [National] legislatures, and endeavor to enlist the pul…
+  "Scriptures" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p09: …t customs and a perverted application of the [Scriptures] have marked out for her, and that it is time…
+  "Whenever" (1): no candidate fits: Q7993070 Whenever (undated and little known (1 sitelinks): a namesake)
+        c01-p02: …ust powers from the consent of the governed. [Whenever] any form of government becomes destructive o…
+  "Whereas" (1): no candidate fits: Q60744302 Whereas (undated and little known (1 sitelinks): a namesake)
+        c02-p01: [Whereas], The great precept of nature is conceded to …

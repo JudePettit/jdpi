@@ -1,0 +1,39 @@
+{
+ "slug": "proclamation-of-the-irish-republic",
+ "built": "2026-12-20",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "proclamation-kilmainham",
+   "place": "front",
+   "file": "File:Irish Declaration of Independence - Déclaration d'indépendance de l'Irlande.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Irish_Declaration_of_Independence_-_D%C3%A9claration_d%27ind%C3%A9pendance_de_l%27Irlande.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Irish_Declaration_of_Independence_-_D%C3%A9claration_d%27ind%C3%A9pendance_de_l%27Irlande.jpg/500px-Irish_Declaration_of_Independence_-_D%C3%A9claration_d%27ind%C3%A9pendance_de_l%27Irlande.jpg",
+   "width": 500,
+   "height": 662,
+   "title": "Irish Declaration of Independence - Déclaration d'indépendance de l'Irlande",
+   "author": "ESC0601",
+   "date": "2025-05-16",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "basis": "cc",
+   "bytes": 131953,
+   "read": "2026-12-20",
+   "alt": "A printed copy of the proclamation, framed and kept at Kilmainham Gaol: “Poblacht na h Eireann” and “The Provisional Government of the Irish Republic to the People of Ireland” in large type across the top, the six paragraphs below, and the seven names of the signers at the foot",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.06
+    ],
+    "to": [
+     50,
+     75,
+     1.16
+    ],
+    "seconds": 24
+   }
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "slug": "declaration-of-sentiments",
+ "built": "2026-12-20",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "declaration-of-sentiments-klumpke-stanton",
+   "place": "front",
+   "file": "File:Anna Elizabeth Klumpke - Elizabeth Cady Stanton - NPG.71.30 - National Portrait Gallery.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anna_Elizabeth_Klumpke_-_Elizabeth_Cady_Stanton_-_NPG.71.30_-_National_Portrait_Gallery.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Anna_Elizabeth_Klumpke_-_Elizabeth_Cady_Stanton_-_NPG.71.30_-_National_Portrait_Gallery.jpg/500px-Anna_Elizabeth_Klumpke_-_Elizabeth_Cady_Stanton_-_NPG.71.30_-_National_Portrait_Gallery.jpg",
+   "width": 500,
+   "height": 500,
+   "title": "Elizabeth Cady Stanton",
+   "author": "Anna Elizabeth Klumpke",
+   "date": "1889",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Anna Elizabeth Klumpke",
+     "year": 1942,
+     "source": "https://www.wikidata.org/wiki/Q434365"
+    }
+   ],
+   "bytes": 38268,
+   "read": "2026-12-20",
+   "alt": "Anna Elizabeth Klumpke’s portrait of Elizabeth Cady Stanton, painted in 1889 (National Portrait Gallery): an old woman with white curled hair, in black with a dark fur collar, seated in a green chair with spectacles in her hand, a pile of books on the table beside her",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.06
+    ],
+    "to": [
+     50,
+     60,
+     1.16
+    ],
+    "seconds": 24
+   }
+  }
+ ]
+}

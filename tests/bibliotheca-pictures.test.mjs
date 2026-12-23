@@ -229,7 +229,7 @@ test('every book has a front picture', () => {
     if (NO_FRONT_PICTURE_YET[b.slug]) continue;
     assert.ok(frontStill(PICS[b.slug]), `${b.slug} has a front picture`);
   }
-  assert.equal(SHELF.books.length - Object.keys(NO_FRONT_PICTURE_YET).length, 46, 'the 22 books of the first build, the six of 16 December 2026, the three of 18 December, step 8e’s three (Reed, Kipling, Belloc) and its second batch’s Grant, and step 8’s six D1 works of 20 December (Washington, Paine twice, Lincoln, Engels, Hamilton), and the second batch’s (Mackinder, Balfour, Marx, Zola, Luxemburg)');
+  assert.equal(SHELF.books.length - Object.keys(NO_FRONT_PICTURE_YET).length, 54, 'the 22 books of the first build, the six of 16 December 2026, the three of 18 December, step 8e’s three (Reed, Kipling, Belloc) and its second batch’s Grant, and step 8’s six D1 works of 20 December (Washington, Paine twice, Lincoln, Engels, Hamilton), and the second batch’s (Mackinder, Balfour, Marx, Zola, Luxemburg), and the D3 order’s eight (the Declaration of Independence, the Constitution, the Proclamation, the Anglo-Irish Treaty, the Treaty of Paris, the Declaration of Sentiments, the Treaty of Waitangi, and the Treaty of Nanking since 23 December 2026)');
 });
 
 test('a book\'s picture file is small', () => {

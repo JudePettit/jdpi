@@ -10854,6 +10854,809 @@ export const SHELF = [
     },
   },
 
+  /* ---------- Step 8, new books: D3 order, item 1 (C1 to C3), 20 December 2026 ----------
+     Treaties and declarations written in English, each from English Wikisource's typing of a named copy or printing. An
+     act of a congress, a convention or the parties to a treaty is an official act, as the Treaty of Versailles is: its
+     author is its makers, with the role "parties", and its term is the act's own (rights.official). */
+  {
+    // The Declaration of Independence as the engrossed copy on parchment sets it (the copy the delegates signed, now in the
+    // National Archives), whole: its date line, its title, its text and the signatures. One chapter.
+    slug: 'declaration-of-independence',
+    title: 'The Declaration of Independence (4 July 1776)',
+    // Its makers: Wikisource's page of the Declaration names its author "the United States of America in Congress
+    // Assembled" (United States Declaration of Independence, read 20 December 2026), and the text itself is made "by the
+    // Representatives of the united States of America, in General Congress, Assembled".
+    author: { name: 'The Representatives of the united States of America, in General Congress assembled', qid: null, born: null, died: null, role: 'parties' },
+    translator: null,
+    // The work: Wikidata Q127912, which Wikisource's page of the Declaration names (read 20 December 2026). Adopted on
+    // 4 July 1776 and printed that night (Dunlap's broadside, which Wikisource's page names as the first published form).
+    work: { qid: 'Q127912', written: 1776, published: 1776 },
+    era: [1776, 1776],
+    wikisource: {
+      work: 'United States Declaration of Independence (engrossed copy)',
+      index: 'United States Declaration of Independence.jpg',
+      pages: '1',
+      read: '2026-12-20',
+      drawn: true,
+      licence: 'English Wikisource, United States Declaration of Independence (the engrossed copy) (revision 16143344), typed from a photograph of '
+        + 'the engrossed copy on parchment in the National Archives (Page:United States Declaration of Independence.jpg/1, revision 10376702, marked '
+        + 'there as validated). The Declaration is in the public domain; Wikisource and its contributors, whose own additions are under CC BY-SA 4.0, '
+        + 'are credited for the typing. The page’s layout and links have been removed; its long s is set as s, and the clerk’s drawn dashes as '
+        + 'paragraph breaks after a full stop and as dashes elsewhere.',
+    },
+    published: 1776,
+    edition: 'the engrossed copy signed by the delegates (National Archives), as typed by English Wikisource',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // No person's life need measure the term of an act of the Congress; the longest any reckoning could give it is set
+      // out, each rule read on the page it names. Its principal drafter, Thomas Jefferson, died in 1826 (Wikisource,
+      // Author:Thomas Jefferson, gives 1743–1826, read 20 December 2026).
+      official: [
+        { where: 'United Kingdom', ended: 1896, read: '2026-12-20', url: 'https://www.legislation.gov.uk/ukpga/1988/48/section/12',
+          rule: 'were its words reckoned by the life of its principal drafter, Thomas Jefferson, who died in 1826, the Copyright, Designs and Patents '
+            + 'Act 1988, s.12(2), ends copyright 70 years from the end of the year in which the author dies, so at the end of 1896; as a work of '
+            + 'unknown authorship (s.12(3)), 70 years from the end of the year in which it was made available, so at the end of 1846' },
+        { where: 'Ireland', ended: 1896, read: '2026-12-20', url: 'https://www.irishstatutebook.ie/eli/2000/act/28/section/24/enacted/en/html',
+          rule: 'reckoned by Jefferson’s life, 70 years after the death of the author (Copyright and Related Rights Act 2000, s.24(1)), so to the end '
+            + 'of 1896; as an anonymous work, 70 years after it was first lawfully made available (s.24(2)), so to the end of 1846' },
+      ],
+      basis: 'The Declaration is an act of the Continental Congress, adopted on 4 July 1776 and printed that year; the engrossed copy was signed by '
+        + 'the delegates from 2 August 1776. No life need measure its term, and the longest any reckoning gives it is long past: were its words '
+        + 'reckoned by the life of its principal drafter, Thomas Jefferson, who died in 1826 (Wikisource, Author:Thomas Jefferson, 1743–1826, read 20 '
+        + 'December 2026), the term in the United Kingdom (Copyright, Designs and Patents Act 1988, s.12(2)) and in Ireland (Copyright and Related '
+        + 'Rights Act 2000, s.24(1)), 70 years after the death of the author, ended at the end of 1896; as a work of unknown authorship (s.12(3); '
+        + 's.24(2)) it ended in 1846; and every work published before 1931 is in the public domain in the United States.',
+      checked: '2026-12-20',
+    },
+    // No position: the site's course does not name the Declaration or its makers (fe/learning, searched 20 December 2026), and
+    // no source read for this entry places it on the line from left to right (it was written before the words left and
+    // right had that sense, as the Federalist's entry says of the papers).
+    positionNone: 'applies-none',
+    // One chapter under the title the Declaration gives itself; its date line and title stay its first paragraphs, and
+    // the signatures, in the six columns of the parchment, close it, a block for each group the columns set apart.
+    layout: {
+      opens: /^In CONGRESS/,
+      sections: [{ heading: /^In CONGRESS/, n: 1, title: 'The unanimous Declaration of the thirteen united States of America', keep: true }],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+    },
+    // Tagging decisions (read 20 December 2026). The Congress is the Second Continental Congress; "the united States of
+    // America" the United States, which the Declaration founds; "these Colonies" the Thirteen Colonies, and "these
+    // United Colonies" the union of them the cast feeds; "this Declaration" the Declaration itself; "the present King of
+    // Great Britain" and "A Prince, whose character …" George III (Wikidata Q127318: King of Great Britain from 1760);
+    // "divine Providence" the idea, as Washington's address gives it. The ideas the Declaration names, by the Master
+    // Index's entries: the Laws of Nature (natural law), Tyranny and Despotism, Representation (political
+    // representation), Naturalization, Standing Armies, Taxes and Trial by Jury.
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      'united States of America': 'Q30', ...at('Colonies', 'Q179997', 'c01-p06', 'c01-p19', 'c01-p25#1'),
+      ...at('Declaration', 'Q127912', 'c01-p02', 'c01-p26'),
+      'King of Great Britain': 'Q127318', ...at('Prince', 'Q127318', 'c01-p24'), Providence: 'Q866338',
+      'Laws of Nature': 'Q29524', Tyranny: 'Q22082330', tyranny: 'Q22082330', Despotism: 'Q179352', Representation: 'Q2145286',
+      Naturalization: 'Q841440', 'Standing Armies': 'Q1365383', Taxes: 'Q8161', 'Trial by Jury': 'Q13368786',
+      // The signatures, by the names the parchment gives (Wikisource's page links each to its author's page). Those the
+      // lake has: Benjamin Franklin and Thomas Jefferson. The rest the cast feeds, these names being the book's own.
+      'Benj. Franklin': 'Q34969', 'Th Jefferson': 'Q11812', 'John Penn': 'Q530037',
+      'Geo Walton': 'Q878512', 'Wm Hooper': 'Q1345669', 'Thos Heyward Junr': 'Q1399545', 'Thomas Lynch Junr': 'Q537583',
+      'Wṃ Paca': 'Q766814', 'Thoṣ Stone': 'Q721842', 'Benj Harrison': 'Q387664', 'Thos Nelson Jr': 'Q880222', 'Rob Morris': 'Q464876',
+      'Geo Clymer': 'Q708913', 'Jas. Smith': 'Q721599', 'Geo. Taylor': 'Q1369216', 'Geo. Ross': 'Q655575', 'Geo Read': 'Q471303',
+      'Tho McKean': 'Q880686', 'Wm Floyd': 'Q1381060', 'Phil. Livingston': 'Q714967', 'Franṣ Lewis': 'Q223235', 'Rich Stockton': 'Q550569',
+      'Fraṣ Hopkinson': 'Q1397375', 'Abra. Clark': 'Q329870', 'Wṃ Whipple': 'Q1969780', 'Robt Treat Paine': 'Q743472',
+      'Step. Hopkins': 'Q1399643', 'Samel Huntingdon': 'Q887130', 'Wm Williams': 'Q718341',
+      CONGRESS: 'Q1983034', 'General Congress': 'Q1983034',
+    },
+  },
+  {
+    // The Constitution with the Bill of Rights, one work (the D3 order's item 1, C2): the engrossed Constitution the
+    // Convention signed on 17 September 1787, and the Bill of Rights as Congress passed it in 1789, the enrolled
+    // resolution of its twelve articles, of which the third to the twelfth were ratified by 15 December 1791 as the first
+    // ten amendments. Decided 20 December 2026: the later amendments (11 to 27) are left out. They are later acts, the
+    // first proposed in 1794 (the note to the Amendments in the United States Statutes at Large, volume 1, as Wikisource
+    // types it: Page:United States Statutes at Large Volume 1.djvu/143, read 20 December 2026), and the Bill of Rights is
+    // the work the order names; the resolution's own first two
+    // articles stay, as the parchment has them, since the page is one act of Congress and dropping two of its articles
+    // would change its text (the second was ratified only in 1992, as the twenty-seventh amendment, as Wikisource's page
+    // of the Bill of Rights says; its chapter's title says so).
+    slug: 'constitution-of-the-united-states',
+    title: 'The Constitution of the United States, with the Bill of Rights (1787–1791)',
+    // Its makers: Wikisource's pages name the Constitution's author "the Federal Convention of 1787" (Constitution of the
+    // United States of America) and the Bill of Rights' "United States Congress" (United States Bill of Rights), both read
+    // 20 December 2026; the resolution names itself an act of the "Congress of the United States".
+    author: { name: 'The Federal Convention of 1787 and the Congress of the United States', qid: null, born: null, died: null, role: 'parties' },
+    translator: null,
+    // The work: Wikidata Q11698, the United States Constitution, which Wikisource's page of the Constitution names (its
+    // header's wikidata, read 20 December 2026). Written from 1787 (signed 17 September) to 1789 (the resolution of
+    // Congress, 25 September 1789: the Bill of Rights' page's notes, "Signed 28 September 1789"); the year the era rule
+    // reads is 1789, the year the last of its words were passed and printed.
+    work: { qid: 'Q11698', written: 1789, published: 1789 },
+    era: [1787, 1791],
+    wikisource: {
+      work: 'Constitution of the United States of America',
+      parts: [
+        { index: 'COTUS (1787 Edition).pdf', pages: '1-4' },
+        { index: 'Bill of Rights - DPLA - a65f6d0b6210c18d17c596908ebcf270 (page {n}).jpg', pages: '1' },
+      ],
+      read: '2026-12-20',
+      html: true,
+      cells: true,
+      licence: 'English Wikisource, Constitution of the United States of America (revision 16410404), typed from the National Archives’ images '
+        + 'of the engrossed Constitution (Index:COTUS (1787 Edition).pdf, pages 1 to 4, revisions 16412003, 12554339, 14859944 and 12554344, each '
+        + 'marked there as validated), and United States Bill of Rights (revision 16281249), typed from the image of the enrolled resolution '
+        + '(Page:Bill of Rights - DPLA - a65f6d0b6210c18d17c596908ebcf270 (page 1).jpg, revision 16425482, marked there as validated). Both '
+        + 'are in the public domain; Wikisource and its contributors, whose own additions are under CC BY-SA 4.0, are credited for the typing. The '
+        + 'pages’ layout, links and hidden headings have been removed; the long s is set as s, and the words of a table are set one cell to a '
+        + 'paragraph, the names of a group of signers as lines.',
+    },
+    published: 1789,
+    edition: 'the engrossed Constitution (1787) and the enrolled Bill of Rights (1789), the parchments in the National Archives, as typed by English Wikisource',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // No person's life need measure the term of acts of the Convention and of Congress; the longest any reckoning could
+      // give them is set out, each rule read on the page it names. James Madison, whom Wikisource calls "the father of the
+      // Constitution" and a representative from Virginia from 1789, died in 1836 (Wikisource, Author:James Madison,
+      // 1751–1836, read 20 December 2026).
+      official: [
+        { where: 'United Kingdom', ended: 1906, read: '2026-12-20', url: 'https://www.legislation.gov.uk/ukpga/1988/48/section/12',
+          rule: 'were its words reckoned by the life of James Madison, who died in 1836, the Copyright, Designs and Patents Act 1988, s.12(2), ends '
+            + 'copyright 70 years from the end of the year in which the author dies, so at the end of 1906; as a work of unknown authorship '
+            + '(s.12(3)), 70 years from the end of the year in which it was made available, so at the end of 1859 for the last of it' },
+        { where: 'Ireland', ended: 1906, read: '2026-12-20', url: 'https://www.irishstatutebook.ie/eli/2000/act/28/section/24/enacted/en/html',
+          rule: 'reckoned by Madison’s life, 70 years after the death of the author (Copyright and Related Rights Act 2000, s.24(1)), so to the end '
+            + 'of 1906; as an anonymous work, 70 years after it was first lawfully made available (s.24(2)), so to the end of 1859 for the last of it' },
+      ],
+      basis: 'The Constitution is an act of the Federal Convention, signed on 17 September 1787 and printed that year; the Bill of Rights is a '
+        + 'resolution of Congress of 1789, printed that year, whose third to twelfth articles were ratified by 15 December 1791. No life need '
+        + 'measure their term, and the longest any reckoning gives it is long past: were their words reckoned by the life of James Madison, the '
+        + '“father of the Constitution” and a member of the Congress of 1789, who died in 1836 (Wikisource, Author:James Madison, 1751–1836, read '
+        + '20 December 2026), the term in the United Kingdom (Copyright, Designs and Patents Act 1988, s.12(2)) and in Ireland (Copyright and '
+        + 'Related Rights Act 2000, s.24(1)), 70 years after the death of the author, ended at the end of 1906; as works of unknown authorship '
+        + '(s.12(3); s.24(2)) they ended by 1859; and every work published before 1931 is in the public domain in the United States.',
+      checked: '2026-12-20',
+    },
+    // No position: the site's course does not name the Constitution or the Bill of Rights (fe/learning, searched 20
+    // December 2026), and no source read for this entry places them on the line from left to right.
+    positionNone: 'applies-none',
+    // The Preamble, chapter 0; the seven Articles, chapters 1 to 7, the attestation and the signatures closing the
+    // seventh; then the resolution of Congress, chapter 10, under the title the Bill of Rights, and its twelve articles,
+    // chapters 11 to 22, each headed as the parchment heads it ("Article the third") and titled by what became of it
+    // (Wikisource's page of the Bill of Rights: "Articles three through twelve ratified 15 December 1791", the first never
+    // ratified, the second ratified 5 May 1992 as the twenty-seventh amendment, read 20 December 2026). An Article of the
+    // Constitution has no title of its own: its title is its heading.
+    layout: {
+      // The signatures stand on the engrossed copy in columns, each State's name beside its deputies; the page types the
+      // name apart from them, which made each name a passage of its own and the narrator's last minute of Article VII 29
+      // requests where Azure's free tier allows 20 (tests/bibliotheca-narrator). Each State is set with its deputies as one
+      // block, the name its first line, as the copy pairs them; no word changes.
+      fix: [
+        ['\n\nDelaware\n\n    Geo: Read', '\n\n    Delaware\n    Geo: Read'],
+        ['\n\nMaryland\n\n    James McHenry', '\n\n    Maryland\n    James McHenry'],
+        ['\n\nVirginia\n\n    John Blair', '\n\n    Virginia\n    John Blair'],
+        ['\n\nNorth Carolina\n\n    Wm Blount', '\n\n    North Carolina\n    Wm Blount'],
+        ['\n\nSouth Carolina\n\n    J. Rutledge', '\n\n    South Carolina\n    J. Rutledge'],
+        ['\n\nGeorgia\n\n    William Few', '\n\n    Georgia\n    William Few'],
+        ['\n\nNew Hampshire\n\n    John Langdon', '\n\n    New Hampshire\n    John Langdon'],
+        ['\n\nMassachusetts\n\n    Nathaniel Gorham', '\n\n    Massachusetts\n    Nathaniel Gorham'],
+        ['\n\nConnecticut\n\n    Wm Saml Johnson', '\n\n    Connecticut\n    Wm Saml Johnson'],
+        ['\n\nNew Jersey\n\n    Wil: Livingston', '\n\n    New Jersey\n    Wil: Livingston'],
+        ['\n\nPensylvania\n\n    B Franklin', '\n\n    Pensylvania\n    B Franklin'],
+        ['\n\nNew York . . .\n\nAlexander Hamilton\n\n', '\n\n    New York . . .\n    Alexander Hamilton\n\n'],
+      ],
+      opens: /^(?:Article\. [IVX]+\.|Article the \w+)$/,
+      sections: [
+        { heading: /^We the People/, n: 0, title: 'Preamble', keep: true },
+        { heading: /^Congress of the United States,$/, n: 10, title: 'The Bill of Rights', keep: true, after: true },
+      ],
+      chapter: { heading: /^Article\. ([IVX]+)\.$/, label: 'Article', count: 7,
+        titles: { 1: 'Article I', 2: 'Article II', 3: 'Article III', 4: 'Article IV', 5: 'Article V', 6: 'Article VI', 7: 'Article VII' } },
+      then: { heading: /^Article the (\w+)$/, numbering: 'ordinal', base: 10, count: 12,
+        titles: { 1: 'Never ratified', 2: 'Ratified in 1992 as the twenty-seventh amendment', 3: 'The first amendment', 4: 'The second amendment',
+          5: 'The third amendment', 6: 'The fourth amendment', 7: 'The fifth amendment', 8: 'The sixth amendment', 9: 'The seventh amendment',
+          10: 'The eighth amendment', 11: 'The ninth amendment', 12: 'The tenth amendment' } },
+    },
+    // Tagging decisions (read 20 December 2026). "the several States" are the States, not the United States, and "the
+    // Legislature thereof" is mostly a State's, so neither is linked. "this Constitution" is the work itself, but not "the
+    // Constitution or Laws of any state" (Article VI). The States by the names the text gives them: "New-York" and
+    // "New York" (the State), "Rhode-Island and Providence Plantations", the signature's "Pensylvania", and Georgia the
+    // State, not the country. "the Confederation" under which the debts were contracted (Article VI) is the government
+    // of the Articles of Confederation; the same word in Article I, Section 10, is any league. The ideas the text names,
+    // by the Master Index's entries: the House of Representatives; the Militia; Citizens (citizenship); Taxes; a Rule of
+    // Naturalization; the Writ of Habeas Corpus; a Bill of Attainder and an ex post facto Law; Treason; Impeachment; and
+    // in the amendments the freedom of speech "or of the press" and trial by jury. The signatures the lake has: Go.
+    // Washington, B Franklin and James Madison Jr. (Wikisource's page links each to its article); the others the cast
+    // feeds, these names being the book's own. "The United States of America" and its President are named whole; the capitalised common words
+    // the reader leaves standing beside the offices it tags (the "Absence" of the Vice President, the "Recess" of the Senate,
+    // William Jackson "Secretary" and the like) name nothing and stay plain.
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS, 'States', 'Legislature'),
+      ...untag('Secretary', 'Absence', 'Acceptance', 'Case of the Removal', 'Controul', 'Information of the State of the Union', 'Presence', 'Recess'),
+      Constitution: 'Q11698', ...at('Constitution', null, 'c06-p02#2'), Congress: 'Q11268', 'United States of America': 'Q30', 'President of the United States of America': 'Q11696',
+      'New-York': 'Q1384', 'New York': 'Q1384', 'City of New-York': 'Q60', 'Rhode-Island and Providence Plantations': 'Q1387', Pensylvania: 'Q1400', Georgia: 'Q1428',
+      ...at('Confederation', 'Q493620', 'c06-p01'), ...at('Confederation', null, 'c01-p61'),
+      'House of Representatives': 'Q11701', Militia: 'Q153936', Citizen: 'Q42138', Citizens: 'Q42138', Tax: 'Q8161', Taxes: 'Q8161',
+      Naturalization: 'Q841440', 'Habeas Corpus': 'Q220596', 'Bill of Attainder': 'Q862685', 'ex post facto Law': 'Q328293', Treason: 'Q160128',
+      Impeachment: 'Q480498', Impeachments: 'Q480498', 'freedom of speech': 'Q22692', ...at('press', 'Q22688', 'c13-p01'), 'trial by jury': 'Q13368786',
+      'Go. Washington': 'Q23', 'B Franklin': 'Q34969', 'James Madison Jr': 'Q11813',
+      // The signatures and officers the cast feeds by the book's own spellings (its records say which page gives each).
+      'Geo: Read': 'Q471303', 'Jaco: Broom': 'Q2612208', 'Dan of St Thos Jenifer': 'Q736536', 'Danl Carroll': 'Q674371', 'Wm Blount': 'Q767446',
+      'Richd Dobbs Spaight': 'Q878563', 'Hu Williamson': 'Q663151', 'J. Rutledge': 'Q370781', 'Abr Baldwin': 'Q329766', 'Wm Saml Johnson': 'Q182543',
+      'Wil: Livingston': 'Q878535', 'Wm Paterson': 'Q729054', 'Jona: Dayton': 'Q461697', 'Robt Morris': 'Q464876', 'Geo. Clymer': 'Q708913',
+      'Thos FitzSimons': 'Q671958', 'Gouv Morris': 'Q714960', 'Frederick Augustus Muhlenberg': 'Q724629', 'Sam A. Otis': 'Q7410756',
+      'supreme Court': 'Q11201', Speaker: 'Q912994',
+    },
+  },
+  {
+    // The Proclamation of the Irish Republic, read at the General Post Office in Dublin on Easter Monday 1916, whole, as
+    // the printed broadside sets it: its heading, its six paragraphs and the seven signatures. One chapter.
+    slug: 'proclamation-of-the-irish-republic',
+    title: 'The Proclamation of the Irish Republic (24 April 1916)',
+    // Its makers: the broadside is "Signed on behalf of the Provisional Government" by seven men, and proclaims itself the
+    // act of "The Provisional Government of the Irish Republic"; Wikisource's header names Thomas Clarke, the first to
+    // sign, as its author (Proclamation of the Irish Republic, read 20 December 2026), and its index all seven.
+    author: { name: 'The Provisional Government of the Irish Republic', qid: null, born: null, died: null, role: 'parties' },
+    translator: null,
+    // The work: Wikidata Q1198240, the Proclamation of the Irish Republic, dated 24 April 1916 there (read through the
+    // cast's client, 20 December 2026); Wikisource's index dates it 1916.
+    work: { qid: 'Q1198240', written: 1916, published: 1916 },
+    era: [1916, 1916],
+    wikisource: {
+      work: 'Proclamation of the Irish Republic',
+      index: 'Easter Proclamation of 1916.png',
+      pages: '1',
+      read: '2026-12-20',
+      cells: true,
+      licence: 'English Wikisource, Proclamation of the Irish Republic (revision 15582407), typed from an image of the printed proclamation '
+        + '(Index:Easter Proclamation of 1916.png; Page:Easter Proclamation of 1916.png/1, revision 14920441, marked there as validated). The '
+        + 'proclamation is in the public domain; Wikisource and its contributors, whose own additions are under CC BY-SA 4.0, are credited for '
+        + 'the typing. The page’s layout has been removed, and the names of the signers that stand in two columns are set as lines.',
+    },
+    published: 1916,
+    edition: 'the broadside printed for the Rising, as typed by English Wikisource from an image of a printed copy',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // The proclamation is the act of a provisional government that no State's law takes for its own; its words are
+      // reckoned by the lives of the seven who signed it, as joint authors, the longest term any reckoning could give it.
+      // All seven died in May 1916: Thomas J. Clarke (Wikisource, Author:Thomas James Clarke, 1857–1916), P. H. Pearse
+      // (Author:Patrick Henry Pearse, 1879–1916), James Connolly (Author:James Connolly, 1868–1916) and Joseph Plunkett
+      // (Author:Joseph Mary Plunkett, 1887–1916), all read 20 December 2026; Seán Mac Diarmada (Q3320941, died 12 May
+      // 1916), Thomas MacDonagh (Q3319082, died 3 May 1916) and Éamonn Ceannt (Q965189, died 8 May 1916), read through
+      // the cast's Wikidata client the same day, Wikisource having no author page for them.
+      official: [
+        { where: 'United Kingdom', ended: 1986, read: '2026-12-20', url: 'https://www.legislation.gov.uk/ukpga/1988/48/section/12',
+          rule: 'a work of joint authorship whose authors are all known runs from the death of the last of them to die (Copyright, Designs and '
+            + 'Patents Act 1988, s.12(8)(a)(i)), and copyright ends 70 years from the end of that year (s.12(2)); the last of the seven signers died '
+            + 'in 1916, so it ended at the end of 1986' },
+        { where: 'Ireland', ended: 1986, read: '2026-12-20', url: 'https://www.irishstatutebook.ie/eli/2000/act/28/section/32/enacted/en/html',
+          rule: 'for a work of joint authorship the death of the author is the death of the last of the joint authors (Copyright and Related '
+            + 'Rights Act 2000, s.32(4)(a)), and copyright runs 70 years after it (s.24(1)); the last of the seven signers died in 1916, so it '
+            + 'ended at the end of 1986' },
+      ],
+      basis: 'The proclamation was printed and read in Dublin on 24 April 1916, signed on behalf of the Provisional Government by seven men, '
+        + 'all of whom died in May 1916: Thomas J. Clarke, P. H. Pearse, James Connolly and Joseph Plunkett (Wikisource’s author pages give '
+        + 'each 1916 as his year of death, read 20 December 2026), Seán Mac Diarmada, Thomas MacDonagh and Éamonn Ceannt (Wikidata, read the '
+        + 'same day). Reckoned as their joint work, the term runs from the death of the last of them: in the United Kingdom (Copyright, Designs '
+        + 'and Patents Act 1988, s.12(2) and s.12(8)) and in Ireland (Copyright and Related Rights Act 2000, s.24(1) and s.32(4)) it ended at '
+        + 'the end of 1986; and every work published before 1931 is in the public domain in the United States.',
+      checked: '2026-12-20',
+    },
+    // No position: the site's course does not name the proclamation or its signers (fe/learning, searched 20 December
+    // 2026), and no source read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // One chapter under the title the shelf gives it; the heading of the broadside stays its first paragraphs, and the
+    // signatures close it.
+    layout: {
+      opens: /^POBLACHT/,
+      sections: [{ heading: /^POBLACHT/, n: 1, title: 'The Proclamation of the Irish Republic', keep: true }],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+    },
+    // Tagging decisions (read 20 December 2026). Ireland is the island and its people, as other books of the shelf take
+    // the name; "the Republic" is the Irish Republic the proclamation proclaims; "America", where her exiled children
+    // are, the Americas, as other books take the name. The government "elected by the suffrages of all her men and
+    // women" is the Master Index's universal suffrage. The signatures by the names the broadside gives, which the
+    // cast feeds.
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      Ireland: 'Q22890', Republic: 'Q1140152', America: 'Q828', 'suffrages of all her men and women': 'Q319891',
+      'THOMAS J. CLARKE': 'Q467047', 'P. H. PEARSE': 'Q274143',
+    },
+  },
+  {
+    // The Anglo-Irish Treaty, the Articles of Agreement for a Treaty between Great Britain and Ireland signed in London on
+    // 6 December 1921, with its annex, as the Constitution of the Irish Free State (Saorstát Eireann) Act, 1922, sets it
+    // out in its Second Schedule. Decided 20 December 2026: the source is that Act's text on English Wikisource (a page
+    // with no scan, from the Irish Statute Book), since Wikisource's one scan-backed typing of the treaty, in Darrell
+    // Figgis's The Irish Constitution Explained (1922; Index:The Irish Constitution Explained.djvu, pages 98 to 101,
+    // read 20 December 2026), is marked proofread, not validated, has slips of its reading of the print ("nail assume",
+    // "Gobdon Hewart") and lacks the end of the annex (its page 102 is "without text"). Only the treaty is taken: the
+    // Act's own sections and its First Schedule, the Constitution, are not.
+    slug: 'anglo-irish-treaty',
+    title: 'The Anglo-Irish Treaty (6 December 1921)',
+    // Its makers: the two delegations, whose members sign it "On behalf of the British Delegation" and "On behalf of the
+    // Irish Delegation".
+    author: { name: 'The British and Irish Delegations', qid: null, born: null, died: null, role: 'parties' },
+    translator: null,
+    // The work: Wikidata Q541191, the Anglo-Irish Treaty ("1921 agreement which ended the Irish War of Independence", read
+    // through the cast's client, 20 December 2026). Signed in 1921; the Act that schedules it is of 1922 (Wikisource's
+    // header gives the year). Decided 23 December 2026: the text was first published in the press in December 1921 (see
+    // rights), and the UK term is reckoned from that year; the published year kept here is the Act's, the printing the
+    // book follows (the era rule reads it: the Irish Free State the treaty names was founded in 1922).
+    work: { qid: 'Q541191', written: 1921, published: 1922 },
+    era: [1921, 1921],
+    web: {
+      site: 'wikisource', title: 'Constitution of the Irish Free State (Saorstát Éireann) Act, 1922', revision: 14900370,
+      url: 'https://en.wikisource.org/w/index.php?oldid=14900370', read: '2026-12-20',
+      source: 'Wikisource', id: 'Constitution of the Irish Free State (Saorstát Éireann) Act, 1922, Second Schedule',
+      licence: 'English Wikisource, Constitution of the Irish Free State (Saorstát Éireann) Act, 1922 (revision 14900370), a text with no scan '
+        + 'that names its source, the Irish Statute Book (Number 1 of 1922); the treaty is taken from its Second Schedule. The treaty is in the '
+        + 'public domain; Wikisource and its contributors, whose own additions are under CC BY-SA 4.0, are credited for the typing. The page’s '
+        + 'header, its notes and its layout have been removed, and the signatures of the two delegations, set side by side, are kept as rows.',
+    },
+    published: 1922,
+    edition: 'the Articles of Agreement as the Second Schedule to the Constitution of the Irish Free State (Saorstát Eireann) Act, 1922 (No. 1 of 1922) sets them out, from the Irish Statute Book, as typed by English Wikisource',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // Decided 20 December 2026: an agreement signed by ministers and delegates for two governments is the governments'
+      // act, as the Treaty of Versailles is, not a joint work of the men who signed it; its terms are those of the Crown
+      // and of the Irish State, each read on the page it names.
+      official: [
+        { where: 'United Kingdom', ended: 1971, read: '2026-12-20', url: 'https://www.legislation.gov.uk/ukpga/1988/48/schedule/1/paragraph/41',
+          rule: 'Crown copyright in a literary work published before 1989 continues until it would have expired under the Copyright Act 1956 '
+            + '(Copyright, Designs and Patents Act 1988, Schedule 1, paragraph 41(2)(a)), and that Act, section 39(3)(b), ends it fifty years from '
+            + 'the end of the calendar year in which the work was first published; the treaty was published in the press in December 1921 (de '
+            + 'Valera’s letter of 8 December 1921: “you have seen in the public Press the text of the proposed Treaty”, as English Wikipedia’s '
+            + 'Anglo-Irish Treaty quotes it, revision 1392558769, read 23 December 2026), so its term ended at the end of 1971' },
+        { where: 'Ireland', ended: 1972, read: '2026-12-20', url: 'https://www.irishstatutebook.ie/eli/2000/act/28/section/192/enacted/en/html',
+          rule: 'the copyright in an enactment vests in the Houses of the Oireachtas and expires 50 years from the end of the calendar year in which '
+            + 'it was first made available (Copyright and Related Rights Act 2000, s.192), so for the Act of 1922 at the end of 1972; Government '
+            + 'copyright in a work made by an officer of the Government expires 50 years from the end of the year in which it was made (s.191(4)), '
+            + 'so for the treaty of 1921 at the end of 1971' },
+      ],
+      basis: 'The treaty was signed in London on 6 December 1921 on behalf of the British and the Irish delegations, and is set out in the Second '
+        + 'Schedule to the Constitution of the Irish Free State (Saorstát Eireann) Act, 1922. It is the act of two governments, not the joint work '
+        + 'of its signers. As a work of the Crown published in the press in December 1921 (de Valera’s letter of 8 December 1921, as English '
+        + 'Wikipedia’s Anglo-Irish Treaty quotes it, read 23 December 2026), its copyright in the United Kingdom ended fifty years from the '
+        + 'end of the year of first publication (Copyright, Designs and Patents Act 1988, Schedule 1, paragraph 41(2)(a); Copyright Act 1956, '
+        + 'section 39(3)(b); both read at legislation.gov.uk, 20 December 2026), so at the end of 1971. In Ireland the Act’s '
+        + 'copyright, vested in the Houses of the Oireachtas, expired 50 years from the end of 1922 (Copyright and Related Rights Act 2000, '
+        + 's.192), and Government copyright in a work of 1921 50 years from the end of 1921 (s.191(4)); and every work published before 1931 is in '
+        + 'the public domain in the United States.',
+      checked: '2026-12-20',
+    },
+    // No position: the site's course does not name the treaty or its signers (fe/learning, searched 20 December 2026), and
+    // no source read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // Two chapters: the eighteen articles under the treaty's titles in Irish and English, with the signatures and the
+    // date; and the annex, the facilities for the defence of the coast.
+    // The blank for the member's name in the oath, a rule of underscores on the page, which the builder would drop as the
+    // marks of italics, is set as the spaced points Figgis's printing of 1922 gives it ("I . . . do solemnly swear").
+    layout: {
+      fix: [['I ________ do solemnly swear', 'I . . . do solemnly swear']],
+      start: /^Airtiogail/,
+      sections: [
+        { heading: /^Airtiogail/, n: 1, title: 'Articles of Agreement for a Treaty between Great Britain and Ireland', keep: true },
+        { heading: /^ANNEX\.$/, n: 2, title: 'Annex' },
+      ],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+      tables: 'rows',
+    },
+    // Tagging decisions (read 20 December 2026). The treaty is "between Great Britain and Ireland": the two, not the
+    // United Kingdom of Great Britain and Ireland, so the pair is not linked as one; Great Britain is the island, as other
+    // books take it, and Ireland, with the Irish title's "Eire", the island. "Parliament" is most often the Irish Free
+    // State's or Northern Ireland's and stays plain; the Parliament of Northern Ireland is named whole. "His Majesty" and
+    // "King George V" are George V. The Dominion of New Zealand is the dominion of 1907, not New Zealand of today's
+    // item, and "the United Kingdom" whose public debt the Free State shares that of Great Britain and Ireland. The
+    // signers by the names the treaty gives: Churchill as "WINSTON S. CHURCHILL"; the "UÍ" of Seórsa Ghabháin
+    // Uí Dhubhthaigh's name is no university. The words the reader leaves standing beside the Irish Free State and Southern
+    // Ireland, once both are terms ("both Houses", "the Defence Forces", "the House of Commons" of Southern Ireland,
+    // "Members of the Parliament", "Neither the Parliament"), name no entity the lake has and stay plain.
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS, 'Parliament', 'Great Britain and Ireland', 'UÍ', 'WINSTON S'),
+      ...untag('Houses', 'Defence Forces', 'House of Commons', 'Members of the Parliament', 'Neither the Parliament'),
+      'Great Britain': 'Q23666', Ireland: 'Q22890', Eire: 'Q22890', 'His Majesty': 'Q269412', 'WINSTON S. CHURCHILL': 'Q8016',
+      'L. WORTHINGTON-EVANS': 'Q7528241', 'EUDHMONN S. O’DÚGÁIN': 'Q333270', 'Parliament of Northern Ireland': 'Q9300937',
+      'Government of Ireland Act': 'Q129968', 'Council of Ireland': 'Q451304', 'Southern Ireland': 'Q31573', 'SEÓRSA GHABHÁIN UÍ': 'Q1507405',
+      'Dominion of New Zealand': 'Q2594990', 'United Kingdom': 'Q174193',
+    },
+  },
+  {
+    // The Definitive Treaty of Peace between Great Britain and the United States, signed at Paris on 3 September 1783, in
+    // its English original: the copy marked "Duplicate." that the United States kept, now in the National Archives
+    // (Commons gives the scan's source as catalog.archives.gov/id/299805, read 20 December 2026), as English Wikisource
+    // typed its fifteen pages (pages 1 to 14 validated, page 15 marked "problematic"). Page 15 was read against the scan
+    // (Commons, page 15 at 1,280 px, 20 December 2026): its words are the scan's; Wikisource sets two of the four
+    // signatures, John Adams's and John Jay's, as pictures of the hand, which the builder drops, so the layout sets them as
+    // the names the scan shows (decision: a signature is a name, as the other two are typed; no word of the treaty changes).
+    slug: 'treaty-of-paris-1783',
+    title: 'The Treaty of Paris (3 September 1783)',
+    // Its makers: the King of Great Britain and the United States, by their plenipotentiaries, whose four signatures close
+    // it (David Hartley for His Britannic Majesty; John Adams, Benjamin Franklin and John Jay for the United States).
+    author: { name: 'His Britannic Majesty and the United States of America', qid: null, born: null, died: null, role: 'parties' },
+    translator: null,
+    // The work: Wikidata Q217450, Treaty of Paris (1783) (read through the cast's client, 20 December 2026; Wikisource's
+    // page links the Wikipedia article of that name). Signed on 3 September 1783; the Wikisource page's notes give its
+    // ratification by the Congress on 14 January 1784.
+    work: { qid: 'Q217450', written: 1783, published: 1783 },
+    era: [1783, 1783],
+    wikisource: {
+      work: 'Treaty of Paris (1783)',
+      index: 'Treaty of paris (1783).djvu',
+      pages: '1-15',
+      read: '2026-12-20',
+      licence: 'English Wikisource, Treaty of Paris (1783) (revision 15184795), typed from a scan of the duplicate original in the National Archives '
+        + '(Index:Treaty of paris (1783).djvu, revision 15818021; pages 1 to 14 marked there as validated, page 15, revision 16178758, as problematic '
+        + 'and read here against the scan). The treaty is in the public domain; Wikisource and its contributors, whose own additions are under CC '
+        + 'BY-SA 4.0, are credited for the typing. The page’s layout and links have been removed; its long s is set as s, and the signatures it '
+        + 'shows as pictures as the names they write.',
+    },
+    published: 1783,
+    edition: 'the duplicate original signed at Paris, 3 September 1783 (National Archives), as typed by English Wikisource',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // No person's life need measure the term of a treaty between two states; the longest any reckoning could give it is
+      // set out, each rule read on the page it names. The last of its four signers to die was John Jay, in 1829 (Wikisource,
+      // Author:John Jay, 1745–1829; Author:John Adams, 1735–1826; Author:Benjamin Franklin, 1706–1790; Author:David Hartley
+      // (1732-1813), 1732–1813; all read 20 December 2026).
+      official: [
+        { where: 'United Kingdom', ended: 1899, read: '2026-12-20', url: 'https://www.legislation.gov.uk/ukpga/1988/48/section/12',
+          rule: 'were its words reckoned as a joint work by the life of the last of its signers to die, John Jay, who died in 1829, the Copyright, '
+            + 'Designs and Patents Act 1988, s.12(2) and (8)(a)(i), ends copyright 70 years from the end of the year in which the last of the '
+            + 'authors dies, so at the end of 1899; as a work of unknown authorship (s.12(3)), 70 years from the end of the year in which it was '
+            + 'made available, so at the end of 1853' },
+        { where: 'Ireland', ended: 1899, read: '2026-12-20', url: 'https://www.irishstatutebook.ie/eli/2000/act/28/section/32/enacted/en/html',
+          rule: 'reckoned as a joint work by Jay’s life, 70 years after the death of the last of the authors to die (Copyright and Related Rights '
+            + 'Act 2000, s.24(1) and s.32(4)(a)), so to the end of 1899; as an anonymous work, 70 years after it was first lawfully made available '
+            + '(s.24(2)), so to the end of 1853' },
+      ],
+      basis: 'The treaty is an act of Great Britain and the United States, signed at Paris on 3 September 1783 by their plenipotentiaries. No life '
+        + 'need measure its term, and the longest any reckoning gives it is long past: reckoned as a joint work of its four signers, the last of whom, '
+        + 'John Jay, died in 1829 (Wikisource, Author:John Jay, 1745–1829, read 20 December 2026), the term in the United Kingdom (Copyright, Designs '
+        + 'and Patents Act 1988, s.12(2) and (8)) and in Ireland (Copyright and Related Rights Act 2000, s.24(1) and s.32(4)), 70 years after the '
+        + 'death of the last author, ended at the end of 1899; as a work of unknown authorship (s.12(3); s.24(2)) it ended in 1853; and every work '
+        + 'published before 1931 is in the public domain in the United States.',
+      checked: '2026-12-20',
+    },
+    // No position: the site's course does not name the treaty or its makers (fe/learning, searched 20 December 2026), and no
+    // source read for this entry places it on the line from left to right (it was written before the words left and right had
+    // that sense, as the Declaration's entry says).
+    positionNone: 'applies-none',
+    // One chapter under the title the treaty gives itself in its closing words ("the present Definitive Treaty"); its
+    // invocation stays its first paragraph, its ten articles keep their headings as paragraphs, and the four signatures
+    // close it.
+    layout: {
+      // (the two signatures Wikisource shows as pictures of the hand, whose size alone the reader keeps, as the names the
+      // scan shows them signed: see above)
+      fix: [['D Hartley   150px   B Franklin   150px', 'D Hartley   John Adams   B Franklin   John Jay']],
+      opens: /^In the Name of the most Holy/,
+      sections: [{ heading: /^In the Name of the most Holy/, n: 1, title: 'The Definitive Treaty of Peace', keep: true }],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+      tables: 'rows', // the four signatures, a row as the page sets them
+    },
+    // Tagging decisions (read 20 December 2026). "Prince George the third" and "his Britannic Majesty" are George III;
+    // "divine Providence" the idea, as the Declaration's entry takes it; the Holy Roman Empire of his title whole, the
+    // Duchy of "Brunswick and Lunebourg" left plain. The Congress is the Continental Congress (the lake's entry, as
+    // Mahan's entry takes it), and "the States General of the United Netherlands", to whom Adams was minister, the Dutch
+    // Republic. The thirteen States of Article 1 and the States the signers came from are the States (the lake's entries,
+    // as the Constitution's entry takes them; Wikidata dates most by their ratification of the Constitution, 1787 to 1790,
+    // so they stand in the era rule's ALLOWED list): "Massachusetts Bay" is the State of Massachusetts, "Rhode Island &
+    // Providence Plantations" Rhode Island. "States" alone ("the respective States") and "America" alone ("his Britannic
+    // Majesty's Dominions in America") stay plain; "the United States of America" is the United States. The boundary of
+    // Article 2 by its waters: the River Mississippi, the Atlantic Ocean and the St. Lawrence ("the River St Lawrence",
+    // "the river St. Lawrence"), which the lake has, and those the cast feeds (the St. Croix, the Connecticut River, the
+    // Apalachicola, the Chattahoochee, the Flint, St Mary's River, the lakes); "the Highlands" and "the Long Lake" stay
+    // plain. Newfoundland is the island, and "the Grand Bank" with "the other Banks of Newfoundland" the Grand Banks. The
+    // "Holy & undivided Trinity" of the invocation stays plain: the lake's entry of that name is dated 1945. The capitalised
+    // words the reader leaves standing beside the terms (decided 22 December 2026) name nothing and stay plain: Adams "late a
+    // Commissioner", "the Head" of St Mary's River, "Northward" of the Isles Royal; and "the North West Angle of Nova Scotia",
+    // a point the treaty itself defines ("That Angle which is formed by a Line drawn due North from the Source of St.
+    // Croix River to the Highlands"), not the Northwest Angle of Minnesota (Q2001250) that later took the name.
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS, 'States', 'America', 'Highlands', 'Long Lake', 'Trinity'),
+      ...untag('Commissioner', 'Head', 'Northward', 'North West Angle'),
+      'Prince George the third': 'Q127318', 'Britannic Majesty': 'Q127318', Providence: 'Q866338', 'Holy Roman Empire': 'Q12548',
+      Congress: 'Q26718', 'Magdalen Islands': 'Q1348763', 'States General of the United Netherlands': 'Q170072', 'United States of America': 'Q30',
+      'New Hampshire': 'Q759', 'Massachusetts Bay': 'Q771', Massachusetts: 'Q771', 'Rhode Island & Providence Plantations': 'Q1387',
+      Connecticut: 'Q779', 'New York': 'Q1384', 'New Jersey': 'Q1408', Pennsylvania: 'Q1400', Delaware: 'Q1393', Maryland: 'Q1391',
+      Virginia: 'Q1370', 'North Carolina': 'Q1454', 'South Carolina': 'Q1456', Georgia: 'Q1428',
+      'River Mississippi': 'Q1497', 'Atlantic Ocean': 'Q97', 'St Lawrence': 'Q134750', 'St. Lawrence': 'Q134750',
+      'Gulph of St Lawrence': 'Q169523', 'St. Croix River': 'Q534181', 'St Croix': 'Q534181', 'Connecticut River': 'Q379648',
+      'River Apalachicola': 'Q617414', 'St Mary’s River': 'Q2886123', Newfoundland: 'Q48335', 'Grand Bank': 'Q913793',
+      'Banks of Newfoundland': 'Q913793', 'Province of Nova Scotia': 'Q98931415', 'Nova Scotia': 'Q98931415',
+      // The signatures and the plenipotentiaries by name: David Hartley the younger (Wikisource's Author:David Hartley
+      // (1732-1813)), not his father the philosopher; Franklin, whom the lake has, and Adams and Jay.
+      'D Hartley': 'Q5234782', 'David Hartley': 'Q5234782', 'B Franklin': 'Q34969',
+      // Isle Royale ("the Isles Royal & Phelipeaux"; Phelipeaux, which no item was found for, stays plain). "Liberty" is leave
+      // ("shall have Liberty to take Fish", "free Liberty to go") but where Article 6 speaks of a man's "Person, Liberty or
+      // Property" (c01-p15).
+      'Isles Royal': 'Q163503', ...at('Liberty', null, 'c01-p08#1', 'c01-p08#2', 'c01-p12'),
+    },
+  },
+  {
+    // The Declaration of Sentiments of the Woman's Rights Convention at Seneca Falls, 19 and 20 July 1848, and the
+    // resolutions the Convention adopted, as the History of Woman Suffrage prints them (volume I, chapter IV, pages 70
+    // to 73; Charles Mann, Rochester, 1887, the edition English Wikisource's scan is of), as English Wikisource typed its
+    // pages (djvu pages 82 to 85, marked validated). Decision: Wikisource's own page "Declaration of Sentiments" names
+    // no printing and has no scan (it marks itself 75%), so the History's printing is taken, whose scan can be read.
+    // Its editors' words round the two documents, the account of the Convention, are not the work: the book opens at
+    // the Declaration's heading and ends after the last resolution, and the two sentences of theirs that introduce the
+    // resolutions ("The following resolutions were discussed by Lucretia Mott, …", "At the last session Lucretia Mott
+    // offered and spoke to the following resolution:") are left out; the chapter's comment below says what they say.
+    slug: 'declaration-of-sentiments',
+    title: 'The Declaration of Sentiments (Seneca Falls, 1848)',
+    // Its author: Wikisource's page of the Declaration names Elizabeth Cady Stanton, and the History (page 68) says the
+    // call and the declaration were written by four women, Lucretia Mott, Martha C. Wright, Elizabeth Cady Stanton and
+    // Mary Ann McClintock, in Mrs. McClintock's parlour; the Convention adopted it with some slight amendments. Stanton,
+    // its principal author, is the author here, and the term is reckoned by the last of the four to die (see rights).
+    author: { name: 'Elizabeth Cady Stanton', qid: 'Q465335', born: 1815, died: 1902 },
+    translator: null,
+    // The three who wrote it with her (the History, page 68), whose lives the term is reckoned by too.
+    editors: [
+      { name: 'Lucretia Mott', died: 1880, role: 'co-author' },
+      { name: 'Martha C. Wright', died: 1875, role: 'co-author' },
+      { name: 'Mary Ann McClintock', died: 1884, role: 'co-author' },
+    ],
+    // The work: Wikidata Q4156977, Declaration of Sentiments (read through the cast's client, 20 December 2026). Adopted
+    // and published in 1848 (the History, page 73: "The proceedings were extensively published").
+    work: { qid: 'Q4156977', written: 1848, published: 1848 },
+    era: [1848, 1848],
+    wikisource: {
+      work: 'History of Woman Suffrage/Volume 1/Chapter 4',
+      index: 'History of Woman Suffrage Volume 1.djvu',
+      pages: '82-85',
+      read: '2026-12-20',
+      licence: 'English Wikisource, History of Woman Suffrage, Volume 1, Chapter 4 (revision 10465336), from its scan of the edition of 1887 '
+        + '(Index:History of Woman Suffrage Volume 1.djvu, revision 16144788; pages 82 to 85, revisions 15570356, 15570326, 15570325 and '
+        + '15570332, marked there as validated, and read here against the scan). The Declaration and its resolutions are in the public domain; '
+        + 'Wikisource and its contributors, whose own additions are under CC BY-SA 4.0, are credited for the typing. The page’s layout and links '
+        + 'have been removed, and twelve slips of the typing set right by the printed page (the layout says which).',
+    },
+    published: 1848,
+    edition: 'History of Woman Suffrage, volume I, edited by Elizabeth Cady Stanton, Susan B. Anthony and Matilda Joslyn Gage (Charles Mann, Rochester, 1887), pages 70 to 73, as typed by English Wikisource',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'The Declaration and the resolutions were written by Lucretia Mott, Martha C. Wright, Elizabeth Cady Stanton and Mary Ann McClintock '
+        + '(History of Woman Suffrage, volume I, page 68) and adopted by the Convention at Seneca Falls on 19 and 20 July 1848, which published '
+        + 'its proceedings that year. Reckoned as a joint work by the last of the four to die, Stanton, who died in 1902 (Wikisource, '
+        + 'Author:Elizabeth Cady Stanton, 1815–1902, read 20 December 2026; Lucretia Mott died in 1880, Martha Coffin Wright in 1875 and Mary Ann '
+        + 'M’Clintock in 1884, as Wikidata gives them, read through the cast’s client, 20 December 2026), its term in Ireland and the United '
+        + 'Kingdom, 70 years after the death of the last author, ended on 31 December 1972; and every work published before 1931 is in the '
+        + 'public domain in the United States. The edition of 1887 adds nothing here that is its own: its editors died in 1902 (Stanton), 1906 '
+        + '(Susan B. Anthony) and 1898 (Matilda Joslyn Gage) (Wikisource, their Author pages, read 20 December 2026).',
+      checked: '2026-12-20',
+    },
+    // No position: the site's course does not name the Declaration of Sentiments or its makers (fe/learning, searched 20
+    // December 2026), and no source read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // Two chapters: the Declaration under its own heading, and the resolutions, which the History heads with none (they
+    // open "Whereas, The great precept of nature …"; the History says they were discussed by Lucretia Mott, Thomas and
+    // Mary Ann McClintock, Amy Post, Catharine A. F. Stebbins and others and adopted, and that the last, on the trades
+    // and the pulpit, was offered by Lucretia Mott at the last session).
+    layout: {
+      // Slips of Wikisource's typing set right by the printed page (the scan, pages 70 to 72, read 20 December 2026): two
+      // dashes and a paragraph break it lost in the Declaration and one it added, a dash and a capital, an opening quotation mark, and
+      // "arid" twice for "and"; two spaced dashes closed up as the page sets them.
+      fix: [
+        ['to which they were accustomed.\n\nBut when a long train', 'to which they were accustomed. But when a long train'],
+        ['degraded men both natives', 'degraded men—both natives'],
+        ['to which they are entitled. The history of mankind', 'to which they are entitled.\n\nThe history of mankind'],
+        ['civilly dead. He has taken', 'civilly dead.\n\nHe has taken'],
+        ['her master the law giving', 'her master—the law giving'],
+        ['happiness of women — the law', 'happiness of women—the law'],
+        ['religious degradation — in view', 'religious degradation—in view'],
+        ['We Shall employ', 'We shall employ'],
+        ['conceded to be, that man shall pursue', 'conceded to be, that "man shall pursue'],
+        ['the true arid substantial', 'the true and substantial'],
+        ["man's equal was intended", "man's equal—was intended"],
+        ['private arid in public', 'private and in public'],
+      ],
+      opens: /^DECLARATION OF SENTIMENTS\.$/,
+      end: /^The only resolution that was not unanimously adopted/,
+      drop: [/^The following resolutions were discussed by/, /^At the last session Lucretia Mott offered/],
+      sections: [
+        { heading: /^DECLARATION OF SENTIMENTS\.$/, n: 1, title: 'Declaration of Sentiments' },
+        { heading: /^Whereas, The great precept/, n: 2, title: 'Resolutions', keep: true },
+      ],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+    },
+    // Tagging decisions (read 20 December 2026). The ideas the Declaration names, by the Master Index's entries as the
+    // Declaration of Independence's entry takes them: "the laws of nature" and Blackstone's "law of Nature" natural law,
+    // "tyranny" and "despotism", "representation" (political representation), the "citizen" and "citizens of the United
+    // States" citizenship, "divorce"; "the elective franchise" women's suffrage, which the cast feeds (the lake has
+    // universal suffrage only, and the Declaration asks the vote for women); "this Convention" the Seneca Falls Convention;
+    // "Blackstone in his Commentaries" Sir William Blackstone, whom the lake knows by his full name.
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      'laws of nature': 'Q29524', 'law of Nature': 'Q29524', tyranny: 'Q22082330', despotism: 'Q179352', representation: 'Q2145286',
+      citizen: 'Q42138', citizens: 'Q42138', divorce: 'Q93190', 'elective franchise': 'Q205204', Convention: 'Q2736155', Blackstone: 'Q332449', Commentaries: 'Q2986212',
+    },
+  },
+  {
+    // The Treaty of Waitangi of 1840 in English: the one sheet of the treaty written in English, the Waikato-Manukau sheet
+    // (Archives New Zealand, ACGO 8341 IA9 8 / 9, sheet 3, as Commons gives its source, read 20 December 2026), as English
+    // Wikisource typed it from the photograph (one page, marked validated). The sheet carries the treaty's preamble, its
+    // three articles and Hobson's signature, the chiefs' acceptance dated at Waitangi on 6 February 1840, and the marks of
+    // the chiefs of Waikato and Manukau who signed it, with the two attestations of the missionaries who gathered them at
+    // Waikato Heads (11 April 1840) and of W. C. Symonds at Manukau (26 April 1840). Wikisource's notes say the other eight
+    // sheets, the Waitangi sheet among them, are in Māori. Decision: the shelf holds this text in English alone. The Māori
+    // text, Te Tiriti o Waitangi, is a text of its own, not a translation of this one (the Wikisource page points to it as
+    // the Waitangi sheet's text on the multilingual Wikisource), and the shelf has no way to set two original texts of one
+    // work side by side: its translated books (the Edict, the Xunzi, the Salt and Iron) hold an English rendering beside the
+    // original it renders, which Te Tiriti is not. The chiefs' marks are kept as the sheet writes them ("Ko te tohu o …",
+    // the mark of …), in Māori, being the sheet's own words.
+    slug: 'treaty-of-waitangi',
+    title: 'The Treaty of Waitangi (English text, 1840)',
+    // Its makers: Queen Victoria, by William Hobson, and the chiefs who signed it. Wikisource's header names Hobson, his
+    // secretary James Freeman and the British Resident James Busby as its writers.
+    author: { name: 'Her Majesty Queen Victoria and the Chiefs of New Zealand', qid: null, born: null, died: null, role: 'parties' },
+    translator: null,
+    // The work: Wikidata Q472802, Treaty of Waitangi (read through the cast's client, 20 December 2026: "1840 treaty between
+    // the British Crown and various Māori chiefs of New Zealand"). Written and signed in 1840. Published: the first printing
+    // of the English text a page read for this entry dates is of 1877, when, English Wikipedia's Treaty of Waitangi says
+    // (revision 1392209265, read 20 December 2026), the English rough draft was published with photolithographic facsimiles
+    // of the originals; the year is the publication the US term is reckoned from (any earlier printing would change nothing).
+    work: { qid: 'Q472802', written: 1840, published: 1877 },
+    era: [1840, 1840],
+    wikisource: {
+      work: 'Treaty of Waitangi',
+      index: 'Te Tiriti o Waitangi - The Treaty of Waitangi - Te Tiriti ki Waikato-Manukau - Waikato-Manukau sheet..jpg',
+      image: true,
+      pages: '1',
+      read: '2026-12-20',
+      licence: 'English Wikisource, Treaty of Waitangi (revision 14602217), typed from a photograph of the Waikato-Manukau sheet in Archives New '
+        + 'Zealand (Index:Te Tiriti o Waitangi - The Treaty of Waitangi - Te Tiriti ki Waikato-Manukau - Waikato-Manukau sheet..jpg, revision '
+        + '11672087; its one page, revision 12767847, marked there as validated). The treaty is in the public domain; Wikisource and its '
+        + 'contributors, whose own additions are under CC BY-SA 4.0, are credited for the typing. The page’s layout has been removed, and a '
+        + 'chief’s mark that the sheet strikes out is left out (the layout says which).',
+    },
+    published: 1877,
+    edition: 'the Waikato-Manukau sheet, signed at Waitangi, Waikato Heads and Manukau, February to April 1840 (Archives New Zealand), as typed by English Wikisource',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // No person's life need measure the term of a treaty between the Crown and the chiefs; the longest any reckoning
+      // could give it is set out. Its writers and the men whose words the sheet carries: William Hobson, 1792–1842; James
+      // Stuart Freeman, 1802–1855; James Busby, 1802–1871; W. C. Symonds, 1810–1841 (Wikidata Q559857, Q135105006,
+      // Q1186349, Q8007134, through the cast's client); Robert Maunsell, 1810–1894, and Benjamin Yate Ashwell, 1810–1883,
+      // who wrote the attestation at Waikato Heads (English Wikipedia, Robert Maunsell (missionary), revision 1368757028,
+      // and Benjamin Yate Ashwell, revision 1367543104); all read 20 December 2026. Wikisource's Author pages for Hobson,
+      // Freeman and Busby give no years.
+      official: [
+        { where: 'United Kingdom', ended: 1964, read: '2026-12-20', url: 'https://www.legislation.gov.uk/ukpga/1988/48/section/12',
+          rule: 'were its words reckoned as a joint work by the life of the last of its writers to die, Robert Maunsell, who died in 1894, the '
+            + 'Copyright, Designs and Patents Act 1988, s.12(2) and (8)(a)(i), ends copyright 70 years from the end of the year in which the last '
+            + 'of the authors dies, so at the end of 1964; as a work of unknown authorship (s.12(3)), 70 years from the end of the year in which '
+            + 'it was made available, so at the end of 1947 at the latest' },
+        { where: 'Ireland', ended: 1964, read: '2026-12-20', url: 'https://www.irishstatutebook.ie/eli/2000/act/28/section/32/enacted/en/html',
+          rule: 'reckoned as a joint work by Maunsell’s life, 70 years after the death of the last of the authors to die (Copyright and Related '
+            + 'Rights Act 2000, s.24(1) and s.32(4)(a)), so to the end of 1964; as an anonymous work, 70 years after it was first lawfully made '
+            + 'available (s.24(2)), so to the end of 1947 at the latest' },
+      ],
+      basis: 'The treaty is an act of the Crown and the chiefs of New Zealand, signed at Waitangi on 6 February 1840 and on this sheet by the '
+        + 'chiefs of Waikato and Manukau in April 1840. No life need measure its term, and the longest any reckoning gives it is long past: '
+        + 'reckoned as a joint work of its writers and of the two missionaries whose attestation it carries, the last of whom, Robert Maunsell, '
+        + 'died in 1894 (English Wikipedia, Robert Maunsell (missionary), read 20 December 2026), the term in the United Kingdom (Copyright, '
+        + 'Designs and Patents Act 1988, s.12(2) and (8)) and in Ireland (Copyright and Related Rights Act 2000, s.24(1) and s.32(4)), 70 '
+        + 'years after the death of the last author, ended at the end of 1964; and it was published in 1877 at the latest (English Wikipedia, '
+        + 'Treaty of Waitangi, read 20 December 2026), and every work published before 1931 is in the public domain in the United States.',
+      checked: '2026-12-20',
+    },
+    // No position: the site's course does not name the treaty (fe/learning, searched 20 December 2026), and no source
+    // read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    layout: {
+      // The brace the clerk drew from Wiremu Ngawaro's mark to "(Ngatetiati)", which the page types as "}", is a line, not a word.
+      fix: [['Wiremu Ngawaro }(Ngatetiati)', 'Wiremu Ngawaro (Ngatetiati)']],
+      opens: /^Her Majesty Victoria Queen/,
+      sections: [{ heading: /^Her Majesty Victoria Queen/, n: 1, title: 'The Treaty of Waitangi (Waikato-Manukau sheet)', keep: true }],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+    },
+    // Tagging decisions (read 20 December 2026). "New Zealand" is the islands, which the lake's New Zealand is (it is untagged
+    // as a later state elsewhere): the treaty is the act by which the Crown claims them. "Victoria" is the Queen, but not in "at
+    // Victoria in Waitangi", the place of the chiefs' Congress. "the United Kingdom of Great Britain and Ireland" is the
+    // polity of 1801 to 1922, and "the Queen of England" is Victoria, not the kingdom of before 1707; "Her Majesty's
+    // Royal Navy" the Royal Navy. The chiefs' marks: Ngāti Maniapoto and Ngāti
+    // Mahuta, the iwi two marks name (the cast feeds them); the other iwi and chiefs have no Wikidata item found by their
+    // names as the sheet writes them, and stay plain. The signatures of Hobson, Maunsell, Ashwell and Symonds, as the cast
+    // feeds them. Decided 22 December 2026: Hobson's title, "Lieutenant Governor", under his name, is an office and stays
+    // plain, as the Constitution's entry leaves William Jackson's "Secretary"; and "Waraki", whose mark the sheet sets among those
+    // of "Ngatimaniapoto Kawia", is a chief with no Wikidata item found by the name as the sheet writes it (searched through the cast's client, 22 December 2026), plain as the
+    // others are.
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      ...untag('Lieutenant Governor', 'Waraki'),
+      'New Zealand': 'Q664', Victoria: 'Q9439', ...at('Victoria', null, 'c01-p09'), 'Queen of England': 'Q9439', 'United Kingdom of Great Britain and Ireland': 'Q174193', 'Royal Navy': 'Q172771',
+      Ngatimaniapoto: 'Q1984412', Ngatimahuta: 'Q7023235', 'R Maunsell': 'Q75990489', 'B. Ashwell': 'Q66025714', 'William C Symonds': 'Q8007134',
+    },
+  },
+  {
+    // The Treaty of Nanking of 29 August 1842 between Great Britain and China, in English, as Queen Victoria's instrument
+    // of ratification of 28 December 1842 encloses it: the copy the Qing court received, now in Taipei (Commons gives the
+    // scan's source as the National Palace Museum's catalogue and its holder as the Ministry of Foreign Affairs of the
+    // Republic of China, read 20 December 2026), as English Wikisource typed its English pages (pages 2 to 24 and 41 to
+    // 42, marked validated). Decision: the book is the Wikisource work as it stands, the Queen's ratification opening and
+    // closing round the treaty, since the copy is one instrument. Decision: English alone. The Chinese text (the scan's
+    // pages 25 to 40, which the Chinese Wikisource holds) is a text of equal standing, not a translation of the English,
+    // and the shelf has no way to set two original texts side by side (see the Treaty of Waitangi above). The four terms
+    // of address that Article 11 gives in Chinese characters are kept: they are the treaty's own words.
+    slug: 'treaty-of-nanking',
+    title: 'The Treaty of Nanking (29 August 1842)',
+    // Its makers: Queen Victoria and the Daoguang Emperor, by their plenipotentiaries: Sir Henry Pottinger for the Queen;
+    // Keying (Qiying), Elepoo (Yilibu) and Niu Jian for the Emperor (English Wikipedia, Treaty of Nanking, revision
+    // 1391810650, read 20 December 2026, names the three).
+    author: { name: 'Her Majesty the Queen of the United Kingdom and His Majesty the Emperor of China', qid: null, born: null, died: null, role: 'parties' },
+    translator: null,
+    // The work: Wikidata Q238262, Treaty of Nanjing (read through the cast's client, 20 December 2026), which gives its
+    // date and its publication as 29 August 1842; the Queen ratified it on 28 December 1842 (the instrument's own words).
+    work: { qid: 'Q238262', written: 1842, published: 1842 },
+    era: [1842, 1842],
+    wikisource: {
+      work: 'Treaty of Nanking',
+      index: 'Treaty of Perpetual Peace and Friendship between China and Great Britain (Treaty of Nanking).pdf',
+      pages: '2-24,41-42',
+      read: '2026-12-20',
+      licence: 'English Wikisource, Treaty of Nanking (revision 15172278), typed from a scan of the ratified copy held in Taipei (Index:Treaty of '
+        + 'Perpetual Peace and Friendship between China and Great Britain (Treaty of Nanking).pdf, revision 14937174; pages 2 to 24 and 41 to 42, '
+        + 'marked there as validated). The treaty is in the public domain; Wikisource and its contributors, whose own additions are under CC '
+        + 'BY-SA 4.0, are credited for the typing. The page’s layout and links have been removed; the three Chinese plenipotentiaries’ '
+        + 'signatures, which the page shows as a picture of their hands, are not set.',
+    },
+    published: 1842,
+    edition: 'the treaty in English with Queen Victoria’s instrument of ratification of 28 December 1842, the copy held in Taipei, as typed by English Wikisource',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // No person's life need measure the term of a treaty between two states; the longest any reckoning could give it is
+      // set out. Its signers and the Queen who ratified it: Henry Pottinger, 1789–1856; Keying, 1787–1858; Yilibu,
+      // 1772–1843; Niu Jian, 1785–1858; Victoria, 1819–1901 (Wikidata Q1607189, Q697733, Q5964278, Q15955323 and Q9439,
+      // through the cast's client, read 20 December 2026).
+      official: [
+        { where: 'United Kingdom', ended: 1971, read: '2026-12-20', url: 'https://www.legislation.gov.uk/ukpga/1988/48/section/12',
+          rule: 'were its words reckoned as a joint work by the life of the last of its signers to die, Queen Victoria, who signed the '
+            + 'ratification and died in 1901, the Copyright, Designs and Patents Act 1988, s.12(2) and (8)(a)(i), ends copyright 70 years from '
+            + 'the end of the year in which the last of the authors dies, so at the end of 1971; as a work of unknown authorship (s.12(3)), 70 '
+            + 'years from the end of the year in which it was made available, so at the end of 1912' },
+        { where: 'Ireland', ended: 1971, read: '2026-12-20', url: 'https://www.irishstatutebook.ie/eli/2000/act/28/section/32/enacted/en/html',
+          rule: 'reckoned as a joint work by Queen Victoria’s life, 70 years after the death of the last of the authors to die (Copyright and '
+            + 'Related Rights Act 2000, s.24(1) and s.32(4)(a)), so to the end of 1971; as an anonymous work, 70 years after it was first lawfully '
+            + 'made available (s.24(2)), so to the end of 1912' },
+      ],
+      basis: 'The treaty is an act of Great Britain and China, signed at Nanking on 29 August 1842 by their plenipotentiaries and ratified by the '
+        + 'Queen on 28 December 1842. No life need measure its term, and the longest any reckoning gives it is long past: reckoned as a joint work '
+        + 'of its signers and of the Queen, the last of whom to die, Victoria, died in 1901 (Wikidata Q9439, through the cast’s client, read 20 '
+        + 'December 2026), the term in the United Kingdom (Copyright, Designs and Patents Act 1988, s.12(2) and (8)) and in Ireland (Copyright and '
+        + 'Related Rights Act 2000, s.24(1) and s.32(4)), 70 years after the death of the last author, ended at the end of 1971; and every work '
+        + 'published before 1931 is in the public domain in the United States (Wikidata gives its publication as 29 August 1842).',
+      checked: '2026-12-20',
+    },
+    // No position: the site's course does not name the treaty (fe/learning, searched 20 December 2026), and no source
+    // read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    layout: {
+      // The treaty's heading, "Treaty.", heads the scan's page 3, which the reader joins to the ratification's last sentence
+      // on page 2: set apart, as the page sets it.
+      // and the word the clerk wrote above the line in Article 5, "due" ({{inserted}}), is its own word, not joined to "Debts".
+      fix: [['annexed in Original: Treaty.', 'annexed in Original:\n\nTreaty.'], ['on account of Debtsdue to', 'on account of Debts due to']],
+      opens: /^Victoria, by the Grace of God/,
+      sections: [{ heading: /^Victoria, by the Grace of God/, n: 1, title: 'The Treaty of Nanking, with the Queen’s ratification', keep: true }],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+    },
+    // Tagging decisions (read 20 December 2026). The Emperor of China is the Daoguang Emperor, as "His Majesty the Emperor
+    // of China", "His Imperial Majesty" and the reign "Taou-Kwang" name him (the cast feeds him); the Queen is Victoria, as
+    // "Her Majesty the Queen of the United Kingdom of Great Britain and Ireland", "Her Britannic Majesty" and "VICTORIA R."
+    // name her. China is the Qing empire, the treaty's other party, and "the (Chinese) Empire" with it; England, from which
+    // China is far, the country. The places by the
+    // treaty's spellings, as Wikisource's page links them (the cast feeds them): Canton, Amoy, Foochowfoo, Ningpo, Shanghai,
+    // Nanking, Chusan, Koolangsoo, Chinhae, the Grand Canal; Hong-Kong is the lake's Hong Kong. "the East India Company" in
+    // whose service Pottinger was; the opium of Article 4; the Hong merchants (Cohong) have no item the cast took. "His
+    // Majesty the Emperor of China" is named whole; the capitalised words the reader leaves standing beside the terms
+    // ("High Commissioners", "General of the Garrison", "Our Good Brother", the "Islands" of Koolangsoo and Chusan, Her
+    // Britannic Majesty's "Ship", the 22nd "Year" of Taou-Kwang) name nothing and stay plain.
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      ...untag('His Majesty', 'High Commissioners', 'General of the Garrison', 'Our Good Brother', 'Islands', 'Ship', 'Year'),
+      'His Majesty the Emperor of China': 'Q334351',
+      'Emperor of China': 'Q334351', 'His Imperial Majesty': 'Q334351', 'His Imperial Majesty the Emperor': 'Q334351', 'Taou-Kwang': 'Q334351', 'Her Britannic Majesty': 'Q9439', 'VICTORIA R': 'Q9439',
+      'Queen of the United Kingdom of Great Britain and Ireland': 'Q9439', 'Queen of Great Britain': 'Q9439', China: 'Q8733', 'Chinese Empire': 'Q8733', 'Empire of China': 'Q8733', England: 'Q21',
+      'Hong-Kong': 'Q8646', 'East India Company': 'Q83164', Keying: 'Q697733', Elepoo: 'Q5964278', Foochowfoo: 'Q68481', Koolangsoo: 'Q1025339',
+      'Grand Canal': 'Q31347', Chinhae: 'Q197712', Cornwallis: 'Q5631982', 'HENRY POTTINGER': 'Q1607189',
+    },
+  },
+
   /* ---------- Augmented Papers (content order step 8c, 18 December 2026) ----------
      Recent papers carried under the open licence their publishers state, not books out of copyright: each is on the
      Papers shelf (marks.js SHELVES, the owner's three modules of 17 November 2026), its text the published version from
@@ -12071,6 +12874,10 @@ const DEATH_SOURCES = {
   'Florence Kelley Wischnewetzky': 'Wikisource, Author:Florence Molthrop Kelley, gives 1859–1932, read 20 December 2026',
   'Émile Zola': 'Wikisource, Author:Émile Édouard Charles Antoine Zola (revision 15419108), gives 1840–1902, read 20 December 2026',
   'Rosa Luxemburg': 'Wikisource, Author:Rosa Luxemburg (revision 13485613), gives 1871–1919, read 20 December 2026',
+  'Elizabeth Cady Stanton': 'Wikisource, Author:Elizabeth Cady Stanton, gives 1815–1902, read 20 December 2026',
+  'Lucretia Mott': 'Wikidata Q267107, Lucretia Mott, gives her death on 11 November 1880, through the cast’s client, read 20 December 2026',
+  'Martha C. Wright': 'Wikidata Q3850000, Martha Coffin Wright, gives her death in 1875, through the cast’s client, read 20 December 2026',
+  'Mary Ann McClintock': 'Wikidata Q28405196, Mary Ann M’Clintock, gives her death on 21 May 1884, through the cast’s client, read 20 December 2026',
 };
 // What is missing for an "unconfirmed" book, beyond the bare fact that a death year was not found.
 const EU_MISSING = {

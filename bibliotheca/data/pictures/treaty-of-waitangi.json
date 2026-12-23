@@ -1,0 +1,39 @@
+{
+ "slug": "treaty-of-waitangi",
+ "built": "2026-12-20",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "treaty-of-waitangi-waikato-manukau-sheet",
+   "place": "front",
+   "file": "File:Te Tiriti o Waitangi - The Treaty of Waitangi - Te Tiriti ki Waikato-Manukau - Waikato-Manukau sheet..jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Te_Tiriti_o_Waitangi_-_The_Treaty_of_Waitangi_-_Te_Tiriti_ki_Waikato-Manukau_-_Waikato-Manukau_sheet..jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Te_Tiriti_o_Waitangi_-_The_Treaty_of_Waitangi_-_Te_Tiriti_ki_Waikato-Manukau_-_Waikato-Manukau_sheet..jpg/500px-Te_Tiriti_o_Waitangi_-_The_Treaty_of_Waitangi_-_Te_Tiriti_ki_Waikato-Manukau_-_Waikato-Manukau_sheet..jpg",
+   "width": 500,
+   "height": 603,
+   "title": "Te Tiriti o Waitangi - The Treaty of Waitangi - Te Tiriti ki Waikato-Manukau - Waikato-Manukau sheet.",
+   "author": "Archives New Zealand.",
+   "date": "1840",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "basis": "cc",
+   "bytes": 78438,
+   "read": "2026-12-20",
+   "alt": "The Waikato-Manukau sheet itself (Archives New Zealand): the treaty in a clerk’s hand across the top half, the three articles under their underlined headings and William Hobson’s signature at the right, and below, in columns, the chiefs’ names with their marks, the missionaries’ note and W. C. Symonds’s “signed before me April 26th 1840”",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     20,
+     1.06
+    ],
+    "to": [
+     50,
+     75,
+     1.16
+    ],
+    "seconds": 26
+   }
+  }
+ ]
+}

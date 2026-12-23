@@ -1,0 +1,46 @@
+{
+ "slug": "declaration-of-independence",
+ "built": "2026-12-20",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "declaration-trumbull-1819",
+   "place": "front",
+   "file": "File:Declaration of Independence (1819), by John Trumbull.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Declaration_of_Independence_(1819),_by_John_Trumbull.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg/500px-Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg",
+   "width": 500,
+   "height": 328,
+   "title": "Declaration of Independence",
+   "author": "John Trumbull",
+   "date": "1819",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "John Trumbull",
+     "year": 1843,
+     "source": "https://www.wikidata.org/wiki/Q369263"
+    }
+   ],
+   "bytes": 49927,
+   "read": "2026-12-20",
+   "alt": "John Trumbull’s painting of 1819: the five men of the committee that drafted the Declaration present it to the Congress, at a table with one man seated behind it on the right, the delegates seated and standing round the room and captured colours hung on the wall behind",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     40,
+     50,
+     1.04
+    ],
+    "to": [
+     60,
+     50,
+     1.14
+    ],
+    "seconds": 24
+   }
+  }
+ ]
+}

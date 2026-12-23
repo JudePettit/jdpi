@@ -26,7 +26,11 @@
 //          own introduction;
 //   wikisource  the page's text without its header, its licence and quality templates and its categories; a line
 //          indented with ":" (a quotation) a paragraph like the others; a table ({| … |}) its rows as lines, as a FRUS
-//          table's are (layout.tables 'rows'); templates as wikisource.mjs reads them.
+//          table's are (layout.tables 'rows'); templates as wikisource.mjs reads them. Since 20 December 2026 (the
+//          Anglo-Irish Treaty, from the Act of 1922 that schedules it): {{PD-IrishGov}}, a licence, goes; a run of
+//          lines that are each a {{rh|left|centre|right}}, the two delegations' signatures set side by side, is a table
+//          of those rows; an {{rh|…}} within a line is its words, three spaces between two; and a brace drawn as a
+//          bold sign ('''}''', the one that joins Haulbowline and Rathmullen in the treaty's annex) stays a brace.
 // A page whose shape is not the one expected stops the build.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { plain } from './wikisource.mjs';
@@ -122,19 +126,27 @@ export function wikisourcePageText(wikitext) {
       s = s.slice(0, i) + s.slice(j + 1);
     }
   };
-  for (const t of ['header', 'TextQuality', 'no scan', 'PD/US', 'PD-old', 'PD-US', 'DEFAULTSORT']) drop(t);
+  for (const t of ['header', 'TextQuality', 'no scan', 'PD/US', 'PD-old', 'PD-US', 'PD-IrishGov', 'DEFAULTSORT']) drop(t);
   // a table: its rows ("|-") of cells ("|…"), held aside until the paragraphs are made
   const kept = [];
-  s = s.replace(/^:*\{\|[^\n]*\n([\s\S]*?)\n\|\}[^\n]*$/gm, (m, body) => {
-    const rows = [];
-    for (const l of body.split('\n')) { if (/^\|-/.test(l)) rows.push([]); else if (/^\|/.test(l)) (rows.at(-1) || rows[rows.push([]) - 1]).push(decode(plain(l.slice(1))).trim()); }
+  const keep = rows => {
     const width = rows.reduce((w, r) => r.map((c, i) => Math.max(w[i] || 0, c.length)), []);
     kept.push(rows.filter(r => r.length).map(r => r.map((c, i) => (i < r.length - 1 ? c.padEnd(width[i]) : c)).join('   ').trimEnd()).join('\n'));
     return `\n\n\u0003${kept.length - 1}\u0003\n\n`;
+  };
+  s = s.replace(/^:*\{\|[^\n]*\n([\s\S]*?)\n\|\}[^\n]*$/gm, (m, body) => {
+    const rows = [];
+    for (const l of body.split('\n')) { if (/^\|-/.test(l)) rows.push([]); else if (/^\|/.test(l)) (rows.at(-1) || rows[rows.push([]) - 1]).push(decode(plain(l.slice(1))).trim()); }
+    return keep(rows);
   });
+  // a run of lines each an {{rh|…}} (see the header): a table of their rows, the empty places left out
+  s = s.replace(/(?:^\{\{rh\|[^{}\n]*\}\}[ \t]*\n(?:[ \t]*\n)*)+/gm, run => keep(run.split('\n').filter(l => l.trim())
+    .map(l => l.trim().slice(5, -2).split('|').map(c => decode(plain(c)).trim()).filter(Boolean))));
+  // an {{rh|…}} within a line: its words; a brace drawn as a bold sign stays a brace (held from the templates' reading)
+  s = s.replace(/'''\}'''/g, '\u0008').replace(/\{\{rh\|([^{}\n]*)\}\}/g, (m, inner) => inner.split('|').map(c => c.trim()).filter(Boolean).join('   '));
   s = s.replace(/\[\[(?:Category|[a-z]{2}):[^\]]*\]\]/g, '').replace(/<\/?dl>/g, '\n\n').replace(/^:+\s*/gm, '\n\n');
   // (the page writes some characters as HTML entities, "&quot;": they are read before the templates are)
-  const text = paragraphs(decode(plain(decode(s)))).map(p => p.replace(/^\u0003(\d+)\u0003$/, (m, k) => kept[+k])).join('\n\n');
+  const text = paragraphs(decode(plain(decode(s)))).map(p => p.replace(/^\u0003(\d+)\u0003$/, (m, k) => kept[+k]).replace(/\u0008/g, '}')).join('\n\n');
   if (!text) throw new Error('Wikisource: the page has no text');
   return { text: `${text}\n`, left: [] };
 }

@@ -1,0 +1,46 @@
+{
+ "slug": "anglo-irish-treaty",
+ "built": "2026-12-20",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "anglo-irish-treaty-lavery-lords",
+   "place": "front",
+   "file": "File:The Ratification of the Irish Treaty in the English House of Lords, 1921 P5690.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Ratification_of_the_Irish_Treaty_in_the_English_House_of_Lords,_1921_P5690.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/The_Ratification_of_the_Irish_Treaty_in_the_English_House_of_Lords%2C_1921_P5690.jpg/500px-The_Ratification_of_the_Irish_Treaty_in_the_English_House_of_Lords%2C_1921_P5690.jpg",
+   "width": 500,
+   "height": 699,
+   "title": "The Ratification of the Irish Treaty in the English House of Lords, 1921",
+   "author": "John Lavery",
+   "date": "1921",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "John Lavery",
+     "year": 1941,
+     "source": "https://www.wikidata.org/wiki/Q609328"
+    }
+   ],
+   "bytes": 134763,
+   "read": "2026-12-20",
+   "alt": "John Lavery’s oil sketch of 1921, The Ratification of the Irish Treaty in the English House of Lords: the dark chamber seen from its end, lit by two hanging candelabra, the throne and its canopy glowing gold at the far wall, the peers in rows of benches on both sides and in the galleries, and red-robed figures at the table in the middle",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.06
+    ],
+    "to": [
+     50,
+     70,
+     1.16
+    ],
+    "seconds": 24
+   }
+  }
+ ]
+}

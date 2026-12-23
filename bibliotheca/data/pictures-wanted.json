@@ -918,6 +918,68 @@
           "died": [{ "name": "Rosa Luxemburg", "year": 1919, "source": "https://www.wikidata.org/wiki/Q7231" }],
           "motion": { "kind": "pan", "from": [50, 15, 1.04], "to": [50, 45, 1.12], "seconds": 26 } }
       ]
+    },
+    "declaration-of-independence": {
+      "pictures": [
+        { "id": "declaration-trumbull-1819", "place": "front", "file": "File:Declaration of Independence (1819), by John Trumbull.jpg", "basis": "pd-art",
+          "alt": "John Trumbull’s painting of 1819: the five men of the committee that drafted the Declaration present it to the Congress, at a table with one man seated behind it on the right, the delegates seated and standing round the room and captured colours hung on the wall behind",
+          "died": [{ "name": "John Trumbull", "year": 1843, "source": "https://www.wikidata.org/wiki/Q369263" }],
+          "motion": { "kind": "pan", "from": [40, 50, 1.04], "to": [60, 50, 1.14], "seconds": 24 } }
+      ]
+    },
+    "constitution-of-the-united-states": {
+      "pictures": [
+        { "id": "constitution-christy-1940", "place": "front", "file": "File:Scene at the Signing of the Constitution of the United States.jpg", "basis": "pd-art",
+          "alt": "Howard Chandler Christy’s painting of 1940 of the Convention: George Washington stands on a dais at the right beside the desk, under the flags, and the delegates sit and stand round the room below a chandelier, one at the left with his arm raised",
+          "died": [{ "name": "Howard Chandler Christy", "year": 1952, "source": "https://www.wikidata.org/wiki/Q3141534" }],
+          "motion": { "kind": "pan", "from": [35, 50, 1.04], "to": [70, 50, 1.14], "seconds": 24 } }
+      ]
+    },
+    "proclamation-of-the-irish-republic": {
+      "pictures": [
+        { "id": "proclamation-kilmainham", "place": "front", "file": "File:Irish Declaration of Independence - Déclaration d'indépendance de l'Irlande.jpg", "basis": "cc",
+          "alt": "A printed copy of the proclamation, framed and kept at Kilmainham Gaol: “Poblacht na h Eireann” and “The Provisional Government of the Irish Republic to the People of Ireland” in large type across the top, the six paragraphs below, and the seven names of the signers at the foot",
+          "motion": { "kind": "pan", "from": [50, 25, 1.06], "to": [50, 75, 1.16], "seconds": 24 } }
+      ]
+    },
+    "anglo-irish-treaty": {
+      "pictures": [
+        { "id": "anglo-irish-treaty-lavery-lords", "place": "front", "file": "File:The Ratification of the Irish Treaty in the English House of Lords, 1921 P5690.jpg", "basis": "pd-art",
+          "alt": "John Lavery’s oil sketch of 1921, The Ratification of the Irish Treaty in the English House of Lords: the dark chamber seen from its end, lit by two hanging candelabra, the throne and its canopy glowing gold at the far wall, the peers in rows of benches on both sides and in the galleries, and red-robed figures at the table in the middle",
+          "died": [{ "name": "John Lavery", "year": 1941, "source": "https://www.wikidata.org/wiki/Q609328" }],
+          "motion": { "kind": "pan", "from": [50, 30, 1.06], "to": [50, 70, 1.16], "seconds": 24 } }
+      ]
+    },
+    "treaty-of-paris-1783": {
+      "pictures": [
+        { "id": "treaty-of-paris-west", "place": "front", "file": "File:Treaty of Paris by Benjamin West 1783.jpg", "basis": "pd-art",
+          "alt": "Benjamin West’s unfinished oil sketch of 1783–84 of the American commissioners of the peace: from the left John Jay standing, John Adams seated, Benjamin Franklin seated, Henry Laurens standing behind and William Temple Franklin, the secretary, seated at a table spread with papers; the right of the canvas is bare, where the British commissioners, who would not sit, were to be",
+          "died": [{ "name": "Benjamin West", "year": 1820, "source": "https://www.wikidata.org/wiki/Q313498" }],
+          "motion": { "kind": "pan", "from": [30, 50, 1.06], "to": [55, 45, 1.16], "seconds": 24 } }
+      ]
+    },
+    "declaration-of-sentiments": {
+      "pictures": [
+        { "id": "declaration-of-sentiments-klumpke-stanton", "place": "front", "file": "File:Anna Elizabeth Klumpke - Elizabeth Cady Stanton - NPG.71.30 - National Portrait Gallery.jpg", "basis": "pd-art",
+          "alt": "Anna Elizabeth Klumpke’s portrait of Elizabeth Cady Stanton, painted in 1889 (National Portrait Gallery): an old woman with white curled hair, in black with a dark fur collar, seated in a green chair with spectacles in her hand, a pile of books on the table beside her",
+          "died": [{ "name": "Anna Elizabeth Klumpke", "year": 1942, "source": "https://www.wikidata.org/wiki/Q434365" }],
+          "motion": { "kind": "pan", "from": [50, 30, 1.06], "to": [50, 60, 1.16], "seconds": 24 } }
+      ]
+    },
+    "treaty-of-waitangi": {
+      "pictures": [
+        { "id": "treaty-of-waitangi-waikato-manukau-sheet", "place": "front", "file": "File:Te Tiriti o Waitangi - The Treaty of Waitangi - Te Tiriti ki Waikato-Manukau - Waikato-Manukau sheet..jpg", "basis": "cc",
+          "alt": "The Waikato-Manukau sheet itself (Archives New Zealand): the treaty in a clerk’s hand across the top half, the three articles under their underlined headings and William Hobson’s signature at the right, and below, in columns, the chiefs’ names with their marks, the missionaries’ note and W. C. Symonds’s “signed before me April 26th 1840”",
+          "motion": { "kind": "pan", "from": [50, 20, 1.06], "to": [50, 75, 1.16], "seconds": 26 } }
+      ]
+    },
+    "treaty-of-nanking": {
+      "pictures": [
+        { "id": "treaty-of-nanking-cornwallis-watson", "place": "front", "file": "File:HMS Cornwallis and Squadron in Nanking.jpg", "basis": "pd-art",
+          "alt": "Rundle Burges Watson’s oil painting of the 1840s, HMS Cornwallis and the British squadron under the walls of Nanking, saluting the peace treaty: the three-masted flagship dressed with flags in the river at the centre, smoke from her guns, more warships behind her on the right, the long city wall and low houses on the left bank with hills beyond, and small boats on the water",
+          "died": [{ "name": "Rundle Burges Watson", "year": 1860, "source": "https://www.wikidata.org/wiki/Q18527735" }],
+          "motion": { "kind": "pan", "from": [35, 50, 1.04], "to": [60, 45, 1.14], "seconds": 24 } }
+      ]
     }
   },
   "refused": [
@@ -978,6 +1040,8 @@
     {"book": "passing-of-the-great-race", "for": "the front", "file": "File:Title Page of the The Passing of the Great Race.jpg", "read": "2026-12-18", "why": "the file page gives no author (\"not stated\") and dates the title page 1916, after 1900"},
     {"book": "passing-of-the-great-race", "for": "the appendix (the maps)", "file": "File:Passing of the Great Race - Map 1.jpg", "read": "2026-12-18", "why": "the file page gives no author and no date (so too Maps 2 to 4, which the English Wikipedia article shows with it)"},
     {"book": "rising-tide-of-color", "for": "the front", "file": "File:Dust jacket, first edition of The Rising Tide of Color Against White World-Supremacy.jpg", "read": "2026-12-18", "why": "the author is \"Uncredited, likely employee(s) of Charles Scribner's Sons\", unnamed, and the work is of 1920, after 1900"},
-    {"book": "rising-tide-of-color", "for": "the front", "file": "File:Stoddard race map 1920.jpg", "read": "2026-12-18", "why": "the book's own map of its racial categories (\"Distribution of the primary races\"): BI-32 links those categories to nothing, and the builder did not make the map the book's face; the owner may choose otherwise"}
+    {"book": "rising-tide-of-color", "for": "the front", "file": "File:Stoddard race map 1920.jpg", "read": "2026-12-18", "why": "the book's own map of its racial categories (\"Distribution of the primary races\"): BI-32 links those categories to nothing, and the builder did not make the map the book's face; the owner may choose otherwise"},
+    {"book": "treaty-of-nanking", "for": "the front", "file": "File:Treaty of Perpetual Peace and Friendship between China and Great Britain (Treaty of Nanking).pdf", "read": "2026-12-20", "why": "the only scan of the treaty on Commons, the copy held in Taipei, has the emblem of the Ministry of Foreign Affairs of the Republic of China printed faintly across every page (leaves 3 and 24 seen at 500 px): a modern mark over the treaty, so not a faithful reproduction of it alone"},
+    {"book": "treaty-of-nanking", "for": "the front", "file": "File:The Signing of the Treaty of Nanking.jpg", "read": "2026-12-23", "why": "the engraving after Captain John Platt of the Bengal Volunteers (published 20 April 1846, Anne S. K. Brown Military Collection): its file page names the painter and gives him no death year, so pd-art cannot be shown (the same picture as reproduced in Arnold Wright's Twentieth Century Impressions of 1908, File:Tcitp d063 signing and sealing of the treaty of nanking.jpg, is Platt's too); Rundle Burges Watson's painting of the squadron saluting the treaty is taken instead"}
   ]
 }

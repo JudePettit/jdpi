@@ -187,6 +187,10 @@ export const bookText = (entry, raw) => (entry.scan || entry.wikisource || entry
                last chapter and belongs to no part (Böhm-Bawerk's Conclusion, n = 800, after Book VII); with keep: true
                the line that opens it is the text's own, not a heading, and stays its first paragraph (an address's
                salutation, where the address is the one chapter)
+     then      { heading, numbering, base, titles, count }: a second run of numbered chapters after the first's (step 8,
+               20 December 2026: the Bill of Rights' "Article the first" to "Article the twelfth" after the
+               Constitution's Articles I to VII), numbered base + its own number (numbering 'ordinal': first to
+               twentieth), its heading the line itself and its title titles[number] or that line; checked to run from 1
      front     { title, pieces: [{ heading, title }] }: the pieces before chapter 1 of a book numbered once through, which
                share chapter 0 (`title`), each opening with its title as a paragraph of its own; text before the first
                of them (an epigraph) opens chapter 0 too
@@ -247,6 +251,11 @@ const numeral = (s, numbering = 'roman') => {
   if (!n) throw new Error(`"${s}" is not a number in words from one to twenty`);
   return n;
 };
+// numbering 'ordinal': a heading that numbers by an ordinal in words ("Article the third", the Bill of Rights), first to
+// twentieth (layout `then`).
+const ORDINALS = ['first', 'second', 'third', 'fourth', 'fifth', 'sixth', 'seventh', 'eighth', 'ninth', 'tenth', 'eleventh', 'twelfth',
+  'thirteenth', 'fourteenth', 'fifteenth', 'sixteenth', 'seventeenth', 'eighteenth', 'nineteenth', 'twentieth'];
+const ordinal = s => { const n = ORDINALS.indexOf(String(s).toLowerCase()) + 1; if (!n) throw new Error(`"${s}" is not an ordinal in words from first to twentieth`); return n; };
 const ROMAN = /^(?=[MDCLXVI])M*(C[MD]|D?C{0,3})(X[CL]|L?X{0,3})(I[XV]|V?I{0,3})$/;
 
 // caseCounts (how often each word stands capitalised and in lower case in mid-sentence) lives in text.mjs, since the
@@ -494,6 +503,15 @@ export function splitWork(text, layout, stats = { notes: 0, unmarked: [] }) {
       numbered = true;
       continue;
     }
+    // A second run of numbered chapters after the first's (layout `then`: the Bill of Rights' "Article the first" to
+    // "Article the twelfth" after the Constitution's Articles I to VII): n = base + its number, its heading the line itself.
+    const tm = layout.then && numbered && line.match(layout.then.heading);
+    if (tm) {
+      const T = layout.then, num = T.numbering === 'ordinal' ? ordinal(tm[1]) : numeral(tm[1], T.numbering), heading = normalise(whole);
+      listing = false;
+      open({ n: T.base + num, then: num, heading, title: T.titles?.[num] ?? heading });
+      continue;
+    }
     // A piece kept as a chapter of its own (before the chapters, or with `part` after a part's last: an appendix to a
     // book), or one of the pieces sharing chapter 0.
     const s = (layout.sections || []).find(x => (x.part ? part : x.after ? numbered : !numbered) && x.heading.test(line));
@@ -655,6 +673,9 @@ export function splitWork(text, layout, stats = { notes: 0, unmarked: [] }) {
     nums.forEach((c, i) => { if (c.num !== first + i) throw new Error(`chapter numbers run ${nums.map(x => x.num).join(', ')}: ${first + i} is missing or doubled`); });
   }
   if (C.count != null && nums.length !== C.count) throw new Error(`${nums.length} numbered chapters found, the layout expects ${C.count}`);
+  const thens = chapters.filter(c => c.then != null);
+  thens.forEach((c, i) => { if (c.then !== i + 1) throw new Error(`the second run's chapters run ${thens.map(x => x.then).join(', ')}: ${i + 1} is missing or doubled`); });
+  if (layout.then?.count != null && thens.length !== layout.then.count) throw new Error(`${thens.length} chapters of the second run found, the layout expects ${layout.then.count}`);
   if (P?.count != null) { const parts = new Set(nums.map(c => c.part?.n)); if (parts.size !== P.count) throw new Error(`${parts.size} ${P.label.toLowerCase()}s found, the layout expects ${P.count}`); }
   return out;
 }

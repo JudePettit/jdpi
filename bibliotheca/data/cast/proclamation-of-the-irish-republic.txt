@@ -1,0 +1,58 @@
+The Proclamation of the Irish Republic (24 April 1916): the cast — 29 names the lake does not know, seen at least once (Wikidata: 0 requests, 191 answers from the cache)
+  resolved 11 into 11 records: 11 auto (fed to the lake), 0 review (fed once a human flips them); 12 unresolved; 6 skipped by the overrides
+  threshold 0.75; 11 overrides; era 1916–1916, names bound to 1916 (1916 for a name only a note uses)
+
+Auto: fed to the lake: 11
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.48  Q7252739   null                     Provisional Government (2)                      Provisional Government of the Irish Republic — rebel Government in Ireland during the Easter risin
+  0.79  Q965189    person       1881–1916   EAMONN CEANNT (1)                               Éamonn Ceannt — Irish republican and 1916 Easter Rising leader (1881–1916)
+  0.77  Q46        place                    Europe (1)                                      Europe — terrestrial continent located in north-western Eurasia
+  0.79  Q1190570   organisation 1913–1947   Irish Citizen Army (1)                          Irish Citizen Army — former group of trained trade union volunteers from the Irish Transport and G
+  0.80  Q1074958   organisation 1913–1919   Irish Volunteers (1)                            Irish Volunteers — Irish nationalist military organization from 1913 to 1919
+  0.69  Q213374    person       1868–1916   JAMES CONNOLLY (1)                              James Connolly — Irish republican, trade unionist and socialist revolutionary
+  0.78  Q284156    person       1887–1916   JOSEPH PLUNKETT (1)                             Joseph Plunkett — Irish nationalist, poet, journalist and 1916 Easter Rising leader
+  0.58  Q274143    person       1879–1916   P. H. PEARSE (1)                                Patrick Pearse — Irish revolutionary, shot by the British Army in 1916
+  0.79  Q3320941   person       1883–1916   SEAN Mac DIARMADA (1)                           Seán Mac Diarmada — Irish revolutionary (1883-1916)
+  0.57  Q467047    person       1857–1916   THOMAS J. CLARKE (1)                            Tom Clarke — Irish revolutionary leader (1857-1916)
+  0.79  Q3319082   person       1878–1916   THOMAS MacDONAGH (1)                            Thomas MacDonagh — Irish nationalist, poet, playwright and revolutionary (1878-1916)
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 2, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "P. H. PEARSE": 'Q274143', // Patrick Pearse (in the shelf)
+  "THOMAS J. CLARKE": 'Q467047', // Tom Clarke (in the shelf)
+
+Skipped by the overrides: 6
+  "Irish" (4) → Q1074958 Irish Volunteers: “the Irish people”, “Irish destinies”: the people, no one organisation (20 December 2026)
+  "CLARKE" (1) → Q111273 Clarke County: of “THOMAS J. CLARKE”, placed whole (20 December 2026)
+  "God" (1) → Q302 Jesus Christ: “In the name of God”: God (Wikidata Q190) has no entry in the lake, and the cast does not make one for a single mention (20 December 2026)
+  "Irishman" (1) → Q16389271 Frederick William Pennefather: “every Irishman and Irishwoman”: no name (20 December 2026)
+  "PEARSE" (1) → Q274143 Patrick Pearse: of “P. H. PEARSE”, placed whole (20 December 2026)
+  "THOMAS J" (1) → Q11812 Thomas Jefferson: of “THOMAS J. CLARKE”, placed whole (20 December 2026)
+
+Unresolved: 12
+  "Irish Republican Brotherhood" (1): Wikidata has no item of that name
+        c01-p04: …h her secret revolutionary organisation, the [Irish Republican Brotherhood], and through her open military organisations…
+  "IRISHMEN AND IRISHWOMEN" (1): Wikidata has no item of that name
+        c01-p03: [IRISHMEN AND IRISHWOMEN]: In the name of God and of the dead generati…
+  "Irishwoman" (1): no candidate fits: Q21677976 Irishwoman (undated and little known (0 sitelinks): a namesake)
+        c01-p06: …claims, the allegiance of every Irishman and [Irishwoman]. The Republic guarantees religious and civil…
+  "Most High God" (1): Wikidata has no item of that name
+        c01-p08: …e Irish Republic under the protection of the [Most High God], Whose blessing we invoke upon our arms, and…
+  "National Government" (1): no candidate fits: Q2308761 National Government of the Republic of China (first dated 1925, after 1916); Q136767052 National Government (undated and little known (0 sitelinks): a namesake); Q7784906 National Government of 1935-1937 (first dated 1935, after 1916)
+        c01-p07: … moment for the establishment of a permanent [National Government], representative of the whole people of Irela…
+  "POBLACHT NA H EIREANN" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p01: [POBLACHT NA H EIREANN].
+  "PROVISIONAL GOVERNMENT OF THE IRISH REPUBLIC TO THE PEOPLE OF IRELAND" (1): Wikidata has no item of that name
+        c01-p02: THE [PROVISIONAL GOVERNMENT OF THE IRISH REPUBLIC TO THE PEOPLE OF IRELAND].
+  "Signed" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p09: [Signed] on behalf of the Provisional Government,
+  "Sovereign Independent State" (1): Wikidata has no item of that name
+        c01-p05: …, we hereby proclaim the Irish Republic as a [Sovereign Independent State], and we pledge our lives and the lives of ou…
+  "Standing" (1): no candidate fits: Q19214 Standing Committee of the National People's Congress (first dated 1954, after 1916)
+        c01-p05: …hundred years they have asserted it in arms. [Standing] on that fundamental right and again assertin…
+  "Until" (1): no candidate fits: Q7897672 Until the Celebration (dated 1977, after 1916)
+        c01-p07: [Until] our arms have brought the opportune moment f…
+  "Whose" (1): no candidate fits: Q28953956 Whose Knowledge? (first dated 2016, after 1916); Q139874712 Whose Keeper? (undated and little known (0 sitelinks): a namesake)
+        c01-p08: …c under the protection of the Most High God, [Whose] blessing we invoke upon our arms, and we pra…

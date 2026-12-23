@@ -385,12 +385,15 @@ test('shelf: every book is public domain in the US and the UK by its dates, and 
     const reading = e.scan && (e.scan.econlib ? /^https:\/\/www\.econlib\.org\//.test(e.scan.econlib) && Number.isInteger(e.scan.files) : /^[\w.-]+$/.test(e.scan.witness || ''));
     const source = [Number.isInteger(e.gutenberg), Boolean(e.scan), Boolean(e.wikisource), Boolean(e.web)].filter(Boolean).length === 1
       && (!e.web || (e.web.site === 'wikisource' && Number.isInteger(e.web.revision) && /public domain.*CC BY-SA 4\.0/.test(e.web.licence)))
-      // (or, since 20 December 2026, `parts`: two sources, each a scan's pages or a run of page images "….jpg" by "{n}")
+      // (or, since 20 December 2026, `parts`: two sources, each a scan's pages or a run of page images "….jpg" by "{n}";
+      // and a scan kept as a PDF, the Constitution's parchment of 1787, and images named "… (page {n}).jpg", the Bill of
+      // Rights', the same day)
       && (!e.wikisource || ((e.wikisource.parts ? !e.wikisource.index && !e.wikisource.pages && e.wikisource.parts.length > 1
-        && e.wikisource.parts.every(p => (/\.djvu$/.test(p.index) || /\{n\}\.jpg$/.test(p.index)) && /^\d+(-\d+)?$/.test(p.pages) && (p.section === undefined || /^[\w-]+$/.test(p.section)))
+        && e.wikisource.parts.every(p => (/\.(djvu|pdf)$/.test(p.index) || /\{n\}\)?\.jpg$/.test(p.index)) && /^\d+(-\d+)?$/.test(p.pages) && (p.section === undefined || /^[\w-]+$/.test(p.section)))
         // (or, since 20 December 2026, one image of one page, the Balfour Declaration's sheet: "….jpg", page 1; and a scan kept
-        // as a PDF, the Junius Pamphlet's of 1918, read page by page as a djvu is)
-        : (/\.(djvu|pdf)$/.test(e.wikisource.index) || (/\.jpg$/.test(e.wikisource.index) && e.wikisource.pages === '1')) && /^\d+(-\d+)?(,\d+(-\d+)?)*$/.test(e.wikisource.pages)) && /public domain.*CC BY-SA 4\.0/.test(e.wikisource.licence)))
+        // as a PDF, the Junius Pamphlet's of 1918, read page by page as a djvu is; and one image kept as a PNG, the
+        // Proclamation of the Irish Republic's, the same day)
+        : (/\.(djvu|pdf)$/.test(e.wikisource.index) || (/\.(jpg|png)$/.test(e.wikisource.index) && e.wikisource.pages === '1')) && /^\d+(-\d+)?(,\d+(-\d+)?)*$/.test(e.wikisource.pages)) && /public domain.*CC BY-SA 4\.0/.test(e.wikisource.licence)))
       && (!e.scan || (/^[\w.-]+$/.test(e.scan.id) && reading && /^\d+-\d+(,\d+-\d+)*$/.test(e.scan.pages) && /public domain/.test(e.scan.licence)));
     // An official act (author.role "parties": the Treaty of Versailles, 17 December 2026) names its makers, the States,
     // not a person: it has no Wikidata person, and its terms are the act's own (rights.official, officialTerms), a reason each.
@@ -723,6 +726,23 @@ const STATED = {
   'j-accuse': { n: [1], notes: 0, verse: 0, words: [4700, 4850] },
   // Luxemburg's Junius Pamphlet (20 December 2026): the eight chapters of the anonymous New York translation of 1918.
   'junius-pamphlet': { n: [1, 2, 3, 4, 5, 6, 7, 8], notes: 0, verse: 0, words: [39000, 39900] },
+  // Step 8, the D3 order's first item (20 December 2026): the Declaration of Independence, the engrossed copy, one
+  // chapter, its signatures in nine blocks of lines.
+  'declaration-of-independence': { n: [1], notes: 0, verse: 9, words: [1440, 1490] },
+  // and its second (20 December 2026): the Constitution with the Bill of Rights, the Preamble (0), the seven articles,
+  // the resolution of 1789 (10) and its twelve articles after it (11-22); the signatures in fourteen blocks of lines
+  // (Washington's, and each State's with its name first).
+  'constitution-of-the-united-states': { n: [0, 1, 2, 3, 4, 5, 6, 7, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22], notes: 0, verse: 14, words: [5350, 5460] },
+  // and its third (20 December 2026): the Proclamation of the Irish Republic, one chapter, the signatures in two blocks.
+  'proclamation-of-the-irish-republic': { n: [1], notes: 0, verse: 2, words: [505, 525] },
+  'anglo-irish-treaty': { n: [1, 2], notes: 0, verse: 1, words: [2170, 2200] },
+  'treaty-of-paris-1783': { n: [1], notes: 0, verse: 1, words: [2000, 2025] },
+  // and its sixth: the Declaration of Sentiments, the Declaration and the Convention's resolutions, no table.
+  'declaration-of-sentiments': { n: [1, 2], notes: 0, verse: 0, words: [1620, 1645] },
+  // and its seventh: the Treaty of Waitangi's English sheet, one chapter, the chiefs' marks and the attestations in five blocks.
+  'treaty-of-waitangi': { n: [1], notes: 0, verse: 5, words: [875, 895] },
+  // and its eighth: the Treaty of Nanking in English within the Queen's ratification, one chapter, no table.
+  'treaty-of-nanking': { n: [1], notes: 0, verse: 0, words: [1725, 1750] },
   // The Papers shelf (18 December 2026): the abstract (0), the sections in order and the references last.
   'in-defence-of-new-wars': { n: range(0, 8), notes: 3, verse: 0, words: [9450, 9650] },
   'regimes-of-the-world': { n: range(0, 10), notes: 17, verse: 4, words: [10300, 10550] },
@@ -929,7 +949,10 @@ test('form: a book file stores each entity once and a term as its place and key;
   // and the D1 articles' first batch (20 December 2026): Washington's Farewell Address, Paine's Common Sense and Rights of Man,
   // Lincoln's two addresses, Engels's Socialism, Utopian and Scientific, Hamilton's Report on Manufactures.
   // and the D1 articles' second batch (20 December 2026): Mackinder, the Balfour Declaration, Marx's Free Trade, Zola's letter, Luxemburg's Junius Pamphlet.
-  assert.equal(files.length, 65);
+  // and the D3 order's first item (20 December 2026): the Declaration of Independence, the Constitution with the Bill of Rights,
+  // the Proclamation of the Irish Republic, the Anglo-Irish Treaty, the Treaty of Paris of 1783, the Declaration of Sentiments,
+  // the Treaty of Waitangi, the Treaty of Nanking.
+  assert.equal(files.length, 73);
   for (const f of files) {
     const text = readFileSync(join(BOOKS, f), 'utf8'), raw = JSON.parse(text);
     assert.ok(isCompact(raw), `${f}: the stored form`);
@@ -1151,8 +1174,23 @@ test('built: every term is of its text’s time: first dated by the time the tex
   // - The Exposition Universelle of 1900 in Zola's letter of 1898: "the solemn triumph of our Universal Exposition, which
   //   is to crown our great century", the exposition Faure was to preside at; Wikidata dates it from 1900, when it opened
   //   (the shelf's decision 'Universal Exposition', 20 December 2026).
+  // - The United States in the Declaration of Independence of 1776: “the united States of America” the Declaration itself
+  //   founds, whose inception Wikidata gives as 4 July 1776 (read through the cast's client, 20 December 2026), but which the
+  //   lake dates from 1784 (the shelf's decision 'united States of America', 20 December 2026).
+  // - The Irish Republic in the Proclamation of 1916: the republic the proclamation proclaims, under the name its heading
+  //   gives ("Poblacht na h Eireann"), the alias Wikidata gives the item; Wikidata dates the state from the declaration of
+  //   21 January 1919 that claimed it (read through the cast's client, 20 December 2026; the shelf's decision 'Republic').
+  // - The thirteen States in the Treaty of Paris of 1783: Article 1 names them as the States Great Britain acknowledges, and
+  //   the preamble the States its commissioners came from; Wikidata dates eleven of them by their ratification of the
+  //   Constitution, 1787 and 1788 (Rhode Island and North Carolina are above already; the shelf's decisions for the treaty,
+  //   20 December 2026).
+  // - New Zealand in the Treaty of Waitangi (1840): the islands whose sovereignty the chiefs cede, which the lake's New
+  //   Zealand (a place) is; the lake dates it from the Dominion of 1907 (the shelf's decisions for the treaty, 20 December 2026).
+  // - Hong Kong in the Treaty of Nanking (1842): "the Island of Hong-Kong" ceded by Article 3, the place the lake's Hong Kong
+  //   is; the lake dates it from the Special Administrative Region of 1997 (the shelf's decisions, 20 December 2026).
   const ALLOWED = new Set(['Q209842', 'Q1387', 'Q1454', 'Q16551', 'Q1603', 'Q724', 'Q14112', 'Q760', 'Q45797', 'Q26180', 'Q1183', 'Q1216', 'Q26253', 'Q639421',
-    'Q200521', 'Q170361', 'Q216173', 'Q1208250', 'Q838946', 'Q753646']);
+    'Q200521', 'Q170361', 'Q216173', 'Q1208250', 'Q838946', 'Q753646', 'Q30', 'Q1140152',
+    'Q759', 'Q771', 'Q779', 'Q1384', 'Q1408', 'Q1400', 'Q1393', 'Q1391', 'Q1370', 'Q1456', 'Q1428', 'Q664', 'Q8646']);
   const lake = loadLake(), late = [];
   for (const row of shelfIndex.books) {
     const book = readBookFile(join(BOOKS, `${row.slug}.json`));

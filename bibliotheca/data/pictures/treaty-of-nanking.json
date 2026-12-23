@@ -1,0 +1,46 @@
+{
+ "slug": "treaty-of-nanking",
+ "built": "2026-12-23",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "treaty-of-nanking-cornwallis-watson",
+   "place": "front",
+   "file": "File:HMS Cornwallis and Squadron in Nanking.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:HMS_Cornwallis_and_Squadron_in_Nanking.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/HMS_Cornwallis_and_Squadron_in_Nanking.jpg/500px-HMS_Cornwallis_and_Squadron_in_Nanking.jpg",
+   "width": 500,
+   "height": 337,
+   "title": "H.M.S. Cornwallis and the British squadron under the walls of Nanking, saluting the peace treaty.",
+   "author": "Rundle Burges Watson",
+   "date": "1840s",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Rundle Burges Watson",
+     "year": 1860,
+     "source": "https://www.wikidata.org/wiki/Q18527735"
+    }
+   ],
+   "bytes": 45079,
+   "read": "2026-12-23",
+   "alt": "Rundle Burges Watson’s oil painting of the 1840s, HMS Cornwallis and the British squadron under the walls of Nanking, saluting the peace treaty: the three-masted flagship dressed with flags in the river at the centre, smoke from her guns, more warships behind her on the right, the long city wall and low houses on the left bank with hills beyond, and small boats on the water",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     35,
+     50,
+     1.04
+    ],
+    "to": [
+     60,
+     45,
+     1.14
+    ],
+    "seconds": 24
+   }
+  }
+ ]
+}

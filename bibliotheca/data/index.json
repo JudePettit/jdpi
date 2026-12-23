@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T15:00:14.053Z",
+ "generated": "2026-12-23T20:37:01.305Z",
  "books": [
   {
    "slug": "the-prince",
@@ -113,7 +113,7 @@
    "chapters": 16,
    "paragraphs": 2415,
    "terms": 10989,
-   "generated": "2026-12-18T02:53:35.496Z",
+   "generated": "2026-12-23T20:36:56.195Z",
    "set": {
     "slug": "decline-and-fall",
     "title": "The History of the Decline and Fall of the Roman Empire",
@@ -182,7 +182,7 @@
    "chapters": 10,
    "paragraphs": 1642,
    "terms": 12644,
-   "generated": "2026-12-18T02:53:46.713Z",
+   "generated": "2026-12-23T20:37:00.652Z",
    "set": {
     "slug": "decline-and-fall",
     "title": "The History of the Decline and Fall of the Roman Empire",
@@ -992,6 +992,150 @@
    "paragraphs": 317,
    "terms": 1599,
    "generated": "2026-12-20T15:00:12.900Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "declaration-of-independence",
+   "title": "The Declaration of Independence (4 July 1776)",
+   "shelf": "books",
+   "author": "The Representatives of the united States of America, in General Congress assembled",
+   "translator": null,
+   "year": 1776,
+   "era": [
+    1776,
+    1776
+   ],
+   "words": 1466,
+   "chapters": 1,
+   "paragraphs": 36,
+   "terms": 80,
+   "generated": "2026-12-23T20:36:26.048Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "constitution-of-the-united-states",
+   "title": "The Constitution of the United States, with the Bill of Rights (1787–1791)",
+   "shelf": "books",
+   "author": "The Federal Convention of 1787 and the Congress of the United States",
+   "translator": null,
+   "year": 1789,
+   "era": [
+    1787,
+    1791
+   ],
+   "words": 5406,
+   "chapters": 21,
+   "paragraphs": 143,
+   "terms": 296,
+   "generated": "2026-12-23T20:36:30.006Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "proclamation-of-the-irish-republic",
+   "title": "The Proclamation of the Irish Republic (24 April 1916)",
+   "shelf": "books",
+   "author": "The Provisional Government of the Irish Republic",
+   "translator": null,
+   "year": 1916,
+   "era": [
+    1916,
+    1916
+   ],
+   "words": 514,
+   "chapters": 1,
+   "paragraphs": 12,
+   "terms": 26,
+   "generated": "2026-12-23T20:36:33.641Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "anglo-irish-treaty",
+   "title": "The Anglo-Irish Treaty (6 December 1921)",
+   "shelf": "books",
+   "author": "The British and Irish Delegations",
+   "translator": null,
+   "year": 1922,
+   "era": [
+    1921,
+    1921
+   ],
+   "words": 2186,
+   "chapters": 2,
+   "paragraphs": 54,
+   "terms": 117,
+   "generated": "2026-12-23T20:36:37.324Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "treaty-of-paris-1783",
+   "title": "The Treaty of Paris (3 September 1783)",
+   "shelf": "books",
+   "author": "His Britannic Majesty and the United States of America",
+   "translator": null,
+   "year": 1783,
+   "era": [
+    1783,
+    1783
+   ],
+   "words": 2014,
+   "chapters": 1,
+   "paragraphs": 25,
+   "terms": 113,
+   "generated": "2026-12-23T20:36:41.104Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "declaration-of-sentiments",
+   "title": "The Declaration of Sentiments (Seneca Falls, 1848)",
+   "shelf": "books",
+   "author": "Elizabeth Cady Stanton, Lucretia Mott, Martha C. Wright and Mary Ann McClintock",
+   "translator": null,
+   "year": 1848,
+   "era": [
+    1848,
+    1848
+   ],
+   "words": 1632,
+   "chapters": 2,
+   "paragraphs": 33,
+   "terms": 20,
+   "generated": "2026-12-23T20:36:44.831Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "treaty-of-waitangi",
+   "title": "The Treaty of Waitangi (English text, 1840)",
+   "shelf": "books",
+   "author": "Her Majesty Queen Victoria and the Chiefs of New Zealand",
+   "translator": null,
+   "year": 1877,
+   "era": [
+    1840,
+    1840
+   ],
+   "words": 884,
+   "chapters": 1,
+   "paragraphs": 15,
+   "terms": 30,
+   "generated": "2026-12-23T20:36:48.225Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "treaty-of-nanking",
+   "title": "The Treaty of Nanking (29 August 1842)",
+   "shelf": "books",
+   "author": "Her Majesty the Queen of the United Kingdom and His Majesty the Emperor of China",
+   "translator": null,
+   "year": 1842,
+   "era": [
+    1842,
+    1842
+   ],
+   "words": 1735,
+   "chapters": 1,
+   "paragraphs": 29,
+   "terms": 75,
+   "generated": "2026-12-23T20:36:51.505Z",
    "positionNone": "applies-none"
   },
   {

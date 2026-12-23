@@ -1,0 +1,156 @@
+The Anglo-Irish Treaty (6 December 1921): the cast — 86 names the lake does not know, seen at least once (Wikidata: 0 requests, 495 answers from the cache)
+  resolved 27 into 26 records: 24 auto (fed to the lake), 2 review (fed once a human flips them); 47 unresolved; 12 skipped by the overrides
+  threshold 0.75; 38 overrides; era 1921–1921, names bound to 1922 (1922 for a name only a note uses)
+
+Auto: fed to the lake: 24
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.75  Q26        polity       1921–       Northern (17)                                   Northern Ireland — part of the United Kingdom situated on the island of Ireland
+  0.91  Q31747     polity       1922–1937   Irish Free State (8)                            Irish Free State — state on the island of Ireland between December 1922 and December 1937
+  0.71  Q129968    polity       1920–       Government of Ireland Act (6)                   Government of Ireland Act 1920 — UK parliament act of 1920
+  0.89  Q31573     place        1921–1922   Southern Ireland (5)                            Southern Ireland — short-lived autonomous region of the United Kingdom
+  0.85  Q9300937   polity       1921–1972   Parliament of Northern Ireland (4)              Parliament of Northern Ireland — legislature of Northern Ireland 1921–1972
+  0.60  Q451304    null         –1974       Council of Ireland (3)                          Council of Ireland — former all-Ireland statutory body (1921-1925)
+  0.78  Q342765    person       1872–1922   ART O GRÍOBHTHA (2) + Arthur Griffith           Arthur Griffith — Irish politician and writer, founder of Sinn Féin (1871–1922)
+  0.82  Q188999    person       1863–1937   AUSTEN CHAMBERLAIN (1)                          Austen Chamberlain — British politician (1863-1937)
+  0.71  Q2360948   place                    BELFAST LOUGH (1)                               Belfast Lough — intertidal inlet in Northern Ireland
+  0.47  Q333683    person       1872–1930   BIRKENHEAD (1)                                  F. E. Smith, 1st Earl of Birkenhead — British politician (1872–1930)
+  0.79  Q2594990   polity       1907–1947   Dominion of New Zealand (1)                     Dominion of New Zealand — former dominion of the British Empire
+  0.53  Q333270    person       1874–1936   EUDHMONN S. O’DÚGÁIN (1)                        Eamonn Duggan — Irish lawyer and politician (1874-1936)
+  0.67  Q334177    person       1870–1943   GORDON HEWART (1)                               Gordon Hewart, 1st Viscount Hewart — British politician (1870-1943)
+  0.67  Q5644085   person       1870–1948   HAMAR GREENWOOD (1)                             Hamar Greenwood, 1st Viscount Greenwood — British politician (1870-1948)
+  0.69  Q2662482   place                    Haulbowline (1)                                 Haulbowline — island in Ireland
+  0.54  Q7528241   person       1868–1931   L. WORTHINGTON-EVANS (1)                        Sir Laming Worthington-Evans, 1st Baronet — British politician (1868-1931)
+  0.75  Q134982    person       1863–1945   LLOYD GEORGE (1)                                David Lloyd George — Prime Minister of the United Kingdom from 1916 to 1922
+  0.71  Q1444194   place                    LOUGH SWILLY (1)                                Lough Swilly — Sea inlet in County Donegal, Ireland
+  0.59  Q173196    person       1890–1922   MÍCHEÁL O COILEÁIN (1)                          Michael Collins — Irish revolutionary and politician (1890–1922)
+  0.54  Q733093    place                    QUEENSTOWN (1)                                  Cóbh — town in Munster, Ireland
+  0.47  Q1026793   place                    Rathmullen (1)                                  Rathmullan — human settlement
+  0.54  Q964439    person       1881–1975   RIOBÁRD BARTÚN (1)                              Robert Barton — Irish lawyer, soldier, statesman and farmer (1881-1975)
+  0.59  Q1549059   null         1822–1922   Royal Irish Constabulary (1)                    Royal Irish Constabulary — former armed police force of the United Kingdom in Ireland
+  0.53  Q1507405   person       1882–1951   SEÓRSA GHABHÁIN UÍ (1)                          George Gavan Duffy — Irish politician, barrister and judge (1882-1951)
+
+Review: not fed until a human flips them (overrides): 2
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.72  Q9300937   polity       1921–1972   Parliament of Northern (2)                      Parliament of Northern Ireland — legislature of Northern Ireland 1921–1972
+        the name’s words are in its name; 1921–1972, in the era 1921–1921; 11 sitelinks; 2 mentions; no other candidate
+  0.64  Q31747     polity       1922–1937   Irish (1)                                       Irish Free State — state on the island of Ireland between December 1922 and December 1937
+        the name is one word of its name; 1922–1937, before the era; 61 sitelinks; 1 mention; no other candidate; held: the book's longer names give "Irish" to Q31747 Irish Free State (Irish Free State) and Q1549059 Royal Irish Constabulary (Royal Irish Constabulary)
+
+Book-only names: 7, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Government of Ireland Act": 'Q129968', // Government of Ireland Act 1920 (in the shelf)
+  "Southern Ireland": 'Q31573', // Southern Ireland (in the shelf)
+  "Parliament of Northern Ireland": 'Q9300937', // Parliament of Northern Ireland (in the shelf)
+  "Council of Ireland": 'Q451304', // Council of Ireland (in the shelf)
+  "Dominion of New Zealand": 'Q2594990', // Dominion of New Zealand (in the shelf)
+  "EUDHMONN S. O’DÚGÁIN": 'Q333270', // Eamonn Duggan (in the shelf)
+  "L. WORTHINGTON-EVANS": 'Q7528241', // Sir Laming Worthington-Evans, 1st Baronet (in the shelf)
+
+Skipped by the overrides: 12
+  "Act" (9) → Q3258 Australian Capital Territory: “that Act”, “the Act of 1920”: the Government of Ireland Act, not a territory (20 December 2026)
+  "British" (5) → Q6373 British Museum: “the British Government”, “British care and maintenance parties”: no name (20 December 2026)
+  "Admiralty" (3) → Q359266 Admiralty Island: the Admiralty of the United Kingdom; no item of it was found by name (Wikidata’s “admiralty” is the kind of body) (20 December 2026)
+  "Council" (3) → Q594712 Council on Foreign Relations: of “the Council of Ireland”, placed whole (20 December 2026)
+  "Crown" (3) → Q129286 British Raj: “the representative of the Crown”: no item read for it (20 December 2026)
+  "Dominion" (3) → Q2594990 Dominion of New Zealand: of “the Dominion of Canada” and “the Dominion of New Zealand”: Canada, and the Dominion of New Zealand placed whole (20 December 2026)
+  "Southern" (2) → Q31573 Southern Ireland: “Southern” of “Southern Ireland”, whom the decisions tag whole: not Southern Illinois University (20 December 2026)
+  "AVIATION" (1) → Q679165 squadron: a heading of the annex (20 December 2026)
+  "Chairman" (1) → Q5816 Mao Zedong: the Boundary Commission’s chairman: no name (20 December 2026)
+  "Executive" (1) → Q35525 White House: “an Executive responsible to that Parliament”: no name (20 December 2026)
+  "Governor-General" (1) → Q11972414 Governor General's Foot Guards: “the Governor-General of Canada”: the office, not the guards (20 December 2026)
+  "WORTHINGTON-EVANS" (1) → Q7528241 Sir Laming Worthington-Evans, 1st Baronet: of “L. WORTHINGTON-EVANS”, placed whole (20 December 2026)
+
+Unresolved: 47
+  "Government of the Irish Free State" (13): Wikidata has no item of that name
+        c01-p09: …event the construction or maintenance by the [Government of the Irish Free State] of such vessels as are necessary for the pro…
+  "British Government" (10): no candidate fits: Q60347735 British government and administration : studies presented to S. B. Chrimes (undated and little known (0 sitelinks): a namesake)
+        c01-p12: … may from time to time be agreed between the [British Government] and the Government of the Irish Free State; …
+  "Safeguards" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p24: (a) [Safeguards] with regard to patronage in Northern Ireland…
+  "Government of Northern" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p20: …Irish Free State, one to be appointed by the [Government of Northern] Ireland and one, who shall be Chairman, to b…
+  "Commission" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p20: …ed that if such an address is so presented a [Commission] consisting of three persons, one to be appoi…
+  "Convention" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p15: 2. A [Convention] shall be made between the British Government…
+  "Houses of the Parliament of Northern" (2): Wikidata has no item of that name
+        c01-p18: …eland, unless a resolution is passed by both [Houses of the Parliament of Northern] Ireland in favour of the holding of such ele…
+  "Imperial Forces" (2): no candidate fits: Q3732908 Imperial Army (undated and little known (1 sitelinks): a namesake)
+        c01-p09: …Ireland shall be undertaken by His Majesty’s [Imperial Forces]. But this shall not prevent the construction…
+  "Imperial Parliament" (2): no candidate fits: Q111942335 Imperial Parliament of Ethiopia (undated and little known (2 sitelinks): a namesake)
+        c01-p04: …n of the Irish Free State in relation to the [Imperial Parliament] and Government and otherwise shall be that o…
+  "Irish Governments" (2): Wikidata has no item of that name
+        c01-p09: …gement has been made between the British and [Irish Governments] whereby the Irish Free State undertakes her …
+  "Parliament of the Irish Free State" (2): Wikidata has no item of that name
+        c01-p18: …ld for the return of members to serve in the [Parliament of the Irish Free State] for constituencies in Northern Ireland, unle…
+  "Signed" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-v34: …ation.   On behalf of the Irish Delegation. ([Signed])                               (Signed) D. L…
+  "Until" (2): no candidate fits: Q7897672 Until the Celebration (dated 1977, after 1922)
+        c01-p09: 6. [Until] an arrangement has been made between the Bri…
+  "Act of Parliament" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p18: …iration of one month from the passing of the [Act of Parliament] for the ratification of this instrument, the…
+  "Airtiogail Chó-aontuithe" (1): Wikidata has no item of that name
+        c01-p01: [Airtiogail Chó-aontuithe] do Chonnradh idir an Bhreatain Mhóir agus Ei…
+  "Annex" (1): no candidate fits: Q131445298 Annex (dated 2018, after 1922)
+        c01-p12: …and other facilities as are indicated in the [Annex] hereto, or such other facilities as may from…
+  "Articles of Agreement" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p02: ([Articles of Agreement] for a Treaty between Great Britain and Irela…
+  "Auxiliary Police Force" (1): Wikidata has no item of that name
+        c01-p17: … agreement shall not apply to members of the [Auxiliary Police Force] or to persons recruited in Great Britain for…
+  "Bhreatain Mhóir" (1): Wikidata has no item of that name
+        c01-p01: …irtiogail Chó-aontuithe do Chonnradh idir an [Bhreatain Mhóir] agus Eire.
+  "British Commonwealth of Nations" (1): no candidate fits: Q7785 Commonwealth of Nations (first dated 1931, after 1922)
+        c01-p07: …mbership of the group of nations forming the [British Commonwealth of Nations].
+  "British Delegation" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-v34: On behalf of the [British Delegation].   On behalf of the Irish Delegation. (Signe…
+  "Chonnradh" (1): Wikidata has no item of that name
+        c01-p01: Airtiogail Chó-aontuithe do [Chonnradh] idir an Bhreatain Mhóir agus Eire.
+  "Civil Communication" (1): Wikidata has no item of that name
+        c02-p19: …n the same Governments for the regulation of [Civil Communication] by Air.
+  "Community of Nations" (1): Wikidata has no item of that name
+        c01-p03: …l have the same constitutional status in the [Community of Nations] known as the British Empire as the Dominion …
+  "Conference of Representatives of the British" (1): Wikidata has no item of that name
+        c01-p10: …sions of this Article shall be reviewed at a [Conference of Representatives of the British] and Irish Governments to be held at the expi…
+  "Constitution of the Irish Free State" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p07: …emnly swear true faith and allegiance to the [Constitution of the Irish Free State] as by law established and that I will be fai…
+  "December" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p35: [December] 6, 1921.
+  "Defence Forces of the Irish Free State" (1): Wikidata has no item of that name
+        c01-p29: … in Northern Ireland and the relation of the [Defence Forces of the Irish Free State] and of Northern Ireland respectively;
+  "DHUBHTHAIGH" (1): Wikidata has no item of that name
+        c01-v34: …IN UÍ GORDON HEWART.                         [DHUBHTHAIGH].
+  "DOCKYARD PORT AT BEREHAVEN" (1): Wikidata has no item of that name
+        c02-p02: [DOCKYARD PORT AT BEREHAVEN].
+  "EUDHMONN S" (1): Wikidata has no item of that name
+        c01-v34: …RTÚN. L. WORTHINGTON-EVANS.                  [EUDHMONN S]. O’DÚGÁIN. HAMAR GREENWOOD.                 …
+  "Fisheries" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p09: …ary for the protection of the Revenue or the [Fisheries].
+  "Foreign Power" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p13: … time of war or of strained relations with a [Foreign Power] such harbour and other facilities as the Bri…
+  "Government of Southern" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p23: …ment of Northern Ireland and the provisional [Government of Southern] Ireland hereinafter constituted may meet for…
+  "Governments" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p19: … A Convention shall be made between the same [Governments] for the regulation of Civil Communication by…
+  "House of Commons of Southern" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p33: …purpose of the members elected to sit in the [House of Commons of Southern] Ireland, and if approved shall be ratified b…
+  "Irish Delegation" (1): Wikidata has no item of that name
+        c01-v34: …f the British Delegation.   On behalf of the [Irish Delegation]. (Signed)                               (Sig…
+  "Members of the Parliament of the Irish Free State" (1): Wikidata has no item of that name
+        c01-p06: 4. The oath to be taken by [Members of the Parliament of the Irish Free State] shall be in the following form:—
+  "Neither the Parliament of the Irish Free State" (1): Wikidata has no item of that name
+        c01-p31: 16. [Neither the Parliament of the Irish Free State] nor the Parliament of Northern Ireland shall…
+  "O’DÚGÁIN" (1): Wikidata has no item of that name
+        c01-v34: …THINGTON-EVANS.                  EUDHMONN S. [O’DÚGÁIN]. HAMAR GREENWOOD.                       SEÓR…
+  "OIL FUEL STORAGE" (1): Wikidata has no item of that name
+        c02-p12: [OIL FUEL STORAGE].
+  "Parliament of Southern" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p21: …he last foregoing article, the powers of the [Parliament of Southern] Ireland under the Government of Ireland Act,…
+  "Police Forces" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p16: …Act of 1920 to judges, officials, members of [Police Forces] and other Public Servants who are discharged…
+  "Powers of the Parliament" (1): Wikidata has no item of that name
+        c01-p30: … amongst the provisions subject to which the [Powers of the Parliament] and Government of the Irish Free State are t…
+  "Public Debt" (1): no candidate fits: Q19604949 Public Debt Act, 1944 (undated and little known (1 sitelinks): a namesake); Q25338956 Public Debt Management Agency (first dated 1999, after 1922)
+        c01-p08: …hall assume liability for the service of the [Public Debt] of the United Kingdom as existing at the dat…
+  "Public Servants" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p16: …fficials, members of Police Forces and other [Public Servants] who are discharged by it or who retire in co…
+  "Treaty" (1): no candidate fits: Q54800594 Treaty's Law (first dated 1997, after 1922)
+        c01-p02: (Articles of Agreement for a [Treaty] between Great Britain and Ireland).

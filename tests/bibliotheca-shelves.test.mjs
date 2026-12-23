@@ -98,8 +98,10 @@ const ARTICLES = ['person-sitting-in-darkness', 'white-mans-burden', 'geographic
 // first batch (20 December 2026) Washington's address, Paine's Common Sense and Rights of Man, Lincoln's two addresses and
 // Engels's Socialism, Utopian and Scientific and Hamilton's Report on Manufactures as well.
 // and, since the D1 articles' second batch (20 December 2026), the Balfour Declaration, Marx's Free Trade
-// and Luxemburg's Junius Pamphlet.
-const ON_BOOKS = 51;
+// and Luxemburg's Junius Pamphlet; and, since the D3 order's first item (20 December 2026), the Declaration of Independence,
+// the Constitution, the Proclamation of the Irish Republic, the Anglo-Irish Treaty, the Treaty of Paris of 1783 and the
+// Declaration of Sentiments, the Treaty of Waitangi and the Treaty of Nanking.
+const ON_BOOKS = 59;
 const shelfOfSlug = slug => (PAPERS.includes(slug) ? 'papers' : ARTICLES.includes(slug) ? 'articles' : 'books');
 test('shelf-on-every-row: every index row and book file stands on a shelf of the table, the row\'s the book\'s; all on Books today but the papers and the articles', () => {
   assert.equal(INDEX.books.length, ON_BOOKS + PAPERS.length + ARTICLES.length);
@@ -231,6 +233,14 @@ test('marks-context-same-words (c): the popover\'s lines from a made-up row, the
     ['free-trade', 'applies-none'],
     ['j-accuse', 'applies-none'],
     ['junius-pamphlet', 'applies-none'],
+    ['declaration-of-independence', 'applies-none'],
+    ['constitution-of-the-united-states', 'applies-none'],
+    ['proclamation-of-the-irish-republic', 'applies-none'],
+    ['anglo-irish-treaty', 'applies-none'],
+    ['treaty-of-paris-1783', 'applies-none'],
+    ['declaration-of-sentiments', 'applies-none'],
+    ['treaty-of-waitangi', 'applies-none'],
+    ['treaty-of-nanking', 'applies-none'],
     ['in-defence-of-new-wars', 'applies-none'],
     ['regimes-of-the-world', 'applies-none'],
     ['global-polycrisis', 'applies-none'],

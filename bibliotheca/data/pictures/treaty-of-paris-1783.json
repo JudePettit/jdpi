@@ -1,0 +1,46 @@
+{
+ "slug": "treaty-of-paris-1783",
+ "built": "2026-12-20",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "treaty-of-paris-west",
+   "place": "front",
+   "file": "File:Treaty of Paris by Benjamin West 1783.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Treaty_of_Paris_by_Benjamin_West_1783.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Treaty_of_Paris_by_Benjamin_West_1783.jpg/500px-Treaty_of_Paris_by_Benjamin_West_1783.jpg",
+   "width": 500,
+   "height": 388,
+   "title": "American Commissioners of the Preliminary Peace Agreement with Great Britain (unfinished oil sketch)",
+   "author": "Benjamin West",
+   "date": "between 1783 and 1784",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Benjamin West",
+     "year": 1820,
+     "source": "https://www.wikidata.org/wiki/Q313498"
+    }
+   ],
+   "bytes": 63012,
+   "read": "2026-12-20",
+   "alt": "Benjamin West’s unfinished oil sketch of 1783–84 of the American commissioners of the peace: from the left John Jay standing, John Adams seated, Benjamin Franklin seated, Henry Laurens standing behind and William Temple Franklin, the secretary, seated at a table spread with papers; the right of the canvas is bare, where the British commissioners, who would not sit, were to be",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     30,
+     50,
+     1.06
+    ],
+    "to": [
+     55,
+     45,
+     1.16
+    ],
+    "seconds": 24
+   }
+  }
+ ]
+}

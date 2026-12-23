@@ -37,6 +37,26 @@
 // The Junius Pamphlet (the same day): {{x-larger block|…}} and {{larger block|…}} are their text, and {{smaller block/s}} and
 // {{smaller block/e}}, a quotation set small over a page's turn, mark paragraphs; {{'}} is an apostrophe; and {{center block|…}},
 // three lines of the Marseillaise set in the middle of the page, is a paragraph of its own, like a blockquote.
+// The Declaration of Independence (step 8, the D3 order's first item, 20 December 2026), typed from the one image of the
+// engrossed copy ("United States Declaration of Independence.jpg", page 1): {{ls}}, the long s, is the s it is; {{gap}}
+// and {{nbsp}} a space; {{multicol}}, {{multicol-break}} and {{multicol-end}}, the columns its signatures stand in, break
+// paragraphs; {{xx-larger|…}}, {{bl|…}} and {{sup|…}} are their text; a link whose text holds a template ("W{{sup|m}}
+// Hooper") is read once the template is; and with wikisource.drawn true, the lines of underscores the clerk drew to fill
+// out a line are a paragraph's end after a full stop and a dash elsewhere (the entry's decision, its licence line).
+// The Constitution with the Bill of Rights (the same day), typed from the parchments' images in HTML tables and divisions:
+// with wikisource.html true, comments and anything styled display:none go, <dl>, <dt>, <dd>, <div> and <h1>-<h6> break
+// paragraphs and <span> and <sup> are dropped for their text; with wikisource.cells true, every table cell is a paragraph
+// (its attributes, before the last "|", go), and a cell of lines broken by <br> (a State's signatures) is a block of
+// lines; {{long s}} is s as {{ls}} is, {{brace2}} goes, and {{xxx-larger|…}} and {{small-caps|…}} are their text.
+// The Proclamation of the Irish Republic (the same day): {{nowrap|…}} is its text, {{em}}, an em space set before a
+// signer's name, a space, and {{clear}} breaks paragraphs. The Anglo-Irish Treaty (the same day, by webtext.mjs): {{left|…}}
+// is its text. The Treaty of Paris of 1783 (the same day): {{largeinitial|…}}, a large first letter, is its letter; {{inserted|…}}, a word the clerk wrote above
+// the line, is its word, and {{strikethrough|…}}, a word he struck out ("from henceforth immediately cease"), goes: it is not the treaty's.
+// The Declaration of Sentiments (the same day), from the History of Woman Suffrage: {{fs85|…}} is its text, and {{fs85/s}},
+// {{fs85/e}} (small type opened and closed) and {{anchor|…}} go.
+// The Treaty of Waitangi (the same day), its Waikato-Manukau sheet: {{strike|…}}, a chief's mark struck out of the sheet, goes as
+// the Treaty of Paris's struck words go; its page is the one image's own (wikisource.image, below).
+// The Treaty of Nanking (the same day): {{outdent|…}}, {{ditto|…}} and {{0|…}}, read where the template is.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
 const UA = { 'User-Agent': 'PRP-Bibliotheca/1.0 (https://jdpi.pages.dev; bibliotheca/scripts/wikisource.mjs)' };
@@ -49,11 +69,13 @@ export const pageNumbers = list => String(list).split(',').flatMap(s => {
 });
 
 /** The wikitext of the book's pages, in order: [{ n, rev, text }], from the file they are kept in or the API. */
-const pageTitle = (index, n) => (index.includes('{n}') ? `Page:${index.replace('{n}', n)}` : `Page:${index}/${n}`);
-export const partsOf = w => w.parts || [{ index: w.index, pages: w.pages }];
+// (wikisource.image true: the index is one image whose page is Page:<index> itself, with no number: the Treaty of Waitangi's
+// Waikato-Manukau sheet; its pages are then '1')
+const pageTitle = (index, n, image) => (image ? `Page:${index}` : index.includes('{n}') ? `Page:${index.replace('{n}', n)}` : `Page:${index}/${n}`);
+export const partsOf = w => w.parts || [{ index: w.index, pages: w.pages, ...(w.image ? { image: true } : {}) }];
 async function pagesOf(w, file, refresh) {
   if (!refresh && existsSync(file)) return JSON.parse(readFileSync(file, 'utf8'));
-  const want = partsOf(w).flatMap((part, k) => pageNumbers(part.pages).map(n => ({ k, n, title: pageTitle(part.index, n) }))), got = new Map();
+  const want = partsOf(w).flatMap((part, k) => pageNumbers(part.pages).map(n => ({ k, n, title: pageTitle(part.index, n, part.image) }))), got = new Map();
   for (let i = 0; i < want.length; i += 45) {
     const body = new URLSearchParams({
       action: 'query', prop: 'revisions', rvprop: 'ids|content', rvslots: 'main', format: 'json', formatversion: '2',
@@ -81,9 +103,9 @@ function sectionOf(text, name) {
 }
 
 /** A template's text: what it shows, its size, place and case aside. */
-const LAST = new Set(['c', 'center', 'larger', 'x-larger', 'smaller', 'sc', 'sm', 'uc', 'fine block', 'smaller block', 'dent', 'hi', 'left margin', 'hanging indent', 'ditto bar', 'cursive', 'x-larger block', 'larger block']);
-const BREAK = new Set(['nop', 'dhr', 'separator', 'rule', 'plainlist/s', 'plainlist/e', 'div col', 'div col end', 'center block/e', 'block center/s', 'block center/e', 'smaller block/s', 'smaller block/e']);
-const GONE = new Set(['ts', 'nopt', 'brace table parameters']); // the dress of a table
+const LAST = new Set(['c', 'center', 'larger', 'x-larger', 'smaller', 'sc', 'sm', 'uc', 'fine block', 'smaller block', 'dent', 'hi', 'left margin', 'hanging indent', 'ditto bar', 'cursive', 'x-larger block', 'larger block', 'xx-larger', 'bl', 'sup', 'xxx-larger', 'small-caps', 'nowrap', 'left', 'largeinitial', 'inserted', 'fs85']);
+const BREAK = new Set(['nop', 'dhr', 'separator', 'rule', 'plainlist/s', 'plainlist/e', 'div col', 'div col end', 'center block/e', 'block center/s', 'block center/e', 'smaller block/s', 'smaller block/e', 'multicol', 'multicol-break', 'multicol-end', 'clear']);
+const GONE = new Set(['ts', 'nopt', 'brace table parameters', 'brace2']); // the dress of a table (brace2: a brace drawn round a cell's lines)
 const HALVES = { '1/2': '½' };
 const HEAD = '\u0005', HEAD_END = '\u0006'; // round a centred block
 function template(inner, { headings = null } = {}) {
@@ -92,7 +114,17 @@ function template(inner, { headings = null } = {}) {
   if (LAST.has(key)) return args.at(-1);
   if (GONE.has(key)) return '';
   if (key === 'right') return args.find(a => !/^\s*[a-z]+\s*=/.test(a)) ?? ''; // its named arguments (offset=…) are distances from the margin
-  if (key === 'gap') return ' ';
+  if (key === 'gap' || key === 'nbsp' || key === 'em') return ' '; // (em: an em space set before a name to indent it)
+  if (key === 'anchor' || key === 'fs85/s' || key === 'fs85/e') return ''; // a link's target, and the History of Woman Suffrage's small type opened and closed
+  // a word the clerk struck out of the Treaty of Paris, and a chief's mark struck out of the Treaty of Waitangi: not the treaty's
+  if (key === 'strikethrough' || key === 'strike') return '';
+  // the Treaty of Nanking: {{outdent|text|1.7}} is its text, the number its indent; {{ditto|Four|}} the space the page
+  // leaves under a word above, as ditto marks would; {{0|00}} a blank of the width of its argument, the rate of the transit
+  // duties that Article 10 leaves unwritten, which stays a space
+  if (key === 'outdent') return args[0] ?? '';
+  if (key === 'ditto') return '';
+  if (key === '0') return ' ';
+  if (key === 'ls' || key === 'long s') return 's'; // the long s (ſ) of the Declaration's engrossed copy, set as the s it is (typography)
   if (key === 'plainlist') return `\n${inner.slice(inner.indexOf('|') + 1)}\n`;
   // a fraction: {{sfrac|1|1|2}} is 1½, {{sfrac|1|2}} and {{sfrac|2}} ½
   if (key === 'sfrac') {
@@ -117,11 +149,25 @@ function template(inner, { headings = null } = {}) {
   throw new Error(`Wikisource: the template {{${inner.slice(0, 60)}}} is not one this reader knows`);
 }
 export function plain(wikitext, opts = {}) {
+  // (wikisource.html: a page typed in HTML, the Constitution's engrossed copy: its comments and what it hides go, its
+  // blocks (a heading, a term and its definition, a division) are paragraphs, and its spans and superscripts their text)
+  if (opts.html) wikitext = wikitext.replace(/<!--[\s\S]*?-->/g, '').replace(/<(\w+)\b[^>]*display:\s*none[^>]*>[\s\S]*?<\/\1>/g, '')
+    .replace(/<\/?(?:dl|dt|dd|div|h[1-6])\b[^>]*>/g, '\n\n').replace(/<\/?(?:span|sup)\b[^>]*>/g, '');
+  // (an HTML comment, the History of Woman Suffrage's marks of where its small type opens and closes, goes: no page
+  // read before 20 December 2026 has one outside the html pages, which the check below would have refused)
+  wikitext = wikitext.replace(/<!--[\s\S]*?-->/g, '');
+  // (a picture with a caption, [[File:…|256px|center|caption]], goes whole: the caption is the page's description of the
+  // picture, not the text; the Treaty of Nanking's Chinese signatures. A picture with a size alone keeps the old reading)
+  wikitext = wikitext.replace(/\[\[(?:File|Image):[^\]|]*(?:\|[^\]|]*){2,}\]\]/g, '');
   let s = wikitext.replace(/\[\[(?:[^\]|]*\|)?([^\]|]*)\]\]/g, '$1').replace(/&nbsp;/g, ' ').replace(/&prime;/g, '′').replace(/<\/?p>/g, '\n\n').replace(/<br\s*\/?>/g, ' ')
     .replace(/<section [^>]*>/g, '').replace(/<\/?poem>/g, '\n\n');
   // (braces that stand as signs, from {{brace}}, are put back after the last template is read)
   for (let t; s !== t;) { t = s; s = s.replace(/\{\{([^{}]*)\}\}/g, (m, inner) => template(inner, opts).replace(/^\{$/, '\u0007').replace(/^\}$/, '\u0008')); }
-  s = s.replace(/'{2,5}/g, '');
+  // (a link whose text holds a template, read once the template is: the Declaration's "[[Author:William Hooper|W{{sup|m}} Hooper]]")
+  s = s.replace(/\[\[(?:[^\]|]*\|)?([^\]|]*)\]\]/g, '$1').replace(/'{2,5}/g, '');
+  // (an underline, the Treaty of Waitangi's article headings, and a raised letter, the Treaty of Nanking's "30<sup>th</sup>",
+  // are dress: their words stay)
+  s = s.replace(/<\/?(?:u|sup)>/g, '');
   const odd = s.match(/<[^>]*>|\{\{|\}\}|\[\[|\]\]|&[a-z]+;/);
   if (odd) throw new Error(`Wikisource: "${odd[0]}" is left in the text`);
   return s;
@@ -161,15 +207,31 @@ export function tableText(source) {
   return { lines: lines.filter(l => l.trim()) };
 }
 
+/** A table read cell by cell (wikisource.cells: the Bill of Rights' articles, each its title and its text, and the
+    Constitution's signatures): each cell's text a paragraph of its own, row by row, the lines after a cell going on
+    with it; a cell whose lines the page breaks (<br>, held as VERSE_LINE) a block of those lines, kept as lines. */
+function cellsOf(source, hold) {
+  const cells = [];
+  for (const l of source.split('\n').slice(1, -1)) {
+    if (/^\s*\|-/.test(l)) continue;
+    const m = l.match(/^\s*[|!](.*)$/);
+    if (!m) { if (cells.length) cells[cells.length - 1] += `\n${l}`; else cells.push(l); continue; }
+    for (const c of m[1].split('||')) cells.push(c.slice(c.lastIndexOf('|') + 1)); // (its attributes before the last "|")
+  }
+  const said = cells.flatMap(c => c.split(/\n\s*\n/)).map(c => c.trim()).filter(c => c.replaceAll(VERSE_LINE, '').trim());
+  return `\n\n${said.map(c => (c.includes(VERSE_LINE) ? hold(c.split(VERSE_LINE).map(x => x.replace(/\s+/g, ' ').trim()).filter(Boolean).map(x => `    ${x}`)).trim() : c)).join('\n\n')}\n\n`;
+}
 /** The tables and the lists of a text put by in `kept`, a token standing in the text for each, a paragraph of its own. */
-function putBy(text, kept) {
+function putBy(text, kept, opts = {}) {
   const hold = lines => `\n\n\u0003${kept.push(lines.join('\n')) - 1}\u0004\n\n`;
   for (let t; text !== t;) {
     t = text;
-    text = text.replace(/^\{\|(?:(?!^\{\||^\|\})[\s\S])*^\|\}/gm, m => { const r = tableText(m); return r.items ? `\n\n${r.items.join('\n\n')}\n\n` : hold(r.lines); });
+    text = text.replace(/^\{\|(?:(?!^\{\||^\|\})[\s\S])*^\|\}/gm, m => { if (opts.cells) return cellsOf(m, hold); const r = tableText(m); return r.items ? `\n\n${r.items.join('\n\n')}\n\n` : hold(r.lines); });
     // (a list inside a cell of another table: its items go back into the cell's text as paragraphs, which end the row)
   }
-  return text.replace(/^(?:[*:][^\n]*(?:\n|$))+/gm, m => hold(m.trimEnd().split('\n').map(l => `    ${l.replace(/^[*:]\s*/, '')}`)));
+  // (a list's lines lose their marks however deep they are indented, "::" and ":::" as well as ":" (the Treaty of
+  // Waitangi's chiefs' marks); an item left with nothing, a mark the sheet strikes out, goes)
+  return text.replace(/^(?:[*:][^\n]*(?:\n|$))+/gm, m => hold(m.trimEnd().split('\n').map(l => l.replace(/^[*:]+\s*/, '')).filter(l => l.trim()).map(l => `    ${l}`)));
 }
 const paragraphs = s => s.split(/\n\s*\n/).map(x => x.replace(/\s+/g, ' ').trim()).filter(Boolean);
 const VERSE_LINE = '\u000e', VERSE_GAP = '\u000f';
@@ -201,11 +263,17 @@ export function fromPages(pages, chapter, starts = new Set(), opts = {}) {
   const setDown = () => { own.forEach((i, k) => paragraphs(plain(notes[i].body)).forEach((x, j) => out.push(j ? x : `[${k + 1}] ${x}`))); own = []; };
   // (a poem's line breaks and {{gap}}s held as signs no space can swallow, which plain() would make spaces; set out below)
   if (opts.verse) text = text.replace(/\{\{gap\}\}/g, VERSE_GAP).replace(/<br\s*\/?>[ \t]*(?=\n)/g, VERSE_LINE);
-  let body = putBy(plain(text, opts), kept);
+  // (wikisource.cells: a line break is held too, so that a table's cell keeps its lines; anywhere else it is a space)
+  if (opts.cells) text = text.replace(/<br\s*\/?>/g, VERSE_LINE);
+  let body = putBy(plain(text, opts), kept, opts);
+  if (opts.cells) body = body.replaceAll(VERSE_LINE, ' ');
   if (opts.headings === 'line') {
     body = body.replace(/\u0005([^\u0006]*)\u0006/g, (m, inner) => inner.replace(/\s+/g, ' ').trim())
       .replace(/^\s*(\d{1,2})\.?[ \t]*\n\s*\n\s*(?=\S)/gm, '\n\n$1. ');
   }
+  // (the engrossing clerk's drawn dashes, typed as runs of underscores: after a full stop one ends the paragraph,
+  // elsewhere it is a dash; wikisource.drawn)
+  if (opts.drawn) body = body.replace(/\.[ \t]*_+[ \t]*/g, '.\n\n').replace(/_+/g, '—');
   body = body.replace(/\u0007/g, '{').replace(/\u0008/g, '}');
   for (const x of kept.keys()) kept[x] = kept[x].replace(/\u0007/g, '{').replace(/\u0008/g, '}');
   for (const p of paragraphs(body)) {
@@ -232,7 +300,7 @@ export async function sourceOf(entry, file, { refresh = false } = {}) {
       return { ...p, n: ++at, text: section ? sectionOf(p.text, section) : p.text };
     });
   } else starts = new Set(w.pages.split(',').map(s => parseInt(s, 10)));
-  const text = fromPages(pages, entry.layout.opens, starts, { headings: w.headings, verse: w.verse });
+  const text = fromPages(pages, entry.layout.opens, starts, { headings: w.headings, verse: w.verse, drawn: w.drawn, html: w.html, cells: w.cells });
   writeFileSync(file, text);
   return text;
 }

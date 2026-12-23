@@ -609,6 +609,14 @@ describe('Screens only: pictures and screens in turn', () => {
       'free-trade': 'no Kino film has its scenes yet',
       'j-accuse': 'no Kino film has its scenes yet',
       'junius-pamphlet': 'no Kino film has its scenes yet',
+      'declaration-of-independence': 'no Kino film has its scenes yet',
+      'constitution-of-the-united-states': 'no Kino film has its scenes yet',
+      'proclamation-of-the-irish-republic': 'no Kino film has its scenes yet',
+      'anglo-irish-treaty': 'no Kino film has its scenes yet',
+      'treaty-of-paris-1783': 'no Kino film has its scenes yet',
+      'declaration-of-sentiments': 'no Kino film has its scenes yet',
+      'treaty-of-waitangi': 'no Kino film has its scenes yet',
+      'treaty-of-nanking': 'no Kino film has its scenes yet',
       'servile-state': 'no Kino film has its scenes yet', 'passing-of-the-great-race': 'no Kino film has its scenes yet' };
     for (const slug of Object.keys(STILLS_ONLY)) {
       assert.ok(!P.books[slug], `${slug} now has Kino scenes: take it out of STILLS_ONLY`);

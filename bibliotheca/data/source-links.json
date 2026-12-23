@@ -5382,6 +5382,497 @@
    "why": "Her own pamphlet against the First World War and the Social Democracy’s part in it.",
    "judged": "2026-12-20",
    "entry": true
+  },
+  {
+   "work": "declaration-of-independence",
+   "wq": "Q127912",
+   "part": null,
+   "subject": {
+    "q": "Q1983034",
+    "label": "Second Continental Congress",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "The Declaration is dated in Congress on 4 July 1776 and made by the representatives of the united States in General Congress assembled, whose delegates sign it in chapter 1.",
+   "source": [
+    {
+     "book": "declaration-of-independence",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "It is the Congress’s own act, in its own words, with its delegates’ signatures.",
+   "note": "The Declaration has no single author: its makers are the representatives in Congress, whose signatures close it.",
+   "judged": "2026-12-20",
+   "entry": false
+  },
+  {
+   "work": "declaration-of-independence",
+   "wq": "Q127912",
+   "part": null,
+   "subject": {
+    "q": "Q30",
+    "label": "United States",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "In its last paragraphs the Congress declares the united Colonies free and independent States, absolved from allegiance to the British Crown, with full power to levy war, conclude peace and make alliances.",
+   "source": [
+    {
+     "book": "declaration-of-independence",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "The Declaration is the act by which the United States declared their independence.",
+   "note": "The Declaration has no single author: its makers are the representatives in Congress, whose signatures close it.",
+   "judged": "2026-12-20",
+   "entry": true
+  },
+  {
+   "work": "declaration-of-independence",
+   "wq": "Q127912",
+   "part": null,
+   "subject": {
+    "q": "Q192769",
+    "label": "American Revolution",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "The Declaration sets out the colonies’ grievances against the King of Great Britain and dissolves their political connection with Great Britain, the act at the heart of the revolution it was made in.",
+   "source": [
+    {
+     "book": "declaration-of-independence",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "It is the revolution’s own declaration, made by its Congress in July 1776.",
+   "note": "The Declaration has no single author: its makers are the representatives in Congress, whose signatures close it.",
+   "judged": "2026-12-20",
+   "entry": true
+  },
+  {
+   "work": "constitution-of-the-united-states",
+   "wq": "Q11698",
+   "part": null,
+   "subject": {
+    "q": "Q405475",
+    "label": "Constitutional Convention",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "The Constitution closes in chapter 7: done in Convention by the unanimous consent of the States present on 17 September 1787, attested by its secretary William Jackson and signed by Go. Washington, its President, and the deputies of twelve States.",
+   "source": [
+    {
+     "book": "constitution-of-the-united-states",
+     "ch": 7
+    }
+   ],
+   "confidence": "high",
+   "why": "It is the Convention’s own act, in its words, with its deputies’ signatures.",
+   "note": "The Constitution has no single author: its makers are the Convention’s deputies, whose signatures close it; the Bill of Rights is the Congress’s.",
+   "judged": "2026-12-20",
+   "entry": true
+  },
+  {
+   "work": "constitution-of-the-united-states",
+   "wq": "Q11698",
+   "part": null,
+   "subject": {
+    "q": "Q11268",
+    "label": "United States Congress",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "Article I vests all legislative powers in a Congress of the United States; and the Bill of Rights is the resolution of that Congress, begun and held at the City of New-York on 4 March 1789, proposing twelve articles to the State legislatures.",
+   "source": [
+    {
+     "book": "constitution-of-the-united-states",
+     "ch": 1
+    },
+    {
+     "book": "constitution-of-the-united-states",
+     "ch": 10
+    }
+   ],
+   "confidence": "high",
+   "why": "The Constitution makes the Congress, and the amendments of 1789 are the Congress’s own act, in its words.",
+   "note": "The Constitution has no single author: its makers are the Convention’s deputies, whose signatures close it; the Bill of Rights is the Congress’s.",
+   "judged": "2026-12-20",
+   "entry": true
+  },
+  {
+   "work": "constitution-of-the-united-states",
+   "wq": "Q11698",
+   "part": null,
+   "subject": {
+    "q": "Q30",
+    "label": "United States",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "We the People of the United States ordain and establish this Constitution for the United States of America (the Preamble), and Article VII says the ratification of nine States shall be sufficient to establish it.",
+   "source": [
+    {
+     "book": "constitution-of-the-united-states",
+     "ch": 0
+    },
+    {
+     "book": "constitution-of-the-united-states",
+     "ch": 7
+    }
+   ],
+   "confidence": "high",
+   "why": "The Constitution is the act that frames the government of the United States.",
+   "note": "The Constitution has no single author: its makers are the Convention’s deputies, whose signatures close it; the Bill of Rights is the Congress’s.",
+   "judged": "2026-12-20",
+   "entry": true
+  },
+  {
+   "work": "proclamation-of-the-irish-republic",
+   "wq": "Q1198240",
+   "part": null,
+   "subject": {
+    "q": "Q7252739",
+    "label": "Provisional Government of the Irish Republic",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "The proclamation is made by the Provisional Government, hereby constituted, which will administer the civil and military affairs of the Republic in trust for the people, and is signed on its behalf by seven men.",
+   "source": [
+    {
+     "book": "proclamation-of-the-irish-republic",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "It is the Provisional Government’s own act, which constitutes it, signed on its behalf.",
+   "note": "The proclamation has no single author: it is signed by seven men on behalf of the Provisional Government.",
+   "judged": "2026-12-20",
+   "entry": false
+  },
+  {
+   "work": "proclamation-of-the-irish-republic",
+   "wq": "Q1198240",
+   "part": null,
+   "subject": {
+    "q": "Q1140152",
+    "label": "Irish Republic",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "Standing on the right of the people of Ireland to the ownership of Ireland, the signers proclaim the Irish Republic as a Sovereign Independent State and claim for it the allegiance of every Irishman and Irishwoman.",
+   "source": [
+    {
+     "book": "proclamation-of-the-irish-republic",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "The proclamation is the act that declares the Irish Republic.",
+   "note": "The proclamation has no single author: it is signed by seven men on behalf of the Provisional Government.",
+   "judged": "2026-12-20",
+   "entry": true
+  },
+  {
+   "work": "proclamation-of-the-irish-republic",
+   "wq": "Q1198240",
+   "part": null,
+   "subject": {
+    "q": "Q193689",
+    "label": "Easter Rising",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "Ireland, through us, summons her children to her flag and strikes for her freedom, through the Irish Republican Brotherhood, the Irish Volunteers and the Irish Citizen Army, the proclamation says, asserting the right in arms in the face of the world.",
+   "source": [
+    {
+     "book": "proclamation-of-the-irish-republic",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "It is the rising’s own declaration, made by the men who led it.",
+   "note": "The proclamation has no single author: it is signed by seven men on behalf of the Provisional Government.",
+   "judged": "2026-12-20",
+   "entry": true
+  },
+  {
+   "work": "anglo-irish-treaty",
+   "wq": "Q541191",
+   "part": null,
+   "subject": {
+    "q": "Q31747",
+    "label": "Irish Free State",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "By its first article Ireland is to have the same constitutional status in the British Empire as the Dominion of Canada and the other dominions, under the name of the Irish Free State, and the articles that follow set out its Parliament, its oath, its share of the public debt and its defence.",
+   "source": [
+    {
+     "book": "anglo-irish-treaty",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "The treaty is the agreement under which the Irish Free State is made.",
+   "note": "The treaty has no single author: it is signed by the British and the Irish delegations, whose names close it.",
+   "judged": "2026-12-20",
+   "entry": true
+  },
+  {
+   "work": "anglo-irish-treaty",
+   "wq": "Q541191",
+   "part": null,
+   "subject": {
+    "q": "Q26",
+    "label": "Northern Ireland",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "Articles 11 to 15 leave Northern Ireland outside the Free State’s powers for a month after ratification, let both Houses of its Parliament address His Majesty to keep the Act of 1920 in force there, and in that case set up a commission to settle the boundary.",
+   "source": [
+    {
+     "book": "anglo-irish-treaty",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "The treaty is the act that gives Northern Ireland its choice to stay out of the Free State and provides for the boundary between them.",
+   "note": "The treaty has no single author: it is signed by the British and the Irish delegations, whose names close it.",
+   "judged": "2026-12-20",
+   "entry": true
+  },
+  {
+   "work": "treaty-of-paris-1783",
+   "wq": "Q217450",
+   "part": null,
+   "subject": {
+    "q": "Q40949",
+    "label": "American Revolutionary War",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "Article 7 makes a firm and perpetual peace between his Britannic Majesty and the United States, ends all hostilities by sea and land, sets the prisoners on both sides at liberty and withdraws the British armies, garrisons and fleets.",
+   "source": [
+    {
+     "book": "treaty-of-paris-1783",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "The treaty is the peace that ends the war between Great Britain and the United States.",
+   "note": "The treaty has no single author: it is signed by the plenipotentiaries of the King and of the United States, whose names close it.",
+   "judged": "2026-12-20",
+   "entry": true
+  },
+  {
+   "work": "treaty-of-paris-1783",
+   "wq": "Q217450",
+   "part": null,
+   "subject": {
+    "q": "Q30",
+    "label": "United States",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "By Article 1 his Britannic Majesty acknowledges the United States, naming the thirteen, to be free, sovereign and independent States, and relinquishes all claims to their government, property and territory; Article 2 sets their boundaries.",
+   "source": [
+    {
+     "book": "treaty-of-paris-1783",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "The treaty is the act by which Great Britain acknowledges the independence of the United States and fixes their bounds.",
+   "note": "The treaty has no single author: it is signed by the plenipotentiaries of the King and of the United States, whose names close it.",
+   "judged": "2026-12-20",
+   "entry": true
+  },
+  {
+   "work": "declaration-of-sentiments",
+   "wq": "Q4156977",
+   "part": null,
+   "subject": {
+    "q": "Q2736155",
+    "label": "Seneca Falls Convention",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "The Declaration closes by calling for conventions to follow this one in every part of the country, and the resolutions are those the Convention adopted at Seneca Falls, the last offered at its final session.",
+   "source": [
+    {
+     "book": "declaration-of-sentiments",
+     "ch": 1
+    },
+    {
+     "book": "declaration-of-sentiments",
+     "ch": 2
+    }
+   ],
+   "confidence": "high",
+   "why": "It is the Convention’s own declaration and the resolutions it adopted, in their own words.",
+   "note": "The History of Woman Suffrage, whose printing the shelf holds, names four women as the writers of the declaration; the Convention adopted it.",
+   "judged": "2026-12-20",
+   "entry": false
+  },
+  {
+   "work": "declaration-of-sentiments",
+   "wq": "Q4156977",
+   "part": null,
+   "subject": {
+    "q": "Q205204",
+    "label": "women's suffrage",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The Declaration counts the denial of the elective franchise first among the wrongs done to women, and the ninth resolution makes it the duty of the women of the country to secure that franchise for themselves.",
+   "source": [
+    {
+     "book": "declaration-of-sentiments",
+     "ch": 1
+    },
+    {
+     "book": "declaration-of-sentiments",
+     "ch": 2
+    }
+   ],
+   "confidence": "high",
+   "why": "Its writers state the demand for the vote in their own voice, as women who claim it, and the Convention adopts it.",
+   "note": "The History of Woman Suffrage says the resolution on the franchise was the only one not adopted unanimously; the shelf leaves its editors’ account out.",
+   "judged": "2026-12-20",
+   "entry": false
+  },
+  {
+   "work": "treaty-of-waitangi",
+   "wq": "Q472802",
+   "part": null,
+   "subject": {
+    "q": "Q664",
+    "label": "New Zealand",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "By its first article the chiefs cede to the Queen all the rights and powers of sovereignty over their territories, by its second the Queen guarantees them their lands, forests and fisheries, and by its third she extends to the natives of New Zealand the rights of British subjects.",
+   "source": [
+    {
+     "book": "treaty-of-waitangi",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "The treaty is the act by which the Crown claims sovereignty over New Zealand and its chiefs accept it.",
+   "note": "The shelf holds the English text, the Waikato-Manukau sheet; the Māori text of the other eight sheets, Te Tiriti o Waitangi, is not on the shelf.",
+   "judged": "2026-12-20",
+   "entry": true
+  },
+  {
+   "work": "treaty-of-waitangi",
+   "wq": "Q472802",
+   "part": null,
+   "subject": {
+    "q": "Q9439",
+    "label": "Victoria",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "The preamble sets out that Her Majesty Victoria has empowered William Hobson, her Lieutenant-Governor, to treat with the chiefs, and he signs the articles in her name.",
+   "source": [
+    {
+     "book": "treaty-of-waitangi",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "The treaty is made in the Queen’s name, by the officer she empowered to make it.",
+   "note": "The treaty has no single author: its writers are Hobson, his secretary James Freeman and James Busby, as Wikisource names them, and it is signed by Hobson and the chiefs.",
+   "judged": "2026-12-20",
+   "entry": true
+  },
+  {
+   "work": "treaty-of-nanking",
+   "wq": "Q238262",
+   "part": null,
+   "subject": {
+    "q": "Q191282",
+    "label": "First Opium War",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "The treaty puts an end to the hostilities between the two countries, makes the Emperor pay for the opium given up at Canton in 1839 and for the expedition’s expenses, and withdraws the British forces from Nanking and the Grand Canal once the first payment is made.",
+   "source": [
+    {
+     "book": "treaty-of-nanking",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "The treaty is the peace that ends the war between Great Britain and China.",
+   "note": "The treaty has no single author: it is signed by the plenipotentiaries of the Queen and of the Emperor; the shelf holds its English text with the Queen’s ratification.",
+   "judged": "2026-12-20",
+   "entry": true
+  },
+  {
+   "work": "treaty-of-nanking",
+   "wq": "Q238262",
+   "part": null,
+   "subject": {
+    "q": "Q8646",
+    "label": "Hong Kong",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "By Article 3 the Emperor cedes the Island of Hong-Kong to the Queen, to be possessed in perpetuity and governed by such laws as she directs.",
+   "source": [
+    {
+     "book": "treaty-of-nanking",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "The treaty is the act by which Hong Kong Island is ceded to Britain.",
+   "note": "The treaty has no single author: it is signed by the plenipotentiaries of the Queen and of the Emperor; the shelf holds its English text with the Queen’s ratification.",
+   "judged": "2026-12-20",
+   "entry": true
   }
  ],
  "setAside": [

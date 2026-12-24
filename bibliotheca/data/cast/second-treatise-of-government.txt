@@ -1,0 +1,272 @@
+Second Treatise of Government: the cast — 178 names the lake does not know, seen at least once (Wikidata: 0 requests, 1625 answers from the cache)
+  resolved 86 into 83 records: 81 auto (fed to the lake), 2 review (fed once a human flips them); 59 unresolved; 33 skipped by the overrides
+  threshold 0.75; 105 overrides; era 1688–1690, names bound to 1690 (1690 for a name only a note uses)
+
+Auto: fed to the lake: 81
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.75  Q1130390   null                     state of nature (82)                            state of nature — hypothetical conditions of human life before society
+  0.80  Q1368      null                     money (20)                                      money — object or record accepted as payment
+  0.58  Q27636     null                     majority (18)                                   majority rule — decision rule that selects alternatives which have a majority
+  0.96  Q70899     person       –3074 BC    Adam (14)                                       Adam — first man according to the Abrahamic creation and religions such as Judaism, Christianity a
+  0.61  Q443783    person       1554–1600   Hooker (14) + Hook                              Richard Hooker — English bishop and Anglican Divine
+  0.72  Q7755      null                     constitution (13)                               constitution — set of fundamental principles or established precedents according to which a state 
+  0.75  Q22082330  null                     tyranny (13)                                    tyranny — behavior of an absolute ruler who is unrestrained by law, or one who has usurped a legit
+  0.74  Q828       place                    America (11)                                    Americas — North America and South America taken together as a single continent or landmass
+  0.72  Q773009    null                     equality (11)                                   equality — principle of equal treatment of individuals in terms of rights and obligations, taking 
+  0.71  Q8463      null                     slavery (11)                                    slavery — system under which people are treated as property to be bought and sold, and are forced 
+  0.63  Q200303    null                     inheritance (10)                                inheritance — practice of passing on property, position, or office upon the death, resignation, or
+  0.55  Q3568415   person       1546–1608   Barclay (7)                                     William Barclay — Scottish jurist (1546–1608)
+  0.83  Q707787    person       1588–1653   Robert (7) + Robert Filmer                      Robert Filmer — English political theorist (1588–1653)
+  0.83  Q1133523   person       1160 BC–1080 BC Jephtha (6)                                     Jephthah — biblical character (Judges)
+  0.72  Q180095    null                     tyrant (6)                                      tyrant — absolute ruler unrestrained by law or constitution
+  0.88  Q244912    person       741 BC–686 BC Hezekiah (5)                                    Hezekiah — King of Judah
+  0.82  Q9181      person                   Abraham (3)                                     Abraham — foundational legendary figure among adherents of the eponymous Abrahamic religions
+  0.88  Q41370     person       1040 BC–969 BC David (3)                                       David — king of Israel and Judah
+  0.46  Q179352    null                     despotical power (3)                            despotism — form of government
+  0.88  Q81422     person       2948 BC–1998 BC Noah (3)                                        Noah — biblical prophet, son of Lamech, major figure in the Book of Genesis
+  0.79  Q30914     person       763 BC–727 BC Ahaz (2)                                        Ahaz — king of Judah
+  0.46  Q10914393  polity       911 BC–609 BC Assyria (2)                                     Neo-Assyrian Empire — historical state in Mesopotamia
+  0.84  Q205365    person       3900 BC–3200 BC Cain (2)                                        Cain — brother-murderer of Abel in Abrahamic religions
+  0.86  Q1409      person       12–41       Caligula (2)                                    Caligula — third Roman emperor (37–41)
+  0.81  Q46        place                    Europe (2)                                      Europe — terrestrial continent located in north-western Eurasia
+  0.57  Q79972     person       1566–1625   James (2) + King James                          James VI and I — King of Scotland from 1567 to 1625, King of England and Ireland from 1603 to 1625
+  0.50  Q193567    null                     Polyphemus (2)                                  Polyphemus — giant son of Poseidon and Thoosa in Greek mythology
+  0.84  Q6577515   person       1102 BC–1014 BC Samuel (2)                                      Samuel — Biblical prophet and main figure of the First Book of Samuel
+  0.65  Q8161      null                     taxes (2)                                       tax — mandatory financial charge or other type of levy imposed on a taxpayer (an individual or leg
+  0.81  Q47231     person                   Ulysses (2)                                     Odysseus — legendary Greek king of Ithaca
+  0.54  Q7038835   person       1518–1592   Winzerus (2)                                    Ninian Winzet — Scottish writer
+  0.70  Q313421    person       3897 BC–3825 BC Abel (1)                                        Abel — male human biblical figure in Genesis 4, son of Adam and Eve
+  0.65  Q480279    person                   Abimelech (1)                                   Abimelech — male human biblical figure in Judges 8:31, king of Shechem
+  0.77  Q87        polity       331 BC–     Alexandria (1)                                  Alexandria — port city on the Mediterranean coast of Egypt
+  0.82  Q3561      place        944–        Algiers (1)                                     Algiers — capital city of Algeria
+  0.65  Q48        place                    Asia (1)                                        Asia — part of terrestrial continent, mainly in the northeastern quadrant
+  0.62  Q484830    null                     barter (1)                                      barter — immediate and direct reciprocal exchange of goods or services without use of money
+  0.57  Q7787637   person       1547–1616   Bilson (1)                                      Thomas Bilson — Anglican cleric, Bishop of Worcester and Bishop of Winchester
+  0.54  Q1197107   person       1210–1268   Bracton (1)                                     Henry de Bracton — 13th-century English jurist
+  0.62  Q715169    person       1506–1582   Buchanan (1)                                    George Buchanan — Scottish historian and humanist scholar (1506–1582)
+  0.51  Q193506    person       95 BC–46 BC Cato (1)                                        Cato the Younger — Roman statesman, general and writer (95–46 BC)
+  0.67  Q4526612   place                    Ceylon (1)                                      Sri Lanka — main island in the nation of Sri Lanka
+  0.22  Q714717    null         1505–       Christ College (1)                              Christ's College — college of the University of Cambridge
+  0.60  Q305016    null                     Decemviri (1)                                   decemviri — commission in the Roman Republic
+  0.72  Q23156     polity                   Devonshire (1)                                  Devon — ceremonial county of England
+  0.80  Q220822    person       1791 BC–1654 BC Esau (1)                                        Esau — in Genesis, the older son of Isaac and the brother of Jacob
+  0.75  Q830183    person       3760 BC–    Eve (1)                                         Eve — the first woman in the story of Genesis
+  0.77  Q555528    polity       1513–1818   Florida (1)                                     Spanish Florida — former Spanish possession in North America (1513–1763, 1783–1821)
+  0.46  Q568395    person       1394–1476   Fortescue (1)                                   John Fortescue — English jurist (c. 1394–1479)
+  0.49  Q334711    person       1539–1616   Garcilasso (1)                                  Inca Garcilaso de la Vega — Spanish chronicler (1539-1616)
+  0.79  Q176125    person       1252 BC–1152 BC Gideon (1)                                      Gideon — Judge in the Biblical Book of Judges
+  0.65  Q168225    place                    Hebron (1)                                      Hebron — Palestian city in the occupied West Bank
+  0.56  Q350321    person       900–        Hingar (1)                                      Ivar Ragnarsson — King of Jorvik
+  0.60  Q37621     person       1588–1679   Hobbs (1)                                       Thomas Hobbes — English philosopher (1588–1679)
+  0.75  Q102911    place                    Holland (1)                                     Holland — region and former province in the western Netherlands
+  0.74  Q1370586   person       1000–878    Hubba (1)                                       Ubba — Ninth-century Viking leader
+  0.61  Q506770    null                     Hymen (1)                                       Hymen — Greek god of marriage ceremonies
+  0.74  Q51669     polity                   Israelites (1)                                  Israelites — Iron Age Hebrew tribal people in Canaan
+  0.55  Q555476    person       1539–1600   Josephus Acosta (1)                             José de Acosta — Spanish missionary and writer (1539 or 1540–1600)
+  0.62  Q48685     polity       930 BC–586 BC Judah (1)                                       Kingdom of Judah — Israelite Kingdom, whose capital was Jerusalem and Hebron, c. 930–586 BCE
+  0.65  Q210853    person       101–        Justin (1)                                      Justin — Roman historian, 2nd century
+  0.70  Q129987    person       1650–1702   King William (1)                                William III of England — King of England, Scotland, and Ireland from 1689 to 1702 (1650–1702)
+  0.68  Q9353      person       1632–1704   Locke (1)                                       John Locke — English philosopher and physician (1632-1704)
+  0.57  Q219395    person       1800 BC–1700 BC Melchizedec (1)                                 Melchizedek — biblical person; King of Salem and priest of the Most High (Gen. 14)
+  0.52  Q79759     person       1608–1674   Milton (1)                                      John Milton — English poet and civil servant (1608–1674)
+  0.36  Q1755389   null                     Mispah (1)                                      Mizpah in Benjamin — city of the tribe of Benjamin referred to in the Hebrew Bible
+  0.58  Q20859012  null                     natural rights (1)                              natural rights — rights not contingent upon the laws and therefore universal and inalienable
+  0.81  Q1413      person       37–68       Nero (1)                                        Nero — fifth and last Roman Emperor of Julio-Claudian dynasty (54–68)
+  0.82  Q18813     work         100–        New Testament (1)                               New Testament — second division of the Christian biblical canon
+  0.39  Q1326430   null                     original compact (1)                            social contract — concept in political philosophy
+  0.46  Q1969790   person                   Palantus (1)                                    Phalanthus of Tarentum — son of Aratos in Greek mythology
+  0.53  Q3384533   person       1668–1747   Peter Coste (1)                                 Pierre Coste — French theologian (1668-1747)
+  0.62  Q193776    null                     Philistines (1)                                 Philistines — ancient people known for their conflict with the Israelites described in the Bible
+  0.65  Q7270      polity                   republic (1)                                    republic — form of government where the head of state is elected
+  0.55  Q15944872  place                    Seir (1)                                        Mount Seir — mountainous region stretching between the Dead Sea and the Gulf of Aqaba
+  0.74  Q5690      polity       900 BC–192 BC Sparta (1)                                      Sparta — city and city-state in ancient Greece
+  0.81  Q83406     person       103 BC–71 BC Spartacus (1)                                   Spartacus — Thracian gladiator who led a slave uprising against the Roman Republic
+  0.69  Q12560     polity       1302–1922   Turkish (1)                                     Ottoman Empire — empire with the monarchs from the Ottoman dynasty (1299–1922)
+  0.75  Q641       polity       421–        Venice (1)                                      Venice — capital city of Veneto, Italy
+  0.51  Q37594     person       1028–1087   William (1)                                     William the Conqueror — King of England from 1066 to 1087, Duke of Normandy from 1035 to 1087 (102
+  0.72  Q129165    person       519 BC–465 BC Xerxes (1)                                      Xerxes I — fifth Achaemenid emperor (486–465 BC)
+
+Review: not fed until a human flips them (overrides): 2
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.55  Q828       place                    American (1)                                    Americas — North America and South America taken together as a single continent or landmass
+        the name is one word of its name; undated; 267 sitelinks; 1 mention; next: Q141817 German Americans
+  0.56  Q1133523   person       1160 BC–1080 BC Jeptha (1)                                      Jephthah — biblical character (Judges)
+        the name is one word of its name; 1160 BC–1080 BC, before the era; 35 sitelinks; 1 mention; next: Q16131373 Daughter of Jephthah; held: a one-word name for an item known to 35 sites
+
+Book-only names: 21, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Hooker": 'Q443783', // Richard Hooker (in the shelf)
+  "Hook": 'Q443783', // Richard Hooker (in the shelf)
+  "America": 'Q828', // Americas (in the shelf)
+  "Barclay": 'Q3568415', // William Barclay (in the shelf)
+  "Robert": 'Q707787', // Robert Filmer (in the shelf)
+  "James": 'Q79972', // James VI and I (in the shelf)
+  "King James": 'Q79972', // James VI and I (in the shelf)
+  "Winzerus": 'Q7038835', // Ninian Winzet (in the shelf)
+  "Buchanan": 'Q715169', // George Buchanan (in the shelf)
+  "Cato": 'Q193506', // Cato the Younger (in the shelf)
+  "Fortescue": 'Q568395', // John Fortescue (in the shelf)
+  "Garcilasso": 'Q334711', // Inca Garcilaso de la Vega (in the shelf)
+  "Hingar": 'Q350321', // Ivar Ragnarsson (in the shelf)
+  "Hobbs": 'Q37621', // Thomas Hobbes (in the shelf)
+  "Judah": 'Q48685', // Kingdom of Judah (in the shelf)
+  "Locke": 'Q9353', // John Locke (in the shelf)
+  "Milton": 'Q79759', // John Milton (in the shelf)
+  "Mispah": 'Q1755389', // Mizpah in Benjamin (in the shelf)
+  "Palantus": 'Q1969790', // Phalanthus of Tarentum (in the shelf)
+  "Seir": 'Q15944872', // Mount Seir (in the shelf)
+  "William": 'Q37594', // William the Conqueror (in the shelf)
+
+Skipped by the overrides: 33
+  "God" (56) → Q302 Jesus Christ: the deity, not a person of history (not Jesus, the run's pick); God (Q190) has no Master Index entry and no book here tags him (24 December 2026)
+  "Eccl" (12) → Q170174 Papal States: the citation “Eccl. Pol.” (Hooker’s Ecclesiastical Polity), not the Papal States (24 December 2026)
+  "Pol" (12) → Q36 Poland: the citation “Eccl. Pol.”, not Poland (24 December 2026)
+  "English" (8) → Q34640 English Channel: the language and the adjective, not the English Channel (24 December 2026)
+  "Saul" (5) → Q9200 Paul the Apostle: “declares to Saul” (chapter VIII): the king of Israel; the cast’s search found no item for him, only Paul the Apostle, the run’s pick (24 December 2026)
+  "Americans" (3) → Q141817 German Americans: the native peoples of America (“several nations of the Americans”), not German Americans; no item of that sense is a kind the cast feeds (24 December 2026)
+  "Gen" (2) → Q71 Geneva: the citation “Gen.” (Genesis), not Geneva (24 December 2026)
+  "Lev" (2) → Q242478 Levoča: the citation “Lev.” (Leviticus), not Levoča (24 December 2026)
+  "Ammon" (1) → Q3805 Amman: “the children of Ammon” (chapter III): the Ammonites, a people; not Amman; no item of that sense the run could reach (24 December 2026)
+  "Britons" (1) → Q185103 Roman Britain: the Britons as a people (“the Saxons and Britons”), not Roman Britain (24 December 2026)
+  "Corrections" (1) → Q328616 corrections: a common word of the editor’s note (24 December 2026)
+  "Czar" (1) → Q16869 Constantinople: a title (“Czar, or Grand Seignior”), not Constantinople (24 December 2026)
+  "Danes" (1) → Q5064390 Daneș: the Danes as a people (“Hingar, or Hubba, the Danes”), not a Romanian commune (24 December 2026)
+  "Deo" (1) → Q40730 Demeter: Latin “solo Deo inferior”, not Demeter (24 December 2026)
+  "Deum" (1) → Q1201658 Deumar Geshe Tendzin Puntsok: Latin “secundum Deum” in Barclay’s words (24 December 2026)
+  "Divino" (1) → Q1792807 Divino: Latin “jure Divino”, not a Brazilian town (24 December 2026)
+  "Egyptian" (1) → Q173959 Al-Azhar University: an adjective (“Egyptian under-task-masters”) (24 December 2026)
+  "Eph" (1) → Q408673 Epistle to the Ephesians: the citation “Eph.” of Ephesians vi. 1; a book of the Bible cited by chapter is not a name to link (24 December 2026)
+  "European" (1) → Q46 Europe: an adjective (“an European prince”) (24 December 2026)
+  "Jotham" (1) → Q109920 Jotham: “Jotham upbraids the Shechemites” (Judges ix): the son of Gideon; Wikidata’s Jotham is the king of Judah of the same name; not linked (24 December 2026)
+  "Leviathan" (1) → Q192677 Leviathan: “the mighty Leviathan” (chapter VIII): the commonwealth, after Hobbes’s figure, not the sea monster; the book does not name Hobbes’s work (24 December 2026)
+  "Midian" (1) → Q755316 Midian: “the hands of Midian” (chapter VIII): the Midianites, a people; not Midian the son of Abraham (24 December 2026)
+  "Num" (1) → Q11052 Nümbrecht: Latin “Num illis”, not Nümbrecht (24 December 2026)
+  "Patriarch" (1) → Q159583 Holy See: “this their Patriarch” (preface): Filmer, by his book’s title; not the Holy See (24 December 2026)
+  "Patriarcha" (1) → Q172988 St Mark's Basilica: Filmer’s Patriarcha (1680), not St Mark’s Basilica; Wikidata’s search gave no item for the book (24 December 2026)
+  "Quid" (1) → Q109061 Guido Reni: Latin “Quid ergo”, not Guido Reni (24 December 2026)
+  "Romanum" (1) → Q2277 Roman Empire: Latin “senatum populumque Romanum” in Barclay’s words (24 December 2026)
+  "Salmanasser" (1) → Q310640 Shalmaneser V: “the armies of Salmanasser or Xerxes” (chapter VIII): Locke names no one Shalmaneser of the five, so none is linked (24 December 2026)
+  "Salus" (1) → Q20454 Saluzzo: the maxim “Salus populi suprema lex”, not Saluzzo (24 December 2026)
+  "Swiss" (1) → Q39 Switzerland: “between a Swiss and an Indian” (chapter II): a Swiss man, not the country (24 December 2026)
+  "Tim" (1) → Q83404 Timișoara: the citation “1 Tim.”, not Timișoara (24 December 2026)
+  "Vega" (1) → Q334711 Inca Garcilaso de la Vega: the name finder’s piece of “Garcilasso de la Vega” (24 December 2026)
+  "Ye" (1) → Q1953 Yerevan: the pronoun “Ye shall fear”, not Yerevan (24 December 2026)
+
+Unresolved: 59
+  "Indian" (5): no candidate fits: Q1415 Indiana (first dated 1816, after 1690); Q6346 Indianapolis (first dated 1821, after 1690); Q1091034 Indian Motorcycle (first dated 1901, after 1690)
+        c02-p09: …aws in England, France or Holland, are to an [Indian], but like the rest of the world, men without…
+  "Fourthly" (4): Wikidata has no item of that name
+        c11-p14: Sect. 141. [Fourthly], The legislative cannot transfer the power o…
+  "Ammonites" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p06: … determine the right between Jephtha and the [Ammonites], they had never come to a state of war: but …
+  "Observations" (3): no candidate fits: Q5480936 Les Observations de plusieurs singularitez et choses memorables (undated and little known (6 sitelinks): a namesake); Q7075441 Observations (dated 1959, after 1690); Q109297329 Observations made during a voyage round the world, on physical geography, natural history, and ethic philosophy (dated 1778, after 1690)
+        c00-p07: …hing more, but to advertise the reader, that [Observations] stands for Observations on Hobbs, Milton, &c…
+  "Edition" (2): no candidate fits: Q273837 Éditions du Cerf (first dated 1929, after 1690)
+        c00-p02: The present [Edition] of this Book has not only been collated with…
+  "Editor" (2): no candidate fits: Q16766305 Atom (first dated 2014, after 1690)
+        c00-p01: [Editor]’s note (1764)
+  "Ergone" (2): no candidate fits: Q134646033 Q134646033 (first dated 1987, after 1690)
+        c19-p28: …ion. His words are these. Quod siquis dicat, [Ergone] populus tyrannicae crudelitati & furori jugu…
+  "Exod" (2): no candidate fits: Q9190 Exodus (dated 1958, after 1690); Q24782163 Exopolysaccharide synthesis, ExoD (undated and little known (0 sitelinks): a namesake)
+        c04-p04: … the loss of an eye, or tooth, set him free, [Exod]. xxi.
+  "Horum" (2): no candidate fits: Q6095474 Horum Höyük (undated and little known (1 sitelinks): a namesake); Q121890683 Horumersiel harbour (undated and little known (1 sitelinks): a namesake); Q11078068 Rin Horuma (first dated 1976, after 1690)
+        c19-p28: …di non vim praeteritam ulciscenti jus habet. [Horum] enim alterum a natura est, ut vitam scilicet…
+  "Jews" (2): no candidate fits: Q104635702 Jews (undated and little known (0 sitelinks): a namesake); Q78691551 People (first dated 1919, after 1690)
+        c04-p04: I confess, we find among the [Jews], as well as other nations, that men did sell…
+  "Lord the Judge" (2): no candidate fits: Q1443642 Frank Layden (first dated 1932, after 1690); Q78655445 The Judge (first dated 1937, after 1690)
+        c03-p06: …e see he was forced to appeal to heaven. The [Lord the Judge] (says he) be judge this day between the chil…
+  "Monarchom" (2): no candidate fits: Q124680 Johannes Albrecht (first dated 1752, after 1690)
+        c19-p28: …istere cum reverentia possit, Barclay contra [Monarchom]. 1. iii. c. 8.
+  "Alexandriam" (1): Wikidata has no item of that name
+        c19-p38: …erempto utriusque ordinis electissimo quoque [Alexandriam] commigrare, ac ut populum uno ictu interimer…
+  "AND BE EXECUTIONER" (1): Wikidata has no item of that name
+        c02-p08: …ERY MAN HATH A RIGHT TO PUNISH THE OFFENDER, [AND BE EXECUTIONER] OF THE LAW OF NATURE.
+  "Assyrians" (1): no candidate fits: Q139722599 Assyrians in Modern Iraq: Negotiating Political and Cultural Space (dated 2022, after 1690)
+        c16-p23: …y of Ahaz and Hezekiah attentively, that the [Assyrians] subdued Ahaz, and deposed him, and made Heze…
+  "Buchanano" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c19-p28: …ic, vel ipsis adversariis judicibus, excepto [Buchanano], nullum nisi in patientia remedium superest.…
+  "Chap" (1): no candidate fits: Q2361780 Chapel-en-le-Frith (undated and little known (18 sitelinks): a namesake)
+        c06-p03: Sect. 54. Though I have said above, [Chap]. II. That all men by nature are equal, I can…
+  "Cheriquanas" (1): Wikidata has no item of that name
+        c08-p10: … troops, as they do this day in Florida, the [Cheriquanas], those of Brazil, and many other nations, wh…
+  "Christendom" (1): no candidate fits: Q133528649 Christendom (undated and little known (0 sitelinks): a namesake); Q5109164 Christendom Astray from the Bible (undated and little known (1 sitelinks): a namesake); Q1375200 Christendom or Europa (first dated 1799, after 1690)
+        c00-p04: …s more fully and clearly, than any prince in [Christendom]; and to justify to the world the people of E…
+  "Christian" (1): no candidate fits: Q160422 Theo van Doesburg (first dated 1883, after 1690); Q3675612 Christian (first dated 1943, after 1690); Q76349 Christian Gottfried Daniel Nees von Esenbeck (first dated 1776, after 1690)
+        c19-p44: …, does, if I mistake not, in his treatise of [Christian] subjection, acknowledge, that princes may fo…
+  "Common-wealths" (1): Wikidata has no item of that name
+        c06-p13: Sect. 62. [Common-wealths] themselves take notice of, and allow, that t…
+  "Creator" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p04: …ne cannot but admire the wisdom of the great [Creator], who having given to man foresight, and an a…
+  "Deut" (1): no candidate fits: Q16957 East Germany (first dated 1949, after 1690); Q9322 Deutsche Bahn (first dated 1988, after 1690); Q157537 Centre Party (first dated 1870, after 1690)
+        c06-p18: …he chastened them as a man chastens his son, [Deut]. viii. 5. i.e. with tenderness and affection…
+  "Draw-can-sirs" (1): Wikidata has no item of that name
+        c16-p04: … are the founders of such monarchies, arrant [Draw-can-sirs], and forget they had any officers and soldie…
+  "Drum Ecclesiastic" (1): Wikidata has no item of that name
+        c00-p04: …mes might not have reason to complain of the [Drum Ecclesiastic]. If any one, concerned really for truth, und…
+  "Editions" (1): no candidate fits: Q273819 Éditions Gallimard (first dated 1911, after 1690); Q273837 Éditions du Cerf (first dated 1929, after 1690); Q3237769 Libertalia (first dated 2007, after 1690)
+        c00-p02: … not only been collated with the first three [Editions], which were published during the Author’s Li…
+  "Englishman" (1): no candidate fits: Q5378706 Englishman River (undated and little known (7 sitelinks): a namesake); Q5378707 Englishman River (undated and little known (3 sitelinks): a namesake); Q28736310 Englishman (undated and little known (0 sitelinks): a namesake)
+        c08-p30: … politic he will unite himself to: for if an [Englishman]’s son, born in France, be at liberty, and ma…
+  "EVERY MAN HATH A RIGHT TO PUNISH THE OFFENDER" (1): Wikidata has no item of that name
+        c02-p08: …hief. And in the case, and upon this ground, [EVERY MAN HATH A RIGHT TO PUNISH THE OFFENDER], AND BE EXECUTIONER OF THE LAW OF NATURE.
+  "Finally" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p17: …all men, and all good means to be withstood. [Finally], they knew that no man might in reason take …
+  "French" (1): no candidate fits: Q142 France (first dated 1958, after 1690); Q30971 French Polynesia (first dated 1842, after 1690); Q691791 French River (undated and little known (14 sitelinks): a namesake)
+        c06-p24: …compliance; and is no more power than what a [French] man has over an English man, who by the hope…
+  "Gileadites" (1): Wikidata has no item of that name
+        c08-p18: …a. The Ammonites making war upon Israel, the [Gileadites] in fear send to Jephtha, a bastard of their …
+  "Grand Seignior" (1): Wikidata has no item of that name
+        c07-p16: … that such a man, however intitled, Czar, or [Grand Seignior], or how you please, is as much in the state …
+  "Grecian Christians" (1): Wikidata has no item of that name
+        c16-p19: …and of choice consent to. Who doubts but the [Grecian Christians], descendants of the ancient possessors of th…
+  "Improvements" (1): no candidate fits: Q106155895 Improvements at Westminster Act 1822 (undated and little known (0 sitelinks): a namesake); Q106255848 Improvements, Metropolis Act 1844 (undated and little known (0 sitelinks): a namesake); Q110719200 Improvements of Protein Function Annotations Using Structures (first dated 2008, after 1690)
+        c00-p02: …as the Advantage of his last Corrections and [Improvements], from a Copy delivered by him to Mr. Peter C…
+  "Indians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p17: …ect. 108. Thus we see, that the kings of the [Indians] in America, which is still a pattern of the …
+  "Jupiter" (1): no candidate fits: Q6314575 Jupiter (dated 2000, after 1690)
+        c19-p20: … governors, as much as you will, for sons of [Jupiter]; let them be sacred and divine, descended, o…
+  "Latines" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p02: …nt, but any independent community, which the [Latines] signified by the word civitas, to which the …
+  "Latins" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p25: …t honour and respect, and all that which the [Latins] called piety, which they indispensably owe t…
+  "Libertas" (1): no candidate fits: Q1418382 Libertas.eu (first dated 2008, after 1690); Q69042 Libertas Schulze-Boysen (first dated 1913, after 1690); Q12324376 Libertas (first dated 1986, after 1690)
+        c19-v35: —[Libertas] pauperis haec est: Pulsatus rogat, et pugnis…
+  "Mirrour" (1): Wikidata has no item of that name
+        c19-p44: …to Bracton, Fortescue, and the author of the [Mirrour], and others, writers that cannot be suspecte…
+  "Nam" (1): no candidate fits: Q1030 Namibia (first dated 1990, after 1690); Q111039 Namsos Municipality (first dated 1846, after 1690)
+        c19-p39: …raditum accepit, alienae ditioni mancipavit. [Nam] tunc quamvis forte non ea mente id agit popu…
+  "Nerone" (1): no candidate fits: Q104348650 Nerone (first dated 1991, after 1690); Q50386145 Nerone (undated and little known (0 sitelinks): a namesake); Q50386185 Nerone (undated and little known (0 sitelinks): a namesake)
+        c19-p38: …nus est, Si regnum disperdat, quemadmodum de [Nerone] fertur, quod is nempe senatum populumque Rom…
+  "Nulli" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c19-p38: …invadere jure suo suaque authoritate liceat? [Nulli] certe quamdiu rex manet. Semper enim ex divi…
+  "Praesentem" (1): Wikidata has no item of that name
+        c19-p28: …debita reverentia propter acceptam injuriam. [Praesentem] denique impetum propulsandi non vim praeteri…
+  "Preface" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p03: [Preface]
+  "Psal" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p01: …is very clear, that God, as king David says, [Psal]. cxv. 16. has given the earth to the childre…
+  "Pulsatus" (1): Wikidata has no item of that name
+        c19-v35: —Libertas pauperis haec est: [Pulsatus] rogat, et pugnis concisus, adorat, Ut liceat…
+  "Quapropter" (1): Wikidata has no item of that name
+        c19-p28: …r naturam est adversus regem concedi debere. [Quapropter] si rex non in singulares tantum personas ali…
+  "Sam" (1): no candidate fits: Q683 Samoa (first dated 1962, after 1690); Q1816301 Seattle Art Museum (first dated 1933, after 1690)
+        c08-p18: … before them, and to fight their battles, I. [Sam] viii. 20. God granting their desire, says to…
+  "Saxons" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c16-p04: … conquest could reach no farther than to the [Saxons] and Britons, that were then inhabitants of t…
+  "Scotch Annals" (1): Wikidata has no item of that name
+        c19-p43: …l. One example of this is to be found in the [Scotch Annals].
+  "Scotici" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c19-p39: …m relinquit, cujus rei exemplum unum annales [Scotici] suppeditant. Barclay contra Monarchom. 1. ii…
+  "Self-defence" (1): no candidate fits: Q1128266 Self-Defence of the Republic of Poland (first dated 1992, after 1690); Q7448252 Self Defence: Never, Never, Land Reconstructed and Bonus Beats (dated 2006, after 1690)
+        c19-p30: …or their preservation from injury? I answer: [Self-defence] is a part of the law of nature; nor can it b…
+  "Shechemites" (1): Wikidata has no item of that name
+        c08-p18: …neral six years. So when Jotham upbraids the [Shechemites] with the obligation they had to Gideon, who …
+  "Supreme Judge" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c19-p46: …ith him, and whether he should appeal to the [Supreme Judge], as Jeptha did.
+  "Talia" (1): no candidate fits: Q38 Italy (first dated 1946, after 1690); Q108622 Talia Shire (first dated 1946, after 1690); Q271616 Talia Balsam (first dated 1959, after 1690)
+        c19-p38: … ictu interimeret, unam ei cervicem optavit. [Talia] cum rex aliquis meditator & molitur serio, o…
+  "That I" (1): no candidate fits: Q106890143 That Is to Say (first dated 2018, after 1690); Q19887755 That Is It (first dated 1966, after 1690)
+        c00-p06: Secondly, [That I] shall not take railing for arguments, nor th…
+  "Whensoever" (1): Wikidata has no item of that name
+        c19-p17: …ded for all men, against force and violence. [Whensoever] therefore the legislative shall transgress t…
+  "Whoso" (1): no candidate fits: Q57967241 Who's On First (first dated 2015, after 1690)
+        c02-p11: …n this is grounded that great law of nature, [Whoso] sheddeth man’s blood, by man shall his blood…

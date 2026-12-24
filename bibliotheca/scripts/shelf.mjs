@@ -7847,6 +7847,329 @@ export const SHELF = [
       Bodmin: 'Q889888', Alliance: 'Q17056522', 'Sepoy insurrection': 'Q129864',
     },
   },
+  /* ---------- Step 8, new books: the ready list's batch 2 (24 December 2026): political thought from Project Gutenberg
+     ----------
+     Locke's Second Treatise, Machiavelli's Discourses in Thomson's English, Mill's Representative Government, Bagehot's
+     English Constitution and Tocqueville's Old Regime in Reeve's English, each whole from its Gutenberg file. */
+  /* Locke's Second Treatise of Government ("An Essay concerning the True Original, Extent and End of Civil Government"),
+     the second of the Two Treatises (London, 1690), from the London reprint of 1764 ("reprinted, the sixth time, by A.
+     Millar …", whose title page the file gives as MDCCLXIII; English Wikisource's Two Treatises of Government (1764),
+     revision 16236133, read 24 December 2026, dates the printing 1764), with its unsigned editor's note: Project
+     Gutenberg eBook #7370. Its transcriber's paragraph, which says the text was recovered from C. B. Macpherson's
+     edition of 1980 and that none of his edition is included, is the Gutenberg's own and is left out (`start`). The First
+     Treatise is not here: no whole free text of it was found (Wikisource's Book I of the 1764 edition lacks its first four
+     chapters and is marked incomplete). */
+  {
+    slug: 'second-treatise-of-government',
+    title: 'Second Treatise of Government',
+    author: { name: 'John Locke', qid: 'Q9353', born: 1632, died: 1704 },
+    translator: null,
+    // The work: Wikidata Q231949, the Two Treatises, written by 1689 and published in 1690 (its inception 1689, its
+    // publication date 1690; read through the cast's client, 24 December 2026; English Wikisource's page says "originally
+    // published anonymously in 1689", the first edition being dated 1690). Its era runs from the Revolution of 1688 that
+    // its preface defends ("our great restorer, our present King William") to the first edition.
+    work: { qid: 'Q231949', written: 1689, published: 1690 },
+    era: [1688, 1690],
+    gutenberg: 7370,
+    published: 1764,
+    edition: 'the London reprint of 1764, with its editor’s note',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'John Locke died on 28 October 1704 (Project Gutenberg, eBook #7370, gives 1632–1704; Wikidata Q9353, date of death, through the '
+        + 'cast’s client; both read 24 December 2026), so the last term in Ireland and the UK (life plus 70 years: Copyright and Related Rights '
+        + 'Act 2000, s.24; CDPA s.12) ended on 31 December 1774. The text is the London reprint of 1764, whose short editor’s note is unsigned '
+        + 'and of that year, and every work published before 1931 is in the public domain in the United States. The Gutenberg transcriber’s '
+        + 'paragraph, which names C. B. Macpherson’s edition of 1980 as the copy the text was recovered from and says that none of that '
+        + 'edition is included, is left out. The Project Gutenberg licence allows the text to be used freely once its header, footer and '
+        + 'licence are removed (gutenberg.org/policy/license.html).',
+      checked: '2026-12-24',
+    },
+    // No position: the site's course does not name Locke or the book (fe/learning, searched 24 December 2026), and no source
+    // read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // Chapter 0 holds the editor's note of 1764 and Locke's preface, each under its own heading; the title page and the
+    // Gutenberg's own matter go (`start`), and so does the label "Book II" (`drop`): the Second Treatise is the book. Then
+    // the nineteen chapters, each with its title in capitals in the block after its number (chapter I's is the treatise's
+    // own title, as the file sets it). The editor's note runs on from its label in the file (`fix`: set apart, as the
+    // heading it is); the enumeration of section 1 and of section 213 carries an HTML italic tag in the plain text, which
+    // goes (`fix`: "(<i>1</i>)" is "(1)"); the lines of Juvenal in section 235 stand between the file's "/*" and "*/"
+    // (with a "[4]" that refers to no note: the file has none), which go too, and the verse keeps its lines (`keep`).
+    // Hooker's long quotations are indented in the file and are prose (`verse`: false). No notes.
+    layout: {
+      start: /^1764 EDITOR’S NOTE/,
+      fix: [
+        ['1764 EDITOR’S NOTE The present Edition', '1764 EDITOR’S NOTE\n\nThe present Edition'],
+        ['(<i>1</i>)', '(1)', 2], ['(<i>2</i>)', '(2)', 2], ['(<i>3</i>)', '(3)', 2], ['(<i>4</i>)', '(4)'],
+        ['/*[4]\n      -----Libertas', '      --Libertas'], ['inde reverti.\n*/', 'inde reverti.'],
+      ],
+      end: /^FINIS\.$/,
+      drop: [/^Book II$/],
+      front: {
+        title: 'Editor’s note and preface',
+        pieces: [{ heading: /^1764 EDITOR’S NOTE$/, title: 'Editor’s note (1764)' }, { heading: /^PREFACE$/, title: 'Preface' }],
+      },
+      chapter: { heading: /^CHAPTER\. ([IVX]+)\.$/, title: 'next', count: 19 },
+      verse: false, keep: [/^\s*--Libertas/],
+    },
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // The book's own names for the cast's men and places (its report, "Book-only names", 24 December 2026): surnames
+      // other books give other men (Hooker, Barclay, Buchanan, Fortescue, Cato, Milton), Locke's and Filmer's spellings
+      // (Hobbs, Garcilasso, Hingar, Palantus, Mispah, Winzerus), the given names that stand for one man here (Sir Robert is
+      // Filmer; "king James the first"; "that William had a right to make war on this island" is the Conqueror), and
+      // America, the continent ("in the beginning all the world was America").
+      Hooker: 'Q443783', Hook: 'Q443783', America: 'Q828', American: 'Q828', Barclay: 'Q3568415', Robert: 'Q707787',
+      James: 'Q79972', 'King James': 'Q79972', Winzerus: 'Q7038835', Buchanan: 'Q715169', Cato: 'Q193506',
+      Fortescue: 'Q568395', Garcilasso: 'Q334711', Hingar: 'Q350321', Hobbs: 'Q37621', Locke: 'Q9353', Milton: 'Q79759',
+      Mispah: 'Q1755389', Palantus: 'Q1969790', Seir: 'Q15944872', William: 'Q37594', Jeptha: 'Q1133523',
+      // Judah, the kingdom, kept to the book as Gibbon's fifth volume keeps it (the cast's local name).
+      Judah: 'Q48685',
+      // Spain, Brazil and Mexico (chapters V and VIII) are dated by Wikidata after 1690, the states of today.
+      ...untag('Spain', 'Brazil', 'Mexico'),
+      // Locke's "law of nature", fifty times, is natural law, which the lake has (Q29524) and tags once here under that name.
+      'law of nature': 'Q29524',
+    },
+  },
+  /* Machiavelli's Discourses on the First Decade of Titus Livius, in Ninian Hill Thomson's translation (London: Kegan
+     Paul, Trench & Co., 1883, as its title page in the file says), Project Gutenberg eBook #10827. The whole of it:
+     Thomson's dedication to Pasquale Villari, Machiavelli's letter to Zanobi Buondelmonti and Cosimo Rucellai, and the
+     three books (60, 33 and 49 chapters; the first two with their prefaces), with Thomson's seventeen notes. */
+  {
+    slug: 'discourses-on-livy',
+    title: 'Discourses on the First Decade of Titus Livius',
+    author: { name: 'Niccolò Machiavelli', qid: 'Q1399', born: 1469, died: 1527 },
+    translator: { name: 'Ninian Hill Thomson', died: 1921 },
+    // The work: Wikidata Q924424, published in 1531 (read through the cast's client, 24 December 2026); English
+    // Wikipedia's Discourses on Livy (revision 1386022069, read 24 December 2026) dates the writing to about 1517 and
+    // the printing, posthumous and with papal privilege, to 1531, which bound the era.
+    work: { qid: 'Q924424', written: 1517, published: 1531 },
+    era: [1517, 1531],
+    gutenberg: 10827,
+    published: 1883,
+    edition: 'Ninian Hill Thomson’s translation (London: Kegan Paul, Trench & Co., 1883)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Machiavelli died in 1527 and the translator Ninian Hill Thomson in 1921 (Project Gutenberg, eBook #10827, gives Machiavelli '
+        + '1469-1527 and Thomson, Ninian Hill, 1830-1921; Wikidata Q1399 and Q18912360, date of death, through the cast’s client; English '
+        + 'Wikisource, Author:Ninian Hill Thomson, revision 14461101, lists this translation of 1883; all read 24 December 2026), so the last '
+        + 'term in Ireland and the UK (life plus 70 years: Copyright and Related Rights Act 2000, s.24; CDPA s.12) ended on 31 December '
+        + '1991. The translation was published in London in 1883, and every work published before 1931 is in the public domain in the '
+        + 'United States. The Project Gutenberg licence allows the text to be used freely once its header, footer and licence are removed '
+        + '(gutenberg.org/policy/license.html).',
+      checked: '2026-12-24',
+    },
+    // No position: the site's course places Machiavelli by The Prince (fe/learning/politics.md) and does not name the
+    // Discourses (searched 24 December 2026); no source read for this entry places the Discourses on the line from left
+    // to right, and The Prince's own entry has none.
+    positionNone: 'applies-none',
+    // The file: its title page; Thomson's dedication ("TO PROFESSOR PASQUALE VILLARI."), then its own list of contents
+    // (from "BOOK I." to Machiavelli's letter: `skip`), the letter, whose heading stands in four blocks ("NICCOLÒ
+    // MACHIAVELLI" / "TO" / "ZANOBI BUONDELMONTI AND COSIMO RUCELLAI" / "HEALTH.", joined as one by `fix`), a half-title
+    // (`drop`), and the three books, each "BOOK I." and so on, the first two with a "PREFACE." before chapter I (kept as
+    // the book's introduction, chapter 100 and 200). The two dedications are chapters 0 and 1, each keeping its own
+    // salutation as its first paragraph. A chapter's heading is "CHAPTER I.—" and its title in italics, over one or two
+    // lines (Book II's "CHAPTER XXXV—" lacks its full stop, and Book III's "Chapter XXII.—" is set in lower case).
+    // Thomson's notes are blocks "[1]" … "[17]" after the paragraph whose "[n]" they gloss (the Latin or Italian of a
+    // quotation, a reference); the six quotations of verse in the text (Dante, Virgil twice, Juvenal twice and the
+    // Rappresentazione di San Giovanni e Paolo) are set as verse (`keep`), and nothing else is (`verse`: false).
+    layout: {
+      start: /^TO PROFESSOR PASQUALE VILLARI\.$/,
+      fix: [['NICCOLÒ MACHIAVELLI\n\nTO\n\nZANOBI BUONDELMONTI AND COSIMO RUCELLAI\n\nHEALTH.', 'NICCOLÒ MACHIAVELLI TO ZANOBI BUONDELMONTI AND COSIMO RUCELLAI HEALTH.']],
+      skip: [{ from: /^BOOK I\.$/, to: /^NICCOLÒ MACHIAVELLI TO ZANOBI/ }],
+      sections: [
+        { heading: /^TO PROFESSOR PASQUALE VILLARI\.$/, n: 0, title: 'Translator’s dedication', keep: true },
+        { heading: /^NICCOLÒ MACHIAVELLI TO ZANOBI/, n: 1, title: 'Dedication', keep: true },
+      ],
+      drop: [/^DISCOURSES$/, /^ON THE FIRST DECADE OF$/, /^TITUS LIVIUS\.$/],
+      part: { heading: /^BOOK ([IVX]+)\.$/, label: 'Book', title: 'none', count: 3 },
+      intro: { title: 'Preface', drop: /^PREFACE\.$/ },
+      chapter: { heading: /^(?:CHAPTER|Chapter) ([IVXL]+)\.?—(.*)$/, title: 'line', within: true, case: 'text' },
+      // III.49's title is two phrases: "…has constant need of new Ordinances. Of the services in respect of which…".
+      stops: true,
+      notes: 'bracket',
+      verse: false,
+      keep: [/^“(?:Seldom through the boughs|To arms shall Tullus|If then, by chance|Came luxury more mortal|Few tyrants die|A prince’s acts)/],
+      end: /^THE END\.$/,
+    },
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // The states of Machiavelli's own time, as in the Prince (the same author, writing in the same years, and the
+      // Prince's entry gives the reasons): the kingdoms of France and Spain, the Old Swiss Confederacy, the Empire's
+      // German lands, Ancient Egypt, the Papal States ("the Church", which "has kept and still keeps Italy divided",
+      // I.12), and the Italian states under the names the lake has them by, with their peoples. Rome is Ancient Rome,
+      // kings, republic and emperors alike (Romulus, the decemvirs, Cæsar, "the twenty-six emperors", I.10), and the
+      // bare "Republic" is a form of state, not the party of 2021 the lake has under the word.
+      France: 'Q70972', French: 'Q70972',
+      Spain: 'Q80702', Spaniards: 'Q80702',
+      Switzerland: 'Q435583', Swiss: 'Q435583',
+      Germany: 'Q12548', Germans: 'Q12548',
+      Egypt: 'Q11768',
+      Church: 'Q170174',
+      Rome: 'Q1747689', Romans: 'Q1747689',
+      Republic: null,
+      Milan: 'Q153529', Milanese: 'Q153529',
+      Venice: 'Q4948', Venetians: 'Q4948',
+      Florence: 'Q148540', Florentines: 'Q148540',
+      Pisa: 'Q1365493', Pisans: 'Q1365493', Pisan: 'Q1365493',
+      Turks: 'Q12560',
+      // The peoples of the Greek and Punic states the lake has: Athens, Sparta (Lacedæmon), Carthage.
+      Athenians: 'Q844930', Spartans: 'Q5690', Spartan: 'Q5690', Lacedæmonians: 'Q5690', Carthaginians: 'Q2429397',
+      // "The Cardinal S. Giorgio" (III.6) is Raffaele Riario, as the Prince's San Giorgio is (the cast's placed record).
+      'S. Giorgio': 'Q966188',
+      // The book's own names, which the cast feeds without them ("local" in its overrides,
+      // bibliotheca/data/cast/discourses-on-livy.json, each with its reason): given names and surnames that mean other
+      // men in other books, and names the lake gives another thing.
+      Brutus: 'Q223440', Cyrus: 'Q8423', Foix: 'Q375973', Naples: 'Q173065', Decius: 'Q374579', Pausanias: 'Q457994',
+      Hieronymus: 'Q2485987', Perseus: 'Q207363', Dion: 'Q457885', Dionysius: 'Q332750', Varro: 'Q315274',
+      'Cæsar': 'Q1048', Camillus: 'Q294862', Appius: 'Q1051213', Livius: 'Q2039', 'Cannæ': 'Q179591',
+      Antonius: 'Q51673', Antiochus: 'Q3365', Piero: 'Q289104', Thebes: 'Q11225429', Clearchus: 'Q984187',
+      Hanno: 'Q313555', Cleomenes: 'Q310811', Ferdinand: 'Q12860', Ferrando: 'Q437838', Francis: 'Q129857',
+      Tullius: 'Q1541', Antonio: 'Q88171650', Bajazet: 'Q165983', Cato: 'Q180081', Claudius: 'Q441191',
+      Hiero: 'Q313675', Lodovico: 'Q236853', Ottaviano: 'Q3887170', Pontius: 'Q1969622', Servius: 'Q192998',
+      Agis: 'Q299479', Giuliano: 'Q298877', Guglielmo: 'Q1109231', Herod: 'Q51672', Sextus: 'Q456931',
+      Spurius: 'Q444151',
+      // And the names the cast keeps the book's by its own rule (a given name, or a title before one, that Wikidata does
+      // not give the man; the cast report's "Book-only names"), each the man the cast's record says.
+      Scipio: 'Q2253', Numa: 'Q200031', Pompilius: 'Q200031', Torquatus: 'Q714821', Florentine: 'Q148540',
+      Marius: 'Q177975', Tullus: 'Q200859', Pandolfo: 'Q432036', 'King Louis': 'Q58514', Louis: 'Q58514',
+      'Pope Julius': 'Q80516', Virginius: 'Q3655836', Lorenzo: 'Q177854', Piso: 'Q469118', Charles: 'Q134452',
+      Cosimo: 'Q48544', Turk: 'Q12560', Ancus: 'Q206741', 'Emperor Commodus': 'Q1434', 'Emperor Severus': 'Q1442',
+      'King Ferdinand': 'Q437838', 'King Ferrando': 'Q437838', Selim: 'Q494660', Collatinus: 'Q353188',
+      Castruccio: 'Q1049990', Dante: 'Q1067', 'Pope Leo': 'Q49237', Porsenna: 'Q346588', Biondo: 'Q434834',
+      Caterina: 'Q80992', Demetrius: 'Q59734', 'Emperor Maximilian': 'Q150726', Mahomet: 'Q9458', Maximinus: 'Q1777',
+      Quintianus: 'Q353938', Regillus: 'Q1644792', Tigranes: 'Q201303',
+      Capitol: 'Q34925', Parthians: 'Q1986139',
+      // Two places named for the battles fought at them (III.40, III.18), each standing once.
+      'Lake of Thrasymene': 'Q207250', 'Santa Cecilia': 'Q330',
+      // Gallia is Gaul, as the lake already has it; the cast does not feed the name, so that Gibbon's notes keep it.
+      Gallia: 'Q38060',
+      // Names kept to the book, as other books keep them (the cast's local names, so that no other book's terms change), with
+      // the longer names that hold them; the Alexander of II.31's second paragraph is Alexander of Epirus, of its first.
+      Alexander: 'Q8409', 'Alexander the Great': 'Q8409', 'Alexander of Epirus': 'Q335658', 'Pope Alexander VI': 'Q108316',
+      ...at('Alexander', 'Q335658', 'c231-p02'),
+      Sylla: 'Q483783', Heraclea: 'Q302511', 'Leonidas of Heraclea': 'Q20100896', Sibylline: 'Q664251', Antium: 'Q241717',
+      'Francis I': 'Q129857',
+      // The whole names the reader would otherwise split (the cast's untagged-names test): Titus Tatius the Sabine and
+      // Timoleon of Corinth are those men; Selim is the Grand Turk of III.35; the Thebans of I.21 are Thebes; and these are
+      // other men, a title or a work than the shorter name tagged inside them would say (Cneus Pompilius Lenas is not
+      // Numa, Luca d’Antonio Albizzi not Lucca, Tiberius Gracchus not the emperor Tiberius, nor Titus Ottacilius the emperor
+      // Titus, Lodovico della Mirandola not Ludovico Sforza, Pagolo Antonio Soderini not Piero; the Egyptian Hercules,
+      // the Lucumo, a title, the heraldic Lion, the Val di Tevere and the First Decade, Livy's books, have no entry here),
+      // with "Florentines Avere", the file's misprint, and Antipater, whom the lake does not hold.
+      'Titus Tatius the Sabine': 'Q960039', 'Timoleon of Corinth': 'Q451587', 'Grand Turk': 'Q494660', Thebans: 'Q11225429',
+      ...untag('Cneus Pompilius Lenas', 'Luca d’Antonio Albizzi', 'Tiberius Gracchus', 'Titus Ottacilius', 'Lodovico della Mirandola',
+        'Pagolo Antonio Soderini', 'Egyptian Hercules', 'Lucumo of Clusium', 'Lion of Florence', 'Val di Tevere', 'First Decade',
+        'Florentines Avere', 'Antipater the Macedonian'),
+      // The river Po (III.18): the tagger takes no proper name under three letters from the dictionary, so its place is given it.
+      ...at('Po', 'Q643', 'c318-p01'),
+      // Brutus is Lucius Junius Brutus but where he is Marcus: the Brutus praised because Caesar could not be reproached
+      // (I.10), "the authority and austere virtue of Brutus, backed by all the legions of the East" (I.17, beside "the
+      // first Brutus"), and Brutus with Cassius against Caesar and at Philippi (III.6, III.18).
+      ...at('Brutus', 'Q172248', 'c110-p02', 'c117-p03#1', 'c306-p07', 'c306-p37', 'c318-p01#1', 'c318-p01#2'),
+      // The Antonius of I.29 is Antonius Primus, Vespasian's general, named in full first in the paragraph.
+      ...at('Antonius', 'Q712981', 'c129-p04#2', 'c129-p04#3', 'c129-p04#4'),
+      // The Hanno who aspired to the tyranny of Carthage (III.6, from Justin) is not Hanno the Great; no item is found
+      // for him. The consulship "of Papirius Cursor, son to the first Papirius" (II.2) is the son's, whom the cast does
+      // not feed. The Appius Claudius of III.11, III.19 (Quintius' colleague, harsh to his soldiers) and III.33 are later
+      // Claudii than the decemvir.
+      ...untag('c306-p42: Hanno', 'c306-p44: Hanno', 'c202-p10: Papirius Cursor', 'c311-p01: Appius Claudius',
+        'c319-p01: Appius Claudius', 'c319-p01: Appius #2', 'c319-p04: Appius #1', 'c319-p04: Appius #2',
+        'c333-p04: Appius Claudius'),
+      // Events named by the whole phrase (24 December 2026); each is the cast's placed record.
+      ...at('battle of Ravenna', 'Q1137980', 'c216-p07', 'c217-p07'),
+      ...at('battle of Novara', 'Q661940', 'c218-p06', 'c219-p01'),
+      ...at('battle of Philippi', 'Q335330', 'c318-p01'),
+      ...at('battle of Cannæ', 'Q179591', 'c218-p02', 'c337-p05'),
+      ...at('battle of Vailà', 'Q1754732', 'c331-p04'),
+      ...at('conspiracy of the Pazzi', 'Q772874', 'c306-p29'),
+      ...at('conspiracy of Piso', 'Q1268528', 'c306-p16', 'c306-p18'),
+      ...at('conspiracy of Catiline', 'Q1051202', 'c306-p42'),
+      ...at('rout at the Allia', 'Q655777', 'c229-p04'),
+      ...at('war of Urbino', 'Q1146897', 'c210-p03'),
+    },
+  },
+  /* Mill's Considerations on Representative Government (London: Parker, Son, and Bourn, 1861: the publisher is not
+     on a page read for this entry and is not used; the year is Wikidata's and Wikipedia's, below), in the text of
+     Project Gutenberg eBook #5669, which names no edition. The words are Mill's alone: his preface, the eighteen
+     chapters and his eleven footnotes, which the Gutenberg's producers moved to the end and numbered (their notes on
+     italics and on the footnotes are left out). */
+  {
+    slug: 'representative-government',
+    title: 'Considerations on Representative Government',
+    author: { name: 'John Stuart Mill', qid: 'Q50020', born: 1806, died: 1873 },
+    translator: null,
+    // The work: Wikidata Q5163201, published in 1861 (its publication date, read through the cast's client, 24 December
+    // 2026; English Wikipedia's article, revision 1384343870, read the same day, gives 1861 too). Its era runs from 1859,
+    // the year of On Liberty (on this shelf), which the book's ninth note cites, to its publication.
+    work: { qid: 'Q5163201', written: 1861, published: 1861 },
+    era: [1859, 1861],
+    gutenberg: 5669,
+    published: 1861,
+    edition: 'the Project Gutenberg text, which names no edition, with Mill’s preface',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'John Stuart Mill died on 8 May 1873 (Project Gutenberg, eBook #5669, gives 1806–1873, read 24 December 2026; Wikidata Q50020, '
+        + 'as for On Liberty), so the last term in Ireland and the UK (life plus 70 years: Copyright and Related Rights Act 2000, s.24; CDPA '
+        + 's.12) ended on 31 December 1943. The book was published in 1861 (Wikidata Q5163201; English Wikipedia), and every work published '
+        + 'before 1931 is in the public domain in the United States; the Gutenberg text names no edition, and every word of it is Mill’s, who '
+        + 'died in 1873. The producers’ notes on italics and footnotes are left out. The Project Gutenberg licence allows the text to be used '
+        + 'freely once its header, footer and licence are removed (gutenberg.org/policy/license.html).',
+      checked: '2026-12-24',
+    },
+    // No position: the site's course teaches Mill by On Liberty alone (fe/learning/politics.md, "Thinkers of the centre"),
+    // not by this book, and no source read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // Chapter 0 is Mill's preface; the title page, the producers' notes and the list of contents go (`start`, `skip`).
+    // Then the eighteen chapters, each with its title on its heading's line, in Title Case (`case`: 'text'). The eleven
+    // notes stand at the end of the file under "Footnotes:", each "[Footnote n: …]", their marks "[n]" in the text
+    // (`notes`: 'end', its list line as the builder reads it: `fix`); the fourth mark stands on a line of its own after
+    // the quotation it closes, and is set at that quotation's end (`fix`); the closing "The End" goes (`drop`).
+    // "Inapplicable" stands only in chapter IV's title, so the text gives it no case of its own (`lower`); "Chamber" keeps
+    // the capital Mill gives it ("a second Chamber").
+    layout: {
+      start: /^Preface$/,
+      fix: [['desirable."\n[4]\n', 'desirable." [4]\n'], ['\nFootnotes:\n', '\nFOOTNOTES:\n']],
+      skip: [{ from: /^LIST OF CONTENTS$/, to: /^Chapter I--/ }],
+      drop: [/^The End$/],
+      front: { title: 'Preface', pieces: [{ heading: /^Preface$/, title: 'Preface' }] },
+      chapter: { heading: /^Chapter ([IVX]+)--(.+)$/, title: 'line', count: 18, case: 'text' },
+      lower: ['Inapplicable'],
+      notes: 'end', verse: false,
+    },
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // Places and states, as in On Liberty (Mill, 1859) where the two books meet: England is the country, Europe takes
+      // "European" and "the Continent"; France and India, whose items in the lake are the modern states, stay untagged.
+      // America here is the United States, whose constitution, Congress and parties the book discusses (chapters VII,
+      // IX, XIII, XVII), with its people and "the American Republic". Rome is ancient Rome; the Athenians are Classical
+      // Athens; Venice beside Rome's aristocracy is the Republic (chapter VI).
+      England: 'Q21', European: 'Q46', Continent: 'Q46',
+      America: 'Q30', Americans: 'Q30', 'American Republic': 'Q30',
+      Roman: 'Q1747689', Romans: 'Q1747689', Athenian: 'Q844930', Athenians: 'Q844930', Venice: 'Q4948',
+      // The longer names those words stand in keep their own entries, and "Spanish America" and "Gallo-Roman" none.
+      'North America': 'Q49', 'South America': 'Q18', 'Roman Catholic': 'Q9592', 'Roman Senate': 'Q130614',
+      'Spanish America': null, 'Gallo-Roman': null,
+      // Great Britain in 1861 is the United Kingdom of Great Britain and Ireland ("the aristocracy of Great Britain",
+      // chapter VI), not the kingdom of 1707–1800; "the House" alone is the House of Commons or the House a sentence has
+      // just named, never the American House the lake gives the word, so it is left untagged.
+      'Great Britain': 'Q174193', House: null, 'North American Indians': null,
+      // Names kept to the book, as other books keep them (the cast's local names, so that no other book's terms change).
+      Naples: 'Q173065', Richelieu: 'Q26702', 'Cardinal Richelieu': 'Q26702', Roebuck: 'Q6219504', Jesuit: 'Q36380',
+      Tocqueville: 'Q140694', Disraeli: 'Q82006',
+      // Canada (chapter XVIII) is the colony of 1861; the lake's Canada is dated from 1867.
+      ...untag('Canada'),
+      // The whole names the reader would otherwise split (the cast's untagged-names test): the Lords of the Admiralty are
+      // not the House of Lords, and the Bourbons of Naples are a house the lake has no entry for; the Corporation of the
+      // City of London is the City's.
+      ...untag('Lords of the Admiralty', 'Bourbons of Naples'), 'Corporation of the City of London': 'Q23311',
+      // The book's own names, which the cast feeds without them (its report's "Book-only names", each the man the cast's
+      // record says, bibliotheca/data/cast/representative-government.json).
+      Hare: 'Q2352949', Bentham: 'Q60887', Bright: 'Q176524', Clive: 'Q162296', Coleridge: 'Q82409', Holland: 'Q170072',
+      Blackstone: 'Q332449', Breckinridge: 'Q273212', Cobden: 'Q333072', Colbert: 'Q188971', Edward: 'Q5236',
+      Elizabeth: 'Q7207', Fraser: 'Q1451361', Jefferson: 'Q11812', John: 'Q129308', Lincoln: 'Q91', Lorimer: 'Q1680721',
+      Mohammed: 'Q9458', Richard: 'Q81000',
+    },
+  },
   /* Keynes's Economic Consequences of the Peace (London: Macmillan, December 1919), in the first American edition (New
      York: Harcourt, Brace and Howe, 1920), whose figures are in dollars: Project Gutenberg eBook #15776. The words are
      Keynes's alone; his preface is dated November 1919. */
@@ -14804,6 +15127,9 @@ const DEATH_SOURCES = {
   'Friedrich von Wieser': wd('Q84482', 1926),
   'John Stuart Mill': wdDec('Q50020', 1873, 'Author:John Stuart Mill'),
   'W. L. Courtney': wdDec('Q8014491', 1928, 'Author:William Leonard Courtney'),
+  // Step 8, the ready list's batch 2 (24 December 2026): each from the book's own Project Gutenberg page and Wikidata.
+  'Ninian Hill Thomson': 'Project Gutenberg, eBook #10827, gives Thomson, Ninian Hill, 1830-1921; Wikidata Q18912360, date of death 1921, through the cast’s client; English Wikisource, Author:Ninian Hill Thomson, revision 14461101, lists his translation of the Discourses (1883); all read 24 December 2026',
+  'John Locke': 'Project Gutenberg, eBook #7370, gives Locke, John, 1632-1704; Wikidata Q9353, date of death 28 October 1704, through the cast’s client; both read 24 December 2026',
   'John Maynard Keynes': wdDec('Q9317', 1946, 'Author:John Maynard Keynes'),
   'Pierre-Joseph Proudhon': wdDec('Q5749', 1865, 'Author:Pierre-Joseph Proudhon'),
   'Benjamin R. Tucker': wdDec('Q505871', 1939, 'Author:Benjamin Ricketson Tucker'),

@@ -112,7 +112,7 @@ const ARTICLES = ['person-sitting-in-darkness', 'white-mans-burden', 'geographic
 // and, since BI-36 (23 December 2026), Weber's two lectures and the Zhenla fengtu ji, translated by Claude (the Sousa
 // Santos paper Claude translated with them stands on Papers)
 // And, since the ready list's batch 3 (step 8, 24 December 2026), Hobbes's Leviathan.
-const ON_BOOKS = 81;
+const ON_BOOKS = 84;
 const shelfOfSlug = slug => (PAPERS.includes(slug) ? 'papers' : ARTICLES.includes(slug) ? 'articles' : 'books');
 test('shelf-on-every-row: every index row and book file stands on a shelf of the table, the row\'s the book\'s; all on Books today but the papers and the articles', () => {
   assert.equal(INDEX.books.length, ON_BOOKS + PAPERS.length + ARTICLES.length);
@@ -218,6 +218,9 @@ test('marks-context-same-words (c): the popover\'s lines from a made-up row, the
   assert.deepEqual(stated, [
     ['leviathan', 'applies-none'],
     ['on-liberty', 'Centre · vm-course'],
+    ['second-treatise-of-government', 'applies-none'],
+    ['discourses-on-livy', 'applies-none'],
+    ['representative-government', 'applies-none'],
     ['what-is-property', 'Far left · vm-course'],
     ['reflections-on-the-revolution-in-france', 'Right · vm-course'],
     ['the-federalist', 'applies-none'],

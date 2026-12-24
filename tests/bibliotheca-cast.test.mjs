@@ -553,10 +553,11 @@ test('built: the cast’s first step runs for every book on the shelf (the shelf
     for (const q of shelfEntities(decisions)) assert.ok(lake.has(q), `${slug}: ${q}, which a shelf decision names, stays in the lake less the cast`);
     assert.doesNotThrow(() => buildAliasIndex(lake, { decisions }), `${slug}: the index of the cast’s first step`);
   }
-  // Without the shelf's entities kept, the Prince's Republic of Pisa goes, as his Duchy of Milan did before the mend
-  // (the Duchy has Wealth of Nations II's mentions too since the re-tag of 6 December 2026, and the Republic of Venice the
-  // Federalist's since 16 December, so both stay either way).
-  assert.equal(lakeWithoutCast('the-prince', read(castPath('the-prince'))).has('Q1365493'), false, 'the Republic of Pisa is in the lake only by the Prince’s tags');
+  // Without the shelf's entities kept, the Prince's Braccio da Montone goes, as his Duchy of Milan did before the mend
+  // (the Duchy has Wealth of Nations II's mentions too since the re-tag of 6 December 2026, the Republic of Venice the
+  // Federalist's since 16 December, and the Republic of Pisa, the example here until then, the Discourses' since 24
+  // December, so all three stay either way).
+  assert.equal(lakeWithoutCast('the-prince', read(castPath('the-prince'))).has('Q896536'), false, 'Braccio da Montone is in the lake only by the Prince’s tags');
 });
 
 // The small points of 4 December 2026: the cast holds a canon item's names as the lake does (its reviewed list, not

@@ -1,0 +1,90 @@
+{
+ "slug": "second-treatise-of-government",
+ "built": "2026-12-24",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "locke-kneller",
+   "place": "front",
+   "file": "File:Godfrey Kneller - Portrait of John Locke (Hermitage).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Godfrey_Kneller_-_Portrait_of_John_Locke_(Hermitage).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Godfrey_Kneller_-_Portrait_of_John_Locke_%28Hermitage%29.jpg/500px-Godfrey_Kneller_-_Portrait_of_John_Locke_%28Hermitage%29.jpg",
+   "width": 500,
+   "height": 610,
+   "title": "Portrait of John Locke",
+   "author": "Godfrey Kneller",
+   "date": "1697",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Godfrey Kneller",
+     "year": 1723,
+     "source": "https://www.wikidata.org/wiki/Q65317"
+    }
+   ],
+   "bytes": 75612,
+   "read": "2026-12-24",
+   "alt": "Portrait of John Locke, painted by Godfrey Kneller",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     20,
+     1.14
+    ],
+    "seconds": 22
+   }
+  },
+  {
+   "id": "william-iii-kneller",
+   "place": {
+    "chapters": [
+     0,
+     0
+    ]
+   },
+   "file": "File:G. Kneller - Willem III (1650-1702), prins van Oranje, koning van Engeland - C252 - Cultural Heritage Agency of the Netherlands Art Collection.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:G._Kneller_-_Willem_III_(1650-1702),_prins_van_Oranje,_koning_van_Engeland_-_C252_-_Cultural_Heritage_Agency_of_the_Netherlands_Art_Collection.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/G._Kneller_-_Willem_III_%281650-1702%29%2C_prins_van_Oranje%2C_koning_van_Engeland_-_C252_-_Cultural_Heritage_Agency_of_the_Netherlands_Art_Collection.jpg/500px-G._Kneller_-_Willem_III_%281650-1702%29%2C_prins_van_Oranje%2C_koning_van_Engeland_-_C252_-_Cultural_Heritage_Agency_of_the_Netherlands_Art_Collection.jpg",
+   "width": 500,
+   "height": 830,
+   "title": "Portrait of William III of Orange (1650-1702)",
+   "author": "Godfrey Kneller",
+   "date": "between 1690 and 1699",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Godfrey Kneller",
+     "year": 1723,
+     "source": "https://www.wikidata.org/wiki/Q65317"
+    }
+   ],
+   "bytes": 138050,
+   "read": "2026-12-17",
+   "alt": "Portrait of William III, painted by Godfrey Kneller",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  }
+ ]
+}

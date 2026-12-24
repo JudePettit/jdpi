@@ -670,6 +670,13 @@ const STATED = {
   // dedication and Courtney's introduction (0); Keynes's preface (0), his tables in columns, one of them inside a note,
   // which goes on after it; Langlois's life of Proudhon and the preface (0), and the Second Memoir after Chapter V (6).
   'on-liberty': { n: range(0, 5), notes: 14, verse: 0, words: [51500, 52400] },
+  // Step 8's books of 24 December 2026. Locke's Second Treatise with the 1764 editor's note and the preface (0) and its
+  // nineteen chapters, its one verse the lines of Juvenal in chapter XIX; the Discourses in Thomson's translation, his
+  // dedication (0) and Machiavelli's letter (1), the three books with the prefaces of Books I and II (100, 200; Book III
+  // has none), six verses; Mill's Representative Government, the preface (0) and eighteen chapters.
+  'second-treatise-of-government': { n: range(0, 19), notes: 0, verse: 1, words: [55800, 56600] },
+  'discourses-on-livy': { n: [0, 1, ...range(100, 160), ...range(200, 233), ...range(301, 349)], books: 3, notes: 17, verse: 6, words: [134400, 135800] },
+  'representative-government': { n: range(0, 18), notes: 11, verse: 0, words: [94300, 95300] },
   'economic-consequences-of-the-peace': { n: range(0, 7), notes: 170, verse: 21, words: [69400, 70300] },
   'what-is-property': { n: range(0, 6), notes: 79, verse: 4, words: [151900, 153300] },
   // The three of 16 December 2026. Burke's letter undivided in the edition but for twelve rows of asterisks, so its
@@ -1018,7 +1025,7 @@ test('form: a book file stores each entity once and a term as its place and key;
   // and BI-36's four books Claude translated (23 December 2026): Weber's two lectures, Politik als Beruf and Wissenschaft als Beruf,
   // Zhou Daguan's Zhenla fengtu ji, and Sousa Santos's paper Para além do pensamento abissal (Beyond Abyssal Thinking).
   // and step 8's ready list, batch 3 (24 December 2026): Hobbes's Leviathan.
-  assert.equal(files.length, 96);
+  assert.equal(files.length, 99);
   for (const f of files) {
     const text = readFileSync(join(BOOKS, f), 'utf8'), raw = JSON.parse(text);
     assert.ok(isCompact(raw), `${f}: the stored form`);
@@ -1062,6 +1069,10 @@ test('built: the first and last words of the three books of 16 December 2026, an
   ends('on-liberty', 0, /^To the beloved and deplored memory of her/, /WILHELM VON HUMBOLDT: Sphere and Duties of Government\.$/);
   ends('on-liberty', 1, /^The subject of this Essay is not the so-called Liberty of the Will/, /I venture on one discussion more\.$/);
   ends('on-liberty', 5, /^The principles asserted in these pages/, /it has preferred to banish\.$/);
+  ends('second-treatise-of-government', 1, /^Sect\. 1\. It having been shewn in the foregoing discourse/, /and all this only for the public good\.$/);
+  ends('second-treatise-of-government', 19, /^Sect\. 211\. HE that will with any clearness speak of the dissolution of/, /place it in new hands, as they think good\.$/);
+  ends('discourses-on-livy', 349, /^It must happen, as I have already said, in every great city/, /the well-deserved name of Maximus\.$/);
+  ends('representative-government', 18, /^Free states, like all others, may possess dependencies/, /have hitherto shown any willingness to undertake\.$/);
   ends('economic-consequences-of-the-peace', 0, /^Preface$/, /King’s College, Cambridge, November, 1919\.$/);
   ends('economic-consequences-of-the-peace', 1, /^The power to become habituated to his surroundings/, /but may also create a new world\.$/);
   ends('economic-consequences-of-the-peace', 7, /^It is difficult to maintain true perspective in large affairs/, /I dedicate this book\.$/);

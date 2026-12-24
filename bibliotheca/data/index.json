@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T09:09:34.309Z",
+ "generated": "2026-12-24T10:24:11.843Z",
  "books": [
   {
    "slug": "the-prince",
@@ -396,6 +396,60 @@
      "source": null
     }
    ]
+  },
+  {
+   "slug": "second-treatise-of-government",
+   "title": "Second Treatise of Government",
+   "shelf": "books",
+   "author": "John Locke",
+   "translator": null,
+   "year": 1690,
+   "era": [
+    1688,
+    1690
+   ],
+   "words": 56164,
+   "chapters": 20,
+   "paragraphs": 314,
+   "terms": 485,
+   "generated": "2026-12-24T10:23:57.429Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "discourses-on-livy",
+   "title": "Discourses on the First Decade of Titus Livius",
+   "shelf": "books",
+   "author": "Niccolò Machiavelli",
+   "translator": "Ninian Hill Thomson",
+   "year": 1531,
+   "era": [
+    1517,
+    1531
+   ],
+   "words": 135107,
+   "chapters": 146,
+   "paragraphs": 758,
+   "terms": 3318,
+   "generated": "2026-12-24T10:24:04.183Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "representative-government",
+   "title": "Considerations on Representative Government",
+   "shelf": "books",
+   "author": "John Stuart Mill",
+   "translator": null,
+   "year": 1861,
+   "era": [
+    1859,
+    1861
+   ],
+   "words": 94805,
+   "chapters": 19,
+   "paragraphs": 300,
+   "terms": 891,
+   "generated": "2026-12-24T10:24:10.514Z",
+   "positionNone": "applies-none"
   },
   {
    "slug": "economic-consequences-of-the-peace",

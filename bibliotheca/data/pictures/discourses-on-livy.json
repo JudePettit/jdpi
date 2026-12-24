@@ -1,0 +1,139 @@
+{
+ "slug": "discourses-on-livy",
+ "built": "2026-12-24",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "machiavelli-santi-di-tito",
+   "place": "front",
+   "file": "File:Portrait of Niccolò Machiavelli by Santi di Tito.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Niccol%C3%B2_Machiavelli_by_Santi_di_Tito.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Portrait_of_Niccol%C3%B2_Machiavelli_by_Santi_di_Tito.jpg/500px-Portrait_of_Niccol%C3%B2_Machiavelli_by_Santi_di_Tito.jpg",
+   "width": 500,
+   "height": 643,
+   "title": "Portrait of Niccolò Machiavelli",
+   "author": "Santi di Tito",
+   "date": "between 1550 and 1600",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Santi di Tito",
+     "year": 1603,
+     "source": "https://www.wikidata.org/wiki/Q206697"
+    }
+   ],
+   "bytes": 57250,
+   "read": "2026-12-06",
+   "alt": "Portrait of Niccolò Machiavelli, painted by Santi di Tito",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     20,
+     1.14
+    ],
+    "seconds": 22
+   }
+  },
+  {
+   "id": "savonarola-fra-bartolomeo",
+   "place": {
+    "chapters": [
+     111,
+     111
+    ]
+   },
+   "file": "File:Fra Bartolomeo - Portrait of Girolamo Savonarola - WGA01376.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fra_Bartolomeo_-_Portrait_of_Girolamo_Savonarola_-_WGA01376.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Fra_Bartolomeo_-_Portrait_of_Girolamo_Savonarola_-_WGA01376.jpg/500px-Fra_Bartolomeo_-_Portrait_of_Girolamo_Savonarola_-_WGA01376.jpg",
+   "width": 500,
+   "height": 707,
+   "title": "Portrait of Girolamo Savonarola",
+   "author": "Fra Bartolomeo",
+   "date": "circa 1498",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Fra Bartolomeo",
+     "year": 1517,
+     "source": "https://www.wikidata.org/wiki/Q7780"
+    }
+   ],
+   "bytes": 95398,
+   "read": "2026-12-06",
+   "alt": "Portrait of Girolamo Savonarola, painted by Fra Bartolomeo",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "oath-of-the-horatii-david",
+   "place": {
+    "chapters": [
+     122,
+     122
+    ]
+   },
+   "file": "File:Jacques-Louis David - Oath of the Horatii - Google Art Project.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_Oath_of_the_Horatii_-_Google_Art_Project.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Jacques-Louis_David_-_Oath_of_the_Horatii_-_Google_Art_Project.jpg/500px-Jacques-Louis_David_-_Oath_of_the_Horatii_-_Google_Art_Project.jpg",
+   "width": 500,
+   "height": 390,
+   "title": "Copy of the Oath of the Horatii - made by Girodet",
+   "author": "Anne-Louis Girodet / After Jacques-Louis David",
+   "date": "1786 (original by David made in 1784)",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Anne-Louis Girodet",
+     "year": 1824,
+     "source": "https://www.wikidata.org/wiki/Q433434"
+    },
+    {
+     "name": "Jacques-Louis David",
+     "year": 1825,
+     "source": "https://www.wikidata.org/wiki/Q83155"
+    }
+   ],
+   "bytes": 63306,
+   "read": "2026-12-24",
+   "alt": "The Oath of the Horatii, a version painted by Anne-Louis Girodet after Jacques-Louis David",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  }
+ ]
+}

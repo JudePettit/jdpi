@@ -1,0 +1,1151 @@
+Discourses on the First Decade of Titus Livius: the cast — 846 names the lake does not know, seen at least once (Wikidata: 0 requests, 6630 answers from the cache)
+  resolved 419 into 358 records: 357 auto (fed to the lake), 1 review (fed once a human flips them); 261 unresolved; 166 skipped by the overrides
+  threshold 0.75; 479 overrides; era 1517–1531, names bound to 1531 (1531 for a name only a note uses)
+
+Auto: fed to the lake: 357
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.97  Q2039      person       59 BC–17    Titus Livius (74) + Livius                      Titus Livius — Roman historian (59 BC – AD 17)
+  0.84  Q2044      polity                   Florence (57) + FLORENCE                        Florence — Italian city and commune, located in Tuscany
+  0.97  Q36456     person       247 BC–183 BC Hannibal (55) + Hannibal the Carthaginian       Hannibal — Carthaginian general (247–183/181 BC)
+  0.69  Q7270      polity                   republics (54)                                  republic — form of government where the head of state is elected
+  0.76  Q500272    null                     Samnites (49)                                   Samnites — Italic people living in Samnium in south-central Italy
+  0.77  Q273854    null                     Gauls (48)                                      Gauls — Celtic inhabitants of a large part of Europe called Gaul, before the Roman domination
+  0.77  Q202335    null                     Latins (43)                                     Latins — historical Italic tribe
+  0.69  Q294862    person       446 BC–365 BC Camillus (34) + Furius Camillus                 Marcus Furius Camillus — politician and soldier (446–365 BCE)
+  0.60  Q1048      person       100 BC–44 BC Cæsar (33)                                      Julius Caesar — Roman general and dictator
+  0.89  Q5690      polity       900 BC–192 BC Sparta (30) + Lacedæmon                         Sparta — city and city-state in ancient Greece
+  0.73  Q2253      person       235 BC–183 BC Scipio (28)                                     Scipio Africanus — Roman general and politician (236/235–183 BC)
+  0.64  Q188055    null                     siege (28)                                      siege — military blockade of a city or fortress
+  0.61  Q1051213   person       550 BC–449 BC Appius (26) + Appius Claudius                   Appius Claudius Crassus Inregillensis Sabinus — Roman consul in 471 BC and 451 BC, member of the
+  0.84  Q2186      person       771 BC–717 BC Romulus (25)                                    Romulus — legendary founder and first king of Rome
+  0.76  Q22082330  null                     tyranny (25)                                    tyranny — behavior of an absolute ruler who is unrestrained by law, or one who has usurped a legit
+  0.88  Q677935    place                    Veii (24)                                       Veii — Etruscan city
+  0.82  Q25617977  place                    Lombardy (21)                                   Lombardy — Italian historical region
+  0.52  Q663655    null                     Volscians (17)                                  Volsci — italic Osco-Umbrian tribe in Ancient Italy
+  0.83  Q8409      person       356 BC–323 BC Alexander (16)                                  Alexander the Great — king of Macedonia and conqueror of Achaemenid Persia (356–323 BC)
+  0.65  Q223440    person       540 BC–509 BC Brutus (16) + Junius Brutus                     Lucius Junius Brutus — semi-legendary 6th-century BC founder of Roman Republic
+  0.80  Q200031    person       753 BC–671 BC Numa (16) + Numa Pompilius, Pompilius           Numa Pompilius — legendary second king of Rome, succeeding Romulus
+  0.77  Q714821    person       380 BC–301 BC Titus Manlius (16) + Manlius Torquatus, Torqua  Titus Manlius Imperiosus Torquatus — 4th-century BC Roman general and statesman
+  0.64  Q3136685   polity                   Capua (15)                                      ancient Capua — ancient city of Italy
+  0.90  Q289104    person       1450–1522   Piero (15) + Piero Soderini, Soderini           Piero Soderini — Italian politician (1450–1522)
+  0.73  Q180095    null                     tyrants (15)                                    tyrant — absolute ruler unrestrained by law or constitution
+  0.95  Q13378     polity       900 BC–     Arezzo (14)                                     Arezzo — Italian comune
+  0.86  Q6343      polity       801 BC–146 BC Carthage (14)                                   Carthage — historical city in Tunisia
+  0.88  Q206730    place                    Etruria (14)                                    Etruria — region of Central Italy
+  0.80  Q148540    polity       1115–1569   Florentine (14)                                 Republic of Florence — city-state on the Appenine Peninsula between 1115–1532/69
+  0.78  Q4951156   place                    Sicily (14)                                     Sicily — Italian island in the Mediterranean Sea
+  0.91  Q15        place                    Africa (13)                                     Africa — continent
+  0.72  Q34925     null                     Capitol (13)                                    Capitoline Hill — one of the seven hills of Rome, Italy
+  0.73  Q773009    null                     equality (13)                                   equality — principle of equal treatment of individuals in terms of rights and obligations, taking 
+  0.81  Q1273      place                    Tuscany (13)                                    Tuscany — region of Italy
+  0.56  Q179591    battle       216 BC–     Cannæ (12)                                      Battle of Cannae — major battle of the Second Punic War (216 BCE)
+  0.50  Q381053    null                     Equians (12)                                    Aequi — ancient ethnic group of Italic people
+  0.68  Q1393724   null                     factions (12)                                   political faction — group of individuals within a larger entity, united by a particular common pol
+  0.88  Q1413      person       37–68       Nero (12)                                       Nero — fifth and last Roman Emperor of Julio-Claudian dynasty (54–68)
+  0.71  Q51673     person       83 BC–30 BC Antonius (11) + Marcus Antonius                 Mark Antony — Roman politician and general (83 BC – 30 BC)
+  0.76  Q211326    person       800 BC–730 BC Lycurgus (11)                                   Lycurgus of Sparta — legislator of Sparta
+  0.77  Q177975    person       157 BC–86 BC Marius (11) + Caius Marius                      Gaius Marius — Roman general, statesman and military reformer (157-86 BC)
+  0.80  Q200859    person       710 BC–642 BC Tullus (11) + Tullus Hostilius                  Tullus Hostilius — King of Rome from 672 to 640 BC
+  0.76  Q2429397   polity       814 BC–146 BC Carthaginian (10)                               Ancient Carthage — Phoenician city-state and empire
+  0.79  Q8423      person       600 BC–530 BC Cyrus (10)                                      Cyrus the Great — founder of the Achaemenid Empire (559–529 BC)
+  0.88  Q134737    polity                   nobility (10)                                   nobility — official privileged social class
+  0.93  Q129772    person       430 BC–354 BC Xenophon (10)                                   Xenophon — Greek philosopher, historian, and soldier (c.430–355/354 BC)
+  0.54  Q375973    person       1489–1512   Foix (9) + Duke de Nemours                      Gaston of Foix, Duke of Nemours — Infante of Navarre and French military commander
+  0.79  Q38060     polity                   Gaul (9) + Gallia Transalpina                   Gaul — historical region of Western Europe inhabited by Celtic tribes
+  0.78  Q432036    person       1452–1512   Pandolfo (9) + Pandolfo Petrucci                Pandolfo Petrucci — Italian politician (1452-1512)
+  0.60  Q3365      person       242 BC–187 BC Antiochus (8)                                   Antiochus III the Great — sixth Seleucid emperor (223–187 BC)
+  0.76  Q48        place                    Asia (8)                                        Asia — part of terrestrial continent, mainly in the northeastern quadrant
+  0.87  Q6221      place                    Brescia (8)                                     Brescia — Italian city in Lombardy
+  0.57  Q374579    person       350 BC–340 BC Decius (8) + Publius Decius                     Publius Decius Mus — Roman consul 340 BC
+  0.79  Q274545    person       –203 BC     Fabius Maximus (8)                              Quintus Fabius Maximus Verrucosus — Roman statesman and general (c. 280 – 203 BC)
+  0.56  Q173065    polity       1282–1816   Naples (8)                                      Kingdom of Naples — Italian state (1282–1816)
+  0.88  Q192998    person       600 BC–535 BC Servius Tullius (8) + Servius                   Servius Tullius — legendary sixth king of Rome
+  0.76  Q241733    place                    Ardea (7)                                       Ardea — Italian comune
+  0.87  Q1891      place                    Bologna (7)                                     Bologna — city and commune in Emilia-Romagna, Italy
+  0.59  Q313555    person       290 BC–193 BC Hanno (7) + Hanno the Carthaginian              Hanno the Great — Carthaginian aristocrat
+  0.83  Q1048669   place                    Latium (7)                                      Latium — historical Italian region
+  0.78  Q58514     person       1462–1515   Louis XII (7) + King Louis, King Louis XII, Lo  Louis XII of France — King of France from 1498 to 1515
+  0.66  Q170022    organisation             Medici (7)                                      House of Medici — royal family
+  0.83  Q125414    person       106 BC–48 BC Pompey (7) + Pompeius                           Pompey — Roman general and statesman (106–48 BC)
+  0.79  Q80516     person       1443–1513   Pope Julius II (7) + Pope Julius                Julius II — pope of the Catholic Church from 1503 to 1513 (1443–1513)
+  0.61  Q128139    place                    Privernum (7)                                   Priverno — Italian comune
+  0.86  Q133337    person       638 BC–558 BC Solon (7)                                       Solon — Athenian legislator
+  0.68  Q483783    person       138 BC–78 BC Sylla (7)                                       Sulla — Roman dictator and general
+  0.72  Q11225429  polity       2000 BC–    Thebes (7)                                      Thebes — ancient Greek city-state
+  0.65  Q453874    person       371 BC–271 BC Valerius Corvinus (7)                           Marcus Valerius Corvus — 4th-century BC Roman general and statesman
+  0.56  Q3655836   person                   Virginius (7)                                   Lucius Verginius — ancient Roman politician and soldier
+  0.67  Q88171650  person       1456–1518   Antonio (6) + Antonio Giacomini                 Antonio Giacomini Tebalducci
+  0.89  Q1446      person       188–217     Caracalla (6) + Emperor Caracalla               Caracalla — Roman emperor from 198 to 217
+  0.84  Q570532    person       600 BC–500 BC Coriolanus (6)                                  Gnaeus Marcius Coriolanus — 5th-century BC Roman general
+  0.85  Q2161      person       56–120      Cornelius Tacitus (6) + Tacitus                 Tacitus — Roman historian and senator (c. 56 – c. 120)
+  0.75  Q129857    person       1494–1547   Francis (6) + Francis I, Francis of Angoulême   Francis I of France — King of France from 1515 to 1547 (1494-1547)
+  0.81  Q1449      place                    Genoa (6)                                       Genoa — Italian city
+  0.84  Q177854    person       1449–1492   Lorenzo (6) + Lorenzo de’ Medici                Lorenzo de' Medici — Italian politician, literary man and humanist
+  0.64  Q435392    person       500 BC–384 BC Manlius Capitolinus (6)                         Marcus Manlius — Roman consul 392 BC
+  0.60  Q207363    person       212 BC–166 BC Perseus (6) + Perseus the Macedonian            Perseus of Macedon — King of Macedonia from 179 to 168 BC
+  0.71  Q469118    person       50–65       Piso (6)                                        Gaius Calpurnius Piso — Roman senator and conspirator against Nero (died 65 AD)
+  0.62  Q13376     place                    Pistoja (6)                                     Pistoia — Italian comune
+  0.70  Q947550    person       150–205     Plautianus (6)                                  Gaius Fulvius Plautianus — prefect of the Praetorian Guard, senator and consul (c.150-205)
+  0.82  Q463459    place                    Samnium (6)                                     Samnium — historical region in Southern Italy
+  0.79  Q2751      place                    Siena (6)                                       Siena — city in Tuscany, Italy and capital of the province of Siena
+  0.72  Q37340     null                     Apollo (5)                                      Apollo — god in Greek and later Roman mythology
+  0.71  Q134452    person       1470–1498   Charles VIII (5) + Charles                      Charles VIII of France — King of France from 1483 to 1498
+  0.85  Q42138     organisation             citizenship (5)                                 citizenship — enjoyment by a citizen of civil and political rights of a polity, as well as incurri
+  0.57  Q441191    person       242 BC–260 BC Claudius (5) + Claudius Nero                    Gaius Claudius Nero — Roman general active during the Second Punic War
+  0.66  Q984187    person       400 BC–352 BC Clearchus (5)                                   Clearchus of Heraclea — Greek ruler of Heraclea (c. 401–353 BC)
+  0.70  Q48544     person       1389–1464   Cosimo (5) + Cosimo de’ Medici                  Cosimo de' Medici — First ruler of the Medici political dynasty (1389–1464)
+  0.80  Q1234405   place                    Fidenae (5)                                     Fidenae — human settlement
+  0.82  Q82759     place                    Marradi (5)                                     Marradi — Italian comune
+  0.92  Q9077      person       1393 BC–1273 BC Moses (5)                                       Moses — Abrahamic prophet said to have led the Israelites out of Egypt
+  0.77  Q6046      place                    Novara (5)                                      Novara — Italian comune
+  0.77  Q465309    person       350 BC–350 BC Papirius Cursor (5)                             Lucius Papirius Cursor — Roman dictator 325 and 310 BC
+  0.67  Q1986139   polity       247 BC–224  Parthians (5)                                   Parthian Empire — second ancient Iranian Empire (247 BC–224 AD)
+  0.55  Q457994    person       400 BC–336 BC Pausanias (5)                                   Pausanias of Orestis — ancient Macedonian military, murderer of king Philip II
+  0.70  Q1547181   organisation             Pazzi (5)                                       Pazzi family — noble Florentine family
+  0.87  Q316059    person       450 BC–364 BC Pelopidas (5)                                   Pelopidas — Ancient Theban general
+  0.79  Q3437      place                    Perugia (5)                                     Perugia — Italian comune
+  0.87  Q242172    person       550 BC–527 BC Pisistratus (5)                                 Pisistratus — 6th century BCE tyrant of ancient Athens
+  0.52  Q1969622   person       350 BC–292 BC Pontius (5) + Claudius Pontius, Pontius the Sa  Gaius Pontius — samnite military commander
+  0.76  Q244482    place                    Romagna (5)                                     Romagna — Italian historical region that approximately corresponds to the south-eastern portion of
+  0.73  Q12560     polity       1302–1922   Turk (5) + Turkish                              Ottoman Empire — empire with the monarchs from the Ottoman dynasty (1299–1922)
+  0.71  Q206741    person       675 BC–616 BC Ancus (4)                                       Ancus Marcius — King of Rome from 640 to 616 BC
+  0.54  Q844930    polity       508 BC–     Athenian (4)                                    Classical Athens — city-state in ancient Greece
+  0.82  Q75826     person       108 BC–62 BC Catiline (4)                                    Catiline — Roman politician, senator and soldier (c.108–62 BC)
+  0.55  Q310811    person       260 BC–219 BC Cleomenes (4)                                   Cleomenes III — king of Sparta
+  0.66  Q91185     place                    Clusium (4) + Chiusi                            Chiusi — Italian comune
+  0.87  Q1434      person       161–192     Commodus (4) + Emperor Commodus                 Commodus — 17th Roman Emperor (180–192)
+  0.81  Q175121    person       115 BC–53 BC Crassus (4)                                     Marcus Licinius Crassus — member of the First Triumvirate
+  0.55  Q457885    person       409 BC–354 BC Dion (4) + Dion the Syracusan                   Dion of Syracuse — 4th-century BC Tyrant of Syracuse
+  0.81  Q164823    person       1452–1498   Friar Girolamo Savonarola (4) + Girolamo Savon  Girolamo Savonarola — Italian Dominican friar and preacher (1452-1498)
+  0.60  Q1142042   person       1470–1520   Giovanpagolo (4) + Giovanpagolo Baglioni        Gian Paolo Baglioni — Italian condottiero (1470-1520)
+  0.73  Q298877    person       1453–1478   Giuliano (4) + Giuliano de’ Medici              Giuliano de' Medici — Italian politician (1453-1478)
+  0.56  Q313675    person       308 BC–215 BC Hiero (4) + Hiero the Syracusan                 Hiero II of Syracuse — 3rd-century BC Sicilian Greek ruler
+  0.53  Q2485987   person       231 BC–214 BC Hieronymus (4)                                  Hieronymus of Syracuse — 3rd century BCE tyrant
+  0.76  Q13373     place                    Lucca (4)                                       Lucca — city and comune in Tuscany, Central Italy
+  0.69  Q229432    null         600 BC–509 BC Lucretia (4)                                    Lucretia — 6th century BC Roman noblewoman whose rape by Sextus Tarquinius led to the overthrow 
+  0.66  Q83958     polity       808 BC–167 BC Macedonian (4)                                  Macedonia — ancient Hellenic kingdom
+  0.86  Q312689    person       300 BC–192 BC Nabis (4)                                       Nabis — Last king of Sparta from 207 to 192 BC
+  0.46  Q217123    null                     oracles (4)                                     oracle — in classical antiquity, person or agency considered to provide wise and insightful counse
+  0.69  Q3887170   person       1470–1524   Ottaviano (4) + Ottaviano Fregoso               Ottaviano Fregoso — Doge of Genoa
+  0.74  Q13364     place                    Ravenna (4)                                     Ravenna — city in northern Italy
+  0.69  Q1442      person       146–211     Severus (4) + Emperor Severus                   Septimius Severus — Roman emperor from 193 to 211
+  0.86  Q179552    person       524 BC–459 BC Themistocles (4)                                Themistocles — Athenian politician and general (c. 524–459 BC)
+  0.69  Q748289    null                     tribute (4)                                     tribute — wealth that one party gives to another as a sign of respect or of submission or allegian
+  0.66  Q1541      person       106 BC–43 BC Tullius (4)                                     Cicero — Roman statesman, lawyer, orator, and philosopher (106–43 BC)
+  0.82  Q7934092   person       400 BC–300 BC Virginia (4)                                    Virginia — daughter of Aulus Verginius, a patrician
+  0.74  Q82732     person                   Æneas (3)                                       Aeneas — Trojan hero, son of Anchises and Aphrodite
+  0.69  Q312326    person       361 BC–289 BC Agathocles (3)                                  Agathocles of Syracuse — Greek tyrant of Syracuse from 317 to 289 BC
+  0.83  Q1286      place                    Alps (3)                                        Alps — major mountain range system in central Europe
+  0.49  Q165983    person       1447–1512   Bajazet (3)                                     Bayezid II — the eighth Sultan of the Ottoman Empire (1481–1512)
+  0.81  Q816041    person       600 BC–     Bellovesus (3)                                  Bellovesus — Legendary Gallic king
+  0.38  Q2365088   organisation             Bentivogli (3)                                  House of Bentivoglio — family
+  0.70  Q207370    person       82 BC–42 BC Cassius (3)                                     Gaius Cassius Longinus — ancient Roman politician, known for his role in the assassination of Juli
+  0.61  Q180081    person       234 BC–149 BC Cato (3)                                        Cato the Elder — Roman politician, soldier and writer (234–149 BC)
+  0.85  Q309637    person       519 BC–430 BC Cincinnatus (3) + CINCINNATUS                   Cincinnatus — Roman politician and military figure (c. 519 – c. 430 BC)
+  0.86  Q184462    person       596 BC–     Croesus (3)                                     Croesus — King of Lydia
+  0.88  Q41370     person       1040 BC–969 BC David (3)                                       David — king of Israel and Judah
+  0.68  Q179352    null                     despotism (3)                                   despotism — form of government
+  0.54  Q332750    person       430 BC–367 BC Dionysius (3)                                   Dionysius I of Syracuse — Greek tyrant of Syracuse (c. 432 – 367 BC)
+  0.45  Q160954    place                    Falerii (3)                                     Civita Castellana — comune in Lazio, Italy
+  0.56  Q12860     person       1452–1516   Ferdinand (3)                                   Ferdinand II of Aragon — King of Aragon, Sicily, Naples, and Valencia (1452-1516)
+  0.41  Q437838    person       1423–1494   Ferrando (3) + King Ferdinand, King Ferrando    Ferdinand I of Naples — King of Naples 1424-1494
+  0.75  Q13362     place                    Ferrara (3)                                     Ferrara — comune in Emilia-Romagna, Italy
+  0.75  Q289285    person       1392–1447   Filippo Visconti (3)                            Filippo Maria Visconti — Duke of Milan
+  0.73  Q1109231   person       1437–1516   Guglielmo (3) + Guglielmo de’ Pazzi             Guglielmo de' Pazzi — Italian politician (1437-1516)
+  0.55  Q302511    polity       558 BC–     Heraclea (3)                                    Heraclea Pontica — ancient city of Bithynia in modern-day Turkey
+  0.62  Q236853    person       1452–1508   Lodovico (3) + Duke Lodovico                    Ludovico Sforza — duke of Milan
+  0.66  Q10953913  null                     luxury (3)                                      luxury — behavior, expenses or equipment that far exceed the average standard of living of a socie
+  0.86  Q1752      person       164–218     Macrinus (3)                                    Macrinus — Roman emperor from 217 to 218
+  0.59  Q763823    person       800 BC–673 BC Metius (3)                                      Mettius Fufetius — mythical dictator of Alba Longa
+  0.67  Q153936    null                     militia (3)                                     militia — generally refers to an army or other fighting force that is composed of non-professional
+  0.77  Q1424      person       30–98       Nerva (3)                                       Nerva — 12th Roman Emperor (96–98)
+  0.62  Q298168    person       228 BC–160 BC Paulus Emilius (3)                              Lucius Aemilius Paullus Macedonicus — Roman general and statesman (c. 229 – 160 BC)
+  0.84  Q452265    person       700 BC–600 BC Phalaris (3)                                    Phalaris — tyrant of Agrigentum
+  0.76  Q172353    person       318 BC–272 BC Pyrrhus (3)                                     Pyrrhus — king of Epirus from 307 to 302 and 297 to 272 BC
+  0.87  Q7170      person       86 BC–35 BC Sallust (3)                                     Sallust — Roman historian and politician (86 BC - c. 35 BC)
+  0.60  Q494660    person       1470–1520   Selim (3) + Selim the Grand Turk                Selim I — 9th Sultan of the Ottoman Empire from 1512 to 1520
+  0.80  Q234177    person       900 BC–800 BC Semiramis (3)                                   Shammuramat — Queen of Assyria
+  0.86  Q13498     polity       706 BC–     Tarentum (3)                                    Taranto — Italian comune
+  0.84  Q451587    person       411 BC–337 BC Timoleon (3)                                    Timoleon — Greek statesman and general (c.411–337 BC)
+  0.70  Q2759      place                    Urbino (3)                                      Urbino — town in the Marche region of Italy
+  0.53  Q315274    person       –200 BC     Varro (3)                                       Gaius Terentius Varro — Roman consul 216 BC
+  0.61  Q4948      polity       697–1797    Venetian (3)                                    Republic of Venice — former state (697–1797) controlling, at various times, parts of northeastern 
+  0.83  Q2028      polity       550 BC–     Verona (3)                                      Verona — city in Veneto, northern Italy
+  0.87  Q1419      person       9–79        Vespasian (3)                                   Vespasian — ninth Roman Emperor and founder of the Flavian dynasty (69–79)
+  0.76  Q13924     place                    Adriatic Sea (2) + Hadriatic                    Adriatic Sea — body of water between the Italian Peninsula and the Balkan Peninsula
+  0.52  Q299479    person       265 BC–241 BC Agis (2)                                        Agis IV — king of Sparta
+  0.55  Q341744    null                     Agrarian Laws (2)                               agrarian law — ancient Roman land laws
+  0.73  Q335658    person       362 BC–331 BC Alexander of Epirus (2)                         Alexandros I of Epirus — King of Epirus from 343/2 to 331 BC
+  0.81  Q87        polity       331 BC–     Alexandria (2)                                  Alexandria — port city on the Mediterranean coast of Egypt
+  0.76  Q272006    person                   Antæus (2)                                      Antaeus — giant in Greek and Amazigh (Berber) mythology
+  0.45  Q241717    place                    Antium (2)                                      Anzio — comune in Province of Rome, Italy
+  0.74  Q5701340   person       500 BC–460 BC Appius Herdonius (2) + Herdonius                Appius Herdonius — 5th-century BC Sabine chieftain
+  0.60  Q435404    person       283 BC–246 BC Appius Pulcher (2) + Claudius Pulcher           Publius Claudius Pulcher — Roman consul 249 BC
+  0.83  Q294942    person       540 BC–468 BC Aristides (2)                                   Aristides — Athenian general and statesman (530–468 BC)
+  0.75  Q11906538  person       –272 BC     Aristotimus (2)                                 Aristotimus — 3rd-century BC tyrant of Elis
+  0.67  Q661940    battle       1513–       battle of Novara (2)                            Battle of Novara — 1513 battle of the Italian wars
+  0.69  Q1137980   battle       1512–       battle of Ravenna (2)                           Battle of Ravenna — 1512 battle
+  0.86  Q1409      person       12–41       Caligula (2)                                    Caligula — third Roman emperor (37–41)
+  0.49  Q1377100   person       350 BC–301 BC Calippus (2)                                    Calippus of Syracuse — tyrant of Syracuse from 354 to 352 BC
+  0.54  Q1440968   person       1385–1432   Carmagnola (2) + Il Carmagnola                  Francesco Bussone — Italian condottiere
+  0.63  Q1049990   person       1281–1328   Castruccio (2)                                  Castruccio Castracani — Italian condottiero
+  0.77  Q1357977   battle       321 BC–     Caudine Forks (2)                               Battle of the Caudine Forks — battle
+  0.71  Q151120    person       1433–1477   Charles of Burgundy (2) + Duke Charles of Burg  Charles the Bold — last Valois Duke of Burgundy (1433-1477)
+  0.57  Q8465      war                      civil wars (2)                                  civil war — war between organized groups within the same sovereign state or republic
+  0.66  Q353188    person       600 BC–     Collatinus (2)                                  Lucius Tarquinius Collatinus — one of the first two consuls of the Roman Republic (509 BC)
+  0.40  Q1268528   null                     conspiracy of Piso (2)                          Pisonian conspiracy — Roman conspiracy against Emperor Nero (AD 65)
+  0.69  Q121378    place                    Corcyra (2)                                     Corfu — Greek island in the Ionian Sea
+  0.58  Q535799    battle                   Curiatii (2)                                    Horatii and Curiatii — legend from the time of Tullus Hostilius in the Roman Kingdom
+  0.71  Q1067      person       1265–1321   Dante (2)                                       Dante Alighieri — Florentine poet, writer, and philosopher (c. 1265–1321)
+  0.73  Q471762    person       400 BC–360 BC Dinocrates (2)                                  Dinocrates — ancient Greek architect
+  0.61  Q187998    person       1475–1507   Duke Valentino (2)                              Cesare Borgia — Duke of Romagna and former Catholic cardinal
+  0.83  Q190436    person       418 BC–362 BC Epaminondas (2)                                 Epaminondas — Theban general and statesman (419/411–362 BC)
+  0.79  Q454101    person       100–65      Epicharis (2)                                   Epicharis — Roman freedwoman and member of the Pisonian conspiracy against emperor Nero
+  0.63  Q17161     polity                   Etruscan (2)                                    Etruscans — ancient civilization on the Appenine Peninsula
+  0.78  Q52981     place                    Faenza (2)                                      Faenza — town and comune in Italy
+  0.70  Q555015    person       1490–1538   Francesco Maria (2) + Francesco Maria della Ro  Francesco Maria I della Rovere — Italian noble (1490-1538)
+  0.81  Q122248    person                   Hercules (2)                                    Heracles — divine hero in Greek mythology, son of Zeus and Alcmene
+  0.53  Q51672     person       74 BC–4 BC  Herod (2)                                       Herod the Great — king of Judea from 37/6 BCE to 4/1 BCE
+  0.67  Q313467    person       600 BC–490 BC Hippias (2)                                     Hippias — Tyrant of Athens from 527 to 510 BC
+  0.81  Q1115859   person       600 BC–     Horatius Cocles (2)                             Horatius Cocles — late 6th century BC Roman army officer who defended the Pons Sublicius against L
+  0.78  Q32047     polity                   Illyria (2)                                     Illyria — classical region in the western part of the Balkan Peninsula
+  0.43  Q1154337   person       1459–1510   Jacopo IV (2)                                   Iacopo IV Appiani — Lord of Pimobino
+  0.66  Q1003997   place        6–135       Judæa (2)                                       Judaea — province of the Roman Empire (6–135 CE)
+  0.83  Q156173    person       160 BC–104 BC Jugurtha (2)                                    Jugurtha — King of Numidia
+  0.85  Q193800    person       55–200      Juvenal (2)                                     Juvenal — early 2nd century Roman poet
+  0.59  Q290720    person       1277–1343   King Robert of Naples (2)                       Robert, King of Naples — King of Naples (1276–1343)
+  0.65  Q496389    place                    Lipari (2)                                      Lipari — Italian comune
+  0.82  Q242819    person       117 BC–56 BC Lucullus (2)                                    Lucullus — ancient Roman statesman and general
+  0.71  Q6247      place                    Mantua (2)                                      Mantua — Italian comune and city
+  0.82  Q1054409   polity       1198–       March of Ancona (2)                             March of Ancona — administrative subdivision of the Papal States (1210-1798)
+  0.83  Q314685    person       238 BC–148 BC Massinissa (2)                                  Massinissa — first king of Numidia from 202 BC to 148 BC
+  0.78  Q130321    place                    Mount Athos (2)                                 Mount Athos — mountain in northeastern Greece
+  0.59  Q312660    person       550 BC–     Mutius Scævola (2)                              Gaius Mucius Scaevola — 6th-century BC Roman youth famous for his bravery
+  0.72  Q315822    person       500 BC–413 BC Nicias (2)                                      Nicias — 5th c. BCE Athenian politician and general, son of Niceratus
+  0.64  Q157824    place                    Piombino (2)                                    Piombino — Italian comune
+  0.71  Q108316    person       1431–1503   Pope Alexander VI (2)                           Alexander VI — pope of the Catholic Church 1492–1503 from the Borgia family (1430/32-1503)
+  0.73  Q49237     person       1475–1521   Pope Leo (2) + Pope Leo X                       Leo X — pope from 1513 to 1521 (1475-1521)
+  0.59  Q346588    person       600 BC–500 BC Porsenna (2)                                    Lars Porsena — late 6th century BC Etruscan king of Clusium
+  0.71  Q13377     place                    Prato (2)                                       Prato — Italian comune
+  0.58  Q318726    person       600 BC–503 BC Publius Valerius (2)                            Publius Valerius Poplicola — Roman aristocrat who helped overthrow the monarchy (died 503 BC)
+  0.70  Q5959      person       100–50      Quintus Curtius (2)                             Quintus Curtius Rufus — Roman historian
+  0.67  Q157876    place                    San Vincenzo (2)                                San Vincenzo — Italian comune
+  0.76  Q1462      place                    Sardinia (2)                                    Sardinia — island and autonomous region of Italy
+  0.50  Q456931    person       600 BC–509 BC Sextus (2)                                      Sextus Tarquinius — son of Lucius Tarquinius Superbus, the last king of Rome
+  0.86  Q37085     person       990 BC–931 BC Solomon (2)                                     Solomon — king of Israel and son of David
+  0.56  Q3289204   person       –238 BC     Spendio (2)                                     Spendius — Anti-Carthaginian rebel general active 241–238 BC
+  0.74  Q444151    person       –485 BC     Spurius (2) + Spurius Cassius                   Spurius Cassius Vecellinus — Roman consul, magister equitum and legislator (died 485 BC)
+  0.57  Q984200    person       500 BC–439 BC Spurius Melius (2)                              Spurius Maelius — wealthy Roman plebeian (died 439 BC)
+  0.72  Q353141    person       250 BC–202 BC Syphax (2)                                      Syphax — king of Numidia
+  0.80  Q193047    person       600 BC–495 BC Tarquin the Proud (2)                           Lucius Tarquinius Superbus — king of Rome from 535 to 509 BC
+  0.63  Q166919    place                    Thessaly (2)                                    Thessaly — geographic region of Greece
+  0.78  Q14366     place                    Ticino (2)                                      Ticino — river in Switzerland and Italy
+  0.62  Q7804584   person       –507 BC     Timasitheus (2)                                 Timasitheus of Delphi — Late 6th-century Greek soldier and Olympic competitor
+  0.75  Q1421      person       41–81       Titus (2)                                       Titus — tenth Roman Emperor (79–81)
+  0.67  Q132781    null                     torture (2)                                     torture — intentional infliction of physical or mental suffering upon a person or an animal
+  0.87  Q82070     polity       2750 BC–    Tyre (2)                                        Tyre — city in the South Governorate of Lebanon, also an ancient Phoenician city and the legendary
+  0.43  Q1754732   battle       1509–       Vailà (2)                                       Battle of Agnadello — 1509 battle during the War of the League of Cambrai
+  0.85  Q42211     polity       –600        Vandals (2)                                     Vandals — East Germanic tribe
+  0.87  Q1398      person       70 BC–19 BC Virgil (2)                                      Virgil — Roman poet (1st century BC)
+  0.67  Q212475    organisation 1277–1447   Visconti (2)                                    House of Visconti — Milanese noble family
+  0.84  Q1417      person       15–69       Vitellius (2)                                   Vitellius — eighth Roman Emperor (69)
+  0.78  Q103305    place                    Volterra (2)                                    Volterra — Italian comune
+  0.68  Q271850    person       444 BC–360 BC Agesilaus (1)                                   Agesilaus II — king of Sparta
+  0.75  Q187982    person       450 BC–404 BC Alcibiades (1)                                  Alcibiades — Athenian statesman
+  0.52  Q83387     place                    Amida (1)                                       Diyarbakır — city in Southeastern Anatolia, Turkey
+  0.69  Q546600    place                    Anio (1)                                        Aniene — river in Italy
+  0.62  Q1429      person       86–161      Antoninus (1)                                   Antoninus Pius — 15th Roman Emperor (138–161)
+  0.67  Q712981    person       23–98       Antonius Primus (1)                             Marcus Antonius Primus — Ancient Roman general (40-100)
+  0.75  Q317331    person       271 BC–213 BC Aratus of Sicyon (1)                            Aratus of Sicyon — Greek statesman, general and Achaean League strategos (271-213 BC)
+  0.75  Q123432    polity                   aristocracy (1)                                 aristocracy — form of government in which power is in the hands of a small, privileged, ruling cla
+  0.67  Q41137     polity       2025 BC–609 BC Assyria (1)                                     Assyrian Empire — major Mesopotamian East Semitic kingdom
+  0.53  Q2452129   person       1455–1515   Bartolommeo d’Alviano (1)                       Bartolomeo d'Alviano — Italian condottiero and captain (1455-1515)
+  0.73  Q78        place                    Basle (1)                                       Basel — city on the Rhine in Switzerland
+  0.79  Q335330    battle       42 BC–42 BC battle of Philippi (1)                          Battle of Philippi — battle of the Roman civil war
+  0.80  Q174943    person       505–565     Belisarius (1)                                  Belisarius — 6th century Byzantine general instrumental in reconquest of much of the former Roman 
+  0.62  Q434834    person       1388–1463   Biondo (1)                                      Flavio Biondo — historian from Italy
+  0.65  Q23666     place                    Britain (1)                                     Great Britain — island in the North Atlantic Ocean off the northwest coast of continental Europe
+  0.73  Q103049    place                    Cascina (1)                                     Cascina — Italian comune
+  0.63  Q80992     person       1463–1509   Caterina (1)                                    Caterina Sforza — Lady of Imola and Countess of Forlì (1463-1509)
+  0.80  Q302       person       7 BC–30     Christ (1)                                      Jesus Christ — central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)
+  0.40  Q26341     person       375 BC–328 BC Clitus (1)                                      Cleitus the Black — 4th-century BC Macedonian cavalry officer
+  0.73  Q852242    polity                   College of Cardinals (1)                        College of Cardinals — body of all cardinals of the Catholic Church
+  0.63  Q170156    null                     confederation (1)                               confederation — union of sovereign states linked by treaties, whose common government does not dir
+  0.22  Q1051202   null         63 BC–      conspiracy of Catiline (1)                      Second Catilinarian conspiracy — political plot in the Roman Republic
+  0.37  Q772874    null         1478–       conspiracy of the Pazzi (1)                     Pazzi conspiracy — 15th-century plot to displace the Medici family in Italy
+  0.54  Q60127     person       1443–1488   Count Girolamo of Forli (1)                     Girolamo Riario — Lord of Italy (1443-1488)
+  0.79  Q297855    person       700 BC–584 BC Cyaxares (1)                                    Cyaxares — The third and greatest king of the Medes (625–585 BC)
+  0.74  Q173148    place                    Delos (1)                                       Delos — island in Greece with famous Apollo sanctuary
+  0.75  Q75459     polity                   Delphi (1)                                      Delphi — ancient town in Fokida, Greece
+  0.48  Q59734     person       336 BC–283 BC Demetrius (1)                                   Demetrius I of Macedon — king of Macedon
+  0.79  Q905162    person                   Dido (1)                                        Dido — legendary founder and first queen of Carthage
+  0.78  Q382317    polity       –391        Dodona (1)                                      Dodona — ancient Greek sanctuary and oracle
+  0.48  Q150726    person       1459–1519   Emperor Maximilian (1)                          Maximilian I — Holy Roman Emperor (1459-1519)
+  0.49  Q26857     place                    Etolia (1)                                      Aetolia — mountainous region of western Greece
+  0.58  Q310536    person       1401–1466   Francesco Sforza (1)                            Francesco I Sforza — Italian condottiero and Sforza dynasty founder (1401–1466)
+  0.70  Q3750766   person       1439–1498   Francesco Valori (1)                            Francesco Valori — Florentine politician of the 15th century
+  0.45  Q12640     polity       1481–       Friburg (1)                                     Canton of Fribourg — canton of Switzerland
+  0.73  Q160570    place                    Friuli (1)                                      Friuli — historical region of north-eastern Italy
+  0.81  Q1414      person       3 BC–69     Galba (1)                                       Galba — sixth Roman Emperor (68–69)
+  0.57  Q199728    place        203 BC–42 BC Gallia Cisalpina (1)                            Cisalpine Gaul — Roman province
+  0.57  Q191085    place        –1063       Gascons (1)                                     Gascony — former French territory
+  0.47  Q110995695 person       1448–1514   Giovambattista Ridolfi (1)                      Giovanni Battista Ridolfi
+  0.51  Q357539    person       1351–1402   Giovanni Galeazzo (1)                           Gian Galeazzo Visconti — first Duke of Milan (1351-1402)
+  0.68  Q111061248 person       1385–1435   Giovanni Guicciardini (1)                       Giovanni Guicciardini
+  0.55  Q318699    person       1453–1515   Gonsalvo of Cordova (1)                         Gonzalo Fernández de Córdoba — Spanish general (1453-1515)
+  0.54  Q969797    person       1472–1508   Guido Ubaldo (1)                                Guidobaldo da Montefeltro — Italian condottiero and Duke of Urbino
+  0.72  Q1427      person       76–138      Hadrian (1)                                     Hadrian — 14th Roman Emperor (117–138)
+  0.70  Q313056    person       170–250     Herodian (1)                                    Herodian — Greco-Roman official and historian (c.170–c.240)
+  0.56  Q207250    battle       217 BC–     Lake of Thrasymene (1)                          Battle of Lake Trasimene — 217 BCE battle of the Second Punic War
+  0.70  Q20100896  person       –353 BC     Leonidas of Heraclea (1)                        Leonidas of Heraclea — tyrannicide
+  0.78  Q242466    person       150–182     Lucilla (1)                                     Lucilla — daughter of Roman Emperor Marcus Aurelius (died 182)
+  0.81  Q620765    polity       1200 BC–546 BC Lydia (1)                                       Lydia — Iron Age kingdom and then province in Asia Minor (1200–546 BC)
+  0.65  Q1399      person       1469–1527   Machiavelli (1)                                 Niccolò Machiavelli — Florentine statesman, diplomat, and political theorist (1469–1527)
+  0.49  Q9458      person       571–632     Mahomet (1)                                     Muhammad — Arabian political leader and the founder of Islam (c. 570–632)
+  0.49  Q1777      person       173–238     Maximinus (1)                                   Maximinus Thrax — Roman Emperor (173-238)
+  0.66  Q11767     polity                   Mesopotamia (1)                                 Mesopotamia — historical region within the Tigris–Euphrates river system
+  0.79  Q13666     polity       800 BC–     Messina (1)                                     Messina — Italian comune in Sicily
+  0.73  Q185126    person       134 BC–63 BC Mithridates (1)                                 Mithridates VI of Pontus — ruler of the Kingdom of Pontus from 120 to 63 BC
+  0.70  Q68283     place                    Morat (1)                                       Murten — municipality and city in the canton of Fribourg in Switzerland
+  0.67  Q283034    place                    Mugello (1)                                     Mugello — historic region and valley in northern Tuscany, in Italy
+  0.63  Q2727884   place        227 BC–     New Carthage (1)                                Carthago Nova — ancient city of Spain
+  0.77  Q3392      place                    Nile (1)                                        Nile — major river in northeastern Africa
+  0.44  Q81138     place                    Nocera (1)                                      Nocera Inferiore — Italian comune
+  0.74  Q72288     place                    Nola (1)                                        Nola — Italian comune
+  0.62  Q186240    null                     ostracism (1)                                   ostracism — procedure under the Athenian democracy in which a citizen could be expelled from Athen
+  0.79  Q170062    place        20–107      Pannonia (1)                                    Pannonia — province of the Roman Empire (20 - 107 AD)
+  0.85  Q90        place        300 BC–     Paris (1)                                       Paris — capital and most populous city in France
+  0.55  Q33745     war          431 BC–404 BC Peloponnesian (1)                               Peloponnesian War — war fought between Athens and Sparta (431–404 BCE)
+  0.67  Q78967     place                    Peloponnesus (1)                                Peloponnese — large peninsula and geographic region in southern Greece
+  0.82  Q80398     person       494 BC–429 BC Pericles (1)                                    Pericles — Athenian statesman, orator and general (c. 495 – 429 BC)
+  0.71  Q1436      person       126–193     Pertinax (1)                                    Pertinax — emperor of Ancient Rome (126-193)
+  0.47  Q720798    person       110 BC–46 BC Petreius (1)                                    Marcus Petreius — Roman politician and general
+  0.72  Q346665    person       365 BC–330 BC Philotas (1)                                    Philotas — ancient Macedonian general, son of Parmenion
+  0.48  Q58235471  person       –1392       Piero Gambacorti (1)                            Pietro Gambacorti
+  0.74  Q41523     person       40–120      Plutarch (1)                                    Plutarch — Greek philosopher and historian (c. AD 46 – after AD 119)
+  0.63  Q643       place                    Po (1)                                          Po — longest river in Italy
+  0.77  Q163514    person       1414–1484   Pope Sixtus IV (1)                              Sixtus IV — pope of the Catholic Church from 1471 to 1484 (1414-1484)
+  0.71  Q1231948   place                    Populonia (1)                                   Populonia — frazione of Italy
+  0.69  Q186153    person       500–565     Procopius (1)                                   Procopius — 6th-century historian
+  0.42  Q353938    person       –182        Quintianus (1)                                  Tiberius Claudius Pompeianus Quintianus — plotted against Commodus
+  0.69  Q1722      place        700–        Ragusa (1)                                      Dubrovnik — city and settlement in Dubrovnik-Neretva County, Croatia
+  0.61  Q1644792   battle       496 BC–     Regillus (1)                                    Battle of Lake Regillus — legendary Roman victory over the Latin League and as part of a wider Lat
+  0.80  Q211663    person       972 BC–914 BC Rehoboam (1)                                    Rehoboam — First King of Judah
+  0.78  Q1242632   person       771 BC–753 BC Remus (1)                                       Remus — one of the twin brothers of Rome's foundation myth
+  0.55  Q655777    battle       390 BC–     rout at the Allia (1)                           Battle of the Allia — early 4th-century BCE battle between Gauls and Roman Republic
+  0.56  Q966188    person       1461–1521   S. Giorgio (1)                                  Raffaele Riario — Italian Catholic cardinal (1461-1521)
+  0.38  Q47483     place                    Saguntum (1)                                    Sagunto — municipality in Camp de Morvedre, Valencia Province, Spain
+  0.58  Q44091     person       1170–1221   Saint Dominick (1)                              Saint Dominic — founder of the Dominican Order (1170–1221)
+  0.67  Q676555    person       1182–1226   Saint Francis (1)                               Francis of Assisi — Italian Catholic saint, friar, deacon and preacher and founder of the Francisc
+  0.69  Q42827     person       540–604     Saint Gregory (1)                               Gregory I — 6th-century Roman Pope, theologian and Church Father, Catholic and Orthodox saint, 64t
+  0.56  Q330       battle       1515–1515   Santa Cecilia (1)                               Battle of Marignano — 1515 battle between Switzerland and France
+  0.51  Q681964    place                    Sclavonia (1)                                   Slavonia — historical region of Croatia
+  0.79  Q845909    polity       800 BC–400 BC Scythia (1)                                     Scythia — multinational region of Central Eurasia in the classical era
+  0.60  Q544394    null                     sedition (1)                                    sedition — conduct that incites rebellion
+  0.79  Q120015    person       20 BC–31    Sejanus (1)                                     Sejanus — confidant of the Roman Emperor Tiberius and prefect of the Roman imperial Praetorian Gua
+  0.42  Q664251    work                     Sibylline (1)                                   Sibylline Books — collection of prophecies used in Rome
+  0.77  Q1263300   person       499 BC–424 BC Sitalces (1)                                    Sitalces — 5th century BC king of Thracian Odrysia
+  0.63  Q117382    place                    Sora (1)                                        Sora — comune of Lazio, Italy
+  0.51  Q177741    place                    Sutrium (1)                                     Sutri — Italian comune
+  0.65  Q960039    person       800 BC–800 BC Tatius (1)                                      Titus Tatius — legendary king of the Sabines
+  0.81  Q1320718   person                   Theseus (1)                                     Theseus — legendary king of Athens, son of Aegeus and Aethra; famous for slaying the Minotaur
+  0.75  Q41741     polity                   Thrace (1)                                      Thrace — geographical and historical region in Southeast Europe
+  0.66  Q13712     place                    Tiber (1)                                       Tiber — river in Italy
+  0.69  Q1407      person       42 BC–37    Tiberius (1)                                    Tiberius — second Roman Emperor from 14 to 37 AD
+  0.53  Q201303    person       140 BC–55 BC Tigranes (1)                                    Tigranes the Great — king of Armenia
+  0.40  Q349222    person       229 BC–174 BC Titus Quintius Flamininus (1)                   Titus Quinctius Flamininus — Roman censor 189 BC
+  0.75  Q159605    place                    Tivoli (1)                                      Tivoli — Italian comune
+  0.80  Q464777    person       600 BC–600 BC Tomyris (1)                                     Tomyris — queen of the Massagetae (fl. 6. century BCE)
+  0.82  Q1425      person       53–117      Trajan (1)                                      Trajan — 13th Roman Emperor (98–117)
+  0.66  Q166523    place        1101 BC–698 Utica (1)                                       Utica — archaeological site in Tunisia
+  0.52  Q189236    place                    Velitræ (1)                                     Velletri — Italian comune
+  0.77  Q1146897   war          1517–       war of Urbino (1)                               War of Urbino — conflict
+  0.72  Q42834     polity       395–476     Western Empire (1)                              Western Roman Empire — independently administered western provinces of the Roman Empire
+
+Review: not fed until a human flips them (overrides): 1
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.68  Q356050    person       400 BC–336 BC Attalus (2)                                     Attalus — Ancient Macedonian courtier and general
+        the name is its label; 400 BC–336 BC, before the era; 30 sitelinks; 2 mentions; next: Q316286 Priscus Attalus; held: Q316286 Priscus Attalus is close behind; a one-word name for an item known to 30 sites
+
+Book-only names: 88, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Livius": 'Q2039', // Titus Livius (in the shelf)
+  "Camillus": 'Q294862', // Marcus Furius Camillus (in the shelf)
+  "Cæsar": 'Q1048', // Julius Caesar (in the shelf)
+  "Scipio": 'Q2253', // Scipio Africanus (in the shelf)
+  "Appius": 'Q1051213', // Appius Claudius Crassus Inregillensis Sabinus (in the shelf)
+  "Alexander": 'Q8409', // Alexander the Great (in the shelf)
+  "Brutus": 'Q223440', // Lucius Junius Brutus (in the shelf)
+  "Numa": 'Q200031', // Numa Pompilius (in the shelf)
+  "Pompilius": 'Q200031', // Numa Pompilius (in the shelf)
+  "Torquatus": 'Q714821', // Titus Manlius Imperiosus Torquatus (in the shelf)
+  "Piero": 'Q289104', // Piero Soderini (in the shelf)
+  "Florentine": 'Q148540', // Republic of Florence (in the shelf)
+  "Antonius": 'Q51673', // Mark Antony (in the shelf)
+  "Marius": 'Q177975', // Gaius Marius (in the shelf)
+  "Tullus": 'Q200859', // Tullus Hostilius (in the shelf)
+  "Cyrus": 'Q8423', // Cyrus the Great (in the shelf)
+  "Foix": 'Q375973', // Gaston of Foix, Duke of Nemours (in the shelf)
+  "Pandolfo": 'Q432036', // Pandolfo Petrucci (in the shelf)
+  "Antiochus": 'Q3365', // Antiochus III the Great (in the shelf)
+  "Decius": 'Q374579', // Publius Decius Mus (in the shelf)
+  "Naples": 'Q173065', // Kingdom of Naples (in the shelf)
+  "Servius": 'Q192998', // Servius Tullius (in the shelf)
+  "Hanno": 'Q313555', // Hanno the Great (in the shelf)
+  "King Louis": 'Q58514', // Louis XII of France (in the shelf)
+  "Louis": 'Q58514', // Louis XII of France (in the shelf)
+  "Pope Julius": 'Q80516', // Julius II (in the shelf)
+  "Sylla": 'Q483783', // Sulla (in the shelf)
+  "Virginius": 'Q3655836', // Lucius Verginius (in the shelf)
+  "Antonio": 'Q88171650', // Antonio Giacomini Tebalducci (in the shelf)
+  "Francis": 'Q129857', // Francis I of France (in the shelf)
+  "Francis I": 'Q129857', // Francis I of France (in the shelf)
+  "Lorenzo": 'Q177854', // Lorenzo de' Medici (in the shelf)
+  "Perseus": 'Q207363', // Perseus of Macedon (in the shelf)
+  "Piso": 'Q469118', // Gaius Calpurnius Piso (in the shelf)
+  "Charles": 'Q134452', // Charles VIII of France (in the shelf)
+  "Claudius": 'Q441191', // Gaius Claudius Nero (in the shelf)
+  "Cosimo": 'Q48544', // Cosimo de' Medici (in the shelf)
+  "Parthians": 'Q1986139', // Parthian Empire (in the shelf)
+  "Pausanias": 'Q457994', // Pausanias of Orestis (in the shelf)
+  "Pontius": 'Q1969622', // Gaius Pontius (in the shelf)
+  "Turk": 'Q12560', // Ottoman Empire (in the shelf)
+  "Ancus": 'Q206741', // Ancus Marcius (in the shelf)
+  "Emperor Commodus": 'Q1434', // Commodus (in the shelf)
+  "Dion": 'Q457885', // Dion of Syracuse (in the shelf)
+  "Giuliano": 'Q298877', // Giuliano de' Medici (in the shelf)
+  "Hiero": 'Q313675', // Hiero II of Syracuse (in the shelf)
+  "Hieronymus": 'Q2485987', // Hieronymus of Syracuse (in the shelf)
+  "Ottaviano": 'Q3887170', // Ottaviano Fregoso (in the shelf)
+  "Emperor Severus": 'Q1442', // Septimius Severus (in the shelf)
+  "Tullius": 'Q1541', // Cicero (in the shelf)
+  "Bajazet": 'Q165983', // Bayezid II (in the shelf)
+  "Cato": 'Q180081', // Cato the Elder (in the shelf)
+  "Dionysius": 'Q332750', // Dionysius I of Syracuse (in the shelf)
+  "Ferdinand": 'Q12860', // Ferdinand II of Aragon (in the shelf)
+  "Ferrando": 'Q437838', // Ferdinand I of Naples (in the shelf)
+  "King Ferdinand": 'Q437838', // Ferdinand I of Naples (in the shelf)
+  "King Ferrando": 'Q437838', // Ferdinand I of Naples (in the shelf)
+  "Guglielmo": 'Q1109231', // Guglielmo de' Pazzi (in the shelf)
+  "Heraclea": 'Q302511', // Heraclea Pontica (in the shelf)
+  "Lodovico": 'Q236853', // Ludovico Sforza (in the shelf)
+  "Selim": 'Q494660', // Selim I (in the shelf)
+  "Varro": 'Q315274', // Gaius Terentius Varro (in the shelf)
+  "Agis": 'Q299479', // Agis IV (in the shelf)
+  "Antium": 'Q241717', // Anzio (in the shelf)
+  "Castruccio": 'Q1049990', // Castruccio Castracani (in the shelf)
+  "Collatinus": 'Q353188', // Lucius Tarquinius Collatinus (in the shelf)
+  "Dante": 'Q1067', // Dante Alighieri (in the shelf)
+  "Herod": 'Q51672', // Herod the Great (in the shelf)
+  "Pope Leo": 'Q49237', // Leo X (in the shelf)
+  "Porsenna": 'Q346588', // Lars Porsena (in the shelf)
+  "Sextus": 'Q456931', // Sextus Tarquinius (in the shelf)
+  "Spurius": 'Q444151', // Spurius Cassius Vecellinus (in the shelf)
+  "Biondo": 'Q434834', // Flavio Biondo (in the shelf)
+  "Caterina": 'Q80992', // Caterina Sforza (in the shelf)
+  "Demetrius": 'Q59734', // Demetrius I of Macedon (in the shelf)
+  "Emperor Maximilian": 'Q150726', // Maximilian I (in the shelf)
+  "Lake of Thrasymene": 'Q207250', // Battle of Lake Trasimene (in the shelf)
+  "Mahomet": 'Q9458', // Muhammad (in the shelf)
+  "Maximinus": 'Q1777', // Maximinus Thrax (in the shelf)
+  "Quintianus": 'Q353938', // Tiberius Claudius Pompeianus Quintianus (in the shelf)
+  "Regillus": 'Q1644792', // Battle of Lake Regillus (in the shelf)
+  "S. Giorgio": 'Q966188', // Raffaele Riario (in the shelf)
+  "Santa Cecilia": 'Q330', // Battle of Marignano (in the shelf)
+  "Sibylline": 'Q664251', // Sibylline Books (in the shelf)
+  "Tigranes": 'Q201303', // Tigranes the Great (in the shelf)
+  None proposed for 3, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "republics" (Q7270 republic): the idea, by the book’s words “republics” (ideas.mjs), 24 December 2026
+    "oracles" (Q217123 oracle): the idea, by the book’s words “oracles” (ideas.mjs), 24 December 2026
+    "conspiracy of Catiline" (Q1051202 Second Catilinarian conspiracy): the event the phrase names (63 BC; III.6), 24 December 2026
+
+Skipped by the overrides: 166
+  "Roman" (168) → Q202458 Roman: the adjective, not the town in Romania (24 December 2026)
+  "Venice" (34) → Q641 Venice: the Republic, which the shelf gives the word (as in the Prince) (24 December 2026)
+  "Fabius" (33) → Q131159 Fabian: four Fabii: Fabius Maximus Rullianus under Papirius Cursor (I.31), Marcus Fabius the consul of 480 BC (I.36), Fabius Cunctator (I.53, III.9) and others, not the pope; no shelf decision can give the bare name one man (24 December 2026)
+  "Manlius" (33) → Q2672217 Manlius: Manlius Capitolinus (I.8, I.24, III.8) and Manlius Torquatus (I.11, III.22, III.34), not the Illinois village; their fuller names are tagged (24 December 2026)
+  "Philip" (21) → Q176912 Philip: two kings, as in the Prince: Philip II, the father of Alexander (I.20, I.26), and Philip V, the father of Perseus (II.1, III.10, III.37), not a Macedonian nobleman (24 December 2026)
+  "Valerius" (19) → Q379991 Valerius Maximus: several Valerii: Publius Valerius Publicola (I.28), Lucius Valerius Potitus with Horatius (I.40, I.44) and others, not Galerius (24 December 2026)
+  "Tarquin" (12) → Q193047 Lucius Tarquinius Superbus: two kings and a family: Tarquin the elder, the younger (the Proud) and the name Collatinus bore (I.28, III.4, III.5), so the bare name is no one man (24 December 2026)
+  "Horatius" (8) → Q6197 Horace: two men, neither the poet Horace: the surviving Horatius of the three brothers (I.22, I.24) and Marcus Horatius Barbatus with Valerius (I.40, I.44) (24 December 2026)
+  "Papirius" (8) → Q2607297 Gaius Papirius: two Lucius Papirius Cursors, father (dictator 325 BC) and son (consul 293 BC, at Aquilonia, I.14, I.15), not Gaius Papirius (24 December 2026)
+  "Quintius" (8) → Q314275 Quinten Massijs: several Quinctii (I.13, III.14, III.15), not Quentin Matsys (24 December 2026)
+  "Hasdrubal" (7) → Q311598 Hasdrubal the Fair: two men: Hasdrubal Barca (II.10, III.17) and Hasdrubal Gisco, beaten with Syphax (II.27), not Hasdrubal the Fair (24 December 2026)
+  "Latin" (7) → Q19814 Romance langages: the language and the adjective (the Latins, “Latin Prætor”), not the Romance languages (24 December 2026)
+  "Allia" (5) → Q655777 Battle of the Allia: the river Allia (II.29, III.33); the battle is linked by the phrase “rout at the Allia” (24 December 2026)
+  "Marcus" (5) → Q31966 Mark the Evangelist: Marcus Aurelius (I.10) and Marcus Manlius (I.11), not Saint Mark (24 December 2026)
+  "Beaumont" (4) → Q1356025 Beaumont: “M. de Beaumont”, the French commissary at Pisa in 1500 (I.38), not the commune; no item found (24 December 2026)
+  "Minutius" (4) → Q319423 Marcus Minucius Felix: Lucius Minucius, the consul beset by the Aequi (III.25), not Minucius Felix; no item found (24 December 2026)
+  "Spanish" (4) → Q6348379 ambassador of Spain: the adjective, not an ambassador (24 December 2026)
+  "Alban" (3) → Q1214694 Alban: the adjective of Alba, not the commune (24 December 2026)
+  "Alfonso" (3) → Q47595 Alfonso X of Castile and Leon: two men: Alfonso, son of Ferdinand of Naples (II.12), and Alfonso, Duke of Ferrara (III.6), not Alfonso X (24 December 2026)
+  "Aruns" (3) → Q1094373 Arruns Tarquinius: Aruns of Clusium, whose sister a Lucumo violated (I.7), not Arruns Tarquinius; no item found (24 December 2026)
+  "Chapters" (3) → Q1180267 chapters and verses of the Bible: a word of a heading, not the Bible's chapters (24 December 2026)
+  "Darius" (3) → Q10264223 Darius: two or three kings: Darius I (III.6) and Darius III (II.10), and the king of II.31, not a crown prince (24 December 2026)
+  "Gallic" (3) → Q655777 Battle of the Allia: the adjective (24 December 2026)
+  "Giovanni" (3) → Q1402 Giovanni Boccaccio: several Giovannis (I.8, III.6), not Boccaccio (24 December 2026)
+  "Giulio" (3) → Q83159 Clement VII: Giulio Belanti of Siena (III.6), not Clement VII; no item found (24 December 2026)
+  "Mamercus" (3) → Q721477 Mamercus Aemilius Lepidus Livianus: Mamercus Aemilius, the dictator who shortened the censorship (I.49), not the consul of 77 BC; no item found (24 December 2026)
+  "Pacuvius" (3) → Q314677 Pacuvius: Pacuvius Calavius of Capua (I.47), not the poet (24 December 2026)
+  "Saturninus" (3) → Q512156 Saturninus: a tribune and a centurion of Herodian's stories (III.6), not the bishop (24 December 2026)
+  "Sergius" (3) → Q173086 Sergius I: Manius Sergius at Veii (I.31), not the pope (24 December 2026)
+  "Soldan" (3) → Q269816 Soldano: the Sultan of Egypt, a title, not the comune (24 December 2026)
+  "Sulpitius" (3) → Q336704 Sulpicius Severus: Gaius Sulpicius, dictator against the Gauls (III.10, III.14), not Sulpicius Severus (24 December 2026)
+  "Vitelli" (3) → Q1417 Vitellius: the Vitelli of Città di Castello, a family, not the emperor Vitellius (24 December 2026)
+  "Agrippa" (2) → Q48174 Marcus Vipsanius Agrippa: Agrippa Furius, Quintius' colleague (III.15), not Marcus Agrippa (24 December 2026)
+  "Castiglione" (2) → Q478277 Castiglione di Sicilia: a stronghold near Marradi (III.18), not Castiglione di Sicilia (24 December 2026)
+  "Claudii" (2) → Q28868185 Claude Chevallon: the Claudian family, not a printer (24 December 2026)
+  "Cn" (2) → Q15091 Province of Cuneo: the abbreviation of Gnaeus, not Cuneo (24 December 2026)
+  "Cornelius" (2) → Q54798 Cornelius: Roman Cornelii (III.30, III.39), not the pope (24 December 2026)
+  "Diocles" (2) → Q1226883 Diocles: “Diocles and Hippias, tyrants of Athens” (III.6), the book's names for the sons of Pisistratus; no item for Diocles (24 December 2026)
+  "English" (2) → Q34640 English Channel: the adjective, not the English Channel (24 December 2026)
+  "Franks" (2) → Q982079 Frankston: the people, not a town in Texas (24 December 2026)
+  "Fulvius" (2) → Q1429 Antoninus Pius: Fulvius left in charge of the army in Etruria (III.48) and Marcus Fulvius (I.5), not Jotapianus; no item found (24 December 2026)
+  "Genoese" (2) → Q4135567 Genoese Fortress: the adjective, not a fortress in the Crimea (24 December 2026)
+  "Juv" (2) → Q752255 Juvisy-sur-Orge: the citation “Juv.” (24 December 2026)
+  "Letus" (2) → Q125269709 Letushim: Laetus, Commodus' prefect (III.6), not a son of Dedan (24 December 2026)
+  "Lombard" (2) → Q908495 Lombard: the adjective, not the commune (24 December 2026)
+  "Luca" (2) → Q13373 Lucca: Luca, a Florentine captain (III.15), not Lucca (24 December 2026)
+  "Magus" (2) → Q193190 Famagusta: a word, not Famagusta (24 December 2026)
+  "Manilius" (2) → Q352684 Marcus Manilius: a Roman soldier in Livy (III.12), not the poet; no item found (24 December 2026)
+  "Manlii" (2) → Q41616909 Giovanni Giacomo Manlio: the family, not an author (24 December 2026)
+  "Marcus Pomponius" (2) → Q1619093 Marcus Pomponius Matho: the tribune who accused Lucius Manlius (I.11, III.34), not the consul of 231 BC (24 December 2026)
+  "Martia" (2) → Q348408 Martianus Capella: Marcia, Commodus' mistress (III.6), not Martianus Capella (24 December 2026)
+  "Maternianus" (2) → Q1908284 Maternien: Caracalla's officer in Herodian (III.6), not a saint (24 December 2026)
+  "Mato" (2) → Q841299 Matosinhos: Mathos, the mercenary leader (III.32), not Matosinhos (24 December 2026)
+  "Milichus" (2) → Q4293429 Milichus: the freedman who betrayed Piso's conspiracy (III.6), not an Iberian king (24 December 2026)
+  "Monarchia" (2) → Q153136 Habsburg monarchy: Dante's De Monarchia, not the Habsburg monarchy (24 December 2026)
+  "Mutianus" (2) → Q70053 Konrad Mutian: Mucianus, Vespasian's general (I.29), not Konrad Mutian (24 December 2026)
+  "Samnite" (2) → Q21552374 Samnite Sanctuary at Pietrabbondante: the adjective, not a sanctuary (24 December 2026)
+  "Sat" (2) → Q185332 Satu Mare: a citation fragment (24 December 2026)
+  "Satirus" (2) → Q7426959 satyress: Satyrus, Clearchus' brother (III.6), not a satyress (24 December 2026)
+  "Scipios" (2) → Q658825 The Clemency of Scipio: the family, not a painting (24 December 2026)
+  "Sofi" (2) → Q472 Sofia: the Sophy of Persia, a title, not Sofia (24 December 2026)
+  "Spurius Posthumius" (2) → Q1275931 Spurius Postumius Albinus Magnus: Spurius Postumius Albinus of the Caudine Forks (321 BC), not the consul of 148 BC (24 December 2026)
+  "Syracusan" (2) → Q16562256 Syracusan Civil War: the adjective, not a civil war (24 December 2026)
+  "Tacit" (2) → Q2161 Tacitus: the citation “Tacit.” (24 December 2026)
+  "Virg" (2) → Q1398 Virgil: the citation “Virg. Aen.” (24 December 2026)
+  "Afranius" (1) → Q472077 Lucius Afranius: Lucius Afranius, Pompey's general (III.13), not the comic poet (24 December 2026)
+  "African" (1) → Q15 Africa: the adjective (24 December 2026)
+  "Albeit" (1) → Q335145 Ibn al-Baitar: a word (24 December 2026)
+  "Alexander I" (1) → Q80028 Alexander I: “Alexander I shall add”: a name and a pronoun, not a pope (24 December 2026)
+  "Alexanders" (1) → Q241455 The Battle of Alexander at Issus: a plural, not a painting (24 December 2026)
+  "Annius" (1) → Q514171 Gnaeus Flavius: Lucius Annius Setinus, the Latin praetor (II.15), not Marcus Aurelius (24 December 2026)
+  "Apollonides" (1) → Q3620706 Apollonides: not the tragic poet (24 December 2026)
+  "Aquilonia" (1) → Q54999 Aquilonia: the Samnite town of 293 BC, not the comune of that name (24 December 2026)
+  "Aulus Cornelius" (1) → Q312420 Aulus Cornelius Celsus: Aulus Cornelius Cossus, not Celsus (24 December 2026)
+  "Austrian" (1) → Q41358 Styria: the adjective, not Styria (24 December 2026)
+  "Baglioni" (1) → Q2706849 Baccio d'Agnolo: the family of Perugia, not Baccio d'Agnolo (24 December 2026)
+  "Bell" (1) → Q101401 bell: a word (24 December 2026)
+  "Cære" (1) → Q23662495 Caerellia: the Etruscan town, not a friend of Cicero (24 December 2026)
+  "Caes" (1) → Q1405 Augustus: a fragment of a citation, not a name (24 December 2026)
+  "Caius Manilius" (1) → Q2021179 Gaius Manilius: a commander in Livy (III.12), not Pompey's supporter (24 December 2026)
+  "Caius Manlius" (1) → Q547354 Titus Manlius Valens: not Titus Manlius Valens (24 December 2026)
+  "Cancellieri" (1) → Q41568231 Raffaello Cancellieri: the Pistoian faction, not an author (24 December 2026)
+  "Cardinal S" (1) → Q34 Sweden: a fragment of “the Cardinal S. Giorgio”, not Sweden (24 December 2026)
+  "Castellans" (1) → Q5199 Le Chastelain de Couci: a word, not a trouvère (24 December 2026)
+  "Cat" (1) → Q5705 Catalonia: a fragment, not Catalonia (24 December 2026)
+  "Charon" (1) → Q584507 Charonville: not a commune (24 December 2026)
+  "Cimbri" (1) → Q1693 North Sea: the people, not the North Sea (24 December 2026)
+  "Claudian" (1) → Q205947 Claudian: “all the Claudian insolence” (III.46): the Claudii's, not the poet (24 December 2026)
+  "Consul Sempronius" (1) → Q983260 Sempronius Asellio: a consul Sempronius, not the historian Asellio (24 December 2026)
+  "Curia" (1) → Q835567 curia: the senate house (III.30), not the voting division (24 December 2026)
+  "Decii" (1) → Q955709 Deycimont: the family, not a commune (24 December 2026)
+  "Epirus" (1) → Q180484 Epirus Region: ancient Epirus, not the present Greek region (24 December 2026)
+  "Ercole" (1) → Q379521 Ercole de' Roberti: Ercole Bentivoglio the condottiere, not the painter (24 December 2026)
+  "Ercole Bentivoglio" (1) → Q2035266 Ercole Bentivoglio: the condottiere (1459–1507), not the poet of 1507–1573 Wikidata's search gave (24 December 2026)
+  "Eumenes" (1) → Q297366 Eumenes: Eumenes of Pergamon, the Romans' friend (II.30), not Alexander's general (24 December 2026)
+  "Fiesole" (1) → Q5664 Fra Angelico: the town, not Fra Angelico (24 December 2026)
+  "Flav" (1) → Q170164 Helena Augusta: a citation fragment (24 December 2026)
+  "Francesco" (1) → Q1401 Petrarch: “his brother Messer Francesco, then bishop of Volterra” (I.54): Francesco Soderini, not Petrarch (24 December 2026)
+  "Gallia" (1) → Q38060 Gaul: Gaul; the cast does not feed the name, which the lake already gives Gaul and Gibbon’s notes use (fed here, it was taken from Gibbon II, III and VI); the shelf decides it (24 December 2026)
+  "German" (1) → Q1693 North Sea: the adjective, not the North Sea (24 December 2026)
+  "Giorgio" (1) → Q8459 Giorgione: “the Cardinal S. Giorgio” (III.6), Raffaele Riario, whom the shelf gives the whole title; not Giorgione (24 December 2026)
+  "Giovann" (1) → Q1402 Giovanni Boccaccio: “Giovann’ Andrea of Lampognano” (III.6), not Boccaccio (24 December 2026)
+  "Grand Turk" (1) → Q1473924 Grand Turk: the sultan's title, not the island (24 December 2026)
+  "Greek" (1) → Q9129 Greek: the adjective, not the language (24 December 2026)
+  "Hadria" (1) → Q43387 Edirne: Hadria (Atri), not Edirne (24 December 2026)
+  "Hebrews" (1) → Q128608 Epistle to the Hebrews: the people (II.8), not the Epistle to the Hebrews (24 December 2026)
+  "Herennius" (1) → Q273253 Herennius Etruscus: Herennius Pontius, not Herennius Etruscus (24 December 2026)
+  "Jacopo" (1) → Q207929 Pontormo: not Pontormo (24 December 2026)
+  "Jesu" (1) → Q302 Jesus Christ: the Latin of Procopius' inscription, Joshua, not Jesus (24 December 2026)
+  "Joshua" (1) → Q47680 Joshua: “Joshua, the robber, the son of Nun” of Procopius' inscription (II.8): the biblical Joshua, whom Wikidata's search did not return as a person; not the book of Joshua (24 December 2026)
+  "Lant" (1) → Q383077 Lantosque: a fragment of “M. de Lant”, not a commune (24 December 2026)
+  "Lentulus" (1) → Q378683 Gnaeus Cornelius Lentulus Vatia: Lucius Lentulus at the Caudine Forks, not Lentulus Vatia (24 December 2026)
+  "Lucius" (1) → Q41523 Plutarch: a praenomen, standing alone for several men (24 December 2026)
+  "Lucius Manlius" (1) → Q554325 Lucius Manlius Vulso Longus: Lucius Manlius Imperiosus, father of Torquatus, not Vulso (24 December 2026)
+  "Manlian" (1) → Q224202 Magliano Sabina: the adjective, not Magliano Sabina (24 December 2026)
+  "Marcus Duilius" (1) → Q11935120 Marcus Duilius: the tribune of 449 BC; Wikidata's item says 470 BC, so it is left (24 December 2026)
+  "Marcus Fabius" (1) → Q193769 Quintilian: the consul of 480 BC, not Quintilian (24 December 2026)
+  "Marcus Fulvius" (1) → Q176536 Jotapianus: a plebeian of I.5, not Jotapianus (24 December 2026)
+  "Marcus Regulus" (1) → Q70710441 Marcus Claudius Regulus: Marcus Atilius Regulus, not Claudius Regulus (24 December 2026)
+  "Mariamne" (1) → Q2742097 Mariamne: Mariamne, Herod's wife, not Herod Agrippa's daughter (24 December 2026)
+  "Marzocco" (1) → Q2280695 Marzocco: a Florentine party named for the lion, not Donatello's sculpture (24 December 2026)
+  "Maximus" (1) → Q550622 Maximus of Hispania: not the usurper of Hispania (24 December 2026)
+  "Media" (1) → Q374465 Mediaș: the ancient land, not Mediaș (24 December 2026)
+  "Menenius" (1) → Q396971 Agrippa Menenius Lanatus: Marcus Menenius the dictator, not Agrippa Menenius (24 December 2026)
+  "Natalis" (1) → Q2255023 Natalis: Antonius Natalis of Piso's conspiracy, not the archbishop (24 December 2026)
+  "Navæ" (1) → Q1606295 Navaescurial: the Latin of Procopius' inscription (24 December 2026)
+  "Nicomachus" (1) → Q360366 Nicomachus: not the mathematician (24 December 2026)
+  "North" (1) → Q1693 North Sea: a word, not the North Sea (24 December 2026)
+  "Nun" (1) → Q931997 Nunspeet: “the son of Nun” (24 December 2026)
+  "Panciatichi" (1) → Q3627381 Panciatichi Assumption: the Pistoian faction, not a painting (24 December 2026)
+  "Paolo" (1) → Q9440 Paolo Veronese: not Veronese (24 December 2026)
+  "Paradise" (1) → Q984542 Paradise: not a place in Nevada (24 December 2026)
+  "Paulus" (1) → Q9200 Paul the Apostle: Paulus Emilius, not the Apostle (24 December 2026)
+  "Perennius" (1) → Q141980796 Perennius: Perennis, Commodus' prefect, not a governor of Corinth (24 December 2026)
+  "Persian" (1) → Q9168 Persian: “Gabade, the Persian general” (II.26): the adjective, not the language (24 December 2026)
+  "Philippi" (1) → Q379652 Philippi: “the battle of Philippi”, which the phrase links (24 December 2026)
+  "Poles" (1) → Q1027274 Polesí: not a Czech village (24 December 2026)
+  "Procop" (1) → Q366500 Prokop the Great: the citation “Procop.”, not Prokop the Great (24 December 2026)
+  "Publius" (1) → Q1398 Virgil: Publius Philo (III.24), not Virgil (24 December 2026)
+  "Publius Sempronius" (1) → Q935520 Publius Sempronius Tuditanus: the tribune against Appius Claudius (III.46), not Tuditanus (24 December 2026)
+  "Purg" (1) → Q679484 Pürgg-Trautenfels: the citation “Purg.” (24 December 2026)
+  "Quei" (1) → Q23018 Queidersbach: Italian verse, not a German town (24 December 2026)
+  "Quintus Fabius" (1) → Q274545 Quintus Fabius Maximus Verrucosus: Quintus Fabius Vibulanus, one of the second decemvirs (I.42), not Cunctator (24 December 2026)
+  "Rade" (1) → Q588730 Rade: a fragment (24 December 2026)
+  "Regium" (1) → Q13360 Reggio Emilia: Rhegium, not Reggio Emilia (24 December 2026)
+  "Res" (1) → Q35831 sleep: Latin, not sleep (24 December 2026)
+  "Roman History" (1) → Q1155892 History of Rome: left to the reader: not tagged as Livy's work (24 December 2026)
+  "Ronco" (1) → Q265626 Ronco Scrivia: the river Ronco, not Ronco Scrivia (24 December 2026)
+  "Rutilius" (1) → Q13410930 Publius Rutilius Lupus: not the rhetorician (24 December 2026)
+  "Sall" (1) → Q845855 Sallanches: the citation “Sall.” (24 December 2026)
+  "Satires" (1) → Q1226154 Satires: Juvenal's, not Horace's (24 December 2026)
+  "Seest" (1) → Q660826 Seestermühe: a word (24 December 2026)
+  "Sempronius Gracchus" (1) → Q7449816 Sempronius Gracchus: Tiberius Sempronius Gracchus, consul in 215 and 213 BC, who drilled the slaves (III.13), not the tribune of 133 BC; no item checked (24 December 2026)
+  "Spaniard" (1) → Q6348379 ambassador of Spain: a word, not an ambassador (24 December 2026)
+  "Spurius Papirius" (1) → Q1219254 Spurius Papirius Crassus: the nephew of Papirius Cursor (I.14), not Spurius Papirius Crassus (24 December 2026)
+  "States I" (1) → Q215727 Iturup: a fragment (24 December 2026)
+  "Suet" (1) → Q10133 Suetonius: the citation “Suet.” (24 December 2026)
+  "Tac" (1) → Q191097 Tachov: the citation “Tac.” (24 December 2026)
+  "Tartar" (1) → Q788 Arctic Ocean: not the Arctic Ocean (24 December 2026)
+  "Theodorus" (1) → Q37599 Theodore of Amasea: not Theodore of Amasea (24 December 2026)
+  "Third Book" (1) → Q223169 3 Maccabees: a heading, not 3 Maccabees (24 December 2026)
+  "Titus Quintius" (1) → Q349222 Titus Quinctius Flamininus: Titus Quinctius Capitolinus at the Capitol (I.13), not Flamininus (24 December 2026)
+  "Vand" (1) → Q320308 Vandœuvre-lès-Nancy: a fragment (24 December 2026)
+  "Vita J" (1) → Q142536796 Vita Judicaelis: a fragment (24 December 2026)
+  "Viva" (1) → Q193313 Saint-Maur-des-Fossés: a word (24 December 2026)
+  "Wilt" (1) → Q1018668 Wilton: a word (24 December 2026)
+
+Unresolved: 261
+  "Florentines" (60): no candidate is a person, place, polity, battle, war, organisation or work
+        c138-p03: … had a very strong force with him, while the [Florentines] were so bare of troops that they could not h…
+  "Venetians" (31): no candidate fits: Q119140648 Venetians (first dated 1885, after 1531); Q106671741 Venetiansk kurtisan (undated and little known (0 sitelinks): a namesake); Q20441214 Venetiansk dameportræt (undated and little known (0 sitelinks): a namesake)
+        c105-p01: …ng the Lacedæmonians of old, as now with the [Venetians], it was placed in the hands of the nobles, b…
+  "Veientines" (19): Wikidata has no item of that name
+        c136-p01: …emorable victory in a battle fought with the [Veientines] and the Etruscans, in which Q. Fabius, broth…
+  "Tarquins" (15): no candidate is a person, place, polity, battle, war, organisation or work
+        c103-p02: In Rome, after the expulsion of the [Tarquins], it seemed as though the closest union preva…
+  "Athenians" (14): no candidate fits: Q97016174 Athenians being Delivered to the Minotaur in the Cretan Labyrinth (first dated 1855, after 1531)
+        c128-p01: …the Romans having had less occasion than the [Athenians] to look upon their fellow-citizens with susp…
+  "Carthaginians" (14): no candidate is a person, place, polity, battle, war, organisation or work
+        c201-p04: …eece, Rome entered on her first war with the [Carthaginians]; which was no sooner over than all the Galli…
+  "Heaven" (14): no candidate fits: Q5694612 Heaven (dated 2004, after 1531)
+        c106-p08: …e other hand, were a republic so favoured by [Heaven] as to lie under no necessity of making war, …
+  "Campanians" (11): no candidate fits: Q249123 Campanian volcanic arc (undated and little known (12 sitelinks): a namesake)
+        c209-p01: …r upon the Sidicinians and afterwards on the [Campanians], the Samnites had no thought of involving th…
+  "Capuans" (11): no candidate is a person, place, polity, battle, war, organisation or work
+        c147-p05: …ticulars; as Pacuvius did in the case of the [Capuans], and the senate in the case of Rome. Nor do …
+  "Spartan" (9): no candidate fits: Q21193874 John Diggle (undated and little known (4 sitelinks): a namesake); Q270222 Michigan State University (first dated 1855, after 1531); Q773325 Spartanburg (first dated 1831, after 1531)
+        c106-p03: …usurp these offices. And this was due to the [Spartan] kings, who, being appointed to that dignity …
+  "Italian" (8): no candidate fits: Q38 Italy (first dated 1946, after 1531); Q214195 Italian National Institute of Statistics (first dated 1926, after 1531)
+        c121-p01: …rs who had been constantly under arms in the [Italian] wars. And this was possible through the prud…
+  "Spartans" (8): no candidate fits: Q270222 Michigan State University (first dated 1855, after 1531); Q119458066 Spartans (first dated 2017, after 1531); Q142204168 Spartans: The Iron Phalanx (first dated 2020, after 1531)
+        c102-p02: …ne time; like those given by Lycurgus to the [Spartans]; while to others they have been given at dif…
+  "Sidicinians" (6): Wikidata has no item of that name
+        c209-p01: …r was accidental. For in making war upon the [Sidicinians] and afterwards on the Campanians, the Samnit…
+  "Etolians" (5): Wikidata has no item of that name
+        c201-p08: … through Massinissa, into Greece through the [Etolians], into Asia through Eumenes and other princes…
+  "Fabii" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c228-p01: …om Rome; whereupon the Romans sent the three [Fabii], as envoys to these Gauls, to notify to them…
+  "Gentiles" (5): no candidate fits: Q20213761 Gentiles (undated and little known (4 sitelinks): a namesake); Q212657 Artemisia Gentileschi (first dated 1593, after 1531); Q367360 Orazio Gentileschi (first dated 1563, after 1531)
+        c112-p02: The religion of the [Gentiles] had its beginning in the responses of the or…
+  "Italians" (5): no candidate fits: Q19887567 Italians (undated and little known (0 sitelinks): a namesake)
+        c112-p05: …he Church, therefore, and to the priests, we [Italians] owe this first debt, that through them we ha…
+  "Gracchi" (4): no candidate fits: Q105078510 Sonetto XXXII (first dated 1795, after 1531)
+        c104-p02: …from the time of the Tarquins to that of the [Gracchi], a period of over three hundred years, the t…
+  "Hernicians" (4): Wikidata has no item of that name
+        c138-p01: …mbling a great army, attacked the Latins and [Hernicians] and laid waste their country. Whereupon the …
+  "Massilians" (4): Wikidata has no item of that name
+        c201-p08: …nes and other princes, into Gaul through the [Massilians] and Eduans; and, in like manner, never witho…
+  "Signory" (4): Wikidata has no item of that name
+        c139-p02: …it to lapse, entrusted their affairs to the “[Signory].” This course was most pernicious, since not…
+  "Alasamenes" (3): Wikidata has no item of that name
+        c306-p20: … under pretence of succouring him, they sent [Alasamenes], their fellow-citizen, with two hundred foot…
+  "Christendom" (3): no candidate fits: Q133528649 Christendom (undated and little known (0 sitelinks): a namesake); Q5109164 Christendom Astray from the Bible (undated and little known (1 sitelinks): a namesake); Q1375200 Christendom or Europa (first dated 1799, after 1531)
+        c100-p04: … has wrought in many provinces and cities of [Christendom], as to the want of a right intelligence of H…
+  "Cimbrians" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c212-p08: …him with the same advantages. In Germany the [Cimbrians] routed a Roman army who had there no means t…
+  "Cneius Sulpitius" (3): Wikidata has no item of that name
+        c310-p01: “[Cneius Sulpitius] when appointed dictator against the Gauls, b…
+  "Fathers" (3): no candidate fits: Q60664134 Fathers (dated 2002, after 1531)
+        c108-p01: …, and seeing no way to sow discord among the [Fathers], he set himself to spread abroad sinister re…
+  "Hist" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c129-n02: …ratia oneri, ultio in quastu habetur. Tacit. [Hist]. iv. 2.
+  "Imbalt" (3): Wikidata has no item of that name
+        c138-p05: …year 1502, when, on the revolt of Arezzo, M. [Imbalt] was sent by the King of France with French t…
+  "Maurusians" (3): Wikidata has no item of that name
+        c208-p06: … elsewhere, I shall cite the instance of the [Maurusians], a people who anciently dwelt in Syria, but …
+  "Numitius" (3): Wikidata has no item of that name
+        c222-p02: …ed to form on the persuasion of their prætor [Numitius], and also with reference to what was believe…
+  "Oddeschi" (3): Wikidata has no item of that name
+        c314-p02: …e government, the latter being in exile. The [Oddeschi], however, with the help of friends, having g…
+  "Scaevinus" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c306-p18: … in the conspiracy of Piso against Nero; for [Scaevinus], one of the conspirators, the day before he …
+  "Val di Chiana" (3): no candidate fits: Q1071597 Val di Chiana (undated and little known (13 sitelinks): a namesake); Q92893356 Q92893356 (undated and little known (1 sitelinks): a namesake); Q92893362 Q92893362 (undated and little known (1 sitelinks): a namesake)
+        c223-p03: …s when, in the year 1502, Arezzo and all the [Val di Chiana] rose in revolt. For had they followed it, th…
+  "Achaians" (2): Wikidata has no item of that name
+        c204-p01: … of the Swiss League in our days, and as the [Achaians] and Etolians did in Greece in earlier times.…
+  "Aen" (2): no candidate fits: Q15627055 Aeneas James George Mackay (first dated 1839, after 1531)
+        c121-n03: …sidesque movebit Tullus in arma viros. Virg. [Aen]. vi. 814.
+  "Agrarian Law" (2): no candidate fits: Q19739076 Agrarian Law speeches (undated and little known (5 sitelinks): a namesake); Q141337954 Mexican agrarian law (undated and little known (0 sitelinks): a namesake); Q117838905 Agrarian Law, Land Tenure and Subsistence in Java: Case Study of the Villages of Sukoharjo and Medayu (first dated 1988, after 1531)
+        c137-p04: …e, was the beginning and such the end of the [Agrarian Law].
+  "Aretines" (2): Wikidata has no item of that name
+        c138-p05: …near Arezzo, and began to negotiate with the [Aretines], who, like the Pisans, were willing to surre…
+  "Arno" (2): no candidate fits: Q694081 Arno (first dated 1949, after 1531); Q2685 Arnold Schwarzenegger (first dated 1947, after 1531); Q2863315 Arno (first dated 1961, after 1531)
+        c101-p05: …down to occupy the plain on the banks of the [Arno]), in either case, it was founded under the a…
+  "Atilius Regulus" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c301-p09: …atius Cocles, Mutius Scævola, the two Decii, [Atilius Regulus], and divers others, whose rare excellence an…
+  "Bacchanals" (2): no candidate fits: Q107157608 Bacchanals (undated and little known (0 sitelinks): a namesake); Q119873069 Bacchanals (undated and little known (0 sitelinks): a namesake); Q27876684 Bacchanals I (undated and little known (0 sitelinks): a namesake)
+        c349-p02: Of like nature was the conspiracy of the [Bacchanals], discovered at the time of the Macedonian wa…
+  "Camillas" (2): no candidate fits: Q57278383 The Death of Camilla (first dated 1682, after 1531)
+        c322-p12: …sidered in connection with the banishment of [Camillas].
+  "Caudine Valley" (2): Wikidata has no item of that name
+        c340-p02: … the consuls, led them to advance within the [Caudine Valley], where no sooner were they come than they we…
+  "Cebalinus" (2): no candidate fits: Q5055774 Cebalinus (undated and little known (3 sitelinks): a namesake)
+        c306-p17: …hus, a youth whom he loved, who at once told [Cebalinus], and Cebalinus the king.
+  "Christian" (2): no candidate fits: Q160422 Theo van Doesburg (first dated 1883, after 1531); Q3675612 Christian (first dated 1943, after 1531); Q76349 Christian Gottfried Daniel Nees von Esenbeck (first dated 1776, after 1531)
+        c126-p02: …uel expedients, contrary not merely to every [Christian], but to every civilized rule of conduct, and…
+  "Coppola" (2): no candidate fits: Q193628 Sofia Coppola (first dated 1971, after 1531); Q18452988 Coppola (undated and little known (4 sitelinks): a namesake); Q869018 Coppola family (undated and little known (12 sitelinks): a namesake)
+        c306-p13: …this, in our own days, was the conspiracy of [Coppola] against King Ferdinand of Aragon. For Coppol…
+  "Crescit" (2): no candidate fits: Q129154315 Q129154315 (first dated 1887, after 1531)
+        c203-p01: “[Crescit] interea Roma Albæ ruinis”—Meanwhile Rome gro…
+  "Eduans" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c201-p08: …rinces, into Gaul through the Massilians and [Eduans]; and, in like manner, never without similar …
+  "Electus" (2): no candidate fits: Q56248922 Oliver Jentoft (undated and little known (0 sitelinks): a namesake); Q5358595 Electus D. Litchfield (first dated 1872, after 1531); Q11696537 Electus (first dated 2000, after 1531)
+        c306-p25: … captains of the pretorian guards, Letus and [Electus], while among the most favoured of his distre…
+  "Ephori" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c109-p02: …erefore, finding fit occasion, he caused the [Ephori] and all others likely to throw obstacles in …
+  "Frateschi" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c154-p04: … Florence was divided into two factions, the [Frateschi] and Arrabbiati, as they were named, and thes…
+  "Free Towns" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c219-p05: …wiss, the communities which take the name of [Free Towns], the Princes, and the Emperor; and the reaso…
+  "Gabade" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c226-p02: …, in connection with the siege of Amida. For [Gabade], the Persian general, after besieging this t…
+  "Giovambattista" (2): no candidate fits: Q105045841 Giovambattista Grimaldi (first dated 1923, after 1531); Q3766040 Giovambattista Caligiuri (first dated 1944, after 1531); Q108285798 Giovambattista Sposato (undated and little known (0 sitelinks): a namesake)
+        c315-p03: …oing with them as commissaries. Now, because [Giovambattista] had a great name, and was older than Luca, t…
+  "Lavinians" (2): Wikidata has no item of that name
+        c215-p03: …e. He shows it, likewise, in the case of the [Lavinians], of whom he relates, that being urged by the…
+  "Lombards" (2): no candidate fits: Q2599318 Lombardsijde (undated and little known (8 sitelinks): a namesake)
+        c112-p05: …ervention of Charles the Great she drove the [Lombards], who had made themselves masters of nearly t…
+  "Lucius Quintius" (2): no candidate fits: Q1873581 Lucius Elmer (first dated 1793, after 1531); Q136334935 Lucius Quintius Cincinnatus Roberts (first dated 1788, after 1531)
+        c324-p01: …ce was extended had been as good and wise as [Lucius Quintius], whose virtue affords a notable example. For…
+  "Macedonians" (2): no candidate fits: Q2014136 Makedni Municipal Unit (undated and little known (7 sitelinks): a namesake); Q98972862 Macedonians in Kladnik (undated and little known (0 sitelinks): a namesake)
+        c109-p02: …curgus, had it not been for the power of the [Macedonians] and the weakness of the other Greek States. …
+  "Marian" (2): no candidate fits: Q302567 Marian Rivera (first dated 1984, after 1531)
+        c117-p03: …herewith the people had been infected by the [Marian] faction, whereof Cæsar becoming head, was ab…
+  "Ortanes" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c306-p20: …g fraudulently usurped the throne of Persia; [Ortanes], a grandee of that realm, discovering the fr…
+  "Palæopolis" (2): no candidate fits: Q263701 Altstadt (undated and little known (6 sitelinks): a namesake); Q7127240 Paleopolis, Lydia (undated and little known (2 sitelinks): a namesake); Q1273347 Palaeopolis in Pamphylia (first dated 1933, after 1531)
+        c232-p06: … with force is effected, as by the Romans at [Palæopolis], through a secret understanding with some wi…
+  "Preface" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p06: … of the History in the manner promised in my [Preface]. Farewell.
+  "Rhodians" (2): Wikidata has no item of that name
+        c230-p02: … we read how the Massilians, the Eduans, the [Rhodians], Hiero of Syracuse, the Kings Eumenes and Ma…
+  "Sacred Hill" (2): no candidate fits: Q31476839 Sacred Hill (undated and little known (1 sitelinks): a namesake)
+        c140-p07: …t of the plebeians, betook themselves to the [Sacred Hill], and there remained until the decemvirs laid…
+  "Saguntans" (2): Wikidata has no item of that name
+        c201-p08: …rough the Mamertines, into Spain through the [Saguntans], into Africa through Massinissa, into Greece…
+  "Senate House" (2): no candidate fits: Q7450011 Senate House Hong Kong (undated and little known (1 sitelinks): a namesake)
+        c107-p02: …hat they would have slain him as he left the [Senate House], had not the tribunes cited him to appear an…
+  "Tarentines" (2): Wikidata has no item of that name
+        c211-p03: …. Of which we have a further instance in the [Tarentines], who, when the Roman and Samnite armies were…
+  "Tempanius" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c318-p02: …ith the consul, the other with the centurion [Tempanius] by whose valour the army had that day been s…
+  "Ten of the War" (2): Wikidata has no item of that name
+        c139-p02: …ouncil of ten citizens, who were styled “the [Ten of the War],” the multitude began to regard these with d…
+  "Terentillian" (2): Wikidata has no item of that name
+        c113-p02: …, nor suffer their thoughts to revert to the [Terentillian] law, ordered them to quit Rome and march aga…
+  "Terentillus" (2): Wikidata has no item of that name
+        c113-p02: …ances were occasioned in Rome by the tribune [Terentillus], who, for reasons to be noticed in their pla…
+  "Titus Tatius the Sabine" (2): Wikidata has no item of that name
+        c109-p01: …nd afterwards have consented to the death of [Titus Tatius the Sabine], whom he had chosen to be his colleague in t…
+  "Turks" (2): no candidate fits: Q18221 Turks and Caicos Islands (first dated 1973, after 1531); Q2590736 Ruud Feltkamp (first dated 1989, after 1531); Q2670634 Turks Fruit (dated 1969, after 1531)
+        c119-p02: …ngdom. In like manner Bajazet, sultan of the [Turks], though a man of peace rather than of war, w…
+  "Tuscans" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c204-p11: …ght not to appear so hard, especially for us [Tuscans], to imitate the Tuscans of antiquity, who if…
+  "Tyrians" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c227-p03: …e world had thrown theirs open, repulsed the [Tyrians], and rejecting their overtures set to work t…
+  "Veientine" (2): Wikidata has no item of that name
+        c312-p05: …ons encamped against Veii, a division of the [Veientine] army having got within the Roman intrenchmen…
+  "Agathocles of Sicily" (1): Wikidata has no item of that name
+        c213-p01: …ee who reads the lives of Philip of Macedon, [Agathocles of Sicily], and many others like them, who from the low…
+  "Ah" (1): no candidate fits: Q6172 Ähtäri (first dated 1867, after 1531); Q113164033 Ahmimed Ouraou (dated 1951, after 1531); Q67650902 Ahmet Bingül (first dated 1989, after 1531)
+        c306-p34: …de’ Medici, exclaimed as he approached him, “[Ah] traitor!” and this exclamation proved the sa…
+  "Alarmed" (1): no candidate fits: Q119111041 Alarmed: Cattle Chasing a Wild-Fowler (first dated 1869, after 1531)
+        c306-p20: … make them over to Aristotimus as prisoners. [Alarmed] by his threats, they bound themselves by a s…
+  "Alasamenes the Etolian" (1): Wikidata has no item of that name
+        c306-p33: … Livius, where he describes the behaviour of [Alasamenes the Etolian], at the time when he resolved on the death o…
+  "Alban Curiatii" (1): Wikidata has no item of that name
+        c122-p01: …combat should rule over the other. The three [Alban Curiatii] were slain; one of the Roman Horatii survive…
+  "Alfonso del Mutolo" (1): Wikidata has no item of that name
+        c348-p03: …Florentines Avere engaged in besieging Pisa, [Alfonso del Mutolo], a citizen of that town, happening to be tak…
+  "Andrea of Lampognano" (1): Wikidata has no item of that name
+        c306-p39: …f the causes noted already, as when Giovann’ [Andrea of Lampognano], with the help of his companions, put to dea…
+  "Annius Setinus" (1): Wikidata has no item of that name
+        c214-p01: … the language used by the same Latin Prætor, [Annius Setinus], at the aforesaid council, when he said:—“Yo…
+  "Annius Setinus the Latin" (1): Wikidata has no item of that name
+        c213-p03: …ords which Titus Livius puts in the mouth of [Annius Setinus the Latin] prætor, who, in addressing the Latin council…
+  "Antonio of Volterra" (1): Wikidata has no item of that name
+        c306-p34: …re his blow descended. In like manner Messer [Antonio of Volterra], who as we have elsewhere seen was told off …
+  "Aratus of Sicyone" (1): Wikidata has no item of that name
+        c305-p03: …f good princes, such as Timoleon of Corinth, [Aratus of Sicyone], and the like, in whose lives they will find…
+  "Arrabbiati" (1): no candidate fits: Q3623714 Arrabbiati (undated and little known (3 sitelinks): a namesake)
+        c154-p04: …divided into two factions, the Frateschi and [Arrabbiati], as they were named, and these coming to ope…
+  "Bernabo of the State" (1): Wikidata has no item of that name
+        c213-p02: …ed by Giovanni Galeazzo to deprive his uncle [Bernabo of the State] and government of Lombardy.
+  "Berzighella" (1): Wikidata has no item of that name
+        c318-p03: …rning, and to retreat, the Venetians towards [Berzighella] and Faenza, the Florentines towards Casaglia…
+  "Blondri Hist" (1): Wikidata has no item of that name
+        c327-n04: [15] Flav. [Blondri Hist]., dec. ii. lib. 9. Basle ed. 1559, p. 337
+  "Cælian" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c128-p02: …hment, was his having built a house upon the [Cælian] hill. Seeing how harsh and suspicious Rome w…
+  "Camertines" (1): Wikidata has no item of that name
+        c201-p08: …hrough the Capuans, into Etruria through the [Camertines], into Sicily through the Mamertines, into Sp…
+  "Campania" (1): no candidate fits: Q1438 Campania (first dated 1970, after 1531); Q3651799 Campania (undated and little known (8 sitelinks): a namesake); Q3064545 Campania (undated and little known (7 sitelinks): a namesake)
+        c337-p01: …ut Tivoli, whence they presently passed into [Campania].”
+  "Captain of Justice" (1): Wikidata has no item of that name
+        c108-p04: …would willingly have given himself up to the [Captain of Justice] he found he could not, there being no provis…
+  "Capuan" (1): no candidate fits: Q75980139 Capuanella Spina (undated and little known (0 sitelinks): a namesake)
+        c306-p46: …cly gave out that by order of the senate the [Capuan] legions were continued in their station. The…
+  "Casaglia" (1): no candidate fits: Q18490094 Casaglia (undated and little known (8 sitelinks): a namesake); Q3661392 Casaglia (undated and little known (7 sitelinks): a namesake); Q18486641 Casaglia (undated and little known (5 sitelinks): a namesake)
+        c318-p03: …zighella and Faenza, the Florentines towards [Casaglia] and the Mugello. But at daybreak, when both …
+  "Castruccio of Lucca" (1): Wikidata has no item of that name
+        c209-p03: …fusing to defend them as his friends against [Castruccio of Lucca] by whom they were hard pressed, defended the…
+  "Catos" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c301-p09: …mple was again witnessed. For though the two [Catos] came later, so great an interval had elapsed…
+  "Cereris" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c306-n09: [12] Ad generum [Cereris] sine caede et vulnere pauci Descendunt reges…
+  "Chion" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c306-p36: …but Hippias, making his escape, avenged him. [Chion] and Leonidas of Heraclea, disciples of Plato…
+  "Christian States" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c112-p04: …which it was established by its Founder, the [Christian States] and republics had been far more united and f…
+  "Chronicle of Diodorus Siculus" (1): Wikidata has no item of that name
+        c205-p03: … a fable to which no credit is due; like the [Chronicle of Diodorus Siculus], which, professing to give an account of the…
+  "Ciminian" (1): no candidate fits: Q7515646 Silva Ciminia (undated and little known (4 sitelinks): a namesake)
+        c233-p02: …ium, and thinking to pass onward through the [Ciminian] forest into Etruria, so far from seeking the…
+  "Ciriaco del Borgo" (1): Wikidata has no item of that name
+        c216-p08: …on the whole army took to flight; and Messer [Ciriaco del Borgo], the veteran leader of the Florentine foot, …
+  "Cirignuola" (1): Wikidata has no item of that name
+        c217-p10: …that city, and the Duke de Nemours, slain at [Cirignuola], we have no instance of any commander being …
+  "City-taker" (1): no candidate fits: Q141221362 CITY TAKERS NETWORK (undated and little known (0 sitelinks): a namesake)
+        c159-p01: …h ingratitude. Demetrius, who was named the “[City-taker],” had conferred numberless benefits upon the…
+  "Conspexere" (1): Wikidata has no item of that name
+        c154-n03: …ietate gravem ac meritis si forte virum quem [Conspexere], silent, arrectisque auribus adstant. Virg. …
+  "Count Lodovico della Mirandola" (1): Wikidata has no item of that name
+        c217-p10: … years of ancient warfare. For excepting the [Count Lodovico della Mirandola], who fell at Ferrara, when the Venetians a f…
+  "Count Rinuccio of Marciano" (1): Wikidata has no item of that name
+        c318-p03: … Jacopo IV. d’Appiano, lord of Piombino, and [Count Rinuccio of Marciano]. These troops taking up their position on th…
+  "Countess" (1): no candidate fits: Q18456 Bertha von Suttner (first dated 1843, after 1531); Q2576159 Wilhelmina von Hallwyl (first dated 1844, after 1531); Q75330793 Countess Izabela Potocki (first dated 1937, after 1531)
+        c306-p39: … a promise from Madonna Caterina, for so the [Countess] was named, that on their permitting her to e…
+  "Dervish" (1): no candidate fits: Q16379415 Dervişhasan (undated and little known (8 sitelinks): a namesake); Q17327038 Dervish (first dated 1718, after 1531); Q21715555 Dervish (first dated 1825, after 1531)
+        c306-p10: …ity were wanting to the would-be-assassin. A [Dervish], or Turkish priest, drew his scimitar on Baj…
+  "Descendunt" (1): Wikidata has no item of that name
+        c306-n09: … generum Cereris sine caede et vulnere pauci [Descendunt] reges, et sicca morte tiranni. Juv. Sat. x. …
+  "Dictator Mamercus" (1): Wikidata has no item of that name
+        c314-p05: …tful to its contriver. In a battle which the [Dictator Mamercus] fought against the people of Fidenae, the la…
+  "Discourse I" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c337-p07: But since in this [Discourse I] have referred by name to Valerius Corvinus, …
+  "Doth" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c111-v05: “Seldom through the boughs [Doth] human worth renew itself; for such The will …
+  "Duke Federigo" (1): no candidate fits: Q316731 Federico Barocci (first dated 1535, after 1531); Q345605 Federico Zuccari (first dated 1539, after 1531); Q982529 Federigo Enriques (first dated 1871, after 1531)
+        c224-p04: …ate. Guido Ubaldo, duke of Urbino and son to [Duke Federigo], who in his day was a warrior of much renown…
+  "Dymnus" (1): Wikidata has no item of that name
+        c306-p17: … or to some other such light person; as when [Dymnus], who was one of those who conspired with Phi…
+  "Egyptians" (1): no candidate fits: Q140286746 Egyptians (undated and little known (0 sitelinks): a namesake); Q19923925 Egyptians Raising Water from the Nile (first dated 1890, after 1531); Q406382 Egyptians Party (first dated 2011, after 1531)
+        c101-p08: …barren. Such, of old, was the kingdom of the [Egyptians], which, though of all lands the most bountif…
+  "Epaminondas the Theban" (1): Wikidata has no item of that name
+        c318-p01: It was a saying of [Epaminondas the Theban] that nothing was so useful and necessary for…
+  "Epaminondas the Thebans" (1): Wikidata has no item of that name
+        c121-p01: …cipline. So too, in old times, Pelopidas and [Epaminondas the Thebans], after they had freed Thebes from her tyrant…
+  "Etolian" (1): Wikidata has no item of that name
+        c204-p09: …being discussed in the presence of a certain [Etolian] captain, this man coming to words with Phili…
+  "Etruscan Empire" (1): Wikidata has no item of that name
+        c204-p11: …ns, and so utterly extinguished, that of the [Etruscan Empire], so splendid two thousand years ago, we have…
+  "Fabritius" (1): no candidate fits: Q352954 Carel Fabritius (first dated 1622, after 1531); Q261496 Barent Fabritius (first dated 1624, after 1531); Q5428193 Fabritius de Tengnagel (undated and little known (3 sitelinks): a namesake)
+        c320-p02: … he was moved to depart by the generosity of [Fabritius] in disclosing to him the proposal which his …
+  "Faliscans" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c131-p02: … the town. But Sergius being attacked by the [Faliscans] and other tribes, chose rather to be defeate…
+  "Farewell" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p06: …istory in the manner promised in my Preface. [Farewell].
+  "Fidenati" (1): Wikidata has no item of that name
+        c315-p01: … while the other three were sent against the [Fidenati] and the Veientines. But these three falling …
+  "Fifteen" (1): no candidate fits: Q3487061 Fifteen (first dated 2008, after 1531); Q5447420 Fifteen (dated 1956, after 1531)
+        c327-p02: [Fifteen] years ago this city was divided between the …
+  "First Decade of Titus Livius" (1): Wikidata has no item of that name
+        c301-p13: …Third Book of mine, and last division of the [First Decade of Titus Livius], shall be brought to a close. But, although …
+  "Frenchman" (1): no candidate fits: Q21890950 Frenchman (undated and little known (1 sitelinks): a namesake); Q3087497 Frenchman Bay (undated and little known (5 sitelinks): a namesake); Q77503469 Frenchman (undated and little known (0 sitelinks): a namesake)
+        c138-p04: …to Pisa under M. Beaumont, in whom, though a [Frenchman], the Florentines put much trust. Beaumont ac…
+  "Gaulish" (1): no candidate fits: Q105429374 Gaulish apple pickers (first dated 1892, after 1531); Q26869783 Gaulish Soldier and His Daughter Captive in Rome (first dated 1874, after 1531)
+        c208-p03: …hose as leaders of those who were to go, two [Gaulish] chiefs, Bellovesus and Siccovesus; the forme…
+  "Genoese Codefa" (1): Wikidata has no item of that name
+        c224-p06: …ing on the extremity of a hill, named by the [Genoese Codefa], which juts out into the sea, it commanded t…
+  "German Free States" (1): Wikidata has no item of that name
+        c155-p02: …and people of Rome. It is customary with the [German Free States] when they have to expend any large sum of mo…
+  "Giennes" (1): Wikidata has no item of that name
+        c306-p32: …ploying as their tool a certain priest named [Giennes], a singing-man in the service of the Duke. H…
+  "Giovambattista of Montesecco" (1): Wikidata has no item of that name
+        c306-p29: …his, however, deranged the whole scheme. For [Giovambattista of Montesecco], would have no hand in the murder if it was …
+  "Giovanni Bonromei" (1): Wikidata has no item of that name
+        c306-p06: … latter depriving them of the inheritance of [Giovanni Bonromei].
+  "Giulio Belanti" (1): Wikidata has no item of that name
+        c306-p06: … own days, it was no other reason that moved [Giulio Belanti] to conspire against Pandolfo, lord of Siena,…
+  "Giulio Belanti of Siena" (1): Wikidata has no item of that name
+        c306-p38: …y examples which may make men more cautious. [Giulio Belanti of Siena], of whom I have spoken before, from the hate…
+  "Gonfalonier Piero Soderini" (1): Wikidata has no item of that name
+        c330-p04: …by the Friar Girolamo Savonarola, and by the [Gonfalonier Piero Soderini]. But the former could not comply with it, be…
+  "Goths" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c208-p04: … men of the same race, that is to say by the [Goths], the Vandals, and others like them, who spre…
+  "Greek States" (1): Wikidata has no item of that name
+        c109-p02: …he Macedonians and the weakness of the other [Greek States]. For while engaged with these reforms, he wa…
+  "Greeks" (1): no candidate fits: Q141446915 Greeks (undated and little known (1 sitelinks): a namesake)
+        c210-p03: …, Darius of old had conquered Alexander, the [Greeks] the Romans, and in our own times Charles of …
+  "Heaven-sent" (1): no candidate fits: Q17275459 Heaven Sent Gaming (first dated 2006, after 1531); Q7857970 Twilight (dated 2004, after 1531)
+        c156-p01: …ion, by augury, by portent, or by some other [Heaven-sent] sign. And not to travel too far afield for e…
+  "Heretofore" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c301-p11: …nces sentence even against the king himself. [Heretofore] this parliament has maintained its name as t…
+  "Hernici" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c308-p01: …se lands which the Romans had taken from the [Hernici],) his designs were seen through by the senat…
+  "High Mass" (1): no candidate fits: Q117707814 High mass in the church of Derio (first dated 1898, after 1531); Q119122225 High Mass at a Fishing Village on the Zuyder Zee, Holland (first dated 1876, after 1531)
+        c306-p29: … in the cathedral church of Florence to hear [High Mass], it became known that Giuliano would not be …
+  "History of Titus Livius" (1): Wikidata has no item of that name
+        c233-p01: In reading this [History of Titus Livius] with a view to profit by it, I think that al…
+  "Holy Writ" (1): no candidate fits: Q2375917 Scripture (undated and little known (8 sitelinks): a namesake)
+        c330-p04: …e who reads with intelligence the lessons of [Holy Writ], will remember how Moses, to give effect to …
+  "Hungarians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c208-p09: …e Tartars, and been at once withstood by the [Hungarians] and Poles, whose frequent boast it is, that …
+  "Hydra" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c224-p02: …rest, heads will renew themselves like those [Hydra]; while, if you build fortresses, these may s…
+  "Italian State" (1): no candidate fits: Q134317926 Italian State (undated and little known (0 sitelinks): a namesake); Q3717415 ENIT - Italian national tourism agency (first dated 1919, after 1531)
+        c112-p05: …ome foreign potentate to aid her against any [Italian State] by which she was overmatched. Of which we fi…
+  "Italy of the Todi" (1): Wikidata has no item of that name
+        c208-p03: … of these wars broke out on the descent into [Italy of the Todi] and Cimbri, who, after defeating several Rom…
+  "Julian" (1): no candidate fits: Q188045 Julian Andretti (first dated 1970, after 1531); Q154946 Juliana of the Netherlands (first dated 1909, after 1531); Q250148 Julian Alfred Steyermark (first dated 1909, after 1531)
+        c117-p03: …gula, and Nero, and on the extinction of the [Julian] line, was not only unable to establish her f…
+  "Julius Mento" (1): Wikidata has no item of that name
+        c150-p01: T.Q. CINCINNATUS and Cn. [Julius Mento] being consuls of Rome, and being at variance…
+  "Juno" (1): no candidate fits: Q234434 Juno Temple (first dated 1989, after 1531); Q129131294 Juno (first dated 2024, after 1531)
+        c112-p03: … Veii, certain of them entered the temple of [Juno] and spoke to the statue of the goddess, sayi…
+  "Kings Eumenes" (1): Wikidata has no item of that name
+        c230-p02: …Eduans, the Rhodians, Hiero of Syracuse, the [Kings Eumenes] and Massinissa, all of them neighbours to th…
+  "L’umana" (1): no candidate fits: Q50821147 L'Umana Fragilità (first dated 1656, after 1531)
+        c111-n06: [1] Rade volta risurge per li rami [L’umana] probitate: e questo vuole Quei che la dà, pe…
+  "Lacedæmonians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-p01: …ship can most safely be entrusted. Among the [Lacedæmonians] of old, as now with the Venetians, it was pl…
+  "Latin Prætor" (1): Wikidata has no item of that name
+        c214-p01: …ve evidence in the language used by the same [Latin Prætor], Annius Setinus, at the aforesaid council, w…
+  "Ligurians" (1): Wikidata has no item of that name
+        c201-p05: …importance, their only adversaries being the [Ligurians], and the remnant of the Gallic tribes who oc…
+  "Lucanians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c231-p01: …Italy, being invited thither by the banished [Lucanians], who gave him to believe that, with their ai…
+  "Lucca Gate" (1): Wikidata has no item of that name
+        c348-p03: …es to be conducted under his guidance to the [Lucca Gate], where, through his treachery, but to their …
+  "Lucca the Florentine" (1): Wikidata has no item of that name
+        c108-p04: …all content myself with one. At the siege of [Lucca the Florentine] army was commanded by Messer Giovanni Guicci…
+  "Lucius Lentulus" (1): no candidate fits: Q138381393 Q138381393 (undated and little known (1 sitelinks): a namesake)
+        c341-p01: … and the whole army overwhelmed with dismay, [Lucius Lentulus], the Roman lieutenant, stood forward and sai…
+  "Lucius Quintius Cincinnatus" (1): no candidate fits: Q1873581 Lucius Elmer (first dated 1793, after 1531); Q136334935 Lucius Quintius Cincinnatus Roberts (first dated 1788, after 1531)
+        c325-p02: …ay in seasons of peril. Their choice fell on [Lucius Quintius Cincinnatus], who at the time was living on his small far…
+  "Lucius Tarquininus" (1): Wikidata has no item of that name
+        c325-p02: … how to command. And before this he had made [Lucius Tarquininus], although forced by his poverty to serve on …
+  "Luxuria" (1): no candidate fits: Q6706447 Luxuriant Dew of the Spring and Autumn Annals (undated and little known (10 sitelinks): a namesake); Q24060522 Luxuria (first dated 1964, after 1531)
+        c219-n10: [8] Sævior armis [Luxuria] occubuit victumque ulciscitur orbem. Juv. Sa…
+  "Mamelukes" (1): no candidate fits: Q3284973 Mamelukes of the Imperial Guard (first dated 1801, after 1531)
+        c101-p08: …of the Soldan, and the military order of the [Mamelukes] before they were destroyed by Selim the Gran…
+  "Mamertines" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c201-p08: …ough the Camertines, into Sicily through the [Mamertines], into Spain through the Saguntans, into Afri…
+  "Manlius Frumentarius" (1): Wikidata has no item of that name
+        c301-p08: …the sons of Brutus, of the Decemvirs, and of [Manlius Frumentarius]; and after its capture, in the deaths of Man…
+  "Marcus Attilius Regulus" (1): Wikidata has no item of that name
+        c218-p06: …f half their number. With foot-soldiers only [Marcus Attilius Regulus] ventured to oppose himself, not to cavalry m…
+  "Marcus Ceditius" (1): Wikidata has no item of that name
+        c156-p02: … For he relates how a certain plebeian named [Marcus Ceditius] reported to the senate that as he passed by …
+  "Marcus Centenius Penula" (1): no candidate fits: Q3625049 Marcus Centenius Paenula (undated and little known (6 sitelinks): a namesake)
+        c153-p05: …had been deluged with Roman blood, a certain [Marcus Centenius Penula], a man of mean origin, but who had held some…
+  "Marcus Menenius" (1): no candidate fits: Q11031766 Marcus Menenius (undated and little known (2 sitelinks): a namesake); Q12286110 Marcus Menenius (undated and little known (1 sitelinks): a namesake)
+        c105-p05: …they have acquired already, I note that when [Marcus Menenius] and Marcus Fulvius, both of them men of pleb…
+  "Martialis" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c306-p26: …committed the business to a centurion, named [Martialis], whom he trusted, and whose brother had been…
+  "Massagetæ" (1): no candidate fits: Q11940641 Massagetae Country (undated and little known (1 sitelinks): a namesake)
+        c212-p02: … the latter had come to the frontiers of the [Massagetæ] to make war on that people. For word being s…
+  "Medians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c213-p02: …his maternal grandsire Cyaxares, king of the [Medians], in a variety of ways; giving it to be under…
+  "Medicean" (1): no candidate fits: Q856419 Biblioteca Medicea Laurenziana (first dated 1571, after 1531); Q56376377 Medicean citadel of Terra del Sole (undated and little known (0 sitelinks): a namesake)
+        c152-p02: …rd to defend. Moreover, since favours to the [Medicean] party could not have been rendered secretly …
+  "Megarians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c306-p43: …tratus the Athenian, who after defeating the [Megarians] and thereby gaining the favour of his fellow…
+  "Millionius" (1): Wikidata has no item of that name
+        c215-p03: …ame that the Latins were defeated. Whereupon [Millionius], their prætor, said, “With the Romans this s…
+  "Minturnum" (1): Wikidata has no item of that name
+        c306-p30: …When Caius Marius was taken by the people of [Minturnum], the slave sent in to slay him, overawed by …
+  "Nabis the Spartan" (1): Wikidata has no item of that name
+        c306-p33: …at the time when he resolved on the death of [Nabis the Spartan], of whom I have spoken before. For when the …
+  "Nam" (1): no candidate fits: Q1030 Namibia (first dated 1990, after 1531); Q111039 Namsos Municipality (first dated 1846, after 1531)
+        c226-n05: [9] [Nam] facetiæ asperæ, quando nimium ex vero traxer…
+  "Neapolitan" (1): no candidate fits: Q213973 Johann Heinrich Wilhelm Tischbein (first dated 1751, after 1531)
+        c159-p02: …mies of his ally, as was the case with those [Neapolitan] princes who espoused the interests of France…
+  "Nelematus" (1): Wikidata has no item of that name
+        c306-p20: …two instances of plots effected in this way. [Nelematus], unable to endure the tyranny of Aristotimus…
+  "Nelematus of Epirus" (1): Wikidata has no item of that name
+        c306-p27: …as the method already noticed as followed by [Nelematus of Epirus]. We see, too, what I remarked almost at the …
+  "Niccolo da Castello" (1): Wikidata has no item of that name
+        c224-p05: …fferent behaviour on his part had been. When [Niccolo da Castello], the ancestor of the Vitelli, returned to hi…
+  "NICCOLÒ MACHIAVELLI TO ZANOBI BUONDELMONTI AND COSIMO RUCELLAI HEALTH" (1): Wikidata has no item of that name
+        c01-p01: [NICCOLÒ MACHIAVELLI TO ZANOBI BUONDELMONTI AND COSIMO RUCELLAI HEALTH].
+  "Nicolò da Uzzano" (1): Wikidata has no item of that name
+        c133-p03: …, but still more dangerous to let him alone. [Nicolò da Uzzano], his cotemporary, who was accounted well ver…
+  "NINIAN HILL THOMSON" (1): no candidate fits: Q18912360 Ninian Hill Thomson (first dated 1830, after 1531)
+        c00-p04: [NINIAN HILL THOMSON].
+  "Nos Maurusii" (1): Wikidata has no item of that name
+        c208-n07: [7] [Nos Maurusii] qui fugimus a facie Jesu latronis filii Navæ…
+  "Numidia" (1): no candidate fits: Q12901244 Numidia (undated and little known (15 sitelinks): a namesake); Q64774987 Numidia (first dated 1999, after 1531)
+        c227-p06: …and Syphax had been defeated, the kingdom of [Numidia] lost, and Carthage confined within the limit…
+  "Nymph" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c111-p02: …Numa, who feigned to have intercourse with a [Nymph] by whose advice he was guided in counselling…
+  "Oddi" (1): no candidate fits: Q2240499 Oddington (undated and little known (12 sitelinks): a namesake); Q2687741 Oddingley (undated and little known (11 sitelinks): a namesake); Q3880816 Oddino Morgari (first dated 1865, after 1531)
+        c314-p02: …nto the two factions of the Baglioni and the [Oddi], the former holding the government, the latt…
+  "Ovius Paccius" (1): Wikidata has no item of that name
+        c115-p01: …igion, at the instance of their high priest, [Ovius Paccius], they revived an ancient sacrificial rite pe…
+  "Pacuvius Calavius" (1): no candidate fits: Q7123156 Pacuvius Calavius (undated and little known (6 sitelinks): a namesake)
+        c147-p02: …prevailed between her people and senate. But [Pacuvius Calavius], who at this time filled the office of chief…
+  "Peloponessian" (1): Wikidata has no item of that name
+        c316-p01: …ublic of Athens coming victorious out of the [Peloponessian] war, wherein she had bridled the pride of Sp…
+  "Penula" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c153-p05: …er to risk the lives of all who might follow [Penula], than to excite fresh discontent on the part…
+  "Perugians" (1): Wikidata has no item of that name
+        c230-p02: … her, to say nothing of what she paid to the [Perugians], to the Castellans, and to all her other nei…
+  "Pisistratus the Athenian" (1): Wikidata has no item of that name
+        c306-p43: …nd frauds we have an instance in the case of [Pisistratus the Athenian], who after defeating the Megarians and there…
+  "Pistoja the Florentines" (1): Wikidata has no item of that name
+        c327-p03: …e and Pistoja, he says, “In seeking to unite [Pistoja the Florentines] themselves fell out.”[15]
+  "Pistojans" (1): Wikidata has no item of that name
+        c221-p04: …the latter as foes. This it was that led the [Pistojans] to come voluntarily under our authority whil…
+  "Porsenna the Etruscan" (1): Wikidata has no item of that name
+        c124-p02: … the mistake made when he sought the life of [Porsenna the Etruscan] king. To each of these two, in requital of t…
+  "Posthumius" (1): Wikidata has no item of that name
+        c342-p01: … was not binding. And so kind was Fortune to [Posthumius] on this occasion, that the Samnites would no…
+  "Praneste" (1): no candidate fits: Q2107419 Praeneste (undated and little known (9 sitelinks): a namesake)
+        c333-p05: …otherwise they can nothing avail. The men of [Praneste], leading forth their army against the Romans…
+  "Pregai" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c149-p05: …ve further provided that the council of the “[Pregai],” which is their supreme council, shall have…
+  "Princes of the Empire" (1): Wikidata has no item of that name
+        c219-p06: …as they themselves do, in freedom; while the [Princes of the Empire] either are so poor that they cannot, or from…
+  "Proclivius" (1): Wikidata has no item of that name
+        c129-n02: [3] [Proclivius] est injuriæ quam beneficio vicem exsolvere, …
+  "Proconsul" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c324-p02: …splace him by a successor, but appointed him [Proconsul], which office he was the first to hold. Now,…
+  "PROFESSOR PASQUALE VILLARI" (1): Wikidata has no item of that name
+        c00-p01: TO [PROFESSOR PASQUALE VILLARI].
+  "PROFESSOR VILLARI" (1): Wikidata has no item of that name
+        c00-p02: DEAR [PROFESSOR VILLARI],
+  "Professus" (1): Wikidata has no item of that name
+        c313-n04: [13] [Professus] ante inter suos, ire se ad exercitum sine du…
+  "Proserpine" (1): no candidate fits: Q2558550 Proserpine (first dated 1880, after 1531); Q977777 Proserpine (first dated 1874, after 1531); Q94969317 Proserpine (first dated 1882, after 1531)
+        c306-v08: … peaceful death, and few The kings who visit [Proserpine]’s dread lord, Unscathed by wounds and blood.…
+  "Publius Rubetius" (1): Wikidata has no item of that name
+        c113-p02: …e a device of the nobles and no real danger. [Publius Rubetius], a citizen of weight and authority, came for…
+  "Punic" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c334-p07: …bius Maximus to the people during the second [Punic] war, when in the appointment of consuls publ…
+  "Quintius Fabius" (1): no candidate fits: Q21935014 Quintus Fabius Maximus visiting his sons at the camp of Suessa (first dated 1654, after 1531)
+        c349-p04: …looked for guidance. Which being observed by [Quintius Fabius] when censor, he caused all those new citizen…
+  "Quintius Servilius" (1): Wikidata has no item of that name
+        c330-p02: …ent of the Latins and Hernicians, he gave to [Quintius Servilius]. The third army, which he designed for the p…
+  "Rappresentazione di San Giovanni" (1): no candidate fits: Q84270957 The Play of Saints John and Paul (undated and little known (0 sitelinks): a namesake)
+        c329-n04: …hè nel signer son tutti gli occhi volti. (La [Rappresentazione di San Giovanni] e Paolo.)
+  "Regolo" (1): no candidate fits: Q63214949 Regolo (undated and little known (2 sitelinks): a namesake); Q28538656 Regulus (first dated 1828, after 1531); Q110943338 Regolo Vecoli (undated and little known (1 sitelinks): a namesake)
+        c216-p08: …le to fall into the same disorder; and at S. [Regolo] in the Pisan territory, and at other places …
+  "Residesque" (1): Wikidata has no item of that name
+        c121-n03: [2] [Residesque] movebit Tullus in arma viros. Virg. Aen. vi.…
+  "Rex" (1): no candidate fits: Q632 Jean Moulin (first dated 1899, after 1531); Q181887 Rex Harrison (first dated 1908, after 1531); Q337351 Rex Stout (first dated 1886, after 1531)
+        c125-p02: … of this rite, to whom was given the name of [Rex] sacrificulus, and who was placed under the o…
+  "Roma Albae" (1): Wikidata has no item of that name
+        c203-p04: …Titus Livius, in the words, “Crescit interea [Roma Albae] ruinis.”
+  "Roma Albæ" (1): Wikidata has no item of that name
+        c203-p01: “Crescit interea [Roma Albæ] ruinis”—Meanwhile Rome grows on the ruins of…
+  "Roman Commonwealth" (1): Wikidata has no item of that name
+        c301-p07: The institutions whereby the [Roman Commonwealth] was led back to its starting point, were the…
+  "Roman Court" (1): no candidate fits: Q5147136 courtly romance (undated and little known (9 sitelinks): a namesake); Q79361092 Roman Courtship (undated and little known (0 sitelinks): a namesake); Q20492067 Roman Courtyard Interior. Copy after Eckersberg (first dated 1830, after 1531)
+        c112-p05: …rst is, that, through the ill example of the [Roman Court], the country has lost all religious feeling …
+  "Roman Gracchus" (1): Wikidata has no item of that name
+        c338-p02: …supreme prudence of a great captain like the [Roman Gracchus] or the Theban Epaminondas, of whom I have be…
+  "Roman Horatii" (1): Wikidata has no item of that name
+        c122-p01: … three Alban Curiatii were slain; one of the [Roman Horatii] survived. Whereupon the Alban king with all …
+  "Sabines" (1): no candidate fits: Q709821 Wallace Clement Sabine (first dated 1868, after 1531); Q21885200 Sabines Hill (undated and little known (1 sitelinks): a namesake)
+        c140-p07: It happened that at this time the [Sabines] and Volscians began to stir up a war against…
+  "Sævior" (1): Wikidata has no item of that name
+        c219-n10: [8] [Sævior] armis Luxuria occubuit victumque ulciscitur …
+  "Samnites Were" (1): Wikidata has no item of that name
+        c220-p02: …om they thus relieved from the war which the [Samnites Were] waging against them, being desirious to retu…
+  "Saracens" (1): no candidate fits: Q20264132 Saracens and Crusaders (first dated 1846, after 1531)
+        c200-p04: …hared at an earlier time by that sect of the [Saracens] who performed so many great achievements and…
+  "Schweitz" (1): no candidate fits: Q49325 Albert Schweitzer (first dated 1875, after 1531); Q7044581 Ariel Schweitzer (first dated 1974, after 1531)
+        c219-p04: …ria, among which were Friburg, the people of [Schweitz], and the like, rose in rebellion against him…
+  "Scythians" (1): no candidate fits: Q135906279 Scythians in Donbass (undated and little known (1 sitelinks): a namesake)
+        c208-p09: …ort of bulwark to keep back the neighbouring [Scythians], who for this reason do not venture to attac…
+  "Searching" (1): no candidate fits: Q142336956 Searching (dated 2025, after 1531)
+        c128-p01: … of Athens, or indeed of any other republic. [Searching] for the cause of this, I am persuaded that, …
+  "Sforzas" (1): Wikidata has no item of that name
+        c224-p04: …been of no advantage whatever, either to the [Sforzas] or to the French; but, on the contrary, has …
+  "Siccovesus" (1): Wikidata has no item of that name
+        c208-p03: …re to go, two Gaulish chiefs, Bellovesus and [Siccovesus]; the former of whom came into Italy while th…
+  "Signer Lodovico" (1): Wikidata has no item of that name
+        c311-p03: …p their army any longer in the field, bribed [Signer Lodovico], who then governed Milan, and so succeeded i…
+  "Solon the Athenian" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c210-p04: Croesus, king of Lydia, after showing [Solon the Athenian] much besides, at last displayed to him the b…
+  "Son of St" (1): no candidate fits: Q140905064 Son Of Stone (undated and little known (0 sitelinks): a namesake)
+        c331-p04: …in their pride addressed the French king as “[Son of St]. Mark;” and making no account of the Church,…
+  "Spartan Ephori" (1): Wikidata has no item of that name
+        c109-p02: …he very outset of his attempts, slain by the [Spartan Ephori], as one who sought to make himself a tyrant.…
+  "Spartan Republic" (1): Wikidata has no item of that name
+        c203-p02: For Lycurgus, the founder of the [Spartan Republic], thinking nothing so likely to relax his law…
+  "States of Italy" (1): Wikidata has no item of that name
+        c321-p01: …t country the very same results. For all the [States of Italy] revolted in his favour, and all the Italian …
+  "Suevians" (1): Wikidata has no item of that name
+        c204-p10: …hem in recent times except the Swiss and the [Suevians].
+  "Syracusans" (1): Wikidata has no item of that name
+        c158-p05: …s, but of an uncontrolled multitude like the [Syracusans], who were guilty of all these crimes which i…
+  "Tarquins the Roman" (1): Wikidata has no item of that name
+        c117-p03: …counted for by this, that in the time of the [Tarquins the Roman] people were not yet corrupted, but in these …
+  "Tartars" (1): no candidate fits: Q104245086 Tartars Hunting (dattanjin shuryo zu) (undated and little known (0 sitelinks): a namesake); Q20488737 Tartars hunting (undated and little known (0 sitelinks): a namesake); Q60493439 Tartars Hunting in a Mountain Landscape (first dated 1632, after 1531)
+        c208-p09: …reat scale have oftentimes been begun by the [Tartars], and been at once withstood by the Hungarian…
+  "Theban" (1): no candidate fits: Q3531157 TT69 (undated and little known (9 sitelinks): a namesake); Q140073626 Theban Mountain (undated and little known (1 sitelinks): a namesake)
+        c313-p05: …short time made such valiant soldiers of the [Theban] peasantry, as to be able with their aid not …
+  "Theban Epaminondas" (1): Wikidata has no item of that name
+        c338-p02: …great captain like the Roman Gracchus or the [Theban Epaminondas], of whom I have before spoken, who with untr…
+  "Themistocles the Athenian" (1): Wikidata has no item of that name
+        c231-p02: …I shall add only one other, that, namely, of [Themistocles the Athenian], who, being proclaimed a traitor, fled into …
+  "Timoleon of Corinth" (1): Wikidata has no item of that name
+        c305-p03: …mple by the conduct of good princes, such as [Timoleon of Corinth], Aratus of Sicyone, and the like, in whose l…
+  "Tirannide" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p03: …fs, let him look into Xenophon’s treatise De [Tirannide].
+  "Treatise of the Prince" (1): Wikidata has no item of that name
+        c342-p03: …es, has already been considered by me in my “[Treatise of the Prince]” wherefore I say no more on that subject her…
+  "Tum" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c154-n03: [6] [Tum] pietate gravem ac meritis si forte virum que…
+  "Umbrians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c115-p01: …heir allies also, such as the Etruscans, the [Umbrians], and the Gauls, were likewise vanquished, th…
+  "Unscathed" (1): Wikidata has no item of that name
+        c306-v08: …The kings who visit Proserpine’s dread lord, [Unscathed] by wounds and blood.”[12]
+  "Val di Lamona" (1): Wikidata has no item of that name
+        c318-p03: … a strong force, they entered Tuscany by the [Val di Lamona], and seizing on the village of Marradi, besi…
+  "Valerii" (1): no candidate fits: Q54964679 Valerii Zaluzhnyi (first dated 1973, after 1531); Q102302292 Valerii Rostislavovich Zachepa (undated and little known (0 sitelinks): a namesake); Q102582575 Valerii Vladimirovich Volchkov (undated and little known (0 sitelinks): a namesake)
+        c346-p01: …nd the Manlii always stern and stubborn; the [Valerii] kindly and courteous; the Claudii haughty an…
+  "Vectius" (1): no candidate fits: Q11954391 Vectius Valens (undated and little known (1 sitelinks): a namesake); Q20102180 Vectius Sabinus (undated and little known (1 sitelinks): a namesake)
+        c312-p05: … cut a way for themselves with their swords, [Vectius] said to them, “Come on, my men, here is no w…
+  "Vectius Mescius" (1): Wikidata has no item of that name
+        c312-p05: …ght, the army of the Volscians, commanded by [Vectius Mescius], suddenly found themselves shut in between t…
+  "Via Nova" (1): no candidate fits: Q2738446 Via Nova (undated and little known (10 sitelinks): a namesake); Q18445605 Via Nova (undated and little known (4 sitelinks): a namesake)
+        c156-p02: … senate that as he passed by night along the [Via Nova], he heard a voice louder than mortal, biddin…
+  "Videat CONSUL" (1): Wikidata has no item of that name
+        c134-p03: …instead of to a dictator, using the formula, [Videat CONSUL] ne quid respublica detrimenti capiat.
+  "Yea" (1): no candidate fits: Q605944 Yea (first dated 1855, after 1531)
+        c112-p03: …, and to others that they heard her answer, “[Yea].” For these men being filled with religious …

@@ -3125,6 +3125,160 @@
    "entry": true
   },
   {
+   "work": "second-treatise-of-government",
+   "wq": "Q231949",
+   "part": null,
+   "subject": {
+    "q": "Q9353",
+    "label": "John Locke",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The shelf names Locke as the author, and in the preface he sets out in his own voice the purpose of the treatises, to establish the throne of King William and justify the people’s part in the Revolution.",
+   "source": [
+    {
+     "book": "second-treatise-of-government",
+     "ch": 0
+    }
+   ],
+   "confidence": "high",
+   "why": "His own book, in his own voice throughout.",
+   "note": "The short unsigned editor’s note of 1764, which the shelf holds in one chapter with the preface, is not judged apart; only Locke’s text is tagged.",
+   "judged": "2026-12-24",
+   "entry": true
+  },
+  {
+   "work": "second-treatise-of-government",
+   "wq": "Q231949",
+   "part": null,
+   "subject": {
+    "q": "Q20859012",
+    "label": "natural rights",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The second chapter sets out in the author’s own voice the state of nature and the law of nature by which every man has a right to his life, liberty and possessions, and the ninth chapter makes their preservation the end of government.",
+   "source": [
+    {
+     "book": "second-treatise-of-government",
+     "ch": 2
+    },
+    {
+     "book": "second-treatise-of-government",
+     "ch": 9
+    }
+   ],
+   "confidence": "high",
+   "why": "The rights men hold by the law of nature are the ground of the whole treatise.",
+   "judged": "2026-12-24",
+   "entry": true
+  },
+  {
+   "work": "discourses-on-livy",
+   "wq": "Q924424",
+   "part": null,
+   "subject": {
+    "q": "Q1399",
+    "label": "Niccolò Machiavelli",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The shelf names Machiavelli as the author, and in his letter to Buondelmonti and Rucellai he offers them, in his own voice, what he has learned by long experience and continual reading.",
+   "source": [
+    {
+     "book": "discourses-on-livy",
+     "ch": 0
+    }
+   ],
+   "confidence": "high",
+   "why": "His own book, in his own voice throughout.",
+   "note": "Ninian Hill Thomson’s dedication of his translation, which the shelf holds in one chapter with Machiavelli’s letter, is not judged apart; only Machiavelli’s text is tagged.",
+   "judged": "2026-12-24",
+   "entry": true
+  },
+  {
+   "work": "discourses-on-livy",
+   "wq": "Q924424",
+   "part": null,
+   "subject": {
+    "q": "Q7270",
+    "label": "republic",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The first book’s opening chapters set out in the author’s own voice how cities are founded and what forms of government there are, and argue that a republic mixing prince, nobles and people, as Rome’s did, is the most lasting.",
+   "source": [
+    {
+     "book": "discourses-on-livy",
+     "ch": 101
+    },
+    {
+     "book": "discourses-on-livy",
+     "ch": 102
+    }
+   ],
+   "confidence": "high",
+   "why": "The book is a study of how republics are founded, kept free and made great, from the example of Rome.",
+   "judged": "2026-12-24",
+   "entry": true
+  },
+  {
+   "work": "representative-government",
+   "wq": "Q5163201",
+   "part": null,
+   "subject": {
+    "q": "Q50020",
+    "label": "John Stuart Mill",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The shelf names Mill as the author, and in the preface he says in his own voice that the book brings together principles he has worked towards for most of his life.",
+   "source": [
+    {
+     "book": "representative-government",
+     "ch": 0
+    }
+   ],
+   "confidence": "high",
+   "why": "His own book, in his own voice throughout.",
+   "judged": "2026-12-24",
+   "entry": true
+  },
+  {
+   "work": "representative-government",
+   "wq": "Q5163201",
+   "part": null,
+   "subject": {
+    "q": "Q188759",
+    "label": "representative democracy",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The third chapter argues in the author’s own voice that the ideally best form of government is representative government, and the following chapters set out how it should be constituted.",
+   "source": [
+    {
+     "book": "representative-government",
+     "ch": 3
+    }
+   ],
+   "confidence": "high",
+   "why": "Representative government is the book’s subject and its title.",
+   "judged": "2026-12-24",
+   "entry": true
+  },
+  {
    "work": "economic-consequences-of-the-peace",
    "wq": "Q2299605",
    "part": null,

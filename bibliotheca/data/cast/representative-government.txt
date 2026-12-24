@@ -1,0 +1,509 @@
+Considerations on Representative Government: the cast — 350 names the lake does not know, seen at least once (Wikidata: 0 requests, 3203 answers from the cache)
+  resolved 159 into 153 records: 153 auto (fed to the lake), 0 review (fed once a human flips them); 122 unresolved; 69 skipped by the overrides
+  threshold 0.75; 206 overrides; era 1859–1861, names bound to 1861 (1861 for a name only a note uses)
+
+Auto: fed to the lake: 153
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.88  Q11010     organisation 1801–       Parliament (95) + British Parliament, British   Parliament of the United Kingdom — supreme legislative body of the United Kingdom
+  0.70  Q4445093   null                     suffrage (53)                                   suffrage — right to take part in public elections
+  0.77  Q179352    null                     despotism (35)                                  despotism — form of government
+  0.80  Q8432      null                     civilization (27)                               civilization — organized cultural society that encounters many communities, on a scale of a nation
+  0.73  Q2352949   person       1806–1891   Hare (18) + Thomas Hare                         Thomas Hare — British political reformer (1806–1891)
+  0.77  Q17946     null                     public opinion (18)                             public opinion — aggregate of individual attitudes or beliefs held by the adult population
+  0.90  Q123432    polity                   aristocracy (16)                                aristocracy — form of government in which power is in the hands of a small, privileged, ruling cla
+  0.76  Q8161      null                     taxation (16)                                   tax — mandatory financial charge or other type of levy imposed on a taxpayer (an individual or leg
+  0.91  Q46        place                    Europe (13)                                     Europe — terrestrial continent located in north-western Eurasia
+  0.71  Q8463      null                     slavery (12)                                    slavery — system under which people are treated as property to be bought and sold, and are forced 
+  0.75  Q11005     null         1801–       House of Commons (10)                           House of Commons — lower house in the Parliament of the United Kingdom
+  0.75  Q11007     null         1801–       House of Lords (10)                             House of Lords — upper house in the Parliament of the United Kingdom
+  0.87  Q79751     polity                   oligarchy (9)                                   oligarchy — power structure in which power rests with a small number of people
+  0.73  Q319891    null                     universal suffrage (9)                          universal suffrage — political concept, the right to vote for all adult citizens
+  0.72  Q22082330  null                     tyranny (8)                                     tyranny — behavior of an absolute ruler who is unrestrained by law, or one who has usurped a legit
+  0.54  Q773009    null                     equality (6)                                    equality — principle of equal treatment of individuals in terms of rights and obligations, taking 
+  0.59  Q60887     person       1749–1832   Bentham (5)                                     Jeremy Bentham — British philosopher, jurist, and social reformer (1748–1832)
+  0.71  Q188759    null                     representative democracy (5)                    representative democracy — democracy where citizens elect a small set of people to represent them 
+  0.48  Q191159    null                     working classes (5)                             working class — social class composed of members of the society employed in lower tier jobs
+  0.86  Q11698     work         1787–       American Constitution (4)                       United States Constitution — supreme law of the United States of America since March 4th, 1789
+  0.86  Q36380     organisation 1540–       Jesuits (4) + Jesuit                            Society of Jesus — Catholic order of priests and brothers founded by Ignatius of Loyola and his co
+  0.82  Q1384      polity       1788–       New York (4) + Empire State                     New York — state of the United States of America
+  0.71  Q6241      null                     patriotism (4)                                  patriotism — devotion to one's country
+  0.73  Q298220    person       500 BC–422 BC Cleon (3)                                       Cleon — Athenian statesman and general (died 422 BC)
+  0.80  Q84        place        47–         London (3)                                      London — capital and largest city of England and the United Kingdom
+  0.85  Q179552    person       524 BC–459 BC Themistocles (3)                                Themistocles — Athenian politician and general (c. 524–459 BC)
+  0.78  Q140694    person       1805–1859   Tocqueville (3)                                 Alexis de Tocqueville — French political thinker and historian, minister of Foreign Affairs (1805-
+  0.69  Q48        place                    Asia (2)                                        Asia — part of terrestrial continent, mainly in the northeastern quadrant
+  0.60  Q131964    polity       1804–1867   Austrian (2)                                    Austrian Empire — Central European multinational empire from 1804 to 1867
+  0.53  Q176524    person       1811–1889   Bright (2)                                      John Bright — British Radical and Liberal statesman (1811–1889)
+  0.78  Q26702     person       1585–1642   Cardinal Richelieu (2) + Richelieu              Armand-Jean du Plessis, duc de Richelieu — French clergyman, cardinal, noble and statesman (1585-1
+  0.70  Q8733      war          1636–1912   Chinese (2)                                     Qing dynasty — Manchu-led dynasty of China (1644–1912)
+  0.67  Q162296    person       1725–1774   Clive (2)                                       Robert Clive — British military officer and East India Company official (1725-1774)
+  0.58  Q82409     person       1772–1834   Coleridge (2)                                   Samuel Taylor Coleridge — English poet, literary critic and philosopher (1772–1834)
+  0.72  Q82006     person       1804–1881   Disraeli (2)                                    Benjamin Disraeli — British statesman (1804–1881)
+  0.69  Q858036    work         1788–       Federalist (2)                                  Federalist Papers — series of 85 essays arguing in favor of the ratification of the US Constitutio
+  0.46  Q170072    polity       1581–1795   Holland (2)                                     Dutch Republic — predecessor state of the Netherlands (1581–1795)
+  0.81  Q7742      person       1638–1715   Louis XIV (2)                                   Louis XIV of France — King of France and Navarre from 1643 to 1715 (1638-1715)
+  0.76  Q123634    place                    Marylebone (2)                                  Marylebone — inner-city area of central London
+  0.85  Q80398     person       494 BC–429 BC Pericles (2)                                    Pericles — Athenian statesman, orator and general (c. 495 – 429 BC)
+  0.85  Q23540     organisation 1517–       Protestants (2)                                 Protestantism — branch of Christianity that emerged following the Protestant Reformation of the 16
+  0.72  Q34266     polity       1721–1917   Russian (2)                                     Russian Empire — former empire in Eurasia and North America (1721–1917)
+  0.63  Q11201     null         1789–       Supreme Court (2)                               Supreme Court of the United States — highest court of jurisdiction in the United States of America
+  0.66  Q131691    person       1769–1852   Wellington (2)                                  Arthur Wellesley, 1st Duke of Wellington — British Field Marshal, Prime Minister of the United Kin
+  0.75  Q131694    place                    Aden (1)                                        Aden — port city and temporary capital of Yemen
+  0.65  Q187982    person       450 BC–404 BC Alcibiades (1)                                  Alcibiades — Athenian statesman
+  0.82  Q3561      place        944–        Algiers (1)                                     Algiers — capital city of Algeria
+  0.60  Q66096     organisation 1789–       American Senate (1)                             United States Senate — upper house of the United States Congress
+  0.81  Q217414    polity       437 BC–     Amphipolis (1)                                  Amphipolis — ancient city of Macedonia, Greece
+  0.75  Q365935    person       1621–1678   Andrew Marvel (1)                               Andrew Marvell — English poet and politician (1621–1678)
+  0.60  Q9200      person       5–66        Apostle of the Gentiles (1)                     Paul the Apostle — Early Christian apostle and missionary (c. AD 5 – c. 64/65)
+  0.71  Q294942    person       540 BC–468 BC Aristides (1)                                   Aristides — Athenian general and statesman (530–468 BC)
+  0.77  Q126711    person       1675–1758   Benedict XIV (1)                                Benedict XIV — pope of the Catholic Church from 1740 to 1758
+  0.45  Q11911     null         1353–       Berne (1)                                       Canton of Berne — canton of Switzerland
+  0.48  Q332449    person       1723–1780   Blackstone (1)                                  William Blackstone — English jurist, judge, and politician (1723–1780)
+  0.64  Q42585     polity       1198–1918   Bohemia (1)                                     Kingdom of Bohemia — monarchy in Central Europe, predecessor of modern Czechia
+  0.52  Q273212    person       1821–1875   Breckinridge (1)                                John C. Breckinridge — vice president of the United States from 1857 to 1861 (1821–1875)
+  0.50  Q207191    person       1782–1850   Calhoun (1)                                     John C. Calhoun — vice president of the United States from 1825 to 1832 (1782–1850)
+  0.72  Q36450     person       1729–1796   Catherine the Second (1)                        Catherine II of Russia — eighth Emperor of Russia, called the Great, r. 1762–1796 (lived 1729-1796
+  0.84  Q44401     place        1664–       Cayenne (1)                                     Cayenne — commune and capital city of French Guiana
+  0.63  Q5589832   person       1806–1848   Charles Buller (1)                              Charles Buller — British politician (1806-1848)
+  0.78  Q344454    person       1797–1875   Charles de Remusat (1)                          Charles de Rémusat — French politician and writer (1797-1875)
+  0.38  Q193974    null                     Chartists (1)                                   Chartism — British political movement
+  0.60  Q23311     polity                   City of London (1)                              City of London — central business district of London, England
+  0.49  Q333072    person       1804–1865   Cobden (1)                                      Richard Cobden — British Radical and Liberal statesman and manufacturer (1804-1865)
+  0.49  Q188971    person       1619–1683   Colbert (1)                                     Jean-Baptiste Colbert — French statesman (1619–1683)
+  0.62  Q121378    place                    Corfu (1)                                       Corfu — Greek island in the Ionian Sea
+  0.66  Q185072    place                    Courland (1)                                    Courland — historical and cultural region of Latvia
+  0.81  Q254106    war          1853–1856   Crimean war (1)                                 Crimean War — military conflict fought between October 1853 – March 1856
+  0.77  Q1393      polity       1787–       Delaware (1)                                    Delaware — state of the United States of America
+  0.74  Q117253    person       384 BC–322 BC Demosthenes (1)                                 Demosthenes — classical Athenian statesman and orator (384–322 BC)
+  0.60  Q536822    null         1521–1521   Diet of Worms (1)                               Diet of Worms — diet
+  0.51  Q5236      person       1284–1327   Edward (1)                                      Edward II of England — King of England from 1307 to 1327
+  0.52  Q7207      person       1533–1603   Elizabeth (1)                                   Elizabeth I of England — Queen of England and Ireland from 1558 to 1603 (1533–1603)
+  0.74  Q32500     person       1500–1558   Emperor Charles the Fifth (1)                   Charles V, Holy Roman Emperor — Holy Roman Emperor from 1519 to 1556 (1500–1558)
+  0.75  Q1130737   organisation 1215–1707   English Parliament (1)                          Parliament of England — legislature of the Kingdom of England (1215-1707)
+  0.77  Q720496    polity       1721–1918   Esthonia (1)                                    Estonia Governorate — governorate of the Russian Empire in what is now northern Estonia
+  0.60  Q134672    polity                   Exeter (1)                                      Exeter — city in Devon, England
+  0.61  Q11268     organisation 1789–       Federal Congress of the American Union (1)      United States Congress — bicameral legislature of the United States
+  0.63  Q234       place                    Flanders (1)                                    Flanders — ethnic territory of the Flemish people
+  0.64  Q2044      polity                   Florence (1)                                    Florence — Italian city and commune, located in Tuscany
+  0.66  Q180212    place        800 BC–     Forum (1)                                       Roman Forum — Ancient Roman center of the city, a landmark of Rome, Italy
+  0.19  Q1451361   null         1830–1882   Fraser (1)                                      Fraser's Magazine — literary magazine
+  0.59  Q33550     person       1712–1786   Frederic the Great (1)                          Frederick II of Prussia — King of Prussia from 1740 to 1786 (1712-1786)
+  0.65  Q131587    person       1705–1774   Ganganelli (1)                                  Clement XIV — pope of the Catholic Church from 1769 to 1774
+  0.60  Q151624    polity       1815–1866   German Bund (1)                                 German Confederation — confederation of states in Germany from 1815 to 1866
+  0.49  Q11922     polity       1352–       Glaris (1)                                      Canton of Glarus — canton of Switzerland
+  0.73  Q34274     work                     Gospels (1)                                     Gospel — book which describes the life and teachings of Jesus
+  0.72  Q3038      place                    Heligoland (1)                                  Heligoland — municipality in Schleswig-Holstein, Germany
+  0.58  Q936976    person       1553–1610   Henri Quatre (1)                                Henry IV of France — King of Navarre from 1572 to 1610 and King of France from 1589 to 1610 (1553-
+  0.67  Q334057    person       1833–1884   Henry Fawcett (1)                               Henry Fawcett — British academic, politician and economist (1833–1884)
+  0.53  Q5481296   person       1807–1885   Hinckes (1)                                     Francis Hincks — Canadian politician
+  0.77  Q159575    person       940–996     Hugh Capet (1)                                  Hugh Capet of France — King of the Franks
+  0.76  Q1278644   person       500 BC–411 BC Hyperbolus (1)                                  Hyperbolus — Athenian politician (died 412/411 BC)
+  0.59  Q28573     polity       1438–1533   Incas of Peru (1)                               Inca Empire — 1438–1533 empire in South America
+  0.75  Q170295    place                    Ionian Islands (1)                              Ionian Islands — group of islands in the Ionian Sea
+  0.75  Q6134516   person       1802–1873   James Garth Marshall (1)                        James Garth Marshall — British politician (1802-1873)
+  0.52  Q11812     person       1743–1826   Jefferson (1)                                   Thomas Jefferson — Founding Father, U.S. president from 1801 to 1809 (1743–1826)
+  0.49  Q785       null         1651–       Jersey (1)                                      Jersey — British Crown dependency in the Channel Islands
+  0.50  Q129308    person       1166–1216   John (1)                                        John, King of England — King of England from 1199 to 1216
+  0.38  Q333339    person       1799–1880   John Pakington (1)                              John Pakington, 1st Baron Hampton — British politician (1799-1880)
+  0.43  Q76555     person       1741–1790   Joseph the Second (1)                           Joseph II, Holy Roman Emperor — Holy Roman Emperor from 1765 to 1790, (1741-1790).
+  0.59  Q148349    place                    Lambeth (1)                                     Lambeth — district in Central London, England
+  0.54  Q91        person       1809–1865   Lincoln (1)                                     Abraham Lincoln — president of the United States from 1861 to 1865 (born 1809–1865)
+  0.85  Q24826     place        1207–       Liverpool (1)                                   Liverpool — city in Merseyside, England, United Kingdom
+  0.59  Q183464    place                    Livonia (1)                                     Livonia — historic region along the eastern shores of the Baltic Sea
+  0.52  Q25617977  place                    Lombardy (1)                                    Lombardy — Italian historical region
+  0.39  Q336437    person       1792–1840   Lord Durham (1)                                 John George Lambton Durham — British politician (1792-1840)
+  0.70  Q157259    person       1792–1878   Lord John Russell (1)                           John Russell, 1st Earl Russell — Prime Minister of the United Kingdom, 1846–1852 and 1865–1866 (17
+  0.76  Q177854    person       1449–1492   Lorenzo de’ Medici (1)                          Lorenzo de' Medici — Italian politician, literary man and humanist
+  0.43  Q1680721   person       1818–1890   Lorimer (1)                                     James Lorimer — British lawyer (1818-1890)
+  0.40  Q11701     null         1789–       Lower House of Congress (1)                     United States House of Representatives — lower house of the United States Congress
+  0.39  Q241588    null                     middle classes (1)                              middle class — class of people in the middle of a societal hierarchy
+  0.74  Q19186     polity       –1965       Middlesex (1)                                   Middlesex — historic county of England
+  0.77  Q490       polity       600 BC–     Milan (1)                                       Milan — Italian commune and capital city of Lombardy
+  0.60  Q9458      person       571–632     Mohammed (1)                                    Muhammad — Arabian political leader and the founder of Islam (c. 570–632)
+  0.43  Q173065    polity       1282–1816   Naples (1)                                      Kingdom of Naples — Italian state (1282–1816)
+  0.76  Q3224      polity       1788–       New South (1)                                   New South Wales — state of Australia
+  0.68  Q315822    person       500 BC–413 BC Nicias (1)                                      Nicias — 5th c. BCE Athenian politician and general, son of Niceratus
+  0.77  Q214102    polity       1861–1865   Northern States (1)                             Union — northern side in the American Civil War (1861-1865)
+  0.81  Q1400      polity       1787–       Pennsylvania (1)                                Pennsylvania — state of the United States of America
+  0.64  Q162062    work                     Pentateuch (1)                                  Pentateuch — first five books of the Bible
+  0.62  Q151321    person       1747–1792   Peter Leopold (1)                               Leopold II, Holy Roman Emperor — Holy Roman Emperor from 1790 to 1792
+  0.83  Q8479      person       1672–1725   Peter the Great (1)                             Peter the Great — Tsar/Emperor of Russia from 1682 to 1725
+  0.71  Q13375     place                    Pisa (1)                                        Pisa — city in Tuscany, Central Italy
+  0.76  Q311835    person       650 BC–570 BC Pittacus (1)                                    Pittacus of Mytilene — ancient Greek philosopher and politician
+  0.72  Q1125096   place                    Pnyx (1)                                        Pnyx — hill and archaeological site in Athens
+  0.41  Q319511    person       1699–1782   Pombal (1)                                      Sebastião José de Carvalho e Melo, 1st Marquis of Pombal — Portuguese noble and diplomat (1699–178
+  0.61  Q5946782   work         1848–       Principles of Political Economy (1)             Principles of Political Economy — non-fiction work by John Stuart Mill
+  0.76  Q1387      polity       1790–       Rhode Island (1)                                Rhode Island — state of the United States of America
+  0.50  Q81000     person       1367–1400   Richard (1)                                     Richard II of England — King of England from 1377 to 1399
+  0.59  Q6219504   person       1802–1879   Roebuck (1)                                     John Arthur Roebuck — British politician
+  0.71  Q370241    person       1795–1879   Rowland Hill (1)                                Rowland Hill — English educational, social and postal reformer (1795-1879)
+  0.78  Q3305906   person       1791–1870   Samuel Bailey (1)                               Samuel Bailey — British philosopher, economist and writer
+  0.64  Q4951156   place                    Sicily (1)                                      Sicily — Italian island in the Mediterranean Sea
+  0.75  Q81720     place                    Silesia (1)                                     Silesia — region of Central Europe now located mostly in Poland, with small parts in the Czech Rep
+  0.71  Q133337    person       638 BC–558 BC Solon (1)                                       Solon — Athenian legislator
+  0.77  Q139083    person       450 BC–403 BC Theramenes (1)                                  Theramenes — Athenian statesman (died 404 BC)
+  0.69  Q1407      person       42 BC–37    Tiberius (1)                                    Tiberius — second Roman Emperor from 14 to 37 AD
+  0.68  Q1273      place                    Tuscany (1)                                     Tuscany — region of Italy
+  0.60  Q922903    null                     tyranny of the majority (1)                     tyranny of the majority — political concept
+  0.64  Q192839    person       1633–1707   Vauban (1)                                      Sébastien Le Prestre de Vauban — French military engineer (1633–1707)
+  0.52  Q4948      polity       697–1797    Venetian (1)                                    Republic of Venice — former state (697–1797) controlling, at various times, parts of northeastern 
+  0.78  Q1741      polity       100 BC–     Vienna (1)                                      Vienna — capital of and state in Austria
+  0.85  Q1370      polity       1788–       Virginia (1)                                    Virginia — state of the United States of America
+  0.47  Q255492    person       1796–1862   Wakefield (1)                                   Edward Gibbon Wakefield — UK criminal & New Zealand politician (1796-1862)
+  0.72  Q40949     war          1775–1783   War of Independence (1)                         American Revolutionary War — 1775–1783 war between Great Britain and the Thirteen Colonies, which 
+  0.44  Q114004148 null         1097–       Westminster Hall (1)                            Westminster Hall — Westminster Hall, the oldest existing part of the Palace of Westminster
+  0.62  Q5991023   person       1810–1855   William Molesworth (1)                          Sir William Molesworth, 8th Baronet — British politician
+  0.61  Q6837      place                    Wittenberg (1)                                  Lutherstadt Wittenberg — town in Germany
+  0.57  Q1006232   place                    Woolwich (1)                                    Woolwich — district in southeast London, England
+  0.66  Q163       polity                   Yorkshire (1)                                   Yorkshire — historic county of England
+  0.32  Q11933     null         1352–       Zug (1)                                         Canton of Zug — canton of Switzerland
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 27, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Hare": 'Q2352949', // Thomas Hare (in the shelf)
+  "Bentham": 'Q60887', // Jeremy Bentham (in the shelf)
+  "Jesuit": 'Q36380', // Society of Jesus (in the shelf)
+  "Tocqueville": 'Q140694', // Alexis de Tocqueville (in the shelf)
+  "Bright": 'Q176524', // John Bright (in the shelf)
+  "Richelieu": 'Q26702', // Armand-Jean du Plessis, duc de Richelieu (in the shelf)
+  "Clive": 'Q162296', // Robert Clive (in the shelf)
+  "Coleridge": 'Q82409', // Samuel Taylor Coleridge (in the shelf)
+  "Disraeli": 'Q82006', // Benjamin Disraeli (in the shelf)
+  "Holland": 'Q170072', // Dutch Republic (in the shelf)
+  "Blackstone": 'Q332449', // William Blackstone (in the shelf)
+  "Breckinridge": 'Q273212', // John C. Breckinridge (in the shelf)
+  "Cobden": 'Q333072', // Richard Cobden (in the shelf)
+  "Colbert": 'Q188971', // Jean-Baptiste Colbert (in the shelf)
+  "Edward": 'Q5236', // Edward II of England (in the shelf)
+  "Elizabeth": 'Q7207', // Elizabeth I of England (in the shelf)
+  "Fraser": 'Q1451361', // Fraser's Magazine (in the shelf)
+  "Jefferson": 'Q11812', // Thomas Jefferson (in the shelf)
+  "John": 'Q129308', // John, King of England (in the shelf)
+  "Lincoln": 'Q91', // Abraham Lincoln (in the shelf)
+  "Lorimer": 'Q1680721', // James Lorimer (in the shelf)
+  "Mohammed": 'Q9458', // Muhammad (in the shelf)
+  "Naples": 'Q173065', // Kingdom of Naples (in the shelf)
+  "Richard": 'Q81000', // Richard II of England (in the shelf)
+  "Roebuck": 'Q6219504', // John Arthur Roebuck (in the shelf)
+  None proposed for 2, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "working classes" (Q191159 working class): the idea, by the book’s words “working classes” (ideas.mjs), 24 December 2026
+    "middle classes" (Q241588 middle class): the idea, by the book’s words “middle classes” (ideas.mjs), 24 December 2026
+
+Skipped by the overrides: 69
+  "English" (29) → Q34640 English Channel: the adjective and the people, not the English Channel (24 December 2026)
+  "French" (20) → Q30971 French Polynesia: the people and the language, not French Polynesia; France in 1861 is left untagged as in On Liberty (24 December 2026)
+  "American" (15) → Q11268 United States Congress: the adjective, not the Republican Party (24 December 2026)
+  "British" (13) → Q6373 British Museum: the adjective, not the British Museum (24 December 2026)
+  "Indian" (13) → Q1415 Indiana: the adjective of India, not Indiana (24 December 2026)
+  "European" (10) → Q46 Europe: the adjective, which the shelf gives Europe (24 December 2026)
+  "German" (6) → Q151624 German Confederation: the adjective, not German Americans (24 December 2026)
+  "Oriental" (6) → Q77 Uruguay: the adjective, not Uruguay (24 December 2026)
+  "Chamber" (5) → Q233262 House of Representatives: a second chamber in general (chapter XIII) (24 December 2026)
+  "Hindoos" (5) → Q129286 British Raj: a people, not the British Raj (24 December 2026)
+  "Second Chamber" (5) → Q233262 House of Representatives: the idea of an upper house (chapter XIII), not the Dutch House of Representatives (24 December 2026)
+  "Asiatic" (4) → Q51614 Anatolia: the adjective, not Anatolia (24 December 2026)
+  "L50" (4) → Q182012 Lockheed C-5 Galaxy: fifty pounds (24 December 2026)
+  "Christians" (3) → Q2415 Kristiansand Municipality: a people of faith, not Kristiansand (24 December 2026)
+  "Church" (3) → Q34651 Christian Church: “in Church and State” among the Hebrews (chapter II), not one church (24 December 2026)
+  "Continent" (3) → Q46 Europe: the Continent of Europe, which the shelf gives Europe (24 December 2026)
+  "Spaniards" (3) → Q19170352 Ispantsy: a people, not Lermontov’s play (24 December 2026)
+  "Il" (2) → Q1204 Illinois: French “Il faut de la patience”, not Illinois (24 December 2026)
+  "Orientals" (2) → Q121126979 Orientals gathered before a Church: a people, not a painting (24 December 2026)
+  "Persian" (2) → Q9168 Persian: the Persian satrapies beside the Greek cities, not the language (24 December 2026)
+  "Slavonic" (2) → Q1727398 Slavonice: the adjective, not Slavonice (24 December 2026)
+  "Venice" (2) → Q641 Venice: the Republic of Venice beside Rome’s aristocracy (chapter VI), which the shelf gives the word (24 December 2026)
+  "African" (1) → Q15 Africa: the adjective (24 December 2026)
+  "Alsatian" (1) → Q1334057 Ballon d'Alsace: a people, not the Ballon d’Alsace (24 December 2026)
+  "Anglo-Saxon" (1) → Q212746 Anglo-Saxon Chronicle: a people, not the Chronicle (24 December 2026)
+  "Breton" (1) → Q282043 Jules Breton: a people, not the painter (24 December 2026)
+  "British American" (1) → Q26013 War of 1812: the adjective, not the War of 1812 (24 December 2026)
+  "British Channel" (1) → Q34640 English Channel: not in the book as a name of the Channel (24 December 2026)
+  "Burgundian" (1) → Q157109 Burgundian Netherlands: the adjective (24 December 2026)
+  "Catholic" (1) → Q9592 Catholic Church: a word of “Roman Catholic”, which the shelf gives the Catholic Church (24 December 2026)
+  "Chathams" (1) → Q115459 Chatham Islands: the two Pitts by their title, no one item (24 December 2026)
+  "Christian" (1) → Q23540 Protestantism: the adjective, not Protestantism (24 December 2026)
+  "Colberts" (1) → Q14680788 Colbert raid: statesmen like Colbert, not the Colbert raid (24 December 2026)
+  "Confederacy" (1) → Q81931 Confederate States of America: the “Swiss Confederacy”, not the Confederate States (24 December 2026)
+  "Council of the Governor General" (1) → Q1035229 Council of the Governor-General: the Council of India’s Governor-General, not the Dutch institution the cast found (24 December 2026)
+  "Crimean" (1) → Q7835 Crimea: the adjective; the war is linked by the phrase “Crimean war” (24 December 2026)
+  "Dutch" (1) → Q170072 Dutch Republic: the adjective, not Dutchess County (24 December 2026)
+  "East" (1) → Q77 Uruguay: a word, not Uruguay (24 December 2026)
+  "Edwards" (1) → Q761949 William Henry Edwards: the kings of the name together, no one item (24 December 2026)
+  "Egyptian" (1) → Q173959 Al-Azhar University: the adjective, not Al-Azhar (24 December 2026)
+  "Figaro" (1) → Q79061 Adam Müller-Guttenbrunn: Beaumarchais’ character, not the Austrian politician (24 December 2026)
+  "Flemish" (1) → Q1950513 Royal Flemish Theatre: the adjective (24 December 2026)
+  "Frankish" (1) → Q146246 Francia: the adjective (24 December 2026)
+  "Gorgias" (1) → Q179785 Gorgias: Plato’s dialogue, not the sophist; no item read for the dialogue (24 December 2026)
+  "Granting" (1) → Q22893751 Granting of the Constitution of the Duchy of Warsaw by Napoleon, 22 VII 1807.: a word (24 December 2026)
+  "Grecian" (1) → Q1634608 Hugh William Williams: the adjective (24 December 2026)
+  "Greek" (1) → Q9129 Greek: the adjective, not the language (24 December 2026)
+  "Hobson" (1) → Q964248 Hobson: Hobson’s choice (24 December 2026)
+  "Irishman" (1) → Q16389271 Frederick William Pennefather: a word (24 December 2026)
+  "Lambessa" (1) → Q1309744 Castra Lambaesis: the French penal camp at Lambèse, not the Roman fort (24 December 2026)
+  "Magyars" (1) → Q714056 Deleni: a people, not a village (24 December 2026)
+  "Military Academy" (1) → Q917182 military academy: the Royal Military Academy at Woolwich; no item read (24 December 2026)
+  "North" (1) → Q1454 North Carolina: a word of “North America”, which the shelf gives the continent (24 December 2026)
+  "Northern" (1) → Q11010 Parliament of the United Kingdom: a word, not Parliament (24 December 2026)
+  "Polish" (1) → Q172107 Polish–Lithuanian Commonwealth: the adjective (24 December 2026)
+  "Presidencies" (1) → Q1207817 Putinism: the Presidencies of British India, not Putinism (24 December 2026)
+  "Providence" (1) → Q18383 Providence: divine providence, not the city (24 December 2026)
+  "Saxon" (1) → Q212746 Anglo-Saxon Chronicle: a people (24 December 2026)
+  "Slavonian" (1) → Q877234 Slavonian Military Frontier: the adjective (24 December 2026)
+  "Soldiers" (1) → Q23928578 Soldiers: a word (24 December 2026)
+  "South" (1) → Q1456 South Carolina: a word of “South America”, which the shelf gives the continent (24 December 2026)
+  "South African" (1) → Q951305 University of Cape Town: the adjective (24 December 2026)
+  "Southern" (1) → Q81931 Confederate States of America: a word (24 December 2026)
+  "St" (1) → Q656 Saint Petersburg: the St. Simonians (24 December 2026)
+  "State Church" (1) → Q7603670 state church of the Roman Empire: the Church of Ireland as established church, not the Roman state church (24 December 2026)
+  "States-General" (1) → Q207304 Estates General: the States-General of the Dutch United Provinces, not the French Estates (24 December 2026)
+  "Teutonic" (1) → Q48189 Teutonic Order: the adjective (24 December 2026)
+  "Walloon" (1) → Q1122 Walloon Brabant: the adjective (24 December 2026)
+  "William of Orange" (1) → Q129987 William III of England: “the first or third William of Orange” (chapter IV): two princes (24 December 2026)
+
+Unresolved: 122
+  "Englishmen" (5): no candidate fits: Q5378708 Englishmen for My Money (undated and little known (2 sitelinks): a namesake); Q22411917 Englishmen Lake (undated and little known (1 sitelinks): a namesake); Q110020710 Englishmen Promenading (undated and little known (0 sitelinks): a namesake)
+        c03-p25: …d, though far less in degree, is produced on [Englishmen] of the lower middle class by their liability…
+  "Irish" (5): no candidate fits: Q27 Ireland (first dated 1937, after 1861); Q129821 Oireachtas (first dated 1937, after 1861)
+        c06-p14: …Or let the majority be English, the minority [Irish], or the contrary: is there not a great proba…
+  "Italian" (5): no candidate fits: Q38 Italy (first dated 1946, after 1861); Q214195 Italian National Institute of Statistics (first dated 1926, after 1861)
+        c01-p12: …for working, the institution. What means had [Italian] patriots, during the last and present genera…
+  "Parliaments" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p01: …as to all these features explains why annual [Parliaments], which forty years ago stood prominently in …
+  "British Constitution" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p02: …f give them this mastery. It does not in the [British Constitution]. But what it does give practically amounts t…
+  "Demos" (4): no candidate fits: Q1186208 Democratic Opposition of Slovenia (first dated 1990, after 1861); Q87944029 Demosthenes B. Panagiotakos (undated and little known (0 sitelinks): a namesake)
+        c06-p17: …expectation in regard to a class of men; the [Demos], or any other. Let them be ever so modest an…
+  "Scotch" (4): no candidate fits: Q1086381 Christophe Arleston (first dated 1963, after 1861); Q22549643 Scotch River (undated and little known (1 sitelinks): a namesake)
+        c13-p09: …ctice already established in the case of the [Scotch] and Irish peers, and which the mere multipli…
+  "Spanish" (4): no candidate fits: Q10859 Spanish Civil War (first dated 1936, after 1861); Q478249 Spanish River (undated and little known (10 sitelinks): a namesake); Q41705771 Spanish Biographical Dictionary (dated 2011, after 1861)
+        c03-n21: …ground they have lost. No one can doubt what [Spanish] intellect and energy are capable of; and the…
+  "Australian" (3): no candidate fits: Q3258 Australian Capital Territory (first dated 1911, after 1861); Q781365 Australian Broadcasting Corporation (first dated 1932, after 1861)
+        c18-p06: …lands in the regions behind our American and [Australian] colonies have been given up to the uncontrol…
+  "Englishman" (3): no candidate fits: Q5378706 Englishman River (undated and little known (7 sitelinks): a namesake); Q5378707 Englishman River (undated and little known (3 sitelinks): a namesake); Q28736310 Englishman (undated and little known (0 sitelinks): a namesake)
+        c18-p08: … each other’s principles of conduct. Let any [Englishman] ask himself how he should like his destinies…
+  "Hungarian" (3): no candidate fits: Q168082 Hungarian State Railways (first dated 1868, after 1861); Q549181 MOL Group (first dated 1991, after 1861)
+        c16-p02: … A government thus supported, by keeping its [Hungarian] regiments in Italy and its Italian in Hungar…
+  "Legislative Commission" (3): no candidate fits: Q6518277 Legislative commission (undated and little known (1 sitelinks): a namesake)
+        c05-p14: … that every person appointed a member of the [Legislative Commission], unless removed from office on an address fr…
+  "Prophets" (3): no candidate fits: Q112045370 Prophets and Patriarchs (undated and little known (4 sitelinks): a namesake); Q134720542 Prophets (dated 2009, after 1861)
+        c02-p30: …tution—the Order (if it may be so termed) of [Prophets]. Under the protection, generally though not …
+  "Reform Bill" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p10: … published in 1860, and entitled “Mr. Hare’s [Reform Bill] simplified and explained.” This last is a ve…
+  "Unfortunately" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p04: [Unfortunately], to enumerate and classify the constituents …
+  "Upper House" (3): no candidate fits: Q20861857 Upper House (first dated 1944, after 1861)
+        c05-p14: …l legislators; that bills originating in the [Upper House] would always be drawn up by them; that the g…
+  "Board of Guardians" (2): no candidate fits: Q4931335 Board of Guardians (Default) Act 1926 (undated and little known (2 sitelinks): a namesake)
+        c15-p09: …present Unions, a principle which requires a [Board of Guardians] for each Union, yet, as a much more highly q…
+  "Boards of Guardians" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c15-p06: …f our local representative institutions, the [Boards of Guardians], the justices of peace of the district sit e…
+  "Canadian" (2): no candidate fits: Q461761 Canadian Broadcasting Corporation (first dated 1936, after 1861); Q624798 Canadian National Railway (first dated 1919, after 1861)
+        c18-p04: …nd this persistence in domineering cost us a [Canadian] rebellion before we had the happy thought of…
+  "County Board" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c15-p06: …oundation of representative government. In a [County Board] there is not the same justification as in Bo…
+  "Greeks" (2): no candidate fits: Q141446915 Greeks (undated and little known (1 sitelinks): a namesake)
+        c02-p30: …onary like other Asiatics, were, next to the [Greeks], the most progressive people of antiquity, a…
+  "Hebrew" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p30: …r improvement. The remark of a distinguished [Hebrew], M. Salvador, that the Prophets were, in Chu…
+  "Hindooism" (2): Wikidata has no item of that name
+        c18-p16: …Christians, or, at all events, outcasts from [Hindooism]. If they could, in the end, be convinced of …
+  "Jews" (2): no candidate fits: Q104635702 Jews (undated and little known (0 sitelinks): a namesake); Q78691551 People (first dated 1919, after 1861)
+        c02-p30: …paratively insignificant Oriental people—the [Jews]. They, too, had an absolute monarchy and a h…
+  "L100" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p20: …wn upon for these purposes (it might be made [L100] if requisite), ought to be sufficient. If th…
+  "Meanwhile" (2): no candidate fits: Q103844506 Meanwhile (undated and little known (0 sitelinks): a namesake); Q16386946 Meanwhile (dated 1927, after 1861)
+        c04-p08: … bar the needful work of the ages following. [Meanwhile], it may be laid down as a political truth, t…
+  "Parliamentary Reform" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p07: …t the present date, I have, in a pamphlet on [Parliamentary Reform], expressed myself in terms which, as I do no…
+  "Quarter Sessions" (2): no candidate fits: Q7269252 Quarter Sessions Act 1837 (undated and little known (1 sitelinks): a namesake); Q100163169 Quarter Sessions Act 1849 (undated and little known (0 sitelinks): a namesake); Q106134872 Quarter Sessions Act 1814 (undated and little known (0 sitelinks): a namesake)
+        c15-p06: …f the only provincial boards we possess, the [Quarter Sessions], consisting of the justices of peace alone, …
+  "State Legislatures" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p14: …ot even offer themselves for Congress or the [State Legislatures], so certain is it that they would have no ch…
+  "Act of Parliament" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p07: …ts accomplishment, embodied in a Draft of an [Act of Parliament]; a scheme which has the almost unparalleled …
+  "Acts of Parliament" (1): no candidate fits: Q4677781 Acts of Parliament Numbering and Citation Act 1962 (undated and little known (2 sitelinks): a namesake); Q19028944 Acts of Parliament (Expiration) Act 1808 (undated and little known (1 sitelinks): a namesake); Q106178895 Acts of Parliament (Mistaken References) Act 1830 (undated and little known (0 sitelinks): a namesake)
+        c15-p12: …schools, to watch over the observance of the [Acts of Parliament] relating to the first, and the fulfillment o…
+  "Almighty" (1): no candidate fits: Q127362 Chief Keef (first dated 1995, after 1861); Q2453974 Don Republic (first dated 1918, after 1861); Q96476080 Almighty (first dated 1995, after 1861)
+        c02-p30: … reprobate, with the direct authority of the [Almighty], whatever appeared to them deserving of such…
+  "Anglo-Saxons" (1): no candidate fits: Q133540293 Anglo-Saxons, Onward! A Romance of the Future (undated and little known (0 sitelinks): a namesake); Q60024856 Anglo-Saxons in a Frankish World 690-900. By James. T.Palmer. Turnhout: Brepols. 2009. x + 324 pp. €70. ISBN 978 2 503 51911 1 (dated 2012, after 1861)
+        c03-p20: …tent than in the self-helping and struggling [Anglo-Saxons], has nevertheless manifested itself among th…
+  "April" (1): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1861); Q2858967 April (first dated 1996, after 1861)
+        c10-n24: …e lesson.”—(Article in Fraser’s Magazine for [April], 1859, headed “Recent Writers on Reform.”)
+  "Asiatics" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p30: …Jews, instead of being stationary like other [Asiatics], were, next to the Greeks, the most progress…
+  "Bas-Breton" (1): no candidate fits: Q2748698 Lower Brittany (undated and little known (16 sitelinks): a namesake)
+        c16-p09: … and becomes amalgamated with the larger. No [Bas-Breton], nor even any Alsatian, has the smallest wis…
+  "Basque of French Navarre" (1): Wikidata has no item of that name
+        c16-p05: … it is not more beneficial to a Breton, or a [Basque of French Navarre], to be brought into the current of the ideas…
+  "Bavarians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c18-p11: …t to Greece itself before the arrival of the [Bavarians], should feel it a grievance that its people …
+  "Bedouins" (1): no candidate fits: Q104604667 Bedouins (first dated 1904, after 1861); Q131754092 Bedouins (first dated 1905, after 1861); Q135409814 Bedouins (first dated 1905, after 1861)
+        c02-p26: …roved it the only fit form of government for [Bedouins] or Malays. The state of different communitie…
+  "Board of Works" (1): no candidate fits: Q106157921 Board of Works (Ireland) Act 1824 (undated and little known (0 sitelinks): a namesake)
+        c15-p08: … the shelter of their responsibility. A mere [Board of Works], though it comprehend the entire metropolis,…
+  "Bund" (1): no candidate fits: Q713750 West Germany (first dated 1949, after 1861); Q82595 Bundesliga (first dated 1963, after 1861); Q154797 German Bundestag (first dated 1949, after 1861)
+        c17-p04: …, while, in regard to external concerns, the [Bund] would make all Germany a dependency of Pruss…
+  "Caesars" (1): no candidate fits: Q105724045 Caesares (undated and little known (0 sitelinks): a namesake)
+        c06-p15: …l. The establishment of the despotism of the [Caesars] was a great benefit to the entire generation…
+  "Caffre" (1): no candidate fits: Q32850366 Caffrey Run (undated and little known (1 sitelinks): a namesake)
+        c18-p10: …that in all wars, save those which, like the [Caffre] or New Zealand wars, are incurred for the sa…
+  "Catholics" (1): no candidate fits: Q1736306 Catholics (dated 1972, after 1861)
+        c06-p14: …ustice to the minority? Suppose the majority [Catholics], the minority Protestants, or the reverse; w…
+  "Chamber of Statesmen" (1): Wikidata has no item of that name
+        c13-p07: …he People’s Chamber, the other should be the [Chamber of Statesmen]—a council composed of all living public men …
+  "Commission of Codification" (1): Wikidata has no item of that name
+        c05-p13: …, revised and put into a connected form, the [Commission of Codification] by which this is effected should remain as a…
+  "Commission of Legislation" (1): Wikidata has no item of that name
+        c05-p13: …he members of a cabinet, who should act as a [Commission of Legislation], having for its appointed office to make the…
+  "Committee of Grievances" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p15: …is in importance; to be at once the nation’s [Committee of Grievances] and its Congress of Opinions; an arena in wh…
+  "Committee of the House of Commons" (1): Wikidata has no item of that name
+        c10-n21: [6] Several of the witnesses before the [Committee of the House of Commons] in 1860, on the operation of the Corrupt Pra…
+  "Common Council" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p04: …ty of London were chosen by the aldermen and [Common Council], and those for the borough of Marylebone avo…
+  "Commons" (1): no candidate fits: Q38366566 Commons (first dated 2017, after 1861)
+        c13-p04: …strongest power in our Constitution, and the [Commons] only a checking body; but this was when the …
+  "Congress of Opinions" (1): Wikidata has no item of that name
+        c05-p15: …the nation’s Committee of Grievances and its [Congress of Opinions]; an arena in which not only the general opin…
+  "Corporation of the City of London" (1): Wikidata has no item of that name
+        c15-p07: …f modern jobbing and antiquated foppery, the [Corporation of the City of London].
+  "Corrupt Practices Prevention Act" (1): no candidate fits: Q106350519 Corrupt Practices Prevention Act 1854 (undated and little known (1 sitelinks): a namesake); Q106394288 Corrupt Practices Prevention Act 1863 (undated and little known (0 sitelinks): a namesake)
+        c10-n21: … of Commons in 1860, on the operation of the [Corrupt Practices Prevention Act], some of them of great practical experience …
+  "County Boards" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c15-p09: …that ground, be expedient to reserve for the [County Boards] some higher descriptions of local business, …
+  "Croats" (1): no candidate fits: Q262718 Croats (undated and little known (6 sitelinks): a namesake)
+        c16-p04: … of Hungary is composed of Magyars, Slovaks, [Croats], Serbs, Roumans, and in some districts Germa…
+  "D’Aranda" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p16: … Benedict XIV., of Ganganelli, of Pombal, of [D’Aranda]; when the very Bourbons of Naples were liber…
+  "Dissenters" (1): no candidate fits: Q5282760 Dissenters' Chapel, Kensal Green (undated and little known (2 sitelinks): a namesake); Q106142125 Dissenters (Ireland) Act 1817 (undated and little known (0 sitelinks): a namesake)
+        c12-p05: …hurchman or a Rationalist, while they may be [Dissenters] or Evangelicals, and vice versa. His abiliti…
+  "Drainage Commission" (1): Wikidata has no item of that name
+        c15-p08: …piecemeal, as members of a Paving Board or a [Drainage Commission]. The entire local business of their town is …
+  "Eastern Germany" (1): no candidate fits: Q919721 Eastern Germany (undated and little known (16 sitelinks): a namesake); Q675430 new states of Germany (first dated 1990, after 1861)
+        c16-p04: …uation to form part of a Slavonian state. In [Eastern Germany] itself there is a large Slavonic population;…
+  "Election of Representatives" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p10: … I must refer to Mr. Hare’s “Treatise on the [Election of Representatives]” (a small volume Published in 1859), and to …
+  "English Constitution" (1): no candidate fits: Q142151917 John Rayner (undated and little known (1 sitelinks): a namesake); Q110527463 English Constitution Party (first dated 2021, after 1861)
+        c05-p14: …eep them consistent with one another. In the [English Constitution] there is great difficulty in introducing any…
+  "English India" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c16-p08: …re-enforced by the Greeks, did Asia, and the [English India], there is often a gain to civilization, but …
+  "English Protestant" (1): Wikidata has no item of that name
+        c18-p16: …haps the safety of the government itself. An [English Protestant] would not be easily induced, by disclaimers …
+  "Eunomia" (1): no candidate fits: Q131377567 Eunomia (dated 2014, after 1861)
+        c10-p06: …ble instrument of order, and conduced to the [Eunomia] by which Athens was distinguished among the …
+  "Europeans" (1): no candidate fits: Q1276239 Europeans United for Democracy (first dated 2005, after 1861); Q110723730 Europeans Throughout The World (first dated 1984, after 1861)
+        c18-p17: …ered from Mexico; so it seems to be with the [Europeans] in China, and already even in Japan: there i…
+  "Evangelicals" (1): no candidate fits: Q115662247 Ewangelicy w Białymstoku - przewodnik historyczny (dated 2013, after 1861); Q139685047 Evangelicals and Politics in Asia, Africa and Latin America (dated 2001, after 1861)
+        c12-p05: …Rationalist, while they may be Dissenters or [Evangelicals], and vice versa. His abilities, in these cas…
+  "Familiarity" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p11: … people also learn to do things new to them. [Familiarity] is a great help; but much dwelling on an ide…
+  "Finsbury" (1): no candidate fits: Q1817328 Finsbury (undated and little known (17 sitelinks): a namesake); Q122566 Finsbury Park (undated and little known (15 sitelinks): a namesake); Q65043719 Finsbury (undated and little known (2 sitelinks): a namesake)
+        c07-p05: …o nominees of the vestries, every elector of [Finsbury] or Lambeth by those (as is generally believe…
+  "Foreign Secretary of State" (1): Wikidata has no item of that name
+        c14-p17: …. There are persons in existence, and a late [Foreign Secretary of State] is one of them, who think English spelling a…
+  "Germans" (1): no candidate fits: Q2429732 Germansweek (undated and little known (11 sitelinks): a namesake); Q779169 Germans Abroad (undated and little known (3 sitelinks): a namesake); Q265891 Germansen River (undated and little known (5 sitelinks): a namesake)
+        c16-p04: …roats, Serbs, Roumans, and in some districts [Germans], so mixed up as to be incapable of local sep…
+  "Henries" (1): no candidate fits: Q49811136 Henries Hollow (undated and little known (1 sitelinks): a namesake); Q46039611 Heinrich Sussmann (first dated 1904, after 1861)
+        c06-p06: …y the average of talent is so high among the [Henries] and Edwards of our history may be read in th…
+  "High-Churchman" (1): Wikidata has no item of that name
+        c12-p05: …day may be Church questions, and he may be a [High-Churchman] or a Rationalist, while they may be Dissente…
+  "Houses of Parliament" (1): no candidate fits: Q468623 Houses of Parliament series (undated and little known (14 sitelinks): a namesake); Q109866792 Houses of Parliament (first dated 1952, after 1861); Q25452449 Houses of Parliament, stormy sky (first dated 1904, after 1861)
+        c05-p13: …s, unless removed on an address from the two [Houses of Parliament], grounded either on personal misconduct (as …
+  "Hundreds" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p12: …themselves in numbers hitherto undreamed of. [Hundreds] of able men of independent thought, who woul…
+  "Inactivity" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p23: …umstances alone, but of man’s inward nature. [Inactivity], unaspiringness, absence of desire, are a mo…
+  "Inclosure Commission" (1): no candidate fits: Q100164755 Inclosure Commissioners Act 1851 (undated and little known (0 sitelinks): a namesake)
+        c05-p14: … the administration of the Poor Laws, or the [Inclosure Commission]. If, in consideration of the great importanc…
+  "Insolvent Act" (1): Wikidata has no item of that name
+        c08-p06: …ankrupt, or to have taken the benefit of the [Insolvent Act], should disqualify for the franchise until t…
+  "Irish Catholics" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c18-p16: …e his children in a Roman Catholic seminary; [Irish Catholics] will not send their children to schools in w…
+  "Irishmen" (1): no candidate fits: Q24182244 Holyhead Mountain Prehistoric Village (undated and little known (5 sitelinks): a namesake); Q111103435 Irishmen or English Soldiers: Times and World of a Southern Irish Man (1876-1916) Enlisting in the British Army During the First World War (undated and little known (0 sitelinks): a namesake)
+        c16-p09: …sent day to be separated from France. If all [Irishmen] have not yet arrived at the same disposition…
+  "Italians" (1): no candidate fits: Q19887567 Italians (undated and little known (0 sitelinks): a namesake)
+        c16-p01: …s desire to get rid of their autonomy. Among [Italians], an identity far from complete of language a…
+  "Jewish" (1): no candidate fits: Q666186 Jewish Telegraphic Agency (first dated 1917, after 1861)
+        c02-p30: …d universal history by this great element of [Jewish] life; by means of which, the canon of inspir…
+  "Legislature of South Carolina" (1): Wikidata has no item of that name
+        c17-p08: …as been printed and widely circulated by the [Legislature of South Carolina], vindicated this pretension on the general p…
+  "Macedonians" (1): no candidate fits: Q2014136 Makedni Municipal Unit (undated and little known (7 sitelinks): a namesake); Q98972862 Macedonians in Kladnik (undated and little known (0 sitelinks): a namesake)
+        c16-p08: …ent, is able to overcome the greater, as the [Macedonians], re-enforced by the Greeks, did Asia, and th…
+  "Magazine" (1): no candidate fits: Q173496 Marvel Comics (first dated 1939, after 1861)
+        c10-n24: …d act upon the lesson.”—(Article in Fraser’s [Magazine] for April, 1859, headed “Recent Writers on R…
+  "Maker" (1): no candidate fits: Q261506 Makerere University (first dated 1922, after 1861); Q117453594 Maker (first dated 1993, after 1861); Q55230438 Maker (dated 2004, after 1861)
+        c03-p02: …ersonal affair between an individual and his [Maker], in which the issue at stake is but his priv…
+  "Malays" (1): no candidate fits: Q833 Malaysia (first dated 1963, after 1861); Q1547025 Malaysian Islamic Party (first dated 1951, after 1861)
+        c02-p26: … only fit form of government for Bedouins or [Malays]. The state of different communities, in poin…
+  "Mandarins" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p09: …an. The Chinese government, a bureaucracy of [Mandarins], is, as far as known to us, another apparent…
+  "Nomothetae" (1): Wikidata has no item of that name
+        c05-p14: … numerous body, renewed annually, called the [Nomothetae], whose duty it also was to revise the whole …
+  "Non-payment" (1): no candidate fits: Q27976119 Non Payment of Taxes, Congo, Christian Era (first dated 1937, after 1861)
+        c08-p06: …iod been, dependent on eleemosynary support. [Non-payment] of taxes, when so long persisted in that it …
+  "Paving Board" (1): Wikidata has no item of that name
+        c15-p08: …on in a corner by piecemeal, as members of a [Paving Board] or a Drainage Commission. The entire local b…
+  "Peels" (1): no candidate fits: Q1847866 Peelse Heide (undated and little known (2 sitelinks): a namesake)
+        c06-p08: …e splendid exceptions, than the Chathams and [Peels] of the representative aristocracy of Great B…
+  "Personal Representation" (1): Wikidata has no item of that name
+        c07-p16: Now, this great want the system of [Personal Representation] is fitted to supply in the most perfect mann…
+  "Poor Laws" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p14: …than the Board for the administration of the [Poor Laws], or the Inclosure Commission. If, in conside…
+  "Preface" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p01: [Preface]
+  "Pylos" (1): no candidate fits: Q7263152 Pylos (first dated 1865, after 1861); Q3904982 Pylos (undated and little known (2 sitelinks): a namesake); Q922366 Municipality of Pylos-Nestor (first dated 2011, after 1861)
+        c07-p16: …on or Hyperbolus (the employment of Cleon at [Pylos] and Amphipolis was purely exceptional), but …
+  "Rationalist" (1): no candidate fits: Q3131678 Rationalist Association (first dated 1899, after 1861); Q1097595 Rationalist International (first dated 1995, after 1861); Q7686289 Tarksheel Society (first dated 1984, after 1861)
+        c12-p05: …estions, and he may be a High-Churchman or a [Rationalist], while they may be Dissenters or Evangelical…
+  "Recent Writers" (1): Wikidata has no item of that name
+        c10-n24: …n Fraser’s Magazine for April, 1859, headed “[Recent Writers] on Reform.”)
+  "Reform Bills" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p07: … mitigated. Lord John Russell, in one of his [Reform Bills], introduced a provision that certain constit…
+  "Reform of Parliament" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p03: …nd from none more than the recent debates on [Reform of Parliament], that both Conservatives and Liberals (if I …
+  "Report" (1): no candidate fits: Q154330 Reporters Without Borders (first dated 1986, after 1861)
+        c18-p04: …l policy of nations began with Lord Durham’s [Report]; the imperishable memorial of that nobleman’…
+  "Representative System" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p32: …be found in some one or other variety of the [Representative System].
+  "Requisitions" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c17-p05: … to a local majority would ever be executed. [Requisitions] issued to a government have no other sanctio…
+  "Roumans" (1): Wikidata has no item of that name
+        c16-p04: …composed of Magyars, Slovaks, Croats, Serbs, [Roumans], and in some districts Germans, so mixed up …
+  "Scottish Highlander" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c16-p05: …e same remark applies to the Welshman or the [Scottish Highlander] as members of the British nation.
+  "Serbs" (1): no candidate fits: Q149887 Sorbian Institute (first dated 1992, after 1861)
+        c16-p04: …ary is composed of Magyars, Slovaks, Croats, [Serbs], Roumans, and in some districts Germans, so …
+  "Simonian" (1): no candidate fits: Q12869296 Simoniantkhevi (undated and little known (5 sitelinks): a namesake); Q2393996 Simon Simonian (first dated 1914, after 1861); Q518009 Nariné Simonian (first dated 1962, after 1861)
+        c02-p29: …despotism or aristocracy, resembling the St. [Simonian] form of Socialism; maintaining a general sup…
+  "Slovaks" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c16-p04: …opulation of Hungary is composed of Magyars, [Slovaks], Croats, Serbs, Roumans, and in some distric…
+  "Southern Europeans" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p20: …als in envy, as in activity, are some of the [Southern Europeans]. The Spaniards pursued all their great men w…
+  "State Constitutions" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p13: …ice introduced by some of the new or revised [State Constitutions] in America, of submitting judicial officers …
+  "Submissiveness" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p24: …any activity but that which they can compel. [Submissiveness] to the prescriptions of men as necessities o…
+  "Sullys" (1): no candidate fits: Q49079837 Sullys Hill (undated and little known (1 sitelinks): a namesake)
+        c06-p08: …ve aristocracy of Great Britain, or even the [Sullys] and Colberts of the aristocratic monarchy of…
+  "Supreme Court of Justice" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c17-p06: … umpire independent of both. There must be a [Supreme Court of Justice], and a system of subordinate courts in every…
+  "Testament Politique" (1): no candidate fits: Q107169482 Q107169482 (undated and little known (0 sitelinks): a namesake)
+        c06-p13: …xim of Cardinal Richelieu in his celebrated “[Testament Politique].” All these things are for the interest of a…
+  "Trade Unions" (1): no candidate fits: Q17027246 trade unions in the Netherlands (undated and little known (5 sitelinks): a namesake); Q139772424 Trade Unions and Politics (undated and little known (0 sitelinks): a namesake); Q139773553 Trade Unions and the Coming of Democracy in Africa (undated and little known (0 sitelinks): a namesake)
+        c06-p14: …ajority of unskilled: the experience of many [Trade Unions], unless they are greatly calumniated, justif…
+  "Two Chambers" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c13-p01: …t, than what is known as the question of the [Two Chambers]. It has occupied a greater amount of the att…
+  "Unlike" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p02: [Unlike] the questions which we have hitherto treated…
+  "Veds" (1): no candidate fits: Q2531997 Vedsted (undated and little known (5 sitelinks): a namesake); Q1270274 Vedskølle (undated and little known (4 sitelinks): a namesake); Q23734946 Vedsø (undated and little known (4 sitelinks): a namesake)
+        c03-p18: …tical metaphysics of the Pythagoreans or the [Veds]. With respect to practical improvement, the …
+  "Viceroy of British India" (1): Wikidata has no item of that name
+        c18-p23: …ntment should be the highest one of all. The [Viceroy of British India] should be a person selected from all English…
+  "Wakefield Inquiry" (1): Wikidata has no item of that name
+        c10-n21: …198–202, 208.) The chief commissioner of the [Wakefield Inquiry] said (in reference certainly to a different …
+  "Welshman" (1): no candidate fits: Q34855700 Welshman Creek (undated and little known (1 sitelinks): a namesake); Q34855712 Welshman Gut (undated and little known (1 sitelinks): a namesake); Q7982050 Welshman Ncube (first dated 1961, after 1861)
+        c16-p05: …of the world. The same remark applies to the [Welshman] or the Scottish Highlander as members of the…
+  "West Indian" (1): no candidate fits: Q119362942 West Indian (first dated 1973, after 1861)
+        c18-p11: …Hinckes, a leading Canadian politician, to a [West Indian] government. It is a very shallow view of the…

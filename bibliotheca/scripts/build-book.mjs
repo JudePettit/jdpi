@@ -230,7 +230,9 @@ export const bookText = (entry, raw) => (entry.scan || entry.wikisource || entry
                Treaty of Versailles: a text wikisource.mjs made, whose tables have rows folded over several lines)
      lower, proper  words a title set in sentence case has in lower case, or with a capital, whatever the text's
                usage says (a verb the past-tense text never has: Gibbon's "The Germans Overrun Gaul")
-     drop      [regexp]: blocks that are not the book's text and are left out (the Gutenberg's links to pictures of
+     stops     true: a full stop begins a phrase in a title in Title Case too, as it does in one in capitals (the
+               Discourses' "…has constant need of new Ordinances. Of the services in respect of which…", III.49)
+     drop     [regexp]: blocks that are not the book's text and are left out (the Gutenberg's links to pictures of
                its own choosing, "[See The Pantheon …]")
    Titles: a title set in capitals (and with case 'text' one in Title Case) is set in sentence case, each word cased as
    the book's own text has it in mid-sentence ("Of the discouragement of agriculture in the ancient state of Europe,
@@ -277,7 +279,7 @@ const inCapitals = s => { const l = String(s).replace(/[^\p{L}]/gu, ''); return 
 const ORDINAL = /^(first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth)$/;
 const kin = k => [k.replace(/es$/, ''), k.replace(/s$/, ''), k.replace(/s$/, 'd'), k.replace(/es$/, 'ed'), k.replace(/s$/, 'ed'), `${k}ed`, `${k}d`, `${k}s`, k.replace(/ies$/, 'ied')]
   .filter(x => x !== k && x.length > 2);
-export function titleCase(title, counts, { lower = [], proper = [] } = {}) {
+export function titleCase(title, counts, { lower = [], proper = [], stops = false } = {}) {
   const t = String(title).replace(/\s+/g, ' ').trim();
   const caps = inCapitals(t);
   const cap = w => w.charAt(0).toUpperCase() + w.slice(1).toLowerCase();
@@ -293,7 +295,7 @@ export function titleCase(title, counts, { lower = [], proper = [] } = {}) {
     // In a title in capitals a full stop between two phrases begins the second ("The value of productive goods. Value
     // and costs").
     // (after a bracket's close too: Wieser's "THE COST THEORIES (CONTINUED). LABOUR AS AN ELEMENT IN COST")
-    const k = w.toLowerCase(), first = start || (caps && /[\p{L})]\. $/u.test(t.slice(Math.max(0, at - 3), at)));
+    const k = w.toLowerCase(), first = start || ((caps || stops) && /[\p{L})]\. $/u.test(t.slice(Math.max(0, at - 3), at)));
     // An item's numeral ("—II. Factions of the circus") leaves the item's first word to begin it; in a title in
     // capitals, one that opens a phrase and has its stop ("(CONTINUED). II. DEMAND", "(CONTINUED). IV.—CHANGE").
     const numeral = (!caps || (first && t[at + w.length] === '.')) && w === w.toUpperCase() && ROMAN.test(w);

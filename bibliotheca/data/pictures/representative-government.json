@@ -1,0 +1,134 @@
+{
+ "slug": "representative-government",
+ "built": "2026-12-24",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "mill-watts",
+   "place": "front",
+   "file": "File:Stuart Mill G F Watts.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stuart_Mill_G_F_Watts.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Stuart_Mill_G_F_Watts.jpg/500px-Stuart_Mill_G_F_Watts.jpg",
+   "width": 500,
+   "height": 623,
+   "title": "John Stuart Mill",
+   "author": "George Frederic Watts",
+   "date": "1873",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "George Frederic Watts",
+     "year": 1904,
+     "source": "https://www.wikidata.org/wiki/Q183245"
+    }
+   ],
+   "bytes": 52757,
+   "read": "2026-12-16",
+   "alt": "John Stuart Mill, painted by George Frederic Watts",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     20,
+     1.14
+    ],
+    "seconds": 22
+   }
+  },
+  {
+   "id": "bentham-pickersgill",
+   "place": {
+    "chapters": [
+     2,
+     2
+    ]
+   },
+   "file": "File:Jeremy Bentham by Henry William Pickersgill detail.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg/500px-Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg",
+   "width": 500,
+   "height": 679,
+   "title": "Jeremy Bentham",
+   "author": "Henry William Pickersgill",
+   "date": null,
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Henry William Pickersgill",
+     "year": 1875,
+     "source": "https://www.wikidata.org/wiki/Q3133160"
+    }
+   ],
+   "bytes": 43227,
+   "read": "2026-12-17",
+   "alt": "Portrait of Jeremy Bentham, painted by Henry William Pickersgill",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "tocqueville-chasseriau",
+   "place": {
+    "chapters": [
+     8,
+     8
+    ]
+   },
+   "file": "File:Alexis de tocqueville.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexis_de_tocqueville.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Alexis_de_tocqueville.jpg/500px-Alexis_de_tocqueville.jpg",
+   "width": 500,
+   "height": 670,
+   "title": "Alexis de Tocqueville",
+   "author": "Théodore Chassériau",
+   "date": "1850",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Théodore Chassériau",
+     "year": 1856,
+     "source": "https://www.wikidata.org/wiki/Q342467"
+    }
+   ],
+   "bytes": 95513,
+   "read": "2026-12-24",
+   "alt": "Portrait of Alexis de Tocqueville, painted by Théodore Chassériau",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  }
+ ]
+}

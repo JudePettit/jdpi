@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20",
+ "generated": "2026-12-24",
  "categories": [
   {
    "id": "political-events",
@@ -59,6 +59,10 @@
     {
      "slug": "the-prince",
      "title": "The Prince"
+    },
+    {
+     "slug": "discourses-on-livy",
+     "title": "Discourses on the First Decade of Titus Livius"
     }
    ],
    "subjects": [

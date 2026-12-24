@@ -1,0 +1,1450 @@
+{
+ "format": "vm-daily-synopsis-day/1",
+ "day": "2026-12-24",
+ "input": "2026-12-24-7044a99e6dcb",
+ "generated": "2026-12-24T15:46:03.103Z",
+ "updated": "2026-12-24T15:46:03.103Z",
+ "window": {
+  "from": "2026-12-23T13:41:19.745Z",
+  "to": "2026-12-24T13:41:19.745Z"
+ },
+ "storeGenerated": "2026-12-24T13:41:19.745Z",
+ "authorship": "rules",
+ "model": null,
+ "label": {
+  "text": "This digest was assembled by rules, with no AI model: Vitruvian Manager’s code picked the stories and grouped the outlets’ own headlines beneath them, and no person checked it. The linked reports are the sources.",
+  "five": "The 5 Sided Analysis under each story lays out the outlets’ own headlines by side, far left to far right, by rules alone.",
+  "notProof": "A side with no headline here was not found among Vitruvian Manager’s outlets, which is not proof that the side did not report it.",
+  "meta": "Assembled by rules, with no AI model; no person checked it"
+ },
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "written": {
+  "status": "missing",
+  "note": "The written digest is not available for this day.",
+  "attempts": []
+ },
+ "lead": null,
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 11,
+   "lead": "s1-1",
+   "headlines": [
+    {
+     "id": "s1-1",
+     "side": "far_left",
+     "outlet": "Jacobin",
+     "outletId": "jacobin",
+     "caution": false,
+     "access": "free",
+     "headline": "The Paradox of Clint Eastwood",
+     "url": "https://jacobin.com/2026/12/clint-eastwood-obit",
+     "published": "2026-12-23T23:25:39.484Z"
+    },
+    {
+     "id": "s1-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump praises Clint Eastwood for ‘spewing Conservative thought’ in second tribute post to Oscar winner",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-clint-eastwood-tribute-conservative-obama-b3107745.html",
+     "published": "2026-12-23T17:00:14.000Z"
+    },
+    {
+     "id": "s1-3",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "The complicated politics of Clint Eastwood",
+     "url": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o",
+     "published": "2026-12-23T22:56:45.000Z"
+    },
+    {
+     "id": "s1-4",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump remembers Clint Eastwood: ‘The coolest of them all’",
+     "url": "https://thehill.com/blogs/in-the-know/6299167-trump-remembers-clint-eastwood/",
+     "published": "2026-12-23T14:51:30.000Z"
+    },
+    {
+     "id": "s1-5",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+     "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o",
+     "published": "2026-12-23T16:02:19.000Z"
+    },
+    {
+     "id": "s1-6",
+     "side": "right",
+     "outlet": "Reason",
+     "outletId": "reason",
+     "caution": false,
+     "access": "free",
+     "headline": "Clint Eastwood's Peaceful Vision",
+     "url": "https://reason.com/2026/12/23/clint-eastwoods-peaceful-vision/",
+     "published": "2026-12-23T19:08:49.000Z"
+    },
+    {
+     "id": "s1-7",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Tributes Pour In As Hollywood Mourns The Loss Of American Icon Clint Eastwood",
+     "url": "https://dailycaller.com/2026/12/23/tributes-pour-in-hollywood-pays-tribute-clint-eastwood-steven-spielberg-morgan-freeman",
+     "published": "2026-12-23T17:55:26.000Z"
+    },
+    {
+     "id": "s1-8",
+     "side": "right",
+     "outlet": "Reason",
+     "outletId": "reason",
+     "caution": false,
+     "access": "free",
+     "headline": "Booing Vance, RIP Clint Eastwood, Doomsday Review",
+     "url": "https://reason.com/podcast/2026/12/23/booing-vance-rip-clint-eastwood-doomsday-review/",
+     "published": "2026-12-23T22:00:39.000Z"
+    },
+    {
+     "id": "s1-9",
+     "side": "far_right",
+     "outlet": "TheBlaze",
+     "outletId": "blaze",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Clint Eastwood, the American original Hollywood couldn't tame, dies at 96",
+     "url": "https://www.theblaze.com/clint-eastwood-the-american-original-hollywood-couldn-t-tame-dies-at-96",
+     "published": "2026-12-23T16:59:32.000Z"
+    },
+    {
+     "id": "s1-10",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "Clint Eastwood Cause of Death Revealed",
+     "url": "https://www.thegatewaypundit.com/2026/12/clint-eastwood-cause-death-revealed/",
+     "published": "2026-12-23T20:00:27.000Z"
+    },
+    {
+     "id": "s1-11",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Trump mourns Clint Eastwood after death at 96: ‘He was fantastic!’",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTUtaNmhXeGVRbUg5eGdXVmFIT1p4eFB4V1FldXloVFN4TmlDR013bkJfTmlXTVBIanJZbWk2T1ZyZGJiQzk1MDZVZ2ZxYlNPWEl4Q1hzbXJldWVuYU85Z3g4X3dxblI3akZVeXF0T3dzZ0RMSFNOaFhwSlYyME5BNzZ4cGtIdDZ2aUNaRUw0eWRsY1VoQkhfQQ?oc=5",
+     "published": "2026-12-23T15:37:38.000Z"
+    },
+    {
+     "id": "s1-12",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump Celebrates Clint Eastwood for ‘Courage in Hollywood to Come Out and Spew Conservative Thought’",
+     "url": "https://www.breitbart.com/entertainment/2026/12/23/3441736/",
+     "published": "2026-12-23T15:50:00.000Z"
+    },
+    {
+     "id": "s1-13",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "The Last of Hollywood’s Real Men: Clint Eastwood Served His Country, Mocked Obama and Rejected Political Correctness",
+     "url": "https://www.thegatewaypundit.com/2026/12/last-hollywoods-real-men-clint-eastwood-served-his/",
+     "published": "2026-12-23T17:15:42.000Z"
+    },
+    {
+     "id": "s1-14",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "CLASSIC SCENE: Clint Eastwood’s ‘Dirty Harry’ Character Rejected DEI Hiring Way Back in 1976 (VIDEO)",
+     "url": "https://www.thegatewaypundit.com/2026/12/classic-scene-clint-eastwoods-dirty-harry-character-rejected/",
+     "published": "2026-12-24T03:00:54.000Z"
+    },
+    {
+     "id": "s1-15",
+     "side": "far_right",
+     "outlet": "WND",
+     "outletId": "wnd",
+     "caution": true,
+     "access": "free",
+     "headline": "'The coolest of them all!' Trump reacts to Clint Eastwood death by posting actor's legendary speech to 'Empty Chair Obama' * WorldNetDaily * by Joe Kovacs",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUlk5MDBFM1dIMkQ1T2h3d3dkeTdnMzdtMGdlVUxFLXkwR09TV2Z3V042UmN3dHM4VjkzczFxa1B5ekxrbHg2Ql9jU3VEbXNZV2tqUFVISnBySmVaSHVtQ0VQWVBrcjFTQWZjWGw3VWs2YTBUS3pfd0x3T19UTlVTVjZ1bThrdw?oc=5",
+     "published": "2026-12-23T19:21:53.000Z"
+    },
+    {
+     "id": "s1-16",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "Clint Eastwood’s Two Swan Songs: “Unforgiven,” “Gran Torino” and the Slow Demise of American Culture and Values",
+     "url": "https://www.thegatewaypundit.com/2026/12/clint-eastwoods-two-swan-songs-unforgiven-gran-torino/",
+     "published": "2026-12-23T20:20:12.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 1,
+      "headlines": [
+       "s1-1"
+      ]
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s1-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s1-3",
+       "s1-4",
+       "s1-5"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 2,
+      "headlines": [
+       "s1-6",
+       "s1-7",
+       "s1-8"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 5,
+      "headlines": [
+       "s1-9",
+       "s1-10",
+       "s1-11",
+       "s1-12",
+       "s1-13",
+       "s1-14",
+       "s1-15",
+       "s1-16"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 9,
+   "lead": "s2-8",
+   "headlines": [
+    {
+     "id": "s2-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump-Rubio threat to Somali refugees stopped by judge, for now",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/somali-refugees-lawsuit-rubio-deport-b3107819.html",
+     "published": "2026-12-23T19:39:43.000Z"
+    },
+    {
+     "id": "s2-2",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "Lawsuit Over Somali Deportation Quotes Lesson From Japanese Internment",
+     "url": "https://newrepublic.com/post/219365/lawsuit-somali-deportation-quotes-lesson-japanese-internment",
+     "published": "2026-12-23T17:46:59.000Z"
+    },
+    {
+     "id": "s2-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Judge pauses Trump administration plan to deport Somali refugees",
+     "url": "https://www.upi.com/Top_News/US/2026/12/23/judge-pauses-attempt-to-deport-Somali-refugees/5181798055747/",
+     "published": "2026-12-23T20:11:15.000Z"
+    },
+    {
+     "id": "s2-4",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Federal judge pauses Trump administration’s plan to deport Somali refugees",
+     "url": "https://thehill.com/regulation/court-battles/6299843-judge-blocks-somali-deportation-policy/",
+     "published": "2026-12-23T18:40:40.000Z"
+    },
+    {
+     "id": "s2-5",
+     "side": "right",
+     "outlet": "Reason",
+     "outletId": "reason",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump Is Trying To Deport Somali Refugees for a Problem His Administration Created",
+     "url": "https://reason.com/2026/12/23/trump-is-trying-to-deport-somali-refugees-for-a-problem-his-administration-created/",
+     "published": "2026-12-23T21:00:35.000Z"
+    },
+    {
+     "id": "s2-6",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Biden-appointed judge blocks Trump plan to deport thousands of Somali refugees over national security fears",
+     "url": "https://www.dailymail.com/news/article-16392319/Judge-blocks-Somali-refugee-deportations.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-24T13:37:53.000Z"
+    },
+    {
+     "id": "s2-7",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Homeland Security chief orders all Somali refugees to take free flight home by February 15 or face 'immediate deportation'",
+     "url": "https://www.dailymail.com/news/us-politics/article-16389813/Somali-refugees-deport-February.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-23T22:24:04.000Z"
+    },
+    {
+     "id": "s2-8",
+     "side": "far_right",
+     "outlet": "The National Pulse",
+     "outletId": "nationalpulse",
+     "caution": true,
+     "access": "free",
+     "headline": "DHS Gives Somali Refugees Two Months to Self-Deport",
+     "url": "https://thenationalpulse.com/2026/12/23/dhs-gives-somali-refugees-two-months-to-self-deport/",
+     "published": "2026-12-23T15:00:24.000Z"
+    },
+    {
+     "id": "s2-9",
+     "side": "far_right",
+     "outlet": "American Greatness",
+     "outletId": "amgreatness",
+     "caution": true,
+     "access": "free",
+     "headline": "Judge Halts Trump Administration Plan to Deport Somali Refugees",
+     "url": "https://amgreatness.com/2026/12/24/judge-halts-trump-administration-plan-to-deport-somali-refugees/",
+     "published": "2026-12-24T11:30:35.000Z"
+    },
+    {
+     "id": "s2-10",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "BREAKING: Biden Judge Blocks Trump Admin Plans to Deport Thousands of Somali Refugees – White House Responds",
+     "url": "https://www.thegatewaypundit.com/2026/12/breaking-biden-judge-blocks-trump-admin-plans-deport/",
+     "published": "2026-12-23T19:00:32.000Z"
+    },
+    {
+     "id": "s2-11",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "DISGUSTING! US Catholic Bishops’ Migration Chairman Blasts Trump Administration’s Plan to Deport Thousands of Somali Refugees as “Discriminatory and Morally Unacceptable” — Ignores Terror Threats, Vetting Failures, and Rampant Fraud",
+     "url": "https://www.thegatewaypundit.com/2026/12/us-catholic-bishops-migration-chairman-blasts-trump-administrations/",
+     "published": "2026-12-23T17:30:03.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 2,
+      "headlines": [
+       "s2-1",
+       "s2-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s2-3",
+       "s2-4"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 2,
+      "headlines": [
+       "s2-5",
+       "s2-6",
+       "s2-7"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 3,
+      "headlines": [
+       "s2-8",
+       "s2-9",
+       "s2-10",
+       "s2-11"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 8,
+   "lead": "s3-2",
+   "headlines": [
+    {
+     "id": "s3-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "SpaceX says unauthorized drone use led to Starlink slowdown in Ukraine",
+     "url": "https://www.independent.co.uk/news/world/europe/spacex-starlink-russia-ukraine-war-drones-b3107942.html",
+     "published": "2026-12-24T04:45:37.000Z"
+    },
+    {
+     "id": "s3-2",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+     "url": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
+     "published": "2026-12-24T11:08:00.000Z"
+    },
+    {
+     "id": "s3-3",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+     "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+     "published": "2026-12-23T21:55:01.000Z"
+    },
+    {
+     "id": "s3-4",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "SpaceX acknowledges it limited Starlink, drone warfare in Ukraine for first time",
+     "url": "https://thehill.com/policy/defense/6300219-spacex-admits-starlink-ukraine-restrictions/",
+     "published": "2026-12-23T20:35:48.000Z"
+    },
+    {
+     "id": "s3-5",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "SpaceX responsible for Ukraine Starlink restrictions",
+     "url": "https://thehill.com/newsletters/defense-national-security/6300629-spacex-responsible-for-ukraine-starlink-restrictions/",
+     "published": "2026-12-23T22:49:15.000Z"
+    },
+    {
+     "id": "s3-6",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "SpaceX admits to throttling Ukraine's Starlink, hampering its defenses",
+     "url": "https://www.axios.com/2026/12/24/spacex-admits-throttling-ukraine-starlink",
+     "published": "2026-12-24T00:11:14.000Z"
+    },
+    {
+     "id": "s3-7",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "SpaceX: Starlink slowed down because of use of commercial terminals",
+     "url": "https://www.upi.com/Top_News/US/2026/12/23/spacex-ukraine-internet-throttle/9171798053500/",
+     "published": "2026-12-23T19:37:58.000Z"
+    },
+    {
+     "id": "s3-8",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
+     "published": "2026-12-24T12:52:12.000Z"
+    },
+    {
+     "id": "s3-9",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "SpaceX Fires Back At MSM's \"Misinformation\" Campaign, Exposes \"Extensive\" Unauthorized Starlink Use In Ukraine's Drone War",
+     "url": "https://www.zerohedge.com/geopolitical/spacex-fires-back-msms-misinformation-campaign-exposes-extensive-unauthorized-starlink",
+     "published": "2026-12-23T17:33:13.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s3-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 6,
+      "headlines": [
+       "s3-2",
+       "s3-3",
+       "s3-4",
+       "s3-5",
+       "s3-6",
+       "s3-7",
+       "s3-8"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s3-9"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 7,
+   "lead": "s4-2",
+   "headlines": [
+    {
+     "id": "s4-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "US and China extend trade truce by six months amid fresh tensions over AI chip curbs",
+     "url": "https://www.independent.co.uk/news/world/americas/us-china-trade-truce-extension-chip-curbs-b3108001.html",
+     "published": "2026-12-24T08:17:49.000Z"
+    },
+    {
+     "id": "s4-2",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "China, United States extend trade truce by six months",
+     "url": "https://www.upi.com/Top_News/US/2026/12/23/china-agree-to-extend-trade-truce/2741798064945/",
+     "published": "2026-12-23T22:36:17.000Z"
+    },
+    {
+     "id": "s4-3",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "US and China agree to extend trade truce by six months",
+     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+     "published": "2026-12-24T04:50:47.000Z"
+    },
+    {
+     "id": "s4-4",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "US, China extend trade truce by six months amid AI chip tensions",
+     "url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-24T03:37:00.000Z"
+    },
+    {
+     "id": "s4-5",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "US and China extend trade truce by six months, freezing tariffs until July",
+     "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
+     "published": "2026-12-24T00:54:09.000Z"
+    },
+    {
+     "id": "s4-6",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+     "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+     "published": "2026-12-23T22:12:49.000Z"
+    },
+    {
+     "id": "s4-7",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "US, China Extend Trade Truce To July 10... Which Means Nothing If The Chip Bill Becomes Law",
+     "url": "https://www.zerohedge.com/markets/us-china-extend-trade-truce-july-10-which-means-nothing-if-chip-bill-becomes-law",
+     "published": "2026-12-23T21:35:17.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s4-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 5,
+      "headlines": [
+       "s4-2",
+       "s4-3",
+       "s4-4",
+       "s4-5",
+       "s4-6"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s4-7"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 5,
+   "lead": "s5-4",
+   "headlines": [
+    {
+     "id": "s5-1",
+     "side": "far_left",
+     "outlet": "Common Dreams",
+     "outletId": "commondreams",
+     "caution": false,
+     "access": "free",
+     "headline": "Public Citizen Demands SoftBank, the Largest Trump Library Donor, Denounce ‘Appalling’ Red Cross HQ Purchase and Request Return of Contribution",
+     "url": "https://www.commondreams.org/newswire/public-citizen-demands-softbank-the-largest-trump-library-donor-denounce-appalling-red-cross-hq-purchase-and-request-return-of-contribution",
+     "published": "2026-12-23T18:16:25.000Z"
+    },
+    {
+     "id": "s5-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump’s Red Cross gambit is a desperate play to salvage plans for a DC legacy",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-red-cross-dc-projects-legacy-b3107712.html",
+     "published": "2026-12-23T16:40:40.000Z"
+    },
+    {
+     "id": "s5-3",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump warned to save his records as legal groups gear up to sue over Red Cross HQ sale: ‘Transparently corrupt and nakedly unlawful’",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-red-cross-building-lawsuit-dc-b3107701.html",
+     "published": "2026-12-23T17:10:28.000Z"
+    },
+    {
+     "id": "s5-4",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump eyes Red Cross building for White House complex: What to know",
+     "url": "https://thehill.com/homenews/administration/6299079-donald-trump-american-red-cross-dc-hq-sale-explainer/",
+     "published": "2026-12-23T14:59:52.000Z"
+    },
+    {
+     "id": "s5-5",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Senate Democrats question ‘sudden, secretive & unprecedented’ Red Cross headquarters deal",
+     "url": "https://thehill.com/homenews/senate/6300975-senators-question-red-cross-headquarters-deal/",
+     "published": "2026-12-24T12:41:42.000Z"
+    },
+    {
+     "id": "s5-6",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "GOP aides predict Republicans will back Democrats in blocking Trump’s Red Cross deal",
+     "url": "https://thehill.com/homenews/senate/6300600-gop-to-block-trump-red-cross-sale/",
+     "published": "2026-12-24T11:00:00.000Z"
+    },
+    {
+     "id": "s5-7",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Legal showdown expected over Trump library foundation’s purchase of Red Cross headquarters",
+     "url": "https://www.washingtonexaminer.com/news/justice/4843465/legal-showdown-expected-trump-library-foundation-purchase-red-cross-headquarters/",
+     "published": "2026-12-23T22:29:57.000Z"
+    },
+    {
+     "id": "s5-8",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump Blinks On Red Cross HQ: \"I Don't Know That We're Going To Be Able To Do It\"",
+     "url": "https://www.zerohedge.com/political/trump-blinks-red-cross-hq-i-dont-know-were-going-be-able-do-it",
+     "published": "2026-12-23T18:15:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 1,
+      "headlines": [
+       "s5-1"
+      ]
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s5-2",
+       "s5-3"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s5-4",
+       "s5-5",
+       "s5-6"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s5-7"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s5-8"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s6",
+   "rank": 6,
+   "outlets": 5,
+   "lead": "s6-1",
+   "headlines": [
+    {
+     "id": "s6-1",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+     "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+     "published": "2026-12-23T22:19:53.000Z"
+    },
+    {
+     "id": "s6-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Watch: Trump to sign $1.4 trillion farm bill into law",
+     "url": "https://thehill.com/homenews/administration/6299872-watch-live-donald-trump-farm-bill-signing-ceremony/",
+     "published": "2026-12-23T20:30:00.000Z"
+    },
+    {
+     "id": "s6-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump signs farm bill into law",
+     "url": "https://www.upi.com/Top_News/US/2026/12/23/Trump-signs-farm-bill-into-law/3661798061690/",
+     "published": "2026-12-23T21:40:11.000Z"
+    },
+    {
+     "id": "s6-4",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump signs farm bill, food stamp fraud executive order",
+     "url": "https://thehill.com/homenews/administration/6300512-trump-farm-bill-executive-order-fraud/",
+     "published": "2026-12-23T22:17:29.000Z"
+    },
+    {
+     "id": "s6-5",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Trump signs farm bill, delaying SNAP cuts for two years",
+     "url": "https://www.washingtonexaminer.com/news/white-house/4843438/trump-signs-farm-bill-delaying-snap-cuts/",
+     "published": "2026-12-23T22:38:35.000Z"
+    },
+    {
+     "id": "s6-6",
+     "side": "far_right",
+     "outlet": "WND",
+     "outletId": "wnd",
+     "caution": true,
+     "access": "free",
+     "headline": "WATCH: Trump signs $1.4 trillion Farm Bill and 'very powerful' executive order to stop food-stamp fraud",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE96d2kwdXhRRklVSnJqamg5YXZxeUtpWmZ1VVQySUIyX1RRSUJFdTVFd3FQNnB3WVVRZFFiNUw4VjBkWUp0Mm5WT2JBVjZ0eW4ydS1Jdm1LaDlmU1hyN2Y2dktNT1JKYy1pZzZ6OWNMZ2NBMl9zbkxIQw?oc=5",
+     "published": "2026-12-23T22:03:45.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 3,
+      "headlines": [
+       "s6-1",
+       "s6-2",
+       "s6-3",
+       "s6-4"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s6-5"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s6-6"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s7",
+   "rank": 7,
+   "outlets": 5,
+   "lead": "s7-1",
+   "headlines": [
+    {
+     "id": "s7-1",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Rand Paul highlights $2 trillion in government waste in annual ‘Festivus’ report",
+     "url": "https://thehill.com/homenews/senate/6299414-rand-rand-paul-festivus-report/",
+     "published": "2026-12-23T15:48:39.000Z"
+    },
+    {
+     "id": "s7-2",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Sen. Rand Paul cites $2 trillion in government waste in 2026",
+     "url": "https://www.upi.com/Top_News/US/2026/12/23/sen-rand-paul-festivus-report-government-waste/9391798054824/",
+     "published": "2026-12-23T19:45:58.000Z"
+    },
+    {
+     "id": "s7-3",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "$2M for prison yoga, gastric bypass pill for beagles: Rand Paul highlights government waste in Festivus report",
+     "url": "https://www.foxnews.com/politics/2m-prison-yoga-gastric-bypass-pill-beagles-rand-paul-highlights-government-waste-festivus-report",
+     "published": "2026-12-23T17:30:40.000Z"
+    },
+    {
+     "id": "s7-4",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "'Wine moms, video games and fraud' among grievances in Rand Paul’s ‘Festivus’ report: highlighting $2T in govt. waste",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdE5vdXRxM2thd05kb0hXbkVRMVdidEZSOHBHWUg2WkxEVXlrWHR4dFJBcWtrVWV1eGY4dzN0aVFsU2JXRlNxc3JNZm9QejdKXzN3ZkJEUmdXc01wTVpzMW5UTVlBOHBKRWVPZzdIT0tRYUJXZlFTUU5wNEgta0Z3T1FZaDVaX19uNExsZUVHQUVSWVlxM2lXejFLOXlGbmIyYmxKT3VicERNaXp4RU5lVG42OXdSSlBZbVVlaERKUlV4Ukd1VnJDb3doajlXODRzeVFmWGZ3?oc=5",
+     "published": "2026-12-23T22:18:16.000Z"
+    },
+    {
+     "id": "s7-5",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Rand Paul's Annual Festivus Report: Tax Dollars Wasted Studying 'Wine Moms,' Renovating a Hindu Temple in Nepal",
+     "url": "https://www.breitbart.com/politics/2026/12/23/rand-pauls-annual-festivus-report-tax-dollars-wasted-studying-wine-moms-renovating-hindu-temple-nepal/",
+     "published": "2026-12-23T19:25:42.000Z"
+    },
+    {
+     "id": "s7-6",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "10 Top Wacky Expenditures in Rand Paul's Annual Festivus Report",
+     "url": "https://www.breitbart.com/politics/2026/12/23/10-top-wacky-expenditures-in-rand-pauls-annual-festivus-report/",
+     "published": "2026-12-23T20:58:46.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s7-1",
+       "s7-2"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s7-3"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 2,
+      "headlines": [
+       "s7-4",
+       "s7-5",
+       "s7-6"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s8",
+   "rank": 8,
+   "outlets": 4,
+   "lead": "s8-3",
+   "headlines": [
+    {
+     "id": "s8-1",
+     "side": "far_left",
+     "outlet": "World Socialist Web Site",
+     "outletId": "wsws",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump and Eisenkot meet to discuss war in the Middle East",
+     "url": "https://www.wsws.org/en/articles/2026/12/23/rhqh-d23.html",
+     "published": "2026-12-23T18:03:54.000Z"
+    },
+    {
+     "id": "s8-2",
+     "side": "left",
+     "outlet": "HuffPost",
+     "outletId": "huffpost",
+     "caution": false,
+     "access": "free",
+     "headline": "Oil Prices Settle 3% Lower After Trump Rules Out Immediate Military Action Against Iran",
+     "url": "https://www.huffpost.com/entry/oil-prices-drop-about-3-after-trump-rules-out-immediate-military-action-against-iran_n_6b2c071ce4b0a3316b85a085",
+     "published": "2026-12-23T17:49:40.000Z"
+    },
+    {
+     "id": "s8-3",
+     "side": "right",
+     "outlet": "The American Conservative",
+     "outletId": "amconmag",
+     "caution": false,
+     "access": "free",
+     "headline": "Iran War Day 299: Trump Says No ‘Immediate Plan’ for New Iran Strikes",
+     "url": "https://www.theamericanconservative.com/iran-war-day-299-trump-says-no-immediate-plan-for-new-iran-strikes/",
+     "published": "2026-12-23T20:30:00.000Z"
+    },
+    {
+     "id": "s8-4",
+     "side": "far_right",
+     "outlet": "The National Pulse",
+     "outletId": "nationalpulse",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump Rules Out ‘Immediate’ Iran War Escalation After Meeting Israel’s New PM",
+     "url": "https://thenationalpulse.com/2026/12/23/trump-rules-out-immediate-iran-war-escalation-after-meeting-israels-new-pm/",
+     "published": "2026-12-23T19:11:05.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 1,
+      "headlines": [
+       "s8-1"
+      ]
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s8-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s8-3"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s8-4"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s9",
+   "rank": 9,
+   "outlets": 4,
+   "lead": "s9-2",
+   "headlines": [
+    {
+     "id": "s9-1",
+     "side": "far_left",
+     "outlet": "Morning Star",
+     "outletId": "morningstar",
+     "caution": false,
+     "access": "metered",
+     "headline": "Landslide in Peru kills at least 23 as El Niño brings heavy rains",
+     "url": "https://morningstaronline.co.uk/article/landslide-peru-kills-least-23-el-nino-brings-heavy-rains",
+     "published": "2026-12-23T15:09:32.000Z"
+    },
+    {
+     "id": "s9-2",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Peru: Rescuers search for 60 missing after landslide kills 61",
+     "url": "https://www.euronews.com/video/2026/12/24/peru-rescuers-search-for-60-missing-after-landslide-kills-61",
+     "published": "2026-12-24T10:13:54.000Z"
+    },
+    {
+     "id": "s9-3",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Peru landslide death toll jumps as rescue efforts continue",
+     "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo",
+     "published": "2026-12-24T13:07:54.000Z"
+    },
+    {
+     "id": "s9-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Dozens killed by El Niño-fueled heavy rain in Peru",
+     "url": "https://www.france24.com/en/americas/20261224-dozens-killed-by-el-ni%C3%B1o-fueled-heavy-rain-in-peru",
+     "published": "2026-12-24T03:31:05.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 1,
+      "headlines": [
+       "s9-1"
+      ]
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 3,
+      "headlines": [
+       "s9-2",
+       "s9-3",
+       "s9-4"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s10",
+   "rank": 10,
+   "outlets": 3,
+   "lead": "s10-3",
+   "headlines": [
+    {
+     "id": "s10-1",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "Pete Hegseth Erupts as Tucker Carlson Tears Into Him and His Wife",
+     "url": "https://newrepublic.com/post/219351/pete-hegseth-erupts-tucker-carlson-attack-wife-iran-war",
+     "published": "2026-12-23T14:06:33.000Z"
+    },
+    {
+     "id": "s10-2",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Tucker Carlson Says Pete Hegseth Wants To Strike Iran’s Civilian Energy Sites",
+     "url": "https://dailycaller.com/2026/12/23/tucker-carlson-pete-hegseth-strike-iran-energy-sites",
+     "published": "2026-12-23T19:59:43.000Z"
+    },
+    {
+     "id": "s10-3",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "Pete Hegseth GOES OFF on Tucker Carlson after Former Fox News Host Pushes a “Shameless Smear” Against the War Secretary and His Wife",
+     "url": "https://www.thegatewaypundit.com/2026/12/pete-hegseth-goes-tucker-carlson-after-disgraced-former/",
+     "published": "2026-12-23T18:20:31.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s10-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s10-2"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s10-3"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  }
+ ]
+}

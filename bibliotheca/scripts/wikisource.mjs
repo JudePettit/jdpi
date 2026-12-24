@@ -60,6 +60,26 @@
 // The Constitution of the Empire of Japan (step 8, the D3 order's third batch, 23 December 2026), the official translation
 // printed at Yokohama in 1889: {{anchor+|target|text}}, an article's heading that is also a link's target, is its text, and
 // {{Tooltip|text|tip}}, a date of the Meiji era with the transcriber's Western date as its tip, is the text the page prints.
+// The Declaration of Independence (step 8, the D3 order's first item, 20 December 2026), typed from the one image of the
+// engrossed copy ("United States Declaration of Independence.jpg", page 1): {{ls}}, the long s, is the s it is; {{gap}}
+// and {{nbsp}} a space; {{multicol}}, {{multicol-break}} and {{multicol-end}}, the columns its signatures stand in, break
+// paragraphs; {{xx-larger|…}}, {{bl|…}} and {{sup|…}} are their text; a link whose text holds a template ("W{{sup|m}}
+// Hooper") is read once the template is; and with wikisource.drawn true, the lines of underscores the clerk drew to fill
+// out a line are a paragraph's end after a full stop and a dash elsewhere (the entry's decision, its licence line).
+// The Constitution with the Bill of Rights (the same day), typed from the parchments' images in HTML tables and divisions:
+// with wikisource.html true, comments and anything styled display:none go, <dl>, <dt>, <dd>, <div> and <h1>-<h6> break
+// paragraphs and <span> and <sup> are dropped for their text; with wikisource.cells true, every table cell is a paragraph
+// (its attributes, before the last "|", go), and a cell of lines broken by <br> (a State's signatures) is a block of
+// lines; {{long s}} is s as {{ls}} is, {{brace2}} goes, and {{xxx-larger|…}} and {{small-caps|…}} are their text.
+// The Proclamation of the Irish Republic (the same day): {{nowrap|…}} is its text, {{em}}, an em space set before a
+// signer's name, a space, and {{clear}} breaks paragraphs. The Anglo-Irish Treaty (the same day, by webtext.mjs): {{left|…}}
+// is its text. The Treaty of Paris of 1783 (the same day): {{largeinitial|…}}, a large first letter, is its letter; {{inserted|…}}, a word the clerk wrote above
+// the line, is its word, and {{strikethrough|…}}, a word he struck out ("from henceforth immediately cease"), goes: it is not the treaty's.
+// The Declaration of Sentiments (the same day), from the History of Woman Suffrage: {{fs85|…}} is its text, and {{fs85/s}},
+// {{fs85/e}} (small type opened and closed) and {{anchor|…}} go.
+// The Treaty of Waitangi (the same day), its Waikato-Manukau sheet: {{strike|…}}, a chief's mark struck out of the sheet, goes as
+// the Treaty of Paris's struck words go; its page is the one image's own (wikisource.image, below).
+// The Treaty of Nanking (the same day): {{outdent|…}}, {{ditto|…}} and {{0|…}}, read where the template is.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
 const UA = { 'User-Agent': 'PRP-Bibliotheca/1.0 (https://jdpi.pages.dev; bibliotheca/scripts/wikisource.mjs)' };
@@ -107,7 +127,7 @@ function sectionOf(text, name) {
 
 /** A template's text: what it shows, its size, place and case aside. ({{xl}}, {{smallcaps}}, {{pbr}} and {{quote/s}},
  * {{quote/e}} since 23 December 2026, for the Supreme Court's opinions of Brown v. Board of Education.) */
-const LAST = new Set(['c', 'center', 'larger', 'x-larger', 'smaller', 'sc', 'sm', 'uc', 'fine block', 'smaller block', 'dent', 'hi', 'left margin', 'hanging indent', 'ditto bar', 'cursive', 'x-larger block', 'larger block', 'xx-larger', 'bl', 'sup', 'xxx-larger', 'small-caps', 'nowrap', 'left', 'largeinitial', 'inserted', 'fs85', 'xl', 'smallcaps']);
+const LAST = new Set(['c', 'center', 'larger', 'x-larger', 'smaller', 'sc', 'sm', 'uc', 'fine block', 'smaller block', 'dent', 'hi', 'left margin', 'hanging indent', 'ditto bar', 'cursive', 'x-larger block', 'larger block', 'xx-larger', 'bl', 'sup', 'xxx-larger', 'small-caps', 'nowrap', 'left', 'largeinitial', 'inserted', 'fs85', 'xl', 'smallcaps', 'xx-larger', 'bl', 'sup', 'xxx-larger', 'small-caps', 'nowrap', 'left', 'largeinitial', 'inserted', 'fs85']);
 const BREAK = new Set(['nop', 'pbr', 'quote/s', 'quote/e', 'dhr', 'separator', 'rule', 'plainlist/s', 'plainlist/e', 'div col', 'div col end', 'center block/e', 'block center/s', 'block center/e', 'smaller block/s', 'smaller block/e', 'multicol', 'multicol-break', 'multicol-end', 'clear']);
 const GONE = new Set(['ts', 'nopt', 'brace table parameters', 'brace2']); // the dress of a table (brace2: a brace drawn round a cell's lines)
 const HALVES = { '1/2': '½' };
@@ -128,6 +148,16 @@ function template(inner, { headings = null } = {}) {
   if (key === 'outdent') return args[0] ?? '';
   if (key === 'anchor+') return args[1] ?? ''; // (the Constitution of Japan: an article's heading, its first argument the target)
   if (key === 'tooltip') return args[0] ?? ''; // (the printed words; the tip is the transcriber's)
+  if (key === 'ditto') return '';
+  if (key === '0' || key === 'nbsp' || key === 'em') return ' ';
+  if (key === 'ls' || key === 'long s') return 's'; // the long s (ſ) of the Declaration's engrossed copy, set as the s it is (typography) // (em: an em space set before a name to indent it)
+  if (key === 'anchor' || key === 'fs85/s' || key === 'fs85/e') return ''; // a link's target, and the History of Woman Suffrage's small type opened and closed
+  // a word the clerk struck out of the Treaty of Paris, and a chief's mark struck out of the Treaty of Waitangi: not the treaty's
+  if (key === 'strikethrough' || key === 'strike') return '';
+  // the Treaty of Nanking: {{outdent|text|1.7}} is its text, the number its indent; {{ditto|Four|}} the space the page
+  // leaves under a word above, as ditto marks would; {{0|00}} a blank of the width of its argument, the rate of the transit
+  // duties that Article 10 leaves unwritten, which stays a space
+  if (key === 'outdent') return args[0] ?? '';
   if (key === 'ditto') return '';
   if (key === '0') return ' ';
   if (key === 'ls' || key === 'long s') return 's'; // the long s (ſ) of the Declaration's engrossed copy, set as the s it is (typography)
@@ -166,6 +196,16 @@ export function plain(wikitext, opts = {}) {
   // (an empty <nowiki />, which only keeps the wiki from reading the line after it as markup, goes: the Treaty of
   // Tordesillas's page 105 opens with one)
   wikitext = wikitext.replace(/<nowiki\s*\/>/g, '');
+  // (a picture with a caption, [[File:…|256px|center|caption]], goes whole: the caption is the page's description of the
+  // picture, not the text; the Treaty of Nanking's Chinese signatures. A picture with a size alone keeps the old reading)
+  wikitext = wikitext.replace(/\[\[(?:File|Image):[^\]|]*(?:\|[^\]|]*){2,}\]\]/g, '');
+  // (wikisource.html: a page typed in HTML, the Constitution's engrossed copy: its comments and what it hides go, its
+  // blocks (a heading, a term and its definition, a division) are paragraphs, and its spans and superscripts their text)
+  if (opts.html) wikitext = wikitext.replace(/<!--[\s\S]*?-->/g, '').replace(/<(\w+)\b[^>]*display:\s*none[^>]*>[\s\S]*?<\/\1>/g, '')
+    .replace(/<\/?(?:dl|dt|dd|div|h[1-6])\b[^>]*>/g, '\n\n').replace(/<\/?(?:span|sup)\b[^>]*>/g, '');
+  // (an HTML comment, the History of Woman Suffrage's marks of where its small type opens and closes, goes: no page
+  // read before 20 December 2026 has one outside the html pages, which the check below would have refused)
+  wikitext = wikitext.replace(/<!--[\s\S]*?-->/g, '');
   // (a picture with a caption, [[File:…|256px|center|caption]], goes whole: the caption is the page's description of the
   // picture, not the text; the Treaty of Nanking's Chinese signatures. A picture with a size alone keeps the old reading)
   wikitext = wikitext.replace(/\[\[(?:File|Image):[^\]|]*(?:\|[^\]|]*){2,}\]\]/g, '');

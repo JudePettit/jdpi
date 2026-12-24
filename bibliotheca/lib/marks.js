@@ -240,9 +240,10 @@ export const listAnd = xs => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).j
     Wikisource and its contributors, index page (revision R), contents page (revision C) and {each juan page with its
     revision}, under CC BY-SA 4.0 ({licenceUrl}). Changes: {changes}". indexUrl may be null (a book whose edition is one
     juan page), and contentsUrl (the Xunzi's edition.contents, with its revision); a page is { label, url, revision }
-    (label: the juan as the edition names it). */
-export function textCcBySa({ indexUrl = null, indexRevision = null, contentsUrl = null, contentsRevision = null, pages = [], licenceUrl, changes = [] } = {}) {
-  const out = [{ text: 'The Chinese text: Chinese Wikisource and its contributors, ' }];
+    (label: the juan as the edition names it). source: the Wikisource it is from ("German Wikisource" for Weber's two
+    lectures, BI-36: "The German text: German Wikisource and its contributors, …"). */
+export function textCcBySa({ indexUrl = null, indexRevision = null, contentsUrl = null, contentsRevision = null, pages = [], licenceUrl, changes = [], source = 'Chinese Wikisource' } = {}) {
+  const out = [{ text: `The ${source.replace(/ Wikisource$/, '')} text: ${source} and its contributors, ` }];
   const items = [];
   if (indexUrl) items.push([{ text: 'index page', href: indexUrl }, { text: indexRevision != null ? ` (revision ${indexRevision})` : '' }]);
   if (contentsUrl) items.push([{ text: 'contents page', href: contentsUrl }, { text: contentsRevision != null ? ` (revision ${contentsRevision})` : '' }]);
@@ -263,7 +264,8 @@ export function licensedCredit(rights = {}) {
   const a = rights.attribution || {}, l = rights.licence || {};
   return [
     { text: `${listAnd(a.authors || [])}, “${a.title}”, ${a.citation}, ` }, { text: a.doi, href: a.doi },
-    { text: `. ${a.copyright}. Licensed under ` }, { text: l.name, href: l.url }, { text: ` (${l.url}). Changes: ${a.changes}` },
+    // (a paper whose publisher prints no copyright line has copyright null, and none is shown: BI-36)
+    { text: `.${a.copyright == null ? '' : ` ${a.copyright}.`} Licensed under ` }, { text: l.name, href: l.url }, { text: ` (${l.url}). Changes: ${a.changes}` },
   ];
 }
 /** The front's chip for such a work: the licence's name ("CC BY 4.0"). */
@@ -315,6 +317,12 @@ export function bracketSentence(b) {
 const NUMBERING = {
   'work-chapter+vm': () => "Chapter numbers are the work's own; passage numbers, marked VM, are Vitruvian Manager's.",
   editor: n => `Numbers are ${n.editor}'s: his sections in the preamble (${n.sections}) and his chapter and line in chapters ${n.chapters}.`,
+  // a work with no chapters of its own (Weber's lectures: BI-36, 23 December 2026)
+  'print-page+vm': n => `The ${n.work} has no chapters of its own: its parts and passage numbers, marked VM, are Vitruvian Manager's, and p. gives the page of the ${n.print} print.`,
+  // a work of headed sections, not numbered in the copy (the Zhenla fengtu ji: BI-36, 23 December 2026)
+  'sections+vm': n => `The section headings are the copy's own, but not their numbers: the section numbers (§, the preface 0), the ${n.parts} parts and the passage numbers, marked VM, are Vitruvian Manager's.`,
+  // a paper with sections of its own (the Sousa Santos paper: BI-36, 23 December 2026)
+  'paper-sections+vm': n => `The parts follow the paper's own sections and subsections, under its headings, except ${n.vmHeadings}, whose headings are Vitruvian Manager's; the passage numbers, marked VM, are Vitruvian Manager's, p. gives the page of the ${n.print} print, and each of the author's notes keeps his number.`,
   foliation: () => "Leaf numbers [f. 26r] follow the manuscript's pencil foliation, counted on from the nearest numbered leaf where none is visible; [image 118] is the scan's image number.",
 };
 const LICENCES = { 'cc-by-sa-wikisource': 'The Chinese text is from Chinese Wikisource under CC BY-SA 4.0; credits, revisions and changes are given below the text.' };
@@ -322,7 +330,10 @@ const LICENCES = { 'cc-by-sa-wikisource': 'The Chinese text is from Chinese Wiki
     owner's decision of 5 December 2026): the design's sentence (VM-MARKS-DESIGN-4DEC.md, C2), after the licences. A book
     whose rights.english is null says nothing of the English's rights. */
 export const ENGLISH_CC_BY_SA = 'The English is offered under CC BY-SA 4.0.';
-export const ENGLISH_LICENCES = { 'CC BY-SA 4.0': ENGLISH_CC_BY_SA };
+/** The English of a paper used under CC BY (the Sousa Santos paper: BI-36, 23 December 2026): it follows the credit
+    the licence asks for, which is the label's licence sentence, just before it. */
+export const ENGLISH_CC_BY = 'This English is offered under CC BY 4.0, with the credit above.';
+export const ENGLISH_LICENCES = { 'CC BY-SA 4.0': ENGLISH_CC_BY_SA, 'CC BY 4.0': ENGLISH_CC_BY };
 
 /** The label of a book Claude translated, from its fields: { first, selection, original, extra, notChecked,
     afterCheck, key, numbering, licences, open, rest, text }. open is what the box shows at first view, rest what its
@@ -337,6 +348,10 @@ export function aiLabel(book) {
   const selection = book.selection?.text ? `It is a selection: ${book.selection.text}.` : '';
   const o = F.original || {}, checked = o.checked ?? book.original?.checked;
   const original = o.kind === 'wikisource-typing' ? `The ${o.lang} is Wikisource's typing, marked there as not yet proofread; ${checked}.`
+    // (German Wikisource's pages of Weber's two lectures, at its level 4: BI-36, 23 December 2026)
+    : o.kind === 'wikisource-proofread' ? `The ${o.lang} is Wikisource's typing, marked there as finished (level 4, proofread twice); ${checked}.`
+    // (a publisher's own web text, as OpenEdition gives the Sousa Santos paper: BI-36, 23 December 2026)
+    : o.kind === 'publisher-text' ? `The ${o.lang} is the publisher's own web text, not a typing of a scan; ${checked}.`
     : o.kind === 'ai-transcription' ? `The ${o.lang} were typed by the same AI model from pictures of the ${o.printYear} print, keeping ${o.editor}'s own signs; ${checked}.`
       : o.kind === 'ai-reading' ? `The ${o.lang} text shown is Claude's reading of those pictures, checked by other AI readers and by no person; its signs are Vitruvian Manager's, as in the key.`
         : (() => { throw new Error(`${book.slug}: no original sentence for "${o.kind}"`); })();
@@ -534,6 +549,12 @@ export function maskForTags(text, { scope = 'manuscript' } = {}) {
   for (const x of [...signs, ...scriptRuns(t, signs)]) for (let i = x.s; i < x.e; i++) a[i] = ' ';
   return a.join('');
 }
+/** An entry of a paper's reference list (cNN-rNNN, set as a note: the Sousa Santos paper, BI-36): its names are
+    titles, publishers and places of publication, so it is not tagged. */
+export const isReferenceEntry = p => p?.kind === 'note' && /^c\d{2}-r\d{3}$/.test(p?.id || '');
+/** The tagger's mask for a book Claude translated: maskForTags in the book's scope, and a reference entry wholly
+    masked (the same length, all spaces). */
+export const tagMask = scope => (text, p) => (isReferenceEntry(p) ? ' '.repeat(String(text ?? '').length) : maskForTags(text, { scope }));
 
 /** What the narrator says for a translated book's English: { text, map }, map[i] the offset in the text of spoken
     character i (a substituted word maps to its sign's first offset). Dropped: signs with nothing to say, the

@@ -1,0 +1,760 @@
+{
+ "slug": "weber-wissenschaft-als-beruf",
+ "chapter": 4,
+ "lang": "de",
+ "dir": "ltr",
+ "marks": "none",
+ "originals": {
+  "c04-p01": "Doch genug von diesen sehr ins Weite führenden Fragen. Denn der Irrtum, den ein Teil unserer Jugend begeht, wenn er auf all das antworten würde: „Ja, aber wir kommen nun einmal in die Vorlesung, um etwas anderes zu erleben als nur Analysen und Tatsachenfeststellungen“, – der Irrtum ist der, daß sie in dem Professor etwas anderes suchen, als ihnen dort gegenübersteht, – einen *Führer* und nicht: einen *Lehrer*. Aber nur als *Lehrer* sind wir auf das Katheder gestellt. Das ist zweierlei, und daß es das ist, davon kann man sich leicht überzeugen.",
+  "c04-p02": "Erlauben Sie, daß ich Sie noch einmal nach Amerika führe, weil man dort solche Dinge oft in ihrer massivsten Ursprünglichkeit sehen kann. Der amerikanische Knabe lernt unsagbar viel weniger als der unsrige. Er ist trotz unglaublich vielen Examinierens doch dem *Sinn* seines Schullebens nach noch nicht jener absolute Examensmensch geworden, wie es der deutsche ist. Denn die Bureaukratie, die das Examensdiplom als Eintrittsbillet ins Reich der Amtspfründen voraussetzt, ist dort erst in den Anfängen.",
+  "c04-p03": "Der junge Amerikaner hat vor nichts und niemand, vor keiner Tradition und keinem Amt Respekt, es sei denn vor der persönlich eigenen Leistung des Betreffenden: *das* nennt der Amerikaner „Demokratie“. Wie verzerrt auch immer die Realität diesem Sinngehalt gegenüber sich verhalten möge, der Sinngehalt ist dieser, und darauf kommt es hier an. Der Lehrer, der ihm gegenübersteht, von dem hat er die Vorstellung: er verkauft mir seine Kenntnisse und Methoden für meines Vaters Geld, ganz ebenso wie die Gemüsefrau meiner Mutter den Kohl. Damit fertig.",
+  "c04-p04": "Allerdings: wenn der Lehrer etwa ein football-Meister ist, dann ist er auf diesem Gebiet sein Führer. Ist er das (oder etwas Ähnliches auf anderem Sportgebiet) aber nicht, so ist er eben nur Lehrer und weiter nichts, und keinem amerikanischen jungen Manne wird es einfallen, sich von ihm „Weltanschauungen“ oder maßgebliche Regeln für seine Lebensführung verkaufen zu lassen. Nun, in dieser Formulierung werden wir das ablehnen. Aber es fragt sich, ob hier in dieser von mir absichtlich noch etwas ins Extreme gesteigerten Empfindungsweise nicht doch ein Korn Wahrheit steckt.",
+  "c04-p05": "Kommilitonen und Kommilitoninnen! Sie kommen mit diesen Ansprüchen an unsere Führerqualitäten in die Vorlesungen zu uns und sagen sich vorher nicht: daß von hundert Professoren mindestens neunundneunzig nicht nur keine football-Meister des Lebens, sondern überhaupt nicht „Führer“ in Angelegenheiten der Lebensführung zu sein in Anspruch nehmen und nehmen dürfen. Bedenken Sie: es hängt der Wert des Menschen ja nicht davon ab, ob er Führerqualitäten besitzt.",
+  "c04-p06": "Und jedenfalls sind es nicht die Qualitäten, die jemanden zu einem ausgezeichneten Gelehrten und akademischen Lehrer machen, die ihn zum Führer auf dem Gebiet der praktischen Lebensorientierung oder, spezieller, der Politik machen. Es ist der reine Zufall, wenn jemand auch diese Qualität besitzt, und sehr bedenklich ist es, wenn jeder, der auf dem Katheder steht, sich vor die Zumutung gestellt fühlt, sie in Anspruch zu nehmen. Noch bedenklicher, wenn es jedem akademischen Lehrer überlassen bleibt, sich im Hörsaal als Führer aufzuspielen.",
+  "c04-p07": "Denn die, welche sich am meisten dafür halten, sind es oft am wenigsten, und vor allem: ob sie es sind oder nicht, dafür bietet die Situation auf dem Katheder schlechterdings keine Möglichkeit der *Bewährung*. Der Professor, der sich zum Berater der Jugend berufen fühlt und ihr Vertrauen genießt, möge im persönlichen Verkehr von Mensch zu Mensch mit ihr seinen Mann stehen. Und fühlt er sich zum Eingreifen in die Kämpfe der Weltanschauungen und Parteimeinungen berufen, so möge er das draußen auf dem Markt des Lebens tun: in der Presse, in Versammlungen, in Vereinen, wo immer er will.",
+  "c04-p08": "Aber es ist doch etwas allzu bequem, seinen Bekennermut da zu zeigen, wo die Anwesenden und vielleicht Andersdenkenden zum Schweigen verurteilt sind.",
+  "c04-p09": "Sie werden schließlich die Frage stellen: wenn dem so ist, was leistet denn nun eigentlich die Wissenschaft Positives für das praktische und persönliche „Leben“? Und damit sind wir wieder bei dem Problem ihres „Berufs“. Zunächst natürlich: Kenntnisse über die Technik, wie man das Leben, die äußeren Dinge sowohl wie das Handeln der Menschen, durch Berechnung beherrscht: – nun, das ist aber doch nur die Gemüsefrau des amerikanischen Knaben, werden Sie sagen. Ganz meine Meinung.",
+  "c04-p10": "Zweitens, was diese Gemüsefrau schon immerhin nicht tut: Methoden des Denkens, das Handwerkszeug und die Schulung dazu. Sie werden vielleicht sagen: nun, das ist nicht Gemüse, aber es ist auch nicht mehr als das Mittel, sich Gemüse zu verschaffen. Gut, lassen wir das heute dahingestellt. Aber damit ist die Leistung der Wissenschaft glücklicherweise auch noch nicht zu Ende, sondern wir sind in der Lage, Ihnen zu einem Dritten zu verhelfen: zur *Klarheit*.",
+  "c04-p11": "Vorausgesetzt natürlich, daß wir sie selbst besitzen. Soweit dies der Fall ist, können wir Ihnen deutlich machen: man kann zu dem Wertproblem, um das es sich jeweils handelt – ich bitte Sie, der Einfachheit halber an soziale Erscheinungen als Beispiel zu denken – praktisch die und die verschiedene Stellung einnehmen. Wenn man die und die Stellung einnimmt, so muß man nach den Erfahrungen der Wissenschaft die und die *Mittel* anwenden, um sie praktisch zur Durchführung zu bringen. Diese Mittel sind nun vielleicht schon an sich solche, die Sie ablehnen zu müssen glauben.",
+  "c04-p12": "Dann muß man zwischen dem Zweck und den unvermeidlichen Mitteln eben wählen. „Heiligt“ der Zweck diese Mittel oder nicht? Der Lehrer kann die Notwendigkeit dieser Wahl vor Sie hinstellen, mehr kann er, solange er Lehrer bleiben und nicht Demagoge werden will, nicht. Er kann Ihnen ferner natürlich sagen: wenn Sie den und den Zweck wollen, dann müssen Sie die und die Nebenerfolge, die dann erfahrungsgemäß eintreten, mit in Kauf nehmen: wieder die gleiche Lage.",
+  "c04-p13": "Indessen das sind alles noch Probleme, wie sie für jeden Techniker auch entstehen können, der ja auch in zahlreichen Fällen nach dem Prinzip des kleineren Übels oder des relativ Besten sich entscheiden muß. Nur daß für ihn eins, die Hauptsache, gegeben zu sein pflegt: der *Zweck*. Aber eben dies ist nun für uns, sobald es sich um wirklich „letzte“ Probleme handelt, *nicht* der Fall.",
+  "c04-p14": "Und damit erst gelangen wir zu der letzten Leistung, welche die Wissenschaft als solche im Dienste der Klarheit vollbringen kann, und zugleich zu ihren Grenzen: wir können – und sollen – Ihnen auch sagen: die und die praktische Stellungnahme läßt sich mit innerer Konsequenz und also: Ehrlichkeit ihrem *Sinn* nach ableiten aus der und der letzten weltanschauungsmäßigen Grundposition – es kann sein, aus nur einer, oder es können vielleicht verschiedene sein –, aber aus den und den anderen nicht.",
+  "c04-p15": "Ihr dient, bildlich geredet, diesem Gott *und kränkt jenen anderen*, wenn Ihr Euch für diese Stellungnahme entschließt. Denn Ihr kommt notwendig zu diesen und diesen letzten inneren sinnhaften *Konsequenzen*, wenn Ihr Euch treu bleibt. Das läßt sich, im Prinzip wenigstens, leisten. Die Fachdisziplin der Philosophie und die dem Wesen nach philosophischen prinzipiellen Erörterungen der Einzeldisziplinen versuchen das zu leisten.",
+  "c04-p16": "Wir können so, wenn wir unsere Sache verstehen (was hier einmal vorausgesetzt werden muß), den einzelnen nötigen, oder wenigstens ihm dabei helfen, sich selbst *Rechenschaft zu geben über den letzten Sinn seines eigenen Tuns*. Es scheint mir das nicht so sehr wenig zu sein, auch für das rein persönliche Leben.",
+  "c04-p17": "Ich bin auch hier versucht, wenn einem Lehrer das gelingt, zu sagen: er stehe im Dienst „sittlicher“ Mächte: der Pflicht, Klarheit und Verantwortungsgefühl zu schaffen, und ich glaube, er wird dieser Leistung um so eher fähig sein, je gewissenhafter er es vermeidet, seinerseits dem Zuhörer eine Stellungnahme aufoktroyieren oder ansuggerieren zu wollen.",
+  "c04-p18": "Überall freilich geht diese Annahme, die ich Ihnen hier vortrage, aus von dem einen Grundsachverhalt: daß das Leben, so lange es in sich selbst beruht und aus sich selbst verstanden wird, nur den ewigen Kampf jener Götter miteinander kennt, – unbildlich gesprochen: die Unvereinbarkeit und also die Unaustragbarkeit des Kampfes der letzten überhaupt *möglichen* Standpunkte zum Leben, die Notwendigkeit also: zwischen ihnen sich zu *entscheiden*.",
+  "c04-p19": "Ob unter solchen Verhältnissen die Wissenschaft wert ist, für jemand ein „Beruf“ zu werden, und ob sie selbst einen objektiv wertvollen „Beruf“ hat – das ist wieder ein Werturteil, über welches im Hörsaal nichts auszusagen ist. Denn für die Lehre dort ist die Bejahung *Voraussetzung*. Ich persönlich bejahe schon durch meine eigene Arbeit die Frage. Und zwar auch und gerade für den Standpunkt, der den Intellektualismus, wie es heute die Jugend tut oder – und meist – zu tun nur sich einbildet, als den schlimmsten Teufel haßt.",
+  "c04-p20": "Denn dann gilt für sie das Wort: „Bedenkt, der Teufel, der ist alt, so werdet alt ihn zu verstehen.“ Das ist nicht im Sinne der Geburtsurkunde gemeint, sondern in dem Sinn: daß man auch vor diesem Teufel, wenn man mit ihm fertig werden will, nicht – die Flucht ergreifen darf, wie es heute so gern geschieht, sondern daß man seine Wege erst einmal zu Ende überschauen muß, um seine Macht und seine Schranken zu sehen.",
+  "c04-p21": "Daß Wissenschaft heute ein *fachlich* betriebener „Beruf“ ist im Dienst der Selbstbesinnung und der Erkenntnis tatsächlicher Zusammenhänge, und nicht eine Heilsgüter und Offenbarungen spendende Gnadengabe von Sehern, Propheten oder ein Bestandteil des Nachdenkens von Weisen und Philosophen über den *Sinn* der Welt –, das freilich ist eine unentrinnbare Gegebenheit unserer historischen Situation, aus der wir, wenn wir uns selbst treu bleiben, nicht herauskommen können.",
+  "c04-p22": "Und wenn nun wieder Tolstoj in Ihnen aufsteht und fragt: „Wer beantwortet, da es die Wissenschaft nicht tut, die Frage: was sollen wir denn tun? und: wie sollen wir unser Leben einrichten?“ oder in der heute abend hier gebrauchten Sprache: „welchem der kämpfenden Götter sollen wir dienen? oder vielleicht einem ganz anderen, und wer ist das?“ – dann ist zu sagen: nur ein Prophet oder ein Heiland.",
+  "c04-p23": "Wenn der nicht da ist oder wenn seiner Verkündigung nicht mehr geglaubt wird, dann werden Sie ihn ganz gewiß nicht dadurch auf die Erde zwingen, daß Tausende von Professoren als staatlich besoldete oder privilegierte kleine Propheten in ihren Hörsälen ihm seine Rolle abzunehmen versuchen. Sie werden damit nur das eine fertig bringen, daß das Wissen um den entscheidenden Sachverhalt: der Prophet, nach dem sich so viele unserer jüngsten Generation sehnen, ist eben *nicht* da, ihnen niemals in der ganzen Wucht seiner Bedeutung lebendig wird.",
+  "c04-p24": "Es kann, glaube ich, gerade dem inneren Interesse eines wirklich religiös „musikalischen“ Menschen nun und nimmermehr gedient sein, wenn ihm und anderen diese Grundtatsache, daß er in einer gottfremden, prophetenlosen Zeit zu leben das Schicksal hat, durch ein Surrogat, wie es alle diese Kathederprophetien sind, verhüllt wird. Die Ehrlichkeit seines religiösen Organs müßte, scheint mir, dagegen sich auflehnen. Nun werden Sie geneigt sein, zu sagen: Aber wie stellt man sich denn zu der Tatsache der Existenz der „Theologie“ und ihrer Ansprüche darauf: „Wissenschaft“ zu sein?",
+  "c04-p25": "Drücken wir uns um die Antwort nicht herum. „Theologie“ und „Dogmen“ gibt es zwar nicht universell, aber doch nicht gerade nur im Christentum. Sondern (rückwärtsschreitend in der Zeit) in stark entwickelter Form auch im Islam, im Manachäismus, in der Gnosis, in der Orphik, im Parsismus, im Buddhismus, in den hinduistischen Sekten, im Taoismus und in den Upanischaden und natürlich auch im Judentum. Nur freilich in höchst verschiedenem Maße systematisch entwickelt.",
+  "c04-p26": "Und es ist kein Zufall, daß das okzidentale Christentum nicht nur – im Gegensatz zu dem, was z. B. das Judentum an Theologie besitzt – sie systematischer ausgebaut hat oder danach strebt, sondern daß hier ihre Entwicklung die weitaus stärkste historische Bedeutung gehabt hat. Der hellenische Geist hat das hervorgebracht, und alle Theologie des Westens geht auf ihn zurück, wie (offenbar) alle Theologie des Ostens auf das indische Denken. Alle Theologie ist intellektuelle *Rationalisierung* religiösen Heilsbesitzes.",
+  "c04-p27": "Keine Wissenschaft ist absolut voraussetzungslos, und keine kann für den, der diese Voraussetzungen ablehnt, ihren eigenen Wert begründen. Aber allerdings: jede Theologie fügt für ihre Arbeit und damit für die Rechtfertigung ihrer eigenen Existenz einige spezifische Voraussetzungen hinzu. In verschiedenem Sinn und Umfang. Für *jede* Theologie, z. B. auch für die hinduistische, gilt die Voraussetzung: die Welt müsse einen *Sinn* haben – und ihre Frage ist: wie muß man ihn deuten, damit dies denkmöglich sei?",
+  "c04-p28": "Ganz ebenso wie Kants Erkenntnistheorie von der Voraussetzung ausging: „Wissenschaftliche Wahrheit gibt es, und sie *gilt*“ – und dann fragte: Unter welchen Denkvoraussetzungen ist das (sinnvoll) möglich? Oder wie die modernen Ästhetiker (ausdrücklich – wie z. B. G. v. Lukacs – oder tatsächlich) von der Voraussetzung ausgehen: „es *gibt* Kunstwerke“ – und nun fragen: Wie ist das (sinnvoll) möglich? Allerdings begnügen sich die Theologien mit jener (wesentlich religions-philosophischen) Voraussetzung in aller Regel nicht.",
+  "c04-p29": "Sondern sie gehen regelmäßig von der ferneren Voraussetzung aus: daß bestimmte „Offenbarungen“ als heilswichtige Tatsachen – als solche also, welche eine sinnvolle Lebensführung erst ermöglichen – schlechthin zu glauben sind und daß bestimmte Zuständlichkeiten und Handlungen die Qualität der Heiligkeit besitzen – das heißt: eine religiös-sinnvolle Lebensführung oder doch deren Bestandteile bilden. Und ihre Frage ist dann wiederum: Wie lassen sich diese schlechthin anzunehmenden Voraussetzungen innerhalb eines Gesamtweltbildes sinnvoll deuten?",
+  "c04-p30": "Jene Voraussetzungen selbst liegen dabei für die Theologie jenseits dessen, was „Wissenschaft“ ist. Sie sind kein „Wissen“ im gewöhnlich verstandenen Sinn, sondern ein „Haben“. Wer sie – den Glauben oder die sonstigen heiligen Zuständlichkeiten – nicht „hat“, dem kann sie keine Theologie ersetzen. Erst recht nicht eine andere Wissenschaft.",
+  "c04-p31": "Im Gegenteil: in jeder „positiven“ Theologie gelangt der Gläubige an den Punkt, wo der Augustinische Satz gilt: credo non quod, sed *quia* absurdum est. Die Fähigkeit zu dieser Virtuosenleistung des „Opfers des Intellekts“ ist das entscheidende Merkmal des positiv religiösen Menschen. Und daß dem so ist: – dieser Sachverhalt zeigt, daß trotz (vielmehr infolge) der Theologie (die ihn ja enthüllt) die Spannung zwischen der Wertsphäre der „Wissenschaft“ und der des religiösen Heils unüberbrückbar ist.",
+  "c04-p32": "Das „Opfer des Intellekts“ bringt rechtmäßigerweise nur der Jünger dem Propheten, der Gläubige der Kirche.",
+  "c04-p33": "Noch nie ist aber eine neue Prophetie dadurch entstanden (ich wiederhole dieses Bild, das manchen anstößig gewesen ist, hier absichtlich:) daß manche moderne Intellektuelle das Bedürfnis haben, sich in ihrer Seele sozusagen mit garantiert echten, alten Sachen auszumöblieren und sich dabei dann noch daran erinnern, daß dazu auch die Religion gehört hat, die sie nun einmal nicht haben, für die sie nun aber eine Art von spielerisch mit Heiligenbildchen aus aller Herren Länder möblierter Hauskapelle als Ersatz sich aufputzen oder ein Surrogat schaffen in allerhand Arten des Erlebens, denen sie die Würde mystischen Heiligkeitsbesitzes zuschreiben und mit dem sie – auf dem Büchermarkt hausieren gehen.",
+  "c04-p34": "Das ist einfach: Schwindel oder Selbstbetrug. Durchaus kein Schwindel, sondern etwas sehr Ernstes und Wahrhaftes, aber vielleicht zuweilen sich selbst in seinem Sinn Mißdeutendes ist es dagegen, wenn manche jener Jugendgemeinschaften, die in der Stille in den letzten Jahren gewachsen sind, ihrer eigenen menschlichen Gemeinschaftsbeziehung die Deutung einer religiösen, kosmischen oder mystischen Beziehung geben.",
+  "c04-p35": "So wahr es ist, daß jeder Akt echter Brüderlichkeit sich mit dem Wissen darum zu verknüpfen vermag, daß dadurch einem überpersönlichen Reich etwas hinzugefügt wird, was unverlierbar bleibt, so zweifelhaft scheint mir, ob die Würde rein menschlicher Gemeinschaftsbeziehungen durch jene religiösen Deutungen gesteigert wird. – Indessen, das gehört nicht mehr hierher. –",
+  "c04-p36": "Es ist das Schicksal unserer Zeit, mit der ihr eigenen Rationalisierung und Intellektualisierung, vor allem: Entzauberung der Welt, daß gerade die letzten und sublimsten Werte zurückgetreten sind aus der Öffentlichkeit, entweder in das hinterweltliche Reich mystischen Lebens oder in die Brüderlichkeit unmittelbarer Beziehungen der einzelnen zueinander.",
+  "c04-p37": "Es ist weder zufällig, daß unsere höchste Kunst eine intime und keine monumentale ist, noch daß heute nur innerhalb der kleinsten Gemeinschaftskreise, von Mensch zu Mensch, im pianissimo, jenes Etwas pulsiert, das dem entspricht, was früher als prophetisches Pneuma in stürmischem Feuer durch die großen Gemeinden ging und sie zusammenschweißte. Versuchen wir, monumentale Kunstgesinnung zu erzwingen und zu „erfinden“, dann entsteht ein so jämmerliches Mißgebilde wie in den vielen Denkmälern der letzten 20 Jahre.",
+  "c04-p38": "Versucht man religiöse Neubildungen zu ergrübeln ohne neue, echte Prophetie, so entsteht im innerlichen Sinn etwas Ähnliches, was noch übler wirken muß. Und die Kathederprophetie wird vollends nur fanatische Sekten, aber nie eine echte Gemeinschaft schaffen. Wer dies Schicksal der Zeit nicht männlich ertragen kann, dem muß man sagen: Er kehre lieber, schweigend, ohne die übliche öffentliche Renegatenreklame, sondern schlicht und einfach, in die weit und erbarmend geöffneten Arme der alten Kirchen zurück. Sie machen es ihm ja nicht schwer.",
+  "c04-p39": "Irgendwie hat er dabei – das ist unvermeidlich – das „Opfer des Intellektes“ zu bringen, so oder so. Wir werden ihn darum nicht schelten, wenn er es wirklich vermag. Denn ein solches Opfer des Intellekts zugunsten einer bedingungslosen religiösen Hingabe ist sittlich immerhin doch etwas anderes als jene Umgehung der schlichten intellektuellen Rechtschaffenheitspflicht, die eintritt, wenn man sich selbst nicht klar zu werden den Mut hat über die eigene letzte Stellungnahme, sondern diese Pflicht durch schwächliche Relativierung sich erleichtert.",
+  "c04-p40": "Und mir steht sie auch höher als jene Kathederprophetie, die sich darüber nicht klar ist, daß innerhalb der Räume des Hörsaals nun einmal keine andere Tugend gilt als eben: schlichte intellektuelle Rechtschaffenheit.",
+  "c04-p41": "Sie aber gebietet uns, festzustellen, daß heute für alle jene vielen, die auf neue Propheten und Heilande harren, die Lage die gleiche ist, wie sie aus jenem schönen, unter die Jesaja-Orakel aufgenommenen edomitischen Wächterlied in der Exilszeit klingt: „Es kommt ein Ruf aus Seir in Edom: Wächter, wie lang noch die Nacht? Der Wächter spricht: Es kommt der Morgen, aber noch ist es Nacht. Wenn ihr fragen wollt, kommt ein ander Mal wieder.“ Das Volk, dem das gesagt wurde, hat gefragt und geharrt durch weit mehr als zwei Jahrtausende, und wir kennen sein erschütterndes Schicksal.",
+  "c04-p42": "Daraus wollen wir die Lehre ziehen: daß es mit dem Sehnen und Harren allein nicht getan ist, und es anders machen: an unsere Arbeit gehen und der „Forderung des Tages“ gerecht werden – menschlich sowohl wie beruflich. Die aber ist schlicht und einfach, wenn jeder den Dämon findet und ihm gehorcht, der *seines* Lebens Fäden hält."
+ },
+ "notes": {
+  "c04-p01": [
+   "Führer and Lehrer: “leader” and “teacher”. Führer is the ordinary German word of 1919 for a leader of any kind.",
+   "erleben: to live through, to have as an inward experience. It is the verb of Erlebnis and Erleben (“lived experience” in units 1 to 3); earlier in the lecture (unit 2, passage 1) Weber named „Erleben“ as one of the idols of the day. The verb is “to experience”, as in unit 2.",
+   "Katheder: the raised desk from which a professor lectures. “Lecturer's chair” follows the form proposed in unit 1 for Kathederprophetie, so that the two words stay together in English."
+  ],
+  "c04-p02": [
+   "“once more”: Weber compared the German and the American university career at the start of the lecture (unit 1).",
+   "Examensmensch: literally “examination person”, someone whose life is shaped by examinations.",
+   "Amtspfründen: a Pfründe is a prebend, the income attached to a church office. Weber uses the word for salaried public posts held as a living. “Prebend” follows VM's English of Politik als Beruf."
+  ],
+  "c04-p03": [
+   "Sinngehalt: literally “content of meaning”, what the word is meant to say, as against how things are in fact.",
+   "Gemüsefrau: a woman who sells vegetables at a stall or market. “Vegetable woman” is kept because Weber returns to her in passages 9 and 10."
+  ],
+  "c04-p04": [
+   "football: Weber uses the English word (printed in Antiqua type, the typeface for foreign words). Meister can mean a champion or a master who trains others; “master” leaves both open. Weber does not say which game he means.",
+   "Weltanschauung: a comprehensive view of the world and of life, “world view”. Lebensführung: the way a person conducts his whole life, “conduct of life”."
+  ],
+  "c04-p05": [
+   "Kommilitonen und Kommilitoninnen: the form of address among members of a university, here in its masculine and its feminine form; literally “fellow soldiers”, in use “fellow students”.",
+   "“of a hundred professors at least ninety-nine”: the figures are Weber's."
+  ],
+  "c04-p06": [
+   "“occupies the lecturer's chair”: the German is „auf dem Katheder steht“, literally “stands at the lecturer's desk”.",
+   "bedenklich, here “a serious matter”: giving cause for grave doubt or concern."
+  ],
+  "c04-p07": [
+   "Bewährung: proving oneself by standing a test in practice.",
+   "berufen, “called”, is of one family with Beruf (vocation).",
+   "Vereine, here “societies”: voluntary clubs and associations."
+  ],
+  "c04-p08": [
+   "Bekennermut: literally “a confessor's courage”, the courage to profess openly what one believes."
+  ],
+  "c04-p09": [
+   "Wissenschaft is wider than the English “science”: it covers all organised scholarship, the humanities, history, law and economics as well as the natural sciences. It is “science” throughout, as in unit 1.",
+   "Beruf means both an occupation and a calling. Here, in Weber's quotation marks, it is the calling or task of science itself. “Vocation” throughout, as in unit 1."
+  ],
+  "c04-p10": [
+   "Handwerkszeug, here “tools”: literally the tools of a craft."
+  ],
+  "c04-p11": [
+   "“such and such”: Weber's spoken „die und die“, which runs through passages 11 to 15.",
+   "Wertproblem: “problem of value”, a question of what ought to be valued or done, as against a question of fact."
+  ],
+  "c04-p12": [
+   "“justify”: the German has „heiligt“, literally “hallows”, from the proverb „Der Zweck heiligt die Mittel“; the English form of the proverb is “the end justifies the means”.",
+   "Demagoge: “demagogue”, as in VM's English of Politik als Beruf. Earlier in this lecture (unit 3, passage 21) Weber said that the prophet and the demagogue do not belong in the lecturer's chair of a lecture hall."
+  ],
+  "c04-p13": [
+   "Techniker: anyone who applies technical knowledge to a given task, such as an engineer."
+  ],
+  "c04-p14": [
+   "Stellungnahme, the taking of a position on a question, is “stance”, as in unit 3; Stellung in passage 11 is the same in English. Grundposition is “basic position”; weltanschauungsmäßig is “of world view”.",
+   "The German is one sentence; it is divided in two here."
+  ],
+  "c04-p15": [
+   "In the first two sentences Weber changes from the formal „Sie“ to the familiar plural „Ihr“ and „Euch“, as though he were speaking the teacher's words straight to the student. English “you” cannot show the change.",
+   "“this god ... that other one”: the image of the struggle of the gods with one another comes from the earlier part of the lecture (unit 3, passages 33 to 38).",
+   "“achieved”, “achieve”: leisten, the verb of Leistung (“achievement”) in passages 9, 10 and 14."
+  ],
+  "c04-p16": [
+   "„unsere Sache verstehen“, here “understand our business”: the idiom for knowing one's job. Elsewhere in the lecture Sache is “cause” (unit 2, terms list); the idiom needs another word here."
+  ],
+  "c04-p17": [
+   "“Here too”: earlier (unit 3, passage 29) Weber said he would call it a “moral achievement” („sittliche Leistung“) when a teacher makes his listeners get used to inconvenient facts.",
+   "aufoktroyieren: to impose from above, by authority. ansuggerieren: to put into someone's mind by suggestion."
+  ],
+  "c04-p18": [
+   "Unaustragbarkeit, here “the impossibility of ever fighting out”: literally “that it cannot be carried to an end”, said of a struggle that can never be settled. In the German both „Unvereinbarkeit“ (incompatibility) and „Unaustragbarkeit“ are joined loosely to „des Kampfes“ (of the struggle); the English gives the incompatibility to the standpoints. This is a reading of the sense, not of the grammar, which joins both nouns to the struggle.",
+   "“those gods”: see unit 3. The German is one sentence; it is divided in two here."
+  ],
+  "c04-p19": [
+   "„Beruf“ stands twice in Weber's quotation marks: first as the vocation of a person, then as the calling or mission of science itself.",
+   "Werturteil: “value judgement”, a judgement that something is good or bad, worth having or not.",
+   "Intellektualismus: “intellectualism”."
+  ],
+  "c04-p20": [
+   "Weber's quotation, given without a name. It is from Goethe's Faust, Part Two: „Bedenkt: der Teufel der ist alt, / So werdet alt, ihn zu verstehen!“ (read on 23 December 2026 at https://de.wikisource.org/wiki/Faust_-_Der_Tragödie_zweiter_Teil , where the lines stand just before the scene „Laboratorium“). The English is VM's, from the German.",
+   "Geburtsurkunde: birth certificate. The saying, Weber means, is not about a person's age in years.",
+   "The German is one sentence from „Das ist nicht“ to the end; it is divided in two here."
+  ],
+  "c04-p21": [
+   "fachlich: by specialists, each within his own discipline (Fach).",
+   "Heilsgüter: “goods of salvation”, the saving benefits that a religion offers. Gnadengabe: “gift of grace”.",
+   "Selbstbesinnung, here “self-reflection”: taking stock of oneself and of what one is doing."
+  ],
+  "c04-p22": [
+   "Tolstoj (so spelled in the source): Leo Tolstoy, Russian writer, 1828 to 1910 (https://en.wikipedia.org/wiki/Leo_Tolstoy , read 23 December 2026). The words are Weber's quotation in his own German; he names no work. Weber brought Tolstoy in earlier (unit 2, passage 20) and gave his question in unit 3, passage 1.",
+   "Heiland: “saviour”."
+  ],
+  "c04-p23": [
+   "Verkündigung, here “message”: the proclaiming of a religious message.",
+   "“thousands of professors”: Weber's word is „Tausende“; no figure is given."
+  ],
+  "c04-p24": [
+   "religiös „musikalisch“: Weber's image for having an ear for religion, as some people have an ear for music. „Organ“ continues the image: the sense by which such a person perceives religious things.",
+   "Kathederprophetie: prophecy delivered from the Katheder, the raised desk from which a professor lectures. “Prophecy from the lecturer's chair” is the form proposed in unit 1.",
+   "gottfremd: literally “a stranger to God”; “alien to God”, as in unit 2 (passage 37), where Weber calls science the power that is specifically alien to God."
+  ],
+  "c04-p25": [
+   "The source prints „Manachäismus“; Manichäismus (Manichaeism) is meant.",
+   "Gnosis is given as “Gnosticism”. Orphik: Orphism, the Greek religious teaching that went under the name of Orpheus. Parsismus: the religion of the Parsis, that is, Zoroastrianism. Upanischaden: the Upanishads, sacred texts of ancient India.",
+   "The order of the list, and the words “going backwards in time”, are Weber's."
+  ],
+  "c04-p26": [
+   "Heilsbesitz: literally “possession of salvation”, what the believers of a religion hold as their saving good.",
+   "Rationalisierung: “rationalisation”, a standing term of the lecture, here the working of a faith into an ordered body of thought."
+  ],
+  "c04-p27": [
+   "voraussetzungslos: “free of presuppositions”, as in unit 3. Weber took up the question whether there is such a science earlier in the lecture (unit 3, passage 2).",
+   "denkmöglich: possible to think, conceivable without contradiction."
+  ],
+  "c04-p28": [
+   "Kant: the philosopher Immanuel Kant. Erkenntnistheorie is “theory of knowledge”. The sentence in quotation marks is Weber's wording of Kant's presupposition; he gives no source.",
+   "G. v. Lukacs (so in the source; „v.“ stands for „von“): the Hungarian philosopher Georg Lukács, born 13 April 1885, died 4 June 1971 (https://de.wikipedia.org/wiki/Georg_Lukács , read 23 December 2026). Weber names no work of his.",
+   "The first two sentences are incomplete sentences in the German too, each beginning with “as”."
+  ],
+  "c04-p29": [
+   "Zuständlichkeiten: states or conditions of a person. It is Weber's abstract word for holy states such as faith (see passage 30).",
+   "schlechthin, here “simply”: without condition or further ground."
+  ],
+  "c04-p30": [
+   "„Wissen“ and „Haben“: “knowing” and “having”. Wissen is the word from which Wissenschaft is formed."
+  ],
+  "c04-p31": [
+   "credo non quod, sed quia absurdum est: Latin, “I believe, not something that is absurd, but because it is absurd”. Weber calls it Augustine's sentence. The English Wikipedia article “Credo quia absurdum” (https://en.wikipedia.org/wiki/Credo_quia_absurdum , read 23 December 2026) says that the phrase is a later paraphrase of Tertullian, De carne Christi („prorsus credibile est, quia ineptum est“), that it was long attributed to Augustine, and it names Weber among those who used it.",
+   "„positive“ Theologie: theology that rests on a given revelation and the teaching of a church.",
+   "Opfer des Intellekts: “sacrifice of the intellect”, the German for the Latin sacrificium intellectus.",
+   "Wertsphäre: “value sphere”, an area of life with its own highest value."
+  ],
+  "c04-p32": [],
+  "c04-p33": [
+   "“I deliberately repeat this image”: the image of furnishing does not occur earlier in this lecture. Where Weber had used it before is not identified here.",
+   "Hauskapelle: a private chapel in a house. Heiligenbildchen: small devotional pictures of saints.",
+   "Erleben: “lived experience”, following unit 1 for Erlebnis; see the note on passage 1.",
+   "Heiligkeitsbesitz: literally “possession of holiness”, formed like Heilsbesitz in passage 26.",
+   "The German is one sentence. It is divided into three here, with nothing left out. In the German „mit dem“ (“with which”) points back to the surrogate, so the English repeats the word."
+  ],
+  "c04-p34": [
+   "Jugendgemeinschaften: communities of young people. Weber names none.",
+   "Gemeinschaftsbeziehung: “relationship of community”, the bond between the members of a close group."
+  ],
+  "c04-p35": [
+   "überpersönlich, here “above persons”: reaching beyond the individual persons concerned.",
+   "The passage ends in the source with a dash on each side of the last sentence; they mark a break before the closing paragraph."
+  ],
+  "c04-p36": [
+   "Rationalisierung, Intellektualisierung, Entzauberung der Welt: “rationalisation”, “intellectualisation”, “disenchantment of the world”. Weber introduced the terms earlier in the lecture (unit 2, passages 15 to 19; the disenchantment of the world in passage 19). Entzauberung is literally the taking of magic out of the world.",
+   "hinterweltlich: literally “behind-the-world”. Nietzsche's Also sprach Zarathustra has a chapter „Von den Hinterweltlern“ in its first part, between „Von den Lehrstühlen der Tugend“ and „Von den Verächtern des Leibes“ (Project Gutenberg ebook 7205, read on 23 December 2026 at https://www.gutenberg.org/cache/epub/7205/pg7205-images.html ). Weber does not name him, and whether he had the chapter in mind is not known.",
+   "Öffentlichkeit, here “public life”: what is open to and shared by all."
+  ],
+  "c04-p37": [
+   "pianissimo: Italian musical term, “very softly”; printed in Antiqua type in the source.",
+   "Pneuma: Greek, “breath” or “spirit”; here the spirit that seized whole religious communities.",
+   "Gemeinden, here “congregations”: religious communities.",
+   "“the last 20 years”: the figure is Weber's. He names no monument.",
+   "Kunstgesinnung: Gesinnung is a settled cast of mind; “cast of mind” as in VM's English of Politik als Beruf."
+  ],
+  "c04-p38": [
+   "ergrübeln: to arrive at by brooding.",
+   "vollends, here “all the more”: it strengthens the claim, a step up from the brooded-up religious formations of the sentence before; it carries no sense of time.",
+   "Renegatenreklame: literally “renegade advertising”, the public show that a convert makes of leaving his former side.",
+   "männlich, “like a man”: Weber's word."
+  ],
+  "c04-p39": [
+   "The source spells „Opfer des Intellektes“ here and „Opfer des Intellekts“ elsewhere.",
+   "Rechtschaffenheit: uprightness, honesty. Intellektuelle Rechtschaffenheit is “intellectual integrity”.",
+   "Relativierung, here “relativising”: treating one's own position as only relative, so that it no longer binds."
+  ],
+  "c04-p40": [
+   "“that devotion”: the German has only „sie“ (“it”, feminine). It is read here as the religious devotion (Hingabe, feminine) of passage 39; the sacrifice (Opfer) is neuter. Umgehung (evasion) and Rechtschaffenheitspflicht (duty of integrity) in passage 39 are feminine too, so the grammar alone does not settle the reference; the sense points to the devotion. The sense is the same if the whole act of sacrifice is meant."
+  ],
+  "c04-p41": [
+   "“This integrity”: the German has only „Sie“ (“it”, feminine). It is read here as the plain intellectual integrity (Rechtschaffenheit, feminine) named at the end of passage 40.",
+   "Weber's quotation is from the Book of Isaiah, chapter 21, verses 11 and 12: the call out of Seir and the watchman's answer (https://en.wikipedia.org/wiki/Isaiah_21 , revision 1362919730, read 23 December 2026). The German wording is the one Weber gives; the English is made from it and not taken from an English Bible. It was not compared with a German Bible.",
+   "Seir: the mountain country of Edom, south-east of the ancient kingdom of Judah (https://en.wikipedia.org/wiki/Mount_Seir , revision 1379838541, read 23 December 2026). Exilszeit: the time of the Babylonian Exile of the Jews.",
+   "“The people to whom this was said”: Weber means the Jews.",
+   "“far more than two thousand years”: Weber's „weit mehr als zwei Jahrtausende“.",
+   "The German reads „aus jenem ... Wächterlied in der Exilszeit klingt“; “in the time of the Exile” is taken with the song."
+  ],
+  "c04-p42": [
+   "„Forderung des Tages“: “the demand of the day”. The phrase is Goethe's: „Was aber ist deine Pflicht? Die Forderung des Tages.“ (Wilhelm Meisters Wanderjahre, Betrachtungen im Sinne der Wanderer, as given at https://de.wikiquote.org/wiki/Johann_Wolfgang_von_Goethe ; seen in a search result of that site on 23 December 2026). Weber does not name him.",
+   "Dämon: in the Greek sense of a spirit that guides a person's life, not an evil spirit; hence “daemon”. Weber names no source for the image of the threads.",
+   "beruflich, here “in our vocation”: the adjective of Beruf.",
+   "This is the last sentence of the lecture."
+  ]
+ },
+ "extras": {
+  "c04-p01": {
+   "printPage": "pp. 28–29",
+   "paragraph": 34,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 3
+  },
+  "c04-p02": {
+   "printPage": "p. 29",
+   "paragraph": 34,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 1
+  },
+  "c04-p03": {
+   "printPage": "p. 29",
+   "paragraph": 34,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 1
+  },
+  "c04-p04": {
+   "printPage": "p. 29",
+   "paragraph": 34,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c04-p05": {
+   "printPage": "pp. 29–30",
+   "paragraph": 35,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c04-p06": {
+   "printPage": "p. 30",
+   "paragraph": 35,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c04-p07": {
+   "printPage": "p. 30",
+   "paragraph": 35,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 1
+  },
+  "c04-p08": {
+   "printPage": "p. 30",
+   "paragraph": 35,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c04-p09": {
+   "printPage": "p. 30",
+   "paragraph": 36,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c04-p10": {
+   "printPage": "pp. 30–31",
+   "paragraph": 36,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 1
+  },
+  "c04-p11": {
+   "printPage": "p. 31",
+   "paragraph": 36,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 1
+  },
+  "c04-p12": {
+   "printPage": "p. 31",
+   "paragraph": 36,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c04-p13": {
+   "printPage": "p. 31",
+   "paragraph": 36,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 2
+  },
+  "c04-p14": {
+   "printPage": "p. 31",
+   "paragraph": 36,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 1
+  },
+  "c04-p15": {
+   "printPage": "pp. 31–32",
+   "paragraph": 36,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 2
+  },
+  "c04-p16": {
+   "printPage": "p. 32",
+   "paragraph": 36,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 1
+  },
+  "c04-p17": {
+   "printPage": "p. 32",
+   "paragraph": 36,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c04-p18": {
+   "printPage": "p. 32",
+   "paragraph": 37,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 2
+  },
+  "c04-p19": {
+   "printPage": "p. 32",
+   "paragraph": 37,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 1
+  },
+  "c04-p20": {
+   "printPage": "pp. 32–33",
+   "paragraph": 37,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c04-p21": {
+   "printPage": "p. 33",
+   "paragraph": 38,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 2
+  },
+  "c04-p22": {
+   "printPage": "p. 33",
+   "paragraph": 38,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c04-p23": {
+   "printPage": "p. 33",
+   "paragraph": 38,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 1
+  },
+  "c04-p24": {
+   "printPage": "pp. 33–34",
+   "paragraph": 38,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c04-p25": {
+   "printPage": "p. 34",
+   "paragraph": 38,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c04-p26": {
+   "printPage": "p. 34",
+   "paragraph": 38,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 1
+  },
+  "c04-p27": {
+   "printPage": "p. 34",
+   "paragraph": 38,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 2
+  },
+  "c04-p28": {
+   "printPage": "p. 34",
+   "paragraph": 38,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 2
+  },
+  "c04-p29": {
+   "printPage": "pp. 34–35",
+   "paragraph": 38,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c04-p30": {
+   "printPage": "p. 35",
+   "paragraph": 38,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c04-p31": {
+   "printPage": "p. 35",
+   "paragraph": 38,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 1
+  },
+  "c04-p32": {
+   "printPage": "p. 35",
+   "paragraph": 39,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c04-p33": {
+   "printPage": "p. 35",
+   "paragraph": 39,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c04-p34": {
+   "printPage": "pp. 35–36",
+   "paragraph": 39,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c04-p35": {
+   "printPage": "p. 36",
+   "paragraph": 39,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c04-p36": {
+   "printPage": "p. 36",
+   "paragraph": 40,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c04-p37": {
+   "printPage": "p. 36",
+   "paragraph": 40,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c04-p38": {
+   "printPage": "p. 36",
+   "paragraph": 40,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c04-p39": {
+   "printPage": "pp. 36–37",
+   "paragraph": 40,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c04-p40": {
+   "printPage": "p. 37",
+   "paragraph": 40,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c04-p41": {
+   "printPage": "p. 37",
+   "paragraph": 40,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c04-p42": {
+   "printPage": "p. 37",
+   "paragraph": 40,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 1
+  }
+ },
+ "glossary": [
+  {
+   "original": "Wissenschaft; wissenschaftlich",
+   "reading": "all organised scholarship",
+   "english": "science; scientific",
+   "why": "Kept from unit 1. The German word covers the humanities, history, law and the social sciences as well as the natural sciences, and no English word does. In this unit it must also stand beside theology, which claims to be a Wissenschaft (passage 24), and beside Kant's “scientific truth” (passage 28), so one word is needed. The wider sense is noted at first use (passage 9)."
+  },
+  {
+   "original": "Beruf; berufen; beruflich",
+   "reading": "literally: calling; also profession, occupation",
+   "english": "vocation; called; in our vocation",
+   "why": "Kept from unit 1 and from VM's English of Politik als Beruf. In this unit Weber sets the word in quotation marks and uses it of the person's vocation and of the calling or mission of science itself (passages 9, 19, 21); “vocation” can carry both."
+  },
+  {
+   "original": "Führer; Führerqualitäten; Lehrer",
+   "reading": "",
+   "english": "leader; qualities of a leader (qualities as leaders); teacher",
+   "why": "The plain 1919 sense of Führer, as in VM's English of Politik als Beruf. The pair leader and teacher is the subject of passages 1 to 8."
+  },
+  {
+   "original": "Katheder; Kathederprophetie, Kathederprophetien",
+   "reading": "Katheder: the raised desk from which a professor lectures",
+   "english": "lecturer's chair; prophecy (prophecies) from the lecturer's chair",
+   "why": "Unit 1 proposed “prophecy from the lecturer's chair” for the compound and left the word to be settled where it first occurs, which is here (passage 24). The proposal is kept, and Katheder alone is given as “lecturer's chair” as well, so that the two stay together. „Auf dem Katheder steht“ (passage 6) becomes “occupies the lecturer's chair”."
+  },
+  {
+   "original": "erleben; Erleben (Erlebnis)",
+   "reading": "what one lives through",
+   "english": "to experience; lived experience",
+   "why": "Units 1 to 3 have “lived experience” for Erlebnis and Erleben, to keep them apart from Erfahrung (“experience”, as in “the experience of science”, passage 11). The verb is “to experience”, as in unit 2, with the German shown."
+  },
+  {
+   "original": "Weltanschauung; weltanschauungsmäßig",
+   "reading": "literally: a way of looking at the world",
+   "english": "world view; of world view",
+   "why": "A comprehensive view of the world and of life that guides conduct. The plain English compound; the German is shown at first use."
+  },
+  {
+   "original": "Lebensführung",
+   "reading": "",
+   "english": "conduct of life",
+   "why": "The way a person conducts his whole life; a regular term of Weber's. Literal."
+  },
+  {
+   "original": "Sinn; sinnvoll; sinnhaft; Sinngehalt",
+   "reading": "",
+   "english": "meaning; meaningful, meaningfully; of meaning; meaning (with the German shown)",
+   "why": "One English word is kept through the unit, because Weber's argument turns on whether the world, a stance or a life has a “meaning”."
+  },
+  {
+   "original": "Stellung, Stellungnahme; Grundposition; Standpunkt",
+   "reading": "",
+   "english": "stance; basic position; standpoint",
+   "why": "Weber's words for where a person stands on a question of value. “Stance” follows unit 3, which has it for Stellungnahme and for Stellung nehmen. Grundposition and Standpunkt are kept apart from it."
+  },
+  {
+   "original": "Zweck; Mittel; Nebenerfolge",
+   "reading": "",
+   "english": "end; means; side effects",
+   "why": "The plain English pair for Zweck and Mittel. Nebenerfolge are the further results that come with the means, wanted or not."
+  },
+  {
+   "original": "Leistung; leisten; Virtuosenleistung",
+   "reading": "",
+   "english": "achievement; to achieve; virtuoso achievement",
+   "why": "What science does for life. Kept as one word family from passage 3 to passage 17, as in units 1 to 3 (unit 3's terms list has Leistung; leisten), and in Virtuosenleistung (passage 31)."
+  },
+  {
+   "original": "Klarheit",
+   "reading": "",
+   "english": "clarity",
+   "why": "Weber's third thing that science gives; the plain equivalent."
+  },
+  {
+   "original": "Werturteil; Wertproblem; Wertsphäre",
+   "reading": "",
+   "english": "value judgement; problem of value; value sphere",
+   "why": "“Value judgement” as proposed in unit 1, British spelling. The other two are built alike."
+  },
+  {
+   "original": "Voraussetzung; voraussetzungslos; Denkvoraussetzungen",
+   "reading": "literally: what is set beforehand",
+   "english": "presupposition; free of presuppositions; presuppositions of thought",
+   "why": "As in unit 3. One word for one word, because Weber's account of theology (passages 27 to 30) is an account of its presuppositions."
+  },
+  {
+   "original": "Kampf; kämpfend",
+   "reading": "",
+   "english": "struggle; struggling",
+   "why": "As in unit 3, where the “struggle of the gods” is introduced."
+  },
+  {
+   "original": "Geist; Jugend",
+   "reading": "",
+   "english": "mind (the Hellenic mind); the young, young people",
+   "why": "Both as in unit 2. “Spirit” would suggest religion in a passage about theology; “youth” as a collective noun is avoided except in “youth communities” (Jugendgemeinschaften)."
+  },
+  {
+   "original": "Rationalisierung; Intellektualisierung; Intellektualismus",
+   "reading": "",
+   "english": "rationalisation; intellectualisation; intellectualism",
+   "why": "As proposed in unit 1; plain equivalents, British spelling."
+  },
+  {
+   "original": "Entzauberung der Welt",
+   "reading": "literally: the taking of magic out of the world",
+   "english": "disenchantment of the world",
+   "why": "As proposed in unit 1."
+  },
+  {
+   "original": "Heilsgüter; Heilsbesitz; Heiligkeitsbesitz; heilswichtig",
+   "reading": "Heil: salvation, the saving good",
+   "english": "goods of salvation; possession of salvation; possession of holiness; important for salvation",
+   "why": "Weber's compounds from the sociology of religion. They are kept literal, with the German shown, because English has no ready words for them."
+  },
+  {
+   "original": "Opfer des Intellekts",
+   "reading": "German for the Latin sacrificium intellectus",
+   "english": "sacrifice of the intellect",
+   "why": "Literal. Weber sets it in quotation marks as a known phrase."
+  },
+  {
+   "original": "Zuständlichkeiten",
+   "reading": "",
+   "english": "states",
+   "why": "States or conditions of a person, such as faith; Weber's abstract word. “States” is the plainest English."
+  },
+  {
+   "original": "Prophet; Prophetie; Heiland; Verkündigung",
+   "reading": "",
+   "english": "prophet; prophecy; saviour; message",
+   "why": "Plain equivalents. Prophetie is the prophet's whole message and work, not a single prediction."
+  },
+  {
+   "original": "Surrogat; Ersatz",
+   "reading": "",
+   "english": "surrogate; substitute",
+   "why": "Surrogat occurs in passages 24 and 33, Ersatz beside it in passage 33; they are kept apart."
+  },
+  {
+   "original": "Gemeinschaft; Gemeinschaftsbeziehung; Gemeinde; Brüderlichkeit",
+   "reading": "",
+   "english": "community; relationship of community; congregation; brotherliness",
+   "why": "Gemeinschaft is the close community as against a mere association. Gemeinde is the religious community, hence “congregation”."
+  },
+  {
+   "original": "Hingabe",
+   "reading": "",
+   "english": "devotion",
+   "why": "As in units 1 and 2 (whose terms lists give VM's English of Politik als Beruf as the model); in passage 39 the “unconditional religious devotion” for which the sacrifice of the intellect is made, and read as the „sie“ of passage 40."
+  },
+  {
+   "original": "intellektuelle Rechtschaffenheit",
+   "reading": "Rechtschaffenheit: uprightness, honesty",
+   "english": "intellectual integrity",
+   "why": "The one virtue of the lecture hall (passage 40). “Integrity” is the plain modern word; “honesty” is kept for Ehrlichkeit (passages 14 and 24)."
+  },
+  {
+   "original": "Bewährung",
+   "reading": "",
+   "english": "proving in practice",
+   "why": "Standing a test in practice. English has no noun for it; the German is shown."
+  },
+  {
+   "original": "Demagoge",
+   "reading": "",
+   "english": "demagogue",
+   "why": "As in VM's English of Politik als Beruf."
+  },
+  {
+   "original": "Amtspfründen",
+   "reading": "Pfründe: a prebend, the income attached to a church office",
+   "english": "prebends of office",
+   "why": "“Prebend” follows VM's English of Politik als Beruf, where Weber uses the same church word for a living attached to an office."
+  },
+  {
+   "original": "football-Meister",
+   "reading": "football is Weber's English word, printed in Antiqua",
+   "english": "master of football; football masters",
+   "why": "Meister may be a champion or a master who trains others. “Master” leaves both open, as the German does."
+  },
+  {
+   "original": "Gemüsefrau",
+   "reading": "",
+   "english": "vegetable woman",
+   "why": "A woman who sells vegetables. A short form is needed because Weber comes back to her twice."
+  },
+  {
+   "original": "Gelehrter; Zufall",
+   "reading": "",
+   "english": "scholar; chance (and “accident” in “it is no accident”)",
+   "why": "As in unit 1."
+  },
+  {
+   "original": "sittlich",
+   "reading": "",
+   "english": "moral; morally",
+   "why": "The plain English word. Weber sets it in quotation marks in passage 17."
+  },
+  {
+   "original": "hinterweltlich",
+   "reading": "literally: behind-the-world",
+   "english": "that lies behind the world",
+   "why": "No English adjective exists; a clause is used and the German shown."
+  },
+  {
+   "original": "Dämon",
+   "reading": "Greek daimon: a guiding spirit",
+   "english": "daemon",
+   "why": "The spelling “daemon” marks the Greek sense and keeps the word apart from the devil (Teufel) of passages 19 and 20. VM's English of Politik als Beruf has “demon” for Weber's „Gott oder Dämon“. Unit 3 has “daemons” for the Dämonen of the old world (passage 34); the editor changed its first draft's “demons” so that the lecture has one form."
+  },
+  {
+   "original": "Forderung des Tages",
+   "reading": "a phrase of Goethe's",
+   "english": "demand of the day",
+   "why": "Literal. Weber sets it in quotation marks."
+  },
+  {
+   "original": "gottfremd",
+   "reading": "literally: a stranger to God",
+   "english": "alien to God",
+   "why": "As in unit 2 (passage 37), where science is the power “alien to God”; here of the present time (passage 24). The editor changed the first draft's “far from God”."
+  }
+ ]
+}

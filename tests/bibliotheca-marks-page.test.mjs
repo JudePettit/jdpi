@@ -122,7 +122,7 @@ test('no redaction key: nothing is cut from the notes (the owner\'s decision of 
     const src = readFileSync(join(ROOT, f), 'utf8');
     assert.ok(!src.includes(KEY_WORDS) && !src.includes('bk-notes-key') && !src.includes('REDACTION_KEY'), `${f}: no redaction key`);
   }
-  for (const slug of [EDICT, STARS, 'xunzi-four-chapters', 'salt-and-iron-1']) {
+  for (const slug of [EDICT, STARS, 'xunzi-four-chapters', 'salt-and-iron-1', 'weber-politik-als-beruf', 'weber-wissenschaft-als-beruf', 'zhenla-fengtu-ji', 'beyond-abyssal-thinking']) {
     const b = book(slug);
     assert.ok(!('redactions' in b.counts), `${slug}: no count of redactions`);
     for (const c of b.chapters) {

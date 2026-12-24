@@ -384,7 +384,11 @@ test('shelf: every book is public domain in the US and the UK by its dates, and 
     // one English Wikisource page with no scan, at one revision (`web`, site "wikisource": webtext.mjs; step 8d).
     const reading = e.scan && (e.scan.econlib ? /^https:\/\/www\.econlib\.org\//.test(e.scan.econlib) && Number.isInteger(e.scan.files) : /^[\w.-]+$/.test(e.scan.witness || ''));
     const source = [Number.isInteger(e.gutenberg), Boolean(e.scan), Boolean(e.wikisource), Boolean(e.web)].filter(Boolean).length === 1
-      && (!e.web || (e.web.site === 'wikisource' && Number.isInteger(e.web.revision) && /public domain.*CC BY-SA 4\.0/.test(e.web.licence)))
+      && (!e.web || (e.web.site === 'wikisource' && Number.isInteger(e.web.revision) && /public domain.*CC BY-SA 4\.0/.test(e.web.licence))
+        // (or, since 23 December 2026, an Act of the English Parliament as enacted at legislation.gov.uk: an official act)
+        || (e.web.site === 'legislation' && e.author?.role === 'parties' && /Open Government Licence v3\.0/.test(e.web.licence))
+        // (or, since 23 December 2026, a treaty as Foreign Relations of the United States prints it: an official act)
+        || (e.web.site === 'frus' && e.author?.role === 'parties' && /Foreign Relations of the United States.*public domain/.test(e.web.licence)))
       // (or, since 20 December 2026, `parts`: two sources, each a scan's pages or a run of page images "….jpg" by "{n}";
       // and a scan kept as a PDF, the Constitution's parchment of 1787, and images named "… (page {n}).jpg", the Bill of
       // Rights', the same day)
@@ -683,6 +687,10 @@ const STATED = {
   'urban-ii-at-clermont': { n: [1, 2, 3], notes: 1, verse: 0, words: [2960, 3060] },
   'treaty-of-tordesillas': { n: [1], notes: 0, verse: 0, words: [4240, 4340] },
   'fourteen-points-address': { n: [1], notes: 0, verse: 0, words: [2450, 2550] },
+  'emancipation-proclamation': { n: [1], notes: 0, verse: 0, words: [700, 740] },
+  'bill-of-rights-1689': { n: [1], notes: 0, verse: 0, words: [2820, 2880] },
+  'magna-carta': { n: [1], notes: 0, verse: 0, words: [4890, 4950] },
+  'kellogg-briand-pact': { n: [1], notes: 0, verse: 0, words: [900, 940] },
   // Step 8e (18 December 2026). Reed's preface and notes and explanations (0), twelve chapters and the appendix to each
   // (101 to 112), his notes where the file sets them, the passes, signatures and tables of the appendices as verse.
   'ten-days-that-shook-the-world': { n: [...range(0, 12), ...range(101, 112)], notes: 17, verse: 23, words: [120300, 121400] },
@@ -760,6 +768,15 @@ const STATED = {
   'dawes-act': { n: [1], notes: 0, verse: 0, words: [2340, 2400] },
   // and its eighth: the Treaty of Nanking in English within the Queen's ratification, one chapter, no table.
   'treaty-of-nanking': { n: [1], notes: 0, verse: 0, words: [1725, 1750] },
+  // Batch 5 (23 December 2026): the Potsdam Protocol as signed, from FRUS, the top document (0) and its sections, which
+  // run I to IV and VI to XXI (the Protocol has no V); the Yalta Conference's four final documents, one chapter each.
+  'potsdam-protocol': { n: [0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21], notes: 0, verse: 0, words: [6300, 6420] },
+  'yalta-agreements': { n: [1, 2, 3, 4], notes: 0, verse: 0, words: [5860, 5980] },
+  'atlantic-charter': { n: [1], notes: 0, verse: 0, words: [590, 630] },
+  // Kennedy's inaugural address (the National Archives' transcript) and Reagan's remarks at the Brandenburg Gate (the
+  // Reagan Library's page), one chapter each.
+  'kennedy-inaugural-address': { n: [1], notes: 0, verse: 0, words: [1320, 1360] },
+  'reagan-brandenburg-gate': { n: [1], notes: 0, verse: 0, words: [2640, 2710] },
   // The Papers shelf (18 December 2026): the abstract (0), the sections in order and the references last.
   'in-defence-of-new-wars': { n: range(0, 8), notes: 3, verse: 0, words: [9450, 9650] },
   'regimes-of-the-world': { n: range(0, 10), notes: 17, verse: 4, words: [10300, 10550] },
@@ -849,12 +866,29 @@ test('built: every book on the shelf follows the data contract, with the chapter
       assert.deepEqual([e.web.source, e.web.url], ['Wikisource', `https://en.wikisource.org/w/index.php?oldid=${e.web.revision}`], at('edition url'));
       assert.equal(book.edition.published, e.web.printed ?? e.published, at('the year of the printing'));
       assert.match(book.edition.licence, /public domain.*CC BY-SA 4\.0/, at('licence'));
+    } else if (e.web?.site === 'legislation') {
+      // An Act of the English Parliament as enacted, the text of The Statutes of the Realm as legislation.gov.uk gives it
+      // (webtext.mjs; 23 December 2026), under the official act's route.
+      assert.ok(e.author.role === 'parties' && !e.rights.usGovernment && !e.rights.licence, at('an official act'));
+      assert.deepEqual([book.edition.source, book.edition.id, book.edition.url], [e.web.source, e.web.id, e.web.url], at('edition'));
+      assert.match(book.edition.url, /^https:\/\/www\.legislation\.gov\.uk\/aep\/[\w/]+\/enacted$/, at('edition url'));
+      assert.equal(book.edition.published, e.web.printed ?? e.published, at('the year of the printing'));
+      assert.match(book.edition.licence, /The Statutes of the Realm.*Open Government Licence v3\.0/, at('licence'));
+    } else if (e.web?.site === 'frus' && e.author?.role === 'parties') {
+      // A treaty as the Department of State printed it in Foreign Relations of the United States (webtext.mjs, frusText;
+      // 23 December 2026), under the official act's route: its parties made it, not the United States Government alone.
+      assert.ok(!e.rights.usGovernment && !e.rights.licence, at('an official act'));
+      assert.deepEqual([book.edition.source, book.edition.id, book.edition.url], [e.web.source, e.web.id, e.web.url], at('edition'));
+      assert.match(book.edition.url, /^https:\/\/history\.state\.gov\/historicaldocuments\/frus\d{4}\w*\/d\d+$/, at('edition url'));
+      assert.equal(book.edition.published, e.web.printed ?? e.published, at('the year of the printing'));
+      assert.match(book.edition.licence, /Foreign Relations of the United States.*public domain/, at('licence'));
     } else if (e.web) {
       // A work of the United States Government read on one page of the government's own (webtext.mjs): the Office of
-      // the Historian's Foreign Relations of the United States, or the National Archives' transcript.
+      // the Historian's Foreign Relations of the United States, the National Archives' transcript, or (since 23 December 2026)
+      // a speech's page at the Reagan Library.
       assert.ok(e.rights.usGovernment, at('a web text is a government’s own'));
       assert.deepEqual([book.edition.source, book.edition.id, book.edition.url], [e.web.source, e.web.id, e.web.url], at('edition'));
-      assert.match(book.edition.url, /^https:\/\/(history\.state\.gov\/historicaldocuments\/frus\d{4}\w*\/d\d+|www\.archives\.gov\/milestone-documents\/[\w-]+)$/, at('edition url'));
+      assert.match(book.edition.url, /^https:\/\/(history\.state\.gov\/historicaldocuments\/frus\d{4}\w*\/d\d+|www\.archives\.gov\/milestone-documents\/[\w-]+|www\.reaganlibrary\.gov\/archives\/speech\/[\w-]+)$/, at('edition url'));
       assert.equal(book.edition.published, e.web.printed ?? e.published, at('the year of the printing'));
       assert.match(book.edition.licence, /A work of the United States Government\.$/, at('licence'));
     } else if (e.wikisource) {
@@ -974,7 +1008,12 @@ test('form: a book file stores each entity once and a term as its place and key;
   // and the D3 order's third batch (step 8, 23 December 2026): the Constitution of Japan, Urban II at Clermont, the Treaty of Tordesillas.
   // and step 8's ready list, batch 1 (23 December 2026): Marbury v. Madison, Brown v. Board of Education, Dred Scott v.
   // Sandford, Plessy v. Ferguson, the Homestead Act, the Dawes Act.
-  assert.equal(files.length, 82);
+  // and the D3 order's item 1, second batch (23 December 2026): the Emancipation Proclamation, the Bill of Rights of 1689, the Magna Carta, the Kellogg-Briand Pact.
+  // and batch 5 (23 December 2026): the Potsdam Protocol, the Yalta agreements, the Atlantic Charter, Kennedy's inaugural
+  // address, Reagan at the Brandenburg Gate.
+  // and BI-36's four books Claude translated (23 December 2026): Weber's two lectures, Politik als Beruf and Wissenschaft als Beruf,
+  // Zhou Daguan's Zhenla fengtu ji, and Sousa Santos's paper Para além do pensamento abissal (Beyond Abyssal Thinking).
+  assert.equal(files.length, 95);
   for (const f of files) {
     const text = readFileSync(join(BOOKS, f), 'utf8'), raw = JSON.parse(text);
     assert.ok(isCompact(raw), `${f}: the stored form`);
@@ -1147,9 +1186,20 @@ test('built: every term has valid offsets, a whole word, a known string of its e
   assert.ok(qids('decline-and-fall-1').has('Q70972') && !qids('decline-and-fall-1').has('Q142'));
   assert.ok(qids('wealth-of-nations-1').has('Q12548'), 'Smith’s Germany');
   assert.ok(qids('peloponnesian-war').has('Q5690'), 'Lacedaemon');
+  // The Kellogg-Briand Pact's French Republic is the Third Republic of 1928 by the shelf's decision (24 December 2026):
+  // the lake holds the name for present-day France too, and the mention counts are not left to choose between them.
+  assert.equal(termAt(book('kellogg-briand-pact'), 'c01-p01', 'French Republic')?.qid, 'Q70802', 'the Pact: French Republic');
   // (a paper on the Papers shelf studies its own day: RoW's table of 2016 names Italy, Greece, Egypt, France, Germany
   // and India, and the polycrisis paper's references Florence, Italy, all present-day states rightly)
-  for (const [e] of shelfBooks.filter(([e]) => e.shelf !== 'papers')) for (const q of ['Q38', 'Q41', 'Q79', 'Q142', 'Q183', 'Q668']) assert.ok(!qids(e.slug).has(q), `${e.slug}: no present-day state ${q}`);
+  // (Reagan’s remarks at the Brandenburg Gate of 12 June 1987 are of the present states’ own day too: his Italy and
+  // France, which “saw political and economic rebirth” after the war, are today’s, and the Germany the barriers “cut
+  // across” is the country as a whole, then two states; where he names West Germany the link is West Germany’s. Each
+  // allowance must be in use, so one that is no longer needed fails here.)
+  const OWN_DAY = { 'reagan-brandenburg-gate': ['Q38', 'Q142', 'Q183'] };
+  for (const [e] of shelfBooks.filter(([e]) => e.shelf !== 'papers')) for (const q of ['Q38', 'Q41', 'Q79', 'Q142', 'Q183', 'Q668']) {
+    if ((OWN_DAY[e.slug] || []).includes(q)) assert.ok(qids(e.slug).has(q), `${e.slug}: its allowance for the present-day state ${q} is in use`);
+    else assert.ok(!qids(e.slug).has(q), `${e.slug}: no present-day state ${q}`);
+  }
   // Review D2 (21 November 2026): Gibbon's Abyssinia is mostly the Aksumite kingdom of the 4th to 6th centuries
   // (Frumentius, Justinian's Negus, Abrahah), not the Ethiopian Empire of 1270 to 1975, now a polity whose click opens
   // the Omni-Map on those years; the shelf leaves the word untagged in Decline and Fall. Darwin's and Smith's Abyssinia

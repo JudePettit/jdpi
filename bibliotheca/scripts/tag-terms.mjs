@@ -74,7 +74,7 @@ import { ROOT, DATA, shelfEntry, readBook, writeBook, writeIndex } from './shelf
 import { caseCounts } from './text.mjs';
 import { translatedEntry } from './translated.mjs';
 import { ADOPTED } from './adopted.mjs';
-import { maskForTags } from '../lib/marks.js';
+import { tagMask } from '../lib/marks.js';
 
 export const LAKE = join(ROOT, 'lake', 'data');
 export const CAST_DIR = join(DATA, 'cast');
@@ -482,7 +482,7 @@ export const bookCounts = book => caseCounts(book.chapters.flatMap(c => c.paragr
 export function tagBook(book, index, { year = null, stats = newStats(), mask = null } = {}) {
   const counts = bookCounts(book);
   for (const c of book.chapters) for (const p of c.paragraphs) {
-    const t = mask ? mask(p.text) : p.text;
+    const t = mask ? mask(p.text, p) : p.text;
     if (t.length !== p.text.length) throw new Error(`${book.slug} ${p.id}: the mask changed the text's length`);
     p.terms = tagText(t, index, { year, stats, counts, id: p.id });
     stats.paragraphs++;
@@ -541,7 +541,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
     const year = book.work.published ?? book.era[1];
     // masked in the book's own scope: the manuscript's (its chapters are Persian) or plain (second readers, step 4: code 2)
     const scope = book.chapters.some(c => c.lang === 'fa') ? 'manuscript' : 'plain';
-    const stats = tagBook(book, index, { year, mask: s => maskForTags(s, { scope }) });
+    const stats = tagBook(book, index, { year, mask: tagMask(scope) });
     book.generated = new Date().toISOString();
     writeBook(book);
     writeIndex();

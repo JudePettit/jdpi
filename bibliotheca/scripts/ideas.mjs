@@ -263,6 +263,9 @@ export const IDEAS = [
   { q: 'Q826716', idea: 'catastrophism', books: {
     'origin-of-species': { at: { catastrophes: 'c11-p11' } },
   } },
+  { q: 'Q1841', idea: 'Catholicism', books: {
+    'bill-of-rights-1689': { words: ['popish religion', 'popery', 'papists', 'papist'] }, // the religion the Act shuts out of the Crown (c01-p09, c01-p18, c01-p36)
+  } },
   { q: 'Q191778', idea: 'celibacy', books: {
     'communist-manifesto': { at: { celibacy: 'c03-p15' } },
     'decline-and-fall-1': { words: ['celibacy'] },
@@ -742,6 +745,7 @@ export const IDEAS = [
   } },
   { q: 'Q22692', idea: 'freedom of speech', books: {
     'constitution-of-the-empire-of-japan': { at: { 'liberty of speech': 'c102-p13' } },
+    'bill-of-rights-1689': { words: ['freedome of speech'] }, // "the Freedome of Speech and Debates or Proceedings in Parlyament" (c01-p28)
     'decline-and-fall-3': { at: { 'freedom of speech': 'c28-p75' } },
     'decline-and-fall-5': { at: { 'liberty of speech': 'c49-p102' } },
     'on-liberty': { at: { 'liberty of speaking': 'c01-p16' } },
@@ -913,6 +917,7 @@ export const IDEAS = [
   { q: 'Q200303', idea: 'inheritance', books: {
     'communist-manifesto': { at: { 'right of inheritance': 'c02-p75' } },
     'decline-and-fall-4': { off: ['inheritance'], at: { 'laws of inheritance': 'c44-n212', 'law of inheritance': 'c44-p204', inheritance: 'c44-p177 c44-n184 c44-p195#1 c44-p195#2 c44-p195#3 c44-p196 c44-n197 c44-p204#2 c44-p204#3 c44-p204#4 c44-p204#5 c44-p204#6 c44-p210#1 c44-p210#2 c44-p289' } },
+    'magna-carta': { words: ['inheritance'] }, // the heir's inheritance and the widow's (chapters 2, 3 and 7)
     'reflections-on-the-revolution-in-france': { words: ['inheritance'], at: { 'law of inheritance': 'c02-p29' }, not: { inheritance: 'c10-p01' } },
     'wealth-of-nations-1': { at: { inheritance: 'c302-p03' } },
     'wealth-of-nations-2': { off: ['inheritance'], at: { inheritance: 'c407-p43' } },
@@ -930,6 +935,7 @@ export const IDEAS = [
     'decline-and-fall-5': { off: ['interest'], at: { interest: 'c50-p189 c53-p09' } },
     'decline-and-fall-6': { off: ['interest'] },
     'economic-consequences-of-the-peace': { off: ['interest'], at: { interest: 'c02-p30#1 c02-p30#2 c05-n115 c05-p120 c05-p124 c05-p125#1 c05-p125#2 c05-p125#5 c05-p125#6 c05-p125#7 c05-p125#9 c05-n213#1 c05-p266 c05-n268 c07-p27 c07-n48 c07-p56 c07-p62 c07-n69#2' } },
+    'magna-carta': { words: ['interest'] }, // a debt to the Jews shall not bear interest while the heir is under age (chapter 10)
     'natural-value': { words: ['interest'], not: { interest: 'c00-p11 c00-p15 c00-p62#1 c107-p01#1 c107-p01#2 c107-p01#3 c107-p03 c110-p11#1 c110-p11#4 c201-p05 c201-p06 c201-p09 c203-p03 c203-p04 c204-p03 c205-p07 c206-p07 c207-p02 c317-n19#3 c410-p09 c505-p05 c509-p06#1 c509-p07 c511-p01#4 c602-p07 c603-p07 c101-p03 c106-p02 c110-p11#2 c110-p11#3 c110-p11#5 c110-p19 c111-p02#1 c111-p02#2 c511-p09#3 c602-p06#1 c602-p06#2 c509-p06#2' } },
     'positive-theory-of-capital': { words: ['interest'], not: { interest: 'c00-p42#1 c101-p19 c102-p08#1 c102-p08#2 c202-p06 c203-p11 c302-p05#1 c302-p05#2 c404-p12 c406-n04 c407-p02 c601-p18#2 c606-p03 c703-n13#10 c704-p04 c704-n30#4 c00-p37 c106-p23', Interest: 'c02-p02#2' } },
     'reflections-on-the-revolution-in-france': { off: ['interest'], at: { interest: 'c09-p06#1 c09-p06#2 c12-p12 c12-p21' } },
@@ -1551,6 +1557,9 @@ export const IDEAS = [
   { q: 'Q164142', idea: 'protectorate', books: {
     'economic-consequences-of-the-peace': { at: { protectorates: 'c04-p42' } },
   } },
+  { q: 'Q23540', idea: 'Protestantism', books: {
+    'bill-of-rights-1689': { words: ['protestant religion', 'protestants'] }, // the religion the Act settles (c01-p03, c01-p09, c01-p18, c01-p26, c01-p36)
+  } },
   { q: 'Q17946', idea: 'public opinion', books: {
     'capital-and-interest': { words: ['public opinion'] },
     'decline-and-fall-1': { words: ['public opinion'] },
@@ -1708,6 +1717,7 @@ export const IDEAS = [
   } },
   { q: 'Q103350', idea: 'serfdom', books: {
     'communist-manifesto': { words: ['serfs', 'serf'], at: { serfdom: 'c01-p56' } },
+    'magna-carta': { words: ['villein'] }, // a villein amerced saving his wainage (chapter 20)
     'reflections-on-violence': { at: { serfdom: 'c105-p109' } },
     'wealth-of-nations-1': { words: ['villanage'], at: { villains: 'c302-p12' } },
     'what-is-property': { words: ['villeins', 'serfs', 'serf'] },
@@ -1740,6 +1750,7 @@ export const IDEAS = [
     'decline-and-fall-4': { words: ['domestic slavery', 'slavery'], not: { slavery: 'c39-p17 c40-p158#2 c41-p47 c48-p51 c48-p62' } },
     'decline-and-fall-5': { words: ['slavery'], not: { slavery: 'c49-p55#1 c49-p138 c56-p87 c57-p02' } },
     'decline-and-fall-6': { words: ['domestic slavery', 'slavery'], not: { slavery: 'c67-p49 c70-p126' } },
+    'emancipation-proclamation': { words: ['slaves'] }, // "all persons held as slaves" (c01-p04, c01-p08): the condition the proclamation ends
     'gettysburg-and-second-inaugural': { words: ['slavery'] },
     'natural-value': { at: { slavery: 'c00-p44' } },
     'on-liberty': { words: ['slavery'], not: { slavery: 'c02-p25' } },
@@ -1776,6 +1787,7 @@ export const IDEAS = [
     'wealth-of-nations-2': { words: ['stamp duties', 'stamp duty'] },
   } },
   { q: 'Q1365383', idea: 'standing army', books: {
+    'bill-of-rights-1689': { words: ['standing army'] },
     'decline-and-fall-1': { at: { 'standing force': 'c01-p86' } },
     'decline-and-fall-5': { at: { 'standing force': 'c56-n123', 'standing army': 'c52-p45' } },
     'decline-and-fall-6': { at: { 'standing force': 'c67-p23' } },
@@ -1949,6 +1961,7 @@ export const IDEAS = [
     'decline-and-fall-6': { at: { transubstantiation: 'c59-p107' } },
   } },
   { q: 'Q160128', idea: 'treason', books: {
+    'bill-of-rights-1689': { words: ['treason'] }, // "Tryalls for High Treason" (c01-p12, c01-p30)
     'common-sense': { words: ['treason'] },
     'decline-and-fall-1': { words: ['treasons', 'treason'] },
     'decline-and-fall-2': { words: ['treason'] },

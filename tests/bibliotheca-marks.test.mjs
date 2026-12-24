@@ -23,6 +23,9 @@ const pad2 = n => String(n).padStart(2, '0');
 const served = Object.fromEntries(servedTranslated().map(t => [t.slug, expandBook(read(join(BOOKS, `${t.slug}.json`)))]));
 const edict = served['diocletian-edict'], stars = served['suwar-al-kawakib-columbia-ms-or-442'];
 const xunzi = served['xunzi-four-chapters'], salt = served['salt-and-iron-1'];
+// on the shelf since 23 December 2026 (BI-36): Weber's two lectures and the Zhenla fengtu ji (English under CC BY-SA 4.0), and
+// the Sousa Santos paper (its original and its English under CC BY 4.0, the licence route)
+const politik = served['weber-politik-als-beruf'], wissenschaft = served['weber-wissenschaft-als-beruf'], zhenla = served['zhenla-fengtu-ji'], paper = served['beyond-abyssal-thinking'];
 
 // ---- The labels (the architect's specification 2.3; the Edict's is the design's l.88). Changed in step 4 round 3 to
 // their new true wording, by the main session's rulings: R3 names [row oN] and [outside n] in the manuscript key and
@@ -41,11 +44,16 @@ const STARS_LABEL = `This English, with its introduction, notes and descriptions
 const CHINESE_TAIL = 'The Chinese text is from Chinese Wikisource under CC BY-SA 4.0; credits, revisions and changes are given below the text. The English is offered under CC BY-SA 4.0.';
 const XUNZI_LABEL = `This English, with its introduction, notes and glossaries, was made by Claude, an AI model, for Vitruvian Manager on 25 November 2026, from the Sibu congkan (四部叢刊) facsimile of the Li family's reproduction of a Song print (景上海涵芬樓藏黎氏景宋刊本), as typed on Chinese Wikisource. It is a selection: chapters 9, 10, 15 and 23. The Chinese is Wikisource's typing, marked there as not yet proofread; AI readers compared 2 of its 163 pages with the scan. It has not been checked by a scholar of Classical Chinese; the readers who checked it were also AI models. ⟨?⟩ marks a doubtful word or reading, explained in the passage's notes. Chapter numbers are the work's own; passage numbers, marked VM, are Vitruvian Manager's. ${CHINESE_TAIL}`;
 const SALT_LABEL = `This English, with its introduction, notes and glossaries, was made by Claude, an AI model, for Vitruvian Manager on 25 November 2026, from the Sibu congkan facsimile of a Ming print (景長沙葉氏觀古堂藏明刊本) as typed on Chinese Wikisource (revision 2653286). It is a selection: book 1 (juan 1), chapters 1 to 6. The Chinese is Wikisource's typing, marked there as not yet proofread; AI readers compared 7 of its 37 pages with the scan. It has not been checked by a scholar of Classical Chinese; the readers who checked it were also AI models. ⟨?⟩ marks a doubtful word or reading, explained in the passage's notes. Words in square brackets, such as [The Literati continue.], are Vitruvian Manager's additions. Chapter numbers are the work's own; passage numbers, marked VM, are Vitruvian Manager's. ${CHINESE_TAIL}`;
+// the four of 23 December 2026 (BI-36), as the reader makes them
+const POLITIK_LABEL = `This English, with its introduction, notes and glossaries, was made by Claude, an AI model, for Vitruvian Manager on 23 December 2026, from the German of the first edition (Munich and Leipzig: Duncker & Humblot, 1919) as transcribed on German Wikisource (revision 3778108). The German is Wikisource's typing, marked there as finished (level 4, proofread twice); AI readers compared single words or places with the scans on 9 of its 65 text pages. It has not been checked by a scholar of German; the readers who checked it were also AI models. Words between asterisks, *so*, are Weber's emphasis (letter-spaced in the 1919 print), marked the same way in the German and the English. ⟨?⟩ marks a doubtful word or reading and ⟨gap⟩ a gap in the source, each explained in the passage's notes. Words in square brackets, such as [the statute of the Guelf party], are Vitruvian Manager's additions. The lecture has no chapters of its own: its parts and passage numbers, marked VM, are Vitruvian Manager's, and p. gives the page of the 1919 print. The German text is from German Wikisource under CC BY-SA 4.0; credits, revisions and changes are given below the text. The English is offered under CC BY-SA 4.0.`;
+const WISSENSCHAFT_LABEL = `This English, with its introduction, notes and glossaries, was made by Claude, an AI model, for Vitruvian Manager on 23 December 2026, from the first edition of Max Weber's Wissenschaft als Beruf (München und Leipzig: Duncker & Humblot, 1919) as transcribed on German Wikisource (revision 1865926). The German is Wikisource's typing, marked there as finished (level 4, proofread twice); AI readers compared 3 of its 35 pages with the scans. It has not been checked by a scholar of German; the readers who checked it were also AI models. Words between asterisks, *so*, are Weber's emphasis (letter-spaced in the 1919 print), marked the same way in the German and the English. ⟨?⟩ marks a doubtful word or reading, explained in the passage's notes. The lecture has no chapters of its own: its parts and passage numbers, marked VM, are Vitruvian Manager's, and p. gives the page of the 1919 print. The German text is from German Wikisource under CC BY-SA 4.0; credits, revisions and changes are given below the text. The English is offered under CC BY-SA 4.0.`;
+const ZHENLA_LABEL = `This English, with its introduction, notes and glossaries, was made by Claude, an AI model, for Vitruvian Manager on 23 December 2026, from the Siku quanshu copy of the text (欽定四庫全書, 文淵閣本) as typed on Chinese Wikisource (revision 14234104). The Chinese is Wikisource's typing, marked there as not yet proofread; AI readers compared 16 of its 16 pages with the scan. It has not been checked by a scholar of Classical Chinese; the readers who checked it were also AI models. ⟨?⟩ marks a doubtful word or reading, explained in the passage's notes. The section headings are the copy's own, but not their numbers: the section numbers (§, the preface 0), the four parts and the passage numbers, marked VM, are Vitruvian Manager's. The Chinese text is from Chinese Wikisource under CC BY-SA 4.0; credits, revisions and changes are given below the text. The English is offered under CC BY-SA 4.0.`;
+const PAPER_LABEL = `This English, with its introduction, notes and glossaries, was made by Claude, an AI model, for Vitruvian Manager on 23 December 2026, from the Portuguese text of Boaventura de Sousa Santos, “Para além do Pensamento Abissal: Das linhas globais a uma ecologia de saberes”, Revista Crítica de Ciências Sociais 78 (October 2007), pp. 3-46, as OpenEdition Journals gives it (https://journals.openedition.org/rccs/753, DOI 10.4000/rccs.753). The Portuguese is the publisher's own web text, not a typing of a scan; a script found each of its 60 paragraphs and 61 notes again in the page's text, and 2,196 of its 2,219 stretches of 40 letters in the text of the print PDF, the other 23 at page turns. It has not been checked by a scholar of Portuguese; the readers who checked it were also AI models. The Portuguese of the author's key terms stands in round brackets beside the English at its first use in each part. The author's note calls are written [^1] ([^*] for the title note) in the English and the Portuguese; his notes follow the passages of each part, and the years in square brackets in the reference list are his. Words between <i> and </i> are the author's italics, written so in the English and the Portuguese. The reference list is kept as printed; only its Portuguese bibliographic words are put into English. Words the author quotes from other writers are put into English from his Portuguese, not taken from the works he cites. ⟨?⟩ marks a doubtful word or reading, explained in the passage's notes. Words in square brackets, such as [pensamento abissal], are Vitruvian Manager's additions. The parts follow the paper's own sections and subsections, under its headings, except the first two (“Title and abstract” and “Opening”), whose headings are Vitruvian Manager's; the passage numbers, marked VM, are Vitruvian Manager's, p. gives the page of the 2007 print, and each of the author's notes keeps his number. Translated from: Boaventura de Sousa Santos, “Para além do Pensamento Abissal: Das linhas globais a uma ecologia de saberes”, Revista Crítica de Ciências Sociais 78 (October 2007), pp. 3-46, https://journals.openedition.org/rccs/753 (https://doi.org/10.4000/rccs.753), used under the Creative Commons Attribution 4.0 International licence (https://creativecommons.org/licenses/by/4.0/). This is a translation into English made by Claude, an AI model, for Vitruvian Manager on 23 December 2026; changes were made (see the list). The author and the journal did not make, check or endorse it. This English is offered under CC BY 4.0, with the credit above.`;
 
 test('marks-label-facts: the four served books carry the pinned labels, with every fact their records check', () => {
   assert.equal(KEY_MANUSCRIPT.text, KEY_MANUSCRIPT_TEXT, 'the manuscript key as specified');
   assert.equal(bracketSentence({ kind: 'not-on-page' }), NOT_ON_PAGE, 'the not-on-page sentence as specified');
-  for (const [book, want] of [[edict, EDICT_LABEL], [stars, STARS_LABEL], [xunzi, XUNZI_LABEL], [salt, SALT_LABEL]]) {
+  for (const [book, want] of [[edict, EDICT_LABEL], [stars, STARS_LABEL], [xunzi, XUNZI_LABEL], [salt, SALT_LABEL], [politik, POLITIK_LABEL], [wissenschaft, WISSENSCHAFT_LABEL], [zhenla, ZHENLA_LABEL], [paper, PAPER_LABEL]]) {
     const L = aiLabel(book);
     assert.equal(L.text, want, `${book.slug}: the label`);
     assert.equal(L.text, [L.first, L.selection, L.original, L.extra, L.notChecked, L.afterCheck, L.key, L.numbering, L.licences].filter(Boolean).join(' '), `${book.slug}: the parts in order`);
@@ -57,14 +65,19 @@ test('marks-label-facts: the four served books carry the pinned labels, with eve
 
 test('marks-label-facts: the English\'s licence is in the label only where the owner decided one (the Chinese books, 5 December 2026)', () => {
   assert.equal(M.ENGLISH_CC_BY_SA, 'The English is offered under CC BY-SA 4.0.');
-  for (const b of [xunzi, salt]) {
+  for (const b of [xunzi, salt, politik, wissenschaft, zhenla]) {
     const L = aiLabel(b);
     assert.ok(L.licences.endsWith(M.ENGLISH_CC_BY_SA), `${b.slug}: the label's licences end with the English's`);
     assert.ok(L.text.endsWith(M.ENGLISH_CC_BY_SA), `${b.slug}: the label ends with it`);
   }
   for (const b of [edict, stars]) assert.ok(!aiLabel(b).text.includes('The English is offered'), `${b.slug}: no licence for its English`);
+  // the paper's English is offered under CC BY 4.0, after the credit its licence asks for (the record's own sentence, BI-36)
+  assert.equal(M.ENGLISH_CC_BY, 'This English is offered under CC BY 4.0, with the credit above.');
+  assert.ok(aiLabel(paper).licences.endsWith(M.ENGLISH_CC_BY) && aiLabel(paper).text.endsWith(M.ENGLISH_CC_BY), 'the paper: the label ends with its English\'s licence');
+  assert.ok(aiLabel(paper).licences.startsWith('Translated from: '), 'the paper: the credit comes first');
   // a licence the label has no sentence for throws, as an unknown text licence does
-  assert.throws(() => aiLabel({ ...xunzi, rights: { ...xunzi.rights, english: { ...xunzi.rights.english, licence: 'CC BY 4.0' } } }), /licen/i);
+  // (CC BY 4.0 has its sentence since 23 December 2026, the Sousa Santos paper's: a licence with none is CC BY-NC)
+  assert.throws(() => aiLabel({ ...xunzi, rights: { ...xunzi.rights, english: { ...xunzi.rights.english, licence: 'CC BY-NC 4.0' } } }), /licen/i);
 });
 
 // ---- No mark says a person checked what no person checked.
@@ -91,7 +104,7 @@ test('marks-no-human-claim: no mark, label or byline says a person, a scholar or
     ...['vm-addition', 'editor-conjecture', 'not-on-page'].map(kind => bracketSentence({ kind, example: '[A word.]', by: 'An Editor', scope: 'chapter 1' })),
     ...KEYS.map(k => k.text),
   ];
-  const books = [edict, stars, xunzi, salt];
+  const books = [edict, stars, xunzi, salt, politik, wissenschaft, zhenla, paper];
   for (const b of books) all.push(...Object.values(aiLabel(b)).flatMap(v => strings(v)));
   const bad = all.filter(claims);
   assert.deepEqual(bad, [], 'a claim of a human check');
@@ -104,7 +117,7 @@ test('marks-no-human-claim: no mark, label or byline says a person, a scholar or
 });
 
 test('marks-doubt-key: each book takes the key of exactly its signs; a set no key lists throws', () => {
-  const books = [edict, stars, xunzi, salt];
+  const books = [edict, stars, xunzi, salt, politik, wissenschaft, zhenla, paper];
   const setOf = xs => [...new Set(xs)].sort();
   for (const b of books) {
     assert.deepEqual(setOf(keyFor(b.marksUsed).kinds), setOf(b.marksUsed), `${b.slug}: the key's kinds are its signs`);
@@ -345,6 +358,11 @@ test('rights: a translator of kind ai is left out, and the English carries no li
     assert.deepEqual(b.rights.english, cc, `${b.slug}: the decided licence on the English`);
     assert.ok(!JSON.stringify(b).includes('©'), `${b.slug}: no ©`);
   }
+  // the books of 23 December 2026 (BI-36): the same licence, decided that day under the owner's delegation; the paper's
+  // English under CC BY 4.0, as its original is, with the credit (the licence route)
+  for (const b of [politik, wissenschaft, zhenla]) assert.deepEqual(b.rights.english, { ...cc, decided: '2026-12-23' }, `${b.slug}: the decided licence on the English`);
+  assert.deepEqual(paper.rights.english, { licence: 'CC BY 4.0', url: 'https://creativecommons.org/licenses/by/4.0/', decided: '2026-12-23' }, 'the paper: CC BY 4.0 on the English');
+  assert.ok(checkTranslated(fixture({ rights: { english: { licence: 'CC BY 4.0', url: 'https://creativecommons.org/licenses/by/4.0/', decided: '2026-12-23' } } }), YEAR).blocks.some(b => /CC BY 4\.0 goes only with an original under CC BY/.test(b)), 'CC BY 4.0 on the English of a public-domain original blocks');
 });
 test('rights: a person the owner decided carries no words into the text is left out of the rule, by name, with the day and the reason (rights.notCarried)', () => {
   const ed = [{ name: 'An Editor', role: 'series editor', died: 1959 }];
@@ -420,7 +438,12 @@ test('rights: the Edict is cleared by the rule as its record states', () => {
   assert.deepEqual([edict.rights.us, edict.rights.uk, edict.rights.eu], ['pd', 'pd', 'pd'], 'as its record states');
   const s = checkTranslated(stars);
   assert.deepEqual(s.blocks, [], 'the Fixed Stars: no blocks');
-  for (const b of [xunzi, salt]) assert.deepEqual(checkTranslated(b).blocks, [], `${b.slug}: no blocks`);
+  for (const b of [xunzi, salt, politik, wissenschaft, zhenla, paper]) assert.deepEqual(checkTranslated(b).blocks, [], `${b.slug}: no blocks`);
+  // the paper is cleared by the licence route (its author is living): no term reckoned, no finding stated
+  assert.deepEqual([checkTranslated(paper).us, checkTranslated(paper).uk, checkTranslated(paper).eu], [null, null, null], 'the paper: no public-domain finding');
+  assert.ok(checkTranslated(paper).reasons.some(r => r.startsWith('CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), stated on https://journals.openedition.org/rccs/753')), checkTranslated(paper).reasons.join(' | '));
+  assert.ok(checkTranslated({ ...paper, rights: { ...paper.rights, licence: { ...paper.rights.licence, name: 'CC BY-NC 4.0' } } }).blocks.length, 'a licence that is not CC BY blocks');
+  assert.ok(checkTranslated({ ...paper, rights: { ...paper.rights, attribution: { ...paper.rights.attribution, authors: ['Another'] } } }).blocks.length, 'a credit to another author blocks');
   assert.ok(!['us', 'uk', 'eu'].some(k => k in stars.rights), 'the Fixed Stars states no finding (so it shows no badge)');
 });
 

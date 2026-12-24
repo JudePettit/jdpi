@@ -363,7 +363,8 @@ function renderBookFront() {
   $('#book-meta').innerHTML = [ai ? `<span><b>${nc}</b> ${unitWord(b, nc)}</span>` : `<span>${contentsLine(S.chapters, shelfOf(b))}</span>`,
     `<span><b>${fmt(words)}</b> ${ai && b.manuscript ? esc(WORDS_PROSE) : 'words'}</span>`, ai && !terms.n ? '' : `<span><b>${fmt(terms.n)}</b> terms · <b>${terms.distinct}</b> entries</span>`,
     b.work?.written != null ? `<span>Written <b>${esc(year(b.work.written))}</b>${b.work.published != null ? `, published <b>${esc(year(b.work.published))}</b>` : ''}</span>` : '',
-    ai ? (pd(b.rights?.us) && pd(b.rights?.uk) ? `<span>${esc(ORIGINAL_BADGE)} <b>US · UK${euPd(b.rights) ? ' · EU' : ''}</b></span>` : '')
+    ai ? (pd(b.rights?.us) && pd(b.rights?.uk) ? `<span>${esc(ORIGINAL_BADGE)} <b>US · UK${euPd(b.rights) ? ' · EU' : ''}</b></span>`
+      : b.rights?.licence ? `<span>${esc(LICENCE_CHIP)} <b>${esc(b.rights.licence.name)}</b></span>` : '') // (a translated paper under CC BY: BI-36)
     : pd(b.rights?.us) && pd(b.rights?.uk) ? (b.rights.usGovernment
       ? `<span>Public domain <b>US</b> · <b>UK · EU</b> by the comparison of terms</span>`
       : unknownDeaths(b.rights)
@@ -599,12 +600,15 @@ function translatedSources(b, checked, stills = '') {
   // the manuscript's own pictures and, in the same paragraph, its pages shown as stills (one "Pictures." paragraph)
   if (b.pictures) text.push(`<p${stills ? ' id="src-stills"' : ''}><b>${esc(PICTURES_HEAD)}</b> ${esc(b.pictures.credit)}${stills ? ` ${stills}` : ''}</p>`);
   else if (e.textLicence) {
-    const pages = e.pages?.length ? e.pages.map(p => ({ label: p.juan ?? p.label, url: p.url, revision: p.revision })) : [{ url: e.url, revision: e.revision }];
-    const segs = textCcBySa({ indexUrl: e.pages?.length ? e.url : null, indexRevision: e.pages?.length ? e.revision : null, contentsUrl: e.contents?.url ?? null, contentsRevision: e.contents?.revision ?? null, pages, licenceUrl: e.textLicence.url, changes: e.changes || [] });
+    // (a one-page edition may name its page, "work page", and its index page: Weber's lectures, BI-36)
+    const pages = e.pages?.length ? e.pages.map(p => ({ label: p.juan ?? p.label, url: p.url, revision: p.revision })) : [{ label: e.pageName, url: e.url, revision: e.revision }];
+    const segs = textCcBySa({ indexUrl: e.pages?.length ? e.url : e.index?.url ?? null, indexRevision: e.pages?.length ? e.revision : e.index?.revision ?? null, contentsUrl: e.contents?.url ?? null, contentsRevision: e.contents?.revision ?? null, pages, licenceUrl: e.textLicence.url, changes: e.changes || [], source: e.source });
     text.push(`<p><b>Text.</b> ${segs.map(s => (s.href ? link(s.href, s.text) : esc(s.text))).join('')}</p>`);
   } else if (e.credit) text.push(`<p><b>Text.</b> ${e.url ? link(e.url, e.credit) : esc(e.credit)}</p>`);
   if (b.originalKey?.text) text.push(`<p><b>${esc(ORIGINAL_KEY_HEAD(b.originalKey.editor))}</b> ${originalHtml(b.originalKey.text)}</p>`); // Mommsen's italic shown as italic, as in the originals
   const rights = r.images != null ? esc(PICTURES_RIGHTS(r))
+    // an original used under CC BY (the Sousa Santos paper, BI-36): its credit, as a paper's, then the basis
+    : r.licence ? `${licensedCredit(r).map(s => (s.href ? link(s.href, s.text) : esc(s.text))).join('')} ${esc(r.basis || '')}${checked ? ` Checked ${esc(checked)}.` : ''}`
     : `${esc(rightsOriginal(names, r))}${r.basis ? ` ${esc(r.basis)}` : ''}${checked ? ` Checked ${esc(checked)}.` : ''}${euSentence(r, EU_ORIGINAL_SUBJECT(names))}`;
   return `${text.join('\n')}
     <p id="src-translation"><b>${esc(TRANSLATION_HEAD)}</b> <span>${esc(aiLabel(b).text)}</span></p>

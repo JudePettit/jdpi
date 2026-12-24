@@ -503,6 +503,37 @@
           "motion": { "kind": "pan", "from": [30, 50, 1.04], "to": [70, 50, 1.1], "seconds": 24 } }
       ]
     },
+    "weber-politik-als-beruf": {
+      "pictures": [
+        { "id": "weber-gottmann-1918", "place": "front", "file": "File:Max Weber, 1918.jpg", "basis": "pd-old", "titleFrom": "description",
+          "alt": "Max Weber in 1918, photographed by Ernst Gottmann",
+          "died": [{ "name": "Ernst Gottmann", "year": 1932, "source": "https://www.wikidata.org/wiki/Q51138400" }],
+          "motion": { "kind": "pan", "from": [50, 30, 1.04], "to": [50, 20, 1.14], "seconds": 22 } }
+      ]
+    },
+    "weber-wissenschaft-als-beruf": {
+      "pictures": [
+        { "id": "weber-lauenstein-1917", "place": "front", "file": "File:Max Weber 1917.jpg", "basis": "pd-old", "titleFrom": "description",
+          "alt": "Max Weber, in a hat, at the Lauenstein conference in 1917, with Ernst Toller in the background, photographed by Alfred Bischoff",
+          "died": [{ "name": "Alfred Bischoff", "year": 1946, "source": "https://www.wikidata.org/wiki/Q28105692" }],
+          "motion": { "kind": "pan", "from": [45, 45, 1.04], "to": [47, 25, 1.14], "seconds": 22 } }
+      ]
+    },
+    "zhenla-fengtu-ji": {
+      "pictures": [
+        { "id": "zhenla-ncl-1544", "place": "front", "file": "File:NCL-15246-0012 真臘風土記.pdf", "leaf": 3, "basis": "pd-art",
+          "alt": "The first page of the Zhenla fengtu ji, with its title and the words 元周達觀撰, 'written by Zhou Daguan of the Yuan', in a print of 1544 held by the National Central Library, Taipei",
+          "died": [{ "name": "周達觀", "year": 1346, "source": "https://www.wikidata.org/wiki/Q197958" }],
+          "motion": { "kind": "pan", "from": [50, 30, 1.04], "to": [65, 30, 1.14], "seconds": 22 } }
+      ]
+    },
+    "beyond-abyssal-thinking": {
+      "pictures": [
+        { "id": "sousa-santos-unb-2016", "place": "front", "file": "File:Boaventura de Sousa Santos 3.jpg", "basis": "cc", "titleFrom": "description",
+          "alt": "Boaventura de Sousa Santos, the paper's author, at a table behind a card reading 'Prof. Boaventura de Sousa Santos, Universidade de Coimbra', at the University of Brasília on 28 October 2016, photographed by Mídia Ninja",
+          "motion": { "kind": "pan", "from": [45, 45, 1.04], "to": [42, 38, 1.14], "seconds": 22 } }
+      ]
+    },
     "suwar-al-kawakib-columbia-ms-or-442": {
       "motion": { "kind": "pan", "from": [50, 25, 1.04], "to": [50, 60, 1.1], "seconds": 26 },
       "pictures": [
@@ -799,6 +830,39 @@
           "motion": { "kind": "pan", "from": [50, 30, 1.04], "to": [50, 22, 1.14], "seconds": 22 } }
       ]
     },
+    "emancipation-proclamation": {
+      "pictures": [
+        { "id": "emancipation-proclamation-leaf-1", "place": "front", "file": "File:EmancipationProclamationPage1.jpg", "basis": "pd-art",
+          "alt": "The first leaf of the signed proclamation in the National Archives: “By the President of the United States of America: A Proclamation”, written out by hand, and the preliminary proclamation’s words quoted below it",
+          "died": [{ "name": "Abraham Lincoln", "year": 1865, "source": "https://www.wikidata.org/wiki/Q91" }],
+          "motion": { "kind": "pan", "from": [50, 15, 1.04], "to": [50, 50, 1.12], "seconds": 24 } }
+      ]
+    },
+    "bill-of-rights-1689": {
+      "pictures": [
+        { "id": "bill-of-rights-allegory-1803", "place": "front", "file": "File:Allegory of the English Bill of Rights.png", "basis": "pd-art", "unknownAuthor": true,
+          "alt": "An allegorical engraving of the Bill of Rights, dated 1803 on its file page: a helmeted Britannia holds a crown over William and Mary and shows them a scroll marked “Bill of Rights”, a child kneeling at her feet and ships at sea behind",
+          "died": [],
+          "motion": { "kind": "pan", "from": [40, 50, 1.04], "to": [55, 40, 1.16], "seconds": 24 } }
+      ]
+    },
+    "magna-carta": {
+      "pictures": [
+        { "id": "john-signs-the-great-charter", "place": "front", "file": "File:A Chronicle of England - Page 226 - John Signs the Great Charter.jpg", "basis": "pd-art",
+          "alt": "King John, crowned, seated at a table under an awning with the charter before him, barons in mail standing to the left and churchmen to the right: James William Edmund Doyle’s picture in A Chronicle of England (1864), printed in colour by Edmund Evans",
+          "died": [{ "name": "James William Edmund Doyle", "year": 1892, "source": "https://commons.wikimedia.org/wiki/Creator:James_William_Edmund_Doyle" },
+            { "name": "Edmund Evans", "year": 1905, "source": "https://commons.wikimedia.org/wiki/Creator:Edmund_Evans" }],
+          "motion": { "kind": "pan", "from": [40, 50, 1.04], "to": [62, 45, 1.14], "seconds": 22 } }
+      ]
+    },
+    "kellogg-briand-pact": {
+      "pictures": [
+        { "id": "kellogg-de-laszlo-1925", "place": "front", "file": "File:Portrait of Ambassador Frank B. Kellogg (by Philip Alexius de Laszlo) – National Portrait Gallery, Smithsonian Institution.jpg", "basis": "pd-art",
+          "alt": "Frank B. Kellogg, white-haired, seated in a scarlet academic gown over a dark suit, his hands on the arms of the chair: Philip de László’s portrait of 1925, painted in London as Kellogg left to become Secretary of State (National Portrait Gallery, Washington)",
+          "died": [{ "name": "Philip de László", "year": 1937, "source": "https://commons.wikimedia.org/wiki/Creator:Philip_Alexius_de_László" }],
+          "motion": { "kind": "pan", "from": [50, 25, 1.04], "to": [50, 20, 1.14], "seconds": 22 } }
+      ]
+    },
     "ten-days-that-shook-the-world": {
       "pictures": [
         { "id": "council-of-the-republic", "place": "front", "file": "File:Ten Days that Shook the World - Council of the Russian Republic.jpg", "basis": "pd-art",
@@ -1043,6 +1107,14 @@
           "died": [{ "name": "Rundle Burges Watson", "year": 1860, "source": "https://www.wikidata.org/wiki/Q18527735" }],
           "motion": { "kind": "pan", "from": [35, 50, 1.04], "to": [60, 45, 1.14], "seconds": 24 } }
       ]
+    },
+    "atlantic-charter": {
+      "pictures": [
+        { "id": "atlantic-charter-time-and-tide-map", "place": "front", "file": "File:The \"Time & Tide\" Map of the Atlantic Charter.jpg", "basis": "pd-art",
+          "alt": "MacDonald Gill’s pictorial map of the world of 1942, The “Time & Tide” Map of the Atlantic Charter: the Charter’s eight points printed in a long panel across the top under a rising sun, and below it the continents in colour, dotted with small drawings of people, ships and aircraft, a compass rose on the left and a band of flags along the foot, all within a decorated border",
+          "died": [{ "name": "MacDonald Gill", "year": 1947, "source": "https://www.wikidata.org/wiki/Q15997492" }],
+          "motion": { "kind": "pan", "from": [50, 30, 1.04], "to": [50, 60, 1.14], "seconds": 24 } }
+      ]
     }
   },
   "refused": [
@@ -1107,6 +1179,19 @@
     {"book": "treaty-of-nanking", "for": "the front", "file": "File:Treaty of Perpetual Peace and Friendship between China and Great Britain (Treaty of Nanking).pdf", "read": "2026-12-20", "why": "the only scan of the treaty on Commons, the copy held in Taipei, has the emblem of the Ministry of Foreign Affairs of the Republic of China printed faintly across every page (leaves 3 and 24 seen at 500 px): a modern mark over the treaty, so not a faithful reproduction of it alone"},
     {"book": "treaty-of-nanking", "for": "the front", "file": "File:The Signing of the Treaty of Nanking.jpg", "read": "2026-12-23", "why": "the engraving after Captain John Platt of the Bengal Volunteers (published 20 April 1846, Anne S. K. Brown Military Collection): its file page names the painter and gives him no death year, so pd-art cannot be shown (the same picture as reproduced in Arnold Wright's Twentieth Century Impressions of 1908, File:Tcitp d063 signing and sealing of the treaty of nanking.jpg, is Platt's too); Rundle Burges Watson's painting of the squadron saluting the treaty is taken instead"},
     {"book": "dawes-act", "for": "the front", "file": "File:Dawes Act - First Page.jpg", "read": "2026-12-23", "why": "the Act’s first page as engrossed: its file page names the 49th Congress as author and no person with a death year, so pd-art cannot be shown"},
-    {"book": "dawes-act", "for": "the front", "file": "File:Indian Land for Sale.jpg", "read": "2026-12-23", "why": "the Department of the Interior’s advertisement of 1911 offering allotted land for sale: its file page names the Department as author and no person with a death year, so pd-art cannot be shown; the Act has no picture"}
+    {"book": "dawes-act", "for": "the front", "file": "File:Indian Land for Sale.jpg", "read": "2026-12-23", "why": "the Department of the Interior’s advertisement of 1911 offering allotted land for sale: its file page names the Department as author and no person with a death year, so pd-art cannot be shown; the Act has no picture"},
+    {"book": "potsdam-protocol", "for": "the front (the Protocol's copies for the Presidential party)", "file": "File:File Unit List - Conference Reports, Protocols and Press Releases- Protocol of Proceedings - Copies for Presidential Party - DPLA - e3f5e0f30df9718431e48ae7211649c1.jpg", "read": "2026-12-23", "why": "the author given is the Office of the President (Truman's, 1945 to 1953), from the Truman Library: no artist with a year of death, and Truman died in 1972"},
+    {"book": "potsdam-protocol", "for": "the front (the British Chiefs of Staff at Berlin before the conference)", "file": "File:The Potsdam Conference, July 1945 TR2910.jpg", "read": "2026-12-23", "why": "the author given is a War Office official photographer, unnamed: an unknown author is taken only for a work before 1900"},
+    {"book": "potsdam-protocol", "for": "the front (Attlee returning to Potsdam)", "file": "File:80-G-700187 (25106372422).jpg", "read": "2026-12-23", "why": "the author given is the National Museum of the U.S. Navy, an institution: no artist with a year of death"},
+    {"book": "yalta-agreements", "for": "the front (the Agreement on Japan as signed)", "file": "File:YaltaAgreement (1945), en.png", "read": "2026-12-23", "why": "the author given is the Archive of Foreign Policy of the Russian Federation, an institution: no artist with a year of death (and of the three who signed it, Churchill died in 1965)"},
+    {"book": "yalta-agreements", "for": "the front (Stalin and Roosevelt at Livadia Palace)", "file": "File:The Yalta Conference, 1945 NAM240.jpg", "read": "2026-12-23", "why": "the author given is a War Office official photographer, unnamed: an unknown author is taken only for a work before 1900"},
+    {"book": "yalta-agreements", "for": "the front (Roosevelt and Churchill at Livadia Palace)", "file": "File:LC-USZ62-56505 (24669550296).jpg", "read": "2026-12-23", "why": "the author given is the National Museum of the U.S. Navy, for an Office of War Information photograph: no artist with a year of death"},
+    {"book": "atlantic-charter", "for": "the front (the Office of War Information's poster of the Charter)", "file": "File:Atlantic Charter OWI 50.jpg", "read": "2026-12-23", "why": "the author given is Winston Churchill, who died in 1965"},
+    {"book": "atlantic-charter", "for": "the front (Churchill's edited copy of the final draft)", "file": "File:Atlanticcharter2.png", "read": "2026-12-23", "why": "the author given is Churchill (\"Churchill blue\"), who died in 1965"},
+    {"book": "atlantic-charter", "for": "the front (Roosevelt and Churchill at the Sunday service on HMS Prince of Wales)", "file": "File:President Roosevelt and Winston Churchill seated on the quarterdeck of HMS PRINCE OF WALES for a Sunday service during the Atlantic Conference, 10 August 1941. A4816.jpg", "read": "2026-12-23", "why": "the author given is Leslie Cornish Priest, a Royal Navy official photographer, with no year of death on the file page"},
+    {"book": "atlantic-charter", "for": "the front (Churchill meets Roosevelt aboard the USS Augusta)", "file": "File:Atlantic charter.jpeg", "read": "2026-12-23", "why": "the file page gives no author: an unknown author is taken only for a work before 1900"},
+    {"book": "reagan-brandenburg-gate", "for": "the front (the President speaking at the Brandenburg Gate)", "file": "File:President Reagan giving a speech at the Berlin Wall, Brandenburg Gate, Federal Republic of Germany. June 12, 1987.jpg", "read": "2026-12-23", "why": "the author given is \"Reagan White House Photographs\", an office with no person's year of death"},
+    {"book": "reagan-brandenburg-gate", "for": "the front (the President and the party on the stand, from the National Archives)", "file": "File:Photograph of President Reagan giving a speech at the Berlin Wall, Brandenburg Gate, Federal Republic of Germany - NARA - 198585.jpg", "read": "2026-12-23", "why": "the file page gives no author: an unknown author is taken only for a work before 1900"},
+    {"book": "reagan-brandenburg-gate", "for": "the front (the speech at the Brandenburg Gate, from the DPLA)", "file": "File:President Ronald Reagan Making His Berlin Wall Speech at Brandenburg Gate West Berlin - DPLA - e5f32e4ef48546eeda83f863a08fef32.jpg", "read": "2026-12-23", "why": "the author given is the White House Photographic Office, an office with no person's year of death"}
   ]
 }

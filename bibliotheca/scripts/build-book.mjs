@@ -173,6 +173,7 @@ export const bookText = (entry, raw) => (entry.scan || entry.wikisource || entry
                a heading block that only carries the chapter on (the Gutenberg Gibbon cuts every chapter into "Part I",
                "Part II" …, which are no divisions of Gibbon's: its first group is the part's numeral, and any part after
                the first joins the chapter before); first and count: the numbers the chapters run through (checked);
+               missing: [n, …], numbers the work itself passes over (the Potsdam Protocol as signed has no section V);
                case 'text' sets a title printed in Title Case in sentence case too (a title in capitals always is);
                base: added to the chapters' numbers (100: chapter I is n = 101), when more than one section comes
                before them (Sorel's two introductions are 1 and 2);
@@ -669,8 +670,11 @@ export function splitWork(text, layout, stats = { notes: 0, unmarked: [] }) {
       list.forEach((c, i) => { if (c.num !== i + 1) throw new Error(`Book ${pn}: chapter ${i + 1} is missing or doubled`); });
     }
   } else {
-    const first = C.first ?? 1;
-    nums.forEach((c, i) => { if (c.num !== first + i) throw new Error(`chapter numbers run ${nums.map(x => x.num).join(', ')}: ${first + i} is missing or doubled`); });
+    // (missing: numbers the work itself passes over, so the run is checked without them: the Potsdam Protocol as signed
+    // has no section V, its Koenigsberg section being numbered VI)
+    const first = C.first ?? 1, missing = new Set(C.missing || []);
+    let want = first;
+    nums.forEach(c => { while (missing.has(want)) want++; if (c.num !== want) throw new Error(`chapter numbers run ${nums.map(x => x.num).join(', ')}: ${want} is missing or doubled`); want++; });
   }
   if (C.count != null && nums.length !== C.count) throw new Error(`${nums.length} numbered chapters found, the layout expects ${C.count}`);
   const thens = chapters.filter(c => c.then != null);
@@ -784,7 +788,7 @@ export function translatedRecord({ head, chapters, parts }) {
   if (!Array.isArray(h.editors)) fail('editors must be a list');
   if (!Array.isArray(h.era) || h.era.length !== 2 || !h.era.every(Number.isFinite)) fail('era must be two years');
   if (!Array.isArray(h.language?.original) || !h.language.original.every(l => l.name && l.code) || !h.language.scholarOf || h.language.english !== 'en-GB') fail('language');
-  if (!['ai-transcription', 'ai-reading', 'wikisource-typing'].includes(h.original?.madeBy) || !['editor', 'vm', 'none'].includes(h.original?.marks)) fail('original');
+  if (!['ai-transcription', 'ai-reading', 'wikisource-typing', 'wikisource-proofread', 'publisher-text'].includes(h.original?.madeBy) || !['editor', 'vm', 'none'].includes(h.original?.marks)) fail('original');
   if (!h.edition?.citation || !h.edition.source) fail('edition must have a citation and a source');
   if (!Array.isArray(h.apparatus) || !Array.isArray(h.marksUsed)) fail('apparatus and marksUsed must be lists');
   if (h.rights?.english !== null && !englishLicenceOk(h.rights?.english)) fail('rights.english must be null, or the licence the owner decided for the English (shelf.mjs ENGLISH_LICENCE) with the day of the decision');

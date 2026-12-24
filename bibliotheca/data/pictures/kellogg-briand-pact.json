@@ -1,0 +1,46 @@
+{
+ "slug": "kellogg-briand-pact",
+ "built": "2026-12-24",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "kellogg-de-laszlo-1925",
+   "place": "front",
+   "file": "File:Portrait of Ambassador Frank B. Kellogg (by Philip Alexius de Laszlo) – National Portrait Gallery, Smithsonian Institution.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Ambassador_Frank_B._Kellogg_(by_Philip_Alexius_de_Laszlo)_%E2%80%93_National_Portrait_Gallery,_Smithsonian_Institution.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Portrait_of_Ambassador_Frank_B._Kellogg_%28by_Philip_Alexius_de_Laszlo%29_%E2%80%93_National_Portrait_Gallery%2C_Smithsonian_Institution.jpg/500px-Portrait_of_Ambassador_Frank_B._Kellogg_%28by_Philip_Alexius_de_Laszlo%29_%E2%80%93_National_Portrait_Gallery%2C_Smithsonian_Institution.jpg",
+   "width": 500,
+   "height": 627,
+   "title": "Frank Billings Kellogg",
+   "author": "Philip de László",
+   "date": "1925",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Philip de László",
+     "year": 1937,
+     "source": "https://commons.wikimedia.org/wiki/Creator:Philip_Alexius_de_László"
+    }
+   ],
+   "bytes": 68075,
+   "read": "2026-12-24",
+   "alt": "Frank B. Kellogg, white-haired, seated in a scarlet academic gown over a dark suit, his hands on the arms of the chair: Philip de László’s portrait of 1925, painted in London as Kellogg left to become Secretary of State (National Portrait Gallery, Washington)",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     20,
+     1.14
+    ],
+    "seconds": 22
+   }
+  }
+ ]
+}

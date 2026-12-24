@@ -2,7 +2,10 @@
  "note": "The books that have a picture file in this folder; written by bibliotheca/scripts/build-pictures.mjs.",
  "books": [
   "anglo-irish-treaty",
+  "atlantic-charter",
   "balfour-declaration",
+  "beyond-abyssal-thinking",
+  "bill-of-rights-1689",
   "brown-v-board-of-education",
   "capital-and-interest",
   "common-sense",
@@ -20,6 +23,7 @@
   "diocletian-edict",
   "dred-scott-v-sandford",
   "economic-consequences-of-the-peace",
+  "emancipation-proclamation",
   "fourteen-points-address",
   "free-trade",
   "geographical-pivot-of-history",
@@ -29,6 +33,8 @@
   "j-accuse",
   "junius-pamphlet",
   "karl-marx-and-the-close-of-his-system",
+  "kellogg-briand-pact",
+  "magna-carta",
   "marbury-v-madison",
   "natural-value",
   "on-liberty",
@@ -60,8 +66,11 @@
   "washington-farewell-address",
   "wealth-of-nations-1",
   "wealth-of-nations-2",
+  "weber-politik-als-beruf",
+  "weber-wissenschaft-als-beruf",
   "what-is-property",
   "white-mans-burden",
-  "xunzi-four-chapters"
+  "xunzi-four-chapters",
+  "zhenla-fengtu-ji"
  ]
 }

@@ -1,0 +1,20 @@
+Inaugural Address, 20 January 1961: the cast — 4 names the lake does not know, seen at least twice (Wikidata: 0 requests, 44 answers from the cache)
+  resolved 0 into 0 records: 0 auto (fed to the lake), 0 review (fed once a human flips them); 1 unresolved; 3 skipped by the overrides
+  threshold 0.75; 4 overrides; era 1787–1961, names bound to 1961 (1961 for a name only a note uses)
+
+Auto: fed to the lake: 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 0, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+
+Skipped by the overrides: 3
+  "Americans" (4) → Q19128351 Americans: the American people ("a new generation of Americans"), not Krylov's opera
+  "God" (2) → Q302 Jesus Christ: God ("the hand of God", "Almighty God"), not Jesus Christ
+  "Vice" (2) → Q219646 Vicente Blasco Ibáñez: "Vice President Johnson", "Vice President Nixon": a word of the title, not Blasco Ibáñez
+
+Unresolved: 1
+  "Finally" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p12: [Finally], to those nations who would make themselves …

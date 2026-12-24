@@ -1,0 +1,46 @@
+{
+ "slug": "atlantic-charter",
+ "built": "2026-12-23",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "atlantic-charter-time-and-tide-map",
+   "place": "front",
+   "file": "File:The \"Time & Tide\" Map of the Atlantic Charter.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_%22Time_%26_Tide%22_Map_of_the_Atlantic_Charter.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/The_%22Time_%26_Tide%22_Map_of_the_Atlantic_Charter.jpg/500px-The_%22Time_%26_Tide%22_Map_of_the_Atlantic_Charter.jpg",
+   "width": 500,
+   "height": 387,
+   "title": "The \"Time & Tide\" Map of the Atlantic Charter",
+   "author": "Leslie MacDonald Gill George Philip & Son, Ltd The London Geographical Institute",
+   "date": "1942",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "MacDonald Gill",
+     "year": 1947,
+     "source": "https://www.wikidata.org/wiki/Q15997492"
+    }
+   ],
+   "bytes": 103428,
+   "read": "2026-12-23",
+   "alt": "MacDonald Gill’s pictorial map of the world of 1942, The “Time & Tide” Map of the Atlantic Charter: the Charter’s eight points printed in a long panel across the top under a rising sun, and below it the continents in colour, dotted with small drawings of people, ships and aircraft, a compass rose on the left and a band of flags along the foot, all within a decorated border",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.14
+    ],
+    "seconds": 24
+   }
+  }
+ ]
+}

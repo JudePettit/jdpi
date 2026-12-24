@@ -30,6 +30,11 @@ const EDICT = 'diocletian-edict', STARS = 'suwar-al-kawakib-columbia-ms-or-442';
 const held = TRANSLATED.filter(t => !t.served);
 const DECIDED = '2026-12-05';
 const CHINESE = ['xunzi', 'salt-and-iron'];
+// the four of 23 December 2026 (BI-36): Weber's two lectures (German Wikisource, proofread), the Zhenla fengtu ji (Chinese
+// Wikisource) and the Sousa Santos paper (the publisher's web text, on the Papers shelf, used under CC BY 4.0); their English
+// under CC BY-SA 4.0, the paper's under CC BY 4.0, decided that day under the owner's delegation
+const BI36 = ['weber-politik-als-beruf', 'weber-wissenschaft-als-beruf', 'zhenla-fengtu-ji', 'sousa-santos-paper'];
+const WEBER = BI36.slice(0, 2), PAPER = 'sousa-santos-paper', DECIDED_BI36 = '2026-12-23';
 
 // A built book with its parts: the served ones from bibliotheca/data, the held ones from their built folders.
 function load(t) {
@@ -68,7 +73,8 @@ test('contract: every field of the translated-book shape, in its order, and no o
     assert.equal(book.format, FORMAT);
     assert.equal(book.slug, t.slug);
     // every book stands on a shelf (step 5, BI-32); the ancient translations stay on Books until the Antiquity design
-    assert.equal(book.shelf, 'books', `${t.slug}: shelf`);
+    // (the Sousa Santos paper stands on Papers, as its record says: BI-36)
+    assert.equal(book.shelf, t.from === PAPER ? 'papers' : 'books', `${t.slug}: shelf`);
     assert.equal(book.attribution, null);
     assert.deepEqual(book.translator, { name: 'Claude', kind: 'ai', model: 'Claude', died: null, made: book.translator.made, reviewedBy: 'ai' });
     assert.match(book.translator.made, /^\d{4}-\d{2}-\d{2}$/);
@@ -78,17 +84,23 @@ test('contract: every field of the translated-book shape, in its order, and no o
     assert.deepEqual(book.marksUsed, MARK_KINDS.filter(k => book.marksUsed.includes(k)));
     // the English's own licence: the one the owner decided for the Chinese books (5 December 2026), none for the others
     if (CHINESE.includes(t.from)) assert.deepEqual(book.rights.english, { licence: 'CC BY-SA 4.0', url: ENGLISH_LICENCE.url, decided: DECIDED }, `${t.slug}: rights.english`);
+    else if (t.from === PAPER) assert.deepEqual(book.rights.english, { licence: 'CC BY 4.0', url: 'https://creativecommons.org/licenses/by/4.0/', decided: DECIDED_BI36 }, `${t.slug}: rights.english`);
+    else if (BI36.includes(t.from)) assert.deepEqual(book.rights.english, { licence: 'CC BY-SA 4.0', url: ENGLISH_LICENCE.url, decided: DECIDED_BI36 }, `${t.slug}: rights.english`);
     else assert.equal(book.rights.english, null, `${t.slug}: rights.english`);
     // nothing is cut from the notes since 5 December 2026, so no count of redactions is served
     assert.ok(Number.isInteger(book.counts.paragraphs) && !('redactions' in book.counts) && book.counts.signs.english, `${t.slug}: counts`);
     assert.deepEqual(book.parts, { dir: `parts/${t.slug}/`, chapters: book.chapters.map(c => c.n) });
     assert.match(book.generated, /^\d{4}-\d{2}-\d{2}T/);
     for (const c of book.chapters) {
-      assert.deepEqual(Object.keys(c), ['n', 'key', 'heading', 'title', ...(t.from === 'fixed-stars' ? [] : ['titleOriginal']), 'lang', 'words', ...(t.from === 'fixed-stars' ? ['pages'] : []), 'paragraphs'], `${t.slug} chapter ${c.n}`);
+      // (no original title where the heading is Vitruvian Manager's: the Weber lectures' parts, the paper's first two)
+      const vmHeading = t.from === 'fixed-stars' || WEBER.includes(t.from) || (t.from === PAPER && c.n < 2);
+      assert.deepEqual(Object.keys(c), ['n', 'key', 'heading', 'title', ...(vmHeading ? [] : ['titleOriginal']), 'lang', 'words', ...(t.from === 'fixed-stars' ? ['pages'] : []), 'paragraphs'], `${t.slug} chapter ${c.n}`);
       for (const p of c.paragraphs) {
         assert.ok(inOrder(Object.keys(p), PARA) && ['id', 'kind', 'text', 'terms', 'ref'].every(k => k in p), `${p.id}: its fields ${Object.keys(p)}`);
         assert.ok(T_KINDS.includes(p.kind), `${p.id}: kind ${p.kind}`);
-        if (t.from !== 'fixed-stars') assert.equal(p.kind, 'para', `${p.id}: only the Fixed Stars has rows, notes and gaps`);
+        // (the paper's author's notes, cNN-nNN, and its references, c13-rNNN, are set as notes: BI-36)
+        if (t.from === PAPER) assert.ok(p.kind === 'para' ? /^c\d{2}-p\d{2}$/.test(p.id) : p.kind === 'note' && /^c\d{2}-(n\d{2}|r\d{3})$/.test(p.id), `${p.id}: the paper's text, or its notes and references set as notes`);
+        else if (t.from !== 'fixed-stars') assert.equal(p.kind, 'para', `${p.id}: only the Fixed Stars has rows, notes and gaps`);
         else assert.ok('page' in p && 'seg' in p, `${p.id}: page and seg`);
       }
     }
@@ -147,6 +159,23 @@ test('contract: every field of the translated-book shape, in its order, and no o
   const xz = byFrom('xunzi'), salt = byFrom('salt-and-iron');
   assert.deepEqual([xz.book.selection.parts, xz.book.selection.text, xz.book.counts.source], [[9, 10, 15, 23], 'chapters 9, 10, 15 and 23', { doubtMarks: 70, gapMarks: 0 }]);
   assert.deepEqual([salt.book.selection.parts, salt.book.selection.text, salt.book.counts.source, salt.book.brackets.kind], [[1, 2, 3, 4, 5, 6], 'book 1 (juan 1), chapters 1 to 6', { doubtMarks: 57, gapMarks: 0 }, 'vm-addition']);
+  // the four of 23 December 2026 (BI-36)
+  assert.ok(BI36.every(byFrom), 'the four of 23 December 2026 are served');
+  for (const x of WEBER.map(byFrom)) {
+    assert.deepEqual([x.book.original.madeBy, x.book.original.marks, x.book.language.scholarOf], ['wikisource-proofread', 'none', 'German']);
+    assert.deepEqual(x.book.language.original.map(l => l.code), ['de']);
+    assert.ok(x.parts.every(p => p.lang === 'de' && p.dir === 'ltr' && p.marks === 'none'), `${x.t.slug}: its parts`);
+  }
+  const zh = byFrom('zhenla-fengtu-ji'), pp = byFrom(PAPER);
+  assert.deepEqual([zh.book.original.madeBy, zh.book.original.marks, zh.book.language.scholarOf], ['wikisource-typing', 'none', 'Classical Chinese']);
+  assert.deepEqual(zh.book.language.original.map(l => [l.code, l.short]), [['lzh-Hant', 'Classical Chinese']]);
+  assert.ok(zh.parts.every(p => p.lang === 'lzh-Hant' && p.marks === 'none'), 'the Zhenla: its parts');
+  assert.deepEqual([pp.book.original.madeBy, pp.book.original.marks, pp.book.language.scholarOf, pp.book.selection], ['publisher-text', 'none', 'Portuguese', null]);
+  assert.deepEqual(pp.book.language.original, [{ name: 'Portuguese', code: 'pt' }]);
+  assert.deepEqual([pp.book.counts.source, pp.book.chapters.length, pp.book.edition.published], [{ doubtMarks: 8, gapMarks: 0 }, 14, 2007]);
+  assert.ok(pp.parts.every(p => p.lang === 'pt' && p.dir === 'ltr' && p.marks === 'none'), 'the paper: its parts');
+  assert.deepEqual([pp.book.rights.us, pp.book.rights.uk, pp.book.rights.eu], [null, null, null], 'the paper states no public-domain finding (its author is living)');
+  assert.equal(pp.book.rights.licence.name, 'CC BY 4.0');
 });
 
 // ---- marks-ref (1.4)
@@ -346,7 +375,8 @@ const WORKING_REF_BEFORE = /\.(?:md|json|tsv|js|mjs|ps1|txt|jpg|png)\b|\bbatch b
 
 test('marks-bracket-not-footnote: no "[n]" in any translated English paragraph', () => {
   for (const { t, book } of all) {
-    const bad = paras(book).filter(p => /\[\d{1,4}\]/.test(p.text)).map(p => p.id);
+    // (the paper's reference list, c13-rNNN, keeps the bracketed years of its print, "[1958]": they are no note calls, BI-36)
+    const bad = paras(book).filter(p => !(p.kind === 'note' && /^c\d{2}-r\d{3}$/.test(p.id)) && /\[\d{1,4}\]/.test(p.text)).map(p => p.id);
     assert.deepEqual(bad, [], `${t.slug}: a footnote-like "[n]"`);
   }
 });
@@ -373,11 +403,18 @@ const keysDeep = (v, out = new Set()) => {
   return out;
 };
 test('marks-no-claim: no "©", no licence on the English but the one the owner decided, and no draft label in a translated book or part', () => {
+  // (the Sousa Santos paper quotes two: Haraway's title "Modest_Witness@Second_Millenium. FemaleMan©_Meets_Oncomouse™" in
+  // its references, and the Eurozine page's notice in the introduction's sources; they are the works' and the page's own
+  // words, no claim of Vitruvian Manager's: BI-36)
+  const QUOTED_C = ['FemaleMan©_', '“© Boaventura de Sousa Santos / Revista Crítica de Ciências Sociais / Eurozine”'];
   for (const x of all) {
-    for (const f of [x.file, ...x.partFiles]) assert.ok(!readFileSync(f, 'utf8').includes('©'), `${f}: a "©"`);
+    for (const f of [x.file, ...x.partFiles]) assert.ok(!QUOTED_C.reduce((t, q) => (x.t.from === PAPER ? t.split(q).join('') : t), readFileSync(f, 'utf8')).includes('©'), `${f}: a "©"`);
     // the Edict's and the Fixed Stars' English carry no licence; the Chinese books' carry CC BY-SA 4.0 by the owner's
     // decision of 5 December 2026, and that alone
     if (CHINESE.includes(x.t.from)) assert.deepEqual(x.book.rights.english, { licence: ENGLISH_LICENCE.licence, url: ENGLISH_LICENCE.url, decided: DECIDED }, `${x.t.slug}: rights.english`);
+    // and the four of 23 December 2026 (BI-36): CC BY-SA 4.0, the paper's CC BY 4.0, decided that day
+    else if (x.t.from === PAPER) assert.deepEqual(x.book.rights.english, { licence: 'CC BY 4.0', url: 'https://creativecommons.org/licenses/by/4.0/', decided: DECIDED_BI36 }, `${x.t.slug}: rights.english`);
+    else if (BI36.includes(x.t.from)) assert.deepEqual(x.book.rights.english, { licence: ENGLISH_LICENCE.licence, url: ENGLISH_LICENCE.url, decided: DECIDED_BI36 }, `${x.t.slug}: rights.english`);
     else assert.equal(x.book.rights.english, null, `${x.t.slug}: rights.english`);
     for (const v of [x.book, ...x.parts]) {
       const keys = keysDeep(v);
@@ -398,7 +435,8 @@ const noteAsServed = v => (typeof v === 'string' ? workingRefs(readerText(v)) : 
 // { "image n:seg": [...] } for the Fixed Stars (each segment's notes).
 function sourceNotes(x, src) {
   if (x.t.from === 'fixed-stars') return new Map(src.pages.flatMap(p => p.segments.map((sg, i) => [`image ${p.n}:${i}`, sg.notes])));
-  if (x.t.from === 'diocletian-edict') return new Map(src.units.flatMap(u => u.passages.map(p => [p.id, p.notes || []])));
+  // (the Weber lectures and the paper are units and passages, as the Edict is: BI-36)
+  if (x.t.from === 'diocletian-edict' || WEBER.includes(x.t.from) || x.t.from === PAPER) return new Map(src.units.flatMap(u => u.passages.map(p => [p.id, p.notes || []])));
   return new Map(src.chapters.flatMap(c => c.paragraphs.map(p => [p.id, p.notes || []])));
 }
 const servedNotes = x => new Map(x.t.from === 'fixed-stars'
@@ -548,7 +586,8 @@ test('parts: each part is there, within the size, naming only the book\'s paragr
   }
   assert.deepEqual(readdirSync(PARTS).sort(), servedTranslated().map(t => t.slug).sort(), 'parts/ holds the served books only');
   // the Xunzi's 4 and the Salt and Iron's 6 joined the Edict's 3 and the Fixed Stars' 48 when the hold was dropped
-  assert.equal(served.reduce((n, x) => n + x.partFiles.length, 0), 61, '61 part files: the Edict\'s 3, the Fixed Stars\' 48, the Xunzi\'s 4 and the Salt and Iron\'s 6');
+  // and on 23 December 2026 (BI-36) Politik als Beruf's 8, Wissenschaft als Beruf's 4, the Zhenla's 4 and the paper's 14
+  assert.equal(served.reduce((n, x) => n + x.partFiles.length, 0), 91, '91 part files: the Edict\'s 3, the Fixed Stars\' 48, the Xunzi\'s 4, the Salt and Iron\'s 6, Politik als Beruf\'s 8, Wissenschaft als Beruf\'s 4, the Zhenla\'s 4 and the paper\'s 14');
   assert.ok(readdirSync(BOOKS).every(f => f.endsWith('.json')), 'no part under books/');
 });
 
@@ -578,6 +617,16 @@ test('on the shelf: the Xunzi and the Salt and Iron are served, listed in index.
     const x = byFrom(from);
     assert.equal(x.book.translator.kind, 'ai');
     assert.ok(x.book.chapters.every(ch => ch.paragraphs.every(p => typeof x.parts.find(q => q.chapter === ch.n).originals[p.id] === 'string')), `${t.slug}: every passage has its Chinese`);
+  }
+  // and the four of 23 December 2026 (BI-36)
+  for (const from of BI36) {
+    const t = TRANSLATED.find(x => x.from === from), row = index.books.find(b => b.slug === t?.slug);
+    assert.ok(t && t.served && t.tag, `${from}: served and tagged`);
+    assert.ok(row && row.translatorKind === 'ai', `index.json lists ${t.slug}, its English by AI`);
+    assert.ok(existsSync(join(BOOKS, `${t.slug}.json`)) && existsSync(join(PARTS, t.slug)), `${t.slug}: its book and parts in bibliotheca/data`);
+    const x = byFrom(from);
+    assert.ok(x.book.chapters.every(ch => ch.paragraphs.every(p => typeof x.parts.find(q => q.chapter === ch.n).originals[p.id] === 'string')), `${t.slug}: every passage has its original`);
+    assert.ok(x.parts.every(p => Array.isArray(p.glossary)), `${t.slug}: a glossary list in every part`);
   }
   // the Salt and Iron's speaker labels, and both books' glossaries and the Xunzi's voices, are served
   const salt = byFrom('salt-and-iron'), xz = byFrom('xunzi');
@@ -634,6 +683,8 @@ test('rights: the Chinese books clear the rights rule (checked for 2026); the Xu
   assert.equal(checkTranslated({ ...xz.book, rights: { ...without, notCarried: [{ name: 'Zhang Yuanji', decided: DECIDED }] } }, 2026).blocks.length, 1, 'no reason');
   assert.equal(checkTranslated({ ...xz.book, rights: { ...without, notCarried: [{ name: 'Zhang Yuanji', why: 'x' }] } }, 2026).blocks.length, 1, 'no day');
   assert.deepEqual(checkTranslated(salt.book, 2026).blocks, []);
+  // the four of 23 December 2026 (BI-36): the Webers and the Zhenla by the death years, the paper by its licence
+  for (const from of BI36) assert.deepEqual(checkTranslated(byFrom(from).book, 2026).blocks, [], `${from}: no blocks`);
   // the English's licence is the decided one or none
   assert.ok(checkTranslated({ ...salt.book, rights: { ...salt.book.rights, english: { licence: 'CC BY 4.0', url: ENGLISH_LICENCE.url, decided: DECIDED } } }, 2026).blocks.length >= 1, 'another licence blocks');
 });
@@ -677,7 +728,8 @@ test('marks-served: the Master Index says a translated book\'s English is by AI 
 test('marks-served: llms.txt says how many books are English translations by AI', () => {
   const n = read(INDEX).books.filter(b => b.translatorKind === 'ai').length;
   // four: the Edict and the Fixed Stars, and the Xunzi and the Salt and Iron since the owner's decision of 5 December
-  // 2026 dropped their hold
-  assert.equal(n, 4);
+  // 2026 dropped their hold; eight since 23 December 2026 (BI-36: Weber's two lectures, the Zhenla fengtu ji, the Sousa
+  // Santos paper)
+  assert.equal(n, 8);
   assert.ok(readFileSync(join(ROOT, 'llms.txt'), 'utf8').includes(catalogueTranslated(n)), 'rebuild the catalogue: node integration/scripts/build-catalog.mjs');
 });

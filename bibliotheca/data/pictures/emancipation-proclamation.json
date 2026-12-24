@@ -1,0 +1,46 @@
+{
+ "slug": "emancipation-proclamation",
+ "built": "2026-12-23",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "emancipation-proclamation-leaf-1",
+   "place": "front",
+   "file": "File:EmancipationProclamationPage1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:EmancipationProclamationPage1.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/EmancipationProclamationPage1.jpg/500px-EmancipationProclamationPage1.jpg",
+   "width": 500,
+   "height": 782,
+   "title": "EmancipationProclamationPage1",
+   "author": "Abraham Lincoln",
+   "date": "1863-01-01",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Abraham Lincoln",
+     "year": 1865,
+     "source": "https://www.wikidata.org/wiki/Q91"
+    }
+   ],
+   "bytes": 88870,
+   "read": "2026-12-23",
+   "alt": "The first leaf of the signed proclamation in the National Archives: “By the President of the United States of America: A Proclamation”, written out by hand, and the preliminary proclamation’s words quoted below it",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     15,
+     1.04
+    ],
+    "to": [
+     50,
+     50,
+     1.12
+    ],
+    "seconds": 24
+   }
+  }
+ ]
+}

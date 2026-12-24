@@ -1,0 +1,54 @@
+{
+ "slug": "reagan-brandenburg-gate",
+ "title": "Remarks on East-West Relations at the Brandenburg Gate in West Berlin, 12 June 1987",
+ "author": "Ronald Reagan",
+ "year": 1987,
+ "era": [1945,1987],
+ "bound": {"text":1987,"notes":1987},
+ "generated": "2026-12-24T04:37:57.033Z",
+ "threshold": 0.75,
+ "minMentions": 2,
+ "rules": "Names the lake does not know, seen at least minMentions times (twice unless the head says otherwise), resolved against Wikidata. A record at or over the threshold is auto and fed to the lake (lake/scripts/adapters.mjs, bibliotheca); under it, review, fed only once a human flips it. Overrides, kept by every run: { \"name\": \"<as in the text>\", \"qid\": \"Q…\" } (the name means that item: auto, or the decision given with it), { \"name\", \"decision\": \"auto\" | \"review\" | \"skip\" } (skip: a false positive, never fed), { \"qid\", \"decision\": \"skip\" } (that item under any name), each with a \"note\" saying why; \"local\": true with a name keeps the name out of the lake though its entity is fed (a title, or a name other books give other men), and \"shelf\": false proposes no shelf decision for it, and \"placed\": true brings in an entity whose only name in the book is another's, at the places the shelf gives it. A record's local names (one-word given names the entity lacks on Wikidata, and the overrides' local names) are kept out of the lake; the report proposes shelf decisions that give them back to it in this book.",
+ "counts": {"names":16,"resolved":1,"entities":1,"auto":1,"review":0,"unresolved":3,"skipped":12},
+ "overrides": [
+  {"name":"Berlin","decision":"skip","note":"the city, already in the lake (Q64); given to it by a shelf decision"},
+  {"name":"East","decision":"skip","note":"\"East and West\", the East: not East Germany (or Uruguay)"},
+  {"name":"West","decision":"skip","note":"\"East and West\", the West: not the region of Cameroon"},
+  {"name":"Berliner","decision":"skip","note":"\"a young Berliner\", \"Berliner herz\": a man of Berlin, not its transport agency"},
+  {"name":"Europe","decision":"skip","note":"the continent, already in the lake (Q46); given to it by a shelf decision"},
+  {"name":"Western","decision":"skip","note":"an adjective (\"Western sectors\", \"Western Europe\"), not Western Australia"},
+  {"name":"Soviet","decision":"skip","note":"an adjective (\"Soviet expansion\"); the Soviet Union is tagged under its own names"},
+  {"name":"Marshall","decision":"skip","note":"George Marshall and the Marshall plan, both in the lake, given by the lake's names and a shelf decision; not the city in Texas"},
+  {"name":"Yet","decision":"skip","note":"the word \"Yet\", not Iturup"},
+  {"name":"British","decision":"skip","note":"an adjective (\"our French and British partners\"), not the British Museum"},
+  {"name":"Earth","decision":"skip","note":"\"on Earth\": a common word here"},
+  {"name":"French","decision":"skip","note":"an adjective (\"our French and British partners\"), not France as a polity"},
+  {"name":"President","decision":"skip","note":"a title (President Reagan, President von Weizsacker), not Woodrow Wilson"},
+  {"name":"Reichstag","decision":"skip","note":"the Reichstag building in Berlin (\"from the Reichstag\"), not the North German Confederation's parliament"},
+  {"name":"East Berlin","decision":"skip","note":"the shelf's decision gives \"Berlin\" to the city (Q64), East Berlin with it; East Berlin is not in the lake"},
+  {"name":"West Berlin","decision":"skip","note":"the shelf's decision gives \"Berlin\" to the city (Q64), West Berlin with it; West Berlin is not in the lake"},
+  {"name":"German","decision":"skip","note":"an adjective (\"the German question\", \"German unity\"), not East Germany"}
+ ],
+ "records": [
+  {"name":"Brandenburg Gate","aliases":[],"local":[],"qid":"Q82425","label":"Brandenburg Gate","type":"place","dates":{"founded":"1791"},"description":"triumphal arch in Berlin, Germany","mentions":2,"first":{"ch":1,"p":"c01-p05"},"contexts":["c01-p05: …n the mind of the world. Standing before the [Brandenburg Gate], every man is a German, separated from his f…","c01-p06: … “The German question is open as long as the [Brandenburg Gate] is closed.” Today I say: As long as this gat…"],"confidence":0.8,"decision":"auto","why":"the name is its label; 1791–, in the era 1945–1987; 86 sitelinks; 2 mentions; next: Q555977 Brandenburg Gate","lake":{"type":"topic","aliases":["Brandenburger Tor"],"rel":["Q183","Q16957","Q1206012","Q27306"]}}
+ ],
+ "skipped": [
+  {"name":"West","aliases":[],"qid":"Q165784","label":"West","mentions":13,"note":"\"East and West\", the West: not the region of Cameroon"},
+  {"name":"East","aliases":[],"qid":"Q16957","label":"East Germany","mentions":10,"note":"\"East and West\", the East: not East Germany (or Uruguay)"},
+  {"name":"Berliner","aliases":[],"qid":"Q99633","label":"Berliner Verkehrsbetriebe","mentions":8,"note":"\"a young Berliner\", \"Berliner herz\": a man of Berlin, not its transport agency"},
+  {"name":"Western","aliases":[],"qid":"Q3206","label":"Western Australia","mentions":7,"note":"an adjective (\"Western sectors\", \"Western Europe\"), not Western Australia"},
+  {"name":"German","aliases":[],"qid":"Q16957","label":"East Germany","mentions":5,"note":"an adjective (\"the German question\", \"German unity\"), not East Germany"},
+  {"name":"Soviet","aliases":[],"qid":"Q15180","label":"Soviet Union","mentions":5,"note":"an adjective (\"Soviet expansion\"); the Soviet Union is tagged under its own names"},
+  {"name":"Yet","aliases":[],"qid":"Q215727","label":"Iturup","mentions":4,"note":"the word \"Yet\", not Iturup"},
+  {"name":"British","aliases":[],"qid":"Q6373","label":"British Museum","mentions":2,"note":"an adjective (\"our French and British partners\"), not the British Museum"},
+  {"name":"Earth","aliases":[],"qid":"Q2","label":"Earth","mentions":2,"note":"\"on Earth\": a common word here"},
+  {"name":"French","aliases":[],"qid":"Q142","label":"France","mentions":2,"note":"an adjective (\"our French and British partners\"), not France as a polity"},
+  {"name":"President","aliases":[],"qid":"Q34296","label":"Woodrow Wilson","mentions":2,"note":"a title (President Reagan, President von Weizsacker), not Woodrow Wilson"},
+  {"name":"Reichstag","aliases":[],"qid":"Q321246","label":"Reichstag","mentions":2,"note":"the Reichstag building in Berlin (\"from the Reichstag\"), not the North German Confederation's parliament"}
+ ],
+ "unresolved": [
+  {"name":"Berliners","mentions":4,"first":{"ch":1,"p":"c01-p08"},"contexts":["c01-p08: …re that was being rebuilt. I understand that [Berliners] of my own generation can remember seeing sig…","c01-p10: …damm. From devastation, from utter ruin, you [Berliners] have, in freedom, rebuilt a city that once a…","c01-p21: …ultural events, and other programs for young [Berliners] from the East. Our French and British friend…"],"why":"no candidate is a person, place, polity, battle, war, organisation or work"},
+  {"name":"American Presidents","mentions":2,"first":{"ch":1,"p":"c01-p03"},"contexts":["c01-p03: We come to Berlin, we [American Presidents], because it’s our duty to speak, in this pla…"],"why":"no candidate is a person, place, polity, battle, war, organisation or work"},
+  {"name":"Thank","mentions":2,"first":{"ch":1,"p":"c01-p02"},"contexts":["c01-p02: [Thank] you very much. Chancellor Kohl, Governing Ma…","c01-p26: …ever be able to do what they’re doing again. [Thank] you and God bless you all."],"why":"no candidate is a person, place, polity, battle, war, organisation or work"}
+ ]
+}

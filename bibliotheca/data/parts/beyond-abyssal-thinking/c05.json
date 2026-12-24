@@ -1,0 +1,145 @@
+{
+ "slug": "beyond-abyssal-thinking",
+ "chapter": 5,
+ "lang": "pt",
+ "dir": "ltr",
+ "marks": "none",
+ "originals": {
+  "c05-p01": "A primeira condição para um pensamento pós-abissal é a co-presença radical. A co‑presença radical significa que práticas e agentes de ambos os lados da linha são contemporâneos em termos igualitários. A co‑presença radical implica conceber simultaneidade como contemporaneidade, o que só pode ser conseguido abandonando a concepção linear de tempo.[^47]",
+  "c05-p02": "Só assim será possível ir além de Hegel (1970), para quem ser membro da humanidade histórica – isto é, estar deste lado da linha – significava ser um grego e não um bárbaro no século V a.C., um cidadão romano e não um grego nos primeiros séculos da nossa era, um cristão e não um judeu na Idade Média, um europeu e não um selvagem do Novo Mundo no século XVI, e, no século XIX, um europeu (incluindo os europeus deslocados da América do Norte) e não um asiático, parado na história, ou um africano que nem sequer faz parte dela. Além disso, a co‑presença radical pressupõe ainda a abolição da guerra, que, juntamente com a intolerância, constitui a negação mais radical da co-presença.",
+  "c05-n03": "Se, hipoteticamente, um camponês africano e um funcionário do Banco Mundial no decurso de uma rápida incursão rural se encontrassem num campo africano, de acordo com o pensamento abissal, o encontro seria simultâneo (o pleonasmo é intencional), mas eles seriam não‑contemporâneos; pelo contrário, de acordo com o pensamento pós-abissal, o encontro é simultâneo e tem lugar entre dois indivíduos contemporâneos."
+ },
+ "notes": {
+  "c05-p01": [
+   "“The line” is the abyssal line (linha abissal) of the earlier sections, which divides social reality into “this side of the line” and “the other side of the line”. The opening of the paper says that the basic mark of abyssal thinking is that the two sides of the line cannot be co-present (“a impossibilidade da co-presença dos dois lados da linha”).",
+   "“Contemporâneos” is given as “contemporaries”: belonging to the same time. The adjective “contemporary” is avoided because in English it also means “modern”.",
+   "“Simultaneidade” and “contemporaneidade” are kept apart as “simultaneity” (happening at the same moment) and “contemporaneity” (belonging to the same time). The opening of the paper has the other half of the pair: hegemonic contact “converte simultaneidade em não-contemporaneidade” (converts simultaneity into non-contemporaneity), as u01 gives it.",
+   "“Em termos igualitários” is literally “in egalitarian terms”; “on equal terms” is the plain English for it.",
+   "The call [^47] is note 47, given in passage 3."
+  ],
+  "c05-p02": [
+   "Hegel: G. W. F. Hegel, the German philosopher. “(1970)” is the year of the edition the paper cites, not of Hegel’s own work. The paper’s list of references has: “Hegel, G. W. F. (1970), Vorlesungen über die Philosophie der Geschichte. Org. E. Moldenhauer e K. M. Michel. Frankfurt am Main: Suhrkamp.” The German title means “Lectures on the Philosophy of History”.",
+   "This is the author’s own summary of Hegel’s view, not a quotation, and he gives no page. It was not checked against Hegel’s text.",
+   "“Barbarian” (bárbaro) and “savage” (selvagem) are the words of the view the author is describing; they are translated as they stand.",
+   "The source writes the centuries in Roman numerals: “século V a.C.”, “século XVI”, “século XIX”. The English writes them in words, as the other units do. “Nossa era” (our era) is the Common Era.",
+   "The source sets “isto é, estar deste lado da linha” between dashes; the English uses commas.",
+   "“Os europeus deslocados da América do Norte”: Europeans moved out of Europe to North America, that is, the settlers there and their descendants. “Deslocado” means moved from its place; the source does not say whether by force. “Relocated” is used because the English “displaced” usually suggests forced removal (“displaced persons”), which the source does not state. The words could also be read as “moved away from North America”, but the sense of the sentence rules that out.",
+   "“Parado na história” is literally “stopped in history”: the Asian is said to be inside history but no longer moving, the African to be outside it altogether.",
+   "“Negação” is given as “negation”; “denial” would also be a fair reading."
+  ],
+  "c05-n03": [
+   "This is note 47, called at the end of passage 1.",
+   "Banco Mundial: the World Bank, the international development lending body.",
+   "The pleonasm: a meeting is simultaneous by definition, so “simultaneous meeting” says the same thing twice. The author says it twice on purpose, to set simultaneity apart from contemporaneity.",
+   "“No decurso de uma rápida incursão rural” has no commas round it in the source. It is most naturally read with the World Bank official (he is the one on a short visit), and the English leaves it in the same place.",
+   "“Incursão” can also mean a raid, and “foray” keeps that sense open; whether the author means it, or only a short field visit, is not certain.",
+   "“Num campo africano” is taken as “in an African field”. “Campo” can also mean the countryside, but with the indefinite article (“num campo”) a single field is the natural reading.",
+   "“Camponês” is given as “peasant”: a person who lives by working the land.",
+   "The verbs change mood and the English follows them: under abyssal thinking the meeting “would be” (seria) simultaneous; under post-abyssal thinking it “is” (é)."
+  ]
+ },
+ "extras": {
+  "c05-p01": {
+   "kind": "para",
+   "para": 35,
+   "printPage": "23",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c05-p02": {
+   "kind": "para",
+   "para": 35,
+   "printPage": "23",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c05-n03": {
+   "kind": "note",
+   "note": "47",
+   "printPage": "23",
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "calledIn": "c05-p01"
+  }
+ },
+ "glossary": [
+  {
+   "original": "pensamento pós-abissal",
+   "reading": "pensamento pós-abissal",
+   "english": "post-abyssal thinking",
+   "why": "As in the title and abstract unit (u00): formed by the author from “pensamento abissal”, and the English is formed the same way."
+  },
+  {
+   "original": "pensamento abissal",
+   "reading": "pensamento abissal",
+   "english": "abyssal thinking",
+   "why": "As in the title and abstract unit (u00). “Abissal” is from “abismo” (abyss); “thinking” is kept for “pensamento” throughout."
+  },
+  {
+   "original": "co-presença; co-presença radical",
+   "reading": "co-presença; co-presença radical",
+   "english": "co-presence; radical co-presence",
+   "why": "The author’s term for both sides of the line being present together and counted as present. The opening of the paper defines abyssal thinking by the impossibility of this. Word for word, with the hyphen kept as in the Portuguese."
+  },
+  {
+   "original": "linha; deste lado da linha",
+   "reading": "linha; deste lado da linha",
+   "english": "the line; this side of the line",
+   "why": "Short for the abyssal line (linha abissal; “abyssal lines” in u00). “This side of the line” and “the other side of the line” are the author’s fixed pair from the opening of the paper. The preposition in “deste” or “do” (“on”, “from”) is given by each sentence; the pair itself has one English in every unit."
+  },
+  {
+   "original": "simultaneidade",
+   "reading": "simultaneidade",
+   "english": "simultaneity",
+   "why": "Happening at the same moment. Always set against “contemporaneidade”, so the two must never share one English word."
+  },
+  {
+   "original": "contemporaneidade",
+   "reading": "contemporaneidade",
+   "english": "contemporaneity",
+   "why": "Belonging to the same time, being of the same age of the world. Word for word; “non-contemporaneity” for “não-contemporaneidade” in the opening of the paper follows from it."
+  },
+  {
+   "original": "contemporâneos; não-contemporâneos",
+   "reading": "contemporâneos; não-contemporâneos",
+   "english": "contemporaries; non-contemporaries",
+   "why": "The noun is used so that nobody reads “contemporary” as “modern”. “Non-contemporaries” is not usual English, but it is the author’s own formation (“não-contemporâneos”) and is kept."
+  },
+  {
+   "original": "em termos igualitários",
+   "reading": "em termos igualitários",
+   "english": "on equal terms",
+   "why": "Literally “in egalitarian terms”; the plain English phrase says the same."
+  },
+  {
+   "original": "concepção linear de tempo",
+   "reading": "concepção linear de tempo",
+   "english": "linear conception of time",
+   "why": "Word for word: time thought of as one line along which some are ahead and others behind."
+  },
+  {
+   "original": "humanidade histórica",
+   "reading": "humanidade histórica",
+   "english": "historical humanity",
+   "why": "The author’s phrase, in his summary of Hegel, for the part of humankind counted as belonging to history. Word for word."
+  },
+  {
+   "original": "negação",
+   "reading": "negação",
+   "english": "negation",
+   "why": "The cognate word. “Denial” is also possible; “negation” was chosen because war and intolerance are said to cancel co-presence, not only to refuse to admit it."
+  },
+  {
+   "original": "camponês",
+   "reading": "camponês",
+   "english": "peasant",
+   "why": "A person who lives by working the land; the usual English word in the social sciences."
+  },
+  {
+   "original": "Banco Mundial",
+   "reading": "Banco Mundial",
+   "english": "World Bank",
+   "why": "The body’s English name."
+  }
+ ]
+}

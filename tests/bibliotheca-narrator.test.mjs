@@ -594,12 +594,22 @@ describe('Screens only: pictures and screens in turn', () => {
       // (Stoddard's Rising Tide of Color, 18 December 2026: no picture, bibliotheca-pictures.test.mjs, NO_FRONT_PICTURE_YET)
       'rising-tide-of-color': 'a book with no picture yet',
       // (the Dawes Act, step 8's batch 1 of 23 December 2026: no picture, bibliotheca-pictures.test.mjs, NO_FRONT_PICTURE_YET)
-      'dawes-act': 'a work of the United States Government with no picture yet' };
+      'dawes-act': 'a work of the United States Government with no picture yet',
+      // (batch 5, 23 December 2026: the conference documents of 1945 with no picture, bibliotheca-pictures.test.mjs, NO_FRONT_PICTURE_YET)
+      'potsdam-protocol': 'a work of the United States Government with no picture yet',
+      'yalta-agreements': 'a work of the United States Government with no picture yet',
+      // (batch 5, 23 December 2026: Kennedy's inaugural address and Reagan's remarks at the Brandenburg Gate, no picture yet)
+      'kennedy-inaugural-address': 'a work of the United States Government with no picture yet',
+      'reagan-brandenburg-gate': 'a work of the United States Government with no picture yet' };
     for (const slug of Object.keys(NO_PICTURES_YET)) assert.ok(!P.books[slug] && !existsSync(join(ROOT, `bibliotheca/data/pictures/${slug}.json`)), `${slug} now has pictures: take it out of NO_PICTURES_YET`);
-    const STILLS_ONLY = { 'diocletian-edict': 'Kino scenes for translated books are not made in step 4', 'suwar-al-kawakib-columbia-ms-or-442': 'Kino scenes for translated books are not made in step 4', 'xunzi-four-chapters': 'Kino scenes for translated books are not made in step 4', 'salt-and-iron-1': 'Kino scenes for translated books are not made in step 4',
+    const STILLS_ONLY = { 'diocletian-edict': 'Kino scenes for translated books are not made in step 4', 'suwar-al-kawakib-columbia-ms-or-442': 'Kino scenes for translated books are not made in step 4', 'xunzi-four-chapters': 'Kino scenes for translated books are not made in step 4', 'salt-and-iron-1': 'Kino scenes for translated books are not made in step 4', 'weber-politik-als-beruf': 'Kino scenes for translated books are not made in step 4', 'weber-wissenschaft-als-beruf': 'Kino scenes for translated books are not made in step 4', 'zhenla-fengtu-ji': 'Kino scenes for translated books are not made in step 4', 'beyond-abyssal-thinking': 'Kino scenes for translated books are not made in step 4',
       'on-liberty': 'no Kino film has its scenes yet', 'economic-consequences-of-the-peace': 'no Kino film has its scenes yet', 'what-is-property': 'no Kino film has its scenes yet',
       'reflections-on-the-revolution-in-france': 'no Kino film has its scenes yet', 'the-federalist': 'no Kino film has its scenes yet', 'reflections-on-violence': 'no Kino film has its scenes yet',
       'influence-of-sea-power-upon-history': 'no Kino film has its scenes yet', 'treaty-of-versailles': 'no Kino film has its scenes yet', 'constitution-of-the-empire-of-japan': 'no Kino film has its scenes yet', 'urban-ii-at-clermont': 'no Kino film has its scenes yet', 'treaty-of-tordesillas': 'no Kino film has its scenes yet', 'fourteen-points-address': 'no Kino film has its scenes yet',
+      'emancipation-proclamation': 'no Kino film has its scenes yet',
+      'bill-of-rights-1689': 'no Kino film has its scenes yet',
+      'magna-carta': 'no Kino film has its scenes yet',
+      'kellogg-briand-pact': 'no Kino film has its scenes yet',
       'ten-days-that-shook-the-world': 'no Kino film has its scenes yet', 'white-mans-burden': 'no Kino film has its scenes yet',
       'washington-farewell-address': 'no Kino film has its scenes yet', 'common-sense': 'no Kino film has its scenes yet',
       'rights-of-man': 'no Kino film has its scenes yet',
@@ -624,6 +634,7 @@ describe('Screens only: pictures and screens in turn', () => {
       'plessy-v-ferguson': 'no Kino film has its scenes yet',
       'homestead-act': 'no Kino film has its scenes yet',
       'treaty-of-nanking': 'no Kino film has its scenes yet',
+      'atlantic-charter': 'no Kino film has its scenes yet',
       'servile-state': 'no Kino film has its scenes yet', 'passing-of-the-great-race': 'no Kino film has its scenes yet' };
     for (const slug of Object.keys(STILLS_ONLY)) {
       assert.ok(!P.books[slug], `${slug} now has Kino scenes: take it out of STILLS_ONLY`);

@@ -597,7 +597,7 @@ export function usGovernmentReasons(entry) {
   if (entry.translator || (entry.editors || []).length) fail('a work of the United States Government carries no translator’s or editor’s words');
   if (r.us !== 'pd' || r.uk !== 'pd') fail(`rights are ${r.us || '?'} (US) / ${r.uk || '?'} (UK), not pd/pd; the book is not written`);
   for (const k of ['made', 'office', 'duties', 'words']) if (!g[k]) fail(`the record of its making has no ${k}`);
-  if (!/^https:\/\/(history\.state\.gov|www\.archives\.gov|[\w-]+\.presidentiallibraries\.us|www\.trumanlibrary\.gov|www\.eisenhowerlibrary\.gov|www\.fdrlibrary\.org)\//.test(g.page || '')) fail('the page that says who made it must be the Office of the Historian’s, the National Archives’ or a presidential library’s');
+  if (!/^https:\/\/(history\.state\.gov|www\.archives\.gov|[\w-]+\.presidentiallibraries\.us|www\.trumanlibrary\.gov|www\.eisenhowerlibrary\.gov|www\.fdrlibrary\.org|www\.reaganlibrary\.gov)\//.test(g.page || '')) fail('the page that says who made it must be the Office of the Historian’s, the National Archives’ or a presidential library’s');
   if (!/^\d{4}-\d{2}-\d{2}$/.test(g.read || '')) fail('the record of its making needs the day it was read');
   if (!Number.isInteger(entry.published)) fail('no year of the text');
   if (r.basis !== usGovernmentBasis(entry) || !r.checked) fail('the basis must be the one made from the record (usGovernmentBasis), with the day it was checked');
@@ -4906,6 +4906,7 @@ export const SHELF = [
     // "G." is Guizot's and "M." Milman's signature.
     decisions: {
       ...at('Corea', null, 'c64-p35'), // held as shipped: NSC-68's cast feeds Korea (Q18097), whose Wikidata aliases bring "Corea", since 18 December 2026
+      ...at('Pope Innocent III', 'Q128076', 'c60-n36'), // held as shipped: Magna Carta's cast feeds the name since 23 December 2026
       'Abu Ayub': 'Q334813', Abulpharag: 'Q380295', Abydus: 'Q336446', Achaia: 'Q332005', Acre: 'Q126084',
       Addison: 'Q206384', Agamemnon: 'Q128176', Agathias: 'Q233136', Aidin: 'Q717112', Aimoin: 'Q1283657',
       Aix: 'Q1017', Aladin: 'Q61964', Albans: 'Q17645367', Aldus: 'Q213220', Alexias: 'Q177359',
@@ -9058,6 +9059,420 @@ export const SHELF = [
       ...at('Resolutions of the German', null, 'c01-p03'),
     },
   },
+  /* ---------- Step 8, the D3 order's item 1, second batch (23 December 2026): official texts in English ----------
+     Set here, after the Fourteen Points, so that the copies built at the same time merge (the order's rule). */
+  {
+    // Lincoln's proclamation of 1 January 1863 (Proclamation 95), whole: one chapter. Decision (23 December 2026): the
+    // preliminary proclamation of 22 September 1862 (Proclamation 93) is not a second chapter, since the source used prints
+    // only the final one, which quotes the preliminary's two operative paragraphs as its own words.
+    slug: 'emancipation-proclamation',
+    title: 'The Emancipation Proclamation (1 January 1863)',
+    author: { name: 'Abraham Lincoln', qid: 'Q91', born: 1809, died: 1865 },
+    translator: null,
+    // The work: Wikidata Q391358 (English Wikipedia's Emancipation Proclamation names it, read 23 December 2026).
+    work: { qid: 'Q391358', written: 1863, published: 1863 },
+    // The years it speaks of in its own words: from the preliminary proclamation of 22 September 1862 to its own day.
+    era: [1862, 1863],
+    // Decision (23 December 2026): the National Archives' transcript, not Wikisource's. English Wikisource's text, Proclamation
+    // 95 (1863) (revision 16045546), typed from the five leaves of the signed proclamation (Index:Emancipation Proclamation
+    // (1863)), was read first; but its third leaf (Page:EmancipationProclamationPage3.jpg, revision 10263973) sets the
+    // place names as Wikipedia spells them ("Terrebone", "Northhampton", "Berkeley", "Princess Anne", "the parishes"), while
+    // the leaf itself (Commons, File:EmancipationProclamationPage3.jpg, looked at whole on 23 December 2026) has "Parishes",
+    // "St. James Ascension", "Terrebonne", "Berkley", "Northampton", "Princess Ann", as the National Archives' transcript
+    // has them. The shelf's model for a work of the United States Government is that government's own page, so the
+    // transcript is the text, and the leaf the check on it.
+    web: {
+      site: 'nara', url: 'https://www.archives.gov/milestone-documents/emancipation-proclamation', read: '2026-12-23',
+      source: 'National Archives', id: 'Milestone Documents: Emancipation Proclamation (1863)',
+      licence: 'The proclamation as the National Archives transcribes it on its Milestone Documents page from the signed proclamation in its '
+        + 'records (Presidential Proclamations, 1791–1991; Record Group 11, General Records of the United States Government); the page’s own '
+        + 'introduction and the closing bracket its transcript supplies after “Portsmouth” are left out. A work of the United States Government.',
+    },
+    published: 1863,
+    edition: 'The National Archives’ transcript of the signed proclamation of 1 January 1863 (Presidential Proclamations, 1791–1991, Record Group 11)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // The page's citation and its first words on the proclamation (read 23 December 2026).
+      usGovernment: {
+        made: 'Abraham Lincoln', office: 'President of the United States', duties: 'his office as President and Commander-in-Chief of the Army and Navy, a proclamation issued under the Great Seal',
+        page: 'https://www.archives.gov/milestone-documents/emancipation-proclamation',
+        words: 'President Abraham Lincoln issued the Emancipation Proclamation on January 1, 1863', read: '2026-12-23',
+      },
+      checked: '2026-12-23',
+    },
+    // No position: the site's course does not name Lincoln or the proclamation (fe/learning, searched 23 December 2026), and
+    // no source read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // One chapter under the National Archives' name for it; the transcript's first line, "By the President of the United
+    // States of America:", stays its first paragraph. The transcript sets the two signatures in one paragraph, a line
+    // break between them: they are two paragraphs here, as the leaf sets them. "[)]" after "Portsmouth" is the
+    // transcriber's supplied bracket, which the leaf does not have (it has "Portsmouth," and a rule): it goes. The leaf has
+    // "and which excepted parts are, for the present," where the transcript has "parts, are for the present,": the
+    // transcript stands, as the shelf's model takes the government's page as it is.
+    layout: {
+      fix: [['Portsmouth[)], and which', 'Portsmouth, and which'], ['ABRAHAM LINCOLN WILLIAM H. SEWARD', 'ABRAHAM LINCOLN\n\nWILLIAM H. SEWARD']],
+      sections: [{ heading: /^By the President of the United States of America:$/, n: 1, title: 'The Emancipation Proclamation', keep: true }],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+    },
+    // Tagging decisions (read 23 December 2026). The parishes of Louisiana and the counties of Virginia the proclamation
+    // excepts, each by its item (the cast's overrides say which: English Wikipedia's article on each, read that day): the
+    // run cuts "St. Bernard" at its full stop, so the whole names are given here. The first Norfolk (c01-p07) is the
+    // county, the second the city. Georgia is the State, not the country; Washington the city, not the university the
+    // lake's bare name gives; "the Independence of the United States" is no party, and stays plain. "the Parishes of St.
+    // Bernard, …" (c01-p07) is Louisiana's parishes in general, a common noun capitalised, each parish named after it
+    // (the finisher, 24 December 2026: the cast reads it as "Parishes of St", so the shelf keeps the bare word plain).
+    decisions: {
+      ...untag(...LIBERTY_IDIOMS, 'Independence', 'Parishes'),
+      Georgia: 'Q1428', Washington: 'Q61',
+      'St. Bernard': 'Q503883', 'St. John': 'Q507629', 'St. Charles': 'Q507153', 'St. James': 'Q507016', Ascension: 'Q51733',
+      'St. Mary': 'Q507088', 'St. Martin': 'Q512868', ...at('Norfolk', 'Q7051012', 'c01-p07#1'), 'WILLIAM H. SEWARD': 'Q297308',
+      // The book's own names the cast feeds (local: Wikidata does not give the item these names).
+      Jefferson: 'Q498276', Terrebonne: 'Q387555', Lafourche: 'Q507139', Assumption: 'Q509895', Orleans: 'Q486231',
+      'City of New Orleans': 'Q34404', Berkley: 'Q490949', Accomac: 'Q49289', Northampton: 'Q49290', 'Elizabeth City': 'Q3688168',
+      York: 'Q506187', 'Princess Ann': 'Q7244542', Army: 'Q9212', Navy: 'Q11220', Constitution: 'Q11698',
+      // (the finisher's pass, 23 December 2026) "in time of actual armed rebellion against the authority and government
+      // of the United States" (c01-p06): the war the proclamation is a measure in, the American Civil War, as the
+      // Gettysburg entry links its "great civil war"; the other "rebellion"s are the states' and people's condition, plain.
+      ...at('armed rebellion', 'Q8676', 'c01-p06'),
+    },
+  },
+
+  {
+    // The Bill of Rights (1 Will. & Mar. sess. 2 c. 2), as enacted (order of 23 December 2026). It has no author: `author`
+    // names its maker, as for the Treaty of Versailles, with the role "parties" and no Wikidata item.
+    // The source, decided 23 December 2026: English Wikisource's page "Bill of Rights 1689" (revision 14904363, read that
+    // day) has no scan behind it and gives the Statute Law Database's text in modern spelling, and it lacks words of the
+    // Act (the limitation of the Crown's "her Body And for default of such Issue to the Heires of the Body", among others);
+    // its scans of The Statutes of the Realm (volume VI) are not typed. So the text is The Statutes of the Realm's, volume VI
+    // (London, 1819), pp. 142–145, as legislation.gov.uk gives the Act as enacted (its data.xml, published by it from
+    // British History Online's typing, read 23 December 2026). The print's side notes and its editor's variant readings
+    // (John Raithby's) are left out, so no editor's words stand in the text. It was read against the scan of that volume at
+    // Wikimedia Commons (File:The Statutes of the Realm Vol 6 (1685-94).pdf, pages 168 and 173, viewed 23 December 2026):
+    // two slips of the typing are put right where the print shows otherwise (`fix`): the second right declared reads
+    // "Dispensing with Laws … by Regall Authoritie as it hath beene assumed", not a second "Suspending of Laws … Authority"
+    // (p. 143), and "cognizable" not "congizable" (p. 142). Pages 144 and 145 were not read against the scan (the
+    // comparison with Wikisource's text found no difference there that is not of spelling or of Wikisource's own).
+    slug: 'bill-of-rights-1689',
+    title: 'The Bill of Rights (1689)',
+    author: { name: 'The Parliament of England', qid: null, born: null, died: null, role: 'parties' },
+    translator: null,
+    work: { qid: 'Q219447', written: 1689, published: 1689 },
+    era: [1685, 1689],
+    web: { site: 'legislation', url: 'https://www.legislation.gov.uk/aep/WillandMarSess2/1/2/enacted', read: '2026-12-23', printed: 1819,
+      source: 'legislation.gov.uk', id: 'The Bill of Rights, 1 Will. & Mar. Sess. 2 c. 2, as enacted',
+      licence: 'The Act as enacted, in the text of The Statutes of the Realm, volume VI (London, 1819), pp. 142–145, as legislation.gov.uk gives it '
+        + '(“All content is available under the Open Government Licence v3.0 except where otherwise stated”); the print’s side notes and its editor’s '
+        + 'variant readings are left out, and two slips of the typing are put right from the print.' },
+    published: 1689,
+    edition: 'The Statutes of the Realm, volume VI (London, 1819), pp. 142–145, as legislation.gov.uk gives the Act as enacted',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // No person's life measures the term: it runs from the Act (officialTerms). Each rule read on the page it names.
+      official: [
+        // The Copyright, Designs and Patents Act 1988, s.164 (read 23 December 2026): Her Majesty's copyright in an Act of
+        // Parliament subsists until the end of 50 years from the end of the calendar year of the Royal Assent; Schedule 1,
+        // paragraph 42(1) (read the same day) applies s.164 to existing Acts. legislation.gov.uk's note on this Act (read the
+        // same day): "This Act was given royal assent on 16th December 1689".
+        { where: 'United Kingdom', ended: 1739, read: '2026-12-23', url: 'https://www.legislation.gov.uk/ukpga/1988/48/section/164',
+          rule: 'an Act of Parliament given the Royal Assent on 16 December 1689: under the Copyright, Designs and Patents Act 1988, section 164(2)(a), '
+            + 'which Schedule 1, paragraph 42(1), applies to existing Acts, its copyright subsisted until the end of 50 years from the end of the year of '
+            + 'the Royal Assent, so to the end of 1739' },
+        { where: 'Ireland', ended: 1759, read: '2026-12-23', url: 'https://www.irishstatutebook.ie/eli/2000/act/28/section/24/enacted/en/html',
+          rule: 'an anonymous work: 70 years after it was first lawfully made available to the public (Copyright and Related Rights Act 2000, s.24(2)), '
+            + 'so, made in 1689, to 1759' },
+      ],
+      basis: 'An Act of Parliament is an official act and names no author: no life measures its term. It was given the Royal Assent on 16 December '
+        + '1689. In the United Kingdom its copyright (the Copyright, Designs and Patents Act 1988, section 164(2)(a), which Schedule 1, paragraph 42(1), '
+        + 'applies to existing Acts) lasted until the end of 50 years from the end of the year of the Royal Assent, so to the end of 1739. In Ireland '
+        + 'its term as an anonymous work (70 years after it was made available: Copyright and Related Rights Act 2000, s.24(2)) ended in 1759. The '
+        + 'printing it is read in, The Statutes of the Realm, was published in 1819, and its editor’s side notes and readings are left out; and every '
+        + 'work published before 1931 is in the public domain in the United States (17 U.S.C. § 304).',
+      checked: '2026-12-23',
+    },
+    // No position: an Act is the act of its makers, not a work of argument by an author; the site's course does not name
+    // it (fe/learning, searched 23 December 2026), and no source read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // One chapter: the long title, the Lords' and Commons' declaration that the Act recites, the rights, the settlement of
+    // the Crown, the oaths and the declaration, and sections II and III.
+    layout: {
+      fix: [
+        ['That the pretended Power of Suspending of Laws or the Execution of Laws by Regall Authority as it hath',
+          'That the pretended Power of Dispensing with Laws or the Execution of Laws by Regall Authoritie as it hath'],
+        ['Causes congizable onely', 'Causes cognizable onely'],
+      ],
+      sections: [{ heading: /^An Act declareing the Rights and Liberties of the Subject and Setleing the Succession of the Crowne\.$/, n: 1, title: 'The Bill of Rights', keep: true }],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+    },
+    // Tagging decisions (read 23 December 2026): William and Mary, Prince and Princess of Orange, the King and Queen the
+    // Act declares; James II, whose abdication it recites; Anne, the Princess of Denmark next in the succession; Charles
+    // II, in the title of the Test Act of 1678 it cites. England's France is the Kingdom of France; the "See of Rome" the
+    // Holy See, and "the See or Church of Rome" (c01-p36) the Catholic Church (below); the "House of Peeres" is left
+    // plain, the lake's House of Lords being the House since 1801. "Unity" (c01-p36) is a word, not a party; "Persons of the Commons" (c01-p18) are commoners, not the House.
+    decisions: {
+      ...untag(...LIBERTY_IDIOMS, 'Unity', 'Persons of the Commons', 'House of Peeres'),
+      William: 'Q129987', Mary: 'Q130812', 'Prince of Orange': 'Q129987', 'Princesse of Orange': 'Q130812',
+      'King James the Second': 'Q126188', 'Princesse Anne of Denmarke': 'Q119702', 'Princess Anne of Denmarke': 'Q119702',
+      'King Charles the Second': 'Q122553', France: 'Q70972', 'See of Rome': 'Q159583',
+      Parlyament: 'Q1130737', Parliament: 'Q1130737', Westminster: 'Q189960',
+      // (the finisher's pass, 23 December 2026) "a certaine Declaration in Writeing made by the said Lords and Commons"
+      // (c01-p02) and "the said Declaration" of c01-p36 (its first four) are the Declaration of Right, which the lake holds;
+      // c01-p33's "Declaration of his Highnesse the Prince of Orange" and c01-p36's fifth and sixth (the declaration of the
+      // Test Act's statute) are not, and stay plain. The statute of the thirtieth year of Charles II is cited by its title,
+      // the Test Act of 1678 (English Wikipedia's "Test Act 1678" is its "Test Acts 1673 and 1678", Q1428908, read that
+      // day); "the See or Church of Rome" (c01-p36) is the Catholic Church.
+      ...at('Declaration', 'Q7729518', 'c01-p02', 'c01-p36#1', 'c01-p36#2', 'c01-p36#3', 'c01-p36#4'),
+      'An Act for the more effectuall Preserveing the Kings Person and Government by disableing Papists from sitting in either House of Parlyament': 'Q1428908',
+      'Church of Rome': 'Q9592',
+      // The names the cast gives this book alone ("local": Wikidata does not give them the items, in this spelling).
+      Commons: 'Q5914849', Temporall: 'Q1131580', 'Lords Spirituall': 'Q2915459', 'Court of Commissioners': 'Q4445297',
+      Supremacy: 'Q630189', 'Court of Kings Bench': 'Q5178387', 'Great Seale': 'Q3114830',
+    },
+  },
+
+  // The Habeas Corpus Act 1679 (31 Cha. 2 c. 2), the order's third work, is left out (the finisher, 23 December 2026): no
+  // free typing of the Act as enacted from a named printing was found. legislation.gov.uk has no version "as enacted" of it
+  // (…/aep/Cha2/31/2/enacted answers 404; its data.xml is the revised text, with sections 6, 12–14 and 17–20 repealed and
+  // words substituted by later Acts); English Wikisource's page "Habeas Corpus Act 1679" (revision 15530424, read that
+  // day) is a modernised typing with no scan behind it and slips of its own ("difficiently", "acceptances"); its
+  // search finds no transcription of The Statutes of the Realm's volume V, nor of another printing; Project Gutenberg's
+  // search finds nothing for "habeas corpus".
+  {
+    // Magna Carta (1215), whole: the charter's address and its sixty-three chapters, one chapter here, in William Sharp
+    // McKechnie's English translation (Magna Carta: A Commentary on the Great Charter of King John, second edition,
+    // 1914, as English Wikisource's page "Magna Carta" dates it), as Albert Beebe White and Wallace Notestein reprint it whole in the appendix of their Source Problems
+    // in English History (New York: Harper and Brothers, 1915), pp. 380–396. Decisions (the finisher, 23 December 2026):
+    // the charter is the King's grant in his own name ("John, by the grace of God, king of England … greeting"), so its
+    // author is King John, as English Wikisource's page of translations gives it, and not "parties"; McKechnie's own book
+    // is not on Wikisource (its link to it has no page), and Project Gutenberg holds it (#65363) only in its first edition
+    // (Glasgow: James Maclehose and Sons, 1905), where the translation stands chapter by chapter amid the commentary, never
+    // whole, and in that edition's wording ("All kydells … except upon the sea coast"), so the reprint, typed from its scan,
+    // is the text. The editors' one line of their own, the reference "(Latin text and translation in McKechnie,
+    // Magna Carta, second edition, pp. 185–479, passim.)", and their heading "IV / MAGNA CARTA. 1215" are left out (Wallace
+    // Notestein died in 1969, so no word of theirs may stand); the pages carry no note and no word of theirs inside the
+    // translation. Henderson's translation of 1892 (Select Historical Documents of the Middle Ages) was the other free one;
+    // McKechnie's is the order's.
+    slug: 'magna-carta',
+    title: 'Magna Carta (1215)',
+    author: { name: 'John, King of England', qid: 'Q129308', born: 1166, died: 1216 },
+    translator: { name: 'W. S. McKechnie', died: 1930 },
+    // The work: Wikidata Q12519 (English Wikipedia's Magna Carta names it, read 23 December 2026). Sealed at Runnymede on 15
+    // June 1215.
+    work: { qid: 'Q12519', written: 1215, published: 1215 },
+    // The years it speaks of in its own words: "the time of King Henry our father or King Richard our brother" (chapters
+    // 52 and 53), from Henry II's accession (1154), to the charter's own day.
+    era: [1154, 1215],
+    wikisource: {
+      work: 'Source Problems in English History/Appendix/Magna Carta. 1215',
+      index: 'Source Problems in English History.djvu',
+      pages: '406-422',
+      read: '2026-12-23',
+      licence: 'English Wikisource, Source Problems in English History/Appendix/Magna Carta. 1215 (revision 6391206), typed from a scan of '
+        + 'Source Problems in English History (New York: Harper and Brothers, 1915), pp. 380–396, its pages marked there as proofread or '
+        + 'validated. The translation is William Sharp McKechnie’s; it is in the public domain, and Wikisource and its contributors, whose own '
+        + 'additions are under CC BY-SA 4.0, are credited for the typing. The headers, page numbers and links of their pages, the editors’ '
+        + 'heading and reference line, and the end of the Assize of Clarendon and the start of the Confirmation of the Charters, which share '
+        + 'the first and last pages, have been removed. Three slips of the typing ("com" for corn, "lajonen" for laymen, a full stop for a comma) have been put right from the scan.',
+    },
+    published: 1915,
+    edition: 'W. S. McKechnie’s translation, as reprinted in Source Problems in English History (New York: Harper and Brothers, 1915), pp. 380–396, as typed by English Wikisource',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'King John, in whose name the charter was granted, died on 19 October 1216 (English Wikipedia, John, King of England, read 23 '
+        + 'December 2026). The translator William Sharp McKechnie died on 2 July 1930 (English Wikipedia, William Sharp McKechnie, the lead '
+        + 'and the infobox; Wikisource, Author:William Sharp McKechnie, gives 1930; both read 23 December 2026), so the term in Ireland and the '
+        + 'UK (life plus 70 years: Copyright and Related Rights Act 2000, s.24; CDPA s.12) ended on 31 December 2000. The translation was '
+        + 'published in 1914 (the second edition of his commentary) and the printing used in 1915, and every work published before 1931 is in '
+        + 'the public domain in the United States. The editors of the printing, Albert Beebe White (1871–1952) and Wallace Notestein '
+        + '(1878–1969, as the scan’s index page at Wikisource gives them), are not carried: their heading and their reference line are left out.',
+      checked: '2026-12-23',
+    },
+    // No position: the site's course does not name King John or the charter (fe/learning, searched 23 December 2026), and no
+    // source read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // One chapter under the charter's name as the printing heads it; its first line, the address ("John, by the grace of
+    // God, king of England …"), stays its first paragraph, and the sixty-three chapters, numbered "1." to "63." as the
+    // translation numbers them, are its paragraphs. The text ends with the dating clause ("… in the seventeenth year of our
+    // reign."); the Confirmation of the Charters, which follows on the same page under its number "V", is not kept. Chapter 9
+    // ends "as against the said sureties" with no full stop, as the print has it (p. 383, its scan looked at on 23 December 2026).
+    // The typed text was read word by word against the same translation in Project Gutenberg #10000 (its second version,
+    // "Magna Carta 1215"); where they differ, the scan of the page decided. Three slips of the typing are put right from the
+    // scan (pp. 381, 387 and 395): "our lord. Pope" (a comma in the print), "com" (corn) and "lajonen" (laymen). The print's
+    // "above-named" falls at a line's end (p. 395); the typing's "abovenamed" stands.
+    layout: {
+      fix: [['our lord. Pope', 'our lord, Pope'], ['one measure of com,', 'one measure of corn,'], ['clergy and lajonen,', 'clergy and laymen,']],
+      opens: /^John, by the grace of God, king of England/,
+      start: /^John, by the grace of God, king of England/,
+      end: /^V$/,
+      sections: [{ heading: /^John, by the grace of God, king of England/, n: 1, title: 'Magna Carta. 1215', keep: true }],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+    },
+    // Tagging decisions (the finisher, 23 December 2026), each man by the English Wikipedia page named in the cast's
+    // overrides (read that day). The bishops and earls of the address are named by see or earldom ("Hugh of Lincoln" is
+    // Hugh of Wells, bishop in 1215, not Saint Hugh, who died in 1200); the King's father and brother are Henry II and
+    // Richard I (chapters 52, 53 and 57); "our lord the Pope" (c01-p01) is Innocent III; "John" (c01-p01#1) is the King;
+    // "William his father, formerly King of Scots" (c01-p60) is William the Lion. In the King's style Normandy, Aquitaine
+    // and Anjou are the duchies and the county, and Ireland (a later state) stays plain. The honours of Wallingford,
+    // Nottingham, Boulogne and Lancaster (chapter 43) are escheated baronies, not the towns, and stay plain, as do the
+    // earls' and bishops' sees inside their names, "the London quarter" (a measure), "the English church" and the men no
+    // page was found for: Aymeric, master of the Temple, Waren Fitz Gerald, Robert of Roppesley, John Marshall, John Fitz
+    // Hugh, Andrew, Peter and Guy of Chanceaux, Guy of Cigogné and Geoffrey of Martigny. The "Jews" are the Jewish people;
+    // England and Scotland are the kingdoms of 1215, as the King's style and "constable of Scotland" have them.
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS, 'London quarter', 'English church', 'English Church', 'Aymeric', 'John Marshall',
+        'John Fitz Hugh', 'Robert of Roppesley', 'Waren Fitz Gerald', 'Andrew of Chanceaux', 'Guy of Cigogné', 'Geoffrey of Martigny'),
+      'Stephen archbishop of Canterbury': 'Q465329', 'Stephen, archbishop of Canterbury': 'Q465329',
+      'Henry archbishop of Dublin': 'Q5730777', 'Henry, archbishop of Dublin': 'Q5730777',
+      'William of London': 'Q8020902', 'Peter of Winchester': 'Q1648032', 'Jocelyn of Bath': 'Q2153110',
+      'Hugh of Lincoln': 'Q5933271', 'Walter of Worcester': 'Q2546913', 'William of Coventry': 'Q8020780', 'Benedict of Rochester': 'Q4887328',
+      'master Pandulf': 'Q7130766', 'Master Pandulf': 'Q7130766',
+      'William Marshall': 'Q348911', 'William earl of Salisbury': 'Q1121970', 'William earl Warenne': 'Q1344508',
+      'William earl of Arundel': 'Q2581181', 'Peter Fitz Herbert': 'Q56489416', 'Matthew Fitz Herbert': 'Q98481229',
+      'Gerard of Athée': 'Q5626031', 'Engelard of Cigogné': 'Q5377487', 'Philip Mark': 'Q7184027',
+      'Alexander, King of Scots': 'Q237889', 'William his father': 'Q312594', Llywelyn: 'Q467685',
+      Normandy: 'Q842091', Aquitaine: 'Q7703611', Anjou: 'Q2991084',
+      'King Henry': 'Q102140', ...at('Henry', 'Q102140', 'c01-p54'), 'King Richard': 'Q42305', ...at('Richard', 'Q42305', 'c01-p54'),
+      ...at('John', 'Q129308', 'c01-p01#1'), ...at('Pope', 'Q128076', 'c01-p01'),
+      'Knights of the Temple': 'Q41300', 'Roman Church': 'Q9592', Jews: 'Q7325',
+      Thames: 'Q19686', Medway: 'Q1434222', Windsor: 'Q464955', Runnymede: 'Q1483542', Staines: 'Q285323',
+      England: 'Q179876', Scotland: 'Q230791',
+    },
+  },
+
+  {
+    // The General Treaty for Renunciation of War (the Kellogg-Briand Pact, the Pact of Paris; the D3 order's item 1e),
+    // whole: the preamble with the Powers and their plenipotentiaries, Articles I to III, the clause of signature and the
+    // fifteen signatures with their seals. It has no author: `author` names its makers with the role "parties", as the
+    // Treaty of Versailles's entry does. The source (the finisher's decision, 23 December 2026): the Department of
+    // State's printing in Foreign Relations of the United States, 1928, Volume I, document 133, pp. 153-157, as the
+    // Office of the Historian gives it. English Wikisource's "Kellogg-Briand Treaty" (revision 15600470) is typed from
+    // the Statutes at Large (volume 46, part 2) with the slips of an unread OCR ("its ts", "war a",
+    // "[SEAB]") and its scan's pages are marked not proofread, so it was used only to check: read word by word against
+    // this text (the President's proclamation round it left aside) it has every word, and differs in nine places: four
+    // slips of its OCR ("ts", "a", "[SEAB]", "[SEAE1"), two hyphens and a space, and two readings where this print
+    // stands: Stresemann's "Minister of Foreign Affairs" for "Minister for Foreign Affairs", and "Edward" for Beneš's
+    // "Eduard". The treaty was signed in French and English, "both texts having equal force" (its last clause): this
+    // English is one of its two texts, made by its parties, not a translation. Its name is English Wikipedia's for it ("officially the General Treaty for Renunciation of War as an
+    // Instrument of National Policy", revision 1392826652, read 23 December 2026).
+    slug: 'kellogg-briand-pact',
+    title: 'The General Treaty for Renunciation of War (Kellogg–Briand Pact, 1928)',
+    author: { name: 'The High Contracting Parties', qid: null, born: null, died: null, role: 'parties' },
+    translator: null,
+    work: { qid: 'Q205073', written: 1928, published: 1928 },
+    // Its era is its day: it speaks of no year but that of its signing, 27 August 1928.
+    era: [1928, 1928],
+    web: {
+      site: 'frus', document: 'd133', url: 'https://history.state.gov/historicaldocuments/frus1928v01/d133', read: '2026-12-23',
+      source: 'Foreign Relations of the United States', id: '1928, Volume I, document 133',
+      // The volume's year of printing, from its page (history.state.gov/historicaldocuments/frus1928v01, read 23 December
+      // 2026: "Publisher: United States Government Printing Office, Washington", "Publication year: 1942").
+      printed: 1942,
+      licence: 'The treaty as the Department of State printed it in Papers Relating to the Foreign Relations of the United States, 1928, Volume I '
+        + '(Washington: United States Government Printing Office, 1942), pp. 153–157, from the Office of the Historian’s text. The series’ heading '
+        + 'for it, its footnote (“Treaty Series No. 796”) and the editors’ note after the signatures, on the States whose adherence took effect '
+        + 'with it in 1929, are left out; the “[SEAL]” of the print stands. The treaty is an official act of its parties and in the public domain.',
+    },
+    published: 1928,
+    edition: 'Papers Relating to the Foreign Relations of the United States, 1928, Volume I (Washington: United States Government Printing Office, 1942): the treaty as signed',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // No person's life measures the term: it runs from the act (officialTerms). Each rule read on the page it names.
+      official: [
+        { where: 'United Kingdom', ended: 1998, read: '2026-12-23', url: 'https://www.legislation.gov.uk/ukpga/1988/48/section/12',
+          rule: 'a work of unknown authorship (a treaty names no author): under the Copyright, Designs and Patents Act 1988, s.12(3), its copyright '
+            + 'expires 70 years from the end of the calendar year in which it was first made available to the public; it was signed and published '
+            + 'in 1928, so its term ended at the end of 1998 (as a work of the Crown published before the 1988 Act its term was shorter, as the '
+            + 'Treaty of Versailles’s entry reads that Act’s Schedule 1, paragraph 41)' },
+        { where: 'Ireland', ended: 1998, read: '2026-12-23', url: 'https://www.irishstatutebook.ie/eli/2000/act/28/section/24/enacted/en/html',
+          rule: 'an anonymous work: 70 years after it was first lawfully made available to the public (Copyright and Related Rights Act 2000, s.24(2)); '
+            + 'made available in 1928, so to 1998' },
+      ],
+      basis: 'A treaty is an official act and names no author: no life measures its term. It was signed at Paris on 27 August 1928 and published '
+        + 'that year. In the United Kingdom, as a work of unknown authorship, its longest term, 70 years from the end of the year in which it was made '
+        + 'available (Copyright, Designs and Patents Act 1988, s.12(3)), ended in 1998; in Ireland its term (70 years after it was made available: '
+        + 'Copyright and Related Rights Act 2000, s.24(2)) ended in 1998; and every work published before 1931 is in the public domain in the United '
+        + 'States (17 U.S.C. § 304). This printing is the United States Government’s own (Government Printing Office, 1942), which adds no term.',
+      checked: '2026-12-23',
+    },
+    // No position: a treaty is an act of its parties, not a work of argument by an author; the site's course does not name
+    // it (fe/learning), and no source read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // One chapter: the treaty as printed, its heading lines of the Powers and their plenipotentiaries as paragraphs, each
+    // article's heading a paragraph of its own. A heading of the King's plenipotentiaries that the page breaks in two
+    // ("the British" / "Dominions Beyond the Seas") is made one line again. The fifteen seals and signatures, which the
+    // page sets as thirty lines, are one paragraph, each seal before its name as printed: thirty paragraphs of one or two
+    // words would start 36 narrator units in a minute at 1.5×, past the twenty the online voice allows (the narrator test);
+    // as one paragraph the chapter's worst minute is 19 (the finisher's decision, 24 December 2026; no word changes).
+    layout: {
+      fix: [['His Majesty the King of Great Britain, Ireland and the British\n\nDominions Beyond the Seas, Emperor of India:',
+        'His Majesty the King of Great Britain, Ireland and the British Dominions Beyond the Seas, Emperor of India:'],
+        ['[SEAL]\n\nGustav Stresemann\n\n' +
+          '[SEAL]\n\nFrank B. Kellogg\n\n' +
+          '[SEAL]\n\nPaul Hymans\n\n' +
+          '[SEAL]\n\nAri. Briand\n\n' +
+          '[SEAL]\n\nCushendun\n\n' +
+          '[SEAL]\n\nW. L. Mackenzie King\n\n' +
+          '[SEAL]\n\nA. J. McLachlan\n\n' +
+          '[SEAL]\n\nC. J. Parr\n\n' +
+          '[SEAL]\n\nJ. S. Smit\n\n' +
+          '[SEAL]\n\nLiam T. MacCosgair\n\n' +
+          '[SEAL]\n\nCushendun\n\n' +
+          '[SEAL]\n\nG. Manzoni\n\n' +
+          '[SEAL]\n\nUchida\n\n' +
+          '[SEAL]\n\nAugust Zaleski\n\n' +
+          '[SEAL]\n\nDr. Eduard Benes',
+          '[SEAL] Gustav Stresemann\n' +
+          '[SEAL] Frank B. Kellogg\n' +
+          '[SEAL] Paul Hymans\n' +
+          '[SEAL] Ari. Briand\n' +
+          '[SEAL] Cushendun\n' +
+          '[SEAL] W. L. Mackenzie King\n' +
+          '[SEAL] A. J. McLachlan\n' +
+          '[SEAL] C. J. Parr\n' +
+          '[SEAL] J. S. Smit\n' +
+          '[SEAL] Liam T. MacCosgair\n' +
+          '[SEAL] Cushendun\n' +
+          '[SEAL] G. Manzoni\n' +
+          '[SEAL] Uchida\n' +
+          '[SEAL] August Zaleski\n' +
+          '[SEAL] Dr. Eduard Benes']],
+      end: /^\[The treaty also went into effect/,
+      sections: [{ heading: /^The President of the German Reich, the President of the United States of America/, n: 1, title: 'The General Treaty for Renunciation of War', keep: true }],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+    },
+    // Tagging decisions (the finisher, 23 December 2026). The States are those of 1928: the German Reich is the Weimar
+    // Republic, the Republic of Poland the Second Polish Republic, the Czechoslovak Republic the First, Italy the
+    // Kingdom; Washington, where the ratifications are deposited, is the city. The plenipotentiaries are named as the
+    // preamble names them and as they sign (Cosgrave signs in Irish, "Liam T. MacCosgair"; Briand "Ari. Briand"), each by
+    // the English Wikipedia page the cast's overrides name; J. S. Smit, South Africa's High Commissioner, for whom no
+    // page was found, stays plain, as do the offices (the Chancellor of the Duchy of Lancaster, the Privy Council), and the
+    // style "The Honourable" ("The Honorable Frank B. Kellogg", c01-p10; McLachlan and Parr, c01-p21), no name of its own.
+    // The French Republic of 1928 is the Third (the main session, 24 December 2026). The lake holds "French Republic"
+    // as a name of the Third Republic and of present-day France alike, and with no decision the Master Index's mention
+    // counts chose between them: the Third Republic while it had the more mentions, present-day France once the
+    // shelf's new books had given France the more. A decision does not move with the counts.
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS, 'Honourable', 'Honorable'),
+      Washington: 'Q61', 'German Reich': 'Q41304', 'Republic of Poland': 'Q207272', 'Czechoslovak Republic': 'Q140359', Italy: 'Q172579',
+      'French Republic': 'Q70802',
+      'Frank B. Kellogg': 'Q193009', 'Ari. Briand': 'Q179888', 'W. L. Mackenzie King': 'Q128633', 'Liam T. MacCosgair': 'Q465770',
+      'A. Zaleski': 'Q55846', 'Count Uchida': 'Q248015', Uchida: 'Q248015', 'Count Gaetano Manzoni': 'Q3757040', 'G. Manzoni': 'Q3757040',
+      Cushendun: 'Q5614408', 'Lord Cushendun': 'Q5614408', 'Alexander John McLachlan': 'Q4719614', 'A. J. McLachlan': 'Q4719614',
+      'Sir Christopher James Parr': 'Q6140966', 'C. J. Parr': 'Q6140966',
+    },
+  },
+
+  /* The rest of the D3 order's item 1, second batch, as the finisher left it (23 December 2026):
+     - (f) The Locarno Treaty of Mutual Guarantee (16 October 1925): not built. English Wikisource's "Locarno Pact"
+       (revision 13698560) has no scan and leaves out the plenipotentiaries ("[Names of Plenipotentiaries have been
+       omitted]"), so it is not the whole text; no scan of an official English printing was found, so who made the English
+       and on what basis is not yet read on a page.
+     - (g) The Washington Naval Treaty (6 February 1922): not reached. Wikisource holds two scans (Index:Washington Naval
+       Treaty, 1922.pdf, the London print of 1922, and Index:Lltreaties-ustbv002.pdf, Bevans's Treaties and Other
+       International Agreements of the United States, volume 2, 1969); whether the shelf can show its tables of ships
+       faithfully was not settled.
+     - (h) The Treaty of Lausanne (24 July 1923): not built. Wikisource's "Treaty of Lausanne" (revision 15734900) is marked
+       as having no source and has no scan; no scan of the British Treaty Series printing was found.
+     - (i) The Treaties of Saint-Germain-en-Laye and Trianon: not reached. */
 
   /* ---------- Step 8e, first batch (18 December 2026) ----------
      Books held only for one fact each (a death year, a translator, a printing), read now on the pages each entry names. */
@@ -12488,6 +12903,444 @@ export const SHELF = [
       'Grand Canal': 'Q31347', Chinhae: 'Q197712', Cornwallis: 'Q5631982', 'HENRY POTTINGER': 'Q1607189',
     },
   },
+  {
+    // The Protocol of the Proceedings of the Berlin (Potsdam) Conference, 17 July to 1 August 1945, whole, as the United
+    // States original of it was signed (ready list of 23 December 2026, batch 5, card 5.1): the covering "top document",
+    // dated Berlin, 1 August 1945, which Stalin, Truman and Attlee signed, and the Protocol attached to it. Decided 23
+    // December 2026: the text is Foreign Relations of the United States's (FRUS 1945, Berlin, vol. II, document 1383), not
+    // English Wikisource's Potsdam Agreement (a later printing, A Decade of American Foreign Policy, 1950, under a banner
+    // that its source is not known). FRUS prints the copy as it was signed and records in its numbered notes the three
+    // stages of correction made to it afterwards (its p. 1477); those notes are the editors' and are left out, so the book
+    // is the Protocol as signed: its sections numbered as on the signed copy, which passes from IV to VI (FRUS's note 42:
+    // the section on the Ruhr was dropped on 1 August and the rest were not renumbered until "Stage 2"), and without the
+    // section XXI "Military talks" and the Annex II that Stage 2 added after the signing (FRUS's note 99 gives them; the
+    // other printings, Wikisource's among them, number I to XXI with Annexes I and II and differ from this one so). The
+    // Proclamation Defining Terms for Japanese Surrender (document 1382) and the Communiqué (document 1384) are other
+    // documents and are not in it.
+    slug: 'potsdam-protocol',
+    title: 'Protocol of the Proceedings of the Berlin Conference (The Potsdam Agreement, 1 August 1945)',
+    // Its makers, as its first words name them: "The Berlin Conference of the Three Heads of Government of the U. S. S. R.,
+    // U. S. A., and U. K." (a body with no Wikidata item of its own).
+    author: { name: 'The Berlin Conference of the Three Heads of Government', qid: null, born: null, died: null, role: 'body' },
+    translator: null,
+    // The work: Wikidata Q277476, Potsdam Agreement ("agreement addressing post-war governance in Germany and written by
+    // three Allies of World War II", read through the cast's client, 23 December 2026).
+    work: { qid: 'Q277476', written: 1945, published: 1945 },
+    // The years it speaks of in its own words: the conference of July 1945 to the transfers of the German fleet, "not
+    // later than 15th February, 1946".
+    era: [1945, 1946],
+    web: {
+      site: 'frus', document: 'd1383', url: 'https://history.state.gov/historicaldocuments/frus1945Berlinv02/d1383', read: '2026-12-23',
+      source: 'Foreign Relations of the United States', id: 'Diplomatic Papers, The Conference of Berlin (The Potsdam Conference), 1945, Volume II, document 1383',
+      // The volume's editor and year of printing, from its page (history.state.gov/historicaldocuments/frus1945Berlinv02,
+      // read 23 December 2026: "Editor: Richardson Dougall", "Publisher: United States Government Printing Office,
+      // Washington", "Publication year: 1960").
+      printed: 1960,
+      licence: 'The United States original of the Protocol as it was signed, from the Office of the Historian’s text of Foreign Relations of the '
+        + 'United States. The series’ heading and file number, the editors’ numbered notes (the later stages of correction, the Soviet and British '
+        + 'texts’ differences, references), their “[Attachment]” and their corrections in italic brackets are left out; the letters they restored '
+        + 'in square brackets (“advi[s]ers”, “Kin[g]dom”) stand. A work of the United States Government.',
+    },
+    published: 1945,
+    edition: 'Foreign Relations of the United States, Diplomatic Papers, The Conference of Berlin (The Potsdam Conference), 1945, Volume II, edited by Richardson Dougall (Washington: United States Government Printing Office, 1960), document 1383: the United States original of the Protocol as signed',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // The fourth route, a work of the United States Government, as the ready list classes the three Allied texts of
+      // 1941 to 1945 (card 5.1: "Trilateral text resting on the US-government limb"). The Protocol was drawn up by the three
+      // delegations together and signed by the heads of the three governments: the record names the United States' part,
+      // which is what the route rests on. The British and Soviet parts are not reckoned by a life: as a work of the Crown its
+      // UK copyright would have ended fifty years from the end of the year of publication (the Treaty of Versailles' entry
+      // has the rule), and a Soviet official document has none; but the shelf's official-act route asks a publication
+      // before 1931, which a text of 1945 cannot meet, so the record rests on the United States' limb alone. The owner
+      // should know that a joint text stands on it.
+      usGovernment: {
+        made: 'Harry S. Truman (with Stalin and Attlee)', office: 'President of the United States at the Berlin Conference of the Three Heads of Government',
+        duties: 'his duties as head of the United States Government there, signing the Protocol for the United States',
+        page: 'https://history.state.gov/historicaldocuments/frus1945Berlinv02/d1383',
+        words: 'The Berlin Conference of the Three Heads of Government of the U. S. S. R., U. S. A., and U. K., which took place from July 17 to August 1, 1945, came to the following conclusions',
+        read: '2026-12-23',
+      },
+      checked: '2026-12-23',
+    },
+    // No position: a protocol of three governments is not a work of argument by an author; the site's course does not
+    // place it (fe/learning), and no source read for this entry places it on the line from left to right. Decided 23
+    // December 2026: no context mark either (card 5.1 suggested one for section XIII on the transfer of German
+    // populations): the mark's one decision so far (BI-32) is for works a named source classes as racist theory; the
+    // shelf's treaties (Versailles) carry none.
+    positionNone: 'applies-none',
+    // Chapter 0 is the top document, under the Protocol's own title, with the Protocol's opening sentence; each section
+    // is a chapter under its heading as signed ("Section VI", there being no V). The fixes: the two facsimile plates FRUS
+    // sets in the middle of section I's first sentence ("[Page [Document 1]]", "[Page [Document 2]]") are no text of
+    // the Protocol's and the sentence is joined again; the editors' label "[Attachment]" goes; Stalin's signature, which
+    // the page's letters give as "И. Ctajлиh" (Latin C, t, a, j and h among the Cyrillic: a slip of the digitising, the
+    // editors' note 2 reading it "I. Stalin"), is set in Cyrillic; the sentence of section X the reader splits where the
+    // editors' italic "[to]" stood ("who [to] whose defeat") is joined again, its words as signed; the four headings set
+    // on the same line as their numerals are set under them as the others are; two headings the page leaves in small
+    // capitals with a capital inside ("revised allied control commission procedure in roumania, Bulgaria and hungary")
+    // are set in capitals as the others are. Section III's heading stands as the page gives it, "German separation":
+    // its words are the reparations agreement (FRUS's note 29 calls it so, and its note 30 says the heading was changed
+    // in Stage 3 to "Reparations From Germany"); "separation" may be a slip of the digitising for "reparation", which
+    // the printed page, not read here, would settle.
+    layout: {
+      fix: [
+        ['Foreign\n\n[Page [Document 1]]\n\n[Page [Document 2]]\n\nMinisters', 'Foreign Ministers'], ['\n\n[Attachment]\n\n', '\n\n'], ['И. Ctajлиh', 'И. Сталин'],
+        ['Germany, who\n\nwhose defeat', 'Germany, who whose defeat'],
+        ['I. ESTABLISHMENT OF', 'I.\n\nESTABLISHMENT OF'], ['II. THE PRINCIPLES', 'II.\n\nTHE PRINCIPLES'], ['III. GERMAN', 'III.\n\nGERMAN'], ['IV. DISPOSAL', 'IV.\n\nDISPOSAL'],
+        ['revised allied control commission procedure in roumania, Bulgaria and hungary.', 'REVISED ALLIED CONTROL COMMISSION PROCEDURE IN ROUMANIA, BULGARIA AND HUNGARY.'],
+        ['oil equipment in Rumania', 'OIL EQUIPMENT IN RUMANIA'],
+      ],
+      front: { title: 'Protocol of the Proceedings of the Berlin Conference', pieces: [] },
+      chapter: { heading: /^([IVXL]+)\.?$/, title: 'next', label: 'Section', missing: [5], count: 20 },
+      lower: ['commanders', 'conference'], proper: ['Black'],
+    },
+    // Tagging decisions (see the Prince's for the form; read 23 December 2026). The states are those of August 1945:
+    // Germany is allied-occupied Germany, whose occupation and control the Protocol sets out, and Nazi Germany where the
+    // war's enemy is meant ("the war against Germany", c02-p47 and c12-p05; "the common cause against Germany", c04-p11;
+    // Italy "the first of the Axis Powers to break with Germany", c10-p02); Lithuania, at the frontier the Conference
+    // agrees to (c06-p01), the Lithuanian SSR, and the "Polish Republic" beside it Poland, as the book's Poland is
+    // elsewhere; East Prussia the province, not Prussia; Iran the Pahlavi state (as in the Long Telegram); the "French
+    // Republic" of c02-p02, a member of the Control Council, France (the lake has no Provisional Government of the French
+    // Republic, and one place cannot bring it in); the Soviet Government the Soviet Union.
+    decisions: {
+      ...untag(...LIBERTY_IDIOMS),
+      Germany: 'Q2415901', ...at('Germany', 'Q7318', 'c02-p47', 'c04-p11', 'c10-p02', 'c12-p05'), Lithuania: 'Q173761', 'Polish Republic': 'Q36',
+      // France in August 1945 is the France of the Provisional Government of the French Republic (Q783684), as the Yalta
+      // documents name it in full, not the present-day state: "France" and "the French Republic" (c02-p02) alike (the
+      // main session, 24 December 2026; the builder had linked both to present-day France, which the data test refuses).
+      'East Prussia': 'Q103801', Iran: 'Q107258515', 'French Republic': 'Q783684', France: 'Q783684', 'Soviet Government': 'Q15180',
+      // The conference, the signatures and the bodies the lake has under longer names: the Potsdam Conference (the cast's
+      // placed record), Stalin and Attlee as they signed, the Allies of the Second World War, Tehran, the Allied Control
+      // Council in "the Allied Control Commission at Berlin" (c01-p18) and the Allied Commission in "the Allied Commission
+      // at Vienna" (c01-p18).
+      'Berlin Conference': 'Q151187', 'И. Сталин': 'Q855', 'C. R. Attlee': 'Q129006', Allies: 'Q329888', Tehran: 'Q3616',
+      ...at('Allied Control Commission', 'Q698099', 'c01-p18'), ...at('Allied Commission', 'Q716342', 'c01-p18'),
+      // "States" alone is any state (the European enemy States, peace-loving States), never the United States; "free trade
+      // unions" (c02-p21) are trade unions, not free trade; "the National Council of Poland" (c09-p07), the State National
+      // Council, is no party of New Zealand's.
+      States: null, 'free trade unions': 'Q178790', ...at('National', null, 'c09-p07#2'),
+      // The Allied Control Commissions for the defeated states, under the book's own names for them (the cast's local
+      // names); "the Allied Commission on Reparations" (c02-p23, c03-p09) is not one of them.
+      ACC: 'Q716342', 'Allied Control Commissions': 'Q716342', ...at('Allied Commission', null, 'c02-p23', 'c03-p09'),
+      // Names the Protocol gives once, which the lake has: Hitler ("the Hitler regime", c02-p11), Koenigsberg, the Oder,
+      // the former free city of Danzig (c09-p08; not the Bay of Danzig, c06-p01), the United Nations Organization and its
+      // Security Council, Paris, and "the present Spanish Government" founded with the Axis Powers' support (c10-p09),
+      // Francoist Spain.
+      // China is the Republic of 1912 to 1949, the state of August 1945 (as in the Yalta documents' entry below).
+      China: 'Q13426199', Hitler: 'Q352', Koenigsberg: 'Q4120832', 'Oder River': 'Q552', ...at('Danzig', 'Q216173', 'c09-p08'), 'United Nations Organization': 'Q1065',
+      'Security Council': 'Q37470', Paris: 'Q90', 'Spanish Government': 'Q13474305',
+      // The ideas the Protocol names (the Treaty of Versailles' form): reparation is war reparations (Q194181), but not
+      // in the names of the Allied Commission on Reparations (c02-p23, c03-p09) and the Reparations Agreement (c02-p49);
+      // demilitarization (the cast's placed record, Q1185641), war crimes (Q135010) and the secret ballot (Q337987) of
+      // the elections in Poland (c09-p05) likewise; universal suffrage there, and freedom of speech, press and religion
+      // (c02-p21), the lake's.
+      reparation: 'Q194181', reparations: 'Q194181', ...at('Reparations', null, 'c02-p23', 'c02-p49', 'c03-p09'),
+      demilitarization: 'Q1185641', 'war crimes': 'Q135010', 'secret ballot': 'Q337987', 'universal suffrage': 'Q319891', 'freedom of speech': 'Q22692',
+    },
+  },
+  {
+    // The final documents of the Yalta (Crimea) Conference, 4 to 11 February 1945, whole and in the order Foreign Relations
+    // of the United States prints them (FRUS 1945, Malta and Yalta, documents 500 to 503; ready list of 23 December 2026,
+    // batch 5, card 5.2): the Communiqué ("Report of the Crimea Conference", released 12 February 1945), the Protocol of
+    // the Proceedings signed by the three Foreign Secretaries (released 24 March 1947), the Protocol on German reparation in
+    // kind signed by the three Heads of Government, and their Agreement on the Soviet Union's entry into the war against
+    // Japan (released 11 February 1946), each from the original signed document in the Department of State's files.
+    // Decided 23 December 2026: the reparation protocol (document 502), which the card did not open, is taken too, since
+    // it is one of the four signed final documents FRUS sets together; and FRUS, not English Wikisource's Yalta Conference
+    // Agreement (whose banner says its source is not known), is the text.
+    slug: 'yalta-agreements',
+    title: 'The Yalta (Crimea) Conference: the Communiqué, the Protocol of Proceedings and the Agreements (11 February 1945)',
+    // Its makers, as the Protocol's first words name them: "The Crimea Conference of the Heads of the Governments of the
+    // United States of America, the United Kingdom, and the Union of Soviet Socialist Republics" (a body with no Wikidata
+    // item of its own).
+    author: { name: 'The Crimea Conference of the Heads of the Governments', qid: null, born: null, died: null, role: 'body' },
+    translator: null,
+    // The work: Wikidata Q19082348, Yalta Conference Agreement (an instance of treaty; alias "Yalta Agreement"), read
+    // through the cast's client, 23 December 2026.
+    work: { qid: 'Q19082348', written: 1945, published: 1945 },
+    // The years it speaks of in its own words: "the treacherous attack of Japan in 1904" to the United Nations
+    // Conference of 25 April 1945.
+    era: [1904, 1945],
+    web: {
+      site: 'frus', url: 'https://history.state.gov/historicaldocuments/frus1945Malta/d500', read: '2026-12-23',
+      documents: [
+        { document: 'd500', url: 'https://history.state.gov/historicaldocuments/frus1945Malta/d500' },
+        { document: 'd501', url: 'https://history.state.gov/historicaldocuments/frus1945Malta/d501' },
+        { document: 'd502', url: 'https://history.state.gov/historicaldocuments/frus1945Malta/d502' },
+        { document: 'd503', url: 'https://history.state.gov/historicaldocuments/frus1945Malta/d503' },
+      ],
+      source: 'Foreign Relations of the United States', id: 'Diplomatic Papers, Conferences at Malta and Yalta, 1945, documents 500 to 503',
+      // The volume's editor and year of printing, from its page (history.state.gov/historicaldocuments/frus1945Malta, read
+      // 23 December 2026: "Editor: Bryton Barron", "General Editor: William M. Franklin", "Publisher: United States
+      // Government Printing Office, Washington", "Publication year: 1955").
+      printed: 1955,
+      licence: 'The four final documents of the conference as the Department of State’s files hold the signed originals, from the Office of the '
+        + 'Historian’s text of Foreign Relations of the United States. The series’ headings, file numbers and the editors’ numbered notes (when '
+        + 'each was released; the changes made by hand on the originals) are left out; the letters they restored in square brackets '
+        + '(“question[s]”, “Assemb[l]y”) stand. A work of the United States Government.',
+    },
+    published: 1945,
+    edition: 'Foreign Relations of the United States, Diplomatic Papers, Conferences at Malta and Yalta, 1945, edited by Bryton Barron (Washington: United States Government Printing Office, 1955), documents 500 to 503: the signed originals in the Department of State’s files',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // The fourth route, as the ready list classes the Allied texts of 1941 to 1945 (card 5.2: "Trilateral text, with Soviet
+      // and British signatories: it rests on the US-government limb"); see the Potsdam Protocol's entry above for what that
+      // means and why the official-act route cannot carry a text of 1945. The owner should know that a joint text stands on it.
+      usGovernment: {
+        made: 'Franklin D. Roosevelt and Edward R. Stettinius, Jr. (with their British and Soviet counterparts)', office: 'President of the United States and Secretary of State at the Crimea Conference',
+        duties: 'their duties there, signing the conference’s final documents for the United States',
+        page: 'https://history.state.gov/historicaldocuments/frus1945Malta/d501',
+        words: 'The Crimea Conference of the Heads of the Governments of the United States of America, the United Kingdom, and the Union of Soviet Socialist Republics which took place from February 4th to 11th came to the following conclusions',
+        read: '2026-12-23',
+      },
+      checked: '2026-12-23',
+    },
+    // No position, and no context mark (decided 23 December 2026, as for the Potsdam Protocol): the documents of three
+    // governments are not works of argument by an author; the site's course does not place them (fe/learning), and no
+    // source read for this entry places them on the line from left to right.
+    positionNone: 'applies-none',
+    // Four chapters, one a document, each under its own heading (the Agreement's is "Agreement", under the "TOP SECRET" of
+    // the original, which stays its first line); the sections of the Communiqué and the Protocol stand in them as
+    // paragraphs. The fixes: the signatures the page's letters give in Latin and Cyrillic mixed ("И. Ctajiиh",
+    // "B. Mojiotob.", slips of the digitising; FRUS's note to document 503 reads the first "I. Stalin") are set in
+    // Cyrillic; the Protocol's first heading, left in the small capitals' lower case, is set in capitals as the others are.
+    layout: {
+      fix: [['И. Ctajiиh', 'И. Сталин', 2], ['B. Mojiotob.', 'В. Молотов.'], ['I. world organisation', 'I. WORLD ORGANISATION']],
+      sections: [
+        { heading: /^Report of the Crimea Conference$/, n: 1, title: 'Report of the Crimea Conference' },
+        { heading: /^Protocol of the Proceedings of the Crimea Conference$/, n: 2, title: 'Protocol of the Proceedings of the Crimea Conference' },
+        { heading: /^Protocol on the Talks Between the Heads of the Three Governments/, n: 3, title: 'Protocol on the talks between the heads of the three governments at the Crimean Conference on the question of the German reparation in kind' },
+        { heading: /^TOP SECRET$/, n: 4, title: 'Agreement', keep: true },
+      ],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+    },
+    // Tagging decisions (read 23 December 2026), the states as they stood in February 1945: Germany is the Reich at war
+    // (Nazi Germany), Japan the Empire, China the Republic of 1912 to 1949 ("the National Government of China"), the
+    // Russia of 1904 the Empire, the Ukraine and White Russia the two Soviet republics proposed as members, Iran Pahlavi
+    // Iran, Outer Mongolia "The Mongolian People's Republic", as the Agreement names it. "The United Nations" of the
+    // Communiqué and the Protocol are the nations allied in the war ("the United Nations as they existed on the 8th
+    // February, 1945"; "victory ... for the United Nations in this war"), the Allies of World War II; the organisation
+    // they planned is "the world organisation" (the United Nations, founded that October), its conference at San
+    // Francisco the United Nations Conference on International Organization, its pledge of 1942 the Declaration by
+    // United Nations. The French Provisional Government is the Provisional Government of the French Republic under its
+    // three names; the Polish "Provisional Government which is now functioning in Poland" is the Provisional Government
+    // of the Republic of Poland (the cast's local name, by its places), and the new government the Declaration on Poland
+    // asks for is the Provisional Government of National Unity. The signatures (Stalin's and Molotov's in Cyrillic,
+    // Roosevelt's printed without the point) and the men named by surname go to the men. The Moscow and Allied
+    // Reparation Commissions, which have no item, are left untagged, so that their "Reparation" is not the idea.
+    decisions: {
+      ...untag(...LIBERTY_IDIOMS),
+      Germany: 'Q7318', Japan: 'Q188712', China: 'Q13426199', 'National Government of China': 'Q13426199', ...at('Russia', 'Q34266', 'c04-p05'),
+      Ukraine: 'Q133356', 'White Russia': 'Q2895', Iran: 'Q107258515', Allies: 'Q329888', 'Outer-Mongolia': 'Q212056',
+      'United Nations': 'Q329888', 'world organisation': 'Q1065', 'world organization': 'Q1065', 'United Nations Conference': 'Q1504861',
+      'Conference of United Nations': 'Q1504861', 'Conference of the United Nations': 'Q1504861', 'Declaration by the United Nations': 'Q176930',
+      'French Provisional Government': 'Q783684', 'Provisional Government of France': 'Q783684', 'Provisional Government of the French Republic': 'Q783684',
+      // "France" alone (c01-p48, c01-p58, c02-p36) is the same France of February 1945 (the main session, 24 December 2026).
+      France: 'Q783684',
+      'Provisional Government of Poland': 'Q3773922', ...at('Provisional Government', 'Q3773922', 'c01-p73#2', 'c01-p74#1', 'c02-p54#2', 'c02-p55#1'),
+      Churchill: 'Q8016', 'Franklin D Roosevelt': 'Q8007', 'Сталин': 'Q855', Molotov: 'Q132899', 'Молотов': 'Q132899', Eden: 'Q128995',
+      Stettinius: 'Q362118', Harriman: 'Q345531', 'Clark Kerr': 'Q633241', Gousev: 'Q4152717', Subasic: 'Q570629', Vyshinski: 'Q155860',
+      Gromyko: 'Q184267', 'Chiang Kai-Shek': 'Q16574', Dairen: 'Q74881', 'Dumbarton Oaks': 'Q25904', 'Crimean Conference': 'Q161227',
+      'Anti-Fascist Assembly of National Liberation': 'Q311464', Avnoj: 'Q311464', AUNOJ: 'Q311464', 'Tito-Subasic Agreement': 'Q12959951',
+      'Montreux Convention': 'Q869500', 'Moscow Reparation Commission': null, 'Allied Reparation Commission': null,
+      reparation: 'Q194181', reparations: 'Q194181', 'universal suffrage': 'Q319891', 'secret ballot': 'Q337987',
+      demilitarisation: 'Q1185641', disarmament: 'Q331662',
+      // Names the lake has from other books, which a book's tagging reaches only by a decision: General Marshall, Marshal
+      // Tito and Marshal Stalin, Berlin, Washington (the British Joint Staff Mission's), Manchuria and Port Arthur. (The
+      // Allied Control Council, named once, is left: the lake has it only from the Potsdam Protocol's cast.) The Assembly's name in its two other spellings;
+      // "National" (in it) and "North" ("from the East, West, North and South") are no party and no country.
+      'George C. Marshall': 'Q151414', Tito: 'Q9161', Stalin: 'Q855', Berlin: 'Q64', Washington: 'Q61', Manchuria: 'Q81126',
+      'Port Arthur': 'Q623329', 'Anti-fascist Assembly of National Liberation': 'Q311464',
+      'Anti-Fascist Assemb[l]y of National Liberation': 'Q311464', National: null, North: null,
+    },
+  },
+  {
+    // The Atlantic Charter (ready list of 23 December 2026, batch 5, card 5.3): the joint statement that President
+    // Roosevelt and Prime Minister Churchill released on 14 August 1941 after meeting at sea, with the joint declaration
+    // of its eight principles that bears the name, whole. Decided 23 December 2026: the text is the Department of State's
+    // press release as Foreign Relations of the United States prints it (FRUS 1941, vol. I, document 372), a page of the
+    // government's own as the fourth route asks, and not English Wikisource's page (the card's choice), whose text is the
+    // same statement less two slips of its own ("officers of the Military" for "of their Military", "Prime Ministers of
+    // Great Britain"; read 23 December 2026); the Avalon Project's page, which has the declaration alone, reads "all the
+    // men in all lands" where FRUS and Wikisource read "in all the lands", as the Yalta Communiqué quotes it. FRUS's note
+    // 29: the copy in the Department's files is a press release that indicates signature, and there was apparently no
+    // signed copy.
+    slug: 'atlantic-charter',
+    title: 'The Atlantic Charter: Joint Statement by President Roosevelt and Prime Minister Churchill (14 August 1941)',
+    // Its makers, as the declaration's first words name them: "the President of the United States of America and the
+    // Prime Minister, Mr. Churchill, representing His Majesty's Government in the United Kingdom" (two men speaking for
+    // two governments, with no Wikidata item as one).
+    author: { name: 'The President of the United States and the Prime Minister of the United Kingdom', qid: null, born: null, died: null, role: 'body' },
+    translator: null,
+    // The work: Wikidata Q181978, Atlantic Charter, read through the cast's client, 23 December 2026.
+    work: { qid: 'Q181978', written: 1941, published: 1941 },
+    // The years it speaks of in its own words: the meeting at sea and the Lease-Lend Act of March 1941.
+    era: [1941, 1941],
+    web: {
+      site: 'frus', document: 'd372', url: 'https://history.state.gov/historicaldocuments/frus1941v01/d372', read: '2026-12-23',
+      source: 'Foreign Relations of the United States', id: 'Diplomatic Papers, 1941, General, The Soviet Union, Volume I, document 372',
+      // The volume's editors and year of printing, from its page (history.state.gov/historicaldocuments/frus1941v01, read
+      // 23 December 2026: "Editors: Matilda F. Axton, N. O. Sappington, Shirley L. Phillips, Rogers P. Churchill, Irving
+      // L. Thomson", "Publisher: United States Government Printing Office, Washington", "Publication year: 1959").
+      printed: 1959,
+      licence: 'The Department of State’s press release of the joint statement, from the Office of the Historian’s text of Foreign Relations of '
+        + 'the United States. The series’ heading and file number and the editors’ numbered notes (on the copy in the Department’s files, on the '
+        + 'name the declaration is known by) are left out. A work of the United States Government.',
+    },
+    published: 1941,
+    edition: 'Foreign Relations of the United States, Diplomatic Papers, 1941, Volume I, General, The Soviet Union, edited by Matilda F. Axton, N. O. Sappington, Shirley L. Phillips, Rogers P. Churchill and Irving L. Thomson (Washington: United States Government Printing Office, 1959), document 372: the Department of State’s press release of 14 August 1941',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // The fourth route, as the ready list classes the Allied texts of 1941 to 1945 (card 5.3: "Joint statement; it rests
+      // on the US-government limb"); see the Potsdam Protocol's entry above for what that means. The press release is the
+      // Department of State's, and the statement the President's, made in his office; Churchill's part is the Crown's,
+      // which the shelf's official-act route cannot carry for a text of 1941. The owner should know that a joint text
+      // stands on the United States' limb.
+      usGovernment: {
+        made: 'Franklin D. Roosevelt (with Winston Churchill)', office: 'President of the United States',
+        duties: 'his duties as President, meeting the Prime Minister at sea and making the joint declaration for the United States, which the Department of State released',
+        page: 'https://history.state.gov/historicaldocuments/frus1941v01/d372',
+        words: 'The following statement signed by the President of the United States and the Prime Minister of Great Britain is released for the information of the Press',
+        read: '2026-12-23',
+      },
+      checked: '2026-12-23',
+    },
+    // No position and no context mark: a joint declaration of two governments is not a work of argument by an author;
+    // the site's course does not place it (fe/learning), and no source read for this entry places it on the line.
+    positionNone: 'applies-none',
+    // One chapter under the name the declaration is known by (FRUS's note 30: "Known as the Atlantic Charter"); the
+    // release's date line, its first line, stays its first paragraph.
+    layout: {
+      sections: [{ heading: /^August 14, 1941$/, n: 1, title: 'The Atlantic Charter', keep: true }],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+    },
+    // Tagging decisions (read 23 December 2026): the Germany of August 1941 is Nazi Germany, and its "Hitlerite
+    // government" Hitler's; Washington is the capital; Mr. Churchill and the President are the two men. The things the
+    // statement names once: the Lease-Lend Act (Lend-Lease, whose item Wikidata names "Lend Lease Act" among others),
+    // and the ideas of its points, sovereignty ("sovereign rights"), self-government, social security and disarmament.
+    // Lord Beaverbrook, named once, is not in the lake, and a man named once cannot be brought in by the cast.
+    decisions: {
+      ...untag(...LIBERTY_IDIOMS),
+      Germany: 'Q7318', Hitlerite: 'Q352', Washington: 'Q61', Churchill: 'Q8016', 'Franklin D. Roosevelt': 'Q8007',
+      'Lease-Lend Act': 'Q207637', 'sovereign rights': 'Q42008', 'self government': 'Q417633', 'social security': 'Q2483208',
+      disarmament: 'Q331662',
+      // "all States, great or small, victor or vanquished" (the fourth point): states in general, not the United States.
+      ...at('States', null, 'c01-p13'),
+    },
+  },
+  {
+    // John F. Kennedy's inaugural address of 20 January 1961, whole: one address, one chapter (step 8, batch 5, 23 December
+    // 2026). The brief named English Wikisource; its page (John F. Kennedy's Inaugural Address) names no printing and was
+    // read against the others: it sets semicolons and spaced dashes where the National Archives and the American Presidency
+    // Project both have the speaker's dashes, and "Earth" for both's "earth". The National Archives' transcript is taken
+    // instead (the site the shelf's other presidents' addresses come from), and was read word by word against the
+    // American Presidency Project's text (UCSB, presidency.ucsb.edu/node/234470, read the same day; its notes and page
+    // furniture not taken): they differ only in a reading here and there of spelling and hyphens ("forbears", "forebears";
+    // "three-quarters", "three quarters"; "beachhead", "beach-head"), two commas ("United, there", "Divided, there") and
+    // "those people" for its "those peoples"; the transcript stands in each.
+    slug: 'kennedy-inaugural-address',
+    title: 'Inaugural Address, 20 January 1961',
+    author: { name: 'John F. Kennedy', qid: 'Q9696', born: 1917, died: 1963 },
+    translator: null,
+    work: { qid: 'Q2229798', written: 1961, published: 1961 },
+    // The years it speaks of in its own words: from "the same solemn oath our forbears prescribed nearly a century and
+    // three-quarters ago" (the President's oath, in the Constitution of 1787) to the day of the address (1961).
+    era: [1787, 1961],
+    web: {
+      site: 'nara', url: 'https://www.archives.gov/milestone-documents/president-john-f-kennedys-inaugural-address', read: '2026-12-23',
+      source: 'National Archives', id: 'Milestone Documents: President John F. Kennedy’s Inaugural Address (1961)',
+      licence: 'The address as the National Archives transcribes it on its Milestone Documents page, which cites the copy in the John F. '
+        + 'Kennedy Library (Inaugural Address, Kennedy Draft, 01/17/1961; Papers of John F. Kennedy: President’s Office Files); the page’s own '
+        + 'introduction is left out. A work of the United States Government.',
+    },
+    published: 1961,
+    edition: 'The National Archives’ transcript of the address, citing the John F. Kennedy Library (Inaugural Address, Kennedy Draft, 01/17/1961; Papers of John F. Kennedy: President’s Office Files, 01/20/1961–11/22/1963)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // The page's own words on the address (read 23 December 2026).
+      usGovernment: {
+        made: 'John F. Kennedy', office: 'President of the United States', duties: 'his inaugural address, given on taking the oath of office',
+        page: 'https://www.archives.gov/milestone-documents/president-john-f-kennedys-inaugural-address',
+        words: 'On January 20, 1961, President John F. Kennedy delivered his inaugural address',
+        read: '2026-12-23',
+      },
+      checked: '2026-12-23',
+    },
+    // No position: the site's course does not name Kennedy or the address (fe/learning), and no source read for this
+    // entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // The address is one chapter; its salutation, the transcript's first line (set in italic there), stays its first paragraph.
+    layout: {
+      sections: [{ heading: /^_?Vice President Johnson, Mr\. Speaker, Mr\. Chief Justice, President Eisenhower, Vice President Nixon, President Truman, Reverend Clergy, fellow citizens:_?$/, n: 1, title: 'Inaugural Address', keep: true }],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+    },
+    // Tagging decisions (read 23 December 2026): America is the United States ("what America will do for you"), as in
+    // Eisenhower's farewell address; "North and South, East and West" (c01-p24) are the world's quarters, not Northern Ireland.
+    decisions: {
+      ...untag(...LIBERTY_IDIOMS),
+      America: 'Q30', North: null,
+      // "aggression or subversion anywhere in the Americas" (c01-p10): the continents.
+      Americas: 'Q828',
+    },
+  },
+  {
+    // Ronald Reagan's remarks at the Brandenburg Gate in West Berlin on 12 June 1987, whole: one speech, one chapter (step 8,
+    // batch 5, 23 December 2026), from the speech's page at the Ronald Reagan Presidential Library (webtext.mjs, site
+    // 'reagan'). The page numbers of the printing it was set from ("(Pg. 635)" to "(Pg. 638)") are left out, as are the
+    // editors' closing note ("NOTE: The President spoke at 2:20 p.m. at the Brandenburg Gate. …") and the page's "TOP". The
+    // German the President spoke stays as printed ("Ich hab noch einen koffer in Berlin.", "Es gibt nur ein Berlin.",
+    // "Berliner herz, Berliner humor, ja, und Berliner schnauze."), with the printing's English in square brackets after
+    // each, and its "[Laughter]"; so do its hyphens where a dash is meant ("Secretary of State--as you've been told-George
+    // Marshall").
+    slug: 'reagan-brandenburg-gate',
+    title: 'Remarks on East-West Relations at the Brandenburg Gate in West Berlin, 12 June 1987',
+    author: { name: 'Ronald Reagan', qid: 'Q9960', born: 1911, died: 2004 },
+    translator: null,
+    work: { qid: 'Q1994106', written: 1987, published: 1987 },
+    // The years it speaks of in its own words: from "this season of spring in 1945", when the people of Berlin "emerged from
+    // their air raid shelters to find devastation", to the day of the speech (1987).
+    era: [1945, 1987],
+    web: {
+      site: 'reagan', url: 'https://www.reaganlibrary.gov/archives/speech/remarks-east-west-relations-brandenburg-gate-west-berlin', read: '2026-12-23',
+      source: 'Ronald Reagan Presidential Library', id: 'Remarks on East-West Relations at the Brandenburg Gate in West Berlin (June 12, 1987)',
+      licence: 'The remarks as the Ronald Reagan Presidential Library gives them on the speech’s page, set from a printing whose page numbers '
+        + '(635 to 638) the page marks; those numbers, the editors’ closing note and the page’s own furniture are left out. A work of the United '
+        + 'States Government.',
+    },
+    published: 1987,
+    edition: 'The Ronald Reagan Presidential Library’s text of the remarks, set from a printing whose page numbers (635 to 638) it marks',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // The page's own words on the speech, the editors' note at its foot (read 23 December 2026).
+      usGovernment: {
+        made: 'Ronald Reagan', office: 'President of the United States', duties: 'his remarks on East-West relations at the Brandenburg Gate in West Berlin',
+        page: 'https://www.reaganlibrary.gov/archives/speech/remarks-east-west-relations-brandenburg-gate-west-berlin',
+        words: 'The President spoke at 2:20 p.m. at the Brandenburg Gate.',
+        read: '2026-12-23',
+      },
+      checked: '2026-12-23',
+    },
+    // No position: the site's course does not name Reagan or the speech (fe/learning), and no source read for this entry
+    // places it on the line from left to right.
+    positionNone: 'applies-none',
+    // The speech is one chapter; its date, the page's first line, stays its first paragraph.
+    layout: {
+      sections: [{ heading: /^June 12, 1987$/, n: 1, title: 'Remarks at the Brandenburg Gate', keep: true }],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+    },
+    // Tagging decisions (read 23 December 2026): Berlin is the city and Europe the continent, both already in the lake;
+    // "the Marshall plan" is the Marshall Plan. Eastern and Western Europe are given back here, since "Europe" would take
+    // them; East and West Berlin, which "Berlin" takes, are left to the city (the cast skips them: they are not in the
+    // lake); Moscow, Geneva ("the talks in Geneva", the city), North and
+    // Central America are in the lake as topics; "the Federal Republic" is West Germany (c01-p19); Khrushchev ("In the
+    // 1950's, Khrushchev predicted") is Nikita Khrushchev; "North" alone ("in the North", of Korea) is not Northern Ireland.
+    decisions: {
+      ...untag(...LIBERTY_IDIOMS),
+      Berlin: 'Q64', Europe: 'Q46', 'Marshall plan': 'Q4576',
+      'Eastern Europe': 'Q27468', 'Western Europe': 'Q27496',
+      Moscow: 'Q649', Geneva: 'Q71', 'North America': 'Q49', 'Central America': 'Q27611', 'Federal Republic': 'Q713750',
+      Khrushchev: 'Q35314', North: null,
+    },
+  },
 
   /* ---------- Augmented Papers (content order step 8c, 18 December 2026) ----------
      Recent papers carried under the open licence their publishers state, not books out of copyright: each is on the
@@ -13673,6 +14526,10 @@ const DEATH_SOURCES = {
   // The books of 17 December 2026.
   'Alfred Thayer Mahan': `${wdLater('Q142988', 1914, '17 December 2026')}; Wikisource, Author:Alfred Thayer Mahan, gives the same year, read the same day`,
   'Woodrow Wilson': `${wdLater('Q34296', 1924, '17 December 2026')}; Wikisource, Author:Thomas Woodrow Wilson, gives the same year, read the same day`,
+  // Step 8, the D3 order's item 1, second batch (23 December 2026).
+  'John, King of England': `${wdLater('Q129308', 1216, '23 December 2026')} (19 October 1216, through the cast's Wikidata client); English Wikipedia, John, King of England (revision 1386781706), the lead and the infobox: Christmastide 1166/7 – 19 October 1216, read the same day`,
+  'W. S. McKechnie': 'English Wikipedia, William Sharp McKechnie (revision 1390048734), the lead and the infobox: 2 September 1863 – 2 July 1930; '
+    + 'Wikisource, Author:William Sharp McKechnie (revision 10804589), gives 1930; both read 23 December 2026',
   // Step 8d (18 December 2026): the Articles shelf's first text.
   'Mark Twain': `${wdLater('Q7245', 1910, '18 December 2026')} (21 April 1910); Wikisource, Author:Samuel Langhorne Clemens, lists the article (1901), read the same day`,
   // Step 8e, first batch (18 December 2026).
@@ -13879,12 +14736,38 @@ export function checkEuRights(entry, year = new Date().getUTCFullYear()) {
     rule does not bear out, has blocks. A careful record, not legal advice. */
 /** The one licence the owner has decided for an English Claude made (5 December 2026, the Xunzi and the Salt and Iron). */
 export const ENGLISH_LICENCE = { licence: 'CC BY-SA 4.0', url: 'https://creativecommons.org/licenses/by-sa/4.0/' };
+/** The English of a paper used under CC BY goes out under CC BY 4.0, with the credit (the Sousa Santos paper, decided
+    23 December 2026 under the owner's delegation: BI-36); it is allowed only by the licence route below. */
+export const ENGLISH_LICENCE_BY = { licence: 'CC BY 4.0', url: 'https://creativecommons.org/licenses/by/4.0/' };
 export const englishLicenceOk = e => !!e && typeof e === 'object' && Object.keys(e).join() === 'licence,url,decided'
-  && e.licence === ENGLISH_LICENCE.licence && e.url === ENGLISH_LICENCE.url && /^\d{4}-\d{2}-\d{2}$/.test(e.decided || '');
+  && [ENGLISH_LICENCE, ENGLISH_LICENCE_BY].some(l => e.licence === l.licence && e.url === l.url) && /^\d{4}-\d{2}-\d{2}$/.test(e.decided || '');
+/* The licence route for a book Claude translated (BI-36, 23 December 2026: the Sousa Santos paper, whose author is
+   living): the original is used under the CC BY licence its publisher states, as the shelf's papers are (licenceReasons
+   above), so no term is reckoned and no public-domain finding is stated (rights.us, uk and eu are null). The licence is
+   CC BY of a version at its own address, its statement as read names it and no other term, with the page and the day;
+   the attribution names the book's author, its original title, its year and the licence, with a DOI address and the
+   changes. A copyright line is carried where the publisher prints one; the record says where none is (copyright null). */
+export function translatedLicenceReasons(book) {
+  const r = book.rights || {}, l = r.licence, a = r.attribution, out = [], blocks = [];
+  const no = why => blocks.push(`${book.slug}: ${why}`);
+  if (['us', 'uk', 'eu'].some(k => r[k] != null)) no('a work under a licence states no public-domain finding (rights.us, uk and eu are null)');
+  const v = String(l?.name || '').match(/^CC BY (\d\.\d)$/)?.[1];
+  if (!v || l.version !== v || l.url !== ccBy(v)) no(`the licence "${l?.name}" is not CC BY of a version at its own address`);
+  if (!/Creative Commons Attribution|\bCC[- ]BY\b/.test(l?.statement || '') || NOT_CC_BY.test(`${l?.statement} ${l?.also || ''}`)) no('the statement as read must name the Creative Commons Attribution licence, with no NonCommercial, NoDerivatives or ShareAlike term');
+  if (!/^https:\/\//.test(l?.page || '') || !/^\d{4}-\d{2}-\d{2}$/.test(l?.read || '')) no('the licence needs the page it was read on and the day');
+  for (const k of ['authors', 'title', 'journal', 'citation', 'year', 'doi', 'licence', 'changes']) if (a?.[k] == null || a[k] === '' || (Array.isArray(a[k]) && !a[k].length)) no(`the attribution has no ${k}`);
+  if (a && (JSON.stringify(a.authors) !== JSON.stringify([book.author?.name]) || a.title !== book.titleOriginal || a.year !== book.edition?.published || !/^https:\/\/doi\.org\//.test(a.doi || '') || a.licence !== l?.url)) no('the attribution’s author, title, year, DOI and licence must be the book’s');
+  if (r.english !== null && r.english?.url !== l?.url) no('the English goes out under the licence of the original it adapts');
+  if (!r.basis || !r.checked) no('the rights finding needs a basis in words and the date it was checked');
+  if (!blocks.length) out.push(`${l.name} (${l.url}), stated on ${l.page}, read ${l.read}`, `credited to ${a.authors.join(', ')}, ${a.citation}, ${a.doi}`);
+  return { reasons: out, blocks };
+}
 export function checkTranslated(book, year = new Date().getUTCFullYear()) {
   const r = book.rights || {}, reasons = [], blocks = [];
   const y = n => (n < 0 ? `${-n} BC` : String(n));
-  if (r.english !== null && !englishLicenceOk(r.english)) blocks.push(`${book.slug}: rights.english must be null (no licence is stated for the English) or CC BY-SA 4.0 with its address and the day the owner decided it`);
+  if (r.english !== null && !englishLicenceOk(r.english)) blocks.push(`${book.slug}: rights.english must be null (no licence is stated for the English) or CC BY-SA 4.0 (CC BY 4.0 under the licence route) with its address and the day it was decided`);
+  if (r.licence) { const L = translatedLicenceReasons(book); return { us: null, uk: null, eu: null, reasons: L.reasons, blocks: [...blocks, ...L.blocks] }; }
+  if (r.english?.licence === ENGLISH_LICENCE_BY.licence) blocks.push(`${book.slug}: the English under CC BY 4.0 goes only with an original under CC BY (rights.licence)`);
   const notCarried = new Map((Array.isArray(r.notCarried) ? r.notCarried : []).filter(x => x?.name && /^\d{4}-\d{2}-\d{2}$/.test(x.decided || '') && x.why).map(x => [x.name, x]));
   const era = book.era;
   const eraOk = Array.isArray(era) && era.length === 2 && era.every(Number.isFinite) && typeof book.eraSource === 'string' && book.eraSource.trim() !== '';

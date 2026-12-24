@@ -1,0 +1,574 @@
+{
+ "slug": "weber-politik-als-beruf",
+ "chapter": 6,
+ "lang": "de",
+ "dir": "ltr",
+ "marks": "none",
+ "originals": {
+  "c06-p01": "In *Deutschland* waren die entscheidenden Bedingungen des politischen Betriebes bisher im wesentlichen folgende. Erstens: Machtlosigkeit der Parlamente. Die Folge war: daß kein Mensch, der Führerqualität hatte, dauernd hineinging. Gesetzt den Fall, man wollte hineingehen, – was konnte man dort tun?",
+  "c06-p02": "Wenn eine Kanzleistelle frei wurde, konnte man dem betreffenden Verwaltungschef sagen: ich habe in meinem Wahlkreis einen sehr tüchtigen Mann, der wäre geeignet, nehmen sie den doch. Und das geschah gern. Das war aber so ziemlich alles, was ein deutscher Parlamentarier für die Befriedigung seiner Machtinstinkte erreichen konnte, – wenn er solche hatte. Dazu trat – und dies zweite Moment bedingte das erste –: die ungeheure Bedeutung des geschulten Fachbeamtentums in Deutschland.",
+  "c06-p03": "Wir waren darin die ersten der Welt. Diese Bedeutung brachte es mit sich, daß dies Fachbeamtentum nicht nur die Fachbeamtenstellen, sondern auch die Ministerposten für sich beanspruchte. Im bayerischen Landtag ist es gewesen, wo im vorigen Jahre, als die Parlamentarisierung zur Diskussion stand, gesagt wurde: die begabten Leute werden dann nicht mehr Beamte werden, wenn man die Parlamentarier in die Ministerien setzt.",
+  "c06-p04": "Die Beamtenverwaltung entzog sich überdies systematisch einer solchen Art von Kontrolle, wie sie die englischen Komitee-Erörterungen bedeuten, und setzte so die Parlamente außer stand – von wenigen Ausnahmen abgesehen –, wirklich brauchbare Verwaltungschefs in ihrer Mitte heranzubilden.",
+  "c06-p05": "Das dritte war, daß wir in Deutschland, im Gegensatz zu Amerika, gesinnungspolitische Parteien hatten, die zum mindesten mit subjektiver bona fides behaupteten, daß ihre Mitglieder „Weltanschauungen“ vertraten. Die beiden wichtigsten dieser Parteien: das Zentrum einerseits, die Sozialdemokratie andererseits, waren nun aber geborene Minoritätsparteien und zwar nach ihrer eigenen Absicht. Die führenden Zentrumskreise im Reich haben nie ein Hehl daraus gemacht, daß sie deshalb gegen den Parlamentarismus seien, weil sie fürchteten, in die Minderheit zu kommen und ihnen dann die Unterbringung von Stellenjägern wie bisher, durch Druck auf die Regierung, erschwert würde.",
+  "c06-p06": "Die Sozialdemokratie war prinzipielle Minderheitspartei und ein Hemmnis der Parlamentarisierung, weil sie sich mit der gegebenen politisch-bürgerlichen Ordnung nicht beflecken wollte. Die Tatsache, daß beide Parteien sich ausschlossen vom parlamentarischen System, machte dieses unmöglich.",
+  "c06-p07": "Was wurde dabei aus den deutschen Berufspolitikern? Sie hatten keine Macht, keine Verantwortung, konnten nur eine ziemlich subalterne Honoratiorenrolle spielen und waren infolgedessen neuerlich beseelt von den überall typischen Zunftinstinkten. Es war unmöglich, im Kreise dieser Honoratioren, die ihr Leben aus ihrem kleinen Pöstchen machten, hoch zu steigen für einen ihnen nicht gleichgearteten Mann. Ich könnte aus jeder Partei, selbstverständlich die Sozialdemokratie nicht ausgenommen, zahlreiche Namen nennen, die Tragödien der politischen Laufbahn bedeuteten, weil der Betreffende Führerqualitäten hatte und um eben deswillen von den Honoratioren nicht geduldet wurde.",
+  "c06-p08": "Diesen Weg der Entwicklung zur Honoratiorenzunft sind alle unsere Parteien gegangen. Bebel z. B. war noch ein Führer, dem Temperament und der Lauterkeit des Charakters nach, so bescheiden sein Intellekt war. Die Tatsache, daß er Märtyrer war, daß er das Vertrauen der Massen niemals täuschte (in deren Augen), hatte zur Folge, daß er sie schlechthin hinter sich hatte und es keine Macht innerhalb der Partei gab, die ernsthaft gegen ihn hätte auftreten können. Nach seinem Tode hatte das ein Ende, und die Beamtenherrschaft begann.",
+  "c06-p09": "Gewerkschaftsbeamte, Parteisekretäre, Journalisten kamen in die Höhe, Beamteninstinkte beherrschten die Partei, ein höchst ehrenhaftes Beamtentum – selten ehrenhaft darf man, mit Rücksicht auf die Verhältnisse anderer Länder, besonders im Hinblick auf die oft bestechlichen Gewerkschaftsbeamten in Amerika, sagen –, aber die früher erörterten Konsequenzen der Beamtenherrschaft traten auch in der Partei ein.",
+  "c06-p10": "Die bürgerlichen Parteien wurden seit den achtziger Jahren vollends Honoratiorenzünfte. Gelegentlich zwar mußten die Parteien zu Reklamezwecken außerparteiliche Intelligenzen heranziehen, um sagen zu können: „diese und diese Namen haben wir“. Möglichst vermieden sie es, dieselben in die Wahl hineinkommen zu lassen, und nur wo es unvermeidlich war, der Betreffende es sich nicht anders gefallen ließ, geschah es.",
+  "c06-p11": "Im Parlamente war der gleiche Geist. Unsere Parlamentsparteien waren und sind Zünfte. Jede Rede, die gehalten wird im Plenum des Reichstages, ist vorher durchrezensiert in der Partei. Das merkt man ihrer unerhörten Langeweile an.",
+  "c06-p12": "Nur wer als Redner bestellt ist, kann zu Wort kommen. Ein stärkerer Gegensatz gegen die englische, aber auch – aus ganz entgegengesetzten Gründen – die französische Gepflogenheit ist kaum denkbar.",
+  "c06-p13": "Jetzt ist infolge des gewaltigen Zusammenbruchs, den man Revolution zu nennen pflegt, vielleicht eine Umwandlung im Gange. Vielleicht – nicht sicher. Zunächst traten Ansätze zu neuen Arten von Parteiapparaten auf. Erstens Amateurapparate.",
+  "c06-p14": "Besonders oft vertreten durch Studenten der verschiedenen Hochschulen, die einem Mann, dem sie Führerqualitäten zuschreiben, sagen: wir wollen für Sie die nötige Arbeit versehen, führen Sie sie aus. Zweitens geschäftsmännische Apparate. Es kam vor, daß Leute zu Männern kamen, denen sie Führerqualitäten zuschrieben, und sich erboten, gegen feste Beträge für jede Wahlstimme die Werbung zu übernehmen. – Wenn Sie mich ehrlich fragen würden, welchen von diesen beiden Apparaten ich unter rein technisch-politischen Gesichtspunkten für verläßlicher halten wollte, so würde ich, glaube ich, den letzteren vorziehen.",
+  "c06-p15": "Aber beides waren schnell aufsteigende Blasen, die rasch wieder verschwanden. Die vorhandenen Apparate schichteten sich um, arbeiteten aber weiter. Jene Erscheinungen waren nur ein Symptom dafür, daß die neuen Apparate sich vielleicht schon einstellen würden, wenn nur – die Führer da wären. Aber schon die technische Eigentümlichkeit des Verhältniswahlrechts schloß deren Hochkommen aus.",
+  "c06-p16": "Nur ein paar Diktatoren der Straße entstanden und gingen wieder unter. Und nur die Gefolgschaft der Straßendiktatur ist in fester Disziplin organisiert: daher die Macht dieser verschwindenden Minderheiten.",
+  "c06-p17": "Nehmen wir an, das änderte sich, so muß man sich nach dem früher Gesagten klarmachen: die Leitung der Parteien durch plebiszitäre Führer bedingt die „Entseelung“ der Gefolgschaft, ihre geistige Proletarisierung, könnte man sagen. Um für den Führer als Apparat brauchbar zu sein, muß sie blind gehorchen, Maschine im amerikanischen Sinne sein, nicht gestört durch Honoratioreneitelkeit und Prätensionen eigener Ansichten. Lincolns Wahl war nur durch diesen Charakter der Parteiorganisation möglich, und bei Gladstones trat, wie erwähnt, das gleiche im Caucus ein. Es ist das eben der Preis, womit man die Leitung durch Führer zahlt.",
+  "c06-p18": "Aber es gibt nur die Wahl: Führerdemokratie mit „Maschine“ oder führerlose Demokratie, das heißt: die Herrschaft der „Berufspolitiker“ ohne Beruf, ohne die inneren, charismatischen Qualitäten, die eben zum Führer machen. Und das bedeutet dann das, was die jeweilige Parteifronde gewöhnlich als Herrschaft des „Klüngels“ bezeichnet. Vorläufig haben wir nur dies letztere in Deutschland. Und für die Zukunft wird der Fortbestand, im Reich wenigstens, begünstigt einmal dadurch, daß doch wohl der Bundesrat wiedererstehen und notwendig die Macht des Reichstages und damit seine Bedeutung als Auslesestelle von Führern beschränken wird.",
+  "c06-p19": "Ferner durch das Verhältniswahlrecht, so wie es jetzt gestaltet ist: eine typische Erscheinung der führerlosen Demokratie, nicht nur weil es den Kuhhandel der Honoratioren um die Placierung begünstigt, sondern auch weil es künftig den Interessentenverbänden die Möglichkeit gibt, die Aufnahme ihrer Beamten in die Listen zu erzwingen und so ein unpolitisches Parlament zu schaffen, in dem echtes Führertum keine Stätte findet. Das einzige Ventil für das Bedürfnis nach Führertum könnte der Reichspräsident werden, wenn er plebiszitär, nicht parlamentarisch, gewählt wird.",
+  "c06-p20": "Führertum auf dem Boden der Arbeitsbewährung könnte entstehen und ausgelesen werden vor allem dann, wenn in den großen Kommunen, wie in den Vereinigten Staaten überall da, wo man der Korruption ernstlich zu Leibe wollte, der plebiszitäre Stadtdiktator mit dem Recht, sich seine Bureaus selbständig zusammenzustellen, auf der Bildfläche erscheinen würde. Das würde eine auf solche Wahlen zugeschnittene Parteiorganisation bedingen. Aber die durchaus kleinbürgerliche Führerfeindschaft aller Parteien, mit Einschluß vor allem der Sozialdemokratie, läßt die künftige Art der Gestaltung der Parteien und damit all dieser Chancen noch ganz im Dunkel liegen.",
+  "c06-p21": "Es ist daher heute noch in keiner Weise zu übersehen, wie sich äußerlich der Betrieb der Politik als „Beruf“ gestalten wird, noch weniger infolgedessen: auf welchem Wege sich Chancen für politisch Begabte eröffnen, vor eine befriedigende politische Aufgabe gestellt zu werden. Für den, der „von“ der Politik zu leben durch seine Vermögenslage genötigt ist, wird wohl immer die Alternative: Journalistik oder Parteibeamtenstellung als die typischen direkten Wege, oder eine der Interessenvertretungen: bei einer Gewerkschaft, Handelskammer, Landwirtschaftskammer, Handwerkskammer, Arbeitskammer, Arbeitgeberverbänden usw., oder geeignete kommunale Stellungen in Betracht kommen.",
+  "c06-p22": "Weiteres läßt sich über die äußere Seite nichts sagen als nur dies: daß der Parteibeamte mit dem Journalisten das Odium der „Deklassiertheit“ trägt. „Lohnschreiber“ dort – „Lohnredner“ hier wird es leider immer, sei es noch so unausgesprochen, in die Ohren klingen; wer dagegen innerlich wehrlos ist und sich selbst nicht die richtige Antwort zu geben vermag, bleibe dieser Laufbahn fern, die in jedem Falle neben schweren Versuchungen ein Weg ist, der fortwährende Enttäuschungen bringen kann. Was vermag sie nun an inneren Freuden zu bieten, und welche persönlichen Vorbedingungen setzt sie bei dem voraus, der sich ihr zuwendet?",
+  "c06-p23": "Nun, sie gewährt zunächst: Machtgefühl. Selbst in den formell bescheidenen Stellungen vermag den Berufspolitiker das Bewußtsein von Einfluß auf Menschen, von Teilnahme an der Macht über sie, vor allem aber: das Gefühl, einen Nervenstrang historisch wichtigen Geschehens mit in Händen zu halten, über den Alltag hinauszuheben. Aber die Frage ist nun für ihn: durch welche Qualitäten kann er hoffen, dieser (sei es auch im Einzelfall noch so eng umschriebenen) Macht und also der Verantwortung, die sie auf ihn legt, gerecht zu werden?",
+  "c06-p24": "Damit betreten wir das Gebiet ethischer Fragen; denn dahin gehört die Frage: was für ein Mensch man sein muß, um seine Hand in die Speichen des Rades der Geschichte legen zu dürfen.",
+  "c06-p25": "Man kann sagen, daß drei Qualitäten vornehmlich entscheidend sind für den Politiker: Leidenschaft – Verantwortungsgefühl – Augenmaß. Leidenschaft im Sinn von *Sachlichkeit*: leidenschaftliche Hingabe an eine „Sache“, an den Gott oder Dämon, der ihr Gebieter ist.",
+  "c06-p26": "Nicht im Sinne jenes inneren Gebarens, welches mein verstorbener Freund Georg Simmel als „sterile Aufgeregtheit“ zu bezeichnen pflegte, wie sie einem bestimmten Typus vor allem russischer Intellektueller (nicht etwa: allen von ihnen!) eignete und welches jetzt in diesem Karneval, den man mit den stolzen Namen einer „Revolution“ schmückt, eine so große Rolle auch bei unsern Intellektuellen spielt: eine ins Leere verlaufende „Romantik des intellektuell Interessanten“ ohne alles sachliche Verantwortungsgefühl. Denn mit der bloßen, als noch so echt empfundenen, Leidenschaft ist es freilich nicht getan.",
+  "c06-p27": "Sie macht nicht zum Politiker, wenn sie nicht, als Dienst in einer „Sache“, auch die *Verantwortlichkeit* gegenüber ebendieser Sache zum entscheidenden Leitstern des Handelns macht. Und dazu bedarf es – und das ist die entscheidende psychologische Qualität des Politikers – des *Augenmaßes*, der Fähigkeit, die Realitäten mit innerer Sammlung und Ruhe auf sich wirken zu lassen, also: der *Distanz* zu den Dingen und Menschen. „Distanzlosigkeit“, rein als solche, ist eine der Todsünden jedes Politikers und eine jener Qualitäten, deren Züchtung bei dem Nachwuchs unserer Intellektuellen sie zu politischer Unfähigkeit verurteilen wird.",
+  "c06-p28": "Denn das Problem ist eben: wie heiße Leidenschaft und kühles Augenmaß miteinander in derselben Seele zusammengezwungen werden können? Politik wird mit dem Kopfe gemacht, nicht mit anderen Teilen des Körpers oder der Seele. Und doch kann die Hingabe an sie, wenn sie nicht ein frivoles intellektuelles Spiel, sondern menschlich echtes Handeln sein soll, nur aus Leidenschaft geboren und gespeist werden. Jene starke Bändigung der Seele aber, die den leidenschaftlichen Politiker auszeichnet und ihn von den bloßen „steril aufgeregten“ politischen Dilettanten unterscheidet, ist nur durch die Gewöhnung an Distanz – in jedem Sinn des Wortes – möglich.",
+  "c06-p29": "Die „Stärke“ einer politischen „Persönlichkeit“ bedeutet in allererster Linie den Besitz dieser Qualitäten.",
+  "c06-p30": "Einen ganz trivialen, allzu menschlichen Feind hat daher der Politiker täglich und stündlich in sich zu überwinden: die ganz gemeine *Eitelkeit*, die Todfeindin aller sachlichen Hingabe und aller Distanz, in diesem Fall: der Distanz, sich selbst gegenüber.",
+  "c06-p31": "Eitelkeit ist eine sehr verbreitete Eigenschaft, und vielleicht ist niemand ganz frei davon. Und in akademischen und Gelehrtenkreisen ist sie eine Art von Berufskrankheit. Aber gerade beim Gelehrten ist sie, so antipathisch sie sich äußern mag, relativ harmlos in dem Sinn: daß sie in aller Regel den wissenschaftlichen Betrieb nicht stört. Ganz anders beim Politiker.",
+  "c06-p32": "Er arbeitet mit dem Streben nach *Macht* als unvermeidlichem Mittel. „Machtinstinkt“ – wie man sich auszudrücken pflegt – gehört daher in der Tat zu seinen normalen Qualitäten. – Die Sünde gegen den heiligen Geist seines Berufs aber beginnt da, wo dieses Machtstreben *unsachlich* und ein Gegenstand rein persönlicher Selbstberauschung wird, anstatt ausschließlich in den Dienst der „Sache“ zu treten. Denn es gibt letztlich nur zwei Arten von Todsünden auf dem Gebiet der Politik: Unsachlichkeit und – oft, aber nicht immer, damit identisch – Verantwortungslosigkeit.",
+  "c06-p33": "Die Eitelkeit: das Bedürfnis, selbst möglichst sichtbar in den Vordergrund zu treten, führt den Politiker am stärksten in Versuchung, eine von beiden, oder beide zu begehen. Um so mehr, als der Demagoge auf „Wirkung“ zu rechnen gezwungen ist, – er ist eben deshalb stets in Gefahr, sowohl zum Schauspieler zu werden wie die Verantwortung für die Folgen seines Tuns leicht zu nehmen und nur nach dem „Eindruck“ zu fragen, den er macht. Seine Unsachlichkeit legt ihm nahe, den glänzenden Schein der Macht statt der wirklichen Macht zu erstreben, seine Verantwortungslosigkeit aber: die Macht lediglich um ihrer selbst willen, ohne inhaltlichen Zweck, zu genießen.",
+  "c06-p34": "Denn obwohl, oder vielmehr: gerade *weil* Macht das unvermeidliche Mittel, und Machtstreben daher eine der treibenden Kräfte aller Politik ist, gibt es keine verderblichere Verzerrung der politischen Kraft, als das parvenumäßige Bramarbasieren mit Macht und die eitle Selbstbespiegelung in dem Gefühl der Macht, überhaupt jede Anbetung der Macht rein als solcher. Der bloße „Machtpolitiker“, wie ihn ein auch bei uns eifrig betriebener Kult zu verklären sucht, mag stark wirken, aber er wirkt in der Tat ins Leere und Sinnlose. Darin haben die Kritiker der „Machtpolitik“ vollkommen recht.",
+  "c06-p35": "An dem plötzlichen inneren Zusammenbruche typischer Träger dieser Gesinnung haben wir erleben können, welche innere Schwäche und Ohnmacht sich hinter dieser protzigen, aber gänzlich leeren Geste verbirgt. Sie ist Produkt einer höchst dürftigen und oberflächlichen Blasiertheit gegenüber dem *Sinn* menschlichen Handelns, welche keinerlei Verwandtschaft hat mit dem Wissen um die Tragik, in die alles Tun, zumal aber das politische Tun, in Wahrheit verflochten ist."
+ },
+ "notes": {
+  "c06-p01": [
+   "Betrieb: any continuous organised activity and the organisation that carries it on. As in units u02 and u03, politischer Betrieb is “the conduct of politics”."
+  ],
+  "c06-p02": [
+   "Kanzleistelle: a post in a Kanzlei, the office of a public authority; a junior clerical post is meant."
+  ],
+  "c06-p03": [
+   "“Last year” is 1918: the lecture was given on 28 January 1919 (date as given in the source record, Vitruvian Manager's note on the source, from the German and English Wikipedia articles on the lecture). Weber does not name the speaker in the Landtag; not identified.",
+   "Parlamentarisierung: the change to a system in which ministers are drawn from parliament and answer to it. English has no everyday word; “parliamentarisation” is kept."
+  ],
+  "c06-p04": [
+   "The English committee discussions: Weber described the committee work of the English parliament earlier (unit u05, passage 16)."
+  ],
+  "c06-p05": [
+   "gesinnungspolitisch: from Gesinnung, the word that returns later in the lecture in Gesinnungsethik (ethic of conviction). “Parties whose politics rested on conviction” keeps the link.",
+   "bona fides: Latin, “good faith”; in the source in Latin, kept so.",
+   "Zentrum: the German Centre Party, the party of Catholics and of political Catholicism in the mainly Protestant German Reich (German Wikipedia, “Deutsche Zentrumspartei”, revision 272966229, https://de.wikipedia.org/wiki/Deutsche_Zentrumspartei).",
+   "Sozialdemokratie: the German Social Democratic movement and its party."
+  ],
+  "c06-p06": [],
+  "c06-p07": [
+   "⟨?in recent times⟩: the source has “neuerlich”, which can mean either “of late” or “once again”. The print reads neuerlich (scan of p. 45, Wikimedia Commons, “File:Max Weber - Politik als Beruf Seite 45.jpg”, https://commons.wikimedia.org/wiki/File:Max_Weber_-_Politik_als_Beruf_Seite_45.jpg, checked 23 December 2026), so the doubt is about the sense, not the word. “In recent times” is taken here because Weber goes on to describe a development over time; “once again filled with” is the other possible reading.",
+   "Honoratioren: local men of standing and means who hold office as a side occupation; “notables” throughout.",
+   "Weber names none of these men; not identified."
+  ],
+  "c06-p08": [
+   "Bebel: August Bebel, born 22 February 1840, died 13 August 1913, one of the founders of German Social Democracy (German Wikipedia, “August Bebel”, revision 272395858, https://de.wikipedia.org/wiki/August_Bebel). Weber does not say here in what sense he was a martyr.",
+   "Beamtenherrschaft: “rule by officials”, as in unit u03; Herrschaft is “rule” throughout this unit."
+  ],
+  "c06-p09": [
+   "One German sentence, made into two in English."
+  ],
+  "c06-p10": [
+   "“The eighties”: the source says only “seit den achtziger Jahren”; the 1880s are meant."
+  ],
+  "c06-p11": [
+   "Reichstag: the parliament of the German Reich.",
+   "“reviewed from beginning to end”: the source has “durchrezensiert”, a word made from rezensieren, to review a book or a play."
+  ],
+  "c06-p12": [],
+  "c06-p13": [
+   "The collapse: the events in Germany of November 1918, which German usage calls the Novemberrevolution (German Wikipedia, “Wahl zur Deutschen Nationalversammlung”, revision 269996062, https://de.wikipedia.org/wiki/Wahl_zur_Deutschen_Nationalversammlung)."
+  ],
+  "c06-p14": [
+   "⟨?you carry it out⟩: the source has “führen Sie sie aus”, where “sie” can only be the work just named. The sense is not fully clear (the students offer to do the work and in the same breath ask the man to carry it out); it is translated as it stands.",
+   "Hochschulen: institutions of higher education of every kind, universities and technical and other colleges.",
+   "No sums are named in the source."
+  ],
+  "c06-p15": [
+   "“would perhaps turn up readily enough”: the source has “sich vielleicht schon einstellen würden”; sich einstellen is “to appear, to turn up”, and schon gives “readily enough”. Weber does not say that the apparatuses would arise by themselves.",
+   "Proportional representation: the election to the German National Assembly on 19 January 1919, nine days before the lecture, was the first election across the whole Reich held by proportional representation (German Wikipedia, “Wahl zur Deutschen Nationalversammlung”, revision 269996062)."
+  ],
+  "c06-p16": [
+   "Weber names none of the “dictators of the street”; not identified."
+  ],
+  "c06-p17": [
+   "Plebiscitary leader: a leader who rests on the direct vote and trust of the masses rather than on parliament. Weber used the word plebiscitary earlier, of democracy (unit u04, passage 32) and of the party leader as a “dictator who is in fact plebiscitary” (unit u05, passage 14).",
+   "“proletarianisation in mind and spirit”: the source has “geistige Proletarisierung”; geistig covers both the intellect and the spirit.",
+   "Lincoln: Abraham Lincoln, 16th president of the United States, 1861 to 1865 (English Wikipedia, “Abraham Lincoln”, revision 1392322474, https://en.wikipedia.org/wiki/Abraham_Lincoln). Weber gives no date.",
+   "“in Gladstone's”: the source has only “bei Gladstones”, with “Wahl” (election) understood. Gladstone is W. E. Gladstone, Prime Minister of the United Kingdom four times between 1868 and 1894, who ended his career as the face of the Liberal Party (English Wikipedia, “William Ewart Gladstone”, revision 1392208301, https://en.wikipedia.org/wiki/William_Ewart_Gladstone); “as mentioned” points back to Weber's account of the caucus (unit u05, passages 6 to 10).",
+   "The first German sentence is made into two in English."
+  ],
+  "c06-p18": [
+   "“Professional politicians” without a vocation: Weber plays on Beruf, which is both the “profession” in Berufspolitiker and the “vocation” or calling of the lecture's title. English needs two words.",
+   "Parteifronde: an opposition group inside a party. The word comes from the Fronde, the risings and civil wars in France between 1648 and 1653 (German Wikipedia, “Fronde”, revision 269851547, https://de.wikipedia.org/wiki/Fronde).",
+   "Bundesrat: the Federal Council of the German Empire (1871 to 1918), made up of delegates of the member states; laws of the Reich needed the consent of both the Bundesrat and the Reichstag (German Wikipedia, “Bundesrat (Deutsches Reich)”, revision 271908453, https://de.wikipedia.org/wiki/Bundesrat_(Deutsches_Reich))."
+  ],
+  "c06-p19": [
+   "“horse-trading”: the source has “Kuhhandel”, literally “cow-trading”, the German word for political bargaining of this kind.",
+   "Reich President (Reichspräsident): the head of state of the new German republic. Weber's “if” shows that the manner of his election was still open when he spoke. “By plebiscite” (plebiszitär) means by direct vote of the people; the same English as in unit u05, passage 20.",
+   "The first German sentence is made into two in English."
+  ],
+  "c06-p20": [
+   "“Plebiscitary city dictator”: Weber's own phrase for a directly elected head of a city who appoints his own staff. He names no city and no person here."
+  ],
+  "c06-p21": [
+   "Living “from” politics: Weber's earlier distinction between living “for” politics and living “from” it (unit u02).",
+   "The chambers named (Handelskammer, Landwirtschaftskammer, Handwerkskammer, Arbeitskammer) are bodies that represent a trade or occupation; the English names are literal."
+  ],
+  "c06-p22": [
+   "Deklassiertheit: the state of being déclassé, of having dropped out of one's social class.",
+   "Lohnschreiber, Lohnredner: literally “wage-writer” and “wage-speaker”, a man who writes or speaks for pay; both are meant as insults.",
+   "The second German sentence is made into two in English, divided at Weber's semicolon."
+  ],
+  "c06-p23": [],
+  "c06-p24": [],
+  "c06-p25": [
+   "Augenmaß: literally “measure by eye”, the ability to judge sizes and distances by eye; in the wider sense, sound judgement of what a situation allows. Weber defines it himself two passages later. English has no single word; “a sense of proportion” is used throughout.",
+   "Sachlichkeit and Sache: Sache is both a “matter” or “thing” and a “cause” one serves; Sachlichkeit ordinarily means matter-of-factness or objectivity. Weber ties the two together, which English cannot do with one word. Here Sache is “cause” and Sachlichkeit “commitment to the matter itself”."
+  ],
+  "c06-p26": [
+   "Georg Simmel: German philosopher and sociologist, born 1 March 1858, died 26 September 1918, four months before this lecture (German Wikipedia, “Georg Simmel”, revision 273201127, https://de.wikipedia.org/wiki/Georg_Simmel). Where Simmel used the phrase was not looked for.",
+   "⟨?name⟩: the source has “mit den stolzen Namen”, which by its form is a plural (“with the proud names”), although one name follows; a singular “dem” may be meant. The print reads “den” (scan of p. 49, Wikimedia Commons, “File:Max Weber - Politik als Beruf Seite 49.jpg”, https://commons.wikimedia.org/wiki/File:Max_Weber_-_Politik_als_Beruf_Seite_49.jpg, checked 23 December 2026), so it is not a slip of the transcription; whether Weber meant the singular is not known. Johannes Winckelmann's edition (Max Weber, Gesammelte politische Schriften, 5th edition, Tübingen 1988, as given at http://www.zeno.org/nid/20011441720, read by the editor on 23 December 2026) reads “mit dem stolzen Namen”, the singular.",
+   "The first German sentence is made into two in English."
+  ],
+  "c06-p27": [
+   "“whose cultivation”: the source has “deren Züchtung”, literally “whose breeding”. Weber speaks of this cultivation in the young intellectuals as something going on, not as a mere possibility.",
+   "“responsibility”: here the source has Verantwortlichkeit, not Verantwortungsgefühl (sense of responsibility).",
+   "“deadly sins”: Todsünden, the term of Catholic moral teaching (mortal or deadly sins)."
+  ],
+  "c06-p28": [
+   "Dilettanten: “amateurs”, as in units u02 and u03. Weber's own word “Amateur” in passage 13 (Amateurapparate) is “amateur” too; English has one word for both."
+  ],
+  "c06-p29": [],
+  "c06-p30": [],
+  "c06-p31": [],
+  "c06-p32": [
+   "The sin against the Holy Spirit: in the Gospels the one sin that is not forgiven (Matthew 12:31-32, Mark 3:28-29, Luke 12:10; English Wikipedia, “Eternal sin”, revision 1385016137, https://en.wikipedia.org/wiki/Eternal_sin). Weber applies it to the politician's vocation (Beruf).",
+   "unsachlich, Unsachlichkeit: the negatives of Sachlichkeit (see passage 25)."
+  ],
+  "c06-p33": [
+   "Demagogue: Weber uses the word without blame for the leading politician who works through the spoken word; he said earlier that the unpleasant aftertaste of the word should not make one forget that Perikles, not Kleon, was the first to bear the name (unit u03, passage 30, where the names are spelt as the source spells them).",
+   "The second German sentence is made into two in English."
+  ],
+  "c06-p34": [
+   "“bragging”: the source has “Bramarbasieren”, from Bramarbas, the boastful officer in the German title (“Bramarbas oder der großsprecherische Offizier”) of Ludvig Holberg's comedy Jacob von Tyboe, as translated by Gottsched in 1741 (German Wikipedia, “Bramarbas”, revision 245552503, https://de.wikipedia.org/wiki/Bramarbas).",
+   "“may make a strong impression ... the force he exerts runs off”: Weber uses the verb wirken twice, first as “to appear, to have an effect on others” and then as “to act, to exert force”. English needs two expressions."
+  ],
+  "c06-p35": [
+   "Weber names none of the “typical bearers”; not identified.",
+   "Gesinnung: here a person's settled attitude or cast of mind. It is the same word that is “conviction” in Gesinnungsethik (ethic of conviction) and in “parties whose politics rested on conviction” (passage 5)."
+  ]
+ },
+ "extras": {
+  "c06-p01": {
+   "printPage": "p. 44",
+   "paragraphStart": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c06-p02": {
+   "printPage": "p. 44",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c06-p03": {
+   "printPage": "p. 45",
+   "paragraphStart": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c06-p04": {
+   "printPage": "p. 45",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c06-p05": {
+   "printPage": "p. 45",
+   "paragraphStart": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c06-p06": {
+   "printPage": "p. 45",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c06-p07": {
+   "printPage": "p. 45-46",
+   "paragraphStart": true,
+   "doubtMarks": 1,
+   "gapMarks": 0
+  },
+  "c06-p08": {
+   "printPage": "p. 46",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c06-p09": {
+   "printPage": "p. 46",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c06-p10": {
+   "printPage": "p. 46",
+   "paragraphStart": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c06-p11": {
+   "printPage": "p. 46",
+   "paragraphStart": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c06-p12": {
+   "printPage": "p. 46",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c06-p13": {
+   "printPage": "p. 46-47",
+   "paragraphStart": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c06-p14": {
+   "printPage": "p. 47",
+   "paragraphStart": false,
+   "doubtMarks": 1,
+   "gapMarks": 0
+  },
+  "c06-p15": {
+   "printPage": "p. 47",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c06-p16": {
+   "printPage": "p. 47",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c06-p17": {
+   "printPage": "p. 47",
+   "paragraphStart": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c06-p18": {
+   "printPage": "p. 47-48",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c06-p19": {
+   "printPage": "p. 48",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c06-p20": {
+   "printPage": "p. 48",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c06-p21": {
+   "printPage": "p. 48-49",
+   "paragraphStart": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c06-p22": {
+   "printPage": "p. 49",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c06-p23": {
+   "printPage": "p. 49",
+   "paragraphStart": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c06-p24": {
+   "printPage": "p. 49",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c06-p25": {
+   "printPage": "p. 49",
+   "paragraphStart": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c06-p26": {
+   "printPage": "p. 49-50",
+   "paragraphStart": false,
+   "doubtMarks": 1,
+   "gapMarks": 0
+  },
+  "c06-p27": {
+   "printPage": "p. 50",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c06-p28": {
+   "printPage": "p. 50",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c06-p29": {
+   "printPage": "p. 50",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c06-p30": {
+   "printPage": "p. 50",
+   "paragraphStart": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c06-p31": {
+   "printPage": "p. 50-51",
+   "paragraphStart": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c06-p32": {
+   "printPage": "p. 51",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c06-p33": {
+   "printPage": "p. 51",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c06-p34": {
+   "printPage": "p. 51",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c06-p35": {
+   "printPage": "p. 51-52",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  }
+ },
+ "glossary": [
+  {
+   "original": "Beruf",
+   "reading": "literally: a calling; also a profession or occupation",
+   "english": "vocation; “professional” inside Berufspolitiker; “occupational” inside Berufskrankheit",
+   "why": "The title word. Weber means both the occupation and the inner calling. “Vocation” is used where he speaks of politics as a Beruf (passages 18, 21, 32); the compound Berufspolitiker is “professional politician”, and his play on the two senses in passage 18 is explained in a note. Berufskrankheit (passage 31), where the sense is plainly occupational, is “occupational disease”."
+  },
+  {
+   "original": "Berufspolitiker",
+   "reading": "literally: politician by Beruf",
+   "english": "professional politician",
+   "why": "The man for whom politics is the main occupation; the plain English term."
+  },
+  {
+   "original": "Betrieb; politischer Betrieb; Betrieb der Politik; wissenschaftlicher Betrieb",
+   "reading": "literally: the running of something; an enterprise",
+   "english": "enterprise; the conduct of politics; the scholarly enterprise",
+   "why": "Any continuous organised activity and the organisation that carries it on. Kept as in units u01 to u03: “the conduct of politics” for the activity, “enterprise” for the thing."
+  },
+  {
+   "original": "Führer, Führertum, Führerqualität",
+   "reading": "",
+   "english": "leader, leadership, the qualities of a leader",
+   "why": "The plain 1919 sense. Führerdemokratie is given as “democracy with leaders”, führerlose Demokratie as “leaderless democracy”."
+  },
+  {
+   "original": "Herrschaft",
+   "reading": "",
+   "english": "rule",
+   "why": "As in units u01 to u03. In this unit always the rule of a group (officials, professional politicians, a clique); “domination” was not needed. Beamtenherrschaft is “rule by officials”, as in unit u03."
+  },
+  {
+   "original": "Beamte; Beamtentum; Fachbeamtentum; Fachbeamtenstellen",
+   "reading": "",
+   "english": "officials; officialdom; specialised officialdom; posts of specialist officials",
+   "why": "As in units u02 and u03. “Official” rather than “civil servant”, because Weber uses the same word for the employed staff of parties and trade unions."
+  },
+  {
+   "original": "Parlamentarier",
+   "reading": "",
+   "english": "parliamentarian",
+   "why": "As in units u02, u04 and u05 (u02 and u04 first had “members of parliament”; the editor brought them into line on 23 December 2026)."
+  },
+  {
+   "original": "Chancen",
+   "reading": "",
+   "english": "opportunities",
+   "why": "As in unit u05: the prospects a position opens."
+  },
+  {
+   "original": "Leitung",
+   "reading": "",
+   "english": "direction",
+   "why": "As in units u01, u04 and u05, which keep Leitung (“direction”) apart from Führer and Führertum (“leader”, “leadership”)."
+  },
+  {
+   "original": "Werbung",
+   "reading": "",
+   "english": "canvassing",
+   "why": "As in unit u04 (passage 18): the winning of votes by persuasion."
+  },
+  {
+   "original": "bürgerlich; kleinbürgerlich",
+   "reading": "",
+   "english": "bourgeois; petty-bourgeois",
+   "why": "As in unit u04: Weber sets the bürgerliche Parteien against the Social Democrats and uses the vocabulary of class."
+  },
+  {
+   "original": "Stellenjäger",
+   "reading": "literally: hunter of posts",
+   "english": "office hunter",
+   "why": "As in units u02 and u05."
+  },
+  {
+   "original": "Interessentenverbände",
+   "reading": "",
+   "english": "associations of interested persons",
+   "why": "Interessenten are “interested persons” in units u02, u03 and u05; Verband is “association” in unit u01."
+  },
+  {
+   "original": "Dilettant",
+   "reading": "",
+   "english": "amateur",
+   "why": "As in units u02 and u03: the untrained person, without the note of idle dabbling that “dilettante” has in English."
+  },
+  {
+   "original": "Honoratioren",
+   "reading": "from Latin honoratiores, “the more honoured”",
+   "english": "notables",
+   "why": "Local men of standing and means who hold political office as a side occupation; “notables” is the nearest plain English word. Honoratiorenzunft is “guild of notables”."
+  },
+  {
+   "original": "Zunft",
+   "reading": "",
+   "english": "guild",
+   "why": "Weber's image for a closed body that keeps outsiders down; kept literally."
+  },
+  {
+   "original": "Gefolgschaft",
+   "reading": "",
+   "english": "following",
+   "why": "The body of people who follow a leader; “following” is neutral, as the German is here."
+  },
+  {
+   "original": "Maschine",
+   "reading": "",
+   "english": "machine",
+   "why": "The American party machine, a term Weber takes over from English."
+  },
+  {
+   "original": "plebiszitär",
+   "reading": "",
+   "english": "plebiscitary; (of an election) by plebiscite",
+   "why": "Resting on the direct vote of the people or the masses rather than on parliament."
+  },
+  {
+   "original": "Gesinnung; gesinnungspolitisch",
+   "reading": "",
+   "english": "conviction; cast of mind (passage 35); whose politics rested on conviction",
+   "why": "Kept as “conviction” where it can be, to match Gesinnungsethik (ethic of conviction) later in the lecture; in passage 35 the sense is a settled attitude, so “cast of mind” with the German beside it."
+  },
+  {
+   "original": "Parlamentarisierung",
+   "reading": "",
+   "english": "parliamentarisation",
+   "why": "No everyday English word exists; explained in a note at first use."
+  },
+  {
+   "original": "Verhältniswahlrecht",
+   "reading": "",
+   "english": "proportional representation",
+   "why": "The standard English name of the voting system."
+  },
+  {
+   "original": "Leidenschaft",
+   "reading": "",
+   "english": "passion",
+   "why": "The first of the three qualities; the plain word."
+  },
+  {
+   "original": "Verantwortungsgefühl",
+   "reading": "literally: feeling of responsibility",
+   "english": "sense of responsibility",
+   "why": "The second of the three qualities. Verantwortlichkeit (passage 27) is “responsibility”; Verantwortungslosigkeit is “irresponsibility”."
+  },
+  {
+   "original": "Augenmaß",
+   "reading": "literally: measure by eye",
+   "english": "sense of proportion",
+   "why": "The third quality. The German means judging sizes and distances by eye, and so a sober judgement of what is really there. No single English word; “sense of proportion” fits Weber's own definition (calm, distance from things and people) and pairs with “sense of responsibility”."
+  },
+  {
+   "original": "Sache",
+   "reading": "literally: thing, matter; also a cause",
+   "english": "cause",
+   "why": "What the politician serves. Weber puts it in quotation marks himself."
+  },
+  {
+   "original": "Sachlichkeit; sachlich; unsachlich; Unsachlichkeit",
+   "reading": "ordinarily: matter-of-factness, objectivity",
+   "english": "commitment to the matter itself; (devotion) to the matter itself, (responsibility) towards the matter itself; loses its tie to the matter itself; lack of commitment to the matter itself",
+   "why": "Weber derives the word from Sache: being bound to the cause and not to oneself. “Objectivity” would lose the link with passion and with the cause, so one phrase, “the matter itself”, is used for every form of the word and the German is shown each time (passages 25, 26, 30, 32, 33). Unit u02 has “substantive” for sachlich said of aims and programmes; that sense (concerning the matter, not persons or posts) is the same, but “substantive” does not fit a person's devotion or sense of responsibility."
+  },
+  {
+   "original": "Distanz; Distanzlosigkeit",
+   "reading": "",
+   "english": "distance; lack of distance",
+   "why": "Kept literal, because Weber says he means it “in every sense of the word”."
+  },
+  {
+   "original": "Eitelkeit",
+   "reading": "",
+   "english": "vanity",
+   "why": "The plain word."
+  },
+  {
+   "original": "Demagoge",
+   "reading": "",
+   "english": "demagogue",
+   "why": "Used by Weber without blame for the politician who leads by speech; see the note on passage 33."
+  },
+  {
+   "original": "Machtpolitiker; Machtpolitik",
+   "reading": "",
+   "english": "power politician; power politics",
+   "why": "Weber quotes these as catchwords of his day, in quotation marks; the literal English keeps them recognisable."
+  },
+  {
+   "original": "Todsünde",
+   "reading": "",
+   "english": "deadly sin",
+   "why": "The religious term, used by Weber as an image; “deadly sin” is the usual English name."
+  }
+ ]
+}

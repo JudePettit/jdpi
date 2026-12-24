@@ -1,0 +1,2148 @@
+{
+ "slug": "beyond-abyssal-thinking",
+ "chapter": 13,
+ "lang": "pt",
+ "dir": "ltr",
+ "marks": "none",
+ "originals": {
+  "c13-r001": "Afzal-Khan, F.; Sheshadri-Crooks, K. (2000), <i>The Pre-occupation of Postcolonial Studies.</i> Durham: Duke UP.",
+  "c13-r002": "Agamben, Giorgio (2004), <i>State of Exception</i>. Chicago: University of Chicago Press.",
+  "c13-r003": "Ahmad, Ibn Majid Al-Najdi (1971), <i>Arab Navigation in the Indian Ocean Before the Coming of the Portuguese: Being a translation of Kitab al-Fawa’id fi usul al-bahr wa’l-qawa’id of Ahmad b. Majid Al-Najdi, together with an introduction on the history of Arab navigation, notes on the navigational techniques and the topography of Indian Ocean, and a glossary of Navigational terms by G. R. Tibbetts</i>. London: Royal Asiatic Society of Great Britain and Ireland.",
+  "c13-r004": "Akram, Susan Musarrtat (1999), “Scheherezade Meets Kafka: Two Dozen Sordid Tales of Ideological Exclusion”, <i>Georgetown Immigration Law Journal,</i> 14, 51-150.",
+  "c13-r005": "Akram, Susan Musarrat (2000), “Orientalism Revisited in Asylum and Refugee Claims”, <i>International Journal of Refugee Law</i>, 12(1), 7-40.",
+  "c13-r006": "Akram, Susan M.; Karmely, Maritza (2005), “Immigration and Constitutional Consequences of Post-9/11 Policies involving Arabs and Muslims in the United States: Is Alienage a Distinction without a Difference?”, <i>U.C. Davis Law Review</i>, 38(3), 609-699.",
+  "c13-r007": "Alvares, Claude (1992), <i>Science, Development and Violence: The Revolt against Modernity</i>. New Delhi: Oxford UP.",
+  "c13-r008": "Amann, Diane Marie (2004a), “Guantánamo”, <i>Columbia Journal of Transnational Law</i>, 42(2), 263-348.",
+  "c13-r009": "Amann, Diane Marie (2004b), “Abu Ghraib”, <i>University of Pennsylvania Law Review</i>, 153(6), 2085-2141.",
+  "c13-r010": "Anghie, Anthony (2005), <i>Imperialism, Sovereignty and the Making of International Law</i>. Cambridge: Cambridge UP.",
+  "c13-r011": "Appiah, Kwame Anthony (1998), “Cosmopolitan Patriots”, <i>in</i> P. Cheah; B. Robbins (orgs.), <i>Cosmopolitics: Thinking and Feeling Beyond the Nation.</i> Minneapolis: University of Minnesota Press, 91‑116.",
+  "c13-r012": "Arendt, Hannah (1951), <i>The Origins of Totalitarianism.</i> New York: Harcourt, Brace.",
+  "c13-r013": "<i>Atkinson, Rowland; Blandy, Sarah (2005),</i> “International Perspectives on the New Enclavism and the Rise of Gated Communities”, <i>Housing Studies</i>, 20(2), 177-186.",
+  "c13-r014": "Ayres, Ian; Braithwaite, John (1992), <i>Responsive Regulation: Transcending the Deregulation Debate.</i> New York: Oxford UP.",
+  "c13-r015": "Balanyá, Belén <i>et al.</i> (orgs.) (2005), <i>Reclaiming Public Water: Achievements, Struggles and Visions from Around the World</i>. Amsterdam: Transnational Institute and Corporate Europe Observatory. Acessível em http://www.tni.org/books/publicwater.htm.",
+  "c13-r016": "Bambirra, Vania (1978), <i>Teoria de la Dependencia: Una anticritica</i>. Ciudad de México: Era.",
+  "c13-r017": "Barr, Bob (2004), “USA PATRIOT Act and Progeny Threaten the Very Foundation of Freedom”, <i>Georgetown Journal of Law & Public Policy</i>, 2(2), 385-392.",
+  "c13-r018": "Bauer, Carl J. (1998), <i>Against the Current: Privatization, Water Markets, and the State in Chile</i>. London: Kluwer Academic Publishers.",
+  "c13-r019": "Bauer, Laura Isabel (2004), “They Beg Our Protection and We Refuse: U.S. Asylum Law’s Failure to Protect Many of Today’s Refugees”, <i>Notre Dame Law Review</i>, 79(3), 1081-1116.",
+  "c13-r020": "Bhabha, Homi (1996), “Unsatisfied: Notes on Vernacular Cosmopolitanism”, <i>in</i> L. Garcia--Morena; P. C. Pfeifer (orgs.), <i>Text and Nation</i>. London: Camden House, 191‑207.",
+  "c13-r021": "Blakely, Edward J.; Snyder, Mary Gail (1999), <i>Fortress America: Gated Communities in the United States</i>. Cambridge, MA: Brookings Institution Press.",
+  "c13-r022": "Bloch, Ernst (1995), <i>The Principle of Hope</i>. Cambridge, MA: MIT Press [1947].",
+  "c13-r023": "Bloom, Harold (1973), <i>The Anxiety of Influence</i>. Oxford: Oxford UP.",
+  "c13-r024": "Bond Patrick (2000), <i>Elite Transition: From Apartheid to Neoliberalism in South Africa</i>. London: Pluto Press.",
+  "c13-r025": "Borelli, Silvia (2005), “Casting Light on the Legal Black Hole: International Law and Detentions Abroad in the ‘War on Terror”, <i>International Review of the Red Cross</i>, 87(857), 39-68.",
+  "c13-r026": "Boyne, Shawn (2004), “Law, Terrorism, and Social Movements: The Tension between Politics and Security in Germany’s Anti-Terrorism Legislation”, <i>Cardozo Journal of International and Comparative Law</i>, 12(1), 41-82.",
+  "c13-r027": "Breckenridge, Carol <i>et al.</i> (orgs.) (2002), <i>Cosmopolitanism</i>. Durham: Duke UP.",
+  "c13-r028": "Brown, Lee M. (org.) (2004), <i>African Philosophy: New and Traditional Perspectives</i>. New York: Oxford UP.",
+  "c13-r029": "Brown, Michelle (2005), “‘Setting the Conditions’ for Abu Ghraib: The Prison Nation Abroad”, <i>American Quarterly</i>, 57(3), 973-997.",
+  "c13-r030": "Buchanan, Patrick J. (2006), <i>State of Emergency: the Third World Invasion and Conquest of America.</i> New York: St. Martin’s Press.",
+  "c13-r031": "Buhlungu, Sakhela <i>et al.</i> (2006), <i>State of the Nation 2005-2006.</i> South Africa: HSRC Press.",
+  "c13-r032": "Burnett, D. Graham (2002), “‘It Is Impossible to Make a Step without the Indians’: Nineteenth-Century Geographical Exploration and the Amerindians of British Guiana”, <i>Ethnohistory</i>, 49(1), 3-40.",
+  "c13-r033": "Cabral, Amílcar (1979), <i>Unity and Struggle: Speeches and Writings of Amílcar Cabral</i>. New York: Monthly Review Press.",
+  "c13-r034": "Cardoso, Fernando Henrique; Faletto, Enzo (1969), <i>Dependencia y Desarrollo en America Latina</i>. Cidade do México: SigloXXI.",
+  "c13-r035": "Castro, José Esteban (2006), <i>Water, Power and Citizenship: Social Struggle in the Basin of Mexico</i>. Basingstoke, U.K./New York: Palgrave Macmillan.",
+  "c13-r036": "Césaire, Aimé (2000), <i>Discourse on Colonialism</i>. New York: N. Y. U. P.",
+  "c13-r037": "Chew, Sing C.; Denemark, Robert A. (orgs.) (1996), <i>The Underdevelopment of Development: Essays in honor of Andre Gunder Frank.</i> Thousand Oaks, CA: Sage.",
+  "c13-r038": "Chang, Nancy (2001), “The USA Patriot Act: What’s So Patriotic about Trampling on the Bill of Rights”, <i>Guild Practitioner</i>, 58(3), 142-158.",
+  "c13-r039": "Cianciarulo, Marisa Silenzi (2005), “The W Visa: A Legislative Proposal for Female and Child Refugees Trapped in a Post-September 11 World”, <i>Yale Journal of Law and Feminism</i>, 17(2), 459-500.",
+  "c13-r040": "Cohen, Mitchell (1992), “Rooted Cosmopolitanism: Thoughts on the Left, Nationalism, and Multiculturalism”, <i>Dissent,</i> 39(4), 478-483.",
+  "c13-r041": "Coetzee, H.; Roux, A. P. J. (orgs.) (2002), <i>Philosophy from Africa: A Text with Readings</i>. Cape City: Oxford UP.",
+  "c13-r042": "Conca, Ken (2005), <i>Governing Water: Contentious Transnational Politics and Global Institution Building</i>. Cambridge, MA: The MIT Press.",
+  "c13-r043": "Coy, Martin (2006), “Gated Communities and Urban Fragmentation in Latin America: The Brazilian Experience”, <i>GeoJournal</i>, 66(1-2), 121-132.",
+  "c13-r044": "Creager, Angela N. H.; Lunbeck, Elizabeth; Schiebinger, Londa (orgs.) (2001), <i>Feminism in the Twentieth-Century: Science, Technology, and Medicine</i>. Chicago: University of Chicago Press.",
+  "c13-r045": "David, C. W. A. (1924), “The Fugitive Slave Law of 1793 and its Antecedents”, <i>The Journal of Negro History</i>, 9(1), 18-25.",
+  "c13-r046": "De Genova, Nicholas P. (2002), “Migrant ‘Illegality’ and Deportability in Everyday Life”, <i>Annual Review of Anthropology,</i> 31, 419-447.",
+  "c13-r047": "Dean, Bartholomew; Levi, Jerome M. (orgs.) (2003), <i>At the Risk of Being Heard: Identity, Indigenous Rights, and Postcolonial States.</i> Ann Arbor: University of Michigan Press.",
+  "c13-r048": "Dershowitz, Alan (2002), <i>Why Terrorism Works: Understanding the Threat, Responding to the Challenge.</i> New Haven: Yale UP.",
+  "c13-r049": "Dershowitz, Alan (2003a), “Reply: Torture without Visibility and Accountability is Worse than with It”, <i>University of Pennsylvania Journal of Constitutional Law</i>, 6, 326.",
+  "c13-r050": "Dershowitz, Alan (2003b), “The Torture Warrant: A Response to Professor Strauss”, <i>New York Law School Law Review</i>, 48, 275-294.",
+  "c13-r051": "Dickinson, Laura (2005), “Torture and Contract”, <i>Case Western Reserve Journal of International Law</i>, 37(5‑3), 267-275.",
+  "c13-r052": "Diouf, Mamadou (2000), “The Senegalese Murid Trade Diaspora and the Making of a Vernacular Cosmopolitanism”, <i>Public Culture</i>, 12(3), 679–702.",
+  "c13-r053": "Donahue, John; Johnston, Barbara (orgs.) (1998), <i>Water, Culture and Power: Local Struggles in a Global Context.</i> Washington, DC: Island Press.",
+  "c13-r054": "Dorf, Michael; Sabel, Charles (1998), “A Construction of Democratic Experimentalism”, <i>Columbia Law Review</i>, 98, 267-473.",
+  "c13-r055": "Dörmann, Knut (2003), “The Legal Situation of Unlawful/Unprivileged Combatants”, <i>International Review of the Red Cross,</i> 85(849), 45-74.",
+  "c13-r056": "Dos Santos, Theotonio (1971), <i>El Nuevo Carácter de la Dependencia</i>. Buenos Aires: S. Ediciones.",
+  "c13-r057": "Dumoulin, Michel (2005), <i>Leopold II: Un Roi Génocidaire?</i>. Bruxelles: Académie Royale de Belgique, Classe des Lettres.",
+  "c13-r058": "Dussel, Enrique (1992), <i>1492: el encubrimiento del otro: hacia el origen del “mito de la modernidad”.</i> Bogotá: Anthropos.",
+  "c13-r059": "Dussel, Enrique (1995), <i>The Invention of the Americas: Eclipse of “The Other” and the Myth of Modernity.</i> New York: Continuum.",
+  "c13-r060": "Ela, Jean-Marc (1998), <i>Innovations Sociales et Renaissance de l’Afrique Noire: Les Défis du ‘Monde d’en bas’</i>. Paris: L’Harmattan.",
+  "c13-r061": "Emerson, Barbara (1979), <i>Leopold II of the Belgians: King of Colonialism.</i> London: Weidenfeld and Nicolson.",
+  "c13-r062": "Emerton, Patrick (2004), “Paving the Way for Conviction without Evidence – A Disturbing Trend in Australia’s Anti-Terrorism Laws”, <i>Queensland University of Technology Law and Justice Journal</i>, 4(92), 1-38.",
+  "c13-r063": "Epicurus (1926), <i>Epicurus’ Morals: Collected and Faithfully Englished.</i> London: Peter Davies.",
+  "c13-r064": "Escobar, Arturo (1995), <i>Encountering Development: The Making and Unmaking of the Third World.</i> Princeton: Princeton UP.",
+  "c13-r065": "Eze, Emmanuel Chukwudi (orgs.) (1997), <i>Postcolonial African Philosophy: A Critical Reader.</i> Oxford: Blackwell Publishers.",
+  "c13-r066": "Fanon, Franz (1963), <i>The Wretched of the Earth.</i> Pref. by Jean-Paul Sartre. New York: Grove Press.",
+  "c13-r067": "Fanon, Franz (1967), <i>Black Skin, White Masks</i>. New York: Grove Press.",
+  "c13-r068": "Fausto-Sterling, Anne (2000), <i>Sexing the Body: Gender Politics and the Construction of Sexuality.</i> New York: Basic Books.",
+  "c13-r069": "Federici, Silvia (1994), “Journey to the Native Land: Violence and the Concept of the Self in Fanon and Gandhi”, <i>Quest,</i> 8(2), 47-69.",
+  "c13-r070": "Fisher, William F.; Ponniah, Thomas (2003), <i>Another World is Possible: Popular Alternatives to Globalization at the World Social Forum</i>. London: Zed Books.",
+  "c13-r071": "Flores, Carlos Crespo (2005), <i>La guerra del agua de Cochabamba: Cinco lecciones para las luchas anti‑neoliberales en Bolivia</i>. (http://www.aguabolivia.org, acedido em 2 de Fevereiro de 2005).",
+  "c13-r072": "Frank, Andre Gunder (1969), <i>Latin America: Underdevelopment or Revolution</i>. New York: Monthly Review.",
+  "c13-r073": "Freeman, Jody (1997), “Collaborative Governance in the Administrative State”, <i>UCLA Law Review</i>, 45, 1-98.",
+  "c13-r074": "Furnivall, John Sydenham (1948), <i>Colonial Policy and Practice: a Comparative Study of Burma and Netherlands India</i>. Cambridge: <i>Cambridge UP.</i>",
+  "c13-r075": "Gandhi, Mahatma (1951), <i>Selected Writings of Mahatma Gandhi</i>. Boston: Beacon.",
+  "c13-r076": "Gandhi, Mahatma (1956), <i>The Gandhi Reader</i>. Bloomington: Indiana UP.",
+  "c13-r077": "Gardey, Delphine; Löwy, Ilana (orgs.) (2000), <i>L’invention du naturel. Les sciences et la fabrication du féminin et du masculin</i>. Paris: Éditions des Archives Contemporaines.",
+  "c13-r078": "Gill, Terry; Sliedgret, Elies van (2005), “A Reflection on the Legal Status and Rights of ‘Unlawful Enemy Combatant’”, <i>Utrecht Law Review</i>, 1(1), 28-54.",
+  "c13-r079": "Glon, Justin C. (2005), “Good Fences Make Good Neighbors: National Security and Terrorism – Time to Fence in Our Southern Border”, <i>Indiana International & Comparative Law Review,</i> 15(2), 349-388.",
+  "c13-r080": "Graham, Chadwick M. (2005), “Defeating an Invisible Enemy: The Western Superpowers’ Efforts to Combat Terrorism by Fighting Illegal Immigration”, <i>Transnational Law & Contemporary Problems</i>, 14(1), 281-310.",
+  "c13-r081": "Graham, Nora (2005), “Patriot Act II and Denationalization: an Unconstitutional Attempt to Revive Stripping Americans of their Citizenship”, <i>Cleveland State Law Review</i>, 52(4), 593-621.",
+  "c13-r082": "Grosfoguel, Ramon (2000), “Developmentalism, Modernity, and Dependency Theory in Latin America”, <i>Nepantla: Views from the South,</i> 1(2), 347-374.",
+  "c13-r083": "Guha, Ramachandra; Martínez-Allier, Juan (1997), <i>Varieties of Environmentalism: Essays North and South</i>. London: Earthscan.",
+  "c13-r084": "Guiora, Amos N. (2005), “Legislative and Policy Responses to Terrorism, A Global Perspective”, <i>San Diego International Law Journal,</i> 7(1), 125-172.",
+  "c13-r085": "Hall, David; Lobina, Emanuele; Motte, Robin de la (2005), “Public Resistance to Privatization in Water and Energy”, <i>Development in Practice</i>, 15(3-4), 286‑301.",
+  "c13-r086": "Hall, Stuart (1996), “Who Needs Identity?”, <i>in</i> Stuart Hall; Paul Du Gay (orgs.), <i>Questions of Cultural Identity</i>. London: Sage, 1-17.",
+  "c13-r087": "Hansen, Thomas B.; Stepputat, Finn (2004), <i>Sovereign Bodies: Citizens, Migrants, and States in the Postcolonial World</i>. Princeton, New Jersey: Princeton UP.",
+  "c13-r088": "Haraway, Donna J. (1992), <i>Primate Visions: Gender, Race, and Nature in the World of Modern Science</i>. London: Verso.",
+  "c13-r089": "Haraway, Donna J. (1997), <i>Modest_Witness@Second_Millenium. FemaleMan©_ Meets_Oncomouse™: Feminism and Technoscience</i>. New York: Routledge.",
+  "c13-r090": "Harding, Sandra (1986), <i>The Science Question in Feminism</i>. Ithaca: Cornell UP.",
+  "c13-r091": "Harding, Sandra (1998), <i>Is Science Multicultural? Postcolonialisms, Feminisms, and Epistemologies</i>. Bloomington: Indiana UP.",
+  "c13-r092": "Harding, Sandra (org.) (2003), <i>The Feminist Standpoint Theory Reader: Intellectual and Political Controversies</i>. New York: Routledge.",
+  "c13-r093": "Harris, George C. (2003), “Terrorism, War and Justice: The Concept of the Unlawful Enemy Combatant”, <i>Loyola of Los Angeles International and Comparative Law Review,</i> 26(1), 31-36.",
+  "c13-r094": "Hasian, Marouf Arif (2002), <i>Colonial Legacies in Postcolonial Contexts.</i> New York: Peter Lang.",
+  "c13-r095": "Hegel, G. W. F. (1970), <i>Vorlesungen über die Philosophie der Geschichte.</i> Org. E. Moldenhauer e K. M. Michel. Frankfurt am Main: Suhrkamp.",
+  "c13-r096": "Hobbes, Thomas (1985), <i>Leviathan</i>. London: Penguin Books [1651].",
+  "c13-r097": "Hochschild, Adam (1999), <i>King Leopold’s Ghost: A Story of Greed, Terror, and Heroism in Colonial Africa.</i> Boston: Houghton Mifflin.",
+  "c13-r098": "Holton, Gerald James (1998), “Einstein and the Cultural Roots of Modern Science”, <i>Daedalus</i>, 127(1), 1-44.",
+  "c13-r099": "Horkheimer, Max; Adorno, Theodor (1972), <i>Dialectic of Enlightenment</i>. New York: Herder and Herder.",
+  "c13-r100": "Hountondji, Paulin J. (2002), <i>The Struggle for Meaning: Reflections on Philosophy, Culture, and Democracy in Africa</i>. Athens/Ohio: Ohio University Center for International Studies.",
+  "c13-r101": "Human Rights Watch (2004), <i>The United States’ “Disappeared”. The CIA’s Long‑Term “Ghost Detainees”</i>. New York: Human Rights Watch.",
+  "c13-r102": "Immigrant Rights Clinic (NYU) (2001), “Indefinite Detention without Probable Cause: A Comment on INS Interim Rule 8 C.F.R. 287.3”, <i>New York University Review of Law & Social Change</i>, 26(3), 397-430.",
+  "c13-r103": "Jaspers, Karl (1952), <i>Reason and Anti-Reason in our Time</i>. New Haven: Yale UP.",
+  "c13-r104": "Jaspers, Karl (1986), <i>Basic Philosophical Writings</i>. Athens/Ohio: Ohio UP.",
+  "c13-r105": "Jaspers, Karl (1995), <i>The Great Philosophers.</i> New York: Harcout Brace and Company.",
+  "c13-r106": "Kanstroom, Daniel (2003), “Unlawful Combatants in the United States – Drawing the Fine Line Between Law and War”, <i>American Bar Association’s Human Right Magazine</i>, Winter 2003. (http://www.abanet.org/irr/hr/winter03/unlawful.html, acedido em 27 de Novembro de 2006).",
+  "c13-r107": "Kanstroom, Daniel (2004), “Criminalizing the Undocumented: Ironic Boundaries of the Post-September 11<sup>th</sup> Pale of Law”, <i>North Carolina Journal of International Law and Commercial Regulation</i>, 29(4), 639-670.",
+  "c13-r108": "Karp, Ivan; Masolo, Dismas (orgs.) (2000), <i>African Philosophy as Cultural Inquiry</i>. Bloomington: Indiana UP.",
+  "c13-r109": "Kebede, Messay (2001), “The Rehabilitation of Violence and the Violence of Rehabilitation”, <i>Journal of Black Studies</i>, 31(5), 539-562.",
+  "c13-r110": "Keller, Evelyn Fox (1985), <i>Reflections on Gender and Science</i>. New Haven: Yale UP.",
+  "c13-r111": "Klare, Michael (2001), <i>Resource Wars: the New Landscape of Global Conflict.</i> New York: Metropolitan Books.",
+  "c13-r112": "Koskenniemi, Martti (2002), <i>The Gentle Civilizer of Nations: The Rise and Fall of International Law, 1870-1960</i>. Cambridge: Cambridge UP.",
+  "c13-r113": "Kreimer, Seth (2003), “Too Close to the Rack and the Screw: Constitutional Constraints on Torture in the War on Terror”, <i>University of Pennsylvania Journal of Constitutional Law</i>, 6, 278-374.",
+  "c13-r114": "Krishnan, Jayanth K. (2004), “India’s Patriot Act: POTA and the Impact on Civil Liberties in the World’s Largest Democracy”, <i>Law and Inequality: A Journal of Theory and Practice</i>, 22(2), 265-300.",
+  "c13-r115": "Lansing, J. Stephen (1987), “Balinese ‘Water Temples’ and the Management of Irrigation”, <i>American Anthropologist</i>, 89(2), 326-341.",
+  "c13-r116": "Lansing, J. Stephen (1991), <i>Priests and Programmers: Technologies of Power in the Engineered Landscape of Bali</i>. Princeton: Princeton UP.",
+  "c13-r117": "Lansing, J. Stephen; Kremer, James N. (1993), “Emergent Properties of Balinese Water Temples: Coadaptation on a Rugged Fitness Landscape”, <i>American Anthropologist</i>, 95(1), 97-114.",
+  "c13-r118": "Lobel, Jules (2002), “The War on Terrorism and Civil Liberties”, <i>University of Pittsburgh Law Review</i>, 63(4), 767-790.",
+  "c13-r119": "Locke, John (1946), <i>The Second Treatise of Civil Government and A Letter Concerning Toleration</i>. Oxford: B. Blackwell [1690].",
+  "c13-r120": "Lopes, Paula Duarte (2005), <i>Water with Borders: Social Goods, The Market and Mobilization</i>. Baltimore: The John Hopkins University Press.",
+  "c13-r121": "Low, Setha (2003), <i>Behind the Gates: Life, Security, and the Pursuit of Happiness in Fortress America</i>. New York: Routledge.",
+  "c13-r122": "Lucretius (1950), <i>Lucretius on the Nature of Things</i>. New Brunswick: Rutgers UP.",
+  "c13-r123": "<i>Lugard, Frederick D. (1929), The Dual Mandate in British Tropical Africa. London:</i> W. Blackwood.",
+  "c13-r124": "Mac Neil, Michael; Sargent, Neil; Swan, Peter (orgs.) (2000), <i>Law, Regulation and Governance</i>. Ontario: Oxford UP.",
+  "c13-r125": "Malinowski, Bronislaw (1945), “Indirect Rule and its Scientific Planning”, <i>in</i> M. P. M. Kaberry (org.), <i>The Dynamics of Culture Change: An Inquiry into Race Relations in Africa.</i> New Haven: Yale UP, 138-150.",
+  "c13-r126": "Mamdani, Mahmood (1996), <i>Citizen and Subject: Contemporary Africa and the Legacy of Late Colonialism</i>. Princeton: Princeton UP.",
+  "c13-r127": "<i>Mamdani, Mahmood (1999),</i> “Historicizing Power and Responses to Power: Indirect Rule and Its Reform”, <i>Social Research,</i> 66(3), 859-886.",
+  "c13-r128": "Masolo, Dismas A. (2003), “Philosophy and Indigenous Knowledge: an African Perspective,” <i>Africa Today</i>, 50(2), 21-38.",
+  "c13-r129": "Mbembe, Achille (2001), <i>On the Postcolony.</i> Berkeley: University of California Press.",
+  "c13-r130": "McCormack, Wayne (2004), “Military Detention and the Judiciary: Al Qaeda, the KKK and Supra-State Law”, <i>San Diego International Law Journal</i>, 5, 7-72.",
+  "c13-r131": "Memmi, Albert (1965), <i>The Colonizer and the Colonized.</i> New York: The Orion Press.",
+  "c13-r132": "Menefee, Samuel Pyeatt (2004), “The Smuggling of Refugees by Sea: a Modern Day Maritime Slave Trade”, <i>Regent Journal of International Law</i>, 2, 1-28.",
+  "c13-r133": "Mignolo, Walter (1995), <i>The Darker Side of Renaissance: Literacy, Territoriality, & Colonization</i>. Michingan: University of Michigan Press.",
+  "c13-r134": "Mignolo, Walter (2000), <i>Local Histories/Global Designs: Coloniality, Subaltern Knowledges and Border Thinking</i>. Princeton: Princeton UP.",
+  "c13-r135": "Miller, Marc L. (2002), “Immigration Law: Assessing New Immigration Enforcement Strategies and the Criminalization of Migration”, <i>Emory Law Journal</i>, 51(3), 963-976.",
+  "c13-r136": "Minton, Anna (2002), <i>Building Balanced Communities: The US and the UK Compared.</i> London: RICS.",
+  "c13-r137": "Morris, H. F.; Read, James S. (1972), <i>Indirect Rule and the Search for Justice: Essays in East African Legal History.</i> Oxford: Clarendon Press.",
+  "c13-r138": "Mörth, Ulrika (org.) (2004), <i>Soft Law in Governance and Regulation. An Interdisciplinary Analysis</i>. Cheltenham, UK: E. Elgar.",
+  "c13-r139": "Nandy, Ashis (1987), <i>Traditions, Tyranny and Utopias. Essays in the Politics of Awareness.</i> Oxford: Oxford UP.",
+  "c13-r140": "Nisula, Laura; Sehm-Patomäki, Katarina (orgs.) (2002), <i>We, the Peoples of the World Social Forum</i>. Nottingham: Network Institute for Global Democratization, Discussion Paper 2/2002.",
+  "c13-r141": "Nkrumah, Kwame (1965), <i>Consciencism; Philosophy and Ideology for Decolonization and Development with Particular Reference to the African Revolution</i>. New York: Monthly Review Press.",
+  "c13-r142": "Nye, Joseph; Donahue; John (orgs.) (2000), <i>Governance in a Globalizing World</i>. Washington, DC: Brookings Institution.",
+  "c13-r143": "O’Rourke, Dara (2003), Outsourcing Regulation: Analysing Non-Governmental Systems of Labor Standards Monitoring”, <i>Policy Studies Journal</i>, 31, 1-29.",
+  "c13-r144": "Olivera, Oscar (2005), <i>Cochabamba! Water War in Bolivia.</i> Cambridge, MA: South End Press.",
+  "c13-r145": "Oliveira Filho, Abelardo (2002), <i>Brasil: Luta e resistência contra a privatização da água</i>. Report to PSI InterAmerican Water Conference, San José, 8–10 Julho de 2002. (www.psiru.org/Others/BrasilLuta-port.doc, acedido em 23 de Maio 2006).",
+  "c13-r146": "Ortega y Gasset, José (1942), <i>Ideas y Creencias</i>. Madrid: Revista de Occidente.",
+  "c13-r147": "Ortega y Gasset, Jose (2002), <i>What Is Knowledge?</i>. Albany, NY: State University of New York Press.",
+  "c13-r148": "Osha, Sanya (1999), “Kwasi Wiredu and the Problems of Conceptual Decolonization”, <i>Quest</i>, 13(1/2), 157-164.",
+  "c13-r149": "Pagden, Anthony (1990), <i>Spanish Imperialism and the Political Imagination</i>. New Haven: Yale UP.",
+  "c13-r150": "Paracelsus (1967), <i>The Hermetic and Alchemical Writings</i>. New York: University Books Inc.",
+  "c13-r151": "Paracelsus (1989), <i>Mikrokosmos und Makrokosmos.</i> München: Eugen Diederichs Verlag.",
+  "c13-r152": "Pascal, Blaise (1966), <i>Pensées</i>. London: Penguin Books.",
+  "c13-r153": "Passel, Jeffrey S. (2005), <i>Estimates of the Size and Characteristics of the Undocumented Population (US)</i>. Washington D.C.: Pew Hispanic Center.",
+  "c13-r154": "Perham, Margery (1934), “A Re-Statement of Indirect Rule”, <i>Africa: Journal of the International African Institute</i>, 7(3), 321-334.",
+  "c13-r155": "Polet, François (org.) (2004), <i>Globalizing Resistance: The State of Struggle</i>. London: Pluto Press.",
+  "c13-r156": "Posner, Richard (2002), “The Best Offense”, <i>New Republic</i>, 2 de Setembro.",
+  "c13-r157": "Prakash, Gayan (1999), <i>Another Reason: Science and Imagination of Modern India</i>. Princeton: Princeton UP.",
+  "c13-r158": "Quijano, Anibal (2000), “Colonialidad del poder y classificacion social”, <i>Journal of World</i>-<i>Systems Research</i>, 6(2), 342-386.",
+  "c13-r159": "Renner, Karl (1965), <i>Die Rechtsinstitute des Privatrechts und ihre soziale Funktion: ein Beitrag zur Kritik des Bürgerlichen Rechts.</i> Sttutgart: Gustav Fischer.",
+  "c13-r160": "Roach, Kent (2002), “Did September 11 Change Everything? – Struggling to Preserve Canadian Values in the Face of Terrorism”, <i>McGill Law Journal</i>, 47, 893-847.",
+  "c13-r161": "Rodney, Walter (1972), <i>How Europe Underdeveloped Africa</i>. London: Bogle‑L’Ouverture Publications.",
+  "c13-r162": "Sadat, Leila Nadya (2005), “Ghost Prisoners and Black Sites: Extraordinary Rendition under International Law”, <i>Case Western Reserve Journal of International Law</i>, 37(5‑3), 309-342.",
+  "c13-r163": "Said, Edward (1978), <i>Orientalism</i>. New York: Vintage Books.",
+  "c13-r164": "Santos, Boaventura de Sousa (1988), <i>Um discurso sobre as ciências</i>. Porto: Afrontamento.",
+  "c13-r165": "Santos, Boaventura de Sousa (1995), <i>Toward a New Common Sense: Law, Science and Politics in the Paradigmatic Transition</i>. New York: Routledge.",
+  "c13-r166": "Santos, Boaventura de Sousa (1998), <i>Reinventar a democracia</i>. Lisboa: Gradiva.",
+  "c13-r167": "Santos, Boaventura de Sousa (2000), <i>A crítica da razão indolente. Contra o desperdício da experiência, para um novo senso comum</i>. Porto: Afrontamento.",
+  "c13-r168": "Santos, Boaventura de Sousa (2001), “Os processos da globalização”, <i>in</i> B. S. Santos (org.), <i>Globalização: Fatalidade ou utopia?</i>. Porto: Afrontamento, 31-106.",
+  "c13-r169": "Santos, Boaventura de Sousa. (2002), <i>Toward a New Legal Common Sense</i>. London: Butterworths.",
+  "c13-r170": "Santos, Boaventura de Sousa (2004), “A Critique of Lazy Reason: Against the Waste of Experience”, <i>in</i> I. Wallerstein (org.), <i>The Modern World-System in the Longue Durée.</i> Boulder: Paradigm Publishers, 157-197.",
+  "c13-r171": "Santos, Boaventura de Sousa (2005), <i>Fórum Social Mundial: Manual de uso</i>. Porto: Afrontamento.",
+  "c13-r172": "Santos, Boaventura de Sousa (2006a), “The Heterogeneous State and Legal Pluralism in Mozambique”, <i>Law & Society Review</i>, 40(1), 39-75.",
+  "c13-r173": "Santos, Boaventura de Sousa (2006b), <i>A gramática do tempo</i>. Porto: Afrontamento.",
+  "c13-r174": "Santos, Boaventura de Sousa (2006c), <i>The Rise of the Global Left: The World Social Forum and Beyond</i>. London: Zed Books.",
+  "c13-r175": "Santos, Boaventura de Sousa (org.) (2003a), <i>Conhecimento prudente para uma vida decente:</i> Um discurso sobre as ciências <i>revisitado</i>. Porto: Afrontamento.",
+  "c13-r176": "Santos, Boaventura de Sousa (org.) (2003b), <i>Democratizar a democracia: os caminhos da democracia participativa.</i> Porto: Afrontamento.",
+  "c13-r177": "Santos, Boaventura de Sousa (org.) (2003c), <i>Democratizzare la democrazia: I percorsi della democrazia partecipativa</i>. Troina: Cittá Apperta.",
+  "c13-r178": "Santos, Boaventura de Sousa (org.) (2004a), <i>Semear outras soluções: os caminhos da biodiversidade e dos conhecimentos rivais.</i> Porto: Afrontamento.",
+  "c13-r179": "Santos, Boaventura de Sousa (org.) (2004b), <i>Democratizar la democracia: Los caminos de la democracia participativa</i>. México: Fondo de Cultura Económica.",
+  "c13-r180": "Santos, Boaventura de Sousa (org.) (2005a), <i>Democratizing Democracy: Beyond the Liberal Democratic Canon</i>. London: Verso.",
+  "c13-r181": "Santos, Boaventura de Sousa (org.) (2005b), <i>Produre per vivere: la vie delle produzione non capitalistica</i>. Troina: Cittá Apperta.",
+  "c13-r182": "Santos, Boaventura de Sousa (org.) (2006), <i>Another Production is Possible: Beyond the Capitalist Canon</i>. London: Verso.",
+  "c13-r183": "Santos, Boaventura de Sousa (org.) (2007), <i>Another Knowledge is Possible</i>. London: Verso.",
+  "c13-r184": "Santos, Boaventura de Sousa; García Villegas, Mauricio (2001), <i>El caleidoscopio de las justicias en Colombia</i>. Bogotá: Ediciones Uniandes, Siglo del Hombre.",
+  "c13-r185": "Santos, Boaventura de Sousa; Meneses, Maria Paula; Nunes, João Arriscado; (2004), “Introdução: para ampliar o cânone da ciência: a diversidade epistemológica do mundo”, <i>in</i> B. S. Santos (org.), <i>Semear outras soluções</i>. Porto: Afrontamento, 23-101.",
+  "c13-r186": "Santos, Boaventura de Sousa; Rodríguez-Garavito, César (2005), “Law, Politics, and the Subaltern in Counter-Hegemonic Globalization”, <i>in</i> B. S. Santos; C. Rodríguez--Garavito (orgs.), <i>Law and Globalization from Below: Towards a Cosmopolitan Legality</i>. Cambridge: Cambridge UP, 1-26.",
+  "c13-r187": "Sassen, Saskia (1999), <i>Guests and Aliens</i>. New York: The New Press.",
+  "c13-r188": "Saul, Ben (2005), “Definition of ‘Terrorism’ in the UN Security Council: 1985‑2004”, <i>Chinese Journal of International Law</i>, 4(1), 141-166.",
+  "c13-r189": "Schiebinger, Londa (1989), <i>The Mind Has No Sex: Women in the Origins of Modern Science</i>. Cambridge, MA: Harvard UP.",
+  "c13-r190": "Schiebinger, Londa (1999), <i>Has Feminism Changed Science?</i>. Cambridge, MA: Harvard UP.",
+  "c13-r191": "Sekhon, Vijay (2003), “Civil Rights of Others: Antiterrorism, the Patriot Act, and Arab and South Asian American Rights in Post-9/11 American Society”, <i>Texas Forum on Civil Liberties & Civil Liberties</i>, 8(1), 117-148.",
+  "c13-r192": "Spivak, G. C. (1999), <i>A Critique of Postcolonial Reason: Toward a History of the Vanishing Present</i>. Cambridge, MA: Harvard UP.",
+  "c13-r193": "Scheppele, Kim Lane (2004a), “Other People’s Patriot Acts: Europe’s Response to September 11”, <i>Loyola Law Review</i>, 50(1), 89-148.",
+  "c13-r194": "Scheppele, Kim Lane (2004b), “Law in a Time of Emergency: States of Exception and the Temptations of 9/11”, <i>University of Pennsylvania Journal of Constitutional Law</i>, 6(5), 1001-1083.",
+  "c13-r195": "Scheppele, Kim Lane (2006), “North American Emergencies: The Use of Emergency Powers in Canada and the United States”, <i>International Journal of Constitutional Law</i>, 4(2), 213-243.",
+  "c13-r196": "Schmitt, Carl (2003), <i>The Nomos of the Earth in the International Law of the Jus Publicum Europaeum</i>. New York: Telos Press.",
+  "c13-r197": "Sen, Jai <i>et al.</i> (orgs.) (2004), <i>World Social Forum: Challenging Empires.</i> New Delhi: Viveka Foundation.",
+  "c13-r198": "Silverstein, Paul A. (2005), “Immigrant Racialization and the New Savage Slot: Race, Migration, and Immigration in the New Europe”, <i>Annual Review of Anthropology,</i> 34, 363-384.",
+  "c13-r199": "Snyder, Francis (1993), <i>Soft Law and Institutional Practice in the European Community</i>. Florença: European University Institute (IEUI Working Paper LAW, 93/95).",
+  "c13-r200": "Snyder, Francis (2002), “Governing Globalization”, <i>in</i> Michel Likosky (org.), <i>Transnational Legal Processes: Globalization and Power Disparities</i>. Edinburgh: Butterworths, 65‑97.",
+  "c13-r201": "Soper, Kate (1995), <i>What Is Nature? Culture, Politics and the Non-Human</i>. Cambridge: Cambridge UP.",
+  "c13-r202": "Steyn, Johan (2004), “Guantanamo Bay: the Legal Black Hole”, <i>International and Comparative Law Quarterly</i>, 53, 1-15.",
+  "c13-r203": "Strauss, Marcy (2004), “Torture”, <i>New York Law School Law Review</i>, 48, 201‑274.",
+  "c13-r204": "Taylor, Margaret H. (2004), “Dangerous by Decree: Detention without Bond in Immigration Proceedings”, <i>Loyola Law Review</i>, 50(1), 149-172.",
+  "c13-r205": "Teivainen, Teivo (no prelo), <i>Democracy in Movement: The World Social Forum as a Political Process</i>. London: Routledge.",
+  "c13-r206": "Teubner, Gunther (1986), “Transnational Politics: Contention and Institutions in International Politics”, <i>Annual Review of Political Science</i>, 4, 1-20.",
+  "c13-r207": "Toulmin, Stephen (2001), <i>Return to Reason</i>. Cambridge, MA: Harvard UP.",
+  "c13-r208": "Trawick, Paul B. (2003), <i>The Struggle for Water in Peru: Comedy and Tragedy in the Andean Commons</i>. Stanford: Stanford UP.",
+  "c13-r209": "Tribunal Internacional de Justiça (2005), “Legal Consequences of the Construction of a Wall in the Occupied Palestinian Territory – Advisory Opinion”, <i>Israel Law Review</i>, 38, 17-82.",
+  "c13-r210": "Trubek, David; Moscher, James (2003), “New Governance, Employment Policy, and the European Social Model”, <i>in</i> Gunther Teubner (org.), <i>Governing Work and Welfare in a New Economy.</i> Berlin: De Gruyter, 33-58.",
+  "c13-r211": "Trubek, David; Trubek, Louise G. (2005), “Hard and Soft Law in the Construction of Social Europe: the Role of the Open Method of Co-ordination”, <i>European Law Journal,</i> 11(3), 343–364.",
+  "c13-r212": "Tully, James (2007), “The Imperialism of Modern Constitutional Democracy”, <i>in</i> Martin Loughlin; Neil Walker (orgs.), <i>Constituent Power and Constitutional Form</i>. Oxford: Oxford UP.",
+  "c13-r213": "Tushnet, Mark (1981), <i>The American Law of Slavery, 1810-1860.</i> Princeton: Princeton UP.",
+  "c13-r214": "Unger, Roberto (1998), <i>Democracy Realized</i>. London: Verso.",
+  "c13-r215": "Van Bergen, Jennifer; Valentine, Douglas (2006), “The Dangerous World of Indefinite Detentions: Vietnam to Abu Ghraib”, <i>Case Western Reserve Journal of International Law</i>, 37(5‑3), 449-508.",
+  "c13-r216": "Van de Linde, Eric <i>et al.</i> (2002), <i>Quick Scan of Post 9/11 National Counter-terrorism Policymaking and Implementation in Selected European Countries</i>. Leiden: RAND Europe.",
+  "c13-r217": "Visvanathan, Shiv (1997), <i>A Carnival for Science: Essays on Science, Technology and Development.</i> Oxford: Oxford UP.",
+  "c13-r218": "Wallerstein, Immanuel M. (1974), <i>The Modern World-system</i>. New York: Academic Press.",
+  "c13-r219": "Wallerstein, Immanuel M. (2004), <i>World-systems Analysis: An Introduction</i>. Durham: Duke UP.",
+  "c13-r220": "Williams, Eric (1994), <i>Capitalism and Slavery</i>. Chapel Hill: University of North Carolina Press [1944].",
+  "c13-r221": "Whitehead, John W.; Aden, Steven H. (2002), “Forfeiting Enduring Freedom for Homeland Security: A Constitutional Analysis of the USA Patriot Act and the Justice Department’s Anti-Terrorism Initiatives”, <i>American University Law Review</i>, 51(6), 1081-1133.",
+  "c13-r222": "Wilson, William Justus (1987), <i>The Truly Disadvantaged: the Inner City, the Underclass and Public Policy</i>. Chicago: University of Chicago Press.",
+  "c13-r223": "Wiredu, Kwasi (1990), “Are There Cultural Universals?”, <i>Quest,</i> 4(2), 5-19.",
+  "c13-r224": "Wiredu, Kwasi (1996), <i>Cultural Universals and Particulars: An African Perspective</i>. Bloomington: Indiana UP.",
+  "c13-r225": "Wiredu, Kwasi (1997), “African Philosophy and Inter-cultural Dialogue”, <i>Quest</i>, 11 (1/2), 29-41.",
+  "c13-r226": "Wishnie, Michael J. (2004), “State and Local Police Enforcement of Immigration Laws”, <i>University of Pennsylvania Journal of Constitutional Law</i>, 6(5), 1084‑115.",
+  "c13-r227": "Wrebner, Pnina (1999), “Global Pathways: Working Class Cosmopolitans and the Creation of Transnational Ethnic Worlds”, <i>Social Anthropology</i>, 7(1), 17‑37.",
+  "c13-r228": "Werbner, Richard (2002), “Cosmopolitan Ethnicity, Entrepreneurship and the Nation: Minority Elites in Botswana”, <i>Journal of Southern African Studies,</i> 28(4), 731‑53.",
+  "c13-r229": "Zelman, Joshua D. (2002), “Recent Developments in International Law: Anti‑Terrorism Legislation – Part One: An Overview”, <i>Journal of Transnational Law & Policy</i>, 11(1), 183-200."
+ },
+ "notes": {
+  "c13-r001": [],
+  "c13-r002": [],
+  "c13-r003": [
+   "The Arabic title inside the English one, “Kitab al-Fawa’id fi usul al-bahr wa’l-qawa’id”, is kept as printed and is not glossed."
+  ],
+  "c13-r004": [
+   "The source prints “Musarrtat” here and “Musarrat” in the next entry, for the same author. Both are kept."
+  ],
+  "c13-r005": [],
+  "c13-r006": [],
+  "c13-r007": [],
+  "c13-r008": [],
+  "c13-r009": [],
+  "c13-r010": [],
+  "c13-r011": [
+   "“(eds.)” is the source’s “(orgs.)”, for “organizadores”, the editors of a collective book."
+  ],
+  "c13-r012": [],
+  "c13-r013": [
+   "The source puts the authors’ names and the year in italics here. The markup is kept as it is."
+  ],
+  "c13-r014": [],
+  "c13-r015": [
+   "“(eds.)” is the source’s “(orgs.)”, for “organizadores”, the editors of a collective book.",
+   "“Accessible at” is the source’s “Acessível em”. The address is given as printed; it was not opened."
+  ],
+  "c13-r016": [
+   "The title is in Spanish and is kept as printed. In plain English it says: “Dependency theory: an anti-critique”. This is VM’s gloss, made from the title’s own words; it may happen to match the title of a published translation.",
+   "The source prints the Spanish without its accents (“Teoria”, “anticritica”). “Ciudad de México” (Mexico City) is the Spanish form and is kept as printed."
+  ],
+  "c13-r017": [],
+  "c13-r018": [],
+  "c13-r019": [],
+  "c13-r020": [
+   "“(eds.)” is the source’s “(orgs.)”, for “organizadores”, the editors of a collective book.",
+   "“Garcia--Morena”, with a double hyphen, is printed so in the source."
+  ],
+  "c13-r021": [],
+  "c13-r022": [
+   "The year in square brackets is the list’s way of giving the date of the original work."
+  ],
+  "c13-r023": [],
+  "c13-r024": [
+   "The source prints “Bond Patrick” with no comma."
+  ],
+  "c13-r025": [
+   "The source opens a single quotation mark before “War on Terror” and does not close it."
+  ],
+  "c13-r026": [],
+  "c13-r027": [
+   "“(eds.)” is the source’s “(orgs.)”, for “organizadores”, the editors of a collective book."
+  ],
+  "c13-r028": [
+   "“(ed.)” is the source’s “(org.)”, for “organizador”, the editor of a collective book."
+  ],
+  "c13-r029": [],
+  "c13-r030": [],
+  "c13-r031": [
+   "The source gives a country, “South Africa”, where most entries give a city."
+  ],
+  "c13-r032": [],
+  "c13-r033": [],
+  "c13-r034": [
+   "The title is in Spanish and is kept as printed. In plain English it says: “Dependency and development in Latin America”. This is VM’s gloss, made from the Spanish; it happens to match the title of the University of California Press translation of 1979 (Crossref record DOI 10.1525/9780520342118, read on 23 December 2026).",
+   "“Mexico City” is the source’s Portuguese “Cidade do México”. “SigloXXI” is printed as one word in the source."
+  ],
+  "c13-r035": [],
+  "c13-r036": [
+   "“N. Y. U. P.” is printed so. The list shortens “University Press” to “UP” elsewhere, so this is probably New York University Press; the source does not spell it out."
+  ],
+  "c13-r037": [
+   "“(eds.)” is the source’s “(orgs.)”, for “organizadores”, the editors of a collective book."
+  ],
+  "c13-r038": [],
+  "c13-r039": [],
+  "c13-r040": [],
+  "c13-r041": [
+   "“(eds.)” is the source’s “(orgs.)”, for “organizadores”, the editors of a collective book.",
+   "The source prints “Cape City”. No record of this book was found in the Crossref catalogue (search made on 23 December 2026), so the place of publication was not checked."
+  ],
+  "c13-r042": [],
+  "c13-r043": [],
+  "c13-r044": [
+   "“(eds.)” is the source’s “(orgs.)”, for “organizadores”, the editors of a collective book."
+  ],
+  "c13-r045": [],
+  "c13-r046": [],
+  "c13-r047": [
+   "“(eds.)” is the source’s “(orgs.)”, for “organizadores”, the editors of a collective book."
+  ],
+  "c13-r048": [],
+  "c13-r049": [],
+  "c13-r050": [],
+  "c13-r051": [
+   "“37(5‑3)” is printed so in the source, as in the entries for Sadat (2005) and Van Bergen and Valentine (2006). It was not checked."
+  ],
+  "c13-r052": [],
+  "c13-r053": [
+   "“(eds.)” is the source’s “(orgs.)”, for “organizadores”, the editors of a collective book."
+  ],
+  "c13-r054": [],
+  "c13-r055": [],
+  "c13-r056": [
+   "The title is in Spanish and is kept as printed. In plain English it says: “The new character of dependency”. This is VM’s gloss, made from the title’s own words; it may happen to match the title of a published translation.",
+   "The publisher “S. Ediciones” is printed so and is not identified."
+  ],
+  "c13-r057": [
+   "The title is in French and is kept as printed. In plain English it says: “Leopold II: a genocidal king?”. This is VM’s gloss, made from the title’s own words; it may happen to match the title of a published translation.",
+   "“Bruxelles” is the French form of Brussels, kept as printed."
+  ],
+  "c13-r058": [
+   "The title is in Spanish and is kept as printed. In plain English it says: “1492: the covering-up of the other: towards the origin of the ‘myth of modernity’”. This is VM’s gloss, made from the title’s own words; it may happen to match the title of a published translation."
+  ],
+  "c13-r059": [],
+  "c13-r060": [
+   "The title is in French and is kept as printed. In plain English it says: “Social innovations and the rebirth of Black Africa: the challenges of the ‘world from below’”. This is VM’s gloss, made from the title’s own words; it may happen to match the title of a published translation."
+  ],
+  "c13-r061": [],
+  "c13-r062": [],
+  "c13-r063": [],
+  "c13-r064": [],
+  "c13-r065": [
+   "The source has the plural “(orgs.)” with one name. It is given as “(eds.)” to keep the plural."
+  ],
+  "c13-r066": [
+   "“Franz” is printed so in the source; the name is usually spelt Frantz (the source record lists this as a slip)."
+  ],
+  "c13-r067": [
+   "“Franz” is printed so in the source; the name is usually spelt Frantz (the source record lists this as a slip)."
+  ],
+  "c13-r068": [],
+  "c13-r069": [],
+  "c13-r070": [],
+  "c13-r071": [
+   "The title is in Spanish and is kept as printed. In plain English it says: “The water war of Cochabamba: five lessons for the anti-neoliberal struggles in Bolivia”. This is VM’s gloss, made from the title’s own words; it may happen to match the title of a published translation.",
+   "Cochabamba is a city in Bolivia. “Accessed on 2 February 2005” is the source’s “acedido em 2 de Fevereiro de 2005”. The address was not opened."
+  ],
+  "c13-r072": [],
+  "c13-r073": [],
+  "c13-r074": [
+   "The source puts “Cambridge UP.” in italics. The markup is kept as it is."
+  ],
+  "c13-r075": [],
+  "c13-r076": [],
+  "c13-r077": [
+   "“(eds.)” is the source’s “(orgs.)”, for “organizadores”, the editors of a collective book.",
+   "The title is in French and is kept as printed. In plain English it says: “The invention of the natural. The sciences and the making of the feminine and the masculine”. This is VM’s gloss, made from the title’s own words; it may happen to match the title of a published translation."
+  ],
+  "c13-r078": [
+   "“Sliedgret, Elies van” is printed so. The Crossref record of this article (DOI 10.18352/ulr.2, found through https://api.crossref.org/works?query.bibliographic= on 23 December 2026) gives the authors as Terry D. Gill and Elies van Sliedregt begins the title with “Guantánamo Bay:” and ends it with the plural “Unlawful Enemy Combatants”. The source’s wording is kept."
+  ],
+  "c13-r079": [],
+  "c13-r080": [],
+  "c13-r081": [],
+  "c13-r082": [],
+  "c13-r083": [
+   "“Martínez-Allier” is printed so. A Crossref record of a review of this book (DOI 10.3828/twpr.20.3.71w5251600552877, read on 23 December 2026) spells the name “Martinez-Alier”, as note 50 of the paper does."
+  ],
+  "c13-r084": [],
+  "c13-r085": [],
+  "c13-r086": [
+   "“(eds.)” is the source’s “(orgs.)”, for “organizadores”, the editors of a collective book."
+  ],
+  "c13-r087": [],
+  "c13-r088": [],
+  "c13-r089": [
+   "“Second_Millenium” is printed so. A search of the Crossref catalogue (https://api.crossref.org/works?query.bibliographic=, 23 December 2026) found no record of this 1997 edition. It found a Routledge record dated 2018 (DOI 10.4324/9780203731093) whose title spells “Second_Millennium” with two n’s, and a review of 1998 (DOI 10.1086/384131) that prints “Millenium” as the source does. The source’s wording is kept."
+  ],
+  "c13-r090": [],
+  "c13-r091": [],
+  "c13-r092": [
+   "“(ed.)” is the source’s “(org.)”, for “organizador”, the editor of a collective book."
+  ],
+  "c13-r093": [],
+  "c13-r094": [],
+  "c13-r095": [
+   "The title is in German and is kept as printed. In plain English it says: “Lectures on the philosophy of history”. This is VM’s gloss, made from the title’s own words; it may happen to match the title of a published translation.",
+   "“Ed. E. Moldenhauer and K. M. Michel” is the source’s “Org. E. Moldenhauer e K. M. Michel”."
+  ],
+  "c13-r096": [
+   "The year in square brackets is the date of the original work."
+  ],
+  "c13-r097": [],
+  "c13-r098": [],
+  "c13-r099": [],
+  "c13-r100": [
+   "“Athens/Ohio” is printed so, for Athens in the state of Ohio."
+  ],
+  "c13-r101": [],
+  "c13-r102": [],
+  "c13-r103": [],
+  "c13-r104": [
+   "“Athens/Ohio” is printed so, for Athens in the state of Ohio."
+  ],
+  "c13-r105": [
+   "“Harcout” is printed so. The entry for Arendt (1951) has “Harcourt, Brace”."
+  ],
+  "c13-r106": [
+   "“Accessed on 27 November 2006” is the source’s “acedido em 27 de Novembro de 2006”. “Human Right Magazine” is printed so. The address was not opened."
+  ],
+  "c13-r107": [],
+  "c13-r108": [
+   "“(eds.)” is the source’s “(orgs.)”, for “organizadores”, the editors of a collective book."
+  ],
+  "c13-r109": [],
+  "c13-r110": [],
+  "c13-r111": [],
+  "c13-r112": [],
+  "c13-r113": [],
+  "c13-r114": [],
+  "c13-r115": [],
+  "c13-r116": [],
+  "c13-r117": [],
+  "c13-r118": [],
+  "c13-r119": [
+   "The year in square brackets is the date of the original work."
+  ],
+  "c13-r120": [
+   "“The John Hopkins University Press” is printed so; the university’s name is Johns Hopkins."
+  ],
+  "c13-r121": [],
+  "c13-r122": [],
+  "c13-r123": [
+   "The source puts the author, the year, the title and the place in italics and leaves the publisher plain. The markup is kept as it is."
+  ],
+  "c13-r124": [
+   "“(eds.)” is the source’s “(orgs.)”, for “organizadores”, the editors of a collective book."
+  ],
+  "c13-r125": [
+   "“(ed.)” is the source’s “(org.)”, for “organizador”, the editor of a collective book."
+  ],
+  "c13-r126": [],
+  "c13-r127": [
+   "The source puts the author’s name and the year in italics here. The markup is kept as it is."
+  ],
+  "c13-r128": [],
+  "c13-r129": [],
+  "c13-r130": [],
+  "c13-r131": [],
+  "c13-r132": [],
+  "c13-r133": [
+   "“The Darker Side of Renaissance” and “Michingan” are printed so. The Crossref record of the book (DOI 10.3998/mpub.8739, read on 23 December 2026) has “The Darker Side of the Renaissance”, University of Michigan Press."
+  ],
+  "c13-r134": [],
+  "c13-r135": [],
+  "c13-r136": [],
+  "c13-r137": [],
+  "c13-r138": [
+   "“(ed.)” is the source’s “(org.)”, for “organizador”, the editor of a collective book."
+  ],
+  "c13-r139": [],
+  "c13-r140": [
+   "“(eds.)” is the source’s “(orgs.)”, for “organizadores”, the editors of a collective book."
+  ],
+  "c13-r141": [],
+  "c13-r142": [
+   "“(eds.)” is the source’s “(orgs.)”, for “organizadores”, the editors of a collective book.",
+   "The source prints “Donahue; John”, with a semicolon between the family name and the first name."
+  ],
+  "c13-r143": [
+   "The source has no opening quotation mark before the title. The Crossref record of the article (DOI 10.1111/1541-0072.00001, read on 23 December 2026) gives the title as “Outsourcing Regulation: Analyzing Nongovernmental Systems of Labor Standards and Monitoring”, Policy Studies Journal, 31(1), 1-29. The source’s wording is kept."
+  ],
+  "c13-r144": [],
+  "c13-r145": [
+   "The title is in Portuguese and is kept as printed. In plain English it says: “Brazil: struggle and resistance against the privatisation of water”. This is VM’s gloss, made from the title’s own words; it may happen to match the title of a published translation.",
+   "“8–10 July 2002” is the source’s “8–10 Julho de 2002” and “accessed on 23 May 2006” its “acedido em 23 de Maio 2006”. The source does not expand “PSI”. The address was not opened."
+  ],
+  "c13-r146": [
+   "The title is in Spanish and is kept as printed. In plain English it says: “Ideas and beliefs”. This is VM’s gloss, made from the title’s own words; it may happen to match the title of a published translation."
+  ],
+  "c13-r147": [],
+  "c13-r148": [],
+  "c13-r149": [],
+  "c13-r150": [],
+  "c13-r151": [
+   "The title is in German and is kept as printed. In plain English it says: “Microcosm and macrocosm”. This is VM’s gloss, made from the title’s own words; it may happen to match the title of a published translation.",
+   "“München” is the German form of Munich, kept as printed."
+  ],
+  "c13-r152": [
+   "“Pensées” (“Thoughts”) is the French title, which this English edition keeps."
+  ],
+  "c13-r153": [],
+  "c13-r154": [],
+  "c13-r155": [
+   "“(ed.)” is the source’s “(org.)”, for “organizador”, the editor of a collective book."
+  ],
+  "c13-r156": [
+   "“2 September” is the source’s “2 de Setembro”. The year is the one in brackets after the author’s name."
+  ],
+  "c13-r157": [],
+  "c13-r158": [
+   "The title is in Spanish and is kept as printed. In plain English it says: “Coloniality of power and social classification”. This is VM’s gloss, made from the title’s own words; it may happen to match the title of a published translation.",
+   "“Classificacion” is printed so; Spanish spells the word “clasificación”."
+  ],
+  "c13-r159": [
+   "The title is in German and is kept as printed. In plain English it says: “The legal institutions of private law and their social function: a contribution to the critique of civil law”. This is VM’s gloss, made from the title’s own words; it may happen to match the title of a published translation.",
+   "“Sttutgart” is printed so, for Stuttgart."
+  ],
+  "c13-r160": [
+   "The page range “893-847” runs backwards in the source. No record of the article was found in the Crossref catalogue (search made on 23 December 2026), so the pages were not checked."
+  ],
+  "c13-r161": [],
+  "c13-r162": [
+   "“37(5‑3)” is printed so in the source, as in the entries for Dickinson (2005) and Van Bergen and Valentine (2006). It was not checked."
+  ],
+  "c13-r163": [],
+  "c13-r164": [
+   "The title is in Portuguese and is kept as printed. In plain English it says: “A discourse on the sciences”. This is VM’s gloss, made from the title’s own words; it may happen to match the title of a published translation."
+  ],
+  "c13-r165": [],
+  "c13-r166": [
+   "The title is in Portuguese and is kept as printed. In plain English it says: “Reinventing democracy”. This is VM’s gloss, made from the title’s own words; it may happen to match the title of a published translation.",
+   "“Lisbon” is the source’s “Lisboa”."
+  ],
+  "c13-r167": [
+   "The title is in Portuguese and is kept as printed. In plain English it says: “The critique of indolent reason. Against the waste of experience, for a new common sense”. This is VM’s gloss, made from the title’s own words; it may happen to match the title of a published translation.",
+   "The author’s own English for “razão indolente” in the 2004 entry below is “Lazy Reason”."
+  ],
+  "c13-r168": [
+   "“(ed.)” is the source’s “(org.)”, for “organizador”, the editor of a collective book.",
+   "The chapter and the book are in Portuguese and are kept as printed. In plain English they say: “The processes of globalisation” and “Globalisation: inevitability or utopia?”. These are VM’s glosses, made from the titles’ own words; they may happen to match the titles of a published translation. “Fatalidade” is something fated; “fatality” in English would suggest a death."
+  ],
+  "c13-r169": [],
+  "c13-r170": [
+   "“(ed.)” is the source’s “(org.)”, for “organizador”, the editor of a collective book.",
+   "“Longue Durée” is French, “long duration”, a historians’ term for the very long run; it is part of the English book’s title."
+  ],
+  "c13-r171": [
+   "The title is in Portuguese and is kept as printed. In plain English it says: “World Social Forum: a user’s manual”. This is VM’s gloss, made from the title’s own words; it may happen to match the title of a published translation."
+  ],
+  "c13-r172": [
+   "The Crossref record of this article (DOI 10.1111/j.1540-5893.2006.00258.x, read on 23 December 2026) gives the pages as 39-76. The source’s “39-75” is kept."
+  ],
+  "c13-r173": [
+   "The title is in Portuguese and is kept as printed. In plain English it says: “The grammar of time”. This is VM’s gloss, made from the title’s own words; it may happen to match the title of a published translation."
+  ],
+  "c13-r174": [],
+  "c13-r175": [
+   "“(ed.)” is the source’s “(org.)”, for “organizador”, the editor of a collective book.",
+   "The title is in Portuguese and is kept as printed. In plain English it says: “Prudent knowledge for a decent life: ‘A discourse on the sciences’ revisited”. This is VM’s gloss, made from the title’s own words; it may happen to match the title of a published translation.",
+   "The words left out of the italics are the title of the author’s book of 1988, listed above."
+  ],
+  "c13-r176": [
+   "“(ed.)” is the source’s “(org.)”, for “organizador”, the editor of a collective book.",
+   "The title is in Portuguese and is kept as printed. In plain English it says: “Democratising democracy: the paths of participatory democracy”. This is VM’s gloss, made from the title’s own words; it may happen to match the title of a published translation."
+  ],
+  "c13-r177": [
+   "“(ed.)” is the source’s “(org.)”, for “organizador”, the editor of a collective book.",
+   "The title is in Italian and is kept as printed. In plain English it says: “Democratising democracy: the paths of participatory democracy”. This is VM’s gloss, made from the title’s own words; it may happen to match the title of a published translation.",
+   "The publisher’s name “Cittá Apperta” is printed so; Italian would write “Città Aperta” (“open city”). It was not checked."
+  ],
+  "c13-r178": [
+   "“(ed.)” is the source’s “(org.)”, for “organizador”, the editor of a collective book.",
+   "The title is in Portuguese and is kept as printed. In plain English it says: “Sowing other solutions: the paths of biodiversity and of rival knowledges”. This is VM’s gloss, made from the title’s own words; it may happen to match the title of a published translation."
+  ],
+  "c13-r179": [
+   "“(ed.)” is the source’s “(org.)”, for “organizador”, the editor of a collective book.",
+   "The title is in Spanish and is kept as printed. In plain English it says: “Democratising democracy: the paths of participatory democracy”. This is VM’s gloss, made from the title’s own words; it may happen to match the title of a published translation.",
+   "“México” is the Spanish form, kept as printed."
+  ],
+  "c13-r180": [
+   "“(ed.)” is the source’s “(org.)”, for “organizador”, the editor of a collective book."
+  ],
+  "c13-r181": [
+   "“(ed.)” is the source’s “(org.)”, for “organizador”, the editor of a collective book.",
+   "The title is in Italian and is kept as printed. In plain English it says: “Producing to live: the ways of non-capitalist production”. This is VM’s gloss, made from the title’s own words; it may happen to match the title of a published translation.",
+   "The Italian is printed so. Italian grammar would give “Produrre per vivere: le vie della produzione non capitalistica”; the book’s own title page was not seen. “Cittá Apperta” is also printed so."
+  ],
+  "c13-r182": [
+   "“(ed.)” is the source’s “(org.)”, for “organizador”, the editor of a collective book."
+  ],
+  "c13-r183": [
+   "“(ed.)” is the source’s “(org.)”, for “organizador”, the editor of a collective book."
+  ],
+  "c13-r184": [
+   "The title is in Spanish and is kept as printed. In plain English it says: “The kaleidoscope of justices in Colombia”. This is VM’s gloss, made from the title’s own words; it may happen to match the title of a published translation."
+  ],
+  "c13-r185": [
+   "“(ed.)” is the source’s “(org.)”, for “organizador”, the editor of a collective book.",
+   "The chapter title is in Portuguese and is kept as printed. In plain English it says: “Introduction: to widen the canon of science: the epistemological diversity of the world”. This is VM’s gloss. The book is the one listed above as Santos (ed.) (2004a). The stray semicolon after the third author’s name is the source’s."
+  ],
+  "c13-r186": [
+   "“(eds.)” is the source’s “(orgs.)”, for “organizadores”, the editors of a collective book.",
+   "“Rodríguez--Garavito”, with a double hyphen, is printed so in the editors’ names."
+  ],
+  "c13-r187": [],
+  "c13-r188": [],
+  "c13-r189": [],
+  "c13-r190": [],
+  "c13-r191": [
+   "“Texas Forum on Civil Liberties & Civil Liberties” is printed so, with the two words repeated. The journal’s name was not checked."
+  ],
+  "c13-r192": [
+   "This entry stands out of alphabetical order in the source, between Sekhon and Scheppele. The order is kept."
+  ],
+  "c13-r193": [],
+  "c13-r194": [],
+  "c13-r195": [],
+  "c13-r196": [
+   "“Jus Publicum Europaeum” is Latin, “European public law”. “Nomos” is a Greek word for law or order. Both are part of the English title."
+  ],
+  "c13-r197": [
+   "“(eds.)” is the source’s “(orgs.)”, for “organizadores”, the editors of a collective book."
+  ],
+  "c13-r198": [],
+  "c13-r199": [
+   "“Florence” is the source’s “Florença”. “IEUI Working Paper LAW, 93/95” is printed so and was not checked."
+  ],
+  "c13-r200": [
+   "“(ed.)” is the source’s “(org.)”, for “organizador”, the editor of a collective book."
+  ],
+  "c13-r201": [],
+  "c13-r202": [],
+  "c13-r203": [],
+  "c13-r204": [],
+  "c13-r205": [
+   "“Forthcoming” is the source’s “no prelo” (“in press”), as in unit u03: the author lists the book as in press. Whether and when it appeared was not checked."
+  ],
+  "c13-r206": [
+   "The source gives this article to Gunther Teubner and the year 1986. The Crossref record of an article with this exact title in this journal and volume (DOI 10.1146/annurev.polisci.4.1.1, found through https://api.crossref.org/works?query.bibliographic= on 23 December 2026) names Sidney Tarrow as its author, 2001, volume 4, pages 1-20. The source’s entry is kept as printed; a reader looking for the work should know of the difference."
+  ],
+  "c13-r207": [],
+  "c13-r208": [],
+  "c13-r209": [
+   "“International Court of Justice” is the source’s “Tribunal Internacional de Justiça”, the principal court of the United Nations. The work is its advisory opinion on the wall, as printed in the Israel Law Review."
+  ],
+  "c13-r210": [
+   "“(ed.)” is the source’s “(org.)”, for “organizador”, the editor of a collective book.",
+   "“Moscher” is printed so. The Crossref record of this chapter (DOI 10.1093/oso/9780199257164.003.0002, read on 23 December 2026) gives the authors as David M. Trubek and James S. Mosher, pages 33-58, and names Oxford University Press as publisher where the source has “Berlin: De Gruyter”. The source’s wording is kept."
+  ],
+  "c13-r211": [],
+  "c13-r212": [
+   "“(eds.)” is the source’s “(orgs.)”, for “organizadores”, the editors of a collective book.",
+   "The source gives no pages for this chapter."
+  ],
+  "c13-r213": [],
+  "c13-r214": [],
+  "c13-r215": [],
+  "c13-r216": [],
+  "c13-r217": [],
+  "c13-r218": [],
+  "c13-r219": [],
+  "c13-r220": [
+   "The year in square brackets is the date of the original work."
+  ],
+  "c13-r221": [],
+  "c13-r222": [],
+  "c13-r223": [],
+  "c13-r224": [],
+  "c13-r225": [],
+  "c13-r226": [
+   "The page range “1084‑115” is printed so. No record of the article was found in the Crossref catalogue (search made on 23 December 2026), so the pages were not checked."
+  ],
+  "c13-r227": [
+   "“Wrebner” is printed so (the source record lists it as a slip). The Crossref record of this article (DOI 10.1017/s0964028299000026, read on 23 December 2026) gives the author as Pnina Werbner and the pages as 17-35. The source’s wording is kept."
+  ],
+  "c13-r228": [],
+  "c13-r229": []
+ },
+ "extras": {
+  "c13-r001": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r002": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r003": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r004": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r005": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r006": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r007": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r008": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r009": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r010": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r011": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r012": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r013": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r014": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r015": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r016": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r017": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r018": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r019": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r020": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r021": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r022": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r023": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r024": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r025": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r026": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r027": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r028": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r029": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r030": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r031": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r032": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r033": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r034": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r035": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r036": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r037": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r038": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r039": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r040": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r041": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r042": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r043": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r044": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r045": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r046": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r047": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r048": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r049": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r050": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r051": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r052": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r053": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r054": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r055": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r056": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r057": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r058": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r059": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r060": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r061": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r062": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r063": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r064": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r065": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r066": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r067": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r068": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r069": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r070": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r071": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r072": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r073": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r074": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r075": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r076": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r077": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r078": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r079": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r080": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r081": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r082": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r083": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r084": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r085": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r086": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r087": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r088": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r089": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r090": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r091": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r092": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r093": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r094": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r095": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r096": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r097": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r098": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r099": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r100": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r101": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r102": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r103": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r104": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r105": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r106": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r107": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r108": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r109": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r110": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r111": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r112": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r113": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r114": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r115": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r116": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r117": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r118": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r119": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r120": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r121": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r122": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r123": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r124": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r125": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r126": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r127": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r128": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r129": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r130": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r131": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r132": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r133": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r134": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r135": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r136": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r137": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r138": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r139": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r140": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r141": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r142": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r143": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r144": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r145": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r146": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r147": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r148": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r149": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r150": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r151": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r152": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r153": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r154": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r155": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r156": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r157": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r158": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r159": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r160": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r161": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r162": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r163": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r164": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r165": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r166": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r167": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r168": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r169": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r170": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r171": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r172": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r173": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r174": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r175": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r176": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r177": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r178": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r179": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r180": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r181": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r182": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r183": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r184": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r185": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r186": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r187": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r188": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r189": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r190": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r191": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r192": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r193": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r194": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r195": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r196": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r197": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r198": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r199": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r200": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r201": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r202": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r203": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r204": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r205": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r206": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r207": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r208": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r209": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r210": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r211": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r212": {
+   "kind": "reference",
+   "englishDiffers": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r213": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r214": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r215": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r216": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r217": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r218": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r219": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r220": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r221": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r222": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r223": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r224": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r225": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r226": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r227": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r228": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c13-r229": {
+   "kind": "reference",
+   "englishDiffers": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  }
+ },
+ "glossary": [
+  {
+   "original": "(org.); (orgs.); Org.",
+   "reading": "organizador; organizadores",
+   "english": "(ed.); (eds.); Ed.",
+   "why": "The Portuguese mark for the editor or editors of a collective book. Units u02, u03 and u08 give it as “(ed.)” in the author’s citations, and this unit keeps to that."
+  },
+  {
+   "original": "no prelo",
+   "reading": "no prelo",
+   "english": "forthcoming",
+   "why": "Literally “in press”. Unit u03 has “forthcoming” for the same words in note 43."
+  },
+  {
+   "original": "acedido em; Acessível em",
+   "reading": "acedido em; acessível em",
+   "english": "accessed on; Accessible at",
+   "why": "The source’s wording for a web address and the day it was read. Dates keep the source’s day, month and year, with the month in English."
+  },
+  {
+   "original": "Tribunal Internacional de Justiça",
+   "reading": "Tribunal Internacional de Justiça",
+   "english": "International Court of Justice",
+   "why": "The court’s name in English. Unit u02 refers to this entry under its Portuguese heading."
+  },
+  {
+   "original": "Cidade do México; Florença; Lisboa",
+   "reading": "Cidade do México; Florença; Lisboa",
+   "english": "Mexico City; Florence; Lisbon",
+   "why": "Places of publication that the source names in Portuguese are given in English. Places it names in another language (Ciudad de México, México, Bruxelles, München) are part of the imprint and are kept."
+  },
+  {
+   "original": "razão indolente",
+   "reading": "razão indolente",
+   "english": "indolent reason",
+   "why": "In the gloss of the 2000 book title only. “Indolent” keeps the Portuguese word; the author’s own English title in the 2004 entry has “Lazy Reason”."
+  },
+  {
+   "original": "senso comum",
+   "reading": "senso comum",
+   "english": "common sense",
+   "why": "In the gloss of the 2000 book title; as in unit u00."
+  },
+  {
+   "original": "desperdício da experiência",
+   "reading": "desperdício da experiência",
+   "english": "waste of experience",
+   "why": "In the gloss of the 2000 book title; unit u01 has “wasted experiences” for “experiências desperdiçadas” and glosses this subtitle the same way."
+  },
+  {
+   "original": "diversidade epistemológica do mundo",
+   "reading": "diversidade epistemológica do mundo",
+   "english": "epistemological diversity of the world",
+   "why": "In the gloss of the 2004 chapter title; as in units u03, u06 and u07."
+  },
+  {
+   "original": "conhecimentos rivais",
+   "reading": "conhecimentos rivais",
+   "english": "rival knowledges",
+   "why": "In the gloss of the 2004a book title. “Conhecimentos” is “knowledges”, in the plural, as in the other units."
+  },
+  {
+   "original": "Fórum Social Mundial",
+   "reading": "Fórum Social Mundial",
+   "english": "World Social Forum",
+   "why": "In the gloss of the 2005 book title; as in unit u03."
+  },
+  {
+   "original": "democracia participativa",
+   "reading": "democracia participativa",
+   "english": "participatory democracy",
+   "why": "In the glosses of the Portuguese, Italian and Spanish titles of the same edited volume (2003b, 2003c, 2004b)."
+  }
+ ]
+}

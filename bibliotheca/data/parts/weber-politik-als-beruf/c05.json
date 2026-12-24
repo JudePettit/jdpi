@@ -1,0 +1,585 @@
+{
+ "slug": "weber-politik-als-beruf",
+ "chapter": 5,
+ "lang": "de",
+ "dir": "ltr",
+ "marks": "none",
+ "originals": {
+  "c05-p01": "Zunächst England: dort war die Parteiorganisation bis 1868 eine fast reine Honoratioren-Organisation. Die Tories stützten sich auf dem Lande etwa auf den anglikanischen Pfarrer, daneben – meist – den Schulmeister und vor allem die Großbesitzer der betreffenden county, die Whigs meist auf solche Leute wie den nonconformistischen Prediger (wo es ihn gab), den Posthalter, Schmied, Schneider, Seiler, solche Handwerker also, von denen – weil man mit ihnen am meisten plaudern kann – politischer Einfluß ausgehen konnte. In der Stadt schieden sich die Parteien teils nach ökonomischen, teils nach religiösen, teils einfach nach in den Familien überkommenen Parteimeinungen.",
+  "c05-p02": "Immer aber waren Honoratioren die Träger des politischen Betriebes. Darüber schwebte das Parlament und die Parteien mit dem Kabinett und mit dem „leader“, der der Vorsitzende des Ministerrates oder der Opposition war. Dieser leader hatte neben sich die wichtigste berufspolitische Persönlichkeit der Parteiorganisation: den „Einpeitscher“ (whip). In seinen Händen lag die Ämterpatronage; an ihn hatten sich also die Stellenjäger zu wenden, er benahm sich darüber mit den Deputierten der einzelnen Wahlkreise.",
+  "c05-p03": "In diesen begann sich langsam eine Berufspolitikerschicht zu entwickeln, indem lokale Agenten geworben wurden, die zunächst unbezahlt waren und ungefähr die Stellung unserer „Vertrauensmänner“ einnahmen. Daneben aber entwickelte sich für die Wahlkreise eine kapitalistische Unternehmergestalt: der „Election Agent“, dessen Existenz in der modernen, die Wahlreinheit sichernden Gesetzgebung Englands unvermeidlich war.",
+  "c05-p04": "Diese Gesetzgebung versuchte, die Wahlkosten zu kontrollieren und der Macht des Geldes entgegenzutreten, indem sie den Kandidaten verpflichtete, anzugeben, was ihn die Wahl gekostet hatte: denn der Kandidat hatte – weit mehr, als dies früher auch bei uns vorkam – außer den Strapazen seiner Stimme auch das Vergnügen, den Geldbeutel zu ziehen. Der Election Agent ließ sich von ihm eine Pauschalsumme zahlen, wobei er ein gutes Geschäft zu machen pflegte. – In der Machtverteilung zwischen „leader“ und Parteihonoratioren, im Parlament und im Lande, hatte der erstere in England von jeher, aus zwingenden Gründen der Ermöglichung einer großen und dabei stetigen Politik, eine sehr bedeutende Stellung.",
+  "c05-p05": "Immerhin war aber der Einfluß auch der Parlamentarier und Parteihonoratioren noch erheblich.",
+  "c05-p06": "So etwa sah die alte Parteiorganisation aus, halb Honoratiorenwirtschaft, halb bereits Angestellten- und Unternehmerbetrieb. Seit 1868 aber entwickelte sich zuerst für lokale Wahlen in Birmingham, dann im ganzen Lande, das „Caucus“-System. Ein nonconformistischer Pfarrer und neben ihm Josef Chamberlain riefen dieses System ins Leben. Anlaß war die Demokratisierung des Wahlrechts.",
+  "c05-p07": "Zur Massengewinnung wurde es notwendig, einen ungeheuren Apparat von demokratisch aussehenden Verbänden ins Leben zu rufen, in jedem Stadtquartier einen Wahlverband zu bilden, unausgesetzt den Betrieb in Bewegung zu halten, alles straff zu bureaukratisieren: zunehmend angestellte bezahlte Beamte, von den lokalen Wahlkomitees, in denen bald im ganzen vielleicht 10% der Wähler organisiert waren, gewählte Hauptvermittler mit Kooptationsrecht als formelle Träger der Parteipolitik. Die treibende Kraft waren die lokalen, vor allem die an der Kommunalpolitik – überall der Quelle der fettesten materiellen Chancen – interessierten Kreise, die auch die Finanzmittel in erster Linie aufbrachten.",
+  "c05-p08": "Diese neuentstehende, nicht mehr parlamentarisch geleitete Maschine hatte sehr bald Kämpfe mit den bisherigen Machthabern zu führen, vor allem mit dem whip, bestand aber, gestützt auf die lokalen Interessenten, den Kampf derart siegreich, daß der whip sich fügen und mit ihr paktieren mußte. Das Resultat war eine Zentralisation der ganzen Gewalt in der Hand der wenigen und letztlich der einen Person, die an der Spitze der Partei stand. Denn in der liberalen Partei war das ganze System aufgekommen in Verbindung mit dem Emporsteigen Gladstones zur Macht.",
+  "c05-p09": "Das Faszinierende der Gladstoneschen „großen“ Demagogie, der feste Glaube der Massen an den ethischen Gehalt seiner Politik und vor allem an den ethischen Charakter seiner Persönlichkeit war es, der diese Maschine so schnell zum Siege über die Honoratioren führte. Ein cäsaristisch-plebiszitäres Element in der Politik: der Diktator des Wahlschlachtfeldes, trat auf den Plan. Das äußerte sich sehr bald. 1877 wurde der Caucus zum erstenmal bei den staatlichen Wahlen tätig.",
+  "c05-p10": "Mit glänzendem Erfolg: Disraelis Sturz mitten in seinen großen Erfolgen war das Resultat. 1866 war die Maschine bereits derart vollständig charismatisch an der Person orientiert, daß, als die Home-rule-Frage aufgerollt wurde, der ganze Apparat von oben bis unten nicht fragte: Stehen wir sachlich auf dem Boden Gladstones?, sondern einfach auf das Wort Gladstones mit ihm abschwenkte und sagte: Was er tut, wir folgen ihm – und seinen eigenen Schöpfer, Chamberlain, im Stich ließ.",
+  "c05-p11": "Diese Maschinerie bedarf eines erheblichen Personenapparates. Es sind immerhin wohl 2000 Personen in England, die direkt von der Politik der Parteien leben. Sehr viel zahlreicher sind freilich diejenigen, die rein als Stellenjäger oder als Interessenten in der Politik mitwirken, namentlich innerhalb der Gemeindepolitik. Neben den ökonomischen Chancen stehen für den brauchbaren Caucus-Politiker Eitelkeitschancen.",
+  "c05-p12": "„J. P.“ oder gar „M. P.“ zu werden, ist naturgemäß Streben des höchsten (normalen) Ehrgeizes, und solchen Leuten, die eine gute Kinderstube aufzuweisen hatten, „gentlemen“ waren, wird das zuteil. Als Höchstes winkte, insbesondere für große Geldmäzenaten – die Finanzen der Parteien beruhten zu vielleicht 50% auf Spenden ungenannt bleibender Geber – die Peers-Würde.",
+  "c05-p13": "Was war nun der Effekt des ganzen Systems? Daß heute die englischen Parlamentarier mit Ausnahme der paar Mitglieder des Kabinetts (und einiger Eigenbrödler) normalerweise nichts andres als gut diszipliniertes Stimmvieh sind. Bei uns im Reichstag pflegte man zum mindesten durch Erledigung von Privatkorrespondenz auf dem Schreibtisch vor seinem Platz zu markieren, daß man für das Wohl des Landes tätig sei. Derartige Gesten werden in England nicht verlangt; das Parlamentsmitglied hat nur zu stimmen und nicht Parteiverrat zu begehen; es hat zu erscheinen, wenn die Einpeitscher rufen, zu tun, was je nachdem das Kabinett oder was der leader der Opposition verfügt.",
+  "c05-p14": "Die Caucus-Maschine draußen im Lande vollends ist, wenn ein starker Führer da ist, fast gesinnungslos und ganz in den Händen des leader. Über dem Parlament steht also damit der faktisch plebiszitäre Diktator, der die Massen vermittelst der „Maschine“ hinter sich bringt, und für den die Parlamentarier nur politische Pfründner sind, die in seiner Gefolgschaft stehen.",
+  "c05-p15": "Wie findet nun die Auslese dieser Führerschaft statt? Zunächst: nach welcher Fähigkeit? Dafür ist – nächst den überall in der Welt entscheidenden Qualitäten des Willens – natürlich die Macht der demagogischen Rede vor allem maßgebend. Ihre Art hat sich geändert von den Zeiten her, wo sie sich, wie bei Cobden, an den Verstand wandte, zu Gladstone, der ein Techniker des scheinbar nüchternen „die-Tatsachen-sprechen-lassens“ war, bis zur Gegenwart, wo vielfach rein emotional mit Mitteln, wie sie auch die Heilsarmee verwendet, gearbeitet wird, um die Massen in Bewegung zu setzen.",
+  "c05-p16": "Den bestehenden Zustand darf man wohl eine „Diktatur, beruhend auf der Ausnutzung der Emotionalität der Massen“, nennen. – Aber das sehr entwickelte System der Komiteearbeit im englischen Parlament ermöglicht es und zwingt auch jeden Politiker, der auf Teilnahme an der Führung reflektiert, dort mitzu*arbeiten*. Alle erheblichen Minister der letzten Jahrzehnte haben diese sehr reale und wirksame Arbeitsschulung hinter sich, und die Praxis der Berichterstattung und öffentlichen Kritik an diesen Beratungen bedingt es, daß diese Schule eine wirkliche Auslese bedeutet und den bloßen Demagogen ausschaltet.",
+  "c05-p17": "So in England. Das dortige caucus-System war aber nur eine abgeschwächte Form, verglichen mit der amerikanischen Parteiorganisation, die das plebiszitäre Prinzip besonders früh und besonders rein zur Ausprägung brachte. Das Amerika Washingtons sollte nach seiner Idee ein von „gentlemen“ verwaltetes Gemeinwesen sein. Ein gentleman war damals auch drüben ein Grundherr oder ein Mann, der Collegeerziehung hatte.",
+  "c05-p18": "So war es auch zunächst. Als sich Parteien bildeten, nahmen anfangs die Mitglieder des Repräsentantenhauses in Anspruch, Leiter zu sein wie in England zur Zeit der Honoratiorenherrschaft. Die Parteiorganisation war ganz locker. Das dauerte bis 1824.",
+  "c05-p19": "Schon vor den zwanziger Jahren war in manchen Gemeinden – die auch hier die erste Stätte der modernen Entwicklung waren – die Parteimaschine im Werden. Aber erst die Wahl von Andrew Jackson zum Präsidenten, des Kandidaten der Bauern des Westens, warf die alten Traditionen über den Haufen. Das formelle Ende der Leitung der Parteien durch führende Parlamentarier ist bald nach 1840 eingetreten, als die großen Parlamentarier – Calhoun, Webster – aus dem politischen Leben ausschieden, weil das Parlament gegenüber der Parteimaschine draußen im Lande fast jede Macht verloren hatte.",
+  "c05-p20": "Daß die plebiszitäre „Maschine“ in Amerika sich so früh entwickelte, hatte seinen Grund darin, daß dort, und nur dort, das Haupt der Exekutive und – darauf kam es an – der Chef der Amtspatronage ein plebiszitär gewählter Präsident und daß er infolge der „Gewaltenteilung“ in seiner Amtsführung vom Parlament fast unabhängig war. Ein richtiges Beuteobjekt von Amtspfründen winkte also als Lohn des Sieges gerade bei der Präsidentenwahl. Durch das von Andrew Jackson nun ganz systematisch zum Prinzip erhobene „spoil system“ wurde die Konsequenz daraus gezogen.",
+  "c05-p21": "Was bedeutet dies spoil system – die Zuwendung aller Bundesämter an die Gefolgschaft des siegreichen Kandidaten – für die Parteibildung heute? Daß ganz gesinnungslose Parteien einander gegenüberstehen, reine Stellenjägerorganisationen, die für den einzelnen Wahlkampf ihre wechselnden Programme je nach der Chance des Stimmenfanges machen – in einem Maße wechselnd, wie dies trotz aller Analogien doch anderwärts sich nicht findet. Die Parteien sind eben ganz und gar zugeschnitten auf den für die Amtspatronage wichtigsten Wahlkampf: den um die Präsidentschaft der Union und um die Governorstellen der Einzelstaaten.",
+  "c05-p22": "Programme und Kandidaten werden in den „Nationalkonventionen“ der Parteien ohne Intervention der Parlamentarier festgestellt: – von Parteitagen also, die formell sehr demokratisch von Delegiertenversammlungen beschickt wurden, welche ihrerseits ihr Mandat den „primaries“, den Urwählerversammlungen der Partei, verdanken. Schon in den primaries werden die Delegierten auf den Namen der Staatsoberhauptskandidaten gewählt; *innerhalb* der einzelnen Parteien tobt der erbittertste Kampf um die Frage der „Nomination“. In den Händen des Präsidenten liegen immerhin 300 000-400 000 Beamtenernennungen, die von ihm, nur unter Zuziehung von Senatoren der Einzelstaaten, vollzogen werden.",
+  "c05-p23": "Die Senatoren sind also mächtige Politiker. Das Repräsentantenhaus dagegen ist politisch relativ sehr machtlos, weil ihm die Beamtenpatronage entzogen ist, und die Minister, reine Gehilfen des vom Volk gegen jedermann, auch das Parlament legitimierten Präsidenten, unabhängig vom seinem Vertrauen oder Mißtrauen ihres Amtes walten können: eine Folge der „Gewaltenteilung“.",
+  "c05-p24": "Das dadurch gestützte spoil system war in Amerika technisch *möglich*, weil bei der Jugend der amerikanischen Kultur eine reine Dilettantenwirtschaft ertragen werden konnte. Denn 300 000–400 000 solcher Parteileute, die nichts für ihre Qualifikation anzuführen hatten als die Tatsache, daß sie ihrer Partei gute Dienste geleistet hatten, – dieser Zustand konnte selbstverständlich nicht bestehen ohne ungeheure Übelstände: Korruption und Vergeudung ohnegleichen, die nur ein Land mit noch unbegrenzten ökonomischen Chancen ertrug.",
+  "c05-p25": "Diejenige Figur nun, die mit diesem System der plebiszitären Parteimaschine auf der Bildfläche erscheint, ist: der „Boss“. Was ist der Boss? Ein politischer kapitalistischer Unternehmer, der für seine Rechnung und Gefahr Wahlstimmen herbeischafft. Er kann als Rechtsanwalt oder Kneipwirt oder Inhaber ähnlicher Betriebe oder etwa als Kreditgeber seine ersten Beziehungen gewonnen haben.",
+  "c05-p26": "Von da aus spinnt er seine Fäden weiter, bis er eine bestimmte Anzahl von Stimmen zu „kontrollieren“ vermag. Hat er es so weit gebracht, so tritt er mit den Nachbarbosses in Verbindung, erregt durch Eifer, Geschicklichkeit und vor allen Dingen: Diskretion die Aufmerksamkeit derjenigen, die es in der Karriere schon weiter gebracht haben, und steigt nun auf. Der Boss ist unentbehrlich für die Organisation der Partei. Die liegt zentralisiert in seiner Hand.",
+  "c05-p27": "Er beschafft sehr wesentlich die Mittel. Wie kommt er zu ihnen? Nun, teilweise durch Mitgliederbeiträge; vor allem durch Besteuerung der Gehälter jener Beamten, die durch ihn und seine Partei ins Amt kamen. Dann durch Bestechungs- und Trinkgelder.",
+  "c05-p28": "Wer eines der zahlreichen Gesetze ungestraft verletzen will, bedarf der Konnivenz der Bosses und muß sie bezahlen. Sonst erwachsen ihm unweigerlich Unannehmlichkeiten. Aber damit allein ist das erforderliche Betriebskapital noch nicht beschafft. Der Boss ist unentbehrlich als direkter Empfänger des Geldes der großen Finanzmagnaten.",
+  "c05-p29": "Die würden keinem bezahlten Parteibeamten oder irgendeinem öffentlich rechnunglegenden Menschen überhaupt Geld für Wahlzwecke anvertrauen. Der Boss mit seiner klüglichen Diskretion in Geldsachen ist selbstverständlich der Mann derjenigen kapitalistischen Kreise, welche die Wahl finanzieren. Der typische Boss ist ein absolut nüchterner Mann. Er strebt nicht nach sozialer Ehre; der „professional“ ist verachtet innerhalb der „guten Gesellschaft“.",
+  "c05-p30": "Er sucht ausschließlich Macht, Macht als Geldquelle, aber auch: um ihrer selbst willen. Er arbeitet im Dunklen, das ist sein Gegensatz zum englischen leader. Man wird ihn selbst nicht öffentlich reden hören; er suggeriert den Rednern, was sie in zweckmäßiger Weise zu sagen haben, er selbst aber schweigt. Er nimmt in aller Regel kein Amt an, außer dem des Senators im Bundessenat.",
+  "c05-p31": "Denn da die Senatoren an der Amtspatronage kraft Verfassung beteiligt sind, sitzen die leitenden Bosses oft in Person in dieser Körperschaft. Die Vergebung der Ämter erfolgt in erster Linie nach der Leistung für die Partei. Aber auch der Zuschlag gegen Geldgebote kam vielfach vor, und es existierten für einzelne Ämter bestimmte Taxen: ein Ämterverkaufssystem, wie es die Monarchien des 17. und 18. Jahrhunderts mit Einschluß des Kirchenstaates ja auch vielfach kannten.",
+  "c05-p32": "Der Boss hat keine festen politischen „Prinzipien“, er ist vollkommen gesinnungslos und fragt nur: Was fängt Stimmen? Er ist nicht selten ein ziemlich schlecht erzogener Mann. Er pflegt aber in seinem Privatleben einwandfrei und korrekt zu leben. Nur in seiner politischen Ethik paßt er sich naturgemäß der einmal gegebenen Durchschnittsethik des politischen Handelns an, wie sehr viele von uns in der Zeit des Hamsterns auch auf dem Gebiete der ökonomischen Ethik getan haben dürften.",
+  "c05-p33": "Daß man ihn als „professional“, als Berufspolitiker, gesellschaftlich verachtet, ficht ihn nicht an. Daß er selbst nicht in die großen Ämter der Union gelangt und gelangen will, hat dabei den Vorzug: daß nicht selten parteifremde Intelligenzen: Notabilitäten also, und nicht immer wieder die alten Parteihonoratioren wie bei uns, in die Kandidatur hineinkommen, wenn die Bosses sich davon Zugkraft bei den Wahlen versprechen. Gerade die Struktur dieser gesinnungslosen Parteien mit ihren gesellschaftlich verachteten Machthabern hat daher tüchtigen Männern zur Präsidentschaft verholfen, die bei uns niemals hochgekommen wären.",
+  "c05-p34": "Freilich, gegen einen Outsider, der ihren Geld- und Machtquellen gefährlich werden könnte, sträuben sich die Bosses. Aber im Konkurrenzkampf um die Gunst der Wähler haben sie nicht selten sich zur Akzeptierung gerade von solchen Kandidaten herbeilassen müssen, die als Korruptionsgegner galten.",
+  "c05-p35": "Hier ist also ein stark kapitalistischer, von oben bis unten straff durchorganisierter Parteibetrieb vorhanden, gestützt auch durch die überaus festen, ordensartig organisierten Klubs von der Art von Tammany Hall, die ausschließlich die Profiterzielung durch politische Beherrschung vor allem von Kommunalverwaltungen – auch hier des wichtigsten Ausbeutungsobjektes – erstreben. Möglich war diese Struktur des Parteilebens infolge der hochgradigen Demokratie der Vereinigten Staaten als eines „Neulandes“. Dieser Zusammenhang nun bedingt, daß dies System im langsamen Absterben begriffen ist. Amerika kann nicht mehr nur durch Dilettanten regiert werden.",
+  "c05-p36": "Von amerikanischen Arbeitern bekam man noch vor 15 Jahren auf die Frage, warum sie sich so von Politikern regieren ließen, die sie selbst zu verachten erklärten, die Antwort: „Wir haben lieber Leute als Beamte, auf die wir spucken, als wie bei euch eine Beamtenkaste, die auf uns spuckt.“ Das war der alte Standpunkt amerikanischer „Demokratie“: die Sozialisten dachten schon damals völlig anders. Der Zustand wird nicht mehr ertragen.",
+  "c05-p37": "Die Dilettantenverwaltung reicht nicht mehr aus, und die Civil Service Reform schafft lebenslängliche pensionsfähige Stellen in stets wachsender Zahl und bewirkt so, daß auf der Universität geschulte Beamte, genau so unbestechlich und tüchtig wie die unsrigen in die Ämter kommen. Rund 100 000 Ämter sind schon jetzt nicht mehr im Wahlturnus Beuteobjekt, sondern pensionsfähig und an Qualifikationsnachweis geknüpft. Das wird das spoil system langsam mehr zurücktreten lassen, und die Art der Parteileitung wird sich dann wohl ebenfalls umbilden, wir wissen nur noch nicht, wie."
+ },
+ "notes": {
+  "c05-p01": [
+   "Honoratioren: men of local standing and independent means who carry on politics as an unpaid sideline. “Notables” is used throughout this unit.",
+   "“county” is an English word in Weber's German.",
+   "Posthalter: the man who kept a posting station, where the mail coaches changed horses. “Postmaster” would suggest a post office clerk."
+  ],
+  "c05-p02": [
+   "“leader” and “whip” are English words in Weber's German. He gives the German Einpeitscher (literally “one who whips in”) first and the English word in brackets.",
+   "“Chairman of the council of ministers” (Vorsitzender des Ministerrates) is Weber's description of the Prime Minister; “deputies” (Deputierte) is his word for the members of Parliament.",
+   "er benahm sich darüber mit: an older German phrase for reaching an understanding with someone by consulting him."
+  ],
+  "c05-p03": [
+   "Vertrauensmänner: literally “men of trust”, the unpaid local men who acted for a German party in their district. “Party agents” follows unit u02; it sits close to the English “agents” of the same sentence, as Weber's comparison intends. Unit u04 has “party agents” for the same word too.",
+   "“Election Agent” is in English in the source.",
+   "Weber names no statute. One law of this kind is the Corrupt and Illegal Practices Prevention Act 1883, which made attempts to bribe voters a crime and set a standard for the amount that could be spent on election expenses (English Wikipedia, read 23 December 2026 through https://en.wikipedia.org/w/api.php (intro extract), “Corrupt and Illegal Practices Prevention Act 1883”, revision 1381424465). Whether Weber had this Act in mind is not said."
+  ],
+  "c05-p04": [
+   "The source separates the last sentence from the one before it by a dash, marking a change of subject."
+  ],
+  "c05-p05": [],
+  "c05-p06": [
+   "The name is spelled as the print has it; the usual English spelling is Joseph. Joseph Chamberlain (1836 to 1914) made his career in Birmingham, as a manufacturer and then as mayor of the city; he was first a radical Liberal and became a Liberal Unionist after opposing home rule for Ireland (English Wikipedia, read 23 December 2026 through https://en.wikipedia.org/w/api.php (intro extract), “Joseph Chamberlain”, revision 1392622869).",
+   "The Nonconformist minister is not named by Weber and is not identified here.",
+   "“Caucus” is an English word in the source. Weber does not say which law democratised the franchise. The Reform Act 1867 gave the vote to part of the urban male working class in England and Wales for the first time (English Wikipedia, read 23 December 2026 through https://en.wikipedia.org/w/api.php (intro extract), “Reform Act 1867”, revision 1392028251).",
+   "Honoratiorenwirtschaft: Wirtschaft here has the slighting sense of “the way things are run”; rendered “an affair run by notables”."
+  ],
+  "c05-p07": [
+   "⟨?chief intermediaries⟩: the source has Hauptvermittler, literally “chief go-betweens” or “principal agents”. Which office of the English caucus Weber means is not said, and the English name is not known to the translator.",
+   "The second half of Weber's first sentence is a list without a verb (“increasingly employed paid officials, ... chief intermediaries ... as formal bearers of party policy”). The English supplies “there were” and “were”; “more and more officials in paid employment” renders “zunehmend angestellte bezahlte Beamte” (increasingly, employed and paid officials).",
+   "10% is given as in the source (“vielleicht 10%”, perhaps 10%)."
+  ],
+  "c05-p08": [
+   "Source record's note on this passage: Wikisource reads “paktieren”; on the scan (Commons, Seite 38) the word appears to be misprinted “pkaktieren” (read by eye). Wikisource's reading is kept; the meaning is not affected.",
+   "William Ewart Gladstone (1809 to 1898), Liberal, Prime Minister of the United Kingdom for four terms between 1868 and 1894 (English Wikipedia, read 23 December 2026 through https://en.wikipedia.org/w/api.php (intro extract), “William Ewart Gladstone”, revision 1392208301)."
+  ],
+  "c05-p09": [
+   "“National elections” renders staatliche Wahlen, elections to the state's parliament as against local ones.",
+   "1877 is the source's date. The National Liberal Federation, the union of the English and Welsh Liberal Associations, dates from 1877 (English Wikipedia, read 23 December 2026 through https://en.wikipedia.org/w/api.php (intro extract), “National Liberal Federation”, revision 1354356924). The general election that the Liberal opposition won against the government of Benjamin Disraeli was held from 31 March to 27 April 1880 (same source, “1880 United Kingdom general election”, revision 1385985898)."
+  ],
+  "c05-p10": [
+   "Source record's note on this passage: “1866” is as printed (checked on the scan, Commons, Seite 38). Wikisource's own note says the reprint in “Gesammelte Politische Schriften”, München 1921, gives 1886 instead; that reprint was not read today. Johannes Winckelmann's edition (Max Weber, Gesammelte politische Schriften, 5th edition, Tübingen 1988, as given at http://www.zeno.org/nid/20011441720, read by the editor on 23 December 2026) prints 1886.",
+   "The English keeps the printed 1866. Gladstone introduced the first Home Rule Bill for Ireland on 8 April 1886 (English Wikipedia, read 23 December 2026 through https://en.wikipedia.org/w/api.php (intro extract), “Government of Ireland Bill 1886”, revision 1359941102), and the Liberal Unionist Party, led by Lord Hartington and Joseph Chamberlain, broke away from the Liberal Party in 1886 (same source, “Liberal Unionist Party”, revision 1388966224). The printed 1866 is therefore very probably a misprint for 1886.",
+   "Benjamin Disraeli, Earl of Beaconsfield (1804 to 1881), Conservative, twice Prime Minister (English Wikipedia, read 23 December 2026 through https://en.wikipedia.org/w/api.php (intro extract), “Benjamin Disraeli”, revision 1392899410).",
+   "“Home-rule” is in English in the source.",
+   "Weber puts no quotation marks round the question and the answer; the English has none either, as in passage 32."
+  ],
+  "c05-p11": [
+   "Source record's note on this passage: the print has a comma after “Personenapparates” followed by capital “Es” (scan, Commons, Seite 38); Wikisource prints a full stop. Wikisource is kept.",
+   "2000 is given as in the source (“wohl 2000”, probably 2000)."
+  ],
+  "c05-p12": [
+   "Source record's note on this passage: the print has the word in guillemets, «gentlemen» (scan, Commons, Seite 38); Wikisource prints „gentlemen“. Wikisource is kept.",
+   "J. P.: justice of the peace, a lay judicial officer of a lower court. M. P.: Member of Parliament. Both abbreviations are in English in the source.",
+   "Weber's tenses change within the passage (present, then past); the English follows him."
+  ],
+  "c05-p13": [
+   "Stimmvieh: a set German term of contempt for those who vote as they are told; literally “voting cattle”."
+  ],
+  "c05-p14": [
+   "The first “leader” is Weber's German word Führer; the second is the English word “leader”, which he uses for the head of an English party.",
+   "gesinnungslos: without Gesinnung, the conviction or cast of mind from which a person acts. It is the same word that stands in Gesinnungsethik (ethic of conviction) later in the lecture.",
+   "Pfründner: the holder of a Pfründe (prebend), a church living and, in Weber's use, any post held for the income it yields. “Prebendary” as in units u01 and u02.",
+   "“Still more so” renders vollends, which steps up from passage 13: the members of Parliament are disciplined voting cattle, and the machine in the country is more without convictions still.",
+   "der faktisch plebiszitäre Diktator: in the German “faktisch” (in fact) stands on “plebiszitär”, but the sense covers the whole phrase: the leader is a plebiscitary dictator in effect, not by the constitution."
+  ],
+  "c05-p15": [
+   "Richard Cobden (1804 to 1865), British Radical and Liberal politician and campaigner for free trade, associated with the Anti-Corn Law League (English Wikipedia, read 23 December 2026 through https://en.wikipedia.org/w/api.php (intro extract), “Richard Cobden”, revision 1364336783)."
+  ],
+  "c05-p16": [
+   "The quotation marks round “dictatorship ...” are Weber's; he names no source for the phrase.",
+   "*work*: Weber emphasises the second half of the verb mitzuarbeiten (to work along with others)."
+  ],
+  "c05-p17": [
+   "⟨?his⟩: the German “nach seiner Idee” can mean “according to his idea” (Washington's) or “according to its idea” (the idea of that America). The sense is nearly the same either way.",
+   "“gentlemen”, “gentleman” and “College” (in Collegeerziehung) are English words in the source."
+  ],
+  "c05-p18": [
+   "1824 is the source's date; Weber does not say what happened then. In the presidential election of 1824 Andrew Jackson, John Quincy Adams, Henry Clay and William Crawford were the main contenders, no candidate won a majority of the electoral vote, and on 9 February 1825 the House of Representatives elected John Quincy Adams (English Wikipedia, read 23 December 2026 through https://en.wikipedia.org/w/api.php (intro extract), “1824 United States presidential election”, revision 1391631673)."
+  ],
+  "c05-p19": [
+   "Andrew Jackson (1767 to 1845), seventh President of the United States, from 1829 to 1837 (English Wikipedia, read 23 December 2026 through https://en.wikipedia.org/w/api.php (intro extract), “Andrew Jackson”, revision 1392536499).",
+   "John C. Calhoun (1782 to 1850), American statesman, Vice-President of the United States from 1825 to 1832 (same source, “John C. Calhoun”, revision 1392707706). Daniel Webster (1782 to 1852), lawyer and statesman, who sat in Congress for New Hampshire and Massachusetts and was twice Secretary of State (same source, “Daniel Webster”, revision 1392702111). The source names them without first names.",
+   "“The parliament” (das Parlament) is Weber's word for the American Congress, and “parliamentarians” for its members."
+  ],
+  "c05-p20": [
+   "“spoil system” is in English in the source, in this form; the usual English name is “spoils system” (English Wikipedia, read 23 December 2026 through https://en.wikipedia.org/w/api.php (intro extract), “Spoils system”, revision 1390796364)."
+  ],
+  "c05-p21": [
+   "“Governor” (in Governorstellen) is an English word in the source."
+  ],
+  "c05-p22": [
+   "“primaries” is in English in the source; “Nationalkonventionen” and “Nomination” are Weber's German forms of the American words.",
+   "The source prints the figure as “300 000-400 000”. It names no source for it.",
+   "“were sent” (beschickt wurden) is a past tense among present ones in the source; it is kept.",
+   "“auf den Namen der Staatsoberhauptskandidaten”: “der ... Kandidaten” is plural (the singular would be “des Kandidaten”), so the English has “candidates”; each delegate is elected as pledged to the name of one of them."
+  ],
+  "c05-p23": [
+   "The source has “unabhängig vom seinem Vertrauen”, a fault of grammar for “von seinem” (whether in the print or in the transcription was not checked on the scan). The meaning is not affected.",
+   "“Ministers” (Minister) is Weber's word for the heads of the American executive departments.",
+   "“Legitimated” renders legitimiert, from Legitimität (legitimacy), one of the lecture's standing terms."
+  ],
+  "c05-p24": [
+   "The source prints the figure here as “300 000–400 000”.",
+   "Weber's second sentence breaks off and starts again after a dash; the English marks the break with a colon."
+  ],
+  "c05-p25": [
+   "“Boss” is the English word in the source."
+  ],
+  "c05-p26": [],
+  "c05-p27": [],
+  "c05-p28": [],
+  "c05-p29": [
+   "“professional” is in English in the source.",
+   "nüchtern (sober) is meant of his cast of mind, matter-of-fact and without illusions, not of drink."
+  ],
+  "c05-p30": [],
+  "c05-p31": [
+   "Zuschlag gegen Geldgebote: the language of an auction, the knocking down of a lot to a bidder."
+  ],
+  "c05-p32": [
+   "“The time of hoarding” (die Zeit des Hamsterns): Hamstern is the everyday word for Hortung, laying in food, clothing or other goods beyond one's own need (German Wikipedia, read 23 December 2026 through https://de.wikipedia.org/w/api.php (intro extract), “Hortung”, revision 271723608; “Hamstern” redirects there). Weber gives no dates; the shortages of the war years are probably meant, but no page read today says so. The lecture was given on 28 January 1919 (source record, Vitruvian Manager's note on the source)."
+  ],
+  "c05-p33": [
+   "Weber sets Notabilitäten (people eminent in their own right) against Parteihonoratioren (the standing local dignitaries of a party). Since “notables” is used for Honoratioren, Notabilitäten is rendered “persons of note”."
+  ],
+  "c05-p34": [
+   "“Outsider” is the English word in the source."
+  ],
+  "c05-p35": [
+   "Tammany Hall: an American political organisation founded in 1786, which became the main local political machine of the left wing of the Democratic Party and played a major role in controlling the politics of New York City and New York state (English Wikipedia, read 23 December 2026 through https://en.wikipedia.org/w/api.php (intro extract), “Tammany Hall”, revision 1390615696).",
+   "ordensartig: organised in the manner of an order, such as a religious order or an order of knights.",
+   "“New country” renders Neuland, newly opened land."
+  ],
+  "c05-p36": [
+   "“15 years ago” is counted from the lecture, given on 28 January 1919 (source record, Vitruvian Manager's note on the source), which points to about 1904. Weber does not say where or from whom he heard the answer."
+  ],
+  "c05-p37": [
+   "“Civil Service Reform” is in English in the source. The Pendleton Civil Service Reform Act, signed on 16 January 1883, requires most posts in the federal government to be awarded on merit instead of political patronage (English Wikipedia, read 23 December 2026 through https://en.wikipedia.org/w/api.php (intro extract), “Pendleton Civil Service Reform Act”, revision 1385264245). Weber names no particular law.",
+   "“Rund 100 000” (about 100 000) is the source's figure; it names no source for it."
+  ]
+ },
+ "extras": {
+  "c05-p01": {
+   "printPage": "p. 36",
+   "paragraphStart": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c05-p02": {
+   "printPage": "p. 36",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c05-p03": {
+   "printPage": "p. 36-37",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c05-p04": {
+   "printPage": "p. 37",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c05-p05": {
+   "printPage": "p. 37",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c05-p06": {
+   "printPage": "p. 37",
+   "paragraphStart": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c05-p07": {
+   "printPage": "p. 37",
+   "paragraphStart": false,
+   "doubtMarks": 1,
+   "gapMarks": 0
+  },
+  "c05-p08": {
+   "printPage": "p. 37-38",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "sourceNote": "Wikisource reads \"paktieren\"; on the scan (Commons, Seite 38) the word appears to be misprinted \"pkaktieren\" (read by eye). Wikisource's reading kept; meaning unaffected."
+  },
+  "c05-p09": {
+   "printPage": "p. 38",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c05-p10": {
+   "printPage": "p. 38",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "sourceNote": "\"1866\" is as printed (checked on the scan, Commons, Seite 38). Wikisource's own note says the reprint in \"Gesammelte Politische Schriften\", München 1921, gives 1886 instead; that reprint was not read today."
+  },
+  "c05-p11": {
+   "printPage": "p. 38",
+   "paragraphStart": true,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "sourceNote": "The print has a comma after \"Personenapparates\" followed by capital \"Es\" (scan, Commons, Seite 38); Wikisource prints a full stop. Wikisource kept."
+  },
+  "c05-p12": {
+   "printPage": "p. 38-39",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "sourceNote": "The print has the word in guillemets, «gentlemen» (scan, Commons, Seite 38); Wikisource prints „gentlemen“. Wikisource kept."
+  },
+  "c05-p13": {
+   "printPage": "p. 39",
+   "paragraphStart": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c05-p14": {
+   "printPage": "p. 39",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c05-p15": {
+   "printPage": "p. 39",
+   "paragraphStart": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c05-p16": {
+   "printPage": "p. 39-40",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c05-p17": {
+   "printPage": "p. 40",
+   "paragraphStart": true,
+   "doubtMarks": 1,
+   "gapMarks": 0
+  },
+  "c05-p18": {
+   "printPage": "p. 40",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c05-p19": {
+   "printPage": "p. 40",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c05-p20": {
+   "printPage": "p. 40",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c05-p21": {
+   "printPage": "p. 40-41",
+   "paragraphStart": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c05-p22": {
+   "printPage": "p. 41",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c05-p23": {
+   "printPage": "p. 41",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c05-p24": {
+   "printPage": "p. 41",
+   "paragraphStart": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c05-p25": {
+   "printPage": "p. 41-42",
+   "paragraphStart": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c05-p26": {
+   "printPage": "p. 42",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c05-p27": {
+   "printPage": "p. 42",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c05-p28": {
+   "printPage": "p. 42",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c05-p29": {
+   "printPage": "p. 42",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c05-p30": {
+   "printPage": "p. 42-43",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c05-p31": {
+   "printPage": "p. 43",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c05-p32": {
+   "printPage": "p. 43",
+   "paragraphStart": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c05-p33": {
+   "printPage": "p. 43",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c05-p34": {
+   "printPage": "p. 43",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c05-p35": {
+   "printPage": "p. 43-44",
+   "paragraphStart": true,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c05-p36": {
+   "printPage": "p. 44",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c05-p37": {
+   "printPage": "p. 44",
+   "paragraphStart": false,
+   "doubtMarks": 0,
+   "gapMarks": 0
+  }
+ },
+ "glossary": [
+  {
+   "original": "Honoratioren (Parteihonoratioren, Honoratiorenherrschaft, Honoratiorenwirtschaft)",
+   "reading": "Honoratioren",
+   "english": "notables (party notables, rule of the notables, an affair run by notables)",
+   "why": "Men of local standing and means who carry on politics unpaid and beside their main occupation. “Notables” is the plain English word and one of the lecture's standing terms. “Dignitaries” would suggest office holders."
+  },
+  {
+   "original": "Notabilitäten",
+   "reading": "Notabilitäten",
+   "english": "persons of note",
+   "why": "Weber sets them against Parteihonoratioren in passage 33, so they cannot share the word “notables”."
+  },
+  {
+   "original": "Berufspolitiker (berufspolitisch, Berufspolitikerschicht)",
+   "reading": "Berufspolitiker",
+   "english": "professional politician (of professional politics, stratum of professional politicians)",
+   "why": "As in units u01 to u03. Beruf is “vocation” in the lecture's title, but here the sense is plainly occupational; Weber himself equates the word with the American “professional” in passage 33. The adjective berufspolitisch first stands in passage 2, the noun Berufspolitiker in passage 3; the German is shown at both."
+  },
+  {
+   "original": "Beamte (Parteibeamte, Beamtenkaste, Beamtenernennungen)",
+   "reading": "Beamte",
+   "english": "officials (party officials, caste of officials, appointments of officials)",
+   "why": "As in units u01 to u03. “Civil servants” would be too narrow, because Weber uses the word for paid party employees as well as for officers of the state."
+  },
+  {
+   "original": "Herrschaft (Honoratiorenherrschaft); Beherrschung",
+   "reading": "Herrschaft",
+   "english": "rule (rule of the notables); domination",
+   "why": "“Rule” for Herrschaft as in units u01 to u03. Beherrschung (passage 35) is a different word, the act of getting something under one's control, and is given as “domination” with the German shown."
+  },
+  {
+   "original": "Führer, Führerschaft, Führung; leader",
+   "reading": "Führer",
+   "english": "leader (Führer), leadership; “leader”",
+   "why": "Weber uses the English word “leader” for the head of an English party and his own Führer for the leader as a type. Both can only be “leader” in English; the German is shown where it first stands (passage 14)."
+  },
+  {
+   "original": "Leiter, Leitung, Parteileitung; geleitet",
+   "reading": "Leiter",
+   "english": "those who direct; direction; the manner in which the parties are directed; directed",
+   "why": "As in unit u01, which keeps Leiter and Leitung (“direct”, “direction”) apart from Führer (“leader”). The participle geleitet (passage 8) is “directed” for the same reason."
+  },
+  {
+   "original": "Gefolgschaft",
+   "reading": "Gefolgschaft",
+   "english": "following",
+   "why": "As in units u01 to u03: the body of personal followers of a leader."
+  },
+  {
+   "original": "gesinnungslos",
+   "reading": "gesinnungslos",
+   "english": "without convictions",
+   "why": "Lacking Gesinnung. Rendered with “convictions” so that it answers to Gesinnungsethik (ethic of conviction) later in the lecture. “Unprincipled” is avoided because Weber uses “Prinzipien” separately in passage 32."
+  },
+  {
+   "original": "Pfründner; Amtspfründen",
+   "reading": "Pfründner",
+   "english": "prebendaries; prebends of office",
+   "why": "As in units u01 and u02: a Pfründe is a living attached to an office, and Weber uses the church word on purpose."
+  },
+  {
+   "original": "Ämterpatronage, Amtspatronage, Beamtenpatronage",
+   "reading": "Ämterpatronage",
+   "english": "patronage of offices; patronage of officials",
+   "why": "“Patronage of offices” as in unit u02. Weber's three compounds mean the same thing; the last is kept apart only because it names the persons, not the posts."
+  },
+  {
+   "original": "Stellenjäger",
+   "reading": "Stellenjäger",
+   "english": "office hunters",
+   "why": "As in unit u02 (Stellenjägerparteien). Literally “hunters of posts”, said with contempt."
+  },
+  {
+   "original": "Betrieb (politischer Betrieb, Parteibetrieb, Angestellten- und Unternehmerbetrieb)",
+   "reading": "Betrieb",
+   "english": "enterprise (party enterprise, an enterprise of employees and entrepreneurs); the conduct of politics",
+   "why": "As in units u01 and u03: “enterprise” for the thing, “the conduct of politics” for politischer Betrieb. A publican's Betrieb (passage 25) is an “enterprise” too; Betriebskapital is “working capital”."
+  },
+  {
+   "original": "Maschine (Parteimaschine, Maschinerie)",
+   "reading": "Maschine",
+   "english": "machine (party machine, machinery)",
+   "why": "Weber takes over the American political word and often puts it in quotation marks."
+  },
+  {
+   "original": "Apparat (Personenapparat)",
+   "reading": "Apparat",
+   "english": "apparatus (apparatus of persons)",
+   "why": "As in unit u03: the body of people seen as a machine."
+  },
+  {
+   "original": "plebiszitär",
+   "reading": "plebiszitär",
+   "english": "plebiscitary; elected by plebiscite",
+   "why": "As in unit u01 (the plebiscitary ruler). Resting on a direct vote of the masses for a person."
+  },
+  {
+   "original": "Chancen",
+   "reading": "Chancen",
+   "english": "opportunities; chance (of catching votes)",
+   "why": "A favourite word of Weber's for the prospects a position opens. “Opportunities” for material and economic Chancen; “chance” where he means a probability (passage 21), as in unit u02."
+  },
+  {
+   "original": "Interessenten",
+   "reading": "Interessenten",
+   "english": "interested persons; circles with an interest in",
+   "why": "As in units u02 and u03: people with a material stake who act on it. “Interested parties” is avoided because of the political parties in the same sentences."
+  },
+  {
+   "original": "Einpeitscher",
+   "reading": "Einpeitscher",
+   "english": "whipper-in; whip",
+   "why": "Weber's German for the English whip. “Whipper-in” at first use shows his literal word; afterwards “whip”."
+  },
+  {
+   "original": "Vertrauensmänner",
+   "reading": "Vertrauensmänner",
+   "english": "party agents",
+   "why": "As in units u02 and u04. The unpaid local representatives of a German party; literally “men of trust”."
+  },
+  {
+   "original": "Dilettanten (Dilettantenwirtschaft, Dilettantenverwaltung)",
+   "reading": "Dilettanten",
+   "english": "amateurs (management by amateurs, administration by amateurs)",
+   "why": "As in units u02 and u03: the untrained person set against the trained specialist."
+  },
+  {
+   "original": "Stimmvieh",
+   "reading": "Stimmvieh",
+   "english": "voting cattle",
+   "why": "A set German term of abuse; given literally with the German beside it."
+  },
+  {
+   "original": "Beuteobjekt",
+   "reading": "Beuteobjekt",
+   "english": "booty",
+   "why": "The offices as the plunder of an election victory. “Booty” keeps Weber's image and stays apart from the English “spoil system”, which he quotes."
+  },
+  {
+   "original": "Gewalt; Machthaber; Gewaltenteilung",
+   "reading": "Gewalt",
+   "english": "power; men in power; separation of powers",
+   "why": "In passage 8 Gewalt is the power of command within the party, not physical force, so “power” is used where unit u01 has “force” for the state's means. Machthaber is “men in power”, as in unit u01, so that it stays apart from Gewalthaber, “holder of power”. “Separation of powers” is the settled English."
+  },
+  {
+   "original": "legitimiert (Legitimität)",
+   "reading": "legitimiert",
+   "english": "legitimated",
+   "why": "From Legitimität, “legitimacy” in unit u01: the President holds his right to office from the people's vote, not from the parliament."
+  },
+  {
+   "original": "charismatisch",
+   "reading": "charismatisch",
+   "english": "in a charismatic way",
+   "why": "From Weber's “charismatic rule” in unit u01: authority resting on devotion to the person of a leader (passage 10)."
+  },
+  {
+   "original": "Demagogie; demagogische Rede; Demagoge",
+   "reading": "Demagogie",
+   "english": "demagogy; demagogic speech; demagogue",
+   "why": "As in units u01 and u03: Weber uses the word for leading the masses by speech, and not only as abuse."
+  },
+  {
+   "original": "Schicht",
+   "reading": "Schicht",
+   "english": "stratum",
+   "why": "As in unit u03."
+  }
+ ]
+}

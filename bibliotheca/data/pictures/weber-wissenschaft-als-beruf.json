@@ -1,0 +1,46 @@
+{
+ "slug": "weber-wissenschaft-als-beruf",
+ "built": "2026-12-23",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "weber-lauenstein-1917",
+   "place": "front",
+   "file": "File:Max Weber 1917.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Max_Weber_1917.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Max_Weber_1917.jpg/500px-Max_Weber_1917.jpg",
+   "width": 500,
+   "height": 293,
+   "title": "Max Weber 1917 at the Lauensteiner Tagung . In background: Ernst Toller",
+   "author": "Alfred Bischoff",
+   "date": "Taken in 1917",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-old",
+   "died": [
+    {
+     "name": "Alfred Bischoff",
+     "year": 1946,
+     "source": "https://www.wikidata.org/wiki/Q28105692"
+    }
+   ],
+   "bytes": 56576,
+   "read": "2026-12-23",
+   "alt": "Max Weber, in a hat, at the Lauenstein conference in 1917, with Ernst Toller in the background, photographed by Alfred Bischoff",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     45,
+     45,
+     1.04
+    ],
+    "to": [
+     47,
+     25,
+     1.14
+    ],
+    "seconds": 22
+   }
+  }
+ ]
+}

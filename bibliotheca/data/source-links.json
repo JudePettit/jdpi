@@ -3929,6 +3929,220 @@
    "entry": true
   },
   {
+   "work": "emancipation-proclamation",
+   "wq": "Q391358",
+   "part": null,
+   "subject": {
+    "q": "Q91",
+    "label": "Abraham Lincoln",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The proclamation is Lincoln’s own act, issued in his name as President and Commander-in-Chief, and signed by him.",
+   "source": [
+    {
+     "book": "emancipation-proclamation",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own proclamation, declaring the slaves of the States in rebellion free.",
+   "judged": "2026-12-23",
+   "entry": true
+  },
+  {
+   "work": "emancipation-proclamation",
+   "wq": "Q391358",
+   "part": null,
+   "subject": {
+    "q": "Q8676",
+    "label": "American Civil War",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "PART",
+   "flags": [],
+   "evidence": "The President issues the proclamation as a war measure against the States then in rebellion, naming them; Wikidata dates the war from 1861 to 1865, within his life.",
+   "source": [
+    {
+     "book": "emancipation-proclamation",
+     "ch": 1
+    },
+    {
+     "wd": "Q91",
+     "p": "P569"
+    },
+    {
+     "wd": "Q91",
+     "p": "P570"
+    },
+    {
+     "wd": "Q8676",
+     "p": "P580"
+    },
+    {
+     "wd": "Q8676",
+     "p": "P582"
+    }
+   ],
+   "dates": {
+    "born": [
+     1809,
+     "Q91",
+     "P569"
+    ],
+    "died": [
+     1865,
+     "Q91",
+     "P570"
+    ],
+    "start": [
+     1861,
+     "Q8676",
+     "P580"
+    ],
+    "end": [
+     1865,
+     "Q8676",
+     "P582"
+    ],
+    "written": [
+     1863,
+     "shelf"
+    ]
+   },
+   "confidence": "high",
+   "why": "A measure of the war, made by the Union’s president during it.",
+   "judged": "2026-12-23",
+   "entry": true
+  },
+  {
+   "work": "bill-of-rights-1689",
+   "wq": "Q219447",
+   "part": null,
+   "subject": {
+    "q": "Q1130737",
+    "label": "Parliament of England",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "The Act is the Parliament’s own: the Lords Spiritual and Temporal and the Commons declare the rights and settle the Crown, and it is enacted by the authority of that Parliament.",
+   "source": [
+    {
+     "book": "bill-of-rights-1689",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "An Act of the Parliament of England, in its own words.",
+   "note": "The Act has no author: its makers are the Lords and Commons, with the King’s and Queen’s assent.",
+   "judged": "2026-12-23",
+   "entry": true
+  },
+  {
+   "work": "bill-of-rights-1689",
+   "wq": "Q219447",
+   "part": null,
+   "subject": {
+    "q": "Q189508",
+    "label": "Glorious Revolution",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "The Act recites James II’s abdication and the vacancy of the throne, declares William and Mary King and Queen and limits the succession: it is the settlement the Revolution made, in the words of the Convention that made it.",
+   "source": [
+    {
+     "book": "bill-of-rights-1689",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "The Revolution’s own settlement of the Crown and of the subject’s rights.",
+   "note": "The Act has no author: its makers are the Lords and Commons, with the King’s and Queen’s assent.",
+   "judged": "2026-12-23",
+   "entry": true
+  },
+  {
+   "work": "magna-carta",
+   "wq": "Q12519",
+   "part": null,
+   "subject": {
+    "q": "Q129308",
+    "label": "John, King of England",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The charter is the King’s grant in his own name and style, to all his realm, given under his hand in the meadow of Runnymede.",
+   "source": [
+    {
+     "book": "magna-carta",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "King John’s own charter of liberties, granted to end his quarrel with his barons.",
+   "judged": "2026-12-23",
+   "entry": true
+  },
+  {
+   "work": "kellogg-briand-pact",
+   "wq": "Q205073",
+   "part": null,
+   "subject": {
+    "q": "Q193009",
+    "label": "Frank B. Kellogg",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "The preamble names him as the plenipotentiary of the President of the United States, and the treaty bears his signature and seal: it is the act he concluded.",
+   "source": [
+    {
+     "book": "kellogg-briand-pact",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "The treaty Kellogg concluded and signed as the United States’ Secretary of State.",
+   "note": "The treaty has no author: its makers are the High Contracting Parties, whose plenipotentiaries the preamble names.",
+   "judged": "2026-12-23",
+   "entry": true
+  },
+  {
+   "work": "kellogg-briand-pact",
+   "wq": "Q205073",
+   "part": null,
+   "subject": {
+    "q": "Q179888",
+    "label": "Aristide Briand",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "The preamble names him as the plenipotentiary of the President of the French Republic, and the treaty bears his signature and seal: it is the act he concluded.",
+   "source": [
+    {
+     "book": "kellogg-briand-pact",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "The treaty Briand concluded and signed as France’s Minister for Foreign Affairs.",
+   "note": "The treaty has no author: its makers are the High Contracting Parties, whose plenipotentiaries the preamble names.",
+   "judged": "2026-12-23",
+   "entry": true
+  },
+  {
    "work": "ten-days-that-shook-the-world",
    "wq": "Q30925",
    "part": null,
@@ -6184,6 +6398,191 @@
    "confidence": "high",
    "why": "The Act is the Congress’s own act, in its words.",
    "note": "The Act has no single author: it is the enactment of the Forty-Ninth Congress, as the shelf names its maker.",
+   "judged": "2026-12-23",
+   "entry": true
+  },
+  {
+   "work": "potsdam-protocol",
+   "wq": "Q277476",
+   "part": null,
+   "subject": {
+    "q": "Q151187",
+    "label": "Potsdam Conference",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "The Protocol records the conclusions that the Berlin Conference of the three heads of government reached between 17 July and 1 August 1945, and is signed by Stalin, Truman and Attlee under its covering note (chapter 0).",
+   "source": [
+    {
+     "book": "potsdam-protocol",
+     "ch": 0
+    }
+   ],
+   "confidence": "high",
+   "why": "The Protocol is the conference’s own record of what it agreed.",
+   "note": "The Protocol has no single author: it is the conference’s, signed by the three heads of government; the shelf holds the United States original as signed, from Foreign Relations of the United States.",
+   "judged": "2026-12-23",
+   "entry": true
+  },
+  {
+   "work": "potsdam-protocol",
+   "wq": "Q277476",
+   "part": null,
+   "subject": {
+    "q": "Q5176407",
+    "label": "Council of Foreign Ministers",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "Section I sets up a council of the Foreign Ministers of the United Kingdom, the Soviet Union, China, France and the United States, with its seat in London, to draw up the treaties of peace and prepare the settlement for Germany.",
+   "source": [
+    {
+     "book": "potsdam-protocol",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "The Protocol is the agreement that establishes the Council.",
+   "note": "The Protocol has no single author: it is the conference’s, signed by the three heads of government; the shelf holds the United States original as signed, from Foreign Relations of the United States.",
+   "judged": "2026-12-23",
+   "entry": true
+  },
+  {
+   "work": "yalta-agreements",
+   "wq": "Q19082348",
+   "part": null,
+   "subject": {
+    "q": "Q161227",
+    "label": "Yalta Conference",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "The Communiqué reports what the Crimea Conference agreed in its eight days, the Protocol records its proceedings over the three Foreign Secretaries’ signatures, and the protocol on reparation and the agreement on Japan are signed there by the three heads of government on 11 February 1945 (chapters 1 to 4).",
+   "source": [
+    {
+     "book": "yalta-agreements",
+     "ch": 1
+    },
+    {
+     "book": "yalta-agreements",
+     "ch": 2
+    },
+    {
+     "book": "yalta-agreements",
+     "ch": 3
+    },
+    {
+     "book": "yalta-agreements",
+     "ch": 4
+    }
+   ],
+   "confidence": "high",
+   "why": "The four documents are the conference’s own final acts.",
+   "note": "The documents have no single author: they are the conference’s, signed by the three heads of government or their Foreign Secretaries; the shelf holds the signed originals in the Department of State’s files, from Foreign Relations of the United States.",
+   "judged": "2026-12-23",
+   "entry": true
+  },
+  {
+   "work": "atlantic-charter",
+   "wq": "Q181978",
+   "part": null,
+   "subject": {
+    "q": "Q156595",
+    "label": "self-determination",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The joint declaration’s second and third points state, in the two governments’ own voice, that they desire no territorial changes that do not accord with the freely expressed wishes of the peoples concerned and that they respect the right of all peoples to choose the form of government under which they will live.",
+   "source": [
+    {
+     "book": "atlantic-charter",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "The Charter states the right of peoples to choose their own government as one of its common principles.",
+   "note": "The declaration has no single author: it is the President’s and the Prime Minister’s, for their two governments; the shelf holds the Department of State’s press release from Foreign Relations of the United States.",
+   "judged": "2026-12-23",
+   "entry": true
+  },
+  {
+   "work": "atlantic-charter",
+   "wq": "Q181978",
+   "part": null,
+   "subject": {
+    "q": "Q331662",
+    "label": "disarmament",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The eighth point holds that the nations must come to abandon the use of force, that the disarmament of nations which threaten aggression is essential pending a wider system of general security, and that other measures should lighten the burden of armaments.",
+   "source": [
+    {
+     "book": "atlantic-charter",
+     "ch": 1
+    }
+   ],
+   "confidence": "medium",
+   "why": "The Charter asks for the disarmament of aggressor nations as one of its principles, though for some nations and not yet for all.",
+   "note": "The declaration has no single author: it is the President’s and the Prime Minister’s, for their two governments.",
+   "judged": "2026-12-23",
+   "entry": true
+  },
+  {
+   "work": "kennedy-inaugural-address",
+   "wq": "Q2229798",
+   "part": null,
+   "subject": {
+    "q": "Q9696",
+    "label": "John F. Kennedy",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The address is the President’s own, given by him at his inauguration on 20 January 1961, as the National Archives’ page says.",
+   "source": [
+    {
+     "book": "kennedy-inaugural-address",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own address on taking the office of President.",
+   "judged": "2026-12-23",
+   "entry": true
+  },
+  {
+   "work": "reagan-brandenburg-gate",
+   "wq": "Q1994106",
+   "part": null,
+   "subject": {
+    "q": "Q9960",
+    "label": "Ronald Reagan",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The remarks are the President’s own, spoken by him at the Brandenburg Gate on 12 June 1987, as the Reagan Library’s page and its editors’ note say.",
+   "source": [
+    {
+     "book": "reagan-brandenburg-gate",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own speech in West Berlin as President.",
    "judged": "2026-12-23",
    "entry": true
   }

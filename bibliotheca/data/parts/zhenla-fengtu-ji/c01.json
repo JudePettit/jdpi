@@ -1,0 +1,2393 @@
+{
+ "slug": "zhenla-fengtu-ji",
+ "chapter": 1,
+ "lang": "lzh-Hant",
+ "dir": "ltr",
+ "marks": "none",
+ "originals": {
+  "c01-p01": "真臘國或稱占臘其國自稱曰甘孛智今聖朝按西番經名其國曰澉浦只蓋亦甘孛智之近音也",
+  "c01-p02": "自温州開洋行丁未針厯閩廣海外諸州港口過七洲洋經交趾洋到占城又自占城順風可半月到真蒲乃其境也",
+  "c01-p03": "又自真蒲行坤申針過崑崙洋入港港凡數十惟第四港可入其餘悉以沙淺故不通巨舟然而彌望皆修藤古木黄沙白葦倉卒未易辨認故舟人以尋港為難事",
+  "c01-p04": "自港口北行順水可半月抵其地曰查南乃其屬郡也",
+  "c01-p05": "又自查南換小舟順水可十餘日過半路村佛村渡淡洋可抵其地曰干傍取城五十里",
+  "c01-p06": "按諸番志稱其地廣七千里其國北抵占城半月路西南距暹羅半月程南距番禺十日程其東則大海也",
+  "c01-p07": "舊為通商來往之國聖朝誕膺天命奄有四海索多元帥之置省占城也嘗遣一虎符百戸一金牌千戸同到本國竟為拘執不返",
+  "c01-p08": "元貞之乙未六月聖天子遣使招諭俾余從行以次年丙申二月離明州二十日自温州港口開洋三月十五日抵占城中途逆風不利秋七月始至遂得臣服",
+  "c01-p09": "至大徳丁酉六月回舟八月十二日抵四明泊岸其風土國事之詳雖不能盡知然其大畧亦可見矣",
+  "c01-p10": "州城周圍可二十里有五門門各兩重惟東向開二門餘向皆一門",
+  "c01-p11": "城之外巨濠濠之外皆通衢大橋橋之兩傍各有石神五十四枚如石將軍之狀甚巨而獰",
+  "c01-p12": "五門皆相似橋之闌皆石為之鑿為蛇形蛇皆九頭五十四神皆以手拔蛇有不容其走逸之勢",
+  "c01-p13": "城門之上有大石佛頭五面向西方中置其一飾之以金門之兩傍鑿石為象形",
+  "c01-p14": "城皆疊石為之可二丈石甚周宻堅固且不生繁草却無女墻",
+  "c01-p15": "城之上間或種桄榔木比比皆空屋其内向如坡子厚可十餘丈坡上皆有大門夜閉早開亦有監門者",
+  "c01-p16": "惟狗不許入門其城甚方整四方各有石塔一座曾受斬趾刑人亦不許入門",
+  "c01-p17": "當國之中有金塔一座傍有石塔二十餘座石屋百餘間東向金橋一所金獅子二枚列於橋之左右金佛八身列於石屋之下",
+  "c01-p18": "金塔至北可一里許有銅塔一座比金塔更髙望之鬱然其下亦有石屋十數間又其北一里許則國主之廬也",
+  "c01-p19": "其寢室又有金塔一座焉所以舶商自來有富貴真臘之褒者想為此也",
+  "c01-p20": "石塔出南門外半里餘俗傳魯般一夜造成",
+  "c01-p21": "魯般墓在南門外一里許周圍可十里石屋數百間",
+  "c01-p22": "東池在城東十里周圍可百里中有石塔石屋塔之中有卧銅佛一身臍中常有水流出",
+  "c01-p23": "北池在城北五里中有金方塔一座石屋數十間金獅子金佛銅象銅牛銅馬之屬皆有之",
+  "c01-p24": "國宫及官舎府第皆面東國宫在金塔金橋之北近門周圍可五六里其正室之瓦以鉛為之餘皆土瓦黄色",
+  "c01-p25": "橋柱甚巨皆雕畫佛形屋頭壯觀修廊複道突兀參差稍有規模",
+  "c01-p26": "其莅事處有金𥦗欞左右方柱上有鏡約有四五十面列放於𥦗之旁其下為象形",
+  "c01-p27": "聞内中多有竒處防禁甚嚴不可得而見也",
+  "c01-p28": "其内中金塔國主夜則卧其上土人皆謂塔之中有九頭蛇精乃一國之土地主也係女身",
+  "c01-p29": "每夜則見國主則先與之同寢交媾雖其妻亦不敢入二鼔乃出方可與妻妾同睡",
+  "c01-p30": "若此精一夜不見則番王死期至矣若番王一夜不往則必獲災禍",
+  "c01-p31": "其次如國戚大臣等屋制度廣袤與常人家迥别周圍皆用草蓋獨家廟及正寢二處許用瓦",
+  "c01-p32": "亦各隨其官之等級以為屋室廣狹之制其下如百姓之家止草蓋瓦片不敢上屋其廣狹雖隨家之貧富然終不敢傚府第制度也",
+  "c01-p33": "自國主以下男女皆椎髻袒裼止以布圍腰出入則加以大布一條纒於小布之上",
+  "c01-p34": "布甚有等級國主所打之布有直金三四兩者極其華麗精美",
+  "c01-p35": "其國中雖自織布暹羅及占城皆有來者往往以來自西洋者為上以其精巧而細様故",
+  "c01-p36": "人惟國主可打純花布頭戴金冠子如金剛頭上所戴者",
+  "c01-p37": "或有時不戴冠但以線穿香花如茉莉之類周匝於髻間頂上戴大珍珠三斤許",
+  "c01-p38": "手足及諸指上皆帶金鐲指展上皆嵌猫兒眼睛石",
+  "c01-p39": "其下跣足足下及手掌皆以紅藥染赤色出則手持金劒",
+  "c01-p40": "百姓間惟婦女可染手足掌男子不敢也",
+  "c01-p41": "大臣國戚可打踈花布惟官人可打兩頭花布百姓間惟婦人可打之",
+  "c01-p42": "新唐人雖打兩頭花布人亦不敢罪之以其暗丁八殺故也暗丁八殺不識體例也",
+  "c01-p43": "國中亦有丞相將帥司天等官其下各設司吏之屬但名稱不同耳",
+  "c01-p44": "大抵皆國戚為之否則亦納女為嬪",
+  "c01-p45": "其出入儀從亦有等級用金轎扛四金傘柄者為上金轎扛二金傘柄者次之金轎扛一金傘柄者又次之止用一金傘柄者又其次之也",
+  "c01-p46": "其下者止用一銀傘柄者而已亦有用銀轎扛者",
+  "c01-p47": "金傘柄以上官皆呼為巴丁或呼暗丁銀傘柄者呼為厮辣的",
+  "c01-p48": "傘皆用中國紅絹為之其裙直拖地油傘皆以緑絹為之裙却短",
+  "c01-p49": "為儒者呼為班詰為僧者呼為苧姑為道者呼為八思惟",
+  "c01-p50": "班詰不知其所祖亦無所謂學舎講習之處亦難究其所讀何書",
+  "c01-p51": "但見其如常人打布之外於項上掛白線一條以此别其為儒耳",
+  "c01-p52": "由班詰入仕者則為髙上之人項上之線終身不去",
+  "c01-p53": "苧姑削髪穿黄偏袒右肩其下則繫黄布裙跣足",
+  "c01-p54": "寺亦許用瓦蓋中止有一像正如釋迦佛之狀呼為孛賴穿紅塑以泥飾以丹青外此别無像也",
+  "c01-p55": "塔中之佛相貌又别皆以銅鑄成無鐘鼔鐃鈸與幢幡寳蓋之類",
+  "c01-p56": "僧皆茹魚肉惟不飲酒供佛亦用魚肉每日一齋皆取辦於齋主之家寺中不設厨竈",
+  "c01-p57": "所誦之經甚多皆以貝葉疊成極其齊整於上寫黑字既不用筆墨不知其以何物書冩",
+  "c01-p58": "僧亦有用金銀轎扛傘柄者國王有大政亦咨訪之却無尼姑",
+  "c01-p59": "八思惟正如常人打布之外但於頭上戴一紅布或白布如韃靼娘子罟姑之狀而略低",
+  "c01-p60": "亦有宫觀但比之寺院較狹而道教者亦不如僧教之盛耳",
+  "c01-p61": "所供無别像但止一塊石如中國社壇中之石耳亦不知其何所祖也",
+  "c01-p62": "却有女道士宫觀亦得用瓦八思惟不食他人之食亦不令人見食亦不飲酒不曾見其誦經及與人功果之事",
+  "c01-p63": "俗之小兒入學者皆先就僧家教習暨長而還俗其詳莫能考也",
+  "c01-p64": "人但知蠻俗人物麤醜而甚黑殊不知居於海島村僻尋常閭巷間者則信然矣",
+  "c01-p65": "至如宫人及南棚（南棚乃府第也）婦女多有瑩白如玉者蓋以不見天日之光故也",
+  "c01-p66": "大抵一布纒腰之外不以男女皆露出胷酥椎䯻跣足雖國主之妻亦只如此",
+  "c01-p67": "國主凡有五妻正室一人四方四人其下嬪婢之屬聞有三五千亦自分等級未嘗輕出戸",
+  "c01-p68": "余每一入内見番主必與正妻同出乃坐正室金窻中諸宫人皆次第列於兩廊窻下徙倚窺視余備獲一見",
+  "c01-p69": "凡人家有女美貌者必召入内",
+  "c01-p70": "其下供内中出入之役者呼為陳家蘭亦不下一二千却皆有丈夫與民間雜處",
+  "c01-p71": "只於𩕄門之前削去其髪如北人開水道之狀塗以銀硃及塗於兩鬢之傍以此為陳家蘭别耳",
+  "c01-p72": "惟此婦可以入内其下餘人不可得而入也内宫之前後有絡繹於道途間",
+  "c01-p73": "尋常婦女椎髻之外别無釵梳頭面之飾但臂中帶金鐲指中帶金指展且陳家蘭及内中諸宫人皆用之",
+  "c01-p74": "男女身上常塗香藥以檀麝等香合成家家皆修佛事",
+  "c01-p75": "國中多有二形人每日以十數成羣行於虗場間常有招徠唐人之意反有厚饋可醜可惡",
+  "c01-p76": "番婦産後即作熱飯抺之以鹽納於陰戸凡一晝夜而除之以此産中無病且收歛常如室女",
+  "c01-p77": "余初聞而詫之深疑其不然既而所泊之家有女育子備知其事且次日即抱嬰兒同往河内澡洗尤所恠見",
+  "c01-p78": "又每見人言番婦多淫産後一兩日即與夫合若丈夫不中所欲即有買臣見棄之事",
+  "c01-p79": "若丈夫適有逺役只可數夜過十數夜其婦必曰我非是鬼如何孤眠淫蕩之心尤切然亦聞有守志者",
+  "c01-p80": "婦女㝡易老蓋其婚嫁産育既早二三十歲人已如中國四五十人矣",
+  "c01-p81": "人家養女其父母必祝之曰願汝有人要將來嫁千百箇丈夫",
+  "c01-p82": "富室之女自七歲至九歲至貧之家則止於十一歲必命僧道去其童身名曰陣毯",
+  "c01-p83": "蓋官司每歲於中國四月内擇一日頒行本國應有養女當陣毯之家先行申報官司",
+  "c01-p84": "官司先給巨燭一條燭間刻畫一處約是夜遇昏㸃燭至刻畫處則為陣毯時候矣",
+  "c01-p85": "先期一月或半月或十日父母必擇一僧或一道隨其何處寺觀往往亦自有主顧",
+  "c01-p86": "向上好僧皆為官戸富室所先貧者不暇擇也",
+  "c01-p87": "官富之家饋以酒米布帛檳榔銀器之類至有一百擔者直中國白金二三百兩之物",
+  "c01-p88": "少者或三四十擔或一二十擔隨家豐儉所以貧人家至十一歲而始行事者為難辦此物耳",
+  "c01-p89": "亦有捨錢與貧女陣毯者謂之做好事",
+  "c01-p90": "蓋一歲中一僧止可御一女僧既允受更不他許",
+  "c01-p91": "是夜大設飲食鼔樂㑹親隣門外縛一髙棚裝塑泥人泥獸之屬于其上或十餘或止三四枚貧家則無之",
+  "c01-p92": "各按故事凡七日而始撤",
+  "c01-p93": "既昏以轎傘鼔樂迎此僧而歸以綵帛結二亭子一則坐女於其中一則僧坐其中",
+  "c01-p94": "不曉其口説何語鼓樂之聲喧闐是夜不禁犯夜",
+  "c01-p95": "聞至期與女俱入房親以手去其童納之酒中",
+  "c01-p96": "或謂父母親隣各㸃於額上或謂俱嘗以口或謂僧與女交媾之事或謂無此但不容唐人見之所以莫知其的",
+  "c01-p97": "至天將明時則又以轎傘鼓樂送僧去後當以布帛之類與僧贖身否則此女終為此僧所有不可得而他適也",
+  "c01-p98": "余所見者大徳丁酉之四月初六夜也",
+  "c01-p99": "前此父母必與女同寢此後則斥於房外任其所之無復拘束隄防之矣",
+  "c01-p100": "至若嫁娶則雖有納幣之禮不過茍簡從事多有先姦而後娶者其風俗既不以為恥亦不以為怪也",
+  "c01-p101": "陣毯之夜一巷中或至十餘家城中迎僧道者交錯於途路間鼓樂之聲無處無之",
+  "c01-p102": "人家奴婢皆買野人以充其役多者百餘少者亦有一二十枚除至貧之家則無之",
+  "c01-p103": "蓋野人者山野中之人也自有種類俗呼為撞賊到城中亦不敢出入人之家",
+  "c01-p104": "城間人相罵者一呼之為撞則恨入骨髓其見輕於人如此",
+  "c01-p105": "少壯者一枚可直百布老弱者止三四十布可得",
+  "c01-p106": "秪許於楼下坐卧若執役方許登樓亦必跪膝合掌頂禮而後敢進",
+  "c01-p107": "呼主人為巴駞主母為米巴駞者父也米者母也",
+  "c01-p108": "若有過撻之則俯首受杖畧不敢動",
+  "c01-p109": "其牝牡者自相配偶主人終無與之交接之理",
+  "c01-p110": "或唐人到彼久曠者不擇一與之接主人聞之次日不肯與同坐以其曾與野人接故也",
+  "c01-p111": "或與外人交至於有姙養子主人亦不詰問其所從來蓋以其所不齒且利其得子仍可為異日奴婢也",
+  "c01-p112": "或有逃者擒而復得必於面刺以青或於項上帶鐵以錮之亦有帶於臂腿間者",
+  "c01-p113": "國中語言自成音聲雖近而占城暹人皆不通話説",
+  "c01-p114": "如以一為梅二為别三為卑四為般五為孛監六為孛監梅七為孛監别八為孛監卑九為孛監般十為荅",
+  "c01-p115": "呼父為巴駞叔伯亦呼為巴駞呼母為米姑姨嬸姆以至鄰人之尊年者亦呼為米",
+  "c01-p116": "呼兄為邦姊亦呼為邦呼弟為補溫呼舅為吃賴姑夫亦呼為孛賴",
+  "c01-p117": "大抵多以下字在上如言此人乃張三之弟則曰補溫張三彼人乃李四之舅則曰吃賴李四",
+  "c01-p118": "又如呼中國為備世呼官人為巴丁呼秀才為班詰乃呼中國官人不曰備世巴丁而曰巴丁備世呼中國之秀才不曰備世班詰而曰班詰備世",
+  "c01-p119": "大抵皆如此此其大略耳",
+  "c01-p120": "至若官府則有官府之議論秀才則有秀才之文談僧道自有僧道之語説城市村落言語各自不同亦與中國無異也"
+ },
+ "notes": {
+  "c01-p01": [
+   "Section heading: 總敘, 'General preface'. Before it the edition has two title lines: 欽定四庫全書 ('Complete Library of the Four Treasuries, made by imperial order') and 真臘風土記　元　周達觀　撰 ('Zhenla fengtu ji, written by Zhou Daguan of the Yuan').",
+   "真臘 Zhenla is the Chinese name for the country. en.wikipedia 'Chenla' says the name was still used in the 13th century by Zhou Daguan, and quotes the Ming history as saying that the country took the name 占臘 Zhanla after it conquered Champa.",
+   "甘孛智 Ganbozhi and 澉浦只 Ganpuzhi: Pelliot 1902 (p. 137, note) restores both as Kamboja or Kambuja. The readings given here and throughout are modern Mandarin pinyin for the characters, not the sounds Zhou heard.",
+   "聖朝 'our sacred dynasty' is the Yuan, under which Zhou wrote. 'Our' is supplied.",
+   "西番經: literally 'the scriptures of the Western Fan'. Pelliot (p. 137, note) says 西番 generally means the Tibetans, takes the phrase to mean texts in Sanskrit, and says he does not know which texts are meant. I leave the phrase as it stands."
+  ],
+  "c01-p02": [
+   "丁未針: a compass bearing named from two neighbouring points of the Chinese compass, 丁 ding and 未 wei. Pelliot (p. 137, note) gives it as south-south-west. en.wikipedia 'Earthly Branches' explains that a double name is the midpoint of its two points and gives 丙午 as 172.5°; counting on in the same steps of 15° puts 丁未 at 202.5°, but that sum is mine.",
+   "閩 Min and 廣 Guang are regional names; the passage names no ports. en.wikipedia 'Zhou Daguan' glosses the route as passing Fuzhou, Guangzhou, Quanzhou and Hainan, none of which the passage names. 'Of those beyond the sea' follows 海外諸州 word for word; which prefectures are meant is not said.",
+   "港口 gangkou is 'ports' here and in passage 8, where Chinese ports are meant; in passage 4 the same word is 'the mouth of the channel', the river mouth of passage 3. 港 alone stays 'channel' (terms list).",
+   "七洲洋 Qizhou yang, 'Sea of the Seven Islands': Pelliot (p. 138) translates 'the sea of the Paracels'. 交趾洋 Jiaozhi yang: his note says it reached down the coast of what was then Annam and is not quite the Gulf of Tonkin.",
+   "占城 Zhancheng is Champa: en.wikipedia 'Champa' gives Zhancheng (占城) as its name in Chinese records.",
+   "真蒲 Zhenpu: Pelliot (p. 138, note) places it near Baria or Cap Saint-Jacques, without certainty; en.wikipedia 'Zhou Daguan' gives Bà Rịa.",
+   "'Of that country': the Chinese has only 其境 'its border'. That the border of Zhenla is meant is my inference from what follows; Pelliot reads the same."
+  ],
+  "c01-p03": [
+   "坤申針: the bearing between the points 坤 kun and 申 shen. Pelliot (p. 138, note) gives a bearing a little west of south-west; by the same reckoning as in passage 2 it would be 232.5°, again my sum.",
+   "崑崙洋 Kunlun yang: Pelliot (p. 138, note) says Kunlun in the narrow sense is the Poulo Condor group of islands, and that this sea reached further north than the islands.",
+   "港 gang is a harbour or a navigable channel. Here it is the mouths by which ships enter the river; the passage does not name the river. Pelliot translates 'les bouches' and, with Aymonier, takes the fourth to be the one at My Tho; en.wikipedia 'Zhou Daguan' names the river as the Mekong. 'Channel' is the English of unit zhenla-2.",
+   "數十 'several tens' is kept as the source has it."
+  ],
+  "c01-p04": [
+   "查南 Chanan: Pelliot (p. 138, note) reports Aymonier's identification with Kampong Chhnang, finds it likely but not proved, and does not rule out Phnom Penh. en.wikipedia 'Zhou Daguan' gives Kampong Chhnang.",
+   "順水 'with the current in one's favour', although the boat is going upriver: Pelliot's note (p. 138) explains that the tide is felt far up the Mekong and that at high water the flow of the arm leading to the lake is reversed.",
+   "屬郡 shujun: a 郡 is a Chinese commandery. 'Dependent province' follows the heading 屬郡 'Dependent provinces' in unit zhenla-4."
+  ],
+  "c01-p05": [
+   "⟨?Ganbang⟩: the name is doubtful. I read 其地曰干傍，取城五十里, with 取 as 'making for' the city, which is how the plain Wikisource text punctuates it. VM's source record lists the name as 干傍取. Pelliot (p. 139, long note) writes 'Kan-p'ang (ts'iu)', restores the first part as kampong, says that no dictionary known to him gives 取 the sense 'distant from', and in the end also leaves 取 out of the name.",
+   "半路村 and 佛村 are translated, not transcribed: 'halfway village' and 'Buddha village'. Pelliot (p. 138, note) offers only guesses for where they were.",
+   "淡洋 Dan yang, 'freshwater sea': Pelliot (p. 139, note) says it is 'evidently' the Tonlé Sap, the Great Lake. Units zhenla-2 and zhenla-3 have the longer form 淡水洋, 'the Freshwater Sea'.",
+   "里 li is the Chinese measure of distance by road. en.wikipedia 'Chinese units of measurement' says the length of the old units has varied over time; it is not converted here.",
+   "城 'the walled city' is the capital described in passages 10 to 23."
+  ],
+  "c01-p06": [
+   "諸番志 Zhufan zhi: Pelliot (p. 140, note) calls it the 'Description of the Barbarians', the work of a superintendent of trade at Quanzhou in the 13th century whose name he writes Tchao Jou-koua, and says that its first chapter gives the country as measuring more than 7,000 li. en.wikipedia 'Zhu Fan Zhi' (revision 1384438184, read by the second reader on 23 December 2026) gives the author as Zhao Rukuo (1170 to 1231), supervisor of maritime trade at Quanzhou, and says the book was finished around 1225.",
+   "暹羅 Xianluo: Pelliot translates 'Siam'.",
+   "番禺 Panyu: Pelliot (p. 140, note) found nothing about a country of this name and knows it only as the name of a district of Canton and, earlier, of that city. Canton does not lie ten days south of Cambodia, so the name as used here is not identified.",
+   "The directions and the days of travel are given as the source has them."
+  ],
+  "c01-p07": [
+   "索多 Suoduo: Pelliot's text has the name in the form he writes Souo-tou, and his note (p. 140) says that the histories printed in the reformed spelling of the Qianlong period write 索多. The plain Wikisource text has 唆都. Pelliot identifies him with the Sagatou or Sogatou of Marco Polo, and notes (p. 140) that Polo dates the expedition to 1278 while the Mémoires sur l'Annam give 1282 to 1283. en.wikipedia 'Champa' says the Yuan campaign against Champa led by General Sogetu began in February 1283, and that before it Kublai Khan had ordered a mobile secretariat (xingsheng) set up in Champa.",
+   "置省 'set up a province': 省 is the Yuan word for a provincial government. Pelliot translates 'was charged with bringing order to Champa'. I keep 'set up a province' because the text has 置省.",
+   "虎符百戸, 金牌千戸: an officer over a hundred households who held a tiger tally, and an officer over a thousand households who held a gold tablet. The tally and the tablet were tokens of command (Pelliot, p. 140, notes). The plain Wikisource text reads 萬戶 'ten thousand households' for the first; the Siku text and Pelliot's text have 百戸.",
+   "The subject of 'sent' is taken to be Suoduo; the Chinese does not repeat it. 本國 'this country' is Zhenla."
+  ],
+  "c01-p08": [
+   "元貞 Yuanzhen and 大徳 Dade are the two reign periods of Temür Khan, Emperor Chengzong of Yuan: 1295 to 1297 and 1297 to 1307 (en.wikipedia 'Temür Khan'). 乙未 yiwei and 丙申 bingshen are years of the sixty-year cycle; Pelliot (pp. 140 and 141) gives them as 1295 and 1296.",
+   "Months and days are those of the Chinese calendar and are not converted.",
+   "明州 Mingzhou is the former name of Ningbo (en.wikipedia 'Ningbo'). 聖天子 'the sacred Son of Heaven' is the Yuan emperor; the envoy is not named.",
+   "'Did we arrive': the Chinese does not say where; the country or its capital is understood.",
+   "遂得臣服: the Chinese has no subject. I take it that the mission obtained the country's submission; Pelliot reads 'we obtained homage'. The claim is Zhou's."
+  ],
+  "c01-p09": [
+   "The dingyou year of Dade is 1297 (Pelliot, p. 141).",
+   "四明 Siming: en.wikipedia 'Ningbo' says Ningbo was known as Mingzhou or Siming, and that the Siming Mountains run through it."
+  ],
+  "c01-p10": [
+   "Section heading: 城郭, 'The walled city'.",
+   "州城 zhoucheng is literally 'the prefectural city', the Chinese term for a walled seat of government; Zhou uses it for the capital. Pelliot's note (p. 141) takes it to be Angkor Thom; en.wikipedia 'Zhou Daguan' gives Yaśodharapura (Angkor Thom).",
+   "門各兩重 'each gate is double', literally 'of two layers'. Pelliot translates 'each flanked by two side gates'. I keep the plain sense of 重.",
+   "Twenty li round is Zhou's figure. en.wikipedia 'The Customs of Cambodia' remarks that his measures of length and distance are often less than exact."
+  ],
+  "c01-p11": [
+   "各有 'on each of the two sides … fifty-four': so the Siku text. Pelliot's note (p. 141) reckons fifty-four on each side and 108 in all. The plain Wikisource text reads 共有, 'fifty-four in all'.",
+   "The stone gods and the snake: en.wikipedia 'Angkor Thom' describes the causeways before the city gates as having a row of devas on one side and a row of asuras on the other, each row holding a naga.",
+   "枚 mei is the counter Zhou uses for the statues; he uses the same counter for slaves in passage 102."
+  ],
+  "c01-p12": [
+   "拔 is 'to pull'. Pelliot has 'hold back with the hand'."
+  ],
+  "c01-p13": [
+   "⟨?west⟩: the Siku text reads 面向西方 'faces turned to the west', and so did Pelliot's text; his note (p. 142) calls the sentence ambiguous and at odds with the monuments, whose gates carry four faces. The plain Wikisource text reads 面向四方 'facing the four directions', and 西 and 四 are easily confused. I translate the Siku text as it stands.",
+   "The words could also be divided 佛頭五面, 'Buddha heads with five faces'. I follow the division 佛頭五，面向…, 'five heads, their faces turned…', as Pelliot does."
+  ],
+  "c01-p14": [
+   "丈 zhang is a Chinese measure of length of ten 尺 chi (en.wikipedia 'Chinese units of measurement'); it is not converted.",
+   "'High' is supplied: the Siku text has only 可二丈 'about two zhang'. The plain Wikisource text has 高可二丈, and Pelliot translates 'high'.",
+   "女墻 nüqiang, literally 'women's wall', is the Chinese word for the battlemented parapet of a city wall."
+  ],
+  "c01-p15": [
+   "桄榔 guanglang: a palm. Pelliot's note (p. 142) names it Caryota ochlandra. I keep the Chinese name.",
+   "坡子 'slope': Pelliot translates 'ramp', and his note (p. 141) quotes a modern description of the wall as resting on an inner bank of earth. 厚 'thick' is the measure Zhou gives."
+  ],
+  "c01-p16": [
+   "四方各有石塔一座: 四方 is 'the four sides' or 'the four quarters'. Pelliot translates 'at the four corners'; en.wikipedia 'Angkor Thom' says a corner shrine, Prasat Chrung, stands at each corner of the city. I keep the plain sense of 四方.",
+   "斬趾 is the punishment of cutting off the toes."
+  ],
+  "c01-p17": [
+   "國 guo means both the state and its capital. Here the city is meant; Pelliot's note (p. 142) says the same, after Aymonier.",
+   "金塔 'gold tower': 金 is 'gold' or 'golden'; whether solid, plated or gilded is not said. In Pelliot's note (p. 142) Finot calls it 'almost certainly' the Bayon, and Aymonier adds that the Bayon is not exactly at the centre. en.wikipedia 'Angkor Thom' places the Bayon at the centre of the city.",
+   "塔 ta is the Chinese word for a pagoda or stupa; 'tower' is used in all four units.",
+   "石屋 'stone chambers': 屋 is a room or building and 間 its counter. Pelliot's text gave 'hundreds' where the Siku text has 百餘 'more than a hundred'."
+  ],
+  "c01-p18": [
+   "銅 tong is copper or bronze; Pelliot has 'a tower of copper'. In his note (p. 142) Finot says 'doubtless the Baphuon'; en.wikipedia 'Baphuon' also applies Zhou's 'Tower of Bronze' to that temple.",
+   "十數間 'ten or more': the plain Wikisource text has 數十 'several tens'.",
+   "國主 guozhu, 'lord of the country', is Zhou's usual word for the king: 'the ruler' in all four units."
+  ],
+  "c01-p19": [
+   "The gold tower in the ruler's quarters: Pelliot's note (p. 143) and en.wikipedia 'Phimeanakas' take it to be the Phimeanakas, inside the royal palace.",
+   "自來 is taken as 'all along, always'. Pelliot translates 'since their coming'.",
+   "富貴真臘 'rich and noble Zhenla' is given as a saying of the merchants. 'I suppose' renders 想: the link is Zhou's guess."
+  ],
+  "c01-p20": [
+   "The stone tower outside the south gate: in Pelliot's note (p. 143) Finot suggests Phnom Bakheng, and Aymonier that hill's temple or a brick tower at its foot. Not settled.",
+   "魯般 Lu Ban is a Chinese figure, not a Cambodian one: a master carpenter of antiquity revered as the patron of builders (en.wikipedia 'Lu Ban', which dates him c. 507 to 444 BC). 俗傳 marks the story as popular tradition."
+  ],
+  "c01-p21": [
+   "The 'tomb of Lu Ban': In Pelliot's note (p. 143) Finot (L. F.) says one can hardly see in it anything other than Angkor Wat, and that only the distances differ, Zhou's figures being probably wrong; Aymonier (E. A.) also takes it for Angkor Wat and puts it a kilometre rather than a li from the south gate. en.wikipedia 'Angkor Thom' puts the entrance to Angkor Wat 1.7 km south of the city's south gate."
+  ],
+  "c01-p22": [
+   "池 chi is a pool or reservoir; 'lake' is used because of the size given. In Pelliot's note (p. 144) Finot (L. F.) and Aymonier (E. A.) identify the East Lake with the dried reservoir now called the East Baray, with the Mebon temple at its centre; Aymonier says that Zhou's distance and circuit are far too large.",
+   "The reclining bronze figure: en.wikipedia 'West Mebon' (revision 1367179370) records that a large bronze of the reclining Vishnu was found in 1936 at the West Mebon, the temple in the West Baray. That page holds that Zhou described this image, mistaking the Vishnu for a Buddha and the West Mebon for the East Mebon. That is the page's view; Zhou's own text names the East Lake.",
+   "The plain Wikisource text adds after this sentence 味如中國酒易醉人, 'it tastes like Chinese wine and easily makes people drunk'. The Siku text lacks these words; Pelliot's note (p. 144) quotes them from another work of Zhou's."
+  ],
+  "c01-p23": [
+   "The North Lake: in Pelliot's note (p. 144) Aymonier identifies it with the dried reservoir round the small temple of Neak Pean; en.wikipedia 'Neak Pean' says Zhou Daguan refers to Neak Pean."
+  ],
+  "c01-p24": [
+   "Section heading: 宫室, 'Palaces and houses'.",
+   "府第 fudi: the residences of men of rank; 'the great houses' is the English of units zhenla-2 to zhenla-4.",
+   "近門 'near the gate': the Siku text does not say which gate. The plain Wikisource text reads 近北門 'near the north gate'. Pelliot translates 'counting from the outer gate, it is five or six li round'. I keep 'near the gate'.",
+   "正室 is the principal building or chamber. Pelliot translates 'the private apartments'."
+  ],
+  "c01-p25": [
+   "⟨?bridge⟩: the Siku text reads 橋柱 'bridge pillars', and Pelliot's text had the same ('les piles du pont'). The plain Wikisource text reads 梁柱 'beams and pillars', which fits a description of the palace better. I translate the Siku text.",
+   "⟨?roofs⟩: 屋頭 is literally 'the heads of the buildings'. Pelliot translates 'the body of the buildings'. The plain Wikisource text reads 屋頗壯觀 'the buildings are rather grand', so 頭 may be a miscopying of 頗.",
+   "稍有規模: 'with some degree of plan'. Pelliot turns it the other way, 'without great symmetry'; the two come to much the same.",
+   "複道 is a covered passage or one on two levels."
+  ],
+  "c01-p26": [
+   "莅事處: the place where business is dealt with. Pelliot has 'the council hall'. 'He' is the ruler, understood from the context.",
+   "The plain Wikisource text divides the words differently (金窗，欞左右方柱…). I read 金𥦗欞 together as a gold window lattice, as Pelliot does."
+  ],
+  "c01-p27": [],
+  "c01-p28": [
+   "卧其上 'lies at the top of it': so the Siku text and Pelliot. The plain Wikisource text reads 卧其下 'lies below it'.",
+   "土人皆謂 'the local people all say': what follows in passages 28 to 30 is reported, not seen. en.wikipedia 'Phimeanakas' retells the legend from this passage.",
+   "土地主 'lord of the soil': 土地 is also the Chinese name for the local god of the soil.",
+   "係女身 'it has a woman's body': Pelliot joins this to the next sentence, 'it appears every night in the form of a woman'."
+  ],
+  "c01-p29": [
+   "The wording of the Siku text is awkward here (每夜則見國主則…). I divide it 每夜則見，國主則先與之同寢, as the plain Wikisource text punctuates.",
+   "二鼔 'the second drum' is the second of the watches into which the night was divided. That it is the ruler who comes out is not stated; the sense requires it, and Pelliot reads the same."
+  ],
+  "c01-p30": [
+   "番王 fanwang, 'the native king': 番 fan is the Chinese word for non-Chinese peoples and here means 'of this country'. He is the same person as 國主 'the ruler' in the passages before. Unit zhenla-2 has 'the native people' for 番人."
+  ],
+  "c01-p31": [
+   "國戚 guoqi: the ruler's relatives, properly those by marriage. Pelliot has 'princes'.",
+   "周圍皆用草蓋: literally 'all round, thatch is used for all the roofing'. Pelliot takes it of the outbuildings.",
+   "正寢 is the main chamber of a house; Pelliot has 'the private apartment'."
+  ],
+  "c01-p32": [],
+  "c01-p33": [
+   "Section heading: 服飾, 'Dress'.",
+   "椎髻 chuiji, 'mallet knot': hair bound up in a knot on the head. Pelliot's note (p. 145) says the phrase was used of foreigners with some scorn.",
+   "袒裼 is to bare the upper body.",
+   "布 bu is cloth of plant fibre as against silk."
+  ],
+  "c01-p34": [
+   "打布 'to wear a cloth': 打 is the text's verb for wearing the wrapped waist cloth. en.wikipedia 'The Customs of Cambodia' says some of Zhou's words seem to show the influence of his Wenzhou dialect; it does not name this one.",
+   "兩 liang is a Chinese weight, one sixteenth of a 斤 jin (en.wikipedia 'Chinese units of measurement'); it is not converted. Pelliot's text gave 'two and three ounces'; the Siku text and the plain Wikisource text have 三四兩 'three or four liang'."
+  ],
+  "c01-p35": [
+   "西洋 Xiyang, 'the Western Ocean': Pelliot translates 'the seas of the West', and his note (p. 146) cites later reports of fine cloths coming from India and Bengal. Which lands Zhou meant is not said."
+  ],
+  "c01-p36": [
+   "人惟國主: I read 人 with what follows, 'among the people only the ruler'. The plain Wikisource text has no 人 here.",
+   "純花布: cloth covered with a flower pattern. Pelliot has 'closely patterned', and says (p. 147, note) that he is not sure of the exact sense of the three cloth names in passages 36 and 41.",
+   "金剛 jingang: the guardian figures of Buddhist temples who hold the vajra. Pelliot restores 'vajradhara'."
+  ],
+  "c01-p37": [
+   "⟨?crown of his head⟩: the Siku text and the plain Wikisource text read 頂上 'on the top of the head'. Pelliot translates 'on the neck', which answers to 項上, and about three jin of pearls suit the neck better. 頂 and 項 are easily confused. I translate the Siku text.",
+   "斤 jin is a Chinese weight of sixteen 兩 liang (en.wikipedia 'Chinese units of measurement'); it is not converted."
+  ],
+  "c01-p38": [
+   "手足 'hands and feet' is taken as wrists and ankles, since bracelets are worn there; Pelliot does the same.",
+   "金鐲 'gold bracelets' is one word in the Chinese for what he wears on wrists, ankles and fingers; 'bracelets' and 'rings' divide it. Only the rings, 指展, are said to be set with stones (指展上皆嵌). Pelliot reads the same.",
+   "指展 zhizhan: finger rings. Pelliot's note (p. 147) calls it a rather rare name; the plain Wikisource text has the usual 指環.",
+   "猫兒眼睛石: 'cat's-eye stone', a gem."
+  ],
+  "c01-p39": [
+   "紅藥 'red drug': a red dye; what it was is not said."
+  ],
+  "c01-p40": [],
+  "c01-p41": [
+   "官人 guanren 'officials': Pelliot translates 'the people of the palace', which answers to 宫人. The Siku text and the plain Wikisource text have 官人.",
+   "踈花布 and 兩頭花布: 'sparse-flower cloth' and 'two-head-flower cloth'. I take 兩頭 as 'the two ends' of the cloth; Pelliot has 'two groups of patterns' and says he is not sure."
+  ],
+  "c01-p42": [
+   "唐人 Tangren, 'people of Tang', is Zhou's word for the Chinese; 'Chinese' is used from here on, as in the other units.",
+   "Pelliot reads this as one past case ('a newly arrived Chinese wore…'). I take 雖 'although, even if' as general.",
+   "暗丁八殺 anding basha: in Pelliot's note (p. 147) Finot compares anding with the Khmer for 'not to know' and can only guess at basha. Not settled.",
+   "體例 is the established form or rule."
+  ],
+  "c01-p43": [
+   "Section heading: 官屬, 'Officials'.",
+   "丞相, 將帥 and 司天 are Chinese titles: chief minister, general and court astronomer. Zhou says the local titles are different and does not give them. 'As ours' is supplied."
+  ],
+  "c01-p44": [
+   "否則亦納女為嬪: the subject is left out. I take it that officials who are not royal kin give a daughter to the ruler as a concubine; Pelliot reads the same."
+  ],
+  "c01-p45": [
+   "轎 jiao and 轎扛 jiaogang: 'litter' and 'litter pole', the English of unit zhenla-4, where the section 車轎 describes it as a cloth slung from one bent pole. The Siku text writes 扛 and the plain Wikisource text 杠. 傘柄 is the handle of a parasol.",
+   "Pelliot's text had one grade fewer: it lacks the grade with two gold-handled parasols."
+  ],
+  "c01-p46": [],
+  "c01-p47": [
+   "巴丁 bading: Pelliot's note (p. 148) suggests 'perhaps' the Old Khmer mratan, 'lord'. 暗丁 anding: he suspects it was added here from passage 42. 厮辣的 siladi: he says no restoration has been found.",
+   "'From the gold-handled parasol upwards' renders 金傘柄以上官."
+  ],
+  "c01-p48": [
+   "絹 juan is a plain silk; Pelliot has 'taffeta'. 裙 'skirt' is the hanging edge of the parasol; Pelliot has 'fringes'."
+  ],
+  "c01-p49": [
+   "Section heading: 三教, 'The three teachings', the Chinese name for Confucianism, Buddhism and Daoism together. Zhou sorts what he saw under these three Chinese heads; en.wikipedia 'The Customs of Cambodia' says he wrongly described local Hindu devotees in Chinese terms as Confucians or Daoists.",
+   "班詰 banjie: Pelliot writes Pan-k'i. In his note (p. 148) Aymonier and Finot say they are 'evidently' the pandits, and Finot and Pelliot identify them with the Brahmins.",
+   "苧姑 zhugu: Pelliot (p. 148, note) says they are evidently the Buddhist monks, and that the name is found in Siam as an older word for monks, which he writes Chau kou.",
+   "八思惟 basiwei: Pelliot (pp. 149 and 150, long note) weighs several guesses and inclines to Finot's, the Pāśupatas, a Shaivite sect, while calling his own argument fragile. Not settled.",
+   "道 dao: 'followers of the Way' here; 'Daoist' in 僧道 'a monk or a Daoist' (passage 82)."
+  ],
+  "c01-p50": [
+   "所祖: whom they follow as founder or master. Pelliot translates 'whom they worship'. I keep the sense of 祖, 'to take as one's ancestor'. 'I' is supplied here and in passage 51; the Chinese has no subject."
+  ],
+  "c01-p51": [
+   "The white thread: Pelliot's note (p. 148) says it is the Brahmins' cord."
+  ],
+  "c01-p52": [],
+  "c01-p53": [],
+  "c01-p54": [
+   "孛賴 bolai: Pelliot (p. 149, note) says it 'certainly' answers to Prah, and compares later Chinese word lists that write the Siamese and other words for 'Buddha' in the same way.",
+   "丹青 danqing, 'cinnabar red and blue-green', is also the general word for painting in colours."
+  ],
+  "c01-p55": [
+   "幢幡寳蓋 are the banners, streamers and jewelled canopies of a Chinese Buddhist temple."
+  ],
+  "c01-p56": [
+   "酒 jiu is any fermented drink; 'wine' in all four units.",
+   "齋 zhai is the monks' meal; 齋主 zhaizhu is the lay person who provides it. Pelliot has 'host'."
+  ],
+  "c01-p57": [
+   "貝葉 beiye: palm leaves used to write on. 'I' is supplied."
+  ],
+  "c01-p58": [
+   "國王 guowang 'the king' is the same person as 國主 'the ruler'; the plain Wikisource text has 國主 here."
+  ],
+  "c01-p59": [
+   "罟姑 gugu: the tall headdress of Mongol noblewomen (en.wikipedia 'Gugu hat'). 韃靼 Dada, 'Tartar', is Zhou's word for the Mongols here; Pelliot has 'Tartar women'. 娘子 are married women or ladies."
+  ],
+  "c01-p60": [
+   "宫觀 gongguan is the Chinese word for Daoist temples, 寺院 siyuan for Buddhist ones."
+  ],
+  "c01-p61": [
+   "社壇 shetan: the altar of the god of the soil in China. Pelliot's note (pp. 150 and 151) says the idea the text at once suggests is that the stone was a linga; that is his reading, not Zhou's word."
+  ],
+  "c01-p62": [
+   "女道士: literally 'female Daoist priests', women of this order.",
+   "功果 gongguo: rites performed to earn merit for someone. The plain Wikisource text has 功課 'set devotions'. 'I' is supplied."
+  ],
+  "c01-p63": [
+   "還俗 'return to lay life' is the Chinese term for leaving the order of monks."
+  ],
+  "c01-p64": [
+   "Section heading: 人物, 'The people'.",
+   "蠻 man is the old Chinese name for the non-Chinese peoples of the south (Pelliot, p. 151, note: 'all the barbarians of the South'); the English has 'barbarians', as unit zhenla-4 has 'a barbarian' for 蠻人, and this note carries 'of the south'.",
+   "I read passages 64 and 65 as one argument: people think all these southerners coarse and dark; that is true of the common sort, but not of the women of the palace and the great houses. That the 'people' who think so are people in China is my inference. Pelliot reads differently: 'The inhabitants know only the customs of the Man; they are coarse and very dark; whether they live in distant villages of the islands or in the busiest streets, it is all one.' I keep my reading because 人但知…殊不知…則信然矣，至如… is the pattern 'people know only … they do not realise that … is indeed so, whereas …'."
+  ],
+  "c01-p65": [
+   "The words in round brackets are a small double-line note in the source, typed {{DL|南棚乃|府第也}}; the brackets （） are added in the source file to mark it and are not in the edition.",
+   "南棚 nanpeng: explained only by that note. Pelliot (p. 151, note) repeats the gloss and offers no restoration."
+  ],
+  "c01-p66": [
+   "胷酥 xiongsu: 酥 is curd or butter, and the phrase is a set one for a soft white breast. Pelliot has 'breast white as milk'.",
+   "不以男女 'whether men or women'; the plain Wikisource text has 不論男女."
+  ],
+  "c01-p67": [
+   "四方四人: one wife for each of the four quarters.",
+   "聞 'I heard': the figure of three to five thousand is hearsay."
+  ],
+  "c01-p68": [
+   "番主 fanzhu 'the native ruler' is the same person as 國主.",
+   "The sentence can also be divided 'each time I went into the palace, I saw that the native ruler always came out…'; Pelliot divides it so. The sense is the same.",
+   "余備獲一見 'I got a full sight': what he saw is, by the context, the palace women."
+  ],
+  "c01-p69": [
+   "召 is 'to summon'. Pelliot has 'does not fail to bring her to the palace'."
+  ],
+  "c01-p70": [
+   "陳家蘭 chenjialan: Pelliot's note (p. 152) gives two guesses, from Cabaton and Aymonier, and settles on neither. Not identified."
+  ],
+  "c01-p71": [
+   "𩕄門 is a form of 顖門 (so the plain Wikisource text), the soft spot at the top front of the skull. 'The top of the forehead' is the English of unit zhenla-2, and Pelliot has the same.",
+   "⟨?open the waterway⟩: 開水道 is translated word for word. Pelliot (p. 152, note) says he does not know what custom is meant and that later editors left the phrase out, and, with 'perhaps', suggests the change of hairstyle required of young Tartars when they marry. Who the 北人 'northerners' are is not said.",
+   "銀硃 yinzhu is vermilion."
+  ],
+  "c01-p72": [
+   "The subject of the last sentence is not stated; I take it to be the chenjialan, as Pelliot does."
+  ],
+  "c01-p73": [
+   "頭面 are ornaments for the head. 指展: rings, as in passage 38."
+  ],
+  "c01-p74": [
+   "修佛事 is to perform Buddhist rites. Pelliot has 'all worship the Buddha'."
+  ],
+  "c01-p75": [
+   "二形人 erxing ren, 'people of two forms', is a Chinese term for a person with the marks of both sexes. Pelliot translates 'mignons' (catamites); en.wikipedia 'Zhou Daguan' describes them as people who did not follow the usual roles of men and women. I keep the literal term.",
+   "虗場: 虗 stands for 墟 (so the plain Wikisource text); 墟場 is a market ground.",
+   "反有厚饋: 反 'on the contrary' shows that it is they who give the presents. Pelliot translates 'in return for rich presents'. I keep the sense of 反.",
+   "'Ugly and detestable' is Zhou's own judgement."
+  ],
+  "c01-p76": [
+   "Section heading: 産婦, 'Women after childbirth'.",
+   "番婦 fanfu: the women of this country; 番 as in passage 30.",
+   "抺之以鹽 'rubbed with salt': the plain Wikisource text has 拌 'mixed'.",
+   "室女 shinü: a girl still living in her parents' house, unmarried. It is the heading of the next section."
+  ],
+  "c01-p77": [
+   "所泊之家 is the household where he was put up; 泊 is properly 'to moor'."
+  ],
+  "c01-p78": [
+   "見人言 'I found people saying': hearsay.",
+   "買臣 Maichen is Zhu Maichen. Pelliot's note (p. 153) tells the story: a woodcutter of the Han whose wife left him because she could not bear his poverty; he later rose to high office and would not take her back. So 'the story of Maichen being cast off' means that the wife leaves the husband."
+  ],
+  "c01-p79": [
+   "鬼 gui is a ghost or spirit of the dead. 守志 is the Chinese phrase for a wife who keeps faith with an absent or dead husband. 聞 'I heard': hearsay."
+  ],
+  "c01-p80": [],
+  "c01-p81": [
+   "Section heading: 室女, 'Girls at home'.",
+   "千百箇丈夫 'a thousand, a hundred husbands' is kept as the source has it. Pelliot turns it 'may a hundred and a thousand husbands ask for you in marriage'."
+  ],
+  "c01-p82": [
+   "陣毯 zhentan: Pelliot (p. 153, note) says it is certainly a transcription and that the original word has not been restored. The same note reports Aymonier's view that the Chinese living in Cambodia made the story up around some rite of coming of age; Pelliot grants some embroidery but thinks there may be a core of truth.",
+   "僧道 'a monk or a Daoist': in Zhou's terms a zhugu or a basiwei (passage 49).",
+   "止於十一歲 'only at eleven': passage 88 gives the reason."
+  ],
+  "c01-p83": [
+   "官司 guansi: the office or officials in charge. Pelliot has 'the mandarin'.",
+   "中國四月 is the fourth month of the Chinese calendar."
+  ],
+  "c01-p84": [],
+  "c01-p85": [
+   "主顧 zhugu is a regular customer or patron. It is not the same word as 苧姑 zhugu, 'monks' (passage 49); the two have the same pinyin without tones, so the reading is left out of the English here. The Chinese does not say who 'has' it; Pelliot takes it that some of the monks have a regular clientele.",
+   "先期 'before the date': the day fixed in passage 83."
+  ],
+  "c01-p86": [],
+  "c01-p87": [
+   "擔 dan is a load carried on a shoulder pole; en.wikipedia 'Chinese units of measurement' lists it as a weight of 100 jin, the picul. Pelliot has 'piculs'. It is not converted.",
+   "白金 baijin, 'white metal', is silver; Pelliot has 'taels of Chinese silver'. 檳榔 binglang: Pelliot has 'areca'; unit zhenla-4 has 'areca palm' for the tree."
+  ],
+  "c01-p88": [],
+  "c01-p89": [
+   "I take 捨錢與貧女 as 'give money to poor girls'; the plain Wikisource text makes the givers 富家 'rich families'. Pelliot translates differently: 'there are also priests who refuse money and perform the zhentan with poor girls'. 捨 can mean 'give up' as well as 'give as alms', but 與 'to' marks the girls as receiving, so I keep my reading."
+  ],
+  "c01-p90": [
+   "御 yu is a formal word for a man taking a woman."
+  ],
+  "c01-p91": [
+   "髙棚: a raised stand of lashed poles; 'stand' is the English of unit zhenla-2 for 棚."
+  ],
+  "c01-p92": [
+   "各按故事: 'each according to old practice'. 故事 can also mean 'old stories', so the words could mean that each figure shows a tale. Pelliot has 'this is an old custom'."
+  ],
+  "c01-p93": [],
+  "c01-p94": [
+   "不曉其口説何語: the Chinese has no subject for 'speak', and 'I' is supplied. Pelliot has 'one does not know what they say to each other'.",
+   "犯夜 is to break the rule against going about at night."
+  ],
+  "c01-p95": [
+   "聞 'I heard': what happens in the room is hearsay, as passage 96 says outright.",
+   "納之酒中 'puts it into wine': 之 'it' is not defined. Pelliot takes it as the hand: 'then dips his hand in wine'."
+  ],
+  "c01-p96": [],
+  "c01-p97": [
+   "贖身 is 'to redeem the person', the Chinese term for buying someone out of bondage."
+  ],
+  "c01-p98": [
+   "The dingyou year of Dade is 1297 (Pelliot, p. 155); the month and day are of the Chinese calendar. This is the one place in the section where Zhou says what he saw himself. Passage 96 shows that he did not see what was done in the room."
+  ],
+  "c01-p99": [],
+  "c01-p100": [
+   "納幣 nabi, 'presenting the silks', is a step of a Chinese betrothal; Pelliot's note (p. 155) says the phrase came to mean concluding a marriage."
+  ],
+  "c01-p101": [],
+  "c01-p102": [
+   "Section heading: 奴婢, 'Slaves', literally 'male and female slaves'.",
+   "野人 yeren, 'people of the wilds': 'wild people', as in the heading of the next section (unit zhenla-2). Pelliot has 'sauvages'.",
+   "枚 mei: Zhou counts the slaves with the counter for objects, as Pelliot's note (p. 156) points out."
+  ],
+  "c01-p103": [
+   "撞賊 zhuang zei: 撞 zhuang is the name; 賊 'thief, robber' is a Chinese word of abuse joined to it. In Pelliot's note (p. 156) Finot compares the Tchong, a people of the mountains west of the Great Lake. Not settled.",
+   "到城中亦不敢出入人之家: Pelliot has 'brought into the town, they do not dare show themselves outside'. I follow the Chinese word for word."
+  ],
+  "c01-p104": [],
+  "c01-p105": [
+   "布 'cloths' are pieces of cloth used as the measure of price (Pelliot, p. 156, note: 'piece of cloth'). The size of a piece is not given."
+  ],
+  "c01-p106": [
+   "楼下 'under the upper floor': Pelliot's note (p. 156) says Cambodian houses are built on piles. The source writes both 楼 and 樓 in this passage.",
+   "合掌 is joining the palms; 頂禮 is the bow with the head to the earth, in the English of unit zhenla-2."
+  ],
+  "c01-p107": [
+   "巴駞 batuo and 米 mi: see passage 115. In Pelliot's note (pp. 156 and 157) Finot says that the modern Khmer for 'father' is another word but that patau is found in the dialects of the hill peoples with the sense 'chief', and that mi or mè is 'mother' in most of those dialects."
+  ],
+  "c01-p108": [],
+  "c01-p109": [
+   "牝牡 are the words for female and male animals; Zhou uses them of the slaves (so Pelliot, p. 156, note)."
+  ],
+  "c01-p110": [
+   "久曠: long without a wife or woman. 不擇 'not choosing': not particular."
+  ],
+  "c01-p111": [
+   "其所不齒: 'what he does not count worth mention'. Whether this is the woman, the father or the whole matter is not said; Pelliot takes it as the father, 'since he does not count'."
+  ],
+  "c01-p112": [
+   "刺以青: marked by pricking in blue-black. 錮 is to shackle."
+  ],
+  "c01-p113": [
+   "Section heading: 語言, 'Language'.",
+   "雖近 'though near': I take it of the neighbouring peoples. Pelliot takes it of the sounds: 'although the sounds are fairly close (to those of their own language)'. The Chinese allows both.",
+   "暹人 Xianren: 'the people of Xian', as in units zhenla-3 and zhenla-4; Pelliot translates 'Siam'. 暹羅 Xianluo is the longer form (passage 6)."
+  ],
+  "c01-p114": [
+   "The readings are modern Mandarin pinyin for the characters Zhou chose; they are not the sounds he heard. In Pelliot's note (pp. 156 and 157) Finot sets beside them the modern Khmer muy, pi, bei, buon, pram, pram muy, pram pil, pram bei, pram buon, dap. en.wikipedia 'Khmer numerals' says the modern numbers six to nine are formed from five plus one to four.",
+   "⟨?bojian⟩: the Siku text and Pelliot's text have 孛監; the plain Wikisource text has 孛藍 bolan throughout, which is nearer to pram."
+  ],
+  "c01-p115": [
+   "叔伯 are a father's younger and elder brothers; 姑 a father's sister; 姨 a mother's sister; 嬸姆 the wives of a father's younger and elder brothers."
+  ],
+  "c01-p116": [
+   "⟨?bolai⟩: the Siku text reads 姑夫亦呼為孛賴, 'is also called bolai', but 亦 'also' calls for the same word as before, chilai. Pelliot's text had the same fault; he corrected it to chilai and suggested (p. 157, note) that 孛賴 came in from the name of the Buddha image in passage 54. The plain Wikisource text reads 吃賴 and lists more kinsmen (姑夫、姊夫、姨夫、妹夫). I translate what the Siku text has.",
+   "舅 jiu is a mother's brother; 姑夫 is the husband of a father's sister. Pelliot (p. 157, note), after quoting Finot's comparison with modern Khmer, says that only the word for the mother's brother remains a riddle."
+  ],
+  "c01-p117": [
+   "張三 Zhang San and 李四 Li Si are the stock Chinese names for 'any man'. 以下字在上 is literally 'put the lower word on top': the word that comes later in Chinese comes first."
+  ],
+  "c01-p118": [
+   "備世 beishi: Pelliot (p. 157, note) says the name recalls nothing known.",
+   "秀才 xiucai is a Chinese word for a man of learning and the name of a degree (Pelliot, p. 157, note: the term for a 'bachelor'); here it stands for the banjie of passage 49."
+  ],
+  "c01-p119": [
+   "此其大略耳: 'this is only the broad outline'. Pelliot has 'this is the chief rule'. I keep the plain sense of 大略, as in passage 9."
+  ],
+  "c01-p120": [
+   "官府 are the offices of government and those who serve in them."
+  ]
+ },
+ "extras": {
+  "c01-p01": {
+   "section": "總敘",
+   "sectionN": 0,
+   "sectionStart": {
+    "original": "總敘",
+    "english": "General preface"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    59
+   ],
+   "printedPages": [
+    "594-54"
+   ]
+  },
+  "c01-p02": {
+   "section": "總敘",
+   "sectionN": 0,
+   "doubtMarks": 0,
+   "djvuPages": [
+    59
+   ],
+   "printedPages": [
+    "594-54"
+   ]
+  },
+  "c01-p03": {
+   "section": "總敘",
+   "sectionN": 0,
+   "doubtMarks": 0,
+   "djvuPages": [
+    59
+   ],
+   "printedPages": [
+    "594-54"
+   ]
+  },
+  "c01-p04": {
+   "section": "總敘",
+   "sectionN": 0,
+   "doubtMarks": 0,
+   "djvuPages": [
+    59
+   ],
+   "printedPages": [
+    "594-54"
+   ]
+  },
+  "c01-p05": {
+   "section": "總敘",
+   "sectionN": 0,
+   "doubtMarks": 1,
+   "djvuPages": [
+    59
+   ],
+   "printedPages": [
+    "594-54"
+   ]
+  },
+  "c01-p06": {
+   "section": "總敘",
+   "sectionN": 0,
+   "doubtMarks": 0,
+   "djvuPages": [
+    59
+   ],
+   "printedPages": [
+    "594-54"
+   ]
+  },
+  "c01-p07": {
+   "section": "總敘",
+   "sectionN": 0,
+   "doubtMarks": 0,
+   "djvuPages": [
+    59,
+    60
+   ],
+   "printedPages": [
+    "594-54",
+    "594-55"
+   ]
+  },
+  "c01-p08": {
+   "section": "總敘",
+   "sectionN": 0,
+   "doubtMarks": 0,
+   "djvuPages": [
+    60
+   ],
+   "printedPages": [
+    "594-55"
+   ]
+  },
+  "c01-p09": {
+   "section": "總敘",
+   "sectionN": 0,
+   "doubtMarks": 0,
+   "djvuPages": [
+    60
+   ],
+   "printedPages": [
+    "594-55"
+   ]
+  },
+  "c01-p10": {
+   "section": "城郭",
+   "sectionN": 1,
+   "sectionStart": {
+    "original": "城郭",
+    "english": "The walled city"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    60
+   ],
+   "printedPages": [
+    "594-55"
+   ]
+  },
+  "c01-p11": {
+   "section": "城郭",
+   "sectionN": 1,
+   "doubtMarks": 0,
+   "djvuPages": [
+    60
+   ],
+   "printedPages": [
+    "594-55"
+   ]
+  },
+  "c01-p12": {
+   "section": "城郭",
+   "sectionN": 1,
+   "doubtMarks": 0,
+   "djvuPages": [
+    60
+   ],
+   "printedPages": [
+    "594-55"
+   ]
+  },
+  "c01-p13": {
+   "section": "城郭",
+   "sectionN": 1,
+   "doubtMarks": 1,
+   "djvuPages": [
+    60
+   ],
+   "printedPages": [
+    "594-55"
+   ]
+  },
+  "c01-p14": {
+   "section": "城郭",
+   "sectionN": 1,
+   "doubtMarks": 0,
+   "djvuPages": [
+    60
+   ],
+   "printedPages": [
+    "594-55"
+   ]
+  },
+  "c01-p15": {
+   "section": "城郭",
+   "sectionN": 1,
+   "doubtMarks": 0,
+   "djvuPages": [
+    60
+   ],
+   "printedPages": [
+    "594-55"
+   ]
+  },
+  "c01-p16": {
+   "section": "城郭",
+   "sectionN": 1,
+   "doubtMarks": 0,
+   "djvuPages": [
+    60
+   ],
+   "printedPages": [
+    "594-55"
+   ]
+  },
+  "c01-p17": {
+   "section": "城郭",
+   "sectionN": 1,
+   "doubtMarks": 0,
+   "djvuPages": [
+    60
+   ],
+   "printedPages": [
+    "594-55"
+   ]
+  },
+  "c01-p18": {
+   "section": "城郭",
+   "sectionN": 1,
+   "doubtMarks": 0,
+   "djvuPages": [
+    60
+   ],
+   "printedPages": [
+    "594-55"
+   ]
+  },
+  "c01-p19": {
+   "section": "城郭",
+   "sectionN": 1,
+   "doubtMarks": 0,
+   "djvuPages": [
+    60
+   ],
+   "printedPages": [
+    "594-55"
+   ]
+  },
+  "c01-p20": {
+   "section": "城郭",
+   "sectionN": 1,
+   "doubtMarks": 0,
+   "djvuPages": [
+    60
+   ],
+   "printedPages": [
+    "594-55"
+   ]
+  },
+  "c01-p21": {
+   "section": "城郭",
+   "sectionN": 1,
+   "doubtMarks": 0,
+   "djvuPages": [
+    60
+   ],
+   "printedPages": [
+    "594-55"
+   ]
+  },
+  "c01-p22": {
+   "section": "城郭",
+   "sectionN": 1,
+   "doubtMarks": 0,
+   "djvuPages": [
+    60
+   ],
+   "printedPages": [
+    "594-55"
+   ]
+  },
+  "c01-p23": {
+   "section": "城郭",
+   "sectionN": 1,
+   "doubtMarks": 0,
+   "djvuPages": [
+    60
+   ],
+   "printedPages": [
+    "594-55"
+   ]
+  },
+  "c01-p24": {
+   "section": "宫室",
+   "sectionN": 2,
+   "sectionStart": {
+    "original": "宫室",
+    "english": "Palaces and houses"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    60
+   ],
+   "printedPages": [
+    "594-55"
+   ]
+  },
+  "c01-p25": {
+   "section": "宫室",
+   "sectionN": 2,
+   "doubtMarks": 2,
+   "djvuPages": [
+    61
+   ],
+   "printedPages": [
+    "594-56"
+   ]
+  },
+  "c01-p26": {
+   "section": "宫室",
+   "sectionN": 2,
+   "doubtMarks": 0,
+   "djvuPages": [
+    61
+   ],
+   "printedPages": [
+    "594-56"
+   ]
+  },
+  "c01-p27": {
+   "section": "宫室",
+   "sectionN": 2,
+   "doubtMarks": 0,
+   "djvuPages": [
+    61
+   ],
+   "printedPages": [
+    "594-56"
+   ]
+  },
+  "c01-p28": {
+   "section": "宫室",
+   "sectionN": 2,
+   "doubtMarks": 0,
+   "djvuPages": [
+    61
+   ],
+   "printedPages": [
+    "594-56"
+   ]
+  },
+  "c01-p29": {
+   "section": "宫室",
+   "sectionN": 2,
+   "doubtMarks": 0,
+   "djvuPages": [
+    61
+   ],
+   "printedPages": [
+    "594-56"
+   ]
+  },
+  "c01-p30": {
+   "section": "宫室",
+   "sectionN": 2,
+   "doubtMarks": 0,
+   "djvuPages": [
+    61
+   ],
+   "printedPages": [
+    "594-56"
+   ]
+  },
+  "c01-p31": {
+   "section": "宫室",
+   "sectionN": 2,
+   "doubtMarks": 0,
+   "djvuPages": [
+    61
+   ],
+   "printedPages": [
+    "594-56"
+   ]
+  },
+  "c01-p32": {
+   "section": "宫室",
+   "sectionN": 2,
+   "doubtMarks": 0,
+   "djvuPages": [
+    61
+   ],
+   "printedPages": [
+    "594-56"
+   ]
+  },
+  "c01-p33": {
+   "section": "服飾",
+   "sectionN": 3,
+   "sectionStart": {
+    "original": "服飾",
+    "english": "Dress"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    61
+   ],
+   "printedPages": [
+    "594-56"
+   ]
+  },
+  "c01-p34": {
+   "section": "服飾",
+   "sectionN": 3,
+   "doubtMarks": 0,
+   "djvuPages": [
+    61
+   ],
+   "printedPages": [
+    "594-56"
+   ]
+  },
+  "c01-p35": {
+   "section": "服飾",
+   "sectionN": 3,
+   "doubtMarks": 0,
+   "djvuPages": [
+    61
+   ],
+   "printedPages": [
+    "594-56"
+   ]
+  },
+  "c01-p36": {
+   "section": "服飾",
+   "sectionN": 3,
+   "doubtMarks": 0,
+   "djvuPages": [
+    61
+   ],
+   "printedPages": [
+    "594-56"
+   ]
+  },
+  "c01-p37": {
+   "section": "服飾",
+   "sectionN": 3,
+   "doubtMarks": 1,
+   "djvuPages": [
+    61
+   ],
+   "printedPages": [
+    "594-56"
+   ]
+  },
+  "c01-p38": {
+   "section": "服飾",
+   "sectionN": 3,
+   "doubtMarks": 0,
+   "djvuPages": [
+    61
+   ],
+   "printedPages": [
+    "594-56"
+   ]
+  },
+  "c01-p39": {
+   "section": "服飾",
+   "sectionN": 3,
+   "doubtMarks": 0,
+   "djvuPages": [
+    61
+   ],
+   "printedPages": [
+    "594-56"
+   ]
+  },
+  "c01-p40": {
+   "section": "服飾",
+   "sectionN": 3,
+   "doubtMarks": 0,
+   "djvuPages": [
+    61
+   ],
+   "printedPages": [
+    "594-56"
+   ]
+  },
+  "c01-p41": {
+   "section": "服飾",
+   "sectionN": 3,
+   "doubtMarks": 0,
+   "djvuPages": [
+    61
+   ],
+   "printedPages": [
+    "594-56"
+   ]
+  },
+  "c01-p42": {
+   "section": "服飾",
+   "sectionN": 3,
+   "doubtMarks": 0,
+   "djvuPages": [
+    61
+   ],
+   "printedPages": [
+    "594-56"
+   ]
+  },
+  "c01-p43": {
+   "section": "官屬",
+   "sectionN": 4,
+   "sectionStart": {
+    "original": "官屬",
+    "english": "Officials"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    61
+   ],
+   "printedPages": [
+    "594-56"
+   ]
+  },
+  "c01-p44": {
+   "section": "官屬",
+   "sectionN": 4,
+   "doubtMarks": 0,
+   "djvuPages": [
+    61
+   ],
+   "printedPages": [
+    "594-56"
+   ]
+  },
+  "c01-p45": {
+   "section": "官屬",
+   "sectionN": 4,
+   "doubtMarks": 0,
+   "djvuPages": [
+    61,
+    62
+   ],
+   "printedPages": [
+    "594-56",
+    "594-57"
+   ]
+  },
+  "c01-p46": {
+   "section": "官屬",
+   "sectionN": 4,
+   "doubtMarks": 0,
+   "djvuPages": [
+    62
+   ],
+   "printedPages": [
+    "594-57"
+   ]
+  },
+  "c01-p47": {
+   "section": "官屬",
+   "sectionN": 4,
+   "doubtMarks": 0,
+   "djvuPages": [
+    62
+   ],
+   "printedPages": [
+    "594-57"
+   ]
+  },
+  "c01-p48": {
+   "section": "官屬",
+   "sectionN": 4,
+   "doubtMarks": 0,
+   "djvuPages": [
+    62
+   ],
+   "printedPages": [
+    "594-57"
+   ]
+  },
+  "c01-p49": {
+   "section": "三教",
+   "sectionN": 5,
+   "sectionStart": {
+    "original": "三教",
+    "english": "The three teachings"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    62
+   ],
+   "printedPages": [
+    "594-57"
+   ]
+  },
+  "c01-p50": {
+   "section": "三教",
+   "sectionN": 5,
+   "doubtMarks": 0,
+   "djvuPages": [
+    62
+   ],
+   "printedPages": [
+    "594-57"
+   ]
+  },
+  "c01-p51": {
+   "section": "三教",
+   "sectionN": 5,
+   "doubtMarks": 0,
+   "djvuPages": [
+    62
+   ],
+   "printedPages": [
+    "594-57"
+   ]
+  },
+  "c01-p52": {
+   "section": "三教",
+   "sectionN": 5,
+   "doubtMarks": 0,
+   "djvuPages": [
+    62
+   ],
+   "printedPages": [
+    "594-57"
+   ]
+  },
+  "c01-p53": {
+   "section": "三教",
+   "sectionN": 5,
+   "doubtMarks": 0,
+   "djvuPages": [
+    62
+   ],
+   "printedPages": [
+    "594-57"
+   ]
+  },
+  "c01-p54": {
+   "section": "三教",
+   "sectionN": 5,
+   "doubtMarks": 0,
+   "djvuPages": [
+    62
+   ],
+   "printedPages": [
+    "594-57"
+   ]
+  },
+  "c01-p55": {
+   "section": "三教",
+   "sectionN": 5,
+   "doubtMarks": 0,
+   "djvuPages": [
+    62
+   ],
+   "printedPages": [
+    "594-57"
+   ]
+  },
+  "c01-p56": {
+   "section": "三教",
+   "sectionN": 5,
+   "doubtMarks": 0,
+   "djvuPages": [
+    62
+   ],
+   "printedPages": [
+    "594-57"
+   ]
+  },
+  "c01-p57": {
+   "section": "三教",
+   "sectionN": 5,
+   "doubtMarks": 0,
+   "djvuPages": [
+    62
+   ],
+   "printedPages": [
+    "594-57"
+   ]
+  },
+  "c01-p58": {
+   "section": "三教",
+   "sectionN": 5,
+   "doubtMarks": 0,
+   "djvuPages": [
+    62
+   ],
+   "printedPages": [
+    "594-57"
+   ]
+  },
+  "c01-p59": {
+   "section": "三教",
+   "sectionN": 5,
+   "doubtMarks": 0,
+   "djvuPages": [
+    62
+   ],
+   "printedPages": [
+    "594-57"
+   ]
+  },
+  "c01-p60": {
+   "section": "三教",
+   "sectionN": 5,
+   "doubtMarks": 0,
+   "djvuPages": [
+    62
+   ],
+   "printedPages": [
+    "594-57"
+   ]
+  },
+  "c01-p61": {
+   "section": "三教",
+   "sectionN": 5,
+   "doubtMarks": 0,
+   "djvuPages": [
+    62
+   ],
+   "printedPages": [
+    "594-57"
+   ]
+  },
+  "c01-p62": {
+   "section": "三教",
+   "sectionN": 5,
+   "doubtMarks": 0,
+   "djvuPages": [
+    62
+   ],
+   "printedPages": [
+    "594-57"
+   ]
+  },
+  "c01-p63": {
+   "section": "三教",
+   "sectionN": 5,
+   "doubtMarks": 0,
+   "djvuPages": [
+    62
+   ],
+   "printedPages": [
+    "594-57"
+   ]
+  },
+  "c01-p64": {
+   "section": "人物",
+   "sectionN": 6,
+   "sectionStart": {
+    "original": "人物",
+    "english": "The people"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    62
+   ],
+   "printedPages": [
+    "594-57"
+   ]
+  },
+  "c01-p65": {
+   "section": "人物",
+   "sectionN": 6,
+   "doubtMarks": 0,
+   "djvuPages": [
+    62
+   ],
+   "printedPages": [
+    "594-57"
+   ],
+   "sourceNote": "The words in brackets are the source's double-line small note, typed {{DL|南棚乃|府第也}}; the brackets （） are added here to mark it and are not in the source."
+  },
+  "c01-p66": {
+   "section": "人物",
+   "sectionN": 6,
+   "doubtMarks": 0,
+   "djvuPages": [
+    62
+   ],
+   "printedPages": [
+    "594-57"
+   ]
+  },
+  "c01-p67": {
+   "section": "人物",
+   "sectionN": 6,
+   "doubtMarks": 0,
+   "djvuPages": [
+    62
+   ],
+   "printedPages": [
+    "594-57"
+   ]
+  },
+  "c01-p68": {
+   "section": "人物",
+   "sectionN": 6,
+   "doubtMarks": 0,
+   "djvuPages": [
+    62,
+    63
+   ],
+   "printedPages": [
+    "594-57",
+    "594-58"
+   ]
+  },
+  "c01-p69": {
+   "section": "人物",
+   "sectionN": 6,
+   "doubtMarks": 0,
+   "djvuPages": [
+    63
+   ],
+   "printedPages": [
+    "594-58"
+   ]
+  },
+  "c01-p70": {
+   "section": "人物",
+   "sectionN": 6,
+   "doubtMarks": 0,
+   "djvuPages": [
+    63
+   ],
+   "printedPages": [
+    "594-58"
+   ]
+  },
+  "c01-p71": {
+   "section": "人物",
+   "sectionN": 6,
+   "doubtMarks": 1,
+   "djvuPages": [
+    63
+   ],
+   "printedPages": [
+    "594-58"
+   ]
+  },
+  "c01-p72": {
+   "section": "人物",
+   "sectionN": 6,
+   "doubtMarks": 0,
+   "djvuPages": [
+    63
+   ],
+   "printedPages": [
+    "594-58"
+   ]
+  },
+  "c01-p73": {
+   "section": "人物",
+   "sectionN": 6,
+   "doubtMarks": 0,
+   "djvuPages": [
+    63
+   ],
+   "printedPages": [
+    "594-58"
+   ]
+  },
+  "c01-p74": {
+   "section": "人物",
+   "sectionN": 6,
+   "doubtMarks": 0,
+   "djvuPages": [
+    63
+   ],
+   "printedPages": [
+    "594-58"
+   ]
+  },
+  "c01-p75": {
+   "section": "人物",
+   "sectionN": 6,
+   "doubtMarks": 0,
+   "djvuPages": [
+    63
+   ],
+   "printedPages": [
+    "594-58"
+   ]
+  },
+  "c01-p76": {
+   "section": "産婦",
+   "sectionN": 7,
+   "sectionStart": {
+    "original": "産婦",
+    "english": "Women after childbirth"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    63
+   ],
+   "printedPages": [
+    "594-58"
+   ]
+  },
+  "c01-p77": {
+   "section": "産婦",
+   "sectionN": 7,
+   "doubtMarks": 0,
+   "djvuPages": [
+    63
+   ],
+   "printedPages": [
+    "594-58"
+   ]
+  },
+  "c01-p78": {
+   "section": "産婦",
+   "sectionN": 7,
+   "doubtMarks": 0,
+   "djvuPages": [
+    63
+   ],
+   "printedPages": [
+    "594-58"
+   ]
+  },
+  "c01-p79": {
+   "section": "産婦",
+   "sectionN": 7,
+   "doubtMarks": 0,
+   "djvuPages": [
+    63
+   ],
+   "printedPages": [
+    "594-58"
+   ]
+  },
+  "c01-p80": {
+   "section": "産婦",
+   "sectionN": 7,
+   "doubtMarks": 0,
+   "djvuPages": [
+    63
+   ],
+   "printedPages": [
+    "594-58"
+   ]
+  },
+  "c01-p81": {
+   "section": "室女",
+   "sectionN": 8,
+   "sectionStart": {
+    "original": "室女",
+    "english": "Girls at home"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    63
+   ],
+   "printedPages": [
+    "594-58"
+   ]
+  },
+  "c01-p82": {
+   "section": "室女",
+   "sectionN": 8,
+   "doubtMarks": 0,
+   "djvuPages": [
+    63
+   ],
+   "printedPages": [
+    "594-58"
+   ]
+  },
+  "c01-p83": {
+   "section": "室女",
+   "sectionN": 8,
+   "doubtMarks": 0,
+   "djvuPages": [
+    63
+   ],
+   "printedPages": [
+    "594-58"
+   ]
+  },
+  "c01-p84": {
+   "section": "室女",
+   "sectionN": 8,
+   "doubtMarks": 0,
+   "djvuPages": [
+    63
+   ],
+   "printedPages": [
+    "594-58"
+   ]
+  },
+  "c01-p85": {
+   "section": "室女",
+   "sectionN": 8,
+   "doubtMarks": 0,
+   "djvuPages": [
+    63
+   ],
+   "printedPages": [
+    "594-58"
+   ]
+  },
+  "c01-p86": {
+   "section": "室女",
+   "sectionN": 8,
+   "doubtMarks": 0,
+   "djvuPages": [
+    63
+   ],
+   "printedPages": [
+    "594-58"
+   ]
+  },
+  "c01-p87": {
+   "section": "室女",
+   "sectionN": 8,
+   "doubtMarks": 0,
+   "djvuPages": [
+    63,
+    64
+   ],
+   "printedPages": [
+    "594-58",
+    "594-59"
+   ]
+  },
+  "c01-p88": {
+   "section": "室女",
+   "sectionN": 8,
+   "doubtMarks": 0,
+   "djvuPages": [
+    64
+   ],
+   "printedPages": [
+    "594-59"
+   ]
+  },
+  "c01-p89": {
+   "section": "室女",
+   "sectionN": 8,
+   "doubtMarks": 0,
+   "djvuPages": [
+    64
+   ],
+   "printedPages": [
+    "594-59"
+   ]
+  },
+  "c01-p90": {
+   "section": "室女",
+   "sectionN": 8,
+   "doubtMarks": 0,
+   "djvuPages": [
+    64
+   ],
+   "printedPages": [
+    "594-59"
+   ]
+  },
+  "c01-p91": {
+   "section": "室女",
+   "sectionN": 8,
+   "doubtMarks": 0,
+   "djvuPages": [
+    64
+   ],
+   "printedPages": [
+    "594-59"
+   ]
+  },
+  "c01-p92": {
+   "section": "室女",
+   "sectionN": 8,
+   "doubtMarks": 0,
+   "djvuPages": [
+    64
+   ],
+   "printedPages": [
+    "594-59"
+   ]
+  },
+  "c01-p93": {
+   "section": "室女",
+   "sectionN": 8,
+   "doubtMarks": 0,
+   "djvuPages": [
+    64
+   ],
+   "printedPages": [
+    "594-59"
+   ]
+  },
+  "c01-p94": {
+   "section": "室女",
+   "sectionN": 8,
+   "doubtMarks": 0,
+   "djvuPages": [
+    64
+   ],
+   "printedPages": [
+    "594-59"
+   ]
+  },
+  "c01-p95": {
+   "section": "室女",
+   "sectionN": 8,
+   "doubtMarks": 0,
+   "djvuPages": [
+    64
+   ],
+   "printedPages": [
+    "594-59"
+   ]
+  },
+  "c01-p96": {
+   "section": "室女",
+   "sectionN": 8,
+   "doubtMarks": 0,
+   "djvuPages": [
+    64
+   ],
+   "printedPages": [
+    "594-59"
+   ]
+  },
+  "c01-p97": {
+   "section": "室女",
+   "sectionN": 8,
+   "doubtMarks": 0,
+   "djvuPages": [
+    64
+   ],
+   "printedPages": [
+    "594-59"
+   ]
+  },
+  "c01-p98": {
+   "section": "室女",
+   "sectionN": 8,
+   "doubtMarks": 0,
+   "djvuPages": [
+    64
+   ],
+   "printedPages": [
+    "594-59"
+   ]
+  },
+  "c01-p99": {
+   "section": "室女",
+   "sectionN": 8,
+   "doubtMarks": 0,
+   "djvuPages": [
+    64
+   ],
+   "printedPages": [
+    "594-59"
+   ]
+  },
+  "c01-p100": {
+   "section": "室女",
+   "sectionN": 8,
+   "doubtMarks": 0,
+   "djvuPages": [
+    64
+   ],
+   "printedPages": [
+    "594-59"
+   ]
+  },
+  "c01-p101": {
+   "section": "室女",
+   "sectionN": 8,
+   "doubtMarks": 0,
+   "djvuPages": [
+    64
+   ],
+   "printedPages": [
+    "594-59"
+   ]
+  },
+  "c01-p102": {
+   "section": "奴婢",
+   "sectionN": 9,
+   "sectionStart": {
+    "original": "奴婢",
+    "english": "Slaves"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    64
+   ],
+   "printedPages": [
+    "594-59"
+   ]
+  },
+  "c01-p103": {
+   "section": "奴婢",
+   "sectionN": 9,
+   "doubtMarks": 0,
+   "djvuPages": [
+    64
+   ],
+   "printedPages": [
+    "594-59"
+   ]
+  },
+  "c01-p104": {
+   "section": "奴婢",
+   "sectionN": 9,
+   "doubtMarks": 0,
+   "djvuPages": [
+    64
+   ],
+   "printedPages": [
+    "594-59"
+   ]
+  },
+  "c01-p105": {
+   "section": "奴婢",
+   "sectionN": 9,
+   "doubtMarks": 0,
+   "djvuPages": [
+    64
+   ],
+   "printedPages": [
+    "594-59"
+   ]
+  },
+  "c01-p106": {
+   "section": "奴婢",
+   "sectionN": 9,
+   "doubtMarks": 0,
+   "djvuPages": [
+    64
+   ],
+   "printedPages": [
+    "594-59"
+   ]
+  },
+  "c01-p107": {
+   "section": "奴婢",
+   "sectionN": 9,
+   "doubtMarks": 0,
+   "djvuPages": [
+    64
+   ],
+   "printedPages": [
+    "594-59"
+   ]
+  },
+  "c01-p108": {
+   "section": "奴婢",
+   "sectionN": 9,
+   "doubtMarks": 0,
+   "djvuPages": [
+    64
+   ],
+   "printedPages": [
+    "594-59"
+   ]
+  },
+  "c01-p109": {
+   "section": "奴婢",
+   "sectionN": 9,
+   "doubtMarks": 0,
+   "djvuPages": [
+    64
+   ],
+   "printedPages": [
+    "594-59"
+   ]
+  },
+  "c01-p110": {
+   "section": "奴婢",
+   "sectionN": 9,
+   "doubtMarks": 0,
+   "djvuPages": [
+    64
+   ],
+   "printedPages": [
+    "594-59"
+   ]
+  },
+  "c01-p111": {
+   "section": "奴婢",
+   "sectionN": 9,
+   "doubtMarks": 0,
+   "djvuPages": [
+    64,
+    65
+   ],
+   "printedPages": [
+    "594-59",
+    "594-60"
+   ]
+  },
+  "c01-p112": {
+   "section": "奴婢",
+   "sectionN": 9,
+   "doubtMarks": 0,
+   "djvuPages": [
+    65
+   ],
+   "printedPages": [
+    "594-60"
+   ]
+  },
+  "c01-p113": {
+   "section": "語言",
+   "sectionN": 10,
+   "sectionStart": {
+    "original": "語言",
+    "english": "Language"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    65
+   ],
+   "printedPages": [
+    "594-60"
+   ]
+  },
+  "c01-p114": {
+   "section": "語言",
+   "sectionN": 10,
+   "doubtMarks": 1,
+   "djvuPages": [
+    65
+   ],
+   "printedPages": [
+    "594-60"
+   ]
+  },
+  "c01-p115": {
+   "section": "語言",
+   "sectionN": 10,
+   "doubtMarks": 0,
+   "djvuPages": [
+    65
+   ],
+   "printedPages": [
+    "594-60"
+   ]
+  },
+  "c01-p116": {
+   "section": "語言",
+   "sectionN": 10,
+   "doubtMarks": 1,
+   "djvuPages": [
+    65
+   ],
+   "printedPages": [
+    "594-60"
+   ]
+  },
+  "c01-p117": {
+   "section": "語言",
+   "sectionN": 10,
+   "doubtMarks": 0,
+   "djvuPages": [
+    65
+   ],
+   "printedPages": [
+    "594-60"
+   ]
+  },
+  "c01-p118": {
+   "section": "語言",
+   "sectionN": 10,
+   "doubtMarks": 0,
+   "djvuPages": [
+    65
+   ],
+   "printedPages": [
+    "594-60"
+   ]
+  },
+  "c01-p119": {
+   "section": "語言",
+   "sectionN": 10,
+   "doubtMarks": 0,
+   "djvuPages": [
+    65
+   ],
+   "printedPages": [
+    "594-60"
+   ]
+  },
+  "c01-p120": {
+   "section": "語言",
+   "sectionN": 10,
+   "doubtMarks": 0,
+   "djvuPages": [
+    65
+   ],
+   "printedPages": [
+    "594-60"
+   ]
+  }
+ },
+ "glossary": [
+  {
+   "original": "真臘",
+   "reading": "Zhenla",
+   "english": "Zhenla",
+   "why": "The Chinese name of the country Zhou describes (Cambodia); kept as a name. 占臘 Zhanla is the other form he gives."
+  },
+  {
+   "original": "甘孛智 / 澉浦只",
+   "reading": "Ganbozhi / Ganpuzhi",
+   "english": "Ganbozhi / Ganpuzhi",
+   "why": "The country's own name as Zhou and the Yuan court wrote it; Pelliot restores Kamboja or Kambuja. Modern pinyin, not the sound he heard."
+  },
+  {
+   "original": "聖朝",
+   "reading": "shengchao",
+   "english": "our sacred dynasty",
+   "why": "The Yuan dynasty, under which Zhou wrote. 'Our' is supplied."
+  },
+  {
+   "original": "占城",
+   "reading": "Zhancheng",
+   "english": "Zhancheng (Champa)",
+   "why": "The Chinese name of Champa (en.wikipedia 'Champa', which gives Zhànchéng (占城) in Chinese records). The English text keeps Zhancheng as Zhou writes it; 'Champa' is the identification, and the entry is the same as in unit zhenla-4."
+  },
+  {
+   "original": "暹羅 / 暹人",
+   "reading": "Xianluo / Xianren",
+   "english": "Xianluo / the people of Xian",
+   "why": "Kept as Zhou writes them, as in units zhenla-3 and zhenla-4; Pelliot translates 'Siam'."
+  },
+  {
+   "original": "真蒲 / 查南",
+   "reading": "Zhenpu / Chanan",
+   "english": "Zhenpu / Chanan",
+   "why": "Place names written for their sound; the same readings as units zhenla-3 and zhenla-4."
+  },
+  {
+   "original": "干傍",
+   "reading": "Ganbang",
+   "english": "⟨?Ganbang⟩",
+   "why": "The landing place fifty li from the city. Whether the name is 干傍 or 干傍取 is not settled (note to passage 5)."
+  },
+  {
+   "original": "淡洋",
+   "reading": "Dan yang",
+   "english": "the Freshwater Sea",
+   "why": "Translated because the name describes the water; the other units have the longer form 淡水洋 with the same English."
+  },
+  {
+   "original": "針",
+   "reading": "zhen",
+   "english": "needle (a compass bearing)",
+   "why": "A course by the compass needle, named from the points of the Chinese compass; the names 丁未 and 坤申 are kept."
+  },
+  {
+   "original": "港",
+   "reading": "gang",
+   "english": "channel",
+   "why": "A river mouth or navigable waterway, not a harbour; the English of unit zhenla-2. The compound 港口 is listed apart."
+  },
+  {
+   "original": "港口",
+   "reading": "gangkou",
+   "english": "port (passages 2 and 8); the mouth of the channel (passage 4)",
+   "why": "Used of Chinese ports and of the river mouth; 港 alone stays 'channel'."
+  },
+  {
+   "original": "屬郡",
+   "reading": "shujun",
+   "english": "dependent province",
+   "why": "郡 is a Chinese commandery; the English follows the section heading 屬郡 in unit zhenla-4."
+  },
+  {
+   "original": "里",
+   "reading": "li",
+   "english": "li (the Chinese measure of distance by road)",
+   "why": "The Chinese measure of distance by road. Kept in the original, not converted."
+  },
+  {
+   "original": "丈",
+   "reading": "zhang",
+   "english": "zhang (a Chinese measure of length, ten chi)",
+   "why": "Measure of length, ten 尺 chi. Kept in the original, not converted."
+  },
+  {
+   "original": "兩",
+   "reading": "liang",
+   "english": "liang (a Chinese weight, often called the tael)",
+   "why": "Measure of weight, a sixteenth of a 斤 jin; used for gold and silver. Kept in the original, not converted."
+  },
+  {
+   "original": "斤",
+   "reading": "jin",
+   "english": "jin (a Chinese weight, often called the catty)",
+   "why": "Measure of weight of sixteen 兩 liang. Kept in the original, not converted."
+  },
+  {
+   "original": "擔",
+   "reading": "dan",
+   "english": "dan (a load carried on a shoulder pole)",
+   "why": "A shoulder-pole load, and a weight of 100 jin. Kept in the original, not converted."
+  },
+  {
+   "original": "州城",
+   "reading": "zhoucheng",
+   "english": "the walled city",
+   "why": "Literally 'prefectural city'; Zhou's Chinese term for the capital."
+  },
+  {
+   "original": "國",
+   "reading": "guo",
+   "english": "the country; the capital (passage 17)",
+   "why": "The word means both the state and its chief city."
+  },
+  {
+   "original": "國主",
+   "reading": "guozhu",
+   "english": "the ruler",
+   "why": "Zhou's usual title for the king, literally 'lord of the country'. The same English in all four units."
+  },
+  {
+   "original": "國王",
+   "reading": "guowang",
+   "english": "the king",
+   "why": "Used once (passage 58) of the same person."
+  },
+  {
+   "original": "番王 / 番主 / 番婦",
+   "reading": "fanwang / fanzhu / fanfu",
+   "english": "the native king / the native ruler / the native women",
+   "why": "番 is the Chinese word for non-Chinese peoples; here it means 'of this country'. 'Native' follows unit zhenla-2, which has 'the native people' for 番人. 番 alone, of the country, is 'foreign land' in unit zhenla-4; in these compounds it is 'native'."
+  },
+  {
+   "original": "土人",
+   "reading": "turen",
+   "english": "the local people",
+   "why": "'People of the soil'. The same English as units zhenla-2 and zhenla-3."
+  },
+  {
+   "original": "唐人",
+   "reading": "Tangren",
+   "english": "the Chinese",
+   "why": "'People of Tang', Zhou's word for Chinese abroad. The same English as the other units."
+  },
+  {
+   "original": "中國",
+   "reading": "Zhongguo",
+   "english": "China",
+   "why": "Zhou's word for the country itself."
+  },
+  {
+   "original": "蠻",
+   "reading": "man",
+   "english": "barbarians",
+   "why": "The old Chinese name for the non-Chinese peoples of the south; unit zhenla-4 has 'barbarian' for 蠻人."
+  },
+  {
+   "original": "塔",
+   "reading": "ta",
+   "english": "tower",
+   "why": "The Chinese word for a pagoda or stupa; 'tower' fits what Zhou describes. The same English in all four units."
+  },
+  {
+   "original": "石屋",
+   "reading": "shiwu",
+   "english": "stone chambers",
+   "why": "屋 is a room or building, counted in 間; small stone buildings round the towers."
+  },
+  {
+   "original": "池",
+   "reading": "chi",
+   "english": "lake",
+   "why": "A pool or reservoir; 'lake' because of the size Zhou gives."
+  },
+  {
+   "original": "國宫",
+   "reading": "guogong",
+   "english": "the royal palace",
+   "why": "Literally 'the palace of the state'. The same English as unit zhenla-2."
+  },
+  {
+   "original": "内中",
+   "reading": "neizhong",
+   "english": "the palace",
+   "why": "Literally 'the inside', the ruler's inner quarters. The same English as units zhenla-3 and zhenla-4; 入内 is 'go into the palace'."
+  },
+  {
+   "original": "府第",
+   "reading": "fudi",
+   "english": "the great houses",
+   "why": "The residences of men of rank. The same English as units zhenla-2 to zhenla-4. The source's own note in passage 65 glosses 南棚 as 府第."
+  },
+  {
+   "original": "南棚",
+   "reading": "nanpeng",
+   "english": "nanpeng",
+   "why": "A local word written for its sound; explained only by the source's small note. Not identified."
+  },
+  {
+   "original": "國戚",
+   "reading": "guoqi",
+   "english": "royal kin",
+   "why": "The ruler's relatives, properly those by marriage."
+  },
+  {
+   "original": "百姓",
+   "reading": "baixing",
+   "english": "the common people",
+   "why": "Literally 'the hundred surnames'."
+  },
+  {
+   "original": "布 / 打布",
+   "reading": "bu / da bu",
+   "english": "cloth / to wear cloth",
+   "why": "布 is cloth of plant fibre; 打 is the text's verb for wearing the wrapped waist cloth (unit zhenla-3 has 'the cloth that they wear'). In passage 105 布 is a piece of cloth as a measure of price."
+  },
+  {
+   "original": "椎髻",
+   "reading": "chuiji",
+   "english": "topknot",
+   "why": "'Mallet knot': hair bound in a knot on the head."
+  },
+  {
+   "original": "指展",
+   "reading": "zhizhan",
+   "english": "rings",
+   "why": "An unusual word for finger rings; other texts have 指環."
+  },
+  {
+   "original": "轎 / 轎扛",
+   "reading": "jiao / jiaogang",
+   "english": "litter / litter pole",
+   "why": "The English of unit zhenla-4, which describes it as a cloth slung from one bent pole."
+  },
+  {
+   "original": "傘 / 傘柄",
+   "reading": "san / sanbing",
+   "english": "parasol / parasol handle",
+   "why": "The handle's gold or silver marks rank. 油傘 'oiled umbrella' is kept apart."
+  },
+  {
+   "original": "巴丁 / 暗丁 / 厮辣的",
+   "reading": "bading / anding / siladi",
+   "english": "bading / anding / siladi",
+   "why": "Local titles of officials written for their sound. Pelliot guesses at the first and has no restoration for the last."
+  },
+  {
+   "original": "暗丁八殺",
+   "reading": "anding basha",
+   "english": "anding basha",
+   "why": "A local phrase that Zhou glosses as 'not knowing the rules'. Not settled."
+  },
+  {
+   "original": "三教",
+   "reading": "sanjiao",
+   "english": "the three teachings",
+   "why": "Confucianism, Buddhism and Daoism, the Chinese frame into which Zhou fits what he saw."
+  },
+  {
+   "original": "儒 / 僧 / 道",
+   "reading": "ru / seng / dao",
+   "english": "scholars / monks / followers of the Way (Daoists)",
+   "why": "The Chinese names of the three kinds of men of religion and learning. Zhou applies them to local groups; they are not Confucians or Daoists in the Chinese sense."
+  },
+  {
+   "original": "班詰",
+   "reading": "banjie",
+   "english": "banjie",
+   "why": "Local word for Zhou's 'scholars'; Pelliot and those he quotes take it as pandit and the men as Brahmins."
+  },
+  {
+   "original": "苧姑",
+   "reading": "zhugu",
+   "english": "zhugu",
+   "why": "Local word for Buddhist monks; Pelliot compares an older Siamese word for monks."
+  },
+  {
+   "original": "八思惟",
+   "reading": "basiwei",
+   "english": "basiwei",
+   "why": "Local word for Zhou's 'Daoists'. Pelliot inclines to the Pāśupatas, a Shaivite sect, without being sure. Not settled."
+  },
+  {
+   "original": "孛賴",
+   "reading": "bolai",
+   "english": "bolai",
+   "why": "The local name of the Buddha image; Pelliot says it certainly answers to Prah. The same characters stand, probably by mistake, in passage 116."
+  },
+  {
+   "original": "寺 / 宫觀",
+   "reading": "si / gongguan",
+   "english": "temples",
+   "why": "The Chinese words for Buddhist and for Daoist temples; the English says whose they are."
+  },
+  {
+   "original": "酒",
+   "reading": "jiu",
+   "english": "wine",
+   "why": "Any fermented drink. The same English as unit zhenla-3."
+  },
+  {
+   "original": "齋主",
+   "reading": "zhaizhu",
+   "english": "almsgiver",
+   "why": "The lay person who provides the monks' meal."
+  },
+  {
+   "original": "罟姑",
+   "reading": "gugu",
+   "english": "gugu",
+   "why": "The tall headdress of Mongol noblewomen (en.wikipedia 'Gugu hat')."
+  },
+  {
+   "original": "宫人",
+   "reading": "gongren",
+   "english": "palace women",
+   "why": "Women of the palace; unit zhenla-4 has the same English for 宫女."
+  },
+  {
+   "original": "陳家蘭",
+   "reading": "chenjialan",
+   "english": "chenjialan",
+   "why": "Local word for the women who serve in and out of the palace. Not identified."
+  },
+  {
+   "original": "𩕄門",
+   "reading": "xinmen",
+   "english": "the top of the forehead",
+   "why": "A form of 顖門, the fontanelle. The same English as unit zhenla-2."
+  },
+  {
+   "original": "二形人",
+   "reading": "erxing ren",
+   "english": "people of two forms",
+   "why": "A Chinese term for a person with the marks of both sexes; kept literal because the text says no more."
+  },
+  {
+   "original": "室女",
+   "reading": "shinü",
+   "english": "unmarried girl; girls at home (as a heading)",
+   "why": "A daughter still living in her parents' house."
+  },
+  {
+   "original": "陣毯",
+   "reading": "zhentan",
+   "english": "zhentan",
+   "why": "Local word for the rite described in passages 82 to 101; Pelliot says the original word has not been restored."
+  },
+  {
+   "original": "僧道",
+   "reading": "sengdao",
+   "english": "a monk or a Daoist",
+   "why": "The two kinds of men who may be chosen for the rite: in Zhou's terms a zhugu or a basiwei."
+  },
+  {
+   "original": "官司",
+   "reading": "guansi",
+   "english": "the authorities",
+   "why": "The office or officials in charge."
+  },
+  {
+   "original": "納幣",
+   "reading": "nabi",
+   "english": "sending betrothal gifts",
+   "why": "A step of the Chinese marriage rites, literally 'presenting the silks'."
+  },
+  {
+   "original": "奴婢",
+   "reading": "nubi",
+   "english": "slaves",
+   "why": "Literally 'male and female slaves'."
+  },
+  {
+   "original": "野人",
+   "reading": "yeren",
+   "english": "wild people",
+   "why": "'People of the wilds'. The same English as unit zhenla-2."
+  },
+  {
+   "original": "撞",
+   "reading": "zhuang",
+   "english": "zhuang",
+   "why": "The common name for the wild people, used as an insult; 撞賊 adds the Chinese word 'thief'."
+  },
+  {
+   "original": "巴駞 / 米",
+   "reading": "batuo / mi",
+   "english": "batuo (father) / mi (mother)",
+   "why": "Local words written for their sound, with Zhou's meanings; also what slaves call master and mistress."
+  },
+  {
+   "original": "梅 别 卑 般 孛監 荅",
+   "reading": "mei, bie, bei, ban, bojian, da",
+   "english": "mei, bie, bei, ban, ⟨?bojian⟩, da (one, two, three, four, five, ten)",
+   "why": "The local numbers written for their sound. Another text has 孛藍 bolan for five."
+  },
+  {
+   "original": "邦 / 補溫 / 吃賴",
+   "reading": "bang / buwen / chilai",
+   "english": "bang (elder brother or sister) / buwen (younger brother) / chilai (mother's brother)",
+   "why": "Local kinship words written for their sound, with Zhou's meanings."
+  },
+  {
+   "original": "備世",
+   "reading": "beishi",
+   "english": "beishi",
+   "why": "The local word for China as Zhou wrote it. Pelliot says it recalls nothing known."
+  },
+  {
+   "original": "秀才",
+   "reading": "xiucai",
+   "english": "scholar",
+   "why": "A Chinese word for a man of learning, used in the section on language for the banjie."
+  }
+ ],
+ "voices": "Zhou Daguan's own voice throughout: he writes as 'I' (余) and reports what he saw and what he was told.",
+ "source": {
+  "page": "https://zh.wikisource.org/wiki/真臘風土記_(四庫全書本)",
+  "revision": 14234104,
+  "scan": "https://commons.wikimedia.org/wiki/File:文淵閣四庫全書_0594冊.djvu",
+  "scanRevision": 1044435266,
+  "scanPages": "59-65",
+  "printedPages": "594-54 to 594-60",
+  "proofreading": "all scan pages: level 1 未校对 (typed by CollationBot, 23 November 2026)",
+  "checkedAgainstScan": "yes: every column of every page in this unit was read against the 1920-pixel page images; differences are in Vitruvian Manager's note on the source",
+  "fetched": "2026-12-23",
+  "scanPageRevisions": {
+   "59": 13386110,
+   "60": 13386111,
+   "61": 13386112,
+   "62": 13386113,
+   "63": 13386114,
+   "64": 13386115,
+   "65": 13386116
+  }
+ }
+}

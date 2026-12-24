@@ -1,0 +1,381 @@
+{
+ "slug": "beyond-abyssal-thinking",
+ "chapter": 3,
+ "lang": "pt",
+ "dir": "ltr",
+ "marks": "none",
+ "originals": {
+  "c03-p01": "À luz do que foi dito anteriormente, ficamos com a ideia de que, a menos que se defronte com uma resistência activa, o pensamento abissal continuará a auto‑reproduzir-se, por mais excludentes que sejam as práticas que origina. Assim, a resistência política deve ter como postulado a resistência epistemológica. Como foi dito inicialmente, não existe justiça social global sem justiça cognitiva global. Isto significa que a tarefa crítica que se avizinha não pode ficar limitada à geração de alternativas.",
+  "c03-p02": "Ela requer, de facto, um pensamento alternativo de alternativas. É preciso um novo pensamento, um pensamento pós-abissal. Será possível? Existirão as condições que, se devidamente aproveitadas, poderão dar-lhe uma chance?",
+  "c03-p03": "A investigação sobre estas condições explica a minha especial atenção ao contra-movimento que mencionei acima, resultante do abalo que as linhas abissais globais têm vindo a sofrer desde 1970 e 1980: movimento a que dei o nome de cosmopolitismo subalterno.[^42]",
+  "c03-p04": "O cosmopolitismo subalterno contém uma promessa real apesar de o seu carácter ser de momento claramente embrionário. De facto, para captá‑lo é necessário realizar o que chamo sociologia das emergências (Santos, 2004). Esta consiste numa amplificação simbólica de sinais, pistas e tendências latentes que, embora dispersas, embrionárias e fragmentadas, apontam para novas constelações de sentido tanto no que respeita à compreensão como à transformação do mundo. O cosmopolitismo subalterno manifesta-se através das iniciativas e movimentos que constituem a globalização contra-hegemónica.",
+  "c03-p05": "Consiste num vasto conjunto de redes, iniciativas, organizações e movimentos que lutam contra a exclusão económica, social, política e cultural gerada pela mais recente incarnação do capitalismo global, conhecido como globalização neoliberal (Santos, 2001, 2006b, 2006c). Atendendo a que a exclusão social é sempre produto de relações de poder desiguais, estas iniciativas, movimentos e lutas são animados por um <i>ethos</i> redistributivo no sentido mais amplo da expressão, o qual implica a redistribuição de recursos materiais, sociais, políticos, culturais e simbólicos e, como tal, se baseia, simultaneamente, no princípio da igualdade e no princípio do reconhecimento da diferença. Desde o início do novo século, o Fórum Social Mundial tem sido a expressão mais conseguida de globalização contra-hegemónica e de cosmopolitismo subalterno.[^43]",
+  "c03-p06": "De entre os movimentos que têm vindo a participar no Fórum Social Mundial, os movimentos indígenas são, do meu ponto de vista, aqueles cujas concepções e práticas representam a mais convincente emergência do pensamento pós-abissal. Este facto é muito auspicioso para a possibilidade de um pensamento pós-abissal, sendo que os povos indígenas são os habitantes paradigmáticos do outro lado da linha, o campo histórico do paradigma da apropriação/violência.",
+  "c03-p07": "A novidade do cosmopolitismo subalterno reside, acima de tudo, em ter um profundo sentido de incompletude, sem contudo ambicionar a completude. Por um lado, defende que a compreensão do mundo excede largamente a compreensão ocidental do mundo e, portanto, a nossa compreensão da globalização é muito menos global que a própria globalização. Por outro lado, defende que quanto mais compreensões não-ocidentais forem identificadas mais evidente se tornará o facto de que muitas outras continuam por identificar e que as compreensões híbridas, que misturam componentes ocidentais e não‑ocidentais, são virtualmente infinitas. O pensamento pós‑abissal parte da ideia de que a diversidade do mundo é inesgotável e que esta diversidade continua desprovida de uma epistemologia adequada.",
+  "c03-p08": "Por outras palavras, a diversidade epistemológica do mundo continua por construir.",
+  "c03-p09": "A seguir apresento um esquema geral do pensamento pós-abissal. Concentro-me nas suas dimensões epistemológicas, deixando de lado as suas dimensões jurídicas.[^44]",
+  "c03-n10": "Não me ocupo aqui dos debates actuais sobre o cosmopolitismo. Na sua longa história, cosmopolitismo significou universalismo, tolerância, patriotismo, cidadania global, comunidade global de seres humanos, culturas globais, etc. O que ocorre mais frequentemente quando este conceito é aplicado – seja como instrumento específico para descrever uma realidade ou como instrumento em lutas políticas – é que a incondicional natureza inclusiva da sua formulação abstracta tem vindo a ser utilizada para prosseguir interesses excludentes de um grupo social específico. De certo modo, o cosmopolitismo tem sido privilégio daqueles que podem tê-lo.",
+  "c03-n11": "A forma como revisito este conceito prevê a identificação dos grupos cujas aspirações são negadas ou tornadas invisíveis pelo uso hegemónico do conceito, mas que podem ser beneficiados pelo uso alternativo do mesmo. Parafraseando Stuart Hall, que levantou uma questão semelhante em relação ao conceito de identidade (1996), eu pergunto: quem precisa do cosmopolitismo? A resposta é simples: todo aquele que for vítima de intolerância e discriminação necessita de tolerância; todo aquele a quem seja negada a dignidade humana básica necessita de uma comunidade de seres humanos; todo aquele que seja não-cidadão necessita da cidadania mundana numa dada comunidade ou nação. Em suma, os socialmente excluídos, vítimas da concepção hegemónica de cosmopolitismo, necessitam de um tipo diverso de cosmopolitismo.",
+  "c03-n12": "O cosmopolitismo subalterno constitui, deste modo, uma variante de oposição. Da mesma forma que a globalização neoliberal não reconhece quaisquer formas alternativas de globalização, também o cosmopolitismo sem adjectivos nega a sua própria especificidade. O cosmopolitismo subalterno de oposição é uma forma cultural e política de globalização contra‑hegemónica. É o nome dos projectos emancipatórios cujas reivindicações e critérios de inclusão social vão além dos horizontes do capitalismo global.",
+  "c03-n13": "Outros, com preocupações similares, também adjectivaram o cosmopolitismo: cosmopolitismo enraizado (Cohen, 1992), cosmopolitismo patriótico (Appiah, 1998), cosmopolitismo vernáculo (Bhabha, 1996; Diouf, 2000), etnicidade cosmopolita (Werbner, 2002), ou cosmopolitismo das classes trabalhadoras (Wrebner, 1999). Sobre formas distintas de cosmopolitismo, ver Breckeridge <i>et al</i>. (org.), 2002.",
+  "c03-n14": "Sobre a dimensão cosmopolita do Fórum Social Mundial, ver Nisula e Sehm-Patomäki, 2002; Fisher e Ponniah, 2003; Sen <i>et al.</i>, 2004; Polet, 2004; Santos, 2006c; Teivainen, no prelo.",
+  "c03-n15": "Sobre o meu anterior confronto crítico com a epistemologia moderna, ver Santos, 1988, 1995: 7-55, 2000: 209-235, 2004; Santos (org.), 2003a. Ver também Santos, Meneses e Nunes, 2004."
+ },
+ "notes": {
+  "c03-p01": [
+   "This unit is the paper’s second headed section, “Cosmopolitismo subalterno” (paragraphs 29 to 32 of the source, print pages 19 to 21). Passages 1 to 9 are the text; passages 10 to 15 are the author’s notes 42, 43 and 44.",
+   "“As was said at the beginning”: paragraph 13 of the paper says that the struggle for global social justice must also be a struggle for global cognitive justice.",
+   "“Postulado” is “postulate”: what has to be granted first. The sentence says that political resistance presupposes epistemological resistance.",
+   "“Excludentes” is “exclusionary”, as in the abstract."
+  ],
+  "c03-p02": [
+   "“It” in the first sentence is the critical task of the passage before (“a tarefa crítica”).",
+   "“Pensamento alternativo de alternativas” is the author’s own phrase: not only other options, but another way of thinking about what the options are. It is given word for word, but without the indefinite article of “um pensamento”: “a thinking” is not plain English, and units u00 and u01 leave the article out in the same way (the editor’s pass of 23 December 2026 made this unit agree with them).",
+   "“Existirão” is a future tense used for a question the author leaves open; English uses the present."
+  ],
+  "c03-p03": [
+   "“Mentioned above”: paragraph 16 of the paper, where the author says the present movement of the global lines is made up of a main movement, which he calls the return of the colonial and of the coloniser, and a subaltern counter-movement, which he calls subaltern cosmopolitanism.",
+   "“Abalo” is a shock or tremor. Paragraph 14 speaks of two “abalos tectónicos” (tectonic tremors) of the global lines in the last sixty years; the one meant here is the second.",
+   "“Since 1970 and 1980” is what the source has (“desde 1970 e 1980”). Paragraph 15 has “desde os anos de 1970 e 1980” (since the 1970s and 1980s), and that is probably what is meant here too. The English keeps the wording of this passage.",
+   "The call [^42] is the author’s note 42, given in passages 10 to 13."
+  ],
+  "c03-p04": [
+   "“Emergências” here are things that are emerging, not emergencies. The plural “emergences” is unusual English, but it is the author’s term and is kept.",
+   "Santos, 2004: in the paper’s list of references this is “A Critique of Lazy Reason: Against the Waste of Experience”, in I. Wallerstein (org.), The Modern World-System in the Longue Durée, Boulder: Paradigm Publishers, pages 157-197. The list also has two edited books marked 2004a and 2004b; they are not the work meant.",
+   "“Dispersas, embrionárias e fragmentadas” are feminine plurals, so by grammar they describe the clues and tendencies (“pistas”, “tendências”) and not the signs (“sinais”, masculine). The English, like the sense, lets them cover all three.",
+   "“Constelações de sentido”: “sentido” is taken as “meaning”. It can also mean “direction”."
+  ],
+  "c03-p05": [
+   "“It consists” has no stated subject in the Portuguese (“Consiste”). By grammar it carries on from “subaltern cosmopolitanism”, the subject of the sentence before; by sense it may be “counter-hegemonic globalisation”, the last thing named. The English “It” leaves this open, as the source does.",
+   "“Conhecido” (known) is masculine, so by grammar it goes with “capitalismo global” and not with “incarnação”, which is feminine. The sense is that the latest incarnation is what is called neoliberal globalisation. The English wording allows both.",
+   "The second sentence of the Portuguese is cut in two here, before “o qual implica” (“which implies”); nothing is left out. The repeated word “ethos” at the start of the new sentence stands for “o qual”.",
+   "Santos, 2001, 2006b, 2006c: in the paper’s list of references these are “Os processos da globalização”, in B. S. Santos (org.), Globalização: Fatalidade ou utopia?, Porto: Afrontamento, pages 31-106; A gramática do tempo, Porto: Afrontamento; and The Rise of the Global Left: The World Social Forum and Beyond, London: Zed Books.",
+   "World Social Forum: an annual meeting of civil society organisations, first held in Brazil (English Wikipedia, article “World Social Forum”, revision 1389613290, read 23 December 2026). The author’s own books on it are in the list of references (Santos, 2005 and 2006c).",
+   "“A expressão mais conseguida” is “the most accomplished expression”; “the most successful” would also be fair.",
+   "The call [^43] is the author’s note 43, given in passage 14."
+  ],
+  "c03-p06": [
+   "“The other side of the line”: in the paper’s scheme the abyssal line has “this side” (“este lado da linha”), the metropolitan societies, and “the other side”, the colonial zone. Paragraph 14 of the paper uses both phrases.",
+   "“Appropriation/violence” is the pair that, in the paper, governs the other side of the line; it is set against “regulação/emancipação” (regulation/emancipation) on this side. The slash is the author’s.",
+   "“Emergência” is “emergence”, the word of the “sociology of emergences” in passage 4.",
+   "“Campo histórico” is “historical field”; “campo” could also be read as “domain” or “terrain”."
+  ],
+  "c03-p07": [
+   "“And, therefore, our understanding of globalisation”: the Portuguese does not repeat “que” (“that”) here, so it is not clear whether this conclusion is part of what subaltern cosmopolitanism holds or is the author’s own inference. The English leaves it as open as the source.",
+   "“Virtualmente infinitas”: “virtually” in the sense of “for practical purposes”. It could also be read as “potentially”.",
+   "“Compreensão” is “understanding” throughout, and its plural “compreensões” is “understandings”."
+  ],
+  "c03-p08": [
+   "“Continua por construir” is literally “continues to be yet to build”. “Construir” is “to build” or “to construct”; the abstract has the noun “construção” (construction).",
+   "“A diversidade epistemológica do mundo” is also part of the title of a 2004 text by Santos, Meneses and Nunes in the paper’s list of references, cited in note 44 (passage 15)."
+  ],
+  "c03-p09": [
+   "“Esquema geral” is “general outline”; “general scheme” would be the word-for-word reading.",
+   "“Jurídicas” is “legal” (of the law). “Juridical” is the closer word in form.",
+   "The outline is the next section of the paper, “Pensamento pós-abissal como um pensamento ecológico”, with its seven subsections.",
+   "The call [^44] is the author’s note 44, given in passage 15."
+  ],
+  "c03-n10": [
+   "This is the author’s note 42, part 1 of 4. The note is called at the end of passage 3.",
+   "The Portuguese sets “seja como instrumento ... lutas políticas” between two dashes; the English uses commas.",
+   "“A incondicional natureza inclusiva” is literally “the unconditional inclusive nature”.",
+   "“Those who can have it” is word for word (“daqueles que podem tê-lo”); the sense is those who can afford it."
+  ],
+  "c03-n11": [
+   "This is the author’s note 42, part 2 of 4.",
+   "Stuart Hall (1996): in the paper’s list of references this is Hall, Stuart, “Who Needs Identity?”, in Stuart Hall; Paul Du Gay (orgs.), Questions of Cultural Identity, London: Sage, pages 1-17. The author’s question, “quem precisa do cosmopolitismo?”, is modelled on that title. It is the author’s paraphrase, not a quotation, and it is translated from his Portuguese.",
+   "⟨?worldly⟩: “cidadania mundana” is doubtful. “Mundano” means “worldly”, “of this world”, and that is the reading given. It could mean ordinary, everyday citizenship in some particular community. But the three needs in this sentence answer the list in passage 10 (tolerance, a global community of human beings, “cidadania global”), so the author may mean “world citizenship”, for which the usual Portuguese would be “cidadania mundial”. The source’s word is kept and not corrected.",
+   "“Prevê” is “provides for” or “envisages”.",
+   "“Todo aquele que” is “everyone who”; it is given as “anyone who” three times, as the Portuguese repeats it three times.",
+   "“Um tipo diverso” is “a different kind”; it is given as “another kind”."
+  ],
+  "c03-n12": [
+   "This is the author’s note 42, part 3 of 4.",
+   "“De oposição” is literally “of opposition”; it is given as “oppositional” in both places.",
+   "“Cosmopolitanism without adjectives” (“sem adjectivos”) is cosmopolitanism with no qualifying word such as “subaltern”. The next passage lists adjectives that other writers have given it.",
+   "“Reivindicações” is “claims”; “demands” would also be fair.",
+   "“É o nome dos projectos emancipatórios” is literally “it is the name of the emancipatory projects”; it is given as “It names the emancipatory projects”."
+  ],
+  "c03-n13": [
+   "This is the author’s note 42, part 4 of 4.",
+   "The five labels are translated from the author’s Portuguese (“enraizado”, “patriótico”, “vernáculo”, “etnicidade cosmopolita”, “das classes trabalhadoras”). The works cited are in English, and their titles in the paper’s list of references show the authors’ own wording: “Rooted Cosmopolitanism” (Cohen), “Cosmopolitan Patriots” (Appiah), “Vernacular Cosmopolitanism” (Bhabha, Diouf), “Cosmopolitan Ethnicity” (Werbner) and “Working Class Cosmopolitans” (Wrebner).",
+   "The works, from the paper’s list of references: Cohen, Mitchell (1992), in Dissent, 39(4); Appiah, Kwame Anthony (1998), in P. Cheah; B. Robbins (orgs.), Cosmopolitics: Thinking and Feeling Beyond the Nation; Bhabha, Homi (1996), in Text and Nation; Diouf, Mamadou (2000), in Public Culture, 12(3); Werbner, Richard (2002), in Journal of Southern African Studies, 28(4); Wrebner, Pnina (1999), in Social Anthropology, 7(1); Breckenridge, Carol et al. (orgs.) (2002), Cosmopolitanism, Durham: Duke UP.",
+   "“Wrebner” and “Breckeridge” are printed so in the source and are kept. The source record lists both as slips, for Werbner and Breckenridge. The list of references also prints “Wrebner, Pnina”, but it has “Breckenridge” correctly. “Werbner, 2002” and “Wrebner, 1999” are two different authors in that list, Richard and Pnina.",
+   "“(org.)” is short for “organizador”, the Portuguese for the editor of a collective book; it is given as “(ed.)”. The note has the singular though it cites “et al.”; the list of references has “(orgs.)”."
+  ],
+  "c03-n14": [
+   "This is the author’s note 43, called at the end of passage 5.",
+   "The works, from the paper’s list of references: Nisula, Laura; Sehm-Patomäki, Katarina (orgs.) (2002), We, the Peoples of the World Social Forum; Fisher, William F.; Ponniah, Thomas (2003), Another World is Possible: Popular Alternatives to Globalization at the World Social Forum; Sen, Jai et al. (orgs.) (2004), World Social Forum: Challenging Empires; Polet, François (org.) (2004), Globalizing Resistance: The State of Struggle; Santos (2006c), The Rise of the Global Left: The World Social Forum and Beyond; Teivainen, Teivo, Democracy in Movement: The World Social Forum as a Political Process, London: Routledge.",
+   "“No prelo” is “in press”: the book had not yet come out when the paper was printed in 2007. The list of references also gives it as “no prelo”. Whether and when it appeared was not checked."
+  ],
+  "c03-n15": [
+   "This is the author’s note 44, called at the end of passage 9.",
+   "The numbers after the colons are page ranges, given as the source has them.",
+   "The works, from the paper’s list of references: Santos (1988), Um discurso sobre as ciências; (1995), Toward a New Common Sense: Law, Science and Politics in the Paradigmatic Transition; (2000), A crítica da razão indolente. Contra o desperdício da experiência, para um novo senso comum; (2004), “A Critique of Lazy Reason: Against the Waste of Experience”; Santos (org.) (2003a), Conhecimento prudente para uma vida decente: Um discurso sobre as ciências revisitado; Santos, Boaventura de Sousa; Meneses, Maria Paula; Nunes, João Arriscado (2004), “Introdução: para ampliar o cânone da ciência: a diversidade epistemológica do mundo”, in B. S. Santos (org.), Semear outras soluções.",
+   "“Confronto crítico” is “critical confrontation”; “critical engagement” would be the milder English."
+  ]
+ },
+ "extras": {
+  "c03-p01": {
+   "kind": "para",
+   "para": 29,
+   "printPage": "19-20",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c03-p02": {
+   "kind": "para",
+   "para": 29,
+   "printPage": "20",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c03-p03": {
+   "kind": "para",
+   "para": 29,
+   "printPage": "20",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c03-p04": {
+   "kind": "para",
+   "para": 30,
+   "printPage": "20",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c03-p05": {
+   "kind": "para",
+   "para": 30,
+   "printPage": "20-21",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c03-p06": {
+   "kind": "para",
+   "para": 30,
+   "printPage": "21",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c03-p07": {
+   "kind": "para",
+   "para": 31,
+   "printPage": "21",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c03-p08": {
+   "kind": "para",
+   "para": 31,
+   "printPage": "21",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c03-p09": {
+   "kind": "para",
+   "para": 32,
+   "printPage": "21",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c03-n10": {
+   "kind": "note",
+   "note": "42",
+   "notePart": "1 of 4",
+   "printPage": "20",
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "calledIn": "c03-p03"
+  },
+  "c03-n11": {
+   "kind": "note",
+   "note": "42",
+   "notePart": "2 of 4",
+   "printPage": "20",
+   "doubtMarks": 1,
+   "gapMarks": 0,
+   "calledIn": "c03-p03"
+  },
+  "c03-n12": {
+   "kind": "note",
+   "note": "42",
+   "notePart": "3 of 4",
+   "printPage": "20",
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "calledIn": "c03-p03"
+  },
+  "c03-n13": {
+   "kind": "note",
+   "note": "42",
+   "notePart": "4 of 4",
+   "printPage": "20",
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "calledIn": "c03-p03"
+  },
+  "c03-n14": {
+   "kind": "note",
+   "note": "43",
+   "printPage": "21",
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "calledIn": "c03-p05"
+  },
+  "c03-n15": {
+   "kind": "note",
+   "note": "44",
+   "printPage": "21",
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "calledIn": "c03-p09"
+  }
+ },
+ "glossary": [
+  {
+   "original": "cosmopolitismo subalterno",
+   "reading": "cosmopolitismo subalterno",
+   "english": "subaltern cosmopolitanism",
+   "why": "The author’s name for the counter-movement to the present shift of the global lines. Word for word. “Subaltern” (of lower rank, subordinated) is kept as the established English word for “subalterno”."
+  },
+  {
+   "original": "cosmopolitismo subalterno de oposição; variante de oposição",
+   "reading": "cosmopolitismo subalterno de oposição",
+   "english": "oppositional subaltern cosmopolitanism; oppositional variant",
+   "why": "“De oposição” is literally “of opposition”. “Oppositional” reads as one adjective beside “subaltern”, which is how note 42 uses it."
+  },
+  {
+   "original": "pensamento abissal",
+   "reading": "pensamento abissal",
+   "english": "abyssal thinking",
+   "why": "As in unit u00."
+  },
+  {
+   "original": "pensamento pós-abissal",
+   "reading": "pensamento pós-abissal",
+   "english": "post-abyssal thinking",
+   "why": "As in unit u00. Where the Portuguese has the indefinite article (“um pensamento pós-abissal”) the English leaves it out, as units u00 and u01 do, because “a thinking” is not plain English (the editor’s pass of 23 December 2026; this unit first kept the article)."
+  },
+  {
+   "original": "pensamento alternativo de alternativas",
+   "reading": "pensamento alternativo de alternativas",
+   "english": "alternative thinking of alternatives",
+   "why": "The author’s phrase, word for word: a different way of thinking about alternatives, as against only producing more alternatives."
+  },
+  {
+   "original": "linhas abissais globais",
+   "reading": "linhas abissais globais",
+   "english": "global abyssal lines",
+   "why": "As in unit u02 (global abyssal lines); it joins the “abyssal lines” and “global lines” of unit u00."
+  },
+  {
+   "original": "o outro lado da linha",
+   "reading": "o outro lado da linha",
+   "english": "the other side of the line",
+   "why": "Word for word. In the paper it is the colonial side of the abyssal line, set against “este lado da linha” (this side of the line)."
+  },
+  {
+   "original": "apropriação/violência",
+   "reading": "apropriação/violência",
+   "english": "appropriation/violence",
+   "why": "The author’s pair for what governs the other side of the line, written with a slash as he writes it. Its counterpart is “regulação/emancipação” (regulation/emancipation)."
+  },
+  {
+   "original": "justiça cognitiva global",
+   "reading": "justiça cognitiva global",
+   "english": "global cognitive justice",
+   "why": "The positive of “injustiça cognitiva global” (global cognitive injustice) in unit u00; the same word order."
+  },
+  {
+   "original": "contra-movimento",
+   "reading": "contra-movimento",
+   "english": "counter-movement",
+   "why": "Word for word; set by the author against the “movimento principal” (main movement) of paragraph 16."
+  },
+  {
+   "original": "abalo",
+   "reading": "abalo",
+   "english": "tremor",
+   "why": "A shock or tremor; paragraph 14 has “abalos tectónicos”, which unit u02 gives as “tectonic tremors”. The one meant here is the second of those two, so the same word is used (the editor’s pass of 23 December 2026; this unit first had “shaking”)."
+  },
+  {
+   "original": "sociologia das emergências",
+   "reading": "sociologia das emergências",
+   "english": "sociology of emergences",
+   "why": "The author’s coined term. “Emergências” are things emerging, so “emergences”, not “emergencies”; the unusual plural is his. Its companion term in the paper is “sociologia das ausências” (sociology of absences)."
+  },
+  {
+   "original": "emergência",
+   "reading": "emergência",
+   "english": "emergence",
+   "why": "The same word as in “sociology of emergences”, so that the link between passages 4 and 6 shows."
+  },
+  {
+   "original": "globalização contra-hegemónica",
+   "reading": "globalização contra-hegemónica",
+   "english": "counter-hegemonic globalisation",
+   "why": "Word for word, with British spelling."
+  },
+  {
+   "original": "globalização neoliberal",
+   "reading": "globalização neoliberal",
+   "english": "neoliberal globalisation",
+   "why": "Word for word."
+  },
+  {
+   "original": "reconhecimento da diferença",
+   "reading": "reconhecimento da diferença",
+   "english": "recognition of difference",
+   "why": "Word for word; the principle the author sets beside the principle of equality."
+  },
+  {
+   "original": "Fórum Social Mundial",
+   "reading": "Fórum Social Mundial",
+   "english": "World Social Forum",
+   "why": "The usual English name of the body; it appears in the English book titles in the paper’s own list of references."
+  },
+  {
+   "original": "incompletude; completude",
+   "reading": "incompletude; completude",
+   "english": "incompleteness; completeness",
+   "why": "Word for word."
+  },
+  {
+   "original": "compreensão; compreensões",
+   "reading": "compreensão; compreensões",
+   "english": "understanding; understandings",
+   "why": "One English word throughout, so that “compreensão do mundo”, “compreensão ocidental do mundo” and “compreensões híbridas” stay linked."
+  },
+  {
+   "original": "diversidade epistemológica do mundo",
+   "reading": "diversidade epistemológica do mundo",
+   "english": "epistemological diversity of the world",
+   "why": "Word for word."
+  },
+  {
+   "original": "excludente",
+   "reading": "excludente",
+   "english": "exclusionary",
+   "why": "As in the English of the abstract (unit u00, passage 2: “excludentes” as “exclusionary”)."
+  },
+  {
+   "original": "cidadania mundana",
+   "reading": "cidadania mundana",
+   "english": "⟨?worldly⟩ citizenship",
+   "why": "Doubtful: “mundana” is “worldly”, but the author may mean “world citizenship” (usually “cidadania mundial”). See the note to passage 11."
+  },
+  {
+   "original": "jurídico",
+   "reading": "jurídico",
+   "english": "legal",
+   "why": "“Dimensões jurídicas” are the dimensions that have to do with law. “Juridical” is closer in form but rarer in plain English."
+  },
+  {
+   "original": "(org.)",
+   "reading": "organizador",
+   "english": "(ed.)",
+   "why": "The Portuguese mark for the editor of a collective book, in the author’s citations."
+  }
+ ]
+}

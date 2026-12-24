@@ -1,0 +1,41 @@
+{
+ "slug": "bill-of-rights-1689",
+ "built": "2026-12-23",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "bill-of-rights-allegory-1803",
+   "place": "front",
+   "file": "File:Allegory of the English Bill of Rights.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Allegory_of_the_English_Bill_of_Rights.png",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Allegory_of_the_English_Bill_of_Rights.png/500px-Allegory_of_the_English_Bill_of_Rights.png",
+   "width": 500,
+   "height": 354,
+   "title": "Allegory of the English Bill of Rights",
+   "author": "Unknown author",
+   "unknownAuthor": true,
+   "date": "1803",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [],
+   "bytes": 146435,
+   "read": "2026-12-23",
+   "alt": "An allegorical engraving of the Bill of Rights, dated 1803 on its file page: a helmeted Britannia holds a crown over William and Mary and shows them a scroll marked “Bill of Rights”, a child kneeling at her feet and ships at sea behind",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     40,
+     50,
+     1.04
+    ],
+    "to": [
+     55,
+     40,
+     1.16
+    ],
+    "seconds": 24
+   }
+  }
+ ]
+}

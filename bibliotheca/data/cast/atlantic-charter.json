@@ -1,0 +1,32 @@
+{
+ "slug": "atlantic-charter",
+ "title": "The Atlantic Charter: Joint Statement by President Roosevelt and Prime Minister Churchill (14 August 1941)",
+ "author": "The President of the United States and the Prime Minister of the United Kingdom",
+ "year": 1941,
+ "era": [1941,1941],
+ "bound": {"text":1941,"notes":1941},
+ "generated": "2026-12-24T04:37:48.501Z",
+ "threshold": 0.75,
+ "minMentions": 2,
+ "rules": "Names the lake does not know, seen at least minMentions times (twice unless the head says otherwise), resolved against Wikidata. A record at or over the threshold is auto and fed to the lake (lake/scripts/adapters.mjs, bibliotheca); under it, review, fed only once a human flips it. Overrides, kept by every run: { \"name\": \"<as in the text>\", \"qid\": \"Q…\" } (the name means that item: auto, or the decision given with it), { \"name\", \"decision\": \"auto\" | \"review\" | \"skip\" } (skip: a false positive, never fed), { \"qid\", \"decision\": \"skip\" } (that item under any name), each with a \"note\" saying why; \"local\": true with a name keeps the name out of the lake though its entity is fed (a title, or a name other books give other men), and \"shelf\": false proposes no shelf decision for it, and \"placed\": true brings in an entity whose only name in the book is another's, at the places the shelf gives it. A record's local names (one-word given names the entity lacks on Wikidata, and the overrides' local names) are kept out of the lake; the report proposes shelf decisions that give them back to it in this book.",
+ "counts": {"names":6,"resolved":3,"entities":3,"auto":3,"review":0,"unresolved":1,"skipped":2},
+ "overrides": [
+  {"name":"Lease-Lend Act","qid":"Q207637","placed":true,"event":true,"local":true,"note":"the Lease-Lend Act, under which the munitions were supplied: Lend-Lease (the Act of March 1941), named once; Wikidata gives it \"Lend Lease Act\", not the statement's form"},
+  {"name":"self government","qid":"Q417633","placed":true,"event":true,"local":true,"note":"\"sovereign rights and self government restored\" (the third point): the idea, named once, written without Wikidata's hyphen"},
+  {"name":"social security","qid":"Q2483208","placed":true,"event":true,"note":"\"improved labor standards, economic advancement and social security\" (the fifth point): the idea, named once"},
+  {"name":"President","decision":"skip","note":"a title (the President of the United States, Roosevelt in 1941), not Woodrow Wilson"},
+  {"name":"His Majesty","decision":"skip","note":"\"His Majesty's Government in the United Kingdom\": the King's government, not the Tower of London"}
+ ],
+ "records": [
+  {"name":"Lease-Lend Act","aliases":[],"local":["Lease-Lend Act"],"qid":"Q207637","label":"Lend-Lease","type":null,"dates":{},"description":"United States foreign policy during World War II","mentions":1,"first":{"ch":1,"p":"c01-p05"},"contexts":["c01-p05: …pply of munitions of war, as provided by the [Lease-Lend Act], for the armed forces of the United States a…"],"confidence":0.39,"decision":"auto","why":"override: the Lease-Lend Act, under which the munitions were supplied: Lend-Lease (the Act of March 1941), named once; Wikidata gives it \"Lend Lease Act\", not the statement's form; only the start of its name matches; not a person, place, polity, battle, war, organisation or work; 56 sitelinks; 1 mention; no other candidate; noted: only the start of its name matches","lake":{"type":"topic","aliases":["An Act to Promote the Defense of the United States","Lend Lease Act","An Act further to promote the defense of the United States, and for other purposes."],"rel":["Q30"]}},
+  {"name":"self government","aliases":[],"local":["self government"],"qid":"Q417633","label":"self-governance","type":null,"dates":{},"description":"self-governance of professions or industries, including unions, and formal or informal political units","mentions":1,"first":{"ch":1,"p":"c01-p12"},"contexts":["c01-p12: …e; and they wish to see sovereign rights and [self government] restored to those who have been forcibly dep…"],"confidence":0.52,"decision":"auto","why":"override: \"sovereign rights and self government restored\" (the third point): the idea, named once, written without Wikidata's hyphen; the name’s words are in its name; not a person, place, polity, battle, war, organisation or work; 44 sitelinks; 1 mention; no other candidate","lake":{"type":"topic","aliases":["self-government","home rule"],"rel":[]}},
+  {"name":"social security","aliases":[],"local":[],"qid":"Q2483208","label":"social security","type":null,"dates":{},"description":"action programs of government intended to promote the welfare of the population through assistance measures","mentions":1,"first":{"ch":1,"p":"c01-p14"},"contexts":["c01-p14: …ed labor standards, economic advancement and [social security];"],"confidence":0.61,"decision":"auto","why":"override: \"improved labor standards, economic advancement and social security\" (the fifth point): the idea, named once; the name is its label; not a person, place, polity, battle, war, organisation or work; 53 sitelinks; 1 mention; no other candidate","lake":{"type":"topic","aliases":["social protection","social security schemes"],"rel":[]}}
+ ],
+ "skipped": [
+  {"name":"President","aliases":[],"qid":"Q34296","label":"Woodrow Wilson","mentions":4,"note":"a title (the President of the United States, Roosevelt in 1941), not Woodrow Wilson"},
+  {"name":"His Majesty","aliases":[],"qid":"Q62378","label":"Tower of London","mentions":2,"note":"\"His Majesty's Government in the United Kingdom\": the King's government, not the Tower of London"}
+ ],
+ "unresolved": [
+  {"name":"Prime Minister","mentions":4,"first":{"ch":1,"p":"c01-p02"},"contexts":["c01-p02: …y the President of the United States and the [Prime Minister] of Great Britain is released for the informa…","c01-p03: The President of the United States and the [Prime Minister], Mr. Churchill, representing His Majesty’s G…","c01-p07: The President and the [Prime Minister] have had several conferences. They have cons…"],"why":"no candidate is a person, place, polity, battle, war, organisation or work"}
+ ]
+}

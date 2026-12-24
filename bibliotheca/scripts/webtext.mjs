@@ -5,8 +5,11 @@
 //     site      'frus'        a document of Foreign Relations of the United States at the State Department's Office of
 //                             the Historian (history.state.gov/historicaldocuments/<volume>/<document>);
 //               'nara'        a National Archives "Milestone Documents" page and its transcript (archives.gov);
+//               'reagan'      a speech's page at the Ronald Reagan Presidential Library (reaganlibrary.gov/archives/speech/…);
 //               'wikisource'  a page of English Wikisource with no scan behind it, read at one revision (title, revision)
-//     url       the page as a reader opens it; read, the day it was read; document, the FRUS document's id ("d475")
+//               'legislation' an Act of the English Parliament as enacted at legislation.gov.uk (…/aep/…/enacted; read
+//                             from its data.xml), the text of The Statutes of the Realm (23 December 2026)
+//     url      the page as a reader opens it; read, the day it was read; document, the FRUS document's id ("d475")
 // build-book.mjs calls sourceOf, which keeps the page as it came (cache/web-<slug>.html, or .json for Wikisource's
 // wikitext; never committed) and writes the plain text it makes of it to cache/web-<slug>.txt, in the shape the
 // shelf's layouts read: a paragraph a line, a blank line between two; a table's rows as lines, its cells set apart by
@@ -24,6 +27,14 @@
 //          the source's capitals ("top secret"); italics become _…_, which the builder drops (text.mjs, normalise).
 //   nara   the transcript the page gives under its heading "Transcript", paragraph by paragraph, and nothing of the page's
 //          own introduction;
+//   legislation  the Act's long title and its words, paragraph by paragraph, the sections' numbers before them ("II. …");
+//          not the short title and chapter number legislation.gov.uk sets above it (the Short Titles Act 1896's), the side
+//          notes of the print (a paragraph wholly in italic, and a section's title), nor the editors' commentaries (its
+//          variant readings and the like); words of the roll's schedule or interlined on it (<Addition>) are the Act's
+//          and stay; the letters the print supplies between square brackets inside a word stand without the brackets;
+//   reagan the speech as the page's body gives it, paragraph by paragraph, from its date to the speech's last words (since 23
+//          December 2026: Reagan at the Brandenburg Gate): the page numbers of the printing it was set from, "(Pg. 635)",
+//          go, as FRUS's do, and so do the editors' closing note ("NOTE: The President spoke at …") and the page's "TOP";
 //   wikisource  the page's text without its header, its licence and quality templates and its categories; a line
 //          indented with ":" (a quotation) a paragraph like the others; a table ({| … |}) its rows as lines, as a FRUS
 //          table's are (layout.tables 'rows'); templates as wikisource.mjs reads them. Since 20 December 2026 (the
@@ -38,7 +49,11 @@
 //          page numbers of a FRUS volume go; the case templates ({{USSCcase}}, {{USSCcase2}}, {{CaseCaption}}) and the
 //          page's divisions (<div class="courtopinion">) go, and a <blockquote> is a paragraph of its own, as {{quote|…}}
 //          is (wikisource.mjs). The Acts of Congress (the Homestead and Dawes Acts, the same day): {{PD-USGov}} goes,
-//          and so does the page's gallery of pictures of the enrolled sheets, with the heading over it.
+//          and so does the page's gallery of pictures of the enrolled sheets, with the heading over it. Since 20 December 2026 (the
+//          Anglo-Irish Treaty, from the Act of 1922 that schedules it): {{PD-IrishGov}}, a licence, goes; a run of
+//          lines that are each a {{rh|left|centre|right}}, the two delegations' signatures set side by side, is a table
+//          of those rows; an {{rh|…}} within a line is its words, three spaces between two; and a brace drawn as a
+//          bold sign ('''}''', the one that joins Haulbowline and Rathmullen in the treaty's annex) stays a brace.
 // A page whose shape is not the one expected stops the build.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { plain } from './wikisource.mjs';
@@ -71,7 +86,7 @@ export function frusText(html, id) {
   const own = new Map();
   const left = [];
   for (const m of s.matchAll(/<li id="([^"]+)" value="([^"]+)">\s*<span class="p-footnote">([\s\S]*?)<\/span>\s*<a class="footnote-backlink"/g)) {
-    if (/^\d+$/.test(m[2])) continue;
+    if (/^\d+[a-z]?$/.test(m[2])) continue; // (an editors' note inserted after another has a letter: Potsdam's "12a")
     const body = strip(m[3].replace(/<span class="tei-hi tei-hi1 document_italic">([\s\S]*?)<\/span>/g, '_$1_')
       .replace(/<dt>([\s\S]*?)<\/dt>\s*<dd>/g, ' $1 '));
     const mark = body.match(/\s*\[Footnote in the source\s+text\.(\s[^\]]*)?\]$/);
@@ -84,7 +99,7 @@ export function frusText(html, id) {
     .replace(/<p class="tei-note[^"]*inline">[\s\S]*?<\/p>/g, '')
     .replace(/<h1 class="tei-head[^"]*">[\s\S]*?<\/h1>/g, '')
     .replace(/<sup class="footnote-ref"><a id="[^"]*" href="#([^"]+)">([^<]*)<\/a><\/sup>/g, (m, ref, sign) => {
-      if (/^\d+$/.test(sign)) return '';
+      if (/^\d+[a-z]?$/.test(sign)) return '';
       if (!own.has(ref)) throw new Error(`FRUS: the mark ${sign} (${ref}) has no note of the source text`);
       return `\u0001${ref}\u0002`;
     })
@@ -113,6 +128,26 @@ export function frusText(html, id) {
   return { text: `${out.join('\n\n')}\n`, left };
 }
 
+/** An Act as enacted at legislation.gov.uk (its data.xml): the long title, then the Act's paragraphs (see the header). */
+export function legislationText(xml) {
+  const lt = xml.match(/<LongTitle>([\s\S]*?)<\/LongTitle>/), b = xml.indexOf('<Body'), e = xml.indexOf('</Body>');
+  if (!lt || b < 0 || e < b) throw new Error('legislation.gov.uk: the Act has no long title or no body');
+  const words = s => decode(s.replace(/<CommentaryRef[^>]*\/>/g, '').replace(/<[^>]+>/g, '')).replace(/(\w)\[([a-z]+)\](\w?)/g, '$1$2$3').replace(/\s+/g, ' ').trim();
+  const out = [words(lt[1])];
+  let number = null;
+  const body = xml.slice(b, e).replace(/<Title>[\s\S]*?<\/Title>|<Title\/>/g, '');
+  for (const m of body.matchAll(/<Pnumber[^>]*>([\s\S]*?)<\/Pnumber>|<Text>([\s\S]*?)<\/Text>/g)) {
+    if (m[1] !== undefined) { number = words(m[1]); continue; }
+    if (/^\s*<Emphasis>[^<]*<\/Emphasis>[\s.,;:]*$/.test(m[2])) continue; // a side note of the print
+    const t = words(m[2]);
+    if (!t) continue;
+    out.push(number ? `${number}. ${t}` : t);
+    number = null;
+  }
+  if (out.length < 2) throw new Error('legislation.gov.uk: the Act has no text');
+  return { text: `${out.join('\n\n')}\n`, left: [] };
+}
+
 /** The transcript of a National Archives Milestone Documents page: the paragraphs under its "Transcript" heading. */
 export function naraText(html) {
   const a = html.indexOf('<a id="transcript" name="transcript"></a>Transcript</h2>');
@@ -121,6 +156,19 @@ export function naraText(html) {
   const ps = [...body.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/g)].map(m => strip(m[1].replace(/<\/?(em|i)>/g, '_').replace(/<br[^>]*>/g, ' '))).filter(x => x && x !== ' ');
   if (!ps.length) throw new Error('National Archives: the transcript has no paragraphs');
   return { text: `${ps.join('\n\n')}\n`, left: [] };
+}
+
+/** A Reagan Library speech page's text (see the header): its body's paragraphs up to the editors' note. */
+export function reaganText(html) {
+  const a = html.indexOf('<div class="field field--name-body', html.indexOf('<article class="node node--type-speech-record'));
+  if (a < 0 || html.indexOf('<article class="node node--type-speech-record') < 0) throw new Error('Reagan Library: the page has no speech record');
+  const body = html.slice(a, html.indexOf('</article>', a));
+  const ps = [...body.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/g)].map(m => strip(m[1]).replace(/ ?\(Pg\. \d+\) ?/g, ' ').replace(/ +([,.;:])/g, '$1').trim()).filter(Boolean);
+  const end = ps.findIndex(p => /^NOTE: /.test(p) || p === 'TOP');
+  if (end < 2) throw new Error('Reagan Library: the speech has no editors\' note or "TOP" to end it');
+  const left = ps.slice(0, end).join(' ').match(/\(Pg\.[^)]*\)/g);
+  if (left) throw new Error(`Reagan Library: page numbers left in the text: ${left.join(' ')}`);
+  return { text: `${ps.slice(0, end).join('\n\n')}\n`, left: [] };
 }
 
 /** A Wikisource page's text (see the header) from its wikitext. */
@@ -180,8 +228,9 @@ async function fetched(web, file, refresh) {
     writeFileSync(file, JSON.stringify({ ...first, ...(more.length ? { more } : {}) }));
     return readFileSync(file, 'utf8');
   }
-  const r = await fetch(web.url, { headers: UA, signal: AbortSignal.timeout(60000) });
-  if (!r.ok) throw new Error(`${web.url}: HTTP ${r.status}`);
+  const url = web.site === 'legislation' ? `${web.url}/data.xml` : web.url; // (the Act's XML, not the page round it)
+  const r = await fetch(url, { headers: UA, signal: AbortSignal.timeout(60000) });
+  if (!r.ok) throw new Error(`${url}: HTTP ${r.status}`);
   const html = await r.text();
   writeFileSync(file, html);
   return html;
@@ -190,6 +239,7 @@ async function fetched(web, file, refresh) {
 export function textOf(web, raw) {
   if (web.site === 'frus') return frusText(raw, web.document);
   if (web.site === 'nara') return naraText(raw);
+  if (web.site === 'reagan') return reaganText(raw);
   if (web.site === 'wikisource') {
     const page = JSON.parse(raw), more = page.more || [];
     // (the pages kept must be the entry's, first and after it, each at its revision)
@@ -199,10 +249,26 @@ export function textOf(web, raw) {
     const texts = got.map(p => wikisourcePageText(p.text, { marks: web.marks }).text.trim());
     return { text: `${texts.join('\n\n')}\n`, left: [] };
   }
-  throw new Error(`web.site "${web.site}" is not one this reader knows (frus, nara, wikisource)`);
+  if (web.site === 'legislation') return legislationText(raw);
+  throw new Error(`web.site "${web.site}" is not one this reader knows (frus, nara, reagan, wikisource, legislation)`);
 }
 
+// A work of several FRUS documents (23 December 2026: the Yalta Conference's final documents, FRUS 1945, Malta and Yalta,
+// documents 500 to 503): web.documents lists them in the book's order, [{ document, url }], each kept as
+// cache/web-<slug>-<document>.html, and the text is theirs one after another.
 export async function sourceOf(entry, file, { refresh = false } = {}) {
+  if (entry.web.documents) {
+    const texts = [], all = [];
+    for (const d of entry.web.documents) {
+      const raw = await fetched({ ...entry.web, ...d }, file.replace(/\.txt$/, `-${d.document}.html`), refresh);
+      const { text, left } = frusText(raw, d.document);
+      texts.push(text.trim());
+      all.push(...left);
+    }
+    if (all.length) console.log(`left out, the editors' corrections in italic between brackets: ${all.join(' ')}`);
+    writeFileSync(file, `${texts.join('\n\n')}\n`);
+    return readFileSync(file, 'utf8');
+  }
   const raw = await fetched(entry.web, file.replace(/\.txt$/, entry.web.site === 'wikisource' ? '.json' : '.html'), refresh);
   const { text, left } = textOf(entry.web, raw);
   if (left.length) console.log(`left out, the editors' corrections in italic between brackets: ${left.join(' ')}`);

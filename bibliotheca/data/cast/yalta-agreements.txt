@@ -1,0 +1,125 @@
+The Yalta (Crimea) Conference: the Communiqué, the Protocol of Proceedings and the Agreements (11 February 1945): the cast — 72 names the lake does not know, seen at least twice (Wikidata: 0 requests, 572 answers from the cache)
+  resolved 28 into 27 records: 27 auto (fed to the lake), 0 review (fed once a human flips them); 27 unresolved; 17 skipped by the overrides
+  threshold 0.75; 44 overrides; era 1904–1945, names bound to 1945 (1945 for a name only a note uses)
+
+Auto: fed to the lake: 27
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.92  Q46        place                    Europe (17)                                     Europe — terrestrial continent located in north-western Eurasia
+  0.81  Q674419    place        1945–       Polish Provisional Government of National (13)  Provisional Government of National Unity — provisional government of Poland immediately after Worl
+  0.65  Q3773922   organisation 1944–       Provisional Government (10)                     Provisional Government of the Republic of Poland — government of Poland from 1944 to 1945
+  0.74  Q649       place                    Moscow (7)                                      Moscow — capital and most populous city of Russia
+  0.89  Q43056     organisation 1940–1945   Axis (6)                                        Axis Powers — major alliance of World War II
+  0.60  Q1504861   null         1945–1945   United Nations Conference (5)                   United Nations Conference on International Organization — Founding conference of the United Nation
+  0.88  Q37470     organisation 1945–       Security Council (4)                            United Nations Security Council — one of the six principal organs of the UN, charged with the main
+  0.72  Q362118    person       1900–1949   Stettinius (4)                                  Edward Reilly Stettinius, Jr. — American diplomat, ran Lend Lease (1900-1949)
+  0.45  Q633241    person       1882–1951   Clark Kerr (3)                                  Archibald Clark Kerr, 1st Baron Inverchapel — British diplomat (1882-1951)
+  0.64  Q783684    polity       1944–1946   French Provisional Government (3)               Provisional Government of the French Republic — former country (1944-1946)
+  0.80  Q84        place        47–         London (3)                                      London — capital and largest city of England and the United Kingdom
+  0.68  Q7835      place                    Crimea (2)                                      Crimea — Eastern European peninsula, in the Black Sea and Sea of Azov, disputed between Ukraine (d
+  0.65  Q335255    null                     Curzon Line (2)                                 Curzon Line — historical demarcation line between territories kept by post-WW2 Poland and territor
+  0.57  Q74881     polity       1904–       Dairen (2)                                      Dalian — city in Liaoning, China
+  0.42  Q176930    null         1942–       Declaration by the United Nations (2)           Declaration by United Nations — treaty
+  0.55  Q25904     null         1944–1944   Dumbarton Oaks (2)                              Dumbarton Oaks Conference — international conference
+  0.57  Q4152717   person       1905–1987   Gousev (2)                                      Fyodor Gusev — Soviet diplomat (1905–1987)
+  0.53  Q345531    person       1891–1986   Harriman (2)                                    W. Averell Harriman — American businessman, politician and diplomat (1891–1986)
+  0.79  Q36        polity       1000–       POLAND (2)                                      Poland — country in Central Europe
+  0.75  Q251395    organisation 1918–1946   Red Army (2)                                    Red Army — Soviet army and air force from 1918 to 1946
+  0.83  Q62        polity       1776–       San Francisco (2)                               San Francisco — city and county in California, United States
+  0.64  Q337987    null                     secret ballot (2)                               secret ballot — voting style that makes each vote anonymous
+  0.67  Q570629    person       1892–1955   Subasic (2)                                     Ivan Šubašić — Prime Minister of Yugoslavia (1892-1955)
+  0.79  Q36704     polity       1918–1992   YUGOSLAVIA (2)                                  Yugoslavia — 1918–1992 country in Southeastern Europe
+  0.60  Q1185641   null                     demilitarisation (1)                            demilitarisation — reduction of a nation's army, weapons, or military vehicles
+  0.60  Q869500    null         1936–       Montreux Convention (1)                         Montreux Convention — agreement regulating naval vessels in the Turkish Straits
+  0.35  Q12959951  null                     Tito-Subasic Agreement (1)                      Tito–Šubašić Agreements — 1944–45 agreements on post-WWII Yugoslavia
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 11, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "United Nations Conference": 'Q1504861', // United Nations Conference on International Organization (in the shelf)
+  "Stettinius": 'Q362118', // Edward Reilly Stettinius, Jr. (in the shelf)
+  "Clark Kerr": 'Q633241', // Archibald Clark Kerr, 1st Baron Inverchapel (in the shelf)
+  "French Provisional Government": 'Q783684', // Provisional Government of the French Republic (in the shelf)
+  "Dairen": 'Q74881', // Dalian (in the shelf)
+  "Dumbarton Oaks": 'Q25904', // Dumbarton Oaks Conference (in the shelf)
+  "Gousev": 'Q4152717', // Fyodor Gusev (in the shelf)
+  "Harriman": 'Q345531', // W. Averell Harriman (in the shelf)
+  "Subasic": 'Q570629', // Ivan Šubašić (in the shelf)
+  None proposed for 2, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "Polish Provisional Government of National" (Q674419 Provisional Government of National Unity): a part of "Polish Provisional Government of National Unity", which the lake knows whole after the build (Wikidata gives the full name, not this part): kept the book's, so nothing new is fed
+    "Provisional Government" (Q3773922 Provisional Government of the Republic of Poland): the Provisional Government "now functioning in Poland" (c01-p73, c01-p74, c01-p75 and the Protocol's repeat of them): the Provisional Government of the Republic of Poland; the name alone is the book's, since it also stands in the French and the new Polish governments' names, which the shelf gives to theirs; the shelf gives it back only at the places it names (at(), c01-p73#2, c01-p74#1, c02-p54#2, c02-p55#1), so it proposes no decision of its own
+
+Skipped by the overrides: 17
+  "German" (12) → Q189266 Eastern Front: an adjective (the German people, German militarism, German labour), not the Eastern Front
+  "President" (7) → Q34296 Woodrow Wilson: a title (the President of the United States of America, Roosevelt in February 1945), not Woodrow Wilson
+  "British" (6) → Q6373 British Museum: an adjective (the British Delegation, the British Joint Staff Mission), not the British Museum
+  "Ambassador" (4) → Q157037 nuncio: a title (Ambassador to the U. S. S. R., Ambassador in Great Britain), not the nuncio
+  "American" (4) → Q32396 American Airlines: an adjective (the American Ambassadors), not the airline
+  "Commissar" (4) → Q868550 Alternative Energies and Atomic Energy Commission: a title (People's Commissar for Foreign Affairs), not the French energy commission
+  "European" (4) → Q46 Europe: an adjective (the European Advisory Commission, European Affairs)
+  "Winston S" (4) → Q8016 Winston Churchill: the start of "Winston S. Churchill"; the shelf gives Churchill to him (Q8016), whom the lake has
+  "Soviet" (3) → Q15180 Soviet Union: an adjective (the Soviet Government, the Soviet-American proposal)
+  "Ambassadors" (2) → Q29971416 ambassador of Turkey: a title (the Bulgarian and Yugoslav Ambassadors), not the ambassador of Turkey
+  "Army" (2) → Q251395 Red Army: "General of the Army George C. Marshall": a rank, not the Red Army
+  "Constituent Assembly" (2) → Q876424 National Constituent Assembly: the Yugoslav constituent assembly to come, not the French National Constituent Assembly of 1789
+  "French" (2) → Q30971 French Polynesia: an adjective (the French Provisional Government, the French Forces), not French Polynesia
+  "Parliament" (2) → Q11010 Parliament of the United Kingdom: the last Yugoslav Parliament (Skupschina) and the temporary Parliament it would form, not the Parliament of the United Kingdom
+  "Poles" (2) → Q1027274 Polesí: the Polish people (Poles from abroad), not a village in Czechia
+  "Polish" (2) → Q172107 Polish–Lithuanian Commonwealth: an adjective (the Polish Provisional Government, Polish democratic leaders)
+  "Premier" (2) → Q1365987 Prémierfait: a title (the Soviet Premier), not a commune in France
+
+Unresolved: 27
+  "Foreign Secretaries" (10): Wikidata has no item of that name
+        c01-p01: …Soviet Socialist Republics have met with the [Foreign Secretaries], Chiefs of Staff and other advisors in the C…
+  "February" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p96: [February] 11, 1945
+  "Foreign Affairs" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p18: V. M. Molotov, People’s Commissar for [Foreign Affairs] of the USSR
+  "Three Powers" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p48: …ed. Under the agreed plan, the forces of the [Three Powers] will each occupy a separate zone of Germany.…
+  "Prime Minister" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p01: …r the past eight days, Winston S. Churchill, [Prime Minister] of Great Britain, Franklin D. Roosevelt, Pre…
+  "April" (3): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1945); Q2858967 April (first dated 1996, after 1945)
+        c01-p57: …eet at San Francisco in the United States on [April] 25th, 1945, to prepare the charter of such a…
+  "Chief of Staff" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p05: Fleet Admiral William D. Leahy, U. S. N., [Chief of Staff] to the President;
+  "Control Commission" (3): no candidate fits: Q190319 Control Commission of the Communist Party of the Soviet Union (undated and little known (10 sitelinks): a namesake)
+        c01-p48: …rovided for under the plan through a central [Control Commission] consisting of the Supreme Commanders of the …
+  "Government of the U" (3): no candidate fits: Q5589230 State of Kansas (undated and little known (1 sitelinks): a namesake); Q142384465 Government of the United Arab Emirates (undated and little known (0 sitelinks): a namesake); Q142384466 Government of the United Republic of Tanzania (undated and little known (0 sitelinks): a namesake)
+        c01-p75: …rly formed in conformity with the above, the [Government of the U]. S. S. R., which now maintains diplomatic re…
+  "Heads of Government" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p02: In addition to the three [Heads of Government], the following took part in the Conference:
+  "Marshal" (3): Wikidata has no item of that name
+        c01-p79: We have agreed to recommend to [Marshal] Tito and Dr. Subasic that the Agreement betw…
+  "Secretary of State" (3): no candidate fits: Q19889041 The Secretary of State (first dated 2005, after 1945)
+        c01-p04: Edward R. Stettinius, Jr., [Secretary of State]
+  "Soviet Government" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p47: …a basis for discussion the suggestion of the [Soviet Government] that the total sum of the reparation in acco…
+  "Annual" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p43: b) [Annual] deliveries of goods from current production …
+  "Associated Nations" (2): Wikidata has no item of that name
+        c02-p07: (b) such of the [Associated Nations] as have declared war on the common enemy by …
+  "Chairman of the Council of Peoples" (2): Wikidata has no item of that name
+        c01-p01: …States of America, and Marshal J. V. Stalin, [Chairman of the Council of Peoples]’ Commissars of the Union of Soviet Socialist…
+  "Commissars" (2): Wikidata has no item of that name
+        c01-p01: … Stalin, Chairman of the Council of Peoples’ [Commissars] of the Union of Soviet Socialist Republics h…
+  "Deputy People" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p21: A. Ya. Vyshinski, [Deputy People]’s Commissar for Foreign Affairs of the USSR
+  "General International Organisation" (2): Wikidata has no item of that name
+        c02-p11: …States of America to prepare a Charter for a [General International Organisation] for the maintenance of international peace a…
+  "Germans" (2): no candidate fits: Q2429732 Germansweek (undated and little known (11 sitelinks): a namesake); Q779169 Germans Abroad (undated and little known (3 sitelinks): a namesake); Q265891 Germansen River (undated and little known (5 sitelinks): a namesake)
+        c01-p49: …n in kind for the destruction wrought by the [Germans]; wipe out the Nazi party, Nazi laws, organiz…
+  "Great Powers" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p03: The leaders of the three [Great Powers]—the Soviet Union, the United States of Ameri…
+  "Heads" (2): no candidate fits: Q11395416 Heads (dated 1990, after 1945); Q2037049 Michael J. Heads (first dated 1957, after 1945)
+        c03-p01: The [Heads] of the three governments agreed as follows:
+  "Jr" (2): no candidate fits: Q1312565 JR (first dated 1983, after 1945); Q499071 East Japan Railway Company (first dated 1987, after 1945); Q1139242 JR Bourne (first dated 1970, after 1945)
+        c01-p04: Edward R. Stettinius, [Jr]., Secretary of State
+  "ON LIBERATED EUROPE" (2): Wikidata has no item of that name
+        c01-p60: DECLARATION [ON LIBERATED EUROPE]
+  "Peace Conference" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p76: …ontier of Poland should thereafter await the [Peace Conference].
+  "Soviet-American" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p49: The above [Soviet-American] proposal has been passed to the Moscow Repar…
+  "Use of German" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p44: c) [Use of German] labour.

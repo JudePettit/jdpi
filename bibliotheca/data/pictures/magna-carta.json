@@ -1,0 +1,51 @@
+{
+ "slug": "magna-carta",
+ "built": "2026-12-23",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "john-signs-the-great-charter",
+   "place": "front",
+   "file": "File:A Chronicle of England - Page 226 - John Signs the Great Charter.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Chronicle_of_England_-_Page_226_-_John_Signs_the_Great_Charter.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/A_Chronicle_of_England_-_Page_226_-_John_Signs_the_Great_Charter.jpg/500px-A_Chronicle_of_England_-_Page_226_-_John_Signs_the_Great_Charter.jpg",
+   "width": 500,
+   "height": 401,
+   "title": "A Chronicle of England - Page 226 - John Signs the Great Charter",
+   "author": "James William Edmund Doyle / Edmund Evans",
+   "date": "1864",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "James William Edmund Doyle",
+     "year": 1892,
+     "source": "https://commons.wikimedia.org/wiki/Creator:James_William_Edmund_Doyle"
+    },
+    {
+     "name": "Edmund Evans",
+     "year": 1905,
+     "source": "https://commons.wikimedia.org/wiki/Creator:Edmund_Evans"
+    }
+   ],
+   "bytes": 94387,
+   "read": "2026-12-23",
+   "alt": "King John, crowned, seated at a table under an awning with the charter before him, barons in mail standing to the left and churchmen to the right: James William Edmund Doyle’s picture in A Chronicle of England (1864), printed in colour by Edmund Evans",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     40,
+     50,
+     1.04
+    ],
+    "to": [
+     62,
+     45,
+     1.14
+    ],
+    "seconds": 22
+   }
+  }
+ ]
+}

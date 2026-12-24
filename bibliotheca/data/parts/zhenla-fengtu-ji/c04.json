@@ -1,0 +1,1284 @@
+{
+ "slug": "zhenla-fengtu-ji",
+ "chapter": 4,
+ "lang": "lzh-Hant",
+ "dir": "ltr",
+ "marks": "none",
+ "originals": {
+  "c04-p01": "轎之制以一木屈其中兩頭豎起雕刻花様以金銀裹之所謂金銀轎扛者此也",
+  "c04-p02": "每頭一尺之内釘鉤子以大布一條厚摺用繩繫於兩頭鉤中人挽於布以兩人擡之",
+  "c04-p03": "轎則又加一物如船蓬而更闊飾以五色縑帛四人扛有隨轎而走",
+  "c04-p04": "若逺行亦有騎象騎馬者亦有用車者",
+  "c04-p05": "車之制却與他地一般馬無鞍象無凳可坐",
+  "c04-p06": "巨舟以硬樹破版為之匠者無鋸但以斧鑿之開成版既費木且費工也",
+  "c04-p07": "凡要木成段亦只以鑿鑿斷起屋亦然",
+  "c04-p08": "船亦用鐵釘上以茭葉蓋覆却以㯽榔木破片壓之",
+  "c04-p09": "此船名為新拏用櫂",
+  "c04-p10": "所粘之油魚油也所和之灰石灰也",
+  "c04-p11": "小舟却以一巨木鑿成槽以火薰軟用木撑開腹大兩頭尖無蓬可載數人止以櫂划之名為皮闌",
+  "c04-p12": "屬郡九十餘曰真蒲曰查南曰巴澗曰莫良曰八薛曰蒲買曰雉棍曰木津波曰賴敢坑曰八厮里",
+  "c04-p13": "其餘不能悉記各置官屬皆以木排栅為城",
+  "c04-p14": "每一村或有寺或有塔人家稍宻亦自有鎮守之官名為買節",
+  "c04-p15": "大路上自有歇息如郵亭之類其名為森木",
+  "c04-p16": "近與暹人交兵遂皆成曠地",
+  "c04-p17": "前此於八月内取膽蓋占城王每年索人膽一甕萬千餘枚",
+  "c04-p18": "遇夜則多方令人於城中及村落去處遇有夜行者以繩兠住其頭用小刀於右脇下取去其膽俟數足以饋占城王",
+  "c04-p19": "獨不取唐人之膽蓋因一年取唐人一膽雜於其中遂致甕中之膽俱臭腐而不可用故也",
+  "c04-p20": "近年已除取膽之事另置取膽官屬居北門之裏",
+  "c04-p21": "東門之裏有蠻人淫其妹者皮肉相粘不開厯三日不食而俱死",
+  "c04-p22": "余鄉人薛氏居番三十五年矣渠謂兩見此事蓋其用聖佛之靈所以如此",
+  "c04-p23": "地苦炎熱每日非數次澡洗則不可過入夜亦不免一二次",
+  "c04-p24": "初無浴室盂桶之類但每家須有一池否則兩三家合一池",
+  "c04-p25": "不分男女皆裸形入池",
+  "c04-p26": "惟父母尊年在池則子女卑幼不敢入或卑幼先在池則尊長亦迴避之如行輩則無拘也",
+  "c04-p27": "但以左手遮其牝門入水而已",
+  "c04-p28": "或三四日或五六日城中婦女三三五五咸至城外河中漾洗",
+  "c04-p29": "至河邊脱去所纒之布而入水㑹聚於河者動以千數",
+  "c04-p30": "雖府第婦女亦預焉畧不以為恥自踵至頂皆得而見之",
+  "c04-p31": "城外大河無日無之唐人暇日頗以此為遊觀之樂",
+  "c04-p32": "聞亦有就水中偷期者",
+  "c04-p33": "水常溫如湯惟五更則微凉至日出則復溫矣",
+  "c04-p34": "唐人之為水手者利其國中不著衣裳且米糧易求婦女易得屋室易辦器用易足買賣易為往往皆逃逸於彼",
+  "c04-p35": "軍馬亦是裸體跣足右手執摽槍左手執戰牌别無所謂弓箭砲石甲胄之屬",
+  "c04-p36": "傳聞與暹人相攻皆驅百姓使戰往往亦别無智畧謀畫",
+  "c04-p37": "聞在先國主轍迹未嘗離戸蓋亦防有不測之變也",
+  "c04-p38": "新主乃故國主之壻原以典兵為職其婦翁愛女女宻竊金劒以往其夫",
+  "c04-p39": "以故親子不得承襲嘗謀起兵為新主所覺斬其趾而安置於幽室",
+  "c04-p40": "新主身嵌聖鐵縱使刀箭之屬著體不能為害因恃此遂敢出戸",
+  "c04-p41": "余宿畱歲餘見其出者四五",
+  "c04-p42": "凡出時諸軍馬擁其前旗幟鼓樂踵其後",
+  "c04-p43": "宫女三五百花布花髻手執巨燭自成一隊雖白日亦照燭",
+  "c04-p44": "又有宫女皆執内中金銀器皿及文飾之具制度迥别不知其何所用",
+  "c04-p45": "又有宫女執摽槍摽牌為内兵又成一隊",
+  "c04-p46": "又有羊車馬車皆以金為飾",
+  "c04-p47": "其諸臣僚國戚皆騎象在前逺望紅凉傘不計其數",
+  "c04-p48": "又其次則國主之妻及妾媵或轎或車或馬或象其銷金凉傘何止百餘",
+  "c04-p49": "其後則是國主立於象上手持寳劒象之牙亦以金套之",
+  "c04-p50": "打銷金白凉傘凡二十餘柄其傘柄皆金為之",
+  "c04-p51": "其四圍擁簇之象甚多又有軍馬䕶之",
+  "c04-p52": "若遊近處止用金轎子皆以宫女擡之",
+  "c04-p53": "大凡出入必迎小金塔金佛在其前觀者皆當跪地頂禮名為三罷不然則為貌事者所擒不虚釋也",
+  "c04-p54": "每日國主兩次坐衙治事亦無定文",
+  "c04-p55": "及諸臣與百姓之欲見國主者皆列坐地上以俟",
+  "c04-p56": "少頃聞内中隱隱有樂聲在外方吹螺以迎之聞止用金車子來處稍逺",
+  "c04-p57": "須㬰見二宫女纎手捲簾而國主乃仗劒立于金窻之中矣",
+  "c04-p58": "臣僚以下皆合掌叩頭螺聲方絶乃許擡頭",
+  "c04-p59": "國主特隨亦就坐坐處有獅子皮一領乃傳國之寳",
+  "c04-p60": "言事既畢國主尋即轉身二宫女復垂其簾諸人各起",
+  "c04-p61": "以此觀之則雖蠻貊之邦未嘗不知有君也"
+ },
+ "notes": {
+  "c04-p01": [
+   "Section heading: 車轎, 'Carts and litters'.",
+   "轎扛: 扛 is taken as the carrying pole; the other Chinese Wikisource text (真臘風土記, revision 5447188) writes 轎杠. In 官屬 (unit zhenla-1) Zhou ranks officials by their gold and silver 轎扛 and parasol handles."
+  ],
+  "c04-p02": [
+   "尺 chi: a Chinese unit of length, kept in the original as in unit zhenla-3. No modern figure is given because no page read today gives one.",
+   "⟨?holds on to⟩: the Siku text has 人挽於布, and 挽 is to pull or to hold. The other Chinese Wikisource text (真臘風土記, revision 5447188) has 人坐於布內, 'a person sits in the cloth', and Pelliot 1902 (p. 172) has 'On se met dans cette toile'. The Siku wording is translated and marked as doubtful."
+  ],
+  "c04-p03": [
+   "船蓬: 蓬 (for 篷) can be the mat cover of a boat or its sail. 'Awning' is kept because the thing goes with a litter. Pelliot 1902 (p. 172) has 'plus large qu'une voile de navire', wider than a ship's sail.",
+   "⟨?and there are those who⟩: the Siku text has 四人扛有隨轎而走. The other Chinese Wikisource text (真臘風土記, revision 5447188) has 四人扛之隨轎而走, 'four men carry it and run along with the litter', which is also Pelliot's sense. With 有 it is not settled whether the runners are the four bearers or other men.",
+   "The Siku text begins 轎則又加一物; the other Chinese Wikisource text (真臘風土記, revision 5447188) has 轎外又加一物, 'outside the litter a further thing is added'."
+  ],
+  "c04-p04": [],
+  "c04-p05": [
+   "象無凳可坐: the other Chinese Wikisource text (真臘風土記, revision 5447188) has 象却有凳可坐, 'the elephants do have a bench to sit on', which is the opposite. The Siku reading is translated; Pelliot 1902 (p. 172) agrees with it ('les éléphants pas de banc')."
+  ],
+  "c04-p06": [
+   "Section heading: 舟楫, 'Boats and oars'."
+  ],
+  "c04-p07": [
+   "Pelliot 1902 (p. 172) has 'Quiconque a à fabriquer un objet de bois ne se sert aussi que du ciseau' (whoever has to make a wooden object also uses only the chisel). The Chinese 要木成段 is 'to want wood made into sections', so 'cut into lengths' is kept."
+  ],
+  "c04-p08": [
+   "茭 jiao is left in Chinese, as in unit zhenla-3. In 醖釀 (unit zhenla-3) Zhou says that a kind of 茭 leaf grows at the water's edge and that its sap is made into wine. Pelliot's note to these leaves on p. 172 (note 3) reads, in Persée's machine-read text, 'Knjang, dp. 171)', that is 'Kajang, cf. p. 171'. His note to the kiao leaves on p. 171 (printed there as note 2) reads 'Rajang; (d. p. 170)', that is 'Kajang, cf. p. 170'. His p. 170, note 3, says that there is no doubt that the kiao is the same plant as the kajang of the Malays, which is used to cover houses and to make wine (Persée, https://www.persee.fr/doc/befeo_0336-1519_1902_num_2_1_1117 , page 170). I read p. 170 in a copy of Persée's page saved today by the builder of unit zhenla-3, not on Persée myself.",
+   "㯽榔 is the source's form of 檳榔, the areca palm (Pelliot: 'des lattes d'aréquier')."
+  ],
+  "c04-p09": [
+   "新拏 xinna: a local word written in Chinese characters. The reading is modern Mandarin pinyin, and no page read today identifies the word behind it. The other Chinese Wikisource text (真臘風土記, revision 5447188) writes 新拿."
+  ],
+  "c04-p10": [
+   "所粘之油 is literally 'the oil that is stuck on'. It is taken as the caulking of the boat; Pelliot 1902 (p. 172) also has 'calfatage'.",
+   "所和之灰 is 'the ash that is mixed in'; the Chinese does not say what it is mixed with. Pelliot 1902 (p. 172) has fish fats 'mêlées à de la chaux minérale', mixed with lime, which is the likely sense."
+  ],
+  "c04-p11": [
+   "無蓬: 'no awning', the same word as in passage 3. Pelliot 1902 (p. 172) has 'pas de voile' (no sail).",
+   "皮闌 pilan: a local word written in Chinese characters, given in modern pinyin. No page read today identifies it."
+  ],
+  "c04-p12": [
+   "Section heading: 屬郡, 'Dependent provinces'.",
+   "The ten names are local names written in Chinese characters. They are given in modern Mandarin pinyin, which is not how Zhou heard them. 查 is read cha here; it can also be read zha.",
+   "真蒲 Zhenpu and 查南 Chanan are on Zhou's route in the general preface (unit zhenla-1). en.wikipedia 'Zhou Daguan' (revision 1341871817) gives Zhenpu as Bà Rịa in present-day south-eastern Vietnam, and in its account of the route it names the town of Kampong Chhnang at the point where the text has 查南.",
+   "Pelliot's note (p. 173, note 1) says it seemed premature to identify all these names and that the first three were already known, and it quotes 'E. A.' that Mou-leang (莫良) is the 'Mulyan' of the inscriptions, still to be located. Unit zhenla-3 (its terms list and the note to its passage 36) reports from Pelliot's p. 138 and p. 170, which I did not read myself, that he puts Zhenpu near Baria or Cape Saint-Jacques, calls Aymonier's Kampong Chhnang for Chanan plausible but not conclusive, and calls Aymonier's region of Soc-Trang and Bac-Lieu for Bajian likely but not certain. No page read today identifies the other seven names."
+  ],
+  "c04-p13": [
+   "不能悉記: 記 is taken as 'record'. Pelliot 1902 (p. 173) has 'me rappeler' (remember). The difference is small."
+  ],
+  "c04-p14": [
+   "Section heading: 村落, 'Villages'.",
+   "塔 ta is given as 'tower' in this unit. It may be a stupa, which is Pelliot's word (p. 173).",
+   "人家稍宻: 'where the houses are fairly dense'. Pelliot 1902 has 'Quelque peu nombreux que soient les habitants' (however few the inhabitants may be). 稍宻 is 'somewhat dense', so mine is kept.",
+   "買節 maijie: a local title written in Chinese characters. Pelliot's note 2 (p. 173) quotes 'L. F.': 'Le titre des chefs de village est mè srôk.'"
+  ],
+  "c04-p15": [
+   "森木 senmu: a local word written in Chinese characters. Pelliot's note 3 (p. 173) says these are evidently the 'sâlàs', and that only the first Chinese syllable answers to the native name.",
+   "The other Chinese Wikisource text (真臘風土記, revision 5447188) has 歇脚去虎 where the Siku text has 歇息, 'places to rest'."
+  ],
+  "c04-p16": [
+   "The Chinese leaves out the subject. 'They' is taken to be the villages and resting places just described; this is my inference. Pelliot 1902 (p. 173) makes it the country: 'le pays a été entièrement dévasté'.",
+   "暹人: the people of 暹 Xian, the country that the general preface (unit zhenla-1) calls 暹羅 Xianluo. The name is kept as Zhou writes it, as in unit zhenla-3; Pelliot translates 'les Siamois'.",
+   "The other Chinese Wikisource text (真臘風土記, revision 5447188) has 因屢與暹人交兵, 'because of repeated fighting with the people of Xian', where the Siku text has 近, 'recently'."
+  ],
+  "c04-p17": [
+   "Section heading: 取膽, 'Taking gall'.",
+   "膽 dan is 'gall' throughout this section. The organ, the gall bladder, is what is meant: here it is counted by the piece (枚 mei), and in passage 18 it is cut out of the body. Pelliot 1902 (p. 173) has the one word 'fiel' (gall), and his note speaks of 'le vésicule du fiel'.",
+   "占城 Zhancheng is Champa: en.wikipedia 'Zhou Daguan' (revision 1341871817) writes 'Zhancheng or Champa', and Pelliot 1902 (p. 173) has 'le roi du Champa'.",
+   "⟨?ten thousand and a thousand and more⟩: the Siku text has 萬千餘枚. Read as a number it is ten thousand and a thousand and more; 萬千 can also be a loose 'thousands upon thousands'. The other Chinese Wikisource text (真臘風土記, revision 5447188) has 可千餘枚, 'about a thousand and more', and Pelliot has 'des milliers' (thousands). The Siku figure is given as it stands and marked as doubtful."
+  ],
+  "c04-p18": [
+   "以繩兠住其頭: 兠 is to catch or wrap as in a bag. Pelliot 1902 (p. 173) has the head covered with a hood drawn tight by a cord. The Chinese names only a rope."
+  ],
+  "c04-p19": [
+   "唐人 Tangren, 'people of Tang', is Zhou's word for Chinese abroad."
+  ],
+  "c04-p20": [
+   "另置取膽官屬: 另置 is 'to set up separately'. It is not clear whether an office was newly set up or the old gall takers were moved aside. Pelliot 1902 (p. 173) says that there is still an official of the gall harvest, who lives in the city near the north gate."
+  ],
+  "c04-p21": [
+   "Section heading: 異事, 'A strange event'.",
+   "蠻人 manren: Zhou's word here for a man of the country. 蠻 is an old Chinese name for non-Chinese peoples, usually given as 'barbarian'; Pelliot 1902 (p. 174) also has 'un barbare'. His note on p. 151 says that Man stands broadly for all the barbarians of the South ('Man désigne en gros tous les barbares du Sud'); the editor read that page in the copy of Persée's page saved today by the builder of unit zhenla-1.",
+   "The Chinese marks no tense; the past is my choice. Pelliot puts the opening in the present ('il y a un barbare')."
+  ],
+  "c04-p22": [
+   "薛氏: a man surnamed Xue from Zhou's own district; he is not otherwise identified. The Siku editors' 提要 (copied in Vitruvian Manager's note on the source) says Zhou was a man of 温州 Wenzhou. Zhou reports the two sightings on Xue's word.",
+   "蓋其用聖佛之靈: 'they' is the people of the country. The other Chinese Wikisource text (真臘風土記, revision 5447188) has 蓋其國聖佛之靈, 'the spiritual power of that country's holy Buddha'. Pelliot 1902 (p. 174) has 'Tout ceci ne peut provenir que de l'action surnaturelle du saint Buddha': the event comes from the supernatural action of the holy Buddha, with no 'they make use of', which fits the other text's 其國 better than the Siku 其用. The Siku 其用 is kept, because it is the text translated. The Siku 提要 refers to this section as 瀆倫神譴一事 and finds fault with Zhou for crediting the event to the Buddha.",
+   "Who gives the explanation is not certain. 渠謂, 'he says', may govern only 兩見此事, or run on to 所以如此, so the words from 蓋 may be Mr Xue's or Zhou's own comment. I have made them Zhou's, in a sentence of their own; that is my choice. Pelliot also gives them a sentence of their own, and the Siku 提要 reads them as Zhou's, since it finds fault with him for crediting the event to the Buddha."
+  ],
+  "c04-p23": [
+   "Section heading: 澡浴, 'Bathing'."
+  ],
+  "c04-p24": [
+   "初無 is taken as the set phrase 'none at all'. Pelliot 1902 (p. 174) takes 初 as a time word and begins 'Autrefois' (formerly there were no bath houses or tubs). Elsewhere in the book 初無 can only be 'none at all' (初無印信 in 文字, 初無笞杖之責 in 争訟, both in unit zhenla-2), so that sense is kept."
+  ],
+  "c04-p25": [],
+  "c04-p26": [],
+  "c04-p27": [
+   "The Chinese names no subject. 牝門 is a word for the female parts, so 'the women' is supplied; this is my inference. Pelliot 1902 (p. 175) keeps it general (one hides one's sex with the left hand)."
+  ],
+  "c04-p28": [],
+  "c04-p29": [],
+  "c04-p30": [
+   "府第 fudi: the residences of nobles and high officials, and so the families who live in them. Pelliot 1902 (p. 175) has 'les femmes nobles'.",
+   "預焉 is 'take part in it'. Pelliot has 's'y plaisent' (take pleasure in it)."
+  ],
+  "c04-p31": [],
+  "c04-p32": [
+   "偷期 is a secret meeting between lovers. Zhou gives this as something heard (聞)."
+  ],
+  "c04-p33": [
+   "五更: the last of the five watches into which the Chinese divided the night, the one before dawn. In 正朔時序 (unit zhenla-2) Zhou says that in this country the night has only four watches, so here he counts in the Chinese way."
+  ],
+  "c04-p34": [
+   "Section heading: 流寓, 'Settlers'.",
+   "流寓 is 'those who have drifted in and lodge there'.",
+   "逃逸 is to run away, here from a ship. Pelliot 1902 (p. 175) has only 'se dirigent vers ce pays' (make for this country), and takes the first clause to say that the sailors profit from being in the country by not wearing clothes. 利 allows both; the list that follows reads as the advantages of the country, so mine is kept."
+  ],
+  "c04-p35": [
+   "Section heading: 軍馬, 'The army'.",
+   "軍馬, literally 'army and horses', is the troops in general. Pelliot 1902 has 'les troupes' here (p. 175) but 'la cavalerie' for the same word in the procession (p. 176).",
+   "摽槍: a spear; 摽 (or 標) suggests one that is thrown. Pelliot has 'la lance'. From the source record: the scan at 1920 pixels does not settle whether the radical is 扌 (摽) or 木 (標), and the typed 摽 is kept. In 野人 (unit zhenla-2) the text has 標槍.",
+   "砲石: 砲 is an engine that throws stones and 石 the stones. Pelliot has 'ni balistes ni boulets'."
+  ],
+  "c04-p36": [
+   "傳聞: Zhou gives this as hearsay. I take 傳聞 to cover the whole passage, since nothing in the Chinese ends the report.",
+   "The Chinese marks no tense. 往往, 'often', points to a habit, so the present is used, although Zhou may have in mind the recent fighting of passage 16. Pelliot 1902 (pp. 175 and 176) puts the first part in the past, of one war ('dans la guerre avec les Siamois, ils ont obligé tout le peuple à combattre'), and makes 'Ils n'ont ni tactique ni stratégie' a sentence of its own, with nothing for 往往. My reading is kept because 往往 is habitual and nothing in the Chinese closes the hearsay before it."
+  ],
+  "c04-p37": [
+   "Section heading: 國主出入, 'The ruler going out and coming in'.",
+   "國主, 'lord of the country', is Zhou's usual word for the king. Zhou gives this as something heard (聞).",
+   "轍迹未嘗離戸 is literally 'his wheel tracks never left the door': he never went out. Pelliot 1902 (p. 176) has 'les empreintes des pas' (footprints)."
+  ],
+  "c04-p38": [
+   "新主: the ruler at the time of Zhou's stay. Zhou names neither ruler. en.wikipedia 'Zhou Daguan' (revision 1341871817) says that Zhou 'remained at the court of King Indravarman III until July 1297'.",
+   "The other Chinese Wikisource text (真臘風土記, revision 5447188) has 其婦翁殂其女密竊金劍以符其夫: the father-in-law died and the daughter secretly stole the gold sword for her husband. The Siku text has 愛女, 'loved his daughter', and no death. The Siku reading is translated; Pelliot 1902 (p. 176) agrees with it ('Le beau-père aimait sa fille').",
+   "金劒: Pelliot's note 1 (p. 176) calls it 'Le prah khan'. In 服飾 (unit zhenla-1) the ruler carries a gold sword when he goes out."
+  ],
+  "c04-p39": [
+   "'The former ruler's' is supplied; the Chinese has only 親子, 'the own son'.",
+   "趾 can be the toes or the foot. 'Toes' is kept, as in Pelliot 1902 ('lui coupa les doigts de pied'). In 城郭 (unit zhenla-1) Zhou says that people who have suffered 斬趾 may not enter the city gates."
+  ],
+  "c04-p40": [
+   "身嵌聖鐵: 嵌 is to inlay or set in. Pelliot 1902 (p. 176) has 'a le corps bardé de fer' (his body is sheathed in iron), which reads like armour. The Chinese says that the iron is holy and is set in the body, so mine is kept."
+  ],
+  "c04-p41": [
+   "歲餘, 'more than a year', is given as the text has it. By the dates in Zhou's own preface (unit zhenla-1: arrival in the seventh month of 丙申, the boat turned for home in the sixth month of 丁酉) the stay was a little under a year."
+  ],
+  "c04-p42": [
+   "Pelliot 1902 (p. 176) has cavalry at the head ('de la cavalerie est en tête d'escorte'). 軍馬 is the word of the section on the army (passage 35), where the men are naked and barefoot with spear and shield, so 'soldiers' is kept."
+  ],
+  "c04-p43": [],
+  "c04-p44": [
+   "制度迥别 is 'the make is quite different'. Different from what is not said: from Chinese things, or from things seen elsewhere in the country."
+  ],
+  "c04-p45": [],
+  "c04-p46": [
+   "⟨?goat⟩: 羊 covers both sheep and goats. 'Goat' is a choice; Pelliot 1902 (p. 176) also has 'voitures à chèvres'. The other Chinese Wikisource text (真臘風土記, revision 5447188) adds deer carts: 羊車鹿車馬車."
+  ],
+  "c04-p47": [
+   "在前逺望: 逺望 is taken as 'looking from a distance', said of the onlooker. Pelliot 1902 (p. 176) gives it to the riders: 'allant en avant regardent au loin' (going ahead, they look into the distance). The Chinese allows both. Mine is kept because the next words are about what is seen."
+  ],
+  "c04-p48": [
+   "銷金 is decoration in gold on cloth; Pelliot has 'garnis d'or'. Pelliot's list (p. 176) leaves out the horses, which the Siku text has (或馬)."
+  ],
+  "c04-p49": [
+   "寳劒: the other Chinese Wikisource text (真臘風土記, revision 5447188) has 金劍, 'gold sword', as in passage 38."
+  ],
+  "c04-p50": [],
+  "c04-p51": [
+   "Pelliot 1902 (p. 176) has 'de la cavalerie le protège' (cavalry protects him). 軍馬 is 'soldiers' here, as in passages 35 and 42; see the note to passage 42."
+  ],
+  "c04-p52": [
+   "Pelliot 1902 (p. 176) has 'porté par quatre filles du palais' (carried by four palace women). The Siku text has 皆, 'all', not 四, 'four', and so has the other Chinese Wikisource text (真臘風土記, revision 5447188)."
+  ],
+  "c04-p53": [
+   "必迎小金塔金佛在其前: 迎 is to go to meet or to welcome, and so to bring a sacred thing along in procession. I take it in the second way here. (Unit zhenla-2 gives the festival name 迎佛水 as 'welcoming the water of the Buddhas'.) Pelliot 1902 (p. 177) has the king, on going out, go to see a small gold pagoda with a gold Buddha in front of it. 在其前, 'in front of him', and the watchers who must kneel fit a procession better, so mine is kept.",
+   "三罷 sanba: a local word written in Chinese characters. Pelliot's note 1 (p. 177) quotes 'E. A.' that this prostration is still called 'sambah'.",
+   "⟨?the officers of ceremony⟩: the Chinese is 貌事者, literally 'those who see to appearances'. The term does not occur again in this unit and I cannot fix its sense. Pelliot has 'les maîtres des cérémonies' and says in his note 2 that his translation is not certain.",
+   "不虚釋 is 'not released emptily'. Pelliot has them not released 'sans qu'il leur en coûte' (without its costing them something)."
+  ],
+  "c04-p54": [
+   "⟨?written order of business⟩: 亦無定文 is 'there is also no fixed text'. It may mean no fixed list of matters or no set written form. Pelliot 1902 (p. 177) has 'Il n'y a pas de liste arrêtée' (there is no settled list)."
+  ],
+  "c04-p55": [],
+  "c04-p56": [
+   "The Chinese leaves out the subject of 止用金車子 and of 來處稍逺. 'He', the ruler, is my inference. Zhou gives this as something heard (聞).",
+   "Pelliot 1902 (p. 177) has 'un palanquin d'or' (a gold litter) and 'il ne vient pas de loin' (he does not come from far). The Siku text has 車子, a cart, and 稍逺, 'rather far', and the other Chinese Wikisource text (真臘風土記, revision 5447188) agrees with the Siku on both. The Siku reading is kept."
+  ],
+  "c04-p57": [
+   "金窻: the gold window of the hall where the ruler deals with affairs, described in 宫室 and 人物 (unit zhenla-1)."
+  ],
+  "c04-p58": [],
+  "c04-p59": [
+   "⟨?thereupon⟩: the Siku text has 國主特隨亦就坐. 特 is 'specially' or 'only', and its force here is not clear. The other Chinese Wikisource text (真臘風土記, revision 5447188) has 國主隨亦就坐, 'the ruler then also sits', without 特.",
+   "Pelliot 1902 (p. 177) has 'Suivant le bon plaisir du roi, ils s'approchent aussi pour s'asseoir' (at the king's pleasure they too come forward to sit) and calls the lion skin 'un objet royal'. In the Chinese the one who sits is the ruler, and 傳國之寳 is a treasure that passes with the throne, so mine is kept.",
+   "The other Chinese Wikisource text (真臘風土記, revision 5447188) has 聞坐處有獅子皮, which makes the lion skin something heard. The Siku text has no 聞."
+  ],
+  "c04-p60": [
+   "From the source record: for 簾 the Wikisource page types a template that shows an image of the character in the form ⿱𥫗亷; the scan (djvu page 74, printed 594-69) shows 簾 in that form."
+  ],
+  "c04-p61": [
+   "蠻貊 Man and Mo: old Chinese names for non-Chinese peoples. The phrase 蠻貊之邦 is from the Analects, 衛靈公 15.5, which has '言忠信，行篤敬，雖蠻貊之邦行矣' (zh.wikisource 論語/衞靈公第十五, https://zh.wikisource.org/wiki/論語/衞靈公第十五 , revision 12969985, read today). The names are kept in the English and not glossed in the sentence. Pelliot 1902 (p. 177) also keeps the names: 'un royaume de Man et de Mo'.",
+   "The work ends after this passage with the closing title 真臘風土記, which the source file keeps as end matter and not as a passage."
+  ]
+ },
+ "extras": {
+  "c04-p01": {
+   "section": "車轎",
+   "sectionN": 31,
+   "sectionStart": {
+    "original": "車轎",
+    "english": "Carts and litters"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    71
+   ],
+   "printedPages": [
+    "594-66"
+   ]
+  },
+  "c04-p02": {
+   "section": "車轎",
+   "sectionN": 31,
+   "doubtMarks": 1,
+   "djvuPages": [
+    71
+   ],
+   "printedPages": [
+    "594-66"
+   ]
+  },
+  "c04-p03": {
+   "section": "車轎",
+   "sectionN": 31,
+   "doubtMarks": 1,
+   "djvuPages": [
+    71
+   ],
+   "printedPages": [
+    "594-66"
+   ]
+  },
+  "c04-p04": {
+   "section": "車轎",
+   "sectionN": 31,
+   "doubtMarks": 0,
+   "djvuPages": [
+    71
+   ],
+   "printedPages": [
+    "594-66"
+   ]
+  },
+  "c04-p05": {
+   "section": "車轎",
+   "sectionN": 31,
+   "doubtMarks": 0,
+   "djvuPages": [
+    71
+   ],
+   "printedPages": [
+    "594-66"
+   ]
+  },
+  "c04-p06": {
+   "section": "舟楫",
+   "sectionN": 32,
+   "sectionStart": {
+    "original": "舟楫",
+    "english": "Boats and oars"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    71
+   ],
+   "printedPages": [
+    "594-66"
+   ]
+  },
+  "c04-p07": {
+   "section": "舟楫",
+   "sectionN": 32,
+   "doubtMarks": 0,
+   "djvuPages": [
+    71
+   ],
+   "printedPages": [
+    "594-66"
+   ]
+  },
+  "c04-p08": {
+   "section": "舟楫",
+   "sectionN": 32,
+   "doubtMarks": 0,
+   "djvuPages": [
+    71
+   ],
+   "printedPages": [
+    "594-66"
+   ]
+  },
+  "c04-p09": {
+   "section": "舟楫",
+   "sectionN": 32,
+   "doubtMarks": 0,
+   "djvuPages": [
+    71
+   ],
+   "printedPages": [
+    "594-66"
+   ]
+  },
+  "c04-p10": {
+   "section": "舟楫",
+   "sectionN": 32,
+   "doubtMarks": 0,
+   "djvuPages": [
+    71
+   ],
+   "printedPages": [
+    "594-66"
+   ]
+  },
+  "c04-p11": {
+   "section": "舟楫",
+   "sectionN": 32,
+   "doubtMarks": 0,
+   "djvuPages": [
+    71,
+    72
+   ],
+   "printedPages": [
+    "594-66",
+    "594-67"
+   ]
+  },
+  "c04-p12": {
+   "section": "屬郡",
+   "sectionN": 33,
+   "sectionStart": {
+    "original": "屬郡",
+    "english": "Dependent provinces"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    72
+   ],
+   "printedPages": [
+    "594-67"
+   ]
+  },
+  "c04-p13": {
+   "section": "屬郡",
+   "sectionN": 33,
+   "doubtMarks": 0,
+   "djvuPages": [
+    72
+   ],
+   "printedPages": [
+    "594-67"
+   ]
+  },
+  "c04-p14": {
+   "section": "村落",
+   "sectionN": 34,
+   "sectionStart": {
+    "original": "村落",
+    "english": "Villages"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    72
+   ],
+   "printedPages": [
+    "594-67"
+   ]
+  },
+  "c04-p15": {
+   "section": "村落",
+   "sectionN": 34,
+   "doubtMarks": 0,
+   "djvuPages": [
+    72
+   ],
+   "printedPages": [
+    "594-67"
+   ]
+  },
+  "c04-p16": {
+   "section": "村落",
+   "sectionN": 34,
+   "doubtMarks": 0,
+   "djvuPages": [
+    72
+   ],
+   "printedPages": [
+    "594-67"
+   ]
+  },
+  "c04-p17": {
+   "section": "取膽",
+   "sectionN": 35,
+   "sectionStart": {
+    "original": "取膽",
+    "english": "Taking gall"
+   },
+   "doubtMarks": 1,
+   "djvuPages": [
+    72
+   ],
+   "printedPages": [
+    "594-67"
+   ]
+  },
+  "c04-p18": {
+   "section": "取膽",
+   "sectionN": 35,
+   "doubtMarks": 0,
+   "djvuPages": [
+    72
+   ],
+   "printedPages": [
+    "594-67"
+   ]
+  },
+  "c04-p19": {
+   "section": "取膽",
+   "sectionN": 35,
+   "doubtMarks": 0,
+   "djvuPages": [
+    72
+   ],
+   "printedPages": [
+    "594-67"
+   ]
+  },
+  "c04-p20": {
+   "section": "取膽",
+   "sectionN": 35,
+   "doubtMarks": 0,
+   "djvuPages": [
+    72
+   ],
+   "printedPages": [
+    "594-67"
+   ]
+  },
+  "c04-p21": {
+   "section": "異事",
+   "sectionN": 36,
+   "sectionStart": {
+    "original": "異事",
+    "english": "A strange event"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    72
+   ],
+   "printedPages": [
+    "594-67"
+   ]
+  },
+  "c04-p22": {
+   "section": "異事",
+   "sectionN": 36,
+   "doubtMarks": 0,
+   "djvuPages": [
+    72
+   ],
+   "printedPages": [
+    "594-67"
+   ]
+  },
+  "c04-p23": {
+   "section": "澡浴",
+   "sectionN": 37,
+   "sectionStart": {
+    "original": "澡浴",
+    "english": "Bathing"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    72
+   ],
+   "printedPages": [
+    "594-67"
+   ]
+  },
+  "c04-p24": {
+   "section": "澡浴",
+   "sectionN": 37,
+   "doubtMarks": 0,
+   "djvuPages": [
+    72
+   ],
+   "printedPages": [
+    "594-67"
+   ]
+  },
+  "c04-p25": {
+   "section": "澡浴",
+   "sectionN": 37,
+   "doubtMarks": 0,
+   "djvuPages": [
+    72
+   ],
+   "printedPages": [
+    "594-67"
+   ]
+  },
+  "c04-p26": {
+   "section": "澡浴",
+   "sectionN": 37,
+   "doubtMarks": 0,
+   "djvuPages": [
+    72
+   ],
+   "printedPages": [
+    "594-67"
+   ]
+  },
+  "c04-p27": {
+   "section": "澡浴",
+   "sectionN": 37,
+   "doubtMarks": 0,
+   "djvuPages": [
+    72
+   ],
+   "printedPages": [
+    "594-67"
+   ]
+  },
+  "c04-p28": {
+   "section": "澡浴",
+   "sectionN": 37,
+   "doubtMarks": 0,
+   "djvuPages": [
+    72
+   ],
+   "printedPages": [
+    "594-67"
+   ]
+  },
+  "c04-p29": {
+   "section": "澡浴",
+   "sectionN": 37,
+   "doubtMarks": 0,
+   "djvuPages": [
+    72
+   ],
+   "printedPages": [
+    "594-67"
+   ]
+  },
+  "c04-p30": {
+   "section": "澡浴",
+   "sectionN": 37,
+   "doubtMarks": 0,
+   "djvuPages": [
+    72
+   ],
+   "printedPages": [
+    "594-67"
+   ]
+  },
+  "c04-p31": {
+   "section": "澡浴",
+   "sectionN": 37,
+   "doubtMarks": 0,
+   "djvuPages": [
+    72
+   ],
+   "printedPages": [
+    "594-67"
+   ]
+  },
+  "c04-p32": {
+   "section": "澡浴",
+   "sectionN": 37,
+   "doubtMarks": 0,
+   "djvuPages": [
+    72
+   ],
+   "printedPages": [
+    "594-67"
+   ]
+  },
+  "c04-p33": {
+   "section": "澡浴",
+   "sectionN": 37,
+   "doubtMarks": 0,
+   "djvuPages": [
+    72
+   ],
+   "printedPages": [
+    "594-67"
+   ]
+  },
+  "c04-p34": {
+   "section": "流寓",
+   "sectionN": 38,
+   "sectionStart": {
+    "original": "流寓",
+    "english": "Settlers"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    73
+   ],
+   "printedPages": [
+    "594-68"
+   ]
+  },
+  "c04-p35": {
+   "section": "軍馬",
+   "sectionN": 39,
+   "sectionStart": {
+    "original": "軍馬",
+    "english": "The army"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    73
+   ],
+   "printedPages": [
+    "594-68"
+   ],
+   "sourceNote": "摽槍: the scan at 1920 pixels does not settle whether the radical is 扌 (摽) or 木 (標); the typed 摽 is kept."
+  },
+  "c04-p36": {
+   "section": "軍馬",
+   "sectionN": 39,
+   "doubtMarks": 0,
+   "djvuPages": [
+    73
+   ],
+   "printedPages": [
+    "594-68"
+   ]
+  },
+  "c04-p37": {
+   "section": "國主出入",
+   "sectionN": 40,
+   "sectionStart": {
+    "original": "國主出入",
+    "english": "The ruler going out and coming in"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    73
+   ],
+   "printedPages": [
+    "594-68"
+   ]
+  },
+  "c04-p38": {
+   "section": "國主出入",
+   "sectionN": 40,
+   "doubtMarks": 0,
+   "djvuPages": [
+    73
+   ],
+   "printedPages": [
+    "594-68"
+   ]
+  },
+  "c04-p39": {
+   "section": "國主出入",
+   "sectionN": 40,
+   "doubtMarks": 0,
+   "djvuPages": [
+    73
+   ],
+   "printedPages": [
+    "594-68"
+   ]
+  },
+  "c04-p40": {
+   "section": "國主出入",
+   "sectionN": 40,
+   "doubtMarks": 0,
+   "djvuPages": [
+    73
+   ],
+   "printedPages": [
+    "594-68"
+   ]
+  },
+  "c04-p41": {
+   "section": "國主出入",
+   "sectionN": 40,
+   "doubtMarks": 0,
+   "djvuPages": [
+    73
+   ],
+   "printedPages": [
+    "594-68"
+   ]
+  },
+  "c04-p42": {
+   "section": "國主出入",
+   "sectionN": 40,
+   "doubtMarks": 0,
+   "djvuPages": [
+    73
+   ],
+   "printedPages": [
+    "594-68"
+   ]
+  },
+  "c04-p43": {
+   "section": "國主出入",
+   "sectionN": 40,
+   "doubtMarks": 0,
+   "djvuPages": [
+    73
+   ],
+   "printedPages": [
+    "594-68"
+   ]
+  },
+  "c04-p44": {
+   "section": "國主出入",
+   "sectionN": 40,
+   "doubtMarks": 0,
+   "djvuPages": [
+    73
+   ],
+   "printedPages": [
+    "594-68"
+   ]
+  },
+  "c04-p45": {
+   "section": "國主出入",
+   "sectionN": 40,
+   "doubtMarks": 0,
+   "djvuPages": [
+    73
+   ],
+   "printedPages": [
+    "594-68"
+   ]
+  },
+  "c04-p46": {
+   "section": "國主出入",
+   "sectionN": 40,
+   "doubtMarks": 1,
+   "djvuPages": [
+    73
+   ],
+   "printedPages": [
+    "594-68"
+   ]
+  },
+  "c04-p47": {
+   "section": "國主出入",
+   "sectionN": 40,
+   "doubtMarks": 0,
+   "djvuPages": [
+    73
+   ],
+   "printedPages": [
+    "594-68"
+   ]
+  },
+  "c04-p48": {
+   "section": "國主出入",
+   "sectionN": 40,
+   "doubtMarks": 0,
+   "djvuPages": [
+    73
+   ],
+   "printedPages": [
+    "594-68"
+   ]
+  },
+  "c04-p49": {
+   "section": "國主出入",
+   "sectionN": 40,
+   "doubtMarks": 0,
+   "djvuPages": [
+    73
+   ],
+   "printedPages": [
+    "594-68"
+   ]
+  },
+  "c04-p50": {
+   "section": "國主出入",
+   "sectionN": 40,
+   "doubtMarks": 0,
+   "djvuPages": [
+    73
+   ],
+   "printedPages": [
+    "594-68"
+   ]
+  },
+  "c04-p51": {
+   "section": "國主出入",
+   "sectionN": 40,
+   "doubtMarks": 0,
+   "djvuPages": [
+    73
+   ],
+   "printedPages": [
+    "594-68"
+   ]
+  },
+  "c04-p52": {
+   "section": "國主出入",
+   "sectionN": 40,
+   "doubtMarks": 0,
+   "djvuPages": [
+    73
+   ],
+   "printedPages": [
+    "594-68"
+   ]
+  },
+  "c04-p53": {
+   "section": "國主出入",
+   "sectionN": 40,
+   "doubtMarks": 1,
+   "djvuPages": [
+    73
+   ],
+   "printedPages": [
+    "594-68"
+   ]
+  },
+  "c04-p54": {
+   "section": "國主出入",
+   "sectionN": 40,
+   "doubtMarks": 1,
+   "djvuPages": [
+    73
+   ],
+   "printedPages": [
+    "594-68"
+   ]
+  },
+  "c04-p55": {
+   "section": "國主出入",
+   "sectionN": 40,
+   "doubtMarks": 0,
+   "djvuPages": [
+    73
+   ],
+   "printedPages": [
+    "594-68"
+   ]
+  },
+  "c04-p56": {
+   "section": "國主出入",
+   "sectionN": 40,
+   "doubtMarks": 0,
+   "djvuPages": [
+    73
+   ],
+   "printedPages": [
+    "594-68"
+   ]
+  },
+  "c04-p57": {
+   "section": "國主出入",
+   "sectionN": 40,
+   "doubtMarks": 0,
+   "djvuPages": [
+    73
+   ],
+   "printedPages": [
+    "594-68"
+   ]
+  },
+  "c04-p58": {
+   "section": "國主出入",
+   "sectionN": 40,
+   "doubtMarks": 0,
+   "djvuPages": [
+    73
+   ],
+   "printedPages": [
+    "594-68"
+   ]
+  },
+  "c04-p59": {
+   "section": "國主出入",
+   "sectionN": 40,
+   "doubtMarks": 1,
+   "djvuPages": [
+    73
+   ],
+   "printedPages": [
+    "594-68"
+   ]
+  },
+  "c04-p60": {
+   "section": "國主出入",
+   "sectionN": 40,
+   "doubtMarks": 0,
+   "djvuPages": [
+    73,
+    74
+   ],
+   "printedPages": [
+    "594-68",
+    "594-69"
+   ],
+   "sourceNote": "The page types {{SKchar2|824}}, which displays an image of a character with alt text \"（⿱𥫗亷）-- 簾\"; 簾 is given here. Checked against the scan (djvu page 74, printed 594-69): the scan shows 簾 in this form."
+  },
+  "c04-p61": {
+   "section": "國主出入",
+   "sectionN": 40,
+   "doubtMarks": 0,
+   "djvuPages": [
+    74
+   ],
+   "printedPages": [
+    "594-69"
+   ]
+  }
+ },
+ "glossary": [
+  {
+   "original": "轎",
+   "reading": "jiao",
+   "english": "litter",
+   "why": "A cloth sling hung from one bent pole and carried by two men, as passages 1 and 2 describe it. 'Litter' is used and not 'sedan chair' because there is no chair."
+  },
+  {
+   "original": "轎扛",
+   "reading": "jiaogang",
+   "english": "litter pole",
+   "why": "The bent wooden pole of the litter; its gold or silver covering marks rank (官屬, unit zhenla-1)."
+  },
+  {
+   "original": "尺",
+   "reading": "chi",
+   "english": "chi (the Chinese foot)",
+   "why": "Unit of length; kept in the original; not converted. Same English as unit zhenla-3."
+  },
+  {
+   "original": "船蓬",
+   "reading": "chuanpeng",
+   "english": "the awning of a boat",
+   "why": "蓬 stands for 篷, a boat's mat cover or its sail. Pelliot has 'sail'; see the note to passage 3."
+  },
+  {
+   "original": "茭",
+   "reading": "jiao",
+   "english": "jiao (left in Chinese)",
+   "why": "Same as unit zhenla-3. Pelliot's p. 170, note 3 (read in a copy saved today by the builder of zhenla-3), makes it the kajang of the Malays."
+  },
+  {
+   "original": "㯽榔",
+   "reading": "binglang",
+   "english": "areca palm",
+   "why": "The source's form of 檳榔."
+  },
+  {
+   "original": "新拏",
+   "reading": "xinna",
+   "english": "xinna (a large plank boat)",
+   "why": "Local word in Chinese characters; modern pinyin reading; not identified."
+  },
+  {
+   "original": "皮闌",
+   "reading": "pilan",
+   "english": "pilan (a dugout boat)",
+   "why": "Local word in Chinese characters; modern pinyin reading; not identified."
+  },
+  {
+   "original": "屬郡",
+   "reading": "shujun",
+   "english": "dependent provinces",
+   "why": "郡 is a Chinese word for a commandery or prefecture; 屬 is 'belonging to'. The unit title already has 'Dependent provinces'."
+  },
+  {
+   "original": "官屬",
+   "reading": "guanshu",
+   "english": "officials",
+   "why": "The staff of officials of a place or office."
+  },
+  {
+   "original": "塔",
+   "reading": "ta",
+   "english": "tower",
+   "why": "May be a stupa (Pelliot's word); 'tower' keeps to what Zhou says."
+  },
+  {
+   "original": "買節",
+   "reading": "maijie",
+   "english": "maijie (village officer)",
+   "why": "Local title; Pelliot's note gives 'mè srôk' as the title of village chiefs."
+  },
+  {
+   "original": "森木",
+   "reading": "senmu",
+   "english": "senmu (resting place on a main road)",
+   "why": "Local word; Pelliot's note connects it with the 'sâlàs'."
+  },
+  {
+   "original": "暹人",
+   "reading": "Xianren",
+   "english": "the people of Xian",
+   "why": "Same as unit zhenla-3: the name is kept as Zhou writes it; Pelliot translates 'Siamois'."
+  },
+  {
+   "original": "真蒲 / 查南 / 巴澗",
+   "reading": "Zhenpu / Chanan / Bajian",
+   "english": "Zhenpu / Chanan / Bajian",
+   "why": "Same readings as unit zhenla-3, which gives Pelliot's views on where they were."
+  },
+  {
+   "original": "占城",
+   "reading": "Zhancheng",
+   "english": "Zhancheng (Champa)",
+   "why": "Identified as Champa on en.wikipedia 'Zhou Daguan' and in Pelliot."
+  },
+  {
+   "original": "膽",
+   "reading": "dan",
+   "english": "gall",
+   "why": "The organ, the gall bladder, is meant: it is counted by the piece (枚) in passage 17 and cut out of the body in passage 18. 'Gall' is used throughout; Pelliot has 'fiel'."
+  },
+  {
+   "original": "唐人",
+   "reading": "Tangren",
+   "english": "the Chinese",
+   "why": "'People of Tang', Zhou's word for Chinese abroad. Same as unit zhenla-3."
+  },
+  {
+   "original": "蠻人",
+   "reading": "manren",
+   "english": "barbarian",
+   "why": "Zhou's word for a man of the country; kept literal."
+  },
+  {
+   "original": "番",
+   "reading": "fan",
+   "english": "foreign land",
+   "why": "The Chinese word for non-Chinese peoples and their countries; here the country Zhou is describing. Unit zhenla-2 has 'the native people' for 番人. The same word is 'native' in 番人 'the native people', 番王 'the native king', 番主 'the native ruler' and 番婦 'a native woman' in units zhenla-1 and zhenla-2; here, where it stands alone for the country, 'foreign land' is kept."
+  },
+  {
+   "original": "聖佛",
+   "reading": "shengfo",
+   "english": "the holy Buddha",
+   "why": "Literal."
+  },
+  {
+   "original": "縑帛",
+   "reading": "jianbo",
+   "english": "silks",
+   "why": "Silk fabrics. Same as unit zhenla-3."
+  },
+  {
+   "original": "府第",
+   "reading": "fudi",
+   "english": "the great houses",
+   "why": "Same as unit zhenla-3. Residences of nobles and high officials; a small note in 人物 (unit zhenla-1) glosses 南棚 as 府第."
+  },
+  {
+   "original": "五更",
+   "reading": "wugeng",
+   "english": "the fifth watch",
+   "why": "Last Chinese night watch, before dawn."
+  },
+  {
+   "original": "軍馬",
+   "reading": "junma",
+   "english": "soldiers",
+   "why": "Literally 'army and horses'; the troops. Pelliot has 'cavalry' in the procession."
+  },
+  {
+   "original": "摽槍",
+   "reading": "biaoqiang",
+   "english": "throwing spear",
+   "why": "摽 or 標 (the scan does not settle which); 'throwing spear' every time (passages 35 and 45)."
+  },
+  {
+   "original": "戰牌 / 摽牌",
+   "reading": "zhanpai / biaopai",
+   "english": "war shield / shield",
+   "why": "牌 is a shield."
+  },
+  {
+   "original": "砲石",
+   "reading": "paoshi",
+   "english": "stone-throwing engines",
+   "why": "砲 is the engine and 石 the stones."
+  },
+  {
+   "original": "國主",
+   "reading": "guozhu",
+   "english": "the ruler",
+   "why": "'Lord of the country'; the Chinese does not say 'king'. Same as unit zhenla-3."
+  },
+  {
+   "original": "新主",
+   "reading": "xinzhu",
+   "english": "the new ruler",
+   "why": "The ruler of Zhou's time; not named in the text."
+  },
+  {
+   "original": "金劒",
+   "reading": "jinjian",
+   "english": "the gold sword",
+   "why": "The sword whose possession carries the rule in passage 38; Pelliot's note: 'Le prah khan'."
+  },
+  {
+   "original": "聖鐵",
+   "reading": "shengtie",
+   "english": "sacred iron",
+   "why": "Holy iron set into the body; Pelliot reads it as iron covering the body."
+  },
+  {
+   "original": "宫女",
+   "reading": "gongnü",
+   "english": "palace women",
+   "why": "Women of the palace."
+  },
+  {
+   "original": "内中",
+   "reading": "neizhong",
+   "english": "the palace",
+   "why": "Literally 'the inside', the ruler's inner quarters. Same as unit zhenla-3."
+  },
+  {
+   "original": "内兵",
+   "reading": "neibing",
+   "english": "the inner guard",
+   "why": "Armed palace women."
+  },
+  {
+   "original": "凉傘",
+   "reading": "liangsan",
+   "english": "parasol",
+   "why": "A sunshade."
+  },
+  {
+   "original": "銷金",
+   "reading": "xiaojin",
+   "english": "worked with gold",
+   "why": "Decoration in gold on cloth; unit zhenla-3 has 'silk worked with gold' for 銷金縑帛."
+  },
+  {
+   "original": "三罷",
+   "reading": "sanba",
+   "english": "sanba (the prostration)",
+   "why": "Local word; Pelliot's note gives 'sambah'."
+  },
+  {
+   "original": "貌事者",
+   "reading": "maoshizhe",
+   "english": "⟨?the officers of ceremony⟩",
+   "why": "Sense not fixed; Pelliot also says his rendering is not certain."
+  },
+  {
+   "original": "頂禮",
+   "reading": "dingli",
+   "english": "bow with the head to the earth",
+   "why": "The Buddhist prostration. Same English as unit zhenla-2."
+  },
+  {
+   "original": "坐衙",
+   "reading": "zuoya",
+   "english": "sits in court",
+   "why": "衙 is an official's hall of business."
+  },
+  {
+   "original": "螺",
+   "reading": "luo",
+   "english": "conch",
+   "why": "A shell blown as a horn."
+  },
+  {
+   "original": "金窻",
+   "reading": "jinchuang",
+   "english": "the gold window",
+   "why": "The window in which the ruler appears (宫室 and 人物, unit zhenla-1)."
+  },
+  {
+   "original": "傳國之寳",
+   "reading": "chuanguo zhi bao",
+   "english": "a treasure handed down with the kingdom",
+   "why": "A thing that passes from ruler to ruler."
+  },
+  {
+   "original": "蠻貊之邦",
+   "reading": "Man Mo zhi bang",
+   "english": "a land of the Man and the Mo",
+   "why": "Phrase from the Analects (衛靈公 15.5) for a land of non-Chinese peoples; the names are kept."
+  }
+ ],
+ "voices": "Zhou Daguan's own voice throughout: he writes as 'I' (余) and reports what he saw and what he was told.",
+ "source": {
+  "page": "https://zh.wikisource.org/wiki/真臘風土記_(四庫全書本)",
+  "revision": 14234104,
+  "scan": "https://commons.wikimedia.org/wiki/File:文淵閣四庫全書_0594冊.djvu",
+  "scanRevision": 1044435266,
+  "scanPages": "71-74",
+  "printedPages": "594-66 to 594-69",
+  "proofreading": "all scan pages: level 1 未校对 (typed by CollationBot, 23 November 2026)",
+  "checkedAgainstScan": "yes: every column of every page in this unit was read against the 1920-pixel page images; differences are in Vitruvian Manager's note on the source",
+  "fetched": "2026-12-23",
+  "scanPageRevisions": {
+   "71": 13386123,
+   "72": 13386124,
+   "73": 13386125,
+   "74": 13386126
+  }
+ }
+}

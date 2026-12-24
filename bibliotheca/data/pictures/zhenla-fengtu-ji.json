@@ -1,0 +1,47 @@
+{
+ "slug": "zhenla-fengtu-ji",
+ "built": "2026-12-23",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "zhenla-ncl-1544",
+   "place": "front",
+   "file": "File:NCL-15246-0012 真臘風土記.pdf",
+   "leaf": 3,
+   "page": "https://commons.wikimedia.org/wiki/File:NCL-15246-0012_%E7%9C%9F%E8%87%98%E9%A2%A8%E5%9C%9F%E8%A8%98.pdf",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/NCL-15246-0012_%E7%9C%9F%E8%87%98%E9%A2%A8%E5%9C%9F%E8%A8%98.pdf/page3-500px-NCL-15246-0012_%E7%9C%9F%E8%87%98%E9%A2%A8%E5%9C%9F%E8%A8%98.pdf.jpg",
+   "width": 500,
+   "height": 361,
+   "title": "真臘風土記",
+   "author": "周達觀",
+   "date": null,
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "周達觀",
+     "year": 1346,
+     "source": "https://www.wikidata.org/wiki/Q197958"
+    }
+   ],
+   "bytes": 33808,
+   "read": "2026-12-23",
+   "alt": "The first page of the Zhenla fengtu ji, with its title and the words 元周達觀撰, 'written by Zhou Daguan of the Yuan', in a print of 1544 held by the National Central Library, Taipei",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     65,
+     30,
+     1.14
+    ],
+    "seconds": 22
+   }
+  }
+ ]
+}

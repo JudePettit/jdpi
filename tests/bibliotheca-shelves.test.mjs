@@ -91,7 +91,7 @@ test('the name: no page, script or document a reader or a program sees still cal
 /* ---------- the shelf on every row and book ---------- */
 // The papers carried under an open licence (content order step 8c, 18 December 2026): on the Papers shelf. The
 // articles (step 8d, the same day): on the Articles shelf. The works of the United States Government of step 8d are on Books.
-const PAPERS = ['in-defence-of-new-wars', 'regimes-of-the-world', 'global-polycrisis', 'illiberal-turn-or-swerve', 'global-nationalism-covid-19', 'renewable-energy-and-geopolitics', 'theory-of-migration', 'contact-hypothesis-re-evaluated', 'national-energy-transitions', 'technology-sovereignty'];
+const PAPERS = ['in-defence-of-new-wars', 'regimes-of-the-world', 'global-polycrisis', 'illiberal-turn-or-swerve', 'global-nationalism-covid-19', 'renewable-energy-and-geopolitics', 'theory-of-migration', 'contact-hypothesis-re-evaluated', 'national-energy-transitions', 'technology-sovereignty', 'beyond-abyssal-thinking'];
 // (Mackinder's paper of 1904 and Zola's letter of 1898 since the D1 articles' second batch, 20 December 2026.)
 const ARTICLES = ['person-sitting-in-darkness', 'white-mans-burden', 'geographical-pivot-of-history', 'j-accuse'];
 // Forty, and since step 8e's second batch (18 December 2026) Grant's and Stoddard's books, on Books; since the D1 articles'
@@ -105,7 +105,13 @@ const ARTICLES = ['person-sitting-in-darkness', 'white-mans-burden', 'geographic
 // and the Treaty of Tordesillas.
 // And, since the ready list's batch 1 (step 8, 23 December 2026), Marbury v. Madison, Brown v. Board of Education,
 // Dred Scott v. Sandford, Plessy v. Ferguson, the Homestead Act and the Dawes Act.
-const ON_BOOKS = 68;
+// And, since the D3 order's item 1, second batch (23 December 2026), the Emancipation Proclamation, the Bill of
+// Rights of 1689, Magna Carta and the Kellogg-Briand Pact.
+// And, since batch 5 (23 December 2026), the Potsdam Protocol, the Yalta agreements, the Atlantic Charter, Kennedy's
+// inaugural address and Reagan at the Brandenburg Gate.
+// and, since BI-36 (23 December 2026), Weber's two lectures and the Zhenla fengtu ji, translated by Claude (the Sousa
+// Santos paper Claude translated with them stands on Papers)
+const ON_BOOKS = 80;
 const shelfOfSlug = slug => (PAPERS.includes(slug) ? 'papers' : ARTICLES.includes(slug) ? 'articles' : 'books');
 test('shelf-on-every-row: every index row and book file stands on a shelf of the table, the row\'s the book\'s; all on Books today but the papers and the articles', () => {
   assert.equal(INDEX.books.length, ON_BOOKS + PAPERS.length + ARTICLES.length);
@@ -220,6 +226,10 @@ test('marks-context-same-words (c): the popover\'s lines from a made-up row, the
     ['urban-ii-at-clermont', 'applies-none'],
     ['treaty-of-tordesillas', 'applies-none'],
     ['fourteen-points-address', 'applies-none'],
+    ['emancipation-proclamation', 'applies-none'],
+    ['bill-of-rights-1689', 'applies-none'],
+    ['magna-carta', 'applies-none'],
+    ['kellogg-briand-pact', 'applies-none'],
     ['ten-days-that-shook-the-world', 'applies-none'],
     ['servile-state', 'applies-none'],
     ['psychology-of-revolution', 'applies-none'],
@@ -258,6 +268,11 @@ test('marks-context-same-words (c): the popover\'s lines from a made-up row, the
     ['homestead-act', 'applies-none'],
     ['dawes-act', 'applies-none'],
     ['treaty-of-nanking', 'applies-none'],
+    ['potsdam-protocol', 'applies-none'],
+    ['yalta-agreements', 'applies-none'],
+    ['atlantic-charter', 'applies-none'],
+    ['kennedy-inaugural-address', 'applies-none'],
+    ['reagan-brandenburg-gate', 'applies-none'],
     ['in-defence-of-new-wars', 'applies-none'],
     ['regimes-of-the-world', 'applies-none'],
     ['global-polycrisis', 'applies-none'],
@@ -300,12 +315,14 @@ test('public-domain wording: the registry and the page call the original texts p
 });
 
 test('rights line: the original named by its short language name, from the book\'s own record', () => {
-  for (const slug of ['xunzi-four-chapters', 'salt-and-iron-1']) {
+  for (const slug of ['xunzi-four-chapters', 'salt-and-iron-1', 'zhenla-fengtu-ji']) {
     const b = book(slug);
     assert.deepEqual(b.language.original.map(l => l.short), ['Classical Chinese']);
     assert.ok(M.rightsOriginal(M.shortNames(b.language.original), b.rights).startsWith('The Classical Chinese text and its edition: '), slug);
   }
   assert.ok(M.rightsOriginal(M.shortNames(book('diocletian-edict').language.original), {}).startsWith('The Latin and Greek text and its edition: '), 'a name with nothing to shorten stays');
+  // (Politik als Beruf, 23 December 2026: "German, in the spelling and punctuation of the 1919 print" is shortened to German)
+  assert.ok(M.rightsOriginal(M.shortNames(book('weber-politik-als-beruf').language.original), book('weber-politik-als-beruf').rights).startsWith('The German text and its edition: '), 'Politik als Beruf');
   assert.deepEqual(shortName('Classical Chinese, traditional characters, unpunctuated as printed'), { short: 'Classical Chinese' });
   assert.deepEqual(shortName('Persian'), {}, 'no short name where the name is short');
   assert.match(file('bibliotheca/neo/app.js'), /const names = shortNames\(b\.language\?\.original\);/);

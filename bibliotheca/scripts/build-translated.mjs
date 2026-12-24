@@ -24,12 +24,12 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync, rmSync, readdirSync, statSync } from 'node:fs';
 import { join, resolve, relative, extname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { ROOT, DATA, MAX_BYTES, bookJson, writeBook, writeIndex, checkTranslated, bookPath, ENGLISH_LICENCE, shelfFor } from './shelf.mjs';
+import { ROOT, DATA, MAX_BYTES, bookJson, writeBook, writeIndex, checkTranslated, bookPath, ENGLISH_LICENCE, ENGLISH_LICENCE_BY, shelfFor } from './shelf.mjs';
 import { translatedEntry, heldOut, sourceBook, insideRepo, TRANSLATED, VM_TRANSLATIONS } from './translated.mjs';
 import { translatedRecord } from './build-book.mjs';
 import { bookLake, shelfEntities, buildAliasIndex, tagBook, report, unappliedPlaces } from './tag-terms.mjs';
 import { wordCount } from '../../kino/lib/text.js';
-import { MARK_KINDS, KEY_MANUSCRIPT, keyFor, aiLabel, parseSigns, maskForTags, pictureUrls, longDate, listAnd } from '../lib/marks.js';
+import { MARK_KINDS, KEY_MANUSCRIPT, keyFor, aiLabel, parseSigns, tagMask, pictureUrls, longDate, listAnd, ENGLISH_CC_BY } from '../lib/marks.js';
 
 export const FORMAT = 'vm-translated/1';
 /** A language's short name, where its name says more after a comma ("Classical Chinese, traditional characters,
@@ -180,10 +180,14 @@ export function readerSources(list) {
     const raw = x.url ?? x.source;
     const urls = (Array.isArray(raw) ? raw : String(raw ?? '').split(/\s*;\s*/)).map(u => String(u).trim());
     const revs = x.revision == null ? [] : String(x.revision).split(/\s*;\s*/);
-    urls.forEach((url, i) => {
-      if (!WEB_URL.test(url)) return;
+    urls.forEach((given, i) => {
+      if (!WEB_URL.test(given)) return;
+      // an address followed by words in brackets (the Zhenla's "… (the editors' notice, scan pages 58 and 59 …)"):
+      // the address is linked and the words go after what was read there, unchanged (BI-36)
+      const [, url, where] = /^(\S+)\s+(\(.*\))$/s.exec(given) || [null, given, null];
       const rev = x.revision == null ? undefined : urls.length === 1 ? x.revision : revs.length === urls.length ? (/^\d+$/.test(revs[i]) ? Number(revs[i]) : revs[i]) : x.revision;
-      out.push(readerDeep({ sentence: x.sentence, url, ...(rev === undefined ? {} : { revision: rev }), read: x.read, fact: x.fact ?? x.says }));
+      const fact = x.fact ?? x.says;
+      out.push(readerDeep({ sentence: x.sentence, url, ...(rev === undefined ? {} : { revision: rev }), read: x.read, fact: where ? [fact, where].filter(Boolean).join(' ') : fact }));
     });
   }
   return out;
@@ -207,6 +211,11 @@ export const WORKING_FILE = new RegExp([
 ].join('|'), 'u');
 /** A web address in a string (left as it is). */
 export const URL_SPAN = /https?:\/\/[^\s"'<>«»]*[^\s"'<>«».,;:)\]]/g;
+/** A file's title on Wikimedia Commons or Wikisource, which a note names as it names a web address ("File:Max Weber -
+    Politik als Beruf Seite 45.jpg", "Seite:… Seite 01.jpg", Commons file "… Seite 33.jpg": BI-36), left as it is and
+    no working file; and the two together, the spans the table never touches. */
+export const FILE_TITLE = /(?:\bFile:|\bSeite:|\bCommons file ")[^"”\n]*?\.(?:jpe?g|png|djvu|pdf)\b/g;
+const KEPT_SPAN = new RegExp(`${URL_SPAN.source}|${FILE_TITLE.source}`, 'g');
 // The reading files of the Fixed Stars' batches and trial, and the judges' crops and folders: named in a list in
 // brackets, they are dropped from it; elsewhere they are named for what they are (below).
 const READING = String.raw`(?:(?:batches|trial|survey)\/)?(?:b\d{3}(?:-(?:A|B|third))?|p\d{3}-[AB]|pages-\d{3}-\d{3}|b\d{3}cmp)\.json`;
@@ -327,7 +336,7 @@ export function workingRefs(s, where = '', log = null) {
   if (typeof s !== 'string' || !s) return s;
   const pieces = [];
   let at = 0;
-  for (const m of s.matchAll(URL_SPAN)) { pieces.push([s.slice(at, m.index), true], [m[0], false]); at = m.index + m[0].length; }
+  for (const m of s.matchAll(KEPT_SPAN)) { pieces.push([s.slice(at, m.index), true], [m[0], false]); at = m.index + m[0].length; }
   pieces.push([s.slice(at), true]);
   let changed = false;
   const out = pieces.map(([p, text]) => {
@@ -353,7 +362,7 @@ export function servedWorkingRefs(values) {
   const out = [];
   const walk = (v, where) => {
     if (typeof v === 'string') {
-      const s = v.replace(URL_SPAN, ' ');
+      const s = v.replace(KEPT_SPAN, ' ');
       const m = WORKING_FILE.exec(s);
       if (m) out.push({ where, text: s.slice(Math.max(0, m.index - 50), m.index + m[0].length + 30) });
       return;
@@ -650,6 +659,255 @@ function adaptChinese(t, B, kind) {
   return { head, chapters, parts, english, originals };
 }
 
+/* The Zhenla fengtu ji (BI-36, 23 December 2026): shaped as the two Chinese books are, from one Chinese Wikisource page
+   of the Siku quanshu copy (as the Salt and Iron's edition is one page). The work is one juan of a general preface and
+   forty headed sections: the headings are the copy's own, their numbers are counted by the record, and its four parts
+   are Vitruvian Manager's, so a passage's ref is its section (§, the preface 0) and its number in the part, and the
+   label says whose each number is. The editors' notice (tiyao), which the record keeps untranslated, the two title
+   lines and the closing title are not served; each part's glossary, voices and source are, as the Xunzi's are; a
+   passage's section, its scan and printed pages and the record's notes on the copy (sourceNote, corrected) are its
+   extras. The editors of the copy (the Siku quanshu office) carry no words into the text (translated.mjs,
+   notCarried). */
+function adaptZhenla(t, B) {
+  const label = B.label, cm = CITATION_RE.exec(label);
+  must(cm, `${t.slug}: the book's own label does not match CITATION_RE, so its citation cannot be read`);
+  must(B.language.original.code === 'lzh-Hant' && B.edition.source === 'Chinese Wikisource' && B.edition.indexPage == null, `${t.slug}: not one Chinese Wikisource page in traditional characters`);
+  const m = /compared (\w+) of the (\d+) pages/.exec(B.edition.proofreading);
+  must(m && num(m[1]), `${t.slug}: edition.proofreading gives no "compared N of the M pages"`);
+  const checked = `AI readers compared ${num(m[1])} of its ${m[2]} pages with the scan`;
+  must(/numbered 0 here, and forty sections numbered 1 to 40\. The numbers are not printed at the headings/.test(B.sectionsNote) && /VM's division/.test(B.conventions.parts), `${t.slug}: sectionsNote and conventions.parts do not say the section numbers and the parts are VM's`);
+  must(B.chapters.every(c => c.paragraphs.every(p => !/\[[^\]]*\]/.test(p.text))), `${t.slug}: square brackets in the English, which the label does not explain`);
+  const tl = B.licence.sourceText;
+  const head = {
+    format: FORMAT, slug: t.slug,
+    title: B.title, shelf: shelfFor(t), titleOriginal: B.titles.original,
+    author: { name: B.author.name, original: B.author.original, qid: null, born: null, died: null, role: 'author', dates: B.author.dates },
+    attribution: null,
+    translator: aiTranslator(B.translator.made),
+    editors: B.editors.map(e => ({ ...e })),
+    work: { qid: B.work.qid, written: B.work.written, published: B.work.published, dateText: B.work.date },
+    era: [...B.era], eraSource: B.eraNote, dateText: null,
+    language: { original: [{ name: B.language.original.name, ...shortName(B.language.original.name), code: 'lzh-Hant' }], scholarOf: scholarOf(label), english: 'en-GB' },
+    original: { madeBy: 'wikisource-typing', marks: 'none', checked },
+    edition: { citation: cm[2], source: 'Chinese Wikisource', url: B.edition.url, revision: B.edition.revision, changes: [...B.edition.changes], textLicence: { name: tl.name, url: tl.url }, obligations: [...tl.obligations] },
+    apparatus: ['introduction', 'notes', 'glossaries'],
+    selection: null,
+    marksUsed: null,
+    brackets: null,
+    refScheme: {
+      form: '§{section}, VM {passage}', edition: 'Siku quanshu (Wenyuan ge)', year: null, yearNote: B.edition.printDate,
+      parts: [{ level: 'part', by: 'vm', name: "Vitruvian Manager's" }, { level: 'section', by: 'vm', name: "the copy's headings, counted by Vitruvian Manager" }, { level: 'passage', by: 'vm', name: "Vitruvian Manager's" }], key: null,
+    },
+    rights: chineseRights(t, B),
+    intro: B.intro, introSources: B.introSources,
+    labelFacts: { original: { kind: 'wikisource-typing', lang: 'Chinese', checked }, numbering: { kind: 'sections+vm', parts: B.chapters.length === 4 ? 'four' : String(B.chapters.length) }, extra: [], afterCheck: [], licences: 'cc-by-sa-wikisource' },
+    labelCheck: { phrases: [longDate(B.translator.made), cm[2]] },
+    counts: { source: { doubtMarks: B.counts.doubtMarks, gapMarks: B.counts.gaps } },
+  };
+  const chapters = [], parts = [], english = [], originals = [];
+  for (const c of B.chapters) {
+    const paragraphs = c.paragraphs.map((p, i) => {
+      const id = `c${pad2(c.n)}-p${pad2(i + 1)}`;
+      must(id === p.id && p.kind === 'para', `${t.slug}: paragraph ${p.id} would be ${id}, of kind para`);
+      return { id, kind: 'para', text: p.text, terms: [], ref: `§${p.sectionN}, VM ${p.n}` };
+    });
+    c.paragraphs.forEach((p, i) => { english.push([p.text, paragraphs[i].text]); originals.push([p.original, null, p.id]); });
+    chapters.push({ n: c.n, key: c.key, heading: c.heading, title: c.title, titleOriginal: c.titleOriginal, lang: 'lzh-Hant', words: 0, paragraphs });
+    const extras = Object.fromEntries(c.paragraphs.map(p => [p.id, {
+      section: p.section, sectionN: p.sectionN, ...(p.sectionStart ? { sectionStart: p.sectionStart } : {}), doubtMarks: p.doubtMarks, djvuPages: p.djvuPages, printedPages: p.printedPages,
+      ...(p.sourceNote ? { sourceNote: p.sourceNote } : {}), ...(p.corrected ? { corrected: p.corrected } : {}),
+    }]));
+    parts.push({
+      slug: t.slug, chapter: c.n, lang: 'lzh-Hant', dir: 'ltr', marks: 'none',
+      originals: Object.fromEntries(c.paragraphs.map(p => [p.id, p.original])),
+      notes: Object.fromEntries(c.paragraphs.map(p => [p.id, p.notes || []])),
+      extras, glossary: c.glossary, voices: c.voices, source: c.source,
+    });
+  }
+  return { head, chapters, parts, english, originals };
+}
+
+/* Weber's two lectures (BI-36, 23 December 2026): units of passages, as the Edict's record has them, from German
+   Wikisource's pages at its level 4 (finished, proofread twice). Every passage's English, German and notes are kept as
+   the record has them; each unit's terms list is its glossary, as the Chinese books' are; its page, paragraph and the
+   record's notes on the print (sourceNote, sourceCorrected, corrected) are its extras. The lectures have no chapters:
+   the units and their bracketed titles are Vitruvian Manager's, and a passage's ref is its page of the 1919 print and
+   its number in the unit. Weber's spaced emphasis stays written *so*, in the English and the German, and the label says
+   so. The unit's translator's note and review are working notes and are not served, as the models' are not. */
+const GERMAN_EMPHASIS = "Words between asterisks, *so*, are Weber's emphasis (letter-spaced in the 1919 print), marked the same way in the German and the English.";
+function germanChecked(t, E) {
+  const pr = E.proofreading;
+  must(/level 4/.test(pr), `${t.slug}: edition.proofreading does not give Wikisource's level 4`);
+  let m = /compared single words or places with the scan images on (\w+) of the (\d+) text pages/.exec(pr);
+  if (m) { must(num(m[1]), `${t.slug}: "${m[1]}" is no number`); return `AI readers compared single words or places with the scans on ${num(m[1])} of its ${m[2]} text pages`; }
+  m = /compared only scan pages ([\d, and]+) with the transcription/.exec(pr);
+  const span = /the lecture runs from p\. (\d+) to p\. (\d+)/.exec(E.transcludedFrom || '');
+  must(m && span, `${t.slug}: edition.proofreading gives no count of the pages compared with the scans, or transcludedFrom no span of the lecture`);
+  return `AI readers compared ${m[1].match(/\d+/g).length} of its ${+span[2] - +span[1] + 1} pages with the scans`;
+}
+function adaptGerman(t, W) {
+  const label = W.label, cm = CITATION_RE.exec(label);
+  must(cm, `${t.slug}: the book's own label does not match CITATION_RE, so its citation cannot be read`);
+  must(W.language.original.code === 'de' && W.edition.source === 'German Wikisource', `${t.slug}: not German from German Wikisource`);
+  must(/\*\.\.\.\*|\*word\*/.test(W.conventions.emphasis) && W.edition.changes.some(c => /letter-spaced|spaced \(gesperrt\)/.test(c)), `${t.slug}: conventions.emphasis and edition.changes do not say *…* is Weber's spaced emphasis`);
+  const checked = germanChecked(t, W.edition);
+  const tl = W.licence.sourceText;
+  // the square brackets of the English that are no sign: the record's additions (conventions.squareBrackets), the
+  // example one that does not follow a ⟨gap⟩ (the gloss, not the words a later edition supplies after the gap)
+  const supplied = W.units.flatMap(u => u.passages.flatMap(p => [...p.english.matchAll(/\[[^[\]]*\]/g)].filter(x => !/⟨gap⟩\s*$/.test(p.english.slice(0, x.index))).map(x => x[0])));
+  must(!supplied.length || /^Square brackets in the English mark words that are not in the 1919 print/.test(W.conventions.squareBrackets || ''), `${t.slug}: square brackets in the English, and conventions.squareBrackets does not say what they are`);
+  const head = {
+    format: FORMAT, slug: t.slug,
+    title: W.title, shelf: shelfFor(t), titleOriginal: W.titles.original,
+    author: { name: W.author.name, qid: W.author.qid, born: W.author.born, died: W.author.died, diedSource: W.author.sources[0], role: 'author', dates: W.author.dates },
+    attribution: null,
+    translator: aiTranslator(W.translator.made),
+    editors: [],
+    work: { qid: W.work.qid, written: W.work.written, published: W.work.published, dateText: W.work.date },
+    era: [...W.era], eraSource: W.work.date, dateText: null,
+    language: { original: [{ name: W.language.original.name, ...shortName(W.language.original.name), code: 'de' }], scholarOf: scholarOf(label), english: 'en-GB' },
+    original: { madeBy: 'wikisource-proofread', marks: 'none', checked },
+    edition: {
+      citation: cm[2], source: 'German Wikisource', url: W.edition.url, revision: W.edition.revision, pageName: 'work page',
+      ...(W.edition.indexPage ? { index: { url: W.edition.indexPage, revision: W.edition.indexRevision } } : {}),
+      published: W.work.published, changes: [...W.edition.changes], textLicence: { name: tl.name, url: tl.url }, obligations: [...tl.obligations],
+    },
+    apparatus: ['introduction', 'notes', 'glossaries'],
+    selection: null,
+    marksUsed: null,
+    brackets: supplied.length ? { kind: 'vm-addition', by: 'vm', example: supplied[0] } : null,
+    refScheme: {
+      form: '{page}, VM {passage}', edition: `the first edition (${W.work.published})`, year: W.work.published,
+      parts: [{ level: 'page', by: 'edition', name: `the ${W.work.published} print` }, { level: 'passage', by: 'vm', name: "Vitruvian Manager's" }], key: null,
+    },
+    rights: chineseRights(t, W),
+    intro: W.intro, introSources: W.introSources,
+    labelFacts: {
+      original: { kind: 'wikisource-proofread', lang: 'German', checked }, numbering: { kind: 'print-page+vm', work: 'lecture', print: String(W.work.published) },
+      extra: [], afterCheck: [GERMAN_EMPHASIS],
+      licences: { text: 'The German text is from German Wikisource under CC BY-SA 4.0; credits, revisions and changes are given below the text.' },
+    },
+    labelCheck: { phrases: [longDate(W.translator.made), cm[2], 'German Wikisource', 'CC BY-SA 4.0'] },
+    counts: { source: { doubtMarks: W.counts.doubtMarks, gapMarks: W.counts.gapMarks } },
+  };
+  const chapters = [], parts = [], english = [], originals = [];
+  for (const u of W.units) {
+    must(u.language === 'de' && u.title.original == null, `${t.slug} ${u.key}: not German, or a unit title of Weber's own`);
+    const paragraphs = u.passages.map((p, i) => {
+      const id = `c${pad2(u.chapter)}-p${pad2(i + 1)}`;
+      must(id === p.id && p.n === i + 1, `${t.slug}: passage ${p.id} would be ${id}`);
+      return { id, kind: 'para', text: p.english, terms: [], ref: `${p.page}, VM ${p.n}` };
+    });
+    u.passages.forEach((p, i) => { english.push([p.english, paragraphs[i].text, p.id]); originals.push([p.original, null, p.id]); });
+    chapters.push({ n: u.chapter, key: u.key, heading: u.heading, title: u.title.english, lang: 'de', words: 0, paragraphs });
+    parts.push({
+      slug: t.slug, chapter: u.chapter, lang: 'de', dir: 'ltr', marks: 'none',
+      originals: Object.fromEntries(u.passages.map(p => [p.id, p.original])),
+      notes: Object.fromEntries(u.passages.map(p => [p.id, p.notes || []])),
+      extras: Object.fromEntries(u.passages.map(({ id, n, original, english: _e, notes, page, ...rest }) => [id, { printPage: page, ...rest }])),
+      glossary: u.terms,
+    });
+  }
+  return { head, chapters, parts, english, originals };
+}
+
+/* The Sousa Santos paper (BI-36, 23 December 2026): a journal article whose author is living, used under the CC BY
+   4.0 licence its publisher (OpenEdition) states, so it goes by the licence route (shelf.mjs translatedLicenceReasons),
+   not by death years. The rights are the record's own licence and attribution, with the registry's basis (each fact
+   checked against the record's field) and the English's licence as decided (translated.mjs). */
+function licensedRights(t, B) {
+  const r = B.rights || {};
+  must(t.basis && t.basis.text && Array.isArray(t.basis.rests) && t.basis.rests.length, `${t.slug}: the registry gives no rights wording (basis) for this book`);
+  for (const [path, words] of t.basis.rests) {
+    const v = path.split('.').reduce((o, k) => (o == null ? o : o[k]), B);
+    must(typeof v === 'string' && v.includes(words), `${t.slug}: the rights wording rests on "${words}" in the record's ${path}, which does not hold it`);
+  }
+  must([r.us, r.uk, r.eu].every(v => v == null) && r.licence && r.attribution, `${t.slug}: the record states a public-domain finding, or gives no licence and attribution (rights.licence, rights.attribution)`);
+  const url = B.licence?.sourceText?.url;
+  must(t.english && t.english.licence === ENGLISH_LICENCE_BY.licence && url === ENGLISH_LICENCE_BY.url && r.licence.url === url, `${t.slug}: the English's licence (${t.english?.licence}), the source's licence address (${url}) and rights.licence.url are not ${ENGLISH_LICENCE_BY.licence} at ${ENGLISH_LICENCE_BY.url}`);
+  return { us: null, uk: null, eu: null, licence: { ...r.licence }, attribution: structuredClone(r.attribution), basis: t.basis.text, checked: r.checked ?? null, english: { licence: t.english.licence, url, decided: t.english.decided } };
+}
+// The label's sentences on the paper's own conventions, each checked against the record's conventions (BI-36).
+const PAPER_CALLS = "The author's note calls are written [^1] ([^*] for the title note) in the English and the Portuguese; his notes follow the passages of each part, and the years in square brackets in the reference list are his.";
+const PAPER_ITALIC = "Words between <i> and </i> are the author's italics, written so in the English and the Portuguese.";
+const PAPER_TERMS = "The Portuguese of the author's key terms stands in round brackets beside the English at its first use in each part.";
+const PAPER_REFS = "The reference list is kept as printed; only its Portuguese bibliographic words are put into English.";
+const PAPER_QUOTES = 'Words the author quotes from other writers are put into English from his Portuguese, not taken from the works he cites.';
+const PAPER_KIND = { title: 'para', abstract: 'para', keywords: 'para', para: 'para', note: 'note', reference: 'note' };
+function adaptPaper(t, P) {
+  const label = P.label, cm = CITATION_RE.exec(label);
+  must(cm, `${t.slug}: the book's own label does not match CITATION_RE, so its citation cannot be read`);
+  must(P.language.original.code === 'pt' && P.edition.source === 'OpenEdition Journals' && P.shelf === t.shelf, `${t.slug}: not Portuguese from OpenEdition Journals, or not on the record's shelf`);
+  const cv = P.conventions, units = P.units, all = units.flatMap(u => u.passages);
+  must(/\[\^n\]/.test(cv.authorNotes) && /\[\^\*\] for the title note/.test(cv.authorNotes), `${t.slug}: conventions.authorNotes does not say the calls are [^n] and [^*]`);
+  must(/<i>…<\/i>/.test(cv.emphasis) && /round brackets/.test(cv.terms) && /square brackets/.test(cv.terms) && /kept as printed/.test(cv.references) && /except where Portuguese bibliographic words stand/.test(cv.references)
+    && /translated from his Portuguese, not taken from the works he cites/.test(cv.quotations), `${t.slug}: conventions.emphasis, terms, references or quotations do not say what the label says`);
+  const yearsInRefs = all.filter(p => p.kind === 'reference' && /\[\d{4}\]/.test(p.english));
+  must(yearsInRefs.every(p => [...p.english.matchAll(/\[\d{4}\]/g)].every(m => p.original.includes(m[0]))), `${t.slug}: a year in square brackets in the reference list's English is not in its original`);
+  const vmHeads = units.filter(u => u.titleByVM);
+  must(vmHeads.length === 2 && vmHeads[0].n === 0 && vmHeads[1].n === 1, `${t.slug}: the headings that are VM's are not those of the first two parts`);
+  const res = P.edition.checkedAgainst?.result || {};
+  must(/the (\d+) misses fall at page turns/.exec(P.edition.checkedAgainst?.resultNote || '')?.[1] === String(res.pdfWindowMisses) && /^(\d+)\/\1$/.test(res.paragraphs) && /^(\d+)\/\1$/.test(res.notes), `${t.slug}: edition.checkedAgainst does not give the counts the label says`);
+  const fmtN = n => n.toLocaleString('en-GB');
+  const checked = `a script found each of its ${res.paragraphs.split('/')[0]} paragraphs and ${res.notes.split('/')[0]} notes again in the page's text, and ${fmtN(res.pdfWindows - res.pdfWindowMisses)} of its ${fmtN(res.pdfWindows)} stretches of 40 letters in the text of the print PDF, the other ${res.pdfWindowMisses} at page turns`;
+  // the square brackets that are Vitruvian Manager's: the Portuguese of a term inside the author's round brackets (not
+  // the note calls [^n], nor the reference list's years, which are the author's)
+  const supplied = all.filter(p => p.kind !== 'reference').flatMap(p => [...p.english.matchAll(/\[(?!\^)[^[\]]*\]/g)].map(x => x[0]));
+  const head = {
+    format: FORMAT, slug: t.slug,
+    title: P.title, shelf: shelfFor(t), titleOriginal: P.titles.original,
+    author: { name: P.author.name, qid: P.author.qid, born: P.author.born, died: P.author.died, role: 'author', dates: P.author.dates },
+    attribution: null,
+    translator: aiTranslator(P.translator.made),
+    editors: [],
+    work: { qid: P.work.qid, written: P.work.written, published: P.work.published, dateText: P.work.date },
+    era: [...P.era], eraSource: P.eraNote, dateText: null,
+    // (the record's label goes on after the language with "; the readers …", so the name is the record's own, checked)
+    language: { original: [{ name: P.language.original.name, code: 'pt' }], scholarOf: (must(label.includes(`scholar of ${P.language.original.name};`), `${t.slug}: the label names no scholar of ${P.language.original.name}`), P.language.original.name), english: 'en-GB' },
+    original: { madeBy: 'publisher-text', marks: 'none', checked },
+    edition: { citation: cm[2], source: P.edition.source, id: P.edition.id, url: P.edition.url, published: P.work.published, credit: P.edition.base, changes: [...P.edition.changes] },
+    apparatus: ['introduction', 'notes', 'glossaries'],
+    selection: null,
+    marksUsed: null,
+    brackets: supplied.length ? { kind: 'vm-addition', by: 'vm', example: supplied[0] } : null,
+    refScheme: {
+      form: '{page}, VM {passage}', edition: `the print issue (${P.work.journal} ${P.work.issue}, ${P.work.published})`, year: P.work.published,
+      parts: [{ level: 'page', by: 'edition', name: `the ${P.work.published} print` }, { level: 'note', by: 'author', name: "the author's" }, { level: 'passage', by: 'vm', name: "Vitruvian Manager's" }], key: null,
+    },
+    rights: licensedRights(t, P),
+    intro: P.intro, introSources: P.introSources,
+    labelFacts: {
+      original: { kind: 'publisher-text', lang: 'Portuguese', checked },
+      numbering: { kind: 'paper-sections+vm', vmHeadings: `the first two (${listAnd(vmHeads.map(u => `“${u.heading}”`))})`, print: String(P.work.published) },
+      extra: [], afterCheck: [PAPER_TERMS, PAPER_CALLS, PAPER_ITALIC, PAPER_REFS, PAPER_QUOTES],
+      licences: { text: P.licence.attribution.statement },
+    },
+    labelCheck: { phrases: [longDate(P.translator.made), cm[2], 'Creative Commons Attribution 4.0', ENGLISH_CC_BY] },
+    counts: { source: { doubtMarks: P.counts.doubtMarks, gapMarks: P.counts.gapMarks } },
+  };
+  const chapters = [], parts = [], english = [], originals = [];
+  for (const u of units) {
+    const paragraphs = u.passages.map((p, i) => {
+      // the record's ids: cNN-pNN for the text, cNN-nNN for the author's notes, c13-rNNN for the references
+      const id = p.kind === 'reference' ? `c${pad2(u.n)}-r${String(i + 1).padStart(3, '0')}` : `c${pad2(u.n)}-${p.kind === 'note' ? 'n' : 'p'}${pad2(i + 1)}`;
+      must(p.id === id, `${t.slug}: passage ${p.id} would be ${id}`);
+      must(p.n === i + 1 && PAPER_KIND[p.kind], `${t.slug}: passage ${p.id}: its number, or its kind "${p.kind}"`);
+      const where = [p.printPage ? `p. ${p.printPage}` : null, p.kind === 'note' ? `note ${p.note}${p.notePart ? ` (${p.notePart})` : ''}` : null, `VM ${p.n}`].filter(Boolean).join(', ');
+      return { id: p.id, kind: PAPER_KIND[p.kind], text: p.english, terms: [], ref: where };
+    });
+    u.passages.forEach((p, i) => { english.push([p.english, paragraphs[i].text, p.id]); originals.push([p.original, null, p.id]); });
+    chapters.push({ n: u.n, key: u.key, heading: u.heading, title: u.title.english, ...(u.titleByVM ? {} : { titleOriginal: u.title.original }), lang: 'pt', words: 0, paragraphs });
+    parts.push({
+      slug: t.slug, chapter: u.n, lang: 'pt', dir: 'ltr', marks: 'none',
+      originals: Object.fromEntries(u.passages.map(p => [p.id, p.original])),
+      notes: Object.fromEntries(u.passages.map(p => [p.id, p.notes || []])),
+      extras: Object.fromEntries(u.passages.map(({ id, n, original, english: _e, notes, ...rest }) => [id, rest])),
+      glossary: u.terms,
+    });
+  }
+  return { head, chapters, parts, english, originals };
+}
+
 // The Fixed Stars' gaps that sections[].gaps gives no chapter for, by "<section>#<index>" (the architect's 1.6).
 const FS_GAP_TARGETS = { 'preface#0': [0], 'southern#0': [38], 'southern#1': [43, 44], 'southern#2': [47] };
 const SEG_FIELDS = ['picture', 'margins', 'catchword', 'notes', 'repeatOf', 'intruded', 'joinsNext', 'joinsPrevious', 'overlapNote', 'overlapTable', 'lines', 'part'];
@@ -767,7 +1025,8 @@ function adaptFixedStars(t, F) {
   return { head, chapters, parts, english, originals, gaps, repeats };
 }
 
-const ADAPT = { 'diocletian-edict': adaptEdict, 'fixed-stars': adaptFixedStars, xunzi: (t, B) => adaptChinese(t, B, 'xunzi'), 'salt-and-iron': (t, B) => adaptChinese(t, B, 'salt') };
+const ADAPT = { 'diocletian-edict': adaptEdict, 'fixed-stars': adaptFixedStars, xunzi: (t, B) => adaptChinese(t, B, 'xunzi'), 'salt-and-iron': (t, B) => adaptChinese(t, B, 'salt'),
+  'weber-politik-als-beruf': adaptGerman, 'weber-wissenschaft-als-beruf': adaptGerman, 'zhenla-fengtu-ji': adaptZhenla, 'sousa-santos-paper': adaptPaper };
 
 /* ---------- the build ---------- */
 const scopeOf = from => (from === 'fixed-stars' ? 'manuscript' : 'plain');
@@ -911,7 +1170,8 @@ export function buildTranslated(t, src, { tag = true, sources = [] } = {}) {
     ck(!bad.length && !titles.length, `the Edict's originals and titles have as many <i> as </i> and no other tag${bad.length ? ` (not ${bad.map(o => o[2]).join(', ')})` : ''}`);
   }
   const all = chapters.flatMap(c => c.paragraphs);
-  const brackets = all.filter(p => /\[\d{1,4}\]/.test(p.text));
+  // (a reference list's entry, cNN-rNNN set as a note, keeps the years its author put in square brackets: BI-36)
+  const brackets = all.filter(p => !(p.kind === 'note' && /-r\d{3}$/.test(p.id)) && /\[\d{1,4}\]/.test(p.text));
   ck(!brackets.length, `no "[n]" in the English${brackets.length ? ` (${brackets.slice(0, 5).map(p => p.id).join(', ')})` : ''}`);
   const ids = all.map(p => p.id);
   ck(ids.every(i => ID_RE.test(i)) && new Set(ids).size === ids.length, `${ids.length} ids, each of the pattern and none twice`);
@@ -933,7 +1193,7 @@ export function buildTranslated(t, src, { tag = true, sources = [] } = {}) {
     const year = head.work.published ?? head.era[1];
     const book0 = { ...head, chapters };
     // masked in the book's own scope (second readers, step 4: code 2), as the signs were counted
-    const stats = tagBook(book0, index, { year, mask: s => maskForTags(s, { scope }) });
+    const stats = tagBook(book0, index, { year, mask: tagMask(scope) });
     tagReport = report(book0, stats, index, { year });
     const missed = unappliedPlaces(stats);
     ck(!missed.length, `every decision for one place applies${missed.length ? ` (not: ${missed.join('; ')})` : ''}`);

@@ -1,0 +1,76 @@
+Protocol of the Proceedings of the Berlin Conference (The Potsdam Agreement, 1 August 1945): the cast — 46 names the lake does not know, seen at least twice (Wikidata: 0 requests, 368 answers from the cache)
+  resolved 17 into 14 records: 14 auto (fed to the lake), 0 review (fed once a human flips them); 15 unresolved; 14 skipped by the overrides
+  threshold 0.75; 23 overrides; era 1945–1946, names bound to 1946 (1945 for a name only a note uses)
+
+Auto: fed to the lake: 14
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.57  Q716342    null         1943–       ACC (14) + Allied Control Commission, Allied C  Allied Commission — control authorities by the Allies to control the defeated Axis countries
+  0.84  Q698099    organisation 1945–1948   Control Council (14) + Allied Control Council   Allied Control Council — military occupation governing body of the Allied Occupation Zones in Germ
+  0.80  Q674419    place        1945–       Polish Provisional Government (9)               Provisional Government of National Unity — provisional government of Poland immediately after Worl
+  0.68  Q5176407   null                     Council of Foreign Ministers (8)                Council of Foreign Ministers — international body
+  0.85  Q84        place        47–         London (7)                                      London — capital and largest city of England and the United Kingdom
+  0.86  Q46        place                    Europe (5)                                      Europe — terrestrial continent located in north-western Eurasia
+  0.87  Q64        polity       1244–       Berlin (4)                                      Berlin — federated state, capital and largest city of Germany
+  0.75  Q545       place                    Baltic Sea (2)                                  Baltic Sea — inland sea of the Atlantic Ocean basin
+  0.43  Q151187    null         1945–1945   Berlin Conference (2)                           Potsdam Conference — meeting of the Allied heads of state near the end of World War II
+  0.41  Q1185641   null                     demilitarization (2)                            demilitarisation — reduction of a nation's army, weapons, or military vehicles
+  0.83  Q126148    place        401 BC–     Tangier (2)                                     Tangier — city in and capital of Tanger-Tetouan-Al Hoceima, Morocco
+  0.82  Q1741      polity       100 BC–     Vienna (2)                                      Vienna — capital of and state in Austria
+  0.60  Q337987    null                     secret ballot (1)                               secret ballot — voting style that makes each vote anonymous
+  0.59  Q135010    null                     war crimes (1)                                  war crime — individual act constituting a serious violation of the laws of war
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 3, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "ACC": 'Q716342', // Allied Commission (in the shelf)
+  "Allied Control Commissions": 'Q716342', // Allied Commission (in the shelf)
+  "Berlin Conference": 'Q151187', // Potsdam Conference (in the shelf)
+
+Skipped by the overrides: 14
+  "German" (42) → Q189266 Eastern Front: an adjective (German militarism, the German people, German external assets)
+  "Council" (14) → Q594712 Council on Foreign Relations: the Council of Foreign Ministers or the Control Council, as the paragraph names them in full
+  "British" (12) → Q6373 British Museum: an adjective (the British and American representatives)
+  "American" (8) → Q32396 American Airlines: an adjective (the British and American forces, the American representatives), not the airline
+  "Allied" (5) → Q2415901 allied-occupied Germany: an adjective (Allied policy, the Allied troops, other Allied States)
+  "European" (4) → Q46 Europe: an adjective (the European enemy States, the European Advisory Commission)
+  "September" (4) → Q150812 1939 Invasion of Poland: the month, in a date (not later than September 1st 1945)
+  "Allied Commission" (3) → Q17744592 Allied Commission in Finland: “the Allied Commission on Reparations” (c03), a commission of the three governments with no item of its own here, and “the Allied Commission at Vienna” (c01-p18), which the shelf gives to the Allied Commission at that place; not the Allied Commission in Finland
+  "August" (3) → Q84 London: the month, in a date (Berlin, August 1, 1945)
+  "Poles" (3) → Q1027274 Polesí: the Polish people (the Poles abroad), not a village in Czechia
+  "Soviet" (3) → Q15180 Soviet Union: an adjective (the Soviet Government, the Soviet zone); the shelf gives the Soviet Government to the Soviet Union
+  "Italian" (2) → Q38 Italy: an adjective (the Italian Government)
+  "Polish" (2) → Q172107 Polish–Lithuanian Commonwealth: an adjective (the Polish Provisional Government, the Polish armed forces)
+  "President" (2) → Q34296 Woodrow Wilson: a title (the President of the National Council of Poland, the President of the ACC), not Woodrow Wilson
+
+Unresolved: 15
+  "Three Governments" (24): Wikidata has no item of that name
+        c01-p12: …itation to be sent separately by each of the [Three Governments] to the Governments of China and France.
+  "Governments" (20): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p10: It was agreed that the three [Governments] should each address an identical invitation …
+  "Three Powers" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p04: …by the technical commission appointed by the [Three Powers] and referred to below, subject to the princi…
+  "Western Zones" (6): Wikidata has no item of that name
+        c03-p03: …ntitled to reparations shall be met from the [Western Zones] and from appropriate German external assets.
+  "President of the ACC" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p08: …ns and delegates of the ACC, convoked by the [President of the ACC], which meetings will be regular in nature. T…
+  "Heads of Government" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p07: …d reached at the Crimea Conference the three [Heads of Government] have sought the opinion of the Polish Provis…
+  "Peace Treaties" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p01: …ia should be terminated by the conclusion of [Peace Treaties]. They trust that the other interested Allied…
+  "Polish State" (3): no candidate fits: Q11821686 Polish State Police (undated and little known (3 sitelinks): a namesake); Q2892963 Teatr Żydowski im. Ester Rachel Kamińskiej (first dated 1950, after 1946)
+        c09-p03: …lish State, in the property belonging to the [Polish State] located in their territories and under their…
+  "Allied Press" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p05: … candidates; and that representatives of the [Allied Press] shall enjoy full freedom to report to the wo…
+  "Foreign Ministers" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p02: …all be established a Council composed of the [Foreign Ministers] of the United Kingdom, the Union of Soviet S…
+  "German Merchant Marine" (2): Wikidata has no item of that name
+        c04-p10: …owing principles for the distribution of the [German Merchant Marine] were agreed:—
+  "German Navy" (2): no candidate fits: Q66746269 U-boat flotilla (undated and little known (0 sitelinks): a namesake); Q66746335 German naval unit (undated and little known (0 sitelinks): a namesake); Q66747535 German Navy flotilla (undated and little known (0 sitelinks): a namesake)
+        c04-p02: …owing principles for the distribution of the [German Navy] were agreed:
+  "Germans" (2): no candidate fits: Q2429732 Germansweek (undated and little known (11 sitelinks): a namesake); Q779169 Germans Abroad (undated and little known (3 sitelinks): a namesake); Q265891 Germansen River (undated and little known (5 sitelinks): a namesake)
+        c13-p02: Since the influx of a large number of [Germans] into Germany would increase the burden alrea…
+  "Notwithstanding" (2): no candidate fits: Q25171597 Notwithstanding (dated 2009, after 1946)
+        c02-p20: …tral German Government shall be established. [Notwithstanding] this, however, certain essential central Ger…
+  "Peace Treaty" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p02: …vernments have included the preparation of a [Peace Treaty] with Italy as the first among the immediate …

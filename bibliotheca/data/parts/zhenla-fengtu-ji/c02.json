@@ -1,0 +1,2002 @@
+{
+ "slug": "zhenla-fengtu-ji",
+ "chapter": 2,
+ "lang": "lzh-Hant",
+ "dir": "ltr",
+ "marks": "none",
+ "originals": {
+  "c02-p01": "野人有二種有一等通往來話言之野人乃賣與城間為奴之類是也",
+  "c02-p02": "有一等不屬教化不通言語之野人此輩皆無家可居但領其家屬巡行於山頭戴一瓦盆而走",
+  "c02-p03": "遇有野獸以弧矢標槍射之而得乃擊火於石共烹食而去",
+  "c02-p04": "其性甚狠其藥甚毒同黨中常自相殺戮",
+  "c02-p05": "近地亦有種荳䓻木綿花織布為業者布甚麤厚花紋甚别",
+  "c02-p06": "尋常文字及官府文書皆以麂鹿皮等物染黑隨其大小濶狹以意裁之",
+  "c02-p07": "用一等粉如中國白堊之類磋為小條子其名為梭拈於手中就皮畫以成字永不脱落",
+  "c02-p08": "用畢則挿於耳之上",
+  "c02-p09": "字跡亦可辨認為何人書寫須以濕物揩拭方去",
+  "c02-p10": "大率字様正如回鶻字凡文書皆自後書向前却不自上書下也",
+  "c02-p11": "余聞之額森哈雅云其字母音聲正與蒙古音相鄰但所不同者三兩字耳",
+  "c02-p12": "初無印信人家告狀亦有書鋪書寫",
+  "c02-p13": "每用中國十月為正月是月也名為佳得",
+  "c02-p14": "當國宫之前縛一大棚上可容千餘人盡掛燈毬花朶之屬",
+  "c02-p15": "其對岸逺離二十丈地則以木接續縛成髙棚如造塔撲竿之狀可髙二十餘丈",
+  "c02-p16": "每夜設三四座或五六座裝煙火爆杖於其上",
+  "c02-p17": "此皆諸屬郡及諸府第認直遇夜則請國主出觀",
+  "c02-p18": "㸃放煙火爆杖煙火雖百里之外皆見之爆杖其大如砲聲震一城",
+  "c02-p19": "其官屬貴戚每人分以巨燭檳榔所費甚夥",
+  "c02-p20": "國主亦請奉使觀焉如是者半月而後止",
+  "c02-p21": "每一月必有一事如四月則抛毬",
+  "c02-p22": "九月則壓獵壓獵者聚一國之衆皆來城中教閲於國宫之前",
+  "c02-p23": "五月則迎佛水聚一國逺近之佛皆送水與國主洗身陸地行舟國主登樓以觀",
+  "c02-p24": "七月則燒稻其時新稻已熟迎於南門外燒之以供佛婦女車象往觀者無數主却不出",
+  "c02-p25": "八月則挨藍挨藍者舞也㸃差伎樂每日就國宫内挨藍且鬭猪鬭象國主亦請奉使觀焉如是者一旬",
+  "c02-p26": "其餘月分不能詳記也",
+  "c02-p27": "國人亦有通天文者日月薄蝕皆能推算",
+  "c02-p28": "但是大小盡却與中國不同閏歲則彼亦必置閏但只閏九月殊不可曉",
+  "c02-p29": "一夜只分四更每七日一輪亦如中國所謂開閉建除之類",
+  "c02-p30": "番人既無名姓亦不記生日多有以所生日頭為名者",
+  "c02-p31": "有兩日㝡吉三日平平四日㝡凶何日可出東方何日可出西方雖婦女皆能算之",
+  "c02-p32": "十二生肖亦與中國同但所呼之名異耳如以馬為卜賽呼鷄之聲為欒呼猪之聲為直盧呼牛為箇之類也",
+  "c02-p33": "民間爭訟雖小事亦必上聞國主初無笞杖之責但聞罰金而已",
+  "c02-p34": "其人大逆重事亦無絞斬之事止於城西門外掘地成坑納罪人於内實以土石堅築而罷其次有斬手足指者有去鼻者",
+  "c02-p35": "但姦與賭無禁姦婦之夫或知之則以兩柴絞姦夫之足痛不可忍竭其資而與之方可獲免然裝局欺騙者亦有之",
+  "c02-p36": "或有死於門首者則自用繩拖置城外野地初無所謂體究檢驗之事",
+  "c02-p37": "人家獲盜亦可施監禁拷掠之刑",
+  "c02-p38": "却有一項可取且如人家失物疑此人為盜不肯招認遂以鍋煎油極熱令此人伸手於中若果偷物則手腐爛否則皮肉如故云番人有法如此",
+  "c02-p39": "又兩家爭訟莫辨曲直國宫之對岸有小石塔十二座令一人各坐一塔中其外兩家自以親屬互相隄防",
+  "c02-p40": "或坐一二日或三四日其無理者必獲證候而出或身上生瘡癤或咳𠻳熱證之類有理者畧無纎事",
+  "c02-p41": "以此剖判曲直謂之天獄蓋其土地之靈有如此也",
+  "c02-p42": "國人尋常有病多是入水浸浴及頻頻洗頭便自痊可",
+  "c02-p43": "然多病癩者比比道途間土人雖與之同卧同食亦不校",
+  "c02-p44": "或謂彼中風土有此疾曾有國主患此疾故人不之嫌",
+  "c02-p45": "以愚意觀之往往好色之餘便入水澡洗故成此疾聞土人色慾纔畢皆入水澡洗",
+  "c02-p46": "其患痢者十死八九",
+  "c02-p47": "亦有貨藥於市者與中國不類不知其為何物更有一等師巫之屬與人行持尤可笑",
+  "c02-p48": "人死無棺止以𥰭席之類蓋之以布",
+  "c02-p49": "其出喪也前亦用旗幟鼔樂之屬又以兩柈炒米繞路抛撒",
+  "c02-p50": "擡至城外僻逺無人之地棄擲而去",
+  "c02-p51": "俟有鷹犬畜類來食頃刻而盡則謂父母有福故獲此報",
+  "c02-p52": "若不食或食而不盡反謂父母有罪而至此",
+  "c02-p53": "今亦漸有焚者往往皆唐人之遺種也",
+  "c02-p54": "父母死别無服制男子則髠其髪女子則於𩕄門翦髪似錢大以此為孝耳",
+  "c02-p55": "國主仍有塔𦵏埋但不知𦵏身與𦵏骨耳",
+  "c02-p56": "大抵一歲中可三四番收種蓋四時常如五六月天且不識霜雪故也",
+  "c02-p57": "其地半年有雨半年絶無自四月至九月每日下雨午後方下",
+  "c02-p58": "淡水洋中水痕髙可七八丈巨樹盡没僅畱一杪耳人家濵水而居者皆移入山後",
+  "c02-p59": "十月至三月㸃雨絶無洋中僅可通小舟深處不過三五尺人家又復移下",
+  "c02-p60": "耕種者指至何時稲熟是時水可渰至何處隨其地而播種之",
+  "c02-p61": "耕不用牛耒耜鎌鋤之器雖稍相類而制自不同",
+  "c02-p62": "又有一等野田不種常生水髙至一丈而稻亦與之俱髙想别一種也",
+  "c02-p63": "但糞田及種蔬皆不用穢嫌其不潔也",
+  "c02-p64": "唐人到彼皆不與之言及中國糞壅之事恐為所鄙",
+  "c02-p65": "每三兩家共掘地為一坑蓋其草滿則填之又别掘地為之",
+  "c02-p66": "凡登溷既畢必入池洗浄止用左手右手畱以拿飰",
+  "c02-p67": "見唐人登厠用紙揩拭者笑之甚至不欲其登門",
+  "c02-p68": "婦女亦有立而溺者可笑可笑",
+  "c02-p69": "自入真蒲以來率多平林叢昧長江巨港綿亘數百里",
+  "c02-p70": "古樹修藤森陰蒙翳禽獸之聲雜遝其間",
+  "c02-p71": "至半港而始見有曠田絶無寸木彌望芃芃禾黍而已",
+  "c02-p72": "野牛以千百成羣聚於此地",
+  "c02-p73": "又有竹坡亦綿亘數百里其間竹節相間生刺筍味至苦四畔皆有髙山",
+  "c02-p74": "山多異木無木處乃犀象屯聚養育之地珍禽竒獸不計其數",
+  "c02-p75": "細色有翠毛象牙犀角黄臘麤色有降真荳䓻畫黄紫梗大風子油",
+  "c02-p76": "翡翠其得也頗難蓋叢林中有池池中有魚翡翠自林中飛出求魚番人以樹葉蔽身而坐水濱籠一雌以誘之手持小網伺其來則罩",
+  "c02-p77": "有一日獲三五隻有終日全不得者",
+  "c02-p78": "象牙則山僻人家有之每一象死方有二牙舊傳謂每歲一換牙者非也",
+  "c02-p79": "其牙以摽而殺之者上也自死而隨時為人所取者次之死於山中多年者斯為下矣",
+  "c02-p80": "黄臘出於村落朽樹間其一種細腰蜂如螻蟻者番人取而得之",
+  "c02-p81": "每一船可收二三千塊每塊大者三四十斤小者亦不下十八九斤",
+  "c02-p82": "犀角白而帶花者為上黒為下",
+  "c02-p83": "降真生叢林中番人頗費砍斫之勞蓋此乃樹之心耳其外白木可厚八九寸小者亦不下四五寸",
+  "c02-p84": "荳䓻皆野人山上所種",
+  "c02-p85": "畫黄乃一等樹間之脂番人預先一年以刀斫樹滴𤁋其脂至次年而始收",
+  "c02-p86": "紫梗生於一等樹枝間正如桑寄生之状亦頗難得",
+  "c02-p87": "大風子油乃大樹之子狀如椰子而圓中有子數十枚",
+  "c02-p88": "胡椒間亦有之纒藤而生纍纍如緑草子其生而青者更辣",
+  "c02-p89": "國人交易皆婦人能之所以唐人到彼必先納一婦人者兼亦利其能買賣故也",
+  "c02-p90": "每日一墟自夘至午即罷無居鋪但以蓬席之類鋪於地間各有處聞亦有納官司賃地錢",
+  "c02-p91": "小交關則用米穀及唐貨次則用布若乃大交關則用金銀矣",
+  "c02-p92": "往往土人㝡朴見唐人頗加敬畏呼之為佛見則伏地頂禮",
+  "c02-p93": "近亦有脱騙欺負唐人由去人之多故也"
+ },
+ "notes": {
+  "c02-p01": [
+   "Section heading: 野人, 'The wild people'.",
+   "野人 (yeren), literally 'people of the wilds': Zhou's word for the hill peoples outside the settled country. No people is named in this section."
+  ],
+  "c02-p02": [
+   "教化 (jiaohua): the Chinese term for the moral teaching that a government gives its subjects. 'Civilising rule' is the nearest plain English.",
+   "The source has no punctuation. The words may be divided 巡行於山, 頭戴一瓦盆 (they go about in the mountains, with a pot on the head) or 巡行於山頭, 戴一瓦盆 (they go about on the mountain tops, carrying a pot on the head). The first division is kept; the sense hardly changes."
+  ],
+  "c02-p03": [],
+  "c02-p04": [
+   "藥 (yao) means a drug, good or bad. Zhou does not say what the poison is used on. That it is put on the arrows and spears of the passage before is a likely inference, not something he states."
+  ],
+  "c02-p05": [
+   "荳䓻 is the Siku copy's way of writing 荳蔻 (doukou), cardamom.",
+   "木綿花 (mumianhua), literally 'tree-cotton flower'. The name is used both for cotton and for the silk-cotton tree. Because cloth is woven from it, 'cotton' is used here.",
+   "Pelliot 1902 (p. 158) has 'Depuis peu' (lately) where this copy reads 近地, 'nearer places'. The Siku reading is kept. He also has 'très irréguliers' for the patterns; 甚别 says only that they are very different."
+  ],
+  "c02-p06": [
+   "Section heading: 文字, 'Writing'.",
+   "麂 (ji): the muntjac, a small deer."
+  ],
+  "c02-p07": [
+   "梭 (suo): a local word written with a Chinese character chosen for its sound. Pelliot 1902 (p. 158, note 4) quotes two notes. Cabaton (A. C.) cites from Aymonier's dictionary 'dey sa pon', a soft white earth that the people mix with water and use in painting. Aymonier (E. A.) takes the suo sticks to be the Cambodian word for 'white earth', 'chalk'. Aymonier's Cambodian word is not legible in the Persée text I read."
+  ],
+  "c02-p08": [],
+  "c02-p09": [],
+  "c02-p10": [
+   "回鶻 (Huihu): the Uighurs. The English Wikipedia article 'Old Uyghur script' (revision 1383110229, https://en.wikipedia.org/w/index.php?oldid=1383110229) says that their script was the prototype for the Mongolian and Manchu alphabets.",
+   "自後書向前, 'written from the back towards the front'. A Chinese page begins at the right-hand edge, so this most likely means from left to right. That is an inference from Chinese book usage; Zhou does not say left or right. Pelliot 1902 (p. 158) translates 'de gauche à droite', left to right.",
+   "Pelliot has 'non de bas en haut' (not from the bottom upwards). This copy reads 不自上書下, not from the top downwards, and that is kept."
+  ],
+  "c02-p11": [
+   "額森哈雅 (pinyin Esen Haya) is the form of the name in the Siku quanshu copy used here. Pelliot 1902 (p. 158, note 5), working from another edition, gives it as 'Ye-sien Hai-ya', says the name is plainly Mongol, and says he could not find the man. He is not identified here either.",
+   "Pelliot adds that this sentence is left out of the Shuofu text and of the texts that follow it."
+  ],
+  "c02-p12": [
+   "初無 is read as 'not at all'. Pelliot 1902 (p. 158) reads it as 'Jadis' (formerly they had no seals). The first reading is kept because 初無 is a common Chinese way of saying 'never' or 'not at all', and Zhou uses it so again in the section on lawsuits.",
+   "書鋪 (shupu), literally 'writing shop'. Zhou uses a Chinese name for what he saw. Pelliot 1902 (p. 158) has 'boutiques d'écrivains publics', shops of public letter-writers."
+  ],
+  "c02-p13": [
+   "Section heading: 正朔時序, 'The calendar and the seasons'.",
+   "佳得 (jiade): the local name of the month, written in Chinese characters for their sound. Pelliot 1902 (p. 159, note 1) quotes Aymonier that this is the Khmer month kartika (katik), in October and November, and agrees that the sound fits."
+  ],
+  "c02-p14": [
+   "棚 (peng): a framework of poles and matting, used in this text both for a stand that people sit on and for a tall frame that carries fireworks."
+  ],
+  "c02-p15": [
+   "丈 (zhang): a Chinese measure of length, equal to ten chi 尺 (the Chinese foot).",
+   "對岸, literally 'the opposite bank'. No water is named here, and the same word is used in the section on lawsuits for the twelve stone towers that face the palace. 'The side facing it' is used for that reason; Pelliot 1902 (p. 159) likewise has 'En face'.",
+   "撲竿 (pugan) is doubtful. I take 造塔撲竿 as the poles of the scaffolding raised to build a pagoda, and I know of no dictionary entry that fixes the word. Pelliot has 'des mâts pour la construction des stupas' (masts for building stupas), which is the same sense.",
+   "Source record: The page typed 縳成髙棚; given here as 縛成髙棚. Checked against the scan (djvu page 66, printed 594-61), where the character has the same form as the 縛 typed in 正朔時序 (縛一大棚, djvu page 66) and in 室女 (縛一髙棚); 縳 (raw silk) makes no sense here and 縛 (to bind) does."
+  ],
+  "c02-p16": [
+   "爆杖 (baozhang): firecrackers, literally 'exploding sticks'."
+  ],
+  "c02-p17": [
+   "認直 (renzhi): I take 認 as 'to take upon oneself' and 直 as 值, 'the cost' or 'the turn of duty'. It could mean that they take the duty in turn rather than that they pay, so 'paid for' is marked as doubtful. Pelliot 1902 (p. 159) has 'Ces dépenses sont supportées par', the costs are borne by.",
+   "府第 (fudi): the residences of nobles and high officials, and so the houses themselves. 'The great houses' is the English of unit zhenla-3."
+  ],
+  "c02-p18": [
+   "里 (li): the Chinese measure of road distance.",
+   "砲 (pao): in Zhou's time the word could mean a stone-throwing engine, the shot it threw, or a gunpowder bomb. Which he means is not settled, so the comparison is marked as doubtful. Pelliot 1902 (p. 159) has 'pierriers', stone-throwers. Unit zhenla-4 gives 砲石 as 'stone-throwing engines', and the same English is used here."
+  ],
+  "c02-p19": [
+   "分以 can be read two ways: each is given a share of candles and areca nut, or each brings a share of them. The Chinese does not say who gives. Pelliot 1902 (p. 159) takes the second sense: 'prennent part à la fête avec des cierges et de l'arec; leurs dépenses sont considérables' (they take part with candles and areca, and their expenses are large). 'Are each given' is kept as the plainer reading of 每人分以, but it is not certain.",
+   "貴戚, literally 'noble kin': the ruler's relatives, called 國戚 'royal kin' in units zhenla-1 and zhenla-4; the same English is used here. 官屬 'the officials' is the heading word of the section 'Officials' in unit zhenla-1."
+  ],
+  "c02-p20": [
+   "奉使 (fengshi), 'those sent on a mission'. It may mean foreign envoys in general, or the Yuan embassy with which Zhou himself came. The Chinese marks neither number nor time. Pelliot 1902 (p. 159) has 'les ambassadeurs étrangers', the foreign ambassadors."
+  ],
+  "c02-p21": [],
+  "c02-p22": [
+   "壓獵 (yalie): Zhou explains the word in the same way as he explains ailan 挨藍 below, so it is taken here as a local word written for its sound. Pelliot 1902 (p. 159) treats it the same way ('ya-lie'). It is not identified."
+  ],
+  "c02-p23": [
+   "送水與國主洗身 is not clear. 與 can mean 'to give to' or 'together with', and the Chinese does not say whose body is washed. It may be the ruler's own; or water may be brought to the ruler so that he washes the Buddhas; or the people may wash the Buddhas together with the ruler. Pelliot 1902 (p. 159) has 'on apporte de l'eau, et en présence du souverain on les lave' (water is brought and the Buddhas are washed in the ruler's presence), and his note 5 says that his own translation may not be exact. I keep the common pattern 送…與, 'to bring something to someone', and leave the body unnamed as the Chinese does.",
+   "陸地行舟, boats on dry land: Pelliot (p. 159, note 6) remarks that the phrase is also a Chinese saying for something impossible, and wonders whether boat races are meant. Zhou does not explain it."
+  ],
+  "c02-p24": [],
+  "c02-p25": [
+   "挨藍 (ailan; 'ngai-lan' in Pelliot): a local word written for its sound. Zhou himself gives its meaning as 'dancing'."
+  ],
+  "c02-p26": [],
+  "c02-p27": [],
+  "c02-p28": [
+   "大小盡: in the Chinese calendar a 'long' month (大盡) has thirty days and a 'short' month (小盡) twenty-nine. Pelliot 1902 (p. 160, note 3) gives the same explanation.",
+   "閏 (run): the extra month that the Chinese calendar adds in some years to keep the months in step with the seasons."
+  ],
+  "c02-p29": [
+   "更 (geng): a watch of the night. Zhou's 'only' compares with the Chinese night, which had five watches. Pelliot 1902 (p. 160, note 5) quotes Finot that the Cambodian night is divided into five watches (yam), so Zhou's four is questioned there; Pelliot adds that where Zhou later speaks of a fifth watch he no doubt means the Chinese watches.",
+   "開閉建除: four of the twelve day-markers (建, 除, 滿, 平, 定, 執, 破, 危, 成, 收, 開, 閉) by which a Chinese almanac classes each day. Pelliot 1902 (p. 160, note 7) gives the same list of twelve from Pierre Hoang, and points out that Zhou begins with its last two.",
+   "Pelliot (p. 160, note 6) takes the round of seven days to be the Indian week, in which each day is named after a planet. Zhou does not say this."
+  ],
+  "c02-p30": [
+   "番人 (fanren): 番 is the Chinese word for non-Chinese peoples. Here it means the people of the country.",
+   "所生日頭, 'the day on which they were born'. Coming straight after the seven-day round, this probably means the day of that round. Zhou does not say so in as many words."
+  ],
+  "c02-p31": [
+   "The numbers are given as the source has them: 兩 (two), 三 (three), 四 (four). Read as counts they add up to nine, which does not fit the round of seven days in the passage before.",
+   "Pelliot 1902 (p. 160) reads them as positions: 'le deuxième jour est très faste, le troisième indifférent, le quatrième néfaste' (the second day is very lucky, the third neither, the fourth unlucky). That removes the difficulty with seven. I keep the counts because the passage opens 有兩日, 'there are two days', and 兩 is the Chinese word for a pair, not for 'second'. The point is not settled."
+  ],
+  "c02-p32": [
+   "卜賽 (busai), 欒 (luan), 直盧 (zhilu), 箇 (ge): local words written in Chinese characters for their sound, with the meanings Zhou gives.",
+   "Pelliot 1902 (p. 161, notes 1 to 4) quotes Finot's Cambodian equivalents: for the horse 'sèh, plus un préfixe' (seh with a prefix), for the pig 'cruk', for the ox 'ko'. Finot's word for the cock is not legible in the Persée text I read."
+  ],
+  "c02-p33": [
+   "Section heading: 争訟, 'Lawsuits'.",
+   "笞杖: beating with the light rod (笞) and the heavy rod (杖). The English Wikipedia article 'Five Punishments' (revision 1392810607, https://en.wikipedia.org/w/index.php?oldid=1392810607) says that from the Sui and Tang the five punishments of Chinese law included whipping with bamboo strips and flogging with a stick.",
+   "初無 is read as 'never'. Pelliot 1902 (p. 161) has 'Autrefois ils n'avaient pas' (formerly they did not have). See the note on the same words in the section on writing.",
+   "但聞, 'I have only heard of': the fines are reported as hearsay. Pelliot has 'm'a-t-on dit' (I was told)."
+  ],
+  "c02-p34": [
+   "絞斬: strangling (絞) and beheading (斬). Zhou names them as punishments the country does not use.",
+   "手足指 is read as 'the digits of hands and feet', that is, fingers and toes. Pelliot 1902 (p. 161) reads it the same way.",
+   "去鼻, 'remove the nose', is what this copy has. Pelliot has 'l'amputation du bras' (cutting off the arm), perhaps from the edition he used. The Siku reading is kept."
+  ],
+  "c02-p35": [
+   "姦 (jian): sexual relations outside marriage. The passage itself shows that adultery with a married woman is meant.",
+   "裝局欺騙, 'to set up a scheme and cheat'. Pelliot 1902 (p. 161) has only 'Il y a aussi des trompeurs et des escrocs' (there are also cheats and swindlers). I keep the closer sense, that the adultery itself is staged to get the money."
+  ],
+  "c02-p36": [
+   "'The people of the house' is my wording for 自, 'themselves'. The Chinese gives no subject.",
+   "體究 (tijiu), 'inquiry', and 檢驗 (jianyan), 'examination', here of the body. Zhou's 所謂, 'what is called', shows that he is naming procedures he knew from China."
+  ],
+  "c02-p37": [],
+  "c02-p38": [
+   "云, 'so it is said': Zhou reports the ordeal by boiling oil as something told to him, not as something he saw. Pelliot 1902 (p. 162) does not mark the hearsay.",
+   "法 (fa) can mean a law, a method or a magical art. 'Method' is kept as the widest word; Pelliot has 'procédé'."
+  ],
+  "c02-p39": [
+   "對岸, literally 'the opposite bank': see the note on the same word in the passage on the New Year stands. Pelliot 1902 (p. 162) has 'Devant le palais', in front of the palace.",
+   "The twelve towers: Pelliot (p. 162, note 2) quotes Aymonier that there are indeed about a dozen towers in front of the royal palace. The English Wikipedia article 'Prasat Suor Prat' (revision 1367128820) describes twelve towers on the eastern side of the royal square of Angkor Thom and says that Zhou Daguan describes them as used to settle disputes. Zhou gives them no name.",
+   "坐一塔中, 'sit in a tower'. Pelliot has 's'assied sur l'une de ces tours' (sits on one of the towers); 中 means inside."
+  ],
+  "c02-p40": [],
+  "c02-p41": [
+   "天獄 (tianyu): 獄 means a lawsuit or criminal case, and also a prison. 'The judgement of Heaven' gives the sense of a case decided by Heaven; Pelliot 1902 (p. 162) has 'jugement céleste'.",
+   "土地之靈 may be the spiritual power of the land itself or that of its earth gods (土地 is also the name of the god of a locality). 'Spiritual power' is used because it fits either reading."
+  ],
+  "c02-p42": [
+   "Section heading: 病癩, 'Sickness and leprosy'.",
+   "Pelliot 1902 (p. 162) takes the sentence the other way: the people are often ill, and this is largely due to their too frequent baths and head-washing ('ce qui tient beaucoup à leurs bains trop fréquents'). I keep bathing as the cure, because 便自痊可, 'and then they get well of themselves', follows the bathing directly. In the passage on leprosy below, Zhou does blame bathing, but there he says so plainly."
+  ],
+  "c02-p43": [
+   "癩 (lai): leprosy, though the Chinese word was also used for other disfiguring diseases of the skin.",
+   "亦不校, 'they do not mind'. Pelliot 1902 (p. 162) has 'les gens ne contractent pas leur maladie' (people do not catch their disease), which is not what this copy says. The Siku reading is kept."
+  ],
+  "c02-p44": [
+   "或謂, 'some say': how far the hearsay reaches is not marked in the Chinese. It is taken here to cover both the cause and the story of the ruler. Pelliot 1902 (p. 162) ends the hearsay after the first clause.",
+   "故人不之嫌, 'so people do not dislike it'. Pelliot has 'il ne fut pas méprisé pour cela' (he was not despised for it), making the ruler the one not despised. The Chinese has 人, 'people', as the subject, and I keep that.",
+   "The ruler is not named by Zhou. Pelliot (p. 162, note 3) quotes Finot: this is the 'leper king' of Cambodian tradition, whom Aymonier proposed to identify with the king Pelliot writes as Yaçovarman. That is a proposal, not something the text says."
+  ],
+  "c02-p45": [],
+  "c02-p46": [],
+  "c02-p47": [
+   "師巫 (shiwu): a Chinese word for spirit mediums and ritual healers."
+  ],
+  "c02-p48": [
+   "Section heading: 死亡, 'Death'.",
+   "𥰭席: the first character is a rare form that the source record leaves unjudged. 席 is a mat; I read 𥰭 as the word for a coarse mat of bamboo or reed (compare 籧), and that part is doubtful. Pelliot 1902 (p. 162) has 'des sortes de nattes', kinds of mats."
+  ],
+  "c02-p49": [
+   "柈 is read as a form of 盤 (pan), a tray or dish. Pelliot 1902 (p. 163, note 1) leaves it as 'deux pan' and asks what measure it is."
+  ],
+  "c02-p50": [],
+  "c02-p51": [
+   "鷹 (ying) is the Chinese word for hawks and eagles. Pelliot 1902 (p. 163) has 'vautours', vultures."
+  ],
+  "c02-p52": [],
+  "c02-p53": [
+   "唐人 (Tangren), 'people of Tang': Zhou's word for his own countrymen throughout this unit."
+  ],
+  "c02-p54": [
+   "𩕄門 is a form of 囟門 (xinmen), the soft spot at the top of a baby's skull, and so the top of the head above the forehead.",
+   "錢 (qian): the round Chinese copper coin."
+  ],
+  "c02-p55": [
+   "塔 (ta) is the Chinese word for a pagoda or stupa. Zhou uses it for the stone towers of the country."
+  ],
+  "c02-p56": [
+   "Section heading: 耕種, 'Farming'.",
+   "The fifth and sixth months are those of the Chinese calendar, the height of summer."
+  ],
+  "c02-p57": [],
+  "c02-p58": [
+   "淡水洋 (Danshui yang), 'the sea of fresh water': Zhou's name for the great lake of the country. Pelliot 1902 (p. 164) translates it 'le Grand Lac'. The English Wikipedia article 'Zhou Daguan' (revision 1341871817) says he reached the capital by boat through Tonle Sap Lake.",
+   "山後, 'behind the hills'. Pelliot has 'dans la montagne', into the hills."
+  ],
+  "c02-p59": [
+   "尺 (chi): the Chinese foot, a tenth of a zhang."
+  ],
+  "c02-p60": [],
+  "c02-p61": [
+   "'Alike' means like the Chinese tools. The Chinese leaves the comparison unstated."
+  ],
+  "c02-p62": [],
+  "c02-p63": [
+   "穢 (hui), 'filth': here human excrement used as manure, as the next passages show. Pelliot 1902 (p. 165) has 'fumier animal', animal dung."
+  ],
+  "c02-p64": [],
+  "c02-p65": [],
+  "c02-p66": [],
+  "c02-p67": [],
+  "c02-p68": [],
+  "c02-p69": [
+   "Section heading: 山川, 'Mountains and rivers'.",
+   "真蒲 (Zhenpu; 'Tchen-p'ou' in Pelliot): the place at which, in Zhou's general preface, a ship from China reaches the border of the country. The English Wikipedia article 'Zhou Daguan' (revision 1341871817) glosses it as Bà Rịa in present-day south-eastern Vietnam.",
+   "港 (gang): in this text, standing alone, a river mouth or navigable channel, not a harbour. The compound 港口 is 'port' in unit zhenla-1 (passages 2 and 8), where Chinese ports are meant.",
+   "長江巨港: Pelliot 1902 (p. 165) takes this as one river, 'les larges estuaires du grand fleuve' (the broad estuaries of the great river), and his note (p. 166, note 1) quotes Aymonier that, apart from the last sentence, the paragraph describes the delta of the Great River, which Aymonier calls the present-day French Cochinchina. The Chinese does not mark singular or plural; the plural is kept as the plainer reading."
+  ],
+  "c02-p70": [
+   "藤 (teng) covers rattans and climbing plants in general. Pelliot 1902 (p. 165) has 'rotins', rattans."
+  ],
+  "c02-p71": [
+   "半港, 'half channel', is taken as 'halfway along the channel'. Pelliot 1902 (p. 166) has 'A mi-route dans le fleuve', the same sense.",
+   "寸木, literally 'an inch (cun 寸) of wood': a set phrase for not one tree, so the measure is not kept here. Pelliot (p. 166) keeps it as 'sans un pouce de bois'.",
+   "禾黍, literally 'rice plants and millet': a set phrase for standing grain crops."
+  ],
+  "c02-p72": [
+   "野牛, literally 'wild oxen'; 'wild cattle' here and in unit zhenla-3. Pelliot 1902 (p. 166) has 'buffles sauvages', wild buffalo. The Chinese word does not say which kind."
+  ],
+  "c02-p73": [],
+  "c02-p74": [
+   "Section heading: 出産, 'Products'."
+  ],
+  "c02-p75": [
+   "細色 and 麤色, literally 'fine sort' and 'coarse sort': the two classes into which Zhou sorts the goods. Pelliot 1902 (p. 166) has 'les plus précieuses' and 'plus ordinaires', the most precious and the more ordinary.",
+   "黄臘 is written 黃蠟 elsewhere: 'yellow wax', beeswax.",
+   "降真 (jiangzhen): the English Wikipedia article 'Lakawood' (revision 1339501427) gives 降真香 as a Chinese name of lakawood, a reddish scented heartwood. The same article says that historical records used two similar terms, jiangzhenxiang and jiangzhen, which may have been two different products. Zhou writes 降真, so the identification is likely but not certain, and 'lakawood' is marked as doubtful. Pelliot 1902 (p. 166, note 4) gives a different plant, 'Myristica iners', after Smith.",
+   "畫黄 (huahuang): the Chinese Wikipedia article 藤黄 (revision 94893331) says that Zhou's 畫黄 is gamboge, the yellow tree resin. Pelliot (p. 166, note 5) says the word was unknown to him and suggests gamboge.",
+   "紫梗 (zigeng): Pelliot (p. 166, note 6) says, after Smith, that it is the name of a lac of lower quality. 'Sticklac', lac as it is gathered on the twig, is used here.",
+   "大風子 (dafengzi), literally 'great wind seed': Pelliot (p. 166, note 7) identifies the oil, after Smith, as that of 'Lucrabau seeds' (Gynocardia odorata). The English name chaulmoogra is not checked on any page read today: the English Wikipedia page 'Chaulmoogra' (a redirect to 'Hydnocarpus pentandrus', revision 1388387651) says that chaulmoogra oil was used in Chinese traditional medicine against leprosy, but it does not name 大風子 or Gynocardia. The oil is therefore left under its Chinese name."
+  ],
+  "c02-p76": [],
+  "c02-p77": [],
+  "c02-p78": [],
+  "c02-p79": [
+   "摽: the source record notes that the scan does not settle whether the character is 摽 or 標. Either way the word is the throwing spear (標槍) of the section on the wild people."
+  ],
+  "c02-p80": [
+   "細腰蜂如螻蟻者: Pelliot 1902 (p. 167) takes the likeness to be in the waist, 'au corselet fin comme celui des fourmis' (with a waist as fine as an ant's). The Chinese allows either; the difference is small."
+  ],
+  "c02-p81": [
+   "斤 (jin): the Chinese unit of weight, often called a catty in English."
+  ],
+  "c02-p82": [
+   "帶花, 'bearing a pattern': horn with markings in it."
+  ],
+  "c02-p83": [
+   "寸 (cun): the Chinese inch, a tenth of a chi.",
+   "On 'lakawood' for 降真, see the note on passage 75."
+  ],
+  "c02-p84": [],
+  "c02-p85": [
+   "滴𤁋 is a form of 滴瀝 (dili), 'to drip'.",
+   "Source record: The page types {{SKchar|3254}}, which displays an image of a character with alt text \"⿰氵厯 -- 𤁋\"; 𤁋 is given here. Checked against the scan (djvu page 68, printed 594-63): the scan shows 氵 beside 厯."
+  ],
+  "c02-p86": [
+   "桑寄生 (sangjisheng): a plant that lives on mulberry trees. Pelliot 1902 (p. 167, note 1) describes it as a parasite of the mulberry."
+  ],
+  "c02-p87": [
+   "數十, 'several tens': no dozen is meant. Pelliot 1902 (p. 167) has 'des dizaines de graines'. On the name dafengzi, see the note on passage 75."
+  ],
+  "c02-p88": [
+   "緑草子 is doubtful. Read as it stands it is 'the seeds of green grass'; 緑草 may be the name of a particular plant. Pelliot 1902 (p. 167) has 's'enlace comme l'herbe verte' (twines like green grass), which leaves out 纍纍, 'in clusters', and 子, 'seeds'.",
+   "纒藤而生 may also mean 'grows twined round rattans', as Pelliot has it ('Il pousse autour des rotins').",
+   "更辣, 'hotter still'. Pelliot has 'le plus amer', the most bitter; 辣 is the word for the heat of pepper."
+  ],
+  "c02-p89": [
+   "Section heading: 貿易, 'Trade'.",
+   "納一婦人, 'to take in a woman': to take a local woman as wife or concubine.",
+   "所以…者…兼亦…故也 is read as 'the reason why … is also, in part, that …': 兼亦 shows that her trading skill is one reason among others."
+  ],
+  "c02-p90": [
+   "夘 (卯, mao) and 午 (wu): two of the twelve double-hours of the Chinese day. Mao is the double-hour around sunrise and wu the double-hour of midday.",
+   "Pelliot 1902 (p. 167) has no sentence for the daily market and its hours, and begins with the shops. The sentence is in this copy and is translated.",
+   "居鋪, 'fixed shops': 居 here means standing or settled, as against the mats spread on the ground in the next clause. 居 can also mean 'to dwell', but the contrast is between a standing shop and a mat. Pelliot (p. 167) has 'boutiques permanentes', the same sense.",
+   "聞, 'I have heard': the ground rent is reported as hearsay."
+  ],
+  "c02-p91": [],
+  "c02-p92": [],
+  "c02-p93": []
+ },
+ "extras": {
+  "c02-p01": {
+   "section": "野人",
+   "sectionN": 11,
+   "sectionStart": {
+    "original": "野人",
+    "english": "The wild people"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    65
+   ],
+   "printedPages": [
+    "594-60"
+   ]
+  },
+  "c02-p02": {
+   "section": "野人",
+   "sectionN": 11,
+   "doubtMarks": 0,
+   "djvuPages": [
+    65
+   ],
+   "printedPages": [
+    "594-60"
+   ]
+  },
+  "c02-p03": {
+   "section": "野人",
+   "sectionN": 11,
+   "doubtMarks": 0,
+   "djvuPages": [
+    65
+   ],
+   "printedPages": [
+    "594-60"
+   ]
+  },
+  "c02-p04": {
+   "section": "野人",
+   "sectionN": 11,
+   "doubtMarks": 0,
+   "djvuPages": [
+    65
+   ],
+   "printedPages": [
+    "594-60"
+   ]
+  },
+  "c02-p05": {
+   "section": "野人",
+   "sectionN": 11,
+   "doubtMarks": 0,
+   "djvuPages": [
+    65
+   ],
+   "printedPages": [
+    "594-60"
+   ]
+  },
+  "c02-p06": {
+   "section": "文字",
+   "sectionN": 12,
+   "sectionStart": {
+    "original": "文字",
+    "english": "Writing"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    65
+   ],
+   "printedPages": [
+    "594-60"
+   ]
+  },
+  "c02-p07": {
+   "section": "文字",
+   "sectionN": 12,
+   "doubtMarks": 0,
+   "djvuPages": [
+    65
+   ],
+   "printedPages": [
+    "594-60"
+   ]
+  },
+  "c02-p08": {
+   "section": "文字",
+   "sectionN": 12,
+   "doubtMarks": 0,
+   "djvuPages": [
+    65
+   ],
+   "printedPages": [
+    "594-60"
+   ]
+  },
+  "c02-p09": {
+   "section": "文字",
+   "sectionN": 12,
+   "doubtMarks": 0,
+   "djvuPages": [
+    65
+   ],
+   "printedPages": [
+    "594-60"
+   ]
+  },
+  "c02-p10": {
+   "section": "文字",
+   "sectionN": 12,
+   "doubtMarks": 0,
+   "djvuPages": [
+    65
+   ],
+   "printedPages": [
+    "594-60"
+   ]
+  },
+  "c02-p11": {
+   "section": "文字",
+   "sectionN": 12,
+   "doubtMarks": 0,
+   "djvuPages": [
+    65
+   ],
+   "printedPages": [
+    "594-60"
+   ]
+  },
+  "c02-p12": {
+   "section": "文字",
+   "sectionN": 12,
+   "doubtMarks": 0,
+   "djvuPages": [
+    65,
+    66
+   ],
+   "printedPages": [
+    "594-60",
+    "594-61"
+   ]
+  },
+  "c02-p13": {
+   "section": "正朔時序",
+   "sectionN": 13,
+   "sectionStart": {
+    "original": "正朔時序",
+    "english": "The calendar and the seasons"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    66
+   ],
+   "printedPages": [
+    "594-61"
+   ]
+  },
+  "c02-p14": {
+   "section": "正朔時序",
+   "sectionN": 13,
+   "doubtMarks": 0,
+   "djvuPages": [
+    66
+   ],
+   "printedPages": [
+    "594-61"
+   ]
+  },
+  "c02-p15": {
+   "section": "正朔時序",
+   "sectionN": 13,
+   "doubtMarks": 1,
+   "djvuPages": [
+    66
+   ],
+   "printedPages": [
+    "594-61"
+   ],
+   "corrected": "The page typed 縳成髙棚; given here as 縛成髙棚. Checked against the scan (djvu page 66, printed 594-61), where the character has the same form as the 縛 typed in 正朔時序 (縛一大棚, djvu page 66) and in 室女 (縛一髙棚); 縳 (raw silk) makes no sense here and 縛 (to bind) does."
+  },
+  "c02-p16": {
+   "section": "正朔時序",
+   "sectionN": 13,
+   "doubtMarks": 0,
+   "djvuPages": [
+    66
+   ],
+   "printedPages": [
+    "594-61"
+   ]
+  },
+  "c02-p17": {
+   "section": "正朔時序",
+   "sectionN": 13,
+   "doubtMarks": 1,
+   "djvuPages": [
+    66
+   ],
+   "printedPages": [
+    "594-61"
+   ]
+  },
+  "c02-p18": {
+   "section": "正朔時序",
+   "sectionN": 13,
+   "doubtMarks": 1,
+   "djvuPages": [
+    66
+   ],
+   "printedPages": [
+    "594-61"
+   ]
+  },
+  "c02-p19": {
+   "section": "正朔時序",
+   "sectionN": 13,
+   "doubtMarks": 1,
+   "djvuPages": [
+    66
+   ],
+   "printedPages": [
+    "594-61"
+   ]
+  },
+  "c02-p20": {
+   "section": "正朔時序",
+   "sectionN": 13,
+   "doubtMarks": 0,
+   "djvuPages": [
+    66
+   ],
+   "printedPages": [
+    "594-61"
+   ]
+  },
+  "c02-p21": {
+   "section": "正朔時序",
+   "sectionN": 13,
+   "doubtMarks": 0,
+   "djvuPages": [
+    66
+   ],
+   "printedPages": [
+    "594-61"
+   ]
+  },
+  "c02-p22": {
+   "section": "正朔時序",
+   "sectionN": 13,
+   "doubtMarks": 0,
+   "djvuPages": [
+    66
+   ],
+   "printedPages": [
+    "594-61"
+   ]
+  },
+  "c02-p23": {
+   "section": "正朔時序",
+   "sectionN": 13,
+   "doubtMarks": 1,
+   "djvuPages": [
+    66
+   ],
+   "printedPages": [
+    "594-61"
+   ]
+  },
+  "c02-p24": {
+   "section": "正朔時序",
+   "sectionN": 13,
+   "doubtMarks": 0,
+   "djvuPages": [
+    66
+   ],
+   "printedPages": [
+    "594-61"
+   ]
+  },
+  "c02-p25": {
+   "section": "正朔時序",
+   "sectionN": 13,
+   "doubtMarks": 0,
+   "djvuPages": [
+    66
+   ],
+   "printedPages": [
+    "594-61"
+   ]
+  },
+  "c02-p26": {
+   "section": "正朔時序",
+   "sectionN": 13,
+   "doubtMarks": 0,
+   "djvuPages": [
+    66
+   ],
+   "printedPages": [
+    "594-61"
+   ]
+  },
+  "c02-p27": {
+   "section": "正朔時序",
+   "sectionN": 13,
+   "doubtMarks": 0,
+   "djvuPages": [
+    66
+   ],
+   "printedPages": [
+    "594-61"
+   ]
+  },
+  "c02-p28": {
+   "section": "正朔時序",
+   "sectionN": 13,
+   "doubtMarks": 0,
+   "djvuPages": [
+    66
+   ],
+   "printedPages": [
+    "594-61"
+   ]
+  },
+  "c02-p29": {
+   "section": "正朔時序",
+   "sectionN": 13,
+   "doubtMarks": 0,
+   "djvuPages": [
+    66
+   ],
+   "printedPages": [
+    "594-61"
+   ]
+  },
+  "c02-p30": {
+   "section": "正朔時序",
+   "sectionN": 13,
+   "doubtMarks": 0,
+   "djvuPages": [
+    66
+   ],
+   "printedPages": [
+    "594-61"
+   ]
+  },
+  "c02-p31": {
+   "section": "正朔時序",
+   "sectionN": 13,
+   "doubtMarks": 0,
+   "djvuPages": [
+    66
+   ],
+   "printedPages": [
+    "594-61"
+   ]
+  },
+  "c02-p32": {
+   "section": "正朔時序",
+   "sectionN": 13,
+   "doubtMarks": 0,
+   "djvuPages": [
+    66
+   ],
+   "printedPages": [
+    "594-61"
+   ]
+  },
+  "c02-p33": {
+   "section": "争訟",
+   "sectionN": 14,
+   "sectionStart": {
+    "original": "争訟",
+    "english": "Lawsuits"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    66
+   ],
+   "printedPages": [
+    "594-61"
+   ]
+  },
+  "c02-p34": {
+   "section": "争訟",
+   "sectionN": 14,
+   "doubtMarks": 0,
+   "djvuPages": [
+    66
+   ],
+   "printedPages": [
+    "594-61"
+   ]
+  },
+  "c02-p35": {
+   "section": "争訟",
+   "sectionN": 14,
+   "doubtMarks": 0,
+   "djvuPages": [
+    66
+   ],
+   "printedPages": [
+    "594-61"
+   ]
+  },
+  "c02-p36": {
+   "section": "争訟",
+   "sectionN": 14,
+   "doubtMarks": 0,
+   "djvuPages": [
+    66,
+    67
+   ],
+   "printedPages": [
+    "594-61",
+    "594-62"
+   ]
+  },
+  "c02-p37": {
+   "section": "争訟",
+   "sectionN": 14,
+   "doubtMarks": 0,
+   "djvuPages": [
+    67
+   ],
+   "printedPages": [
+    "594-62"
+   ]
+  },
+  "c02-p38": {
+   "section": "争訟",
+   "sectionN": 14,
+   "doubtMarks": 0,
+   "djvuPages": [
+    67
+   ],
+   "printedPages": [
+    "594-62"
+   ]
+  },
+  "c02-p39": {
+   "section": "争訟",
+   "sectionN": 14,
+   "doubtMarks": 0,
+   "djvuPages": [
+    67
+   ],
+   "printedPages": [
+    "594-62"
+   ]
+  },
+  "c02-p40": {
+   "section": "争訟",
+   "sectionN": 14,
+   "doubtMarks": 0,
+   "djvuPages": [
+    67
+   ],
+   "printedPages": [
+    "594-62"
+   ]
+  },
+  "c02-p41": {
+   "section": "争訟",
+   "sectionN": 14,
+   "doubtMarks": 0,
+   "djvuPages": [
+    67
+   ],
+   "printedPages": [
+    "594-62"
+   ]
+  },
+  "c02-p42": {
+   "section": "病癩",
+   "sectionN": 15,
+   "sectionStart": {
+    "original": "病癩",
+    "english": "Sickness and leprosy"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    67
+   ],
+   "printedPages": [
+    "594-62"
+   ]
+  },
+  "c02-p43": {
+   "section": "病癩",
+   "sectionN": 15,
+   "doubtMarks": 0,
+   "djvuPages": [
+    67
+   ],
+   "printedPages": [
+    "594-62"
+   ]
+  },
+  "c02-p44": {
+   "section": "病癩",
+   "sectionN": 15,
+   "doubtMarks": 0,
+   "djvuPages": [
+    67
+   ],
+   "printedPages": [
+    "594-62"
+   ]
+  },
+  "c02-p45": {
+   "section": "病癩",
+   "sectionN": 15,
+   "doubtMarks": 0,
+   "djvuPages": [
+    67
+   ],
+   "printedPages": [
+    "594-62"
+   ]
+  },
+  "c02-p46": {
+   "section": "病癩",
+   "sectionN": 15,
+   "doubtMarks": 0,
+   "djvuPages": [
+    67
+   ],
+   "printedPages": [
+    "594-62"
+   ]
+  },
+  "c02-p47": {
+   "section": "病癩",
+   "sectionN": 15,
+   "doubtMarks": 0,
+   "djvuPages": [
+    67
+   ],
+   "printedPages": [
+    "594-62"
+   ]
+  },
+  "c02-p48": {
+   "section": "死亡",
+   "sectionN": 16,
+   "sectionStart": {
+    "original": "死亡",
+    "english": "Death"
+   },
+   "doubtMarks": 1,
+   "djvuPages": [
+    67
+   ],
+   "printedPages": [
+    "594-62"
+   ]
+  },
+  "c02-p49": {
+   "section": "死亡",
+   "sectionN": 16,
+   "doubtMarks": 0,
+   "djvuPages": [
+    67
+   ],
+   "printedPages": [
+    "594-62"
+   ]
+  },
+  "c02-p50": {
+   "section": "死亡",
+   "sectionN": 16,
+   "doubtMarks": 0,
+   "djvuPages": [
+    67
+   ],
+   "printedPages": [
+    "594-62"
+   ]
+  },
+  "c02-p51": {
+   "section": "死亡",
+   "sectionN": 16,
+   "doubtMarks": 0,
+   "djvuPages": [
+    67
+   ],
+   "printedPages": [
+    "594-62"
+   ]
+  },
+  "c02-p52": {
+   "section": "死亡",
+   "sectionN": 16,
+   "doubtMarks": 0,
+   "djvuPages": [
+    67
+   ],
+   "printedPages": [
+    "594-62"
+   ]
+  },
+  "c02-p53": {
+   "section": "死亡",
+   "sectionN": 16,
+   "doubtMarks": 0,
+   "djvuPages": [
+    67
+   ],
+   "printedPages": [
+    "594-62"
+   ]
+  },
+  "c02-p54": {
+   "section": "死亡",
+   "sectionN": 16,
+   "doubtMarks": 0,
+   "djvuPages": [
+    67
+   ],
+   "printedPages": [
+    "594-62"
+   ]
+  },
+  "c02-p55": {
+   "section": "死亡",
+   "sectionN": 16,
+   "doubtMarks": 0,
+   "djvuPages": [
+    67
+   ],
+   "printedPages": [
+    "594-62"
+   ]
+  },
+  "c02-p56": {
+   "section": "耕種",
+   "sectionN": 17,
+   "sectionStart": {
+    "original": "耕種",
+    "english": "Farming"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    67
+   ],
+   "printedPages": [
+    "594-62"
+   ]
+  },
+  "c02-p57": {
+   "section": "耕種",
+   "sectionN": 17,
+   "doubtMarks": 0,
+   "djvuPages": [
+    67
+   ],
+   "printedPages": [
+    "594-62"
+   ]
+  },
+  "c02-p58": {
+   "section": "耕種",
+   "sectionN": 17,
+   "doubtMarks": 0,
+   "djvuPages": [
+    67
+   ],
+   "printedPages": [
+    "594-62"
+   ]
+  },
+  "c02-p59": {
+   "section": "耕種",
+   "sectionN": 17,
+   "doubtMarks": 0,
+   "djvuPages": [
+    67,
+    68
+   ],
+   "printedPages": [
+    "594-62",
+    "594-63"
+   ]
+  },
+  "c02-p60": {
+   "section": "耕種",
+   "sectionN": 17,
+   "doubtMarks": 0,
+   "djvuPages": [
+    68
+   ],
+   "printedPages": [
+    "594-63"
+   ]
+  },
+  "c02-p61": {
+   "section": "耕種",
+   "sectionN": 17,
+   "doubtMarks": 0,
+   "djvuPages": [
+    68
+   ],
+   "printedPages": [
+    "594-63"
+   ]
+  },
+  "c02-p62": {
+   "section": "耕種",
+   "sectionN": 17,
+   "doubtMarks": 0,
+   "djvuPages": [
+    68
+   ],
+   "printedPages": [
+    "594-63"
+   ]
+  },
+  "c02-p63": {
+   "section": "耕種",
+   "sectionN": 17,
+   "doubtMarks": 0,
+   "djvuPages": [
+    68
+   ],
+   "printedPages": [
+    "594-63"
+   ]
+  },
+  "c02-p64": {
+   "section": "耕種",
+   "sectionN": 17,
+   "doubtMarks": 0,
+   "djvuPages": [
+    68
+   ],
+   "printedPages": [
+    "594-63"
+   ]
+  },
+  "c02-p65": {
+   "section": "耕種",
+   "sectionN": 17,
+   "doubtMarks": 0,
+   "djvuPages": [
+    68
+   ],
+   "printedPages": [
+    "594-63"
+   ]
+  },
+  "c02-p66": {
+   "section": "耕種",
+   "sectionN": 17,
+   "doubtMarks": 0,
+   "djvuPages": [
+    68
+   ],
+   "printedPages": [
+    "594-63"
+   ]
+  },
+  "c02-p67": {
+   "section": "耕種",
+   "sectionN": 17,
+   "doubtMarks": 0,
+   "djvuPages": [
+    68
+   ],
+   "printedPages": [
+    "594-63"
+   ]
+  },
+  "c02-p68": {
+   "section": "耕種",
+   "sectionN": 17,
+   "doubtMarks": 0,
+   "djvuPages": [
+    68
+   ],
+   "printedPages": [
+    "594-63"
+   ]
+  },
+  "c02-p69": {
+   "section": "山川",
+   "sectionN": 18,
+   "sectionStart": {
+    "original": "山川",
+    "english": "Mountains and rivers"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    68
+   ],
+   "printedPages": [
+    "594-63"
+   ]
+  },
+  "c02-p70": {
+   "section": "山川",
+   "sectionN": 18,
+   "doubtMarks": 0,
+   "djvuPages": [
+    68
+   ],
+   "printedPages": [
+    "594-63"
+   ]
+  },
+  "c02-p71": {
+   "section": "山川",
+   "sectionN": 18,
+   "doubtMarks": 0,
+   "djvuPages": [
+    68
+   ],
+   "printedPages": [
+    "594-63"
+   ]
+  },
+  "c02-p72": {
+   "section": "山川",
+   "sectionN": 18,
+   "doubtMarks": 0,
+   "djvuPages": [
+    68
+   ],
+   "printedPages": [
+    "594-63"
+   ]
+  },
+  "c02-p73": {
+   "section": "山川",
+   "sectionN": 18,
+   "doubtMarks": 0,
+   "djvuPages": [
+    68
+   ],
+   "printedPages": [
+    "594-63"
+   ]
+  },
+  "c02-p74": {
+   "section": "出産",
+   "sectionN": 19,
+   "sectionStart": {
+    "original": "出産",
+    "english": "Products"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    68
+   ],
+   "printedPages": [
+    "594-63"
+   ]
+  },
+  "c02-p75": {
+   "section": "出産",
+   "sectionN": 19,
+   "doubtMarks": 1,
+   "djvuPages": [
+    68
+   ],
+   "printedPages": [
+    "594-63"
+   ]
+  },
+  "c02-p76": {
+   "section": "出産",
+   "sectionN": 19,
+   "doubtMarks": 0,
+   "djvuPages": [
+    68
+   ],
+   "printedPages": [
+    "594-63"
+   ]
+  },
+  "c02-p77": {
+   "section": "出産",
+   "sectionN": 19,
+   "doubtMarks": 0,
+   "djvuPages": [
+    68
+   ],
+   "printedPages": [
+    "594-63"
+   ]
+  },
+  "c02-p78": {
+   "section": "出産",
+   "sectionN": 19,
+   "doubtMarks": 0,
+   "djvuPages": [
+    68
+   ],
+   "printedPages": [
+    "594-63"
+   ]
+  },
+  "c02-p79": {
+   "section": "出産",
+   "sectionN": 19,
+   "doubtMarks": 0,
+   "djvuPages": [
+    68
+   ],
+   "printedPages": [
+    "594-63"
+   ]
+  },
+  "c02-p80": {
+   "section": "出産",
+   "sectionN": 19,
+   "doubtMarks": 0,
+   "djvuPages": [
+    68
+   ],
+   "printedPages": [
+    "594-63"
+   ]
+  },
+  "c02-p81": {
+   "section": "出産",
+   "sectionN": 19,
+   "doubtMarks": 0,
+   "djvuPages": [
+    68
+   ],
+   "printedPages": [
+    "594-63"
+   ]
+  },
+  "c02-p82": {
+   "section": "出産",
+   "sectionN": 19,
+   "doubtMarks": 0,
+   "djvuPages": [
+    68
+   ],
+   "printedPages": [
+    "594-63"
+   ]
+  },
+  "c02-p83": {
+   "section": "出産",
+   "sectionN": 19,
+   "doubtMarks": 0,
+   "djvuPages": [
+    68
+   ],
+   "printedPages": [
+    "594-63"
+   ]
+  },
+  "c02-p84": {
+   "section": "出産",
+   "sectionN": 19,
+   "doubtMarks": 0,
+   "djvuPages": [
+    68
+   ],
+   "printedPages": [
+    "594-63"
+   ]
+  },
+  "c02-p85": {
+   "section": "出産",
+   "sectionN": 19,
+   "doubtMarks": 0,
+   "djvuPages": [
+    68
+   ],
+   "printedPages": [
+    "594-63"
+   ],
+   "sourceNote": "The page types {{SKchar|3254}}, which displays an image of a character with alt text \"⿰氵厯 -- 𤁋\"; 𤁋 is given here. Checked against the scan (djvu page 68, printed 594-63): the scan shows 氵 beside 厯."
+  },
+  "c02-p86": {
+   "section": "出産",
+   "sectionN": 19,
+   "doubtMarks": 0,
+   "djvuPages": [
+    68
+   ],
+   "printedPages": [
+    "594-63"
+   ]
+  },
+  "c02-p87": {
+   "section": "出産",
+   "sectionN": 19,
+   "doubtMarks": 0,
+   "djvuPages": [
+    69
+   ],
+   "printedPages": [
+    "594-64"
+   ]
+  },
+  "c02-p88": {
+   "section": "出産",
+   "sectionN": 19,
+   "doubtMarks": 1,
+   "djvuPages": [
+    69
+   ],
+   "printedPages": [
+    "594-64"
+   ]
+  },
+  "c02-p89": {
+   "section": "貿易",
+   "sectionN": 20,
+   "sectionStart": {
+    "original": "貿易",
+    "english": "Trade"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    69
+   ],
+   "printedPages": [
+    "594-64"
+   ]
+  },
+  "c02-p90": {
+   "section": "貿易",
+   "sectionN": 20,
+   "doubtMarks": 0,
+   "djvuPages": [
+    69
+   ],
+   "printedPages": [
+    "594-64"
+   ]
+  },
+  "c02-p91": {
+   "section": "貿易",
+   "sectionN": 20,
+   "doubtMarks": 0,
+   "djvuPages": [
+    69
+   ],
+   "printedPages": [
+    "594-64"
+   ]
+  },
+  "c02-p92": {
+   "section": "貿易",
+   "sectionN": 20,
+   "doubtMarks": 0,
+   "djvuPages": [
+    69
+   ],
+   "printedPages": [
+    "594-64"
+   ]
+  },
+  "c02-p93": {
+   "section": "貿易",
+   "sectionN": 20,
+   "doubtMarks": 0,
+   "djvuPages": [
+    69
+   ],
+   "printedPages": [
+    "594-64"
+   ]
+  }
+ },
+ "glossary": [
+  {
+   "original": "野人",
+   "reading": "yeren",
+   "english": "wild people",
+   "why": "Zhou's word for the hill peoples outside the settled country; literally 'people of the wilds'. Kept literal because he names no people here."
+  },
+  {
+   "original": "教化",
+   "reading": "jiaohua",
+   "english": "civilising rule",
+   "why": "The Chinese idea of government as moral teaching; there is no single English word."
+  },
+  {
+   "original": "標槍 / 摽",
+   "reading": "biaoqiang / biao",
+   "english": "throwing spear; spear",
+   "why": "The weapon of the wild people and of the elephant hunters. The source record leaves 摽 or 標 unsettled in the passage on ivory."
+  },
+  {
+   "original": "荳䓻",
+   "reading": "doukou",
+   "english": "cardamom",
+   "why": "The Siku copy's form of 荳蔻."
+  },
+  {
+   "original": "木綿花",
+   "reading": "mumianhua",
+   "english": "cotton",
+   "why": "Used for cotton and for the silk-cotton tree; cloth is woven from it here, so 'cotton'."
+  },
+  {
+   "original": "梭",
+   "reading": "suo",
+   "english": "suo (a stick of chalk for writing)",
+   "why": "A local word written for its sound; kept in pinyin with the characters."
+  },
+  {
+   "original": "回鶻",
+   "reading": "Huihu",
+   "english": "Uighur",
+   "why": "The people whose script Zhou compares with the local writing."
+  },
+  {
+   "original": "額森哈雅",
+   "reading": "Esen Haya",
+   "english": "Esen Haya",
+   "why": "The Siku copy's form of a Mongol name; Pelliot's edition has 'Ye-sien Hai-ya'. The man is not identified."
+  },
+  {
+   "original": "書鋪",
+   "reading": "shupu",
+   "english": "writers' shops",
+   "why": "Literally 'writing shops'; here they write out complaints to the authorities."
+  },
+  {
+   "original": "佳得",
+   "reading": "jiade",
+   "english": "jiade (the first month)",
+   "why": "A local month name written for its sound. Aymonier, quoted by Pelliot, reads it as the Khmer month kartika (katik)."
+  },
+  {
+   "original": "國宫",
+   "reading": "guogong",
+   "english": "the royal palace",
+   "why": "Literally 'the palace of the state'."
+  },
+  {
+   "original": "國主",
+   "reading": "guozhu",
+   "english": "the ruler",
+   "why": "Zhou's title for the king, literally 'lord of the state'. 'The ruler' as VM's brief sets it."
+  },
+  {
+   "original": "棚",
+   "reading": "peng",
+   "english": "stand; frame",
+   "why": "A structure of lashed poles: a stand for people, or a tall frame for fireworks."
+  },
+  {
+   "original": "丈",
+   "reading": "zhang",
+   "english": "zhang (a Chinese measure of length, ten chi)",
+   "why": "Measure of length, ten chi. Kept in the original, not converted."
+  },
+  {
+   "original": "尺",
+   "reading": "chi",
+   "english": "chi (the Chinese foot)",
+   "why": "The Chinese foot, a tenth of a zhang. Kept in the original."
+  },
+  {
+   "original": "寸",
+   "reading": "cun",
+   "english": "cun (the Chinese inch)",
+   "why": "The Chinese inch, a tenth of a chi. Kept in the original."
+  },
+  {
+   "original": "里",
+   "reading": "li",
+   "english": "li (the Chinese measure of distance by road)",
+   "why": "The Chinese measure of road distance. Kept in the original."
+  },
+  {
+   "original": "斤",
+   "reading": "jin",
+   "english": "jin (a Chinese weight, often called the catty)",
+   "why": "The Chinese pound, often called a catty. Kept in the original, not converted."
+  },
+  {
+   "original": "煙火 / 爆杖",
+   "reading": "yanhuo / baozhang",
+   "english": "fireworks / firecrackers",
+   "why": "Zhou keeps the two apart: one is seen, the other heard."
+  },
+  {
+   "original": "砲",
+   "reading": "pao",
+   "english": "⟨?stone-throwing engines⟩",
+   "why": "A stone-throwing engine, its shot, or a bomb; the sense is not settled."
+  },
+  {
+   "original": "屬郡",
+   "reading": "shujun",
+   "english": "dependent provinces",
+   "why": "The provinces subject to the capital."
+  },
+  {
+   "original": "府第",
+   "reading": "fudi",
+   "english": "the great houses",
+   "why": "The residences of nobles and high officials, and the households in them. The English is that of unit zhenla-3."
+  },
+  {
+   "original": "奉使",
+   "reading": "fengshi",
+   "english": "the envoys",
+   "why": "'Those sent on a mission': foreign envoys in general, or Zhou's own embassy. Number is not marked in Chinese."
+  },
+  {
+   "original": "壓獵",
+   "reading": "yalie",
+   "english": "yalie (a muster of the people)",
+   "why": "Taken as a local word written for its sound, because Zhou glosses it as he glosses ailan. Not identified."
+  },
+  {
+   "original": "迎佛水",
+   "reading": "ying fo shui",
+   "english": "welcoming the water of the Buddhas",
+   "why": "The name of the fifth-month festival, translated word for word."
+  },
+  {
+   "original": "挨藍",
+   "reading": "ailan",
+   "english": "ailan (dancing)",
+   "why": "A local word written for its sound; Zhou gives the meaning."
+  },
+  {
+   "original": "大小盡",
+   "reading": "da xiao jin",
+   "english": "long and short months",
+   "why": "Months of thirty and of twenty-nine days in the Chinese calendar."
+  },
+  {
+   "original": "閏",
+   "reading": "run",
+   "english": "intercalary month",
+   "why": "The extra month of the Chinese calendar."
+  },
+  {
+   "original": "更",
+   "reading": "geng",
+   "english": "watch (of the night)",
+   "why": "The Chinese division of the night."
+  },
+  {
+   "original": "開閉建除",
+   "reading": "kai bi jian chu",
+   "english": "kai, bi, jian, chu",
+   "why": "Four of the twelve day-markers of the Chinese almanac; kept in pinyin because they are names."
+  },
+  {
+   "original": "番人",
+   "reading": "fanren",
+   "english": "the native people",
+   "why": "番 is the Chinese word for non-Chinese peoples; here the people of the country. Kept apart from 土人 and 國人."
+  },
+  {
+   "original": "土人",
+   "reading": "turen",
+   "english": "the local people",
+   "why": "'People of the soil'; Zhou uses it beside 番人 with no clear difference."
+  },
+  {
+   "original": "國人",
+   "reading": "guoren",
+   "english": "the people of the country",
+   "why": "Literal."
+  },
+  {
+   "original": "唐人",
+   "reading": "Tangren",
+   "english": "the Chinese",
+   "why": "'People of Tang'; Zhou's word for his own countrymen."
+  },
+  {
+   "original": "唐貨",
+   "reading": "Tanghuo",
+   "english": "Chinese goods",
+   "why": "'Tang goods'."
+  },
+  {
+   "original": "十二生肖",
+   "reading": "shi'er shengxiao",
+   "english": "the twelve birth-year animals",
+   "why": "The cycle of twelve animals that name the years."
+  },
+  {
+   "original": "卜賽 / 欒 / 直盧 / 箇",
+   "reading": "busai / luan / zhilu / ge",
+   "english": "busai (horse), luan (cock), zhilu (pig), ge (ox)",
+   "why": "Local words written for their sound, with Zhou's meanings. Finot, quoted by Pelliot, gives Cambodian seh (with a prefix), cruk and ko for the horse, pig and ox."
+  },
+  {
+   "original": "笞杖",
+   "reading": "chizhang",
+   "english": "the light rod and the heavy rod",
+   "why": "Two punishments of Chinese law, named to say that the country lacks them."
+  },
+  {
+   "original": "罰金",
+   "reading": "fajin",
+   "english": "fines",
+   "why": "Literally 'penalty gold'."
+  },
+  {
+   "original": "姦",
+   "reading": "jian",
+   "english": "illicit sex",
+   "why": "Sexual relations outside marriage; the passage concerns adultery."
+  },
+  {
+   "original": "體究 / 檢驗",
+   "reading": "tijiu / jianyan",
+   "english": "inquiry / examination of the body",
+   "why": "Zhou's 所謂, 'what is called', marks them as procedures he knew from China."
+  },
+  {
+   "original": "小石塔",
+   "reading": "xiao shita",
+   "english": "small stone towers",
+   "why": "塔 is 'pagoda' or 'stupa' in Chinese; 'tower' fits what Zhou describes."
+  },
+  {
+   "original": "天獄",
+   "reading": "tianyu",
+   "english": "the judgement of Heaven",
+   "why": "獄 is a legal case (and a prison); the case is decided by Heaven."
+  },
+  {
+   "original": "癩",
+   "reading": "lai",
+   "english": "leprosy",
+   "why": "Also used of other disfiguring skin diseases."
+  },
+  {
+   "original": "痢",
+   "reading": "li",
+   "english": "dysentery",
+   "why": "Literal."
+  },
+  {
+   "original": "師巫",
+   "reading": "shiwu",
+   "english": "sorcerer",
+   "why": "Spirit mediums and ritual healers."
+  },
+  {
+   "original": "𥰭席",
+   "reading": "(first character not read with certainty) xi",
+   "english": "a ⟨?coarse⟩ mat",
+   "why": "席 is a mat; the first character is a rare form, read as a coarse bamboo or reed mat."
+  },
+  {
+   "original": "𩕄門",
+   "reading": "xinmen",
+   "english": "the top of the forehead",
+   "why": "A form of 囟門, the fontanelle."
+  },
+  {
+   "original": "孝",
+   "reading": "xiao",
+   "english": "mourning",
+   "why": "Filial duty, and by extension the mourning owed to parents."
+  },
+  {
+   "original": "塔",
+   "reading": "ta",
+   "english": "tower; pagoda (passage 15)",
+   "why": "See 小石塔. In passage 15, where Zhou compares the fireworks frames with the scaffolding put up to build a 塔 in China, 'pagoda' is used."
+  },
+  {
+   "original": "淡水洋",
+   "reading": "Danshui yang",
+   "english": "the Freshwater Sea",
+   "why": "Zhou's name for the great lake; translated, because the name describes it. Pelliot has 'le Grand Lac'."
+  },
+  {
+   "original": "野田",
+   "reading": "yetian",
+   "english": "wild field",
+   "why": "Land where rice grows unsown."
+  },
+  {
+   "original": "穢 / 糞壅",
+   "reading": "hui / fenyong",
+   "english": "filth / manuring with night soil",
+   "why": "Human excrement as manure."
+  },
+  {
+   "original": "溷 / 厠",
+   "reading": "hun / ce",
+   "english": "privy",
+   "why": "Both words mean a latrine."
+  },
+  {
+   "original": "真蒲",
+   "reading": "Zhenpu",
+   "english": "Zhenpu",
+   "why": "A place name written for its sound; the border district reached from the sea."
+  },
+  {
+   "original": "港",
+   "reading": "gang",
+   "english": "channel",
+   "why": "In this text 港 standing alone is a river mouth or navigable waterway, not a harbour. The compound 港口 is listed apart in unit zhenla-1: 'port' where Chinese ports are meant (its passages 2 and 8), 'the mouth of the channel' in its passage 4."
+  },
+  {
+   "original": "禾黍",
+   "reading": "heshu",
+   "english": "standing grain",
+   "why": "A set phrase, literally 'rice plants and millet'."
+  },
+  {
+   "original": "細色 / 麤色",
+   "reading": "xise / cuse",
+   "english": "fine goods / coarse goods",
+   "why": "Literally 'fine sort' and 'coarse sort': the two classes into which Zhou sorts the goods."
+  },
+  {
+   "original": "翠毛 / 翡翠",
+   "reading": "cuimao / feicui",
+   "english": "kingfisher feathers / kingfishers",
+   "why": "翡翠 is the bird here, not jade."
+  },
+  {
+   "original": "黄臘",
+   "reading": "huangla",
+   "english": "beeswax",
+   "why": "'Yellow wax'; 臘 stands for 蠟."
+  },
+  {
+   "original": "降真",
+   "reading": "jiangzhen",
+   "english": "⟨?lakawood⟩",
+   "why": "A scented heartwood. English Wikipedia ('Lakawood', revision 1339501427) gives lakawood for 降真香 but says 降真 and 降真香 may have been two different products; Pelliot gives Myristica iners. Likely, not certain."
+  },
+  {
+   "original": "畫黄",
+   "reading": "huahuang",
+   "english": "gamboge",
+   "why": "A yellow tree resin; identified with gamboge on the Chinese Wikipedia page 藤黄 and suggested by Pelliot."
+  },
+  {
+   "original": "紫梗",
+   "reading": "zigeng",
+   "english": "sticklac",
+   "why": "Lac as gathered on the twig; Pelliot calls it a lac of lower quality."
+  },
+  {
+   "original": "大風子油",
+   "reading": "dafengzi you",
+   "english": "dafengzi oil",
+   "why": "Kept in pinyin. Pelliot, after Smith, identifies it as the oil of Lucrabau seeds (Gynocardia odorata); no page read today gives an English name for 大風子."
+  },
+  {
+   "original": "桑寄生",
+   "reading": "sangjisheng",
+   "english": "mulberry mistletoe",
+   "why": "A plant that lives on mulberry trees."
+  },
+  {
+   "original": "胡椒",
+   "reading": "hujiao",
+   "english": "pepper",
+   "why": "Literal."
+  },
+  {
+   "original": "墟",
+   "reading": "xu",
+   "english": "market",
+   "why": "A periodic open-air market."
+  },
+  {
+   "original": "夘 / 午",
+   "reading": "mao / wu",
+   "english": "the mao hour / the wu hour",
+   "why": "Double-hours of the Chinese day, kept in the original with a gloss. 夘 is a form of 卯."
+  },
+  {
+   "original": "交關",
+   "reading": "jiaoguan",
+   "english": "dealings",
+   "why": "A word for trade, buying and selling."
+  },
+  {
+   "original": "佛",
+   "reading": "fo",
+   "english": "Buddha",
+   "why": "The word the local people are said to use for a Chinese; also the Buddha images of the festivals."
+  },
+  {
+   "original": "頂禮",
+   "reading": "dingli",
+   "english": "bow with the head to the earth",
+   "why": "The Buddhist prostration."
+  },
+  {
+   "original": "藥",
+   "reading": "yao",
+   "english": "poison",
+   "why": "A drug, good or bad; 'poison' because it is called very deadly (passage 4). What it is used on is not said."
+  },
+  {
+   "original": "法",
+   "reading": "fa",
+   "english": "method",
+   "why": "Can be a law, a method or a magical art; 'method' as the widest word (passage 38)."
+  },
+  {
+   "original": "靈",
+   "reading": "ling",
+   "english": "spiritual power",
+   "why": "Of the land itself or of its earth gods; the English fits either reading (passage 41)."
+  },
+  {
+   "original": "風土",
+   "reading": "fengtu",
+   "english": "climate and soil",
+   "why": "Literally 'wind and earth': the natural conditions of a place (passage 44)."
+  },
+  {
+   "original": "鷹",
+   "reading": "ying",
+   "english": "hawks",
+   "why": "The Chinese word for hawks and eagles; Pelliot has vultures (passage 51)."
+  },
+  {
+   "original": "柈",
+   "reading": "pan",
+   "english": "trays",
+   "why": "Read as a form of 盤, a tray or dish; Pelliot leaves it as a measure he could not explain (passage 49)."
+  },
+  {
+   "original": "錢",
+   "reading": "qian",
+   "english": "coin",
+   "why": "The round Chinese copper coin, as a measure of size (passage 54)."
+  },
+  {
+   "original": "寸木",
+   "reading": "cunmu",
+   "english": "a single tree",
+   "why": "Literally 'an inch of wood': a set phrase, so the measure 寸 is not kept here (passage 71)."
+  },
+  {
+   "original": "藤",
+   "reading": "teng",
+   "english": "creepers",
+   "why": "Rattans and climbing plants in general; Pelliot has rattans (passage 70)."
+  },
+  {
+   "original": "野牛",
+   "reading": "yeniu",
+   "english": "wild cattle",
+   "why": "'Wild oxen'; the Chinese does not say which kind. Pelliot has wild buffalo (passage 72)."
+  },
+  {
+   "original": "象牙",
+   "reading": "xiangya",
+   "english": "ivory",
+   "why": "Literally 'elephant tooth'. In passages 78 and 79 Zhou writes 牙 alone, given as 'tusks'."
+  },
+  {
+   "original": "犀角",
+   "reading": "xijiao",
+   "english": "rhinoceros horn",
+   "why": "Literal."
+  },
+  {
+   "original": "居鋪",
+   "reading": "jupu",
+   "english": "fixed shops",
+   "why": "Standing shops, as against mats spread on the ground; Pelliot has 'boutiques permanentes' (passage 90)."
+  },
+  {
+   "original": "貴戚",
+   "reading": "guiqi",
+   "english": "royal kin",
+   "why": "Literally 'noble kin', the ruler's relatives. Units zhenla-1 and zhenla-4 have 'royal kin' for 國戚; the editor uses the same English here."
+  },
+  {
+   "original": "官屬",
+   "reading": "guanshu",
+   "english": "the officials",
+   "why": "The heading word of the section 'Officials' in unit zhenla-1; unit zhenla-4 also has 'officials'."
+  },
+  {
+   "original": "檳榔",
+   "reading": "binglang",
+   "english": "areca nut",
+   "why": "The nut of the areca palm; unit zhenla-1 has 'areca nuts' and unit zhenla-4 'areca palm' for the tree (written 㯽榔 there)."
+  }
+ ],
+ "voices": "Zhou Daguan's own voice throughout: he writes as 'I' (余) and reports what he saw and what he was told.",
+ "source": {
+  "page": "https://zh.wikisource.org/wiki/真臘風土記_(四庫全書本)",
+  "revision": 14234104,
+  "scan": "https://commons.wikimedia.org/wiki/File:文淵閣四庫全書_0594冊.djvu",
+  "scanRevision": 1044435266,
+  "scanPages": "65-69",
+  "printedPages": "594-60 to 594-64",
+  "proofreading": "all scan pages: level 1 未校对 (typed by CollationBot, 23 November 2026)",
+  "checkedAgainstScan": "yes: every column of every page in this unit was read against the 1920-pixel page images; differences are in Vitruvian Manager's note on the source",
+  "fetched": "2026-12-23",
+  "scanPageRevisions": {
+   "65": 13386116,
+   "66": 13386117,
+   "67": 13386118,
+   "68": 13386119,
+   "69": 13386121
+  }
+ }
+}

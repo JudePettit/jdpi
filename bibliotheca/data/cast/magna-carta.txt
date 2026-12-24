@@ -1,0 +1,121 @@
+Magna Carta (1215): the cast — 70 names the lake does not know, seen at least once (Wikidata: 0 requests, 570 answers from the cache)
+  resolved 36 into 36 records: 36 auto (fed to the lake), 0 review (fed once a human flips them); 11 unresolved; 23 skipped by the overrides
+  threshold 0.75; 59 overrides; era 1154–1215, names bound to 1215 (1215 for a name only a note uses)
+
+Auto: fed to the lake: 36
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.91  Q84        place        47–         London (3)                                      London — capital and largest city of England and the United Kingdom
+  0.75  Q4706141   person       1150–1232   Alan Basset (1)                                 Alan Basset — English baron
+  0.76  Q2830624   person       1199–1234   Alan of Galloway (1)                            Alan of Galloway — Lord of Galloway and Constable of Scotland
+  0.59  Q237889    person       1198–1249   Alexander, King of Scots (1)                    Alexander — King of Alba from 1214 to 1249
+  0.40  Q2991084   polity       930–1360    Anjou (1)                                       county of Anjou — Medieval French county (861–1360)
+  0.43  Q7703611   polity       841–1449    Aquitaine (1)                                   Duchy of Aquitaine — medieval duchy in southern France
+  0.51  Q4887328   person       1150–1226   Benedict of Rochester (1)                       Benedict of Sausetun — Bishop of Rochester
+  0.50  Q5377487   person       1200–1300   Engelard of Cigogné (1)                         Engelard de Cigogné — french-born administrator who served King John of England
+  0.51  Q5626031   person       1101–1210   Gerard of Athée (1)                             Gérard d'Athée — Mercenary captain
+  0.50  Q5730777   person       –1228       Henry archbishop of Dublin (1)                  Henry de Loundres — Irish bishop
+  0.41  Q1381324   person       1160–1243   Hubert de Burgh (1)                             Hubert de Burgh, 1st Earl of Kent — Chief Justiciar of England, Regent of England, Earl of Kent (c
+  0.76  Q5933187   person       1101–1234   Hugh de Neville (1)                             Hugh de Neville — sheriff
+  0.37  Q5933271   person       1150–1235   Hugh of Lincoln (1)                             Hugh of Wells — Bishop of Lincoln
+  0.52  Q2153110   person       1150–1242   Jocelyn of Bath (1)                             Jocelin of Wells — Bishop of Bath; Bishop of Bath and Glastonbury
+  0.55  Q467685    person       1173–1240   Llywelyn (1)                                    Llywelyn ab Iorwerth — Prince of Gwynedd from 1199 to 1240
+  0.52  Q7130766   person       1150–1226   Master Pandulf (1)                              Pandulf Masca — Bishop of Norwich; Papal legate
+  0.49  Q98481229  person       1166–1231   Matthew Fitz Herbert (1)                        Matthew FitzHerbert — English nobleman and Sheriff of Sussex
+  0.43  Q842091    polity       911–1259    Normandy (1)                                    Duchy of Normandy — former European sovereign state, then dukedom of France
+  0.50  Q56489416  person       –1235       Peter Fitz Herbert (1)                          Peter FitzHerbert — (died 1235)
+  0.53  Q1648032   person       1200–1238   Peter of Winchester (1)                         Peter des Roches — Bishop of Winchester; Chief Justiciar of England
+  0.35  Q18759374  person       1166–1236   Philip d’Aubigny (1)                            Philip d Aubigny — Aubigny, Philip d' [Philip Daubeney] (d. 1236), knight and royal councillor
+  0.50  Q7184027   person       1101–1201   Philip Mark (1)                                 Philip Marc — English noble
+  0.81  Q954076    place        –1790       Poitou (1)                                      Poitou — historical province of France
+  0.55  Q128076    person       1160–1216   Pope Innocent III (1)                           Innocent III — Head of the Catholic Church from 1198 to 1216
+  0.44  Q1483542   null                     Runnymede (1)                                   Runnymede — water-meadow alongside the River Thames in Surrey, England
+  0.68  Q285323    place                    Staines (1)                                     Staines-upon-Thames — riverside town on the River Thames in the borough of Spelthorne in Surrey, E
+  0.56  Q465329    person       1150–1228   Stephen archbishop of Canterbury (1)            Stephen Langton — English cleric; Archbishop of Canterbury
+  0.59  Q18672382  person       1150–1220   Thomas Basset (1)                               Thomas Basset — Basset, Thomas (d. 1220), soldier and courtier
+  0.53  Q2546913   person       1188–1255   Walter of Worcester (1)                         Walter de Gray — Lord Chancellor; Bishop of Worcester; Archbishop of York
+  0.68  Q2581181   person       1200–1221   William earl of Arundel (1)                     William d'Aubigny, 3rd Earl of Arundel — English Earl of Arundel (died 1221)
+  0.69  Q1121970   person       1200–1226   William earl of Salisbury (1)                   William Longespée, 3rd Earl of Salisbury — English nobleman and soldier
+  0.54  Q1344508   person       1166–1240   William earl Warenne (1)                        William de Warenne, 5th Earl of Surrey — English nobleman and royal official
+  0.58  Q312594    person       1143–1214   William his father (1)                          William the Lion — King of Alba from 1165 to 1214
+  0.57  Q348911    person       1146–1219   William Marshall (1)                            William Marshal, 1st Earl of Pembroke — Anglo-Norman soldier and statesman (1146-1219)
+  0.51  Q8020780   person       1150–1223   William of Coventry (1)                         William de Cornhill — Bishop of Coventry
+  0.37  Q8020902   person       1150–1224   William of London (1)                           William of Sainte-Mère-Église — Bishop of London
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 25, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Alexander, King of Scots": 'Q237889', // Alexander (in the shelf)
+  "Anjou": 'Q2991084', // county of Anjou (in the shelf)
+  "Aquitaine": 'Q7703611', // Duchy of Aquitaine (in the shelf)
+  "Benedict of Rochester": 'Q4887328', // Benedict of Sausetun (in the shelf)
+  "Engelard of Cigogné": 'Q5377487', // Engelard de Cigogné (in the shelf)
+  "Gerard of Athée": 'Q5626031', // Gérard d'Athée (in the shelf)
+  "Henry archbishop of Dublin": 'Q5730777', // Henry de Loundres (in the shelf)
+  "Hugh of Lincoln": 'Q5933271', // Hugh of Wells (in the shelf)
+  "Jocelyn of Bath": 'Q2153110', // Jocelin of Wells (in the shelf)
+  "Llywelyn": 'Q467685', // Llywelyn ab Iorwerth (in the shelf)
+  "Master Pandulf": 'Q7130766', // Pandulf Masca (in the shelf)
+  "Matthew Fitz Herbert": 'Q98481229', // Matthew FitzHerbert (in the shelf)
+  "Normandy": 'Q842091', // Duchy of Normandy (in the shelf)
+  "Peter Fitz Herbert": 'Q56489416', // Peter FitzHerbert (in the shelf)
+  "Peter of Winchester": 'Q1648032', // Peter des Roches (in the shelf)
+  "Philip Mark": 'Q7184027', // Philip Marc (in the shelf)
+  "Stephen archbishop of Canterbury": 'Q465329', // Stephen Langton (in the shelf)
+  "Walter of Worcester": 'Q2546913', // Walter de Gray (in the shelf)
+  "William earl of Arundel": 'Q2581181', // William d'Aubigny, 3rd Earl of Arundel (in the shelf)
+  "William earl of Salisbury": 'Q1121970', // William Longespée, 3rd Earl of Salisbury (in the shelf)
+  "William earl Warenne": 'Q1344508', // William de Warenne, 5th Earl of Surrey (in the shelf)
+  "William his father": 'Q312594', // William the Lion (in the shelf)
+  "William Marshall": 'Q348911', // William Marshal, 1st Earl of Pembroke (in the shelf)
+  "William of Coventry": 'Q8020780', // William de Cornhill (in the shelf)
+  "William of London": 'Q8020902', // William of Sainte-Mère-Église (in the shelf)
+
+Skipped by the overrides: 23
+  "God" (5) → Q302 Jesus Christ: God, not Jesus (23 December 2026)
+  "William" (4) → Q312594 William the Lion: seven Williams, each by the shelf's decisions (23 December 2026)
+  "Canterbury" (3) → Q29303 Canterbury: only in the archbishop's title, which names Stephen Langton (23 December 2026)
+  "Stephen" (3) → Q161775 Saint Stephen: Stephen Langton, by the shelf's decisions, not Saint Stephen (23 December 2026)
+  "Dublin" (2) → Q1761 Dublin: only in the archbishop's title, which names Henry de Loundres (23 December 2026)
+  "English" (2) → Q34640 English Channel: “the English church”: an adjective (23 December 2026)
+  "Henry" (2) → Q108584765 Henry: Henry de Loundres and Henry II, each by the shelf's decisions (23 December 2026)
+  "Alexander" (1) → Q8409 Alexander the Great: Alexander, King of Scots: Alexander II, by the override of the whole name, not Alexander the Great (23 December 2026)
+  "Arundel" (1) → Q716658 Arundel: only in the earl's title (23 December 2026)
+  "Boulogne" (1) → Q172455 Boulogne-Billancourt: “the honor of … Boulogne”: an honour, not the town (23 December 2026)
+  "Crown" (1) → Q204920 Crown of Aragon: “pleas of our Crown”: the King's pleas, not the Crown of Aragon (23 December 2026)
+  "Geoffrey" (1) → Q1357271 Geoffrey: Philip Mark's nephew Geoffrey, whom no item names, not the archbishop of York (23 December 2026)
+  "Glastonbury" (1) → Q210891 Glastonbury: only in the bishop's title, which names Jocelin of Wells (23 December 2026)
+  "Guy" (1) → Q237303 Guyancourt: Guy of Chanceaux, whom no item names (23 December 2026)
+  "Lancaster" (1) → Q205905 Lancaster: “the honor of … Lancaster”: an honour, not the town (23 December 2026)
+  "Nottingham" (1) → Q41262 Nottingham: “the honor of … Nottingham”: an honour, an escheated barony, not the town (23 December 2026)
+  "Pandulf" (1) → Q787220 Pandulf Ironhead: Pandulf Verraccio, by the override of “master Pandulf” and the shelf's decision, not Pandulf Ironhead (23 December 2026)
+  "Pembroke" (1) → Q1762242 Pembroke: only in the earl's title (23 December 2026)
+  "Peter" (1) → Q33923 Saint Peter: Peter des Roches and Peter of Chanceaux, not Saint Peter (23 December 2026)
+  "Pope" (1) → Q33923 Saint Peter: “our lord the Pope”: Innocent III, by the shelf's decision, not Saint Peter (23 December 2026)
+  "Salisbury" (1) → Q160642 Salisbury: only in the earl's title (23 December 2026)
+  "Since" (1) → Q846247 Sinceny: a word that begins a sentence (23 December 2026)
+  "Wallingford" (1) → Q988100 Wallingford: “the honor of Wallingford”: an honour, not the town (23 December 2026)
+
+Unresolved: 11
+  "Neither" (2): no candidate fits: Q3874319 Neither (dated 1975, after 1215)
+        c01-p10: 9. [Neither] we nor our bailiffs shall seize any land or …
+  "Scots" (2): no candidate fits: Q1256956 Scottish Greens (first dated 1978, after 1215); Q7435799 Scotsburn (undated and little known (2 sitelinks): a namesake)
+        c01-p60: 59. We will do toward Alexander, King of [Scots], concerning the return of his sisters and hi…
+  "Welshmen" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p57: 56. If we have disseised or removed [Welshmen] from lands or liberties, or other things, wi…
+  "Easter" (1): no candidate fits: Q77 Uruguay (first dated 1825, after 1215); Q130840 Eastern Cape (first dated 1994, after 1215); Q189266 Eastern Front (first dated 1941, after 1215)
+        c01-p63: …spasses occasioned by the said quarrel, from [Easter] in the sixteenth year of our reign till the …
+  "Englishmen" (1): no candidate fits: Q5378708 Englishmen for My Money (undated and little known (2 sitelinks): a namesake); Q22411917 Englishmen Lake (undated and little known (1 sitelinks): a namesake); Q110020710 Englishmen Promenading (undated and little known (0 sitelinks): a namesake)
+        c01-p50: …all hostages and charters delivered to us by [Englishmen], as sureties of the peace or of faithful ser…
+  "Inquests" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p19: 18. [Inquests] of novel disseisin, of mort d’ancestor, and …
+  "June" (1): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c01-p64: …Windsor and Staines, on the fifteenth day of [June], in the seventeenth year of our reign.
+  "Warenne" (1): no candidate fits: Q3566289 Warenne (undated and little known (1 sitelinks): a namesake); Q2549202 de Warenne family (undated and little known (5 sitelinks): a namesake)
+        c01-p01: …oke, William earl of Salisbury, William earl [Warenne], William earl of Arundel, Alan of Galloway (…
+  "Welsh" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p58: …l justice in accordance with the laws of the [Welsh] and in relation to the foresaid regions.
+  "Welshman" (1): no candidate fits: Q34855700 Welshman Creek (undated and little known (1 sitelinks): a namesake); Q34855712 Welshman Gut (undated and little known (1 sitelinks): a namesake); Q7982050 Welshman Ncube (first dated 1961, after 1215)
+        c01-p58: …er, for all those possessions from which any [Welshman] has, without the lawful judgment of his peer…
+  "Wherefore" (1): no candidate fits: Q20267959 Wherefore Now Ariseth the Illusion of a Third Dimension (first dated 1931, after 1215)
+        c01-p64: 63. [Wherefore] it is our will, and we firmly enjoin, that t…

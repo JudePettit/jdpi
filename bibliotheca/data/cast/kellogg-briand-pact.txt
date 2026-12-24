@@ -1,0 +1,124 @@
+The General Treaty for Renunciation of War (Kellogg–Briand Pact, 1928): the cast — 68 names the lake does not know, seen at least once (Wikidata: 0 requests, 499 answers from the cache)
+  resolved 13 into 12 records: 12 auto (fed to the lake), 0 review (fed once a human flips them); 36 unresolved; 19 skipped by the overrides
+  threshold 0.75; 29 overrides; era 1928–1928, names bound to 1928 (1928 for a name only a note uses)
+
+Auto: fed to the lake: 12
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.58  Q248015    person       1865–1936   Count Uchida (2) + Uchida                       Uchida Kōsai — Japanese statesman, diplomat and interim prime minister (1865-1936)
+  0.64  Q5614408   person       1861–1934   Cushendun (2)                                   Ronald McNeill, 1st Baron Cushendun — British politician (1861-1934)
+  0.56  Q152274    person       1884–1948   Eduard Benes (2)                                Edvard Beneš — Czechoslovak politician (1884-1948)
+  0.86  Q103955    person       1878–1929   Gustav Stresemann (2)                           Gustav Stresemann — German politician, statesman, and Nobel Peace Prize laureate (1878-1929)
+  0.55  Q193009    person       1856–1937   Kellogg (2)                                     Frank B. Kellogg — American politician (1856-1937)
+  0.79  Q90        place        300 BC–     Paris (2)                                       Paris — capital and most populous city in France
+  0.82  Q31810     person       1865–1941   Paul Hymans (2)                                 Paul Hymans — Belgian politician (1865–1941)
+  0.74  Q4719614   person       1872–1956   Alexander John McLachlan (1)                    Alexander John McLachlan — lawyer and politician in South Australia (1872–1956)
+  0.79  Q55846     person       1883–1972   August Zaleski (1)                              August Zaleski — Polish economist, politician, and diplomat (1883-1972)
+  0.51  Q3757040   person       1871–1937   Count Gaetano Manzoni (1)                       Gaetano Manzoni — Italian nobleman, diplomat and politician (1871-1937)
+  0.82  Q31747     polity       1922–1937   Irish Free State (1)                            Irish Free State — state on the island of Ireland between December 1922 and December 1937
+  0.72  Q6140966   person       1869–1941   Sir Christopher James Parr (1)                  James Parr — New Zealand politician (1869–1941)
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 5, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Count Uchida": 'Q248015', // Uchida Kōsai (in the shelf)
+  "Uchida": 'Q248015', // Uchida Kōsai (in the shelf)
+  "Cushendun": 'Q5614408', // Ronald McNeill, 1st Baron Cushendun (in the shelf)
+  "Count Gaetano Manzoni": 'Q3757040', // Gaetano Manzoni (in the shelf)
+  None proposed for 1, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "Kellogg" (Q193009 Frank B. Kellogg): Frank B. Kellogg, Secretary of State of the United States (English Wikipedia, Frank B. Kellogg, Q193009, read 23 December 2026); the shelf tags his whole name, the surname being other men's and places' too (23 December 2026)
+
+Skipped by the overrides: 19
+  "President" (10) → Q34296 Woodrow Wilson: “the President of the German Reich”, of the United States, of the French Republic and so on: an office of several States, not Woodrow Wilson (23 December 2026)
+  "Minister" (6) → Q2602778 Ministry of the Ecological Transition: “Minister for Foreign Affairs” and the like: an office (23 December 2026)
+  "Government" (4) → Q7188 government: “the Government of the United States”, “each Government named in the Preamble”: a word of the treaty, not an entity (23 December 2026)
+  "High Commissioner" (2) → Q2424466 Caucasus Viceroyalty: an office of the Dominions in London, not the Caucasus Viceroyalty (23 December 2026)
+  "His Majesty the King" (2) → Q381928 Tribhuvan I of Nepal: the Kings of the Belgians, of Great Britain and of Italy, not the King of Nepal (23 December 2026)
+  "Majesty the King" (2) → Q381928 Tribhuvan I of Nepal: “His Majesty the King of Great Britain …”, “of Italy”: the Kings of 1928, not the King of Nepal (23 December 2026)
+  "August" (1) → Q84 London: the given name of August Zaleski, and the month of the signing (23 December 2026)
+  "Done" (1) → Q43070 Donetsk: “Done at Paris”: a word (23 December 2026)
+  "English" (1) → Q34640 English Channel: “the French and English languages”: the language (23 December 2026)
+  "French" (1) → Q30971 French Polynesia: “the French and English languages”: the language (23 December 2026)
+  "Hopeful" (1) → Q104774428 Hopeful: a word of the preamble, not the painting (23 December 2026)
+  "Manzoni" (1) → Q16578153 Ignacio Manzoni: the signature “G. Manzoni”: Gaetano Manzoni, by the shelf's decision, not Ignacio Manzoni (23 December 2026)
+  "McLachlan" (1) → Q720067 Robert McLachlan: the signature “A. J. McLachlan”: Alexander McLachlan, by the shelf's decision, not Robert McLachlan (23 December 2026)
+  "Parr" (1) → Q2637835 Albert Eide Parr: the signature “C. J. Parr”: Sir James Parr, by the shelf's decision (23 December 2026)
+  "President of the Executive Council" (1) → Q31747 Irish Free State: Cosgrave's office, not the State (23 December 2026)
+  "Privy Councillor" (1) → Q60866 Hinrich Lichtenstein: Count Uchida's office (23 December 2026)
+  "Right Honourable" (1) → Q1480896 The Right Honourable: a style of address (23 December 2026)
+  "Smit" (1) → Q131626 Smithsonian Institution: the signature “J. S. Smit”: Jacobus Stephanus Smit, High Commissioner for South Africa, for whom no page was found; left plain (23 December 2026)
+  "Zaleski" (1) → Q2668542 Zaleski: “Mr. A. Zaleski”: August Zaleski, by the shelf's decision, not the village in Ohio (23 December 2026)
+
+Unresolved: 36
+  "SEAL" (15): no candidate fits: Q218091 Seal (first dated 1963, after 1928); Q2586715 Seal (undated and little known (13 sitelinks): a namesake); Q72063 Seal River (undated and little known (11 sitelinks): a namesake)
+        c01-p49: [[SEAL]] Gustav Stresemann [SEAL] Frank B. Kellogg […
+  "Treaty" (9): no candidate fits: Q54800594 Treaty's Law (first dated 1997, after 1928)
+        c01-p04: …uld be denied the benefits furnished by this [Treaty];
+  "Foreign Affairs" (7): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p08: Dr. Gustav Stresemann, Minister for [Foreign Affairs];
+  "High Contracting Parties" (3): Wikidata has no item of that name
+        c01-p40: The [High Contracting Parties] solemnly declare in the names of their respe…
+  "Power" (3): no candidate fits: Q3472242 Power (dated 2012, after 1928)
+        c01-p04: … and orderly process, and that any signatory [Power] which shall hereafter seek to promote its na…
+  "Acting Secretary of State" (2): Wikidata has no item of that name
+        c01-p17: …endun, Chancellor of the Duchy of Lancaster, [Acting Secretary of State] for Foreign Affairs;
+  "British Dominions Beyond the Seas" (2): Wikidata has no item of that name
+        c01-p01: …y the King of Great Britain, Ireland and the [British Dominions Beyond the Seas], Emperor of India, His Majesty the King of I…
+  "Chancellor of the Duchy of Lancaster" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p17: The Right Honourable Lord Cushendun, [Chancellor of the Duchy of Lancaster], Acting Secretary of State for Foreign Affai…
+  "Plenipotentiaries" (2): Wikidata has no item of that name
+        c01-p06: …t purpose have appointed as their respective [Plenipotentiaries]:
+  "Preamble" (2): no candidate fits: Q130051739 Preamble (undated and little known (1 sitelinks): a namesake); Q122934402 Preamble (first dated 1987, after 1928)
+        c01-p44: …by the High Contracting Parties named in the [Preamble] in accordance with their respective constitu…
+  "Right Honourable Lord Cushendun" (2): Wikidata has no item of that name
+        c01-p17: The [Right Honourable Lord Cushendun], Chancellor of the Duchy of Lancaster, Actin…
+  "Ambassador Extraordinary" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p31: Count Gaetano Manzoni, his [Ambassador Extraordinary] and Plenipotentiary at Paris.
+  "Article I" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p39: [Article I]
+  "Article II" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p41: [Article II]
+  "Article III" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p43: [Article III]
+  "Convinced" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p04: [Convinced] that all changes in their relations with one…
+  "Deeply" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p02: [Deeply] sensible of their solemn duty to promote the…
+  "Dominion" (1): no candidate fits: Q664 New Zealand (first dated 1986, after 1928); Q1775277 Dominion of India (first dated 1947, after 1928)
+        c01-p18: For the [Dominion] of Canada:
+  "External Affairs" (1): no candidate fits: Q121078875 External Affairs (undated and little known (0 sitelinks): a namesake); Q138795330 External Affairs Spouses' Association (first dated 1971, after 1928)
+        c01-p19: …kenzie King, Prime Minister and Minister for [External Affairs];
+  "Faith Whereof" (1): Wikidata has no item of that name
+        c01-p47: In [Faith Whereof] the respective Plenipotentiaries have signed…
+  "Governments" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p46: …United States telegraphically to notify such [Governments] immediately upon the deposit with it of each…
+  "His Majesty the Emperor" (1): no candidate fits: Q37979 Akihito (first dated 1933, after 1928)
+        c01-p01: …ror of India, His Majesty the King of Italy, [His Majesty the Emperor] of Japan, the President of the Republic of P…
+  "His Majesty the King of the Belgians" (1): Wikidata has no item of that name
+        c01-p01: …e President of the United States of America, [His Majesty the King of the Belgians], the President of the French Republic, His M…
+  "Honorable Frank B" (1): Wikidata has no item of that name
+        c01-p10: The [Honorable Frank B]. Kellogg, Secretary of State;
+  "Honourable Alexander John McLachlan" (1): Wikidata has no item of that name
+        c01-p21: The [Honourable Alexander John McLachlan], Member of the Executive Federal Council;
+  "Honourable Jacobus Stephanus Smit" (1): Wikidata has no item of that name
+        c01-p25: The [Honourable Jacobus Stephanus Smit], High Commissioner for the Union of South Af…
+  "Honourable Sir Christopher James Parr" (1): Wikidata has no item of that name
+        c01-p23: The [Honourable Sir Christopher James Parr], High Commissioner for New Zealand in Great …
+  "Majesty the Emperor" (1): Wikidata has no item of that name
+        c01-p32: His [Majesty the Emperor] of Japan:
+  "Majesty the King of the Belgians" (1): Wikidata has no item of that name
+        c01-p11: His [Majesty the King of the Belgians]:
+  "Member of the Executive Federal Council" (1): Wikidata has no item of that name
+        c01-p21: The Honourable Alexander John McLachlan, [Member of the Executive Federal Council];
+  "Members" (1): no candidate fits: Q6815100 membership organization (undated and little known (4 sitelinks): a namesake)
+        c01-p16: …of the British Empire which are not separate [Members] of the League of Nations:
+  "Minister of State" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p12: …. Paul Hymans, Minister for Foreign Affairs, [Minister of State];
+  "Persuaded" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p03: [Persuaded] that the time has come when a frank renuncia…
+  "Plenipotentiary" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p31: …no Manzoni, his Ambassador Extraordinary and [Plenipotentiary] at Paris.
+  "Prime Minister" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p19: …ight Honourable William Lyon Mackenzie King, [Prime Minister] and Minister for External Affairs;
+  "Secretary of State" (1): no candidate fits: Q19889041 The Secretary of State (first dated 2005, after 1928)
+        c01-p10: The Honorable Frank B. Kellogg, [Secretary of State];

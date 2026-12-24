@@ -1,0 +1,1131 @@
+{
+ "slug": "zhenla-fengtu-ji",
+ "chapter": 3,
+ "lang": "lzh-Hant",
+ "dir": "ltr",
+ "marks": "none",
+ "originals": {
+  "c03-p01": "其地想不出金銀以唐人金銀為第一五色輕縑帛次之",
+  "c03-p02": "其次如真州之錫鑞溫州之漆盤泉州之青甆器及水銀銀硃紙劄硫黄熖硝檀香白芷麝香麻布黄草布雨傘鐵鍋銅盤水硃桐油箆箕木梳針",
+  "c03-p03": "其麤重則如明州之蓆甚欲得者則菽麥也然不可將去耳",
+  "c03-p04": "惟石橊甘蔗荷花蓮藕芋桃蕉芎與中國同荔枝橘子狀雖同而酸",
+  "c03-p05": "其餘皆中國所未曽見樹木亦甚各别",
+  "c03-p06": "草花更多且香而艶水中之花更有多品皆不知其名",
+  "c03-p07": "至若桃李杏梅松栢杉檜梨棗楊栁桂蘭菊蕊之類皆所無也",
+  "c03-p08": "其中正月亦有荷花",
+  "c03-p09": "禽有孔雀翡翠鸚哥乃中國所無",
+  "c03-p10": "餘如鷹鴉鷺鷥雀兒鸕鷀鸛鶴野鴨黄雀等物皆有之",
+  "c03-p11": "所無者喜鵲鴻鴈黄鶯杜宇燕鴿之屬",
+  "c03-p12": "獸有犀象野牛山馬乃中國所無者",
+  "c03-p13": "其餘如虎豹熊羆野猪麋鹿麞麂猿狐之類甚多所少者獅子猩猩駱駞耳",
+  "c03-p14": "鷄鴨牛馬猪羊所不在論也馬甚矮小",
+  "c03-p15": "牛甚多生敢騎死不敢食亦不敢剥其皮聽其腐爛而已以其與人出力故也但以駕車耳",
+  "c03-p16": "在先無鵝近有舟人自中國攜去故得其種",
+  "c03-p17": "䑕有大如猫者又有一等䑕頭腦絶類新生小狗兒",
+  "c03-p18": "蔬菜有蔥芥韭茄𤓰西𤓰冬𤓰王𤓰莧菜",
+  "c03-p19": "所無者蘿蔔生菜苦蕒菠薐之類",
+  "c03-p20": "𤓰茄正月間即有之茄樹有經數年不除者",
+  "c03-p21": "木綿花樹髙可過屋有十餘年不換者",
+  "c03-p22": "不識名之菜甚多水中之菜亦多種",
+  "c03-p23": "魚鱉惟黑鯉魚㝡多其他如鯉鯽草魚㝡多有吐哺魚大者重二斤已上",
+  "c03-p24": "有不識名之魚亦甚多此皆淡水洋中所來者",
+  "c03-p25": "至若海中之魚色色有之",
+  "c03-p26": "鱔魚湖鰻田雞土人不食入夜則縱横道途間",
+  "c03-p27": "黿鼉大如合苧雖六藏之龜亦充食用",
+  "c03-p28": "查南之蝦重一斤已上真蒲龜脚可長八九寸許",
+  "c03-p29": "鰐魚大者如船有四脚絶類龍特無角耳肚甚脆美",
+  "c03-p30": "蛤蜆螺螄之屬淡水洋中可捧而得獨不見蟹想亦有之而人不食耳",
+  "c03-p31": "酒有四等第一唐人呼為蜜糖酒用藥麴以蜜及水中半為之",
+  "c03-p32": "其次者土人呼為朋牙四以樹葉為之朋牙四者乃一等樹葉之名也",
+  "c03-p33": "又其次以米或以剰飯為之名曰包稜角蓋包稜角者米也",
+  "c03-p34": "其下有糖鑑酒以糖為之",
+  "c03-p35": "又入港濱水又有茭漿酒蓋有一等茭葉生於水濱其漿可以釀酒",
+  "c03-p36": "醝物國中無禁自真蒲巴澗濱海等處率皆燒",
+  "c03-p37": "山間更有一等石味勝於鹽可琢以成器",
+  "c03-p38": "土人不能為醋羮中欲酸則著以咸平樹葉樹既莢則用莢既生子則用子",
+  "c03-p39": "亦不識合醬為無麥與豆故也",
+  "c03-p40": "亦不曽造麴蓋以蜜水及樹葉釀酒所用者酒藥耳亦如鄉間白酒藥之狀",
+  "c03-p41": "土人皆不事蠶桑婦人亦不曉針線縫補之事僅能織木綿布而已",
+  "c03-p42": "亦不能紡但以手理成條無機杼以織但以一頭縛腰一頭搭上梭亦止用一竹管",
+  "c03-p43": "近年暹人來居却以蠶桑為業桑種蠶種皆自暹中來",
+  "c03-p44": "亦無麻苧惟有絡麻",
+  "c03-p45": "暹人却以絲自織皁綾衣著暹婦却能縫補土人打布損破皆倩其補之",
+  "c03-p46": "尋常人家房舎之外别無桌凳盂桶之類",
+  "c03-p47": "但作飯則用一瓦釡作羮又用一瓦銚地埋三石為竈以椰子殻為杓",
+  "c03-p48": "盛飯用中國瓦盤或銅盤羮則用樹葉造一小碗雖盛汁亦不漏",
+  "c03-p49": "又以茭葉製一小杓用兠汁入口用畢則棄之雖祭祀神佛亦然",
+  "c03-p50": "又以一錫器或瓦器盛水於傍用以蘸手蓋飯只用手拏其粘於手非此水不能去也",
+  "c03-p51": "飲酒則用鑞注子貧人則用瓦缽子若府第富室則一一用銀至有用金者",
+  "c03-p52": "國之慶賀多用金為器皿制度形狀又别",
+  "c03-p53": "地下所鋪者明州之草席或有鋪虎豹麂鹿等皮及藤簟者",
+  "c03-p54": "近新置矮桌髙尺許睡只竹席卧於板近有用矮床者往往皆唐人制作也",
+  "c03-p55": "食品用布罩國主内中以銷金縑帛為之皆舶商所饋也",
+  "c03-p56": "稻不用礱止用杵舂碓耳"
+ },
+ "notes": {
+  "c03-p01": [
+   "Section heading: 欲得唐貨, 'Chinese goods they want'.",
+   "唐人 Tangren, literally 'people of Tang', is Zhou's word for the Chinese; 唐貨 in the section heading is 'Chinese goods'.",
+   "想 'I think' marks this as Zhou's supposition, not something he reports as seen.",
+   "縑帛 jianbo: 縑 is a fine silk woven with doubled threads and 帛 is silk cloth in general. 五色 'the five colours' means many-coloured. Pelliot 1902, p. 167, has 'soieries bigarrées légères à double fil'; the sense is the same."
+  ],
+  "c03-p02": [
+   "真州 Zhenzhou: under the Song the name of the district of Yizheng (Pelliot's 'Yi-tcheng') in the prefecture of Yangzhou in Jiangsu (Pelliot 1902, p. 168, note 1, citing Playfair). 溫州 Wenzhou: a prefecture of Zhejiang (Pelliot, p. 137, note 4); the Siku 提要 says Zhou himself was a Wenzhou man. 泉州 Quanzhou: in Fujian, famous in the Middle Ages under the name Zaitun (Pelliot, p. 168, note 3).",
+   "錫鑞 xila: 錫 is tin and 鑞 is tin alloyed with lead. I give 'pewter'; the two characters could also be two goods, tin and pewter. Pelliot has 'l'étain' (tin).",
+   "青甆器: 青 qing covers both blue and green, so 'blue-green'. Pelliot has 'porcelaines bleues'.",
+   "白芷 baizhi: zh.wikipedia 白芷 (revision 84790241) gives Angelica dahurica, a plant of the angelica genus. Pelliot, p. 168, note 4, following Smith's Materia Medica, has 'racine d'iris' (Iris florentina). I keep angelica root.",
+   "水硃: the Siku text has 硃 'vermilion', literally 'water vermilion'; what this is I do not know, and vermilion (銀硃) has already been listed. Pelliot's text evidently had 水珠: the Chinese characters of his note are garbled in the machine-read text, but his 'chouei-tchou' and « perles d'eau » (water pearls) point to 珠. He says he does not know which pearls are meant (p. 168, note 5). The other Wikisource text (https://zh.wikisource.org/wiki/真臘風土記, revision 5447188, no edition named) also has 水硃. The Siku reading is kept and marked doubtful.",
+   "箆箕: 箆 is a fine-toothed comb, and the word stands next to 木梳 'wooden combs', so I give 'fine-toothed combs'. Pelliot has 'les cribles' (sieves), taking 箕 as a winnowing basket. I keep combs.",
+   "黄草布: cloth of 黄草 'yellow grass'. Pelliot leaves it as 'toile de houang-ts'ao'. The plant is not identified.",
+   "The other Wikisource text reads 泉處 for 泉州 and adds 草芎 between 檀香 and 白芷; the Siku text has neither."
+  ],
+  "c03-p03": [
+   "明州 Mingzhou was the name of Ningbo under the Tang (Pelliot 1902, p. 141, note 1, citing Playfair).",
+   "其麤重: 麤 is coarse and 重 is heavy. Pelliot has 'Encore plus communes' (more common still); I keep 'coarse and heavy'.",
+   "不可將去: the text says only that these 'cannot' or 'may not' be taken away and gives no reason. Pelliot translates 'mais l'exportation en est prohibée' and notes (p. 168, note 7) that the Chinese always opposed the export of grain. I keep 'cannot', which leaves the reason open as the Chinese does."
+  ],
+  "c03-p04": [
+   "Section heading: 草木, 'Plants and trees'.",
+   "桃 'peach' here contradicts passage 7, where the peach heads the list of plants the country does not have. Pelliot 1902, p. 168, note 9, says the same: there is evidently an error in this sentence, but he has no ground for proposing another reading. The other Wikisource text punctuates 芋桃、蕉芎 as two names, not four. I translate the four characters one by one, as Pelliot does ('le taro, la pêche, la banane et le hiong'), and mark the peach as doubtful.",
+   "芎 xiong: a medicinal plant. Pelliot, p. 168, note 8, citing Giles, says it is used in decoction 'pour purifier le sang'. zh.wikipedia 藁本 (revision 95714207) gives 川芎 as a cultivated form of 藁本 and 西芎 as another name of that plant. I give no English name."
+  ],
+  "c03-p05": [
+   "樹木亦甚各别: Pelliot has 'Les espèces d'arbres sont nombreuses' (the kinds of trees are many). 各别 means 'each different', so I keep 'very different'."
+  ],
+  "c03-p06": [],
+  "c03-p07": [
+   "梅 mei: Pelliot has 'pruniers mume'. It is a different tree from 李, the common plum.",
+   "桂 gui names both the cassia tree and the osmanthus. Pelliot has 'cannelliers' (cinnamon trees); the text does not decide.",
+   "菊蕊: 蕊 is the heart or bud of a flower, taken here with 菊 'chrysanthemum'. The other Wikisource text reads 菊芷. Pelliot has only 'chrysanthèmes'."
+  ],
+  "c03-p08": [
+   "正月 is the first month of the Chinese year. Pelliot has 'Au premier de l'an (chinois)' (on the first day of the Chinese year); the text says the month."
+  ],
+  "c03-p09": [
+   "Section heading: 飛鳥, 'Birds'."
+  ],
+  "c03-p10": [
+   "黄雀 is literally 'yellow sparrow'. Pelliot has 'le serin'."
+  ],
+  "c03-p11": [
+   "杜宇 Du Yu was a legendary ruler of ancient Shu who is said to have turned after death into the 杜鵑 bird (zh.wikipedia 杜宇, revision 95481015). zh.wikipedia 杜鹃科 (revision 94283092) gives that family as Cuculidae, the cuckoos, and says it was also called 子規 and 杜宇 in ancient China. Pelliot 1902, p. 169, note 1, leaves 'tou-yu' untranslated, says he does not know exactly which bird it is, and reports (after Giles, Biographical Dictionary) that the legendary bearer of the name was turned into a nightjar ('engoulevent'). I keep 'cuckoos', the sense the 杜鹃科 page gives."
+  ],
+  "c03-p12": [
+   "Section heading: 走獸, 'Beasts'.",
+   "山馬 shanma, literally 'mountain horse': zh.wikipedia 水鹿 (revision 95967995) gives 山馬 as an old name of the sambar deer (Rusa unicolor). Zhou does not describe the animal, so the literal name is kept. Pelliot has 'cheval de montagne'."
+  ],
+  "c03-p13": [
+   "熊羆: 熊 is the bear and 羆 a larger bear; the other Wikisource text punctuates them as two names (熊、羆). 麋鹿麞麂 are names of deer, three or four depending on whether 麋鹿 is one word (the other Wikisource text punctuates 麋鹿、麞、麂); the last, 麂, is the muntjac. Pelliot gives one word for the bears ('ours') and three for the deer ('cerfs, daims, chevrotins').",
+   "猩猩 xingxing: Pelliot 1902, p. 169, note 3, calls it an animal of Indochina, a kind of large ape to which the Chinese attributed marvellous powers, and says it is not known what animal gave rise to the legends.",
+   "所少者: 少 can mean 'few' or 'lacking'. Pelliot reads 'few' ('il n'y a que peu de lions, de sing-sing et de chameaux'). I read 'lacking', because the sentence is built like 所無者 'what they do not have' in the sections before it, and the other Wikisource text reads 所不見者 'what is not seen'. Pelliot's own note on the camels (p. 169, note 4) says « Il n'y a pas de chameaux au Cambodge » (there are no camels in Cambodia), against his 'few'. The other Wikisource text also adds 狖 after 狐."
+  ],
+  "c03-p14": [
+   "羊 covers both sheep and goats. Pelliot has 'moutons'."
+  ],
+  "c03-p15": [
+   "生敢騎 'alive, they dare to ride them' is the Siku reading, and Pelliot agrees with it ('Les gens montent sur les bœufs vivants'). The other Wikisource text reads 生不敢騎 'alive, they do not dare to ride them', which sits better with 'used only to draw carts'. The Siku reading is translated."
+  ],
+  "c03-p16": [],
+  "c03-p17": [],
+  "c03-p18": [
+   "Section heading: 蔬菜, 'Vegetables'.",
+   "𤓰 standing alone after 茄 is in the Siku text only; the other Wikisource text and Pelliot's list do not have it.",
+   "王𤓰 wanggua: Pelliot 1902, p. 169, note 5, citing Giles, gives Thladiantha dubia (the machine-read text prints 'Tldadanthia'); zh.wikipedia 王瓜 (revision 76365458) gives Trichosanthes cucumeroides, a plant of the gourd family. The name is left in Chinese.",
+   "Pelliot has 'poireau' (leek) for 韭, 'citrouille' (pumpkin) for 冬𤓰, and for 莧菜 'kien-ts'ai' with a note giving Chenopodium rubrum (Smith). I keep chives, winter melon and amaranth greens, the usual senses of the words."
+  ],
+  "c03-p19": [
+   "苦蕒 kumai is a bitter leaf vegetable. Pelliot has 'chicorée'."
+  ],
+  "c03-p20": [
+   "Pelliot has gourds in both sentences: 'Ils ont des courges dès le premier mois de l'année. Les plants de courge durent plusieurs années.' The Siku text has 𤓰茄 'melons and aubergines' and then 茄樹 'aubergine trees', and I follow it. The other Wikisource text reads 正二月間亦有之 'they are also to be had in the first and second months'."
+  ],
+  "c03-p21": [
+   "木綿 mumian, literally 'tree cotton', is the word used for the cloth in passage 41 (木綿布). Pelliot has 'L'arbre à coton'. The text does not say more about the plant."
+  ],
+  "c03-p22": [],
+  "c03-p23": [
+   "Section heading: 魚龍, 'Fish and reptiles'.",
+   "The Siku text has 㝡多 'most plentiful' twice; the second sits badly with 惟 'alone' in the first clause. I keep the Siku 㝡多 the second time and give it as 'very many', with the literal sense beside it in the English; 'also' is not added, because the Siku text has no 亦. The other Wikisource text has 亦多 'also plentiful' the second time, and Pelliot has 'Très abondants aussi'.",
+   "吐哺魚 tubu fish: the name is literally 'the fish that spits out its food'. Pelliot has 'poissons crachants' and prints a note (signed A. C., pp. 169 to 170) suggesting a freshwater dolphin. Zhou says only that the large ones weigh two 斤 or more. The fish is not identified here.",
+   "斤 jin: a Chinese unit of weight; Pelliot has 'livres'. No modern figure is given because no source read today gives one."
+  ],
+  "c03-p24": [
+   "淡水洋, literally 'the freshwater sea': Pelliot 1902, p. 170, translates it 'le Grand-Lac', the great lake of Cambodia. The general preface (unit 1) has the short form 淡洋. Pelliot, p. 139, note 1 (https://www.persee.fr/doc/page/befeo_0336-1519_1902_num_2_1_1117/befeo_0336-1519_1902_num_2_1_T1_0139_0000, read today), translates 淡洋 there as 'la mer d'eau douce', takes it to be the Tonle Sap, the Great Lake, and says that the name is lengthened later in the text to 'Tan-chouei-yang' with the same meaning (the page number he gives is garbled in the machine-read text)."
+  ],
+  "c03-p25": [],
+  "c03-p26": [
+   "Pelliot joins the two eels to the sea fish of passage 25 and makes only the frogs the food that is not eaten ('nombre de poissons de mer de toutes espèces, des anguilles, des congres. Les Cambodgiens ne mangent pas les grenouilles'). The other Wikisource text ends the sea-fish sentence before 鱔魚 (至若海中之魚，色色有之。) and puts a comma between 湖鰻 and 田雞 (鱔魚、湖鰻，田雞土人不食), so it does not join the eels to the sea fish either; its punctuation leaves open whether the eels are among the things not eaten. I take all three as the things not eaten, because 鱔魚 and 湖鰻 'lake eel' are freshwater animals and the sentence about sea fish is complete without them. The text has no punctuation, so this is my reading.",
+   "What is 'all over the roads' at night is not stated; I leave it as 'they'."
+  ],
+  "c03-p27": [
+   "合苧 hezhu: I do not know what this is (苧 is ramie; 合 is 'joined' or 'whole'), and the other Wikisource text has the same two characters. Pelliot 1902, p. 170, note 1, says he understands neither 'ho-tch'ou' nor 'lieou-tsang'.",
+   "六藏之龜: literally 'the tortoise of the six hidings'. I take it as the tortoise that draws in six parts, the head, the tail and the four feet; this is my inference from the words, and Pelliot leaves 'lieou-tsang' untranslated. The other Wikisource text reads 六歲之龜 'a six-year-old tortoise'.",
+   "鼉 tuo: zh.wikipedia 扬子鳄 (revision 95641595, read today) gives 鼍 as the old name of the Chinese alligator (Alligator sinensis), found mainly along the middle and lower Yangtze. That is the sense of the word; which animal Zhou saw in this country is not certain, so the word is marked doubtful. The crocodile (鰐魚) comes separately in passage 29. Pelliot has 'iguanes'."
+  ],
+  "c03-p28": [
+   "查南 Chanan is named in the general preface (unit 1) as one of the country's provinces (屬郡). Aymonier identified it with Kampong Chhnang; Pelliot 1902, p. 138, note 9, finds this plausible but not conclusive and does not rule out Phnom Penh.",
+   "真蒲 Zhenpu is the frontier province that ships from Champa reach first (general preface). Pelliot, p. 138, note 4, says it must have lain near Baria or Cape Saint-Jacques.",
+   "龜脚, literally 'turtle's feet': zh.wikipedia 龟足 (revision 93135068) gives 烏龜腳 'turtle's foot' as a common name of the shellfish Capitulum mitella, a stalked barnacle of rocky sea coasts. Pelliot takes the words literally ('Les pattes de tortues de Tchen-p'ou'). Zhou does not say which he means, so the literal name is kept in quotation marks.",
+   "寸 cun: a tenth of the 尺 chi (passage 54). Pelliot has 'pouces'."
+  ],
+  "c03-p29": [
+   "脆 can mean crisp or tender. Pelliot has 'leur ventre est très croustillant' (crisp)."
+  ],
+  "c03-p30": [
+   "Pelliot has 'bivalves et céphalopodes'. 螺螄 are small snails, so I keep 'river snails'."
+  ],
+  "c03-p31": [
+   "Section heading: 醖釀, 'Brewing'.",
+   "酒 jiu is any fermented drink; 'wine' here does not mean grape wine.",
+   "藥麴: 麴 qu is the cake of ferment that starts the brewing, and 藥 is 'drug' or 'herb'. Pelliot has simply 'un ferment'. Passage 40 says the people have never made 麴; both statements are translated as they stand."
+  ],
+  "c03-p32": [
+   "朋牙四 pengyasi is a local word written in Chinese characters. Pelliot gives 'p'eng-ya-sseu' and no identification on the pages read. Not identified."
+  ],
+  "c03-p33": [
+   "包稜角 baolengjiao: Pelliot 1902, p. 170, note 2, prints a note signed E. A. (very likely Aymonier, whom Pelliot names in other notes; the initials are not expanded on the pages read): in the word 'on croit reconnaître' angkâ, formerly ranko (the 'leng-kio' part), meaning husked rice."
+  ],
+  "c03-p34": [
+   "糖鑑酒: 糖 is sugar; 鑑 (literally 'mirror') is not explained, so the name is left in Chinese. Pelliot has 'le vin de sucre, t'ang-kien-tsieou', made 'avec du sucre de canne'; the text says only 糖 'sugar'."
+  ],
+  "c03-p35": [
+   "茭 jiao: Pelliot 1902, p. 170, note 3, says there is no doubt that it is the same plant as the kajang of the Malays, which serves to cover houses and to make wine; he notes that the boats of this country are covered with its leaves (unit 4). The same leaf makes the spoons of passage 49.",
+   "入港: in the general preface (unit 1) 港 are the channels by which ships enter the country from the sea, and the English there and in unit zhenla-2 is 'channel'. Pelliot has 'quand on pénètre dans le fleuve et qu'on suit la rivière'.",
+   "This wine is named in addition to the four grades of passage 31 (又有 'there is also'); that it stands outside those grades is my reading."
+  ],
+  "c03-p36": [
+   "Section heading: 鹽醋醬麫, 'Salt, vinegar, soy paste and flour'.",
+   "醝 is read as 鹺 'salt'; the section is about salt, and Pelliot has 'la préparation du sel'.",
+   "燒 'to burn, to boil' has no object in the text; 'it', the salt, is supplied. Pelliot: 'on l'évapore par cuisson'.",
+   "巴澗 Bajian is listed among the provinces in unit 4. Aymonier proposed the region of Soc-Trang and Bac-Lieu in Cochinchina; Pelliot 1902, p. 170, note 4, calls this likely but not certain.",
+   "The Siku heading of this section is 鹽醋醬麫, with 麫 'flour', but the section speaks of 麴 'ferment' and never of flour. The other Wikisource text has the heading 鹽醋醬麴, and Pelliot's heading is 'Sel, vinaigre, soy, ferment'."
+  ],
+  "c03-p37": [],
+  "c03-p38": [
+   "咸平 xianping: a tree name written in Chinese characters. Pelliot gives 'l'arbre hien-p'ing' and no identification on the pages read. Not identified.",
+   "莢 is a pod. Pelliot has 'Si l'arbre bourgeonne, on emploie les bourgeons' (buds). I keep 'pods'. The other Wikisource text reads 樹既生莢 'once the tree has grown pods'."
+  ],
+  "c03-p39": [
+   "醬 jiang is a paste fermented from beans and wheat. Pelliot has 'le soy'."
+  ],
+  "c03-p40": [
+   "酒藥 jiuyao, literally 'wine drug', is a preparation that starts the brewing, used here in place of 麴. Pelliot takes it as a drink: 'ils emploient une sorte de liqueur vineuse, analogue à la vinasse blanche de nos villages'. I keep 'wine drug', because the sentence explains what is used instead of the ferment they do not make.",
+   "鄉間 'the countryside': that of China is meant, as Pelliot's 'nos villages' also takes it; this is inference."
+  ],
+  "c03-p41": [
+   "Section heading: 蠶桑, 'Silkworms and mulberry'."
+  ],
+  "c03-p42": [
+   "搭上: the source record says that on the scan the character after 搭 could be 上 or 工, and the typed 上 is kept. With 上 the words mean 'put up over (something)', and the text does not say over what. The other Wikisource text reads 一頭搭窗上 'hang the other end on a window'. Pelliot has 'et continuent le travail à l'autre extrémité' (and carry on the work at the other end), which is nearer to 工 'work'.",
+   "縛 'tie': the Wikisource page typed 縳; the source file corrects it from the scan (see the source record, section 4).",
+   "以手理成條: the other Wikisource text has 揑 'pinch, knead' for 理 'put in order'. Pelliot: 'font-ils leur écheveau à la main'.",
+   "'The fibre' and what 'one end' is an end of (the threads or the cloth) are not stated in the Chinese. Pelliot supplies '(de la toile)'."
+  ],
+  "c03-p43": [
+   "暹 Xian: Pelliot translates 暹人 as 'des Siamois' and 暹 as 'le Siam'. Unit 1 has the fuller name 暹羅.",
+   "Pelliot leaves out 來居 'have come to live there'."
+  ],
+  "c03-p44": [
+   "絡麻 luoma: Pelliot leaves it as 'lo-ma' with the note 'Sorte de chanvre' (a kind of hemp). 'Jute' is the sense I know for the word, but no page read today confirms it (the opening of zh.wikipedia 黄麻, revision 94713597, does not give this name), so it is marked doubtful.",
+   "麻苧: 麻 is hemp and 苧 is ramie. Pelliot has only 'ramie'."
+  ],
+  "c03-p45": [
+   "皁綾: 皁 is black and 綾 is a thin patterned silk. Pelliot has a dark stuff whose name the machine-read text prints as 'lussur foncé', probably 'tussor foncé' (dark tussore). I keep 'black damask'.",
+   "打布: in unit 1 (服飾 and 三教) 打 is the verb for wearing the cloth wrapped round the waist.",
+   "倩 is to ask or engage someone to do a thing for one. Pelliot has 'prennent à gages' (hire); the Chinese does not mention pay."
+  ],
+  "c03-p46": [
+   "Section heading: 器用, 'Utensils'."
+  ],
+  "c03-p47": [
+   "羮 geng (first shown in passage 38) is a soup or stew eaten with the rice. Pelliot has 'la sauce'. The other Wikisource text reads 瓦罀 for 瓦銚."
+  ],
+  "c03-p48": [],
+  "c03-p49": [
+   "茭 jiao: see the note on passage 35."
+  ],
+  "c03-p50": [],
+  "c03-p51": [
+   "注子: a ewer for holding and warming wine, in use from the late Tang and common in Song and Yuan times (zh.wikipedia 注子, revision 90304167). Pelliot has 'des gobelets d'étain' (tin goblets). I keep 'ewer'.",
+   "一一用銀 is 'each and every one in silver'. Pelliot has 'emploient parfois des récipients d'argent' (sometimes).",
+   "府第 fudi: the houses of people of rank. In unit 1 (人物) the source itself has the small note 南棚乃府第也.",
+   "The other Wikisource text is longer here: before the ewer it has a pewter vessel that holds three or four cups and is called 恰. The Siku text does not have this."
+  ],
+  "c03-p52": [
+   "國之慶賀: Pelliot has 'aux anniversaires'. 慶賀 is celebration or congratulation in general. The other Wikisource text reads 國主處 'in the ruler's quarters' in place of these four characters.",
+   "又别 'different again', that is, from the vessels just described. Pelliot has 'de dimensions et de formes variées'."
+  ],
+  "c03-p53": [
+   "明州 Mingzhou: see the note on passage 3."
+  ],
+  "c03-p54": [
+   "尺 chi: a Chinese unit of length of ten 寸. Pelliot has 'un pied'. No modern figure is given because no source read today gives one.",
+   "卧於板 'lie on boards': the other Wikisource text reads 卧於地 'lie on the ground'. Pelliot has 'couchent sur les planches'."
+  ],
+  "c03-p55": [
+   "食品用布罩: the other Wikisource text reads 夜多蚊子亦用布罩 'at night there are many mosquitoes, and they too use cloth covers', which makes the covers mosquito nets. Pelliot agrees with the Siku sense: 'Ils recouvrent leurs ustensiles de table avec une pièce d'étoffe'. The Siku reading is translated.",
+   "銷金 is decoration in gold on cloth. Pelliot has 'des brocarts d'or'.",
+   "舶商 are merchants who come in sea-going ships (舶). Pelliot has 'marchands étrangers' (foreign merchants); the Chinese does not say where they are from."
+  ],
+  "c03-p56": [
+   "礱 is a mill for taking the husk off rice; 碓 is a mortar for pounding. Pelliot has 'meules' and 'mortiers'. The other Wikisource text reads 稻子不用礱磨止用杵臼耳, with the same sense."
+  ]
+ },
+ "extras": {
+  "c03-p01": {
+   "section": "欲得唐貨",
+   "sectionN": 21,
+   "sectionStart": {
+    "original": "欲得唐貨",
+    "english": "Chinese goods they want"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    69
+   ],
+   "printedPages": [
+    "594-64"
+   ]
+  },
+  "c03-p02": {
+   "section": "欲得唐貨",
+   "sectionN": 21,
+   "doubtMarks": 1,
+   "djvuPages": [
+    69
+   ],
+   "printedPages": [
+    "594-64"
+   ]
+  },
+  "c03-p03": {
+   "section": "欲得唐貨",
+   "sectionN": 21,
+   "doubtMarks": 0,
+   "djvuPages": [
+    69
+   ],
+   "printedPages": [
+    "594-64"
+   ]
+  },
+  "c03-p04": {
+   "section": "草木",
+   "sectionN": 22,
+   "sectionStart": {
+    "original": "草木",
+    "english": "Plants and trees"
+   },
+   "doubtMarks": 1,
+   "djvuPages": [
+    69
+   ],
+   "printedPages": [
+    "594-64"
+   ]
+  },
+  "c03-p05": {
+   "section": "草木",
+   "sectionN": 22,
+   "doubtMarks": 0,
+   "djvuPages": [
+    69
+   ],
+   "printedPages": [
+    "594-64"
+   ]
+  },
+  "c03-p06": {
+   "section": "草木",
+   "sectionN": 22,
+   "doubtMarks": 0,
+   "djvuPages": [
+    69
+   ],
+   "printedPages": [
+    "594-64"
+   ]
+  },
+  "c03-p07": {
+   "section": "草木",
+   "sectionN": 22,
+   "doubtMarks": 0,
+   "djvuPages": [
+    69
+   ],
+   "printedPages": [
+    "594-64"
+   ]
+  },
+  "c03-p08": {
+   "section": "草木",
+   "sectionN": 22,
+   "doubtMarks": 0,
+   "djvuPages": [
+    69
+   ],
+   "printedPages": [
+    "594-64"
+   ]
+  },
+  "c03-p09": {
+   "section": "飛鳥",
+   "sectionN": 23,
+   "sectionStart": {
+    "original": "飛鳥",
+    "english": "Birds"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    69
+   ],
+   "printedPages": [
+    "594-64"
+   ]
+  },
+  "c03-p10": {
+   "section": "飛鳥",
+   "sectionN": 23,
+   "doubtMarks": 0,
+   "djvuPages": [
+    69
+   ],
+   "printedPages": [
+    "594-64"
+   ]
+  },
+  "c03-p11": {
+   "section": "飛鳥",
+   "sectionN": 23,
+   "doubtMarks": 0,
+   "djvuPages": [
+    69
+   ],
+   "printedPages": [
+    "594-64"
+   ]
+  },
+  "c03-p12": {
+   "section": "走獸",
+   "sectionN": 24,
+   "sectionStart": {
+    "original": "走獸",
+    "english": "Beasts"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    69
+   ],
+   "printedPages": [
+    "594-64"
+   ]
+  },
+  "c03-p13": {
+   "section": "走獸",
+   "sectionN": 24,
+   "doubtMarks": 0,
+   "djvuPages": [
+    69
+   ],
+   "printedPages": [
+    "594-64"
+   ]
+  },
+  "c03-p14": {
+   "section": "走獸",
+   "sectionN": 24,
+   "doubtMarks": 0,
+   "djvuPages": [
+    69
+   ],
+   "printedPages": [
+    "594-64"
+   ]
+  },
+  "c03-p15": {
+   "section": "走獸",
+   "sectionN": 24,
+   "doubtMarks": 0,
+   "djvuPages": [
+    69,
+    70
+   ],
+   "printedPages": [
+    "594-64",
+    "594-65"
+   ]
+  },
+  "c03-p16": {
+   "section": "走獸",
+   "sectionN": 24,
+   "doubtMarks": 0,
+   "djvuPages": [
+    70
+   ],
+   "printedPages": [
+    "594-65"
+   ]
+  },
+  "c03-p17": {
+   "section": "走獸",
+   "sectionN": 24,
+   "doubtMarks": 0,
+   "djvuPages": [
+    70
+   ],
+   "printedPages": [
+    "594-65"
+   ]
+  },
+  "c03-p18": {
+   "section": "蔬菜",
+   "sectionN": 25,
+   "sectionStart": {
+    "original": "蔬菜",
+    "english": "Vegetables"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    70
+   ],
+   "printedPages": [
+    "594-65"
+   ]
+  },
+  "c03-p19": {
+   "section": "蔬菜",
+   "sectionN": 25,
+   "doubtMarks": 0,
+   "djvuPages": [
+    70
+   ],
+   "printedPages": [
+    "594-65"
+   ]
+  },
+  "c03-p20": {
+   "section": "蔬菜",
+   "sectionN": 25,
+   "doubtMarks": 0,
+   "djvuPages": [
+    70
+   ],
+   "printedPages": [
+    "594-65"
+   ]
+  },
+  "c03-p21": {
+   "section": "蔬菜",
+   "sectionN": 25,
+   "doubtMarks": 0,
+   "djvuPages": [
+    70
+   ],
+   "printedPages": [
+    "594-65"
+   ]
+  },
+  "c03-p22": {
+   "section": "蔬菜",
+   "sectionN": 25,
+   "doubtMarks": 0,
+   "djvuPages": [
+    70
+   ],
+   "printedPages": [
+    "594-65"
+   ]
+  },
+  "c03-p23": {
+   "section": "魚龍",
+   "sectionN": 26,
+   "sectionStart": {
+    "original": "魚龍",
+    "english": "Fish and reptiles"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    70
+   ],
+   "printedPages": [
+    "594-65"
+   ]
+  },
+  "c03-p24": {
+   "section": "魚龍",
+   "sectionN": 26,
+   "doubtMarks": 0,
+   "djvuPages": [
+    70
+   ],
+   "printedPages": [
+    "594-65"
+   ]
+  },
+  "c03-p25": {
+   "section": "魚龍",
+   "sectionN": 26,
+   "doubtMarks": 0,
+   "djvuPages": [
+    70
+   ],
+   "printedPages": [
+    "594-65"
+   ]
+  },
+  "c03-p26": {
+   "section": "魚龍",
+   "sectionN": 26,
+   "doubtMarks": 0,
+   "djvuPages": [
+    70
+   ],
+   "printedPages": [
+    "594-65"
+   ]
+  },
+  "c03-p27": {
+   "section": "魚龍",
+   "sectionN": 26,
+   "doubtMarks": 3,
+   "djvuPages": [
+    70
+   ],
+   "printedPages": [
+    "594-65"
+   ]
+  },
+  "c03-p28": {
+   "section": "魚龍",
+   "sectionN": 26,
+   "doubtMarks": 0,
+   "djvuPages": [
+    70
+   ],
+   "printedPages": [
+    "594-65"
+   ]
+  },
+  "c03-p29": {
+   "section": "魚龍",
+   "sectionN": 26,
+   "doubtMarks": 0,
+   "djvuPages": [
+    70
+   ],
+   "printedPages": [
+    "594-65"
+   ]
+  },
+  "c03-p30": {
+   "section": "魚龍",
+   "sectionN": 26,
+   "doubtMarks": 0,
+   "djvuPages": [
+    70
+   ],
+   "printedPages": [
+    "594-65"
+   ]
+  },
+  "c03-p31": {
+   "section": "醖釀",
+   "sectionN": 27,
+   "sectionStart": {
+    "original": "醖釀",
+    "english": "Brewing"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    70
+   ],
+   "printedPages": [
+    "594-65"
+   ]
+  },
+  "c03-p32": {
+   "section": "醖釀",
+   "sectionN": 27,
+   "doubtMarks": 0,
+   "djvuPages": [
+    70
+   ],
+   "printedPages": [
+    "594-65"
+   ]
+  },
+  "c03-p33": {
+   "section": "醖釀",
+   "sectionN": 27,
+   "doubtMarks": 0,
+   "djvuPages": [
+    70
+   ],
+   "printedPages": [
+    "594-65"
+   ]
+  },
+  "c03-p34": {
+   "section": "醖釀",
+   "sectionN": 27,
+   "doubtMarks": 0,
+   "djvuPages": [
+    70
+   ],
+   "printedPages": [
+    "594-65"
+   ]
+  },
+  "c03-p35": {
+   "section": "醖釀",
+   "sectionN": 27,
+   "doubtMarks": 0,
+   "djvuPages": [
+    70
+   ],
+   "printedPages": [
+    "594-65"
+   ]
+  },
+  "c03-p36": {
+   "section": "鹽醋醬麫",
+   "sectionN": 28,
+   "sectionStart": {
+    "original": "鹽醋醬麫",
+    "english": "Salt, vinegar, soy paste and flour"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    70
+   ],
+   "printedPages": [
+    "594-65"
+   ]
+  },
+  "c03-p37": {
+   "section": "鹽醋醬麫",
+   "sectionN": 28,
+   "doubtMarks": 0,
+   "djvuPages": [
+    70
+   ],
+   "printedPages": [
+    "594-65"
+   ]
+  },
+  "c03-p38": {
+   "section": "鹽醋醬麫",
+   "sectionN": 28,
+   "doubtMarks": 0,
+   "djvuPages": [
+    70
+   ],
+   "printedPages": [
+    "594-65"
+   ]
+  },
+  "c03-p39": {
+   "section": "鹽醋醬麫",
+   "sectionN": 28,
+   "doubtMarks": 0,
+   "djvuPages": [
+    70
+   ],
+   "printedPages": [
+    "594-65"
+   ]
+  },
+  "c03-p40": {
+   "section": "鹽醋醬麫",
+   "sectionN": 28,
+   "doubtMarks": 0,
+   "djvuPages": [
+    70
+   ],
+   "printedPages": [
+    "594-65"
+   ]
+  },
+  "c03-p41": {
+   "section": "蠶桑",
+   "sectionN": 29,
+   "sectionStart": {
+    "original": "蠶桑",
+    "english": "Silkworms and mulberry"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    70,
+    71
+   ],
+   "printedPages": [
+    "594-65",
+    "594-66"
+   ]
+  },
+  "c03-p42": {
+   "section": "蠶桑",
+   "sectionN": 29,
+   "doubtMarks": 1,
+   "djvuPages": [
+    71
+   ],
+   "printedPages": [
+    "594-66"
+   ],
+   "sourceNote": "搭上梭: at the 1920-pixel scan the character after 搭 could be read as 上 or 工; the typed 上 is kept, not decided.",
+   "corrected": "The page typed 一頭縳腰; given here as 一頭縛腰. Checked against the scan (djvu page 71, printed 594-66), where the character has the same form as the 縛 typed in 正朔時序 (縛一大棚, djvu page 66) and in 室女 (縛一髙棚); 縳 (raw silk) makes no sense here and 縛 (to bind) does."
+  },
+  "c03-p43": {
+   "section": "蠶桑",
+   "sectionN": 29,
+   "doubtMarks": 0,
+   "djvuPages": [
+    71
+   ],
+   "printedPages": [
+    "594-66"
+   ]
+  },
+  "c03-p44": {
+   "section": "蠶桑",
+   "sectionN": 29,
+   "doubtMarks": 1,
+   "djvuPages": [
+    71
+   ],
+   "printedPages": [
+    "594-66"
+   ]
+  },
+  "c03-p45": {
+   "section": "蠶桑",
+   "sectionN": 29,
+   "doubtMarks": 0,
+   "djvuPages": [
+    71
+   ],
+   "printedPages": [
+    "594-66"
+   ]
+  },
+  "c03-p46": {
+   "section": "器用",
+   "sectionN": 30,
+   "sectionStart": {
+    "original": "器用",
+    "english": "Utensils"
+   },
+   "doubtMarks": 0,
+   "djvuPages": [
+    71
+   ],
+   "printedPages": [
+    "594-66"
+   ]
+  },
+  "c03-p47": {
+   "section": "器用",
+   "sectionN": 30,
+   "doubtMarks": 0,
+   "djvuPages": [
+    71
+   ],
+   "printedPages": [
+    "594-66"
+   ]
+  },
+  "c03-p48": {
+   "section": "器用",
+   "sectionN": 30,
+   "doubtMarks": 0,
+   "djvuPages": [
+    71
+   ],
+   "printedPages": [
+    "594-66"
+   ]
+  },
+  "c03-p49": {
+   "section": "器用",
+   "sectionN": 30,
+   "doubtMarks": 0,
+   "djvuPages": [
+    71
+   ],
+   "printedPages": [
+    "594-66"
+   ]
+  },
+  "c03-p50": {
+   "section": "器用",
+   "sectionN": 30,
+   "doubtMarks": 0,
+   "djvuPages": [
+    71
+   ],
+   "printedPages": [
+    "594-66"
+   ]
+  },
+  "c03-p51": {
+   "section": "器用",
+   "sectionN": 30,
+   "doubtMarks": 0,
+   "djvuPages": [
+    71
+   ],
+   "printedPages": [
+    "594-66"
+   ]
+  },
+  "c03-p52": {
+   "section": "器用",
+   "sectionN": 30,
+   "doubtMarks": 0,
+   "djvuPages": [
+    71
+   ],
+   "printedPages": [
+    "594-66"
+   ]
+  },
+  "c03-p53": {
+   "section": "器用",
+   "sectionN": 30,
+   "doubtMarks": 0,
+   "djvuPages": [
+    71
+   ],
+   "printedPages": [
+    "594-66"
+   ]
+  },
+  "c03-p54": {
+   "section": "器用",
+   "sectionN": 30,
+   "doubtMarks": 0,
+   "djvuPages": [
+    71
+   ],
+   "printedPages": [
+    "594-66"
+   ]
+  },
+  "c03-p55": {
+   "section": "器用",
+   "sectionN": 30,
+   "doubtMarks": 0,
+   "djvuPages": [
+    71
+   ],
+   "printedPages": [
+    "594-66"
+   ]
+  },
+  "c03-p56": {
+   "section": "器用",
+   "sectionN": 30,
+   "doubtMarks": 0,
+   "djvuPages": [
+    71
+   ],
+   "printedPages": [
+    "594-66"
+   ]
+  }
+ },
+ "glossary": [
+  {
+   "original": "唐人",
+   "reading": "Tangren",
+   "english": "the Chinese",
+   "why": "Literally 'people of Tang'; Zhou's ordinary word for Chinese people abroad. 唐貨 is 'Chinese goods'."
+  },
+  {
+   "original": "中國",
+   "reading": "Zhongguo",
+   "english": "China",
+   "why": "Zhou's word for the country itself, used when he compares plants and animals."
+  },
+  {
+   "original": "土人",
+   "reading": "turen",
+   "english": "the local people",
+   "why": "Literally 'people of the soil': the people of the country, as against the Chinese and the people of Xian."
+  },
+  {
+   "original": "國主",
+   "reading": "guozhu",
+   "english": "the ruler",
+   "why": "Literally 'lord of the country'; 'ruler' keeps to the Chinese, which does not say 'king'."
+  },
+  {
+   "original": "内中",
+   "reading": "neizhong",
+   "english": "the palace",
+   "why": "Literally 'the inside': the ruler's inner quarters."
+  },
+  {
+   "original": "府第",
+   "reading": "fudi",
+   "english": "the great houses",
+   "why": "The residences of people of rank; glossed in unit 1 by the source's own note 南棚乃府第也."
+  },
+  {
+   "original": "淡水洋",
+   "reading": "Danshui yang",
+   "english": "the Freshwater Sea",
+   "why": "Literal; Pelliot translates it 'le Grand-Lac', the great lake of Cambodia. Unit 1 has the short form 淡洋, which Pelliot (p. 139, note 1) renders 'la mer d'eau douce' and says is the same name lengthened here."
+  },
+  {
+   "original": "真蒲",
+   "reading": "Zhenpu",
+   "english": "Zhenpu",
+   "why": "A coastal province, the first reached from Champa; near Baria or Cape Saint-Jacques according to Pelliot (p. 138, note 4)."
+  },
+  {
+   "original": "查南",
+   "reading": "Chanan",
+   "english": "Chanan",
+   "why": "A province on the river; Kampong Chhnang according to Aymonier, which Pelliot calls plausible but not conclusive (p. 138, note 9)."
+  },
+  {
+   "original": "巴澗",
+   "reading": "Bajian",
+   "english": "Bajian",
+   "why": "A coastal province; the region of Soc-Trang and Bac-Lieu according to Aymonier, which Pelliot calls likely but not certain (p. 170, note 4)."
+  },
+  {
+   "original": "暹 / 暹人",
+   "reading": "Xian / Xianren",
+   "english": "Xian / the people of Xian",
+   "why": "The name is kept as Zhou writes it; Pelliot translates 'Siam' and 'Siamois'."
+  },
+  {
+   "original": "酒",
+   "reading": "jiu",
+   "english": "wine",
+   "why": "Any fermented drink; none of the kinds described is grape wine."
+  },
+  {
+   "original": "麴",
+   "reading": "qu",
+   "english": "ferment (grain ferment)",
+   "why": "The cake of mould and yeast grown on grain that starts Chinese brewing; English has no single word for it."
+  },
+  {
+   "original": "酒藥",
+   "reading": "jiuyao",
+   "english": "wine drug",
+   "why": "Literal; a preparation that starts the brewing where no 麴 is made. Pelliot takes it as a kind of drink."
+  },
+  {
+   "original": "醬",
+   "reading": "jiang",
+   "english": "soy paste",
+   "why": "A paste fermented from beans and wheat; the section heading in the source file already has 'soy paste'."
+  },
+  {
+   "original": "羮",
+   "reading": "geng",
+   "english": "soup",
+   "why": "A soup or stew eaten with rice; Pelliot has 'sauce'."
+  },
+  {
+   "original": "茭",
+   "reading": "jiao",
+   "english": "jiao (left in Chinese)",
+   "why": "A waterside plant whose leaves roof boats, make spoons and give a sap for wine; Pelliot identifies it with the kajang of the Malays (p. 170, note 3)."
+  },
+  {
+   "original": "朋牙四",
+   "reading": "pengyasi",
+   "english": "pengyasi (left in Chinese)",
+   "why": "A local word for a tree leaf and the wine made from it; not identified."
+  },
+  {
+   "original": "包稜角",
+   "reading": "baolengjiao",
+   "english": "baolengjiao (left in Chinese)",
+   "why": "A local word that Zhou glosses as 'rice'; a note in Pelliot signed E. A. sees in it a word angkâ, formerly ranko, husked rice."
+  },
+  {
+   "original": "咸平",
+   "reading": "xianping",
+   "english": "xianping (left in Chinese)",
+   "why": "A tree whose leaves, pods and seeds sour the soup; not identified on the pages read."
+  },
+  {
+   "original": "木綿",
+   "reading": "mumian",
+   "english": "cotton",
+   "why": "Literally 'tree cotton'; used both of the tree (passage 21) and of the cloth (passage 41)."
+  },
+  {
+   "original": "縑帛",
+   "reading": "jianbo",
+   "english": "silks",
+   "why": "縑 is fine double-thread silk and 帛 silk cloth in general; together, silk fabrics."
+  },
+  {
+   "original": "鑞",
+   "reading": "la",
+   "english": "pewter",
+   "why": "Tin alloyed with lead; 錫 alone is given as 'tin'."
+  },
+  {
+   "original": "打布",
+   "reading": "da bu",
+   "english": "the cloth that they wear",
+   "why": "打 is the text's verb for wearing the wrapped waist cloth (unit 1)."
+  },
+  {
+   "original": "舶商",
+   "reading": "boshang",
+   "english": "ship merchants",
+   "why": "Merchants who come in sea-going ships; the Chinese does not say they are foreign."
+  },
+  {
+   "original": "正月",
+   "reading": "zhengyue",
+   "english": "the first month",
+   "why": "The first month of the Chinese year."
+  },
+  {
+   "original": "斤",
+   "reading": "jin",
+   "english": "jin (a Chinese weight, often called the catty)",
+   "why": "Unit of weight, kept in the original; not converted."
+  },
+  {
+   "original": "寸",
+   "reading": "cun",
+   "english": "cun (the Chinese inch)",
+   "why": "Unit of length, a tenth of the 尺; kept in the original; not converted."
+  },
+  {
+   "original": "尺",
+   "reading": "chi",
+   "english": "chi (the Chinese foot)",
+   "why": "Unit of length; kept in the original; not converted."
+  }
+ ],
+ "voices": "Zhou Daguan's own voice throughout: he writes as 'I' (余) and reports what he saw and what he was told.",
+ "source": {
+  "page": "https://zh.wikisource.org/wiki/真臘風土記_(四庫全書本)",
+  "revision": 14234104,
+  "scan": "https://commons.wikimedia.org/wiki/File:文淵閣四庫全書_0594冊.djvu",
+  "scanRevision": 1044435266,
+  "scanPages": "69-71",
+  "printedPages": "594-64 to 594-66",
+  "proofreading": "all scan pages: level 1 未校对 (typed by CollationBot, 23 November 2026)",
+  "checkedAgainstScan": "yes: every column of every page in this unit was read against the 1920-pixel page images; differences are in Vitruvian Manager's note on the source",
+  "fetched": "2026-12-23",
+  "scanPageRevisions": {
+   "69": 13386121,
+   "70": 13386122,
+   "71": 13386123
+  }
+ }
+}

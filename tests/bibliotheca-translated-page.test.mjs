@@ -29,6 +29,8 @@ const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const read = p => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
 const SHELF = read('bibliotheca/data/index.json');
 const EDICT = 'diocletian-edict', STARS = 'suwar-al-kawakib-columbia-ms-or-442', XUNZI = 'xunzi-four-chapters', SALT = 'salt-and-iron-1';
+// on the shelf since 23 December 2026 (BI-36)
+const POLITIK = 'weber-politik-als-beruf', WISSENSCHAFT = 'weber-wissenschaft-als-beruf', ZHENLA = 'zhenla-fengtu-ji', PAPER = 'beyond-abyssal-thinking';
 const book = slug => expandBook(read(`bibliotheca/data/books/${slug}.json`));
 const part = (slug, n) => read(`bibliotheca/data/${partPath(slug, n)}`);
 const pad = n => String(n).padStart(2, '0');
@@ -87,7 +89,7 @@ async function done(o) {
 test('marks-ai-label-first: the label stands in the book\'s front before any chapter text, open on a desktop and folded on a phone; the authorship meta comes and goes with the book', PAGE, async () => {
   const browser = await launch({ args: ['--mute-audio'] });
   try {
-    for (const slug of [EDICT, STARS, XUNZI, SALT]) {
+    for (const slug of [EDICT, STARS, XUNZI, SALT, POLITIK, WISSENSCHAFT, ZHENLA, PAPER]) {
       const b = book(slug), L = aiLabel(b);
       for (const viewport of [DESKTOP, PHONE]) {
         const o = await open(browser, neo(`#book=${slug}`), { viewport }), { page } = o;
@@ -324,7 +326,7 @@ test('gaps: chapter 43 is one gap; chapters 20 and 44 open with one', PAGE, asyn
 test('corrections: the shelf, the byline, the badge, the sources\' translation and rights, and the shelf\'s rights clause', PAGE, async () => {
   const browser = await launch({ args: ['--mute-audio'] });
   try {
-    for (const slug of [EDICT, STARS, XUNZI, SALT]) {
+    for (const slug of [EDICT, STARS, XUNZI, SALT, POLITIK, WISSENSCHAFT, ZHENLA, PAPER]) {
       const b = book(slug), o = await open(browser, neo(`#book=${slug}`)), { page } = o;
       await page.waitForFunction(t => document.querySelector('#book-title')?.textContent === t, b.title, { timeout: 30000 });
       await page.waitForSelector('#src-translation', { timeout: 20000 });
@@ -338,9 +340,15 @@ test('corrections: the shelf, the byline, the badge, the sources\' translation a
       const rights = await page.textContent('#src-rights');
       // the Chinese books' rights paragraph is the registry's wording (translated.mjs, basis), which speaks of the Wikisource and
       // Commons statements and of the licence box: no "null" and no "©" there either
-      assert.doesNotMatch(rights, [XUNZI, SALT].includes(slug) ? /null|©/i : /null|©|licen/i, rights);
+      // (and so do the books of 23 December 2026, whose English has a licence too: a book with rights.english may say "licence")
+      assert.doesNotMatch(rights, b.rights.english ? /null|©/i : /null|©|licen/i, rights);
       assert.equal(await page.textContent('#src-translation span'), aiLabel(b).text);
-      assert.ok((await page.textContent('#meta')).includes(META_RIGHTS_AI(SHELF.books.filter(r => r.translatorKind === 'ai').length)));
+      // The shelf's rights clause counts the AI translations of the shelf the page shows (app.js); the Papers shelf has
+      // its own clause, an open licence credited on each paper, which holds for the translated paper too (its English
+      // is under CC BY 4.0). Corrected on 24 December 2026: the line had counted the translations of every shelf.
+      const shelfOf = r => r.shelf || 'books', here = shelfOf(SHELF.books.find(r => r.slug === slug)), metaText = await page.textContent('#meta');
+      if (here === 'papers') assert.ok(metaText.includes('open licence (CC BY)'), metaText);
+      else assert.ok(metaText.includes(META_RIGHTS_AI(SHELF.books.filter(r => shelfOf(r) === here && r.translatorKind === 'ai').length)), metaText);
       if (slug === STARS) assert.ok((await page.textContent('#sources')).includes(b.pictures.credit), 'the pictures\' credit');
       await done(o);
     }

@@ -1,0 +1,29 @@
+{
+ "slug": "kennedy-inaugural-address",
+ "title": "Inaugural Address, 20 January 1961",
+ "author": "John F. Kennedy",
+ "year": 1961,
+ "era": [1787,1961],
+ "bound": {"text":1961,"notes":1961},
+ "generated": "2026-12-24T04:37:52.559Z",
+ "threshold": 0.75,
+ "minMentions": 2,
+ "rules": "Names the lake does not know, seen at least minMentions times (twice unless the head says otherwise), resolved against Wikidata. A record at or over the threshold is auto and fed to the lake (lake/scripts/adapters.mjs, bibliotheca); under it, review, fed only once a human flips it. Overrides, kept by every run: { \"name\": \"<as in the text>\", \"qid\": \"Q…\" } (the name means that item: auto, or the decision given with it), { \"name\", \"decision\": \"auto\" | \"review\" | \"skip\" } (skip: a false positive, never fed), { \"qid\", \"decision\": \"skip\" } (that item under any name), each with a \"note\" saying why; \"local\": true with a name keeps the name out of the lake though its entity is fed (a title, or a name other books give other men), and \"shelf\": false proposes no shelf decision for it, and \"placed\": true brings in an entity whose only name in the book is another's, at the places the shelf gives it. A record's local names (one-word given names the entity lacks on Wikidata, and the overrides' local names) are kept out of the lake; the report proposes shelf decisions that give them back to it in this book.",
+ "counts": {"names":4,"resolved":0,"entities":0,"auto":0,"review":0,"unresolved":1,"skipped":3},
+ "overrides": [
+  {"name":"Americans","decision":"skip","note":"the American people (\"a new generation of Americans\"), not Krylov's opera"},
+  {"name":"America","decision":"skip","note":"the United States (\"what America will do for you\"), given to it by a shelf decision; not the continents"},
+  {"name":"God","decision":"skip","note":"God (\"the hand of God\", \"Almighty God\"), not Jesus Christ"},
+  {"name":"Vice","decision":"skip","note":"\"Vice President Johnson\", \"Vice President Nixon\": a word of the title, not Blasco Ibáñez"}
+ ],
+ "records": [
+ ],
+ "skipped": [
+  {"name":"Americans","aliases":[],"qid":"Q19128351","label":"Americans","mentions":4,"note":"the American people (\"a new generation of Americans\"), not Krylov's opera"},
+  {"name":"God","aliases":[],"qid":"Q302","label":"Jesus Christ","mentions":2,"note":"God (\"the hand of God\", \"Almighty God\"), not Jesus Christ"},
+  {"name":"Vice","aliases":[],"qid":"Q219646","label":"Vicente Blasco Ibáñez","mentions":2,"note":"\"Vice President Johnson\", \"Vice President Nixon\": a word of the title, not Blasco Ibáñez"}
+ ],
+ "unresolved": [
+  {"name":"Finally","mentions":2,"first":{"ch":1,"p":"c01-p12"},"contexts":["c01-p12: [Finally], to those nations who would make themselves …","c01-p28: [Finally], whether you are citizens of America or citi…"],"why":"no candidate is a person, place, polity, battle, war, organisation or work"}
+ ]
+}

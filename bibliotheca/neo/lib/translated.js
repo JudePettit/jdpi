@@ -171,7 +171,7 @@ function passagesHtml(c, part, book, { href }) {
       + `<div class="bk-orig" lang="${esc(c.lang)}"${part?.dir ? ` dir="${esc(part.dir)}"` : ''} data-pid="${esc(p.id)}">${orig ? originalHtml(orig) : ''}</div>`
       + `<details class="bk-notes" id="${esc(notesId)}"${notes.length ? '' : ' hidden'}><summary>${esc(NOTES_HEAD)}</summary><ol>${notesHtml(notes.map(esc))}</ol></details></div>`;
   }).join('');
-  return title + pairs + glossaryHtml(part?.glossary, book);
+  return title + pairs + glossaryHtml(part?.glossary, book, part?.lang);
 }
 
 /** A gap's cause in words, before its text (R9): outside the paragraph, so the narrator's offsets are its text's. */
@@ -179,10 +179,12 @@ const causeHtml = p => (p.kind === 'gap' && GAP_CAUSE[p.cause] ? `<span class="b
 
 /** A chapter's glossary (the Chinese books): its word in the book's apparatus, each item's original, reading, English
     and why. */
-export function glossaryHtml(gloss, book) {
+// (lang: the part's language, so Weber's German terms are marked German; a reading that is the original again, as
+// Weber's are, is not repeated: BI-36)
+export function glossaryHtml(gloss, book, lang = 'lzh-Hant') {
   if (!Array.isArray(gloss) || !gloss.length) return '';
   const word = (book?.apparatus || []).find(a => /^glossar/.test(a)) || 'glossaries';
-  const items = gloss.map(g => `<dt><span lang="lzh-Hant">${esc(g.original ?? '')}</span>${g.reading ? ` <i>${esc(g.reading)}</i>` : ''}</dt><dd>${esc(g.english ?? '')}${g.why ? ` <span class="bk-why">${esc(g.why)}</span>` : ''}</dd>`).join('');
+  const items = gloss.map(g => `<dt><span lang="${esc(lang)}">${esc(g.original ?? '')}</span>${g.reading && g.reading !== g.original ? ` <i>${esc(g.reading)}</i>` : ''}</dt><dd>${esc(g.english ?? '')}${g.why ? ` <span class="bk-why">${esc(g.why)}</span>` : ''}</dd>`).join('');
   return `<details class="bk-gloss"><summary>${esc(word[0].toUpperCase() + word.slice(1))}</summary><dl>${items}</dl></details>`;
 }
 

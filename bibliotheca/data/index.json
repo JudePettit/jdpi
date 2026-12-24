@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T04:11:46.449Z",
+ "generated": "2026-12-24T06:19:12.126Z",
  "books": [
   {
    "slug": "the-prince",
@@ -586,6 +586,78 @@
    "paragraphs": 25,
    "terms": 55,
    "generated": "2026-12-18T02:53:59.532Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "emancipation-proclamation",
+   "title": "The Emancipation Proclamation (1 January 1863)",
+   "shelf": "books",
+   "author": "Abraham Lincoln",
+   "translator": null,
+   "year": 1863,
+   "era": [
+    1862,
+    1863
+   ],
+   "words": 719,
+   "chapters": 1,
+   "paragraphs": 15,
+   "terms": 65,
+   "generated": "2026-12-24T06:18:05.975Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "bill-of-rights-1689",
+   "title": "The Bill of Rights (1689)",
+   "shelf": "books",
+   "author": "The Parliament of England",
+   "translator": null,
+   "year": 1689,
+   "era": [
+    1685,
+    1689
+   ],
+   "words": 2850,
+   "chapters": 1,
+   "paragraphs": 38,
+   "terms": 127,
+   "generated": "2026-12-24T06:18:11.163Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "magna-carta",
+   "title": "Magna Carta (1215)",
+   "shelf": "books",
+   "author": "John, King of England",
+   "translator": "W. S. McKechnie",
+   "year": 1215,
+   "era": [
+    1154,
+    1215
+   ],
+   "words": 4920,
+   "chapters": 1,
+   "paragraphs": 64,
+   "terms": 81,
+   "generated": "2026-12-24T06:18:16.191Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "kellogg-briand-pact",
+   "title": "The General Treaty for Renunciation of War (Kellogg–Briand Pact, 1928)",
+   "shelf": "books",
+   "author": "The High Contracting Parties",
+   "translator": null,
+   "year": 1928,
+   "era": [
+    1928,
+    1928
+   ],
+   "words": 920,
+   "chapters": 1,
+   "paragraphs": 49,
+   "terms": 61,
+   "generated": "2026-12-24T06:18:21.941Z",
    "positionNone": "applies-none"
   },
   {
@@ -1357,6 +1429,96 @@
    "positionNone": "applies-none"
   },
   {
+   "slug": "potsdam-protocol",
+   "title": "Protocol of the Proceedings of the Berlin Conference (The Potsdam Agreement, 1 August 1945)",
+   "shelf": "books",
+   "author": "The Berlin Conference of the Three Heads of Government",
+   "translator": null,
+   "year": 1945,
+   "era": [
+    1945,
+    1946
+   ],
+   "words": 6360,
+   "chapters": 21,
+   "paragraphs": 153,
+   "terms": 318,
+   "generated": "2026-12-24T06:18:28.223Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "yalta-agreements",
+   "title": "The Yalta (Crimea) Conference: the Communiqué, the Protocol of Proceedings and the Agreements (11 February 1945)",
+   "shelf": "books",
+   "author": "The Crimea Conference of the Heads of the Governments",
+   "translator": null,
+   "year": 1945,
+   "era": [
+    1904,
+    1945
+   ],
+   "words": 5920,
+   "chapters": 4,
+   "paragraphs": 211,
+   "terms": 355,
+   "generated": "2026-12-24T06:18:33.581Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "atlantic-charter",
+   "title": "The Atlantic Charter: Joint Statement by President Roosevelt and Prime Minister Churchill (14 August 1941)",
+   "shelf": "books",
+   "author": "The President of the United States and the Prime Minister of the United Kingdom",
+   "translator": null,
+   "year": 1941,
+   "era": [
+    1941,
+    1941
+   ],
+   "words": 611,
+   "chapters": 1,
+   "paragraphs": 19,
+   "terms": 22,
+   "generated": "2026-12-24T06:18:38.337Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "kennedy-inaugural-address",
+   "title": "Inaugural Address, 20 January 1961",
+   "shelf": "books",
+   "author": "John F. Kennedy",
+   "translator": null,
+   "year": 1961,
+   "era": [
+    1787,
+    1961
+   ],
+   "words": 1341,
+   "chapters": 1,
+   "paragraphs": 28,
+   "terms": 11,
+   "generated": "2026-12-24T06:18:44.385Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "reagan-brandenburg-gate",
+   "title": "Remarks on East-West Relations at the Brandenburg Gate in West Berlin, 12 June 1987",
+   "shelf": "books",
+   "author": "Ronald Reagan",
+   "translator": null,
+   "year": 1987,
+   "era": [
+    1945,
+    1987
+   ],
+   "words": 2677,
+   "chapters": 1,
+   "paragraphs": 26,
+   "terms": 98,
+   "generated": "2026-12-24T06:18:49.945Z",
+   "positionNone": "applies-none"
+  },
+  {
    "slug": "in-defence-of-new-wars",
    "title": "In Defence of New Wars",
    "shelf": "papers",
@@ -1607,6 +1769,78 @@
    "paragraphs": 227,
    "terms": 21,
    "generated": "2026-12-05T21:21:16.111Z"
+  },
+  {
+   "slug": "weber-politik-als-beruf",
+   "title": "Politics as a Vocation",
+   "shelf": "books",
+   "author": "Max Weber",
+   "translator": "Claude",
+   "translatorKind": "ai",
+   "year": 1919,
+   "era": [
+    1919,
+    1919
+   ],
+   "words": 24408,
+   "chapters": 8,
+   "paragraphs": 287,
+   "terms": 145,
+   "generated": "2026-12-24T06:18:55.259Z"
+  },
+  {
+   "slug": "weber-wissenschaft-als-beruf",
+   "title": "Science as a Vocation",
+   "shelf": "books",
+   "author": "Max Weber",
+   "translator": "Claude",
+   "translatorKind": "ai",
+   "year": 1919,
+   "era": [
+    1917,
+    1919
+   ],
+   "words": 13295,
+   "chapters": 4,
+   "paragraphs": 171,
+   "terms": 61,
+   "generated": "2026-12-24T06:19:00.787Z"
+  },
+  {
+   "slug": "zhenla-fengtu-ji",
+   "title": "A Record of the Land and Customs of Zhenla",
+   "shelf": "books",
+   "author": "Zhou Daguan",
+   "translator": "Claude",
+   "translatorKind": "ai",
+   "year": null,
+   "era": [
+    1296,
+    1297
+   ],
+   "words": 12105,
+   "chapters": 4,
+   "paragraphs": 330,
+   "terms": 35,
+   "generated": "2026-12-24T06:19:06.336Z"
+  },
+  {
+   "slug": "beyond-abyssal-thinking",
+   "title": "Beyond Abyssal Thinking: From Global Lines to an Ecology of Knowledges",
+   "shelf": "papers",
+   "author": "Boaventura de Sousa Santos",
+   "translator": "Claude",
+   "translatorKind": "ai",
+   "year": 2007,
+   "era": [
+    1494,
+    2007
+   ],
+   "words": 11714,
+   "chapters": 14,
+   "paragraphs": 434,
+   "terms": 167,
+   "generated": "2026-12-24T06:19:11.047Z"
   }
  ]
 }

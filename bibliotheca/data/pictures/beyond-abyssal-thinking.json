@@ -1,0 +1,39 @@
+{
+ "slug": "beyond-abyssal-thinking",
+ "built": "2026-12-23",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "sousa-santos-unb-2016",
+   "place": "front",
+   "file": "File:Boaventura de Sousa Santos 3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Boaventura_de_Sousa_Santos_3.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Boaventura_de_Sousa_Santos_3.jpg/500px-Boaventura_de_Sousa_Santos_3.jpg",
+   "width": 500,
+   "height": 333,
+   "title": "Boaventura de Sousa Santos na UnB",
+   "author": "Mídia Ninja",
+   "date": "2016-10-28 16:46:14",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "basis": "cc",
+   "bytes": 32678,
+   "read": "2026-12-23",
+   "alt": "Boaventura de Sousa Santos, the paper's author, at a table behind a card reading 'Prof. Boaventura de Sousa Santos, Universidade de Coimbra', at the University of Brasília on 28 October 2016, photographed by Mídia Ninja",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     45,
+     45,
+     1.04
+    ],
+    "to": [
+     42,
+     38,
+     1.14
+    ],
+    "seconds": 22
+   }
+  }
+ ]
+}

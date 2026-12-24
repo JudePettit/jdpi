@@ -1,0 +1,151 @@
+{
+ "slug": "beyond-abyssal-thinking",
+ "chapter": 0,
+ "lang": "pt",
+ "dir": "ltr",
+ "marks": "none",
+ "originals": {
+  "c00-p01": "Para além do Pensamento Abissal: Das linhas globais a uma ecologia de saberes[^*]",
+  "c00-p02": "Na primeira parte do ensaio, argumenta‑se que as linhas cartográficas “abissais” que demarcavam o Velho e o Novo Mundo na era colonial subsistem estruturalmente no pensamento moderno ocidental e permanecem constitutivas das relações políticas e culturais excludentes mantidas no sistema mundial contemporâneo. A injustiça social global estaria, portanto, estritamente associada à injustiça cognitiva global, de modo que a luta por uma justiça social global requer a construção de um pensamento “pós-abissal”, cujos princípios são apresentados na segunda parte do ensaio como premissas programáticas de uma “ecologia de saberes”.",
+  "c00-p03": "conhecimento científico, ciência moderna, senso comum, conhecimentos alternativos, ecologia dos saberes",
+  "c00-n04": "Este trabalho foi apresentado em diferentes versões no Fernand Braudel Center, Universidade de New York em Binghamton, na Universidade de Glasgow, na Universidade de Victoria, na Universidade de Wisconsin-Madison e na Universidade de Coimbra. Gostaria de agradecer a Gavin Anderson, Alison Phipps, Emilios Christodoulidis, David Schneiderman, Claire Cutler, Upendra Baxi, James Tully, Len Kaplan, Marc Galanter, Neil Komesar, Joseph Thome, Javier Couso, Jeremy Webber, Rebecca Johnson, e John Harrington, António Sousa Ribeiro, Margarida Calafate Ribeiro, Joaquin Herrera Flores, Conceição Gomes e João Pedroso pelos seus comentários. Maria Paula Meneses, além de comentar o texto, auxiliou-me no trabalho de pesquisa pelo que lhe estou muito grato.",
+  "c00-n05": "Este trabalho não teria sido possível sem a inspiração das longas conversas com Maria Irene Ramalho sobre as relações entre as ciências sociais e as ciências humanas. Foi ela também a responsável pela preparação da versão inglesa."
+ },
+ "notes": {
+  "c00-p01": [
+   "The Portuguese in brackets is VM’s, added because these are the author’s own terms and this is their first use. Without it the title reads: Beyond Abyssal Thinking: From Global Lines to an Ecology of Knowledges.",
+   "“Abissal” comes from “abismo” (abyss). English “abyssal” is the same word and is kept; “abysmal” would be wrong, since it now means “very bad”.",
+   "“Saberes” is a plural (“knowledges”). English seldom uses “knowledge” in the plural, but the plural is the point of the term, so it is kept.",
+   "The call [^*] is the title note, given in passages 4 and 5."
+  ],
+  "c00-p02": [
+   "The Portuguese has two sentences. The second is cut in two here, before “cujos princípios” (“whose principles”); nothing is left out.",
+   "“Would therefore be” keeps the conditional “estaria”: the abstract reports this as what follows from the essay’s argument and does not state it outright.",
+   "“Estritamente associada” is literally “strictly associated”; the English gives the sense as “closely linked”, which is the plainer English for it.",
+   "“Pensamento” is given as “thinking” everywhere, so that “pensamento moderno ocidental” and “pensamento abissal” keep the same word in English as they do in Portuguese."
+  ],
+  "c00-p03": [
+   "These are the keywords (“Palavras-chave”) of the journal’s web page. The source record says they come from the page’s index entries and are not in the print PDF.",
+   "The keyword has “ecologia dos saberes”; the title and the abstract have “ecologia de saberes”. The source record counts 44 uses of “ecologia de saberes” and 4 of “ecologia dos saberes”, as it gives them. In the source unit files “ecologia dos saberes” appears three times in the text (once in unit 10, twice in unit 11) and once here in the keywords. Both are given as “ecology of knowledges”.",
+   "Portuguese has two words, “conhecimento” and “saber”, where English has only “knowledge”. Here “conhecimento científico” is “scientific knowledge”, and the plurals “conhecimentos” and “saberes” are both “knowledges”."
+  ],
+  "c00-n04": [
+   "This is the first part of the title note (note *).",
+   "“University of New York at Binghamton” follows the source’s wording, “Universidade de New York em Binghamton”. The Fernand Braudel Center was a research centre at Binghamton University, which belongs to the State University of New York. It closed on 30 June 2020 (English Wikipedia, article Binghamton University, https://en.wikipedia.org/wiki/Binghamton_University, revision 1391868511, read 23 December 2026). The source record names it as the body behind the journal Review, where an English version of this paper was printed in 2007.",
+   "University of Victoria: the source gives no country.",
+   "The names are given exactly as the source prints them, including “Joaquin” without an accent and the “and” in the middle of the list (“Rebecca Johnson, e John Harrington”).",
+   "The source gives names only, with no posts or places, so the people thanked are not identified here. A James Tully is the author of a 2007 chapter in the paper’s list of references (“The Imperialism of Modern Constitutional Democracy”); the paper does not say it is the same person. Maria Paula Meneses is joint author with Santos and João Arriscado Nunes of a 2004 introduction in the same list."
+  ],
+  "c00-n05": [
+   "This is the second part of the title note (note *).",
+   "Maria Irene Ramalho: the note itself says who she is here, the person the author talked the subject through with and the one who prepared the English version. The source gives no post for her.",
+   "“Ciências humanas” is literally “human sciences”. Set beside “ciências sociais” it means what English calls the humanities.",
+   "“The English version” is the author’s own English text of this paper. The source record lists the versions found (the journal Review, 2007; Eurozine, 2007; a book chapter, seen only as a search result). They are in copyright, and VM’s English was not made from them."
+  ]
+ },
+ "extras": {
+  "c00-p01": {
+   "kind": "title",
+   "printPage": "3",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c00-p02": {
+   "kind": "abstract",
+   "printPage": "3",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c00-p03": {
+   "kind": "keywords",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c00-n04": {
+   "kind": "note",
+   "note": "*",
+   "notePart": "1 of 2",
+   "printPage": "3",
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "calledIn": "c00-p01"
+  },
+  "c00-n05": {
+   "kind": "note",
+   "note": "*",
+   "notePart": "2 of 2",
+   "printPage": "3",
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "calledIn": "c00-p01"
+  }
+ },
+ "glossary": [
+  {
+   "original": "pensamento abissal",
+   "reading": "pensamento abissal",
+   "english": "abyssal thinking",
+   "why": "The author’s name for a way of thinking that works by drawing lines with an abyss between the two sides. “Abissal” is from “abismo” (abyss); English “abyssal” is the same word. “Abysmal” is avoided because it now means “very bad”. “Thinking” is chosen over “thought” because it also fits “pensamento pós-abissal”, which names something still to be built."
+  },
+  {
+   "original": "linhas abissais (here: linhas cartográficas “abissais”)",
+   "reading": "linhas abissais",
+   "english": "abyssal lines (here: “abyssal” cartographic lines)",
+   "why": "The lines that divide the two sides in abyssal thinking. The abstract puts “abissais” in quotation marks and the English does the same."
+  },
+  {
+   "original": "linhas globais",
+   "reading": "linhas globais",
+   "english": "global lines",
+   "why": "Word for word. In the title only; the body of the paper says what lines are meant."
+  },
+  {
+   "original": "pensamento pós-abissal",
+   "reading": "pensamento pós-abissal",
+   "english": "post-abyssal thinking",
+   "why": "Formed by the author from “pensamento abissal”; the English is formed the same way."
+  },
+  {
+   "original": "ecologia de saberes (also: ecologia dos saberes)",
+   "reading": "ecologia de saberes",
+   "english": "ecology of knowledges",
+   "why": "The author’s coined term. The plural “saberes” is the point (many kinds of knowledge side by side), so the unusual English plural “knowledges” is kept. The two Portuguese forms, with “de” and with “dos”, are not told apart in English."
+  },
+  {
+   "original": "saberes; conhecimentos",
+   "reading": "saberes; conhecimentos",
+   "english": "knowledges",
+   "why": "Portuguese has two words (“saber”, “conhecimento”) and English one. Both plurals become “knowledges”; the Portuguese is shown where it matters which word stands behind it."
+  },
+  {
+   "original": "injustiça cognitiva global",
+   "reading": "injustiça cognitiva global",
+   "english": "global cognitive injustice",
+   "why": "Word for word; set by the author beside “injustiça social global” (global social injustice)."
+  },
+  {
+   "original": "pensamento moderno ocidental",
+   "reading": "pensamento moderno ocidental",
+   "english": "modern Western thinking",
+   "why": "“Modern Western thought” would be the more usual English, but “thinking” keeps one English word for “pensamento” across this phrase and “pensamento abissal”."
+  },
+  {
+   "original": "sistema mundial",
+   "reading": "sistema mundial",
+   "english": "world system",
+   "why": "Word for word, without a hyphen."
+  },
+  {
+   "original": "senso comum",
+   "reading": "senso comum",
+   "english": "common sense",
+   "why": "The ordinary knowledge of everyday life, set in the keywords beside scientific knowledge."
+  },
+  {
+   "original": "ciências humanas",
+   "reading": "ciências humanas",
+   "english": "the humanities",
+   "why": "Literally “human sciences”; paired with “ciências sociais” (social sciences) it is what English calls the humanities."
+  }
+ ]
+}

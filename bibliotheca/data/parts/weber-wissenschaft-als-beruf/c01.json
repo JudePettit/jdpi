@@ -1,0 +1,766 @@
+{
+ "slug": "weber-wissenschaft-als-beruf",
+ "chapter": 1,
+ "lang": "de",
+ "dir": "ltr",
+ "marks": "none",
+ "originals": {
+  "c01-p01": "Ich soll nach Ihrem Wunsch über „Wissenschaft als Beruf“ sprechen. Nun ist es eine gewisse Pedanterie von uns Nationalökonomen, an der ich festhalten möchte: daß wir stets von den äußeren Verhältnissen ausgehen, hier also von der Frage: Wie gestaltet sich Wissenschaft als Beruf im materiellen Sinne des Wortes? Das bedeutet aber praktisch heute im wesentlichen: Wie gestaltet sich die Lage eines absolvierten Studenten, der entschlossen ist, der Wissenschaft innerhalb des akademischen Lebens sich berufsmäßig hinzugeben?",
+  "c01-p02": "Um zu verstehen, worin da die Besonderheit unserer deutschen Verhältnisse besteht, ist es zweckmäßig, vergleichend zu verfahren und sich zu vergegenwärtigen, wie es im Auslande dort aussieht, wo in dieser Hinsicht der schärfste Gegensatz gegen uns besteht: in den Vereinigten Staaten.",
+  "c01-p03": "Bei uns – das weiß jeder – beginnt normalerweise die Laufbahn eines jungen Mannes, der sich der Wissenschaft als Beruf hingibt, als „Privatdozent“. Er habilitiert sich nach Rücksprache und mit Zustimmung des betreffenden Fachvertreters, auf Grund eines Buches und eines meist mehr formellen Examens vor der Fakultät, an einer Universität und hält nun, unbesoldet, entgolten nur durch das Kolleggeld der Studenten, Vorlesungen, deren Gegenstand er innerhalb seiner venia legendi selbst bestimmt. In Amerika beginnt die Laufbahn normalerweise ganz anders, nämlich durch Anstellung als „assistant“.",
+  "c01-p04": "In ähnlicher Art etwa, wie das bei uns an den großen Instituten der naturwissenschaftlichen und medizinischen Fakultäten vor sich zu gehen pflegt, wo die förmliche Habilitation als Privatdozent nur von einem Bruchteil der Assistenten und oft erst spät erstrebt wird. Der Gegensatz bedeutet praktisch: daß bei uns die Laufbahn eines Mannes der Wissenschaft im ganzen auf plutokratischen Voraussetzungen aufgebaut ist. Denn es ist außerordentlich gewagt für einen jungen Gelehrten, der keinerlei Vermögen hat, überhaupt den Bedingungen der akademischen Laufbahn sich auszusetzen.",
+  "c01-p05": "Er muß es mindestens eine Anzahl Jahre aushalten können, ohne irgendwie zu wissen, ob er nachher die Chancen hat, einzurücken in eine Stellung, die für den Unterhalt ausreicht. In den Vereinigten Staaten dagegen besteht das bureaukratische System. Da wird der junge Mann von Anfang an besoldet. Bescheiden freilich.",
+  "c01-p06": "Der Gehalt entspricht meist kaum der Höhe der Entlohnung eines nicht völlig ungelernten Arbeiters. Immerhin: er beginnt mit einer scheinbar sicheren Stellung, denn er ist fest besoldet. Allein die Regel ist, daß ihm, wie unseren Assistenten, gekündigt werden kann, und das hat er vielfach rücksichtslos zu gewärtigen, wenn er den Erwartungen nicht entspricht. Diese Erwartungen aber gehen dahin, daß er „volle Häuser“ macht.",
+  "c01-p07": "Das kann einem deutschen Privatdozenten nicht passieren. Hat man ihn einmal, so wird man ihn nicht mehr los. Zwar „Ansprüche“ hat er nicht. Aber er hat doch die begreifliche Vorstellung: daß er, wenn er jahrelang tätig war, eine Art moralisches Recht habe, daß man auf ihn Rücksicht nimmt.",
+  "c01-p08": "Auch – das ist oft wichtig – bei der Frage der eventuellen Habilitierung anderer Privatdozenten. Die Frage: ob man grundsätzlich jeden, als tüchtig legitimierten, Gelehrten habilitieren oder ob man auf den „Lehrbedarf“ Rücksicht nehmen, also den einmal vorhandenen Dozenten ein Monopol des Lehrens geben solle, ist ein peinliches Dilemma, welches mit dem bald zu erwähnenden Doppelgesicht des akademischen Berufes zusammenhängt. Meist entscheidet man sich für das zweite.",
+  "c01-p09": "Das bedeutet aber eine Steigerung der Gefahr, daß der betreffende Fachordinarius, bei subjektiv größter Gewissenhaftigkeit, doch seine eigenen Schüler bevorzugt. Persönlich habe ich – um das zu sagen – den Grundsatz befolgt: daß ein bei mir promovierter Gelehrter sich bei einem *andern* als mir und anderswo legitimieren und habilitieren müsse. Aber das Resultat war: daß einer meiner tüchtigsten Schüler anderwärts abgewiesen wurde, weil niemand ihm *glaubte*, daß dies der Grund sei.",
+  "c01-p10": "Ein weiterer Unterschied gegenüber Amerika ist der: Bei uns hat im allgemeinen der Privatdozent *weniger* mit Vorlesungen zu tun, als er wünscht. Er kann zwar dem Rechte nach jede Vorlesung seines Faches lesen. Das gilt aber als ungehörige Rücksichtslosigkeit gegenüber den älteren vorhandenen Dozenten, und in der Regel hält die „großen“ Vorlesungen der Fachvertreter, und der Dozent begnügt sich mit Nebenvorlesungen. Der Vorteil ist: er hat, wennschon etwas unfreiwillig, seine jungen Jahre für die wissenschaftliche Arbeit frei.",
+  "c01-p11": "In Amerika ist das prinzipiell anders geordnet. Gerade in seinen jungen Jahren ist der Dozent absolut überlastet, weil er eben *bezahlt* ist. In einer germanistischen Abteilung z. B. wird der ordentliche Professor etwa ein dreistündiges Kolleg über Goethe lesen und damit: genug –, während der jüngere assistant froh ist, wenn er, bei zwölf Stunden die Woche, neben dem Einbläuen der deutschen Sprache etwa bis zu Dichtern vom Range Uhlands hinauf etwas zugewiesen bekommt.",
+  "c01-p12": "Denn den Lehrplan schreiben die amtlichen Fachinstanzen vor, und darin ist der assistant ebenso wie bei uns der Institutsassistent abhängig.",
+  "c01-p13": "Nun können wir bei uns mit Deutlichkeit beobachten: daß die neueste Entwicklung des Universitätswesens auf breiten Gebieten der Wissenschaft in der Richtung des amerikanischen verläuft. Die großen Institute medizinischer oder naturwissenschaftlicher Art sind „staatskapitalistische“ Unternehmungen. Sie können nicht verwaltet werden ohne Betriebsmittel größten Umfangs. Und es tritt da der gleiche Umstand ein wie überall, wo der kapitalistische Betrieb einsetzt: die „Trennung des Arbeiters von den Produktionsmitteln“.",
+  "c01-p14": "Der Arbeiter, der Assistent also, ist angewiesen auf die Arbeitsmittel, die vom Staat zur Verfügung gestellt werden; er ist infolgedessen vom Institutsdirektor ebenso abhängig wie ein Angestellter in einer Fabrik: – denn der Institutsdirektor stellt sich ganz gutgläubig vor, daß dies Institut „*sein*“ Institut sei, und schaltet darin, – und er steht häufig ähnlich prekär wie jede „proletaroide“ Existenz und wie der assistant der amerikanischen Universität.",
+  "c01-p15": "Unser deutsches Universitätsleben amerikanisiert sich, wie unser Leben überhaupt, in sehr wichtigen Punkten, und diese Entwicklung, das bin ich überzeugt, wird weiter übergreifen auch auf die Fächer, wo, wie es heute noch in meinem Fache in starkem Maße der Fall ist, der Handwerker das Arbeitsmittel (im wesentlichen: die Bibliothek) selbst besitzt, ganz entsprechend, wie es der alte Handwerker in der Vergangenheit innerhalb des Gewerbes auch tat. Die Entwicklung ist in vollem Gange.",
+  "c01-p16": "Die technischen Vorzüge sind ganz unzweifelhaft, wie bei allen kapitalistischen und zugleich bureaukratisierten Betrieben. Aber der „Geist“, der in ihnen herrscht, ist ein anderer als die althistorische Atmosphäre der deutschen Universitäten. Es besteht eine außerordentlich starke Kluft, äußerlich und innerlich, zwischen dem Chef eines solchen großen kapitalistischen Universitätsunternehmens und dem gewöhnlichen Ordinarius alten Stils. Auch in der inneren Haltung.",
+  "c01-p17": "Ich möchte das hier nicht weiter ausführen. Innerlich ebenso wie äußerlich ist die alte Universitäts*verfassung* fiktiv geworden. Geblieben aber und wesentlich gesteigert ist ein der Universitäts*laufbahn* eigenes Moment: Ob es einem solchen Privatdozenten, vollends einem Assistenten, jemals gelingt, in die Stelle eines vollen Ordinarius und gar eines Institutsvorstandes einzurücken, ist eine Angelegenheit, die einfach *Hazard* ist. Gewiß: nicht nur der Zufall herrscht, aber er herrscht doch in ungewöhnlich hohem Grade.",
+  "c01-p18": "Ich kenne kaum eine Laufbahn auf Erden, wo er eine solche Rolle spielt. Ich darf das um so mehr sagen, als ich persönlich es einigen absoluten Zufälligkeiten zu verdanken habe, daß ich seinerzeit in sehr jungen Jahren in eine ordentliche Professur eines Faches berufen wurde, in welchem damals Altersgenossen unzweifelhaft mehr als ich geleistet hatten.",
+  "c01-p19": "Und ich bilde mir allerdings ein, auf Grund dieser Erfahrung ein geschärftes Auge für das unverdiente Schicksal der vielen zu haben, bei denen der Zufall gerade umgekehrt gespielt hat und noch spielt, und die trotz aller Tüchtigkeit innerhalb dieses Ausleseapparates nicht an die Stelle gelangen, die ihnen gebühren würde.",
+  "c01-p20": "Daß nun der Hazard und nicht die Tüchtigkeit als solche eine so große Rolle spielt, liegt nicht allein und nicht einmal vorzugsweise an den Menschlichkeiten, die natürlich bei dieser Auslese ganz ebenso vorkommen wie bei jeder anderen. Es wäre unrecht, für den Umstand, daß zweifellos so viele Mittelmäßigkeiten an den Universitäten eine hervorragende Rolle spielen, persönliche Minderwertigkeiten von Fakultäten oder Ministerien verantwortlich zu machen.",
+  "c01-p21": "Sondern das liegt an den Gesetzen menschlichen Zusammenwirkens, zumal eines Zusammenwirkens mehrerer Körperschaften, hier: der vorschlagenden Fakultäten mit den Ministerien, an sich. Ein Gegenstück: wir können durch viele Jahrhunderte die Vorgänge bei den Papstwahlen verfolgen: das wichtigste kontrollierbare Beispiel gleichartiger Personenauslese. Nur selten hat der Kardinal, von dem man sagt: er ist „Favorit“, die Chance, durchzukommen. Sondern in der Regel der Kandidat Nummer zwei oder drei.",
+  "c01-p22": "Das gleiche beim Präsidenten der Vereinigten Staaten: nur ausnahmsweise der allererste, aber: prononcierteste, Mann, sondern meist Nummer zwei, oft Nummer drei, kommt in die „Nomination“ der Parteikonventionen hinein und nachher in den Wahlgang: die Amerikaner haben für diese Kategorien schon technisch soziologische Ausdrücke gebildet, und es wäre ganz interessant, an diesen Beispielen die Gesetze einer Auslese durch Kollektivwillensbildung zu untersuchen. Das tun wir heute hier nicht.",
+  "c01-p23": "Aber sie gelten auch für Universitätskollegien, und zu wundern hat man sich nicht darüber, daß da öfter Fehlgriffe erfolgen, sondern daß eben doch, verhältnismäßig angesehen, immerhin die Zahl der *richtigen* Besetzungen eine trotz allem sehr bedeutende ist. Nur wo, wie in einzelnen Ländern, die Parlamente oder, wie bei uns bisher, die Monarchen (beides wirkt ganz gleichartig) oder jetzt revolutionäre Gewalthaber aus *politischen* Gründen eingreifen, kann man sicher sein, daß bequeme Mittelmäßigkeiten oder Streber allein die Chancen für sich haben.",
+  "c01-p24": "Kein Universitätslehrer denkt gern an Besetzungserörterungen zurück, denn sie sind selten angenehm. Und doch darf ich sagen: der gute *Wille*, rein sachliche Gründe entscheiden zu lassen, war in den mir bekannten zahlreichen Fällen ohne Ausnahme da.",
+  "c01-p25": "Denn man muß sich weiter verdeutlichen: es liegt nicht nur an der Unzulänglichkeit der Auslese durch kollektive Willensbildung, daß die Entscheidung der akademischen Schicksale so weitgehend „Hazard“ ist. Jeder junge Mann, der sich zum Gelehrten berufen fühlt, muß sich vielmehr klarmachen, daß die Aufgabe, die ihn erwartet, ein Doppelgesicht hat. Er soll qualifiziert sein als Gelehrter nicht nur, sondern auch: als Lehrer. Und beides fällt ganz und gar nicht zusammen.",
+  "c01-p26": "Es kann jemand ein ganz hervorragender Gelehrter und ein geradezu entsetzlich schlechter Lehrer sein. Ich erinnere an die Lehrtätigkeit von Männern wie Helmholtz oder wie Ranke. Und das sind nicht etwa seltene Ausnahmen. Nun liegen aber die Dinge so, daß unsere Universitäten, zumal die kleinen Universitäten, untereinander in einer Frequenzkonkurrenz lächerlichster Art sich befinden.",
+  "c01-p27": "Die Hausagrarier der Universitätsstädte feiern den tausendsten Studenten durch eine Festlichkeit, den zweitausendsten Studenten aber am liebsten durch einen Fackelzug. Die Kolleggeldinteressen – man soll das doch offen zugeben – werden durch eine „zugkräftige“ Besetzung der nächstbenachbarten Fächer mitberührt, und auch abgesehen davon ist nun einmal die Hörerzahl ein ziffernmäßig greifbares Bewährungsmerkmal, während die Gelehrtenqualität unwägbar und gerade bei kühnen Neuerern oft (und ganz natürlicherweise) umstritten ist.",
+  "c01-p28": "Unter dieser Suggestion von dem unermeßlichen Segen und Wert der großen Hörerzahl steht daher meist alles. Wenn es von einem Dozenten heißt: er ist ein schlechter Lehrer, so ist das für ihn meist das akademische Todesurteil, mag er der allererste Gelehrte der Welt sein. Die Frage aber: ob einer ein guter oder ein schlechter Lehrer ist, wird beantwortet durch die Frequenz, mit der ihn die Herren Studenten beehren.",
+  "c01-p29": "Nun ist es aber eine Tatsache, daß der Umstand, daß die Studenten einem Lehrer zuströmen, in weitgehendstem Maße von reinen Äußerlichkeiten bestimmt ist: Temperament, sogar Stimmfall, – in einem Grade, wie man es nicht für möglich halten sollte. Ich habe nach immerhin ziemlich ausgiebigen Erfahrungen und nüchterner Überlegung ein tiefes Mißtrauen gegen die Massenkollegien, so unvermeidbar gewiß auch sie sind. Die Demokratie da, wo sie hingehört.",
+  "c01-p30": "Wissenschaftliche Schulung aber, wie wir sie nach der Tradition der deutschen Universitäten an diesen betreiben sollen, ist eine *geistesaristokratische* Angelegenheit, das sollten wir uns nicht verhehlen. Nun ist es freilich andererseits wahr: die Darlegung wissenschaftlicher Probleme so, daß ein ungeschulter, aber aufnahmefähiger Kopf sie versteht, und daß er – was für uns das allein Entscheidende ist – zum selbständigen Denken darüber gelangt, ist vielleicht die pädagogisch schwierigste Aufgabe von allen. Gewiß: aber darüber, ob sie gelöst wird, entscheiden nicht die Hörerzahlen.",
+  "c01-p31": "Und – um wieder auf unser Thema zu kommen – eben diese Kunst ist eine persönliche Gabe und fällt mit den wissenschaftlichen Qualitäten eines Gelehrten ganz und gar nicht zusammen. Im Gegensatz zu Frankreich aber haben wir keine Körperschaft der „Unsterblichen“ der Wissenschaft, sondern es sollen unserer Tradition gemäß die Universitäten beiden Anforderungen: der Forschung und der Lehre, gerecht werden. Ob die Fähigkeiten dazu sich aber in einem Menschen zusammenfinden, ist absoluter Zufall.",
+  "c01-p32": "Das akademische Leben ist also ein wilder Hazard. Wenn junge Gelehrte um Rat fragen kommen wegen Habilitation, so ist die Verantwortung des Zuredens fast nicht zu tragen. Ist er ein Jude, so sagt man ihm natürlich: lasciate ogni speranza. Aber auch jeden anderen muß man auf das Gewissen fragen: Glauben Sie, daß Sie es aushalten, daß Jahr um Jahr Mittelmäßigkeit nach Mittelmäßigkeit über Sie hinaussteigt, ohne innerlich zu verbittern und zu verderben?",
+  "c01-p33": "Dann bekommt man selbstverständlich jedesmal die Antwort: Natürlich, ich lebe nur meinem „Beruf“; – aber ich wenigstens habe es nur von sehr wenigen erlebt, daß sie das ohne inneren Schaden für sich aushielten.",
+  "c01-p34": "Soviel schien nötig über die äußeren Bedingungen des Gelehrtenberufs zu sagen.",
+  "c01-p35": "Ich glaube nun aber, Sie wollen in Wirklichkeit von etwas anderem: von dem *inneren* Berufe zur Wissenschaft, hören. In der heutigen Zeit ist die innere Lage gegenüber dem Betrieb der Wissenschaft als Beruf bedingt zunächst dadurch, daß die Wissenschaft in ein Stadium der Spezialisierung eingetreten ist, wie es früher unbekannt war, und daß dies in alle Zukunft so bleiben wird.",
+  "c01-p36": "Nicht nur äußerlich, nein, gerade innerlich liegt die Sache so: daß der einzelne das sichere Bewußtsein, etwas wirklich ganz Vollkommenes auf wissenschaftlichem Gebiet zu leisten, nur im Falle strengster Spezialisierung sich verschaffen kann.",
+  "c01-p37": "Alle Arbeiten, welche auf Nachbargebiete übergreifen, wie wir sie gelegentlich machen, wie gerade z. B. die Soziologen sie notwendig immer wieder machen müssen, sind mit dem resignierten Bewußtsein belastet: daß man allenfalls dem Fachmann nützliche *Fragestellungen* liefert, auf die dieser von seinen Fachgesichtspunkten aus nicht so leicht verfällt, daß aber die eigene Arbeit unvermeidlich höchst unvollkommen bleiben muß.",
+  "c01-p38": "Nur durch strenge Spezialisierung kann der wissenschaftliche Arbeiter tatsächlich das Vollgefühl, einmal und vielleicht nie wieder im Leben, sich zu eigen machen: hier habe ich etwas geleistet, was *dauern* wird. Eine wirklich endgültige und tüchtige Leistung ist heute stets: eine spezialistische Leistung.",
+  "c01-p39": "Und wer also nicht die Fähigkeit besitzt, sich einmal sozusagen Scheuklappen anzuziehen und sich hineinzusteigern in die Vorstellung, daß das Schicksal seiner Seele davon abhängt: ob er diese, gerade diese Konjektur an dieser Stelle dieser Handschrift richtig macht, der bleibe der Wissenschaft nur ja fern. Niemals wird er in sich das durchmachen, was man das „Erlebnis“ der Wissenschaft nennen kann.",
+  "c01-p40": "Ohne diesen seltsamen, von jedem Draußenstehenden belächelten Rausch, diese Leidenschaft, dieses: „Jahrtausende mußten vergehen, ehe du ins Leben tratest, und andere Jahrtausende warten schweigend“: – darauf, ob dir diese Konjektur gelingt, hat einer den Beruf zur Wissenschaft *nicht* und tue etwas anderes. Denn nichts ist für den Menschen als Menschen etwas wert, was er nicht mit *Leidenschaft* tun *kann*.",
+  "c01-p41": "Nun ist es aber Tatsache: daß mit noch so viel von solcher Leidenschaft, so echt und tief sie sein mag, das Resultat sich noch lange nicht erzwingen läßt. Freilich ist sie eine Vorbedingung des Entscheidenden: der „Eingebung“. Es ist ja wohl heute in den Kreisen der Jugend die Vorstellung sehr verbreitet, die Wissenschaft sei ein Rechenexempel geworden, das in Laboratorien oder statistischen Karthoteken mit dem kühlen Verstand allein und nicht mit der ganzen „Seele“ fabriziert werde, so wie „in einer Fabrik“.",
+  "c01-p42": "Wobei vor allem zu bemerken ist: daß dabei meist weder über das, was in einer Fabrik noch was in einem Laboratorium vorgeht, irgendwelche Klarheit besteht. Hier wie dort muß dem Menschen etwas – und zwar das richtige – *einfallen*, damit er irgend etwas Wertvolles leistet. Dieser Einfall aber läßt sich nicht erzwingen. Mit irgendwelchem kalten Rechnen hat er nichts zu tun.",
+  "c01-p43": "Gewiß: auch das ist unumgängliche Vorbedingung. Jeder Soziologe z. B. darf sich nun einmal nicht zu schade dafür sein, auch noch auf seine alten Tage vielleicht monatelang viele zehntausende ganz trivialer Rechenexempel im Kopfe zu machen. Man versucht nicht ungestraft, das auf mechanische Hilfskräfte ganz und gar abzuwälzen, wenn man etwas herausbekommen will, – und was schließlich herauskommt, ist oft blutwenig.",
+  "c01-p44": "Aber, wenn ihm nicht doch etwas Bestimmtes über die Richtung seines Rechnens und, während des Rechnens, über die Tragweite der entstehenden Einzelresultate „einfällt“, dann kommt selbst dies Blutwenige nicht heraus. Nur auf dem Boden ganz harter Arbeit bereitet sich normalerweise der Einfall vor. Gewiß: nicht immer. Der Einfall eines Dilettanten kann wissenschaftlich genau die gleiche oder größere Tragweite haben wie der des Fachmanns.",
+  "c01-p45": "Viele unserer allerbesten Problemstellungen und Erkenntnisse verdanken wir gerade Dilettanten. Der Dilettant unterscheidet sich vom Fachmann – wie Helmholtz über Robert Mayer gesagt hat – nur dadurch, daß ihm die feste Sicherheit der Arbeitsmethode fehlt, und daß er daher den Einfall meist nicht in seiner Tragweite nachzukontrollieren und abzuschätzen oder durchzuführen in der Lage ist. Der Einfall ersetzt nicht die Arbeit. Und die Arbeit ihrerseits kann den Einfall nicht ersetzen oder erzwingen, so wenig wie die Leidenschaft es tut.",
+  "c01-p46": "Beide – vor allem: beide *zusammen* – locken ihn. Aber er kommt, wenn es ihm, nicht, wenn es uns beliebt. Es ist in der Tat richtig, daß die besten Dinge einem so, wie Jhering es schildert: bei der Zigarre auf dem Kanapee, oder wie Helmholtz mit naturwissenschaftlicher Genauigkeit für sich angibt: beim Spaziergang auf langsam steigender Straße, oder ähnlich, jedenfalls aber dann, wenn man sie nicht erwartet, einfallen, und nicht während des Grübelns und Suchens am Schreibtisch.",
+  "c01-p47": "Sie wären einem nur freilich nicht eingefallen, wenn man jenes Grübeln am Schreibtisch und wenn man das leidenschaftliche Fragen nicht hinter sich gehabt hätte. Wie dem aber sei: – diesen Hazard, der bei jeder wissenschaftlichen Arbeit mit unterläuft: kommt die „Eingebung“ oder nicht? auch den muß der wissenschaftliche Arbeiter in Kauf nehmen. Es kann einer ein vorzüglicher Arbeiter sein und doch nie einen eigenen wertvollen Einfall gehabt haben.",
+  "c01-p48": "Nur ist es ein schwerer Irrtum, zu glauben, das sei nur in der Wissenschaft so und z. B. in einem Kontor gehe es etwa anders zu wie in einem Laboratorium. Ein Kaufmann oder Großindustrieller ohne „kaufmännische Phantasie“, d. h. ohne Einfälle, geniale Einfälle, der ist sein Leben lang nur ein Mann, der am besten Kommis oder technischer Beamter bliebe: nie wird er organisatorische Neuschöpfungen gestalten.",
+  "c01-p49": "Die Eingebung spielt auf dem Gebiete der Wissenschaft ganz und gar nicht – wie sich der Gelehrtendünkel einbildet – eine größere Rolle als auf dem Gebiete der Bewältigung von Problemen des praktischen Lebens durch einen modernen Unternehmer. Und sie spielt andererseits – was auch oft verkannt wird – keine geringere Rolle als auf dem Gebiete der Kunst.",
+  "c01-p50": "Es ist eine kindliche Vorstellung, daß ein Mathematiker an einem Schreibtisch mit einem Lineal oder mit anderen mechanischen Mitteln oder Rechenmaschinen zu irgendwelchem wissenschaftlich wertvollen Resultat käme: die mathematische Phantasie eines Weierstraß ist natürlich dem Sinn und Resultat nach ganz anders ausgerichtet als die eines Künstlers und qualitativ von ihr grundverschieden. Aber nicht dem psychologischen Vorgang nach. Beide sind: Rausch (im Sinne von Platons „Mania“) und „Eingebung“."
+ },
+ "notes": {
+  "c01-p01": [
+   "Wissenschaft is wider than the English “science”: it covers all organised scholarship, the humanities, history, law and economics as well as the natural sciences. It is given as “science” throughout, and “wissenschaftlich” as “scientific”; Weber's own examples below include the philologist's conjecture in a manuscript.",
+   "Beruf means both an occupation and an inner calling. “In the material sense of the word” takes the first meaning; Weber turns to the second in passage 35. “Vocation” is kept for the word, and “profession” is used only where the occupation alone is meant, with the German shown.",
+   "Nationalökonomen: Nationalökonomie was the German name for economics as a university subject, Weber's own field; “political economists” is the nearest English of the period."
+  ],
+  "c01-p02": [],
+  "c01-p03": [
+   "Privatdozent: kept in German. As Weber describes it here, a scholar admitted to lecture at a university who holds no salaried post and is paid only by his listeners' fees.",
+   "habilitiert sich, Habilitation: the formal admission to teach at a German university, gained, as Weber says here, on the strength of a book and of an examination before the faculty. English has no word for it; “habilitate” and “Habilitation” are used.",
+   "venia legendi: Latin, “permission to lecture”; the licence, limited to a named subject, that Habilitation confers. Printed in Antiqua type in the source as a foreign phrase.",
+   "Kolleggeld: the fee each student paid for attending a lecture course (Kolleg), which went to the lecturer.",
+   "Fachvertreter: literally “representative of the subject”, the professor who holds the chair in that subject at the university.",
+   "“assistant”: Weber uses the English word, printed in Antiqua type, for the American post; the German Assistent of the following passages is also given as “assistant”."
+  ],
+  "c01-p04": [
+   "The first sentence has no main verb in the German; it carries on from the last sentence of passage 3 (appointment as an “assistant”)."
+  ],
+  "c01-p05": [
+   "Chancen: Weber's regular word for the probability of an outcome. It is given as “prospect” or “prospects”, so that “chance” stays free for Zufall."
+  ],
+  "c01-p06": [],
+  "c01-p07": [],
+  "c01-p08": [
+   "Lehrbedarf: the amount of teaching the university needs in a subject. To “take account” of it means to admit no new lecturer where the existing ones already cover the need.",
+   "The “double face” is taken up in passage 25: scholar and teacher."
+  ],
+  "c01-p09": [
+   "Fachordinarius: the Ordinarius (full professor holding a chair) for the subject in question. See passage 16.",
+   "Weber does not name the pupil; he is not identified here.",
+   "bei subjektiv größter Gewissenhaftigkeit: conscientious as far as he himself can judge; the danger Weber means is there in spite of the professor's good faith."
+  ],
+  "c01-p10": [],
+  "c01-p11": [
+   "dreistündiges Kolleg: in German university usage a lecture course of three hours a week. The numbers three and twelve are Weber's.",
+   "Uhland: Ludwig Uhland, German poet. Weber's point is the rank: the assistant is not given Goethe."
+  ],
+  "c01-p12": [],
+  "c01-p13": [
+   "“Trennung des Arbeiters von den Produktionsmitteln”: Weber puts the phrase in quotation marks and names no source. The idea is Marx's: German Wikipedia's article “Das Kapital. Band I” (https://de.wikipedia.org/wiki/Das_Kapital._Band_I, revision 271533811, read 23 December 2026) uses these same words in setting out the argument of Marx's book. Weber does not name Marx here."
+  ],
+  "c01-p14": [
+   "The German sets the remark about the director between dashes; round brackets stand for them here. The “he” whose position is precarious is the assistant, taken up again after the remark.",
+   "“proletaroid”: Weber's word, in his quotation marks, for a way of life that resembles the proletarian's without being that of a wage worker in the strict sense."
+  ],
+  "c01-p15": [],
+  "c01-p16": [
+   "Ordinarius: the holder of a full chair (ordentlicher Professor) at a German university, with a seat in the faculty. It is given as “full professor”, with the German shown, and as “Ordinarius” where Weber stresses the rank."
+  ],
+  "c01-p17": [
+   "Hazard: a loanword from the French hasard (chance; a jeu de hasard is a game of chance), which Weber uses as a foreign word and keeps apart from his plain German Zufall (chance). “Gamble” is used because “hazard” in modern English means a danger."
+  ],
+  "c01-p18": [
+   "“called” (berufen): the regular German word for appointment to a chair. It is the verb from which Beruf comes, so the English keeps “called”.",
+   "Weber does not name the chair or the year here, and they are not supplied."
+  ],
+  "c01-p19": [],
+  "c01-p20": [],
+  "c01-p21": [
+   "In the German states a faculty proposed names for a vacant chair and the ministry of the state made the appointment; that is the co-operation of “several bodies” meant here."
+  ],
+  "c01-p22": [
+   "prononcierteste: superlative of prononciert, “pronounced, marked”. The sense is probably that the foremost man is also the one with the most sharply marked profile and positions, and that this tells against him; Weber's „aber:“ sets the two apart without stating a cause.",
+   "“Nomination”: Weber uses the American word, in quotation marks. He does not give the American expressions he has in mind, and they are not supplied here."
+  ],
+  "c01-p23": [
+   "“until now” and “now revolutionary holders of power” belong to the text as printed in 1919, after the German monarchies had fallen. The lecture was given on 7 November 1917 and the enlarged text was published in July 1919 (German Wikipedia, “Wissenschaft als Beruf”, https://de.wikipedia.org/wiki/Wissenschaft_als_Beruf, revision 273259830, read 23 December 2026).",
+   "Streber: a person who pushes for his own advancement; a word of contempt."
+  ],
+  "c01-p24": [
+   "sachlich: belonging to the matter itself (Sache), as against personal or political considerations."
+  ],
+  "c01-p25": [],
+  "c01-p26": [
+   "Helmholtz: Hermann von Helmholtz, German physicist and physiologist. Ranke: Leopold von Ranke, German historian. Weber's judgement of their teaching is his own and is not checked here.",
+   "Frequenz: in German university usage, the number of students enrolled at a university or attending a lecturer."
+  ],
+  "c01-p27": [
+   "Hausagrarier: Weber's mocking word, apparently formed on Agrarier (the landed agrarian interest) and applied to the house owners of the university towns. The reading was not checked against any source, and “house-owning landlords” is an approximation.",
+   "The numbers (the thousandth and the two-thousandth student) are Weber's."
+  ],
+  "c01-p28": [],
+  "c01-p29": [
+   "The last sentence has no verb in the German either."
+  ],
+  "c01-p30": [],
+  "c01-p31": [
+   "“Unsterbliche” (Immortals): the forty members of the Académie française are known as les immortels (English Wikipedia, “Académie Française”, https://en.wikipedia.org/wiki/Acad%C3%A9mie_Fran%C3%A7aise, revision 1392646197, read 23 December 2026). Weber speaks of “Immortals” of science and does not say which French body he means; the contrast he draws is with German universities, which must serve research and teaching alike."
+  ],
+  "c01-p32": [
+   "lasciate ogni speranza: Italian, “abandon all hope”, left in Italian as Weber has it (printed in Antiqua type). The words are from Dante, Inferno III, 9, as German Wikisource's editorial note on page 9 says (https://de.wikisource.org/wiki/Seite:Max_Weber_-_Wissenschaft_als_Beruf_-_Seite_09.jpg, revision 3094724).",
+   "Weber implies that a Jewish candidate had no real prospect of an academic career; he says no more here."
+  ],
+  "c01-p33": [],
+  "c01-p34": [],
+  "c01-p35": [
+   "Here Beruf turns from the occupation to the calling: see the note to passage 1.",
+   "Betrieb: elsewhere “enterprise”; here it is the continuous carrying on of science, so “pursuit”."
+  ],
+  "c01-p36": [],
+  "c01-p37": [],
+  "c01-p38": [],
+  "c01-p39": [
+   "Konjektur: the philologist's term for a proposed correction of a doubtful place in a transmitted text.",
+   "Erlebnis: an experience one lives through inwardly, as against Erfahrung, experience gathered over time (passage 19). “Lived experience” keeps the two apart. Weber sets the word in quotation marks."
+  ],
+  "c01-p40": [
+   "The words in quotation marks are given by Weber as a quotation, without a name; they are translated here from his German. The source is not identified here.",
+   "The German has dashes after the quotation; “that is” stands for them."
+  ],
+  "c01-p41": [
+   "Karthoteken: so spelt in the 1919 print (the usual spelling is Kartotheken), card indexes."
+  ],
+  "c01-p42": [
+   "Einfall, einfallen: literally what “falls into” the mind, the idea that comes to one unbidden. It is given as “idea” and “to occur to”; “inspiration” is kept for Eingebung."
+  ],
+  "c01-p43": [
+   "⟨?mechanical helpers⟩: „mechanische Hilfskräfte“. Hilfskräfte normally means human assistants, so the phrase most likely means assistants who do the sums mechanically; it could also be read as mechanical aids, that is, calculating machines (which Weber names in passage 50). The German does not settle it.",
+   "“many tens of thousands” (viele zehntausende) is Weber's figure."
+  ],
+  "c01-p44": [
+   "Dilettant: the person without specialist training, set against the Fachmann. “Amateur” is used, as in VM's English of Weber's Politik als Beruf, because “dilettante” in English suggests idle dabbling."
+  ],
+  "c01-p45": [
+   "Robert Mayer: Julius Robert Mayer, the German physician known for his statement of the conservation of energy. Helmholtz's remark is reported by Weber, not quoted word for word; its source is not given and was not looked up."
+  ],
+  "c01-p46": [
+   "Jhering: Rudolf von Jhering, German jurist. Weber reports his and Helmholtz's accounts without naming the writings; they were not looked up."
+  ],
+  "c01-p47": [],
+  "c01-p48": [],
+  "c01-p49": [],
+  "c01-p50": [
+   "Weierstraß: Karl Weierstraß, German mathematician.",
+   "Platons „Mania“: the Greek word mania, madness or frenzy; Plato speaks of a god-given madness of poets and lovers in the Phaedrus. Weber names no dialogue."
+  ]
+ },
+ "extras": {
+  "c01-p01": {
+   "printPage": "p. 3",
+   "paragraph": 1,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p02": {
+   "printPage": "p. 3",
+   "paragraph": 1,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p03": {
+   "printPage": "p. 3",
+   "paragraph": 2,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p04": {
+   "printPage": "p. 3",
+   "paragraph": 2,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p05": {
+   "printPage": "pp. 3–4",
+   "paragraph": 2,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p06": {
+   "printPage": "p. 4",
+   "paragraph": 2,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p07": {
+   "printPage": "p. 4",
+   "paragraph": 2,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p08": {
+   "printPage": "p. 4",
+   "paragraph": 2,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p09": {
+   "printPage": "p. 4",
+   "paragraph": 2,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 2
+  },
+  "c01-p10": {
+   "printPage": "pp. 4–5",
+   "paragraph": 3,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 1
+  },
+  "c01-p11": {
+   "printPage": "p. 5",
+   "paragraph": 4,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 1
+  },
+  "c01-p12": {
+   "printPage": "p. 5",
+   "paragraph": 4,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p13": {
+   "printPage": "p. 5",
+   "paragraph": 5,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p14": {
+   "printPage": "p. 5",
+   "paragraph": 5,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 1
+  },
+  "c01-p15": {
+   "printPage": "pp. 5–6",
+   "paragraph": 6,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p16": {
+   "printPage": "p. 6",
+   "paragraph": 7,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p17": {
+   "printPage": "p. 6",
+   "paragraph": 7,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 3
+  },
+  "c01-p18": {
+   "printPage": "p. 6",
+   "paragraph": 7,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p19": {
+   "printPage": "p. 6",
+   "paragraph": 7,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p20": {
+   "printPage": "pp. 6–7",
+   "paragraph": 8,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p21": {
+   "printPage": "p. 7",
+   "paragraph": 8,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p22": {
+   "printPage": "p. 7",
+   "paragraph": 8,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p23": {
+   "printPage": "p. 7",
+   "paragraph": 8,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 2
+  },
+  "c01-p24": {
+   "printPage": "p. 7",
+   "paragraph": 9,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 1
+  },
+  "c01-p25": {
+   "printPage": "pp. 7–8",
+   "paragraph": 10,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p26": {
+   "printPage": "p. 8",
+   "paragraph": 10,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p27": {
+   "printPage": "p. 8",
+   "paragraph": 10,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p28": {
+   "printPage": "p. 8",
+   "paragraph": 10,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p29": {
+   "printPage": "p. 8",
+   "paragraph": 10,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p30": {
+   "printPage": "pp. 8–9",
+   "paragraph": 10,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 1
+  },
+  "c01-p31": {
+   "printPage": "p. 9",
+   "paragraph": 10,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p32": {
+   "printPage": "p. 9",
+   "paragraph": 11,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p33": {
+   "printPage": "p. 9",
+   "paragraph": 11,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p34": {
+   "printPage": "p. 9",
+   "paragraph": 12,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p35": {
+   "printPage": "pp. 9–10",
+   "paragraph": 13,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 1
+  },
+  "c01-p36": {
+   "printPage": "p. 10",
+   "paragraph": 13,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p37": {
+   "printPage": "p. 10",
+   "paragraph": 13,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 1
+  },
+  "c01-p38": {
+   "printPage": "p. 10",
+   "paragraph": 13,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 1
+  },
+  "c01-p39": {
+   "printPage": "p. 10",
+   "paragraph": 13,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p40": {
+   "printPage": "p. 10",
+   "paragraph": 13,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 3
+  },
+  "c01-p41": {
+   "printPage": "pp. 10–11",
+   "paragraph": 14,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p42": {
+   "printPage": "p. 11",
+   "paragraph": 14,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 1
+  },
+  "c01-p43": {
+   "printPage": "p. 11",
+   "paragraph": 14,
+   "doubtMarks": 1,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p44": {
+   "printPage": "p. 11",
+   "paragraph": 14,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p45": {
+   "printPage": "p. 11",
+   "paragraph": 14,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p46": {
+   "printPage": "pp. 11–12",
+   "paragraph": 14,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 1
+  },
+  "c01-p47": {
+   "printPage": "p. 12",
+   "paragraph": 14,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p48": {
+   "printPage": "p. 12",
+   "paragraph": 14,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p49": {
+   "printPage": "p. 12",
+   "paragraph": 14,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  },
+  "c01-p50": {
+   "printPage": "p. 12",
+   "paragraph": 14,
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "emphasisSpans": 0
+  }
+ },
+ "glossary": [
+  {
+   "original": "Wissenschaft; wissenschaftlich",
+   "reading": "literally: knowledge-craft; all organised scholarship",
+   "english": "science; scientific",
+   "why": "The German word covers the humanities, history, law and the social sciences as well as the natural sciences. No English word does. “Science” is kept because the lecture is known by the title Science as a Vocation, because Weber argues about natural science and philology in one breath and needs one word, and because “scholarship” would fail in the passages on laboratories, progress and technique. The wider sense is noted at first use in each unit. Mann der Wissenschaft is “man of science”; wissenschaftlicher Arbeiter is “scientific worker”."
+  },
+  {
+   "original": "Beruf; berufsmäßig; berufen; Gelehrtenberuf; akademischer Beruf",
+   "reading": "literally: calling; also profession, occupation",
+   "english": "vocation; as a profession; called; the scholar's profession; the academic profession",
+   "why": "The title word. Beruf is both the occupation one lives by and the calling one is meant for, and Weber moves from the first (passages 1 to 34) to the second (“von dem inneren Berufe zur Wissenschaft”, passage 35). “Vocation” holds both and matches VM's English of Politik als Beruf. “Profession” is used only where the occupation alone is meant, with the German shown. Berufen (to appoint to a chair; to feel called) is “called”."
+  },
+  {
+   "original": "Privatdozent",
+   "reading": "literally: private lecturer",
+   "english": "Privatdozent (kept)",
+   "why": "An office with no English equivalent: a scholar admitted to lecture at a university, unsalaried, living on students' fees. Glossed at first use from Weber's own description. Dozent alone is “lecturer”."
+  },
+  {
+   "original": "Habilitation; sich habilitieren; habilitieren",
+   "reading": "",
+   "english": "Habilitation; to habilitate",
+   "why": "The admission to teach at a German university, gained, as Weber says in passage 3, on the strength of a book and an examination. Kept as a term, since “qualify” says too little and nothing in English or American practice matches it."
+  },
+  {
+   "original": "venia legendi",
+   "reading": "Latin: permission to lecture",
+   "english": "venia legendi (kept)",
+   "why": "Weber's own Latin term; glossed in a note."
+  },
+  {
+   "original": "Kolleg; Kolleggeld; Massenkolleg",
+   "reading": "",
+   "english": "lecture course; lecture fees; mass lecture course",
+   "why": "Kolleg is a course of lectures; Kolleggeld the fee paid by each listener to the lecturer. Vorlesung is “lecture” or “lectures”."
+  },
+  {
+   "original": "Ordinarius; ordentlicher Professor; Fachordinarius; ordentliche Professur",
+   "reading": "Latin: regular (professor)",
+   "english": "full professor (Ordinarius); full professor; the full professor of the subject; full professorship",
+   "why": "The holder of a full chair. “Full professor” is plain English; the German is shown at first use, and “Ordinarius” is left standing in passage 17, where the rank itself is the point."
+  },
+  {
+   "original": "Fachvertreter",
+   "reading": "literally: representative of the subject",
+   "english": "representative of the subject",
+   "why": "The professor who holds the chair in a subject at a university. Kept literal, since Weber uses it beside Fachordinarius."
+  },
+  {
+   "original": "Assistent; assistant; Institutsassistent",
+   "reading": "",
+   "english": "assistant; “assistant”; institute assistant",
+   "why": "Weber uses the English word (in Antiqua type) for the American post and the German word for the salaried assistant of a German institute. Both are “assistant”; a note marks the English word at first use."
+  },
+  {
+   "original": "Hazard",
+   "reading": "a loanword from the French hasard: chance",
+   "english": "gamble",
+   "why": "Weber's foreign word for the academic career and, later, for inspiration. “Hazard” in modern English means a danger, so “gamble” is used, with the German shown. It is kept apart from Zufall."
+  },
+  {
+   "original": "Zufall; Zufälligkeiten",
+   "reading": "",
+   "english": "chance; accidents",
+   "why": "The plain German word, kept apart from Hazard."
+  },
+  {
+   "original": "Chance, Chancen",
+   "reading": "",
+   "english": "prospect, prospects",
+   "why": "Weber's regular word for the probability of an outcome; “chance” is kept for Zufall."
+  },
+  {
+   "original": "Auslese; Ausleseapparat; Personenauslese",
+   "reading": "",
+   "english": "selection; apparatus of selection; selection of persons",
+   "why": "Literal."
+  },
+  {
+   "original": "Tüchtigkeit; tüchtig",
+   "reading": "",
+   "english": "ability; able",
+   "why": "Proven competence at one's work. “Sound” is used once for a tüchtige Leistung (passage 38)."
+  },
+  {
+   "original": "Mittelmäßigkeit",
+   "reading": "",
+   "english": "mediocrity",
+   "why": "Used by Weber of persons as well as of the quality."
+  },
+  {
+   "original": "Gelehrter",
+   "reading": "literally: a learned man",
+   "english": "scholar",
+   "why": "The person; kept apart from “man of science” (Mann der Wissenschaft) and “scientific worker”."
+  },
+  {
+   "original": "Betrieb; Betriebsmittel; Unternehmung, Unternehmen; Unternehmer",
+   "reading": "",
+   "english": "enterprise, and “pursuit” for the carrying on of science; means of operation; undertaking; entrepreneur",
+   "why": "Betrieb is any continuous organised activity and the organisation that carries it on. “Enterprise” and “means of operation” follow VM's English of Politik als Beruf. In passage 35 “Betrieb der Wissenschaft” is the activity, so “pursuit”. Unternehmung is “undertaking” to keep it apart."
+  },
+  {
+   "original": "Arbeitsmittel; Produktionsmittel",
+   "reading": "",
+   "english": "means of work; means of production",
+   "why": "Built alike in German and kept alike in English, so that the parallel Weber draws with the factory shows."
+  },
+  {
+   "original": "Spezialisierung; Fachmann; spezialistisch",
+   "reading": "",
+   "english": "specialisation; specialist; specialist (adjective)",
+   "why": "Plain equivalents."
+  },
+  {
+   "original": "Dilettant",
+   "reading": "",
+   "english": "amateur",
+   "why": "The person without specialist training. As in VM's English of Politik als Beruf; “dilettante” suggests idle dabbling, which Weber does not mean."
+  },
+  {
+   "original": "Leidenschaft",
+   "reading": "",
+   "english": "passion",
+   "why": "Standing term of both of Weber's vocation lectures."
+  },
+  {
+   "original": "Rausch",
+   "reading": "literally: drunkenness, intoxication",
+   "english": "intoxication",
+   "why": "Weber explains it by Plato's mania. “Frenzy” would fit mania but loses the plain German word."
+  },
+  {
+   "original": "Eingebung",
+   "reading": "literally: what is given in",
+   "english": "inspiration",
+   "why": "What cannot be forced and comes from outside the will; kept apart from Einfall."
+  },
+  {
+   "original": "Einfall; einfallen",
+   "reading": "literally: what falls into the mind",
+   "english": "idea; to occur to",
+   "why": "The single idea that comes to one. “Idea” is plain; “inspiration” is needed for Eingebung."
+  },
+  {
+   "original": "Erlebnis",
+   "reading": "what one lives through",
+   "english": "lived experience",
+   "why": "An inward experience one goes through, set by Weber in quotation marks; in the next unit it is one of the idols of the young. “Lived experience” keeps it apart from Erfahrung, experience gathered over time, which is “experience”."
+  },
+  {
+   "original": "Frequenz; Frequenzkonkurrenz; Hörerzahl",
+   "reading": "",
+   "english": "attendance; competition for attendance; number of listeners",
+   "why": "Frequenz is the count of students enrolled or attending."
+  },
+  {
+   "original": "Geist; geistesaristokratisch",
+   "reading": "",
+   "english": "spirit (passage 16); of the aristocracy of the intellect (passage 30)",
+   "why": "Geist is both spirit and intellect. The “Geist” of an institution is its spirit; the aristocracy Weber means is one of trained minds."
+  },
+  {
+   "original": "Phantasie",
+   "reading": "",
+   "english": "imagination",
+   "why": "The power of forming ideas, in the merchant, the mathematician and the artist alike; not “fantasy”."
+  },
+  {
+   "original": "sachlich",
+   "reading": "belonging to the matter (Sache)",
+   "english": "objective",
+   "why": "Deciding by the matter in hand and not by persons or politics. Shown in German at passage 24."
+  },
+  {
+   "original": "Gewalthaber",
+   "reading": "",
+   "english": "holder of power",
+   "why": "As in VM's English of Politik als Beruf."
+  },
+  {
+   "original": "Persönlichkeit",
+   "reading": "",
+   "english": "personality (the word does not occur in this unit; kept by the later units)",
+   "why": "Standing term of the lecture, first used in the next unit, where Weber sets it in quotation marks beside Erlebnis. The plain English word is proposed so that the pair reads “personality” and “lived experience”."
+  },
+  {
+   "original": "Entzauberung der Welt",
+   "reading": "literally: the taking of magic out of the world",
+   "english": "disenchantment of the world (the phrase does not occur in this unit; kept by the later units)",
+   "why": "The settled English; listed here so that all units keep one form."
+  },
+  {
+   "original": "Intellektualisierung; Rationalisierung; Fortschritt",
+   "reading": "",
+   "english": "intellectualisation; rationalisation; progress (the words do not occur in this unit; kept by the later units)",
+   "why": "Plain equivalents, British spelling; listed so that all units keep one form."
+  },
+  {
+   "original": "Werturteil",
+   "reading": "",
+   "english": "value judgement (the word does not occur in this unit; kept by the later units)",
+   "why": "The plain English compound, British spelling."
+  },
+  {
+   "original": "Kathederprophetie",
+   "reading": "literally: prophecy from the lecturer's desk (Katheder)",
+   "english": "prophecy from the lecturer's chair (the word does not occur in this unit)",
+   "why": "Katheder is the raised desk on a platform from which a professor lectures, not a seat; “lecturer's” keeps the phrase apart from “chair” in the sense of a professorship. Proposed here and kept by the units where the words occur: Katheder in unit 2 (passage 40) and unit 3, Kathederprophetie in unit 4 (passages 24, 38 and 40), so it is not changed."
+  },
+  {
+   "original": "Hingabe; sich hingeben",
+   "reading": "",
+   "english": "devotion; to devote oneself",
+   "why": "The giving of oneself to a task or cause. The verb occurs in passages 1 and 3 (“to devote himself to science”). The editor brought it into line with units 2 and 4, where Hingabe is “devotion”; the first draft had “to give himself to science”."
+  }
+ ]
+}

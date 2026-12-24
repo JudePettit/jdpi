@@ -1,0 +1,112 @@
+The Emancipation Proclamation (1 January 1863): the cast — 63 names the lake does not know, seen at least once (Wikidata: 0 requests, 678 answers from the cache)
+  resolved 39 into 39 records: 39 auto (fed to the lake), 0 review (fed once a human flips them); 9 unresolved; 15 skipped by the overrides
+  threshold 0.75; 43 overrides; era 1862–1863, names bound to 1863 (1863 for a name only a note uses)
+
+Auto: fed to the lake: 39
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.76  Q49231     place        1682–       Norfolk (2)                                     Norfolk — independent city in Virginia, United States
+  0.85  Q91        person       1809–1865   ABRAHAM LINCOLN (1)                             Abraham Lincoln — president of the United States from 1861 to 1865 (born 1809–1865)
+  0.43  Q49289     polity       1663–       Accomac (1)                                     Accomack County — county in Virginia, United States
+  0.79  Q173       polity       1819–       Alabama (1)                                     Alabama — state of the United States of America
+  0.85  Q1612      polity       1836–       Arkansas (1)                                    Arkansas — state of the United States of America
+  0.52  Q9212      organisation 1775–       Army (1)                                        United States Army — land service branch of the United States Armed Forces
+  0.30  Q51733     null         1807–       Ascension (1)                                   Ascension Parish — parish in Louisiana, United States
+  0.30  Q509895    null         1807–       Assumption (1)                                  Assumption Parish — parish in Louisiana, United States
+  0.43  Q490949    polity       1772–       Berkley (1)                                     Berkeley County — county in West Virginia, United States of America
+  0.62  Q34404     polity       1718–       City of New Orleans (1)                         New Orleans — largest city of the state of Louisiana, United States
+  0.80  Q11268     organisation 1789–       Congress (1)                                    United States Congress — bicameral legislature of the United States
+  0.51  Q11698     work         1787–       Constitution (1)                                United States Constitution — supreme law of the United States of America since March 4th, 1789
+  0.51  Q3688168   polity       1634–1952   Elizabeth City (1)                              Elizabeth City County — former county in Virginia, United States (1634-1952)
+  0.77  Q812       polity       1845–       Florida (1)                                     Florida — state of the United States of America
+  0.30  Q498276    null         1825–       Jefferson (1)                                   Jefferson Parish — parish in Louisiana, United States
+  0.35  Q507139    null         1807–       Lafourche (1)                                   Lafourche Parish — parish in Louisiana, United States
+  0.78  Q1588      polity       1812–       Louisiana (1)                                   Louisiana — state of the United States of America
+  0.76  Q1494      polity       1817–       Mississippi (1)                                 Mississippi — state of the United States of America
+  0.32  Q11220     null         1775–       Navy (1)                                        United States Navy — maritime branch of the United States military
+  0.59  Q7051012   polity       1691–1963   Norfolk County (1)                              Norfolk County — former county in Virginia, United States (1691-1963)
+  0.85  Q1454      polity       1789–       North Carolina (1)                              North Carolina — state of the United States of America
+  0.50  Q49290     polity       1634–       Northampton (1)                                 Northampton County — county in Virginia, United States of America
+  0.29  Q486231    null         1805–       Orleans (1)                                     Orleans Parish — parish of Louisiana that forms a consolidated city–parish with New Orleans
+  0.57  Q503864    null         1807–       Plaquemines (1)                                 Plaquemines Parish — parish in Louisiana, United States
+  0.66  Q342803    place        1752–       Portsmouth (1)                                  Portsmouth — independent city in Virginia, United States
+  0.35  Q7244542   polity       1691–1963   Princess Ann (1)                                Princess Anne County — former county in Virginia, United States
+  0.83  Q1456      polity       1788–       South Carolina (1)                              South Carolina — state of the United States of America
+  0.37  Q503883    null         1807–       St. Bernard (1)                                 St. Bernard Parish — parish in Louisiana, United States
+  0.37  Q507153    null         1807–       St. Charles (1)                                 St. Charles Parish — parish in Louisiana, United States
+  0.37  Q507016    null         1807–       St. James (1)                                   St. James Parish — parish in Louisiana, United States
+  0.37  Q507629    null         1807–       St. John (1)                                    St. John the Baptist Parish — parish in Louisiana, United States
+  0.37  Q512868    null         1807–       St. Martin (1)                                  St. Martin Parish — parish in Louisiana, United States
+  0.37  Q507088    null         1811–       St. Mary (1)                                    St. Mary Parish — parish in Louisiana, United States
+  0.30  Q387555    null         1822–       Terrebonne (1)                                  Terrebonne Parish — parish in Louisiana, United States
+  0.85  Q1439      polity       1845–       Texas (1)                                       Texas — state of the United States of America
+  0.77  Q1370      polity       1788–       Virginia (1)                                    Virginia — state of the United States of America
+  0.80  Q1371      polity       1863–       West Virginia (1)                               West Virginia — state of the United States of America
+  0.81  Q297308    person       1801–1872   WILLIAM H. SEWARD (1)                           William H. Seward — American lawyer and politician (1801-1872)
+  0.50  Q506187    polity       1634–       York (1)                                        York County — county in Virginia, United States
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 24, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Accomac": 'Q49289', // Accomack County (in the shelf)
+  "Army": 'Q9212', // United States Army (in the shelf)
+  "Ascension": 'Q51733', // Ascension Parish (in the shelf)
+  "Assumption": 'Q509895', // Assumption Parish (in the shelf)
+  "Berkley": 'Q490949', // Berkeley County (in the shelf)
+  "City of New Orleans": 'Q34404', // New Orleans (in the shelf)
+  "Constitution": 'Q11698', // United States Constitution (in the shelf)
+  "Elizabeth City": 'Q3688168', // Elizabeth City County (in the shelf)
+  "Jefferson": 'Q498276', // Jefferson Parish (in the shelf)
+  "Lafourche": 'Q507139', // Lafourche Parish (in the shelf)
+  "Navy": 'Q11220', // United States Navy (in the shelf)
+  "Northampton": 'Q49290', // Northampton County (in the shelf)
+  "Orleans": 'Q486231', // Orleans Parish (in the shelf)
+  "Princess Ann": 'Q7244542', // Princess Anne County (in the shelf)
+  "St. Bernard": 'Q503883', // St. Bernard Parish (in the shelf)
+  "St. Charles": 'Q507153', // St. Charles Parish (in the shelf)
+  "St. James": 'Q507016', // St. James Parish (in the shelf)
+  "St. John": 'Q507629', // St. John the Baptist Parish (in the shelf)
+  "St. Martin": 'Q512868', // St. Martin Parish (in the shelf)
+  "St. Mary": 'Q507088', // St. Mary Parish (in the shelf)
+  "Terrebonne": 'Q387555', // Terrebonne Parish (in the shelf)
+  "York": 'Q506187', // York County (in the shelf)
+  None proposed for 2, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "Congress" (Q11268 United States Congress): “the Congress of the United States” (c01-p05): the United States Congress, which the lake gives that whole name; the bare name stays this book’s, as The Economic Consequences of the Peace and the Report on Manufactures keep it (the name-clashes check, 23 December 2026)
+    "Norfolk County" (Q7051012 Norfolk County): “Princess Ann, and Norfolk” (c01-p07, the first Norfolk): Norfolk County, Virginia, one of the counties excepted (23 December 2026); its bare form “Norfolk” is also the city in the same sentence, so the shelf gives the county by place (shelf: false)
+
+Skipped by the overrides: 15
+  "St" (5) → Q656 Saint Petersburg: the abbreviation of the parishes’ names (“St. Bernard”, “St. John” …), each parish linked by its whole name (23 December 2026)
+  "State" (5) → Q17 Japan: “any State or designated part of a State”, “the States and parts of States”: the states of the Union in general, no one of them (23 December 2026)
+  "Lord" (4) → Q302 Jesus Christ: “in the year of our Lord”: the date’s formula, not Jesus Christ as a name to link (23 December 2026)
+  "President" (4) → Q91 Abraham Lincoln: “the President of the United States”, “By the President”: the office, which the lake has no entry for; Lincoln is linked by his name (23 December 2026)
+  "Executive" (2) → Q35525 White House: “the Executive”: the executive power of the United States, not the White House (23 December 2026)
+  "Bernard" (1) → Q188411 Bernard of Clairvaux: part of “St. Bernard”, the parish, linked by its whole name (23 December 2026)
+  "Charles" (1) → Q1035 Charles Darwin: part of “St. Charles”, the parish, linked by its whole name (23 December 2026)
+  "City" (1) → Q90 Paris: “the City of New Orleans”, “the City of Washington”, “Elizabeth City”: part of the cities’ names, each linked whole (23 December 2026)
+  "Done" (1) → Q179424 County Donegal: a word, the dating clause’s first (23 December 2026)
+  "John" (1) → Q44015 John the Apostle: part of “St. John”, the parish of St. John the Baptist, linked by its whole name (23 December 2026)
+  "Martin" (1) → Q27001 Martin: part of “St. Martin”, the parish, linked by its whole name (23 December 2026)
+  "Mary" (1) → Q345 Mary: part of “St. Mary”, the parish, linked by its whole name (23 December 2026)
+  "Now" (1) → Q157190 Nowa Sól: a word, “Now, therefore” (23 December 2026)
+  "SEWARD" (1) → Q966224 Seward: part of “WILLIAM H. SEWARD”, the countersignature, linked whole (23 December 2026)
+  "WILLIAM H" (1) → Q35648 William Howard Taft: part of “WILLIAM H. SEWARD”, the countersignature, linked whole (23 December 2026)
+
+Unresolved: 9
+  "January" (4): no candidate fits: Q223786 January Jones (first dated 1978, after 1863); Q117454349 January (undated and little known (0 sitelinks): a namesake)
+        c01-p04: “That on the first day of [January], in the year of our Lord one thousand eight …
+  "Almighty God" (1): no candidate fits: Q55995621 Almighty God (first dated 1950, after 1863)
+        c01-p11: …dgment of mankind, and the gracious favor of [Almighty God].
+  "Commander-in-Chief" (1): no candidate fits: Q20992351 Commander in Chief (dated 2015, after 1863)
+        c01-p06: …ates, by virtue of the power in me vested as [Commander-in-Chief], of the Army and Navy of the United States i…
+  "Executive Government" (1): no candidate fits: Q124985846 Executive government in the United States (undated and little known (1 sitelinks): a namesake)
+        c01-p04: …en, thenceforward, and forever free; and the [Executive Government] of the United States, including the military…
+  "James Ascension" (1): Wikidata has no item of that name
+        c01-p07: …mines, Jefferson, St. John, St. Charles, St. [James Ascension], Assumption, Terrebonne, Lafourche, St. Mary…
+  "Parishes of St" (1): Wikidata has no item of that name
+        c01-p07: Arkansas, Texas, Louisiana, (except the [Parishes of St]. Bernard, Plaquemines, Jefferson, St. John, …
+  "Secretary of State" (1): no candidate fits: Q19889041 The Secretary of State (first dated 2005, after 1863)
+        c01-p15: WILLIAM H. SEWARD, [Secretary of State].
+  "September" (1): no candidate fits: Q230066 Petra Marklund (first dated 1984, after 1863); Q150812 1939 Invasion of Poland (first dated 1939, after 1863)
+        c01-p03: Whereas, on the twenty-second day of [September], in the year of our Lord one thousand eight …
+  "Whereas" (1): no candidate fits: Q60744302 Whereas (undated and little known (1 sitelinks): a namesake)
+        c01-p03: [Whereas], on the twenty-second day of September, in t…

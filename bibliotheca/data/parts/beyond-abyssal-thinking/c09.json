@@ -1,0 +1,258 @@
+{
+ "slug": "beyond-abyssal-thinking",
+ "chapter": 9,
+ "lang": "pt",
+ "dir": "ltr",
+ "marks": "none",
+ "originals": {
+  "c09-p01": "A ecologia de saberes não concebe os conhecimentos em abstracto, mas antes como práticas de conhecimento que possibilitam ou impedem certas intervenções no mundo real. Um pragmatismo epistemológico é, acima de tudo, justificado pelo facto de as experiências de vida dos oprimidos lhes serem inteligíveis por via de uma epistemologia das consequências. No mundo em que vivem, as consequências vêm sempre primeiro que as causas.",
+  "c09-p02": "A ecologia de saberes assenta na ideia pragmática de que é necessária uma reavaliação das intervenções e relações concretas na sociedade e na natureza que os diferentes conhecimentos proporcionam. Centra-se, pois, nas relações entre saberes, nas hierarquias que se geram entre eles, uma vez que nenhuma prática concreta seria possível sem estas hierarquias. Contudo, em lugar de subscrever uma hierarquia única, universal e abstracta entre os saberes, a ecologia de saberes favorece hierarquias dependentes do contexto, à luz dos resultados concretos pretendidos ou atingidos pelas diferentes formas de saber. Hierarquias concretas emergem do valor relativo de intervenções alternativas no mundo real.",
+  "c09-p03": "Entre os diferentes tipos de intervenção pode existir complementaridade ou contradição.[^51] Sempre que há intervenções no real que podem, em teoria, ser levadas a cabo por diferentes sistemas de conhecimento, as escolhas concretas das formas de conhecimento a privilegiar devem ser informadas pelo princípio de precaução, que, no contexto da ecologia de saberes, deve formular-se assim: deve dar-se preferência às formas de conhecimento que garantam a maior participação dos grupos sociais envolvidos na concepção, na execução, no controlo e na fruição da intervenção.",
+  "c09-p04": "O exemplo seguinte ilustra bem os perigos de substituir um tipo de conhecimento por outro com base em hierarquias abstractas. Nos anos de 1960, os sistemas milenares de irrigação dos campos de arroz da ilha de Bali, na Indonésia, foram substituídos por sistemas científicos de irrigação, promovidos pelos prosélitos da revolução verde. Os sistemas tradicionais de irrigação assentavam em conhecimentos hidrológicos, agrícolas e religiosos ancestrais, e eram administrados por sacerdotes de um templo hindu-budista dedicado a Dewi-Danu, a deusa do lago. Foram substituídos precisamente por serem considerados produtos da magia e da superstição, derivados do que foi depreciativamente designado como “culto do arroz”.",
+  "c09-p05": "Acontece que a substituição teve resultados desastrosos para a cultura do arroz com decréscimos nas colheitas para mais de metade. Os maus resultados repetiram-se nas colheitas seguintes e foram tão desastrosos que os sistemas científicos tiveram de ser abandonados e os sistemas tradicionais repostos (Lansing, 1987, 1991; Lansing e Kremer, 1993). Este caso ilustra a importância do princípio da precaução quando lidamos com uma possível complementaridade ou contradição entre diferentes tipos de conhecimento. É que, além do mais, a suposta incompatibilidade entre dois sistemas de conhecimento (o religioso e o científico) para a realização da mesma intervenção (a irrigação dos campos de arroz) foi o resultado de uma má avaliação (má ciência) provocada precisamente por juízos abstractos baseados na superioridade abstracta do conhecimento científico.",
+  "c09-p06": "Trinta anos depois da desastrosa intervenção técnico-científica, a modelação computacional – uma área das novas ciências ou ciências da complexidade – veio demonstrar que as sequências da água geridas pelos sacerdotes da deusa Dewi-Danu eram os mais eficientes possíveis, mais eficientes, portanto, do que as do sistema científico de irrigação ou qualquer outro (Lansing e Kremer, 1993).",
+  "c09-n07": "A prevalência dos juízos cognitivos ao levar a cabo uma determinada prática de conhecimento não choca com a prevalência dos juízos ético-políticos na decisão a favor de um determinado tipo de intervenção real que esse conhecimento específico possibilita em detrimento de intervenções alternativas possibilitadas por conhecimentos alternativos."
+ },
+ "notes": {
+  "c09-p01": [
+   "“Knowledges” stands here for “conhecimentos”. The paper has two words, “saberes” and “conhecimentos”, where English has one; the Portuguese is shown where it matters which word stands behind the English.",
+   "“Impedem” is given as “prevent”. It can also mean “hinder”.",
+   "“Um pragmatismo epistemológico” has the indefinite article in the Portuguese, and the English keeps it."
+  ],
+  "c09-p02": [
+   "“Proporcionam” is given as “afford”: to provide, to make available. This is the English of unit u08 for the same verb. It is kept apart from “possibilitam” (make possible) in passage 1.",
+   "This passage uses both Portuguese words for knowledge: “conhecimentos” in its first sentence, “saberes” in the second and third. Both are “knowledges”. “Formas de saber” is “forms of knowledge”, with the English singular."
+  ],
+  "c09-p03": [
+   "The call [^51] is note 51, given in passage 7.",
+   "The second sentence of the Portuguese is long and is given as two English sentences. The break is at “que, no contexto da ecologia de saberes, deve formular-se assim”; “this principle” stands for the Portuguese “que” (which).",
+   "“Intervenções no real” is literally “interventions in the real”. It means the same as “intervenções no mundo real” (interventions in the real world) in passages 1 and 2.",
+   "The precautionary principle is, in its usual sense, an approach of caution towards activities that may cause harm when scientific knowledge about them is lacking (English Wikipedia, “Precautionary principle”, revision 1392917767, read 23 December 2026: https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Crevisions&rvprop=ids&exintro=1&explaintext=1&redirects=1&titles=Precautionary_principle&format=json). The author gives it a formulation of his own here. The source has “princípio de precaução” in this passage and “princípio da precaução” in passage 5; both are “precautionary principle”.",
+   "“Devem” and “deve” are given as “should” three times. The Portuguese verb can also be read as the stronger “must”.",
+   "“Fruição” is given as “enjoyment”: having the use and the benefit of something. It is not English “fruition”.",
+   "The Portuguese does not settle whether “na concepção, na execução, no controlo e na fruição” goes with “participação” (participation in the design and so on) or with “envolvidos” (the groups involved in the design and so on). The English word order leaves both readings open, as the Portuguese does."
+  ],
+  "c09-p04": [
+   "“Milenares” is literally “a thousand years old or more” and is also used loosely for “very old”. The author gives no date, so “age-old” is used and the Portuguese is shown. English Wikipedia calls the traditional Balinese irrigation system “subak” and says it was developed in the ninth century (“Subak (irrigation)”, revision 1369620133, read 23 December 2026: https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Crevisions&rvprop=ids&exintro=1&explaintext=1&redirects=1&titles=Subak_(irrigation)&format=json). The author does not use the word “subak”.",
+   "“Nos anos de 1960” (in the 1960s) is the author’s date and is given as the source has it. It was not checked against the works by Lansing cited in passage 5, which were not opened.",
+   "The green revolution: a period in which the transfer of farming technology (high-yielding cereal varieties, chemical fertilisers, pesticides, controlled irrigation) brought a large rise in crop yields (English Wikipedia, “Green Revolution”, revision 1391602579, read 23 December 2026: https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Crevisions&rvprop=ids&exintro=1&explaintext=1&redirects=1&titles=Green_Revolution&format=json). The source writes it without capital letters and the English does the same.",
+   "“Prosélitos” is given by its English cognate “proselytes”: converts, and so keen followers of a cause. The author’s tone is ironic; he borrows a religious word for the promoters of the scientific systems.",
+   "Dewi-Danu is written with a hyphen in the source and is kept so. English Wikipedia writes “Dewi Danu” and describes her as the water goddess of the Balinese Hindus (“Dewi Danu”, revision 1389762596, read 23 December 2026: https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Crevisions&rvprop=ids&exintro=1&explaintext=1&redirects=1&titles=Dewi_Danu&format=json).",
+   "The author names neither the temple nor the lake, so the temple is not identified here. English Wikipedia has a page on one temple in Bali, Pura Ulun Danu Batur, which it says is dedicated to the god Vishnu and to Dewi Danu as goddess of Lake Batur (revision 1376845324, read 23 December 2026: https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Crevisions&rvprop=ids&exintro=1&explaintext=1&redirects=1&titles=Pura_Ulun_Danu_Batur&format=json). Whether that is the temple the author means, the source does not say. “Hindu-Buddhist” (hindu-budista) is the author’s description of it.",
+   "“Culto do arroz” stands in quotation marks in the source as a name that others gave to the traditional system. The author gives it in Portuguese; “rice cult” is translated from his Portuguese, and the original wording was not looked for."
+  ],
+  "c09-p05": [
+   "Doubtful reading of a quantity: the source has “com decréscimos nas colheitas para mais de metade”, word for word “with decreases in the harvests to more than half”. The likely meaning is that the harvests fell by more than half, and the English says so with the mark ⟨?by⟩. Read strictly, “para” (to) would mean that the harvests fell to a level of more than half of what they had been. The source gives no figure, and the works cited were not opened to settle it.",
+   "“Cultura do arroz” is the growing of rice, not “rice culture” in the sense of a way of life. In the Portuguese it stands close to “culto do arroz” (rice cult) at the end of passage 4.",
+   "The works cited are, in the paper’s own list of references: J. Stephen Lansing, “Balinese ‘Water Temples’ and the Management of Irrigation”, American Anthropologist, 89(2), 1987, 326-341; J. Stephen Lansing, Priests and Programmers: Technologies of Power in the Engineered Landscape of Bali, Princeton: Princeton UP, 1991; J. Stephen Lansing and James N. Kremer, “Emergent Properties of Balinese Water Temples: Coadaptation on a Rugged Fitness Landscape”, American Anthropologist, 95(1), 1993, 97-114. None of them was opened for this translation.",
+   "J. Stephen Lansing (born 1950) is an American anthropologist and complexity scientist, known for his research in Bali (English Wikipedia, “J. Stephen Lansing”, revision 1388654666, read 23 December 2026: https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Crevisions&rvprop=ids&exintro=1&explaintext=1&redirects=1&titles=J._Stephen_Lansing&format=json). James N. Kremer is not identified beyond his name in the list of references.",
+   "“É que, além do mais” opens the last sentence as an added reason; it is given as “For, on top of this”.",
+   "“Má avaliação” is “bad assessment”, in line with “reassessment” for “reavaliação” in passage 2. The author’s round brackets are kept; the Portuguese inside them is shown in square brackets. The round brackets of “(má avaliação)” just before them are VM’s, showing the Portuguese at first use as in the rest of the unit; units u02, u03 and u11 likewise set VM’s Portuguese in round brackets just before the author’s own."
+  ],
+  "c09-p06": [
+   "“Trinta anos depois” (thirty years after) is the author’s figure and is given as the source has it. The work he cites for the finding is dated 1993.",
+   "The source sets “uma área das novas ciências ou ciências da complexidade” between dashes; the English uses commas.",
+   "“Veio demonstrar” is literally “came to demonstrate”; it is given as “showed”.",
+   "“Sequências da água” is literally “sequences of the water”. The author does not explain the phrase; it is taken to mean the order and timing in which water was let on to the fields.",
+   "A slip in the source: “as sequências da água … eram os mais eficientes possíveis” has the masculine “os” where the feminine noun “sequências” needs “as”. The source is left as it is. The meaning is not in doubt. The print PDF has the same wording, so this is not a conversion error. The slip was noticed during translation and is not in the list of slips in Vitruvian Manager's note on the source.",
+   "Lansing and Kremer, 1993: see the notes to passage 5."
+  ],
+  "c09-n07": [
+   "This is the author’s note 51, called in passage 3 after “complementarity or contradiction”.",
+   "“Prevalência” is given as “predominance”: the fact of prevailing, of carrying more weight. English “prevalence” now mostly means how common something is, so it is avoided.",
+   "“Em detrimento de” (at the expense of) goes with “decisão a favor de”: the decision is for one type of intervention and against the alternatives. The comma before “at the expense of” is added in the English to make this plain; the Portuguese has none. The relative clause “que esse conhecimento específico possibilita” (which that specific knowledge makes possible) picks out the type of intervention, and it is kept restrictive: it is given without commas as “made possible by that specific knowledge”, in the same form as “possibilitadas” (made possible) later in the sentence."
+  ]
+ },
+ "extras": {
+  "c09-p01": {
+   "kind": "para",
+   "para": 46,
+   "printPage": "28",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c09-p02": {
+   "kind": "para",
+   "para": 47,
+   "printPage": "28",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c09-p03": {
+   "kind": "para",
+   "para": 47,
+   "printPage": "28-29",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c09-p04": {
+   "kind": "para",
+   "para": 48,
+   "printPage": "29",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c09-p05": {
+   "kind": "para",
+   "para": 48,
+   "printPage": "29",
+   "doubtMarks": 1,
+   "gapMarks": 0
+  },
+  "c09-p06": {
+   "kind": "para",
+   "para": 48,
+   "printPage": "29",
+   "doubtMarks": 0,
+   "gapMarks": 0
+  },
+  "c09-n07": {
+   "kind": "note",
+   "note": "51",
+   "printPage": "28",
+   "doubtMarks": 0,
+   "gapMarks": 0,
+   "calledIn": "c09-p03"
+  }
+ },
+ "glossary": [
+  {
+   "original": "ecologia de saberes",
+   "reading": "ecologia de saberes",
+   "english": "ecology of knowledges",
+   "why": "As in unit u00. The author’s coined term; the plural “saberes” is the point, so the unusual English plural is kept."
+  },
+  {
+   "original": "saberes; conhecimentos",
+   "reading": "saberes; conhecimentos",
+   "english": "knowledges",
+   "why": "As in unit u00: two Portuguese words, one English word. Both occur in this unit and the Portuguese is shown at first use of each. “Formas de saber” and “formas de conhecimento” are both “forms of knowledge”; “sistemas de conhecimento” is “systems of knowledge”; “tipo de conhecimento” is “type of knowledge”."
+  },
+  {
+   "original": "práticas de conhecimento; prática de conhecimento",
+   "reading": "práticas de conhecimento",
+   "english": "practices of knowledge; practice of knowledge",
+   "why": "As in unit u08. Knowledge taken as something done, with effects in the world, and not as abstract content."
+  },
+  {
+   "original": "intervenções no mundo real; intervenções no real",
+   "reading": "intervenções no mundo real",
+   "english": "interventions in the real world; interventions in reality",
+   "why": "As in unit u08. What a knowledge allows people to do in the world. The two Portuguese forms mean the same; “no real” is literally “in the real”."
+  },
+  {
+   "original": "pragmatismo epistemológico",
+   "reading": "pragmatismo epistemológico",
+   "english": "epistemological pragmatism",
+   "why": "Word for word: judging knowledges by what they do. The subsection’s title has “pragmática”, given as “pragmatics” (the English the source file’s own title line gives)."
+  },
+  {
+   "original": "epistemologia das consequências",
+   "reading": "epistemologia das consequências",
+   "english": "epistemology of consequences",
+   "why": "The author’s phrase, word for word: a theory of knowledge that starts from consequences, because for the oppressed consequences come before causes."
+  },
+  {
+   "original": "hierarquias dependentes do contexto; hierarquia única, universal e abstracta; hierarquias concretas; hierarquias abstractas",
+   "reading": "hierarquias dependentes do contexto",
+   "english": "context-dependent hierarchies; a single, universal and abstract hierarchy; concrete hierarchies; abstract hierarchies",
+   "why": "Word for word. The contrast between “abstract” and “concrete” runs through the whole unit, so the two adjectives are never varied."
+  },
+  {
+   "original": "princípio de precaução; princípio da precaução",
+   "reading": "princípio de precaução",
+   "english": "precautionary principle",
+   "why": "The established English name of the principle. The source has both forms, with “de” and with “da”; they are not told apart in English. The author gives the principle his own formulation in passage 3."
+  },
+  {
+   "original": "proporcionar (proporcionam)",
+   "reading": "proporcionar",
+   "english": "to afford",
+   "why": "As in unit u08: to provide, to make available. Kept apart from “possibilitar” (to make possible)."
+  },
+  {
+   "original": "possibilitar; impedir (possibilitam ou impedem)",
+   "reading": "possibilitar; impedir",
+   "english": "to make possible; to prevent",
+   "why": "“Prevent” for “impedir” is the English of unit u08; “hinder” is also possible. In note 51 (passage 7) “possibilita” and “possibilitadas” are both given as “made possible”."
+  },
+  {
+   "original": "fruição",
+   "reading": "fruição",
+   "english": "enjoyment",
+   "why": "Having the use and the benefit of something. English “fruition” means something else and is avoided."
+  },
+  {
+   "original": "reavaliação; avaliação",
+   "reading": "reavaliação; avaliação",
+   "english": "reassessment; assessment",
+   "why": "One English root for both, so that “má avaliação” (bad assessment) in passage 5 answers “reavaliação” (reassessment) in passage 2. Unit u08 also has “assessment” for “avaliação”."
+  },
+  {
+   "original": "milenares",
+   "reading": "milenares",
+   "english": "age-old",
+   "why": "Literally “a thousand years old or more”, also used loosely for “very old”. The author gives no date, so no number is put into the English."
+  },
+  {
+   "original": "prosélitos",
+   "reading": "prosélitos",
+   "english": "proselytes",
+   "why": "The English cognate: converts, keen followers of a cause. A religious word used ironically of the promoters of the green revolution."
+  },
+  {
+   "original": "revolução verde",
+   "reading": "revolução verde",
+   "english": "green revolution",
+   "why": "The established English name; lower case as in the source."
+  },
+  {
+   "original": "culto do arroz",
+   "reading": "culto do arroz",
+   "english": "rice cult",
+   "why": "Word for word, from the author’s Portuguese. A name given disparagingly by others to the traditional system."
+  },
+  {
+   "original": "cultura do arroz",
+   "reading": "cultura do arroz",
+   "english": "rice growing",
+   "why": "“Cultura” here is cultivation, not culture."
+  },
+  {
+   "original": "juízos abstractos; juízos cognitivos; juízos ético-políticos",
+   "reading": "juízos",
+   "english": "abstract judgements; cognitive judgements; ethical-political judgements",
+   "why": "Word for word, with the British spelling “judgements”. “Ethical-political” is the English of unit u08 for “ético-político” and keeps the author’s compound as one adjective."
+  },
+  {
+   "original": "prevalência",
+   "reading": "prevalência",
+   "english": "predominance",
+   "why": "The fact of prevailing. English “prevalence” now mostly means how common something is."
+  },
+  {
+   "original": "intervenção técnico-científica",
+   "reading": "intervenção técnico-científica",
+   "english": "techno-scientific intervention",
+   "why": "The usual English form of the compound “técnico-científico”."
+  },
+  {
+   "original": "modelação computacional",
+   "reading": "modelação computacional",
+   "english": "computer modelling",
+   "why": "The plain English name; “computational modelling” would also do."
+  },
+  {
+   "original": "ciências da complexidade; novas ciências",
+   "reading": "ciências da complexidade",
+   "english": "sciences of complexity; new sciences",
+   "why": "As in unit u08. “Complexity sciences” is the more usual English order, but one English is kept for the term across the paper."
+  },
+  {
+   "original": "sequências da água",
+   "reading": "sequências da água",
+   "english": "water sequences",
+   "why": "Literally “sequences of the water”; the author does not explain it. Taken as the order and timing in which water was let on to the fields."
+  }
+ ]
+}

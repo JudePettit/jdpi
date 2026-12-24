@@ -1,0 +1,24 @@
+The Atlantic Charter: Joint Statement by President Roosevelt and Prime Minister Churchill (14 August 1941): the cast — 6 names the lake does not know, seen at least twice (Wikidata: 0 requests, 57 answers from the cache)
+  resolved 3 into 3 records: 3 auto (fed to the lake), 0 review (fed once a human flips them); 1 unresolved; 2 skipped by the overrides
+  threshold 0.75; 5 overrides; era 1941–1941, names bound to 1941 (1941 for a name only a note uses)
+
+Auto: fed to the lake: 3
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.39  Q207637    null                     Lease-Lend Act (1)                              Lend-Lease — United States foreign policy during World War II
+  0.52  Q417633    null                     self government (1)                             self-governance — self-governance of professions or industries, including unions, and formal or in
+  0.61  Q2483208   null                     social security (1)                             social security — action programs of government intended to promote the welfare of the population 
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 2, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Lease-Lend Act": 'Q207637', // Lend-Lease (in the shelf)
+  "self government": 'Q417633', // self-governance (in the shelf)
+
+Skipped by the overrides: 2
+  "President" (4) → Q34296 Woodrow Wilson: a title (the President of the United States, Roosevelt in 1941), not Woodrow Wilson
+  "His Majesty" (2) → Q62378 Tower of London: "His Majesty's Government in the United Kingdom": the King's government, not the Tower of London
+
+Unresolved: 1
+  "Prime Minister" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p02: …y the President of the United States and the [Prime Minister] of Great Britain is released for the informa…

@@ -350,6 +350,11 @@ test('page: Augmented Books’ book side lists what the book is a source on, its
     // on the shelf since the owner's decision of 5 December 2026 (the hold dropped)
     'xunzi-four-chapters': 'source links for translated books are not made in step 4',
     'salt-and-iron-1': 'source links for translated books are not made in step 4',
+    // on the shelf since 23 December 2026 (BI-36)
+    'weber-politik-als-beruf': 'source links for translated books are not made in step 4',
+    'weber-wissenschaft-als-beruf': 'source links for translated books are not made in step 4',
+    'zhenla-fengtu-ji': 'source links for translated books are not made in step 4',
+    'beyond-abyssal-thinking': 'source links for translated books are not made in step 4',
   };
   for (const [slug, why] of Object.entries(NO_LINKS_YET)) {
     const b = shelf.books.find(x => x.slug === slug);

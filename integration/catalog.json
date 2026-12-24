@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T12:04:16.450Z",
+  "generated": "2026-12-24T14:58:13.662Z",
   "name": "Vitruvian Manager data catalogue",
   "publisher": "JDP-Iq",
   "description": "Every public dataset in Vitruvian Manager (VM, by JDP-Iq), with its fields, size, licence and sources. Read-only; no keys. Files are static JSON on this site; the MCP server (/mcp) and the JSON API (/api/v1/) query them with row and size caps.",
@@ -1137,16 +1137,16 @@
           "description": "Soft-news class when the story is not hard news: s sport, e entertainment, l lifestyle; absent for news"
         }
       ],
-      "rows": 6270,
+      "rows": 6098,
       "licence": "Headlines, standfirsts and links © their publishers, quoted for reference; selection and metadata © JDP-Iq.",
       "sources": [
         "RSS and Atom feeds of the publishers listed in intelligence-briefing-sources",
         "Political positions: AllSides Media Bias Ratings, otherwise Media Bias/Fact Check, adjusted to five steps"
       ],
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "refresh": "twice daily",
       "page": "q/briefing.html",
-      "bytes": 2730389
+      "bytes": 2649938
     },
     {
       "id": "intelligence-briefing-sources",
@@ -1211,10 +1211,10 @@
         "Media Bias/Fact Check",
         "The publishers' own feeds"
       ],
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "refresh": "twice daily",
       "page": "q/briefing.html",
-      "bytes": 2730389
+      "bytes": 2649938
     },
     {
       "id": "daily-synopsis-stories",

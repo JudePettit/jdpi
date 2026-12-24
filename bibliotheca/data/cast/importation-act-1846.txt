@@ -1,0 +1,107 @@
+The Importation Act 1846 (26 June 1846): the cast — 46 names the lake does not know, seen at least twice (Wikidata: 0 requests, 387 answers from the cache)
+  resolved 13 into 13 records: 0 auto (fed to the lake), 13 review (fed once a human flips them); 33 unresolved; 0 skipped by the overrides
+  threshold 0.75; 0 overrides; era 1846–1849, names bound to 1849 (1846 for a name only a note uses)
+
+Auto: fed to the lake: 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Review: not fed until a human flips them (overrides): 13
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.72  Q11438     polity                   Amount (8)                                      solid — solid matter; matter which does not deform easily under pressure
+        the name is one word of its name; undated; 141 sitelinks; 8 mentions; no other candidate
+  0.74  Q49218     polity       1788–       Flour (7)                                       Rochester — county seat of Monroe County, New York, United States
+        the name is one word of its name; 1788–, in the era 1846–1849; 104 sitelinks; 7 mentions; next: Q1087023 Floure
+  0.69  Q1114551   place                    Corn (4)                                        Corn — commune in Lot, France
+        the name is its label; undated; 39 sitelinks; 4 mentions; next: Q23148 Cornwall; held: a one-word name for an item known to 39 sites
+  0.66  Q217002    place                    Bear (3)                                        Bégard — commune in Côtes-d'Armor, France
+        the name is one of its aliases; undated; 48 sitelinks; 3 mentions; next: Q213763 Béarn
+  0.60  Q8017429   person       1755–1828   Bigg (3)                                        William Redmore Bigg — English painter (1755-1828)
+        the name is one of its aliases; 1755–1828, before the era; 2 sitelinks; 3 mentions; next: Q2224167 Biggleswade; held: Q2224167 Biggleswade is close behind; a one-word name for an item known to 2 sites
+  0.42  Q740730    place                    Grain (3)                                       Grainville-Langannerie — commune in Calvados, France
+        only the start of its name matches; undated; 44 sitelinks; 3 mentions; next: Q386227 Grainville-la-Teinturière; held: only the start of its name matches; Q386227 Grainville-la-Teinturière is close behind
+  0.53  Q381340    place        1836–       Meal (3)                                        Mealhada — municipality in Aveiro District, Portugal
+        only the start of its name matches; 1836–, in the era 1846–1849; 37 sitelinks; 3 mentions; next: Q52222 Méallet; held: only the start of its name matches; a one-word name for an item known to 37 sites
+  0.69  Q2038122   place                    Pease (3)                                       Pease — human settlement in Mille Lacs County, Minnesota, United States of America
+        the name is its label; undated; 35 sitelinks; 3 mentions; next: Q8010901 William Harper Pease; held: a one-word name for an item known to 35 sites
+  0.54  Q45        polity       1139–       Port (3)                                        Portugal — country in Southwestern Europe
+        only the start of its name matches; 1139–, in the era 1846–1849; 372 sitelinks; 3 mentions; next: Q326776 Port; held: only the start of its name matches; Q326776 Port is close behind
+  0.75  Q1379757   polity       1660–       Rye (3)                                         Rye — city in Westchester County, New York, United States
+        the name is its label; 1660–, in the era 1846–1849; 41 sitelinks; 3 mentions; next: Q523619 Rye; held: Q523619 Rye is close behind
+  0.64  Q575315    polity       1831–       Wheat (3)                                       Wheaton — city and county seat of DuPage County, Illinois, United States
+        only the start of its name matches; 1831–, in the era 1846–1849; 46 sitelinks; 3 mentions; no other candidate; held: only the start of its name matches
+  0.67  Q209312    war          1806–1812   Eighth (2)                                      Eighth Russo-Turkish War — 1806-12 conflict between the Russian and Ottoman Empires
+        the name is one word of its name; 1806–1812, before the era; 45 sitelinks; 2 mentions; no other candidate
+  0.53  Q1626253   place                    Rate (2)                                        Ratenelle — commune in Saône-et-Loire, France
+        only the start of its name matches; undated; 33 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 33 sites
+
+Book-only names: 0, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+
+Skipped by the overrides: 0
+
+Unresolved: 33
+  "Act" (17): no candidate fits: Q3258 Australian Capital Territory (first dated 1911, after 1849)
+        c01-p03: An [Act] to amend the Laws relating to the Importatio…
+  "Quarter" (9): no candidate fits: Q7269242 Quarter (undated and little known (7 sitelinks): a namesake)
+        c01-v05: …, Oats, Rye, Pease, and Beans,     For every [Quarter]   One Shilling;     and so in proportion for…
+  "Manner" (7): no candidate fits: Q700436 Josef Manner & Comp AG (first dated 1890, after 1849)
+        c01-p07: …cted, paid, and applied in such and the same [Manner] in all respects as that in which the Duties …
+  "Beans" (4): no candidate fits: Q2892832 Beans (first dated 1971, after 1849)
+        c01-v05: … Barley, Bear or Bigg, Oats, Rye, Pease, and [Beans],     For every Quarter   One Shilling;     a…
+  "Pounds" (4): no candidate fits: Q673454 Poundstock (undated and little known (16 sitelinks): a namesake); Q4910536 Bill Pounds (first dated 1878, after 1849); Q24661775 Poundstock Castle (undated and little known (1 sitelinks): a namesake)
+        c02-p14: …ery Barrel, being One hundred and ninety-six [Pounds], A Duty equal in Amount to the Duty payable …
+  "Prices" (4): no candidate fits: Q100162771 Prices Act 1974 (undated and little known (0 sitelinks): a namesake)
+        c01-p09: IV. And be it enacted, That the average [Prices], both weekly and aggregate, of all British C…
+  "Session" (4): Wikidata has no item of that name
+        c01-p04: WHEREAS an Act was passed in the [Session] of Parliament held in the Fifth and Sixth Ye…
+  "An Act" (3): no candidate fits: Q719883 Statute of Westminster 1931 (first dated 1931, after 1849); Q868884 Constitution Act, 1867 (first dated 1867, after 1849); Q4824826 Civil Partnership Act 2004 (undated and little known (3 sitelinks): a namesake)
+        c01-p04: … the Reign of Her present Majesty, intituled [An Act] to amend the Laws for the Importation of Cor…
+  "Barley" (3): no candidate fits: Q4861153 Barley (undated and little known (13 sitelinks): a namesake); Q2207274 Barleythorpe (undated and little known (12 sitelinks): a namesake); Q2885930 Bartholomew Blair (undated and little known (0 sitelinks): a namesake)
+        c01-v05: Upon all Wheat, [Barley], Bear or Bigg, Oats, Rye, Pease, and Beans, …
+  "Barley Meal" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-v06: Upon all Wheat Meal and Flour,     [Barley Meal],     Oatmeal,     Rye Meal and Flour,     Pe…
+  "Bean Meal" (3): Wikidata has no item of that name
+        c01-v06: …   Rye Meal and Flour,     Pea Meal, and     [Bean Meal],     For every Cwt.   Four-pence Halfpenny; …
+  "Home Consumption" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p04: …w payable upon the Importation and Entry for [Home Consumption] in the United Kingdom and in the Isle of Man…
+  "Importation" (3): no candidate fits: Q105802415 Importation and Exportation Act 1805 (undated and little known (1 sitelinks): a namesake); Q100164724 Importation of Milk Act 1983 (undated and little known (0 sitelinks): a namesake); Q105819046 Importation Act 1807 (undated and little known (0 sitelinks): a namesake)
+        c01-p04: …pedient that the Duties now payable upon the [Importation] and Entry for Home Consumption in the United…
+  "Law" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p03: …e up and published in the Manner required by [Law], shall be for every Quarter
+  "Oatmeal" (3): no candidate fits: Q5354044 Eldon Miller (first dated 1939, after 1849)
+        c01-v06: …l Wheat Meal and Flour,     Barley Meal,     [Oatmeal],     Rye Meal and Flour,     Pea Meal, and  …
+  "Oats" (3): no candidate fits: Q114270957 OATS research team (undated and little known (0 sitelinks): a namesake)
+        c01-v05: Upon all Wheat, Barley, Bear or Bigg, [Oats], Rye, Pease, and Beans,     For every Quarte…
+  "Pea Meal" (3): Wikidata has no item of that name
+        c01-v06: …al,     Oatmeal,     Rye Meal and Flour,     [Pea Meal], and     Bean Meal,     For every Cwt.   Fou…
+  "Rye Meal" (3): Wikidata has no item of that name
+        c01-v06: …and Flour,     Barley Meal,     Oatmeal,     [Rye Meal] and Flour,     Pea Meal, and     Bean Meal, …
+  "Schedule" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p04: …ing of this Act, the Duties set forth in the [Schedule] to this Act annexed, until the First Day of …
+  "Wheat Meal" (3): Wikidata has no item of that name
+        c01-v06: Upon all [Wheat Meal] and Flour,     Barley Meal,     Oatmeal,    …
+  "Whenever" (3): no candidate fits: Q7993070 Whenever (undated and little known (1 sitelinks): a namesake)
+        c02-p03: [Whenever] the average Price of Wheat, made up and publ…
+  "Barrel" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p14: For every [Barrel], being One hundred and ninety-six Pounds, A …
+  "Certificate" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p09: …sle of Man the aggregate average Prices, the [Certificate] of which shall have been last received previ…
+  "Collector" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p09: …previously to the passing of this Act by the [Collector] or other chief Officer of Customs at such Po…
+  "Cwt" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-v06: …  Pea Meal, and     Bean Meal,     For every [Cwt].   Four-pence Halfpenny;     and so in propo…
+  "Entry" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p04: … Duties now payable upon the Importation and [Entry] for Home Consumption in the United Kingdom a…
+  "Ninth Years of the Reign" (2): Wikidata has no item of that name
+        c01-p07: …Session of Parliament held in the Eighth and [Ninth Years of the Reign] of Her present Majesty, intituled An Act for…
+  "Officer of Customs" (2): Wikidata has no item of that name
+        c01-p09: … of this Act by the Collector or other chief [Officer of Customs] at such Port as by the said herein-before re…
+  "One" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p14: For every Barrel, being [One] hundred and ninety-six Pounds, A Duty equal …
+  "Price" (2): no candidate fits: Q482891 Price (first dated 1877, after 1849); Q3402843 Price (first dated 1926, after 1849); Q22112297 Roger D. Price (undated and little known (1 sitelinks): a namesake)
+        c01-p09: …, shall be taken to be the aggregate average [Price] by which the Duties hereby imposed shall be …
+  "Quantity" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-v05: …hilling;     and so in proportion for a less [Quantity]:
+  "Quantity of Two" (2): Wikidata has no item of that name
+        c02-p16: For every [Quantity of Two] hundred and seventeen and a Half Pounds, A D…
+  "Quarter of Barley" (2): Wikidata has no item of that name
+        c02-p12: …uty equal in Amount to the Duty payable on a [Quarter of Barley].

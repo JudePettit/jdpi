@@ -60,26 +60,9 @@
 // The Constitution of the Empire of Japan (step 8, the D3 order's third batch, 23 December 2026), the official translation
 // printed at Yokohama in 1889: {{anchor+|target|text}}, an article's heading that is also a link's target, is its text, and
 // {{Tooltip|text|tip}}, a date of the Meiji era with the transcriber's Western date as its tip, is the text the page prints.
-// The Declaration of Independence (step 8, the D3 order's first item, 20 December 2026), typed from the one image of the
-// engrossed copy ("United States Declaration of Independence.jpg", page 1): {{ls}}, the long s, is the s it is; {{gap}}
-// and {{nbsp}} a space; {{multicol}}, {{multicol-break}} and {{multicol-end}}, the columns its signatures stand in, break
-// paragraphs; {{xx-larger|…}}, {{bl|…}} and {{sup|…}} are their text; a link whose text holds a template ("W{{sup|m}}
-// Hooper") is read once the template is; and with wikisource.drawn true, the lines of underscores the clerk drew to fill
-// out a line are a paragraph's end after a full stop and a dash elsewhere (the entry's decision, its licence line).
-// The Constitution with the Bill of Rights (the same day), typed from the parchments' images in HTML tables and divisions:
-// with wikisource.html true, comments and anything styled display:none go, <dl>, <dt>, <dd>, <div> and <h1>-<h6> break
-// paragraphs and <span> and <sup> are dropped for their text; with wikisource.cells true, every table cell is a paragraph
-// (its attributes, before the last "|", go), and a cell of lines broken by <br> (a State's signatures) is a block of
-// lines; {{long s}} is s as {{ls}} is, {{brace2}} goes, and {{xxx-larger|…}} and {{small-caps|…}} are their text.
-// The Proclamation of the Irish Republic (the same day): {{nowrap|…}} is its text, {{em}}, an em space set before a
-// signer's name, a space, and {{clear}} breaks paragraphs. The Anglo-Irish Treaty (the same day, by webtext.mjs): {{left|…}}
-// is its text. The Treaty of Paris of 1783 (the same day): {{largeinitial|…}}, a large first letter, is its letter; {{inserted|…}}, a word the clerk wrote above
-// the line, is its word, and {{strikethrough|…}}, a word he struck out ("from henceforth immediately cease"), goes: it is not the treaty's.
-// The Declaration of Sentiments (the same day), from the History of Woman Suffrage: {{fs85|…}} is its text, and {{fs85/s}},
-// {{fs85/e}} (small type opened and closed) and {{anchor|…}} go.
-// The Treaty of Waitangi (the same day), its Waikato-Manukau sheet: {{strike|…}}, a chief's mark struck out of the sheet, goes as
-// the Treaty of Paris's struck words go; its page is the one image's own (wikisource.image, below).
-// The Treaty of Nanking (the same day): {{outdent|…}}, {{ditto|…}} and {{0|…}}, read where the template is.
+// George's Protection or Free Trade (24 December 2026), typed from the first edition of 1886: with wikisource.fractions
+// true, a fraction {{sfrac|…}} that has no character of its own ("9/10") is its figures with a slash, after a space
+// when a whole number stands before it ("87 1/2"); without it, as before, such a fraction stops the reader.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
 const UA = { 'User-Agent': 'PRP-Bibliotheca/1.0 (https://jdpi.pages.dev; bibliotheca/scripts/wikisource.mjs)' };
@@ -126,13 +109,15 @@ function sectionOf(text, name) {
 }
 
 /** A template's text: what it shows, its size, place and case aside. ({{xl}}, {{smallcaps}}, {{pbr}} and {{quote/s}},
- * {{quote/e}} since 23 December 2026, for the Supreme Court's opinions of Brown v. Board of Education.) */
-const LAST = new Set(['c', 'center', 'larger', 'x-larger', 'smaller', 'sc', 'sm', 'uc', 'fine block', 'smaller block', 'dent', 'hi', 'left margin', 'hanging indent', 'ditto bar', 'cursive', 'x-larger block', 'larger block', 'xx-larger', 'bl', 'sup', 'xxx-larger', 'small-caps', 'nowrap', 'left', 'largeinitial', 'inserted', 'fs85', 'xl', 'smallcaps', 'xx-larger', 'bl', 'sup', 'xxx-larger', 'small-caps', 'nowrap', 'left', 'largeinitial', 'inserted', 'fs85']);
-const BREAK = new Set(['nop', 'pbr', 'quote/s', 'quote/e', 'dhr', 'separator', 'rule', 'plainlist/s', 'plainlist/e', 'div col', 'div col end', 'center block/e', 'block center/s', 'block center/e', 'smaller block/s', 'smaller block/e', 'multicol', 'multicol-break', 'multicol-end', 'clear']);
+ * {{quote/e}} since 23 December 2026, for the Supreme Court's opinions of Brown v. Board of Education; {{asc}}, all small
+ * capitals, since 24 December 2026, for the dedication of George's Protection or Free Trade.) */
+const LAST = new Set(['c', 'center', 'larger', 'x-larger', 'smaller', 'sc', 'sm', 'uc', 'fine block', 'smaller block', 'dent', 'hi', 'left margin', 'hanging indent', 'ditto bar', 'cursive', 'x-larger block', 'larger block', 'xx-larger', 'bl', 'sup', 'xxx-larger', 'small-caps', 'nowrap', 'left', 'largeinitial', 'inserted', 'fs85', 'xl', 'smallcaps', 'asc']);
+const BREAK = new Set(['fine block/s', 'fine block/e', 'nop', 'pbr', 'quote/s', 'quote/e', 'dhr', 'separator', 'rule', 'plainlist/s', 'plainlist/e', 'div col', 'div col end', 'center block/e', 'block center/s', 'block center/e', 'smaller block/s', 'smaller block/e', 'multicol', 'multicol-break', 'multicol-end', 'clear']);
 const GONE = new Set(['ts', 'nopt', 'brace table parameters', 'brace2']); // the dress of a table (brace2: a brace drawn round a cell's lines)
 const HALVES = { '1/2': '½' };
 const HEAD = '\u0005', HEAD_END = '\u0006'; // round a centred block
-function template(inner, { headings = null } = {}) {
+function template(inner, opts = {}) {
+  const { headings = null } = opts;
   const [name, ...args] = inner.split('|'), key = name.trim().toLowerCase();
   if (headings === 'line' && (key === 'c' || key === 'center')) return `\n\n${HEAD}${args.at(-1)}${HEAD_END}\n\n`;
   if (LAST.has(key)) return args.at(-1);
@@ -166,6 +151,7 @@ function template(inner, { headings = null } = {}) {
   if (key === 'sfrac') {
     const [whole, over, under] = args.length === 3 ? args : args.length === 2 ? ['', ...args] : ['', '1', args[0]];
     const set = HALVES[`${over}/${under}`];
+    if (!set && opts.fractions) return `${whole}${whole ? ' ' : ''}${over}/${under}`;
     if (!set) throw new Error(`Wikisource: the fraction {{${inner}}} is not one this reader knows`);
     return whole + set;
   }
@@ -174,6 +160,17 @@ function template(inner, { headings = null } = {}) {
   // a list set in columns, its first column's lines and then its second's
   if (key === 'columns') return `\n\n${args.filter(a => /^\s*col\d=/.test(a)).flatMap(a => a.replace(/^\s*col\d=/, '').split('\n')).map(l => l.trim()).filter(Boolean).map(l => `*${l.replace(/^[:*]\s*/, '')}`).join('\n')}\n\n`;
   if (BREAK.has(key)) return '\n\n';
+  // Protection or Free Trade (24 December 2026): {{ah|wide|spread}}, a hyphen at a line's end that the typists read as
+  // no part of the word, is the word they read ("widespread"); {{peh}}, a hyphen at a page's end that is the word's own,
+  // is a hyphen (the fix list joins the halves); {{longdash}}, the long rule the edition sets for a word left unsaid
+  // ("Free Trade or ——!") or for a pause, two em dashes; {{fqm}}, a quotation mark set out in the margin before a
+  // poem's first line, the mark; {{ppoem|…}}, lines of verse, each a line of its own indented four spaces (stanza(),
+  // below); {{sfrac|9|10}}, a fraction the halves do not have, its figures with a slash after a space
+  if (key === 'ah') return args.join('');
+  if (key === 'peh') return '-';
+  if (key === 'longdash') return '——';
+  if (key === 'fqm') return args[0] ?? '"';
+  if (key === 'ppoem') return `\n\n${args.filter(a => !/^\s*[a-z]+\s*=/.test(a)).join('|').split('\n').map(l => l.trim()).filter(Boolean).map(l => VERSE_GAP + l).join(VERSE_LINE)}\n\n`;
   if (key === 'hws' || key === 'hyphenated word start') return args[1]; // a word broken over two pages: whole on the first,
   if (key === 'hwe' || key === 'hyphenated word end') return ''; // and not again on the second
   if (key === 'sic') return args[1] ?? ''; // (a bare {{sic}} only marks the word before it)
@@ -182,7 +179,9 @@ function template(inner, { headings = null } = {}) {
   if (key === "'") return "'"; // an apostrophe set apart from the italics that follow it (the Junius Pamphlet: {{'}}''Die Sedanfeier …'')
   if (key === '...') return '. . .'; // the spaced ellipsis the template shows (the same, a quotation cut short)
   // ({{quote|…}}, a passage the Supreme Court's opinions quote set apart: Brown v. Board of Education, 23 December 2026)
-  if (key === 'block right' || key === 'blockquote' || key === 'center block' || key === 'quote') return `\n\n${args.filter(a => !/^\s*[a-z]+\s*=/.test(a)).join('|')}\n\n`;
+  // ({{ph|class=chapter-title|Chapter I.}}, a heading of the page set on a line of its own: Protection or Free Trade,
+  // 24 December 2026)
+  if (key === 'block right' || key === 'blockquote' || key === 'center block' || key === 'quote' || key === 'ph') return `\n\n${args.filter(a => !/^\s*[a-z]+\s*=/.test(a)).join('|')}\n\n`;
   throw new Error(`Wikisource: the template {{${inner.slice(0, 60)}}} is not one this reader knows`);
 }
 export function plain(wikitext, opts = {}) {
@@ -331,7 +330,7 @@ export function fromPages(pages, chapter, starts = new Set(), opts = {}) {
     if (held) { out.push(kept[+held[1]]); continue; }
     if (chapter.test(p)) setDown();
     const said = p.replace(/\s*\u0001(\d+)\u0002/g, (m, i) => { own.push(+i); return `[${own.length}]`; });
-    out.push(opts.verse ? stanza(said) : said);
+    out.push(opts.verse || said.includes(VERSE_LINE) ? stanza(said) : said);
   }
   setDown();
   return `${out.join('\n\n')}\n`;
@@ -350,7 +349,7 @@ export async function sourceOf(entry, file, { refresh = false } = {}) {
       return { ...p, n: ++at, text: section ? sectionOf(p.text, section) : p.text };
     });
   } else starts = new Set(w.pages.split(',').map(s => parseInt(s, 10)));
-  const text = fromPages(pages, entry.layout.opens, starts, { headings: w.headings, verse: w.verse, drawn: w.drawn, html: w.html, cells: w.cells });
+  const text = fromPages(pages, entry.layout.opens, starts, { headings: w.headings, verse: w.verse, drawn: w.drawn, html: w.html, cells: w.cells, fractions: w.fractions });
   writeFileSync(file, text);
   return text;
 }

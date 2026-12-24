@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T10:24:11.843Z",
+ "generated": "2026-12-24T11:51:04.922Z",
  "books": [
   {
    "slug": "the-prince",
@@ -115,6 +115,110 @@
     "volume": 2,
     "volumes": 2
    }
+  },
+  {
+   "slug": "principles-of-political-economy-and-taxation",
+   "title": "On the Principles of Political Economy, and Taxation",
+   "shelf": "books",
+   "author": "David Ricardo",
+   "translator": null,
+   "year": 1817,
+   "era": [
+    1815,
+    1817
+   ],
+   "words": 112582,
+   "chapters": 32,
+   "paragraphs": 838,
+   "terms": 1835,
+   "generated": "2026-12-24T11:50:42.212Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "essay-on-the-principle-of-population",
+   "title": "An Essay on the Principle of Population",
+   "shelf": "books",
+   "author": "Thomas Robert Malthus",
+   "translator": null,
+   "year": 1798,
+   "era": [
+    1798,
+    1798
+   ],
+   "words": 53085,
+   "chapters": 20,
+   "paragraphs": 364,
+   "terms": 504,
+   "generated": "2026-12-24T11:50:47.301Z",
+   "context": {
+    "kind": "sensitive",
+    "decided": "BI-32",
+    "lawChecked": null,
+    "describedAs": {
+     "text": "an argument for the gradual abolition of the poor laws",
+     "source": {
+      "name": "English Wikipedia, An Essay on the Principle of Population",
+      "url": "https://en.wikipedia.org/wiki/An_Essay_on_the_Principle_of_Population",
+      "read": "2026-12-24",
+      "locator": "Overview, Proposed solutions (Malthus proposed a gradual abolition of poor laws; revision 1391687117)"
+     }
+    }
+   },
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "theory-of-moral-sentiments",
+   "title": "The Theory of Moral Sentiments",
+   "shelf": "books",
+   "author": "Adam Smith",
+   "translator": null,
+   "year": 1759,
+   "era": [
+    1759,
+    1777
+   ],
+   "words": 115639,
+   "chapters": 47,
+   "paragraphs": 534,
+   "terms": 357,
+   "generated": "2026-12-24T11:50:53.285Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "protection-or-free-trade",
+   "title": "Protection or Free Trade",
+   "shelf": "books",
+   "author": "Henry George",
+   "translator": null,
+   "year": 1886,
+   "era": [
+    1776,
+    1886
+   ],
+   "words": 102400,
+   "chapters": 31,
+   "paragraphs": 790,
+   "terms": 2998,
+   "generated": "2026-12-24T11:50:58.872Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "importation-act-1846",
+   "title": "The Importation Act 1846 (26 June 1846)",
+   "shelf": "books",
+   "author": "The Parliament of the United Kingdom",
+   "translator": null,
+   "year": 1846,
+   "era": [
+    1846,
+    1849
+   ],
+   "words": 1240,
+   "chapters": 2,
+   "paragraphs": 35,
+   "terms": 58,
+   "generated": "2026-12-24T11:51:03.844Z",
+   "positionNone": "applies-none"
   },
   {
    "slug": "decline-and-fall-1",

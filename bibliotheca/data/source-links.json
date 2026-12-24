@@ -896,6 +896,214 @@
    "entry": true
   },
   {
+   "work": "principles-of-political-economy-and-taxation",
+   "wq": "Q1863109",
+   "part": null,
+   "subject": {
+    "q": "Q160270",
+    "label": "David Ricardo",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The book is Ricardo’s own: the title page of the first edition names him as its author, and in the preface he sets out what he means to do in it.",
+   "source": [
+    {
+     "book": "principles-of-political-economy-and-taxation",
+     "ch": 0
+    }
+   ],
+   "confidence": "high",
+   "why": "His own book, the work in which he set out his theory of rent, value and foreign trade.",
+   "judged": "2026-12-24",
+   "entry": true
+  },
+  {
+   "work": "essay-on-the-principle-of-population",
+   "wq": "Q851988",
+   "part": null,
+   "subject": {
+    "q": "Q13526",
+    "label": "Thomas Robert Malthus",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The essay is Malthus’s own, though the first edition did not print his name: in the preface its author tells how it grew out of a conversation with a friend about Mr Godwin’s essay on avarice and profusion, and what he meant to do in it.",
+   "source": [
+    {
+     "book": "essay-on-the-principle-of-population",
+     "ch": 0
+    }
+   ],
+   "confidence": "high",
+   "why": "His own book, the essay of 1798 in which he first set out the principle of population against Godwin and Condorcet.",
+   "judged": "2026-12-24",
+   "entry": true
+  },
+  {
+   "work": "theory-of-moral-sentiments",
+   "wq": "Q1438448",
+   "part": null,
+   "subject": {
+    "q": "Q9381",
+    "label": "Adam Smith",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The title page of the 1777 Dublin printing names the author as Adam Smith, doctor of laws, fellow of the Royal Society and formerly professor of philosophy in the University of Glasgow, and Part I opens his own account of sympathy.",
+   "source": [
+    {
+     "book": "theory-of-moral-sentiments",
+     "ch": 1101
+    }
+   ],
+   "confidence": "high",
+   "why": "His own book of moral philosophy, first published in 1759.",
+   "judged": "2026-12-24",
+   "entry": true
+  },
+  {
+   "work": "protection-or-free-trade",
+   "wq": "Q7251365",
+   "part": null,
+   "subject": {
+    "q": "Q355245",
+    "label": "Henry George",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The book is George’s own: in the preface the author says he has tried in it to determine whether protection or free trade better accords with the interests of labor, and the first edition was published in New York by Henry George & Co. in 1886.",
+   "source": [
+    {
+     "book": "protection-or-free-trade",
+     "ch": 0
+    }
+   ],
+   "confidence": "high",
+   "why": "His own examination of the tariff question, published in 1886.",
+   "judged": "2026-12-24",
+   "entry": true
+  },
+  {
+   "work": "protection-or-free-trade",
+   "wq": "Q7251365",
+   "part": null,
+   "subject": {
+    "q": "Q200435",
+    "label": "free trade",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "In the preface the author sets out to decide whether protection or free trade better serves labor, and in chapter XXVI, on true free trade, he argues in his own voice for a free trade that abolishes all indirect taxation.",
+   "source": [
+    {
+     "book": "protection-or-free-trade",
+     "ch": 0
+    },
+    {
+     "book": "protection-or-free-trade",
+     "ch": 26
+    }
+   ],
+   "confidence": "medium",
+   "why": "The book is a free-trader’s case against the protective tariff.",
+   "judged": "2026-12-24",
+   "entry": true
+  },
+  {
+   "work": "protection-or-free-trade",
+   "wq": "Q7251365",
+   "part": null,
+   "subject": {
+    "q": "Q179073",
+    "label": "protectionism",
+    "kind": "idea"
+   },
+   "tag": "secondary",
+   "basis": "OUTSIDE",
+   "flags": [],
+   "evidence": "Chapters IV to XIX examine the protective theory and its arguments, quoted mainly from Professor Robert Ellis Thompson, and judge them from outside; the author writes as protection’s critic, not its exponent.",
+   "source": [
+    {
+     "book": "protection-or-free-trade",
+     "ch": 4
+    },
+    {
+     "book": "protection-or-free-trade",
+     "ch": 9
+    },
+    {
+     "book": "protection-or-free-trade",
+     "ch": 19
+    }
+   ],
+   "confidence": "medium",
+   "why": "Most of the book is an account and critique of the protective system.",
+   "judged": "2026-12-24",
+   "entry": true
+  },
+  {
+   "work": "importation-act-1846",
+   "wq": "Q106299390",
+   "part": null,
+   "subject": {
+    "q": "Q1133144",
+    "label": "Corn Laws",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The Act itself, an Act to amend the laws relating to the importation of corn: it replaces the duties of the Act it recites (5 & 6 Vict. c. 14, as the side note cites it) with a falling scale until 1 February 1849 and a duty of one shilling a quarter after it, and repeals that Act’s ban on importing ground corn (section V).",
+   "source": [
+    {
+     "book": "importation-act-1846",
+     "ch": 1
+    },
+    {
+     "book": "importation-act-1846",
+     "ch": 2
+    }
+   ],
+   "confidence": "high",
+   "why": "The text of the Act of Parliament that amended the Corn Laws in 1846.",
+   "judged": "2026-12-24",
+   "entry": true
+  },
+  {
+   "work": "importation-act-1846",
+   "wq": "Q106299390",
+   "part": null,
+   "subject": {
+    "q": "Q52389",
+    "label": "tariff",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The Schedule sets the duties on foreign wheat, barley, oats, rye, pease and beans by the average price of each, and the lower duties on the produce of British possessions out of Europe.",
+   "source": [
+    {
+     "book": "importation-act-1846",
+     "ch": 2
+    }
+   ],
+   "confidence": "high",
+   "why": "A tariff schedule in the words of the law that imposed it.",
+   "judged": "2026-12-24",
+   "entry": true
+  },
+  {
    "work": "decline-and-fall",
    "wq": "Q313030",
    "part": null,

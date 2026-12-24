@@ -388,7 +388,11 @@ test('shelf: every book is public domain in the US and the UK by its dates, and 
         // (or, since 23 December 2026, an Act of the English Parliament as enacted at legislation.gov.uk: an official act)
         || (e.web.site === 'legislation' && e.author?.role === 'parties' && /Open Government Licence v3\.0/.test(e.web.licence))
         // (or, since 23 December 2026, a treaty as Foreign Relations of the United States prints it: an official act)
-        || (e.web.site === 'frus' && e.author?.role === 'parties' && /Foreign Relations of the United States.*public domain/.test(e.web.licence)))
+        || (e.web.site === 'frus' && e.author?.role === 'parties' && /Foreign Relations of the United States.*public domain/.test(e.web.licence))
+        // (or, since 24 December 2026, an Act legislation.gov.uk keeps only as its original print PDF, typed from the PDF's page
+        // images and checked against its text layer: the Importation Act 1846)
+        || (e.web.site === 'legislation-pdf' && /^https:\/\/www\.legislation\.gov\.uk\/.*\.pdf$/.test(e.web.pdf) && /^[\w-]+\.txt$/.test(e.web.typed) && e.web.agree > 0
+          && /Open Government Licence v3\.0/.test(e.web.licence)))
       // (or, since 20 December 2026, `parts`: two sources, each a scan's pages or a run of page images "….jpg" by "{n}";
       // and a scan kept as a PDF, the Constitution's parchment of 1787, and images named "… (page {n}).jpg", the Bill of
       // Rights', the same day)
@@ -401,7 +405,8 @@ test('shelf: every book is public domain in the US and the UK by its dates, and 
       && (!e.scan || (/^[\w.-]+$/.test(e.scan.id) && reading && /^\d+-\d+(,\d+-\d+)*$/.test(e.scan.pages) && /public domain/.test(e.scan.licence)));
     // An official act (author.role "parties": the Treaty of Versailles, 17 December 2026) names its makers, the States,
     // not a person: it has no Wikidata person, and its terms are the act's own (rights.official, officialTerms), a reason each.
-    const parties = e.author?.role === 'parties';
+    // (and, since 24 December 2026, an Act of Parliament, made by Parliament as a body: author.role "body" with rights.official)
+    const parties = e.author?.role === 'parties' || (e.author?.role === 'body' && !!e.rights.official);
     assert.ok(e.title && (parties ? e.author.name && e.author.qid === null && officialTerms(e).length >= 2 : e.author?.qid) && source && chapter instanceof RegExp && Number.isInteger(e.work?.published) && e.era?.length === 2, `${e.slug} is complete`);
     // A reason for every person whose words the edition carries, and one for the publication; the finding in words
     // names each one's death and the edition's year, and the dates bear it out.
@@ -573,8 +578,9 @@ test('shelf: every book has an EU finding, "pd" only when every death is 70 year
     assert.match(b.rule || '', /life plus 70 years[\s\S]*Directive 2006\/116\/EC[\s\S]*Copyright and Related Rights Act 2000, s\.24/, at('the rule named'));
     assert.match(b.checked || '', /^\d{4}-\d{2}-\d{2}$/, at('the day of the finding'));
     // The makers of an official act are not a person: its terms are the act's own, carried in the basis (official).
-    if (e.author?.role === 'parties') assert.deepEqual(b.official, officialTerms(e), at('the official act’s terms'));
-    for (const who of [e.author?.role === 'parties' ? null : e.author, e.translator, ...(e.editors || [])].filter(Boolean)) {
+    const official = e.author?.role === 'parties' || (e.author?.role === 'body' && !!e.rights.official);
+    if (official) assert.deepEqual(b.official, officialTerms(e), at('the official act’s terms'));
+    for (const who of [official ? null : e.author, e.translator, ...(e.editors || [])].filter(Boolean)) {
       if (who.died === null) {
         assert.ok((b.missing || []).some(m => m.includes(who.name)), at(`${who.name}'s missing death year is named`));
         continue;
@@ -642,6 +648,24 @@ const STATED = {
   'origin-of-species': { n: range(0, 15), notes: 3, verse: 0, words: [195000, 197000] },
   'wealth-of-nations-1': { n: [0, ...range(101, 111), ...range(200, 205), ...range(301, 304)], books: 3, notes: 0, verse: 14, words: [161500, 163000] },
   'wealth-of-nations-2': { n: [...range(400, 409), 499, ...range(501, 503)], books: 2, notes: 0, verse: 15, words: [217000, 218500] },
+  // Step 8's ready list, batch 6 (24 December 2026): Ricardo's Principles, the first edition of 1817: the preface (0) and
+  // chapters I to XXIX (10 to 290), with the second Chapter V (51) and the second Chapter VIII (81) the edition prints
+  // with a star; notes 30 and 35 are cited only in the notes before them (notesInNotes), so they have no mark in the text.
+  'principles-of-political-economy-and-taxation': { n: [0, 10, 20, 30, 40, 50, 51, 60, 70, 80, 81, ...range(9, 29).map(i => i * 10)], notes: 68, unmarked: 2, verse: 49, words: [112000, 113200] },
+  // Malthus's Essay, the first edition of 1798: the preface (0) and chapters 1 to 19; no notes; the six verse blocks are
+  // Suessmilch's four tables (Chapter 7) and the two quotations of verse in Chapter 19.
+  'essay-on-the-principle-of-population': { n: range(0, 19), notes: 0, verse: 6, words: [52800, 53400] },
+  // Smith's Theory of Moral Sentiments, the Dublin printing of 1777 ("the sixth edition"), before the revision of 1790:
+  // Part × 1000 + Section × 100 + chapter, the Sections' and Parts' introductions at × 100 (1200, 2100, 2300, 6100 to
+  // 6400; 6100 and 6400 stand alone, so they take their Section's title), Parts III to V (no Sections) at 3001 to 5002,
+  // and the Dissertation on the Origin of Languages at 7000; the two verse blocks are Horace in English and in Latin.
+  'theory-of-moral-sentiments': { n: [...range(1101, 1105), 1200, ...range(1201, 1205), ...range(1301, 1303), 2100, ...range(2101, 2105), ...range(2201, 2203), 2300, ...range(2301, 2303), ...range(3001, 3004), 4001, 4002, 5001, 5002, 6100, 6200, ...range(6201, 6204), 6300, ...range(6301, 6303), 6400, 7000], notes: 29, verse: 2, words: [115000, 116300] },
+  // George's Protection or Free Trade, the first edition of 1886 as Wikisource types it: the dedication and preface (0)
+  // and chapters 1 to 30; the one verse block is Byron's lines on the Coliseum (Chapter 16).
+  'protection-or-free-trade': { n: range(0, 30), notes: 39, verse: 1, words: [101800, 103000] },
+  // The Importation Act 1846: the Act (1) and its Schedule (2); the six blocks with lines are the two lists of the duties
+  // from 1849, the three tables of the sliding scale and the table of the colonial duties.
+  'importation-act-1846': { n: [1, 2], notes: 0, verse: 6, words: [1200, 1280] },
   'decline-and-fall-1': { n: range(0, 15), notes: 1681, unmarked: 2, verse: 0, words: [260500, 262500] },
   'decline-and-fall-2': { n: range(16, 26), notes: 1637, unmarked: 1, verse: 0, words: [287500, 289500] },
   'decline-and-fall-3': { n: range(27, 38), notes: 1361, verse: 0, words: [241500, 243000] },
@@ -893,6 +917,14 @@ test('built: every book on the shelf follows the data contract, with the chapter
       assert.match(book.edition.url, /^https:\/\/history\.state\.gov\/historicaldocuments\/frus\d{4}\w*\/d\d+$/, at('edition url'));
       assert.equal(book.edition.published, e.web.printed ?? e.published, at('the year of the printing'));
       assert.match(book.edition.licence, /Foreign Relations of the United States.*public domain/, at('licence'));
+    } else if (e.web?.site === 'legislation-pdf') {
+      // An Act of Parliament typed from legislation.gov.uk's original print PDF (webtext.mjs; 24 December 2026: the
+      // Importation Act 1846), made by Parliament as a body, its term the Act's own; the PDF under the Open Government Licence.
+      assert.ok(e.author?.role === 'body' && e.rights.official && !e.rights.usGovernment && !e.rights.licence, at('an Act of Parliament, an official act'));
+      assert.deepEqual([book.edition.source, book.edition.id, book.edition.url], [e.web.source, e.web.id, e.web.url], at('edition'));
+      assert.match(book.edition.url, /^https:\/\/www\.legislation\.gov\.uk\/ukpga\//, at('edition url'));
+      assert.ok(existsSync(join(ROOT, 'bibliotheca/scripts/typed', e.web.typed)), at('the typed text is in the repository'));
+      assert.match(book.edition.licence, /typed from the PDF’s .* page images and checked word by word against that layer\. Contains public sector information licensed under the Open Government Licence v3\.0\./, at('licence'));
     } else if (e.web) {
       // A work of the United States Government read on one page of the government's own (webtext.mjs): the Office of
       // the Historian's Foreign Relations of the United States, the National Archives' transcript, or (since 23 December 2026)
@@ -1025,7 +1057,9 @@ test('form: a book file stores each entity once and a term as its place and key;
   // and BI-36's four books Claude translated (23 December 2026): Weber's two lectures, Politik als Beruf and Wissenschaft als Beruf,
   // Zhou Daguan's Zhenla fengtu ji, and Sousa Santos's paper Para além do pensamento abissal (Beyond Abyssal Thinking).
   // and step 8's ready list, batch 3 (24 December 2026): Hobbes's Leviathan.
-  assert.equal(files.length, 99);
+  // and step 8's Batch 6 (24 December 2026): Ricardo's Principles, Malthus's Essay of 1798, Smith's Theory of Moral
+  // Sentiments, George's Protection or Free Trade, the Importation Act 1846.
+  assert.equal(files.length, 104);
   for (const f of files) {
     const text = readFileSync(join(BOOKS, f), 'utf8'), raw = JSON.parse(text);
     assert.ok(isCompact(raw), `${f}: the stored form`);

@@ -164,7 +164,10 @@ export const bookText = (entry, raw) => (entry.scan || entry.wikisource || entry
      whole     { heading, label: 'Part', title: 'next' }: a division above the parts (step 8e, 18 December 2026: Le Bon's
                Psychology of Revolution, three Parts of Books of chapters): a part inside it is numbered whole × 10 + its
                own number ("Part II, Book III" is 23, so its Chapter I is 2301) and its heading names both; a whole
-               with no parts of its own (Le Bon's Part III) is its chapters' part, numbered whole × 10 (30, Chapter I 3001)
+               with no parts of its own (Le Bon's Part III) is its chapters' part, numbered whole × 10 (30, Chapter I 3001);
+               title 'block' takes the title from the rest of the heading's lines, as a part's may; with case 'text'
+               (whole or part) a title in mixed capitals is set in sentence case as a chapter's is (Smith's
+               "Of the PROPRIETY of ACTION", the Dublin edition of 1777's small capitals: step 8, 24 December 2026)
      chapter  { heading, title: 'line' | 'block' | 'next', within, continued, first, count, case }: heading as above;
                'next' takes the title from the next block (Thucydides, and Gibbon's long titles after the short ones), and with
                titleMore, a regexp, the block after it too when its first line matches (The Federalist's "(Other
@@ -177,6 +180,11 @@ export const bookText = (entry, raw) => (entry.scan || entry.wikisource || entry
                case 'text' sets a title printed in Title Case in sentence case too (a title in capitals always is);
                base: added to the chapters' numbers (100: chapter I is n = 101), when more than one section comes
                before them (Sorel's two introductions are 1 and 2);
+               star: true, a heading line with an asterisk ("CHAPTER V*.", "CHAPTER VIII.*") is a second chapter of the
+               number before it, as the first edition of Ricardo's Principles (1817) numbers two of its chapters twice
+               and its contents list marks them "V*." and "VIII*." (step 8, 24 December 2026): every chapter's n is then
+               its number × 10 and the starred one's that and 1 (Chapter V is 50, Chapter V* 51), its heading
+               "Chapter V*"; the run of numbers is checked without the starred ones, and count counts them all;
                label: what the book calls its divisions, 'Chapter' unless it says otherwise (the Communist Manifesto's
                four are sections: "Section I");
                titles: { number: title }, the chapters' titles in the work's own words from elsewhere in it (the Long
@@ -195,8 +203,10 @@ export const bookText = (entry, raw) => (entry.scan || entry.wikisource || entry
      front     { title, pieces: [{ heading, title }] }: the pieces before chapter 1 of a book numbered once through, which
                share chapter 0 (`title`), each opening with its title as a paragraph of its own; text before the first
                of them (an epigraph) opens chapter 0 too
-     intro     { title, drop }: text between a part's heading and its first chapter is the part's own introduction, kept
-               as chapter part × 100; a block matching `drop` (its "INTRODUCTION." label) gives way to the title
+     intro     { title, drop, alone }: text between a part's heading and its first chapter is the part's own introduction, kept
+               as chapter part × 100; a block matching `drop` (its "INTRODUCTION." label) gives way to the title; with
+               alone: true, a part that has no chapters, all its text this one piece, takes the part's title instead
+               (Smith's Theory of Moral Sentiments, Part VI, Sections I and IV: step 8, 24 December 2026)
      notes     'bracket' (a block opening "[n]", its mark "[n]" already in the text: Marriott, Darwin), 'return'
                (Gibbon: a block "12 (return) [ … ]" or "12a (return) [ … ]", which may run over several blocks to its
                closing bracket, with its label, "12" or "12a", standing in the text it annotates) or 'star' (Clausewitz: a block "(*) …", the mark "(*)" in the
@@ -207,7 +217,8 @@ export const bookText = (entry, raw) => (entry.scan || entry.wikisource || entry
                letter note is set after the paragraph that cites it, as the others stand, and one on a heading first.
                'end' (Mill, Keynes, Proudhon): notes "[n] …" listed under a line "FOOTNOTES:" at the end of a chapter, or
                of the whole book, numbered through it, their marks "[n]" already in the text: each is set after the
-               paragraph that cites it (placeEndNotes), a block of the list with no "[n]" going on with the note
+               paragraph that cites it (placeEndNotes; with notesInNotes: true, one only another note cites goes after
+               that note, Ricardo's), a block of the list with no "[n]" going on with the note
                before it, and a table inside a note keeping its lines as a block of its own, the note's "[n] …" again
                after it; a list's note may be "[Footnote n: … ]" too; a block "[n] …" outside such a list is a note
                where it stands, as in 'bracket';
@@ -215,7 +226,11 @@ export const bookText = (entry, raw) => (entry.scan || entry.wikisource || entry
                with `notesFrom` (the line that heads them: "FOOTNOTES:"), at the end of the book, each running over
                blocks up to the next "[n]" (verse in one keeps its lines, a table is a block of its own); each is set
                after the paragraph that cites it and numbered 1, 2 … through the chapter; one no paragraph cites, or a
-               mark with no note, stops the build
+               mark with no note, stops the build;
+               or 'label' (Smith's Theory of Moral Sentiments, as the Gutenberg file of the Dublin edition of 1777 sets
+               its notes: step 8, 24 December 2026): a block "Footnote 12:" alone opens note 12, the blocks indented under
+               it are its text (a paragraph each, on lines of their own), and it is set after the last paragraph before
+               it whose mark "[12]" cites it, the edition's own numbering through the book kept
      indent    the text's own left margin, so a file with every line indented (Smith, Gibbon) is not all verse
      verse     false: no block is verse by its indentation (Gibbon's and Darwin's indents are quotations and asides
                rewrapped as prose); otherwise a block with a line indented four spaces past the margin keeps its lines
@@ -409,11 +424,14 @@ function placeMark(p, find, num, { suffix = '' } = {}) {
     at: the chapter whose list it stands in }) goes after the last paragraph, in that chapter or failing that in an
     earlier one, that has its mark "[num]", and after the notes already there; the mark is set close against its word.
     One with no mark anywhere stays at the end of the chapter its list closes. */
-function placeEndNotes(chapters, list, stats) {
+function placeEndNotes(chapters, list, stats, inNotes = false) {
   for (const { num, items, at } of list) {
     const mark = `[${num}]`;
     let ch = at, host = null;
     for (let i = chapters.indexOf(at); i >= 0 && !host; i--) { ch = chapters[i]; host = ch.ps.findLast(p => p.kind !== 'note' && p.text.includes(mark)); }
+    // With the layout's notesInNotes, a note that only another note cites (Ricardo's 30, on a passage of Say's quoted in
+    // his note 29) goes after that note.
+    for (let i = chapters.indexOf(at); inNotes && i >= 0 && !host; i--) { ch = chapters[i]; host = ch.ps.findLast(p => p.kind === 'note' && p.note !== num && p.text.includes(mark)); }
     stats.notes++;
     if (!host) { stats.unmarked.push(`${at.heading}: note ${num}`); at.ps.push(...items); continue; }
     if (host.kind === 'para') host.text = host.text.replace(new RegExp(`\\s+\\[${num}\\]`), mark);
@@ -462,7 +480,7 @@ export function splitWork(text, layout, stats = { notes: 0, unmarked: [] }) {
     // below it are numbered within.
     const wm = W && line.match(W.heading);
     if (wm) {
-      const title = W.title === 'next' ? titleOf(joined(bl[++k] || { lines: [''] })) : '';
+      const title = W.title === 'next' ? titleOf(joined(bl[++k] || { lines: [''] }), W.case) : W.title === 'block' ? titleOf(b.lines.slice(1).join(' '), W.case) : '';
       division = { n: numeral(wm[1], W.numbering), heading: `${W.label} ${wm[1].toUpperCase()}`, ...(title ? { title } : {}) };
       part = null; ch = null;
       continue;
@@ -471,7 +489,7 @@ export function splitWork(text, layout, stats = { notes: 0, unmarked: [] }) {
     const pm = P && line.match(P.heading);
     if (pm) {
       const n = numeral(pm[1], P.numbering);
-      const title = P.title === 'line' ? titleOf(pm[2] || '') : P.title === 'block' ? titleOf(b.lines.slice(1).join(' ')) : P.title === 'next' ? titleOf(joined(bl[++k] || { lines: [''] })) : '';
+      const title = P.title === 'line' ? titleOf(pm[2] || '') : P.title === 'block' ? titleOf(b.lines.slice(1).join(' ')) : P.title === 'next' ? titleOf(joined(bl[++k] || { lines: [''] }), P.case) : '';
       part = division ? { n: division.n * 10 + n, heading: `${division.heading}, ${P.label} ${pm[1].toUpperCase()}`, ...(title ? { title } : {}) }
         : { n, heading: `${P.label} ${pm[1].toUpperCase()}`, ...(title ? { title } : {}) };
       ch = null;
@@ -498,10 +516,11 @@ export function splitWork(text, layout, stats = { notes: 0, unmarked: [] }) {
       }
       else if (C.title === 'line') title = titleOf([cm[2] || '', ...b.lines.slice(1)].join(' '), C.case);
       else title = titleOf(b.lines.slice(1).join(' '), C.case);
-      const n = C.within ? part.n * 100 + num : (C.base || 0) + num;
-      const label = `${C.label || 'Chapter'} ${C.numbering === 'words' ? ROMANS[num - 1] : cm[1].toUpperCase()}`;
+      const star = C.star && line.includes('*') ? 1 : 0;
+      const n = C.within ? part.n * 100 + num : (C.base || 0) + (C.star ? num * 10 + star : num);
+      const label = `${C.label || 'Chapter'} ${C.numbering === 'words' ? ROMANS[num - 1] : cm[1].toUpperCase()}${star ? '*' : ''}`;
       listing = false;
-      open({ n, num, heading: part ? `${part.heading}, ${label}` : label, title, ...(part ? { part: { ...part } } : {}) });
+      open({ n, num, ...(star ? { star: true } : {}), heading: part ? `${part.heading}, ${label}` : label, title, ...(part ? { part: { ...part } } : {}) });
       if (C.keep) ch.ps.push({ kind: 'para', text: normalise(whole) });
       numbered = true;
       continue;
@@ -595,6 +614,22 @@ export function splitWork(text, layout, stats = { notes: 0, unmarked: [] }) {
         continue;
       }
     }
+    // 'label' (Smith's Theory of Moral Sentiments): "Footnote 12:" and the indented blocks under it, set after the
+    // paragraph that cites "[12]".
+    if (layout.notes === 'label' && b.lines.length === 1) {
+      const m = line.match(/^Footnote (\d+):\s*$/);
+      if (m) {
+        const num = +m[1], body = [];
+        // (indented two or three spaces: a heading after the note, set in the middle of the line, is not the note's)
+        while (bl[k + 1] && [2, 3].includes(indentOf(bl[k + 1].lines[0]) - margin)) body.push(normalise(joined(bl[++k])));
+        const note = { kind: 'note', note: num, text: `[${num}] ${body.filter(Boolean).join('\n')}` };
+        const host = textParas(ch).findLast(p => p.text.includes(`[${num}]`));
+        stats.notes++;
+        if (host) { let at = ch.ps.indexOf(host) + 1; while (ch.ps[at]?.kind === 'note') at++; ch.ps.splice(at, 0, note); }
+        else { stats.unmarked.push(`${ch.heading}: note ${num}`); ch.ps.push(note); }
+        continue;
+      }
+    }
     if (layout.notes === 'bracket' || (layout.notes === 'end' && !listing)) {
       const m = line.match(BRACKET);
       if (m) { stats.notes++; ch.ps.push({ kind: 'note', note: +m[1], text: normalise(whole) }); continue; }
@@ -626,7 +661,9 @@ export function splitWork(text, layout, stats = { notes: 0, unmarked: [] }) {
     }
     if (t) ch.ps.push({ kind: verse && (t.includes('\n') || table) ? 'verse' : 'para', text: t });
   }
-  placeEndNotes(chapters, endNotes, stats);
+  placeEndNotes(chapters, endNotes, stats, !!layout.notesInNotes);
+  // (intro.alone: a part with no chapters, all its text its introduction, is titled as the part is)
+  if (layout.intro?.alone) for (const c of chapters) if (c.part && c.n === c.part.n * 100 && c.part.title && !chapters.some(d => d !== c && d.part?.n === c.part.n)) c.title = c.part.title;
 
   if (layout.notes === 'end-list') {
     const cited = new Set();
@@ -666,7 +703,8 @@ export function splitWork(text, layout, stats = { notes: 0, unmarked: [] }) {
     return { n: c.n, heading: c.heading, title: c.title, ...(c.part ? { part: c.part } : {}), words: paragraphs.reduce((s, p) => s + wordCount(p.text), 0), paragraphs };
   });
   out.forEach((c, i) => { if (i && c.n <= out[i - 1].n) throw new Error(`chapter numbers do not rise: ${out[i - 1].heading} (${out[i - 1].n}) then ${c.heading} (${c.n})`); });
-  const nums = chapters.filter(c => c.num != null);
+  const all = chapters.filter(c => c.num != null), nums = all.filter(c => !c.star);
+  all.forEach((c, i) => { if (c.star && all[i - 1]?.num !== c.num) throw new Error(`${c.heading} does not follow chapter ${c.num}`); });
   if (C.within) {
     for (const [pn, list] of Object.entries(Object.groupBy(nums, c => c.part.n))) {
       list.forEach((c, i) => { if (c.num !== i + 1) throw new Error(`Book ${pn}: chapter ${i + 1} is missing or doubled`); });
@@ -678,7 +716,7 @@ export function splitWork(text, layout, stats = { notes: 0, unmarked: [] }) {
     let want = first;
     nums.forEach(c => { while (missing.has(want)) want++; if (c.num !== want) throw new Error(`chapter numbers run ${nums.map(x => x.num).join(', ')}: ${want} is missing or doubled`); want++; });
   }
-  if (C.count != null && nums.length !== C.count) throw new Error(`${nums.length} numbered chapters found, the layout expects ${C.count}`);
+  if (C.count != null && all.length !== C.count) throw new Error(`${all.length} numbered chapters found, the layout expects ${C.count}`);
   const thens = chapters.filter(c => c.then != null);
   thens.forEach((c, i) => { if (c.then !== i + 1) throw new Error(`the second run's chapters run ${thens.map(x => x.then).join(', ')}: ${i + 1} is missing or doubled`); });
   if (layout.then?.count != null && thens.length !== layout.then.count) throw new Error(`${thens.length} chapters of the second run found, the layout expects ${layout.then.count}`);

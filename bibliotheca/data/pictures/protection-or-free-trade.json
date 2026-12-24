@@ -1,0 +1,46 @@
+{
+ "slug": "protection-or-free-trade",
+ "built": "2026-12-24",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "george-brush-1888",
+   "place": "front",
+   "file": "File:George de Forest Brush - Henry George - NPG.67.53 - National Portrait Gallery.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:George_de_Forest_Brush_-_Henry_George_-_NPG.67.53_-_National_Portrait_Gallery.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/George_de_Forest_Brush_-_Henry_George_-_NPG.67.53_-_National_Portrait_Gallery.jpg/500px-George_de_Forest_Brush_-_Henry_George_-_NPG.67.53_-_National_Portrait_Gallery.jpg",
+   "width": 500,
+   "height": 557,
+   "title": "Henry George",
+   "author": "George de Forest Brush",
+   "date": "1888",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "George de Forest Brush",
+     "year": 1941,
+     "source": "https://www.wikidata.org/wiki/Q5546688"
+    }
+   ],
+   "bytes": 36336,
+   "read": "2026-12-24",
+   "alt": "Henry George, painted by George de Forest Brush in 1888 (National Portrait Gallery, Washington)",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     20,
+     1.04
+    ],
+    "to": [
+     50,
+     32,
+     1.14
+    ],
+    "seconds": 24
+   }
+  }
+ ]
+}

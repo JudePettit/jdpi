@@ -112,7 +112,9 @@ const ARTICLES = ['person-sitting-in-darkness', 'white-mans-burden', 'geographic
 // and, since BI-36 (23 December 2026), Weber's two lectures and the Zhenla fengtu ji, translated by Claude (the Sousa
 // Santos paper Claude translated with them stands on Papers)
 // And, since the ready list's batch 3 (step 8, 24 December 2026), Hobbes's Leviathan.
-const ON_BOOKS = 84;
+// And, since step 8's Batch 6 (24 December 2026), Ricardo's Principles, Malthus's Essay of 1798, Smith's Theory of Moral
+// Sentiments, George's Protection or Free Trade and the Importation Act 1846.
+const ON_BOOKS = 89;
 const shelfOfSlug = slug => (PAPERS.includes(slug) ? 'papers' : ARTICLES.includes(slug) ? 'articles' : 'books');
 test('shelf-on-every-row: every index row and book file stands on a shelf of the table, the row\'s the book\'s; all on Books today but the papers and the articles', () => {
   assert.equal(INDEX.books.length, ON_BOOKS + PAPERS.length + ARTICLES.length);
@@ -202,7 +204,8 @@ test('marks-context-same-words (c): the popover\'s lines from a made-up row, the
   // class a named source gives it; no other row carries one, and none an author's position.
   // Since the ready list's batch 1 (step 8, 23 December 2026), four of its six as well (marbury-v-madison and the Homestead
   // Act carry none), each with the class English Wikipedia's lead gives it.
-  const CONTEXTED = { 'passing-of-the-great-race': 'scientific racism', 'rising-tide-of-color': 'racialist geopolitics',
+  const CONTEXTED = { 'essay-on-the-principle-of-population': 'an argument for the gradual abolition of the poor laws',
+    'passing-of-the-great-race': 'scientific racism', 'rising-tide-of-color': 'racialist geopolitics',
     'brown-v-board-of-education': 'racial segregation in public schools', 'dred-scott-v-sandford': 'the denial of citizenship to Black Americans',
     'plessy-v-ferguson': 'racial segregation', 'dawes-act': 'the allotment of Native American tribal land' };
   for (const r of INDEX.books) {
@@ -217,6 +220,11 @@ test('marks-context-same-words (c): the popover\'s lines from a made-up row, the
   const stated = INDEX.books.filter(r => 'positions' in r || 'positionNone' in r).map(r => [r.slug, r.positions?.map(p => `${p.value} · ${p.by}`).join('; ') ?? r.positionNone]);
   assert.deepEqual(stated, [
     ['leviathan', 'applies-none'],
+    ['principles-of-political-economy-and-taxation', 'applies-none'],
+    ['essay-on-the-principle-of-population', 'applies-none'],
+    ['theory-of-moral-sentiments', 'applies-none'],
+    ['protection-or-free-trade', 'applies-none'],
+    ['importation-act-1846', 'applies-none'],
     ['on-liberty', 'Centre · vm-course'],
     ['second-treatise-of-government', 'applies-none'],
     ['discourses-on-livy', 'applies-none'],

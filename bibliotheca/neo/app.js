@@ -321,7 +321,8 @@ function contentsLine(chapters, shelf = 'books') {
   if (shelf === 'papers') return `<b>${chapters.length}</b> sections`;
   const unit = chapters.some(c => /\bSection [IVXLCDM]+$/.test(c.heading || '')) ? 'Section' : chapters.every(c => /^No\. [IVXLCDM]+$/.test(c.heading || '')) ? 'No.'
     : chapters.some(c => /^Part (?:[IVXLCDM]+|\d+)$/.test(c.heading || '')) ? 'Part' : 'Chapter';
-  const isNumbered = c => unit === 'No.' || new RegExp(`\\b${unit} (?:[IVXLCDM]+|\\d+)$`).test(c.heading || '');
+  // (a numeral with a star is a chapter too: the second Chapter V and Chapter VIII of Ricardo's first edition, V* and VIII*)
+  const isNumbered = c => unit === 'No.' || new RegExp(`\\b${unit} (?:[IVXLCDM]+\\*?|\\d+)$`).test(c.heading || '');
   const numbered = chapters.filter(isNumbered).length, other = chapters.length - numbered;
   const lone = other === 1 ? chapters.find(c => !isNumbered(c)).title || 'front matter' : '', name = unit === 'No.' ? 'paper' : unit.toLowerCase();
   const rest = other === 1 ? (lone.length > 40 || /[A-Z0-9]/.test(lone.slice(1)) ? ' and 1 other piece' : ` and the ${lone.toLowerCase()}`)

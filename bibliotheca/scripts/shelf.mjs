@@ -1436,6 +1436,544 @@ export const SHELF = [
       ...untag('Henry IV. of France', 'son-in-law Asdrubal', 'council of Plymouth', 'See the Journal of Mr'),
     },
   }),
+  {
+    // Ricardo's Principles in the first edition (London: John Murray, 1817), as its title page in the Gutenberg file has it
+    // (step 8, the ready list's batch 6, 24 December 2026). The first edition, not the third of 1821 with its added
+    // chapter "On Machinery": Project Gutenberg has this edition alone.
+    slug: 'principles-of-political-economy-and-taxation',
+    title: 'On the Principles of Political Economy, and Taxation',
+    author: { name: 'David Ricardo', qid: 'Q160270', born: 1772, died: 1823 },
+    translator: null,
+    // The work: Wikidata Q1863109, as English Wikipedia's On the Principles of Political Economy and Taxation (revision
+    // 1390024491, read 24 December 2026) names its item; it gives the day of publication, 19 April 1817, and the title
+    // page the year.
+    work: { qid: 'Q1863109', written: 1817, published: 1817 },
+    // The years it speaks of as its own: from 1815, when Malthus's Inquiry into the Nature and Progress of Rent and West's
+    // Essay on the Application of Capital to Land "presented to the world … the true doctrine of rent" (the preface), to
+    // the book of 1817.
+    era: [1815, 1817],
+    // The edition: Project Gutenberg eBook #33310 (released 31 July 2010; Fritz Ohrenschall, Turgut Dincer and the Online
+    // Distributed Proofreading Team, from images of the Posner Memorial Collection, Carnegie Mellon), its title page
+    // "London: John Murray, Albemarle-Street. 1817"; the transcriber made the corrections of the book's own errata and kept
+    // its two chapters numbered twice, V* and VIII*.
+    gutenberg: 33310,
+    published: 1817,
+    edition: 'the first edition (London: John Murray, 1817)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'David Ricardo died on 11 September 1823 (English Wikipedia, David Ricardo, revision 1392878465, the infobox; Project Gutenberg, '
+        + 'eBook #33310, gives 1772–1823; both read 24 December 2026), so the UK term (life plus 70 years, CDPA s.12) ended on 31 December '
+        + '1893. This is the first edition (London: John Murray, 1817), and every work published before 1931 is in the public domain in the '
+        + 'United States. The words are Ricardo’s alone: the edition has no editor, and the transcriber’s note, the errata (made in the '
+        + 'text), the index of page numbers and the publisher’s list of new publications are left out. The Project Gutenberg licence allows '
+        + 'the text to be used freely once its header, footer and licence are removed (gutenberg.org/policy/license.html).',
+      checked: '2026-12-24',
+    },
+    // No position: the site's course names Ricardo in the classical school, for comparative advantage (fe/learning/
+    // economics.md, "Smith's successors built the classical school"), but places neither him nor the book on the line from
+    // left to right, nor does the Master Index (lake/scripts/thinkers.mjs gives him no unit); no source read for this entry
+    // places the book on it.
+    positionNone: 'applies-none',
+    // Ricardo's preface (chapter 0) and his thirty-one chapters as the first edition numbers them, I to XXIX with the two
+    // it numbers twice, V* ("On profits", after "On wages") and VIII* ("Taxes on rent", after "Taxes on raw produce"):
+    // each chapter's n is its number × 10, a starred one's that and 1 (layout `star`). The 66 notes stand together at the
+    // end of the book under "FOOTNOTES:", each set after the paragraph that cites it, and the two that a note cites (30 and
+    // 35, in notes 29 and 34) after that note (`notesInNotes`). Left out: the transcriber's note, the
+    // title page and the contents (`start`), and after "THE END." the errata, the index and Murray's list of new
+    // publications (`end`). The worked examples set in columns keep their lines and columns (tables 'gaps':
+    // a block with a gap of three spaces in any line); the line of asterisks in Chapter I, a
+    // break in the print, is no text and goes.
+    layout: {
+      start: /^PREFACE\.$/,
+      end: /^THE END\.$/,
+      skip: [{ from: /^\s*CONTENTS\.$/, to: /^CHAPTER I\.$/ }],
+      sections: [{ heading: /^PREFACE\.$/, n: 0, title: 'Preface' }],
+      drop: [/^\*( +\*){4}$/],
+      chapter: { heading: /^CHAPTER ([IVXL]+)\*?\.\*?$/, title: 'next', star: true, count: 31 },
+      notes: 'end', notesInNotes: true,
+      tables: 'gaps',
+    },
+    decisions: {
+      // "Liberty" here is leave ("the liberty of removing and selling the timber", "the most perfect liberty of making you
+      // pay"), never political liberty; "paper" is the paper money the book's ideas link (ideas.mjs), and the "political
+      // barometer" of the exchanges a figure of speech (the precedent of the other books).
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS, 'liberty', 'paper', 'barometer'),
+      // The countries of 1817 (the precedent of the other books of the years after 1801): England the country, Great
+      // Britain and Britain the United Kingdom of 1801, Ireland the island; France the kingdom restored in 1814, Russia the
+      // empire, Germany the Confederation of 1815, Poland the kingdom of 1815 under the Tsar (Congress Poland), Jamaica the
+      // colony; Norway stays plain, as in Mahan's (the lake's Norway is the state of 1905, and neither the union with Sweden
+      // nor the kingdom of 1814 has the bare name in the lake: the data test's era rule, 24 December 2026); America the New World ("By the discovery of America and the rich mines in which it
+      // abounds"; the cast keeps the bare name to the book). Holland, with which England trades and exchanges, is the United Kingdom of the
+      // Netherlands of 1815 (the cast's override says why the name is the book's); in the passages of Adam Smith and Say
+      // that speak of the Holland of their century (c140-p24, c190-n02, c260-p05) it is the Dutch Republic, as Smith's
+      // Poland, "where the feudal system still continues to take place" (c260-p10), is the Commonwealth.
+      England: 'Q21', 'Great Britain': 'Q174193', Britain: 'Q174193', Ireland: 'Q22890', France: 'Q70972', Russia: 'Q34266',
+      Germany: 'Q151624', Poland: 'Q221457', Norway: null, Jamaica: 'Q2526023', Holland: 'Q15864', America: 'Q828',
+      ...at('Holland', 'Q170072', 'c140-p24', 'c190-n02#1', 'c190-n02#2', 'c190-n02#3', 'c260-p05'),
+      ...at('Poland', 'Q172107', 'c260-p10#1', 'c260-p10#2', 'c260-p10#3'),
+      // The economists Ricardo answers, by the names he gives them: Dr. Smith and Smith alone are Adam Smith; M. Say is
+      // Jean-Baptiste Say, his Traité the "Economie Politique" of the notes; Stuart ("Turgot, Stuart, Smith, Say,
+      // Sismondi") Sir James Steuart; the Earl of Lauderdale and Lord Lauderdale the 8th Earl, author of the Inquiry into
+      // the Nature and Origin of Public Wealth; Mr. M'Culloch John Ramsay McCulloch; Mr. Locke John Locke, on the
+      // recoinage; Sir Matthew Decker the merchant whose observation on taxes Chapter XIV quotes.
+      Smith: 'Q9381', Say: 'Q13513', Stuart: 'Q257107', Lauderdale: 'Q333300', 'M’Culloch': 'Q1388348', Locke: 'Q9353',
+      'Sir Matthew Decker': 'Q5619170',
+      // Names the book gives once, which no cast reaches: the places and the institutions as the lake has them; the Bank
+      // of England; the kings by whose statutes Smith dates the legal rate of interest ("from the 37th of Henry VIII., to
+      // 21st of James I. … by the 12th of Anne") and the land-tax ("by the 4th. William and Mary"); the French Revolution
+      // ("The taille in France before the Revolution"); the American War of Independence ("Before the American War,
+      // Government borrowed at 3 per cent."); the Parliament of 1817 that made gold the only legal tender; Say's Italian
+      // states ("in the duchy of Modena, in the duchies of Parma, Placentia, and Guastalla, and in the ecclesiastical
+      // states"); and the mercantile system, mercantilism.
+      // The Edinburgh Review, whose writer on the corn bounty Chapter XX answers, is no entry of the lake's, and is left
+      // whole so that its Edinburgh is not the city; "the Bank" of Chapter XXV is the Bank of England, as its sentences say.
+      Paris: 'Q90', Asia: 'Q48', Edinburgh: 'Q23436', ...untag('Edinburgh Review'), 'West Indies': 'Q669037',
+      'Spanish America': 'Q111180987', 'Bank of England': 'Q183231', Bank: 'Q183231', 'Louis XIV': 'Q7742', 'Henry VIII': 'Q38370', ...at('James', 'Q79972', 'c190-p17'),
+      ...at('Anne', 'Q119702', 'c190-p17'), ...at('William', 'Q129987', 'c100-p12'), ...at('Mary', 'Q130812', 'c100-p12'),
+      ...at('Revolution', 'Q6534', 'c100-p07'), 'American War': 'Q40949', Parliament: 'Q11010', Modena: 'Q252580',
+      Parma: 'Q165040', Guastalla: 'Q706596', 'ecclesiastical states': 'Q170174', 'mercantile system': 'Q162527',
+    },
+  },
+  {
+    // Malthus's Essay in the first edition, the essay of 1798 (London: J. Johnson), as its title page in the Gutenberg file
+    // has it (step 8, the ready list's batch 6, 24 December 2026). The short first essay, published without its author's
+    // name, not the much enlarged second edition of 1803 or the later ones to the sixth of 1826 (English Wikipedia, An Essay
+    // on the Principle of Population, revision 1391687117: "first published anonymously in 1798"; "In 1803, Malthus
+    // published, under the same title, a heavily revised second edition"; six editions between 1798 and 1826).
+    slug: 'essay-on-the-principle-of-population',
+    title: 'An Essay on the Principle of Population',
+    author: { name: 'Thomas Robert Malthus', qid: 'Q13526', born: 1766, died: 1834 },
+    translator: null,
+    // The work: Wikidata Q851988, as English Wikipedia's An Essay on the Principle of Population (revision 1391687117, read
+    // 24 December 2026) names its item; the title page gives the year, and the preface is dated 7 June 1798.
+    work: { qid: 'Q851988', written: 1798, published: 1798 },
+    // The years it speaks of as its own: the essay answers Godwin and Condorcet in the year it was written; its tables
+    // reach back to Suessmilch's Prussian figures from 1702, which are history to it, not its own time.
+    era: [1798, 1798],
+    // The edition: Project Gutenberg eBook #4239 (released 1 July 2003, most recently updated 27 December 2020; produced by
+    // Charles Aldarondo), its title page "London, printed for J. Johnson, in St. Paul's Church-yard, 1798". The first edition
+    // came out without its author's name (English Wikipedia, revision 1391687117: "first published anonymously in 1798"); the
+    // preface speaks of "the Author".
+    gutenberg: 4239,
+    published: 1798,
+    edition: 'the first edition, the essay of 1798, published anonymously (London: J. Johnson, 1798), not the enlarged editions of 1803 to 1826',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Thomas Robert Malthus died in December 1834 (English Wikipedia, Thomas Robert Malthus, revision 1384645247, the infobox, '
+        + 'gives 29 December; Wikidata Q13526 gives 23 December; Project Gutenberg, eBook #4239, gives 1766–1834; all read 24 December '
+        + '2026), so the UK term (life plus 70 years, CDPA s.12) ended on 31 December 1904. This is the first edition (London: J. Johnson, '
+        + '1798), and every work published before 1931 is in the public domain in the United States. The words are Malthus’s alone: the '
+        + 'edition has no editor, and the producer’s line is left out. The Project Gutenberg licence allows the text to be used freely once '
+        + 'its header, footer and licence are removed (gutenberg.org/policy/license.html).',
+      checked: '2026-12-24',
+    },
+    // The context mark (BI-32), as the card of batch 6 asks ("Its arguments about the poor need a short context line"): in
+    // Chapter 5 the essay holds that the poor laws "tend to depress the general condition of the poor" and proposes, as a
+    // palliative, "the total abolition of all the present parish-laws"; the class is English Wikipedia's.
+    context: {
+      kind: 'sensitive', decided: 'BI-32', lawChecked: null,
+      describedAs: { text: 'an argument for the gradual abolition of the poor laws', source: { name: 'English Wikipedia, An Essay on the Principle of Population', url: 'https://en.wikipedia.org/wiki/An_Essay_on_the_Principle_of_Population', read: '2026-12-24', locator: 'Overview, Proposed solutions (Malthus proposed a gradual abolition of poor laws; revision 1391687117)' } },
+    },
+    // No position: the site's course does not name Malthus or the essay (fe/learning, searched 24 December 2026), the
+    // Master Index gives him no unit (lake/scripts/thinkers.mjs), and no source read for this entry places the book on the
+    // line from left to right.
+    positionNone: 'applies-none',
+    // The preface (chapter 0) and the nineteen chapters, "CHAPTER 1" to "CHAPTER 19" as the file numbers them, each with
+    // its summary under it, which is the chapter's title ("Question stated—Little prospect of a determination of it …").
+    // Left out: the title page (`start`). Suessmilch's four tables of births, burials and marriages in Chapter 7 keep
+    // their lines and columns, each under its heading as a paragraph; the two quotations of verse (Shakespeare's "Custom
+    // cannot stale", Pope's "Hope springs eternal") keep their lines. The file's "[not]" in Chapter 12 ("no fear of its
+    // [not] being accompanied") is kept as it stands.
+    layout: {
+      start: /^Preface$/,
+      sections: [{ heading: /^Preface$/, n: 0, title: 'Preface' }],
+      chapter: { heading: /^CHAPTER (\d+)$/, numbering: 'arabic', title: 'next', count: 19 },
+      keep: [/^ {2}Custom cannot stale$/, /^ {2}"Hope springs eternal/],
+      tables: true,
+    },
+    decisions: {
+      // The writers the essay answers and cites, by the names it gives them: Mr Godwin, of Political Justice and the Enquirer,
+      // William Godwin; Mr Condorcet, of the Sketch of the progress of the human mind, the Marquis de Condorcet (not the
+      // commune the cast's first run picked); Hume, of the essay on the populousness of ancient nations, David Hume; Locke and
+      // Newton ("a Locke, a Newton, or a Shakespeare"), John Locke and Isaac Newton (not the lake's Alfred Newton); Mr Pitt, of
+      // the Poor Bill, William Pitt the Younger; Dr Price, of the Observations, Richard Price; Mr Wallace, Mr Suessmilch and
+      // Dr Styles as the cast's overrides say.
+      Godwin: 'Q188569', Condorcet: 'Q201477', Hume: 'Q37160', Locke: 'Q9353', Newton: 'Q935', Pitt: 'Q128902', Price: 'Q561101',
+      Wallace: 'Q15994811', Suessmilch: 'Q64375', Styles: 'Q547352',
+      // America is the New World ("the wandering tribes of America and Asia"), and where the essay speaks of the labourers and
+      // the back settlements of its own day (c07-p25, c10-p16) the United States; Naples the city "under Vesuvius" (c06-p09),
+      // the kingdom of Naples the Kingdom; Flanders the region ("the rich and populous province of Flanders"); Indostan the
+      // Indian subcontinent, as the cast proposed.
+      America: 'Q828', ...at('America', 'Q30', 'c07-p25#1', 'c07-p25#2', 'c10-p16#1', 'c10-p16#2'), Naples: 'Q2634',
+      'kingdom of Naples': 'Q173065', Flanders: 'Q234', Indostan: 'Q60140',
+      // The countries of 1798, as the Wealth of Nations has them in 1776 (the states the lake gives the bare words later are
+      // untagged: LATER_STATES): England the Kingdom of England and Great Britain the kingdom of 1707, as the lake's era rule
+      // already gives them; France the kingdom whose births and burials Chapter 7 counts to 1774, Germany the Empire's lands,
+      // Russia the empire, Turkey the Ottoman Empire, Italy the peninsula ("the sun of Italy" the barbarians obscured),
+      // "ancient Greece" Ancient Greece, Norway plain (as in Ricardo's Principles and Mahan's: the lake's Norway is the state of 1905), Holland, a country "with great inland
+      // accommodations for carriage", the Dutch Republic. Egypt, Mexico, Peru, Brazil and Madagascar stay untagged, as in
+      // the Wealth of Nations. "Upon paper" and "a liberty of changing", "wherever therefore there is liberty" (c02-p03,
+      // c02-p18) are not the paper or the political liberty of the lake's entries.
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS, 'Mexico', 'Brazil', 'paper'), ...at('liberty', null, 'c02-p03#1', 'c02-p03#2', 'c02-p18'),
+      France: 'Q70972', Germany: 'Q12548', Russia: 'Q34266', Turkey: 'Q12560', Italy: 'Q145694', 'ancient Greece': 'Q11772',
+      Norway: null, Holland: 'Q170072',
+      // The Revolution is the French in Chapter 9 ("the literary men in France at the beginning of the Revolution") and, in
+      // Chapter 16, the English of 1688, since which Dr Price held that England's population had fallen ("since the
+      // Revolution", the Glorious Revolution); the Parliament of 1797 that the Poor Bill was brought into is Great Britain's.
+      ...at('Revolution', 'Q6534', 'c09-p20'), ...at('Revolution', 'Q189508', 'c16-p07', 'c16-p08', 'c16-p09', 'c16-p10#1', 'c16-p10#2', 'c16-p14'),
+      Parliament: 'Q2739604',
+      // Names the essay gives once or twice, which no cast reaches, as the lake has them: the conquerors ("An Alaric, an Attila,
+      // or a Zingis Khan"; "an Alexander, a Julius Caesar, a Tamberlane"), Montezuma and Ulloa of Mexico and Quito, Louis the
+      // Fourteenth who ravaged the Palatinate, the Electoral Palatinate itself, Henry the Eighth, the Hottentots' Cape of Good
+      // Hope, the colonies of Pennsylvania and Rhode island and New England as they were before 1776 ("the provinces of New
+      // England"), Lisbon, the Baltic, Asia; the helots of Sparta; the heroes and the sages (Theseus and Achilles, Socrates,
+      // Plato, Aristotle, Descartes, Shakespeare, Archdeacon Paley); Cleopatra and Solomon; the New Testament; and Dr Adam
+      // Smith's Wealth of Nations, which Chapters 16 and 17 answer. Left unlinked, the lake having no entry: Vesuvius, the
+      // Hottentots and the Scythians, Sisyphus, Leicestershire, the Scotch Highlands, "the Prophet Mr Brothers" (Richard
+      // Brothers), Mr Howlett, Mr Godwin's Enquirer, Condorcet's Esquisse, Pitt's Poor Bill of 1796-97; God, the Creator and
+      // the Supreme Being are skipped by the cast (as in Common Sense).
+      Alaric: 'Q102371', Attila: 'Q36724', 'Zingis Khan': 'Q720', ...at('Alexander', 'Q8409', 'c18-p11'), Tamberlane: 'Q8462',
+      Montezuma: 'Q141791', Ulloa: 'Q470306', 'Louis the Fourteenth': 'Q7742', Palatinate: 'Q22880', 'Henry the Eighth': 'Q38370',
+      Cape: 'Q4092', Pennsylvania: 'Q2475732', 'Rhode island': 'Q2335224', 'New England': 'Q18389', Lisbon: 'Q597', Baltic: 'Q545',
+      Asia: 'Q48', Helots: 'Q462484', Theseus: 'Q1320718', Achilles: 'Q41746', Descartes: 'Q9191', Shakespeare: 'Q692',
+      'Archdeacon Paley': 'Q433739', Cleopatra: 'Q635', Solomon: 'Q37085', 'New Testament': 'Q18813', 'Wealth of Nations': 'Q233562',
+    },
+  },
+  {
+    // Smith's Theory of Moral Sentiments in the Dublin printing of 1777, with the Dissertation on the Origin of Languages
+    // (step 8, the ready list's batch 6, 24 December 2026). Its title page: "The Theory of Moral Sentiments; or, an Essay
+    // towards an Analysis of the Principles by which Men naturally judge concerning the Conduct and Character, first of
+    // their Neighbours, and afterwards of Themselves. To which is added, a Dissertation on the Origin of Languages. By Adam
+    // Smith, L.L.D. F.R.S. … The Sixth Edition. Dublin: Printed for J. Beatty and C. Jackson, No. 32, Skinner-Row.
+    // M,DCC,LXXVII." It is the text before Smith's last revision: the sixth edition of 1790 has a new Part VI, "Of the
+    // character of virtue", and the systems of moral philosophy as Part VII (English Wikipedia, The Theory of Moral
+    // Sentiments, revision 1384228733, "Edition 6"); here they are Part VI, of four sections, and there is no Part on the
+    // character of virtue.
+    slug: 'theory-of-moral-sentiments',
+    title: 'The Theory of Moral Sentiments',
+    author: { name: 'Adam Smith', qid: 'Q9381', born: 1723, died: 1790 },
+    translator: null,
+    // The work: Wikidata Q1438448, as English Wikipedia's The Theory of Moral Sentiments (revision 1384228733, read 24
+    // December 2026) names its item, "a 1759 book by Adam Smith"; this printing is of 1777.
+    work: { qid: 'Q1438448', written: 1759, published: 1759 },
+    // The years it speaks of as its own: from its first publication (1759) to this printing (1777), the years in which
+    // Smith revised it; the Stoics, Plato and Aristotle whose systems Part VI weighs are history to it.
+    era: [1759, 1777],
+    // The edition: Project Gutenberg eBook #67363 (released 9 February 2022, most recently updated 18 October 2024;
+    // produced by Richard Tonsing and the Online Distributed Proofreading Team from the Internet Archive's images), its
+    // "Original publication: Ireland: J. Beatty and C. Jackson, 1777".
+    gutenberg: 67363,
+    published: 1777,
+    edition: 'the Dublin printing of 1777, “the sixth edition” (Dublin: J. Beatty and C. Jackson), with the Dissertation on the Origin of Languages; the text before Smith’s revision of 1790, which added a Part on the character of virtue',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Adam Smith died on 17 July 1790 (English Wikipedia, Adam Smith, revision 1392499187; Wikidata Q9381), so the UK and Irish '
+        + 'term (life plus 70 years, CDPA s.12; Copyright and Related Rights Act 2000, s.24) ended on 31 December 1860. This is the Dublin '
+        + 'printing of 1777 (J. Beatty and C. Jackson), and every work published before 1931 is in the public domain in the United States. '
+        + 'The words are Smith’s alone: the file has no editor’s introduction or notes, and its transcriber’s notes are left out. The '
+        + 'Project Gutenberg licence allows the text to be used freely once its header, footer and licence are removed '
+        + '(gutenberg.org/policy/license.html).',
+      checked: '2026-12-24',
+    },
+    // No position: VM's Economics course teaches Smith in its unit on classical economics and capitalism (fe/learning/
+    // economics.md), a school, not a place on the line from left to right; the Politics course does not name him, the
+    // Master Index tags him by school and ideology only (lake/scripts/thinkers.mjs: "School:Classical economics",
+    // "Ideology:Capitalism"), and no source read for this entry places the book on that line. The Wealth of Nations has
+    // no position either.
+    positionNone: 'applies-none',
+    // Six Parts, the first two of three Sections each and the last of four, the Sections and the Parts without them of
+    // chapters ("CHAP. I." with its title on the lines under it, in the italics and small capitals of the edition): a
+    // chapter is numbered within its Section, Part × 10 + Section, so Part I, Section I, Chapter I is 1101; a Part with
+    // no Sections is its chapters' own (Part III, Chapter I is 3001). The introductions a Section has before its first
+    // chapter ("INTRODUCTION.": Part II, Sections I to III; Part VI, Sections II and III) are chapters Part × 1000 +
+    // Section × 100 (2100); Part VI's Sections I and IV have no chapters and are one piece each under the Section's
+    // title (intro.alone). The line under each Part's title that counts its Sections ("Consisting of three Sections.") is
+    // the heading's, not the text's, and goes with "[Illustration]", "THE END." after Part VI and "FINIS." after the
+    // Dissertation. The Dissertation ("Considerations concerning the first formation of languages, and the different
+    // genius of original and compounded languages") follows as a piece of its own (7000). The 29 notes, numbered through
+    // the book, stand as "Footnote 12:" with their text indented under it after the paragraph that cites them ('label').
+    // Left out: the title page and the contents (`start`), and the transcriber's notes after FINIS (`end`).
+    layout: {
+      start: { line: /^ +PART I\.$/, nth: 2 },
+      end: /^ +FINIS\.$/,
+      drop: [/^CONSISTING OF (?:ONE|THREE|FOUR) SECTIONS?\.$/i, /^\[Illustration\]$/, /^THE END\.$/],
+      whole: { heading: /^ +PART ([IVX]+)\.$/, label: 'Part', title: 'block', case: 'text' },
+      part: { heading: /^ +SECTION ([IVX]+)\.$/, label: 'Section', title: 'block', case: 'text' },
+      chapter: { heading: /^ +CHAP\. ([IVX]+)\.$/, title: 'block', within: true, case: 'text' },
+      intro: { title: 'Introduction', drop: /^ +INTRODUCTION\.$/, alone: true },
+      sections: [{ heading: /^ +CONSIDERATIONS$/, n: 7000, after: true, title: 'Considerations concerning the first formation of languages, and the different genius of original and compounded languages' }],
+      notes: 'label',
+    },
+    // The name pass (24 December 2026), each name read where it stands. The countries of 1759 to 1777, as the Wealth of
+    // Nations has them in 1776 (the states the lake gives the bare words later are untagged: LATER_STATES): France the
+    // kingdom, Russia and Peter the Great's "Muscovy" the empire, Italy the peninsula, "Greece" ancient Greece (Plato's and
+    // Aristotle's), Holland the Dutch Republic, America the continent; Mexico (in the Dissertation's list of names the
+    // Spaniards gave) and Armenia (Lucullus's "King of Armenia") stay untagged, as in the Wealth of Nations.
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS, 'Mexico'),
+      France: 'Q70972', Russia: 'Q34266', Muscovy: 'Q34266', Italy: 'Q145694', Greece: 'Q11772', Holland: 'Q170072', America: 'Q828',
+      'North America': 'Q49', Asia: 'Q48', Constantinople: 'Q16869', Latin: 'Q397',
+      // The heroes: Cato is Cato the Younger, "surrounded on all sides by his enemies", but "the elder Cato" in Part V;
+      // Brutus is Marcus Brutus beside Cato and Leonidas, and "the first Brutus" who led his sons to death is Lucius Junius
+      // Brutus; Alexander is the Great, bar the Dissertation's grammatical "Alexander walks", which names no one; Cæsar is
+      // Julius Caesar; Zeno "the founder of the stoical doctrine" is Zeno of Citium.
+      ...at('Cato', 'Q193506', 'c1301-p14', 'c1303-p01', 'c6301-p04'), ...at('Cato', 'Q180081', 'c5002-p10'),
+      ...at('Brutus', 'Q172248', 'c1303-p01'), ...at('Brutus', 'Q223440', 'c4002-p12#1', 'c4002-p12#2', 'c4002-p12#3'),
+      ...at('Alexander', 'Q8409', 'c1303-p01', 'c2302-p03', 'c7000-p01'), ...at('Alexander', null, 'c7000-p29#1', 'c7000-p29#2', 'c7000-p29#3', 'c7000-p29#4'),
+      Cæsar: 'Q1048', Zeno: 'Q171303', Jupiter: 'Q4649', Hippolytus: 'Q338201', Claudius: 'Q1411', Tacitus: 'Q2161',
+      Scipio: 'Q2253', Camillus: 'Q294862', Aristides: 'Q294942', Borgia: 'Q187998', Pompey: 'Q125414', Gracchi: 'Q3135206',
+      Ovid: 'Q7198', Propertius: 'Q8827', Quintilian: 'Q193769', 'Diogenes Laertius': 'Q59138', Arrian: 'Q31845', Virgil: 'Q1398',
+      // "Ethics" is Aristotle's book where Smith names him with it (the Nicomachean Ethics), the science elsewhere.
+      ...at('Ethics', 'Q474537', 'c6400-p05', 'c6400-p29'), ...at('Ethics', 'Q9465', 'c6400-p06', 'c6400-p26'),
+      // The moderns: the philosophers whose systems Part VI weighs (Dr Hutcheson, Dr Clarke, Dr Mandeville, the duke of
+      // Rochefoucault, Mr Hobbes, Grotius, Puffendorf and his commentator Barbeyrac, Malebranche, Shaftesbury, Des Cartes,
+      // Pascal), the writers of Part V's English styles (Mr Pope, Dr Swift, Dryden, Addison, Cowley, Milton), Rousseau of
+      // Geneva, Newton, the Abbé Dû Bos, and the statesmen and princes the book names (Charles I, Charles II, James the
+      // First of Great Britain, James II, Edward III, Cardinal de Retz and Cardinal Richlieu).
+      Hutcheson: 'Q316367', Clarke: 'Q381073', Mandeville: 'Q379912', Rochefoucault: 'Q273708', Hobbes: 'Q37621', Grotius: 'Q154959',
+      Puffendorf: 'Q57186', Puffendorff: 'Q57186', Barbeyrac: 'Q117818', Malebranche: 'Q309818', Shaftesbury: 'Q335112',
+      'Des Cartes': 'Q9191', Pascal: 'Q1290', Pope: 'Q164047', Swift: 'Q41166', Dryden: 'Q213355', Addison: 'Q206384',
+      Cowley: 'Q329896', Milton: 'Q79759', Rousseau: 'Q6527', Newton: 'Q935', 'Dû Bos': 'Q432585', 'Charles I': 'Q81506',
+      'Charles II': 'Q122553', 'James the First': 'Q79972', 'James II': 'Q126188', 'Edward III': 'Q129247', Retz: 'Q353879',
+      Richlieu: 'Q26702', Catiline: 'Q75826', Amsterdam: 'Q727', Minorca: 'Q52636', 'Roman Catholic': 'Q9592',
+      // The Restoration of Charles II and the Revolution that James II's flight "had almost prevented" (1688).
+      Restoration: 'Q846848', Revolution: 'Q189508',
+      // Left unlinked, the lake having no entry: Leonidas, Paulus Æmilius, Timoleon, Crassus the orator and Sulpitius, the
+      // Duke of Biron, Tibullus, Butler, Thomson's Seasons, the Fable of the Bees, Voltaire's Mahomet, Othello and Iago,
+      // Monimia, Cudworth, Henry More, John Smith of Cambridge, Father Buffier, Placette, Castalio, Sanctius; God, the
+      // Deity and Nature are the cast's skips, as are the peoples and languages (English, French, Italian, Greek, Roman).
+    },
+  },
+  /* Henry George, Protection or Free Trade: An Examination of the Tariff Question, with Especial Regard to the Interests
+     of Labor (New York: Henry George & Co., 1886), the first edition. Project Gutenberg has no edition; English Wikisource
+     has its pages typed from a scan of the first edition, each marked there as proofread or validated (wikisource.mjs
+     reads them). That route was chosen over the two Internet Archive scans the ready list names, both later printings
+     (the Sterling Publishing Company's of 1897, cu31924013921808, and the Robert Schalkenbach Foundation's of 1944,
+     protectionorfr00geor): the first edition, read by people, is closer to what George published than either OCR; the
+     two scans' OCR is the check the whole text was read against. */
+  {
+    slug: 'protection-or-free-trade',
+    title: 'Protection or Free Trade',
+    author: { name: 'Henry George', qid: 'Q355245', born: 1839, died: 1897 },
+    translator: null,
+    // The work: Wikidata Q7251365, as English Wikipedia's Protection or Free Trade (revision 1385998671, read 24 December
+    // 2026) names its item, "1886 book by Henry George". Its era runs from the Wealth of Nations (1776), whose free trade
+    // George sets out to carry further, to the tariff debate of 1886 in the United States.
+    work: { qid: 'Q7251365', written: 1886, published: 1886 },
+    era: [1776, 1886],
+    wikisource: {
+      work: 'Protection or Free Trade (George, Henry George & Co., 1886)',
+      index: 'Protection or Free Trade (George, Henry George & Co., 1886).djvu',
+      // The dedication, the preface and the thirty chapters; not the title page, the publisher's list, the contents or the
+      // index of pages (9, 11-12, 15-370 of the scan; the runs are the chapters as the work's pages transclude them).
+      pages: '9,11-12,15-25,26-38,39-43,44-53,54-62,63-79,80-89,90-101,102-116,117-125,126-134,135-145,146-158,159-167,168-176,177-190,191-206,207-221,222-244,245-251,252-257,258-270,271-283,284-298,299-309,310-325,326-333,334-348,349-363,364-370',
+      read: '2026-12-24',
+      // (the three fractions the halves do not have, "291,212 9/10 miles" and "99/100 of the timber lands": wikisource.mjs)
+      fractions: true,
+      licence: 'English Wikisource, Protection or Free Trade (George, Henry George & Co., 1886), typed from a scan of the first edition '
+        + '(New York: Henry George & Co., 1886), each page marked there as proofread or validated. The book is in the public domain; '
+        + 'Wikisource and its contributors, whose own additions are under CC BY-SA 4.0, are credited for the typing. The headers, page '
+        + 'numbers and links of their pages have been removed.',
+    },
+    published: 1886,
+    edition: 'the first edition (New York: Henry George & Co., 1886)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Henry George died on 29 October 1897 (English Wikipedia, Henry George, revision 1389877691; the Internet Archive’s record of '
+        + 'the Sterling printing, cu31924013921808, gives 1839–1897), so the UK and Irish term (life plus 70 years, CDPA s.12; Copyright and '
+        + 'Related Rights Act 2000, s.24) ended on 31 December 1967. The book was published in New York in 1886 (its title page; “Copyright, '
+        + '1886, by Henry George”), and every work published before 1931 is in the public domain in the United States. The words are '
+        + 'George’s alone: the edition has no one else’s introduction or notes.',
+      checked: '2026-12-24',
+    },
+    // No position: neither of VM's courses names George; the Master Index files Georgism, the movement named after him, as
+    // a school of economic thought (lake/scripts/canon.mjs: "School", "Georgism"), not a place on the line from left to
+    // right, and no source read for this entry places the book on that line.
+    positionNone: 'applies-none',
+    // The dedication (one paragraph, its seven lines run on) and the preface share chapter 0; the thirty chapters
+    // ("Chapter I." over its title) are 1 to 30; the half-title over Chapter I goes (`drop`).
+    layout: {
+      // The whole text was read against the OCR of two later printings at the Internet Archive (the Sterling Publishing
+      // Company's of 1897, cu31924013921808, and the Robert Schalkenbach Foundation's of 1944, protectionorfr00geor,
+      // set again with other line breaks): where both read alike and Wikisource's
+      // typing does not, the typing's slip is put right here ("costher" for "costlier", "occan", "Friday's car" for
+      // "ear", "to cat" for "to eat", "Of when" for "Or when", "a rise of rise of wages", "protectionism" for
+      // "protectionists", "whether a any", "taxation as fall"); a word the typists left broken at a page's or a line's
+      // end is joined ("cus- toms", "bet ter", "agricult ural"), but for "pre-revolutionary", whose hyphen they read as
+      // the word's ({{peh}}); and "one-sided", as the edition prints it elsewhere, where they read the hyphen at a line's
+      // end as no part of the word. Where the 1944 printing differs from the first edition and the 1897 printing agrees
+      // with Wikisource ("wide-spread" for "widespread"), Wikisource's reading stands.
+      fix: [
+        ['To the memory\n\nof those illustrious Frenchmen\n\nof a century ago,\n\nQuesnay, Turgot, Mirabeau, Condorcet, Dupont\n\nand their fellows,\n\nwho in the night of despotism foresaw\n\nthe glories of the coming day',
+          'To the memory of those illustrious Frenchmen of a century ago, Quesnay, Turgot, Mirabeau, Condorcet, Dupont and their fellows, who in the night of despotism foresaw the glories of the coming day'],
+        ['pre- revolutionary', 'pre-revolutionary'], [/(?<=\p{L})- (?=\p{Ll})/u, '', 45], ['bet ter', 'better'], ['agricult ural', 'agricultural'], ['onesided', 'one-sided'],
+        ['whether a any particular', 'whether any particular'], ['costher', 'costlier', 2], ['taxation as fall on', 'taxation as falls on'],
+        ['American protectionism have', 'American protectionists have'], ['supremacy of the occan', 'supremacy of the ocean'],
+        ['car that the less work', 'ear that the less work'], ['as much to cat as', 'as much to eat as'], ['wages. Of when the claim', 'wages. Or when the claim'],
+        ['a rise of rise of wages', 'a rise of wages'],
+      ],
+      drop: [/^Protection or Free Trade\?$/],
+      // (where the notes are set down and numbered again: Wikisource's pages note each chapter's footnotes)
+      opens: /^(?:Preface\.|Chapter [IVXL]+\.)$/,
+      front: {
+        title: 'Dedication and preface',
+        pieces: [{ heading: /^Preface\.$/, title: 'Preface' }],
+      },
+      chapter: { heading: /^Chapter ([IVXL]+)\.$/, title: 'next', count: 30 },
+      notes: 'end',
+    },
+    // The name pass (24 December 2026), each name read where it stands. The states of 1886: England the country (Q21),
+    // Great Britain the United Kingdom of Great Britain and Ireland, Ireland the island, France the Third Republic,
+    // Germany the German Empire of 1871, Russia the Empire, Turkey the Ottoman Empire, India the British Raj (bar the
+    // India "the first Europeans" visited, c10-p18); Rome is ancient Rome; Congress is the United States Congress and
+    // Washington the city where it sits; "the Republic", "the American Republic" and "the American Union" are the United
+    // States, bar the "Battle Hymn of the Republic"; America is the United States, bar the continent of the school maps
+    // (c05-p02), of Spain's precious metals (c13-p13) and of the first settlers (c18-p01); "Spanish America" stays
+    // untagged (Hispanic America is not in the lake). The Pacific is the ocean in c07-p04 and c18-p23 ("between the
+    // Atlantic and Pacific"), not the Pacific railroads. Smith is Adam Smith where George names Malthus or Quesnay's
+    // school beside him (c01-p18, c02-p07), and neither Prof. E. P. Smith nor Smith the plumber of Chapter 24.
+    // Untagged: "African" (the lake's match is Alfonso XIII), the Pennsylvania county's Lebanon, "Morse & Co.", the
+    // "University of California" and the "General Government" (the lake has other bodies of those names), Arizona (the
+    // lake has only its university), British Columbia's "Columbia" (given to the province), "Jersey City", the title of
+    // Defoe's sequel (c24-p26), Matthew Carey (c10-n20; Carey is his son Henry Charles), and Waterloo, a figure of speech (c16-p01: "the repeal of the corn laws in 1846 was their
+    // Waterloo").
+    // The states of 1886 (the data test's era rule): Egypt is the Khedivate, Jamaica the Colony, Cuba the Spanish
+    // Captaincy General; Australia stays plain (the lake has only the Commonwealth of 1901). And the Whigs of c21-p15 and
+    // c29-p29, the American Whig Party, stay plain: tagging the party made it a page of the Master Index whose ideologies
+    // (the parliamentary system, the American System) entered the lake and tagged "Parliamentary system" in the
+    // Psychology of Revolution and the Reflections on Violence (the proof of 24 December 2026).
+    decisions: {
+      England: 'Q21', 'Great Britain': 'Q174193', Ireland: 'Q22890', France: 'Q70802', Germany: 'Q43287', Russia: 'Q34266',
+      Turkey: 'Q12560', India: 'Q129286', ...at('India', null, 'c10-p18'), Rome: 'Q1747689', Congress: 'Q11268', Washington: 'Q61',
+      Republic: 'Q30', ...at('Republic', null, 'c07-p18'), 'American Union': 'Q30', America: 'Q30',
+      ...at('America', 'Q828', 'c05-p02', 'c13-p13', 'c18-p01'), 'South America': 'Q18', ...untag('Spanish America'),
+      ...at('Pacific', 'Q98', 'c07-p04', 'c18-p23#3'), ...at('Smith', 'Q9381', 'c01-p18#3', 'c01-p18#4', 'c02-p07#2'),
+      ...untag('African', 'Lebanon', 'Morse', 'University of California', 'General Government', 'Arizona', 'Jersey City',
+        'Waterloo', 'The Further Adventures of Robinson Crusoe', 'Matthew Carey'),
+      Egypt: 'Q127861', Jamaica: 'Q2526023', Cuba: 'Q2039931', ...untag('Australia', 'Whigs'),
+      // The Liverpool Financial Reform Association (c29-p34) and the Chicago Inter-Ocean, the newspaper (c17-n31), whole: the
+      // lake has neither, and the cast's run reads them whole; without these the reader would take Liverpool and Chicago
+      // out of them and leave the rest standing alone (the cast test, 24 December 2026).
+      ...untag('Liverpool Financial Reform Association', 'Chicago Inter-Ocean', 'Inter-Ocean'),
+      'British Columbia': 'Q1973', 'Civil War': 'Q8676', Confederate: 'Q81931', 'Province of Quebec': 'Q176',
+      // The book's own names for men its cast brings (the cast's book-only names): Professor Robert Ellis Thompson of the
+      // University of Pennsylvania, Henry Charles Carey, and the Dakota Territory of 1886.
+      Thompson: 'Q52150128', Carey: 'Q957065', Dakota: 'Q1117425',
+      // Men the lake has whose bare names other books' casts gave it (so the lake gives them to no book that does not
+      // name them): the dedication's Mirabeau (the elder, Victor de Riqueti, the physiocrat, as the company of Quesnay and
+      // Turgot says) and Condorcet, the New York Tribune, the Anti-Corn-Law League as George once spells it, Malthus, Marx ("the school of Marx", c28-n42), John Bright (beside Cobden, c26-p01), Byron's lines
+      // (c16-p12), the fresco of a Raphael (c09-p25), Fourier; and the places: Alexander Hamilton's Report on Manufactures
+      // (c10-n20), Nineveh and Babylon, the Nile, Sicily (a Roman province, c12-p16), Havana, Halifax (Nova Scotia: the
+      // ship re-coppered by Canadian workmen, c17-n30), Westminster, the palace of Versailles (c27-p03), Havre, the New
+      // World, Long Island, New England, the States of New Hampshire, Vermont, Maine, North Carolina and South Carolina,
+      // Denver, Lake Superior, the Hudson, the Delaware river ("The Delaware would ring like the Clyde", c20-p14), the
+      // Thames, the Irish Sea, the British Isles, the Standard Oil Company, the Articles of Confederation, the Zollverein.
+      Mirabeau: 'Q947485', Condorcet: 'Q201477', 'New York Tribune': 'Q983247', 'Anti-Corn-Law League': 'Q574598',
+      Malthus: 'Q13526', Marx: 'Q9061', 'John Bright': 'Q176524', Byron: 'Q5679', Raphael: 'Q5597', Fourier: 'Q181707',
+      'Alexander Hamilton': 'Q178903', Nineveh: 'Q5680', Babylon: 'Q5684', Nile: 'Q3392', Sicily: 'Q4951156', Havana: 'Q1563',
+      Halifax: 'Q2141', Westminster: 'Q189960', Versailles: 'Q2946', Havre: 'Q42810', 'New World': 'Q127834',
+      'Long Island': 'Q18438', 'New England': 'Q18389', 'New Hampshire': 'Q759', Vermont: 'Q16551', Maine: 'Q724',
+      'North Carolina': 'Q1454', 'South Carolina': 'Q1456', Denver: 'Q16554', 'Lake Superior': 'Q1066', Hudson: 'Q3140',
+      Delaware: 'Q143762', Thames: 'Q19686', 'Irish Sea': 'Q41735', 'British Isles': 'Q38272', 'Standard Oil Company': 'Q375791',
+      'Articles of Confederation': 'Q493620', Zollverein: 'Q155707',
+      // (European is Europe, the book's own name for it, as other books give it: name-clashes, 24 December 2026)
+      European: 'Q46',
+    },
+  },
+  {
+    // The Importation Act 1846 (9 & 10 Vict. c. 22), "An Act to amend the Laws relating to the Importation of Corn", given
+    // the royal assent on 26 June 1846 (the date the Act itself prints under its title): the Act that repealed the Corn
+    // Laws' sliding scale, whole, from the Queen's Printers' copy as enacted (London: George E. Eyre and William
+    // Spottiswoode, 1846), the original print PDF legislation.gov.uk keeps (four scanned pages, read 24 December 2026).
+    // legislation.gov.uk gives no text of this Act, only the PDF, whose text layer is the scanner's OCR, with the duties'
+    // figures missing and the side notes run into the lines; so the text is typed from the four page images
+    // (bibliotheca/scripts/typed/importation-act-1846.txt) and checked word by word against that layer (webtext.mjs,
+    // site 'legislation-pdf'), every difference read again on the page. Its maker is the Parliament of the United Kingdom,
+    // as a body (author.role "body"), and its term is the Act's own (rights.official).
+    slug: 'importation-act-1846',
+    title: 'The Importation Act 1846 (26 June 1846)',
+    author: { name: 'The Parliament of the United Kingdom', qid: null, born: null, died: null, role: 'body' },
+    translator: null,
+    // The work: Wikidata Q106299390, Importation Act 1846 ("1846 United Kingdom of Great Britain and Ireland Act of
+    // Parliament 9 & 10 Vic c. 22"), read through the cast's client, 24 December 2026. (English Wikipedia's "Importation
+    // Act 1846" sends the reader to Corn Laws, Q1133144, the laws it repealed.)
+    work: { qid: 'Q106299390', written: 1846, published: 1846 },
+    // The years it speaks of in its own words: from its own date, 26 June 1846, to "the First Day of February which will be
+    // in the Year of our Lord One thousand eight hundred and forty-nine", when the fixed duty of one shilling begins.
+    era: [1846, 1849],
+    web: {
+      site: 'legislation-pdf', url: 'https://www.legislation.gov.uk/ukpga/Vict/9-10/22/contents/enacted',
+      pdf: 'https://www.legislation.gov.uk/ukpga/Vict/9-10/22/pdfs/ukpga_18460022_en.pdf', typed: 'importation-act-1846.txt', read: '2026-12-24',
+      // (the share of the typed words the scanner's layer has in the same order, under which the build stops: 1,143 of
+      // 1,262, 90.6%, on 24 December 2026; every difference was read again on the page images: the layer's misreadings
+      // ("Wueat", "Barter" for Barley, "Sor" for for), words it splits or joins, the side notes and running heads it
+      // runs into the lines, and the duties' figures, which it lost)
+      agree: 0.88,
+      source: 'legislation.gov.uk', id: 'ukpga/Vict/9-10/22 (1846 c. 22)',
+      licence: 'legislation.gov.uk, Importation Act (1846 c. 22), the original print PDF of the Act as enacted (ukpga_18460022_en.pdf, read 24 '
+        + 'December 2026), the Queen’s Printers’ copy (London: George E. Eyre and William Spottiswoode, 1846). The page gives no text of the Act, '
+        + 'and the PDF’s text layer is the scanner’s; the text here is typed from the PDF’s four page images and checked word by word against '
+        + 'that layer. Contains public sector information licensed under the Open Government Licence v3.0. The side notes, running heads, '
+        + 'signatures and catchwords of the print, and the printers’ imprint, are left out.',
+    },
+    published: 1846,
+    edition: 'The Act as enacted, 9 & 10 Vict. c. 22, in the copy printed by George E. Eyre and William Spottiswoode, Printers to the Queen, '
+      + 'London, 1846, as legislation.gov.uk keeps it (the original print PDF)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // No person's life measures the term: an Act of Parliament names no author, and its term runs from its publication
+      // (officialTerms). Each rule read on the page it names.
+      official: [
+        { where: 'United Kingdom', ended: 1896, read: '2026-12-24', url: 'https://www.legislation.gov.uk/ukpga/1988/48/schedule/1/paragraph/41',
+          rule: 'Crown copyright in a published literary work continues until it would have expired under the Copyright Act 1956 (Copyright, '
+            + 'Designs and Patents Act 1988, Schedule 1, paragraph 41(2)(a)), and that Act, section 39(3)(b) (legislation.gov.uk/ukpga/Eliz2/4-5/74/'
+            + 'section/39, read 24 December 2026), ends it fifty years from the end of the calendar year in which the work was first published: '
+            + 'the Act was printed in 1846, so its term ended at the end of 1896' },
+        // (the Irish Statute Book did not answer on 24 December 2026; the rule is as the Treaty of Tordesillas's entry read
+        // it on that page on 23 December 2026)
+        { where: 'Ireland', ended: 1916, read: '2026-12-23', url: 'https://www.irishstatutebook.ie/eli/2000/act/28/section/24/enacted/en/html',
+          rule: 'an Act names no author, a work of unknown authorship: 70 years after it was first lawfully made available to the public '
+            + '(Copyright and Related Rights Act 2000, s.24(2)), so at the end of 1916' },
+      ],
+      basis: 'An Act of Parliament is an official act and names no author: no life measures its term. The Importation Act 1846 was given the '
+        + 'royal assent on 26 June 1846 and printed by the Queen’s Printers that year. As a work of the Crown, its copyright in the United '
+        + 'Kingdom ended fifty years from the end of the year of first publication (Copyright, Designs and Patents Act 1988, Schedule 1, '
+        + 'paragraph 41(2)(a); Copyright Act 1956, section 39(3)(b); both read at legislation.gov.uk, 24 December 2026), so at the end of '
+        + '1896; as a work of unknown authorship, its term in Ireland ended 70 years after it was made available (Copyright and Related Rights '
+        + 'Act 2000, s.24(2)), at the end of 1916. legislation.gov.uk offers the PDF under the Open Government Licence v3.0. Published in 1846: '
+        + 'every work published before 1931 is in the public domain in the United States.',
+      checked: '2026-12-24',
+    },
+    // No position: an Act is the act of Parliament, not a work of argument by an author; the site's course does not name it,
+    // and no source read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // Two chapters: the Act (its heading, title, preamble and enacting words, the duties from 1 February 1849, and sections
+    // II to VI), and the Schedule, the sliding scale of duties until then. The first section is not numbered in the print.
+    // A table's rows keep their lines and columns (tables 'gaps'), the leaders of dashes the print sets between a row's
+    // words and its figures left out; the indented lists of grains and meals keep their lines.
+    layout: {
+      sections: [
+        { heading: /^Anno Nono & Decimo Victoriæ Reginæ\.$/, n: 1, title: 'An Act to amend the Laws relating to the Importation of Corn', keep: true },
+        { heading: /^SCHEDULE to which this Act refers\.$/, n: 2, title: 'Schedule' },
+      ],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+      tables: 'gaps',
+    },
+    // The name pass (24 December 2026, the cast's report read whole: fifteen names held for review, every one a word of the
+    // Act's trade, "Duties", "Flour", "Rye", "Wheat", that the cast took for a work, a town or a war, and left unfed; none
+    // fed). Parliament is the Parliament of the United Kingdom, its Lords Spiritual and Temporal and Commons its two
+    // Houses; Her present Majesty, Her Majesty and the Queen's most Excellent Majesty are Victoria; the Laws for (and
+    // relating to) the Importation of Corn are the Corn Laws, which the Act amends; a British Possession out of Europe is
+    // a colony of the British Empire. The Acts it recites (5 & 6 Vict. c. 14, for the importation of corn; 8 & 9 Vict.
+    // c. 90 and c. 94, the Customs and the Isle of Man's trade, as its side notes cite them) are named by their titles
+    // only and have no entry in the Master Index. The duties are linked to the Master
+    // Index's tariff (ideas.mjs).
+    decisions: {
+      Parliament: 'Q11010', 'Lords Spiritual and Temporal': 'Q11007', Commons: 'Q11005', Europe: 'Q46', 'British Possession': 'Q8680',
+      'Her present Majesty': 'Q9439', 'Her Majesty': 'Q9439', 'Queen’s most Excellent Majesty': 'Q9439',
+      'Laws for the Importation of Corn': 'Q1133144', 'Laws relating to the Importation of Corn': 'Q1133144',
+    },
+  },
   gibbon(1, {
     gutenberg: 731, first: 1, count: 15, written: 1775, published: 1776, appeared: '1776 (London: W. Strahan and T. Cadell)',
     // From the age of Trajan and the Antonines to the reunion of the empire under Constantine (324).
@@ -15106,6 +15644,10 @@ const DEATH_SOURCES = {
   'L. A. Warnkönig': wd('Q85842', 1866),
   'Gustav Hugo': wd('Q67446', 1844),
   'Adam Smith': wd('Q9381', 1790),
+  // Step 8, the ready list's batch 6 (24 December 2026): political economy and free trade.
+  'David Ricardo': 'English Wikipedia, David Ricardo (revision 1392878465), the infobox, gives 18 April 1772 – 11 September 1823; Project Gutenberg, eBook #33310, gives 1772–1823; Wikidata Q160270, date of death (P570) 11 September 1823, through the cast’s client; all read 24 December 2026',
+  'Thomas Robert Malthus': 'English Wikipedia, Thomas Robert Malthus (revision 1384645247), the infobox, gives his death on 29 December 1834; Wikidata Q13526 gives 23 December 1834, the same year; Project Gutenberg, eBook #4239, gives 1766–1834; all read 24 December 2026',
+  'Henry George': 'English Wikipedia, Henry George (revision 1389877691), the infobox, gives his death on 29 October 1897; the Internet Archive’s record of the Sterling Publishing Company’s printing of 1897 (cu31924013921808) gives 1839–1897; Wikidata Q355245, date of death (P570) 29 October 1897, as the cast of Capital and Interest keeps the cast client’s answer (bibliotheca/data/cast/capital-and-interest.json); all read 24 December 2026',
   'Eugen von Böhm-Bawerk': wd('Q311535', 1914),
   'William Smart': wd('Q8018517', 1915),
   'Thucydides': wd('Q41683', -395),
@@ -15215,7 +15757,9 @@ const EU_MISSING = {
 // A translator of kind "ai" (a book Claude translated, translated.mjs) is never a person: no death year, no term.
 // The makers of an official act (author.role "parties": the Treaty of Versailles) are States, not a person: the term is the
 // act's own, stated in rights.official and checked by officialTerms below.
-const isParties = entry => entry.author?.role === 'parties';
+// (an Act of Parliament, made by Parliament as a body with no person's life to measure it, is an official act too: the
+// Importation Act 1846, 24 December 2026)
+const isParties = entry => entry.author?.role === 'parties' || (entry.author?.role === 'body' && entry.rights?.official != null);
 const people = entry => [
   entry.author && !isParties(entry) && { ...entry.author, role: 'author' },
   entry.translator && entry.translator.kind !== 'ai' && { ...entry.translator, role: 'translator' },

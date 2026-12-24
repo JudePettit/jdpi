@@ -1,0 +1,46 @@
+{
+ "slug": "importation-act-1846",
+ "built": "2026-12-24",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "peel-linnell",
+   "place": "front",
+   "file": "File:Sir Robert Peel, 2nd Bt by John Linnell.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sir_Robert_Peel,_2nd_Bt_by_John_Linnell.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Sir_Robert_Peel%2C_2nd_Bt_by_John_Linnell.jpg/500px-Sir_Robert_Peel%2C_2nd_Bt_by_John_Linnell.jpg",
+   "width": 500,
+   "height": 611,
+   "title": "Sir Robert Peel, 2nd Bt",
+   "author": "John Linnell",
+   "date": "Unknown date, but author died in 1882",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "John Linnell",
+     "year": 1882,
+     "source": "https://www.wikidata.org/wiki/Q250732"
+    }
+   ],
+   "bytes": 45191,
+   "read": "2026-12-24",
+   "alt": "Sir Robert Peel, 2nd Baronet, painted by John Linnell (National Portrait Gallery, London)",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.14
+    ],
+    "seconds": 22
+   }
+  }
+ ]
+}

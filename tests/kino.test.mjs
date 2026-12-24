@@ -1684,7 +1684,7 @@ test('catalogue: Great Thinkers\' courses are short introductions, linked to the
     const want = shelf.filter(b => d.subjects.some(s => s.qid === b.author)).map(({ slug, title }) => ({ slug, title }));
     assert.deepEqual(d.books || [], want, d.id);
   }
-  assert.deepEqual(Object.fromEntries(courses.map(d => [d.id, (d.books || []).map(b => b.slug)])), { 'niccolo-machiavelli': ['the-prince', 'discourses-on-livy'], 'adam-smith': ['wealth-of-nations-1', 'wealth-of-nations-2'], 'karl-marx': ['communist-manifesto', 'free-trade'] });
+  assert.deepEqual(Object.fromEntries(courses.map(d => [d.id, (d.books || []).map(b => b.slug)])), { 'niccolo-machiavelli': ['the-prince', 'discourses-on-livy'], 'adam-smith': ['wealth-of-nations-1', 'wealth-of-nations-2', 'theory-of-moral-sentiments'], 'karl-marx': ['communist-manifesto', 'free-trade'] });
   // Since 20 December 2026 the Marx course also links his free-trade speech (Brussels, 1848; step 8e, the D1 articles).
   // Since 24 December 2026 the Machiavelli course also links his Discourses on Livy (step 8's books).
   assert.ok(index.docs.filter(d => d.category !== 'great-thinkers').every(d => !d.books), 'only courses link to books');
@@ -1723,7 +1723,8 @@ test('page: what each catalogue says: illustrative maps, cutoffs, ready apart fr
     assert.match(await page.textContent('#cat-dek'), /^Short introductions to the great minds .* Each runs about 6 minutes, in parts, with a short quiz at the end, and links to the thinker’s own book/);
     const books = await page.$$eval('.kn-cell', cells => cells.map(c => [c.querySelector('.kn-card').dataset.doc, [...c.querySelectorAll('.kn-book')].map(a => [a.textContent, a.getAttribute('href'), a.target])]));
     const smith = Object.fromEntries(books)['adam-smith'];
-    assert.deepEqual(smith.map(b => b[0]), ['Read the full book: The Wealth of Nations, Volume I, in Bibliotheca →', 'Read the full book: The Wealth of Nations, Volume II, in Bibliotheca →']);
+    // (and, since 24 December 2026, his Theory of Moral Sentiments, on the shelf with step 8's Batch 6)
+    assert.deepEqual(smith.map(b => b[0]), ['Read the full book: The Wealth of Nations, Volume I, in Bibliotheca →', 'Read the full book: The Wealth of Nations, Volume II, in Bibliotheca →', 'Read the full book: The Theory of Moral Sentiments, in Bibliotheca →']);
     assert.equal(smith[0][1], `${BASE}/bibliotheca/neo/index.html#book=wealth-of-nations-1`);
     assert.equal(smith[0][2], '_blank', 'on its own, a new tab');
     assert.match(await page.$eval('.kn-card[data-doc="adam-smith"] .meta', m => m.textContent), /^Short introduction · 1723–1790 · 6 min · 3 parts/);
@@ -1731,9 +1732,9 @@ test('page: what each catalogue says: illustrative maps, cutoffs, ready apart fr
     await page.setContent(`<iframe title="Kino" src="${BASE}/kino/index.html?cat=great-thinkers#doc=niccolo-machiavelli" style="width:1250px;height:850px;border:0"></iframe>`);
     const frame = await (await page.waitForSelector('iframe')).contentFrame();
     await frame.waitForSelector('#doc-books:not([hidden]) .kn-book', { timeout: 20000 });
-    const a = frame.locator('#doc-books .kn-book');
-    assert.equal(await a.getAttribute('href'), `${BASE}/#/bibliotheca/neo-classic?at=${encodeURIComponent(`${BASE}/bibliotheca/neo/index.html#book=the-prince`)}`);
-    assert.equal(await a.getAttribute('target'), '_top');
+    // The Prince and, since 24 December 2026, the Discourses on Livy (step 8's Batch 2), each through the shell.
+    const links = await frame.locator('#doc-books .kn-book').evaluateAll(as => as.map(a => [a.getAttribute('href'), a.getAttribute('target')]));
+    assert.deepEqual(links, ['the-prince', 'discourses-on-livy'].map(slug => [`${BASE}/#/bibliotheca/neo-classic?at=${encodeURIComponent(`${BASE}/bibliotheca/neo/index.html#book=${slug}`)}`, '_top']));
     assert.deepEqual(errors, []);
   } finally { await browser.close(); }
 });

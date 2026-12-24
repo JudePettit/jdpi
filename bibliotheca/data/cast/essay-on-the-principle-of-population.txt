@@ -1,0 +1,94 @@
+An Essay on the Principle of Population: the cast — 59 names the lake does not know, seen at least twice (Wikidata: 0 requests, 541 answers from the cache)
+  resolved 39 into 39 records: 39 auto (fed to the lake), 0 review (fed once a human flips them); 12 unresolved; 8 skipped by the overrides
+  threshold 0.75; 40 overrides; era 1798–1798, names bound to 1798 (1798 for a name only a note uses)
+
+Auto: fed to the lake: 39
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.92  Q46        place                    Europe (20)                                     Europe — terrestrial continent located in north-western Eurasia
+  0.59  Q773009    null                     equality (18)                                   equality — principle of equal treatment of individuals in terms of rights and obligations, taking 
+  0.79  Q1368      null                     money (13)                                      money — object or record accepted as payment
+  0.68  Q681925    null                     poor laws (10)                                  English Poor Laws — Laws regarding poverty in England, 16th–19th century
+  0.51  Q183244    null         1756–1780   economists (9)                                  physiocracy — economic theory
+  0.74  Q187668    null                     emigration (9)                                  emigration — act of leaving one's country or region with the intent to settle permanently or tempo
+  0.34  Q828341    null                     principle of population (8)                     Malthusianism — social theory regarding the natural relationship between population growth and foo
+  0.73  Q168247    null                     famine (7)                                      famine — widespread scarcity of food followed by regional malnutrition, starvation, epidemic, and 
+  0.71  Q10953913  null                     luxury (7)                                      luxury — behavior, expenses or equipment that far exceed the average standard of living of a socie
+  0.72  Q22082330  null                     tyranny (7)                                     tyranny — behavior of an absolute ruler who is unrestrained by law, or one who has usurped a legit
+  0.59  Q555911    organisation             administration of property (5)                  private property — legal designation of the ownership of property by non-governmental legal entiti
+  0.74  Q8432      null                     civilization (5)                                civilization — organized cultural society that encounters many communities, on a scale of a nation
+  0.45  Q1935127   null                     exchangeable value (5)                          exchange value — attribute of a commodity
+  0.94  Q84        place        47–         London (5)                                      London — capital and largest city of England and the United Kingdom
+  0.66  Q6821213   null                     wages (5)                                       wage — distribution of a security paid by an employer to an employee
+  0.56  Q476300    null                     competition (4)                                 competition — rivalry where multiple parties strive for a goal which cannot be shared
+  0.81  Q2094789   work         1793–       Political Justice (3)                           Political Justice — philosophical work by William Godwin
+  0.48  Q866338    null                     Providence (3)                                  divine providence — God's intervention in the Universe
+  0.86  Q2868      place        1535–       Lima (2)                                        Lima — capital and largest city of Peru
+  0.89  Q1408      polity       1787–       New Jersey (2)                                  New Jersey — state of the United States of America
+  0.53  Q184186    null                     original sin (2)                                original sin — Christian belief in the state of sin in which humanity has existed since the fall o
+  0.65  Q250843    null                     primogeniture (2)                               primogeniture — type of inheritance or succession in which the first-born qualifying child inherit
+  0.37  Q7247853   null                     productive labourer (2)                         productive and unproductive labour — concepts used in classical political economy
+  0.75  Q7207      person       1533–1603   Queen Elizabeth (2)                             Elizabeth I of England — Queen of England and Ireland from 1558 to 1603 (1533–1603)
+  0.88  Q2900      place        1534–       Quito (2)                                       Quito — capital of Ecuador
+  0.55  Q547352    person       1727–1795   Styles (2)                                      Ezra Stiles — American theologian, clergyman, Yale President 1727-1795
+  0.57  Q64375     person       1707–1767   Suessmilch (2)                                  Johann Peter Süssmilch — German priest and statistician
+  0.67  Q133182    null                     superstition (2)                                superstition — belief in irrational supernatural causality
+  0.65  Q8161      null                     taxes (2)                                       tax — mandatory financial charge or other type of levy imposed on a taxpayer (an individual or leg
+  0.61  Q15994811  person       1697–1771   Wallace (2)                                     Robert Wallace — Scottish minister and economist (1697-1771)
+  0.62  Q484830    null                     barter (1)                                      barter — immediate and direct reciprocal exchange of goods or services without use of money
+  0.62  Q191778    null                     celibacy (1)                                    celibacy — state of voluntarily being unmarried, sexually abstinent, or both
+  0.39  Q207449    null                     divisions of labour (1)                         division of labour — separation of tasks in any system (particularly the society) so that particip
+  0.39  Q623282    null                     future state (1)                                afterlife — term in philosophy, religion, mythology, and fiction
+  0.59  Q180107    null                     market price (1)                                market price — economic price for which a good or service is offered in the marketplace
+  0.57  Q12352799  null                     monopoly price (1)                              monopoly price — aspect of monopolistic markets
+  0.62  Q269323    null                     natural philosophy (1)                          natural philosophy — ancient philosophical study of nature and physical universe that was dominant
+  0.58  Q3510630   null                     struggle for existence (1)                      struggle for existence — concept
+  0.39  Q184664    null                     tithes (1)                                      tithe — tax of about 10% paid, in kind or in cash, to a civil or religious institution, known sinc
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 7, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "exchangeable value": 'Q1935127', // exchange value (in the shelf)
+  "Styles": 'Q547352', // Ezra Stiles (in the shelf)
+  "Suessmilch": 'Q64375', // Johann Peter Süssmilch (in the shelf)
+  "Wallace": 'Q15994811', // Robert Wallace (in the shelf)
+  "future state": 'Q623282', // afterlife (in the shelf)
+  "tithes": 'Q184664', // tithe (in the shelf)
+  None proposed for 1, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "Providence" (Q866338 divine providence): the idea, by the book’s words “providence” (ideas.mjs), 24 December 2026; the name stays the book’s (local): other books keep it to themselves and give it by a shelf decision, so it is no alias of the lake’s
+
+Skipped by the overrides: 8
+  "God" (25) → Q302 Jesus Christ: the deity of Chapters 18 and 19, not a person of history; God (Q190) has no Master Index entry, and the shelf leaves him untagged (the precedent of Common Sense and Capital and Interest) (24 December 2026)
+  "European" (5) → Q46 Europe: the adjective (24 December 2026)
+  "Christian" (3) → Q76349 Christian Gottfried Daniel Nees von Esenbeck: the adjective (“the Christian virtues”), not the botanist the run picked (24 December 2026)
+  "South" (3) → Q1456 South Carolina: the direction (“the nations of the South”, “the South of England”), not South Carolina (24 December 2026)
+  "Americans" (2) → Q141817 German Americans: the people, not German Americans; a demonym is not linked (24 December 2026)
+  "Chinese" (2) → Q8733 Qing dynasty: the people (“all the ranks of the Chinese”), not the Qing dynasty; a demonym is not linked (24 December 2026)
+  "Lord" (2) → Q5679 Lord Byron: “the fear of the Lord” (Chapter 19): the deity, untagged as God is (24 December 2026)
+  "North" (2) → Q1454 North Carolina: the direction and “North American Indians”, not North Carolina (24 December 2026)
+
+Unresolved: 12
+  "Supreme Being" (9): no candidate fits: Q127790188 Ainz Ooal Gown (undated and little known (0 sitelinks): a namesake)
+        c18-p04: … those ideas which we wish to cherish of the [Supreme Being]. I should be inclined, therefore, as I have …
+  "French" (7): no candidate fits: Q142 France (first dated 1958, after 1798); Q30971 French Polynesia (first dated 1842, after 1798); Q691791 French River (undated and little known (14 sitelinks): a namesake)
+        c06-p03: The Dutch and [French] colonies, though under the government of exc…
+  "Burials Marriages of Births" (4): Wikidata has no item of that name
+        c07-v03: …ortion   Proportion                  Births  [Burials Marriages of Births] to of Births to                             …
+  "Deity" (4): no candidate fits: Q100355428 Deity (undated and little known (0 sitelinks): a namesake); Q100355527 Deity (undated and little known (0 sitelinks): a namesake); Q100366769 Deity (undated and little known (0 sitelinks): a namesake)
+        c12-p16: … and, consequently, the most unworthy of the [Deity] that the superstitious folly of man could in…
+  "Enquirer" (4): no candidate fits: Q116621733 Enquirer Page with Eyes Cut Out (first dated 1990, after 1798)
+        c00-p01: …win’s essay on avarice and profusion, in his [Enquirer]. The discussion started the general question…
+  "Barbarians" (3): no candidate fits: Q123267623 Barbarians (undated and little known (1 sitelinks): a namesake); Q3230951 Les barbares (first dated 1905, after 1798); Q132619900 Barbarians (undated and little known (0 sitelinks): a namesake)
+        c03-p05: …motion by this all powerful cause, clouds of [Barbarians] seemed to collect from all points of the nor…
+  "Secondly" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p16: [Secondly], That the passion between the sexes is neces…
+  "Spanish" (3): no candidate fits: Q10859 Spanish Civil War (first dated 1936, after 1798); Q478249 Spanish River (undated and little known (10 sitelinks): a namesake); Q41705771 Spanish Biographical Dictionary (dated 2011, after 1798)
+        c06-p01: …ch, notwithstanding the exaggerations of the [Spanish] writers, is supposed to be five times greate…
+  "Bk" (2): no candidate fits: Q145 United Kingdom (first dated 1921, after 1798); Q177054 Burger King (first dated 1954, after 1798); Q484678 Berkeley (first dated 1866, after 1798)
+        c11-p03: …tances, and it would be generally despised’ ([Bk]. I, ch. 5; in the third edition, Vol. I, pp.…
+  "Bk VIII" (2): Wikidata has no item of that name
+        c10-p14: …ded, to the quarter that was deficient. (See [Bk VIII], ch. 8; in the third edition, Vol II, p. 512…
+  "North American Indians" (2): no candidate fits: Q138649224 North American Indians (undated and little known (0 sitelinks): a namesake)
+        c03-p01: …n between the sexes is less ardent among the [North American Indians], than among any other race of men. Yet, notw…
+  "Poor Bill" (2): no candidate fits: Q111981987 Poor Bills Point (undated and little known (0 sitelinks): a namesake)
+        c05-p22: Mr Pitt’s [Poor Bill] has the appearance of being framed with bene…

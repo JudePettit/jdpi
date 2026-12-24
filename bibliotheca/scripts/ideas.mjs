@@ -36,6 +36,7 @@ export const IDEAS = [
     'decline-and-fall-1': { words: ['future state'] },
     'decline-and-fall-2': { at: { 'future state': 'c23-p49' } },
     'decline-and-fall-4': { at: { 'future state': 'c44-p283' } },
+    'essay-on-the-principle-of-population': { words: ['future state'] },
     'reflections-on-the-revolution-in-france': { at: { 'Future State': 'c11-p99' } },
   } },
   { q: 'Q341744', idea: 'agrarian law', books: {
@@ -141,6 +142,8 @@ export const IDEAS = [
   } },
   { q: 'Q192796', idea: 'balance of trade', books: {
     'economic-consequences-of-the-peace': { words: ['balance of trade'] },
+    'principles-of-political-economy-and-taxation': { words: ['balance of trade'] },
+    'protection-or-free-trade': { words: ['balance of trade'] },
     'the-federalist': { at: { 'balance of trade': 'c35-p05' } },
     'wealth-of-nations-1': { at: { 'balance of trade': 'c301-p01' } },
     'wealth-of-nations-2': { words: ['balance of trade'] },
@@ -148,6 +151,8 @@ export const IDEAS = [
   } },
   { q: 'Q47433', idea: 'banknote', books: {
     'economic-consequences-of-the-peace': { words: ['bank-notes'], at: { 'paper money': 'c05-n04' } },
+    'principles-of-political-economy-and-taxation': { words: ['paper currency', 'paper money', 'bank-notes'] },
+    'protection-or-free-trade': { words: ['paper money'] },
     'reflections-on-the-revolution-in-france': { words: ['paper currency'], at: { 'paper money': 'c12-p09' } },
     'the-federalist': { words: ['paper money'], at: { 'paper currency': 'c44-p06' } },
     'wealth-of-nations-1': { words: ['paper currency', 'paper money', 'bank notes', 'bank note'] },
@@ -181,8 +186,11 @@ export const IDEAS = [
     'decline-and-fall-3': { at: { barter: 'c29-p21' } },
     'decline-and-fall-4': { at: { bartering: 'c45-p71' } },
     'economic-consequences-of-the-peace': { words: ['barter'] },
+    'essay-on-the-principle-of-population': { words: ['barter'] },
     'origin-of-money': { words: ['barter'] },
     'positive-theory-of-capital': { words: ['barter'], at: { bartering: 'c308-p02' } },
+    'principles-of-political-economy-and-taxation': { words: ['barter'] },
+    'protection-or-free-trade': { words: ['barter'] },
     'reflections-on-the-revolution-in-france': { at: { barter: 'c06-p15' } },
     'second-treatise-of-government': { at: { barter: 'c05-p27' } },
     'the-federalist': { at: { bartering: 'c77-p10' } },
@@ -198,6 +206,8 @@ export const IDEAS = [
   { q: 'Q2251325', idea: 'bill of exchange', books: {
     'capital-and-interest': { at: { 'bills of exchange': 'c102-p09' } },
     'on-war': { words: ['bill of exchange'] },
+    'principles-of-political-economy-and-taxation': { words: ['bill of exchange'] },
+    'protection-or-free-trade': { words: ['bills of exchange'] },
     'reflections-on-violence': { at: { 'bills of exchange': 'c105-n118' } },
     'wealth-of-nations-1': { words: ['bills of exchange', 'bill of exchange'] },
     'wealth-of-nations-2': { words: ['bills of exchange'] },
@@ -242,6 +252,7 @@ export const IDEAS = [
     'economic-consequences-of-the-peace': { at: { 'accumulation of capital': 'c02-p27' } },
     'natural-value': { at: { 'formation of capital': 'c411-p06' } },
     'positive-theory-of-capital': { words: ['accumulation of capital', 'formation of capital'] },
+    'principles-of-political-economy-and-taxation': { words: ['accumulations of capital', 'accumulation of capital'] },
     'wealth-of-nations-1': { words: ['accumulation of stock'] },
     'what-is-property': { words: ['formation of capital'], at: { 'accumulation of capital': 'c06-p65' } },
   } },
@@ -262,6 +273,7 @@ export const IDEAS = [
     'decline-and-fall-6': { at: { 'punishment of death': 'c64-p10' } },
     'peloponnesian-war': { words: ['penalty of death'], at: { 'punishment of death': 'c09-p46' } },
     'reflections-on-violence': { at: { 'death penalty': 'c103-p77' } },
+    'theory-of-moral-sentiments': { words: ['capital punishment'] },
   } },
   // The Junius Pamphlet (20 December 2026): capitalism, whose world policy the book holds to blame for the war.
   { q: 'Q6206', idea: 'capitalism', books: {
@@ -281,6 +293,7 @@ export const IDEAS = [
     'decline-and-fall-4': { words: ['celibacy'] },
     'decline-and-fall-5': { words: ['celibacy'] },
     'decline-and-fall-6': { words: ['celibacy'] },
+    'essay-on-the-principle-of-population': { words: ['celibacy'] },
     'what-is-property': { words: ['celibacy'] },
   } },
   { q: 'Q543', idea: 'censorship', books: {
@@ -304,6 +317,7 @@ export const IDEAS = [
     'economic-consequences-of-the-peace': { at: { 'circulating capital': 'c07-p41' } },
     'natural-value': { words: ['circulating capital'], at: { 'floating capital': 'c502-p06' } },
     'positive-theory-of-capital': { words: ['circulating capital', 'floating capital'] },
+    'principles-of-political-economy-and-taxation': { words: ['circulating capitals', 'circulating capital'] },
     'wealth-of-nations-1': { words: ['circulating capitals', 'circulating capital'] },
   } },
   { q: 'Q395317', idea: 'Circumcellions', books: {
@@ -350,6 +364,7 @@ export const IDEAS = [
     'decline-and-fall-5': { at: { civilization: 'c57-p64' } },
     'decline-and-fall-6': { words: ['civilization'] },
     'economic-consequences-of-the-peace': { words: ['civilization'] },
+    'essay-on-the-principle-of-population': { words: ['civilization'] },
     'natural-value': { words: ['civilisation'] },
     'on-liberty': { words: ['civilisation'] },
     'representative-government': { words: ['civilization'] },
@@ -390,10 +405,13 @@ export const IDEAS = [
     'capital-and-interest': { words: ['competition'], not: { Competition: 'c702-n19' } },
     'communist-manifesto': { words: ['competition'] },
     'economic-consequences-of-the-peace': { words: ['competition'] },
+    'essay-on-the-principle-of-population': { words: ['competition'] },
     'free-trade': { words: ['competition'] },
     'karl-marx-and-the-close-of-his-system': { words: ['competition'], not: { competition: 'c00-p25' } },
     'natural-value': { words: ['competition'], not: { competition: 'c105-p02 c402-p12 c411-p01 c411-p03 c603-p05' } },
     'positive-theory-of-capital': { words: ['competition'] },
+    'principles-of-political-economy-and-taxation': { words: ['competition'] },
+    'protection-or-free-trade': { words: ['competition'] },
     'reflections-on-violence': { words: ['competition'], not: { competition: 'c106-p47 c106-p155' } },
     'wealth-of-nations-1': { words: ['competition'] },
     'wealth-of-nations-2': { words: ['competition'] },
@@ -439,6 +457,7 @@ export const IDEAS = [
   } },
   { q: 'Q1297822', idea: 'copyright', books: {
     'capital-and-interest': { at: { copyright: 'c603-p61' } },
+    'protection-or-free-trade': { words: ['copyright'] },
     'the-federalist': { at: { copyright: 'c43-p04' } },
     'what-is-property': { words: ['literary property'] },
   } },
@@ -502,8 +521,10 @@ export const IDEAS = [
     'decline-and-fall-4': { words: ['providence'], at: { 'divine Providence': 'c48-p10' }, not: { providence: 'c47-p64' } },
     'decline-and-fall-5': { words: ['providence'] },
     'decline-and-fall-6': { words: ['providence'], at: { 'divine Providence': 'c62-p23' }, not: { providence: 'c68-p28' } },
+    'essay-on-the-principle-of-population': { words: ['providence'] },
     'reflections-on-the-revolution-in-france': { words: ['providence'], not: { providence: 'c11-p60 c12-p02 c12-p08' } },
     'the-federalist': { words: ['providence'] },
+    'theory-of-moral-sentiments': { words: ['providence'] },
   } },
   { q: 'Q839452', idea: 'divine right of kings', books: {
     'decline-and-fall-2': { at: { 'divine right': 'c20-n31' } },
@@ -516,10 +537,13 @@ export const IDEAS = [
     'capital-and-interest': { words: ['division of labour'] },
     'communist-manifesto': { words: ['division of labor'] },
     'decline-and-fall-4': { at: { 'division of labor': 'c40-p71' } },
+    'essay-on-the-principle-of-population': { words: ['divisions of labour'] },
     'free-trade': { words: ['division of labor'] },
     'natural-value': { words: ['division of labour'] },
     'origin-of-species': { words: ['division of labour'] },
     'positive-theory-of-capital': { words: ['division of labour'] },
+    'principles-of-political-economy-and-taxation': { words: ['division of labour'] },
+    'protection-or-free-trade': { words: ['division of labor'] },
     'reflections-on-violence': { words: ['division of labour'] },
     'report-on-manufactures': { words: ['division of labor', 'Division of Labor'] },
     'socialism-utopian-and-scientific': { words: ['division of labor'] },
@@ -553,6 +577,7 @@ export const IDEAS = [
   { q: 'Q192068', idea: 'eclecticism', books: {
     'capital-and-interest': { words: ['eclecticism', 'eclectics', 'eclectic'] },
     'positive-theory-of-capital': { words: ['eclectic'] },
+    'theory-of-moral-sentiments': { words: ['Eclectics'] },
     'what-is-property': { words: ['eclecticism', 'eclectics', 'eclectic'] },
   } },
   { q: 'Q26911', idea: 'economic profit', books: {
@@ -560,6 +585,7 @@ export const IDEAS = [
     'karl-marx-and-the-close-of-his-system': { words: ['profit'] },
     'natural-value': { words: ['profit'] },
     'positive-theory-of-capital': { words: ['profit'], not: { profit: 'c402-p02#1 c602-p09#2 c605-n04#5 c605-n04#6 c606-p27#2 c606-p27#3 c702-n21#1' } },
+    'principles-of-political-economy-and-taxation': { words: ['profits of stock', 'profit of stock'] },
     'wealth-of-nations-1': { words: ['profits of stock'], at: { 'profit of stock': 'c110-p36' } },
     'wealth-of-nations-2': { words: ['profits of stock'] },
   } },
@@ -568,10 +594,13 @@ export const IDEAS = [
     'karl-marx-and-the-close-of-his-system': { at: { 'ground rents': 'c04-p11' } },
     'natural-value': { words: ['rent of land', 'land rent'] },
     'positive-theory-of-capital': { words: ['rent of land', 'land rent'] },
+    'principles-of-political-economy-and-taxation': { words: ['rent of land'] },
+    'protection-or-free-trade': { words: ['economic rent', 'ground rents', 'ground rent'] },
     'wealth-of-nations-1': { words: ['rent of land'], at: { 'ground-rent': 'c110-p55' } },
     'wealth-of-nations-2': { words: ['rent of land', 'ground-rents', 'ground-rent', 'land rent'], at: { 'land-rent': 'c407-p191' } },
   } },
   { q: 'Q2251551', idea: 'effective demand', books: {
+    'principles-of-political-economy-and-taxation': { words: ['effectual demand'] },
     'wealth-of-nations-1': { words: ['effectual demand'] },
     'wealth-of-nations-2': { words: ['effectual demand'] },
   } },
@@ -585,12 +614,19 @@ export const IDEAS = [
   } },
   { q: 'Q187668', idea: 'emigration', books: {
     'economic-consequences-of-the-peace': { words: ['emigration'] },
+    'essay-on-the-principle-of-population': { words: ['emigration'] },
     'reflections-on-the-revolution-in-france': { at: { emigrations: 'c10-p88' } },
     'wealth-of-nations-1': { at: { emigration: 'c111-p133' } },
   } },
   { q: 'Q681925', idea: 'English Poor Laws', books: {
+    'essay-on-the-principle-of-population': { words: ['poor laws'] },
+    'principles-of-political-economy-and-taxation': { words: ['poor laws'] },
     'rights-of-man': { words: ['poor laws'] },
     'wealth-of-nations-1': { words: ['poor laws'] },
+  } },
+  // Smith's "Epicurean" system, Part VI (24 December 2026).
+  { q: 'Q179541', idea: 'Epicureanism', books: {
+    'theory-of-moral-sentiments': { words: ['Epicurean'] },
   } },
   { q: 'Q773009', idea: 'equality', books: {
     'common-sense': { words: ['equality'] },
@@ -600,6 +636,7 @@ export const IDEAS = [
     'decline-and-fall-4': { off: ['equality'], at: { equality: 'c42-p54 c42-n55 c44-p133' } },
     'decline-and-fall-5': { off: ['equality'], at: { equality: 'c51-p286' } },
     'economic-consequences-of-the-peace': { off: ['equality'], at: { equality: 'c03-p39' } },
+    'essay-on-the-principle-of-population': { words: ['equality'] },
     'natural-value': { off: ['equality'], at: { equality: 'c207-p03' } },
     'on-liberty': { words: ['equality'] },
     'second-treatise-of-government': { words: ['equality'], not: { equality: 'c08-p16 c08-p19' } },
@@ -628,10 +665,12 @@ export const IDEAS = [
     'capital-and-interest': { words: ['value in exchange', 'exchange values', 'exchange value'], at: { 'exchangeable value': 'c104-p15' } },
     'communist-manifesto': { at: { 'exchange value': 'c01-p18' } },
     'economic-consequences-of-the-peace': { words: ['exchange value'], at: { 'value in exchange': 'c04-p110' } },
+    'essay-on-the-principle-of-population': { words: ['exchangeable value'] },
     'karl-marx-and-the-close-of-his-system': { words: ['exchange values', 'exchange value'], at: { 'value in exchange': 'c05-p26' } },
     'natural-value': { words: ['exchange value'] },
     'origin-of-money': { at: { 'exchange value': 'c08-p05' } },
     'positive-theory-of-capital': { words: ['exchange value'], at: { 'value in exchange': 'c301-p08', 'exchange values': 'c308-p06' } },
+    'principles-of-political-economy-and-taxation': { words: ['exchangeable value', 'value in exchange'] },
     'wealth-of-nations-1': { words: ['exchangeable value', 'value in exchange'] },
     'wealth-of-nations-2': { words: ['exchangeable value'] },
     'what-is-property': { words: ['exchangeable value'] },
@@ -640,6 +679,7 @@ export const IDEAS = [
     'decline-and-fall-1': { words: ['excise'] },
     'decline-and-fall-6': { words: ['excise'] },
     'economic-consequences-of-the-peace': { at: { excise: 'c07-n36' } },
+    'protection-or-free-trade': { words: ['excise'] },
     'reflections-on-the-revolution-in-france': { at: { excise: 'c10-p64' } },
     'rights-of-man': { words: ['excise'] },
     'the-federalist': { words: ['excises', 'excise'] },
@@ -665,6 +705,7 @@ export const IDEAS = [
     'positive-theory-of-capital': { words: ['exploitation theory'] },
   } },
   { q: 'Q442593', idea: 'export subsidy', books: {
+    'principles-of-political-economy-and-taxation': { words: ['bounties on the exportation', 'bounty on the exportation', 'bounties on exportation', 'bounty on exportation'] },
     'the-federalist': { at: { bounties: 'c41-p07' } },
     'wealth-of-nations-1': { words: ['bounty upon the exportation', 'bounty'], at: { bounties: 'c111-p157' }, not: { bounty: 'c304-p05 c304-p06' } },
     'wealth-of-nations-2': { words: ['bounties upon the exportation', 'bounty upon the exportation', 'bounties upon exportation', 'bounty upon exportation', 'bounties', 'bounty'], not: { bounty: 'c401-p30#1 c401-p30#2 c402-p18 c406-p32 c407-p153#1 c407-p153#2 c407-p153#3 c501-p179 c503-p02#1 c503-p02#2 c503-p65', bounties: 'c407-p04' } },
@@ -686,10 +727,12 @@ export const IDEAS = [
     'decline-and-fall-5': { words: ['famine'] },
     'decline-and-fall-6': { words: ['famine'] },
     'economic-consequences-of-the-peace': { words: ['famine'] },
+    'essay-on-the-principle-of-population': { words: ['famines', 'famine'] },
     'on-war': { words: ['famine'] },
     'origin-of-species': { at: { famines: 'c01-p44', famine: 'c15-p57' } },
     'peloponnesian-war': { words: ['famine'], at: { famines: 'c01-p23' } },
     'positive-theory-of-capital': { words: ['famine'] },
+    'principles-of-political-economy-and-taxation': { words: ['famine'] },
     'the-federalist': { at: { famine: 'c73-p05' } },
     'wealth-of-nations-1': { words: ['famine'], at: { famines: 'c111-p168' } },
     'wealth-of-nations-2': { words: ['famine'], at: { famines: 'c405-p46' } },
@@ -739,6 +782,7 @@ export const IDEAS = [
     'karl-marx-and-the-close-of-his-system': { at: { 'fixed capital': 'c00-p07' } },
     'natural-value': { words: ['fixed capitals', 'fixed capital'] },
     'positive-theory-of-capital': { words: ['fixed capital'] },
+    'principles-of-political-economy-and-taxation': { words: ['fixed capitals', 'fixed capital'] },
     'wealth-of-nations-1': { words: ['fixed capital'], at: { 'fixed capitals': 'c201-p05' } },
   } },
   { q: 'Q1427134', idea: 'flanking maneuver', books: {
@@ -808,6 +852,8 @@ export const IDEAS = [
   } },
   { q: 'Q3024789', idea: 'government debt', books: {
     'economic-consequences-of-the-peace': { words: ['national debt', 'public debt'], at: { 'public debts': 'c04-p36' } },
+    'principles-of-political-economy-and-taxation': { words: ['national debt'] },
+    'protection-or-free-trade': { words: ['public debts', 'public debt'] },
     'reflections-on-the-revolution-in-france': { words: ['public debts'], at: { 'national debt': 'c10-p68', 'public debt': 'c10-p48' } },
     'rights-of-man': { words: ['National Debt'] },
     'the-federalist': { words: ['public debt'], at: { 'national debts': 'c30-p05', 'national debt': 'c07-p10' } },
@@ -934,6 +980,9 @@ export const IDEAS = [
     'reflections-on-the-revolution-in-france': { at: { infallibility: 'c09-p13' } },
     'what-is-property': { words: ['infallibility'] },
   } },
+  { q: 'Q6028896', idea: 'infant industry argument', books: {
+    'protection-or-free-trade': { words: ['infant industries', 'infant industry'] },
+  } },
   { q: 'Q35865', idea: 'inflation', books: {
     'economic-consequences-of-the-peace': { words: ['inflationism', 'inflation'] },
   } },
@@ -973,6 +1022,7 @@ export const IDEAS = [
     'natural-value': { words: ['rates of interest', 'rate of interest', 'interest rate'] },
     'origin-of-money': { at: { 'rate of interest': 'c05-p19' } },
     'positive-theory-of-capital': { words: ['rates of interest', 'rate of interest', 'interest rate'] },
+    'principles-of-political-economy-and-taxation': { words: ['rates of interest', 'rate of interest'] },
     'wealth-of-nations-1': { words: ['rate of interest'] },
     'wealth-of-nations-2': { words: ['rate of interest'] },
     'what-is-property': { words: ['rates of interest', 'rate of interest'] },
@@ -1008,6 +1058,7 @@ export const IDEAS = [
     'communist-manifesto': { words: ["trades' unions"] },
     'on-liberty': { at: { 'trades unions': 'c00-p20' } },
     'positive-theory-of-capital': { at: { 'Trade Unions': 'c00-p27' } },
+    'protection-or-free-trade': { words: ['trades unions', 'trade unions'] },
     'reflections-on-violence': { words: ['trades unions', 'trade unions', 'trades union', 'trade union'] },
   } },
   { q: 'Q3748888', idea: 'labour power', books: {
@@ -1016,6 +1067,9 @@ export const IDEAS = [
     'karl-marx-and-the-close-of-his-system': { words: ['labour power'] },
     'natural-value': { words: ['labour power'] },
     'positive-theory-of-capital': { words: ['labour power'] },
+  } },
+  { q: 'Q1057250', idea: 'land value tax', books: {
+    'protection-or-free-trade': { words: ['taxation of land values', 'single tax'] },
   } },
   { q: 'Q837443', idea: 'law of Moses', books: {
     'capital-and-interest': { at: { 'Mosaic Code': 'c101-n10' } },
@@ -1031,6 +1085,7 @@ export const IDEAS = [
     'decline-and-fall-2': { at: { 'legal tender': 'c17-n226' } },
     'decline-and-fall-4': { at: { 'legal tender': 'c44-p227' } },
     'economic-consequences-of-the-peace': { at: { 'legal tender': 'c06-p19' } },
+    'principles-of-political-economy-and-taxation': { words: ['legal tender'] },
     'the-federalist': { at: { 'legal tender': 'c44-p04' } },
     'wealth-of-nations-1': { words: ['legal tender'] },
     'wealth-of-nations-2': { at: { 'legal tender': 'c502-p13' } },
@@ -1057,7 +1112,11 @@ export const IDEAS = [
   } },
   { q: 'Q10953913', idea: 'luxury', books: {
     'discourses-on-livy': { words: ['luxury'] },
+    'essay-on-the-principle-of-population': { words: ['luxuries', 'luxury'] },
+    'principles-of-political-economy-and-taxation': { words: ['luxuries', 'luxury'] },
+    'protection-or-free-trade': { words: ['luxuries', 'luxury'] },
     'reflections-on-violence': { at: { luxury: 'c107-p157' } },
+    'theory-of-moral-sentiments': { words: ['luxury'] },
     'wealth-of-nations-1': { words: ['luxury'] },
     'wealth-of-nations-2': { words: ['luxury'] },
     'what-is-property': { words: ['luxury'] },
@@ -1076,6 +1135,7 @@ export const IDEAS = [
     'what-is-property': { at: { 'MAJORITY RULE': 'c03-p41' } },
   } },
   { q: 'Q828341', idea: 'Malthusianism', books: {
+    'essay-on-the-principle-of-population': { words: ['principle of population'] },
     'origin-of-species': { at: { 'doctrine of Malthus': 'c00-p45' } },
   } },
   { q: 'Q1888807', idea: 'Manchester liberalism', books: {
@@ -1094,9 +1154,11 @@ export const IDEAS = [
   { q: 'Q180107', idea: 'market price', books: {
     'capital-and-interest': { words: ['market prices', 'market price'] },
     'decline-and-fall-4': { words: ['market price'] },
+    'essay-on-the-principle-of-population': { words: ['market price'] },
     'karl-marx-and-the-close-of-his-system': { words: ['market prices'], at: { 'market price': 'c02-p14' } },
     'natural-value': { words: ['market price'] },
     'positive-theory-of-capital': { words: ['market prices', 'market price'] },
+    'principles-of-political-economy-and-taxation': { words: ['market prices', 'market price'] },
     'wealth-of-nations-1': { words: ['market price'] },
     'wealth-of-nations-2': { words: ['market price'] },
     'what-is-property': { at: { 'market price': 'c06-p26' } },
@@ -1119,6 +1181,7 @@ export const IDEAS = [
     'karl-marx-and-the-close-of-his-system': { words: ['means of production'] },
     'natural-value': { words: ['means of production'], at: { 'instruments of production': 'c302-p09' } },
     'positive-theory-of-capital': { words: ['instruments of production', 'means of production'] },
+    'protection-or-free-trade': { words: ['means of production'] },
     'what-is-property': { words: ['instruments of production', 'means of production'] },
   } },
   { q: 'Q11105360', idea: 'medium of exchange', books: {
@@ -1127,9 +1190,14 @@ export const IDEAS = [
     'karl-marx-and-the-close-of-his-system': { at: { 'medium of exchange': 'c01-p02' } },
     'natural-value': { at: { 'medium of exchange': 'c111-p10' } },
     'origin-of-money': { words: ['medium of exchange', 'media of exchange'] },
+    'principles-of-political-economy-and-taxation': { words: ['medium of exchange'] },
+    'protection-or-free-trade': { words: ['medium of exchange'] },
     'wealth-of-nations-1': { words: ['instrument of commerce'], at: { 'instruments of commerce': 'c104-p03' } },
     'wealth-of-nations-2': { words: ['instruments of commerce', 'instrument of commerce'] },
     'what-is-property': { at: { 'instrument of commerce': 'c06-p60' } },
+  } },
+  { q: 'Q162527', idea: 'mercantilism', books: {
+    'protection-or-free-trade': { words: ['mercantile system'] },
   } },
   { q: 'Q35277', idea: 'metaphysics', books: {
     'decline-and-fall-1': { words: ['metaphysics'] },
@@ -1143,6 +1211,7 @@ export const IDEAS = [
     'reflections-on-the-revolution-in-france': { words: ['metaphysics'] },
     'reflections-on-violence': { at: { metaphysics: 'c104-p113' } },
     'socialism-utopian-and-scientific': { words: ['metaphysics'] },
+    'theory-of-moral-sentiments': { words: ['metaphysics'] },
     'wealth-of-nations-2': { words: ['metaphysics'] },
     'what-is-property': { words: ['metaphysics'] },
   } },
@@ -1202,8 +1271,10 @@ export const IDEAS = [
     'origin-of-species': { words: ['mimicry'] },
   } },
   { q: 'Q1368', idea: 'money', books: {
+    'essay-on-the-principle-of-population': { words: ['money'] },
     'origin-of-money': { words: ['money'] },
     'second-treatise-of-government': { words: ['money'] },
+    'protection-or-free-trade': { words: ['money'] },
     'wealth-of-nations-1': { off: ['money'], at: { money: 'c104-p07#2 c104-p07#3 c105-p06#5 c105-p06#6 c105-p06#7 c105-p09 c105-p13#1 c105-p16#2 c105-p16#3 c105-p16#4 c105-p16#5 c105-p16#6 c105-p20#1 c105-p20#2 c105-p21 c105-p43#1 c105-p43#2' } },
   } },
   { q: 'Q183091', idea: 'monophysitism', books: {
@@ -1222,6 +1293,8 @@ export const IDEAS = [
     'karl-marx-and-the-close-of-his-system': { words: ['monopoly'] },
     'natural-value': { words: ['monopolies', 'monopoly'] },
     'positive-theory-of-capital': { words: ['monopoly'], not: { monopoly: 'c01-p04' } },
+    'principles-of-political-economy-and-taxation': { words: ['monopolies', 'monopoly'] },
+    'protection-or-free-trade': { words: ['monopolies', 'monopoly'] },
     'reflections-on-the-revolution-in-france': { words: ['monopoly'], not: { monopoly: 'c10-p39' } },
     'reflections-on-violence': { off: ['monopoly'], at: { monopoly: 'c101-n13' } },
     'wealth-of-nations-1': { words: ['monopolies', 'monopoly'] },
@@ -1230,6 +1303,8 @@ export const IDEAS = [
   } },
   { q: 'Q12352799', idea: 'monopoly price', books: {
     'capital-and-interest': { words: ['monopoly price'] },
+    'essay-on-the-principle-of-population': { words: ['monopoly price'] },
+    'principles-of-political-economy-and-taxation': { words: ['monopoly price'] },
     'wealth-of-nations-1': { words: ['monopoly price'] },
     'wealth-of-nations-2': { words: ['monopoly price'] },
   } },
@@ -1261,7 +1336,9 @@ export const IDEAS = [
   } },
   { q: 'Q269323', idea: 'natural philosophy', books: {
     'decline-and-fall-3': { at: { 'natural philosophy': 'c30-n148' } },
+    'essay-on-the-principle-of-population': { words: ['natural philosophy'] },
     'on-liberty': { at: { 'natural philosophy': 'c02-p28' } },
+    'theory-of-moral-sentiments': { words: ['natural philosophy'] },
     'wealth-of-nations-2': { words: ['natural philosophy'] },
   } },
   { q: 'Q20859012', idea: 'natural rights', books: {
@@ -1271,6 +1348,7 @@ export const IDEAS = [
     'decline-and-fall-4': { at: { 'natural rights': 'c39-p109', 'natural right': 'c44-p283' } },
     'leviathan': { words: ['right of nature'] },
     'natural-value': { at: { 'Natural Rights': 'c510-p08' } },
+    'protection-or-free-trade': { words: ['natural rights', 'natural right'] },
     'reflections-on-the-revolution-in-france': { words: ['natural rights'], at: { 'natural right': 'c11-p21' } },
     'reflections-on-violence': { words: ['natural right'], at: { 'natural rights': 'c01-p53' } },
     'rights-of-man': { words: ['natural rights'] },
@@ -1286,6 +1364,10 @@ export const IDEAS = [
   } },
   { q: 'Q318785', idea: 'Navigation Acts', books: {
     'wealth-of-nations-2': { words: ['act of navigation'] },
+  } },
+  // Smith's "later Platonists", the Eclectics after the age of Augustus, Part VI (24 December 2026).
+  { q: 'Q162145', idea: 'Neoplatonism', books: {
+    'theory-of-moral-sentiments': { words: ['Platonists'] },
   } },
   { q: 'Q168414', idea: 'Nestorianism', books: {
     'decline-and-fall-2': { at: { Nestorian: 'c26-n38' } },
@@ -1352,6 +1434,7 @@ export const IDEAS = [
     'common-sense': { words: ['original sin'] },
     'decline-and-fall-3': { at: { 'original sin': 'c33-p36' } },
     'decline-and-fall-5': { at: { 'original sin': 'c54-p41' } },
+    'essay-on-the-principle-of-population': { words: ['original sin'] },
     'reflections-on-violence': { words: ['original sin'] },
   } },
   { q: 'Q186240', idea: 'ostracism', books: {
@@ -1423,6 +1506,7 @@ export const IDEAS = [
   { q: 'Q836994', idea: 'pauperism', books: {
     'communist-manifesto': { at: { pauperism: 'c01-p56' } },
     'on-liberty': { at: { pauperism: 'c05-p23' } },
+    'protection-or-free-trade': { words: ['pauperism'] },
     'what-is-property': { words: ['pauperism'] },
   } },
   { q: 'Q156223', idea: 'pension', books: {
@@ -1457,6 +1541,11 @@ export const IDEAS = [
   } },
   { q: 'Q120999319', idea: 'phlogiston theory', books: {
     'on-liberty': { at: { phlogiston: 'c02-p28' } },
+  } },
+  // Malthus's "French economists", whose definition of wealth Chapter 17 weighs: the physiocrats (24 December 2026).
+  { q: 'Q183244', idea: 'physiocracy', books: {
+    'essay-on-the-principle-of-population': { words: ['French economists'], at: { economists: 'c17-p01#2 c17-p04#2 c17-p06' } },
+    'protection-or-free-trade': { words: ['French economists'] },
   } },
   { q: 'Q1644573', idea: 'pilgrimage', books: {
     'decline-and-fall-1': { at: { pilgrimage: 'c06-p60' } },
@@ -1534,6 +1623,7 @@ export const IDEAS = [
     'decline-and-fall-4': { words: ['right of primogeniture', 'primogeniture'] },
     'decline-and-fall-5': { words: ['right of primogeniture'], at: { primogeniture: 'c50-p240' } },
     'decline-and-fall-6': { words: ['right of primogeniture'] },
+    'essay-on-the-principle-of-population': { words: ['right of primogeniture', 'primogeniture'] },
     'rights-of-man': { words: ['primogeniture'] },
     'wealth-of-nations-1': { words: ['right of primogeniture', 'law of primogeniture'] },
     'wealth-of-nations-2': { words: ['right of primogeniture'] },
@@ -1548,10 +1638,12 @@ export const IDEAS = [
     'decline-and-fall-4': { at: { 'private property': 'c41-p125' } },
     'decline-and-fall-6': { at: { 'private property': 'c71-p76' } },
     'economic-consequences-of-the-peace': { words: ['private property'] },
+    'essay-on-the-principle-of-population': { words: ['administration of property'] },
     'natural-value': { words: ['private property'] },
     'on-liberty': { at: { 'private property': 'c03-p01' } },
     'peloponnesian-war': { words: ['private property'] },
     'positive-theory-of-capital': { words: ['private property'] },
+    'protection-or-free-trade': { words: ['private property'] },
     'reflections-on-the-revolution-in-france': { words: ['private property'] },
     'wealth-of-nations-1': { words: ['private property'] },
     'wealth-of-nations-2': { words: ['private property'] },
@@ -1563,12 +1655,16 @@ export const IDEAS = [
     'karl-marx-and-the-close-of-his-system': { words: ['costs of production', 'cost of production'] },
     'natural-value': { words: ['costs of production', 'cost of production'], at: { 'production costs': 'c602-p07' } },
     'positive-theory-of-capital': { words: ['costs of production'], at: { 'cost of production': 'c305-p11', 'production costs': 'c310-p11' } },
+    'principles-of-political-economy-and-taxation': { words: ['cost of production'] },
+    'protection-or-free-trade': { words: ['cost of production'] },
     'what-is-property': { words: ['production costs'], at: { 'cost of production': 'c04-p183' } },
   } },
   { q: 'Q7247853', idea: 'productive and unproductive labour', books: {
     'capital-and-interest': { words: ['productive labourers', 'productive labour'], at: { 'unproductive labour': 'c105-p57' } },
+    'essay-on-the-principle-of-population': { words: ['unproductive labourer', 'productive labourers', 'productive labourer', 'productive labour'] },
     'natural-value': { words: ['productive labour'] },
     'positive-theory-of-capital': { words: ['productive labourers', 'productive labour'] },
+    'principles-of-political-economy-and-taxation': { words: ['unproductive labourers', 'unproductive labour', 'productive labour'] },
     'wealth-of-nations-1': { words: ['unproductive labourers', 'productive labourers', 'unproductive hands', 'productive labour', 'productive hands'], at: { 'unproductive labour': 'c203-p01' } },
     'wealth-of-nations-2': { words: ['unproductive labourers', 'productive labourers', 'unproductive labour', 'productive labour'], at: { 'productive and unproductive labour': 'c409-p31' } },
   } },
@@ -1591,6 +1687,7 @@ export const IDEAS = [
   // Protection", "protection to home industry"), and the lake's protectionism has it for a name.
   { q: 'Q179073', idea: 'protectionism', books: {
     'free-trade': { words: ['protection', 'protectionist'] },
+    'protection-or-free-trade': { words: ['protectionism', 'protection', 'protectionist'] },
   } },
   { q: 'Q164142', idea: 'protectorate', books: {
     'economic-consequences-of-the-peace': { at: { protectorates: 'c04-p42' } },
@@ -1611,6 +1708,7 @@ export const IDEAS = [
     'representative-government': { words: ['public opinion'] },
     'on-war': { words: ['public opinion'] },
     'positive-theory-of-capital': { at: { 'public opinion': 'c104-n11' } },
+    'protection-or-free-trade': { words: ['public opinion'] },
     'reflections-on-violence': { words: ['public opinion'] },
     'the-federalist': { words: ['public opinion'] },
     'washington-farewell-address': { words: ['public opinion'] },
@@ -1630,6 +1728,7 @@ export const IDEAS = [
     'capital-and-interest': { words: ['rate of profit'] },
     'karl-marx-and-the-close-of-his-system': { words: ['rates of profit', 'rate of profits', 'rate of profit', 'profit rate'] },
     'positive-theory-of-capital': { words: ['rate of profit'] },
+    'principles-of-political-economy-and-taxation': { words: ['rates of profit', 'rate of profits', 'rate of profit'] },
     'wealth-of-nations-1': { words: ['rates of profit', 'rate of profit'] },
     'wealth-of-nations-2': { words: ['rate of profit'] },
   } },
@@ -1753,6 +1852,7 @@ export const IDEAS = [
     'the-federalist': { words: ['seditions', 'sedition'] },
   } },
   { q: 'Q478641', idea: 'seigniorage', books: {
+    'principles-of-political-economy-and-taxation': { words: ['seignorage'] },
     'wealth-of-nations-1': { words: ['seignorage'] },
     'wealth-of-nations-2': { words: ['seignorage'] },
   } },
@@ -1763,6 +1863,7 @@ export const IDEAS = [
   { q: 'Q103350', idea: 'serfdom', books: {
     'communist-manifesto': { words: ['serfs', 'serf'], at: { serfdom: 'c01-p56' } },
     'magna-carta': { words: ['villein'] }, // a villein amerced saving his wainage (chapter 20)
+    'protection-or-free-trade': { words: ['serfdom'] },
     'reflections-on-violence': { at: { serfdom: 'c105-p109' } },
     'wealth-of-nations-1': { words: ['villanage'], at: { villains: 'c302-p12' } },
     'what-is-property': { words: ['villeins', 'serfs', 'serf'] },
@@ -1785,6 +1886,7 @@ export const IDEAS = [
   { q: 'Q7524588', idea: 'sinking fund', books: {
     'economic-consequences-of-the-peace': { words: ['sinking fund'] },
     'natural-value': { at: { 'sinking fund': 'c406-n05' } },
+    'principles-of-political-economy-and-taxation': { words: ['sinking fund'] },
     'wealth-of-nations-2': { words: ['sinking fund'], at: { 'Sinking funds': 'c503-p39' } },
   } },
   { q: 'Q8463', idea: 'slavery', books: {
@@ -1804,6 +1906,7 @@ export const IDEAS = [
     'representative-government': { words: ['slavery'], not: { slavery: 'c03-p06 c07-p13' } },
     'peloponnesian-war': { off: ['slavery'] },
     'positive-theory-of-capital': { at: { slavery: 'c607-n04' } },
+    'protection-or-free-trade': { words: ['slavery'] },
     'reflections-on-the-revolution-in-france': { words: ['slavery'], not: { slavery: 'c02-p37 c08-p05 c09-p08' } },
     'reflections-on-violence': { off: ['slavery'] },
     'the-federalist': { off: ['slavery'] },
@@ -1815,6 +1918,8 @@ export const IDEAS = [
   { q: 'Q184840', idea: 'smuggling', books: {
     'economic-consequences-of-the-peace': { at: { smuggling: 'c05-n29', smuggled: 'c05-p157' } },
     'peloponnesian-war': { at: { smugglers: 'c12-p48' } },
+    'principles-of-political-economy-and-taxation': { words: ['smuggling'] },
+    'protection-or-free-trade': { words: ['smuggling'] },
     'the-federalist': { words: ['contraband'], at: { 'contraband trade': 'c12-p13', smuggling: 'c35-p05' } },
     'wealth-of-nations-1': { words: ['smuggling', 'smuggled'], at: { 'contraband trade': 'c111-p177', smuggler: 'c110-p35' } },
     'wealth-of-nations-2': { words: ['smuggling', 'smuggled', 'smuggler'], at: { 'contraband trade': 'c407-p153', smugglers: 'c403-p02' } },
@@ -1833,6 +1938,7 @@ export const IDEAS = [
   } },
   { q: 'Q2472954', idea: 'stamp duty', books: {
     'economic-consequences-of-the-peace': { at: { 'stamp duties': 'c05-p150' } },
+    'principles-of-political-economy-and-taxation': { words: ['Stamp duties'] },
     'wealth-of-nations-2': { words: ['stamp duties', 'stamp duty'] },
   } },
   { q: 'Q1365383', idea: 'standing army', books: {
@@ -1842,6 +1948,7 @@ export const IDEAS = [
     'decline-and-fall-6': { at: { 'standing force': 'c67-p23' } },
     'economic-consequences-of-the-peace': { at: { 'standing army': 'c05-n118' } },
     'on-war': { words: ['standing armies', 'standing army'] },
+    'protection-or-free-trade': { words: ['standing armies', 'standing army'] },
     'the-federalist': { words: ['standing armies', 'standing army'], at: { 'standing force': 'c41-p06' } },
     'wealth-of-nations-2': { words: ['standing armies', 'standing army'] },
   } },
@@ -1864,13 +1971,20 @@ export const IDEAS = [
     'rights-of-man': { words: ['state of nature'] },
     'second-treatise-of-government': { words: ['state of nature'] },
     'the-federalist': { at: { 'state of nature': 'c51-p04' } },
+    'theory-of-moral-sentiments': { words: ['state of nature'] },
     'what-is-property': { words: ['state of nature'] },
+  } },
+  // The Stoics and "the stoical philosophy" Smith weighs in Part I and Part VI (24 December 2026).
+  { q: 'Q48235', idea: 'stoicism', books: {
+    'theory-of-moral-sentiments': { words: ['stoical philosophy', 'stoics'] },
   } },
   { q: 'Q49776', idea: 'strike', books: {
     'reflections-on-violence': { words: ['strikes', 'strike'], not: { strikes: 'c800-p02#2 c800-p06', strike: 'c104-p90 c104-p97' } },
   } },
   { q: 'Q3510630', idea: 'struggle for existence', books: {
+    'essay-on-the-principle-of-population': { words: ['struggle for existence'] },
     'origin-of-species': { words: ['struggle for existence', 'struggle for life'] },
+    'protection-or-free-trade': { words: ['struggle for existence'] },
   } },
   { q: 'Q1966981', idea: 'Subjective theory of value', books: {
     'natural-value': { words: ['subjective value'] },
@@ -1882,6 +1996,7 @@ export const IDEAS = [
     'decline-and-fall-3': { off: ['subsidy'] },
     'decline-and-fall-4': { off: ['subsidy'] },
     'decline-and-fall-6': { off: ['subsidy'] },
+    'protection-or-free-trade': { words: ['subsidies', 'subsidy', 'bounties', 'bounty'], not: { bounty: 'c17-p22' } },
     'report-on-manufactures': { words: ['Pecuniary Bounties', 'pecuniary bounties', 'bounties', 'bounty'] },
     'the-federalist': { at: { bounties: 'c04-p07' } },
     'wealth-of-nations-1': { off: ['subsidy'] },
@@ -1908,11 +2023,13 @@ export const IDEAS = [
     'decline-and-fall-5': { words: ['superstition'], at: { superstitions: 'c56-p18' } },
     'decline-and-fall-6': { words: ['superstition'], at: { superstitions: 'c61-p86' } },
     'leviathan': { words: ['superstition'] },
+    'essay-on-the-principle-of-population': { words: ['superstition'] },
     'on-liberty': { words: ['superstition'], at: { superstitions: 'c01-p06' } },
     'reflections-on-the-revolution-in-france': { words: ['superstitions', 'superstition'] },
     'reflections-on-violence': { words: ['superstitions', 'superstition'] },
     'rights-of-man': { words: ['superstition'] },
     'the-federalist': { words: ['superstition'] },
+    'theory-of-moral-sentiments': { words: ['superstitions', 'superstition'] },
     'wealth-of-nations-1': { at: { superstition: 'c205-p22' } },
     'wealth-of-nations-2': { words: ['superstition'] },
     'what-is-property': { words: ['superstition'], at: { superstitions: 'c03-p38' } },
@@ -1923,6 +2040,8 @@ export const IDEAS = [
     'natural-value': { words: ['supply and demand', 'demand and supply'] },
     'origin-of-money': { at: { 'supply and demand': 'c03-p01' } },
     'positive-theory-of-capital': { words: ['supply and demand'] },
+    'principles-of-political-economy-and-taxation': { words: ['supply and demand', 'demand and supply'] },
+    'protection-or-free-trade': { words: ['supply and demand'] },
   } },
   { q: 'Q332425', idea: 'surplus value', books: {
     'capital-and-interest': { words: ['surplus value'], at: { 'surplus values': 'c800-p18' } },
@@ -1939,7 +2058,9 @@ export const IDEAS = [
     'capital-and-interest': { off: ['tariff'] },
     'communist-manifesto': { at: { tariff: 'c01-p27' } },
     'economic-consequences-of-the-peace': { words: ['tariffs', 'tariff'], not: { tariffs: 'c04-n142' } },
+    'importation-act-1846': { words: ['Duties of Customs', 'Duties', 'Duty'] },
     'on-war': { off: ['tariff'] },
+    'protection-or-free-trade': { words: ['tariffs', 'tariff'] },
     'reflections-on-violence': { words: ['tariffs', 'tariff'] },
     'the-federalist': { off: ['tariff'] },
     'wealth-of-nations-2': { off: ['tariff'], at: { tariff: 'c402-p38 c502-p227#1 c502-p227#2' } },
@@ -1947,10 +2068,13 @@ export const IDEAS = [
   { q: 'Q8161', idea: 'tax', books: {
     'constitution-of-the-empire-of-japan': { words: ['taxes'] },
     'economic-consequences-of-the-peace': { words: ['taxation'] },
+    'essay-on-the-principle-of-population': { words: ['taxes'] },
     'natural-value': { words: ['taxation'], off: ['tax'] },
     'on-liberty': { words: ['taxation'], off: ['tax'] },
     'second-treatise-of-government': { at: { taxes: 'c11-p13 c11-p18' } },
     'representative-government': { words: ['taxation'] },
+    'principles-of-political-economy-and-taxation': { words: ['taxation'], off: ['tax'] },
+    'protection-or-free-trade': { words: ['taxation', 'taxes', 'tax'] },
     'rights-of-man': { words: ['taxes', 'taxation'] },
     'the-federalist': { words: ['taxation'], off: ['tax'] },
     'washington-farewell-address': { words: ['taxes'] },
@@ -1987,6 +2111,8 @@ export const IDEAS = [
     'decline-and-fall-5': { words: ['tithes'] },
     'decline-and-fall-6': { words: ['tithes'] },
     'economic-consequences-of-the-peace': { at: { tithe: 'c04-p100' } },
+    'essay-on-the-principle-of-population': { words: ['tithes'] },
+    'principles-of-political-economy-and-taxation': { words: ['tithes', 'tithe'] },
     'urban-ii-at-clermont': { at: { tithes: 'c02-p05' } },
     'wealth-of-nations-1': { words: ['tithe'], at: { tithes: 'c304-p20' } },
     'wealth-of-nations-2': { words: ['tithes', 'tithe'] },
@@ -2007,6 +2133,7 @@ export const IDEAS = [
     'reflections-on-the-revolution-in-france': { words: ['torture'], not: { torture: 'c08-p19' } },
   } },
   { q: 'Q49780', idea: 'trade unionism', books: {
+    'protection-or-free-trade': { words: ['trades unionism'] },
     'reflections-on-violence': { words: ['trades unionism', 'trade unionism', 'syndicalism'] },
   } },
   { q: 'Q1460770', idea: 'Transmutation of species', books: {
@@ -2031,6 +2158,7 @@ export const IDEAS = [
     'reflections-on-the-revolution-in-france': { words: ['treason'], at: { treasons: 'c05-p06' } },
     'reflections-on-violence': { words: ['treason'], at: { treasons: 'c103-p75' } },
     'the-federalist': { words: ['treason'], at: { treasons: 'c43-p05' } },
+    'theory-of-moral-sentiments': { words: ['treason'] },
     'what-is-property': { words: ['treason'] },
   } },
   { q: 'Q788874', idea: 'trial by combat', books: {
@@ -2059,6 +2187,7 @@ export const IDEAS = [
     'decline-and-fall-6': { words: ['tyranny'] },
     'economic-consequences-of-the-peace': { words: ['tyranny'] },
     'leviathan': { words: ['tyranny'] },
+    'essay-on-the-principle-of-population': { words: ['tyranny'] },
     'on-liberty': { words: ['tyranny'], at: { tyrannies: 'c01-p05' } },
     'second-treatise-of-government': { words: ['tyranny'] },
     'discourses-on-livy': { words: ['tyranny'] },
@@ -2068,6 +2197,7 @@ export const IDEAS = [
     'reflections-on-violence': { words: ['tyranny'], at: { tyrannies: 'c01-p31' } },
     'rights-of-man': { words: ['tyranny'] },
     'the-federalist': { words: ['tyrannies', 'tyranny'] },
+    'theory-of-moral-sentiments': { words: ['tyranny'] },
     'wealth-of-nations-1': { words: ['tyranny'] },
     'wealth-of-nations-2': { words: ['tyranny'] },
     'what-is-property': { words: ['tyranny'] },
@@ -2089,6 +2219,7 @@ export const IDEAS = [
     'what-is-property': { words: ['tyrants', 'tyrant'] },
   } },
   { q: 'Q319891', idea: 'universal suffrage', books: {
+    'protection-or-free-trade': { words: ['universal suffrage'] },
     'reflections-on-violence': { words: ['universal suffrage'] },
     'representative-government': { words: ['universal suffrage'] },
     'the-federalist': { at: { 'universal suffrage': 'c38-p07' } },
@@ -2100,6 +2231,7 @@ export const IDEAS = [
     'natural-value': { words: ['value in use', 'use value'] },
     'origin-of-money': { words: ['value in use'] },
     'positive-theory-of-capital': { words: ['use value', 'use-value'] },
+    'principles-of-political-economy-and-taxation': { words: ['value in use'] },
     'wealth-of-nations-1': { words: ['value in use'] },
   } },
   { q: 'Q313326', idea: 'usucaption', books: {
@@ -2127,6 +2259,7 @@ export const IDEAS = [
     'capital-and-interest': { words: ['utility'] },
     'natural-value': { words: ['utility'] },
     'positive-theory-of-capital': { words: ['utility'] },
+    'theory-of-moral-sentiments': { words: ['utility'] },
   } },
   { q: 'Q131156', idea: 'utopia', books: {
     'communist-manifesto': { words: ['utopian'], at: { Utopias: 'c03-p63', Utopia: 'c03-n64' } },
@@ -2152,9 +2285,12 @@ export const IDEAS = [
     'capital-and-interest': { words: ['wages of labour', 'rate of wages', 'wages', 'wage'], off: ['wage fund'], not: { wage: 'c105-p16' } },
     'communist-manifesto': { words: ['wages', 'wage'], at: { 'rate of wages': 'c01-p42' } },
     'economic-consequences-of-the-peace': { at: { wages: 'c06-p23' } },
+    'essay-on-the-principle-of-population': { words: ['wages'] },
     'karl-marx-and-the-close-of-his-system': { words: ['wages of labour', 'rate of wages', 'wages'], at: { wage: 'c03-p68' } },
     'natural-value': { words: ['wages of labour', 'wages', 'wage'], off: ['wage fund'], at: { 'rate of wages': 'c308-p01' } },
     'positive-theory-of-capital': { words: ['wages of labour', 'rate of wages', 'wages', 'wage'], off: ['wage fund'] },
+    'principles-of-political-economy-and-taxation': { words: ['wages of labour', 'wages'] },
+    'protection-or-free-trade': { words: ['rate of wages', 'wages', 'wage'] },
     'reflections-on-violence': { words: ['wages'] },
     'wealth-of-nations-1': { words: ['wages of labour', 'wages', 'wage'], at: { 'rate of wages': 'c107-p34' } },
     'wealth-of-nations-2': { words: ['wages of labour', 'wages'] },
@@ -2172,6 +2308,7 @@ export const IDEAS = [
     'free-trade': { words: ['working class'] },
     'on-liberty': { words: ['labouring classes'], not: { 'Labouring Classes': 'c00-p15' } },
     'representative-government': { words: ['working classes'] },
+    'protection-or-free-trade': { words: ['working classes', 'working class', 'laboring classes'] },
     'reflections-on-violence': { words: ['working classes', 'working class'] },
     'what-is-property': { at: { 'Working Classes': 'c00-p92' } },
   } },

@@ -1,0 +1,212 @@
+Protection or Free Trade: the cast — 163 names the lake does not know, seen at least twice (Wikidata: 0 requests, 1600 answers from the cache)
+  resolved 108 into 103 records: 103 auto (fed to the lake), 0 review (fed once a human flips them); 30 unresolved; 25 skipped by the overrides
+  threshold 0.75; 91 overrides; era 1776–1886, names bound to 1886 (1886 for a name only a note uses)
+
+Auto: fed to the lake: 103
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.59  Q179073    null                     protection (423)                                protectionism — economic policy of regulating trade between states through government regulations
+  0.73  Q6821213   null                     wages (273)                                     wage — distribution of a security paid by an employer to an employee
+  0.77  Q52389     null                     tariff (248)                                    tariff — tax on the import and export of goods
+  0.76  Q8161      null                     taxes (113)                                     tax — mandatory financial charge or other type of levy imposed on a taxpayer (an individual or leg
+  0.64  Q476300    null                     competition (112)                               competition — rivalry where multiple parties strive for a goal which cannot be shared
+  0.80  Q1368      null                     money (73)                                      money — object or record accepted as payment
+  0.92  Q46        place                    Europe (54) + European                          Europe — terrestrial continent located in north-western Eurasia
+  0.89  Q1384      polity       1788–       New York (34)                                   New York — state of the United States of America
+  0.73  Q12292447  person       1632–       Crusoe (33) + Robinson Crusoe                   Robinson Crusoe — literary character
+  0.78  Q43637     null                     monopoly (27)                                   monopoly — market structure with a single firm dominating the market
+  0.88  Q555911    organisation             private property (23)                           private property — legal designation of the ownership of property by non-governmental legal entiti
+  0.54  Q193219    null                     bounties (20)                                   subsidy — financial support to an economic sector
+  0.54  Q191159    null                     working classes (20)                            working class — social class composed of members of the society employed in lower tier jobs
+  0.83  Q3735641   person                   Friday (15)                                     Friday — character in Robinson Crusoe
+  0.93  Q436790    person       1811–1872   Horace Greeley (15) + Greeley                   Horace Greeley — American politician and publisher (1811–1872)
+  0.93  Q1400      polity       1787–       Pennsylvania (15)                               Pennsylvania — state of the United States of America
+  0.73  Q8463      null                     slavery (15)                                    slavery — system under which people are treated as property to be bought and sold, and are forced 
+  0.46  Q175490    null                     cost of production (12)                         production costs
+  0.89  Q18419     polity       1634–       Brooklyn (10)                                   Brooklyn — borough of New York City, New York, United States
+  0.86  Q84        place        47–         London (10)                                     London — capital and largest city of England and the United Kingdom
+  0.92  Q1397      polity       1803–       Ohio (9)                                        Ohio — state of the United States of America
+  0.61  Q52150128  person       1844–1924   Professor Thompson (9) + Thompson               Robert Ellis Thompson — Irish/ American clergyman and university teacher
+  0.73  Q97        null                     Atlantic (8)                                    Atlantic Ocean — ocean between Europe, Africa and the Americas
+  0.46  Q6028896   null                     infant industries (8)                           Infant industry argument — Industrial policy
+  0.90  Q1342      polity       1758–       Pittsburgh (8) + Pittsburg                      Pittsburgh — city and county seat in Allegheny County, Pennsylvania, United States
+  0.87  Q99        polity       1850–       California (7)                                  California — state of the United States of America
+  0.96  Q1297      place        1837–       Chicago (7)                                     Chicago — city and county seat of Cook County, and largest city in State of Illinois, United State
+  0.73  Q17946     null                     public opinion (7)                              public opinion — aggregate of individual attitudes or beliefs held by the adult population
+  0.91  Q100       polity       1630–       Boston (6)                                      Boston — capital city of the U.S. state of Massachusetts and seat of Suffolk County
+  0.68  Q207449    null                     division of labor (6)                           division of labour — separation of tasks in any system (particularly the society) so that particip
+  0.89  Q771       polity       1788–       Massachusetts (6)                               Massachusetts — state of the United States of America
+  0.68  Q20859012  null                     natural rights (6)                              natural rights — rights not contingent upon the laws and therefore universal and inalienable
+  0.85  Q90        place        300 BC–     Paris (6)                                       Paris — capital and most populous city in France
+  0.69  Q836994    null                     pauperism (6)                                   pauperism — the state of being reliant on charity or public social assistance, often associated wi
+  0.89  Q62        polity       1776–       San Francisco (6)                               San Francisco — city and county in California, United States
+  0.94  Q1204      polity       1818–       Illinois (5)                                    Illinois — state of the United States of America
+  0.92  Q1546      polity       1846–       Iowa (5)                                        Iowa — state of the United States of America
+  0.66  Q10953913  null                     luxuries (5)                                    luxury — behavior, expenses or equipment that far exceed the average standard of living of a socie
+  0.65  Q13575     person       1694–1774   Quesnay (5)                                     François Quesnay — French economist (1694–1774)
+  0.83  Q669037    place                    West Indies (5)                                 West Indies — island region in the Caribbean
+  0.85  Q15        place                    Africa (4)                                      Africa — continent
+  0.66  Q574598    organisation 1838–       Anti-Corn Law (4)                               Anti-Corn Law League — former political movement in Great Britain
+  0.70  Q484830    null                     barter (4)                                      barter — immediate and direct reciprocal exchange of goods or services without use of money
+  0.84  Q812       polity       1845–       Florida (4)                                     Florida — state of the United States of America
+  0.86  Q1588      polity       1812–       Louisiana (4)                                   Louisiana — state of the United States of America
+  0.81  Q18125     polity       1301–       Manchester (4)                                  Manchester — city in Greater Manchester, England
+  0.69  Q260747    null                     means of production (4)                         means of production — reference to physical, non-human inputs used in production to produce wealth
+  0.65  Q11105360  null                     medium of exchange (4)                          medium of exchange — intermediary used in trade to avoid the inconveniences of a pure barter syste
+  0.82  Q174807    place                    Old World (4)                                   Old World — collectively Africa, Asia and Europe
+  0.67  Q47433     null                     paper money (4)                                 banknote — form of physical currency made of paper or polymer
+  0.83  Q1345      polity       1682–       Philadelphia (4)                                Philadelphia — largest city in the U.S. state of Pennsylvania and seat of Philadelphia County
+  0.89  Q23540     organisation 1517–       Protestants (4)                                 Protestantism — branch of Christianity that emerged following the Protestant Reformation of the 16
+  0.44  Q1365383   null                     standing armies (4)                             standing army — permanent, often professional, army
+  0.70  Q1297822   null                     copyright (3)                                   copyright — legal concept in common law regulating rights related to original creative work
+  0.78  Q34739     polity       1796–       Dayton (3)                                      Dayton — city ​​and county seat of Montgomery County, Ohio, United States
+  0.51  Q127912    null         1776–       Declaration of Independence (3)                 United States Declaration of Independence — 1776 assertion of colonial America's independence from
+  0.91  Q12439     polity       1701–       Detroit (3)                                     Detroit — city in and county seat of Wayne County, and largest city in State of Michigan, United S
+  0.86  Q23436     polity       601–        Edinburgh (3)                                   Edinburgh — capital city of Scotland, United Kingdom
+  0.67  Q11698     work         1787–       Federal Constitution (3)                        United States Constitution — supreme law of the United States of America since March 4th, 1789
+  0.84  Q1416650   organisation 1869–1949   Knights of Labor (3)                            Knights of Labor — American labor organization
+  0.91  Q24826     place        1207–       Liverpool (3)                                   Liverpool — city in Merseyside, England, United Kingdom
+  0.84  Q1166      polity       1837–       Michigan (3)                                    Michigan — state of the United States of America
+  0.82  Q1494      polity       1817–       Mississippi (3)                                 Mississippi — state of the United States of America
+  0.91  Q1408      polity       1787–       New Jersey (3)                                  New Jersey — state of the United States of America
+  0.63  Q1356390   person       1840–1910   Professor Sumner (3)                            William Graham Sumner — American sociologist (1840–1910)
+  0.45  Q3024789   null                     public debts (3)                                government debt — total financial liabilities of a government sector, accumulated through borrowin
+  0.47  Q19043821  person       1821–1906   Scully (3)                                      William Scully — Irish-American land speculator and landlord (1821–1906)
+  0.64  Q103350    null                     serfdom (3)                                     serfdom — Socioeconomic system binding peasants to land or lords and imposing labor or dues
+  0.69  Q184840    null                     smuggling (3)                                   smuggling — illegal transportation of goods or people
+  0.64  Q3510630   null                     struggle for existence (3)                      struggle for existence — concept
+  0.69  Q166656    null                     supply and demand (3)                           supply and demand — economic model of price determination in microeconomics
+  0.71  Q93195     place                    Ulster (3)                                      Ulster — province in Ireland
+  0.84  Q1142      place        –2015       Alsace (2)                                      Alsace — territorial community and former administrative region of France
+  0.65  Q192796    null                     balance of trade (2)                            balance of trade — difference between the monetary value of exports and imports
+  0.72  Q10686     place                    Belfast (2)                                     Belfast — capital city of Northern Ireland, United Kingdom
+  0.38  Q2251325   null                     bills of exchange (2)                           bill of exchange — written order signed by one party instructing another to pay a set sum of money
+  0.52  Q957065    person       1793–1879   Carey (2)                                       Henry Charles Carey — American economist and publisher (1793–1879)
+  0.71  Q19721     place                    Clyde (2)                                       River Clyde — river in Scotland rising in Lanarkshire and flowing through Glasgow to the Firth of 
+  0.58  Q5138848   null         1866–       Cobden Club (2)                                 Cobden Club — society and publishing imprint
+  0.53  Q1117425   place        1861–1889   Dakota (2)                                      Dakota Territory — territory of the US between 1861–1889
+  0.81  Q1761      place        841–        Dublin (2)                                      Dublin — capital and largest city of Ireland
+  0.66  Q159579    null                     excise (2)                                      excise — goods tax levied at the moment of manufacture rather than sale
+  0.55  Q264259    null                     ground rent (2)                                 economic rent — any payment to an owner or factor of production in excess of the costs needed to b
+  0.78  Q192626    place                    Hawaiian Islands (2)                            Hawaiian Islands — archipelago in the Pacific Ocean
+  0.80  Q1415      polity       1816–       Indiana (2)                                     Indiana — state of the United States of America
+  0.83  Q1558      polity       1861–       Kansas (2)                                      Kansas — state of the United States of America
+  0.87  Q1137      place        –2016       Lorraine (2)                                    Lorraine — cultural region in France
+  0.86  Q1527      polity       1858–       Minnesota (2)                                   Minnesota — state of the United States of America
+  0.83  Q1553      polity       1867–       Nebraska (2)                                    Nebraska — state of the United States of America
+  0.88  Q1952      place        1867–       Nova Scotia (2)                                 Nova Scotia — province of Canada
+  0.81  Q824       polity       1859–       Oregon (2)                                      Oregon — state of the United States of America
+  0.51  Q2045550   null         1848–       Pacific Mail (2)                                Pacific Mail Steamship Company — American shipping company (1848-1949)
+  0.28  Q178169    null                     Presbyterians (2)                               Presbyterianism — branch of Protestant Christianity using presbyterian church government and origi
+  0.84  Q333072    person       1804–1865   Richard Cobden (2)                              Richard Cobden — British Radical and Liberal statesman and manufacturer (1804-1865)
+  0.78  Q106652    place                    Scottish Highlands (2)                          Scottish Highlands — historic region of Scotland
+  0.41  Q1057250   null                     taxation of land values (2)                     land value tax — levy on the unimproved value of land
+  0.44  Q178790    null                     trades unions (2)                               labor union — organization of workers with common goals
+  0.79  Q221303    person       1727–1781   Turgot (2)                                      Anne Robert Jacques Turgot — French economist and statesman (1727–1781)
+  0.86  Q233562    work         1776–       Wealth of Nations (2)                           The Wealth of Nations — 1776 work on economics by Adam Smith
+  0.39  Q183244    null         1756–1780   French economists (1)                           physiocracy — economic theory
+  0.40  Q162527    null         1500–1800   mercantile system (1)                           mercantilism — early economic theory
+  0.36  Q49780     null                     trades unionism (1)                             trade unionism — part of the workers movement to protect and gain rights through collective organi
+  0.61  Q319891    null                     universal suffrage (1)                          universal suffrage — political concept, the right to vote for all adult citizens
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 9, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "European": 'Q46', // Europe (in the shelf)
+  "working classes": 'Q191159', // working class (in the shelf)
+  "cost of production": 'Q175490', // production costs (in the shelf)
+  "Thompson": 'Q52150128', // Robert Ellis Thompson (in the shelf)
+  "public debts": 'Q3024789', // government debt (in the shelf)
+  "bills of exchange": 'Q2251325', // bill of exchange (in the shelf)
+  "Carey": 'Q957065', // Henry Charles Carey (in the shelf)
+  "Dakota": 'Q1117425', // Dakota Territory (in the shelf)
+  "trades unions": 'Q178790', // labor union (in the shelf)
+
+Skipped by the overrides: 25
+  "American" (190) → Q11698 United States Constitution: an adjective
+  "British" (73) → Q6373 British Museum: an adjective
+  "English" (55) → Q34640 English Channel: an adjective and the language
+  "Americans" (14) → Q19128351 Americans: the people, not the opera
+  "Chinese" (10) → Q8733 Qing dynasty: the people and their goods ("Chinese tea", "Chinese laborers"), a demonym, untagged as the shelf's other demonyms are
+  "French" (7) → Q30971 French Polynesia: the language and the people, not French Polynesia, which the run gave
+  "Smith" (7) → Q507606 Andrew Smith: Adam Smith where he is meant (the shelf, by place), Smith the plumber of Chapter 24 and Prof. E. P. Smith elsewhere
+  "Federal" (6) → Q837 Nepal: an adjective ("a Federal tariff"), not Nepal
+  "Roman" (5) → Q202458 Roman: an adjective ("Roman power", "the Roman system of land ownership")
+  "Englishmen" (4) → Q106683343 Englishmen in the Alps: the people, not the painting
+  "Jones" (4) → Q49372 Jones: Jones the gas-fitter of Chapter 24's parable
+  "Portuguese" (4) → Q45 Portugal: an adjective ("Portuguese goods")
+  "Southern" (4) → Q1472347 Southern Illinois University Carbondale: an adjective ("Southern cotton planters" before and during the war)
+  "Hawaiian" (3) → Q156418 Kingdom of Hawaiʻi: "Hawaiian sugar": an adjective
+  "Presidential" (3) → Q35525 White House: an adjective ("the Presidential candidate"), not the White House
+  "Romans" (3) → Q48203 Epistle to the Romans: the ancient people, not the Epistle; demonyms are untagged
+  "Tribune" (3) → Q1917357 Tribune: two papers: the Chicago Tribune of Chapter 12's note and the New York Tribune elsewhere; the full "New York Tribune" is tagged
+  "Western" (3) → Q1144262 University of Western Ontario: an adjective ("our Western States")
+  "Christian" (2) → Q23540 Protestantism: "a Christian missionary", "whether he call himself Christian or Deist": an adjective
+  "Co" (2) → Q1261 Colorado: "& Co." of firms' names, not Colorado
+  "Coleman" (2) → Q974201 Coleman: "the Coleman heirs", owners of an ore bank (Chapter 17), not the Texas city
+  "Fridays" (2) → Q1314431 Fritheswith: "ten thousand Fridays": the parable's figure, not the saint the run gave
+  "Indian" (2) → Q1415 Indiana: "the red Indian", "the Indian trader": not Indiana
+  "Moors" (2) → Q628733 Moorslede: the people (Tarifa, Crusoe's escape), not Moorslede
+  "St" (2) → Q656 Saint Petersburg: "St. Lawrence", "St. Louis": part of longer names
+
+Unresolved: 30
+  "Political Economy" (16): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-n16: … instances, Professor Robert Ellis Thompson ([Political Economy], p. 34) defines a nation as “a people speaki…
+  "Irish" (14): no candidate fits: Q27 Republic of Ireland (first dated 1937, after 1886); Q129821 Oireachtas (first dated 1937, after 1886)
+        c02-p06: …pressions and insults have engendered in the [Irish] heart, and, in the words of a recent politic…
+  "Canadian" (7): no candidate fits: Q461761 Canadian Broadcasting Corporation (first dated 1936, after 1886); Q624798 Canadian National Railway (first dated 1919, after 1886)
+        c06-p26: … trade is always the same. If I trade with a [Canadian], a Mexican, or an Englishman it is for the s…
+  "German" (6): no candidate fits: Q16957 East Germany (first dated 1949, after 1886); Q183 Germany (first dated 1949, after 1886); Q189266 Eastern Front (first dated 1941, after 1886)
+        c02-p07: …ch we speak of a certain imitation metal as “[German] silver.” “British free trade” is spurious fr…
+  "Frenchmen" (4): no candidate fits: Q122551250 Frenchmens Estates (undated and little known (0 sitelinks): a namesake)
+        c00-p01: To the memory of those illustrious [Frenchmen] of a century ago, Quesnay, Turgot, Mirabeau,…
+  "Prof" (4): no candidate fits: Q17489794 Prof (first dated 1984, after 1886)
+        c06-p35: …dians than along the parallels of latitude.”—[Prof]. Robert Ellis Thompson, Political Economy, p…
+  "Will Atkins" (4): no candidate fits: Q931313 Will Atkinson (first dated 1988, after 1886); Q72249787 Will Atkinson (undated and little known (0 sitelinks): a namesake); Q16015735 Will Atkinson (first dated 1908, after 1886)
+        c24-p26: …ng absence, the three English rogues, led by [Will Atkins], set up a claim to the ownership of the isla…
+  "Almighty" (3): no candidate fits: Q127362 Chief Keef (first dated 1995, after 1886); Q2453974 Don Republic (first dated 1918, after 1886); Q96476080 Almighty (first dated 1995, after 1886)
+        c04-p16: …h spying and searching, such invoking of the [Almighty] to witness the contents of every box, bundle…
+  "Europeans" (3): no candidate fits: Q1276239 Europeans United for Democracy (first dated 2005, after 1886); Q110723730 Europeans Throughout The World (first dated 1984, after 1886)
+        c10-p18: …ions are affected as were those of the first [Europeans] who visited India, and who, impressed by the…
+  "Scotch" (3): no candidate fits: Q1086381 Christophe Arleston (first dated 1963, after 1886); Q22549643 Scotch River (undated and little known (1 sitelinks): a namesake)
+        c11-p09: …at employment. * * * The capital which sends [Scotch] manufactures to London, and brings back Engl…
+  "Bibles" (2): no candidate fits: Q4903251 Bibles for Children (undated and little known (1 sitelinks): a namesake); Q123330448 Bibles imprimées du XVe au XVIIIe siècle conservées à Paris (undated and little known (0 sitelinks): a namesake); Q54861923 Bibles For The World (undated and little known (0 sitelinks): a namesake)
+        c19-n52: …nufacturer” a heavy tax upon the bringing of [Bibles] into our country. There have recently been c…
+  "Californian" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c23-n31: …s in the earlier days of that State. But the [Californian] industries that can be protected by a nation…
+  "Canadians" (2): no candidate fits: Q1207351 Chinese Canadians (undated and little known (16 sitelinks): a namesake); Q59590878 Canadians Passing in Front of the Arc de Triomphe, Paris (first dated 1918, after 1886)
+        c05-p02: … a protective tariff against Canada, and the [Canadians] a tariff against us, but if Canada were to c…
+  "Catholics" (2): no candidate fits: Q1736306 Catholics (dated 1972, after 1886)
+        c11-p11: …tants; whereas when Presbyterians trade with [Catholics] only one profit goes to Protestants. Therefo…
+  "Colbys" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c17-n31: … ore on a royalty of 40 cents per ton to the [Colbys], who sub-lease it to Morse & Co. for 52½ cen…
+  "Englishman" (2): no candidate fits: Q5378706 Englishman River (undated and little known (7 sitelinks): a namesake); Q5378707 Englishman River (undated and little known (3 sitelinks): a namesake); Q28736310 Englishman (undated and little known (0 sitelinks): a namesake)
+        c06-p26: …If I trade with a Canadian, a Mexican, or an [Englishman] it is for the same reason that I trade with …
+  "February" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-n33: …y of the Treasury states that there are now ([February], 1886) over 2,300 tariff cases pending in th…
+  "Germans" (2): no candidate fits: Q2429732 Germansweek (undated and little known (11 sitelinks): a namesake); Q779169 Germans Abroad (undated and little known (3 sitelinks): a namesake); Q265891 Germansen River (undated and little known (5 sitelinks): a namesake)
+        c11-p03: …to English producers. It turned out that the [Germans] were making a new powder called “cocoa,” whi…
+  "Greeks" (2): no candidate fits: Q141446915 Greeks (undated and little known (1 sitelinks): a namesake)
+        c16-p12: …uin; dilate upon the fondness of the ancient [Greeks] for theatrical entertainments conducted at p…
+  "Hebrew" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p19: … sense—the sense in which Pharaoh encouraged [Hebrew] industry when he compelled the making of bri…
+  "I’d" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c29-p02: …I ask you a question? I mean no offense, but [I’d] like to ask you a straightforward question. …
+  "I’ve" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c29-p07: … know, stranger,” the bandmaster continued, “[I’ve] been hearing of free traders all my life, bu…
+  "Jamaican" (2): no candidate fits: Q114917513 Jamaicanoproblem (first dated 1982, after 1886)
+        c05-p12: …ccommodations, will advertise more freely in [Jamaican] newspapers, and thus will the town grow and …
+  "New Yorker" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p21: …t send more and more of their produce to the [New Yorker] or Bostonian. They may work hard, but grow r…
+  "Saturday" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c19-n52: …on in front of the Custom House, Detroit, on [Saturday], February 6, 1886, at 12 o’clock noon: 1 set…
+  "Secretary of the Treasury" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-n32: … these goods, in a memorial addressed to the [Secretary of the Treasury], they not only supplied the American market,…
+  "Sellwood" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c17-n31: …t the ore on the cars for 87½ cents per ton. [Sellwood] sub-lets this contract for 12½ cents per ton…
+  "Tariff Act" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-n32: …or instance, to cite only one case, the last [Tariff Act], which went into effect in July, 1883, raise…
+  "Thank" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c13-p08: …sed with the transaction, but neither said, “[Thank] you.” Yet when money is given for anything e…
+  "Western Pennsylvania" (2): no candidate fits: Q7988152 Western Pennsylvania (undated and little known (5 sitelinks): a namesake); Q3567500 Western Pennsylvania Hockey League (first dated 1896, after 1886); Q17036105 Western Pennsylvania League (first dated 1907, after 1886)
+        c18-p03: …long the Atlantic, when Western New York and [Western Pennsylvania] were covered with forests, when Indiana and …

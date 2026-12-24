@@ -1,0 +1,134 @@
+{
+ "slug": "essay-on-the-principle-of-population",
+ "built": "2026-12-24",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "malthus-linnell-1833",
+   "place": "front",
+   "file": "File:Thomas Robert Malthus.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Robert_Malthus.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Thomas_Robert_Malthus.jpg/500px-Thomas_Robert_Malthus.jpg",
+   "width": 500,
+   "height": 635,
+   "title": "Thomas Robert Malthus",
+   "author": "John Linnell",
+   "date": "1833",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "John Linnell",
+     "year": 1882,
+     "source": "https://www.wikidata.org/wiki/Q250732"
+    }
+   ],
+   "bytes": 49256,
+   "read": "2026-12-24",
+   "alt": "Thomas Robert Malthus, a portrait by John Linnell, 1833",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     20,
+     1.14
+    ],
+    "seconds": 22
+   }
+  },
+  {
+   "id": "godwin-pickersgill-1830",
+   "place": {
+    "chapters": [
+     10,
+     10
+    ]
+   },
+   "file": "File:William Godwin by Henry William Pickersgill.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:William_Godwin_by_Henry_William_Pickersgill.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/William_Godwin_by_Henry_William_Pickersgill.jpg/500px-William_Godwin_by_Henry_William_Pickersgill.jpg",
+   "width": 500,
+   "height": 547,
+   "title": "William Godwin",
+   "author": "Henry William Pickersgill",
+   "date": "1830",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Henry William Pickersgill",
+     "year": 1875,
+     "source": "https://www.wikidata.org/wiki/Q3133160"
+    }
+   ],
+   "bytes": 29364,
+   "read": "2026-12-24",
+   "alt": "William Godwin, a portrait by Henry William Pickersgill, 1830",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     20,
+     1.14
+    ],
+    "seconds": 22
+   }
+  },
+  {
+   "id": "adam-smith-kay-1790-malthus",
+   "place": {
+    "chapters": [
+     16,
+     16
+    ]
+   },
+   "file": "File:AdamSmith1790.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AdamSmith1790.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/AdamSmith1790.jpg/500px-AdamSmith1790.jpg",
+   "width": 500,
+   "height": 624,
+   "title": "Adam Smith ; engraving",
+   "author": "John Kay",
+   "date": "1790",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "John Kay",
+     "year": 1826,
+     "source": "https://www.wikidata.org/wiki/Q1556464"
+    }
+   ],
+   "bytes": 93148,
+   "read": "2026-12-06",
+   "alt": "Adam Smith, an engraving by John Kay, 1790",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     20,
+     1.14
+    ],
+    "seconds": 22
+   }
+  }
+ ]
+}

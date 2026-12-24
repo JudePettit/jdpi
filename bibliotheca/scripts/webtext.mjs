@@ -49,14 +49,27 @@
 //          page numbers of a FRUS volume go; the case templates ({{USSCcase}}, {{USSCcase2}}, {{CaseCaption}}) and the
 //          page's divisions (<div class="courtopinion">) go, and a <blockquote> is a paragraph of its own, as {{quote|…}}
 //          is (wikisource.mjs). The Acts of Congress (the Homestead and Dawes Acts, the same day): {{PD-USGov}} goes,
-//          and so does the page's gallery of pictures of the enrolled sheets, with the heading over it. Since 20 December 2026 (the
-//          Anglo-Irish Treaty, from the Act of 1922 that schedules it): {{PD-IrishGov}}, a licence, goes; a run of
-//          lines that are each a {{rh|left|centre|right}}, the two delegations' signatures set side by side, is a table
-//          of those rows; an {{rh|…}} within a line is its words, three spaces between two; and a brace drawn as a
-//          bold sign ('''}''', the one that joins Haulbowline and Rathmullen in the treaty's annex) stays a brace.
+//          and so does the page's gallery of pictures of the enrolled sheets, with the heading over it.
 // A page whose shape is not the one expected stops the build.
+//   legislation-pdf  (24 December 2026: the Importation Act 1846) an Act of which legislation.gov.uk gives no text,
+//          only the original print PDF of the Act as enacted, four scanned pages whose text layer is the scanner's OCR
+//          (the duties' figures missing from it, the side notes run into the lines, "Bm An DOco'"). Its words are
+//          typed from the PDF's page images into bibliotheca/scripts/typed/<web.typed> (committed: it is the text),
+//          in the shape the shelf's layouts read (a paragraph a line, a blank line between two; a table's rows as lines,
+//          its cells set apart by three spaces; the side notes, running heads, signatures and catchwords left out as
+//          dress); web.pdf is the PDF, fetched once and kept as cache/web-<slug>.pdf. The build reads the PDF's text
+//          layer with poppler's pdftotext (on the PATH, as paper.mjs's is) and aligns the typing with it word by word
+//          (align.mjs, letters and figures only, case and ligatures aside); it prints how many of the typed words
+//          stand in the layer in the same order, and every run on which the two differ, and stops when the share falls
+//          under web.agree, so a slip of the typing shows beside what the scanner read.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { plain } from './wikisource.mjs';
+import { execFileSync } from 'node:child_process';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { align } from './align.mjs';
+
+const TYPED = join(dirname(fileURLToPath(import.meta.url)), 'typed');
 
 const UA = { 'User-Agent': 'PRP-Bibliotheca/1.0 (https://jdpi.pages.dev; bibliotheca/scripts/webtext.mjs)' };
 const API = 'https://en.wikisource.org/w/api.php';
@@ -253,6 +266,27 @@ export function textOf(web, raw) {
   throw new Error(`web.site "${web.site}" is not one this reader knows (frus, nara, reagan, wikisource, legislation)`);
 }
 
+/** An Act's text typed from legislation.gov.uk's original print PDF, checked against the PDF's own text layer. */
+async function typedActText(web, pdf, refresh) {
+  if (refresh || !existsSync(pdf)) {
+    const r = await fetch(web.pdf, { headers: UA, signal: AbortSignal.timeout(60000) });
+    if (!r.ok) throw new Error(`${web.pdf}: HTTP ${r.status}`);
+    const buf = Buffer.from(await r.arrayBuffer());
+    if (buf.subarray(0, 5).toString('latin1') !== '%PDF-') throw new Error(`${web.pdf}: the response is not a PDF`);
+    writeFileSync(pdf, buf);
+  }
+  const typed = readFileSync(join(TYPED, web.typed), 'utf8').replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n');
+  const layer = execFileSync(process.env.PDFTOTEXT || 'pdftotext', ['-enc', 'UTF-8', pdf, '-'], { encoding: 'utf8', maxBuffer: 1 << 24 });
+  const words = s => s.toLowerCase().replace(/æ/g, 'ae').replace(/½/g, ' 1 2').split(/[^a-z0-9]+/).filter(Boolean);
+  const a = words(typed), b = words(layer);
+  const ops = align(a, b);
+  const same = ops.filter(o => o.op === 'eq').reduce((n, o) => n + o.i1 - o.i0, 0);
+  console.log(`the typing has ${a.length} words; ${same} (${(100 * same / a.length).toFixed(1)}%) stand in the PDF's text layer in the same order; where they differ (typed | layer):`);
+  for (const o of ops.filter(x => x.op === 'sub')) console.log(`  ${a.slice(o.i0, o.i1).join(' ') || '—'} | ${b.slice(o.j0, o.j1).join(' ') || '—'}`);
+  if (same / a.length < web.agree) throw new Error(`the typing of ${web.typed} agrees with the PDF's text layer on fewer than ${100 * web.agree}% of its words`);
+  return `${typed.trim()}\n`;
+}
+
 // A work of several FRUS documents (23 December 2026: the Yalta Conference's final documents, FRUS 1945, Malta and Yalta,
 // documents 500 to 503): web.documents lists them in the book's order, [{ document, url }], each kept as
 // cache/web-<slug>-<document>.html, and the text is theirs one after another.
@@ -268,6 +302,11 @@ export async function sourceOf(entry, file, { refresh = false } = {}) {
     if (all.length) console.log(`left out, the editors' corrections in italic between brackets: ${all.join(' ')}`);
     writeFileSync(file, `${texts.join('\n\n')}\n`);
     return readFileSync(file, 'utf8');
+  }
+  if (entry.web.site === 'legislation-pdf') {
+    const text = await typedActText(entry.web, file.replace(/\.txt$/, '.pdf'), refresh);
+    writeFileSync(file, text);
+    return text;
   }
   const raw = await fetched(entry.web, file.replace(/\.txt$/, entry.web.site === 'wikisource' ? '.json' : '.html'), refresh);
   const { text, left } = textOf(entry.web, raw);

@@ -1,0 +1,134 @@
+{
+ "slug": "principles-of-political-economy-and-taxation",
+ "built": "2026-12-24",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "ricardo-principles-title-1817",
+   "place": "front",
+   "file": "File:David Ricardo - On the principles of political economy and taxation (1817, title).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Ricardo_-_On_the_principles_of_political_economy_and_taxation_(1817,_title).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/David_Ricardo_-_On_the_principles_of_political_economy_and_taxation_%281817%2C_title%29.jpg/500px-David_Ricardo_-_On_the_principles_of_political_economy_and_taxation_%281817%2C_title%29.jpg",
+   "width": 500,
+   "height": 802,
+   "title": "Title page to On the Principles of Political Economy and Taxation by David Ricardo , published 1817.",
+   "author": "David Ricardo",
+   "date": "1817",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "David Ricardo",
+     "year": 1823,
+     "source": "https://www.wikidata.org/wiki/Q160270"
+    }
+   ],
+   "bytes": 41654,
+   "read": "2026-12-24",
+   "alt": "Title page of the first edition: On the Principles of Political Economy, and Taxation, by David Ricardo, Esq., London: John Murray, Albemarle-Street, 1817",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     15,
+     1.04
+    ],
+    "to": [
+     50,
+     45,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "adam-smith-kay-1790-ricardo",
+   "place": {
+    "chapters": [
+     220,
+     220
+    ]
+   },
+   "file": "File:AdamSmith1790.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AdamSmith1790.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/AdamSmith1790.jpg/500px-AdamSmith1790.jpg",
+   "width": 500,
+   "height": 624,
+   "title": "Adam Smith ; engraving",
+   "author": "John Kay",
+   "date": "1790",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "John Kay",
+     "year": 1826,
+     "source": "https://www.wikidata.org/wiki/Q1556464"
+    }
+   ],
+   "bytes": 93148,
+   "read": "2026-12-06",
+   "alt": "Adam Smith, an engraving by John Kay, 1790",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     20,
+     1.14
+    ],
+    "seconds": 22
+   }
+  },
+  {
+   "id": "malthus-linnell-1833",
+   "place": {
+    "chapters": [
+     290,
+     290
+    ]
+   },
+   "file": "File:Thomas Robert Malthus.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Robert_Malthus.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Thomas_Robert_Malthus.jpg/500px-Thomas_Robert_Malthus.jpg",
+   "width": 500,
+   "height": 635,
+   "title": "Thomas Robert Malthus",
+   "author": "John Linnell",
+   "date": "1833",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "John Linnell",
+     "year": 1882,
+     "source": "https://www.wikidata.org/wiki/Q250732"
+    }
+   ],
+   "bytes": 49256,
+   "read": "2026-12-24",
+   "alt": "Thomas Robert Malthus, a portrait by John Linnell, 1833",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     20,
+     1.14
+    ],
+    "seconds": 22
+   }
+  }
+ ]
+}

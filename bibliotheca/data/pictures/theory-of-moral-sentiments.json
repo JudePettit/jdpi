@@ -1,0 +1,46 @@
+{
+ "slug": "theory-of-moral-sentiments",
+ "built": "2026-12-24",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "smith-moral-sentiments-title-1759",
+   "place": "front",
+   "file": "File:Adam Smith Moral Sentiments 1759.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adam_Smith_Moral_Sentiments_1759.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Adam_Smith_Moral_Sentiments_1759.jpg/500px-Adam_Smith_Moral_Sentiments_1759.jpg",
+   "width": 500,
+   "height": 827,
+   "title": "Title page of the first edition of Adam Smith's 1759 Theory of Moral Sentiments",
+   "author": "Adam Smith",
+   "date": "1759",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Adam Smith",
+     "year": 1790,
+     "source": "https://www.wikidata.org/wiki/Q9381"
+    }
+   ],
+   "bytes": 91721,
+   "read": "2026-12-24",
+   "alt": "Title page of the first edition: The Theory of Moral Sentiments, by Adam Smith, Professor of Moral Philosophy in the University of Glasgow, London: printed for A. Millar, in the Strand, and A. Kincaid and J. Bell, in Edinburgh, 1759",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     15,
+     1.04
+    ],
+    "to": [
+     50,
+     45,
+     1.12
+    ],
+    "seconds": 26
+   }
+  }
+ ]
+}

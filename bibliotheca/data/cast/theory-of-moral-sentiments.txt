@@ -1,0 +1,80 @@
+The Theory of Moral Sentiments: the cast — 52 names the lake does not know, seen at least twice (Wikidata: 0 requests, 533 answers from the cache)
+  resolved 22 into 22 records: 22 auto (fed to the lake), 0 review (fed once a human flips them); 11 unresolved; 19 skipped by the overrides
+  threshold 0.75; 45 overrides; era 1759–1777, names bound to 1777 (1759 for a name only a note uses)
+
+Auto: fed to the lake: 22
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.61  Q466707    null                     utility (39)                                    utility — concept in economics & game theory: a relative measure of happiness or satisfaction
+  0.87  Q46        place                    Europe (6)                                      Europe — terrestrial continent located in north-western Eurasia
+  0.70  Q10953913  null                     luxury (6)                                      luxury — behavior, expenses or equipment that far exceed the average standard of living of a socie
+  0.70  Q48235     null         300 BC–     Stoics (6)                                      stoicism — school of Hellenistic philosophy who held that the practice of virtue suffices to attai
+  0.86  Q122248    person                   Hercules (5)                                    Heracles — divine hero in Greek mythology, son of Zeus and Alcmene
+  0.72  Q133182    null                     superstition (5)                                superstition — belief in irrational supernatural causality
+  0.50  Q866338    null                     Providence (4)                                  divine providence — God's intervention in the Universe
+  0.80  Q19686     place                    Thames (4)                                      River Thames — river in southern England
+  0.62  Q8454      null                     capital punishment (3)                          capital punishment — legal process whereby a person is put to death by the state as a punishment f
+  0.68  Q160128    null                     treason (3)                                     treason — crime that covers some of the more extreme acts against one's sovereign or nation
+  0.81  Q15        place                    Africa (2)                                      Africa — continent
+  0.81  Q6197      person       65 BC–8 BC  Horace (2)                                      Horace — Roman lyric poet (65–8 BC)
+  0.82  Q242819    person       117 BC–56 BC Lucullus (2)                                    Lucullus — ancient Roman statesman and general
+  0.66  Q269323    null                     natural philosophy (2)                          natural philosophy — ancient philosophical study of nature and physical universe that was dominant
+  0.85  Q1413      person       37–68       Nero (2)                                        Nero — fifth and last Roman Emperor of Julio-Claudian dynasty (54–68)
+  0.83  Q212827    person                   Philoctetes (2)                                 Philoctetes — mythological character
+  0.58  Q192068    null                     Eclectics (1)                                   eclecticism — conceptual approach
+  0.39  Q179541    null         307 BC–     Epicurean (1)                                   Epicureanism — philosophical movement developed by Epicurus
+  0.49  Q35277     null                     metaphysics (1)                                 metaphysics — branch of philosophy dealing with the nature, structure, components and fundamental 
+  0.40  Q162145    null         245–529     Platonists (1)                                  Neoplatonism — strand of Platonic philosophy that emerged in the 3rd century AD
+  0.60  Q1130390   null                     state of nature (1)                             state of nature — hypothetical conditions of human life before society
+  0.61  Q22082330  null                     tyranny (1)                                     tyranny — behavior of an absolute ruler who is unrestrained by law, or one who has usurped a legit
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 1, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  None proposed for 1, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "Providence" (Q866338 divine providence): the idea, by the book’s words “providence” (ideas.mjs), 24 December 2026; the name stays the book’s (local): other books keep it to themselves and give it by a shelf decision, so it is no alias of the lake’s
+
+Skipped by the overrides: 19
+  "English" (28) → Q34640 English Channel: the language and the people, not a place (24 December 2026)
+  "God" (26) → Q302 Jesus Christ: the Deity, as in Common Sense and the other books: no Master Index entry (24 December 2026)
+  "Greek" (19) → Q9129 Greek: the language and the adjective: the lake has no entry for the bare word, and feeding one would tag every book (24 December 2026)
+  "Roman" (6) → Q202458 Roman: an adjective of Rome (24 December 2026)
+  "Roma" (4) → Q218 Romania: a word of the Dissertation's Latin (24 December 2026)
+  "Herculi" (3) → Q131195 Constantius Chlorus: a word of the Dissertation's Latin declension (24 December 2026)
+  "Lombard" (3) → Q908495 Lombard: an adjective of the Lombards (24 December 2026)
+  "Nic" (3) → Q3856 Nicosia: an abbreviation in a note (Nic. for Nicomachean) (24 December 2026)
+  "Romans" (3) → Q48203 Epistle to the Romans: the people, not the Epistle (24 December 2026)
+  "Billy" (2) → Q848646 Billy: the Dissertation's child speaking of himself: no one (24 December 2026)
+  "European" (2) → Q46 Europe: an adjective (24 December 2026)
+  "Joannem" (2) → Q316949 John Ray: a word of the Dissertation's Latin (24 December 2026)
+  "John" (2) → Q44015 John the Apostle: the Dissertation's example "John beat Robert": no one (and Mr John Smith of Cambridge, whom the lake lacks) (24 December 2026)
+  "King" (2) → Q302 Jesus Christ: a title, not Jesus Christ (24 December 2026)
+  "Qui" (2) → Q2900 Quito: a word of a Latin quotation (24 December 2026)
+  "Robert" (2) → Q155764 Robert Brown: the Dissertation's example: no one (24 December 2026)
+  "Robertus" (2) → Q18527000 Robert Avesbury: a word of the Dissertation's Latin (24 December 2026)
+  "Saxon" (2) → Q69572 Saxon: the language (24 December 2026)
+  "St" (2) → Q656 Saint Petersburg: an abbreviation (24 December 2026)
+
+Unresolved: 11
+  "French" (14): no candidate fits: Q142 France (first dated 1958, after 1777); Q30971 French Polynesia (first dated 1842, after 1777); Q691791 French River (undated and little known (14 sitelinks): a namesake)
+        c1202-p04: …he love of Phædra, as it is expressed in the [French] tragedy of that name, notwithstanding all th…
+  "Italian" (10): no candidate fits: Q38 Italy (first dated 1946, after 1777); Q214195 Italian National Institute of Statistics (first dated 1926, after 1777)
+        c5002-p10: …hole court upon being refused a regiment. An [Italian], says the abbot Dû Bos, expresses more emoti…
+  "Englishman" (4): no candidate fits: Q5378706 Englishman River (undated and little known (7 sitelinks): a namesake); Q5378707 Englishman River (undated and little known (3 sitelinks): a namesake); Q28736310 Englishman (undated and little known (0 sitelinks): a namesake)
+        c4002-p12: …oism of his conduct. There is many an honest [Englishman], who, in his private station, would be more …
+  "Ethic" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c6201-n12: …e public stock of a community. See Aristotle [Ethic]. Nic. l. 5. c. 2.
+  "Heaven" (3): no candidate fits: Q5694612 Heaven (dated 2004, after 1777)
+        c2302-p05: …ever think of it without returning thanks to [Heaven] for having been thus graciously pleased to s…
+  "Io" (3): no candidate fits: Q1546 Iowa (first dated 1846, after 1777); Q182973 University of Iowa (first dated 1847, after 1777); Q1136919 Iowa State University (first dated 1858, after 1777)
+        c7000-p36: …ly his ignorance, by saying, ego sum amatus. [Io] sono amato, is at this day the Italian expre…
+  "Italians" (3): no candidate fits: Q19887567 Italians (undated and little known (0 sitelinks): a namesake)
+        c5001-p09: …the art which he practises. The taste of the [Italians] in music and architecture, has, within these…
+  "Antonomasia" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c7000-p01: …y of speaking, which the grammarians call an [Antonomasia], and which is still extremely common, though…
+  "Divine Being" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c1303-p02: …hink proper to place him. The bounty of that [Divine Being] has provided him with virtues which render h…
+  "Europeans" (2): no candidate fits: Q1276239 Europeans United for Democracy (first dated 2005, after 1777); Q110723730 Europeans Throughout The World (first dated 1984, after 1777)
+        c5001-p10: …into a form that is almost perfectly square. [Europeans] are astonished at the absurd barbarity of th…
+  "Lombards" (2): no candidate fits: Q2599318 Lombardsijde (undated and little known (8 sitelinks): a namesake)
+        c7000-p35: …ent Italians, the descendants of the ancient [Lombards] and Romans, express this and all other simil…

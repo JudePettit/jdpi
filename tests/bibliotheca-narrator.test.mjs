@@ -638,7 +638,12 @@ describe('Screens only: pictures and screens in turn', () => {
       'treaty-of-nanking': 'no Kino film has its scenes yet',
       'atlantic-charter': 'no Kino film has its scenes yet',
       'leviathan': 'no Kino film has its scenes yet',
-      'servile-state': 'no Kino film has its scenes yet', 'passing-of-the-great-race': 'no Kino film has its scenes yet' };
+      'servile-state': 'no Kino film has its scenes yet', 'passing-of-the-great-race': 'no Kino film has its scenes yet',
+      'principles-of-political-economy-and-taxation': 'no Kino film has its scenes yet',
+      'essay-on-the-principle-of-population': 'no Kino film has its scenes yet',
+      'theory-of-moral-sentiments': 'no Kino film has its scenes yet',
+      'protection-or-free-trade': 'no Kino film has its scenes yet',
+      'importation-act-1846': 'no Kino film has its scenes yet' };
     for (const slug of Object.keys(STILLS_ONLY)) {
       assert.ok(!P.books[slug], `${slug} now has Kino scenes: take it out of STILLS_ONLY`);
       const stills = read(`bibliotheca/data/pictures/${slug}.json`), b = BOOKS.find(x => x.slug === slug);

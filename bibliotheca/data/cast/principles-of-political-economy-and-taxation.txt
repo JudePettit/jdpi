@@ -1,0 +1,112 @@
+On the Principles of Political Economy, and Taxation: the cast — 71 names the lake does not know, seen at least twice (Wikidata: 0 requests, 603 answers from the cache)
+  resolved 51 into 50 records: 50 auto (fed to the lake), 0 review (fed once a human flips them); 14 unresolved; 6 skipped by the overrides
+  threshold 0.75; 52 overrides; era 1815–1817, names bound to 1817 (1817 for a name only a note uses)
+
+Auto: fed to the lake: 50
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.73  Q6821213   null                     wages (406)                                     wage — distribution of a security paid by an employer to an employee
+  0.50  Q2112141   null                     rate of profits (62)                            Rate of profit — relative profitability of an investment project, a capitalist enterprise or a who
+  0.55  Q26911     null                     profits of stock (58)                           economic profit — concept in economics
+  0.82  Q13526     person       1766–1834   Malthus (50)                                    Thomas Robert Malthus — British political economist (1766–1834)
+  0.76  Q8161      null                     taxation (48)                                   tax — mandatory financial charge or other type of levy imposed on a taxpayer (an individual or leg
+  0.74  Q180107    null                     market price (46)                               market price — economic price for which a good or service is offered in the marketplace
+  0.51  Q1935127   null                     exchangeable value (44)                         exchange value — attribute of a commodity
+  0.48  Q175490    null                     cost of production (43)                         production costs
+  0.64  Q476300    null                     competition (39)                                competition — rivalry where multiple parties strive for a goal which cannot be shared
+  0.78  Q43637     null                     monopoly (32)                                   monopoly — market structure with a single firm dominating the market
+  0.53  Q179179    null                     rate of interest (32)                           interest rate — percentage of a sum of money charged for its use
+  0.73  Q1113011   null                     fixed capital (27)                              fixed capital — concept in accounting and economics
+  0.75  Q47433     null                     paper money (26)                                banknote — form of physical currency made of paper or polymer
+  0.52  Q264259    null                     rent of land (24)                               economic rent — any payment to an owner or factor of production in excess of the costs needed to b
+  0.54  Q184664    null                     tithes (24)                                     tithe — tax of about 10% paid, in kind or in cash, to a civil or religious institution, known sinc
+  0.72  Q205884    null                     circulating capital (21)                        Circulating capital — items that exist only to create services or goods
+  0.52  Q420062    null                     accumulation of capital (19)                    capital accumulation — gathering or amassing of objects of value; the increase in wealth through c
+  0.92  Q46        place                    Europe (18)                                     Europe — terrestrial continent located in north-western Eurasia
+  0.72  Q12352799  null                     monopoly price (16)                             monopoly price — aspect of monopolistic markets
+  0.63  Q7247853   null                     productive labour (16)                          productive and unproductive labour — concepts used in classical political economy
+  0.69  Q1055      polity                   Hamburgh (14)                                   Hamburg — city and state in the North of Germany
+  0.71  Q10953913  null                     luxuries (14)                                   luxury — behavior, expenses or equipment that far exceed the average standard of living of a socie
+  0.52  Q478641    null                     seignorage (14)                                 seigniorage — profit from minting money
+  0.76  Q166656    null                     supply and demand (13)                          supply and demand — economic model of price determination in microeconomics
+  0.74  Q828       place                    America (10)                                    Americas — North America and South America taken together as a single continent or landmass
+  0.73  Q1643989   null                     legal tender (10)                               legal tender — medium of payment allowed by law or recognized by a legal system to be valid for me
+  0.56  Q15864     polity       1815–1839   Holland (9)                                     United Kingdom of the Netherlands — Kingdom of the Netherlands from 1815 to 1839
+  0.70  Q3024789   null                     national debt (9)                               government debt — total financial liabilities of a government sector, accumulated through borrowin
+  0.74  Q484830    null                     barter (8)                                      barter — immediate and direct reciprocal exchange of goods or services without use of money
+  0.67  Q1497178   null                     value in use (8)                                use value — utility of consuming a good
+  0.44  Q442593    null                     bounty on the exportation (6)                   export subsidy — export concept
+  0.65  Q681925    null                     poor laws (6)                                   English Poor Laws — Laws regarding poverty in England, 16th–19th century
+  0.63  Q7524588   null                     sinking fund (5)                                sinking fund — fund established by an economic entity by setting aside revenue over a period of ti
+  0.43  Q2251551   null                     effectual demand (4)                            effective demand — demand in a constrained marketplace
+  0.70  Q168247    null                     famine (4)                                      famine — widespread scarcity of food followed by regional malnutrition, starvation, epidemic, and 
+  0.85  Q84        place        47–         London (4)                                      London — capital and largest city of England and the United Kingdom
+  0.68  Q124073    person       1773–1842   Simonde (4) + Sismondi                          Jean Charles Léonard de Sismondi — Swiss economist and historian (1773-1842)
+  0.87  Q233562    work         1776–       Wealth of Nations (4)                           The Wealth of Nations — 1776 work on economics by Adam Smith
+  0.69  Q129987    person       1650–1702   King William (3)                                William III of England — King of England, Scotland, and Ireland from 1689 to 1702 (1650–1702)
+  0.64  Q11105360  null                     medium of exchange (3)                          medium of exchange — intermediary used in trade to avoid the inconveniences of a pure barter syste
+  0.78  Q221303    person       1727–1781   Turgot (3)                                      Anne Robert Jacques Turgot — French economist and statesman (1727–1781)
+  0.72  Q163       polity                   Yorkshire (3)                                   Yorkshire — historic county of England
+  0.76  Q1133144   polity                   Corn Laws (2)                                   Corn Laws — 19th-century trade restrictions on imported food and grain in the United Kingdom
+  0.65  Q207449    null                     division of labour (2)                          division of labour — separation of tasks in any system (particularly the society) so that particip
+  0.46  Q174306    polity       1005–1797   Genoa (2)                                       Republic of Genoa — medieval and early modern maritime republic from (1005-1797)
+  0.43  Q333300    person       1759–1839   Lord Lauderdale (2)                             James Maitland, 8th Earl of Lauderdale — British diplomat (1759-1839)
+  0.62  Q192796    null                     balance of trade (1)                            balance of trade — difference between the monetary value of exports and imports
+  0.57  Q2251325   null                     bill of exchange (1)                            bill of exchange — written order signed by one party instructing another to pay a set sum of money
+  0.63  Q184840    null                     smuggling (1)                                   smuggling — illegal transportation of goods or people
+  0.37  Q2472954   null                     Stamp duties (1)                                stamp duty — tax levied on property purchases or documents
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 13, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "profits of stock": 'Q26911', // economic profit (in the shelf)
+  "exchangeable value": 'Q1935127', // exchange value (in the shelf)
+  "cost of production": 'Q175490', // production costs (in the shelf)
+  "rate of interest": 'Q179179', // interest rate (in the shelf)
+  "rent of land": 'Q264259', // economic rent (in the shelf)
+  "tithes": 'Q184664', // tithe (in the shelf)
+  "circulating capital": 'Q205884', // Circulating capital (in the shelf)
+  "accumulation of capital": 'Q420062', // capital accumulation (in the shelf)
+  "productive labour": 'Q7247853', // productive and unproductive labour (in the shelf)
+  "seignorage": 'Q478641', // seigniorage (in the shelf)
+  "America": 'Q828', // Americas (in the shelf)
+  "Holland": 'Q15864', // United Kingdom of the Netherlands (in the shelf)
+  "effectual demand": 'Q2251551', // effective demand (in the shelf)
+
+Skipped by the overrides: 6
+  "English" (34) → Q34640 English Channel: the adjective (“English capital”, “English money”), not the English Channel the first run picked
+  "British" (18) → Q6373 British Museum: the adjective, not the British Museum the first run picked
+  "Portuguese" (6) → Q45 Portugal: the adjective and the people (“80 Portuguese”), not the state; Portugal is tagged by its name
+  "Essay" (5) → Q35760 essay: a word of titles (Malthus’s Essay, West’s Essay on the Application of Capital to Land), not the essay as a form
+  "Dutch" (4) → Q115148 Dutchess County: the people (“the Dutch or Genoese”), not Dutchess County the first run picked
+  "Genoese" (3) → Q437724 Bernardo Strozzi: the people of Genoa (“the Dutch or Genoese”), not the painter Bernardo Strozzi the first run picked
+
+Unresolved: 14
+  "Buchanan" (37): no candidate fits: Q1657661 Buchanan (undated and little known (17 sitelinks): a namesake); Q997860 Buchanan (first dated 1928, after 1817); Q1999402 Buchanan (undated and little known (6 sitelinks): a namesake)
+        c20-n19: …age which I have copied from Adam Smith, Mr. [Buchanan] observes, “I have endeavoured to shew, in th…
+  "French" (7): no candidate fits: Q142 France (first dated 1958, after 1817); Q30971 French Polynesia (first dated 1842, after 1817); Q691791 French River (undated and little known (14 sitelinks): a namesake)
+        c140-p24: …astalla, and in the ecclesiastical states. A [French] author of some note, has proposed to reform …
+  "Englishmen" (3): no candidate fits: Q5378708 Englishmen for My Money (undated and little known (2 sitelinks): a namesake); Q22411917 Englishmen Lake (undated and little known (1 sitelinks): a namesake); Q110020710 Englishmen Promenading (undated and little known (0 sitelinks): a namesake)
+        c60-p19: …duals of the same country. The labour of 100 [Englishmen] cannot be given for that of 80 Englishmen, b…
+  "L4" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c20-v37: 160, the price will rise to  [L4] 10  0 150,  “   “    “     “    “   4 16  0 …
+  "Scotch" (3): no candidate fits: Q1086381 Christophe Arleston (first dated 1963, after 1817); Q22549643 Scotch River (undated and little known (1 sitelinks): a namesake)
+        c240-p10: … that of France, will not the same amount of [Scotch] and of English capital continue to be employ…
+  "Economie Politique" (2): no candidate fits: Q107203750 Q107203750 (dated 1966, after 1817)
+        c00-p07: …of science require, on such passages of the “[Economie Politique],” as appeared at variance with his own ideas…
+  "English Government" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c100-p17: …ent, but it cannot encourage production. The [English Government] has held no such language as M. Say has supp…
+  "Irish" (2): no candidate fits: Q27 Republic of Ireland (first dated 1937, after 1817); Q129821 Oireachtas (first dated 1937, after 1817)
+        c50-p25: …on. The facility with which the wants of the [Irish] are supplied, permits that people to pass a …
+  "L12" (2): no candidate fits: Q1867613 Lockheed 12 (undated and little known (14 sitelinks): a namesake); Q1738041 Liberty L-12 (undated and little known (13 sitelinks): a namesake)
+        c50-v35: at 4l. per qr.        [L12] and on other things      12                 …
+  "L22" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-v68: viz.                            [L22],000 and to produce them                    L…
+  "L720" (2): Wikidata has no item of that name
+        c51-v12: … was 4l. per quarter, it sold for            [L720]
+  "Political Economy" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p03: …is distribution, is the principal problem in [Political Economy]: much as the science has been improved by th…
+  "Progress of Rent" (2): Wikidata has no item of that name
+        c00-p04: … Malthus in his “Inquiry into the Nature and [Progress of Rent],” and a Fellow of University College, Oxford…
+  "South Seas" (2): no candidate fits: Q351668 South Seas (undated and little known (15 sitelinks): a namesake); Q718763 South Seas Mandate (first dated 1919, after 1817); Q77461868 South Seas (undated and little known (0 sitelinks): a namesake)
+        c50-p25: …ny of Asia, as well as in the islands in the [South Seas], the people are miserable, either from a vic…

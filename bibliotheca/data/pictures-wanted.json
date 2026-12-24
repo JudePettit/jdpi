@@ -33,6 +33,22 @@
           "motion": { "kind": "pan", "from": [50, 20, 1.04], "to": [50, 40, 1.12], "seconds": 24 } }
       ]
     },
+    "leviathan": {
+      "pictures": [
+        { "id": "leviathan-frontispiece-bosse-1651", "place": "front", "file": "File:Leviathan frontispiece.jpg", "basis": "pd-art",
+          "alt": "Abraham Bosse’s engraved title page of 1651: a crowned giant whose body is made of many small human figures rises over a landscape and a city, a sword in his right hand and a crozier in his left; below, the title on a curtain, “Leviathan or the Matter, Forme and Power of a Common Wealth Ecclesiasticall and Civil, by Thomas Hobbes of Malmesbury, London, Printed for Andrew Crooke, 1651”, between ten small panels, a museum’s colour bars and scale beside the print",
+          "died": [{ "name": "Abraham Bosse", "year": 1676, "source": "https://commons.wikimedia.org/wiki/Creator:Abraham_Bosse" }],
+          "motion": { "kind": "pan", "from": [45, 22, 1.08], "to": [45, 58, 1.18], "seconds": 26 } },
+        { "id": "leviathan-drawing-egerton-1910", "place": { "chapters": [0, 0] }, "file": "File:Drawing of frontispiece of Leviathan.jpg", "basis": "pd-art",
+          "alt": "The ink drawing of the frontispiece in the manuscript of Leviathan that Hobbes gave to Charles II (British Library, Egerton MS 1910): the crowned giant made of human faces, with sword and crozier, above a landscape and a town, drawn by Abraham Bosse or Wenceslaus Hollar",
+          "died": [{ "name": "Abraham Bosse", "year": 1676, "source": "https://commons.wikimedia.org/wiki/Creator:Abraham_Bosse" }, { "name": "Wenceslas Hollar", "year": 1677, "source": "https://commons.wikimedia.org/wiki/Creator:Wenceslaus_Hollar" }],
+          "motion": { "kind": "pan", "from": [45, 30, 1.04], "to": [50, 50, 1.14], "seconds": 24 } },
+        { "id": "leviathan-table-of-knowledge-1651", "place": { "chapters": [9, 9] }, "file": "File:Hobbes-Leviathan-Knowledge-1651.jpg", "basis": "pd-art",
+          "alt": "The table of the sciences from Chapter IX, “Of the Severall Subjects of Knowledge”, as the first edition of 1651 prints it on a folded page: science divided by braces into natural philosophy and civil philosophy and on into their branches, from geometry and astronomy to ethics, poetry, rhetoric and logic",
+          "died": [{ "name": "Thomas Hobbes", "year": 1679, "source": "https://commons.wikimedia.org/wiki/Creator:Thomas_Hobbes" }],
+          "motion": { "kind": "pan", "from": [20, 50, 1.1], "to": [80, 50, 1.18], "seconds": 28 } }
+      ]
+    },
     "peloponnesian-war": {
       "pictures": [
         { "id": "thucydides-plut-69-2", "place": "front", "file": "File:Thucydides, Florence, Plut. 69.2.jpg", "basis": "pd-art",

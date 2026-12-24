@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T06:19:12.126Z",
+ "generated": "2026-12-24T09:09:34.309Z",
  "books": [
   {
    "slug": "the-prince",
@@ -17,6 +17,24 @@
    "paragraphs": 254,
    "terms": 626,
    "generated": "2026-12-18T02:54:38.908Z"
+  },
+  {
+   "slug": "leviathan",
+   "title": "Leviathan, or the Matter, Forme, and Power of a Common-Wealth Ecclesiasticall and Civill",
+   "shelf": "books",
+   "author": "Thomas Hobbes",
+   "translator": null,
+   "year": 1651,
+   "era": [
+    1642,
+    1651
+   ],
+   "words": 211858,
+   "chapters": 49,
+   "paragraphs": 2028,
+   "terms": 3126,
+   "generated": "2026-12-24T09:09:26.727Z",
+   "positionNone": "applies-none"
   },
   {
    "slug": "peloponnesian-war",
@@ -410,8 +428,8 @@
    "words": 152600,
    "chapters": 7,
    "paragraphs": 1822,
-   "terms": 3402,
-   "generated": "2026-12-18T02:54:51.086Z",
+   "terms": 3400,
+   "generated": "2026-12-24T09:09:32.849Z",
    "positions": [
     {
      "value": "Far left",

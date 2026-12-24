@@ -634,6 +634,10 @@ const range = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
 // word does not fail the test but a lost or doubled chapter does).
 const STATED = {
   'the-prince': { n: range(0, 26), notes: 48, unmarked: 1, verse: 2, words: [32000, 33000] },
+  // Step 8 (the D3 order's third batch, 24 December 2026). Hobbes's dedication and introduction (0), the forty-seven
+  // chapters of his four parts (1 to 47) and A Review, and Conclusion (48); no notes, the table of the sciences
+  // in Chapter IX (twenty blocks) and the lines of Virgil in Chapter XXXVIII as verse.
+  leviathan: { n: range(0, 48), notes: 0, verse: 21, words: [211000, 212700] },
   'peloponnesian-war': { n: range(1, 26), books: 8, notes: 0, verse: 0, words: [203000, 205000] },
   'origin-of-species': { n: range(0, 15), notes: 3, verse: 0, words: [195000, 197000] },
   'wealth-of-nations-1': { n: [0, ...range(101, 111), ...range(200, 205), ...range(301, 304)], books: 3, notes: 0, verse: 14, words: [161500, 163000] },
@@ -1013,7 +1017,8 @@ test('form: a book file stores each entity once and a term as its place and key;
   // address, Reagan at the Brandenburg Gate.
   // and BI-36's four books Claude translated (23 December 2026): Weber's two lectures, Politik als Beruf and Wissenschaft als Beruf,
   // Zhou Daguan's Zhenla fengtu ji, and Sousa Santos's paper Para além do pensamento abissal (Beyond Abyssal Thinking).
-  assert.equal(files.length, 95);
+  // and step 8's ready list, batch 3 (24 December 2026): Hobbes's Leviathan.
+  assert.equal(files.length, 96);
   for (const f of files) {
     const text = readFileSync(join(BOOKS, f), 'utf8'), raw = JSON.parse(text);
     assert.ok(isCompact(raw), `${f}: the stored form`);

@@ -1,0 +1,139 @@
+{
+ "slug": "leviathan",
+ "built": "2026-12-24",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "leviathan-frontispiece-bosse-1651",
+   "place": "front",
+   "file": "File:Leviathan frontispiece.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Leviathan_frontispiece.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Leviathan_frontispiece.jpg/500px-Leviathan_frontispiece.jpg",
+   "width": 500,
+   "height": 667,
+   "title": "Leviathan frontispiece",
+   "author": "Abraham Bosse",
+   "date": "1651",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Abraham Bosse",
+     "year": 1676,
+     "source": "https://commons.wikimedia.org/wiki/Creator:Abraham_Bosse"
+    }
+   ],
+   "bytes": 125559,
+   "read": "2026-12-24",
+   "alt": "Abraham Bosse’s engraved title page of 1651: a crowned giant whose body is made of many small human figures rises over a landscape and a city, a sword in his right hand and a crozier in his left; below, the title on a curtain, “Leviathan or the Matter, Forme and Power of a Common Wealth Ecclesiasticall and Civil, by Thomas Hobbes of Malmesbury, London, Printed for Andrew Crooke, 1651”, between ten small panels, a museum’s colour bars and scale beside the print",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     45,
+     22,
+     1.08
+    ],
+    "to": [
+     45,
+     58,
+     1.18
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "leviathan-drawing-egerton-1910",
+   "place": {
+    "chapters": [
+     0,
+     0
+    ]
+   },
+   "file": "File:Drawing of frontispiece of Leviathan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Drawing_of_frontispiece_of_Leviathan.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Drawing_of_frontispiece_of_Leviathan.jpg/500px-Drawing_of_frontispiece_of_Leviathan.jpg",
+   "width": 500,
+   "height": 378,
+   "title": "Drawing of frontispiece of Leviathan",
+   "author": "Wenceslas Hollar or (more likely) Abraham Bosse.",
+   "date": "1651",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Abraham Bosse",
+     "year": 1676,
+     "source": "https://commons.wikimedia.org/wiki/Creator:Abraham_Bosse"
+    },
+    {
+     "name": "Wenceslas Hollar",
+     "year": 1677,
+     "source": "https://commons.wikimedia.org/wiki/Creator:Wenceslaus_Hollar"
+    }
+   ],
+   "bytes": 89838,
+   "read": "2026-12-24",
+   "alt": "The ink drawing of the frontispiece in the manuscript of Leviathan that Hobbes gave to Charles II (British Library, Egerton MS 1910): the crowned giant made of human faces, with sword and crozier, above a landscape and a town, drawn by Abraham Bosse or Wenceslaus Hollar",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     45,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     50,
+     1.14
+    ],
+    "seconds": 24
+   }
+  },
+  {
+   "id": "leviathan-table-of-knowledge-1651",
+   "place": {
+    "chapters": [
+     9,
+     9
+    ]
+   },
+   "file": "File:Hobbes-Leviathan-Knowledge-1651.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hobbes-Leviathan-Knowledge-1651.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Hobbes-Leviathan-Knowledge-1651.jpg/500px-Hobbes-Leviathan-Knowledge-1651.jpg",
+   "width": 500,
+   "height": 300,
+   "title": "Hobbes-Leviathan-Knowledge-1651",
+   "author": "Thomas Hobbes, Leviathan (London: Andrew Crooke, 1651), p. 41 f. chapter IX \"Of the Severall Subiects of Knowledge\".",
+   "date": "1651",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Thomas Hobbes",
+     "year": 1679,
+     "source": "https://commons.wikimedia.org/wiki/Creator:Thomas_Hobbes"
+    }
+   ],
+   "bytes": 54000,
+   "read": "2026-12-24",
+   "alt": "The table of the sciences from Chapter IX, “Of the Severall Subjects of Knowledge”, as the first edition of 1651 prints it on a folded page: science divided by braces into natural philosophy and civil philosophy and on into their branches, from geometry and astronomy to ethics, poetry, rhetoric and logic",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     20,
+     50,
+     1.1
+    ],
+    "to": [
+     80,
+     50,
+     1.18
+    ],
+    "seconds": 28
+   }
+  }
+ ]
+}

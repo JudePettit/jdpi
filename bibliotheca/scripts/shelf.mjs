@@ -772,6 +772,287 @@ export const SHELF = [
     },
   },
   {
+    // Step 8, the ready list's batch 3 (24 December 2026): Hobbes's Leviathan, the card 3.1 of VM-NEXT-BOOKS-READY-23DEC.md.
+    slug: 'leviathan',
+    title: 'Leviathan, or the Matter, Forme, and Power of a Common-Wealth Ecclesiasticall and Civill',
+    author: { name: 'Thomas Hobbes', qid: 'Q37621', born: 1588, died: 1679 },
+    translator: null,
+    // The work: Wikidata Q193034, the item of the English Wikipedia's "Leviathan (Hobbes book)" (read 24 December 2026),
+    // published in 1651 (that page: "published in 1651"; the Thomas Hobbes page: it "finally appeared in mid-1651"); the
+    // dedication is dated "Paris APRILL 15/25 1651". Its era is the English Civil War, during which it was written (the
+    // Leviathan page: "Written during the English Civil War (1642–1651)"), to its publication.
+    work: { qid: 'Q193034', written: 1651, published: 1651 },
+    era: [1642, 1651],
+    // The edition: the first (the file's title page: "Printed for Andrew Crooke, at the Green Dragon in St. Paul’s
+    // Churchyard, 1651"), as Project Gutenberg eBook #3207 gives it (released 1 May 2002, last updated 17 September 2025;
+    // "Credits: Edward White and David Widger"), whose transcriber prepared it from the Pelican Classics edition, "which in
+    // turn was prepared from the first edition".
+    gutenberg: 3207,
+    published: 1651,
+    edition: 'the first edition (London: Andrew Crooke, 1651), as the Pelican Classics edition reproduces it',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Thomas Hobbes died on 4 December 1679 (English Wikipedia, Thomas Hobbes, gives 5 April 1588 – 4 December 1679; Wikisource, '
+        + 'Author:Thomas Hobbes, and Project Gutenberg’s record of eBook #3207 give 1588–1679; all three read 24 December 2026), so the term '
+        + 'in Ireland and the UK (life plus 70 years: Copyright and Related Rights Act 2000, s.24; CDPA s.12) ended on 31 December 1749. Leviathan was first published in 1651 (the title page: '
+        + '“Printed for Andrew Crooke, at the Green Dragon in St. Paul’s Churchyard, 1651”; English Wikipedia: it “finally appeared in mid-1651”), '
+        + 'and every work published before 1931 is in the public domain in the United States. The words are Hobbes’s; there is no translator. '
+        + 'The transcriber’s note on the e-text, which is left out here with the title page and the contents, says it was prepared from the '
+        + 'Pelican Classics edition, itself prepared from the first edition, with Hobbes’s spelling kept; that his italics are set as initial '
+        + 'capitals, with quotation marks added where they quote; that his margin notes which give a paragraph’s subject or introduce a '
+        + 'definition stand as short headings before the paragraph, and his margin references beside the quotation, in brackets; and that his '
+        + 'Greek is in Latin letters. The file carries no editor’s introduction or note: the Pelican edition’s editor, whom it does not name, '
+        + 'has no words here, beyond the bracketed “[of]” that supplies a word lacking in a sentence of A Review, and Conclusion, and the '
+        + 'reference “[chapt. 16.]” in Chapter XLII. The Project Gutenberg licence allows the text to be used freely once its header, footer '
+        + 'and licence are removed (gutenberg.org/policy/license.html).',
+      checked: '2026-12-24',
+    },
+    // No position: VM's Politics course teaches Hobbes by this book in its unit on realism ("Thomas Hobbes, in Leviathan
+    // (1651), described life without a sovereign as a "war of all against all"", fe/learning/politics.md, "Realism · John
+    // Mearsheimer and the Realists"), which says realism "is not a position on the line from left to right", and the
+    // Master Index's thinkers give that unit's thinkers no position (lake/scripts/thinkers.mjs, UNIT_POSITION); no source
+    // read for this entry places the book on the line.
+    positionNone: 'applies-none',
+    // Hobbes's dedication to Francis Godolphin and his Introduction share chapter 0 under their own headings; then the four
+    // Parts, each a heading and its title in one block ("PART I." over "OF MAN"), and the 47 chapters numbered through them
+    // (Chapter XVII opens Part II), each with its title on its heading's line and the line after; then A Review, and
+    // Conclusion (48), after Part IV. The Gutenberg's title page and the transcriber's note on the e-text go (`start`), and
+    // so do the contents (`skip`); the book ends at "FINIS" (`end`). Chapter VI's title runs on in a block of its own, which
+    // is joined to its heading (`fix`); the file's heading of Chapter XL lacks the stop after its numeral, which the
+    // heading's pattern allows. The transcriber's short headings (Hobbes's margin notes) are paragraphs of their own. The
+    // table of the sciences in Chapter IX, set in indented lines, keeps its lines (verse). The book has no footnotes.
+    layout: {
+      start: /^TO MY MOST HONOR’D FRIEND Mr\. FRANCIS GODOLPHIN of GODOLPHIN$/,
+      skip: [{ from: /^CONTENTS OF THE CHAPTERS$/, to: /^THE INTRODUCTION$/ }],
+      end: /^FINIS$/,
+      fix: [['OF VOLUNTARY MOTIONS\n\nCOMMONLY CALLED THE PASSIONS.', 'OF VOLUNTARY MOTIONS\nCOMMONLY CALLED THE PASSIONS.']],
+      front: {
+        title: 'The Dedication and the Introduction',
+        pieces: [
+          { heading: /^TO MY MOST HONOR’D FRIEND Mr\. FRANCIS GODOLPHIN of GODOLPHIN$/, title: 'To my most honor’d friend Mr. Francis Godolphin of Godolphin' },
+          { heading: /^THE INTRODUCTION$/, title: 'The Introduction' },
+        ],
+      },
+      part: { heading: /^PART ([IV]+)\.$/, label: 'Part', title: 'block', count: 4 },
+      chapter: { heading: /^CHAPTER ([IVXL]+)\.? (.+)$/, title: 'line', count: 47 },
+      sections: [{ heading: /^A REVIEW, AND CONCLUSION$/, n: 48, title: 'A Review, and Conclusion', after: true }],
+    },
+    // Tagging decisions (see the Prince's for the form), read against the book's sentences after its first build and
+    // cast (24 December 2026). The ideas Hobbes names come from ideas.mjs, and these besides.
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // Hobbes's Rome is the ancient city and state (the People, the Senate and the Emperours of Rome, its antient Law,
+      // Romulus canonized there), not the Roman Republic alone, which the lake's bare word is; the Church, the Bishop,
+      // the Pope and the Court of Rome are the Catholic Church, the papacy and the Holy See, named whole; the Rome of
+      // his own day, whence orders and authority come and where the emperor lost his power, is the city; and "this
+      // Spirit of Rome, now gone out" (chapter XLVII) is the papacy as a spirit, left.
+      Rome: 'Q1747689',
+      'Church of Rome': 'Q9592',
+      'Church Of Rome': 'Q9592',
+      'Bishop of Rome': 'Q12774933',
+      'Bishops of Rome': 'Q12774933',
+      'Pope of Rome': 'Q12774933',
+      'Popes of Rome': 'Q12774933',
+      'Court of Rome': 'Q159583',
+      'Emperours of Rome': 'Q2277',
+      'Emperors of Rome': 'Q2277',
+      'Empire of Rome': 'Q2277',
+      ...at('Rome', 'Q220', 'c12-p48#2', 'c42-p89#3', 'c42-p179', 'c42-p180', 'c45-p54#5', 'c46-p67'),
+      ...untag('c47-p52: Rome'),
+      Romans: 'Q1747689',
+      Romanes: 'Q1747689',
+      // Places as the book has them: Jerusalem the city (not the crusaders' kingdom), Canaan the land of the
+      // Covenant, Egypt, Greece and Chaldea the ancient lands, Spain and France the kingdoms of 1651, Scotland King
+      // James's other realm, and Venice the republic.
+      Jerusalem: 'Q1218',
+      Canaan: 'Q163329',
+      Egypt: 'Q11768',
+      Greece: 'Q11772',
+      Spain: 'Q80702',
+      France: 'Q70972',
+      Scotland: 'Q230791',
+      Venice: 'Q4948',
+      Judaea: 'Q104028',
+      Judea: 'Q104028',
+      Judah: 'Q48685',
+      Asia: 'Q48',
+      Afrique: 'Q15',
+      America: 'Q828',
+      ...at('Indies', 'Q213137', 'c47-p52'),
+      // "those of Asia" in the list of Acts 6.9 is the Roman province, not the continent.
+      ...untag('c46-p18: Asia'),
+      // The Bible's books and people as the book names them, where the lake has them or the cast
+      // feeds them (its overrides give it the book's own names: the Holy Ghost, Uriah the Hittite, John Baptist, Devill,
+      // Levit, Ephes, the Psalter, Pauls and Judas, below; and Alexander and the Virgin Mary, which other books keep as
+      // their own).
+      'Holy Ghost': 'Q37302',
+      Uriah: 'Q71267',
+      Alexander: 'Q8409',
+      'Virgin Mary': 'Q345',
+      Isaiah: 'Q188794',
+      Jeremiah: 'Q158825',
+      Samuel: 'Q6577515',
+      Satan: 'Q35230',
+      Gabriel: 'Q81989',
+      Michael: 'Q45581',
+      Daniel: 'Q171724',
+      Jupiter: 'Q4649',
+      Deut: 'Q42614',
+      Levit: 'Q41490',
+      Pentateuch: 'Q162062',
+      'Book of Genesis': 'Q9184',
+      Ecclesiasticus: 'Q155980',
+      Psalter: 'Q41064',
+      Apocalypse: 'Q42040',
+      Rev: 'Q42040',
+      Ephes: 'Q408673',
+      Scriptures: 'Q1845',
+      'Holy Scripture': 'Q1845',
+      'Ten Commandements': 'Q34623',
+      'ten Commandements': 'Q34623',
+      'Mount Zion': 'Q332444',
+      Judas: 'Q81018',
+      'John Baptist': 'Q40662',
+      Elias: 'Q133507',
+      Jeptha: 'Q1133523',
+      'King Solomon': 'Q37085',
+      Pauls: 'Q9200',
+      Devill: 'Q6674',
+      // King Saul, whom no item in reach names, but Saul of Tarsus at the four places of Acts the book quotes.
+      ...untag('Saul'),
+      ...at('Saul', 'Q9200', 'c39-p05', 'c42-p82#1', 'c42-p82#2', 'c42-p83'),
+      // "King James" is James VI and I; the James of Exekiel's verse is the Epistle, which the lake lacks.
+      'King James': 'Q79972',
+      ...untag('c33-p22: James'),
+      // The books of Ezra (Esdras) where the book means them, not the scribe; the proverbs that cannot speak; the
+      // preacher of the Greeks' assemblies, not the Book of Ecclesiastes; the Book of Job where it means the man.
+      ...untag('c33-p02: Esdras', 'c33-p18: Esdras', 'c36-p09: Esdras', 'c42-p65: Esdras', 'c05-p20: Proverbs', 'c39-p04: Ecclesiastes'),
+      ...untag('c31-p10: Job #1', 'c31-p10: Job #2', 'c31-p10: Job #3', 'c31-p10: Job #4', 'c31-p10: Job #5', 'c33-p22: Job #2',
+        'c33-p22: Job #3', 'c38-p07: Job #2', 'c44-p40: Job #2'),
+      // Names the lake gives an entity the book means only at some places, or not at all: "John" is the Gospel in
+      // citations, the Evangelist, the Baptist and King John by turns; the "Spirit of God" is the phrase whose senses
+      // chapter XXXIV sets out, most of them not the Holy Ghost; the "New Covenant" is the covenant, not the books;
+      // Zacharias and the "Prophet Zachary" are the prophet Zechariah, not Pope Zachary; "Ezra" heads the books of
+      // Ezra and Nehemiah; and the Mary of "Mary Magdalen" is not the Virgin.
+      ...untag('John', 'Spirit of God', 'New Covenant', 'Zacharias', 'c43-p30: Zachary', 'c44-p55: Zachary #1', 'c44-p55: Zachary #2',
+        'c33-p17: Ezra', 'c42-p99: Mary'),
+      // The Senate of a democracy in general (chapter XXIII) and of any state (chapter XLII), not the Roman Senate.
+      ...untag('c23-p20: Senate', 'c42-p20: Senate'),
+      // The ancient gods, heroes and places Hobbes names once or twice, each as the lake has it.
+      Venus: 'Q47652',
+      Apollo: 'Q37340',
+      Aeolus: 'Q172549',
+      Saturn: 'Q134388',
+      Mercury: 'Q1150',
+      Neptune: 'Q3954',
+      Pan: 'Q132582',
+      Prometheus: 'Q83160',
+      Cadmus: 'Q27613',
+      Egeria: 'Q582268',
+      Delos: 'Q173148',
+      Abdera: 'Q188615',
+      Caucasus: 'Q18869',
+      Sparta: 'Q5690',
+      Cyrene: 'Q44112',
+      Crete: 'Q34374',
+      Bethlehem: 'Q5776',
+      Chaldea: 'Q200969',
+      'Red Sea': 'Q23406',
+      // People named once or twice.
+      'Numa Pompilius': 'Q200031',
+      Catiline: 'Q75826',
+      Phormio: 'Q2338787',
+      Aristides: 'Q294942',
+      Solon: 'Q133337',
+      Pompey: 'Q125414',
+      Marius: 'Q177975',
+      Sylla: 'Q483783',
+      'Tiberius Gracchus': 'Q212109',
+      'Marcus Brutes': 'Q172248',
+      Cato: 'Q180081',
+      Carneades: 'Q284994',
+      Varro: 'Q206119',
+      Livy: 'Q2039',
+      Romulus: 'Q2186',
+      Caligula: 'Q1409',
+      Caracalla: 'Q1446',
+      Domitian: 'Q1423',
+      Diocletian: 'Q43107',
+      Julian: 'Q33941',
+      Valens: 'Q172471',
+      'c42-p183: Theodosius': 'Q46696',
+      Ambrose: 'Q43689',
+      Cyprian: 'Q190240',
+      Clement: 'Q42887',
+      Silvester: 'Q47149',
+      Charlemain: 'Q3044',
+      Charlemaine: 'Q3044',
+      'Pope Innocent': 'Q128076',
+      'Innocent the third': 'Q128076',
+      Bellarmine: 'Q298664',
+      'Cardinall Bellarmine': 'Q298664',
+      'c04-p17: Thomas': 'Q9438',
+      'c46-p15: Zeno': 'Q171303',
+      Mahomet: 'Q9458',
+      Samson: 'Q214648',
+      Cain: 'Q205365',
+      Ahab: 'Q235901',
+      Enoch: 'Q213027',
+      'William the Conqueror': 'Q37594',
+      'Henry the Second': 'Q102140',
+      'Thomas Beckett': 'Q192236',
+      'Henry the Eighth': 'Q38370',
+      'Henry 8': 'Q38370',
+      'Queen Elizabeth': 'Q7207',
+      'Qu. Elizabeth': 'Q7207',
+      'Edward Coke': 'Q332435',
+      // Places of Hobbes's own Europe.
+      Paris: 'Q90',
+      London: 'Q84',
+      Canterbury: 'Q29303',
+      Holland: 'Q102911',
+      'Low Countries': 'Q476033',
+      Lucca: 'Q13373',
+      // Councils and a realm named by the whole phrase: the Council of Laodicea, the Fourth Council of the Lateran
+      // (1215, under Innocent III), and the kingdom of the Incas that Manco Capac founded.
+      'Councell of Laodicea': 'Q1264941',
+      'fourth Councell of Lateran': 'Q719992',
+      'Kingdome of Peru': 'Q28573',
+      // Ideas the Master Index has, in Hobbes's words, where ideas.mjs has no row for them.
+      soveraignty: 'Q42008',
+      soveraigntie: 'Q42008',
+      'law of nature': 'Q29524',
+      'lawes of nature': 'Q29524',
+      'laws of nature': 'Q29524',
+      Monarchie: 'Q7269',
+      Democracie: 'Q7174',
+      Atheisme: 'Q7066',
+      'Common Law': 'Q30216',
+      Presbyterians: 'Q178169',
+      Papacy: 'Q12774933',
+      // The Trinity is the Christian doctrine (the lake's bare word is the nuclear test of 1945), but not the "Trinity
+      // of Witnesses in Earth" of 1 John 5.8 (chapter XLII).
+      Trinity: 'Q37090',
+      ...untag('c42-p05: Trinity #2', 'c42-p05: Trinity #3'),
+      // Words the lake gives to what the book does not mean: Descartes's Géométrie for geometry, a galaxy for the play
+      // Andromeda acted at Abdera, a dwarf planet for the goddess Ceres, Euclid's treatise for elements, stoicism for
+      // the porch at Athens, the Song dynasty for the Song of Songs, a genus for the Latin word, parties of Latvia,
+      // Slovakia and Switzerland for unity, "For the People" and a circle's centre, Paine's pamphlet for the common
+      // sense, and spectacles and paper for Hobbes's glasses and paper; Ptolemy II, whom the lake lacks (it has the
+      // astronomer); and the two Genevas that are the Geneva Bible.
+      ...untag('Geometry', 'Unity', 'For the People', 'Common Sense', 'Andromeda', 'glasses', 'paper', 'Elements', 'Stoa',
+        'Song', 'Homo', 'Centre', 'Ceres', 'Ptolemy', 'c35-p08: Geneva', 'c35-p09: Geneva'),
+      // The Roman of Hobbes's phrases, each whole where the lake has the thing: the Church of Rome, the Empire, Roman
+      // law, the Republic, the Capitol of the geese, and the Five Books of Moses; the adjective is left elsewhere.
+      'Romane Church': 'Q9592', 'Roman Church': 'Q9592', 'Romane Empire': 'Q2277', 'Romane Emperours': 'Q2277',
+      'Romane Law': 'Q162314', 'Roman Republique': 'Q17167', 'Roman Capitol': 'Q34925', 'Five Books of Moses': 'Q162062',
+      // What the name finder leaves of a longer name once its other words are linked; no item is meant by any of them.
+      ...untag('Romane', 'Roman', 'All One', 'Captain', 'Doctrine of the Kingdome', 'Epistles',
+        'Evangelization', 'Lords House', 'Representants', 'Right of Governing', 'Session', 'Soveraign Prophets',
+        'Soveraign Rights', 'To Come', 'Vicar Generall', 'Witnesse of the Resurrection'),
+    },
+  },
+  {
     slug: 'peloponnesian-war',
     title: 'The History of the Peloponnesian War',
     author: { name: 'Thucydides', qid: 'Q41683', born: -460, died: -395 },
@@ -1531,6 +1812,9 @@ export const SHELF = [
       'Claudius Pompeianus': 'Q947726', Balista: 'Q805281', ...at('Ælius Lampridius', 'Q833542', 'c00-p56'),
       ...at('Ælius Gallus', 'Q380822', 'c01-n05'), ...at('Frederick', 'Q130221', 'c01-n119#2'),
       ...at('Frederick Schlegel', 'Q157271', 'c09-n26'), ...at('Hadriatic Gulf', 'Q13924', 'c07-p58'),
+      // Given back (24 December 2026): Leviathan's cast feeds Cephas to St Peter, which takes the name from the lake
+      // this volume reads; the note on "Peter was called Cephas" keeps it.
+      ...at('Cephas', 'Q33923', 'c15-n198'),
     },
     // After the contents: the editor's preface and Gibbon's three share chapter 0 (the Gutenberg heads them all
     // "Introduction", a label of its own that goes). Chapter I's long title is the file's "Introduction." block and
@@ -7876,6 +8160,12 @@ export const SHELF = [
       // What the name finder leaves of a longer name once its other words are linked; no item is meant by any of them.
       ...untag('ADMITTED HIS ERROR', 'Cardinal-Archbishop', 'Father', 'Fourth Class', 'His Highness', 'Le Messager', 'Members of the Academy', 'Police Magistrate', 'Trismegistus',
         'SHOULD BE IN OPERATION ONLY DURING PERIODS OF STAGNATION IN ORDINARY INDUSTRIES', 'SHOULD DEEM BEST FITTED FOR A LITERARY OR SCIENTIFIC CAREER'),
+      // Given back (24 December 2026): Leviathan's cast feeds Senate to the Roman Senate, which takes the name from the
+      // lake this book reads; the two Senates of the life of Proudhon keep the entry they had.
+      // The two Senates of c00-p77 are the Senate of the Second Empire, to which Proudhon addressed his "Petition to the
+      // Senate" of 1858 (the biographical sketch), not the Roman Senate: left untagged rather than linked wrongly (the main
+      // session, 24 December 2026, on the Leviathan builder's finding).
+      ...at('Senate', null, 'c00-p77#1', 'c00-p77#2'),
     },
   },
   /* Burke's Reflections on the Revolution in France (1790), from the third of the twelve volumes of his Works (London: John
@@ -14483,6 +14773,9 @@ const DEATH_SOURCES = {
     + 'Wikisource and Project Gutenberg (author 564, as Wikidata retrieved it on 9 October 2017; Project Gutenberg\'s site was down for '
     + 'maintenance when tried on 16 and 17 November 2026). The Library of Congress (no93033524) and the GND (13366712X) give no dates. '
     + 'The finding stands: born 1847 by the same item, he would have had to live to 1956, aged 109, for his words to be protected in 2026',
+  // Step 8, the ready list's batch 3 (24 December 2026).
+  'Thomas Hobbes': 'Wikisource, Author:Thomas Hobbes, gives 1588–1679; English Wikipedia, Thomas Hobbes, gives 5 April 1588 – 4 December '
+    + '1679; Project Gutenberg, eBook #3207, gives 1588–1679; all three read 24 December 2026',
   'Edward Gibbon': wd('Q161841', 1794),
   'H. H. Milman': wd('Q4269655', 1868),
   'François Guizot': wd('Q157324', 1874),

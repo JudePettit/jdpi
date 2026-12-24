@@ -111,7 +111,8 @@ const ARTICLES = ['person-sitting-in-darkness', 'white-mans-burden', 'geographic
 // inaugural address and Reagan at the Brandenburg Gate.
 // and, since BI-36 (23 December 2026), Weber's two lectures and the Zhenla fengtu ji, translated by Claude (the Sousa
 // Santos paper Claude translated with them stands on Papers)
-const ON_BOOKS = 80;
+// And, since the ready list's batch 3 (step 8, 24 December 2026), Hobbes's Leviathan.
+const ON_BOOKS = 81;
 const shelfOfSlug = slug => (PAPERS.includes(slug) ? 'papers' : ARTICLES.includes(slug) ? 'articles' : 'books');
 test('shelf-on-every-row: every index row and book file stands on a shelf of the table, the row\'s the book\'s; all on Books today but the papers and the articles', () => {
   assert.equal(INDEX.books.length, ON_BOOKS + PAPERS.length + ARTICLES.length);
@@ -215,6 +216,7 @@ test('marks-context-same-words (c): the popover\'s lines from a made-up row, the
   // The books that state a position, or the reason they have none: those added since 16 December 2026.
   const stated = INDEX.books.filter(r => 'positions' in r || 'positionNone' in r).map(r => [r.slug, r.positions?.map(p => `${p.value} · ${p.by}`).join('; ') ?? r.positionNone]);
   assert.deepEqual(stated, [
+    ['leviathan', 'applies-none'],
     ['on-liberty', 'Centre · vm-course'],
     ['what-is-property', 'Far left · vm-course'],
     ['reflections-on-the-revolution-in-france', 'Right · vm-course'],

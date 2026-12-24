@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-24T06:18:00.193Z",
+ "generated": "2026-12-24T09:09:20.853Z",
  "fullBuild": "2026-12-05T01:10:20.958Z",
- "entities": 24234,
- "withMentions": 21636,
- "mentions": 40693,
+ "entities": 24266,
+ "withMentions": 21667,
+ "mentions": 40935,
  "types": {
   "election": 2864,
-  "topic": 2869,
+  "topic": 2886,
   "party": 1043,
-  "conflict": 4392,
-  "person": 7541,
+  "conflict": 4393,
+  "person": 7554,
   "event": 2245,
   "organisation": 309,
   "series": 19,
@@ -17,7 +17,7 @@
   "place": 961,
   "idea": 872,
   "polity": 914,
-  "site": 152
+  "site": 153
  },
  "shards": {
   "entities": 512,
@@ -38,7 +38,7 @@
   "learning": 96,
   "learning-politics": 129,
   "progress": 1722,
-  "neo-classic": 19201,
+  "neo-classic": 19443,
   "kino-political-events": 23,
   "kino-political-figures": 20,
   "kino-political-parties": 26,

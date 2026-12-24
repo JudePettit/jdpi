@@ -1,6 +1,6 @@
 {
  "judged": "2026-11-22",
- "about": "Judged by an AI model (Claude) for ledger MI-14, from Wikidata statements read on the day judged and the chapters of the books on the shelf, then read again by a second AI review the same day and corrected where it found the evidence wanting; no person checked it. The rule and its wording are in bibliotheca/lib/sources.js. The links whose own day is 16, 17, 18, 19, 20 or 23 December 2026 were judged once, in the same way, from the same kinds of evidence, and were not read again by a second review.",
+ "about": "Judged by an AI model (Claude) for ledger MI-14, from Wikidata statements read on the day judged and the chapters of the books on the shelf, then read again by a second AI review the same day and corrected where it found the evidence wanting; no person checked it. The rule and its wording are in bibliotheca/lib/sources.js. The links whose own day is 16, 17, 18, 19, 20, 23 or 24 December 2026 were judged once, in the same way, from the same kinds of evidence, and were not read again by a second review.",
  "links": [
   {
    "work": "the-prince",
@@ -226,6 +226,122 @@
    "why": "The book is read as a founding text of political realism, and the Master Index files its author under that school.",
    "note": "The notes in this edition are not marked by hand on the shelf; only Machiavelli’s text is tagged.",
    "judged": "2026-11-22",
+   "entry": true
+  },
+  {
+   "work": "leviathan",
+   "wq": "Q193034",
+   "part": null,
+   "subject": {
+    "q": "Q37621",
+    "label": "Thomas Hobbes",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The dedication is signed by the author at Paris in April 1651, and in the Review and Conclusion he speaks of the doctrine as his own and of the Latin book he wrote before on the same subject.",
+   "source": [
+    {
+     "book": "leviathan",
+     "ch": 0
+    },
+    {
+     "book": "leviathan",
+     "ch": 48
+    }
+   ],
+   "confidence": "high",
+   "why": "His own book, in his own voice throughout.",
+   "judged": "2026-12-24",
+   "entry": true
+  },
+  {
+   "work": "leviathan",
+   "wq": "Q193034",
+   "part": null,
+   "subject": {
+    "q": "Q42008",
+    "label": "sovereignty",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "In chapters XVII and XVIII the author sets out in his own voice how a sovereign power is made and what rights it holds, and the Introduction names the rights of a sovereign as the subject of the second part.",
+   "source": [
+    {
+     "book": "leviathan",
+     "ch": 0
+    },
+    {
+     "book": "leviathan",
+     "ch": 17
+    },
+    {
+     "book": "leviathan",
+     "ch": 18
+    }
+   ],
+   "confidence": "high",
+   "why": "The second part of the book is an account of sovereign power, its making, its rights and what dissolves it.",
+   "judged": "2026-12-24",
+   "entry": true
+  },
+  {
+   "work": "leviathan",
+   "wq": "Q193034",
+   "part": null,
+   "subject": {
+    "q": "Q1130390",
+    "label": "state of nature",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "Chapter XIII describes in the author’s own voice the natural condition of mankind without a common power, a war of every man against every man in which nothing is unjust.",
+   "source": [
+    {
+     "book": "leviathan",
+     "ch": 13
+    }
+   ],
+   "confidence": "high",
+   "why": "Chapter XIII is the book’s account of the condition of men without a common power, on which the rest of its argument rests.",
+   "judged": "2026-12-24",
+   "entry": true
+  },
+  {
+   "work": "leviathan",
+   "wq": "Q193034",
+   "part": null,
+   "subject": {
+    "q": "Q1326430",
+    "label": "social contract",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "Chapter XIV sets out the author’s account of contracts and covenants, and chapters XVII and XVIII make the commonwealth by a covenant of every man with every man.",
+   "source": [
+    {
+     "book": "leviathan",
+     "ch": 14
+    },
+    {
+     "book": "leviathan",
+     "ch": 17
+    },
+    {
+     "book": "leviathan",
+     "ch": 18
+    }
+   ],
+   "confidence": "medium",
+   "why": "The book founds the commonwealth on a covenant among its members, though it calls it a covenant and never a social contract.",
+   "judged": "2026-12-24",
    "entry": true
   },
   {

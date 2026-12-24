@@ -143,7 +143,9 @@ describe('narrate: the units', () => {
     // minute at 1.5×. Past 20 the online voice answers busy and the device voice reads on. Known, and held to 23 here.
     // Reed's Chapter IX prints soldiers' names and four lines of verse, each a one-line paragraph (c09-p30 to p45): 22 in
     // a minute. Held the same way.
-    const KNOWN_OVER = { 'what-is-property 2': 23, 'ten-days-that-shook-the-world 9': 22 };
+    // Hobbes's Chapter IX is his table of the sciences, fifty-two short blocks after three paragraphs of prose (c09-v04
+    // to c09-v55), each a unit of its own: 27 in a minute (24 December 2026). Held the same way.
+    const KNOWN_OVER = { 'what-is-property 2': 23, 'ten-days-that-shook-the-world 9': 22, 'leviathan 9': 27 };
     for (const b of BOOKS) for (const c of b.chapters) {
       let worst = 0;
       const starts = [];
@@ -635,6 +637,7 @@ describe('Screens only: pictures and screens in turn', () => {
       'homestead-act': 'no Kino film has its scenes yet',
       'treaty-of-nanking': 'no Kino film has its scenes yet',
       'atlantic-charter': 'no Kino film has its scenes yet',
+      'leviathan': 'no Kino film has its scenes yet',
       'servile-state': 'no Kino film has its scenes yet', 'passing-of-the-great-race': 'no Kino film has its scenes yet' };
     for (const slug of Object.keys(STILLS_ONLY)) {
       assert.ok(!P.books[slug], `${slug} now has Kino scenes: take it out of STILLS_ONLY`);

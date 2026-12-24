@@ -1,27 +1,27 @@
 {
-  "generated": "2026-12-23T16:48:20.140Z",
+  "generated": "2026-12-24T16:42:43.288Z",
   "ok": false,
-  "problems": 8,
+  "problems": 9,
   "failing": [
     {
       "name": "Realtime Calendar",
       "what": "calendar/data/2020s.json",
-      "detail": "4 days old, limit 2 days (calendar-refresh.yml)"
-    },
-    {
-      "name": "Integration Hub catalogue",
-      "what": "integration/catalog.json",
-      "detail": "3 days old, limit 2 days (calendar-refresh.yml)"
+      "detail": "5 days old, limit 2 days (calendar-refresh.yml)"
     },
     {
       "name": "Month by Month",
       "what": "monthly/data/marks.json",
-      "detail": "4 days old, limit 2 days (calendar-refresh.yml)"
+      "detail": "5 days old, limit 2 days (calendar-refresh.yml)"
+    },
+    {
+      "name": "Political Briefing refresh",
+      "what": "briefing-refresh.yml",
+      "detail": "last scheduled run failure on 2026-12-24 13:40 UTC: https://github.com/JudePettit/jdpi/actions/runs/51596863203"
     },
     {
       "name": "Calendars and Integration Hub refresh",
       "what": "calendar-refresh.yml",
-      "detail": "last scheduled run failure on 2026-12-23 12:27 UTC: https://github.com/JudePettit/jdpi/actions/runs/51332145914"
+      "detail": "last scheduled run failure on 2026-12-24 12:36 UTC: https://github.com/JudePettit/jdpi/actions/runs/51586376222"
     },
     {
       "name": "Investor Impersonator refresh",
@@ -42,7 +42,12 @@
       "name": "National Analysis refresh",
       "what": "national-refresh.yml",
       "detail": "last scheduled run failure on 2026-12-05 04:42 UTC: https://github.com/JudePettit/jdpi/actions/runs/47480083049"
+    },
+    {
+      "name": "OSINT sanctions index refresh",
+      "what": "sanctions-refresh.yml",
+      "detail": "last scheduled run failure on 2026-12-24 14:48 UTC: https://github.com/JudePettit/jdpi/actions/runs/51608175231"
     }
   ],
-  "run": "https://github.com/JudePettit/jdpi/actions/runs/51386026337"
+  "run": "https://github.com/JudePettit/jdpi/actions/runs/51627162470"
 }

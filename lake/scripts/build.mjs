@@ -31,6 +31,7 @@ import { applySourceLinks, readSourceLinks } from './source-links.mjs';
 import { beliefTags, branchTags, spans, living, floruitClaim, FLORUIT_NOTE } from './beliefs.mjs';
 import { indexNote } from './index-notes.mjs';
 import { applySeeAlso, applyBroader } from './relations.mjs';
+import { KEEP, KEEP_DEMONYM, trimAnswer, trimSummary, wbCache, kindOf, summaryKind, guardClaims, guardSummary } from './wbstore.mjs';
 
 const here = fileURLToPath(new URL('.', import.meta.url));
 const jdpiDir = resolve(here, '../..');
@@ -62,18 +63,38 @@ export const normTitle = t => String(t).replace(/_/g, ' ').trim().replace(/^./, 
 export function titleShard(t) { let h = 2166136261; for (const c of normTitle(t)) { h ^= c.codePointAt(0); h = Math.imul(h, 16777619) >>> 0; } return h % T_SHARDS; }
 const entityShard = qid => +qid.slice(1) % E_SHARDS;
 
+// A web failure is tried five times over about 15 seconds, as before. After that, when the server gave no answer or
+// said it was down or busy (429, 5xx), and while the build's outage allowance lasts (ten minutes for the whole
+// build), the same request is tried five more times over about five minutes: on 23 December 2026 Wikimedia answered
+// 503 "No server is available" for some three minutes, which the short tries could not outlast, and an index build
+// was lost with them. A request the server refuses (another 4xx) ends after the short tries, and once the allowance
+// is spent every request does, so one page that fails for good cannot hold a build for long.
+const SHORT_WAITS = [1500, 3000, 4500, 6000], LONG_WAITS = [20000, 40000, 60000, 80000, 80000];
+let outageLeft = 10 * 60e3;
 async function getJson(url, init = {}) {
-  for (let i = 0; i < 5; i++) {
+  const waits = [...SHORT_WAITS, ...LONG_WAITS];
+  let status = 0; // 0: no answer at all (a refused connection, a body cut off mid-read)
+  for (let i = 0; ; i++) {
     try {
       const res = await fetch(url, { ...init, headers: { ...UA, ...(init.headers || {}) } });
       if (res.ok) return await res.json();
       if (res.status === 404) return null;
-    } catch {} // a refused connection or a body cut off mid-read: tried again like an HTTP error
-    await sleep(1500 * (i + 1));
+      status = res.status;
+    } catch { status = 0; } // tried again like an HTTP error
+    if (i >= waits.length) break; // the last try has failed
+    if (i >= SHORT_WAITS.length) {
+      if (!(status === 0 || status === 429 || status >= 500) || outageLeft < waits[i]) break;
+      outageLeft -= waits[i];
+    }
+    await sleep(waits[i]);
   }
   throw new Error(`HTTP failure: ${url.slice(0, 120)}`);
 }
 const wbget = params => getJson('https://www.wikidata.org/w/api.php?' + new URLSearchParams({ action: 'wbgetentities', format: 'json', ...params }));
+// The day cache of Wikidata's answers (wbstore.mjs): off unless VM_WB_CACHE names a folder, as on GitHub.
+const wbcache = wbCache();
+// Its count is the last line of every build that uses it (also of one that stops part-way).
+if (wbcache) process.on('exit', () => console.log(wbcache.line()));
 
 // ---- 1. Mentions. An adapter that throws (a module's file missing or re-shaped) would drop all of that module's
 // mentions, thousands of them, and a module whose mentions halve against the committed manifest has lost its links.
@@ -194,13 +215,45 @@ const refIds = (e, p) => (e.claims?.[p] || []).filter(c => c.rank !== 'deprecate
 
 // Every wbgetentities of IDs goes through getBatched (resolve.mjs): a batch Wikidata answers with an error (one ID it
 // refuses fails all fifty) is split and asked again, so one bad ID no longer leaves fifty names unread.
-const wbgetIds = (ids, params, pause) => getBatched(ids, async batch => { const r = await wbget({ ids: batch.join('|'), ...params }); await sleep(pause); return r; });
+// An answer's entities are trimmed as they arrive (wbstore.mjs trimEntity: `claims` cut to the properties of `keep`, each
+// whole); with the day cache, the IDs it holds are taken from it and only the rest asked for, in the same batches.
+// Each ID is asked once: under --only the committed records' keys (`before`) are the module's own keys again, and until
+// 24 December 2026 every entity was asked for twice, in two batches (Wikidata's answer is the same; the first place kept).
+// A trimmed entity's claims carry a guard (wbstore.mjs guardClaims): a read of a property the trim dropped is recorded
+// in lostReads, and the build stops before it writes anything (stopOnLostReads, before each write below).
+const lostReads = new Map();
+const stopOnLostReads = () => {
+  if (lostReads.size) throw new Error(`the trim (wbstore.mjs) dropped what this build read, so it would read as absent: ${[...lostReads].map(([p, at]) => `${p} (first read ${at})`).join('; ')}. Add it to KEEP (a summary field to SUMMARY_FIELDS), with where it is read; nothing was written.`);
+};
+const wbgetIds = async (ids, params, pause, { word, keep = null }) => {
+  const list = [...new Set(ids)];
+  // keepBatch (the day cache): each answered batch kept as it arrives, so a build the network stops keeps what came.
+  const ask = (need, keepBatch) => getBatched(need, async batch => {
+    const r = await wbget({ ids: batch.join('|'), ...params }), a = keep ? trimAnswer(r, keep) : r;
+    if (keepBatch && a?.entities && !a.error) keepBatch(a.entities);
+    await sleep(pause);
+    return a;
+  });
+  const got = await (wbcache ? wbcache.ids(kindOf(word, params, keep), list, ask) : ask(list));
+  if (keep) for (const e of Object.values(got)) guardClaims(e, keep, lostReads);
+  return got;
+};
+// Every property the build reads from a full entity is one the trim keeps (tests/lake-wbstore.test.mjs holds the
+// helper modules to KEEP the same way): a property added here and not to KEEP would read as absent on every entity.
+{ const lost = [...new Set([...Object.keys(PROPS), ...Object.keys(REL), ...Object.keys(TAG_FACETS), ...PAGE_RELATIONS, ...DATED_REL, 'P18', 'P625', 'P31', 'P36', 'P1387', 'P279', 'P361'])].filter(p => !KEEP.includes(p));
+  if (lost.length) throw new Error(`wbstore.mjs KEEP lacks ${lost.join(', ')}, which build.mjs reads`); }
 const raw = new Map(), disambiguation = new Set();
+// Labels in English and the multilingual "mul" (an item Wikidata labels once for every language), for entityLabel.
+const ENTITY_PARAMS = { props: 'labels|descriptions|aliases|claims|sitelinks', languages: 'en|mul', sitefilter: 'enwiki' };
+const ENTITY_KIND = kindOf('entity', ENTITY_PARAMS, KEEP), fetchedDay = new WeakMap();
+// The day an entity's answer was read: the day of this build, or with the day cache the day the answer was fetched.
+const readDay = e => fetchedDay.get(e) || READ_DAY;
 // A Wikimedia disambiguation page is no entity (resolve.mjs isDisambiguation): a related item that is one gets no
 // page (its name stays text where it is named), and a module key that resolves to one is left out below.
 async function fetchEntities(ids) {
-  // Labels in English and the multilingual "mul" (an item Wikidata labels once for every language), for entityLabel.
-  const got = await wbgetIds(ids.filter(q => !raw.has(q)), { props: 'labels|descriptions|aliases|claims|sitelinks', languages: 'en|mul', sitefilter: 'enwiki' }, 200);
+  const got = await wbgetIds(ids.filter(q => !raw.has(q)), ENTITY_PARAMS, 200, { word: 'entity', keep: KEEP });
+  // With the day cache, the day each answer was fetched, which a political position's note gives as the day read.
+  if (wbcache) for (const [q, e] of Object.entries(got)) { const t = wbcache.fetchedAt(ENTITY_KIND, q); if (t) fetchedDay.set(e, new Date(t).toISOString().slice(0, 10)); }
   for (const [q, e] of Object.entries(got)) { if (e.missing) continue; if (isDisambiguation(e)) { disambiguation.add(q); continue; } raw.set(q, e); }
 }
 await fetchEntities([...byQid.keys(), ...before]);
@@ -226,12 +279,12 @@ for (const q of byQid.keys()) for (const x of CANON_BY_QID.get(q)?.belongsTo || 
 // The projects and works a political alignment's reference names (positions.mjs referenceItems), so its note reads as names.
 for (const e of raw.values()) for (const x of referenceItems(e)) if (!raw.has(x)) labelOnly.add(x);
 const fetchedLabel = new Map();
-for (const [q, e] of Object.entries(await wbgetIds([...labelOnly], { props: 'labels', languages: 'en|mul' }, 150))) { const l = e.labels?.en?.value || e.labels?.mul?.value; if (l) fetchedLabel.set(q, l); }
+for (const [q, e] of Object.entries(await wbgetIds([...labelOnly], { props: 'labels', languages: 'en|mul' }, 150, { word: 'labels' }))) { const l = e.labels?.en?.value || e.labels?.mul?.value; if (l) fetchedLabel.set(q, l); }
 // An item with neither an English nor a multilingual label (the Retrospective's parties named by their QID): its label
 // in another language (resolve.mjs otherLabel), asked for those few alone, so its name is never a bare QID.
 const foreign = new Map();
 const unnamed = [...[...raw].filter(([, e]) => !e.labels?.en && !e.labels?.mul).map(([q]) => q), ...[...labelOnly].filter(q => !fetchedLabel.has(q) && !committedLabel.has(q))];
-for (const [q, e] of Object.entries(await wbgetIds(unnamed, { props: 'labels' }, 150))) { const l = otherLabel(e.labels); if (l) foreign.set(q, l); }
+for (const [q, e] of Object.entries(await wbgetIds(unnamed, { props: 'labels' }, 150, { word: 'labels-all' }))) { const l = otherLabel(e.labels); if (l) foreign.set(q, l); }
 const labels = new Map([...raw].map(([q, e]) => [q, entityLabel(e, { title: e.sitelinks?.enwiki?.title, committed: committedLabel.get(q), other: foreign.get(q), q })]));
 for (const q of labelOnly) { const n = nameOf(q, { fetched: fetchedLabel, committed: committedLabel }); labels.set(q, n !== q ? n : foreign.get(q) || q); }
 // Names Wikidata gives today that are not what its statements meant, each with its reason and the day it was read. An
@@ -281,13 +334,24 @@ const aliasOverride = ALIAS_OVERRIDE;
 // Nationality tags read better as demonyms ("American" rather than "United States of America").
 const demonym = new Map();
 const citizenships = [...new Set([...raw.values()].flatMap(e => refIds(e, 'P27')))];
-for (const batch of chunks(citizenships, 50)) {
-  const r = await wbget({ ids: batch.join('|'), props: 'claims' });
-  for (const [q, e] of Object.entries(r?.entities || {})) {
-    const d = (e.claims?.P1549 || []).map(c => c.mainsnak.datavalue?.value).find(v => v?.language === 'en');
-    if (d) demonym.set(q, d.text.replace(/^./, c => c.toUpperCase()));
+// Each answer trimmed to its demonyms (wbstore.mjs KEEP_DEMONYM); a batch Wikidata answers with an error gives none, as
+// before; with the day cache, only the citizenships it lacks are asked for.
+const DEMONYM_PARAMS = { props: 'claims' };
+const askDemonyms = async (list, keepBatch) => {
+  const out = {};
+  for (const batch of chunks(list, 50)) {
+    const r = await wbget({ ids: batch.join('|'), ...DEMONYM_PARAMS });
+    const got = trimAnswer(r, KEEP_DEMONYM)?.entities || {};
+    keepBatch?.(got);
+    Object.assign(out, got);
+    await sleep(150);
   }
-  await sleep(150);
+  return out;
+};
+for (const [q, e] of Object.entries(wbcache ? await wbcache.ids(kindOf('demonym', DEMONYM_PARAMS, KEEP_DEMONYM), citizenships, askDemonyms) : await askDemonyms(citizenships))) {
+  guardClaims(e, KEEP_DEMONYM, lostReads);
+  const d = (e.claims?.P1549 || []).map(c => c.mainsnak.datavalue?.value).find(v => v?.language === 'en');
+  if (d) demonym.set(q, d.text.replace(/^./, c => c.toUpperCase()));
 }
 console.log(`fetched ${raw.size} entities (${related.size} related), ${labelOnly.size} labels, ${demonym.size} demonyms`);
 // Wikidata batches that come back empty (an error object read as no entities, a title lookup that failed) leave
@@ -306,6 +370,7 @@ const shorten = t => { t = String(t || '').replace(/\s+/g, ' ').trim(); if (t.le
 // redirect is not asked for: its summary would be another article's (resolve.mjs summaryFor).
 const needSummary = [...new Set([...raw.values()].filter(e => e.sitelinks?.enwiki?.title && !(e.sitelinks.enwiki.badges || []).some(b => REDIRECT_BADGES.has(b))).map(e => e.sitelinks.enwiki.title))].filter(t => !(normTitle(t) in cache));
 const fetchedNow = new Set();
+const SUMMARY_KIND = summaryKind();
 let done = 0, unfetched = 0;
 const queue = [...needSummary];
 await Promise.all(Array.from({ length: ONLY ? 2 : 8 }, async () => {
@@ -315,15 +380,20 @@ await Promise.all(Array.from({ length: ONLY ? 2 : 8 }, async () => {
     // whose title is not the one asked for (a redirect's target), or a disambiguation page, is cached as no summary
     // (resolve.mjs restSummary). Until November 2026 the request asked for ?redirect=true, and First Phase Offensive's
     // summary was the Korean War's.
-    const r = await getJson(`https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(t.replace(/ /g, '_'))}`).catch(() => undefined);
+    // With the day cache (wbstore.mjs), an answer it holds for the title (cut to what restSummary reads) is taken, and
+    // no pause follows it; a failed request is not kept there either.
+    const ask = () => getJson(`https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(t.replace(/ /g, '_'))}`).catch(() => undefined);
+    // A trimmed summary carries a guard (wbstore.mjs guardSummary): a read of a field the trim dropped stops the build.
+    const { v: r, cached } = wbcache ? await wbcache.one(SUMMARY_KIND, t, () => ask().then(trimSummary)).then(x => ({ ...x, v: guardSummary(x.v, lostReads) })) : { v: await ask(), cached: false };
     if (r === undefined) unfetched++; else { cache[normTitle(t)] = shorten(restSummary(r, t)); fetchedNow.add(normTitle(t)); }
-    if (++done % 500 === 0 && !ONLY) { console.log(`summaries ${done}/${needSummary.length}`); writeFileSync(cachePath, JSON.stringify(cache)); }
-    if (ONLY) await sleep(500);
+    if (++done % 500 === 0 && !ONLY) { console.log(`summaries ${done}/${needSummary.length}`); stopOnLostReads(); writeFileSync(cachePath, JSON.stringify(cache)); }
+    if (ONLY && !cached) await sleep(500);
   }
 }));
 if (needSummary.length) console.log(`summaries: ${done} asked for, ${fetchedNow.size} answered`);
 // A full build writes the cache it used (the calendar's entries in it); --only adds only what it fetched to the lake's
 // own file, so a small run leaves the rest of the file as it was.
+stopOnLostReads();
 if (!ONLY) writeFileSync(cachePath, JSON.stringify(cache));
 else if (fetchedNow.size) { const own = existsSync(cachePath) ? JSON.parse(readFileSync(cachePath, 'utf8')) : {}; for (const t of fetchedNow) own[t] = cache[t]; writeFileSync(cachePath, JSON.stringify(own)); }
 if (unfetched) console.warn(`${unfetched} of ${needSummary.length} summaries could not be fetched; the next build tries them again`);
@@ -337,6 +407,7 @@ const MODULE_NAMES = { retrospective: 'Political Retrospective', pestle: 'Nation
 // which the record keeps as `tn` and the page shows beside the tag.
 const offList = [];
 function tagsFor(e, type, ms, notes = {}) {
+  const READ_DAY = readDay(e); // the day this entity's answer was read (fetchedDay, above)
   const tags = new Set([`Type:${TYPE_NAMES[type]}`]);
   for (const q of refIds(e, 'P27')) tags.add(`Nationality:${demonym.get(q) || labels.get(q) || q}`);
   // A party membership's years, where Wikidata gives them, are the Party tag's note (beliefs.mjs spans).
@@ -375,7 +446,7 @@ function tagsFor(e, type, ms, notes = {}) {
   return [...tags];
 }
 function record(q) {
-  const e = raw.get(q), title = e.sitelinks?.enwiki?.title || null;
+  const e = raw.get(q), title = e.sitelinks?.enwiki?.title || null, READ_DAY = readDay(e);
   // Each date at its precision; `fp` keeps the precisions coarser than a year (a decade, a century) and `fc` the dates
   // the source marks circa, so the page shows "15th century" or "c. 1500", not a year Wikidata does not give (dates.mjs).
   // A floruit only inside a known life (beliefs.mjs floruitClaim).
@@ -535,6 +606,7 @@ const srcLinks = applySourceLinks(records, readSourceLinks(jdpiDir));
 console.log(`source links: ${srcLinks.on} on subjects' entries, ${srcLinks.from} on works' entries, ${srcLinks.waiting} waiting for an entry`);
 const readOut = f => JSON.parse(readFileSync(join(OUT, f), 'utf8'));
 // Everything is written into lake/data.new; only when all of it is there does it replace lake/data.
+stopOnLostReads();
 rmSync(NEW, { recursive: true, force: true });
 mkdirSync(join(NEW, 'e'), { recursive: true }); mkdirSync(join(NEW, 't'), { recursive: true });
 // --only starts from the committed titles (the redirects the last full build found stay), less the entities that go.

@@ -2117,6 +2117,21 @@ test('committed lake: the Maghreb keeps its name while Wikidata labels it "Moroc
   if (maghreb && morocco) assert.notEqual(maghreb.label, morocco.label, 'the region and the country are two entries');
 });
 
+// On 23 December 2026 Wikimedia answered 503 for some three minutes and an index build stopped after 22 seconds of
+// tries. The build now waits longer when the server is down or busy, within an allowance for the whole build, so
+// that one page that fails for good cannot hold it (build.mjs getJson).
+test('the index build outlasts a short outage of Wikimedia, within an allowance', () => {
+  const src = text('lake/scripts/build.mjs');
+  const list = name => { const m = src.match(new RegExp('\\b' + name + ' = \\[([0-9, ]+)\\]')); assert.ok(m, name + ' is a list of waits'); return m[1].split(',').map(Number); };
+  const short = list('SHORT_WAITS'), long = list('LONG_WAITS'), sum = a => a.reduce((x, y) => x + y, 0);
+  assert.ok(sum(short) <= 30000, 'the first tries stay short: a request that fails for good costs seconds');
+  assert.ok(sum(long) >= 4 * 60e3, 'the later tries outlast an outage of four minutes');
+  const allowance = src.match(/let outageLeft = (\d+) \* 60e3;/);
+  assert.ok(allowance && +allowance[1] >= 5 && +allowance[1] <= 15, 'the whole build may wait between five and fifteen minutes in all');
+  assert.ok(sum(long) <= +allowance[1] * 60e3, 'one request cannot ask for more than the allowance');
+  assert.ok(src.includes('if (!(status === 0 || status === 429 || status >= 500) || outageLeft < waits[i]) break;'), 'only a server that is down or busy is waited for, and only while the allowance lasts');
+});
+
 // Names the lake keeps where Wikidata's English label or aliases stand vandalised (build.mjs LABEL_OVERRIDES and
 // ALIAS_OVERRIDES; the second readers of the refresh mend, 3 December 2026): the full build of that day read "la
 // bombilla" for the light bulb, the town's Arabic name for the Siege of Kobanî, "oujadisme", and for the SARS outbreak

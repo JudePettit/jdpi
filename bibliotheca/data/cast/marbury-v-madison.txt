@@ -1,0 +1,48 @@
+Marbury v. Madison (1803): the Opinion of the Court: the cast — 21 names the lake does not know, seen at least twice (Wikidata: 0 requests, 224 answers from the cache)
+  resolved 14 into 13 records: 13 auto (fed to the lake), 0 review (fed once a human flips them); 6 unresolved; 1 skipped by the overrides
+  threshold 0.75; 18 overrides; era 1792–1803, names bound to 1803 (1803 for a name only a note uses)
+
+Auto: fed to the lake: 13
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.66  Q11698     work         1787–       Constitution (54)                               United States Constitution — supreme law of the United States of America since March 4th, 1789
+  0.63  Q11696     null         1787–       President (45)                                  President of the United States — head of state and head of government of the United States of Amer
+  0.85  Q11268     organisation 1789–       Congress (15)                                   United States Congress — bicameral legislature of the United States
+  0.73  Q14213     null         1789–       Secretary of State (15)                         United States Secretary of State — head of the United States Department of State
+  0.71  Q11201     null         1789–       Supreme Court (9)                               Supreme Court of the United States — highest court of jurisdiction in the United States of America
+  0.81  Q66096     organisation 1789–       Senate (7)                                      United States Senate — upper house of the United States Congress
+  0.76  Q4020095   person       1762–1835   Marbury (6) + William Marbury                   William Marbury — American judge
+  0.56  Q332449    person       1723–1780   Blackstone (4)                                  William Blackstone — English jurist, judge, and politician (1723–1780)
+  0.52  Q3551781   null         1790–       District of Columbia (4)                        District of Columbia — federal district of the United States of America, containing the capital ci
+  0.47  Q2986212   work         1760–       Commentaries (2)                                Commentaries on the Laws of England — Influential 18th-century treatise on the common law of Engla
+  0.55  Q7971751   polity       1801–1871   County of Washington (2)                        Washington County — former county of the District of Columbia in the United States (1801–1871)
+  0.58  Q5178387   null                     Court of King’s Bench (2)                       Court of King's Bench — former English common law court
+  0.45  Q869340    person       1705–1793   Lord Mansfield (2)                              William Murray, 1st Earl of Mansfield — British barrister, politician and judge (1705–1793)
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 7, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Constitution": 'Q11698', // United States Constitution (in the shelf)
+  "Congress": 'Q11268', // United States Congress (in the shelf)
+  "Marbury": 'Q4020095', // William Marbury (in the shelf)
+  "Blackstone": 'Q332449', // William Blackstone (in the shelf)
+  "Commentaries": 'Q2986212', // Commentaries on the Laws of England (in the shelf)
+  "County of Washington": 'Q7971751', // Washington County (in the shelf)
+  "Lord Mansfield": 'Q869340', // William Murray, 1st Earl of Mansfield (in the shelf)
+
+Skipped by the overrides: 1
+  "King" (6) → Q29 Spain: the King of England in the general description of a mandamus (“in the King’s name”), no one king (23 December 2026)
+
+Unresolved: 6
+  "Constitutions" (5): no candidate fits: Q3875285 Constitutions (undated and little known (4 sitelinks): a namesake); Q139703271 Constitutions in a Nonconstitutional World: Arab Basic Laws and the Prospects for Accountable Government (undated and little known (0 sitelinks): a namesake)
+        c01-p156: …aw; if the latter part be true, then written [Constitutions] are absurd attempts on the part of the peopl…
+  "Bench" (2): no candidate fits: Q108451820 Reigning Dynasty (undated and little known (0 sitelinks): a namesake); Q56993791 Driss Benchekroun (first dated 1967, after 1803)
+        c01-p103: … in the King’s name from the Court of King’s [Bench], and directed to any person, corporation, or…
+  "Court of King" (2): no candidate fits: Q106142121 Court of King's Bench Act 1817 (undated and little known (0 sitelinks): a namesake); Q106154327 Court of King's Bench, Westminster Act 1821 (undated and little known (0 sitelinks): a namesake)
+        c01-p103: … command issuing in the King’s name from the [Court of King]’s Bench, and directed to any person, corpora…
+  "Department of Foreign Affairs" (2): no candidate fits: Q848798 Department of Foreign Affairs of Ireland (first dated 1919, after 1803)
+        c01-p36: …gislature when the act passed converting the [Department of Foreign Affairs] into the Department of State. By that act, i…
+  "February" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p11: …t originates in an act of Congress passed in [February], 1801, concerning the District of Columbia.
+  "Secretary of War" (2): no candidate fits: Q7172014 Pete Hegseth (first dated 1980, after 1803); Q99535356 Secretary of War (first dated 1958, after 1803)
+        c01-p124: …in February, 1793, making it the duty of the [Secretary of War], in conjunction with the Attorney General, t…

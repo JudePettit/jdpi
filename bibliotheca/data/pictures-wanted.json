@@ -767,6 +767,30 @@
           "motion": { "kind": "pan", "from": [50, 75, 1.06], "to": [50, 82, 1.18], "seconds": 24 } }
       ]
     },
+    "constitution-of-the-empire-of-japan": {
+      "pictures": [
+        { "id": "promulgation-chikanobu", "place": "front", "file": "File:Kenpohapu-chikanobu.jpg", "basis": "pd-art",
+          "alt": "The promulgation of the Constitution at the Imperial Palace in 1889, a woodblock print by Toyohara Chikanobu: the Emperor on the dais, the officials of the court in uniform before him",
+          "died": [{ "name": "Toyohara Chikanobu", "year": 1912, "source": "https://www.wikidata.org/wiki/Q3087294" }],
+          "motion": { "kind": "pan", "from": [30, 50, 1.04], "to": [72, 45, 1.12], "seconds": 24 } }
+      ]
+    },
+    "urban-ii-at-clermont": {
+      "pictures": [
+        { "id": "clermont-fouquet", "place": "front", "file": "File:Saint Urbain II prêchant la croisade.jpg", "basis": "pd-art",
+          "alt": "Pope Urban II preaching the crusade at Clermont, a miniature by Jean Fouquet in the Grandes Chroniques de France: the Pope in a high pulpit, a king in blue before him, cardinals in red and crowned lords on either side",
+          "died": [{ "name": "Jean Fouquet", "year": 1480, "source": "https://www.wikidata.org/wiki/Q311398" }],
+          "motion": { "kind": "pan", "from": [50, 55, 1.04], "to": [38, 25, 1.2], "seconds": 24 } }
+      ]
+    },
+    "treaty-of-tordesillas": {
+      "pictures": [
+        { "id": "demarcation-harrisse", "place": "front", "file": "File:Early Tordesillas lines.jpg", "basis": "pd-art",
+          "alt": "Henry Harrisse’s map of 1897 of the line of demarcation fixed by the Treaty of Tordesillas: the north coast of Brazil from the Amazon to Cape São Roque, with the meridians the line was placed at by Ferrer, Cantino, Enciso, the Badajoz experts, Ribeiro and others drawn across it in red",
+          "died": [{ "name": "Henry Harrisse", "year": 1910, "source": "https://www.wikidata.org/wiki/Q3132818" }],
+          "motion": { "kind": "pan", "from": [50, 50, 1.02], "to": [52, 45, 1.18], "seconds": 24 } }
+      ]
+    },
     "fourteen-points-address": {
       "pictures": [
         { "id": "wilson-sargent", "place": "front", "file": "File:Portrait of Woodrow Wilson P1893.jpg", "basis": "pd-art",
@@ -973,6 +997,45 @@
           "motion": { "kind": "pan", "from": [50, 20, 1.06], "to": [50, 75, 1.16], "seconds": 26 } }
       ]
     },
+    "marbury-v-madison": {
+      "pictures": [
+        { "id": "marbury-marshall-inman", "place": "front", "file": "File:John Marshall by Henry Inman, 1832.jpg", "basis": "pd-art",
+          "alt": "Henry Inman’s oil portrait of Chief Justice John Marshall, painted in 1832: an old man with white hair, seated half-length and turned to the left, in a black coat and white neckcloth, his right hand resting on a closed book bound in brown leather, a red chair-back at the lower left and a dark brown ground",
+          "died": [{ "name": "Henry Inman", "year": 1846, "source": "https://www.wikidata.org/wiki/Q3132855" }],
+          "motion": { "kind": "pan", "from": [50, 30, 1.04], "to": [50, 55, 1.14], "seconds": 24 } }
+      ]
+    },
+    "brown-v-board-of-education": {
+      "pictures": [
+        { "id": "brown-monroe-school", "place": "front", "file": "File:Monroe Elementary School.jpg", "basis": "photographer", "threeD": true,
+          "alt": "Monroe Elementary School in Topeka, Kansas, in 2014: a low flat-roofed school of red brick behind a wide grass verge and an empty street, a covered entrance on the left, trees behind the building and a clear blue sky",
+          "motion": { "kind": "pan", "from": [40, 55, 1.04], "to": [65, 55, 1.14], "seconds": 22 } }
+      ]
+    },
+    "dred-scott-v-sandford": {
+      "pictures": [
+        { "id": "dred-scott-schultze", "place": "front", "file": "File:DredScott.jpg", "basis": "pd-art",
+          "alt": "Louis Schultze’s oil portrait of Dred Scott, dated 1888 on its file page: a man with short dark hair and a moustache, seen half-length and facing the viewer, in a dark coat, a red waistcoat, a white shirt and a patterned bow tie, against a grey and brown ground, the painter’s signature at the lower left",
+          "died": [{ "name": "Louis Schultze", "year": 1901, "source": "https://www.wikidata.org/wiki/Q112180501" }],
+          "motion": { "kind": "pan", "from": [50, 30, 1.04], "to": [50, 50, 1.14], "seconds": 24 } }
+      ]
+    },
+    "plessy-v-ferguson": {
+      "pictures": [
+        { "id": "plessy-henry-billings-brown", "place": "front", "file": "File:Portrait of Henry Billings Brown.jpg", "basis": "pd-old",
+          "alt": "Frances Benjamin Johnston’s photograph of Justice Henry Billings Brown, who wrote the opinion of the Court: an elderly man with white hair, seen half-length and turned slightly to the left, in a dark judicial robe over a white collar and dark tie, against a plain dark ground",
+          "died": [{ "name": "Frances Benjamin Johnston", "year": 1952, "source": "https://www.wikidata.org/wiki/Q462707" }],
+          "motion": { "kind": "pan", "from": [50, 30, 1.04], "to": [50, 50, 1.14], "seconds": 22 } }
+      ]
+    },
+    "homestead-act": {
+      "pictures": [
+        { "id": "homestead-chrisman-sisters", "place": "front", "file": "File:Chrisman sisters by Solomon Butcher.jpg", "basis": "pd-old",
+          "alt": "Solomon Butcher’s photograph of 1887, the four daughters of the rancher Joseph M. Chrisman in front of their sod house: four young women in long checked and spotted dresses standing in the tall grass before the house of cut turf, a horse at either side and a straw hat in one woman’s hand",
+          "died": [{ "name": "Solomon Butcher", "year": 1927, "source": "https://www.wikidata.org/wiki/Q2299191" }],
+          "motion": { "kind": "pan", "from": [30, 55, 1.04], "to": [70, 55, 1.14], "seconds": 24 } }
+      ]
+    },
     "treaty-of-nanking": {
       "pictures": [
         { "id": "treaty-of-nanking-cornwallis-watson", "place": "front", "file": "File:HMS Cornwallis and Squadron in Nanking.jpg", "basis": "pd-art",
@@ -1042,6 +1105,8 @@
     {"book": "rising-tide-of-color", "for": "the front", "file": "File:Dust jacket, first edition of The Rising Tide of Color Against White World-Supremacy.jpg", "read": "2026-12-18", "why": "the author is \"Uncredited, likely employee(s) of Charles Scribner's Sons\", unnamed, and the work is of 1920, after 1900"},
     {"book": "rising-tide-of-color", "for": "the front", "file": "File:Stoddard race map 1920.jpg", "read": "2026-12-18", "why": "the book's own map of its racial categories (\"Distribution of the primary races\"): BI-32 links those categories to nothing, and the builder did not make the map the book's face; the owner may choose otherwise"},
     {"book": "treaty-of-nanking", "for": "the front", "file": "File:Treaty of Perpetual Peace and Friendship between China and Great Britain (Treaty of Nanking).pdf", "read": "2026-12-20", "why": "the only scan of the treaty on Commons, the copy held in Taipei, has the emblem of the Ministry of Foreign Affairs of the Republic of China printed faintly across every page (leaves 3 and 24 seen at 500 px): a modern mark over the treaty, so not a faithful reproduction of it alone"},
-    {"book": "treaty-of-nanking", "for": "the front", "file": "File:The Signing of the Treaty of Nanking.jpg", "read": "2026-12-23", "why": "the engraving after Captain John Platt of the Bengal Volunteers (published 20 April 1846, Anne S. K. Brown Military Collection): its file page names the painter and gives him no death year, so pd-art cannot be shown (the same picture as reproduced in Arnold Wright's Twentieth Century Impressions of 1908, File:Tcitp d063 signing and sealing of the treaty of nanking.jpg, is Platt's too); Rundle Burges Watson's painting of the squadron saluting the treaty is taken instead"}
+    {"book": "treaty-of-nanking", "for": "the front", "file": "File:The Signing of the Treaty of Nanking.jpg", "read": "2026-12-23", "why": "the engraving after Captain John Platt of the Bengal Volunteers (published 20 April 1846, Anne S. K. Brown Military Collection): its file page names the painter and gives him no death year, so pd-art cannot be shown (the same picture as reproduced in Arnold Wright's Twentieth Century Impressions of 1908, File:Tcitp d063 signing and sealing of the treaty of nanking.jpg, is Platt's too); Rundle Burges Watson's painting of the squadron saluting the treaty is taken instead"},
+    {"book": "dawes-act", "for": "the front", "file": "File:Dawes Act - First Page.jpg", "read": "2026-12-23", "why": "the Act’s first page as engrossed: its file page names the 49th Congress as author and no person with a death year, so pd-art cannot be shown"},
+    {"book": "dawes-act", "for": "the front", "file": "File:Indian Land for Sale.jpg", "read": "2026-12-23", "why": "the Department of the Interior’s advertisement of 1911 offering allotted land for sale: its file page names the Department as author and no person with a death year, so pd-art cannot be shown; the Act has no picture"}
   ]
 }

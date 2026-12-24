@@ -1,0 +1,147 @@
+The Treaty of Tordesillas (1494): the cast — 84 names the lake does not know, seen at least once (Wikidata: 0 requests, 717 answers from the cache)
+  resolved 49 into 43 records: 43 auto (fed to the lake), 0 review (fed once a human flips them); 21 unresolved; 14 skipped by the overrides
+  threshold 0.75; 59 overrides; era 1494–1494, names bound to 1917 (1917 for a name only a note uses)
+
+Auto: fed to the lake: 43
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.59  Q175276    polity       910–1833    Leon (15)                                       Kingdom of Leon — independent medieval kingdom in the northwest of the Iberian Peninsula (910–1230
+  0.75  Q1796196   polity       1242–1910   Algarves (9) + Algarve                          Kingdom of the Algarve — kingdom in Southwestern Europe between 1242 and 1910
+  0.57  Q106457174 person       1415–       Ruy de Sousa (6)                                Rui de Sousa — Portuguese nobleman
+  0.63  Q6110739   person       1456–1517   Doctor Rodrigo Maldonado (5) + Rodrigo Maldona  Rodrigo Maldonado de Talavera
+  0.49  Q1796202   polity       1492–1833   Granada (5)                                     Kingdom of Granada — former state (1492-1833)
+  0.53  Q188586    polity       1130–1816   Sicily (5)                                      Kingdom of Sicily — former state in southern Italy, 1130–1816
+  0.79  Q5889981   person       1500–1503   Gutierre de Cardenas (4)                        Gutierre de Cárdenas
+  0.58  Q217637    person       1455–1495   John (4) + John II                              John II of Portugal — Portuguese king
+  0.83  Q15        place                    Africa (3)                                      Africa — continent
+  0.70  Q45859     person       1451–1504   Doña Isabella (3) + Isabella                    Isabella I of Castile — queen of the Crown of Castile, from 1474 to 1504; first queen of a dynasti
+  0.59  Q12860     person       1452–1516   Ferdinand (3)                                   Ferdinand II of Aragon — King of Aragon, Sicily, Naples, and Valencia (1452-1516)
+  0.46  Q301843    place                    Guinea (3)                                      Upper Guinea — Guinea natural region
+  0.46  Q381871    person       1478–1497   Prince Don John (3) + Prince Don Juan           John, Prince of Asturias — Prince of Asturia
+  0.31  Q933       null                     Antarctic (2)                                   South Pole — one of the two points where the Earth's axis of rotation intersects its surface
+  0.31  Q934       null                     Arctic (2)                                      North Pole — one of the two points where the Earth's axis of rotation intersects its surface
+  0.24  Q820659    null                     Berenguel (2)                                   Beringel — civil parish in the municipality of Beja, Portugal
+  0.79  Q345       person       18 BC–48    Blessed Mary (2) + Holy Mary                    Mary — mother of Jesus Christ
+  0.55  Q108316    person       1431–1503   Holy Father (2)                                 Alexander VI — pope of the Catholic Church 1492–1503 from the Borgia family (1430/32-1503)
+  0.58  Q34274     work                     Holy Gospels (2)                                Gospel — book which describes the life and teachings of Jesus
+  0.49  Q926672    null         1519–       Sagres (2)                                      Sagres — civil parish in the municipality of Vila do Bispo, Portugal
+  0.76  Q286004    place                    Tordesillas (2)                                 Tordesillas — town and municipality in the province of Valladolid, Castile and León, central Spain
+  0.42  Q299119    person       1432–1481   Alfonso (1)                                     Afonso V of Portugal — King of Portugal and the Algarves
+  0.64  Q484552    place                    Algeciras (1)                                   Algeciras — municipality and city in the province of Cádiz, Spain
+  0.49  Q24009275  place                    Arévalo (1)                                     Arévalo — capital of Arévalo Municipality, Spain
+  0.41  Q1233672   polity       801–1164    Barcelona (1)                                   County of Barcelona — medieval and modern state of the peninsula of Spain (987-1714)
+  0.19  Q3045810   null         1072–1876   Biscay (1)                                      Lordship of Biscay — lordship in the Iberian Peninsula between c.1040 and 1876
+  0.65  Q23988230  place                    Canary Islands (1)                              Canary Islands — archipelago in the Atlantic off the coast of Africa
+  0.38  Q652275    polity       798–1403    Cerdagne (1)                                    County of Cerdanya — former country
+  0.39  Q1796198   polity       1236–1833   Cordova (1)                                     Kingdom of Córdoba — territorial jurisdiction of the Crown of Castile from the time it was won fro
+  0.60  Q686754    person       1460–1533   Duarte Pacheco (1)                              Duarte Pacheco Pereira — Portuguese explorer
+  0.43  Q303421    polity       910–1833    Galicia (1)                                     Kingdom of Galicia — historical state on the Iberian Peninsula (910–1126)
+  0.39  Q1617495   polity       1246–1833   Jaen (1)                                        Kingdom of Jaén — realm
+  0.62  Q836676    polity       1229–1715   Majorca (1)                                     Kingdom of Majorca — constitutional monarchy which existed between 1229–1715
+  0.37  Q3571951   polity       1138–1813   Molina (1)                                      Royal Lordship of Molina — ancient Lordship in Spain
+  0.40  Q1164500   polity       1258–1833   Murcia (1)                                      Kingdom of Murcia — historic state
+  0.54  Q1520008   polity       1319–1393   Neopatras (1)                                   Duchy of Neopatria — former country
+  0.36  Q15695801  polity       1410–1478   Oristano (1)                                    Marquisate of Oristano — sardinian state (1410–1478)
+  0.38  Q1541813   polity       812–1172    Roussillon (1)                                  County of Roussillon — former country
+  0.38  Q55599391  polity       1324–1848   Sardinia (1)                                    Kingdom of Sardinia — historic state 1324-1713
+  0.39  Q1796239   polity       1248–1833   Seville (1)                                     Kingdom of Seville — former state
+  0.41  Q2301372   polity       1085–1833   Toledo (1)                                      Kingdom of Toledo — territorial jurisdiction or province of the Crown of Castile (1085-1833)
+  0.76  Q8356      place        1072–       Valladolid (1)                                  Valladolid — municipality of the Province of Valladolid in Spain
+  0.50  Q24011291  place                    Zagra (1)                                       Zagra — capital of Zagra Municipality, Spain
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 33, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Leon": 'Q175276', // Kingdom of Leon (in the shelf)
+  "Algarves": 'Q1796196', // Kingdom of the Algarve (in the shelf)
+  "Algarve": 'Q1796196', // Kingdom of the Algarve (in the shelf)
+  "Doctor Rodrigo Maldonado": 'Q6110739', // Rodrigo Maldonado de Talavera (in the shelf)
+  "Granada": 'Q1796202', // Kingdom of Granada (in the shelf)
+  "Sicily": 'Q188586', // Kingdom of Sicily (in the shelf)
+  "John": 'Q217637', // John II of Portugal (in the shelf)
+  "John II": 'Q217637', // John II of Portugal (in the shelf)
+  "Doña Isabella": 'Q45859', // Isabella I of Castile (in the shelf)
+  "Ferdinand": 'Q12860', // Ferdinand II of Aragon (in the shelf)
+  "Prince Don John": 'Q381871', // John, Prince of Asturias (in the shelf)
+  "Prince Don Juan": 'Q381871', // John, Prince of Asturias (in the shelf)
+  "Antarctic": 'Q933', // South Pole (in the shelf)
+  "Arctic": 'Q934', // North Pole (in the shelf)
+  "Berenguel": 'Q820659', // Beringel (in the shelf)
+  "Holy Father": 'Q108316', // Alexander VI (in the shelf)
+  "Holy Gospels": 'Q34274', // Gospel (in the shelf)
+  "Alfonso": 'Q299119', // Afonso V of Portugal (in the shelf)
+  "Barcelona": 'Q1233672', // County of Barcelona (in the shelf)
+  "Biscay": 'Q3045810', // Lordship of Biscay (in the shelf)
+  "Cerdagne": 'Q652275', // County of Cerdanya (in the shelf)
+  "Cordova": 'Q1796198', // Kingdom of Córdoba (in the shelf)
+  "Duarte Pacheco": 'Q686754', // Duarte Pacheco Pereira (in the shelf)
+  "Galicia": 'Q303421', // Kingdom of Galicia (in the shelf)
+  "Jaen": 'Q1617495', // Kingdom of Jaén (in the shelf)
+  "Molina": 'Q3571951', // Royal Lordship of Molina (in the shelf)
+  "Murcia": 'Q1164500', // Kingdom of Murcia (in the shelf)
+  "Neopatras": 'Q1520008', // Duchy of Neopatria (in the shelf)
+  "Oristano": 'Q15695801', // Marquisate of Oristano (in the shelf)
+  "Roussillon": 'Q1541813', // County of Roussillon (in the shelf)
+  "Sardinia": 'Q55599391', // Kingdom of Sardinia (in the shelf)
+  "Seville": 'Q1796239', // Kingdom of Seville (in the shelf)
+  "Toledo": 'Q2301372', // Kingdom of Toledo (in the shelf)
+
+Skipped by the overrides: 14
+  "God" (6) → Q302 Jesus Christ: God, whom the treaty invokes; the lake has no entry for him, and the candidate offered (Jesus Christ) is another sense (23 December 2026)
+  "João de Sousa" (4) → Q10312538 João de Sousa: Rui de Sousa’s son, John II’s ambassador; the candidate is a prelate born 1647, and Wikidata has no item for him (23 December 2026)
+  "But" (2) → Q1122171 Brno University of Technology: a word (23 December 2026)
+  "Fernando Alvarez" (2) → Q80847 Fernando Álvarez de Toledo, 3rd Duke of Alba: the secretary (“I, FERNANDO ALVAREZ de Toledo”); no item (23 December 2026)
+  "Fernando Alvarez de Toledo" (2) → Q80847 Fernando Álvarez de Toledo, 3rd Duke of Alba: the Catholic Monarchs’ secretary, who subscribes the ratification; the candidate is the 3rd Duke of Alba, born 1507, and no item read is the secretary (23 December 2026)
+  "Juan de Sousa" (2) → Q6298468 João de Sousa, 3rd Marquis of Minas: the same man as João de Sousa; no item (23 December 2026)
+  "Corsica" (1) → Q2201132 Corsica: a title of the style; the island’s item is dated from 1970, after the bound, and the candidate is a town in South Dakota (23 December 2026)
+  "Enrique" (1) → Q294225 Enrique Granados: part of “Don Enrique Enriques”, the chief steward, for whom Wikidata has no item (23 December 2026)
+  "Father" (1) → Q23 George Washington: the Father of the invocation, not George Washington (23 December 2026)
+  "Fernando de Torres" (1) → Q138411917 Fernando de Torres: a deputy of Valladolid among the witnesses; the candidate is a Roman noble born 1521 (23 December 2026)
+  "God Almighty" (1) → Q21614721 God Almighty: the invocation (“In the name of God Almighty”), not a painting (23 December 2026)
+  "Holiness" (1) → Q1050725 Holiness movement: “his Holiness”, the Pope’s style (23 December 2026)
+  "Holy Ghost" (1) → Q687562 Holy Ghost Fathers: the Holy Ghost of the invocation, not the Holy Ghost Fathers (23 December 2026)
+  "March" (1) → Q2569076 March: the month (“on March 8, 1494”) (23 December 2026)
+
+Unresolved: 21
+  "June" (7): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c01-p01: … to this seventh day of the present month of [June], the date of this instrument, is discovered …
+  "Highnesses" (6): Wikidata has no item of that name
+        c01-p05: …Aragon, etc., it being the pleasure of their [Highnesses], they, their said representatives, acting in…
+  "Cape Verde Islands" (5): no candidate fits: Q1011 Cape Verde (first dated 1975, after 1917); Q31878253 Cape Verde Islands (undated and little known (3 sitelinks): a namesake)
+        c01-p05: …hree hundred and seventy leagues west of the [Cape Verde Islands], being calculated by degrees, or by any othe…
+  "Enrique Enriques" (4): Wikidata has no item of that name
+        c01-p01: …esaid kingdoms and lordships. Whereas by Don [Enrique Enriques], our chief steward, Don Gutierre de Cardenas…
+  "Most Serene King" (4): Wikidata has no item of that name
+        c01-p01: …nspector of weights and measures of the said [Most Serene King] our brother, and Ayres de Almada, magistrate…
+  "Estevan Vaez" (3): Wikidata has no item of that name
+        c01-p10: …d, together with the said witnesses and with [Estevan Vaez], secretary of the said King of Portugal, who…
+  "Item" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p06: [2.] [Item], the said representatives promise and affirm…
+  "Ayres de Almada" (2): Wikidata has no item of that name
+        c01-p01: …f the said Most Serene King our brother, and [Ayres de Almada], magistrate of the civil cases in his court …
+  "Likewise" (2): no candidate fits: Q104855086 Likewise (undated and little known (2 sitelinks): a namesake); Q140583179 Likewise: The High School Comic Chronicles of Ariel Schrag (undated and little known (0 sitelinks): a namesake)
+        c01-p08: … the said two hundred and fifty leagues end. [Likewise] all the islands and mainlands found and disc…
+  "Arias de Almadana" (1): Wikidata has no item of that name
+        c01-p10: …uy de Sousa, Dom João de Sousa, his son, and [Arias de Almadana], representatives and ambassadors of the said…
+  "Ayres Almada" (1): Wikidata has no item of that name
+        c01-p03: …John II. to Ruy de Sousa, João de Sousa, and [Ayres Almada] on March 8, 1494.]
+  "Cenete" (1): no candidate fits: Q3845770 Marquisate of Cenete (undated and little known (4 sitelinks): a namesake); Q134521913 Q134521913 (undated and little known (0 sitelinks): a namesake); Q134521914 Q134521914 (undated and little known (0 sitelinks): a namesake)
+        c01-p10: …uty Fernando de Gamarra, deputy of Zagra and [Cenete], contino of the house of the said king and q…
+  "Fernando de Gamarra" (1): Wikidata has no item of that name
+        c01-p10: …idents of the town of Valladolid, the deputy [Fernando de Gamarra], deputy of Zagra and Cenete, contino of the …
+  "Gociano" (1): no candidate fits: Q388954 Goceano (undated and little known (9 sitelinks): a namesake)
+        c01-p01: …gne, marquis and marchioness of Oristano and [Gociano], together with the Prince Don John, our very…
+  "Grand Canary Island" (1): Wikidata has no item of that name
+        c01-p07: …r necessary. These vessels shall meet at the [Grand Canary Island] during this time, and each one of the said p…
+  "João Suares de Sequeira" (1): Wikidata has no item of that name
+        c01-p10: …e of the said king and queen, our lords, and [João Suares de Sequeira], Ruy Leme, and Duarte Pacheco, continos of t…
+  "July" (1): no candidate fits: Q16183076 July (first dated 1980, after 1917)
+        c01-p10: …f Arévalo, on the second day of the month of [July], in the year of the nativity of our Lord Jes…
+  "Licentiate Ayres" (1): Wikidata has no item of that name
+        c01-p10: …Dom Juan de Sousa, Doctor Rodrigo Maldonado, [Licentiate Ayres]. Witnesses who were present and who saw the …
+  "Licentiate Ayres de Almada" (1): Wikidata has no item of that name
+        c01-p10: …he said Ruy de Sousa, Dom João de Sousa, and [Licentiate Ayres de Almada], ambassadors and representatives of the said…
+  "Ruy Leme" (1): no candidate fits: Q7383620 Ruy Fonseca (first dated 1973, after 1917); Q10365218 Rui Leme (first dated 1925, after 1917)
+        c01-p10: …een, our lords, and João Suares de Sequeira, [Ruy Leme], and Duarte Pacheco, continos of the house o…
+  "Thereupon" (1): no candidate fits: Q142449851 Thereupon the sequence of transformations of the gunas comes to an end, their purpose having been fulfilled (undated and little known (0 sitelinks): a namesake)
+        c01-p04: [Thereupon] it was declared by the above-mentioned repre…

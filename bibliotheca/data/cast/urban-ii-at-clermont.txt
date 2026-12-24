@@ -1,0 +1,101 @@
+The Speech of Urban II at the Council of Clermont (1095): the cast — 58 names the lake does not know, seen at least once (Wikidata: 0 requests, 537 answers from the cache)
+  resolved 29 into 26 records: 26 auto (fed to the lake), 0 review (fed once a human flips them); 19 unresolved; 10 skipped by the overrides
+  threshold 0.75; 28 overrides; era 1095–1095, names bound to 1895 (1895 for a name only a note uses)
+
+Auto: fed to the lake: 26
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.66  Q30578     person       1035–1099   Urban (10) + Pope, Pope Urban                   Urban II — 11th century pope and initiator of the Crusades
+  0.83  Q302       person       7 BC–30     Christ (6) + Saviour                            Jesus Christ — central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)
+  0.75  Q34274     work                     Gospel (5)                                      Gospel — book which describes the life and teachings of Jesus
+  0.54  Q397       null         800 BC–     Latin (2)                                       Latin — Indo-European language of the Italic branch
+  0.41  Q1631838   work                     Recueil (2)                                     Recueil des historiens des croisades
+  0.77  Q174546    person                   Anti-Christ (1)                                 Antichrist — in Christian theology, an imposter, anti-messiah, and enemy of Christ mentioned in th
+  0.78  Q804774    person       1050–1130   Baldric of Dol (1)                              Baldric of Dol — Breton bishop and writer
+  0.58  Q1440822   person       1554–1612   Bongars (1)                                     Jacques Bongars — French diplomat and writer (1554-1612)
+  0.73  Q16869     place        330–1922    Constantinople (1)                              Constantinople — capital of the Eastern Roman, Latin and Ottoman Empires, currently Istanbul, Turk
+  0.61  Q49964     null         1095–       Council of Clermont (1)                         Council of Clermont — mixed synod of ecclesiastics and laymen of the Catholic Church in 1095
+  0.30  Q840339    null                     Dives (1)                                       Rich man and Lazarus — parable of Jesus (Luke 16:19–31) about the relationship, during life and af
+  0.80  Q5630      person       1059–1127   Fulcher of Chartres (1)                         Fulcher of Chartres — French chronicler of the First Crusade
+  0.62  Q12544     polity       395–1453    Greeks (1)                                      Byzantine Empire — Roman Empire during Late Antiquity and the Middle Ages
+  0.78  Q42827     person       540–604     Gregory (1)                                     Gregory I — 6th-century Roman Pope, theologian and Church Father, Catholic and Orthodox saint, 64t
+  0.79  Q4289      person       1055–1124   Guibert of Nogent (1)                           Guibert of Nogent — Benedictine historian, theologian and author of autobiographies (c. 1055–1124)
+  0.72  Q6514      place                    Hellespont (1)                                  Dardanelles — strait in northwestern Turkey
+  0.41  Q3463426   null                     Holy Sepulchre (1)                              Holy Sepulchre — the tomb of Jesus
+  0.50  Q43974     person       778–840     Louis (1)                                       Louis the Pious — King of the Franks
+  0.63  Q4918      place                    Mediterranean (1)                               Mediterranean Sea — sea between Europe, Africa and Asia
+  0.81  Q311845    person       1050–1115   Peter the Hermit (1)                            Peter the Hermit — 11th century French Christian priest and key figure during the First Crusade
+  0.76  Q5376      person       1100–1122   Robert the Monk (1)                             Robert the Monk — chronicler of the First Crusade
+  0.59  Q75565     person       1842–1905   Röhricht (1)                                    Reinhold Röhricht — German historian (1842–1905)
+  0.55  Q924432    war                      Truce (1)                                       Peace and Truce of God — peace movement in Medieval Europe
+  0.56  Q3708094   polity       1037–1194   Turks (1)                                       Seljuk Empire — Turco-Persian Sunni Muslim empire (1037–1194)
+  0.51  Q110207    person       1777–1840   Wilken (1)                                      Friedrich Wilken — German historian, professor and librarian
+  0.79  Q311822    person       1130–1186   William of Tyre (1)                             William of Tyre — medieval prelate and chronicler, archbishop of Tyre
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 12, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Urban": 'Q30578', // Urban II (in the shelf)
+  "Pope": 'Q30578', // Urban II (in the shelf)
+  "Pope Urban": 'Q30578', // Urban II (in the shelf)
+  "Recueil": 'Q1631838', // Recueil des historiens des croisades (in the shelf)
+  "Bongars": 'Q1440822', // Jacques Bongars (in the shelf)
+  "Dives": 'Q840339', // Rich man and Lazarus (in the shelf)
+  "Greeks": 'Q12544', // Byzantine Empire (in the shelf)
+  "Louis": 'Q43974', // Louis the Pious (in the shelf)
+  "Röhricht": 'Q75565', // Reinhold Röhricht (in the shelf)
+  "Truce": 'Q924432', // Peace and Truce of God (in the shelf)
+  "Turks": 'Q3708094', // Seljuk Empire (in the shelf)
+  "Wilken": 'Q110207', // Friedrich Wilken (in the shelf)
+
+Skipped by the overrides: 10
+  "God" (30) → Q302 Jesus Christ: God, whom the speech names throughout; the lake has no entry for him, and the candidate offered (Jesus Christ) is another sense (23 December 2026)
+  "Lord" (16) → Q302 Jesus Christ: “the Lord”: God or Christ by turns; left plain (23 December 2026)
+  "Christians" (3) → Q2415 Kristiansand Municipality: the Christians of the East, a people, not Kristiansand (23 December 2026)
+  "East" (1) → Q77 Uruguay: “your brethren dwelling in the East”, a direction, not Uruguay (23 December 2026)
+  "Franks" (1) → Q167654 Frans Hals: “Oh, race of Franks”: the people Robert’s Urban addresses; no candidate is that people (Frans Hals, a family name) (23 December 2026)
+  "George" (1) → Q48438 Saint George: a word of “the Arm of St. George”, the strait Munro’s note calls the Hellespont, not the saint (23 December 2026)
+  "Kreuzzüge" (1) → Q12546 Crusades: a word of the title of Röhricht’s book, which Munro cites (23 December 2026)
+  "Persian" (1) → Q9168 Persian: “a Persian people” (Fulcher’s word for the Turks), an adjective, not the Persian language (23 December 2026)
+  "Roman" (1) → Q9592 Catholic Church: “the venerable Roman pontiff”, an adjective (23 December 2026)
+  "Ye" (1) → Q1953 Yerevan: “Ye are the salt of the earth”, a pronoun (23 December 2026)
+
+Unresolved: 19
+  "Accordingly" (2): no candidate fits: Q126120997 Accordingly (first dated 2012, after 1895)
+        c02-p04: … the blind, both shall fall into the ditch.” [Accordingly] first correct yourselves, so that without re…
+  "Arm of St" (1): Wikidata has no item of that name
+        c02-p08: …art of the Mediterranean which is called the [Arm of St]. George;[1] and occupying more and more the …
+  "Beiträge" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p02: …ced here. (For other versions, see Röhricht: [Beiträge] zur Geschichte der Kreuzzüge, II, 45.)
+  "Bongars I" (1): Wikidata has no item of that name
+        c03-p01: Recueil, III, 727 ff. [Bongars I], 31–32. Latin.
+  "Every" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p05: … mother more than me, is not worthy of me.” “[Every] one that hath forsaken houses, or brethren, …
+  "Geschichte" (1): no candidate fits: Q89782055 Geschichte der Anarchie (dated 1925, after 1895)
+        c01-p02: …r other versions, see Röhricht: Beiträge zur [Geschichte] der Kreuzzüge, II, 45.)
+  "Hence" (1): no candidate fits: Q138569371 Hence (undated and little known (0 sitelinks): a namesake); Q5713089 Henceforward... (undated and little known (1 sitelinks): a namesake); Q114403004 Hence J M Verhagen (undated and little known (0 sitelinks): a namesake)
+        c03-p05: …es scarcely food enough for its cultivators. [Hence] it is that you murder and devour one another…
+  "Keep" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p05: …gh narrow ways to confusion and destruction. [Keep] the church and those in its service entirely…
+  "Look" (1): no candidate fits: Q568899 Look (first dated 1951, after 1895)
+        c02-p05: …gs which you believe to be agreeable to Him. [Look] to it especially that the rules of the churc…
+  "Lord Himself" (1): no candidate fits: Q110634293 Himself in Anachron (dated 1993, after 1895); Q20268540 Himself (first dated 1913, after 1895)
+        c02-p11: …ny reproaches will be heaped upon you by the [Lord Himself] if you do not aid those who like yourselves …
+  "Moreover" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p10: …claim it to the absent, but Christ commands. [Moreover], the sins of those who set out thither, if t…
+  "November" (1): no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)
+        c01-p01: [November] 26, 1095.
+  "Persians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p03: … namely, that a race from the kingdom of the [Persians], an accursed race, a race utterly alienated …
+  "Redeemer" (1): no candidate fits: Q131517256 Redeemer (dated 1979, after 1895); Q7305700 Redeemer's University (first dated 2005, after 1895)
+        c03-p06: … like another paradise of delights. This the [Redeemer] of the human race has made illustrious by Hi…
+  "Scripture" (1): no candidate fits: Q2375917 Scripture (undated and little known (8 sitelinks): a namesake); Q7267844 Qingjing Jing (undated and little known (6 sitelinks): a namesake); Q139853522 Scripture of the Lotus Blossom of the Fine Dharma (undated and little known (0 sitelinks): a namesake)
+        c03-p05: …ect it to yourselves. That land which as the [Scripture] says “floweth with milk and honey,” was give…
+  "Unless the Lord God" (1): Wikidata has no item of that name
+        c03-p08: …in my name there am I in the midst of them.” [Unless the Lord God] had been present in your spirits, all of you…
+  "Where" (1): no candidate fits: Q13912 Where the Wild Things Are (dated 1963, after 1895); Q1139507 Where's Waldo? (dated 1987, after 1895); Q54942589 Where No Man Has Gone Before (dated 1972, after 1895)
+        c03-p08: …st in you what the Lord says in the Gospel, “[Where] two or three are gathered together in my nam…
+  "Wherefore" (1): no candidate fits: Q20267959 Wherefore Now Ariseth the Illusion of a Third Dimension (first dated 1931, after 1895)
+        c02-p10: [Wherefore], I pray and exhort, nay not I, but the Lord …
+  "Whoever" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p10: [Whoever], therefore, shall determine upon this holy p…

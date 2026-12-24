@@ -45,6 +45,8 @@ const NO_FRONT_PICTURE_YET = { 'in-defence-of-new-wars': PAPER_REASON, 'regimes-
   'person-sitting-in-darkness': 'Commons has no file of the article as printed in the North American Review (searched 18 December 2026); the files tied to it are drawings of the flag it proposes, made in 2024 from its words (pictures-wanted.json, refused)',
   // Step 8e, second batch (18 December 2026): Stoddard's book, whose Commons files are refused (pictures-wanted.json).
   'rising-tide-of-color': 'the Commons files tied to the book (pictures-wanted.json, refused, read 18 December 2026) are its dust jacket, whose author is uncredited and of 1920, and its own map of its racial categories, which the builder did not make its face',
+  // Step 8's ready list, batch 1 (23 December 2026): the Dawes Act, whose Commons files tied to it are refused (pictures-wanted.json).
+  'dawes-act': 'the Commons files tied to the Act (pictures-wanted.json, refused, read 23 December 2026) are its first page as engrossed, whose file page names the 49th Congress as author, and the Department of the Interior’s advertisement of 1911 offering allotted land, which names the Department: neither gives a person with a death year',
   // Step 8e (18 December 2026): Le Bon's study, whose one Commons file tied to the work is a later reprint of the French.
   'psychology-of-revolution': 'the one Commons file tied to the work (File:Le Bon - La Révolution française et La Psychologie des Révolutions.djvu, read 18 December 2026) is a later reprint by les Amis de Gustave Le Bon, of a year the file page does not give (pictures-wanted.json, refused); Commons’ category Books by Gustave Le Bon holds no other file of the work in French or English' };
 
@@ -229,7 +231,7 @@ test('every book has a front picture', () => {
     if (NO_FRONT_PICTURE_YET[b.slug]) continue;
     assert.ok(frontStill(PICS[b.slug]), `${b.slug} has a front picture`);
   }
-  assert.equal(SHELF.books.length - Object.keys(NO_FRONT_PICTURE_YET).length, 54, 'the 22 books of the first build, the six of 16 December 2026, the three of 18 December, step 8e’s three (Reed, Kipling, Belloc) and its second batch’s Grant, and step 8’s six D1 works of 20 December (Washington, Paine twice, Lincoln, Engels, Hamilton), and the second batch’s (Mackinder, Balfour, Marx, Zola, Luxemburg), and the D3 order’s eight (the Declaration of Independence, the Constitution, the Proclamation, the Anglo-Irish Treaty, the Treaty of Paris, the Declaration of Sentiments, the Treaty of Waitangi, and the Treaty of Nanking since 23 December 2026)');
+  assert.equal(SHELF.books.length - Object.keys(NO_FRONT_PICTURE_YET).length, 62, 'the 22 books of the first build, the six of 16 December 2026, the three of 18 December, step 8e’s three (Reed, Kipling, Belloc) and its second batch’s Grant, and step 8’s six D1 works of 20 December (Washington, Paine twice, Lincoln, Engels, Hamilton), and the second batch’s (Mackinder, Balfour, Marx, Zola, Luxemburg), and the D3 order’s eight (the Declaration of Independence, the Constitution, the Proclamation, the Anglo-Irish Treaty, the Treaty of Paris, the Declaration of Sentiments, the Treaty of Waitangi, and the Treaty of Nanking since 23 December 2026), and the D3 order’s third batch of 23 December (Japan’s constitution, Urban II at Clermont, Tordesillas), and step 8’s batch 1 of 23 December 2026 (Marbury v. Madison, Brown v. Board of Education, Dred Scott v. Sandford, Plessy v. Ferguson, the Homestead Act)');
 });
 
 test('a book\'s picture file is small', () => {

@@ -101,7 +101,11 @@ const ARTICLES = ['person-sitting-in-darkness', 'white-mans-burden', 'geographic
 // and Luxemburg's Junius Pamphlet; and, since the D3 order's first item (20 December 2026), the Declaration of Independence,
 // the Constitution, the Proclamation of the Irish Republic, the Anglo-Irish Treaty, the Treaty of Paris of 1783 and the
 // Declaration of Sentiments, the Treaty of Waitangi and the Treaty of Nanking.
-const ON_BOOKS = 59;
+// And, since the D3 order's third batch (step 8, 23 December 2026), the Constitution of Japan, Urban II at Clermont
+// and the Treaty of Tordesillas.
+// And, since the ready list's batch 1 (step 8, 23 December 2026), Marbury v. Madison, Brown v. Board of Education,
+// Dred Scott v. Sandford, Plessy v. Ferguson, the Homestead Act and the Dawes Act.
+const ON_BOOKS = 68;
 const shelfOfSlug = slug => (PAPERS.includes(slug) ? 'papers' : ARTICLES.includes(slug) ? 'articles' : 'books');
 test('shelf-on-every-row: every index row and book file stands on a shelf of the table, the row\'s the book\'s; all on Books today but the papers and the articles', () => {
   assert.equal(INDEX.books.length, ON_BOOKS + PAPERS.length + ARTICLES.length);
@@ -189,7 +193,11 @@ test('marks-context-same-words (c): the popover\'s lines from a made-up row, the
   assert.throws(() => marksOf({ slug: 'x', context: { kind: 'sensitive' } }), /decided/, 'the builder refuses a context record without its ledger id');
   // Step 8e, second batch (18 December 2026): the two race-theory books carry the context mark (BI-32), each with the
   // class a named source gives it; no other row carries one, and none an author's position.
-  const CONTEXTED = { 'passing-of-the-great-race': 'scientific racism', 'rising-tide-of-color': 'racialist geopolitics' };
+  // Since the ready list's batch 1 (step 8, 23 December 2026), four of its six as well (marbury-v-madison and the Homestead
+  // Act carry none), each with the class English Wikipedia's lead gives it.
+  const CONTEXTED = { 'passing-of-the-great-race': 'scientific racism', 'rising-tide-of-color': 'racialist geopolitics',
+    'brown-v-board-of-education': 'racial segregation in public schools', 'dred-scott-v-sandford': 'the denial of citizenship to Black Americans',
+    'plessy-v-ferguson': 'racial segregation', 'dawes-act': 'the allotment of Native American tribal land' };
   for (const r of INDEX.books) {
     assert.ok(!('authorPosition' in r), `${r.slug}: no author's position today`);
     if (!(r.slug in CONTEXTED)) { assert.ok(!('context' in r), `${r.slug}: no context today`); continue; }
@@ -197,7 +205,7 @@ test('marks-context-same-words (c): the popover\'s lines from a made-up row, the
     assert.equal(r.context.kind, 'sensitive'); assert.equal(r.context.decided, 'BI-32'); assert.equal(r.context.lawChecked, null);
     assert.equal(r.context.describedAs.text, CONTEXTED[r.slug], `${r.slug}: the class its source gives`);
   }
-  assert.deepEqual(INDEX.books.filter(r => 'context' in r).map(r => r.slug), Object.keys(CONTEXTED), 'the two books, and no other');
+  assert.deepEqual(INDEX.books.filter(r => 'context' in r).map(r => r.slug), Object.keys(CONTEXTED), 'the books named, and no other');
   // The books that state a position, or the reason they have none: those added since 16 December 2026.
   const stated = INDEX.books.filter(r => 'positions' in r || 'positionNone' in r).map(r => [r.slug, r.positions?.map(p => `${p.value} · ${p.by}`).join('; ') ?? r.positionNone]);
   assert.deepEqual(stated, [
@@ -208,6 +216,9 @@ test('marks-context-same-words (c): the popover\'s lines from a made-up row, the
     ['reflections-on-violence', 'applies-none'],
     ['influence-of-sea-power-upon-history', 'applies-none'],
     ['treaty-of-versailles', 'applies-none'],
+    ['constitution-of-the-empire-of-japan', 'applies-none'],
+    ['urban-ii-at-clermont', 'applies-none'],
+    ['treaty-of-tordesillas', 'applies-none'],
     ['fourteen-points-address', 'applies-none'],
     ['ten-days-that-shook-the-world', 'applies-none'],
     ['servile-state', 'applies-none'],
@@ -240,6 +251,12 @@ test('marks-context-same-words (c): the popover\'s lines from a made-up row, the
     ['treaty-of-paris-1783', 'applies-none'],
     ['declaration-of-sentiments', 'applies-none'],
     ['treaty-of-waitangi', 'applies-none'],
+    ['marbury-v-madison', 'applies-none'],
+    ['brown-v-board-of-education', 'applies-none'],
+    ['dred-scott-v-sandford', 'applies-none'],
+    ['plessy-v-ferguson', 'applies-none'],
+    ['homestead-act', 'applies-none'],
+    ['dawes-act', 'applies-none'],
     ['treaty-of-nanking', 'applies-none'],
     ['in-defence-of-new-wars', 'applies-none'],
     ['regimes-of-the-world', 'applies-none'],

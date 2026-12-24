@@ -57,6 +57,9 @@
 // The Treaty of Waitangi (the same day), its Waikato-Manukau sheet: {{strike|…}}, a chief's mark struck out of the sheet, goes as
 // the Treaty of Paris's struck words go; its page is the one image's own (wikisource.image, below).
 // The Treaty of Nanking (the same day): {{outdent|…}}, {{ditto|…}} and {{0|…}}, read where the template is.
+// The Constitution of the Empire of Japan (step 8, the D3 order's third batch, 23 December 2026), the official translation
+// printed at Yokohama in 1889: {{anchor+|target|text}}, an article's heading that is also a link's target, is its text, and
+// {{Tooltip|text|tip}}, a date of the Meiji era with the transcriber's Western date as its tip, is the text the page prints.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
 const UA = { 'User-Agent': 'PRP-Bibliotheca/1.0 (https://jdpi.pages.dev; bibliotheca/scripts/wikisource.mjs)' };
@@ -102,9 +105,10 @@ function sectionOf(text, name) {
   return text.slice(from, e < 0 ? text.length : e);
 }
 
-/** A template's text: what it shows, its size, place and case aside. */
-const LAST = new Set(['c', 'center', 'larger', 'x-larger', 'smaller', 'sc', 'sm', 'uc', 'fine block', 'smaller block', 'dent', 'hi', 'left margin', 'hanging indent', 'ditto bar', 'cursive', 'x-larger block', 'larger block', 'xx-larger', 'bl', 'sup', 'xxx-larger', 'small-caps', 'nowrap', 'left', 'largeinitial', 'inserted', 'fs85']);
-const BREAK = new Set(['nop', 'dhr', 'separator', 'rule', 'plainlist/s', 'plainlist/e', 'div col', 'div col end', 'center block/e', 'block center/s', 'block center/e', 'smaller block/s', 'smaller block/e', 'multicol', 'multicol-break', 'multicol-end', 'clear']);
+/** A template's text: what it shows, its size, place and case aside. ({{xl}}, {{smallcaps}}, {{pbr}} and {{quote/s}},
+ * {{quote/e}} since 23 December 2026, for the Supreme Court's opinions of Brown v. Board of Education.) */
+const LAST = new Set(['c', 'center', 'larger', 'x-larger', 'smaller', 'sc', 'sm', 'uc', 'fine block', 'smaller block', 'dent', 'hi', 'left margin', 'hanging indent', 'ditto bar', 'cursive', 'x-larger block', 'larger block', 'xx-larger', 'bl', 'sup', 'xxx-larger', 'small-caps', 'nowrap', 'left', 'largeinitial', 'inserted', 'fs85', 'xl', 'smallcaps']);
+const BREAK = new Set(['nop', 'pbr', 'quote/s', 'quote/e', 'dhr', 'separator', 'rule', 'plainlist/s', 'plainlist/e', 'div col', 'div col end', 'center block/e', 'block center/s', 'block center/e', 'smaller block/s', 'smaller block/e', 'multicol', 'multicol-break', 'multicol-end', 'clear']);
 const GONE = new Set(['ts', 'nopt', 'brace table parameters', 'brace2']); // the dress of a table (brace2: a brace drawn round a cell's lines)
 const HALVES = { '1/2': '½' };
 const HEAD = '\u0005', HEAD_END = '\u0006'; // round a centred block
@@ -122,6 +126,8 @@ function template(inner, { headings = null } = {}) {
   // leaves under a word above, as ditto marks would; {{0|00}} a blank of the width of its argument, the rate of the transit
   // duties that Article 10 leaves unwritten, which stays a space
   if (key === 'outdent') return args[0] ?? '';
+  if (key === 'anchor+') return args[1] ?? ''; // (the Constitution of Japan: an article's heading, its first argument the target)
+  if (key === 'tooltip') return args[0] ?? ''; // (the printed words; the tip is the transcriber's)
   if (key === 'ditto') return '';
   if (key === '0') return ' ';
   if (key === 'ls' || key === 'long s') return 's'; // the long s (ſ) of the Declaration's engrossed copy, set as the s it is (typography)
@@ -145,7 +151,8 @@ function template(inner, { headings = null } = {}) {
   if (key === 'sp') return args.join(''); // letters spaced out, and the unspaced rest (Marx's Free Trade: {{sp|Prefac|e.}})
   if (key === "'") return "'"; // an apostrophe set apart from the italics that follow it (the Junius Pamphlet: {{'}}''Die Sedanfeier …'')
   if (key === '...') return '. . .'; // the spaced ellipsis the template shows (the same, a quotation cut short)
-  if (key === 'block right' || key === 'blockquote' || key === 'center block') return `\n\n${args.filter(a => !/^\s*[a-z]+\s*=/.test(a)).join('|')}\n\n`;
+  // ({{quote|…}}, a passage the Supreme Court's opinions quote set apart: Brown v. Board of Education, 23 December 2026)
+  if (key === 'block right' || key === 'blockquote' || key === 'center block' || key === 'quote') return `\n\n${args.filter(a => !/^\s*[a-z]+\s*=/.test(a)).join('|')}\n\n`;
   throw new Error(`Wikisource: the template {{${inner.slice(0, 60)}}} is not one this reader knows`);
 }
 export function plain(wikitext, opts = {}) {
@@ -156,6 +163,9 @@ export function plain(wikitext, opts = {}) {
   // (an HTML comment, the History of Woman Suffrage's marks of where its small type opens and closes, goes: no page
   // read before 20 December 2026 has one outside the html pages, which the check below would have refused)
   wikitext = wikitext.replace(/<!--[\s\S]*?-->/g, '');
+  // (an empty <nowiki />, which only keeps the wiki from reading the line after it as markup, goes: the Treaty of
+  // Tordesillas's page 105 opens with one)
+  wikitext = wikitext.replace(/<nowiki\s*\/>/g, '');
   // (a picture with a caption, [[File:…|256px|center|caption]], goes whole: the caption is the page's description of the
   // picture, not the text; the Treaty of Nanking's Chinese signatures. A picture with a size alone keeps the old reading)
   wikitext = wikitext.replace(/\[\[(?:File|Image):[^\]|]*(?:\|[^\]|]*){2,}\]\]/g, '');

@@ -1,0 +1,46 @@
+{
+ "slug": "plessy-v-ferguson",
+ "built": "2026-12-23",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "plessy-henry-billings-brown",
+   "place": "front",
+   "file": "File:Portrait of Henry Billings Brown.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Henry_Billings_Brown.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Portrait_of_Henry_Billings_Brown.jpg/500px-Portrait_of_Henry_Billings_Brown.jpg",
+   "width": 500,
+   "height": 749,
+   "title": "Portrait of Henry Billings Brown",
+   "author": "Frances Benjamin Johnston",
+   "date": "1905",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-old",
+   "died": [
+    {
+     "name": "Frances Benjamin Johnston",
+     "year": 1952,
+     "source": "https://www.wikidata.org/wiki/Q462707"
+    }
+   ],
+   "bytes": 93476,
+   "read": "2026-12-23",
+   "alt": "Frances Benjamin Johnston’s photograph of Justice Henry Billings Brown, who wrote the opinion of the Court: an elderly man with white hair, seen half-length and turned slightly to the left, in a dark judicial robe over a white collar and dark tie, against a plain dark ground",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     50,
+     1.14
+    ],
+    "seconds": 22
+   }
+  }
+ ]
+}

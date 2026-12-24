@@ -1,0 +1,46 @@
+{
+ "slug": "homestead-act",
+ "built": "2026-12-23",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "homestead-chrisman-sisters",
+   "place": "front",
+   "file": "File:Chrisman sisters by Solomon Butcher.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chrisman_sisters_by_Solomon_Butcher.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Chrisman_sisters_by_Solomon_Butcher.jpg/500px-Chrisman_sisters_by_Solomon_Butcher.jpg",
+   "width": 500,
+   "height": 382,
+   "title": "Chrisman sisters by Solomon Butcher",
+   "author": "Solomon Butcher",
+   "date": "1887",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-old",
+   "died": [
+    {
+     "name": "Solomon Butcher",
+     "year": 1927,
+     "source": "https://www.wikidata.org/wiki/Q2299191"
+    }
+   ],
+   "bytes": 55525,
+   "read": "2026-12-23",
+   "alt": "Solomon Butcher’s photograph of 1887, the four daughters of the rancher Joseph M. Chrisman in front of their sod house: four young women in long checked and spotted dresses standing in the tall grass before the house of cut turf, a horse at either side and a straw hat in one woman’s hand",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     30,
+     55,
+     1.04
+    ],
+    "to": [
+     70,
+     55,
+     1.14
+    ],
+    "seconds": 24
+   }
+  }
+ ]
+}

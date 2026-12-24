@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T20:37:01.305Z",
+ "generated": "2026-12-24T04:11:46.449Z",
  "books": [
   {
    "slug": "the-prince",
@@ -514,6 +514,60 @@
    "paragraphs": 2385,
    "terms": 2641,
    "generated": "2026-12-18T02:54:41.741Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "constitution-of-the-empire-of-japan",
+   "title": "The Constitution of the Empire of Japan (1889)",
+   "shelf": "books",
+   "author": "The Emperor Meiji and the Empire of Japan",
+   "translator": null,
+   "year": 1889,
+   "era": [
+    1881,
+    1890
+   ],
+   "words": 3338,
+   "chapters": 10,
+   "paragraphs": 119,
+   "terms": 97,
+   "generated": "2026-12-24T04:11:04.543Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "urban-ii-at-clermont",
+   "title": "The Speech of Urban II at the Council of Clermont (1095)",
+   "shelf": "books",
+   "author": "Pope Urban II",
+   "translator": "Dana Carleton Munro",
+   "year": 1895,
+   "era": [
+    1095,
+    1095
+   ],
+   "words": 3007,
+   "chapters": 3,
+   "paragraphs": 25,
+   "terms": 56,
+   "generated": "2026-12-24T04:11:09.780Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "treaty-of-tordesillas",
+   "title": "The Treaty of Tordesillas (1494)",
+   "shelf": "books",
+   "author": "The Crowns of Castile and Aragon and the Kingdom of Portugal",
+   "translator": "Frances Gardiner Davenport",
+   "year": 1917,
+   "era": [
+    1494,
+    1494
+   ],
+   "words": 4286,
+   "chapters": 1,
+   "paragraphs": 12,
+   "terms": 183,
+   "generated": "2026-12-24T04:11:14.743Z",
    "positionNone": "applies-none"
   },
   {
@@ -1118,6 +1172,170 @@
    "paragraphs": 15,
    "terms": 30,
    "generated": "2026-12-23T20:36:48.225Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "marbury-v-madison",
+   "title": "Marbury v. Madison (1803): the Opinion of the Court",
+   "shelf": "books",
+   "author": "John Marshall",
+   "translator": null,
+   "year": 1803,
+   "era": [
+    1792,
+    1803
+   ],
+   "words": 9372,
+   "chapters": 1,
+   "paragraphs": 184,
+   "terms": 209,
+   "generated": "2026-12-24T04:11:19.558Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "brown-v-board-of-education",
+   "title": "Brown v. Board of Education of Topeka (1954): the Opinion of the Court",
+   "shelf": "books",
+   "author": "Earl Warren",
+   "translator": null,
+   "year": 1954,
+   "era": [
+    1850,
+    1954
+   ],
+   "words": 3739,
+   "chapters": 1,
+   "paragraphs": 31,
+   "terms": 114,
+   "generated": "2026-12-24T04:11:24.231Z",
+   "context": {
+    "kind": "sensitive",
+    "decided": "BI-32",
+    "lawChecked": null,
+    "describedAs": {
+     "text": "racial segregation in public schools",
+     "source": {
+      "name": "English Wikipedia, Brown v. Board of Education",
+      "url": "https://en.wikipedia.org/wiki/Brown_v._Board_of_Education",
+      "read": "2026-12-23",
+      "locator": "the lead (state laws establishing racial segregation in public schools ruled unconstitutional; revision 1392837218)"
+     }
+    }
+   },
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "dred-scott-v-sandford",
+   "title": "Dred Scott v. Sandford (1857): the Opinion of the Court and Justice Curtis’s Dissent",
+   "shelf": "books",
+   "author": "Roger B. Taney",
+   "translator": null,
+   "year": 1857,
+   "era": [
+    1705,
+    1857
+   ],
+   "words": 57748,
+   "chapters": 2,
+   "paragraphs": 486,
+   "terms": 1773,
+   "generated": "2026-12-24T04:11:29.971Z",
+   "context": {
+    "kind": "sensitive",
+    "decided": "BI-32",
+    "lawChecked": null,
+    "describedAs": {
+     "text": "the denial of citizenship to Black Americans",
+     "source": {
+      "name": "English Wikipedia, Dred Scott v. Sandford",
+      "url": "https://en.wikipedia.org/wiki/Dred_Scott_v._Sandford",
+      "read": "2026-12-23",
+      "locator": "the lead (the Constitution held not to extend citizenship to people of black African descent; denounced for its overt racism; revision 1392202947)"
+     }
+    }
+   },
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "plessy-v-ferguson",
+   "title": "Plessy v. Ferguson (1896): the Opinion of the Court and Justice Harlan’s Dissent",
+   "shelf": "books",
+   "author": "Henry Billings Brown",
+   "translator": null,
+   "year": 1896,
+   "era": [
+    1890,
+    1896
+   ],
+   "words": 9189,
+   "chapters": 2,
+   "paragraphs": 85,
+   "terms": 183,
+   "generated": "2026-12-24T04:11:35.524Z",
+   "context": {
+    "kind": "sensitive",
+    "decided": "BI-32",
+    "lawChecked": null,
+    "describedAs": {
+     "text": "racial segregation",
+     "source": {
+      "name": "English Wikipedia, Plessy v. Ferguson",
+      "url": "https://en.wikipedia.org/wiki/Plessy_v._Ferguson",
+      "read": "2026-12-23",
+      "locator": "the lead (racial segregation laws held not to violate the Constitution; revision 1391229885)"
+     }
+    }
+   },
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "homestead-act",
+   "title": "The Homestead Act (20 May 1862)",
+   "shelf": "books",
+   "author": "The Thirty-Seventh Congress of the United States",
+   "translator": null,
+   "year": 1862,
+   "era": [
+    1857,
+    1863
+   ],
+   "words": 1419,
+   "chapters": 1,
+   "paragraphs": 11,
+   "terms": 18,
+   "generated": "2026-12-24T04:11:40.314Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "dawes-act",
+   "title": "The Dawes Act (8 February 1887)",
+   "shelf": "books",
+   "author": "The Forty-Ninth Congress of the United States",
+   "translator": null,
+   "year": 1887,
+   "era": [
+    1886,
+    1887
+   ],
+   "words": 2368,
+   "chapters": 1,
+   "paragraphs": 16,
+   "terms": 79,
+   "generated": "2026-12-24T04:11:45.243Z",
+   "context": {
+    "kind": "sensitive",
+    "decided": "BI-32",
+    "lawChecked": null,
+    "describedAs": {
+     "text": "the allotment of Native American tribal land",
+     "source": {
+      "name": "English Wikipedia, Dawes Act",
+      "url": "https://en.wikipedia.org/wiki/Dawes_Act",
+      "read": "2026-12-23",
+      "locator": "the lead (tribal communal landholdings subdivided into allotments; about 100 million acres ceded between 1887 and 1934; revision 1392163023)"
+     }
+    }
+   },
    "positionNone": "applies-none"
   },
   {

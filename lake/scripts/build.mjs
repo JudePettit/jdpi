@@ -248,6 +248,9 @@ const LABEL_OVERRIDES = [
   // Not vandalised but lagging: the name War Focus shows for the battle (battlefield/focus/scripts/names-kept.mjs NAMES),
   // so the Master Index and War Focus agree (the second readers of War Focus's build, 4 December 2026).
   { q: 'Q26257653', label: 'Rif Dimashq offensive (June–October 2016)', why: 'the Rif Dimashq offensive of 2016: its English label is still "Rif Dimashq offensive (June–July 2016)", while its English Wikipedia article, its enwiki sitelink, has moved to "Rif Dimashq offensive (June–October 2016)" and the article\'s infobox at revision 1370728571 gives "21 June – 30 October 2016"; War Focus shows the battle by the article\'s name and dates (names-kept.mjs NAMES, build.mjs DATE_FIXES), which the label\'s "June–July" contradicts', read: '2026-12-04' },
+  // Read on 24 December 2026, when a builder's proof showed the "Barbary" of Gibbon renamed in two volumes: the name is
+  // the one the item had until that day's edit, which the last build had too.
+  { q: 'Q28227', label: 'Maghreb', why: 'its English label was changed from "Maghreb" to "Morocco", another entry (Q1028), on 24 December 2026 (revision 2586483985, which also set its French and Spanish labels to "le Maroc" and "morocco"), while its German and multilingual labels ("Maghreb"), its English aliases (The Maghreb, Barbary, Berbery), its English description ("part of North Africa") and its English Wikipedia article ("Maghreb") still name the region, so the "Barbary" of Gibbon would have read "Morocco"', read: '2026-12-24' },
 ];
 // VM's canon list holds three more, each with its reason there (canon.mjs CANON_LABELS: Wikidata's English label is
 // cut short or misspelt, or names another entry).

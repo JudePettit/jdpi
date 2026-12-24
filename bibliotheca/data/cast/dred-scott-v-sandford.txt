@@ -1,0 +1,310 @@
+Dred Scott v. Sandford (1857): the Opinion of the Court and Justice Curtis’s Dissent: the cast — 174 names the lake does not know, seen at least twice (Wikidata: 0 requests, 1650 answers from the cache)
+  resolved 122 into 116 records: 52 auto (fed to the lake), 64 review (fed once a human flips them); 43 unresolved; 9 skipped by the overrides
+  threshold 0.75; 36 overrides; era 1705–1857, names bound to 1857 (1857 for a name only a note uses)
+
+Auto: fed to the lake: 52
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.97  Q1581      polity       1821–       Missouri (72) + State of Missouri, Mo           Missouri — state of the United States of America
+  0.58  Q7892368   null         –1912       Circuit Court (63)                              United States circuit court — pre-1912 class of U.S. federal circuit court, that lost appellate ju
+  0.54  Q138773132 person       1803–1843   Emerson (31)                                    John Emerson — Enslaver of Dred Scott
+  0.96  Q1454      polity       1789–       North Carolina (20)                             North Carolina — state of the United States of America
+  0.53  Q48525     null         1789–       Federal Government (19)                         Federal Government of the United States — national government of the United States
+  0.99  Q1397      polity       1803–       Ohio (18)                                       Ohio — state of the United States of America
+  0.99  Q1370      polity       1788–       Virginia (17) + Va                              Virginia — state of the United States of America
+  0.89  Q1186251   place        1836–1848   Territory of Wisconsin (16)                     Wisconsin Territory — territory of the USA between 1836-1848
+  0.88  Q480993    place        1819–       Fort Snelling (14)                              Fort Snelling — historic fort in Minnesota near the confluence of the Mississippi and Minnesota Ri
+  0.92  Q1588      polity       1812–       Louisiana (13)                                  Louisiana — state of the United States of America
+  0.99  Q1391      polity       1788–       Maryland (13)                                   Maryland — state of the United States of America
+  0.84  Q480427    person       1799–1858   Dred Scott (10) + Scott                         Dred Scott — African-American plaintiff in freedom suit (c.1799–1858)
+  0.45  Q11696     null         1787–       President (9)                                   President of the United States — head of state and head of government of the United States of Amer
+  0.96  Q779       polity       1788–       Connecticut (8)                                 Connecticut — state of the United States of America
+  0.89  Q771       polity       1788–       Massachusetts (8)                               Massachusetts — state of the United States of America
+  0.55  Q27839143  person       1815–1876   Harriet (7)                                     Harriet Robinson Scott — African American abolitionist wife of Dred Scott
+  0.69  Q1497      place                    Mississippi (7)                                 Mississippi River — primary river of the largest drainage basin in the United States
+  0.93  Q1456      polity       1788–       South Carolina (7)                              South Carolina — state of the United States of America
+  0.83  Q1384      polity       1788–       New York (6)                                    New York — state of the United States of America
+  0.77  Q40949     war          1775–1783   Revolution (6)                                  American Revolutionary War — 1775–1783 war between Great Britain and the Thirteen Colonies, which 
+  0.91  Q1204      polity       1818–       State of Illinois (6)                           Illinois — state of the United States of America
+  0.84  Q2493768   polity       1820–       Supreme Court of Missouri (6)                   Supreme Court of Missouri — highest court in the U.S. state of Missouri
+  0.61  Q5036307   null                     Capron v. Van Noorden (5)                       Capron v. Van Noorden — 1804 United States Supreme Court case
+  0.76  Q858036    work         1788–       Federalist (5)                                  Federalist Papers — series of 85 essays arguing in favor of the ratification of the US Constitutio
+  0.85  Q812       polity       1845–       Florida (5)                                     Florida — state of the United States of America
+  0.47  Q1438434   place        1816–1836   Rock Island (5)                                 Fort Armstrong — fort in Illinois, United States
+  0.66  Q310829    person       1755–1835   Chief Justice Marshall (4)                      John Marshall — chief justice of the United States from 1801 to 1835, (1755-1835)
+  0.93  Q1603      polity       1792–       Kentucky (4)                                    Kentucky — state of the United States of America
+  0.66  Q12519     work         1215–       Magna Charta (4)                                Magna Carta — charter of rights agreed between King John of England and the nobility in 1215
+  0.65  Q669315    place        1787–1803   Northwestern Territory (4)                      Northwest Territory — territory of the United States between 1787 and 1803
+  0.89  Q1400      polity       1787–       Pennsylvania (4)                                Pennsylvania — state of the United States of America
+  0.43  Q6093559   person       1806–1857   Sandford (4)                                    John F.A. Sanford — American merchant, defendant in Dred Scott v. Sandford
+  0.50  Q18821792  person       1787–1864   Stephen (4)                                     Henry John Stephen — English serjeant-at-law
+  0.83  Q15        place                    Africa (3)                                      Africa — continent
+  0.89  Q759       polity       1788–       New Hampshire (3)                               New Hampshire — state of the United States of America
+  0.91  Q1408      polity       1787–       New Jersey (3)                                  New Jersey — state of the United States of America
+  0.57  Q968837    person       1798–1864   Chief Justice Gamble (2)                        Hamilton Rowan Gamble — American jurist and politician (1798–1864)
+  0.56  Q6521576   person       1781–1861   Chief Justice Shaw (2)                          Lemuel Shaw — United States jurist (1781–1861)
+  0.61  Q359470    person       1777–1864   Chief Justice Taney (2) + Chief Justice TANEY   Roger B. Taney — chief justice of the United States from 1836 to 1864 (1777–1864)
+  0.51  Q202276    person       1809–1874   Curtis (2) + CURTIS                             Benjamin Robbins Curtis — American judge (1809–1874)
+  0.43  Q11701     null         1789–       House of Representatives (2)                    United States House of Representatives — lower house of the United States Congress
+  0.42  Q6191717   person       1745–1836   Lord Stowell (2)                                William Scott, 1st Baron Stowell — British politician
+  0.58  Q730849    null                     Prigg v. Pennsylvania (2)                       Prigg v. Pennsylvania — legal case
+  0.56  Q7279471   null                     Rachel v. Walker (2)                            Rachel v. Walker — Freedom suit in Missouri Supreme Court (1836)
+  0.85  Q1166      polity       1837–       State of Michigan (2)                           Michigan — state of the United States of America
+  0.85  Q1509      polity       1796–       State of Tennessee (2)                          Tennessee — state of the United States of America
+  0.67  Q1368374   person       1779–1845   Story (2)                                       Joseph Story — American jurist (1779–1845); US Supreme Court justice from 1812 to 1845
+  0.34  Q7620906   null                     Strader et al. v. Graham (2)                    Strader v. Graham — 1851 United States Supreme Court case
+  0.86  Q1537      polity       1848–       Wisconsin (2)                                   Wisconsin — state of the United States of America
+  0.52  Q5141336   null                     Cohens v. Virginia (1)                          Cohens v. Virginia — United States Supreme Court case
+  0.30  Q6776984   null                     Martin v. Hunter (1)                            Martin v. Hunter's Lessee — United States Supreme Court case
+  0.61  Q616109    null         1848–       Treaty of Guadalupe Hidalgo (1)                 Treaty of Guadalupe Hidalgo — peace treaty that concludes Mexican-American War of 1846-1848
+
+Review: not fed until a human flips them (overrides): 64
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.62  Q17        polity       660 BC–     Stat (22)                                       Japan — island country in East Asia
+        only the start of its name matches; 660 BC–, in the era 1705–1857; 419 sitelinks; 22 mentions; next: Q99 California; held: only the start of its name matches; Q99 California is close behind
+  0.61  Q656       place        1703–       Pet (20) + Peters                               Saint Petersburg — federal city and former capital of Russia
+        only the start of its name matches; 1703–, in the era 1705–1857; 273 sitelinks; 10 mentions; next: Q5599 Peter Paul Rubens; held: only the start of its name matches; Q5599 Peter Paul Rubens is close behind; also as Peters (10)
+  0.73  Q2569076   place                    March (14)                                      March — market town and civil parish in Fenland district, Cambridgeshire, England
+        the name is its label; undated; 26 sitelinks; 14 mentions; next: Q1279 Marche; held: Q1279 Marche is close behind; a one-word name for an item known to 26 sites
+  0.62  Q1415      polity       1816–       Indian (12)                                     Indiana — state of the United States of America
+        only the start of its name matches; 1816–, in the era 1705–1857; 228 sitelinks; 12 mentions; next: Q6346 Indianapolis; held: only the start of its name matches; Q6346 Indianapolis is close behind
+  0.72  Q1798939   person       1836–1911   Legrand (12)                                    Legrand W. Perce — American politician (1836-1911)
+        the name is one word of its name; 1836–1911, in the era 1705–1857; 4 sitelinks; 12 mentions; no other candidate; held: a one-word name for an item known to 4 sites
+  0.72  Q575315    polity       1831–       Wheat (12)                                      Wheaton — city and county seat of DuPage County, Illinois, United States
+        only the start of its name matches; 1831–, in the era 1705–1857; 46 sitelinks; 12 mentions; no other candidate; held: only the start of its name matches
+  0.65  Q6373      organisation 1753–       British (7)                                     British Museum — national museum in London, United Kingdom
+        the name is one word of its name; 1753–, in the era 1705–1857; 110 sitelinks; 7 mentions; next: Q25305 British Virgin Islands; held: Q25305 British Virgin Islands is close behind
+  0.62  Q84        place        47–         August (6)                                      London — capital and largest city of England and the United Kingdom
+        only the start of its name matches; 47–, in the era 1705–1857; 357 sitelinks; 6 mentions; next: Q76351 August Grisebach; held: only the start of its name matches
+  0.66  Q2729552   place                    Capron (6)                                      Capron — human settlement in Woods County, Oklahoma, United States of America
+        the name is its label; undated; 28 sitelinks; 6 mentions; next: Q1373916 Capron; held: Q1373916 Capron is close behind; a one-word name for an item known to 28 sites
+  0.63  Q1308      place                    Com (6)                                         Como — Italian city
+        only the start of its name matches; undated; 122 sitelinks; 6 mentions; no other candidate; held: only the start of its name matches
+  0.76  Q383324    person       1835–1915   Elliot (6)                                      Daniel Giraud Elliot — American zoologist (1835–1915)
+        the name is one of its aliases; 1835–1915, in the era 1705–1857; 24 sitelinks; 6 mentions; next: Q714759 Elliott Coues; held: a one-word name for an item known to 24 sites
+  0.55  Q34640     place                    English (6)                                     English Channel — arm of the Atlantic Ocean that separates southern England from northern France
+        the name is one word of its name; undated; 130 sitelinks; 6 mentions; next: Q2017605 English; held: Q2017605 English is close behind
+  0.68  Q46420     person       1165–1240   Ib (6)                                          Ibn Arabi — Sufi scholar and Sunni philosopher (1165–1240)
+        only the start of its name matches; 1165–1240, before the era; 90 sitelinks; 6 mentions; no other candidate; held: only the start of its name matches
+  0.72  Q36        polity       1000–       Pl (6)                                          Poland — country in Central Europe
+        only the start of its name matches; 1000–, in the era 1705–1857; 391 sitelinks; 6 mentions; no other candidate; held: only the start of its name matches
+  0.74  Q507606    person       1797–1872   Smith (6)                                       Andrew Smith — Scottish surgeon, explorer, ethnologist and zoologist (1797–1872)
+        the name is one of its aliases; 1797–1872, in the era 1705–1857; 32 sitelinks; 6 mentions; next: Q966125 Charles Hamilton Smith; held: Q966125 Charles Hamilton Smith is close behind; a one-word name for an item known to 32 sites
+  0.72  Q40949     war          1775–1783   American (5) + Revolutionary                    American Revolutionary War — 1775–1783 war between Great Britain and the Thirteen Colonies, which 
+        the name is one word of its name; 1775–1783, in the era 1705–1857; 115 sitelinks; 2 mentions; no other candidate; also as Revolutionary (2)
+  0.58  Q7207      person       1533–1603   Eliza (5)                                       Elizabeth I of England — Queen of England and Ireland from 1558 to 1603 (1533–1603)
+        only the start of its name matches; 1533–1603, before the era; 194 sitelinks; 5 mentions; next: Q138311 Elizabeth; held: only the start of its name matches
+  0.70  Q739       polity       1810–       Co (4)                                          Colombia — country in South America
+        only the start of its name matches; 1810–, in the era 1705–1857; 367 sitelinks; 4 mentions; no other candidate; held: only the start of its name matches
+  0.62  Q1400      polity       1787–       Commonwealth (4)                                Pennsylvania — state of the United States of America
+        the name is one word of its name; 1787–, in the era 1705–1857; 236 sitelinks; 4 mentions; next: Q1370 Virginia; held: Q1370 Virginia is close behind
+  0.79  Q2588021   place                    Leigh (4)                                       Leigh — town in Greater Manchester, England, UK
+        the name is its label; undated; 27 sitelinks; 4 mentions; no other candidate; held: a one-word name for an item known to 27 sites
+  0.78  Q116476883 person       1787–1861   October (4)                                     October — enslaved boy on Unity Valley Pen, Jamaica, manumitted and removed to Philadelphia in 179
+        the name is its label; 1787–1861, in the era 1705–1857; 0 sitelinks; 4 mentions; no other candidate; held: a one-word name for an item known to 0 sites
+  0.59  Q2493768   polity       1820–       Supreme Court (4)                               Supreme Court of Missouri — highest court in the U.S. state of Missouri
+        the name’s words are in its name; 1820–, in the era 1705–1857; 4 sitelinks; 4 mentions; next: Q1768233 Iowa Supreme Court; held: Q1768233 Iowa Supreme Court is close behind
+  0.73  Q1768233   polity       1841–       Supreme Court of the State (4)                  Iowa Supreme Court — the highest court in the U.S. state of Iowa
+        the name’s words are in its name; 1841–, in the era 1705–1857; 3 sitelinks; 4 mentions; no other candidate
+  0.67  Q828       place                    America (3)                                     Americas — North America and South America taken together as a single continent or landmass
+        the name is one word of its name; undated; 267 sitelinks; 3 mentions; no other candidate
+  0.42  Q217178    place                    Aves (3)                                        Avesnes-sur-Helpe — commune in Nord, France
+        only the start of its name matches; undated; 59 sitelinks; 3 mentions; next: Q740041 Avessac; held: only the start of its name matches; Q740041 Avessac is close behind
+  0.46  Q29303     polity                   Canter (3)                                      Canterbury — cathedral city in Kent, England
+        only the start of its name matches; undated; 100 sitelinks; 3 mentions; next: Q657004 Canterbury Region; held: only the start of its name matches
+  0.61  Q779       polity       1788–       Con (3)                                         Connecticut — state of the United States of America
+        only the start of its name matches; 1788–, in the era 1705–1857; 225 sitelinks; 3 mentions; next: Q3834 Constance; held: only the start of its name matches
+  0.76  Q18546517  person       1751–1821   Cranch (3)                                      John Cranch — English genre painter (1751–1821)
+        the name is one of its aliases; 1751–1821, in the era 1705–1857; 2 sitelinks; 3 mentions; no other candidate; held: a one-word name for an item known to 2 sites
+  0.78  Q153183    polity                   Graham (3)                                      Graham — city in North Carolina, United States
+        the name is its label; undated; 39 sitelinks; 3 mentions; no other candidate; held: a one-word name for an item known to 39 sites
+  0.63  Q529       person       1822–1895   Louis (3)                                       Louis Pasteur — French chemist and microbiologist (1822–1895)
+        the name is one word of its name; 1822–1895, in the era 1705–1857; 216 sitelinks; 3 mentions; next: Q1588 Louisiana; held: Q1588 Louisiana is close behind
+  0.55  Q1864258   polity                   Pick (3)                                        Pickens — city in South Carolina, United States
+        only the start of its name matches; undated; 36 sitelinks; 3 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 36 sites
+  0.72  Q5589335   polity       1851–       State Government (3)                            Victoria State Government — state government of Victoria, Australia
+        the name’s words are in its name; 1851–, in the era 1705–1857; 5 sitelinks; 3 mentions; no other candidate
+  0.59  Q659803    place                    Ashton (2)                                      Ashton-under-Lyne — market town in the Metropolitan Borough of Tameside, Greater Manchester, Engla
+        the name is one word of its name; undated; 27 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 27 sites
+  0.72  Q1013089   place        1832–       Carroll (2)                                     Carroll — town in New Hampshire, United States
+        the name is its label; 1832–, in the era 1705–1857; 26 sitelinks; 2 mentions; next: Q54446 Carroll County; held: a one-word name for an item known to 26 sites
+  0.46  Q901666    place                    Cerre (2)                                       Cerre-lès-Noroy — commune in Haute-Saône, France
+        the name is one word of its name; undated; 37 sitelinks; 2 mentions; next: Q82644 Cerreto Guidi; held: Q82644 Cerreto Guidi is close behind; a one-word name for an item known to 37 sites
+  0.67  Q16197799  person       1770–       Chitty (2)                                      Chitty — English cricketer (1770-?)
+        the name is its label; 1770–1860, in the era 1705–1857; 3 sitelinks; 2 mentions; next: Q5342294 Edward Chitty; held: a one-word name for an item known to 3 sites
+  0.76  Q2782630   place                    Chouteau (2)                                    Chouteau — second-largest town in Mayes County, Oklahoma, United States
+        the name is its label; undated; 32 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 32 sites
+  0.67  Q76349     person       1776–1858   Christian (2)                                   Christian Gottfried Daniel Nees von Esenbeck — German botanist, embryologist and natural philosoph
+        the name is one word of its name; 1776–1858, in the era 1705–1857; 26 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 26 sites
+  0.59  Q204920    polity       1137–1715   Crown (2)                                       Crown of Aragon — composite monarchy which existed between 1137–1715
+        the name is one word of its name; 1137–1715, in the era 1705–1857; 67 sitelinks; 2 mentions; next: Q185086 Crown Dependencies
+  0.58  Q837       polity       1768–       Federal (2)                                     Nepal — country in South Asia
+        the name is one word of its name; 1768–, in the era 1705–1857; 325 sitelinks; 2 mentions; next: Q61 Washington, D.C.; held: Q61 Washington, D.C. is close behind
+  0.53  Q16943947  person       1847–1922   Fosset (2)                                      Benjamin Fossett Lock — English author and judge (1847–1922)
+        only the start of its name matches; 1847–1922, in the era 1705–1857; 1 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 1 sites
+  0.73  Q30971     place        1842–       French (2)                                      French Polynesia — French overseas country in the southern Pacific Ocean
+        the name is one word of its name; 1842–, in the era 1705–1857; 174 sitelinks; 2 mentions; no other candidate
+  0.54  Q269854    place                    Graves (2)                                      Graveson — commune in Bouches-du-Rhône, France
+        only the start of its name matches; undated; 44 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches
+  0.51  Q13371     organisation 1636–       Har (2)                                         Harvard University — private university in Cambridge, Massachusetts
+        only the start of its name matches; 1636–, in the era 1705–1857; 153 sitelinks; 2 mentions; next: Q25280 Harrisburg; held: only the start of its name matches; Q25280 Harrisburg is close behind
+  0.72  Q104472359 person       1324–       Isabel (2)                                      Isabel — 1325-
+        the name is its label; 1324–1414, before the era; 0 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 0 sites
+  0.68  Q44015     person       11–99       John (2)                                        John the Apostle — apostle of Jesus; son of Zebedee and Salome, brother of James; traditionally id
+        the name is one of its aliases; 11–99, before the era; 104 sitelinks; 2 mentions; next: Q328804 John the Evangelist; held: Q328804 John the Evangelist is close behind
+  0.65  Q1278282   person       1824–1906   Johnson (2)                                     Eastman Johnson — American artist (1824-1906)
+        the name is one of its aliases; 1824–1906, in the era 1705–1857; 21 sitelinks; 2 mentions; next: Q770571 Johnson City; held: Q770571 Johnson City is close behind; a one-word name for an item known to 21 sites
+  0.51  Q722732    polity       981–        Lit (2)                                         Litomyšl — town in the Czech Republic
+        only the start of its name matches; 981–, in the era 1705–1857; 50 sitelinks; 2 mentions; next: Q384403 Litoměřice; held: only the start of its name matches
+  0.62  Q848287    place                    Livingston (2)                                  Livingston — town in West Lothian, Scotland, UK
+        the name is its label; undated; 48 sitelinks; 2 mentions; next: Q79589 Livingston; held: Q79589 Livingston is close behind
+  0.80  Q380975    person       1833–1893   Manuel (2)                                      Manuel González Flores — President of Mexico (1833–1893)
+        the name is one of its aliases; 1833–1893, in the era 1705–1857; 31 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 31 sites
+  0.50  Q103599801 person       1832–       Maria Louise (2)                                Maria Louise Stelzmüller — Austrian writer
+        the name’s words are in its name; 1832–1922, in the era 1705–1857; 0 sitelinks; 2 mentions; next: Q81712717 Maria Louise Thompson; held: Q81712717 Maria Louise Thompson is close behind
+  0.62  Q3173416   person       1619–1679   Marot (2)                                       Jean Marot — French architect and engraver (1619–1679)
+        the name is one of its aliases; 1619–1679, before the era; 8 sitelinks; 2 mentions; next: Q28017173 François Marot; held: a one-word name for an item known to 8 sites
+  0.72  Q52996     polity       1841–       Marshall (2)                                    Marshall — small city and county seat of Harrison County, Texas, United States
+        the name is its label; 1841–, in the era 1705–1857; 55 sitelinks; 2 mentions; next: Q2195634 Marshall; held: Q2195634 Marshall is close behind
+  0.39  Q472370    place                    Mollan (2)                                      Mollans-sur-Ouvèze — commune in Drôme, France
+        only the start of its name matches; undated; 41 sitelinks; 2 mentions; next: Q12554314 Mollanepes; held: only the start of its name matches; Q12554314 Mollanepes is close behind
+  0.63  Q6936847   person       1854–1926   Munroe (2)                                      Munroe Smith — American legal scholar (1854–1926)
+        the name is one word of its name; 1854–1926, in the era 1705–1857; 5 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 5 sites
+  0.59  Q135732955 work         1847–       Oaks (2)                                        Oaks — painting by Arnold Böcklin
+        the name is its label; 1847, in the era; 0 sitelinks; 2 mentions; next: Q21727978 Oaks; held: Q21727978 Oaks is close behind; a one-word name for an item known to 0 sites
+  0.53  Q2789943   polity                   Owings (2)                                      Owingsville — city in Bath County, Kentucky
+        only the start of its name matches; undated; 37 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 37 sites
+  0.68  Q505118    person       1695–1771   Pitot (2)                                       Henri Pitot — French hydraulic engineer
+        the name is one word of its name; 1695–1771, in the era 1705–1857; 28 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 28 sites
+  0.53  Q592775    place                    Prigg (2)                                       Prigglitz — municipality in Neunkirchen District, Lower Austria, Austria
+        only the start of its name matches; undated; 29 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 29 sites
+  0.68  Q234385    person       1664–1750   Rachel (2)                                      Rachel Ruysch — Dutch artist (1664–1750)
+        the name is one word of its name; 1664–1750, in the era 1705–1857; 38 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 38 sites
+  0.51  Q403       polity       780–        Rep (2)                                         Serbia — country in Southeast Europe
+        only the start of its name matches; 780–, in the era 1705–1857; 351 sitelinks; 2 mentions; next: Q419 Peru; held: only the start of its name matches; Q419 Peru is close behind
+  0.71  Q202458    place        1234–       Roman (2)                                       Roman — city in Neamț County, Romania
+        the name is its label; 1234–, in the era 1705–1857; 51 sitelinks; 2 mentions; next: Q9592 Catholic Church; held: Q9592 Catholic Church is close behind
+  0.80  Q41402     person       1755–1828   Stewart (2)                                     Gilbert Stuart — American painter (1755–1828)
+        the name is one of its aliases; 1755–1828, in the era 1705–1857; 33 sitelinks; 2 mentions; next: Q17582096 Kirkcudbrightshire; held: a one-word name for an item known to 33 sites
+  0.43  Q203309    place                    Ves (2)                                         Vesoul — commune in Haute-Saône, France
+        only the start of its name matches; undated; 119 sitelinks; 2 mentions; next: Q146317 Veszprém; held: only the start of its name matches; Q146317 Veszprém is close behind
+
+Book-only names: 20, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Circuit Court": 'Q7892368', // United States circuit court (in the shelf)
+  "Emerson": 'Q138773132', // John Emerson (in the shelf)
+  "Federal Government": 'Q48525', // Federal Government of the United States (in the shelf)
+  "Scott": 'Q480427', // Dred Scott (in the shelf)
+  "Harriet": 'Q27839143', // Harriet Robinson Scott (in the shelf)
+  "Mississippi": 'Q1497', // Mississippi River (in the shelf)
+  "Rock Island": 'Q1438434', // Fort Armstrong (in the shelf)
+  "Chief Justice Marshall": 'Q310829', // John Marshall (in the shelf)
+  "Northwestern Territory": 'Q669315', // Northwest Territory (in the shelf)
+  "Sandford": 'Q6093559', // John F.A. Sanford (in the shelf)
+  "Stephen": 'Q18821792', // Henry John Stephen (in the shelf)
+  "Chief Justice Gamble": 'Q968837', // Hamilton Rowan Gamble (in the shelf)
+  "Chief Justice Shaw": 'Q6521576', // Lemuel Shaw (in the shelf)
+  "Chief Justice Taney": 'Q359470', // Roger B. Taney (in the shelf)
+  "Chief Justice TANEY": 'Q359470', // Roger B. Taney (in the shelf)
+  "Curtis": 'Q202276', // Benjamin Robbins Curtis (in the shelf)
+  "CURTIS": 'Q202276', // Benjamin Robbins Curtis (in the shelf)
+  "House of Representatives": 'Q11701', // United States House of Representatives (in the shelf)
+  "Lord Stowell": 'Q6191717', // William Scott, 1st Baron Stowell (in the shelf)
+  "Story": 'Q1368374', // Joseph Story (in the shelf)
+
+Skipped by the overrides: 9
+  "African" (39) → Q15 Africa: an adjective or a people’s name (“a negro of African descent”), left as the earlier books leave them (23 December 2026)
+  "Legislature" (11) → Q11268 United States Congress: the Legislature of a State or of a Territory, or Congress by its office (“induced the Legislature to pass the law”): no one body throughout (23 December 2026)
+  "Cr" (4) → Q800 Costa Rica: Cranch’s Reports, cited by the abbreviation (“2 Cr., 126”), not Costa Rica (23 December 2026)
+  "Martin" (3) → Q27001 Martin: Martin’s Louisiana Reports (“14 Martin’s La. R.”) and the case Martin v. Hunter: no Slovak city (23 December 2026)
+  "Wilson" (3) → Q595348 Wilson: the party of the cases Wilson v. Isabel and Wilson v. Melvin, not the city in North Carolina (23 December 2026)
+  "Bl" (2) → Q12146 Canton of Basel-Landschaft: Blackstone’s Commentaries cited by the abbreviation (“2 Bl. Com., 293”) (23 December 2026)
+  "Jackson" (2) → Q28198 Jackson: the party of the case Jackson v. Ashton, not the city in Mississippi (23 December 2026)
+  "Lydia" (2) → Q620765 Lydia: the party of the case Rankin v. Lydia, not the ancient kingdom (23 December 2026)
+  "Torrance" (2) → Q489197 Torrance: the party of the case Mollan v. Torrance, not the city in California (23 December 2026)
+
+Unresolved: 43
+  "Darnall" (21): no candidate fits: Q5224095 Darnall (undated and little known (4 sitelinks): a namesake); Q5224094 Darnall (undated and little known (1 sitelinks): a namesake); Q100857938 Darnall Jones (undated and little known (0 sitelinks): a namesake)
+        c01-p89: The case of Legrand v. [Darnall] (2 Peters, 664) has been referred to for the…
+  "Governments" (16): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p12: …proper, and neither the English nor colonial [Governments] claimed or exercised any dominion over the t…
+  "Territorial Government" (10): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p140: …tution as pointing to this Territory, with a [Territorial Government] already established in it, which had been ce…
+  "April" (7): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1857); Q2858967 April (first dated 1996, after 1857)
+        c01-p116: …held him there as a slave until the month of [April] or May, 1836. At the time last mentioned, sa…
+  "July" (6): no candidate fits: Q16183076 July (first dated 1980, after 1857)
+        c02-p123: …of said Territory, passed on the 13th day of [July], 1787; and shall be subject to all the restr…
+  "Van Noorden" (6): no candidate fits: Q133836372 van Noorden (dated 1947, after 1857)
+        c01-p07: …eady referred to, and the cases of Capron v. [Van Noorden], (in 2 Cr., 126,) and Montalet v. Murray, (4…
+  "June" (5): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c02-p49: On the 25th of [June], 1778, the Articles of Confederation being u…
+  "Circuit Courts" (4): no candidate fits: Q117799902 Circuit Courts and Criminal Procedure (Scotland) Act 1925 (undated and little known (1 sitelinks): a namesake); Q100161950 Circuit Courts (Scotland) Act 1828 (undated and little known (0 sitelinks): a namesake)
+        c02-p02: … United States, conferred by Congress on the [Circuit Courts], being limited to certain described cases an…
+  "Constitutions" (4): no candidate fits: Q3875285 Constitutions (undated and little known (4 sitelinks): a namesake); Q139703271 Constitutions in a Nonconstitutional World: Arab Basic Laws and the Prospects for Accountable Government (undated and little known (0 sitelinks): a namesake)
+        c02-p45: …ose substantial facts evinced by the written [Constitutions] of States, and by the notorious practice und…
+  "Hunter" (4): no candidate fits: Q1446181 Hunter College (first dated 1870, after 1857)
+        c02-p114: …itions. (Wilson v. Isabel, 5 Call’s R., 430; [Hunter] v. Hulcher, 1 Leigh, 172; Stewart v. Oaks, 5…
+  "Lizzie" (4): no candidate fits: Q240496 Lizzie Borden (first dated 1860, after 1857); Q254811 Lizzie Deignan (first dated 1988, after 1857); Q642952 Lizzie Brocheré (first dated 1985, after 1857)
+        c01-p118: …imed to be their master and owner. Eliza and [Lizzie], named in the third count of the plaintiff’s…
+  "September" (4): no candidate fits: Q230066 Petra Marklund (first dated 1984, after 1857); Q150812 1939 Invasion of Poland (first dated 1939, after 1857)
+        c01-p128: …pears by the resolution passed on the 6th of [September], 1780, strongly urging the States to cede th…
+  "Africans" (3): no candidate fits: Q4689923 African Studies Association (first dated 1957, after 1857)
+        c01-p11: … of those persons who are the descendants of [Africans] who were imported into this country, and sol…
+  "Creator" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p36: …reated equal; that they are endowed by their [Creator] with certain unalienable rights; that among …
+  "February" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p89: …, 1836, art. 12 Treaty of Guadalupe Hidalgo, [February] 2, 1848, art. 8.)
+  "Government of the Union" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p66: …itizens. It was practicable to confer on the [Government of the Union] this entire power. It embraced what may, wel…
+  "Indians" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p12: …knowledged to be subject to the right of the [Indians] to occupy it as long as they thought proper,…
+  "Majesty" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p31: And ‘that none of her [Majesty]’s English or Scottish subjects, nor of any o…
+  "State of the Union" (3): no candidate fits: Q139727746 State of the Union (undated and little known (0 sitelinks): a namesake); Q385014 State of the Union (dated 2005, after 1857); Q111444785 State of the Union (dated 1985, after 1857)
+        c01-p65: …, who were recognised as citizens in any one [State of the Union], the right to enter every other State whenev…
+  "Strader" (3): no candidate fits: Q78540828 Strader (undated and little known (2 sitelinks): a namesake)
+        c01-p180: …urt, upon much consideration, in the case of [Strader] et al. v. Graham, reported in 10th Howard, 8…
+  "Territorial Legislature" (3): Wikidata has no item of that name
+        c01-p150: …ng of the power of Congress to authorize the [Territorial Legislature] to establish courts there, the court say: ‘T…
+  "Attorney General" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p82: …efore the late William Wirt, when he was the [Attorney General] of the United States, in 1821, and he decide…
+  "Bac" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p08: …. The cases on this subject are collected in [Bac]. Ab., Error H. 4. And this court followed th…
+  "British Government" (2): no candidate fits: Q60347735 British government and administration : studies presented to S. B. Chrimes (undated and little known (0 sitelinks): a namesake)
+        c01-p126: …ended and preserved against the claim of the [British Government].
+  "Bruce" (2): no candidate fits: Q2680 Bruce Willis (first dated 1955, after 1857); Q1225 Bruce Springsteen (first dated 1949, after 1857); Q2926444 Bruce Maslin (first dated 1946, after 1857)
+        c02-p141: …y officer incapable of acquiring a domicil. ([Bruce] v. Bruce, 2 Bos. and Pul., 230; Munroe v. Do…
+  "Cong" (2): no candidate fits: Q881 Vietnam (first dated 1976, after 1857); Q974 Democratic Republic of the Congo (first dated 1960, after 1857); Q971 Republic of the Congo (first dated 1960, after 1857)
+        c02-p177: …iously threatened its existence. (5 Jour. of [Cong]., 208, 442.) Under the pressure of these cir…
+  "Constitution of Missouri" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p94: … admission of that State into the Union. The [Constitution of Missouri], under which that State applied for admissio…
+  "Earl of Stirling" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p26: …ts strongly tending to show that he was once [Earl of Stirling]; but as there was no positive allegation tha…
+  "English Government" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p21: …ights and liberties had been outraged by the [English Government]; and who declared their independence, and as…
+  "Federal Constitution" (2): no candidate fits: Q56025 Federal Constitutional Court (first dated 1951, after 1857)
+        c02-p180: It appears, then, that when the [Federal Constitution] was framed, and presented to the people of t…
+  "Government of the Territory" (2): Wikidata has no item of that name
+        c02-p232: …anized under the Constitution, the temporary [Government of the Territory] northwest of the river Ohio could no longer …
+  "Grace" (2): no candidate fits: Q116028977 Grace (undated and little known (0 sitelinks): a namesake); Q98960285 Grace (undated and little known (0 sitelinks): a namesake)
+        c02-p114: …id by Lord Stowell, in the case of the slave [Grace], (2 Hag. Ad. R., 94,) and by the Supreme Cou…
+  "Hence" (2): no candidate fits: Q138569371 Hence (undated and little known (0 sitelinks): a namesake); Q5713089 Henceforward... (undated and little known (1 sitelinks): a namesake); Q114403004 Hence J M Verhagen (undated and little known (0 sitelinks): a namesake)
+        c01-p05: …me within the description therein specified. [Hence], when a plaintiff sues in a court of the Uni…
+  "Jour" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p177: … time seriously threatened its existence. (5 [Jour]. of Cong., 208, 442.) Under the pressure of …
+  "Legislature of the Territory" (2): Wikidata has no item of that name
+        c01-p154: …ial Government in Florida, provided that the [Legislature of the Territory] should have legislative powers over ‘all rig…
+  "Legislatures" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p194: … parts of States, without the consent of the [Legislatures] of the States concerned, as well as of Congr…
+  "Major Taliaferro" (2): Wikidata has no item of that name
+        c01-p117: …intiff’s declaration, was the negro slave of [Major Taliaferro], who belonged to the army of the United Stat…
+  "Missouri Reports" (2): Wikidata has no item of that name
+        c02-p161: …ase by its decision in Scott v. Emerson, (15 [Missouri Reports], 576;) and that this decision is in conformi…
+  "Rankin" (2): no candidate fits: Q981541 Rankin (first dated 1911, after 1857); Q1255986 Rankin (first dated 1966, after 1857); Q7293253 Rankin (undated and little known (1 sitelinks): a namesake)
+        c02-p119: … Ib., 441; Thomas v. Genevieve, 16 Ib., 483; [Rankin] v. Lydia, 2 A. K. Marshall, 467; Davies v. T…
+  "Reports" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p47: …e same doctrine affirmed, in 1 Meigs’s Tenn. [Reports], 331.
+  "Senator" (2): no candidate fits: Q434706 Elizabeth Warren (first dated 1949, after 1857)
+        c02-p84: …not be President of the United States, nor a [Senator] till after the lapse of nine years, nor a Re…
+  "State Constitutions" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p32: …laration of Independence and established the [State Constitutions] and Governments. They show that a perpetual …
+  "Tugaloo" (2): no candidate fits: Q261091 Tugaloo (undated and little known (3 sitelinks): a namesake); Q2459279 Tugaloo River (undated and little known (5 sitelinks): a namesake); Q7851602 Tugaloo State Park (undated and little known (2 sitelinks): a namesake)
+        c02-p184: … from the head of the southern branch of the [Tugaloo] river, to the said mountains; and thence to …

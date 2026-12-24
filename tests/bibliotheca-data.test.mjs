@@ -501,10 +501,12 @@ test('shelf: a work of the United States Government has the record of its making
   assert.match(L.uk.words, /the duration of copyright is that to which the work is entitled in the country of origin/);
   for (const e of works) {
     const r = e.rights, g = r.usGovernment, at = what => `${e.slug}: ${what}`;
-    // Its text from one page of the government's own (webtext.mjs); its maker a person with a Wikidata item, or a body
-    // of the government (author.role "body": NSC-68's State–Defense Policy Review Group) with none.
-    const body = e.author?.role === 'body';
-    assert.ok(e.title && e.web?.url && /^\d{4}-\d{2}-\d{2}$/.test(e.web.read || '') && (body ? e.author.name && e.author.qid === null : /^Q\d+$/.test(e.author?.qid || ''))
+    // Its text from one page of the government's own (webtext.mjs), or typed by Wikisource from the government's own
+    // printing (Brown v. Board of Education, from the scan of the United States Reports; the Homestead and Dawes Acts, on
+    // pages of their own); its maker a person with a Wikidata item, or a body of the government (author.role "body":
+    // NSC-68's State–Defense Policy Review Group, the Congress that passed an Act) with none.
+    const body = e.author?.role === 'body', src = e.web || e.wikisource;
+    assert.ok(e.title && (e.web?.url || e.wikisource?.parts) && /^\d{4}-\d{2}-\d{2}$/.test(src?.read || '') && (body ? e.author.name && e.author.qid === null : /^Q\d+$/.test(e.author?.qid || ''))
       && e.layout?.chapter && Number.isInteger(e.work?.published) && e.era?.length === 2, at('is complete'));
     assert.deepEqual([r.us, r.uk, r.eu], ['pd', 'pd', 'pd'], at('pd in the US, the UK and the EU'));
     assert.equal(e.translator, null, at('no translator'));
@@ -673,6 +675,13 @@ const STATED = {
   // fifteen parts, its tables and lists in columns, no notes; Wilson's address of 8 January 1918, one chapter.
   'influence-of-sea-power-upon-history': { n: range(0, 14), notes: 245, verse: 1, words: [198200, 199200] },
   'treaty-of-versailles': { n: range(0, 15), notes: 0, verse: 48, words: [77700, 78300] },
+  // Step 8 (the D3 order's third batch, 23 December 2026). The Constitution of Japan: the Imperial Oath (1), the Imperial
+  // Speech (2), the preamble with its ten countersignatures as verse (3), and the seven chapters of articles (101 to 107).
+  'constitution-of-the-empire-of-japan': { n: [1, 2, 3, ...range(101, 107)], notes: 0, verse: 10, words: [3300, 3380] },
+  // The speech of Urban II at Clermont in Munro's English: Munro's introduction (1), Fulcher's version with its one note
+  // (2) and Robert the Monk's (3). The Treaty of Tordesillas in Davenport's English, without her notes: one chapter.
+  'urban-ii-at-clermont': { n: [1, 2, 3], notes: 1, verse: 0, words: [2960, 3060] },
+  'treaty-of-tordesillas': { n: [1], notes: 0, verse: 0, words: [4240, 4340] },
   'fourteen-points-address': { n: [1], notes: 0, verse: 0, words: [2450, 2550] },
   // Step 8e (18 December 2026). Reed's preface and notes and explanations (0), twelve chapters and the appendix to each
   // (101 to 112), his notes where the file sets them, the passes, signatures and tables of the appendices as verse.
@@ -741,6 +750,14 @@ const STATED = {
   'declaration-of-sentiments': { n: [1, 2], notes: 0, verse: 0, words: [1620, 1645] },
   // and its seventh: the Treaty of Waitangi's English sheet, one chapter, the chiefs' marks and the attestations in five blocks.
   'treaty-of-waitangi': { n: [1], notes: 0, verse: 5, words: [875, 895] },
+  // Step 8's ready list, batch 1 (23 December 2026): Marbury v. Madison, Brown v. Board of Education (its fourteen notes), Dred
+  // Scott and Plessy (the opinion and the dissent, two chapters), the Homestead Act and the Dawes Act, one chapter each.
+  'marbury-v-madison': { n: [1], notes: 0, verse: 0, words: [9300, 9450] },
+  'brown-v-board-of-education': { n: [1], notes: 14, verse: 0, words: [3700, 3780] },
+  'dred-scott-v-sandford': { n: [1, 2], notes: 0, verse: 0, words: [57500, 58000] },
+  'plessy-v-ferguson': { n: [1, 2], notes: 0, verse: 0, words: [9100, 9280] },
+  'homestead-act': { n: [1], notes: 0, verse: 0, words: [1400, 1440] },
+  'dawes-act': { n: [1], notes: 0, verse: 0, words: [2340, 2400] },
   // and its eighth: the Treaty of Nanking in English within the Queen's ratification, one chapter, no table.
   'treaty-of-nanking': { n: [1], notes: 0, verse: 0, words: [1725, 1750] },
   // The Papers shelf (18 December 2026): the abstract (0), the sections in order and the references last.
@@ -823,8 +840,10 @@ test('built: every book on the shelf follows the data contract, with the chapter
       else assert.match(book.edition.licence, new RegExp(`OCR checked word by word against the OCR of a second (?:copy|scan).*archive\\.org/details/${e.scan.witness}.*No transcription is used.*public domain`), at('licence'));
     } else if (e.web?.site === 'wikisource') {
       // A short work standing whole on one English Wikisource page with no scan, at one revision (webtext.mjs; step 8d,
-      // 18 December 2026: Twain's article), under the lives route: the page's text in the public domain, Wikisource credited.
-      assert.ok(!e.rights.usGovernment && !e.rights.licence, at('the lives route'));
+      // 18 December 2026: Twain's article), under the lives route: the page's text in the public domain, Wikisource credited;
+      // or an Act of Congress so typed, a work of the United States Government (step 8, 23 December 2026: the Homestead
+      // and Dawes Acts, made by the Congress as a body).
+      assert.ok(!e.rights.licence && (!e.rights.usGovernment || e.author?.role === 'body'), at('the lives route, or an Act of Congress'));
       assert.ok(e.web.title && Number.isInteger(e.web.revision), at('the page and its revision'));
       assert.deepEqual([book.edition.source, book.edition.id, book.edition.url], [e.web.source, e.web.id, e.web.url], at('edition'));
       assert.deepEqual([e.web.source, e.web.url], ['Wikisource', `https://en.wikisource.org/w/index.php?oldid=${e.web.revision}`], at('edition url'));
@@ -952,7 +971,10 @@ test('form: a book file stores each entity once and a term as its place and key;
   // and the D3 order's first item (20 December 2026): the Declaration of Independence, the Constitution with the Bill of Rights,
   // the Proclamation of the Irish Republic, the Anglo-Irish Treaty, the Treaty of Paris of 1783, the Declaration of Sentiments,
   // the Treaty of Waitangi, the Treaty of Nanking.
-  assert.equal(files.length, 73);
+  // and the D3 order's third batch (step 8, 23 December 2026): the Constitution of Japan, Urban II at Clermont, the Treaty of Tordesillas.
+  // and step 8's ready list, batch 1 (23 December 2026): Marbury v. Madison, Brown v. Board of Education, Dred Scott v.
+  // Sandford, Plessy v. Ferguson, the Homestead Act, the Dawes Act.
+  assert.equal(files.length, 82);
   for (const f of files) {
     const text = readFileSync(join(BOOKS, f), 'utf8'), raw = JSON.parse(text);
     assert.ok(isCompact(raw), `${f}: the stored form`);

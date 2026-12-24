@@ -1,0 +1,46 @@
+{
+ "slug": "urban-ii-at-clermont",
+ "built": "2026-12-23",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "clermont-fouquet",
+   "place": "front",
+   "file": "File:Saint Urbain II prêchant la croisade.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Saint_Urbain_II_pr%C3%AAchant_la_croisade.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Saint_Urbain_II_pr%C3%AAchant_la_croisade.jpg/500px-Saint_Urbain_II_pr%C3%AAchant_la_croisade.jpg",
+   "width": 500,
+   "height": 412,
+   "title": "Saint Urbain II prêchant la croisade",
+   "author": "Jean Fouquet",
+   "date": "1455",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Jean Fouquet",
+     "year": 1480,
+     "source": "https://www.wikidata.org/wiki/Q311398"
+    }
+   ],
+   "bytes": 73939,
+   "read": "2026-12-23",
+   "alt": "Pope Urban II preaching the crusade at Clermont, a miniature by Jean Fouquet in the Grandes Chroniques de France: the Pope in a high pulpit, a king in blue before him, cardinals in red and crowned lords on either side",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     55,
+     1.04
+    ],
+    "to": [
+     38,
+     25,
+     1.2
+    ],
+    "seconds": 24
+   }
+  }
+ ]
+}

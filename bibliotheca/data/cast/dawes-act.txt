@@ -1,0 +1,28 @@
+The Dawes Act (8 February 1887): the cast — 9 names the lake does not know, seen at least twice (Wikidata: 0 requests, 96 answers from the cache)
+  resolved 8 into 8 records: 5 auto (fed to the lake), 3 review (fed once a human flips them); 1 unresolved; 0 skipped by the overrides
+  threshold 0.75; 4 overrides; era 1886–1887, names bound to 1887 (1887 for a name only a note uses)
+
+Auto: fed to the lake: 5
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.73  Q49297     null                     Indians (23)                                    Indigenous peoples of the United States in North America — indigenous peoples of the United States
+  0.67  Q2287650   null         1849–       Secretary of the Interior (8)                   United States Secretary of the Interior — head of the Department of the Interior in the United Sta
+  0.43  Q11696     null         1787–       President (6)                                   President of the United States — head of state and head of government of the United States of Amer
+  0.58  Q3217020   null         1812–1946   General Land Office (2)                         General Land Office — former agency of the US Department of the Interior
+  0.84  Q868245    place        1834–1907   Indian Territory (2)                            Indian Territory — unorganized territory of the United States
+
+Review: not fed until a human flips them (overrides): 3
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.63  Q1415      polity       1816–       Indian (17)                                     Indiana — state of the United States of America
+        only the start of its name matches; 1816–, in the era 1886–1887; 228 sitelinks; 17 mentions; next: Q6346 Indianapolis; held: only the start of its name matches; Q6346 Indianapolis is close behind
+  0.61  Q43287     polity       1871–1918   Sec (10)                                        German Empire — German nation-state in Central Europe from 1871 to 1918
+        only the start of its name matches; 1871–1918, in the era 1886–1887; 129 sitelinks; 10 mentions; next: Q282028 Seč; held: only the start of its name matches; Q282028 Seč is close behind
+  0.60  Q17        polity       660 BC–     State (3)                                       Japan — island country in East Asia
+        the name is one word of its name; 660 BC–, in the era 1886–1887; 419 sitelinks; 3 mentions; next: Q99 California; held: Q99 California is close behind
+
+Book-only names: 0, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+
+Skipped by the overrides: 0
+
+Unresolved: 1
+  "Treasury" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p08: …hall be paid to them, from any moneys in the [Treasury] of the United States not otherwise appropria…

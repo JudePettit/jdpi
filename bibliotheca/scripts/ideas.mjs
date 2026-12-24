@@ -733,6 +733,7 @@ export const IDEAS = [
   } },
   { q: 'Q171899', idea: 'freedom of religion', books: {
     'communist-manifesto': { at: { 'religious liberty': 'c02-p61' } },
+    'constitution-of-the-empire-of-japan': { at: { 'freedom of religious belief': 'c102-p12' } },
     'decline-and-fall-2': { words: ['religious freedom'], at: { 'religious liberty': 'c20-p20' } },
     'decline-and-fall-4': { words: ['religious freedom'] },
     'decline-and-fall-5': { words: ['religious freedom'] },
@@ -740,6 +741,7 @@ export const IDEAS = [
     'on-liberty': { words: ['religious freedom'], at: { 'freedom of worship': 'c02-n24', 'religious liberty': 'c01-p07' } },
   } },
   { q: 'Q22692', idea: 'freedom of speech', books: {
+    'constitution-of-the-empire-of-japan': { at: { 'liberty of speech': 'c102-p13' } },
     'decline-and-fall-3': { at: { 'freedom of speech': 'c28-p75' } },
     'decline-and-fall-5': { at: { 'liberty of speech': 'c49-p102' } },
     'on-liberty': { at: { 'liberty of speaking': 'c01-p16' } },
@@ -1256,6 +1258,7 @@ export const IDEAS = [
   } },
   { q: 'Q134737', idea: 'nobility', books: {
     'communist-manifesto': { words: ['nobility'] },
+    'constitution-of-the-empire-of-japan': { words: ['nobility'] },
     'decline-and-fall-1': { words: ['nobility'], not: { nobility: 'c03-p01 c10-n04' } },
     'decline-and-fall-2': { off: ['nobility'], at: { nobility: 'c20-n116' } },
     'decline-and-fall-3': { words: ['nobility'] },
@@ -1419,6 +1422,7 @@ export const IDEAS = [
     'decline-and-fall-4': { words: ['pilgrimages', 'pilgrimage'] },
     'decline-and-fall-5': { words: ['pilgrimages', 'pilgrimage'] },
     'decline-and-fall-6': { words: ['pilgrimage'], at: { pilgrimages: 'c61-p76' } },
+    'urban-ii-at-clermont': { words: ['pilgrimage'] },
   } },
   { q: 'Q1393724', idea: 'political faction', books: {
     'peloponnesian-war': { words: ['factions', 'faction'] },
@@ -1720,6 +1724,7 @@ export const IDEAS = [
     'decline-and-fall-4': { words: ['simony'] },
     'decline-and-fall-5': { at: { simony: 'c49-p167' } },
     'decline-and-fall-6': { words: ['simony'] },
+    'urban-ii-at-clermont': { at: { 'simoniacal heresy': 'c02-p05' } },
   } },
   { q: 'Q7524588', idea: 'sinking fund', books: {
     'economic-consequences-of-the-peace': { words: ['sinking fund'] },
@@ -1875,6 +1880,7 @@ export const IDEAS = [
     'wealth-of-nations-2': { off: ['tariff'], at: { tariff: 'c402-p38 c502-p227#1 c502-p227#2' } },
   } },
   { q: 'Q8161', idea: 'tax', books: {
+    'constitution-of-the-empire-of-japan': { words: ['taxes'] },
     'economic-consequences-of-the-peace': { words: ['taxation'] },
     'natural-value': { words: ['taxation'], off: ['tax'] },
     'on-liberty': { words: ['taxation'], off: ['tax'] },
@@ -1914,6 +1920,7 @@ export const IDEAS = [
     'decline-and-fall-5': { words: ['tithes'] },
     'decline-and-fall-6': { words: ['tithes'] },
     'economic-consequences-of-the-peace': { at: { tithe: 'c04-p100' } },
+    'urban-ii-at-clermont': { at: { tithes: 'c02-p05' } },
     'wealth-of-nations-1': { words: ['tithe'], at: { tithes: 'c304-p20' } },
     'wealth-of-nations-2': { words: ['tithes', 'tithe'] },
     'what-is-property': { words: ['tithes'], at: { tithe: 'c06-p119' } },

@@ -2104,6 +2104,19 @@ test('committed lake: names held against Wikidata’s move to multilingual alias
   assert.ok(recs.get('Q7184').aliases.includes('North Atlantic Treaty Organization'));
 });
 
+// The Maghreb (Q28227): Wikidata's English label was changed to "Morocco", another entry's name, on 24 December 2026
+// (revision 2586483985). A builder's proof caught it as Gibbon's "Barbary" renamed in volumes 4 and 5 of the Decline
+// and Fall. The lake holds the name the item had until then (build.mjs LABEL_OVERRIDES), so the index and the books
+// keep it; the entry goes once Wikidata names the region rightly again.
+test('committed lake: the Maghreb keeps its name while Wikidata labels it "Morocco"', () => {
+  const src = text('lake/scripts/build.mjs');
+  assert.ok(src.includes("{ q: 'Q28227', label: 'Maghreb', why: "), 'Q28227: held in LABEL_OVERRIDES');
+  const recs = lakeRecords();
+  const maghreb = recs.get('Q28227'), morocco = recs.get('Q1028');
+  if (maghreb) assert.equal(maghreb.label, 'Maghreb');
+  if (maghreb && morocco) assert.notEqual(maghreb.label, morocco.label, 'the region and the country are two entries');
+});
+
 // Names the lake keeps where Wikidata's English label or aliases stand vandalised (build.mjs LABEL_OVERRIDES and
 // ALIAS_OVERRIDES; the second readers of the refresh mend, 3 December 2026): the full build of that day read "la
 // bombilla" for the light bulb, the town's Arabic name for the Siege of Kobanî, "oujadisme", and for the SARS outbreak

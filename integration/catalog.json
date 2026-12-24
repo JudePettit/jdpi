@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T21:19:40.796Z",
+  "generated": "2026-12-24T04:23:57.225Z",
   "name": "Vitruvian Manager data catalogue",
   "publisher": "JDP-Iq",
   "description": "Every public dataset in Vitruvian Manager (VM, by JDP-Iq), with its fields, size, licence and sources. Read-only; no keys. Files are static JSON on this site; the MCP server (/mcp) and the JSON API (/api/v1/) query them with row and size caps.",
@@ -56,7 +56,7 @@
       "sources": [
         "The outlets' own RSS feeds, or Google News restricted to the outlet's site"
       ],
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "refresh": "static",
       "page": "q/headlines.html?view=current",
       "derivedFrom": [
@@ -1002,7 +1002,7 @@
       "title": "Realtime Calendar: recent and upcoming events",
       "module": "rt",
       "submodule": "calendar",
-      "description": "The Realtime Calendar's window: political events from six months ago to eighteen months ahead (2026-06-23 to 2028-06-23 at the last build): elections, referendums, summits, new leaders, coups, ceasefires, protests, court rulings and more.",
+      "description": "The Realtime Calendar's window: political events from six months ago to eighteen months ahead (2026-06-24 to 2028-06-24 at the last build): elections, referendums, summits, new leaders, coups, ceasefires, protests, court rulings and more.",
       "url": "integration/data/upcoming-political-events.json",
       "format": "json",
       "records": "records",
@@ -2251,20 +2251,20 @@
           "description": "English Wikipedia article"
         }
       ],
-      "rows": 23989,
+      "rows": 24124,
       "licence": "Wikidata facts, labels and descriptions CC0; tags and links © JDP-Iq. (Wikipedia summaries, CC BY-SA 4.0, are only in the full entity records.)",
       "sources": [
         "Wikidata (CC0)",
         "Every Vitruvian Manager submodule that mentions the entity"
       ],
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "refresh": "monthly",
       "page": "encyclopedia/index.html",
       "derivedFrom": [
         "lake/data/index.json",
         "lake/data/e/*.json"
       ],
-      "bytes": 6922187
+      "bytes": 6960372
     },
     {
       "id": "retrospective-wars",
@@ -3661,7 +3661,7 @@
       "sources": [
         "registry.json"
       ],
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "refresh": "on change",
       "page": "index.html",
       "derivedFrom": [
@@ -3916,7 +3916,7 @@
           "description": "True when the subject has a Master Index entry today (read from the lake, not from the file)"
         }
       ],
-      "rows": 163,
+      "rows": 174,
       "licence": "Judgements, evidence sentences and wording © JDP-Iq; the Wikidata statements they cite are CC0.",
       "notes": [
         "Each judgement was made for Vitruvian Manager by an AI model (Claude), reading the evidence named beside it (the book’s own words, by chapter, or a statement on Wikidata, read on the day it was judged), and checked by Vitruvian Manager’s rules; no person checked it.",
@@ -3935,7 +3935,7 @@
         "bibliotheca/data/index.json",
         "lake/data/index.json"
       ],
-      "bytes": 210001
+      "bytes": 224105
     }
   ]
 }

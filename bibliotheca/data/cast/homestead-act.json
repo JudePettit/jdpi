@@ -1,0 +1,22 @@
+{
+ "slug": "homestead-act",
+ "title": "The Homestead Act (20 May 1862)",
+ "author": "The Thirty-Seventh Congress of the United States",
+ "year": 1862,
+ "era": [1857,1863],
+ "bound": {"text":1863,"notes":1862},
+ "generated": "2026-12-24T02:19:14.227Z",
+ "threshold": 0.75,
+ "minMentions": 2,
+ "rules": "Names the lake does not know, seen at least minMentions times (twice unless the head says otherwise), resolved against Wikidata. A record at or over the threshold is auto and fed to the lake (lake/scripts/adapters.mjs, bibliotheca); under it, review, fed only once a human flips it. Overrides, kept by every run: { \"name\": \"<as in the text>\", \"qid\": \"Q…\" } (the name means that item: auto, or the decision given with it), { \"name\", \"decision\": \"auto\" | \"review\" | \"skip\" } (skip: a false positive, never fed), { \"qid\", \"decision\": \"skip\" } (that item under any name), each with a \"note\" saying why; \"local\": true with a name keeps the name out of the lake though its entity is fed (a title, or a name other books give other men), and \"shelf\": false proposes no shelf decision for it, and \"placed\": true brings in an entity whose only name in the book is another's, at the places the shelf gives it. A record's local names (one-word given names the entity lacks on Wikidata, and the overrides' local names) are kept out of the lake; the report proposes shelf decisions that give them back to it in this book.",
+ "counts": {"names":1,"resolved":1,"entities":1,"auto":0,"review":1,"unresolved":0,"skipped":0},
+ "overrides": [
+ ],
+ "records": [
+  {"name":"SEC","aliases":[],"local":[],"qid":"Q282028","label":"Seč","type":"polity","dates":{},"description":"town in the Czech Republic","mentions":7,"first":{"ch":1,"p":"c01-p04"},"contexts":["c01-p04: [SEC]. 2. And be it further enacted, That the pers…","c01-p05: [SEC]. 3. And be it further enacted, That the regi…","c01-p06: [SEC]. 4. And be it further enacted, That no lands…"],"confidence":0.72,"decision":"review","why":"the name is its label; undated; 25 sitelinks; 7 mentions; next: Q159334 secondary school; held: a one-word name for an item known to 25 sites","lake":{"type":"topic","aliases":[],"rel":["Q213"]}}
+ ],
+ "skipped": [
+ ],
+ "unresolved": [
+ ]
+}

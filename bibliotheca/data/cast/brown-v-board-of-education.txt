@@ -1,0 +1,71 @@
+Brown v. Board of Education of Topeka (1954): the Opinion of the Court: the cast — 42 names the lake does not know, seen at least twice (Wikidata: 0 requests, 329 answers from the cache)
+  resolved 21 into 20 records: 20 auto (fed to the lake), 0 review (fed once a human flips them); 10 unresolved; 11 skipped by the overrides
+  threshold 0.75; 32 overrides; era 1850–1954, names bound to 1954 (1954 for a name only a note uses)
+
+Auto: fed to the lake: 20
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.88  Q1393      polity       1787–       Delaware (8)                                    Delaware — state of the United States of America
+  0.63  Q188116    null                     Fourteenth Amendment (8)                        Fourteenth Amendment to the United States Constitution — 1868 amendment addressing citizenship rig
+  0.66  Q49042     place                    South (7)                                       Southern United States — cultural region in the southeastern and south-central United States
+  0.93  Q1370      polity       1788–       Virginia (7) + Va                               Virginia — state of the United States of America
+  0.69  Q656660    null         1886–       Plessy v. Ferguson (6)                          Plessy v. Ferguson — 1896 U.S. Supreme Court case on racial segregation
+  0.66  Q5366200   person       1868–1941   Cubberley (4)                                   Ellwood Patterson Cubberley — American educator
+  0.87  Q1558      polity       1861–       Kansas (4)                                      Kansas — state of the United States of America
+  0.90  Q1456      polity       1788–       South Carolina (4)                              South Carolina — state of the United States of America
+  0.63  Q669219    null         1950–       Sweatt v. Painter (4)                           Sweatt v. Painter — legal case
+  0.58  Q6802113   null         1950–       McLaurin v. Oklahoma State Regents (2)          McLaurin v. Oklahoma State Regents — United States Supreme Court case
+  0.55  Q5253374   polity       1841–       Supreme Court of Delaware (2)                   Delaware Supreme Court — the highest court in the U.S. state of Delaware
+  0.61  Q8676      war          1861–1865   War (2)                                         American Civil War — 1861–1865 civil war in the United States between the North and the South over
+  0.53  Q4891168   null                     Berea College v. Kentucky (1)                   Berea College v. Kentucky — 1908 United States Supreme Court case
+  0.54  Q4939789   null         1954–       Bolling v. Sharpe (1)                           Bolling v. Sharpe — 1954 United States Supreme Court case
+  0.43  Q5194104   null                     Cumming v. County Board of Education (1)        Cumming v. Richmond County Board of Education — 1899 United States Supreme Court case
+  0.52  Q19051585  null         1927–       Gong Lum v. Rice (1)                            Gong Lum v. Rice
+  0.54  Q11242408  null         1938–       Missouri ex rel. Gaines v. Canada (1)           Missouri ex rel. Gaines v. Canada — United States Supreme Court case
+  0.31  Q7525862   null         1948–       Sipuel v. Oklahoma (1)                          Sipuel v. Board of Regents of The University of Oklahoma — 1948 United States Supreme Court case
+  0.53  Q7539010   null                     Slaughter-House Cases (1)                       Slaughter-House Cases — United States Supreme Court case
+  0.53  Q174168    null                     Strauder v. West Virginia (1)                   Strauder v. West Virginia — legal case
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 5, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Fourteenth Amendment": 'Q188116', // Fourteenth Amendment to the United States Constitution (in the shelf)
+  "South": 'Q49042', // Southern United States (in the shelf)
+  "Cubberley": 'Q5366200', // Ellwood Patterson Cubberley (in the shelf)
+  "Supreme Court of Delaware": 'Q5253374', // Delaware Supreme Court (in the shelf)
+  "War": 'Q8676', // American Civil War (in the shelf)
+
+Skipped by the overrides: 11
+  "Negroes" (7) → Q112340483 Combat de nègres pendant la nuit: the people the opinion names, no painting (23 December 2026)
+  "Ferguson" (6) → Q954855 Ferguson: the defendant of Plessy v. Ferguson, not the city in Missouri: the case is placed whole (23 December 2026)
+  "Painter" (4) → Q2073273 William Hunt Painter: the defendant of Sweatt v. Painter: the case is placed whole (23 December 2026)
+  "Const" (3) → Q779 Connecticut: “Const.”, a citation’s abbreviation of a state’s constitution (23 December 2026)
+  "American" (2) → Q8676 American Civil War: “An American Dilemma” and “American Culture”, titles of books the notes cite, no war (23 December 2026)
+  "Butts" (2) → Q488210 Butts County: a name in a note’s citation (Butts), no county in Georgia (23 December 2026)
+  "Chein" (2) → Q1349047 Chein-Dessus: an author the note cites (I. Chein), no commune in France; too little to tell which item (23 December 2026)
+  "Cremin" (2) → Q57119 Cremin: an author the note cites (Cremin), no municipality in Switzerland; left unlinked (23 December 2026)
+  "Cumming" (2) → Q1003686 Cumming: the plaintiff of Cumming v. County Board of Education, not the city in Georgia: the case is placed whole (23 December 2026)
+  "Id" (2) → Q252 Indonesia: “Id.”, a citation’s ibidem, not Indonesia (23 December 2026)
+  "Mass" (2) → Q771 Massachusetts: “59 Mass. 198”, the Massachusetts Reports in a citation (23 December 2026)
+
+Unresolved: 10
+  "District Court" (8): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-n03: …hey brought this action in the United States [District Court] for the District of Kansas to enjoin enforce…
+  "Supp" (7): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-n03: …ducational qualifications of teachers. 98 F. [Supp]. 797. The case is here on direct appeal unde…
+  "Plessy" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p04: …t equal” doctrine announced by this Court in [Plessy] v. Ferguson, 163 U.S. 537. Under that doctri…
+  "Sweatt" (4): no candidate fits: Q6923964 Mount Sweatt (undated and little known (7 sitelinks): a namesake); Q34873578 Sweatt Brook (undated and little known (1 sitelinks): a namesake)
+        c01-p11: … U.S. 337; Sipuel v. Oklahoma, 332 U.S. 631; [Sweatt] v. Painter, 339 U.S. 629; McLaurin v. Oklaho…
+  "Chancellor" (3): no candidate fits: Q102282904 Chancellor (undated and little known (0 sitelinks): a namesake)
+        c01-n03: …t. X, § 2; Del. Rev. Code § 2631 (1935). The [Chancellor] gave judgment for the plaintiffs and ordered…
+  "Amendments" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p08: …ve. The most avid proponents of the post-War [Amendments] undoubtedly intended them to remove all lega…
+  "Attorney General" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-n07: [3] 345 U.S. 972. The [Attorney General] of the United States participated both Terms…
+  "Gong Lum" (2): no candidate fits: Q390523 Gong Luming (first dated 1957, after 1954)
+        c01-p11: …County Board of Education, 175 U.S. 528, and [Gong Lum] v. Rice, 275 U.S. 78, the validity of the do…
+  "McLaurin" (2): no candidate fits: Q22480990 McLaurin Lake (undated and little known (2 sitelinks): a namesake); Q22480998 McLaurin Lake (undated and little known (2 sitelinks): a namesake); Q31718084 McLaurin Range (undated and little known (1 sitelinks): a namesake)
+        c01-p11: …2 U.S. 631; Sweatt v. Painter, 339 U.S. 629; [McLaurin] v. Oklahoma State Regents, 339 U.S. 637. In …
+  "Oklahoma State Regents" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p11: …Sweatt v. Painter, 339 U.S. 629; McLaurin v. [Oklahoma State Regents], 339 U.S. 637. In none of these cases was it…

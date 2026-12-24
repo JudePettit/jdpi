@@ -1,0 +1,46 @@
+{
+ "slug": "constitution-of-the-empire-of-japan",
+ "built": "2026-12-23",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "promulgation-chikanobu",
+   "place": "front",
+   "file": "File:Kenpohapu-chikanobu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kenpohapu-chikanobu.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Kenpohapu-chikanobu.jpg/500px-Kenpohapu-chikanobu.jpg",
+   "width": 500,
+   "height": 250,
+   "title": "Kenpohapu-chikanobu",
+   "author": "Toyohara Chikanobu",
+   "date": "1889",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Toyohara Chikanobu",
+     "year": 1912,
+     "source": "https://www.wikidata.org/wiki/Q3087294"
+    }
+   ],
+   "bytes": 78931,
+   "read": "2026-12-23",
+   "alt": "The promulgation of the Constitution at the Imperial Palace in 1889, a woodblock print by Toyohara Chikanobu: the Emperor on the dais, the officials of the court in uniform before him",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     30,
+     50,
+     1.04
+    ],
+    "to": [
+     72,
+     45,
+     1.12
+    ],
+    "seconds": 24
+   }
+  }
+ ]
+}

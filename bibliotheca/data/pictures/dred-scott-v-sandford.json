@@ -1,0 +1,46 @@
+{
+ "slug": "dred-scott-v-sandford",
+ "built": "2026-12-23",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "dred-scott-schultze",
+   "place": "front",
+   "file": "File:DredScott.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DredScott.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/DredScott.jpg/500px-DredScott.jpg",
+   "width": 500,
+   "height": 708,
+   "title": "Posthumous Portrait of Dredd Scott",
+   "author": "Louis Schultze (ca.1820, Berlin, Germany – 6 February 1901, St. Louis, Missouri), Obituary",
+   "date": "1888",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Louis Schultze",
+     "year": 1901,
+     "source": "https://www.wikidata.org/wiki/Q112180501"
+    }
+   ],
+   "bytes": 93680,
+   "read": "2026-12-23",
+   "alt": "Louis Schultze’s oil portrait of Dred Scott, dated 1888 on its file page: a man with short dark hair and a moustache, seen half-length and facing the viewer, in a dark coat, a red waistcoat, a white shirt and a patterned bow tie, against a grey and brown ground, the painter’s signature at the lower left",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     50,
+     1.14
+    ],
+    "seconds": 24
+   }
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "judged": "2026-11-22",
- "about": "Judged by an AI model (Claude) for ledger MI-14, from Wikidata statements read on the day judged and the chapters of the books on the shelf, then read again by a second AI review the same day and corrected where it found the evidence wanting; no person checked it. The rule and its wording are in bibliotheca/lib/sources.js. The links whose own day is 16, 17, 18, 19 or 20 December 2026 were judged once, in the same way, from the same kinds of evidence, and were not read again by a second review.",
+ "about": "Judged by an AI model (Claude) for ledger MI-14, from Wikidata statements read on the day judged and the chapters of the books on the shelf, then read again by a second AI review the same day and corrected where it found the evidence wanting; no person checked it. The rule and its wording are in bibliotheca/lib/sources.js. The links whose own day is 16, 17, 18, 19, 20 or 23 December 2026 were judged once, in the same way, from the same kinds of evidence, and were not read again by a second review.",
  "links": [
   {
    "work": "the-prince",
@@ -3676,6 +3676,169 @@
    "entry": false
   },
   {
+   "work": "constitution-of-the-empire-of-japan",
+   "wq": "Q122804",
+   "part": null,
+   "subject": {
+    "q": "Q188712",
+    "label": "Empire of Japan",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "The book is the State’s own fundamental law: Chapter I sets out how the Empire of Japan is reigned over and governed by the Emperor, and the chapters after it set out its subjects’ rights and duties, its Diet, its Ministers, its courts and its finance.",
+   "source": [
+    {
+     "book": "constitution-of-the-empire-of-japan",
+     "ch": 101
+    }
+   ],
+   "confidence": "high",
+   "why": "The Constitution is the Empire’s own act, which says how it is governed.",
+   "note": "The Constitution has no author: the Emperor promulgates it in his own words, and the ten Ministers who countersign it are named after the preamble.",
+   "judged": "2026-12-23",
+   "entry": true
+  },
+  {
+   "work": "constitution-of-the-empire-of-japan",
+   "wq": "Q122804",
+   "part": null,
+   "subject": {
+    "q": "Q704408",
+    "label": "Imperial Diet",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "Chapter III of the Constitution sets up the Imperial Diet, of a House of Peers and a House of Representatives, and lays down its powers and its rules.",
+   "source": [
+    {
+     "book": "constitution-of-the-empire-of-japan",
+     "ch": 103
+    }
+   ],
+   "confidence": "high",
+   "why": "The Diet’s founding articles are Chapter III of the Constitution.",
+   "note": "The Constitution has no author: the Emperor promulgates it in his own words, and the ten Ministers who countersign it are named after the preamble.",
+   "judged": "2026-12-23",
+   "entry": false
+  },
+  {
+   "work": "treaty-of-tordesillas",
+   "wq": "Q180897",
+   "part": null,
+   "subject": {
+    "q": "Q217196",
+    "label": "Crown of Castile",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "The book is the instrument by which Ferdinand and Isabella, as king and queen of Castile, ratify the treaty their representatives made with Portugal’s, setting out the treaty in full.",
+   "source": [
+    {
+     "book": "treaty-of-tordesillas",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "The treaty is an act of the Crown of Castile, one of its two parties.",
+   "note": "The treaty has no author: its makers are the Catholic Monarchs and John II of Portugal, whose representatives the instrument names; the English is Frances Gardiner Davenport’s, with the treaty proper in James Alexander Robertson’s translation.",
+   "judged": "2026-12-23",
+   "entry": true
+  },
+  {
+   "work": "treaty-of-tordesillas",
+   "wq": "Q180897",
+   "part": null,
+   "subject": {
+    "q": "Q45670",
+    "label": "Kingdom of Portugal",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "The treaty set out in the book was made by the representatives of John II, king of Portugal and of the Algarves, with those of Castile, and divides between the two crowns the lands discovered and to be discovered.",
+   "source": [
+    {
+     "book": "treaty-of-tordesillas",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "The treaty is an act of the Kingdom of Portugal, the other of its two parties.",
+   "note": "The treaty has no author: its makers are the Catholic Monarchs and John II of Portugal, whose representatives the instrument names; the English is Frances Gardiner Davenport’s, with the treaty proper in James Alexander Robertson’s translation.",
+   "judged": "2026-12-23",
+   "entry": true
+  },
+  {
+   "work": "urban-ii-at-clermont",
+   "wq": null,
+   "part": null,
+   "subject": {
+    "q": "Q49964",
+    "label": "Council of Clermont",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "PART",
+   "flags": [],
+   "evidence": "The book gives the speech Urban II made at the Council of Clermont in November 1095, in the versions of two chroniclers whom Munro’s introduction calls probably present; Wikidata dates the council to 1095, within the Pope’s life.",
+   "source": [
+    {
+     "book": "urban-ii-at-clermont",
+     "ch": 1
+    },
+    {
+     "wd": "Q30578",
+     "p": "P569"
+    },
+    {
+     "wd": "Q30578",
+     "p": "P570"
+    },
+    {
+     "wd": "Q49964",
+     "p": "P585"
+    }
+   ],
+   "dates": {
+    "born": [
+     1035,
+     "Q30578",
+     "P569"
+    ],
+    "died": [
+     1099,
+     "Q30578",
+     "P570"
+    ],
+    "start": [
+     1095,
+     "Q49964",
+     "P585"
+    ],
+    "end": [
+     1095,
+     "Q49964",
+     "P585"
+    ],
+    "written": [
+     1095,
+     "shelf"
+    ]
+   },
+   "confidence": "medium",
+   "why": "The speech is the council’s best-known act, the call to the crusade.",
+   "note": "The words are not the Pope’s own: Munro’s introduction says no one pretends to reproduce them exactly, and the book gives the versions of Fulcher of Chartres and Robert the Monk, written after the council; the confidence is medium for that reason.",
+   "judged": "2026-12-23",
+   "entry": true
+  },
+  {
    "work": "fourteen-points-address",
    "wq": "Q157648",
    "part": null,
@@ -5872,6 +6035,156 @@
    "why": "The treaty is the act by which Hong Kong Island is ceded to Britain.",
    "note": "The treaty has no single author: it is signed by the plenipotentiaries of the Queen and of the Emperor; the shelf holds its English text with the Queen’s ratification.",
    "judged": "2026-12-20",
+   "entry": true
+  },
+  {
+   "work": "marbury-v-madison",
+   "wq": "Q538242",
+   "part": null,
+   "subject": {
+    "q": "Q310829",
+    "label": "John Marshall",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "Chief Justice Marshall delivers the opinion of the Court: Marbury has a right to his commission and the laws afford him a remedy, but the Court may not issue the writ, because the Act of Congress that would give it that original jurisdiction is contrary to the Constitution, and an act repugnant to the Constitution is void.",
+   "source": [
+    {
+     "book": "marbury-v-madison",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own opinion, delivered as Chief Justice in the Court’s name.",
+   "note": "The shelf holds the opinion only, without the reporter’s statement of the case and the arguments of counsel.",
+   "judged": "2026-12-23",
+   "entry": false
+  },
+  {
+   "work": "brown-v-board-of-education",
+   "wq": "Q875738",
+   "part": null,
+   "subject": {
+    "q": "Q311197",
+    "label": "Earl Warren",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "Chief Justice Warren delivers the opinion of the Court: segregating children in the public schools solely on the basis of race deprives the children of the minority group of equal educational opportunities, separate educational facilities are inherently unequal, and the cases are restored to the docket for further argument on the relief.",
+   "source": [
+    {
+     "book": "brown-v-board-of-education",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own opinion, delivered as Chief Justice for a unanimous Court.",
+   "note": "The shelf holds the opinion with its footnotes, as Wikisource transcribes it from the United States Reports.",
+   "judged": "2026-12-23",
+   "entry": false
+  },
+  {
+   "work": "dred-scott-v-sandford",
+   "wq": "Q690462",
+   "part": null,
+   "subject": {
+    "q": "Q359470",
+    "label": "Roger B. Taney",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "Chief Justice Taney delivers the opinion of the Court: a man whose ancestors were brought to the country and sold as slaves is not a citizen within the meaning of the Constitution, so the Circuit Court had no jurisdiction, and the Act of Congress forbidding slavery north of the line it drew is not warranted by the Constitution and is void.",
+   "source": [
+    {
+     "book": "dred-scott-v-sandford",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own opinion, delivered as Chief Justice in the Court’s name.",
+   "note": "The shelf holds Taney’s opinion as chapter 1 and Justice Curtis’s dissent as chapter 2; the dissent is Curtis’s, and this link rests on chapter 1 only.",
+   "judged": "2026-12-23",
+   "entry": false
+  },
+  {
+   "work": "plessy-v-ferguson",
+   "wq": "Q656660",
+   "part": null,
+   "subject": {
+    "q": "Q1606519",
+    "label": "Henry Billings Brown",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "Justice Brown delivers the opinion of the Court: the Louisiana statute of 1890 requiring railways to provide equal but separate accommodations for the white and coloured races conflicts with neither the Thirteenth nor the Fourteenth Amendment, and the judgment below is affirmed.",
+   "source": [
+    {
+     "book": "plessy-v-ferguson",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own opinion, delivered for the Court.",
+   "note": "The shelf holds Brown’s opinion as chapter 1 and Justice Harlan’s dissent as chapter 2; the dissent is Harlan’s, and this link rests on chapter 1 only.",
+   "judged": "2026-12-23",
+   "entry": false
+  },
+  {
+   "work": "homestead-act",
+   "wq": "Q105726665",
+   "part": null,
+   "subject": {
+    "q": "Q11268",
+    "label": "United States Congress",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "The Act is enacted by the Senate and House of Representatives in Congress assembled: a head of a family, or a person of twenty-one, who is a citizen or has declared the intention to become one, may enter a quarter section or less of the unappropriated public lands, and receives the patent after five years of residence and cultivation.",
+   "source": [
+    {
+     "book": "homestead-act",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "The Act is the Congress’s own act, in its words.",
+   "note": "The Act has no single author: it is the enactment of the Thirty-Seventh Congress, as the shelf names its maker.",
+   "judged": "2026-12-23",
+   "entry": true
+  },
+  {
+   "work": "dawes-act",
+   "wq": "Q763104",
+   "part": null,
+   "subject": {
+    "q": "Q11268",
+    "label": "United States Congress",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "The Act is enacted by the Senate and House of Representatives in Congress assembled: the President may have the lands of a reservation surveyed and allotted in severalty to the Indians on it, a quarter section to each head of a family, the patents held in trust by the United States for twenty-five years, and the allottees made citizens.",
+   "source": [
+    {
+     "book": "dawes-act",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "The Act is the Congress’s own act, in its words.",
+   "note": "The Act has no single author: it is the enactment of the Forty-Ninth Congress, as the shelf names its maker.",
+   "judged": "2026-12-23",
    "entry": true
   }
  ],

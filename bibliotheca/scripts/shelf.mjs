@@ -8706,7 +8706,298 @@ export const SHELF = [
       'international law': 'Q4394526', ...untag('International Law'), Zollverein: 'Q155707',
     },
   },
+  {
+    // The constitution the Emperor Meiji granted on 11 February 1889, whole, in the official English translation printed
+    // at Yokohama that year (step 8, the D3 order's third batch, 23 December 2026): the Imperial Oath, the Imperial Speech,
+    // the preamble with its countersignatures, and the seventy-six articles in seven chapters. The laws printed after it
+    // in the same pamphlet (the Ordinance on the House of Peers, the Law of the Houses, the Law of Election and the Law of
+    // Finance) are other acts, and are left out (the builder's decision). An official act: `author` names its maker as the
+    // preamble does, with the role "parties" (the Treaty of Versailles's model), and no Wikidata person.
+    slug: 'constitution-of-the-empire-of-japan',
+    title: 'The Constitution of the Empire of Japan (1889)',
+    author: { name: 'The Emperor Meiji and the Empire of Japan', qid: null, born: null, died: null, role: 'parties' },
+    // The pamphlet calls it "[Official translation.]" and names no translator. The task's note that some sources name Itō
+    // Miyoji was searched: English Wikipedia, Itō Miyoji (read 23 December 2026), says he was a translation official
+    // specialising in English and went with Itō Hirobumi to Europe in 1882 to study constitutions, but no page read
+    // names him the maker of this translation; it is treated as the unsigned official version it is printed as. Were it
+    // his, he died on 19 February 1934 (the same page), and the term would have ended on 31 December 2004.
+    translator: null,
+    // The work: Wikidata Q122804 (English Wikipedia's Meiji Constitution names it, read 23 December 2026).
+    work: { qid: 'Q122804', written: 1889, published: 1889 },
+    // From the Imperial Rescript of the 14th year of Meiji (1881) that the preamble cites to the first Diet, which it
+    // convokes for the 23rd year of Meiji (1890), when it comes into force.
+    era: [1881, 1890],
+    wikisource: {
+      work: 'The Constitution of Japan: With the Laws Appertaining Thereto, and the Imperial Oath and Speech/Part 1',
+      index: 'The constitution of Japan - with the laws pertaining thereto, and the imperial oath and speech. Promulgated at the Imperial palace, February 11th, 1889 (IA cu31924023459880).pdf',
+      pages: '7-14',
+      read: '2026-12-23',
+      licence: 'English Wikisource, The Constitution of Japan: With the Laws Appertaining Thereto, and the Imperial Oath and Speech, typed from '
+        + 'a scan (Internet Archive cu31924023459880, Cornell University Library) of the pamphlet headed “[Official translation.]” and printed '
+        + 'and published at the “Japan Gazette” office, Yokohama, 1889, each page marked there as proofread. The text is in the public '
+        + 'domain; Wikisource and its contributors, whose own additions are under CC BY-SA 4.0, are credited for the typing. The headers, '
+        + 'page numbers and links of their pages have been removed, and the slips of the press the transcribers mark are put right as they '
+        + 'mark them. The text was read word by word against the scan’s own OCR, and where the two differed the page image was read: three '
+        + 'slips of the typing have been put right to the print.',
+    },
+    published: 1889,
+    edition: 'the official English translation, printed and published at the “Japan Gazette” office, Yokohama, 1889',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // No person's life measures the term: the translation is unsigned and official. Each rule read on the page it names.
+      official: [
+        { where: 'United Kingdom', ended: 1959, read: '2026-12-23', url: 'https://www.legislation.gov.uk/ukpga/1988/48/section/12',
+          rule: 'a work of unknown authorship made available to the public in 1889: under the Copyright, Designs and Patents Act 1988, s.12(3)(b), '
+            + 'its copyright expired at the end of the period of 70 years from the end of the calendar year in which it was first made available, '
+            + 'so at the end of 1959' },
+        { where: 'Ireland', ended: 1959, read: '2026-12-23', url: 'https://www.irishstatutebook.ie/eli/2000/act/28/section/24/enacted/en/html',
+          rule: 'an anonymous work: 70 years after it was first lawfully made available to the public (Copyright and Related Rights Act 2000, '
+            + 's.24(2)), so in 1959' },
+      ],
+      basis: 'A constitution is an official act: the Emperor granted it, and its English text is the official translation, which names no '
+        + 'translator. It was promulgated on 11 February 1889, and this translation was printed and published at Yokohama in 1889. As a work '
+        + 'of unknown authorship made available in 1889, its term in the United Kingdom ended at the end of 1959 (Copyright, Designs and '
+        + 'Patents Act 1988, s.12(3)(b)), and in Ireland 70 years after it was made available (Copyright and Related Rights Act 2000, '
+        + 's.24(2)), in 1959; were it the work of Itō Miyoji, who is named by some sources and died in 1934, the term would have ended on '
+        + '31 December 2004; and every work published before 1931 is in the public domain in the United States (17 U.S.C. § 304).',
+      checked: '2026-12-23',
+    },
+    // No position: a constitution is an act of state, not a work of argument by an author; the site's course does not name
+    // it, and no source read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // The Imperial Oath, the Imperial Speech and the preamble (headed "The Constitution of the Empire of Japan.", with the
+    // sign-manual, the date and the ten Ministers' countersignatures) are chapters 1 to 3 under their own headings; the
+    // seven chapters of articles are 101 to 107. The pamphlet's title line before the Oath is its title page's, not text.
+    layout: {
+      // "thereby to give": the print's word, which Wikisource marks {{SIC|to}} with no correction, and which the reader
+      // would drop; it is the print's, and stays. The typed text was read word by word against the scan's own OCR (Internet
+      // Archive cu31924023459880, its djvu text), and where the two differed the page image was read (23 December 2026):
+      // three slips of the typing are put right to the print, "in cases of a national emergency" (Article XXXI),
+      // "internal affairs" (Article LI, typed "infernal") and "maintainance" (Article LIX, as printed).
+      fix: [['We will thereby give greater', 'We will thereby to give greater'], ['in cases of national emergency', 'in cases of a national emergency'],
+        ['their infernal affairs', 'their internal affairs'], ['to the maintenance of public morality', 'to the maintainance of public morality']],
+      start: /^Imperial Oath at the Sanctuary/,
+      opens: /^(?:Imperial Oath at the Sanctuary|Imperial Speech on the Promulgation|The Constitution of the Empire of Japan\.$|Chapter [IVX]+\.—)/,
+      sections: [
+        { heading: /^Imperial Oath at the Sanctuary of the Imperial Palace\.$/, n: 1, title: 'Imperial Oath at the Sanctuary of the Imperial Palace' },
+        { heading: /^Imperial Speech on the Promulgation of the Constitution\.$/, n: 2, title: 'Imperial Speech on the Promulgation of the Constitution' },
+        { heading: /^The Constitution of the Empire of Japan\.$/, n: 3, title: 'The Constitution of the Empire of Japan' },
+      ],
+      chapter: { heading: /^Chapter ([IVX]+)\.—(.+?)\.?$/, title: 'line', base: 100, count: 7 },
+    },
+    // The name pass (23 December 2026, the cast's every record read): the bodies the Constitution sets up are Japan's of
+    // 1889 (the Imperial Diet and its two Houses, the Privy Council, the Board of Audit, the Army and the Navy), the bare
+    // "Constitution" is the book itself and the "Imperial House Law" the house law established with it; the ten
+    // ministers who countersign are linked by their names as printed. "The Emperor" is the office the Constitution
+    // defines, and "Meiji" the era in the dates: both are left plain (the cast's overrides say why, name by name).
+    decisions: {
+      ...untag(...LIBERTY_IDIOMS),
+      Diet: 'Q704408', Constitution: 'Q122804', 'Imperial House Law': 'Q11581033', Navy: 'Q219712', Army: 'Q276535',
+      'Imperial House': 'Q909452', 'Privy Council': 'Q702365',
+    },
+  },
 
+  {
+    // Pope Urban II's speech at the Council of Clermont (November 1095) as two chroniclers who heard it report it, in Dana
+    // C. Munro's English: the first section of his "Urban and the Crusaders" (Translations and Reprints from the Original
+    // Sources of European History, vol. I, no. 2), whole: his introduction to the speech and the versions of Fulcher of
+    // Chartres and Robert the Monk, a chapter each (step 8, the D3 order's third batch, 23 December 2026). The rest of the
+    // pamphlet (the Truce of God, the crusaders' privileges, Peter the Hermit, Fulcher's account of the start, the
+    // bibliography) is other documents, and is left out (the builder's decision). The introduction says why it gives
+    // two versions of the four: "The versions given by Fulcher of Chartres and Robert the Monk are reproduced here."
+    slug: 'urban-ii-at-clermont',
+    title: 'The Speech of Urban II at the Council of Clermont (1095)',
+    author: { name: 'Pope Urban II', qid: 'Q30578', born: 1035, died: 1099 },
+    translator: { name: 'Dana Carleton Munro', died: 1933 },
+    // The two chroniclers whose Latin the versions are: each tells the speech in his own words ("No one pretends to
+    // reproduce his exact words", Munro's introduction).
+    editors: [
+      { name: 'Fulcher of Chartres', died: 1127, role: 'chronicler: the first version of the speech, from his history of the crusade' },
+      { name: 'Robert the Monk', died: 1122, role: 'chronicler: the second version of the speech, from his history of the crusade' },
+    ],
+    // No Wikidata item for the speech was found (cast.mjs's client, searched 23 December 2026); the council is Q49964.
+    // Spoken in November 1095 (the section's heading gives 26 November); the chronicles were written after the crusade
+    // (Robert's c. 1107–1120: English Wikipedia, Historia Hierosolymitana (Robert the Monk), read 23 December 2026).
+    work: { qid: null, written: 1095, published: 1895 },
+    era: [1095, 1095],
+    scan: {
+      id: 'translationsrepr01univiala', pages: '29-35',
+      witness: 'urbanandcrusade00munrgoog', witnessFrom: 'Four contemporaries', witnessTo: 'worthy of me."',
+      furniture: [/^(?:\d+ )?TRANSLATIONS +AND +REPRINTS\.?$/i, /^SPEECH +OF +URBAN +II\.? *\d*$/i],
+      witnessDrop: [/^Digitized by/, /TRANSLATIONS AND REPRINTS/, /^SPEECH OF URBAN/],
+      licence: 'Internet Archive scan translationsrepr01univiala (University of California Libraries), Translations and Reprints from '
+        + 'the Original Sources of European History, vol. I (Philadelphia: the Department of History of the University of Pennsylvania), '
+        + 'no. 2, Urban and the Crusaders, edited by Dana Carleton Munro, pp. 2–8, its OCR checked word by word against the OCR of a '
+        + 'second copy of the same printing (archive.org/details/urbanandcrusade00munrgoog, digitized by Google). No transcription is '
+        + 'used. The words are Munro’s translation and introduction, and are in the public domain.',
+    },
+    // The series for 1894 (the list of the series printed on the Google copy's back cover, dated January 1908); the
+    // pamphlet's own citations run to 1895 (its bibliography: Archer and Kingsford, The Crusades, New York, 1895), so it was
+    // printed no earlier. The two copies scanned are printings of one setting (the same lines and pages).
+    published: 1895,
+    edition: 'Urban and the Crusaders, edited by Dana Carleton Munro, Translations and Reprints from the Original Sources of European '
+      + 'History, vol. I, no. 2 (Philadelphia: the Department of History of the University of Pennsylvania), pp. 2–8',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Pope Urban II died on 29 July 1099 (English Wikipedia, Pope Urban II; Wikidata Q30578, date of death 1099); the chroniclers '
+        + 'whose Latin the two versions translate, Fulcher of Chartres and Robert the Monk, died in the twelfth century (Wikidata Q5630, '
+        + 'date of death 1127, where English Wikipedia, Fulcher of Chartres, says “after 1128”; Wikidata Q5376, date of death 1122); the '
+        + 'translator and editor Dana Carleton Munro died on 13 January 1933 (English Wikipedia, Dana Carleton Munro; Wikidata Q5214691), '
+        + 'so the last term in Ireland and the UK (life plus 70 years: Copyright and Related Rights Act 2000, s.24; CDPA s.12) ended on '
+        + '31 December 2003; all read 23 December 2026. The pamphlet was published in Philadelphia in 1895 or soon after, and every work '
+        + 'published before 1931 is in the public domain in the United States.',
+      checked: '2026-12-23',
+    },
+    // No position: a pope's sermon calling a crusade, reported by chroniclers, is not a work placed on the line from left
+    // to right; the site's course does not name it (fe/learning, searched 23 December 2026), and no source read for this
+    // entry places it.
+    positionNone: 'applies-none',
+    // Munro's introduction, under the section's own heading with its date, is chapter 1; the two versions are chapters 2
+    // and 3, under their headings, "Version given by Fulcher of Chartres." (its number an old-style figure one, which the
+    // OCR reads "I") and "2. Version given by Robert the Monk.", each with Munro's line naming the Latin it translates.
+    // The pamphlet's next section, "II. The Truce of God.", ends the work. The scan sets the date and the two source lines
+    // centred, so the reader makes them capitals; `fix` gives them back the print's letters, each source line a paragraph
+    // of its own under its heading. The rest of `fix` is the slips the scan-text log left (scan.log: 2,214 words as both
+    // scans read them, 931 as the scan alone does, for the second copy lacks most of Robert's version), each read on the
+    // page image (pp. 2–8, Internet Archive translationsrepr01univiala, 23 December 2026): a speck after Wilken's words;
+    // the umlauts of Röhricht's title; "any one" and "rules" (p. 3); the "I" of "I most earnestly exhort", which the scan
+    // took for the mark of the page's one footnote, and that mark and note set where the print has them, after "the Arm of
+    // St. George;" (p. 4); "us." (p. 5); "arms", "you and", "mountain" and "others" (pp. 6–7).
+    layout: {
+      fix: [
+        ['NOVEMBER 26, 1095.', 'November 26, 1095.'], ['results.” ~“^j', 'results.”'],
+        ['Rohricht: Beitrage zur Geschichte der Kreuzzuge', 'Röhricht: Beiträge zur Geschichte der Kreuzzüge'],
+        ['OF CHARTRES.\nRECUEIL, III, 322 FF. BONGARS, I, 382-383. LATIN.', 'OF CHARTRES.\n\nRecueil, III, 322 ff. Bongars, I, 382-383. Latin.'],
+        ['If anyone hates', 'If any one hates'], ['that the roles of the church', 'that the rules of the church'],
+        ['[of God].[1] most earnestly', '[of God]. I most earnestly'], [' [1] The Hellespont.\n\n', ''],
+        ['St. George;* and', 'St. George;[1] and'], ['servants of the Lord.\n\nWherefore', 'servants of the Lord.\n\n [1] The Hellespont.\n\nWherefore'],
+        ['THE MONK.\nRECUEIL, III, 727 FT. BONGARS I, 31-32. LATIN.', 'THE MONK.\n\nRecueil, III, 727 ff. Bongars I, 31-32. Latin.'],
+        ['brought usi.', 'brought us.'], ['glory in aims,', 'glory in arms,'], ['move you -and incite', 'move you and incite'],
+        ['the moun-tain peaks', 'the mountain peaks'], ['fruitful above Others,', 'fruitful above others,'],
+      ],
+      start: /^I\. SPEECH OF URBAN II/,
+      end: /^II\. THE TRUCE OF GOD/,
+      notes: 'bracket',
+      opens: /^(?:I\. SPEECH OF URBAN II|[I12]\. VERSION GIVEN BY)/,
+      sections: [
+        { heading: /^I\. SPEECH OF URBAN II\. AT THE COUNCIL OF CLERMONT\.?$/, n: 1, title: 'Speech of Urban II at the Council of Clermont' },
+        { heading: /^[I1]\. VERSION GIVEN BY FULCHER OF CHARTRES\.?$/, n: 2, title: 'Version given by Fulcher of Chartres' },
+        { heading: /^2\. VERSION GIVEN BY ROBERT THE MONK\.?$/, n: 3, title: 'Version given by Robert the Monk' },
+      ],
+      chapter: { heading: /^CHAPTER ([IVX]+)\.$/, title: 'next', count: 0 },
+    },
+    // The name pass (23 December 2026, the cast's every record read; its overrides say why, name by name). The speaker is
+    // Urban II, whom the book calls "Urban", "Pope Urban" and "the Pope"; the chroniclers and historians Munro names are
+    // linked, and his two source lines' "Recueil" and "Bongars" are the Recueil des historiens des croisades and Jacques
+    // Bongars. Fulcher's "Turks, a Persian people" of 1095 are the Seljuks (the Seljuk Empire: the builder's decision), and
+    // Robert's "kingdom of the Greeks" and Fulcher's "Romania" are the Byzantine Empire (the tagger had modern Romania);
+    // Robert's Jerusalem is the city (the tagger had the crusaders' later kingdom), and "the children of Israel", the
+    // people of the Bible, are left plain (the tagger had the modern state). God and the Lord are left plain.
+    decisions: {
+      Jerusalem: 'Q1218', Romania: 'Q12544', Israel: null,
+      Urban: 'Q30578', Pope: 'Q30578', 'Pope Urban': 'Q30578', Recueil: 'Q1631838', Bongars: 'Q1440822', Dives: 'Q840339',
+      Louis: 'Q43974', Röhricht: 'Q75565', Truce: 'Q924432', Turks: 'Q3708094', Wilken: 'Q110207', Greeks: 'Q12544',
+    },
+  },
+  {
+    // The treaty Spain and Portugal concluded at Tordesillas on 7 June 1494, dividing the lands discovered and to be
+    // discovered by a line from pole to pole, in the English of Frances Gardiner Davenport's European Treaties bearing on
+    // the History of the United States and its Dependencies to 1648 (Washington: Carnegie Institution, 1917), document 9
+    // (step 8, the D3 order's third batch, 23 December 2026). Only her translation is taken: the instrument of Ferdinand
+    // and Isabella's ratification (Arévalo, 2 July 1494) with the treaty set out in it, from her heading "Translation." to
+    // the secretary's subscription. Her introduction, her bibliography, the Castilian text and her footnotes are left out
+    // (the order's wording); her bracketed line in the text saying where the full powers stand is hers and is kept, as the
+    // print sets it in the text (the builder's decision). An act of its parties: `author` names them, with the role
+    // "parties" (the Treaty of Versailles's model), and no Wikidata person.
+    slug: 'treaty-of-tordesillas',
+    title: 'The Treaty of Tordesillas (1494)',
+    author: { name: 'The Crowns of Castile and Aragon and the Kingdom of Portugal', qid: null, born: null, died: null, role: 'parties' },
+    // Her footnote at the opening of the treaty proper says that from there "as far as to 'The said Don Enrique Enriques'"
+    // the translation is taken from Blair and Robertson, The Philippine Islands, I. 122-128; that volume (Project
+    // Gutenberg #13255, read 23 December 2026) says its documents of this group other than the bulls and the Treaty of
+    // Zaragoza "are compiled, translated, and arranged by James A. Robertson". So the English is hers and his.
+    translator: { name: 'Frances Gardiner Davenport', died: 1927 },
+    editors: [{ name: 'James Alexander Robertson', died: 1939, role: 'translator of the treaty proper, which Davenport takes from Blair and Robertson’s The Philippine Islands, volume I (1903)' }],
+    // The work: Wikidata Q180897 (read through the cast's client, 23 December 2026).
+    work: { qid: 'Q180897', written: 1494, published: 1917 },
+    // From the treaty's signing (7 June 1494) to Portugal's ratification (5 September 1494), as Davenport's heading gives them.
+    era: [1494, 1494],
+    wikisource: {
+      work: 'European Treaties bearing on the History of the United States and its Dependencies to 1648/Document 09',
+      index: 'European treaties bearing on the history of the United States and its dependencies.djvu',
+      pages: '103-110',
+      read: '2026-12-23',
+      licence: 'English Wikisource, European Treaties bearing on the History of the United States and its Dependencies to 1648, document 9, '
+        + 'typed from a scan of the edition (Washington: Carnegie Institution of Washington, 1917), its pages marked there as not proofread. '
+        + 'The text is in the public domain; Wikisource and its contributors, whose own additions are under CC BY-SA 4.0, are credited for the '
+        + 'typing. The headers, page numbers and links of their pages have been removed. The text was read word by word against the OCR of '
+        + 'another copy of the edition (Internet Archive europeantreaties01daveuoft, University of Toronto), and where the two differed the '
+        + 'page image was read: the slips of the typing are put right to the print.',
+    },
+    published: 1917,
+    edition: 'Frances Gardiner Davenport (ed.), European Treaties bearing on the History of the United States and its Dependencies to 1648 '
+      + '(Washington: Carnegie Institution of Washington, 1917), document 9, the translation',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // The treaty's own words are an act of 1494; the English is the translators', whose lives measure it (checkRights).
+      official: [
+        { where: 'United Kingdom', ended: 1564, read: '2026-12-23', url: 'https://www.legislation.gov.uk/ukpga/1988/48/section/12',
+          rule: 'the treaty, an act of its parties made available in 1494, is a work of unknown authorship in the sense of the Copyright, Designs '
+            + 'and Patents Act 1988, s.12(3)(b): its copyright, had it had one, expired 70 years from the end of the calendar year in which it '
+            + 'was first made available, so at the end of 1564' },
+        { where: 'Ireland', ended: 1564, read: '2026-12-23', url: 'https://www.irishstatutebook.ie/eli/2000/act/28/section/24/enacted/en/html',
+          rule: 'an anonymous work: 70 years after it was first lawfully made available to the public (Copyright and Related Rights Act 2000, '
+            + 's.24(2)), so in 1564' },
+      ],
+      basis: 'The treaty is an act of its parties of 1494, and its own term (as a work of unknown authorship, Copyright, Designs and Patents Act '
+        + '1988, s.12(3)(b), and in Ireland the Copyright and Related Rights Act 2000, s.24(2)) ended long ago. The English is Frances Gardiner '
+        + 'Davenport’s (died 11 November 1927: English Wikipedia, Frances Gardiner Davenport; Wikidata Q5478663) and, for the treaty proper, '
+        + 'James Alexander Robertson’s (died 20 March 1939: English Wikipedia, James Alexander Robertson; Wikidata Q6128553), both read on 23 '
+        + 'December 2026: the later death is 1939, so the UK term ended on 31 December 2009. Published in 1917: every work published before '
+        + '1931 is in the public domain in the United States (17 U.S.C. § 304).',
+      checked: '2026-12-23',
+    },
+    // No position: a treaty is an act of its parties, not a work of argument by an author; the site's course does not name
+    // it, and no source read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    layout: {
+      // The typing's two slips, read on the page images (the scan's pages 103 and 104, printed pp. 93 and 94: “Doña”
+      // each time), and the two marks of Davenport's footnotes, which go with the notes (the order: her notes are left
+      // out); the text ends where her notes begin. The typing marks a word the print breaks at a line's end with a soft
+      // hyphen and a space (“con- troversy”): the word is made whole (typography), as is “Algeciras”, broken over pages
+      // 103 and 104 of the scan.
+      fix: [['Dofia', 'Doña', 2], ['[1]Thereupon', 'Thereupon'], ['they[2] will', 'they will'],
+        ['\u00ad ', '', 26], ['\u00ad', '', 1], ['Algec iras', 'Algeciras']],
+      start: /^TRANSLATION\.$/,
+      end: /^\[1\] From this, the beginning of the treaty proper/,
+      opens: /^TRANSLATION\.$/,
+      sections: [{ heading: /^TRANSLATION\.$/, n: 1, title: 'Treaty between Spain and Portugal concluded at Tordesillas, June 7, 1494' }],
+      chapter: { heading: /^CHAPTER ([IVX]+)\.$/, title: 'next', count: 0 },
+    },
+    // The name pass (23 December 2026, the cast's every record read; its overrides say why, name by name). The titles of
+    // the two styles are the kingdoms, counties and lordships they name (Leon the Kingdom of León, Granada the Kingdom of
+    // Granada of the Crown of Castile, and so on: the builder's decision, as a title names the realm, not its city); the
+    // secretary's surname, Toledo, in his subscription, is left plain. Dom John is John II of Portugal, the Prince Don
+    // John the Prince of Asturias, Dom Alfonso Afonso V, and “our most Holy Father” Alexander VI. “Lord of Guinea” is the
+    // Guinea coast of West Africa (Upper Guinea), not the modern republic the lake gives the name. Valencia and Athens,
+    // which the lake gives the modern Valencian Community and classical Athens, are left plain: the Kingdom of Valencia
+    // and the Duchy of Athens cannot be placed, since once the cast or a lake build holds them the run finds the name.
+    decisions: {
+      Leon: 'Q175276', Granada: 'Q1796202', Sicily: 'Q188586', Toledo: 'Q2301372', Galicia: 'Q303421',
+      Majorca: 'Q836676', Seville: 'Q1796239', Sardinia: 'Q55599391', Cordova: 'Q1796198', Murcia: 'Q1164500', Jaen: 'Q1617495',
+      Algarve: 'Q1796196', Algarves: 'Q1796196', Barcelona: 'Q1233672', Biscay: 'Q3045810', Molina: 'Q3571951',
+      Neopatras: 'Q1520008', Roussillon: 'Q1541813', Cerdagne: 'Q652275', Oristano: 'Q15695801',
+      Ferdinand: 'Q12860', Isabella: 'Q45859', 'Doña Isabella': 'Q45859', John: 'Q217637', 'John II': 'Q217637',
+      'Prince Don John': 'Q381871', 'Prince Don Juan': 'Q381871', Alfonso: 'Q299119', 'Holy Father': 'Q108316',
+      'Doctor Rodrigo Maldonado': 'Q6110739', 'Duarte Pacheco': 'Q686754', Berenguel: 'Q820659', Arévalo: 'Q24009275',
+      Zagra: 'Q24011291', Arctic: 'Q934', Antarctic: 'Q933', 'Holy Gospels': 'Q34274',
+      // names the lake gives another sense: Guinea is the style's (placed in the cast), Valencia and Athens are left plain
+      ...at('Valencia', null, 'c01-p01'), ...at('Athens', null, 'c01-p01'), 'Canary Islands': 'Q23988230',
+      ...at('Guinea', 'Q301843', 'c01-p01', 'c01-p02', 'c01-p10'), ...at('Toledo', null, 'c01-p10', 'c01-p12'),
+      // the deputy of Valladolid among the witnesses, not the Kingdom of León his surname names
+      'Pedro de Leon': null,
+    },
+  },
   {
     // President Wilson's address to Congress on the terms of peace, whole: the Fourteen Points are its middle part.
     slug: 'fourteen-points-address',
@@ -9580,6 +9871,9 @@ export const SHELF = [
       Germany: 'Q7318', Japan: 'Q188712', 'Yalta agreement': 'Q161227',
       // The idea, by the words the message uses for the system: "totalitarian regimes".
       'totalitarian regimes': 'Q128135',
+      // Great Britain is the United Kingdom of 1947, given back on 24 December 2026: the Supreme Court's opinions of step 8
+      // name the Kingdom of Great Britain (1707–1800), which would otherwise outweigh it here.
+      'Great Britain': 'Q145',
     },
   },
   {
@@ -11565,6 +11859,544 @@ export const SHELF = [
     },
   },
   {
+    // Marbury v. Madison, 5 U.S. (1 Cranch) 137, decided 24 February 1803 (the case page's caption: "decided = February 24,
+    // 1803"): Chief Justice John Marshall's opinion of the Court, whole, as English Wikisource types it on its own page with no
+    // scan (Marbury v. Madison/Opinion of the Court; its header: "contributor = John Marshall (1755-1835)"). Decision: the
+    // opinion alone. The case page's syllabus and statement of the case are the reporter William Cranch's and are left out:
+    // the work is the Court's opinion. The page sets the printed volume's page numbers in the text ('''[p154]''' to
+    // '''[p180]'''); they are removed (web.marks), as a printing's page numbers are.
+    // Decision: the lives route, not the federal one. Wikisource's case page carries {{PD-USGov}}, but a Wikisource page
+    // with no scan is read on the lives route here (webtext.mjs, Twain's article), and Marshall died in 1835.
+    slug: 'marbury-v-madison',
+    title: 'Marbury v. Madison (1803): the Opinion of the Court',
+    author: { name: 'John Marshall', qid: 'Q310829', born: 1755, died: 1835 },
+    translator: null,
+    // The work: Wikidata Q538242, Marbury v. Madison ("1803 landmark U.S. Supreme Court case"), read through the cast's
+    // client, 23 December 2026. Decided and reported in 1803 (5 U.S. 137 (1803)).
+    work: { qid: 'Q538242', written: 1803, published: 1803 },
+    // The years it speaks of in its own words: from the act of 1792 ("in 1792, an act passed, directing the secretary at
+    // war") to the day of the opinion.
+    era: [1792, 1803],
+    web: {
+      site: 'wikisource', title: 'Marbury v. Madison/Opinion of the Court', revision: 16524219,
+      url: 'https://en.wikisource.org/w/index.php?oldid=16524219', read: '2026-12-23',
+      marks: /'''\[p\d+\]'''/,
+      source: 'Wikisource', id: 'Marbury v. Madison/Opinion of the Court',
+      licence: 'English Wikisource, Marbury v. Madison/Opinion of the Court (revision 16524219), a text with no scan that gives the '
+        + 'pages of United States Reports, volume 5 (1 Cranch), 137, where the opinion is printed. The opinion is in the public domain; '
+        + 'Wikisource and its contributors, whose own additions are under CC BY-SA 4.0, are credited for the typing. The page’s header, '
+        + 'its case template and the printed volume’s page numbers have been removed.',
+    },
+    published: 1803,
+    edition: 'United States Reports, volume 5 (1 Cranch), 137 (1803): the opinion of the Court, as typed by English Wikisource, five slips put back to the printed words',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'John Marshall died on 6 July 1835 (Wikisource, Author:John Marshall (1755-1835), revision 15246151, gives 1755–1835; '
+        + 'Wikidata Q310829, date of death, through the cast’s client; both read 23 December 2026), so the term in Ireland and the UK '
+        + '(life plus 70 years: Copyright and Related Rights Act 2000, s.24; CDPA s.12) ended on 31 December 1905. The opinion was '
+        + 'delivered and reported in 1803, and every work published before 1931 is in the public domain in the United States; as the '
+        + 'opinion of a court of the United States it has no copyright there in any case (Wikisource’s case page carries the '
+        + 'PD-USGov template). The reporter William Cranch’s syllabus and statement of the case are left out.',
+      checked: '2026-12-23',
+    },
+    // No position: the site's course does not name Marshall or the case (fe/learning, searched 23 December 2026), and no source
+    // read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // One chapter under the name Wikisource's page gives the section, "Opinion of the Court"; its first line, the
+    // reporter's "Mr. Chief Justice MARSHALL delivered the opinion of the Court.", stays its first paragraph. The passages
+    // it quotes, set apart on the page, are paragraphs of their own. Read word by word against the National Archives'
+    // transcript of the opinion on its Milestone Documents page (marbury-v-madison), which is abridged (about a third of
+    // the opinion): they differ in eight words, and the printed volume itself settles each (Commons, United States
+    // Reports, Volume 5.djvu, pages 162, 173, 174, 175 and 178 of the 1804 printing, viewed 23 December 2026). In five the
+    // page's typing is wrong and is put back to the printed words (`fix`: "his commission", "a plain case for a mandamus",
+    // "such a construction", "their obvious meaning", "does not create that cause"); in three the transcript is wrong
+    // ("absolutely incapable", "courts must close", "agreeably to the constitution") and the page stands. The page spells
+    // as a later printing does ("inquired" for the printed "enquired", "1." for "1st."), which is kept. The two-thirds of
+    // the opinion the transcript does not give have not been read against the printing.
+    layout: {
+      fix: [
+        ['To withhold the commission', 'To withhold his commission'], ['plain case of a mandamus', 'plain case for a mandamus'],
+        ['therefore such construction', 'therefore such a construction'], ['adhering to the obvious', 'adhering to their obvious'],
+        ['not create that case', 'not create that cause'],
+      ],
+      sections: [{ heading: /^Mr\. Chief Justice MARSHALL delivered the opinion of the Court\.$/, n: 1, title: 'Opinion of the Court', keep: true }],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+      verse: false,
+    },
+    // The name pass (23 December 2026, the cast's report read whole): the book-only names the cast feeds, given here (the
+    // Constitution of the United States, not Connecticut, the run's first pick; Marbury; Blackstone and his Commentaries;
+    // Lord Mansfield; the county of Washington of the District of Columbia); "paper" is the commission, not the material
+    // the lake's entry means; "Columbia" stands only in "District of Columbia", which the cast places (not the university).
+    // The ideas the Master Index has an entry for are linked by their names: the common law, treason, the bill of attainder
+    // and the ex post facto law of the Constitution's clauses; judicial review, mandamus and original and appellate
+    // jurisdiction, the ideas the opinion turns on, have none.
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS, 'paper', 'Columbia'),
+      Constitution: 'Q11698', Marbury: 'Q4020095', Blackstone: 'Q332449', Commentaries: 'Q2986212', 'County of Washington': 'Q7971751',
+      'Lord Mansfield': 'Q869340',
+      // Congress is the Congress of the United States, kept to this book (the cast's local name, as the Constitution's).
+      Congress: 'Q11268',
+      'common law': 'Q30216', treason: 'Q160128', 'bill of attainder': 'Q862685', 'ex post facto law': 'Q328293',
+    },
+  },
+  {
+    // Brown v. Board of Education of Topeka, 347 U.S. 483 (1954): Chief Justice Earl Warren's opinion of the Court of 17 May
+    // 1954 (Brown I), whole with its fourteen notes, as English Wikisource typed it from the scan of United States Reports,
+    // volume 347 (Index:United States Reports, Volume 347.djvu, pages 566 to 576 of the file, printed pages 486 to 496; each
+    // page marked proofread). Decision: the opinion alone; the syllabus (the scan's pages 563 to 566, the Reporter of
+    // Decisions') and the list of counsel are left out: the work is the Court's opinion. Page 566 holds the end of the
+    // counsel's list and the opinion's first words, so only its section "s2" is read (wikisource.parts).
+    // The route: Earl Warren died on 9 July 1974 (Wikidata Q311197, through the cast's client; Wikisource, Author:Earl
+    // Warren, revision 10788838, gives 1891–1974; both read 23 December 2026), so no life's term is over: the opinion passes
+    // as a work of the United States Government (the fourth route), its record the National Archives' Milestone Documents
+    // page, which names him as the one who delivered it. US Reports is the government's own printing; no later editor's words.
+    slug: 'brown-v-board-of-education',
+    title: 'Brown v. Board of Education of Topeka (1954): the Opinion of the Court',
+    author: { name: 'Earl Warren', qid: 'Q311197', born: 1891, died: 1974 },
+    translator: null,
+    // The work: Wikidata Q875738, Brown v. Board of Education ("1954 U.S. Supreme Court case which declared school
+    // segregation unconstitutional", its date 17 May 1954), read through the cast's client, 23 December 2026. (Q19090256,
+    // "Brown v. Board of Education of Topeka", is a second item with no date and is not used.)
+    work: { qid: 'Q875738', written: 1954, published: 1954 },
+    // The years it speaks of in its own words: from Roberts v. City of Boston (1850), where note 6 finds the doctrine of
+    // "separate but equal" began, to the day of the opinion.
+    era: [1850, 1954],
+    wikisource: {
+      work: 'Brown v. Board of Education of Topeka (347 U.S. 483)/Opinion of the Court',
+      parts: [{ index: 'United States Reports, Volume 347.djvu', pages: '566-576', section: 's2' }],
+      read: '2026-12-23',
+      licence: 'English Wikisource, Brown v. Board of Education of Topeka (347 U.S. 483)/Opinion of the Court, typed from the scan of '
+        + 'United States Reports, volume 347 (Washington: Government Printing Office, 1954), pp. 486–496 (Page:United States Reports, '
+        + 'Volume 347.djvu/566 to /576, revisions 16525322, 16534123, 16548257, 16534128, 16566966, 16565159, 16548258, 16529933, '
+        + '16548259, 16534141 and 16534144; each page marked proofread). The opinion is in the public domain, a work of the United '
+        + 'States Government; Wikisource and its contributors, whose own additions are under CC BY-SA 4.0, are credited for the '
+        + 'typing. The pages’ running heads, page numbers and links have been removed.',
+    },
+    published: 1954,
+    edition: 'United States Reports, volume 347, pp. 483–496 (1954): the opinion of the Court, pp. 486–496, as typed by English Wikisource from the scan',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // The page's paragraph on the decision (read 23 December 2026).
+      usGovernment: {
+        made: 'Earl Warren', office: 'Chief Justice of the United States', duties: 'his duties on the Supreme Court, which gave its opinion in the case',
+        page: 'https://www.archives.gov/milestone-documents/brown-v-board-of-education',
+        words: 'On May 17, 1954, U.S. Supreme Court Justice Earl Warren delivered the unanimous ruling in the landmark civil rights case Brown v. Board of Education of Topeka, Kansas',
+        read: '2026-12-23',
+      },
+      checked: '2026-12-23',
+    },
+    // The context mark: the opinion's subject is the racial segregation of the schools, which it ends (the card of batch 1
+    // asks for the mark; decided under BI-32).
+    context: {
+      kind: 'sensitive', decided: 'BI-32', lawChecked: null,
+      describedAs: { text: 'racial segregation in public schools', source: { name: 'English Wikipedia, Brown v. Board of Education', url: 'https://en.wikipedia.org/wiki/Brown_v._Board_of_Education', read: '2026-12-23', locator: 'the lead (state laws establishing racial segregation in public schools ruled unconstitutional; revision 1392837218)' } },
+    },
+    // No position: the site's course does not name Warren or the case (fe/learning, searched 23 December 2026), and no source
+    // read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // One chapter, "Opinion of the Court" (the running head of its pages); its first line, "Mr. Chief Justice Warren
+    // delivered the opinion of the Court.", stays its first paragraph. The fourteen notes, typed at the foot of their pages,
+    // stand at the chapter's end and are set after the paragraphs that cite them (notes 'end-list'). A paragraph that goes
+    // on over a page, whose note's end Wikisource types first on the next page, is joined again where the page's turn broke
+    // it (the first five `fix` lines: no word changes). Note 1 runs over from page 486 to 488 in the middle of a word
+    // ("in-volved"), and Wikisource's typing gives it whole on the first page and its end again on the next: "involved
+    // volved in travel", which the printed page settles (Commons, United States Reports, Volume 347.djvu, page 568 of the
+    // file, viewed 23 December 2026: "volved in travel. 87 A. 2d 862.").
+    layout: {
+      opens: /^Mr\. Chief Justice Warren delivered the opinion of the Court\.$/,
+      fix: [
+        ['involved volved in travel', 'involved in travel'],
+        ['In each instance,\n\nthey', 'In each instance, they'], ['supported\n\nby general', 'supported by general'],
+        ['The doctrine of\n\n"separate', 'The doctrine of "separate'], ['language\n\nin Plessy', 'language in Plessy'],
+        ['The Attorney General\n\nof the United', 'The Attorney General of the United'],
+      ],
+      sections: [{ heading: /^Mr\. Chief Justice Warren delivered the opinion of the Court\.$/, n: 1, title: 'Opinion of the Court', keep: true }],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+      notes: 'end-list', verse: false,
+    },
+    // The name pass (23 December 2026, the cast's report read whole): Congress is the Congress of the United States (the
+    // lake's first pick was the Indian National Congress); "the North" is the Northern States, not Northern Ireland, and
+    // the lake has no entry for the region, so it is left unlinked, as are "National" (a book's title in note 11, not a
+    // party), "Prince Edward" (the county in Virginia, named once, not the prince) and "States" (the several States, not
+    // the United States), and so is "Eastern District" (of South Carolina and of Virginia, the federal courts' districts in
+    // note 3, as the District Court is); the book-only names the cast feeds are given here (the South, the Fourteenth Amendment, the
+    // Supreme Court of Delaware, Cubberley, and the War, the Civil War). The cases the opinion cites are placed whole by the cast.
+    // Education and citizenship are linked to the Master Index's entries by their names ("equality" is of facilities, the
+    // tangible factors, not the idea, and is left plain); racial segregation, the
+    // "separate but equal" doctrine and the Equal Protection Clause, the ideas the opinion turns on, have none.
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS, 'North', 'National', 'Prince Edward', 'States', 'Eastern District'),
+      Congress: 'Q11268', South: 'Q49042', 'Fourteenth Amendment': 'Q188116', 'Supreme Court of Delaware': 'Q5253374', Cubberley: 'Q5366200', War: 'Q8676',
+      education: 'Q2512021', citizenship: 'Q42138',
+    },
+  },
+  {
+    // Dred Scott v. Sandford, 60 U.S. (19 How.) 393, decided 6 March 1857 (the case page's caption): Chief Justice Roger B.
+    // Taney's opinion of the Court and Justice Benjamin R. Curtis's dissent, each whole, as English Wikisource types them on
+    // pages of their own with no scan (Opinion of the Court, "contributor = Roger B. Taney"; Dissent Curtis, "contributor =
+    // Benjamin R. Curtis"). Decision: the opinion with the Curtis dissent, as the card of batch 1 asks ("should come with the
+    // Curtis dissent"); the seven other opinions (Wayne, Nelson, Grier, Daniel, Campbell and Catron concurring, McLean
+    // dissenting) and the reporter Benjamin C. Howard's syllabus and statement are left out. Both pages set the printed
+    // volume's page numbers in the text ("[60 U.S. 393, 400]"); they are removed (web.marks).
+    // Decision: the lives route (see Marbury v. Madison above); Taney died in 1864 and Curtis in 1874.
+    slug: 'dred-scott-v-sandford',
+    title: 'Dred Scott v. Sandford (1857): the Opinion of the Court and Justice Curtis’s Dissent',
+    author: { name: 'Roger B. Taney', qid: 'Q359470', born: 1777, died: 1864 },
+    translator: null,
+    // Curtis wrote the second chapter, his dissent: he is not Taney's co-author, so he is named by his part.
+    editors: [{ name: 'Benjamin Robbins Curtis', died: 1874, role: 'author of the dissenting opinion (chapter 2)' }],
+    // The work: Wikidata Q690462, Dred Scott v. Sandford ("1857 U.S. Supreme Court case on the citizenship of
+    // African-Americans", published 6 March 1857), read through the cast's client, 23 December 2026.
+    work: { qid: 'Q690462', written: 1857, published: 1857 },
+    // The years it speaks of in its own words: from the law Massachusetts passed in 1705 against the marriage of white
+    // persons with Negroes (Taney's opinion) to the day of the decision.
+    era: [1705, 1857],
+    web: {
+      site: 'wikisource', title: 'Dred Scott v. Sandford/Opinion of the Court', revision: 14966102,
+      more: [{ title: 'Dred Scott v. Sandford/Dissent Curtis', revision: 9410070 }],
+      url: 'https://en.wikisource.org/w/index.php?oldid=14966102', read: '2026-12-23',
+      marks: /\[\d+ U\.S\. \d+, \d+\]/,
+      source: 'Wikisource', id: 'Dred Scott v. Sandford/Opinion of the Court; Dred Scott v. Sandford/Dissent Curtis',
+      licence: 'English Wikisource, Dred Scott v. Sandford/Opinion of the Court (revision 14966102) and Dred Scott v. Sandford/Dissent '
+        + 'Curtis (revision 9410070), texts with no scan that give the pages of United States Reports, volume 60 (19 Howard), 393, '
+        + 'where the opinions are printed. The opinions are in the public domain; Wikisource and its contributors, whose own additions '
+        + 'are under CC BY-SA 4.0, are credited for the typing. The pages’ headers, their case templates and the printed volume’s page '
+        + 'numbers have been removed.',
+    },
+    published: 1857,
+    edition: 'United States Reports, volume 60 (19 Howard), 393 (1857): the opinion of the Court and Justice Curtis’s dissent, as typed by English Wikisource',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Roger B. Taney died on 12 October 1864 (Wikisource, Author:Roger Brooke Taney, revision 16000975, gives 1777–1864; Wikidata '
+        + 'Q359470, date of death, through the cast’s client; both read 23 December 2026) and Benjamin Robbins Curtis, who wrote the '
+        + 'dissent, on 15 September 1874 (Wikisource, Author:Benjamin Robbins Curtis, revision 10113200, gives 1809–1874; Wikidata '
+        + 'Q202276, date of death; both read 23 December 2026), so the term in Ireland and the UK (life plus 70 years) ended on 31 '
+        + 'December 1944. The opinions were delivered and reported in 1857, and every work published before 1931 is in the public '
+        + 'domain in the United States; as opinions of a court of the United States they have no copyright there in any case '
+        + '(Wikisource’s case page carries the PD-USGov template). The reporter’s syllabus and statement of the case are left out.',
+      checked: '2026-12-23',
+    },
+    // The context mark: the decision held that people of African descent could not be citizens of the United States, in
+    // words the opinion's own; the card of batch 1 asks for the mark (decided under BI-32).
+    context: {
+      kind: 'sensitive', decided: 'BI-32', lawChecked: null,
+      describedAs: { text: 'the denial of citizenship to Black Americans', source: { name: 'English Wikipedia, Dred Scott v. Sandford', url: 'https://en.wikipedia.org/wiki/Dred_Scott_v._Sandford', read: '2026-12-23', locator: 'the lead (the Constitution held not to extend citizenship to people of black African descent; denounced for its overt racism; revision 1392202947)' } },
+    },
+    // No position: the site's course does not name Taney, Curtis or the case (fe/learning, searched 23 December 2026), and
+    // no source read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // Two chapters, under the names Wikisource's pages give their sections ("Opinion of the Court", "Dissenting Opinion");
+    // each opens with the reporter's line that stays its first paragraph. The passages the opinions quote, set apart on the
+    // pages, are paragraphs of their own. Taney's opinion read word by word against the National Archives' transcript of
+    // the decision (dred-scott-v-sandford), which carries the reporter's statement before it, an OCR of its own with its own
+    // slips: of the 111 places where they differ, four are slips of Wikisource's typing ("wen it passed", the card's;
+    // "purshaser", "departent", "hw relies"), put back here; the rest are the transcript's misreadings ("relics" for
+    // "relies", "pica" for "plea"), its spellings ("recognized", "authorised") or readings neither copy settles ("Darnall",
+    // "draw such a distinction"), which stand as the page has them. Curtis's dissent has no second copy: sixteen words that
+    // are no words ("pressented", "brith", "terrirory", "particula-States" and the like, and "emancipated salve") are put
+    // back to the words they misspell; one, "consequently, sequently,", the doubling of a word the printing divides over two
+    // lines, is settled by the printed page (Commons, United States Reports, Volume 60.djvu, page 641 of the file, printed
+    // page 613, viewed 23 December 2026). Both pages type the printing's dashes as hyphens ("great men-high in literary
+    // acquirements-high in their sense of honor", which the transcript gives as "men--high"): the 43 that join a word to
+    // the next sentence's are set as dashes again (typography; the compounds, "re-argument", "self-balanced", stand).
+    layout: {
+      fix: [
+        ['form-that', 'form—that'], ['transportation-the', 'transportation—the'], ['master-who', 'master—who'],
+        ['power-that', 'power—that'], ['given-and', 'given—and'], ['duty-no', 'duty—no'], ['judgment-to', 'judgment—to'],
+        ['here-for', 'here—for'], ['law-nor', 'law—nor'], ['practice-nor', 'practice—nor'], ['court-which', 'court—which'],
+        ['argument-and', 'argument—and'], ['States-that', 'States—that'], ['lands-that', 'lands—that'],
+        ['property-that', 'property—that'], ['it-and', 'it—and'], ['mentioned-every', 'mentioned—every'],
+        ['subject-and', 'subject—and'], ['power-and', 'power—and'], ['court-that', 'court—that'], ['ago-was', 'ago—was'],
+        ['property-but', 'property—but'], ['different-are', 'different—are'], ['this-if', 'this—if'],
+        ['Government-it', 'Government—it'], ['words-too', 'words—too'], ['men-high', 'men—high'],
+        ['acquirements-high', 'acquirements—high'], ['population-excluding', 'population—excluding'],
+        ['States-associating', 'States—associating'], ['Confederation-had', 'Confederation—had'],
+        ['specially-that', 'specially—that'], ['subjects-those', 'subjects—those'], ['them-the', 'them—the'],
+        ['assume-a', 'assume—a'], ['matter-the', 'matter—the'], ['Congress-that', 'Congress—that'],
+        ['Congress-a', 'Congress—a'], ['territory-the', 'territory—the'], ['impossible-because', 'impossible—because'],
+        ['on-that', 'on—that'], ['void-not', 'void—not'], ['all-though', 'all—though'], ['wen it passed', 'when it passed'],
+        ['purshaser', 'purchaser'], ['departent', 'department'], ['which hw relies', 'which he relies'],
+        ['pressented', 'presented'], ['agrumentatively', 'argumentatively'], ['place of brith', 'place of birth'],
+        ['emancipated salve', 'emancipated slave'], ['are citzens', 'are citizens'], ['the terrirory', 'the territory'],
+        ['been mainfested', 'been manifested'], ['political jurisdistion', 'political jurisdiction'],
+        ['consequently, sequently,', 'consequently,'], ['in whcih', 'in which'], ['the orginance', 'the ordinance'],
+        ['practical constrction', 'practical construction'], ['rooted hositility', 'rooted hostility'],
+        ['the manicipal law', 'the municipal law'], ['not preculiar', 'not peculiar'],
+        ['particula-States', 'particular States'], ['State of Missoui', 'State of Missouri', 2],
+      ],
+      sections: [
+        { heading: /^Mr\. Chief Justice TANEY delivered the opinion of the court\.$/, n: 1, title: 'Opinion of the Court', keep: true },
+        { heading: /^Mr\. Justice CURTIS dissenting\.$/, n: 2, title: 'Dissenting Opinion', keep: true },
+      ],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+      verse: false,
+    },
+    // The name pass (23 December 2026, the cast's report read whole): the Federal Government is that of the United States
+    // (the run took the politics of Russia), the President the office, the House of Representatives the American house, the
+    // Mississippi the river at six of its eight places, Rock Island the post on it, Fort Armstrong; the Legislature (of a
+    // State, of a Territory or of the Union), "African" (an adjective) and the abbreviations and parties of the cases cited
+    // (Cr., Bl., Martin, Jackson, Lydia, Torrance, Wilson) are left plain. Articles of Confederation is the lake's entry; the
+    // book-only names the cast feeds are given here. Cases and the treaty of Guadalupe Hidalgo are placed whole by the cast.
+    // The lake's own picks set right: Congress is the Congress of the United States (the lake's first pick, the Indian
+    // National Congress, is after the era), Georgia the State, Madison James Madison, the Declaration of Independence the
+    // American one (the lake took "Independence", a party of 2011); "General Washington" is George Washington, while the
+    // bare "Washington" (once the city) is left plain, as are "General Government" (the Government of the Union, not the
+    // German one of 1939), "Columbia" (of the District of Columbia), "Homer" (a party to a case), "paper" and "rule of
+    // law" ("no rule of law", a rule, not the idea). The ideas the Master Index has an entry for are linked by their
+    // names (slavery, citizenship, naturalization, emancipation and manumission, the common law, international law, and
+    // the rest below); "prohibition" (a ban, not the idea), "confederation" (the Confederation) and "revolution" are not.
+    // Comity, domicile and the freedom suit have no entry.
+    decisions: {
+      // ("Tucker" is two men in the dissent, neither named further: the editor of the Blackstone it cites, c02-p62, and the
+      // President of the court in Betty v. Horton, c02-p119: left plain.)
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS, 'Washington', 'General Government', 'Columbia', 'Homer', 'paper', 'rule of law', 'Independence', 'Tucker'),
+      Congress: 'Q11268', Georgia: 'Q1428', Madison: 'Q11813', 'Declaration of Independence': 'Q127912', 'General Washington': 'Q23', 'Gen. Washington': 'Q23',
+      'Articles of Confederation': 'Q493620', 'Federal Government': 'Q48525', Mississippi: 'Q1497', 'Rock Island': 'Q1438434',
+      // the American house, kept to this book (the cast's local name, as the Report on Manufactures keeps it)
+      'House of Representatives': 'Q11701',
+      // the Congress under the Articles, by its whole name (c01-p128, c02-p179 and after), as the Federalist links it
+      'Congress of the Confederation': 'Q1195929',
+      Emerson: 'Q138773132', Scott: 'Q480427', Harriet: 'Q27839143', Sandford: 'Q6093559', Curtis: 'Q202276', 'Magna Charta': 'Q12519',
+      'Lord Stowell': 'Q6191717', Stephen: 'Q18821792', Story: 'Q1368374', 'Chief Justice Marshall': 'Q310829',
+      'Chief Justice Taney': 'Q359470', 'Chief Justice TANEY': 'Q359470', CURTIS: 'Q202276', 'Chief Justice Shaw': 'Q6521576', 'Chief Justice Gamble': 'Q968837',
+      'Northwestern Territory': 'Q669315', 'Circuit Court': 'Q7892368',
+      slavery: 'Q8463', citizenship: 'Q42138', naturalization: 'Q841440', emancipation: 'Q380351', manumission: 'Q1454489',
+      'common law': 'Q30216', 'international law': 'Q4394526', 'natural rights': 'Q20859012', suffrage: 'Q4445093',
+      'private property': 'Q555911', 'public opinion': 'Q17946', 'bill of attainder': 'Q862685', 'ex post facto law': 'Q328293',
+      'freedom of speech': 'Q22692', treason: 'Q160128', militia: 'Q153936',
+    },
+  },
+  {
+    // Plessy v. Ferguson, 163 U.S. 537, decided 18 May 1896 (the case page's caption): Justice Henry Billings Brown's
+    // opinion of the Court and Justice John Marshall Harlan's dissent, each whole, as English Wikisource types them on pages
+    // of their own with no scan and no page numbers (Opinion of the Court, "contributor = Henry Billings Brown"; Dissent
+    // Harlan, "Author:John Marshall Harlan (1833-1911)"). Decision: the opinion with the dissent, as the card of batch 1
+    // asks ("pair it with the Harlan dissent"); the reporter's statement of the case is left out.
+    // Decision: the lives route (see Marbury v. Madison above); Brown died in 1913 and Harlan in 1911.
+    slug: 'plessy-v-ferguson',
+    title: 'Plessy v. Ferguson (1896): the Opinion of the Court and Justice Harlan’s Dissent',
+    author: { name: 'Henry Billings Brown', qid: 'Q1606519', born: 1836, died: 1913 },
+    translator: null,
+    // Harlan wrote the second chapter, his dissent: he is named by his part.
+    editors: [{ name: 'John Marshall Harlan', died: 1911, role: 'author of the dissenting opinion (chapter 2)' }],
+    // The work: Wikidata Q656660, Plessy v. Ferguson ("1896 U.S. Supreme Court case on racial segregation", published 18 May
+    // 1896), read through the cast's client, 23 December 2026.
+    work: { qid: 'Q656660', written: 1896, published: 1896 },
+    // The years it speaks of in its own words: from the Louisiana act of 1890 it rules on to the day of the decision.
+    era: [1890, 1896],
+    web: {
+      site: 'wikisource', title: 'Plessy v. Ferguson/Opinion of the Court', revision: 12062819,
+      more: [{ title: 'Plessy v. Ferguson/Dissent Harlan', revision: 11530369 }],
+      url: 'https://en.wikisource.org/w/index.php?oldid=12062819', read: '2026-12-23',
+      source: 'Wikisource', id: 'Plessy v. Ferguson/Opinion of the Court; Plessy v. Ferguson/Dissent Harlan',
+      licence: 'English Wikisource, Plessy v. Ferguson/Opinion of the Court (revision 12062819) and Plessy v. Ferguson/Dissent Harlan '
+        + '(revision 11530369), texts with no scan of the opinions printed in United States Reports, volume 163, 537. The opinions are '
+        + 'in the public domain; Wikisource and its contributors, whose own additions are under CC BY-SA 4.0, are credited for the '
+        + 'typing. The pages’ headers, their case templates and their links have been removed.',
+    },
+    published: 1896,
+    edition: 'United States Reports, volume 163, 537 (1896): the opinion of the Court and Justice Harlan’s dissent, as typed by English Wikisource',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Henry Billings Brown died on 4 September 1913 (Wikisource, Author:Henry Billings Brown, revision 14679584, gives 1836–1913; '
+        + 'Wikidata Q1606519, date of death, through the cast’s client; both read 23 December 2026) and John Marshall Harlan, who wrote '
+        + 'the dissent, on 14 October 1911 (Wikisource, Author:John Marshall Harlan (1833-1911), revision 14679465, gives 1833–1911; '
+        + 'Wikidata Q1700972, date of death; both read 23 December 2026), so the term in Ireland and the UK (life plus 70 years) ended '
+        + 'on 31 December 1983. The opinions were delivered and reported in 1896, and every work published before 1931 is in the public '
+        + 'domain in the United States; as opinions of a court of the United States they have no copyright there in any case '
+        + '(Wikisource’s case page carries the PD-USGov template). The reporter’s statement of the case is left out.',
+      checked: '2026-12-23',
+    },
+    // The context mark: the decision upheld the racial segregation of railway carriages, in words the opinion's own; the
+    // card of batch 1 asks for the mark (decided under BI-32).
+    context: {
+      kind: 'sensitive', decided: 'BI-32', lawChecked: null,
+      describedAs: { text: 'racial segregation', source: { name: 'English Wikipedia, Plessy v. Ferguson', url: 'https://en.wikipedia.org/wiki/Plessy_v._Ferguson', read: '2026-12-23', locator: 'the lead (racial segregation laws held not to violate the Constitution; revision 1391229885)' } },
+    },
+    // No position: the site's course does not name Brown, Harlan or the case (fe/learning, searched 23 December 2026), and
+    // no source read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // Two chapters, under the names Wikisource's pages give their sections ("Opinion of the Court", "Dissenting Opinion");
+    // each opens with the reporter's line that stays its first paragraph, and the second ends with the reporter's note that
+    // Justice Brewer took no part. Read word by word against the National Archives' transcript (plessy-v-ferguson), which
+    // is another printing (it gives the Supreme Court Reporter's citations beside the Reports', spells "theater" and
+    // "court room", and has slips of its own: "seveneights", "much keep", "ere"): four places where the page's typing
+    // drops or mistypes a letter are put back to the transcript's words ("the to races", "promotion for the public good",
+    // "It as said", "it as declared"); the other words where the two differ ("argument" or "question", "liberally" or
+    // "literally", "reasons" or "reason") have no third copy read here and stand as the page has them.
+    layout: {
+      fix: [
+        ['separation of the to races', 'separation of the two races'], ['promotion for the public good', 'promotion of the public good'],
+        ['It as said in argument', 'It was said in argument'], ['country, it as declared', 'country, it was declared'],
+      ],
+      sections: [
+        { heading: /^MR\. JUSTICE BROWN, after stating the case, delivered the opinion of the court\.$/, n: 1, title: 'Opinion of the Court', keep: true },
+        { heading: /^MR\. JUSTICE HARLAN, dissenting\.$/, n: 2, title: 'Dissenting Opinion', keep: true },
+      ],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+      verse: false,
+    },
+    // The name pass (23 December 2026, the cast's report read whole): the cases the opinions cite are placed whole by the
+    // cast, and with them the District of Columbia and the Fifteenth Amendment; the States named in citations ("48
+    // California 36", the reports of that State, or a State that is a party) are the States. Left plain: "Brown" (the
+    // heading's Justice and a party to a case), the railway company of Louisville, Plessy and Ferguson (named once each in
+    // the opinions) and Bush v. Kentucky (no item). The book-only names the cast feeds are given here. The ideas the Master
+    // Index has an entry for are linked by their names (slavery, equality of the races and before the law, citizenship,
+    // public opinion, education); racial segregation and the "equal but separate" doctrine have none. The lake's own picks
+    // set right: Congress is the Congress of the United States; "Penn." (Pennsylvania State Reports), "Georgia" (of the
+    // Georgia Railroad Company), "Owen" (a party), "African" (an adjective) and "General Government" are left plain, and so is "Supreme Court" (of
+    // Mississippi and of Louisiana, the State courts, c01-p25 and c01-p27).
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS, 'Penn', 'Georgia', 'Owen', 'African', 'General Government', 'Supreme Court'),
+      Congress: 'Q11268', 'Fourteenth Amendment': 'Q188116', 'Thirteenth Amendment': 'Q175613', Union: 'Q30', Bradley: 'Q1587475', 'Slaughterhouse Cases': 'Q7539010',
+      slavery: 'Q8463', equality: 'Q773009', citizenship: 'Q42138', 'public opinion': 'Q17946', education: 'Q2512021',
+    },
+  },
+  {
+    // The Homestead Act, approved 20 May 1862 (12 Stat. 392), whole, as English Wikisource types it from the enrolled Act,
+    // whose first and last pages the page shows (Commons: Homestead Act (1862) - first page.jpg and - last page.jpg, from the
+    // National Archives' Our Documents). One Act, one chapter. Its maker is the Thirty-Seventh Congress (author.role "body").
+    slug: 'homestead-act',
+    title: 'The Homestead Act (20 May 1862)',
+    author: { name: 'The Thirty-Seventh Congress of the United States', qid: null, born: null, died: null, role: 'body' },
+    translator: null,
+    // The work: Wikidata Q105726665, Homestead Act of 1862 ("first in a series of laws known as the Homestead Acts"), read
+    // through the cast's client, 23 December 2026. (Q974556 is the series, the Homestead Acts.)
+    work: { qid: 'Q105726665', written: 1862, published: 1862 },
+    // The years it speaks of in its own words: from the act "approved the third of March, in the year eighteen hundred and
+    // fifty-seven" (section 7) to "the first January, eighteen hundred and sixty-three", when entries begin (section 1).
+    era: [1857, 1863],
+    web: {
+      site: 'wikisource', title: 'Homestead Act', revision: 15938393,
+      url: 'https://en.wikisource.org/w/index.php?oldid=15938393', read: '2026-12-23',
+      source: 'Wikisource', id: 'Homestead Act',
+      licence: 'English Wikisource, Homestead Act (revision 15938393), typed from the enrolled Act, whose first and last pages the page '
+        + 'shows. The Act is in the public domain, a work of the United States Government; Wikisource and its contributors, whose own '
+        + 'additions are under CC BY-SA 4.0, are credited for the typing. The page’s header, its note and its pictures have been removed.',
+    },
+    published: 1862,
+    edition: 'The enrolled Act of 20 May 1862 (12 Stat. 392), as typed by English Wikisource',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // The page's citation of the Act (read 23 December 2026).
+      usGovernment: {
+        made: 'The Thirty-Seventh Congress of the United States', office: 'the legislature of the United States', duties: 'its duty of making the laws',
+        page: 'https://www.archives.gov/milestone-documents/homestead-act',
+        words: 'Act of May 20, 1862 (Homestead Act), Public Law 37-64 (12 STAT 392); 5/20/1862; Enrolled Acts and Resolutions of Congress, 1789 - 2011',
+        read: '2026-12-23',
+      },
+      checked: '2026-12-23',
+    },
+    // No context mark: the Act's own words name no people by race or nation; the settlement of land the Native nations had
+    // held is the history around it, which the text does not speak of (the card of batch 1: "may need a context line";
+    // decided against, 23 December 2026).
+    // No position: the site's course does not name the Act (fe/learning, searched 23 December 2026), and no source read for
+    // this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // One chapter under the Act's title. Its heading, the Congress and the session, stays its first paragraph; the rules the
+    // page draws between the heading and the title are dress and go. Read word by word against the National Archives'
+    // transcript of the Act (homestead-act), which prints it in the form of the Statutes at Large ("CHAP. LXXV.—An Act
+    // …"): the same words but "domicil", which the transcript gives as "domicile"; both have "borne rue allegiance", "shall.
+    // prove" and "shall ensure to the benefit", which are kept as the page gives them. The page sets the opening quotation
+    // mark of section 7 after its space (entitled" An act); it is put before the title it opens, as the transcript has it
+    // (typography).
+    layout: {
+      fix: [['entitled" An act in addition', 'entitled "An act in addition']],
+      sections: [{ heading: /^Thirty-Seventh Congress of the United States, At the Second Session/, n: 1, title: 'An Act to secure Homesteads to actual Settlers on the Public Domain', keep: true }],
+      drop: [/^[_═]+$/],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+      verse: false,
+    },
+    // The name pass (23 December 2026, the cast's report read whole: one name, "SEC.", held for review and left): the
+    // Congress, its Senate and House are those of the United States (the lake's first pick for "Congress", the Indian
+    // National Congress, is after the era); Washington is the city (the lake took the university in St. Louis), and
+    // "Columbia" of the District of Columbia, named once, is left plain. Naturalization is linked to the Master Index's
+    // entry; the homestead principle (Wikidata Q28129898) and pre-emption have none.
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS, 'Columbia'),
+      Congress: 'Q11268', Senate: 'Q66096', 'House of Representatives': 'Q11701', Washington: 'Q61', naturalization: 'Q841440',
+    },
+  },
+  {
+    // The Dawes Act (the General Allotment Act), approved 8 February 1887, whole, as English Wikisource types it from the
+    // enrolled Act, whose first and last pages the page shows (Commons: Dawes Act - First Page.jpg and - Last Page.jpg, from
+    // the National Archives' Our Documents). One Act, one chapter. Its maker is the Forty-Ninth Congress (author.role "body").
+    // Decision: Wikisource's typing, not the National Archives' transcript, which leaves out the four lines of section 1 that
+    // give the allotments ("To each head of a family, one-quarter of a section; …"); nine slips of Wikisource's typing are put
+    // back to the transcript's words (layout.fix, below).
+    slug: 'dawes-act',
+    title: 'The Dawes Act (8 February 1887)',
+    author: { name: 'The Forty-Ninth Congress of the United States', qid: null, born: null, died: null, role: 'body' },
+    translator: null,
+    // The work: Wikidata Q763104, Dawes Act ("US legislative act regulating Native American tribal lands"; also known as the
+    // General Allotment Act), read through the cast's client, 23 December 2026.
+    work: { qid: 'Q763104', written: 1887, published: 1887 },
+    // The years it speaks of in its own words: from the session "begun … on Monday, the sixth day of December, one thousand
+    // eight hundred and eighty-six" to its approval.
+    era: [1886, 1887],
+    web: {
+      site: 'wikisource', title: 'Dawes Act', revision: 13479791,
+      url: 'https://en.wikisource.org/w/index.php?oldid=13479791', read: '2026-12-23',
+      source: 'Wikisource', id: 'Dawes Act',
+      licence: 'English Wikisource, Dawes Act (revision 13479791), typed from the enrolled Act, whose first and last pages the page shows, '
+        + 'and read here against the National Archives’ transcript. The Act is in the public domain, a work of the United States '
+        + 'Government; Wikisource and its contributors, whose own additions are under CC BY-SA 4.0, are credited for the typing. The '
+        + 'page’s header, its pictures and its licence have been removed.',
+    },
+    published: 1887,
+    edition: 'The enrolled Act of 8 February 1887 (24 Stat. 388), as typed by English Wikisource',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // The page's paragraph on the Act's passing (read 23 December 2026).
+      usGovernment: {
+        made: 'The Forty-Ninth Congress of the United States', office: 'the legislature of the United States', duties: 'its duty of making the laws',
+        page: 'https://www.archives.gov/milestone-documents/dawes-act',
+        words: 'On February 8, 1887, Congress passed the Dawes Act, named for its author, Senator Henry Dawes of Massachusetts',
+        read: '2026-12-23',
+      },
+      checked: '2026-12-23',
+    },
+    // The context mark: the Act divides the reservations' land among individual Indians and opens the rest to sale; the card
+    // of batch 1 asks for the mark ("Dispossession of Native land"; decided under BI-32).
+    context: {
+      kind: 'sensitive', decided: 'BI-32', lawChecked: null,
+      describedAs: { text: 'the allotment of Native American tribal land', source: { name: 'English Wikipedia, Dawes Act', url: 'https://en.wikipedia.org/wiki/Dawes_Act', read: '2026-12-23', locator: 'the lead (tribal communal landholdings subdivided into allotments; about 100 million acres ceded between 1887 and 1934; revision 1392163023)' } },
+    },
+    // No position: the site's course does not name the Act or Dawes (fe/learning, searched 23 December 2026), and no source
+    // read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // One chapter under the Act's title. Its heading, the Congress and the session, stays its first paragraph; "AN ACT" is
+    // set apart from it as the page sets it, and the rules the page draws are dress and go. Read word by word against the
+    // National Archives' transcript (dawes-act): beyond the four lines it lacks and its "eight-six", it differs from the page
+    // in ten words, nine of them slips of Wikisource's typing ("vithin", "lirect", "therof", "Inians", "educationl", "ef",
+    // "nmmber", "oother", "canstrued"), put back to the transcript's words; the tenth, the page's "employes", is the spelling
+    // of the day and is kept. "be ," loses its stray space.
+    layout: {
+      fix: [
+        ['eighty-six. ═══════════════════════════════════════ AN ACT', 'eighty-six.\n\nAN ACT'],
+        ['United States be , and', 'United States be, and'], ['selection vithin four', 'selection within four'], ['shall lirect that', 'shall direct that'],
+        ['occupancy therof as', 'occupancy thereof as'], ['tribes of Inians or', 'tribes of Indians or'], ['or educationl work', 'or educational work'],
+        ['completion ef said', 'completion of said'], ['every nmmber of', 'every member of'], ['no oother appropriation', 'no other appropriation'],
+        ['so canstrued to', 'so construed to'],
+      ],
+      sections: [{ heading: /^Forty-Ninth Congress of the United States of America; At the Second Session,/, n: 1, title: 'An Act to provide for the allotment of lands in severalty to Indians on the various reservations', keep: true }],
+      drop: [/^═+$/],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+      verse: false,
+    },
+    // The name pass (23 December 2026, the cast's report read whole): the President is the office, the Indians the
+    // indigenous peoples of the United States, the Secretary of the Interior the office and the General Land Office the
+    // agency; Congress, its Senate and House are those of the United States, Washington the city. The nations the Act
+    // names (the Cherokees, Creeks, Choctaws, Chickasaws, Seminoles, Osage, Miamies, Peorias, Sacs and Foxes, the Seneca
+    // Nation) are peoples, left plain as the shelf leaves peoples; "Seneca" is not the philosopher. Education is linked
+    // to the Master Index's entry; allotment in severalty and the Indian reservation (Wikidata Q20203616) have none.
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS, 'Seneca'),
+      Congress: 'Q11268', Senate: 'Q66096', 'House of Representatives': 'Q11701', Washington: 'Q61', 'Secretary of the Interior': 'Q2287650',
+      education: 'Q2512021',
+    },
+  },
+  {
     // The Treaty of Nanking of 29 August 1842 between Great Britain and China, in English, as Queen Victoria's instrument
     // of ratification of 28 December 1842 encloses it: the copy the Qing court received, now in Taipei (Commons gives the
     // scan's source as the National Palace Museum's catalogue and its holder as the Ministry of Foreign Affairs of the
@@ -12458,6 +13290,9 @@ export const SHELF = [
       Broockman: 'Q107131692', Nosek: 'Q22096791', Simonsohn: 'Q24259798', Olken: 'Q41800150', Enos: 'Q112528860', 'Ryan Enos': 'Q112528860',
       // The first author's full name in the acknowledgements (c08-p01): Wikidata's alias has two spaces (“Elizabeth  Levy Paluck”).
       'Elizabeth Levy Paluck': 'Q54861491',
+      // Great Britain is the United Kingdom (c02-p07), given back on 24 December 2026: the Supreme Court's opinions of step
+      // 8 name the Kingdom of Great Britain (1707–1800), which would otherwise outweigh it here.
+      'Great Britain': 'Q145',
       // ("Green" alone is three people's, Donald P. Green's, Seth A. Green's and Michael Green's: the cast's skip.)
       // Bodies and places by their whole names: Brigham Young University – Hawaii, the Young Women's Christian
       // Association, New York the city (the places of publication, “New York, NY”), Pennsylvania (“PA”).
@@ -12861,6 +13696,12 @@ const DEATH_SOURCES = {
   'Thomas Paine': 'Wikisource, Author:Thomas Paine, gives 1737–1809; Wikidata Q126462, date of death (P570) 8 June 1809; both read 20 December 2026',
   'Moncure Daniel Conway': 'Wikidata Q3320479, date of death (P570) 5 November 1907, read 20 December 2026',
   'Abraham Lincoln': 'Wikisource, Author:Abraham Lincoln, gives 1809–1865; Wikidata Q91, date of death (P570) 15 April 1865; both read 20 December 2026',
+  // Step 8, the ready list's batch 1 (23 December 2026): the Supreme Court's opinions.
+  'John Marshall': 'Wikisource, Author:John Marshall (1755-1835), revision 15246151, gives 1755–1835; Wikidata Q310829, date of death 6 July 1835, through the cast’s client; both read 23 December 2026',
+  'Roger B. Taney': 'Wikisource, Author:Roger Brooke Taney, revision 16000975, gives 1777–1864; Wikidata Q359470, date of death 12 October 1864, through the cast’s client; both read 23 December 2026',
+  'Benjamin Robbins Curtis': 'Wikisource, Author:Benjamin Robbins Curtis, revision 10113200, gives 1809–1874; Wikidata Q202276, date of death 15 September 1874, through the cast’s client; both read 23 December 2026',
+  'Henry Billings Brown': 'Wikisource, Author:Henry Billings Brown, revision 14679584, gives 1836–1913; Wikidata Q1606519, date of death 4 September 1913, through the cast’s client; both read 23 December 2026',
+  'John Marshall Harlan': 'Wikisource, Author:John Marshall Harlan (1833-1911), revision 14679465, gives 1833–1911; Wikidata Q1700972, date of death 14 October 1911, through the cast’s client; both read 23 December 2026',
   'Marion Mills Miller': 'Wikisource, Author:Marion Mills Miller, gives 1864–1949; Wikidata Q52155790, date of death (P570) 1949; both read 20 December 2026',
   'Edward Aveling': 'Wikisource, Author:Edward Bibbins Aveling, gives 1849–1898; Wikidata Q2735441, date of death (P570) 2 August 1898; both read 20 December 2026',
   // Step 8e, the D1 articles' second batch (20 December 2026).
@@ -12871,6 +13712,14 @@ const DEATH_SOURCES = {
   'L. S. Amery': 'Wikisource, Author:Leopold Charles Maurice Stennett Amery, gives 1873–1955; English Wikipedia, Leo Amery, gives 16 September 1955; both read 20 December 2026',
   'D. G. Hogarth': 'Wikisource, Author:David George Hogarth, gives 1862–1927, read 20 December 2026',
   'Arthur James Balfour': 'Wikisource, Author:Arthur James Balfour, gives 1848–1930, read 20 December 2026',
+  // Step 8, the D3 order's third batch (23 December 2026): the speech of Urban II at Clermont in Munro's English.
+  'Pope Urban II': 'English Wikipedia, Pope Urban II, gives c. 1035 – 29 July 1099; Wikidata Q30578, date of death (P570) 1099; both read 23 December 2026',
+  'Fulcher of Chartres': 'Wikidata Q5630, date of death (P570) 1127; English Wikipedia, Fulcher of Chartres, gives “c. 1059 – after 1128”; both read 23 December 2026',
+  'Robert the Monk': 'Wikidata Q5376, date of death (P570) 1122, read 23 December 2026',
+  'Dana Carleton Munro': 'English Wikipedia, Dana Carleton Munro, gives June 8, 1866 – January 13, 1933, and that he edited Translations and Reprints from the Original Sources of History (1894–1902); Wikidata Q5214691, date of death (P570) 1933; both read 23 December 2026',
+  // Step 8, the D3 order's third batch (23 December 2026): the Treaty of Tordesillas in Davenport's English.
+  'Frances Gardiner Davenport': 'English Wikipedia, Frances Gardiner Davenport, gives April 30, 1870 – November 11, 1927; Wikidata Q5478663, date of death (P570) 1927; both read 23 December 2026',
+  'James Alexander Robertson': 'English Wikipedia, James Alexander Robertson, gives August 19, 1873 – March 20, 1939; Wikidata Q6128553, date of death (P570) 1939; both read 23 December 2026',
   'Florence Kelley Wischnewetzky': 'Wikisource, Author:Florence Molthrop Kelley, gives 1859–1932, read 20 December 2026',
   'Émile Zola': 'Wikisource, Author:Émile Édouard Charles Antoine Zola (revision 15419108), gives 1840–1902, read 20 December 2026',
   'Rosa Luxemburg': 'Wikisource, Author:Rosa Luxemburg (revision 13485613), gives 1871–1919, read 20 December 2026',

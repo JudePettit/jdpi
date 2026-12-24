@@ -31,6 +31,14 @@
 //          lines that are each a {{rh|left|centre|right}}, the two delegations' signatures set side by side, is a table
 //          of those rows; an {{rh|…}} within a line is its words, three spaces between two; and a brace drawn as a
 //          bold sign ('''}''', the one that joins Haulbowline and Rathmullen in the treaty's annex) stays a brace.
+//          Since 23 December 2026 (the Supreme Court's opinions: Marbury v. Madison, Dred Scott v. Sandford, Plessy v.
+//          Ferguson): `more`, [{ title, revision }], the pages after the first that make the work, each read at its
+//          revision and set after it (an opinion of the Court and the dissent on its own page); `marks`, a regexp of
+//          the page's own markers of the printed volume's pages ('''[p154]''', "[60 U.S. 393, 400]"), which go as the
+//          page numbers of a FRUS volume go; the case templates ({{USSCcase}}, {{USSCcase2}}, {{CaseCaption}}) and the
+//          page's divisions (<div class="courtopinion">) go, and a <blockquote> is a paragraph of its own, as {{quote|…}}
+//          is (wikisource.mjs). The Acts of Congress (the Homestead and Dawes Acts, the same day): {{PD-USGov}} goes,
+//          and so does the page's gallery of pictures of the enrolled sheets, with the heading over it.
 // A page whose shape is not the one expected stops the build.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { plain } from './wikisource.mjs';
@@ -116,8 +124,9 @@ export function naraText(html) {
 }
 
 /** A Wikisource page's text (see the header) from its wikitext. */
-export function wikisourcePageText(wikitext) {
+export function wikisourcePageText(wikitext, { marks = null } = {}) {
   let s = String(wikitext);
+  if (marks) s = s.replace(new RegExp(marks.source, 'g'), ' ');
   // the templates round the text, each a balanced {{…}} (the header runs over lines)
   const drop = name => {
     for (let i; (i = s.search(new RegExp(`\\{\\{\\s*${name}\\b`, 'i'))) >= 0;) {
@@ -126,7 +135,10 @@ export function wikisourcePageText(wikitext) {
       s = s.slice(0, i) + s.slice(j + 1);
     }
   };
-  for (const t of ['header', 'TextQuality', 'no scan', 'PD/US', 'PD-old', 'PD-US', 'PD-IrishGov', 'DEFAULTSORT']) drop(t);
+  for (const t of ['header', 'TextQuality', 'no scan', 'PD/US', 'PD-old', 'PD-US', 'PD-IrishGov', 'DEFAULTSORT', 'USSCcase2', 'USSCcase', 'CaseCaption', 'PD-USGov']) drop(t);
+  // (a gallery of the page's pictures of the sheets, and a heading over it, is the page's, not the text: the Acts of Congress)
+  s = s.replace(/^=+[^=\n]*=+[ \t]*\n\s*(?=<gallery)/gm, '').replace(/<gallery\b[^>]*>[\s\S]*?<\/gallery>/g, '');
+  s = s.replace(/<\/?(?:div|blockquote)\b[^>]*>/g, '\n\n');
   // a table: its rows ("|-") of cells ("|…"), held aside until the paragraphs are made
   const kept = [];
   const keep = rows => {
@@ -155,13 +167,17 @@ export function wikisourcePageText(wikitext) {
 async function fetched(web, file, refresh) {
   if (!refresh && existsSync(file)) return readFileSync(file, 'utf8');
   if (web.site === 'wikisource') {
-    const body = new URLSearchParams({ action: 'query', prop: 'revisions', revids: String(web.revision), rvprop: 'ids|content', rvslots: 'main', format: 'json', formatversion: '2' });
-    const r = await fetch(API, { method: 'POST', headers: UA, body, signal: AbortSignal.timeout(60000) });
-    if (!r.ok) throw new Error(`Wikisource: HTTP ${r.status}`);
-    const page = (await r.json()).query?.pages?.[0];
-    if (page?.title !== web.title || page.revisions?.[0]?.revid !== web.revision) throw new Error(`Wikisource: revision ${web.revision} is not of "${web.title}"`);
-    const text = page.revisions[0].slots.main.content;
-    writeFileSync(file, JSON.stringify({ title: page.title, revision: web.revision, text }));
+    const read = async ({ title, revision }) => {
+      const body = new URLSearchParams({ action: 'query', prop: 'revisions', revids: String(revision), rvprop: 'ids|content', rvslots: 'main', format: 'json', formatversion: '2' });
+      const r = await fetch(API, { method: 'POST', headers: UA, body, signal: AbortSignal.timeout(60000) });
+      if (!r.ok) throw new Error(`Wikisource: HTTP ${r.status}`);
+      const page = (await r.json()).query?.pages?.[0];
+      if (page?.title !== title || page.revisions?.[0]?.revid !== revision) throw new Error(`Wikisource: revision ${revision} is not of "${title}"`);
+      return { title, revision, text: page.revisions[0].slots.main.content };
+    };
+    const first = await read(web), more = [];
+    for (const p of web.more || []) { await new Promise(r => setTimeout(r, 1000)); more.push(await read(p)); }
+    writeFileSync(file, JSON.stringify({ ...first, ...(more.length ? { more } : {}) }));
     return readFileSync(file, 'utf8');
   }
   const r = await fetch(web.url, { headers: UA, signal: AbortSignal.timeout(60000) });
@@ -174,7 +190,15 @@ async function fetched(web, file, refresh) {
 export function textOf(web, raw) {
   if (web.site === 'frus') return frusText(raw, web.document);
   if (web.site === 'nara') return naraText(raw);
-  if (web.site === 'wikisource') return wikisourcePageText(JSON.parse(raw).text);
+  if (web.site === 'wikisource') {
+    const page = JSON.parse(raw), more = page.more || [];
+    // (the pages kept must be the entry's, first and after it, each at its revision)
+    const want = [{ title: web.title, revision: web.revision }, ...(web.more || [])];
+    const got = [page, ...more];
+    if (got.length !== want.length || want.some((w, i) => got[i].title !== w.title || got[i].revision !== w.revision)) throw new Error('Wikisource: the pages kept are not the entry’s (read them again: --refresh)');
+    const texts = got.map(p => wikisourcePageText(p.text, { marks: web.marks }).text.trim());
+    return { text: `${texts.join('\n\n')}\n`, left: [] };
+  }
   throw new Error(`web.site "${web.site}" is not one this reader knows (frus, nara, wikisource)`);
 }
 

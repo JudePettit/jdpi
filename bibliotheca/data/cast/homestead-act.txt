@@ -1,0 +1,17 @@
+The Homestead Act (20 May 1862): the cast — 1 names the lake does not know, seen at least twice (Wikidata: 0 requests, 11 answers from the cache)
+  resolved 1 into 1 records: 0 auto (fed to the lake), 1 review (fed once a human flips them); 0 unresolved; 0 skipped by the overrides
+  threshold 0.75; 0 overrides; era 1857–1863, names bound to 1863 (1862 for a name only a note uses)
+
+Auto: fed to the lake: 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Review: not fed until a human flips them (overrides): 1
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.72  Q282028    polity                   SEC (7)                                         Seč — town in the Czech Republic
+        the name is its label; undated; 25 sitelinks; 7 mentions; next: Q159334 secondary school; held: a one-word name for an item known to 25 sites
+
+Book-only names: 0, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+
+Skipped by the overrides: 0
+
+Unresolved: 0

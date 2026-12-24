@@ -1,0 +1,46 @@
+{
+ "slug": "marbury-v-madison",
+ "built": "2026-12-23",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "marbury-marshall-inman",
+   "place": "front",
+   "file": "File:John Marshall by Henry Inman, 1832.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:John_Marshall_by_Henry_Inman,_1832.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/John_Marshall_by_Henry_Inman%2C_1832.jpg/500px-John_Marshall_by_Henry_Inman%2C_1832.jpg",
+   "width": 500,
+   "height": 619,
+   "title": "John Marshall .",
+   "author": "Henry Inman",
+   "date": "1832",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Henry Inman",
+     "year": 1846,
+     "source": "https://www.wikidata.org/wiki/Q3132855"
+    }
+   ],
+   "bytes": 51499,
+   "read": "2026-12-23",
+   "alt": "Henry Inman’s oil portrait of Chief Justice John Marshall, painted in 1832: an old man with white hair, seated half-length and turned to the left, in a black coat and white neckcloth, his right hand resting on a closed book bound in brown leather, a red chair-back at the lower left and a dark brown ground",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     55,
+     1.14
+    ],
+    "seconds": 24
+   }
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+Plessy v. Ferguson (1896): the Opinion of the Court and Justice Harlan’s Dissent: the cast — 52 names the lake does not know, seen at least twice (Wikidata: 0 requests, 465 answers from the cache)
+  resolved 43 into 42 records: 25 auto (fed to the lake), 17 review (fed once a human flips them); 5 unresolved; 4 skipped by the overrides
+  threshold 0.75; 20 overrides; era 1890–1896, names bound to 1896 (1896 for a name only a note uses)
+
+Auto: fed to the lake: 25
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.91  Q1588      polity       1812–       Louisiana (13) + State of Louisiana             Louisiana — state of the United States of America
+  0.64  Q188116    null                     Fourteenth Amendment (11)                       Fourteenth Amendment to the United States Constitution — 1868 amendment addressing citizenship rig
+  0.86  Q1494      polity       1817–       Mississippi (6)                                 Mississippi — state of the United States of America
+  0.87  Q1603      polity       1792–       Kentucky (4)                                    Kentucky — state of the United States of America
+  0.63  Q175613    null                     Thirteenth Amendment (3)                        Thirteenth Amendment to the United States Constitution — 1865 Reconstruction amendment abolishing 
+  0.86  Q1371      polity       1863–       West Virginia (3)                               West Virginia — state of the United States of America
+  0.85  Q100       polity       1630–       Boston (2)                                      Boston — capital city of the U.S. state of Massachusetts and seat of Suffolk County
+  0.50  Q1587475   person       1813–1892   Bradley (2)                                     Joseph P. Bradley — Associate Justice of the US Supreme Court (1813–1892)
+  0.85  Q99        polity       1850–       California (2)                                  California — state of the United States of America
+  0.48  Q3551781   null         1790–       District of Columbia (2)                        District of Columbia — federal district of the United States of America, containing the capital ci
+  0.56  Q19046630  null                     Gibson v. Mississippi (2)                       Gibson v. Mississippi
+  0.80  Q1415      polity       1816–       Indiana (2)                                     Indiana — state of the United States of America
+  0.82  Q1166      polity       1837–       Michigan (2)                                    Michigan — state of the United States of America
+  0.56  Q19070178  null                     Neal v. Delaware (2)                            Neal v. Delaware — United States Supreme Court case
+  0.34  Q7539010   null                     Slaughterhouse Cases (2)                        Slaughter-House Cases — United States Supreme Court case
+  0.57  Q174168    null                     Strauder v. West Virginia (2)                   Strauder v. West Virginia — legal case
+  0.89  Q1509      polity       1796–       Tennessee (2)                                   Tennessee — state of the United States of America
+  0.51  Q30        polity       1776–       Union (2)                                       United States — country located primarily in North America
+  0.56  Q19048810  null                     Virginia v. Rives (2)                           Virginia v. Rives — 1880 United States Supreme Court case
+  0.54  Q5124539   null                     Civil Rights Cases (1)                          Civil Rights Cases — group of United States Supreme Court cases
+  0.37  Q690462    null         1857–       Dred Scott Case (1)                             Dred Scott v. Sandford — 1857 U.S. Supreme Court case on the citizenship of African-Americans
+  0.52  Q19098473  null                     Ex parte Virginia (1)                           Ex Parte Virginia — United States Supreme Court case
+  0.51  Q191614    null                     Fifteenth Amendment (1)                         Fifteenth Amendment to the United States Constitution — 1870 amendment prohibiting denial of votin
+  0.30  Q19020480  null                     Hall v. De Cuir (1)                             Hall v. Decuir — United States Supreme Court case
+  0.53  Q8053516   null         1886–       Yick Wo v. Hopkins (1)                          Yick Wo v. Hopkins — 1886 United States Supreme Court case
+
+Review: not fed until a human flips them (overrides): 17
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.57  Q403       polity       780–        Rep (6)                                         Serbia — country in Southeast Europe
+        only the start of its name matches; 780–, in the era 1890–1896; 351 sitelinks; 6 mentions; next: Q419 Peru; held: only the start of its name matches; Q419 Peru is close behind
+  0.64  Q730310    person       1786–1854   Wall (5)                                        Nathaniel Wolff Wallich — surgeon and botanist of Danish origin who worked in India (1786-1854)
+        only the start of its name matches; 1786–1854, before the era; 28 sitelinks; 5 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 28 sites
+  0.70  Q155       polity       1822–       Fed (4)                                         Brazil — country in South America
+        only the start of its name matches; 1822–, in the era 1890–1896; 387 sitelinks; 4 mentions; no other candidate; held: only the start of its name matches
+  0.66  Q309331    organisation 1870–       Ohio St (4)                                     Ohio State University — public research university in Columbus, Ohio, United States
+        only the start of its name matches; 1870–, in the era 1890–1896; 56 sitelinks; 4 mentions; no other candidate; held: only the start of its name matches
+  0.84  Q1370      polity       1788–       Virginia (4)                                    Virginia — state of the United States of America
+        the name is its label; 1788–, in the era 1890–1896; 235 sitelinks; 4 mentions; next: Q1371 West Virginia; held: the book's longer names give "Virginia" to Q1371 West Virginia (West Virginia) and Q174168 Strauder v. West Virginia (Strauder v. West Virginia) and Q19048810 Virginia v. Rives (Virginia v. Rives) and Q19098473 Ex Parte Virginia (Ex parte Virginia)
+  0.72  Q8733      war          1636–1912   Chinese (3)                                     Qing dynasty — Manchu-led dynasty of China (1644–1912)
+        the name is one word of its name; 1636–1636, before the era; 156 sitelinks; 3 mentions; no other candidate
+  0.70  Q1700207   person       1790–1866   Gibson (3)                                      John Gibson — Welsh sculptor (1790-1866)
+        the name is one of its aliases; 1790–1866, before the era; 15 sitelinks; 3 mentions; next: Q130563706 Anne Campbell Gibson; held: a one-word name for an item known to 15 sites
+  0.70  Q1464509   organisation 1861–       National (3)                                    National Gallery of Victoria — art museum in Melbourne, Australia
+        the name is one word of its name; 1861–, in the era 1890–1896; 31 sitelinks; 3 mentions; no other candidate; held: a one-word name for an item known to 31 sites
+  0.56  Q912292    place                    Thus (3)                                        Thusy — commune in Haute-Savoie, France
+        only the start of its name matches; undated; 38 sitelinks; 3 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 38 sites
+  0.65  Q2076243   polity                   Collins (2)                                     Collins — city in Covington County, Mississippi, United States
+        the name is its label; undated; 39 sitelinks; 2 mentions; next: Q2623883 William Collins; held: a one-word name for an item known to 39 sites
+  0.74  Q108282516 person       1807–       Gallagher (2)                                   Gallagher — portrait painter
+        the name is its label; 1807–1897, in the era 1890–1896; 0 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 0 sites
+  0.61  Q49372     place                    Jones (2)                                       Jones — municipality of the Philippines in the province of Isabela
+        the name is its label; undated; 22 sitelinks; 2 mentions; next: Q1743855 Thomas Jones; held: Q1743855 Thomas Jones is close behind; a one-word name for an item known to 22 sites
+  0.75  Q16563     polity       1819–       Memphis (2)                                     Memphis — city in and county seat of Shelby County, Tennessee, United States
+        the name is its label; 1819–, in the era 1890–1896; 141 sitelinks; 2 mentions; next: Q5715 Memphis; held: Q5715 Memphis is close behind
+  0.70  Q947115    polity       1785–       Monroe (2)                                      Monroe — parish seat of Ouachita Parish, Louisiana, United States
+        the name is its label; 1785–, in the era 1890–1896; 47 sitelinks; 2 mentions; next: Q995533 Monroe; held: Q995533 Monroe is close behind
+  0.62  Q1002906   place                    Rives (2)                                       Rives — commune in Isère, France
+        the name is its label; undated; 40 sitelinks; 2 mentions; next: Q260847 Rives; held: Q260847 Rives is close behind
+  0.61  Q656       place        1703–       St (2)                                          Saint Petersburg — federal city and former capital of Russia
+        the name is one word of its name; 1703–, in the era 1890–1896; 273 sitelinks; 2 mentions; next: Q1754 Stockholm; held: Q1754 Stockholm is close behind
+  0.51  Q17        polity       660 BC–     Stat (2)                                        Japan — island country in East Asia
+        only the start of its name matches; 660 BC–, in the era 1890–1896; 419 sitelinks; 2 mentions; next: Q99 California; held: only the start of its name matches; Q99 California is close behind
+
+Book-only names: 4, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Fourteenth Amendment": 'Q188116', // Fourteenth Amendment to the United States Constitution (in the shelf)
+  "Bradley": 'Q1587475', // Joseph P. Bradley (in the shelf)
+  "Slaughterhouse Cases": 'Q7539010', // Slaughter-House Cases (in the shelf)
+  "Union": 'Q30', // United States (in the shelf)
+
+Skipped by the overrides: 4
+  "Brown" (2) → Q49114 Brown University: the heading’s “MR. JUSTICE BROWN” and the party of Railroad Company v. Brown: two men under one name, not Brown University; left plain (23 December 2026)
+  "Delaware" (2) → Q1393 Delaware: stands only in “Neal v. Delaware”, which is placed whole (23 December 2026)
+  "District" (2) → Q61 Washington, D.C.: the run’s cut of “District of Columbia”, which is placed whole (23 December 2026)
+  "Louisville" (2) → Q43668 Louisville: the railway company of “Louisville, New Orleans &c. Railway v. Mississippi”, a party, not the city (23 December 2026)
+
+Unresolved: 5
+  "MR" (3): no candidate fits: Q1025 Mauritania (first dated 1960, after 1896); Q1027 Mauritius (first dated 1968, after 1896); Q533384 Reformist Movement (first dated 2002, after 1896)
+        c01-p01: [MR]. JUSTICE BROWN, after stating the case, deli…
+  "American" (2): no candidate fits: Q32396 American Airlines (first dated 1926, after 1896)
+        c02-p16: …ch added greatly to the dignity and glory of [American] citizenship and to the security of personal …
+  "Bush" (2): no candidate fits: Q207 George W. Bush (first dated 1946, after 1896)
+        c01-p21: …00 U.S. 313; Neal v. Delaware, 103 U.S. 370; [Bush] v. Kentucky, 107 U.S. 110; Gibson v. Mississ…
+  "Neal" (2): no candidate fits: Q312853 Neal Stephenson (first dated 1959, after 1896); Q445125 Neal McDonough (first dated 1966, after 1896); Q928022 Neal H. Moritz (first dated 1959, after 1896)
+        c01-p21: …r of cases. Virginia v. Rives, 100 U.S. 313; [Neal] v. Delaware, 103 U.S. 370; Bush v. Kentucky,…
+  "Strauder" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p21: …een frequently drawn by this court. Thus, in [Strauder] v. West Virginia, 100 U.S. 303, it was held …

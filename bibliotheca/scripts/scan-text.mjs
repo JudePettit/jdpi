@@ -406,6 +406,19 @@ export function sourceOf(pages, problems = []) {
      fix        [[find, replace, count = 1]]: the slips left, put right in the text written; find a string or, for a
                 misreading the OCR makes throughout, a regexp with no groups; a note the list parts from another, or
                 a mark it gives back, is "[*]", and the notes are numbered again after (renumber())
+   And, for a book set as the Spirit of Laws is (the Colonial Press edition of 1900, step 8 of 24 December 2026; each
+   is described where it acts):
+     lettered   true: the notes are marked with letters, a, b, c … through each Book, not figures (LETTER, below)
+     columns    true: the notes stand in two columns under the text, read down the left one, then down the right
+     witnessPages, marksWitness: the witness's own hOCR read too, those of its pages, for the marks the scan lost
+     headLine   a regexp for a line that opens a heading however it is set (a chapter's number and dash as the OCR
+                reads them, "3-—", "_2.—"); capsLine true: a line in capitals is a heading's; keepCase true: the
+                headings keep their case (a word broken at a heading's line end is one word)
+     signature  a regexp for the sheet's signature at a page's foot ("Vol. I.—5"), dropped from the notes' line
+     dropCaps   true: a chapter's first paragraph, read as two beside its drop capital, is one again
+     dropNotes  a regexp for the notes that are not the work's (the edition's "—Ed." notes), left out with their marks;
+                edStart { page: [words, …] }: the words that open such a note where the OCR ran it on from one of the
+                work's own, so that only the editor's words from there go
    What it does:
    1. reads the hOCR page by page: what is not the text goes (the furniture, specks the OCR read as letters); the notes are
       the small lines at the page's foot, from the first that opens on a mark (the superior figure or sign, as the OCR
@@ -447,7 +460,41 @@ export const scribble = t => {
   const real = t.split(/\s+/).filter(w => /^[(“‘"']?(?:\p{L}{3,}|£?\d[\d,.]*)[.,;:)’”"']*$/u.test(w)).length;
   return real <= 1;
 };
-export function ocrPages(pages, ranges, { cut = null, furniture = [], scribbles = false } = {}) {
+// `lettered` (the Spirit of Laws, the Colonial Press edition of 1900, step 8 of 24 December 2026): the notes are marked
+// with letters, a, b, c … through each Book, as the OCR reads them glued to the next word or alone ("a“I have", "gThe");
+// a note opens on a line set in from its column's margin whose first token is such a letter. `columns`: the notes are
+// set in two columns under the text, which the OCR reads across as one line; each line is parted at the gutter, and
+// a run of such lines is read down the left column, then down the right (a note set the whole width keeps its place).
+const LETTER = /^([a-z])(?:$|(?=[“‘"'*(\p{Lu}]))/u;
+function misread(words) {
+  let ws = words;
+  while (ws.length > 1 && /^[^\p{L}\p{N}]{1,2}$/u.test(ws[0].t)) ws = ws.slice(1);
+  const f = ws[0].t;
+  if (/^[^\p{L}]{0,2}\d\p{Lu}\p{Ll}/u.test(f)) return [{ ...ws[0], t: '?' }, { ...ws[0], t: f.replace(/^[^\p{L}]*\d/u, '') }, ...ws.slice(1)];
+  if (ws.length > 1 && /^\p{Lu}\p{Ll}/u.test(ws[1].t) && /^[^\s]{1,2}$/u.test(f) && !/^(?:A|I|O|An|In|On|At|As|Is|It|If|Of|Or|So|To|No|He|We|My|Be|By|Do|Go|Me|Up|Us|Mr|St|Dr)$/.test(f)) return [{ ...ws[0], t: '?' }, ...ws.slice(1)];
+  return null;
+}
+function inColumns(lines, L, R, W) {
+  const mid = (L + R) / 2, out = [];
+  let run = null;
+  const flush = () => { if (run) out.push(...run.left, ...run.right); run = null; };
+  for (const l of lines) {
+    const ws = l.words, part = (w, col) => ({ ...l, words: w, bbox: [w[0].b[0], l.bbox[1], w.at(-1).b[2], l.bbox[3]], col });
+    let k = -1;
+    for (let i = 1; i < ws.length; i++) if (ws[i - 1].b[2] < mid + 0.03 * W && ws[i].b[0] > mid - 0.01 * W && ws[i].b[0] - ws[i - 1].b[2] > 0.03 * W) { k = i; break; }
+    let left = null, right = null;
+    if (k > 0) { left = part(ws.slice(0, k), 0); right = part(ws.slice(k), 1); }
+    else if (l.bbox[0] > mid - 0.01 * W) right = part(ws, 1);
+    else if (l.bbox[2] < mid + 0.03 * W) left = part(ws, 0);
+    else { flush(); out.push({ ...l, col: -1 }); continue; }
+    run ||= { left: [], right: [] };
+    if (left) run.left.push(left);
+    if (right) run.right.push(right);
+  }
+  flush();
+  return out;
+}
+export function ocrPages(pages, ranges, { cut = null, furniture = [], scribbles = false, columns = false, lettered = false, headLine = null, capsLine = false, signature = null } = {}) {
   const sel = [];
   for (const [a, b] of ranges) sel.push(...pages.slice(a, b + 1));
   const med = median(sel.flatMap(pg => pg.lines.filter(l => l.words.length >= 4).map(l => l.size)));
@@ -478,7 +525,16 @@ export function ocrPages(pages, ranges, { cut = null, furniture = [], scribbles 
       const m = l.words[0]?.t.match(/^([*«†‡])(\p{L}\S*)$/u);
       if (m) l.words.splice(0, 1, { ...l.words[0], t: m[1] }, { ...l.words[0], t: m[2] });
     }
-    let lines = whole.filter(l => {
+    // (`signature`: the sheet's signature at a page's foot, "Vol. I.—5", which the OCR reads into the notes' line beside
+    // it: its two or three words go wherever they stand)
+    if (signature) for (const l of whole) {
+      for (let i = 0; i < l.words.length; i++) for (const k of [3, 2]) {
+        const t = l.words.slice(i, i + k).map(w => w.t).join(' ');
+        if (i + k <= l.words.length && signature.test(t)) { dropped.push(t); l.words.splice(i, k); break; }
+      }
+      if (l.words.length) l.bbox = [Math.min(...l.words.map(w => w.b[0])), l.bbox[1], Math.max(...l.words.map(w => w.b[2])), l.bbox[3]];
+    }
+    let lines = whole.filter(l => l.words.length).filter(l => {
       // specks and stamps: lines far smaller than the type, or the printing's own lines (furniture)
       if ((l.size < 0.45 * med && l.words.length < 4) || furn(l) || (scribbles && scribble(lineText(l)))) { dropped.push(lineText(l)); return false; }
       return true;
@@ -508,7 +564,8 @@ export function ocrPages(pages, ranges, { cut = null, furniture = [], scribbles 
     // line of a few words opening on a mark counts as small whatever size the OCR gives it: "3 Pp. 593 seq.")
     // (a figure or an "I" opening a line is a mark only before what opens a note: a capital, a page, a numeral, a
     // quotation; not "I have two items", "10 lbs. of yarn")
-    const marked = l => MARKISH.test(markOf(l.words[0].t)) && (!/^(?:\d|I$)/.test(markOf(l.words[0].t)) || /^(?:\p{Lu}|[ivx]+\.|pp?\.|[(“‘\d])/u.test(l.words[1]?.t || 'X'));
+    const marked = lettered ? l => LETTER.test(l.words[0].t)
+      : l => MARKISH.test(markOf(l.words[0].t)) && (!/^(?:\d|I$)/.test(markOf(l.words[0].t)) || /^(?:\p{Lu}|[ivx]+\.|pp?\.|[(“‘\d])/u.test(l.words[1]?.t || 'X'));
     let r = lines.length;
     while (r > 0 && (lines[r - 1].size < small || (lines[r - 1].words.length <= 5 && marked(lines[r - 1])))) r--;
     if (!lines.slice(r).some(l => l.size < small)) r = lines.length;
@@ -517,30 +574,62 @@ export function ocrPages(pages, ranges, { cut = null, furniture = [], scribbles 
       const gap = lines[k].bbox[1] - lines[k - 1].bbox[1];
       if (gap >= 1.45 * pitch || marked(lines[k])) { s = k; break; }
     }
+    // (lettered: the book sets nothing of its text small at the foot, so the small run is the notes, from its first line)
+    if (lettered && r < lines.length) s = Math.max(r, 1);
     // a run that opens on no mark carries on a note of the page before, if that one was left open (it stopped short of
     // a stop); otherwise it is the text's, set small (a table, a passage in smaller type at the foot), and the notes
     // begin at the first line of it that opens on a mark, if any does
-    if (s < lines.length && !marked(lines[s]) && !open) {
+    if (!lettered && s < lines.length && !marked(lines[s]) && !open) {
       let m = s + 1;
       while (m < lines.length && !marked(lines[m])) m++;
       s = m;
     }
-    const bodyLines = lines.slice(0, s), noteLines = lines.slice(s);
+    const bodyLines = lines.slice(0, s);
+    let noteLines = lines.slice(s);
     const wide = bodyLines.filter(l => l.words.length >= 5);
     const L = median((wide.length ? wide : bodyLines).map(l => l.bbox[0])), R = median((wide.length ? wide : bodyLines).map(l => l.bbox[2])), W = Math.max(1, R - L);
+    if (columns) noteLines = inColumns(noteLines, L, R, W);
     const body = bodyLines.map((l, i) => {
       const ind = l.bbox[0] - L, sh = R - l.bbox[2];
       // a row of a table: three or more words in two or more columns, the gaps between them far wider than a space
       const gaps = l.words.slice(1).map((w, k) => w.b[0] - l.words[k].b[2]);
       const space = median(gaps), wideGaps = gaps.filter(g => g > Math.max(3 * space, 0.05 * W)).length;
-      const kind = wideGaps >= 2 && l.words.length >= 3 ? 'row'
+      // (`headLine`: a line that opens a heading however it is set, "2.—Of the Republican Government, and the Laws in
+      // relation", set the measure's width with the rest of the heading centred under it)
+      // (`capsLine`: a line in capitals, two words or more or one of three letters or more, and no small letter, is a
+      // heading's too, "OF LAWS DIRECTLY DERIVED FROM THE", a Book's title set the measure's width, and its last "MATE")
+      const kind = (headLine && headLine.test(lineText(l).trim())) || (capsLine && (l.words.length >= 2 ? /\p{Lu}{2}/u : /^\p{Lu}{3,}[.,]?$/u).test(lineText(l)) && !/\p{Ll}/u.test(lineText(l))) ? 'center'
+        : wideGaps >= 2 && l.words.length >= 3 ? 'row'
         : ind > 0.06 * W && sh > 0.06 * W && Math.abs(ind - sh) < 0.25 * W ? 'center'
           : ind > 0.3 * W && sh < 0.06 * W ? 'right' : 'text';
       return { words: l.words, kind, x0: l.bbox[0], x1: l.bbox[2], y: l.bbox[1], base: l.base, size: l.size, ind, sh, W, at: i };
     });
     // the notes, each opening on a mark set in from the notes' margin; lines before the first carry on the last page's
-    const nL = Math.min(...noteLines.map(l => l.bbox[0]));
+    // (lettered: the notes share the text's margin, which counts too where a page has a single note line to measure by)
+    const nL = Math.min(...noteLines.map(l => l.bbox[0]), lettered ? L : Infinity);
     const notes = [];
+    if (lettered) {
+      // a note opens on a letter, on a line set in from its column's margin (the notes' own, for the left column and a
+      // line set the whole width); the letter glued to the word after it is parted from it
+      const right = Math.min(...noteLines.filter(l => l.col === 1).map(l => l.bbox[0]));
+      for (const l0 of noteLines) {
+        const m = l0.words[0].t.match(LETTER);
+        const indented = l0.bbox[0] - (l0.col === 1 ? right : nL) > 0.012 * W;
+        if (m && indented && (l0.words.length > 1 || m[0].length < l0.words[0].t.length)) {
+          const l = m[0].length < l0.words[0].t.length ? { ...l0, words: [{ ...l0.words[0], t: m[1] }, { ...l0.words[0], t: l0.words[0].t.slice(1) }, ...l0.words.slice(1)] } : l0;
+          notes.push({ cont: false, label: m[1], lines: [l] });
+        } else if (indented && misread(l0.words)) {
+          // (a line set in opens a note too where its first word is a misread letter before a capital, "rv The king",
+          // "Ss Continuation", "_ 6The informers": the misreading goes, the letter is the one after the note before's,
+          // ocrText)
+          notes.push({ cont: false, label: '?', lines: [{ ...l0, words: misread(l0.words) }] });
+        } else if (notes.length) notes.at(-1).lines.push(l0);
+        else notes.push({ cont: true, label: null, lines: [l0] });
+      }
+      if (notes.length) open = !/[.!?)\]”’]$|[.:]—$/.test(lineText(notes.at(-1).lines.at(-1)).trim()) || /[-¬]$/.test(lineText(notes.at(-1).lines.at(-1)));
+      else if (bodyLines.length) open = false;
+      return { p: pg.p, body, notes, dropped, W, size: med, pitch };
+    }
     // short notes set side by side on one line ("1 Ibid., pp. 591 seq. 2 Ibid., p. 556."): a line apiece, where a mark
     // follows a stop and comes before a capital or a page
     const lineUp = [];
@@ -696,16 +785,68 @@ function markCandidates(toks) {
   return out;
 }
 
+/** The candidates for a page's letter marks (`lettered`), in reading order: [{ tok, strong, cut, mark }]. The OCR reads
+    a raised letter as a letter or a sign set against the word or its stop ("laws.¢", "beard.b", "permit,d", "China:e"),
+    or alone ("Boyer t and"); a letter glued to a word with no stop between is a mark only where the shelf knows the
+    word without it and not with it. `hinted`: the token was named in `marks`, so its last sign is the mark. */
+export function letterMarks(toks, known, hinted = false, wFor = new Map()) {
+  const out = [];
+  for (const x of toks) {
+    const t = x.t, n = out.length;
+    let m;
+    if ((m = t.match(/^(.*[\p{L}\p{N}][’”'")\]]?[.,;:!?][’”'")\]]?)([a-z¢©@«°^*§])$/u))) out.push({ tok: x, strong: true, cut: m[1], mark: m[2] });
+    else if ((m = t.match(/^(.*\p{L}[”")\]])([a-z¢©@«°^*§])$/u))) out.push({ tok: x, strong: true, cut: m[1], mark: m[2] });
+    else if (/^[b-zA-Z¢©@«°^*§]$/u.test(t) && !/^[AIO]$/.test(t)) out.push({ tok: x, strong: x.raised, cut: '', mark: t.toLowerCase() });
+    else if ((m = t.match(/^(.*\p{L}{2})([a-z¢©@«°^*§])([.,;:]?)$/u)) && (hinted || (!known(t) && known(m[1])))) out.push({ tok: x, strong: false, cut: m[1] + m[3], mark: m[2] });
+    else if (hinted) out.push({ tok: x, strong: false, cut: t.slice(0, -1), mark: t.slice(-1) });
+    // (none in the scan's reading: the witness's, where it reads the token as the same word with a mark at its end,
+    // "forests,^" for "forests,’", "permit,d" for "permit,", "Hobbesc" for "Hobbese": a letter glued to the word only
+    // where the shelf knows the word without it and not with it; the scan's own sign where the mark stood goes)
+    const w = wFor.get(x.i);
+    const wm = out.length === n && w && w !== t && w.match(/^(.*[\p{L}.,;:”)])([a-z]|[^\s\p{L}\p{N}.,;:'"’”‘“()\-—]{1,2})$/u);
+    if (wm && letters(wm[1])) {
+      const core = wm[1], letter = /^[a-z]$/.test(wm[2]), same = letters(t) === letters(core);
+      const glued = letter && !/[.,;:”)]$/.test(core);
+      const ok = glued ? known(core) && !known(w) && (same || (letters(t).length === letters(w).length && letters(t).slice(0, -1) === letters(core))) : same;
+      if (ok) {
+        let cut = same ? t : t.slice(0, -1);
+        while (same && cut.length > core.length && /[’'”"^*°]$/u.test(cut) && !core.endsWith(cut.slice(-1))) cut = cut.slice(0, -1);
+        out.push({ tok: x, strong: !glued, cut, mark: letter ? wm[2] : '*', witness: w });
+      }
+    }
+  }
+  return out;
+}
+
 /** The text of a scan with no transcription (see above): { text, problems, stats }. `known(word)` says whether the shelf
     has a word; `restart(heading)` whether a heading opens a chapter (where the notes' numbers start again at 1). */
-export function ocrText(pages, s, { witness = null, known = () => false, restart = () => true, log = [] } = {}) {
+export function ocrText(pages, s, { witness = null, known = () => false, restart = () => true, log = [], raw = false, marksWitness = null } = {}) {
   const problems = [];
   const ranges = s.pages.split(',').map(r => r.split('-').map(Number));
-  const laid = ocrPages(pages, ranges, { cut: s.cut, furniture: s.furniture || [], scribbles: s.scribbles });
-  for (const pg of laid) for (const d of pg.dropped) log.push(`p${pg.p}: furniture "${d}"`);
+  // (lettered, with `marksWitness`: the witness's tokens as its own scan lays them out, in the same order; a mark the
+  // scan lost or misread may be one the witness read, "permit," against "permit,^": each token's reading in the witness)
+  const wFor = new Map();
+  if (s.lettered && marksWitness && !raw) {
+    const mine = ocrText(pages, s, { raw: true, known });
+    for (const op of align(mine.map(x => key(x.t).toLowerCase()), marksWitness.map(x => key(x.t).toLowerCase()))) {
+      if (op.op === 'eq' || op.i1 - op.i0 === op.j1 - op.j0) for (let i = op.i0; i < op.i1; i++) wFor.set(mine[i].i, marksWitness[op.j0 + i - op.i0].t);
+    }
+  }
+  const laid = ocrPages(pages, ranges, { cut: s.cut, furniture: s.furniture || [], scribbles: s.scribbles, columns: s.columns, lettered: s.lettered, headLine: s.headLine, capsLine: s.capsLine, signature: s.signature });
+  if (!raw) for (const pg of laid) for (const d of pg.dropped) log.push(`p${pg.p}: furniture "${d}"`);
+  // (lettered: a note's letter the OCR misread, set right by the letters before and after it, which run a, b, c …)
+  if (s.lettered) {
+    const all = laid.flatMap(pg => pg.notes.filter(n => !n.cont)), succ = c => (c === 'z' ? 'a' : String.fromCharCode(c.charCodeAt(0) + 1));
+    all.forEach((n, i) => {
+      const prev = all[i - 1]?.label, next = all[i + 1]?.label;
+      if (!prev || !/^[a-z]$/.test(prev) || n.label === succ(prev) || n.label === 'a') return;
+      if (n.label === '?' || (next && /^[a-z]$/.test(next) && succ(succ(prev)) === next)) { if (!raw) log.push(`note "${n.label}" read as "${succ(prev)}": ${n.lines[0].words.map(w => w.t).join(" ").slice(0, 50)}`); n.label = succ(prev); }
+    });
+  }
   // how this book writes its compounds, from its own lines (a word whole on a line), for joinBroken
   for (const pg of laid) for (const l of [...pg.body, ...pg.notes.flatMap(n => n.lines)]) l.words.slice(0, -1).forEach(w => countForm(w.t));
-  const tok = (w, p, l) => ({ t: w.t, c: w.conf ?? 100, p, raised: Boolean(w.b && l.base && l.size && w.b[3] < l.base - 0.3 * l.size && w.b[3] - w.b[1] < 0.75 * l.size) });
+  let serial = 0;
+  const tok = (w, p, l) => ({ i: serial++, t: w.t, c: w.conf ?? 100, p, raised: Boolean(w.b && l.base && l.size && w.b[3] < l.base - 0.3 * l.size && w.b[3] - w.b[1] < 0.75 * l.size) });
   const append = (blk, l, p) => {
     for (const [i, w] of l.words.entries()) {
       const x = tok(w, p, l), last = blk.toks.at(-1);
@@ -723,8 +864,14 @@ export function ocrText(pages, s, { witness = null, known = () => false, restart
         const prev = pg.body[i - 1];
         // (`headGap`: how far apart, in lines, a heading's lines may stand, its number and its title: 1.6 unless the book
         // sets them wider, "CHAPTER I" over "RETURN VALUE")
-        if (cur?.kind === 'h' && cur.page === pg.p && prev?.kind === 'center' && l.y - prev.y <= (s.headGap || 1.6) * pg.pitch) cur.lines.push(l.words.map(w => w.t).join(' '));
-        else blocks.push((cur = { kind: 'h', page: pg.p, lines: [l.words.map(w => w.t).join(' ')], toks: [] }));
+        // (a line that opens a heading, `headLine`, opens one whatever stands above it)
+        if (cur?.kind === 'h' && cur.page === pg.p && prev?.kind === 'center' && l.y - prev.y <= (s.headGap || 1.6) * pg.pitch && !s.headLine?.test(lineText(l).trim())) {
+          // (keepCase: a word of a heading broken at the line's end, "PRIN-" over "CIPLE", "culti-" over "vate", is one word)
+          const t = l.words.map(w => w.t).join(' '), last = cur.lines.length - 1;
+          if (s.keepCase && (/\p{Lu}{2}-$/u.test(cur.lines[last]) && /^\p{Lu}{2}/u.test(t) || /\p{Ll}{2}-$/u.test(cur.lines[last]) && /^\p{Ll}{2}/u.test(t))) cur.lines[last] = cur.lines[last].slice(0, -1) + t;
+          else cur.lines.push(t);
+        }
+        else blocks.push((cur = { kind: 'h', page: pg.p, lines: [l.words.map(w => w.t).join(' ')], toks: [], at: pageToks.length }));
         prevShort = true;
         return;
       }
@@ -754,7 +901,7 @@ export function ocrText(pages, s, { witness = null, known = () => false, restart
       n.lines.forEach((l, k) => append(note, k ? l : { ...l, words: l.words.slice(1) }, pg.p));
       blocks.push(note); own.push(note); lastNote = note;
     }
-    if (!own.length) continue;
+    if (!own.length || raw) continue;
     const hint = s.marks?.[pg.p];
     let found;
     if (hint) {
@@ -772,9 +919,41 @@ export function ocrText(pages, s, { witness = null, known = () => false, restart
         }
         const k = pageToks.findIndex((x, i) => i >= from && x.t === h);
         if (k < 0) { problems.push(`page ${pg.p}: the mark "${h}" is not in the page's text`); continue; }
-        const m = markCandidates([pageToks[k]])[0] || { tok: pageToks[k], cut: pageToks[k].t.replace(/[1-9*†‡!?°t]$/u, '') };
+        const m = s.lettered ? letterMarks([pageToks[k]], known, true)[0] || { tok: pageToks[k], cut: '' }
+          : markCandidates([pageToks[k]])[0] || { tok: pageToks[k], cut: pageToks[k].t.replace(/[1-9*†‡!?°t]$/u, '') };
         found.push(m); from = k + 1;
       }
+    } else if (s.lettered) {
+      // each note's letter, in order, against the page's text: a letter after a word's stop or closing mark, one standing
+      // alone, or one glued to a word the shelf knows without it; the OCR's misreadings of the letter (a sign for it)
+      // match any note's
+      const all = letterMarks(pageToks, known, false, wFor);
+      // a heading of the page whose last word is a letter alone carries a note's mark ("OF THE CONSTITUTION OF ENGLAND g"),
+      // in its place among the text's
+      for (const head of blocks.filter(b => b.kind === 'h' && b.page === pg.p)) {
+        const last = head.lines.at(-1).split(' ');
+        if (last.length < 2 || !/^[a-zA-Z]$/.test(last.at(-1)) || /^[AIO]$/.test(last.at(-1))) continue;
+        const at = all.findIndex(m => pageToks.indexOf(m.tok) >= head.at);
+        all.splice(at < 0 ? all.length : at, 0, { head, strong: true, mark: last.at(-1).toLowerCase() });
+      }
+      // (a letter the OCR reads for another of like shape fits: "¢" or "e" for c, "g" for q, "y" for v)
+      const LIKE = { a: 'ae', b: 'bh', c: 'ceo', e: 'eco', f: 'ft', g: 'gqy', h: 'hb', i: 'ijlt', j: 'jil', l: 'lit', m: 'mn', n: 'nmur', o: 'oce', q: 'qg', r: 'rn', t: 'tif', u: 'uvn', v: 'vyu', y: 'yvg' };
+      const fits = (m, label) => m.mark === label || !/^[a-z]$/.test(m.mark) || (LIKE[label] || '').includes(m.mark);
+      // the notes matched to the marks in order, as many as can be (the longest run in common): whole, or else as far
+      // as it goes, the notes left over set after the paragraph they stand by
+      const seq = (list, whole) => {
+        const N = own.length, M = list.length, d = Array.from({ length: N + 1 }, () => new Array(M + 1).fill(0));
+        for (let i = N - 1; i >= 0; i--) for (let j = M - 1; j >= 0; j--) d[i][j] = Math.max(d[i + 1][j], d[i][j + 1], fits(list[j], own[i].label) ? 1 + d[i + 1][j + 1] : 0);
+        if (whole && d[0][0] < N) return null;
+        const out = new Array(N).fill(null);
+        for (let i = 0, j = 0; i < N && j < M;) {
+          if (fits(list[j], own[i].label) && d[i][j] === 1 + d[i + 1][j + 1]) { out[i] = list[j]; i++; j++; } else if (d[i + 1][j] >= d[i][j + 1]) i++; else j++;
+        }
+        return out;
+      };
+      const strong = all.filter(m => m.strong);
+      found = seq(strong, true) || seq(all, true) || (all.length === own.length ? all : null);
+      if (!found) { found = seq(all, false); problems.push(`page ${pg.p}: ${own.length} note${own.length > 1 ? 's' : ''} (${own.map(n => n.label).join(' ')}), ${all.length} candidate marks (${all.map(m => m.tok.t).join(' ')}): set scan.marks[${pg.p}]`); }
     } else {
       const all = markCandidates(pageToks), strong = all.filter(m => m.strong);
       // the notes' own figures, where the page's marks are figures too: each note's mark the next with its figure
@@ -792,11 +971,13 @@ export function ocrText(pages, s, { witness = null, known = () => false, restart
     }
     found.slice(0, own.length).forEach((m, i) => {
       if (!m) { own[i].unmarked = true; return; }
+      if (m.head && s.lettered) m.head.lines[m.head.lines.length - 1] = m.head.lines.at(-1).replace(/ [a-zA-Z]$/, '');
       if (m.head) { (m.head.notes ||= []).push(own[i]); own[i].placed = true; return; }
       m.tok.t = m.cut; m.tok.mark = [...(m.tok.mark || []), own[i].id]; if (!m.cut) m.tok.markOnly = true;
     });
     own.slice(found.length).forEach(n => { n.unmarked = true; });
   }
+  if (raw) return blocks.flatMap(b => b.toks);
   // the witness puts the scan's misreadings right
   blocks.forEach((b, i) => b.toks.forEach(x => { x.blk = i; }));
   const stream = blocks.flatMap(b => b.toks).filter(x => !x.markOnly && x.t);
@@ -806,23 +987,38 @@ export function ocrText(pages, s, { witness = null, known = () => false, restart
   const lines = [];
   const push = (...ls) => lines.push(...ls, '');
   const notes = new Map(blocks.filter(b => b.kind === 'note').map(b => [b.id, b]));
+  // (`dropNotes`: a regexp for notes that are not the work's and are left out with their marks, the Colonial Press
+  // edition's notes signed "—Ed.", whose writer the edition does not name; `edStart`, by page, the words that open such
+  // a note where the OCR ran it on from one of the work's own, so that only the editor's words from there go)
+  if (s.dropNotes) for (const n of notes.values()) {
+    const live = n.toks.filter(x => !x.gone);
+    if (!s.dropNotes.test(live.map(x => x.t).join(' '))) continue;
+    const at = (s.edStart?.[n.page] || []).map(w => w.split(' ')).map(ws => live.findIndex((x, i) => ws.every((w, j) => live[i + j]?.t === w))).find(i => i > 0);
+    if (at > 0) { live.slice(at).forEach(x => { x.gone = true; }); log.push(`p${n.page}: the editor's words left out of a note "${live.slice(at).map(x => x.t).join(' ')}"`); continue; }
+    n.dropped = true; log.push(`p${n.page}: note left out "${live.map(x => x.t).join(' ')}"`);
+  }
   let k = 0;
   const words = b => {
     const out = [];
     for (const x of b.toks) {
       if (!x.gone && x.t) out.push(x.t);
-      for (const id of x.mark || []) { const n = notes.get(id); n.n = ++k; out.push(`\u0001${n.n}`); }
+      for (const id of x.mark || []) { const n = notes.get(id); if (n.dropped) continue; n.n = ++k; out.push(`\u0001${n.n}`); }
     }
     return out.join(' ').replace(/ \u0001(\d+)/g, '[$1]').replace(/\u0001(\d+)/g, '[$1]');
   };
-  let opening = false, cited = [];
-  const flush = () => { for (const n of cited) push(` [${n.n}] ${words({ toks: n.toks })}`); cited = []; };
+  let opening = false, cited = [], dropped = null;
+  const flush = () => { for (const n of cited) if (!n.dropped) push(` [${n.n}] ${words({ toks: n.toks })}`); cited = []; };
   for (const b of blocks) {
-    if (b.kind === 'note') { if (b.unmarked && !b.placed) { b.n = ++k; cited.push(b); problems.push(`page ${b.page}: note "${b.label}" has no mark in the text`); } continue; }
+    if (b.kind === 'note') { if (b.unmarked && !b.placed && !b.dropped) { b.n = ++k; cited.push(b); problems.push(`page ${b.page}: note "${b.label}" has no mark in the text`); } continue; }
     flush();
     if (b.kind === 'h') {
-      const h = b.lines.map(l => l.toUpperCase());
-      push(h.join('\n'));
+      const h = b.lines.map(l => (s.keepCase ? l : l.toUpperCase()));
+      // (`headLine`: the chapter's number and dash as the OCR read them, "3-—", "7:-—", "_2.—", "g.—", "t1.—", "I.—",
+      // set as printed, "3.—", the letters it read for figures put right; a Book's numeral read with "|", "l" or "1"
+      // for I, "BOOK XxI", in capitals)
+      if (s.headLine && s.headLine.test(h[0])) h[0] = h[0].replace(/^[_—.(\s]{0,5}([\dIlgt]{1,2})[.,:]?-?—\s?/, (m, n) => `${n.replace(/[Ilt]/g, '1').replace(/g/g, '9')}.—`);
+      if (s.keepCase) h[0] = h[0].replace(/^(BOOK|CHAPTER|PART) ([IVXLivxl|1]+)$/, (m, w, n) => `${w} ${n.replace(/[|l1]/g, 'I').toUpperCase()}`);
+      push(h.join('\n')); dropped = null;
       if (restart(h[0])) k = 0;
       // a note on the heading opens the chapter, before its first paragraph
       for (const n of b.notes || []) { n.n = ++k; cited.push(n); }
@@ -830,25 +1026,44 @@ export function ocrText(pages, s, { witness = null, known = () => false, restart
       opening = true;
       continue;
     }
-    if (b.kind === 'row') { push(b.rows.map(r => r.map(c => c.filter(x => !x.gone && x.t).map(x => x.t).join(' ')).filter(Boolean).join('    ')).join('\n')); continue; }
+    if (b.kind === 'row') { dropped = null; push(b.rows.map(r => r.map(c => c.filter(x => !x.gone && x.t).map(x => x.t).join(' ')).filter(Boolean).join('    ')).join('\n')); continue; }
     // a heading set flush like a line of text (Menger's long ones) is read as a paragraph: with `restart` it still
     // opens a chapter, and the notes are numbered from 1 again
     if (s.restart && !b.right && b.toks.length <= 30 && restart(b.toks.map(x => x.t).join(' ').toUpperCase())) k = 0;
     let text = words(b);
     // the first word of a chapter set in capitals ("THERE is a phenomenon") as the word
     if (opening) text = text.replace(/^([“‘]?)(\p{Lu})(\p{Lu}+)(?=[\s,;:]+\p{Ll})/u, (m, q, a, z) => q + a + z.toLowerCase());
+    // (`dropCaps`: a chapter's first paragraph set beside a drop capital is read as two, the line or two beside the
+    // capital and the rest under it, "In" over "this sense all beings": the rest, opening in a small letter, joins it
+    // again, a word broken at the join made whole; the capital the OCR lost is the fix list's)
+    if (dropped !== null && /^\p{Ll}/u.test(text)) {
+      lines[dropped] = lines[dropped].endsWith('-') ? lines[dropped].slice(0, -1) + text : `${lines[dropped]} ${text}`;
+      dropped = null;
+      for (const x of b.toks) for (const id of x.mark || []) cited.push(notes.get(id));
+      continue;
+    }
+    dropped = opening && s.dropCaps ? lines.length : null;
     opening = false;
     push(text);
     for (const x of b.toks) for (const id of x.mark || []) cited.push(notes.get(id));
   }
   flush();
-  const text = lines.join('\n')
+  // (lettered: a mark no note was found for, left in a paragraph after a word's stop, "laws.¢", "beard.b", goes; the
+  // notes' own text keeps its letters, "cap. v")
+  // (and a mark the OCR read as a question or exclamation mark, "Libanius? says that", "Cicero! is of": one glued to a
+  // word of three letters or more, a small letter after it, unless the word is a cry or a question's, "What! because some")
+  const strays = l => (l.startsWith(' [') || /^[\p{Lu}\d]/u.test(l) && l === l.toUpperCase() ? l : l.replace(/(?<=\p{L}{3}[.,;:!?][”’]?)(?:[¢©@«°^§]|[a-z])(?=\s|$)/gu, '')
+    .replace(/(\S*\p{L}{3})[?!](?= \p{Ll})/gu, (m, w) => (/^[“‘]?(?:What|How|Alas|Why|Who|Where|Whither)$/.test(w) ? m : w)));
+  const text = (s.lettered ? lines.map(strays) : lines).join('\n')
     // the OCR's typography: doubled single quotes for double ones, quotation marks and stops spaced off their words
     .replace(/ ” (\p{L})/gu, ' “$1').replace(/‘‘|‘ ‘|``/g, '“').replace(/’’|’ ’|''/g, '”').replace(/,,/g, '“')
     // (an OCR that reads straight quotation marks sets them apart too: " free gifts " — turned and closed up, each
     // paragraph's taken in turn: one against a word's start opens, one against its end closes, one standing alone
     // does what the one before did not)
     .split('\n').map(straightQuotes).join('\n')
+    // (a trade mark sign is the OCR's reading of a smudge or a mark, never a word of a printed book: "made him™ for",
+    // "debated ™m in", "the Amymones ™w to" in the Spirit of Laws; it goes, with the letter or two it glued to itself)
+    .replace(/ ?™\p{Ll}{0,2}(?!\p{L})/gu, '')
     .replace(/([“‘(]) +(?=[\p{L}\p{N}])/gu, '$1').replace(/(?<=\S) +(?=[”;:?!)])/gu, '').replace(/(?<=[\p{L}.,!?]) ’(?=\s|$)/gu, '’')
     .replace(/(?<![\p{L}\p{N}])(?=[\dlI.,]*\d)(?=[\dlI.,]*[lI])[\dlI][\dlI.,]*(?=[a-z]?(?![\p{L}\p{N}]))/gu, m => m.replace(/[lI]/g, '1'));
   return { text, problems, stats };
@@ -906,7 +1121,9 @@ async function scanAlone(entry, { log = [] } = {}) {
   const L = entry.layout || {};
   const heads = [L.part?.heading, L.chapter?.heading, ...(L.sections || []).map(x => x.heading), ...(L.front?.pieces || []).map(x => x.heading)].filter(Boolean);
   const restart = h => (s.restart ? s.restart.test(h) : heads.some(re => re.test(h)));
-  const { text: raw, problems, stats } = ocrText(readHocr(hocr), s, { witness: src && witnessWords(src, { from: s.witnessFrom, to: s.witnessTo, drop: s.witnessDrop }), known, restart, log });
+  // (`witnessPages`, lettered: the witness's own scan read too, those pages of it, for the marks the scan lost)
+  const marksWitness = s.witnessPages ? ocrText(readHocr(await fetchTo(iaFile(s.witness, s.witnessFile, '_hocr.html'), join(CACHE, `${s.witness}_hocr.html`))), { ...s, pages: s.witnessPages, marks: null }, { raw: true, known }) : null;
+  const { text: raw, problems, stats } = ocrText(readHocr(hocr), s, { witness: src && witnessWords(src, { from: s.witnessFrom, to: s.witnessTo, drop: s.witnessDrop }), known, restart, log, marksWitness });
   let text = raw;
   // the fix list: [find, replace, count = 1], find a string or (for a misreading the OCR makes throughout, its
   // quotation marks) a regexp with no groups, replace a string

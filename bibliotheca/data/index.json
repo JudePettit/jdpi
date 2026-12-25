@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T22:29:03.121Z",
+ "generated": "2026-12-25T02:05:37.829Z",
  "books": [
   {
    "slug": "the-prince",
@@ -34,6 +34,100 @@
    "paragraphs": 2028,
    "terms": 3126,
    "generated": "2026-12-24T09:09:26.727Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "spirit-of-laws-1",
+   "title": "The Spirit of Laws, Volume I",
+   "shelf": "books",
+   "author": "Montesquieu",
+   "translator": "Thomas Nugent",
+   "year": 1748,
+   "era": [
+    1748,
+    1748
+   ],
+   "words": 154370,
+   "chapters": 389,
+   "paragraphs": 2808,
+   "terms": 3841,
+   "generated": "2026-12-25T02:05:28.502Z",
+   "set": {
+    "slug": "spirit-of-laws",
+    "title": "The Spirit of Laws",
+    "volume": 1,
+    "volumes": 2
+   },
+   "context": {
+    "kind": "sensitive",
+    "decided": "BI-32",
+    "lawChecked": null,
+    "describedAs": {
+     "text": "a theory that climate and geography shape the spirit of a people and its laws",
+     "source": {
+      "name": "English Wikipedia, The Spirit of Law",
+      "url": "https://en.wikipedia.org/wiki/The_Spirit_of_Law",
+      "read": "2026-12-24",
+      "locator": "Contributions to political sociology (how geography and climate interact with particular cultures to produce the spirit of a people) and Books XIV–XVII in its list of the Books; revision 1386961613"
+     }
+    }
+   },
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "spirit-of-laws-2",
+   "title": "The Spirit of Laws, Volume II",
+   "shelf": "books",
+   "author": "Montesquieu",
+   "translator": "Thomas Nugent",
+   "year": 1748,
+   "era": [
+    1748,
+    1748
+   ],
+   "words": 107544,
+   "chapters": 220,
+   "paragraphs": 2035,
+   "terms": 2032,
+   "generated": "2026-12-25T02:05:32.762Z",
+   "set": {
+    "slug": "spirit-of-laws",
+    "title": "The Spirit of Laws",
+    "volume": 2,
+    "volumes": 2
+   },
+   "context": {
+    "kind": "sensitive",
+    "decided": "BI-32",
+    "lawChecked": null,
+    "describedAs": {
+     "text": "a theory that climate and geography shape the spirit of a people and its laws",
+     "source": {
+      "name": "English Wikipedia, The Spirit of Law",
+      "url": "https://en.wikipedia.org/wiki/The_Spirit_of_Law",
+      "read": "2026-12-24",
+      "locator": "Contributions to political sociology (how geography and climate interact with particular cultures to produce the spirit of a people) and Books XIV–XVII in its list of the Books; revision 1386961613"
+     }
+    }
+   },
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "english-constitution",
+   "title": "The English Constitution",
+   "shelf": "books",
+   "author": "Walter Bagehot",
+   "translator": null,
+   "year": 1867,
+   "era": [
+    1865,
+    1872
+   ],
+   "words": 97213,
+   "chapters": 9,
+   "paragraphs": 437,
+   "terms": 1369,
+   "generated": "2026-12-25T02:05:36.843Z",
    "positionNone": "applies-none"
   },
   {

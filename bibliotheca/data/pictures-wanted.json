@@ -49,6 +49,30 @@
           "motion": { "kind": "pan", "from": [20, 50, 1.1], "to": [80, 50, 1.18], "seconds": 28 } }
       ]
     },
+    "spirit-of-laws-1": {
+      "pictures": [
+        { "id": "montesquieu-after-dassier", "place": "front", "file": "File:Charles Montesquieu.jpg", "basis": "pd-art",
+          "alt": "Montesquieu in profile, his grey hair curled and an ochre drape over his shoulder: a painted portrait after Jacques-Antoine Dassier",
+          "died": [{ "name": "Jacques-Antoine Dassier", "year": 1759, "source": "https://www.wikidata.org/wiki/Q3157867" }],
+          "motion": { "kind": "pan", "from": [45, 30, 1.04], "to": [40, 45, 1.14], "seconds": 24 } }
+      ]
+    },
+    "spirit-of-laws-2": {
+      "pictures": [
+        { "id": "esprit-des-loix-1749-title", "place": "front", "file": "File:Montesquieu – De l'esprit des loix, 1749 – BEIC 6817234.jpg", "basis": "pd-art",
+          "alt": "The title page of De l’Esprit des loix, tome premier, printed at Leiden in 1749: the full title, the epigraph from Ovid, “Prolem sine matre creatam”, and a library’s stamp",
+          "died": [{ "name": "Montesquieu", "year": 1755, "source": "https://www.wikidata.org/wiki/Q15975" }],
+          "motion": { "kind": "pan", "from": [50, 20, 1.04], "to": [50, 55, 1.14], "seconds": 26 } }
+      ]
+    },
+    "english-constitution": {
+      "pictures": [
+        { "id": "house-of-commons-1833-hayter", "place": "front", "file": "File:The House of Commons, 1833 by Sir George Hayter.jpg", "basis": "pd-art",
+          "alt": "The House of Commons in 1833, painted by George Hayter: the members fill the benches and galleries of the old chamber, the Speaker’s table at its centre",
+          "died": [{ "name": "George Hayter", "year": 1871, "source": "https://www.wikidata.org/wiki/Q3760522" }],
+          "motion": { "kind": "pan", "from": [25, 50, 1.06], "to": [75, 50, 1.16], "seconds": 28 } }
+      ]
+    },
     "peloponnesian-war": {
       "pictures": [
         { "id": "thucydides-plut-69-2", "place": "front", "file": "File:Thucydides, Florence, Plut. 69.2.jpg", "basis": "pd-art",

@@ -1,0 +1,287 @@
+The English Constitution: the cast — 185 names the lake does not know, seen at least twice (Wikidata: 0 requests, 1923 answers from the cache)
+  resolved 87 into 81 records: 81 auto (fed to the lake), 0 review (fed once a human flips them); 66 unresolved; 32 skipped by the overrides
+  threshold 0.75; 98 overrides; era 1865–1872, names bound to 1872 (1867 for a name only a note uses)
+
+Auto: fed to the lake: 81
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.94  Q11010     organisation 1801–       Parliament (255) + English Parliament           Parliament of the United Kingdom — supreme legislative body of the United Kingdom
+  0.67  Q193656    person       1784–1865   Lord Palmerston (34) + Palmerston               Henry Temple, 3rd Viscount Palmerston — British statesman and prime minister (1784–1865)
+  0.88  Q127318    person       1738–1820   George III (31)                                 George III of Great Britain — King of Great Britain and Ireland from 1760 to 1820 (1738–1820)
+  0.89  Q84        place        47–         London (19)                                     London — capital and largest city of England and the United Kingdom
+  0.91  Q46        place                    Europe (14)                                     Europe — terrestrial continent located in north-western Eurasia
+  0.69  Q91        person       1809–1865   Lincoln (14)                                    Abraham Lincoln — president of the United States from 1861 to 1865 (born 1809–1865)
+  0.65  Q5738      person       1797–1877   Thiers (11)                                     Adolphe Thiers — President of France from 1871 to 1873 (1797-1877)
+  0.85  Q160852    person       1809–1898   Gladstone (10)                                  William Ewart Gladstone — British Liberal prime minister (1809–1898)
+  0.87  Q181875    person       1788–1850   Robert Peel (10) + Peel                         Robert Peel — Former Prime Minister of the United Kingdom (1788–1850)
+  0.76  Q119702    person       1665–1714   Queen Anne (9)                                  Anne of Great Britain — Queen of Great Britain and Ireland from 1702 to 1714 (1665–1714)
+  0.90  Q11698     work         1787–       American Constitution (8)                       United States Constitution — supreme law of the United States of America since March 4th, 1789
+  0.77  Q157259    person       1792–1878   Lord John Russell (8) + Lord Russell            John Russell, 1st Earl Russell — Prime Minister of the United Kingdom, 1846–1852 and 1865–1866 (17
+  0.73  Q333136    person       1772–1863   Lord Lyndhurst (8)                              John Copley, 1st Baron Lyndhurst — British lawyer and politician (1772–1863)
+  0.73  Q152245    person       1819–1861   Prince Albert (8)                               Prince Albert of Saxe-Coburg and Gotha — Consort of Queen Victoria from 1840 to 1861 (1819–1861)
+  0.82  Q130822    person       1765–1837   William IV (8)                                  William IV — King of the United Kingdom and Hanover from 1830 to 1837
+  0.73  Q1230681   person       1806–1863   George Lewis (7)                                George Cornewall Lewis — British politician; (1806-1863)
+  0.57  Q2352949   person       1806–1891   Hare (7)                                        Thomas Hare — British political reformer (1806–1891)
+  0.59  Q176524    person       1811–1889   Bright (6) + BRIGHT                             John Bright — British Radical and Liberal statesman (1811–1889)
+  0.89  Q9626      organisation 1834–       Conservative (6)                                Conservative Party — centre-right to right-wing political party in the United Kingdom
+  0.78  Q130586    person       1762–1830   George IV (6)                                   George IV of the United Kingdom — King of the United Kingdom and Hanover from 1820 to 1830
+  0.53  Q237829    person       1799–1869   Lord Derby (6)                                  Edward Smith-Stanley, 14th Earl of Derby — British politician (1799–1869)
+  0.71  Q312593    person       1732–1792   Lord North (6)                                  Frederick North, 2nd Earl of Guilford — British statesman and Prime Minister of Great Britain from
+  0.72  Q7771      person       1773–1850   Louis Philippe (6)                              Louis-Philippe I — King of the French from 1830 to 1848 (1773-1850)
+  0.72  Q131691    person       1769–1852   Wellington (6)                                  Arthur Wellesley, 1st Duke of Wellington — British Field Marshal, Prime Minister of the United Kin
+  0.78  Q8676      war          1861–1865   Civil War (5)                                   American Civil War — 1861–1865 civil war in the United States between the North and the South over
+  0.72  Q50020     person       1806–1873   Mill (5)                                        John Stuart Mill — British philosopher and political economist (1806–1873)
+  0.59  Q128902    person       1759–1806   Pitt (5)                                        William Pitt the Younger — British statesman (1759–1806)
+  0.82  Q104190    person       1676–1745   Walpole (5) + Robert Walpole                    Robert Walpole — British statesman and art collector, 1st Earl of Orford (1676–1745)
+  0.80  Q294344    person       1748–1836   Abbe Sieyes (4) + Sieyes                        Emmanuel Joseph Sieyès — French priest and statesman (1748-1836)
+  0.78  Q47586     organisation             Electoral College (4)                           United States Electoral College — institution that officially elects the President and Vice Presid
+  0.47  Q11701     null         1789–       House of Representatives (4)                    United States House of Representatives — lower house of the United States Congress
+  0.65  Q126188    person       1633–1701   James II (4)                                    James II of England — King of England, Scotland, and Ireland from 1685 to 1688 (1633–1701)
+  0.65  Q8612      person       1808–1875   Johnson (4)                                     Andrew Johnson — President of the United States from 1865 to 1869
+  0.69  Q312567    person       1779–1848   Lord Melbourne (4)                              William Lamb, 2nd Viscount Melbourne — British politician (1779–1848)
+  0.57  Q44599     person       1731–1806   Lord Thurlow (4)                                Edward Thurlow, 1st Baron Thurlow — British lawyer and Tory politician (1731-1806)
+  0.25  Q2333895   null         1628–1964   Admiralty (3)                                   Board of Admiralty — authority with administrative and operational control of the Royal Navy
+  0.78  Q1133144   polity                   Corn Laws (3)                                   Corn Laws — 19th-century trade restrictions on imported food and grain in the United Kingdom
+  0.62  Q1094147   organisation 1191–       Corporation of London (3)                       City of London Corporation — municipal corporation of City of London
+  0.57  Q44279     person       1599–1658   Cromwell (3)                                    Oliver Cromwell — English military and political leader (1599–1658)
+  0.54  Q1364848   person       1794–1871   Grote (3)                                       George Grote — English historian and political radical (1794–1871)
+  0.91  Q24826     place        1207–       Liverpool (3)                                   Liverpool — city in Merseyside, England, United Kingdom
+  0.48  Q208663    person       1708–1778   Lord Chatham (3)                                William Pitt, 1st Earl of Chatham — Prime Minister of Great Britain from 1766 to 1768 (1708–1778)
+  0.81  Q9439      person       1819–1901   Queen Victoria (3)                              Victoria — Queen of the United Kingdom from 1837 to 1901 (1819–1901)
+  0.77  Q23157     polity                   Somersetshire (3)                               Somerset — ceremonial county of England (use Q21694741 for administrative non-metropolitan county)
+  0.75  Q140694    person       1805–1859   Tocqueville (3)                                 Alexis de Tocqueville — French political thinker and historian, minister of Foreign Affairs (1805-
+  0.73  Q2060703   war          1684–1964   War Office (3)                                  British War Office — department of the British Government responsible for the administration of th
+  0.51  Q5230755   person       1828–1898   Wells (3)                                       David Ames Wells — United States author, engineer and economist (1828–1898)
+  0.62  Q40949     war          1775–1783   American War (2)                                American Revolutionary War — 1775–1783 war between Great Britain and the Thirteen Colonies, which 
+  0.52  Q332470    person       1678–1751   Bolingbroke (2)                                 Henry St John, 1st Viscount Bolingbroke — English politician and Viscount (1678-1751)
+  0.47  Q273212    person       1821–1875   Breckenridge (2)                                John C. Breckinridge — vice president of the United States from 1857 to 1861 (1821–1875)
+  0.87  Q42182     polity       1703–       Buckingham Palace (2)                           Buckingham Palace — official London residence and principal workplace of the British monarch
+  0.56  Q165792    person       1729–1797   Burke (2)                                       Edmund Burke — Anglo-Irish statesman, political theorist and conservative philosopher (1729–1797)
+  0.53  Q219731    person       1770–1827   Canning (2)                                     George Canning — British Prime Minister, statesman, and politician (1770-1827)
+  0.70  Q166092    person       1810–1861   Cavour (2)                                      Camillo Benso di Cavour — first Prime Minister of the Kingdom of Italy from March to June in 1861
+  0.52  Q1294480   person       1800–1890   Chadwick (2)                                    Edwin Chadwick — British social reformer (1800-1890)
+  0.61  Q122553    person       1630–1685   Charles II (2)                                  Charles II of England — King of England, Scotland, and Ireland (1630–1685)
+  0.53  Q333072    person       1804–1865   Cobden (2)                                      Richard Cobden — British Radical and Liberal statesman and manufacturer (1804-1865)
+  0.62  Q151060    null         1804–       Code Napoleon (2)                               Civil Code of the French — civil code of 1804
+  0.55  Q3773842   polity       1866–1868   Conservative Government (2)                     Third Derby–Disraeli ministry — Government of the United Kingdom
+  0.72  Q82006     person       1804–1881   Disraeli (2)                                    Benjamin Disraeli — British statesman (1804–1881)
+  0.43  Q5771276   person       1799–1882   George Grey (2)                                 Sir George Grey, 2nd Baronet — British politician
+  0.61  Q130805    person       1660–1727   George I (2)                                    George I of Great Britain — King of Great Britain and Ireland from 1714 to 1727
+  0.74  Q131981    person       1683–1760   George II (2)                                   George II of Great Britain — King of Great Britain and Ireland from 1727 to 1760 (1683–1760)
+  0.81  Q122248    person                   Hercules (2)                                    Heracles — divine hero in Greek mythology, son of Zeus and Alcmene
+  0.80  Q763388    polity       1782–       Home Department (2)                             Home Office — British government ministerial department
+  0.85  Q157217    organisation 1700–       House of Hanover (2)                            House of Hanover — European royal dynasty of German origin
+  0.62  Q12971     person       1790–1865   King Leopold (2)                                Leopold I of Belgium — German prince who became the first King of the Belgians (1790–1865)
+  0.74  Q333220    person       1778–1868   Lord Brougham (2)                               Henry Brougham, 1st Baron Brougham and Vaux — English barrister, politician, and Lord Chancellor o
+  0.74  Q312596    person       1759–1834   Lord Grenville (2)                              William Wyndham Grenville, 1st Baron Grenville — British Prime Minister, politician (1759-1834)
+  0.75  Q315989    person       1800–1859   Lord Macaulay (2)                               Thomas Babington Macaulay, 1st Baron Macaulay — British historian and politician (1800–1859)
+  0.81  Q214102    polity       1861–1865   Northern States (2)                             Union — northern side in the American Civil War (1861-1865)
+  0.67  Q314917    person       1775–1847   O’Connell (2)                                   Daniel O'Connell — Irish political leader (1775–1847)
+  0.78  Q174807    place                    Old World (2)                                   Old World — collectively Africa, Asia and Europe
+  0.79  Q90        place        300 BC–     Paris (2)                                       Paris — capital and most populous city in France
+  0.52  Q233992    person       1762–1812   Perceval (2)                                    Spencer Perceval — 19th-century prime minister of the United Kingdom (1762–1812)
+  0.54  Q57224     person       1630–1714   Princess Sophia (2)                             Sophia of Hanover — Princess of the Palatinate, Electress of Hanover, heir presumptive and ancesto
+  0.63  Q41166     person       1667–1745   Swift (2)                                       Jonathan Swift — Anglo-Irish satirist and essayist (1667–1745)
+  0.62  Q168691    person       1820–1878   Victor Emmanuel (2)                             Victor Emmanuel II of Italy — King of Sardinia (1849–1861) and King of Italy (1861–1878)
+  0.52  Q391620    place        1530–1698   Whitehall (2)                                   Palace of Whitehall — former building in the City of Westminster, London
+  0.61  Q129987    person       1650–1702   William III (2)                                 William III of England — King of England, Scotland, and Ireland from 1689 to 1702 (1650–1702)
+  0.49  Q94765     person       1805–1860   Wilson (2)                                      James Wilson — Scottish businessman, economist and Liberal politician (1805-1860)
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 27, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Lincoln": 'Q91', // Abraham Lincoln (in the shelf)
+  "Thiers": 'Q5738', // Adolphe Thiers (in the shelf)
+  "Hare": 'Q2352949', // Thomas Hare (in the shelf)
+  "Bright": 'Q176524', // John Bright (in the shelf)
+  "BRIGHT": 'Q176524', // John Bright (in the shelf)
+  "Mill": 'Q50020', // John Stuart Mill (in the shelf)
+  "Pitt": 'Q128902', // William Pitt the Younger (in the shelf)
+  "Walpole": 'Q104190', // Robert Walpole (in the shelf)
+  "House of Representatives": 'Q11701', // United States House of Representatives (in the shelf)
+  "Johnson": 'Q8612', // Andrew Johnson (in the shelf)
+  "Cromwell": 'Q44279', // Oliver Cromwell (in the shelf)
+  "Grote": 'Q1364848', // George Grote (in the shelf)
+  "Tocqueville": 'Q140694', // Alexis de Tocqueville (in the shelf)
+  "Bolingbroke": 'Q332470', // Henry St John, 1st Viscount Bolingbroke (in the shelf)
+  "Breckenridge": 'Q273212', // John C. Breckinridge (in the shelf)
+  "Burke": 'Q165792', // Edmund Burke (in the shelf)
+  "Canning": 'Q219731', // George Canning (in the shelf)
+  "Chadwick": 'Q1294480', // Edwin Chadwick (in the shelf)
+  "Cobden": 'Q333072', // Richard Cobden (in the shelf)
+  "Disraeli": 'Q82006', // Benjamin Disraeli (in the shelf)
+  "King Leopold": 'Q12971', // Leopold I of Belgium (in the shelf)
+  "O’Connell": 'Q314917', // Daniel O'Connell (in the shelf)
+  "Perceval": 'Q233992', // Spencer Perceval (in the shelf)
+  "Princess Sophia": 'Q57224', // Sophia of Hanover (in the shelf)
+  "Swift": 'Q41166', // Jonathan Swift (in the shelf)
+  "Whitehall": 'Q391620', // Palace of Whitehall (in the shelf)
+  "Wilson": 'Q94765', // James Wilson (in the shelf)
+
+Skipped by the overrides: 32
+  "English" (130) → Q34640 English Channel: the people or an adjective, not the English Channel (24 December 2026)
+  "Cabinet" (52) → Q134303061 Cabinet Minister Jørgen Herman Vogt: the institution the book describes throughout, not a bust (24 December 2026)
+  "American" (27) → Q8676 American Civil War: an adjective, not the Civil War (24 December 2026)
+  "Americans" (23) → Q141817 German Americans: the people, not German Americans (24 December 2026)
+  "Reform Act" (18) → Q1619120 Representation of the People Act 1832: the Acts of 1832 and of 1867 under one name (“the Reform Act of 1867”; “the change to the Reform Act”) (24 December 2026)
+  "French" (15) → Q30971 French Polynesia: the people or an adjective, not French Polynesia (24 December 2026)
+  "Lord Grey" (9) → Q165005 Franciscans: two Earls Grey (the Whig leader of 1811 and “the present Lord Grey”), not the Franciscans (24 December 2026)
+  "Divine" (7) → Q942467 Christ Child: an adjective (“Divine countenance”, “a Divine institution”), not the Christ Child (24 December 2026)
+  "Federal Government" (6) → Q1155561 politics of Russia: a federal government in general and the American one, not the politics of Russia (24 December 2026)
+  "Greek" (6) → Q9129 Greek: an adjective or the people, not the language (24 December 2026)
+  "Cabinet Minister" (5) → Q134303061 Cabinet Minister Jørgen Herman Vogt: a member of the Cabinet, not a bust (24 December 2026)
+  "Emperor" (5) → Q9746 Emperor Xuanzong of Tang: Napoleon III by his title, and other emperors elsewhere, not a Tang emperor (24 December 2026)
+  "European" (5) → Q46 Europe: an adjective (“Any great European event”), which Wikidata does not give Europe and other books keep to themselves (24 December 2026)
+  "God" (5) → Q302 Jesus Christ: God, not the item the run picked (24 December 2026)
+  "Lord Chancellor" (5) → Q52306371 Lord Chancellor John Somers, Baron Somers of Evesham (1651–1716) (after Sir Godfrey Kneller): the office, not a painting (24 December 2026)
+  "Prussian" (5) → Q706042 Prussian Army: an adjective (“the Prussian bureaucracy”, “the Prussian military system”), not the army (24 December 2026)
+  "Indian" (4) → Q1415 Indiana: an adjective (“Indian finance”, “Indian families”), not Indiana (24 December 2026)
+  "Commission" (3) → Q3684800 Commissioners of Irish Lights: the Poor Law Commission and others, not the Irish lighthouse board (24 December 2026)
+  "German" (3) → Q141817 German Americans: an adjective (“German ladies”, “the German prince”), not German Americans (24 December 2026)
+  "Horse Guards" (3) → Q2053108 Royal Horse Guards: the army’s headquarters (“a permanent outside office, called the Horse Guards”), not the cavalry regiment (24 December 2026)
+  "Lynn" (3) → Q49188 Lynn: King’s Lynn, cut in two by the run (“King’s Lynn or Lyme Regis”), not the city in Massachusetts (24 December 2026)
+  "Newcastle" (3) → Q57278 Newcastle: two Dukes of Newcastle (the one who resigned in 1762 and the one of the Crimean War), not the Australian city (24 December 2026)
+  "Puritan" (3) → Q100 Boston: an adjective (“Puritan nature”, “the strict Puritan creed”), not Boston the run picked (24 December 2026)
+  "Westminster" (3) → Q11010 Parliament of the United Kingdom: the constituency (“the electors of Westminster”), not the Parliament the run picked (24 December 2026)
+  "Chancellor" (2) → Q52306371 Lord Chancellor John Somers, Baron Somers of Evesham (1651–1716) (after Sir Godfrey Kneller): the Lord Chancellor’s office or the Chancellor of the Exchequer, not a painting (24 December 2026)
+  "Commissioners" (2) → Q3684800 Commissioners of Irish Lights: the Poor Law Commissioners and others, not the Irish lighthouse board (24 December 2026)
+  "Devonshire" (2) → Q23156 Devon: both the Duke (“a Duke of Devonshire”) and the county (“Devonshire was a great maritime county”): one name for two things (24 December 2026)
+  "Georges" (2) → Q56158 Georges Bizet: “the first two Georges”, George I and George II together (24 December 2026)
+  "Ha" (2) → Q13371 Harvard University: a laugh (“this Ha! Ha! style”), not Harvard (24 December 2026)
+  "Her Majesty" (2) → Q62378 Tower of London: the form of words (“Her Majesty’s Opposition”), not the Tower of London (24 December 2026)
+  "St" (2) → Q656 Saint Petersburg: “St. David’s”, “St. James’s Street”: a part of a longer name (24 December 2026)
+  "Stuart" (2) → Q17872 Alice Springs: “the Stuart king”, an adjective, not Alice Springs (24 December 2026)
+
+Unresolved: 66
+  "House of Commons" (101): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p21: …in the relation of the House of Lords to the [House of Commons]. As I have endeavoured in this book to expla…
+  "House of Lords" (92): no candidate fits: Q120826 House of Lords Act 1999 (undated and little known (12 sitelinks): a namesake)
+        c01-p21: …e which that Act made in the relation of the [House of Lords] to the House of Commons. As I have endeavour…
+  "Parliamentary" (49): no candidate fits: Q939743 Parliamentary Assembly of the Council of Europe (first dated 1949, after 1872)
+        c01-p43: … would find against it. In a country fit for [Parliamentary] institutions, the partisanship of members of…
+  "English Constitution" (33): no candidate fits: Q142151917 John Rayner (undated and little known (1 sitelinks): a namesake); Q110527463 English Constitution Party (first dated 2021, after 1872)
+        c01-p01: …econd edition of this book. It describes the [English Constitution] as it stood in the years 1865 and 1866. Roug…
+  "Prime Minister" (19): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p42: … power is not in the Sovereign, it is in the [Prime Minister] and in the Cabinet—that is, in the hands of …
+  "Englishmen" (18): no candidate fits: Q5378708 Englishmen for My Money (undated and little known (2 sitelinks): a namesake); Q22411917 Englishmen Lake (undated and little known (1 sitelinks): a namesake); Q110020710 Englishmen Promenading (undated and little known (0 sitelinks): a namesake)
+        c01-p08: …most part, they were not so at all; very few [Englishmen] are. They were not influenced by ideas, but …
+  "Parliaments" (14): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p07: … had by miracle been added to any of the ’32 [Parliaments], they would have felt outcasts there. Nothin…
+  "Treasury" (10): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p65: …elements of strength from close boroughs and [Treasury] influence such as certainly no Government ha…
+  "British Constitution" (8): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p56: …ot a copy of the whole effective part of the [British Constitution], but only a part of it. By our Constitution …
+  "English Government" (8): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p18: …its duty. The miscellaneous estimates of the [English Government] contain an inevitable medley of changing ite…
+  "Reform Bill" (8): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p04: … to be mistaken as to the effect of the last [Reform Bill]. Undeniably there has lately been a great ch…
+  "Upper House" (7): no candidate fits: Q20861857 Upper House (first dated 1944, after 1872)
+        c04-p09: …ish Constitution, that it contains a sort of [Upper House], which is not of equal authority to the Lowe…
+  "Chancellor of the Exchequer" (6): no candidate fits: Q106156722 Chancellor of the Exchequer (Ireland) Act 1823 (undated and little known (0 sitelinks): a namesake)
+        c06-p30: …nent civil service. He was a very successful [Chancellor of the Exchequer], a very successful Home Secretary, and he di…
+  "Englishman" (6): no candidate fits: Q5378706 Englishman River (undated and little known (7 sitelinks): a namesake); Q5378707 Englishman River (undated and little known (3 sitelinks): a namesake); Q28736310 Englishman (undated and little known (0 sitelinks): a namesake)
+        c01-p36: … say, “it was too clever by half,” and in an [Englishman]’s mouth that means a very severe censure. Th…
+  "Exchequer" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p48: …the Queen’s Bench, the Common Pleas, and the [Exchequer]—for the sake of the fees extended an origina…
+  "House of Peers" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p29: …ectioneering influence, but, as a whole, the [House of Peers] is not a principal electioneering force. It …
+  "Lower House" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p40: …ecisive effect as a vote of the Commons; the [Lower House] is the ruling and the choosing House, and if…
+  "Ministerial" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p37: … such as the time now commonly occupied by a [Ministerial] crisis, ten days or a fortnight, let the mem…
+  "Parliamentary Minister" (5): Wikidata has no item of that name
+        c01-p47: …e, as the feelings of any foreign country. A [Parliamentary Minister] is a man trained by elaborate practice not t…
+  "Radicals" (5): no candidate fits: Q1765651 Radicals for Capitalism (dated 2007, after 1872); Q139727816 Radicals and the Republic (undated and little known (0 sitelinks): a namesake); Q3416486 Radicals of the Left (first dated 2004, after 1872)
+        c03-p44: …nt, the Tories would be more obedient to the [Radicals] than the Whigs. But it is obvious that a uni…
+  "Secretary of the Treasury" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p70: …it, the following incident may be noted. The [Secretary of the Treasury], in his report for 1863, stated that, with a…
+  "Act of Parliament" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p12: …vert to the Stuarts or to make a new king by [Act of Parliament].
+  "Cabinet Ministers" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p14: …of the Cabinet offices than to the choice of [Cabinet Ministers]. Parliament and the nation have pretty well …
+  "Fox" (4): no candidate fits: Q60238941 Fox Corporation (first dated 2019, after 1872); Q434841 20th Century Studios (first dated 1935, after 1872)
+        c03-p33: …pinion as to the quality of that action. Mr. [Fox] did not scruple to describe the hidden influ…
+  "Irish" (4): no candidate fits: Q27 Ireland (first dated 1937, after 1872); Q129821 Oireachtas (first dated 1937, after 1872)
+        c03-p67: …bade Mr. Pitt’s wise plans, so we inherit an [Irish] difficulty. He would not let us do right in …
+  "Italian" (4): no candidate fits: Q38 Italy (first dated 1946, after 1872); Q214195 Italian National Institute of Statistics (first dated 1926, after 1872)
+        c03-p50: …ody knows to what sort of influences several [Italian] changes of Government since the unity of Ita…
+  "Radical" (4): no candidate fits: Q117493879 Radical (undated and little known (0 sitelinks): a namesake)
+        c01-p12: …ve Government has brought in a Bill far more [Radical] than any former Bill, and that it is very li…
+  "Thirdly" (4): Wikidata has no item of that name
+        c01-p50: [Thirdly], it may be said that if we required the cons…
+  "Tuesday" (4): no candidate fits: Q239818 Tuesday Weld (first dated 1943, after 1872); Q2469007 Tuesday Knight (first dated 1969, after 1872); Q7851422 Tuesday (dated 1991, after 1872)
+        c06-p10: … really died from eating green coffee on the [Tuesday], it is plain he could not have suffered from…
+  "Upper Chamber" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p34: …l sweep away the hereditary principle in the [Upper Chamber] entirely. Of course one may fancy it to be o…
+  "Cabinets" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p15: …rs, who constitute a large element in modern [Cabinets], are members, now-a-days, only of a subordin…
+  "December" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p16: …vernment by Sir Robert Peel, in the month of [December] last, and the Queen desiring Lord John Russe…
+  "Downing Street" (3): no candidate fits: Q96758600 Prime Minister's Office (first dated 2001, after 1872)
+        c07-p27: …rehends—if he did not always—that the air of [Downing Street] brings certain ideas to those who live there…
+  "Federal Constitution" (3): no candidate fits: Q56025 Federal Constitutional Court (first dated 1951, after 1872)
+        c03-p30: …accepted doctrines, the acute framers of the [Federal Constitution], even after the keenest attention, did not p…
+  "Foreign Secretary" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p02: …d in an ugly trial about a woman; he, or his [Foreign Secretary], did not answer a French despatch by a despa…
+  "Greeks" (3): no candidate fits: Q141446915 Greeks (undated and little known (1 sitelinks): a namesake)
+        c03-p05: …h had become universally prevalent among the [Greeks] in the time of the Peloponnesian War. Histor…
+  "Guizot" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p26: …at that reserve power is. In February, 1848, [Guizot] was weak because his tenure of office was in…
+  "Patent Office" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p48: … to the wonder of the public. A clerk in the [Patent Office] stole some fees, and naturally the men of th…
+  "Poor Law" (3): no candidate fits: Q3131141 Poor Law Amendment Act 1834 (undated and little known (10 sitelinks): a namesake); Q29379213 Poor Law Amendment Act 1867 (undated and little known (2 sitelinks): a namesake); Q7228778 Poor Law (Scotland) Act 1845 (undated and little known (2 sitelinks): a namesake)
+        c06-p16: …possible. The most remarkable is that of the [Poor Law]. The administration of that law is not now v…
+  "State Governments" (3): no candidate fits: Q7603690 state governments in Malaysia (undated and little known (4 sitelinks): a namesake)
+        c07-p03: …s, and that has been vitally affected by the [State Governments] also. Their ultra-democracy is not a result …
+  "American President" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p59: …ation; he can carry out that policy. But the [American President] has no similar security. He is elected in on…
+  "Cabinet Constitution" (2): Wikidata has no item of that name
+        c02-p27: … But in addition to this, a Parliamentary or [Cabinet Constitution] possesses an additional and special advantag…
+  "Code" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p31: …hort of the compulsory equal division of the [Code] Napoleon, stringent clauses might be provide…
+  "Colonial Office" (2): no candidate fits: Q121036020 Colonial Office (undated and little known (0 sitelinks): a namesake); Q106180596 Colonial Offices Act 1830 (undated and little known (0 sitelinks): a namesake)
+        c06-p51: … India Office has a fixed “Council”; but the [Colonial Office] which rules over our other dependencies and …
+  "Court Circular" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p09: … as such, it rivets mankind. We smile at the [Court Circular]; but remember how many people read the Court…
+  "English Ministers" (2): Wikidata has no item of that name
+        c02-p13: … the English policy, but the Crown chose the [English Ministers]. They were not only in name, as now, but in …
+  "Finance Minister" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p48: …the nineteenth century thought our principal [Finance Minister], the Chancellor of the Exchequer, would be, …
+  "First Lord" (2): no candidate fits: Q77698789 First Lord (undated and little known (0 sitelinks): a namesake); Q139505835 First Iha Aji (undated and little known (0 sitelinks): a namesake); Q5453215 First Lord's Fury (dated 2009, after 1872)
+        c06-p51: …h every Government, which is to instruct the [First Lord] in what he does not know. The relations betw…
+  "Fourthly" (2): Wikidata has no item of that name
+        c03-p24: [Fourthly]. We have come to regard the Crown as the hea…
+  "French Court" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p23: …endid enough. They have compared it with the [French Court], which is better in show, which comes to the…
+  "House of Parliament" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p40: …e him. And the second is that it is only one [House of Parliament] which has much to say to this remedy, such a…
+  "Indian Secretary" (2): Wikidata has no item of that name
+        c06-p03: …rne[8] had no more idea that he would now be [Indian Secretary] than that he would be a bill broker. He had …
+  "June" (2): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c01-p63: Year ending [June] 30. Surplus. (pounds)
+  "Lombard Street" (2): no candidate fits: Q42192435 Lombard Street (undated and little known (0 sitelinks): a namesake); Q6669365 Lombard Street: A Description of the Money Market (dated 1873, after 1872)
+        c01-p68: …ut as the Northern States raised no loans in [Lombard Street] (and could raise none because of their vicio…
+  "Lower Chamber" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p10: …Upper Chamber at Victoria to concur with the [Lower Chamber]. But it did concur. The Crown has the author…
+  "Parisian" (2): no candidate fits: Q13917 Île-de-France (first dated 1960, after 1872); Q7137461 Parisian (first dated 1877, after 1872); Q29932625 Parisian (first dated 1910, after 1872)
+        c03-p26: … ought to have been conceded to the mob. The [Parisian] populace ought to have been put down, as Gui…
+  "Parliament No" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p24: …hat you are doing or not; I will appeal from [Parliament No]. 1 to Parliament No. 2.”
+  "Parliamentary Premier" (2): Wikidata has no item of that name
+        c01-p57: …the position, M. Thiers does not govern as a [Parliamentary Premier] governs. He is not, he boasts that he is not…
+  "President-making" (2): Wikidata has no item of that name
+        c05-p30: …the member, but the making the constituency. [President-making] is already a trade in America, and constitue…
+  "Presidential Constitution" (2): Wikidata has no item of that name
+        c02-p26: …s no inapt description of a congress under a [Presidential Constitution]) is not an object to stir a noble ambition, …
+  "Prussians" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p19: …thing or other. Just now, the triumph of the [Prussians]—the bureaucratic people, as is believed, par…
+  "Rouher" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p56: …ber could show a capacity for government. M. [Rouher], though of vast real ability, was in the pop…
+  "Schleswig-Holstein" (2): no candidate fits: Q1194 Schleswig-Holstein (first dated 1946, after 1872); Q2239285 Schleswig-Holstein State Library (first dated 1895, after 1872)
+        c03-p40: …probably have been exiled from office at the [Schleswig-Holstein] difficulty. The nation would have deserted t…
+  "Toryism" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p37: … certainly not Tory after the fashion of the [Toryism] of 1832. The Whig additions have indeed spru…
+  "Vox" (2): no candidate fits: Q15630787 Vox (first dated 2013, after 1872); Q380869 Alastair Reynolds (first dated 1966, after 1872); Q104349709 Vox (dated 2018, after 1872)
+        c01-p17: … and compete for the office of executing it. [Vox] populi will be Vox diaboli if it is worked i…
+  "Yankee" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p20: …sty writers have charged this defect on the “[Yankee] race,” on the Anglo-American character; but …

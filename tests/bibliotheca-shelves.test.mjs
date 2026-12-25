@@ -115,7 +115,9 @@ const ARTICLES = ['person-sitting-in-darkness', 'white-mans-burden', 'geographic
 // And, since step 8's Batch 6 (24 December 2026), Ricardo's Principles, Malthus's Essay of 1798, Smith's Theory of Moral
 // Sentiments, George's Protection or Free Trade and the Importation Act 1846.
 // And, since step 8 (24 December 2026), Tocqueville's Democracy in America in its two parts and the Old Regime.
-const ON_BOOKS = 92;
+// And, since step 8's card 7.1 and Bagehot (24 December 2026), both volumes of Montesquieu's Spirit of Laws and Bagehot's
+// English Constitution.
+const ON_BOOKS = 95;
 const shelfOfSlug = slug => (PAPERS.includes(slug) ? 'papers' : ARTICLES.includes(slug) ? 'articles' : 'books');
 test('shelf-on-every-row: every index row and book file stands on a shelf of the table, the row\'s the book\'s; all on Books today but the papers and the articles', () => {
   assert.equal(INDEX.books.length, ON_BOOKS + PAPERS.length + ARTICLES.length);
@@ -207,7 +209,10 @@ test('marks-context-same-words (c): the popover\'s lines from a made-up row, the
   // Act carry none), each with the class English Wikipedia's lead gives it.
   // And Democracy in America's first part (step 8, 24 December 2026), its chapter on the three races described in the
   // words of the chapter's own title, English Wikipedia's article giving it no class.
-  const CONTEXTED = { 'essay-on-the-principle-of-population': 'an argument for the gradual abolition of the poor laws',
+  // Step 8's card 7.1 (24 December 2026): both volumes of The Spirit of Laws, for its Books on climate and on slavery,
+  // with the class English Wikipedia's article on the book gives its theory.
+  const CLIMATE = 'a theory that climate and geography shape the spirit of a people and its laws';
+  const CONTEXTED = { 'spirit-of-laws-1': CLIMATE, 'spirit-of-laws-2': CLIMATE, 'essay-on-the-principle-of-population': 'an argument for the gradual abolition of the poor laws',
     'democracy-in-america-1': 'the present and probable future condition of the three races which inhabit the territory of the United States',
     'passing-of-the-great-race': 'scientific racism', 'rising-tide-of-color': 'racialist geopolitics',
     'brown-v-board-of-education': 'racial segregation in public schools', 'dred-scott-v-sandford': 'the denial of citizenship to Black Americans',
@@ -224,6 +229,9 @@ test('marks-context-same-words (c): the popover\'s lines from a made-up row, the
   const stated = INDEX.books.filter(r => 'positions' in r || 'positionNone' in r).map(r => [r.slug, r.positions?.map(p => `${p.value} · ${p.by}`).join('; ') ?? r.positionNone]);
   assert.deepEqual(stated, [
     ['leviathan', 'applies-none'],
+    ['spirit-of-laws-1', 'applies-none'],
+    ['spirit-of-laws-2', 'applies-none'],
+    ['english-constitution', 'applies-none'],
     ['principles-of-political-economy-and-taxation', 'applies-none'],
     ['essay-on-the-principle-of-population', 'applies-none'],
     ['theory-of-moral-sentiments', 'applies-none'],

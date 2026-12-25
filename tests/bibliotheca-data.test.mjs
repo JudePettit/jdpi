@@ -644,6 +644,16 @@ const STATED = {
   // chapters of his four parts (1 to 47) and A Review, and Conclusion (48); no notes, the table of the sciences
   // in Chapter IX (twenty blocks) and the lines of Virgil in Chapter XXXVIII as verse.
   leviathan: { n: range(0, 48), notes: 0, verse: 21, words: [211000, 212700] },
+  // Step 8 (the ready list's card 7.1, 24 December 2026): Montesquieu's Spirit of Laws in Nugent's English, the Colonial
+  // Press edition of 1900 read from its scan, in its two volumes. Volume I: Coudert's special introduction, the preface
+  // and the author's explanatory notes (1 to 3), then Books I to XXII as Book × 100 + chapter, an epigraph that stands
+  // before a Book's first chapter at × 100 (Book XXI); volume II: Books XXIII to XXXI (Book XXVIII's epigraph at 2800).
+  // The notes the scan cannot tie to a mark in their chapter's text are the unmarked ones.
+  'spirit-of-laws-1': { n: [1, 2, 3, ...[[1, 3], [2, 5], [3, 11], [4, 8], [5, 19], [6, 21], [7, 17], [8, 21], [9, 10], [10, 17], [11, 20], [12, 30], [13, 20], [14, 15], [15, 18], [16, 16], [17, 8], [18, 31], [19, 27], [20, 23]].flatMap(([b, k]) => range(b * 100 + 1, b * 100 + k)), ...range(2100, 2123), ...range(2201, 2222)], books: 22, notes: 708, unmarked: 186, verse: 0, words: [153500, 155200] },
+  'spirit-of-laws-2': { n: [...[[23, 29], [24, 26], [25, 15], [26, 25], [27, 1]].flatMap(([b, k]) => range(b * 100 + 1, b * 100 + k)), ...range(2800, 2845), ...[[29, 19], [30, 25], [31, 34]].flatMap(([b, k]) => range(b * 100 + 1, b * 100 + k))], books: 9, notes: 817, unmarked: 196, verse: 0, words: [107000, 108100] },
+  // Bagehot's English Constitution, the second edition of 1872 as Gutenberg gives it, with Gutenberg's numbers: No. I the
+  // introduction to the second edition, Nos. II to IX the essays (1 to 9); the author's thirteen bracketed notes.
+  'english-constitution': { n: range(1, 9), notes: 13, unmarked: 0, verse: 0, words: [96700, 97700] },
   'peloponnesian-war': { n: range(1, 26), books: 8, notes: 0, verse: 0, words: [203000, 205000] },
   'origin-of-species': { n: range(0, 15), notes: 3, verse: 0, words: [195000, 197000] },
   'wealth-of-nations-1': { n: [0, ...range(101, 111), ...range(200, 205), ...range(301, 304)], books: 3, notes: 0, verse: 14, words: [161500, 163000] },
@@ -1067,7 +1077,9 @@ test('form: a book file stores each entity once and a term as its place and key;
   // and step 8's Batch 6 (24 December 2026): Ricardo's Principles, Malthus's Essay of 1798, Smith's Theory of Moral
   // Sentiments, George's Protection or Free Trade, the Importation Act 1846.
   // and step 8's Tocqueville (24 December 2026): Democracy in America in its two parts, the Old Regime and the Revolution.
-  assert.equal(files.length, 107);
+  // and step 8's card 7.1 and Bagehot (24 December 2026): Montesquieu's Spirit of Laws in two volumes, Bagehot's English
+  // Constitution.
+  assert.equal(files.length, 110);
   for (const f of files) {
     const text = readFileSync(join(BOOKS, f), 'utf8'), raw = JSON.parse(text);
     assert.ok(isCompact(raw), `${f}: the stored form`);

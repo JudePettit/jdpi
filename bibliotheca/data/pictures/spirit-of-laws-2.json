@@ -1,0 +1,46 @@
+{
+ "slug": "spirit-of-laws-2",
+ "built": "2026-12-24",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "esprit-des-loix-1749-title",
+   "place": "front",
+   "file": "File:Montesquieu – De l'esprit des loix, 1749 – BEIC 6817234.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Montesquieu_%E2%80%93_De_l%27esprit_des_loix,_1749_%E2%80%93_BEIC_6817234.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Montesquieu_%E2%80%93_De_l%27esprit_des_loix%2C_1749_%E2%80%93_BEIC_6817234.jpg/500px-Montesquieu_%E2%80%93_De_l%27esprit_des_loix%2C_1749_%E2%80%93_BEIC_6817234.jpg",
+   "width": 500,
+   "height": 603,
+   "title": "De l'esprit des loix",
+   "author": "Charles-Louis de Secondat, baron de la Brède et de Montesquieu",
+   "date": null,
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Montesquieu",
+     "year": 1755,
+     "source": "https://www.wikidata.org/wiki/Q15975"
+    }
+   ],
+   "bytes": 84833,
+   "read": "2026-12-24",
+   "alt": "The title page of De l’Esprit des loix, tome premier, printed at Leiden in 1749: the full title, the epigraph from Ovid, “Prolem sine matre creatam”, and a library’s stamp",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     20,
+     1.04
+    ],
+    "to": [
+     50,
+     55,
+     1.14
+    ],
+    "seconds": 26
+   }
+  }
+ ]
+}

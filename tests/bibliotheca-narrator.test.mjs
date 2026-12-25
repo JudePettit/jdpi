@@ -640,6 +640,8 @@ describe('Screens only: pictures and screens in turn', () => {
       'treaty-of-nanking': 'no Kino film has its scenes yet',
       'atlantic-charter': 'no Kino film has its scenes yet',
       'leviathan': 'no Kino film has its scenes yet',
+      'spirit-of-laws-1': 'no Kino film has its scenes yet', 'spirit-of-laws-2': 'no Kino film has its scenes yet',
+      'english-constitution': 'no Kino film has its scenes yet',
       'servile-state': 'no Kino film has its scenes yet', 'passing-of-the-great-race': 'no Kino film has its scenes yet',
       'principles-of-political-economy-and-taxation': 'no Kino film has its scenes yet',
       'essay-on-the-principle-of-population': 'no Kino film has its scenes yet',

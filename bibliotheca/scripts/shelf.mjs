@@ -360,6 +360,145 @@ function smith(volume, { start, end, parts, chapters, sections, decisions = {} }
   };
 }
 
+/* Montesquieu's De l'esprit des loix (Geneva, 1748) in Thomas Nugent's translation (1750), as the Colonial Press printed
+   it in its World's Great Classics (New York, 1900: "Revised Edition", in two volumes, with a special introduction by
+   Frederic R. Coudert and d'Alembert's analysis): step 8, the ready list's card 7.1 (24 December 2026). No transcription
+   of that edition is on Project Gutenberg (its Montesquieu is the French text) or Wikisource, so the text is the OCR of
+   the Internet Archive's scans (scan-text.mjs, `scan` with no `econlib`): volume I from the scan of a copy that the
+   Archive itself made (spiritoflaws0001baro_s2k8, volume II spiritoflaws0002baro_i7k1, both read by Tesseract), each
+   read against the University of Toronto's copy of the same printing (spiritoflawsincl01montuoft and 02montuoft, read
+   by ABBYY), its text (the witness of the words) and its scan (the witness of the notes' marks, which the first scan's
+   OCR often loses). The edition sets its notes in two columns at the page's foot, lettered a, b, c … through each Book,
+   their marks letters raised after a word ("laws.c"); here they run 1, 2 … through each chapter, each after the
+   paragraph that cites it. The volumes are the edition's: Books I–XXII and XXIII–XXXI. */
+function spiritOfLaws(volume, { scan, layout, decisions = {} }) {
+  return {
+    slug: `spirit-of-laws-${volume}`,
+    title: `The Spirit of Laws, Volume ${VOLUME[volume]}`,
+    // Montesquieu (Charles-Louis de Secondat, baron de La Brède et de Montesquieu): Wikidata Q15975, born 18 January
+    // 1689, died 10 February 1755 (read 24 December 2026); the Toronto record's creator "Montesquieu, Charles de
+    // Secondat, baron de, 1689-1755".
+    author: { name: 'Montesquieu', qid: 'Q15975', born: 1689, died: 1755 },
+    // Thomas Nugent (1700?–1772): the title page, "TRANSLATED FROM THE FRENCH BY THOMAS NUGENT, LL.D."; the Toronto
+    // record's "Nugent, Thomas, 1700?-1772"; Wikidata Q2426358, died 27 April 1772 (both read 24 December 2026).
+    translator: { name: 'Thomas Nugent', died: 1772 },
+    // The title page's "WITH A SPECIAL INTRODUCTION BY HON. FREDERIC R. COUDERT, J.U.D., LL.D." (volume I only).
+    ...(volume === 1 ? { editors: [{ name: 'Frederic R. Coudert', died: 1903, role: 'special introduction (1900)' }] } : {}),
+    set: { slug: 'spirit-of-laws', title: 'The Spirit of Laws', volume, volumes: 2 },
+    // The work: Wikidata Q514727, "1748 treatise on political theory first published anonymously" (read 24 December
+    // 2026). Its era is that year alone: no source read for this entry dates the writing.
+    work: { qid: 'Q514727', written: 1748, published: 1748 },
+    era: [1748, 1748],
+    published: 1900,
+    edition: 'Thomas Nugent’s translation, revised edition (New York: The Colonial Press, 1900, The World’s Great Classics)',
+    scan,
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Montesquieu died on 10 February 1755 (Wikidata Q15975; the University of Toronto’s record of the scan, archive.org/details/'
+        + 'spiritoflawsincl01montuoft, gives 1689-1755), his translator Thomas Nugent on 27 April 1772 (Wikidata Q2426358; the same record '
+        + 'gives "1700?-1772"; Wikisource, Author:Thomas Nugent, lists the translation, 1752), and Frederic R. Coudert, whose special '
+        + 'introduction opens volume I, on 20 December 1903 (English Wikipedia, Frederic René Coudert Sr., and Wikidata Q5497123); all read '
+        + '24 December 2026. The last term in Ireland and the UK (life plus 70 years: Copyright and Related Rights Act 2000, s.24; CDPA s.12) '
+        + 'ended on 31 December 1973. The edition was published in New York by the Colonial Press in 1900 (its title page: “Copyright, 1900, '
+        + 'By THE COLONIAL PRESS”), and every work published before 1931 is in the public domain in the United States; the Toronto record '
+        + 'says “NOT_IN_COPYRIGHT”. Left out: the series’ front matter and plates, the list of illustrations and the index; d’Alembert’s '
+        + 'Analysis of the Spirit of Laws (volume I), whose translator the edition does not name; and the notes signed “—Ed.” (and two signed “—D.”), whose '
+        + 'writers it does not name either. The words are Montesquieu’s in Nugent’s English and, in volume I, Coudert’s.',
+      checked: '2026-12-24',
+    },
+    // The context mark (BI-32), as the card asks ("books on climate and slavery need the context mark"): Books XIV–XVII
+    // (volume I) tie a people's laws, civil and domestic slavery and political servitude to its climate; the class is
+    // English Wikipedia's.
+    context: {
+      kind: 'sensitive', decided: 'BI-32', lawChecked: null,
+      describedAs: { text: 'a theory that climate and geography shape the spirit of a people and its laws', source: { name: 'English Wikipedia, The Spirit of Law', url: 'https://en.wikipedia.org/wiki/The_Spirit_of_Law', read: '2026-12-24', locator: 'Contributions to political sociology (how geography and climate interact with particular cultures to produce the spirit of a people) and Books XIV–XVII in its list of the Books; revision 1386961613' } },
+    },
+    // No position: the site's course does not name Montesquieu or the book (fe/learning, searched 24 December 2026); the
+    // Master Index holds him for the separation of powers (lake/scripts/canon.mjs, from the SEP's entry), which is no
+    // place on the line from left to right; no source read for this entry places the book there.
+    positionNone: 'applies-none',
+    layout,
+    // Tagging decisions (see the Prince's for the form), read against both volumes' sentences after their first build
+    // and cast (24 December 2026).
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // The states of 1748, as the Wealth of Nations' shelf gives Smith's of 1776: France is the kingdom; Rome and the
+      // Romans ancient Rome (its kings, Republic and Empire, which the Books follow as one history); Russia and Muscovy
+      // the empire of 1721 ("Persia, Turkey, Muscovy, and Poland", "the Czar"); Hungary the Habsburg kingdom; Holland the
+      // Dutch Republic; Venice and Genoa the republics of the day ("the bank of St. George"); Turkey the Ottoman Empire.
+      // Germany and Italy stay plain (LATER_STATES): the Germans of Tacitus and the Empire's lands share the word.
+      France: 'Q70972', Rome: 'Q1747689', Romans: 'Q1747689', Russia: 'Q34266', Muscovy: 'Q34266', Hungary: 'Q171150',
+      Holland: 'Q170072', Venice: 'Q4948', Genoa: 'Q174306', Turkey: 'Q12560',
+      // Mexico, Brazil, Paraguay (the Jesuits' missions), Canada and Mozambique are colonies and discoveries here, not
+      // the states of the lake's records, which begin in 1811 to 1975.
+      ...untag('Mexico', 'Brazil', 'Paraguay', 'Canada', 'Mozambique'),
+      // Zeno's sect is the Stoics' ("the sect of Zeno did not believe it"), so Zeno of Citium, not of Elea; "Mr. Penn
+      // is a real Lycurgus" is William Penn, whom the lake has no entry for; Alba is Alba Longa ("Metius Suffetius,
+      // dictator of Alba"), not Scotland; "this paper" is Coudert's introduction, not the material; Francia is the
+      // title of an Italian book and a Latin annal's France; the Latin quotation's "presul Gregorius" is a bishop, not
+      // Gregory of Nyssa; "Cambridge, 1644" is where a book was printed, not the university.
+      // Milton is the poet ("Milton's children", "So, in Milton, that spirit who has nothing left but desires"), not
+      // the town the cast's run picked (its override skips that); Perseus is the last king of Macedon ("the war against
+      // Perseus", "the overthrows of Philip, of Antiochus, and of Perseus"), not the hero.
+      // The historian by the name the notes give him ("Dionysius Halicarnassus", whose city the cast would tag alone);
+      // "the Emperor Alexander" of the Code and the coins is Severus Alexander; "Thebes in Egypt" is the Egyptian city.
+      // The Valerian law is the Roman law of appeal, not the emperor Valerian; "Sir" ("Sir John Chardin", "you, Sir") is
+      // not the Syr Darya, and "POR" is the scan's noise in a note.
+      'Dionysius Halicarnassus': 'Q26204', 'Emperor Alexander': 'Q1769', 'Alexander Severus': 'Q1769', 'Thebes in Egypt': 'Q101583',
+      // "Paulus" is four men in volume II (Paulus Emilius, the jurist's "sentences of Paulus", a rebel of the Goths,
+      // Paulus Diaconus), none the apostle the lake gives the word; "St. Paul" there is a county ("the Counts of Nevers,
+      // Boulogne, St. Paul").
+      ...untag('Valerian', 'Sir', 'POR', 'Paulus', 'St. Paul'),
+      Zeno: 'Q171303', Milton: 'Q79759', Perseus: 'Q207363', ...untag('Penn', 'Alba', 'this paper', 'Francia', 'Gregorius', 'Cambridge'),
+      // The casts' book-only names (their reports): the names Wikidata does not give these men, whom the casts feed.
+      America: 'Q828', Mahomet: 'Q9458', Justinian: 'Q41866', Cyrus: 'Q8423', Cromwell: 'Q44279', Clovis: 'Q82339', Numa: 'Q200031',
+      // Alexander the Great by the name alone, which other books keep to themselves too (the first lake build's name clashes,
+      // 24 December 2026); Pope Alexander VI (“they had recourse to Pope Alexander VI”) is not he.
+      Alexander: 'Q8409', 'Alexander VI': 'Q108316',
+      // Names the lake has under another cast's feed, so not in these books' lakes (the cast test's untagged names, 24 December
+      // 2026): Asia Minor (“the coast of Asia Minor”), Narbonne Gaul (“they withdrew out of Narbonne Gaul into Spain”), the Loire
+      // (“the castles on the Loire”). The lake has no entry for Siam (the kingdom of Ayutthaya, “The inhabitants of Siam”, “the
+      // Gulf of Siam”) nor for the Frankish capitularies (“the Capitular of Charles the Bald”): left plain.
+      'Asia Minor': 'Q51614', 'Narbonne Gaul': 'Q26897', Loire: 'Q1469', ...untag('Siam', 'Capitular'),
+      // Men the casts left unresolved, by the names the books give them: Sylla is Sulla ("When Sylla thought of restoring
+      // Rome to her liberty"), Cesar (so the scan reads Cæsar) Julius Caesar ("Cesar, Tiberius, Caius Claudius, Nero",
+      // "Cesar afterwards conducted that against the Gauls"), Dio the historian Cassius Dio ("Dio, book XXXVI"); the
+      // Ephori are the ephors of Sparta.
+      Sylla: 'Q483783', Cesar: 'Q1048', Dio: 'Q185223', Ephori: 'Q109432',
+      // And so volume II's Louis the Debonnaire, Louis the Pious; Rotharis, Rothari, king of the Lombards; Duchesne, the
+      // historian André Duchesne ("Duchesne's Collection"); and both volumes' Marius ("the wars of Marius and Sylla"), the
+      // Gracchi, the Areopagus of Athens, the Euxine Sea (the Black Sea), the Franks, Goths, Visigoths and Samnites, the
+      // peoples the lake has entries for.
+      'Louis the Debonnaire': 'Q43974', Rotharis: 'Q312621', Duchesne: 'Q518403', Marius: 'Q177975', Gracchi: 'Q3135206',
+      Areopagus: 'Q202487', 'Euxine Sea': 'Q166', Franks: 'Q43482', Goths: 'Q42193', Visigoths: 'Q23693', Samnites: 'Q500272',
+      // Laws, wars and battles by the whole phrase (the lake's entries): the Twelve Tables, the Salic law, the Punic wars
+      // ("the second Punic war"), Alexander's battle of Arbela (Gaugamela) and Hannibal's of the Trebia, Thrasimenus and
+      // Cannae, the battle of Leuctra, the Edict of Nantes. The lake has no entry for the battles of Issus and Fontenay
+      // nor for the councils the books name, and the third Punic war has none.
+      'Twelve Tables': 'Q203686', 'Salic law': 'Q152507', 'Salic Law': 'Q152507', 'Punic wars': 'Q124988',
+      'first Punic war': 'Q6286', 'second Punic war': 'Q6271', 'battle of Arbela': 'Q179670', 'battle of Trebia': 'Q271873',
+      'battle of Thrasimenus': 'Q207250', 'battle of Leuctra': 'Q461599', 'battle of Cannae': 'Q179591', 'Edict of Nantes': 'Q179788',
+      ...decisions,
+    },
+  };
+}
+
+// How the two volumes' scans are read (scan-text.mjs): the running heads ("150 MONTESQUIEU", "THE SPIRIT OF LAWS 151",
+// "SPECIAL INTRODUCTION v", "PREFACE xxxiii", as the OCR reads them) and the sheets' signatures ("Vol. I.—5") go; the
+// notes, lettered (`lettered`) and set in two columns (`columns`), are numbered again at each Book (`restart`); a
+// line that opens with a chapter's number ("2.—Of the Republican Government, and the Laws in relation", or as the OCR
+// reads the number and dash: "3-—", "7:-—", "g.—", "t1.—") opens a heading however it is set (`headLine`), and a line in
+// capitals is a heading's too, a Book's title (`capsLine`), whose lines may stand 2.2 lines apart (`headGap`); the
+// headings keep the edition's own capitals (`keepCase`); the notes signed "—Ed." go with their marks (`dropNotes`, the signature also as the OCR cut it, "—E",
+// "—Ed", and with the stray marks it read after it), and so do the two signed "—D.", whose writer it does not name either.
+const SPIRIT_SCAN = {
+  furniture: [/^.{0,8}\bMONTESQUIEU\b.{0,8}$/, /^.{0,8}TH\S{0,3}\s?\S{0,3}S\S{0,2}[IR]\S{0,4}\s?\S{0,4}\s?\S{0,3}L?AWS\b.{0,10}$/,
+    /^(?:SPECIAL INTRODUCTION|PREFACE|ANALYSIS)\s+\S{1,8}$/, /^\S{1,8}\s+(?:SPECIAL INTRODUCTION|PREFACE)$/, /^Vo\S{0,2}[.,]?\s?[IVl1]{1,2}/],
+  signature: /^Vo\S{0,2}[.,]? ?[IVl1]{1,2}[.,]? ?—\S{0,4}$|^Vo\S{0,2}[.,]? ?[IVl1]{1,2}[.,]? —\S{1,3}$/,
+  cut: 40, restart: /^BOOK /, columns: true, lettered: true, keepCase: true, capsLine: true, headGap: 2.2, dropCaps: true,
+  headLine: /^[_—.(\s]{0,5}(?:\d{1,2}|[Igt]\d?|\d[lI])[.,:]?-?—\s?\p{Lu}/u, dropNotes: /—(?:Ed?\.?|D\.)(?:[\s_.,:;'’‘“”*~-]|\s[a-z]{1,2}){0,4}$/u,
+};
+
 /* Böhm-Bawerk's Kapital und Kapitalzins in William Smart's translation: Capital and Interest (the history and criticism of
    the theories, 1884; London, 1890) and The Positive Theory of Capital (1889; London, 1891). Neither is on Project
    Gutenberg, so the text is the Internet Archive's scan of the University of Toronto's copy (`scan`), its OCR checked
@@ -1050,6 +1189,218 @@ export const SHELF = [
       ...untag('Romane', 'Roman', 'All One', 'Captain', 'Doctrine of the Kingdome', 'Epistles',
         'Evangelization', 'Lords House', 'Representants', 'Right of Governing', 'Session', 'Soveraign Prophets',
         'Soveraign Rights', 'To Come', 'Vicar Generall', 'Witnesse of the Resurrection'),
+    },
+  },
+  // Step 8, the ready list's card 7.1 (24 December 2026): Montesquieu's The Spirit of Laws in Nugent's translation, two
+  // volumes as the edition has them (spiritOfLaws, above, says how the text is read).
+  spiritOfLaws(1, {
+    scan: {
+      id: 'spiritoflaws0001baro_s2k8',
+      // Coudert's Special Introduction, Montesquieu's Preface, the Author's Explanatory Notes and Books I–XXII; not the
+      // series' front matter, d'Alembert's Analysis (29–43), the plates and the list of illustrations (51–56, 165–166,
+      // 265–266, 391–392), nor what follows Book XXII.
+      pages: '17-28,45-47,49-50,57-164,167-264,267-390,393-464',
+      witness: 'spiritoflawsincl01montuoft', witnessPages: '14-25,42-44,46-47,50-463',
+      ...SPIRIT_SCAN,
+      // Notes signed "—Ed." that the OCR ran on from one of Montesquieu's own (the second column's note after the
+      // first's, or the editor's words after his): only the editor's words go, from these, read against the witness
+      // (24 December 2026). The others signed so go whole.
+      edStart: {
+        99: ['* Philolaus'], 105: ['* The instance'], 151: ['lius_with'], 152: ['The Suiones'], 261: ['It is worthy'],
+        182: ['Voltaire notes'], 294: ['Great exception'], 407: ['bit is'], 415: ['— , ’ Diodorus'], 443: ['In point of fact,'],
+      },
+      // The OCR's misreadings the witness does not reach, each read against the witness and the page: the headings'
+      // ("Of ihe", "W hat", the titles of Books IV and XIII, a stray mark in three others), Book XXI's epigraph,
+      // set with its own paragraph after the Book's title (the page sets it above), and the drop capitals the OCR lost
+      // at the opening of each piece and Book ("Aws, in their" for "LAWS, in their").
+      fix: [
+        ['1.—Of ihe Relation', '1.—Of the Relation'], ['Ditference between', 'Difference between', 2], ['Keflections', 'Reflections'],
+        ['Ex planation', 'Explanation', 2], ['W hat', 'What', 4], ['Frugality im a', 'Frugality in a'], ['Laws are m relation', 'Laws are in relation'],
+        ['pecumary', 'pecuniary'], ['Samniies', 'Samnites'], ['View or different', 'View of different'], ['thoughi', 'thought'],
+        ['legislatwe', 'legislative'], ['I dea of this Book', 'Idea of this Book'], ['Deception 1s', 'Deception is'], ['Effecis', 'Effects'],
+        ['Inutihty', 'Inutility'], ['Serviiude', 'Servitude'], ['Whait Countries', 'What Countries'], ['Spamards', 'Spaniards'],
+        ['Romans as vo Maritime', 'Romans as to Maritime'], ['Exchange ts a', 'Exchange is a'],
+        ['BOOK IV\n\nteak toe VAWS OF EDUCATION OUGHT TO BE\n\nIN RELATION', 'BOOK IV\nTHAT THE LAWS OF EDUCATION OUGHT TO BE\nIN RELATION'],
+        ['BOOK XIII\n\nSlit RELATION WHICH THE LEVYING OF\n\nTAXES AND THE GREATNESS OF THE PUBLIC\n\nREVENUES',
+          'BOOK XIII\nOF THE RELATION WHICH THE LEVYING OF\nTAXES AND THE GREATNESS OF THE PUBLIC\nREVENUES'],
+        ['ESTABLISH ‘POLITICAL', 'ESTABLISH POLITICAL'], ['PRINCIPLES OF, DIFFERENT', 'PRINCIPLES OF DIFFERENT'], ['HOW THE .LAWS', 'HOW THE LAWS'],
+        ['BOOK XXI\n—————Docuit que maximus Atlas,—VIRGIL, Zneid,\nOF LAWS IN RELATION TO COMMERCE, CONSIDERED IN THE REVOLUTIONS IT HAS MET\nWITH IN THE WORLD\n',
+          'BOOK XXI\nOF LAWS IN RELATION TO COMMERCE, CONSIDERED IN THE REVOLUTIONS IT HAS MET\nWITH IN THE WORLD\n\n—Docuit quæ maximus Atlas.—Virgil, Æneid.\n'],
+        ['AUTHOR\'S EXPLANATORY NOTES', 'AUTHOR’S EXPLANATORY NOTES'],
+        ['ONTESQUIEU, Charles Louis', 'Montesquieu, Charles Louis'], ['F amidst the infinite', 'If amidst the infinite'],
+        ['Aws, in their most', 'Laws, in their most'], ['Here are three species', 'There are three species'],
+        ['Aving examined the laws', 'Having examined the laws'], ['He laws of education are', 'The laws of education are'],
+        ['Hat the laws of education should', 'That the laws of education should'], ['Onarchies do not permit', 'Monarchies do not permit'],
+        ['Uxury is ever', 'Luxury is ever'], ['He corruption of every', 'The corruption of every'], ['F a republic be small', 'If a republic be small'],
+        ['Ffensive force is regulated', 'Offensive force is regulated'], ['Make a distinction between the laws', 'I make a distinction between the laws'],
+        ['T is not sufficient to have treated', 'It is not sufficient to have treated'], ['He public revenues are', 'The public revenues are'],
+        ['F it be true that the temper', 'If it be true that the temper'], ['Lavery, properly so called', 'Slavery, properly so called'],
+        ['Laves are established for the family', 'Slaves are established for the family'], ['Olitical servitude does not less depend om',
+          'Political servitude does not less depend on'], ['He goodness of the land', 'The goodness of the land'],
+        ['His subject is very extensive', 'This subject is very extensive'], ['He following subjects deserve', 'The following subjects deserve'],
+        ['Hough commerce be subject', 'Though commerce be subject'], ['Eople who have little merchandise', 'People who have little merchandise'],
+        // (a note's mark read as a capital)
+        ['Dio says P that', 'Dio says that'],
+      ],
+      licence: 'Internet Archive scan spiritoflaws0001baro_s2k8 of The Spirit of Laws, volume I (New York: The Colonial Press, 1900), its OCR '
+        + 'checked word by word against the OCR of a second copy of the same printing (archive.org/details/spiritoflawsincl01montuoft, the '
+        + 'University of Toronto’s). No transcription is used. The words are Montesquieu’s in Thomas Nugent’s English, with Frederic R. '
+        + 'Coudert’s introduction, and the book is in the public domain.',
+    },
+    // The three pieces before Book I, sections 1–3 under their own headings; then the twenty-two Books, each its heading
+    // ("BOOK XI") and its title in capitals in one block, and their chapters numbered within each Book ("6.—Of the
+    // Constitution of England" is 1106), titled as printed.
+    layout: {
+      sections: [
+        { heading: /^SPECIAL INTRODUCTION$/, n: 1, title: 'Special Introduction' },
+        { heading: /^MONTESQUIEU’S PREFACE$/, n: 2, title: 'Montesquieu’s Preface' },
+        { heading: /^AUTHOR’S EXPLANATORY NOTES$/, n: 3, title: 'Author’s Explanatory Notes' },
+      ],
+      part: { heading: /^BOOK ([IVXL]+)$/, label: 'Book', title: 'block', count: 22 },
+      // (Book XXI's epigraph from Virgil, the one text between a Book's title and its first chapter, a piece of its own)
+      intro: { title: 'Epigraph' },
+      chapter: { heading: /^(\d+)\.—(.+)$/, numbering: 'arabic', title: 'line', within: true },
+      notes: 'bracket', verse: false,
+    },
+  }),
+  spiritOfLaws(2, {
+    scan: {
+      id: 'spiritoflaws0002baro_i7k1',
+      // Books XXIII–XXXI; not the series' front matter, the list of illustrations, the plates (97–98, 189–190) nor the
+      // index (289 on) and the next volume of the series bound after it.
+      pages: '17-96,99-188,191-287',
+      witness: 'spiritoflawsincl02montuoft', witnessPages: '18-292',
+      ...SPIRIT_SCAN,
+      // As volume I's: the editor's words run on from Montesquieu's notes (the note to Phèdre, Aristotle on laws in
+      // verse, the note on Plato's Timaeus).
+      edStart: { 77: ['Piipolvis:'], 183: ['Aristotle avers'], 207: ['uv“ Apud'] },
+      // As volume I's: the headings' misreadings, Book XXIII's heading the OCR set as text, two chapter headings broken
+      // over a paragraph's gap, Book XXVIII's epigraph from Ovid (after the Book's title, as in volume I; the mark after
+      // its title is that of a note signed "—Ed.", left out), and the drop capitals.
+      fix: [
+        ['BOOK XXIil\n\nOF LAWS IN THE RELATION THEY BEAR TO THE\nNUMBER OF INHABITANTS\n\n1.—Of Men and Animals with respect to the Multiplication of\n\ntheir Species',
+          'BOOK XXIII\nOF LAWS IN THE RELATION THEY BEAR TO THE\nNUMBER OF INHABITANTS\n\n1.—Of Men and Animals with respect to the Multiplication of\ntheir Species'],
+        ['RELIGION AND ITS EXTERNAL\n\nPOLITY:', 'RELIGION AND ITS EXTERNAL\nPOLITY'],
+        ['we ought to fol-\n\nlow the Laws of Religion', 'we ought to follow the Laws of Religion'],
+        ['the political Law be-\n\ncomes destructive', 'the political Law becomes destructive'],
+        ['it 1s proper the Law', 'it is proper the Law'], ['Ideas of Umformity', 'Ideas of Uniformity'],
+        ['AMONG THE FRENCH @\nIn nova fert animus mutatas dicere formas\nCorpora———_——— —OVID, METAM.',
+          'AMONG THE FRENCH\n\nIn nova fert animus mutatas dicere formas Corpora—— —Ovid, Metam.'],
+        ['S amidst several degrees', 'As amidst several degrees'], ['He pious man and the atheist', 'The pious man and the atheist'],
+        ['En are governed by several', 'Men are governed by several'], ['His affair derives', 'This affair derives'],
+        ['Fter the Franks had quitted', 'After the Franks had quitted'], ['Say it, and methinks', 'I say it, and methinks'],
+        ['Should think my work imperfect', 'I should think my work imperfect'], ['He counts at first were sent', 'The counts at first were sent'],
+        // (notes' marks read as capitals)
+        ['senators Q to', 'senators to'], ['law M of nature', 'law of nature'], ['authors Q of', 'authors of'],
+      ],
+      licence: 'Internet Archive scan spiritoflaws0002baro_i7k1 of The Spirit of Laws, volume II (New York: The Colonial Press, 1900), its OCR '
+        + 'checked word by word against the OCR of a second copy of the same printing (archive.org/details/spiritoflawsincl02montuoft, the '
+        + 'University of Toronto’s). No transcription is used. The words are Montesquieu’s in Thomas Nugent’s English, and the book is in '
+        + 'the public domain.',
+    },
+    // The nine Books XXIII–XXXI as in volume I.
+    layout: {
+      part: { heading: /^BOOK ([IVXL]+)$/, label: 'Book', title: 'block', count: 9 },
+      // (Book XXVIII's epigraph from Ovid, a piece of its own as Book XXI's is)
+      intro: { title: 'Epigraph' },
+      chapter: { heading: /^(\d+)\.—(.+)$/, numbering: 'arabic', title: 'line', within: true },
+      notes: 'bracket', verse: false,
+    },
+  }),
+  /* Bagehot's English Constitution (London: Chapman and Hall, 1867), in its second edition, with the introduction
+     Bagehot wrote for it (dated "THE POPLARS, WIMBLEDON: June 20, 1872"): Project Gutenberg eBook #4351. Step 8, the
+     ready list's card 2.4 (24 December 2026). The words are Bagehot's alone. */
+  {
+    slug: 'english-constitution',
+    title: 'The English Constitution',
+    // Walter Bagehot: Wikidata Q369022, born 3 February 1826, died 24 March 1877, read through the cast's client 24
+    // December 2026; the Gutenberg page of the eBook gives "Bagehot, Walter, 1826-1877" (read the same day).
+    author: { name: 'Walter Bagehot', qid: 'Q369022', born: 1826, died: 1877 },
+    translator: null,
+    // The work: Wikidata Q3820779, published in 1867 (its publication date, read through the cast's client, 24 December
+    // 2026). Its era is the book's own: the Constitution "as it stood in the years 1865 and 1866" (the introduction),
+    // to the introduction of the second edition, dated 20 June 1872, which looks back on the Reform Act of 1867.
+    work: { qid: 'Q3820779', written: 1867, published: 1867 },
+    era: [1865, 1872],
+    gutenberg: 4351,
+    published: 1872,
+    edition: 'the Project Gutenberg text of the second edition (1872), its introduction to that edition first, as No. I',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Walter Bagehot died on 24 March 1877 (Wikidata Q369022; Project Gutenberg, eBook #4351, gives 1826–1877; both read 24 '
+        + 'December 2026), so the last term in Ireland and the UK (life plus 70 years: Copyright and Related Rights Act 2000, s.24; CDPA '
+        + 's.12) ended on 31 December 1947. The book was published in 1867 (Wikidata Q3820779) and its second edition in 1872 (the date '
+        + 'of its introduction, June 20, 1872), and every work published before 1931 is in the public domain in the United States; every '
+        + 'word of the Gutenberg text is Bagehot’s. The Project Gutenberg licence allows the text to be used freely once its header, footer '
+        + 'and licence are removed (gutenberg.org/policy/license.html).',
+      checked: '2026-12-24',
+    },
+    // No position: the site's course does not name Bagehot or the book (fe/learning, searched 24 December 2026), the Master
+    // Index has no entry for him (lake/scripts/canon.mjs), and no source read for this entry places the book on the line
+    // from left to right.
+    positionNone: 'applies-none',
+    // The nine numbers, "NO. I." to "NO. IX.", each heading its title on the block after it, in capitals (`title`:
+    // 'next'); the Gutenberg's order and label kept, the introduction to the second edition first (`label`: 'No.'). The
+    // thirteen notes stand after the paragraph that cites them, "[1]" to "[13]" through the book, their marks the same;
+    // Bagehot's note on No. V, "[Footnote: …]", has no mark and stays where the file sets it, under the heading. The list
+    // of contents (`start`), the closing "[The End]" and the Gutenberg's own line after it ("End of Project Gutenberg's
+    // The English Constitution…", above its footer) go (`drop`).
+    layout: {
+      start: /^NO\. I\.$/,
+      drop: [/^\[The End\]$/, /^End of Project Gutenberg['’]s The English Constitution, by Walter Bagehot$/],
+      chapter: { heading: /^NO\. ([IVX]+)\.$/, title: 'next', count: 9, label: 'No.' },
+      notes: 'bracket', verse: false,
+      // ("balances" is not in the text, so the title of No. VII would keep its capital as a name's: it is set in lower case)
+      lower: ['balances'],
+    },
+    // The countries of 1865–1872, as the other books of the century have them (the data test's era rule): England the
+    // country, Ireland the island, India the Raj, America and Congress the United States and its Congress (as in the
+    // book of 1886 above), Italy the kingdom of 1861. France is the Second Empire of the essays of 1865–1867 ("The
+    // Emperor governed"), and the Third Republic in the introduction of 1872, where Bagehot speaks of "the present
+    // Constitution of France" under M. Thiers; it stays plain where he means the country across its regimes ("Since
+    // 1789 France has always been trying…", c01-p55), the old monarchy (c03-p12), Louis Philippe's (c06-p25) and the
+    // first Napoleon's (c06-p47). America is the New World in c05-p10 ("who rule a great deal of America"); Italy stays
+    // plain beside ancient Greece (c03-p20), and Greece, always the ancient one, is Ancient Greece. The rest stay plain
+    // as the data test's era rule has them (Germany of c06-p25, before the Empire of 1871; Australia, whose
+    // Commonwealth is of 1901).
+    // Names read wrongly (24 December 2026, the terms after the first build): "States" alone is a state of the Union or
+    // of Europe ("the loyal States", "the great majority of States in modern Europe"), never the United States
+    // ("United States" stays); "Washington and Hamilton" are George Washington and Alexander Hamilton, not a university
+    // and a mathematician, and "a Washington newspaper" the capital (c02-p20); "King’s" is King’s Lynn, "Trent" the
+    // river ("England south of the Trent"), "CAN" an emphasis, "paper" the material ("on paper", "the paper
+    // description"); "Imperialism" is Napoleon III's party (M. Rouher, "the one great man of Imperialism"), not the
+    // idea; and "social democracy" is social equality in a new colony ("whether you have political democracy or not,
+    // social democracy you must have"), not the movement. The Richmond Congress is the Confederacy's (c02-n21).
+    // "House" alone is the House of Commons or of Lords, not the American House the cast's House of Representatives
+    // would give it; "the North" is the Union in c01-p60 only (the north of England in c05-p48, "North American" in
+    // c08-p12); Victoria in c04-p10 is the colony ("the Upper Chamber at Victoria"), Somerset in c06-p16 Somerset House.
+    // Louis Napoleon and Napoleon III are Napoleon III, the French Empire of c09-p10 his ("The French Empire, I believe,
+    // calls itself so"); Napoleon alone the first; the Code Napoleon the civil code; Hanover in c03-p13 the Electorate
+    // of Sophia's day (left plain), the House of Hanover the dynasty (the cast's placed records).
+    // The cast's book-only names (its report, 24 December 2026): surnames and short names the lake does not give these
+    // men as aliases, each read in the book's contexts (the cast's overrides say who each is).
+    decisions: {
+      Lincoln: 'Q91', Thiers: 'Q5738', Hare: 'Q2352949', Bright: 'Q176524', BRIGHT: 'Q176524', Mill: 'Q50020', Pitt: 'Q128902',
+      Walpole: 'Q104190', Johnson: 'Q8612', Cromwell: 'Q44279', Grote: 'Q1364848', Bolingbroke: 'Q332470', Breckenridge: 'Q273212',
+      Burke: 'Q165792', Canning: 'Q219731', Chadwick: 'Q1294480', Cobden: 'Q333072', 'King Leopold': 'Q12971', 'O’Connell': 'Q314917',
+      Perceval: 'Q233992', Wilson: 'Q94765',
+      // and, after the first lake build's name clashes (24 December 2026), the names other books keep to themselves too:
+      'House of Representatives': 'Q11701', 'Princess Sophia': 'Q57224', Swift: 'Q41166', Whitehall: 'Q391620', Disraeli: 'Q82006',
+      Tocqueville: 'Q140694',
+      // Charles I and James I of England (“the rebellious Parliament of Charles I.”), names the lake has under other casts' feeds;
+      // “Parliament Street” is the street, not Parliament (the cast test's untagged names, 24 December 2026).
+      'Charles I': 'Q81506', 'James I': 'Q79972', ...at('Parliament', null, 'c05-p30'),
+      House: null, ...at('North', null, 'c05-p48', 'c08-p12'), ...at('Victoria', null, 'c04-p10'), ...at('Somerset', null, 'c06-p16'),
+      'Louis Napoleon': 'Q7721', 'Napoleon III': 'Q7721', 'French Empire': 'Q71092', 'Code Napoleon': 'Q151060',
+      'House of Hanover': 'Q157217', ...at('Hanover', null, 'c03-p13#1'),
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      England: 'Q21', Ireland: 'Q22890', India: 'Q129286', America: 'Q30', ...at('America', 'Q828', 'c05-p10'),
+      'South America': 'Q18', Congress: 'Q11268', ...at('Congress', null, 'c02-n21'), Italy: 'Q172579', ...at('Italy', null, 'c03-p20'),
+      Greece: 'Q11772', France: 'Q71092',
+      ...at('France', 'Q70802', 'c01-p55#1', 'c01-p55#3', 'c01-p55#4', 'c01-p56#1', 'c01-p56#2', 'c01-p56#3', 'c01-p56#4', 'c01-p56#5', 'c01-p58'),
+      ...at('France', null, 'c01-p55#2', 'c03-p12', 'c06-p25', 'c06-p47'),
+      Washington: 'Q23', ...at('Washington', 'Q61', 'c02-p20#1', 'c02-p20#2', 'c02-p20#3'), Hamilton: 'Q178903',
+      ...untag('States', 'King’s', 'Trent', 'CAN', 'paper', 'Imperialism', 'social democracy'),
     },
   },
   {
@@ -2007,6 +2358,7 @@ export const SHELF = [
     decisions: { Rome: 'Q1747689', 'Marcus Aurelius Antoninus': null, Cyrus: 'Q8423',
       Severus: 'Q1442', Brutus: 'Q172248', Pius: 'Q1429', Maximin: 'Q1777', Cæsar: 'Q1048', Antoninus: null, 'G.': null,
       Herculius: 'Q46768', Asia: 'Q48',
+      Diodorus: 'Q171241', 'Seleucus Nicator': 'Q184176', // held as shipped: The Spirit of Laws’ cast feeds "Diodorus" (and volume I’s "Seleucus Nicator") since 24 December 2026, which takes the Wikidata alias from books whose casts do not feed it
       // Celsus is the philosopher Origen answers (chapter XV), but the usurper in Africa of chapters X–XI and the jurist
       // Julius Celsus (c02-n158) are others, who have no entry.
       ...at('Celsus', null, 'c02-n158'),
@@ -2401,6 +2753,7 @@ export const SHELF = [
       ...at('Hems', 'Q131301', 'c23-n126'), // held here: volume V's cast feeds the name since 16 December 2026
       ...at('Corea', null, 'c26-p35'), // held as shipped: NSC-68's cast feeds Korea (Q18097), whose Wikidata aliases bring "Corea", since 18 December 2026
       'Arabian Gulf': 'Q23406', // held as shipped (the Red Sea): the Junius Pamphlet's cast feeds the Persian Gulf (Q34675), whose Wikidata aliases bring "Arabian Gulf", since 20 December 2026
+      Diodorus: 'Q171241', // held as shipped: The Spirit of Laws’ cast feeds "Diodorus" since 24 December 2026, which takes the Wikidata alias from books whose casts do not feed it
       Rome: 'Q1747689', Germany: null, ...untag('Severus', 'Cyrus', 'David', 'Moses', 'Bentivoglio'),
       ...untag('Lucian', 'Lucianus', 'Boethius', 'Syrianus', 'St. Peter, St. Paul, and St. John Lateran'), ...untag('Chi', 'Geneva'),
       // The second readers of 5 December 2026: the lake's Normans (Q83418) are "a population arising in the medieval Duchy
@@ -4689,6 +5042,7 @@ export const SHELF = [
       // Held as shipped (20 December 2026): the Junius Pamphlet's cast feeds the Persian Gulf (Q34675), whose Wikidata aliases
       // bring "Arabian Gulf" (here the Red Sea, as before), and East Thrace (Q171323) for "European Turkey", untagged here before.
       'Arabian Gulf': 'Q23406', ...untag('European Turkey'),
+      Diodorus: 'Q171241', // held as shipped: The Spirit of Laws’ cast feeds "Diodorus" since 24 December 2026, which takes the Wikidata alias from books whose casts do not feed it
       Aaron: 'Q51676', Abbas: 'Q293599', 'Abbe de Mably': 'Q202555', 'Abbe de Vertot': 'Q1529470',
       Abdallah: 'Q423552', Abdalrahman: 'Q29000', Abdelaziz: 'Q307133', Abderame: 'Q29000',
       'Abdol Motalleb': 'Q380479', 'Abu Ayub': 'Q334813', 'Abu Sophian': 'Q335430', 'Abu Taher': 'Q325220',
@@ -10998,6 +11352,14 @@ export const SHELF = [
       ...untag(...LATER_STATES, ...LIBERTY_IDIOMS, 'Honourable', 'Honorable'),
       Washington: 'Q61', 'German Reich': 'Q41304', 'Republic of Poland': 'Q207272', 'Czechoslovak Republic': 'Q140359', Italy: 'Q172579',
       'French Republic': 'Q70802',
+      // "Great Britain" (in the King's style, and the two High Commissioners "in Great Britain") is the United Kingdom of
+      // 1928, as the book was read at its landing. The lake holds the string as a name of the United Kingdom and of the
+      // Kingdom of Great Britain of 1707 to 1801 alike, and with no decision the Master Index's mention counts chose
+      // between them: they stood level at 17 each (the lower item number then gave the United Kingdom) until the first
+      // volume of Montesquieu's Spirit of Laws gave the older kingdom its eighteenth mention, which would have moved
+      // this book's four places to it (the main session, 25 December 2026). The Yalta agreements and the Atlantic
+      // Charter carry the same decision for the same reason.
+      'Great Britain': 'Q145',
       'Frank B. Kellogg': 'Q193009', 'Ari. Briand': 'Q179888', 'W. L. Mackenzie King': 'Q128633', 'Liam T. MacCosgair': 'Q465770',
       'A. Zaleski': 'Q55846', 'Count Uchida': 'Q248015', Uchida: 'Q248015', 'Count Gaetano Manzoni': 'Q3757040', 'G. Manzoni': 'Q3757040',
       Cushendun: 'Q5614408', 'Lord Cushendun': 'Q5614408', 'Alexander John McLachlan': 'Q4719614', 'A. J. McLachlan': 'Q4719614',
@@ -14680,6 +15042,11 @@ export const SHELF = [
       'French Provisional Government': 'Q783684', 'Provisional Government of France': 'Q783684', 'Provisional Government of the French Republic': 'Q783684',
       // "France" alone (c01-p48, c01-p58, c02-p36) is the same France of February 1945 (the main session, 24 December 2026).
       France: 'Q783684',
+      // "Great Britain" (the Prime Minister of, the Ambassador in, one of the three Governments and Great Powers) is the
+      // United Kingdom of 1945, as the book was read at its landing: a decision, so that the Master Index's mention
+      // counts do not choose between it and the Kingdom of Great Britain of 1707 to 1801 (the main session, 25 December
+      // 2026; the Kellogg-Briand Pact's entry says what happened).
+      'Great Britain': 'Q145',
       'Provisional Government of Poland': 'Q3773922', ...at('Provisional Government', 'Q3773922', 'c01-p73#2', 'c01-p74#1', 'c02-p54#2', 'c02-p55#1'),
       Churchill: 'Q8016', 'Franklin D Roosevelt': 'Q8007', 'Сталин': 'Q855', Molotov: 'Q132899', 'Молотов': 'Q132899', Eden: 'Q128995',
       Stettinius: 'Q362118', Harriman: 'Q345531', 'Clark Kerr': 'Q633241', Gousev: 'Q4152717', Subasic: 'Q570629', Vyshinski: 'Q155860',
@@ -14767,6 +15134,11 @@ export const SHELF = [
       Germany: 'Q7318', Hitlerite: 'Q352', Washington: 'Q61', Churchill: 'Q8016', 'Franklin D. Roosevelt': 'Q8007',
       'Lease-Lend Act': 'Q207637', 'sovereign rights': 'Q42008', 'self government': 'Q417633', 'social security': 'Q2483208',
       disarmament: 'Q331662',
+      // "the Prime Minister of Great Britain" (the release's first line) is the United Kingdom of 1941, as the book was
+      // read at its landing: a decision, so that the Master Index's mention counts do not choose between it and the
+      // Kingdom of Great Britain of 1707 to 1801 (the main session, 25 December 2026; the Kellogg-Briand Pact's entry
+      // says what happened).
+      'Great Britain': 'Q145',
       // "all States, great or small, victor or vanquished" (the fourth point): states in general, not the United States.
       ...at('States', null, 'c01-p13'),
     },
@@ -16030,6 +16402,16 @@ const DEATH_SOURCES = {
   // Step 8, the ready list's batch 3 (24 December 2026).
   'Thomas Hobbes': 'Wikisource, Author:Thomas Hobbes, gives 1588–1679; English Wikipedia, Thomas Hobbes, gives 5 April 1588 – 4 December '
     + '1679; Project Gutenberg, eBook #3207, gives 1588–1679; all three read 24 December 2026',
+  // Step 8, the ready list's card 7.1 (24 December 2026).
+  Montesquieu: 'Wikidata Q15975, date of death (P570) 10 February 1755; the University of Toronto’s record of the scan '
+    + '(archive.org/details/spiritoflawsincl01montuoft) gives "Montesquieu, Charles de Secondat, baron de, 1689-1755"; both read 24 December 2026',
+  'Thomas Nugent': 'Wikidata Q2426358, date of death (P570) 27 April 1772; the University of Toronto’s record of the scan '
+    + '(archive.org/details/spiritoflawsincl01montuoft) gives "Nugent, Thomas, 1700?-1772"; both read 24 December 2026',
+  'Frederic R. Coudert': 'English Wikipedia, Frederic René Coudert Sr., gives 1 March 1832 – 20 December 1903; Wikidata Q5497123, date of '
+    + 'death (P570) 20 December 1903; both read 24 December 2026',
+  // Step 8, the ready list's card 2.4 (24 December 2026).
+  'Walter Bagehot': 'Wikidata Q369022, date of death (P570) 24 March 1877; Project Gutenberg, eBook #4351, gives "Bagehot, Walter, '
+    + '1826-1877"; both read 24 December 2026',
   'Edward Gibbon': wd('Q161841', 1794),
   'H. H. Milman': wd('Q4269655', 1868),
   'François Guizot': wd('Q157324', 1874),

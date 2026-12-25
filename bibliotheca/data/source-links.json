@@ -345,6 +345,152 @@
    "entry": true
   },
   {
+   "work": "spirit-of-laws",
+   "wq": "Q514727",
+   "part": null,
+   "subject": {
+    "q": "Q15975",
+    "label": "Montesquieu",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The preface speaks in the first person of the book as the author’s own labour of twenty years, of the principles he laid down and of what he meant by writing it.",
+   "source": [
+    {
+     "book": "spirit-of-laws-1",
+     "ch": 2
+    }
+   ],
+   "confidence": "high",
+   "why": "His own book, in his own voice throughout.",
+   "judged": "2026-12-24",
+   "entry": true
+  },
+  {
+   "work": "spirit-of-laws",
+   "wq": "Q514727",
+   "part": null,
+   "subject": {
+    "q": "Q79896",
+    "label": "separation of powers",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "In Book XI, chapter 6, on the constitution of England, the author argues in his own voice that there is no liberty where the legislative, executive and judiciary powers are joined in one man or one body, and sets out how each is to be held apart.",
+   "source": [
+    {
+     "book": "spirit-of-laws-1",
+     "ch": 1106
+    }
+   ],
+   "confidence": "high",
+   "why": "The chapter on the constitution of England is the book’s statement of the doctrine that the powers of government be divided.",
+   "judged": "2026-12-24",
+   "entry": true
+  },
+  {
+   "work": "spirit-of-laws",
+   "wq": "Q514727",
+   "part": {
+    "ch": 1,
+    "heading": "Special Introduction",
+    "by": "Frederic R. Coudert",
+    "byq": "Q5497123",
+    "book": "spirit-of-laws-1"
+   },
+   "subject": {
+    "q": "Q15975",
+    "label": "Montesquieu",
+    "kind": "person"
+   },
+   "tag": "secondary",
+   "basis": "BORNAFTER",
+   "flags": [],
+   "evidence": "The special introduction is by Frederic R. Coudert, who writes of Montesquieu’s life, character and books; Wikidata gives Coudert’s birth as 1832, after Montesquieu died in 1755.",
+   "source": [
+    {
+     "book": "spirit-of-laws-1",
+     "ch": 1
+    },
+    {
+     "wd": "Q5497123",
+     "p": "P569"
+    },
+    {
+     "wd": "Q15975",
+     "p": "P570"
+    }
+   ],
+   "dates": {
+    "born": [
+     1832,
+     "Q5497123",
+     "P569"
+    ],
+    "end": [
+     1755,
+     "Q15975",
+     "P570"
+    ]
+   },
+   "confidence": "high",
+   "why": "The introduction is an essay on Montesquieu’s life and work.",
+   "judged": "2026-12-24",
+   "entry": true
+  },
+  {
+   "work": "english-constitution",
+   "wq": "Q3820779",
+   "part": null,
+   "subject": {
+    "q": "Q369022",
+    "label": "Walter Bagehot",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The introduction to the second edition speaks in the first person of the book as the author’s own, describing the Constitution as it stood in 1865 and 1866, and is signed at The Poplars, Wimbledon, on 20 June 1872.",
+   "source": [
+    {
+     "book": "english-constitution",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own book, in his own voice throughout.",
+   "judged": "2026-12-24",
+   "entry": false
+  },
+  {
+   "work": "english-constitution",
+   "wq": "Q3820779",
+   "part": null,
+   "subject": {
+    "q": "Q230568",
+    "label": "parliamentarism",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "In the essay on the Cabinet the author sets out in his own voice how Cabinet government joins the legislative and executive powers through a committee of the legislature, and he weighs it against presidential government throughout the book.",
+   "source": [
+    {
+     "book": "english-constitution",
+     "ch": 2
+    }
+   ],
+   "confidence": "high",
+   "why": "The book is an account of cabinet, or parliamentary, government as England worked it.",
+   "judged": "2026-12-24",
+   "entry": true
+  },
+  {
    "work": "peloponnesian-war",
    "wq": "Q639493",
    "part": null,

@@ -1,0 +1,46 @@
+{
+ "slug": "spirit-of-laws-1",
+ "built": "2026-12-24",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "montesquieu-after-dassier",
+   "place": "front",
+   "file": "File:Charles Montesquieu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Charles_Montesquieu.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Charles_Montesquieu.jpg/500px-Charles_Montesquieu.jpg",
+   "width": 500,
+   "height": 604,
+   "title": "Portrait of Montesquieu (1689-1755)",
+   "author": "After Jacques-Antoine Dassier",
+   "date": "between 1753 and 1794",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Jacques-Antoine Dassier",
+     "year": 1759,
+     "source": "https://www.wikidata.org/wiki/Q3157867"
+    }
+   ],
+   "bytes": 90897,
+   "read": "2026-12-24",
+   "alt": "Montesquieu in profile, his grey hair curled and an ochre drape over his shoulder: a painted portrait after Jacques-Antoine Dassier",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     45,
+     30,
+     1.04
+    ],
+    "to": [
+     40,
+     45,
+     1.14
+    ],
+    "seconds": 24
+   }
+  }
+ ]
+}
